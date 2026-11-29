@@ -1,9 +1,12 @@
-import React, { useState, useEffect } from "react";
+import React, { useState, useEffect, useRef } from "react";
 import { 
   Sparkles, 
   GraduationCap, 
-  BookOpen
+  BookOpen,
+  Mic,
+  Square
 } from "lucide-react";
+import { useVoiceToText } from "../hooks/useVoiceToText";
 
 interface LessonFormProps {
   onGenerateLesson: (formData: {
@@ -50,6 +53,36 @@ export default function LessonForm({ onGenerateLesson, loading }: LessonFormProp
   const curriculum = "Chương trình GDPT 2018"; // no textbook-series choice: students only pick their grade
   const [topicDescription, setTopicDescription] = useState("");
   const [loadingTextIndex, setLoadingTextIndex] = useState(0);
+
+  // Speak instead of typing: one recognizer, writes into whichever field's mic was pressed
+  const voiceField = useRef<"book" | "topic">("book");
+  const [voiceOn, setVoiceOn] = useState<"book" | "topic" | null>(null);
+  const voice = useVoiceToText({
+    onTranscript: (t) => (voiceField.current === "book" ? setBookName : setTopicDescription)((v) => (v.trim() ? `${v.trim()} ${t}` : t)),
+  });
+  const toggleVoice = (field: "book" | "topic") => {
+    const same = voice.isListening && voiceField.current === field;
+    voice.stopListening();
+    if (same) return setVoiceOn(null);
+    voiceField.current = field;
+    setVoiceOn(field);
+    voice.startListening();
+  };
+  const micButton = (field: "book" | "topic", label: string) => {
+    const on = voice.isListening && voiceOn === field;
+    return (
+      <button
+        type="button"
+        onClick={() => toggleVoice(field)}
+        aria-pressed={on}
+        aria-label={on ? "Dừng nói" : label}
+        title={on ? "Dừng nói" : label}
+        className={`absolute right-2 top-1.5 flex h-9 w-9 items-center justify-center rounded-full transition ${on ? "bg-rose-500 text-white animate-pulse" : "bg-blue-50 text-blue-700 hover:bg-blue-100"}`}
+      >
+        {on ? <Square className="h-4 w-4" aria-hidden /> : <Mic className="h-5 w-5" aria-hidden />}
+      </button>
+    );
+  };
 
   // Rotate loading text every 3.5 seconds
   useEffect(() => {
@@ -140,9 +173,10 @@ export default function LessonForm({ onGenerateLesson, loading }: LessonFormProp
                   placeholder="Ví dụ: Toán học 6, Khoa học tự nhiên 6, Tiếng Anh 6..."
                   value={bookName}
                   onChange={(e) => setBookName(e.target.value)}
-                  className="w-full min-h-[44px] px-4 py-3 pl-11 bg-slate-50 border border-slate-300 focus:bg-white focus:border-blue-600 rounded-xl text-slate-900 font-medium placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-100 transition-all text-base"
+                  className="w-full min-h-[44px] px-4 py-3 pl-11 pr-12 bg-slate-50 border border-slate-300 focus:bg-white focus:border-blue-600 rounded-xl text-slate-900 font-medium placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-100 transition-all text-base"
                 />
                 <BookOpen className="w-5 h-5 text-blue-600 absolute left-3.5 top-3.5" />
+                {micButton("book", "Nói tên môn học")}
               </div>
             </div>
 
@@ -169,14 +203,22 @@ export default function LessonForm({ onGenerateLesson, loading }: LessonFormProp
               <label htmlFor="lesson-topic-desc" className="text-xs font-bold text-slate-800 block">
                 3. Chủ đề hoặc bài học cụ thể cần ôn tập (Tùy chọn)
               </label>
+              <div className="relative">
               <textarea
                 id="lesson-topic-desc"
                 placeholder="Ví dụ: Số nguyên tố và hợp số, Quy tắc dấu ngoặc, hoặc để trống để hệ thống gợi ý nội dung trọng tâm..."
                 value={topicDescription}
                 onChange={(e) => setTopicDescription(e.target.value)}
                 rows={3}
-                className="w-full px-4 py-3 bg-slate-50 border border-slate-300 focus:bg-white focus:border-blue-600 rounded-xl text-slate-900 text-base placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-100 transition-all resize-none"
+                className="w-full px-4 py-3 pr-12 bg-slate-50 border border-slate-300 focus:bg-white focus:border-blue-600 rounded-xl text-slate-900 text-base placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-100 transition-all resize-none"
               />
+              {micButton("topic", "Nói chủ đề bài học")}
+              </div>
+              {(voice.interimTranscript || voice.error) && (
+                <p role="status" className={`text-sm font-medium ${voice.error ? "text-rose-700" : "text-blue-700"}`}>
+                  {voice.error || `Đang nghe: ${voice.interimTranscript}`}
+                </p>
+              )}
             </div>
 
             <button

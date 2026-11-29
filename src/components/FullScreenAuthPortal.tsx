@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { Accessibility, ArrowLeft, ArrowRight, RefreshCw, AlertCircle, Cloud, WifiOff, ShieldCheck, Globe, Check, Captions, Vibrate, Mic, TimerOff, Ear, Hand, Settings, BookOpen, ListChecks, Languages, Gamepad2, Lightbulb, Star } from "lucide-react";
+import { Accessibility, ArrowLeft, ArrowRight, RefreshCw, AlertCircle, WifiOff, ShieldCheck, Globe, Check, Captions, Vibrate, Mic, TimerOff, Ear, Hand, Settings, BookOpen, ListChecks, Languages, Gamepad2, Lightbulb, Star } from "lucide-react";
 import { BrandLogo, getMascotComponent, WhaleMascot } from "./CustomMascots";
 import { SupportAskDialog } from "./support/SupportFirstRun";
 import { isSupportActive, setSupportNeed, setSupportProfile, useSupportProfile, type SupportNeed, type SupportProfile } from "../lib/support/profile";
@@ -15,12 +15,6 @@ interface FullScreenAuthPortalProps {
 }
 
 const GRADES = ["Lớp 6", "Lớp 7", "Lớp 8", "Lớp 9"];
-
-const FEATURES = [
-  { icon: Accessibility, title: "Hỗ trợ học tập", tint: "bg-[#ccfbf1] text-[#0e7279]" },
-  { icon: Cloud, title: "Lưu tiến độ", tint: "bg-[#dbeafe] text-[#2e5cb8]" },
-  { icon: WifiOff, title: "Học khi mất mạng", tint: "bg-[#fef3c7] text-[#b45309]" },
-];
 
 type Mode = "standard" | "support";
 const MODE_KEY = "smartstudy_learning_mode";
@@ -337,7 +331,7 @@ export default function FullScreenAuthPortal({
             <div className="space-y-3">
               <h1 className="font-display text-3xl font-black leading-tight tracking-tight text-[#243c6e] sm:text-4xl lg:text-5xl">
                 {mode === "support" ? (
-                  <>Học tập <span className="whitespace-nowrap text-[#13808a]">không rào cản</span></>
+                  <>Hỗ trợ <span className="whitespace-nowrap text-[#13808a]">học tập</span></>
                 ) : (
                   <>Học theo cách <span className="whitespace-nowrap text-[#2e5cb8]">hợp với em</span></>
                 )}
@@ -352,17 +346,6 @@ export default function FullScreenAuthPortal({
                 {mode === "support" ? (need === "motor" ? "Em chỉ cần nói, mình làm giúp! 🎙️" : "Có hình, chữ và rung báo cho em! 💬") : "Chào em! Cùng học nhé! 👋"}
               </p>
             </div>
-
-            <ul className="grid grid-cols-3 gap-2.5 sm:gap-3">
-              {FEATURES.map(({ icon: Icon, title, tint }) => (
-                <li key={title} className="flex flex-col items-center gap-2 rounded-2xl bg-white/80 p-3 text-center shadow-sm">
-                  <span className={`flex h-12 w-12 items-center justify-center rounded-2xl ${tint}`}>
-                    <Icon className="h-6 w-6" aria-hidden />
-                  </span>
-                  <span className="text-xs font-extrabold text-[#243c6e] sm:text-sm">{title}</span>
-                </li>
-              ))}
-            </ul>
           </div>
 
           {/* Right: the sign-in card (first on phones) */}
@@ -370,17 +353,11 @@ export default function FullScreenAuthPortal({
             <div className={`relative w-full max-w-md space-y-5 overflow-hidden rounded-3xl border-2 bg-white p-5 shadow-xl sm:p-8 ${mode === "support" ? "border-[#13808a]/60" : "border-[#c9dcf4]"}`}>
               <div className={`absolute left-0 right-0 top-0 h-2 ${mode === "support" ? "bg-[#13808a]" : "ss-grad-brand"}`} aria-hidden />
 
-              <div className="flex items-center gap-2 pt-1">
-                <button
-                  type="button"
-                  onClick={() => setMode(null)}
-                  className="flex min-h-[44px] items-center gap-1 rounded-xl px-2 text-sm font-bold text-[#2e5cb8] hover:bg-[#eef4fc]"
-                >
-                  <ArrowLeft className="h-4 w-4" aria-hidden />
-                  Đổi chế độ
-                </button>
-                <h2 className="flex-1 pr-16 text-center font-display text-2xl font-black text-[#243c6e]">Vào học</h2>
-              </div>
+              <span className="absolute right-3 top-4 flex items-center gap-1 rounded-full bg-[#fef3c7] px-2.5 py-1 text-[11px] font-black text-[#92400e] sm:text-xs">
+                <WifiOff className="h-3.5 w-3.5" aria-hidden />
+                Học khi mất wifi
+              </span>
+              <h2 className="pt-8 text-center font-display text-2xl font-black text-[#243c6e] sm:pt-6">Vào học</h2>
               <p className={`-mt-3 text-center text-sm font-black ${mode === "support" ? "text-[#0e5f66]" : "text-[#2e5cb8]"}`}>
                 {mode === "support" ? `Chế độ hỗ trợ: ${need === "motor" ? "khó vận động" : "khó nghe"}` : "Chế độ tiêu chuẩn"}
               </p>
@@ -496,6 +473,14 @@ export default function FullScreenAuthPortal({
                   </button>
                 )}
 
+                <button
+                  type="button"
+                  onClick={() => setMode(null)}
+                  className="mx-auto flex min-h-[44px] items-center gap-1 rounded-xl px-3 text-sm font-bold text-[#2e5cb8] hover:bg-[#eef4fc]"
+                >
+                  <ArrowLeft className="h-4 w-4" aria-hidden />
+                  Đổi chế độ
+                </button>
               </div>
 
             </div>

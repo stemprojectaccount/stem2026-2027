@@ -1,7 +1,7 @@
 import React, { useEffect, useRef, useState } from "react";
 import { useWordbookDueCount } from "../features/dictionary/useDueCount";
 import { createPortal } from "react-dom";
-import { MessageSquareText, Home, Compass, BookOpen, Gamepad2, Trophy, Layers, Zap, Headphones, ShoppingBag, Settings, User, GraduationCap, ShieldCheck, MessageSquare, Plus, Accessibility, Sparkles, PanelLeftClose, X, Download, PencilRuler, Languages, Medal, ChevronDown, ArrowRight, Wrench, LogOut } from "lucide-react";
+import { MessageSquareText, Home, Compass, BookOpen, Gamepad2, Trophy, Layers, Zap, Headphones, ShoppingBag, Settings, User, GraduationCap, ShieldCheck, MessageSquare, Plus, Sparkles, PanelLeftClose, X, Download, PencilRuler, Languages, Medal, ChevronDown, ArrowRight, Wrench, LogOut } from "lucide-react";
 import { isDesktopApp, isNativeMobileApp } from "../firebase";
 import { UserProgress } from "../types";
 import { useSupportMode, useSupportNeed } from "../lib/support/profile";
@@ -196,14 +196,6 @@ function Sidebar({
     ...(isNativeMobileApp() || isDesktopApp()
       ? []
       : [{ id: "download-app", label: "Tải app về máy", icon: Download } as QuestoraNavItem]),
-    // its own entry right under Trang chủ: a student who skipped the first-run question finds it again easily
-    // (the support card is the first thing in Cài đặt)
-    {
-      id: "support-trigger",
-      label: "Hỗ trợ học tập",
-      icon: Accessibility,
-      isAction: "settings",
-    },
     {
       id: "settings-trigger",
       label: "Cài đặt",
@@ -265,7 +257,7 @@ function Sidebar({
   // Support mode: one short flat list of the core study screens, no games / shop / ranking / extra tools
   const navEntries: NavEntry[] = supportMode
     ? pick(
-        "dashboard", "support-trigger", "review", "quiz", "flashcards",
+        "dashboard", "review", "quiz", "flashcards",
         // hard of hearing: no audio podcast, the typing board instead
         ...(supportNeed === "hearing" ? ["talk-tool"] : ["podcast"]),
         "ai-chat-trigger", "profile", "settings-trigger"
@@ -275,7 +267,6 @@ function Sidebar({
     : (
     [
       { kind: "item", item: byId.get("dashboard")! },
-      { kind: "item", item: byId.get("support-trigger")! },
       { kind: "group", group: { id: "hoc-tap", label: "Học tập", icon: BookOpen, items: pick("knowledge-map", "review", "podcast", "ai-chat-trigger") } },
       { kind: "group", group: { id: "luyen-tap", label: "Luyện tập", icon: Trophy, items: pick("quiz", "flashcards", "pk", "leaderboard") } },
       { kind: "group", group: { id: "giai-tri", label: "Giải trí", icon: Gamepad2, items: pick("games", "shop") } },
