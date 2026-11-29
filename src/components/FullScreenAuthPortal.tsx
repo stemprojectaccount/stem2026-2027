@@ -63,65 +63,6 @@ const WHALE_BADGES = [
   { icon: Hand, pos: "left-1/2 -bottom-1 -translate-x-1/2 sm:bottom-0", tint: "bg-[#ffe4e6] text-[#e11d48]" },
 ];
 
-/**
- * Props drawn over the "hello" whale (viewBox = the image's 354×417, so it lines up under object-contain):
- * hearing = headphones + sound waves (drawn over the <img>), motor = the whale itself drawn here, sitting in a wheelchair.
- */
-function NeedWhaleProps({ need }: { need: SupportNeed }) {
-  return (
-    <svg viewBox="0 0 354 417" className="pointer-events-none absolute inset-0 h-full w-full overflow-visible">
-      <defs>
-        <linearGradient id="nw-cup" x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0" stopColor="#7cc0ff" />
-          <stop offset="1" stopColor="#1d4ed8" />
-        </linearGradient>
-        <linearGradient id="nw-seat" x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0" stopColor="#5eead4" />
-          <stop offset="1" stopColor="#0f766e" />
-        </linearGradient>
-        <clipPath id="nw-seatcut">
-          <rect x="0" y="0" width="354" height="318" />
-        </clipPath>
-      </defs>
-      {need === "hearing" ? (
-        <g>
-          {/* headband over the head, cups on both sides */}
-          <path d="M40 190 C 40 70, 300 70, 300 190" fill="none" stroke="#1e3a8a" strokeWidth="22" strokeLinecap="round" />
-          <path d="M40 190 C 40 70, 300 70, 300 190" fill="none" stroke="#60a5fa" strokeWidth="12" strokeLinecap="round" />
-          <rect x="0" y="140" width="74" height="112" rx="32" fill="url(#nw-cup)" stroke="#fff" strokeWidth="8" />
-          <rect x="266" y="140" width="74" height="112" rx="32" fill="url(#nw-cup)" stroke="#fff" strokeWidth="8" />
-          <ellipse cx="30" cy="178" rx="8" ry="16" fill="#fff" opacity=".7" />
-          <ellipse cx="292" cy="178" rx="8" ry="16" fill="#fff" opacity=".7" />
-          {/* sound waves going to the ear bubble */}
-          <g fill="none" stroke="#2563eb" strokeWidth="12" strokeLinecap="round">
-            <path d="M362 162 Q 380 198 362 234" />
-            <path d="M392 140 Q 418 198 392 256" opacity=".75" />
-            <path d="M422 118 Q 456 198 422 278" opacity=".5" />
-          </g>
-        </g>
-      ) : (
-        <g>
-          {/* whale sitting in a wheelchair: back parts, then the whale (wave cut off), then the wheels */}
-          <path d="M34 330 V150 Q34 132 14 128" fill="none" stroke="#134e4a" strokeWidth="18" strokeLinecap="round" />
-          <path d="M34 330 V150 Q34 132 14 128" fill="none" stroke="#2dd4bf" strokeWidth="7" strokeLinecap="round" />
-          <rect x="20" y="170" width="44" height="150" rx="16" fill="#0d9488" stroke="#fff" strokeWidth="6" />
-          <image href="/mascots/whale/hello.webp" x="0" y="0" width="354" height="417" clipPath="url(#nw-seatcut)" />
-          <rect x="40" y="306" width="278" height="34" rx="16" fill="url(#nw-seat)" stroke="#fff" strokeWidth="6" />
-          <path d="M292 338 L304 384 H346" fill="none" stroke="#134e4a" strokeWidth="12" strokeLinecap="round" strokeLinejoin="round" />
-          <circle cx="306" cy="398" r="17" fill="#fff" stroke="#1f2937" strokeWidth="10" />
-          {/* big wheel at the back-left, so the belly stays visible */}
-          <circle cx="40" cy="340" r="72" fill="none" stroke="#1f2937" strokeWidth="15" />
-          <circle cx="40" cy="340" r="58" fill="none" stroke="#5eead4" strokeWidth="6" />
-          <g stroke="#94a3b8" strokeWidth="5">
-            <path d="M40 284 V396 M-16 340 H96 M0 300 L80 380 M80 300 L0 380" />
-          </g>
-          <circle cx="40" cy="340" r="12" fill="#134e4a" stroke="#fff" strokeWidth="4" />
-        </g>
-      )}
-    </svg>
-  );
-}
-
 /** One of the two big cards of the first step: happy whale = standard, whale with help symbols = support. */
 function ModeCard({ mode, onPick, picked }: { mode: Mode; onPick: (m: Mode) => void; picked: boolean }) {
   const support = mode === "support";
@@ -311,8 +252,12 @@ export default function FullScreenAuthPortal({
                 <span aria-hidden className="relative flex w-full items-center justify-center gap-1 sm:gap-4">
                   <span className="relative flex h-24 w-24 shrink-0 items-center justify-center sm:h-48 sm:w-48">
                     <span className={`absolute inset-2 rounded-full blur-xl ${hearing ? "bg-[#bfdbfe]" : "bg-[#bbf7d0]"}`} />
-                    {hearing && <WhaleMascot mood="hello" size={160} className="relative !h-full !w-full drop-shadow-lg" />}
-                    <NeedWhaleProps need={id} />
+                    <img
+                      src={hearing ? "/mascots/whale/need-hearing.webp" : "/mascots/whale/need-motor.webp"}
+                      alt=""
+                      draggable={false}
+                      className="relative h-full w-full object-contain drop-shadow-lg"
+                    />
                   </span>
                   <span className="flex shrink-0 flex-col items-center gap-2">
                     <span
