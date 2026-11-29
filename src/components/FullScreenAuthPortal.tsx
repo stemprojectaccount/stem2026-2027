@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { Accessibility, ArrowLeft, ArrowRight, RefreshCw, AlertCircle, Cloud, WifiOff, ShieldCheck, Globe, Check, Captions, Vibrate, Mic, TimerOff, Ear, Hand, Settings, BookOpen, ListChecks, Languages, Gamepad2 } from "lucide-react";
+import { Accessibility, ArrowLeft, ArrowRight, RefreshCw, AlertCircle, Cloud, WifiOff, ShieldCheck, Globe, Check, Captions, Vibrate, Mic, TimerOff, Ear, Hand, Settings, BookOpen, ListChecks, Languages, Gamepad2, Lightbulb, Star } from "lucide-react";
 import { BrandLogo, getMascotComponent, WhaleMascot } from "./CustomMascots";
 import { SupportAskDialog } from "./support/SupportFirstRun";
 import { isSupportActive, setSupportNeed, setSupportProfile, useSupportProfile, type SupportNeed, type SupportProfile } from "../lib/support/profile";
@@ -65,7 +65,7 @@ const WHALE_BADGES = [
 
 /**
  * Props drawn over the "hello" whale (viewBox = the image's 354×417, so it lines up under object-contain):
- * hearing = headphones + sound waves, motor = waving fin + microphone (talk instead of tapping).
+ * hearing = headphones + sound waves (drawn over the <img>), motor = the whale itself drawn here, sitting in a wheelchair.
  */
 function NeedWhaleProps({ need }: { need: SupportNeed }) {
   return (
@@ -75,10 +75,13 @@ function NeedWhaleProps({ need }: { need: SupportNeed }) {
           <stop offset="0" stopColor="#7cc0ff" />
           <stop offset="1" stopColor="#1d4ed8" />
         </linearGradient>
-        <linearGradient id="nw-mic" x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0" stopColor="#fde68a" />
-          <stop offset="1" stopColor="#f59e0b" />
+        <linearGradient id="nw-seat" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stopColor="#5eead4" />
+          <stop offset="1" stopColor="#0f766e" />
         </linearGradient>
+        <clipPath id="nw-seatcut">
+          <rect x="0" y="0" width="354" height="318" />
+        </clipPath>
       </defs>
       {need === "hearing" ? (
         <g>
@@ -89,36 +92,30 @@ function NeedWhaleProps({ need }: { need: SupportNeed }) {
           <rect x="266" y="140" width="74" height="112" rx="32" fill="url(#nw-cup)" stroke="#fff" strokeWidth="8" />
           <ellipse cx="30" cy="178" rx="8" ry="16" fill="#fff" opacity=".7" />
           <ellipse cx="292" cy="178" rx="8" ry="16" fill="#fff" opacity=".7" />
-          {/* sound waves coming in */}
+          {/* sound waves going to the ear bubble */}
           <g fill="none" stroke="#2563eb" strokeWidth="12" strokeLinecap="round">
-            <path d="M-18 168 Q -34 198 -18 228" />
-            <path d="M-50 148 Q -76 198 -50 248" opacity=".6" />
-            <path d="M358 168 Q 374 198 358 228" />
-            <path d="M390 148 Q 416 198 390 248" opacity=".6" />
+            <path d="M362 162 Q 380 198 362 234" />
+            <path d="M392 140 Q 418 198 392 256" opacity=".75" />
+            <path d="M422 118 Q 456 198 422 278" opacity=".5" />
           </g>
         </g>
       ) : (
         <g>
-          {/* motion lines by the waving fin */}
-          <g fill="none" stroke="#16a34a" strokeWidth="11" strokeLinecap="round">
-            <path d="M352 150 Q 378 175 372 210" />
-            <path d="M378 120 Q 418 165 406 222" opacity=".6" />
+          {/* whale sitting in a wheelchair: back parts, then the whale (wave cut off), then the wheels */}
+          <path d="M34 330 V150 Q34 132 14 128" fill="none" stroke="#134e4a" strokeWidth="18" strokeLinecap="round" />
+          <path d="M34 330 V150 Q34 132 14 128" fill="none" stroke="#2dd4bf" strokeWidth="7" strokeLinecap="round" />
+          <rect x="20" y="170" width="44" height="150" rx="16" fill="#0d9488" stroke="#fff" strokeWidth="6" />
+          <image href="/mascots/whale/hello.webp" x="0" y="0" width="354" height="417" clipPath="url(#nw-seatcut)" />
+          <rect x="40" y="306" width="278" height="34" rx="16" fill="url(#nw-seat)" stroke="#fff" strokeWidth="6" />
+          <path d="M292 338 L304 384 H346" fill="none" stroke="#134e4a" strokeWidth="12" strokeLinecap="round" strokeLinejoin="round" />
+          <circle cx="306" cy="398" r="17" fill="#fff" stroke="#1f2937" strokeWidth="10" />
+          {/* big wheel at the back-left, so the belly stays visible */}
+          <circle cx="40" cy="340" r="72" fill="none" stroke="#1f2937" strokeWidth="15" />
+          <circle cx="40" cy="340" r="58" fill="none" stroke="#5eead4" strokeWidth="6" />
+          <g stroke="#94a3b8" strokeWidth="5">
+            <path d="M40 284 V396 M-16 340 H96 M0 300 L80 380 M80 300 L0 380" />
           </g>
-          {/* microphone held up to the mouth, with speech lines */}
-          <g transform="rotate(-35 80 300)">
-            <rect x="64" y="262" width="30" height="110" rx="12" fill="#1e293b" stroke="#fff" strokeWidth="7" />
-            <rect x="58" y="258" width="42" height="18" rx="6" fill="#475569" stroke="#fff" strokeWidth="5" />
-            <circle cx="79" cy="222" r="44" fill="url(#nw-mic)" stroke="#fff" strokeWidth="8" />
-            <g stroke="#b45309" strokeWidth="5" opacity=".55">
-              <path d="M45 210 H113 M42 230 H116 M79 182 V262 M56 190 V256 M102 190 V256" />
-            </g>
-            <ellipse cx="62" cy="203" rx="10" ry="7" fill="#fff" opacity=".8" />
-          </g>
-          {/* voice going into the mic */}
-          <g fill="none" stroke="#f59e0b" strokeWidth="10" strokeLinecap="round">
-            <path d="M132 196 Q 118 218 132 240" />
-            <path d="M110 184 Q 90 218 110 252" opacity=".6" />
-          </g>
+          <circle cx="40" cy="340" r="12" fill="#134e4a" stroke="#fff" strokeWidth="4" />
         </g>
       )}
     </svg>
@@ -283,11 +280,20 @@ export default function FullScreenAuthPortal({
       <main className="relative z-10 mx-auto flex w-full max-w-5xl flex-1 flex-col items-center justify-center gap-3 px-3 py-3 sm:gap-6 sm:px-6 sm:py-6">
         <span aria-hidden className="pointer-events-none absolute -left-10 top-10 h-24 w-56 rounded-full bg-white/70 blur-2xl" />
         <span aria-hidden className="pointer-events-none absolute -right-10 bottom-16 h-28 w-64 rounded-full bg-white/70 blur-2xl" />
+        {/* decorations from the mock-up: bulb and stars (wide screens only) */}
+        <span aria-hidden className="pointer-events-none absolute left-2 top-2 hidden h-16 w-16 items-center justify-center rounded-full bg-[#fef08a] shadow-[0_0_30px_10px_rgba(253,224,71,0.55)] lg:flex">
+          <Lightbulb className="h-9 w-9 text-[#ca8a04]" />
+        </span>
+        {["right-4 top-16", "left-0 top-1/2", "right-0 top-1/2", "left-6 bottom-24"].map((pos) => (
+          <Star key={pos} aria-hidden className={`pointer-events-none absolute ${pos} hidden h-7 w-7 fill-[#fbbf24] text-[#f59e0b] lg:block`} />
+        ))}
         <div className="relative flex flex-col items-center text-center">
-          <h1 className="rounded-[2rem] border-4 border-white/80 bg-gradient-to-b from-[#5aa8ff] to-[#2456b8] px-5 py-2 font-display text-lg font-black tracking-tight text-white shadow-xl [text-shadow:0_3px_0_rgba(20,40,110,0.45)] sm:px-10 sm:py-3 sm:text-4xl">
-            Em gặp khó khăn ở phần nào?
+          <h1 className="rounded-[2.5rem] border-4 border-white/90 bg-gradient-to-b from-[#2f5fd0] to-[#1e2f86] px-5 py-2 font-display text-lg font-black tracking-tight text-white shadow-xl [text-shadow:0_3px_0_rgba(10,20,70,0.5)] sm:px-12 sm:pb-6 sm:pt-3 sm:text-5xl">
+            <span className="text-[#fde047]">Bạn</span> gặp khó khăn ở phần nào?
           </h1>
-          <p className="mt-2 text-sm font-bold text-[#1e3a6e] sm:text-lg">Chọn một. SmartStudy chỉ bật hỗ trợ cho phần đó.</p>
+          <p className="relative -mt-2 -rotate-1 rounded-lg border-2 border-white/80 bg-gradient-to-b from-[#fde68a] to-[#fbbf24] whitespace-nowrap px-2 py-1 text-[11px] font-black text-[#1e2f86] shadow-md sm:-mt-5 sm:px-6 sm:py-1.5 sm:text-lg">
+            Chọn một. SmartStudy chỉ bật hỗ trợ cho phần đó.
+          </p>
         </div>
         <div className="relative grid w-full grid-cols-2 gap-2 sm:gap-8">
           {NEEDS.map(({ id, icon: Icon, label, hint }) => {
@@ -305,17 +311,29 @@ export default function FullScreenAuthPortal({
                 <span aria-hidden className="relative flex w-full items-center justify-center gap-1 sm:gap-4">
                   <span className="relative flex h-24 w-24 shrink-0 items-center justify-center sm:h-48 sm:w-48">
                     <span className={`absolute inset-2 rounded-full blur-xl ${hearing ? "bg-[#bfdbfe]" : "bg-[#bbf7d0]"}`} />
-                    <WhaleMascot mood="hello" size={160} className="relative !h-full !w-full drop-shadow-lg" />
+                    {hearing && <WhaleMascot mood="hello" size={160} className="relative !h-full !w-full drop-shadow-lg" />}
                     <NeedWhaleProps need={id} />
                   </span>
-                  <span
-                    className={`relative flex h-12 w-12 shrink-0 items-center justify-center rounded-full border-4 border-white shadow-lg sm:h-24 sm:w-24 ${
-                      hearing ? "bg-gradient-to-b from-[#5aa8ff] to-[#2456b8] text-white" : "bg-white text-[#14532d]"
-                    }`}
-                  >
-                    <Icon className="h-6 w-6 sm:h-12 sm:w-12" />
-                    {/* "no hand" sign: motor card means talking instead of tapping */}
-                    {!hearing && <span className="absolute inset-0 rounded-full border-[3px] border-[#e11d48] sm:border-[6px]"><span className="absolute left-1/2 top-1/2 h-[3px] w-[115%] -translate-x-1/2 -translate-y-1/2 -rotate-45 bg-[#e11d48] sm:h-[6px]" /></span>}
+                  <span className="flex shrink-0 flex-col items-center gap-2">
+                    <span
+                      className={`relative flex h-12 w-12 items-center justify-center rounded-full border-4 border-white shadow-lg sm:h-28 sm:w-28 ${
+                        hearing ? "bg-gradient-to-b from-[#5aa8ff] to-[#1d4ed8] text-white" : "bg-white text-[#1f2937]"
+                      }`}
+                    >
+                      {/* speech-bubble tail for the ear (drawn first, the icon sits on top) */}
+                      {hearing && <span className="absolute -bottom-1 left-0 h-4 w-4 rotate-45 rounded-sm border-b-4 border-l-4 border-white bg-[#1d4ed8] sm:-bottom-1 sm:left-2 sm:h-8 sm:w-8" />}
+                      <Icon className="relative h-6 w-6 sm:h-14 sm:w-14" />
+                      {/* "no hand" sign: motor card means talking instead of tapping */}
+                      {!hearing && <span className="absolute inset-0 rounded-full border-[3px] border-[#e11d48] sm:border-[7px]"><span className="absolute left-1/2 top-1/2 h-[3px] w-[115%] -translate-x-1/2 -translate-y-1/2 -rotate-45 bg-[#e11d48] sm:h-[7px]" /></span>}
+                    </span>
+                    {/* sound-wave bars under the ear */}
+                    {hearing && (
+                      <span className="hidden h-8 items-center gap-1 sm:flex">
+                        {[10, 22, 14, 30, 18, 26, 12, 32, 20, 14, 24, 10].map((h, i) => (
+                          <span key={i} className="w-1.5 rounded-full bg-[#2563eb]" style={{ height: h }} />
+                        ))}
+                      </span>
+                    )}
                   </span>
                 </span>
                 <span
