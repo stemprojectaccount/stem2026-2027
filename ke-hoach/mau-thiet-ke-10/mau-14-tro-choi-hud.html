@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="vi" class="fx">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mẫu 14 · Màn hình trò chơi</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Be+Vietnam+Pro:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0b2f3a;--deep:#0b3b45;--muted:#3b5961;--teal:#0f766e;--lime:#84cc16;--sun:#fbbf24;--sky:#0ea5e9;--edge:#0b3b45}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Be Vietnam Pro",system-ui,sans-serif;color:var(--ink);min-height:100vh;
+ background:repeating-linear-gradient(135deg,#dff4fb 0 26px,#d3eff8 26px 52px)}
+.hud-font,h1,h2,h3,b{font-family:"Chakra Petch","Be Vietnam Pro",sans-serif}
+svg.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.panel{background:#fff;border:3px solid var(--edge);border-radius:20px;box-shadow:0 6px 0 var(--edge);padding:20px 22px}
+/* top HUD */
+.top{background:var(--deep);color:#fff;border-bottom:4px solid #052a31}
+.top-in{max-width:1300px;margin:0 auto;padding:10px 24px;display:flex;align-items:center;gap:16px}
+.brand{display:flex;align-items:center;gap:8px;font-weight:800;font-size:20px}
+.brand img{width:38px}
+.lvl{display:flex;align-items:center;gap:10px;flex:1;max-width:420px}
+.hex{width:46px;height:50px;flex:none;display:grid;place-items:center;background:var(--sun);color:#3b2a00;font-family:"Chakra Petch";font-weight:700;font-size:20px;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+.xp{flex:1;min-width:0}
+.xp small{display:flex;justify-content:space-between;font-size:12px;color:#c7f0ea;font-weight:600}
+.xpbar{height:16px;border-radius:99px;background:#062a30;border:2px solid #1d6b75;overflow:hidden;position:relative;margin-top:3px}
+.xpbar i{display:block;height:100%;width:var(--w,61%);background:linear-gradient(180deg,#bef264,#65a30d);border-radius:99px;position:relative;overflow:hidden;transition:width 1.2s cubic-bezier(.2,.9,.3,1)}
+.xpbar i::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 30%,rgba(255,255,255,.7) 50%,transparent 70%);transform:translateX(-100%)}
+.fx .xpbar i::after{animation:sweep 2.4s ease-in-out infinite}
+@keyframes sweep{60%,100%{transform:translateX(100%)}}
+.res{display:flex;gap:8px}
+.res span{display:flex;align-items:center;gap:6px;background:#062a30;border:2px solid #1d6b75;border-radius:12px;padding:5px 10px;font-family:"Chakra Petch";font-weight:700;font-size:15px;white-space:nowrap}
+.fxbtn{font:inherit;font-weight:700;font-size:13px;border:2px solid #1d6b75;border-radius:12px;padding:7px 11px;background:#062a30;color:#fff;cursor:pointer;white-space:nowrap}
+.fxbtn[aria-pressed=true]{background:var(--sun);color:#3b2a00;border-color:#b45309}
+a:focus-visible,button:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.wrap{max-width:1300px;margin:0 auto;padding:18px 24px 50px;display:grid;grid-template-columns:200px minmax(0,1fr) 330px;gap:20px;align-items:start}
+nav{display:flex;flex-direction:column;gap:8px}
+nav a{display:flex;align-items:center;gap:10px;padding:11px 12px;border-radius:14px;text-decoration:none;color:var(--ink);font-weight:700;font-size:15px;background:#fff;border:3px solid var(--edge);box-shadow:0 4px 0 var(--edge);transition:transform .1s}
+nav a:hover{transform:translateY(-2px)}
+nav a:active{transform:translateY(3px);box-shadow:0 1px 0 var(--edge)}
+nav a[aria-current]{background:var(--teal);color:#fff}
+.quest{position:relative;overflow:hidden;background:linear-gradient(135deg,#0f766e,#0e7490);color:#fff;display:grid;grid-template-columns:minmax(0,1fr) 190px;gap:10px;align-items:center}
+.quest .tag{display:inline-block;background:var(--sun);color:#3b2a00;font-weight:800;font-size:12px;letter-spacing:.08em;border-radius:8px;padding:3px 8px;text-transform:uppercase}
+.quest h1{font-size:34px;line-height:1.1;margin:8px 0 2px}
+.quest .sub{color:#d5fbf4;font-weight:600}
+.quest h2{font-size:26px;margin-top:12px}
+.steps{display:flex;gap:6px;margin:10px 0 14px}
+.steps i{flex:1;height:12px;border-radius:4px;background:rgba(255,255,255,.22)}
+.steps i.on{background:var(--sun)}
+.steps i.now{background:#fde68a}
+.fx .steps i.now{animation:blink 1s steps(2) infinite}
+@keyframes blink{50%{background:rgba(255,255,255,.22)}}
+.btn{font:inherit;font-family:"Chakra Petch";font-weight:700;font-size:18px;border:3px solid #052a31;border-radius:14px;padding:10px 22px;cursor:pointer;margin:0 8px 6px 0;letter-spacing:.02em}
+.btn.p{background:var(--sun);color:#3b2a00;box-shadow:0 5px 0 #052a31}
+.btn.s{background:#fff;color:var(--ink);box-shadow:0 5px 0 #052a31}
+.btn:active{transform:translateY(4px);box-shadow:0 1px 0 #052a31}
+.quest img{width:100%}
+.fx .quest img{animation:bounce 1.8s ease-in-out infinite}
+@keyframes bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.mid{display:flex;flex-direction:column;gap:20px;min-width:0}
+h3{font-size:20px;margin-bottom:12px;display:flex;align-items:center;gap:8px}
+.levels{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.lv{display:block;text-decoration:none;color:var(--ink);border:3px solid var(--edge);border-radius:16px;box-shadow:0 4px 0 var(--edge);padding:12px 10px;text-align:center;background:var(--b);font-weight:700;transition:transform .12s}
+.lv:hover{transform:translateY(-4px) rotate(-1deg)}
+.lv .e{font-size:32px;display:block}
+.lv .st{display:block;color:#92400e;letter-spacing:2px;font-size:14px}
+.right{display:flex;flex-direction:column;gap:20px}
+.task{display:flex;align-items:center;gap:10px;padding:9px 10px;border:2px solid #cfe3e6;border-radius:12px;margin-bottom:8px;font-weight:600}
+.task .c{width:24px;height:24px;border-radius:6px;border:3px solid var(--edge);flex:none;display:grid;place-items:center;font-size:13px;color:#fff;font-weight:800}
+.task.ok{background:#ecfccb;border-color:#bef264}
+.task.ok .c{background:var(--lime);border-color:#3f6212;color:#1a2e05}
+.task.ok .t{text-decoration:line-through;color:var(--muted)}
+.task .x{margin-left:auto;font-family:"Chakra Petch";font-weight:700;color:#4d7c0f;white-space:nowrap;font-size:14px}
+.rk{display:flex;align-items:center;gap:10px;padding:9px 10px;border-radius:12px;margin-bottom:8px;font-weight:700;border:2px solid #cfe3e6}
+.rk .n{font-family:"Chakra Petch";font-size:20px;width:34px;height:34px;display:grid;place-items:center;border-radius:10px;border:3px solid var(--edge);flex:none}
+.rk small{margin-left:auto;font-family:"Chakra Petch";color:var(--muted);font-size:14px}
+.rk.me{background:#ccfbf1;border-color:var(--teal)}
+.combo{position:fixed;right:24px;top:90px;z-index:40;font-family:"Chakra Petch";font-weight:700;font-size:30px;color:#3b2a00;background:var(--sun);border:3px solid #052a31;border-radius:16px;padding:6px 16px;box-shadow:0 5px 0 #052a31;transform:scale(0) rotate(-8deg);pointer-events:none}
+.combo.show{transform:scale(1) rotate(-4deg);transition:transform .35s cubic-bezier(.3,1.8,.5,1)}
+.lvup{position:fixed;left:50%;top:30%;z-index:41;transform:translate(-50%,-50%) scale(.3);opacity:0;pointer-events:none;text-align:center;background:#fff;border:4px solid #052a31;border-radius:24px;box-shadow:0 8px 0 #052a31;padding:16px 28px}
+.lvup b{display:block;font-size:44px;color:var(--teal);line-height:1}
+.lvup.show{opacity:1;transform:translate(-50%,-50%) scale(1);transition:transform .5s cubic-bezier(.3,1.8,.5,1),opacity .2s}
+.lvup img{width:90px}
+@media (max-width:1150px){.wrap{grid-template-columns:minmax(0,1fr) 320px}nav{grid-column:1/-1;flex-direction:row;flex-wrap:wrap}nav a{flex:1}}
+@media (max-width:900px){
+ .wrap{grid-template-columns:1fr;padding-bottom:100px}
+ nav{position:fixed;left:6px;right:6px;bottom:6px;z-index:20;flex-wrap:nowrap;gap:3px;background:var(--deep);padding:5px;border-radius:16px;border:3px solid #052a31}
+ nav a{flex:1;min-width:0;flex-direction:column;gap:2px;padding:5px 0;font-size:10px;border-width:2px;box-shadow:0 2px 0 var(--edge);border-radius:10px;white-space:nowrap}
+ .res span{font-size:13px;padding:4px 8px}
+}
+@media (max-width:640px){
+ .top-in{flex-wrap:wrap;padding:10px 16px;gap:10px}
+ .brand span{display:none}
+ .lvl{order:3;flex-basis:100%;max-width:none}
+ .res{order:4}
+ .fxbtn{margin-left:auto}
+ .wrap{padding:14px 16px 100px;gap:16px}
+ .quest{grid-template-columns:1fr}
+ .quest img{width:120px;position:absolute;right:6px;top:6px;opacity:.95}
+ .quest h1{font-size:26px;padding-right:110px}
+ .levels{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .panel{padding:16px}
+ .combo{right:12px;top:auto;bottom:90px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+html:not(.fx) *{animation:none!important;transition:none!important}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></symbol>
+<symbol id="i-book" viewBox="0 0 24 24"><path d="M2 5c3-1 7-1 10 1 3-2 7-2 10-1v14c-3-1-7-1-10 1-3-2-7-2-10-1zM12 6v14"/></symbol>
+<symbol id="i-test" viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 3h6v3H9zM9 11h6M9 15h6M9 19h3"/></symbol>
+<symbol id="i-game" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="11" rx="5"/><path d="M7 11v3M5.5 12.5h3M15 12h.01M18 14h.01"/></symbol>
+<symbol id="i-dict" viewBox="0 0 24 24"><path d="M5 3h12a2 2 0 0 1 2 2v16H7a2 2 0 0 1-2-2zM5 17a2 2 0 0 1 2-2h12M9 7h6"/></symbol>
+<symbol id="i-tool" viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></symbol>
+<symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4.5-6 8-6s7 2 8 6"/></symbol>
+</defs></svg>
+<div class="top"><div class="top-in">
+  <div class="brand"><img src="../../public/logo-mark.png" alt=""><span>SmartStudy</span></div>
+  <div class="lvl">
+    <div class="hex" id="lvn" aria-label="Cấp 8">8</div>
+    <div class="xp"><small><span id="lvt">Cấp 8</span><span id="xpt">2.450 / 4.000 XP</span></small><div class="xpbar"><i id="xpi"></i></div></div>
+  </div>
+  <div class="res"><span>🔥 12 ngày</span><span>🪙 380 xu</span></div>
+  <button class="fxbtn" id="fx" aria-pressed="true">Hiệu ứng: Bật</button>
+</div></div>
+<div class="wrap">
+  <nav aria-label="Điều hướng chính">
+    <a href="#" aria-current="page"><svg class="i"><use href="#i-home"/></svg>Trang chủ</a>
+    <a href="#"><svg class="i"><use href="#i-book"/></svg>Bài học</a>
+    <a href="#"><svg class="i"><use href="#i-test"/></svg>Luyện đề</a>
+    <a href="#"><svg class="i"><use href="#i-game"/></svg>Trò chơi</a>
+    <a href="#"><svg class="i"><use href="#i-dict"/></svg>Từ điển</a>
+    <a href="#"><svg class="i"><use href="#i-tool"/></svg>Công cụ</a>
+    <a href="#"><svg class="i"><use href="#i-user"/></svg>Hồ sơ</a>
+  </nav>
+  <div class="mid">
+    <section class="panel quest">
+      <div>
+        <span class="tag">Nhiệm vụ chính</span>
+        <h1>Chào buổi sáng, Minh Anh!</h1>
+        <div class="sub">Góc học tập · Toán 7</div>
+        <h2>Số hữu tỉ</h2>
+        <div class="steps" aria-label="Bài 3 trên 8"><i class="on"></i><i class="on"></i><i class="now"></i><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="sub" style="margin:-6px 0 12px">Bài 3 trên 8 · thưởng +30 XP</div>
+        <button class="btn p" id="go">Học tiếp</button><button class="btn s">Luyện tập</button>
+      </div>
+      <img src="../../public/mascots/whale/great.webp" alt="Cá voi Sami cổ vũ">
+    </section>
+    <section class="panel">
+      <h3>Chọn màn chơi · Môn học</h3>
+      <div class="levels">
+        <a class="lv" href="#" style="--b:#ccfbf1"><span class="e">📐</span>Toán<span class="st">★★★</span></a>
+        <a class="lv" href="#" style="--b:#fef3c7"><span class="e">📖</span>Ngữ văn<span class="st">★★☆</span></a>
+        <a class="lv" href="#" style="--b:#e0f2fe"><span class="e">💬</span>Tiếng Anh<span class="st">★★★</span></a>
+        <a class="lv" href="#" style="--b:#dcfce7"><span class="e">🔬</span>Khoa học tự nhiên<span class="st">★☆☆</span></a>
+        <a class="lv" href="#" style="--b:#ffedd5"><span class="e">🌏</span>Lịch sử và Địa lí<span class="st">★★☆</span></a>
+        <a class="lv" href="#" style="--b:#cffafe"><span class="e">💻</span>Tin học<span class="st">★★★</span></a>
+      </div>
+    </section>
+  </div>
+  <div class="right">
+    <section class="panel">
+      <h3>Kế hoạch hôm nay</h3>
+      <div class="task ok"><span class="c">✓</span><span class="t">Học bài 3: Số hữu tỉ</span><span class="x">+30 XP</span></div>
+      <div class="task ok"><span class="c">✓</span><span class="t">Luyện 10 câu Tiếng Anh</span><span class="x">+20 XP</span></div>
+      <div class="task"><span class="c"></span><span class="t">Ôn 15 từ mới</span><span class="x">+15 XP</span></div>
+      <div class="task"><span class="c"></span><span class="t">Chơi 1 ván Đố vui</span><span class="x">+10 XP</span></div>
+    </section>
+    <section class="panel">
+      <h3>Bảng xếp hạng lớp</h3>
+      <div class="rk"><span class="n" style="background:#fde047">1</span>Gia Bảo<small>2.980 XP</small></div>
+      <div class="rk me"><span class="n" style="background:#e2e8f0">2</span>Minh Anh<small>2.450 XP</small></div>
+      <div class="rk"><span class="n" style="background:#fdba74">3</span>Thu Hà<small>2.310 XP</small></div>
+    </section>
+  </div>
+</div>
+<div class="combo" id="combo" aria-hidden="true">COMBO x3</div>
+<div class="lvup" id="lvup" role="status" aria-live="polite"><img src="../../public/mascots/whale/great.webp" alt=""><b>LÊN CẤP!</b>Bạn đã lên Cấp 9</div>
+<script>
+const R=document.documentElement,fxb=document.getElementById('fx');
+const fx=()=>R.classList.contains('fx');
+function setFx(on){R.classList.toggle('fx',on);fxb.setAttribute('aria-pressed',on);fxb.textContent='Hiệu ứng: '+(on?'Bật':'Tắt')}
+fxb.onclick=()=>setFx(!fx());
+setFx(!matchMedia('(prefers-reduced-motion: reduce)').matches);
+const xpi=document.getElementById('xpi'),combo=document.getElementById('combo'),lvup=document.getElementById('lvup');
+// fill animation on load: start empty, grow to current XP
+xpi.style.width='0%';requestAnimationFrame(()=>requestAnimationFrame(()=>xpi.style.width='61%'));
+let hits=0;
+document.getElementById('go').addEventListener('click',()=>{
+  hits++;combo.textContent='COMBO x'+(hits+2);combo.classList.remove('show');void combo.offsetWidth;combo.classList.add('show');
+  setTimeout(()=>combo.classList.remove('show'),1300);
+  xpi.style.width='100%';
+  setTimeout(()=>{lvup.classList.add('show');document.getElementById('lvn').textContent='9';document.getElementById('lvt').textContent='Cấp 9';document.getElementById('xpt').textContent='2.480 / 5.000 XP';xpi.style.transition='none';xpi.style.width='0%';
+    requestAnimationFrame(()=>{xpi.style.transition='';xpi.style.width='50%'})},fx()?1200:0);
+  setTimeout(()=>lvup.classList.remove('show'),fx()?3200:2000);
+});
+</script>
+</body>
+</html>

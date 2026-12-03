@@ -1,0 +1,3 @@
+SmartStudy 1.6.39
+
+Bỏ ký hiệu tay qua camera khỏi chế độ hỗ trợ; thẻ Chế độ hỗ trợ hiện 4 biểu tượng: báo bằng hình, rung thông báo, ra lệnh bằng giọng, không tính giờ.

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Policies the study-lock device admin may use. Only effective after the owner sets SmartStudy as
+     Device Owner over ADB on purpose (see StudyDeviceAdminReceiver). -->
+<device-admin xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-policies>
+        <force-lock />
+        <disable-keyguard-features />
+    </uses-policies>
+</device-admin>

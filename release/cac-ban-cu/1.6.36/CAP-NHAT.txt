@@ -1,0 +1,3 @@
+SmartStudy 1.6.36
+
+Chế độ tối: màn đăng nhập và chọn chế độ tự chuyển nền, nút, nhãn và khung linh thú sang màu tối.

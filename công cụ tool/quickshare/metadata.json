@@ -1,0 +1,6 @@
+{
+  "name": "QuickShare",
+  "description": "Chia sẻ nhanh đoạn văn bản, ghi chú và danh sách link tài liệu giữa các thiết bị bằng mã ngắn hoặc mã QR.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

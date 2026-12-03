@@ -1,0 +1,6 @@
+{
+  "name": "EssayChecker",
+  "description": "Công cụ giúp học sinh tự rà soát bài viết, đoạn văn và dàn ý: đếm số liệu trực tiếp, đối chiếu từ khóa mục tiêu, phát hiện lặp từ, câu dài và lỗi dấu câu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

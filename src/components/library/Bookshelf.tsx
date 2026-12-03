@@ -1,0 +1,275 @@
+import { useEffect, useLayoutEffect, useRef, useState, type CSSProperties } from "react";
+import type { Lesson } from "../../types";
+import { SUBJECT_DEFINITIONS, detectLessonSubject } from "../LessonLibraryFilterBar";
+import { getMascotComponent } from "../CustomMascots";
+import { effectsAllowed } from "../../lib/effects";
+
+// Lesson library as a bookshelf (Task 21): one shelf per subject, one spine per lesson; CSS: .ss-shelf* / .ss-book* / .ss-fly* in src/index.css.
+// Spine colours: soft pastel with dark text (all ≥ 7:1).
+const SPINE: Record<string, [string, string]> = {
+  math: ["#99e6d8", "#134e4a"],
+  english: ["#a7e3b5", "#14532d"],
+  literature: ["#f9c49a", "#7c2d12"],
+  science: ["#a5e4ee", "#164e63"],
+  social: ["#f6d58a", "#713f12"],
+  informatics: ["#c9dba6", "#365314"],
+  civic: ["#f5b3bf", "#881337"],
+  other: ["#d6dcd9", "#1f2937"],
+};
+
+export interface BookPreview {
+  headings: string[];
+  cleanParagraphs: string[];
+  readingMinutes: number;
+  difficulty: { label: string };
+  contentType: { type: string; icon: string };
+}
+
+interface Props {
+  lessons: Lesson[];
+  getPreview: (lesson: Lesson) => BookPreview;
+  sharedBadges: Record<string, string>;
+  onOpen: (lesson: Lesson) => void;
+  onTogglePin: (id: string) => void;
+  onToggleComplete: (id: string) => void;
+  onShare: (lesson: Lesson) => void;
+  onRename: (lesson: Lesson) => void;
+  onDelete: (lesson: Lesson) => void;
+  onCreate: () => void;
+  /** loads the reader chunk so it is ready when the flight ends (no spinner flash) */
+  preload: () => Promise<unknown>;
+}
+
+// shelf ornaments, one per subject group (aria-hidden, not focusable)
+const DECOR = [
+  <svg key="plant" viewBox="0 0 48 60" width="40" height="50"><ellipse cx="16" cy="22" rx="7" ry="14" fill="#14b8a6" transform="rotate(-25 16 22)" /><ellipse cx="32" cy="22" rx="7" ry="14" fill="#0d9488" transform="rotate(25 32 22)" /><ellipse cx="24" cy="16" rx="6" ry="15" fill="#2dd4bf" /><path d="M10 36h28l-4 22H14z" fill="#fbbf24" /><rect x="8" y="34" width="32" height="6" rx="2" fill="#f59e0b" /></svg>,
+  <svg key="globe" viewBox="0 0 48 60" width="40" height="50"><circle cx="24" cy="24" r="17" fill="#99e6d8" stroke="#0f766e" strokeWidth="2.5" /><path d="M7 24h34M24 7c-8 9-8 25 0 34M24 7c8 9 8 25 0 34" fill="none" stroke="#0f766e" strokeWidth="1.8" /><path d="M24 41v9M14 56h20" stroke="#134e4a" strokeWidth="4" strokeLinecap="round" /></svg>,
+  <svg key="stack" viewBox="0 0 56 40" width="50" height="36"><rect x="4" y="28" width="48" height="10" rx="2" fill="#0f766e" /><rect x="8" y="17" width="42" height="10" rx="2" fill="#fbbf24" /><rect x="6" y="6" width="40" height="10" rx="2" fill="#99e6d8" /><path d="M10 33h36M13 22h32M11 11h30" stroke="#fff" strokeOpacity=".55" strokeWidth="1.5" /></svg>,
+  <svg key="trophy" viewBox="0 0 48 60" width="38" height="48"><path d="M14 8h20v12a10 10 0 0 1-20 0z" fill="#fbbf24" /><path d="M14 12H7a7 7 0 0 0 8 10M34 12h7a7 7 0 0 1-8 10" fill="none" stroke="#f59e0b" strokeWidth="3" /><rect x="21" y="30" width="6" height="12" fill="#f59e0b" /><rect x="12" y="42" width="24" height="12" rx="2" fill="#134e4a" /><rect x="17" y="46" width="14" height="4" rx="1" fill="#fbbf24" /></svg>,
+];
+
+// Three.js flight (lazy chunk, prefetched on shelf mount); the CSS-3D playOpen below is the fallback
+type Fly3d = typeof import("./bookFly3d");
+let fly3d: Fly3d | null = null;
+const loadFly3d = () => import("./bookFly3d").then((m) => (fly3d = m));
+const lowEnd = () => (navigator.hardwareConcurrency || 8) <= 4 || ((navigator as Navigator & { deviceMemory?: number }).deviceMemory ?? 8) <= 4;
+const gradeOf = (l: Lesson) => (l.grade?.startsWith("Lớp") ? l.grade : `Lớp ${l.grade || "6"}`);
+
+const hash = (s: string) => [...s].reduce((h, c) => (h * 31 + c.charCodeAt(0)) | 0, 7) >>> 0;
+
+/** Fly the book out of the shelf, open its cover, flash, then hand over to the reader (~900ms, transform/opacity only). */
+function playOpen(from: HTMLElement, lesson: Lesson, colors: [string, string], icon: string, done: () => void) {
+  const r = from.getBoundingClientRect();
+  const W = Math.min(innerWidth * 0.62, 280), H = W * 1.35;
+  const left = (innerWidth - W) / 2, top = (innerHeight - H) / 2;
+  const fly = document.createElement("div");
+  fly.className = "ss-fly";
+  fly.setAttribute("aria-hidden", "true");
+  const grade = gradeOf(lesson);
+  fly.innerHTML = `<div class="ss-fly-book" style="left:${left}px;top:${top}px;width:${W}px;height:${H}px;--bg:${colors[0]};color:${colors[1]}"><div class="ss-fly-back ss-cover"></div><div class="ss-fly-page"><i></i><i></i><i></i><i></i><i></i><span class="ss-fly-edge"></span></div><div class="ss-fly-cover"><div class="ss-fly-front ss-cover"><span class="ss-cover-icon"></span><b class="ss-cover-label"></b><small class="ss-cover-foot"></small></div><div class="ss-fly-inside"></div></div></div><div class="ss-fly-flash"></div>`;
+  (fly.querySelector(".ss-cover-icon") as HTMLElement).textContent = icon;
+  (fly.querySelector(".ss-cover-label") as HTMLElement).textContent = lesson.title;
+  (fly.querySelector(".ss-cover-foot") as HTMLElement).textContent = `SmartStudy · ${grade}`;
+  document.body.appendChild(fly);
+  from.style.visibility = "hidden";
+  const book = fly.querySelector(".ss-fly-book") as HTMLElement;
+  const dx = r.left - left, dy = r.top - top, sx = r.width / W, sy = r.height / H;
+  const ease = "cubic-bezier(.2,.8,.2,1)";
+  book.animate([
+    { transform: `translate(${dx}px,${dy}px) scale(${sx},${sy}) rotateY(70deg)` },
+    { transform: `translate(${dx}px,${dy - 28}px) scale(${sx},${sy}) rotateY(70deg)`, offset: 0.25 },
+    { transform: "rotateX(6deg) rotateY(-10deg)" },
+  ], { duration: 420, easing: ease, fill: "both" });
+  (fly.querySelector(".ss-fly-cover") as HTMLElement).animate([{ transform: "translateZ(1px) rotateY(0)" }, { transform: "translateZ(1px) rotateY(-160deg)" }], { delay: 400, duration: 320, easing: ease, fill: "both" });
+  (fly.querySelector(".ss-fly-flash") as HTMLElement).animate([{ opacity: 0, transform: "scale(.6)" }, { opacity: 1, transform: "scale(1)", offset: 0.4 }, { opacity: 0, transform: "scale(1.4)" }], { delay: 600, duration: 260, fill: "both" });
+  setTimeout(() => {
+    from.style.visibility = "";
+    done();
+    fly.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 180, fill: "forwards" }).onfinish = () => fly.remove();
+  }, 720);
+}
+
+export default function Bookshelf({ lessons, getPreview, sharedBadges, onOpen, onTogglePin, onToggleComplete, onShare, onRename, onDelete, onCreate, preload }: Props) {
+  const [menu, setMenu] = useState<{ id: string; x: number; y: number } | null>(null);
+  const busy = useRef(false);
+  const panel = useRef<HTMLDivElement>(null);
+
+  const levels = useRef<HTMLDivElement>(null);
+  const press = useRef<{ timer: number; fired: boolean }>({ timer: 0, fired: false });
+
+  useEffect(() => {
+    void preload().catch(() => {});
+    if (effectsAllowed() && !lowEnd()) void loadFly3d().catch(() => {});
+  }, [preload]);
+
+  // mark the first group of each wrapped shelf level so it gets no bookend against the cabinet side
+  useLayoutEffect(() => {
+    const box = levels.current;
+    if (!box) return;
+    const mark = () => {
+      let top = NaN;
+      for (const el of Array.from(box.children) as HTMLElement[]) { el.toggleAttribute("data-row-first", el.offsetTop !== top); top = el.offsetTop; }
+    };
+    mark();
+    const ro = new ResizeObserver(mark);
+    ro.observe(box);
+    return () => ro.disconnect();
+  }, [lessons]);
+
+  useEffect(() => {
+    if (!menu) return;
+    const close = (e: Event) => { if (!(e.target instanceof Element && e.target.closest(".ss-book-menu,.ss-book-more"))) setMenu(null); };
+    const esc = (e: KeyboardEvent) => { if (e.key === "Escape") setMenu(null); };
+    panel.current?.querySelector("button")?.focus();
+    document.addEventListener("pointerdown", close);
+    document.addEventListener("scroll", close, true);
+    document.addEventListener("keydown", esc);
+    addEventListener("resize", close);
+    return () => { document.removeEventListener("pointerdown", close); document.removeEventListener("scroll", close, true); document.removeEventListener("keydown", esc); removeEventListener("resize", close); };
+  }, [menu]);
+
+  const subjectOf = (l: Lesson) => SUBJECT_DEFINITIONS.find((s) => s.id === detectLessonSubject(l));
+  const open = (l: Lesson, el: HTMLElement) => {
+    if (busy.current) return;
+    const sub = detectLessonSubject(l);
+    if (!effectsAllowed()) return onOpen(l);
+    busy.current = true;
+    const ready = preload().catch(() => {});
+    const colors = SPINE[sub] || SPINE.other, icon = subjectOf(l)?.icon || "📖";
+    // html.ss-flying turns off the app's root view-transition cross-fade (index.css, Task 24): the reader appears under the
+    // still-opaque flying book, which then fades out over it, so there is no white dip between the two snapshots
+    const root = document.documentElement;
+    root.classList.add("ss-flying");
+    const done = () => void ready.then(() => { busy.current = false; onOpen(l); setTimeout(() => root.classList.remove("ss-flying"), 600); });
+    if (fly3d && !lowEnd() && fly3d.playOpen3d(el.getBoundingClientRect(), { title: l.title, grade: gradeOf(l), icon, bg: colors[0], fg: colors[1] }, done)) return;
+    playOpen(el, l, colors, icon, done);
+  };
+  const shelf = useRef<HTMLDivElement>(null);
+  // menu is absolute inside the shelf (a transformed page ancestor would break position: fixed)
+  /** open the menu at a viewport point (toggle: the ⋯ button closes it on a second press) */
+  const openMenu = (id: string, px: number, py: number, toggle = false) => {
+    const s = shelf.current!.getBoundingClientRect();
+    setMenu((m) => (toggle && m?.id === id ? null : { id, x: Math.max(0, Math.min(px - s.left, s.width - 288)), y: py - s.top + 6 }));
+  };
+  const atFoot = (el: HTMLElement): [number, number] => { const r = el.getBoundingClientRect(); return [r.left, r.bottom]; };
+
+  if (lessons.length === 0) {
+    return (
+      <div className="ss-shelf ss-shelf-empty"><div className="ss-shelf-levels flex-col">
+        <div className="ss-shelf-tier"><div className="ss-shelf-row justify-center items-end">{getMascotComponent(0, 96)}</div><div className="ss-shelf-board" /></div>
+        <div className="text-center space-y-3 py-4">
+          <p className="ss-shelf-empty-t font-bold text-base">Tủ sách còn trống</p>
+          <p className="ss-shelf-empty-s text-sm">Tạo bài học đầu tiên, cuốn sách của bạn sẽ được xếp lên đây.</p>
+          <button type="button" onClick={onCreate} className="ss-press min-h-11 px-5 rounded-[14px] bg-[#0f766e] text-white font-bold text-sm shadow-[0_5px_0_#134e4a] cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FBBF24]">
+            Tạo bài học mới
+          </button>
+        </div>
+      </div></div>
+    );
+  }
+
+  const groups = SUBJECT_DEFINITIONS.filter((s) => s.id !== "all")
+    .map((s) => ({ s, books: lessons.filter((l) => detectLessonSubject(l) === s.id) }))
+    .filter((g) => g.books.length);
+  const known = new Set(groups.flatMap((g) => g.books.map((b) => b.id)));
+  const rest = lessons.filter((l) => !known.has(l.id));
+  const tiers = [...groups.map((g) => ({ key: g.s.id, label: `${g.s.icon} ${g.s.name}`, books: g.books })), ...(rest.length ? [{ key: "other", label: "📚 Khác", books: rest }] : [])];
+  const cur = menu && lessons.find((l) => l.id === menu.id);
+  const prev = cur ? getPreview(cur) : null;
+
+  return (
+    <div ref={shelf} className="ss-shelf" aria-label="Tủ sách bài học">
+      <div ref={levels} className="ss-shelf-levels">
+      {tiers.map((t, ti) => (
+        <section key={t.key} className="ss-shelf-tier" style={{ "--n": t.books.length } as CSSProperties} aria-label={`Ngăn ${t.label}`}>
+          <div className="ss-shelf-plate">{t.label} <span>· {t.books.length} cuốn</span></div>
+          <ul className="ss-shelf-row">
+            {t.books.map((l) => {
+              const sub = detectLessonSubject(l);
+              const [bg, fg] = SPINE[sub] || SPINE.other;
+              const h = hash(l.id);
+              const icon = subjectOf(l)?.icon || "📖";
+              const w = Math.min(82, 58 + Math.round(Math.log10((l.content || "").length + 10) * 4));
+              return (
+                <li key={l.id} className="ss-book-slot">
+                  <button
+                    type="button"
+                    className="ss-book"
+                    style={{ "--bg": bg, "--fg": fg, "--w": `${w}px`, "--h": `${192 + (h % 4) * 12}px`, "--lean": h % 5 === 0 ? `${h % 2 ? 4 : -4}deg` : "0deg" } as CSSProperties}
+                    aria-label={`Mở bài: ${l.title}`}
+                    aria-keyshortcuts="Shift+F10"
+                    title={l.title}
+                    onClick={(e) => { if (press.current.fired) { press.current.fired = false; return; } open(l, e.currentTarget); }}
+                    onContextMenu={(e) => { e.preventDefault(); if (e.clientX || e.clientY) openMenu(l.id, e.clientX, e.clientY); else openMenu(l.id, ...atFoot(e.currentTarget)); }}
+                    onKeyDown={(e) => { if ((e.shiftKey && e.key === "F10") || e.key === "ContextMenu") { e.preventDefault(); openMenu(l.id, ...atFoot(e.currentTarget)); } }}
+                    onPointerDown={(e) => {
+                      if (e.pointerType === "mouse") return;
+                      const { clientX: x, clientY: y } = e;
+                      press.current.fired = false;
+                      press.current.timer = window.setTimeout(() => { press.current.fired = true; openMenu(l.id, x, y); }, 500);
+                    }}
+                    onPointerUp={() => clearTimeout(press.current.timer)}
+                    onPointerLeave={() => clearTimeout(press.current.timer)}
+                    onPointerCancel={() => clearTimeout(press.current.timer)}
+                  >
+                    <span className="ss-b3-shadow" />
+                    <span className="ss-b3">
+                      <span className="ss-b3-top" />
+                      <span className="ss-b3-side ss-cover"><span className="ss-cover-icon" style={{ fontSize: 22, top: 16, display: "block", textAlign: "center" }}>{icon}</span></span>
+                      <span className="ss-b3-spine">
+                        <span className="ss-spine-icon" aria-hidden="true">{icon}</span>
+                        <span className="ss-book-title">{l.title}</span>
+                        <span className="ss-spine-grade">{gradeOf(l).replace("Lớp ", "L")}</span>
+                        {l.completed && <span className="ss-book-done" aria-hidden="true">✓</span>}
+                        {l.pinned && <span className="ss-book-mark" aria-hidden="true" />}
+                      </span>
+                    </span>
+                  </button>
+                  <button
+                    type="button"
+                    className="ss-book-more"
+                    aria-label={`Tùy chọn bài: ${l.title}`}
+                    aria-haspopup="menu"
+                    aria-expanded={menu?.id === l.id}
+                    onClick={(e) => openMenu(l.id, ...atFoot(e.currentTarget), true)}
+                  >
+                    ⋯
+                  </button>
+                </li>
+              );
+            })}
+            <li className="ss-deco" aria-hidden="true">{DECOR[ti % DECOR.length]}</li>
+          </ul>
+          <div className="ss-shelf-board" />
+        </section>
+      ))}
+      </div>
+
+      {cur && prev && menu && (
+        <div ref={panel} role="menu" aria-label={`Tùy chọn: ${cur.title}`} className="ss-book-menu" style={{ left: menu.x, top: menu.y }}>
+          <p className="font-bold text-sm leading-snug line-clamp-2">{cur.title}</p>
+          <p className="ss-book-menu-meta">
+            {cur.grade?.startsWith("Lớp") ? cur.grade : `Lớp ${cur.grade || "6"}`} · {prev.contentType.icon} {prev.contentType.type} · {prev.difficulty.label} · ~{prev.readingMinutes} phút
+            {sharedBadges[cur.id] && <> · 🔗 #{sharedBadges[cur.id]}</>}
+          </p>
+          <p className="ss-book-menu-sum line-clamp-3">{cur.notes || cur.topic || prev.cleanParagraphs[0] || "Chưa có tóm tắt."}</p>
+          {prev.headings.length > 0 && <p className="ss-book-menu-meta line-clamp-2">Mục: {prev.headings.join(" · ")}</p>}
+          <div className="ss-book-menu-acts">
+            {[
+              ["📖 Mở bài đọc", () => onOpen(cur)],
+              [cur.pinned ? "🔖 Bỏ lưu Bookmark" : "🔖 Lưu vào Bookmarks", () => onTogglePin(cur.id)],
+              [cur.completed ? "↺ Bỏ đánh dấu đã học" : "✓ Đánh dấu đã học", () => onToggleComplete(cur.id)],
+              ["✏️ Đổi tên bài", () => onRename(cur)],
+              ["🔗 Tạo link chia sẻ", () => onShare(cur)],
+              ["🗑️ Xóa bài học", () => onDelete(cur)],
+            ].map(([label, fn], i) => (
+              <button key={i} type="button" role="menuitem" className={i === 5 ? "is-danger" : ""} onClick={() => { setMenu(null); (fn as () => void)(); }}>
+                {label as string}
+              </button>
+            ))}
+          </div>
+        </div>
+      )}
+    </div>
+  );
+}

@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mẫu 08 · Thẻ xếp chồng</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#123f3b;--muted:#456b67;--teal:#0f766e;--sun:#fcd34d;--sky:#bae6fd;--mint:#ccfbf1;--bg:#f6fbf9}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Quicksand,system-ui,sans-serif;font-weight:600;color:var(--ink);min-height:100vh;background:#dff3ee;display:flex;align-items:center;justify-content:center;gap:80px;padding:30px}
+svg.i{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.pitch{max-width:360px}
+.pitch img{width:64px}
+.pitch h2{font-size:40px;line-height:1.1;margin:14px 0 12px}
+.pitch p{color:var(--muted);font-size:17px;line-height:1.55}
+.pitch ul{margin-top:18px;list-style:none}
+.pitch li{padding:6px 0;color:var(--ink)}
+.pitch li::before{content:"●";color:var(--teal);margin-right:10px}
+.phone{width:390px;height:820px;border-radius:52px;background:#0d1f1d;padding:12px;box-shadow:0 40px 80px -30px rgba(13,31,29,.55);flex:none}
+.screen{width:100%;height:100%;border-radius:42px;background:var(--bg);overflow:hidden;position:relative;display:flex;flex-direction:column}
+.status{display:flex;justify-content:space-between;padding:14px 26px 4px;font-size:14px;font-weight:700}
+.scroll{flex:1;overflow-y:auto;padding:6px 18px 20px;scrollbar-width:none}
+.hdr{display:flex;align-items:center;gap:12px;margin:8px 0 16px}
+.hdr .av{width:44px;height:44px;border-radius:50%;background:var(--sun);display:grid;place-items:center;font-weight:700}
+.hdr h1{font-size:17px;line-height:1.2}
+.hdr p{font-size:13px;color:var(--muted)}
+.hdr .bell{margin-left:auto;width:40px;height:40px;border-radius:14px;background:#fff;display:grid;place-items:center;box-shadow:0 2px 8px rgba(18,63,59,.08)}
+.stack{position:relative;height:250px;margin:30px 4px 18px}
+.card{position:absolute;inset:0;border-radius:28px;padding:20px;transform-origin:50% 0;transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+.card.c3{background:var(--sky);transform:translateY(-26px) scale(.86)}
+.card.c2{background:var(--mint);transform:translateY(-13px) scale(.93)}
+.card.c1{background:var(--teal);color:#fff;box-shadow:0 18px 30px -16px rgba(15,118,110,.8);overflow:hidden}
+.stack:hover .c3{transform:translateY(-30px) scale(.86) rotate(-3deg)}
+.stack:hover .c2{transform:translateY(-16px) scale(.93) rotate(2deg)}
+.c1 .tag{font-size:13px;opacity:.95}
+.c1 h2{font-size:28px;margin:6px 0 2px}
+.c1 .sub{font-size:14px;opacity:.95}
+.c1 img{position:absolute;right:-14px;bottom:56px;width:118px}
+.c1 .pb{height:8px;background:rgba(255,255,255,.25);border-radius:99px;margin:16px 0 6px;width:58%;overflow:hidden}.c1 .pb i{display:block;height:100%;width:38%;background:var(--sun)}
+.c1 .pct{font-size:13px}
+.c1 .btns{position:absolute;left:20px;right:20px;bottom:18px;display:flex;gap:10px}
+.btn{flex:1;font:inherit;font-weight:700;font-size:15px;border:0;border-radius:16px;padding:12px;cursor:pointer;transition:transform .1s}
+.btn:active{transform:scale(.95)}
+.btn.y{background:var(--sun);color:#3d2c00}.btn.w{background:rgba(255,255,255,.18);color:#fff;border:1.5px solid rgba(255,255,255,.55)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:18px}
+.st{background:#fff;border-radius:18px;padding:10px 4px;text-align:center;box-shadow:0 2px 8px rgba(18,63,59,.06)}
+.st .e{font-size:20px}.st b{display:block;font-size:15px}.st span{font-size:11px;color:var(--muted)}
+h3{font-size:17px;margin:4px 0 10px;display:flex;justify-content:space-between}
+h3 a{font-size:13px;color:var(--teal);text-decoration:none}
+.subs{display:flex;gap:10px;overflow-x:auto;padding-bottom:6px;margin:0 -18px 14px;padding-left:18px;padding-right:18px;scrollbar-width:none;scroll-snap-type:x mandatory;scroll-padding-left:18px}
+.sb{flex:none;width:104px;height:112px;border-radius:22px;padding:12px;display:flex;flex-direction:column;justify-content:space-between;font-size:14px;line-height:1.2;scroll-snap-align:start;cursor:pointer;transition:transform .15s}
+.sb:active{transform:scale(.95)}
+.sb .e{font-size:26px}
+.list{background:#fff;border-radius:22px;padding:6px 14px;margin-bottom:16px;box-shadow:0 2px 8px rgba(18,63,59,.06)}
+.it{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid #e3f1ee;font-size:14px}
+.it:last-child{border:0}
+.ck{width:24px;height:24px;border-radius:8px;border:2px solid #9cc9c2;display:grid;place-items:center;color:#fff;font-size:13px;flex:none}
+.ok .ck{background:var(--teal);border-color:var(--teal)}.ok .t{text-decoration:line-through;color:var(--muted)}
+.xp{margin-left:auto;font-size:12px;background:#fef3c7;color:#713f12;padding:3px 8px;border-radius:99px;white-space:nowrap}
+.rn{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-size:13px;font-weight:700;flex:none}
+.it.me{background:var(--mint);margin:0 -14px;padding:10px 14px}
+.tabs{display:flex;background:#fff;border-top:1px solid #e3f1ee;padding:8px 6px 18px}
+.tabs a{flex:1;min-width:0;display:flex;flex-direction:column;align-items:center;gap:2px;font-size:9.5px;color:var(--muted);text-decoration:none;white-space:nowrap;padding:4px 0;border-radius:12px}
+.tabs a[aria-current]{color:var(--teal)}
+.tabs svg{border-radius:10px;padding:3px;width:30px;height:28px}.tabs a[aria-current] svg{background:var(--mint)}
+@media (max-width:900px){.pitch{display:none}body{padding:0;gap:0;display:block}}
+@media (max-width:500px){.phone{width:100%;height:100vh;border-radius:0;padding:0;box-shadow:none}.screen{border-radius:0}.status{display:none}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></symbol>
+<symbol id="i-book" viewBox="0 0 24 24"><path d="M2 5c3-1 7-1 10 1 3-2 7-2 10-1v14c-3-1-7-1-10 1-3-2-7-2-10-1zM12 6v14"/></symbol>
+<symbol id="i-test" viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 3h6v3H9zM9 11h6M9 15h6M9 19h3"/></symbol>
+<symbol id="i-game" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="11" rx="5"/><path d="M7 11v3M5.5 12.5h3M15 12h.01M18 14h.01"/></symbol>
+<symbol id="i-dict" viewBox="0 0 24 24"><path d="M5 3h12a2 2 0 0 1 2 2v16H7a2 2 0 0 1-2-2zM5 17a2 2 0 0 1 2-2h12M9 7h6"/></symbol>
+<symbol id="i-tool" viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></symbol>
+<symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4.5-6 8-6s7 2 8 6"/></symbol>
+<symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9M10 21h4"/></symbol>
+</defs></svg>
+<div class="pitch">
+  <img src="../../public/logo-mark.png" alt="">
+  <h2>Ưu tiên điện thoại, mọi thứ trong tầm ngón cái</h2>
+  <p>Thẻ bài đang học nằm trên cùng một chồng thẻ, vuốt để xem bài kế tiếp. Môn học cuộn ngang, thanh điều hướng luôn ở đáy màn hình.</p>
+  <ul><li>Nút lớn, dễ bấm bằng một tay</li><li>Màu vàng nắng làm điểm nhấn</li><li>Hợp với Android và máy tính bảng</li></ul>
+</div>
+<div class="phone">
+ <div class="screen">
+  <div class="status"><span>9:41</span><span>●●● 5G 🔋</span></div>
+  <div class="scroll">
+    <div class="hdr"><div class="av">MA</div><div><h1>Chào buổi sáng, Minh Anh!</h1><p>SmartStudy · Lớp 7A</p></div><div class="bell" aria-label="Thông báo"><svg class="i"><use href="#i-bell"/></svg></div></div>
+    <div class="stack">
+      <div class="card c3"></div>
+      <div class="card c2"></div>
+      <div class="card c1">
+        <div class="tag">Góc học tập · Toán 7</div>
+        <h2>Số hữu tỉ</h2>
+        <div class="sub">Bài 3 trên 8</div>
+        <div class="pb"><i></i></div><div class="pct">Đã xong 38%</div>
+        <img src="../../public/mascots/whale/hello.webp" alt="">
+        <div class="btns"><button class="btn y">Học tiếp</button><button class="btn w">Luyện tập</button></div>
+      </div>
+    </div>
+    <div class="stats">
+      <div class="st"><div class="e">🔥</div><b>12 ngày</b><span>Chuỗi</span></div>
+      <div class="st"><div class="e">⭐</div><b>2.450</b><span>XP</span></div>
+      <div class="st"><div class="e">🪙</div><b>380</b><span>xu</span></div>
+      <div class="st"><div class="e">🏅</div><b>Cấp 8</b><span>Cấp độ</span></div>
+    </div>
+    <h3>Môn học <a href="#">Tất cả</a></h3>
+    <div class="subs">
+      <div class="sb" style="background:#ccfbf1"><span class="e">📐</span>Toán</div>
+      <div class="sb" style="background:#fef3c7"><span class="e">📖</span>Ngữ văn</div>
+      <div class="sb" style="background:#e0f2fe"><span class="e">💬</span>Tiếng Anh</div>
+      <div class="sb" style="background:#dcfce7"><span class="e">🔬</span>Khoa học tự nhiên</div>
+      <div class="sb" style="background:#ffedd5"><span class="e">🌏</span>Lịch sử và Địa lí</div>
+      <div class="sb" style="background:#cffafe"><span class="e">💻</span>Tin học</div>
+    </div>
+    <h3>Kế hoạch hôm nay <a href="#">2/4</a></h3>
+    <div class="list">
+      <div class="it ok"><span class="ck">✓</span><span class="t">Học bài 3: Số hữu tỉ</span><span class="xp">+30 XP</span></div>
+      <div class="it ok"><span class="ck">✓</span><span class="t">Luyện 10 câu Tiếng Anh</span><span class="xp">+20 XP</span></div>
+      <div class="it"><span class="ck"></span><span class="t">Ôn 15 từ mới</span><span class="xp">+15 XP</span></div>
+      <div class="it"><span class="ck"></span><span class="t">Chơi 1 ván Đố vui</span><span class="xp">+10 XP</span></div>
+    </div>
+    <h3>Bảng xếp hạng lớp <a href="#">7A</a></h3>
+    <div class="list">
+      <div class="it"><span class="rn" style="background:#fde68a">1</span>Gia Bảo<span class="xp" style="background:none;color:var(--muted)">2.980 XP</span></div>
+      <div class="it me"><span class="rn" style="background:#fff">2</span>Minh Anh (bạn)<span class="xp" style="background:none;color:var(--teal)">2.450 XP</span></div>
+      <div class="it"><span class="rn" style="background:#fed7aa">3</span>Thu Hà<span class="xp" style="background:none;color:var(--muted)">2.310 XP</span></div>
+    </div>
+  </div>
+  <nav class="tabs">
+    <a href="#" aria-current="page"><svg class="i"><use href="#i-home"/></svg>Trang chủ</a>
+    <a href="#"><svg class="i"><use href="#i-book"/></svg>Bài học</a>
+    <a href="#"><svg class="i"><use href="#i-test"/></svg>Luyện đề</a>
+    <a href="#"><svg class="i"><use href="#i-game"/></svg>Trò chơi</a>
+    <a href="#"><svg class="i"><use href="#i-dict"/></svg>Từ điển</a>
+    <a href="#"><svg class="i"><use href="#i-tool"/></svg>Công cụ</a>
+    <a href="#"><svg class="i"><use href="#i-user"/></svg>Hồ sơ</a>
+  </nav>
+ </div>
+</div>
+</body>
+</html>

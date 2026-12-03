@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mẫu 10 · Sách truyện</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&family=Lora:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#fbf5e6;--paper2:#f6ecd3;--ink:#3a2e1f;--muted:#5f4f3a;--teal:#0f6b63;--tealw:#bfe6de;--sun:#f6c445;--sunw:#fbe3a0;--rose:#f4b9a0}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Lora,Georgia,serif;color:var(--ink);min-height:100vh;background:#d9cdb0 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.8' numOctaves='3'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .28 0 0 0 0 .18 0 0 0 .08 0'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)'/%3E%3C/svg%3E");padding:26px}
+.hand{font-family:"Patrick Hand",cursive}
+.paper{background-color:var(--paper);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 .4 0 0 0 0 .32 0 0 0 0 .2 0 0 0 .06 0'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)'/%3E%3C/svg%3E")}
+.sketch{border:2px solid var(--ink);border-radius:255px 18px 225px 18px/18px 225px 18px 255px}
+.tabs{max-width:1300px;margin:0 auto;display:flex;gap:6px;padding:0 40px;position:relative;z-index:2}
+.tabs a{font-family:"Patrick Hand";font-size:19px;color:var(--ink);text-decoration:none;padding:8px 16px 12px;border-radius:12px 12px 0 0;background:var(--paper2);border:2px solid var(--ink);border-bottom:0;transform:translateY(8px);transition:transform .2s}
+.tabs a:hover{transform:translateY(2px)}
+.tabs a[aria-current]{background:var(--sunw);transform:translateY(0)}
+.tabs a:nth-child(2){background:#e3efe9}.tabs a:nth-child(4){background:#f6e1d6}.tabs a:nth-child(6){background:#e7ecf3}
+.book{max-width:1300px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;border-radius:14px;box-shadow:0 30px 50px -30px rgba(58,46,31,.6),0 0 0 2px var(--ink);position:relative;overflow:hidden}
+.book::after{content:"";position:absolute;top:0;bottom:0;left:50%;width:60px;margin-left:-30px;background:linear-gradient(90deg,transparent,rgba(58,46,31,.13) 48%,rgba(58,46,31,.2) 50%,rgba(58,46,31,.13) 52%,transparent);pointer-events:none}
+.page{padding:34px 46px 40px;min-width:0;position:relative}
+.blob{position:absolute;border-radius:50%;filter:blur(2px);opacity:.55;z-index:0}
+.page>*:not(.blob){position:relative;z-index:1}
+.top{display:flex;align-items:center;gap:10px;margin-bottom:6px}
+.top img{width:40px}.top b{font-family:"Patrick Hand";font-size:26px}
+.top .pg{margin-left:auto;font-style:italic;color:var(--muted);font-size:14px}
+h1{font-family:"Patrick Hand";font-size:50px;line-height:1.05;font-weight:400;margin:14px 0 4px}
+.lead{font-style:italic;color:var(--muted);font-size:17px}
+.chapter{margin-top:22px;padding:22px 24px;background:#fffaf0;display:grid;grid-template-columns:minmax(0,1fr) 150px;gap:10px;align-items:center;position:relative}
+.tape{position:absolute;width:110px;height:28px;background:rgba(246,196,69,.6);top:-14px;left:40px;transform:rotate(-4deg);border-left:2px dashed rgba(255,255,255,.6);border-right:2px dashed rgba(255,255,255,.6)}
+.chapter .k{font-family:"Patrick Hand";font-size:19px;color:var(--teal)}
+.chapter h2{font-family:"Patrick Hand";font-size:40px;font-weight:400;line-height:1}
+.chapter .m{font-size:15px;color:var(--muted);margin:4px 0 12px}
+.dots{display:flex;gap:6px;margin-bottom:16px}
+.dots i{width:18px;height:18px;border:2px solid var(--ink);border-radius:50% 45% 55% 50%}
+.dots i.d{background:var(--teal)}.dots i.n{background:linear-gradient(90deg,var(--sun) 50%,transparent 50%)}
+.chapter img{width:100%;transform:rotate(3deg);transition:transform .3s}
+.chapter:hover img{transform:rotate(-3deg) scale(1.04)}
+.btn{font-family:"Patrick Hand";font-size:22px;padding:8px 22px;cursor:pointer;margin-right:8px;transition:transform .12s,box-shadow .12s;box-shadow:3px 4px 0 var(--ink)}
+.btn:hover{transform:translate(-1px,-1px);box-shadow:4px 5px 0 var(--ink)}
+.btn:active{transform:translate(3px,4px);box-shadow:0 0 0 var(--ink)}
+.btn.a{background:var(--teal);color:#fff}.btn.b{background:var(--sunw);color:var(--ink)}
+.stamps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:28px}
+.stamp{text-align:center;padding:12px 4px;border:2px dashed var(--ink);border-radius:50%;aspect-ratio:1;display:flex;flex-direction:column;justify-content:center;transition:transform .2s}
+.stamp:hover{transform:rotate(-6deg)}
+.stamp:nth-child(odd){transform:rotate(-4deg)}.stamp:nth-child(even){transform:rotate(3deg)}
+.stamp b{font-family:"Patrick Hand";font-size:26px;font-weight:400;line-height:1;margin:2px 0 5px}
+.stamp span{font-size:12px;color:var(--muted)}
+.stamp .e{font-size:22px}
+h3{font-family:"Patrick Hand";font-size:30px;font-weight:400;margin-bottom:8px}
+.note{background:#fffdf5;background-image:repeating-linear-gradient(transparent 0 37px,#bcd9e4 37px 38px);padding:12px 22px 6px 52px;position:relative;margin-bottom:26px}
+.note::before{content:"";position:absolute;left:36px;top:0;bottom:0;width:2px;background:#e8a59a}
+.note li{list-style:none;height:38px;display:flex;align-items:center;gap:12px;font-size:16px}
+.box{width:20px;height:20px;border:2px solid var(--ink);border-radius:4px 6px 3px 5px;flex:none;position:relative;margin-left:-34px}
+.ok .box::after{content:"✓";position:absolute;left:1px;top:-12px;font-size:26px;color:var(--teal);font-family:"Patrick Hand"}
+.ok .t{text-decoration:line-through;text-decoration-color:var(--teal);color:var(--muted)}
+.note em{margin-left:auto;font-family:"Patrick Hand";font-style:normal;font-size:19px;color:#8a4b0f;white-space:nowrap}
+.stickers{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:26px}
+.st{font-family:"Patrick Hand";font-size:20px;padding:8px 14px;background:#fff;box-shadow:2px 3px 0 rgba(58,46,31,.25);cursor:pointer;transition:transform .15s}
+.st:nth-child(3n){transform:rotate(-2deg)}.st:nth-child(3n+1){transform:rotate(1.5deg)}
+.st:hover{transform:rotate(0) scale(1.06)}
+.rank{display:flex;align-items:flex-end;gap:16px}
+.rank .r{flex:1;text-align:center;font-family:"Patrick Hand";font-size:20px;min-width:0}
+.rank .r small{display:block;font-family:Lora;font-size:13px;color:var(--muted)}
+.ribbon{margin:8px auto 0;width:64px;display:grid;place-items:center;color:var(--ink);font-size:30px;clip-path:polygon(0 0,100% 0,100% 100%,50% 84%,0 100%);border:0}
+.rank .mine{color:var(--teal)}
+@media (max-width:1000px){.book{grid-template-columns:1fr}.book::after{display:none}.page+.page{border-top:2px dashed rgba(58,46,31,.35)}}
+@media (max-width:640px){
+ body{padding:0 0 84px}
+ .tabs{position:fixed;bottom:0;left:0;right:0;padding:6px 4px 8px;gap:2px;background:var(--paper2);border-top:2px solid var(--ink)}
+ .tabs a{flex:1;min-width:0;font-size:14px;padding:6px 0;border:0;border-radius:10px;text-align:center;transform:none;white-space:nowrap}
+ .tabs a:hover{transform:none}
+ .book{border-radius:0;box-shadow:none}
+ .page{padding:22px 16px 26px}
+ h1{font-size:38px}
+ .chapter{grid-template-columns:1fr;padding:20px 16px}
+ .chapter img{position:absolute;width:96px;right:6px;top:10px}
+ .chapter h2{font-size:34px}
+ .chapter .m{max-width:70%}
+ .stamps{gap:8px}.stamp b{font-size:19px}.stamp span{font-size:11px}.stamp .e{font-size:17px}
+ .btn{font-size:20px;padding:7px 16px}
+ .note{padding-left:46px;padding-right:12px}.note li{font-size:15px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<nav class="tabs">
+  <a href="#" aria-current="page">Trang chủ</a><a href="#">Bài học</a><a href="#">Luyện đề</a><a href="#">Trò chơi</a><a href="#">Từ điển</a><a href="#">Công cụ</a><a href="#">Hồ sơ</a>
+</nav>
+<div class="book">
+  <section class="page paper">
+    <i class="blob" style="width:260px;height:220px;background:var(--tealw);right:-40px;top:-40px"></i>
+    <i class="blob" style="width:200px;height:180px;background:var(--sunw);left:-60px;bottom:40px"></i>
+    <div class="top"><img src="../../public/logo-mark.png" alt=""><b>SmartStudy</b><span class="pg">trang 12</span></div>
+    <h1>Chào buổi sáng, Minh Anh!</h1>
+    <p class="lead">Ngày xửa ngày xưa, có một bạn nhỏ học đều mỗi ngày...</p>
+    <div class="chapter sketch">
+      <span class="tape" aria-hidden="true"></span>
+      <div>
+        <div class="k">Góc học tập · Toán 7</div>
+        <h2>Số hữu tỉ</h2>
+        <div class="m">Chương nhỏ thứ 3 · Bài 3 trên 8 · đã đọc 38%</div>
+        <div class="dots" aria-hidden="true"><i class="d"></i><i class="d"></i><i class="n"></i><i></i><i></i><i></i><i></i><i></i></div>
+        <button class="btn a sketch">Học tiếp</button><button class="btn b sketch">Luyện tập</button>
+      </div>
+      <img src="../../public/mascots/whale/hello.webp" alt="Cá voi vẫy tay">
+    </div>
+    <div class="stamps">
+      <div class="stamp"><span class="e">🔥</span><b>12 ngày</b><span>Chuỗi</span></div>
+      <div class="stamp"><span class="e">⭐</span><b>2.450</b><span>XP</span></div>
+      <div class="stamp"><span class="e">🪙</span><b>380</b><span>xu</span></div>
+      <div class="stamp"><span class="e">🏅</span><b>Cấp 8</b><span>Cấp độ</span></div>
+    </div>
+  </section>
+  <section class="page paper">
+    <i class="blob" style="width:240px;height:200px;background:#f6d7c8;right:-50px;bottom:-40px"></i>
+    <h3>Kế hoạch hôm nay</h3>
+    <ul class="note sketch">
+      <li class="ok"><span class="box"></span><span class="t">Học bài 3: Số hữu tỉ</span><em>+30 XP</em></li>
+      <li class="ok"><span class="box"></span><span class="t">Luyện 10 câu Tiếng Anh</span><em>+20 XP</em></li>
+      <li><span class="box"></span><span class="t">Ôn 15 từ mới trong Từ điển</span><em>+15 XP</em></li>
+      <li><span class="box"></span><span class="t">Chơi 1 ván Đố vui</span><em>+10 XP</em></li>
+    </ul>
+    <h3>Môn học</h3>
+    <div class="stickers">
+      <span class="st sketch">📐 Toán</span><span class="st sketch">📖 Ngữ văn</span><span class="st sketch">💬 Tiếng Anh</span>
+      <span class="st sketch">🔬 Khoa học tự nhiên</span><span class="st sketch">🌏 Lịch sử và Địa lí</span><span class="st sketch">💻 Tin học</span>
+    </div>
+    <h3>Bảng xếp hạng lớp</h3>
+    <div class="rank">
+      <div class="r mine">Minh Anh<small>2.450 XP</small><div class="ribbon hand" style="height:84px;background:#cfd8dc">2</div></div>
+      <div class="r">Gia Bảo<small>2.980 XP</small><div class="ribbon hand" style="height:110px;background:var(--sun)">1</div></div>
+      <div class="r">Thu Hà<small>2.310 XP</small><div class="ribbon hand" style="height:70px;background:var(--rose)">3</div></div>
+    </div>
+  </section>
+</div>
+</body>
+</html>

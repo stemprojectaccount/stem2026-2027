@@ -1,0 +1,3 @@
+SmartStudy 1.6.31
+
+Màn hình chọn chế độ làm mới theo thiết kế của nhóm: tranh lớp học, thẻ Chế độ hỗ trợ khiếm thính có ký hiệu tay, công tắc bật nhanh phụ đề và ký hiệu tay, đăng nhập ngay bên dưới; bớt chữ, nút gọn.

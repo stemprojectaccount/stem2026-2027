@@ -1,0 +1,3 @@
+SmartStudy 1.6.30
+
+Ký hiệu tay nổi bật ở màn hình chọn chế độ: thẻ Chế độ hỗ trợ có dải ký hiệu ☝️ ✌️ 👍 ✋ 🤟; công tắc Ký hiệu tay xếp đầu danh sách.

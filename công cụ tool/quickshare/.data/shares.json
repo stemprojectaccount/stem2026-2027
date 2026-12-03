@@ -1,0 +1,51 @@
+[
+  {
+    "code": "HOC202",
+    "title": "Danh sách tài liệu ôn tập tuần này",
+    "content": "Ghi chú gửi nhanh sang máy tính lớp học:\n\n1. Ôn tập công thức & ví dụ trực quan:\nhttps://vi.wikipedia.org/wiki/Định_lý_Pytago\n\n2. Tra cứu tài liệu web chuẩn (MDN):\nhttps://developer.mozilla.org/vi/\n\n3. Luyện bài tập Khoa học tự nhiên:\nhttps://vi.khanacademy.org/\n\nLưu ý: Mở từng đường link để kiểm tra trước buổi thuyết trình lúc 14:00.",
+    "mode": "allow-copy",
+    "createdAt": 1795154350257,
+    "expiresAt": 1797746950257
+  },
+  {
+    "code": "DOC101",
+    "title": "Nội quy phòng máy — bản chỉ đọc",
+    "content": "1. Lưu tệp bài làm vào đúng thư mục lớp trước khi tắt máy.\n2. Không cài thêm phần mềm ngoài danh sách cho phép.\n3. Kiểm tra lại hướng dẫn chi tiết tại https://www.w3.org/WAI/",
+    "mode": "read-only",
+    "createdAt": 1795153150257,
+    "expiresAt": 1797746950257
+  },
+  {
+    "code": "HET404",
+    "title": "Ghi chú buổi học cũ",
+    "content": "Nội dung này đã hết thời hạn chia sẻ.",
+    "mode": "read-only",
+    "createdAt": 1795061350257,
+    "expiresAt": 1795147750257
+  },
+  {
+    "code": "YDZ56K",
+    "title": "Tài liệu nhóm 2",
+    "content": "Ghi chú buổi học:\n1. https://developer.mozilla.org/vi/\n2. https://vi.wikipedia.org/wiki/Định_lý_Pytago",
+    "mode": "allow-copy",
+    "createdAt": 1795154980658,
+    "expiresAt": 1795241380658
+  },
+  {
+    "code": "J7C6CF",
+    "title": "Tài liệu nhóm 2 (bản sao)",
+    "content": "Nội dung bản sao đã chỉnh sửa riêng.",
+    "mode": "allow-copy",
+    "createdAt": 1795154982227,
+    "expiresAt": 1795241382227,
+    "sourceCode": "YDZ56K"
+  },
+  {
+    "code": "RTWYV9",
+    "title": "Tài liệu thuyết trình nhóm 3",
+    "content": "Danh sách link cần mở trên máy chiếu:\n\n1. Tài liệu tham khảo chuẩn web (MDN):\nhttps://developer.mozilla.org/vi/\n\n2. Hình minh họa Định lý Pytago:\nhttps://vi.wikipedia.org/wiki/Định_lý_Pytago\n\n3. Bài tập thực hành thêm:\nhttps://vi.khanacademy.org/\n\nGhi chú: Nhớ mở sẵn trang 1 và trang 2 trước khi bắt đầu.",
+    "mode": "allow-copy",
+    "createdAt": 1795155134643,
+    "expiresAt": 1795241534643
+  }
+]

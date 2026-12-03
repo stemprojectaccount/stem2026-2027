@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(./api-keys.env)",
+      "Read(./api-keys/**)",
+      "Read(./node_modules/**)",
+      "Read(./release/**)",
+      "Read(./ai-studio-source/**)",
+      "Read(./dist/**)",
+      "Read(./build/**)",
+      "Read(./dist-android/**)",
+      "Read(./downloads/**)",
+      "Read(./ban-luu/**)",
+      "Read(./android/app/build/**)",
+      "Read(./android/app/src/main/assets/public/**)"
+    ]
+  }
+}

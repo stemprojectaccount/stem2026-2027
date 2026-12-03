@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mẫu 02 · Đất sét 3D</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#e6f7f3;--ink:#134e4a;--muted:#3f5f5b;--teal:#0f766e;--sun:#fbbf24}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Nunito,system-ui,sans-serif;background:radial-gradient(circle at 15% 0%,#fdf6d8 0,transparent 40%),radial-gradient(circle at 100% 30%,#d6f0ff 0,transparent 40%),var(--bg);color:var(--ink);min-height:100vh}
+h1,h2,h3,.brand{font-family:"Baloo 2",Nunito,sans-serif}
+svg.i{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.clay{background:#fff;border-radius:32px;box-shadow:12px 14px 30px -10px rgba(19,78,74,.28),inset -6px -8px 14px rgba(19,78,74,.08),inset 6px 8px 14px rgba(255,255,255,.9)}
+.press{transition:transform .15s,box-shadow .15s;cursor:pointer}
+.press:hover{transform:translateY(-3px)}
+.press:active{transform:translateY(1px) scale(.97);box-shadow:4px 5px 12px -6px rgba(19,78,74,.3),inset -3px -4px 8px rgba(19,78,74,.1),inset 3px 4px 8px rgba(255,255,255,.8)}
+header{display:flex;align-items:center;gap:18px;padding:18px 28px;max-width:1280px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:10px;font-size:24px;font-weight:800;color:var(--ink)}
+.brand img{width:44px}
+nav{display:flex;gap:6px;margin-left:auto;padding:8px;border-radius:26px}
+nav a{display:flex;align-items:center;gap:7px;padding:9px 14px;border-radius:18px;text-decoration:none;color:var(--muted);font-weight:800;font-size:14px;transition:background .15s}
+nav a:hover{background:#e6f7f3}
+nav a[aria-current]{background:linear-gradient(180deg,#2dd4bf,#0d9488);color:#fff;box-shadow:inset 0 -4px 0 rgba(0,0,0,.15),0 6px 14px -6px #0d9488}
+nav a[aria-current] svg{stroke:#fff}
+main{max-width:1280px;margin:0 auto;padding:10px 28px 48px;display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:26px}
+.hero{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) 300px;align-items:center;padding:30px 36px;background:linear-gradient(160deg,#fff,#f0fdfa)}
+.hero h1{font-size:38px;line-height:1.1;color:var(--ink)}
+.hero .hi{font-weight:700;color:var(--muted);margin:6px 0 18px}
+.lesson{background:#fff7dc;border-radius:26px;padding:20px 22px;box-shadow:inset -4px -6px 12px rgba(180,120,0,.12),inset 4px 6px 12px rgba(255,255,255,.9)}
+.lesson .tag{font-weight:800;color:#854d0e;font-size:14px}
+.lesson h2{font-size:28px;line-height:1.15;margin:2px 0}
+.lesson .meta{font-weight:700;color:var(--muted)}
+.track{height:18px;border-radius:99px;background:#fde9a8;margin:14px 0 16px;box-shadow:inset 2px 3px 5px rgba(120,80,0,.18);overflow:hidden}
+.track i{display:block;height:100%;width:38%;border-radius:99px;background:linear-gradient(180deg,#5eead4,#0d9488);box-shadow:inset 0 3px 0 rgba(255,255,255,.45)}
+.btn{font:inherit;font-weight:800;font-size:17px;border:0;padding:13px 26px;border-radius:20px;margin-right:10px}
+.btn.p{background:linear-gradient(180deg,#2dd4bf,#0f766e);color:#fff;box-shadow:inset 0 -5px 0 rgba(0,0,0,.18),0 10px 18px -8px #0f766e}
+.btn.s{background:#fff;color:var(--teal);box-shadow:inset 0 -5px 0 rgba(15,118,110,.15),0 10px 18px -10px rgba(15,118,110,.6)}
+.hero img{width:100%;filter:drop-shadow(0 20px 18px rgba(19,78,74,.25));animation:bob 4s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-8px)}}
+.stats{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.stat{padding:18px 20px;display:flex;align-items:center;gap:14px}
+.orb{width:58px;height:58px;border-radius:50%;display:grid;place-items:center;font-size:28px;flex:none;box-shadow:inset -5px -6px 10px rgba(0,0,0,.12),inset 5px 6px 10px rgba(255,255,255,.7)}
+.stat b{display:block;font-family:"Baloo 2";font-size:26px;line-height:1}
+.stat span{font-weight:700;color:var(--muted);font-size:14px}
+section.card{padding:24px 26px}
+h3{font-size:24px;margin-bottom:14px}
+.subs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.sub{border-radius:26px;padding:18px 14px;text-align:center;font-weight:800;color:var(--ink);box-shadow:8px 10px 18px -10px rgba(19,78,74,.35),inset -4px -6px 10px rgba(0,0,0,.07),inset 4px 6px 10px rgba(255,255,255,.75)}
+.sub .e{font-size:38px;display:block;margin-bottom:6px;filter:drop-shadow(0 4px 3px rgba(0,0,0,.15))}
+.side{display:flex;flex-direction:column;gap:26px}
+.task{display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:20px;background:#f0fdfa;margin-bottom:10px;font-weight:700}
+.task .c{width:30px;height:30px;border-radius:50%;flex:none;background:#fff;box-shadow:inset 2px 3px 5px rgba(19,78,74,.2);display:grid;place-items:center;color:#fff;font-weight:900}
+.task.ok .c{background:linear-gradient(180deg,#2dd4bf,#0d9488);box-shadow:inset 0 -3px 0 rgba(0,0,0,.18)}
+.task.ok .t{color:var(--muted);text-decoration:line-through}
+.task .x{margin-left:auto;background:#fde68a;color:#713f12;border-radius:12px;padding:3px 10px;font-size:13px;font-weight:800;white-space:nowrap}
+.pod{display:flex;align-items:flex-end;justify-content:center;gap:12px;margin-top:8px}
+.pod div{flex:1;text-align:center;font-weight:800;min-width:0}
+.pod .col{border-radius:20px 20px 12px 12px;margin-top:8px;display:grid;place-items:center;font-family:"Baloo 2";font-size:30px;color:#fff;box-shadow:inset -4px -6px 10px rgba(0,0,0,.15),inset 4px 6px 10px rgba(255,255,255,.4)}
+.pod small{display:block;color:var(--muted);font-size:13px}
+.pod .me{color:var(--teal)}
+@media (max-width:1000px){
+ nav{position:fixed;left:10px;right:10px;bottom:10px;z-index:9;justify-content:space-between;margin:0;gap:0;padding:6px}
+ nav a{flex-direction:column;gap:2px;padding:7px 0;font-size:10px;white-space:nowrap;letter-spacing:-.01em;flex:1;min-width:0;border-radius:14px;text-align:center}
+ main{grid-template-columns:1fr;padding-bottom:110px}
+ .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:640px){
+ header{padding:14px 16px}
+ main{padding:6px 16px 110px;gap:18px}
+ .hero{grid-template-columns:1fr;padding:22px 18px}
+ .hero img{width:150px;grid-row:1;justify-self:center;margin-bottom:-6px}
+ .hero h1{font-size:28px;text-align:center}.hero .hi{text-align:center}
+ .lesson h2{font-size:23px}
+ .btn{padding:12px 18px;font-size:16px;margin:0 6px 0 0}
+ .stats{gap:14px}.stat{padding:14px 12px;gap:10px}.orb{width:44px;height:44px;font-size:22px}.stat b{font-size:21px}
+ .subs{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+ section.card{padding:20px 16px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></symbol>
+<symbol id="i-book" viewBox="0 0 24 24"><path d="M2 5c3-1 7-1 10 1 3-2 7-2 10-1v14c-3-1-7-1-10 1-3-2-7-2-10-1zM12 6v14"/></symbol>
+<symbol id="i-test" viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 3h6v3H9zM9 11h6M9 15h6M9 19h3"/></symbol>
+<symbol id="i-game" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="11" rx="5"/><path d="M7 11v3M5.5 12.5h3M15 12h.01M18 14h.01"/></symbol>
+<symbol id="i-dict" viewBox="0 0 24 24"><path d="M5 3h12a2 2 0 0 1 2 2v16H7a2 2 0 0 1-2-2zM5 17a2 2 0 0 1 2-2h12M9 7h6"/></symbol>
+<symbol id="i-tool" viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></symbol>
+<symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4.5-6 8-6s7 2 8 6"/></symbol>
+</defs></svg>
+<header>
+  <div class="brand"><img src="../../public/logo-mark.png" alt="">SmartStudy</div>
+  <nav class="clay">
+    <a href="#" aria-current="page"><svg class="i"><use href="#i-home"/></svg>Trang chủ</a>
+    <a href="#"><svg class="i"><use href="#i-book"/></svg>Bài học</a>
+    <a href="#"><svg class="i"><use href="#i-test"/></svg>Luyện đề</a>
+    <a href="#"><svg class="i"><use href="#i-game"/></svg>Trò chơi</a>
+    <a href="#"><svg class="i"><use href="#i-dict"/></svg>Từ điển</a>
+    <a href="#"><svg class="i"><use href="#i-tool"/></svg>Công cụ</a>
+    <a href="#"><svg class="i"><use href="#i-user"/></svg>Hồ sơ</a>
+  </nav>
+</header>
+<main>
+  <section class="clay hero">
+    <div>
+      <h1>Chào buổi sáng, Minh Anh!</h1>
+      <p class="hi">Cá voi Sami đã chờ bạn từ sớm rồi đó.</p>
+      <div class="lesson">
+        <div class="tag">Góc học tập · Toán 7</div>
+        <h2>Số hữu tỉ</h2>
+        <div class="meta">Bài 3 trên 8 · đã xong 38%</div>
+        <div class="track"><i></i></div>
+        <button class="btn p press">Học tiếp</button><button class="btn s press">Luyện tập</button>
+      </div>
+    </div>
+    <img src="../../public/mascots/whale/hello.webp" alt="Cá voi SmartStudy vẫy tay">
+  </section>
+  <div class="stats">
+    <div class="clay stat press"><div class="orb" style="background:#fdba74">🔥</div><div><b>12 ngày</b><span>Chuỗi</span></div></div>
+    <div class="clay stat press"><div class="orb" style="background:#5eead4">⭐</div><div><b>2.450</b><span>XP</span></div></div>
+    <div class="clay stat press"><div class="orb" style="background:#fde047">🪙</div><div><b>380</b><span>xu</span></div></div>
+    <div class="clay stat press"><div class="orb" style="background:#86efac">🏅</div><div><b>Cấp 8</b><span>Cấp độ</span></div></div>
+  </div>
+  <section class="clay card">
+    <h3>Môn học của bạn</h3>
+    <div class="subs">
+      <div class="sub press" style="background:#ccfbf1"><span class="e">📐</span>Toán</div>
+      <div class="sub press" style="background:#fef3c7"><span class="e">📖</span>Ngữ văn</div>
+      <div class="sub press" style="background:#e0f2fe"><span class="e">💬</span>Tiếng Anh</div>
+      <div class="sub press" style="background:#dcfce7"><span class="e">🔬</span>Khoa học tự nhiên</div>
+      <div class="sub press" style="background:#ffedd5"><span class="e">🌏</span>Lịch sử và Địa lí</div>
+      <div class="sub press" style="background:#cffafe"><span class="e">💻</span>Tin học</div>
+    </div>
+  </section>
+  <div class="side">
+    <section class="clay card">
+      <h3>Kế hoạch hôm nay</h3>
+      <div class="task ok"><span class="c">✓</span><span class="t">Học bài 3: Số hữu tỉ</span><span class="x">+30 XP</span></div>
+      <div class="task ok"><span class="c">✓</span><span class="t">Luyện 10 câu Tiếng Anh</span><span class="x">+20 XP</span></div>
+      <div class="task"><span class="c"></span><span class="t">Ôn 15 từ mới</span><span class="x">+15 XP</span></div>
+      <div class="task"><span class="c"></span><span class="t">Chơi 1 ván Đố vui</span><span class="x">+10 XP</span></div>
+    </section>
+    <section class="clay card">
+      <h3>Bảng xếp hạng lớp</h3>
+      <div class="pod">
+        <div class="me">Minh Anh<small>2.450 XP</small><div class="col" style="height:92px;background:#94a3b8">2</div></div>
+        <div>Gia Bảo<small>2.980 XP</small><div class="col" style="height:124px;background:#f59e0b">1</div></div>
+        <div>Thu Hà<small>2.310 XP</small><div class="col" style="height:72px;background:#fb923c">3</div></div>
+      </div>
+    </section>
+  </div>
+</main>
+</body>
+</html>

@@ -1,0 +1,35 @@
+# ripgrep/Grep/Glob skip these (project is not a git repo, so .gitignore is not used by rg).
+# Generated output, copies and archives: never the source of truth.
+node_modules/
+dist/
+release/
+ai-studio-source/
+build/
+dist-android/
+downloads/
+ban-luu/
+android/build/
+android/app/build/
+android/.gradle/
+android/app/src/main/assets/public/
+.aistudio/
+
+# User's own drafts / reference material, not app source
+công cụ tool/
+các file tính năng , game mới mình làm/
+master skill/
+skill/
+promt nhiệm vụ/
+tool-data/
+uploads/
+ke-hoach/luu-tru-trao-doi/
+ke-hoach/anh-*/
+
+# Large data
+public/dict/
+*.lock
+package-lock.json
+
+# Secrets
+api-keys.env
+api-keys/

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sử Ca - Học Lịch Sử Qua Xúc Xắc</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap');
+      @import url('https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&display=swap');
+      
+      body {
+        font-family: 'Nunito', sans-serif;
+        -webkit-tap-highlight-color: transparent; /* Loại bỏ highlight khi tap trên mobile */
+      }
+      h1, h2, h3, .serif {
+        font-family: 'Merriweather', serif;
+      }
+      
+      /* --- CUSTOM BACKGROUND PATTERNS --- */
+      
+      /* 1. Giấy Dó (Vintage Paper) - Texture */
+      .bg-pattern-vintage {
+        background-color: #fdf6e3;
+        background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.08'/%3E%3C/svg%3E");
+      }
+
+      /* 2. Gốm Sứ (Ceramic) - Blue/White pattern */
+      .bg-pattern-ceramic {
+        background-color: #f0f9ff;
+        background-image: radial-gradient(#bae6fd 1px, transparent 1px), radial-gradient(#bae6fd 1px, #f0f9ff 1px);
+        background-size: 20px 20px;
+        background-position: 0 0, 10px 10px;
+      }
+
+      /* 3. Tre Ngà (Bamboo) - Vertical lines */
+      .bg-pattern-bamboo {
+        background-color: #f7fee7;
+        background-image: repeating-linear-gradient(90deg, transparent, transparent 19px, #d9f99d 20px);
+      }
+
+      /* 4. Cung Đình (Imperial) - Subtle Gold/Red */
+      .bg-pattern-imperial {
+        background-color: #fff7ed;
+        background-image: 
+          linear-gradient(45deg, #ffedd5 25%, transparent 25%, transparent 75%, #ffedd5 75%, #ffedd5),
+          linear-gradient(45deg, #ffedd5 25%, transparent 25%, transparent 75%, #ffedd5 75%, #ffedd5);
+        background-size: 40px 40px;
+        background-position: 0 0, 20px 20px;
+      }
+
+      /* 5. Sóng Biển (Ocean) - Subtle Waves */
+      .bg-pattern-ocean {
+        background-color: #ecfeff;
+        background-image: url("data:image/svg+xml,%3Csvg width='40' height='12' viewBox='0 0 40 12' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 12 Q10 0 20 12 T40 12' fill='none' stroke='%230891b2' stroke-width='1.5' opacity='0.15'/%3E%3C/svg%3E");
+        background-size: 40px 24px;
+        background-position: 0 0;
+      }
+
+      /* --- ANIMATION --- */
+      @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+      @keyframes fadeInUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+      @keyframes scaleIn { from { opacity: 0; transform: scale(0.9); } to { opacity: 1; transform: scale(1); } }
+      @keyframes pulseFocus { 0%, 100% { opacity: 1; } 50% { opacity: 0.6; } }
+      @keyframes shimmer {
+        0% { background-position: 200% 0; }
+        100% { background-position: -200% 0; }
+      }
+
+      /* Answer Animations */
+      @keyframes shake {
+        10%, 90% { transform: translate3d(-1px, 0, 0); }
+        20%, 80% { transform: translate3d(2px, 0, 0); }
+        30%, 50%, 70% { transform: translate3d(-4px, 0, 0); }
+        40%, 60% { transform: translate3d(4px, 0, 0); }
+      }
+      
+      @keyframes successPop {
+        0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(74, 222, 128, 0.7); }
+        50% { transform: scale(1.03); box-shadow: 0 0 20px 0 rgba(74, 222, 128, 0); }
+        100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(74, 222, 128, 0); }
+      }
+      
+      /* --- 3D CANVAS CONTAINER --- */
+      .scene {
+        position: relative;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 300px;
+        width: 100%;
+        max-width: 400px;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "lucide-react": "https://esm.sh/lucide-react@^0.562.0",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "@google/genai": "https://esm.sh/@google/genai@^1.34.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-amber-50 text-slate-900">
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+{
+  "name": "VănBản",
+  "description": "Chuyển đổi file PDF thành file Word (.docx) và nhận diện, dịch chữ từ hình ảnh hoặc ảnh chụp màn hình dán bằng Ctrl+V.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

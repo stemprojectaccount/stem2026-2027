@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="vi" class="fx">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mẫu 16 · Sổ dán hình</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Mali:wght@500;600;700&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1f3b37;--muted:#4a5f5b;--teal:#0f766e;--sun:#fbbf24;--paper:#fffbf0;--coral:#fb7185}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Nunito,system-ui,sans-serif;font-weight:700;color:var(--ink);min-height:100vh;overflow-x:hidden;
+ background:radial-gradient(#e9dfc6 1.4px,transparent 1.6px) 0 0/22px 22px,var(--paper)}
+h1,h2,h3,.hand{font-family:Mali,Nunito,cursive}
+svg.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+/* every sticker: thick white die-cut edge + soft paper shadow; JS spring drives --r and --s */
+.stk{--r:0deg;--s:1;background:#fff;border-radius:22px;border:6px solid #fff;outline:1.5px solid rgba(31,59,55,.08);
+ box-shadow:0 2px 0 rgba(0,0,0,.04),0 14px 22px -12px rgba(60,40,0,.35);transform:rotate(var(--r)) scale(var(--s));will-change:transform;position:relative}
+.stk.peel::after{content:"";position:absolute;right:-6px;bottom:-6px;width:34px;height:34px;border-radius:0 0 22px 0;background:linear-gradient(135deg,transparent 50%,#f1ead8 50%,#fff 80%);box-shadow:-3px -3px 6px rgba(0,0,0,.08)}
+header{display:flex;align-items:center;gap:14px;padding:16px 26px;max-width:1300px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:8px;font-family:Mali;font-size:24px;font-weight:700;padding:6px 14px 6px 8px}
+.brand img{width:40px}
+nav{display:flex;gap:8px;margin-left:auto;flex-wrap:wrap}
+nav a{display:flex;align-items:center;gap:6px;padding:8px 12px;border-radius:14px;text-decoration:none;color:var(--ink);font-size:14px;background:#fff;border:3px solid #fff;box-shadow:0 8px 14px -10px rgba(60,40,0,.5)}
+nav a[aria-current]{background:var(--teal);color:#fff;border-color:#fff}
+.fxbtn{font:inherit;font-size:13px;border:3px solid #fff;border-radius:14px;padding:8px 12px;background:#fff;color:var(--ink);cursor:pointer;white-space:nowrap;box-shadow:0 8px 14px -10px rgba(60,40,0,.5)}
+.fxbtn[aria-pressed=true]{background:var(--sun);color:#3b2a00}
+a:focus-visible,button:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+main{max-width:1300px;margin:0 auto;padding:10px 26px 50px;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:28px 30px}
+.tape{position:absolute;width:90px;height:26px;background:rgba(253,230,138,.75);top:-14px;left:50%;transform:translateX(-50%) rotate(-3deg);box-shadow:0 1px 2px rgba(0,0,0,.1)}
+.hero{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:20px;align-items:center;padding:28px 30px;background:#fff}
+.hero h1{font-size:42px;line-height:1.1}
+.hero h1 u{text-decoration:none;background:linear-gradient(transparent 60%,#99f6e4 60%)}
+.hi{color:var(--muted);margin:6px 0 18px;font-weight:600}
+.lesson{background:#ecfdf5;border-color:#ecfdf5;padding:16px 18px}
+.lesson .tag{font-size:14px;color:var(--teal)}
+.lesson h2{font-size:28px}
+.dots{display:flex;gap:6px;margin:10px 0 12px}
+.dots i{width:22px;height:22px;border-radius:50%;background:#fff;border:2px dashed #94d3c8}
+.dots i.on{background:var(--teal);border:2px solid var(--teal)}
+.dots i.now{background:var(--sun);border:2px solid #b45309}
+.btn{font:inherit;font-size:17px;border:0;border-radius:16px;padding:12px 22px;cursor:pointer;margin:0 10px 4px 0;font-weight:800}
+.btn.p{background:var(--teal);color:#fff;box-shadow:0 5px 0 #134e4a}
+.btn.s{background:#fff;color:var(--teal);box-shadow:0 5px 0 #b2ebe2,inset 0 0 0 2px #b2ebe2}
+.mascots{position:relative;height:280px}
+.mascots .stk{position:absolute;padding:6px;border-radius:50%;background:#fff;border:0}
+.mascots .m1{width:220px;left:30px;top:10px}
+.mascots .m2{width:110px;right:-6px;bottom:0;--r:10deg}
+.mascots img{width:100%;display:block}
+.badge{position:absolute;left:-8px;bottom:20px;background:var(--sun);color:#3b2a00;font-family:Mali;font-size:16px;padding:10px 12px;border-radius:50%;width:84px;height:84px;display:grid;place-items:center;text-align:center;line-height:1.1;border:4px solid #fff;box-shadow:0 10px 16px -8px rgba(60,40,0,.5)}
+.stats{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
+.stat{display:flex;align-items:center;gap:12px;padding:14px 16px;background:var(--b)}
+.stat .e{font-size:34px}
+.stat b{display:block;font-family:Mali;font-size:24px;line-height:1.1}
+.stat span{color:var(--muted);font-size:14px}
+h3{font-size:24px;margin-bottom:16px;display:inline-block;background:#fff;padding:4px 14px;border-radius:12px;transform:rotate(-1.5deg);box-shadow:0 6px 12px -8px rgba(60,40,0,.5)}
+.subs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.sub{display:block;text-decoration:none;color:var(--ink);text-align:center;padding:16px 8px;background:var(--b);cursor:pointer}
+.sub .e{font-size:38px;display:block;margin-bottom:2px}
+.side{display:flex;flex-direction:column;gap:28px}
+.note{background:#fef9c3;border-color:#fef9c3;padding:20px 20px 16px}
+.task{display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:2px dashed #e7d98d}
+.task:last-child{border:0}
+.task .c{width:26px;height:26px;border-radius:8px;border:2.5px solid #a16207;flex:none;display:grid;place-items:center;color:#fff;font-size:14px}
+.task.ok .c{background:var(--teal);border-color:var(--teal)}
+.task.ok .t{text-decoration:line-through;color:var(--muted)}
+.task .x{margin-left:auto;background:#fff;color:#854d0e;border-radius:10px;padding:2px 8px;font-size:13px;white-space:nowrap}
+.board{background:#fff;padding:20px}
+.pod{display:flex;align-items:flex-end;gap:12px;justify-content:center}
+.pod>div{flex:1;text-align:center;min-width:0}
+.pod .stk{border-radius:50%;width:76px;height:76px;margin:0 auto 6px;display:grid;place-items:center;font-family:Mali;font-size:30px;padding:0}
+.pod small{display:block;color:var(--muted);font-size:13px}
+@media (max-width:1000px){
+ nav{position:fixed;left:8px;right:8px;bottom:8px;z-index:20;margin:0;gap:2px;justify-content:space-between;flex-wrap:nowrap;background:#fff;padding:5px;border-radius:18px;box-shadow:0 10px 30px -10px rgba(60,40,0,.5)}
+ nav a{flex:1;min-width:0;flex-direction:column;gap:2px;padding:6px 0;font-size:10px;white-space:nowrap;box-shadow:none;border:0}
+ .fxbtn{margin-left:auto}
+ main{grid-template-columns:1fr;padding-bottom:100px}
+ .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:640px){
+ header{padding:12px 16px}
+ main{padding:6px 16px 100px;gap:22px}
+ .hero{grid-template-columns:1fr;padding:22px 16px}
+ .hero h1{font-size:30px}
+ .mascots{height:170px;grid-row:1}
+ .mascots .m1{width:150px;left:calc(50% - 75px);top:0}
+ .mascots .m2{width:76px;right:10px}
+ .badge{width:70px;height:70px;font-size:13px;left:6px}
+ .stats{gap:14px}.stat{padding:10px;gap:8px}.stat .e{font-size:26px}.stat b{font-size:19px}
+ .subs{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+html:not(.fx) *{animation:none!important;transition:none!important}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></symbol>
+<symbol id="i-book" viewBox="0 0 24 24"><path d="M2 5c3-1 7-1 10 1 3-2 7-2 10-1v14c-3-1-7-1-10 1-3-2-7-2-10-1zM12 6v14"/></symbol>
+<symbol id="i-test" viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 3h6v3H9zM9 11h6M9 15h6M9 19h3"/></symbol>
+<symbol id="i-game" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="11" rx="5"/><path d="M7 11v3M5.5 12.5h3M15 12h.01M18 14h.01"/></symbol>
+<symbol id="i-dict" viewBox="0 0 24 24"><path d="M5 3h12a2 2 0 0 1 2 2v16H7a2 2 0 0 1-2-2zM5 17a2 2 0 0 1 2-2h12M9 7h6"/></symbol>
+<symbol id="i-tool" viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></symbol>
+<symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4.5-6 8-6s7 2 8 6"/></symbol>
+</defs></svg>
+<header>
+  <div class="brand stk" data-r="-2"><img src="../../public/logo-mark.png" alt="">SmartStudy</div>
+  <nav aria-label="Điều hướng chính">
+    <a href="#" aria-current="page"><svg class="i"><use href="#i-home"/></svg>Trang chủ</a>
+    <a href="#"><svg class="i"><use href="#i-book"/></svg>Bài học</a>
+    <a href="#"><svg class="i"><use href="#i-test"/></svg>Luyện đề</a>
+    <a href="#"><svg class="i"><use href="#i-game"/></svg>Trò chơi</a>
+    <a href="#"><svg class="i"><use href="#i-dict"/></svg>Từ điển</a>
+    <a href="#"><svg class="i"><use href="#i-tool"/></svg>Công cụ</a>
+    <a href="#"><svg class="i"><use href="#i-user"/></svg>Hồ sơ</a>
+  </nav>
+  <button class="fxbtn" id="fx" aria-pressed="true">Hiệu ứng: Bật</button>
+</header>
+<main>
+  <section class="stk hero" data-r="-0.6">
+    <span class="tape"></span>
+    <div>
+      <h1>Chào buổi sáng, <u>Minh Anh!</u></h1>
+      <p class="hi">Mỗi bài học xong là một hình dán mới cho cuốn sổ của bạn.</p>
+      <div class="stk lesson peel" data-r="1">
+        <div class="tag">Góc học tập · Toán 7</div>
+        <h2>Số hữu tỉ</h2>
+        <div class="dots" aria-label="Bài 3 trên 8"><i class="on"></i><i class="on"></i><i class="now"></i><i></i><i></i><i></i><i></i><i></i></div>
+        <div style="color:var(--muted);margin-bottom:12px">Bài 3 trên 8 · đã xong 38%</div>
+        <button class="btn p">Học tiếp</button><button class="btn s">Luyện tập</button>
+      </div>
+    </div>
+    <div class="mascots">
+      <div class="stk m1" data-r="4"><img src="../../public/mascots/whale/hello.webp" alt="Cá voi Sami vẫy tay"></div>
+      <div class="stk m2" data-r="10"><img src="../../public/mascots/whale/thinking.webp" alt=""></div>
+      <div class="badge stk hand" data-r="-12">Chăm chỉ!</div>
+    </div>
+  </section>
+  <div class="stats">
+    <div class="stk stat" data-r="-2" style="--b:#ffedd5;background:#ffedd5"><span class="e">🔥</span><div><b>12 ngày</b><span>Chuỗi</span></div></div>
+    <div class="stk stat" data-r="1.5" style="background:#ccfbf1"><span class="e">⭐</span><div><b>2.450</b><span>XP</span></div></div>
+    <div class="stk stat" data-r="-1" style="background:#fef3c7"><span class="e">🪙</span><div><b>380</b><span>xu</span></div></div>
+    <div class="stk stat" data-r="2" style="background:#dcfce7"><span class="e">🏅</span><div><b>Cấp 8</b><span>Cấp độ</span></div></div>
+  </div>
+  <section>
+    <h3>Môn học của bạn</h3>
+    <div class="subs">
+      <a class="stk sub" href="#" data-r="-3" style="background:#ccfbf1"><span class="e">📐</span>Toán</a>
+      <a class="stk sub" href="#" data-r="2" style="background:#fef3c7"><span class="e">📖</span>Ngữ văn</a>
+      <a class="stk sub" href="#" data-r="-1.5" style="background:#e0f2fe"><span class="e">💬</span>Tiếng Anh</a>
+      <a class="stk sub" href="#" data-r="2.5" style="background:#dcfce7"><span class="e">🔬</span>Khoa học tự nhiên</a>
+      <a class="stk sub" href="#" data-r="-2" style="background:#ffedd5"><span class="e">🌏</span>Lịch sử và Địa lí</a>
+      <a class="stk sub" href="#" data-r="1" style="background:#cffafe"><span class="e">💻</span>Tin học</a>
+    </div>
+  </section>
+  <div class="side">
+    <section class="stk note peel" data-r="1.5">
+      <span class="tape" style="background:rgba(153,246,228,.8)"></span>
+      <h2 style="font-size:22px;margin-bottom:6px">Kế hoạch hôm nay</h2>
+      <div class="task ok"><span class="c">✓</span><span class="t">Học bài 3: Số hữu tỉ</span><span class="x">+30 XP</span></div>
+      <div class="task ok"><span class="c">✓</span><span class="t">Luyện 10 câu Tiếng Anh</span><span class="x">+20 XP</span></div>
+      <div class="task"><span class="c"></span><span class="t">Ôn 15 từ mới</span><span class="x">+15 XP</span></div>
+      <div class="task"><span class="c"></span><span class="t">Chơi 1 ván Đố vui</span><span class="x">+10 XP</span></div>
+    </section>
+    <section class="stk board" data-r="-1">
+      <h2 style="font-size:22px;margin-bottom:12px">Bảng xếp hạng lớp</h2>
+      <div class="pod">
+        <div style="color:var(--teal)"><div class="stk" data-r="-6" style="background:#e2e8f0">2</div>Minh Anh<small>2.450 XP</small></div>
+        <div><div class="stk" data-r="4" style="background:#fbbf24;width:92px;height:92px">1</div>Gia Bảo<small>2.980 XP</small></div>
+        <div><div class="stk" data-r="-3" style="background:#fdba74">3</div>Thu Hà<small>2.310 XP</small></div>
+      </div>
+    </section>
+  </div>
+</main>
+<script>
+const R=document.documentElement,fxb=document.getElementById('fx');
+const fx=()=>R.classList.contains('fx');
+// damped spring per sticker: hover -> straighten + grow, press -> squash, leave -> back to its tilt
+const S=[...document.querySelectorAll('.stk')].map(el=>{const r0=+(el.dataset.r||0);return{el,r0,r:r0,s:1,vr:0,vs:0,tr:r0,ts:1}});
+let running=false;
+function kick(){if(!running&&fx()){running=true;requestAnimationFrame(step)}}
+function step(){let moving=false;
+  for(const p of S){const ar=(p.tr-p.r)*.12-p.vr*.18,as=(p.ts-p.s)*.14-p.vs*.2;p.vr+=ar;p.vs+=as;p.r+=p.vr;p.s+=p.vs;
+    if(Math.abs(p.vr)+Math.abs(p.vs)+Math.abs(p.tr-p.r)+Math.abs(p.ts-p.s)>.001)moving=true;
+    p.el.style.setProperty('--r',p.r.toFixed(2)+'deg');p.el.style.setProperty('--s',p.s.toFixed(4))}
+  if(moving&&fx())requestAnimationFrame(step);else running=false}
+function rest(){for(const p of S){p.r=p.tr=p.r0;p.s=p.ts=1;p.vr=p.vs=0;p.el.style.setProperty('--r',p.r0+'deg');p.el.style.setProperty('--s',1)}}
+rest();
+for(const p of S){const big=p.el.offsetWidth>500;
+  p.el.addEventListener('pointerenter',e=>{e.stopPropagation();p.tr=0;p.ts=big?1.005:1.07;kick()});
+  p.el.addEventListener('pointerleave',()=>{p.tr=p.r0;p.ts=1;kick()});
+  p.el.addEventListener('pointerdown',()=>{p.vs-=big?.01:.08;p.vr+=(Math.random()-.5)*4;kick()});}
+function setFx(on){R.classList.toggle('fx',on);fxb.setAttribute('aria-pressed',on);fxb.textContent='Hiệu ứng: '+(on?'Bật':'Tắt');if(!on)rest()}
+fxb.onclick=()=>setFx(!fx());
+setFx(!matchMedia('(prefers-reduced-motion: reduce)').matches);
+// stickers "slap" onto the page on load
+if(fx()){S.forEach((p,k)=>{p.s=.6;p.r=p.r0+(k%2?-20:20)});kick()}
+</script>
+</body>
+</html>

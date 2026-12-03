@@ -1,0 +1,3 @@
+SmartStudy 1.6.32
+
+Đỡ lag: bản web và Android không tự tải AI 1,3 GB ở nền nữa (tải khi em bấm trong Trợ lý AI); báo tiến độ tải gọn hơn. Gọi “Này/Hello SmartStudy” nhận được cả khi máy nghe thành “xoa sơ mi”; nút micro ở màn đăng nhập điện thoại dời lên thanh trên.

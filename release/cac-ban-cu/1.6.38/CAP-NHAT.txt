@@ -1,0 +1,3 @@
+SmartStudy 1.6.38
+
+Chọn chế độ (Tiêu chuẩn / Hỗ trợ) rồi mới đăng nhập; 2 thẻ chế độ nằm ngang trên điện thoại; nhãn hỗ trợ rõ nghĩa hơn (Không tính giờ, Ra lệnh bằng giọng…); ô trợ lý giọng nói ẩn, bật trong Cài đặt (trợ lý vẫn luôn nghe); thẻ bài học ở Trang chủ bỏ ghi chú bộ sách.

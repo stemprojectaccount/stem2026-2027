@@ -1,0 +1,6 @@
+{
+  "name": "FormulaBank",
+  "description": "Sổ tay tra cứu công thức, quy tắc và bài mẫu theo từng môn học và chủ đề, hỗ trợ chế độ che đáp án tự kiểm tra và xuất nhập JSON.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,6 @@
+{
+  "summary":  "Implementation plan for the reusable LessonQRCode component with styled PNG card export (including lesson title, #lesson tag, and QR code), Copy Link action, and integration into both LessonReader and top header share popovers.",
+  "updatedAt":  "2026-10-28T13:47:08.007977055Z",
+  "requestFeedback":  true,
+  "userFacing":  true
+}

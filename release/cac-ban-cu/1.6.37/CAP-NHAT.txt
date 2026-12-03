@@ -1,0 +1,3 @@
+SmartStudy 1.6.37
+
+Chạy nhanh hơn: các tab chính được tải sẵn khi app rảnh nên bấm vào mở ngay; khởi động nhẹ hơn (mã QR, pháo giấy chỉ tải khi cần); bản máy tính dùng card đồ hoạ cho game và hiệu ứng.

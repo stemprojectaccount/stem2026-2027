@@ -1,0 +1,3 @@
+SmartStudy 1.6.25
+
+AI trong máy chạy bằng card đồ họa trên bản máy tính (llama.cpp gốc, nhanh hơn khoảng 12 lần); trả lời trong vài giây.

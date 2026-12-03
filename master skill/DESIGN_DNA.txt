@@ -1,0 +1,57 @@
+# DESIGN DNA
+
+Platform Type
+
+Premium Educational Platform
+
+Core Personality
+
+Intelligent
+Focused
+Elegant
+Trustworthy
+Calm
+
+Visual Keywords
+
+Typography First
+
+Wide Whitespace
+
+Editorial Layout
+
+Modern Premium
+
+Minimal Structure
+
+Learning Optimized
+
+---------------
+
+Like
+
+Apple Education
+
+Notion
+
+Linear
+
+Stripe
+
+Raycast
+
+---------------
+
+Avoid
+
+Generic Dashboard
+
+Cheap Gradient
+
+Random Cards
+
+Template UI
+
+Over Decoration
+
+Visual Noise

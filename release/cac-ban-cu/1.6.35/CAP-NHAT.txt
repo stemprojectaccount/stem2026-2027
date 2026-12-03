@@ -1,0 +1,3 @@
+SmartStudy 1.6.35
+
+Trở lại bảng màu xanh dương cũ (như 1.6.32); màn đăng nhập có lại linh thú mèo; thẻ chọn chế độ bỏ ảnh chụp: một bên là mèo, một bên là các ký hiệu tay; màn ngoài ít chữ hơn, nền sáng và nhiều màu hơn.

@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Be Vietnam Pro", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+:root {
+  --qs-canvas: #F7F8FA;
+  --qs-surface: #FFFFFF;
+  --qs-surface-muted: #EEF1F6;
+  --qs-border: #E1E6EF;
+  --qs-border-strong: #C9D2E1;
+  --qs-ink: #141923;
+  --qs-ink-secondary: #475467;
+  --qs-ink-muted: #556174;
+  --qs-accent: #1D4ED8;
+  --qs-accent-hover: #1E40AF;
+  --qs-accent-soft: #EFF4FF;
+  --qs-accent-ink: #1E3A8A;
+  --qs-success: #15803D;
+  --qs-success-soft: #F0FDF4;
+  --qs-warning: #B45309;
+  --qs-warning-soft: #FFFBEB;
+  --qs-danger: #B91C1C;
+  --qs-danger-soft: #FEF2F2;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+html {
+  font-family: var(--font-sans);
+  background-color: var(--qs-canvas);
+  color: var(--qs-ink);
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  min-height: 100dvh;
+  overflow-x: hidden;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

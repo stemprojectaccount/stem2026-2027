@@ -1,0 +1,3 @@
+SmartStudy 1.6.26
+
+Màn hình vào app tách 2 chế độ: Tiêu chuẩn và Hỗ trợ (khiếm thính, khó vận động); trợ lý giọng nói luôn nghe, gọi “Này SmartStudy” để nói thay bấm và hỏi bài, nhận giọng ngay trong máy không cần mạng; tự tải AI về máy khi mở app.

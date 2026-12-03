@@ -1,0 +1,3 @@
+SmartStudy 1.6.34
+
+Trợ lý AI tự giới thiệu là SmartStudy; màn hình vào gọn hơn, không hình; bỏ Góc giáo viên; trợ lý giọng nói bỏ qua tiếng quạt và tiếng nói vọng xa; màu xám đổi sang tông Teal.

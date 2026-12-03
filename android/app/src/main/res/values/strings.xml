@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">SmartStudy</string>
+    <string name="title_activity_main">SmartStudy</string>
+    <string name="package_name">vn.smartstudy.app</string>
+    <string name="custom_url_scheme">vn.smartstudy.app</string>
+    <string name="study_lock_accessibility_label">SmartStudy – Chặn web game</string>
+    <string name="study_lock_accessibility_description">Khoá học tập của SmartStudy dùng quyền này chỉ để đọc địa chỉ trang web trên thanh địa chỉ của trình duyệt (Chrome, Cốc Cốc, Samsung Internet…) nhằm nhận biết trang game và chặn khi chưa học. Không đọc nội dung trang, tin nhắn hay mật khẩu, và không gửi dữ liệu đi đâu.</string>
+    <string name="study_lock_device_admin_desc">Cho phép Khoá học tập ghim màn hình học và chống gỡ cài đặt khi đang khoá. Phụ huynh tự bật qua ADB và có thể gỡ bất cứ lúc nào.</string>
+</resources>

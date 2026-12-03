@@ -1,0 +1,61 @@
+# EXECUTION SYSTEM
+
+STEP 1
+
+Read Master Index
+
+STEP 2
+
+Identify Project Type
+
+STEP 3
+
+Read Related Skills
+
+STEP 4
+
+Read Related Data
+
+STEP 5
+
+Read Related Scripts
+
+STEP 6
+
+Build Skill Audit
+
+STEP 7
+
+Resolve Conflicts
+
+STEP 8
+
+Extract Tokens
+
+STEP 9
+
+Build Design System
+
+STEP 10
+
+Generate UX
+
+STEP 11
+
+Generate UI
+
+STEP 12
+
+Generate Components
+
+STEP 13
+
+Self Review
+
+STEP 14
+
+Refine
+
+STEP 15
+
+Final Output

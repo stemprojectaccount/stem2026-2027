@@ -1,0 +1,6 @@
+{
+  "name": "TextCleaner",
+  "description": "Ứng dụng web dọn định dạng văn bản copy từ tài liệu/PDF, lọc đường link và sắp xếp danh sách nhanh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

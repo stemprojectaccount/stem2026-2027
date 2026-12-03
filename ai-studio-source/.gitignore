@@ -1,0 +1,20 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+release/
+ai-studio-source/
+api-keys.env
+dist-android/
+android/keystore.properties
+*.jks
+
+api-keys/keys.env
+api-keys/user-keys.json
+
+# firebase-admin-key.json is NOT listed here on purpose: AI Studio hides ignored files and then deletes
+# them on the next Save. scripts/export-web-source.cjs refuses to export it, so it never reaches GitHub.
