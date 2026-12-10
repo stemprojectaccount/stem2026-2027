@@ -1,9 +1,9 @@
 // "Hướng dẫn sử dụng": the first time a student signs in, walk them through the main parts of the app.
-// Everything around the part being shown is dimmed and blurred. Standard and "khó vận động" modes read each
-// step aloud; "khó nghe" mode shows the text only (bigger) and never plays sound.
+// Everything around the part being shown is dimmed and blurred. Steps are read aloud automatically only when
+// "Đọc to" is on in Hỗ trợ học tập; otherwise the "Nghe lại" button reads on demand. "khó nghe" mode never plays sound.
 import { useCallback, useEffect, useLayoutEffect, useState } from "react";
 import { ArrowLeft, ArrowRight, Volume2, X } from "lucide-react";
-import { useSupportNeed } from "../lib/support/profile";
+import { useSupportNeed, useSupportProfile } from "../lib/support/profile";
 import { speakVi, stopSpeaking } from "../features/tools/conversation/speakVi";
 
 const DONE_KEY = "smartstudy_tour_done";
@@ -42,6 +42,8 @@ const otherDialogOpen = () => !!document.querySelector('[aria-modal="true"]:not(
 export function GuidedTour({ enabled }: { enabled: boolean }) {
   const need = useSupportNeed();
   const talk = need !== "hearing";
+  const profile = useSupportProfile();
+  const autoRead = talk && profile.readAloud; // auto-reading surprised students (2026-12-10)
   const [open, setOpen] = useState(false);
   const [i, setI] = useState(0);
   const [rect, setRect] = useState<DOMRect | null>(null);
@@ -99,9 +101,9 @@ export function GuidedTour({ enabled }: { enabled: boolean }) {
 
   useEffect(() => {
     if (!shown) return;
-    say();
+    if (autoRead) say();
     return () => stopSpeaking();
-  }, [shown, i, say]);
+  }, [shown, i, say, autoRead]);
 
   useEffect(() => {
     if (!shown) return;

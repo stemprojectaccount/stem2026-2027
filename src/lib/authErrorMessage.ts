@@ -3,14 +3,16 @@
 export function authErrorMessage(code: string): string {
   switch (code) {
     case "auth/popup-blocked":
-      return "Trình duyệt đã chặn cửa sổ đăng nhập. Hãy bấm nút \"Đăng nhập chuyển trang\" bên dưới.";
+      return "Trình duyệt đã chặn cửa sổ đăng nhập. Máy tính: bấm biểu tượng chặn cửa sổ trên thanh địa chỉ, chọn \"Luôn cho phép\". iPhone/iPad: Cài đặt → Safari → tắt \"Chặn cửa sổ bật lên\". Rồi bấm đăng nhập lại.";
+    case "smartstudy/in-app-browser":
+      return "Bạn đang mở SmartStudy trong Zalo/Facebook. Google không cho đăng nhập ở đây: bấm ⋮ hoặc ··· rồi chọn \"Mở bằng trình duyệt\" (Chrome/Safari) và đăng nhập lại.";
     case "auth/popup-closed-by-user":
     case "auth/cancelled-popup-request":
       return "Bạn đã đóng cửa sổ Google trước khi xong. Bấm đăng nhập để thử lại.";
     case "auth/network-request-failed":
       return "Mất kết nối mạng. Kiểm tra Wi‑Fi hoặc 4G rồi thử lại.";
     case "auth/operation-not-supported-in-this-environment":
-      return "Trình duyệt này không mở được cửa sổ đăng nhập. Hãy dùng \"Đăng nhập chuyển trang\".";
+      return "Trình duyệt này không mở được cửa sổ đăng nhập. Hãy mở SmartStudy bằng Chrome, Edge hoặc Safari rồi đăng nhập lại.";
     case "auth/unauthorized-domain":
       return "Phiên bản app này chưa được cấp phép đăng nhập Google. Bạn vẫn học được ở chế độ Khách.";
     case "auth/user-disabled":

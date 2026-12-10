@@ -273,7 +273,7 @@ export default function ToolsHub(_props: { onNavigateTab?: (tab: string) => void
         {visible.length === 0 ? (
           <p className="rounded-2xl border border-dashed border-slate-300 bg-white px-4 py-8 text-center text-sm text-slate-600">Không tìm thấy công cụ phù hợp.</p>
         ) : (
-          <div data-rv className="grid gap-4 [grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr))]">
+          <div className="grid gap-4 [grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr))]">
             {visible.map((t) => {
               const Icon = t.icon;
               const ink = t.ink ? "text-[#1F2937]" : "text-white";

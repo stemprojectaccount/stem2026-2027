@@ -6,7 +6,7 @@ import { SupportAskDialog } from "./support/SupportFirstRun";
 import { PinLoginDialog } from "./PinLogin";
 import { FaceLoginDialog } from "./FaceUnlock";
 import { isSupportActive, setSupportNeed, setSupportProfile, useSupportProfile, type SupportNeed, type SupportProfile } from "../lib/support/profile";
-import { isDesktopApp, isNativeMobileApp } from "../firebase";
+import { canUseRedirectSignIn, isDesktopApp, isNativeMobileApp } from "../firebase";
 import { authErrorMessage, isUserCancelled } from "../lib/authErrorMessage";
 import { getLoginRole, setLoginRole, type LoginRole } from "../lib/familyLink";
 
@@ -198,7 +198,7 @@ export default function FullScreenAuthPortal({
   useEffect(() => { try { localStorage.setItem(SEEN_KEY, "1"); } catch {} }, []);
   const [errorMessage, setErrorMessage] = useState<string | null>(null);
   const [showRedirectOption, setShowRedirectOption] = useState<boolean>(() => {
-    return typeof window !== "undefined" && (
+    return typeof window !== "undefined" && canUseRedirectSignIn() && (
       /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || window.innerWidth < 768
     );
   });
@@ -221,7 +221,7 @@ export default function FullScreenAuthPortal({
       }
       // "Chuyển trang" (redirect) only works in a real browser, never inside the apps
       setShowRedirectOption(
-        !inApp &&
+        !inApp && canUseRedirectSignIn() &&
           ["auth/popup-blocked", "auth/popup-closed-by-user", "auth/operation-not-supported-in-this-environment", "auth/internal-error"].includes(code)
       );
     } finally {

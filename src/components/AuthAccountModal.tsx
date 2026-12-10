@@ -2,7 +2,7 @@ import React, { useState, useRef, useEffect } from "react";
 import { User as UserIcon, LogOut, Cloud, CloudCheck, RefreshCw, ShieldCheck, X, CheckCircle2, Flame, Trophy, ExternalLink, AlertCircle, Globe } from "lucide-react";
 import { User } from "firebase/auth";
 import { SyncStatus } from "../hooks/useFirestoreSync";
-import { isDesktopApp, isNativeMobileApp } from "../firebase";
+import { canUseRedirectSignIn, isDesktopApp, isNativeMobileApp } from "../firebase";
 import { authErrorMessage, isUserCancelled } from "../lib/authErrorMessage";
 import { UserProgress } from "../types";
 import { WisdomCoinIcon } from "./CustomMascots";
@@ -38,7 +38,7 @@ export default function AuthAccountWidget({
   const [isLoggingIn, setIsLoggingIn] = useState(false);
   const [errorMessage, setErrorMessage] = useState<string | null>(null);
   const [showRedirectOption, setShowRedirectOption] = useState<boolean>(() => {
-    return typeof window !== "undefined" && (
+    return typeof window !== "undefined" && canUseRedirectSignIn() && (
       /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || window.innerWidth < 768
     );
   });
@@ -94,7 +94,7 @@ export default function AuthAccountWidget({
       setErrorMessage(inApp && isUserCancelled(code, err?.message || "") ? null : authErrorMessage(code));
       // "Chuyển trang" (redirect) only works in a real browser, never inside the apps
       setShowRedirectOption(
-        !inApp &&
+        !inApp && canUseRedirectSignIn() &&
           ["auth/popup-blocked", "auth/popup-closed-by-user", "auth/operation-not-supported-in-this-environment", "auth/internal-error"].includes(code)
       );
     } finally {

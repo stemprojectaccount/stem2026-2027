@@ -1258,9 +1258,11 @@ html.ss-dark [data-settings-modal="true"] .bg-slate-900.border-indigo-500\/60 {
     inset 0 -1px 0 rgba(186, 230, 253, 0.55);
 }
 
-/* Isolate main content scroll area so header/sidebar hover states never trigger reflows */
+/* Isolate main content scroll area so header/sidebar hover states never trigger reflows.
+   Only "style": "layout" made #main_content_scroll its own stacking context, so #spotlight_page_dimmer
+   covered the hovered .ss-spot card too (it darkened instead of lifting above the dim, 2026-12-10). */
 #main_content_scroll {
-  contain: layout style;
+  contain: style;
 }
 
 /* Default base state for tab floating tooltips & sidebar hover pills */
@@ -2963,4 +2965,17 @@ html.ss-dark:not(.ss-effects-off):not(.ss-reduce-motion-chon) .spotlight-toolbar
 .ss-tn > svg:first-child { transition: translate 0.4s var(--ux-spring); }
 @media (hover: hover) and (pointer: fine) {
   html:not(.ss-effects-off):not(.ss-reduce-motion-chon) .ss-tn:is(:hover, :focus-visible) > svg:first-child { translate: 0 -2px; }
+}
+
+/* Readable default text (2026-12-10): 8–11px labels and text-xs/text-sm read too small on classroom screens.
+   Only the page content (#main_content_scroll) grows; the app frame (top bar, bottom bar, menus) keeps its
+   size so its buttons never crowd. Theme variables are used so sm:/md: size variants still apply.
+   "Cỡ chữ" in Hỗ trợ học tập (html.ss-text-scaled) keeps its own rules above. */
+html:not(.ss-text-scaled) #main_content_scroll {
+  --text-xs: 0.875rem;    /* 14px (was 12px) */
+  --text-sm: 1rem;        /* 16px (was 14px) */
+  --text-base: 1.0625rem; /* 17px (was 16px) */
+}
+html:not(.ss-text-scaled) #main_content_scroll :is(.text-\[8px\], .text-\[9px\], .text-\[10px\], .text-\[10\.5px\], .text-\[11px\]) {
+  font-size: 13px;
 }
