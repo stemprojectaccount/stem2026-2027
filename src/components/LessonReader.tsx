@@ -4,7 +4,7 @@ import { createPortal } from "react-dom";
 import ReactMarkdown from "react-markdown";
 import LessonQRCode from "./LessonQRCode";
 import { mathRemarkPlugins, mathRehypePlugins, normalizeMathInText } from "../lib/mathFormatter";
-import { ArrowLeft, BookOpen, CheckCircle, Sparkles, Save, PenTool, Printer, Type, Clock, X, ChevronLeft, ChevronRight, Sliders, Award, FileDown, Download, CheckCircle2, Loader2, FileText, Check, Copy, Play, Pause, Volume1, Volume2, VolumeX, RotateCcw, Moon, Sun, Share2, QrCode, ClipboardCheck } from "lucide-react";
+import { ArrowLeft, BookOpen, CheckCircle, Sparkles, PenTool, Printer, X, ChevronLeft, ChevronRight, Sliders, Clock, FileDown, Download, CheckCircle2, Loader2, FileText, Check, Copy, Play, Pause, Volume2, VolumeX, RotateCcw, Moon, Sun, Share2, QrCode, Ellipsis } from "lucide-react";
 import { Lesson } from "../types";
 import { jsPDF } from "jspdf";
 import html2canvas from "html2canvas";
@@ -141,12 +141,12 @@ export default function LessonReader({
     return "normal";
   });
   const [showAppearanceMenu, setShowAppearanceMenu] = useState(false);
+  // Dark reading mode removed with the app's dark mode (2026-12-10): always light, old saved flag cleared.
   const [isDarkReader, setIsDarkReader] = useState<boolean>(() => {
     try {
-      return localStorage.getItem(READER_DARK_MODE_STORAGE_KEY) === "true";
-    } catch {
-      return false;
-    }
+      localStorage.removeItem(READER_DARK_MODE_STORAGE_KEY);
+    } catch {}
+    return false;
   });
 
   const handleToggleDarkReader = () => {
@@ -161,12 +161,6 @@ export default function LessonReader({
     });
   };
 
-  const currentFontSizeIdx = Math.max(
-    0,
-    FONT_SIZE_STEPS.findIndex((s) => s.id === fontSize)
-  );
-  const currentFontSizeMeta = FONT_SIZE_STEPS[currentFontSizeIdx] || FONT_SIZE_STEPS[1];
-
   const handleSelectFontSize = (nextSize: FontSize) => {
     setFontSize(nextSize);
     try {
@@ -176,17 +170,12 @@ export default function LessonReader({
     }
   };
 
-  const handleStepFontSize = (delta: -1 | 1) => {
-    const nextIdx = Math.max(0, Math.min(FONT_SIZE_STEPS.length - 1, currentFontSizeIdx + delta));
-    handleSelectFontSize(FONT_SIZE_STEPS[nextIdx].id);
-  };
 
-  // Web Speech API (Text-to-Speech) states & refs
   const [speechStatus, setSpeechStatus] = useState<"idle" | "playing" | "paused">("idle");
   const [speechRate, setSpeechRate] = useState<ReadingSpeed>(1);
   const [speechVolume, setSpeechVolume] = useState<number>(1);
   // Phones show only the play controls; voice, speed and volume open on demand
-  const [isSpeechSettingsOpen, setIsSpeechSettingsOpen] = useState(false);
+  const readerMoreRef = useRef<HTMLDetailsElement>(null);
   const [availableVoices, setAvailableVoices] = useState<SpeechSynthesisVoice[]>([]);
   const [selectedVoiceURI, setSelectedVoiceURI] = useState<string>("ai:Lan");
   const [currentChunkIdx, setCurrentChunkIdx] = useState<number>(0);
@@ -638,11 +627,6 @@ export default function LessonReader({
     }
   };
 
-  const handleCycleSpeechRate = () => {
-    const currentIdx = READING_SPEED_OPTIONS.indexOf(speechRate);
-    const nextRate = READING_SPEED_OPTIONS[(currentIdx + 1) % READING_SPEED_OPTIONS.length];
-    handleSelectSpeechRate(nextRate);
-  };
 
   const handleSelectVoice = (voiceURI: string) => {
     selectedVoiceURIRef.current = voiceURI;
@@ -1689,286 +1673,273 @@ export default function LessonReader({
 
   // Typography CSS classes mapped to user fontSize choice
   const typographyClasses = useMemo(() => {
-    let bodySize = "text-base md:text-[17px]";
+    let bodySize = "text-[17px] md:text-[18px]";
     let h1Size = "text-2xl md:text-3xl";
     let h2Size = "text-xl md:text-2xl";
     let h3Size = "text-lg md:text-xl";
-    let quoteSize = "text-base md:text-[17px]";
-    let followAlongSize = "text-xs";
+    let quoteSize = "text-[17px] md:text-[18px]";
 
     if (fontSize === "small") {
-      bodySize = "text-[14px] md:text-[15px]";
+      bodySize = "text-[16px]";
       h1Size = "text-xl md:text-2xl";
       h2Size = "text-lg md:text-xl";
       h3Size = "text-base md:text-lg";
-      quoteSize = "text-[14px] md:text-[15px]";
-      followAlongSize = "text-[11px]";
+      quoteSize = "text-[16px]";
     } else if (fontSize === "large") {
       bodySize = "text-lg md:text-[19px]";
       h1Size = "text-3xl md:text-4xl";
       h2Size = "text-2xl md:text-3xl";
       h3Size = "text-xl md:text-2xl";
       quoteSize = "text-lg md:text-[19px]";
-      followAlongSize = "text-sm";
     } else if (fontSize === "xlarge") {
       bodySize = "text-xl md:text-[22px]";
       h1Size = "text-3xl md:text-[40px]";
       h2Size = "text-2xl md:text-3xl";
       h3Size = "text-xl md:text-2xl";
       quoteSize = "text-xl md:text-[22px]";
-      followAlongSize = "text-base";
     } else if (fontSize === "huge") {
       bodySize = "text-2xl md:text-[25px]";
       h1Size = "text-4xl md:text-5xl";
       h2Size = "text-3xl md:text-4xl";
       h3Size = "text-2xl md:text-3xl";
       quoteSize = "text-2xl md:text-[25px]";
-      followAlongSize = "text-lg";
     }
 
     const bodyColor = isDarkReader ? "text-slate-100" : "text-slate-700";
-    const h1Color = isDarkReader ? "text-sky-200 border-slate-700" : "text-sky-950 border-sky-200";
-    const h2Color = isDarkReader ? "text-sky-300" : "text-sky-900";
+    const h1Color = isDarkReader ? "text-slate-100 border-slate-700" : "text-slate-900 border-slate-200";
+    const h2Color = isDarkReader ? "text-slate-100" : "text-slate-900";
     const h3Color = isDarkReader ? "text-slate-100" : "text-slate-800";
 
       return {
-        body: `${bodySize} leading-relaxed ${bodyColor} transition-all duration-150`,
+        body: `${bodySize} leading-[1.75] ${bodyColor} transition-all duration-150`,
         h1: `${h1Size} font-display font-black leading-tight ${h1Color} mb-4 mt-6 transition-all duration-150`,
         h2: `${h2Size} font-display font-extrabold leading-snug ${h2Color} mb-3 mt-6 transition-all duration-150`,
         h3: `${h3Size} font-display font-bold leading-snug ${h3Color} mb-2 mt-5 transition-all duration-150`,
-        li: `${bodySize} leading-relaxed ${bodyColor} transition-all duration-150`,
+        li: `${bodySize} leading-[1.75] ${bodyColor} transition-all duration-150`,
         pMargin: "mb-4",
-        blockquote: `my-6 p-4 md:p-5 ${quoteSize} leading-relaxed transition-all duration-150`,
-        followAlong: `${followAlongSize} leading-relaxed`
+        blockquote: `my-6 p-4 md:p-5 ${quoteSize} leading-relaxed transition-all duration-150`
       };
   }, [fontSize, isDarkReader]);
+
+  const readerAction = "inline-flex min-h-11 items-center gap-2 rounded-lg px-2.5 text-sm font-semibold text-slate-700 hover:bg-slate-100 focus-visible:outline-2 focus-visible:outline-teal-700 disabled:opacity-40";
+  const readerSelect = "min-h-11 w-full rounded-lg border border-slate-200 bg-white px-2 text-base text-slate-900";
+  const closeReaderActions = () => {
+    if (readerMoreRef.current) readerMoreRef.current.open = false;
+  };
+  const speechTextForCopy = speechStatus !== "idle" ? speechChunks[currentChunkIdx] : "";
+  const readerCopyLabel = selectedTextSegment ? "Sao chép đoạn đã chọn" : speechTextForCopy ? "Sao chép câu đang đọc" : "Sao chép nội dung";
+  const copyFromReaderToolbar = (addToNotes: boolean) => {
+    const text = selectedTextSegment || speechTextForCopy || getFullPlainLessonText();
+    closeReaderActions();
+    void copyTextToClipboard(text, addToNotes ? "main-copy-to-notes" : "main-copy", addToNotes);
+  };
 
   return (
     <div
       ref={readerShellRef}
       data-lesson-reader-shell="true"
-      className={`relative transition-all duration-300 space-y-6 max-w-5xl mx-auto`}
+      className="relative mx-auto max-w-6xl space-y-4"
     >
 
       {/* 1. Reading Progress Bar (Pinned to top of browser viewport) */}
-      <div className="fixed top-0 left-0 right-0 h-1 bg-sky-200/50 z-50">
+      <div className="fixed inset-x-0 top-0 z-50 h-0.5 bg-slate-200">
         <div 
-          className="h-full bg-sky-600 transition-all duration-150 ease-out"
+          className="h-full bg-teal-600 transition-all duration-150 ease-out"
           style={{ width: `${scrollProgress}%` }}
         />
       </div>
 
-      {/* 2. Top Header / Control Toolbar */}
-        <div className="relative z-30 flex flex-wrap items-center justify-between gap-4 border-b border-sky-200/80 pb-4">
-          <button 
-            onClick={handleBackWithScrollSave}
-            className="inline-flex items-center gap-2 px-4 py-2 bg-sky-100 hover:bg-sky-200 text-sky-900 text-xs font-bold rounded-xl border border-sky-300/70 transition-all cursor-pointer"
+      <header className="space-y-2 px-1">
+        <button type="button" onClick={handleBackWithScrollSave} className={readerAction}>
+          <ArrowLeft aria-hidden="true" className="size-4" />
+          Thư viện
+        </button>
+        <h1 className="break-words text-3xl font-bold leading-tight text-slate-900 md:text-4xl">
+          {lesson.title}
+        </h1>
+        <p className="flex flex-wrap gap-x-2 gap-y-1 text-sm text-slate-600">
+          {lesson.grade && <span>{lesson.grade}</span>}
+          {lesson.bookName && <span>{lesson.bookName}</span>}
+          <span>Khoảng {readingTimeMinutes} phút đọc</span>
+        </p>
+      </header>
+
+      <section
+        aria-label="Công cụ đọc bài"
+        className={`z-30 rounded-xl border border-slate-200 bg-white px-2 py-1.5 sm:px-3 ${speechStatus !== "idle" ? "sticky top-0 has-[section_button[aria-pressed=true]]:relative" : "relative"}`}
+      >
+        <div className="flex flex-wrap items-center gap-1">
+          <button
+            type="button"
+            onClick={handleToggleSpeech}
+            disabled={!speechSupported}
+            aria-label={!speechSupported ? "Trình duyệt không hỗ trợ đọc thành tiếng" : undefined}
+            className="inline-flex min-h-11 items-center gap-2 rounded-lg bg-teal-700 px-3 text-sm font-semibold text-white hover:bg-teal-800 disabled:bg-slate-200 disabled:text-slate-600"
           >
-            <ArrowLeft className="w-4 h-4" />
-            <span>Quay lại Thư Viện</span>
+            {speechStatus === "playing" ? <Pause aria-hidden="true" className="size-4" /> : <Play aria-hidden="true" className="size-4" />}
+            {speechStatus === "playing" ? "Tạm dừng" : speechStatus === "paused" ? "Tiếp tục" : "Nghe bài"}
           </button>
-
-          <div className="reader-toolbar-actions flex flex-wrap items-center gap-2">
-            {/* Web Speech API Play/Pause Button & Speed Selector in Standard Header */}
-            {speechSupported && (
-              <div className="inline-flex items-center gap-1 bg-sky-100/95 p-1 rounded-xl border border-sky-300/80 shadow-2xs">
-                <button
-                  type="button"
-                  onClick={handleToggleSpeech}
-                  aria-pressed={speechStatus === "playing"}
-                  aria-label={speechStatus === "playing" ? "Tạm dừng đọc bài học" : "Nghe đọc bài học"}
-                  className={`px-3 py-1.5 rounded-lg text-xs font-extrabold flex items-center gap-1.5 transition-all cursor-pointer ${
-                    speechStatus === "playing"
-                      ? "bg-sky-600 text-white shadow-2xs"
-                      : speechStatus === "paused"
-                      ? "bg-amber-500 text-white"
-                      : "bg-sky-200/80 hover:bg-sky-300 text-sky-950"
-                  }`}
-                  title={speechStatus === "playing" ? "Tạm dừng nghe bài học" : "Nghe giọng đọc nội dung bài học"}
+          <button
+            type="button"
+            onClick={() => handleToggleAISummary(false)}
+            aria-expanded={aiSummaryState.open}
+            className={readerAction}
+          >
+            {aiSummaryState.loading && <Loader2 aria-hidden="true" className="size-4 animate-spin" />}
+            Tóm tắt
+          </button>
+          <details name="lesson-toolbar" className="relative">
+            <summary className={`${readerAction} list-none [&::-webkit-details-marker]:hidden`}>
+              <Sliders aria-hidden="true" className="size-4" />
+              Cài đặt
+            </summary>
+            <div className="absolute right-0 top-full z-10 mt-1 grid max-h-[60vh] w-[min(17rem,75vw)] gap-3 overflow-y-auto rounded-xl border border-slate-200 bg-white p-3 text-sm text-slate-800 shadow-lg sm:left-0 sm:right-auto">
+              <label className="grid gap-1 font-semibold">
+                Cỡ chữ <span className="sr-only">bài học</span>
+                <select
+                  value={fontSize}
+                  onChange={(event) => handleSelectFontSize(event.target.value as typeof fontSize)}
+                  className={readerSelect}
                 >
-                  {speechStatus === "playing" ? (
-                    <Pause className="w-3.5 h-3.5 fill-current" />
-                  ) : (
-                    <Play className="w-3.5 h-3.5 fill-current" />
-                  )}
-                  <span>
-                    {speechStatus === "playing"
-                      ? "Tạm dừng"
-                      : speechStatus === "paused"
-                      ? "Tiếp tục nghe"
-                      : "Nghe bài học"}
-                  </span>
-                </button>
-                <div className="hidden sm:flex items-center gap-0.5 bg-sky-200/60 p-0.5 rounded-lg" role="group" aria-label="Chọn tốc độ đọc">
-                  {READING_SPEED_OPTIONS.map((rate) => (
+                  {FONT_SIZE_STEPS.map(({ id, label, scaleLabel }) => <option key={id} value={id}>{label} ({scaleLabel})</option>)}
+                </select>
+              </label>
+              <button type="button" onClick={handleToggleDarkReader} aria-pressed={isDarkReader} className={readerAction}>
+                {isDarkReader ? <Sun aria-hidden="true" className="size-4" /> : <Moon aria-hidden="true" className="size-4" />}
+                Giao diện đọc tối
+              </button>
+              {speechSupported && (
+                <>
+                  <label className="grid gap-1 font-semibold">
+                    Giọng đọc
+                    <select value={selectedVoiceURI} onChange={(event) => handleSelectVoice(event.target.value)} className={readerSelect}>
+                      {AI_VOICES.map(({ id, label }) => <option key={id} value={id}>{label}</option>)}
+                      {availableVoices.length === 0 && <option value="">Giọng mặc định (vi-VN)</option>}
+                      {availableVoices.map((voice) => (
+                        <option key={voice.voiceURI} value={voice.voiceURI}>{voice.name} ({voice.lang})</option>
+                      ))}
+                    </select>
+                  </label>
+                  <label className="grid gap-1 font-semibold">
+                    Tốc độ đọc
+                    <select value={speechRate} onChange={(event) => handleSelectSpeechRate(Number(event.target.value))} className={readerSelect}>
+                      {READING_SPEED_OPTIONS.map((rate) => <option key={rate} value={rate}>{rate}×</option>)}
+                    </select>
+                  </label>
+                  <div className="flex items-center gap-2">
                     <button
-                      key={rate}
                       type="button"
-                      onClick={() => handleSelectSpeechRate(rate)}
-                      aria-pressed={speechRate === rate}
-                      className={`px-1.5 py-0.5 rounded-md text-[11px] font-black transition-all cursor-pointer num ${
-                        speechRate === rate
-                          ? "bg-sky-600 text-white shadow-2xs"
-                          : "text-sky-900 hover:bg-sky-200"
-                      }`}
-                      title={`Tốc độ đọc ${rate}x`}
+                      onClick={handleToggleSpeechMute}
+                      aria-label={speechVolume === 0 ? "Bật tiếng giọng đọc" : "Tắt tiếng giọng đọc"}
+                      className={readerAction}
                     >
-                      {rate}x
+                      {speechVolume === 0 ? <VolumeX aria-hidden="true" className="size-4" /> : <Volume2 aria-hidden="true" className="size-4" />}
                     </button>
-                  ))}
-                </div>
-                {speechStatus !== "idle" && (
-                  <button
-                    type="button"
-                    onClick={stopSpeechPlayback}
-                    aria-label="Dừng đọc và quay về đầu bài"
-                    className="p-1.5 rounded-lg text-sky-800 hover:bg-sky-200 transition-colors cursor-pointer"
-                    title="Dừng và đọc lại từ đầu"
-                  >
-                    <RotateCcw className="w-3.5 h-3.5" />
-                  </button>
-                )}
-              </div>
-            )}
-
-            {/* Font Size Adjustment Control (A- / Slider / A+) in Standard Settings Bar */}
-            <div
-              className="inline-flex items-center gap-1.5 bg-sky-100/95 px-2.5 py-1.5 rounded-xl border border-sky-300/80 shadow-2xs"
-              role="group"
-              aria-label="Điều chỉnh cỡ chữ bài học"
+                    <input
+                      type="range"
+                      min={0}
+                      max={1}
+                      step={0.05}
+                      value={speechVolume}
+                      onChange={(event) => handleChangeSpeechVolume(Number(event.target.value))}
+                      aria-label="Âm lượng giọng đọc"
+                      aria-valuetext={`${Math.round(speechVolume * 100)}%`}
+                      className="min-w-0 flex-1 accent-teal-700"
+                    />
+                  </div>
+                </>
+              )}
+            </div>
+          </details>
+          <details
+            ref={readerMoreRef}
+            name="lesson-toolbar"
+            className="relative"
+            onBlur={(event) => {
+              if (event.relatedTarget && !event.currentTarget.contains(event.relatedTarget)) closeReaderActions();
+            }}
+            onKeyDown={(event) => {
+              if (event.key === "Escape" && event.currentTarget.open) {
+                event.stopPropagation();
+                event.currentTarget.querySelector("summary")?.focus();
+                closeReaderActions();
+              }
+            }}
+          >
+            <summary
+              aria-label="Thao tác khác"
+              title="Thao tác khác"
+              className={`${readerAction} min-w-11 justify-center list-none [&::-webkit-details-marker]:hidden`}
             >
-              <Type className="w-3.5 h-3.5 text-sky-700 shrink-0" />
-              <span className="text-[11px] font-extrabold text-sky-900 hidden md:inline">Cỡ chữ:</span>
-              <button
-                type="button"
-                onClick={() => handleStepFontSize(-1)}
-                disabled={currentFontSizeIdx <= 0}
-                aria-label="Giảm cỡ chữ (A-)"
-                className="px-2 py-0.5 rounded-lg bg-sky-200/80 hover:bg-sky-300 text-sky-950 text-xs font-black disabled:opacity-35 disabled:cursor-not-allowed transition-colors cursor-pointer"
-                title="Thu nhỏ cỡ chữ (A-)"
-              >
-                A-
+              <Ellipsis aria-hidden="true" className="size-5" />
+            </summary>
+            <div className="absolute right-0 top-full z-10 mt-1 grid w-52 rounded-xl border border-slate-200 bg-white p-1.5 shadow-lg">
+              <button type="button" className={readerAction} onClick={() => { closeReaderActions(); setShowExportModal(true); }}>
+                <FileDown aria-hidden="true" className="size-4" /> Xuất PDF
+              </button>
+              <button type="button" className={readerAction} onClick={() => { closeReaderActions(); handleToggleSharePopover(); }}>
+                <QrCode aria-hidden="true" className="size-4" /> Chia sẻ QR
+              </button>
+              <button type="button" className={readerAction} onClick={() => copyFromReaderToolbar(false)}>
+                <Copy aria-hidden="true" className="size-4" /> {readerCopyLabel}
+              </button>
+              <button type="button" className={readerAction} onClick={() => copyFromReaderToolbar(true)}>
+                <PenTool aria-hidden="true" className="size-4" /> Chép vào sổ tay
+              </button>
+            </div>
+          </details>
+        </div>
+        <div className="px-1 [&>section]:mb-0 [&>section>div:first-child>button]:min-h-11 [&>section>div:first-child>button]:border-transparent [&>section>div:first-child>button]:bg-transparent">
+          <EasyReadPanel key={lesson.id} lesson={lesson} dark={false} />
+        </div>
+        {speechError && <p role="alert" className="px-2 py-1 text-sm text-rose-700">{speechError}</p>}
+        {speechStatus !== "idle" && (
+          <div className="mt-1 space-y-1 border-t border-slate-200">
+            <div className="flex flex-wrap items-center gap-1">
+              <button type="button" onClick={() => handleStepSpeechChunk(-1)} disabled={currentChunkIdx === 0} aria-label="Nghe câu trước" className={readerAction}>
+                <ChevronLeft aria-hidden="true" className="size-4" />
+              </button>
+              <span className="text-sm tabular-nums text-slate-600">Câu {currentChunkIdx + 1}/{speechChunks.length}</span>
+              <button type="button" onClick={() => handleStepSpeechChunk(1)} disabled={currentChunkIdx >= speechChunks.length - 1} aria-label="Nghe câu tiếp theo" className={readerAction}>
+                <ChevronRight aria-hidden="true" className="size-4" />
               </button>
               <input
                 type="range"
                 min={0}
-                max={FONT_SIZE_STEPS.length - 1}
-                step={1}
-                value={currentFontSizeIdx}
-                onChange={(e) => {
-                  const idx = parseInt(e.target.value, 10);
-                  if (FONT_SIZE_STEPS[idx]) {
-                    handleSelectFontSize(FONT_SIZE_STEPS[idx].id);
-                  }
-                }}
-                aria-label="Thanh trượt cỡ chữ bài học"
-                aria-valuemin={90}
-                aria-valuemax={150}
-                aria-valuenow={parseInt(currentFontSizeMeta.scaleLabel, 10)}
-                aria-valuetext={`${currentFontSizeMeta.label} (${currentFontSizeMeta.scaleLabel})`}
-                className="w-16 sm:w-20 h-1.5 bg-sky-300 rounded-lg appearance-none cursor-pointer accent-sky-600"
+                max={Math.max(0, speechChunks.length - 1)}
+                value={currentChunkIdx}
+                disabled={speechChunks.length <= 1}
+                onChange={(event) => speakChunkAt(Number(event.target.value))}
+                aria-label="Tiến trình câu đang đọc"
+                aria-valuetext={`Câu ${currentChunkIdx + 1} trên ${speechChunks.length}`}
+                className="min-w-12 flex-1 accent-teal-700"
               />
-              <span
-                className="text-[11px] font-black text-sky-950 min-w-[36px] text-center num"
-                title={`Cỡ chữ: ${currentFontSizeMeta.label} (${currentFontSizeMeta.scaleLabel})`}
-              >
-                {currentFontSizeMeta.scaleLabel}
-              </span>
-              <button
-                type="button"
-                onClick={() => handleStepFontSize(1)}
-                disabled={currentFontSizeIdx >= FONT_SIZE_STEPS.length - 1}
-                aria-label="Tăng cỡ chữ (A+)"
-                className="px-2 py-0.5 rounded-lg bg-sky-200/80 hover:bg-sky-300 text-sky-950 text-xs font-black disabled:opacity-35 disabled:cursor-not-allowed transition-colors cursor-pointer"
-                title="Phóng to cỡ chữ (A+)"
-              >
-                A+
-              </button>
+              <button type="button" onClick={stopSpeechPlayback} className={readerAction}>Dừng</button>
             </div>
-
-            {/* Dark Reading Mode Toggle Button (Inverts reading card background & text for night study) */}
-            <button
-              type="button"
-              onClick={handleToggleDarkReader}
-              aria-pressed={isDarkReader}
-              aria-label={isDarkReader ? "Tắt giao diện đọc tối, chuyển về nền sáng" : "Bật giao diện đọc tối giảm mỏi mắt"}
-              className={`px-3.5 py-2 rounded-xl text-xs font-extrabold flex items-center gap-1.5 transition-all cursor-pointer border ${
-                isDarkReader
-                  ? "bg-slate-950 text-amber-300 border-amber-400/70 shadow-xs"
-                  : "bg-sky-100/95 hover:bg-sky-200 text-sky-950 border-sky-300/80 shadow-2xs"
-              }`}
-              title="Đảo ngược màu nền và văn bản trong thẻ đọc để giảm mỏi mắt khi học bài vào ban đêm"
-            >
-              {isDarkReader ? (
-                <Sun className="w-3.5 h-3.5 text-amber-300" />
-              ) : (
-                <Moon className="w-3.5 h-3.5 text-sky-800" />
-              )}
-              <span>{isDarkReader ? "Giao diện đọc tối: Bật" : "Giao diện đọc tối"}</span>
-            </button>
-
-            {/* Share & QR Code Button in Standard Header */}
-            <button
-              type="button"
-              onClick={handleToggleSharePopover}
-              aria-expanded={sharePopoverState.open}
-              className={`px-3.5 py-2 rounded-xl text-xs font-extrabold flex items-center gap-1.5 transition-all cursor-pointer border ${
-                sharePopoverState.open
-                  ? "bg-indigo-600 text-white border-indigo-700 shadow-xs"
-                  : "bg-sky-100/95 hover:bg-sky-200 text-sky-950 border-sky-300/80 shadow-2xs"
-              }`}
-              title="Chia sẻ liên kết bài học và tạo mã QR quét nhanh trên điện thoại"
-            >
-              <QrCode className="w-3.5 h-3.5 text-indigo-600" />
-              <span>Chia sẻ và Mã QR</span>
-            </button>
-
-            {/* Export to PDF Button */}
-            <button
-              onClick={() => setShowExportModal(true)}
-              className="px-4 py-2 rounded-xl ss-btn-grad text-white shadow-sm flex items-center gap-2 transition-all text-xs font-extrabold cursor-pointer active:scale-95"
-              title="Tải tài liệu học tập dạng PDF về máy để học offline hoặc in ấn"
-            >
-              <FileDown className="w-4 h-4" />
-              <span>Xuất sang PDF</span>
-              <span className="text-[10px] bg-white/25 px-1.5 py-0.5 rounded font-black tracking-wider uppercase">Offline</span>
-            </button>
-
-            {/* Mark complete button */}
-            <button
-              onClick={() => onToggleComplete(lesson.id)}
-              className={`px-3.5 py-2 rounded-xl text-xs font-bold flex items-center gap-1.5 transition-all cursor-pointer ${
-                lesson.completed
-                  ? "bg-emerald-100 text-emerald-800 border border-emerald-300"
-                  : "bg-sky-200 hover:bg-sky-300 text-sky-950 border border-sky-300 shadow-2xs"
-              }`}
-            >
-              <CheckCircle className={`w-4 h-4 ${lesson.completed ? "text-emerald-600 fill-emerald-100" : "text-sky-700"}`} />
-              <span>{lesson.completed ? "Đã hoàn thành ✓" : "Hoàn thành"}</span>
-            </button>
-
-            {/* Quiz button */}
-            <button
-              onClick={() => onStartQuizFromLesson(lesson)}
-              className="px-4 py-2 rounded-xl bg-sky-600 hover:bg-sky-700 text-white text-xs font-bold shadow-sm flex items-center gap-1.5 transition-all cursor-pointer"
-            >
-              <ClipboardCheck className="w-4 h-4 text-sky-200" />
-              <span>Làm bài kiểm tra</span>
-            </button>
+            <p className="max-h-10 overflow-y-auto px-2 pb-1 text-sm leading-snug text-slate-700">
+              {activeChunkWordTokens.map((token, index) => (
+                <React.Fragment key={token.start}>
+                  <span className={index === activeWordIdx ? "font-semibold text-teal-800 underline decoration-2 underline-offset-2" : undefined}>
+                    {token.word}
+                  </span>{" "}
+                </React.Fragment>
+              ))}
+            </p>
           </div>
-        </div>
+        )}
+      </section>
 
       {/* 3. Main Reading Area */}
-      <div className={`relative z-20 grid grid-cols-1 lg:grid-cols-12 gap-6 items-start`}>
+      <div className="relative z-20 grid grid-cols-1 items-start gap-4 lg:grid-cols-[minmax(0,1fr)_17rem] lg:gap-6">
         {/* The Main Lesson Reader Board */}
         <div
           id="lesson_reader_main"
           data-lesson-reader-main="true"
           data-dark-reader={isDarkReader ? "true" : "false"}
-          className={`lg:col-span-8 lesson-reader-main-surface rounded-2xl p-4 sm:p-6 md:p-10 space-y-6 border relative overflow-hidden transition-colors duration-300 ${
+          className={`lesson-reader-main-surface min-w-0 rounded-xl p-4 sm:p-7 lg:px-9 space-y-5 border relative overflow-hidden ${
             isDarkReader
-              ? "bg-slate-950 text-slate-100 border-slate-700/90 shadow-[0_20px_50px_-12px_rgba(2,6,23,0.85)]"
-              : "bg-white text-slate-800 border-slate-200/90 shadow-2xs"
+              ? "bg-slate-950 text-slate-100 border-slate-700"
+              : "bg-white text-slate-800 border-slate-200"
           }`}
         >
           {/* Scoped styles for inverted dark reading surface */}
@@ -1990,179 +1961,12 @@ export default function LessonReader({
             `}</style>
           )}
 
-          {/* Metadata badges & Copy to Clipboard Toolbar */}
-          <div className={`flex flex-wrap gap-2 items-center text-xs pb-2.5 border-b transition-colors duration-200 ${isDarkReader ? "border-slate-800" : "border-sky-200/80"}`}>
-            <span className={`px-2.5 py-1 font-extrabold rounded-lg border ${isDarkReader ? "bg-slate-900 text-sky-300 border-slate-700" : "bg-sky-200/80 text-sky-900 border-sky-300/70"}`}>
-              {lesson.bookName}
-            </span>
-            <span className={`px-2.5 py-1 font-extrabold rounded-lg border ${isDarkReader ? "bg-slate-900 text-indigo-300 border-slate-700" : "bg-sky-200/60 text-sky-800 border-sky-300/50"}`}>
-              {lesson.grade}
-            </span>
-            <span className={`px-2.5 py-1 font-bold flex items-center gap-1 text-[11px] ${isDarkReader ? "text-slate-400" : "text-slate-500"}`}>
-              <Clock className={`w-3.5 h-3.5 ${isDarkReader ? "text-sky-400" : "text-sky-600"}`} />
-              <span>~{readingTimeMinutes} phút đọc</span>
-            </span>
-
-            {/* AI Summary, TTS Play and Copy (Share QR and dark reading live once, in the header toolbar above; duplicates removed 2026-12-10) */}
-            <div className="reader-toolbar-actions ml-auto flex flex-wrap items-center gap-1.5">
-              <button
-                type="button"
-                onClick={() => handleToggleAISummary(false)}
-                aria-expanded={aiSummaryState.open}
-                aria-label="Tóm tắt ý chính bài học bằng AI"
-                title="Xem bản tóm tắt gạch đầu dòng các khái niệm trọng tâm bằng AI để ôn tập nhanh"
-                className={`min-h-[34px] px-3 py-1.5 rounded-xl text-xs font-extrabold inline-flex items-center gap-1.5 border transition-all cursor-pointer ${
-                  aiSummaryState.open
-                    ? "bg-[#0f766e] hover:bg-[#115e59] text-white border-[#244a96] shadow-xs"
-                    : isDarkReader
-                    ? "bg-violet-500/20 hover:bg-violet-500/30 text-violet-200 border-violet-400/50"
-                    : "ss-btn-grad text-white border-[#244a96] shadow-2xs"
-                }`}
-              >
-                {aiSummaryState.loading ? (
-                  <Loader2 className="w-3.5 h-3.5 animate-spin" />
-                ) : (
-                  <Sparkles className="w-3.5 h-3.5" />
-                )}
-                <span>{aiSummaryState.open ? "Ẩn Tóm tắt AI" : "Tóm tắt AI"}</span>
-              </button>
-              <button
-                type="button"
-                onClick={handleToggleSpeech}
-                disabled={!speechSupported}
-                aria-pressed={speechStatus === "playing"}
-                aria-label={
-                  !speechSupported
-                    ? "Trình duyệt không hỗ trợ đọc thành tiếng"
-                    : speechStatus === "playing"
-                    ? "Tạm dừng đọc bài học"
-                    : speechStatus === "paused"
-                    ? "Tiếp tục đọc bài học"
-                    : "Đọc thành tiếng nội dung bài học"
-                }
-                title={
-                  !speechSupported
-                    ? "Trình duyệt không hỗ trợ đọc thành tiếng"
-                    : speechStatus === "playing"
-                    ? "Tạm dừng đọc bài học"
-                    : "Nghe đọc thành tiếng nội dung bài học và theo dõi từng chữ"
-                }
-                className={`min-h-[34px] px-3 py-1.5 rounded-xl text-xs font-extrabold inline-flex items-center gap-1.5 border transition-all cursor-pointer ${
-                  !speechSupported
-                    ? "bg-slate-200 text-slate-400 border-slate-300 cursor-not-allowed"
-                    : speechStatus === "playing"
-                    ? "bg-indigo-600 hover:bg-indigo-700 text-white border-indigo-700 shadow-xs"
-                    : speechStatus === "paused"
-                    ? "bg-amber-500 hover:bg-amber-600 text-white border-amber-600 shadow-xs"
-                    : isDarkReader
-                    ? "bg-indigo-500/20 hover:bg-indigo-500/30 text-indigo-200 border-indigo-400/50"
-                    : "bg-indigo-600 hover:bg-indigo-700 text-white border-indigo-700 shadow-2xs"
-                }`}
-              >
-                {speechStatus === "playing" ? (
-                  <>
-                    <Pause className="w-3.5 h-3.5 fill-current" />
-                    <span>Tạm dừng đọc ({currentChunkIdx + 1}/{speechChunks.length})</span>
-                  </>
-                ) : speechStatus === "paused" ? (
-                  <>
-                    <Play className="w-3.5 h-3.5 fill-current" />
-                    <span>Tiếp tục đọc ({currentChunkIdx + 1}/{speechChunks.length})</span>
-                  </>
-                ) : (
-                  <>
-                    <Volume2 className="w-3.5 h-3.5" />
-                    <span>Đọc bài học</span>
-                  </>
-                )}
-              </button>
-              <button
-                type="button"
-                onClick={() => {
-                  const textToCopy =
-                    selectedTextSegment ||
-                    (speechStatus !== "idle" && speechChunks[currentChunkIdx]
-                      ? speechChunks[currentChunkIdx]
-                      : getFullPlainLessonText());
-                  const key = selectedTextSegment
-                    ? "main-copy-selected"
-                    : speechStatus !== "idle"
-                    ? "main-copy-active-speech"
-                    : "main-copy-all";
-                  copyTextToClipboard(textToCopy, key, false);
-                }}
-                aria-label="Sao chép văn bản bài học vào bộ nhớ tạm"
-                title={
-                  selectedTextSegment
-                    ? "Sao chép đoạn văn bản đang bôi đen vào bộ nhớ tạm"
-                    : speechStatus !== "idle"
-                    ? "Sao chép câu đang đọc hiện tại"
-                    : "Sao chép toàn bộ nội dung bài học vào bộ nhớ tạm"
-                }
-                className={`min-h-[34px] px-3 py-1.5 rounded-xl text-xs font-extrabold inline-flex items-center gap-1.5 border transition-all cursor-pointer ${
-                  copiedSegmentKey?.startsWith("main-copy")
-                    ? "bg-teal-600 text-white border-teal-700 shadow-2xs"
-                    : "bg-sky-200/85 hover:bg-sky-300/90 text-sky-950 border-sky-300/90 shadow-2xs"
-                }`}
-              >
-                {copiedSegmentKey?.startsWith("main-copy") ? (
-                  <>
-                    <Check className="w-3.5 h-3.5 stroke-[2.5]" />
-                    <span>Đã sao chép!</span>
-                  </>
-                ) : (
-                  <>
-                    <Copy className="w-3.5 h-3.5 text-sky-800" />
-                    <span>
-                      {selectedTextSegment
-                        ? "Sao chép đoạn đã chọn"
-                        : speechStatus !== "idle"
-                        ? "Sao chép câu đang đọc"
-                        : "Sao chép nội dung"}
-                    </span>
-                  </>
-                )}
-              </button>
-
-              <button
-                type="button"
-                onClick={() => {
-                  const textToCopy =
-                    selectedTextSegment ||
-                    (speechStatus !== "idle" && speechChunks[currentChunkIdx]
-                      ? speechChunks[currentChunkIdx]
-                      : getFullPlainLessonText());
-                  copyTextToClipboard(textToCopy, "main-copy-to-notes", true);
-                }}
-                aria-label="Sao chép và chèn thẳng vào Sổ tay ghi chú"
-                title="Sao chép vào bộ nhớ tạm đồng thời chèn thẳng vào Sổ tay bài học"
-                className={`min-h-[34px] px-2.5 py-1.5 rounded-xl text-xs font-extrabold inline-flex items-center gap-1 border transition-all cursor-pointer ${
-                  copiedSegmentKey === "main-copy-to-notes"
-                    ? "bg-teal-600 text-white border-teal-700 shadow-2xs"
-                    : "bg-sky-100/90 hover:bg-sky-200/90 text-sky-900 border-sky-300/80"
-                }`}
-              >
-                {copiedSegmentKey === "main-copy-to-notes" ? (
-                  <>
-                    <Check className="w-3.5 h-3.5 stroke-[2.5]" />
-                    <span>Đã chép vào Sổ tay</span>
-                  </>
-                ) : (
-                  <>
-                    <PenTool className="w-3.5 h-3.5 text-sky-700" />
-                    <span className="hidden sm:inline">+ Chép vào Sổ tay</span>
-                  </>
-                )}
-              </button>
-            </div>
-          </div>
-
           {/* Inline Copy Confirmation & Selected Text Segment Quick-Copy Bar */}
           {(copyFeedbackMessage || selectedTextSegment) && (
             <div
               role="status"
               aria-live="polite"
-              className="flex flex-wrap items-center justify-between gap-2 px-3.5 py-2.5 rounded-xl bg-sky-100/95 border border-sky-300/90 text-sky-950 text-xs font-bold shadow-2xs"
+              className="flex flex-wrap items-center justify-between gap-2 px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-teal-950 text-xs font-bold shadow-2xs"
             >
               {copyFeedbackMessage ? (
                 <div className="flex items-center gap-2 min-w-0 text-teal-900">
@@ -2171,10 +1975,10 @@ export default function LessonReader({
                 </div>
               ) : (
                 <div className="flex items-center gap-2 min-w-0">
-                  <Copy className="w-4 h-4 text-sky-700 shrink-0" />
+                  <Copy className="w-4 h-4 text-teal-700 shrink-0" />
                   <span className="truncate">
                     Đoạn đang chọn:{" "}
-                    <em className="font-semibold text-sky-900">
+                    <em className="font-semibold text-teal-900">
                       "{selectedTextSegment.length > 65 ? `${selectedTextSegment.slice(0, 65)}…` : selectedTextSegment}"
                     </em>
                   </span>
@@ -2186,7 +1990,7 @@ export default function LessonReader({
                   <button
                     type="button"
                     onClick={() => handleSpeakFromSegmentText(selectedTextSegment)}
-                    className="px-2.5 py-1 rounded-lg bg-sky-700 hover:bg-sky-800 text-white text-[11px] font-extrabold inline-flex items-center gap-1 transition-colors cursor-pointer"
+                    className="px-2.5 py-1 rounded-lg bg-teal-700 hover:bg-teal-800 text-white text-[11px] font-extrabold inline-flex items-center gap-1 transition-colors cursor-pointer"
                     title="Đọc thành tiếng từ đoạn văn bản đang bôi đen"
                   >
                     <Volume2 className="w-3 h-3" />
@@ -2200,7 +2004,7 @@ export default function LessonReader({
                         selectedTextSegment
                       )
                     }
-                    className="px-2.5 py-1 rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white text-[11px] font-extrabold inline-flex items-center gap-1 transition-colors cursor-pointer"
+                    className="px-2.5 py-1 rounded-lg bg-teal-600 hover:bg-teal-700 text-white text-[11px] font-extrabold inline-flex items-center gap-1 transition-colors cursor-pointer"
                     title="Tra nghĩa và giải thích theo ngữ cảnh bài học với Từ điển AI"
                   >
                     <Sparkles className="w-3 h-3" />
@@ -2209,7 +2013,7 @@ export default function LessonReader({
                   <button
                     type="button"
                     onClick={() => copyTextToClipboard(selectedTextSegment, "selection-bar-copy", false)}
-                    className="px-2.5 py-1 rounded-lg bg-sky-600 hover:bg-sky-700 text-white text-[11px] font-extrabold inline-flex items-center gap-1 transition-colors cursor-pointer"
+                    className="px-2.5 py-1 rounded-lg bg-teal-600 hover:bg-teal-700 text-white text-[11px] font-extrabold inline-flex items-center gap-1 transition-colors cursor-pointer"
                   >
                     <Copy className="w-3 h-3" />
                     <span>Sao chép đoạn này</span>
@@ -2233,7 +2037,7 @@ export default function LessonReader({
                       }
                     }}
                     aria-label="Bỏ chọn đoạn văn bản"
-                    className="p-1 rounded-lg text-sky-800 hover:bg-sky-200/80 transition-colors cursor-pointer"
+                    className="p-1 rounded-lg text-teal-800 hover:bg-slate-50 transition-colors cursor-pointer"
                   >
                     <X className="w-3.5 h-3.5" />
                   </button>
@@ -2283,14 +2087,14 @@ export default function LessonReader({
               aria-label="Bản tóm tắt ý chính bài học bằng AI"
               className={`rounded-2xl border p-4 sm:p-5 space-y-3.5 shadow-md transition-all duration-300 ${
                 isDarkReader
-                  ? "bg-slate-900/95 border-violet-500/40 text-slate-100"
-                  : "bg-gradient-to-br from-violet-50/95 via-indigo-50/80 to-white border-violet-200 text-slate-900"
+                  ? "bg-slate-900/95 border-teal-500/40 text-slate-100"
+                  : "bg-gradient-to-br from-teal-50/95 via-teal-50/80 to-white border-teal-200 text-slate-900"
               }`}
             >
               {/* Panel Header */}
               <div
                 className={`flex flex-wrap items-center justify-between gap-2 pb-3 border-b ${
-                  isDarkReader ? "border-slate-800" : "border-violet-200/80"
+                  isDarkReader ? "border-slate-800" : "border-teal-200/80"
                 }`}
               >
                 <div className="flex items-center gap-2.5 min-w-0">
@@ -2299,14 +2103,14 @@ export default function LessonReader({
                   </span>
                   <div className="min-w-0">
                     <div className="flex items-center gap-2">
-                      <span className="text-[10px] font-black uppercase tracking-wider text-violet-600 dark:text-violet-400">
+                      <span className="text-[10px] font-black uppercase tracking-wider text-teal-600 dark:text-teal-400">
                         Tóm tắt AI · ôn tập nhanh
                       </span>
                       <span
                         className={`text-[10px] font-extrabold px-2 py-0.5 rounded-md ${
                           isDarkReader
-                            ? "bg-slate-800 text-violet-300 border border-slate-700"
-                            : "bg-violet-100 text-violet-800"
+                            ? "bg-slate-800 text-teal-300 border border-slate-700"
+                            : "bg-teal-100 text-teal-800"
                         }`}
                       >
                         {aiSummaryState.data?.keyBullets?.length || 0} ý trọng tâm
@@ -2331,7 +2135,7 @@ export default function LessonReader({
                       className={`px-2.5 py-1 rounded-lg text-[11px] font-bold border inline-flex items-center gap-1 transition-colors cursor-pointer ${
                         isDarkReader
                           ? "bg-slate-800 border-slate-700 text-slate-200 hover:bg-slate-700"
-                          : "bg-white border-violet-200 text-violet-800 hover:bg-violet-100/70"
+                          : "bg-white border-teal-200 text-teal-800 hover:bg-teal-100/70"
                       }`}
                     >
                       <RotateCcw className="w-3 h-3" />
@@ -2347,7 +2151,7 @@ export default function LessonReader({
                     className={`p-1.5 rounded-lg transition-colors cursor-pointer ${
                       isDarkReader
                         ? "text-slate-400 hover:text-white hover:bg-slate-800"
-                        : "text-slate-500 hover:text-slate-800 hover:bg-violet-100/80"
+                        : "text-slate-500 hover:text-slate-800 hover:bg-teal-100/80"
                     }`}
                   >
                     <X className="w-4 h-4" />
@@ -2358,7 +2162,7 @@ export default function LessonReader({
               {/* Body */}
               {aiSummaryState.loading ? (
                 <div className="py-6 flex flex-col items-center justify-center gap-2.5 text-center">
-                  <Loader2 className="w-6 h-6 text-violet-600 animate-spin" />
+                  <Loader2 className="w-6 h-6 text-teal-600 animate-spin" />
                   <p
                     className={`text-xs font-bold ${
                       isDarkReader ? "text-slate-300" : "text-slate-700"
@@ -2385,11 +2189,11 @@ export default function LessonReader({
                     <div
                       className={`px-3.5 py-2.5 rounded-xl border text-xs leading-relaxed font-semibold ${
                         isDarkReader
-                          ? "bg-indigo-950/40 border-indigo-800/50 text-indigo-100"
-                          : "bg-white/95 border-violet-200/90 text-slate-800"
+                          ? "bg-teal-950/40 border-teal-800/50 text-teal-100"
+                          : "bg-white/95 border-teal-200/90 text-slate-800"
                       }`}
                     >
-                      <span className="font-black text-violet-600 dark:text-violet-400 uppercase text-[10px] tracking-wider block mb-0.5">
+                      <span className="font-black text-teal-600 dark:text-teal-400 uppercase text-[10px] tracking-wider block mb-0.5">
                         Tổng quan trọng tâm:
                       </span>
                       {aiSummaryState.data.overview}
@@ -2403,7 +2207,7 @@ export default function LessonReader({
                           className={`p-3 rounded-xl border flex items-start justify-between gap-3 transition-colors ${
                             isDarkReader
                               ? "bg-slate-950/80 border-slate-800 text-slate-200"
-                              : "bg-white/95 border-violet-100 text-slate-800 shadow-2xs"
+                              : "bg-white/95 border-teal-100 text-slate-800 shadow-2xs"
                           }`}
                         >
                           <div className="flex items-start gap-2.5 min-w-0">
@@ -2413,7 +2217,7 @@ export default function LessonReader({
                             <div className="text-xs leading-relaxed min-w-0">
                               <strong
                                 className={`font-black block mb-0.5 ${
-                                  isDarkReader ? "text-violet-300" : "text-indigo-950"
+                                  isDarkReader ? "text-teal-300" : "text-teal-950"
                                 }`}
                               >
                                 {item.title}
@@ -2438,8 +2242,8 @@ export default function LessonReader({
                             aria-label={`Nghe đọc ý chính: ${item.title}`}
                             className={`px-2 py-1 rounded-lg text-[11px] font-bold border shrink-0 inline-flex items-center gap-1 transition-colors cursor-pointer ${
                               isDarkReader
-                                ? "bg-slate-800 border-slate-700 text-violet-300 hover:bg-slate-700"
-                                : "bg-violet-50 border-violet-200 text-violet-800 hover:bg-violet-100"
+                                ? "bg-slate-800 border-slate-700 text-teal-300 hover:bg-slate-700"
+                                : "bg-teal-50 border-teal-200 text-teal-800 hover:bg-teal-100"
                             }`}
                           >
                             <Volume2 className="w-3 h-3" />
@@ -2488,8 +2292,8 @@ export default function LessonReader({
                         }}
                         className={`px-3 py-1.5 rounded-xl text-xs font-extrabold border inline-flex items-center gap-1.5 transition-colors cursor-pointer ${
                           isDarkReader
-                            ? "bg-slate-800 border-slate-700 text-indigo-300 hover:bg-slate-700"
-                            : "bg-indigo-50 border-indigo-200 text-indigo-900 hover:bg-indigo-100"
+                            ? "bg-slate-800 border-slate-700 text-teal-300 hover:bg-slate-700"
+                            : "bg-teal-50 border-teal-200 text-teal-900 hover:bg-teal-100"
                         }`}
                       >
                         <Volume2 className="w-3.5 h-3.5" />
@@ -2564,7 +2368,7 @@ export default function LessonReader({
                             ? "bg-teal-600 text-white border-teal-700"
                             : isDarkReader
                             ? "bg-slate-800 border-slate-700 text-slate-200 hover:bg-slate-700"
-                            : "bg-white border-violet-200 text-slate-800 hover:bg-violet-50"
+                            : "bg-white border-teal-200 text-slate-800 hover:bg-teal-50"
                         }`}
                       >
                         {aiSummaryState.copied ? (
@@ -2586,321 +2390,6 @@ export default function LessonReader({
             </div>
           )}
 
-          {/* Inline Lesson Audio Reader Bar (Web Speech API + Reading Speed + Real-Time Word/Sentence Highlighting) */}
-          <div
-            className={`flex flex-col gap-3 px-4 py-3.5 rounded-2xl border shadow-2xs transition-colors duration-200 ${
-              isDarkReader
-                ? "bg-slate-900/95 border-slate-700/90 text-slate-100"
-                : "bg-sky-100/90 border-sky-300/80"
-            }`}
-            role="region"
-            aria-label="Trình đọc âm thanh bài giảng và theo dõi từng từ"
-          >
-            <div className="flex flex-wrap items-center justify-between gap-3">
-              <div className="flex items-center gap-3 min-w-0">
-                <button
-                  type="button"
-                  onClick={handleToggleSpeech}
-                  disabled={!speechSupported}
-                  aria-pressed={speechStatus === "playing"}
-                  aria-label={
-                    !speechSupported
-                      ? "Trình duyệt không hỗ trợ đọc giọng nói"
-                      : speechStatus === "playing"
-                      ? "Tạm dừng đọc bài giảng"
-                      : speechStatus === "paused"
-                      ? "Tiếp tục đọc bài giảng"
-                      : "Phát âm thanh bài giảng"
-                  }
-                  className={`min-h-[40px] px-4 py-2 rounded-xl text-xs font-extrabold flex items-center gap-2 transition-all cursor-pointer shrink-0 ${
-                    !speechSupported
-                      ? "bg-slate-200 text-slate-500 cursor-not-allowed"
-                      : speechStatus === "playing"
-                      ? "bg-sky-600 hover:bg-sky-700 text-white shadow-xs"
-                      : speechStatus === "paused"
-                      ? "bg-amber-500 hover:bg-amber-600 text-white shadow-xs"
-                      : "bg-sky-600 hover:bg-sky-700 text-white shadow-xs"
-                  }`}
-                >
-                  {!speechSupported ? (
-                    <VolumeX className="w-4 h-4" />
-                  ) : speechStatus === "playing" ? (
-                    <Pause className="w-4 h-4 fill-current" />
-                  ) : (
-                    <Play className="w-4 h-4 fill-current" />
-                  )}
-                  <span>
-                    {!speechSupported
-                      ? "Không hỗ trợ đọc"
-                      : speechStatus === "playing"
-                      ? "Tạm dừng"
-                      : speechStatus === "paused"
-                      ? "Tiếp tục nghe"
-                      : "Nghe bài giảng"}
-                  </span>
-                </button>
-
-                {speechSupported && speechChunks.length > 1 && (
-                  <div className="inline-flex items-center gap-1">
-                    <button
-                      type="button"
-                      onClick={() => handleStepSpeechChunk(-1)}
-                      disabled={speechStatus === "idle" && currentChunkIdx === 0}
-                      aria-label="Lùi lại câu trước"
-                      title="Đọc câu trước"
-                      className={`min-h-[44px] min-w-[44px] sm:min-h-[36px] sm:min-w-0 justify-center px-2.5 py-1.5 rounded-xl text-xs font-extrabold border inline-flex items-center gap-1 transition-colors cursor-pointer disabled:opacity-40 disabled:cursor-not-allowed ${
-                        isDarkReader
-                          ? "bg-slate-800 hover:bg-slate-700 text-slate-200 border-slate-700"
-                          : "bg-white/90 hover:bg-sky-200/80 text-sky-950 border-sky-300/80"
-                      }`}
-                    >
-                      <ChevronLeft className="w-3.5 h-3.5" />
-                      <span className="hidden md:inline">Câu trước</span>
-                    </button>
-                    <button
-                      type="button"
-                      onClick={() => handleStepSpeechChunk(1)}
-                      disabled={currentChunkIdx >= speechChunks.length - 1}
-                      aria-label="Chuyển sang câu tiếp theo"
-                      title="Đọc câu tiếp theo"
-                      className={`min-h-[44px] min-w-[44px] sm:min-h-[36px] sm:min-w-0 justify-center px-2.5 py-1.5 rounded-xl text-xs font-extrabold border inline-flex items-center gap-1 transition-colors cursor-pointer disabled:opacity-40 disabled:cursor-not-allowed ${
-                        isDarkReader
-                          ? "bg-slate-800 hover:bg-slate-700 text-slate-200 border-slate-700"
-                          : "bg-white/90 hover:bg-sky-200/80 text-sky-950 border-sky-300/80"
-                      }`}
-                    >
-                      <span className="hidden md:inline">Câu tiếp</span>
-                      <ChevronRight className="w-3.5 h-3.5" />
-                    </button>
-                  </div>
-                )}
-
-                <div className="min-w-0 hidden sm:block">
-                  <div className="flex items-center gap-2">
-                    <Volume2 className={`w-4 h-4 shrink-0 ${speechStatus === "playing" ? "text-sky-600 animate-pulse" : "text-sky-700"}`} />
-                    <span className={`text-xs font-extrabold leading-snug ${isDarkReader ? "text-slate-100" : "text-sky-950"}`}>
-                      {speechStatus === "playing"
-                        ? `Đang đọc câu ${currentChunkIdx + 1}/${speechChunks.length}`
-                        : speechStatus === "paused"
-                        ? `Đang tạm dừng (câu ${currentChunkIdx + 1}/${speechChunks.length})`
-                        : "Nghe đọc và gạch chân theo dõi trực tiếp"}
-                    </span>
-                  </div>
-                  {speechError && (
-                    <p className="text-[11px] font-semibold text-rose-600 truncate" role="alert">
-                      {speechError}
-                    </p>
-                  )}
-                </div>
-              </div>
-
-              {speechSupported && (
-                <button
-                  type="button"
-                  onClick={() => setIsSpeechSettingsOpen((v) => !v)}
-                  aria-expanded={isSpeechSettingsOpen}
-                  aria-controls="lesson-reader-speech-settings"
-                  className={`sm:hidden ml-auto min-h-[44px] px-3 rounded-xl text-sm font-bold border inline-flex items-center gap-1.5 cursor-pointer ${
-                    isDarkReader ? "bg-slate-800 text-slate-100 border-slate-700" : "bg-white/90 text-sky-950 border-sky-300/80"
-                  }`}
-                >
-                  <Volume2 className="w-4 h-4" />
-                  <span>{isSpeechSettingsOpen ? "Ẩn tuỳ chỉnh" : "Tuỳ chỉnh"}</span>
-                </button>
-              )}
-
-              {speechSupported && (
-                <div id="lesson-reader-speech-settings" className={`${isSpeechSettingsOpen ? "flex" : "hidden"} sm:flex w-full sm:w-auto flex-wrap items-center gap-2 ml-auto`}>
-                  {/* System Voice Dropdown Selector */}
-                  <div className="flex sm:inline-flex w-full sm:w-auto items-center gap-1.5 bg-sky-200/80 px-2.5 py-1 rounded-xl border border-sky-300/80">
-                    <label
-                      htmlFor="lesson-reader-voice-select"
-                      className="text-[11px] font-extrabold text-sky-900 whitespace-nowrap"
-                    >
-                      Giọng đọc:
-                    </label>
-                    <select
-                      id="lesson-reader-voice-select"
-                      value={selectedVoiceURI}
-                      onChange={(e) => handleSelectVoice(e.target.value)}
-                      aria-label="Chọn giọng đọc hệ thống"
-                      className="min-h-[36px] sm:min-h-[30px] flex-1 min-w-0 sm:flex-none max-w-full sm:max-w-[220px] px-2 py-0.5 rounded-lg bg-sky-50/95 text-sky-950 text-xs font-bold border border-sky-300/90 focus:outline-none focus:ring-2 focus:ring-sky-500 cursor-pointer truncate"
-                    >
-                      {AI_VOICES.map((v) => (
-                        <option key={v.id} value={v.id}>{v.label}</option>
-                      ))}
-                      {availableVoices.length === 0 ? (
-                        <option value="">Giọng đọc mặc định hệ thống (vi-VN)</option>
-                      ) : (
-                        availableVoices.map((voice) => {
-                          const isVi = voice.lang.toLowerCase().startsWith("vi");
-                          return (
-                            <option key={voice.voiceURI} value={voice.voiceURI}>
-                              {isVi ? "[VI] " : ""}
-                              {voice.name} ({voice.lang})
-                            </option>
-                          );
-                        })
-                      )}
-                    </select>
-                  </div>
-
-                  {/* Reading Speed Selector (0.5x, 1x, 1.5x, 2x) */}
-                  <div
-                    className="flex sm:inline-flex w-full sm:w-auto items-center gap-1 bg-sky-200/80 p-1 rounded-xl border border-sky-300/80"
-                    role="group"
-                    aria-label="Tốc độ đọc (Reading Speed)"
-                  >
-                    <span className="text-[11px] font-extrabold text-sky-900 px-2 whitespace-nowrap">Tốc độ:</span>
-                    {READING_SPEED_OPTIONS.map((rate) => (
-                      <button
-                        key={rate}
-                        type="button"
-                        onClick={() => handleSelectSpeechRate(rate)}
-                        aria-pressed={speechRate === rate}
-                        aria-label={`Tốc độ đọc ${rate}x`}
-                        className={`min-h-[40px] sm:min-h-[30px] flex-1 sm:flex-none px-2.5 py-1 rounded-lg text-xs font-black transition-all cursor-pointer num ${
-                          speechRate === rate
-                            ? "bg-sky-600 text-white shadow-2xs"
-                            : "text-sky-950 hover:bg-sky-300/80"
-                        }`}
-                      >
-                        {rate}x
-                      </button>
-                    ))}
-                  </div>
-
-                  {/* Independent Volume Control Slider next to Reading Speed Selector */}
-                  <div
-                    className="flex sm:inline-flex w-full sm:w-auto items-center gap-2 bg-sky-200/80 px-2.5 py-1 rounded-xl border border-sky-300/80"
-                    role="group"
-                    aria-label="Điều chỉnh âm lượng giọng đọc"
-                  >
-                    <button
-                      type="button"
-                      onClick={handleToggleSpeechMute}
-                      aria-label={speechVolume === 0 ? "Bật lại âm thanh giọng đọc" : "Tắt tiếng giọng đọc"}
-                      title={speechVolume === 0 ? "Bật tiếng" : "Tắt tiếng"}
-                      className="p-1 rounded-lg text-sky-900 hover:bg-sky-300/80 transition-colors cursor-pointer"
-                    >
-                      {speechVolume === 0 ? (
-                        <VolumeX className="w-3.5 h-3.5 text-rose-600" />
-                      ) : speechVolume < 0.5 ? (
-                        <Volume1 className="w-3.5 h-3.5 text-sky-800" />
-                      ) : (
-                        <Volume2 className="w-3.5 h-3.5 text-sky-800" />
-                      )}
-                    </button>
-                    <label htmlFor="lesson-reader-volume-slider" className="sr-only">
-                      Âm lượng giọng đọc
-                    </label>
-                    <input
-                      id="lesson-reader-volume-slider"
-                      type="range"
-                      min={0}
-                      max={1}
-                      step={0.05}
-                      value={speechVolume}
-                      onChange={(e) => handleChangeSpeechVolume( parseFloat(e.target.value) )}
-                      aria-label="Thanh trượt âm lượng giọng đọc"
-                      aria-valuemin={0}
-                      aria-valuemax={100}
-                      aria-valuenow={Math.round(speechVolume * 100)}
-                      className="flex-1 sm:flex-none w-20 sm:w-24 h-1.5 bg-sky-300 rounded-lg appearance-none cursor-pointer accent-sky-600"
-                    />
-                    <span className="text-[11px] font-black text-sky-950 min-w-[34px] text-right num">
-                      {Math.round(speechVolume * 100)}%
-                    </span>
-                  </div>
-
-                  {speechStatus !== "idle" && (
-                    <button
-                      type="button"
-                      onClick={stopSpeechPlayback}
-                      aria-label="Đọc lại từ đầu"
-                      className="min-h-[36px] px-3 py-1.5 rounded-xl bg-sky-200/70 hover:bg-sky-300 text-sky-900 text-xs font-bold border border-sky-300/80 flex items-center gap-1.5 transition-colors cursor-pointer"
-                      title="Dừng và đặt lại về đoạn đầu tiên"
-                    >
-                      <RotateCcw className="w-3.5 h-3.5" />
-                      <span className="hidden sm:inline">Đặt lại</span>
-                    </button>
-                  )}
-                </div>
-              )}
-            </div>
-
-            {/* Interactive Sentence Progress Scrubber */}
-            {speechSupported && speechChunks.length > 1 && (
-              <div className="flex items-center gap-2.5">
-                <span className={`text-[11px] font-black num shrink-0 ${isDarkReader ? "text-sky-300" : "text-sky-900"}`}>
-                  Câu {currentChunkIdx + 1}/{speechChunks.length}
-                </span>
-                <input
-                  type="range"
-                  min={0}
-                  max={Math.max(0, speechChunks.length - 1)}
-                  step={1}
-                  value={currentChunkIdx}
-                  onChange={(e) => {
-                    const nextIdx = Number(e.target.value);
-                    speakChunkAt(nextIdx);
-                  }}
-                  aria-label="Thanh tiến trình câu đang đọc trong bài học"
-                  className="flex-1 h-1.5 bg-sky-300/80 dark:bg-slate-700 rounded-lg appearance-none cursor-pointer accent-indigo-600"
-                />
-                <span className={`text-[11px] font-bold num shrink-0 ${isDarkReader ? "text-slate-400" : "text-slate-600"}`}>
-                  {Math.round(((currentChunkIdx + 1) / Math.max(1, speechChunks.length)) * 100)}%
-                </span>
-              </div>
-            )}
-
-            {/* Real-Time Word & Sentence Underlining Follow-Along Box */}
-            <div
-              className={`px-3.5 py-2.5 rounded-xl border transition-all duration-150 ${
-                speechStatus === "idle" ? "hidden sm:block" : ""
-              } ${
-                isDarkReader
-                  ? "bg-slate-950/90 border-slate-800 text-slate-100"
-                  : "bg-sky-50/95 border-sky-200/90"
-              } ${typographyClasses.followAlong}`}
-              aria-live="polite"
-            >
-              {speechStatus !== "idle" ? (
-                <p>
-                  {activeChunkWordTokens.map((token, idx) => {
-                    const isCurrentWord = idx === activeWordIdx;
-                    const isPastWord = idx < activeWordIdx;
-                    return (
-                      <React.Fragment key={`${idx}-${token.start}`}>
-                        <span
-                          className={`inline-block rounded px-1 py-0.5 transition-all duration-150 ${
-                            isCurrentWord
-                              ? "opacity-100 scale-105 bg-amber-300 text-slate-950 font-black underline decoration-sky-700 decoration-[2.5px] underline-offset-4 shadow-xs"
-                              : isPastWord
-                              ? isDarkReader
-                                ? "opacity-45 text-sky-200 font-semibold"
-                                : "opacity-35 text-sky-900 font-semibold"
-                              : isDarkReader
-                              ? "opacity-30 text-slate-300 font-medium"
-                              : "opacity-25 text-slate-700 font-medium"
-                          }`}
-                        >
-                          {token.word}
-                        </span>{" "}
-                      </React.Fragment>
-                    );
-                  })}
-                </p>
-              ) : (
-                <p className={`hidden sm:block text-[11px] font-medium ${isDarkReader ? "text-slate-300" : "text-slate-600"}`}>
-                  Nhấn <strong className={`font-extrabold ${isDarkReader ? "text-sky-300" : "text-sky-900"}`}>Nghe bài giảng</strong> để hệ thống đọc, làm mờ các từ xung quanh và tự động gạch chân nổi bật đúng từ đang đọc.
-                </p>
-              )}
-            </div>
-          </div>
-
-          <EasyReadPanel key={lesson.id} lesson={lesson} dark={isDarkReader} />
-
           {/* Dynamic Content Display with Focus Typography, Real-Time Speech Highlighting & Per-Segment Copy to Clipboard */}
           <div
             ref={markdownContainerRef}
@@ -2915,13 +2404,14 @@ export default function LessonReader({
               rehypePlugins={mathRehypePlugins}
               components={{
                 h1: ({node, children, ...props}) => {
+                  if (extractPlainText(children).trim() === lesson.title.trim()) return null;
                   const isActive = isNodeMatchingActiveSpeech(children);
                   return (
                     <h1
                       data-active-speech-block={isActive ? "true" : undefined}
                       className={`${typographyClasses.h1} ${
                         isActive
-                          ? `opacity-100 ${isDarkReader ? "bg-sky-950/85 ring-2 ring-sky-400" : "bg-sky-200/60 ring-2 ring-sky-400/80"} rounded-xl px-3 py-1.5 -mx-3 transition-all duration-200`
+                          ? `opacity-100 ${isDarkReader ? "bg-teal-950/85 ring-2 ring-teal-400" : "bg-slate-50 ring-2 ring-teal-400/80"} rounded-xl px-3 py-1.5 -mx-3 transition-all duration-200`
                           : speechStatus !== "idle"
                           ? "opacity-35 hover:opacity-80 transition-opacity duration-200"
                           : ""
@@ -2942,7 +2432,7 @@ export default function LessonReader({
                       data-active-speech-block={isActive ? "true" : undefined}
                       className={`group/segment relative pr-20 ${typographyClasses.h2} ${
                         isActive
-                          ? `opacity-100 ${isDarkReader ? "bg-sky-950/85 ring-2 ring-sky-400" : "bg-sky-200/60 ring-2 ring-sky-400/80"} rounded-xl px-3 py-1.5 -mx-3 transition-all duration-200`
+                          ? `opacity-100 ${isDarkReader ? "bg-teal-950/85 ring-2 ring-teal-400" : "bg-slate-50 ring-2 ring-teal-400/80"} rounded-xl px-3 py-1.5 -mx-3 transition-all duration-200`
                           : speechStatus !== "idle"
                           ? "opacity-35 hover:opacity-80 transition-opacity duration-200"
                           : ""
@@ -2959,7 +2449,7 @@ export default function LessonReader({
                           className={`absolute right-1 top-1/2 -translate-y-1/2 px-2 py-1 rounded-lg text-[11px] font-extrabold inline-flex items-center gap-1 border transition-all cursor-pointer ${
                             isCopied
                               ? "opacity-100 bg-teal-600 text-white border-teal-700 shadow-2xs"
-                              : "opacity-0 group-hover/segment:opacity-100 focus-visible:opacity-100 bg-sky-100/95 hover:bg-sky-200 text-sky-900 border-sky-300/90 shadow-2xs"
+                              : "opacity-0 group-hover/segment:opacity-100 focus-visible:opacity-100 bg-slate-50 hover:bg-slate-50 text-teal-900 border-slate-200 shadow-2xs"
                           }`}
                         >
                           {isCopied ? (
@@ -2969,7 +2459,7 @@ export default function LessonReader({
                             </>
                           ) : (
                             <>
-                              <Copy className="w-3 h-3 text-sky-700" />
+                              <Copy className="w-3 h-3 text-teal-700" />
                               <span>Sao chép</span>
                             </>
                           )}
@@ -2988,7 +2478,7 @@ export default function LessonReader({
                       data-active-speech-block={isActive ? "true" : undefined}
                       className={`group/segment relative pr-20 ${typographyClasses.h3} ${
                         isActive
-                          ? `opacity-100 ${isDarkReader ? "bg-sky-950/85 ring-2 ring-sky-400" : "bg-sky-200/60 ring-2 ring-sky-400/80"} rounded-xl px-3 py-1.5 -mx-3 transition-all duration-200`
+                          ? `opacity-100 ${isDarkReader ? "bg-teal-950/85 ring-2 ring-teal-400" : "bg-slate-50 ring-2 ring-teal-400/80"} rounded-xl px-3 py-1.5 -mx-3 transition-all duration-200`
                           : speechStatus !== "idle"
                           ? "opacity-35 hover:opacity-80 transition-opacity duration-200"
                           : ""
@@ -3005,7 +2495,7 @@ export default function LessonReader({
                           className={`absolute right-1 top-1/2 -translate-y-1/2 px-2 py-1 rounded-lg text-[11px] font-extrabold inline-flex items-center gap-1 border transition-all cursor-pointer ${
                             isCopied
                               ? "opacity-100 bg-teal-600 text-white border-teal-700 shadow-2xs"
-                              : "opacity-0 group-hover/segment:opacity-100 focus-visible:opacity-100 bg-sky-100/95 hover:bg-sky-200 text-sky-900 border-sky-300/90 shadow-2xs"
+                              : "opacity-0 group-hover/segment:opacity-100 focus-visible:opacity-100 bg-slate-50 hover:bg-slate-50 text-teal-900 border-slate-200 shadow-2xs"
                           }`}
                         >
                           {isCopied ? (
@@ -3015,7 +2505,7 @@ export default function LessonReader({
                             </>
                           ) : (
                             <>
-                              <Copy className="w-3 h-3 text-sky-700" />
+                              <Copy className="w-3 h-3 text-teal-700" />
                               <span>Sao chép</span>
                             </>
                           )}
@@ -3034,7 +2524,7 @@ export default function LessonReader({
                       data-active-speech-block={isActive ? "true" : undefined}
                       className={`group/segment relative pr-10 ${typographyClasses.body} ${typographyClasses.pMargin} ${
                         isActive
-                          ? `opacity-100 ${isDarkReader ? "bg-sky-950/85 ring-2 ring-sky-400" : "bg-sky-200/55 ring-2 ring-sky-400/80"} rounded-xl px-3 py-1.5 -mx-3 transition-all duration-200`
+                          ? `opacity-100 ${isDarkReader ? "bg-teal-950/85 ring-2 ring-teal-400" : "bg-slate-50 ring-2 ring-teal-400/80"} rounded-xl px-3 py-1.5 -mx-3 transition-all duration-200`
                           : speechStatus !== "idle"
                           ? "opacity-35 hover:opacity-80 transition-opacity duration-200"
                           : ""
@@ -3052,8 +2542,8 @@ export default function LessonReader({
                               title="Nghe đọc thành tiếng từ đoạn văn này"
                               className={`px-2 py-0.5 rounded-lg text-[11px] font-extrabold inline-flex items-center gap-1 border transition-all cursor-pointer ${
                                 isActive && speechStatus === "playing"
-                                  ? "opacity-100 bg-indigo-600 text-white border-indigo-700 shadow-2xs"
-                                  : "opacity-0 group-hover/segment:opacity-100 focus-visible:opacity-100 bg-indigo-50/95 hover:bg-indigo-100 text-indigo-900 border-indigo-300/90 shadow-2xs"
+                                  ? "opacity-100 bg-teal-600 text-white border-teal-700 shadow-2xs"
+                                  : "opacity-0 group-hover/segment:opacity-100 focus-visible:opacity-100 bg-teal-50/95 hover:bg-teal-100 text-teal-900 border-teal-300/90 shadow-2xs"
                               }`}
                             >
                               {isActive && speechStatus === "playing" ? (
@@ -3063,7 +2553,7 @@ export default function LessonReader({
                                 </>
                               ) : (
                                 <>
-                                  <Volume2 className="w-3 h-3 text-indigo-700" />
+                                  <Volume2 className="w-3 h-3 text-teal-700" />
                                   <span>Nghe</span>
                                 </>
                               )}
@@ -3077,7 +2567,7 @@ export default function LessonReader({
                           className={`ml-2 align-middle px-2 py-0.5 rounded-lg text-[11px] font-extrabold inline-flex items-center gap-1 border transition-all cursor-pointer ${
                             isCopied
                               ? "opacity-100 bg-teal-600 text-white border-teal-700 shadow-2xs"
-                              : "opacity-0 group-hover/segment:opacity-100 focus-visible:opacity-100 bg-sky-100/95 hover:bg-sky-200 text-sky-900 border-sky-300/90 shadow-2xs"
+                              : "opacity-0 group-hover/segment:opacity-100 focus-visible:opacity-100 bg-slate-50 hover:bg-slate-50 text-teal-900 border-slate-200 shadow-2xs"
                           }`}
                         >
                           {isCopied ? (
@@ -3087,7 +2577,7 @@ export default function LessonReader({
                             </>
                           ) : (
                             <>
-                              <Copy className="w-3 h-3 text-sky-700" />
+                              <Copy className="w-3 h-3 text-teal-700" />
                               <span>Sao chép</span>
                             </>
                           )}
@@ -3107,11 +2597,11 @@ export default function LessonReader({
                       data-active-speech-block={isActive ? "true" : undefined}
                       className={`group/segment relative ${typographyClasses.blockquote} border-l-4 rounded-r-2xl font-medium italic shadow-2xs ${
                         isDarkReader
-                          ? "bg-slate-900/95 border-sky-400 text-slate-100"
-                          : "bg-sky-100/90 border-sky-500 text-sky-950"
+                          ? "bg-slate-900/95 border-teal-400 text-slate-100"
+                          : "bg-slate-50 border-teal-500 text-teal-950"
                       } ${
                         isActive
-                          ? "opacity-100 ring-2 ring-sky-400 transition-all duration-200"
+                          ? "opacity-100 ring-2 ring-teal-400 transition-all duration-200"
                           : speechStatus !== "idle"
                           ? "opacity-35 hover:opacity-80 transition-opacity duration-200"
                           : ""
@@ -3129,7 +2619,7 @@ export default function LessonReader({
                             className={`px-2.5 py-1 rounded-lg text-[11px] font-extrabold inline-flex items-center gap-1 border transition-all cursor-pointer ${
                               isCopied
                                 ? "bg-teal-600 text-white border-teal-700 shadow-2xs"
-                                : "bg-sky-200/80 hover:bg-sky-300/90 text-sky-950 border-sky-300/90"
+                                : "bg-slate-50 hover:bg-teal-300/90 text-teal-950 border-slate-200"
                             }`}
                           >
                             {isCopied ? (
@@ -3139,7 +2629,7 @@ export default function LessonReader({
                               </>
                             ) : (
                               <>
-                                <Copy className="w-3 h-3 text-sky-800" />
+                                <Copy className="w-3 h-3 text-teal-800" />
                                 <span>Sao chép đoạn này</span>
                               </>
                             )}
@@ -3159,9 +2649,9 @@ export default function LessonReader({
                   return (
                     <li
                       data-active-speech-block={isActive ? "true" : undefined}
-                      className={`group/segment marker:text-sky-500 pl-1 ${typographyClasses.li} ${
+                      className={`group/segment marker:text-teal-500 pl-1 ${typographyClasses.li} ${
                         isActive
-                          ? `opacity-100 ${isDarkReader ? "bg-sky-950/85 ring-1 ring-sky-400" : "bg-sky-200/55 ring-1 ring-sky-400/80"} rounded-xl px-2.5 py-1 -mx-2 transition-all duration-200`
+                          ? `opacity-100 ${isDarkReader ? "bg-teal-950/85 ring-1 ring-teal-400" : "bg-slate-50 ring-1 ring-teal-400/80"} rounded-xl px-2.5 py-1 -mx-2 transition-all duration-200`
                           : speechStatus !== "idle"
                           ? "opacity-35 hover:opacity-80 transition-opacity duration-200"
                           : ""
@@ -3178,7 +2668,7 @@ export default function LessonReader({
                           className={`ml-2 align-middle px-2 py-0.5 rounded-lg text-[11px] font-extrabold inline-flex items-center gap-1 border transition-all cursor-pointer ${
                             isCopied
                               ? "opacity-100 bg-teal-600 text-white border-teal-700 shadow-2xs"
-                              : "opacity-0 group-hover/segment:opacity-100 focus-visible:opacity-100 bg-sky-100/95 hover:bg-sky-200 text-sky-900 border-sky-300/90 shadow-2xs"
+                              : "opacity-0 group-hover/segment:opacity-100 focus-visible:opacity-100 bg-slate-50 hover:bg-slate-50 text-teal-900 border-slate-200 shadow-2xs"
                           }`}
                         >
                           {isCopied ? (
@@ -3188,7 +2678,7 @@ export default function LessonReader({
                             </>
                           ) : (
                             <>
-                              <Copy className="w-3 h-3 text-sky-700" />
+                              <Copy className="w-3 h-3 text-teal-700" />
                               <span>Sao chép</span>
                             </>
                           )}
@@ -3198,31 +2688,31 @@ export default function LessonReader({
                   );
                 },
                 table: ({node, ...props}) => (
-                  <div className={`overflow-x-auto my-6 border rounded-2xl shadow-2xs ${isDarkReader ? "border-slate-700" : "border-sky-200"}`}>
+                  <div className={`overflow-x-auto my-6 border rounded-2xl shadow-2xs ${isDarkReader ? "border-slate-700" : "border-slate-200"}`}>
                     <table className={`w-full text-left border-collapse text-sm ${isDarkReader ? "text-slate-200" : "text-slate-700"}`} {...props} />
                   </div>
                 ),
                 thead: ({node, ...props}) => (
                   <thead
                     className={`font-bold border-b ${
-                      isDarkReader ? "bg-slate-900 text-sky-200 border-slate-700" : "bg-sky-200/80 text-sky-950 border-sky-200"
+                      isDarkReader ? "bg-slate-900 text-teal-200 border-slate-700" : "bg-slate-50 text-teal-950 border-slate-200"
                     }`}
                     {...props}
                   />
                 ),
                 th: ({node, ...props}) => <th className="p-3.5 font-semibold" {...props} />,
                 td: ({node, ...props}) => (
-                  <td className={`p-3.5 border-b ${isDarkReader ? "border-slate-800" : "border-sky-100"}`} {...props} />
+                  <td className={`p-3.5 border-b ${isDarkReader ? "border-slate-800" : "border-slate-200"}`} {...props} />
                 ),
                 hr: ({node, ...props}) => (
-                  <hr className={`border-t my-8 ${isDarkReader ? "border-slate-800" : "border-sky-200"}`} {...props} />
+                  <hr className={`border-t my-8 ${isDarkReader ? "border-slate-800" : "border-slate-200"}`} {...props} />
                 ),
                 code: ({node, ...props}) => (
                   <code
                     className={`font-mono text-xs px-2 py-1 rounded border ${
                       isDarkReader
                         ? "bg-slate-800/90 text-amber-200 border-slate-700"
-                        : "bg-sky-200/80 text-sky-900 border-sky-300/80"
+                        : "bg-slate-50 text-teal-900 border-slate-200"
                     }`}
                     {...props}
                   />
@@ -3238,13 +2728,13 @@ export default function LessonReader({
             className={`mt-12 pt-6 border-t flex flex-col sm:flex-row items-center justify-between gap-4 p-4 rounded-2xl transition-colors duration-200 ${
               isDarkReader
                 ? "border-slate-800 bg-slate-900/90 text-slate-100"
-                : "border-sky-200/80 bg-sky-100/60"
+                : "border-slate-200 bg-slate-50"
             }`}
           >
             <div className="flex items-center gap-3">
               <span className="text-2xl">🎉</span>
               <div>
-                <h5 className={`font-bold text-xs ${isDarkReader ? "text-sky-200" : "text-sky-950"}`}>Bạn đã đọc hết bài giảng này!</h5>
+                <h5 className={`font-bold text-xs ${isDarkReader ? "text-teal-200" : "text-teal-950"}`}>Bạn đã đọc hết bài giảng này!</h5>
                 <p className={`text-[11px] ${isDarkReader ? "text-slate-300" : "text-slate-600"}`}>Đánh dấu hoàn thành hoặc giải thử thách trắc nghiệm để ghi điểm nhé.</p>
               </div>
             </div>
@@ -3255,14 +2745,14 @@ export default function LessonReader({
                 className={`flex-1 sm:flex-none px-4 py-2 rounded-xl text-xs font-bold transition-all cursor-pointer ${
                   lesson.completed
                     ? "bg-emerald-100 text-emerald-800 border border-emerald-300"
-                    : "bg-sky-600 hover:bg-sky-700 text-white shadow-2xs"
+                    : "bg-teal-600 hover:bg-teal-700 text-white shadow-2xs"
                 }`}
               >
                 {lesson.completed ? "✓ Đã hoàn thành" : "Đánh dấu hoàn thành"}
               </button>
               <button
                 onClick={() => onStartQuizFromLesson(lesson)}
-                className="flex-1 sm:flex-none px-4 py-2 rounded-xl bg-sky-200 hover:bg-sky-300 text-sky-950 font-bold text-xs border border-sky-300 transition-colors cursor-pointer"
+                className="flex-1 sm:flex-none px-4 py-2 rounded-xl bg-slate-50 hover:bg-teal-300 text-teal-950 font-bold text-xs border border-slate-200 transition-colors cursor-pointer"
               >
                 Làm kiểm tra
               </button>
@@ -3270,63 +2760,24 @@ export default function LessonReader({
           </div>
         </div>
 
-          <div className="lg:col-span-4 space-y-4 lg:sticky lg:top-24">
-            <div className="rounded-2xl p-5 flex flex-col justify-between min-h-[350px] bg-white border border-slate-200/90 shadow-2xs">
-              <div>
-                <div className="flex items-center justify-between mb-4 pb-3 border-b border-slate-100">
-                  <div className="flex items-center gap-2">
-                    <div className="w-8 h-8 rounded-lg bg-blue-50 flex items-center justify-center text-blue-600 border border-blue-200/70">
-                      <PenTool className="w-4 h-4" />
-                    </div>
-                    <div>
-                      <h3 className="font-display font-bold text-sm text-slate-900">Sổ tay ghi chép</h3>
-                      <p className="text-[11px] text-slate-500">Ghi chú nhanh kiến thức tự học</p>
-                    </div>
-                  </div>
-                  
-                  {/* Visual save indicators */}
-                  <div className="text-[11px] font-semibold">
-                    {saveStatus === "saving" && (
-                      <span className="text-blue-600 animate-pulse flex items-center gap-1">
-                        Đang lưu...
-                      </span>
-                    )}
-                    {saveStatus === "saved" && (
-                      <span className="text-emerald-600 flex items-center gap-1">
-                        ✓ Đã tự lưu!
-                      </span>
-                    )}
-                    {saveStatus === "idle" && (
-                      <span className="text-slate-500 flex items-center gap-1">
-                        <Save className="w-3.5 h-3.5" /> Chờ nhập
-                      </span>
-                    )}
-                  </div>
-                </div>
-
-                <textarea
-                  placeholder="Hãy viết lại các công thức, từ khóa hoặc mẹo ghi nhớ vào đây. Ghi chú sẽ tự động được đồng bộ và lưu trữ an toàn..."
-                  value={notes}
-                  onChange={handleNotesChange}
-                  rows={12}
-                  className="w-full bg-slate-50 border border-slate-200 focus:bg-white focus:border-blue-600 focus:outline-none rounded-xl p-3 text-slate-900 text-xs leading-relaxed resize-none placeholder:text-slate-400 transition-all"
-                />
-              </div>
-
-              <div className="mt-4 pt-3 border-t border-slate-100 flex items-center gap-2 text-[11px] text-slate-500 font-medium">
-                <Award className="w-4 h-4 text-blue-600 shrink-0" />
-                <span>Ghi chép chủ động giúp tăng khả năng ghi nhớ thêm 70%! Cố lên bạn nhé!</span>
-              </div>
-            </div>
-
-            {/* AI Extra motivators card */}
-            <div className="rounded-2xl p-4 text-center bg-white border border-slate-200/90 shadow-2xs">
-              <span className="font-bold text-xs text-slate-900 block mb-1">Củng cố phản xạ sau bài đọc</span>
-              <p className="text-xs text-slate-600 leading-relaxed">
-                Sau khi đọc xong lý thuyết, hãy bấm <strong>Làm bài kiểm tra</strong> để hệ thống tạo đề trắc nghiệm củng cố ngay kiến thức bài này nhé!
-              </p>
-            </div>
+        <aside className="min-w-0 self-start rounded-xl border border-slate-200 bg-white p-4 lg:sticky lg:top-4" aria-labelledby="lesson-notes-title">
+          <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
+            <h2 id="lesson-notes-title" className="font-semibold text-slate-900">
+              <label htmlFor="lesson-notes">Sổ tay</label>
+            </h2>
+            <span role="status" className="text-sm text-slate-600">
+              {saveStatus === "saving" ? "Đang lưu…" : saveStatus === "saved" ? "Đã lưu" : ""}
+            </span>
           </div>
+          <textarea
+            id="lesson-notes"
+            placeholder="Viết ghi chú của em…"
+            value={notes}
+            onChange={handleNotesChange}
+            rows={7}
+            className="w-full resize-y rounded-lg border border-slate-200 bg-slate-50 p-3 text-base leading-relaxed text-slate-900 placeholder:text-slate-500 focus:border-teal-700 focus:bg-white focus:outline-2 focus:outline-teal-700"
+          />
+        </aside>
       </div>
 
       {/* 5. Modal Xuất giáo án sang PDF / In Ấn */}
@@ -3366,7 +2817,7 @@ export default function LessonReader({
                   {lesson.grade}
                 </span>
                 <span className="ml-auto text-[11px] font-bold text-slate-500 flex items-center gap-1">
-                  <Clock className="w-3 h-3 text-sky-600" /> ~{readingTimeMinutes} phút đọc
+                  <Clock className="w-3 h-3 text-sky-600" /> Khoảng {readingTimeMinutes} phút đọc
                 </span>
               </div>
               <h4 className="font-display font-black text-sm text-sky-950 line-clamp-2">
@@ -3607,141 +3058,6 @@ export default function LessonReader({
           </div>
         </div>
       </div>
-
-      {/* Floating Follow-Along TTS Mini Player Dock when listening & scrolling */}
-      {speechStatus !== "idle" &&
-        typeof document !== "undefined" &&
-        createPortal(
-          <div
-            role="region"
-            aria-label="Trình điều khiển đọc bài học đang phát"
-            style={{ zIndex: 9990 }}
-            className="fixed bottom-4 left-1/2 -translate-x-1/2 w-[min(94vw,680px)] pointer-events-auto"
-          >
-            <div
-              className={`rounded-2xl border shadow-2xl px-4 py-3 backdrop-blur-md transition-all ${
-                isDarkReader
-                  ? "bg-slate-900/95 border-indigo-500/40 text-slate-100 shadow-black/70"
-                  : "bg-white/95 border-indigo-200/90 text-slate-900 shadow-indigo-950/20"
-              }`}
-            >
-              <div className="flex flex-wrap items-center justify-between gap-2 mb-2">
-                <div className="flex items-center gap-2 min-w-0">
-                  <button
-                    type="button"
-                    onClick={handleToggleSpeech}
-                    aria-label={speechStatus === "playing" ? "Tạm dừng đọc" : "Tiếp tục đọc"}
-                    className={`min-h-[36px] px-3.5 py-1.5 rounded-xl text-xs font-extrabold inline-flex items-center gap-1.5 transition-all cursor-pointer ${
-                      speechStatus === "playing"
-                        ? "bg-indigo-600 hover:bg-indigo-700 text-white shadow-xs"
-                        : "bg-amber-500 hover:bg-amber-600 text-white shadow-xs"
-                    }`}
-                  >
-                    {speechStatus === "playing" ? (
-                      <>
-                        <Pause className="w-3.5 h-3.5 fill-current" />
-                        <span>Tạm dừng</span>
-                      </>
-                    ) : (
-                      <>
-                        <Play className="w-3.5 h-3.5 fill-current" />
-                        <span>Tiếp tục</span>
-                      </>
-                    )}
-                  </button>
-
-                  <div className="inline-flex items-center gap-1">
-                    <button
-                      type="button"
-                      onClick={() => handleStepSpeechChunk(-1)}
-                      disabled={currentChunkIdx === 0}
-                      aria-label="Đọc câu trước"
-                      className={`p-1.5 rounded-lg border transition-colors cursor-pointer disabled:opacity-40 ${
-                        isDarkReader
-                          ? "bg-slate-800 border-slate-700 text-slate-200 hover:bg-slate-700"
-                          : "bg-slate-100 border-slate-200 text-slate-700 hover:bg-slate-200"
-                      }`}
-                    >
-                      <ChevronLeft className="w-3.5 h-3.5" />
-                    </button>
-                    <span className="text-[11px] font-black px-1.5 num">
-                      Câu {currentChunkIdx + 1}/{speechChunks.length}
-                    </span>
-                    <button
-                      type="button"
-                      onClick={() => handleStepSpeechChunk(1)}
-                      disabled={currentChunkIdx >= speechChunks.length - 1}
-                      aria-label="Đọc câu tiếp theo"
-                      className={`p-1.5 rounded-lg border transition-colors cursor-pointer disabled:opacity-40 ${
-                        isDarkReader
-                          ? "bg-slate-800 border-slate-700 text-slate-200 hover:bg-slate-700"
-                          : "bg-slate-100 border-slate-200 text-slate-700 hover:bg-slate-200"
-                      }`}
-                    >
-                      <ChevronRight className="w-3.5 h-3.5" />
-                    </button>
-                  </div>
-                </div>
-
-                <div className="flex items-center gap-1.5 ml-auto">
-                  <button
-                    type="button"
-                    onClick={handleCycleSpeechRate}
-                    title="Đổi tốc độ đọc (0.5x / 1x / 1.5x / 2x)"
-                    className={`px-2.5 py-1 rounded-lg text-[11px] font-black border cursor-pointer num ${
-                      isDarkReader
-                        ? "bg-slate-800 border-slate-700 text-indigo-300 hover:bg-slate-700"
-                        : "bg-indigo-50 border-indigo-200 text-indigo-700 hover:bg-indigo-100"
-                    }`}
-                  >
-                    Tốc độ {speechRate}x
-                  </button>
-                  <button
-                    type="button"
-                    onClick={stopSpeechPlayback}
-                    title="Dừng đọc bài học"
-                    aria-label="Dừng đọc bài học"
-                    className={`px-2.5 py-1 rounded-lg text-[11px] font-extrabold border inline-flex items-center gap-1 cursor-pointer ${
-                      isDarkReader
-                        ? "bg-rose-950/60 border-rose-800/70 text-rose-300 hover:bg-rose-900/60"
-                        : "bg-rose-50 border-rose-200 text-rose-700 hover:bg-rose-100"
-                    }`}
-                  >
-                    <X className="w-3.5 h-3.5" />
-                    <span>Dừng</span>
-                  </button>
-                </div>
-              </div>
-
-              {/* Live Follow-Along Sentence Preview */}
-              <div
-                className={`px-3 py-2 rounded-xl border text-xs leading-relaxed max-h-20 overflow-y-auto ${
-                  isDarkReader
-                    ? "bg-slate-950/90 border-slate-800 text-slate-200"
-                    : "bg-sky-50/90 border-sky-200/80 text-slate-800"
-                }`}
-              >
-                {activeChunkWordTokens.map((token, idx) => {
-                  const isCurrentWord = idx === activeWordIdx;
-                  return (
-                    <React.Fragment key={`dock-${idx}-${token.start}`}>
-                      <span
-                        className={`inline-block rounded px-1 py-0.5 transition-all duration-150 ${
-                          isCurrentWord
-                            ? "bg-amber-300 text-slate-950 font-black underline decoration-indigo-700 decoration-2 underline-offset-2"
-                            : ""
-                        }`}
-                      >
-                        {token.word}
-                      </span>{" "}
-                    </React.Fragment>
-                  );
-                })}
-              </div>
-            </div>
-          </div>,
-          document.body
-        )}
 
       {/* LessonReader Share & QR Code Popover Portal */}
       {sharePopoverState.open &&

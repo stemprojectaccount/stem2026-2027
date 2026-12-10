@@ -136,7 +136,7 @@ export const PV_HERO_CATALOG: PVHeroMeta[] = [
   {
     id: "ninja_kage",
     codeName: "SHADOW KAGE",
-    vietnameseName: "Ảnhẫn Giả Kage",
+    vietnameseName: "Nhẫn Giả Kage",
     title: "Tốc độ chớp nhoáng và phân thân ám sát",
     rarity: "Epic",
     rarityLabel: "Sử thi",

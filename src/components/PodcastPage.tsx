@@ -66,7 +66,6 @@ export default function PodcastPage({
     totalCumulativeMinutes30Days,
     monthlyListeningGoalMinutes,
     playEpisode,
-    pauseEpisode,
     resumeEpisode,
     togglePlayPause,
     seekToLine,
@@ -296,9 +295,7 @@ export default function PodcastPage({
     <div className="space-y-6 animate-fade-in pb-24 md:pb-12">
       <header className="ss-page-head">
         <div>
-          <p className="ss-page-kicker">Học tập · Nghe</p>
-          <h1 className="ss-page-title">Podcast <span className="ss-accent">bài học</span></h1>
-          <p className="ss-page-sub">Nghe bài học dạng hội thoại, trả lời câu hỏi nhanh để nhận XP và Xu.</p>
+          <h1 className="ss-page-title">Podcast bài học</h1>
         </div>
       </header>
       {/* 2. Active Podcast Studio: Player & Karaoke Dialogue + Quick Quiz (First Viewport Priority when playing) */}
@@ -309,7 +306,7 @@ export default function PodcastPage({
             <div className="bg-white rounded-2xl p-5 md:p-6 border border-slate-200/90 shadow-2xs space-y-5">
               {/* Episode Header & Metadata */}
               <div className="flex flex-wrap items-start justify-between gap-3 border-b border-slate-100 pb-4">
-                <div className="space-y-1.5 min-w-0 flex-1">
+                <div className="space-y-1.5 min-w-0 w-full sm:w-auto sm:flex-1">
                   <div className="flex flex-wrap items-center gap-2">
                     <span className="px-2.5 py-0.5 rounded-md text-xs font-semibold bg-blue-50 text-blue-700 border border-blue-200">
                       {currentEpisode.subject}
@@ -323,9 +320,13 @@ export default function PodcastPage({
                       {currentEpisode.durationMinutes} phút
                     </span>
                   </div>
-                  <h2 className="font-display font-bold text-lg md:text-xl text-slate-900 leading-snug">
+                  <h2 className="font-display font-bold text-2xl md:text-3xl text-slate-900 leading-snug">
                     {renderTextWithMath(currentEpisode.title)}
                   </h2>
+                  <p role="status" className="mt-2 flex items-center gap-2 text-base font-semibold text-teal-800">
+                    <span aria-hidden="true" className={`size-2.5 rounded-full ${isPlaying ? "bg-teal-600" : "bg-slate-400"}`} />
+                    {isPlaying ? "Đang phát" : "Đang dừng"}
+                  </p>
                 </div>
 
                 <div className="flex items-center gap-2 shrink-0">
@@ -348,6 +349,103 @@ export default function PodcastPage({
                   </span>
                 </div>
               </div>
+
+              {/* Transport & Playback Speed Controls */}
+              <div className="space-y-4 pt-3 border-t border-slate-100">
+                {/* Progress Bar */}
+                <div className="space-y-1.5">
+                  <div className="w-full bg-slate-100 h-2 rounded-full overflow-hidden">
+                    <div
+                      className="bg-blue-600 h-full rounded-full transition-all duration-300"
+                      style={{
+                        width: `${Math.round(((currentLineIndex + 1) / currentEpisode.dialogue.length) * 100)}%`
+                      }}
+                    />
+                  </div>
+                  <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 text-sm text-slate-600 tabular-nums">
+                    <span>Tiến độ bài nghe: {Math.round(((currentLineIndex + 1) / currentEpisode.dialogue.length) * 100)}%</span>
+                    <span>{currentLineIndex + 1} / {currentEpisode.dialogue.length} lượt thoại</span>
+                  </div>
+                </div>
+
+                {/* Controls Bar */}
+                <div className="flex flex-wrap items-center gap-3">
+                  {/* Speed Selector */}
+                  <div className="flex items-center bg-slate-100 p-1 rounded-xl border border-slate-200 gap-0.5">
+                    {[
+                      { value: 0.5, label: "0,5×" },
+                      { value: 0.75, label: "0,75×" },
+                      { value: 1, label: "1×" },
+                    ].map(s => (
+                      <button
+                        key={s.value}
+                        type="button"
+                        onClick={() => setSpeed(s.value)}
+                        aria-label={`Tốc độ ${s.label}`}
+                        aria-pressed={Math.abs(playbackSpeed - s.value) < 0.03}
+                        className={`min-h-11 px-2.5 text-sm font-semibold rounded-lg transition-all cursor-pointer ${
+                          Math.abs(playbackSpeed - s.value) < 0.03
+                            ? s.value <= 0.75
+                              ? "bg-emerald-600 text-white shadow-2xs"
+                              : "bg-white text-blue-700 shadow-2xs border border-slate-200/80"
+                            : "text-slate-600 hover:text-slate-900"
+                        }`}
+                      >
+                        {s.label}
+                      </button>
+                    ))}
+                  </div>
+
+                  {/* Primary Transport Buttons */}
+                  <div className="flex items-center gap-2.5">
+                    <button
+                      type="button"
+                      onClick={skipPreviousLine}
+                      disabled={currentLineIndex === 0}
+                      className="size-11 rounded-xl bg-slate-100 hover:bg-slate-200 disabled:opacity-40 text-slate-700 flex items-center justify-center transition-all cursor-pointer"
+                      title="Lượt thoại trước"
+                      aria-label="Lượt thoại trước"
+                    >
+                      <Rewind className="size-5" />
+                    </button>
+
+                    <button
+                      type="button"
+                      onClick={togglePlayPause}
+                      className="min-h-12 min-w-32 rounded-xl bg-teal-700 hover:bg-teal-800 text-white text-base font-semibold flex items-center justify-center gap-2 px-3 transition-colors cursor-pointer"
+                      title={isPlaying ? "Tạm dừng" : "Phát tiếp"}
+                      aria-label={isPlaying ? "Tạm dừng" : "Phát tiếp"}
+                    >
+                      {isPlaying ? (
+                        <Pause aria-hidden="true" className="size-5 fill-current" />
+                      ) : (
+                        <Play aria-hidden="true" className="size-5 fill-current" />
+                      )}
+                      {isPlaying ? "Tạm dừng" : "Phát tiếp"}
+                    </button>
+
+                    <button
+                      type="button"
+                      onClick={skipNextLine}
+                      disabled={currentLineIndex >= currentEpisode.dialogue.length - 1}
+                      className="size-11 rounded-xl bg-slate-100 hover:bg-slate-200 disabled:opacity-40 text-slate-700 flex items-center justify-center transition-all cursor-pointer"
+                      title="Lượt thoại tiếp theo"
+                      aria-label="Lượt thoại tiếp theo"
+                    >
+                      <FastForward className="size-5" />
+                    </button>
+                  </div>
+
+                  {/* Replay from start */}
+                  <button
+                    type="button"
+                    onClick={() => seekToLine(0)}
+                    className="min-h-11 px-3 rounded-xl bg-white hover:bg-slate-50 border border-slate-200 text-slate-700 font-semibold text-sm flex items-center gap-2 transition-colors cursor-pointer"
+                    title="Nghe lại từ đầu"
+                  >
+                    <RotateCcw className="w-3.5 h-3.5" />
+                    <span>Nghe lại từ đầu</span>
+                  </button>
 
               {/* Core Summary Callout (Renders LaTeX Math cleanly) */}
               <div className="p-3.5 rounded-xl bg-slate-50 border border-slate-200/80 text-sm text-slate-700 leading-relaxed flex items-start gap-2.5">
@@ -423,7 +521,7 @@ export default function PodcastPage({
                               </div>
                             )}
                           </div>
-                          <p className={`text-sm leading-relaxed ${
+                          <p className={`text-base leading-relaxed ${
                             isCurrent ? "font-semibold text-slate-900" : "font-normal text-slate-700"
                           }`}>
                             {renderTextWithMath(line.text)}
@@ -435,99 +533,6 @@ export default function PodcastPage({
                 </div>
               </div>
 
-              {/* Transport & Playback Speed Controls */}
-              <div className="space-y-4 pt-3 border-t border-slate-100">
-                {/* Progress Bar */}
-                <div className="space-y-1.5">
-                  <div className="w-full bg-slate-100 h-2 rounded-full overflow-hidden">
-                    <div
-                      className="bg-blue-600 h-full rounded-full transition-all duration-300"
-                      style={{
-                        width: `${Math.round(((currentLineIndex + 1) / currentEpisode.dialogue.length) * 100)}%`
-                      }}
-                    />
-                  </div>
-                  <div className="flex items-center justify-between text-xs font-mono text-slate-500 tabular-nums">
-                    <span>Tiến độ bài nghe: {Math.round(((currentLineIndex + 1) / currentEpisode.dialogue.length) * 100)}%</span>
-                    <span>{currentLineIndex + 1} / {currentEpisode.dialogue.length} lượt thoại</span>
-                  </div>
-                </div>
-
-                {/* Controls Bar */}
-                <div className="flex flex-wrap items-center justify-between gap-3">
-                  {/* Speed Selector */}
-                  <div className="flex items-center bg-slate-100 p-1 rounded-xl border border-slate-200 gap-0.5">
-                    {[
-                      { value: 0.5, label: "0.5x Chậm kỹ" },
-                      { value: 0.75, label: "0.75x Chậm vừa" },
-                      { value: 1, label: "1x Chuẩn" },
-                    ].map(s => (
-                      <button
-                        key={s.value}
-                        type="button"
-                        onClick={() => setSpeed(s.value)}
-                        className={`px-2.5 py-1.5 text-xs font-semibold rounded-lg transition-all cursor-pointer ${
-                          Math.abs(playbackSpeed - s.value) < 0.03
-                            ? s.value <= 0.75
-                              ? "bg-emerald-600 text-white shadow-2xs"
-                              : "bg-white text-blue-700 shadow-2xs border border-slate-200/80"
-                            : "text-slate-600 hover:text-slate-900"
-                        }`}
-                      >
-                        {s.label}
-                      </button>
-                    ))}
-                  </div>
-
-                  {/* Primary Transport Buttons */}
-                  <div className="flex items-center gap-2.5">
-                    <button
-                      type="button"
-                      onClick={skipPreviousLine}
-                      disabled={currentLineIndex === 0}
-                      className="w-10 h-10 rounded-xl bg-slate-100 hover:bg-slate-200 disabled:opacity-40 text-slate-700 flex items-center justify-center transition-all cursor-pointer"
-                      title="Lượt thoại trước"
-                      aria-label="Lượt thoại trước"
-                    >
-                      <Rewind className="w-4 h-4" />
-                    </button>
-
-                    <button
-                      type="button"
-                      onClick={togglePlayPause}
-                      className="w-12 h-12 rounded-xl bg-blue-600 hover:bg-blue-700 text-white flex items-center justify-center shadow-sm transition-all active:scale-95 cursor-pointer"
-                      title={isPlaying ? "Tạm dừng" : "Phát tiếp"}
-                      aria-label={isPlaying ? "Tạm dừng" : "Phát tiếp"}
-                    >
-                      {isPlaying ? (
-                        <Pause className="w-5 h-5 fill-current" />
-                      ) : (
-                        <Play className="w-5 h-5 fill-current ml-0.5" />
-                      )}
-                    </button>
-
-                    <button
-                      type="button"
-                      onClick={skipNextLine}
-                      disabled={currentLineIndex >= currentEpisode.dialogue.length - 1}
-                      className="w-10 h-10 rounded-xl bg-slate-100 hover:bg-slate-200 disabled:opacity-40 text-slate-700 flex items-center justify-center transition-all cursor-pointer"
-                      title="Lượt thoại tiếp theo"
-                      aria-label="Lượt thoại tiếp theo"
-                    >
-                      <FastForward className="w-4 h-4" />
-                    </button>
-                  </div>
-
-                  {/* Replay from start */}
-                  <button
-                    type="button"
-                    onClick={() => seekToLine(0)}
-                    className="px-3 py-2 rounded-xl bg-white hover:bg-slate-50 border border-slate-200 text-slate-700 font-semibold text-xs flex items-center gap-1.5 transition-all cursor-pointer"
-                    title="Nghe lại từ đầu"
-                  >
-                    <RotateCcw className="w-3.5 h-3.5" />
-                    <span>Nghe lại từ đầu</span>
-                  </button>
                 </div>
               </div>
             </div>
@@ -765,7 +770,7 @@ export default function PodcastPage({
 
                   {/* Episode Title & Math-Clean Summary */}
                   <div>
-                    <h3 className="font-display font-bold text-base text-slate-900 group-hover:text-blue-700 transition-colors line-clamp-2 leading-snug">
+                    <h3 className="font-display font-bold text-xl text-slate-900 group-hover:text-teal-800 transition-colors leading-snug">
                       {renderTextWithMath(ep.title)}
                     </h3>
                   </div>
@@ -773,7 +778,7 @@ export default function PodcastPage({
 
                 {/* Card Footer */}
                 <div className="pt-3 border-t border-slate-100 flex items-center justify-between">
-                  <div className="flex items-center gap-2 text-xs font-mono text-slate-500 tabular-nums whitespace-nowrap">
+                  <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-sm text-slate-600 tabular-nums">
                     <span className="flex items-center gap-1">
                       <Clock className="w-3.5 h-3.5 text-slate-400" />
                       {ep.durationMinutes} phút
@@ -782,7 +787,7 @@ export default function PodcastPage({
                     <span>{ep.dialogue.length} câu thoại</span>
                   </div>
 
-                  <div className="flex items-center gap-1.5">
+                  <div className="flex shrink-0 items-center gap-1.5">
                     <button
                       type="button"
                       onClick={(e) => {
@@ -799,18 +804,19 @@ export default function PodcastPage({
                       type="button"
                       onClick={(e) => {
                         e.stopPropagation();
-                        if (isCurrentLoaded && isPlaying) {
-                          pauseEpisode();
+                        if (isCurrentLoaded) {
+                          togglePlayPause();
                         } else {
                           playEpisode(ep, 0);
                         }
                       }}
-                      className={`px-3 py-1.5 min-h-[44px] sm:min-h-0 whitespace-nowrap rounded-xl font-semibold text-xs flex items-center gap-1.5 transition-all cursor-pointer ${
+                      aria-label={isCurrentPlaying ? "Tạm dừng tập đang phát" : undefined}
+                      className={`px-3 min-h-11 whitespace-nowrap rounded-xl font-semibold text-sm flex items-center gap-1.5 transition-colors cursor-pointer ${
                         isCurrentPlaying
-                          ? "bg-amber-500 text-white"
+                          ? "bg-amber-100 text-amber-950"
                           : isCurrentLoaded
-                          ? "bg-blue-50 text-blue-700 border border-blue-200"
-                          : "bg-blue-600 hover:bg-blue-700 text-white"
+                          ? "bg-teal-50 text-teal-800 border border-teal-200"
+                          : "bg-teal-700 hover:bg-teal-800 text-white"
                       }`}
                     >
                       {isCurrentPlaying ? (
@@ -987,13 +993,13 @@ export default function PodcastPage({
                 <CartesianGrid strokeDasharray="3 3" stroke="#f1f5f9" vertical={false} />
                 <XAxis
                   dataKey="dateLabel"
-                  tick={{ fill: "#64748b", fontSize: 11 }}
+                  tick={{ fill: "#64748b", fontSize: 13 }}
                   axisLine={{ stroke: "#e2e8f0" }}
                   tickLine={false}
                   interval={4}
                 />
                 <YAxis
-                  tick={{ fill: "#64748b", fontSize: 11 }}
+                  tick={{ fill: "#64748b", fontSize: 13 }}
                   axisLine={false}
                   tickLine={false}
                   unit="p"
@@ -1043,13 +1049,13 @@ export default function PodcastPage({
                 <CartesianGrid strokeDasharray="3 3" stroke="#f1f5f9" vertical={false} />
                 <XAxis
                   dataKey="dateLabel"
-                  tick={{ fill: "#64748b", fontSize: 11 }}
+                  tick={{ fill: "#64748b", fontSize: 13 }}
                   axisLine={{ stroke: "#e2e8f0" }}
                   tickLine={false}
                   interval={4}
                 />
                 <YAxis
-                  tick={{ fill: "#64748b", fontSize: 11 }}
+                  tick={{ fill: "#64748b", fontSize: 13 }}
                   axisLine={false}
                   tickLine={false}
                   unit="p"

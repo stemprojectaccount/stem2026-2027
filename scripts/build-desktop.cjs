@@ -227,7 +227,12 @@ async function main() {
       npmRebuild: false,
       directories: { output: out },
       files: ["**/*"],
-      win: fs.existsSync(path.join(ROOT, "desktop", "icon.png")) ? { icon: path.join(ROOT, "desktop", "icon.png") } : {},
+      // signAndEditExecutable:false skips electron-builder's winCodeSign download/extract, which needs
+      // symlink rights that a normal Windows account does not have (no code signing is used here anyway)
+      win: {
+        signAndEditExecutable: false,
+        ...(fs.existsSync(path.join(ROOT, "desktop", "icon.png")) ? { icon: path.join(ROOT, "desktop", "icon.png") } : {}),
+      },
       portable: { artifactName: "SmartStudy-${version}-portable.${ext}" },
       nsis: {
         artifactName: "SmartStudy-Setup-${version}.${ext}",

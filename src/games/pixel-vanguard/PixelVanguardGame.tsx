@@ -61,6 +61,7 @@ import {
   rollPVHeroGacha,
   savePVProfile,
 } from "./pixelVanguardStore";
+import { HERO_SPRITES, spriteRects } from "./heroSprites";
 
 type TriggerReason = "roomClear" | "card" | "revive" | "boss";
 
@@ -101,6 +102,29 @@ export function HeroPixelAvatar({
   accentColor: string;
   size?: number;
 }) {
+  // Designed 16×16 pixel sprite when there is one; otherwise the old block avatar below
+  const sprite = HERO_SPRITES[heroId];
+  if (sprite) {
+    const h = sprite.rows.length;
+    const w = Math.max(...sprite.rows.map((r) => r.length));
+    return (
+      <svg
+        width={size}
+        height={size}
+        viewBox={`-1 -1 ${w + 2} ${h + 2}`}
+        className="rounded-xl bg-slate-950 border border-slate-800 shrink-0"
+        style={{ imageRendering: "pixelated" }}
+        shapeRendering="crispEdges"
+        aria-hidden="true"
+      >
+        <rect x="-1" y="-1" width={w + 2} height={h + 2} fill="#0d1021" />
+        <rect x="0" y="0" width={w} height={h} fill={accentColor} fillOpacity="0.14" />
+        {spriteRects(sprite).map((r, i) => (
+          <rect key={i} x={r.x} y={r.y} width={r.w} height={1} fill={r.fill} />
+        ))}
+      </svg>
+    );
+  }
   return (
     <svg
       width={size}
@@ -215,6 +239,8 @@ export default function PixelVanguardGame({
   const [currentLevel, setCurrentLevel] = useState<number>(1);
   const [streak, setStreak] = useState<number>(0);
   const [isMuted, setIsMuted] = useState<boolean>(false);
+  // The score/streak bar only shows once a run is under way, so the dungeon entry sits higher on the menu (2026-12-10)
+  const [inRun, setInRun] = useState<boolean>(false);
   const [isFullscreen, setIsFullscreen] = useState<boolean>(false);
 
   // Ngân hàng câu hỏi cho lượt chơi hiện tại
@@ -512,6 +538,7 @@ export default function PixelVanguardGame({
           typeof data.hero === "string" ? data.hero : undefined
         );
       } else if (data.type === "pv:roomCleared") {
+        setInRun(true);
         setCurrentFloor(Number(data.floor) || 1);
         setCurrentLevel(Number(data.level) || 1);
         const computedScore =
@@ -523,11 +550,13 @@ export default function PixelVanguardGame({
           onSaveHighScore(computedScore);
         }
       } else if (data.type === "pv:needQuestion") {
+        setInRun(true);
         const reason = (data.reason || "roomClear") as TriggerReason;
         const floor = Number(data.floor) || 1;
         const level = Number(data.level) || 1;
         openQuestionOverlay(reason, floor, level, 1);
       } else if (data.type === "pv:runEnd") {
+        setInRun(false);
         const win = Boolean(data.win);
         const floor = Number(data.floor) || 1;
         const level = Number(data.level) || 1;
@@ -1070,8 +1099,8 @@ export default function PixelVanguardGame({
         </div>
       )}
 
-      {/* Top Scoreboard & Economy Bar */}
-      <div className="grid grid-cols-2 lg:grid-cols-5 gap-3">
+      {/* Top Scoreboard & Economy Bar (during a run only) */}
+      <div className={`grid grid-cols-2 lg:grid-cols-5 gap-3 ${inRun ? "" : "hidden"}`}>
         <div className="bg-slate-50 border border-slate-200/90 rounded-xl p-3 flex items-center justify-between">
           <span className="text-xs font-semibold text-slate-600 flex items-center gap-1.5">
             <Clock className="w-4 h-4 text-blue-600" />
@@ -1160,7 +1189,7 @@ export default function PixelVanguardGame({
           <button
             type="button"
             onClick={() => handleNavigateToAppShop()}
-            className="min-h-[44px] px-3.5 py-2 rounded-xl bg-amber-500 hover:bg-amber-600 text-white text-xs font-extrabold inline-flex items-center gap-1.5 shadow-2xs transition-colors cursor-pointer"
+            className="min-h-[44px] px-3.5 py-2 rounded-xl bg-white hover:bg-[#f0fdfa] border border-[#b2ebe2] text-[#0f766e] text-xs font-extrabold inline-flex items-center gap-1.5 transition-colors cursor-pointer"
           >
             <ShoppingBag className="w-4 h-4" />
             <span>Đổi tướng · gacha · nâng cấp</span>
@@ -1201,7 +1230,7 @@ export default function PixelVanguardGame({
             type="button"
             onClick={handleToggleFullscreen}
             aria-label="Toàn màn hình"
-            className="min-h-[44px] px-3.5 py-2 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 text-xs font-black inline-flex items-center gap-1.5 shadow-2xs transition-colors cursor-pointer"
+            className="min-h-[44px] px-3.5 py-2 rounded-xl bg-white hover:bg-[#f0fdfa] border border-[#b2ebe2] text-[#0f766e] text-xs font-extrabold inline-flex items-center gap-1.5 transition-colors cursor-pointer"
           >
             {isFullscreen ? (
               <>

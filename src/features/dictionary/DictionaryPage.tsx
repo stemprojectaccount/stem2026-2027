@@ -210,11 +210,9 @@ export default function DictionaryPage({ initialQuery, startReview }: { initialQ
       {/* Page title (shared .ss-page-head): kicker + h1 + one-line description, mode switch on the right */}
       <header className="ss-page-head mb-5">
         <div>
-          <p className="ss-page-kicker"><Languages className="w-4 h-4" aria-hidden="true" /> Công cụ · Từ điển</p>
-          <h1 className="ss-page-title">Tra từ và <span className="ss-accent">Dịch</span></h1>
-          <p className="ss-page-sub">Tra nghĩa, nghe phát âm, dịch câu Anh ⇄ Việt</p>
+          <h1 className="ss-page-title">Tra từ và dịch</h1>
         </div>
-        <div className="flex gap-1 bg-slate-100 p-1 rounded-2xl" role="tablist" aria-label="Chế độ">
+        <div className="flex flex-wrap gap-2" role="tablist" aria-label="Chế độ">
           <button type="button" role="tab" aria-selected={mode === "lookup"} onClick={() => setMode("lookup")} className={`ss-press min-h-[44px] px-4 rounded-xl text-sm font-semibold inline-flex items-center gap-1.5 ${mode === "lookup" ? "bg-[#0f766e] text-white shadow-sm" : "text-slate-700"}`}>
             <Search className="w-4 h-4" /> Tra và dịch
           </button>

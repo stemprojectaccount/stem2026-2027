@@ -60,6 +60,8 @@ export interface WeakTopicRecommendation {
   lessonId?: string;
   lessonTitle?: string;
   priority: "high" | "medium" | "low";
+  /** suggested from an unfinished lesson, not from a quiz result: there is no score to show */
+  untested?: boolean;
 }
 
 export interface MagicCard {

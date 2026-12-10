@@ -728,12 +728,13 @@ export default function App() {
   const [isVoiceCommandOpen, setIsVoiceCommandOpen] = useState<boolean>(false);
   const [isPomodoroOpen, setIsPomodoroOpen] = useState<boolean>(false);
 
+  // Dark mode was removed at the student's request (2026-12-10): always light. The old saved flag is cleared so a
+  // device that had it on comes back light; the toggle handler below is kept as a no-op for existing callers.
   const [isFullscreenDarkMode, setIsFullscreenDarkMode] = useState<boolean>(() => {
     try {
-      return localStorage.getItem("smart_study_fullscreen_dark_mode_v1") === "true";
-    } catch {
-      return false;
-    }
+      localStorage.removeItem("smart_study_fullscreen_dark_mode_v1");
+    } catch {}
+    return false;
   });
 
   // Dialogs rendered into <body> through portals (Settings…) sit outside #app_root, so the dark
@@ -743,19 +744,8 @@ export default function App() {
     return () => document.documentElement.classList.remove("ss-dark");
   }, [isFullscreenDarkMode]);
 
-  const handleToggleFullscreenDarkMode = (nextValue?: boolean) => {
-    setIsFullscreenDarkMode((prev) => {
-      const target = typeof nextValue === "boolean" ? nextValue : !prev;
-      try {
-        localStorage.setItem("smart_study_fullscreen_dark_mode_v1", String(target));
-      } catch {}
-      triggerSuccessMessage(
-        target
-          ? "Đã bật chế độ tối toàn màn hình!"
-          : "Đã chuyển về chế độ sáng!"
-      );
-      return target;
-    });
+  const handleToggleFullscreenDarkMode = (_nextValue?: boolean) => {
+    setIsFullscreenDarkMode(false);
   };
 
   interface NotificationPreferences {
@@ -4749,72 +4739,22 @@ export default function App() {
               />
             ) : (
               <div className="space-y-6">
-                {/* Page title (template "bai-hoc"): h1 + summary, main CTA on the right */}
-                <div className="ss-page-head">
-                  <div>
-                    <p className="ss-page-kicker">Học tập · Thư viện</p>
-                    <h1 className="ss-page-title">Thư viện <span className="ss-accent">bài học</span></h1>
-                    <p className="ss-page-sub">
-                      {lessons.length} bài · đã học {lessons.filter((l) => l.completed).length} bài
-                    </p>
-                  </div>
-                  <button
-                    type="button"
-                    onClick={() => setActiveTab("learn")}
-                    className="ss-press min-h-12 px-5 rounded-[14px] bg-[#0f766e] text-white font-bold text-sm shadow-[0_5px_0_#134e4a] inline-flex items-center gap-2 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FBBF24]"
-                  >
-                    <Sparkles className="w-4 h-4" />
-                    <span>Học bài mới cùng AI</span>
+                <header className="ss-page-head">
+                  <h1 className="ss-page-title">Thư viện bài học</h1>
+                  <button type="button" onClick={() => setActiveTab("learn")} className="ss-action-outline">
+                    <span>Tạo bài mới</span>
                   </button>
-                </div>
+                </header>
 
-                <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-                  <div className="space-y-2.5">
-                    {/* Top-level All vs Bookmarks Tab Switcher */}
-                    <div className="grid grid-cols-2 w-full sm:w-auto sm:inline-flex items-center gap-1 sm:gap-1.5 bg-sky-200/70 p-1 rounded-2xl border border-sky-300/70 shadow-inner" role="tablist" aria-label="Chế độ xem thư viện bài học">
-                      <button
-                        type="button"
-                        role="tab"
-                        aria-selected={statusFilter !== "pinned"}
-                        onClick={() => setStatusFilter("all")}
-                        className={`px-2 sm:px-3.5 py-1.5 min-h-[44px] sm:min-h-0 justify-center whitespace-nowrap rounded-xl text-xs font-extrabold transition-all cursor-pointer flex items-center gap-1.5 ${
-                          statusFilter !== "pinned"
-                            ? "bg-[#0f766e] text-white shadow-sm"
-                            : "text-sky-900 hover:bg-white/60"
-                        }`}
-                      >
-                        <BookOpen className="w-3.5 h-3.5" />
-                        <span>Tất cả bài học</span>
-                        <span className={`text-[10px] px-1.5 py-0.2 rounded-full font-black tabular-nums ${
-                          statusFilter !== "pinned" ? "bg-white/20 text-white" : "bg-sky-100 text-sky-800"
-                        }`}>
-                          {lessons.length}
-                        </span>
-                      </button>
-                      <button
-                        type="button"
-                        role="tab"
-                        aria-selected={statusFilter === "pinned"}
-                        onClick={() => setStatusFilter(statusFilter === "pinned" ? "all" : "pinned")}
-                        className={`px-2 sm:px-3.5 py-1.5 min-h-[44px] sm:min-h-0 justify-center whitespace-nowrap rounded-xl text-xs font-extrabold transition-all cursor-pointer flex items-center gap-1.5 ${
-                          statusFilter === "pinned"
-                            ? "bg-amber-500 text-white shadow-sm"
-                            : "ss-lib-amber text-amber-900 hover:bg-amber-100/70"
-                        }`}
-                        title="Xem các bài học đã đánh dấu Bookmark"
-                      >
-                        <Bookmark className={`w-3.5 h-3.5 ${statusFilter === "pinned" ? "fill-white text-white" : "fill-amber-400 text-amber-600"}`} />
-                        <span className="sm:hidden">Đã lưu</span>
-                        <span className="hidden sm:inline">Bookmarks · Đã lưu</span>
-                        <span className={`text-[10px] px-1.5 py-0.2 rounded-full font-black tabular-nums ${
-                          statusFilter === "pinned" ? "bg-white/25 text-white" : "bg-amber-100 text-amber-800"
-                        }`}>
-                          {lessons.filter((l) => Boolean(l.pinned)).length}
-                        </span>
-                      </button>
-                    </div>
+                <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+                  <div className="flex flex-wrap gap-2" role="group" aria-label="Chế độ xem thư viện bài học">
+                    <button type="button" className="ss-action-outline" aria-pressed={statusFilter !== "pinned"} onClick={() => setStatusFilter("all")}>
+                      Tất cả bài
+                    </button>
+                    <button type="button" className="ss-action-outline" aria-pressed={statusFilter === "pinned"} onClick={() => setStatusFilter("pinned")}>
+                      <Bookmark className="size-4" aria-hidden="true" /> Đã lưu
+                    </button>
                   </div>
-                  
                   <div className="flex flex-row items-center gap-2 sm:gap-3 w-full sm:w-auto">
                     <div className="relative flex-1 min-w-0 sm:flex-initial sm:w-80">
                       <button 
@@ -4833,7 +4773,7 @@ export default function App() {
                         onFocus={() => setShowHistoryDesktop(true)}
                         onBlur={() => setTimeout(() => setShowHistoryDesktop(false), 200)}
                         onKeyDown={handleSearchKeyDown}
-                        className="w-full pl-10 pr-9 py-2 bg-sky-100/90 border border-sky-200/80 rounded-2xl text-xs font-medium focus:outline-none focus:ring-2 focus:ring-sky-500/20 focus:border-sky-500 focus:bg-sky-200/60 transition-all text-sky-950 placeholder-slate-400"
+                        className="ss-select !pl-10 !pr-9"
                       />
                       {searchQuery && (
                         <button 
@@ -4886,7 +4826,6 @@ export default function App() {
 
                 {/* Bộ lọc Thư viện bài ôn tập (Môn học, Loại nội dung, Độ khó, Khối lớp, Trạng thái) */}
                 <LessonLibraryFilterBar
-                  lessons={lessons}
                   selectedSubject={selectedSubject}
                   onSelectSubject={setSelectedSubject}
                   selectedGrade={selectedGrade}
@@ -4897,7 +4836,6 @@ export default function App() {
                   onSelectDifficulty={setDifficultyFilter}
                   contentTypeFilter={contentTypeFilter}
                   onSelectContentType={setContentTypeFilter}
-                  userGrade={progress.grade}
                   onResetFilters={() => {
                     setSelectedSubject("all");
                     setSelectedGrade("all");
@@ -4921,8 +4859,7 @@ export default function App() {
                         <div className="flex-1 space-y-4">
                           <div>
                             <h4 className="font-display font-bold text-sky-950 text-base flex items-center gap-2">
-                              Tìm kiếm kiến thức bằng AI Google Search
-                              <span className="px-2 py-0.5 rounded text-[10px] bg-sky-200 text-sky-800 uppercase tracking-widest font-black">BETA</span>
+                              Tìm trên web bằng trợ lý
                             </h4>
                             <p className="text-xs text-slate-500 mt-1">
                               Bài học "{searchQuery}" không có trong thư viện của bạn. Hãy để Trợ lý AI tổng hợp kiến thức trực tuyến từ Google nhé!
@@ -4935,7 +4872,7 @@ export default function App() {
                               className="ss-press px-6 py-2.5 bg-[#0f766e] hover:bg-[#134e4a] text-white font-bold text-sm rounded-xl shadow-md transition-all flex items-center gap-2 cursor-pointer"
                             >
                               <Search className="w-4 h-4" />
-                              Khởi động tìm kiếm AI
+                              Tìm trên web
                             </button>
                           )}
                           

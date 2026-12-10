@@ -10,6 +10,23 @@ import GameShell, { QuestionPanel, type GameContext } from "../shared/GameShell"
 import type { GameQuestion } from "../shared/questionEngine";
 import * as E from "./engine";
 
+// ChatGPT art (public/game-art/tower-defense, 2026-12). Drawn on the canvas once loaded; until then, or if a file
+// is missing, the shapes below are drawn instead.
+const SPRITE_NAMES = { archer: "thap-cung", frost: "thap-bang", cannon: "thap-phao", library: "thu-vien", monster: "quai-lu-lan", boss: "trum-quen-bai" } as const;
+type SpriteKey = keyof typeof SPRITE_NAMES;
+const sprites: Partial<Record<SpriteKey, HTMLImageElement>> = {};
+function sprite(k: SpriteKey): HTMLImageElement | null {
+  if (typeof Image === "undefined") return null;
+  let img = sprites[k];
+  if (!img) {
+    img = new Image();
+    img.decoding = "async";
+    img.src = `/game-art/tower-defense/${SPRITE_NAMES[k]}.webp`;
+    sprites[k] = img;
+  }
+  return img.complete && img.naturalWidth > 0 ? img : null;
+}
+
 const START_ENERGY = 120;
 const ENERGY_PER_CORRECT = 40;
 const QUESTIONS_BETWEEN_WAVES = 3;
@@ -223,6 +240,9 @@ function TowerRound({ ctx }: { ctx: GameContext }) {
         // library at the end
         const lx = 9.15 * c;
         const ly = 0.55 * c;
+        const libImg = sprite("library");
+        if (libImg) g.drawImage(libImg, lx - c * 0.3, ly - c * 0.55, c * 1.4, c * 1.4);
+        else {
         g.fillStyle = "#7c2d12";
         g.fillRect(lx, ly, c * 0.8, c * 0.9);
         g.fillStyle = "#fef3c7";
@@ -234,6 +254,7 @@ function TowerRound({ ctx }: { ctx: GameContext }) {
         g.lineTo(lx + c * 0.4, ly - c * 0.35);
         g.lineTo(lx + c * 0.88, ly);
         g.fill();
+        }
         // slots & towers
         const w = world.current;
         E.SLOTS.forEach(([sx, sy], i) => {
@@ -262,6 +283,17 @@ function TowerRound({ ctx }: { ctx: GameContext }) {
             g.fillText("+", cx, cy);
             return;
           }
+          const towerImg = sprite(t.kind);
+          if (towerImg) {
+            if (selected === i) {
+              g.strokeStyle = "#0f766e";
+              g.lineWidth = 3;
+              g.beginPath();
+              g.arc(cx, cy + c * 0.05, c * 0.44, 0, Math.PI * 2);
+              g.stroke();
+            }
+            g.drawImage(towerImg, cx - c * 0.5, cy - c * 0.62, c, c);
+          } else {
           g.fillStyle = "#334155";
           g.fillRect(cx - c * 0.34, cy + c * 0.1, c * 0.68, c * 0.26);
           g.fillStyle = E.TOWERS[t.kind].color;
@@ -276,6 +308,7 @@ function TowerRound({ ctx }: { ctx: GameContext }) {
           g.textAlign = "center";
           g.textBaseline = "middle";
           g.fillText(t.kind === "archer" ? "🏹" : t.kind === "frost" ? "❄" : "💣", cx, cy);
+          }
           for (let k = 0; k < t.level; k++) {
             g.fillStyle = "#facc15";
             g.beginPath();
@@ -291,6 +324,24 @@ function TowerRound({ ctx }: { ctx: GameContext }) {
           const seen = w.time - m.spawnAt;
           const alpha = w.fog ? Math.max(0.12, 1 - Math.max(0, seen - 1.5) / 0.8) : 1;
           g.globalAlpha = alpha;
+          const monImg = sprite(m.kind === "boss" ? "boss" : "monster");
+          if (monImg) {
+            const sz = info.r * c * 2.5;
+            // kind colour as a small ground ring so fast/tank stay distinguishable
+            g.fillStyle = info.color;
+            g.globalAlpha = alpha * 0.35;
+            g.beginPath();
+            g.ellipse(mx * c, my * c + info.r * c * 0.9, info.r * c, info.r * c * 0.35, 0, 0, Math.PI * 2);
+            g.fill();
+            g.globalAlpha = alpha;
+            g.drawImage(monImg, mx * c - sz / 2, my * c - sz / 2, sz, sz);
+            if (w.time < m.slowUntil) {
+              g.fillStyle = "rgba(125,211,252,0.45)";
+              g.beginPath();
+              g.arc(mx * c, my * c, info.r * c, 0, Math.PI * 2);
+              g.fill();
+            }
+          } else {
           g.fillStyle = w.time < m.slowUntil ? "#7dd3fc" : info.color;
           g.beginPath();
           g.arc(mx * c, my * c, info.r * c, 0, Math.PI * 2);
@@ -303,6 +354,7 @@ function TowerRound({ ctx }: { ctx: GameContext }) {
           g.fillStyle = "#111827";
           g.font = `bold ${Math.round(info.r * c * 0.9)}px sans-serif`;
           g.fillText("?", mx * c, my * c + info.r * c * 0.35);
+          }
           if (alpha > 0.5) {
             g.fillStyle = "#111827";
             g.fillRect(mx * c - info.r * c, my * c - info.r * c - 7, info.r * c * 2, 4);
@@ -371,9 +423,12 @@ function TowerRound({ ctx }: { ctx: GameContext }) {
             {(Object.keys(E.TOWERS) as E.TowerKind[]).map((k) => {
               const t = E.TOWERS[k];
               return (
-                <button key={k} type="button" role="radio" aria-checked={pick === k} onClick={() => setPick(k)} className={`min-h-[56px] rounded-xl border-2 px-2 py-1 text-left ${pick === k ? "border-indigo-600 bg-indigo-50" : "border-slate-200 bg-white"}`}>
-                  <span className="block text-sm font-bold" style={{ color: t.color }}>{k === "archer" ? "🏹" : k === "frost" ? "❄" : "💣"} {t.name}</span>
+                <button key={k} type="button" role="radio" aria-checked={pick === k} onClick={() => setPick(k)} className={`min-h-[56px] rounded-xl border-2 px-2 py-1 text-left flex items-center gap-1.5 ${pick === k ? "border-indigo-600 bg-indigo-50" : "border-slate-200 bg-white"}`}>
+                  <img src={`/game-art/tower-defense/${SPRITE_NAMES[k]}.webp`} alt="" aria-hidden="true" className="w-10 h-10 object-contain shrink-0 hidden sm:block" onError={(e) => { e.currentTarget.style.display = "none"; }} />
+                  <span className="min-w-0">
+                  <span className="block text-sm font-bold" style={{ color: t.color }}><span className="sm:hidden">{k === "archer" ? "🏹" : k === "frost" ? "❄" : "💣"} </span>{t.name}</span>
                   <span className="block text-xs text-slate-600">{t.cost}⚡ · {t.desc}</span>
+                  </span>
                 </button>
               );
             })}
@@ -453,6 +508,7 @@ export default function TowerDefenseGame(props: GameComponentProps) {
       fullscreen
       accent="from-emerald-500 to-teal-500"
       art={TowerArt}
+      heroImage="/game-art/tower-defense/hero.webp"
       highScore={props.highScore}
       onSaveHighScore={props.onSaveHighScore}
       onAwardReward={props.onAwardReward}

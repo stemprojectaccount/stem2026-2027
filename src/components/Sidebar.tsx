@@ -67,7 +67,6 @@ function Sidebar({
   onLogOut,
   user,
   lessonsCount = 10,
-  gamesCount = 8,
   isOpen = false,
   onClose,
   variant = "sheet",
@@ -123,7 +122,6 @@ function Sidebar({
     {
       id: "knowledge-map",
       label: "Khám phá",
-      countBadge: 328,
       icon: Compass,
     },
     {
@@ -135,7 +133,6 @@ function Sidebar({
     {
       id: "games",
       label: "Trò chơi",
-      countBadge: gamesCount,
       icon: Gamepad2,
     },
     {
@@ -162,7 +159,6 @@ function Sidebar({
     {
       id: "tools",
       label: "Hộp công cụ",
-      countBadge: 12,
       icon: Wrench,
     },
     {

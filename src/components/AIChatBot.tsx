@@ -1379,11 +1379,11 @@ export default function AIChatBot({
                               </div>
 
                               <div className="space-y-2 max-w-lg mx-auto max-lg:mx-0!">
-                                <h2 className="font-display font-black text-2xl sm:text-3xl max-lg:text-[26px]! text-slate-900 tracking-tight leading-tight">
-                                  Chào buổi tối! Chúng ta cùng học bài nào?
+                                <h2 className="text-2xl font-bold text-slate-900 leading-tight">
+                                  Em muốn hỏi bài nào?
                                 </h2>
                                 <div className="pt-1">
-                                  <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#f0fdfa] border border-[#ccfbf1] text-xs text-[#134e4a] font-semibold shadow-xs">
+                                  <span className="inline-flex items-center gap-1.5 text-xs text-slate-700 font-semibold">
                                     <BookOpen className="w-3.5 h-3.5" style={{ color: activeAsciiTheme.accent }} />
                                     <span>
                                       {currentLesson

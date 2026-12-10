@@ -1079,17 +1079,10 @@ export default function PKArena({ progress, selectedAvatarIdx, updateProgress, t
 
       {/* 1. Header Banner */}
       <div className="bg-slate-900 rounded-2xl p-6 md:p-7 text-white shadow-sm relative overflow-hidden border border-slate-800">
-        <div className="absolute -right-12 -bottom-12 w-48 h-48 bg-blue-500 rounded-full blur-3xl opacity-15 animate-pulse-slow pointer-events-none" />
-
         <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-5 relative z-10">
           <div className="space-y-2">
-            <span className="text-xs font-semibold bg-blue-500/20 text-blue-200 px-3 py-1 rounded-md border border-blue-400/30 inline-flex items-center gap-1.5 animate-pulse">
-              <Sword className="w-3.5 h-3.5" />
-              <span>Đấu trường Boss và Bot AI THCS</span>
-            </span>
             <h1 className="font-display font-bold text-2xl md:text-3xl tracking-tight leading-tight flex items-center gap-2">
-              <span>Khiêu chiến Boss và Bot Trí Tuệ</span>
-              <Zap className="w-6 h-6 text-amber-400 fill-amber-300 animate-bounce shrink-0" />
+              Đấu trường
             </h1>
           </div>
 
@@ -1215,7 +1208,7 @@ export default function PKArena({ progress, selectedAvatarIdx, updateProgress, t
           {/* Right: Match Setup Panel (8 Cols) */}
           <div className="lg:col-span-8 bg-white rounded-2xl p-6 border border-slate-200/90 shadow-2xs space-y-6">
             <div className="border-b border-slate-100 pb-3.5">
-              <h2 className="font-display font-bold text-slate-900 text-lg">Thiết lập trận đấu Boss và Bot AI</h2>
+                  <h2 className="font-display font-bold text-slate-900 text-xl">Thiết lập trận đấu</h2>
             </div>
 
             <div className="space-y-5">

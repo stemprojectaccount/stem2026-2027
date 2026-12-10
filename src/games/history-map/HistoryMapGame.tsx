@@ -488,8 +488,9 @@ export default function HistoryMapGame(props: GameComponentProps) {
       ]}
       subjects={["lich-su-dia-ly"]}
       fullscreen
-      accent="from-rose-500 to-amber-500"
+      accent="from-[#7f1d1d] via-[#be123c] to-[#f59e0b]"
       art={DragonArt}
+      heroImage="/game-covers/dragon-kingdom.webp"
       extraSetup={() => <ModePicker />}
       highScore={props.highScore}
       onSaveHighScore={props.onSaveHighScore}

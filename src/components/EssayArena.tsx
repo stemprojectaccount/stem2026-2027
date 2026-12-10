@@ -241,7 +241,7 @@ export const EssayArena: React.FC<EssayArenaProps> = ({
   const currentGrade = currentQ ? gradeResults[currentQ.id] : null;
 
   return (
-    <div className="max-w-6xl mx-auto px-3 sm:px-6 py-6 space-y-6">
+    <div className="max-w-6xl mx-auto px-3 sm:px-6 py-6 space-y-4">
       {noticeBanner && (
         <div role="status" className="p-3.5 rounded-2xl bg-amber-50 border border-amber-200 text-amber-900 text-xs font-bold flex items-center justify-between gap-3">
           <span>{noticeBanner}</span>
@@ -250,48 +250,30 @@ export const EssayArena: React.FC<EssayArenaProps> = ({
       )}
       
       {/* 1. Header Banner */}
-      <div className="bg-white border border-slate-200/90 rounded-2xl p-6 sm:p-8 shadow-2xs">
+      <div>
         <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
           <div className="space-y-1.5">
-            <h1 className="font-display text-2xl sm:text-3xl font-bold tracking-tight text-slate-900">
-              Luyện đề tự luận và chấm điểm
+            <h1 className="ss-page-title">
+              Luyện tự luận
             </h1>
           </div>
 
-          <div className="flex items-center gap-3 shrink-0">
+          <div className="flex flex-wrap items-center gap-3">
             {onBackToHome && (
               <button
                 type="button"
                 onClick={onBackToHome}
-                className="px-4 py-2.5 bg-white hover:bg-slate-50 border border-slate-300 rounded-xl text-xs font-semibold text-slate-700 transition-all cursor-pointer"
+                className="ss-action-outline"
               >
                 Về trang chủ
               </button>
             )}
-            <button
-              type="button"
-              onClick={handleGenerateEssayTest}
-              disabled={isLoading}
-              className="px-5 py-2.5 bg-blue-600 hover:bg-blue-700 text-white font-bold rounded-xl text-xs flex items-center gap-2 shadow-2xs transition-all disabled:opacity-50 cursor-pointer"
-            >
-              {isLoading ? (
-                <>
-                  <RefreshCw className="w-4 h-4 animate-spin text-white" />
-                  <span>AI đang soạn đề tự luận...</span>
-                </>
-              ) : (
-                <>
-                  <Zap className="w-4 h-4 text-white" />
-                  <span>Tạo đề tự luận mới</span>
-                </>
-              )}
-            </button>
           </div>
         </div>
 
         {/* Quick Presets */}
-        <div className="mt-5 pt-4 border-t border-slate-100 flex flex-wrap items-center gap-2">
-          <span className="text-xs text-slate-500 font-semibold">Chuyên đề trọng tâm gợi ý:</span>
+        <div className="mt-4 flex flex-wrap items-center gap-2">
+          <span className="text-sm text-slate-600 font-semibold">Gợi ý chủ đề</span>
           {PRESET_ESSAY_TOPICS.map((p, i) => (
             <button
               key={i}
@@ -313,20 +295,11 @@ export const EssayArena: React.FC<EssayArenaProps> = ({
 
       {/* 2. Configuration Panel */}
       <div className="bg-white rounded-2xl border border-slate-200/90 shadow-2xs p-5">
-        <div className="flex items-center justify-between mb-4 border-b border-slate-100 pb-3">
-          <div className="flex items-center gap-2">
-            <Sliders className="w-4 h-4 text-blue-600" />
-            <h3 className="text-sm font-bold text-slate-800">Cấu hình đề tự luận</h3>
-          </div>
-          <span className="text-xs font-semibold text-blue-700 bg-blue-50 px-2.5 py-1 rounded-full">
-            Tổng điểm đề: {currentTest.metadata.total_score || 10} điểm
-          </span>
-        </div>
-
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-4 text-xs">
+        <div className="grid grid-cols-1 md:grid-cols-4 gap-4 text-sm">
           <div className="md:col-span-2">
-            <label className="font-semibold text-slate-700 block mb-1">Chủ đề trọng tâm (Topic)</label>
+            <label htmlFor="essay-topic" className="font-semibold text-slate-700 block mb-1">Chủ đề</label>
             <input
+              id="essay-topic"
               type="text"
               value={topic}
               onChange={(e) => setTopic(e.target.value)}
@@ -336,8 +309,9 @@ export const EssayArena: React.FC<EssayArenaProps> = ({
           </div>
 
           <div>
-            <label className="font-semibold text-slate-700 block mb-1">Khía cạnh / Dạng bài</label>
+            <label htmlFor="essay-subtopic" className="font-semibold text-slate-700 block mb-1">Dạng bài</label>
             <input
+              id="essay-subtopic"
               type="text"
               value={subTopic}
               onChange={(e) => setSubTopic(e.target.value)}
@@ -376,6 +350,10 @@ export const EssayArena: React.FC<EssayArenaProps> = ({
             </div>
           </div>
         </div>
+        <button type="button" onClick={handleGenerateEssayTest} disabled={isLoading} className="ss-action mt-4">
+          {isLoading ? <RefreshCw aria-hidden="true" className="size-4 animate-spin" /> : <Zap aria-hidden="true" className="size-4" />}
+          {isLoading ? "Đang soạn đề…" : "Tạo đề tự luận"}
+        </button>
       </div>
 
       {/* 3. Question Tabs Bar */}
@@ -388,9 +366,10 @@ export const EssayArena: React.FC<EssayArenaProps> = ({
               key={q.id}
               type="button"
               onClick={() => setActiveQuestionIndex(idx)}
-              className={`px-4 py-2.5 rounded-xl font-bold text-xs flex items-center gap-2 transition-all cursor-pointer whitespace-nowrap border ${
+              aria-pressed={isActive}
+              className={`min-h-11 px-4 rounded-xl font-bold text-sm flex items-center gap-2 transition-colors cursor-pointer whitespace-nowrap border ${
                 isActive
-                  ? "bg-blue-600 text-white border-blue-600 shadow-sm"
+                  ? "bg-teal-700 text-white border-teal-700"
                   : "bg-white text-slate-700 border-slate-200 hover:border-slate-300"
               }`}
             >
@@ -415,27 +394,22 @@ export const EssayArena: React.FC<EssayArenaProps> = ({
           <div className="lg:col-span-5 space-y-5">
             
             {/* Question Details Card */}
-            <div className="bg-white rounded-3xl border border-blue-100 shadow-sm p-6 space-y-4">
-              <div className="flex items-center justify-between border-b border-slate-100 pb-3">
-                <span className="text-xs font-bold text-blue-700 uppercase tracking-wider">
-                  Câu hỏi {activeQuestionIndex + 1} • {currentQ.cognitive_level}
-                </span>
-                <span className="text-xs font-bold px-2.5 py-1 bg-amber-50 text-amber-800 border border-amber-200/80 rounded-full">
-                  Thang điểm: {currentQ.max_score} điểm
-                </span>
+            <div className="bg-white rounded-2xl border border-slate-200 p-4 sm:p-5 space-y-3">
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <h2 className="text-xl font-bold text-slate-900">Câu {activeQuestionIndex + 1}</h2>
+                <span className="text-sm text-slate-600">{currentQ.cognitive_level} · {currentQ.max_score} điểm</span>
               </div>
 
               {/* Question Text with Math rendering */}
-              <div className="text-slate-900 font-semibold text-base leading-relaxed bg-slate-50/70 p-4 rounded-2xl border border-slate-200/70">
+              <div className="text-slate-900 text-lg leading-relaxed overflow-x-auto">
                 <MathText content={currentQ.question} />
               </div>
 
               {/* Rubric Criteria Checklist */}
-              <div className="space-y-3 pt-2">
-                <h4 className="text-xs font-bold text-slate-800 flex items-center gap-1.5 uppercase tracking-wider">
-                  <Award className="w-4 h-4 text-blue-600" />
-                  Tiêu Chí Chấm Điểm Chuẩn Hóa (Rubric)
-                </h4>
+              <details key={currentQ.id} className="space-y-3 border-t border-slate-100 pt-2">
+                <summary className="min-h-11 py-2 text-sm font-semibold text-slate-800 cursor-pointer">
+                  Tiêu chí chấm điểm
+                </summary>
 
                 <div className="space-y-2">
                   {currentQ.rubric.map((r, rIdx) => (
@@ -455,18 +429,19 @@ export const EssayArena: React.FC<EssayArenaProps> = ({
                     </div>
                   ))}
                 </div>
-              </div>
+              </details>
 
               {/* Official Sample Answer Accordion */}
               <div className="pt-2 border-t border-slate-100">
                 <button
                   type="button"
                   onClick={() => setShowSampleAnswer((prev) => ({ ...prev, [currentQ.id]: !prev[currentQ.id] }))}
-                  className="w-full py-2.5 px-3 bg-slate-100 hover:bg-slate-200 rounded-xl text-xs font-bold text-slate-700 flex items-center justify-between cursor-pointer transition-all"
+                  aria-expanded={!!showSampleAnswer[currentQ.id]}
+                  className="w-full min-h-11 px-3 bg-slate-100 hover:bg-slate-200 rounded-xl text-sm font-semibold text-slate-700 flex items-center justify-between cursor-pointer transition-colors"
                 >
                   <span className="flex items-center gap-1.5">
                     <BookOpen className="w-4 h-4 text-blue-600" />
-                    <span>{showSampleAnswer[currentQ.id] ? "Ẩn đáp án mẫu chuẩn mực" : "Xem đáp án mẫu chuẩn mực"}</span>
+                    <span>{showSampleAnswer[currentQ.id] ? "Ẩn đáp án mẫu" : "Xem đáp án mẫu"}</span>
                   </span>
                   <ChevronRight className={`w-4 h-4 transition-transform ${showSampleAnswer[currentQ.id] ? "rotate-90" : ""}`} />
                 </button>
@@ -489,29 +464,30 @@ export const EssayArena: React.FC<EssayArenaProps> = ({
           <div className="lg:col-span-7 space-y-5">
             
             {/* Writing Area Card */}
-            <div className="bg-white rounded-3xl border border-blue-100 shadow-sm p-6 space-y-4">
+            <div className="bg-white rounded-2xl border border-slate-200 p-4 sm:p-5 space-y-3">
               
               <div className="flex items-center justify-between border-b border-slate-100 pb-3">
                 <div className="flex items-center gap-2">
                   <FileText className="w-4 h-4 text-blue-600" />
-                  <h3 className="text-sm font-bold text-slate-800">Bài làm của bạn</h3>
+                  <label htmlFor="essay-answer" className="text-lg font-bold text-slate-900">Bài làm của bạn</label>
                 </div>
                 <div className="text-xs text-slate-600 font-medium">
-                  {submissions[currentQ.id]?.trim() ? `${submissions[currentQ.id].trim().split(/\s+/).length} từ` : "Chưa nhập"}
+                  {submissions[currentQ.id]?.trim() ? `${submissions[currentQ.id].trim().split(/\s+/).length} từ` : ""}
                 </div>
               </div>
 
               {/* Textarea for essay writing */}
               <div className="space-y-2">
                 <textarea
+                  id="essay-answer"
                   rows={10}
                   value={submissions[currentQ.id] || ""}
                   onChange={(e) => setSubmissions({ ...submissions, [currentQ.id]: e.target.value })}
-                  placeholder="Học sinh trình bày lời giải chi tiết, các bước lập luận, tính toán hoặc bài văn phân tích tại đây..."
-                  className="w-full p-4 bg-slate-50 border border-slate-200 rounded-2xl text-sm text-slate-900 leading-relaxed outline-none focus:bg-white focus:border-blue-600 transition-all font-sans"
+                  placeholder="Viết câu trả lời của em…"
+                  className="w-full p-3 bg-slate-50 border border-slate-200 rounded-xl text-base text-slate-900 leading-relaxed outline-none focus:bg-white focus:border-teal-700 font-sans"
                 />
-                <p className="text-[11px] text-slate-400 italic">
-                  {"Mẹo: Bạn có thể viết công thức Toán dạng $x^2$, $\\frac{a}{b}$, hoặc viết các bước lập luận rõ ràng để AI chấm chuẩn xác theo từng ý."}
+                <p className="text-sm text-slate-600">
+                  {"Công thức Toán có thể viết dạng $x^2$."}
                 </p>
               </div>
 

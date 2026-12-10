@@ -1372,11 +1372,6 @@ html.ss-dark [data-settings-modal="true"] .bg-slate-900.border-indigo-500\/60 {
     transform: translate3d(0, 0, 0) scale3d(1, 1, 1) !important;
   }
 
-  /* Smoothly dim the page below when hovering the top bar (0ms pure CSS1 sibling combinator) */
-  #app_root.spotlight-hover-enabled .spotlight-toolbar:hover ~ #spotlight_page_dimmer {
-    opacity: 1;
-  }
-
   /* 2. Left Sidebar Tab Bar (.sidebar-spotlight-nav) */
   #app_root.spotlight-hover-enabled .sidebar-spotlight-nav .sidebar-spotlight-btn {
     transition:
@@ -2469,7 +2464,7 @@ html.ss-dark .ss-jr-stars::before { opacity: 0.35; }
   border-radius: 18px; padding: 14px 18px; margin-bottom: 30px;
   box-shadow: 0 5px 0 #134e4a, inset 0 2px 0 rgba(255, 255, 255, 0.18);
 }
-.ss-jr-unit-kicker { font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; }
+.ss-jr-unit-kicker { font-size: 14px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; }
 .ss-jr-btn {
   font-weight: 800; font-size: 13px; text-transform: uppercase; letter-spacing: 0.03em;
   border: 2px solid transparent; border-radius: 14px; padding: 8px 14px; cursor: pointer;
@@ -2524,7 +2519,7 @@ html.ss-dark .ss-jr-stars::before { opacity: 0.35; }
 .ss-jr-pill::after { content: ""; position: absolute; top: 100%; left: 50%; margin-left: -7px; border: 7px solid transparent; border-top-color: #fbbf24; }
 @keyframes ss-jr-hop { 50% { transform: translateX(-50%) translateY(-4px); } }
 .ss-jr-label {
-  max-width: 150px; text-align: center; font-size: 12px; font-weight: 700; line-height: 1.25; color: #134e4a;
+  max-width: 168px; text-align: center; font-size: 14px; font-weight: 700; line-height: 1.25; color: #134e4a; /* was 12px (Claude 11/12) */
   display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
 }
 .ss-jr-mascot { position: absolute; top: -6px; width: 92px; pointer-events: none; filter: drop-shadow(0 6px 8px rgba(19, 78, 74, 0.2)); }
@@ -2976,6 +2971,84 @@ html:not(.ss-text-scaled) #main_content_scroll {
   --text-sm: 1rem;        /* 16px (was 14px) */
   --text-base: 1.0625rem; /* 17px (was 16px) */
 }
-html:not(.ss-text-scaled) #main_content_scroll :is(.text-\[8px\], .text-\[9px\], .text-\[10px\], .text-\[10\.5px\], .text-\[11px\]) {
-  font-size: 13px;
+html:not(.ss-text-scaled) #main_content_scroll :is(.text-\[8px\], .text-\[9px\], .text-\[10px\], .text-\[10\.5px\], .text-\[11px\], .text-\[12px\], .text-\[13px\]) {
+  font-size: 0.875rem;
+  line-height: 1.4;
+}
+
+/* Shared classroom-scale text and actions. Leave the user's support text scale in control. */
+#main_content_scroll .ss-page-title { font-size: clamp(1.75rem, 1.45rem + 1vw, 2rem); line-height: 1.2; letter-spacing: -0.02em; }
+#main_content_scroll .ss-page-sub { font-size: 1rem; line-height: 1.5; }
+#main_content_scroll .ss-page-kicker { font-size: 0.875rem; letter-spacing: 0.03em; }
+#main_content_scroll .ss-mint-panel { background: #f0fdfa; border-color: #b2ebe2; box-shadow: none; }
+html.ss-dark #main_content_scroll .ss-mint-panel { background: #123632; border-color: #275954; }
+
+.ss-action, .ss-action-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .5rem;
+  min-height: 44px;
+  padding: .5rem 1rem;
+  border: 1px solid #0f766e;
+  border-radius: .75rem;
+  font-size: 1rem;
+  font-weight: 650;
+  line-height: 1.4;
+  cursor: pointer;
+}
+.ss-action { background: #0f766e; color: white; }
+.ss-action:hover { background: #115e59; }
+.ss-action-outline { background: var(--color-white, #fff); color: var(--color-teal-800, #134e4a); border-color: var(--color-teal-200, #b2ebe2); }
+.ss-action-outline:hover { background: var(--color-teal-50, #f0fdfa); }
+html.ss-dark .ss-action-outline { background: #102e2b; border-color: #356b65; color: #ccfbf1; }
+html.ss-dark .ss-action-outline:hover { background: #16433e; }
+.ss-action-outline[aria-pressed="true"],
+html.ss-dark .ss-action-outline[aria-pressed="true"] { background: #0f766e; border-color: #0f766e; color: #fff; }
+.ss-action:disabled, .ss-action-outline:disabled { opacity: .6; cursor: default; }
+
+.ss-disclosure { border-block-start: 1px solid var(--color-teal-200); }
+.ss-disclosure-title {
+  padding: .75rem .25rem;
+  min-height: 44px;
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--color-teal-800, #134e4a);
+  cursor: pointer;
+}
+html.ss-dark .ss-disclosure-title { color: #ccfbf1; }
+.ss-select {
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  padding: .5rem .65rem;
+  border: 1px solid #b2ebe2;
+  border-radius: .75rem;
+  background: #fff;
+  color: #134e4a;
+  font-size: 1rem;
+  font-weight: 500;
+}
+html.ss-dark .ss-select { background: #102e2b; border-color: #356b65; color: #e6fffa; }
+.ss-action:focus-visible, .ss-action-outline:focus-visible, .ss-disclosure-title:focus-visible, .ss-select:focus-visible {
+  outline: 2px solid #fbbf24;
+  outline-offset: 3px;
+}
+
+/* Claude, 11/12 (ChatGPT out of credits until 03:34): the readable-text rule above missed responsive variants
+   (sm:/md:/lg:text-[8–13px]), so on tablets and desktops some labels shrank back to 10–11px. Same 14px floor. */
+html:not(.ss-text-scaled) #main_content_scroll :is(
+  .sm\:text-\[8px\], .sm\:text-\[9px\], .sm\:text-\[10px\], .sm\:text-\[10\.5px\], .sm\:text-\[11px\], .sm\:text-\[12px\], .sm\:text-\[13px\],
+  .md\:text-\[9px\], .md\:text-\[10px\], .md\:text-\[11px\], .md\:text-\[12px\], .md\:text-\[13px\],
+  .lg\:text-\[9px\], .lg\:text-\[10px\], .lg\:text-\[11px\], .lg\:text-\[12px\], .lg\:text-\[13px\]) {
+  font-size: 0.875rem;
+  line-height: 1.4;
+}
+/* bookshelf spines: a narrow phone spine (30px) still fits two 14.5px lines, so titles can be 13px, grades 12px */
+.ss-spine-grade { font-size: 12px; }
+@media (max-width: 640px) { .ss-book-title { font-size: 13px; line-height: 14.5px; } }
+/* fractional sizes the readable-text rule missed (Cửa hàng → Thẻ ma thuật used 8.5px / 9.5px / 11.5px labels) */
+html:not(.ss-text-scaled) #main_content_scroll :is(.text-\[8\.5px\], .text-\[9\.5px\], .text-\[11\.5px\]) {
+  font-size: 0.875rem;
+  line-height: 1.4;
 }

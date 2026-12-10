@@ -113,10 +113,11 @@ export default function LessonForm({ onGenerateLesson, loading }: LessonFormProp
   };
 
   return (
-    <div className="max-w-4xl mx-auto space-y-6 animate-fade-in">
+    <div className="max-w-4xl mx-auto space-y-5">
+      <header className="ss-page-head"><h1 className="ss-page-title">Học bài và ôn tập</h1></header>
       {loading ? (
         /* Loading animation screen */
-        <div className="bg-white rounded-2xl border border-slate-200/90 p-8 md:p-12 text-center space-y-6 shadow-xs animate-pulse-slow">
+        <div role="status" className="ss-card p-6 text-center space-y-4">
           <div className="relative w-20 h-20 mx-auto">
             <div className="absolute inset-0 rounded-full border-4 border-slate-100 border-t-blue-600 animate-spin" />
             <div className="absolute inset-2 bg-blue-600 rounded-full flex items-center justify-center">
@@ -126,7 +127,7 @@ export default function LessonForm({ onGenerateLesson, loading }: LessonFormProp
           
           <div className="space-y-2">
             <h3 className="font-display font-bold text-slate-900 text-lg">
-              SmartStudy đang tổng hợp kiến thức trọng tâm cho bạn...
+              Đang tạo bài học…
             </h3>
             <p className="text-blue-700 font-semibold text-sm min-h-[40px] px-4 max-w-md mx-auto">
               "{LOADING_MESSAGES[loadingTextIndex]}"
@@ -137,9 +138,6 @@ export default function LessonForm({ onGenerateLesson, loading }: LessonFormProp
             <div className="bg-blue-600 h-full animate-pulse" style={{ width: "85%" }} />
           </div>
 
-          <p className="text-slate-500 text-xs font-medium">
-            Hệ thống đang tổng hợp kiến thức trọng tâm và mẹo giải bài cho bạn (khoảng 5–10 giây).
-          </p>
         </div>
       ) : (
         /* Input Form */
@@ -148,7 +146,7 @@ export default function LessonForm({ onGenerateLesson, loading }: LessonFormProp
           <form onSubmit={handleSubmit} className="md:col-span-8 bg-white border border-slate-200/90 p-6 md:p-7 rounded-2xl shadow-2xs space-y-5">
             <div className="space-y-2">
               <label htmlFor="lesson-book-name" className="text-xs font-bold text-slate-800 block">
-                1. Tên sách giáo khoa hoặc môn học <span className="text-rose-600">*</span>
+                Môn học hoặc sách giáo khoa <span className="text-rose-600">*</span>
               </label>
               <div className="relative">
                 <input
@@ -168,7 +166,7 @@ export default function LessonForm({ onGenerateLesson, loading }: LessonFormProp
             <div className="grid grid-cols-1 gap-4">
               <div className="space-y-2">
                 <label htmlFor="lesson-grade" className="text-xs font-bold text-slate-800 block">
-                  2. Khối lớp
+                  Khối lớp
                 </label>
                 <select
                   id="lesson-grade"
@@ -186,7 +184,7 @@ export default function LessonForm({ onGenerateLesson, loading }: LessonFormProp
 
             <div className="space-y-2">
               <label htmlFor="lesson-topic-desc" className="text-xs font-bold text-slate-800 block">
-                3. Chủ đề hoặc bài học cụ thể cần ôn tập (Tùy chọn)
+                Chủ đề cần ôn <span className="font-normal text-slate-600">(không bắt buộc)</span>
               </label>
               <div className="relative">
               <textarea

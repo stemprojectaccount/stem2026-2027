@@ -578,13 +578,7 @@ export default function Leaderboard({
       <div>
         <div className="ss-page-head">
           <div>
-            <p className="ss-page-kicker">
-              <Trophy className="w-4 h-4" aria-hidden="true" />
-              <span>Bảng vàng thi đua học tập</span>
-            </p>
-            <h1 className="ss-page-title">
-              Bảng xếp hạng <span className="ss-accent">và So tài Boss / Bot AI</span>
-            </h1>
+            <h1 className="ss-page-title">Bảng xếp hạng</h1>
             <p className="ss-page-sub inline-flex items-center gap-1.5">
               <GraduationCap className="w-4 h-4 shrink-0" aria-hidden="true" />
               <span>Khối của bạn: {userGrade}</span>
@@ -850,192 +844,7 @@ export default function Leaderboard({
         </div>
       )}
 
-      {/* 4. 7-Day Rank Trend LineChart */}
-      <div className="bg-white rounded-2xl p-5 md:p-6 border border-slate-200/90 shadow-2xs space-y-4">
-        <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 pb-3.5 border-b border-slate-100">
-          <div className="flex items-center gap-3">
-            <div className="w-10 h-10 rounded-xl bg-blue-50 border border-blue-200 text-blue-600 flex items-center justify-center shrink-0">
-              <TrendingUp className="w-5 h-5" />
-            </div>
-            <div>
-              <h3 className="font-display font-bold text-slate-900 text-base">
-                Xu hướng thứ hạng 7 ngày qua
-              </h3>
-            </div>
-          </div>
-
-          <div className="flex items-center gap-1 p-1 bg-slate-100 rounded-xl border border-slate-200 text-xs">
-            <button
-              type="button"
-              onClick={() => setChartScope("grade")}
-              className={`px-3 py-1 rounded-lg font-semibold transition-all cursor-pointer ${
-                chartScope === "grade"
-                  ? "bg-white text-blue-700 shadow-2xs"
-                  : "text-slate-600 hover:text-slate-900"
-              }`}
-            >
-              {selectedGradeView}
-            </button>
-            <button
-              type="button"
-              onClick={() => setChartScope("all")}
-              className={`px-3 py-1 rounded-lg font-semibold transition-all cursor-pointer ${
-                chartScope === "all"
-                  ? "bg-white text-blue-700 shadow-2xs"
-                  : "text-slate-600 hover:text-slate-900"
-              }`}
-            >
-              Toàn trường
-            </button>
-          </div>
-        </div>
-
-        {/* Highlights Row */}
-        <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
-          <div className="bg-slate-50 rounded-xl p-3 border border-slate-200/80">
-            <p className="text-xs text-slate-500">Hôm nay</p>
-            <p className="text-base font-mono font-bold text-slate-900 mt-0.5 tabular-nums">Hạng #{currentRankToday}</p>
-          </div>
-
-          <div className="bg-slate-50 rounded-xl p-3 border border-slate-200/80">
-            <p className="text-xs text-slate-500">Biến động 7 ngày</p>
-            <div className="flex items-center gap-1 mt-0.5">
-              {rankDelta > 0 ? (
-                <span className="text-xs md:text-sm font-bold text-emerald-700 flex items-center gap-0.5">
-                  <ArrowUp className="w-3.5 h-3.5" />
-                  Tăng {rankDelta} bậc
-                </span>
-              ) : rankDelta < 0 ? (
-                <span className="text-xs md:text-sm font-bold text-rose-700 flex items-center gap-0.5">
-                  <ArrowDown className="w-3.5 h-3.5" />
-                  Giảm {Math.abs(rankDelta)} bậc
-                </span>
-              ) : (
-                <span className="text-xs md:text-sm font-bold text-blue-700 flex items-center gap-0.5">
-                  <Minus className="w-3.5 h-3.5" />
-                  Giữ vững hạng
-                </span>
-              )}
-            </div>
-          </div>
-
-          <div className="bg-slate-50 rounded-xl p-3 border border-slate-200/80">
-            <p className="text-xs text-slate-500">Cao nhất tuần</p>
-            <p className="text-base font-mono font-bold text-amber-800 mt-0.5 tabular-nums">Hạng #{bestRank7d}</p>
-          </div>
-
-          <div className="bg-slate-50 rounded-xl p-3 border border-slate-200/80">
-            <p className="text-xs text-slate-500">Phạm vi thống kê</p>
-            <p className="text-xs md:text-sm font-bold text-slate-800 truncate mt-0.5">
-              {chartScope === "grade" ? `${selectedGradeView} (${targetTotalCompetitors} bạn)` : `Toàn trường (${targetTotalCompetitors} bạn)`}
-            </p>
-          </div>
-        </div>
-
-        {/* Recharts LineChart */}
-        <div className="h-48 w-full pt-1">
-          <ResponsiveContainer width="100%" height="100%">
-            <LineChart data={rankHistory7Days} margin={{ top: 12, right: 16, left: -20, bottom: 0 }}>
-              <CartesianGrid strokeDasharray="3 3" stroke="#f1f5f9" vertical={false} />
-              <XAxis 
-                dataKey="day" 
-                tickLine={false} 
-                axisLine={{ stroke: "#e2e8f0" }} 
-                tick={{ fill: "#475569", fontSize: 11, fontWeight: 600 }}
-              />
-              <YAxis 
-                reversed={true} 
-                domain={[minRankVal, maxRankVal]} 
-                tickLine={false} 
-                axisLine={false} 
-                tick={{ fill: "#64748b", fontSize: 11, fontWeight: 600 }}
-                tickFormatter={(val) => `#${val}`}
-                allowDecimals={false}
-              />
-              <Tooltip content={<CustomRankTooltip />} />
-              <Line 
-                type="monotone" 
-                dataKey="rank" 
-                stroke="#2563eb" 
-                strokeWidth={2.5} 
-                dot={renderRankDot}
-                activeDot={{ r: 6, fill: "#1d4ed8", stroke: "#ffffff", strokeWidth: 2 }}
-              />
-            </LineChart>
-          </ResponsiveContainer>
-        </div>
-
-        <div className="flex items-center gap-2 p-3 bg-blue-50/70 rounded-xl border border-blue-200/80 text-xs text-slate-700">
-          <TrendingUp className="w-4 h-4 text-blue-600 shrink-0" />
-          <p className="leading-relaxed">
-            {rankDelta > 0 
-              ? `Bạn đã tiến thêm +${rankDelta} bậc trong 7 ngày qua nhờ duy trì việc ôn bài và làm đề đều đặn.` 
-              : currentRankToday === 1
-              ? "Bạn đang giữ vị trí dẫn đầu bảng thi đua. Hãy tiếp tục duy trì chuỗi học tập mỗi ngày!"
-              : "Gợi ý: Hoàn thành thêm 1 đề trắc nghiệm hoặc bộ thẻ Flashcard để tích lũy XP và tăng hạng."}
-          </p>
-        </div>
-      </div>
-
-      {/* 5. Nickname Editor */}
-      <div className="bg-white rounded-2xl p-4 md:p-5 flex flex-col md:flex-row items-start md:items-center justify-between gap-4 border border-slate-200/90 shadow-2xs">
-        <div className="flex items-center gap-3">
-          <div className="w-10 h-10 rounded-xl bg-slate-100 flex items-center justify-center text-slate-700 border border-slate-200 shrink-0">
-            <Edit2 className="w-4 h-4" />
-          </div>
-          <div>
-            <h3 className="text-sm font-bold text-slate-900">Biệt danh hiển thị trên bảng xếp hạng</h3>
-            <p className="text-xs text-slate-500">Tên hiển thị cùng các bạn học trong khối và đấu trường</p>
-          </div>
-        </div>
-
-        <div className="flex items-center gap-2 w-full md:w-auto">
-          {isEditingName ? (
-            <div className="flex items-center gap-2 w-full">
-              <input
-                type="text"
-                value={tempName}
-                onChange={(e) => setTempName(e.target.value.slice(0, 20))}
-                className="px-3.5 py-2 bg-white border border-slate-300 rounded-xl text-xs md:text-sm font-semibold text-slate-900 focus:outline-none focus:border-blue-600 w-full md:w-52"
-                placeholder="Nhập tên của bạn..."
-                autoFocus
-                onKeyDown={(e) => {
-                  if (e.key === "Enter") saveNickname();
-                  if (e.key === "Escape") setIsEditingName(false);
-                }}
-              />
-              <button
-                type="button"
-                onClick={saveNickname}
-                className="p-2.5 bg-blue-600 hover:bg-blue-700 text-white rounded-xl transition-all cursor-pointer"
-                aria-label="Lưu biệt danh"
-              >
-                <Check className="w-4 h-4" />
-              </button>
-            </div>
-          ) : (
-            <div className="flex items-center gap-2">
-              <span className="text-sm font-bold text-slate-900 bg-slate-50 px-3.5 py-1.5 rounded-xl border border-slate-200">
-                {nickname}
-              </span>
-              <button
-                type="button"
-                onClick={() => {
-                  setTempName(nickname);
-                  setIsEditingName(true);
-                }}
-                className="p-2 text-slate-500 hover:text-blue-700 hover:bg-slate-100 rounded-xl transition-all cursor-pointer"
-                title="Đổi biệt danh"
-                aria-label="Đổi biệt danh"
-              >
-                <Edit2 className="w-4 h-4" />
-              </button>
-            </div>
-          )}
-        </div>
-      </div>
-
-      {/* 6. Leaderboard List */}
+      {/* 6. Leaderboard List (moved up, right under the filters) */}
       <div className="bg-white rounded-2xl p-5 md:p-6 border border-slate-200/90 shadow-2xs space-y-4">
         <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between pb-4 border-b border-slate-100 gap-2">
           <div>
@@ -1181,6 +990,197 @@ export default function Leaderboard({
                 </div>
               );
             })
+          )}
+        </div>
+      </div>
+
+      {/* 4. 7-Day Rank Trend (folded: the ranking list comes first, per ChatGPT's review – Claude 11/12) */}
+      <details className="group bg-white rounded-2xl border border-slate-200/90 shadow-2xs">
+        <summary className="list-none cursor-pointer select-none min-h-[52px] px-5 py-3 flex items-center justify-between gap-3 text-base font-bold text-[#134e4a] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#fbbf24] rounded-2xl [&::-webkit-details-marker]:hidden">
+          <span>Xem xu hướng thứ hạng 7 ngày</span>
+          <span aria-hidden="true" className="text-xl leading-none text-[#0f766e] transition-transform group-open:rotate-180">⌄</span>
+        </summary>
+        <div className="px-5 pb-5 md:px-6 md:pb-6 space-y-4">
+        <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 pb-3.5 border-b border-slate-100">
+          <div className="flex items-center gap-3">
+            <div className="w-10 h-10 rounded-xl bg-blue-50 border border-blue-200 text-blue-600 flex items-center justify-center shrink-0">
+              <TrendingUp className="w-5 h-5" />
+            </div>
+            <div>
+              <h3 className="font-display font-bold text-slate-900 text-base">
+                Xu hướng thứ hạng 7 ngày qua
+              </h3>
+            </div>
+          </div>
+
+          <div className="flex items-center gap-1 p-1 bg-slate-100 rounded-xl border border-slate-200 text-xs">
+            <button
+              type="button"
+              onClick={() => setChartScope("grade")}
+              className={`px-3 py-1 rounded-lg font-semibold transition-all cursor-pointer ${
+                chartScope === "grade"
+                  ? "bg-white text-blue-700 shadow-2xs"
+                  : "text-slate-600 hover:text-slate-900"
+              }`}
+            >
+              {selectedGradeView}
+            </button>
+            <button
+              type="button"
+              onClick={() => setChartScope("all")}
+              className={`px-3 py-1 rounded-lg font-semibold transition-all cursor-pointer ${
+                chartScope === "all"
+                  ? "bg-white text-blue-700 shadow-2xs"
+                  : "text-slate-600 hover:text-slate-900"
+              }`}
+            >
+              Toàn trường
+            </button>
+          </div>
+        </div>
+
+        {/* Highlights Row */}
+        <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
+          <div className="bg-slate-50 rounded-xl p-3 border border-slate-200/80">
+            <p className="text-xs text-slate-500">Hôm nay</p>
+            <p className="text-base font-mono font-bold text-slate-900 mt-0.5 tabular-nums">Hạng #{currentRankToday}</p>
+          </div>
+
+          <div className="bg-slate-50 rounded-xl p-3 border border-slate-200/80">
+            <p className="text-xs text-slate-500">Biến động 7 ngày</p>
+            <div className="flex items-center gap-1 mt-0.5">
+              {rankDelta > 0 ? (
+                <span className="text-xs md:text-sm font-bold text-emerald-700 flex items-center gap-0.5">
+                  <ArrowUp className="w-3.5 h-3.5" />
+                  Tăng {rankDelta} bậc
+                </span>
+              ) : rankDelta < 0 ? (
+                <span className="text-xs md:text-sm font-bold text-rose-700 flex items-center gap-0.5">
+                  <ArrowDown className="w-3.5 h-3.5" />
+                  Giảm {Math.abs(rankDelta)} bậc
+                </span>
+              ) : (
+                <span className="text-xs md:text-sm font-bold text-blue-700 flex items-center gap-0.5">
+                  <Minus className="w-3.5 h-3.5" />
+                  Giữ vững hạng
+                </span>
+              )}
+            </div>
+          </div>
+
+          <div className="bg-slate-50 rounded-xl p-3 border border-slate-200/80">
+            <p className="text-xs text-slate-500">Cao nhất tuần</p>
+            <p className="text-base font-mono font-bold text-amber-800 mt-0.5 tabular-nums">Hạng #{bestRank7d}</p>
+          </div>
+
+          <div className="bg-slate-50 rounded-xl p-3 border border-slate-200/80">
+            <p className="text-xs text-slate-500">Phạm vi thống kê</p>
+            <p className="text-xs md:text-sm font-bold text-slate-800 truncate mt-0.5">
+              {chartScope === "grade" ? `${selectedGradeView} (${targetTotalCompetitors} bạn)` : `Toàn trường (${targetTotalCompetitors} bạn)`}
+            </p>
+          </div>
+        </div>
+
+        {/* Recharts LineChart */}
+        <div className="h-48 w-full pt-1">
+          <ResponsiveContainer width="100%" height="100%">
+            <LineChart data={rankHistory7Days} margin={{ top: 12, right: 16, left: -20, bottom: 0 }}>
+              <CartesianGrid strokeDasharray="3 3" stroke="#f1f5f9" vertical={false} />
+              <XAxis 
+                dataKey="day" 
+                tickLine={false} 
+                axisLine={{ stroke: "#e2e8f0" }} 
+                tick={{ fill: "#475569", fontSize: 13, fontWeight: 600 }}
+              />
+              <YAxis 
+                reversed={true} 
+                domain={[minRankVal, maxRankVal]} 
+                tickLine={false} 
+                axisLine={false} 
+                tick={{ fill: "#64748b", fontSize: 13, fontWeight: 600 }}
+                tickFormatter={(val) => `#${val}`}
+                allowDecimals={false}
+              />
+              <Tooltip content={<CustomRankTooltip />} />
+              <Line 
+                type="monotone" 
+                dataKey="rank" 
+                stroke="#2563eb" 
+                strokeWidth={2.5} 
+                dot={renderRankDot}
+                activeDot={{ r: 6, fill: "#1d4ed8", stroke: "#ffffff", strokeWidth: 2 }}
+              />
+            </LineChart>
+          </ResponsiveContainer>
+        </div>
+
+        <div className="flex items-center gap-2 p-3 bg-blue-50/70 rounded-xl border border-blue-200/80 text-xs text-slate-700">
+          <TrendingUp className="w-4 h-4 text-blue-600 shrink-0" />
+          <p className="leading-relaxed">
+            {rankDelta > 0 
+              ? `Bạn đã tiến thêm +${rankDelta} bậc trong 7 ngày qua nhờ duy trì việc ôn bài và làm đề đều đặn.` 
+              : currentRankToday === 1
+              ? "Bạn đang giữ vị trí dẫn đầu bảng thi đua. Hãy tiếp tục duy trì chuỗi học tập mỗi ngày!"
+              : "Gợi ý: Hoàn thành thêm 1 đề trắc nghiệm hoặc bộ thẻ Flashcard để tích lũy XP và tăng hạng."}
+          </p>
+        </div>
+        </div>
+      </details>
+
+      {/* 5. Nickname Editor */}
+      <div className="bg-white rounded-2xl p-4 md:p-5 flex flex-col md:flex-row items-start md:items-center justify-between gap-4 border border-slate-200/90 shadow-2xs">
+        <div className="flex items-center gap-3">
+          <div className="w-10 h-10 rounded-xl bg-slate-100 flex items-center justify-center text-slate-700 border border-slate-200 shrink-0">
+            <Edit2 className="w-4 h-4" />
+          </div>
+          <div>
+            <h3 className="text-sm font-bold text-slate-900">Biệt danh hiển thị trên bảng xếp hạng</h3>
+            <p className="text-xs text-slate-500">Tên hiển thị cùng các bạn học trong khối và đấu trường</p>
+          </div>
+        </div>
+
+        <div className="flex items-center gap-2 w-full md:w-auto">
+          {isEditingName ? (
+            <div className="flex items-center gap-2 w-full">
+              <input
+                type="text"
+                value={tempName}
+                onChange={(e) => setTempName(e.target.value.slice(0, 20))}
+                className="px-3.5 py-2 bg-white border border-slate-300 rounded-xl text-xs md:text-sm font-semibold text-slate-900 focus:outline-none focus:border-blue-600 w-full md:w-52"
+                placeholder="Nhập tên của bạn..."
+                autoFocus
+                onKeyDown={(e) => {
+                  if (e.key === "Enter") saveNickname();
+                  if (e.key === "Escape") setIsEditingName(false);
+                }}
+              />
+              <button
+                type="button"
+                onClick={saveNickname}
+                className="p-2.5 bg-blue-600 hover:bg-blue-700 text-white rounded-xl transition-all cursor-pointer"
+                aria-label="Lưu biệt danh"
+              >
+                <Check className="w-4 h-4" />
+              </button>
+            </div>
+          ) : (
+            <div className="flex items-center gap-2">
+              <span className="text-sm font-bold text-slate-900 bg-slate-50 px-3.5 py-1.5 rounded-xl border border-slate-200">
+                {nickname}
+              </span>
+              <button
+                type="button"
+                onClick={() => {
+                  setTempName(nickname);
+                  setIsEditingName(true);
+                }}
+                className="p-2 text-slate-500 hover:text-blue-700 hover:bg-slate-100 rounded-xl transition-all cursor-pointer"
+                title="Đổi biệt danh"
+                aria-label="Đổi biệt danh"
+              >
+                <Edit2 className="w-4 h-4" />
+              </button>
+            </div>
           )}
         </div>
       </div>

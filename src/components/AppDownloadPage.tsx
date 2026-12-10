@@ -209,11 +209,8 @@ export default function AppDownloadPage() {
   return (
     <div className="max-w-5xl mx-auto space-y-5">
       <div className="space-y-1.5">
-        <h2 className="text-2xl font-black text-slate-900">Tải SmartStudy về máy</h2>
-        <p className="text-base text-slate-600">
-          Miễn phí, tải trực tiếp từ SmartStudy.
-          {info?.version ? <span className="whitespace-nowrap"> Phiên bản {info.version}{info.updatedAt ? ` · ${info.updatedAt}` : ""}.</span> : null}
-        </p>
+        <h1 className="ss-page-title">Tải SmartStudy</h1>
+        {info?.version && <p className="ss-page-sub">Phiên bản {info.version}{info.updatedAt ? ` · ${info.updatedAt}` : ""}</p>}
       </div>
 
       {state === "loading" && (

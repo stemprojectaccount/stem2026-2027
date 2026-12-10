@@ -54,34 +54,36 @@ export function getModeBadgeStyle(badge: GameBadgeType) {
 }
 
 /**
- * Covers designed from real in-game screenshots (public/game-covers, 1280×800 WebP).
+ * Game covers (public/game-covers, 1280×800 WebP): first real in-game screenshots, being replaced by ChatGPT's
+ * text-free illustrations (originals 1600×1000 in ke-hoach/anh-moi/covers, old ones in ke-hoach/sao-luu-bia-game-cu).
  * Themes listed here use the image; the others keep their SVG artwork below.
  */
-const SCREENSHOT_COVERS: Partial<Record<GameArtTheme, { src: string; alt: string }>> = {
-  "english-pop": { src: "/game-covers/english-pop.webp", alt: "Bóng bay chứa câu hỏi từ vựng đang rơi trong English Pop và Learn" },
-  "su-ca": { src: "/game-covers/su-ca.webp", alt: "Xúc xắc và câu hỏi Lịch sử trong Sử Ca" },
-  "pixel-vanguard": { src: "/game-covers/pixel-vanguard.webp", alt: "Logo Pixel Vanguard, hầm ngục và 10 chiến binh có thể chọn" },
-  "ink-siege": { src: "/game-covers/ink-siege.webp", alt: "Thủ thư Nib chiến đấu với quái mực trong Ink Siege" },
-  "pool-party": { src: "/game-covers/pool-party.webp", alt: "Bạn nhỏ bật nhảy khỏi cầu sau câu trả lời đúng trong Pool Party Dive" },
-  "lucky-claw": { src: "/game-covers/lucky-claw.webp", alt: "Cần gắp nhấc viên nang đáp án đúng trong máy gắp Lucky Claw" },
-  "tower-defense": { src: "/game-covers/tower-defense.webp", alt: "Bản đồ có ba Tháp Cung chặn quái Lú Lẫn trong Tháp Canh Tri Thức" },
-  "pirate-treasure": { src: "/game-covers/pirate-treasure.webp", alt: "Bản đồ 25 rương gỗ, bạc, vàng trên đảo trong Pirate Island Raid" },
-  "fox-academy": { src: "/game-covers/fox-academy.webp", alt: "Giáo sư Cáo đọc từ, bảng chọn từ và phiên âm trong Học Viện Cáo" },
-  "dragon-kingdom": { src: "/game-covers/dragon-kingdom.webp", alt: "Bản đồ Việt Nam với địa danh Lam Sơn trong Thành Trì Rồng Lửa" },
+const GAME_COVERS: Partial<Record<GameArtTheme, { src: string; alt: string }>> = {
+  "english-pop": { src: "/game-covers/english-pop.webp", alt: "Bạn nữ học sinh với tay đập bóng bay từ vựng giữa sân trường" },
+  "su-ca": { src: "/game-covers/su-ca.webp", alt: "Bạn học sinh mở sách lịch sử bên trống đồng và xúc xắc" },
+  "pixel-vanguard": { src: "/game-covers/pixel-vanguard.webp", alt: "Hiệp sĩ pixel cầm kiếm và khiên cùng pháp sư, chiến binh trong hầm ngục" },
+  "ink-siege": { src: "/game-covers/ink-siege.webp", alt: "Ảnh bìa Ink Siege: thủ thư giữ thư viện trước quái mực" },
+  "pool-party": { src: "/game-covers/pool-party.webp", alt: "Ảnh bìa Pool Party Dive: bạn nhỏ bật nhảy xuống hồ bơi" },
+  "lucky-claw": { src: "/game-covers/lucky-claw.webp", alt: "Ảnh bìa Lucky Claw: máy gắp viên nang đáp án" },
+  "tower-defense": { src: "/game-covers/tower-defense.webp", alt: "Những ngọn tháp canh dọc đường dẫn vào thư viện" },
+  "pirate-treasure": { src: "/game-covers/pirate-treasure.webp", alt: "Ảnh bìa Pirate Island Raid: đảo kho báu với rương vàng" },
+  "fox-academy": { src: "/game-covers/fox-academy.webp", alt: "Ảnh bìa Học Viện Cáo: giáo sư Cáo dạy từ vựng tiếng Anh" },
+  "dragon-kingdom": { src: "/game-covers/dragon-kingdom.webp", alt: "Rồng xanh cuộn quanh ngọn đồi có thành cổ" },
 };
 
 export function GameCoverArtwork({
   theme,
   title,
   vietnameseTitle,
-  isPro,
+  showTitle = true,
 }: {
   theme: GameArtTheme;
   title: string;
   vietnameseTitle: string;
   isPro?: boolean;
+  showTitle?: boolean;
 }) {
-  const shot = SCREENSHOT_COVERS[theme];
+  const shot = GAME_COVERS[theme];
   if (shot) {
     return (
       <div className="relative w-full aspect-[16/10] overflow-hidden bg-slate-900 select-none">
@@ -95,7 +97,9 @@ export function GameCoverArtwork({
           draggable={false}
           className="absolute inset-0 w-full h-full object-cover"
         />
-        {/* the cover image already carries the game's own title, so no name badge here */}
+        {showTitle && <div className="absolute inset-y-0 left-0 flex w-[55%] items-end bg-gradient-to-r from-[#041c1ce6] via-[#041c1c99] to-transparent p-3 text-left" aria-hidden="true">
+          <span className="text-balance text-sm font-black leading-snug text-white drop-shadow-md sm:text-base">{vietnameseTitle}</span>
+        </div>}
       </div>
     );
   }
@@ -121,9 +125,9 @@ export function GameCoverArtwork({
             <text x="277" y="40" textAnchor="middle" fill="#fde047" fontSize="15" fontWeight="900">HOME RUN</text>
             <text x="277" y="58" textAnchor="middle" fill="#ffffff" fontSize="13" fontWeight="900">RALLY</text>
           </svg>
-          <div className="absolute top-2.5 left-2.5 px-2.5 py-1 rounded-lg bg-slate-950/60 backdrop-blur-xs text-white text-[10px] font-black tracking-wide uppercase border border-white/20">
+          {showTitle && <div className="absolute top-2.5 left-2.5 px-2.5 py-1 rounded-lg bg-slate-950/60 backdrop-blur-xs text-white text-[10px] font-black tracking-wide uppercase border border-white/20">
             {vietnameseTitle}
-          </div>
+          </div>}
         </div>
       );
 
@@ -137,9 +141,9 @@ export function GameCoverArtwork({
             <circle cx="200" cy="125" r="52" fill="#6366f1" stroke="#a5b4fc" strokeWidth="4" />
             <text x="200" y="132" textAnchor="middle" fill="#ffffff" fontSize="18" fontWeight="900">DEV LAB</text>
           </svg>
-          <div className="absolute top-2.5 left-2.5 px-2.5 py-1 rounded-lg bg-slate-950/60 backdrop-blur-xs text-white text-[10px] font-black tracking-wide uppercase border border-white/20">
+          {showTitle && <div className="absolute top-2.5 left-2.5 px-2.5 py-1 rounded-lg bg-slate-950/60 backdrop-blur-xs text-white text-[10px] font-black tracking-wide uppercase border border-white/20">
             {title}
-          </div>
+          </div>}
         </div>
       );
   }

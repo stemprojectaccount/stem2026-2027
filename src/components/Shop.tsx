@@ -1,9 +1,10 @@
-import React, { useState, useEffect } from "react";
+import React, { Suspense, lazy, useState, useEffect } from "react";
 import { Coins, Check, ShoppingBag, AlertCircle, Gift, Trophy, Database, Layers, ChevronRight, Flame, Zap, Volume2, VolumeX, RefreshCw, Plus, Shirt, Crown, Wand2, Shield, Star, Tag, Palette, ArrowLeftRight, TrendingUp } from "lucide-react";
 import { UserProgress, MagicCard } from "../types";
 import { MAGIC_CARDS } from "../data";
 import { MASCOT_OUTFITS, MascotOutfit, getOutfitById } from "../lib/mascotOutfits";
-import { getMascotComponent, getOutfitIconSrc, getOutfitPreviewSrc, getPetImageSrc, ShopItemIcon, WisdomCoinIcon } from "./CustomMascots";
+import { getMascotComponent, getOutfitIconSrc, getOutfitPreviewSrc, getPetImageSrc, getPetKey, ShopItemIcon, WisdomCoinIcon } from "./CustomMascots";
+const Mascot3D = lazy(() => import("./mascot3d/Mascot3D"));
 import { getAvatarAtLevel, AVATAR_EVOLUTIONS } from "../lib/avatarEvolution";
 import { motion, AnimatePresence } from "motion/react";
 import {
@@ -770,115 +771,38 @@ export default function Shop({
   const currentPet = getAvatarAtLevel(effectiveMascotIdx, progress.level);
 
   return (
-    <div className="space-y-6 animate-fade-in pb-12 relative">
+    <div data-shop className="space-y-6 pb-12">
       
-      {/* 1. Page header (shared .ss-page-head) + Bank / Coins balance & ASCII Points */}
-      <div className="ss-page-head">
-        <div>
-          <p className="ss-page-kicker">Giải trí · Cửa hàng</p>
-          <h1 className="ss-page-title">
-            Cửa hàng vật phẩm <span className="ss-accent">và đổi quà</span>
-          </h1>
-          <p className="ss-page-sub">Dùng Xu và điểm thưởng để nuôi linh thú, đổi trang phục và quà.</p>
-        </div>
-
-        {/* Dual Counters: Coins & ASCII Points */}
-        <div className="flex flex-wrap items-center gap-3 [&>*]:flex-1 sm:[&>*]:flex-none">
-          {/* Big Coin Counter */}
-          <div className="bg-amber-50/80 border border-amber-200/90 [html.ss-dark_&]:bg-amber-400/15 [html.ss-dark_&]:border-amber-400/40 rounded-2xl p-3.5 sm:p-4 flex items-center gap-3.5 min-w-[170px] justify-center shadow-2xs">
-            <div className="w-10 h-10 bg-amber-400 rounded-xl flex items-center justify-center shadow-xs">
-              <Coins className="w-5 h-5 text-white fill-amber-200" />
-            </div>
-            <div>
-              <p className="text-[10px] font-bold text-amber-800 [html.ss-dark_&]:text-amber-200 uppercase tracking-wider">Số dư Xu hiện tại</p>
-              <p className="text-xl sm:text-2xl font-black text-amber-700 [html.ss-dark_&]:text-amber-300 tracking-tight tabular-nums">{progress.coins || 0} <span className="text-xs text-amber-800 [html.ss-dark_&]:text-amber-200 font-semibold">Xu</span></p>
-            </div>
+      <header className="ss-page-head">
+        <h1 className="ss-page-title">Cửa hàng</h1>
+        <dl aria-label="Số dư" className="flex flex-wrap items-center gap-x-5 gap-y-2 text-xs text-slate-700">
+          <div className="flex items-center gap-2">
+            <Coins className="size-4 text-amber-600" aria-hidden="true" />
+            <dt>Xu</dt>
+            <dd className="font-bold tabular-nums">{(progress.coins || 0).toLocaleString("vi-VN")}</dd>
           </div>
-
-          {/* Big ASCII Points Counter (Moved from Theme Shop to Gift Shop) */}
-          <div className="bg-sky-50/90 border border-sky-200/90 rounded-2xl p-3.5 sm:p-4 flex items-center gap-3.5 min-w-[190px] justify-center shadow-2xs">
-            <div className="w-10 h-10 bg-sky-600 rounded-xl flex items-center justify-center shadow-xs text-white font-mono font-black text-base">
-              ✦
-            </div>
-            <div>
-              <div className="flex items-center gap-1.5">
-                <p className="text-[10px] font-bold text-sky-800 uppercase tracking-wider">Điểm Thưởng ASCII</p>
-                <span className="text-[9px] font-black px-1.5 py-0.2 rounded-full bg-sky-200 text-sky-900">Đổi quà</span>
-              </div>
-              <p className="text-xl sm:text-2xl font-black text-sky-800 tracking-tight tabular-nums">
-                {asciiPoints.toLocaleString()} <span className="text-xs text-sky-700 font-semibold">pts</span>
-              </p>
-            </div>
+          <div className="flex items-center gap-2 border-l border-teal-200 pl-4">
+            <dt>Điểm ASCII</dt>
+            <dd className="font-bold tabular-nums">{asciiPoints.toLocaleString("vi-VN")}</dd>
           </div>
-        </div>
-      </div>
+        </dl>
+      </header>
 
-      {/* Tab Switcher */}
-      <div className="mobile-tab-scroll flex flex-wrap sm:flex-nowrap gap-2 bg-slate-100 p-1.5 rounded-2xl border border-slate-200/90">
-        <button
-          onClick={() => setActiveTab("items")}
-          className={`flex-1 py-3 px-3 text-xs font-bold rounded-xl transition-all flex items-center justify-center gap-2 cursor-pointer ${
-            activeTab === "items" 
-              ? "bg-white text-blue-700 shadow-2xs border border-slate-200/80" 
-              : "text-slate-600 hover:text-slate-900"
-          }`}
-        >
-          <Gift className="w-4 h-4" />
-          <span className="whitespace-nowrap">Linh thú</span>
-        </button>
-        <button
-          onClick={() => setActiveTab("outfits")}
-          className={`flex-1 py-3 px-3 text-xs font-bold rounded-xl transition-all flex items-center justify-center gap-2 cursor-pointer relative ${
-            activeTab === "outfits" 
-              ? "bg-white text-blue-700 shadow-2xs border border-slate-200/80" 
-              : "text-slate-600 hover:text-slate-900"
-          }`}
-        >
-          <Shirt className="w-4 h-4" />
-          <span className="whitespace-nowrap">Trang phục</span>
-          <span className="w-2 h-2 rounded-full bg-amber-400 animate-pulse" aria-hidden="true" />
-        </button>
-        <button
-          onClick={() => setActiveTab("magic_cards")}
-          className={`flex-1 py-3 px-3 text-xs font-bold rounded-xl transition-all flex items-center justify-center gap-2 cursor-pointer ${
-            activeTab === "magic_cards" 
-              ? "bg-white text-blue-700 shadow-2xs border border-slate-200/80" 
-              : "text-slate-600 hover:text-slate-900"
-          }`}
-        >
-          <Layers className="w-4 h-4" />
-          <span>Gói Thẻ Ma Thuật</span>
-        </button>
-        <button
-          onClick={() => {
-            setPvProfile(loadPVProfile());
-            setActiveTab("pixel_vanguard");
-          }}
-          className={`flex-1 py-3 px-3 text-xs font-bold rounded-xl transition-all flex items-center justify-center gap-2 cursor-pointer ${
-            activeTab === "pixel_vanguard"
-              ? "bg-white text-blue-700 shadow-2xs border border-slate-200/80"
-              : "text-slate-600 hover:text-slate-900"
-          }`}
-        >
-          <Shield className="w-4 h-4" />
-          <span>Chiến Binh Pixel</span>
-        </button>
-        <button
-          onClick={() => setActiveTab("ascii_redeem")}
-          className={`flex-1 py-3 px-3 text-xs font-bold rounded-xl transition-all flex items-center justify-center gap-2 cursor-pointer relative ${
-            activeTab === "ascii_redeem" 
-              ? "bg-sky-600 text-white shadow-2xs border border-sky-600" 
-              : "text-sky-800 hover:text-sky-950 bg-sky-100/60"
-          }`}
-        >
-          <ArrowLeftRight className="w-4 h-4" />
-          <span>Đổi điểm ASCII</span>
-          <span className={`px-1.5 py-0.2 rounded-full font-mono text-[9px] font-black ${
-            activeTab === "ascii_redeem" ? "bg-white text-sky-700" : "bg-sky-200 text-sky-800"
-          }`}>
-            ✦ {asciiPoints > 999 ? `${Math.floor(asciiPoints / 1000)}k` : asciiPoints}
-          </span>
-        </button>
+      <div role="group" aria-label="Mục cửa hàng" className="flex flex-wrap gap-2 border-b border-teal-100 pb-3">
+        {([
+          ["items", "Linh thú"],
+          ["outfits", "Trang phục"],
+          ["magic_cards", "Thẻ ma thuật"],
+          ["pixel_vanguard", "Chiến Binh Pixel"],
+          ["ascii_redeem", "Đổi điểm ASCII"],
+        ] as const).map(([tab, label]) => (
+          <button key={tab} type="button" className="ss-action-outline" aria-pressed={activeTab === tab} onClick={() => {
+            if (tab === "pixel_vanguard") setPvProfile(loadPVProfile());
+            setActiveTab(tab);
+          }}>
+            {label}
+          </button>
+        ))}
       </div>
 
       {/* TAB PIXEL VANGUARD: ĐỔI NHÂN VẬT, GACHA & NÂNG CẤP VĨNH VIỄN */}
@@ -1155,20 +1079,35 @@ export default function Shop({
               <span className="text-xs font-extrabold text-slate-600 uppercase tracking-wider block">Linh thú đồng hành</span>
 
               {/* Living Mascot Avatar Box with Equipped Outfit */}
-              <div className="relative w-36 h-36 flex items-center justify-center">
-                <div className="absolute inset-0 bg-slate-100 rounded-2xl ss-skel" />
+              <div className="relative w-full max-w-[260px] aspect-square flex items-center justify-center">
+                <div className="absolute inset-0 rounded-[28px] bg-[radial-gradient(circle_at_50%_38%,#ffffff_0%,#e6fbf6_48%,#c9f2e9_100%)] border border-[#b2ebe2]" />
+                <div className="absolute bottom-[12%] left-1/2 -translate-x-1/2 w-[55%] h-[7%] rounded-[50%] bg-[#0f766e]/15 blur-[2px]" aria-hidden="true" />
                 {isFeeding && (
                   <div className="absolute inset-0 bg-blue-100/80 rounded-2xl z-10 flex items-center justify-center text-5xl animate-bounce">
                     <ShopItemIcon itemId={isFeeding} emoji={SHOP_ITEMS.find(i => i.id === isFeeding)?.emoji} size={72} />
                   </div>
                 )}
-                <div className="relative z-0 transition-transform duration-300 hover:scale-105 flex items-center justify-center">
-                  {getMascotComponent(effectiveMascotIdx, 120, currentPet.stageNum, currentEquippedOutfit)}
-                </div>
+                {/* stage 1 in its own look: the soft Blender model (drag to turn, tap to hop); evolved stages and
+                    outfits only exist as 2D art, so those keep the image */}
+                {currentPet.stageNum === 1 && currentEquippedOutfit === "default" && !isFeeding ? (
+                  <Suspense fallback={getMascotComponent(effectiveMascotIdx, 210, 1, "default")}>
+                    <Mascot3D
+                      model={`/models/pet-${getPetKey(effectiveMascotIdx)}.glb`}
+                      fallbackSrc={getPetImageSrc(effectiveMascotIdx, 1)}
+                      label={`${currentPet.title}. Kéo để xoay, bấm để linh thú nhảy`}
+                      onTap={() => {}}
+                      className="relative z-0 w-[230px] h-[230px]"
+                    />
+                  </Suspense>
+                ) : (
+                  <div className="relative z-0 transition-transform duration-300 hover:scale-105 flex items-center justify-center">
+                    {getMascotComponent(effectiveMascotIdx, 210, currentPet.stageNum, currentEquippedOutfit)}
+                  </div>
+                )}
               </div>
 
               <div className="space-y-1">
-                <h3 className="font-display font-bold text-lg text-slate-900">{currentPet.title}</h3>
+                <h3 className="font-display font-black text-xl text-[#134e4a]">{currentPet.title}</h3>
                 <p className="text-[11px] font-bold text-blue-700 bg-blue-50 border border-blue-200/80 px-2.5 py-0.5 rounded-full inline-block">Cấp Tiến Hóa {currentPet.stageNum}</p>
               </div>
 
@@ -1213,17 +1152,17 @@ export default function Shop({
                       key={item.id}
                       className={`p-3 rounded-2xl border flex items-center justify-between transition-all ${
                         count > 0 
-                          ? "border-sky-200/80 bg-sky-100/90 shadow-sm" 
-                          : "border-sky-200/40 bg-sky-100/40 opacity-70"
+                          ? "border-[#b2ebe2] bg-white shadow-sm" 
+                          : "border-[#ccfbf1] bg-[#f0fdfa] opacity-75"
                       }`}
                     >
                       <div className="flex items-center gap-3">
-                        <div className="text-2xl bg-sky-200/70 w-10 h-10 rounded-xl flex items-center justify-center border border-sky-300/60">
-                          <ShopItemIcon itemId={item.id} emoji={item.emoji} size={30} />
+                        <div className="text-2xl bg-[#f0fdfa] w-14 h-14 rounded-2xl flex items-center justify-center border border-[#ccfbf1]">
+                          <ShopItemIcon itemId={item.id} emoji={item.emoji} size={48} />
                         </div>
                         <div>
-                          <p className="text-xs font-black text-sky-950">{item.name}</p>
-                          <p className="text-[10px] text-sky-700 font-bold">+{item.xpBoost} XP khi sử dụng</p>
+                          <p className="text-sm font-black text-[#134e4a]">{item.name}</p>
+                          <p className="text-xs text-[#0f766e] font-bold">+{item.xpBoost} XP khi sử dụng</p>
                         </div>
                       </div>
 
@@ -1249,16 +1188,8 @@ export default function Shop({
 
           {/* RIGHT COLUMN: Food Market Stall & Attendance */}
           <div className="space-y-6 lg:col-span-2">
-            <div className="bg-white border border-slate-200/90 rounded-2xl p-6 shadow-2xs flex flex-col sm:flex-row items-center justify-between gap-6 relative overflow-hidden">
-              <div className="flex items-center gap-4">
-                <div className="w-14 h-14 rounded-2xl bg-amber-400 text-white flex items-center justify-center text-3xl shadow-xs shrink-0">
-                  📅
-                </div>
-                <div>
-                  <h4 className="font-display font-bold text-slate-900 text-sm">Điểm danh ngày mới nhận Xu</h4>
-                  <p className="text-xs text-slate-600 mt-0.5 font-medium">Mỗi ngày ghé thăm học tập được tặng ngay <span className="font-bold text-amber-700">+25 Xu Trí Tuệ</span>!</p>
-                </div>
-              </div>
+            <div className="ss-card ss-mint-panel flex flex-wrap items-center justify-between gap-3 p-4">
+              <h3 className="text-sm font-bold text-slate-900">Điểm danh hôm nay</h3>
 
               <div>
                 {hasCheckedIn ? (
@@ -1269,9 +1200,9 @@ export default function Shop({
                 ) : (
                   <button
                     onClick={handleCheckIn}
-                    className="px-6 py-3 bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs uppercase tracking-wider whitespace-nowrap rounded-xl shadow-xs transition-all hover:scale-[1.03] active:scale-[0.97] cursor-pointer"
+                    className="ss-action"
                   >
-                    Điểm danh nhận Xu
+                    Điểm danh · +25 Xu
                   </button>
                 )}
               </div>
@@ -1282,9 +1213,8 @@ export default function Shop({
               <div>
                 <h3 className="font-display font-bold text-slate-900 text-base flex items-center gap-2">
                   <ShoppingBag className="w-5 h-5 text-blue-600" />
-                  <span>Kệ thức ăn linh thú</span>
+                  <span>Vật phẩm cho linh thú</span>
                 </h3>
-                <p className="text-xs text-slate-500">Mua sắm vật phẩm dinh dưỡng đổi lấy điểm kinh nghiệm thăng tiến vượt bậc.</p>
               </div>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -1293,38 +1223,33 @@ export default function Shop({
                   return (
                     <div 
                       key={item.id}
-                      onClick={() => setSelectedItem(item)}
-                      className={`p-4 rounded-2xl border-2 transition-all cursor-pointer flex flex-col justify-between space-y-4 ${
+                      className={`p-4 rounded-2xl border transition-colors flex flex-col justify-between space-y-4 ${
                         isSelected 
-                          ? "border-sky-500 bg-sky-200/80 shadow-md scale-[1.01]" 
-                          : "border-sky-200/80 hover:border-sky-300 bg-sky-100/90"
+                          ? "border-[#0d9488] bg-white shadow-md ring-2 ring-[#fbbf24]/60" 
+                          : "border-[#ccfbf1] hover:border-[#5eead4] bg-white hover:shadow-sm"
                       }`}
                     >
                       <div className="space-y-3">
-                        <div className="flex items-center justify-between">
-                          <ShopItemIcon itemId={item.id} emoji={item.emoji} size={44} />
-                          <div className="flex items-center gap-1.5 bg-amber-50/80 border border-amber-200 px-2.5 py-1 rounded-xl text-xs font-black text-amber-700 shadow-sm">
-                            <Coins className="w-3.5 h-3.5 fill-amber-300" />
-                            <span>{item.price} Xu</span>
+                        <div className="flex items-start justify-between">
+                          <div className="w-24 h-24 rounded-2xl bg-teal-50 grid place-items-center">
+                            <ShopItemIcon itemId={item.id} emoji={item.emoji} size={78} />
                           </div>
                         </div>
 
                         <div className="space-y-1">
-                          <h4 className="font-display font-black text-sky-950 text-xs">{item.name}</h4>
-                          <p className="text-[10px] text-slate-600 leading-normal line-clamp-2">{item.description}</p>
+                          <h4 className="text-lg font-bold text-slate-900">{item.name}</h4>
+                          <p className="text-sm text-slate-600 leading-normal line-clamp-2">{item.description}</p>
                         </div>
                       </div>
 
-                      <div className="flex items-center justify-between pt-2 border-t border-sky-200/60">
-                        <span className="text-[10px] font-bold text-sky-700 bg-sky-200/70 px-2 py-0.5 rounded">+{item.xpBoost} XP</span>
+                      <div className="flex flex-wrap items-center justify-between gap-2 pt-3 border-t border-[#ccfbf1]">
+                        <button type="button" aria-pressed={isSelected} aria-label={`Chi tiết ${item.name}`} onClick={() => setSelectedItem(item)} className="ss-action-outline">Chi tiết</button>
                         <button
-                          onClick={(e) => {
-                            e.stopPropagation();
-                            handleBuyItem(item);
-                          }}
-                          className="px-3.5 py-1.5 bg-sky-600 hover:bg-sky-700 text-white font-extrabold text-[10px] rounded-xl transition-all shadow-sm cursor-pointer"
+                          type="button"
+                          onClick={() => handleBuyItem(item)}
+                          className="ss-action"
                         >
-                          Mua ngay
+                          Mua · {item.price} Xu
                         </button>
                       </div>
                     </div>
@@ -1372,13 +1297,12 @@ export default function Shop({
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
           {/* LEFT: PHÒNG THỬ ĐỒ CHIBI (FITTING ROOM STAGE) - 5 cols */}
           <div className="lg:col-span-5 space-y-6">
-            <div className="edu-card border border-sky-200/80 rounded-[2.5rem] p-6 sm:p-8 shadow-sm flex flex-col items-center text-center relative overflow-hidden">
-              <div className="absolute inset-0 bg-gradient-to-b from-sky-200/30 via-transparent to-sky-100/40 pointer-events-none" />
+            <div className="bg-white border border-[#ccfbf1] rounded-[2rem] p-6 sm:p-8 shadow-sm flex flex-col items-center text-center relative overflow-hidden">
               
               {/* Header Badge */}
               <div className="flex items-center justify-between w-full mb-2">
-                <span className="text-[10px] font-black uppercase tracking-widest bg-sky-200/80 text-sky-900 border border-sky-300/60 px-3 py-1 rounded-full">
-                  Phòng thử đồ mascot
+                <span className="text-base font-extrabold text-[#134e4a]">
+                  Phòng thử đồ
                 </span>
                 <span className="text-[11px] font-extrabold text-sky-850 flex items-center gap-1 bg-amber-100/70 border border-amber-200 px-2.5 py-0.5 rounded-full">
                   <Coins className="w-3.5 h-3.5 fill-amber-300 text-amber-600" />
@@ -1387,19 +1311,18 @@ export default function Shop({
               </div>
 
               {/* Pedestal & Mascot Stage */}
-              <div className="relative w-48 h-48 my-3 flex items-center justify-center">
-                {/* Glowing Aura Ring */}
-                <div className="absolute inset-0 rounded-full bg-sky-200/70 blur-xl animate-pulse" />
-                <div className="absolute -bottom-2 w-36 h-8 bg-sky-300/40 rounded-[50%] blur-xs" />
+              <div className="relative w-full max-w-[280px] aspect-square my-3 flex items-center justify-center">
+                <div className="absolute inset-0 rounded-[28px] bg-[radial-gradient(circle_at_50%_38%,#ffffff_0%,#e6fbf6_48%,#c9f2e9_100%)] border border-[#b2ebe2]" />
+                <div className="absolute bottom-[11%] w-[52%] h-[7%] bg-[#0f766e]/15 rounded-[50%] blur-[2px]" aria-hidden="true" />
                 
                 {/* 3D Mascot Living Chibi with preview outfit */}
                 <div className="relative z-10 transition-transform duration-300 hover:scale-110">
                   {/* Mèo cấp 1-2 có ảnh mặc thử thật cho từng bộ đồ */}
                   {effectiveMascotIdx === 0 && currentPet.stageNum <= 2 && previewOutfitId !== "default" && getOutfitPreviewSrc(previewOutfitId) ? (
-                    <img src={getOutfitPreviewSrc(previewOutfitId)!} alt="" draggable={false} className="w-[150px] h-[150px] object-contain drop-shadow-[0_4px_6px_rgba(15,23,42,0.18)]" />
+                    <img src={getOutfitPreviewSrc(previewOutfitId)!} alt="" draggable={false} className="w-[230px] h-[230px] object-contain drop-shadow-[0_6px_10px_rgba(15,23,42,0.18)]" />
                   ) : getMascotComponent(
                     effectiveMascotIdx,
-                    150,
+                    230,
                     currentPet.stageNum,
                     previewOutfitId
                   )}
@@ -1426,7 +1349,7 @@ export default function Shop({
                           {previewOutfit.name}
                         </h3>
                         {/* Rarity Pill */}
-                        <span className={`text-[10px] font-black uppercase tracking-wider px-2 py-0.5 rounded-full border ${previewOutfit.badgeBorder} ${previewOutfit.badgeBg} ${previewOutfit.textColor}`}>
+                        <span className={`text-xs font-bold px-2 py-0.5 rounded-full border ${previewOutfit.badgeBorder} ${previewOutfit.badgeBg} ${previewOutfit.textColor}`}>
                           {previewOutfit.rarity}
                         </span>
                       </div>
@@ -1448,9 +1371,9 @@ export default function Shop({
                     {/* Action Button */}
                     <div className="pt-2">
                       {isEquipped ? (
-                        <div className="w-full py-3.5 bg-emerald-100 border border-emerald-300 text-emerald-850 font-black text-xs uppercase tracking-wider rounded-2xl flex items-center justify-center gap-2 shadow-2xs">
-                          <Check className="w-4 h-4 stroke-[3] text-emerald-600" />
-                          <span>Đang diện trên mascot</span>
+                        <div className="w-full py-3 bg-[#f0fdfa] border border-[#b2ebe2] text-[#0f766e] font-bold text-base rounded-2xl flex items-center justify-center gap-2">
+                          <Check className="w-4 h-4 stroke-[3] text-[#0f766e]" />
+                          <span>Linh thú đang mặc bộ này</span>
                         </div>
                       ) : isOwned ? (
                         <button
@@ -1488,46 +1411,48 @@ export default function Shop({
             <div className="p-5 bg-sky-200/50 border border-sky-300/60 rounded-2xl text-xs text-sky-950 space-y-2">
               <div className="flex items-center gap-2 font-bold text-sky-900">
                 <Crown className="w-4 h-4 text-amber-500" />
-                <span>Quyền lợi trang phục mascot</span>
+                <span>Trang phục đã mua</span>
               </div>
-              <p className="text-[11px] text-sky-850 leading-relaxed">
-                Trang phục đã mua thuộc quyền sở hữu vĩnh viễn của bạn! Bạn có thể thoải mái thay đổi bất cứ lúc nào để linh thú đồng hành luôn nổi bật trên bảng xếp hạng và đấu trường.
+              <p className="text-sm text-slate-700 leading-relaxed">
+                Em có thể mặc lại bất cứ lúc nào.
               </p>
             </div>
           </div>
 
           {/* RIGHT: BỘ SƯU TẬP TRANG PHỤC & BỘ LỌC (7 cols) */}
           <div className="lg:col-span-7 space-y-6">
-            <div className="edu-card border border-sky-200/80 rounded-[2.5rem] p-6 sm:p-7 shadow-sm space-y-6">
+            <div className="bg-white border border-[#ccfbf1] rounded-[2rem] p-6 sm:p-7 shadow-sm space-y-6">
               
-              {/* Top Header & Filter Tabs */}
-              <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              {/* Top Header & Filter Tabs (wrap instead of scrolling sideways) */}
+              <div className="flex flex-col gap-3">
                 <div>
-                  <h3 className="font-display font-black text-sky-950 text-lg flex items-center gap-2">
-                    <Shirt className="w-5 h-5 text-sky-600" />
-                    <span>Bộ sưu tập thời trang học đường</span>
+                  <h3 className="font-display font-black text-[#134e4a] text-xl flex items-center gap-2">
+                    <Shirt className="w-5 h-5 text-[#0f766e]" />
+                    <span>Trang phục</span>
                   </h3>
-                  <p className="text-xs text-slate-500 mt-0.5">
+                  <p className="text-sm text-slate-600 mt-0.5">
                     Đã sở hữu: <strong className="text-sky-700 font-extrabold">{unlockedOutfits.length}/{MASCOT_OUTFITS.length}</strong> bộ
                   </p>
                 </div>
 
                 {/* Filter Pills */}
-                <div className="flex items-center gap-1.5 bg-sky-200/70 p-1 rounded-2xl border border-sky-300/60 self-start sm:self-auto overflow-x-auto max-w-full">
+                <div className="flex flex-wrap items-center gap-2" role="group" aria-label="Lọc trang phục">
                   {[
-                    { id: "all", label: "Tất Cả" },
-                    { id: "owned", label: "Đã Có" },
-                    { id: "hat", label: "Mũ Nón" },
-                    { id: "robe", label: "Áo Choàng" },
-                    { id: "special", label: "Đặc Biệt" }
+                    { id: "all", label: "Tất cả" },
+                    { id: "owned", label: "Đã có" },
+                    { id: "hat", label: "Mũ nón" },
+                    { id: "robe", label: "Áo choàng" },
+                    { id: "special", label: "Đặc biệt" }
                   ].map(tab => (
                     <button
                       key={tab.id}
+                      type="button"
+                      aria-pressed={outfitFilter === tab.id}
                       onClick={() => setOutfitFilter(tab.id as any)}
-                      className={`px-3 py-1.5 rounded-xl text-xs font-black transition-all cursor-pointer whitespace-nowrap ${
+                      className={`min-h-[40px] px-4 py-1.5 rounded-xl border text-sm font-bold transition-colors cursor-pointer whitespace-nowrap ${
                         outfitFilter === tab.id
-                          ? "bg-sky-600 text-white shadow-xs"
-                          : "text-sky-900/70 hover:text-sky-950"
+                          ? "bg-[#0f766e] border-[#0f766e] text-white"
+                          : "bg-white border-[#b2ebe2] text-[#134e4a] hover:bg-[#f0fdfa]"
                       }`}
                     >
                       {tab.label}
@@ -1555,10 +1480,10 @@ export default function Shop({
                       <div
                         key={outfit.id}
                         onClick={() => setPreviewOutfitId(outfit.id)}
-                        className={`p-4 rounded-2xl border-2 transition-all cursor-pointer flex flex-col justify-between space-y-4 relative overflow-hidden group ${
+                        className={`p-4 rounded-2xl border-2 transition-colors cursor-pointer flex flex-col justify-between space-y-4 relative overflow-hidden group bg-white ${
                           isSelected 
-                            ? "border-sky-500 bg-sky-200/70 shadow-md scale-[1.01]" 
-                            : "border-sky-200/80 hover:border-sky-300 bg-sky-100/90"
+                            ? "border-[#0d9488] ring-2 ring-[#fbbf24]/60 shadow-md" 
+                            : "border-[#ccfbf1] hover:border-[#5eead4]"
                         }`}
                       >
                         {/* Top Header inside card */}
@@ -1566,14 +1491,14 @@ export default function Shop({
                           <div className="flex items-start justify-between gap-2">
                             <div className="flex items-center gap-2.5">
                               {/* Mini Mascot Preview Wearing this Outfit */}
-                              <div className="w-12 h-12 rounded-xl bg-sky-200/80 border border-sky-300/70 flex items-center justify-center shrink-0 overflow-hidden shadow-2xs group-hover:scale-105 transition-transform">
-                                <img src={getOutfitPreviewSrc(outfit.id) || getPetImageSrc(selectedAvatarIdx, 1)} alt="" draggable={false} className="w-11 h-11 object-contain" />
+                              <div className="w-[72px] h-[72px] rounded-2xl bg-[radial-gradient(circle_at_50%_40%,#ffffff_0%,#e6fbf6_60%,#ccfbf1_100%)] border border-[#ccfbf1] flex items-center justify-center shrink-0 overflow-hidden">
+                                <img src={getOutfitPreviewSrc(outfit.id) || getPetImageSrc(selectedAvatarIdx, 1)} alt="" draggable={false} className="w-[66px] h-[66px] object-contain" />
                               </div>
                               <div>
-                                <h4 className="text-xs font-black text-sky-950 flex items-center gap-1">
-                                  <span>{outfit.name}</span>
+                                <h4 className="text-base font-black text-[#134e4a] leading-snug">
+                                  {outfit.name}
                                 </h4>
-                                <span className={`text-[9px] font-black uppercase tracking-wider px-2 py-0.5 rounded-full inline-block mt-0.5 border ${outfit.badgeBorder} ${outfit.badgeBg} ${outfit.textColor}`}>
+                                <span className={`text-xs font-bold px-2 py-0.5 rounded-full inline-block mt-1 border ${outfit.badgeBorder} ${outfit.badgeBg} ${outfit.textColor}`}>
                                   {outfit.rarity}
                                 </span>
                               </div>
@@ -1581,7 +1506,7 @@ export default function Shop({
 
                             {/* Status or Price Tag */}
                             {isEquipped ? (
-                              <span className="px-2 py-1 bg-emerald-100 border border-emerald-300 text-emerald-850 rounded-xl text-[10px] font-black flex items-center gap-1">
+                              <span className="shrink-0 whitespace-nowrap px-2 py-1 bg-[#f0fdfa] border border-[#b2ebe2] text-[#0f766e] rounded-xl text-sm font-bold flex items-center gap-1">
                                 <Check className="w-3 h-3 stroke-[3]" />
                                 <span>Đang mặc</span>
                               </span>
@@ -1597,14 +1522,14 @@ export default function Shop({
                             )}
                           </div>
 
-                          <p className="text-[11px] text-slate-600 line-clamp-2 leading-relaxed">
+                          <p className="text-sm text-slate-600 line-clamp-3 leading-relaxed">
                             {outfit.description}
                           </p>
                         </div>
 
                         {/* Card Footer Button */}
-                        <div className="pt-2 border-t border-sky-200/60 flex items-center justify-between">
-                          <span className="text-[10px] font-bold text-sky-700 truncate max-w-[140px]">
+                        <div className="pt-3 border-t border-[#ccfbf1] flex flex-wrap items-center justify-between gap-2">
+                          <span className="text-sm font-bold text-[#0f766e] min-w-0">
                             {outfit.statBoost}
                           </span>
 
@@ -1618,17 +1543,17 @@ export default function Shop({
                                 handleBuyOutfit(outfit);
                               }
                             }}
-                            className={`px-3 py-1.5 rounded-xl font-black text-[10px] uppercase tracking-wider transition-all cursor-pointer ${
+                            className={`min-h-[40px] px-4 py-2 rounded-xl font-bold text-sm transition-colors cursor-pointer ${
                               isEquipped 
-                                ? "bg-emerald-600 text-white cursor-default" 
+                                ? "bg-[#f0fdfa] border border-[#b2ebe2] text-[#0f766e] cursor-default" 
                                 : isOwned 
-                                  ? "bg-sky-600 hover:bg-sky-700 text-white shadow-2xs" 
+                                  ? "bg-[#0f766e] hover:bg-[#115e59] text-white" 
                                   : (progress.coins || 0) >= outfit.price 
-                                    ? "bg-amber-500 hover:bg-amber-600 text-white shadow-2xs" 
-                                    : "bg-slate-300 text-slate-500 cursor-not-allowed"
+                                    ? "bg-[#fbbf24] hover:bg-[#f59e0b] text-[#1F2937]" 
+                                    : "bg-slate-100 border border-slate-200 text-slate-600 cursor-not-allowed"
                             }`}
                           >
-                            {isEquipped ? "Đang mặc" : isOwned ? "Mặc ngay" : "Mua ngay"}
+                            {isEquipped ? "Đang mặc" : isOwned ? "Mặc" : `Mua · ${outfit.price} Xu`}
                           </button>
                         </div>
                       </div>
@@ -1735,8 +1660,8 @@ export default function Shop({
                       onClick={() => setSelectedPack(pack)}
                       className={`p-4.5 rounded-[1.75rem] border-2 transition-all cursor-pointer flex flex-col justify-between space-y-4 ${
                         isSelected 
-                          ? "border-sky-500 bg-sky-200/80 shadow-md scale-[1.01]" 
-                          : "border-sky-200/80 hover:border-sky-300 bg-sky-100/90"
+                          ? "border-[#0d9488] bg-white shadow-md ring-2 ring-[#fbbf24]/60" 
+                          : "border-[#ccfbf1] hover:border-[#5eead4] bg-white hover:shadow-sm"
                       }`}
                     >
                       <div className="space-y-3">
@@ -1766,7 +1691,7 @@ export default function Shop({
                             e.stopPropagation();
                             handleOpenPack(pack);
                           }}
-                          className="px-4 py-2 bg-sky-600 hover:bg-sky-700 text-white font-black text-[10px] uppercase tracking-wider rounded-xl transition-all shadow-sm cursor-pointer"
+                          className="min-h-[40px] px-4 py-2 bg-[#0f766e] hover:bg-[#115e59] text-white font-bold text-sm rounded-xl transition-colors cursor-pointer"
                         >
                           Bóc thẻ
                         </button>

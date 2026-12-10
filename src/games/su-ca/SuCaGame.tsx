@@ -521,35 +521,23 @@ export default function SuCaGame({ onAwardReward, onSaveHighScore, highScore, on
 
       <main className="flex-1 flex flex-col items-center justify-start p-3 sm:p-4 md:p-8 max-w-5xl mx-auto w-full">
         {gameState === GameState.SETUP && (
-          <div className="w-full max-w-lg mt-4 md:mt-10 animate-[fadeIn_0.5s_ease-out]">
-            <div className="bg-white p-5 md:p-10 rounded-xl shadow-xl border border-amber-100 relative overflow-hidden">
+          <div className="w-full max-w-4xl mt-2 md:mt-4 animate-[fadeIn_0.5s_ease-out]">
+            <div className="bg-white p-5 md:p-8 rounded-xl shadow-xl border border-amber-100 relative overflow-hidden">
               <div className="absolute top-0 left-0 w-full h-2 bg-gradient-to-r from-amber-500 to-red-600" />
-              <div className="text-center mb-6">
+              <div className="text-center mb-4">
                 <h2 className="text-2xl sm:text-3xl font-bold font-serif text-amber-900 mb-2">Hành Trình Lịch Sử</h2>
                 <p className="text-slate-600">Tung xúc xắc: mặt càng lớn, câu hỏi càng khó.</p>
               </div>
 
               <div className="space-y-5">
-                <div>
-                  <label htmlFor="suca-name" className="flex items-center gap-2 text-sm font-bold text-slate-700 mb-2">
-                    <User size={18} className="text-amber-600" /> Tên của bạn
-                  </label>
-                  <input
-                    id="suca-name"
-                    type="text"
-                    autoComplete="name"
-                    placeholder="Nhập tên học sinh..."
-                    value={studentName}
-                    onChange={(e) => {
-                      setStudentName(e.target.value);
-                      if (nameError) setNameError("");
-                    }}
-                    aria-describedby={nameError ? "suca-name-error" : undefined}
-                    className={`w-full p-3 rounded-lg border text-base ${nameError ? "border-red-500" : "border-slate-300 focus:border-amber-500"} bg-white focus:ring-2 focus:ring-amber-200 outline-none`}
-                  />
-                  {nameError && <p id="suca-name-error" className="text-red-600 text-sm mt-1">{nameError}</p>}
-                </div>
-
+                <p className="flex items-center gap-3 rounded-lg bg-amber-50 border border-amber-200 p-3 text-sm text-amber-950">
+                  <span aria-hidden="true" className="shrink-0 w-10 h-10 rounded-lg bg-white border-2 border-amber-300 grid grid-cols-3 grid-rows-3 p-1 gap-0.5">
+                    <span className="col-start-1 row-start-1 rounded-full bg-amber-700" /><span className="col-start-2 row-start-2 rounded-full bg-amber-700" /><span className="col-start-3 row-start-3 rounded-full bg-amber-700" />
+                  </span>
+                  <span>Mỗi lượt tung xúc xắc: ra mặt <b>3</b> thì trả lời câu <b>mức 3</b>. Mặt càng lớn, câu càng khó, điểm càng cao.</span>
+                </p>
+                <div className="grid gap-5 md:grid-cols-2">
+                  <div className="space-y-5">
                 <div>
                   <label htmlFor="suca-grade" className="flex items-center gap-2 text-sm font-bold text-slate-700 mb-2">
                     <GraduationCap size={18} className="text-amber-600" /> Lớp học
@@ -565,31 +553,6 @@ export default function SuCaGame({ onAwardReward, onSaveHighScore, highScore, on
                   >
                     {GAME_GRADES.map((g) => <option key={g} value={g}>{g}</option>)}
                   </select>
-                </div>
-
-                <div>
-                  <label className="flex items-center gap-2 text-sm font-bold text-slate-700 mb-2">
-                    <Zap size={18} className="text-amber-600" /> Độ dài hành trình
-                  </label>
-                  <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
-                    {(Object.keys(DIFFICULTY_SETTINGS) as Difficulty[]).map((level) => {
-                      const s = DIFFICULTY_SETTINGS[level];
-                      const selected = difficultyLevel === level;
-                      return (
-                        <button
-                          key={level}
-                          type="button"
-                          aria-pressed={selected}
-                          onClick={() => setDifficultyLevel(level)}
-                          className={`flex flex-col items-center p-3 rounded-xl border-2 transition-all ${selected ? `${s.border} ${s.bg} ring-1 ring-amber-200` : "border-slate-100 bg-white hover:border-slate-200"}`}
-                        >
-                          <span className={`text-sm font-bold ${s.color}`}>{s.label}</span>
-                          <span className="text-sm text-slate-600">{level === Difficulty.INFINITY ? "∞ câu" : `${s.questions} câu`}</span>
-                          <span className="text-sm text-slate-600">x{s.multiplier} điểm</span>
-                        </button>
-                      );
-                    })}
-                  </div>
                 </div>
 
                 <div>
@@ -650,6 +613,56 @@ export default function SuCaGame({ onAwardReward, onSaveHighScore, highScore, on
                     />
                   )}
                   {topicError && <p className="text-red-600 text-sm mt-2" role="alert">{topicError}</p>}
+                </div>
+
+                  </div>
+                  <div className="space-y-5">
+                <div>
+                  <label className="flex items-center gap-2 text-sm font-bold text-slate-700 mb-2">
+                    <Zap size={18} className="text-amber-600" /> Số câu và hệ số điểm
+                  </label>
+                  <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
+                    {(Object.keys(DIFFICULTY_SETTINGS) as Difficulty[]).map((level) => {
+                      const s = DIFFICULTY_SETTINGS[level];
+                      const selected = difficultyLevel === level;
+                      return (
+                        <button
+                          key={level}
+                          type="button"
+                          aria-pressed={selected}
+                          onClick={() => setDifficultyLevel(level)}
+                          className={`flex flex-col items-center p-3 rounded-xl border-2 transition-all ${selected ? `${s.border} ${s.bg} ring-1 ring-amber-200` : "border-slate-100 bg-white hover:border-slate-200"}`}
+                        >
+                          <span className={`text-sm font-bold ${s.color}`}>{s.label}</span>
+                          <span className="text-sm text-slate-600">{level === Difficulty.INFINITY ? "∞ câu" : `${s.questions} câu`}</span>
+                          <span className="text-sm text-slate-600">x{s.multiplier} điểm</span>
+                        </button>
+                      );
+                    })}
+                  </div>
+                </div>
+
+                <div>
+                  <label htmlFor="suca-name" className="flex items-center gap-2 text-sm font-bold text-slate-700 mb-2">
+                    <User size={18} className="text-amber-600" /> Tên hiện trên bảng điểm
+                  </label>
+                  <input
+                    id="suca-name"
+                    type="text"
+                    autoComplete="name"
+                    placeholder="Nhập tên học sinh..."
+                    value={studentName}
+                    onChange={(e) => {
+                      setStudentName(e.target.value);
+                      if (nameError) setNameError("");
+                    }}
+                    aria-describedby={nameError ? "suca-name-error" : undefined}
+                    className={`w-full p-3 rounded-lg border text-base ${nameError ? "border-red-500" : "border-slate-300 focus:border-amber-500"} bg-white focus:ring-2 focus:ring-amber-200 outline-none`}
+                  />
+                  {nameError && <p id="suca-name-error" className="text-red-600 text-sm mt-1">{nameError}</p>}
+                </div>
+
+                  </div>
                 </div>
 
                 <button

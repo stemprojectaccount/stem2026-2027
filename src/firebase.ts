@@ -177,11 +177,6 @@ export const signInWithGoogleSmart = async (options?: { forceRedirect?: boolean 
   if (isNativeMobileApp()) return await signInWithGoogleNative();
   if (isDesktopApp()) return await signInWithGoogleDesktop();
 
-  const isMobile = typeof window !== "undefined" && (
-    /iPhone|iPad|iPod|Android|webOS|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent) ||
-    window.innerWidth < 768
-  );
-
   if (isInAppBrowser()) {
     throw authError("smartstudy/in-app-browser", "Google blocks sign-in inside chat/social app browsers.");
   }
@@ -196,16 +191,18 @@ export const signInWithGoogleSmart = async (options?: { forceRedirect?: boolean 
     return result.user;
   } catch (error: any) {
     console.warn("Google popup login failed, evaluating fallback:", error?.code);
+    // Only a popup the browser could not open falls back to redirect. A popup the student closed
+    // (popup-closed-by-user) or a second tap that cancelled the first (cancelled-popup-request) is their
+    // choice: the screen shows the message plus a "Chuyển trang" button instead of moving them away.
     const popupBlockedCodes = [
       "auth/popup-blocked",
-      "auth/cancelled-popup-request",
       "auth/operation-not-supported-in-this-environment",
       "auth/internal-error"
     ];
 
     // Redirect only where it can come back signed in (see canUseRedirectSignIn); otherwise show the
     // error so the student allows the popup and taps again
-    if (redirectOk && (popupBlockedCodes.includes(error?.code) || (isMobile && error?.code === "auth/popup-closed-by-user"))) {
+    if (redirectOk && popupBlockedCodes.includes(error?.code)) {
       console.info("Tự động chuyển hướng đăng nhập (Redirect fallback)...");
       return await signInWithGoogleRedirect();
     }

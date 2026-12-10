@@ -453,8 +453,11 @@ export default function FoxAcademyGame(props: GameComponentProps) {
       ]}
       subjects={["tieng-anh", "wordbook"]}
       fullscreen
-      accent="from-orange-500 to-amber-400"
+      accent="from-[#7c2d12] via-[#c2410c] to-[#f59e0b]"
+      subjectLabel="Nguồn từ vựng"
+      difficultyHints={{ 1: "Nghe rồi chọn từ đúng trong 4 từ.", 2: "Nghe rồi xếp các chữ cái (có 2 chữ thừa).", 3: "Nghe rồi gõ lại cả từ." }}
       art={FoxArt}
+      heroImage="/game-covers/fox-academy.webp"
       extraSetup={setup}
       highScore={props.highScore}
       onSaveHighScore={props.onSaveHighScore}

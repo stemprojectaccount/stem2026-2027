@@ -151,7 +151,6 @@ export default function SettingsPanel(p: SettingsPanelProps) {
 
             {open === "look" && (
               <Card>
-                <Row title="Chế độ tối" on={p.dark} onChange={p.onDark} />
                 <Row title="Thanh công cụ kính mờ" on={p.glass} onChange={p.onGlass} />
                 <Row title="Làm sáng tab khi di chuột" on={p.spotlight} onChange={p.onSpotlight} />
                 {motionRow}

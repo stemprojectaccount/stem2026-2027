@@ -6,7 +6,7 @@
   --bg-overlay: rgba(255, 255, 255, 0.4);
   --text-primary: #0f172a;
   --text-secondary: #475569;
-  --text-muted: #94a3b8;
+  --text-muted: #55636f; /* was #94a3b8: below AA on white (2026-12-10) */
   
   --glass-panel-bg: rgba(255, 255, 255, 0.7);
   --glass-panel-border: rgba(255, 255, 255, 0.9);
@@ -14,16 +14,17 @@
   --glass-modal-border: rgba(255, 255, 255, 1);
   --glass-modal-shadow: 0 25px 50px -12px rgba(99, 102, 241, 0.15), 0 0 0 10px rgba(255,255,255,0.4);
 
-  --btn-primary-bg: linear-gradient(135deg, #3b82f6 0%, #ec4899 100%);
-  --btn-primary-shadow: 0 10px 20px -5px rgba(236, 72, 153, 0.4);
-  --btn-primary-shadow-hover: 0 15px 25px -5px rgba(236, 72, 153, 0.5);
+  /* SmartStudy palette (teal to sun yellow) instead of blue to pink (2026-12-10) */
+  --btn-primary-bg: linear-gradient(135deg, #0f766e 0%, #0d9488 55%, #d97706 100%);
+  --btn-primary-shadow: 0 10px 20px -5px rgba(13, 148, 136, 0.4);
+  --btn-primary-shadow-hover: 0 15px 25px -5px rgba(13, 148, 136, 0.5);
   --btn-primary-text: white;
 
   --btn-secondary-bg: white;
   --btn-secondary-border: #e2e8f0;
-  --btn-secondary-text: #3b82f6;
+  --btn-secondary-text: #0f766e;
 
-  --accent-color: #3b82f6;
+  --accent-color: #0d9488;
   --gradient-bg: radial-gradient(circle at top right, #fcd34d 0%, transparent 50%), radial-gradient(circle at bottom left, #93c5fd 0%, transparent 50%), radial-gradient(circle at center, #fbcfe8 0%, transparent 40%);
   --gradient-bg-opacity: 0.8;
 }

@@ -644,10 +644,11 @@ const SHOP_ITEM_IDS = new Set(["cookie", "lollipop", "shield", "elixir", "crown"
 
 const clampStage = (stage: number) => Math.min(4, Math.max(1, Math.round(stage) || 1));
 
-export const getPetImageSrc = (idx: number, stage = 1) => {
-  const key = PET_KEYS[((idx % PET_KEYS.length) + PET_KEYS.length) % PET_KEYS.length] || "cat";
-  return `/mascots/pets/${key}-${clampStage(stage)}.webp`;
-};
+export const getPetKey = (idx: number) =>
+  PET_KEYS[((idx % PET_KEYS.length) + PET_KEYS.length) % PET_KEYS.length] || "cat";
+
+export const getPetImageSrc = (idx: number, stage = 1) =>
+  `/mascots/pets/${getPetKey(idx)}-${clampStage(stage)}.webp`;
 /** Mèo mặc thử bộ trang phục (dùng làm ảnh mẫu trong Cửa hàng). */
 export const getOutfitPreviewSrc = (outfitId: string) => (OUTFIT_IDS.has(outfitId) ? `/mascots/outfits/${outfitId}.webp` : null);
 /** Biểu tượng riêng của món trang phục (mũ, kính, áo choàng...). */

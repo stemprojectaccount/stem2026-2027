@@ -1,4 +1,4 @@
-import React, { useState, useMemo, useEffect, useCallback } from "react";
+import React, { Suspense, lazy, useState, useMemo, useEffect, useCallback } from "react";
 import { Gamepad2, FolderOpen, Play, Bug, Trophy, Clock, ArrowLeft, CheckCircle2, Terminal, Trash2, Search, Calculator, Languages, Grid, FlaskConical, Folder, Code2, BookOpen, Flame, Users, PlusCircle, ArrowRight, Layers, ShoppingBag, Coins, Gift, Lock, Check, Shield, Zap, X, RotateCcw, Star, ListChecks } from "lucide-react";
 import { UserProgress } from "../types";
 import { DEFAULT_GAMES } from "../games/registry";
@@ -11,8 +11,7 @@ import {
   GameTestLogEntry,
 } from "../games/types";
 import { WisdomCoinIcon } from "./CustomMascots";
-import Whale3D from "./mascot3d/Whale3D";
-import LiftCard from "./LiftCard";
+const Mascot3D = lazy(() => import("./mascot3d/Mascot3D"));
 import { getStudentProfile } from "../lib/studentProfile";
 import {
   PVHeroId,
@@ -44,19 +43,16 @@ interface GameHubProps {
 
 const HIGH_SCORES_STORAGE_KEY = "smart_study_game_highscores_v1";
 
-import {
-  GameCoverArtwork,
-  getModeBadgeStyle,
-} from "./GameCoverArtwork";
+import { GameCoverArtwork } from "./GameCoverArtwork";
 
 // ---- G8: filter by subject (replaces the old topic folders) + "Chơi tiếp" row ----
 const SUBJECT_FILTERS = [
-  { id: "all", label: "Tất cả", emoji: "🎮" },
-  { id: "toan", label: "Toán", emoji: "➗" },
-  { id: "tieng-anh", label: "Tiếng Anh", emoji: "🔤" },
-  { id: "lich-su-dia-ly", label: "Lịch sử – Địa lí", emoji: "🌏" },
-  { id: "khtn", label: "KHTN", emoji: "🔬" },
-  { id: "da-mon", label: "Đa môn", emoji: "🧩" },
+  { id: "all", label: "Tất cả" },
+  { id: "toan", label: "Toán" },
+  { id: "tieng-anh", label: "Tiếng Anh" },
+  { id: "lich-su-dia-ly", label: "Lịch sử – Địa lí" },
+  { id: "khtn", label: "KHTN" },
+  { id: "da-mon", label: "Đa môn" },
 ] as const;
 type SubjectFilterId = (typeof SUBJECT_FILTERS)[number]["id"];
 const FILTER_KEY = "smartstudy_game_filter_v1";
@@ -75,13 +71,11 @@ function AccessChips({ a }: { a: GameManifest["access"] }) {
     [a.hands === "slow" ? "Chơi chậm được" : a.hands === "fast" ? "Cần bấm nhanh" : "Cần canh chính xác", a.hands !== "slow"],
   ];
   return (
-    <ul aria-label="Mức phù hợp" className="flex flex-wrap gap-1">
+    <ul aria-label="Yêu cầu chơi" className="flex flex-wrap gap-x-3 gap-y-1 text-xs text-slate-600">
       {chips.map(([label, demand]) => (
         <li
           key={label}
-          className={`rounded-full border px-2 py-0.5 text-[11px] font-bold ${
-            demand ? "border-amber-300 bg-amber-50 text-amber-900" : "border-[#bfe3d6] bg-[#eefaf5] text-[#0b6b53]"
-          }`}
+          className={demand ? "font-semibold text-amber-800 [html.ss-dark_&]:text-amber-200" : undefined}
         >
           {label}
         </li>
@@ -97,6 +91,11 @@ function loadRecentGames(): string[] {
     return [];
   }
 }
+
+const GAME_ORDER = [
+  "pixel-vanguard-roguelike", "math-sprint-g6", "word-match-g6", "english-pop-learn", "memory-matrix-g6",
+  "dragon-castle-matrix", "ink-siege-roguelite", "fox-word-quest", "pirate-math-raid", "su-ca-dice-history",
+];
 
 export default function GameHub({
   progress,
@@ -161,13 +160,18 @@ export default function GameHub({
     });
   }, [selectedFolderId, searchQuery]);
 
+  // Featured order mixes different kinds of play first (ke-hoach/danh-gia-game/danh-gia-chatgpt.md, 2026-12-10)
+  const byOrder = (a: GameManifest, b: GameManifest) => {
+    const ia = GAME_ORDER.indexOf(a.id), ib = GAME_ORDER.indexOf(b.id);
+    return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib);
+  };
   const newGamesList = useMemo(
-    () => filteredGames.filter((g) => g.section === "new"),
+    () => filteredGames.filter((g) => g.section === "new").sort(byOrder),
     [filteredGames]
   );
 
   const popularGamesList = useMemo(
-    () => filteredGames.filter((g) => g.section === "popular"),
+    () => filteredGames.filter((g) => g.section === "popular").sort(byOrder),
     [filteredGames]
   );
 
@@ -1178,7 +1182,7 @@ export default function GameHub({
                 </span>
               </div>
               <h2 className="text-base sm:text-lg font-black text-blue-950 truncate mt-0.5">
-                {activeGame.title} · {activeGame.vietnameseTitle}
+                {activeGame.vietnameseTitle}
               </h2>
             </div>
           </div>
@@ -1255,112 +1259,20 @@ export default function GameHub({
     const bestScore = highScores[game.id] || 0;
 
     return (
-      // LiftCard is the only motion on the card (no game-spotlight-card lift, so no stacked transforms)
-      <LiftCard key={game.id} className="ss-card ss-spot bg-white group h-full">
-        <div>
-          {/* 16:10 cover on top + floating play button, like the template's .game img */}
-          <div
-            onClick={() => handleLaunchGame(game)}
-            className="relative cursor-pointer overflow-hidden"
-          >
-            <div className="transition-transform duration-300 group-hover:scale-[1.03]">
-              <GameCoverArtwork
-                theme={game.artTheme}
-                title={game.title}
-                vietnameseTitle={game.vietnameseTitle}
-                isPro={game.isPro}
-              />
-            </div>
-
-            {/* Label chips (template .nhan-game): yellow, dark text */}
-            {(game.isNew || game.isPro) && (
-              <div className="absolute top-3 left-3 flex items-center gap-1.5">
-                {game.isNew && (
-                  <span className="px-2.5 py-1 rounded-full bg-[#FBBF24] text-[#1F2937] text-xs font-bold shadow-sm">
-                    Mới
-                  </span>
-                )}
-                {game.isPro && (
-                  <span className="px-2.5 py-1 rounded-full bg-[#0f766e] text-white text-xs font-bold shadow-sm">
-                    PRO
-                  </span>
-                )}
-              </div>
-            )}
-
-            {/* Floating Play Circle on Bottom-Right of Thumbnail */}
-            <button
-              type="button"
-              onClick={(e) => {
-                e.stopPropagation();
-                handleLaunchGame(game);
-              }}
-              aria-label={`Chơi ngay ${game.title}`}
-              className="absolute bottom-3 right-3 w-11 h-11 rounded-full bg-white text-[#0f766e] shadow-[0_6px_18px_rgba(30,58,138,0.22)] border border-[#ccfbf1] flex items-center justify-center group-hover:scale-105 group-hover:bg-[#0f766e] group-hover:text-white transition-all cursor-pointer"
-            >
-              <Play className="w-5 h-5 fill-current ml-0.5" />
-            </button>
+      <article key={game.id} className="ss-card flex h-full min-w-0 flex-col overflow-hidden">
+        <GameCoverArtwork theme={game.artTheme} title={game.title} vietnameseTitle={game.vietnameseTitle} showTitle={false} />
+        <div className="flex flex-1 flex-col gap-3 p-4">
+          <div>
+            <p className="text-xs font-semibold text-slate-600">{subjectLabelOf(game)} · {game.teamsLabel}</p>
+            <h3 className="mt-1 text-lg font-bold leading-snug text-slate-900">{game.vietnameseTitle}</h3>
           </div>
-
-          {/* Card body (template .game .ct): name + description first, then details */}
-          <div className="px-4 pt-3.5 pb-3 space-y-2.5">
-            <div>
-              <h3 className="text-base sm:text-[17px] font-bold text-slate-900 leading-snug">
-                {game.title}
-              </h3>
-              <p className="text-[13px] font-semibold text-slate-600 mt-1">
-                {game.vietnameseTitle}
-              </p>
-            </div>
-
-            <div className="flex items-center gap-1.5 flex-wrap">
-              <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-[#f0fdfa] text-[#134e4a] border border-[#ccfbf1] text-[11px] font-bold">
-                <BookOpen className="w-3 h-3 text-[#0f766e]" />
-                <span>{subjectLabelOf(game)}</span>
-              </span>
-            </div>
-
-            <AccessChips a={game.access} />
-
-            {/* Team count + Mode badge + High score */}
-            <div className="pt-1 flex items-center justify-between gap-2 flex-wrap text-xs">
-              <div className="flex items-center gap-2">
-                <span className="inline-flex items-center gap-1 text-slate-500 font-semibold text-[11px]">
-                  <Users className="w-3.5 h-3.5 text-slate-400" />
-                  <span>{game.teamsLabel}</span>
-                </span>
-                <span
-                  className={`px-2.5 py-0.5 rounded-full text-[11px] font-bold border ${getModeBadgeStyle(
-                    game.modeBadge
-                  )}`}
-                >
-                  {game.modeBadge}
-                </span>
-              </div>
-
-              {bestScore > 0 && (
-                <span className="inline-flex items-center gap-1 text-[11px] font-mono font-black text-[#134e4a] bg-[#f0fdfa] px-2 py-0.5 rounded-md border border-[#ccfbf1]">
-                  <Trophy className="w-3 h-3 text-[#0f766e]" />
-                  <span>{bestScore}</span>
-                </span>
-              )}
-            </div>
-          </div>
-        </div>
-
-        {/* Bottom Action Row */}
-        <div className="px-4 pb-4 pt-1 flex items-center gap-2">
-          <button
-            type="button"
-            onClick={() => handleLaunchGame(game)}
-            className="ss-press flex-1 min-h-[44px] px-4 py-2.5 rounded-xl bg-[#0f766e] hover:bg-[#115e59] text-white text-xs font-extrabold inline-flex items-center justify-center gap-2 shadow-xs cursor-pointer"
-          >
-            <Play className="w-3.5 h-3.5 fill-current" />
-            <span>Chơi ngay · +{game.rewardXp} XP</span>
-            <ArrowRight className="w-3.5 h-3.5" />
+          <AccessChips a={game.access} />
+          {bestScore > 0 && <p className="text-xs font-semibold text-slate-600">Kỷ lục {bestScore}</p>}
+          <button type="button" aria-label={`Chơi ngay ${game.vietnameseTitle}`} onClick={() => handleLaunchGame(game)} className="ss-action mt-auto w-full">
+            <Play className="size-4 fill-current" aria-hidden="true" /> Chơi ngay
           </button>
         </div>
-      </LiftCard>
+      </article>
     );
   };
 
@@ -1368,38 +1280,30 @@ export default function GameHub({
     <div data-gamehub className="space-y-6 pb-8">
       {/* ================= 1. TIÊU ĐỀ TRANG (template .tieu-de-trang): h1 + dòng mô tả, linh vật nhỏ bên phải ================= */}
       <header className="ss-page-head !items-center">
-        <div>
-          <p className="ss-page-kicker">Giải trí · Trò chơi</p>
-          <h1 className="ss-page-title">
-            Biến giờ ôn tập{" "}
-            <span className="ss-accent">thành giờ chơi game</span>
-          </h1>
-          <p className="ss-page-sub">
-            Ôn tập mà vui: chơi xong, kiến thức nhớ lâu hơn
-          </p>
-        </div>
-        {/* 3D whale mascot: drag to turn (limited), tap to cheer */}
-        <Whale3D
-          whales={[{ pose: whaleCheer ? "cheer" : "idle" }]}
-          poseKey={whaleCheer}
-          orbit
-          onTap={() => setWhaleCheer((n) => n + 1)}
-          label="Linh vật cá voi SmartStudy đội mũ tốt nghiệp. Bấm để cá voi nhảy cổ vũ"
-          className="block h-36 sm:h-44 sm:w-52 lg:h-48 lg:w-60 shrink-0"
-        />
+        <h1 className="ss-page-title">Trò chơi học tập</h1>
+        {/* Blender whale (same model as the Profile page); tap = hop and spin */}
+        <Suspense fallback={<img src="/mascots/whale/great.webp" alt="" className="hidden h-24 w-28 shrink-0 object-contain sm:block" />}>
+          <Mascot3D
+            model="/models/whale.glb"
+            fallbackSrc="/mascots/whale/great.webp"
+            onTap={() => setWhaleCheer((n) => n + 1)}
+            label="Cá voi SmartStudy. Bấm để cá voi nhảy cổ vũ"
+            className="hidden h-24 w-28 shrink-0 sm:block"
+          />
+        </Suspense>
       </header>
 
       {/* ================= 2. ĐIỂM THƯỞNG + NÚT CHÍNH (một thẻ ss-card) ================= */}
-      <section aria-label="Điểm thưởng và cửa hàng" className="ss-card bg-white p-4 sm:p-5 flex flex-col lg:flex-row lg:items-center justify-between gap-3">
-        <div className="grid grid-cols-2 sm:flex sm:flex-wrap items-center gap-2 sm:gap-2.5">
-          <div className="justify-center px-3 sm:px-4 py-2.5 rounded-xl bg-[#f0fdfa] border border-[#b9d1f0] text-xs font-extrabold text-[#134e4a] inline-flex items-center gap-2">
+      <section aria-label="Điểm thưởng và cửa hàng" className="ss-card bg-white p-3 sm:p-4 flex flex-col lg:flex-row lg:items-center justify-between gap-3">
+        <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
+          <div className="text-xs font-semibold inline-flex items-center gap-2">
             <WisdomCoinIcon className="w-4 h-4" />
-            <span>Xu Trí Tuệ: <strong>{currentCoins} Xu</strong></span>
+            <span><strong>{currentCoins}</strong> Xu</span>
           </div>
 
-          <div className="justify-center px-3 sm:px-3.5 py-2.5 rounded-xl bg-[#f0fdfa] border border-[#b9d1f0] text-xs font-extrabold text-[#134e4a] inline-flex items-center gap-1.5">
+          <div className="text-xs font-semibold inline-flex items-center gap-1.5">
             <Star className="w-4 h-4 text-[#0f766e]" />
-            <span>Tổng XP: <strong>{currentXp}</strong></span>
+            <span><strong>{currentXp}</strong> XP</span>
           </div>
         </div>
 
@@ -1413,7 +1317,7 @@ export default function GameHub({
                 handleLaunchGame(DEFAULT_GAMES[0]);
               }
             }}
-            className="ss-press justify-center min-h-[46px] px-5 py-2.5 rounded-xl bg-[#0f766e] hover:bg-[#115e59] text-white text-sm font-extrabold inline-flex items-center gap-2 shadow-sm cursor-pointer"
+            className="ss-action-outline"
           >
             <ListChecks className="w-4 h-4" />
             <span>Chọn chủ đề để ôn</span>
@@ -1426,25 +1330,11 @@ export default function GameHub({
               setInkSummary(loadInkSiegeSaveSummary());
               setShowRewardShop((prev) => !prev);
             }}
-            className="ss-press justify-center min-h-[46px] px-5 py-2.5 rounded-xl bg-[#FBBF24] hover:bg-amber-300 text-[#1F2937] text-sm font-black inline-flex items-center gap-2 shadow-xs cursor-pointer"
+            aria-expanded={showRewardShop}
+            className="ss-action-outline"
           >
             <ShoppingBag className="w-4 h-4" />
-            <span>Cửa hàng điểm thưởng ({currentCoins} Xu)</span>
-          </button>
-
-          <button
-            type="button"
-            onClick={() => {
-              setPvProfile(loadPVProfile());
-              setInkSummary(loadInkSiegeSaveSummary());
-              setShowRewardShop((prev) => !prev);
-            }}
-            className="ss-press justify-center min-h-[46px] px-4 py-2.5 rounded-xl bg-white border border-[#b9d1f0] hover:border-[#0f766e] text-[#134e4a] text-sm font-extrabold inline-flex items-center gap-2 cursor-pointer"
-          >
-            <ShoppingBag className="w-4 h-4 text-[#0f766e]" />
-            <span>
-              {showRewardShop ? "Ẩn cửa hàng điểm thưởng" : "Đổi nhân vật và vật phẩm"}
-            </span>
+            <span>{showRewardShop ? "Đóng cửa hàng điểm thưởng" : "Cửa hàng điểm thưởng"}</span>
           </button>
         </div>
       </section>
@@ -1490,12 +1380,11 @@ export default function GameHub({
       )}
 
       {/* ================= 3. THANH LỌC THEO MÔN & TÌM KIẾM NHANH ================= */}
-      <section aria-label="Lọc và tìm trò chơi" className="ss-card bg-white p-3 sm:p-4 flex flex-col lg:flex-row lg:items-start justify-between gap-3">
+      <section aria-label="Lọc và tìm trò chơi" className="ss-card bg-white p-3 flex flex-col lg:flex-row lg:items-start justify-between gap-3">
         {/* Topic chips wrap onto a second line instead of hiding under the search box */}
         <div className="flex flex-wrap items-center gap-2 min-w-0 flex-1">
           {SUBJECT_FILTERS.map((f) => {
             const isSelected = selectedFolderId === f.id;
-            const count = DEFAULT_GAMES.filter((g) => matchesSubject(g, f.id)).length;
             return (
               <button
                 key={f.id}
@@ -1508,9 +1397,7 @@ export default function GameHub({
                     : "bg-white text-slate-700 border-[#ccfbf1] hover:border-[#5eead4]"
                 }`}
               >
-                <span aria-hidden="true">{f.emoji}</span>
                 <span>{f.label}</span>
-                <span className={`px-1.5 rounded-full text-[10px] font-mono ${isSelected ? "bg-white/20 text-white" : "bg-[#f0fdfa] text-[#134e4a]"}`}>{count}</span>
               </button>
             );
           })}
@@ -1524,19 +1411,32 @@ export default function GameHub({
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
             aria-label="Tìm trò chơi" placeholder="Tìm tên trò chơi hoặc chủ đề..."
-            className="w-full min-h-[44px] pl-9 pr-4 py-2 rounded-xl bg-white border border-[#ccfbf1] text-sm font-semibold text-slate-800 placeholder:text-slate-400 focus:outline-none focus:border-[#0f766e]"
+            className="ss-select !pl-9"
           />
         </div>
       </section>
 
       {/* ================= 4. NEW GAMES (TRÒ CHƠI MỚI) ================= */}
+      {(searchQuery.trim() || selectedFolderId !== "all") ? (
+        <section aria-label="Kết quả tìm trò chơi" className="space-y-3">
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <h2 className="text-xl font-bold text-slate-900">{filteredGames.length} trò chơi</h2>
+            <button type="button" className="ss-action-outline" onClick={() => { setSelectedFolderId("all"); setSearchQuery(""); }}>Xóa bộ lọc</button>
+          </div>
+          {filteredGames.length > 0 ? (
+            <div className="grid grid-cols-[repeat(auto-fill,minmax(min(100%,230px),1fr))] gap-4">
+              {[...newGamesList, ...popularGamesList].map(renderGameCard)}
+            </div>
+          ) : <p className="text-sm text-slate-600">Thử từ khóa hoặc môn học khác.</p>}
+        </section>
+      ) : <>
       {newGamesList.length > 0 && (
         <section id="questora-new-games-section" className="space-y-4">
           <div className="flex items-center justify-between gap-2">
             <div className="flex items-center gap-2.5 flex-wrap">
               <Gamepad2 className="w-5 h-5 text-[#0f766e]" />
               <h2 className="text-xl sm:text-2xl font-black text-slate-900 tracking-tight">
-                Trò chơi mới nổi bật
+                Trò chơi nổi bật
               </h2>
             </div>
             {selectedFolderId !== "all" && (
@@ -1551,7 +1451,7 @@ export default function GameHub({
             )}
           </div>
 
-          <div className="grid grid-cols-[repeat(auto-fill,minmax(230px,1fr))] gap-[18px]">
+          <div className="grid grid-cols-[repeat(auto-fill,minmax(min(100%,230px),1fr))] gap-4">
             {newGamesList.map((game) => renderGameCard(game))}
           </div>
         </section>
@@ -1564,16 +1464,17 @@ export default function GameHub({
             <div className="flex items-center gap-2.5 flex-wrap">
               <Flame className="w-5 h-5 text-[#0f766e]" />
               <h2 className="text-xl sm:text-2xl font-black text-slate-900 tracking-tight">
-                Popular Games · Trò chơi phổ biến
+                Thêm trò chơi
               </h2>
             </div>
           </div>
 
-          <div className="grid grid-cols-[repeat(auto-fill,minmax(230px,1fr))] gap-[18px]">
+          <div className="grid grid-cols-[repeat(auto-fill,minmax(min(100%,230px),1fr))] gap-4">
             {popularGamesList.map((game) => renderGameCard(game))}
           </div>
         </section>
       )}
+      </>}
     </div>
   );
 }

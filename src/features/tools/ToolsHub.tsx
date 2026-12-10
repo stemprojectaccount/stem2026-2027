@@ -21,8 +21,7 @@ import {
   SpellCheck,
   Sigma,
   Sparkles,
-  WifiOff,
-} from "lucide-react";
+  } from "lucide-react";
 
 const EssayChecker = React.lazy(() => import("./essay/App"));
 const FormulaBank = React.lazy(() => import("./formula/App"));
@@ -179,32 +178,8 @@ export default function ToolsHub(_props: { onNavigateTab?: (tab: string) => void
 
   return (
     <div className="w-full space-y-6 pb-10">
-      {/* Hero (gradient kept on purpose: the user undid a flat version). Glows kept faint and the end darkened (#0f6a73) so white text stays >= 4.5:1 everywhere */}
-      <header className="relative overflow-hidden rounded-[28px] bg-gradient-to-br from-[#2e5cb8] via-[#2a6fb0] to-[#0f6a73] px-5 py-6 text-white sm:px-8 sm:py-7">
-        <div aria-hidden className="absolute inset-0 bg-[radial-gradient(circle_at_85%_20%,rgba(142,232,180,0.10),transparent_45%),radial-gradient(circle_at_10%_110%,rgba(52,211,153,0.12),transparent_50%)]" />
-        <div className="relative z-10 flex items-center gap-6">
-          <div className="min-w-0 flex-1">
-            <p className="inline-flex items-center gap-1.5 rounded-full bg-white/10 px-3 py-1 text-xs font-semibold ring-1 ring-white/15">
-              <Sparkles className="h-3.5 w-3.5 text-amber-300" /> {TOOLS.length} công cụ · {TOOLS.filter((t) => !t.ai).length} dùng offline
-            </p>
-            <h1 className="mt-3 font-display text-[26px] font-extrabold leading-[1.2] tracking-tight sm:text-[32px]">Hộp công cụ học tập</h1>
-            <p className="mt-1 text-sm font-semibold sm:text-base">Mọi thứ bạn cần trong một chỗ</p>
-          </div>
-          {/* icon collage */}
-          <div aria-hidden className="hidden shrink-0 grid-cols-3 gap-2.5 md:grid">
-            {TOOLS.slice(0, 9).map((t, i) => {
-              const Icon = t.icon;
-              return (
-                <span
-                  key={t.id}
-                  className={`grid h-12 w-12 place-items-center rounded-2xl bg-gradient-to-br shadow-lg ring-1 ring-white/25 ${t.ink ? "text-[#1F2937]" : "text-white"} ${t.tint} ${i % 3 === 1 ? "translate-y-3" : ""}`}
-                >
-                  <Icon className="h-5 w-5" />
-                </span>
-              );
-            })}
-          </div>
-        </div>
+      <header className="ss-card ss-mint-panel px-5 py-5 sm:px-7">
+        <h1 className="ss-page-title">Hộp công cụ học tập</h1>
       </header>
 
       {/* Search + filter chips */}
@@ -265,7 +240,9 @@ export default function ToolsHub(_props: { onNavigateTab?: (tab: string) => void
         </section>
       )}
 
-      {/* All tools: one gradient card per tool (template .luoi-cc / .cc) */}
+      {/* All tools: calm white cards, the colour lives in the icon tile only (Claude 11/12, per ChatGPT's review:
+          the full-gradient cards and an "offline" badge on every card competed for attention). Offline is the
+          default, so only tools that need the network get a label. */}
       <section>
         <h2 className="mb-3 text-base font-bold text-slate-900">
           {q ? `Kết quả cho “${query.trim()}”` : filter === "all" ? "Tất cả công cụ" : GROUPS.find((g) => g.key === filter)!.title}
@@ -279,27 +256,29 @@ export default function ToolsHub(_props: { onNavigateTab?: (tab: string) => void
               const ink = t.ink ? "text-[#1F2937]" : "text-white";
               return (
                 // LiftCard is the only motion here (the hover lift lives on its wrapper; the real <button> inside keeps keyboard access)
-                <LiftCard key={t.id} className="ss-spot h-full rounded-[22px] shadow-[0_16px_30px_-18px_rgba(15,23,42,0.6)] [&_.ss-lift-inner]:h-full!">
+                <LiftCard key={t.id} className="ss-spot h-full rounded-[20px] [&_.ss-lift-inner]:h-full!">
                   <button
                     type="button"
                     onClick={() => setActive(t.id)}
-                    className={`ss-press flex h-full min-h-[170px] w-full flex-col justify-between gap-4 rounded-[22px] bg-gradient-to-br p-5 text-left outline-none focus-visible:ring-4 focus-visible:ring-inset ${t.ink ? "focus-visible:ring-[#1F2937]" : "focus-visible:ring-[#fbbf24]"} ${ink} ${t.tint}`}
+                    className="ss-press flex h-full min-h-[160px] w-full flex-col gap-3 rounded-[20px] border border-[#ccfbf1] bg-white p-5 text-left shadow-[0_2px_0_#ccfbf1] transition-colors hover:border-[#5eead4] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#fbbf24]"
                   >
                     <span className="flex items-start justify-between gap-2">
-                      <span className={`grid h-[54px] w-[54px] place-items-center rounded-2xl shadow-[inset_0_-4px_0_rgba(0,0,0,0.12)] ring-1 ${t.ink ? "bg-white/45 ring-white/60" : "bg-white/20 ring-white/30"}`}>
+                      <span className={`grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-gradient-to-br shadow-[inset_0_-3px_0_rgba(0,0,0,0.12)] ${ink} ${t.tint}`}>
                         <Icon aria-hidden className="h-6 w-6" />
                       </span>
-                      <span className={`inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-[11px] font-semibold ${t.ink ? "bg-white/50" : "bg-black/20"}`}>
-                        {t.ai ? <Sparkles aria-hidden className="h-3 w-3" /> : <WifiOff aria-hidden className="h-3 w-3" />}
-                        {t.ai ? "Cần mạng · dùng AI" : "Dùng được offline"}
-                      </span>
+                      {t.ai && (
+                        <span className="inline-flex items-center gap-1 rounded-full border border-amber-200 bg-amber-50 px-2.5 py-1 text-sm font-semibold text-amber-800">
+                          <Sparkles aria-hidden className="h-3.5 w-3.5" />
+                          Cần mạng
+                        </span>
+                      )}
                     </span>
                     <span className="block">
-                      <span className="flex items-center gap-1 text-[17px] font-bold leading-tight">
+                      <span className="flex items-center gap-1 text-lg font-bold leading-tight text-[#134e4a]">
                         {t.name}
-                        <ChevronRight aria-hidden className="h-4 w-4 shrink-0 opacity-80" />
+                        <ChevronRight aria-hidden className="h-4 w-4 shrink-0 text-[#0f766e]" />
                       </span>
-                      <span className="mt-1.5 block text-[13px] font-medium leading-snug">{t.desc}</span>
+                      <span className="mt-1.5 block text-base leading-snug text-slate-600">{t.desc}</span>
                     </span>
                   </button>
                 </LiftCard>

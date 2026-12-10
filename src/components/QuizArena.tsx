@@ -345,14 +345,20 @@ export default function QuizArena({
         {/* Page title (template "luyen-de") */}
         <div className="ss-page-head">
           <div>
-            <p className="ss-page-kicker">Luyện tập · Trắc nghiệm</p>
-            <h1 className="ss-page-title">Luyện <span className="ss-accent">đề</span></h1>
-            <p className="ss-page-sub">Ôn đúng chỗ còn yếu hoặc làm một đề ngẫu nhiên</p>
+            <h1 className="ss-page-title">Luyện đề</h1>
           </div>
         </div>
 
         {/* weak topic (2/3) + general quiz card (1/3) side by side on wide screens */}
         <div className="grid gap-5 lg:grid-cols-3 items-start">
+
+        {/* no attempts yet: say so instead of recommending from made-up data */}
+        {!topWeakTopic && (
+          <div className="ss-card bg-white p-6 md:p-8 space-y-2 lg:col-span-2">
+            <h3 className="font-display font-black text-lg text-[#134e4a]">Chưa có lượt làm bài nào</h3>
+            <p className="text-base text-slate-600 leading-relaxed">Làm một đề bất kỳ (ví dụ đề tổng hợp bên cạnh). Sau đó SmartStudy sẽ chỉ ra chủ đề em còn sai nhiều để ôn tiếp.</p>
+          </div>
+        )}
 
         {/* KHỐI GỢI Ý ĐẶC BIỆT: AI RECOMMENDED NEXT QUIZ DỰA TRÊN CHỦ ĐỀ YẾU NHẤT */}
         {topWeakTopic && (
@@ -375,6 +381,9 @@ export default function QuizArena({
 
             {/* Last result: numbers only; the comment sits in its own fold below */}
             <div className="bg-slate-50 rounded-2xl p-4 border border-slate-200 space-y-3">
+              {topWeakTopic.untested ? (
+                <p className="text-base text-slate-700">Em chưa làm bài kiểm tra nào cho bài này. Làm 5 câu để biết mình nắm bài tới đâu.</p>
+              ) : (<>
               <div className="grid grid-cols-2 gap-3 text-center">
                 <div>
                   <p className="text-xs font-bold text-slate-500">Câu đúng</p>
@@ -399,7 +408,8 @@ export default function QuizArena({
                   />
                 </div>
               </div>
-              {topWeakTopic.reason && (
+              </>)}
+              {topWeakTopic.reason && !topWeakTopic.untested && (
                 <details className="text-sm">
                   <summary className="cursor-pointer font-bold text-[#0f766e]">Nhận xét</summary>
                   <p className="mt-1.5 leading-relaxed text-slate-600">{topWeakTopic.reason}</p>
@@ -460,7 +470,7 @@ export default function QuizArena({
                       })()}</span>
                       <span className="min-w-0 text-left group-hover:text-blue-600">{item.topic}</span>
                       <span className="shrink-0 whitespace-nowrap text-[11px] px-1.5 py-0.5 rounded bg-amber-100 text-amber-800 font-extrabold">
-                        {item.accuracy}% đúng
+                        {item.untested ? "Chưa làm" : `${item.accuracy}% đúng`}
                       </span>
                       <ArrowUpRight className="w-3 h-3 shrink-0 text-blue-500 opacity-60 group-hover:opacity-100" />
                     </button>
@@ -533,8 +543,7 @@ export default function QuizArena({
       <div data-quiz className="space-y-5">
       <header className="ss-page-head">
         <div>
-          <p className="ss-page-kicker">{isReviewingMissed ? `Luyện tập · Ôn câu sai lượt ${retryRound}` : "Luyện tập · Kết quả"}</p>
-          <h1 className="ss-page-title">Kết quả <span className="ss-accent">bài làm</span></h1>
+            <h1 className="ss-page-title">{isReviewingMissed ? `Kết quả ôn câu sai · Lượt ${retryRound}` : "Kết quả bài làm"}</h1>
           <p className="ss-page-sub break-words">
             {activeSession.topic ? `${activeSession.topic} · ` : ""}{score}/{questions.length} câu đúng
           </p>
@@ -906,8 +915,7 @@ export default function QuizArena({
       {/* Page title: shared header (kicker + two-tone title) like the other tabs */}
       <header className="ss-page-head">
         <div>
-          <p className="ss-page-kicker"><Zap className="w-4 h-4 shrink-0" aria-hidden />Luyện tập · Đang làm bài</p>
-          <h1 className="ss-page-title">{isReviewingMissed ? <>Phòng ôn <span className="ss-accent">câu sai</span></> : <>Phòng <span className="ss-accent">thi đấu</span></>}</h1>
+          <h1 className="ss-page-title">{isReviewingMissed ? "Ôn câu sai" : "Đang làm bài"}</h1>
           <p className="ss-page-sub break-words">
             {activeSession.topic ? `${activeSession.topic} · ` : ""}{questions.length} câu
           </p>

@@ -865,13 +865,7 @@ export default function KnowledgeMap({
       {/* 1. Unified Academic Header & Filter Toolbar */}
         <div className="ss-page-head">
           <div>
-            <p className="ss-page-kicker">
-              <Compass className="w-4 h-4 animate-spin-slow" aria-hidden="true" />
-              <span>Lộ trình liên kết kiến thức THCS</span>
-            </p>
-            <h1 className="ss-page-title">
-              Bản đồ tri thức <span className="ss-accent">và Lộ trình học tập</span>
-            </h1>
+            <h1 className="ss-page-title">Bản đồ tri thức</h1>
           </div>
 
           {/* Mastery Progress Summary */}

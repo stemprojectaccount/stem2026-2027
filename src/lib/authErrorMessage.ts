@@ -2,8 +2,17 @@
 // Raw messages such as "Firebase: Error (auth/...)" are never shown.
 export function authErrorMessage(code: string): string {
   switch (code) {
-    case "auth/popup-blocked":
-      return "Trình duyệt đã chặn cửa sổ đăng nhập. Máy tính: bấm biểu tượng chặn cửa sổ trên thanh địa chỉ, chọn \"Luôn cho phép\". iPhone/iPad: Cài đặt → Safari → tắt \"Chặn cửa sổ bật lên\". Rồi bấm đăng nhập lại.";
+    case "auth/popup-blocked": {
+      // the way to allow popups differs per device, so only give the one that applies
+      const ua = typeof navigator !== "undefined" ? navigator.userAgent : "";
+      if (/iPhone|iPad|iPod/i.test(ua) || (/Macintosh/i.test(ua) && typeof document !== "undefined" && "ontouchend" in document)) {
+        return "Safari đã chặn cửa sổ đăng nhập. Mở Cài đặt → Ứng dụng → Safari (iOS cũ: Cài đặt → Safari), tắt \"Chặn cửa sổ bật lên\", rồi quay lại bấm đăng nhập.";
+      }
+      if (/Android/i.test(ua)) {
+        return "Trình duyệt đã chặn cửa sổ đăng nhập. Trong Chrome: bấm ⋮ → Cài đặt → Cài đặt trang web → Cửa sổ bật lên và liên kết chuyển hướng → bật cho phép, rồi bấm đăng nhập lại.";
+      }
+      return "Trình duyệt đã chặn cửa sổ đăng nhập. Bấm biểu tượng chặn cửa sổ ở cuối thanh địa chỉ, chọn \"Luôn cho phép\", rồi bấm đăng nhập lại.";
+    }
     case "smartstudy/in-app-browser":
       return "Bạn đang mở SmartStudy trong Zalo/Facebook. Google không cho đăng nhập ở đây: bấm ⋮ hoặc ··· rồi chọn \"Mở bằng trình duyệt\" (Chrome/Safari) và đăng nhập lại.";
     case "auth/popup-closed-by-user":

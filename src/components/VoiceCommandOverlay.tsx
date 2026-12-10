@@ -119,43 +119,6 @@ export default function VoiceCommandOverlay({
       },
     },
     {
-      id: "switch-dark-mode",
-      titleEn: "Switch to Dark Mode",
-      titleVi: isDarkMode ? "Chuyển Chế độ Sáng / Tối" : "Bật Chế độ Tối",
-      description: "Chuyển đổi giao diện Đọc và Học tập Ban đêm bảo vệ mắt",
-      samplePhrases: ['"Switch to Dark Mode"', '"Dark Mode"', '"Chế độ tối"'],
-      keywords: [
-        "switch to dark mode",
-        "dark mode",
-        "enable dark mode",
-        "night mode",
-        "che do toi",
-        "giao dien toi",
-        "bat che do toi",
-      ],
-      badgeColor: "bg-slate-800 text-amber-300 border-slate-700",
-      icon: isDarkMode ? (
-        <Sun className="w-4 h-4 text-amber-500" />
-      ) : (
-        <Moon className="w-4 h-4 text-slate-700" />
-      ),
-      execute: (spoken?: string) => {
-        const norm = normalizeCommandText(spoken || "");
-        if (norm.includes("light mode") || norm.includes("che do sang")) {
-          onSwitchDarkMode(false);
-          return "Đã thực thi lệnh: Switch to Light Mode (Chế độ Sáng)";
-        }
-        if (norm.includes("dark mode") || norm.includes("che do toi")) {
-          onSwitchDarkMode(true);
-          return "Đã thực thi lệnh: Switch to Dark Mode (Bật Chế độ Tối)";
-        }
-        onSwitchDarkMode(!isDarkMode);
-        return !isDarkMode
-          ? "Đã thực thi lệnh: Switch to Dark Mode (Bật Chế độ Tối)"
-          : "Đã chuyển về Chế độ Sáng tiêu chuẩn";
-      },
-    },
-    {
       id: "open-library",
       titleEn: "Open Lesson Library",
       titleVi: "Mở Thư viện Bài học",
