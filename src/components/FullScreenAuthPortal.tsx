@@ -282,6 +282,22 @@ export default function FullScreenAuthPortal({
           ))}
         </div>
         <p className={`${STEP_SUB} ss-portal-halo`}>Chỉ chọn một lần, lần sau đăng nhập là vào thẳng.</p>
+        {onContinueAsGuest && (
+          // One tap to try it: student, standard mode, guest, straight to the home page (the 12-step guide
+          // stays available from Cài đặt). Took 5 screens before (ChatGPT review, 2026-12-10).
+          <button
+            type="button"
+            onClick={() => {
+              pickWho("student");
+              pickMode("standard");
+              try { localStorage.setItem("smartstudy_tour_done", "1"); } catch {}
+              onContinueAsGuest();
+            }}
+            className={`ss-press min-h-[48px] rounded-2xl border-2 border-[#0d9488] bg-white px-6 text-base font-black text-[#0f766e] hover:bg-[#f0fdfa] ${FOCUS}`}
+          >
+            Học thử ngay, không cần đăng nhập
+          </button>
+        )}
       </main>
       ) : who === "parent" ? (
       <main className="relative z-10 mx-auto flex w-full max-w-md flex-1 items-center justify-center px-3 py-4 sm:px-4 sm:py-6">

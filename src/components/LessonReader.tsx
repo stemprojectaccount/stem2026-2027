@@ -2003,25 +2003,8 @@ export default function LessonReader({
               <span>~{readingTimeMinutes} phút đọc</span>
             </span>
 
-            {/* Main Content Share QR, AI Summary, TTS Play, Copy to Clipboard & Quick Dark Reader Button Group */}
+            {/* AI Summary, TTS Play and Copy (Share QR and dark reading live once, in the header toolbar above; duplicates removed 2026-12-10) */}
             <div className="reader-toolbar-actions ml-auto flex flex-wrap items-center gap-1.5">
-              <button
-                type="button"
-                onClick={handleToggleSharePopover}
-                aria-expanded={sharePopoverState.open}
-                aria-label="Mở bảng chia sẻ liên kết và mã QR bài học"
-                title="Chia sẻ bài học qua liên kết hoặc quét mã QR để mở ngay trên điện thoại"
-                className={`min-h-[34px] px-3 py-1.5 rounded-xl text-xs font-extrabold inline-flex items-center gap-1.5 border transition-all cursor-pointer ${
-                  sharePopoverState.open
-                    ? "bg-sky-600 hover:bg-sky-700 text-white border-sky-700 shadow-xs"
-                    : isDarkReader
-                    ? "bg-sky-500/20 hover:bg-sky-500/30 text-sky-200 border-sky-400/50"
-                    : "bg-sky-100/95 hover:bg-sky-200 text-sky-950 border-sky-300/90 shadow-2xs"
-                }`}
-              >
-                <QrCode className="w-3.5 h-3.5" />
-                <span>Chia sẻ QR</span>
-              </button>
               <button
                 type="button"
                 onClick={() => handleToggleAISummary(false)}
@@ -2090,30 +2073,6 @@ export default function LessonReader({
                   <>
                     <Volume2 className="w-3.5 h-3.5" />
                     <span>Đọc bài học</span>
-                  </>
-                )}
-              </button>
-              <button
-                type="button"
-                onClick={handleToggleDarkReader}
-                aria-pressed={isDarkReader}
-                aria-label={isDarkReader ? "Chuyển thẻ đọc sang nền sáng" : "Chuyển thẻ đọc sang giao diện đọc tối"}
-                title="Đảo ngược màu nền và chữ trong thẻ đọc bài học"
-                className={`min-h-[34px] px-2.5 py-1.5 rounded-xl text-xs font-extrabold inline-flex items-center gap-1.5 border transition-all cursor-pointer ${
-                  isDarkReader
-                    ? "bg-amber-400/15 hover:bg-amber-400/25 text-amber-300 border-amber-400/50"
-                    : "bg-sky-100/90 hover:bg-sky-200 text-sky-950 border-sky-300/80"
-                }`}
-              >
-                {isDarkReader ? (
-                  <>
-                    <Sun className="w-3.5 h-3.5 text-amber-300" />
-                    <span>Đọc sáng</span>
-                  </>
-                ) : (
-                  <>
-                    <Moon className="w-3.5 h-3.5 text-sky-800" />
-                    <span>Giao diện đọc tối</span>
                   </>
                 )}
               </button>

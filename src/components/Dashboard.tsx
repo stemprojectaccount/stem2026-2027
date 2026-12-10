@@ -243,16 +243,9 @@ export default function Dashboard({
     } catch {}
   };
 
+  // Real minutes only: a new student starts at 0 (sample minutes used to show "255 phút" to someone who never studied, 2026-12-10)
   const [studyMinutesByDate, setStudyMinutesByDate] = useState<Record<string, number>>(() => {
-    const today = new Date();
-    const baselineTime = [25, 45, 30, 60, 40, 20, 35];
     const seeded: Record<string, number> = {};
-    for (let i = 6; i >= 0; i--) {
-      const d = new Date(today);
-      d.setDate(today.getDate() - i);
-      const isoKey = d.toISOString().split("T")[0];
-      seeded[isoKey] = baselineTime[6 - i];
-    }
     try {
       const raw = localStorage.getItem("smart_study_weekly_minutes_v1");
       if (raw) {
@@ -434,8 +427,6 @@ export default function Dashboard({
   const weeklyStudyDailyData = useMemo(() => {
     const data = [];
     const today = new Date();
-    const baselineLessons = [1, 2, 1, 3, 2, 1, 2];
-    const baselineTime = [25, 45, 30, 60, 40, 20, 35];
     const shortWeekdays = ["CN", "T2", "T3", "T4", "T5", "T6", "T7"];
     const fullWeekdays = ["Chủ Nhật", "Thứ 2", "Thứ 3", "Thứ 4", "Thứ 5", "Thứ 6", "Thứ 7"];
 
@@ -447,7 +438,7 @@ export default function Dashboard({
       const shortDay = shortWeekdays[d.getDay()];
       const fullDay = fullWeekdays[d.getDay()];
       const isToday = i === 0;
-      const minutes = studyMinutesByDate[isoKey] ?? baselineTime[6 - i];
+      const minutes = studyMinutesByDate[isoKey] ?? 0;
       const metTarget = minutes >= dailyStudyTargetMins;
 
       data.push({
@@ -457,7 +448,7 @@ export default function Dashboard({
         fullDateLabel: `${fullDay}, ngày ${dateStr}`,
         minutes,
         "Thời gian học (phút)": minutes,
-        "Bài hoàn thành": baselineLessons[6 - i],
+        "Bài hoàn thành": 0, // completions are not logged per day
         targetMinutes: dailyStudyTargetMins,
         isToday,
         metTarget
@@ -484,12 +475,26 @@ export default function Dashboard({
     };
   }, [weeklyStudyDailyData, dailyStudyTargetMins]);
 
+  // Past weeks are summed from the real per-day minutes (they used to be fixed sample numbers)
   const getWeeklyData = () => {
+    const weekMinutes = (weeksAgo: number) => {
+      let total = 0;
+      for (let i = 0; i < 7; i++) {
+        const d = new Date();
+        d.setDate(d.getDate() - weeksAgo * 7 - i);
+        total += studyMinutesByDate[d.toISOString().split("T")[0]] ?? 0;
+      }
+      return total;
+    };
+    const past = (weeksAgo: number, name: string, shortLabel: string) => {
+      const minutes = weekMinutes(weeksAgo);
+      return { name, shortLabel, fullDateLabel: name, "Bài hoàn thành": 0, "Thời gian học (phút)": minutes, minutes, isToday: false, metTarget: minutes >= dailyStudyTargetMins * 5 };
+    };
     return [
-      { name: "4 tuần trước", shortLabel: "Tuần -3", fullDateLabel: "4 tuần trước", "Bài hoàn thành": 5, "Thời gian học (phút)": 165, minutes: 165, isToday: false, metTarget: true },
-      { name: "3 tuần trước", shortLabel: "Tuần -2", fullDateLabel: "3 tuần trước", "Bài hoàn thành": 7, "Thời gian học (phút)": 210, minutes: 210, isToday: false, metTarget: true },
-      { name: "2 tuần trước", shortLabel: "Tuần -1", fullDateLabel: "2 tuần trước", "Bài hoàn thành": 6, "Thời gian học (phút)": 185, minutes: 185, isToday: false, metTarget: true },
-      { name: "Tuần này", shortLabel: "Tuần này", fullDateLabel: "7 ngày gần nhất", "Bài hoàn thành": completedLessonsCount || 4, "Thời gian học (phút)": weeklyProgressSummary.totalMinutes, minutes: weeklyProgressSummary.totalMinutes, isToday: true, metTarget: weeklyProgressSummary.totalMinutes >= dailyStudyTargetMins * 5 },
+      past(3, "4 tuần trước", "Tuần -3"),
+      past(2, "3 tuần trước", "Tuần -2"),
+      past(1, "2 tuần trước", "Tuần -1"),
+      { name: "Tuần này", shortLabel: "Tuần này", fullDateLabel: "7 ngày gần nhất", "Bài hoàn thành": completedLessonsCount, "Thời gian học (phút)": weeklyProgressSummary.totalMinutes, minutes: weeklyProgressSummary.totalMinutes, isToday: true, metTarget: weeklyProgressSummary.totalMinutes >= dailyStudyTargetMins * 5 },
     ];
   };
 
@@ -761,13 +766,13 @@ export default function Dashboard({
               <div className="flex items-center justify-between text-xs">
                 <span className="font-semibold text-slate-600">Tiến độ hoàn thành bài học</span>
                 <span className="font-mono font-bold text-slate-700 tabular-nums">
-                  {currentActiveLesson?.completed ? "100%" : "65% hoàn thành"}
+                  {currentActiveLesson?.completed ? "100%" : "Chưa hoàn thành"}
                 </span>
               </div>
               <div className="w-full bg-slate-100 h-2.5 rounded-full overflow-hidden">
                 <div
                   className="h-full rounded-full bg-[linear-gradient(90deg,#0f766e,#0d9488)] transition-all duration-300"
-                  style={{ width: currentActiveLesson?.completed ? "100%" : "65%" }}
+                  style={{ width: currentActiveLesson?.completed ? "100%" : "0%" }}
                 />
               </div>
               <div className="reveal-on-hover pt-1 flex flex-wrap items-center gap-x-3 gap-y-1 text-[11px] text-slate-600">
@@ -1259,6 +1264,12 @@ export default function Dashboard({
                 </div>
               </div>
             </div>
+
+            {weeklyProgressSummary.totalMinutes === 0 && (
+              <p className="rounded-xl border border-dashed border-[#b2ebe2] bg-[#f0fdfa] px-3 py-2 text-sm text-[#0f766e]">
+                Chưa có dữ liệu học tuần này. Học một bài hoặc bật đồng hồ tập trung, thời gian sẽ được ghi lại ở đây.
+              </p>
+            )}
 
             {/* Consistency Summary Strip */}
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5 pt-1">
