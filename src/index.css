@@ -2945,7 +2945,7 @@ html.ss-dark .ss-bottom-nav .ss-tab[aria-current="page"] { background: #0f766e; 
 @media (hover: hover) and (pointer: fine) {
   html:not(.ss-effects-off):not(.ss-reduce-motion-chon) .ss-spot { transition: scale 0.2s ease, box-shadow 0.2s ease, translate 0.3s var(--ux-ease), filter 0.3s var(--ux-ease); }
   html:not(.ss-effects-off):not(.ss-reduce-motion-chon) .ss-spot:is(:hover, :focus-visible) { position: relative; z-index: 25; scale: 1.06; }
-  html:not(.ss-effects-off):not(.ss-reduce-motion-chon) .ss-spot.ss-lift:is(:hover, :focus-within) { scale: 1.04; }
+  html:not(.ss-effects-off):not(.ss-reduce-motion-chon) .ss-spot.ss-lift:is(:hover, :focus-within) { position: relative; z-index: 25; scale: 1.04; } /* keyboard focus lifts above neighbours too (Antigravity, 2026-12-10) */
   html:not(.ss-effects-off):not(.ss-reduce-motion-chon) .ss-spot:hover { box-shadow: var(--tw-shadow, 0 0 #0000), 0 22px 40px -14px rgb(4 20 18 / 0.55); }
   html:not(.ss-effects-off):not(.ss-reduce-motion-chon) #app_root:has(.ss-spot:hover) #spotlight_page_dimmer {
     opacity: 1; background-color: rgb(4 20 18 / 0.35); -webkit-backdrop-filter: blur(1.5px); backdrop-filter: blur(1.5px); transition-delay: 0.12s;

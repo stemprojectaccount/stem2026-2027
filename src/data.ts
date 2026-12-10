@@ -1,4 +1,5 @@
 import { Lesson, Question, MagicCard, FusionRecipe } from "./types";
+import { LIBRARY_LESSONS } from "./data/libraryLessons";
 
 export const SAMPLE_LESSONS: Lesson[] = [
   {
@@ -236,7 +237,9 @@ Khi hơi nước bốc lên cao gặp nhiệt độ thấp:
 ## Đặc trưng môi trường
 * Khí hậu nóng ẩm quanh năm, mưa nhiều.
 * Rừng rậm rạp nhiều tầng tán lá, hệ sinh thái động thực vật phong phú nhất hành tinh.`
-  }
+  },
+  // One Học kì 1 lesson for every subject × grade that had none (src/data/libraryLessons.ts, 2026-12-10)
+  ...LIBRARY_LESSONS
 ];
 
 export const SAMPLE_QUIZ: Question[] = [
