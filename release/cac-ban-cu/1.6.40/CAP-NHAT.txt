@@ -1,3 +1,0 @@
-SmartStudy 1.6.40
-
-Chế độ hỗ trợ tối giản: chọn Khó nghe hoặc Khó vận động, chỉ bật hỗ trợ cho phần đó; menu gọn còn các mục học chính; tạo bài học chỉ chọn khối, bỏ chọn bộ sách.

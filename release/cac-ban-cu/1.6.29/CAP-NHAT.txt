@@ -1,3 +1,0 @@
-SmartStudy 1.6.29
-
-Giọng nói nhận chính xác hơn: thêm bộ nhận theo danh sách từ nên gọi “Này/Hello SmartStudy” và ra lệnh không còn bị dịch lung tung; không bấm nhầm nút khi nghe cụt; chỉ báo lỗi micro khi micro thật sự không có tiếng.

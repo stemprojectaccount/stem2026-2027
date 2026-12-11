@@ -1,3 +1,0 @@
-SmartStudy 1.6.33
-
-Giao diện mới theo bảng màu 3 “Thân thiện & Dễ chịu”: xanh Teal cho menu và nút, vàng nắng làm điểm nhấn, nền bạc hà dịu mắt; màn hình chọn chế độ làm lại theo thiết kế của nhóm.

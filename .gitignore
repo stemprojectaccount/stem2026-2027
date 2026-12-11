@@ -18,3 +18,18 @@ android/.gradle/
 *.aab
 *firebase-adminsdk*.json
 api-keys/
+
+# Ban web cho AI Studio o nhanh web; tai lieu nang o repo smartstudy-private
+ai-studio-source/
+.aistudio/
+release/
+ke-hoach/**/*.pdf
+ke-hoach/**/*.docx
+ke-hoach/**/*.jpg
+ke-hoach/**/*.jpeg
+ke-hoach/**/*.png
+ke-hoach/**/*.webp
+ke-hoach/**/*.html
+ke-hoach/**/*.json
+ke-hoach/**/*.tsx
+ke-hoach/**/*.ts

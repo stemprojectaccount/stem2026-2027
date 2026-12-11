@@ -1,3 +1,0 @@
-SmartStudy 1.6.27
-
-Trợ lý giọng nói: bấm nút micro để nói ngay không cần gọi tên, hiện chữ máy đang nghe được, báo khi micro không thu được tiếng; nút micro tròn gọn trên điện thoại; sửa thẻ chọn chế độ bị méo trên bản máy tính.
