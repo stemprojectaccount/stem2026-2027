@@ -61,6 +61,7 @@ import VoiceControl, { ASK_AI_EVENT } from './components/support/VoiceControl';
 import HandSignControl from './components/support/HandSignControl';
 import { levelFromXp } from "./lib/levels";
 import { cleanTitle } from "./lib/cleanTitle";
+import { findExistingLesson, offlineLessonContent } from "./lib/lessonFinder";
 import { signalFeedback } from './lib/support/feedback';
 import { getSupportProfile, prefersLessMotion, useSupportMode } from './lib/support/profile';
 import { OPEN_DICTIONARY_EVENT } from './features/dictionary/quickLookupPrefs';
@@ -1166,6 +1167,15 @@ export default function App() {
     curriculum: string;
     topicDescription: string;
   }) => {
+    // The library already has this topic (e.g. "7 hằng đẳng thức" → "Bảy hằng đẳng thức đáng nhớ"): open it
+    // (students often type the topic into the subject box and leave "Chủ đề" empty)
+    const existing = findExistingLesson(formData.topicDescription.trim() || formData.bookName, lessons);
+    if (existing) {
+      setSelectedLesson(existing);
+      setActiveTab("review");
+      triggerSuccessMessage(`Thư viện đã có bài “${existing.title}”, mở bài này cho bạn.`);
+      return;
+    }
     setGeneratingLesson(true);
     setErrorMessage(null);
     try {
@@ -1210,15 +1220,16 @@ export default function App() {
       setActiveTab("review"); // switch tab to reader
       triggerSuccessMessage("AI đã tạo bài học thành công! Nhận ngay +50 XP!");
     } catch (err: any) {
-      console.warn("Generating with simulated data since API key might be missing:", err.message);
-      
-      // Fallback: Generate mock data so the student experience never breaks!
-      const simulatedTitle = formData.topicDescription 
-        ? `Bài nháp: ${formData.topicDescription}`
-        : `Bài nháp: ${formData.bookName}`;
+      console.warn("AI lesson unavailable, using on-device knowledge:", err.message);
+      const topicText = formData.topicDescription || formData.bookName;
 
-      // Không bịa kiến thức khi AI lỗi: chỉ đưa khung để bạn tự ghi, nói rõ đây là bản nháp.
-      const simulatedContent = `# Bài nháp: ${formData.topicDescription || formData.bookName}
+      // AI unavailable: write the lesson from what the device knows (textbook facts, formula book, sample
+      // lessons) so the student gets real content; only an unknown topic falls back to the empty frame.
+      const offline = offlineLessonContent(topicText);
+      const simulatedTitle = offline ? cleanTitle(`Bài học: ${topicText}`) : `Bài nháp: ${topicText}`;
+
+      // Không bịa kiến thức khi AI lỗi: chủ đề máy chưa biết thì chỉ đưa khung để bạn tự ghi, nói rõ đây là bản nháp.
+      const simulatedContent = offline ?? `# Bài nháp: ${formData.topicDescription || formData.bookName}
 
 > Chưa tạo được bài tự động (mất mạng hoặc AI đang bận). Bạn có thể tự ghi theo khung dưới đây, hoặc thử tạo lại sau.
 
@@ -1254,7 +1265,8 @@ export default function App() {
 
       const updatedLessons = [newLesson, ...lessons];
       setLessons(updatedLessons);
-      localStorage.setItem("smart_study_lessons", JSON.stringify(updatedLessons));
+      // same key as every other lesson save (the old "smart_study_lessons" key was never read back)
+      localStorage.setItem("smart_study_lessons_v2", JSON.stringify(updatedLessons));
 
       // Progress daily quest
       progressQuest("create_lesson", 1);
@@ -1265,7 +1277,11 @@ export default function App() {
 
       setSelectedLesson(newLesson);
       setActiveTab("review");
-      triggerSuccessMessage("Chế độ mô phỏng: Biên soạn thành công bài học mẫu mới! Nhận +40 XP!");
+      triggerSuccessMessage(
+        offline
+          ? "AI chưa sẵn sàng, SmartStudy soạn bài từ kho kiến thức trên máy. Nhận +40 XP!"
+          : "Máy chưa có kiến thức về chủ đề này và AI chưa sẵn sàng: đã tạo khung để bạn tự ghi.",
+      );
     } finally {
       setGeneratingLesson(false);
     }
@@ -1841,21 +1857,21 @@ export default function App() {
     review: { title: "Thư viện Bài học", subtitle: "Sách giáo khoa và ghi chú" },
     quiz: { title: "Luyện đề Trắc nghiệm", subtitle: "Kiểm tra theo chủ đề bài học" },
     flashcards: { title: "Flashcard", subtitle: "Thẻ nhớ ôn tập ngắt quãng" },
-    pk: { title: "Đấu trường", subtitle: "Thi đấu phản xạ kiến thức" },
-    podcast: { title: "Podcast Học tập", subtitle: "Đối thoại bài giảng Minh và Lan" },
-    shop: { title: "Cửa hàng Đổi quà", subtitle: "Vật phẩm và trang phục linh thú" },
+    pk: { title: "Đấu trường PK", subtitle: "Thi trả lời câu hỏi với Boss và bot" },
+    podcast: { title: "Podcast", subtitle: "Nghe bài học và xem lời thoại" },
+    shop: { title: "Cửa hàng", subtitle: "Linh thú, trang phục và vật phẩm" },
     "knowledge-map": { title: "Bản đồ Tri thức", subtitle: "Sơ đồ cây kiến thức trực quan" },
     learn: { title: "Tự học và Ghi chú AI", subtitle: "Soạn bài giảng thông minh" },
     reading: { title: "Đọc hiểu Ngữ liệu", subtitle: "Luyện kỹ năng đọc hiểu" },
     essay: { title: "Luyện Tự luận AI", subtitle: "Chấm chữa bài tự luận chi tiết" },
-    leaderboard: { title: "Bảng vàng Danh dự", subtitle: "Xếp hạng thành tích học tập" },
+    leaderboard: { title: "Bảng vàng", subtitle: "So điểm XP với Boss và bot" },
     "parent-teacher": { title: "Góc Phụ huynh và Thầy cô", subtitle: "Theo dõi và giao bài tập" },
-    games: { title: "Khu vực Game và Sandbox", subtitle: "Các thư mục trò chơi và chế độ test" },
+    games: { title: "Trò chơi học tập", subtitle: "Tìm trò chơi theo tên hoặc chủ đề" },
     profile: { title: "Hồ sơ cá nhân", subtitle: "Tài khoản, linh thú và cấp độ" },
     "download-app": { title: "Tải app về máy", subtitle: "Android, iPhone và Windows" },
     geomath: { title: "Vẽ hình nháp", subtitle: "Bảng vẽ hình học để nháp bài Toán" },
     tools: { title: "Hộp công cụ", subtitle: "Công cụ nhỏ hỗ trợ học tập hằng ngày" },
-    "study-lock": { title: "Khoá học tập", subtitle: "Học trước, chơi sau" },
+    "study-lock": { title: "Khóa học tập", subtitle: "Giới hạn theo thiết bị" },
     dictionary: { title: "Tra từ và Dịch", subtitle: "Từ điển Anh–Việt, phát âm, dịch câu" }
   };
 
@@ -1935,13 +1951,11 @@ export default function App() {
       steps: [
         { title: "Kiểm tra Nhiệm vụ hằng ngày", detail: "Hoàn thành các mục tiêu đọc bài, làm đề trắc nghiệm hoặc ôn thẻ nhớ để nhận thưởng XP và Xu trí tuệ." },
         { title: "Xem Gợi ý ôn tập thông minh", detail: "Hệ thống tự động phân tích kết quả làm bài để đề xuất các chuyên đề bạn còn yếu cần ôn lại ngay." },
-        { title: "Tiếp tục bài học đang dở", detail: "Nhấn vào thẻ bài học gần nhất hoặc nút 'History' trên thanh công cụ để quay lại đúng nội dung vừa xem." }
+        { title: "Quay lại bài đã mở", detail: "Chọn một bài trong mục gần đây hoặc tìm lại theo tên trong Thư viện." }
       ],
       shortcuts: [
-        { keyCombo: "Hover 150ms", label: "Xem chú thích nhanh các nút trên thanh công cụ máy tính" },
-        { keyCombo: "Giữ 300ms", label: "Mở chú thích nút điều hướng trên Điện thoại / iPad" },
-        { keyCombo: "Help", label: "Mở bảng Hướng dẫn và Phím tắt theo ngữ cảnh màn hình" },
-        { keyCombo: "Esc", label: "Đóng nhanh các hộp thoại, Menu hoặc cửa sổ trợ giúp" }
+        { keyCombo: "Trỏ chuột hoặc chạm giữ", label: "Xem chú thích trên nút có hỗ trợ" },
+        { keyCombo: "Esc", label: "Đóng bảng hướng dẫn" }
       ],
       proTip: "Duy trì chuỗi ngày học (Streak) liên tục mỗi ngày để nhân đôi tốc độ tích lũy XP và mở khóa cấp độ Linh thú mới!",
       quickActions: [
@@ -1956,11 +1970,10 @@ export default function App() {
       steps: [
         { title: "Lọc bài học theo Môn và Khối lớp", detail: "Sử dụng thanh bộ lọc hoặc ô tìm kiếm để tìm nhanh bài giảng theo chương trình SGK của bạn." },
         { title: "Đọc bài và Ghi chú trực tiếp", detail: "Nhấn vào một bài học để mở trình đọc chi tiết, xem sơ đồ tóm tắt và lưu lại ghi chú quan trọng." },
-        { title: "Luyện tập ngay sau khi đọc", detail: "Từ trong bài học, nhấn nút làm Trắc nghiệm hoặc mở Flashcard để khắc sâu kiến thức vừa đọc." }
+        { title: "Dùng thanh công cụ của bài đọc", detail: "Chọn Nghe bài để nghe thành tiếng. Mở menu ⋯ để xuất PDF, chia sẻ mã QR hoặc sao chép." }
       ],
       shortcuts: [
-        { keyCombo: "Share", label: "Tạo và sao chép liên kết chia sẻ nhanh bài học đang mở" },
-        { keyCombo: "History", label: "Chuyển nhanh giữa 5 bài học và mục vừa truy cập gần đây" },
+        { keyCombo: "⋯ → Chia sẻ QR", label: "Hiện mã QR của bài đang mở" },
         { keyCombo: "Esc", label: "Thoát hộp thoại hoặc đóng bảng tra cứu nhanh" }
       ],
       proTip: "Sau khi đọc xong lý thuyết một bài, hãy bấm tạo đề trắc nghiệm ngay để ghi nhớ lâu hơn gấp 3 lần!",
@@ -1997,7 +2010,7 @@ export default function App() {
       steps: [
         { title: "Đọc câu hỏi ở mặt trước thẻ", detail: "Tự nhẩm câu trả lời hoặc công thức trong đầu trước khi chạm vào thẻ để lật mặt sau." },
         { title: "Chạm để lật thẻ đối chiếu đáp án", detail: "Kiểm tra đáp án chính xác kèm ví dụ minh họa ngắn gọn ở mặt sau của thẻ." },
-        { title: "Đánh dấu mức độ ghi nhớ", detail: "Phân loại thẻ 'Đã thuộc' hoặc 'Cần ôn lại' để hệ thống ưu tiên nhắc lại các thẻ khó." }
+        { title: "Đánh giá mức độ nhớ", detail: "Sau khi lật thẻ, chọn mức độ bạn nhớ. Ứng dụng dùng lựa chọn đó để tính lần ôn tiếp theo." }
       ],
       shortcuts: [
         { keyCombo: "Click / Chạm", label: "Lật mặt trước / mặt sau của thẻ nhớ Flashcard" },
@@ -2038,19 +2051,19 @@ export default function App() {
       summary: "Biến kiến thức sách giáo khoa khô khan thành cuộc trò chuyện thú vị giữa hai nhân vật Minh và Lan, có thể vừa nghe vừa xem phụ đề.",
       steps: [
         { title: "Chọn tập Podcast theo chủ đề bài học", detail: "Duyệt danh sách các tập phát sóng phù hợp với môn học và bài giảng bạn quan tâm." },
-        { title: "Điều khiển phát/tạm dừng và theo dõi lời thoại", detail: "Bấm Play để nghe đối thoại, theo dõi nội dung văn bản đồng bộ và ghi nhớ ý chính." },
+        { title: "Nghe và xem lời thoại", detail: "Phát hoặc tạm dừng tập đang mở. Chọn tốc độ đọc nếu muốn nghe chậm hoặc nhanh hơn." },
         { title: "Nghe thu nhỏ (Mini Player) khi chuyển trang", detail: "Bạn có thể vừa nghe Podcast vừa chuyển sang đọc bài hoặc xem trang khác nhờ trình phát thu nhỏ." }
       ],
       shortcuts: [
-        { keyCombo: "Play / Pause", label: "Phát hoặc tạm dừng nhanh tập Podcast đang mở" },
-        { keyCombo: "Mini Player", label: "Tự động duy trì âm thanh ở góc màn hình khi chuyển sang tab khác" },
+        { keyCombo: "Phát tiếp / Tạm dừng", label: "Điều khiển tập đang mở" },
+        { keyCombo: "Trình phát thu nhỏ", label: "Điều khiển tập khi chuyển sang màn khác" },
         { keyCombo: "Hoàn thành tập", label: "Nhận ngay phần thưởng XP và Xu trí tuệ khi nghe trọn vẹn" },
         { keyCombo: "Esc", label: "Đóng bảng hướng dẫn" }
       ],
       proTip: "Hãy nghe Podcast trước khi đọc bài mới để nắm bức tranh tổng thể, hoặc nghe lại khi thư giãn để ôn bài nhẹ nhàng!",
       quickActions: [
-        { label: "Mở Bài học liên quan", targetTab: "review" },
-        { label: "Làm Trắc nghiệm củng cố", targetTab: "quiz" }
+        { label: "Mở Thư viện", targetTab: "review" },
+        { label: "Mở Luyện đề", targetTab: "quiz" }
       ]
     },
     shop: {
@@ -2058,13 +2071,13 @@ export default function App() {
       subtitle: "Sử dụng Xu trí tuệ tích lũy từ việc học để mua vật phẩm yêu thích",
       summary: "Đổi Xu thưởng lấy trang phục, phụ kiện độc đáo cho Linh thú đồng hành hoặc các vật phẩm hỗ trợ học tập.",
       steps: [
-        { title: "Kiểm tra số dư Xu trí tuệ", detail: "Xem tổng số Xu hiện có ở góc trên bên phải thanh công cụ hoặc ngay đầu trang Cửa hàng." },
+        { title: "Kiểm tra số dư Xu", detail: "Xem số Xu ở đầu trang Cửa hàng trước khi chọn vật phẩm." },
         { title: "Chọn trang phục hoặc vật phẩm", detail: "Duyệt các bộ sưu tập trang phục Linh thú và xem trước hiệu ứng hiển thị." },
-        { title: "Mua và Trang bị ngay", detail: "Nhấn đổi vật phẩm và bấm 'Trang bị' để diện mạo mới xuất hiện trên Avatar khắp hệ thống." }
+        { title: "Mua hoặc đổi trang phục đang mặc", detail: "Trong tab Trang phục, chọn Mua để mua bằng Xu hoặc Mặc để dùng bộ bạn đã sở hữu." }
       ],
       shortcuts: [
-        { keyCombo: "Nút Xu (thanh trên)", label: "Nhấn trực tiếp vào số Xu trên thanh công cụ để mở nhanh Cửa hàng" },
-        { keyCombo: "Trang bị", label: "Áp dụng ngay trang phục đã sở hữu cho Linh thú trên thanh Header" },
+        { keyCombo: "Giải trí → Cửa hàng", label: "Mở Cửa hàng từ menu chính" },
+        { keyCombo: "Mặc", label: "Dùng trang phục đã mua" },
         { keyCombo: "Kiếm thêm Xu", label: "Hoàn thành nhiệm vụ ngày, nghe Podcast hoặc đạt điểm cao Quiz" },
         { keyCombo: "Esc", label: "Đóng cửa sổ hướng dẫn" }
       ],
@@ -2156,16 +2169,16 @@ export default function App() {
     },
     leaderboard: {
       title: "Bảng vàng Danh dự",
-      subtitle: "Vinh danh những học sinh chăm chỉ có điểm XP và thành tích xuất sắc nhất",
-      summary: "Theo dõi thứ hạng của bạn so với bạn bè đồng trang lứa để có thêm động lực chinh phục các cột mốc học tập mới.",
+      subtitle: "So sánh XP của bạn với các đối thủ trong ứng dụng",
+      summary: "Bảng vàng hiện hiển thị tiến độ của bạn cùng các mốc XP của Boss và bot.",
       steps: [
-        { title: "Xem Top 3 dẫn đầu và vị trí của bạn", detail: "Quan sát bảng xếp hạng tổng điểm XP, cấp độ Linh thú và chuỗi ngày học." },
+        { title: "Xem vị trí hiện tại", detail: "So điểm XP của bạn với các mốc của Boss và bot. Chọn khối lớp để thu hẹp danh sách." },
         { title: "Tích lũy thêm XP từ hoạt động học tập", detail: "Đọc bài, giải đề trắc nghiệm, nghe Podcast và chiến thắng Đấu trường PK để tăng hạng." },
         { title: "Cập nhật tên hiển thị và Linh thú đại diện", detail: "Vào mục Hồ sơ cá nhân để chỉnh sửa biệt danh và trang phục xuất hiện trên Bảng vàng." }
       ],
       shortcuts: [
-        { keyCombo: "Nút XP (thanh trên)", label: "Mở nhanh Bảng vàng từ bất kỳ màn hình nào" },
-        { keyCombo: "Đấu trường PK", label: "Cách bứt phá điểm XP nhanh nhất để leo Top" },
+        { keyCombo: "Luyện tập → Bảng vàng", label: "Mở Bảng vàng từ menu chính" },
+        { keyCombo: "Tìm đối thủ", label: "Lọc theo tên Boss, bot hoặc mã khối" },
         { keyCombo: "Esc", label: "Đóng cửa sổ hướng dẫn" }
       ],
       proTip: "Mỗi bài kiểm tra đạt điểm tuyệt đối 100% đều mang lại lượng XP thưởng lớn giúp bạn thăng hạng nhanh chóng!",
@@ -2201,38 +2214,96 @@ export default function App() {
       steps: [
         { title: "Cập nhật Tên hiển thị và Khối lớp", detail: "Chọn đúng khối lớp để hệ thống gợi ý bài giảng và đề thi phù hợp nhất với bạn." },
         { title: "Theo dõi tiến hóa Linh thú", detail: "Khi tích lũy đủ XP và lên cấp (Level), Linh thú đồng hành sẽ tiến hóa sang hình thái mới rực rỡ hơn." },
-        { title: "Đồng bộ tài khoản Google", detail: "Đăng nhập để lưu trữ toàn bộ điểm số, bài học và vật phẩm an toàn trên mọi thiết bị." }
+        { title: "Đồng bộ tiến độ", detail: "Đăng nhập Google để đồng bộ với tài khoản. Kiểm tra trạng thái trong Hồ sơ." }
       ],
       shortcuts: [
-        { keyCombo: "Avatar Header", label: "Nhấn vào góc phải thanh công cụ để mở nhanh Hồ sơ cá nhân" },
-        { keyCombo: "Đổi trang phục", label: "Mở Cửa hàng Đổi quà để mua và trang bị phụ kiện mới" },
+        { keyCombo: "Ảnh đại diện", label: "Chọn ảnh đại diện trên thanh điều hướng để mở Hồ sơ" },
+        { keyCombo: "Bạn đồng hành", label: "Chọn Cá voi hoặc Linh thú của em để xem trước" },
         { keyCombo: "Esc", label: "Đóng cửa sổ hướng dẫn" }
       ],
-      proTip: "Hãy đăng nhập tài khoản để không bao giờ bị mất chuỗi ngày học (Streak) và bộ sưu tập Linh thú khi đổi máy!",
+      proTip: "Trước khi đổi máy, kiểm tra lần đồng bộ gần nhất trong Hồ sơ.",
       quickActions: [
         { label: "Vào Cửa hàng Đổi quà", targetTab: "shop" },
         { label: "Xem Bảng vàng Danh dự", targetTab: "leaderboard" }
       ]
     },
     games: {
-      title: "Khu vực Trò chơi và Thư mục Sandbox",
-      subtitle: "Hệ thống thư mục game học tập và môi trường kiểm thử trò chơi mới",
-      summary: "Nơi duyệt các thư mục trò chơi theo chủ đề, tạo thư mục game mới và bật Chế độ Test để kiểm tra điểm số, kỷ lục và phần thưởng.",
+      title: "Trò chơi học tập",
+      subtitle: "Tìm trò chơi theo tên hoặc chủ đề",
+      summary: "Chọn trò chơi để luyện tính nhẩm, từ vựng, lịch sử hoặc phản xạ.",
       steps: [
-        { title: "Chọn thư mục trò chơi", detail: "Duyệt theo thư mục Toán học, Thuật ngữ, Trí nhớ hoặc Thư mục Sandbox đang thử nghiệm." },
-        { title: "Chơi ngay hoặc bật Chế độ Test", detail: "Nhấn 'Chơi ngay' để trải nghiệm chuẩn hoặc 'Chế độ Test' để mở thanh công cụ Debug và nhật ký sự kiện." },
-        { title: "Tạo thư mục và bản nháp game mới", detail: "Sử dụng nút Tạo thư mục mới hoặc Thêm Game Test mới để mở rộng dần kho trò chơi của dự án." }
+        { title: "Tìm trò chơi", detail: "Nhập tên hoặc chủ đề vào ô Tìm trò chơi. Chọn nhóm hoặc dùng Tất cả để xem lại toàn bộ danh sách." },
+        { title: "Mở trò chơi", detail: "Chọn Chơi ngay trên thẻ trò chơi và đọc luật hiển thị trong trò đó." }
       ],
       shortcuts: [
-        { keyCombo: "Chế độ Test", label: "Bật bảng điều khiển kiểm thử và xem log sự kiện trực tiếp" },
-        { keyCombo: "Cấu trúc code", label: "Xem hướng dẫn thêm thư mục mới trong /src/games/" },
+        { keyCombo: "Giải trí → Trò chơi", label: "Mở kho trò chơi từ menu chính" },
         { keyCombo: "Esc", label: "Đóng bảng hướng dẫn" }
       ],
-      proTip: "Khi phát triển game mới, hãy nhân bản thư mục /src/games/sandbox-template/ và khai báo trong registry.ts để có sẵn kết nối XP và Xu!",
+      proTip: "Nếu kết quả tìm kiếm trống, thử tên ngắn hơn hoặc chọn Tất cả.",
       quickActions: [
         { label: "Vào Đấu trường PK", targetTab: "pk" },
-        { label: "Cửa hàng Đổi quà", targetTab: "shop" }
+        { label: "Cửa hàng", targetTab: "shop" }
       ]
+    },
+    tools: {
+      title: "Hộp công cụ học tập",
+      subtitle: "Chọn một công cụ cho việc bạn đang làm",
+      summary: "Tìm công cụ đổi đơn vị, tính điểm, vẽ hình và các tiện ích học tập khác.",
+      steps: [
+        { title: "Tìm công cụ", detail: "Nhập tên hoặc chọn nhóm phù hợp." },
+        { title: "Mở công cụ để xem cách dùng", detail: "Nhập dữ liệu theo nhãn từng ô. Công cụ có AI có thể cần kết nối mạng." }
+      ],
+      shortcuts: [{ keyCombo: "Công cụ → Hộp công cụ", label: "Mở danh sách tiện ích từ menu chính" }],
+      proTip: "Dùng Đổi đơn vị khi cần đưa các số về cùng đơn vị trước khi tính.",
+      quickActions: [{ label: "Mở Vẽ hình nháp", targetTab: "geomath" }, { label: "Mở Tra từ và dịch", targetTab: "dictionary" }]
+    },
+    dictionary: {
+      title: "Tra từ và dịch",
+      subtitle: "Tra từ, nghe phát âm hoặc dịch đoạn ngắn",
+      summary: "Nhập một từ để tra nghĩa hoặc nhập cả câu để dịch.",
+      steps: [
+        { title: "Nhập nội dung và chọn chiều dịch", detail: "Chọn ngôn ngữ nguồn và đích theo nội dung bạn nhập." },
+        { title: "Chọn Tra từ hoặc Dịch", detail: "Ứng dụng đổi nút theo nội dung ô nhập. Khi ngoại tuyến, vẫn có thể tra từ trong bộ từ điển trên máy." }
+      ],
+      shortcuts: [{ keyCombo: "Công cụ → Tra từ và dịch", label: "Mở từ điển từ menu chính" }],
+      proTip: "Nếu không thấy từ cần tra, thử dạng gốc của từ hoặc kiểm tra chiều ngôn ngữ.",
+      quickActions: [{ label: "Mở Flashcard", targetTab: "flashcards" }]
+    },
+    geomath: {
+      title: "Vẽ hình nháp",
+      subtitle: "Dựng hình hình học trên bảng vẽ",
+      summary: "Chọn công cụ vẽ điểm, đoạn thẳng hoặc các hình cơ bản. Bạn cũng có thể nhập đề bài để dựng hình.",
+      steps: [
+        { title: "Chọn công cụ vẽ", detail: "Chạm hoặc nhấn trên bảng theo hướng dẫn của công cụ đang chọn." },
+        { title: "Dựng hình từ đề bài", detail: "Dùng Vẽ từ đề bài để thay hình hiện tại bằng hình dựng từ đề. Có thể dùng Hoàn tác để trở về hình trước đó." }
+      ],
+      shortcuts: [{ keyCombo: "Ctrl+Z", label: "Hoàn tác thao tác vẽ gần nhất" }],
+      proTip: "Dùng bảng vẽ để kiểm tra vị trí các điểm trước khi viết lời giải.",
+      quickActions: [{ label: "Về Hộp công cụ", targetTab: "tools" }]
+    },
+    "study-lock": {
+      title: "Khóa học tập",
+      subtitle: "Thiết lập giới hạn phù hợp với từng thiết bị",
+      summary: "Xem hướng dẫn trên web. Dùng ứng dụng Android hoặc Windows để cấu hình khóa của thiết bị.",
+      steps: [
+        { title: "Xem phần thiết bị đang dùng", detail: "Các tùy chọn có thể khác giữa web, Windows và Android." },
+        { title: "Mở bản ứng dụng để thiết lập", detail: "Trong bản cài đặt, làm theo hướng dẫn cấp quyền và đặt mã PIN phụ huynh trước khi bật khóa." }
+      ],
+      shortcuts: [{ keyCombo: "Phụ huynh → Khóa học tập", label: "Mở phần hướng dẫn và thiết lập" }],
+      proTip: "Trên iPhone, đặt giới hạn trong mục Thời gian sử dụng của iOS.",
+      quickActions: [{ label: "Xem trang tải ứng dụng", targetTab: "download-app" }]
+    },
+    "download-app": {
+      title: "Tải app về máy",
+      subtitle: "Chọn cách cài đặt theo thiết bị",
+      summary: "Trang này có liên kết tải cho Android, Windows và hướng dẫn mở từ màn hình chính trên iPhone.",
+      steps: [
+        { title: "Chọn đúng thiết bị", detail: "Dùng mục Android hoặc Windows tương ứng với hệ điều hành của bạn." },
+        { title: "Thêm SmartStudy trên iPhone", detail: "Làm theo hướng dẫn Thêm vào màn hình chính trong Safari ở mục iPhone." }
+      ],
+      shortcuts: [],
+      proTip: "Kiểm tra tên thiết bị và phiên bản hệ điều hành trước khi tải.",
+      quickActions: [{ label: "Về Trang chủ", targetTab: "dashboard" }]
     }
   };
 
@@ -3269,9 +3340,9 @@ export default function App() {
   // Danh sách các mục phụ trong Menu mở rộng
   const secondaryToolbarMap: Record<string, { label: string; shortcut: string; icon: any }> = {
     quiz: { label: "Luyện đề", shortcut: "Alt+3", icon: Trophy },
-    pk: { label: "Đấu trường", shortcut: "Alt+5", icon: Zap },
-    shop: { label: "Đổi quà", shortcut: "Alt+7", icon: ShoppingBag },
-    games: { label: "Khu vực Game", shortcut: "Game", icon: Gamepad2 },
+    pk: { label: "Đấu trường PK", shortcut: "Alt+5", icon: Zap },
+    shop: { label: "Cửa hàng", shortcut: "Alt+7", icon: ShoppingBag },
+    games: { label: "Trò chơi", shortcut: "Game", icon: Gamepad2 },
     leaderboard: { label: "Bảng vàng", shortcut: "XP", icon: Trophy },
     "parent-teacher": { label: "Phụ huynh", shortcut: "Menu", icon: GraduationCap }
   };
@@ -3281,7 +3352,7 @@ export default function App() {
   useEffect(() => {
     const names: Record<string, string> = {
       dashboard: "Trang chủ", review: "Bài học", "knowledge-map": "Sơ đồ tri thức", quiz: "Luyện đề", flashcards: "Flashcard",
-      pk: "Đấu trường", leaderboard: "Bảng vàng", podcast: "Podcast", shop: "Đổi quà", games: "Trò chơi", dictionary: "Tra từ và Dịch",
+      pk: "Đấu trường PK", leaderboard: "Bảng vàng", podcast: "Podcast", shop: "Cửa hàng", games: "Trò chơi", dictionary: "Tra từ và dịch",
       geomath: "Vẽ hình", tools: "Hộp công cụ", profile: "Hồ sơ", "parent-teacher": "Phụ huynh", "study-lock": "Khóa học tập", settings: "Cài đặt",
     };
     document.title = names[activeTab] ? `${names[activeTab]} · SmartStudy` : "SmartStudy";
@@ -3290,12 +3361,12 @@ export default function App() {
   // Các nút tính năng chính trên thanh điều hướng cố định cạnh dưới ở <= 768px (R1: Trang chủ, Bài học, Luyện tập, Trò chơi, Thêm)
   const mobileBottomNavItems = [
     { id: "dashboard", label: "Trang chủ", purpose: "Tổng quan tiến độ và nhiệm vụ hôm nay", icon: Home },
-    { id: "review", label: "Bài học", purpose: "Thư viện bài giảng và sơ đồ tri thức", icon: BookOpen },
+    { id: "review", label: "Bài học", purpose: "Tìm và đọc bài trong thư viện", icon: BookOpen },
     { id: "quiz", label: "Luyện đề", purpose: "Luyện đề trắc nghiệm và củng cố kiến thức", icon: ClipboardList },
     supportMode
       ? { id: "flashcards", label: "Flashcard", purpose: "Ôn bài bằng thẻ ghi nhớ", icon: Layers }
       : { id: "games", label: "Trò chơi", purpose: "Kho trò chơi học tập và phản xạ", icon: Gamepad2 },
-    { id: "dictionary", label: "Từ điển", purpose: "Tra từ Anh – Việt", icon: BookA },
+    { id: "dictionary", label: "Từ điển", purpose: "Tra từ và dịch Anh – Việt", icon: BookA },
     { id: "tools", label: "Công cụ", purpose: "Máy tính, bảng tuần hoàn, đổi đơn vị", icon: Wrench },
   ];
 
