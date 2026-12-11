@@ -52,6 +52,77 @@ export async function edgeSpeakVoice(text: string, voice: string, rate: string, 
   throw new Error("Edge TTS: không có âm thanh sau nhiều lần thử");
 }
 
+// ---------- Mixed Vietnamese / English ----------
+// The Vietnamese voices read English words letter by letter or with Vietnamese sounds ("school" came out wrong).
+// Lessons, podcasts and read-aloud mix the two languages, so each English run is read by a native English voice
+// of the same gender and the MP3 pieces are joined (same Edge format, so the frames simply follow each other).
+
+const EN_VOICE_FOR: Record<string, string> = { Lan: "en-US-AvaNeural", Minh: "en-US-AndrewNeural" };
+
+// One Vietnamese syllable written without tone marks: initial? + vowel group + final?
+const VI_SYLLABLE = /^(ngh|ng|nh|ch|gh|gi|kh|ph|qu|th|tr|[bcdghklmnprstvx])?(oai|oay|uay|uoi|uya|uye|uyu|ieu|yeu|uou|ai|ao|au|ay|eo|eu|ia|ie|iu|oa|oe|oi|oo|ua|ue|ui|uo|uu|uy|ya|ye|io|[aeiouy])(ch|ng|nh|[cmnpt])?$/;
+const WORD = /[A-Za-zÀ-ỹĐđ]+(?:['’][A-Za-z]+)?/g;
+
+/** "en" = surely English, "vi" = has Vietnamese letters, "both" = could be a Vietnamese syllable without marks ("to", "anh", "a"). */
+function wordLang(w: string): "en" | "vi" | "both" {
+  if (/[^\x00-\x7F]/.test(w)) return "vi";
+  const base = w.toLowerCase().replace(/['’].*$/, "");
+  return VI_SYLLABLE.test(base) ? "both" : "en";
+}
+
+/** Splits text into runs to read in Vietnamese or English. A run is English only if it has a sure English word. */
+export function splitByLanguage(text: string): { lang: "vi" | "en"; text: string }[] {
+  const words = [...text.matchAll(WORD)].map((m) => ({ start: m.index!, end: m.index! + m[0].length, lang: wordLang(m[0]) }));
+  const runs: { lang: "vi" | "en"; start: number; end: number }[] = [];
+  // group consecutive words that are not Vietnamese-only; such a group is English if it has a sure English word
+  let i = 0;
+  while (i < words.length) {
+    if (words[i].lang === "vi") { i++; continue; }
+    let j = i;
+    // stay in one run while the next word is not Vietnamese-only and no sentence ends in between
+    while (j + 1 < words.length && words[j + 1].lang !== "vi" && !/[.!?…\n]/.test(text.slice(words[j].end, words[j + 1].start))) j++;
+    if (words.slice(i, j + 1).some((w) => w.lang === "en")) runs.push({ lang: "en", start: words[i].start, end: words[j].end });
+    i = j + 1;
+  }
+  const out: { lang: "vi" | "en"; text: string }[] = [];
+  let pos = 0;
+  for (const r of runs) {
+    // keep closing punctuation with the English run so its intonation ends the phrase
+    let end = r.end;
+    while (end < text.length && /[.,!?;:'’")\]]/.test(text[end])) end++;
+    if (r.start > pos) out.push({ lang: "vi", text: text.slice(pos, r.start) });
+    out.push({ lang: "en", text: text.slice(r.start, end) });
+    pos = end;
+  }
+  if (pos < text.length) out.push({ lang: "vi", text: text.slice(pos) });
+  // drop pieces with nothing to say, glue them to a neighbour
+  return out.map((p) => ({ ...p, text: p.text.trim() })).filter((p) => /[A-Za-zÀ-ỹĐđ0-9]/.test(p.text));
+}
+
+/**
+ * Like edgeSpeak, but English runs inside the text are read by a native English voice (Ava for Lan, Andrew for
+ * Minh). Text without English goes straight to edgeSpeak.
+ */
+export async function edgeSpeakMixed(text: string, speaker: string, slow: boolean): Promise<Buffer> {
+  const parts = splitByLanguage(text);
+  if (!parts.some((p) => p.lang === "en")) return edgeSpeak(text, speaker, slow);
+  const enVoice = EN_VOICE_FOR[speaker] || EN_VOICE_FOR.Lan;
+  try {
+    const mp3s = await Promise.all(
+      parts.map((p) =>
+        p.lang === "en"
+          ? // an English piece that keeps failing is read by the Vietnamese voice rather than losing the sentence
+            edgeSpeakVoice(p.text, enVoice, slow ? "-18%" : "-8%", 3).catch(() => edgeSpeak(p.text, speaker, slow))
+          : edgeSpeak(p.text, speaker, slow, 3),
+      ),
+    );
+    return Buffer.concat(mp3s);
+  } catch {
+    // Edge dropped too many pieces: the whole text in the Vietnamese voice, as before
+    return edgeSpeak(text, speaker, slow);
+  }
+}
+
 // ---------- VoiceStudio ----------
 // VoiceStudio (github.com/debpalash/VoiceStudio): a local speech server, used when it runs next to this server.
 //  - Podcast voices: its OpenAI-compatible speech (`POST /v1/audio/speech`), before the Edge / Google voices.

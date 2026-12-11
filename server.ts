@@ -5,7 +5,7 @@ import multer from "multer";
 import { Type } from "@google/genai";
 import dotenv from "dotenv";
 import { registerGameQuestionRoutes } from "./src/server/gameQuestions";
-import { edgeSpeak, registerVoiceStudioRoutes, voiceStudioSpeak } from "./src/server/edgeTts";
+import { edgeSpeak, edgeSpeakMixed, registerVoiceStudioRoutes, voiceStudioSpeak } from "./src/server/edgeTts";
 import { getAiClient, getAiKeyStatus, loadUserKeys, reloadAiKeys, saveUserKeys, userKeyCount, type AiKeyEntry } from "./src/server/aiPool";
 import { registerDictionaryRoutes } from "./src/server/dictionary";
 import { registerOcrRoute } from "./src/server/ocr";
@@ -1427,10 +1427,11 @@ YÊU CẦU:
     } catch {
       // not running (the usual case on the hosted web app): Edge voices below
     }
-    // 0. Natural neural voice (HoaiMy / NamMinh); long text is read in pieces, all pieces at the same time
+    // 0. Natural neural voice (HoaiMy / NamMinh); long text is read in pieces, all pieces at the same time.
+    //    English words and sentences inside are read by a native English voice (edgeSpeakMixed).
     try {
       const pieces = splitVietnameseTextIntoChunks(cleanText, 400);
-      const mp3s = await Promise.all(pieces.map((piece) => edgeSpeak(piece, speaker, slowMode)));
+      const mp3s = await Promise.all(pieces.map((piece) => edgeSpeakMixed(piece, speaker, slowMode)));
       if (mp3s.length) {
         const result = { buffer: Buffer.concat(mp3s), mimeType: "audio/mpeg" };
         if (podcastTtsCache.size > 150) {
