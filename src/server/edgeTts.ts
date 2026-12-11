@@ -58,12 +58,12 @@ export async function edgeSpeakVoice(text: string, voice: string, rate: string, 
 // of the same gender and the MP3 pieces are joined (same Edge format, so the frames simply follow each other).
 
 // Newer "Multilingual" voices sound most like a native speaker talking; the classic ones are the fallback
-// when they are slow to answer. Rates stay well below native speed so THCS students can follow (user, 11/12).
+// when they are slow to answer. Rates: a normal conversational pace, a little under native speed (user, 11/12: -20% was too slow).
 const EN_VOICE_FOR: Record<string, [string, string]> = {
   Lan: ["en-US-AvaMultilingualNeural", "en-US-AvaNeural"],
   Minh: ["en-US-AndrewMultilingualNeural", "en-US-AndrewNeural"],
 };
-export const EN_RATE = { normal: "-20%", slow: "-35%" };
+export const EN_RATE = { normal: "-8%", slow: "-25%" };
 
 /** English in a native voice: the Multilingual voice first, the classic one if that fails. */
 export async function edgeSpeakEnglish(text: string, voices: [string, string], slow: boolean): Promise<Buffer> {
