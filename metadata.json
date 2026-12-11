@@ -1,0 +1,6 @@
+{
+  "name": "EduQuest - Đấu Trường Ôn Luyện & Gia Sư Trí Tuệ",
+  "description": "Hệ thống tự luyện tập và học tập thông minh EduQuest, tích hợp AI Tutor, thẻ ghi nhớ flashcards và đấu trường PK trí tuệ.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
