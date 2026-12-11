@@ -41,7 +41,12 @@ for (const d of DIRS) {
 // AI Studio Publish has a size limit. Left out of the web copy:
 //  - public/assets/aistudio: old AI Studio attachments (notes, screenshots), nothing in the app uses them
 //  - the 32 MB voice model: the web app loads it from the repo's "assets" branch instead (src/lib/voice/vosk.ts)
-for (const p of ["public/assets/aistudio", "public/models/vosk-vn.tar.gz"]) {
+//  - heavy asset folders: server.ts redirects them to jsDelivr (CDN_ASSET_DIRS), so Publish uploads only code
+for (const p of [
+  "public/assets/aistudio", "public/models/vosk-vn.tar.gz",
+  "public/models", "public/mediapipe", "public/dict", "public/assets", "public/games",
+  "public/game-art", "public/game-covers", "public/mascots",
+]) {
   fs.rmSync(path.join(STAGE, p), { recursive: true, force: true });
 }
 // No on-device chat model on the web (11 MB wasm + a GB-size download): swap in the stand-in

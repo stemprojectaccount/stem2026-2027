@@ -1928,6 +1928,22 @@ Yêu cầu nghiêm ngặt:
     }
   });
 
+  // Heavy static files (3D models, mediapipe, dictionary, images, game audio) are left out of the web copy
+  // for AI Studio so Publish uploads less and finishes faster (scripts/export-web-source.cjs). When one of
+  // them is not on this server, send the browser to the same file on jsDelivr, read from the public GitHub
+  // repo at a fixed commit (cached for good). Desktop/Android/local runs have the files and never redirect.
+  // Update CDN_ASSET_COMMIT after pushing new or changed files under these folders.
+  const CDN_ASSET_COMMIT = "b60a482931c1fe3235ef0c35f4f38b9bed9f31ae";
+  const CDN_ASSET_BASE = `https://cdn.jsdelivr.net/gh/stemprojectaccount/stem2026-2027@${CDN_ASSET_COMMIT}/public`;
+  const CDN_ASSET_DIRS = ["models", "mediapipe", "dict", "assets", "games", "game-art", "game-covers", "mascots"];
+  app.get(new RegExp(`^/(${CDN_ASSET_DIRS.join("|")})/`), (req, res, next) => {
+    const rel = decodeURIComponent(req.path).replace(/^\/+/, "");
+    if (rel.includes("..")) return next();
+    const local = [path.join(APP_ROOT, "dist", rel), path.join(STATIC_PUBLIC_DIR, rel)];
+    if (local.some((p) => fs.existsSync(p))) return next();
+    res.redirect(302, `${CDN_ASSET_BASE}/${rel.split("/").map(encodeURIComponent).join("/")}`);
+  });
+
   // Vite middleware
   // or Static files serving
   if (process.env.NODE_ENV !== "production") {
