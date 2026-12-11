@@ -1297,7 +1297,7 @@ const GRADE_9_QUESTIONS: PVMathQuestion[] = [
     question: "Cho tam giác $ABC$ vuông tại $A$ có $AB = 3\\text{ cm}, AC = 4\\text{ cm}, BC = 5\\text{ cm}$. Giá trị của $\\sin B$ bằng:",
     options: ["$\\frac{4}{5}$", "$\\frac{3}{5}$", "$\\frac{4}{3}$", "$\\frac{3}{4}$"],
     answerIndex: 0,
-    explanation: "Trong tam giác vuông $ABC$: $\\sin B = \\frac{\\text{cạnh đối}}{\\text{cạnh huyền}} = \\frac{AC}{BC} = \\frac{4}{5}$.",
+    explanation: "Trong tam giác vuông $ABC$, sin của góc $B$ bằng cạnh đối chia cho cạnh huyền, nên $\\sin B = \\frac{AC}{BC} = \\frac{4}{5}$.",
   },
   {
     id: "g9_m_15",

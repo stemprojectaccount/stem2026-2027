@@ -1,11 +1,11 @@
-import React, { useState, useRef } from "react";
+import React, { Suspense, lazy, useState, useRef } from "react";
 import { xpAtLevel, xpForNextLevel } from "../lib/levels";
 import { Trophy, Award, Flame, Zap, CheckCircle2, Calendar, Lock, User, Heart, BookOpen, ArrowRight, Bell, Clock, Cloud, CloudCheck, RefreshCw, LogOut, LogIn, ShieldCheck, AlertCircle, Edit3, School, GraduationCap, Upload, X, Trash2, RotateCcw, Camera, Loader2, AtSign, Check } from "lucide-react";
 import { doc, setDoc } from "firebase/firestore";
 import { db } from "../firebase";
 import { UserProgress, Lesson } from "../types";
 import { AVATAR_EVOLUTIONS, getAvatarAtLevel, getNextStageAtLevel } from "../lib/avatarEvolution";
-import { getMascotComponent } from "./CustomMascots";
+import { getMascotComponent, getPetImageSrc, getPetKey } from "./CustomMascots";
 import { getOutfitById } from "../lib/mascotOutfits";
 import { Shirt, HardDrive } from "lucide-react";
 import { TITLE_BADGES } from "./EditProfileModal";
@@ -21,6 +21,8 @@ import {
 import { SyncStatus } from "../hooks/useFirestoreSync";
 import { checkIsQuotaExhausted, isFirestoreQuotaError, markQuotaExhausted } from "../lib/firestoreError";
 import { Achievements, computeUserAchievements, type AchievementItem } from "./Achievements";
+import { CHARACTER_AVATARS, CHAR_AVATAR_PREFIX } from "../data/characterAvatars";
+const Mascot3D = lazy(() => import("./mascot3d/Mascot3D"));
 
 interface ProfileProps {
   studyReminder: any;
@@ -81,6 +83,7 @@ export default function Profile({
   const shownStreak = useCountUp(progress.streak);
   const shownCompleted = useCountUp(completedCount);
   const [profileView, setProfileView] = React.useState<"profile" | "achievements">("profile");
+  const [modelView, setModelView] = useState<"whale" | "pet">("whale");
   const [confirmingReset, setConfirmingReset] = React.useState<boolean>(false);
   const [reminderNotice, setReminderNotice] = React.useState<string | null>(null);
 
@@ -99,6 +102,16 @@ export default function Profile({
   const xpInto = Math.min(xpNeed, Math.max(0, progress.points - xpAtLevel(progress.level)));
   const xpBar = { into: xpInto, need: xpNeed, pct: Math.round((xpInto / xpNeed) * 100) };
   const activeAvatarData = AVATAR_EVOLUTIONS[activeMascotIdx] || AVATAR_EVOLUTIONS[0];
+  const previewPetIdx = Number.isInteger(selectedAvatarIdx) && selectedAvatarIdx >= 0 && selectedAvatarIdx < AVATAR_EVOLUTIONS.length ? selectedAvatarIdx : 0;
+  const previewModel = modelView === "whale" ? {
+    model: "/models/whale.glb",
+    fallbackSrc: "/mascots/whale/great.webp",
+    label: "Cá voi SmartStudy đội mũ tốt nghiệp",
+  } : {
+    model: `/models/pet-${getPetKey(previewPetIdx)}.glb`,
+    fallbackSrc: getPetImageSrc(previewPetIdx),
+    label: AVATAR_EVOLUTIONS[previewPetIdx].label,
+  };
 
   const BADGES: Badge[] = [
     {
@@ -426,13 +439,9 @@ export default function Profile({
   );
 
   return (
-    <div data-profile className="space-y-6 animate-fade-in pb-10">
+    <div data-profile className="space-y-6 pb-10">
       <header className="ss-page-head">
-        <div>
-          <p className="ss-page-kicker">Tài khoản · Hồ sơ</p>
-          <h1 className="ss-page-title">Hồ sơ <span className="ss-accent">của em</span></h1>
-          <p className="ss-page-sub">Ảnh đại diện, tên, danh hiệu, huy hiệu và tài khoản của em.</p>
-        </div>
+        <h1 className="ss-page-title">Hồ sơ của em</h1>
       </header>
 
       {/* Thông báo trạng thái lưu Hồ sơ / Avatar */}
@@ -638,9 +647,49 @@ export default function Profile({
                 </>
               )}
             </div>
+
+            {/* Pick a character (whale, grown pets, game characters) as the profile picture */}
+            <div className="mx-5 mt-5 mb-5 text-left">
+              <p className="text-sm font-extrabold text-[#134e4a] mb-2">Hoặc chọn nhân vật làm ảnh đại diện</p>
+              <div className="grid grid-cols-4 gap-2" role="radiogroup" aria-label="Nhân vật làm ảnh đại diện">
+                {CHARACTER_AVATARS.map((c) => {
+                  const on = progress.avatarUrl === `${CHAR_AVATAR_PREFIX}${c.id}`;
+                  return (
+                    <button
+                      key={c.id}
+                      type="button"
+                      role="radio"
+                      aria-checked={on}
+                      aria-label={c.name}
+                      title={c.name}
+                      disabled={isAvatarProcessing || isSavingProfile}
+                      onClick={() => persistProfileUpdates({ avatarUrl: `${CHAR_AVATAR_PREFIX}${c.id}` }, `Đã đổi ảnh đại diện thành ${c.name}!`)}
+                      className={`ss-press aspect-square rounded-2xl p-1 border-2 transition-colors cursor-pointer disabled:opacity-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FBBF24] ${on ? "border-[#0d9488] bg-[#f0fdfa] ring-2 ring-[#fbbf24]/70" : "border-[#ccfbf1] bg-white hover:border-[#5eead4]"}`}
+                    >
+                      <img src={c.src} alt="" loading="lazy" draggable={false} className="w-full h-full object-contain" />
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
           </div>
 
           {/* Huy hiệu: khóa thì xám mờ */}
+          <div className="flex flex-col gap-5">
+          {/* 3D whale built in Blender (scripts/blender/whale_mascot.py); drag to turn it */}
+          <section className="ss-card ss-mint-panel grid items-center gap-4 overflow-hidden p-5 lg:grid-cols-[minmax(0,1fr)_minmax(0,220px)]" aria-labelledby="profile-whale-title">
+            <div>
+              <h2 id="profile-whale-title" className="text-xl font-bold text-slate-900">Bạn đồng hành</h2>
+              <div className="mt-3 flex flex-wrap gap-2" role="group" aria-label="Chọn mẫu 3D">
+                <button type="button" className="ss-action-outline" aria-pressed={modelView === "whale"} onClick={() => setModelView("whale")}>Cá voi</button>
+                <button type="button" className="ss-action-outline" aria-pressed={modelView === "pet"} onClick={() => setModelView("pet")}>Linh thú của em</button>
+              </div>
+              <p className="mt-2 text-sm text-slate-600">{modelView === "whale" ? "Kéo để xoay cá voi" : "Kéo để xoay linh thú"}</p>
+            </div>
+            <Suspense fallback={<img src={previewModel.fallbackSrc} alt={previewModel.label} className="h-52 w-full object-contain" />}>
+              <Mascot3D key={previewModel.model} {...previewModel} className="h-52 w-full" />
+            </Suspense>
+          </section>
           <section className="ss-card bg-white p-5 sm:p-6 flex flex-col" aria-labelledby="profile-badges-title">
             <div className="flex items-baseline justify-between gap-3 mb-4">
               <h2 id="profile-badges-title" className="font-display font-extrabold text-lg text-slate-900">Huy hiệu thành tích</h2>
@@ -691,6 +740,7 @@ export default function Profile({
               </div>
             </div>
           </section>
+          </div>
       </div>
 
       {/* KHU VỰC CHỈNH SỬA HỒ SƠ (Tên tài khoản, Biệt danh tự đặt, Danh hiệu trong app) */}
@@ -992,13 +1042,10 @@ export default function Profile({
             </div>
             <div>
               <h3 className="font-display font-extrabold text-lg text-sky-950 flex flex-wrap items-center gap-2">
-                <span>Tài khoản và dữ liệu đám mây</span>
-                <span className="text-[10px] font-extrabold uppercase bg-sky-100 text-sky-800 px-2 py-0.5 rounded-full border border-sky-200">
-                  Firebase
-                </span>
+                <span>Tài khoản và dữ liệu</span>
               </h3>
               <p className="text-slate-500 text-xs">
-                Bảo vệ toàn vẹn điểm XP, cấp độ, chuỗi ngày học và các bài soạn trên máy chủ đám mây
+                Đồng bộ bài học và tiến độ với tài khoản Google.
               </p>
             </div>
           </div>
@@ -1039,9 +1086,6 @@ export default function Profile({
                     </span>
                   </div>
                   <span className="text-xs text-slate-500 font-medium block">{user.email}</span>
-                  <span className="text-[10px] text-slate-400 font-mono mt-0.5 block">
-                    Firebase UID: {user.uid}
-                  </span>
                 </div>
               </div>
 

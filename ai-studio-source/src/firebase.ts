@@ -90,6 +90,21 @@ export const isDesktopApp = (): boolean =>
 
 const authError = (code: string, message: string) => Object.assign(new Error(message), { code });
 
+/** Browsers built into chat/social apps (Zalo, Facebook, Messenger, Instagram, TikTok...): Google refuses sign-in there. */
+export const isInAppBrowser = (): boolean =>
+  typeof navigator !== "undefined" &&
+  /Zalo|FBAN|FBAV|FB_IAB|Messenger|Instagram|Line\/|TikTok|musical_ly|BytedanceWebview/i.test(navigator.userAgent);
+
+/**
+ * Redirect sign-in only works when the page runs on the auth domain itself. Chrome, Safari and Firefox
+ * partition third-party storage, so when the app (e.g. *.ai.studio) and authDomain (*.firebaseapp.com)
+ * differ, the redirect result is lost and the student lands back signed out. Popup works everywhere.
+ */
+export const canUseRedirectSignIn = (): boolean =>
+  typeof window !== "undefined" &&
+  !isInAppBrowser() &&
+  window.location.hostname === (config as { authDomain?: string }).authDomain;
+
 let nativeGoogleReady: Promise<void> | null = null;
 
 // Android: the system Google account picker (Credential Manager) returns an ID token
@@ -162,12 +177,12 @@ export const signInWithGoogleSmart = async (options?: { forceRedirect?: boolean 
   if (isNativeMobileApp()) return await signInWithGoogleNative();
   if (isDesktopApp()) return await signInWithGoogleDesktop();
 
-  const isMobile = typeof window !== "undefined" && (
-    /iPhone|iPad|iPod|Android|webOS|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent) ||
-    window.innerWidth < 768
-  );
+  if (isInAppBrowser()) {
+    throw authError("smartstudy/in-app-browser", "Google blocks sign-in inside chat/social app browsers.");
+  }
 
-  if (options?.forceRedirect) {
+  const redirectOk = canUseRedirectSignIn();
+  if (options?.forceRedirect && redirectOk) {
     return await signInWithGoogleRedirect();
   }
 
@@ -176,15 +191,18 @@ export const signInWithGoogleSmart = async (options?: { forceRedirect?: boolean 
     return result.user;
   } catch (error: any) {
     console.warn("Google popup login failed, evaluating fallback:", error?.code);
+    // Only a popup the browser could not open falls back to redirect. A popup the student closed
+    // (popup-closed-by-user) or a second tap that cancelled the first (cancelled-popup-request) is their
+    // choice: the screen shows the message plus a "Chuyển trang" button instead of moving them away.
     const popupBlockedCodes = [
       "auth/popup-blocked",
-      "auth/cancelled-popup-request",
       "auth/operation-not-supported-in-this-environment",
       "auth/internal-error"
     ];
 
-    // Automatically fallback to redirect on mobile or if browser strictly blocked popup
-    if (popupBlockedCodes.includes(error?.code) || (isMobile && error?.code === "auth/popup-closed-by-user")) {
+    // Redirect only where it can come back signed in (see canUseRedirectSignIn); otherwise show the
+    // error so the student allows the popup and taps again
+    if (redirectOk && popupBlockedCodes.includes(error?.code)) {
       console.info("Tự động chuyển hướng đăng nhập (Redirect fallback)...");
       return await signInWithGoogleRedirect();
     }

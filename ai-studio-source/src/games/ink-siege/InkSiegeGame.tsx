@@ -524,13 +524,7 @@ export default function InkSiegeGame({
       {/* 2. THANH CÔNG CỤ NHANH & TỐI ƯU ĐIỆN THOẠI */}
       <div className="bg-white rounded-2xl border border-sky-200/90 p-3 shadow-2xs flex flex-wrap items-center justify-between gap-2.5">
         <div className="flex items-center gap-2 flex-wrap">
-          <button
-            type="button"
-            onClick={handleQuickStartRun}
-            className="min-h-[44px] px-3.5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-black inline-flex items-center gap-1.5 shadow-2xs transition-all cursor-pointer"
-          >
-            <span>▶ Vào trận</span>
-          </button>
+          {/* One start button only: "VÀO TRẬN" in the chapter panel inside the game (the toolbar copy confused players, 2026-12-10) */}
 
           <button
             type="button"

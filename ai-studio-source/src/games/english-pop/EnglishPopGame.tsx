@@ -825,9 +825,10 @@ export default function EnglishPopGame({ highScore, onSaveHighScore, onAwardRewa
         <div className="absolute inset-0 flex items-center justify-center bg-dynamic-overlay backdrop-blur-xl z-40 p-3 overflow-y-auto">
           <div className="glass-modal p-5 sm:p-10 w-full max-w-[760px] text-center pointer-events-auto flex flex-col gap-5 rounded-[2rem] relative overflow-hidden my-auto">
             <div>
-              <h1 className="text-4xl sm:text-7xl font-display font-black leading-none tracking-tight">
-                <span className="text-gradient">Pop &amp; Learn</span> <span aria-hidden="true">🎈</span>
+              <h1 className="text-3xl sm:text-5xl font-display font-black leading-tight tracking-tight">
+                <span className="text-gradient">Bóng Bay Từ Vựng</span> <span aria-hidden="true">🎈</span>
               </h1>
+              <p className="mt-1 text-base font-bold text-dynamic-secondary">English Pop &amp; Learn</p>
               <p className="mt-2 text-sm font-bold text-dynamic-muted">Made by ThanhDat7A</p>
             </div>
             <p className="text-dynamic-secondary font-medium text-base sm:text-lg max-w-[600px] mx-auto">
@@ -899,7 +900,7 @@ export default function EnglishPopGame({ highScore, onSaveHighScore, onAwardRewa
                     {difficulty === d.id && <div className={`absolute inset-0 bg-gradient-to-br ${d.color} opacity-20`} />}
                     <span className="text-xl relative z-10" aria-hidden="true">{d.emoji}</span>
                     <span className="text-base font-display font-black relative z-10">{d.label}</span>
-                    <span className="text-sm relative z-10 text-dynamic-muted">{d.time} · {d.desc}</span>
+                    <span className="text-sm relative z-10 text-dynamic-secondary font-semibold">{d.time} · điểm {d.desc.replace("x", "×")}</span>
                   </button>
                 ))}
               </div>
@@ -913,6 +914,7 @@ export default function EnglishPopGame({ highScore, onSaveHighScore, onAwardRewa
                 Bắt đầu chơi <Play className="w-5 h-5 fill-current" />
               </button>
             </div>
+            <p className="text-sm font-semibold text-dynamic-secondary">Không có camera vẫn chơi được: chạm hoặc bấm chuột vào bóng bay.</p>
             {highScore > 0 && <p className="text-sm text-dynamic-muted">Kỷ lục của bạn: <span className="num font-bold">{highScore}</span> điểm</p>}
           </div>
         </div>

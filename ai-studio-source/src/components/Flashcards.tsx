@@ -386,9 +386,8 @@ export default function Flashcards({
       {/* 1. Page header (shared .ss-page-head) */}
       <div className="ss-page-head">
         <div>
-          <p className="ss-page-kicker">Luyện tập · Lặp lại ngắt quãng</p>
-          <h1 className="ss-page-title">Thẻ <span className="ss-accent">ghi nhớ</span></h1>
-          <p className="ss-page-sub">Lật thẻ, tự nhớ lại rồi chấm mức thuộc. Thẻ khó sẽ quay lại sớm hơn.</p>
+          <h1 className="ss-page-title">Thẻ ghi nhớ</h1>
+          <p className="ss-page-sub">Tự trả lời, lật thẻ để kiểm tra, rồi chọn mức độ nhớ.</p>
         </div>
         <button
           type="button"
@@ -669,7 +668,7 @@ export default function Flashcards({
 
                 <div className="flex justify-between items-center text-xs text-slate-500 border-t border-slate-100 pt-3.5">
                   <span className="font-mono tabular-nums">
-                    Lần ôn: {activeCards[currentIndex].repetitions || 1} · Chu kỳ: {Math.ceil(activeCards[currentIndex].interval)} ngày
+                    {activeCards[currentIndex].repetitions ? `Lần ôn: ${activeCards[currentIndex].repetitions} · Chu kỳ: ${Math.ceil(activeCards[currentIndex].interval)} ngày` : "Chưa ôn lần nào"}
                   </span>
                   <button
                     type="button"

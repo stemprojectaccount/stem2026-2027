@@ -91,8 +91,8 @@ function StudentParentInbox() {
 
   return (
     <section aria-labelledby="parent-inbox-title" className="mx-auto max-w-3xl rounded-3xl border border-[#b2ebe2] bg-white p-5 shadow-xs sm:p-6">
-      <h1 id="parent-inbox-title" className="flex items-center gap-2 font-display text-xl font-black text-[#0f766e]">
-        <Bell className="h-5 w-5" aria-hidden /> Từ phụ huynh
+      <h1 id="parent-inbox-title" className="ss-page-title">
+        Lời nhắn từ phụ huynh
       </h1>
       {items.length === 0 ? (
         <p className="mt-3 text-sm text-slate-600">Chưa có lời nhắn hay thay đổi nào từ phụ huynh.</p>

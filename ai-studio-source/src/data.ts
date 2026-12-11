@@ -1,4 +1,6 @@
 import { Lesson, Question, MagicCard, FusionRecipe } from "./types";
+import { LIBRARY_LESSONS } from "./data/libraryLessons";
+import { LIBRARY_LESSONS_HK2 } from "./data/libraryLessonsHk2";
 
 export const SAMPLE_LESSONS: Lesson[] = [
   {
@@ -10,7 +12,7 @@ export const SAMPLE_LESSONS: Lesson[] = [
     createdAt: new Date().toISOString(),
     topic: "Tập hợp các số tự nhiên",
     notes: "Số tự nhiên N bắt đầu từ 0. N* là không có số 0!",
-    completed: true,
+    completed: false, // a new student has not finished any lesson yet (was pre-marked done: fake progress)
     content: `# 🌌 Khám Phá Tập Hợp Các Số Tự Nhiên
 
 ---
@@ -126,7 +128,7 @@ Khi hơi nước bốc lên cao gặp nhiệt độ thấp:
     createdAt: new Date(Date.now() - 48 * 3600 * 1000).toISOString(),
     topic: "Present Simple vs Present Continuous",
     notes: "Dấu hiệu HTĐ: always, usually, every day. HTTD: now, at the moment, look!",
-    completed: true,
+    completed: false, // a new student has not finished any lesson yet (was pre-marked done: fake progress)
     pinned: true,
     content: `# Phân biệt thì hiện tại đơn và hiện tại tiếp diễn
 
@@ -167,7 +169,7 @@ Khi hơi nước bốc lên cao gặp nhiệt độ thấp:
     createdAt: new Date(Date.now() - 96 * 3600 * 1000).toISOString(),
     topic: "Bảy hằng đẳng thức đáng nhớ",
     notes: "(a + b)² = a² + 2ab + b². Luôn nhớ dấu trừ ở đẳng thức 2!",
-    completed: true,
+    completed: false, // a new student has not finished any lesson yet (was pre-marked done: fake progress)
     content: `# Bảy hằng đẳng thức đáng nhớ
 
 ---
@@ -228,7 +230,7 @@ Khi hơi nước bốc lên cao gặp nhiệt độ thấp:
     createdAt: new Date(Date.now() - 140 * 3600 * 1000).toISOString(),
     topic: "Đặc điểm môi trường xích đạo ẩm và rừng Amazon",
     notes: "Rừng Amazon là lá phổi xanh của Trái Đất, cung cấp 20% lượng oxy toàn cầu.",
-    completed: true,
+    completed: false, // a new student has not finished any lesson yet (was pre-marked done: fake progress)
     content: `# Rừng mưa nhiệt đới Amazon và đới nóng
 
 ---
@@ -236,7 +238,11 @@ Khi hơi nước bốc lên cao gặp nhiệt độ thấp:
 ## Đặc trưng môi trường
 * Khí hậu nóng ẩm quanh năm, mưa nhiều.
 * Rừng rậm rạp nhiều tầng tán lá, hệ sinh thái động thực vật phong phú nhất hành tinh.`
-  }
+  },
+  // One Học kì 1 lesson for every subject × grade that had none (src/data/libraryLessons.ts, 2026-12-10)
+  ...LIBRARY_LESSONS,
+  // Học kì 2: one lesson for every subject × grade (src/data/libraryLessonsHk2.ts, 2026-12-10)
+  ...LIBRARY_LESSONS_HK2
 ];
 
 export const SAMPLE_QUIZ: Question[] = [

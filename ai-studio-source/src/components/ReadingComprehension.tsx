@@ -248,17 +248,17 @@ export const ReadingComprehension: React.FC<ReadingComprehensionProps> = ({
       <div className="bg-white border border-slate-200/90 rounded-2xl p-6 sm:p-8 shadow-2xs">
         <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
           <div className="space-y-1.5">
-            <h1 className="font-display text-2xl sm:text-3xl font-bold tracking-tight text-slate-900">
-              Đọc hiểu và ngữ liệu chuẩn
+            <h1 className="ss-page-title">
+              Đọc hiểu
             </h1>
           </div>
 
-          <div className="flex items-center gap-3 shrink-0">
+          <div className="flex flex-wrap items-center gap-3">
             {onBackToHome && (
               <button
                 type="button"
                 onClick={onBackToHome}
-                className="px-4 py-2.5 bg-white hover:bg-slate-50 border border-slate-300 rounded-xl text-xs font-semibold text-slate-700 transition-all cursor-pointer"
+                className="ss-action-outline"
               >
                 Về trang chủ
               </button>
@@ -267,7 +267,7 @@ export const ReadingComprehension: React.FC<ReadingComprehensionProps> = ({
               type="button"
               onClick={handleGenerateTest}
               disabled={isLoading}
-              className="px-5 py-2.5 bg-blue-600 hover:bg-blue-700 text-white font-bold rounded-xl text-xs flex items-center gap-2 shadow-2xs transition-all disabled:opacity-50 cursor-pointer"
+              className="ss-action"
             >
               {isLoading ? (
                 <>
@@ -301,16 +301,16 @@ export const ReadingComprehension: React.FC<ReadingComprehensionProps> = ({
         </div>
       </div>
 
-      {/* 2. Configuration Drawer / Panel */}
-      <div className="bg-white rounded-2xl border border-slate-200/90 shadow-2xs p-5">
-        <div className="flex items-center justify-between mb-4 border-b border-slate-100 pb-3">
-          <div className="flex items-center gap-2">
-            <Sliders className="w-4 h-4 text-blue-600" />
-            <h3 className="text-sm font-bold text-slate-800">Cấu hình đề đọc hiểu</h3>
-          </div>
-          <span className="text-xs text-slate-500">Chuẩn mực sư phạm THCS</span>
-        </div>
-
+      {/* 2. Configuration, folded: the passage and its questions come first (Claude 11/12, per ChatGPT's review) */}
+      <details className="group bg-white rounded-2xl border border-slate-200/90 shadow-2xs">
+        <summary className="list-none cursor-pointer select-none min-h-[52px] px-5 py-3 flex items-center justify-between gap-3 rounded-2xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#fbbf24] [&::-webkit-details-marker]:hidden">
+          <span className="flex items-center gap-2 text-base font-bold text-[#134e4a]">
+            <Sliders className="w-4 h-4 text-[#0f766e]" aria-hidden="true" />
+            Tùy chỉnh đề: chủ đề, ngôn ngữ, số câu
+          </span>
+          <span aria-hidden="true" className="text-xl leading-none text-[#0f766e] transition-transform group-open:rotate-180">⌄</span>
+        </summary>
+        <div className="px-5 pb-5">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs">
           <div>
             <label className="font-semibold text-slate-700 block mb-1">Chủ đề trọng tâm (Topic)</label>
@@ -363,7 +363,8 @@ export const ReadingComprehension: React.FC<ReadingComprehensionProps> = ({
             </div>
           </div>
         </div>
-      </div>
+        </div>
+      </details>
 
       {/* 3. Main Workspace: Split Screen on Desktop (Passage Left, Questions Right) */}
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">

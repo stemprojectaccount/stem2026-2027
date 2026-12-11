@@ -4487,7 +4487,7 @@ const Lobby = {
       <div class="panel"><div class="chap"><button class="arrow" data-act="chap" data-d="-1">‹</button>
         <div class="nm"><b>Chương ${ci+1}: ${esc(CH.name)}</b><span class="mut">${CH.dur} phút · ${CH.map==='square'?'Map vuông':'Map mở'} · Độ khó ×${CH.diff}${best?' · Kỷ lục '+fmtTime(best):''}${ok?'':' · 🔒 Chưa mở'}</span></div>
         <button class="arrow" data-act="chap" data-d="1">›</button></div>
-        <button class="btn startbtn" data-act="start" ${ok?'':'disabled'}>BẮT ĐẦU <span class="res"><img class="px" src="${iconURL('p_energy',36)}">${CONFIG.ENERGY.perRun}</span></button></div>
+        <button class="btn startbtn" data-act="start" ${ok?'':'disabled'}>VÀO TRẬN <span class="res" title="Tốn ${CONFIG.ENERGY.perRun} năng lượng"><img class="px" src="${iconURL('p_energy',36)}">−${CONFIG.ENERGY.perRun}</span></button></div>
       <div class="panel"><h3>Thử Thách Chương <span class="mut">(không tốn Năng lượng · thưởng ${RES_NAME.gems} + ${RES_NAME.dna})</span></h3><div class="row">
         ${MAIN_CHALLENGE.map((M,i)=>`<button class="btn ${chal[i]?'green':'blue'} small" data-act="challenge" data-l="${i}" ${cleared?'':'disabled'}>${chal[i]?'✓ ':''}${M.name}</button>`).join('')}</div>
         ${cleared?'':'<div class="mut" style="margin-top:4px">Vượt chương này để mở.</div>'}</div>

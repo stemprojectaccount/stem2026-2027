@@ -10,8 +10,8 @@ export const SAMPLE_PODCAST_EPISODES: PodcastEpisode[] = [
     summary: "Minh và Lan cùng mổ xẻ vì sao $a^m \\cdot a^n = a^{m+n}$ chứ không phải $a^{m \\cdot n}$, kèm mẹo tính nhẩm nhanh cực đỉnh.",
     durationMinutes: 4,
     createdAt: "2026-10-18T10:00:00.000Z",
-    listened: true,
-    isFavorite: true,
+    listened: false, // a new student has not listened yet (was pre-marked: fake)
+    isFavorite: false, // favourites are the student's own choice
     lessonId: "sample-1",
     xpReward: 15,
     dialogue: [
@@ -150,7 +150,7 @@ export const SAMPLE_PODCAST_EPISODES: PodcastEpisode[] = [
     durationMinutes: 5,
     createdAt: "2026-10-18T16:00:00.000Z",
     listened: false,
-    isFavorite: true,
+    isFavorite: false, // favourites are the student's own choice
     xpReward: 15,
     dialogue: [
       {

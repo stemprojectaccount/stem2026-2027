@@ -1346,129 +1346,8 @@ export default function AIChatBot({
                       />
 
                       {/* Stream tin nhắn & Welcome Card nổi trên nền kính mờ */}
-                      <div className="relative z-10 flex-1 overflow-y-auto overscroll-contain px-4 sm:px-6 py-6 max-lg:py-4! space-y-6">
+                      <div className={`relative z-10 flex-1 overflow-y-auto overscroll-contain px-4 py-4 sm:px-6 sm:py-6 ${displayedTurns.length === 0 ? "hidden" : ""}`}>
                         <div className="max-w-3xl mx-auto space-y-6 max-lg:space-y-5!">
-                          {/* Welcome Hero State (Claudie Autumn Forest reference / Google AI Studio / Gemini style) */}
-                          {displayedTurns.length === 0 && (
-                            <div className="backdrop-blur-xl bg-white/90 sm:bg-white/85 border border-[#ccfbf1] rounded-3xl p-6 sm:p-8 shadow-2xl space-y-6 text-center text-slate-900 animate-fade-in max-lg:bg-transparent! max-lg:border-0! max-lg:shadow-none! max-lg:backdrop-blur-none! max-lg:p-1! max-lg:pt-6! max-lg:text-left! max-lg:space-y-5!">
-                              {/* Linh thú Pixel Art 8-bit mascot (như trong ảnh Claudie) */}
-                              <div className="flex justify-center max-lg:justify-start! select-none pt-1">
-                                <svg
-                                  viewBox="0 0 40 28"
-                                  className="w-16 h-12 drop-shadow-[0_4px_16px_rgba(0,0,0,0.6)] transition-transform hover:scale-110 duration-200"
-                                  style={{ imageRendering: 'pixelated' }}
-                                >
-                                  {/* Body */}
-                                  <rect x="6" y="8" width="28" height="14" rx="2" fill={activeAsciiTheme.accent} />
-                                  {/* Ears / Antennae */}
-                                  <rect x="10" y="4" width="4" height="4" fill={activeAsciiTheme.accent} />
-                                  <rect x="26" y="4" width="4" height="4" fill={activeAsciiTheme.accent} />
-                                  {/* Eyes */}
-                                  <rect x="11" y="12" width="4" height="4" fill="#0f172a" />
-                                  <rect x="25" y="12" width="4" height="4" fill="#0f172a" />
-                                  {/* Eye sparkles */}
-                                  <rect x="13" y="12" width="2" height="2" fill="#ffffff" />
-                                  <rect x="27" y="12" width="2" height="2" fill="#ffffff" />
-                                  {/* Feet */}
-                                  <rect x="10" y="22" width="4" height="4" fill={activeAsciiTheme.accent} />
-                                  <rect x="26" y="22" width="4" height="4" fill={activeAsciiTheme.accent} />
-                                  {/* Side Hands */}
-                                  <rect x="2" y="12" width="4" height="6" fill={activeAsciiTheme.accent} opacity="0.85" />
-                                  <rect x="34" y="12" width="4" height="6" fill={activeAsciiTheme.accent} opacity="0.85" />
-                                </svg>
-                              </div>
-
-                              <div className="space-y-2 max-w-lg mx-auto max-lg:mx-0!">
-                                <h2 className="font-display font-black text-2xl sm:text-3xl max-lg:text-[26px]! text-slate-900 tracking-tight leading-tight">
-                                  Chào buổi tối! Chúng ta cùng học bài nào?
-                                </h2>
-                                <div className="pt-1">
-                                  <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#f0fdfa] border border-[#ccfbf1] text-xs text-[#134e4a] font-semibold shadow-xs">
-                                    <BookOpen className="w-3.5 h-3.5" style={{ color: activeAsciiTheme.accent }} />
-                                    <span>
-                                      {currentLesson
-                                        ? currentLesson.title
-                                        : `${memory.userProfile.grade || 'Lớp 6'} · ${memory.userProfile.favorite_subject || 'Toán học'}`}
-                                    </span>
-                                  </span>
-                                </div>
-                              </div>
-
-                              {/* 4 Frosted Glass Action Cards in 2x2 grid (Khung kính mờ Claudie style) */}
-                              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2 text-left">
-                                {[
-                                  {
-                                    icon: <BookOpen className="w-4 h-4" />,
-                                    title: currentLesson
-                                      ? `Tóm tắt: ${currentLesson.title}`
-                                      : 'Tóm tắt bài học trọng tâm',
-                                    sub: 'Hệ thống hóa lý thuyết và các công thức cốt lõi',
-                                    prompt: currentLesson
-                                      ? `Hãy tóm tắt ngắn gọn các ý chính và công thức quan trọng nhất của bài học "${currentLesson.title}".`
-                                      : `Hãy lập bảng tóm tắt các kiến thức trọng tâm môn ${memory.userProfile.favorite_subject || 'Toán học'} ${memory.userProfile.grade || 'Lớp 6'}.`
-                                  },
-                                  {
-                                    icon: <Target className="w-4 h-4" />,
-                                    title: 'Tìm lỗi sai và bẫy đề thi',
-                                    sub: 'Phân tích các bẫy trắc nghiệm hay gặp',
-                                    prompt:
-                                      'Hãy phân tích các lỗi sai kinh điển và bẫy đề thi hay gặp nhất ở chủ đề này kèm cách phòng tránh.'
-                                  },
-                                  {
-                                    icon: <Edit3 className="w-4 h-4" />,
-                                    title: 'Làm bài tập và kiểm tra nhanh',
-                                    sub: 'Thử sức 3 câu trắc nghiệm kèm giải chi tiết',
-                                    prompt: currentLesson
-                                      ? `Hãy tạo 3 câu hỏi trắc nghiệm kiểm tra nhanh về bài "${currentLesson.title}" kèm đáp án giải thích.`
-                                      : 'Hãy ra cho bạn 3 câu hỏi trắc nghiệm ôn tập kiến thức kèm lời giải chi tiết.'
-                                  },
-                                  {
-                                    icon: <Brain className="w-4 h-4" />,
-                                    title: 'Mẹo ghi nhớ và giải nhanh',
-                                    sub: 'Phương pháp nhẩm nhanh và sơ đồ tư duy',
-                                    prompt: currentLesson
-                                      ? `Hãy chỉ cho bạn các mẹo ghi nhớ nhanh và phương pháp giải nhanh cho bài "${currentLesson.title}".`
-                                      : 'Hãy gợi ý các mẹo ghi nhớ công thức lâu và phương pháp giải nhanh trắc nghiệm.'
-                                  }
-                                ].map((card, i) => (
-                                  <button
-                                    key={i}
-                                    type="button"
-                                    onClick={() => {
-                                      if (card.prompt) {
-                                        handleSend(undefined, card.prompt);
-                                      }
-                                    }}
-                                    className="p-4 rounded-2xl bg-white/90 hover:bg-white backdrop-blur-md border border-[#ccfbf1] hover:border-[#5eead4] text-left transition-all cursor-pointer group shadow-lg flex items-start gap-3"
-                                  >
-                                    <div
-                                      className="w-8 h-8 rounded-xl flex items-center justify-center shrink-0 border border-white/15 text-white"
-                                      style={{ backgroundColor: `${activeAsciiTheme.accent}35` }}
-                                    >
-                                      {card.icon}
-                                    </div>
-                                    <div className="min-w-0 flex-1">
-                                      <div className="flex items-center justify-between gap-1 mb-1">
-                                        <span className="text-xs sm:text-[13px] font-extrabold text-slate-900 group-hover:text-[#0f766e] truncate">
-                                          {card.title}
-                                        </span>
-                                        <span
-                                          style={{ color: activeAsciiTheme.accent }}
-                                          className="font-mono text-xs font-bold shrink-0 opacity-80 group-hover:opacity-100 group-hover:translate-x-0.5 transition-all"
-                                        >
-                                          →
-                                        </span>
-                                      </div>
-                                      <p className="text-[11px] text-slate-600 line-clamp-1 font-normal">
-                                        {card.sub}
-                                      </p>
-                                    </div>
-                                  </button>
-                                ))}
-                              </div>
-                            </div>
-                          )}
-
                           {/* Conversation Messages Stream với Bong bóng Kính mờ */}
                           {displayedTurns.map((msg, index) => {
                             const isUser = msg.role === 'user';
@@ -1577,10 +1456,7 @@ export default function AIChatBot({
                                 />
                                 <div className="space-y-0.5">
                                   <span className="text-xs font-bold block text-slate-900">
-                                    AI Studio đang suy luận và tra cứu bộ nhớ dài hạn...
-                                  </span>
-                                  <span className="block font-mono text-[10px] text-slate-400">
-                                    {activeAsciiTheme.asciiSample}
+                                    Đang soạn câu trả lời…
                                   </span>
                                 </div>
                               </div>
@@ -1591,35 +1467,15 @@ export default function AIChatBot({
                       </div>
 
                       {/* ==================== FLOATING FROSTED STUDIO COMPOSER (Claudie Style) ==================== */}
-                      <div className="relative z-20 p-3 sm:p-4 max-lg:px-3! max-lg:pt-1.5! max-lg:pb-[max(0.75rem,env(safe-area-inset-bottom))]! shrink-0">
+                      <div className={`relative z-20 p-3 sm:p-4 ${displayedTurns.length === 0 ? "flex-1 overflow-y-auto" : "shrink-0 pb-[max(0.75rem,env(safe-area-inset-bottom))]"}`}>
                         <div className="max-w-3xl mx-auto space-y-2.5 max-lg:space-y-2!">
-                          {/* Context & Quick Chips Bar (phone: only before the first message, like Gemini) */}
-                          <div className={`flex items-center justify-between gap-2 overflow-x-auto no-scrollbar ${isPhone && displayedTurns.some((t) => t.role === 'user') ? 'hidden' : ''}`}>
-                            <div className="flex items-center gap-1.5 shrink-0">
-                              {currentLesson && (
-                                <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-xl bg-white/90 backdrop-blur-md border border-[#ccfbf1] text-[#0f766e] text-[11px] font-bold">
-                                  <BookOpen className="w-3 h-3 text-sky-400" />
-                                  <span className="truncate max-w-[160px]">{currentLesson.title}</span>
-                                </span>
-                              )}
-                              {[
-                                'Giải thích dễ hiểu',
-                                'Cho ví dụ thực tế',
-                                'Tạo 3 câu trắc nghiệm',
-                                'Tóm tắt công thức'
-                              ].map((chip, idx) => (
-                                <button
-                                  key={idx}
-                                  type="button"
-                                  onClick={() => handleSend(undefined, chip)}
-                                  disabled={isLoading}
-                                  className="text-[11px] font-semibold whitespace-nowrap bg-white/90 hover:bg-white backdrop-blur-md border border-[#ccfbf1] text-[#134e4a] hover:text-[#0f766e] px-2.5 py-1 rounded-xl transition-colors cursor-pointer shrink-0"
-                                >
-                                  {chip}
-                                </button>
-                              ))}
+
+                          {displayedTurns.length === 0 && (
+                            <div className="px-1 pt-2 sm:pt-6">
+                              <h2 className="text-2xl font-bold leading-tight text-slate-900">Em muốn hỏi bài nào?</h2>
+                              {currentLesson && <p className="mt-1 text-sm text-slate-700">{currentLesson.title}</p>}
                             </div>
-                          </div>
+                          )}
 
                           {/* Voice-to-Text Live Banner */}
                           {(isListening || voiceError) && (
@@ -1662,10 +1518,10 @@ export default function AIChatBot({
                             </div>
                           )}
 
-                          {/* Multi-line Frosted Studio Prompt Box (Claudie Style) */}
+                          {/* Question composer */}
                           <form
                             onSubmit={handleSend}
-                            className="backdrop-blur-2xl bg-white/95 sm:bg-white/95 border border-[#b2ebe2] focus-within:border-[#0f766e] rounded-3xl p-3 sm:p-3.5 transition-all shadow-2xl max-lg:flex! max-lg:items-end! max-lg:gap-1! max-lg:rounded-[28px]! max-lg:p-1.5! max-lg:pl-4! max-lg:bg-white/95!"
+                            className="rounded-2xl border border-teal-200 bg-white p-2.5 shadow-sm transition-colors focus-within:border-teal-700 sm:p-3.5"
                           >
                             <textarea
                               rows={isPhone ? 1 : 2}
@@ -1689,19 +1545,14 @@ export default function AIChatBot({
                                   handleSend();
                                 }
                               }}
-                              placeholder={
-                                isListening
-                                  ? 'Đang nghe giọng nói của bạn...'
-                                  : isPhone
-                                  ? 'Hỏi SmartStudy'
-                                  : `Hỏi trợ lý SmartStudy (${activePersona.label}) — Nhấn Enter để gửi, Shift+Enter xuống dòng...`
-                              }
+                              aria-label="Câu hỏi cho SmartStudy"
+                              placeholder={isListening ? 'Đang nghe…' : 'Nhập câu hỏi của em…'}
                               disabled={isLoading}
                               enterKeyHint={isPhone ? 'enter' : 'send'}
-                              className="w-full bg-transparent outline-none resize-none text-xs sm:text-sm text-slate-900 placeholder:text-slate-500 px-2 py-1 leading-relaxed max-lg:flex-1! max-lg:min-w-0! max-lg:px-0! max-lg:py-2.5! max-lg:text-base! max-lg:leading-6! max-lg:max-h-[140px]!"
+                              className="block min-h-11 w-full resize-none bg-transparent px-2 py-2 text-base leading-6 text-slate-900 outline-none placeholder:text-slate-500 max-lg:max-h-[140px]"
                             />
 
-                            <div className="flex items-center justify-between gap-2 pt-2 border-t border-slate-200 mt-1 max-lg:contents!">
+                            <div className="mt-1 flex items-center justify-end gap-2 border-t border-slate-200 pt-2 lg:justify-between">
                               {/* Left composer tools: Persona selector + Quick ASCII theme pill (phone: in the ☰ menu) */}
                               <div className="flex items-center gap-1.5 flex-wrap max-lg:hidden!">
                                 <select
@@ -1817,6 +1668,79 @@ export default function AIChatBot({
                               </div>
                             </div>
                           </form>
+                          {displayedTurns.length === 0 ? (
+                            <div className="grid grid-cols-2 gap-2 pt-2" role="group" aria-label="Gợi ý câu hỏi">
+                                {[
+                                  {
+                                    icon: <BookOpen className="w-4 h-4" />,
+                                    title: currentLesson
+                                      ? `Tóm tắt: ${currentLesson.title}`
+                                      : 'Tóm tắt bài học',
+                                    prompt: currentLesson
+                                      ? `Hãy tóm tắt ngắn gọn các ý chính và công thức quan trọng nhất của bài học "${currentLesson.title}".`
+                                      : `Hãy lập bảng tóm tắt các kiến thức trọng tâm môn ${memory.userProfile.favorite_subject || 'Toán học'} ${memory.userProfile.grade || 'Lớp 6'}.`
+                                  },
+                                  {
+                                    icon: <Target className="w-4 h-4" />,
+                                    title: 'Tìm lỗi thường gặp',
+                                    prompt:
+                                      'Hãy phân tích các lỗi sai kinh điển và bẫy đề thi hay gặp nhất ở chủ đề này kèm cách phòng tránh.'
+                                  },
+                                  {
+                                    icon: <Edit3 className="w-4 h-4" />,
+                                    title: 'Làm bài tập nhanh',
+                                    prompt: currentLesson
+                                      ? `Hãy tạo 3 câu hỏi trắc nghiệm kiểm tra nhanh về bài "${currentLesson.title}" kèm đáp án giải thích.`
+                                      : 'Hãy ra cho bạn 3 câu hỏi trắc nghiệm ôn tập kiến thức kèm lời giải chi tiết.'
+                                  },
+                                  {
+                                    icon: <Brain className="w-4 h-4" />,
+                                    title: 'Mẹo ghi nhớ',
+                                    prompt: currentLesson
+                                      ? `Hãy chỉ cho bạn các mẹo ghi nhớ nhanh và phương pháp giải nhanh cho bài "${currentLesson.title}".`
+                                      : 'Hãy gợi ý các mẹo ghi nhớ công thức lâu và phương pháp giải nhanh trắc nghiệm.'
+                                  }
+                                ].map((card) => (
+                                <button
+                                  key={card.title}
+                                  type="button"
+                                  onClick={() => handleSend(undefined, card.prompt)}
+                                  disabled={isLoading}
+                                  className="flex min-h-11 min-w-0 items-center gap-2 rounded-xl border border-slate-200 bg-white px-3 py-2 text-left text-sm font-semibold leading-snug text-slate-800 hover:border-teal-600 hover:text-teal-800 disabled:opacity-50"
+                                >
+                                  <span aria-hidden="true" className="shrink-0 text-teal-700">{card.icon}</span>
+                                  <span className="min-w-0 break-words">{card.title}</span>
+                                </button>
+                              ))}
+                            </div>
+                          ) : (
+                          <div className="hidden items-center gap-2 overflow-x-auto no-scrollbar lg:flex">
+                            <div className="flex items-center gap-1.5 shrink-0">
+                              {currentLesson && (
+                                <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-xl bg-white/90 backdrop-blur-md border border-[#ccfbf1] text-[#0f766e] text-[11px] font-bold">
+                                  <BookOpen className="w-3 h-3 text-sky-400" />
+                                  <span className="truncate max-w-[160px]">{currentLesson.title}</span>
+                                </span>
+                              )}
+                              {[
+                                'Giải thích dễ hiểu',
+                                'Cho ví dụ thực tế',
+                                'Tạo 3 câu trắc nghiệm',
+                                'Tóm tắt công thức'
+                              ].map((chip, idx) => (
+                                <button
+                                  key={idx}
+                                  type="button"
+                                  onClick={() => handleSend(undefined, chip)}
+                                  disabled={isLoading}
+                                  className="text-[11px] font-semibold whitespace-nowrap bg-white/90 hover:bg-white backdrop-blur-md border border-[#ccfbf1] text-[#134e4a] hover:text-[#0f766e] px-2.5 py-1 rounded-xl transition-colors cursor-pointer shrink-0"
+                                >
+                                  {chip}
+                                </button>
+                              ))}
+                            </div>
+                          </div>
+                          )}
                         </div>
                       </div>
                     </div>

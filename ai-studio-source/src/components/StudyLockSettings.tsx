@@ -749,8 +749,8 @@ export default function StudyLockSettings({ onNavigateTab, studentName = "" }: {
           <ShieldCheck className="w-7 h-7" />
         </div>
         <div>
-          <h1 className="text-2xl font-bold text-slate-900">Khoá học tập</h1>
-          <p className="text-slate-600">Học trước, chơi sau: khoá ứng dụng giải trí cho tới khi hoàn thành câu hỏi, và giới hạn thời gian dùng mỗi ngày.</p>
+          <h1 className="ss-page-title">Khoá học tập</h1>
+          <p className="ss-page-sub">Đặt giới hạn ứng dụng và điều kiện mở khóa.</p>
         </div>
       </header>
       <ParentLinkCard studentName={studentName} />
@@ -767,7 +767,7 @@ export default function StudyLockSettings({ onNavigateTab, studentName = "" }: {
             <li className="flex gap-2"><AlertTriangle className="w-5 h-5 text-amber-600 shrink-0" /><span><b>iPhone:</b> Apple không cho app khác khoá ứng dụng; hãy dùng <b>Cài đặt → Thời gian sử dụng</b>.</span></li>
           </ul>
           {onNavigateTab && (
-            <button type="button" onClick={() => onNavigateTab("download-app")} className="mt-4 min-h-[48px] px-5 rounded-xl bg-indigo-600 text-white font-semibold">
+            <button type="button" onClick={() => onNavigateTab("download-app")} className="ss-action mt-4">
               Tải app về máy
             </button>
           )}

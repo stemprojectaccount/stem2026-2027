@@ -6,7 +6,7 @@ import { SupportAskDialog } from "./support/SupportFirstRun";
 import { PinLoginDialog } from "./PinLogin";
 import { FaceLoginDialog } from "./FaceUnlock";
 import { isSupportActive, setSupportNeed, setSupportProfile, useSupportProfile, type SupportNeed, type SupportProfile } from "../lib/support/profile";
-import { isDesktopApp, isNativeMobileApp } from "../firebase";
+import { canUseRedirectSignIn, isDesktopApp, isNativeMobileApp } from "../firebase";
 import { authErrorMessage, isUserCancelled } from "../lib/authErrorMessage";
 import { getLoginRole, setLoginRole, type LoginRole } from "../lib/familyLink";
 
@@ -198,7 +198,7 @@ export default function FullScreenAuthPortal({
   useEffect(() => { try { localStorage.setItem(SEEN_KEY, "1"); } catch {} }, []);
   const [errorMessage, setErrorMessage] = useState<string | null>(null);
   const [showRedirectOption, setShowRedirectOption] = useState<boolean>(() => {
-    return typeof window !== "undefined" && (
+    return typeof window !== "undefined" && canUseRedirectSignIn() && (
       /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || window.innerWidth < 768
     );
   });
@@ -221,7 +221,7 @@ export default function FullScreenAuthPortal({
       }
       // "Chuyển trang" (redirect) only works in a real browser, never inside the apps
       setShowRedirectOption(
-        !inApp &&
+        !inApp && canUseRedirectSignIn() &&
           ["auth/popup-blocked", "auth/popup-closed-by-user", "auth/operation-not-supported-in-this-environment", "auth/internal-error"].includes(code)
       );
     } finally {
@@ -282,6 +282,22 @@ export default function FullScreenAuthPortal({
           ))}
         </div>
         <p className={`${STEP_SUB} ss-portal-halo`}>Chỉ chọn một lần, lần sau đăng nhập là vào thẳng.</p>
+        {onContinueAsGuest && (
+          // One tap to try it: student, standard mode, guest, straight to the home page (the 12-step guide
+          // stays available from Cài đặt). Took 5 screens before (ChatGPT review, 2026-12-10).
+          <button
+            type="button"
+            onClick={() => {
+              pickWho("student");
+              pickMode("standard");
+              try { localStorage.setItem("smartstudy_tour_done", "1"); } catch {}
+              onContinueAsGuest();
+            }}
+            className={`ss-press min-h-[48px] rounded-2xl border-2 border-[#0d9488] bg-white px-6 text-base font-black text-[#0f766e] hover:bg-[#f0fdfa] ${FOCUS}`}
+          >
+            Học thử ngay, không cần đăng nhập
+          </button>
+        )}
       </main>
       ) : who === "parent" ? (
       <main className="relative z-10 mx-auto flex w-full max-w-md flex-1 items-center justify-center px-3 py-4 sm:px-4 sm:py-6">

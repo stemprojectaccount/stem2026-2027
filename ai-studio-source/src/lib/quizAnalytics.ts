@@ -1,6 +1,9 @@
 import { QuizAttempt, QuizSession, Lesson, WeakTopicRecommendation } from "../types";
 import { detectLessonSubject, SUBJECT_DEFINITIONS } from "../components/LessonLibraryFilterBar";
 
+// Demo attempts (attempt-1 … attempt-15). They used to be written into every new student's history, so a fresh
+// account showed made-up scores, weak topics and even unlocked badges. They are no longer loaded: history starts
+// empty, and copies already saved on a device are removed by loadQuizHistory (real attempts use attempt-<time>).
 export const DEFAULT_QUIZ_ATTEMPTS: QuizAttempt[] = [
   // Session 1: 10 days ago
   {
@@ -202,21 +205,23 @@ export const DEFAULT_QUIZ_ATTEMPTS: QuizAttempt[] = [
 
 const STORAGE_KEY = "smart_study_quiz_history_v2";
 
+const DEMO_IDS = new Set(DEFAULT_QUIZ_ATTEMPTS.map((a) => a.id));
+
 export function loadQuizHistory(): QuizAttempt[] {
   try {
     const raw = localStorage.getItem(STORAGE_KEY);
     if (raw) {
       const parsed = JSON.parse(raw);
-      if (Array.isArray(parsed) && parsed.length > 0) {
-        return parsed;
+      if (Array.isArray(parsed)) {
+        const real = parsed.filter((a: QuizAttempt) => a && !DEMO_IDS.has(a.id));
+        if (real.length !== parsed.length) saveQuizHistory(real); // drop the old demo rows once
+        return real;
       }
     }
   } catch (e) {
     console.error("Error reading quiz history from localStorage", e);
   }
-  // Initialize baseline history
-  saveQuizHistory(DEFAULT_QUIZ_ATTEMPTS);
-  return DEFAULT_QUIZ_ATTEMPTS;
+  return [];
 }
 
 export function saveQuizHistory(history: QuizAttempt[]): void {
@@ -434,9 +439,11 @@ export function buildScoreImprovementTimeline(history: QuizAttempt[]): {
     }
   });
 
-  const firstPointAvg = timeline[0]?.overallAvg || 6.5;
-  const lastPointAvg = timeline[timeline.length - 1]?.overallAvg || 8.5;
-  const overallImprovementDelta = Math.round((lastPointAvg - firstPointAvg) * 10) / 10;
+  // improvement needs at least two days of real results (no made-up 6.5 → 8.5 default)
+  const overallImprovementDelta =
+    timeline.length >= 2
+      ? Math.round(((timeline[timeline.length - 1].overallAvg ?? 0) - (timeline[0].overallAvg ?? 0)) * 10) / 10
+      : 0;
 
   return {
     timeline,
@@ -555,10 +562,12 @@ export function identifyWeakTopics(
         topic: l.topic || l.title,
         subjectId: subId,
         subjectName: subDef ? subDef.name : "Toán học",
-        accuracy: 50,
-        correctCount: 2,
-        totalTested: 5,
-        reason: `Giáo án "${l.title}" chưa hoàn thành bài kiểm tra đánh giá năng lực. Hãy làm đề củng cố để mở khóa danh hiệu mới!`,
+        // no quiz taken yet: no score (this used to show a made-up 2/5, 50%)
+        accuracy: 0,
+        correctCount: 0,
+        totalTested: 0,
+        untested: true,
+        reason: `Em chưa làm bài kiểm tra nào cho "${l.title}". Làm 5 câu để biết mình nắm bài tới đâu.`,
         lessonId: l.id,
         lessonTitle: l.title,
         priority: "medium"

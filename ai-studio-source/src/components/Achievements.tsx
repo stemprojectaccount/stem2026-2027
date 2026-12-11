@@ -81,7 +81,9 @@ function detectNightStudySessions(lessons: Lesson[], quizAttempts: QuizAttempt[]
     }
   }
 
-  if (lastActive) {
+  // lastActive is usually a date only ("2026-12-11"), which JS reads as 00:00 UTC = 07:00 in Vietnam and would
+  // count as an early-morning session for everyone; only a value with a real time of day counts
+  if (lastActive && lastActive.includes("T")) {
     const parsed = new Date(lastActive);
     if (!isNaN(parsed.getTime()) && isNightOwlHour(parsed)) {
       nightSessions = Math.max(nightSessions, 1);
@@ -158,7 +160,10 @@ export function computeUserAchievements(
     lessons.filter((l) => l.completed).length,
     progress.lessonsCompletedCount || 0
   );
-  const noteWroteCount = lessons.filter((l) => l.notes && l.notes.trim().length > 0).length;
+  // Only the student's own lessons count for notes, early-bird and explorer badges: the built-in sample and library
+  // lessons ship with notes and a 07:00 createdAt, which unlocked these for every brand-new account.
+  const ownLessons = lessons.filter((l) => !/^(sample-|lib-|lib2-)/.test(l.id));
+  const noteWroteCount = ownLessons.filter((l) => l.notes && l.notes.trim().length > 0).length;
 
   // Count perfect quiz scores (100% accuracy)
   const perfectQuizCount = quizAttempts.filter(
@@ -166,7 +171,7 @@ export function computeUserAchievements(
   ).length;
 
   // Early Bird detection (05:00 - 07:59 study activity)
-  const nightSessionsCount = detectNightStudySessions(lessons, quizAttempts, progress.lastActive);
+  const nightSessionsCount = detectNightStudySessions(ownLessons, quizAttempts, progress.lastActive);
 
   const rawItems: Omit<AchievementItem, "progressPercent">[] = [
     {
@@ -244,12 +249,12 @@ export function computeUserAchievements(
       title: "Vua Khám Phá",
       englishSubtitle: "Curriculum Explorer",
       description: "Sở hữu hoặc tạo thành công ít nhất 3 bài học trong thư viện.",
-      requirementLabel: `${Math.min(lessons.length, 3)} / 3 bài học`,
+      requirementLabel: `${Math.min(ownLessons.length, 3)} / 3 bài học`,
       category: "lesson",
       emoji: "🧭",
       titleBadgeValue: "🧭 Vua Khám Phá",
-      unlocked: lessons.length >= 3,
-      currentValue: Math.min(lessons.length, 3),
+      unlocked: ownLessons.length >= 3,
+      currentValue: Math.min(ownLessons.length, 3),
       targetValue: 3,
       accentGradient: "from-cyan-500 to-sky-600 text-white",
       iconBg: "bg-cyan-100 border-cyan-300",

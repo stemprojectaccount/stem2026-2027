@@ -619,6 +619,7 @@ Nhiệm vụ: Tạo 20 câu hỏi trắc nghiệm khách quan nhằm thử thác
 
 Yêu cầu:
 - CHỈ dùng kiến thức chương trình THCS Việt Nam (lớp 6 đến lớp 9, GDPT 2018). Tuyệt đối không dùng kiến thức THPT/đại học như đạo hàm, tích phân, giới hạn, lượng giác nâng cao, số phức, logarit.
+- Với mỗi câu, tự xác định lớp (6–9) và chủ đề THCS tương ứng. Nếu đề, lựa chọn nhiễu hoặc lời giải cần kiến thức ngoài lớp 6–9 thì thay bằng câu khác. Tăng độ khó bằng cách kết hợp nhiều bước suy luận đã học, không bằng kiến thức mới.
 - Kiến thức thực tế, chuẩn xác, dựa trên khoa học và dữ liệu tin cậy.
 - Không dùng từ ngữ ảo ma, không châm biếm, không cợt nhả, không văn phong TikTok.
 - Công thức toán/khoa học phải viết đúng chuẩn ký hiệu ($x^2$, $\\sqrt{x}$...).

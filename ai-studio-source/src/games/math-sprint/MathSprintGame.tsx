@@ -199,9 +199,11 @@ export default function MathSprintGame(props: GameComponentProps) {
       ]}
       subjects={["toan"]}
       allowTwoPlayers
+      twoPlayerNote="Hai bạn chơi cùng lúc trên một máy: Người 1 bấm phím 1–4, Người 2 bấm phím 7–0, hoặc chạm vào đáp án."
       fullscreen
       accent="from-sky-500 to-cyan-400"
       art={PoolArt}
+      heroImage="/game-covers/pool-party.webp"
       highScore={props.highScore}
       onSaveHighScore={props.onSaveHighScore}
       onAwardReward={props.onAwardReward}

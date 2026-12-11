@@ -51,7 +51,6 @@ import { loadQuizHistory, buildScoreImprovementTimeline, identifyWeakTopics } fr
 import { getStoredDueFlashcardsCount } from "../lib/spacedRepetition";
 import { 
   WisdomCoinIcon, 
-  MagicGiftBox, 
   getMascotComponent,
   Edupia3DLock 
 } from "./CustomMascots";
@@ -243,16 +242,9 @@ export default function Dashboard({
     } catch {}
   };
 
+  // Real minutes only: a new student starts at 0 (sample minutes used to show "255 phút" to someone who never studied, 2026-12-10)
   const [studyMinutesByDate, setStudyMinutesByDate] = useState<Record<string, number>>(() => {
-    const today = new Date();
-    const baselineTime = [25, 45, 30, 60, 40, 20, 35];
     const seeded: Record<string, number> = {};
-    for (let i = 6; i >= 0; i--) {
-      const d = new Date(today);
-      d.setDate(today.getDate() - i);
-      const isoKey = d.toISOString().split("T")[0];
-      seeded[isoKey] = baselineTime[6 - i];
-    }
     try {
       const raw = localStorage.getItem("smart_study_weekly_minutes_v1");
       if (raw) {
@@ -434,8 +426,6 @@ export default function Dashboard({
   const weeklyStudyDailyData = useMemo(() => {
     const data = [];
     const today = new Date();
-    const baselineLessons = [1, 2, 1, 3, 2, 1, 2];
-    const baselineTime = [25, 45, 30, 60, 40, 20, 35];
     const shortWeekdays = ["CN", "T2", "T3", "T4", "T5", "T6", "T7"];
     const fullWeekdays = ["Chủ Nhật", "Thứ 2", "Thứ 3", "Thứ 4", "Thứ 5", "Thứ 6", "Thứ 7"];
 
@@ -447,7 +437,7 @@ export default function Dashboard({
       const shortDay = shortWeekdays[d.getDay()];
       const fullDay = fullWeekdays[d.getDay()];
       const isToday = i === 0;
-      const minutes = studyMinutesByDate[isoKey] ?? baselineTime[6 - i];
+      const minutes = studyMinutesByDate[isoKey] ?? 0;
       const metTarget = minutes >= dailyStudyTargetMins;
 
       data.push({
@@ -457,7 +447,7 @@ export default function Dashboard({
         fullDateLabel: `${fullDay}, ngày ${dateStr}`,
         minutes,
         "Thời gian học (phút)": minutes,
-        "Bài hoàn thành": baselineLessons[6 - i],
+        "Bài hoàn thành": 0, // completions are not logged per day
         targetMinutes: dailyStudyTargetMins,
         isToday,
         metTarget
@@ -484,12 +474,26 @@ export default function Dashboard({
     };
   }, [weeklyStudyDailyData, dailyStudyTargetMins]);
 
+  // Past weeks are summed from the real per-day minutes (they used to be fixed sample numbers)
   const getWeeklyData = () => {
+    const weekMinutes = (weeksAgo: number) => {
+      let total = 0;
+      for (let i = 0; i < 7; i++) {
+        const d = new Date();
+        d.setDate(d.getDate() - weeksAgo * 7 - i);
+        total += studyMinutesByDate[d.toISOString().split("T")[0]] ?? 0;
+      }
+      return total;
+    };
+    const past = (weeksAgo: number, name: string, shortLabel: string) => {
+      const minutes = weekMinutes(weeksAgo);
+      return { name, shortLabel, fullDateLabel: name, "Bài hoàn thành": 0, "Thời gian học (phút)": minutes, minutes, isToday: false, metTarget: minutes >= dailyStudyTargetMins * 5 };
+    };
     return [
-      { name: "4 tuần trước", shortLabel: "Tuần -3", fullDateLabel: "4 tuần trước", "Bài hoàn thành": 5, "Thời gian học (phút)": 165, minutes: 165, isToday: false, metTarget: true },
-      { name: "3 tuần trước", shortLabel: "Tuần -2", fullDateLabel: "3 tuần trước", "Bài hoàn thành": 7, "Thời gian học (phút)": 210, minutes: 210, isToday: false, metTarget: true },
-      { name: "2 tuần trước", shortLabel: "Tuần -1", fullDateLabel: "2 tuần trước", "Bài hoàn thành": 6, "Thời gian học (phút)": 185, minutes: 185, isToday: false, metTarget: true },
-      { name: "Tuần này", shortLabel: "Tuần này", fullDateLabel: "7 ngày gần nhất", "Bài hoàn thành": completedLessonsCount || 4, "Thời gian học (phút)": weeklyProgressSummary.totalMinutes, minutes: weeklyProgressSummary.totalMinutes, isToday: true, metTarget: weeklyProgressSummary.totalMinutes >= dailyStudyTargetMins * 5 },
+      past(3, "4 tuần trước", "Tuần -3"),
+      past(2, "3 tuần trước", "Tuần -2"),
+      past(1, "2 tuần trước", "Tuần -1"),
+      { name: "Tuần này", shortLabel: "Tuần này", fullDateLabel: "7 ngày gần nhất", "Bài hoàn thành": completedLessonsCount, "Thời gian học (phút)": weeklyProgressSummary.totalMinutes, minutes: weeklyProgressSummary.totalMinutes, isToday: true, metTarget: weeklyProgressSummary.totalMinutes >= dailyStudyTargetMins * 5 },
     ];
   };
 
@@ -602,7 +606,7 @@ export default function Dashboard({
     if (currentActiveLesson) {
       onSelectLesson(currentActiveLesson);
     } else {
-      onSelectTab("learn");
+      onSelectTab("review");
     }
   };
 
@@ -610,243 +614,44 @@ export default function Dashboard({
   const greeting = hour < 11 ? "Chào buổi sáng" : hour < 13 ? "Chào buổi trưa" : hour < 18 ? "Chào buổi chiều" : "Chào buổi tối";
   const studentName = progress.nickname || progress.displayName || "bạn";
   const streakDays = Math.max(0, progress.streak ?? 0);
-  const heroWeekday = ["Chủ nhật", "Thứ hai", "Thứ ba", "Thứ tư", "Thứ năm", "Thứ sáu", "Thứ bảy"][new Date().getDay()];
-  // no per-day history is stored: mark the last `streak` days counting back from today (Mon-first week)
-  const streakWeek = useMemo(() => {
-    const todayIdx = (new Date().getDay() + 6) % 7;
-    return ["T2", "T3", "T4", "T5", "T6", "T7", "CN"].map((label, i) => ({
-      label,
-      today: i === todayIdx,
-      on: i <= todayIdx && todayIdx - i < streakDays,
-    }));
-  }, [streakDays]);
-  // 🇬🇧 shows as the letters "GB" on Windows, so English gets a speech bubble here and on its tile
+  // Windows may render the English flag as “GB”.
   const subjectIcon = (s: { id: string; icon: string }) => (s.id === "english" ? "💬" : s.icon);
-  const marqueeSubjects = subjectBarData.filter((s) => SUBJECT_LOOK[s.id]);
+  const lessonSubject = currentActiveLesson && SUBJECT_DEFINITIONS.find((s) => s.id === detectLessonSubject(currentActiveLesson));
+  const questTab = activeDailyQuest?.text.includes("bài học") ? "learn" : "quiz";
 
   return (
-    <div data-dashboard data-rv className="space-y-6 pb-12">
-      {/* =========================================================================
-          HÀNG 1: LỜI CHÀO CHỮ LỚN (mẫu 17) + KHỐI CHUỖI NGÀY (mẫu 11) + cá voi
-          ========================================================================= */}
-      <section aria-labelledby="ss-hero-title" className="ss-card ss-hero relative overflow-hidden">
-        <div aria-hidden="true" className="ss-bubbles">
-          {Array.from({ length: 10 }, (_, i) => <span key={i} style={{ "--i": i, animationDelay: `${-i * 1.7}s` } as React.CSSProperties} />)}
-        </div>
-        <div aria-hidden="true" className="ss-wave ss-hero-wave absolute! inset-x-0 bottom-0" />
-        <div className="relative grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_auto] gap-6 lg:gap-8 items-center px-5 pt-6 pb-9 sm:px-9 sm:pt-8 sm:pb-11">
-          <div className="min-w-0">
-            <p className="ss-hero-kicker">
-              {heroWeekday} · {streakDays > 0 ? `Ngày thứ ${streakDays} liên tiếp` : "Bắt đầu chuỗi hôm nay"}
-            </p>
-            <h2 id="ss-hero-title" className="ss-hero-h">
-              {greeting}, <span className="ss-hero-name">{studentName}!</span>
-            </h2>
-            <p className="mt-3 leading-relaxed text-slate-600 max-w-[60ch]">
-              Hoàn thành bài “{currentActiveLesson?.title || "Bài 1: Tập hợp và phần tử của tập hợp"}” để nhận thêm XP và Xu.
-            </p>
-            <div className="mt-5 flex flex-wrap gap-3">
-              <button
-                type="button"
-                onClick={openCurrentLesson}
-                className="ss-press ss-spot min-h-12 px-5 rounded-[14px] bg-[#FBBF24] font-bold flex items-center gap-2 shadow-[0_5px_0_#d97706] cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0f766e]"
-                style={{ color: "#1F2937" }}
-              >
-                Học tiếp <ArrowRight className="w-4 h-4" />
-              </button>
-              <button
-                type="button"
-                onClick={() => onSelectTab("quiz")}
-                className="ss-press min-h-12 px-5 rounded-[14px] bg-[#0f766e] text-white font-bold shadow-[0_5px_0_#134e4a] cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FBBF24]"
-              >
-                Luyện tập
-              </button>
-            </div>
-          </div>
-
-          <div className="flex items-end justify-center lg:justify-end gap-3 sm:gap-6">
-            {/* Chuỗi ngày: lửa lớn + số ngày + chấm T2…CN (không có lịch sử từng ngày → đánh dấu lùi từ hôm nay theo số ngày chuỗi) */}
-            <div className="ss-streak flex flex-col items-center text-center shrink-0">
-              <span aria-hidden="true" className="ss-flame relative w-[64px] h-[80px] sm:w-[76px] sm:h-[95px]">
-                <svg viewBox="0 0 64 80" className="absolute inset-0 w-full h-full">
-                  <defs>
-                    <linearGradient id="ss-fl-a" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#fb923c" /><stop offset="1" stopColor="#ea580c" /></linearGradient>
-                  </defs>
-                  <path fill="url(#ss-fl-a)" d="M32 2c4 14 20 22 22 42 2 18-8 32-22 34C18 76 8 64 10 46c1-12 10-18 12-28 4 8 6 12 8 14 0-10 0-20 2-30z" />
-                </svg>
-                <svg viewBox="0 0 64 80" className="absolute inset-0 w-full h-full">
-                  <path fill="#fbbf24" d="M32 32c5 10 13 16 13 28 0 10-6 16-13 16s-13-6-13-14c0-8 6-12 8-18 2 4 3 6 5 8 0-6-1-12 0-20z" />
-                </svg>
-                <svg viewBox="0 0 64 80" className="absolute inset-0 w-full h-full">
-                  <ellipse cx="32" cy="65" rx="6" ry="8" fill="#fef3c7" />
-                </svg>
-              </span>
-              <b className="ss-streak-n font-display font-extrabold text-4xl sm:text-5xl leading-none tabular-nums mt-1">{streakDays}</b>
-              <span className="ss-streak-l text-sm font-bold mt-1">ngày liên tiếp</span>
-              <ol aria-label="Tuần này" className="mt-2.5 flex gap-1">
-                {streakWeek.map((d) => (
-                  <li
-                    key={d.label}
-                    title={`${d.label}: ${d.on ? "đã học" : "chưa học"}`}
-                    data-on={d.on ? "true" : undefined}
-                    data-today={d.today ? "true" : undefined}
-                    className="ss-day w-[26px] h-[26px] rounded-full grid place-items-center text-[10px] font-extrabold"
-                  >
-                    {d.label}
-                    <span className="sr-only">{d.on ? " đã học" : " chưa học"}</span>
-                  </li>
-                ))}
-              </ol>
-            </div>
-            <img
-              src="/mascots/whale/great.webp"
-              alt=""
-              className="pointer-events-none w-[120px] sm:w-[170px] lg:w-[200px] shrink-0 drop-shadow-[0_16px_18px_rgba(19,78,74,0.22)]"
-            />
-          </div>
-        </div>
-      </section>
-
-      {/* Dải chữ chạy tên các môn (mẫu 17): trang trí, dừng khi tắt hiệu ứng */}
-      <div aria-hidden="true" className="ss-marquee">
-        {(["teal", "sun"] as const).map((tone) => (
-          <div key={tone} className={`ss-mq ss-mq-${tone}`}>
-            <div className="ss-mq-track">
-              {[0, 1, 2, 3].flatMap((k) =>
-                marqueeSubjects.map((s) => (
-                  <span key={`${k}-${s.id}`}>
-                    <span>{subjectIcon(s)}</span> {s.name} <i>✦</i>
-                  </span>
-                ))
-              )}
-            </div>
-          </div>
-        ))}
-      </div>
-
-      {/* =========================================================================
-          HÀNG 2: GÓC HỌC TẬP + 3 Ô SỐ LIỆU (XP, xu, cấp; chuỗi ngày đã ở khối lửa phía trên)
-          ========================================================================= */}
-      <div className="grid grid-cols-1 lg:grid-cols-[1.6fr_1fr] gap-5 items-stretch">
-
-        {/* GÓC HỌC TẬP: bài đang học dở */}
-        <div className="ss-card bg-white overflow-hidden flex flex-col">
-          <header className="px-5 py-4 text-white font-bold text-lg" style={{ background: "#0f766e" }}>
-            Góc học tập
-          </header>
-          <div className="p-5 flex-1 flex flex-col gap-3">
-            <div className="flex items-center gap-2 text-xs text-slate-600 font-medium flex-wrap">
-              <span className="font-bold text-slate-700">
-                {currentActiveLesson ? (SUBJECT_DEFINITIONS.find((s) => s.id === detectLessonSubject(currentActiveLesson))?.name ?? "Môn khác") : "Toán học"}
-              </span>
-              <span aria-hidden="true" className="text-slate-300">·</span>
-              <span className="truncate max-w-[220px]">{currentActiveLesson?.topic || "Chương 1: Tập hợp các số tự nhiên"}</span>
-              <span aria-hidden="true" className="text-slate-300">·</span>
-              <span>~12 phút</span>
-            </div>
-            <div>
-              <h3 className="font-display font-bold text-xl text-slate-900 leading-snug">
-                {currentActiveLesson?.title || "Bài 1: Tập hợp và phần tử của tập hợp"}
-              </h3>
-              <p className="mt-1 text-sm text-slate-600">
-                Bài {Math.max(1, lessons.indexOf(currentActiveLesson as Lesson) + 1)} trên {Math.max(1, lessons.length)}
-                {" "}<span aria-hidden="true" className="text-slate-300">·</span>{" "}
-                <span className="font-mono tabular-nums">Mục tiêu tuần: {completedLessonsCount}/{weeklyGoal} bài</span>
+    <div data-dashboard className="space-y-6 pb-12">
+      <section aria-labelledby="ss-hero-title" className="ss-card ss-mint-panel grid items-center gap-4 overflow-hidden p-5 sm:grid-cols-[minmax(0,1fr)_auto] sm:p-7">
+        <div className="min-w-0">
+          <h1 id="ss-hero-title" className="ss-page-title">{greeting}, {studentName}!</h1>
+          {currentActiveLesson && (
+            <div className="mt-4">
+              <p className="text-xs font-semibold text-slate-600">
+                {[lessonSubject?.name, currentActiveLesson.grade].filter(Boolean).join(" · ")}
+              </p>
+              <h2 className="mt-1 text-xl font-bold leading-snug text-slate-900">{currentActiveLesson.title}</h2>
+              <p className="mt-1.5 line-clamp-2 max-w-[62ch] text-sm leading-relaxed text-slate-600">
+                {cleanLessonExcerpt(currentActiveLesson.content)}
               </p>
             </div>
-            <p className="text-sm text-slate-600 leading-relaxed line-clamp-2">
-              {cleanLessonExcerpt(currentActiveLesson?.content)}
-            </p>
-            <div className="space-y-1.5">
-              <div className="flex items-center justify-between text-xs">
-                <span className="font-semibold text-slate-600">Tiến độ hoàn thành bài học</span>
-                <span className="font-mono font-bold text-slate-700 tabular-nums">
-                  {currentActiveLesson?.completed ? "100%" : "65% hoàn thành"}
-                </span>
-              </div>
-              <div className="w-full bg-slate-100 h-2.5 rounded-full overflow-hidden">
-                <div
-                  className="h-full rounded-full bg-[linear-gradient(90deg,#0f766e,#0d9488)] transition-all duration-300"
-                  style={{ width: currentActiveLesson?.completed ? "100%" : "65%" }}
-                />
-              </div>
-              <div className="reveal-on-hover pt-1 flex flex-wrap items-center gap-x-3 gap-y-1 text-[11px] text-slate-600">
-                <span className="flex items-center gap-1 font-medium">
-                  <Check className="w-3.5 h-3.5" style={{ color: "#0f766e" }} /> Lý thuyết trọng tâm
-                </span>
-                <span className="flex items-center gap-1 font-medium">
-                  <Check className="w-3.5 h-3.5" style={{ color: "#0f766e" }} /> Ví dụ minh họa
-                </span>
-                <span className="flex items-center gap-1 font-semibold text-slate-700">
-                  <Clock className="w-3.5 h-3.5" /> Phần tiếp theo: Bài tập vận dụng
-                </span>
-              </div>
-            </div>
-            <div className="mt-auto pt-2 flex flex-wrap items-center gap-3">
-              <button
-                type="button"
-                onClick={openCurrentLesson}
-                className="ss-press ss-spot min-h-11 px-5 rounded-[14px] bg-[#FBBF24] font-bold shadow-[0_5px_0_#d97706] cursor-pointer"
-                style={{ color: "#1F2937" }}
-              >
-                Học tiếp
-              </button>
-              <button
-                type="button"
-                onClick={() => onSelectTab("quiz")}
-                className="ss-press min-h-11 px-5 rounded-[14px] bg-[#0f766e] text-white font-bold shadow-[0_5px_0_#134e4a] cursor-pointer"
-              >
-                Luyện tập
-              </button>
-              <button
-                type="button"
-                onClick={() => onSelectTab("review")}
-                className="min-h-11 px-2 rounded-xl text-sky-700 hover:underline font-semibold text-sm cursor-pointer"
-              >
-                Thư viện ({lessons.length} bài)
-              </button>
-            </div>
-            <div className="text-xs text-slate-600">
-              Học gần nhất: <span className="font-semibold text-slate-800">Hôm nay</span>
-            </div>
-          </div>
-        </div>
-        {/* a new learner (0 XP) gets one low row of 3 tiles plus a hint, not three tall empty tiles */}
-        <div className="flex flex-col gap-2.5 sm:gap-4 min-w-0">
-        <div className={`grid grid-cols-3 gap-2.5 sm:gap-4 content-stretch ${progress.points > 0 ? "lg:grid-cols-1 lg:flex-1" : ""}`}>
-        {[
-          { icon: <Sparkles className="w-6 h-6" style={{ color: "#0f766e" }} />, tint: "bg-blue-50", value: (progress.points || 0).toLocaleString("vi-VN"), label: "Điểm XP" },
-          { icon: <WisdomCoinIcon size={26} />, tint: "bg-amber-50 [html.ss-dark_&]:bg-amber-400/15", value: (progress.coins || 0).toLocaleString("vi-VN"), label: "Xu thưởng" },
-          { icon: <GraduationCap className="w-6 h-6" style={{ color: "#15803D" }} />, tint: "bg-emerald-50 [html.ss-dark_&]:bg-emerald-400/15", value: `Cấp ${progress.level || 1}`, label: progress.titleBadge || "Tập Sự" }
-        ].map((s) => (
-          <div key={s.label} className={`ss-card bg-white p-3 flex flex-col items-start min-w-0 ${progress.points > 0 ? "sm:p-[18px] sm:flex-row sm:items-center gap-2 sm:gap-3.5" : "sm:p-4 gap-2"}`}>
-            <span className={`w-10 h-10 sm:w-[52px] sm:h-[52px] rounded-2xl grid place-items-center shrink-0 shadow-[inset_0_-4px_0_rgba(0,0,0,0.08)] ${s.tint}`}>
-              {s.icon}
-            </span>
-            <div className="min-w-0">
-              <b className={`block font-display font-extrabold text-lg sm:text-2xl leading-tight ${progress.points > 0 ? "lg:text-[34px]" : ""} text-slate-900 tabular-nums truncate`}>{s.value}</b>
-              <small className="text-xs sm:text-sm font-medium text-slate-600 truncate block">{s.label}</small>
-            </div>
-          </div>
-        ))}
-        </div>
-        {!(progress.points > 0) && (
-          <div className="ss-card bg-white p-4 sm:p-5 flex flex-col sm:flex-row lg:flex-col items-start sm:items-center lg:items-start justify-center gap-3 lg:flex-1">
-            <img src="/mascots/whale/hello.webp" alt="" className="hidden sm:block w-16 lg:w-24 shrink-0" />
-            <p className="text-sm sm:text-base font-semibold text-slate-700 leading-snug">
-              Làm bài đầu tiên để nhận <b className="text-[#0f766e]">XP</b> và <b className="text-[#0f766e]">xu thưởng</b>.
-            </p>
-            <button
-              type="button"
-              onClick={() => onSelectTab("quiz")}
-              className="ss-press shrink-0 min-h-11 px-5 rounded-[14px] bg-[#0f766e] text-white font-bold shadow-[0_5px_0_#134e4a] cursor-pointer"
-            >
-              Luyện đề ngay
+          )}
+          <div className="mt-4 flex flex-wrap items-center gap-3">
+            <button type="button" onClick={openCurrentLesson} className="ss-action">
+              {currentActiveLesson ? "Học tiếp" : "Chọn bài đầu tiên"} <ArrowRight className="size-4" aria-hidden="true" />
             </button>
+            {currentActiveLesson && (
+              <button type="button" onClick={() => onSelectTab("review")} className="ss-action-outline">Thư viện</button>
+            )}
           </div>
-        )}
         </div>
-      </div>
+        <img src="/mascots/whale/great.webp" alt="" className="hidden w-28 sm:block lg:w-36" />
+      </section>
+
+      <ul aria-label="Thông tin học tập" className="flex flex-wrap gap-x-6 gap-y-2 border-b border-teal-100 pb-4 text-xs text-slate-700">
+        <li className="flex items-center gap-1.5"><Flame className="size-4 text-amber-600" aria-hidden="true" /><strong>{streakDays}</strong> ngày liên tiếp</li>
+        <li><strong>{completedLessonsCount}/{weeklyGoal}</strong> bài theo mục tiêu tuần</li>
+        <li><strong>{(progress.points || 0).toLocaleString("vi-VN")}</strong> XP</li>
+      </ul>
 
       {/* =========================================================================
           HÀNG 3: MÔN HỌC (mỗi môn một màu) | KẾ HOẠCH HÔM NAY + BẢNG XẾP HẠNG LỚP
@@ -888,7 +693,7 @@ export default function Dashboard({
           {/* KẾ HOẠCH HÔM NAY: nhiệm vụ ngày */}
           <div className="ss-card bg-white p-5">
             <div className="flex items-center justify-between mb-2">
-              <h2 className="font-display font-extrabold text-xl text-slate-900">Kế hoạch hôm nay</h2>
+              <h2 className="font-display font-bold text-xl text-slate-900">Nhiệm vụ hôm nay</h2>
               <span className="font-bold text-slate-700 tabular-nums">{completedQuestsCount}/{dailyQuests.length}</span>
             </div>
             {dailyQuests.length === 0 && <p className="py-3 text-sm text-slate-600">Chưa có nhiệm vụ hôm nay.</p>}
@@ -919,6 +724,11 @@ export default function Dashboard({
                 )}
               </div>
             ))}
+            {activeDailyQuest && !activeDailyQuest.completed && (
+              <button type="button" onClick={() => onSelectTab(questTab)} className="ss-action-outline mt-3">
+                {questTab === "learn" ? "Mở Học bài" : "Mở Luyện đề"}
+              </button>
+            )}
           </div>
 
           {/* BẢNG XẾP HẠNG LỚP */}
@@ -941,9 +751,9 @@ export default function Dashboard({
         </div>
       </div>
 
-      {/* =========================================================================
-          KHỐI CŨ GIỮ LẠI (xếp dưới, cùng kiểu thẻ): thông tin chương trình, chuỗi chuyên cần, nhiệm vụ
-          ========================================================================= */}
+      <details className="ss-disclosure">
+        <summary className="ss-disclosure-title">Tiến độ và công cụ học</summary>
+        <div className="mt-4 space-y-6">
       <div className="ss-card bg-white px-4 py-3 flex flex-col lg:flex-row lg:items-center justify-between gap-2.5 text-xs">
         <div className="flex flex-wrap items-center gap-2 font-medium text-slate-500 min-w-0">
           <span
@@ -979,7 +789,7 @@ export default function Dashboard({
         </div>
       </div>
 
-      <div className="grid grid-cols-1 lg:grid-cols-2 gap-5 items-stretch">
+      <div className="grid grid-cols-1 gap-5">
           {/* Card A: Streak & Consistency */}
           <div className="group ss-card bg-white p-5">
             <div className="flex items-center justify-between">
@@ -1039,69 +849,6 @@ export default function Dashboard({
               </div>
             </div>
           </div>
-
-          {/* Card B: Daily Missions Snapshot (Hugs content height on mobile, no giant empty gap, always shows tasks on mobile) */}
-          <div className="group ss-card bg-white p-5 flex flex-col justify-between gap-3">
-            <div className="space-y-3">
-              <div className="flex items-center justify-between">
-                <div className="flex items-center gap-2.5">
-                  <div className="w-10 h-10 rounded-xl bg-sky-50 border border-sky-200/80 flex items-center justify-center text-sky-600 shrink-0">
-                    <Target className="w-5 h-5 text-sky-600" />
-                  </div>
-                  <div>
-                    <h4 className="font-bold text-sm text-slate-900">Nhiệm vụ hôm nay</h4>
-                    <p className="text-xs sm:text-[11px] text-slate-500">Mở hộp quà tri thức</p>
-                  </div>
-                </div>
-                <span className="font-mono text-xs font-bold text-sky-700 tabular-nums">
-                  {completedQuestsCount}/3 xong
-                </span>
-              </div>
-
-              {/* Top Urgent Task (Layer 1 Visible) */}
-              <div className="p-3 rounded-xl bg-slate-50 border border-slate-200/70 flex items-center justify-between gap-3">
-                <div className="flex items-center gap-2.5 min-w-0">
-                  <div className="w-5 h-5 rounded-md bg-white border border-slate-300 flex items-center justify-center text-sky-600 shrink-0">
-                    {activeDailyQuest?.completed ? <Check className="w-3.5 h-3.5 text-emerald-600" /> : <div className="w-1.5 h-1.5 rounded-full bg-sky-600" />}
-                  </div>
-                  <span className="text-sm sm:text-xs font-medium text-slate-800 leading-snug">
-                    {activeDailyQuest?.text || "Giải 5 câu trắc nghiệm củng cố"}
-                  </span>
-                </div>
-                <button
-                  type="button"
-                  onClick={() => onSelectTab("quiz")}
-                  className="px-3 py-1.5 rounded-lg bg-sky-600 hover:bg-sky-700 text-white font-bold text-xs shrink-0 transition-colors cursor-pointer"
-                >
-                  Làm ngay
-                </button>
-              </div>
-
-              {/* Full Quest Breakdown: always visible on mobile/touch via CSS + clean spacing */}
-              <div className="reveal-on-hover space-y-2 pt-2 border-t border-slate-100">
-                <div className="flex items-center justify-between gap-2 text-sm sm:text-[11px] text-slate-700">
-                  <span>1. Giải trắc nghiệm kiến thức</span>
-                  <span className="text-amber-700 font-semibold font-mono tabular-nums shrink-0">+20 Xu</span>
-                </div>
-                <div className="flex items-center justify-between gap-2 text-sm sm:text-[11px] text-slate-700">
-                  <span>2. Tạo bài học và ghi chú cùng AI</span>
-                  <span className="text-amber-700 font-semibold font-mono tabular-nums shrink-0">+25 Xu</span>
-                </div>
-                <div className="flex items-center justify-between gap-2 text-sm sm:text-[11px] text-slate-700">
-                  <span>3. Tập trung 25 phút Pomodoro</span>
-                  <span className="text-amber-700 font-semibold font-mono tabular-nums shrink-0">+15 Xu</span>
-                </div>
-              </div>
-            </div>
-
-            {/* Bottom Reward indicator */}
-            <div className="pt-2.5 border-t border-slate-100 flex items-center justify-between text-xs sm:text-[11px] text-slate-600">
-              <span className="flex items-center gap-1.5">
-                <MagicGiftBox size={16} /> Hộp quà cuối ngày
-              </span>
-              <span className="font-bold text-sky-700">+50 Xu thưởng</span>
-            </div>
-          </div>
       </div>
 
       {/* =========================================================================
@@ -1151,7 +898,7 @@ export default function Dashboard({
                   <div className="flex items-center justify-between text-[11px]">
                     <span className="font-bold text-sky-700">{rec.subjectName}</span>
                     <span className="font-mono text-amber-700 font-bold tabular-nums">
-                      Đúng {rec.accuracy}%
+                      {rec.untested ? "Chưa làm bài" : `Đúng ${rec.accuracy}%`}
                     </span>
                   </div>
 
@@ -1260,6 +1007,12 @@ export default function Dashboard({
               </div>
             </div>
 
+            {weeklyProgressSummary.totalMinutes === 0 && (
+              <p className="rounded-xl border border-dashed border-[#b2ebe2] bg-[#f0fdfa] px-3 py-2 text-sm text-[#0f766e]">
+                Chưa có dữ liệu học tuần này. Học một bài hoặc bật đồng hồ tập trung, thời gian sẽ được ghi lại ở đây.
+              </p>
+            )}
+
             {/* Consistency Summary Strip */}
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5 pt-1">
               <div className="bg-slate-50 rounded-xl p-3 border border-slate-200/70 space-y-0.5">
@@ -1330,12 +1083,12 @@ export default function Dashboard({
                   <CartesianGrid strokeDasharray="3 3" stroke="#f1f5f9" vertical={false} />
                   <XAxis
                     dataKey="shortLabel"
-                    tick={{ fill: "#475569", fontSize: 11, fontWeight: 600 }}
+                    tick={{ fill: "#475569", fontSize: 13, fontWeight: 600 }}
                     axisLine={{ stroke: "#e2e8f0" }}
                     tickLine={false}
                   />
                   <YAxis
-                    tick={{ fill: "#94a3b8", fontSize: 11 }}
+                    tick={{ fill: "#64748b", fontSize: 13 }}
                     axisLine={false}
                     tickLine={false}
                     unit="p"
@@ -1375,7 +1128,7 @@ export default function Dashboard({
                         value: `Mục tiêu ${dailyStudyTargetMins}p`,
                         position: "insideTopRight",
                         fill: "#b45309",
-                        fontSize: 10,
+                        fontSize: 13,
                         fontWeight: 700
                       }}
                     />
@@ -1436,9 +1189,11 @@ export default function Dashboard({
                   <h3 className="font-display font-black text-lg text-slate-900">
                     Tiến độ điểm số theo môn
                   </h3>
-                  <span className="text-[11px] font-bold text-emerald-700 font-mono tabular-nums">
-                    +{overallImprovementDelta} điểm
-                  </span>
+                  {rawScoreTimeline.length >= 2 && (
+                    <span className="text-[11px] font-bold text-emerald-700 font-mono tabular-nums">
+                      {overallImprovementDelta >= 0 ? "+" : ""}{overallImprovementDelta} điểm
+                    </span>
+                  )}
                 </div>
                 <p className="text-xs text-slate-500 sm:pl-10">
                   Theo dõi xu hướng nâng cao điểm qua các bài test năng lực
@@ -1476,12 +1231,17 @@ export default function Dashboard({
               </div>
             </div>
 
+            {rawScoreTimeline.length === 0 ? (
+              <p className="rounded-xl border border-dashed border-[#b2ebe2] bg-[#f0fdfa] px-4 py-6 text-center text-base text-slate-700">
+                Chưa có lượt làm bài nào. Làm một đề ở <b className="text-[#0f766e]">Luyện đề</b>, điểm từng môn sẽ hiện ở đây.
+              </p>
+            ) : (<>
             {/* Metric Summary Strips */}
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5 pt-1">
               <div className="bg-slate-50 rounded-xl p-3 border border-slate-200/70 space-y-0.5">
                 <span className="text-[10px] font-bold text-slate-400 uppercase tracking-wider block">Mức tăng trưởng</span>
                 <p className="text-base font-black text-emerald-700 font-mono tabular-nums">
-                  +{overallImprovementDelta} <span className="text-xs font-normal text-slate-500">điểm</span>
+                  {overallImprovementDelta >= 0 ? "+" : ""}{overallImprovementDelta} <span className="text-xs font-normal text-slate-500">điểm</span>
                 </p>
               </div>
 
@@ -1495,7 +1255,7 @@ export default function Dashboard({
               <div className="bg-slate-50 rounded-xl p-3 border border-slate-200/70 space-y-0.5">
                 <span className="text-[10px] font-bold text-slate-400 uppercase tracking-wider block">Điểm trung bình</span>
                 <p className="text-base font-black text-sky-900 font-mono tabular-nums">
-                  {rawScoreTimeline[rawScoreTimeline.length - 1]?.overallAvg || 8.6} <span className="text-xs font-normal text-slate-500">/ 10</span>
+                  {rawScoreTimeline[rawScoreTimeline.length - 1]?.overallAvg ?? "—"} <span className="text-xs font-normal text-slate-500">/ 10</span>
                 </p>
               </div>
 
@@ -1514,13 +1274,13 @@ export default function Dashboard({
                   <CartesianGrid strokeDasharray="3 3" stroke="#f1f5f9" vertical={false} />
                   <XAxis 
                     dataKey="date" 
-                    tick={{ fill: "#64748b", fontSize: 11 }} 
+                    tick={{ fill: "#64748b", fontSize: 13 }} 
                     axisLine={{ stroke: "#e2e8f0" }} 
                     tickLine={false} 
                   />
                   <YAxis 
                     domain={[0, 10]} 
-                    tick={{ fill: "#94a3b8", fontSize: 11 }} 
+                    tick={{ fill: "#64748b", fontSize: 13 }} 
                     axisLine={false} 
                     tickLine={false} 
                   />
@@ -1580,6 +1340,7 @@ export default function Dashboard({
                 </LineChart>
               </ResponsiveContainer>
             </div>
+            </>)}
           </div>
 
           {/* CHART B: PHÂN BỔ BÀI HỌC THEO MÔN (BAR CHART) */}
@@ -1631,12 +1392,12 @@ export default function Dashboard({
                   <CartesianGrid strokeDasharray="3 3" stroke="#f1f5f9" vertical={false} />
                   <XAxis 
                     dataKey="shortName" 
-                    tick={{ fill: "#475569", fontSize: 11, fontWeight: 600 }} 
+                    tick={{ fill: "#475569", fontSize: 13, fontWeight: 600 }} 
                     axisLine={{ stroke: "#e2e8f0" }}
                     tickLine={false}
                   />
                   <YAxis 
-                    tick={{ fill: "#94a3b8", fontSize: 11 }} 
+                    tick={{ fill: "#64748b", fontSize: 13 }} 
                     axisLine={false} 
                     tickLine={false}
                     allowDecimals={false}
@@ -1859,13 +1620,13 @@ export default function Dashboard({
                   <CartesianGrid strokeDasharray="3 3" stroke="#f1f5f9" vertical={false} />
                   <XAxis
                     dataKey="dateLabel"
-                    tick={{ fill: "#94a3b8", fontSize: 9 }}
+                    tick={{ fill: "#64748b", fontSize: 13 }}
                     axisLine={false}
                     tickLine={false}
                     interval={6}
                   />
                   <YAxis
-                    tick={{ fill: "#94a3b8", fontSize: 9 }}
+                    tick={{ fill: "#64748b", fontSize: 13 }}
                     axisLine={false}
                     tickLine={false}
                   />
@@ -2020,7 +1781,8 @@ export default function Dashboard({
         </div>
 
       </div>
-
+        </div>
+      </details>
     </div>
   );
 }

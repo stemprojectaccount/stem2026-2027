@@ -1724,7 +1724,7 @@ export default function GeoMathBoard() {
       )}
     >
       <header className="bg-white border-b border-slate-200 px-2 py-1.5 flex flex-wrap items-center gap-1.5 z-30">
-        <h1 className="hidden 2xl:flex text-base font-bold text-slate-800 items-center gap-2 mr-2">
+        <h1 className="sr-only 2xl:not-sr-only 2xl:flex text-base font-bold text-slate-800 items-center gap-2 mr-2">
           <Hexagon className="w-5 h-5 text-[#0f766e]" />
           Vẽ hình nháp
         </h1>
@@ -1738,7 +1738,7 @@ export default function GeoMathBoard() {
             "px-3 font-semibold text-sm shadow-sm",
             showAutoDraw
               ? "bg-[#134e4a] text-white hover:bg-[#1c3059]"
-              : "bg-gradient-to-r from-[#0f766e] to-[#0e8a6a] text-white hover:brightness-110"
+              : "bg-[#0f766e] text-white hover:bg-[#115e59]"
           )}
           title="Dán đề bài, máy tự vẽ hình và gợi ý hướng làm"
         >

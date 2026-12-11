@@ -51,12 +51,25 @@ export interface GameShellProps extends Pick<GameComponentProps, "highScore" | "
   fullscreen?: boolean;
   accent?: string; // tailwind gradient classes for the start banner
   art?: React.ReactNode;
+  /** Illustration for the start banner (e.g. "/game-art/pool-party/hero.webp"); falls back to `art` while missing. */
+  heroImage?: string;
+  /** Label above the subject picker (default "Môn học"; e.g. "Nguồn từ vựng"). */
+  subjectLabel?: string;
+  /** What each difficulty actually changes in this game; shown under the picker. */
+  difficultyHints?: Partial<Record<Difficulty, string>>;
+  /** One line on how two players play (shown when "2 người" is picked). */
+  twoPlayerNote?: string;
   /** Extra controls on the start screen (e.g. a unit picker); receives the current settings. */
   extraSetup?: (settings: GameSettings) => React.ReactNode;
   children: (ctx: GameContext) => React.ReactNode;
 }
 
 const DIFFICULTY_LABEL: Record<Difficulty, string> = { 1: "Dễ", 2: "Vừa", 3: "Khó" };
+const DEFAULT_DIFFICULTY_HINT: Record<Difficulty, string> = {
+  1: "Câu nhận biết, làm trong một bước.",
+  2: "Câu thông hiểu, cần vài bước.",
+  3: "Câu vận dụng, cần suy luận.",
+};
 
 import { rewardFor } from "./rewards";
 export { rewardFor };
@@ -310,7 +323,8 @@ function GameResults({
 
 // ---------- Shell ----------
 export default function GameShell(props: GameShellProps) {
-  const { gameKey, title, tagline, howToPlay, subjects, allowTwoPlayers, fullscreen, accent, art, extraSetup, children, highScore, onSaveHighScore, onAwardReward, onLogEvent, progress } = props;
+  const { gameKey, title, tagline, howToPlay, subjects, allowTwoPlayers, fullscreen, accent, art, heroImage, subjectLabel, difficultyHints, twoPlayerNote, extraSetup, children, highScore, onSaveHighScore, onAwardReward, onLogEvent, progress } = props;
+  const [heroOk, setHeroOk] = useState(true);
   const settingsKey = `smartstudy_game_settings_v1:${gameKey}`;
   const defaultGrade = GAME_GRADES.includes(progress?.grade as never) ? (progress!.grade as string) : "Lớp 6";
   const [settings, setSettings] = useState<GameSettings>(() => {
@@ -449,17 +463,34 @@ export default function GameShell(props: GameShellProps) {
   // ---------- start screen ----------
   const pick = (patch: Partial<GameSettings>) => setSettings((s) => ({ ...s, ...patch }));
   const subjectOptions = GAME_SUBJECT_OPTIONS.filter((s) => subjects.includes(s.id));
+  // "Sổ từ của tôi" is a personal source, not a school subject: shown on its own row
+  const bookOptions = subjectOptions.filter((s) => s.id !== "wordbook");
+  const wordbookOption = subjectOptions.find((s) => s.id === "wordbook");
+  const sel = (on: boolean) => (on ? "border-indigo-600 bg-indigo-50 text-indigo-800" : "border-slate-200 text-slate-700");
+  const summary = [settings.grade, subjectOptions.find((s) => s.id === settings.subject)?.label, DIFFICULTY_LABEL[settings.difficulty], allowTwoPlayers ? (settings.players === 2 ? "2 người" : "1 người") : null].filter(Boolean).join(" · ");
   return (
-    <div className="max-w-3xl mx-auto">
-      <div className={`rounded-2xl p-5 sm:p-7 text-white bg-gradient-to-br ${accent || "from-indigo-600 to-sky-500"} relative overflow-hidden`}>
-        <div className="relative z-10 max-w-[70%]">
-          <h2 className="text-2xl sm:text-3xl font-black">{title}</h2>
-          <p className="mt-1 text-white/90">{tagline}</p>
+    <div className="max-w-5xl mx-auto">
+      {/* Start banner: big illustration on the right (heroImage, else the small SVG art) */}
+      <div className={`rounded-3xl text-white bg-gradient-to-br ${accent || "from-indigo-600 to-sky-500"} relative overflow-hidden min-h-[168px] sm:min-h-[220px] shadow-[0_18px_40px_-24px_rgba(19,78,74,0.65)]`}>
+        {heroImage && heroOk ? (
+          <img
+            src={heroImage}
+            alt=""
+            aria-hidden="true"
+            onError={() => setHeroOk(false)}
+            className="absolute inset-y-0 right-0 h-full w-[62%] sm:w-[58%] object-cover object-center [mask-image:linear-gradient(to_right,transparent,black_38%)]"
+          />
+        ) : (
+          art && <div className="absolute right-3 bottom-0 w-36 sm:w-52 opacity-95" aria-hidden="true">{art}</div>
+        )}
+        <div className="relative z-10 max-w-[62%] sm:max-w-[48%] p-5 sm:p-8">
+          <h2 className="text-2xl sm:text-4xl font-black leading-tight drop-shadow-sm">{title}</h2>
+          <p className="mt-2 text-white/95 sm:text-lg leading-snug">{tagline}</p>
         </div>
-        {art && <div className="absolute right-2 bottom-0 w-32 sm:w-44 opacity-95" aria-hidden="true">{art}</div>}
       </div>
 
-      <div className="mt-4 bg-white rounded-2xl border border-slate-200 p-4 sm:p-5 space-y-4">
+      <div className="mt-4 grid gap-4 lg:grid-cols-[minmax(0,1fr)_320px] items-start">
+      <div className="bg-white rounded-2xl border border-slate-200 p-4 sm:p-6 space-y-4 shadow-[0_10px_30px_-24px_rgba(19,78,74,0.5)]">
         <div className="grid sm:grid-cols-2 gap-4">
           <label className="block">
             <span className="text-sm font-bold text-slate-700">Lớp</span>
@@ -476,19 +507,25 @@ export default function GameShell(props: GameShellProps) {
                 </button>
               ))}
             </div>
+            <p className="mt-1.5 text-sm text-slate-600" aria-live="polite">{difficultyHints?.[settings.difficulty] ?? DEFAULT_DIFFICULTY_HINT[settings.difficulty]}</p>
           </div>
         </div>
 
         {subjectOptions.length > 1 && (
           <div>
-            <span className="text-sm font-bold text-slate-700">Môn học</span>
-            <div className="mt-1 grid grid-cols-2 sm:grid-cols-4 gap-2" role="radiogroup" aria-label="Môn học">
-              {subjectOptions.map((s) => (
-                <button key={s.id} type="button" role="radio" aria-checked={settings.subject === s.id} onClick={() => pick({ subject: s.id })} className={`min-h-[48px] px-2 rounded-lg border-2 text-sm font-semibold flex items-center gap-1.5 ${settings.subject === s.id ? "border-indigo-600 bg-indigo-50 text-indigo-800" : "border-slate-200 text-slate-700"}`}>
+            <span className="text-sm font-bold text-slate-700">{subjectLabel || "Môn học"}</span>
+            <div className="mt-1 grid grid-cols-2 sm:grid-cols-4 gap-2" role="radiogroup" aria-label={subjectLabel || "Môn học"}>
+              {bookOptions.map((s) => (
+                <button key={s.id} type="button" role="radio" aria-checked={settings.subject === s.id} onClick={() => pick({ subject: s.id })} className={`min-h-[48px] px-2 rounded-lg border-2 text-sm font-semibold flex items-center gap-1.5 text-left leading-tight ${sel(settings.subject === s.id)}`}>
                   <span aria-hidden="true">{s.emoji}</span> {s.label}
                 </button>
               ))}
             </div>
+            {wordbookOption && (
+              <button type="button" role="radio" aria-checked={settings.subject === "wordbook"} onClick={() => pick({ subject: "wordbook" })} className={`mt-2 w-full sm:w-auto min-h-[44px] px-3 rounded-lg border-2 border-dashed text-sm font-semibold inline-flex items-center gap-1.5 ${sel(settings.subject === "wordbook")}`}>
+                <span aria-hidden="true">{wordbookOption.emoji}</span> Nguồn riêng: {wordbookOption.label}
+              </button>
+            )}
             {settings.subject === "wordbook" && <p className="mt-1 text-xs text-slate-600">Cần ít nhất 4 từ đã lưu trong Sổ từ (mục Tra từ và Dịch).</p>}
           </div>
         )}
@@ -506,23 +543,39 @@ export default function GameShell(props: GameShellProps) {
                 <Users className="w-4 h-4" /> 2 người cùng máy
               </button>
             </div>
+            {settings.players === 2 && twoPlayerNote && <p className="mt-1.5 text-sm text-slate-600">{twoPlayerNote}</p>}
           </div>
         )}
+
+        <p className="text-sm font-semibold text-[#0f766e] bg-[#f0fdfa] border border-[#ccfbf1] rounded-lg px-3 py-2">Bạn sẽ chơi: {summary}</p>
 
         <div className="flex flex-wrap items-center gap-2 pt-1">
           <button type="button" onClick={start} className="min-h-[52px] px-8 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-lg font-bold inline-flex items-center gap-2">
             <Play className="w-5 h-5" /> Bắt đầu
           </button>
-          <button type="button" onClick={() => setShowHelp((s) => !s)} aria-expanded={showHelp} className="min-h-[48px] px-4 rounded-xl border-2 border-slate-200 font-semibold text-slate-700 inline-flex items-center gap-2">
+          <button type="button" onClick={() => setShowHelp((s) => !s)} aria-expanded={showHelp} className="lg:hidden min-h-[48px] px-4 rounded-xl border-2 border-slate-200 font-semibold text-slate-700 inline-flex items-center gap-2">
             <HelpCircle className="w-4 h-4" /> Cách chơi
           </button>
           {highScore > 0 && <span className="text-sm text-slate-600 ml-auto">Kỷ lục: <b className="tabular-nums">{highScore}</b></span>}
         </div>
         {showHelp && (
-          <ul className="list-disc pl-5 text-slate-700 space-y-1">
-            {howToPlay.map((h) => <li key={h}>{h}</li>)}
-          </ul>
+          <ol className="lg:hidden space-y-2">
+            {howToPlay.map((h, i) => (
+              <li key={h} className="flex gap-3 text-slate-700"><span className="shrink-0 w-7 h-7 rounded-full bg-[#ccfbf1] text-[#0f766e] font-black grid place-items-center">{i + 1}</span><span className="pt-0.5">{h}</span></li>
+            ))}
+          </ol>
         )}
+      </div>
+
+      {/* How to play, always visible beside the settings on wide screens */}
+      <aside className="hidden lg:block bg-[#f0fdfa] rounded-2xl border border-[#b2ebe2] p-5">
+        <h3 className="font-black text-[#134e4a] flex items-center gap-2"><HelpCircle className="w-5 h-5" /> Cách chơi</h3>
+        <ol className="mt-3 space-y-3">
+          {howToPlay.map((h, i) => (
+            <li key={h} className="flex gap-3 text-slate-700"><span className="shrink-0 w-7 h-7 rounded-full bg-white border border-[#b2ebe2] text-[#0f766e] font-black grid place-items-center">{i + 1}</span><span className="pt-0.5 leading-snug">{h}</span></li>
+          ))}
+        </ol>
+      </aside>
       </div>
     </div>
   );

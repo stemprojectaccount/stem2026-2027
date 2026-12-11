@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from "react";
 import { getMascotComponent } from "./CustomMascots";
 import { getAvatarAtLevel } from "../lib/avatarEvolution";
+import { getCharacterAvatar } from "../data/characterAvatars";
 
 const CUSTOM_AVATAR_CACHE_KEY = "smart_study_custom_avatar_data_v1";
 
@@ -45,6 +46,19 @@ export const UserAvatar: React.FC<UserAvatarProps> = ({
         style={{ width: size, height: size }}
       >
         {getMascotComponent(mascotIdx, Math.round(size * 0.95), stage, equippedOutfit)}
+      </div>
+    );
+  }
+
+  // 1b. A character picked from the profile's character grid: "char:<id>"
+  const character = getCharacterAvatar(avatarUrl);
+  if (character) {
+    return (
+      <div
+        className={`relative overflow-hidden shrink-0 rounded-full bg-[radial-gradient(circle_at_50%_35%,#ffffff_0%,#e6fbf6_55%,#bff0e5_100%)] flex items-center justify-center ${showBorder ? "border border-[#b2ebe2] shadow-2xs" : ""} ${className}`}
+        style={{ width: size, height: size }}
+      >
+        <img src={character.src} alt={displayName} draggable={false} className="w-[92%] h-[92%] object-contain" />
       </div>
     );
   }

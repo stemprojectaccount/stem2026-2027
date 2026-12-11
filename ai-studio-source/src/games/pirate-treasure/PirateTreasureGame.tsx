@@ -3,7 +3,7 @@
 // medium (25), golden ones hard (50); one tile hides the captain's treasure (+100 bonus).
 // 12 turns and 4 minutes to reach 300 gold. Gold also buys help: a compass removes 2 wrong
 // answers, an hourglass adds 20 seconds, a shield keeps the turn after a wrong answer.
-import React, { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import React, { type ReactNode, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { Anchor, Clock, Compass, Coins, Hourglass, Shield, Target } from "lucide-react";
 import type { GameComponentProps } from "../types";
 import GameShell, { QuestionPanel, type GameContext } from "../shared/GameShell";
@@ -47,7 +47,47 @@ function makeMap(): Tile[] {
   return tiers.map((tier, i) => ({ tier, state: "closed", treasure: i === treasureAt }));
 }
 
+// ChatGPT art (public/game-art/pirate-treasure, 2026-12); the SVG chests below stay as the fallback.
+const ART = "/game-art/pirate-treasure/";
+const CHEST_ART: Record<Tier, string> = { wood: "ruong-go", silver: "ruong-bac", gold: "ruong-vang" };
+const SHOP_ART: Record<ShopItem, string> = { compass: "la-ban", hourglass: "dong-ho-cat", shield: "khien" };
+const brokenArt = new Set<string>();
+
+function ArtImg({ name, className, fallback }: { name: string; className?: string; fallback: ReactNode }) {
+  const [bad, setBad] = useState(brokenArt.has(name));
+  if (bad) return <>{fallback}</>;
+  return (
+    <img
+      src={`${ART}${name}.webp`}
+      alt=""
+      aria-hidden="true"
+      draggable={false}
+      decoding="async"
+      className={className}
+      onError={() => { brokenArt.add(name); setBad(true); }}
+    />
+  );
+}
+
 function ChestIcon({ tier, state }: { tier: Tier; state: Tile["state"] }) {
+  return (
+    <span className="relative block w-full h-full">
+      <ArtImg
+        name={CHEST_ART[tier]}
+        className={`w-full h-full object-contain drop-shadow-sm ${state === "lost" ? "opacity-40 grayscale" : ""}`}
+        fallback={<ChestSvg tier={tier} state={state} />}
+      />
+      {state === "won" && <span className="absolute -right-0.5 -top-0.5 w-4 h-4 sm:w-5 sm:h-5 rounded-full bg-emerald-600 text-white text-[10px] sm:text-xs font-black grid place-items-center shadow" aria-hidden="true">✓</span>}
+      {state === "lost" && (
+        <svg viewBox="0 0 40 40" className="absolute inset-0 w-full h-full" aria-hidden="true">
+          <path d="M10 10 L30 30 M30 10 L10 30" stroke="#b91c1c" strokeWidth="3.5" strokeLinecap="round" />
+        </svg>
+      )}
+    </span>
+  );
+}
+
+function ChestSvg({ tier, state }: { tier: Tier; state: Tile["state"] }) {
   const t = TIERS[tier];
   if (state === "won") {
     return (
@@ -218,7 +258,7 @@ function IslandRound({ ctx }: { ctx: GameContext }) {
           const can = gold >= it.price && left > 0 && (k !== "compass" || (!!active && outcome.current === null)) && !(k === "shield" && shieldOn);
           return (
             <button key={k} type="button" disabled={!can} onClick={() => buy(k)} aria-label={`${it.label}: ${it.desc}, giá ${it.price} vàng, còn ${left} lần`} className="min-h-[52px] sm:min-h-[44px] px-2 sm:px-3 rounded-xl border-2 border-amber-200 bg-white disabled:opacity-45 disabled:cursor-not-allowed text-xs sm:text-sm font-semibold flex flex-col sm:flex-row items-center justify-center gap-0.5 sm:gap-1.5" title={it.desc}>
-              <span className="inline-flex items-center gap-1"><Icon className="w-4 h-4 text-amber-700" /> {it.label}</span>
+              <span className="inline-flex items-center gap-1"><ArtImg name={SHOP_ART[k]} className="w-7 h-7 object-contain" fallback={<Icon className="w-4 h-4 text-amber-700" />} /> {it.label}</span>
               <span className="inline-flex items-center gap-1">
                 <span className="text-xs text-amber-800 bg-amber-100 rounded px-1.5 tabular-nums">{it.price}🪙</span>
                 <span className="text-xs text-slate-500">×{left}</span>
@@ -249,7 +289,7 @@ function IslandRound({ ctx }: { ctx: GameContext }) {
         <div className="mt-2 flex flex-wrap justify-center gap-3 text-xs font-bold text-slate-800">
           {(Object.keys(TIERS) as Tier[]).map((k) => (
             <span key={k} className="inline-flex items-center gap-1 bg-white/80 rounded-full px-2 py-0.5">
-              <span className="w-3 h-3 rounded-sm" style={{ background: TIERS[k].body }} /> {TIERS[k].label}: {TIERS[k].reward} vàng
+              <ArtImg name={CHEST_ART[k]} className="w-5 h-5 object-contain" fallback={<span className="w-3 h-3 rounded-sm" style={{ background: TIERS[k].body }} />} /> {TIERS[k].label}: {TIERS[k].reward} vàng
             </span>
           ))}
         </div>
@@ -267,7 +307,12 @@ function IslandRound({ ctx }: { ctx: GameContext }) {
           <QuestionPanel q={active.q} hiddenOptions={active.hidden} disabled={ctx.paused} onPick={onPick} onDone={onDone} label="Câu hỏi mở rương" />
         </div>
       )}
-      {!active && !loading && <p className="text-center lg:text-left text-sm text-slate-600 lg:rounded-2xl lg:border-2 lg:border-dashed lg:border-slate-200 lg:p-6">Chọn một rương để mở. Rương càng quý, câu hỏi càng khó. Đồng hồ chỉ chạy khi bạn đang chọn rương.</p>}
+      {!active && !loading && (
+        <div className="flex items-center gap-3 text-sm text-slate-600 lg:rounded-2xl lg:border-2 lg:border-dashed lg:border-slate-200 lg:p-5">
+          <ArtImg name="thuyen-truong" className="w-16 h-16 sm:w-24 sm:h-24 object-contain shrink-0" fallback={null} />
+          <p><b className="text-slate-800">Thuyền trưởng:</b> Chọn một rương để mở. Rương càng quý, câu hỏi càng khó. Đồng hồ chỉ chạy khi bạn đang chọn rương.</p>
+        </div>
+      )}
       </div>
       </div>
     </div>
@@ -300,8 +345,9 @@ export default function PirateTreasureGame(props: GameComponentProps) {
       ]}
       subjects={["toan"]}
       fullscreen
-      accent="from-amber-500 to-sky-500"
+      accent="from-[#134e4a] via-[#0f766e] to-[#f59e0b]"
       art={IslandArt}
+      heroImage="/game-art/pirate-treasure/hero.webp"
       highScore={props.highScore}
       onSaveHighScore={props.onSaveHighScore}
       onAwardReward={props.onAwardReward}

@@ -6,6 +6,7 @@ import { RoundedBoxGeometry } from "three/examples/jsm/geometries/RoundedBoxGeom
 import { RoomEnvironment } from "three/examples/jsm/environments/RoomEnvironment.js";
 import { useMotionOn } from "../../lib/motionPref";
 import { effectsAllowed } from "../../lib/effects";
+import { applyFuzz } from "../mascot3d/fuzz";
 
 // weak device (≤4 cores or ≤4 GB): 1× pixels, no shadow map, one still frame instead of the loop
 const lowEnd = () => (navigator.hardwareConcurrency || 8) <= 4 || ((navigator as Navigator & { deviceMemory?: number }).deviceMemory ?? 8) <= 4;
@@ -36,7 +37,7 @@ export default function PortalScene3D() {
       return; // không có WebGL
     }
     try {
-      renderer.toneMapping = THREE.ACESFilmicToneMapping;
+      renderer.toneMapping = THREE.NeutralToneMapping; // truer colours than ACES (the globe and props looked washed out)
       renderer.toneMappingExposure = 1.05;
       renderer.shadowMap.enabled = !low;
       renderer.shadowMap.type = THREE.PCFSoftShadowMap;
@@ -141,7 +142,7 @@ export default function PortalScene3D() {
 
       // Mặt biển gợn sóng (cá voi mascot bơi trên đó)
       const bien = new THREE.Mesh(new THREE.PlaneGeometry(40, 10, 140, 36),
-        new THREE.MeshStandardMaterial({ color: "#7fcfd9", roughness: 0.6, envMapIntensity: 0.3, transparent: true, opacity: 0.5 }));
+        new THREE.MeshStandardMaterial({ color: "#8fd6de", roughness: 0.6, envMapIntensity: 0.3, transparent: true, opacity: 0.34 }));
       bien.rotation.x = -1.25; bien.position.set(0, -5.4, -1); bien.receiveShadow = true; scene.add(bien);
       const pos = bien.geometry.attributes.position as THREE.BufferAttribute;
       const goc = (pos.array as Float32Array).slice();
@@ -172,6 +173,8 @@ export default function PortalScene3D() {
         const chay = motionRef.current && !low && effectsAllowed(), t = chay ? (performance.now() - t0) / 1000 : 0;
         vat.forEach((m) => {
           if (chay) { m.position.y = m.userData.y0 + Math.sin(t * m.userData.toc + m.userData.pha) * 0.25; m.rotation.y += m.userData.quay * m.userData.toc; }
+          // the Blender globe spins its ball about the tilted axis while the stand stays put
+          if (chay && m.userData.spin) (m.userData.spin as THREE.Object3D).rotateOnAxis(m.userData.spinAxis as THREE.Vector3, 0.006 * m.userData.toc);
           else m.position.y = m.userData.y0;
         });
         for (let i = 0; i < pos.count; i++) {
@@ -185,6 +188,46 @@ export default function PortalScene3D() {
       };
       // Vẽ lại ngay (hủy khung đang chờ để không chạy 2 vòng lặp)
       const kick = () => { cancelAnimationFrame(raf); ve(); };
+      // Blender models (scripts/blender/portal_props.py → public/models/portal-props.glb) replace the
+      // procedural pencil/cap/globe/books once loaded; if the file or loader fails the primitives stay.
+      let dead = false;
+      if (!low) {
+        const props: Record<string, THREE.Group> = { pencil: but, cap: mu, globe: dc, books: sach };
+        import("three/examples/jsm/loaders/GLTFLoader.js")
+          .then(({ GLTFLoader }) => new GLTFLoader().loadAsync("/models/portal-props.glb"))
+          .then((gltf) => {
+            if (dead) { disposeTree(gltf.scene); return; }
+            // felt grain like the mascots (books' cloth covers, the cap); the painted pencil stays smooth
+            applyFuzz(THREE, gltf.scene, 160, /pencil/);
+            Object.entries(props).forEach(([name, group]) => {
+              const src = gltf.scene.getObjectByName(name);
+              if (!src) return;
+              const old = [...group.children];
+              old.forEach((c) => { group.remove(c); disposeTree(c); });
+              [...src.children].forEach((c) => {
+                c.traverse((o) => { if ((o as THREE.Mesh).isMesh) { o.castShadow = true; o.receiveShadow = true; } });
+                group.add(c);
+              });
+              if (name === "globe") {
+                const ball = group.getObjectByName("globe_body");
+                if (ball) {
+                  // ball centre is (0, 0.3, 0) and its axis is tilted 23.5 deg (scripts/blender/portal_props.py)
+                  const tilt = (23.5 * Math.PI) / 180;
+                  const pivot = new THREE.Group();
+                  pivot.position.set(0, 0.3, 0);
+                  group.add(pivot);
+                  group.updateMatrixWorld(true);
+                  pivot.attach(ball);
+                  group.userData.spin = pivot;
+                  group.userData.spinAxis = new THREE.Vector3(Math.sin(tilt), Math.cos(tilt), 0).normalize();
+                  group.userData.quay = 0.0012; // the stand only sways a little
+                }
+              }
+            });
+            kick();
+          })
+          .catch(() => { /* keep the procedural props */ });
+      }
       // Dựng xong khung đầu rồi mới gắn listener: lỗi ở đây rơi vào catch, không để lại listener
       coGian();
       ve();
@@ -199,6 +242,7 @@ export default function PortalScene3D() {
       mo.observe(document.documentElement, { attributes: true, attributeFilter: ["class"] });
 
       return () => {
+        dead = true;
         cancelAnimationFrame(raf);
         kickRef.current = null;
         ro.disconnect();

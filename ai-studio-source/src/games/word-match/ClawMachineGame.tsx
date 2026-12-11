@@ -408,8 +408,9 @@ export default function ClawMachineGame(props: GameComponentProps) {
       ]}
       subjects={["toan", "khtn", "ngu-van", "lich-su-dia-ly", "tieng-anh", "tin-hoc", "gdcd", "wordbook"]}
       fullscreen
-      accent="from-pink-500 to-fuchsia-500"
+      accent="from-[#881337] via-[#be185d] to-[#ec4899]"
       art={ClawArt}
+      heroImage="/game-art/lucky-claw/hero.webp"
       highScore={props.highScore}
       onSaveHighScore={props.onSaveHighScore}
       onAwardReward={props.onAwardReward}

@@ -96,34 +96,35 @@ export function PodcastProvider({
     } catch {}
   }, []);
 
-  // Lưu trữ số phút nghe theo từng ngày (YYYY-MM-DD -> minutes) trong 30 ngày qua
+  // Lưu trữ số phút nghe theo từng ngày (YYYY-MM-DD -> minutes) trong 30 ngày qua.
+  // Real listening only: a new student starts at 0. Older versions wrote a made-up 30-day pattern (about 94
+  // minutes) on first run; when that pattern is found it is subtracted, so only minutes really listened remain.
   const [dailyListeningMap, setDailyListeningMap] = useState<Record<string, number>>(() => {
-    try {
-      const saved = localStorage.getItem("smart_study_podcast_daily_minutes_v1");
-      if (saved) {
-        const parsed = JSON.parse(saved);
-        if (parsed && typeof parsed === "object") return parsed;
-      }
-    } catch {}
-
-    // Khởi tạo dữ liệu mẫu hợp lý cho 30 ngày gần nhất (Mẫu minh họa lịch sử nghe)
-    const seeded: Record<string, number> = {};
-    const today = new Date();
-    const pattern = [
+    const OLD_DEMO_PATTERN = [
       2, 0, 4, 3, 0, 5, 0, 4, 3, 2,
       0, 5, 4, 0, 3, 6, 0, 4, 5, 0,
       3, 4, 2, 0, 5, 4, 3, 5, 4, 5
     ];
-    for (let i = 29; i >= 0; i--) {
-      const d = new Date(today);
-      d.setDate(today.getDate() - i);
-      const key = formatDateKey(d);
-      seeded[key] = pattern[29 - i] ?? 0;
-    }
     try {
-      localStorage.setItem("smart_study_podcast_daily_minutes_v1", JSON.stringify(seeded));
+      const saved = localStorage.getItem("smart_study_podcast_daily_minutes_v1");
+      if (saved) {
+        const parsed = JSON.parse(saved);
+        if (parsed && typeof parsed === "object") {
+          const keys = Object.keys(parsed).sort();
+          const firstDays = keys.slice(0, 29).map((k) => Number(parsed[k]) || 0);
+          const isDemo = keys.length >= 30 && firstDays.every((v, i) => v === OLD_DEMO_PATTERN[i]);
+          if (!isDemo) return parsed;
+          const cleaned: Record<string, number> = {};
+          keys.forEach((k, i) => {
+            const real = Math.round(((Number(parsed[k]) || 0) - (OLD_DEMO_PATTERN[i] ?? 0)) * 10) / 10;
+            if (real > 0) cleaned[k] = real;
+          });
+          localStorage.setItem("smart_study_podcast_daily_minutes_v1", JSON.stringify(cleaned));
+          return cleaned;
+        }
+      }
     } catch {}
-    return seeded;
+    return {};
   });
 
   const recordListeningMinutes = useCallback((minutesToAdd: number) => {
