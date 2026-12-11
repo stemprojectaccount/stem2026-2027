@@ -8,7 +8,7 @@ import express from "express";
 export const EDGE_VOICES = {
   Lan: "vi-VN-HoaiMyNeural",
   Minh: "vi-VN-NamMinhNeural",
-  "en-US": "en-US-AvaNeural",
+  "en-US": "en-US-AvaMultilingualNeural",
   "en-GB": "en-GB-SoniaNeural",
 } as const;
 
@@ -57,7 +57,23 @@ export async function edgeSpeakVoice(text: string, voice: string, rate: string, 
 // Lessons, podcasts and read-aloud mix the two languages, so each English run is read by a native English voice
 // of the same gender and the MP3 pieces are joined (same Edge format, so the frames simply follow each other).
 
-const EN_VOICE_FOR: Record<string, string> = { Lan: "en-US-AvaNeural", Minh: "en-US-AndrewNeural" };
+// Newer "Multilingual" voices sound most like a native speaker talking; the classic ones are the fallback
+// when they are slow to answer. Rates stay well below native speed so THCS students can follow (user, 11/12).
+const EN_VOICE_FOR: Record<string, [string, string]> = {
+  Lan: ["en-US-AvaMultilingualNeural", "en-US-AvaNeural"],
+  Minh: ["en-US-AndrewMultilingualNeural", "en-US-AndrewNeural"],
+};
+export const EN_RATE = { normal: "-20%", slow: "-35%" };
+
+/** English in a native voice: the Multilingual voice first, the classic one if that fails. */
+export async function edgeSpeakEnglish(text: string, voices: [string, string], slow: boolean): Promise<Buffer> {
+  const rate = slow ? EN_RATE.slow : EN_RATE.normal;
+  try {
+    return await edgeSpeakVoice(text, voices[0], rate, 2);
+  } catch {
+    return edgeSpeakVoice(text, voices[1], rate, 2);
+  }
+}
 
 // One Vietnamese syllable written without tone marks: initial? + vowel group + final?
 const VI_SYLLABLE = /^(ngh|ng|nh|ch|gh|gi|kh|ph|qu|th|tr|[bcdghklmnprstvx])?(oai|oay|uay|uoi|uya|uye|uyu|ieu|yeu|uou|ai|ao|au|ay|eo|eu|ia|ie|iu|oa|oe|oi|oo|ua|ue|ui|uo|uu|uy|ya|ye|io|[aeiouy])(ch|ng|nh|[cmnpt])?$/;
@@ -112,7 +128,7 @@ export async function edgeSpeakMixed(text: string, speaker: string, slow: boolea
       parts.map((p) =>
         p.lang === "en"
           ? // an English piece that keeps failing is read by the Vietnamese voice rather than losing the sentence
-            edgeSpeakVoice(p.text, enVoice, slow ? "-18%" : "-8%", 3).catch(() => edgeSpeak(p.text, speaker, slow))
+            edgeSpeakEnglish(p.text, enVoice, slow).catch(() => edgeSpeak(p.text, speaker, slow))
           : edgeSpeak(p.text, speaker, slow, 3),
       ),
     );

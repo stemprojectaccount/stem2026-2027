@@ -44,7 +44,7 @@ function playUrl(url: string, rate = 1, startMs = 0): Promise<boolean> {
 async function nativeSpeak(text: string, lang: string, slow: boolean): Promise<boolean> {
   try {
     const { TextToSpeech } = await import("@capacitor-community/text-to-speech");
-    await TextToSpeech.speak({ text, lang, rate: slow ? 0.6 : 0.95, pitch: 1, volume: 1, category: "playback" });
+    await TextToSpeech.speak({ text, lang, rate: slow ? 0.6 : 0.82, pitch: 1, volume: 1, category: "playback" });
     return true;
   } catch {
     return false;
@@ -66,7 +66,7 @@ function webSpeak(text: string, lang: string, slow: boolean): Promise<boolean> {
     const u = new SpeechSynthesisUtterance(text);
     u.voice = voice;
     u.lang = voice.lang;
-    u.rate = slow ? 0.65 : 0.95;
+    u.rate = slow ? 0.65 : 0.85; // a bit slower than native speech so students can follow
     u.onend = () => resolve(true);
     u.onerror = () => resolve(false);
     window.speechSynthesis.speak(u);

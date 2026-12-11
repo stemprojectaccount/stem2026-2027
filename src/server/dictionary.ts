@@ -387,7 +387,10 @@ export function registerDictionaryRoutes(app: Express, ai: AiClient, opts: { dat
     let buf = ttsCache.get(key);
     if (!buf) {
       // natural neural voice first (Ava US / Sonia UK), then the older Google voice
-      buf = await edgeSpeakVoice(text, EDGE_VOICES[lang], slow ? "-35%" : "-5%").catch(() => undefined);
+      // a bit slower than native speech so students can follow (Multilingual Ava for US, Sonia for UK)
+      buf = await edgeSpeakVoice(text, EDGE_VOICES[lang], slow ? "-40%" : "-18%")
+        .catch(() => (lang === "en-US" ? edgeSpeakVoice(text, "en-US-AvaNeural", slow ? "-40%" : "-18%") : undefined))
+        .catch(() => undefined);
       if (buf) ttsCache.set(key, buf);
     }
     if (!buf) {
