@@ -12,14 +12,14 @@ type Pack = { id: string; icon: React.ComponentType<{ className?: string }>; lab
 // không theo tên khuyết tật. Nhiều nút dùng chung một cài đặt; tắt nút này không tắt cài đặt mà nút khác đang dùng.
 // `hint` says in plain words when to pick the area (W3C COGA: make the purpose of each part clear).
 const AREAS: { id: string; title: string; hint: string; packs: Pack[]; talkTool?: boolean }[] = [
-  { id: "hear", title: "Nghe, nói", hint: "Khi bạn khó nghe tiếng, hoặc khó nói thành lời", talkTool: true, packs: [{ id: "see", icon: Ear, label: "Báo bằng hình và rung", patch: { visualFeedback: true, vibration: true } }] },
+  { id: "hear", title: "Khiếm thính", hint: "Khi bạn không nghe được hoặc nghe kém, khó nói thành lời", talkTool: true, packs: [{ id: "see", icon: Ear, label: "Báo bằng hình ảnh các nội dung thông tin và rung", patch: { visualFeedback: true, vibration: true } }] },
   {
     id: "move",
-    title: "Vận động",
+    title: "Khuyết tật về vận động",
     hint: "Khi tay khó bấm nhanh, bấm trúng nút nhỏ",
     packs: [
       { id: "tap", icon: TimerOff, label: "Không tính giờ", patch: { timeMode: "off" } },
-      { id: "voice", icon: Mic, label: "Ra lệnh bằng giọng", patch: { voiceAssistant: true } },
+      { id: "voice", icon: Mic, label: "Ra lệnh bằng giọng nói", patch: { voiceAssistant: true } },
     ],
   },
 ];
@@ -27,8 +27,8 @@ const PACKS = AREAS.flatMap((a) => a.packs);
 // support mode picked one difficulty: show only its area
 const AREA_OF: Record<SupportNeed, string> = { hearing: "hear", motor: "move" };
 const NEED_CHOICES: { id: SupportNeed; icon: React.ComponentType<{ className?: string }>; label: string }[] = [
-  { id: "hearing", icon: Ear, label: "Khó nghe" },
-  { id: "motor", icon: Hand, label: "Khó vận động" },
+  { id: "hearing", icon: Ear, label: "Khiếm thính" },
+  { id: "motor", icon: Hand, label: "Khuyết tật về vận động" },
 ];
 
 const packOn = (p: SupportProfile, patch: Partial<SupportProfile>) => (Object.keys(patch) as (keyof SupportProfile)[]).every((k) => p[k] === patch[k]);
@@ -219,12 +219,12 @@ export default function SupportSettingsCard({ value, onChange }: { value?: Suppo
           <div className="mt-3 divide-y divide-[#b2ebe2] border-t border-[#b2ebe2]">
             {need === "hearing" ? (
               <>
-                <Toggle id="support-visual" on={p.visualFeedback} onChange={(v) => setSupportProfile({ visualFeedback: v })} icon={Eye} title="Báo bằng hình" desc="Hiện ✓ hoặc ✗ lớn khi làm bài." />
+                <Toggle id="support-visual" on={p.visualFeedback} onChange={(v) => setSupportProfile({ visualFeedback: v })} icon={Eye} title="Báo bằng hình ảnh các nội dung thông tin" desc="Hiện ✓ hoặc ✗ lớn và chữ thay cho âm thanh." />
                 {vibrate && <Toggle id="support-vibrate" on={p.vibration} onChange={(v) => setSupportProfile({ vibration: v })} icon={Vibrate} title="Rung thông báo" desc="Máy rung khi trả lời." />}
               </>
             ) : (
               <>
-                <Toggle id="support-voice" on={p.voiceAssistant} onChange={(v) => setSupportProfile({ voiceAssistant: v })} icon={Mic} title="Ra lệnh bằng giọng" desc="Gọi “Này SmartStudy” rồi nói điều bạn cần." />
+                <Toggle id="support-voice" on={p.voiceAssistant} onChange={(v) => setSupportProfile({ voiceAssistant: v })} icon={Mic} title="Ra lệnh bằng giọng nói" desc="Nói “Này SmartStudy”, rồi nói việc bạn muốn làm, ví dụ “mở bài học”." />
                 <Toggle id="support-time" on={p.timeMode === "off"} onChange={(v) => setSupportProfile({ timeMode: v ? "off" : "normal" })} icon={TimerOff} title="Không tính giờ" desc="Bỏ đồng hồ khi làm bài." />
               </>
             )}

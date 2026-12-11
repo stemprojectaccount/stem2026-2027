@@ -1,5 +1,5 @@
 import React, { Suspense, lazy, useEffect, useState } from "react";
-import { ArrowLeft, ArrowRight, RefreshCw, AlertCircle, WifiOff, ShieldCheck, Globe, Check, Captions, Vibrate, Mic, TimerOff, Ear, Hand, Settings, BookOpen, ListChecks, Languages, Gamepad2, KeyRound, ScanFace } from "lucide-react";
+import { ArrowLeft, ArrowRight, RefreshCw, AlertCircle, WifiOff, ShieldCheck, Globe, Check, Captions, Vibrate, Mic, TimerOff, Ear, Hand, Settings, KeyRound, ScanFace } from "lucide-react";
 import { BrandLogo, WhaleMascot } from "./CustomMascots";
 import LiftCard from "./LiftCard";
 import { SupportAskDialog } from "./support/SupportFirstRun";
@@ -31,25 +31,16 @@ const SEEN_KEY = "smartstudy_login_seen_v1";
 // Standard mode turns the help back off, including the voice assistant (off by default).
 const SUPPORT_OFF: Partial<SupportProfile> = { visualFeedback: false, vibration: false, timeMode: "normal", voiceAssistant: false };
 const NEEDS: { id: SupportNeed; icon: React.ComponentType<{ className?: string }>; label: string; hint: string; keys: (keyof SupportProfile)[] }[] = [
-  { id: "hearing", icon: Ear, label: "Khó nghe", hint: "Báo bằng hình, chữ và rung thay cho âm thanh", keys: ["visualFeedback", "vibration"] },
-  { id: "motor", icon: Hand, label: "Khó vận động", hint: "Nói thay cho bấm, làm bài không tính giờ", keys: ["voiceAssistant", "timeMode"] },
+  { id: "hearing", icon: Ear, label: "Khiếm thính", hint: "Thông tin hiện bằng hình ảnh, chữ và rung thay cho âm thanh", keys: ["visualFeedback", "vibration"] },
+  { id: "motor", icon: Hand, label: "Khuyết tật về vận động", hint: "Dùng giọng nói thay cho bấm, làm bài không tính giờ", keys: ["voiceAssistant", "timeMode"] },
 ];
 
 const SUPPORT_SWITCHES: { key: keyof SupportProfile; on: SupportProfile[keyof SupportProfile]; off: SupportProfile[keyof SupportProfile]; icon: React.ComponentType<{ className?: string }>; label: string; hint: string }[] = [
-  { key: "visualFeedback", on: true, off: false, icon: Captions, label: "Báo bằng hình", hint: "Báo đúng, sai, hết giờ bằng hình và chữ" },
+  { key: "visualFeedback", on: true, off: false, icon: Captions, label: "Báo bằng hình ảnh các nội dung thông tin", hint: "Đúng, sai, hết giờ và các thông báo hiện bằng hình ảnh và chữ" },
   { key: "vibration", on: true, off: false, icon: Vibrate, label: "Rung thông báo", hint: "Điện thoại rung khi có thông báo" },
-  { key: "voiceAssistant", on: true, off: false, icon: Mic, label: "Ra lệnh bằng giọng", hint: "Gọi “Này SmartStudy” rồi nói điều bạn cần" },
+  { key: "voiceAssistant", on: true, off: false, icon: Mic, label: "Ra lệnh bằng giọng nói", hint: "Nói “Này SmartStudy”, rồi nói việc bạn muốn làm, ví dụ “mở bài học”" },
   { key: "timeMode", on: "off", off: "normal", icon: TimerOff, label: "Không tính giờ", hint: "Bỏ đồng hồ đếm giờ khi làm bài" },
 ];
-const STANDARD_FEATURES = [
-  { icon: BookOpen, label: "Bài học" },
-  { icon: ListChecks, label: "Luyện đề" },
-  { icon: Languages, label: "Từ điển" },
-  { icon: Gamepad2, label: "Trò chơi ôn tập" },
-];
-
-// Feature rows on the mode cards: white icon bubble on mint (Task 17: one tint from the app palette)
-const ROW_TINTS = ["ss-row-mint"];
 
 // Help symbols floating around the support whale (hearing, vibration, voice, sign); no wheelchair sign by request
 const WHALE_BADGES = [
@@ -69,7 +60,7 @@ const CHOICE_CARD = "ss-clay flex flex-col [&>div]:flex-1 [&>div>div:last-child]
 const CHOICE_BODY = "flex flex-1 w-full flex-col items-center gap-2 px-2.5 py-3 text-center sm:gap-2.5 sm:px-5 sm:py-[18px]";
 // fixed height so the whale never runs into the title below it
 // (flex, not grid: a grid row grows to the image's own size and lets it spill over the title)
-const IMG_BOX = "relative flex h-[76px] w-[76px] shrink-0 items-center justify-center lg:h-[112px] lg:w-[112px]";
+const IMG_BOX = "relative flex h-[96px] w-[96px] shrink-0 items-center justify-center lg:h-[140px] lg:w-[140px]";
 const CARD_TITLE = "font-display text-[17px] font-black leading-tight text-[#134e4a] sm:text-xl";
 const CARD_TEXT = "text-[13px] font-medium leading-snug text-slate-600 sm:text-[15px]";
 const PILL = "ss-press mt-auto flex min-h-[44px] w-full items-center justify-center gap-2 rounded-full px-3 text-sm font-black uppercase leading-tight sm:min-h-[48px] sm:text-[15px]";
@@ -95,7 +86,6 @@ function ImgGlow({ tint }: { tint: string }) {
 /** One of the two big cards of the first step: happy whale = standard, whale with help symbols = support. */
 function ModeCard({ mode, onPick, picked }: { mode: Mode; onPick: (m: Mode) => void; picked: boolean }) {
   const support = mode === "support";
-  const rows = support ? SUPPORT_SWITCHES : STANDARD_FEATURES;
   // The card is a div (click anywhere) with a real button inside for keyboard and screen readers: a whole
   // card made of one <button> lost its stretch layout in the desktop app's older Chromium.
   return (
@@ -115,17 +105,11 @@ function ModeCard({ mode, onPick, picked }: { mode: Mode; onPick: (m: Mode) => v
               </span>
             ))}
         </div>
-        <h2 className={CARD_TITLE}>{support ? "Chế độ hỗ trợ" : "Chế độ tiêu chuẩn"}</h2>
-        <ul aria-hidden className="grid w-full min-w-0 gap-1.5 text-left sm:gap-2">
-          {rows.map(({ icon: Icon, label }, i) => (
-            <li key={label} className={`flex items-center gap-1.5 rounded-2xl py-0.5 sm:rounded-full pl-0.5 pr-2 text-[11px] font-extrabold leading-tight sm:gap-2.5 sm:py-[5px] sm:pl-[5px] sm:pr-3.5 sm:text-sm ${ROW_TINTS[i % ROW_TINTS.length]}`}>
-              <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-white shadow-sm sm:h-[30px] sm:w-[30px]">
-                <Icon className="h-3.5 w-3.5 sm:h-4 sm:w-4" />
-              </span>
-              {label}
-            </li>
-          ))}
-        </ul>
+        <h2 className={CARD_TITLE}>{support ? "Chế độ hỗ trợ học tập" : "Chế độ tiêu chuẩn"}</h2>
+        {/* one short line instead of the feature list (user, 11/12: keep the two cards clean) */}
+        <p className={`${CARD_TEXT} mb-1`}>
+          {support ? "Dành cho HSKT: khiếm thính, khuyết tật về vận động" : "Dành cho mọi học sinh"}
+        </p>
         <button type="button" className={`${PILL} ${support ? PILL_TONE.teal : PILL_TONE.yellow} ${FOCUS}`}>
           <span className="sm:hidden">{support ? "Hỗ trợ" : "Tiêu chuẩn"}</span>
           <span className="hidden sm:inline">{support ? "Vào chế độ hỗ trợ" : "Vào chế độ tiêu chuẩn"}</span>
@@ -401,7 +385,7 @@ export default function FullScreenAuthPortal({
                 Học khi mất wifi
               </span>
               <div className={`${STEP_HEAD} pt-6 sm:pt-4`}>
-                <p className="ss-page-kicker">{mode === "support" ? `Hỗ trợ: ${need === "motor" ? "khó vận động" : "khó nghe"}` : "Chế độ tiêu chuẩn"}</p>
+                <p className="ss-page-kicker">{mode === "support" ? `HSKT: ${need === "motor" ? "khuyết tật về vận động" : "khiếm thính"}` : "Chế độ tiêu chuẩn"}</p>
                 <h2 className={STEP_TITLE}>Vào <span className="ss-accent">học</span></h2>
               </div>
 
