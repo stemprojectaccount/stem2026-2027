@@ -121,7 +121,7 @@ function Sidebar({
     },
     {
       id: "knowledge-map",
-      label: "Khám phá",
+      label: "Bản đồ tri thức",
       icon: Compass,
     },
     {
@@ -163,12 +163,12 @@ function Sidebar({
     },
     {
       id: "study-lock",
-      label: "Khoá học tập",
+      label: "Khóa học tập",
       icon: ShieldCheck,
     },
     {
       id: "pk",
-      label: "Đấu trường",
+      label: "Đấu trường PK",
       icon: Zap,
     },
     {
@@ -178,7 +178,7 @@ function Sidebar({
     },
     {
       id: "shop",
-      label: "Cửa hàng quà",
+      label: "Cửa hàng",
       icon: ShoppingBag,
     },
     {
@@ -210,7 +210,7 @@ function Sidebar({
     },
     {
       id: "profile",
-      label: "Tài khoản",
+      label: "Hồ sơ",
       icon: User,
     },
     {

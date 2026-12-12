@@ -11,6 +11,8 @@ import html2canvas from "html2canvas";
 import { useReactToPrint } from "react-to-print";
 import { buildPublicLessonUrl } from "../lib/shareLink";
 import EasyReadPanel from "./support/EasyReadPanel";
+import { LessonImages, LessonVideos, YouTubeSearchLink, useLessonMedia } from "./LessonMedia";
+import { isSgkId } from "../lib/sgk";
 import { apiUrl } from "../lib/apiBase";
 import { loudAudio } from "../lib/loudAudio";
 import { speakVi } from "../features/tools/conversation/speakVi";
@@ -29,6 +31,7 @@ interface LessonReaderProps {
   onUpdateNotes: (lessonId: string, notes: string) => void;
   onToggleComplete: (lessonId: string) => void;
   onStartQuizFromLesson: (lesson: Lesson) => void;
+  onMediaFound?: (lessonId: string, media: Pick<Lesson, "images" | "videos">) => void;
 }
 
 type FontSize = "small" | "normal" | "large" | "xlarge" | "huge";
@@ -106,7 +109,11 @@ export default function LessonReader({
   onUpdateNotes, 
   onToggleComplete,
   onStartQuizFromLesson,
+  onMediaFound,
 }: LessonReaderProps) {
+  const media = useLessonMedia(lesson, onMediaFound);
+  // textbook lessons show the pictures right after the explanation, before the worked examples
+  const imagesInText = isSgkId(lesson.id) && /^## Ví dụ/m.test(lesson.content || "");
   const [notes, setNotes] = useState(lesson.notes || "");
   const [isPrinting, setIsPrinting] = useState(false);
   const [saveStatus, setSaveStatus] = useState<"idle" | "saving" | "saved">("idle");
@@ -1673,32 +1680,32 @@ export default function LessonReader({
 
   // Typography CSS classes mapped to user fontSize choice
   const typographyClasses = useMemo(() => {
-    let bodySize = "text-[17px] md:text-[18px]";
+    let bodySize = "[--lesson-body-size:17px] md:[--lesson-body-size:18px]";
     let h1Size = "text-2xl md:text-3xl";
     let h2Size = "text-xl md:text-2xl";
     let h3Size = "text-lg md:text-xl";
     let quoteSize = "text-[17px] md:text-[18px]";
 
     if (fontSize === "small") {
-      bodySize = "text-[16px]";
+      bodySize = "[--lesson-body-size:16px]";
       h1Size = "text-xl md:text-2xl";
       h2Size = "text-lg md:text-xl";
       h3Size = "text-base md:text-lg";
       quoteSize = "text-[16px]";
     } else if (fontSize === "large") {
-      bodySize = "text-lg md:text-[19px]";
+      bodySize = "[--lesson-body-size:18px] md:[--lesson-body-size:19px]";
       h1Size = "text-3xl md:text-4xl";
       h2Size = "text-2xl md:text-3xl";
       h3Size = "text-xl md:text-2xl";
       quoteSize = "text-lg md:text-[19px]";
     } else if (fontSize === "xlarge") {
-      bodySize = "text-xl md:text-[22px]";
+      bodySize = "[--lesson-body-size:20px] md:[--lesson-body-size:22px]";
       h1Size = "text-3xl md:text-[40px]";
       h2Size = "text-2xl md:text-3xl";
       h3Size = "text-xl md:text-2xl";
       quoteSize = "text-xl md:text-[22px]";
     } else if (fontSize === "huge") {
-      bodySize = "text-2xl md:text-[25px]";
+      bodySize = "[--lesson-body-size:24px] md:[--lesson-body-size:25px]";
       h1Size = "text-4xl md:text-5xl";
       h2Size = "text-3xl md:text-4xl";
       h3Size = "text-2xl md:text-3xl";
@@ -1749,7 +1756,7 @@ export default function LessonReader({
         />
       </div>
 
-      <header className="space-y-2 px-1">
+      <header className="space-y-1.5 px-1">
         <button type="button" onClick={handleBackWithScrollSave} className={readerAction}>
           <ArrowLeft aria-hidden="true" className="size-4" />
           Thư viện
@@ -1757,16 +1764,16 @@ export default function LessonReader({
         <h1 className="break-words text-3xl font-bold leading-tight text-slate-900 md:text-4xl">
           {lesson.title}
         </h1>
-        <p className="flex flex-wrap gap-x-2 gap-y-1 text-sm text-slate-600">
+        <div className="flex flex-wrap gap-x-2 gap-y-1 text-sm text-slate-600">
           {lesson.grade && <span>{lesson.grade}</span>}
-          {lesson.bookName && <span>{lesson.bookName}</span>}
-          <span>Khoảng {readingTimeMinutes} phút đọc</span>
-        </p>
+          {lesson.bookName && <span>· {lesson.bookName}</span>}
+          <span>· Khoảng {readingTimeMinutes} phút đọc</span>
+        </div>
       </header>
 
       <section
         aria-label="Công cụ đọc bài"
-        className={`z-30 rounded-xl border border-slate-200 bg-white px-2 py-1.5 sm:px-3 ${speechStatus !== "idle" ? "sticky top-0 has-[section_button[aria-pressed=true]]:relative" : "relative"}`}
+        className={`z-10 rounded-xl border border-slate-200 bg-white px-2 py-1.5 sm:px-3 ${speechStatus !== "idle" ? "sticky top-0 has-[section_button[aria-pressed=true]]:relative" : "relative"}`}
       >
         <div className="flex flex-wrap items-center gap-1">
           <button
@@ -1788,12 +1795,12 @@ export default function LessonReader({
             {aiSummaryState.loading && <Loader2 aria-hidden="true" className="size-4 animate-spin" />}
             Tóm tắt
           </button>
-          <details name="lesson-toolbar" className="relative">
+          <details name="lesson-toolbar" className="sm:relative">
             <summary className={`${readerAction} list-none [&::-webkit-details-marker]:hidden`}>
-              <Sliders aria-hidden="true" className="size-4" />
+              <Sliders aria-hidden="true" className="hidden size-4 sm:block" />
               Cài đặt
             </summary>
-            <div className="absolute right-0 top-full z-10 mt-1 grid max-h-[60vh] w-[min(17rem,75vw)] gap-3 overflow-y-auto rounded-xl border border-slate-200 bg-white p-3 text-sm text-slate-800 shadow-lg sm:left-0 sm:right-auto">
+            <div className="absolute right-2 top-full z-10 mt-1 grid max-h-[60vh] w-[min(17rem,75vw)] gap-3 overflow-y-auto rounded-xl border border-slate-200 bg-white p-3 text-sm text-slate-800 shadow-lg sm:left-0 sm:right-auto">
               <label className="grid gap-1 font-semibold">
                 Cỡ chữ <span className="sr-only">bài học</span>
                 <select
@@ -1822,7 +1829,14 @@ export default function LessonReader({
                   </label>
                   <label className="grid gap-1 font-semibold">
                     Tốc độ đọc
-                    <select value={speechRate} onChange={(event) => handleSelectSpeechRate(Number(event.target.value))} className={readerSelect}>
+                    <select
+                      value={speechRate}
+                      onChange={(event) => {
+                        const rate = READING_SPEED_OPTIONS.find((option) => option === Number(event.target.value));
+                        if (rate !== undefined) handleSelectSpeechRate(rate);
+                      }}
+                      className={readerSelect}
+                    >
                       {READING_SPEED_OPTIONS.map((rate) => <option key={rate} value={rate}>{rate}×</option>)}
                     </select>
                   </label>
@@ -1854,7 +1868,7 @@ export default function LessonReader({
           <details
             ref={readerMoreRef}
             name="lesson-toolbar"
-            className="relative"
+            className="sm:relative"
             onBlur={(event) => {
               if (event.relatedTarget && !event.currentTarget.contains(event.relatedTarget)) closeReaderActions();
             }}
@@ -1873,7 +1887,7 @@ export default function LessonReader({
             >
               <Ellipsis aria-hidden="true" className="size-5" />
             </summary>
-            <div className="absolute right-0 top-full z-10 mt-1 grid w-52 rounded-xl border border-slate-200 bg-white p-1.5 shadow-lg">
+            <div className="absolute right-2 top-full z-10 mt-1 grid w-52 rounded-xl border border-slate-200 bg-white p-1.5 shadow-lg sm:right-0">
               <button type="button" className={readerAction} onClick={() => { closeReaderActions(); setShowExportModal(true); }}>
                 <FileDown aria-hidden="true" className="size-4" /> Xuất PDF
               </button>
@@ -1930,7 +1944,7 @@ export default function LessonReader({
       </section>
 
       {/* 3. Main Reading Area */}
-      <div className="relative z-20 grid grid-cols-1 items-start gap-4 lg:grid-cols-[minmax(0,1fr)_17rem] lg:gap-6">
+      <div className="relative z-0 grid grid-cols-1 items-start gap-4 lg:grid-cols-[minmax(0,1fr)_17rem] lg:gap-6">
         {/* The Main Lesson Reader Board */}
         <div
           id="lesson_reader_main"
@@ -1942,6 +1956,14 @@ export default function LessonReader({
               : "bg-white text-slate-800 border-slate-200"
           }`}
         >
+          <style>{`
+            #lesson_reader_main .prose-custom :is(p, li) {
+              font-size: var(--lesson-body-size, 17px) !important;
+              line-height: 1.75 !important;
+            }
+            #lesson_reader_main .prose-custom > hr:first-child { display: none; }
+            #lesson_reader_main .prose-custom > :is(h2, h3):first-child { margin-top: 0; }
+          `}</style>
           {/* Scoped styles for inverted dark reading surface */}
           {isDarkReader && (
             <style>{`
@@ -2428,9 +2450,12 @@ export default function LessonReader({
                   const segmentKey = `h2-${node?.position?.start?.line ?? segmentText.slice(0, 24)}`;
                   const isCopied = copiedSegmentKey === segmentKey;
                   return (
+                    <>
+                    {imagesInText && segmentText === "Ví dụ" && <LessonImages images={media.images} />}
                     <h2
                       data-active-speech-block={isActive ? "true" : undefined}
-                      className={`group/segment relative pr-20 ${typographyClasses.h2} ${
+                      aria-label={segmentText || undefined}
+                      className={`group/segment relative pr-5 sm:pr-20 ${typographyClasses.h2} ${
                         isActive
                           ? `opacity-100 ${isDarkReader ? "bg-teal-950/85 ring-2 ring-teal-400" : "bg-slate-50 ring-2 ring-teal-400/80"} rounded-xl px-3 py-1.5 -mx-3 transition-all duration-200`
                           : speechStatus !== "idle"
@@ -2466,6 +2491,7 @@ export default function LessonReader({
                         </button>
                       )}
                     </h2>
+                    </>
                   );
                 },
                 h3: ({node, children, ...props}) => {
@@ -2476,7 +2502,8 @@ export default function LessonReader({
                   return (
                     <h3
                       data-active-speech-block={isActive ? "true" : undefined}
-                      className={`group/segment relative pr-20 ${typographyClasses.h3} ${
+                      aria-label={segmentText || undefined}
+                      className={`group/segment relative pr-5 sm:pr-20 ${typographyClasses.h3} ${
                         isActive
                           ? `opacity-100 ${isDarkReader ? "bg-teal-950/85 ring-2 ring-teal-400" : "bg-slate-50 ring-2 ring-teal-400/80"} rounded-xl px-3 py-1.5 -mx-3 transition-all duration-200`
                           : speechStatus !== "idle"
@@ -2522,7 +2549,7 @@ export default function LessonReader({
                   return (
                     <p
                       data-active-speech-block={isActive ? "true" : undefined}
-                      className={`group/segment relative pr-10 ${typographyClasses.body} ${typographyClasses.pMargin} ${
+                      className={`group/segment relative ${typographyClasses.body} ${typographyClasses.pMargin} ${
                         isActive
                           ? `opacity-100 ${isDarkReader ? "bg-teal-950/85 ring-2 ring-teal-400" : "bg-slate-50 ring-2 ring-teal-400/80"} rounded-xl px-3 py-1.5 -mx-3 transition-all duration-200`
                           : speechStatus !== "idle"
@@ -2595,7 +2622,7 @@ export default function LessonReader({
                   return (
                     <blockquote
                       data-active-speech-block={isActive ? "true" : undefined}
-                      className={`group/segment relative ${typographyClasses.blockquote} border-l-4 rounded-r-2xl font-medium italic shadow-2xs ${
+                      className={`group/segment relative ${typographyClasses.blockquote} border-l-2 font-medium ${
                         isDarkReader
                           ? "bg-slate-900/95 border-teal-400 text-slate-100"
                           : "bg-slate-50 border-teal-500 text-teal-950"
@@ -2610,7 +2637,7 @@ export default function LessonReader({
                     >
                       {isActive ? highlightSpokenWordInChildren(children) : children}
                       {segmentText.length > 0 && (
-                        <div className="mt-2 flex items-center justify-end gap-1.5 not-italic">
+                        <div className="flex items-center justify-end not-italic">
                           <button
                             type="button"
                             onClick={() => copyTextToClipboard(segmentText, segmentKey, false)}
@@ -2619,7 +2646,7 @@ export default function LessonReader({
                             className={`px-2.5 py-1 rounded-lg text-[11px] font-extrabold inline-flex items-center gap-1 border transition-all cursor-pointer ${
                               isCopied
                                 ? "bg-teal-600 text-white border-teal-700 shadow-2xs"
-                                : "bg-slate-50 hover:bg-teal-300/90 text-teal-950 border-slate-200"
+                                : "opacity-0 group-hover/segment:opacity-100 focus-visible:opacity-100 hover:bg-slate-100 text-slate-700 border-transparent"
                             }`}
                           >
                             {isCopied ? (
@@ -2723,40 +2750,30 @@ export default function LessonReader({
             </ReactMarkdown>
           </div>
 
-          {/* End of Lesson Focus Footer */}
-          <div
-            className={`mt-12 pt-6 border-t flex flex-col sm:flex-row items-center justify-between gap-4 p-4 rounded-2xl transition-colors duration-200 ${
-              isDarkReader
-                ? "border-slate-800 bg-slate-900/90 text-slate-100"
-                : "border-slate-200 bg-slate-50"
-            }`}
-          >
-            <div className="flex items-center gap-3">
-              <span className="text-2xl">🎉</span>
-              <div>
-                <h5 className={`font-bold text-xs ${isDarkReader ? "text-teal-200" : "text-teal-950"}`}>Bạn đã đọc hết bài giảng này!</h5>
-                <p className={`text-[11px] ${isDarkReader ? "text-slate-300" : "text-slate-600"}`}>Đánh dấu hoàn thành hoặc giải thử thách trắc nghiệm để ghi điểm nhé.</p>
-              </div>
-            </div>
+          {!imagesInText && <LessonImages images={media.images} />}
+          <LessonVideos videos={media.videos} />
+          {media.looking ? (
+            <p role="status" className="mt-8 text-base text-slate-600">Đang tìm hình ảnh và video cho bài này…</p>
+          ) : !media.videos?.length && <YouTubeSearchLink lesson={lesson} />}
 
-            <div className="flex items-center gap-2 w-full sm:w-auto">
-              <button
-                onClick={() => onToggleComplete(lesson.id)}
-                className={`flex-1 sm:flex-none px-4 py-2 rounded-xl text-xs font-bold transition-all cursor-pointer ${
-                  lesson.completed
-                    ? "bg-emerald-100 text-emerald-800 border border-emerald-300"
-                    : "bg-teal-600 hover:bg-teal-700 text-white shadow-2xs"
-                }`}
-              >
-                {lesson.completed ? "✓ Đã hoàn thành" : "Đánh dấu hoàn thành"}
-              </button>
-              <button
-                onClick={() => onStartQuizFromLesson(lesson)}
-                className="flex-1 sm:flex-none px-4 py-2 rounded-xl bg-slate-50 hover:bg-teal-300 text-teal-950 font-bold text-xs border border-slate-200 transition-colors cursor-pointer"
-              >
-                Làm kiểm tra
-              </button>
-            </div>
+          {/* End of lesson: mark it done or take its quiz */}
+          <div className="not-prose mt-10 flex flex-wrap gap-3 border-t border-slate-200 pt-6">
+            <button
+              type="button"
+              onClick={() => onToggleComplete(lesson.id)}
+              className={`min-h-11 flex-1 rounded-xl px-5 text-base font-bold sm:flex-none ${
+                lesson.completed ? "border border-emerald-300 bg-emerald-100 text-emerald-900" : "bg-[#0f766e] text-white hover:bg-[#134e4a]"
+              }`}
+            >
+              {lesson.completed ? "✓ Đã học xong" : "Đánh dấu đã học"}
+            </button>
+            <button
+              type="button"
+              onClick={() => onStartQuizFromLesson(lesson)}
+              className="min-h-11 flex-1 rounded-xl border border-slate-300 bg-white px-5 text-base font-bold text-[#134e4a] hover:bg-[#f0fdfa] sm:flex-none"
+            >
+              Làm kiểm tra
+            </button>
           </div>
         </div>
 

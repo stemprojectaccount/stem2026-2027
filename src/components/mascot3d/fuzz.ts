@@ -1,7 +1,4 @@
-// Felt/plush micro-texture for the soft-look models (scripts/blender/soft_look.py), shared by Mascot3D and
-// the login portal: a little 3D value noise bends the normals of sheen materials (skin, fabric), so the surface
-// catches light like felt instead of smooth plastic. Object-space noise needs no UVs or textures; glossy parts
-// (eyes, metal: no sheen) are left alone.
+// Object-space fibre relief for the Blender mascots and portal props.
 import type * as THREE_NS from "three";
 
 const FUZZ_GLSL = `
@@ -19,14 +16,24 @@ function addFuzz(material: THREE_NS.Material, scale: number) {
   if (!(m as { isMeshPhysicalMaterial?: boolean }).isMeshPhysicalMaterial || !(m.sheen > 0)) return;
   m.onBeforeCompile = (shader) => {
     shader.uniforms.fuzzScale = { value: scale };
-    shader.vertexShader = "varying vec3 vFuzzPos;\n" + shader.vertexShader.replace("#include <begin_vertex>", "#include <begin_vertex>\n  vFuzzPos = position;");
-    shader.fragmentShader = "uniform float fuzzScale;\n" + FUZZ_GLSL + shader.fragmentShader.replace(
+    shader.uniforms.isWoven = { value: m.userData.smartstudySurface === "cloth" ? 1 : 0 };
+    shader.vertexShader = "varying vec3 vFuzzPos;\n" + shader.vertexShader.replace("#include <begin_vertex>",
+      "#include <begin_vertex>\n vFuzzPos = position * vec3(length(modelMatrix[0].xyz), length(modelMatrix[1].xyz), length(modelMatrix[2].xyz));");
+    shader.fragmentShader = "uniform float fuzzScale;\nuniform float isWoven;\n" + FUZZ_GLSL + shader.fragmentShader.replace(
       "#include <normal_fragment_maps>",
       `#include <normal_fragment_maps>
   vec3 fp = vFuzzPos * fuzzScale;
-  vec3 fz = vec3(fzNoise(fp), fzNoise(fp + 17.3), fzNoise(fp + 41.7)) - 0.5;
-  vec3 fz2 = vec3(fzNoise(fp * 2.7 + 5.1), fzNoise(fp * 2.7 + 23.9), fzNoise(fp * 2.7 + 61.3)) - 0.5;
-  normal = normalize(normal + (fz * 0.16 + fz2 * 0.08));`,
+  vec3 footprint = fwidth(fp);
+  float resolved = 1.0 - smoothstep(0.3, 1.0, max(max(footprint.x, footprint.y), footprint.z));
+  float nap = fzNoise(fp * vec3(1.0, 0.52, 1.0));
+  float weave = sin(3.14 * (fp.x + fp.z)) * sin(3.14 * fp.y);
+  float height = mix(nap, 0.7 * nap + 0.12 * weave, isWoven);
+  vec3 dpdx = dFdx(-vViewPosition), dpdy = dFdy(-vViewPosition);
+  vec3 tx = cross(dpdy, normal), ty = cross(normal, dpdx);
+  float det = dot(dpdx, tx);
+  vec3 grad = tx * dFdx(height) + ty * dFdy(height);
+  normal = normalize(normal - resolved * 0.10 * sign(det) * grad /
+                     max(abs(det) * fuzzScale, 1e-7));`,
     );
   };
   m.needsUpdate = true;
@@ -38,10 +45,14 @@ export function applyFuzz(THREE: typeof THREE_NS, root: THREE_NS.Object3D, grain
   root.updateMatrixWorld(true);
   const box = new THREE.Box3().setFromObject(root);
   const h = Math.max(1e-3, box.max.y - box.min.y);
+  const seen = new Set<THREE_NS.Material>();
   root.traverse((o) => {
     const mesh = o as THREE_NS.Mesh;
     if (!mesh.isMesh || (skip && skip.test(mesh.name))) return;
-    const s = mesh.matrixWorld.getMaxScaleOnAxis() || 1;
-    (Array.isArray(mesh.material) ? mesh.material : [mesh.material]).forEach((mt) => addFuzz(mt, (grains / h) * s));
+    for (const mt of Array.isArray(mesh.material) ? mesh.material : [mesh.material]) {
+      if (seen.has(mt)) continue;
+      seen.add(mt);
+      addFuzz(mt, grains / h);
+    }
   });
 }

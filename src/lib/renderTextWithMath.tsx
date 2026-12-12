@@ -1,5 +1,6 @@
 import React from "react";
 import katex from "katex";
+import "../lib/katexVi"; // Vietnamese letters inside formulas
 import "katex/dist/katex.min.css";
 
 /**

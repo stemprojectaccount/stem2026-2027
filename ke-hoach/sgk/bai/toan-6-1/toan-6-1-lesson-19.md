@@ -1,0 +1,77 @@
+---
+id: toan-6-1-lesson-19
+title: Hình chữ nhật. Hình thoi. Hình bình hành. Hình thang cân
+images:
+  - Quadrilaterals.svg | Một số dạng tứ giác được minh họa: hình chữ nhật, hình thoi, hình bình hành và hình thang cân.
+videos:
+  - ia_YrqDc-dE | Quan sát đặc điểm của hình chữ nhật, hình thoi, hình bình hành và hình thang cân.
+sources:
+  - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-6-tap-mot.4699854777
+---
+## Mục tiêu
+- Nhận biết hình chữ nhật, hình thoi, hình bình hành và hình thang cân.
+- Mô tả cạnh, góc, đường chéo của các hình.
+- Vẽ hình chữ nhật, hình thoi hoặc hình bình hành bằng dụng cụ học tập.
+
+## Kiến thức cần nhớ
+Tứ giác có bốn cạnh và bốn đỉnh. Hai cạnh không có đầu mút chung được gọi là cạnh đối. Đường chéo nối hai đỉnh không kề nhau.
+
+Hình chữ nhật có bốn góc vuông, hai cặp cạnh đối song song và bằng nhau. Hai đường chéo bằng nhau. Mặt bàn hoặc trang vở thường gợi hình chữ nhật.
+
+Hình thoi có bốn cạnh bằng nhau, hai cặp cạnh đối song song, hai góc đối bằng nhau. Hai đường chéo vuông góc tại trung điểm mỗi đường. Không nhất thiết hai đường chéo dài bằng nhau.
+
+Hình bình hành có hai cặp cạnh đối song song và bằng nhau, các góc đối bằng nhau; hai đường chéo cắt nhau ở trung điểm của mỗi đường. Một hình bình hành có thể nghiêng, không nhất thiết có góc vuông.
+
+Hình thang cân có hai cạnh đáy song song và hai góc ở mỗi đáy bằng nhau. Hai cạnh bên bằng nhau, hai đường chéo bằng nhau. Khi nhận diện, cần xem đúng đường nét và số đo, không chỉ dựa vào dáng hình.
+
+## Ví dụ
+**Ví dụ 1.** Vẽ hình chữ nhật ABCD dài 6 cm, rộng 4 cm.
+
+Bước 1: Vẽ AB dài 6 cm. Bước 2: Dùng ê ke dựng hai đoạn AD và BC vuông góc AB, cùng phía và dài 4 cm. Bước 3: Nối C với D. Kiểm tra AB = CD, AD = BC và bốn góc vuông.
+
+**Ví dụ 2.** Vẽ hình thoi có hai đường chéo dài 6 cm và 4 cm.
+
+Bước 1: Vẽ AC dài 6 cm, đánh dấu trung điểm O. Bước 2: Dựng đường vuông góc AC tại O, lấy B, D ở hai phía sao cho OB = OD = 2 cm. Bước 3: Nối A, B, C, D theo thứ tự. Bốn cạnh thu được bằng nhau.
+
+## Dễ nhầm
+- Hình thoi không nhất thiết có góc vuông.
+- Hình bình hành thông thường không có hai đường chéo bằng nhau.
+- Hình thang cân không chỉ cần hai cạnh đáy song song mà còn có các góc ở mỗi đáy bằng nhau.
+
+## Tóm tắt
+- Hình chữ nhật có bốn góc vuông; hình thoi có bốn cạnh bằng.
+- Hình bình hành có hai cặp cạnh đối song song.
+- Hình thang cân có cặp đáy song song và hai góc ở cùng đáy bằng nhau.
+
+## Câu hỏi
+1. Hai đường chéo của hình thoi luôn có tính chất nào?
+A. Vuông góc
+B. Bằng nhau
+C. Song song
+D. Không giao nhau
+Đáp án: A
+Giải thích: Hai đường chéo hình thoi vuông góc tại giao điểm.
+
+2. Hình chữ nhật luôn có bao nhiêu góc vuông?
+A. 1
+B. 2
+C. 4
+D. 3
+Đáp án: C
+Giải thích: Cả bốn góc đều vuông.
+
+3. Hai cạnh đáy của hình thang cân có quan hệ nào?
+A. Vuông góc
+B. Song song
+C. Luôn bằng nhau
+D. Cắt nhau
+Đáp án: B
+Giải thích: Hai cạnh đáy nằm trên hai đường thẳng song song.
+
+4. Hình bình hành có một cạnh 7 cm và cạnh kề 4 cm. Cạnh đối với cạnh 7 cm dài bao nhiêu?
+A. 4 cm
+B. 11 cm
+C. 3 cm
+D. 7 cm
+Đáp án: D
+Giải thích: Hai cạnh đối của hình bình hành bằng nhau.

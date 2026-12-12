@@ -1,3 +1,21 @@
+/** Picture from Wikimedia Commons: author and licence must be shown with it. */
+export interface LessonImage {
+  src: string;
+  page: string; // Commons page with the full licence
+  width: number;
+  height: number;
+  author: string;
+  license: string;
+  caption: string;
+}
+
+export interface LessonVideo {
+  id: string; // YouTube id, checked with oEmbed
+  title: string;
+  channel: string;
+  note: string;
+}
+
 export interface Lesson {
   id: string;
   title: string;
@@ -11,6 +29,12 @@ export interface Lesson {
   completed: boolean;
   completedAt?: string;
   pinned?: boolean;
+  // textbook lessons (public/sgk) and lessons whose media the AI looked up; undefined = not looked up yet
+  images?: LessonImage[];
+  videos?: LessonVideo[];
+  quiz?: Question[];
+  semester?: number;
+  subjectId?: string; // known subject (textbook lessons); others are guessed from their words
 }
 
 export interface Question {

@@ -734,7 +734,7 @@ export default function Dashboard({
           {/* BẢNG XẾP HẠNG LỚP */}
           <div className="ss-card bg-white p-5">
             <div className="flex items-center justify-between mb-2">
-              <h2 className="font-display font-extrabold text-xl text-slate-900">Bảng xếp hạng lớp</h2>
+              <h2 className="font-display font-extrabold text-xl text-slate-900">Điểm XP của bạn</h2>
               <button type="button" onClick={() => onSelectTab("leaderboard")} className="min-h-11 px-1 text-sm font-semibold text-sky-700 hover:underline cursor-pointer">
                 Xem bảng
               </button>
@@ -746,7 +746,7 @@ export default function Dashboard({
               <span className="flex-1 min-w-0 truncate font-medium text-slate-800">{studentName === "bạn" ? "Bạn" : `${studentName} (bạn)`} · {progress.grade || "Lớp 6"}</span>
               <b className="text-sky-700 tabular-nums">{(progress.points || 0).toLocaleString("vi-VN")}</b>
             </div>
-            <p className="text-xs text-slate-600">Học thêm để vượt các bạn cùng lớp trong tuần này.</p>
+            <p className="text-xs text-slate-600">Xem Bảng vàng để so điểm XP với các Boss và bot trong khối lớp.</p>
           </div>
         </div>
       </div>

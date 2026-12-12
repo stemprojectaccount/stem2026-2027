@@ -347,7 +347,6 @@ export default function PirateTreasureGame(props: GameComponentProps) {
       fullscreen
       accent="from-[#134e4a] via-[#0f766e] to-[#f59e0b]"
       art={IslandArt}
-      heroImage="/game-art/pirate-treasure/hero.webp"
       highScore={props.highScore}
       onSaveHighScore={props.onSaveHighScore}
       onAwardReward={props.onAwardReward}

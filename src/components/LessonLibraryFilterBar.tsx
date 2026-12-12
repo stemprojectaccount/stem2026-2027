@@ -225,6 +225,7 @@ export const GRADE_OPTIONS = [
 ];
 
 export function detectLessonSubject(lesson: Lesson): string {
+  if (lesson.subjectId) return lesson.subjectId;
   const combined = `${lesson.bookName || ""} ${lesson.title || ""} ${lesson.topic || ""}`.toLowerCase();
   
   if (combined.includes("toán") || combined.includes("math") || combined.includes("đại số") || combined.includes("hình học") || combined.includes("số tự nhiên") || combined.includes("phân số") || combined.includes("hằng đẳng thức")) {

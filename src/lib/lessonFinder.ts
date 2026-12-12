@@ -6,6 +6,7 @@
 import { THCS_KNOWLEDGE } from "../data/thcsKnowledge";
 import { fold, searchKnowledge } from "./localMind";
 import type { Lesson } from "../types";
+import type { SgkCourse, SgkItem } from "./sgk";
 
 const NUM_WORD: Record<string, string> = { "1": "mot", "2": "hai", "3": "ba", "4": "bon", "5": "nam", "6": "sau", "7": "bay", "8": "tam", "9": "chin", "10": "muoi" };
 // words that say "a lesson about…" but not which topic
@@ -34,6 +35,23 @@ export function findExistingLesson(request: string, lessons: Lesson[]): Lesson |
   }
   // nearly every topic word must be in the lesson's name: "thế chiến thứ hai" must not open "…thứ nhất"
   return best && best.cover >= 0.9 ? best.lesson : null;
+}
+
+/** The textbook lesson named in the request, in the chosen grade first: "số nguyên tố" → Toán 6, Bài 10. */
+export function findSgkLesson(request: string, grade: string, courses: SgkCourse[]): SgkItem | null {
+  const q = topicTokens(request);
+  if (!q.length) return null;
+  const wanted = Number(/\d/.exec(grade)?.[0]);
+  let best: { item: SgkItem; score: number } | null = null;
+  for (const c of courses) for (const item of Object.values(c.terms).flat()) {
+    const words = topicTokens(item.title);
+    const hit = q.filter((w) => words.includes(w)).length;
+    if (hit < Math.min(2, q.length) || hit / q.length < 0.9) continue;
+    // closest name wins (fewest extra words); the student's own grade counts most
+    const score = hit / Math.max(words.length, 1) + (c.grade === wanted ? 1 : 0);
+    if (score >= 0.5 && (!best || score > best.score)) best = { item, score };
+  }
+  return best?.item ?? null;
 }
 
 /** Markdown lesson built from what the device knows about the topic; null when it knows nothing about it. */

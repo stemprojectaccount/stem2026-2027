@@ -112,7 +112,7 @@ export const CATEGORIES: Category[] = [
       { id: "F", label: "°F" },
       { id: "K", label: "K" },
     ],
-    note: "T(K) = t(°C) + 273; t(°F) = t(°C) × 1,8 + 32.",
+    note: "T(K) = t(°C) + 273,15. Khi làm bài gần đúng có thể dùng 273. t(°F) = t(°C) × 1,8 + 32.",
   },
   {
     id: "pressure",
@@ -198,11 +198,19 @@ export default function UnitConverter() {
   };
 
   // "2,5" and "2.5" both mean two and a half
-  const value = input.trim() === "" ? NaN : Number(input.trim().replace(/\s+/g, "").replace(",", "."));
+  const normalizedInput = input.trim().replace(/\s+/g, "").replace(",", ".");
+  const value = /^[+-]?(?:\d+(?:\.\d*)?|\.\d+)(?:e[+-]?\d+)?$/i.test(normalizedInput)
+    ? Number(normalizedInput)
+    : NaN;
   const fromU = cat.units.find((u) => u.id === from) ?? cat.units[0];
   const toU = cat.units.find((u) => u.id === to) ?? cat.units[1];
   const base = Number.isFinite(value) ? toBase(cat, fromU, value) : NaN;
   const result = fromBase(cat, toU, base);
+  const inputError = normalizedInput.length > 0 && !Number.isFinite(value)
+    ? "Nhập một số hợp lệ, ví dụ 2,5."
+    : Number.isFinite(value) && !Number.isFinite(result)
+      ? "Giá trị quá lớn để đổi đơn vị này."
+      : "";
 
   const all = useMemo(() => cat.units.map((u) => ({ u, v: fromBase(cat, u, base) })), [cat, base]);
 
@@ -229,6 +237,8 @@ export default function UnitConverter() {
             onChange={(e) => setInput(e.target.value)}
             inputMode="decimal"
             aria-label="Giá trị cần đổi"
+            aria-invalid={inputError ? true : undefined}
+            aria-describedby={inputError ? "unit-converter-error" : undefined}
             className="h-12 w-full rounded-xl border border-slate-200 px-3 text-xl font-bold tabular-nums outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-100"
           />
           <select value={fromU.id} onChange={(e) => setFrom(e.target.value)} aria-label="Đơn vị gốc" className="h-11 w-full rounded-xl border border-slate-200 bg-white px-3 text-sm font-medium">
@@ -261,9 +271,11 @@ export default function UnitConverter() {
         </div>
       </section>
 
+      {inputError && <p id="unit-converter-error" role="status" className="text-sm font-medium text-red-700">{inputError}</p>}
+
       {cat.note && <p className="rounded-xl bg-amber-50 px-4 py-3 text-sm text-amber-900">💡 {cat.note}</p>}
 
-      <section className="overflow-hidden rounded-2xl border border-slate-200 bg-white">
+      {Number.isFinite(result) ? <section className="overflow-hidden rounded-2xl border border-slate-200 bg-white">
         <p className="border-b border-slate-100 px-4 py-2.5 text-xs font-semibold uppercase tracking-wide text-slate-500">
           {input || "—"} {fromU.label} bằng
         </p>
@@ -275,7 +287,7 @@ export default function UnitConverter() {
             </li>
           ))}
         </ul>
-      </section>
+      </section> : !inputError && <p className="text-sm text-slate-600">Nhập giá trị để xem kết quả đổi đơn vị.</p>}
     </div>
   );
 }

@@ -831,8 +831,8 @@ export default function Profile({
             <div className="pt-2 border-t border-slate-100 flex flex-wrap items-center justify-between gap-3">
               <span className="text-[11px] text-slate-500">
                 {selectedFile
-                  ? "Ảnh mới đã sẵn sàng — bấm Lưu thay đổi để áp dụng."
-                  : "Mọi thay đổi được cập nhật tức thì mà không cần tải lại trang."}
+                  ? "Ảnh mới đã sẵn sàng. Chọn Lưu thay đổi để áp dụng."
+                  : "Chọn Lưu thay đổi để cập nhật hồ sơ."}
               </span>
               <button
                 type="submit"
@@ -1113,7 +1113,7 @@ export default function Profile({
                       <span className="text-[10px] bg-sky-200 text-sky-800 font-extrabold px-1.5 py-0.2 rounded">Ngoại tuyến</span>
                     </span>
                     <span className="text-[10px] text-sky-700 font-medium">
-                      Đám mây đạt hạn mức hôm nay. Toàn bộ điểm XP và bài học đã lưu trên máy!
+                      Đã đạt hạn mức đồng bộ. SmartStudy tiếp tục lưu tiến độ trên trình duyệt này.
                     </span>
                   </div>
                 </div>
@@ -1121,9 +1121,9 @@ export default function Profile({
                 <div className="p-3 rounded-xl bg-emerald-50/70 border border-emerald-200 flex items-center gap-2.5 text-emerald-900">
                   <CloudCheck className="w-5 h-5 text-emerald-600 shrink-0" />
                   <div>
-                    <span className="font-bold block">Đồng bộ cơ sở dữ liệu thời gian thực</span>
+                    <span className="font-bold block">Đồng bộ tiến độ</span>
                     <span className="text-[10px] text-emerald-700 font-medium">
-                      {lastSyncedTime ? `Đã đồng bộ lúc: ${lastSyncedTime.toLocaleTimeString()}` : "Dữ liệu được bảo toàn tự động"}
+                      {syncStatus === "syncing" ? "Đang đồng bộ…" : lastSyncedTime ? `Lần đồng bộ gần nhất lúc ${lastSyncedTime.toLocaleTimeString("vi-VN")}` : "Chưa có lần đồng bộ nào trong phiên này."}
                     </span>
                   </div>
                 </div>
@@ -1132,11 +1132,11 @@ export default function Profile({
               <div className="p-3 rounded-xl bg-blue-50/70 border border-blue-200 flex items-center gap-2.5 text-blue-900">
                 <ShieldCheck className="w-5 h-5 text-blue-600 shrink-0" />
                 <div>
-                  <span className="font-bold block">Cơ chế bảo mật dữ liệu học tập</span>
+                  <span className="font-bold block">Nơi lưu tiến độ</span>
                   <span className="text-[10px] text-blue-700 font-medium">
                     {syncStatus === 'quota-exhausted'
-                      ? "Dữ liệu lưu trữ an toàn trong trình duyệt của bạn"
-                      : "Chỉ tài khoản chính chủ mới có quyền truy cập dữ liệu"}
+                      ? "Tiến độ gần đây nằm trên trình duyệt này."
+                      : "Dùng cùng tài khoản Google để mở lại tiến độ đã đồng bộ."}
                   </span>
                 </div>
               </div>
@@ -1151,7 +1151,7 @@ export default function Profile({
                 <span className="w-2 h-2 rounded-full bg-amber-500 animate-ping" />
               </span>
               <p className="text-xs text-slate-600 leading-relaxed max-w-lg">
-                Hiện tại dữ liệu bài học và điểm thưởng chỉ được lưu tạm thời trên trình duyệt này. Hãy đăng nhập bằng Google để lưu trữ vĩnh viễn trên đám mây Firestore và học trên mọi thiết bị!
+                Ở chế độ Khách, tiến độ chỉ lưu trong trình duyệt này và có thể mất nếu bạn xóa dữ liệu trang. Đăng nhập Google để đồng bộ tiến độ với tài khoản.
               </p>
             </div>
 

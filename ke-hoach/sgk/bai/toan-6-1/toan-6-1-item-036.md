@@ -1,0 +1,71 @@
+---
+id: toan-6-1-item-036
+title: Tấm thiệp và phòng học của em
+images:
+  - Scrapbooking - cardmaking.jpg | Ví dụ tấm thiệp thủ công trang trí bằng giấy màu.
+videos:
+  - GLbsDOsx4U0 | Gợi ý thực hành làm thiệp và tính tỉ lệ diện tích cửa so với nền phòng học.
+sources:
+  - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-6-tap-mot.4699854777
+---
+## Mục tiêu
+- Thiết kế một tấm thiệp bằng các hình phẳng đã học.
+- Đo và tính diện tích nền phòng học, tổng diện tích các cửa.
+- Tính chỉ số phần trăm diện tích cửa so với diện tích nền theo tiêu chí của hoạt động.
+
+## Kiến thức cần nhớ
+Hoạt động thứ nhất là biến kiến thức hình học thành đồ thủ công. Chuẩn bị bìa, giấy màu, thước, compa, bút chì, kéo thủ công và hồ dán. Vẽ phác mặt thiệp rồi chọn hình trang trí như tam giác đều, hình vuông, hình chữ nhật. Tính kích thước để các hình không vượt ra khỏi bìa. Có thể gấp đôi bìa hình chữ nhật để tạo thiệp mở, hoặc dùng họa tiết đối xứng để trang trí. Viết lời chúc bên trong. Dùng thước kiểm tra độ dài các cạnh và đặt giấy trên mặt phẳng khi cắt.
+
+Hoạt động thứ hai là thực hành đo đạc theo nhóm. Đo chiều dài và chiều rộng nền phòng; nếu nền hình chữ nhật, tính diện tích $S_1=ab$. Đo kích thước cửa ra vào, cửa sổ rồi cộng diện tích các cửa để được $S_2$. Đổi về cùng đơn vị trước khi tính. Chỉ số theo bài thực hành là $A=\frac{S_2}{S_1}\cdot100$. So sánh với mốc 20: $A\ge20$ nghĩa là đạt tiêu chí diện tích cửa của bài thực hành, còn $A<20$ là chưa đạt. Đây là mô hình kiểm tra bằng diện tích, không thay thế phép đo độ sáng thực tế hoặc đánh giá chuyên môn. Nhờ thầy cô hỗ trợ nếu cần đo ở vị trí cao.
+
+## Ví dụ
+**Ví dụ 1.** Dùng bìa 18 cm × 24 cm, gấp đôi cạnh 24 cm.
+
+Bước 1: Mỗi mặt thiệp rộng 12 cm, cao 18 cm. Bước 2: Diện tích mỗi mặt là $12\cdot18=216\text{ cm}^2$. Bước 3: Dán bốn hình vuông cạnh 3 cm; tổng diện tích trang trí là $4\cdot9=36\text{ cm}^2$ nếu không chồng nhau.
+
+**Ví dụ 2.** Nền phòng dài 8 m, rộng 5 m. Các cửa có tổng diện tích $9\text{ m}^2$.
+
+Bước 1: $S_1=8\cdot5=40\text{ m}^2$. Bước 2: $A=9:40\cdot100=22{,}5$. Bước 3: $22{,}5\ge20$ nên đạt tiêu chí diện tích cửa trong hoạt động.
+
+## Dễ nhầm
+- Không cộng chu vi cửa thay cho diện tích cửa.
+- Không để cm và m lẫn nhau trong cùng phép tính.
+- Chỉ số diện tích cửa không phải phép đo độ rọi thực tế.
+
+## Tóm tắt
+- Dùng hình phẳng để trang trí thiệp.
+- Đo diện tích nền và mọi cửa rồi tính tỉ số phần trăm.
+- So sánh chỉ số với mốc 20 của bài thực hành.
+
+## Câu hỏi
+1. Bìa 16 cm × 20 cm gấp đôi cạnh 20 cm. Diện tích mỗi mặt là gì?
+A. $320\text{ cm}^2$
+B. $160\text{ cm}^2$
+C. $36\text{ cm}^2$
+D. $80\text{ cm}^2$
+Đáp án: B
+Giải thích: $16\cdot10=160$.
+
+2. Cửa hình chữ nhật 2 m × 1,5 m có diện tích bao nhiêu?
+A. $7\text{ m}^2$
+B. $4\text{ m}^2$
+C. $1{,}5\text{ m}^2$
+D. $3\text{ m}^2$
+Đáp án: D
+Giải thích: $2\cdot1{,}5=3$.
+
+3. Nền 50 mét vuông, tổng diện tích cửa 10 mét vuông. A bằng bao nhiêu?
+A. 20
+B. 5
+C. 10
+D. 50
+Đáp án: A
+Giải thích: $10:50\cdot100=20$.
+
+4. Nếu A bằng 18, kết luận theo tiêu chí bài thực hành là gì?
+A. Đạt vì 18 lớn hơn 0
+B. Không thể tính
+C. Chưa đạt
+D. Đạt vì phòng có cửa
+Đáp án: C
+Giải thích: $18<20$.

@@ -12,6 +12,7 @@ import { registerOcrRoute } from "./src/server/ocr";
 import { registerToolRoutes } from "./src/server/tools";
 import { registerFaceLoginRoutes } from "./src/server/faceLogin";
 import { allow } from "./src/server/rateLimit";
+import { registerLessonMediaRoutes } from "./src/server/lessonMedia";
 import { IDENTITY_RULE } from "./src/lib/identity";
 
 // api-keys.env is the one place the Gemini key is kept; .env still works as a fallback
@@ -113,6 +114,7 @@ async function startServer() {
   app.use(express.json());
   registerFaceLoginRoutes(app);
   registerVoiceStudioRoutes(app);
+  registerLessonMediaRoutes(app); // pictures and videos for a lesson
 
   // API Endpoints
 
@@ -1936,7 +1938,7 @@ Yêu cầu nghiêm ngặt:
   // Update the "cdn" branch and CDN_ASSET_COMMIT after adding or changing files under these folders.
   const CDN_ASSET_COMMIT = "ff3e932cddedac6d9863070aae5190ddfc075645"; // branch "cdn" (web assets only, under jsDelivr's 50 MB package limit)
   const CDN_ASSET_BASE = `https://cdn.jsdelivr.net/gh/stemprojectaccount/stem2026-2027@${CDN_ASSET_COMMIT}/public`;
-  const CDN_ASSET_DIRS = ["models", "mediapipe", "dict", "games", "game-art", "game-covers", "mascots"];
+  const CDN_ASSET_DIRS = ["models", "mediapipe", "dict", "games", "game-art", "game-covers", "mascots", "sgk"];
   app.get(new RegExp(`^/(${CDN_ASSET_DIRS.join("|")})/`), (req, res, next) => {
     const rel = decodeURIComponent(req.path).replace(/^\/+/, "");
     if (rel.includes("..")) return next();

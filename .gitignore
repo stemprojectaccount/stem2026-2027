@@ -33,3 +33,6 @@ ke-hoach/**/*.html
 ke-hoach/**/*.json
 ke-hoach/**/*.tsx
 ke-hoach/**/*.ts
+
+# Dữ liệu bài SGK, script cần
+!ke-hoach/sgk/*.json

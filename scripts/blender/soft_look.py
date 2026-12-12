@@ -11,7 +11,7 @@
 # Blender re-imports the optimized file fine, but re-exporting writes floats again, so optimize once more after).
 # Reruns are safe: a model already processed keeps its colours (no double AO) because the AO is only applied to
 # models without the "soft_look" marker in their scene extras.
-import bpy, os, sys, math
+import bpy, os, sys, math, subprocess
 from mathutils import Vector
 
 argv = sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else []
@@ -214,3 +214,5 @@ has_images = any(img.users and img.size[0] > 0 for img in bpy.data.images)
 bpy.ops.export_scene.gltf(filepath=out, export_format="GLB", use_selection=True, export_yup=True,
                           export_texcoords=has_images, export_extras=True)
 print("SOFT", out, os.path.getsize(out), "meshes", len(meshes), "ao", not already)
+if os.path.basename(out) in {"whale.glb", *("pet-" + key + ".glb" for key in ("cat", "fox", "bear", "lion", "dino", "star"))}:
+    subprocess.run(["node", os.path.join(os.path.dirname(os.path.abspath(__file__)), "finish-mascots.cjs"), out], check=True)

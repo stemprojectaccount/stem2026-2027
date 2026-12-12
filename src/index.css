@@ -3052,3 +3052,7 @@ html:not(.ss-text-scaled) #main_content_scroll :is(.text-\[8\.5px\], .text-\[9\.
   font-size: 0.875rem;
   line-height: 1.4;
 }
+
+/* Vietnamese words inside formulas (\text{chẵn}): KaTeX's own font has no Vietnamese marks, so they drifted */
+.katex .text, .katex .textrm { font-family: inherit; }
+.katex .text .mord { font-family: var(--font-sans, inherit); }

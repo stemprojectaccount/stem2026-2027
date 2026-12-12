@@ -749,7 +749,7 @@ export default function StudyLockSettings({ onNavigateTab, studentName = "" }: {
           <ShieldCheck className="w-7 h-7" />
         </div>
         <div>
-          <h1 className="ss-page-title">Khoá học tập</h1>
+          <h1 className="ss-page-title">Khóa học tập</h1>
           <p className="ss-page-sub">Đặt giới hạn ứng dụng và điều kiện mở khóa.</p>
         </div>
       </header>
@@ -759,12 +759,12 @@ export default function StudyLockSettings({ onNavigateTab, studentName = "" }: {
       {platform === "desktop" && <DesktopSettings />}
       {platform === "web" && (
         <Card>
-          <h3 className="font-semibold text-slate-900">Tính năng này chạy trong app SmartStudy</h3>
-          <p className="text-slate-600 mt-1">Trình duyệt web không có quyền khoá ứng dụng khác. Hãy cài app:</p>
+          <h3 className="font-semibold text-slate-900">Khóa ứng dụng theo thiết bị</h3>
+          <p className="text-slate-600 mt-1">Trên web, bạn có thể xem hướng dẫn và quản lý các tính năng phụ huynh có sẵn. Để khóa ứng dụng hoặc yêu cầu học trước khi dùng máy, mở bản SmartStudy phù hợp với thiết bị.</p>
           <ul className="mt-3 space-y-2 text-slate-700">
-            <li className="flex gap-2"><Smartphone className="w-5 h-5 text-indigo-600 shrink-0" /><span><b>Android:</b> khoá app giải trí (TikTok, YouTube, game…), mở lại sau khi trả lời đúng 5 câu; giới hạn mỗi app 5 giờ/ngày.</span></li>
-            <li className="flex gap-2"><Monitor className="w-5 h-5 text-indigo-600 shrink-0" /><span><b>Windows:</b> định kỳ tự mở toàn màn hình, phải trả lời 5 câu, học 1 bài và làm 1 quiz mới dùng tiếp.</span></li>
-            <li className="flex gap-2"><AlertTriangle className="w-5 h-5 text-amber-600 shrink-0" /><span><b>iPhone:</b> Apple không cho app khác khoá ứng dụng; hãy dùng <b>Cài đặt → Thời gian sử dụng</b>.</span></li>
+            <li className="flex gap-2"><Smartphone className="w-5 h-5 text-teal-700 shrink-0" /><span><b>Android.</b> Chọn ứng dụng cần khóa và đặt giới hạn theo ngày. Với ứng dụng được chọn, học sinh phải trả lời đúng 5 câu để mở. Một số ứng dụng có thể chỉ được nhắc nghỉ.</span></li>
+            <li className="flex gap-2"><Monitor className="w-5 h-5 text-teal-700 shrink-0" /><span><b>Windows.</b> Khi đến giờ đã đặt, SmartStudy yêu cầu trả lời đúng 5 câu, đọc bài, làm bài trắc nghiệm và học đủ thời gian quy định.</span></li>
+            <li className="flex gap-2"><AlertTriangle className="w-5 h-5 text-amber-600 shrink-0" /><span><b>iPhone.</b> Đặt giới hạn ứng dụng từ <b>Cài đặt → Thời gian sử dụng</b> trên điện thoại.</span></li>
           </ul>
           {onNavigateTab && (
             <button type="button" onClick={() => onNavigateTab("download-app")} className="ss-action mt-4">

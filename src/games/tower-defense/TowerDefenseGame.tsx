@@ -508,7 +508,6 @@ export default function TowerDefenseGame(props: GameComponentProps) {
       fullscreen
       accent="from-emerald-500 to-teal-500"
       art={TowerArt}
-      heroImage="/game-art/tower-defense/hero.webp"
       highScore={props.highScore}
       onSaveHighScore={props.onSaveHighScore}
       onAwardReward={props.onAwardReward}

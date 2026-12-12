@@ -20,6 +20,7 @@ import {
 } from '../lib/firestoreError';
 import { getSupportProfile, setSupportProfile, useSupportProfile } from '../lib/support/profile';
 import { cleanTitle } from '../lib/cleanTitle';
+import { compactLessons } from '../lib/sgk';
 
 // "Hỗ trợ học tập" travels with the account; only sent once the student has changed it
 const supportField = () => {
@@ -167,7 +168,7 @@ export function useFirestoreSync(
             setLocalLessons(lessons);
             latestLessonsRef.current = lessons;
             try {
-              localStorage.setItem('smart_study_lessons_v2', JSON.stringify(lessons));
+              localStorage.setItem('smart_study_lessons_v2', JSON.stringify(compactLessons(lessons)));
             } catch {}
           }
           if (data.progress) {
@@ -225,7 +226,7 @@ export function useFirestoreSync(
               photoURL: getSafeTopLevelPhotoURL(currentLocalProgress.avatarUrl, user.photoURL),
               grade: currentLocalProgress.grade || 'Lớp 6',
               school: currentLocalProgress.school || 'THCS SmartStudy',
-              lessons: currentLocalLessons,
+              lessons: compactLessons(currentLocalLessons),
               progress: currentLocalProgress,
               ...supportField(),
               createdAt: new Date().toISOString(),
@@ -300,7 +301,7 @@ export function useFirestoreSync(
             photoURL: getSafeTopLevelPhotoURL(progToSave.avatarUrl, user.photoURL),
             grade: progToSave.grade || 'Lớp 6',
             school: progToSave.school || 'THCS SmartStudy',
-            lessons: lessonsToSave,
+            lessons: compactLessons(lessonsToSave),
             progress: progToSave,
             ...supportField(),
             updatedAt: new Date().toISOString()
@@ -363,7 +364,7 @@ export function useFirestoreSync(
           photoURL: getSafeTopLevelPhotoURL(progToSave.avatarUrl, user.photoURL),
           grade: progToSave.grade || 'Lớp 6',
           school: progToSave.school || 'THCS SmartStudy',
-          lessons: lessonsToSave,
+          lessons: compactLessons(lessonsToSave),
           progress: progToSave,
           ...supportField(),
           updatedAt: new Date().toISOString()

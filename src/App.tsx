@@ -61,7 +61,8 @@ import VoiceControl, { ASK_AI_EVENT } from './components/support/VoiceControl';
 import HandSignControl from './components/support/HandSignControl';
 import { levelFromXp } from "./lib/levels";
 import { cleanTitle } from "./lib/cleanTitle";
-import { findExistingLesson, offlineLessonContent } from "./lib/lessonFinder";
+import { findExistingLesson, findSgkLesson, offlineLessonContent } from "./lib/lessonFinder";
+import { isSgkId, loadSgkIndex, loadSgkLesson, mergeLesson, saveLessons, sgkQuestions } from "./lib/sgk";
 import { signalFeedback } from './lib/support/feedback';
 import { getSupportProfile, prefersLessMotion, useSupportMode } from './lib/support/profile';
 import { OPEN_DICTIONARY_EVENT } from './features/dictionary/quickLookupPrefs';
@@ -82,6 +83,7 @@ import { Lesson, Question, QuizSession, UserProgress, DailyQuest, QuizAttempt, W
 import { SAMPLE_LESSONS, SAMPLE_QUIZ } from "./data";
 import { bankQuestions, GATE_SUBJECTS } from "./data/studyGateBank";
 import Bookshelf from "./components/library/Bookshelf";
+import SgkCatalog from "./components/library/SgkCatalog";
 import LessonLibraryFilterBar, {
   detectLessonSubject,
   normalizeLessonGrade,
@@ -128,6 +130,12 @@ function offlineQuiz(subject: string | undefined, grade: string): Question[] {
   const pool = subject ? bankQuestions(BANK_SUBJECT[subject] || subject, grade) : GATE_SUBJECTS.flatMap((s) => bankQuestions(s.id, grade));
   const picked = [...pool].sort(() => Math.random() - 0.5).slice(0, 5);
   return picked.length ? picked.map(({ question, options, correctIndex, explanation }) => ({ question, options, correctIndex, explanation })) : SAMPLE_QUIZ;
+}
+
+/** No AI: textbook questions first, then the older built-in bank. */
+async function fallbackQuiz(subject: string | undefined, grade: string): Promise<Question[]> {
+  const sgk = await sgkQuestions(subject, grade);
+  return sgk.length >= 5 ? sgk : offlineQuiz(subject, grade);
 }
 
 const getDifficulty = (lessonOrContent: Lesson | string = "") => {
@@ -420,6 +428,10 @@ export default function App() {
     }
   };
 
+
+  // Library view: the textbook catalogue, or the lessons this student opened or made
+  const [libraryView, setLibraryView] = useState<"sgk" | "mine">("sgk");
+  const [openingSgkId, setOpeningSgkId] = useState<string | null>(null);
 
   const filteredLessons = lessons.filter((lesson) => {
     // 1. Tìm kiếm văn bản
@@ -981,15 +993,15 @@ export default function App() {
           const combined = missingSamples.length > 0 ? [...cleaned, ...missingSamples] : cleaned;
           setLessons(combined);
           if (missingSamples.length > 0) {
-            localStorage.setItem("smart_study_lessons_v2", JSON.stringify(combined));
+            saveLessons(combined);
           }
         } else {
           setLessons(SAMPLE_LESSONS);
-          localStorage.setItem("smart_study_lessons_v2", JSON.stringify(SAMPLE_LESSONS));
+          saveLessons(SAMPLE_LESSONS);
         }
       } else {
         setLessons(SAMPLE_LESSONS);
-        localStorage.setItem("smart_study_lessons_v2", JSON.stringify(SAMPLE_LESSONS));
+        saveLessons(SAMPLE_LESSONS);
       }
 
       const storedProgress = localStorage.getItem("smart_study_progress_v2");
@@ -1176,6 +1188,12 @@ export default function App() {
       triggerSuccessMessage(`Thư viện đã có bài “${existing.title}”, mở bài này cho bạn.`);
       return;
     }
+    const request = formData.topicDescription.trim() || formData.bookName;
+    const sgk = await loadSgkIndex().then((courses) => findSgkLesson(request, formData.grade, courses), () => null);
+    if (sgk && (await openSgkLesson(sgk.id))) {
+      triggerSuccessMessage(`Đã có bài “${sgk.title}” trong sách giáo khoa, mở bài này cho bạn.`);
+      return;
+    }
     setGeneratingLesson(true);
     setErrorMessage(null);
     try {
@@ -1206,7 +1224,7 @@ export default function App() {
 
       const updatedLessons = [newLesson, ...lessons];
       setLessons(updatedLessons);
-      localStorage.setItem("smart_study_lessons_v2", JSON.stringify(updatedLessons));
+      saveLessons(updatedLessons);
 
       // Progress daily quest
       progressQuest("create_lesson", 1);
@@ -1266,7 +1284,7 @@ export default function App() {
       const updatedLessons = [newLesson, ...lessons];
       setLessons(updatedLessons);
       // same key as every other lesson save (the old "smart_study_lessons" key was never read back)
-      localStorage.setItem("smart_study_lessons_v2", JSON.stringify(updatedLessons));
+      saveLessons(updatedLessons);
 
       // Progress daily quest
       progressQuest("create_lesson", 1);
@@ -1289,6 +1307,26 @@ export default function App() {
 
   // 2. Action: Start custom quiz based on lesson
   const handleStartQuizFromLesson = async (lesson: Lesson) => {
+    // textbook lessons carry their own checked questions: no waiting, works offline
+    if (lesson.quiz?.length) {
+      const subjectId = detectLessonSubject(lesson);
+      setErrorMessage(null);
+      setQuizSession({
+        questions: lesson.quiz,
+        currentQuestionIndex: 0,
+        selectedAnswer: null,
+        answers: Array(lesson.quiz.length).fill(null),
+        completed: false,
+        score: 0,
+        lessonId: lesson.id,
+        lessonTitle: lesson.title,
+        subjectId,
+        subjectName: SUBJECT_DEFINITIONS.find((s) => s.id === subjectId)?.name || lesson.bookName,
+        topic: lesson.title,
+      });
+      setActiveTab("quiz");
+      return;
+    }
     setGeneratingQuiz(true);
     setActiveTab("quiz");
     setErrorMessage(null);
@@ -1335,7 +1373,7 @@ export default function App() {
       const lessonSub = detectLessonSubject(lesson);
       const subDef = SUBJECT_DEFINITIONS.find(s => s.id === lessonSub);
       // Fallback test
-      const fb = offlineQuiz(lessonSub, lesson.grade);
+      const fb = await fallbackQuiz(lessonSub, lesson.grade);
       markQuizAiDown();
       setQuizSession({
         questions: fb,
@@ -1394,7 +1432,7 @@ export default function App() {
         subjectName: "Toán học"
       });
     } catch (err) {
-      const fb = offlineQuiz(undefined, progress.grade || "Lớp 6");
+      const fb = await fallbackQuiz(undefined, progress.grade || "Lớp 6");
       markQuizAiDown();
       setQuizSession({
         questions: fb,
@@ -1453,7 +1491,7 @@ export default function App() {
       });
     } catch (err: any) {
       console.warn("Using sample quiz for recommended topic:", err.message);
-      const fb = offlineQuiz(rec.subjectId, progress.grade || "Lớp 6");
+      const fb = await fallbackQuiz(rec.subjectId, progress.grade || "Lớp 6");
       markQuizAiDown();
       setQuizSession({
         questions: fb,
@@ -1523,7 +1561,7 @@ export default function App() {
         subjectName: subInfo.name
       });
     } catch (err) {
-      const fb = offlineQuiz(subjectId, grade);
+      const fb = await fallbackQuiz(subjectId, grade);
       markQuizAiDown();
       setQuizSession({
         questions: fb,
@@ -1631,7 +1669,7 @@ export default function App() {
       return l;
     });
     setLessons(updated);
-    localStorage.setItem("smart_study_lessons_v2", JSON.stringify(updated));
+    saveLessons(updated);
   };
 
   // 6. Action: Toggle lesson completed
@@ -1661,7 +1699,7 @@ export default function App() {
       return l;
     });
     setLessons(updated);
-    localStorage.setItem("smart_study_lessons_v2", JSON.stringify(updated));
+    saveLessons(updated);
   };
 
   // 6.5. Action: Delete and Rename Lessons
@@ -1669,7 +1707,7 @@ export default function App() {
     setDeletingLessonId(null);
     const updated = lessons.filter((l) => l.id !== lessonId);
     setLessons(updated);
-    localStorage.setItem("smart_study_lessons_v2", JSON.stringify(updated));
+    saveLessons(updated);
     triggerSuccessMessage("Đã xóa bài học thành công!");
   };
 
@@ -1682,7 +1720,7 @@ export default function App() {
       return l;
     });
     setLessons(updated);
-    localStorage.setItem("smart_study_lessons_v2", JSON.stringify(updated));
+    saveLessons(updated);
     triggerSuccessMessage("Đã đổi tên bài học thành công!");
     setEditingLessonId(null);
   };
@@ -1755,7 +1793,7 @@ export default function App() {
       return l;
     });
     setLessons(updated);
-    localStorage.setItem("smart_study_lessons_v2", JSON.stringify(updated));
+    saveLessons(updated);
   };
 
   // 7. Action: Reset user progress
@@ -1970,10 +2008,10 @@ export default function App() {
       steps: [
         { title: "Lọc bài học theo Môn và Khối lớp", detail: "Sử dụng thanh bộ lọc hoặc ô tìm kiếm để tìm nhanh bài giảng theo chương trình SGK của bạn." },
         { title: "Đọc bài và Ghi chú trực tiếp", detail: "Nhấn vào một bài học để mở trình đọc chi tiết, xem sơ đồ tóm tắt và lưu lại ghi chú quan trọng." },
-        { title: "Dùng thanh công cụ của bài đọc", detail: "Chọn Nghe bài để nghe thành tiếng. Mở menu ⋯ để xuất PDF, chia sẻ mã QR hoặc sao chép." }
+        { title: "Dùng thanh công cụ của bài đọc", detail: "Chọn Nghe bài để nghe thành tiếng. Mở Thao tác khác (⋯) để xuất PDF, chia sẻ mã QR hoặc sao chép." }
       ],
       shortcuts: [
-        { keyCombo: "⋯ → Chia sẻ QR", label: "Hiện mã QR của bài đang mở" },
+        { keyCombo: "Thao tác khác → Chia sẻ QR", label: "Hiện mã QR của bài đang mở" },
         { keyCombo: "Esc", label: "Thoát hộp thoại hoặc đóng bảng tra cứu nhanh" }
       ],
       proTip: "Sau khi đọc xong lý thuyết một bài, hãy bấm tạo đề trắc nghiệm ngay để ghi nhớ lâu hơn gấp 3 lần!",
@@ -2320,6 +2358,11 @@ export default function App() {
   };
 
   const handleSelectLesson = (lesson: Lesson) => {
+    if (isSgkId(lesson.id) && lesson.images === undefined) void openSgkLesson(lesson.id);
+    else showLesson(lesson);
+  };
+
+  const showLesson = (lesson: Lesson) => {
     recordRecentAccess({
       id: `lesson:${lesson.id}`,
       type: "lesson",
@@ -2337,6 +2380,37 @@ export default function App() {
       setSelectedLesson(lesson);
       setActiveTab("review");
     }
+  };
+
+  /** Opens a textbook lesson: loads its text, adds it to the student's lessons (notes and progress kept). */
+  const openSgkLesson = async (id: string): Promise<boolean> => {
+    setOpeningSgkId(id);
+    try {
+      const { lessons: next, lesson } = mergeLesson(lessons, await loadSgkLesson(id));
+      setLessons(next);
+      saveLessons(next);
+      showLesson(lesson);
+      return true;
+    } catch {
+      const kept = lessons.find((l) => l.id === id && l.content);
+      if (kept) {
+        showLesson(kept);
+        return true;
+      }
+      setErrorMessage("Chưa mở được bài này. Kiểm tra mạng rồi thử lại.");
+      return false;
+    } finally {
+      setOpeningSgkId(null);
+    }
+  };
+
+  /** Pictures and videos the server found for a lesson the student made. */
+  const handleLessonMediaFound = (lessonId: string, media: Pick<Lesson, "images" | "videos">) => {
+    setLessons((prev) => {
+      const next = prev.map((l) => (l.id === lessonId ? { ...l, ...media } : l));
+      saveLessons(next);
+      return next;
+    });
   };
 
   // Tự động mở bài học nếu URL có tham số chia sẻ ?lessonId=... hoặc ?lesson=... (R10)
@@ -2375,6 +2449,15 @@ export default function App() {
         );
 
         if (handledDeepLinkRef.current === rawLessonParam) return;
+
+        // a shared textbook lesson is loaded by id; it need not be in this student's list
+        const sgkId = /(?:toan|van|anh|khtn|sudia|tin|gdcd)-[6-9]-[12]-(?:[a-z]+-)*?\d+/.exec(rawLessonParam)?.[0];
+        if (sgkId && !lessons.length && !deepLinkWaitedRef.current) return; // wait for the saved list, so notes are kept
+        if (sgkId) {
+          handledDeepLinkRef.current = rawLessonParam;
+          void openSgkLesson(sgkId);
+          return;
+        }
 
         if (target) {
           handledDeepLinkRef.current = rawLessonParam;
@@ -4807,6 +4890,7 @@ export default function App() {
                 onUpdateNotes={handleUpdateNotes}
                 onToggleComplete={handleToggleComplete}
                 onStartQuizFromLesson={handleStartQuizFromLesson}
+                onMediaFound={handleLessonMediaFound}
               />
             ) : (
               <div className="space-y-6">
@@ -4819,10 +4903,13 @@ export default function App() {
 
                 <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
                   <div className="flex flex-wrap gap-2" role="group" aria-label="Chế độ xem thư viện bài học">
-                    <button type="button" className="ss-action-outline" aria-pressed={statusFilter !== "pinned"} onClick={() => setStatusFilter("all")}>
-                      Tất cả bài
+                    <button type="button" className="ss-action-outline" aria-pressed={libraryView === "sgk"} onClick={() => setLibraryView("sgk")}>
+                      Sách giáo khoa
                     </button>
-                    <button type="button" className="ss-action-outline" aria-pressed={statusFilter === "pinned"} onClick={() => setStatusFilter("pinned")}>
+                    <button type="button" className="ss-action-outline" aria-pressed={libraryView === "mine" && statusFilter !== "pinned"} onClick={() => { setLibraryView("mine"); setStatusFilter("all"); }}>
+                      Bài của bạn
+                    </button>
+                    <button type="button" className="ss-action-outline" aria-pressed={libraryView === "mine" && statusFilter === "pinned"} onClick={() => { setLibraryView("mine"); setStatusFilter("pinned"); }}>
                       <Bookmark className="size-4" aria-hidden="true" /> Đã lưu
                     </button>
                   </div>
@@ -4895,6 +4982,9 @@ export default function App() {
                   </div>
                 </div>
 
+                {libraryView === "sgk" ? (
+                  <SgkCatalog grade={progress.grade || "Lớp 6"} query={searchQuery} lessons={lessons} openingId={openingSgkId} onOpen={(id) => void openSgkLesson(id)} />
+                ) : (<>
                 {/* Bộ lọc Thư viện bài ôn tập (Môn học, Loại nội dung, Độ khó, Khối lớp, Trạng thái) */}
                 <LessonLibraryFilterBar
                   selectedSubject={selectedSubject}
@@ -5041,6 +5131,7 @@ export default function App() {
                     preload={loadReader}
                     />
                 )}
+                </>)}
               </div>
             )
           )}
@@ -5055,7 +5146,7 @@ export default function App() {
               onToggleLessonComplete={(lessonId) => {
                 const updated = lessons.map(l => l.id === lessonId ? { ...l, completed: !l.completed } : l);
                 setLessons(updated);
-                localStorage.setItem("smart_study_lessons", JSON.stringify(updated));
+                saveLessons(updated); // was saved under a key nothing reads, so ticks on the map were lost
               }}
             />
           )}

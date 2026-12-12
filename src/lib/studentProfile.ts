@@ -222,8 +222,8 @@ export function collectLearningHistory(
   const askedQuestionIds: string[] = [];
 
   try {
-    // 1. Lessons from smart_study_lessons
-    const lessonsRaw = localStorage.getItem("smart_study_lessons");
+    // 1. Lessons (same key as App.tsx saves)
+    const lessonsRaw = localStorage.getItem("smart_study_lessons_v2");
     if (lessonsRaw) {
       const lessons: Lesson[] = JSON.parse(lessonsRaw);
       if (Array.isArray(lessons)) {
