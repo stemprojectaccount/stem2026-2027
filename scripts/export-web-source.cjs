@@ -44,7 +44,7 @@ for (const d of DIRS) {
 //  - heavy asset folders: server.ts redirects them to jsDelivr (CDN_ASSET_DIRS), so Publish uploads only code
 for (const p of [
   "public/assets/aistudio", "public/models/vosk-vn.tar.gz",
-  "public/models", "public/mediapipe", "public/dict", "public/assets", "public/games",
+  "public/models", "public/sgk", "public/mediapipe", "public/dict", "public/assets", "public/games",
   "public/game-art", "public/game-covers", "public/mascots",
 ]) {
   fs.rmSync(path.join(STAGE, p), { recursive: true, force: true });
