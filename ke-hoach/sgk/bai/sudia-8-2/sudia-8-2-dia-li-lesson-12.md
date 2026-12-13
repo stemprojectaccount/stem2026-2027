@@ -7,6 +7,7 @@ timanh: ocean environment; vietnam marine resources
 images:
 videos:
   - ROOUzgbXSvU | Bài giảng cùng bài trên YouTube.
+  - CKEZmzTiQ3M | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nêu được hiện trạng môi trường biển đảo và các nguồn tài nguyên thiên nhiên chính của biển đảo Việt Nam.

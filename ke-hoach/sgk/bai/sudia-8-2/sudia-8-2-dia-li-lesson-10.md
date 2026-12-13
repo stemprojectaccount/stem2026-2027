@@ -7,6 +7,7 @@ timanh: Vietnam forest nature; Vietnamese animals landscape
 images:
 videos:
   - OLJtS1wfH6k | Bài giảng cùng bài trên YouTube.
+  - 9ujVeu1USqA | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 ---
 ## Mục tiêu
 - Nêu được đặc điểm nổi bật của sinh vật Việt Nam.

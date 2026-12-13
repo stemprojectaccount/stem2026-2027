@@ -6,6 +6,7 @@ nguon: gemini
 timanh: tourism vietnam; travel destinations
 images:
 videos:
+  - etANyN6aO3g | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nắm được từ vựng về du lịch: tour, guide, sightseeing, package, brochure, itinerary, destination, accommodation.

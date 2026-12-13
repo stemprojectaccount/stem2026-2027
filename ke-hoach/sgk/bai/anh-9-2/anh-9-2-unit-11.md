@@ -6,6 +6,7 @@ nguon: gemini
 timanh: electronic devices; modern technology
 images:
 videos:
+  - uSY-ajhEVVg | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nắm vững từ vựng và cấu trúc ngữ pháp về các thiết bị điện tử trong cuộc sống hằng ngày.

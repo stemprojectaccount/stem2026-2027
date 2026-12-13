@@ -3,6 +3,8 @@ id: van-9-2-item-037
 title: Bài ca chúc Tết thanh niên (Phan Bội Châu)
 images:
 videos:
+  - AYGSVrGnR4A | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
+  - qgaNHbk_IZM | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-9-tap-hai.4714685580
 ---

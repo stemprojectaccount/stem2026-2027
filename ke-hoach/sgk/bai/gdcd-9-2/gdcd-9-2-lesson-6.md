@@ -7,6 +7,7 @@ timanh: student studying; clock planning
 images:
 videos:
   - Ju7plYbhKxI | Bài giảng cùng bài trên YouTube.
+  - E1G3NSZMyPE | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Hiểu được ý nghĩa của việc quản lí thời gian hiệu quả trong học tập và đời sống.

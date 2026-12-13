@@ -7,6 +7,7 @@ timanh: Antarctica landscape; South Pole ice sheet
 images:
 videos:
   - eEZZ9Ul14qo | Bài giảng cùng bài trên YouTube.
+  - 7Jve3ZlYRhU | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Trình bày được vị trí địa lí và giới hạn của châu Nam Cực.

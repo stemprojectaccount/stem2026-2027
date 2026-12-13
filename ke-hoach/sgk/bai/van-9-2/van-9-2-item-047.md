@@ -6,6 +6,7 @@ timanh: Yên Tử pagoda; Yen Tu mountain Quang Ninh
 images:
 videos:
   - d52OoMS0zw8 | Giảng bài 9: Yên Tử, núi thiêng.
+  - XWvw02SwtRc | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nắm được đặc điểm cảnh quan và giá trị của Yên Tử.

@@ -7,6 +7,7 @@ timanh: sky atmosphere; weather wind
 images:
 videos:
   - OmCCXsNw2gQ | Bài giảng cùng bài trên YouTube.
+  - bKTmX7fGaic | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nêu được khái niệm lớp vỏ khí và trình bày sự phân chia các tầng của lớp vỏ khí.

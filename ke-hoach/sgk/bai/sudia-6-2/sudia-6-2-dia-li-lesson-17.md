@@ -7,6 +7,7 @@ timanh: weather forecast climate change; earth atmosphere weather
 images:
 videos:
   - zwu_w_H-4Gc | Bài giảng cùng bài trên YouTube.
+  - 53PabizQldI | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Phân biệt được sự khác nhau giữa thời tiết và khí hậu tại một địa phương.

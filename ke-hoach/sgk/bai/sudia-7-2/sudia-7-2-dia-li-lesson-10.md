@@ -7,6 +7,7 @@ timanh: Africa population map; crowded African market
 images:
 videos:
   - 69bEiU_hA_w | Bài giảng cùng bài trên YouTube.
+  - tO6lvyBqNsU | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nêu được đặc điểm dân cư và xã hội của châu Phi.

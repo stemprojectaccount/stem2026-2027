@@ -5,6 +5,7 @@ checked: yes
 timanh: Vietnamese students classroom; students computer lab
 images:
 videos:
+  - ttpCEJpztVc | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nắm được luận đề và các luận điểm chính của văn bản.

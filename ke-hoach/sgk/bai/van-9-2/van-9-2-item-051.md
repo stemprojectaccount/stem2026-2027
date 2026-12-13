@@ -6,6 +6,7 @@ nguon: gemini
 timanh: battlefield landscape; poem book
 images:
 videos:
+  - rm5kyltOK5E | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Hiểu được vẻ đẹp hào hùng và tình yêu quê hương đất nước qua đoạn trích Tình sông núi của nhà thơ Trần Mai Ninh.

@@ -6,6 +6,7 @@ timanh: bonsai Vietnam; peach blossom Tet Hanoi; flower market Vietnam
 images:
 videos:
   - FxTePiCxbLs | Giảng bài 9: Văn hoá hoa – cây cảnh.
+  - kIKEKjsbqNM | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Hiểu ý nghĩa của hoa và cây cảnh trong đời sống văn hoá người Việt.

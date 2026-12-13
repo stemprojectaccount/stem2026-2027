@@ -6,6 +6,7 @@ nguon: gemini
 timanh: school campus Vietnam; students in classroom
 images:
 videos:
+  - MDcK4jU4RnA | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nắm được từ vựng về trường học và các hoạt động trong chuyến thăm trường.

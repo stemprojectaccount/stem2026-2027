@@ -5,6 +5,7 @@ checked: yes
 timanh: student public speaking; classroom presentation
 images:
 videos:
+  - xnJoUjThPjY | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Biết cách trình bày ý kiến về một sự việc có tính thời sự.

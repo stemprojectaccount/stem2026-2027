@@ -6,6 +6,7 @@ nguon: gemini
 timanh: traditional lifestyle Vietnam; modern daily life
 images:
 videos:
+  - 1ml37Ybd9cg | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nắm được các từ vựng và cấu trúc ngữ pháp liên quan đến lối sống của người Việt Nam xưa và nay.

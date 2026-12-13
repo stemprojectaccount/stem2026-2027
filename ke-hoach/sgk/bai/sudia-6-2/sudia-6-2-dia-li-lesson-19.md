@@ -7,6 +7,7 @@ timanh: water cycle science diagram; earth oceans rivers from space
 images:
 videos:
   - s-GTbRYjFVI | Bài giảng cùng bài trên YouTube.
+  - QLJUJtJanKg | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Em nắm được khái niệm thuỷ quyển và thành phần chủ yếu của nước trên Trái Đất.

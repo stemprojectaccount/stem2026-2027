@@ -6,6 +6,7 @@ nguon: gemini
 images:
 videos:
   - y0Zyjeeutlc | Bài giảng cùng bài trên YouTube.
+  - VPmb67ajIeM | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nhanh chóng nhận biết được các loại kí hiệu bản đồ quen thuộc và đọc hiểu bảng chú giải.

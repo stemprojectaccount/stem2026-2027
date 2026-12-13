@@ -7,6 +7,7 @@ timanh: excel chart; data visualization
 images:
 videos:
   - _qeKJcSIN7c | Bài giảng cùng bài trên YouTube.
+  - 73_Eu3-P0nw | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Biết cách sử dụng biểu đồ để minh họa và so sánh dữ liệu trong bảng tính.

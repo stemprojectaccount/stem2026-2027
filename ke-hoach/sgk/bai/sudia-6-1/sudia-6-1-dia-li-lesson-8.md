@@ -7,6 +7,7 @@ timanh: Earth orbit diagram; seasons of the year illustration
 images:
 videos:
   - Pmb8Qc85tLY | Bài giảng cùng bài trên YouTube.
+  - yQC4LNV_zbQ | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nêu được đặc điểm chuyển động của Trái Đất quanh Mặt Trời.

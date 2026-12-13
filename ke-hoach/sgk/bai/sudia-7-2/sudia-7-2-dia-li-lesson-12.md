@@ -7,6 +7,7 @@ timanh: South Africa map; Cape Town city
 images:
 videos:
   - WlS7rjaYFRE | Bài giảng cùng bài trên YouTube.
+  - 3SpkkquCSgo | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Biết cách sưu tầm và xử lý tài liệu để tìm hiểu về Cộng hoà Nam Phi.
