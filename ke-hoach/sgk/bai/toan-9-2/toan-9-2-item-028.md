@@ -15,6 +15,8 @@ images:
   - Parabola1.svg | Đồ thị đường cong parabol trên trục tọa độ vẽ bằng GeoGebra
   - Tangent one period.svg | Đồ thị hàm số tang vẽ trên trục tọa độ bằng GeoGebra
 videos:
+  - lI7tq6bbDtQ | Giải phương trình, hệ phương trình và vẽ đồ thị với GeoGebra, Toán 9 (Toán Tin THCS).
+  - H7_4gfUak00 | Giải phương trình, hệ phương trình và vẽ đồ thị với GeoGebra (Education).
 ---
 ## Mục tiêu
 - Biết dùng phần mềm GeoGebra để giải phương trình và hệ phương trình bậc nhất hai ẩn.

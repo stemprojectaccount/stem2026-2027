@@ -9,6 +9,8 @@ images:
   - Computing in the 1970's (9717149738).jpg | Học sinh sử dụng máy tính để thực hành tính toán và vẽ đồ thị hàm số
   - NotoSans - Keyboard And Mouse - 1F5A6.svg | Bàn phím và chuột là các thiết bị nhập liệu để thao tác trên phần mềm toán học
 videos:
+  - RU_JWwiitjU | Vẽ đồ thị hàm số bậc nhất với GeoGebra (Dạy Học Công Nghệ Số 4.0).
+  - XBF15S2JPUY | Tính toán trên phân thức đại số và vẽ đồ thị với GeoGebra, Toán 8 (PKD môn học ez).
 ---
 ## Mục tiêu
 - Biết cách sử dụng phần mềm GeoGebra để tính toán trên phân thức đại số nhanh chóng và chính xác.
