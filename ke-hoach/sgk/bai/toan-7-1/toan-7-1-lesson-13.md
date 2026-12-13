@@ -2,7 +2,7 @@
 id: toan-7-1-lesson-13
 title: Hai tam giác bằng nhau. Trường hợp bằng nhau thứ nhất của tam giác
 images:
-  - Congruence triangle.svg | Trên lưới ô vuông, hãy ghép A với D, B với E và C với F. Tam giác thứ ba đã được lật nên cần dò lại các cạnh tương ứng.
+  - Congruence triangle.svg | Trên lưới ô vuông có ba tam giác ABC, DEF, GHI. Hãy dùng lưới để so sánh độ dài các cạnh và xác định các cặp tam giác bằng nhau theo trường hợp cạnh – cạnh – cạnh; chú ý tam giác GHI bị lật nên cần dò lại các cạnh tương ứng.
 videos:
   - tdCU5ZJidVg | Tìm các đỉnh tương ứng và lập luận theo trường hợp cạnh – cạnh – cạnh.
 sources:

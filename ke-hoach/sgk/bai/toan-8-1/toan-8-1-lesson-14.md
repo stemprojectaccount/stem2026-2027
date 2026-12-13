@@ -1,0 +1,82 @@
+---
+id: toan-8-1-lesson-14
+title: Hình thoi và hình vuông
+images:
+  - RhombusSVG.svg | Cả bốn cạnh đều dài a. Hai đường chéo nét đứt vuông góc và chia đôi nhau nhưng có thể khác độ dài.
+  - Quadrilaterals.svg | Đối chiếu hình thoi, hình chữ nhật và hình vuông ở hàng dưới qua màu cạnh và dấu góc vuông.
+videos:
+  - 7ausuuIn-UI | Dùng cạnh, góc và đường chéo để nhận biết hình thoi và hình vuông.
+sources:
+  - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-8-tap-mot.4700097446
+---
+## Mục tiêu
+- Mô tả tính chất của hình thoi và hình vuông.
+- Chọn dấu hiệu nhận biết dựa trên thông tin về cạnh, góc hoặc đường chéo.
+
+## Kiến thức cần nhớ
+Hãy tưởng tượng ghép bốn que dài bằng nhau thành khung tứ giác có thể thay đổi góc. Khi đẩy nghiêng khung, độ dài bốn cạnh vẫn bằng nhau, còn các góc có thể không vuông.
+
+**Hình thoi** là tứ giác có bốn cạnh bằng nhau. Vì hai cặp cạnh đối bằng nhau nên hình thoi là hình bình hành. Ngoài các tính chất của hình bình hành, hình thoi có hai đường chéo vuông góc với nhau và mỗi đường chéo là phân giác của hai góc mà nó đi qua.
+
+Muốn chứng minh một hình bình hành là hình thoi, chỉ cần thêm một trong các điều kiện sau.
+
+- Hai cạnh kề bằng nhau.
+- Hai đường chéo vuông góc.
+- Một đường chéo là phân giác của một góc.
+
+**Hình vuông** là tứ giác có bốn góc vuông và bốn cạnh bằng nhau. Nó vừa là hình chữ nhật vừa là hình thoi. Vì thế, hai đường chéo của hình vuông bằng nhau, vuông góc và cắt nhau tại trung điểm của mỗi đường.
+
+## Ví dụ
+**Ví dụ 1.** Hình thoi $ABCD$ có $\widehat A=76^\circ$. Tính góc $BAC$ và góc $ABC$.
+
+- Đường chéo $AC$ chia đôi góc $A$ nên $\widehat{BAC}=76^\circ:2=38^\circ$.
+- Hai góc kề của hình bình hành bù nhau nên $\widehat{ABC}=180^\circ-76^\circ=104^\circ$.
+
+**Ví dụ 2.** Hình bình hành $MNPQ$ có $MP=NQ$ và $MP\perp NQ$. Chứng minh đó là hình vuông.
+
+- Hai đường chéo bằng nhau nên hình bình hành là hình chữ nhật.
+- Hai đường chéo vuông góc nên hình bình hành cũng là hình thoi.
+- Vậy tứ giác có bốn góc vuông và bốn cạnh bằng nhau, tức là hình vuông.
+
+## Dễ nhầm
+- Một tứ giác bất kì có hai đường chéo vuông góc chưa chắc là hình thoi. Hãy kiểm tra thêm tính chất hình bình hành.
+- Hình thoi không nhất thiết có hai đường chéo bằng nhau.
+
+## Tóm tắt
+- Bốn cạnh bằng nhau tạo thành hình thoi.
+- Đường chéo hình thoi vuông góc và chia đôi các góc ở hai đầu.
+- Hình vuông có đủ tính chất của hình chữ nhật và hình thoi.
+
+## Câu hỏi
+1. Hình bình hành có hai cạnh kề bằng nhau chắc chắn là hình gì?
+A. Hình thoi
+B. Hình vuông
+C. Hình chữ nhật
+D. Hình có đúng một góc vuông
+Đáp án: A
+Giải thích: Kết hợp với các cạnh đối bằng nhau, cả bốn cạnh bằng nhau.
+
+2. Hai đường chéo hình thoi tạo góc bao nhiêu độ?
+A. $30^\circ$
+B. $45^\circ$
+C. $90^\circ$
+D. $60^\circ$
+Đáp án: C
+Giải thích: Hai đường chéo vuông góc.
+
+3. Hình chữ nhật có thêm điều kiện nào sau đây chắc chắn là hình vuông?
+A. Hai đường chéo bằng nhau
+B. Hai cạnh kề bằng nhau
+C. Hai cạnh đối song song
+D. Bốn góc bằng nhau
+Đáp án: B
+Giải thích: Hai cạnh kề bằng nhau khiến cả bốn cạnh hình chữ nhật bằng nhau.
+
+4. Trong hình vuông $ABCD$, góc $BAC$ bằng bao nhiêu?
+A. $30^\circ$
+B. $60^\circ$
+C. $90^\circ$
+D. $45^\circ$
+Đáp án: D
+Giải thích: $AC$ chia đôi góc vuông tại $A$.
+

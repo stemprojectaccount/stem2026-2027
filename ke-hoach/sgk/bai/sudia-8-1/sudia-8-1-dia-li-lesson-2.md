@@ -1,0 +1,89 @@
+---
+id: sudia-8-1-dia-li-lesson-2
+title: Địa hình Việt Nam
+timanh: Hoang Lien Son mountains; Mekong Delta aerial
+images:
+videos:
+  - lHJgG1b-YEk | Giảng đặc điểm chung và các khu vực địa hình Việt Nam theo bài trong sách.
+---
+## Mục tiêu
+- Trình bày được các đặc điểm chung của địa hình Việt Nam.
+- So sánh được các khu vực địa hình và nêu ảnh hưởng của chúng tới kinh tế.
+
+## Kiến thức cần nhớ
+Một bạn ở Lào Cai đi học phải leo dốc, một bạn ở Cần Thơ đi học bằng xuồng qua kênh. Hai con đường tới trường khác nhau vì địa hình hai nơi khác nhau.
+
+**Đặc điểm chung**
+- **Đồi núi chiếm ưu thế:** ba phần tư diện tích đất liền là đồi núi, nhưng chủ yếu là đồi núi thấp. Nơi cao trên 2 000 m chỉ chiếm khoảng 1%.
+- **Hai hướng chính:** hướng tây bắc - đông nam (Hoàng Liên Sơn, Trường Sơn Bắc) và hướng vòng cung (các cánh cung Đông Bắc).
+- **Phân bậc rõ:** núi cao, núi thấp, đồi, đồng bằng, thềm lục địa thấp dần ra biển.
+- **Chịu tác động của khí hậu nhiệt đới ẩm gió mùa và con người:** mưa nhiều làm đất đồi bị xói mòn, đá vôi bị hoà tan thành hang động. Con người đắp đê, làm ruộng bậc thang, xẻ núi làm đường.
+
+**Các khu vực đồi núi**
+
+| Khu vực | Đặc điểm nổi bật |
+|---|---|
+| Đông Bắc | Đồi núi thấp, bốn cánh cung mở về phía bắc và đông |
+| Tây Bắc | Cao nhất nước, có đỉnh Phan-xi-păng trên 3 100 m |
+| Trường Sơn Bắc | Núi thấp, hẹp ngang, hai sườn không đối xứng |
+| Trường Sơn Nam | Khối núi cao và các cao nguyên badan xếp tầng |
+
+**Đồng bằng**
+- Đồng bằng sông Hồng rộng khoảng 15 000 km², có hệ thống đê nên bề mặt bị chia thành các ô.
+- Đồng bằng sông Cửu Long rộng khoảng 40 000 km², thấp, nhiều kênh rạch, không có đê lớn, mùa lũ ngập nhiều nơi.
+- Đồng bằng ven biển miền Trung nhỏ, hẹp, bị núi chia cắt.
+
+**Ảnh hưởng tới tự nhiên và kinh tế**
+- Núi cao làm khí hậu phân hoá theo độ cao. Dãy Hoàng Liên Sơn chắn bớt gió lạnh nên Tây Bắc ít lạnh hơn Đông Bắc ở cùng độ cao.
+- Vùng đồi núi hợp trồng rừng, cây công nghiệp, chăn nuôi gia súc lớn, làm thuỷ điện, nhưng đi lại khó và hay có lũ quét, sạt lở.
+- Đồng bằng hợp trồng lúa, nuôi thuỷ sản và tập trung dân cư.
+
+## Ví dụ
+**Ví dụ 1.** Diện tích đồi núi nước ta khoảng bao nhiêu?
+Bước 1. Diện tích vùng đất khoảng 331 nghìn km².
+Bước 2. Đồi núi chiếm $\frac{3}{4}$, ta lấy $331 \times \frac{3}{4} \approx 248$.
+Bước 3. Vậy đồi núi rộng khoảng 248 nghìn km².
+
+**Ví dụ 2.** Vì sao Đồng bằng sông Hồng có những ô đất trũng không được phù sa bồi hằng năm? Đê ngăn nước lũ tràn vào đồng nên phù sa chỉ lắng ở ngoài đê. Đồng bằng sông Cửu Long không có đê lớn, nước lũ mang phù sa vào ruộng.
+
+## Dễ nhầm
+- Nghe "ba phần tư là đồi núi" rồi nghĩ nước ta toàn núi cao. Phần lớn là đồi núi thấp dưới 1 000 m.
+- Lẫn hướng núi. Vòng cung là hướng của vùng Đông Bắc, còn Hoàng Liên Sơn có hướng tây bắc - đông nam.
+
+## Tóm tắt
+- Địa hình nước ta chủ yếu là đồi núi thấp, có hai hướng chính và phân bậc rõ.
+- Vùng đồi núi gồm Đông Bắc, Tây Bắc, Trường Sơn Bắc, Trường Sơn Nam.
+- Mỗi dạng địa hình tạo ra thế mạnh kinh tế và khó khăn riêng.
+
+## Câu hỏi
+1. Nhận xét nào đúng về địa hình nước ta?
+A. Đồng bằng chiếm phần lớn diện tích đất liền
+B. Đồi núi chiếm phần lớn nhưng chủ yếu là núi thấp
+C. Núi cao trên 2 000 m chiếm khoảng một nửa diện tích
+D. Địa hình bằng phẳng và không có sự phân bậc
+Đáp án: B
+Giải thích: Đồi núi chiếm ba phần tư diện tích, trong đó núi trên 2 000 m chỉ khoảng 1%.
+
+2. Một dãy núi cao chạy theo hướng tây bắc - đông nam, có đỉnh cao nhất nước ta. Đó là dãy nào?
+A. Cánh cung Đông Triều
+B. Dãy Bạch Mã
+C. Cánh cung Bắc Sơn
+D. Dãy Hoàng Liên Sơn
+Đáp án: D
+Giải thích: Phan-xi-păng nằm trên dãy Hoàng Liên Sơn. Đông Triều và Bắc Sơn là núi hình cánh cung, Bạch Mã chạy theo hướng tây - đông.
+
+3. Điểm khác nhau giữa Đồng bằng sông Hồng và Đồng bằng sông Cửu Long là gì?
+A. Đồng bằng sông Hồng có hệ thống đê ngăn lũ
+B. Đồng bằng sông Cửu Long có diện tích nhỏ hơn
+C. Đồng bằng sông Hồng không do phù sa bồi đắp
+D. Đồng bằng sông Cửu Long nằm ở miền Trung
+Đáp án: A
+Giải thích: Hai đồng bằng đều do phù sa sông bồi đắp. Đồng bằng sông Cửu Long rộng hơn và không có đê lớn như sông Hồng.
+
+4. Người dân vùng núi muốn hạn chế xói mòn đất khi trồng lúa thì nên làm gì?
+A. Chặt hết rừng trên đỉnh để lấy thêm đất
+B. Cày ruộng theo chiều từ đỉnh xuống chân dốc
+C. Làm ruộng bậc thang và giữ rừng ở phía trên
+D. Đắp đê dọc sông suối để ngăn nước mưa
+Đáp án: C
+Giải thích: Bậc thang làm nước chảy chậm lại, rừng giữ đất và nước. Chặt rừng hay cày dọc dốc làm đất trôi nhanh hơn.

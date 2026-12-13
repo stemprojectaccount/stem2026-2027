@@ -3,32 +3,1704 @@
   "id": "toan-6-2-lesson-23",
   "caption": "Các phần được tô màu bằng nhau dù số phần chia khác nhau, minh họa phân số tương đương.",
   "ok": true,
-  "seen": "Năm hình vuông chia ô, tô màu lần lượt 1/2, 2/4, 4/8, 8/16, 16/32, có dấu bằng giữa các hình; chữ tiếng Anh giải thích phân số bằng nhau.",
+  "seen": "Ảnh có tiêu đề tiếng Anh 'Even though these are four different fractions, they all mean the same thing'. Có 5 hình vuông chia ô, tô màu xanh/lam/tím/vàng/xanh lá/cam/đỏ, nối bằng dấu '='. Dưới mỗi hình có phân số: 1/2, 2/4, 4/8, 8/16, 16/32. Bên dưới có đoạn chữ tiếng Anh giải thích 'one half of a square is colored...' và liệt kê 'two-fourths', 'Four-eighths', 'Eight-sixteenths', 'Sixteen-thirty seconds'.",
   "problem": "",
-  "fix": "Các hình vuông được chia và tô màu khác nhau nhưng đều biểu diễn cùng một phần bằng nhau, minh họa các phân số bằng nhau như 1/2 = 2/4 = 4/8."
+  "fix": "Các hình vuông được chia thành 2, 4, 8, 16, 32 phần bằng nhau; phần tô màu lần lượt là 1/2, 2/4, 4/8, 8/16, 16/32. Các phân số này bằng nhau vì cùng biểu diễn một nửa hình vuông."
  },
  "afd58018f331a5": {
   "id": "toan-6-2-lesson-24",
   "caption": "Các dải phân số có cùng chiều dài toàn phần, giúp quan sát sự khác nhau giữa các phần như 1/2 và 1/3.",
   "ok": true,
-  "seen": "Các băng dài bằng nhau chia thành 2, 3, 4, 5, 6, 7, 8 phần, mỗi phần ghi phân số 1/2, 1/3, 1/4, 1/5, 1/6, 1/7, 1/8.",
+  "seen": "Ảnh có 7 dải màu xếp chồng: đỏ, cam, vàng, xanh lá, xanh dương, tím, tím nhạt. Mỗi dải chia thành các phần bằng nhau, trong mỗi phần ghi phân số đơn vị: dải đỏ 2 phần ghi 1/2; dải cam 3 phần ghi 1/3; dải vàng 4 phần ghi 1/4; dải xanh lá 5 phần ghi 1/5; dải xanh dương 6 phần ghi 1/6; dải tím 7 phần ghi 1/7; dải tím nhạt 8 phần ghi 1/8. Các dải có cùng chiều dài toàn phần.",
   "problem": "",
-  "fix": "Các băng giấy có cùng độ dài được chia thành số phần khác nhau, giúp so sánh các phân số đơn vị như 1/2, 1/3, 1/4."
+  "fix": "Các dải màu có cùng chiều dài, lần lượt chia thành 2, 3, 4, 5, 6, 7, 8 phần bằng nhau và ghi các phân số đơn vị 1/2, 1/3, 1/4, 1/5, 1/6, 1/7, 1/8. Quan sát cho thấy mẫu số càng lớn thì mỗi phần càng nhỏ."
  },
  "c9339885a2a7c8": {
   "id": "toan-6-2-lesson-25",
   "caption": "Minh họa cộng hai phân số 1/4 và 1/2 bằng cách quy về các phần tư bằng nhau.",
-  "ok": true,
-  "seen": "Bốn bước minh họa cộng phân số bằng hình chữ nhật tô màu cam và xanh, kèm các phân số 3/4 + 5/6, 18/24 + 20/24, 1 + 14/24, 1 + 7/12.",
-  "problem": "",
-  "fix": "Minh họa phép cộng hai phân số 3/4 và 5/6 bằng cách quy đồng mẫu số rồi cộng các phần đã tô màu."
+  "ok": false,
+  "seen": "Ảnh có 4 bước đánh số 1, 2, 3, 4. Bước 1: hình chữ nhật cam chia 4 phần, 3 phần tô cam, kèm phân số 3/4; hình chữ nhật xanh chia 6 hàng, 5 hàng tô xanh, kèm phân số 5/6, giữa có dấu +. Bước 2: lưới cam 6x4 có 18 ô cam, phân số 18/24; lưới xanh 6x4 có 20 ô xanh, phân số 20/24, giữa có dấu +. Bước 3: lưới cam 6x4 có 24 ô cam và 4 ô xanh, số 1; lưới xanh 6x4 có 14 ô xanh, phân số 14/24. Bước 4: lưới cam 6x4 có 24 ô cam và 4 ô xanh, số 1; lưới xanh 6x4 có 14 ô xanh, phân số 7/12. Màu nổi bật: cam, xanh dương, đen, trắng.",
+  "problem": "Chú thích nói cộng 1/4 và 1/2 quy về phần tư, nhưng ảnh minh họa cộng 3/4 + 5/6 và quy đồng mẫu 24, không có phân số 1/4 hay 1/2.",
+  "fix": "ĐỔI ẢNH: fraction addition diagram common denominator 24"
  },
  "2962df0f8d3db0": {
   "id": "toan-6-2-lesson-27",
   "caption": "Hình vuông được chia thành bốn phần bằng nhau, ba phần được tô màu tương ứng với 3/4.",
+  "ok": false,
+  "seen": "Một hình chữ nhật lớn chia thành 4 phần dọc bằng nhau; 3 phần bên trái tô màu xanh dương, 1 phần bên phải để trắng. Không có chữ hay số trong ảnh.",
+  "problem": "Ảnh là hình chữ nhật, không phải hình vuông như chú thích; ngoài ra ảnh không có số 3/4 nên học sinh không thấy trực tiếp phân số trong ảnh.",
+  "fix": "Hình chữ nhật được chia thành bốn phần bằng nhau, ba phần được tô màu xanh, tương ứng với 3/4."
+ },
+ "22a1d2bb92e423": {
+  "id": "toan-6-2-lesson-28",
+  "caption": "Bảng biểu diễn một số phân số và số thập phân tương đương; dấu chấm trong bảng tương ứng dấu phẩy thập phân tiếng Việt.",
   "ok": true,
-  "seen": "Một hình chữ nhật chia thành bốn phần dọc bằng nhau, ba phần tô màu xanh, một phần để trắng.",
+  "seen": "Bảng chữ 'Decimal-fraction equivalents: 0 to 1 by 64ths' màu đen trên nền trắng, gồm 4 cột phân số và số thập phân tương ứng, ví dụ 1/64 .015625, 1/2 .500, 1 .1.000; dùng dấu chấm thập phân.",
   "problem": "",
-  "fix": "Hình chữ nhật được chia thành bốn phần bằng nhau, ba phần được tô màu tương ứng với phân số 3/4."
+  "fix": "Bảng liệt kê một số phân số và số thập phân tương đương (dùng dấu chấm thập phân); ở Việt Nam, dấu chấm này tương ứng với dấu phẩy thập phân."
+ },
+ "89d62c520f88f6": {
+  "id": "toan-6-2-lesson-31",
+  "caption": "Một phần tư hình được tô màu, tương ứng 25 phần trăm.",
+  "ok": true,
+  "seen": "Hình vuông lớn chia thành 4 ô vuông nhỏ bằng nhau; 3 ô màu xám nhạt/trắng, 1 ô góc dưới bên phải màu đỏ cam nổi bật.",
+  "problem": "",
+  "fix": "Một phần tư hình vuông được tô màu đỏ, tương ứng với 25%."
+ },
+ "ba386423b932c3": {
+  "id": "toan-6-2-lesson-32",
+  "caption": "Ba điểm A, B, C cùng nằm trên một đường thẳng, minh họa ba điểm thẳng hàng.",
+  "ok": false,
+  "seen": "Lưới ô vuông có trục tung và trục hoành màu xám, một đường thẳng màu xanh lá cắt qua. Các điểm chấm vàng có nhãn: A(-7,5) ở góc trên trái, B(-1,1) ở giữa, C(3.5,-2) ở phải dưới, D(-3,-4) ở dưới bên trái nằm ngoài đường thẳng.",
+  "problem": "Ảnh dùng hệ trục tọa độ và tọa độ số âm, số thập phân – kiến thức vượt lớp 6; chú thích không nhắc đến tọa độ nhưng ảnh chứa nhiều số gây nhiễu, không phù hợp bài Điểm và đường thẳng.",
+  "fix": "ĐỔI ẢNH: three collinear points line geometry simple"
+ },
+ "b07f587967fb53": {
+  "id": "toan-6-2-lesson-33",
+  "caption": "Tia có một điểm gốc và kéo dài theo một hướng; các điểm trên tia nằm cùng đường thẳng.",
+  "ok": true,
+  "seen": "Một đường thẳng nằm ngang có mũi tên chỉ sang phải. Trên đường thẳng có ba điểm: A là vòng tròn rỗng, B là vòng tròn rỗng, C là chấm tròn đen đặc. Không có chữ số hay phân số.",
+  "problem": "",
+  "fix": "Hình vẽ một tia có gốc tại C (chấm đen) kéo dài sang phải, đi qua các điểm A và B nằm trên cùng một đường thẳng."
+ },
+ "aadb01b8464d53": {
+  "id": "toan-6-2-lesson-34",
+  "caption": "Đoạn thẳng AB có hai đầu mút A và B, khác đường thẳng kéo dài vô hạn.",
+  "ok": true,
+  "seen": "Nền trắng; một đoạn thẳng nằm ngang nét liền màu xanh, hai đầu có vạch đứng màu xanh và nhãn A bên trái, B bên phải; phía trên giữa có chữ xanh [AB]; hai bên ngoài A và B có các đoạn nét đứt màu đen.",
+  "problem": "",
+  "fix": "Đoạn thẳng AB được vẽ bằng nét liền xanh, có hai đầu mút A và B; hai nét đứt hai bên chỉ phần đường thẳng chứa AB kéo dài, không thuộc đoạn thẳng AB."
+ },
+ "05eac37809f19d": {
+  "id": "toan-6-2-lesson-35",
+  "caption": "Điểm M nằm giữa A và B và chia đoạn AB thành hai đoạn có độ dài bằng nhau.",
+  "ok": false,
+  "seen": "Nền trắng; một đoạn thẳng đen dốc lên từ điểm tròn có nhãn (x1,y1) đến điểm tròn có nhãn (x2,y2); giữa đoạn có một điểm tròn đen; hai nửa đoạn có vạch nhỏ hình chữ x; bên trái có công thức lớn ((x1+x2)/2, (y1+y2)/2), trong đó số 2 xuất hiện hai lần ở mẫu số.",
+  "problem": "Ảnh dùng tọa độ và công thức trung điểm vượt kiến thức lớp 6; không có nhãn M, A, B như chú thích.",
+  "fix": "ĐỔI ẢNH: midpoint of a line segment A M B equal tick marks simple diagram"
+ },
+ "a85e2a7d9fbbef": {
+  "id": "toan-6-2-lesson-36",
+  "caption": "Hai tia xuất phát từ cùng một đỉnh tạo thành góc; cung nhỏ đánh dấu góc.",
+  "ok": false,
+  "seen": "Hai mũi tên (tia) xuất phát từ một điểm tròn màu tím; tia màu xanh có nhãn 'Ray 1', tia màu đỏ có nhãn 'Ray 2'; điểm chung có nhãn 'Vertex'. Không có cung đánh dấu góc.",
+  "problem": "Chú thích nói có cung nhỏ đánh dấu góc nhưng trong ảnh không có cung nào; ảnh chỉ có hai tia và đỉnh.",
+  "fix": "Hai tia chung gốc (đỉnh) tạo thành một góc."
+ },
+ "5a0d51e4d09e3f": {
+  "id": "toan-6-2-lesson-37",
+  "caption": "Minh họa góc nhọn, góc vuông, góc tù và góc bẹt bằng các số đo cụ thể.",
+  "ok": false,
+  "seen": "Một đường thẳng nằm ngang và một tia xiên cắt nhau tại một điểm; có ba cung đánh dấu góc với các nhãn: 'a < 90°', 'b > 90°', 'c = 180°'. Không có hình góc vuông riêng biệt.",
+  "problem": "Chú thích nói minh họa cả góc vuông nhưng ảnh không có góc vuông; các số đo chỉ là bất đẳng thức và 180°, không có số đo cụ thể cho góc nhọn và góc tù.",
+  "fix": "Ảnh minh họa góc nhọn (a < 90°), góc tù (b > 90°) và góc bẹt (c = 180°)."
+ },
+ "52c4359fa79769": {
+  "id": "toan-6-2-lesson-38",
+  "caption": "Hình minh họa việc thu thập và tập hợp nhiều nguồn thông tin.",
+  "ok": true,
+  "seen": "Hình vẽ đen trắng: một chiếc vợt lưới bắt bướm/côn trùng, phía trên có đám mây chứa biểu tượng biểu đồ tròn, biểu đồ cột, các chấm tròn và mũi tên đi lên. Không có chữ, số hay màu nổi bật.",
+  "problem": "",
+  "fix": "Hình vẽ chiếc vợt thu thập dữ liệu, kèm đám mây chứa biểu đồ tròn, biểu đồ cột và mũi tên, minh họa việc thu thập và tập hợp thông tin từ nhiều nguồn."
+ },
+ "c1f30814bd0208": {
+  "id": "toan-6-2-lesson-39",
+  "caption": "Biểu đồ tranh dùng số lượng hình biểu tượng lặp lại để thể hiện các nhóm dữ liệu.",
+  "ok": false,
+  "seen": "Hai biểu đồ tranh cạnh nhau, trục dọc ghi các số 0, 20, 40, 60. Bên trái có 1 cây nhỏ và 1 cây lớn. Bên phải có 4 cây nhỏ xếp thành 2 cột, mỗi cột 2 cây. Cây màu xanh lá, không có chú thích nhóm dữ liệu.",
+  "problem": "Chú thích nói thể hiện các nhóm dữ liệu nhưng ảnh không có nhãn tên nhóm hay chú thích nhóm; học sinh không thấy rõ các nhóm dữ liệu.",
+  "fix": "ĐỔI ẢNH: pictogram chart groups data"
+ },
+ "fac3cd90255101": {
+  "id": "toan-6-2-lesson-40",
+  "caption": "Biểu đồ cột dùng độ cao các cột để biểu diễn giá trị từng nhóm.",
+  "ok": true,
+  "seen": "Biểu đồ cột nhóm: trục tung ghi các số 0, 10, 20, 30, 40, 50, 60; trục hoành có hai nhóm chữ 'Firma A' và 'Firma B'; mỗi nhóm có 4 cột màu xanh dương, đỏ, xanh lá, tím; chú giải bên phải ghi 2008 (xanh dương), 2009 (đỏ), 2010 (xanh lá), 2011 (tím).",
+  "problem": "",
+  "fix": "Biểu đồ cột nhóm: mỗi nhóm (Firma A, Firma B) gồm các cột đặt cạnh nhau, phân biệt bằng màu theo năm 2008, 2009, 2010, 2011; độ cao mỗi cột biểu diễn giá trị tương ứng."
+ },
+ "690c3c43373af6": {
+  "id": "toan-6-2-lesson-41",
+  "caption": "Các cột được đặt cạnh nhau theo nhóm và phân biệt bằng màu, giúp đối chiếu các dãy số liệu.",
+  "ok": true,
+  "seen": "Biểu đồ cột nhóm: trục tung ghi các số từ 0 đến 160, mỗi vạch 10; trục hoành có các nhóm A, B, C, D, E; mỗi nhóm có 2 cột màu xanh dương và xanh lá; chú giải bên phải ghi '1st W' (xanh dương) và '2nd W' (xanh lá).",
+  "problem": "",
+  "fix": "Biểu đồ cột kép: các cột trong mỗi nhóm A, B, C, D, E được đặt cạnh nhau và phân biệt bằng màu (1st W, 2nd W), giúp đối chiếu hai dãy số liệu."
+ },
+ "8713dc80a57ee3": {
+  "id": "toan-6-2-lesson-42",
+  "caption": "Sáu mặt của một xúc xắc thông thường, minh họa các kết quả có thể của một lần gieo trong thí nghiệm toán học.",
+  "ok": true,
+  "seen": "Sáu mặt xúc xắc hình vuông màu đỏ, chấm trắng/bạc, xếp ngang, lần lượt có 1, 2, 3, 4, 5, 6 chấm.",
+  "problem": "",
+  "fix": "Sáu mặt của xúc xắc từ 1 đến 6, minh họa các kết quả có thể khi gieo một lần."
+ },
+ "e8d45631e041a5": {
+  "id": "toan-6-2-lesson-43",
+  "caption": "Sáu mặt của xúc xắc. Khi theo dõi sự kiện ra số chẵn, hãy đánh dấu các lần xuất hiện 2, 4 hoặc 6.",
+  "ok": true,
+  "seen": "Sáu mặt xúc xắc hình vuông màu đỏ, chấm trắng/bạc, xếp ngang, lần lượt có 1, 2, 3, 4, 5, 6 chấm; không thấy dấu đánh dấu riêng trên các mặt 2, 4, 6.",
+  "problem": "",
+  "fix": "Sáu mặt của xúc xắc từ 1 đến 6; các mặt 2, 4, 6 tương ứng với các kết quả chẵn khi gieo xúc xắc."
+ },
+ "22b79b74f81394": {
+  "id": "toan-6-2-item-034",
+  "caption": "Mẫu biểu đồ cột đơn. Khi vẽ kết quả khảo sát, mỗi cột ứng với một lựa chọn thể thao.",
+  "ok": false,
+  "seen": "Biểu đồ cột nhóm có trục tung ghi các số 0, 10, 20, 30, 40, 50, 60; trục hoành có hai nhóm 'Firma A' và 'Firma B'; chú giải bên phải gồm các màu xanh dương 2008, đỏ 2009, xanh lá 2010, tím 2011; cột Firma A lần lượt 10, 20, 30, 40; cột Firma B lần lượt 20, 30, 40, 50.",
+  "problem": "Ảnh là biểu đồ cột nhóm về các công ty và năm bằng tiếng Đức, không phải biểu đồ cột đơn về môn thể thao; chú thích mô tả sai loại biểu đồ và nội dung không có trong ảnh.",
+  "fix": "ĐỔI ẢNH: grouped bar chart sports survey"
+ },
+ "3883d30906b82e": {
+  "id": "toan-6-2-item-035",
+  "caption": "Lục giác đều gồm sáu tam giác đều chung đỉnh ở tâm. Hãy tìm ba cặp đỉnh đối xứng qua tâm.",
+  "ok": true,
+  "seen": "Hai hình lục giác đều màu đen trên nền trắng; hình bên trái là lục giác rỗng; hình bên phải có các đường chéo nối tâm với sáu đỉnh, chia thành sáu tam giác.",
+  "problem": "",
+  "fix": "Hình bên phải là lục giác đều được chia thành sáu tam giác đều chung đỉnh ở tâm; các cặp đỉnh đối xứng qua tâm nằm trên cùng một đường chéo đi qua tâm."
+ },
+ "b03667c2f66086": {
+  "id": "khtn-6-1-lesson-1",
+  "caption": "Hai cây mầm có hình dạng khác nhau. Hãy so sánh phần lá vừa nhô lên khỏi đất.",
+  "ok": true,
+  "seen": "Ảnh ghép đôi hai cây mầm trên nền đất tối màu: bên trái là một mầm xanh mảnh, dài, nhọn nhô lên; bên phải là mầm có thân nhạt và hai lá mầm xanh tròn/oval đã xòe. Có vạch chia giữa hai ảnh; không thấy số, phân số hay chữ rõ ràng.",
+  "problem": "",
+  "fix": "Ảnh ghép hai cây mầm trên đất: bên trái mầm nhọn dài, bên phải có hai lá mầm xanh đã xòe. Quan sát và so sánh hình dạng phần mầm nhô lên khỏi mặt đất."
+ },
+ "1a837fc4e337df": {
+  "id": "khtn-6-1-lesson-2",
+  "caption": "Người làm việc trong tủ hút đeo găng tay. Tấm chắn ngăn cách vùng thao tác với người thực hiện.",
+  "ok": true,
+  "seen": "Một người phụ nữ mặc áo blouse trắng, đeo kính bảo hộ và găng tay trắng, đang thao tác tại tủ hút/tủ an toàn màu xanh có vùng thao tác phía sau tấm kính trong suốt; một tay đưa vào buồng thao tác, tay kia cầm lọ nhỏ gần các chai trắng. Trên bàn có chai lọ thủy tinh/nhựa, một nắp đỏ; chai trắng có chữ WATER. Không đọc rõ con số.",
+  "problem": "",
+  "fix": "Người phụ nữ mặc áo blouse trắng, đeo kính bảo hộ và găng tay đang thao tác tại tủ hút có tấm chắn trong suốt. Tấm chắn giúp ngăn cách vùng thao tác với người thực hiện."
+ },
+ "5a50c25f14169b": {
+  "id": "khtn-6-1-lesson-3",
+  "caption": "So sánh phần thân bút nhìn qua kính với phần nằm ngoài vành kính.",
+  "ok": true,
+  "seen": "Một kính lúp cầm tay có vành tròn, tay cầm màu đen; bên trong vành kính là hình ảnh phóng to của một chiếc bút màu xanh, phần thân bút nằm ngoài vành kính nhỏ hơn; nền là mặt bàn gỗ sáng màu.",
+  "problem": "",
+  "fix": "Qua kính lúp, phần thân bút nằm trong vành kính được phóng to hơn so với phần thân bút nằm ngoài vành kính."
+ },
+ "420cf02e36b922": {
+  "id": "khtn-6-1-lesson-4",
+  "caption": "Kính hiển vi quang học trên bàn thí nghiệm. Hãy tìm thị kính ở phía trên và bàn kính ở phía dưới vật kính.",
+  "ok": true,
+  "seen": "Một nữ sinh mặc áo blouse trắng, đeo găng tay, đang nhìn vào thị kính của kính hiển vi quang học đặt trên bàn thí nghiệm; trên thân kính có chữ 'ZEISS' và 'Primo Star'; phía dưới có vật kính và bàn kính.",
+  "problem": "",
+  "fix": "Học sinh quan sát tiêu bản qua thị kính của kính hiển vi quang học; thị kính nằm phía trên, còn bàn kính nằm dưới vật kính."
+ },
+ "a4411851143090": {
+  "id": "khtn-6-1-lesson-5",
+  "caption": "Các thước có thang chia khác nhau. Hãy tìm vạch 0 trước khi đo.",
+  "ok": true,
+  "seen": "Trên mặt bàn gỗ có một dụng cụ/thước màu cam có hai ống thủy vàng-xanh và thang chia số; nhiều thước nhựa màu trắng, đen xếp chồng; một thước dây đen; một compa/chia và một dụng cụ tròn có kim đặt trên bản đồ nhiều màu. Các chữ/số đọc được gồm: 'Praktisch verzorgd...', 'Hermes', 'A.W. FABER-CASTELL 661/4', 'MADE IN GERMANY'; các số trên thang chia như 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 và một số vạch 10–20. Không thấy phân số.",
+  "problem": "",
+  "fix": "Ảnh có nhiều loại thước với thang chia khác nhau; trước khi đo, cần xác định đúng vạch 0 của thước được dùng."
+ },
+ "1f3dbbae3a0b05": {
+  "id": "khtn-6-1-lesson-6",
+  "caption": "Hai đĩa cân và các quả cân dùng để so sánh khối lượng.",
+  "ok": true,
+  "seen": "Ảnh chụp một cân đĩa bằng kim loại màu vàng đồng, có trụ đứng, đòn cân và hai đĩa cân treo hai bên. Phía trước có một bộ nhiều quả cân kim loại màu vàng đồng và một khối gỗ có các lỗ tròn. Không thấy chữ số hay phân số rõ ràng trên ảnh.",
+  "problem": "",
+  "fix": "Cân đĩa gồm hai đĩa và bộ quả cân; khi hai đĩa cân bằng, có thể dùng để so sánh hoặc đo khối lượng."
+ },
+ "2a75c697137356": {
+  "id": "khtn-6-1-lesson-7",
+  "caption": "Đồng hồ bấm giây điện tử đã được đưa về 0 trước lượt đo.",
+  "ok": true,
+  "seen": "Ảnh chụp một đồng hồ bấm giây điện tử màu đen có dây đeo màu xanh dương. Màn hình điện tử hiển thị các số 00'00\"00. Trên thân có các chữ nổi màu trắng như LAP RESET, MODE, START STOP, MINUTE, SECOND, HOUR.",
+  "problem": "",
+  "fix": "Đồng hồ bấm giây điện tử đã được đưa về số 0 trước lượt đo."
+ },
+ "860fb3a411609d": {
+  "id": "khtn-6-1-lesson-8",
+  "caption": "Các vạch trên thang Celsius giúp đọc nhiệt độ theo vị trí đầu cột chất lỏng.",
+  "ok": true,
+  "seen": "Ảnh chụp một nhiệt kế gắn trên đế bằng đá cẩm thạch hình chóp cụt. Thang đo hiển thị các số 0, 10, 20, 30 với chữ C ở trên. Cột chất lỏng màu đen nằm ở mức giữa 20 và 30.",
+  "problem": "",
+  "fix": "Các vạch chia trên thang đo giúp đọc nhiệt độ theo vị trí của đầu cột chất lỏng."
+ },
+ "1b969ad6627d99": {
+  "id": "khtn-6-1-lesson-9",
+  "caption": "Mẫu muối mỏ có hình dạng riêng. Muối ăn là một chất có trong mẫu đá này.",
+  "ok": true,
+  "seen": "Ảnh chụp một cục mẫu vật màu trắng trong suốt, có ánh bóng, gồ ghề, kích thước không xác định trên nền xám nhạt.",
+  "problem": "",
+  "fix": "Mẫu muối mỏ tự nhiên. Muối ăn là một chất chính có trong mẫu khoáng vật này."
+ },
+ "c37aa34b402972": {
+  "id": "khtn-6-1-lesson-10",
+  "caption": "Viên nước đá tan dần trong cốc. Phần rắn và phần lỏng cùng tồn tại khi đá đang tan.",
+  "ok": true,
+  "seen": "Ảnh chụp một chiếc cốc thủy tinh chứa các viên đá lớn màu trắng trong ở phía trên và một ít chất lỏng màu vàng nhạt ở đáy cốc, đặt trên mặt bàn gỗ.",
+  "problem": "",
+  "fix": "Viên nước đá đang tan dần trong cốc. Phần rắn và phần lỏng cùng tồn tại trong quá trình chuyển thể."
+ },
+ "d30bee6d8e7c40": {
+  "id": "khtn-6-1-lesson-11",
+  "caption": "Khói phía trên hàng cây gợi ý nơi cần theo dõi chất lượng không khí.",
+  "ok": true,
+  "seen": "Ảnh chụp ngoại cảnh ban ngày, có hàng cây xanh ở phía trước và bên phải, nhà máy với các ống khói cao đang xả khói đen mờ lên bầu trời, phía xa có mặt nước và đường dây điện.",
+  "problem": "",
+  "fix": "Khói thải từ ống khói nhà máy là một trong những nguồn gây ô nhiễm không khí cần được theo dõi và kiểm soát."
+ },
+ "69dd7416593dac": {
+  "id": "khtn-6-1-lesson-12",
+  "caption": "Các tấm kính ở mặt ngoài công trình cho ánh sáng truyền qua và giúp ngăn gió.",
+  "ok": true,
+  "seen": "Ảnh cận cảnh mặt tiền một tòa nhà hiện đại được lắp ráp bằng nhiều tấm kính lớn màu xanh lam, có phản chiếu mây trời.",
+  "problem": "",
+  "fix": "Các tấm kính ở mặt ngoài công trình cho ánh sáng truyền qua và giúp ngăn gió."
+ },
+ "dcc776de9b6626": {
+  "id": "khtn-6-1-lesson-13",
+  "caption": "Các lớp đá vôi lộ trên bề mặt. Đá vôi là một nguyên liệu để sản xuất xi măng.",
+  "ok": true,
+  "seen": "Ảnh chụp các khối đá màu xám trắng với các lớp phân tầng rõ rệt, có cây xanh mọc xen kẽ ở chân và sườn núi, bầu trời nền màu xanh dương đậm.",
+  "problem": "",
+  "fix": "Các lớp đá vôi lộ trên bề mặt tự nhiên. Đá vôi là nguyên liệu quan trọng trong công nghiệp sản xuất xi măng."
+ },
+ "ede10156a9eaa1": {
+  "id": "khtn-6-1-lesson-14",
+  "caption": "Than đá là nhiên liệu rắn có nguồn gốc hoá thạch.",
+  "ok": true,
+  "seen": "Ảnh chụp một cục than đá màu đen, bề mặt có độ bóng và cấu trúc khối gồ ghề, đặt trên nền trắng.",
+  "problem": "",
+  "fix": "Mẫu than đá là một loại nhiên liệu rắn phổ biến trong tự nhiên."
+ },
+ "a2fc79cd5a05a8": {
+  "id": "khtn-6-1-lesson-15",
+  "caption": "Bông lúa mang nhiều hạt thóc. Sau khi bỏ vỏ trấu, ta thu được gạo.",
+  "ok": true,
+  "seen": "Ảnh chụp một bông lúa chín với các hạt thóc màu vàng nâu trĩu nặng, xung quanh có lá lúa xanh và vàng.",
+  "problem": "",
+  "fix": "Bông lúa mang nhiều hạt thóc, từ hạt thóc qua quá trình xay xát sẽ thu được gạo làm lương thực."
+ },
+ "173373e75a5855": {
+  "id": "khtn-6-1-lesson-16",
+  "caption": "Hai chất lỏng phân lớp và trạng thái một chất phân tán thành giọt nhỏ trong chất kia.",
+  "ok": true,
+  "seen": "Hình vẽ 4 cốc đựng dung dịch được kí hiệu A, B, C, D bằng các vòng tròn màu cam. Cốc A thể hiện hai lớp chất lỏng phân biệt được kí hiệu I và II. Cốc B thể hiện các hạt nhỏ màu cam phân tán trong chất lỏng.",
+  "problem": "",
+  "fix": "Hình vẽ minh họa hiện tượng hai chất lỏng phân lớp (A) và trạng thái các hạt chất phân tán thành giọt nhỏ trong chất lỏng khác (B, C, D)."
+ },
+ "d0d6ebaece2112": {
+  "id": "khtn-6-1-lesson-17",
+  "caption": "Màng lọc giữ lại hạt lớn ở phía trên, còn chất lỏng và các hạt đủ nhỏ đi qua lỗ lọc.",
+  "ok": true,
+  "seen": "Hình vẽ minh họa quá trình lọc với hai tầng màng đục có các lỗ tròn, các hạt màu đỏ lớn nằm ở phía trên và không lọt qua được, các hạt màu xanh nhỏ đi qua các lỗ xuống dưới. Có chữ FEED ở trên và FILTRATE ở dưới, cùng các mũi tên chỉ chiều chuyển động.",
+  "problem": "",
+  "fix": "Màng lọc giữ lại các hạt lớn ở phía trên, trong khi chất lỏng và các hạt nhỏ đi qua lỗ lọc xuống dưới."
+ },
+ "b6cbb1b07280ba": {
+  "id": "khtn-6-1-lesson-18",
+  "caption": "Trùng giày nhìn qua kính hiển vi. Toàn bộ cơ thể có hình thuôn dài này chỉ gồm một tế bào.",
+  "ok": true,
+  "seen": "Ảnh chụp sinh vật đơn bào hình bầu dục (trùng giày) dưới kính hiển vi, thấy rõ cấu trúc bên trong và lớp lông bơi xung quanh viền cơ thể.",
+  "problem": "",
+  "fix": "Trùng giày nhìn qua kính hiển vi là sinh vật đơn bào, toàn bộ cơ thể chỉ gồm một tế bào."
+ },
+ "284830e64ebcbe": {
+  "id": "khtn-6-1-lesson-19",
+  "caption": "Mô hình tế bào thực vật. Chú ý thành bao ngoài, không bào lớn màu xanh lam và các lục lạp màu xanh lục.",
+  "ok": true,
+  "seen": "Hình vẽ mô hình tế bào thực vật 3D cắt lớp, có chú thích bằng tiếng Anh cho các bào quan như Chloroplast, Vacuole, Cell wall, Mitochondrion, Nucleus. Tế bào có thành bao ngoài màu xanh lá đậm, không bào lớn ở giữa màu xanh lam, và các lục lạp màu xanh lục.",
+  "problem": "",
+  "fix": "Mô hình cấu trúc tế bào thực vật, quan sát rõ thành tế bào, không bào lớn và lục lạp."
+ },
+ "e4cff72107e610": {
+  "id": "khtn-6-1-lesson-20",
+  "caption": "Ở giai đoạn cuối, tế bào chất được phân chia để hình thành hai tế bào con.",
+  "ok": true,
+  "seen": "Hình vẽ sơ đồ chu kỳ tế bào và giai đoạn phân chia tế bào chất (Cytokinesis) tạo thành hai tế bào con. Có các chữ tiếng Anh như Cytokinesis, Daughter cells divide, Interphase, Mitotic phase.",
+  "problem": "",
+  "fix": "Quá trình phân chia tế bào chất ở giai đoạn cuối để hình thành hai tế bào con."
+ },
+ "e8f0ecf9ab0967": {
+  "id": "khtn-6-1-lesson-21",
+  "caption": "Mô hình hồng cầu người nhìn từ nhiều góc. Dạng đĩa lõm hai mặt khiến phần giữa trông mỏng hơn rìa.",
+  "ok": true,
+  "seen": "Ảnh chụp 6 tế bào hồng cầu có màu đỏ, hình đĩa lõm hai mặt nhìn từ nhiều góc độ khác nhau. Phía dưới có dòng chữ tiếng Anh 'Red Blood Cells'.",
+  "problem": "",
+  "fix": "Mô hình tế bào hồng cầu người có dạng đĩa lõm hai mặt, giúp tối ưu chức năng vận chuyển oxygen."
+ },
+ "dee264a72927c5": {
+  "id": "khtn-6-1-lesson-22",
+  "caption": "Tảo cầu Ventricaria ventricosa có thể nhìn thấy bằng mắt thường dù cơ thể chỉ gồm một tế bào.",
+  "ok": true,
+  "seen": "Ảnh chụp một cấu trúc hình cầu màu xanh lá cây lớn nằm giữa các sinh vật biển, có ánh sáng phản chiếu trên bề mặt. Không có chữ.",
+  "problem": "",
+  "fix": "Tảo cầu Ventricaria ventricosa là một trong những sinh vật đơn bào lớn nhất, có thể nhìn thấy bằng mắt thường."
+ },
+ "02872b62aa66ef": {
+  "id": "khtn-6-2-lesson-23",
+  "caption": "Lá có nhiều hình dạng khác nhau. Mỗi lá là một cơ quan gồm nhiều loại mô phối hợp hoạt động.",
+  "ok": true,
+  "seen": "Ảnh ghép gồm nhiều bức ảnh nhỏ chụp các loại lá cây khác nhau với đa dạng hình dạng, màu xanh và vàng là chủ đạo.",
+  "problem": "",
+  "fix": "Lá cây có rất nhiều hình dạng và kích thước khác nhau ở các loài thực vật."
+ },
+ "fef2fe743831dd": {
+  "id": "khtn-6-2-lesson-24",
+  "caption": "Ảnh hiển vi trùng roi xanh. Hãy lần theo đường viền của một cơ thể và tìm phần có màu xanh bên trong.",
+  "ok": true,
+  "seen": "Ảnh hiển vi quang học chụp một tế bào trùng roi xanh hình thoi, bên trong có màu xanh lục và một điểm màu cam ở gần phần đuôi.",
+  "problem": "",
+  "fix": "Ảnh hiển vi quang học chụp một cơ thể trùng roi xanh với các hạt lục lạp màu xanh bên trong."
+ },
+ "adec88c49166db": {
+  "id": "khtn-6-2-lesson-25",
+  "caption": "Các bậc phân loại thu hẹp dần từ nhóm rộng đến nhóm cụ thể qua ví dụ về loài cáo.",
+  "ok": true,
+  "seen": "Ảnh hình tháp phân loại sinh vật với các tầng màu sắc từ đỏ, cam, vàng, lục, lam, chàm, tím tương ứng với các bậc: Domain, Kingdom, Phylum, Class, Order, Family, Genus, Species. Bên cạnh có hình vẽ một con cáo đỏ (Red fox / Vulpes vulpes).",
+  "problem": "",
+  "fix": "Các bậc phân loại sinh vật thu hẹp dần từ rộng đến hẹp, minh họa bằng ví dụ loài cáo đỏ."
+ },
+ "bae60f56d51444": {
+  "id": "khtn-6-2-lesson-26",
+  "caption": "Bướm trưởng thành có hai đôi cánh. Đặc điểm này giúp phân biệt bướm với kiến thợ không cánh trong bộ mẫu đã chọn.",
+  "ok": false,
+  "seen": "Ảnh một con bướm màu vàng đen đang đậu trên bông hoa màu đỏ. Không thấy kiến thợ trong ảnh.",
+  "problem": "Chú thích nhắc đến kiến thợ không cánh nhưng trong ảnh chỉ có bướm, không có kiến thợ để minh họa việc phân biệt.",
+  "fix": "ĐỔI ẢNH: butterfly dichotomous key"
+ },
+ "f11772badeeeff": {
+  "id": "khtn-6-2-lesson-27",
+  "caption": "Ảnh hiển vi điện tử cho thấy các tế bào vi khuẩn E. coli có dạng que ngắn.",
+  "ok": true,
+  "seen": "Ảnh chụp hiển vi điện tử (trắng đen) hiển thị nhiều tế bào vi khuẩn có dạng hình que ngắn. Phía dưới ảnh có các thông số kỹ thuật màu trắng: EF6691 5.0 kV X15.0K 2.00um.",
+  "problem": "",
+  "fix": "Ảnh hiển vi điện tử cho thấy các tế bào vi khuẩn có dạng hình que."
+ },
+ "67d2be862d69e4": {
+  "id": "khtn-6-2-lesson-28",
+  "caption": "Sữa chua có cấu trúc sánh đặc. Ảnh sản phẩm cho thấy trạng thái của sữa, còn tế bào vi khuẩn cần quan sát trên ảnh hiển vi.",
+  "ok": true,
+  "seen": "Ảnh chụp một đĩa sứ màu trắng đựng sữa chua đặc màu trắng được cắt thành từng khối, đặt trên nền màu xám nhạt.",
+  "problem": "",
+  "fix": "Sữa chua tự làm có cấu trúc sánh đặc, đây là sản phẩm thu được sau quá trình lên men lactic."
+ },
+ "e711ee7e907cdd": {
+  "id": "khtn-6-2-lesson-29",
+  "caption": "Mô hình một virus có lớp vỏ ngoài mang gai. Các virus khác có thể có hình dạng và lớp bao khác.",
+  "ok": true,
+  "seen": "Ảnh mô hình 3D một cấu trúc hình cầu màu xanh lam đậm, bề mặt có nhiều gai tuaủa màu xanh nhạt và cam, xen kẽ một vài điểm nhỏ màu hồng.",
+  "problem": "",
+  "fix": "Mô hình cấu trúc của một virus có lớp vỏ ngoài mang các gai glycoprotein."
+ },
+ "69734d2df6ec74": {
+  "id": "khtn-6-2-lesson-30",
+  "caption": "Một số dạng amip dưới kính hiển vi. Chú ý các phần tế bào chất nhô ra ở rìa cơ thể.",
+  "ok": true,
+  "seen": "Ảnh gồm 6 ô chứa các sinh vật đơn bào khác nhau chụp dưới kính hiển vi, bao gồm các hình dạng amip, sinh vật có vỏ bọc và sinh vật có tơ phóng ra xung quanh.",
+  "problem": "",
+  "fix": "Một số dạng amip và nguyên sinh vật khác dưới kính hiển vi, quan sát thấy các chân giả hoặc phần tế bào chất nhô ra."
+ },
+ "b84d02fb85ad64": {
+  "id": "khtn-6-2-lesson-31",
+  "caption": "Trùng giày dưới kính hiển vi có cơ thể thuôn, hai đầu không hoàn toàn giống nhau.",
+  "ok": true,
+  "seen": "Ảnh chụp một sinh vật đơn bào có hình bầu dục thuôn dài, màu xám nhạt trên nền sáng, xung quanh có lớp lông mao viền đều.",
+  "problem": "",
+  "fix": "Trùng giày dưới kính hiển vi có cơ thể hình bầu dục thuôn dài, hai đầu không hoàn toàn giống nhau."
+ },
+ "cfad3c0f8abf68": {
+  "id": "khtn-6-2-lesson-32",
+  "caption": "Các đại diện của giới Nấm có hình dạng khác nhau, từ nấm có mũ đến nấm dạng chén và nấm hiển vi.",
+  "ok": true,
+  "seen": "Ảnh ghép gồm 5 hình: hình trên bên trái là nấm có mũ đỏ chấm trắng, hình trên bên phải là nấm dạng chén màu đỏ, các hình dưới hiển thị nấm mốc và cấu trúc vi sinh vật dạng sợi.",
+  "problem": "",
+  "fix": "Các đại diện của giới Nấm có hình dạng rất đa dạng, từ nấm mũ lớn đến nấm chén và nấm mốc quan sát dưới kính hiển vi."
+ },
+ "f0f3ba4165a6c7": {
+  "id": "khtn-6-2-lesson-33",
+  "caption": "Cụm nấm mọc sát nhau bên gốc cây. Có thể phân biệt mũ nấm với phần cuống nâng mũ lên.",
+  "ok": true,
+  "seen": "Ảnh chụp một cụm nấm lớn màu vàng nâu, mọc sát nhau ở gốc cây có vỏ sần sùi, rêu xanh và cỏ xanh xung quanh. Một cây nấm nằm rời ở góc dưới bên trái cho thấy rõ phần mũ nấm bên dưới và cuống nấm.",
+  "problem": "",
+  "fix": "Cụm nấm mọc sát nhau bên gốc cây, giúp quan sát rõ hình thái của mũ nấm và cuống nấm."
+ },
+ "9841384e7d2326": {
+  "id": "khtn-6-2-lesson-34",
+  "caption": "Hình minh hoạ cây dương xỉ với lá non cuộn ở đầu và các lá trưởng thành đã xoè rộng.",
+  "ok": true,
+  "seen": "Hình vẽ minh họa một loài cây dương xỉ màu xanh lục trên nền sáng, có các lá trưởng thành đã xòe rộng, các lá non cuộn tròn ở đầu, có phần thân ngầm dưới đất, rễ giả và một chi tiết phóng to mặt dưới lá có các ổ túi bào tử.",
+  "problem": "",
+  "fix": "Hình minh hoạ cây dương xỉ với các lá trưởng thành xòe rộng và các lá non cuộn tròn ở đầu."
+ },
+ "8e59328ff08454": {
+  "id": "khtn-6-2-lesson-35",
+  "caption": "Rêu phủ thành thảm ở nền rừng và gốc cây. Muốn thấy từng cây rêu cần quan sát gần hơn.",
+  "ok": true,
+  "seen": "Ảnh chụp khu rừng có nhiều thân cây lớn, mặt đất và gốc cây được phủ một lớp rêu màu xanh lục dày đặc tạo thành thảm.",
+  "problem": "",
+  "fix": "Rêu mọc xanh tốt phủ kín nền rừng và phần gốc các cây lớn tạo thành những thảm rêu lớn."
+ },
+ "977f3b0a0213d2": {
+  "id": "khtn-6-2-lesson-36",
+  "caption": "Các đại diện động vật có kiểu cơ thể khác nhau. Hãy tìm con có chân phân đốt và con có vây trong ảnh.",
+  "ok": true,
+  "seen": "Ảnh tổng hợp gồm 12 ô nhỏ chứa hình ảnh các loài động vật khác nhau như sao biển, mực, sứa, bướm, sâu biển, cá chình và các sinh vật vi mô, dưới nền đa dạng.",
+  "problem": "",
+  "fix": "Các đại diện động vật có kiểu cơ thể rất đa dạng và phong phú ở nhiều môi trường sống khác nhau."
+ },
+ "66d91c13b78598": {
+  "id": "khtn-6-2-lesson-37",
+  "caption": "Chuồn chuồn trưởng thành đậu trên cành. Quan sát hai đôi cánh và vị trí các chân ở phần ngực.",
+  "ok": true,
+  "seen": "Ảnh chụp một con chuồn chuồn trưởng thành có màu đỏ và đen, đậu trên một cành cây mảnh, nền phông màu xanh lá nhạt mờ. Chuồn chuồn có hai đôi cánh và các chân bám ở phần ngực.",
+  "problem": "",
+  "fix": "Chuồn chuồn trưởng thành đậu trên cành cây, minh họa đặc điểm hai đôi cánh và vị trí các chân ở phần ngực."
+ },
+ "9e799a2ede72fd": {
+  "id": "khtn-6-2-lesson-38",
+  "caption": "Rừng ẩm có dòng nước, nền đá và nhiều tầng cây, tạo ra các nơi sống khác nhau cho sinh vật.",
+  "ok": true,
+  "seen": "Ảnh chụp một thác nước trong rừng ẩm rậm rạp, có dòng nước chảy xuống hồ nước nhỏ, xung quanh có nhiều đá phủ rêu và các tầng thực vật xanh tươi như dương xỉ.",
+  "problem": "",
+  "fix": "Rừng ẩm với thác nước, nền đá và nhiều tầng thực vật, tạo ra các sinh cảnh đa dạng cho sinh vật."
+ },
+ "4fe736ee7652a7": {
+  "id": "khtn-6-2-lesson-39",
+  "caption": "Quan sát chim bằng ống nhòm giúp tìm hiểu hoạt động của chúng mà vẫn giữ khoảng cách.",
+  "ok": true,
+  "seen": "Ba người đang đứng ngoài trời ngước nhìn lên trên và cầm ống nhòm để quan sát. Người ở giữa đội mũ màu cam, mặc áo hoa văn màu xám. Người bên trái mặc áo đen, quần xám. Người bên phải mặc áo đen họa tiết hoa vàng.",
+  "problem": "",
+  "fix": "Quan sát chim bằng ống nhòm giúp tìm hiểu hoạt động của chúng mà vẫn giữ khoảng cách."
+ },
+ "1dc02d21f04bb4": {
+  "id": "khtn-6-2-lesson-40",
+  "caption": "Hai đội cùng kéo một sợi dây theo hai chiều ngược nhau. Hãy xác định vật nào chịu lực kéo của mỗi đội.",
+  "ok": true,
+  "seen": "Bức ảnh đen trắng ghi lại một nhóm người đang tham gia kéo co trên bãi cỏ, xung quanh có rất nhiều khán giả theo dõi. Có các sợi dây thừng và những người mặc quân phục, váy dài.",
+  "problem": "",
+  "fix": "Hai đội cùng kéo một sợi dây theo hai chiều ngược nhau. Hãy xác định vật nào chịu lực kéo của mỗi đội."
+ },
+ "a6f22635dad196": {
+  "id": "khtn-6-2-lesson-41",
+  "caption": "Các mũi tên đỏ biểu diễn lực trong những tình huống khác nhau. Đầu nhọn cho biết chiều của lực.",
+  "ok": true,
+  "seen": "Hình vẽ minh họa ba tình huống: một hệ ròng rọc có vật nặng treo, một khối hộp vuông, và hai thanh nam châm. Các mũi tên màu đỏ biểu diễn lực: một mũi tên chéo xuống ở đầu dây ròng rọc, một mũi tên thẳng xuống dưới vật nặng treo ở ròng rọc, một mũi tên thẳng xuống dưới khối hộp, và hai mũi tên đỏ hướng vào nhau giữa hai cực nam châm. Trên nam châm có chữ cái 'N' và 'S' màu xám, phần cực đỏ có chữ 'Z' (có thể là 'N' bị lật hoặc cách điệu). Không có phân số hay con số khác.",
+  "problem": "",
+  "fix": "Các mũi tên đỏ biểu diễn lực trong các tình huống: kéo dây ròng rọc, trọng lực tác dụng lên vật treo và khối hộp, và lực hút giữa hai nam châm. Đầu mũi tên chỉ chiều của lực."
+ },
+ "1adbdd16baa973": {
+  "id": "khtn-6-2-lesson-42",
+  "caption": "Cân lò xo có móc treo vật. Bên trong, lò xo dãn ra khi tải treo tăng.",
+  "ok": false,
+  "seen": "Ảnh chụp một chiếc cân lò xo bằng kim loại màu xám đặt trên mặt bàn gỗ. Cân có móc treo phía trên và móc treo vật phía dưới. Trên thân cân có thang chia độ với các vạch và con số từ 0 đến 60, đơn vị không rõ. Không thấy vật nào được treo vào móc dưới. Lò xo bên trong không nhìn thấy rõ.",
+  "problem": "Chú thích nói 'Bên trong, lò xo dãn ra khi tải treo tăng' nhưng ảnh không cho thấy lò xo bên trong cũng không có vật treo để minh họa sự dãn. Học sinh không quan sát được ý này từ ảnh.",
+  "fix": "Cân lò xo có móc treo vật ở phía dưới và thang chia độ trên thân cân."
+ },
+ "d42c5389b14386": {
+  "id": "khtn-6-2-lesson-43",
+  "caption": "Hai thiên hà tương tác hấp dẫn. Lực hấp dẫn có tác dụng cả ở khoảng cách rất lớn trong vũ trụ.",
+  "ok": true,
+  "seen": "Ảnh chụp vũ trụ nền đen, có hai thiên hà xoắn ốc lớn: một ở trên với lõi sáng màu cam, các nhánh xoắn màu xanh lam và nâu đỏ; một ở dưới nghiêng, kéo dài, màu cam và xanh. Nhiều ngôi sao sáng có tia, các đốm sáng nhỏ. Không có chữ, số hay phân số.",
+  "problem": "",
+  "fix": "Hai thiên hà xoắn ốc tương tác với nhau trong vũ trụ; lực hấp dẫn giữa chúng tác dụng ở khoảng cách rất lớn."
+ },
+ "37f5173b64ce6f": {
+  "id": "khtn-6-2-lesson-44",
+  "caption": "Các rãnh trên lốp giúp thoát nước, hạn chế trượt khi đi trên đường ướt.",
+  "ok": true,
+  "seen": "Ảnh cận cảnh mặt lốp xe màu đen, nổi bật các rãnh sâu và nhiều khối cao su có gai/zíc zắc. Nền đen, ánh sáng chiếu từ phía trên bên phải. Trên lốp có dòng chữ nhỏ \"DUNLOP\" và ký hiệu \"SP SPORT\".",
+  "problem": "",
+  "fix": "Các rãnh sâu trên mặt lốp xe giúp thoát nước, hạn chế trượt khi đi trên đường ướt."
+ },
+ "c35453ad3aa536": {
+  "id": "khtn-6-2-lesson-45",
+  "caption": "Thân thuyền dài, hai đầu thuôn hẹp giúp giảm lực cản khi chuyển động dọc theo thân thuyền.",
+  "ok": true,
+  "seen": "Một chiếc thuyền gỗ (ca nô xuồng) màu xanh lá đậm, lòng thuyền gỗ nâu vàng, hai đầu thuôn nhọn, đang neo đậu trên mặt nước; không có chữ, số hay phân số nào.",
+  "problem": "",
+  "fix": "Thân thuyền dài, hai đầu thuôn nhọn nên khi chuyển động dọc theo thân thuyền, lực cản của nước giảm đi."
+ },
+ "75172cec2da0ba": {
+  "id": "khtn-6-2-lesson-46",
+  "caption": "Gió tác dụng lực lên các cánh quạt và truyền năng lượng làm rôto của tua-bin quay.",
+  "ok": true,
+  "seen": "Các tua-bin điện gió màu trắng, cánh quạt có vạch đỏ, dựng trên trụ đặt giữa biển, nền trời xanh có mây; có chữ 'G-Power' trên một tua-bin.",
+  "problem": "",
+  "fix": "Gió tác dụng lực lên cánh quạt và truyền năng lượng làm rôto của tua-bin điện gió quay."
+ },
+ "d171cd69fe13fc": {
+  "id": "khtn-6-2-lesson-47",
+  "caption": "Đoàn tàu đang xuống dốc vừa ở cao so với mặt đất vừa chuyển động nên có cả thế năng hấp dẫn và động năng.",
+  "ok": true,
+  "seen": "Một đoàn tàu lượn siêu tốc màu đỏ chở đầy người đang lao xuống dốc trên đường ray và khung thép màu trắng, nền trời xanh. Không có chữ, số hay phân số nào trong ảnh.",
+  "problem": "",
+  "fix": "Đoàn tàu lượn đang lao xuống dốc: vừa ở trên cao so với mặt đất, vừa chuyển động nên có cả thế năng hấp dẫn và động năng."
+ },
+ "1284a219361b5a": {
+  "id": "khtn-6-2-lesson-48",
+  "caption": "Nước từ hồ chứa đi qua tua-bin của nhà máy thuỷ điện. Chênh lệch độ cao là điều kiện để khai thác thế năng của nước.",
+  "ok": false,
+  "seen": "Một đập thủy điện lớn xả nước trắng xóa; phía trước có các dãy nhà mái tôn, cột điện cao thế và đường dây, nền trời xanh. Không thấy rõ tua-bin hay hồ chứa; không có chữ, số hay phân số nào trong ảnh.",
+  "problem": "Chú thích nói nước đi qua tua-bin nhưng ảnh chỉ thấy đập xả nước, không thấy tua-bin hay hồ chứa; chi tiết cần nhìn không có trong ảnh.",
+  "fix": "ĐỔI ẢNH: hydroelectric power plant turbine water"
+ },
+ "57228c32d953e8": {
+  "id": "khtn-6-2-lesson-49",
+  "caption": "Dây tóc của bóng đèn nóng lên khi phát sáng. Khi mục tiêu là chiếu sáng, phần nhiệt toả ra ngoài là năng lượng hao phí.",
+  "ok": true,
+  "seen": "Bóng đèn sợi đốt trong suốt, nhìn thấy dây tóc vonfram hình lò xo, hai dây dẫn, đuôi đèn kim loại có ren màu bạc, nền trắng. Không có chữ, số hay màu nổi bật khác.",
+  "problem": "",
+  "fix": "Bóng đèn sợi đốt: khi có dòng điện chạy qua, dây tóc nóng lên và phát sáng; phần nhiệt toả ra môi trường là năng lượng hao phí nếu mục tiêu là chiếu sáng."
+ },
+ "531da3894d8dcc": {
+  "id": "khtn-6-2-lesson-50",
+  "caption": "Các tấm pin quang điện đặt trên mái để nhận ánh sáng mặt trời và tạo điện.",
+  "ok": true,
+  "seen": "Nhiều tấm pin quang điện màu xanh đen có lưới trắng, đặt thành hàng trên mái hoặc khung kim loại; phía sau là khu đô thị nhiều nhà cao tầng, núi xanh và bầu trời nhiều mây. Không có chữ hay số.",
+  "problem": "",
+  "fix": "Các tấm pin quang điện lắp trên mái/khung để nhận ánh sáng mặt trời và biến đổi thành điện năng."
+ },
+ "c4114c57921b1b": {
+  "id": "khtn-6-2-lesson-51",
+  "caption": "Đèn LED phát ánh sáng. Khi chọn đèn học, cần so sánh điện năng tiêu thụ ở cùng mức chiếu sáng phù hợp.",
+  "ok": true,
+  "seen": "Ba bóng đèn LED cỡ lớn màu xanh lá, đỏ và xanh dương phát sáng trên nền đen; không có chữ, số hay phân số.",
+  "problem": "",
+  "fix": "Ba bóng đèn LED màu xanh lá, đỏ, xanh dương đang phát sáng. Đèn LED tiết kiệm điện năng hơn nhiều loại đèn khác khi chiếu sáng cùng mức."
+ },
+ "df17395663c342": {
+  "id": "khtn-6-2-lesson-52",
+  "caption": "Mặt Trời ở gần đường chân trời lúc bình minh. Vị trí mọc cụ thể thay đổi trong năm.",
+  "ok": true,
+  "seen": "Mặt Trời thấp gần đường chân trời trên biển, ánh sáng vàng cam; bóng người đi trên bãi cát ướt, có mỏm đá tối bên phải; không có chữ, số hay phân số.",
+  "problem": "",
+  "fix": "Mặt Trời ở gần đường chân trời lúc bình minh trên biển. Vị trí Mặt Trời mọc thay đổi trong năm, nên quan sát nhiều ngày sẽ thấy khác nhau."
+ },
+ "6a011308cb5294": {
+  "id": "khtn-6-2-lesson-53",
+  "caption": "Mặt Trăng ở pha trăng tròn. Những vùng tối trên bề mặt vẫn có thể thấy khi cả đĩa trăng sáng.",
+  "ok": true,
+  "seen": "Ảnh chụp Mặt Trăng tròn đầy đủ, nền đen, bề mặt có nhiều vùng tối (biển Mặt Trăng) và vùng sáng, nhiều hố va chạm; ảnh đen trắng/xám.",
+  "problem": "",
+  "fix": "Mặt Trăng ở pha trăng tròn: đĩa trăng sáng gần như toàn bộ, vẫn thấy rõ các vùng tối trên bề mặt."
+ },
+ "8f2d82d5e72868": {
+  "id": "khtn-6-2-lesson-54",
+  "caption": "Tám hành tinh của hệ Mặt Trời. So sánh kích thước các hành tinh, không dùng khoảng cách giữa hình vẽ để đo quỹ đạo.",
+  "ok": true,
+  "seen": "Ảnh đồ họa nền đen có tiêu đề 'Solar System in true imagery, color and size'; bên phải là Mặt Trời (Sun) rất lớn; từ phải sang trái có các hành tinh: Mercury, Venus, Earth (kèm Moon), Mars (kèm Phobos, Deimos), Jupiter (kèm Io, Europa, Ganymede, Callisto), Saturn (kèm nhiều vệ tinh), Uranus (kèm Miranda, Ariel, Umbriel, Titania, Oberon), Neptune (kèm Triton); phía trên có danh sách các thiên thể nhỏ như Sedna, Eris, Dysnomia, Haumea, Pluto, Ceres...; có chữ tiếng Anh.",
+  "problem": "",
+  "fix": "Tám hành tinh trong hệ Mặt Trời được vẽ theo đúng màu sắc và tỉ lệ kích thước tương đối; khoảng cách trên hình không dùng để đo quỹ đạo."
+ },
+ "5475549cf1344a": {
+  "id": "khtn-6-2-lesson-55",
+  "caption": "Dải Ngân Hà hiện thành vệt sáng vắt qua bầu trời đêm phía trên đài quan sát.",
+  "ok": true,
+  "seen": "Bầu trời đêm đầy sao, dải sáng mờ (Dải Ngân Hà) chạy chéo qua khung hình; phía dưới là các tòa nhà tròn màu trắng của đài quan sát, có một tia sáng laser màu cam hướng lên trời.",
+  "problem": "",
+  "fix": "Dải Ngân Hà hiện thành vệt sáng mờ vắt qua bầu trời đêm đầy sao, phía trên các tòa nhà của đài quan sát."
+ },
+ "54d0630b20fdf6": {
+  "id": "khtn-7-1-lesson-1",
+  "caption": "Ống đong có nhiều dung tích. Chọn ống có giới hạn đo và độ chia phù hợp trước khi đo thể tích.",
+  "ok": true,
+  "seen": "Bốn ống đong thủy tinh trong suốt đặt cạnh nhau, cao dần từ trái sang phải; trên thân có vạch chia và số: ống nhỏ ghi 10:0,2 ml, ống thứ hai ghi 25:0,5 ml, ống thứ ba ghi 50:1 ml, ống lớn ghi 100:1 ml; nhãn hiệu Borosil màu cam.",
+  "problem": "",
+  "fix": "Bốn ống đong thủy tinh có giới hạn đo 10 ml, 25 ml, 50 ml và 100 ml; cần chọn ống có giới hạn đo và độ chia phù hợp trước khi đo thể tích chất lỏng."
+ },
+ "681ef7d0570270": {
+  "id": "khtn-7-1-lesson-2",
+  "caption": "Mô hình nguyên tử helium với vùng electron bao quanh và hạt nhân được phóng to để thấy các hạt bên trong.",
+  "ok": true,
+  "seen": "Ảnh nền trắng, ở giữa là vùng mây xám mờ hình tròn, tâm có một điểm nhỏ màu tím/magenta. Góc trên bên phải có ô phóng to nền đen, bên trong có 4 hình cầu: 2 màu đỏ và 2 màu tím/xanh lam, kèm vạch trắng ghi “1 fm”. Hai đường đen nối từ tâm ra ô phóng to. Góc dưới bên trái ghi “1 Å = 100 pm” và có một thanh đen. Không có nhãn chữ “helium”.",
+  "problem": "",
+  "fix": "Mô hình nguyên tử helium: đám mây electron màu xám bao quanh hạt nhân rất nhỏ ở giữa; ô phóng to cho thấy hạt nhân gồm 4 nucleon, với thang 1 fm; thang ngoài ghi 1 Å = 100 pm."
+ },
+ "79096c8bb16243": {
+  "id": "khtn-7-1-lesson-3",
+  "caption": "Than chì sẫm màu và kim cương trong suốt đều được cấu tạo từ nguyên tố carbon.",
+  "ok": true,
+  "seen": "Ảnh có hai mẫu khoáng vật trên nền trắng/xám. Bên trái là khối lớn màu đen, sẫm, bề mặt có ánh kim và các vân nứt. Bên phải là tinh thể nhỏ, trong suốt, không màu hoặc hơi ánh lục, dạng khối đa diện. Góc trên bên phải có thang đo ghi “5mm” và “1/4″”.",
+  "problem": "",
+  "fix": "Mẫu than chì bên trái sẫm màu, có ánh kim; tinh thể kim cương bên phải trong suốt. Cả hai đều được tạo nên từ nguyên tố carbon; thang đo ở góc phải là 5 mm."
+ },
+ "959504a99d6cb8": {
+  "id": "khtn-7-1-lesson-4",
+  "caption": "Bảng tuần hoàn các nguyên tố hoá học. Hãy dò một hàng ngang và một cột dọc để phân biệt chu kì với nhóm.",
+  "ok": true,
+  "seen": "Bảng tuần hoàn các nguyên tố hóa học, có các số nhóm 1–18 ở trên, số chu kì 1–7 ở bên trái, các ô nguyên tố có số hiệu và kí hiệu, màu nổi bật: đỏ (kim loại), vàng (phi kim), xanh lá (á kim), xanh dương (kim loại chuyển tiếp), xanh nhạt (họ lanthanide/actinide); có chữ tiếng Anh: Group, Period, Nonmetals, Metals, Transition metals, Noble gases, s-block, p-block, d-block, f-block, Lanthanides, Actinides, metalloids.",
+  "problem": "",
+  "fix": "Bảng tuần hoàn các nguyên tố hoá học: hàng ngang là chu kì, cột dọc là nhóm."
+ },
+ "2333b4572098c8": {
+  "id": "khtn-7-1-lesson-5",
+  "caption": "Mô hình một phân tử nước gồm hai nguyên tử hydrogen liên kết với một nguyên tử oxygen.",
+  "ok": true,
+  "seen": "Mô hình phân tử nước: một nguyên tử O ở giữa, hai nguyên tử H ở hai bên, liên kết bằng đoạn thẳng đen; có số 95.84 pm màu đỏ và số 104.45° màu đỏ; mũi tên đỏ chỉ khoảng cách giữa O và H.",
+  "problem": "",
+  "fix": "Mô hình phân tử nước gồm hai nguyên tử hydrogen liên kết với một nguyên tử oxygen."
+ },
+ "f402134c5af259": {
+  "id": "khtn-7-1-lesson-6",
+  "caption": "Sơ đồ sodium nhường một electron cho fluorine, tạo thành hai ion trái dấu.",
+  "ok": false,
+  "seen": "Không có ảnh nào được cung cấp cho mục này; chỉ có một ảnh duy nhất ở Ảnh 2.",
+  "problem": "Không có ảnh minh họa cho chú thích về sodium và fluorine; ảnh duy nhất là công thức O=C=O của carbon dioxide, không liên quan tới nội dung liên kết ion giữa Na và F.",
+  "fix": "ĐỔI ẢNH: sodium fluoride ionic bond electron transfer diagram"
+ },
+ "33b57ac5723843": {
+  "id": "khtn-7-1-lesson-7",
+  "caption": "Mô hình carbon dioxide với hai liên kết đôi. Đếm bốn gạch liên kết quanh C và hai gạch quanh mỗi O.",
+  "ok": true,
+  "seen": "Công thức hóa học dạng chữ lớn: O = C = O màu đen trên nền trắng. Giữa O bên trái và C có hai gạch ngang; giữa C và O bên phải có hai gạch ngang. Phía dưới có mũi tên hai đầu màu đỏ, kèm dòng chữ số màu đỏ '116.3 pm'.",
+  "problem": "",
+  "fix": "Công thức cấu tạo O=C=O của carbon dioxide: nguyên tử C ở giữa tạo hai liên kết đôi với hai nguyên tử O; khoảng cách giữa hai nguyên tử O được ghi là 116,3 pm."
+ },
+ "0994852074bb8b": {
+  "id": "khtn-7-1-lesson-8",
+  "caption": "Tốc kế trên bảng điều khiển ô tô cho biết tốc độ của xe tại lúc quan sát.",
+  "ok": true,
+  "seen": "Cụm đồng hồ ô tô nền tối, ba đồng hồ tròn. Giữa là tốc kế thang 0–240, đơn vị km/h, kim chỉ khoảng 20 km/h; các số 0,20,40,60,80,100,120,140,160,180,200,220,240. Bên trái có đồng hồ vòng tua 1–8, x1000r/min; bên phải là đồng hồ nhiên liệu E–F. Màn hình phụ ghi OUTSIDE 19°C, ODO 498 km. Màu nổi bật: xanh lam, cam, trắng.",
+  "problem": "",
+  "fix": "Tốc kế (đồng hồ tốc độ) trên bảng điều khiển ô tô có đơn vị km/h, cho biết tốc độ của xe tại thời điểm quan sát."
+ },
+ "61fbe3a3c17235": {
+  "id": "khtn-7-1-lesson-9",
+  "caption": "Đồng hồ bấm giây điện tử dùng để đo khoảng thời gian vật đi từ vạch đầu tới vạch cuối.",
+  "ok": true,
+  "seen": "Đồng hồ bấm giây điện tử màu đen, ba nút LAP/RESET, MODE, START/STOP; màn hình hiển thị 00'00''00; các chữ nhỏ SU MO TU WE TH FR SA. Có nhãn SET, ALARM và các nhãn MINUTE, SECOND, HOUR, 1/100 SECOND, SPEED; dây đeo xanh. Màu nổi bật: đen, trắng, xanh.",
+  "problem": "",
+  "fix": "Đồng hồ bấm giây điện tử dùng để đo khoảng thời gian chuyển động giữa hai mốc (vạch) trong thí nghiệm đo tốc độ."
+ },
+ "9ac6fb1232c24f": {
+  "id": "khtn-7-1-lesson-10",
+  "caption": "Trong một cuộc chạy, có thể ghi thời gian từng vận động viên đi qua các mốc quãng đường để lập đồ thị.",
+  "ok": true,
+  "seen": "Ảnh chụp một nhóm vận động viên đang chạy trên đường nhựa có vạch kẻ trắng. Các vận động viên mặc trang phục thể thao khác nhau, có người mặc áo đen, áo vàng chanh, áo xanh dương, áo cam có chữ 'Guide' và áo trắng có chữ 'USA'. Phía bên trái có một em nhỏ mặc áo khoác vàng đang đứng xem.",
+  "problem": "",
+  "fix": "Trong các cuộc thi chạy, người ta có thể ghi lại thời gian vận động viên chạy qua các mốc quãng đường để vẽ đồ thị quãng đường - thời gian."
+ },
+ "e06c62f57f20aa": {
+  "id": "khtn-7-1-lesson-11",
+  "caption": "Ví dụ biển giới hạn tốc độ theo loại xe ở Trung Quốc. Các số trong ảnh chỉ dùng để luyện đọc biển tại nơi chụp.",
+  "ok": true,
+  "seen": "Ảnh chụp một biển báo giao thông nền xanh lá cây hình chữ nhật, gắn trên hai cột trắng. Biển chia làm 3 tầng, mỗi tầng hiển thị các vòng tròn đỏ (ghi số 100 hoặc 80), vòng tròn xanh dương (ghi số 60) và hình vẽ các loại xe khác nhau màu trắng gồm ô tô con, xe khách và xe tải.",
+  "problem": "",
+  "fix": "Biển báo giao thông quy định tốc độ tối đa và tối thiểu cho từng loại phương tiện khác nhau nhằm đảm bảo an toàn giao thông."
+ },
+ "dd4e2c8615d400": {
+  "id": "khtn-7-1-lesson-12",
+  "caption": "Khi được gõ, mặt trống dao động và làm lớp không khí sát nó dao động theo.",
+  "ok": true,
+  "seen": "Ảnh chụp một nam học sinh mặc đồng phục diễu hành đang đeo và đánh một chiếc trống lớn hình trụ màu trắng, trên mặt trống có chữ EVANS, học sinh mặc áo trắng quần đỏ đội mũ ca lô. Xung quanh có cảnh đường phố và một số người đứng xem.",
+  "problem": "",
+  "fix": "Trống lớn được sử dụng trong các buổi diễu hành, khi gõ vào mặt trống sẽ phát ra âm thanh."
+ },
+ "9700b857771427": {
+  "id": "khtn-7-1-lesson-13",
+  "caption": "Hai nhánh âm thoa dao động khi phát âm. Tần số đặc trưng quyết định độ cao của âm phát ra.",
+  "ok": true,
+  "seen": "Ảnh chụp một chiếc âm thoa màu đen nằm trên nền bề mặt có màu vàng vân gỗ (bần), phía dưới có một cây thước đo độ dài. Trên thân âm thoa có khắc số '659' và chữ 'E'.",
+  "problem": "",
+  "fix": "Âm thoa là dụng cụ thí nghiệm dùng để phát ra âm thanh có tần số xác định."
+ },
+ "6e74eade545f22": {
+  "id": "khtn-7-1-lesson-14",
+  "caption": "Công trình chắn tiếng ồn bao quanh một đoạn đường giúp giảm âm từ xe cộ truyền tới khu vực lân cận.",
+  "ok": true,
+  "seen": "Ảnh chụp góc nhìn từ bên trong một cấu trúc mái vòm bằng kim loại màu trắng xám bắc qua một con đường cao tốc. Có một số ô tô đang chạy trên đường, trong đó nổi bật một chiếc xe màu đỏ ở làn giữa. Xung quanh là cây xanh và các dải phân cách bê tông.",
+  "problem": "",
+  "fix": "Công trình chắn tiếng ồn bao quanh đoạn đường cao tốc giúp giảm thiểu tiếng ồn từ các phương tiện giao thông."
+ },
+ "66a8bcab501b2b": {
+  "id": "khtn-7-1-lesson-15",
+  "caption": "Bóng người thổi sáo trên tường cho thấy nơi cơ thể và cây sáo chắn ánh sáng trực tiếp.",
+  "ok": true,
+  "seen": "Ảnh chụp bức tường gạch màu đỏ với các đường vữa trắng. Phía dưới có búi cây xanh với các lá dài. In trên tường là bóng đen của một người đang thổi sáo.",
+  "problem": "",
+  "fix": "Bóng người thổi sáo trên tường gạch cho thấy nơi cơ thể và cây sáo đã chắn ánh sáng truyền tới."
+ },
+ "d98650ff6d0c42": {
+  "id": "khtn-7-1-lesson-16",
+  "caption": "Ánh sáng từ núi Hood phản xạ trên mặt hồ phẳng lặng, tạo ảnh ngọn núi trên mặt nước.",
+  "ok": true,
+  "seen": "Ảnh chụp một ngọn núi có đỉnh phủ tuyết trắng (núi Hood), xung quanh là rừng cây xanh, phía trước có một mặt hồ phẳng lặng phản chiếu hình ảnh ngọn núi và bầu trời xanh.",
+  "problem": "",
+  "fix": "Hiện tượng phản xạ ánh sáng trên mặt nước phẳng lặng tạo ra ảnh của ngọn núi phủ tuyết ở phía dưới."
+ },
+ "a0146984258b7c": {
+  "id": "khtn-7-1-lesson-17",
+  "caption": "Chiếc bình phía trước gương và ảnh của bình có vẻ nằm ở phía sau mặt gương.",
+  "ok": true,
+  "seen": "Ảnh chụp một chiếc bình gốm màu nâu đặt phía trước một chiếc gương phẳng có viền gỗ đặt nghiêng trên nền sân lát đá, trong gương hiển thị ảnh phản chiếu của chiếc bình tạo cảm giác như nằm ở phía sau mặt gương.",
+  "problem": "",
+  "fix": "Chiếc bình đặt trước gương phẳng cho ảnh ảo của bình có cảm giác như nằm ở phía sau mặt gương."
+ },
+ "7d87fd06684cc6": {
+  "id": "khtn-7-1-lesson-18",
+  "caption": "Mẫu khoáng vật magnetite bị nam châm hút và treo bên dưới nam châm.",
+  "ok": true,
+  "seen": "Ảnh chụp một cục khoáng vật màu xám đen, xù xì đang bị hút dính vào đầu một thanh nam châm hình trụ màu bạc được cầm bởi ngón tay người.",
+  "problem": "",
+  "fix": "Mẫu khoáng vật magnetite bị nam châm hút và treo bên dưới nam châm."
+ },
+ "50b3b0df4285a7": {
+  "id": "khtn-7-1-lesson-19",
+  "caption": "Các hạt sắt nhỏ sắp xếp thành những dải quanh nam châm, cho thấy hình dạng của từ phổ.",
+  "ok": true,
+  "seen": "Ảnh chụp các mạt sắt màu đen nhỏ li ti đang bám và sắp xếp thành các đường cong xung quanh đầu một thanh nam châm.",
+  "problem": "",
+  "fix": "Các hạt sắt nhỏ sắp xếp thành những dải quanh nam châm, cho thấy hình dạng của từ phổ."
+ },
+ "0d0e593219ffee": {
+  "id": "khtn-7-1-lesson-19",
+  "caption": "La bàn có kim nam châm quay tự do trên mặt chia hướng.",
+  "ok": true,
+  "seen": "Ảnh chụp một chiếc la bàn quân dụng bằng kim loại màu vàng đồng, đang mở nắp. Bên trong có mặt số chia độ và kim nam châm.",
+  "problem": "",
+  "fix": "La bàn có kim nam châm quay tự do trên mặt chia hướng."
+ },
+ "fd4101bf3b2743": {
+  "id": "khtn-7-1-lesson-20",
+  "caption": "Mô hình nam châm điện có dây quấn quanh lõi sắt và các vật nhỏ bị hút ở đầu lõi khi có dòng điện.",
+  "ok": true,
+  "seen": "Ảnh chụp một đinh sắt lớn được quấn dây điện xung quanh, hai đầu dây nối vào hai cực của một viên pin 9V. Đầu đinh đang hút một đống đinh nhỏ bên dưới.",
+  "problem": "",
+  "fix": "Nam châm điện đơn giản gồm một đinh sắt có dây dẫn quấn quanh, được nối với nguồn điện để hút các đinh sắt nhỏ."
+ },
+ "c0838886b133ff": {
+  "id": "khtn-7-1-lesson-21",
+  "caption": "Khi chạy, cơ bắp sử dụng năng lượng chuyển hoá từ chất dinh dưỡng để co cơ và cơ thể toả nhiệt.",
+  "ok": true,
+  "seen": "Ảnh chụp một nhóm vận động viên đang chạy trên đường nhựa trong một cuộc đua marathon, có các vận động viên mặc áo đen, vàng, trắng, xanh dương và cam, phía sau có khán giả đứng theo dõi.",
+  "problem": "",
+  "fix": "Khi chạy, cơ bắp của các vận động viên sử dụng năng lượng chuyển hoá từ chất dinh dưỡng để co cơ và thực hiện hoạt động."
+ },
+ "a96b180ed030bb": {
+  "id": "khtn-7-2-lesson-22",
+  "caption": "Cây nhận ánh sáng, lấy nước và carbon dioxide để tạo chất hữu cơ và giải phóng oxygen.",
+  "ok": true,
+  "seen": "Ảnh đồ họa mô tả quá trình quang hợp ở thực vật gồm một cây có hoa hướng dương, mặt trời màu vàng ở góc trên bên trái chiếu các mũi tên màu vàng chỉ ánh sáng (light), mũi tên đen chỉ carbon dioxide đi vào lá, mũi tên đỏ chỉ oxygen thoát ra, và mũi tên xanh dương chỉ nước (water) đi vào rễ.",
+  "problem": "",
+  "fix": "Cây nhận ánh sáng, lấy nước từ rễ và carbon dioxide để tổng hợp chất hữu cơ và giải phóng oxygen ra môi trường."
+ },
+ "a7d0fde6d8ee09": {
+  "id": "khtn-7-2-lesson-23",
+  "caption": "Tán cây cao che một phần ánh sáng khiến cây ở tầng dưới nhận được lượng ánh sáng khác với cây ngoài khoảng trống.",
+  "ok": true,
+  "seen": "Ảnh chụp góc nhìn từ dưới gốc cây hướng lên tán lá xanh rậm rạp, có ánh sáng mặt trời chiếu xuyên qua các kẽ lá ở trung tâm.",
+  "problem": "",
+  "fix": "Ánh sáng mặt trời chiếu qua tán cây cao, tạo ra các vùng sáng tối khác nhau cho các tầng lá bên dưới."
+ },
+ "892c2be91bf2eb": {
+  "id": "khtn-7-2-lesson-24",
+  "caption": "Cây rong Elodea có lá chìm trong nước, thuận lợi cho việc quan sát bọt khí thoát ra khi cây được chiếu sáng.",
+  "ok": false,
+  "seen": "Ảnh cận cảnh một nhánh cây thủy sinh màu xanh lá với các lá nhỏ mọc đối xứng hoặc vòng quanh thân, đặt trên bề mặt sáng màu.",
+  "problem": "Ảnh chụp cành rong ở bên ngoài không khí chứ không phải đang chìm trong nước để thấy bọt khí.",
+  "fix": "ĐỔI ẢNH: Elodea in water bubbles photosynthesis"
+ },
+ "9bf9474406c83b": {
+  "id": "khtn-6-2-lesson-42",
+  "caption": "Cân lò xo có móc treo vật ở phía dưới và thang chia độ trên thân cân.",
+  "ok": true,
+  "seen": "Cân lò xo bằng kim loại màu xám, có vòng tròn treo ở trên, thân hình trụ có thang chia độ in các số 0, 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55, 60, phía dưới có móc treo kim loại; nền gỗ màu nâu.",
+  "problem": "",
+  "fix": "Cân lò xo có vòng treo ở trên, thân cân in thang chia độ từ 0 đến 60 và móc treo vật ở phía dưới."
+ },
+ "71ef8fe73deaef": {
+  "id": "khtn-7-2-lesson-25",
+  "caption": "Mô hình ti thể trong tế bào động vật. Nhiều giai đoạn của hô hấp tế bào sử dụng oxygen diễn ra tại đây.",
+  "ok": true,
+  "seen": "Mô hình 3D ti thể màu nâu cam, bên trong màu xanh lam với các nếp gấp màu vàng; có các chú thích tiếng Anh: ATP synthase particles, inter membrane space, Matrix, cristae, Ribosome, Granules, DNA, Inner membrane, Outer membrane.",
+  "problem": "",
+  "fix": "Mô hình ti thể với màng ngoài, màng trong gấp nếp (cristae) và chất nền (matrix); đây là nơi diễn ra nhiều giai đoạn của hô hấp tế bào sử dụng oxygen."
+ },
+ "2c90af7a842187": {
+  "id": "khtn-7-2-lesson-26",
+  "caption": "Các loại hạt sau thu hoạch cần được làm khô thích hợp để hạn chế tiêu hao chất dự trữ do hô hấp.",
+  "ok": true,
+  "seen": "Nhiều bao tải chứa các loại hạt khác nhau: hạt tròn màu nâu nhạt, hạt xanh lá, hạt nâu đỏ, hạt vàng, hạt đen; một bao có các mảnh ống nhựa nhiều màu. Không có chữ, số hay phân số.",
+  "problem": "",
+  "fix": "Các loại hạt sau thu hoạch được bảo quản trong bao tải; cần làm khô thích hợp để hạn chế tiêu hao chất dự trữ do hô hấp."
+ },
+ "096e20a5052cd2": {
+  "id": "khtn-7-2-lesson-27",
+  "caption": "Hạt hướng dương đang nảy mầm. Rễ và chồi non cần năng lượng từ quá trình hô hấp của hạt.",
+  "ok": true,
+  "seen": "Một chậu nhựa màu cam chứa đất ẩm, có vài hạt hướng dương đang nảy mầm: vỏ hạt màu đen có sọc trắng, chồi non màu xanh nhạt cong lên, rễ trắng nhú xuống đất. Không có chữ, số hay phân số.",
+  "problem": "",
+  "fix": "Hạt hướng dương đang nảy mầm trong chậu đất: rễ non màu trắng và chồi non màu xanh đã xuất hiện."
+ },
+ "2999a14d9fa42d": {
+  "id": "khtn-7-2-lesson-28",
+  "caption": "Khí khổng trên lá cà chua nhìn dưới kính hiển vi. Khe ở giữa hai tế bào là đường khí đi qua.",
+  "ok": true,
+  "seen": "Ảnh hiển thị bề mặt lá phóng đại lớn dưới kính hiển vi điện tử, màu xanh lá cây, có một lỗ khí hình bầu dục ở giữa được bao quanh bởi hai tế bào hình hạt đậu. Góc dưới bên trái có thanh đo ghi '10 µm'.",
+  "problem": "",
+  "fix": "Ảnh chụp bề mặt lá dưới kính hiển vi cho thấy khí khổng (lỗ nhỏ hình bầu dục) được tạo bởi hai tế bào hình hạt đậu; khe giữa hai tế bào là đường khí đi qua."
+ },
+ "844f94189e9df1": {
+  "id": "khtn-7-2-lesson-29",
+  "caption": "Một phân tử nước có hai nguyên tử hydrogen liên kết với một nguyên tử oxygen theo dạng gấp khúc.",
+  "ok": false,
+  "seen": "Ảnh nền đen, có các chữ và số màu đỏ: '95.84 pm', '104.45°'. Có các mũi tên và đường cung màu đỏ thể hiện khoảng cách giữa hai điểm và góc ở tâm. Không thấy ký hiệu nguyên tử hydrogen hay oxygen.",
+  "problem": "Ảnh chỉ có số liệu khoảng cách và góc, không thể hiện nguyên tử hydrogen, oxygen hay liên kết; chú thích yêu cầu học sinh nhìn thấy chi tiết không có trong ảnh.",
+  "fix": "ĐỔI ẢNH: water molecule diagram H2O bent structure"
+ },
+ "8b5631e4073beb": {
+  "id": "khtn-7-2-lesson-30",
+  "caption": "Mạch gỗ dẫn nước và chất khoáng từ rễ lên lá, mạch rây chuyển chất hữu cơ từ nơi tạo ra đến nơi sử dụng hoặc dự trữ.",
+  "ok": true,
+  "seen": "Cây có hoa tím, lá xanh và củ/rễ màu nâu. Mũi tên xanh từ đất đi lên, có chữ 'water and minerals (→ xylem)'; mũi tên cam từ lá đi lên hoa/quả và xuống rễ/củ, có chữ 'photosynthesis products (→ phloem)'.",
+  "problem": "",
+  "fix": "Sơ đồ cho thấy nước và khoáng (water and minerals) được mạch gỗ (xylem) dẫn từ rễ lên lá; chất hữu cơ tạo ra từ quang hợp (photosynthesis products) được mạch rây (phloem) vận chuyển đến hoa, quả và rễ."
+ },
+ "49eb784ecaff58": {
+  "id": "khtn-7-2-lesson-31",
+  "caption": "Sơ đồ hệ tiêu hoá người. Lần theo ống tiêu hoá từ miệng qua thực quản, dạ dày, ruột non đến ruột già.",
+  "ok": true,
+  "seen": "Sơ đồ hệ tiêu hoá người với nhiều chú thích tiếng Anh: Mouth, Pharynx, Esophagus, Stomach, Small intestine (Duodenum, Jejunum, Ileum), Large intestine (Transverse colon, Ascending colon, Cecum, Descending colon, Sigmoid colon, Rectum), Anus; thêm gan, túi mật, tuỵ, tuyến nước bọt.",
+  "problem": "",
+  "fix": "Sơ đồ hệ tiêu hoá người; lần theo ống tiêu hoá từ miệng (Mouth) → thực quản (Esophagus) → dạ dày (Stomach) → ruột non (Small intestine) → ruột già (Large intestine)."
+ },
+ "2e9587cfea1559": {
+  "id": "khtn-7-2-lesson-32",
+  "caption": "Sơ đồ đường nước từ rễ qua thân đến lá và thoát ra môi trường dưới dạng hơi.",
+  "ok": true,
+  "seen": "Sơ đồ cây xanh có rễ dưới đất, thân, lá; các ô phóng to đánh số 1, 2, 3. Ô 1: mô rễ với mũi tên nét đứt màu trắng đi từ đất (các chấm xanh) vào rễ rồi lên thân. Ô 2: mô thân màu đỏ nâu, các chấm trắng, mũi tên vàng chỉ hướng ngang, mũi tên trắng chỉ lên. Ô 3: mô lá có lỗ khí, mũi tên xanh hướng lên khỏi mặt lá. Số 1, 2, 3 màu đen đặt cạnh các ô.",
+  "problem": "",
+  "fix": "Sơ đồ mô tả dòng nước được rễ hút từ đất, vận chuyển qua thân lên lá và thoát ra ngoài qua các lỗ khí trên mặt lá."
+ },
+ "53f62f5d127c75": {
+  "id": "khtn-7-2-lesson-33",
+  "caption": "Cây trinh nữ có các lá nhỏ xếp thành từng cặp. Khi bị chạm nhẹ, các lá nhỏ có thể khép lại.",
+  "ok": false,
+  "seen": "Ảnh chụp cây trinh nữ ngoài tự nhiên: lá kép gồm nhiều lá nhỏ xếp thành hai hàng đối nhau, có một cụm hoa màu hồng tím hình cầu và các nụ hoa màu xanh. Nền là lá cây màu xanh.",
+  "problem": "Chú thích nói hiện tượng lá khép lại khi bị chạm nhưng ảnh tĩnh không thể hiện được phản ứng này; học sinh nhìn ảnh không thấy điều chú thích mô tả.",
+  "fix": "ĐỔI ẢNH: Mimosa pudica leaf folding time-lapse"
+ },
+ "317892a7e1e102": {
+  "id": "khtn-7-2-lesson-34",
+  "caption": "Tua cuốn của cây leo có thể cuộn quanh vật đỡ khi tiếp xúc, giúp thân cây bám lên cao.",
+  "ok": true,
+  "seen": "Ảnh chụp cận cảnh một tua cuốn của cây leo có màu xanh pha nâu, uốn lượn và xoắn lò xo ở phần đầu, nền phía sau mờ màu xanh lá.",
+  "problem": "",
+  "fix": "Tua cuốn của cây leo uốn lượn thành lò xo, minh hoạ hiện tượng hướng tiếp xúc giúp cây bám vào giá thể."
+ },
+ "97370e1cb10724": {
+  "id": "khtn-7-2-lesson-35",
+  "caption": "Chồi cây cong về phía đèn chiếu sáng từ một bên, minh hoạ phản ứng hướng sáng.",
+  "ok": true,
+  "seen": "Ảnh vẽ minh họa gồm một ngọn đèn ở góc trên bên trái chiếu các tia sáng màu vàng xuống chậu cây có bông hoa màu tím ở giữa, có số 1 chỉ vào đèn, số 2 và một mũi tên đen chỉ vào cây.",
+  "problem": "",
+  "fix": "Cây trong chậu uốn cong về phía có ánh sáng đèn chiếu tới, minh họa phản ứng hướng sáng của thực vật."
+ },
+ "67492393ea3a03": {
+  "id": "khtn-7-2-lesson-36",
+  "caption": "Chuồn chuồn trưởng thành đang thoát khỏi lớp vỏ cũ của ấu trùng, một biến đổi về hình thái trong vòng đời.",
+  "ok": true,
+  "seen": "Ảnh chụp một con chuồn chuồn đang lột xác, chui ra từ lớp vỏ ấu trùng bám trên một nhánh cây khô, nền ảnh màu xanh dương nhạt.",
+  "problem": "",
+  "fix": "Quá trình lột xác của chuồn chuồn, thể hiện sự biến đổi hình thái trong vòng đời phát triển của sinh vật."
+ },
+ "63452f089b3b84": {
+  "id": "khtn-7-2-lesson-37",
+  "caption": "Nhà kính giúp người trồng điều chỉnh ánh sáng, nhiệt độ và độ ẩm theo nhu cầu của cây.",
+  "ok": true,
+  "seen": "Ảnh chụp bên trong một nhà kính trồng cây với mái vòm bằng kính và khung kim loại, bên dưới là hồ nước có nhiều loại cây thủy sinh như sen, súng và các khóm cây xanh tươi tốt.",
+  "problem": "",
+  "fix": "Mô hình nhà kính trồng cây giúp chủ động điều kiện môi trường, thúc đẩy sinh trưởng và phát triển ở thực vật."
+ },
+ "bb2d21780e26e9": {
+  "id": "khtn-7-2-lesson-38",
+  "caption": "Hai cây mầm có hình dạng lá khác nhau. Khi theo dõi sinh trưởng, cần đánh dấu để đo đúng cùng một cây qua các ngày.",
+  "ok": true,
+  "seen": "Ảnh chụp cận cảnh hai cây mầm màu xanh non mọc lên từ đất. Cây bên trái có lá mầm dạng hẹp dài, cây bên phải có hai lá mầm dạng bầu dục ngắn hơn.",
+  "problem": "",
+  "fix": "Hai cây mầm có hình dạng lá khác nhau. Cần đánh dấu để theo dõi sinh trưởng và đo đạc chính xác từng cây qua các ngày."
+ },
+ "ebf650a6b90a93": {
+  "id": "tin-6-1-lesson-1",
+  "caption": "Bảng dự báo thời tiết năm ngày. Các hình mây, mưa, mặt trời là dữ liệu. Nhìn vào và hiểu \"thứ Năm, thứ Sáu trời nắng\" thì em đã có thông tin.",
+  "ok": true,
+  "seen": "Bảng dự báo thời tiết 5 ngày (Monday, Tuesday, Wednesday, Thursday, Friday) với các chữ cái in hoa màu đen. Các biểu tượng gồm mây mưa màu xanh dương, mây xám và hình mặt trời màu vàng.",
+  "problem": "",
+  "fix": "Bảng dự báo thời tiết năm ngày. Các hình ảnh mây, mưa, mặt trời cung cấp dữ liệu giúp ta nắm bắt được thông tin thời tiết."
+ },
+ "991ac3822d78ca": {
+  "id": "tin-6-1-lesson-2",
+  "caption": "Sơ đồ ba bước của máy tính: inputs là dữ liệu vào, process là xử lí, outputs là kết quả ra.",
+  "ok": true,
+  "seen": "Ảnh gồm hai mũi tên màu đen lớn ở hai bên, mũi tên bên trái chứa chữ 'inputs', ở giữa là hình chữ nhật chứa chữ 'process', mũi tên bên phải chứa chữ 'outputs'. Nền màu trắng.",
+  "problem": "",
+  "fix": "Sơ đồ mô tả cấu trúc chung của quá trình xử lí thông tin gồm ba bước: dữ liệu vào (inputs), xử lí (process) và kết quả ra (outputs)."
+ },
+ "0c1850d63a76b5": {
+  "id": "tin-6-1-lesson-3",
+  "caption": "Tám ô 1 và 0 là tám bit, ghép lại thành 1 byte. Phía dưới là các đơn vị lớn hơn, mỗi đơn vị gấp 1024 lần đơn vị đứng trước.",
+  "ok": true,
+  "seen": "Ảnh có nền xám nhạt, phía trên hiển thị dòng chữ '1 Byte = 8 Bits' kèm một mũi tên hướng lên hộp chứa 8 ô vuông nhỏ ghi các số 1, 0, 1, 0, 0, 1, 0, 1. Có hộp nhỏ chỉ vào một ô ghi '1 Bit'. Phía dưới liệt kê các đơn vị từ byte đến terabyte kèm các hệ số 1024. Phía bên phải có dòng chữ tiếng Anh ghi thông tin bản quyền.",
+  "problem": "",
+  "fix": "Minh họa cấu tạo 1 byte gồm 8 bit và bảng quy đổi các đơn vị đo dung lượng thông tin trong máy tính."
+ },
+ "baa3af5446f63f": {
+  "id": "tin-6-1-lesson-3",
+  "caption": "Hai thẻ nhớ ghi dung lượng 16 MB và 32 MB. Thẻ 32 MB lưu được gấp đôi thẻ 16 MB.",
+  "ok": true,
+  "seen": "Ảnh chụp bàn tay đang cầm hai thẻ nhớ. Thẻ bên trái lớn hơn có nhãn màu đỏ và xanh dương, chữ 'SanDisk', 'CompactFlash', và số '16 MB' nổi bật màu trắng. Thẻ bên phải nhỏ hơn có nhãn màu xanh nhạt, chữ 'MultiMediaCard' và số '32MB'.",
+  "problem": "",
+  "fix": "Hai thẻ nhớ lưu trữ dữ liệu với dung lượng lần lượt là 16 MB và 32 MB."
+ },
+ "15e13feb4e9a2f": {
+  "id": "tin-6-1-lesson-4",
+  "caption": "Mạng trong một gia đình. Nét đỏ là nối bằng dây, nét xanh đứt là nối không dây (Wi-Fi). Tất cả đi qua bộ định tuyến (Router) ở giữa.",
+  "ok": true,
+  "seen": "Sơ đồ mạng máy tính gia đình trên nền trắng. Ở giữa là bộ định tuyến (Router) màu xanh dương. Phía bên trái có các thiết bị: Desktop PC, Smart TV, Gaming console nối bằng đường liền nét màu đỏ; Notebook PC, Smartphone, Printer nối bằng đường đứt nét màu xanh dương. Phía bên phải có Modem kết nối với Internet Service Provider (ISP).",
+  "problem": "",
+  "fix": "Mô hình mạng trong gia đình kết nối các thiết bị với bộ định tuyến (Router) qua đường truyền có dây (nét liền đỏ) và không dây (nét đứt xanh)."
+ },
+ "b7e411718ab687": {
+  "id": "tin-6-1-lesson-5",
+  "caption": "Hình vẽ một phần Internet. Mỗi đường là một kết nối giữa các điểm trên mạng. Các nhánh đan vào nhau, không có một trung tâm duy nhất.",
+  "ok": true,
+  "seen": "Ảnh chụp biểu đồ cấu trúc mạng Internet với vô số các đường kẻ và điểm kết nối đan xen chằng chịt, có nhiều màu sắc khác nhau như đen, xanh dương, vàng, hồng, đỏ. Ở góc dưới bên phải có một khung phóng to (zoom) hiển thị chi tiết các điểm nút mạng kèm theo các chuỗi số địa chỉ IP màu đen trên nền trắng và xanh.",
+  "problem": "",
+  "fix": "Sơ đồ trực quan mô phỏng cấu trúc kết nối chằng chịt của mạng Internet toàn cầu."
+ },
+ "fcde891de1931b": {
+  "id": "tin-6-1-lesson-6",
+  "caption": "Các trang web nối với nhau. Ô màu cam là liên kết, mũi tên đỏ cho biết bấm vào thì mở trang nào. Trang có nền tròn màu cam là trang chủ (HOME).",
+  "ok": true,
+  "seen": "Ảnh gồm nhiều hình chữ nhật màu xanh dương viền đen tượng trưng cho các trang web có chứa các dòng kẻ và các khối màu cam, xanh dương nhỏ bên trong. Các trang web được nối với nhau bằng các mũi tên màu đỏ. Có một nền hình tròn màu lớn màu cam bao quanh trang web ở góc trên bên trái, bên dưới có chữ 'HOME' in hoa màu đen.",
+  "problem": "",
+  "fix": "Mô hình minh họa các trang web liên kết với nhau trong World Wide Web, trong đó trang chủ (HOME) nằm ở vùng khoanh tròn màu cam."
+ },
+ "8e6cf02b646b34": {
+  "id": "tin-6-1-lesson-6",
+  "caption": "Từ \"jumps\" có màu xanh và gạch chân là một liên kết. Đưa chuột vào, con trỏ đổi thành hình bàn tay.",
+  "ok": true,
+  "seen": "Ảnh hiển thị đoạn văn bản tiếng Anh 'The quick brown fox jumps over the lazy dog.'. Từ 'jumps' có màu xanh dương và có đường gạch chân bên dưới. Có một con trỏ chuột hình bàn tay đang chỉ vào từ 'jumps'. Các chữ còn lại có màu đen.",
+  "problem": "",
+  "fix": "Từ \"jumps\" có màu xanh và gạch chân là một liên kết, khi đưa con trỏ chuột vào sẽ đổi thành hình bàn tay."
+ },
+ "dd8b75a8a1d268": {
+  "id": "tin-6-1-lesson-7",
+  "caption": "Ô tìm kiếm trên một trang web. Em gõ từ khoá vào ô trống rồi bấm biểu tượng kính lúp hoặc phím Enter.",
+  "ok": true,
+  "seen": "Ảnh chụp một ô tìm kiếm hình chữ nhật có viền xám, bên trong có chữ 'Search' màu xám ở bên trái và biểu tượng kính lúp màu xám ở bên phải.",
+  "problem": "",
+  "fix": "Ô tìm kiếm trên trang web giúp em gõ từ khoá cần tìm và bấm vào biểu tượng kính lúp để thực hiện tìm kiếm."
+ },
+ "da438a530c9e91": {
+  "id": "tin-6-1-lesson-8",
+  "caption": "Phong bì có kí hiệu @ thường dùng làm biểu tượng thư điện tử. Kí hiệu @ luôn có trong mọi địa chỉ thư điện tử.",
+  "ok": true,
+  "seen": "Hình một chiếc phong bì thư màu xanh lá có nắp gấp tam giác ở giữa, bên trên in kí hiệu @ màu xanh đậm nổi bật.",
+  "problem": "",
+  "fix": "Phong bì thư mang kí hiệu @ là biểu tượng quen thuộc của dịch vụ thư điện tử."
+ },
+ "05b726c6957856": {
+  "id": "tin-6-1-lesson-9",
+  "caption": "Máy tính bị xích và khoá lại. Mật khẩu giống ổ khoá: chắc thì người khác khó vào xem thông tin của em.",
+  "ok": true,
+  "seen": "Hình một chiếc máy tính xách tay màu xám có màn hình màu xanh dương, bị quấn dây xích sắt bắt chéo hình chữ X và khóa lại bằng một ổ khóa màu nâu.",
+  "problem": "",
+  "fix": "Máy tính được xích và khóa lại tượng trưng cho việc đặt mật khẩu mạnh để bảo vệ thông tin cá nhân."
+ },
+ "98413d084eb207": {
+  "id": "toan-6-1-lesson-1",
+  "caption": "Các hình đa giác được gom trong một tập hợp; mỗi hình là một phần tử.",
+  "ok": true,
+  "seen": "Ảnh vẽ một hình bầu dục lớn màu xanh nhạt bao quanh 9 hình đa giác đầy màu sắc khác nhau gồm: hình chữ nhật xám đậm, hình tam giác vàng, hình tứ giác tím hồng, hình lục giác đỏ, hình vuông xanh lá mạ, hình tam giác xanh lá cây, hình ngũ giác cam, hình lục giác xanh dương, hình tam giác đỏ đậm.",
+  "problem": "",
+  "fix": "Các hình đa giác được gom lại trong một tập hợp, trong đó mỗi hình là một phần tử."
+ },
+ "e9e93e82a30571": {
+  "id": "toan-6-1-lesson-2",
+  "caption": "Các kí hiệu số La Mã từ I đến XII.",
+  "ok": false,
+  "seen": "Ảnh hiển thị các kí hiệu số La Mã màu đen được sắp xếp lộn xộn, không theo thứ tự từ I đến XII, gồm các chữ số: II, III, VII, VI, VIII, XI, IV, I, XII, V, X, IX.",
+  "problem": "Chú thích nói 'từ I đến XII' nhưng các số trong ảnh bị xáo trộn không theo trật tự từ I đến XII, dễ làm học sinh bối rối.",
+  "fix": "ĐỔI ẢNH: Roman numerals I to XII"
+ },
+ "96597fc5fafad7": {
+  "id": "toan-6-1-lesson-3",
+  "caption": "Một phần tia số từ 1 đến 7; số ở bên phải lớn hơn số ở bên trái.",
+  "ok": false,
+  "seen": "Tia số có các số tự nhiên từ 0 đến 7 được đánh dấu bằng các vạch chia, mũi tên chỉ hướng sang phải.",
+  "problem": "Chú thích ghi từ 1 đến 7 nhưng trong ảnh bắt đầu từ số 0.",
+  "fix": "Một phần tia số từ 0 đến 7 thể hiện thứ tự của các số tự nhiên."
+ },
+ "9ddde467c31cf0": {
+  "id": "toan-6-1-lesson-7",
+  "caption": "Minh họa một biểu thức được tính từng bước từ ngoặc, lũy thừa đến các phép tính còn lại.",
+  "ok": false,
+  "seen": "Biểu thức chứa chữ và căn thức phức tạp với các dấu ngoặc nhọn đánh số thứ tự từ 1 đến 6 màu sắc khác nhau, vượt xa chương trình lớp 6.",
+  "problem": "Ảnh chứa căn thức và biểu thức đại số phức tạp không phù hợp với học sinh lớp 6.",
+  "fix": "ĐỔI ẢNH: order of operations math example"
+ },
+ "3537bebafc3d27": {
+  "id": "toan-6-1-lesson-10",
+  "caption": "Cây thừa số phân tích số 60 thành tích của các số nguyên tố.",
+  "ok": true,
+  "seen": "Ảnh hiển thị một sơ đồ cây phân tích số 60 thành tích các thừa số nguyên tố gồm các số 60, 30, 15, 2, 2, 3, 5 được sắp xếp thành các nhánh.",
+  "problem": "",
+  "fix": "Sơ đồ cây phân tích số 60 thành tích các thừa số nguyên tố."
+ },
+ "179d698bcd44e4": {
+  "id": "toan-6-1-lesson-11",
+  "caption": "Bảng ƯCLN: chọn hai số ở đầu hàng và đầu cột, ô giao cho biết ước chung lớn nhất.",
+  "ok": false,
+  "seen": "Ảnh hiển thị một hệ tọa độ Descartes (hệ trục x và y) với các đồ thị đường gấp khúc nhiều màu sắc biểu diễn hàm số y=gcd(x,c), kèm chú giải bên phải.",
+  "problem": "Ảnh hiển thị đồ thị hàm số trong hệ trục tọa độ vượt quá kiến thức lớp 6 và hoàn toàn không phải là dạng bảng ƯCLN như chú thích mô tả.",
+  "fix": "ĐỔI ẢNH: Greatest common divisor table arithmetic table"
+ },
+ "08dde69b10b984": {
+  "id": "toan-6-1-lesson-12",
+  "caption": "Bảng BCNN của các cặp số từ 1 đến 20; tìm ô giao của hàng và cột.",
+  "ok": false,
+  "seen": "Ảnh hiển thị hệ trục tọa độ với các đường đồ thị biểu diễn hàm số y = lcm(x, k) cho các giá trị từ k=0 đến k=10, trục hoành x và trục tung y từ 0 đến 100, có các màu sắc khác nhau như xanh dương, xanh lá, đỏ, cam, đen, tím, vàng.",
+  "problem": "Ảnh là đồ thị hàm số BCNN (lcm) nâng cao, vượt chương trình Toán 6 và không phải bảng tính BCNN như chú thích.",
+  "fix": "ĐỔI ẢNH: Least common multiple table"
+ },
+ "946963ad50044f": {
+  "id": "toan-6-1-lesson-13",
+  "caption": "Trục số với số 0, các số nguyên âm bên trái và số nguyên dương bên phải.",
+  "ok": true,
+  "seen": "Ảnh là một trục số nằm ngang có các vạch chia đều, điểm 0 ở giữa được đánh dấu chấm đen, các số nguyên âm từ -1 đến -6 ở bên trái và các số nguyên dương từ 1 đến 6 ở bên phải, hai đầu có mũi tên chỉ hướng.",
+  "problem": "",
+  "fix": "Trục số biểu diễn các số nguyên âm ở bên trái số 0 và các số nguyên dương ở bên phải số 0."
+ },
+ "b850e22b30e99e": {
+  "id": "toan-6-1-lesson-14",
+  "caption": "Cộng -2 với 3 trên trục số: từ -2 đi sang phải 3 đơn vị đến 1.",
+  "ok": false,
+  "seen": "Trục số nằm ngang có các số nguyên từ -3 đến 3. Có các mũi tên màu xanh dương, cam và xanh lá biểu diễn các đoạn thẳng tương ứng với các số, kèm theo phép tính 3+(-2)=1 màu cam ở phía trên.",
+  "problem": "Chú thích nói cộng -2 với 3 nhưng ảnh thể hiện phép tính 3 + (-2) = 1.",
+  "fix": "ĐỔI ẢNH: number line addition of integers"
+ },
+ "d192b9130688b2": {
+  "id": "toan-6-1-lesson-18",
+  "caption": "Chia hình lục giác đều thành sáu tam giác đều có chung một đỉnh ở tâm.",
+  "ok": true,
+  "seen": "Hai hình lục giác đều, hình bên trái để trống, hình bên phải được chia thành sáu tam giác đều có chung đỉnh ở tâm.",
+  "problem": "",
+  "fix": "Hình lục giác đều có thể được chia thành sáu tam giác đều bằng nhau có chung đỉnh ở tâm."
+ },
+ "3b14d6174d7505": {
+  "id": "toan-6-1-lesson-19",
+  "caption": "Một số dạng tứ giác được minh họa: hình chữ nhật, hình thoi, hình bình hành và hình thang cân.",
+  "ok": true,
+  "seen": "Bảng 8 hình tứ giác vẽ bằng nét đen trên nền trắng, bố trí 2 hàng 4 cột. Hàng trên: hình tứ giác không đều (nhãn Irregular Quadrilateral/Trapezium), hình thang có hai dấu vuông góc ở đường cao (Trapezium/Trapezoid), hình thang cân có hai dấu góc nhọn màu xanh ở đáy và hai dấu cung góc tù màu đỏ ở đỉnh, hình bình hành có 4 dấu cung góc (đỏ ở trên, xanh ở dưới). Hàng dưới: hình diều có đường chéo đứt và dấu vuông góc, hình thoi có 2 dấu cung góc (đỏ trên, xanh dưới), hình chữ nhật có 4 dấu vuông góc (xanh ở trên, đen ở dưới), hình vuông có 4 dấu vuông góc đen. Chữ chú thích màu đen, gồm tiếng Anh (Brit. Eng.) và (Amer. Eng.).",
+  "problem": "",
+  "fix": "Ảnh minh họa một số dạng tứ giác: hình chữ nhật, hình thoi, hình bình hành và hình thang cân (cùng một số tứ giác khác)."
+ },
+ "19d7e940034138": {
+  "id": "toan-6-1-lesson-20",
+  "caption": "Cắt ghép hình bình hành thành hình chữ nhật có cùng đáy và chiều cao để tính diện tích.",
+  "ok": false,
+  "seen": "Một hình lớn gồm phần giữa màu xanh dương hình bình hành (hoặc gần giống hình chữ nhật bị xiên), hai tam giác màu vàng ở hai bên trái và phải. Bên trái có cung góc nhọn đánh dấu θ ở đáy trái. Bên dưới có mũi tên đoạn dài ký hiệu B, đoạn ngắn bên phải ký hiệu A. Bên phải có mũi tên đo chiều cao ký hiệu H. Không thấy hình chữ nhật được cắt ghép hoàn chỉnh, không thấy nhãn đáy/chiều cao bằng chữ Việt.",
+  "problem": "Chú thích nói về cắt ghép hình bình hành thành hình chữ nhật để tính diện tích nhưng ảnh chỉ là hình bình hành ghép với hai tam giác, có ký hiệu A, B, H, θ, không thể hiện thao tác cắt ghép thành hình chữ nhật.",
+  "fix": "ĐỔI ẢNH: parallelogram area cut and paste rectangle diagram"
+ },
+ "d6c980772b6e09": {
+  "id": "toan-6-1-lesson-21",
+  "caption": "Hai phần của hình đối xứng qua đường thẳng màu đỏ, như ảnh phản chiếu qua gương.",
+  "ok": false,
+  "seen": "Hai chữ F màu xanh lá, một chữ F bình thường bên trái và một chữ F lật ngược bên phải, đối xứng qua một trục thẳng đứng ở giữa; nền đen.",
+  "problem": "Chú thích nói đường thẳng màu đỏ nhưng ảnh không có đường thẳng màu đỏ (chỉ có hai chữ F xanh đối xứng, trục không được vẽ). Cần sửa chú thích hoặc đổi ảnh có vẽ trục đối xứng.",
+  "fix": "Hai chữ F màu xanh lá đối xứng qua trục thẳng đứng ở giữa, giống như ảnh phản chiếu qua gương."
+ },
+ "1d58c2c2f767d8": {
+  "id": "toan-6-1-lesson-22",
+  "caption": "Hình vuông quay nửa vòng quanh tâm; vị trí các đỉnh đối diện hoán đổi.",
+  "ok": false,
+  "seen": "Một tam giác vuông màu trắng, có mũi tên xoay tròn màu xám quanh tâm; các vòng tròn đánh số 1 (xanh lá), 2 (đỏ), 3 (xanh dương), 4 (vàng) ở các góc; thêm các ký hiệu chữ cái Hy Lạp/La Mã (ε, ζ, η, θ) ở các vị trí ngoài.",
+  "problem": "Ảnh là tam giác, không phải hình vuông như chú thích; chú thích nói hình vuông và đỉnh đối diện hoán đổi nhưng ảnh không thể hiện điều đó. Ngoài ra có nhiều ký hiệu lạ không liên quan.",
+  "fix": "ĐỔI ẢNH: square rotational symmetry half turn center"
+ },
+ "98eebea7f1d79b": {
+  "id": "tin-6-2-lesson-10",
+  "caption": "Sơ đồ tư duy về cơ thể người. Ô đen ở trên là chủ đề chính, năm ô màu phía dưới là năm nhánh, mỗi nhánh có màu và hình riêng để dễ nhớ.",
+  "ok": true,
+  "seen": "Ảnh là một sơ đồ/sơ đồ tư duy nền trắng. Trên cùng là ô bo tròn màu đen, bên trong có hình người và các cơ quan màu đỏ/xanh, chữ trắng “Body Systems”. Từ ô đen có các đường màu nối xuống năm ô tiêu đề màu: xanh dương “Respiratory System”, cam/đỏ “Circulatory System”, vàng “Nervous System”, xanh nhạt “Musculoskeletal System”, xanh lá “Digestive System”. Mỗi ô có chữ “Definition” và một đoạn tiếng Anh nhỏ, kèm hình minh họa riêng. Không có số hay phân số.",
+  "problem": "",
+  "fix": "Sơ đồ tư duy có ô chủ đề màu đen ghi “Body Systems” ở trên, nối với năm nhánh màu xanh dương, cam, vàng, xanh nhạt và xanh lá; mỗi nhánh có định nghĩa và hình minh họa riêng."
+ },
+ "0faa155d3c5641": {
+  "id": "tin-6-2-lesson-11",
+  "caption": "Ba nút căn lề trên thanh công cụ, từ trái sang phải: căn trái (đang được chọn), căn giữa, căn phải.",
+  "ok": true,
+  "seen": "Ảnh nhỏ nền xám hiện ba biểu tượng căn lề dạng các vạch ngang. Biểu tượng thứ nhất bên trái có viền xanh dương và con trỏ chuột, các vạch thẳng bên trái; hai biểu tượng còn lại ở giữa và bên phải lần lượt là căn giữa và căn phải. Không có số, phân số hay chữ cái.",
+  "problem": "",
+  "fix": "Ba biểu tượng căn lề trên thanh công cụ, từ trái sang phải: căn trái (đang được chọn, có viền xanh và con trỏ chuột), căn giữa, căn phải."
+ },
+ "bfa21d5ccabeb0": {
+  "id": "tin-6-2-lesson-12",
+  "caption": "Một thời khoá biểu tiếng Đức có 6 cột, 7 hàng. Hàng đầu ghi các ngày từ thứ Hai đến thứ Sáu, cột đầu ghi giờ học. Muốn biết tiết nào, em nhìn chỗ cột và hàng gặp nhau.",
+  "ok": false,
+  "seen": "Bảng thời khóa biểu tiếng Đức, nền tiêu đề xanh nhạt, cột giờ học nền vàng nhạt. Có 6 cột: Uhrzeit, Montag, Dienstag, Mittwoch, Donnerstag, Freitag. Có 6 hàng giờ: 7:55, 8:40, 9:40, 10:25, 11:25, 12:10. Các ô chứa môn học như Deutsch, Französisch, Biologie, Religion, Mathe, Englisch, Musik, Geschichte, Physik, Sport, Chemie, Erdkunde, Sozialkunde, Bio.",
+  "problem": "Chú thích ghi 7 hàng nhưng ảnh chỉ có 6 hàng giờ học (7:55 đến 12:10).",
+  "fix": "Thời khoá biểu tiếng Đức có 6 cột (cột đầu ghi giờ học, năm cột sau ghi các ngày từ thứ Hai đến thứ Sáu) và 6 hàng giờ học. Muốn biết tiết nào, em nhìn ô ở chỗ cột ngày và hàng giờ gặp nhau."
+ },
+ "9c8e6ba7e825c3": {
+  "id": "tin-6-2-lesson-13",
+  "caption": "Một công cụ tìm và thay thế. Ô số 1 chứa văn bản, ô số 2 ghi từ cần tìm, ô số 3 ghi từ thay thế, số 4 là nút thực hiện.",
+  "ok": true,
+  "seen": "Ảnh chụp công cụ tìm và thay thế trên trang text-filter.com. Có ô nhập văn bản lớn đánh số 1 màu đỏ, ô 'Find this' đánh số 2, ô 'Replace with' đánh số 3, và cụm nút 'Find and Replace Text' đánh số 4. Có các nút Select All, Download, Reset. Chữ tiếng Anh.",
+  "problem": "",
+  "fix": "Công cụ tìm và thay thế: ô 1 nhập văn bản, ô 2 nhập từ cần tìm, ô 3 nhập từ thay thế, nút 4 để thực hiện tìm và thay thế."
+ },
+ "7036b97b8ece0b": {
+  "id": "tin-6-2-lesson-14",
+  "caption": "Một cuốn sổ lưu niệm cũ, hai trang dán nhiều tranh nhỏ. Sổ lưu niệm làm trên máy tính cũng sắp xếp chữ và hình theo từng trang như vậy.",
+  "ok": true,
+  "seen": "Một cuốn sổ lưu niệm cũ mở ra hai trang, giấy ố vàng, mép sờn. Trang trái dán 4 tranh nhỏ: một tranh có dòng chữ 'Will he George?', một tranh phong cảnh, một hình em bé mặc đồ đỏ, một tranh vẽ các nhân vật. Trang phải dán 3 tranh: một bông hồng đỏ kèm chữ tiếng Anh, một cành hoa hồng vàng kèm chữ tiếng Anh, một tranh trẻ em chơi đùa.",
+  "problem": "",
+  "fix": "Cuốn sổ lưu niệm cũ mở ra hai trang, mỗi trang dán nhiều tranh nhỏ kèm chữ. Sổ lưu niệm làm trên máy tính cũng sắp xếp chữ và hình theo từng trang như vậy."
+ },
+ "92c866a4814f45": {
+  "id": "tin-6-2-lesson-15",
+  "caption": "Sơ đồ khối xử lí khi đèn không sáng. Hình thoi là câu hỏi: Đã cắm điện chưa? Bóng cháy chưa? Đi theo mũi tên Yes (có) hoặc No (chưa) sẽ biết phải cắm điện, thay bóng hay sửa đèn.",
+  "ok": true,
+  "seen": "Sơ đồ khối nền trắng. Ô chữ nhật màu hồng trên cùng ghi 'Lamp doesn't work'. Mũi tên xuống hình thoi màu vàng ghi 'Lamp plugged in?'. Nhánh phải ghi 'No' dẫn tới ô chữ nhật xanh lá 'Plug in lamp'. Nhánh xuống ghi 'Yes' dẫn tới hình thoi vàng thứ hai ghi 'Bulb burned out?'. Nhánh phải ghi 'Yes' dẫn tới ô xanh lá 'Replace bulb'. Nhánh xuống ghi 'No' dẫn tới ô xanh lá 'Repair lamp'.",
+  "problem": "",
+  "fix": "Sơ đồ khối xử lí khi đèn không sáng: hình thoi là câu hỏi 'Đã cắm điện chưa?' và 'Bóng cháy chưa?'; đi theo mũi tên Yes (có) hoặc No (chưa) sẽ biết phải cắm điện, thay bóng hay sửa đèn."
+ },
+ "23f27aad66833a": {
+  "id": "tin-6-2-lesson-16",
+  "caption": "Cấu trúc rẽ nhánh dạng đủ. Q là điều kiện. Đúng (T) thì làm A, sai (F) thì làm B.",
+  "ok": true,
+  "seen": "Sơ đồ khối: hình elip 'Start' ở trên, mũi tên xuống hình thoi 'Q', nhánh trái có nhãn 'T' đi xuống hình chữ nhật 'A', nhánh phải có nhãn 'F' đi xuống hình chữ nhật 'B'; từ A và B có mũi tên hội tụ xuống hình elip 'End'. Chữ và nét màu đen trên nền trắng.",
+  "problem": "",
+  "fix": "Sơ đồ khối cấu trúc rẽ nhánh dạng đủ: kiểm tra điều kiện Q; nếu Q đúng (T) thì thực hiện A, nếu Q sai (F) thì thực hiện B, sau đó kết thúc."
+ },
+ "bbcd4e0464b3da": {
+  "id": "tin-6-2-lesson-16",
+  "caption": "Cấu trúc lặp. Chừng nào điều kiện Q còn đúng (T) thì làm A, B rồi quay lại kiểm tra. Q sai (F) thì thoát ra.",
+  "ok": true,
+  "seen": "Sơ đồ khối: hình elip 'Start' ở trên, mũi tên xuống hình thoi 'Q'; nhánh phải có nhãn 'T' đi xuống hình chữ nhật 'A' rồi hình chữ nhật 'B'; từ B có mũi tên quay ngược lên phía trên hình thoi Q; nhánh trái có nhãn 'F' đi xuống hình elip 'End'. Chữ và nét màu đen trên nền trắng.",
+  "problem": "",
+  "fix": "Sơ đồ khối cấu trúc lặp: kiểm tra điều kiện Q; khi Q đúng (T) thì thực hiện A, B rồi quay lại kiểm tra Q; khi Q sai (F) thì kết thúc."
+ },
+ "833266adab6127": {
+  "id": "tin-6-2-lesson-17",
+  "caption": "Chương trình Scratch vẽ hình vuông. Khối lặp màu cam (repeat 4) chạy 4 lần: đi 200 bước rồi xoay 90 độ.",
+  "ok": true,
+  "seen": "Ảnh hiển thị một chồng khối lệnh Scratch. Từ trên xuống: khối vàng 'when [cờ] clicked'; khối xanh 'pen up'; khối xanh 'erase all'; khối xanh 'go to x: -100 y: -100'; khối xanh 'set pen color to [ô màu]'; khối xanh 'set pen size to 5'; khối xanh 'pen down'; khối vàng 'repeat 4'; bên trong khối lặp: khối vàng 'wait 1 seconds', khối xanh 'move 200 steps', khối xanh 'turn [mũi tên] 90 degrees'; khối xanh 'change pen color by 10'.",
+  "problem": "",
+  "fix": "Chương trình Scratch vẽ hình vuông: khối lặp repeat 4 chạy 4 lần, mỗi lần nhân vật đi 200 bước và xoay 90 độ."
+ },
+ "ef2ab928485ef5": {
+  "id": "tin-6-2-lesson-17",
+  "caption": "Màn hình Scratch: bên trái là các nhóm khối lệnh, ở giữa là nơi ghép lệnh, bên phải là sân khấu có nhân vật.",
+  "ok": true,
+  "seen": "Ảnh chụp màn hình Scratch. Bên trái là danh sách các nhóm khối lệnh (Motion, Looks, Sound, Events, Control, Sensing, Operators, Variables, My Blocks). Ở giữa là khu vực ghép lệnh, có khối 'when [cờ] clicked' và khối 'play sound Chirp until done'. Bên phải là sân khấu có nhân vật khủng long màu xanh lá.",
+  "problem": "",
+  "fix": "Màn hình Scratch: bên trái là các nhóm khối lệnh, ở giữa là nơi ghép lệnh, bên phải là sân khấu có nhân vật."
+ },
+ "e12b9efed66261": {
+  "id": "toan-6-1-lesson-3",
+  "caption": "Một phần tia số từ 0 đến 7 thể hiện thứ tự của các số tự nhiên.",
+  "ok": false,
+  "seen": "Ảnh chỉ có một dải màu đen rất mỏng, không thấy tia số, số 0, số 7 hay bất kỳ chữ số, điểm đánh dấu nào.",
+  "problem": "Ảnh gần như chỉ là dải đen rỗng, không có tia số hay số 0 đến 7 như chú thích; không dùng được để minh họa bài Thứ tự trong tập hợp các số tự nhiên.",
+  "fix": "ĐỔI ẢNH: number line 0 to 7"
+ },
+ "b0bd5a8adb1496": {
+  "id": "toan-6-1-lesson-21",
+  "caption": "Hai chữ F màu xanh lá đối xứng qua trục thẳng đứng ở giữa, giống như ảnh phản chiếu qua gương.",
+  "ok": true,
+  "seen": "Hai chữ F màu xanh lá, một chữ F bình thường bên trái và một chữ F lật ngược bên phải; giữa hai chữ có thể hình dung một trục thẳng đứng. Nền trắng, không có chữ/số khác.",
+  "problem": "",
+  "fix": "Hai chữ F màu xanh lá được đặt đối xứng qua một trục thẳng đứng ở giữa, giống như ảnh phản chiếu qua gương; nhờ đó thấy được trục đối xứng của hình."
+ },
+ "45d507bff79bc3": {
+  "id": "toan-6-1-item-036",
+  "caption": "Ví dụ tấm thiệp thủ công trang trí bằng giấy màu.",
+  "ok": true,
+  "seen": "Tấm thiệp giấy trắng dựng đứng, trang trí các dải giấy màu đỏ có họa tiết và chữ tiếng Anh (OCEANIC, Land and Sea, VINTAGE...), có dòng chữ 'UŽIJ SI DOVOLENOU!' trong khung viền xanh nét đứt, quấn sợi chỉ vàng và ghim hai chiếc đinh nhỏ; nền sọc xanh nhạt và trắng.",
+  "problem": "",
+  "fix": "Tấm thiệp thủ công trang trí bằng các dải giấy màu có họa tiết, quấn chỉ vàng và ghim đinh, kèm dòng chữ trong khung viền nét đứt."
+ },
+ "915c194d817f20": {
+  "id": "toan-6-1-item-037",
+  "caption": "Một giao diện GeoGebra có vùng vẽ, thanh công cụ và vùng hiển thị các đối tượng toán học.",
+  "ok": true,
+  "seen": "Cửa sổ GeoGebra, thanh tiêu đề 'GeoGebra - 內切圓.ggb', menu tiếng Trung, thanh công cụ nhiều biểu tượng, vùng đại số bên trái liệt kê các điểm A–U với tọa độ và các đường a, b, c, vùng vẽ bên phải có hai tam giác, đường tròn nội tiếp màu xanh lá, đường tròn ngoại tiếp nét đứt màu đỏ, các đường phân giác nét đứt màu xanh dương, thanh điều khiển phát lại ở dưới.",
+  "problem": "",
+  "fix": "Giao diện GeoGebra với thanh công cụ, vùng đại số bên trái và vùng vẽ bên phải hiển thị tam giác cùng đường tròn nội tiếp, ngoại tiếp."
+ },
+ "8f8066845286df": {
+  "id": "toan-6-1-item-038",
+  "caption": "Ví dụ máy tính khoa học Casio với bàn phím số và các phím phép tính; vị trí phím thay đổi tùy mẫu.",
+  "ok": true,
+  "seen": "Máy tính khoa học Casio fx-50FH SUPER-FX PLUS màu xám bạc, màn hình hiển thị số 0, có các phím số 0-9, các phím phép tính +, -, ×, ÷, phím AC màu đỏ, DEL màu đỏ, các phím chức năng SHIFT, ALPHA, MODE, ON, REPLAY, log, ln, sin, cos, tan, x², √, cùng nhiều ký hiệu chữ nhỏ màu xanh, đỏ, vàng.",
+  "problem": "",
+  "fix": "Máy tính khoa học Casio fx-50FH SUPER-FX PLUS có màn hình và bàn phím số, các phím phép tính cơ bản; vị trí phím có thể khác nhau giữa các mẫu máy."
+ },
+ "689beaf5df9bd6": {
+  "id": "toan-6-2-lesson-27",
+  "caption": "Hình chữ nhật được chia thành bốn phần bằng nhau, ba phần được tô màu xanh, tương ứng với 3/4.",
+  "ok": true,
+  "seen": "Hình chữ nhật lớn chia thành bốn phần bằng nhau bởi các đường kẻ dọc màu đen; ba phần bên trái tô màu xanh dương, một phần bên phải để trắng.",
+  "problem": "",
+  "fix": "Hình chữ nhật chia thành bốn phần bằng nhau, ba phần tô màu xanh dương tương ứng với phân số 3/4."
+ },
+ "f3e474d2c9840c": {
+  "id": "toan-6-2-lesson-36",
+  "caption": "Hai tia chung gốc (đỉnh) tạo thành một góc.",
+  "ok": true,
+  "seen": "Một điểm tròn màu tím ở gốc, có chữ 'Vertex' màu tím; hai mũi tên (tia) cùng xuất phát từ điểm này: tia màu xanh chếch lên phải có nhãn 'Ray 1' màu xanh, tia màu đỏ nằm ngang sang phải có nhãn 'Ray 2' màu đỏ. Không có số đo hay ký hiệu góc.",
+  "problem": "",
+  "fix": "Hai tia màu xanh (Ray 1) và màu đỏ (Ray 2) chung gốc tại điểm tím (Vertex), tạo thành một góc."
+ },
+ "729f7f84935856": {
+  "id": "toan-6-2-lesson-37",
+  "caption": "Ảnh minh họa góc nhọn (a < 90°), góc tù (b > 90°) và góc bẹt (c = 180°).",
+  "ok": true,
+  "seen": "Một đường thẳng ngang màu đen và một đường chéo màu đen cắt nhau tại một điểm; phía trên bên trái ghi 'b > 90°', phía trên bên phải ghi 'a < 90°'; phía dưới ghi 'c = 180°'. Có các cung tròn đen đánh dấu góc; nền trắng, nét đen.",
+  "problem": "",
+  "fix": "Ảnh minh họa góc nhọn a < 90°, góc tù b > 90° và góc bẹt c = 180°."
+ },
+ "a43b870c47c87f": {
+  "id": "toan-7-1-lesson-1",
+  "caption": "Dùng các vạch nguyên làm mốc. Điểm biểu diễn âm một phần hai nằm giữa −1 và 0, cách đều hai vạch.",
+  "ok": false,
+  "seen": "Ảnh là một hình chữ nhật ngang màu đen tuyền, không có chữ, số, vạch chia, điểm hay màu nào khác.",
+  "problem": "Ảnh chỉ là dải đen, không có trục số, vạch hay điểm −1/2 như chú thích nên không dùng được cho bài.",
+  "fix": "ĐỔI ẢNH: number line negative one half fractions"
+ },
+ "3239291954a778": {
+  "id": "toan-7-1-lesson-2",
+  "caption": "So sánh các dải cùng chiều dài để thấy hai phần tư ghép lại vừa bằng một nửa.",
+  "ok": true,
+  "seen": "Ảnh gồm 7 dải màu xếp chồng, cùng chiều dài: đỏ chia 2 phần ghi 1/2; cam chia 3 phần ghi 1/3; vàng chia 4 phần ghi 1/4; xanh lá chia 5 phần ghi 1/5; xanh dương chia 6 phần ghi 1/6; tím chia 7 phần ghi 1/7; hồng chia 8 phần ghi 1/8.",
+  "problem": "",
+  "fix": "Hai phần 1/4 ghép lại vừa bằng một phần 1/2, minh họa 1/4 + 1/4 = 1/2."
+ },
+ "304536046a86fa": {
+  "id": "toan-7-1-lesson-6",
+  "caption": "Hình vuông có cạnh bằng 1. Đường chéo màu đỏ có độ dài bằng căn bậc hai số học của 2.",
+  "ok": true,
+  "seen": "Hình vuông viền đen, cạnh trên và cạnh trái đều ghi số 1 màu đen; một đường chéo màu đỏ nối hai góc đối diện; bên trong gần đường chéo có chữ √2 màu đỏ.",
+  "problem": "",
+  "fix": "Hình vuông cạnh 1 có đường chéo màu đỏ dài √2, minh họa số vô tỉ √2."
+ },
+ "072f6db1288450": {
+  "id": "toan-7-1-lesson-7",
+  "caption": "Khoảng cách từ điểm −3 đến gốc 0 là 3 đơn vị. Dấu ngoặc đỏ đánh dấu khoảng cách ấy.",
+  "ok": true,
+  "seen": "Trục số nằm ngang có các vạch và số −3, −2, −1, 0, 1, 2 màu đen; dấu ngoặc nhọn màu đỏ nằm dưới đoạn từ −3 đến 0; bên dưới ngoặc có ký hiệu |−3| màu đỏ.",
+  "problem": "",
+  "fix": "Trên trục số, dấu ngoặc đỏ đánh dấu khoảng cách từ điểm −3 đến gốc 0, bằng |−3| = 3 đơn vị."
+ },
+ "4cf7962e9bfabb": {
+  "id": "toan-7-1-lesson-8",
+  "caption": "Tia ở giữa xuất phát từ O và chia góc AOB thành hai góc bằng nhau, được đánh số 1 và 2.",
+  "ok": false,
+  "seen": "Hình vẽ tam giác cân đỉnh O, có tia thẳng đứng từ O xuống cắt cạnh đáy tại điểm có kí hiệu Σ. Hai góc ở đỉnh O được đánh số 1 và 2 nằm hai bên tia giữa. Các nhãn chữ: O ở đỉnh, A và B ở hai bên cạnh, x và ψ ở hai đầu mút dưới, δ ở đầu mút dưới của tia giữa, Σ ở giao điểm tia giữa với đoạn AB. Có hai kí hiệu vuông góc tại A và B. Màu đen trên nền trắng.",
+  "problem": "Chú thích khẳng định hai góc bằng nhau nhưng ảnh không có kí hiệu bằng nhau; ngoài ra ảnh có nhiều kí hiệu lạ (Σ, δ, ψ, x) và kí hiệu vuông góc không liên quan, dễ gây nhiễu cho học sinh lớp 7.",
+  "fix": "ĐỔI ẢNH: angle bisector two equal angles geometry"
+ },
+ "fd73a22a9546d4": {
+  "id": "toan-7-1-lesson-9",
+  "caption": "Nhìn hai góc ở phía trên bên phải mỗi giao điểm. Chúng ở vị trí đồng vị và cùng mang kí hiệu θ.",
+  "ok": true,
+  "seen": "Hai đường thẳng nằm ngang a và b, mỗi đường có kí hiệu mũi tên kép chỉ hướng sang phải. Một đường thẳng t cắt cả hai. Tại mỗi giao điểm có bốn góc được đánh dấu xen kẽ bằng kí hiệu β và θ: phía trên bên trái là β, phía trên bên phải là θ, phía dưới bên trái là θ, phía dưới bên phải là β. Màu đen trên nền trắng.",
+  "problem": "",
+  "fix": "Hai đường thẳng a, b bị đường thẳng t cắt; hai góc ở phía trên bên phải mỗi giao điểm là hai góc đồng vị và cùng được đánh dấu θ."
+ },
+ "ea7fa53edb9993": {
+  "id": "toan-7-1-lesson-10",
+  "caption": "Khi a song song với b, các góc mang cùng kí hiệu có số đo bằng nhau. Hai góc β và θ kề bù tại giao điểm trên.",
+  "ok": true,
+  "seen": "Hai đường thẳng nằm ngang a và b có mũi tên kép chỉ cùng chiều; một đường thẳng t cắt chéo qua cả hai. Tại mỗi giao điểm có bốn góc được đánh dấu bằng các chữ cái Hy Lạp β và θ: phía trên đường a có β (trái) và θ (phải), phía dưới đường a có θ (trái) và β (phải); tương tự ở giao điểm với đường b. Không có số đo góc, không có màu nổi bật.",
+  "problem": "",
+  "fix": "Hai đường thẳng a, b song song bị đường thẳng t cắt. Các góc cùng kí hiệu (β với β, θ với θ) bằng nhau; hai góc β và θ kề nhau tạo thành góc bẹt nên kề bù."
+ },
+ "fb2719fc90b463": {
+  "id": "toan-7-1-lesson-11",
+  "caption": "Hai góc α và β cùng kề bù với góc γ. Đây là căn cứ để chứng minh hai góc đối đỉnh bằng nhau.",
+  "ok": true,
+  "seen": "Hai đường thẳng cắt nhau tạo thành bốn góc. Góc phía trên được đánh dấu cung đỏ và kí hiệu γ. Hai góc đối đỉnh nằm bên trái và bên phải được đánh dấu bằng cung xanh và kí hiệu lần lượt là α và β. Không có số đo.",
+  "problem": "",
+  "fix": "Hai đường thẳng cắt nhau tạo thành góc γ ở trên; góc α bên trái và góc β bên phải đều kề bù với γ, từ đó suy ra hai góc đối đỉnh α và β bằng nhau."
+ },
+ "055c848c666d94": {
+  "id": "toan-7-1-lesson-12",
+  "caption": "Đường thẳng qua B song song với AC. Góc 1 bằng góc A và góc 2 bằng góc C nên ba góc tại B ghép thành góc bẹt.",
+  "ok": true,
+  "seen": "Hình vẽ có hai đường thẳng song song (mũi tên kép), một tam giác với các đỉnh A, B, C. Tại đỉnh B có hai góc được đánh số 1 (màu xanh dương) và 2 (màu xanh lá). Góc A màu xanh dương, góc C màu xanh lá. Không có số đo góc.",
+  "problem": "",
+  "fix": "Qua B kẻ đường thẳng song song với AC. Khi đó góc 1 bằng góc A và góc 2 bằng góc C (so le trong), nên ba góc tại B ghép thành góc bẹt, suy ra tổng ba góc trong tam giác bằng 180°."
+ },
+ "aa19dec8b80039": {
+  "id": "toan-7-1-lesson-13",
+  "caption": "Trên lưới ô vuông, hãy ghép A với D, B với E và C với F. Tam giác thứ ba đã được lật nên cần dò lại các cạnh tương ứng.",
+  "ok": false,
+  "seen": "Hình có lưới ô vuông nền xanh nhạt. Ba tam giác tô hồng: tam giác ABC (A trên, B trái, C dưới phải), tam giác DEF (D trên, E trái, F dưới phải), tam giác GHI (G trên, H phải, I dưới trái). Các đỉnh được ghi chữ cái. Không có ký hiệu cạnh bằng nhau hay góc bằng nhau.",
+  "problem": "Chú thích nói ghép A với D, B với E, C với F nhưng trên hình tam giác DEF không tương ứng cạnh AB với DE, BC với EF, CA với FD; cần kiểm tra theo lưới thì cạnh tương ứng không khớp như chú thích. Ngoài ra chú thích không nói rõ tam giác thứ ba là tam giác nào và cần dò cạnh tương ứng với tam giác nào.",
+  "fix": "Trên lưới ô vuông có ba tam giác ABC, DEF, GHI. Hãy dùng lưới để so sánh độ dài các cạnh và xác định các cặp tam giác bằng nhau theo trường hợp cạnh – cạnh – cạnh; chú ý tam giác GHI bị lật nên cần dò lại các cạnh tương ứng."
+ },
+ "2e268cd0d301d4": {
+  "id": "toan-7-1-lesson-14",
+  "caption": "Góc α nằm giữa hai cạnh nét liền. Khi biết hai cạnh ấy và góc xen giữa, ta xác định được cạnh nét đứt.",
+  "ok": true,
+  "seen": "Hình tam giác có hai cạnh nét liền gặp nhau ở đỉnh bên trái, góc giữa chúng ký hiệu α; cạnh thứ ba nét đứt nối hai đầu còn lại. Không có số, màu nổi bật.",
+  "problem": "",
+  "fix": "Hình vẽ tam giác với góc α xen giữa hai cạnh nét liền; cạnh thứ ba (nét đứt) được xác định khi biết hai cạnh và góc xen giữa."
+ },
+ "dc4ae4ee29bdeb": {
+  "id": "toan-7-1-lesson-15",
+  "caption": "Hai cạnh gặp nhau ở ô vuông đỏ là hai cạnh góc vuông. Cạnh nghiêng đối diện góc vuông là cạnh huyền.",
+  "ok": true,
+  "seen": "Tam giác vuông tô màu xám, có ký hiệu ô vuông góc vuông ở góc dưới bên trái và chữ số màu đỏ '90°'. Cạnh nghiêng nối hai đầu mút đối diện góc vuông.",
+  "problem": "",
+  "fix": "Tam giác vuông có ký hiệu góc vuông 90°; hai cạnh góc vuông gặp nhau tại góc vuông, cạnh đối diện góc vuông là cạnh huyền."
+ },
+ "792de4b322a51c": {
+  "id": "toan-7-1-lesson-16",
+  "caption": "Đường đỏ đi qua trung điểm và vuông góc với AB. Điểm phía trên đường đáy cách đều A và B.",
+  "ok": true,
+  "seen": "Hình vẽ tam giác với đáy AB nằm ngang, hai điểm A và B ở hai đầu. Đường thẳng màu đỏ thẳng đứng đi qua trung điểm của AB, có ký hiệu vuông góc tại giao điểm. Hai đoạn thẳng nét đứt nối từ một điểm phía trên trên đường đỏ xuống A và B. Trên hai đoạn nét đứt có ký hiệu các đoạn bằng nhau (gạch chéo trong đường tròn). Trên AB có hai ký hiệu gạch đôi thể hiện hai nửa bằng nhau. Có chữ A và B.",
+  "problem": "",
+  "fix": "Hình vẽ minh họa đường trung trực của đoạn thẳng AB: đường thẳng màu đỏ vuông góc với AB tại trung điểm, và điểm nằm trên đường trung trực thì cách đều hai đầu A, B."
+ },
+ "1080705a229ecc": {
+  "id": "toan-7-1-lesson-18",
+  "caption": "Bốn phần có tỉ lệ 6%, 31%, 44% và 19%. Phần màu vàng lớn nhất nhưng vẫn nhỏ hơn nửa hình tròn.",
+  "ok": true,
+  "seen": "Biểu đồ hình quạt tròn có bốn phần màu: xanh dương nhỏ, đỏ, vàng lớn nhất, xanh lá. Các nhãn phần trăm: 6.0%, 31.0%, 44.0%, 19.0%. Phần màu vàng chiếm 44.0%, nhỏ hơn nửa hình tròn.",
+  "problem": "",
+  "fix": "Biểu đồ hình quạt tròn gồm bốn phần với tỉ lệ 6%, 31%, 44% và 19%; phần màu vàng chiếm 44% và là phần lớn nhất nhưng vẫn nhỏ hơn nửa hình tròn."
+ },
+ "bc9fb7524b0a74": {
+  "id": "toan-7-1-lesson-19",
+  "caption": "Theo dõi riêng đường màu xanh lam. Giá trị giảm từ mốc 1 đến 2, tăng đến 3, giảm đến 4 rồi tăng đến 5.",
+  "ok": true,
+  "seen": "Biểu đồ đường với các trục số từ 0 đến 160 (trục tung) và từ 0 đến 6 (trục hoành). Có hai đường gấp khúc: một đường màu xanh lam (1st W) và một đường màu xanh lục (2nd W). Đường màu xanh lam đi từ điểm (1, 70) giảm xuống (2, 10), tăng lên (3, 50), giảm xuống (4, 10) rồi tăng lên (5, 70).",
+  "problem": "",
+  "fix": "Quan sát biểu đồ đoạn thẳng với đường màu xanh lam (1st W), ta thấy giá trị giảm từ mốc 1 đến 2, tăng đến 3, giảm đến 4 rồi tăng đến 5."
+ },
+ "f63a45a20a1ecc": {
+  "id": "toan-7-1-item-034",
+  "caption": "Kiểm tra đường trung trực bằng hai dấu hiệu trên hình, góc vuông tại giao điểm và hai nửa đoạn AB bằng nhau.",
+  "ok": true,
+  "seen": "Đoạn thẳng AB có ký hiệu chia đôi bằng nhau, đường thẳng màu đỏ vuông góc với AB tại trung điểm (có ký hiệu góc vuông), tạo thành tam giác cân với hai cạnh bên có ký hiệu giống nhau.",
+  "problem": "",
+  "fix": "Đường thẳng màu đỏ là đường trung trực của đoạn thẳng AB nhờ hai dấu hiệu: vuông góc tại trung điểm và chia đoạn thẳng thành hai phần bằng nhau."
+ },
+ "e3dae932cfbb71": {
+  "id": "toan-7-1-item-034",
+  "caption": "Khi dựng phân giác góc AOB, hãy chọn O làm đỉnh và so sánh hai góc đánh số 1, 2.",
+  "ok": true,
+  "seen": "Ảnh gồm các chữ cái O, A, B, x, psi, sigma, delta, các số 1, 2 và các ký hiệu vuông góc. Hình vẽ mô tả một góc đỉnh O với tia phân giác đi qua đỉnh và chia góc thành hai phần đánh số 1 và 2.",
+  "problem": "",
+  "fix": "Sử dụng phần mềm GeoGebra để dựng tia phân giác của góc AOB với đỉnh O, sau đó quan sát và so sánh số đo của hai góc được đánh số 1 và 2."
+ },
+ "02f3604a89fa23": {
+  "id": "toan-7-1-item-035",
+  "caption": "Đường biểu diễn dài hạn đến năm 2023 giúp quan sát xu hướng. Khi lập bảng 2011–2020, hãy lấy số cụ thể từ cùng một nguồn thống kê.",
+  "ok": true,
+  "seen": "Biểu đồ đường màu hồng thể hiện dân số từ năm 1812 đến 2023 với tiêu đề tiếng Anh 'Population, 1812 to 2023', trục tung có các mốc 0, 20 million, 40 million, 60 million, 80 million, góc trên cùng bên phải có nhãn 'Vietnam' và logo 'Our World in Data'.",
+  "problem": "",
+  "fix": "Biểu đồ thể hiện biến động dân số Việt Nam dài hạn đến năm 2023, giúp quan sát rõ xu hướng tăng trưởng qua các năm."
+ },
+ "fba39f6f60e33b": {
+  "id": "toan-7-2-lesson-20",
+  "caption": "So hai dải chia đôi và chia tư để kiểm tra tỉ lệ thức 1 : 2 = 2 : 4.",
+  "ok": true,
+  "seen": "Ảnh gồm các dải phân số màu sắc khác nhau xếp theo hàng ngang: hàng 1 màu đỏ gồm 2 phần 1/2, hàng 3 màu vàng gồm 4 phần 1/4, ngoài ra còn có các dải 1/3, 1/5, 1/6, 1/7, 1/8.",
+  "problem": "",
+  "fix": "Sử dụng các dải phân số chia đôi (1/2) và chia tư (1/4) để minh họa mối quan hệ giữa các phân số bằng nhau trong tỉ lệ thức."
+ },
+ "37c501f5e04151": {
+  "id": "toan-7-2-lesson-22",
+  "caption": "Theo đường xanh lam, khi x lần lượt bằng 1, 2, 3 thì y bằng 2, 4, 6. Thương y chia x luôn bằng 2 với x khác 0.",
+  "ok": true,
+  "seen": "Hệ trục tọa độ Oxy với các số từ -2 đến 6 trên hai trục. Có các đường thẳng gồm đường màu xanh lam đậm nhãn f, đường màu xanh lục nhãn g, đường màu đỏ nhãn h và một đường nét đứt màu xám.",
+  "problem": "",
+  "fix": "Quan sát đường thẳng f màu xanh lam trên hệ trục tọa độ để thấy mối quan hệ đại lượng tỉ lệ thuận với hệ số tỉ lệ bằng 2."
+ },
+ "1591ae3b552672": {
+  "id": "toan-7-2-lesson-23",
+  "caption": "Đường màu cam ứng với tích xy bằng 2. Khi x tăng từ 1 lên 2 thì y giảm từ 2 xuống 1.",
+  "ok": true,
+  "seen": "Đồ thị hàm số trên mặt phẳng tọa độ với tiêu đề tiếng nước ngoài 'Nepřímá úměrnost y = k/x'. Có ba đường cong màu xanh dương (k = 1), màu cam (k = 2) và màu xanh lá (k = -0.5). Trục hoành và trục tung có các số từ 0 đến 5.",
+  "problem": "",
+  "fix": "Đồ thị biểu diễn các hàm số đại lượng tỉ lệ nghịch với các hệ số k khác nhau, trong đó đường màu cam ứng với k = 2."
+ },
+ "d36c7e71eb783c": {
+  "id": "toan-7-2-lesson-29",
+  "caption": "Quan sát sáu mặt để tìm kết quả làm biến cố “số chấm lớn hơn 4” xảy ra.",
+  "ok": true,
+  "seen": "Hình ảnh gồm sáu mặt xúc xắc màu đỏ xếp hàng ngang, lần lượt có số chấm từ 1 đến 6. Các chấm màu xám bạc nổi bật trên nền đỏ.",
+  "problem": "",
+  "fix": "Quan sát sáu mặt của con xúc xắc để nhận biết các kết quả có thể xảy ra của biến cố."
+ },
+ "18e27750c54710": {
+  "id": "tin-6-2-lesson-12",
+  "caption": "Thời khoá biểu tiếng Đức có 6 cột (cột đầu ghi giờ học, năm cột sau ghi các ngày từ thứ Hai đến thứ Sáu) và 6 hàng giờ học. Muốn biết tiết nào, em nhìn ô ở chỗ cột ngày và hàng giờ gặp nhau.",
+  "ok": true,
+  "seen": "Bảng thời khóa biểu tiếng Đức, nền xanh nhạt, cột đầu màu vàng ghi giờ: 7:55, 8:40, 9:40, 10:25, 11:25, 12:10. Sáu cột: Uhrzeit, Montag, Dienstag, Mittwoch, Donnerstag, Freitag. Các ô ghi môn học như Deutsch, Französisch, Biologie, Religion, Mathe, Englisch, Musik, Geschichte, Physik, Sport, Chemie, Erdkunde, Sozialkunde, Bio.",
+  "problem": "",
+  "fix": "Bảng thời khoá biểu tiếng Đức gồm cột giờ học và năm cột thứ từ Montag đến Freitag; mỗi ô là môn học ở tiết tương ứng."
+ },
+ "318da2e5c3e102": {
+  "id": "toan-7-1-lesson-13",
+  "caption": "Trên lưới ô vuông có ba tam giác ABC, DEF, GHI. Hãy dùng lưới để so sánh độ dài các cạnh và xác định các cặp tam giác bằng nhau theo trường hợp cạnh – cạnh – cạnh; chú ý tam giác GHI bị lật nên cần dò lại các cạnh tương ứng.",
+  "ok": true,
+  "seen": "Lưới ô vuông nền xanh nhạt, có ba tam giác tô hồng: ABC (A trên, B trái, C dưới phải), DEF (D trên, E trái, F dưới phải), GHI (G trên, H phải, I dưới trái). Có các chữ cái A, B, C, D, E, F, G, H, I.",
+  "problem": "",
+  "fix": "Trên lưới ô vuông có ba tam giác ABC, DEF, GHI; dùng lưới để so sánh độ dài các cạnh và tìm các cặp tam giác bằng nhau theo trường hợp cạnh – cạnh – cạnh, chú ý tam giác GHI bị lật."
+ },
+ "f2397402f9402c": {
+  "id": "toan-7-2-lesson-30",
+  "caption": "Nếu xúc xắc cân đối và đồng chất thì mỗi mặt có cùng khả năng xuất hiện khi gieo ngẫu nhiên.",
+  "ok": true,
+  "seen": "Sáu hình vuông bo góc màu đỏ, mỗi hình có các chấm tròn màu trắng bạc: 1 chấm, 2 chấm, 3 chấm, 4 chấm, 5 chấm, 6 chấm, xếp thành một hàng ngang.",
+  "problem": "",
+  "fix": "Sáu mặt của một con xúc xắc có số chấm từ 1 đến 6; khi gieo ngẫu nhiên một con xúc xắc cân đối, đồng chất thì mỗi mặt có cùng khả năng xuất hiện."
+ },
+ "420e15886373d7": {
+  "id": "toan-7-2-lesson-31",
+  "caption": "Góc vuông là góc lớn nhất. Cạnh đối diện dấu vuông đỏ là cạnh huyền, cũng là cạnh dài nhất.",
+  "ok": false,
+  "seen": "Một tam giác vuông màu xám, góc vuông ở bên trái phía dưới có kí hiệu vuông màu đỏ và chữ số màu đỏ '90°'.",
+  "problem": "Chú thích nói 'góc vuông là góc lớn nhất' và 'cạnh huyền là cạnh dài nhất' nhưng ảnh không thể hiện các so sánh này; ngoài ra câu 'góc vuông là góc lớn nhất' chưa chính xác trong mọi tam giác.",
+  "fix": "Tam giác vuông có kí hiệu góc vuông 90° ở một đỉnh; cạnh đối diện góc vuông là cạnh huyền."
+ },
+ "fef900a754e3cf": {
+  "id": "toan-7-2-lesson-32",
+  "caption": "Từ đỉnh phía trên đến đường thẳng AB, đoạn đỏ vuông góc ngắn hơn mỗi đoạn xiên nét đứt.",
+  "ok": true,
+  "seen": "Hình vẽ tam giác với đáy AB nằm ngang, hai điểm A và B ở hai đầu. Từ đỉnh trên có đoạn thẳng màu đỏ vuông góc với AB tại trung điểm (có ký hiệu vuông góc). Hai đoạn nét đứt nối đỉnh với A và B, mỗi đoạn có ký hiệu gạch chéo ở giữa. Đáy AB có hai ký hiệu gạch đôi chia đều hai bên. Không có số hay phân số.",
+  "problem": "",
+  "fix": "Từ đỉnh trên, đoạn đỏ vuông góc với AB ngắn hơn hai đoạn xiên nét đứt nối đỉnh với A và B."
+ },
+ "23e7609ec34a93": {
+  "id": "toan-7-2-lesson-33",
+  "caption": "Khi đỉnh giữa tiến gần đường nối hai đầu mút, tổng x + y tiến gần z. Với tam giác thực sự, z luôn nhỏ hơn x + y.",
+  "ok": true,
+  "seen": "Ba hình tam giác xếp chồng dọc. Hình trên cùng: tam giác có ba cạnh màu xanh lá, xanh dương, nâu đỏ; cạnh bên trái ghi x, cạnh bên phải ghi y, cạnh đáy ghi z; bên trong ghi 'z < x + y'. Hình giữa: tam giác dẹt hơn, cạnh trái ghi x, cạnh phải ghi y, cạnh đáy ghi z. Hình dưới cùng: tam giác rất dẹt, cạnh trái ghi x, cạnh phải ghi y, cạnh đáy ghi z; bên dưới ghi 'z ≈ x + y'.",
+  "problem": "",
+  "fix": "Khi đỉnh tam giác hạ thấp dần, tổng x + y tiến gần z; với tam giác thực sự thì z luôn nhỏ hơn x + y."
+ },
+ "c36a17f86135b4": {
+  "id": "toan-7-2-lesson-34",
+  "caption": "Ba trung tuyến nét đứt nối đỉnh với trung điểm cạnh đối diện và gặp nhau ở điểm màu hồng.",
+  "ok": false,
+  "seen": "Tam giác có các đỉnh màu: A (xanh), B (tím), C (đỏ). Các cạnh AB màu đỏ, AC màu tím, BC màu xanh. Có các chấm nhỏ trên cạnh: trên BC có điểm chia a và a/2; trên AC có điểm chia b và b/2; trên AB có điểm chia c và c/2. Ở trong tam giác có một vòng tròn nhỏ màu hồng. Có các chữ cái a, b, c, a/2, b/2, c/2.",
+  "problem": "Chú thích nói 'nét đứt' nhưng trong ảnh các đoạn nối không phải nét đứt; ngoài ra ảnh chỉ thể hiện các trung điểm trên cạnh chứ không vẽ rõ ba trung tuyến nối từ đỉnh.",
+  "fix": "Ba trung điểm trên các cạnh được đánh dấu bằng chấm nhỏ; ba đường trung tuyến (nối đỉnh với trung điểm cạnh đối diện) cùng đi qua một điểm, biểu diễn bằng vòng tròn màu hồng."
+ },
+ "33a3bb16de0cc7": {
+  "id": "toan-7-2-lesson-34",
+  "caption": "Ba đường phân giác chia đôi các góc tại A, B, C và cùng đi qua điểm màu vàng.",
+  "ok": true,
+  "seen": "Tam giác có các đỉnh A (xanh), B (tím), C (đỏ). Cạnh AB màu đỏ có nhãn c; cạnh AC màu tím có nhãn b; cạnh BC màu xanh có nhãn a. Tại đỉnh B có góc được tô màu tím, kèm nhãn β/2. Tại đỉnh C có góc được tô màu đỏ, kèm nhãn γ/2. Tại đỉnh A có góc được tô màu xanh, kèm nhãn α/2 (chữ α bị che một phần bởi hình chữ nhật trắng). Trong tam giác có một vòng tròn nhỏ màu vàng.",
+  "problem": "",
+  "fix": "Ba đường phân giác chia đôi các góc tại A, B, C (góc α/2, β/2, γ/2) và cùng đi qua một điểm, biểu diễn bằng vòng tròn màu vàng."
+ },
+ "517a4d49e50e22": {
+  "id": "toan-7-2-lesson-35",
+  "caption": "Các đường đỏ đi qua trung điểm và vuông góc với từng cạnh. Giao điểm là tâm đường tròn qua ba đỉnh.",
+  "ok": true,
+  "seen": "Tam giác màu đen nội tiếp đường tròn màu đỏ; ba đường màu đỏ đi qua trung điểm các cạnh (có ký hiệu gạch bằng nhau) và vuông góc với cạnh (có ký hiệu góc vuông), gặp nhau tại một điểm bên trong tam giác; các đỉnh và trung điểm được đánh dấu bằng vòng tròn nhỏ màu đen viền trắng.",
+  "problem": "",
+  "fix": "Ba đường trung trực màu đỏ của tam giác cùng đi qua một điểm; điểm đó là tâm đường tròn ngoại tiếp tam giác (đường tròn đỏ đi qua ba đỉnh)."
+ },
+ "f0b3557d26b288": {
+  "id": "toan-7-2-lesson-35",
+  "caption": "Ba đường cao màu đỏ xuất phát từ các đỉnh và gặp nhau tại trực tâm.",
+  "ok": true,
+  "seen": "Tam giác màu đen; ba đường màu đỏ xuất phát từ ba đỉnh và vuông góc với cạnh đối diện (có ký hiệu góc vuông), gặp nhau tại một điểm bên trong tam giác; các đỉnh và chân đường vuông góc được đánh dấu bằng vòng tròn nhỏ.",
+  "problem": "",
+  "fix": "Ba đường cao màu đỏ của tam giác cùng đi qua một điểm; điểm đó gọi là trực tâm của tam giác."
+ },
+ "8d962ea7600cc0": {
+  "id": "toan-7-2-lesson-36",
+  "caption": "Dò cạnh AA₁, đường chéo mặt AC và đường chéo hình hộp AC₁ trên hình có ghi tên đỉnh.",
+  "ok": false,
+  "seen": "Hình hộp chữ nhật vẽ nét đen trên nền trắng, có các cạnh khuất nét đứt; chỉ thấy hai nhãn chữ B và D₁; không thấy nhãn A, A₁, C, C₁; không thấy đường chéo AC hay AC₁ được vẽ.",
+  "problem": "Chú thích nhắc các điểm A, A₁, C, C₁ và đường chéo AC, AC₁ nhưng ảnh chỉ có nhãn B và D₁, không vẽ các đường chéo này.",
+  "fix": "ĐỔI ẢNH: rectangular box edges diagonals labeled vertices"
+ },
+ "4b8a00f4552ac0": {
+  "id": "toan-7-2-lesson-36",
+  "caption": "Ba mặt nhìn thấy được tô ba màu. Các nét đứt biểu diễn cạnh khuất.",
+  "ok": true,
+  "seen": "Hình hộp chữ nhật có ba mặt nhìn thấy tô màu đỏ (mặt trên), xanh dương (mặt trái) và vàng (mặt phải); các cạnh khuất vẽ nét đứt; các đỉnh đánh dấu chấm đỏ.",
+  "problem": "",
+  "fix": "Hình hộp chữ nhật với ba mặt nhìn thấy được tô ba màu; các cạnh khuất vẽ bằng nét đứt."
+ },
+ "7dc5baa4adbc75": {
+  "id": "toan-7-2-item-029",
+  "caption": "Sáu hình vuông tạo nên một hộp kín. Nếu bỏ một mặt làm nắp thì chỉ còn năm mặt cần tính vật liệu.",
+  "ok": true,
+  "seen": "Hình vẽ đen trắng gồm 6 hình vuông xếp thành hình chữ thập: một cột dọc 4 hình vuông, một hình vuông bên trái ở hàng thứ ba, một hình vuông bên phải ở hàng thứ hai; các cạnh nét liền và nét đứt, không có số, chữ hay màu.",
+  "problem": "",
+  "fix": "Sáu hình vuông xếp thành hình khai triển của một hình hộp lập phương; khi gấp lại, bỏ một mặt làm nắp thì còn năm mặt để tính vật liệu."
+ },
+ "7d8a3a3fd405f3": {
+  "id": "toan-7-2-lesson-37",
+  "caption": "Hai đáy hình tam giác được nối bằng ba cạnh bên song song và bằng nhau.",
+  "ok": true,
+  "seen": "Hình lăng trụ đứng có hai đáy là tam giác: đáy trên màu đỏ, các mặt bên màu vàng và nâu, các cạnh được vẽ bằng thanh xám có khớp tròn vàng ở các đỉnh; không có số hay chữ.",
+  "problem": "",
+  "fix": "Hình lăng trụ đứng tam giác có hai đáy là hai tam giác bằng nhau, nối với nhau bằng ba cạnh bên song song và bằng nhau."
+ },
+ "759222e021a7a0": {
+  "id": "toan-7-2-lesson-37",
+  "caption": "Hai tam giác màu xanh là hai đáy, ba hình chữ nhật màu vàng gấp thành các mặt bên.",
+  "ok": true,
+  "seen": "Hình khai triển gồm ba hình chữ nhật màu vàng và hai tam giác đều màu xanh lá; một tam giác nằm giữa, một tam giác nằm bên phải hình chữ nhật giữa; không có số, chữ hay phân số.",
+  "problem": "",
+  "fix": "Hình khai triển của hình lăng trụ đứng tam giác: hai tam giác màu xanh là hai đáy, ba hình chữ nhật màu vàng là các mặt bên."
+ },
+ "5549f457eef30e": {
+  "id": "toan-7-2-item-031",
+  "caption": "Khi làm một ống hở hai đầu, chỉ giữ ba mặt chữ nhật màu vàng. Khi làm hộp kín, cần thêm hai tam giác màu xanh.",
+  "ok": true,
+  "seen": "Hình khai triển giống ảnh 1: ba hình chữ nhật màu vàng và hai tam giác màu xanh lá; không có số, chữ hay phân số.",
+  "problem": "",
+  "fix": "Từ hình khai triển: giữ ba hình chữ nhật màu vàng để được ống hở hai đầu; thêm hai tam giác màu xanh để được hộp kín."
+ },
+ "5d563ff67c28ee": {
+  "id": "toan-7-2-item-034",
+  "caption": "Sáu tia từ tâm đi qua sáu đỉnh chia một vòng tròn cùng tâm thành sáu phần bằng nhau. Dùng các tia này làm ranh giới các ô màu.",
+  "ok": false,
+  "seen": "Hai hình lục giác đều màu đen trên nền trắng. Hình bên trái là lục giác đều không có đường chéo. Hình bên phải là lục giác đều có ba đường chéo chính (nối các đỉnh đối diện) cắt nhau tại tâm, chia lục giác thành 6 tam giác đều. Không có màu sắc nổi bật, không có chữ hay số.",
+  "problem": "Chú thích nói về vòng tròn và các ô màu, nhưng ảnh chỉ có hai hình lục giác đen trắng, không có vòng tròn, không có ô màu. Hình bên phải chia lục giác thành 6 tam giác bằng ba đường chéo, không phải bằng sáu tia từ tâm.",
+  "fix": "Hai hình lục giác đều: hình bên trái chưa chia, hình bên phải được chia thành 6 tam giác đều bằng ba đường chéo nối các đỉnh đối diện."
+ },
+ "669a81d6308bbd": {
+  "id": "toan-7-2-item-035",
+  "caption": "Một mẫu khai triển hộp lập phương. Nét chấm là nếp gấp. Khi làm thật, vẽ thêm tai dán ở các mép cần nối.",
+  "ok": true,
+  "seen": "Một hình khai triển gồm 6 hình vuông màu đen trên nền trắng, xếp thành hình chữ thập: một cột dọc 4 ô, thêm một ô bên trái ở hàng thứ ba và một ô bên phải ở hàng thứ hai. Các cạnh nét liền là mép cắt, các cạnh nét chấm là nếp gấp. Không có tai dán, không có chữ hay số.",
+  "problem": "",
+  "fix": "Mẫu khai triển hộp lập phương gồm 6 hình vuông; nét chấm là các nếp gấp. Khi làm thật, cần vẽ thêm tai dán ở các mép cần nối."
+ },
+ "d520511db8fd9b": {
+  "id": "toan-7-2-item-035",
+  "caption": "Để làm chân đế lịch hở hai đầu, dùng ba mặt chữ nhật và bỏ hai đáy tam giác.",
+  "ok": false,
+  "seen": "Hình khai triển gồm ba hình chữ nhật màu vàng và hai hình tam giác màu xanh lá; không có số, phân số hay chữ cái.",
+  "problem": "Chú thích nói 'bỏ hai đáy tam giác' nhưng ảnh vẫn vẽ hai tam giác màu xanh; chi tiết 'hở hai đầu' không thể hiện trong ảnh.",
+  "fix": "Hình khai triển gồm ba mặt chữ nhật màu vàng và hai đáy tam giác màu xanh; nếu bỏ hai tam giác thì được chân đế lịch hở hai đầu."
+ },
+ "ef878c36e158c0": {
+  "id": "toan-8-1-lesson-5",
+  "caption": "Với hình hộp chữ nhật, lấy thể tích chia diện tích đáy để tìm chiều cao. Ví dụ 2 dùng kích thước chứa biến.",
+  "ok": false,
+  "seen": "Hình hộp chữ nhật màu xanh đậm, vàng và đỏ, các đỉnh đánh dấu chấm đỏ; không có số, biến hay chữ cái.",
+  "problem": "Ảnh chỉ là hình hộp chữ nhật, không có số đo, biến hay phép chia đa thức; chú thích nhắc 'ví dụ 2' và 'kích thước chứa biến' nhưng không thấy trong ảnh.",
+  "fix": "Hình hộp chữ nhật minh họa quan hệ thể tích bằng diện tích đáy nhân chiều cao; cần thêm số đo cụ thể để minh họa phép chia đa thức."
+ },
+ "992ec6f603b710": {
+  "id": "toan-8-1-lesson-6",
+  "caption": "Cắt bỏ hình vuông nhỏ rồi ghép hai phần còn lại thành hình chữ nhật có hai cạnh a − b và a + b.",
+  "ok": false,
+  "seen": "Ảnh minh họa gồm bốn hình: hình vuông cạnh a (ký hiệu a²); hình vuông đó bị cắt một hình vuông nhỏ cạnh b ở góc trên phải (ký hiệu b²), phần còn lại ghi a² − b²; phần trên được tách ra thành hình chữ nhật có cạnh b và a − b, gắn lên trên phần còn lại; cuối cùng ghép thành hình chữ nhật có cạnh a − b và a, ghi (a − b) · (a + b). Có các mũi tên chuyển bước, màu xanh nhạt cho hình lớn, hồng nhạt cho phần ghép thêm, viền đỏ mảnh.",
+  "problem": "Chú thích nói hình chữ nhật có hai cạnh a − b và a + b, nhưng trên ảnh cạnh dài được ghi là a (không phải a + b); chỉ có biểu thức diện tích (a − b)(a + b) trong hình. Chi tiết a + b bị sai so với ảnh.",
+  "fix": "Cắt bỏ hình vuông nhỏ cạnh b khỏi hình vuông cạnh a, rồi ghép phần còn lại với hình chữ nhật b × (a − b) để được hình chữ nhật có hai cạnh a − b và a; diện tích là (a − b)(a + b)."
+ },
+ "a0639de2386cea": {
+  "id": "toan-8-1-lesson-7",
+  "caption": "Nhìn hàng thứ ba của hình. Khối cạnh a + b tách thành hai khối lập phương và hai nhóm, mỗi nhóm ba khối hộp chữ nhật.",
+  "ok": true,
+  "seen": "Ảnh có bốn hàng ứng với lũy thừa bậc 1, 2, 3, 4 của (a + b). Hàng 1: (a + b)¹ = a + b, minh họa bằng hai đoạn thẳng đỏ và xanh. Hàng 2: (a + b)² = a² + 2ab + b², minh họa bằng các hình vuông/chữ nhật đỏ, hồng, xanh. Hàng 3: (a + b)³ = a³ + 3a²b + 3ab² + b³, minh họa bằng các khối lập phương/hộp chữ nhật. Hàng 4: (a + b)⁴ = a⁴ + 4a³b + 6a²b² + 4ab³ + b⁴, minh họa bằng các khối bốn chiều được vẽ phối cảnh. Các hệ số 1, 1; 1, 2, 1; 1, 3, 3, 1; 1, 4, 6, 4, 1 hiện rõ.",
+  "problem": "",
+  "fix": "Hàng thứ ba minh họa (a + b)³ = a³ + 3a²b + 3ab² + b³: khối lập phương cạnh a + b gồm hai khối lập phương a³, b³ và hai nhóm, mỗi nhóm ba khối hộp chữ nhật a²b và ab²."
+ },
+ "e868fa14fd94c0": {
+  "id": "toan-8-1-lesson-8",
+  "caption": "Xem phần dưới của hình. Sau khi bỏ khối lập phương cạnh b, ba khối còn lại có chung một kích thước a − b.",
+  "ok": true,
+  "seen": "Hình minh họa đại số: hàng trên có hình vuông cạnh a (đỏ) và hình vuông nhỏ cạnh b (xanh), công thức a² − b² = (a−b)(a+b); hàng giữa có khối lập phương lớn cạnh a (xám) và khối nhỏ cạnh b (xám), công thức a³ − b³ =; hàng dưới có ba khối hộp màu cam, tím, xanh với các cạnh a−b, a, b và công thức (a−b)a² + (a−b)ab + (a−b)b² = (a−b)(a²+ab+b²). Nhiều chữ cái a, b và số mũ 2, 3 màu đỏ, xanh, đen.",
+  "problem": "",
+  "fix": "Phần dưới hình: khối lập phương cạnh a bỏ đi khối lập phương cạnh b, phần còn lại tách thành ba khối hộp đều có một kích thước a − b, suy ra a³ − b³ = (a−b)(a²+ab+b²)."
+ },
+ "eaeaca15cf2f01": {
+  "id": "toan-8-1-lesson-9",
+  "caption": "Hình chữ nhật sau khi ghép có hai kích thước a − b và a + b, gợi cách phân tích hiệu hai bình phương thành tích.",
+  "ok": true,
+  "seen": "Bốn hình chữ nhật màu xanh nhạt và hồng nhạt nối bằng mũi tên. Hình 1: hình vuông cạnh a, ghi a². Hình 2: hình vuông lớn bị khoét góc trên phải hình vuông nhỏ cạnh b, ghi b², a² − b². Hình 3: phần còn lại tách thành hình chữ nhật hồng kích thước b và a−b, phần xanh ghi a² − b², cạnh a−b. Hình 4: hình chữ nhật ghép có cạnh ngang a, cạnh dọc a−b, phần hồng cạnh b, ghi (a−b)·(a+b).",
+  "problem": "",
+  "fix": "Cắt hình vuông cạnh a bỏ đi hình vuông cạnh b rồi ghép lại được hình chữ nhật có hai kích thước a − b và a + b, do đó a² − b² = (a−b)(a+b)."
+ },
+ "e9c2b77f504cb4": {
+  "id": "toan-8-1-lesson-10",
+  "caption": "Đường chéo BD chia tứ giác thành hai tam giác ABD và BCD. Cách chia này cũng áp dụng cho tứ giác lồi bất kì.",
+  "ok": false,
+  "seen": "Ảnh hoàn toàn màu đen, không thấy bất kỳ hình vẽ, chữ cái, con số hay màu nào.",
+  "problem": "Ảnh đen, không có nội dung gì để học sinh quan sát; chú thích mô tả hình vẽ và nhãn điểm ABD, BCD nhưng ảnh không thể hiện.",
+  "fix": "ĐỔI ẢNH: quadrilateral diagonal BD triangles ABD BCD diagram"
+ },
+ "48f58c9f19b8d0": {
+  "id": "toan-8-1-lesson-11",
+  "caption": "Hai cạnh nằm ngang là hai đáy song song. Đường nét đứt đi qua trung điểm hai đáy là trục đối xứng.",
+  "ok": false,
+  "seen": "Hình thang cân viền xanh dương trên nền trắng; hai cạnh nằm ngang song song, hai cạnh bên xiên đối xứng; không thấy đường nét đứt, không thấy trung điểm hay trục đối xứng, không có chữ cái hay con số.",
+  "problem": "Chú thích nói có đường nét đứt là trục đối xứng nhưng ảnh không vẽ đường nét đứt này.",
+  "fix": "Hình thang cân có hai đáy nằm ngang song song; trục đối xứng (nếu có) là đường thẳng đứng đi qua trung điểm hai đáy (chưa được vẽ trong ảnh)."
+ },
+ "b911b02967a694": {
+  "id": "toan-8-1-lesson-12",
+  "caption": "Hai đường chéo AC và BD gặp nhau ở E. So sánh AE với EC và BE với ED.",
+  "ok": true,
+  "seen": "Tứ giác ABCD (có dạng hình bình hành), đỉnh A ở dưới, B bên trái, C trên, D bên phải. Các cạnh AB và CD màu đỏ, BC và DA màu xanh dương. Hai đường chéo AC màu tím/hồng và BD màu xanh lá cắt nhau tại E (chấm tròn trắng). Có các chữ A, B, C, D, E màu đen; không có số hay phân số.",
+  "problem": "",
+  "fix": "Hình bình hành ABCD có hai đường chéo AC và BD cắt nhau tại E; dựa vào hình, so sánh AE với EC và BE với ED (E là trung điểm của cả hai đường chéo)."
+ },
+ "a1774634450f0b": {
+  "id": "toan-8-1-lesson-13",
+  "caption": "Hai đường chéo AC và BD bằng nhau, cắt nhau tại O. Bốn đoạn OA, OB, OC, OD có cùng độ dài.",
+  "ok": true,
+  "seen": "Hình chữ nhật ABCD nền xanh nhạt, viền đen; đỉnh A dưới trái, B dưới phải, C trên phải, D trên trái. Hai đường chéo AC và BD màu xanh dương cắt nhau tại O (chấm đen). Trên bốn đoạn OA, OB, OC, OD đều có một vạch chéo nhỏ màu xanh dương. Có các chữ A, B, C, D, O màu đen; không có số hay phân số.",
+  "problem": "",
+  "fix": "Hình chữ nhật ABCD có hai đường chéo AC, BD bằng nhau và cắt nhau tại O; các đoạn OA, OB, OC, OD bằng nhau."
+ },
+ "ba4f275f2d775d": {
+  "id": "toan-8-1-lesson-14",
+  "caption": "Cả bốn cạnh đều dài a. Hai đường chéo nét đứt vuông góc và chia đôi nhau nhưng có thể khác độ dài.",
+  "ok": true,
+  "seen": "Hình thoi nền xám, bốn cạnh đều ghi chữ a, hai đường chéo nét đứt cắt nhau tại tâm, một đường chéo ghi f, đường kia ghi e, bốn đỉnh có chấm tròn màu xanh tím.",
+  "problem": "",
+  "fix": "Hình thoi có bốn cạnh bằng a; hai đường chéo nét đứt vuông góc với nhau tại trung điểm mỗi đường và có thể khác độ dài."
+ },
+ "500f231dbc1a12": {
+  "id": "toan-8-1-lesson-14",
+  "caption": "Đối chiếu hình thoi, hình chữ nhật và hình vuông ở hàng dưới qua màu cạnh và dấu góc vuông.",
+  "ok": true,
+  "seen": "Bảng tám hình tứ giác xếp hai hàng, mỗi hình có tên tiếng Anh bên dưới; hàng dưới gồm Kite, Rhombus, Rectangle, Square; cạnh tô đỏ hoặc xanh, có dấu góc vuông ở Rectangle và Square, dấu góc bằng nhau ở các hình khác.",
+  "problem": "",
+  "fix": "Hàng dưới so sánh hình thoi, hình chữ nhật và hình vuông qua màu cạnh và dấu góc vuông."
+ },
+ "5b957c8f4e09d2": {
+  "id": "toan-8-1-lesson-15",
+  "caption": "Xét hình bên trái trong tam giác SBD. AC song song với BD nên SA chia SB bằng SC chia SD.",
+  "ok": false,
+  "seen": "Ảnh gồm hai hình vẽ hai hệ hai đường thẳng cắt nhau bởi hai đường thẳng song song có các điểm S, A, B, C, D. Phía trên có các tỉ lệ thức chứa giá trị tuyệt đối như |SA|/|AB| = |SC|/|CD|.",
+  "problem": "Chú thích nói AC song song với BD nhưng trong hình AC và BD cắt nhau (hoặc không song song theo hệ thống đường thẳng đồng quy), và công thức chứa giá trị tuyệt đối không phù hợp với chương trình lớp 8.",
+  "fix": "ĐỔI ẢNH: Thales theorem triangle"
+ },
+ "c4257b80e89573": {
+  "id": "toan-8-1-lesson-16",
+  "caption": "Các vạch đánh dấu cho thấy D và E là trung điểm của AB và AC. Hai mũi tên cho biết DE song song với BC.",
+  "ok": true,
+  "seen": "Ảnh vẽ một tam giác màu xanh dương có đỉnh A, B, C. Đoạn thẳng DE nối trung điểm hai cạnh AB và AC. Có các vạch đỏ đánh dấu độ dài bằng nhau và mũi tên chỉ sự song song. Có chữ tiếng Anh 'mid-segment' ở giữa.",
+  "problem": "",
+  "fix": "Tam giác ABC với đoạn thẳng DE nối trung điểm hai cạnh AB và AC, minh họa tính chất đường trung bình song song với cạnh đáy."
+ },
+ "f1bd2a70416f1f": {
+  "id": "toan-8-1-lesson-17",
+  "caption": "Trong tam giác ABC, AD chia đôi góc A. Đường qua B song song với AD gặp phần kéo dài của CA tại E.",
+  "ok": true,
+  "seen": "Ảnh vẽ tam giác ABC với các điểm A, B, C, D, E. Có các điểm màu xanh dương A, B, C, D, E. Đường thẳng đi qua A và D cắt BC tại D. Đường thẳng qua B song song với AD cắt phần kéo dài của CA tại E. Có các ký hiệu góc bằng nhau màu xanh lá ở các góc đỉnh A, E, B. Có ký hiệu đoạn thẳng bằng nhau trên AE và AB. Màu chủ đạo là đen, xanh dương và xanh lá nhạt.",
+  "problem": "",
+  "fix": "Hình minh họa tính chất đường phân giác trong tam giác ABC với tia phân giác AD và đường thẳng song song phụ trợ."
  }
 }

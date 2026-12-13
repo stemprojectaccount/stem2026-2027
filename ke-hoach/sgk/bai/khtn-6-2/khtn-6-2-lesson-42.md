@@ -2,7 +2,7 @@
 id: khtn-6-2-lesson-42
 title: Biến dạng của lò xo
 images:
-  - Weeghaak.JPG | Cân lò xo có móc treo vật. Bên trong, lò xo dãn ra khi tải treo tăng.
+  - Weeghaak.JPG | Cân lò xo có móc treo vật ở phía dưới và thang chia độ trên thân cân.
 videos:
   - D4EH-hK-gos | Tìm hiểu cách đo độ dãn và nhận ra quan hệ giữa độ dãn với khối lượng vật treo.
 sources:

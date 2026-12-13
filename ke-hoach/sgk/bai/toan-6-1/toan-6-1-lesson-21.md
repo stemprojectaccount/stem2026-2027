@@ -2,7 +2,7 @@
 id: toan-6-1-lesson-21
 title: Hình có trục đối xứng
 images:
-  - Reflection symmetry.svg | Hai phần của hình đối xứng qua đường thẳng màu đỏ, như ảnh phản chiếu qua gương.
+  - Reflection symmetry.svg | Hai chữ F màu xanh lá đối xứng qua trục thẳng đứng ở giữa, giống như ảnh phản chiếu qua gương.
 videos:
   - BoniQ8bEzk4 | Nhận biết trục đối xứng trong các hình phẳng quen thuộc.
 sources:

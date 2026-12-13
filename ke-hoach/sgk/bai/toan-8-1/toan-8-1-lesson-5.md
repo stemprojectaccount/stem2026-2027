@@ -2,7 +2,7 @@
 id: toan-8-1-lesson-5
 title: Phép chia đa thức cho đơn thức
 images:
-  - Rectangular prism.svg | Với hình hộp chữ nhật, lấy thể tích chia diện tích đáy để tìm chiều cao. Ví dụ 2 dùng kích thước chứa biến.
+  - Rectangular prism.svg | Hình hộp chữ nhật minh họa quan hệ thể tích bằng diện tích đáy nhân chiều cao; cần thêm số đo cụ thể để minh họa phép chia đa thức.
 videos:
   - fIRJTTGyCfQ | Kiểm tra số mũ từng biến trước khi chia các hạng tử cho một đơn thức.
 sources:

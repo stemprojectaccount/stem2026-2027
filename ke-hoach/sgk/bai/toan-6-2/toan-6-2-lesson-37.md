@@ -2,7 +2,7 @@
 id: toan-6-2-lesson-37
 title: Số đo góc
 images:
-  - Angle obtuse acute straight.svg | Minh họa góc nhọn, góc vuông, góc tù và góc bẹt bằng các số đo cụ thể.
+  - Angle obtuse acute straight.svg | Ảnh minh họa góc nhọn (a < 90°), góc tù (b > 90°) và góc bẹt (c = 180°).
 videos:
   - ycYk49_jrO0 | Luyện đo góc và phân biệt góc nhọn, vuông, tù, bẹt.
 sources:

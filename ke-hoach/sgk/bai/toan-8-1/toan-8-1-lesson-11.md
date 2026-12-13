@@ -2,7 +2,7 @@
 id: toan-8-1-lesson-11
 title: Hình thang cân
 images:
-  - Isosceles trapezoid.svg | Hai cạnh nằm ngang là hai đáy song song. Đường nét đứt đi qua trung điểm hai đáy là trục đối xứng.
+  - Isosceles trapezoid.svg | Hình thang cân có hai đáy nằm ngang song song; trục đối xứng (nếu có) là đường thẳng đứng đi qua trung điểm hai đáy (chưa được vẽ trong ảnh).
 videos:
   - zN-xw_-Ihi0 | Nhận biết hình thang cân qua góc ở đáy hoặc hai đường chéo.
 sources:

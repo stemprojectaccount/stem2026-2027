@@ -2,7 +2,7 @@
 id: toan-6-2-lesson-27
 title: Hai bài toán về phân số
 images:
-  - Fracción 3 de 4 modelo 001.svg | Hình vuông được chia thành bốn phần bằng nhau, ba phần được tô màu tương ứng với 3/4.
+  - Fracción 3 de 4 modelo 001.svg | Hình chữ nhật được chia thành bốn phần bằng nhau, ba phần được tô màu xanh, tương ứng với 3/4.
 videos:
   - MrRmD_iAf9M | Phân biệt tìm giá trị phân số của một số và tìm số khi biết giá trị phân số.
 sources:

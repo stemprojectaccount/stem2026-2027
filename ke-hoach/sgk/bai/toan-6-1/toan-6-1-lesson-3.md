@@ -2,7 +2,7 @@
 id: toan-6-1-lesson-3
 title: Thứ tự trong tập hợp các số tự nhiên
 images:
-  - Zahlenstrahl natürliche Zahlen 1-7.svg | Một phần tia số từ 1 đến 7; số ở bên phải lớn hơn số ở bên trái.
+  - Zahlenstrahl natürliche Zahlen 1-7.svg | Một phần tia số từ 0 đến 7 thể hiện thứ tự của các số tự nhiên.
 videos:
   - 2Bd1lFgyddQ | Luyện so sánh, tia số và số liền trước, liền sau.
 sources:

@@ -2,7 +2,7 @@
 id: toan-7-2-item-034
 title: Vòng quay may mắn
 images:
-  - Hexagon and 6 equilateral triangles.svg | Sáu tia từ tâm đi qua sáu đỉnh chia một vòng tròn cùng tâm thành sáu phần bằng nhau. Dùng các tia này làm ranh giới các ô màu.
+  - Hexagon and 6 equilateral triangles.svg | Hai hình lục giác đều: hình bên trái chưa chia, hình bên phải được chia thành 6 tam giác đều bằng ba đường chéo nối các đỉnh đối diện.
 videos:
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-7-tap-hai.4700015846

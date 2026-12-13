@@ -1,0 +1,93 @@
+---
+id: van-8-1-item-009
+title: Viết bài văn kể lại một chuyến đi (tham quan một di tích lịch sử, văn hoá)
+timanh: Temple of Literature Hanoi; Khue Van Cac
+images:
+videos:
+  - 6RO4GI9BzW0 | Hướng dẫn từng bước viết bài văn kể lại một chuyến đi.
+---
+## Mục tiêu
+- Lập được dàn ý cho bài văn kể lại chuyến tham quan một di tích lịch sử, văn hoá.
+- Viết được bài có kết hợp kể với miêu tả và biểu cảm.
+
+## Kiến thức cần nhớ
+Lớp em vừa đi thăm một di tích. Về nhà em kể: "Đi vui lắm, xem xong rồi về." Người nghe vẫn chưa biết em đã thấy gì. Bài văn kể chuyến đi cần giúp người đọc như được đi cùng.
+
+**Yêu cầu của kiểu bài**
+- Nêu được lí do, mục đích, thời gian của chuyến đi.
+- Kể diễn biến theo trình tự: chuẩn bị, trên đường, đến nơi, tham quan từng điểm, ra về.
+- Nêu được nét nổi bật của di tích: cảnh quan, kiến trúc, hiện vật, câu chuyện lịch sử.
+- Bộc lộ cảm xúc, suy nghĩ của người viết.
+- Dùng ngôi thứ nhất, xưng "tôi" hoặc "em".
+
+**Các bước làm**
+1. Trước khi viết: chọn chuyến đi em nhớ rõ nhất. Xem lại ảnh, vé, sổ ghi chép. Ghi các ý: đi đâu, với ai, thấy gì, nghe kể gì, nhớ nhất điều gì.
+2. Lập dàn ý ba phần.
+3. Viết bài, mỗi chặng một đoạn.
+4. Đọc lại và sửa.
+
+**Dàn ý**
+
+| Phần | Nội dung |
+|---|---|
+| Mở bài | Giới thiệu chuyến đi, di tích, cảm xúc chung |
+| Thân bài | Trên đường đi, cảnh ban đầu, lần lượt các điểm thăm, điều ấn tượng nhất |
+| Kết bài | Cảm nghĩ, bài học, mong muốn sau chuyến đi |
+
+**Mẹo chọn chi tiết.** Không cần kể hết mọi việc. Chọn một, hai điểm để tả kĩ, các điểm khác kể lướt. Thông tin về năm xây dựng, tên người phải tra ở bảng giới thiệu hoặc nguồn tin cậy.
+
+## Ví dụ
+**Ví dụ 1.** Đoạn mẫu phần thân bài:
+Qua Khuê Văn Các, chúng em tới vườn bia tiến sĩ. Những tấm bia đá xám đặt trên lưng rùa, xếp thành hàng dưới mái che. Cô hướng dẫn kể mỗi tấm bia ghi tên người đỗ của một khoa thi. Em cúi nhìn nét chữ đã mòn, bỗng nghĩ tới những người học trò thắp đèn đọc sách ngày xưa. Tự nhiên em thấy mình cần chăm chỉ hơn.
+
+**Ví dụ 2.** Chỉ ra các yếu tố trong đoạn mẫu.
+Bước 1. Kể: đi qua Khuê Văn Các, tới vườn bia, nghe cô kể.
+Bước 2. Miêu tả: bia đá xám, đặt trên lưng rùa, nét chữ mòn.
+Bước 3. Biểu cảm: nghĩ tới học trò xưa, thấy mình cần chăm hơn.
+
+**Tự kiểm tra**
+- Bài đã có lí do chuyến đi chưa?
+- Các điểm thăm có đúng thứ tự không?
+- Có ít nhất một đoạn tả kĩ và một câu nêu cảm xúc thật không?
+
+## Dễ nhầm
+- Viết thành bài thuyết minh, chỉ chép thông tin về di tích. Bài này phải có người đi, việc làm và cảm xúc.
+- Kể quá dài đoạn đi xe, ăn uống, còn phần tham quan thì vài dòng.
+
+## Tóm tắt
+- Bài kể theo trình tự chuyến đi, dùng ngôi thứ nhất.
+- Kết hợp kể, miêu tả và biểu cảm.
+- Tả kĩ điểm ấn tượng nhất, thông tin lịch sử phải chính xác.
+
+## Câu hỏi
+1. Thứ tự nào hợp lí cho phần thân bài?
+A. Ra về, đến nơi, trên đường đi, tham quan
+B. Cảm nghĩ cuối, đến nơi, chuẩn bị, trên đường
+C. Trên đường đi, đến nơi, thăm từng điểm, điều nhớ nhất
+D. Thăm từng điểm, chuẩn bị, trên đường, đến nơi
+Đáp án: C
+Giải thích: Bài văn kể chuyến đi theo trình tự thời gian, từ lúc đi tới lúc tham quan.
+
+2. Câu nào có yếu tố biểu cảm rõ nhất?
+A. Đúng bảy giờ, xe của lớp em xuất phát
+B. Đứng trước hàng bia mộ, em nghẹn lại, không ai nói câu gì
+C. Khu di tích nằm cách trường em khoảng mười cây số
+D. Cổng đền có ba lối vào, lối giữa rộng nhất
+Đáp án: B
+Giải thích: "Nghẹn lại" nói trực tiếp cảm xúc của người viết. Các câu khác kể việc hoặc tả sự vật.
+
+3. Một bạn viết cả bài chỉ gồm năm xây dựng, diện tích, tên người trùng tu di tích. Bài này thiếu gì so với yêu cầu?
+A. Diễn biến chuyến đi và cảm xúc của người viết
+B. Nhiều số liệu hơn về di tích
+C. Ý kiến tranh luận về việc trùng tu
+D. Danh sách các bạn trong lớp
+Đáp án: A
+Giải thích: Đó là cách viết của bài thuyết minh. Bài văn kể chuyến đi cần có người, việc và cảm nghĩ.
+
+4. Em không nhớ chắc ngôi đền được xây năm nào. Cách xử lí nào đúng?
+A. Ghi một năm gần đúng theo cảm giác
+B. Hỏi một bạn rồi chép theo, không cần xem lại
+C. Viết rằng ngôi đền không rõ lịch sử
+D. Tra lại bảng giới thiệu hoặc nguồn tin cậy
+Đáp án: D
+Giải thích: Thông tin lịch sử phải chính xác. Nếu không tra được thì bỏ chi tiết đó.

@@ -3,7 +3,7 @@ id: toan-7-2-item-035
 title: Hộp quà và chân đế lịch để bàn của em
 images:
   - Net cube.svg | Một mẫu khai triển hộp lập phương. Nét chấm là nếp gấp. Khi làm thật, vẽ thêm tai dán ở các mép cần nối.
-  - Net of triangular prism.svg | Để làm chân đế lịch hở hai đầu, dùng ba mặt chữ nhật và bỏ hai đáy tam giác.
+  - Net of triangular prism.svg | Hình khai triển gồm ba mặt chữ nhật màu vàng và hai đáy tam giác màu xanh; nếu bỏ hai tam giác thì được chân đế lịch hở hai đầu.
 videos:
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-7-tap-hai.4700015846
