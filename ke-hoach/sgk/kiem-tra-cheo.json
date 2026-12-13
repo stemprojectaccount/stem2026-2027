@@ -4491,7 +4491,7 @@
   "notes": []
  },
  "khtn-8-2-lesson-47": {
-  "hash": "086651b19b84",
+  "hash": "7db1fa6f3062",
   "wrong": [],
   "notes": []
  },
@@ -4857,6 +4857,318 @@
  },
  "khtn-9-2-lesson-51": {
   "hash": "a876dc31ac6a",
+  "wrong": [],
+  "notes": []
+ },
+ "van-6-1-unit-2": {
+  "hash": "5b12d7e39f99",
+  "wrong": [],
+  "notes": []
+ },
+ "van-6-2-item-050": {
+  "hash": "eab297441413",
+  "wrong": [],
+  "notes": []
+ },
+ "van-7-1-item-050": {
+  "hash": "9549b27d2212",
+  "wrong": [],
+  "notes": []
+ },
+ "van-7-1-item-051": {
+  "hash": "dcf86d06fec9",
+  "wrong": [],
+  "notes": []
+ },
+ "van-7-1-item-058": {
+  "hash": "9e6536aea4a8",
+  "wrong": [],
+  "notes": []
+ },
+ "van-7-1-unit-5": {
+  "hash": "4dc435b610db",
+  "wrong": [
+   {
+    "n": 2,
+    "key": "B",
+    "other": "X",
+    "why": "Câu 2 thiếu ngữ liệu ví dụ"
+   }
+  ],
+  "notes": []
+ },
+ "van-7-1-item-065": {
+  "hash": "1f418ee5a221",
+  "wrong": [],
+  "notes": []
+ },
+ "van-7-1-item-067": {
+  "hash": "103729b44b88",
+  "wrong": [],
+  "notes": []
+ },
+ "van-7-1-item-069": {
+  "hash": "15c4ea9deddf",
+  "wrong": [],
+  "notes": []
+ },
+ "van-7-2-unit-7": {
+  "hash": "8ebdb383f1c5",
+  "wrong": [
+   {
+    "n": 2,
+    "key": "D",
+    "other": "X",
+    "why": "Câu 2 thiếu ngữ liệu ví dụ"
+   }
+  ],
+  "notes": []
+ },
+ "van-7-2-item-022": {
+  "hash": "5b90ef7c7ec4",
+  "wrong": [],
+  "notes": []
+ },
+ "van-7-2-item-023": {
+  "hash": "623be9947c11",
+  "wrong": [],
+  "notes": []
+ },
+ "van-7-2-item-036": {
+  "hash": "921d0f41e2c4",
+  "wrong": [],
+  "notes": []
+ },
+ "van-7-2-item-042": {
+  "hash": "46fd2ab631f5",
+  "wrong": [],
+  "notes": []
+ },
+ "van-7-2-item-048": {
+  "hash": "01a1af70c14d",
+  "wrong": [],
+  "notes": []
+ },
+ "van-7-2-item-049": {
+  "hash": "1d7825694bd0",
+  "wrong": [],
+  "notes": []
+ },
+ "van-7-2-item-051": {
+  "hash": "e3363ad69e66",
+  "wrong": [],
+  "notes": []
+ },
+ "van-8-1-item-031": {
+  "hash": "3ecac545ad77",
+  "wrong": [],
+  "notes": []
+ },
+ "van-8-1-item-034": {
+  "hash": "d4d94d296257",
+  "wrong": [],
+  "notes": []
+ },
+ "van-8-1-item-039": {
+  "hash": "cfb2fea6c2e7",
+  "wrong": [],
+  "notes": []
+ },
+ "van-8-1-item-046": {
+  "hash": "63eb5982462d",
+  "wrong": [],
+  "notes": []
+ },
+ "van-8-1-item-048": {
+  "hash": "25acf5069eae",
+  "wrong": [],
+  "notes": []
+ },
+ "van-8-1-item-050": {
+  "hash": "4b92fcdc6538",
+  "wrong": [],
+  "notes": []
+ },
+ "van-8-1-item-057": {
+  "hash": "92881b6a7bc4",
+  "wrong": [],
+  "notes": []
+ },
+ "van-8-1-unit-5": {
+  "hash": "38849e669d3b",
+  "wrong": [],
+  "notes": []
+ },
+ "van-8-2-item-021": {
+  "hash": "c486b5f459fe",
+  "wrong": [],
+  "notes": []
+ },
+ "van-8-2-item-023": {
+  "hash": "70c622a0e545",
+  "wrong": [
+   {
+    "n": 2,
+    "key": "C",
+    "other": "X",
+    "why": "Câu 2 thiếu ngữ liệu khổ mẫu"
+   }
+  ],
+  "notes": []
+ },
+ "van-8-2-unit-9": {
+  "hash": "5f37f6311803",
+  "wrong": [],
+  "notes": []
+ },
+ "van-8-2-unit-10": {
+  "hash": "7302e3f49545",
+  "wrong": [],
+  "notes": []
+ },
+ "van-8-2-item-063": {
+  "hash": "c9eb7b9859ae",
+  "wrong": [
+   {
+    "n": 2,
+    "key": "D",
+    "other": "X",
+    "why": "Câu 2 thiếu ngữ liệu ví dụ"
+   }
+  ],
+  "notes": []
+ },
+ "van-8-2-item-067": {
+  "hash": "88329000d2d2",
+  "wrong": [],
+  "notes": []
+ },
+ "van-9-1-item-023": {
+  "hash": "d411a8343536",
+  "wrong": [],
+  "notes": []
+ },
+ "van-9-1-unit-3": {
+  "hash": "fea3ff39fa58",
+  "wrong": [],
+  "notes": []
+ },
+ "van-9-1-item-047": {
+  "hash": "4e7b6432b196",
+  "wrong": [
+   {
+    "n": 2,
+    "key": "A",
+    "other": "X",
+    "why": "Câu 2 thiếu ngữ liệu lời gốc"
+   }
+  ],
+  "notes": []
+ },
+ "van-9-1-item-050": {
+  "hash": "2c3791777def",
+  "wrong": [],
+  "notes": []
+ },
+ "van-9-1-item-060": {
+  "hash": "dfd71e6c0c60",
+  "wrong": [],
+  "notes": []
+ },
+ "van-9-1-item-061": {
+  "hash": "8644645006dc",
+  "wrong": [],
+  "notes": []
+ },
+ "van-9-1-item-068": {
+  "hash": "87fc69b3c5e9",
+  "wrong": [],
+  "notes": []
+ },
+ "van-9-1-item-071": {
+  "hash": "7828abffe281",
+  "wrong": [],
+  "notes": []
+ },
+ "van-9-1-item-073": {
+  "hash": "f5ed2497cb8e",
+  "wrong": [],
+  "notes": []
+ },
+ "van-9-2-item-018": {
+  "hash": "4aed77370495",
+  "wrong": [],
+  "notes": []
+ },
+ "van-9-2-item-019": {
+  "hash": "15ae3dc5bd96",
+  "wrong": [],
+  "notes": []
+ },
+ "van-9-2-item-021": {
+  "hash": "379cae39e5fb",
+  "wrong": [],
+  "notes": []
+ },
+ "van-9-2-item-023": {
+  "hash": "79b5381b0d2d",
+  "wrong": [],
+  "notes": []
+ },
+ "van-9-2-item-024": {
+  "hash": "c1d6ccad27b7",
+  "wrong": [
+   {
+    "n": 3,
+    "key": "D",
+    "other": "X",
+    "why": "Câu 3 thiếu ngữ liệu đoạn mẫu"
+   }
+  ],
+  "notes": []
+ },
+ "van-9-2-item-026": {
+  "hash": "10fdcbe09d68",
+  "wrong": [],
+  "notes": []
+ },
+ "van-9-2-item-029": {
+  "hash": "894cd7e20b04",
+  "wrong": [],
+  "notes": []
+ },
+ "van-9-2-unit-8": {
+  "hash": "d6c165dd05f8",
+  "wrong": [],
+  "notes": []
+ },
+ "van-9-2-item-033": {
+  "hash": "b6f23e1afd4b",
+  "wrong": [],
+  "notes": []
+ },
+ "van-9-2-item-034": {
+  "hash": "1e15fc028993",
+  "wrong": [],
+  "notes": []
+ },
+ "van-9-2-item-035": {
+  "hash": "b16fac13713b",
+  "wrong": [],
+  "notes": []
+ },
+ "van-9-2-item-036": {
+  "hash": "b988e27e3e56",
+  "wrong": [],
+  "notes": []
+ },
+ "van-9-2-item-037": {
+  "hash": "711aa76cbdb1",
+  "wrong": [],
+  "notes": []
+ },
+ "khtn-8-2-lesson-41": {
+  "hash": "d0bd2043a6d6",
   "wrong": [],
   "notes": []
  }

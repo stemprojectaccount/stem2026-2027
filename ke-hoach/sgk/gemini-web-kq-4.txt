@@ -1,0 +1,55 @@
+van-6-1-unit-2 | BACD | -
+van-6-2-item-050 | CADB | -
+van-7-1-item-050 | ACBD | -
+van-7-1-item-051 | CBAD | -
+van-7-1-item-058 | BDAC | -
+van-7-1-unit-5 | DXAC | Câu 2 thiếu ngữ liệu ví dụ
+van-7-1-item-065 | BDAC | -
+van-7-1-item-067 | CADB | -
+van-7-1-item-069 | DBAC | -
+van-7-2-unit-7 | AXBC | Câu 2 thiếu ngữ liệu ví dụ
+van-7-2-item-022 | CABD | -
+van-7-2-item-023 | BDAC | -
+van-7-2-item-036 | CADB | -
+van-7-2-item-042 | BDAC | -
+van-7-2-item-048 | CADB | -
+van-7-2-item-049 | BACD | -
+van-7-2-item-051 | ACBD | -
+van-8-1-item-031 | DABC | -
+van-8-1-item-034 | CABD | -
+van-8-1-item-039 | BCAD | -
+van-8-1-item-046 | CABD | -
+van-8-1-item-048 | ADBC | -
+van-8-1-item-050 | BACD | -
+van-8-1-item-057 | CADB | -
+van-8-1-unit-5 | BCAD | -
+van-8-2-item-021 | BADC | -
+van-8-2-item-023 | AXBD | Câu 2 thiếu ngữ liệu khổ mẫu
+van-8-2-unit-9 | BDAC | -
+van-8-2-unit-10 | ACBD | -
+van-8-2-item-063 | BXAC | Câu 2 thiếu ngữ liệu ví dụ
+van-8-2-item-067 | CADB | -
+van-9-1-item-023 | BDAC | -
+van-9-1-unit-3 | ACBD | -
+van-9-1-item-047 | CXBD | Câu 2 thiếu ngữ liệu lời gốc
+van-9-1-item-050 | DBAC | -
+van-9-1-item-060 | BCAD | -
+van-9-1-item-061 | ADBC | -
+van-9-1-item-068 | DBAC | -
+van-9-1-item-071 | BDAC | -
+van-9-1-item-073 | ACBD | -
+van-9-2-item-018 | BCAD | -
+van-9-2-item-019 | ADBC | -
+van-9-2-item-021 | CABD | -
+van-9-2-item-023 | BDAC | -
+van-9-2-item-024 | CAXB | Câu 3 thiếu ngữ liệu đoạn mẫu
+van-9-2-item-026 | ACBD | -
+van-9-2-item-029 | DBAC | -
+van-9-2-unit-8 | CADB | -
+van-9-2-item-033 | BDAC | -
+van-9-2-item-034 | ACBD | -
+van-9-2-item-035 | CABD | -
+van-9-2-item-036 | DBAC | -
+van-9-2-item-037 | ACBD | -
+khtn-8-2-lesson-41 | BCAD | -
+khtn-8-2-lesson-47 | ABCD | -

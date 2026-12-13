@@ -1,6 +1,7 @@
 ---
 id: van-7-1-unit-5
 title: Màu sắc trăm miền
+checked: yes
 images:
 videos:
 sources:

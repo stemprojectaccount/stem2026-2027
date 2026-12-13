@@ -1,6 +1,7 @@
 ---
 id: van-8-2-item-063
 title: Thách thức đầu tiên
+checked: yes
 images:
 videos:
 sources:

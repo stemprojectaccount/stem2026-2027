@@ -1,6 +1,7 @@
 ---
 id: van-7-2-unit-7
 title: Thế giới viễn tưởng
+checked: yes
 images:
 videos:
 sources:

@@ -1,6 +1,7 @@
 ---
 id: van-9-2-item-024
 title: Viết đoạn văn ghi lại cảm nghĩ về một bài thơ tám chữ
+checked: yes
 images:
 videos:
   - PhBkZOVT-nY | Bài giảng trên kênh VietJack Tiểu học & THCS.

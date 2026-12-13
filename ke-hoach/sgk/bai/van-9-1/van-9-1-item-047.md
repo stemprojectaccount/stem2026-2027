@@ -1,6 +1,7 @@
 ---
 id: van-9-1-item-047
 title: Thực hành tiếng Việt
+checked: yes
 images:
 videos:
 sources:

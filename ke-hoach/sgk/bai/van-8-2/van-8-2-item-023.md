@@ -1,6 +1,7 @@
 ---
 id: van-8-2-item-023
 title: Tập làm một bài thơ tự do
+checked: yes
 images:
 videos:
   - Shm27bMNmQo | Bài giảng trên kênh VietJack Tiểu học & THCS.
