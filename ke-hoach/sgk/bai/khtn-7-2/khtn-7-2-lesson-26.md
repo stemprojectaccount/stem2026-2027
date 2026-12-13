@@ -3,6 +3,8 @@ id: khtn-7-2-lesson-26
 title: Một số yếu tố ảnh hưởng đến hô hấp tế bào
 images:
   - Dhaniyangal.jpg | Các loại hạt sau thu hoạch cần được làm khô thích hợp để hạn chế tiêu hao chất dự trữ do hô hấp.
+  - Rice storage.jpg | Kho chứa lúa gạo ở Ấn Độ
+  - Kota-Belud-District Sabah Rice-storage-01.jpg | Kho chứa lúa gạo ở Malaysia
 videos:
   - 2uSgNvL85y4 | Ôn các yếu tố làm thay đổi cường độ hô hấp và liên hệ với bảo quản nông sản.
   - Gh2mV__qVO0 | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

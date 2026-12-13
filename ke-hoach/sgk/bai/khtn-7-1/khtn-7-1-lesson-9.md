@@ -3,6 +3,8 @@ id: khtn-7-1-lesson-9
 title: Đo tốc độ
 images:
   - Stoppuhr digital noBG.jpg | Đồng hồ bấm giây điện tử dùng để đo khoảng thời gian vật đi từ vạch đầu tới vạch cuối.
+  - Radar Gun.jpg | Súng radar đo tốc độ
+  - Radar Gun Electronics.jpg | Bên trong súng đo tốc độ
 videos:
   - vfZduKkwCV8 | Xem cách phối hợp dụng cụ đo quãng đường và thời gian trong một phép đo tốc độ.
   - U575VS_IO4Q | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

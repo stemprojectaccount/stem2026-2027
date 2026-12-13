@@ -3,6 +3,8 @@ id: khtn-7-1-lesson-7
 title: Hoá trị và công thức hoá học
 images:
   - Carbon-dioxide-2D-dimensions.svg | Mô hình carbon dioxide với hai liên kết đôi. Đếm bốn gạch liên kết quanh C và hai gạch quanh mỗi O.
+  - Ammonia-2D.svg | Công thức cấu tạo ammonia NH3
+  - Ammonia-3D-balls-A.png | Mô hình phân tử NH3 dạng quả cầu
 videos:
   - Vjk0sOlNt-I | Luyện vận dụng quy tắc hoá trị để viết và kiểm tra công thức hoá học.
   - hDLkvWBBdqQ | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

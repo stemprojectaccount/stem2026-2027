@@ -3,6 +3,8 @@ id: khtn-8-1-lesson-6
 title: Tính theo phương trình hoá học
 images:
   - Combustion reaction of methane.jpg | Mô hình phản ứng methane với oxygen thể hiện tỉ lệ số phân tử theo phương trình đã cân bằng.
+  - Chemical Equations.png | Cách viết và cân bằng phương trình hóa học
+  - Methane-combustion.svg | Đốt metan minh họa bảo toàn khối lượng
 videos:
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-khoa-hoc-tu-nhien-8.4700112690

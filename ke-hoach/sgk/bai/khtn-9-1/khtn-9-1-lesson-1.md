@@ -3,6 +3,8 @@ id: khtn-9-1-lesson-1
 title: Nhận biết một số dụng cụ, hoá chất. Thuyết trình một vấn đề khoa học
 images:
   - Lab glassware.jpg | Ống đong, bình tam giác, cốc và bình chứa dung dịch là những dụng cụ thường gặp trong phòng thí nghiệm.
+  - Erlenmeyer flask hg.jpg | Bình tam giác trong phòng thí nghiệm
+  - Erlenmeyer Flask (Filled) (NIH BioArt 631 - 660919).png | Bình tam giác chứa đầy chất lỏng
 videos:
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/khoa-hoc-tu-nhien-9-939997871.939997871

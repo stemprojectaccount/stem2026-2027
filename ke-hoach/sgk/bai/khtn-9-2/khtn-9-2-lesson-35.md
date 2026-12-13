@@ -3,6 +3,8 @@ id: khtn-9-2-lesson-35
 title: Khai thác nhiên liệu hoá thạch. Nguồn carbon. Chu trình carbon và sự ấm lên toàn cầu
 images:
   - Carbon cycle.jpg | Sơ đồ minh họa carbon trao đổi giữa khí quyển, sinh vật, đất và đại dương.
+  - Coal mine entrance - geograph.org.uk - 4341762.jpg | Lối vào một mỏ than
+  - Couillet - chevalements de la mine du Pêchon - 9.jpg | Giếng khai thác than tại Couillet, Bỉ
 videos:
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/khoa-hoc-tu-nhien-9-939997871.939997871

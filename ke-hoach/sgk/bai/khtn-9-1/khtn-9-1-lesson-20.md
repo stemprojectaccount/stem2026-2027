@@ -3,6 +3,8 @@ id: khtn-9-1-lesson-20
 title: Tách kim loại và việc sử dụng hợp kim
 images:
   - Alto Horno, Puerto de Sagunto, España, 2015-01-04, DD 91.JPG | Lò cao công nghiệp từng được sử dụng tại khu luyện kim Puerto de Sagunto.
+  - 13 Industry of Australia - Steelworks of BlueScope Steel Limited company in Port Kembla, Australia.jpg | Nhà máy thép ở Port Kembla, Úc
+  - Steel mill in Hamilton, Ontario 01.jpg | Nhà máy thép ở Hamilton, Canada
 videos:
   - YdvvxMT4G2Y | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
   - sO1V9cB1O9g | Bài giảng trên kênh VietJack Tiểu học & THCS.

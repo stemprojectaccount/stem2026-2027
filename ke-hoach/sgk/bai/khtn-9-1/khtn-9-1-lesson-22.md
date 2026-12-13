@@ -3,6 +3,8 @@ id: khtn-9-1-lesson-22
 title: Giới thiệu về hợp chất hữu cơ
 images:
   - Methane-2D-stereo.svg | Công thức cấu tạo mô hình methane gồm nguyên tử carbon liên kết với bốn nguyên tử hydrogen.
+  - Natural gas burning on a gas stove.jpg | Đốt khí tự nhiên trên bếp gas
+  - Natural Gas Pipelines.png | Hệ thống đường ống dẫn khí đốt
 videos:
   - hgdzD8tklOA | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
   - hEm6Tew46mA | Bài giảng trên kênh VietJack Tiểu học & THCS.

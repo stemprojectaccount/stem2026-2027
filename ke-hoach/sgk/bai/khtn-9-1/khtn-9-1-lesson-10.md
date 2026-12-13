@@ -3,6 +3,8 @@ id: khtn-9-1-lesson-10
 title: Kính lúp. Bài tập thấu kính
 images:
   - Mag glass request.jpg | Kính lúp làm hình cây bút quan sát qua mặt kính trông lớn hơn.
+  - Convex lens (magnifying glass) and upside-down image.jpg | Kính lúp là thấu kính hội tụ
+  - Dome magnifier (79623).jpg | Kính lúp vòm hỗ trợ người kém thị lực
 videos:
   - 3CGffHh-y7M | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
   - w0bVYiyMyog | Bài giảng trên kênh VietJack Tiểu học & THCS.

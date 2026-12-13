@@ -3,6 +3,8 @@ id: khtn-9-1-lesson-17
 title: Một số dạng năng lượng tái tạo
 images:
   - Windmills D1-D4 (Thornton Bank).jpg | Các turbine gió ngoài biển biến chuyển động của không khí thành chuyển động quay để phát điện.
+  - Solar Power Station at LaLaport Kadoma1.jpg | Trạm điện mặt trời ở Kadoma, Nhật Bản
+  - Photovoltaic power station in Vila Nova de Famalicão (1).jpg | Trạm điện mặt trời ở Bồ Đào Nha
 videos:
   - w4pK6406mfQ | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:

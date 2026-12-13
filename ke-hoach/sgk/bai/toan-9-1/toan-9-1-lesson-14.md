@@ -6,6 +6,8 @@ nguon: gemini
 timanh: circle arc chord math; geometry student studying
 images:
   - ArcIllustrateChordDimentions.png | Hình vẽ cung và dây của đường tròn
+  - Compass (drawing tool).jpg | Compa dùng để vẽ đường tròn
+  - Rotring S0214750 with Rapidograph 0.5 mm drawing 1.5–15 mm circles.jpg | Compa kỹ thuật vẽ đường tròn
 videos:
   - HEsth4s9Toc | Bài giảng cùng bài trên YouTube.
   - qxl2KQrAOgc | Bài giảng trên kênh VietJack Tiểu học & THCS.

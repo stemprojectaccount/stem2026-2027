@@ -3,6 +3,8 @@ id: khtn-7-2-lesson-38
 title: Thực hành: Quan sát, mô tả sự sinh trưởng và phát triển ở một số sinh vật
 images:
   - Monocot vs dicot crop Pengo.jpg | Hai cây mầm có hình dạng lá khác nhau. Khi theo dõi sinh trưởng, cần đánh dấu để đo đúng cùng một cây qua các ngày.
+  - Navy Bean Seed to Seedling Germination.jpg | Hạt đậu nảy mầm thành cây con
+  - Sequential Steps of Bean Seedling Germination.svg | Các bước nảy mầm của hạt đậu
 videos:
   - Ru21zlx93R0 | Tham khảo cách lập bảng theo dõi cây non và mô tả vòng đời động vật.
   - 1abUZO6LAr0 | Bài giảng trên kênh VietJack Tiểu học & THCS.

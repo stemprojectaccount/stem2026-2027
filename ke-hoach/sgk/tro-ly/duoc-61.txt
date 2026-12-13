@@ -1,0 +1,72 @@
+toan-7-2-lesson-23 | Graph of hyperbola.png | Đồ thị hàm tỉ lệ nghịch
+toan-7-2-lesson-23 | Graph of 1 over x.png | Đồ thị hàm số f(x) = 1/x
+toan-8-1-lesson-7 | Paper model of a cube.jpg | Mô hình khối lập phương bằng giấy
+toan-9-1-lesson-14 | Compass (drawing tool).jpg | Compa dùng để vẽ đường tròn
+toan-9-1-lesson-14 | Rotring S0214750 with Rapidograph 0.5 mm drawing 1.5–15 mm circles.jpg | Compa kỹ thuật vẽ đường tròn
+toan-9-2-lesson-21 | CRATHES CASTLE GARDEN The rectangular pond.JPG | Hồ nước hình chữ nhật trong vườn
+toan-9-2-lesson-21 | Forde Abbey, Rectangular Pond - geograph.org.uk - 2874766.jpg | Vườn có hồ nước hình chữ nhật
+van-8-2-item-024 | Sunrise over Benmore Range, New Zealand.jpg | Bình minh trên dãy núi ở New Zealand
+van-8-2-item-024 | Sunrise at viru bog.jpg | Bình minh trên đầm lầy Viru ở Estonia
+khtn-7-1-lesson-1 | Glass graduated cylinder-250ml 1.jpg | Ống đong thủy tinh 250 ml
+khtn-7-1-lesson-1 | Glass graduated cylinder-50ml.jpg | Ống đong thủy tinh 50 ml
+khtn-7-1-lesson-2 | Bohr atom model.svg | Mô hình nguyên tử Bohr
+khtn-7-1-lesson-2 | Atom Diagram.svg | Sơ đồ nguyên tử lithium
+khtn-7-1-lesson-3 | Gold Nugget.jpg | Cục vàng tự nhiên
+khtn-7-1-lesson-3 | GoldNuggetUSGOV.jpg | Cục vàng thô
+khtn-7-1-lesson-4 | Dmitri Mendeleev in 1904.jpg | Dmitri Mendeleev năm 1904
+khtn-7-1-lesson-4 | Dmitri Mendeleev in 1885.jpg | Dmitri Mendeleev năm 1885
+khtn-7-1-lesson-5 | Oxygen-Tank.svg | Bình chứa khí oxygen
+khtn-7-1-lesson-5 | Pin index medical oxygen cylinder valve P8160080.jpg | Van bình khí oxygen y tế
+khtn-7-1-lesson-6 | NaCl octahedra in crystal.svg | Cấu trúc tinh thể muối NaCl
+khtn-7-1-lesson-6 | Petri dish containing Sodium Chloride.jpg | Đĩa petri chứa muối NaCl
+khtn-7-1-lesson-7 | Ammonia-2D.svg | Công thức cấu tạo ammonia NH3
+khtn-7-1-lesson-7 | Ammonia-3D-balls-A.png | Mô hình phân tử NH3 dạng quả cầu
+khtn-7-1-lesson-8 | Motorcycle speedometer closeup.jpg | Đồng hồ tốc độ xe máy
+khtn-7-1-lesson-8 | Bike speedometer.jpg | Đồng hồ tốc độ xe đạp
+khtn-7-1-lesson-9 | Radar Gun.jpg | Súng radar đo tốc độ
+khtn-7-1-lesson-9 | Radar Gun Electronics.jpg | Bên trong súng đo tốc độ
+khtn-7-1-lesson-11 | Slovenia road sign III-75.svg | Biển báo giới hạn tốc độ ở Slovenia
+khtn-7-1-lesson-11 | Malaysia road sign RP1.svg | Biển báo dừng ở Malaysia
+khtn-7-1-lesson-12 | Diapason Wittner à branches carrées à 440 Hz.jpg | Âm thoa tần số 440 Hz
+khtn-7-1-lesson-12 | Tuning Fork 288 HZ.jpg | Âm thoa tần số 288 Hz
+khtn-7-1-lesson-13 | Guitar & Bass strings by Dunlop.jpg | Dây đàn guitar và bass
+khtn-7-1-lesson-13 | Locking strings on electric guitar closeup.jpg | Dây đàn guitar điện cận cảnh
+khtn-7-1-lesson-14 | Echo Canyon - Flickr - brewbooks.jpg | Hẻm núi Echo ở Mỹ
+khtn-7-1-lesson-15 | Courtyard of colorful paper lanterns and shadow patterns at Bulguksa temple Gyeongju South Korea.jpg | Bóng đổ từ đèn lồng ở Hàn Quốc
+khtn-7-1-lesson-15 | Green rice sheaves planted in a paddy field with long shadows at golden hour in Don Det Laos.jpg | Bóng đổ dài trên cánh đồng ở Lào
+khtn-7-1-lesson-16 | Walking reflection.jpg | Phản chiếu trên cát và nước
+khtn-7-1-lesson-16 | Bicycle reflections.jpg | Phản chiếu trên xe đạp ngày mưa
+khtn-7-1-lesson-17 | Bathroom Mirror (5441761428).jpg | Gương trong phòng tắm
+khtn-7-1-lesson-17 | Restaurant bathroom with two-way mirror.jpg | Gương hai chiều trong nhà vệ sinh
+khtn-7-1-lesson-18 | VFPt cylindrical magnet.svg | Từ trường của nam châm hình trụ
+khtn-7-1-lesson-18 | VFPt cylindrical magnets attracting.svg | Hai nam châm hình trụ hút nhau
+khtn-7-1-lesson-20 | Simple electromagnet2.gif | Nam châm điện đơn giản
+khtn-7-1-lesson-20 | Openstax college-physics 22.11 cylinder-electromagnet.jpg | Nam châm điện lõi sắt hình trụ
+khtn-7-1-lesson-21 | Ricardo Gomes de Mendonca au départ du 200 m Paris 2024.png | Vận động viên chạy nước rút 200 m
+khtn-7-2-lesson-22 | Green leaf natural.jpg | Lá cây xanh tự nhiên
+khtn-7-2-lesson-22 | Green leaf texture.jpg | Lá cây xanh phủ kín khung hình
+khtn-7-2-lesson-23 | Small greenhouse with grapevines escaping.jpg | Nhà kính nhỏ có cây nho
+khtn-7-2-lesson-23 | Greenhouse for strawberry.jpg | Nhà kính trồng dâu tây ở Nhật Bản
+khtn-7-2-lesson-24 | A single blue water lily in bloom.jpg | Hoa súng xanh đang nở
+khtn-7-2-lesson-24 | Aquascaping Plant Anubias Nana Petite in Hand.jpg | Cây thủy sinh Anubias Nana Petite
+khtn-7-2-lesson-25 | Yeast fermentation.jpg | Men lên men đường sucrose
+khtn-7-2-lesson-25 | Rising bubbles from yeast fermentation.jpg | Bọt khí CO2 khi men lên men
+khtn-7-2-lesson-26 | Rice storage.jpg | Kho chứa lúa gạo ở Ấn Độ
+khtn-7-2-lesson-26 | Kota-Belud-District Sabah Rice-storage-01.jpg | Kho chứa lúa gạo ở Malaysia
+khtn-7-2-lesson-27 | Maize seed germination.jpg | Hạt ngô đang nảy mầm
+khtn-7-2-lesson-27 | Germinating seeds.jpg | Các hạt giống đang nảy mầm
+khtn-7-2-lesson-28 | Fish gill respiration.jpg | Cá hô hấp bằng mang
+khtn-7-2-lesson-28 | Fish gill structure.jpg | Cấu tạo mang của cá
+khtn-7-2-lesson-29 | Singapore Drinking-water-station-in-The-Gardens-01.jpg | Trạm nước uống ở Singapore
+khtn-7-2-lesson-29 | Red Fox drinking from a lake in Gennevilliers, France.jpg | Cáo đỏ uống nước từ hồ ở Pháp
+khtn-7-2-lesson-31 | Cow on Pupers.jpg | Bò Highland trên đồi ở Anh
+khtn-7-2-lesson-31 | Cow (Fleckvieh breed) Oeschinensee Slaunger 2009-07-07.jpg | Bò giống Fleckvieh ở Thụy Sĩ
+khtn-7-2-lesson-32 | Helical Protoxylem of Celery.png | Mạch gỗ xoắn của cây cần tây
+khtn-7-2-lesson-32 | Vein skeleton of a leaf (de-ghosted).jpg | Bộ khung gân của một chiếc lá
+khtn-7-2-lesson-33 | Venus Flytrap showing trigger hairs.jpg | Cây bắt ruồi có lông cảm ứng
+khtn-7-2-lesson-33 | Venus Flytrap Dionaea muscipula (26455092815).jpg | Cây bắt ruồi Dionaea muscipula
+khtn-7-2-lesson-34 | Gyedong-gil street with climbing plants at golden hour in Seoul South Korea.jpg | Cây leo phủ mặt tiền ở Hàn Quốc
+khtn-7-2-lesson-35 | Gravitropism in Roots.gif | Rễ cây hướng trọng lực
+khtn-7-2-lesson-35 | Gravitropism in Shoots.gif | Thân cây hướng trọng lực
+khtn-7-2-lesson-36 | Metamorphosis of beetle and butterfly.jpg | Biến thái của bướm và bọ rùa
+khtn-7-2-lesson-36 | Metamorphosis of butterfly (PSF).png | Các giai đoạn biến thái của bướm

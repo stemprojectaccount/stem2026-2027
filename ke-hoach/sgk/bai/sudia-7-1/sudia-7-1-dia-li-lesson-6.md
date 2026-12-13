@@ -5,6 +5,8 @@ nguon: gemini
 timanh: Asia population density; Asian cultural diversity
 images:
   - Population density map of the world.svg | Bản đồ mật độ dân số thế giới
+  - Crowd Tokyo.jpg | Đông đúc ở trung tâm Tokyo, Nhật Bản
+  - Crowd @ Tokyo Dome City (9116451888).jpg | Đám đông tại Tokyo Dome City, Nhật Bản
 videos:
   - 69bEiU_hA_w | Bài giảng cùng bài trên YouTube.
   - 9AT9QbIG23M | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

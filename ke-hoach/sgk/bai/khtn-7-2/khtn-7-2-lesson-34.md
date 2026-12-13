@@ -3,6 +3,7 @@ id: khtn-7-2-lesson-34
 title: Vận dụng hiện tượng cảm ứng ở sinh vật vào thực tiễn
 images:
   - Vine.jpg | Tua cuốn của cây leo có thể cuộn quanh vật đỡ khi tiếp xúc, giúp thân cây bám lên cao.
+  - Gyedong-gil street with climbing plants at golden hour in Seoul South Korea.jpg | Cây leo phủ mặt tiền ở Hàn Quốc
 videos:
   - SF2JlgwpV2o | Liên hệ các phản ứng của cây và tập tính động vật với việc trồng trọt, chăm sóc vật nuôi.
 sources:

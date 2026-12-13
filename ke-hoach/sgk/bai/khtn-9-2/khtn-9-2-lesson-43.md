@@ -3,6 +3,8 @@ id: khtn-9-2-lesson-43
 title: Nguyên phân và giảm phân
 images:
   - Meiosis Overview new.svg | Sơ đồ giảm phân thể hiện một tế bào trải qua hai lần phân chia tạo bốn tế bào có bộ NST giảm đi.
+  - Mitosis in a longitudinal section of an onion root tip (Allium cepa).jpg | Nguyên phân trong lát cắt dọc chóp rễ hành
+  - Onion Root Tip Cells Mitosis.jpg | Tế bào chóp rễ hành dưới kính hiển vi
 videos:
   - M8vlMQ3X23A | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
   - QSGGUw8yy1A | Bài giảng trên kênh VietJack Tiểu học & THCS.

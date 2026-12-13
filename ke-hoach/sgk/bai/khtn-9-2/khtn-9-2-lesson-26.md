@@ -3,6 +3,8 @@ id: khtn-9-2-lesson-26
 title: Ethylic alcohol
 images:
   - Ethyl alcohol usp grade.jpg | Chai hóa chất ethylic alcohol có nhãn nhận dạng và cảnh báo sử dụng.
+  - Alcohol burner1.jpg | Đèn cồn thủy tinh đang cháy
+  - Alcohol-burner flame.jpg | Ngọn lửa của đèn cồn
 videos:
   - htgT71Ryu9k | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
   - OQRVerxJ6l0 | Bài giảng trên kênh VietJack Tiểu học & THCS.

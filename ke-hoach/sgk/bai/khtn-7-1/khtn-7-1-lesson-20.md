@@ -3,6 +3,7 @@ id: khtn-7-1-lesson-20
 title: Chế tạo nam châm điện đơn giản
 images:
   - Electromagnet-with-9V-battery.jpg | Mô hình nam châm điện có dây quấn quanh lõi sắt và các vật nhỏ bị hút ở đầu lõi khi có dòng điện.
+  - Openstax college-physics 22.11 cylinder-electromagnet.jpg | Nam châm điện lõi sắt hình trụ
 videos:
   - E5zVSaSArIg | Quan sát cấu tạo và cách kiểm tra tác dụng từ của nam châm điện.
   - jnQqkp6RHCI | Bài giảng trên kênh VietJack Tiểu học & THCS.

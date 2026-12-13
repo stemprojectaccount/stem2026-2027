@@ -3,6 +3,8 @@ id: toan-7-2-lesson-23
 title: Đại lượng tỉ lệ nghịch
 images:
   - Neprima umernost.svg | Đường màu cam ứng với tích xy bằng 2. Khi x tăng từ 1 lên 2 thì y giảm từ 2 xuống 1.
+  - Graph of hyperbola.png | Đồ thị hàm tỉ lệ nghịch
+  - Graph of 1 over x.png | Đồ thị hàm số f(x) = 1/x
 videos:
   - 1CIjUjd6w-g | Nhận biết đại lượng tỉ lệ nghịch bằng cách kiểm tra tích của từng cặp giá trị.
   - sUkcC-AA9s0 | Bài giảng trên kênh VietJack Tiểu học & THCS.

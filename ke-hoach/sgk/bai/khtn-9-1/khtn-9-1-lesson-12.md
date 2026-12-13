@@ -3,6 +3,8 @@ id: khtn-9-1-lesson-12
 title: Đoạn mạch nối tiếp, song song
 images:
   - Series circuit.svg | Sơ đồ mạch nối tiếp minh họa các phần tử cùng nằm trên một nhánh kín.
+  - Adliswil christmas lights 2 20211213.jpg | Dãy đèn trang trí ở Thụy Sĩ
+  - Viborg Christmas street illumination 2010-11-30.jpg | Đèn trang trí phố ở Đan Mạch
 videos:
   - aH1wBQuztXQ | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
   - mQvfrsgQ0jE | Bài giảng trên kênh VietJack Tiểu học & THCS.

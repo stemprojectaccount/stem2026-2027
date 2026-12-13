@@ -3,6 +3,8 @@ id: khtn-9-1-lesson-19
 title: Dãy hoạt động hoá học
 images:
   - Rust Bolt.JPG | Bu lông sắt thép bị gỉ ở phần tiếp xúc với môi trường.
+  - Zinc and copper sulfate.JPG | Kẽm tác dụng với dung dịch đồng sunfat
+  - Brass.jpg | Hợp kim đồng thau gồm kẽm và đồng
 videos:
   - qE2AY75L83k | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
   - Trq879pu8Mw | Bài giảng trên kênh VietJack Tiểu học & THCS.

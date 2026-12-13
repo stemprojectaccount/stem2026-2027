@@ -3,6 +3,8 @@ id: khtn-9-1-lesson-16
 title: Vòng năng lượng trên Trái Đất. Năng lượng hoá thạch
 images:
   - Bituminous Coal.JPG | Mẫu than đá đen, một nguồn nhiên liệu hóa thạch.
+  - Anacortes Refinery 31911.JPG | Nhà máy lọc dầu ở Anacortes, Mỹ
+  - Altona oil refinery 2.jpg | Nhà máy lọc dầu ở Altona, Úc
 videos:
   - dvIXx3sh3X8 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:

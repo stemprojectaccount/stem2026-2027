@@ -3,6 +3,8 @@ id: khtn-7-1-lesson-2
 title: Nguyên tử
 images:
   - Helium atom QM.svg | Mô hình nguyên tử helium với vùng electron bao quanh và hạt nhân được phóng to để thấy các hạt bên trong.
+  - Bohr atom model.svg | Mô hình nguyên tử Bohr
+  - Atom Diagram.svg | Sơ đồ nguyên tử lithium
 videos:
   - gU1Rp1WmybQ | Luyện cách xác định số hạt trong nguyên tử qua bài tập có hướng dẫn.
   - x-4Wwew8zlI | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

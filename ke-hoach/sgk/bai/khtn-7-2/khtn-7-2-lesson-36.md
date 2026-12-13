@@ -3,6 +3,8 @@ id: khtn-7-2-lesson-36
 title: Khái quát về sinh trưởng và phát triển ở sinh vật
 images:
   - Dragonfly metamorphosis.jpg | Chuồn chuồn trưởng thành đang thoát khỏi lớp vỏ cũ của ấu trùng, một biến đổi về hình thái trong vòng đời.
+  - Metamorphosis of beetle and butterfly.jpg | Biến thái của bướm và bọ rùa
+  - Metamorphosis of butterfly (PSF).png | Các giai đoạn biến thái của bướm
 videos:
   - KErPFNAVBsg | So sánh dấu hiệu sinh trưởng với các thay đổi về hình thái và chức năng trong phát triển.
   - SBq2ZqEKK6s | Bài giảng trên kênh VietJack Tiểu học & THCS.

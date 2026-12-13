@@ -3,6 +3,8 @@ id: khtn-9-2-lesson-49
 title: Khái niệm tiến hoá và các hình thức chọn lọc
 images:
   - Brassica oleracea0.jpg | Cây cải Brassica oleracea, loài có nhiều dạng giống được con người chọn tạo.
+  - Dog morphological variation.png | Sự đa dạng hình thái của chó nhà
+  - Mixed-breed dogs in Serles.jpg | Chó lai ở Serles gần Innsbruck, Áo
 videos:
   - PVsOAypM584 | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
   - kdfPh8Du_L8 | Bài giảng trên kênh VietJack Tiểu học & THCS.

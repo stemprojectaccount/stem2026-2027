@@ -3,6 +3,8 @@ id: khtn-9-1-lesson-2
 title: Động năng. Thế năng
 images:
   - Wooden roller coaster txgi.jpg | Tàu lượn có độ cao và tốc độ khác nhau trên đường ray nên động năng và thế năng thay đổi.
+  - Simple gravity pendulum-tr.svg | Sơ đồ con lắc đơn lý tưởng
+  - Pendulum (Chase Bohannon).jpg | Con lắc ở Berea, Kentucky, Mỹ
 videos:
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/khoa-hoc-tu-nhien-9-939997871.939997871

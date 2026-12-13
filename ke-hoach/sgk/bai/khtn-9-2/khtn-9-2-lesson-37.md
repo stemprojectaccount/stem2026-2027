@@ -3,6 +3,8 @@ id: khtn-9-2-lesson-37
 title: Các quy luật di truyền của Mendel
 images:
   - Punnett Square (Green Dominant).svg | Bảng tổ hợp giao tử minh họa phép lai Gg với gg, cho hai kiểu gene ở đời con.
+  - Fabaceae flower.jpg | Hoa thuộc họ Đậu (Fabaceae)
+  - Fabaceae plant.jpg | Cây thuộc họ Đậu (Fabaceae)
 videos:
   - GJQE50Oxkiw | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
   - yaeSvElLOMk | Bài giảng trên kênh VietJack Tiểu học & THCS.

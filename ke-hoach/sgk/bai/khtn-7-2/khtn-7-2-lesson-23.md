@@ -3,6 +3,8 @@ id: khtn-7-2-lesson-23
 title: Một số yếu tố ảnh hưởng đến quang hợp
 images:
   - Tsuga canadensis2.jpg | Tán cây cao che một phần ánh sáng khiến cây ở tầng dưới nhận được lượng ánh sáng khác với cây ngoài khoảng trống.
+  - Small greenhouse with grapevines escaping.jpg | Nhà kính nhỏ có cây nho
+  - Greenhouse for strawberry.jpg | Nhà kính trồng dâu tây ở Nhật Bản
 videos:
   - 3X7GiS8EwR4 | Đối chiếu tác động của ánh sáng, nước, nhiệt độ và carbon dioxide tới quang hợp.
   - PmeFI5TDqrg | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

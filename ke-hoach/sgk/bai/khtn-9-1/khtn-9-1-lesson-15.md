@@ -3,6 +3,8 @@ id: khtn-9-1-lesson-15
 title: Tác dụng của dòng điện xoay chiều
 images:
   - Types of current.svg | Đồ thị minh họa dòng điện một chiều và dòng xoay chiều có giá trị đổi dấu theo thời gian.
+  - Transformer3d col3.svg | Sơ đồ máy biến áp một pha lý tưởng
+  - Transformer-07 hg.jpg | Hình ảnh một máy biến áp điện
 videos:
   - W_witOjaG2E | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:

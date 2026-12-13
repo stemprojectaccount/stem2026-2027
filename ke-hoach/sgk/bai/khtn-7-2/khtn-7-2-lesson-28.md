@@ -3,6 +3,8 @@ id: khtn-7-2-lesson-28
 title: Trao đổi khí ở sinh vật
 images:
   - Tomato leaf stomate 1-color.jpg | Khí khổng trên lá cà chua nhìn dưới kính hiển vi. Khe ở giữa hai tế bào là đường khí đi qua.
+  - Fish gill respiration.jpg | Cá hô hấp bằng mang
+  - Fish gill structure.jpg | Cấu tạo mang của cá
 videos:
   - wgEpMxem0HM | So sánh đường đi của khí qua lá cây với đường đi của khí trong hệ hô hấp người.
   - ert-ca0t_aA | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

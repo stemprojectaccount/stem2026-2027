@@ -3,6 +3,8 @@ id: khtn-9-2-lesson-44
 title: Nhiễm sắc thể giới tính và cơ chế xác định giới tính
 images:
   - Mice X Y chromosomes.jpg | Ảnh đánh dấu NST X và Y trong tế bào chuột XY và hai NST X trong tế bào chuột XX.
+  - Calico cat, - Assisi, Italy.jpg | Mèo calico tam thể ở Assisi, Ý
+  - Calico Cat On A Cat House.jpg | Mèo calico trên nhà mèo
 videos:
   - YIri-V9advs | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
   - e3KfSys7AdI | Bài giảng trên kênh VietJack Tiểu học & THCS.

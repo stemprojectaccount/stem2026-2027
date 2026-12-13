@@ -3,6 +3,7 @@ id: khtn-7-1-lesson-14
 title: Phản xạ âm, chống ô nhiễm tiếng ồn
 images:
   - TullamarineFwy.jpg | Công trình chắn tiếng ồn bao quanh một đoạn đường giúp giảm âm từ xe cộ truyền tới khu vực lân cận.
+  - Echo Canyon - Flickr - brewbooks.jpg | Hẻm núi Echo ở Mỹ
 videos:
   - 6pfpiNqweOs | Phân tích đường truyền của âm phản xạ và cách giảm tiếng ồn trong đời sống.
   - 3Izlr3FXiT0 | Bài giảng trên kênh VietJack Tiểu học & THCS.

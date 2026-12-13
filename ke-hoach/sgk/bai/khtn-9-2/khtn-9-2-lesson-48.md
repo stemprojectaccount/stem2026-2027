@@ -3,6 +3,8 @@ id: khtn-9-2-lesson-48
 title: Ứng dụng công nghệ di truyền vào đời sống
 images:
   - Insulin struct.png | Mô hình cấu trúc insulin, một protein được sản xuất bằng công nghệ di truyền trong công nghiệp dược phẩm.
+  - OGMs en EEUU.svg | Sản xuất cây GMO tại Hoa Kỳ
+  - Hybrid corn Yellow Springs, Ohio.jpg | Ngô lai ở Yellow Springs, Ohio, Hoa Kỳ
 videos:
   - JH6paChstHc | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
   - 36bmSFb5fOE | Bài giảng trên kênh VietJack Tiểu học & THCS.

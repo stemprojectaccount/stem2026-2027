@@ -3,6 +3,8 @@ id: khtn-9-1-lesson-9
 title: Thực hành đo tiêu cự của thấu kính hội tụ
 images:
   - Focal-length.svg | Sơ đồ đầu tiên biểu diễn các tia song song hội tụ tại tiêu điểm của thấu kính hội tụ.
+  - Banc optique - exemple de montage 02.jpg | Băng quang học lắp đặt thí nghiệm
+  - Optical Bench educational Kit - Cuesta College.jpg | Bộ băng quang học dùng trong phòng thí nghiệm
 videos:
   - xgYu-p6lBmA | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:

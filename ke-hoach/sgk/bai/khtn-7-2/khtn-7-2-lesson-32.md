@@ -3,6 +3,8 @@ id: khtn-7-2-lesson-32
 title: Thực hành: Chứng minh thân vận chuyển nước và lá thoát hơi nước
 images:
   - Transpiration Overview.svg | Sơ đồ đường nước từ rễ qua thân đến lá và thoát ra môi trường dưới dạng hơi.
+  - Helical Protoxylem of Celery.png | Mạch gỗ xoắn của cây cần tây
+  - Vein skeleton of a leaf (de-ghosted).jpg | Bộ khung gân của một chiếc lá
 videos:
   - z13rcdMQq-Y | Xem cách bố trí hai thí nghiệm để phân biệt nước đi trong thân và nước thoát qua lá.
 sources:

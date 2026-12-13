@@ -3,6 +3,8 @@ id: khtn-9-2-lesson-25
 title: Nguồn nhiên liệu
 images:
   - Petroleum sample.jpg | Hai mẫu dầu mỏ thô trong lọ và cốc thủy tinh.
+  - Shell petrol pump 1952.jpg | Cây xăng cổ năm 1952
+  - Texaco petrol pump 1925.jpg | Cây xăng Texaco cổ năm 1925
 videos:
   - 0Ea0dV4us5Y | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
   - ziljRrHcN4s | Bài giảng trên kênh VietJack Tiểu học & THCS.

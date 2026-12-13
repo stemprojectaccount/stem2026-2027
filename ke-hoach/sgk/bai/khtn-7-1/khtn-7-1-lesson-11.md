@@ -3,6 +3,8 @@ id: khtn-7-1-lesson-11
 title: Thảo luận về ảnh hưởng của tốc độ trong an toàn giao thông
 images:
   - Expwy Spdlmt CHN.jpg | Ví dụ biển giới hạn tốc độ theo loại xe ở Trung Quốc. Các số trong ảnh chỉ dùng để luyện đọc biển tại nơi chụp.
+  - Slovenia road sign III-75.svg | Biển báo giới hạn tốc độ ở Slovenia
+  - Malaysia road sign RP1.svg | Biển báo dừng ở Malaysia
 videos:
   - FFI-SVfXvNQ | Theo dõi cách dùng số liệu về tốc độ để thảo luận tình huống giao thông.
   - 8PEyV7IMgAQ | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

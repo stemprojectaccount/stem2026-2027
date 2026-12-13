@@ -3,6 +3,8 @@ id: khtn-9-2-lesson-51
 title: Sự phát sinh và phát triển sự sống trên Trái Đất
 images:
   - Fossil Diversity.png | Nhiều mẫu hóa thạch sinh vật cung cấp bằng chứng về sự sống ở các thời kì địa chất khác nhau.
+  - Ammonite fossil 3.jpg | Hóa thạch Ammonite tại Bảo tàng Lịch sử Tự nhiên, London
+  - A 160 million years old Jurassic Ammonite fossil displayed at Philippine National Museum.jpg | Hóa thạch Ammonite kỷ Jura, 160 triệu năm tuổi
 videos:
   - aStmgAe3jKA | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
   - AA5yw_D793E | Bài giảng trên kênh VietJack Tiểu học & THCS.

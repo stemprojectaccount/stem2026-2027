@@ -3,6 +3,8 @@ id: khtn-9-2-lesson-36
 title: Khái quát về di truyền học
 images:
   - Gregor Mendel 2.jpg | Gregor Mendel, nhà nghiên cứu đặt nền tảng cho di truyền học qua các thí nghiệm trên cây đậu Hà Lan.
+  - Doperwt rijserwt peulen Pisum sativum.jpg | Đậu Hà Lan xanh trong vỏ quả
+  - Pisum sativum seedling (8755683513).jpg | Cây con của đậu Hà Lan
 videos:
   - 5OIl0yUFG9E | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
   - 4d0K_PhGAVI | Bài giảng trên kênh VietJack Tiểu học & THCS.

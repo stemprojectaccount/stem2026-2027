@@ -3,6 +3,8 @@ id: khtn-9-1-lesson-23
 title: Alkane
 images:
   - Methane-2D-stereo.svg | Công thức cấu tạo không gian của methane với bốn liên kết C–H.
+  - A liquefied petroleum gas (LPG) cylinder.jpg | Bình gas hóa lỏng LPG
+  - LPG cylinders.JPG | Hai bình gas LPG 45 kg ở New Zealand
 videos:
   - 1J3NBSUKafM | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
   - thDcSdqDd38 | Bài giảng trên kênh VietJack Tiểu học & THCS.

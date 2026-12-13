@@ -3,6 +3,7 @@ id: toan-8-1-lesson-7
 title: Lập phương của một tổng. Lập phương của một hiệu
 images:
   - Binomial expansion visualisation.svg | Nhìn hàng thứ ba của hình. Khối cạnh a + b tách thành hai khối lập phương và hai nhóm, mỗi nhóm ba khối hộp chữ nhật.
+  - Paper model of a cube.jpg | Mô hình khối lập phương bằng giấy
 videos:
   - 5h41njOqy78 | Luyện bài tập về lập phương của một tổng và lập phương của một hiệu.
   - YZGl4Uft5XA | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

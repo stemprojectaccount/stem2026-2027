@@ -3,6 +3,8 @@ id: khtn-9-2-lesson-41
 title: Đột biến gene
 images:
   - Point mutations-en.png | Sơ đồ minh họa các dạng thay thế base và ảnh hưởng có thể có đối với mã di truyền.
+  - Albino Alligator 2008.jpg | Cá sấu Mỹ (Alligator mississippiensis) bạch tạng
+  - Albino Burmese python at Pata Zoo 2023.jpg | Trăn Miến Điện bạch tạng đang nghỉ trong chậu
 videos:
   - b7oI1qgkPoY | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:

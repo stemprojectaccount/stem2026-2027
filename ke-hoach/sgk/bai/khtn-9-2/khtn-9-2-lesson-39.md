@@ -3,6 +3,8 @@ id: khtn-9-2-lesson-39
 title: Tái bản DNA và phiên mã tạo RNA
 images:
   - DNA replication split.svg | Sơ đồ phân tử DNA tách hai mạch và tổng hợp mạch bổ sung tạo hai DNA con.
+  - DNA double helix horizontal.png | Chuỗi xoắn kép DNA nằm ngang
+  - DNA Double Helix by NHGRI.jpg | Mô hình chuỗi xoắn kép DNA
 videos:
   - 2y5uo1JdmUU | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:

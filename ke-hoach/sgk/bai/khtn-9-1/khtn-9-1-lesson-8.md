@@ -3,6 +3,8 @@ id: khtn-9-1-lesson-8
 title: Thấu kính
 images:
   - Focal-length.svg | Hai sơ đồ trên minh họa chùm tia song song qua thấu kính hội tụ và thấu kính phân kì.
+  - Large convex lens.jpg | Thấu kính hội tụ dạng lồi
+  - Concavo-convex ie Meniscus lens section.jpg | Mặt cắt thấu kính dạng lưỡi liềm
 videos:
   - 4lw_vOTuXr0 | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
   - T3xqLncL3fo | Bài giảng trên kênh VietJack Tiểu học & THCS.

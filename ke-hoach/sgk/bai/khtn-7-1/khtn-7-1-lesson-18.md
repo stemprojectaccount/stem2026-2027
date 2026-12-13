@@ -3,6 +3,8 @@ id: khtn-7-1-lesson-18
 title: Nam châm
 images:
   - Magnetite sample with neodymium magnet.jpg | Mẫu khoáng vật magnetite bị nam châm hút và treo bên dưới nam châm.
+  - VFPt cylindrical magnet.svg | Từ trường của nam châm hình trụ
+  - VFPt cylindrical magnets attracting.svg | Hai nam châm hình trụ hút nhau
 videos:
   - FMaWRaCtyWA | Quan sát sự tương tác giữa hai cực của nam châm trong các cách đặt khác nhau.
   - UQDcvex_OMc | Bài giảng trên kênh VietJack Tiểu học & THCS.

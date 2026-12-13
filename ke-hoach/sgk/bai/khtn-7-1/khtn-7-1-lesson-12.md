@@ -3,6 +3,8 @@ id: khtn-7-1-lesson-12
 title: Sóng âm
 images:
   - Thoth08BigasDrumEvansChalmette.jpg | Khi được gõ, mặt trống dao động và làm lớp không khí sát nó dao động theo.
+  - Diapason Wittner à branches carrées à 440 Hz.jpg | Âm thoa tần số 440 Hz
+  - Tuning Fork 288 HZ.jpg | Âm thoa tần số 288 Hz
 videos:
   - sFh328nbB-Y | Tìm hiểu cách dao động của nguồn âm lan truyền trong môi trường.
   - IQTZR1nvJCc | Bài giảng trên kênh VietJack Tiểu học & THCS.

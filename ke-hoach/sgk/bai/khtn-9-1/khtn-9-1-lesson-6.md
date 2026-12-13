@@ -3,6 +3,7 @@ id: khtn-9-1-lesson-6
 title: Phản xạ toàn phần
 images:
   - Total internal reflection by fluorescence.jpg | Chùm sáng phản xạ nhiều lần bên trong khối trong suốt.
+  - Optical fiber types-ar.svg | Các loại sợi quang học
 videos:
   - nbV4ceBckoU | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
   - jXbW1Ungx5s | Bài giảng trên kênh VietJack Tiểu học & THCS.

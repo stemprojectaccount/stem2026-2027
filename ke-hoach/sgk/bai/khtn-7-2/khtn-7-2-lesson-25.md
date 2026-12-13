@@ -3,6 +3,8 @@ id: khtn-7-2-lesson-25
 title: Hô hấp tế bào
 images:
   - Animal mitochondrion diagram en.svg | Mô hình ti thể trong tế bào động vật. Nhiều giai đoạn của hô hấp tế bào sử dụng oxygen diễn ra tại đây.
+  - Yeast fermentation.jpg | Men lên men đường sucrose
+  - Rising bubbles from yeast fermentation.jpg | Bọt khí CO2 khi men lên men
 videos:
   - ixn3JLwvfgY | Theo dõi sơ đồ hô hấp tế bào và so sánh quá trình này với quang hợp.
   - oXa87DeqF_E | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

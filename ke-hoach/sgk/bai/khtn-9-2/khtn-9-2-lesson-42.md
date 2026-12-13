@@ -3,6 +3,8 @@ id: khtn-9-2-lesson-42
 title: Nhiễm sắc thể và bộ nhiễm sắc thể
 images:
   - NHGRI human male karyotype.png | Bộ nhiễm sắc thể người được xếp theo từng cặp để quan sát số lượng và hình thái.
+  - Chromosome.svg | Sơ đồ cấu tạo của nhiễm sắc thể
+  - Chromosome Terminology.png | Thuật ngữ về nhiễm sắc thể và cặp tương đồng
 videos:
   - vcmlYc7Clbg | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
   - DRgk1pKoHbY | Bài giảng trên kênh VietJack Tiểu học & THCS.

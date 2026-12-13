@@ -3,6 +3,8 @@ id: khtn-8-2-lesson-46
 title: Cân bằng tự nhiên
 images:
   - Trophic Cascade (Top-Down).svg | Hai mô hình minh họa sự thay đổi số lượng động vật và thực vật khi thiếu loài ăn thịt ở đầu chuỗi.
+  - Marine food web example.png | Lưới thức ăn trong môi trường biển
+  - FoodWeb.svg | Lưới thức ăn nước ngọt và trên cạn
 videos:
   - dvblSJoYjIY | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
   - qW2a8kVWa40 | Bài giảng trên kênh VietJack Tiểu học & THCS.

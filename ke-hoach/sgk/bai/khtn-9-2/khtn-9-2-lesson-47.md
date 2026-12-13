@@ -3,6 +3,8 @@ id: khtn-9-2-lesson-47
 title: Di truyền học với con người
 images:
   - Geneticcounseling.jpg | Cuộc trao đổi với chuyên gia tư vấn di truyền để tìm hiểu thông tin và các lựa chọn chăm sóc.
+  - Genealogical pedigree (family-tree) of the Kutlehar family, Punjab, revised pedigree-table (1940).jpg | Sơ đồ phả hệ dòng họ Kutlehar, Punjab
+  - Genealogical pedigree (family-tree) of the Guler family, Punjab, revised pedigree-table (1940).jpg | Sơ đồ phả hệ dòng họ Guler, Punjab
 videos:
   - xYjeVrZpZz4 | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
   - Qm3ctTFYhbs | Bài giảng trên kênh VietJack Tiểu học & THCS.

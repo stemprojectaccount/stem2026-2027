@@ -3,6 +3,8 @@ id: khtn-9-2-lesson-46
 title: Đột biến nhiễm sắc thể
 images:
   - Down Syndrome Karyotype.png | Ảnh bộ nhiễm sắc thể minh họa trường hợp có ba NST số 21.
+  - Polyploid wheat origins.svg | Nguồn gốc lúa mì đa bội qua lai nhiều lần
+  - Karyotype of Strawberry (Fragaria virginiana ssp glauca).png | Bộ nhiễm sắc thể của dâu tây đa bội
 videos:
   - 5tLsOkd9Zjs | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
   - 9wjGWC8mEqw | Bài giảng trên kênh VietJack Tiểu học & THCS.

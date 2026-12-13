@@ -3,6 +3,8 @@ id: khtn-7-1-lesson-16
 title: Sự phản xạ ánh sáng
 images:
   - Mount Hood reflected in Mirror Lake, Oregon.jpg | Ánh sáng từ núi Hood phản xạ trên mặt hồ phẳng lặng, tạo ảnh ngọn núi trên mặt nước.
+  - Walking reflection.jpg | Phản chiếu trên cát và nước
+  - Bicycle reflections.jpg | Phản chiếu trên xe đạp ngày mưa
 videos:
   - FBIPcnLpxaY | Xem phần đầu để nhận biết tia tới, tia phản xạ và pháp tuyến.
   - MblNCkTHn8I | Xem phần tiếp theo về sự phản xạ ánh sáng.

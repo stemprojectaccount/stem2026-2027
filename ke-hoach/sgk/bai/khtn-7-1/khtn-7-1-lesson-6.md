@@ -3,6 +3,8 @@ id: khtn-7-1-lesson-6
 title: Giới thiệu về liên kết hoá học
 images:
   - NaF.gif | Sơ đồ sodium nhường một electron cho fluorine, tạo thành hai ion trái dấu.
+  - NaCl octahedra in crystal.svg | Cấu trúc tinh thể muối NaCl
+  - Petri dish containing Sodium Chloride.jpg | Đĩa petri chứa muối NaCl
 videos:
   - M5OQ7Wqia-c | Theo dõi electron lớp ngoài cùng để phân biệt sự tạo thành liên kết ion và liên kết cộng hoá trị.
   - Y3fmBKmmSB4 | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

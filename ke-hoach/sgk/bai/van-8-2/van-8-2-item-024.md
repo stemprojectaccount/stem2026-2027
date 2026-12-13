@@ -5,6 +5,8 @@ nguon: gemini
 timanh: free verse poem; student writing paragraph
 images:
   - Smiling Student Working on Assignments at Desk.jpg | Học sinh vui vẻ làm bài tập
+  - Sunrise over Benmore Range, New Zealand.jpg | Bình minh trên dãy núi ở New Zealand
+  - Sunrise at viru bog.jpg | Bình minh trên đầm lầy Viru ở Estonia
 videos:
   - tgMr99w7kTw | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - CJL1CHYHAT8 | Bài giảng trên kênh VietJack Tiểu học & THCS.

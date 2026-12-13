@@ -3,6 +3,8 @@ id: khtn-7-2-lesson-22
 title: Quang hợp ở thực vật
 images:
   - Photosynthesis en.svg | Cây nhận ánh sáng, lấy nước và carbon dioxide để tạo chất hữu cơ và giải phóng oxygen.
+  - Green leaf natural.jpg | Lá cây xanh tự nhiên
+  - Green leaf texture.jpg | Lá cây xanh phủ kín khung hình
 videos:
   - Hv6pOcDYIDw | Đối chiếu các mũi tên trên sơ đồ quang hợp với cấu tạo của lá cây.
   - tBGhHeCe0Yc | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

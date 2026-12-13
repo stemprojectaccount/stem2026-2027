@@ -3,6 +3,8 @@ id: khtn-7-2-lesson-24
 title: Thực hành: Chứng minh quang hợp ở cây xanh
 images:
   - Elodea canadensis.jpeg | Cây rong Elodea có lá chìm trong nước, thuận lợi cho việc quan sát bọt khí thoát ra khi cây được chiếu sáng.
+  - A single blue water lily in bloom.jpg | Hoa súng xanh đang nở
+  - Aquascaping Plant Anubias Nana Petite in Hand.jpg | Cây thủy sinh Anubias Nana Petite
 videos:
   - G8cpQQYc5GY | So sánh bố trí và kết quả của hai thí nghiệm tìm sản phẩm quang hợp.
   - uraTOBjQFBQ | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

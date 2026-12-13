@@ -3,6 +3,8 @@ id: khtn-9-2-lesson-27
 title: Acetic acid
 images:
   - Acetic-acid-2D-skeletal.svg | Công thức khung acetic acid cho thấy cấu trúc có nhóm carboxyl.
+  - Vinegar Acetic Acid CH3COOH.png | Công thức axit axetic có trong giấm
+  - Synthetic vinegar bottles.jpg | Các chai giấm tổng hợp
 videos:
   - 3ZLn3K9oK0o | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
   - bBNUVqXdI90 | Bài giảng trên kênh VietJack Tiểu học & THCS.

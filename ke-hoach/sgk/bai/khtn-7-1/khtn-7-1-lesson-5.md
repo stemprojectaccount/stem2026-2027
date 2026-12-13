@@ -3,6 +3,8 @@ id: khtn-7-1-lesson-5
 title: Phân tử – Đơn chất – Hợp chất
 images:
   - H2O 2D labelled.svg | Mô hình một phân tử nước gồm hai nguyên tử hydrogen liên kết với một nguyên tử oxygen.
+  - Oxygen-Tank.svg | Bình chứa khí oxygen
+  - Pin index medical oxygen cylinder valve P8160080.jpg | Van bình khí oxygen y tế
 videos:
   - IOQgMoGtWPI | Quan sát mô hình hạt và tập phân biệt đơn chất với hợp chất.
   - TEVi1C_y_qo | Bài giảng trên kênh VietJack Tiểu học & THCS.

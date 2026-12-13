@@ -3,6 +3,8 @@ id: khtn-9-2-lesson-38
 title: Nucleic acid và gene
 images:
   - DNA Structure+Key+Labelled.pn NoBB.png | Mô hình DNA dạng xoắn kép và các thành phần nucleotide trong cấu trúc phân tử.
+  - DNA Model Crick-Watson.jpg | Mô hình DNA của Crick và Watson năm 1953
+  - K'nex DNA model 2.jpg | Mô hình DNA làm bằng bộ K'nex
 videos:
   - chvj1v2OxbA | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
   - Nu49TYHfo2g | Bài giảng trên kênh VietJack Tiểu học & THCS.

@@ -3,6 +3,8 @@ id: khtn-8-2-lesson-41
 title: Môi trường và các nhân tố sinh thái
 images:
   - Blue Linckia Starfish.JPG | Sao biển, cá và san hô cùng sống trong môi trường nước biển tại rạn san hô.
+  - Coral reef with healthy corals and corals with signs of bleaching.png | San hô khỏe và san hô bị tẩy trắng
+  - Coral reef fish swim above the coral slope.jpg | Cá rạn san hô bơi trên sườn rạn
 videos:
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-khoa-hoc-tu-nhien-8.4700112690

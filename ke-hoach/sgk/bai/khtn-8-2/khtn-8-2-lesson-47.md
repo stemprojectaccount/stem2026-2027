@@ -3,6 +3,8 @@ id: khtn-8-2-lesson-47
 title: Bảo vệ môi trường
 images:
   - Opérations nettoyage de plage.jpg | Nhóm người thu gom rác trên bãi biển để làm sạch khu vực ven bờ.
+  - Sorted waste containers close-up.jpg | Các thùng phân loại rác đặt cạnh nhau
+  - Recycling bins Drammen.jpg | Thùng tái chế rác ở Drammen, Na Uy
 videos:
   - ocP9WFYWcvU | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
   - tDv8wADvcqc | Bài giảng trên kênh VietJack Tiểu học & THCS.

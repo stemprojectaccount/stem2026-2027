@@ -3,6 +3,8 @@ id: khtn-7-2-lesson-37
 title: Ứng dụng sinh trưởng và phát triển ở sinh vật vào thực tiễn
 images:
   - Botanical Garden V.L. Komarov Botanical Institute.jpg | Nhà kính giúp người trồng điều chỉnh ánh sáng, nhiệt độ và độ ẩm theo nhu cầu của cây.
+  - Incubator with freshly hatched chick.jpg | Gà con mới nở trong lồng ấp
+  - Chicks in an Incubator.jpg | Đàn gà con trong lồng ấp
 videos:
   - tXO-z0bE1Nk | Tìm hiểu cách vận dụng nhu cầu môi trường ở từng giai đoạn sinh trưởng và phát triển.
 sources:

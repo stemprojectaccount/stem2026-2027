@@ -3,6 +3,8 @@ id: khtn-9-1-lesson-7
 title: Lăng kính
 images:
   - Dispersive prism.png | Chùm ánh sáng trắng qua lăng kính tạo thành dải màu.
+  - WhereRainbowRises.jpg | Nơi cầu vồng bắt đầu mọc
+  - 2013 Rainbow over Washfold.jpg | Cầu vồng trên Washfold, Anh
 videos:
   - C7SAxTCIUlI | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
   - skclTHvalis | Bài giảng trên kênh VietJack Tiểu học & THCS.

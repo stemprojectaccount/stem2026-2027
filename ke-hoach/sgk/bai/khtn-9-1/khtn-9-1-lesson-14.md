@@ -3,6 +3,8 @@ id: khtn-9-1-lesson-14
 title: Cảm ứng điện từ. Nguyên tắc tạo ra dòng điện xoay chiều
 images:
   - Electromagnetic induction - solenoid to loop - animation.gif | Hình minh họa cuộn dây, từ trường và dụng cụ đo điện khi từ trường qua vòng dây thay đổi.
+  - Bicycle dynamo and light.jpg | Máy phát điện thắp sáng đèn xe đạp
+  - Vintage bicycle lights dynamo (51880221065).jpg | Máy phát điện cổ gắn xe đạp
 videos:
   - AHER9q0p1Zo | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:

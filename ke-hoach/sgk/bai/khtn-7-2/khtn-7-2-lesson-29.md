@@ -3,6 +3,8 @@ id: khtn-7-2-lesson-29
 title: Vai trò của nước và chất dinh dưỡng đối với sinh vật
 images:
   - H2O 2D labelled.svg | Một phân tử nước có hai nguyên tử hydrogen liên kết với một nguyên tử oxygen theo dạng gấp khúc.
+  - Singapore Drinking-water-station-in-The-Gardens-01.jpg | Trạm nước uống ở Singapore
+  - Red Fox drinking from a lake in Gennevilliers, France.jpg | Cáo đỏ uống nước từ hồ ở Pháp
 videos:
   - 9GurxZfNYuM | Hệ thống hoá các vai trò của nước và chất dinh dưỡng đối với sinh vật.
 sources:

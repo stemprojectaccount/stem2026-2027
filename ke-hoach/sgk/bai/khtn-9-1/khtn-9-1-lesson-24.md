@@ -3,6 +3,8 @@ id: khtn-9-1-lesson-24
 title: Alkene
 images:
   - Ethylene-3D-vdW.png | Mô hình không gian ethylene gồm hai nguyên tử carbon và bốn nguyên tử hydrogen.
+  - Polyethylene-3D-vdW.png | Mô hình phân tử polyethylene
+  - Polyethylene balls1.jpg | Hạt nhựa polyethylene dạng viên
 videos:
   - wQmxVPSPCBM | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
   - Tp3V2Jfcux4 | Bài giảng trên kênh VietJack Tiểu học & THCS.

@@ -3,6 +3,8 @@ id: khtn-7-2-lesson-33
 title: Cảm ứng ở sinh vật và tập tính ở động vật
 images:
   - Mimosa pudica in September month.jpg | Cây trinh nữ có các lá nhỏ xếp thành từng cặp. Khi bị chạm nhẹ, các lá nhỏ có thể khép lại.
+  - Venus Flytrap showing trigger hairs.jpg | Cây bắt ruồi có lông cảm ứng
+  - Venus Flytrap Dionaea muscipula (26455092815).jpg | Cây bắt ruồi Dionaea muscipula
 videos:
   - 16k6LtpDtsw | Phân tích kích thích và phản ứng trong các ví dụ về cảm ứng và tập tính động vật.
   - JKYVOsoCLF8 | Bài giảng trên kênh VietJack Tiểu học & THCS.

@@ -3,6 +3,8 @@ id: khtn-9-2-lesson-30
 title: Tinh bột và cellulose
 images:
   - CottonPlant.JPG | Quả bông nứt để lộ sợi bông trắng giàu cellulose.
+  - Potato Starch.JPG | Hạt tinh bột từ khoai tây
+  - Potato starch microscope-20240525.jpg | Hạt tinh bột khoai tây dưới kính hiển vi
 videos:
   - BGQnHG-jZAY | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
   - acs2E3z7QIU | Bài giảng trên kênh VietJack Tiểu học & THCS.

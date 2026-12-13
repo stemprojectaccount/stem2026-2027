@@ -6,6 +6,8 @@ nguon: gemini
 timanh: word problem math. student studying
 images:
   - Quadratic-equation.svg | Biểu thức phương trình bậc hai một ẩn
+  - CRATHES CASTLE GARDEN The rectangular pond.JPG | Hồ nước hình chữ nhật trong vườn
+  - Forde Abbey, Rectangular Pond - geograph.org.uk - 2874766.jpg | Vườn có hồ nước hình chữ nhật
 videos:
   - 1g7N-gdPpGI | Bài giảng cùng bài trên YouTube.
   - GKgl2_Vtlao | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

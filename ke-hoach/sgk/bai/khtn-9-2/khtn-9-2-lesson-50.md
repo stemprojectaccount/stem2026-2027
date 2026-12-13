@@ -3,6 +3,8 @@ id: khtn-9-2-lesson-50
 title: Cơ chế tiến hoá
 images:
   - Darwin Tree 1837.png | Bản phác thảo cây phân nhánh của Darwin, thể hiện ý tưởng các dòng sinh vật có quan hệ nguồn gốc.
+  - Darwin's finches.png | Các loài chim sẻ Darwin ở quần đảo Galápagos
+  - Darwin’s Finch in the Galápagos Sun.jpg | Chim sẻ Darwin nghỉ trên cành khô
 videos:
   - p8mWWdqMNdI | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
   - PdR4ObSfl8I | Bài giảng trên kênh VietJack Tiểu học & THCS.

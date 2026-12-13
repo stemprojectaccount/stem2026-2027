@@ -3,6 +3,8 @@ id: khtn-7-1-lesson-4
 title: Sơ lược về bảng tuần hoàn các nguyên tố hoá học
 images:
   - Colour 18-col PT with labels.svg | Bảng tuần hoàn các nguyên tố hoá học. Hãy dò một hàng ngang và một cột dọc để phân biệt chu kì với nhóm.
+  - Dmitri Mendeleev in 1904.jpg | Dmitri Mendeleev năm 1904
+  - Dmitri Mendeleev in 1885.jpg | Dmitri Mendeleev năm 1885
 videos:
   - gmHk98Kv0uc | Tập đọc thông tin trong ô nguyên tố và xác định vị trí trên bảng tuần hoàn.
   - wrch-XbZ5HM | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

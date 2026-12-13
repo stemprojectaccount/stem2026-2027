@@ -3,6 +3,8 @@ id: khtn-9-2-lesson-32
 title: Polymer
 images:
   - Plastic household items.jpg | Một số sản phẩm nhựa gia dụng có hình dạng và công dụng khác nhau.
+  - 1 inch PVC Valve and pipe-IMG 1061.jpg | Van và ống nhựa PVC
+  - Dura-Blue PVC Pipe for Underground Water Mains.JPG | Ống nhựa PVC dẫn nước ngầm
 videos:
   - eEDxvZ6MaTk | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
   - 8cb9IbaQWSo | Bài giảng trên kênh VietJack Tiểu học & THCS.

@@ -3,6 +3,8 @@ id: khtn-9-2-lesson-28
 title: Lipid
 images:
   - Olive oil from Oneglia.jpg | Dầu olive, một nguồn lipid ở dạng lỏng thường gặp.
+  - Cooking Oil.jpg | Dầu ăn dùng trong nấu nướng
+  - Edible oil refining scheme.png | Sơ đồ quy trình tinh chế dầu ăn
 videos:
   - w-If_tm5ieY | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
   - wEOxXIvjtOc | Bài giảng trên kênh VietJack Tiểu học & THCS.

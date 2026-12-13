@@ -3,6 +3,7 @@ id: khtn-9-1-lesson-5
 title: Khúc xạ ánh sáng
 images:
   - Refraction photo.png | Chùm sáng đổi hướng ở hai mặt của khối trong suốt, minh họa hiện tượng khúc xạ.
+  - Refraction drinking-straw.jpg | Ống hút trông gãy khúc trong nước
 videos:
   - 2TWiX30UR8Q | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
   - 8nJ7NKXfzIs | Bài giảng trên kênh VietJack Tiểu học & THCS.

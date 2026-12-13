@@ -3,6 +3,8 @@ id: khtn-7-1-lesson-3
 title: Nguyên tố hoá học
 images:
   - Graphite-and-diamond-with-scale.jpg | Than chì sẫm màu và kim cương trong suốt đều được cấu tạo từ nguyên tố carbon.
+  - Gold Nugget.jpg | Cục vàng tự nhiên
+  - GoldNuggetUSGOV.jpg | Cục vàng thô
 videos:
   - uz9hsy_Rzs8 | Theo dõi cách nhận biết nguyên tố qua số proton và luyện viết kí hiệu hoá học.
   - eTIU3kUS6ps | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

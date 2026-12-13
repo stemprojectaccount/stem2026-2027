@@ -3,6 +3,8 @@ id: khtn-9-2-lesson-33
 title: Sơ lược về hoá học vỏ Trái Đất và khai thác tài nguyên từ vỏ Trái Đất
 images:
   - Marsh Butte and Geikie Peak, Grand Canyon.jpg | Các tầng đá lộ ra tại Grand Canyon cho thấy vỏ Trái Đất gồm nhiều loại đá.
+  - Hampi, India, Rocky landscape of Hampi, Granite rocks of Matanga Hill.jpg | Đá granit trên đồi Matanga, Ấn Độ
+  - 198 Granite rock in La Digue Island at sunset Photo by Giles Laurent.jpg | Đá granit ở đảo La Digue, Seychelles
 videos:
   - fny2qb8RB2k | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
   - GI00IWjtZpQ | Bài giảng trên kênh VietJack Tiểu học & THCS.

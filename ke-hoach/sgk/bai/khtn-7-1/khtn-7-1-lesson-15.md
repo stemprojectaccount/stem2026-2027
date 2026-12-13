@@ -3,6 +3,8 @@ id: khtn-7-1-lesson-15
 title: Năng lượng ánh sáng. Tia sáng, vùng tối
 images:
   - The shadow of a musician playing transverse flute.jpg | Bóng người thổi sáo trên tường cho thấy nơi cơ thể và cây sáo chắn ánh sáng trực tiếp.
+  - Courtyard of colorful paper lanterns and shadow patterns at Bulguksa temple Gyeongju South Korea.jpg | Bóng đổ từ đèn lồng ở Hàn Quốc
+  - Green rice sheaves planted in a paddy field with long shadows at golden hour in Don Det Laos.jpg | Bóng đổ dài trên cánh đồng ở Lào
 videos:
   - 4RYeH4CFTBo | Quan sát sự hình thành vùng tối và vùng tối không hoàn toàn sau vật cản.
   - 9EBw31-U5ok | Bài giảng trên kênh VietJack Tiểu học & THCS.

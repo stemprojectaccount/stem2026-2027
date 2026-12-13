@@ -3,6 +3,8 @@ id: khtn-9-1-lesson-4
 title: Công và công suất
 images:
   - PulleyShip.JPG | Ròng rọc giúp đổi hướng của lực kéo khi nâng vật nặng.
+  - Lifting hook with a safety latch hanging from a bridge crane - 2.jpg | Móc cẩu có chốt an toàn
+  - Tanjung-Badak Sabah Crane-lifting-ashlars-01.jpg | Cần cẩu nâng đá xây ở Malaysia
 videos:
   - JiVxrDYL5KM | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:

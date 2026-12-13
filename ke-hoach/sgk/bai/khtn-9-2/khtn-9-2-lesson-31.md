@@ -3,6 +3,8 @@ id: khtn-9-2-lesson-31
 title: Protein
 images:
   - Myoglobin.png | Mô hình cấu trúc không gian của myoglobin, một protein liên quan đến dự trữ oxygen ở cơ.
+  - Bowl of egg whites no bg.png | Bát lòng trắng trứng gà
+  - Egg white 1.jpg | Lòng trắng trứng trong hộp nhựa
 videos:
   - 93h5gdkSS4k | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
   - oWFU377mZeY | Bài giảng trên kênh VietJack Tiểu học & THCS.

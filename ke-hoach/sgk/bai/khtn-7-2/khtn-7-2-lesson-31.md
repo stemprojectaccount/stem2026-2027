@@ -3,6 +3,8 @@ id: khtn-7-2-lesson-31
 title: Trao đổi nước và chất dinh dưỡng ở động vật
 images:
   - Digestive system diagram en.svg | Sơ đồ hệ tiêu hoá người. Lần theo ống tiêu hoá từ miệng qua thực quản, dạ dày, ruột non đến ruột già.
+  - Cow on Pupers.jpg | Bò Highland trên đồi ở Anh
+  - Cow (Fleckvieh breed) Oeschinensee Slaunger 2009-07-07.jpg | Bò giống Fleckvieh ở Thụy Sĩ
 videos:
   - duFP29g18c4 | Phân biệt đường đi của thức ăn với đường vận chuyển chất đã hấp thụ đến tế bào.
   - KlFOm9nyZSs | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

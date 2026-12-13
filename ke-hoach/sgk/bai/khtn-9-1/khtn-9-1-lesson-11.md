@@ -3,6 +3,8 @@ id: khtn-9-1-lesson-11
 title: Điện trở. Định luật Ohm
 images:
   - Electronic-Axial-Lead-Resistors-Array.png | Các điện trở có vạch màu giúp nhận biết trị số của linh kiện.
+  - Zero-Center Ammeter.JPG | Ampe kế kim giữa vạch số 0
+  - An Ammeter.jpg | Ampe kế đo cường độ dòng điện
 videos:
   - 8sJU6X_rlEI | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
   - uf58k56ThxU | Bài giảng trên kênh VietJack Tiểu học & THCS.

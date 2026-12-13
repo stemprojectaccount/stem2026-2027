@@ -3,6 +3,8 @@ id: khtn-9-1-lesson-3
 title: Cơ năng
 images:
   - Luna Park Melbourne scenic railway.jpg | Tàu lượn lên cao và xuống thấp trên đường ray, minh họa sự chuyển đổi giữa thế năng và động năng.
+  - Ounasvaara Ski Jump Towers.jpg | Cầu nhảy trượt tuyết ở Phần Lan
+  - Calgary Ski Jump (50043116081).jpg | Cầu nhảy trượt tuyết Calgary, Canada
 videos:
   - bhaV1sjO4BA | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:

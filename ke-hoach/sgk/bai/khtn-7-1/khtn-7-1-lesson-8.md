@@ -3,6 +3,8 @@ id: khtn-7-1-lesson-8
 title: Tốc độ chuyển động
 images:
   - Toyota Corolla 2016 speedometer.jpg | Tốc kế trên bảng điều khiển ô tô cho biết tốc độ của xe tại lúc quan sát.
+  - Motorcycle speedometer closeup.jpg | Đồng hồ tốc độ xe máy
+  - Bike speedometer.jpg | Đồng hồ tốc độ xe đạp
 videos:
   - nuifEScn8so | Ôn ý nghĩa của tốc độ và cách đổi giữa mét trên giây với kilômét trên giờ.
   - 8K9g7AubpCU | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

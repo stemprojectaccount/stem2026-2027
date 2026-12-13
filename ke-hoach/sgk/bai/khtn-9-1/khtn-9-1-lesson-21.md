@@ -3,6 +3,8 @@ id: khtn-9-1-lesson-21
 title: Sự khác nhau cơ bản giữa phi kim và kim loại
 images:
   - Sulfur - El Desierto mine, San Pablo de Napa, Daniel Campos Province, Potosí, Bolivia.jpg | Mẫu tinh thể sulfur màu vàng, một đơn chất phi kim.
+  - Starting the charcoal.jpg | Than củi bắt đầu bắt lửa
+  - Wood charcoal.jpg | Than củi gỗ dùng để nấu ăn
 videos:
   - O4Y8z49U8FE | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
   - gE4NM5EODII | Bài giảng trên kênh VietJack Tiểu học & THCS.

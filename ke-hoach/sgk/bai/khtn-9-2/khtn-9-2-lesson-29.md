@@ -3,6 +3,8 @@ id: khtn-9-2-lesson-29
 title: Carbohydrate. Glucose và saccharose
 images:
   - Sucre blanc cassonade complet rapadura.jpg | Các loại đường có màu và dạng hạt khác nhau.
+  - Cut sugarcane.jpg | Mía được thu hoạch để chế biến đường
+  - Saccharum officinarum kz04.jpg | Cây mía trong nhà kính ở Lisbon, Bồ Đào Nha
 videos:
   - d9CmbJUSxKM | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
   - SE-NunBYxhA | Bài giảng trên kênh VietJack Tiểu học & THCS.
