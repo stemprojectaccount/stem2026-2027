@@ -4,6 +4,14 @@ title: Bất phương trình bậc nhất một ẩn
 nguon: gemini
 timanh: inequality number line; math classroom basic
 images:
+  - Inequality x greater 2.jpg | Biểu diễn nghiệm của bất phương trình trên trục số giúp ta dễ dàng thấy tập nghiệm.
+  - Inequality -1 less than x and x less than equal to 4 number line.png | Đoạn trên trục số minh họa cho tập nghiệm của một bất phương trình bậc nhất.
+  - Graphing Inequality on Number example 1 Line x )= negative 2 4-25-2025.png | Trục số với điểm tròn biểu diễn giá trị của nghiệm trong bất phương trình.
+  - Graphing Inequalities on Number Line Example 2 for x ( -4 4-25-2025.png | Tia số biểu diễn tập hợp các số thỏa mãn điều kiện của bất phương trình.
+  - Or compound inequality visual example on number line.png | Các khoảng trên trục số thể hiện trực quan tập nghiệm của bất phương trình.
+  - Number line with x smaller than y.svg | Hai giá trị trên trục số so sánh với nhau theo bất đẳng thức đã học.
+  - Female student writing and studying at dorm room desk.jpg | Học sinh ngồi học tập và làm bài toán về bất phương trình tại bàn.
+  - Bookstand with desk lamp.jpg | Chiếc đèn bàn chiếu sáng góc học tập nơi học sinh giải các bài toán.
 videos:
   - yCUQnlndMFY | Bài giảng cùng bài trên YouTube.
   - 5J7SK3i8ioM | Bài giảng trên kênh VietJack Tiểu học & THCS.

@@ -6,6 +6,7 @@ timanh: underwater submarine; atmospheric pressure mountain
 images:
 videos:
   - s8Yi_SkNEyA | Bài giảng cùng bài trên YouTube.
+  - fU2D2jAiZ5Y | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Hiểu được chất lỏng gây ra áp suất theo mọi hướng và áp suất đó tăng theo độ sâu.

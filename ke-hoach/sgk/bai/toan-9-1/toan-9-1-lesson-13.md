@@ -4,6 +4,11 @@ title: Mở đầu về đường tròn
 nguon: gemini
 timanh: circle geometry; drawing compass math
 images:
+  - Early to mid 20th century Fallson adjustable wing drawing compass C M Fall and Son Eskilstuna Sweden.jpg | Chiếc compa kim loại đặt ngoài trời minh họa dụng cụ vẽ đường tròn trong hình học.
+  - Compás de precisión marca Calpini 02.jpg | Hộp đựng compa chính xác minh họa dụng cụ học tập quen thuộc của học sinh.
+  - Steel Wheel at Newhouse. - geograph.org.uk - 285553.jpg | Vòng tròn bằng thép tựa vào bức tường đá tạo hình ảnh đường tròn thực tế.
+  - Early Solid Rim, Solid Tire Truck Wheel - panoramio.jpg | Bánh xe tải rỉ sét có dạng hình tròn minh họa cho đường tròn trong đời sống.
+  - The Wheel and cycling trade review (1893) (14762115474).jpg | Hình vẽ chiếc xe đạp cổ với các bánh xe hình tròn minh họa ứng dụng.
 videos:
   - 0K2fpL9sCG4 | Bài giảng cùng bài trên YouTube.
   - uyWjotulGMg | Bài giảng trên kênh VietJack Tiểu học & THCS.

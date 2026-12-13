@@ -4,6 +4,11 @@ title: Tỉ số lượng giác của góc nhọn
 nguon: gemini
 timanh: right triangle math; student studying geometry
 images:
+  - Leybourn(1700)-(full).svg | Sơ đồ hình học minh họa các góc và đường thẳng trong bài tỉ số lượng giác.
+  - Leybourn(1700)-(7).svg | Mô hình hình tròn và các tia xuất phát từ tâm tương ứng với góc nhọn.
+  - Kortmaal M70.jpg | Thước đo chuyên dụng có vòng tròn chia độ giúp đo góc và tính toán trong toán học.
+  - Metal tape measure.jpg | Thước dây cuộn kim loại dùng để đo chiều dài các cạnh trong thực tế.
+  - Mid 20th century MASSI Qualitat 20 m open frame steel measuring tape with metric and imperial scales and wooden handle Germany view 2.jpg | Cuộn thước dây đo dài bằng thép đặt trên bệ đá trong khu rừng.
 videos:
   - LwO1IiX7yPs | Bài giảng cùng bài trên YouTube.
   - hFI8wkqMXCo | Bài giảng trên kênh VietJack Tiểu học & THCS.

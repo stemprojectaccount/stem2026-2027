@@ -4,6 +4,8 @@ title: Mô tả thí nghiệm ngẫu nhiên với phần mềm Excel
 nguon: gemini
 timanh: excel software; random experiment
 images:
+  - Hoja de calculo.jpg | Màn hình máy tính hiển thị bảng tính Excel giúp tạo số ngẫu nhiên nhanh chóng cho bài toán xác suất.
+  - QWERTY keyboard.jpg | Bàn phím máy tính dùng để nhập các hàm tính toán và mô tả thí nghiệm ngẫu nhiên trong Excel.
 videos:
 ---
 ## Mục tiêu

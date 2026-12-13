@@ -6,6 +6,7 @@ timanh: opening door, wrench turning nut
 images:
 videos:
   - PWaTJGcAn0A | Bài giảng cùng bài trên YouTube.
+  - KU23OSRBeT0 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Hiểu được tác dụng làm quay của lực và khái niệm moment lực.

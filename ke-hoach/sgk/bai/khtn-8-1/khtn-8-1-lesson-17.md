@@ -6,6 +6,7 @@ timanh: submerged block in water; spring balance measuring weight
 images:
 videos:
   - 0QNXF-313PE | Bài giảng cùng bài trên YouTube.
+  - Du7yGXjgu_E | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nêu được lực đẩy Archimedes tác dụng lên vật nhúng trong chất lỏng.

@@ -4,6 +4,8 @@ title: Bất đẳng thức và tính chất
 nguon: gemini
 timanh: inequality scale; math number line
 images:
+  - Number-line.svg | Trục số biểu diễn các số thực giúp minh họa trực quan vị trí và quan hệ lớn hơn nhỏ hơn trong bất đẳng thức.
+  - Real number line for Algebra book.svg | Trục số có đánh dấu các điểm số thực giúp học sinh dễ dàng so sánh các giá trị đại số.
 videos:
   - N5fAlXsNZ50 | Bài giảng cùng bài trên YouTube.
   - sZxHxXOr9o8 | Bài giảng trên kênh VietJack Tiểu học & THCS.

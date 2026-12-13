@@ -4,6 +4,9 @@ title: Một số hệ thức giữa cạnh, góc trong tam giác vuông và ứ
 nguon: gemini
 timanh: right triangle formulas; math classroom
 images:
+  - A Tall Christmas Tree! 2013-11-23 23-01.jpg | Ngọn cây xanh cao vút là bài toán thực tế tính chiều cao bằng tam giác vuông.
+  - US Navy 070815-N-1205P-003 Seabees attached to Naval Mobile Construction Battalion (NMCB) 5 prepare a transit level for use in the construction of a wooden strong back shelter.jpg | Người đo đạc đang sử dụng máy quang kế để xác định góc và khoảng cách ngoài thực tế.
+  - Tall royal palm trees behind the entrance gate of Wanya Soil and Water Conservation Outdoor Classroom, as taken on 21 February 2021.jpg | Hàng cây cọ cao lớn phía sau cổng chào minh họa cho bài toán đo chiều cao cây.
 videos:
   - bZzzBIXT2RU | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---

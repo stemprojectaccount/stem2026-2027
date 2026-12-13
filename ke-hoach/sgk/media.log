@@ -169,3 +169,147 @@
 [AI] [Auto-Failover] OmniRoute (máy này) (API_KEY_2) lỗi mạng → chuyển sang khoá tiếp theo
 [AI] [Auto-Failover] motapis (API_KEY_1) lỗi 429 → chuyển sang khoá tiếp theo
 [AI] mọi khoá đều lỗi (motapis: HTTP 429 Free quota used up. Add $5 at https://motapis.com to unlock 2M), thử FreeLLMAPI (dự phòng)
+17:02:49 toan-8-2-item-033: 0 → 1 ảnh, 1 video
+[AI] [Auto-Failover] Gemini (khoá 2) (API_KEY_3) lỗi 503 → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] OmniRoute (máy này) (API_KEY_2) lỗi mạng → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] motapis (API_KEY_1) lỗi 429 → chuyển sang khoá tiếp theo
+[AI] mọi khoá đều lỗi (motapis: HTTP 429 Free quota used up. Add $5 at https://motapis.com to unlock 2M), thử FreeLLMAPI (dự phòng)
+17:03:25 toan-8-2-item-034: 0 → 7 ảnh, 0 video
+17:03:26 toan-8-2-item-035: 0 → 4 ảnh, 0 video
+17:04:16 toan-9-1-lesson-1: 0 → 2 ảnh, 1 video
+17:04:17 toan-8-2-item-036: 0 → 2 ảnh, 0 video
+17:04:44 toan-9-1-lesson-2: 0 → 7 ảnh, 2 video
+[AI] [Auto-Failover] Gemini (khoá 2) (API_KEY_3) lỗi 429 → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] OmniRoute (máy này) (API_KEY_2) lỗi mạng → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] motapis (API_KEY_1) lỗi 429 → chuyển sang khoá tiếp theo
+[AI] mọi khoá đều lỗi (motapis: HTTP 429 Free quota used up. Add $5 at https://motapis.com to unlock 2M), thử FreeLLMAPI (dự phòng)
+[AI] [Auto-Failover] OmniRoute (máy này) (API_KEY_2) lỗi mạng → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] Gemini (khoá 2) (API_KEY_3) lỗi 429 → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] motapis (API_KEY_1) lỗi 429 → chuyển sang khoá tiếp theo
+[AI] mọi khoá đều lỗi (motapis: HTTP 429 Free quota used up. Add $5 at https://motapis.com to unlock 2M), thử FreeLLMAPI (dự phòng)
+[AI] [Auto-Failover] OmniRoute (máy này) (API_KEY_2) lỗi mạng → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] Gemini (khoá 2) (API_KEY_3) lỗi 429 → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] motapis (API_KEY_1) lỗi 429 → chuyển sang khoá tiếp theo
+[AI] mọi khoá đều lỗi (motapis: HTTP 429 Free quota used up. Add $5 at https://motapis.com to unlock 2M), thử FreeLLMAPI (dự phòng)
+[AI] [Auto-Failover] OmniRoute (máy này) (API_KEY_2) lỗi mạng → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] Gemini (khoá 2) (API_KEY_3) lỗi 429 → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] motapis (API_KEY_1) lỗi 429 → chuyển sang khoá tiếp theo
+[AI] mọi khoá đều lỗi (motapis: HTTP 429 Free quota used up. Add $5 at https://motapis.com to unlock 2M), thử FreeLLMAPI (dự phòng)
+[AI] [Auto-Failover] OmniRoute (máy này) (API_KEY_2) lỗi mạng → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] Gemini (khoá 2) (API_KEY_3) lỗi 429 → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] motapis (API_KEY_1) lỗi 429 → chuyển sang khoá tiếp theo
+[AI] mọi khoá đều lỗi (motapis: HTTP 429 Free quota used up. Add $5 at https://motapis.com to unlock 2M), thử FreeLLMAPI (dự phòng)
+17:06:35 lỗi toan-9-1-lesson-3 motapis: HTTP 429 Free quota used up. Add $5 at https://motapis.com to unlock 2M tokens/da
+[AI] [Auto-Failover] OmniRoute (máy này) (API_KEY_2) lỗi mạng → chuyển sang khoá tiếp theo
+17:06:46 toan-9-1-lesson-4: 0 → 4 ảnh, 2 video
+[AI] [Auto-Failover] Gemini (khoá 2) (API_KEY_3) lỗi 429 → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] OmniRoute (máy này) (API_KEY_2) lỗi mạng → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] motapis (API_KEY_1) lỗi 429 → chuyển sang khoá tiếp theo
+[AI] mọi khoá đều lỗi (motapis: HTTP 429 Free quota used up. Add $5 at https://motapis.com to unlock 2M), thử FreeLLMAPI (dự phòng)
+[AI] [Auto-Failover] OmniRoute (máy này) (API_KEY_2) lỗi mạng → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] Gemini (khoá 2) (API_KEY_3) lỗi 429 → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] motapis (API_KEY_1) lỗi 429 → chuyển sang khoá tiếp theo
+[AI] mọi khoá đều lỗi (motapis: HTTP 429 Free quota used up. Add $5 at https://motapis.com to unlock 2M), thử FreeLLMAPI (dự phòng)
+[AI] [Auto-Failover] OmniRoute (máy này) (API_KEY_2) lỗi mạng → chuyển sang khoá tiếp theo
+17:07:32 toan-9-1-lesson-5: 0 → 2 ảnh, 2 video
+[AI] [Auto-Failover] Gemini (khoá 2) (API_KEY_3) lỗi 429 → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] OmniRoute (máy này) (API_KEY_2) lỗi mạng → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] motapis (API_KEY_1) lỗi 429 → chuyển sang khoá tiếp theo
+[AI] mọi khoá đều lỗi (motapis: HTTP 429 Free quota used up. Add $5 at https://motapis.com to unlock 2M), thử FreeLLMAPI (dự phòng)
+[AI] [Auto-Failover] OmniRoute (máy này) (API_KEY_2) lỗi mạng → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] Gemini (khoá 2) (API_KEY_3) lỗi 429 → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] motapis (API_KEY_1) lỗi 429 → chuyển sang khoá tiếp theo
+[AI] mọi khoá đều lỗi (motapis: HTTP 429 Free quota used up. Add $5 at https://motapis.com to unlock 2M), thử FreeLLMAPI (dự phòng)
+[AI] [Auto-Failover] OmniRoute (máy này) (API_KEY_2) lỗi mạng → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] OmniRoute (máy này) (API_KEY_2) lỗi mạng → chuyển sang khoá tiếp theo
+17:08:23 toan-9-1-lesson-7: 0 → 7 ảnh, 2 video
+17:08:29 toan-9-1-lesson-6: 0 → 8 ảnh, 2 video
+17:08:53 toan-9-1-lesson-8: 0 → 4 ảnh, 2 video
+[AI] [Auto-Failover] Gemini (khoá 2) (API_KEY_3) lỗi 503 → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] OmniRoute (máy này) (API_KEY_2) lỗi mạng → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] motapis (API_KEY_1) lỗi 429 → chuyển sang khoá tiếp theo
+[AI] mọi khoá đều lỗi (motapis: HTTP 429 Free quota used up. Add $5 at https://motapis.com to unlock 2M), thử FreeLLMAPI (dự phòng)
+[AI] [Auto-Failover] Gemini (khoá 2) (API_KEY_3) lỗi 429 → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] OmniRoute (máy này) (API_KEY_2) lỗi mạng → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] motapis (API_KEY_1) lỗi 429 → chuyển sang khoá tiếp theo
+[AI] mọi khoá đều lỗi (motapis: HTTP 429 Free quota used up. Add $5 at https://motapis.com to unlock 2M), thử FreeLLMAPI (dự phòng)
+17:10:06 toan-9-1-lesson-3: 0 → 5 ảnh, 2 video
+[AI] [Auto-Failover] Gemini (khoá 2) (API_KEY_3) lỗi 429 → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] OmniRoute (máy này) (API_KEY_2) lỗi mạng → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] motapis (API_KEY_1) lỗi 429 → chuyển sang khoá tiếp theo
+[AI] mọi khoá đều lỗi (motapis: HTTP 429 Free quota used up. Add $5 at https://motapis.com to unlock 2M), thử FreeLLMAPI (dự phòng)
+[AI] [Auto-Failover] OmniRoute (máy này) (API_KEY_2) lỗi mạng → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] Gemini (khoá 2) (API_KEY_3) lỗi 429 → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] motapis (API_KEY_1) lỗi 429 → chuyển sang khoá tiếp theo
+[AI] mọi khoá đều lỗi (motapis: HTTP 429 Free quota used up. Add $5 at https://motapis.com to unlock 2M), thử FreeLLMAPI (dự phòng)
+[AI] [Auto-Failover] OmniRoute (máy này) (API_KEY_2) lỗi mạng → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] Gemini (khoá 2) (API_KEY_3) lỗi 429 → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] motapis (API_KEY_1) lỗi 429 → chuyển sang khoá tiếp theo
+[AI] mọi khoá đều lỗi (motapis: HTTP 429 Free quota used up. Add $5 at https://motapis.com to unlock 2M), thử FreeLLMAPI (dự phòng)
+[AI] [Auto-Failover] OmniRoute (máy này) (API_KEY_2) lỗi mạng → chuyển sang khoá tiếp theo
+17:11:11 toan-9-1-lesson-9: 0 → 4 ảnh, 2 video
+[AI] [Auto-Failover] Gemini (khoá 2) (API_KEY_3) lỗi 429 → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] OmniRoute (máy này) (API_KEY_2) lỗi mạng → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] motapis (API_KEY_1) lỗi 429 → chuyển sang khoá tiếp theo
+[AI] mọi khoá đều lỗi (motapis: HTTP 429 Free quota used up. Add $5 at https://motapis.com to unlock 2M), thử FreeLLMAPI (dự phòng)
+17:11:30 lỗi toan-9-1-lesson-10 motapis: HTTP 429 Free quota used up. Add $5 at https://motapis.com to unlock 2M tokens/da
+[AI] [Auto-Failover] OmniRoute (máy này) (API_KEY_2) lỗi mạng → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] Gemini (khoá 2) (API_KEY_3) lỗi 429 → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] motapis (API_KEY_1) lỗi 429 → chuyển sang khoá tiếp theo
+[AI] mọi khoá đều lỗi (motapis: HTTP 429 Free quota used up. Add $5 at https://motapis.com to unlock 2M), thử FreeLLMAPI (dự phòng)
+[AI] [Auto-Failover] OmniRoute (máy này) (API_KEY_2) lỗi mạng → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] Gemini (khoá 2) (API_KEY_3) lỗi 429 → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] motapis (API_KEY_1) lỗi 429 → chuyển sang khoá tiếp theo
+[AI] mọi khoá đều lỗi (motapis: HTTP 429 Free quota used up. Add $5 at https://motapis.com to unlock 2M), thử FreeLLMAPI (dự phòng)
+[AI] [Auto-Failover] OmniRoute (máy này) (API_KEY_2) lỗi mạng → chuyển sang khoá tiếp theo
+17:12:08 toan-9-1-lesson-12: 0 → 3 ảnh, 1 video
+17:12:43 toan-9-1-lesson-11: 0 → 5 ảnh, 2 video
+[AI] [Auto-Failover] Gemini (khoá 2) (API_KEY_3) lỗi 429 → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] OmniRoute (máy này) (API_KEY_2) lỗi mạng → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] motapis (API_KEY_1) lỗi 429 → chuyển sang khoá tiếp theo
+[AI] mọi khoá đều lỗi (motapis: HTTP 429 Free quota used up. Add $5 at https://motapis.com to unlock 2M), thử FreeLLMAPI (dự phòng)
+[AI] [Auto-Failover] OmniRoute (máy này) (API_KEY_2) lỗi mạng → chuyển sang khoá tiếp theo
+17:13:37 toan-9-1-lesson-13: 0 → 5 ảnh, 2 video
+[AI] [Auto-Failover] Gemini (khoá 2) (API_KEY_3) lỗi 429 → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] OmniRoute (máy này) (API_KEY_2) lỗi mạng → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] motapis (API_KEY_1) lỗi 429 → chuyển sang khoá tiếp theo
+[AI] mọi khoá đều lỗi (motapis: HTTP 429 Free quota used up. Add $5 at https://motapis.com to unlock 2M), thử FreeLLMAPI (dự phòng)
+[AI] [Auto-Failover] OmniRoute (máy này) (API_KEY_2) lỗi mạng → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] Gemini (khoá 2) (API_KEY_3) lỗi mạng → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] motapis (API_KEY_1) lỗi 429 → chuyển sang khoá tiếp theo
+[AI] mọi khoá đều lỗi (motapis: HTTP 429 Free quota used up. Add $5 at https://motapis.com to unlock 2M), thử FreeLLMAPI (dự phòng)
+[AI] [Auto-Failover] OmniRoute (máy này) (API_KEY_2) lỗi mạng → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] Gemini (khoá 2) (API_KEY_3) lỗi 429 → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] motapis (API_KEY_1) lỗi 429 → chuyển sang khoá tiếp theo
+[AI] mọi khoá đều lỗi (motapis: HTTP 429 Free quota used up. Add $5 at https://motapis.com to unlock 2M), thử FreeLLMAPI (dự phòng)
+17:14:49 lỗi từ khoá motapis: HTTP 429 Free quota used up. Add $5 at https://motapis.com to unlock 2M tokens/da
+[AI] [Auto-Failover] OmniRoute (máy này) (API_KEY_2) lỗi mạng → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] Gemini (khoá 2) (API_KEY_3) lỗi 429 → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] motapis (API_KEY_1) lỗi 429 → chuyển sang khoá tiếp theo
+[AI] mọi khoá đều lỗi (motapis: HTTP 429 Free quota used up. Add $5 at https://motapis.com to unlock 2M), thử FreeLLMAPI (dự phòng)
+[AI] [Auto-Failover] OmniRoute (máy này) (API_KEY_2) lỗi mạng → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] Gemini (khoá 2) (API_KEY_3) lỗi 429 → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] motapis (API_KEY_1) lỗi 429 → chuyển sang khoá tiếp theo
+[AI] mọi khoá đều lỗi (motapis: HTTP 429 Free quota used up. Add $5 at https://motapis.com to unlock 2M), thử FreeLLMAPI (dự phòng)
+[AI] [Auto-Failover] OmniRoute (máy này) (API_KEY_2) lỗi mạng → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] Gemini (khoá 2) (API_KEY_3) lỗi 429 → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] motapis (API_KEY_1) lỗi 429 → chuyển sang khoá tiếp theo
+[AI] mọi khoá đều lỗi (motapis: HTTP 429 Free quota used up. Add $5 at https://motapis.com to unlock 2M), thử FreeLLMAPI (dự phòng)
+17:16:51 lỗi từ khoá motapis: HTTP 429 Free quota used up. Add $5 at https://motapis.com to unlock 2M tokens/da
+[AI] [Auto-Failover] OmniRoute (máy này) (API_KEY_2) lỗi mạng → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] Gemini (khoá 2) (API_KEY_3) lỗi 429 → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] motapis (API_KEY_1) lỗi 429 → chuyển sang khoá tiếp theo
+[AI] mọi khoá đều lỗi (motapis: HTTP 429 Free quota used up. Add $5 at https://motapis.com to unlock 2M), thử FreeLLMAPI (dự phòng)
+[AI] [Auto-Failover] OmniRoute (máy này) (API_KEY_2) lỗi mạng → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] Gemini (khoá 2) (API_KEY_3) lỗi 503 → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] motapis (API_KEY_1) lỗi 429 → chuyển sang khoá tiếp theo
+[AI] mọi khoá đều lỗi (motapis: HTTP 429 Free quota used up. Add $5 at https://motapis.com to unlock 2M), thử FreeLLMAPI (dự phòng)
+[AI] [Auto-Failover] OmniRoute (máy này) (API_KEY_2) lỗi mạng → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] Gemini (khoá 2) (API_KEY_3) lỗi 429 → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] motapis (API_KEY_1) lỗi 429 → chuyển sang khoá tiếp theo
+[AI] mọi khoá đều lỗi (motapis: HTTP 429 Free quota used up. Add $5 at https://motapis.com to unlock 2M), thử FreeLLMAPI (dự phòng)
+17:18:56 lỗi từ khoá motapis: HTTP 429 Free quota used up. Add $5 at https://motapis.com to unlock 2M tokens/da
+[AI] [Auto-Failover] OmniRoute (máy này) (API_KEY_2) lỗi mạng → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] Gemini (khoá 2) (API_KEY_3) lỗi 429 → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] motapis (API_KEY_1) lỗi 429 → chuyển sang khoá tiếp theo
+[AI] mọi khoá đều lỗi (motapis: HTTP 429 Free quota used up. Add $5 at https://motapis.com to unlock 2M), thử FreeLLMAPI (dự phòng)

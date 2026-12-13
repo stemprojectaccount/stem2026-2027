@@ -4,6 +4,7 @@ title: Một vài ứng dụng của hàm số bậc nhất trong tài chính
 nguon: gemini
 timanh: finance graph, money calculator
 images:
+  - Woman pushing shopping cart in a store aisle.jpg | Người phụ nữ đẩy xe đẩy hàng trong siêu thị, liên quan đến bài toán tính tổng số tiền mua sắm.
 videos:
   - vesHxleBBJ4 | Bài giảng cùng bài trên YouTube.
 ---

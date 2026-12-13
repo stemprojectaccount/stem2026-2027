@@ -4,6 +4,13 @@ title: Ứng dụng định lí Thalès, định lí Pythagore và tam giác đ�
 nguon: gemini
 timanh: measuring tree height using shadow; using triangle similarity outdoors
 images:
+  - Yosemite National Park (CA, USA), Mariposa Grove of Giant Sequoias, Grizzly Giant -- 2022 -- 2758.jpg | Cây cổ thụ cao lớn trong rừng gợi ý bài toán đo chiều cao gián tiếp.
+  - Yosemite National Park (CA, USA), Mariposa Grove of Giant Sequoias -- 2022 -- 2738.jpg | Khu rừng với những cây cổ thụ cao lớn phục vụ cho việc đo đạc thực tế.
+  - Yosemite National Park (California, USA), Mariposa Grove of Giant Sequoias -- 2012 -- 4587.jpg | Những thân cây to lớn vươn cao tạo tình huống thực tế để tính toán chiều cao.
+  - Bonn, Sterntor -- 2020 -- 6505.jpg | Cây lớn đứng cạnh công trình là bài toán thực tế đo chiều cao bằng hình học.
+  - College of Human Sciences Building at Texas Tech.jpg | Khuân viên trường học có cây xanh giúp học sinh áp dụng kiến thức đo đạc.
+  - Grabill - Deadwood Central RR Engineer Corps-2.jpg | Nhóm kỹ sư dùng dụng cụ đo đạc ngoài trời liên quan đến định lý hình học.
+  - Grabill - Deadwood Central RR Engineer Corps-1.jpg | Các kỹ sư tiến hành đo đạc với dụng cụ chuyên dụng ngoài thực địa.
 videos:
 ---
 ## Mục tiêu

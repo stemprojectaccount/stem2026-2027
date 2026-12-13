@@ -4,6 +4,13 @@ title: Căn bậc hai và căn thức bậc hai
 nguon: gemini
 timanh: square root symbol; math student studying
 images:
+  - Square root of x.svg | Ký hiệu căn bậc hai của số x xuất hiện trong các bài toán đại số lớp 9.
+  - Root symbol.svg | Ký hiệu căn bậc hai quen thuộc giúp học sinh làm quen với phép toán căn thức.
+  - Geometric squares2r.png | Hình vuông lớn chia thành các ô nhỏ minh họa cho tính diện tích và độ dài cạnh.
+  - Compass (drawing tool).jpg | Chiếc compa bằng kim loại màu xanh dùng trong môn hình học để vẽ đường tròn.
+  - 1980s compass drawing tool by Ecobra Made in Western Germany.jpg | Dụng cụ compa vẽ hình kỹ thuật đặt trên nền rêu xanh trong giờ học toán.
+  - CERDEC Math and Science Summer Camp, 2013 (9525544876).jpg | Các em học sinh đang lắp ráp mô hình hình học trong buổi sinh hoạt toán học.
+  - CERDEC Math and Science Summer Camp, 2013 (9525542296).jpg | Thầy giáo đang hướng dẫn học sinh làm thí nghiệm thực tế với các khối hình.
 videos:
   - kmfer5wOaJU | Bài giảng cùng bài trên YouTube.
   - 7v_QdQ5mg9g | Bài giảng trên kênh VietJack Tiểu học & THCS.

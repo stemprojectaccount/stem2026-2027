@@ -4,6 +4,8 @@ title: Khái niệm phương trình và hệ hai phương trình bậc nhất ha
 nguon: gemini
 timanh: two variables equation graph; math classroom chalkboard
 images:
+  - Graph paper pad and examples (16645340674).jpg | Giấy ô ly giúp học sinh vẽ đồ thị biểu diễn nghiệm của phương trình bậc nhất hai ẩn.
+  - Parker Pen-pens set.jpg | Những chiếc bút bi được dùng trong thực tế để lập phương trình tính tổng số tiền mua.
 videos:
   - 6mxCtiRxL_U | Bài giảng cùng bài trên YouTube.
 ---

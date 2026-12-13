@@ -4,6 +4,10 @@ title: Phương trình quy về phương trình bậc nhất một ẩn
 nguon: gemini
 timanh: solving equation online. algebra student math class
 images:
+  - Desmos graphing calculator.webp | Màn hình máy tính hiển thị các đồ thị hàm số trong bài toán phương trình.
+  - TI-81 Calculator on Graph Screen.jpg | Chiếc máy tính cầm tay hiển thị đồ thị hàm số liên quan đến phương trình.
+  - Casio fx-7000GA.jpg | Máy tính bỏ túi hiển thị đồ thị hình sin minh họa cho hàm số.
+  - US Navy 031006-N-2280S-001 Electronics Tecnichian 1st Class Chris Wright checks the work of a group of eighth-grade math students.jpg | Các học sinh đang tập trung thảo luận và giải các bài tập toán học.
 videos:
   - M5eY613Hkog | Bài giảng cùng bài trên YouTube.
   - NuvqobBmxps | Bài giảng trên kênh VietJack Tiểu học & THCS.

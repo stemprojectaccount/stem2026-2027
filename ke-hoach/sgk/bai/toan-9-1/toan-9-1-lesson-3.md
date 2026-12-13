@@ -4,6 +4,11 @@ title: Giải bài toán bằng cách lập hệ phương trình
 nguon: gemini
 timanh: math students solving equations; writing word problems
 images:
+  - Primary school visit DVIDS218762.jpg | Thầy giáo đang hướng dẫn học sinh giải bài toán trên bảng lớp.
+  - Nuke school Sailors "burn midnight oil" studying 150210-F-LR006-068.jpg | Hai học sinh chăm chú thảo luận và giải bài toán trên bảng.
+  - Students participate in Soroban contest 130429-M-LK794-039.jpg | Các học sinh đang tập trung tính toán và giải các bài tập toán.
+  - Balance à tabac 1850.JPG | Cân đĩa bằng đồng với các quả cân tượng trưng cho việc lập phương trình cân bằng.
+  - Modern collapsible balance scale for jewellers 1.jpg | Bộ dụng cụ cân đĩa nhỏ gọn đặt trong hộp gỗ mở.
 videos:
   - 1g7N-gdPpGI | Bài giảng cùng bài trên YouTube.
   - 42YgE2lfWtU | Bài giảng trên kênh VietJack Tiểu học & THCS.

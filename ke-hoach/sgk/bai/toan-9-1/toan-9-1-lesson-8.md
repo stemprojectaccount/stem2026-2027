@@ -4,6 +4,10 @@ title: Khai căn bậc hai với phép nhân và phép chia
 nguon: gemini
 timanh: multiplication and division square roots; math calculation board
 images:
+  - Dual Price Labels - Leva and Euro 06.jpg | Bảng niêm yết giá hàng hóa trong siêu thị gợi liên tưởng đến các phép tính nhân chia.
+  - 28 Borlotti bean variety - food prices at grocery market in Italy.jpg | Các sạp hàng hóa bày bán tại chợ giúp học sinh liên tưởng đến việc đi chợ mua sắm.
+  - Bakery items in Super market with price discount 20211230 151913.jpg | Quầy bánh ngọt trong siêu thị trưng bày các mặt hàng với bảng giá gắn kèm.
+  - Abacus actually in use at kimono shop in Otaru -50418.jpeg | Nhân viên bán hàng đang tính toán giá tiền sản phẩm trên quầy.
 videos:
   - 9BB99-bjBhA | Bài giảng cùng bài trên YouTube.
   - ZirA7EOLKDQ | Bài giảng trên kênh VietJack Tiểu học & THCS.

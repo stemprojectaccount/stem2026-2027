@@ -4,6 +4,10 @@ title: Biến đổi đơn giản và rút gọn biểu thức chứa căn thứ
 nguon: gemini
 timanh: square root math; simplifying radical expressions
 images:
+  - Root symbol.svg | Ký hiệu căn bậc hai quen thuộc giúp học sinh nhận biết biểu thức chứa căn thức.
+  - Square root of x.svg | Công thức căn bậc hai của một biểu thức là cơ sở để thực hiện rút gọn.
+  - Graph-paper-10sqsm-5sqin-4sqin.jpg | Giấy ô vuông giúp học sinh vẽ hình và tính toán các bài toán hình học.
+  - February-March 2011 FrontLines Photo Contest Top Entry (5856806294).jpg | Các học sinh đang chăm chú thảo luận nhóm trong giờ học toán ở lớp.
 videos:
   - cHCdbIcXWGM | Bài giảng cùng bài trên YouTube.
   - gtPvuxw5q3w | Bài giảng trên kênh VietJack Tiểu học & THCS.

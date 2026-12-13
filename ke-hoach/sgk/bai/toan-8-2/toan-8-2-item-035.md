@@ -4,6 +4,10 @@ title: Thực hành tính toán trên phân thức đại số và vẽ đồ th
 nguon: gemini
 timanh: geogebra software graph; algebra calculation screen
 images:
+  - Microsoft Fluent UI – ic fluent math symbols 24 filled.svg | Các ký hiệu toán học cơ bản giúp học sinh thực hiện phép tính trên phân thức đại số
+  - Microsoft Fluent UI – ic fluent math formula 24 filled.svg | Ký hiệu hàm số hỗ trợ học sinh vẽ và khảo sát đồ thị hàm số trên phần mềm
+  - Computing in the 1970's (9717149738).jpg | Học sinh sử dụng máy tính để thực hành tính toán và vẽ đồ thị hàm số
+  - NotoSans - Keyboard And Mouse - 1F5A6.svg | Bàn phím và chuột là các thiết bị nhập liệu để thao tác trên phần mềm toán học
 videos:
 ---
 ## Mục tiêu

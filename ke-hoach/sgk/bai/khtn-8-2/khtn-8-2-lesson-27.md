@@ -1,0 +1,64 @@
+---
+id: khtn-8-2-lesson-27
+title: Thực hành đo năng lượng nhiệt bằng joulemeter
+nguon: gemini
+timanh: science lab joulemeter; measuring thermal energy
+images:
+videos:
+  - rlJIYCdO9X4 | Bài giảng cùng bài trên YouTube.
+  - pkj82U0wQYA | Bài giảng trên kênh VietJack Tiểu học & THCS.
+---
+## Mục tiêu
+- Biết cách sử dụng joulemeter và cảm biến nhiệt độ để đo năng lượng nhiệt trong thí nghiệm.
+- Tính toán chính xác năng lượng nhiệt truyền cho nước dựa trên các số liệu thực tế thu được.
+
+## Kiến thức cần nhớ
+Em hãy tưởng tượng mình đang làm nhà khoa học nhỏ để đo xem cần bao nhiêu nhiệt lượng làm ấm nước. Để thực hiện thí nghiệm này, em cần chuẩn bị bộ dụng cụ gồm bình nhiệt lượng kế, joulemeter, cảm biến nhiệt độ, nguồn điện và cân điện tử để cân khối lượng nước.
+
+- Bước một, em cân khối lượng nước cho vào bình nhiệt lượng kế và ghi lại con số này.
+- Bước hai, em nối joulemeter với nguồn điện và bộ phận nung nóng nước đặt trong bình.
+- Bước ba, em đọc nhiệt độ ban đầu của nước trên cảm biến nhiệt độ trước khi bật nguồn.
+- Bước bốn, em bật nguồn điện, theo dõi thời gian và số đo năng lượng nhiệt trên joulemeter cùng nhiệt độ cuối cùng của nước khi kết thúc.
+
+## Ví dụ
+**Ví dụ 1.** Tính năng lượng nhiệt cung cấp cho nước khi joulemeter chỉ số liệu $E = 1200\text{ J}$ trong quá trình nung nóng.
+Bước 1. Xác định trực tiếp giá trị năng lượng nhiệt từ màn hình joulemeter là $1200\text{ J}$.
+
+## Dễ nhầm
+- Quên không ghi lại nhiệt độ ban đầu của nước trước khi bật nguồn điện làm sai lệch kết quả tính toán.
+
+## Tóm tắt
+- Đo năng lượng nhiệt bằng joulemeter giúp em hiểu rõ hơn về sự truyền nhiệt và định luật bảo toàn năng lượng.
+
+## Câu hỏi
+1. Dụng cụ nào dùng để đo trực tiếp năng lượng nhiệt trong bài thực hành này?
+A. Cân điện tử dùng để xác định chính xác khối lượng của nước.
+B. Joulemeter hiển thị số đo năng lượng nhiệt cung cấp cho hệ thống.
+C. Nhiệt kế y tế dùng để đo thân nhiệt của người làm thí nghiệm.
+D. Bình nhiệt lượng kế giữ cho nhiệt độ nước không bị thoát ra ngoài.
+Đáp án: B
+Giải thích: Joulemeter là thiết bị chuyên dụng dùng để đo trực tiếp lượng năng lượng nhiệt truyền vào vật trong quá trình thí nghiệm.
+
+2. Trước khi bật nguồn điện để nung nóng nước, em cần làm gì với cảm biến nhiệt độ?
+A. Đọc và ghi lại giá trị nhiệt độ ban đầu của nước trong bình.
+B. Rút cảm biến ra ngoài để tránh làm hỏng thiết bị đo số liệu.
+C. Đặt cảm biến ở ngoài không khí để đo nhiệt độ phòng học.
+D. Chỉnh lại thông số kỹ thuật của cảm biến về mức số không.
+Đáp án: A
+Giải thích: Việc đọc và ghi lại nhiệt độ ban đầu của nước rất quan trọng để tính độ tăng nhiệt độ sau khi cung cấp năng lượng nhiệt.
+
+3. Đại lượng nào sau đây cần được đo bằng cân điện tử trước khi tiến hành thí nghiệm?
+A. Thể tích của không gian phòng thí nghiệm.
+B. Khối lượng của lượng nước cho vào bình.
+C. Thời gian dòng điện chạy qua điện trở.
+D. Nhiệt độ cao nhất mà nước có thể đạt.
+Đáp án: B
+Giải thích: Em cần dùng cân điện tử để đo khối lượng nước chính xác trước khi cho vào bình nhiệt lượng kế để làm thí nghiệm.
+
+4. Thiết bị nào kết hợp với joulemeter để theo dõi sự thay đổi nhiệt độ của nước trong bình?
+A. Đồng hồ bấm giây đo thời gian.
+B. Cảm biến nhiệt độ gắn với màn hình.
+C. Thước kẻ dài dùng đo mực nước.
+D. Đèn cồn cung cấp ngọn lửa nhỏ.
+Đáp án: B
+Giải thích: Cảm biến nhiệt độ được sử dụng kết hợp nhằm theo dõi sát sao sự thay đổi nhiệt độ của nước trong suốt quá trình đo.

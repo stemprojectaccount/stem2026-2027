@@ -4,6 +4,13 @@ title: Giải hệ hai phương trình bậc nhất hai ẩn
 nguon: gemini
 timanh: math lesson, two linear equations
 images:
+  - Bar Models generally.svg | Sơ đồ các khối hình minh họa cách biểu diễn và giải bài toán liên quan đến hệ phương trình.
+  - Female student writing and studying at dorm room desk.jpg | Học sinh chăm chú ngồi làm bài tập biến đổi hệ phương trình bậc nhất hai ẩn tại bàn.
+  - Smiling Student Working on Assignments at Desk.jpg | Nam sinh mỉm cười hoàn thành bài tập toán về phương pháp giải hệ phương trình tại bàn học.
+  - Test (student assessment).jpeg | Các học sinh đang tập trung làm bài kiểm tra giải hệ phương trình trong phòng học.
+  - Testtakingstudent.jpg | Học sinh cặm cụi viết lời giải cho các bài toán hệ phương trình trên bàn học.
+  - Student In Uttaradit 2.JPG | Các học sinh ngồi chăm chú viết bài tập toán trong không gian lớp học quen thuộc.
+  - Student in Ban Khung Taphao School 1.JPG | Nhóm học sinh thảo luận và giải bài toán trên giấy khi học tập tại lớp.
 videos:
   - 6mxCtiRxL_U | Bài giảng cùng bài trên YouTube.
   - NbCcz3Zd5HM | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
