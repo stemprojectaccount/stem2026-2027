@@ -3,6 +3,16 @@ id: sudia-9-2-lich-su-lesson-9
 title: Chiến tranh lạnh (1947 – 1989)
 timanh: Berlin Wall; Checkpoint Charlie Berlin
 images:
+  - Berlin wall (16854858619).jpg | Đoạn tường bê tông ngăn cách thành phố Berlin
+  - Berlin wall black and white (7500893888).jpg | Ảnh đen trắng chụp Bức tường Berlin xưa
+  - Berlin Wall remnants, Berlin, July 2024.jpg | Di tích đoạn tường bê tông Berlin còn lại
+  - Vestige du Mur de Berlin.jpg | Phần tường bê tông của Bức tường Berlin
+  - Teile der Berliner Mauer auf dem Gelände.jpg | Các khối bê tông Bức tường Berlin trưng bày
+  - Berlin Friedrichstraße Mauerstreifen Spreeufer Charité elTw Baureihe 475 - LABW - Staatsarchiv Ludwigsburg PL 734 KD 4949.jpg | Hàng rào và tường ngăn dọc bờ sông
+  - Allied Checkpoint in Berlin - U.S. Army Checkpoint (54127743553).jpg | Trạm kiểm soát quân sự tại Berlin xưa
+  - Checkpoint Charlie (1) 1992.jpg | Khu vực trạm kiểm soát Checkpoint Charlie Berlin
+  - Old US Army Checkpoint (27482159322).jpg | Bốt gác trạm kiểm soát Checkpoint Charlie cũ
+  - Checkpoint Charlie Cold War Site (28766939125).jpg | Di tích trạm kiểm soát thời Chiến tranh lạnh
 videos:
   - pc6wf3lnW5E | Bài giảng đúng bài 9, giúp em nắm nguyên nhân, biểu hiện và hậu quả của Chiến tranh lạnh
 ---

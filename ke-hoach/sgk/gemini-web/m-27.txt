@@ -1,0 +1,25 @@
+khtn-9-1-lesson-14 | Khoa học tự nhiên 9 | Cảm ứng điện từ. Nguyên tắc tạo ra dòng điện xoay chiều | Chương IV. Điện từ
+khtn-9-1-lesson-15 | Khoa học tự nhiên 9 | Tác dụng của dòng điện xoay chiều | Chương IV. Điện từ
+khtn-9-1-lesson-16 | Khoa học tự nhiên 9 | Vòng năng lượng trên Trái Đất. Năng lượng hoá thạch | Chương V. Năng lượng với cuộc sống
+khtn-9-1-lesson-17 | Khoa học tự nhiên 9 | Một số dạng năng lượng tái tạo | Chương V. Năng lượng với cuộc sống
+khtn-9-1-lesson-18 | Khoa học tự nhiên 9 | Tính chất chung của kim loại | Chương VI. Kim loại. Sự khác nhau cơ bản giữa phi kim và kim loại
+khtn-9-1-lesson-19 | Khoa học tự nhiên 9 | Dãy hoạt động hoá học | Chương VI. Kim loại. Sự khác nhau cơ bản giữa phi kim và kim loại
+khtn-9-1-lesson-20 | Khoa học tự nhiên 9 | Tách kim loại và việc sử dụng hợp kim | Chương VI. Kim loại. Sự khác nhau cơ bản giữa phi kim và kim loại
+khtn-9-1-lesson-21 | Khoa học tự nhiên 9 | Sự khác nhau cơ bản giữa phi kim và kim loại | Chương VI. Kim loại. Sự khác nhau cơ bản giữa phi kim và kim loại
+khtn-9-1-lesson-22 | Khoa học tự nhiên 9 | Giới thiệu về hợp chất hữu cơ | Chương VII. Giới thiệu về chất hữu cơ. Hydrocarbon và nguồn nhiên liệu
+khtn-9-1-lesson-23 | Khoa học tự nhiên 9 | Alkane | Chương VII. Giới thiệu về chất hữu cơ. Hydrocarbon và nguồn nhiên liệu
+khtn-9-1-lesson-24 | Khoa học tự nhiên 9 | Alkene | Chương VII. Giới thiệu về chất hữu cơ. Hydrocarbon và nguồn nhiên liệu
+khtn-9-2-lesson-25 | Khoa học tự nhiên 9 | Nguồn nhiên liệu | Chương VII. Giới thiệu về chất hữu cơ. Hydrocarbon và nguồn nhiên liệu
+khtn-9-2-lesson-26 | Khoa học tự nhiên 9 | Ethylic alcohol | Chương VIII. Ethylic alcohol và acetic acid
+khtn-9-2-lesson-27 | Khoa học tự nhiên 9 | Acetic acid | Chương VIII. Ethylic alcohol và acetic acid
+khtn-9-2-lesson-28 | Khoa học tự nhiên 9 | Lipid | Chương IX. Lipid. Carbohydrate. Protein. Polymer
+khtn-9-2-lesson-29 | Khoa học tự nhiên 9 | Carbohydrate. Glucose và saccharose | Chương IX. Lipid. Carbohydrate. Protein. Polymer
+khtn-9-2-lesson-30 | Khoa học tự nhiên 9 | Tinh bột và cellulose | Chương IX. Lipid. Carbohydrate. Protein. Polymer
+khtn-9-2-lesson-31 | Khoa học tự nhiên 9 | Protein | Chương IX. Lipid. Carbohydrate. Protein. Polymer
+khtn-9-2-lesson-32 | Khoa học tự nhiên 9 | Polymer | Chương IX. Lipid. Carbohydrate. Protein. Polymer
+khtn-9-2-lesson-33 | Khoa học tự nhiên 9 | Sơ lược về hoá học vỏ Trái Đất và khai thác tài nguyên từ vỏ Trái Đất | Chương X. Khai thác tài nguyên từ vỏ trái đất
+khtn-9-2-lesson-34 | Khoa học tự nhiên 9 | Khai thác đá vôi. Công nghiệp silicate | Chương X. Khai thác tài nguyên từ vỏ trái đất
+khtn-9-2-lesson-35 | Khoa học tự nhiên 9 | Khai thác nhiên liệu hoá thạch. Nguồn carbon. Chu trình carbon và sự ấm lên toàn cầu | Chương X. Khai thác tài nguyên từ vỏ trái đất
+khtn-9-2-lesson-36 | Khoa học tự nhiên 9 | Khái quát về di truyền học | Chương XI. Di truyền học mendel. Cơ sở phân tử của hiện tượng di truyền
+khtn-9-2-lesson-37 | Khoa học tự nhiên 9 | Các quy luật di truyền của Mendel | Chương XI. Di truyền học mendel. Cơ sở phân tử của hiện tượng di truyền
+khtn-9-2-lesson-38 | Khoa học tự nhiên 9 | Nucleic acid và gene | Chương XI. Di truyền học mendel. Cơ sở phân tử của hiện tượng di truyền

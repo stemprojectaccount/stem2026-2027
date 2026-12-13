@@ -1,0 +1,25 @@
+toan-8-1-lesson-1 | Toán 8 | Đơn thức | Chương I. Đa thức
+toan-8-1-lesson-3 | Toán 8 | Phép cộng và phép trừ đa thức | Chương I. Đa thức
+toan-8-1-lesson-4 | Toán 8 | Phép nhân đa thức | Chương I. Đa thức
+toan-8-1-lesson-5 | Toán 8 | Phép chia đa thức cho đơn thức | Chương I. Đa thức
+toan-8-1-lesson-6 | Toán 8 | Hiệu hai bình phương. Bình phương của một tổng hay một hiệu | Chương II. Hằng đẳng thức đáng nhớ và ứng dụng
+toan-8-1-lesson-7 | Toán 8 | Lập phương của một tổng. Lập phương của một hiệu | Chương II. Hằng đẳng thức đáng nhớ và ứng dụng
+toan-8-1-lesson-8 | Toán 8 | Tổng và hiệu hai lập phương | Chương II. Hằng đẳng thức đáng nhớ và ứng dụng
+toan-8-1-lesson-9 | Toán 8 | Phân tích đa thức thành nhân tử | Chương II. Hằng đẳng thức đáng nhớ và ứng dụng
+toan-8-1-lesson-10 | Toán 8 | Tứ giác | Chương III. Tứ giác
+toan-8-1-lesson-11 | Toán 8 | Hình thang cân | Chương III. Tứ giác
+toan-8-1-lesson-12 | Toán 8 | Hình bình hành | Chương III. Tứ giác
+toan-8-1-lesson-13 | Toán 8 | Hình chữ nhật | Chương III. Tứ giác
+toan-8-1-lesson-14 | Toán 8 | Hình thoi và hình vuông | Chương III. Tứ giác
+toan-8-1-lesson-15 | Toán 8 | Định lí Thalès trong tam giác | Chương IV. Định lí thalès
+toan-8-1-lesson-16 | Toán 8 | Đường trung bình của tam giác | Chương IV. Định lí thalès
+toan-8-1-lesson-17 | Toán 8 | Tính chất đường phân giác của tam giác | Chương IV. Định lí thalès
+toan-8-2-lesson-21 | Toán 8 | Phân thức đại số | Chương VI. Phân thức đại số | gợi ý: algebraic fraction math. fraction expression math
+toan-8-2-lesson-22 | Toán 8 | Tính chất cơ bản của phân thức đại số | Chương VI. Phân thức đại số | gợi ý: algebra equation; math fraction board
+toan-8-2-lesson-24 | Toán 8 | Phép nhân và phép chia phân thức đại số | Chương VI. Phân thức đại số | gợi ý: multiplication of fractions; division of algebraic fractions
+toan-8-2-lesson-26 | Toán 8 | Giải bài toán bằng cách lập phương trình | Chương VII. Phương trình bậc nhất và hàm số bậc nhất | gợi ý: word problem math, writing equation on board
+toan-8-2-lesson-27 | Toán 8 | Khái niệm hàm số và đồ thị của hàm số | Chương VII. Phương trình bậc nhất và hàm số bậc nhất | gợi ý: coordinate plane math; graph of a function
+toan-8-2-lesson-33 | Toán 8 | Hai tam giác đồng dạng | Chương IX. Tam giác đồng dạng | gợi ý: two similar triangles; math geometric shapes
+toan-8-2-lesson-35 | Toán 8 | Định lí Pythagore và ứng dụng | Chương IX. Tam giác đồng dạng | gợi ý: right triangle math; geometric shapes
+toan-8-2-lesson-37 | Toán 8 | Hình đồng dạng | Chương IX. Tam giác đồng dạng | gợi ý: similar geometric shapes; toy models and originals
+toan-8-2-lesson-38 | Toán 8 | Hình chóp tam giác đều | Chương X. Một số hình khối trong thực tiễn | gợi ý: triangular pyramid object; 3D geometric shape

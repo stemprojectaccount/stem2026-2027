@@ -4,6 +4,16 @@ title: Dịch vụ
 nguon: gemini
 timanh: Vietnam service sector map; Vietnam trade logistics illustration
 images:
+  - Container ships on Saigon River 2.jpg | Tàu chở container vận tải hàng hóa trên sông
+  - A small vehicle ferry on the Mekong River -a.jpg | Phà chở hành khách và xe qua sông
+  - Can Tho, Vietnam, Bridge at sunrise 2.jpg | Cây cầu dây văng lớn bắc qua sông
+  - Cao-toc-sai-gon-trung-luong-tuonglamphotos.jpg | Tuyến đường cao tốc nhiều làn xe chạy
+  - VIETNAM RAILWAYS TRAIN SE8 NEAR HI VAN PASS EN ROUTE DANANG TO HANOI VIETNAM FEB 2012 (7057649679).jpg | Đoàn tàu hỏa chở khách chạy ven biển
+  - 11-01-2025 Line 1 Ho Chi Minh City metro for Suoi Tien Terminal Station 1.jpg | Đoàn tàu điện đô thị trên đường ray
+  - Cho noi.jpg | Cảnh mua bán hàng hóa trên chợ nổi
+  - Tàu du lịch cặp bến cồn Phụng.jpg | Tàu chở khách du lịch cập bến sông
+  - Benxe.jpg | Khu vực bến xe vận tải hành khách
+  - VietinBank Hanoi.jpg | Tòa nhà trụ sở ngân hàng tại Hà Nội
 videos:
   - AdsOIkmxLL8 | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - R4afKVn7Nk8 | Bài giảng trên kênh VietJack Tiểu học & THCS.

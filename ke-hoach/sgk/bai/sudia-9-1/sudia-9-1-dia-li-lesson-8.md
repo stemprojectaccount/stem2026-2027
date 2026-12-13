@@ -4,6 +4,16 @@ title: Công nghiệp
 nguon: gemini
 timanh: industrial factory Vietnam; manufacturing plant workers
 images:
+  - Hoa Binh Dam in Vietnam.jpg | Đập thủy điện Hòa Bình sản xuất điện
+  - Close-up view of Hoa Binh Dam.jpg | Công trình đập thủy điện lớn trên sông
+  - Brick Factory - Mekong Delta, Vietnam.jpg | Lò sản xuất gạch bên bờ sông đồng bằng
+  - Brickworks beween Hoa Binh and Hanoi.jpg | Cơ sở sản xuất gạch ngói ven đường
+  - Gravel making in Hoa Binh.jpg | Dây chuyền khai thác và nghiền đá xây dựng
+  - Nhà máy Song Thắng.jpg | Khu nhà xưởng sản xuất công nghiệp
+  - Overburden at Opencut Coal Mine.png | Khai trường mỏ than lộ thiên tầng bậc
+  - Hitachi Excavator Loads Coal.png | Máy xúc công nghiệp khai thác khoáng sản
+  - Núi bị khai thác.jpg | Khu vực khai thác đá công nghiệp trên núi
+  - Gravel making in Hoa Binh 2.jpg | Thiết bị nghiền sàng vật liệu xây dựng
 videos:
   - IV9IdFqChIg | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - NC7NnqzRgnU | Bài giảng trên kênh VietJack Tiểu học & THCS.

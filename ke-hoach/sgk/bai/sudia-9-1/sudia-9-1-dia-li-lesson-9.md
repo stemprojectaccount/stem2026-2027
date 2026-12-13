@@ -4,6 +4,14 @@ title: Thực hành: Xác định một số hình thức tổ chức lãnh th�
 nguon: gemini
 timanh: industrial zone map; factory cluster Vietnam
 images:
+  - Cang ben nghe - song saigon ,phường 13, Quận 4, TPHCM, Việt Nam - panoramio.jpg | Khu cảng và kho bãi công nghiệp ven sông
+  - Cảng Bến Nghé.jpg | Hệ thống cần cẩu bốc dỡ tại cảng
+  - Container ships on Saigon River.jpg | Tàu chở hàng tại khu công nghiệp cảng
+  - Brickworks beween Hoa Binh and Hanoi 2.jpg | Cụm lò sản xuất gạch tập trung ven sông
+  - Gravel making in Hoa Binh 3.jpg | Khu vực tập trung thiết bị chế biến đá
+  - Gravel making in Hoa Binh 4.jpg | Bãi tập kết vật liệu tại cơ sở sản xuất
+  - VTI HCM - panoramio.jpg | Tòa nhà trung tâm công nghệ thông tin
+  - Làng miến Cự Đà (cropped).jpg | Điểm sản xuất tiểu thủ công nghiệp làng nghề
 videos:
   - zTgGNpgTbXM | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---

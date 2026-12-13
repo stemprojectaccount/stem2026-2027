@@ -1,0 +1,25 @@
+khtn-9-2-lesson-39 | Khoa học tự nhiên 9 | Tái bản DNA và phiên mã tạo RNA | Chương XI. Di truyền học mendel. Cơ sở phân tử của hiện tượng di truyền
+khtn-9-2-lesson-40 | Khoa học tự nhiên 9 | Dịch mã và mối quan hệ từ gene đến tính trạng | Chương XI. Di truyền học mendel. Cơ sở phân tử của hiện tượng di truyền
+khtn-9-2-lesson-41 | Khoa học tự nhiên 9 | Đột biến gene | Chương XI. Di truyền học mendel. Cơ sở phân tử của hiện tượng di truyền
+khtn-9-2-lesson-42 | Khoa học tự nhiên 9 | Nhiễm sắc thể và bộ nhiễm sắc thể | Chương XII. Di truyền nhiễm sắc thể
+khtn-9-2-lesson-43 | Khoa học tự nhiên 9 | Nguyên phân và giảm phân | Chương XII. Di truyền nhiễm sắc thể
+khtn-9-2-lesson-44 | Khoa học tự nhiên 9 | Nhiễm sắc thể giới tính và cơ chế xác định giới tính | Chương XII. Di truyền nhiễm sắc thể
+khtn-9-2-lesson-45 | Khoa học tự nhiên 9 | Di truyền liên kết | Chương XII. Di truyền nhiễm sắc thể
+khtn-9-2-lesson-46 | Khoa học tự nhiên 9 | Đột biến nhiễm sắc thể | Chương XII. Di truyền nhiễm sắc thể
+khtn-9-2-lesson-47 | Khoa học tự nhiên 9 | Di truyền học với con người | Chương XIII. Di truyền học với con người và đời sống
+khtn-9-2-lesson-48 | Khoa học tự nhiên 9 | Ứng dụng công nghệ di truyền vào đời sống | Chương XIII. Di truyền học với con người và đời sống
+khtn-9-2-lesson-49 | Khoa học tự nhiên 9 | Khái niệm tiến hoá và các hình thức chọn lọc | Chương XIV. Tiến hoá
+khtn-9-2-lesson-50 | Khoa học tự nhiên 9 | Cơ chế tiến hoá | Chương XIV. Tiến hoá
+khtn-9-2-lesson-51 | Khoa học tự nhiên 9 | Sự phát sinh và phát triển sự sống trên Trái Đất | Chương XIV. Tiến hoá
+sudia-6-1-lich-su-lesson-1 | Lịch sử và Địa lí 6 | Lịch sử và cuộc sống | Phần lịch sử | gợi ý: Temple of Literature Hanoi; Vietnam history museum
+sudia-6-1-lich-su-lesson-3 | Lịch sử và Địa lí 6 | Thời gian trong lịch sử | Phần lịch sử | gợi ý: sundial; Chinese lunar calendar
+sudia-6-1-dia-li-lesson-4 | Lịch sử và Địa lí 6 | Kí hiệu và bảng chú giải bản đồ. Tìm đường đi trên bản đồ | Phần địa lí
+sudia-6-1-dia-li-lesson-8 | Lịch sử và Địa lí 6 | Chuyển động của Trái Đất quanh Mặt Trời và hệ quả | Phần địa lí | gợi ý: Earth orbit diagram; seasons of the year illustration
+sudia-6-1-dia-li-lesson-10 | Lịch sử và Địa lí 6 | Cấu tạo của Trái Đất. Các mảng kiến tạo | Phần địa lí | gợi ý: Earth interior structure; tectonic plates map
+sudia-6-1-dia-li-lesson-11 | Lịch sử và Địa lí 6 | Quá trình nội sinh và quá trình ngoại sinh. Hiện tượng tạo núi | Phần địa lí | gợi ý: tectonic plates movement; mountain building process
+sudia-6-1-dia-li-lesson-12 | Lịch sử và Địa lí 6 | Núi lửa và động đất | Phần địa lí | gợi ý: active volcano; seismograph station
+sudia-6-2-lich-su-lesson-17 | Lịch sử và Địa lí 6 | Cuộc đấu tranh bảo tồn và phát triển văn hoá dân tộc của người Việt | Phần lịch sử | gợi ý: betel chewing Vietnam; banh chung
+sudia-6-2-lich-su-lesson-18 | Lịch sử và Địa lí 6 | Bước ngoặt lịch sử đầu thế kỉ X | Phần lịch sử | gợi ý: Bach Dang river stakes; Ngo Quyen
+sudia-6-2-lich-su-lesson-19 | Lịch sử và Địa lí 6 | Vương quốc Chăm-pa từ thế kỉ II đến thế kỉ X | Phần lịch sử | gợi ý: My Son Sanctuary; Cham sculpture Tra Kieu
+sudia-6-2-lich-su-lesson-20 | Lịch sử và Địa lí 6 | Vương quốc Phù Nam | Phần lịch sử | gợi ý: Oc Eo culture artifacts; Funan Vishnu statue
+sudia-6-2-dia-li-lesson-14 | Lịch sử và Địa lí 6 | Thực hành: Đọc lược đồ địa hình tỉ lệ lớn và lát cắt địa hình đơn giản | Phần địa lí

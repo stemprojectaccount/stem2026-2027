@@ -1,0 +1,25 @@
+khtn-6-2-lesson-51 | Khoa học tự nhiên 6 | Tiết kiệm năng lượng | Chương IX. Năng lượng
+khtn-6-2-lesson-52 | Khoa học tự nhiên 6 | Chuyển động nhìn thấy của Mặt Trời. Thiên thể | Chương X. Trái đất và bầu trời
+khtn-6-2-lesson-53 | Khoa học tự nhiên 6 | Mặt Trăng | Chương X. Trái đất và bầu trời
+khtn-6-2-lesson-54 | Khoa học tự nhiên 6 | Hệ Mặt Trời | Chương X. Trái đất và bầu trời
+khtn-6-2-lesson-55 | Khoa học tự nhiên 6 | Ngân Hà | Chương X. Trái đất và bầu trời
+khtn-7-1-lesson-1 | Khoa học tự nhiên 7 | Phương pháp và kĩ năng học tập môn Khoa học tự nhiên | 
+khtn-7-1-lesson-2 | Khoa học tự nhiên 7 | Nguyên tử | Chương I. Nguyên tử sơ lược về bảng tuần hoàn các nguyên tố hoá học
+khtn-7-1-lesson-3 | Khoa học tự nhiên 7 | Nguyên tố hoá học | Chương I. Nguyên tử sơ lược về bảng tuần hoàn các nguyên tố hoá học
+khtn-7-1-lesson-4 | Khoa học tự nhiên 7 | Sơ lược về bảng tuần hoàn các nguyên tố hoá học | Chương I. Nguyên tử sơ lược về bảng tuần hoàn các nguyên tố hoá học
+khtn-7-1-lesson-5 | Khoa học tự nhiên 7 | Phân tử – Đơn chất – Hợp chất | Chương II. Phân tử • liên kết hoá học
+khtn-7-1-lesson-6 | Khoa học tự nhiên 7 | Giới thiệu về liên kết hoá học | Chương II. Phân tử • liên kết hoá học
+khtn-7-1-lesson-7 | Khoa học tự nhiên 7 | Hoá trị và công thức hoá học | Chương II. Phân tử • liên kết hoá học
+khtn-7-1-lesson-8 | Khoa học tự nhiên 7 | Tốc độ chuyển động | Chương III. Tốc độ
+khtn-7-1-lesson-9 | Khoa học tự nhiên 7 | Đo tốc độ | Chương III. Tốc độ
+khtn-7-1-lesson-10 | Khoa học tự nhiên 7 | Đồ thị quãng đường – thời gian | Chương III. Tốc độ
+khtn-7-1-lesson-11 | Khoa học tự nhiên 7 | Thảo luận về ảnh hưởng của tốc độ trong an toàn giao thông | Chương III. Tốc độ
+khtn-7-1-lesson-12 | Khoa học tự nhiên 7 | Sóng âm | Chương IV. Âm thanh
+khtn-7-1-lesson-13 | Khoa học tự nhiên 7 | Độ to và độ cao của âm | Chương IV. Âm thanh
+khtn-7-1-lesson-14 | Khoa học tự nhiên 7 | Phản xạ âm, chống ô nhiễm tiếng ồn | Chương IV. Âm thanh
+khtn-7-1-lesson-15 | Khoa học tự nhiên 7 | Năng lượng ánh sáng. Tia sáng, vùng tối | Chương V. Ánh sáng
+khtn-7-1-lesson-16 | Khoa học tự nhiên 7 | Sự phản xạ ánh sáng | Chương V. Ánh sáng
+khtn-7-1-lesson-17 | Khoa học tự nhiên 7 | Ảnh của vật qua gương phẳng | Chương V. Ánh sáng
+khtn-7-1-lesson-18 | Khoa học tự nhiên 7 | Nam châm | Chương VI. Từ
+khtn-7-1-lesson-19 | Khoa học tự nhiên 7 | Từ trường | Chương VI. Từ
+khtn-7-1-lesson-20 | Khoa học tự nhiên 7 | Chế tạo nam châm điện đơn giản | Chương VI. Từ

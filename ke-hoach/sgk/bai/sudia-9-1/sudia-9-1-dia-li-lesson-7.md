@@ -4,6 +4,16 @@ title: Thực hành: Viết báo cáo về một mô hình sản xuất nông ng
 nguon: gemini
 timanh: Vietnam high-tech agriculture model; Vietnamese farmer smart farming
 images:
+  - Australian volunteer Tamara Baillie worked as a business development officer with the Thanh Xuan Organic project in Vietnam, 2010. Photo- Tamara Baillie - AusAID (10676205523).jpg | Mô hình trồng rau hữu cơ theo luống
+  - A vegetable field, Phước Thạnh commune, Mỹ Tho, Tiền Giang, Vietnam, at February-2022, photo 1.jpg | Cánh đồng trồng rau màu xanh tốt thẳng hàng
+  - Farm land in Da Lat, Vietnam.JPG | Khu nhà kính trồng nông sản ở Đà Lạt
+  - Farm land in Da Lat.jpg | Hệ thống nhà kính sản xuất nông nghiệp
+  - Irrigation in Vietnam - panoramio.jpg | Hệ thống kênh dẫn nước tưới tiêu đồng ruộng
+  - A Faucet water the coffee tree in dry season.jpg | Hệ thống vòi tưới nước cho cây cà phê
+  - Cacao farm, Can Tho (32240062548).jpg | Vườn trồng cây ca cao cho nhiều quả
+  - Lan-ho-diep-da-lat.jpg | Trồng hoa lan hồ điệp trong nhà kính
+  - Dau Tay Viet Nam Da Lat.jpg | Mô hình trồng dâu tây cho quả chín
+  - LÚA ST25 NHIỀU NHÁNH, CÂY CỨNG, LÁ DÀY, ÍT SÂU BỆNH, BÔNG DÀI, HẠT MẨY, KHÔNG ĐỔ NGÃ, NĂNG SUẤT CAO 23-45 screenshot.png | Ruộng giống lúa năng suất cao trĩu bông
 videos:
   - wpLo2BP6Yl0 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---

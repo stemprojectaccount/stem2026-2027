@@ -1,0 +1,25 @@
+van-6-2-item-028 | Ngữ văn 6 | Sọ Dừa | Bài 7. Thế giới cổ tích | gợi ý: poor boy; vietnamese fairy tale
+van-6-2-unit-8 | Ngữ văn 6 | Khác biệt và gần gũi | Bài 8. Khác biệt và gần gũi
+van-6-2-item-032 | Ngữ văn 6 | Xem người ta kìa! (Lạc Thanh) | Bài 8. Khác biệt và gần gũi | gợi ý: people talking; group of students
+van-6-2-item-033 | Ngữ văn 6 | Thực hành tiếng Việt | Bài 8. Khác biệt và gần gũi | gợi ý: vietnamese classroom discussion; students talking together
+van-6-2-item-034 | Ngữ văn 6 | Hai loại khác biệt (Giong-mi Mun) | Bài 8. Khác biệt và gần gũi | gợi ý: multicultural children friends; diverse classroom discussion
+van-6-2-item-035 | Ngữ văn 6 | Thực hành tiếng Việt | Bài 8. Khác biệt và gần gũi | gợi ý: vietnamese classroom lesson. grammar study
+van-6-2-item-036 | Ngữ văn 6 | Bài tập làm văn (trích Nhóc Ni-cô-la: Những chuyện chưa kể, Rơ-nê Gô-xi-nhi và Giăng-giắc Xăng-pê) | Bài 8. Khác biệt và gần gũi
+van-6-2-item-038 | Ngữ văn 6 | Viết bài văn trình bày ý kiến về một hiện tượng (vấn đề) mà em quan tâm | Bài 8. Khác biệt và gần gũi | gợi ý: student writing; classroom discussion
+van-6-2-item-040 | Ngữ văn 6 | Trình bày ý kiến về một hiện tượng (vấn đề) đời sống | Bài 8. Khác biệt và gần gũi | gợi ý: student speaking in class; school presentation
+van-6-2-item-043 | Ngữ văn 6 | Tiếng cười không muốn nghe (Minh Đăng) | Bài 8. Khác biệt và gần gũi | gợi ý: reading a funny story; boy laughing at friend
+van-6-2-unit-9 | Ngữ văn 6 | Trái Đất – ngôi nhà chung | Bài 9. Trái Đất – ngôi nhà chung | gợi ý: planet Earth; nature environment
+van-6-2-item-046 | Ngữ văn 6 | Trái Đất – cái nôi của sự sống (Hồ Thanh Trang) | Bài 9. Trái Đất – ngôi nhà chung
+van-6-2-item-047 | Ngữ văn 6 | Thực hành tiếng Việt | Bài 9. Trái Đất – ngôi nhà chung | gợi ý: earth environment; green forest
+van-6-2-item-048 | Ngữ văn 6 | Các loài chung sống với nhau như thế nào? (Ngọc Phú) | Bài 9. Trái Đất – ngôi nhà chung | gợi ý: animals in nature; diverse wildlife ecosystem
+van-6-2-item-049 | Ngữ văn 6 | Thực hành tiếng Việt | Bài 9. Trái Đất – ngôi nhà chung
+van-6-2-item-050 | Ngữ văn 6 | Trái Đất (Ra-xun Gam-da-tốp) | Bài 9. Trái Đất – ngôi nhà chung
+van-6-2-item-052 | Ngữ văn 6 | Viết biên bản một cuộc họp, cuộc thảo luận | Bài 9. Trái Đất – ngôi nhà chung | gợi ý: meeting minutes template; group discussion note
+van-6-2-item-053 | Ngữ văn 6 | Tóm tắt bằng sơ đồ nội dung của một văn bản đơn giản | Bài 9. Trái Đất – ngôi nhà chung | gợi ý: mind map, drawing notes
+van-6-2-item-055 | Ngữ văn 6 | Thảo luận về giải pháp khắc phục nạn ô nhiễm môi trường | Bài 9. Trái Đất – ngôi nhà chung | gợi ý: environmental pollution solutions; group discussion skills
+van-6-2-item-058 | Ngữ văn 6 | Sinh vật trên Trái Đất được hình thành như thế nào? (Nguyễn Quang Riệu) | Bài 9. Trái Đất – ngôi nhà chung
+van-6-2-unit-10 | Ngữ văn 6 | Cuốn sách tôi yêu | Bài 10. Cuốn sách tôi yêu | gợi ý: children reading books; library with students
+van-6-2-item-062 | Ngữ văn 6 | Thách thức đầu tiên: Mỗi ngày một cuốn sách | Bài 10. Cuốn sách tôi yêu | gợi ý: reading a book; student studying
+van-6-2-item-063 | Ngữ văn 6 | Sách hay cùng đọc | Bài 10. Cuốn sách tôi yêu | gợi ý: reading book children; library bookshelf open
+van-6-2-item-064 | Ngữ văn 6 | Cuốn sách yêu thích | Bài 10. Cuốn sách tôi yêu | gợi ý: book cover; reading a book
+van-6-2-item-065 | Ngữ văn 6 | Gặp gỡ tác giả | Bài 10. Cuốn sách tôi yêu

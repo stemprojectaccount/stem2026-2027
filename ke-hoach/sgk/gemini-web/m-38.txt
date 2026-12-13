@@ -1,0 +1,25 @@
+sudia-6-1-lich-su-lesson-7 | Lịch sử và Địa lí 6 | Ai Cập và Lưỡng Hà cổ đại | Phần lịch sử | gợi ý: Giza pyramids; cuneiform clay tablet
+sudia-6-1-lich-su-lesson-8 | Lịch sử và Địa lí 6 | Ấn Độ cổ đại | Phần lịch sử | gợi ý: Sanchi Stupa; Ashoka pillar
+sudia-6-1-lich-su-lesson-9 | Lịch sử và Địa lí 6 | Trung Quốc cổ đại | Phần lịch sử | gợi ý: Terracotta Army; Great Wall of China
+sudia-6-1-dia-li-lesson-1 | Lịch sử và Địa lí 6 | Hệ thống kinh, vĩ tuyến. Toạ độ địa lí | Phần địa lí | gợi ý: globe grid; map coordinates
+sudia-6-1-dia-li-lesson-3 | Lịch sử và Địa lí 6 | Tỉ lệ bản đồ. Tính khoảng cách thực tế dựa vào tỉ lệ bản đồ | Phần địa lí | gợi ý: map scale; calculating distance
+sudia-6-1-dia-li-lesson-5 | Lịch sử và Địa lí 6 | Lược đồ trí nhớ | Phần địa lí | gợi ý: mental map drawing; sketch map navigation
+sudia-6-1-dia-li-lesson-7 | Lịch sử và Địa lí 6 | Chuyển động tự quay quanh trục của Trái Đất và hệ quả | Phần địa lí | gợi ý: Earth rotation axis; day and night globe
+sudia-6-2-lich-su-lesson-12 | Lịch sử và Địa lí 6 | Sự hình thành và bước đầu phát triển của các vương quốc phong kiến ở Đông Nam Á (từ thế kỉ VII đến thế kỉ X) | Phần lịch sử | gợi ý: Srivijaya empire map; Strait of Malacca map
+sudia-6-2-lich-su-lesson-16 | Lịch sử và Địa lí 6 | Các cuộc khởi nghĩa tiêu biểu giành độc lập trước thế kỉ X | Phần lịch sử | gợi ý: Trung Sisters painting; Lady Trieu statue
+sudia-6-2-dia-li-lesson-13 | Lịch sử và Địa lí 6 | Các dạng địa hình chính trên Trái Đất. Khoáng sản | Phần địa lí | gợi ý: landforms mountain hill plateau plain; iron ore
+sudia-6-2-dia-li-lesson-16 | Lịch sử và Địa lí 6 | Nhiệt độ không khí. Mây và mưa | Phần địa lí | gợi ý: air temperature weather; clouds and rain
+sudia-6-2-dia-li-lesson-20 | Lịch sử và Địa lí 6 | Sông và hồ. Nước ngầm và băng hà | Phần địa lí | gợi ý: river landscape; melting glacier
+sudia-6-2-dia-li-lesson-27 | Lịch sử và Địa lí 6 | Dân số và sự phân bố dân cư trên thế giới | Phần địa lí | gợi ý: world population map; population density map
+sudia-7-1-lich-su-lesson-2 | Lịch sử và Địa lí 7 | Các cuộc phát kiến địa lí và sự hình thành quan hệ sản xuất tư bản chủ nghĩa ở Tây Âu | Chương 1. Tây Âu từ thế kỉ V đến nửa đầu thế kỉ XVI | gợi ý: caravel ship; Magellan voyage map
+sudia-7-1-lich-su-lesson-3 | Lịch sử và Địa lí 7 | Phong trào Văn hoá Phục hưng và Cải cách tôn giáo | Chương 1. Tây Âu từ thế kỉ V đến nửa đầu thế kỉ XVI | gợi ý: Michelangelo David statue; Martin Luther 95 theses
+sudia-7-1-lich-su-lesson-7 | Lịch sử và Địa lí 7 | Vương quốc Lào | Chương 3. Đông Nam Á từ nửa sau thế kỉ X đến nửa đầu thế kỉ XVI | gợi ý: Pha That Luang; Plain of Jars Laos
+sudia-7-1-lich-su-lesson-9 | Lịch sử và Địa lí 7 | Đất nước buổi đầu độc lập (939 – 967) | Chương 4. Đất nước dưới thời các vương triều Ngô – Đinh – Tiền Lê (939 – 1009) | gợi ý: Ngo Quyen victory Bach Dang; Co Loa citadel ancient
+sudia-7-1-dia-li-lesson-4 | Lịch sử và Địa lí 7 | Liên minh châu Âu | Chương 1. Châu Âu | gợi ý: European Union flag; European Union map
+sudia-7-1-dia-li-lesson-8 | Lịch sử và Địa lí 7 | Thực hành: Tìm hiểu về các nền kinh tế lớn và kinh tế mới nổi của châu Á | Chương 2. Châu Á | gợi ý: Asia largest economies map; emerging economies Asia infographic
+sudia-7-1-dia-li-lesson-9 | Lịch sử và Địa lí 7 | Vị trí địa lí, đặc điểm tự nhiên châu Phi | Chương 3. Châu Phi | gợi ý: Africa physical map; Sahara desert
+sudia-7-2-lich-su-lesson-10 | Lịch sử và Địa lí 7 | Đại Cồ Việt thời Đinh và Tiền Lê (968 – 1009) | Chương 4. Đất nước dưới thời các vương triều Ngô – Đinh – Tiền Lê (939 – 1009) | gợi ý: Hoa Lu ancient capital; Dinh Tien Hoang temple
+sudia-7-2-lich-su-lesson-12 | Lịch sử và Địa lí 7 | Cuộc kháng chiến chống quân xâm lược Tống (1075 – 1077) | Chương 5. Đại Việt thời Lý – Trần – Hồ (1009 – 1407) | gợi ý: Ly Thuong Kiet; Cau River Bac Ninh
+sudia-7-2-lich-su-lesson-14 | Lịch sử và Địa lí 7 | Ba lần kháng chiến chống quân xâm lược Mông – Nguyên | Chương 5. Đại Việt thời Lý – Trần – Hồ (1009 – 1407) | gợi ý: Bach Dang river stakes; Tran Hung Dao statue
+sudia-7-2-lich-su-lesson-18 | Lịch sử và Địa lí 7 | Vương quốc Chăm-pa và vùng đất Nam Bộ từ đầu thế kỉ X đến đầu thế kỉ XVI | Chương 7. Vùng đất phía Nam Việt Nam từ đầu thế kỉ X đến đầu thế kỉ XVI | gợi ý: Champa kingdom map; Nam Bo ancient land
+sudia-7-2-dia-li-lesson-11 | Lịch sử và Địa lí 7 | Phương thức con người khai thác, sử dụng và bảo vệ thiên nhiên ở châu Phi | Chương 3. Châu Phi | gợi ý: Africa land use; Africa nature conservation

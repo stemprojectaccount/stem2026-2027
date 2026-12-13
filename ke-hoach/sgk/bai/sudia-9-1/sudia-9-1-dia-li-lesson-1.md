@@ -3,6 +3,16 @@ id: sudia-9-1-dia-li-lesson-1
 title: Dân tộc và dân số
 timanh: Hmong market Vietnam; Vietnam population pyramid
 images:
+  - Hmong marketplace in Ha Giang in 2014 01.jpg | Người dân vùng cao họp chợ phiên
+  - Hmong marketplace in Ha Giang in 2014 02.jpg | Phiên chợ vùng cao đông người mua bán
+  - Hmong Girl in PhoCao HaGiang 2005.JPG | Thiếu nữ mặc trang phục truyền thống
+  - Sa Pa, Bac Ha market 2.jpg | Phụ nữ dân tộc tại chợ Bắc Hà
+  - Hamoung Sapa Children.jpg | Trẻ em vùng cao mặc trang phục thổ cẩm
+  - Red Dao daily life, Vietnam.jpg | Sinh hoạt đời thường của người Dao Đỏ
+  - Red Dao woman with girl, Vietnam.jpg | Phụ nữ và bé gái người Dao Đỏ
+  - Lai Chau people, Vietnam.jpg | Người dân vùng núi tỉnh Lai Châu
+  - Múa sạp.jpg | Mọi người cùng biểu diễn điệu múa sạp
+  - Trang phuc Thai trang.jpg | Trang phục truyền thống của người Thái Trắng
 videos:
 ---
 ## Mục tiêu

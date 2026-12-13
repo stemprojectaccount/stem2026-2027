@@ -1,0 +1,25 @@
+toan-7-1-lesson-15 | Toán 7 | Các trường hợp bằng nhau của tam giác vuông | Chương IV. Tam giác bằng nhau
+toan-7-1-lesson-16 | Toán 7 | Tam giác cân. Đường trung trực của đoạn thẳng | Chương IV. Tam giác bằng nhau
+toan-7-1-lesson-17 | Toán 7 | Thu thập và phân loại dữ liệu | Chương V. Thu thập và biểu diễn dữ liệu
+toan-7-1-lesson-18 | Toán 7 | Biểu đồ hình quạt tròn | Chương V. Thu thập và biểu diễn dữ liệu
+toan-7-1-lesson-19 | Toán 7 | Biểu đồ đoạn thẳng | Chương V. Thu thập và biểu diễn dữ liệu
+toan-7-1-item-034 | Toán 7 | Vẽ hình đơn giản với phần mềm GeoGebra | Hoạt động thực hành trải nghiệm
+toan-7-1-item-035 | Toán 7 | Dân số và cơ cấu dân số Việt Nam | Hoạt động thực hành trải nghiệm
+toan-7-2-lesson-20 | Toán 7 | Tỉ lệ thức | Chương VI. Tỉ lệ thức và đại lượng tỉ lệ
+toan-7-2-lesson-21 | Toán 7 | Tính chất của dãy tỉ số bằng nhau | Chương VI. Tỉ lệ thức và đại lượng tỉ lệ
+toan-7-2-lesson-22 | Toán 7 | Đại lượng tỉ lệ thuận | Chương VI. Tỉ lệ thức và đại lượng tỉ lệ
+toan-7-2-lesson-23 | Toán 7 | Đại lượng tỉ lệ nghịch | Chương VI. Tỉ lệ thức và đại lượng tỉ lệ
+toan-7-2-lesson-27 | Toán 7 | Phép nhân đa thức một biến | Chương VII. Biểu thức đại số và đa thức một biến
+toan-7-2-lesson-29 | Toán 7 | Làm quen với biến cố | Chương VIII. Làm quen với biến cố và xác suất của biến cố
+toan-7-2-lesson-30 | Toán 7 | Làm quen với xác suất của biến cố | Chương VIII. Làm quen với biến cố và xác suất của biến cố
+toan-7-2-lesson-31 | Toán 7 | Quan hệ giữa góc và cạnh đối diện trong một tam giác | Chương IX. Quan hệ giữa các yếu tố trong một tam giác
+toan-7-2-lesson-32 | Toán 7 | Quan hệ giữa đường vuông góc và đường xiên | Chương IX. Quan hệ giữa các yếu tố trong một tam giác
+toan-7-2-lesson-33 | Toán 7 | Quan hệ giữa ba cạnh của một tam giác | Chương IX. Quan hệ giữa các yếu tố trong một tam giác
+toan-7-2-lesson-34 | Toán 7 | Sự đồng quy của ba đường trung tuyến, ba đường phân giác trong một tam giác | Chương IX. Quan hệ giữa các yếu tố trong một tam giác
+toan-7-2-lesson-35 | Toán 7 | Sự đồng quy của ba đường trung trực, ba đường cao trong một tam giác | Chương IX. Quan hệ giữa các yếu tố trong một tam giác
+toan-7-2-lesson-36 | Toán 7 | Hình hộp chữ nhật và hình lập phương | Chương X. Một số hình khối trong thực tiễn
+toan-7-2-item-029 | Toán 7 | Luyện tập | Chương X. Một số hình khối trong thực tiễn
+toan-7-2-lesson-37 | Toán 7 | Hình lăng trụ đứng tam giác và hình lăng trụ đứng tứ giác | Chương X. Một số hình khối trong thực tiễn
+toan-7-2-item-031 | Toán 7 | Luyện tập | Chương X. Một số hình khối trong thực tiễn
+toan-7-2-item-034 | Toán 7 | Vòng quay may mắn | Hoạt động thực hành trải nghiệm
+toan-7-2-item-035 | Toán 7 | Hộp quà và chân đế lịch để bàn của em | Hoạt động thực hành trải nghiệm

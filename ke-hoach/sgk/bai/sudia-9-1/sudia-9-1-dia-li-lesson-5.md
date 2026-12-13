@@ -4,6 +4,16 @@ title: Nông nghiệp
 nguon: gemini
 timanh: rice terrace Vietnam; agricultural products Vietnam
 images:
+  - Agriculture in Vietnam with farmers.jpg | Nông dân làm việc trên cánh đồng lúa
+  - Mai Chau - Arbeit mit Wasserbüffel im Reisfeld.jpg | Nông dân dùng trâu cày ruộng nước
+  - Paddy field (8586596737).jpg | Cánh đồng lúa xanh rộng lớn thẳng cánh
+  - Duck herding in harvested rice field, Vietnam.jpg | Chăn thả đàn vịt trên đồng lúa gặt
+  - Chuong bo.JPG | Đàn bò được chăn nuôi trong chuồng trại
+  - Vietnam - coffee plantation.jpg | Vườn cây cà phê xanh tốt trên đồi
+  - Coffee beans robusta.jpg | Chùm quả cà phê chín đỏ trên cành
+  - Plantation of heveas.jpg | Rừng cây cao su trồng thẳng hàng đều
+  - Đồi chè Ô Quý Hồ.jpg | Những luống chè xanh mướt trên sườn đồi
+  - Qua vai thieu bac giang.jpg | Chùm quả vải thiều chín đỏ tươi
 videos:
   - DP6R1KeQnWM | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - pe42CpZldpg | Bài giảng trên kênh VietJack Tiểu học & THCS.

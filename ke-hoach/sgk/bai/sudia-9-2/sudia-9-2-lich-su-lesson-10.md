@@ -3,6 +3,14 @@ id: sudia-9-2-lich-su-lesson-10
 title: Liên Xô và Đông Âu từ năm 1945 đến năm 1991
 timanh: Yuri Gagarin Vostok; Sputnik 1 satellite
 images:
+  - Гагарин в корабле.jpg | Nhà du hành Yuri Gagarin trong khoang tàu
+  - Гагарин перед полётом.jpg | Yuri Gagarin mặc bộ đồ bay trước giờ phóng
+  - Vostokpanel.JPG | Bảng điều khiển bên trong tàu vũ trụ Vostok
+  - Electrocardiogram of Gagarin.JPG | Bản ghi nhịp tim của nhà du hành Gagarin
+  - Jurij Gagarin cardiogram.JPG | Biểu đồ theo dõi sức khỏe chuyến bay Vostok
+  - Archivband über Gagarins Weltraumflug 1961.jpg | Tài liệu lưu trữ chuyến bay vũ trụ 1961
+  - NASA Press Conference Regarding Vostok 1 Flight - GPN-2002-000153.jpg | Buổi họp báo về chuyến bay tàu Vostok 1
+  - Мемориальная доска Дуба Космос в Тайницком саду Кремля.jpg | Tấm bia kỉ niệm chuyến bay vào vũ trụ
 videos:
   - jeBJuEE_RnA | Bài giảng đúng bài 10, có mốc thời gian rõ ràng về Liên Xô và Đông Âu
 ---

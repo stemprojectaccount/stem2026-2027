@@ -3,6 +3,16 @@ id: sudia-9-1-lich-su-lesson-8
 title: Cách mạng tháng Tám năm 1945
 timanh: Ba Dinh Square Hanoi; Hanoi Opera House August Revolution
 images:
+  - Hanoi Opera House.JPG | Mặt tiền Nhà hát Lớn Hà Nội
+  - Hanoi Opera House (1346056183).jpg | Quảng trường phía trước Nhà hát Lớn
+  - Nhà hát Lớn Hà Nội - 2022-09-02 01.jpg | Toàn cảnh kiến trúc Nhà hát Lớn
+  - Hanoi Opera House 1.jpg | Góc nhìn chính diện Nhà hát Lớn
+  - Viet Minh during August Revolution.jpg | Đoàn người tập trung trong Cách mạng tháng Tám
+  - Viet Minh poster 1945.jpg | Tranh cổ động Việt Minh năm 1945
+  - Chuongtrinhvietminh.jpg | Tài liệu in chương trình của Việt Minh
+  - 10chinhsach.jpg | Tờ in mười chính sách của Việt Minh
+  - Tuyenngon.jpg | Bản in văn kiện Tuyên ngôn Độc lập
+  - Sắc lệnh số 14 ngày 30-01-1946 của Chủ tịch Chính phủ Liên hiệp Lâm thời - Việt Nam Dân chủ Cộng hoà Hồ Chí Minh về việc thiết lập tại Bộ Thanh niên một Nha Thể dục Trung ương.jpg | Văn bản sắc lệnh in trên giấy cũ
 videos:
   - bB6fNwD9PIk | Giảng đúng bài Cách mạng tháng Tám, rõ phần thời cơ và diễn biến.
 ---

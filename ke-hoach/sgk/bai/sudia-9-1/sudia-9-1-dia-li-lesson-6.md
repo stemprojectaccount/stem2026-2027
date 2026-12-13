@@ -4,6 +4,16 @@ title: Lâm nghiệp và thuỷ sản
 nguon: gemini
 timanh: Vietnam forestry; Vietnam aquaculture
 images:
+  - Làng bè.jpg | Khu nhà bè nuôi trồng thủy sản trên sông
+  - FishFarming on Mekong- Song Tien Vietnam.jpg | Các lồng bè nuôi cá trên sông Tiền
+  - VN - ferme perlière.jpg | Khu vực nuôi cấy ngọc trai trên biển
+  - Fish For Sale.jpg | Cá tươi đánh bắt bày bán tại chợ
+  - Fishing Boats, Hoi An, 1966 (49715674708).jpg | Những chiếc thuyền đánh cá neo đậu ven bờ
+  - Fishing woman in Ba be (Unsplash).jpg | Người dân chèo thuyền đánh bắt trên hồ
+  - Jungle Near Tùng Bà Vietnam (157218743).jpeg | Khu rừng cây xanh rậm rạp vùng núi
+  - Nature in Hoa Binh, August 2003 10.jpg | Cảnh quan rừng cây xanh trên sườn núi
+  - Can Gio mangrove forest.jpg | Rừng ngập mặn xanh tốt ven dòng nước
+  - Lignaj kestoj en kamiono Hino en Quang Ngai 01.jpg | Vận chuyển gỗ khai thác trên xe tải
 videos:
   - bildcHY1Xb4 | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - szA63g4oL8Y | Bài giảng trên kênh VietJack Tiểu học & THCS.

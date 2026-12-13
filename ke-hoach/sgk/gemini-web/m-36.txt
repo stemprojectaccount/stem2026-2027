@@ -1,0 +1,25 @@
+toan-8-1-lesson-2 | Toán 8 | Đa thức | Chương I. Đa thức
+toan-8-1-lesson-18 | Toán 8 | Thu thập và phân loại dữ liệu | Chương V. Dữ liệu và biểu đồ
+toan-8-1-lesson-19 | Toán 8 | Biểu diễn dữ liệu bằng bảng, biểu đồ | Chương V. Dữ liệu và biểu đồ | gợi ý: data table; bar chart
+toan-8-1-lesson-20 | Toán 8 | Phân tích số liệu thống kê dựa vào biểu đồ | Chương V. Dữ liệu và biểu đồ | gợi ý: bar chart data analysis; statistical chart study
+toan-8-1-item-035 | Toán 8 | Công thức lãi kép | Hoạt động thực hành trải nghiệm | gợi ý: compound interest calculator; bank saving money
+toan-8-1-item-036 | Toán 8 | Thực hiện tính toán trên đa thức với phần mềm GeoGebra | Hoạt động thực hành trải nghiệm | gợi ý: geogebra software screen; math computer class
+toan-8-1-item-037 | Toán 8 | Vẽ hình đơn giản với phần mềm GeoGebra | Hoạt động thực hành trải nghiệm | gợi ý: geogebra geometry software. draw shapes math
+toan-8-1-item-038 | Toán 8 | Phân tích đặc điểm khí hậu Việt Nam | Hoạt động thực hành trải nghiệm | gợi ý: climate chart Vietnam; weather statistics data
+toan-8-2-lesson-23 | Toán 8 | Phép cộng và phép trừ phân thức đại số | Chương VI. Phân thức đại số | gợi ý: adding algebraic fractions; math classroom students
+toan-8-2-lesson-25 | Toán 8 | Phương trình bậc nhất một ẩn | Chương VII. Phương trình bậc nhất và hàm số bậc nhất | gợi ý: linear equation math, student studying algebra
+toan-8-2-lesson-28 | Toán 8 | Hàm số bậc nhất và đồ thị của hàm số bậc nhất | Chương VII. Phương trình bậc nhất và hàm số bậc nhất | gợi ý: linear function graph; math classroom
+toan-8-2-lesson-29 | Toán 8 | Hệ số góc của đường thẳng | Chương VII. Phương trình bậc nhất và hàm số bậc nhất | gợi ý: linear function graph; slope of line
+toan-8-2-lesson-30 | Toán 8 | Kết quả có thể và kết quả thuận lợi | Chương VIII. Mở đầu về tính xác suất của biến cố | gợi ý: rolling dice, spinning wheel
+toan-8-2-lesson-31 | Toán 8 | Cách tính xác suất của biến cố bằng tỉ số | Chương VIII. Mở đầu về tính xác suất của biến cố | gợi ý: roulette wheel numbers; tossing a coin
+toan-8-2-lesson-32 | Toán 8 | Mối liên hệ giữa xác suất thực nghiệm với xác suất và ứng dụng | Chương VIII. Mở đầu về tính xác suất của biến cố | gợi ý: rolling dice; coin toss statistics
+toan-8-2-lesson-36 | Toán 8 | Các trường hợp đồng dạng của hai tam giác vuông | Chương IX. Tam giác đồng dạng | gợi ý: right angle triangles, similar geometric shapes
+toan-8-2-lesson-39 | Toán 8 | Hình chóp tứ giác đều | Chương X. Một số hình khối trong thực tiễn | gợi ý: square pyramid model; geometric pyramid object
+toan-8-2-item-034 | Toán 8 | Ứng dụng định lí Thalès, định lí Pythagore và tam giác đồng dạng để đo chiều cao, khoảng cách | Hoạt động thực hành trải nghiệm | gợi ý: measuring tree height using shadow; using triangle similarity outdoors
+toan-8-2-item-035 | Toán 8 | Thực hành tính toán trên phân thức đại số và vẽ đồ thị hàm số với phần mềm GeoGebra | Hoạt động thực hành trải nghiệm | gợi ý: geogebra software graph; algebra calculation screen
+toan-9-1-lesson-2 | Toán 9 | Giải hệ hai phương trình bậc nhất hai ẩn | Chương I. Phương trình và hệ hai phương trình bậc nhất hai ẩn | gợi ý: math lesson, two linear equations
+toan-9-1-lesson-3 | Toán 9 | Giải bài toán bằng cách lập hệ phương trình | Chương I. Phương trình và hệ hai phương trình bậc nhất hai ẩn | gợi ý: math students solving equations; writing word problems
+toan-9-1-lesson-4 | Toán 9 | Phương trình quy về phương trình bậc nhất một ẩn | Chương II. Phương trình và bất phương trình bậc nhất một ẩn | gợi ý: solving equation online. algebra student math class
+toan-9-1-lesson-6 | Toán 9 | Bất phương trình bậc nhất một ẩn | Chương II. Phương trình và bất phương trình bậc nhất một ẩn | gợi ý: inequality number line; math classroom basic
+toan-9-1-lesson-7 | Toán 9 | Căn bậc hai và căn thức bậc hai | Chương III. Căn bậc hai và căn bậc ba | gợi ý: square root symbol; math student studying
+toan-9-1-lesson-8 | Toán 9 | Khai căn bậc hai với phép nhân và phép chia | Chương III. Căn bậc hai và căn bậc ba | gợi ý: multiplication and division square roots; math calculation board

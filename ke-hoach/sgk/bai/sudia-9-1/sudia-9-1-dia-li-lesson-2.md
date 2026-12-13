@@ -3,6 +3,16 @@ id: sudia-9-1-dia-li-lesson-2
 title: Phân bố dân cư và các loại hình quần cư
 timanh: Red River Delta village; Ho Chi Minh City skyline
 images:
+  - 20210616 Ho Chi Minh City view from Thu Duc city.png | Khu đô thị cao tầng bên sông Sài Gòn
+  - Saigon and the Saigon River from Bitexco Tower Skydeck.jpg | Nhà cao tầng dày đặc ở trung tâm đô thị
+  - Ho Chi Minh City - 7026715765.jpg | Toàn cảnh khu nhà cao tầng ven sông
+  - Thu Thiem urban area, Saigon (20230705 1505).jpg | Cụm tòa nhà hiện đại khu Thủ Thiêm
+  - District 1 Saigon 4.jpg | Khu vực trung tâm đô thị sầm uất
+  - Lô Lô Chải 2022 - NKS.jpg | Bản làng tập trung dưới chân núi đá
+  - Traditional Thai Dam House - Muong Thanh Valley - Dien Bien Phu - Vietnam - 01 (48178539312).jpg | Ngôi nhà sàn gỗ truyền thống vùng núi
+  - Mai Chau - Häuser im Reisfeld.jpg | Cụm nhà dân nằm giữa cánh đồng lúa
+  - Le village flottant (Chau Doc, Vietnam) (6620629961).jpg | Làng nhà nổi san sát trên mặt sông
+  - Hmong Siedlung.jpg | Xóm nhà nhỏ nằm trên sườn núi cao
 videos:
   - ea9fDG8tbag | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - oaKYNzPzxe0 | Bài giảng trên kênh VietJack Tiểu học & THCS.

@@ -3,6 +3,16 @@ id: sudia-9-1-lich-su-lesson-7
 title: Phong trào cách mạng Việt Nam thời kì 1930 – 1939
 timanh: Nghe Tinh Soviet; Hanoi Grand Palais exhibition
 images:
+  - Museum of Xo Viet Nghe Tinh.jpg | Tòa nhà Bảo tàng Xô Viết Nghệ Tĩnh
+  - Bố cáo của khâm sứ Pháp và đại diện triều đình Đại Nam (Anhxua.vn).jpg | Tờ bố cáo chữ Hán và quốc ngữ
+  - Cộng sản Đảng chi tiễu trừ (共產黨之剿除) - Thanh Nghệ Tịnh Tân Văn (清乂静新聞) - Bùi Quang Tuấn (15 October 2020).jpg | Trang báo cũ Thanh Nghệ Tịnh Tân Văn
+  - Trang viết về sự nổi dậy của nhân dân Nghệ An-Hà Tĩnh (tức phong trào Xô Viết Nghệ Tĩnh).jpg | Trang tư liệu viết về phong trào Nghệ Tĩnh
+  - TranVanCung 3.jpg | Ảnh chân dung nhân vật Trần Văn Cung
+  - TranVanTang.jpg | Tư liệu chân dung nhân vật lịch sử
+  - TranThiLien3.jpg | Ảnh chân dung nữ chiến sĩ cách mạng
+  - Đại Lộ Xô Viết Nghệ Tĩnh.jpg | Tuyến đường mang tên Xô Viết Nghệ Tĩnh
+  - 90 Thợ Nhuộm.JPG | Ngôi nhà số chín mươi phố Thợ Nhuộm
+  - Communist Party Plaque (9754022143).jpg | Biển gắn tường ghi dấu di tích lịch sử
 videos:
   - E7YsZtLeQPY | Giảng đúng bài phong trào 1930 – 1931 và 1936 – 1939, dễ so sánh hai thời kì.
 ---

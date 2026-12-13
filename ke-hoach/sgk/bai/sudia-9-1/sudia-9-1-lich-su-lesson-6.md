@@ -3,6 +3,16 @@ id: sudia-9-1-lich-su-lesson-6
 title: Hoạt động của Nguyễn Ái Quốc và sự thành lập Đảng Cộng sản Việt Nam
 timanh: Nguyen Ai Quoc 1921; Le Paria newspaper
 images:
+  - Thẻ căn cước Nguyễn Ái Quấc (阮愛國) - Ngày bốn tháng chín năm 1919.jpg | Thẻ căn cước mang tên Nguyễn Ái Quấc
+  - Explanation of the name "Nguyễn Ái Quốc" by the head of the Indochina correspondence department in Marseille (9 July 1919).jpg | Tài liệu lưu trữ về tên Nguyễn Ái Quốc
+  - Secret service report about Nguyễn Ái Quốc - Trang đầu của Báo cáo ngày 15 tháng 9 năm 1919.jpg | Trang báo cáo mật thám năm 1919
+  - Nguyễn Tất Thành (阮必誠) security report by the Government-General of French Indo-China (năm 1920).jpg | Hồ sơ mật thám về Nguyễn Tất Thành
+  - Thanh Niên 1926.png | Trang báo Thanh Niên in năm 1926
+  - Ben Nha Rong.JPG | Tòa nhà Bến Nhà Rồng bên bờ sông
+  - Dragon Wharf.jpg | Mặt tiền khu di tích Bến Nhà Rồng
+  - Ho Chi Minh Museum Bến Nhà Rồng.jpg | Kiến trúc bảo tàng tại Bến Nhà Rồng
+  - Tượng Nguyễn Ái Quốc - Nguyễn Tất Thành - Nhà tưởng niệm Bến Nhà Rồng.JPG | Tượng chân dung Nguyễn Ái Quốc trong nhà
+  - Ho Chi Minh (7166037769).jpg | Ảnh chân dung Chủ tịch Hồ Chí Minh
 videos:
   - 7fHTlhTbZcQ | Giảng đúng bài về Nguyễn Ái Quốc và sự thành lập Đảng, theo từng chặng thời gian.
 ---

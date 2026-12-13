@@ -1,0 +1,14 @@
+sudia-7-2-lien-mon-topic-1 | Lịch sử và Địa lí 7 | Các cuộc đại phát kiến địa lí | Chủ đề chung | gợi ý: Age of Discovery map; European explorers routes
+sudia-8-1-lich-su-lesson-5 | Lịch sử và Địa lí 8 | Cuộc xung đột Nam – Bắc triều và Trịnh – Nguyễn | Chương 3. Việt nam từ đầu thế kỉ xvi đến thế kỉ xviii | gợi ý: Gianh River Vietnam; Mac dynasty Cao Bang
+sudia-8-1-lich-su-lesson-7 | Lịch sử và Địa lí 8 | Khởi nghĩa nông dân ở Đàng Ngoài thế kỉ XVIII | Chương 3. Việt nam từ đầu thế kỉ xvi đến thế kỉ xviii | gợi ý: Tam Dao mountains; Dien Bien Muong Thanh valley
+sudia-8-1-lich-su-lesson-8 | Lịch sử và Địa lí 8 | Phong trào Tây Sơn | Chương 3. Việt nam từ đầu thế kỉ xvi đến thế kỉ xviii | gợi ý: Quang Trung statue; Dong Da mound Hanoi
+sudia-8-2-lich-su-lesson-13 | Lịch sử và Địa lí 8 | Sự phát triển của khoa học, kĩ thuật, văn học, nghệ thuật trong các thế kỉ XVIII – XIX | Chương 5. Sự phát triển của khoa học, kĩ thuật, văn học, nghệ thuật trong các thế kỉ xviii – xix | gợi ý: steam locomotive 19th century; Edison light bulb
+sudia-8-2-lich-su-lesson-14 | Lịch sử và Địa lí 8 | Trung Quốc và Nhật Bản từ nửa sau thế kỉ XIX đến đầu thế kỉ XX | Chương 6. Châu á từ nửa sau thế kỉ xix đến đầu thế kỉ xx | gợi ý: Sun Yat-sen; Emperor Meiji
+sudia-8-2-lich-su-lesson-15 | Lịch sử và Địa lí 8 | Ấn Độ và Đông Nam Á từ nửa sau thế kỉ XIX đến đầu thế kỉ XX | Chương 6. Châu á từ nửa sau thế kỉ xix đến đầu thế kỉ xx | gợi ý: Indian Rebellion 1857; King Chulalongkorn
+sudia-8-2-dia-li-lesson-9 | Lịch sử và Địa lí 8 | Thổ nhưỡng Việt Nam | Chương 3. Thổ nhưỡng và sinh vật việt nam | gợi ý: soil layers Vietnam; terraced rice fields Vietnam
+sudia-9-1-lich-su-lesson-1 | Lịch sử và Địa lí 9 | Nước Nga và Liên Xô từ năm 1918 đến năm 1945 | Phần lịch sử - chương 1. Thế giới từ năm 1918 đến năm 1945 | gợi ý: Dnieper hydroelectric station; Soviet Union map 1922
+sudia-9-1-lich-su-lesson-2 | Lịch sử và Địa lí 9 | Châu Âu và nước Mỹ từ năm 1918 đến năm 1945 | Phần lịch sử - chương 1. Thế giới từ năm 1918 đến năm 1945 | gợi ý: Great Depression bread line; Wall Street crash 1929
+sudia-9-1-lich-su-lesson-5 | Lịch sử và Địa lí 9 | Phong trào dân tộc dân chủ trong những năm 1918 – 1930 | Phần lịch sử - chương 2. Việt nam từ năm 1918 đến năm 1945 | gợi ý: Ba Son Shipyard Saigon; Phan Chau Trinh
+sudia-9-1-dia-li-lesson-9 | Lịch sử và Địa lí 9 | Thực hành: Xác định một số hình thức tổ chức lãnh thổ công nghiệp ở nước ta | Phần địa lí - chương 2. Địa lí các ngành kinh tế | gợi ý: industrial zone map; factory cluster Vietnam
+sudia-9-2-lich-su-lesson-10 | Lịch sử và Địa lí 9 | Liên Xô và Đông Âu từ năm 1945 đến năm 1991 | Phần lịch sử - chương 3. Thế giới từ năm 1945 đến năm 1991 | gợi ý: Yuri Gagarin Vostok; Sputnik 1 satellite
+sudia-9-2-lich-su-lesson-11 | Lịch sử và Địa lí 9 | Nước Mỹ và Tây Âu từ năm 1945 đến năm 1991 | Phần lịch sử - chương 3. Thế giới từ năm 1945 đến năm 1991 | gợi ý: March on Washington 1963; Marshall Plan poster

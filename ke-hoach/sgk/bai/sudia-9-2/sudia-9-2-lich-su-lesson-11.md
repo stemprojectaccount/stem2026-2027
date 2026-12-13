@@ -3,6 +3,14 @@ id: sudia-9-2-lich-su-lesson-11
 title: Nước Mỹ và Tây Âu từ năm 1945 đến năm 1991
 timanh: March on Washington 1963; Marshall Plan poster
 images:
+  - Aerial view March on Washington.jpg | Toàn cảnh đoàn người tuần hành tại Washington 1963
+  - Aerial view of crowd and stage at the March on Washington.jpg | Đám đông tập trung trước lễ đài ở Washington
+  - Civil rights march on Washington Lincoln Memorial.jpg | Người dân tuần hành trước Đài tưởng niệm Lincoln
+  - A Young Woman Holds a Banner at the Civil Rights March on Washington, D.C., on August 28, 1963.jpg | Cô gái trẻ cầm biểu ngữ trong đoàn tuần hành
+  - Europe Plan Marshall. Poster 1947.JPG | Áp phích tuyên truyền về Kế hoạch Marshall 1947
+  - Marshall Plan poster.JPG | Áp phích cổ động hợp tác phục hồi châu Âu
+  - Remarks by The Secretary of State.USA.5.06.1947.jpg | Văn bản bài phát biểu của Ngoại trưởng Marshall
+  - Plaque Plan Marshall (en français), hôtel Talleyrand, Paris 1er.jpg | Tấm bảng đồng kỉ niệm Kế hoạch Marshall Paris
 videos:
   - Nmy6B5istvY | Bài giảng đúng bài 11, so sánh rõ nước Mỹ và các nước Tây Âu
 ---

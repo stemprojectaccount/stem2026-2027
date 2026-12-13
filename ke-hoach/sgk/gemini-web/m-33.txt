@@ -1,0 +1,25 @@
+tin-9-1-lesson-5 | Tin học 9 | Tìm hiểu phần mềm mô phỏng | Chủ đề 4. Ứng dụng tin học | gợi ý: flight simulator cockpit; solar system model
+tin-9-1-lesson-6 | Tin học 9 | Thực hành: Khai thác phần mềm mô phỏng | Chủ đề 4. Ứng dụng tin học | gợi ý: simple electric circuit; parabola graph
+tin-9-1-lesson-7 | Tin học 9 | Trình bày thông tin trong trao đổi và hợp tác | Chủ đề 4. Ứng dụng tin học | gợi ý: mind map; line chart example
+tin-9-2-lesson-8 | Tin học 9 | Thực hành: Sử dụng công cụ trực quan trình bày thông tin trong trao đổi và hợp tác | Chủ đề 4. Ứng dụng tin học | gợi ý: student group presentation; mind map
+tin-9-2-lesson-9a | Tin học 9 | Sử dụng công cụ xác thực dữ liệu | A. Sử dụng bảng tính điện tử nâng cao | gợi ý: spreadsheet table; household budget
+tin-9-2-lesson-10a | Tin học 9 | Sử dụng hàm COUNTIF | A. Sử dụng bảng tính điện tử nâng cao | gợi ý: spreadsheet software; household expenses
+tin-9-2-lesson-11a | Tin học 9 | Sử dụng hàm SUMIF | A. Sử dụng bảng tính điện tử nâng cao | gợi ý: SUMIF function spreadsheet; conditional sum Excel
+tin-9-2-lesson-12a | Tin học 9 | Sử dụng hàm IF | A. Sử dụng bảng tính điện tử nâng cao | gợi ý: spreadsheet IF function; Excel IF formula
+tin-9-2-lesson-13a | Tin học 9 | Hoàn thiện bảng tính quản lí tài chính gia đình | A. Sử dụng bảng tính điện tử nâng cao | gợi ý: spreadsheet family budget; Excel budget table
+tin-9-2-lesson-9b | Tin học 9 | Các chức năng chính của phần mềm làm video | B. Làm quen với phần mềm làm video | gợi ý: video editing software; film strip frames
+tin-9-2-lesson-10b | Tin học 9 | Chuẩn bị dữ liệu và dựng video | B. Làm quen với phần mềm làm video | gợi ý: film storyboard; video camera tripod
+tin-9-2-lesson-11b | Tin học 9 | Thực hành: Dựng video theo kịch bản | B. Làm quen với phần mềm làm video | gợi ý: film subtitles; video editing workstation
+tin-9-2-lesson-12b | Tin học 9 | Hoàn thành việc dựng video | B. Làm quen với phần mềm làm video | gợi ý: microphone recording; audio waveform editor
+tin-9-2-lesson-13b | Tin học 9 | Biên tập và xuất video | B. Làm quen với phần mềm làm video | gợi ý: video editing timeline; film clapperboard
+tin-9-2-lesson-14 | Tin học 9 | Giải quyết vấn đề | Chủ đề 5. Giải quyết vấn đề với sự trợ giúp của máy tính | gợi ý: flowchart symbols; classroom bookshelf
+tin-9-2-lesson-15 | Tin học 9 | Bài toán tin học | Chủ đề 5. Giải quyết vấn đề với sự trợ giúp của máy tính | gợi ý: algorithm flowchart; source code screen
+tin-9-2-lesson-16 | Tin học 9 | Thực hành: Lập chương trình máy tính | Chủ đề 5. Giải quyết vấn đề với sự trợ giúp của máy tính | gợi ý: Scratch programming blocks; if else flowchart
+tin-9-2-lesson-17 | Tin học 9 | Tin học và thế giới nghề nghiệp | Chủ đề 6. Hướng nghiệp với tin học | gợi ý: Margaret Hamilton Apollo; server room technician
+gdcd-6-1-lesson-1 | Giáo dục công dân 6 | Tự hào về truyền thống gia đình, dòng họ |  | gợi ý: Vietnamese ancestral altar; Vietnamese pottery village
+gdcd-6-1-lesson-2 | Giáo dục công dân 6 | Yêu thương con người |  | gợi ý: blood donation; flood relief volunteers
+gdcd-6-1-lesson-3 | Giáo dục công dân 6 | Siêng năng, kiên trì |  | gợi ý: student studying desk; rice farmers Vietnam
+gdcd-6-1-lesson-4 | Giáo dục công dân 6 | Tôn trọng sự thật |  | gợi ý: Pinocchio illustration; fake news newspaper
+gdcd-6-1-lesson-5 | Giáo dục công dân 6 | Tự lập |  | gợi ý: children doing chores; child washing dishes
+gdcd-6-1-lesson-6 | Giáo dục công dân 6 | Tự nhận thức bản thân |  | gợi ý: child mirror reflection; self portrait drawing
+gdcd-6-2-lesson-7 | Giáo dục công dân 6 | Ứng phó với tình huống nguy hiểm |  | gợi ý: fire evacuation drill; lightning storm night

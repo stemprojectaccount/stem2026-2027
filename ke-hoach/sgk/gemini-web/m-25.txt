@@ -1,0 +1,25 @@
+khtn-7-1-lesson-21 | Khoa học tự nhiên 7 | Khái quát về trao đổi chất và chuyển hoá năng lượng | Chương VII. Trao đổi chất và chuyển hoá năng lượng ở sinh vật
+khtn-7-2-lesson-22 | Khoa học tự nhiên 7 | Quang hợp ở thực vật | Chương VII. Trao đổi chất và chuyển hoá năng lượng ở sinh vật
+khtn-7-2-lesson-23 | Khoa học tự nhiên 7 | Một số yếu tố ảnh hưởng đến quang hợp | Chương VII. Trao đổi chất và chuyển hoá năng lượng ở sinh vật
+khtn-7-2-lesson-24 | Khoa học tự nhiên 7 | Thực hành: Chứng minh quang hợp ở cây xanh | Chương VII. Trao đổi chất và chuyển hoá năng lượng ở sinh vật
+khtn-7-2-lesson-25 | Khoa học tự nhiên 7 | Hô hấp tế bào | Chương VII. Trao đổi chất và chuyển hoá năng lượng ở sinh vật
+khtn-7-2-lesson-26 | Khoa học tự nhiên 7 | Một số yếu tố ảnh hưởng đến hô hấp tế bào | Chương VII. Trao đổi chất và chuyển hoá năng lượng ở sinh vật
+khtn-7-2-lesson-27 | Khoa học tự nhiên 7 | Thực hành: Hô hấp ở thực vật | Chương VII. Trao đổi chất và chuyển hoá năng lượng ở sinh vật
+khtn-7-2-lesson-28 | Khoa học tự nhiên 7 | Trao đổi khí ở sinh vật | Chương VII. Trao đổi chất và chuyển hoá năng lượng ở sinh vật
+khtn-7-2-lesson-29 | Khoa học tự nhiên 7 | Vai trò của nước và chất dinh dưỡng đối với sinh vật | Chương VII. Trao đổi chất và chuyển hoá năng lượng ở sinh vật
+khtn-7-2-lesson-31 | Khoa học tự nhiên 7 | Trao đổi nước và chất dinh dưỡng ở động vật | Chương VII. Trao đổi chất và chuyển hoá năng lượng ở sinh vật
+khtn-7-2-lesson-32 | Khoa học tự nhiên 7 | Thực hành: Chứng minh thân vận chuyển nước và lá thoát hơi nước | Chương VII. Trao đổi chất và chuyển hoá năng lượng ở sinh vật
+khtn-7-2-lesson-33 | Khoa học tự nhiên 7 | Cảm ứng ở sinh vật và tập tính ở động vật | Chương VIII. Cảm ứng ở sinh vật
+khtn-7-2-lesson-34 | Khoa học tự nhiên 7 | Vận dụng hiện tượng cảm ứng ở sinh vật vào thực tiễn | Chương VIII. Cảm ứng ở sinh vật
+khtn-7-2-lesson-35 | Khoa học tự nhiên 7 | Thực hành: Cảm ứng ở sinh vật | Chương VIII. Cảm ứng ở sinh vật
+khtn-7-2-lesson-36 | Khoa học tự nhiên 7 | Khái quát về sinh trưởng và phát triển ở sinh vật | Chương IX. Sinh trưởng và phát triển ở sinh vật
+khtn-7-2-lesson-37 | Khoa học tự nhiên 7 | Ứng dụng sinh trưởng và phát triển ở sinh vật vào thực tiễn | Chương IX. Sinh trưởng và phát triển ở sinh vật
+khtn-7-2-lesson-38 | Khoa học tự nhiên 7 | Thực hành: Quan sát, mô tả sự sinh trưởng và phát triển ở một số sinh vật | Chương IX. Sinh trưởng và phát triển ở sinh vật
+khtn-8-1-lesson-6 | Khoa học tự nhiên 8 | Tính theo phương trình hoá học | Chương I. Phản ứng hoá học
+khtn-8-2-lesson-24 | Khoa học tự nhiên 8 | Cường độ dòng điện và hiệu điện thế | Chương V. Điện | gợi ý: electric circuit meter; voltage and current
+khtn-8-2-lesson-25 | Khoa học tự nhiên 8 | Thực hành đo cường độ dòng điện và hiệu điện thế | Chương V. Điện | gợi ý: ammeter voltmeter; electrical circuit measurement
+khtn-8-2-lesson-26 | Khoa học tự nhiên 8 | Năng lượng nhiệt và nội năng | Chương VI. Nhiệt | gợi ý: hot water steam; metal spoon in hot tea
+khtn-8-2-lesson-27 | Khoa học tự nhiên 8 | Thực hành đo năng lượng nhiệt bằng joulemeter | Chương VI. Nhiệt | gợi ý: science lab joulemeter; measuring thermal energy
+khtn-8-2-lesson-28 | Khoa học tự nhiên 8 | Sự truyền nhiệt | Chương VI. Nhiệt | gợi ý: heat transfer examples; hot and cold objects
+khtn-8-2-lesson-29 | Khoa học tự nhiên 8 | Sự nở vì nhiệt | Chương VI. Nhiệt | gợi ý: thermal expansion science; metal expansion experiment
+khtn-8-2-lesson-30 | Khoa học tự nhiên 8 | Khái quát về cơ thể người | Chương VII. Sinh học cơ thể người | gợi ý: human body system diagram; anatomy education chart

@@ -1,0 +1,25 @@
+tin-7-2-lesson-16 | Tin học 7 | Thuật toán sắp xếp | Chủ đề 5. Giải quyết vấn đề với sự trợ giúp của máy tính | gợi ý: bubble sort; selection sort
+tin-8-1-lesson-1 | Tin học 8 | Lược sử công cụ tính toán | Chủ đề 1. Máy tính và cộng đồng | gợi ý: Pascaline calculator; ENIAC computer
+tin-8-1-lesson-2 | Tin học 8 | Thông tin trong môi trường số | Chủ đề 2. Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin | gợi ý: data center servers; fake news
+tin-8-1-lesson-3 | Tin học 8 | Thực hành: Khai thác thông tin số | Chủ đề 2. Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin | gợi ý: digital information search; online search skills
+tin-8-1-lesson-4 | Tin học 8 | Đạo đức và văn hoá trong sử dụng công nghệ kĩ thuật số | Chủ đề 3. Đạo đức, pháp luật và văn hoá trong môi trường số | gợi ý: digital ethics; online culture
+tin-8-1-lesson-5 | Tin học 8 | Sử dụng bảng tính giải quyết bài toán thực tế | Chủ đề 4. Ứng dụng tin học | gợi ý: spreadsheet data; computer screen finance
+tin-8-1-lesson-6 | Tin học 8 | Sắp xếp và lọc dữ liệu | Chủ đề 4. Ứng dụng tin học | gợi ý: spreadsheet sort filter; data table sorting
+tin-8-1-lesson-7 | Tin học 8 | Trình bày dữ liệu bằng biểu đồ | Chủ đề 4. Ứng dụng tin học | gợi ý: excel chart; data visualization
+tin-8-1-lesson-8a | Tin học 8 | Làm việc với danh sách dạng liệt kê và hình ảnh trong văn bản | Chủ đề 4. Ứng dụng tin học | gợi ý: bullet list in text document; insert image into document
+tin-8-1-lesson-8b | Tin học 8 | Phần mềm chỉnh sửa ảnh | Chủ đề 4. Ứng dụng tin học | gợi ý: photo editing software; computer editing tools
+tin-8-2-lesson-9a | Tin học 8 | Tạo đầu trang, chân trang cho văn bản | Chủ đề 4. Ứng dụng tin học | gợi ý: page number book; book page header
+tin-8-2-lesson-10a | Tin học 8 | Định dạng nâng cao cho trang chiếu | Chủ đề 4. Ứng dụng tin học | gợi ý: color wheel; projector presentation classroom
+tin-8-2-lesson-11a | Tin học 8 | Sử dụng bản mẫu tạo bài trình chiếu | Chủ đề 4. Ứng dụng tin học | gợi ý: presentation slide; slide show presentation
+tin-8-2-lesson-9b | Tin học 8 | Thay đổi khung hình, kích thước ảnh | Chủ đề 4. Ứng dụng tin học | gợi ý: image cropping; aspect ratio comparison
+tin-8-2-lesson-10b | Tin học 8 | Thêm văn bản, tạo hiệu ứng cho ảnh | Chủ đề 4. Ứng dụng tin học | gợi ý: GIMP screenshot; blurred background photo
+tin-8-2-lesson-11b | Tin học 8 | Thực hành tổng hợp | Chủ đề 4. Ứng dụng tin học | gợi ý: poster design; book fair poster
+tin-8-2-lesson-12 | Tin học 8 | Từ thuật toán đến chương trình | Chủ đề 5. Giải quyết vấn đề với sự trợ giúp của máy tính | gợi ý: Scratch programming; algorithm flowchart
+tin-8-2-lesson-13 | Tin học 8 | Biểu diễn dữ liệu | Chủ đề 5. Giải quyết vấn đề với sự trợ giúp của máy tính | gợi ý: Scratch programming blocks; computer variable
+tin-8-2-lesson-14 | Tin học 8 | Cấu trúc điều khiển | Chủ đề 5. Giải quyết vấn đề với sự trợ giúp của máy tính | gợi ý: robot vacuum cleaner; loop flowchart
+tin-8-2-lesson-15 | Tin học 8 | Gỡ lỗi | Chủ đề 5. Giải quyết vấn đề với sự trợ giúp của máy tính | gợi ý: software debugging; first computer bug moth
+tin-8-2-lesson-16 | Tin học 8 | Tin học với nghề nghiệp | Chủ đề 6. Hướng nghiệp với Tin học | gợi ý: women programmers computer; smart farming sensor
+tin-9-1-lesson-1 | Tin học 9 | Thế giới kĩ thuật số | Chủ đề 1. Máy tính và cộng đồng | gợi ý: microcontroller chip; barcode scanner supermarket
+tin-9-1-lesson-2 | Tin học 9 | Thông tin trong giải quyết vấn đề | Chủ đề 2. Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin | gợi ý: museum opening hours sign; bus timetable
+tin-9-1-lesson-3 | Tin học 9 | Thực hành: Đánh giá chất lượng thông tin | Chủ đề 2. Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin | gợi ý: snake plant pot; internet search laptop
+tin-9-1-lesson-4 | Tin học 9 | Một số vấn đề pháp lí về sử dụng dịch vụ Internet | Chủ đề 3. Đạo đức, pháp luật và văn hoá trong môi trường số | gợi ý: cyberbullying; online privacy protection

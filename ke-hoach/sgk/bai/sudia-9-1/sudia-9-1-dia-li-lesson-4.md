@@ -4,6 +4,16 @@ title: Thực hành: Tìm hiểu vấn đề việc làm ở địa phương và
 nguon: gemini
 timanh: local job opportunities Vietnam; regional income disparity map
 images:
+  - Làng miến Cự Đà.jpg | Người dân phơi miến tại làng nghề
+  - Shell-button-factory-vietnam.jpg | Công nhân làm việc trong xưởng sản xuất
+  - Basket Maker Vietnam.jpg | Người thợ đan sản phẩm thủ công mây tre
+  - Hatter Vietnam.jpg | Người thợ đang làm nón lá thủ công
+  - Mass Producing Pottery.jpg | Các sản phẩm gốm xếp hàng trong xưởng
+  - Gom Thanh Ha.JPG | Người thợ chuốt gốm thủ công bằng tay
+  - Chopping At The Food Market (177379745).jpeg | Người bán hàng chế biến thực phẩm tại chợ
+  - Busy street market (Unsplash).jpg | Cảnh buôn bán nhộn nhịp tại chợ phố
+  - Hoi An market (50693300463).jpg | Tiểu thương bày bán hàng hóa trong chợ
+  - Metiistoj en Vjetnamio.jpg | Người lao động làm nghề thủ công địa phương
 videos:
   - VKhycVgXzcA | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
