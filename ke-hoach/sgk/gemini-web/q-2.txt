@@ -1,352 +1,308 @@
-### khtn-9-2-lesson-35 (Khoa học tự nhiên 9: Khai thác nhiên liệu hoá thạch. Nguồn carbon. Chu trình carbon và sự ấm lên toàn cầu)
-1. Quá trình nào hấp thụ CO2 để tạo chất hữu cơ?
-A. Hô hấp
-B. Quang hợp
-C. Cháy than
-D. Phân hủy
-2. Kho carbon địa chất nào bị khai thác làm nhiên liệu?
-A. Mây
-B. Nước mưa
-C. Than đá
-D. Khí oxygen
-3. Khí nhà kính phát thải khi đốt carbon hoàn toàn là gì?
-A. CO2
-B. H2
-C. He
-D. Ne
-4. Hành động nào có thể giảm phát thải?
-A. Đốt rác tùy ý
-B. Tăng lãng phí điện
-C. Chặt rừng bừa bãi
-D. Tiết kiệm điện và bảo vệ rừng
+### van-7-2-item-048 (Ngữ văn 7: Thuỷ tiên tháng Một (Thô-mát L. Phrít-man))
+1. Vì sao thời điểm hoa nở gây chú ý?
+A. Hoa đổi màu
+B. Hoa biến mất
+C. Hoa nở sớm hơn thường lệ
+D. Hoa không có lá
+2. Để hiểu mức kỉ lục mới nên so với gì?
+A. Kỉ lục trước của cùng đại lượng
+B. Tên địa phương
+C. Số đoạn văn
+D. Tên loài hoa
+3. Dẫn nguồn tin giúp người đọc làm gì?
+A. Tìm vần
+B. Vẽ hoa
+C. Đếm câu
+D. Kiểm tra căn cứ
+4. Chi tiết hoa nở sớm chủ yếu có vai trò gì?
+A. Chỉ cách trồng hoa
+B. Gợi vấn đề từ hiện tượng gần gũi
+C. Dự báo chính xác từng ngày
+D. Thay mọi số liệu
 
-### khtn-9-2-lesson-36 (Khoa học tự nhiên 9: Khái quát về di truyền học)
-1. Hai allele giống nhau ở một gene tạo kiểu gene nào?
-A. Dị hợp
-B. Đồng hợp
-C. Luôn mang đột biến
-D. Không có allele
-2. Đặc điểm quan sát được của sinh vật gọi là gì?
-A. Nucleotide
-B. Gene
-C. Kiểu hình
-D. Nhiễm sắc thể
-3. Người đặt nền tảng cho quy luật di truyền bằng nghiên cứu đậu Hà Lan là ai?
-A. Mendel
-B. Newton
-C. Ohm
-D. Archimedes
-4. Kiểu gene nào dị hợp?
-A. AA
-B. aa
-C. BB
-D. Aa
+### van-7-2-item-049 (Ngữ văn 7: Thực hành tiếng Việt)
+1. Cước chú thường ở đâu?
+A. Bìa sau
+B. Chân trang
+C. Gáy sách
+D. Trang bìa
+2. Điều gì nối từ khó với lời giải thích?
+A. Cùng kí hiệu
+B. Cùng số chữ
+C. Cùng màu giấy
+D. Cùng độ dài
+3. Nếu diễn đạt ý của người khác bằng lời mình, em cần làm gì?
+A. Giấu tên tác giả
+B. Nhận là ý riêng
+C. Ghi nguồn
+D. Đặt toàn bài trong ngoặc kép
+4. Thông tin nào giúp tìm lại sách?
+A. Màu bàn
+B. Giờ đọc
+C. Tên người mượn
+D. Tên sách và tác giả
 
-### khtn-9-2-lesson-37 (Khoa học tự nhiên 9: Các quy luật di truyền của Mendel)
-1. Aa tạo giao tử nào?
-A. Chỉ Aa
-B. A và a
-C. Chỉ AA
-D. Chỉ aa
-2. Aa lai Aa, xác suất aa bằng bao nhiêu?
-A. 1/2
-B. 3/4
-C. 1/4
-D. 1
-3. AaBb phân li độc lập cho bao nhiêu loại giao tử?
-A. 4
-B. 1
-C. 2
-D. 8
-4. Trong phép lai AA với aa, con có kiểu gene nào?
-A. AA
-B. aa
-C. 1/2 AA
-D. Aa
+### van-7-2-item-051 (Ngữ văn 7: Bản tin về hoa anh đào (Nguyễn Vĩnh Nguyên))
+1. Ai viết bản tin hoa hằng năm?
+A. Người bạn làm báo
+B. Một du khách
+C. Người bán hoa
+D. Một học sinh
+2. Vì sao cần quan sát lại mỗi năm?
+A. Tên thành phố đổi
+B. Hoa luôn giống nhau
+C. Tình hình hoa nở thay đổi
+D. Chỉ có hoa giả
+3. Thái độ của người kể với bạn là gì?
+A. Ghen tị
+B. Trân trọng
+C. Thờ ơ
+D. Trách cứ
+4. Văn bản khuyến khích người đọc điều gì?
+A. Chỉ đọc tin giật gân
+B. Bỏ mọi tin xã hội
+C. Hái hoa trên phố
+D. Quan tâm tới thiên nhiên quanh mình
 
-### khtn-9-2-lesson-38 (Khoa học tự nhiên 9: Nucleic acid và gene)
-1. Base nào có trong RNA nhưng không thuộc bốn base thông thường của DNA?
-A. T
-B. U
-C. G
-D. C
-2. A ghép bổ sung với base nào trong DNA?
-A. G
-B. C
-C. T
-D. A
-3. Đơn vị cấu tạo DNA là gì?
-A. Nucleotide
-B. Amino acid
-C. Glucose
-D. Acid béo
-4. Gene thường là đoạn của phân tử nào?
-A. Tinh bột
-B. Lipid
-C. Cellulose
-D. DNA
+### van-8-1-item-031 (Ngữ văn 8: Hịch tướng sĩ (Trần Quốc Tuấn))
+1. Lời hịch trực tiếp hướng đến ai?
+A. Khách du lịch
+B. Sứ giả
+C. Người chép sử
+D. Tướng sĩ dưới quyền
+2. Phần mở đầu chủ yếu dùng cách nào?
+A. Nêu gương lịch sử
+B. Miêu tả phong cảnh
+C. Kể tuổi thơ
+D. Giới thiệu lễ hội
+3. Tác giả phê phán thái độ nào?
+A. Biết ơn
+B. Thờ ơ trước nguy cơ chung
+C. Đoàn kết
+D. Chăm học
+4. Hai viễn cảnh đối lập giúp người nghe làm gì?
+A. Học địa danh
+B. Đếm sự việc
+C. Cân nhắc hệ quả của lựa chọn
+D. Tìm vần
 
-### khtn-9-2-lesson-39 (Khoa học tự nhiên 9: Tái bản DNA và phiên mã tạo RNA)
-1. Sản phẩm trực tiếp của tái bản là gì?
-A. Protein
-B. DNA
-C. Tinh bột
-D. Lipid
-2. Nguyên tắc bán bảo toàn nghĩa là gì?
-A. Hai mạch đều mới
-B. Hai phân tử đều mất mạch
-C. Mỗi DNA con có một mạch cũ và một mạch mới
-D. Chỉ có một DNA con
-3. Trong phiên mã, A trên DNA khuôn ghép với gì?
-A. U
-B. T
-C. G
-D. C
-4. Sản phẩm trực tiếp của phiên mã là gì?
-A. DNA kép
-B. Protein hoàn chỉnh
-C. Glucose
-D. RNA
+### van-8-1-item-034 (Ngữ văn 8: Thực hành tiếng Việt)
+1. Đoạn song song có đặc điểm nào?
+A. Chỉ có một câu
+B. Không có chủ đề chung
+C. Không có câu chủ đề
+D. Luôn có câu kết khái quát
+2. Ba câu về ba tổ có quan hệ gì?
+A. Ngang hàng
+B. Phủ định nhau
+C. Hỏi đáp
+D. Nguyên nhân duy nhất
+3. Đoạn phối hợp có câu chủ đề ở đâu?
+A. Chỉ đầu
+B. Đầu và cuối
+C. Chỉ giữa
+D. Chỉ cuối
+4. Câu cuối của đoạn chuyển đổi nêu gì?
+A. Tên lớp
+B. Một việc mới của tổ Ba
+C. Ngày trực nhật
+D. Kết quả chung
 
-### khtn-9-2-lesson-40 (Khoa học tự nhiên 9: Dịch mã và mối quan hệ từ gene đến tính trạng)
-1. Dịch mã xảy ra tại đâu?
-A. Lục lạp duy nhất
-B. Ribosome
-C. Màng tế bào
-D. Thành tế bào
-2. Một codon gồm bao nhiêu nucleotide?
-A. 1
-B. 2
-C. 3
-D. 4
-3. tRNA có vai trò nào?
-A. Mang amino acid tới ribosome
-B. Tạo tinh bột dự trữ
-C. Thay thế DNA hoàn toàn
-D. Tổng hợp lipid trực tiếp
-4. Mối liên hệ nào đúng?
-A. Protein → DNA → tinh bột
-B. RNA → lipid → DNA
-C. Tính trạng → RNA trước gene
-D. DNA → mRNA → protein → tính trạng
+### van-8-1-item-039 (Ngữ văn 8: Thảo luận về một vấn đề trong đời sống phù hợp với lứa tuổi (ý thức trách nhiệm với cộng đồng của học sinh))
+1. Câu hỏi nào phù hợp nhất để nhóm tìm giải pháp?
+A. Cổng trường màu gì?
+B. Làm sao giữ lối ra thông thoáng?
+C. Ai cao nhất lớp?
+D. Có mấy bàn?
+2. Ai phân phối lượt phát biểu?
+A. Người đi đường
+B. Người quan sát
+C. Người điều hành
+D. Người vắng mặt
+3. Vì sao nên đổi điểm hẹn?
+A. Tránh cản lối ra
+B. Để kéo dài cuộc họp
+C. Để bỏ bạn lại
+D. Vì không cần gặp nhau
+4. Cuối buổi nên làm gì?
+A. Xóa ghi chép
+B. Chỉ nhắc ý đầu
+C. Chuyển đề tài ngay
+D. Tóm tắt kết quả
 
-### khtn-9-2-lesson-41 (Khoa học tự nhiên 9: Đột biến gene)
-1. Dạng nào là đột biến gene?
-A. Mất một cặp nucleotide
-B. Tăng nhiệt nước
-C. Tăng số tế bào do lớn lên
-D. Thoát hơi nước
-2. Đột biến có thể gây ảnh hưởng thế nào?
-A. Luôn có lợi
-B. Có hại, trung tính hoặc có lợi
-C. Luôn gây chết
-D. Luôn mất toàn bộ DNA
-3. Thay thế nucleotide luôn làm đổi amino acid không?
-A. Có, mọi lúc
-B. Chỉ khi ở mọi codon
-C. Không nhất thiết
-D. Chỉ khi DNA có hai mạch
-4. Đột biến cung cấp gì cho tiến hóa?
-A. Ánh sáng
-B. Từ trường
-C. Nước
-D. Allele mới
+### van-8-1-item-046 (Ngữ văn 8: Lễ xướng danh khoa Đinh Dậu (Trần Tế Xương))
+1. Lễ xướng danh nhằm làm gì?
+A. Phát đề
+B. Chọn chỗ ngồi
+C. Công bố người đỗ
+D. Đăng kí thi
+2. Hai câu thực đặt những ai trong thế đối?
+A. Sĩ tử và quan trường
+B. Hai người bạn
+C. Thầy và cha mẹ
+D. Hai nhà thơ
+3. Đưa từ gợi dáng vẻ lên trước chủ thể là gì?
+A. Nói giảm
+B. Đảo ngữ
+C. Ẩn dụ
+D. Chơi chữ
+4. Lời kết hướng người đọc nghĩ đến điều gì?
+A. Màu áo
+B. Thời tiết
+C. Giá giấy
+D. Tình cảnh đất nước
 
-### khtn-9-2-lesson-42 (Khoa học tự nhiên 9: Nhiễm sắc thể và bộ nhiễm sắc thể)
-1. Thành phần chính của NST là gì?
-A. DNA và protein
-B. Nước và muối
-C. Glucose tự do
-D. Lipid thuần túy
-2. Người có bộ NST lưỡng bội bình thường là bao nhiêu?
-A. 23
-B. 46
-C. 44
-D. 92
-3. Loài 2n bằng 12 có n bằng bao nhiêu?
-A. 24
-B. 12
-C. 6
-D. 3
-4. Một NST kép có bao nhiêu chromatid chị em?
-A. 1
-B. 3
-C. 4
-D. 2
+### van-8-1-item-048 (Ngữ văn 8: Lai Tân (Hồ Chí Minh))
+1. Bài thơ thuộc tập nào?
+A. Nhật kí trong tù
+B. Gió đầu mùa
+C. Việt Bắc
+D. Lửa thiêng
+2. Ai được nhắc ở câu thứ ba?
+A. Người tù
+B. Cảnh trưởng
+C. Ban trưởng
+D. Huyện trưởng
+3. Vì sao lời cuối mang ý mỉa mai?
+A. Vì có nhiều màu sắc
+B. Vì trái với các sự việc phía trước
+C. Vì chỉ tả cảnh
+D. Vì có lời đối thoại
+4. Giọng điệu bề mặt của bài nổi bật ở nét nào?
+A. Hoảng hốt
+B. Nức nở
+C. Bình thản
+D. Hô hào
 
-### khtn-9-2-lesson-43 (Khoa học tự nhiên 9: Nguyên phân và giảm phân)
-1. Một tế bào nguyên phân một lần tạo bao nhiêu tế bào con?
-A. 1
-B. 2
-C. 4
-D. 8
-2. Giảm phân bình thường làm số NST thế nào?
-A. Gấp đôi
-B. Không đổi
-C. Giảm một nửa
-D. Bằng 0
-3. NST tương đồng phân li chủ yếu trong lần nào?
-A. Giảm phân I
-B. Giảm phân II
-C. Nguyên phân
-D. Phiên mã
-4. Hai giao tử n kết hợp tạo hợp tử có bộ nào?
-A. n
-B. 3n
-C. 4n
-D. 2n
+### van-8-1-item-050 (Ngữ văn 8: Một số giọng điệu của tiếng cười trong thơ trào phúng (Trần Thị Hoa Lê))
+1. Giọng nào thiên về đùa vui nhẹ nhàng?
+A. Đả kích
+B. Hài hước
+C. Bi thương
+D. Trang nghiêm
+2. Lời khen trái hẳn sự việc có thể tạo giọng gì?
+A. Mỉa mai
+B. Tha thiết
+C. Thành kính
+D. Hoài niệm
+3. Giọng nào biểu thị sự lên án quyết liệt?
+A. Tâm tình
+B. Ngợi ca
+C. Đả kích
+D. Lưu luyến
+4. Nêu ví dụ thơ trong bài nghị luận nhằm làm gì?
+A. Tăng số dòng
+B. Thay toàn bộ lí lẽ
+C. Trang trí
+D. Minh chứng nhận định
 
-### khtn-9-2-lesson-44 (Khoa học tự nhiên 9: Nhiễm sắc thể giới tính và cơ chế xác định giới tính)
-1. Người có 46 NST bình thường có bao nhiêu NST thường?
-A. 22
-B. 44
-C. 45
-D. 23
-2. Trứng người bình thường mang NST giới tính nào?
-A. Y
-B. XY
-C. X
-D. XX
-3. Trứng X kết hợp tinh trùng Y tạo hợp tử nào?
-A. XY
-B. XX
-C. YY
-D. XO
-4. Xác suất tạo XX trong mô hình hai loại tinh trùng ngang nhau là bao nhiêu?
-A. 0%
-B. 25%
-C. 100%
-D. 50%
+### van-8-1-item-057 (Ngữ văn 8: Vịnh cây vông (Nguyễn Công Trứ))
+1. Bài thơ có bao nhiêu câu?
+A. Bốn
+B. Sáu
+C. Tám
+D. Mười
+2. Đặc điểm nào trái với dáng cao lớn?
+A. Gỗ xốp, thiếu chắc chắn
+B. Có cành
+C. Có lá
+D. Có rễ
+3. Đối tượng bị phê phán là ai?
+A. Người trồng cây
+B. Người thích hoa
+C. Người thợ giỏi
+D. Người phô trương nhưng thiếu thực tài
+4. Lời khen kết bài mang giọng gì?
+A. Ngưỡng mộ
+B. Mỉa mai
+C. Thương nhớ
+D. Sợ hãi
 
-### khtn-9-2-lesson-45 (Khoa học tự nhiên 9: Di truyền liên kết)
-1. Nhóm gene liên kết thường nằm ở đâu?
-A. Hai loài khác nhau
-B. Cùng NST
-C. Ngoài tế bào
-D. Trong không khí
-2. AB/ab liên kết hoàn toàn tạo bao nhiêu loại giao tử?
-A. 1
-B. 4
-C. 2
-D. 8
-3. Ai nghiên cứu liên kết gene qua ruồi giấm?
-A. Morgan
-B. Newton
-C. Archimedes
-D. Ohm
-4. Hiện tượng nào có thể tạo tổ hợp allele mới giữa gene liên kết?
-A. Bay hơi
-B. Khúc xạ
-C. Hô hấp
-D. Trao đổi chéo
+### van-8-1-unit-5 (Ngữ văn 8: Những câu chuyện hài)
+1. Điều gì đặc biệt cần chú ý khi đọc kịch?
+A. Mục lục
+B. Chỉ dẫn sân khấu
+C. Giá sách
+D. Số trang
+2. Lời khoe trong ví dụ trái với điều nào?
+A. Bạn ngồi cùng bàn
+B. Trường có trống
+C. Bạn vào lớp muộn
+D. Lớp có cửa
+3. Câu hỏi của bạn cùng bàn nhằm làm gì?
+A. Nhắc khéo
+B. Hỏi đường
+C. Xin phép
+D. Hỏi giờ thật
+4. Muốn hiểu nghĩa hàm ẩn cần dựa vào đâu?
+A. Cỡ chữ
+B. Số tiếng
+C. Độ dài câu
+D. Lời nói và hoàn cảnh
 
-### khtn-9-2-lesson-46 (Khoa học tự nhiên 9: Đột biến nhiễm sắc thể)
-1. Thể một được kí hiệu thế nào?
-A. 3n
-B. 2n-1
-C. 2n+1
-D. 4n
-2. Loài 2n bằng 20, thể ba có bao nhiêu NST?
-A. 19
-B. 20
-C. 21
-D. 30
-3. Đảo đoạn thuộc loại đột biến nào?
-A. Cấu trúc NST
-B. Đa bội
-C. Lệch bội
-D. Chỉ thay một nucleotide
-4. Loài n bằng 6, thể tam bội có bao nhiêu NST?
-A. 6
-B. 12
-C. 24
-D. 18
+### van-8-2-item-021 (Ngữ văn 8: Thực hành tiếng Việt)
+1. “Vội vã” nhấn mạnh điều gì?
+A. Màu sắc
+B. Sự gấp gáp
+C. Kích thước
+D. Vị trí
+2. Cách viết mở đầu bằng “Dưới mái hiên” giới thiệu gì trước?
+A. Nơi chốn
+B. Thời gian
+C. Nguyên nhân
+D. Mục đích
+3. Câu tả mưa dùng từ nào để nối hai đối tượng so sánh?
+A. Gõ
+B. Mái
+C. Tay
+D. Như
+4. Khi tìm phép điệp, cần chú ý gì?
+A. Tên tác giả
+B. Số trang
+C. Yếu tố lặp lại có dụng ý
+D. Dấu chấm cuối bài
 
-### khtn-9-2-lesson-47 (Khoa học tự nhiên 9: Di truyền học với con người)
-1. Phả hệ giúp nghiên cứu điều gì?
-A. Nhiệt độ môi trường
-B. Sự xuất hiện tính trạng qua thế hệ
-C. Tốc độ xe
-D. Cấu tạo thấu kính
-2. Hội chứng Down thường liên quan NST nào?
-A. 1
-B. 10
-C. 21
-D. 23
-3. Thông tin xét nghiệm di truyền riêng tư nên được xử lí thế nào?
-A. Bảo mật và tôn trọng sự đồng ý
-B. Đăng công khai tùy ý
-C. Dùng để trêu chọc
-D. Chia sẻ cho cả trường
-4. Vai trò phù hợp của tư vấn di truyền là gì?
-A. Khẳng định từ ngoại hình
-B. Thay mọi xét nghiệm
-C. Đổ lỗi cho gia đình
-D. Cung cấp thông tin và hỗ trợ lựa chọn chăm sóc
+### van-8-2-item-023 (Ngữ văn 8: Tập làm một bài thơ tự do)
+1. Điểm nào có thể thay đổi trong thơ tự do?
+A. Số tiếng mỗi dòng
+B. Tên tác giả sau mỗi dòng
+C. Nghĩa mọi từ theo ý thích
+D. Bảng chữ cái
+2. Hình ảnh nào được nhân hóa trong khổ mẫu?
+A. Sân
+B. Kì nghỉ
+C. Gió
+D. Dòng thơ
+3. Tách “Một mình” thành dòng riêng gợi điều gì?
+A. Không khí đông đúc
+B. Khoảng lặng vắng bạn
+C. Cuộc đua
+D. Tiếng reo hò
+4. Muốn kiểm tra nhịp nên làm gì?
+A. Chỉ đếm khổ
+B. Bỏ hết dấu câu
+C. Thêm nhiều từ khó
+D. Đọc thành tiếng
 
-### khtn-9-2-lesson-48 (Khoa học tự nhiên 9: Ứng dụng công nghệ di truyền vào đời sống)
-1. Sản phẩm nào được sản xuất nhờ ứng dụng công nghệ di truyền?
-A. Thủy tinh
-B. Insulin
-C. Xi măng
-D. Than đá
-2. Ứng dụng trong nông nghiệp có thể hướng tới gì?
-A. Làm mất mọi gene
-B. Tạo đá vôi
-C. Giống cây có đặc điểm mong muốn
-D. Thay nước bằng khí
-3. Dữ liệu DNA cá nhân cần được bảo vệ vì sao?
-A. Có thể chứa thông tin riêng tư
-B. Không liên quan con người
-C. Luôn vô nghĩa
-D. Chỉ là màu sắc
-4. Trước khi triển khai ứng dụng mới cần làm gì?
-A. Bỏ kiểm định
-B. Dùng tùy ý
-C. Công khai mọi dữ liệu
-D. Đánh giá hiệu quả, an toàn và tác động
-
-### khtn-9-2-lesson-49 (Khoa học tự nhiên 9: Khái niệm tiến hoá và các hình thức chọn lọc)
-1. Tiến hóa được xét chủ yếu qua thay đổi ở đâu?
-A. Một giọt nước
-B. Quần thể qua các thế hệ
-C. Một bữa ăn
-D. Một lần chạy
-2. Chọn giống bắp cải theo đặc điểm lá là hình thức gì?
-A. Quang hợp
-B. Chọn lọc tự nhiên
-C. Chọn lọc nhân tạo
-D. Thụ động điện
-3. Nguồn biến dị di truyền mới có thể xuất hiện từ đâu?
-A. Đột biến
-B. Độ cao tức thời
-C. Âm lượng loa
-D. Vị trí ghế
-4. Yếu tố nào ảnh hưởng đến chọn lọc tự nhiên?
-A. Màu bìa sách
-B. Số slide
-C. Quy ước kí hiệu
-D. Điều kiện môi trường và khả năng sinh sản
-
-### khtn-9-2-lesson-50 (Khoa học tự nhiên 9: Cơ chế tiến hoá)
-1. Ai đề xuất học thuyết tiến hóa dựa vào chọn lọc tự nhiên?
-A. Ohm
-B. Darwin
-C. Mendel
-D. Newton
-2. Nhân tố nào tạo allele mới?
-A. Nở vì nhiệt
-B. Thụ tinh đơn thuần
-C. Đột biến
-D. Khúc xạ
-3. Chọn lọc tự nhiên tác động qua khác biệt nào?
-A. Khả năng sống sót và sinh sản
-B. Số trang SGK
-C. Số giờ một ngày
-D. Màu bút
-4. Yếu tố nào liên quan hình thành loài mới?
-A. Cùng tất cả đặc điểm
-B. Mọi cá thể giống hệt
-C. Nhiệt độ luôn cố định
-D. Cách li sinh sản
+### van-8-2-unit-9 (Ngữ văn 8: Hôm nay và ngày mai)
+1. Câu nào có thể kiểm tra trực tiếp bằng cách đếm?
+A. Sân đẹp nhất vùng.
+B. Sân có ba vũng nước.
+C. Sân thật buồn.
+D. Nên sửa sân.
+2. Từ nào trong ví dụ báo hiệu đề xuất?
+A. Ba
+B. Mưa
+C. Sáng
+D. Nên
+3. Muốn kiến nghị xử lí nước đọng, cần tìm gì?
+A. Nguyên nhân đọng nước
+B. Tên tác giả phim
+C. Số trang sách
+D. Vần thơ
+4. Một ảnh chụp riêng lẻ cho biết rõ nhất điều gì?
+A. Mọi thay đổi tương lai
+B. Toàn bộ lịch sử
+C. Cảnh tại thời điểm chụp
+D. Ý kiến của mọi người
 
