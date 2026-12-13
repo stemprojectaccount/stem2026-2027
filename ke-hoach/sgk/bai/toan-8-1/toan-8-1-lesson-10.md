@@ -1,8 +1,9 @@
 ---
 id: toan-8-1-lesson-10
 title: Tứ giác
+checked: yes
 images:
-  - Parallelogram ABCD and diagonal BD.svg | Đường chéo BD chia tứ giác thành hai tam giác ABD và BCD. Cách chia này cũng áp dụng cho tứ giác lồi bất kì.
+  - Parallelogram and its diagonals.svg | Tứ giác ABCD có đường chéo AC màu hồng và BD màu xanh lá cắt nhau tại E.
 videos:
   - ouGQUeExsb0 | Nhận biết các yếu tố của tứ giác và giải thích tổng bốn góc trong.
   - HVhFi6OO98A | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

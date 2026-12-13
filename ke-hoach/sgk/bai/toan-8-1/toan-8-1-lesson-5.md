@@ -1,8 +1,9 @@
 ---
 id: toan-8-1-lesson-5
 title: Phép chia đa thức cho đơn thức
+checked: yes
 images:
-  - Rectangular prism.svg | Hình hộp chữ nhật minh họa quan hệ thể tích bằng diện tích đáy nhân chiều cao; cần thêm số đo cụ thể để minh họa phép chia đa thức.
+  - Cuboid 02.svg | Hình hộp chữ nhật có đáy ABCD, hai cạnh đáy AB và BC mang kí hiệu a và b, cạnh AE biểu diễn chiều cao.
 videos:
   - fIRJTTGyCfQ | Kiểm tra số mũ từng biến trước khi chia các hạng tử cho một đơn thức.
   - beUJH45Kopk | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
@@ -27,7 +28,7 @@ Với hai đa thức $A,B$ và $B$ khác đa thức 0, nếu tìm được đa t
 - Chia lần lượt được $3x^2y$, $-2x$ và 1. Vậy thương là $3x^2y-2x+1$.
 - Nhân ngược $4xy(3x^2y-2x+1)$ thu được $12x^3y^2-8x^2y+4xy$.
 
-**Ví dụ 2.** Một hình hộp chữ nhật có thể tích $6x^2y+9xy^2$ cm³ và diện tích đáy $3xy$ cm², với $x,y>0$. Tìm chiều cao.
+**Ví dụ 2.** Hình hộp chữ nhật trong hình có $a=3x$ cm, $b=y$ cm, thể tích $6x^2y+9xy^2$ cm³ và diện tích đáy $3xy$ cm², với $x,y>0$. Tìm chiều cao $AE$.
 
 - Chia thể tích cho diện tích đáy, ta có $(6x^2y+9xy^2):(3xy)$.
 - Hạng tử thứ nhất cho $2x$, hạng tử thứ hai cho $3y$. Chiều cao bằng $2x+3y$ cm.

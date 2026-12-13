@@ -1,0 +1,1663 @@
+### khtn-8-2-lesson-43
+Bài: Khoa học tự nhiên 8 – Quần xã sinh vật
+## Mục tiêu
+- Nêu được khái niệm quần xã sinh vật và các đặc trưng cơ bản của quần xã.
+- Lấy được ví dụ thực tế về một quần xã sinh vật quanh ta.
+
+## Kiến thức cần nhớ
+Em hãy quan sát khu vườn rau nhà mình, em sẽ thấy không chỉ có rau cải mà còn có cả sâu ăn lá, chim sẻ, giun đất và nhiều loài vi sinh vật cùng sinh sống. 
+
+Quần xã sinh vật là tập hợp các quần thể sinh vật thuộc nhiều loài khác nhau, cùng sống trong một không gian và thời gian nhất định, có mối quan hệ gắn bó mật thiết với nhau và với môi trường.
+
+- Độ đa dạng của quần xã thể hiện qua số lượng loài và số lượng cá thể của mỗi loài.
+- Loài ưu thế là loài đóng vai trò quan trọng trong quần xã do số lượng nhiều hoặc sinh khối lớn.
+- Loài đặc trưng là loài chỉ có ở một quần xã nào đó hoặc có số lượng nhiều hơn hẳn các loài khác.
+- Mối quan hệ giữa các loài gồm hỗ trợ như cộng sinh, hợp tác và đối kháng như cạnh tranh, ký sinh, sinh vật ăn sinh vật khác.
+
+## Ví dụ
+**Ví dụ 1.** Xác định loài ưu thế trong một khu rừng thông.
+Bước 1. Quan sát không gian sống và thống kê các loài sinh vật chủ yếu có trong khu rừng đó.
+Bước 2. Nhận thấy cây thông chiếm sinh khối lớn nhất và tạo ra điều kiện sống cho các loài khác, vậy cây thông là loài ưu thế.
+
+## Dễ nhầm
+- Nhầm lẫn giữa quần thể sinh vật chỉ gồm các cá thể cùng một loài với quần xã sinh vật bao gồm nhiều loài khác nhau.
+
+## Tóm tắt
+- Quần xã sinh vật là tập hợp nhiều quần thể sinh vật cùng chung sống trong một không gian.
+- Quần xã có các đặc trưng cơ bản như độ đa dạng, loài ưu thế và loài đặc trưng.
+- Các loài trong quần xã có mối quan hệ hỗ trợ hoặc đối kháng lẫn nhau.
+CÂU HỎI
+1. Tập hợp các quần thể sinh vật thuộc nhiều loài khác nhau cùng sống ở một khu vực trong một khoảng thời gian nhất định được gọi là gì?
+A. Quần xã sinh vật.
+B. Quần thể sinh vật.
+C. Hệ sinh thái rừng.
+D. Môi trường sống.
+2. Loài sinh vật đóng vai trò quan trọng hàng đầu trong quần xã do có số lượng nhiều hoặc sinh khối lớn được gọi là gì?
+A. Loài đặc trưng.
+B. Loài ưu thế.
+C. Loài ngẫu nhiên.
+D. Loài bản địa.
+3. Trong các mối quan hệ sinh học sau đây, mối quan hệ nào thuộc nhóm quan hệ đối kháng giữa các loài trong quần xã?
+A. Cộng sinh giữa vi khuẩn nốt sần và cây họ Đậu.
+B. Hợp tác giữa chim mỏ đỏ và loài thú lớn.
+C. Cạnh tranh giành thức ăn giữa các loài thú ăn thịt.
+D. Hội sinh giữa cá ép và cá lớn dưới đại dương.
+4. Yếu tố nào sau đây không phải là đặc trưng cơ bản của một quần xã sinh vật tự nhiên?
+A. Độ đa dạng về số lượng loài sinh vật.
+B. Tỷ lệ đực cái trong từng quần thể nhỏ.
+C. Sự có mặt của loài ưu thế trong sinh cảnh.
+D. Sự xuất hiện của loài đặc trưng cho khu vực.
+
+### khtn-8-2-lesson-44
+Bài: Khoa học tự nhiên 8 – Hệ sinh thái
+## Mục tiêu
+- Nêu được khái niệm hệ sinh thái và lấy ví dụ minh họa về hệ sinh thái.
+- Phân tích được các thành phần cấu trúc của một hệ sinh thái.
+
+## Kiến thức cần nhớ
+Em hãy quan sát một cái ao nhỏ trong vườn trường, nơi có cá bơi lội, rong rêu phát triển cùng ánh sáng mặt trời và nguồn nước. Đó chính là một hệ sinh thái thu nhỏ. Hệ sinh thái bao gồm quần xã sinh vật và môi trường sống của chúng, hay còn gọi là sinh cảnh. Trong hệ thống này, các sinh vật luôn có tác động qua lại lẫn nhau và với các yếu tố vô sinh xung quanh.
+
+- Thành phần vô sinh: các yếu tố không có sự sống như ánh sáng, nhiệt độ, nước, không khí và đất đá.
+- Thành phần hữu sinh: các sinh vật trong quần xã, được chia thành ba nhóm chính.
+- Sinh vật sản xuất: chủ yếu là thực vật có khả năng tự tổng hợp chất hữu cơ từ các chất vô sinh nhờ quá trình quang hợp.
+- Sinh vật tiêu thụ: gồm động vật ăn thực vật và động vật ăn thịt, không tự tổng hợp được chất hữu cơ mà phải lấy từ sinh vật khác.
+- Sinh vật phân giải: gồm vi khuẩn và nấm, có vai trò phân hủy xác sinh vật và chất thải thành chất dinh dưỡng cho đất.
+
+## Ví dụ
+**Ví dụ 1.** Xác định thành phần vô sinh trong hệ sinh thái rừng mưa nhiệt đới.
+Bước 1. Nhận diện các yếu tố không có sự sống trong khu vực rừng mưa.
+Bước 2. Chọn ra các yếu tố như ánh sáng mặt trời, lượng mưa lớn, nhiệt độ cao và đất đai màu mỡ.
+
+**Ví dụ 2.** Phân loại nhóm sinh vật tiêu thụ trong hệ sinh thái đồng cỏ.
+Bước 1. Tìm các sinh vật không tự tổng hợp được chất hữu cơ trong đồng cỏ.
+Bước 2. Xác định các loài như châu chấu ăn cỏ và ếch nhái ăn côn trùng là sinh vật tiêu thụ.
+
+## Dễ nhầm
+- Nhầm lẫn giữa sinh vật sản xuất và sinh vật tiêu thụ vì nghĩ rằng tất cả thực vật và động vật đều giống nhau.
+
+## Tóm tắt
+- Hệ sinh thái gồm quần xã sinh vật và môi trường sống của chúng.
+- Cấu trúc hệ sinh thái gồm thành phần vô sinh và thành phần hữu sinh.
+- Thành phần hữu sinh gồm sinh vật sản xuất, sinh vật tiêu thụ và sinh vật phân giải.
+CÂU HỎI
+1. Thành phần nào sau đây thuộc nhóm sinh vật phân giải trong hệ sinh thái?
+A. Cây xanh quang hợp tạo ra chất hữu cơ.
+B. Vi khuẩn và nấm mốc sống hoại sinh.
+C. Con bò ăn cỏ trên đồng cỏ xanh.
+D. Chim ăn sâu trên cành cây cao.
+2. Hệ sinh thái bao gồm những thành phần cơ bản nào?
+A. Chỉ có các loài động vật và thực vật sống trong cùng một khu vực.
+B. Chỉ có các yếu tố không có sự sống như đất, nước và không khí.
+C. Quần xã sinh vật cùng với môi trường sống của chúng là sinh cảnh.
+D. Các loài sinh vật sản xuất và sinh vật tiêu thụ không cần ánh sáng.
+3. Nhóm sinh vật nào có khả năng tự tổng hợp chất hữu cơ từ các chất vô sinh?
+A. Sinh vật tiêu thụ bậc cao chuyên ăn thịt.
+B. Sinh vật phân giải xác chết và chất thải.
+C. Sinh vật sản xuất như thực vật và tảo.
+D. Động vật ăn thực vật sống ở trong rừng.
+4. Phát biểu nào sau đây đúng khi nói về thành phần vô sinh của hệ sinh thái?
+A. Bao gồm tất cả các loài vi khuẩn và nấm có trong đất.
+B. Bao gồm các yếu tố không có sự sống như ánh sáng và nước.
+C. Bao gồm toàn bộ các loài động vật ăn thực vật và ăn thịt.
+D. Bao gồm các loài thực vật xanh đóng vai trò tạo ra chất hữu cơ.
+
+### khtn-8-2-lesson-45
+Bài: Khoa học tự nhiên 8 – Sinh quyển
+## Mục tiêu
+- Nêu được khái niệm sinh quyển và các khu sinh học trên Trái Đất.
+- Trân trọng ý nghĩa của sinh quyển đối với sự sống nhân loại.
+
+## Kiến thức cần nhớ
+Em hãy quan sát một khu rừng xanh mát quanh nhà, em có biết toàn bộ sinh vật sống trên Trái Đất tạo thành một lớp vỏ đặc biệt không.
+- Khái niệm: Sinh quyển là thể tổng thể toàn bộ các sinh vật sống trên Trái Đất, bao gồm phần dưới của khí quyển, toàn bộ thủy quyển và phần trên của thạch quyển.
+- Giới hạn: Sinh quyển kéo dài từ đáy vực thẳm đại dương sâu nhất đến lớp đất đá trên cạn và tầng thấp của không gian.
+- Các khu sinh học: Là những vùng sinh thái lớn trên cạn phân hóa theo khí hậu, bao gồm khu sinh học trên cạn như rừng mưa nhiệt đới, hoang mạc, đồng rêu và khu sinh học dưới nước như nước ngọt và nước mặn.
+
+## Ví dụ
+**Ví dụ 1.** Xác định thành phần cấu tạo chính của sinh quyển.
+Bước 1. Em nhớ lại các tầng bao quanh Trái Đất gồm không khí, nước và đất đá.
+Bước 2. Sinh vật phân bố ở cả ba tầng này nên sinh quyển bao gồm phần dưới khí quyển, toàn bộ thủy quyển và phần trên thạch quyển.
+
+## Dễ nhầm
+- Nhầm lẫn giữa sinh quyển và các hệ sinh thái nhỏ bé. Sinh quyển là hệ thống lớn nhất bao trùm tất cả các hệ sinh thái trên Trái Đất.
+
+## Tóm tắt
+- Sinh quyển là lớp vỏ chứa toàn bộ sinh vật của Trái Đất.
+- Sinh quyển bao gồm thạch quyển, thủy quyển và khí quyển.
+- Các khu sinh học trên cạn và dưới nước tạo nên sự đa dạng của sinh quyển.
+CÂU HỎI
+1. Sinh quyển trên Trái Đất bao gồm những thành phần nào theo không gian phân bố?
+A. Chỉ có phần đất liền trên cạn nơi con người xây dựng các khu đô thị và nhà cửa sinh sống.
+B. Phần dưới của khí quyển, toàn bộ lớp nước thủy quyển và phần trên cùng của thạch quyển.
+C. Chỉ có các vùng nước ngọt ở sông suối và các vùng biển sâu bao la trên khắp hành tinh.
+D. Toàn bộ các tầng khí quyển bao quanh Trái Đất từ mặt đất cho đến không gian vũ trụ xa xôi.
+2. Khu sinh học nào sau đây thuộc nhóm các khu sinh học trên cạn được phân chia theo khí hậu?
+A. Khu sinh học nước ngọt trong các ao hồ.
+B. Khu sinh học rừng mưa nhiệt đới.
+C. Khu sinh học nước mặn ngoài đại dương.
+D. Khu sinh học cửa sông ven bờ biển.
+3. Giới hạn phía dưới của sinh quyển kéo dài đến đâu trong lòng Trái Đất?
+A. Đến tâm của Trái Đất nơi có nhiệt độ và áp suất cực kỳ lớn.
+B. Xuống sâu tận lớp Man-ti của Trái Đất dưới lớp vỏ cứng.
+C. Đến phần trên của thạch quyển nơi có sinh vật tồn tại.
+D. Chỉ ở ngay trên bề mặt đất không sâu xuống dưới lòng đất.
+4. Ý nghĩa sinh học quan trọng nhất của sinh quyển đối với hành tinh chúng ta là gì?
+A. Cung cấp toàn bộ năng lượng nhiệt lượng từ ánh sáng Mặt Trời cho vũ trụ.
+B. Là nơi chứa đựng, duy trì sự sống và kết nối các dòng vật chất toàn cầu.
+C. Làm thay đổi hoàn toàn cấu trúc địa chất bên trong sâu của lòng Trái Đất.
+D. Tạo ra lớp khí quyển dày đặc để ngăn chặn hoàn toàn các tia vũ trụ.
+
+### khtn-8-2-lesson-46
+Bài: Khoa học tự nhiên 8 – Cân bằng tự nhiên
+## Mục tiêu
+- Nêu khái niệm cân bằng tự nhiên và các nguyên nhân phá vỡ cân bằng.
+- Giải thích và đề xuất cách duy trì cân bằng của hệ sinh thái.
+
+## Kiến thức cần nhớ
+Trong hệ sinh thái, số lượng cá thể của các quần thể luôn có thể thay đổi. **Cân bằng tự nhiên** là trạng thái ổn định tương đối của hệ sinh thái, trong đó các thành phần duy trì quan hệ phù hợp với nhau và với môi trường.
+
+Sinh vật ăn thịt điều chỉnh số lượng con mồi. Nguồn thức ăn, nơi ở, sinh vật gây bệnh cũng ảnh hưởng tới kích thước quần thể. Khi nguồn thức ăn ít, quần thể có thể giảm số lượng. Các mối quan hệ này góp phần điều chỉnh sự biến động.
+
+Cháy rừng, hạn hán, lũ lụt hoặc hoạt động của con người như khai thác quá mức, phá rừng và đưa loài ngoại lai xâm hại vào môi trường có thể làm mất cân bằng. Hệ sinh thái suy giảm đa dạng sinh học và khả năng phục hồi.
+
+Cần bảo vệ sinh cảnh, khai thác tài nguyên hợp lí, bảo tồn loài bản địa và theo dõi các biến động.
+
+## Ví dụ
+**Ví dụ 1.** Nếu số lượng chim ăn sâu giảm mạnh, điều gì có thể xảy ra? Bước 1. Chim giảm làm áp lực săn mồi đối với sâu giảm. Bước 2. Sâu có thể tăng và làm nhiều lá cây bị hại.
+
+**Ví dụ 2.** Ao bị mất nhiều cây thủy sinh do ô nhiễm. Hãy nêu biện pháp. Bước 1. Tìm và ngăn nguồn gây ô nhiễm. Bước 2. Khôi phục nơi sống thích hợp để các loài phục hồi.
+
+## Dễ nhầm
+- Cân bằng tự nhiên vẫn cho phép các quần thể biến động trong giới hạn nhất định.
+
+## Tóm tắt
+- Cân bằng là sự ổn định tương đối.
+- Các quần thể điều chỉnh lẫn nhau.
+- Bảo vệ sinh cảnh góp phần duy trì cân bằng.
+CÂU HỎI
+1. Yếu tố nào dễ phá vỡ cân bằng tự nhiên?
+A. Bảo vệ rừng
+B. Phá rừng diện rộng
+C. Phục hồi sinh cảnh
+D. Bảo tồn loài bản địa
+2. Nếu số lượng rắn ăn chuột giảm mạnh, chuột có thể thay đổi thế nào khi điều kiện khác ổn định?
+A. Luôn biến mất
+B. Luôn giữ nguyên
+C. Tăng lên
+D. Chuyển thành loài mới
+3. Cân bằng tự nhiên có nghĩa là gì?
+A. Số lượng mọi loài bằng nhau
+B. Không có sinh vật chết
+C. Không có thiên tai
+D. Hệ sinh thái ổn định tương đối
+4. Cách nào góp phần giữ cân bằng tự nhiên?
+A. Bảo vệ nơi sống của sinh vật
+B. Thả loài ngoại lai tùy ý
+C. Khai thác vượt mức phục hồi
+D. Săn bắt mọi loài ăn thịt
+
+### khtn-8-2-lesson-47
+Bài: Khoa học tự nhiên 8 – Bảo vệ môi trường
+## Mục tiêu
+- Nhận biết các nguyên nhân gây ô nhiễm môi trường.
+- Đề xuất hành động bảo vệ môi trường ở trường học và nơi sinh sống.
+
+## Kiến thức cần nhớ
+**Ô nhiễm môi trường** xảy ra khi các yếu tố của môi trường biến đổi theo hướng gây hại cho sinh vật và con người. Khói bụi từ giao thông, sản xuất và đốt rác làm ô nhiễm không khí. Nước thải chưa xử lí có thể làm ô nhiễm sông hồ. Rác nhựa, hóa chất tồn lưu có thể làm ô nhiễm đất và nước.
+
+Hoạt động khai thác quá mức, phá rừng còn gây suy giảm đa dạng sinh học, xói mòn đất và mất nơi sống của sinh vật. Các tác động có liên hệ với nhau nên cần hạn chế từ nguồn phát sinh.
+
+Bảo vệ môi trường bao gồm sử dụng tiết kiệm tài nguyên, giảm đồ dùng một lần, phân loại rác theo hướng dẫn địa phương, xử lí nước thải và trồng, bảo vệ cây phù hợp. Với nguồn ô nhiễm nguy hiểm, báo người lớn hoặc cơ quan có trách nhiệm. Đánh giá hiệu quả bằng số liệu quan sát được.
+
+## Ví dụ
+**Ví dụ 1.** Lớp học tạo nhiều rác từ chai dùng một lần. Đề xuất giải pháp. Bước 1. Xác định chai dùng một lần là nguồn rác. Bước 2. Dùng bình nước cá nhân, phân loại chai còn lại và theo dõi số chai giảm mỗi tuần.
+
+**Ví dụ 2.** Suối có nước đục bất thường cạnh khu xả thải. Em nên làm gì? Bước 1. Ghi nhận hiện tượng từ vị trí an toàn. Bước 2. Báo người lớn có trách nhiệm để kiểm tra, không tự chạm hoặc lấy mẫu nguy hiểm.
+
+## Dễ nhầm
+- Thu gom rác là một phần của bảo vệ môi trường. Cần giảm cả lượng rác phát sinh.
+
+## Tóm tắt
+- Ô nhiễm ảnh hưởng đến nhiều thành phần môi trường.
+- Hạn chế ô nhiễm từ nguồn.
+- Cá nhân và cộng đồng cùng bảo vệ môi trường.
+CÂU HỎI
+1. Hành động nào giúp giảm rác nhựa?
+A. Dùng bình nước nhiều lần
+B. Đốt chai nhựa
+C. Ném chai xuống suối
+D. Tăng dùng túi một lần
+2. Nguồn nào có thể gây ô nhiễm nước?
+A. Trồng cây đúng cách
+B. Nước thải chưa xử lí
+C. Tiết kiệm điện
+D. Thu gom rác đúng nơi
+3. Việc nào góp phần hạn chế xói mòn đất?
+A. Phá rừng dốc
+B. Đổ dầu lên đất
+C. Bảo vệ thảm thực vật
+D. Khai thác cát tùy ý
+4. Khi thấy chất lỏng lạ nghi độc hại bị đổ ra sân trường, nên làm gì?
+A. Chạm thử
+B. Ngửi sát
+C. Dùng tay thu gom
+D. Tránh xa và báo giáo viên
+
+### khtn-9-1-lesson-1
+Bài: Khoa học tự nhiên 9 – Nhận biết một số dụng cụ, hoá chất. Thuyết trình một vấn đề khoa học
+## Mục tiêu
+- Nhận biết công dụng một số dụng cụ, hóa chất và chú ý an toàn.
+- Chuẩn bị bài thuyết trình khoa học có câu hỏi, bằng chứng và kết luận.
+
+## Kiến thức cần nhớ
+Trong phòng thí nghiệm KHTN 9, dụng cụ đo gồm thước, cân, nhiệt kế, đồng hồ, ampe kế và vôn kế. Dụng cụ quang học có thấu kính, lăng kính, giá quang học và màn hứng ảnh. Cốc thủy tinh dùng chứa chất lỏng; ống đong đo thể tích; ống nghiệm chứa lượng nhỏ hóa chất khi quan sát.
+
+Hóa chất cần được nhận biết bằng nhãn, tên, công thức và biểu tượng cảnh báo. Đọc hướng dẫn trước khi làm việc. Không nếm, ngửi trực tiếp hoặc tự trộn hóa chất. Chỉ sử dụng điện áp thấp của bộ dụng cụ dưới sự giám sát của giáo viên.
+
+**Thuyết trình khoa học** cần xác định vấn đề rõ ràng, tìm tài liệu đáng tin, thu thập bằng chứng, sắp xếp nội dung theo trình tự và nêu kết luận phù hợp. Dùng hình ảnh, bảng số liệu có nguồn và lắng nghe câu hỏi. Khi kết quả chưa đủ, cần nói rõ giới hạn.
+
+## Ví dụ
+**Ví dụ 1.** Cần đo thể tích 35 mL nước. Chọn dụng cụ nào? Bước 1. Chọn ống đong có giới hạn đo phù hợp. Bước 2. Đặt thẳng đứng, đọc vạch ngang tầm mắt.
+
+**Ví dụ 2.** Thuyết trình về tiết kiệm điện trong lớp. Chuẩn bị thế nào? Bước 1. Nêu câu hỏi thiết bị nào thường bị bỏ quên khi hết tiết. Bước 2. Thu thập quan sát, trình bày số liệu và đề xuất biện pháp.
+
+## Dễ nhầm
+- Cốc có vạch chia thường chỉ dùng ước lượng, muốn đo thể tích chính xác hơn hãy chọn dụng cụ đo phù hợp.
+
+## Tóm tắt
+- Chọn dụng cụ theo đại lượng cần đo.
+- Đọc nhãn hóa chất và tuân thủ an toàn.
+- Kết luận khoa học cần có bằng chứng.
+CÂU HỎI
+1. Dụng cụ nào đo cường độ dòng điện?
+A. Vôn kế
+B. Ampe kế
+C. Cân
+D. Lăng kính
+2. Khi nhãn một lọ hóa chất bị mất, nên làm gì?
+A. Nếm thử
+B. Ngửi trực tiếp
+C. Báo giáo viên
+D. Trộn thử với nước
+3. Dụng cụ nào thích hợp đo thể tích nước?
+A. Ống đong
+B. Thước thẳng
+C. Nhiệt kế
+D. Ampe kế
+4. Kết luận của bài thuyết trình nên dựa vào gì?
+A. Độ dài tiêu đề
+B. Màu chữ
+C. Số slide
+D. Bằng chứng đã thu thập
+
+### khtn-9-1-lesson-2
+Bài: Khoa học tự nhiên 9 – Động năng. Thế năng
+## Mục tiêu
+- Tính động năng của vật đang chuyển động.
+- Tính thế năng trọng trường của vật theo mốc đã chọn.
+
+## Kiến thức cần nhớ
+Vật đang chuyển động có **động năng**. Nếu khối lượng là $m$ (kg) và tốc độ là $v$ (m/s), động năng tính theo công thức $W_đ=\frac12mv^2$. Đơn vị là joule, kí hiệu J. Với cùng khối lượng, tốc độ gấp đôi làm động năng gấp bốn.
+
+**Thế năng trọng trường** phụ thuộc vào vị trí của vật so với mốc thế năng. Chọn mặt đất làm mốc, vật khối lượng $m$ ở độ cao $h$ có thế năng $W_t=mgh$. Trong bài tập gần mặt đất thường lấy $g\approx10$ N/kg. Vật cao hơn hoặc nặng hơn có thế năng lớn hơn nếu cùng mốc.
+
+Khi tính, đổi khối lượng về kg, độ cao về m và tốc độ về m/s. Thế năng ở đúng mốc bằng không. Động năng bằng không khi vật đứng yên so với vật mốc.
+
+## Ví dụ
+**Ví dụ 1.** Một quả bóng 0,5 kg lăn với tốc độ 4 m/s. Tính động năng. Bước 1. Bình phương tốc độ, được $4^2=16$. Bước 2. Thay vào công thức được $W_đ=0{,}5\times0{,}5\times16=4$ J.
+
+**Ví dụ 2.** Hộp 2 kg nằm trên kệ cao 1,5 m. Tính thế năng so với sàn. Bước 1. Lấy $g=10$ N/kg và $h=1{,}5$ m. Bước 2. Tính $W_t=2\times10\times1{,}5=30$ J.
+
+## Dễ nhầm
+- Động năng phụ thuộc bình phương tốc độ. Thế năng phụ thuộc độ cao so với mốc.
+
+## Tóm tắt
+- Động năng xuất hiện khi vật chuyển động.
+- Thế năng trọng trường phụ thuộc mốc.
+- Đơn vị của hai đại lượng đều là J.
+CÂU HỎI
+1. Vật 2 kg chạy với tốc độ 3 m/s có động năng bao nhiêu?
+A. 3 J
+B. 6 J
+C. 9 J
+D. 18 J
+2. Tăng tốc độ gấp ba, giữ nguyên khối lượng, động năng thế nào?
+A. Gấp chín
+B. Gấp ba
+C. Gấp sáu
+D. Không đổi
+3. Vật 4 kg ở cao 2 m có thế năng bao nhiêu so với đất, lấy g bằng 10 N/kg?
+A. 8 J
+B. 40 J
+C. 20 J
+D. 80 J
+4. Đơn vị động năng là gì?
+A. W
+B. J
+C. N
+D. Pa
+
+### khtn-9-1-lesson-3
+Bài: Khoa học tự nhiên 9 – Cơ năng
+## Mục tiêu
+- Nêu được khái niệm cơ năng và sự chuyển hóa giữa hai dạng năng lượng.
+- Vận dụng bảo toàn cơ năng trong trường hợp bỏ qua ma sát.
+
+## Kiến thức cần nhớ
+**Cơ năng** của vật bằng tổng động năng và thế năng: $W=W_đ+W_t$. Với trọng trường gần mặt đất và mốc đã chọn, $W=\frac12mv^2+mgh$.
+
+Khi vật rơi, độ cao giảm còn tốc độ tăng. Thế năng giảm, động năng tăng. Khi ném vật thẳng đứng lên, tốc độ giảm và độ cao tăng nên động năng chuyển dần thành thế năng. Nếu bỏ qua sức cản và ma sát, cơ năng được bảo toàn trong những chuyển động dưới tác dụng của trọng lực.
+
+Trong thực tế, ma sát và sức cản có thể chuyển một phần cơ năng thành nội năng. Tổng năng lượng vẫn được bảo toàn. Khi so sánh thế năng giữa các vị trí, phải dùng chung một mốc thế năng. Khi chọn mốc ở dưới cùng, tại đó thế năng bằng không.
+
+## Ví dụ
+**Ví dụ 1.** Vật có động năng 12 J và thế năng 28 J. Tính cơ năng. Bước 1. Xác định hai thành phần cơ năng đã biết. Bước 2. Cộng $12+28=40$ J.
+
+**Ví dụ 2.** Thả vật 2 kg từ độ cao 5 m, bỏ qua cản không khí, lấy g bằng 10 N/kg. Tính động năng ngay trước khi chạm đất. Bước 1. Ban đầu vật đứng yên, cơ năng bằng $2\times10\times5=100$ J. Bước 2. Sát đất thế năng bằng 0, nên động năng bằng 100 J.
+
+## Dễ nhầm
+- Cơ năng giảm do ma sát nhưng tổng năng lượng không mất đi.
+
+## Tóm tắt
+- Cơ năng bằng tổng động năng và thế năng.
+- Hai dạng có thể chuyển hóa lẫn nhau.
+- Bỏ qua ma sát, cơ năng được bảo toàn khi chỉ có trọng lực tác dụng.
+CÂU HỎI
+1. Cơ năng là tổng của gì?
+A. Động năng và nhiệt lượng
+B. Thế năng và công suất
+C. Động năng và thế năng
+D. Khối lượng và tốc độ
+2. Vật rơi tự do có thế năng giảm, động năng thế nào?
+A. Tăng
+B. Giảm
+C. Không đổi
+D. Luôn bằng 0
+3. Cơ năng 60 J, thế năng 24 J. Động năng bằng bao nhiêu?
+A. 84 J
+B. 24 J
+C. 60 J
+D. 36 J
+4. Khi ma sát làm cơ năng giảm, năng lượng có thể chuyển thành gì?
+A. Khối lượng
+B. Nội năng
+C. Thời gian
+D. Độ cao
+
+### khtn-9-1-lesson-4
+Bài: Khoa học tự nhiên 9 – Công và công suất
+## Mục tiêu
+- Tính công của lực cùng hướng chuyển động.
+- Tính công suất và phân biệt công với công suất.
+
+## Kiến thức cần nhớ
+Khi một lực làm vật dịch chuyển theo hướng của lực, lực thực hiện **công cơ học**. Với lực không đổi cùng hướng dịch chuyển, công tính bằng $A=Fs$, trong đó F đo bằng N, s đo bằng m, A đo bằng J. Giữ một vật đứng yên trên tay thì lực nâng không sinh công cơ học lên vật trong thời gian vật không dịch chuyển.
+
+**Công suất** cho biết công được thực hiện nhanh đến mức nào. Công suất trung bình tính theo $P=A/t$. Nếu A tính bằng J và t tính bằng s thì P có đơn vị watt (W). Một kilowatt bằng 1000 W.
+
+Hai máy có thể thực hiện công như nhau nhưng mất thời gian khác nhau. Máy hoàn thành sớm hơn có công suất lớn hơn. Khi tính công nâng một vật đều theo phương đứng, có thể lấy lực nâng bằng trọng lượng của vật.
+
+## Ví dụ
+**Ví dụ 1.** Một lực 40 N kéo vật đi 5 m cùng hướng lực. Tính công. Bước 1. Xác định lực và quãng đường đúng đơn vị. Bước 2. Tính $A=40\times5=200$ J.
+
+**Ví dụ 2.** Máy nâng thực hiện công 1800 J trong 6 s. Tính công suất. Bước 1. Dùng $P=A/t$. Bước 2. Thay số được $1800:6=300$ W.
+
+## Dễ nhầm
+- Cùng công suất nhưng thời gian hoạt động khác nhau thì công có thể khác nhau.
+
+## Tóm tắt
+- Công phụ thuộc lực và độ dịch chuyển theo hướng lực.
+- Công suất bằng công chia thời gian.
+- J đo công; W đo công suất.
+CÂU HỎI
+1. Lực 20 N kéo vật đi 3 m cùng hướng. Công bằng bao nhiêu?
+A. 60 J
+B. 23 J
+C. 17 J
+D. 6 J
+2. Thực hiện công 400 J trong 10 s, công suất là bao nhiêu?
+A. 4000 W
+B. 410 W
+C. 40 W
+D. 4 W
+3. Đơn vị nào đo công suất?
+A. N
+B. Pa
+C. J
+D. W
+4. Hai máy cùng thực hiện công 600 J, máy A mất 3 s còn B mất 6 s. Máy nào công suất lớn hơn?
+A. B
+B. A
+C. Bằng nhau
+D. Không xác định được
+
+### khtn-9-1-lesson-5
+Bài: Khoa học tự nhiên 9 – Khúc xạ ánh sáng
+## Mục tiêu
+- Nhận biết sự khúc xạ và xác định góc tới, góc khúc xạ.
+- Vận dụng chiết suất và định luật khúc xạ trong bài tập đơn giản.
+
+## Kiến thức cần nhớ
+Khi ánh sáng truyền xiên từ môi trường trong suốt này sang môi trường trong suốt khác, nó thường đổi hướng tại mặt phân cách. Hiện tượng đó gọi là **khúc xạ ánh sáng**. Pháp tuyến là đường vuông góc với mặt phân cách tại điểm tới. Góc tới $i$ và góc khúc xạ $r$ đều đo từ pháp tuyến.
+
+Chiết suất tuyệt đối $n=c/v$, trong đó c là tốc độ ánh sáng trong chân không, v là tốc độ trong môi trường. Định luật khúc xạ có dạng $n_1\sin i=n_2\sin r$; tia khúc xạ nằm trong mặt phẳng tới và ở phía bên kia pháp tuyến so với tia tới.
+
+Khi đi từ không khí vào thủy tinh theo phương xiên, tia khúc xạ lệch về phía pháp tuyến vì chiết suất thủy tinh lớn hơn. Theo chiều ngược lại, tia khúc xạ có thể lệch xa pháp tuyến hoặc xảy ra phản xạ toàn phần.
+
+## Ví dụ
+**Ví dụ 1.** Ánh sáng từ không khí có n xấp xỉ 1 đi vào môi trường có n bằng 1,5 với góc tới 30 độ. Tìm sin r. Bước 1. Áp dụng định luật khúc xạ. Bước 2. $\sin r=0{,}5:1{,}5=1/3$.
+
+**Ví dụ 2.** Ánh sáng truyền với tốc độ $2\times10^8$ m/s trong một môi trường. Tính n. Bước 1. Lấy c bằng $3\times10^8$ m/s. Bước 2. $n=3:2=1{,}5$.
+
+## Dễ nhầm
+- Góc tới và góc khúc xạ đo từ pháp tuyến, không đo từ mặt phân cách.
+
+## Tóm tắt
+- Khúc xạ là sự đổi hướng khi truyền qua mặt phân cách.
+- Chiết suất liên hệ với tốc độ ánh sáng.
+- Định luật liên hệ sin của hai góc.
+CÂU HỎI
+1. Chiết suất n bằng gì?
+A. $v/c$
+B. $c/v$
+C. $cv$
+D. $c+v$
+2. Góc tới đo giữa tia tới và đường nào?
+A. Mặt phân cách
+B. Tia phản xạ
+C. Pháp tuyến
+D. Tia khúc xạ
+3. Từ không khí vào thủy tinh theo phương xiên, tia khúc xạ lệch về đâu?
+A. Phía pháp tuyến
+B. Ra xa pháp tuyến
+C. Luôn song song mặt phân cách
+D. Ngược chiều tia tới
+4. Nếu i bằng 0 độ và có tia truyền qua, r bằng bao nhiêu?
+A. 90 độ
+B. 45 độ
+C. 30 độ
+D. 0 độ
+
+### khtn-9-1-lesson-6
+Bài: Khoa học tự nhiên 9 – Phản xạ toàn phần
+## Mục tiêu
+- Nêu điều kiện để xảy ra phản xạ toàn phần.
+- Giải thích ứng dụng của hiện tượng trong sợi quang.
+
+## Kiến thức cần nhớ
+Khi ánh sáng đi từ môi trường có chiết suất lớn sang môi trường có chiết suất nhỏ hơn, tăng góc tới sẽ làm góc khúc xạ tăng. Đến lúc góc khúc xạ bằng 90 độ, góc tới khi đó được gọi là **góc tới hạn** $i_{gh}$.
+
+Định luật khúc xạ cho $\sin i_{gh}=n_2/n_1$, với $n_1>n_2$. Khi góc tới lớn hơn góc tới hạn, toàn bộ tia sáng phản xạ trở lại môi trường thứ nhất. Đó là **phản xạ toàn phần**.
+
+Hiện tượng có hai điều kiện đồng thời: ánh sáng đi từ môi trường chiết suất lớn sang nhỏ và góc tới vượt góc tới hạn. Ví dụ, ánh sáng được giữ trong lõi sợi quang nhờ phản xạ toàn phần ở ranh giới giữa lõi và lớp vỏ. Tín hiệu ánh sáng có thể truyền trên quãng đường dài bên trong sợi.
+
+## Ví dụ
+**Ví dụ 1.** Tia đi từ thủy tinh n bằng 1,5 ra không khí n bằng 1. Tính sin góc tới hạn. Bước 1. Kiểm tra $1{,}5>1$. Bước 2. $\sin i_{gh}=1:1{,}5=2/3$, tương ứng khoảng 41,8 độ.
+
+**Ví dụ 2.** Nếu góc tới trong tình huống trên bằng 50 độ, hiện tượng nào xảy ra? Bước 1. So sánh 50 độ với 41,8 độ. Bước 2. Góc tới lớn hơn góc tới hạn nên xảy ra phản xạ toàn phần.
+
+## Dễ nhầm
+- Chỉ có chiết suất giảm chưa đủ; còn phải thỏa điều kiện về góc tới.
+
+## Tóm tắt
+- Góc tới hạn ứng với góc khúc xạ 90 độ.
+- Phản xạ toàn phần xảy ra khi góc tới lớn hơn góc tới hạn và chiết suất giảm.
+- Sợi quang ứng dụng hiện tượng này.
+CÂU HỎI
+1. Phản xạ toàn phần có thể xảy ra khi ánh sáng đi theo hướng nào?
+A. Không khí vào thủy tinh
+B. Môi trường chiết suất lớn sang nhỏ
+C. Từ chân không vào nước
+D. Hai môi trường có chiết suất bằng nhau
+2. Góc tới hạn là 42 độ. Góc nào đủ để phản xạ toàn phần?
+A. 20 độ
+B. 35 độ
+C. 55 độ
+D. 40 độ
+3. Khi góc tới bằng góc tới hạn, góc khúc xạ bằng bao nhiêu?
+A. 90 độ
+B. 0 độ
+C. 45 độ
+D. 30 độ
+4. Ứng dụng nào dùng phản xạ toàn phần?
+A. Nhiệt kế
+B. Cân lò xo
+C. Đồng hồ cơ
+D. Sợi quang
+
+### khtn-9-1-lesson-7
+Bài: Khoa học tự nhiên 9 – Lăng kính
+## Mục tiêu
+- Mô tả đường truyền ánh sáng qua lăng kính.
+- Giải thích tán sắc ánh sáng trắng và màu sắc vật.
+
+## Kiến thức cần nhớ
+**Lăng kính** là khối trong suốt thường có tiết diện chính hình tam giác. Tia sáng đi qua hai mặt bên sẽ khúc xạ hai lần. Trong bố trí thường gặp khi lăng kính đặt trong không khí, tia ló lệch về phía đáy so với hướng ban đầu.
+
+Khi chiếu chùm ánh sáng trắng qua lăng kính, các thành phần màu bị lệch khác nhau tạo thành dải màu liên tục từ đỏ đến tím, gọi là **quang phổ**. Hiện tượng này là sự tán sắc ánh sáng. Ánh sáng trắng gồm nhiều ánh sáng màu. Một chùm đơn sắc qua lăng kính không tách thành dải nhiều màu.
+
+Màu của vật nhìn thấy phụ thuộc ánh sáng chiếu tới và ánh sáng vật phản xạ, truyền qua đến mắt. Vật đỏ dưới ánh sáng trắng phản xạ mạnh thành phần đỏ; nếu chỉ chiếu ánh sáng xanh thì vật có thể trông tối. Vật trắng phản xạ tốt nhiều thành phần màu.
+
+## Ví dụ
+**Ví dụ 1.** Chiếu ánh sáng trắng qua lăng kính lên màn. Mong đợi điều gì? Bước 1. Mỗi thành phần màu khúc xạ khác mức. Bước 2. Trên màn xuất hiện dải màu từ đỏ đến tím.
+
+**Ví dụ 2.** Một tờ giấy đỏ được chiếu ánh sáng xanh đơn sắc. Dự đoán màu nhìn thấy. Bước 1. Giấy đỏ phản xạ mạnh ánh sáng đỏ nhưng hấp thụ phần lớn ánh sáng xanh. Bước 2. Giấy có thể nhìn rất tối do ít ánh sáng tới mắt.
+
+## Dễ nhầm
+- Lăng kính tách các thành phần màu có sẵn trong ánh sáng trắng, không tự phát ra các màu.
+
+## Tóm tắt
+- Tia sáng thường khúc xạ tại hai mặt lăng kính.
+- Tán sắc tạo dải màu từ ánh sáng trắng.
+- Màu vật phụ thuộc ánh sáng chiếu và ánh sáng tới mắt.
+CÂU HỎI
+1. Tiết diện chính thường gặp của lăng kính là hình gì?
+A. Tròn
+B. Tam giác
+C. Ngũ giác đều
+D. Elip
+2. Hiện tượng ánh sáng trắng bị tách thành dải màu gọi là gì?
+A. Tán sắc
+B. Nhiễm điện
+C. Hóa hơi
+D. Phản ứng hóa học
+3. Trong điều kiện thông thường, lăng kính đặt trong không khí làm tia ló lệch về phía nào?
+A. Phía đỉnh
+B. Song song mọi lúc
+C. Phía đáy
+D. Luôn vuông góc đáy
+4. Tờ giấy trắng phản xạ tốt ánh sáng nào khi được chiếu ánh sáng trắng?
+A. Chỉ đỏ
+B. Chỉ tím
+C. Chỉ xanh
+D. Nhiều thành phần màu
+
+### khtn-9-1-lesson-8
+Bài: Khoa học tự nhiên 9 – Thấu kính
+## Mục tiêu
+- Nhận biết thấu kính hội tụ và phân kì.
+- Dùng các tia đặc biệt để dựng ảnh của vật sáng.
+
+## Kiến thức cần nhớ
+Thấu kính là khối trong suốt giới hạn bởi hai mặt cong hoặc một mặt cong và một mặt phẳng. Trong không khí, thấu kính thủy tinh hội tụ thường dày ở giữa và mỏng ở rìa; thấu kính phân kì thường mỏng ở giữa.
+
+**Trục chính** đi qua quang tâm O. Tia sáng qua O truyền thẳng theo mô hình thấu kính mỏng. Tia tới song song trục chính qua thấu kính hội tụ cho tia ló đi qua tiêu điểm ảnh F′; qua thấu kính phân kì cho tia ló có đường kéo dài đi qua tiêu điểm ở phía tia tới. Khoảng cách từ quang tâm đến tiêu điểm là tiêu cự f.
+
+Để dựng ảnh của đầu một vật, dùng hai tia đặc biệt từ điểm đó. Giao của các tia ló là ảnh thật; giao của đường kéo dài của các tia ló là ảnh ảo. Với thấu kính hội tụ, vật ngoài tiêu cự cho ảnh thật ngược chiều, vật trong tiêu cự cho ảnh ảo cùng chiều và lớn hơn. Thấu kính phân kì cho ảnh ảo cùng chiều, nhỏ hơn vật thật.
+
+## Ví dụ
+**Ví dụ 1.** Đặt vật trước thấu kính hội tụ ở khoảng cách gấp ba tiêu cự. Dự đoán ảnh. Bước 1. Vật ở ngoài tiêu cự. Bước 2. Thu được ảnh thật, ngược chiều và nhỏ hơn vật.
+
+**Ví dụ 2.** Vẽ tia tới song song trục chính qua kính phân kì. Bước 1. Vẽ tiêu điểm cùng phía với tia tới. Bước 2. Vẽ tia ló sao cho đường kéo dài về sau đi qua tiêu điểm ấy.
+
+## Dễ nhầm
+- Ảnh ảo không hứng được trên màn.
+
+## Tóm tắt
+- Qua O tia truyền thẳng.
+- Tia song song có quy tắc qua tiêu điểm.
+- Vị trí vật quyết định ảnh của thấu kính hội tụ.
+CÂU HỎI
+1. Kính hội tụ trong không khí thường có đặc điểm nào?
+A. Giữa dày hơn rìa
+B. Giữa mỏng hơn rìa
+C. Toàn bộ bằng nhau
+D. Luôn có mặt nhám
+2. Tia qua quang tâm thấu kính mỏng truyền thế nào?
+A. Quay ngược
+B. Thẳng
+C. Luôn song song trục
+D. Dừng lại
+3. Vật trong tiêu cự kính hội tụ cho ảnh gì?
+A. Thật, nhỏ hơn
+B. Thật, cùng chiều
+C. Ảo, lớn hơn
+D. Ảo, ngược chiều
+4. Ảnh vật thật qua kính phân kì có tính chất nào?
+A. Thật, ngược chiều
+B. Thật, lớn hơn
+C. Ảo, lớn hơn
+D. Ảo, cùng chiều, nhỏ hơn
+
+### khtn-9-1-lesson-9
+Bài: Khoa học tự nhiên 9 – Thực hành đo tiêu cự của thấu kính hội tụ
+## Mục tiêu
+- Đo tiêu cự bằng phương pháp ảnh thật bằng vật.
+- Tính trung bình từ nhiều lần đo.
+
+## Kiến thức cần nhớ
+Với thấu kính hội tụ mỏng, khi đặt vật ở vị trí cách kính hai lần tiêu cự, ảnh thật thu được cũng cách kính hai lần tiêu cự, ngược chiều và cao bằng vật. Khoảng cách từ vật đến màn là $L=4f$. Vì vậy $f=L/4$.
+
+Chuẩn bị giá quang học, vật sáng có chiều cao đã biết, thấu kính hội tụ, màn hứng ảnh và thước. Đặt các bộ phận thẳng hàng, tâm kính ngang với vật và màn. Ban đầu đặt vật, màn gần kính. Dịch chúng ra xa về hai phía sao cho khoảng cách tới kính bằng nhau. Điều chỉnh cho ảnh trên màn rõ và có chiều cao bằng vật.
+
+Ghi L, tính f rồi thực hiện vài lần. Tính trung bình cộng các giá trị f. Khi đọc thước, đặt mắt vuông góc vạch chia. Không chiếu nguồn sáng mạnh trực tiếp vào mắt và không dùng Mặt Trời làm vật sáng để thử tùy ý.
+
+## Ví dụ
+**Ví dụ 1.** Vật cách kính 18 cm, màn cách kính 18 cm, ảnh rõ và bằng vật. Tính f. Bước 1. Tính khoảng cách vật đến màn $L=36$ cm. Bước 2. $f=36:4=9$ cm.
+
+**Ví dụ 2.** Ba lần đo L được 39,6 cm, 40 cm và 40,4 cm. Tính f trung bình. Bước 1. L trung bình bằng 40 cm. Bước 2. Tiêu cự trung bình là 10 cm.
+
+## Dễ nhầm
+- Chỉ dùng L chia 4 khi ảnh thật rõ và bằng vật.
+
+## Tóm tắt
+- Vật ở vị trí 2f cho ảnh bằng vật.
+- L bằng 4f trong bố trí này.
+- Lặp lại và lấy trung bình.
+CÂU HỎI
+1. Ảnh thật bằng vật nằm cách kính bao xa?
+A. f
+B. 2f
+C. 3f
+D. 4f
+2. Nếu L bằng 48 cm khi ảnh rõ và bằng vật, f bằng bao nhiêu?
+A. 24 cm
+B. 48 cm
+C. 12 cm
+D. 6 cm
+3. Dụng cụ nào để thấy ảnh thật?
+A. Màn hứng ảnh
+B. Ampe kế
+C. Cân
+D. Nhiệt kế
+4. Muốn giảm sai lệch ngẫu nhiên nên làm gì?
+A. Chỉ đo một lần
+B. Đổi đơn vị tùy ý
+C. Bỏ số đo thực
+D. Đo lặp và tính trung bình
+
+### khtn-9-1-lesson-10
+Bài: Khoa học tự nhiên 9 – Kính lúp. Bài tập thấu kính
+## Mục tiêu
+- Giải thích cách dùng kính lúp để thấy vật nhỏ.
+- Dựng ảnh và tính đại lượng đơn giản liên quan đến kính lúp.
+
+## Kiến thức cần nhớ
+**Kính lúp** là thấu kính hội tụ có tiêu cự ngắn, dùng quan sát vật nhỏ. Khi vật đặt trong khoảng từ quang tâm đến tiêu điểm của kính, ảnh là ảnh ảo cùng chiều và lớn hơn vật. Điều chỉnh khoảng cách giữa vật và kính đến khi nhìn rõ.
+
+Số bội giác ghi trên kính như 2x, 5x đặc trưng cho khả năng làm tăng góc nhìn trong điều kiện quy ước. Với tiêu cự f đo bằng cm, có thể dùng $G=25/f$ cho trường hợp ngắm chừng ở vô cực. Kính tiêu cự càng ngắn có số bội giác càng lớn.
+
+Muốn dựng ảnh, vẽ một tia tới qua quang tâm và một tia tới song song trục chính, rồi kéo dài các tia ló về phía vật nếu chúng phân kì. Khi vật cách kính đúng 2f, ảnh thật bằng vật và ở cách kính 2f.
+
+## Ví dụ
+**Ví dụ 1.** Kính có tiêu cự 5 cm. Tính G theo công thức trên. Bước 1. Thay f bằng 5 cm. Bước 2. $G=25:5=5$, tức 5x.
+
+**Ví dụ 2.** Thấu kính hội tụ tiêu cự 8 cm, đặt vật cách kính 16 cm. Mô tả ảnh. Bước 1. Khoảng cách vật bằng 2f. Bước 2. Ảnh thật ngược chiều, bằng vật, cách kính 16 cm.
+
+## Dễ nhầm
+- Kính lúp tạo ảnh ảo khi dùng quan sát vật trong tiêu cự. Số bội giác là đại lượng không có đơn vị.
+
+## Tóm tắt
+- Kính lúp là thấu kính hội tụ.
+- Vật đặt trong tiêu cự cho ảnh phóng đại.
+- Số bội giác tăng khi tiêu cự giảm.
+CÂU HỎI
+1. Kính lúp thuộc loại nào?
+A. Hội tụ
+B. Phân kì
+C. Gương phẳng
+D. Lăng kính
+2. Vật dùng kính lúp nằm ở đâu?
+A. Luôn ngoài 2f
+B. Trong tiêu cự
+C. Ngay 2f
+D. Cách kính vô hạn
+3. Kính có f bằng 2,5 cm. G bằng bao nhiêu?
+A. 2,5
+B. 5
+C. 10
+D. 25
+4. Khi vật ở đúng 2f trước kính hội tụ, ảnh cao thế nào so với vật?
+A. Gấp đôi
+B. Một nửa
+C. Gấp bốn
+D. Bằng vật
+
+### khtn-9-1-lesson-11
+Bài: Khoa học tự nhiên 9 – Điện trở. Định luật Ohm
+## Mục tiêu
+- Nêu định luật Ohm và ý nghĩa của điện trở.
+- Tính cường độ dòng điện, hiệu điện thế và điện trở dây dẫn.
+
+## Kiến thức cần nhớ
+Điện trở biểu thị mức độ cản trở dòng điện. Với dây dẫn kim loại ở nhiệt độ không đổi, cường độ I tỉ lệ thuận với hiệu điện thế U. **Định luật Ohm** viết $I=U/R$, suy ra $U=IR$ và $R=U/I$. Đơn vị tương ứng là A, V và ohm ($\Omega$).
+
+Khi giữ U không đổi, điện trở càng lớn thì dòng điện càng nhỏ. Đồ thị I theo U của điện trở không đổi là đường thẳng đi qua gốc tọa độ.
+
+Điện trở dây dẫn đồng chất, tiết diện đều phụ thuộc chiều dài l, tiết diện S và vật liệu: $R=\rho l/S$. Điện trở suất $\rho$ đặc trưng cho vật liệu ở nhiệt độ xét, có đơn vị ohm mét. Dây dài hơn có điện trở lớn hơn, dây có tiết diện lớn hơn có điện trở nhỏ hơn khi các yếu tố khác như nhau.
+
+Khi làm bài, đổi mA thành A bằng cách chia 1000.
+
+## Ví dụ
+**Ví dụ 1.** Điện trở 30 ohm mắc vào hiệu điện thế 6 V. Tính I. Bước 1. Dùng $I=U/R$. Bước 2. $I=6:30=0{,}2$ A, tức 200 mA.
+
+**Ví dụ 2.** Hai dây cùng chất liệu, tiết diện giống nhau, dây A dài gấp ba dây B. So sánh điện trở. Bước 1. Giữ nguyên điện trở suất và tiết diện. Bước 2. R tỉ lệ thuận chiều dài nên điện trở A gấp ba B.
+
+## Dễ nhầm
+- Không được coi R luôn thay đổi theo U. Với điện trở Ohm ở nhiệt độ không đổi, R không đổi.
+
+## Tóm tắt
+- Ohm liên hệ I, U, R.
+- Dây dài làm tăng R.
+- Dây có tiết diện lớn làm giảm R.
+CÂU HỎI
+1. Dòng qua điện trở 10 ohm với U bằng 5 V bằng bao nhiêu?
+A. 50 A
+B. 0,5 A
+C. 2 A
+D. 5 A
+2. Nếu I bằng 0,25 A và U bằng 3 V thì R bằng bao nhiêu?
+A. 0,75 ohm
+B. 3 ohm
+C. 12 ohm
+D. 8 ohm
+3. Giữ chiều dài và vật liệu, tăng tiết diện gấp đôi thì R thế nào?
+A. Giảm một nửa
+B. Gấp đôi
+C. Gấp bốn
+D. Không đổi
+4. Đại lượng nào đo bằng ohm mét?
+A. Hiệu điện thế
+B. Công suất
+C. Cường độ
+D. Điện trở suất
+
+### khtn-9-1-lesson-12
+Bài: Khoa học tự nhiên 9 – Đoạn mạch nối tiếp, song song
+## Mục tiêu
+- Phân biệt đoạn mạch nối tiếp và song song.
+- Tính điện trở tương đương, cường độ và hiệu điện thế.
+
+## Kiến thức cần nhớ
+Trong đoạn mạch **nối tiếp**, dòng điện qua các điện trở có cùng cường độ: $I=I_1=I_2$. Hiệu điện thế toàn đoạn bằng tổng hiệu điện thế từng phần: $U=U_1+U_2$. Điện trở tương đương $R=R_1+R_2$. Nếu một phần tử bị ngắt, dòng điện qua cả nhánh dừng.
+
+Trong đoạn mạch **song song**, hai đầu của mỗi điện trở nối vào cùng hai điểm. Hai nhánh có cùng hiệu điện thế: $U=U_1=U_2$. Cường độ toàn mạch bằng tổng dòng nhánh $I=I_1+I_2$. Điện trở tương đương thỏa $1/R=1/R_1+1/R_2$, hay $R=R_1R_2/(R_1+R_2)$.
+
+Với hai điện trở dương, điện trở tương đương nối tiếp lớn hơn mỗi điện trở thành phần; điện trở tương đương song song nhỏ hơn mỗi điện trở thành phần. Nhận dạng mạch dựa trên các nút và nhánh dây dẫn.
+
+## Ví dụ
+**Ví dụ 1.** Điện trở 4 ohm và 8 ohm mắc nối tiếp vào nguồn 6 V. Tính I. Bước 1. $R=4+8=12$ ohm. Bước 2. $I=6:12=0{,}5$ A.
+
+**Ví dụ 2.** Hai điện trở 6 ohm và 3 ohm mắc song song vào hiệu điện thế 6 V. Tính dòng tổng. Bước 1. Dòng hai nhánh lần lượt là 1 A và 2 A. Bước 2. Dòng tổng là 3 A; điện trở tương đương là 2 ohm.
+
+## Dễ nhầm
+- Chỉ cộng trực tiếp các điện trở khi chúng mắc nối tiếp.
+
+## Tóm tắt
+- Nối tiếp có cùng I.
+- Song song có cùng U.
+- Dùng công thức tương đương đúng kiểu mạch.
+CÂU HỎI
+1. Hai điện trở 2 ohm và 3 ohm nối tiếp có R bao nhiêu?
+A. 1 ohm
+B. 6 ohm
+C. 5 ohm
+D. 1,2 ohm
+2. Hai điện trở 4 ohm song song có R bao nhiêu?
+A. 2 ohm
+B. 8 ohm
+C. 4 ohm
+D. 16 ohm
+3. Hai nhánh song song có đại lượng nào bằng nhau?
+A. Công suất luôn bằng nhau
+B. Cường độ luôn bằng nhau
+C. Điện trở luôn bằng nhau
+D. Hiệu điện thế
+4. Dòng tổng 3 A, nhánh thứ nhất 1,2 A. Nhánh thứ hai bằng bao nhiêu?
+A. 4,2 A
+B. 1,8 A
+C. 2,5 A
+D. 3,6 A
+
+### khtn-9-1-lesson-13
+Bài: Khoa học tự nhiên 9 – Năng lượng của dòng điện và công suất điện
+## Mục tiêu
+- Tính năng lượng dòng điện và công suất điện.
+- Đổi đơn vị Wh, kWh và J trong tình huống sử dụng điện.
+
+## Kiến thức cần nhớ
+Dòng điện có năng lượng và có thể làm đèn sáng, động cơ quay hoặc vật nóng lên. Với thiết bị có hiệu điện thế U và cường độ I không đổi, **công suất điện** là $P=UI$. Điện năng tiêu thụ trong thời gian t tính bằng $A=Pt=UIt$. Dùng V, A, s thì P tính bằng W, A tính bằng J.
+
+Với điện trở thuần, áp dụng định luật Ohm được $P=I^2R=U^2/R$. Tùy dữ kiện, chọn công thức thích hợp và dùng đúng đơn vị.
+
+Công tơ đo điện năng thường dùng kWh. Một Wh bằng 3600 J, một kWh bằng $3{,}6\times10^6$ J. Thiết bị 1000 W hoạt động trong 1 giờ tiêu thụ 1 kWh. Công suất ghi trên thiết bị cho biết công suất định mức khi hoạt động đúng điều kiện quy định. Có thể giảm tiêu thụ điện bằng cách tắt thiết bị không cần thiết.
+
+## Ví dụ
+**Ví dụ 1.** Thiết bị được cung cấp 12 V và dòng 0,5 A. Tính công suất. Bước 1. Dùng $P=UI$. Bước 2. $P=12\times0{,}5=6$ W.
+
+**Ví dụ 2.** Đèn 20 W bật trong 5 giờ. Tính điện năng theo kWh. Bước 1. Đổi 20 W thành 0,02 kW. Bước 2. $A=0{,}02\times5=0{,}1$ kWh.
+
+## Dễ nhầm
+- kWh đo năng lượng; kW đo công suất.
+
+## Tóm tắt
+- Công suất bằng tích U và I.
+- Điện năng bằng công suất nhân thời gian.
+- Đổi thời gian tương ứng với đơn vị năng lượng.
+CÂU HỎI
+1. Thiết bị 24 V có dòng 2 A, công suất bằng bao nhiêu?
+A. 12 W
+B. 26 W
+C. 48 W
+D. 22 W
+2. Máy 500 W chạy 2 giờ tiêu thụ bao nhiêu?
+A. 1 kWh
+B. 1000 kWh
+C. 0,25 kWh
+D. 2,5 kWh
+3. 1 kWh bằng bao nhiêu J?
+A. 3600
+B. 1000
+C. 60
+D. 3600000
+4. Điện trở 8 ohm có dòng 0,5 A. Công suất bằng bao nhiêu?
+A. 4 W
+B. 2 W
+C. 8 W
+D. 16 W
+
+### sudia-6-1-dia-li-lesson-9
+Bài: Lịch sử và Địa lí 6 – Xác định phương hướng ngoài thực tế
+## Mục tiêu
+- Biết cách xác định phương hướng ngoài thực tế bằng la bàn.
+- Hiểu cách dùng Mặt Trời và các hiện tượng tự nhiên để tìm phương hướng.
+
+## Kiến thức cần nhớ
+Khi em đi dã ngoại hoặc tham gia các hoạt động ngoài trời, việc xác định đúng phương hướng giúp em không bị lạc đường. 
+
+- Xác định phương hướng bằng la bàn: Đặt la bàn nằm ngang trên mặt phẳng phẳng, chờ kim la bàn dừng lại. Đầu kim có màu đỏ chỉ hướng bắc, đầu kia chỉ hướng nam. Sau đó em xoay hộp la bàn sao cho chữ N trùng với hướng Bắc của kim.
+- Xác định phương hướng bằng Mặt Trời: Mặt Trời luôn mọc ở hướng đông và lặn ở hướng tây. Em có thể dựa vào đặc điểm này để ước lượng phương hướng cơ bản vào buổi sáng hoặc buổi chiều.
+- Xác định phương hướng bằng các dấu hiệu tự nhiên: Nhìn vào gốc cây, rêu thường mọc ở phía ẩm ướt hơn là phía tây hoặc phía bắc tùy theo vùng. Tổ kiến thường có cửa quay về hướng nam hoặc đông nam để đón nắng ấm và tránh gió lạnh.
+
+## Ví dụ
+**Ví dụ 1.** Em muốn xác định hướng bắc bằng la bàn khi đang đứng giữa sân trường.
+Bước 1. Đặt la bàn trên mặt phẳng ngang, giữ yên cho kim nam châm dừng dao động hoàn toàn.
+Bước 2. Xoay vỏ la bàn cho đến khi vạch số 0 hoặc chữ N trùng khít với đầu kim màu đỏ chỉ hướng bắc.
+Bước 3. Đọc các hướng khác như nam, đông, tây trên mặt số của la bàn.
+
+## Dễ nhầm
+- Nhầm lẫn giữa chiều chỉ của kim la bàn, trong đó đầu kim sơn màu đỏ hoặc có ký hiệu đặc biệt luôn chỉ hướng bắc chứ không phải hướng nam.
+- Quên giữ la bàn ở trạng thái nằm ngang khiến kim bị kẹt và chỉ hướng sai lệch.
+
+## Tóm tắt
+- La bàn là dụng cụ chính xác nhất để xác định phương hướng ngoài thực tế.
+- Mặt Trời và các dấu hiệu tự nhiên hỗ trợ tìm phương hướng khi không có dụng cụ.
+CÂU HỎI
+1. Khi sử dụng la bàn để tìm phương hướng ngoài thực tế, đầu kim màu đỏ của la bàn chỉ về hướng nào?
+A. Hướng Bắc.
+B. Hướng Nam.
+C. Hướng Đông.
+D. Hướng Tây.
+2. Mặt Trời luôn mọc ở phía nào và lặn ở phía nào mỗi ngày?
+A. Mọc ở hướng tây và lặn ở hướng nam.
+B. Mọc ở hướng bắc và lặn ở hướng tây.
+C. Mọc ở hướng đông và lặn ở hướng tây.
+D. Mọc ở hướng nam và lặn ở hướng đông.
+3. Đâu là cách đặt la bàn đúng để xác định phương hướng chính xác?
+A. Cầm la bàn trên tay và chạy nhanh.
+B. Đặt la bàn nghiêng góc 45 độ trên vai.
+C. Đặt la bàn nằm ngang trên mặt phẳng.
+D. Úp ngược mặt la bàn xuống dưới đất.
+4. Cửa của tổ kiến thường có xu hướng quay về phía nào để tránh gió lạnh và đón nắng ấm?
+A. Hướng tây hoặc hướng tây bắc.
+B. Hướng nam hoặc hướng đông nam.
+C. Hướng bắc hoặc hướng đông bắc.
+D. Hướng tây hoặc hướng tây nam.
+
+### sudia-6-1-dia-li-lesson-10
+Bài: Lịch sử và Địa lí 6 – Cấu tạo của Trái Đất. Các mảng kiến tạo
+## Mục tiêu
+- Nêu được cấu tạo bên trong của Trái Đất gồm ba lớp chính.
+- Nhận biết được khái niệm các mảng kiến tạo và nguyên nhân gây ra động đất, núi lửa.
+
+## Kiến thức cần nhớ
+Khi em bổ đôi một quả trứng luộc, em sẽ thấy có lớp vỏ mỏng, lớp lòng trắng ở giữa và lòng đỏ ở trong cùng, đúng không nào? Trái Đất của chúng ta cũng có cấu tạo bên trong tương tự như vậy đấy. 
+- Lớp vỏ Trái Đất: Là lớp ngoài cùng, rất mỏng, rắn chắc, gồm các lục địa và đáy đại dương.
+- Lớp trung gian: Nằm ở giữa, dày nhất, vật chất ở trạng thái từ quánh dẻo đến lỏng.
+- Lớp nhân: Là tâm của Trái Đất, nhiệt độ rất cao, chia thành nhân ngoài lỏng và nhân trong rắn.
+- Các mảng kiến tạo: Lớp vỏ Trái Đất không liền một khối mà bị cắt rách thành nhiều mảnh ghép lại, gọi là các mảng kiến tạo. Các mảng này luôn di chuyển chậm chạp trên lớp quánh dẻo. Khi chúng xô vào nhau hoặc tách xa nhau sẽ sinh ra động đất và núi lửa.
+
+## Ví dụ
+**Ví dụ 1.** Xác định tên lớp cấu tạo nằm ở trong cùng của Trái Đất.
+Bước 1. Nhớ lại cấu tạo ba lớp đồng tâm của Trái Đất theo thứ tự từ ngoài vào trong gồm lớp vỏ, lớp trung gian và lớp nhân.
+Bước 2. Xác định vị trí trong cùng là lớp nhân.
+
+## Dễ nhầm
+- Nhầm lẫn giữa độ dày của lớp vỏ Trái Đất với lớp trung gian. Lớp vỏ rất mỏng so với thể tích chung, còn lớp trung gian mới là lớp dày nhất.
+
+## Tóm tắt
+- Trái Đất gồm ba lớp chính là lớp vỏ, lớp trung gian và lớp nhân.
+- Thạch quyển cấu tạo gồm các mảng kiến tạo di chuyển được, gây ra các hiện tượng địa chất.
+CÂU HỎI
+1. Lớp nào sau đây nằm ở ngoài cùng của Trái Đất?
+A. Lớp nhân
+B. Lớp vỏ
+C. Lớp trung gian
+D. Nhân trong
+2. Cấu tạo bên trong của Trái Đất gồm mấy lớp chính?
+A. Hai lớp
+B. Bốn lớp
+C. Ba lớp
+D. Năm lớp
+3. Nguyên nhân chính nào sau đây tạo ra động đất và núi lửa?
+A. Do sự di chuyển của các mảng kiến tạo
+B. Do sự quay quanh trục của Trái Đất
+C. Do lực hút của Mặt Trăng với Trái Đất
+D. Do sự thay đổi nhiệt độ theo mùa
+4. Đặc điểm nào sau đây đúng với lớp trung gian?
+A. Mỏng nhất trong các lớp
+B. Trạng thái rắn hoàn toàn
+C. Nằm ở tâm của Trái Đất
+D. Dày nhất trong cấu tạo
+
+### sudia-6-1-dia-li-lesson-11
+Bài: Lịch sử và Địa lí 6 – Quá trình nội sinh và quá trình ngoại sinh. Hiện tượng tạo núi
+## Mục tiêu
+- Phân biệt được quá trình nội sinh và quá trình ngoại sinh trên bề mặt Trái Đất.
+- Trình bày được hiện tượng tạo núi do tác động của các lực bên trong.
+
+## Kiến thức cần nhớ
+Khi em quan sát thấy những dãy núi cao hùng vĩ hay những thung lũng sâu thẳm, em có biết các hình thái bề mặt Trái Đất đó được hình thành như thế nào không? Quá trình tạo nên bề mặt Trái Đất diễn ra liên tục.
+
+- Quá trình nội sinh là những lực sinh ra từ bên trong Trái Đất, có tác động làm nén ép các lớp đá, uốn nếp các lớp đất đá tạo thành núi, hoặc làm dịch chuyển các mảng kiến tạo.
+- Quá trình ngoại sinh là những lực diễn ra ở bên ngoài và trên bề mặt Trái Đất, chủ yếu sử dụng nguồn năng lượng từ bức xạ Mặt Trời để phá hủy, san bằng các địa hình.
+- Hai quá trình này diễn ra đồng thời, đối lập nhau nhưng lại thống nhất trong lịch sử phát triển của tự nhiên.
+- Hiện tượng tạo núi xảy ra khi các mảng kiến tạo va vào nhau, làm cho các lớp đất đá bị nén ép, uốn nếp thành núi cao.
+
+## Ví dụ
+**Ví dụ 1.** Em hãy tìm hiểu nguyên nhân chính hình thành dãy núi uốn nếp cao.
+Bước 1. Xác định lực tác động thuộc nội sinh hay ngoại sinh. Lực nén ép từ bên trong Trái Đất là lực nội sinh.
+Bước 2. Nhận xét quá trình biến dạng của đất đá. Các lớp đá bị uốn nếp đẩy lên cao tạo thành núi.
+
+## Dễ nhầm
+- Nhầm lẫn giữa nguồn năng lượng của hai quá trình nội sinh và ngoại sinh.
+
+## Tóm tắt
+- Nội sinh là lực bên trong, ngoại sinh là lực bên ngoài Trái Đất.
+- Hiện tượng tạo núi là kết quả tiêu biểu của quá trình nội sinh.
+CÂU HỎI
+1. Quá trình nội sinh có nguồn năng lượng chủ yếu từ đâu?
+A. Năng lượng từ bức xạ của Mặt Trời chiếu xuống bề mặt Trái Đất.
+B. Năng lượng từ các bức xạ nhiệt và ánh sáng của các vì sao khác.
+C. Năng lượng từ bên trong lòng Trái Đất truyền ra ngoài.
+D. Năng lượng sinh ra từ các hoạt động sản xuất của con người.
+2. Lực nào sau đây thuộc về quá trình ngoại sinh trên bề mặt Trái Đất?
+A. Lực làm uốn nếp các lớp đất đá sâu trong lòng Trái Đất.
+B. Lực làm đứt gãy và dịch chuyển các mảng kiến tạo lớn.
+C. Lực do nước chảy, gió thổi làm mài mòn và bồi tụ đất đá.
+D. Lực sinh ra các hiện tượng phun trào dung nham núi lửa.
+3. Hiện tượng tạo núi chủ yếu là kết quả trực tiếp của quá trình nào?
+A. Quá trình ngoại sinh kết hợp với hoạt động sản xuất nông nghiệp.
+B. Quá trình nội sinh làm nén ép các lớp đất đá dịch chuyển lên cao.
+C. Quá trình phong hóa lý học do sự thay đổi nhiệt độ không khí.
+D. Quá trình dòng chảy nước mưa xói mòn các sườn núi dốc.
+4. Phát biểu nào sau đây đúng khi nói về mối quan hệ giữa nội sinh và ngoại sinh?
+A. Hai quá trình này diễn ra độc lập và không bao giờ tác động cùng lúc.
+B. Quá trình nội sinh luôn luôn diễn ra nhanh hơn quá trình ngoại sinh.
+C. Quá trình ngoại sinh chỉ diễn ra ở những vùng không có nội sinh tác động.
+D. Hai quá trình này diễn ra đồng thời và đối lập nhau trong tự nhiên.
+
+### sudia-6-1-dia-li-lesson-12
+Bài: Lịch sử và Địa lí 6 – Núi lửa và động đất
+## Mục tiêu
+- Nêu được khái niệm và nguyên nhân sinh ra hiện tượng núi lửa và động đất trên Trái Đất.
+- Trình bày được hậu quả do núi lửa và động đất gây ra cũng như một số biện pháp phòng tránh.
+
+## Kiến thức cần nhớ
+Khi em đứng trên mặt đất tưởng chừng vững chắc, đôi khi em sẽ cảm nhận được những rung chuyển bất ngờ từ lòng đất sâu thẳm. Đó chính là những biểu hiện của hoạt động nội sinh mạnh mẽ tạo ra hiện tượng núi lửa và động đất.
+
+- Núi lửa: Là hiện tượng phun trào mác-ma từ dưới sâu qua các khe nứt của vỏ Trái Đất lên mặt đất. Khi phun trào, dung nham cùng khí nóng và tro bụi thoát ra ngoài.
+- Miệng núi lửa: Là ống phun trào hình phễu ở đỉnh, nơi vật liệu nóng chảy tràn ra ngoài.
+- Động đất: Là hiện tượng các lớp đất đá ở sâu trong lòng Trái Đất bị đứt gãy, dịch chuyển đột ngột, làm rung chuyển mặt đất.
+- Tâm chấn: Là điểm nằm trên mặt đất ngay phía trên tâm chấn dưới sâu, nơi sóng chấn động gây rung lắc mạnh nhất.
+- Hậu quả: Núi lửa và động đất tàn phá nhà cửa, gây thiệt hại lớn về người và tài sản, nhưng tro bụi núi lửa lâu ngày lại tạo nên đất trồng màu mỡ.
+- Biện pháp phòng tránh: Xây dựng nhà chống rung lắc, lập bản đồ cảnh báo vùng nguy hiểm và rèn luyện kỹ năng ứng phó khi có thảm họa.
+
+## Ví dụ
+**Ví dụ 1.** Xác định nguyên nhân chính gây ra hiện tượng động đất trên Trái Đất.
+Bước 1. Nhớ lại kiến thức về cấu tạo Trái Đất và các mảng kiến tạo.
+Bước 2. Xác định do sự dịch chuyển của các mảng kiến tạo va chạm hoặc tách xa nhau.
+Bước 3. Kết luận động đất xảy ra khi các lớp đá bị đứt gãy và giải phóng năng lượng đột ngột.
+
+## Dễ nhầm
+- Nhầm lẫn giữa dung nham phun trên mặt đất và mác-ma nằm ở dưới sâu trong lòng đất.
+- Quên rằng núi lửa không chỉ gây hại mà tro bụi của nó còn làm cho đất đai trở nên vô cùng màu mỡ.
+
+## Tóm tắt
+- Núi lửa và động đất là hai hiện tượng tự nhiên mạnh mẽ do nội lực trong lòng Trái Đất sinh ra.
+- Cả hai hiện tượng này đều gây ra hậu quả nặng nề nhưng con người có thể chủ động phòng tránh để giảm thiểu thiệt hại.
+CÂU HỎI
+1. Hiện tượng mác-ma nóng chảy dưới sâu phun trào lên mặt đất được gọi là gì?
+A. Động đất
+B. Núi lửa
+C. Sóng thần
+D. Bão nhiệt đới
+2. Điểm nằm ngay trên mặt đất phía trên tâm chấn động đất dưới sâu gọi là gì?
+A. Miệng núi lửa
+B. Khe nứt lớn
+C. Tâm chấn bề mặt
+D. Tâm chấn động đất
+3. Đâu là một tác động tích cực do hoạt động của núi lửa mang lại cho con người?
+A. Tạo ra các trận sóng thần lớn
+B. Làm biến mất nhiều thành phố
+C. Tạo ra lớp đất trồng màu mỡ
+D. Gây ra hiện tượng mưa axit
+4. Biện pháp nào dưới đây giúp giảm thiểu thiệt hại về người khi có động đất xảy ra?
+A. Xây dựng các tòa nhà kiên cố chống rung lắc
+B. Đứng gần các cửa kính lớn để quan sát
+C. Chạy ngay ra giữa lòng đường quốc lộ
+D. Sử dụng thang máy để di chuyển xuống đất
+
+### sudia-6-2-dia-li-lesson-28
+Bài: Lịch sử và Địa lí 6 – Mối quan hệ giữa con người và thiên nhiên
+## Mục tiêu
+- Nêu được mối quan hệ hai chiều giữa con người và thiên nhiên.
+- Lấy được ví dụ minh họa về tác động của con người tới thiên nhiên và ngược lại.
+
+## Kiến thức cần nhớ
+Khi em quan sát thế giới xung quanh, em sẽ thấy con người và thiên nhiên có mối liên hệ mật thiết với nhau không thể tách rời. Thiên nhiên cung cấp cho con người không gian sống, không khí, nước, nguồn thức ăn và các loại khoáng sản quý giá để phục vụ sản xuất. Ngược lại, qua các hoạt động kinh tế và sinh hoạt hằng ngày, con người cũng tác động mạnh mẽ trở lại môi trường tự nhiên. 
+
+- Thiên nhiên cung cấp nguồn tài nguyên thiên nhiên phong phú để con người sinh sống và phát triển kinh tế.
+- Con người khai thác quá mức tài nguyên có thể gây ra cạn kiệt, ô nhiễm môi trường và làm suy giảm đa dạng sinh học.
+- Thiên nhiên tác động ngược lại con người thông qua các hiện tượng thời tiết cực đoan, thiên tai như lũ lụt, hạn hán.
+- Xây dựng mối quan hệ hài hòa, bảo vệ môi trường là việc làm cần thiết để phát triển bền vững.
+
+## Ví dụ
+**Ví dụ 1.** Em hãy phân tích tác động của hoạt động chặt phá rừng bừa bãi đối với thiên nhiên.
+Bước 1. Xác định nguyên nhân là con người chặt phá rừng để lấy gỗ và mở rộng đất sản xuất.
+Bước 2. Nhận biết hậu quả trực tiếp làm mất môi trường sống của động vật, gây xói mòn đất và tăng nguy cơ lũ lụt.
+
+## Dễ nhầm
+- Nhầm lẫn giữa việc con người chỉ khai thác thiên nhiên mà quên mất thiên nhiên cũng chi phối ngược lại đời sống và sản xuất của con người.
+
+## Tóm tắt
+- Con người và thiên nhiên có mối quan hệ gắn bó, tương hỗ và tác động qua lại lẫn nhau.
+- Bảo vệ thiên nhiên chính là bảo vệ cuộc sống của chính con người trong tương lai.
+CÂU HỎI
+1. Phát biểu nào sau đây đúng khi nói về mối quan hệ giữa con người và thiên nhiên?
+A. Con người hoàn toàn chi phối mọi quy luật của tự nhiên mà không chịu sự tác động ngược lại.
+B. Con người và thiên nhiên có mối quan hệ gắn bó chặt chẽ, tác động qua lại lẫn nhau.
+C. Thiên nhiên chỉ cung cấp tài nguyên chứ không chịu bất kỳ tác động nào từ con người.
+D. Con người không phụ thuộc vào các nguồn tài nguyên thiên nhiên trong quá trình sinh sống.
+2. Nguồn tài nguyên nào sau đây do thiên nhiên cung cấp trực tiếp cho các hoạt động sản xuất nông nghiệp của con người?
+A. Đất trồng và nguồn nước ngọt
+B. Các sản phẩm điện tử cao cấp
+C. Hệ thống giao thông đường sắt
+D. Các loại máy móc cơ khí nặng
+3. Hoạt động nào của con người dưới đây gây ra hậu quả tiêu cực làm suy thoái môi trường tự nhiên?
+A. Trồng rừng và bảo vệ các khu bảo tồn thiên nhiên
+B. Xử lý triệt để chất thải trước khi thải ra môi trường
+C. Xả rác thải nhựa trực tiếp ra các ao hồ và sông suối
+D. Sử dụng năng lượng mặt trời trong sinh hoạt hằng ngày
+4. Hiện tượng thiên tai nào sau đây thể hiện rõ sự tác động ngược lại của tự nhiên đối với đời sống con người?
+A. Con người khai thác khoáng sản quá mức cho phép
+B. Trận lũ quét và sạt lở đất do mưa lớn kéo dài
+C. Việc xây dựng các nhà máy thủy điện trên sông
+D. Hoạt động mở rộng diện tích đất đô thị hóa
+
+### sudia-6-2-dia-li-lesson-29
+Bài: Lịch sử và Địa lí 6 – Bảo vệ tự nhiên và khai thác thông minh các tài nguyên thiên nhiên vì sự phát triển bền vững
+## Mục tiêu
+- Hiểu được tầm quan trọng của việc bảo vệ tự nhiên và tài nguyên thiên nhiên.
+- Biết cách khai thác thông minh tài nguyên để phát triển bền vững đất nước.
+
+## Kiến thức cần nhớ
+Khi em quan sát xung quanh, tài nguyên rừng, đất và nước đang dần suy giảm do con người khai thác quá mức.
+
+- Tầm quan trọng: Tự nhiên cung cấp không khí, nước và các nguồn lực để con người sinh sống và phát triển kinh tế lâu dài.
+- Nguyên nhân suy giảm: Chặt phá rừng bừa bãi, đánh bắt hải sản tận diệt, xả rác thải chưa qua xử lý làm ô nhiễm môi trường sống.
+- Giải pháp bảo vệ: Trồng cây gây rừng, sử dụng tiết kiệm điện nước, ưu tiên năng lượng sạch và tái chế đồ dùng hằng ngày.
+- Phát triển bền vững: Đáp ứng nhu cầu hiện tại nhưng không làm tổn hại đến khả năng có được nguồn sống của thế hệ mai sau.
+
+## Ví dụ
+**Ví dụ 1.** Em thấy người dân quanh khu vực mình ở xả rác xuống dòng sông làm nguồn nước bị ô nhiễm nặng.
+Bước 1. Lên kế hoạch cùng các bạn tham gia chiến dịch dọn dẹp vệ sinh bờ sông.
+Bước 2. Tuyên truyền cho mọi người xung quanh hiểu về tầm quan trọng của việc bảo vệ nguồn nước sạch.
+
+## Dễ nhầm
+- Nhầm lẫn giữa việc khai thác triệt để tài nguyên để làm giàu nhanh chóng với việc khai thác hợp lý đi đôi với phục hồi.
+
+## Tóm tắt
+- Bảo vệ tự nhiên là trách nhiệm chung của tất cả mọi người trên Trái Đất.
+- Khai thác thông minh giúp duy trì nguồn tài nguyên cho các thế hệ tương lai.
+CÂU HỎI
+1. Tài nguyên thiên nhiên nào dưới đây thuộc loại tài nguyên có thể tái tạo nếu con người biết cách khai thác và bảo vệ hợp lý?
+A. Than đá.
+B. Dầu mỏ.
+C. Rừng cây.
+D. Khí đốt.
+2. Hành động nào sau đây góp phần tích cực vào việc bảo vệ môi trường và phát triển bền vững?
+A. Đốt nương làm rẫy.
+B. Sử dụng túi vải nhiều lần.
+C. Xả rác trực tiếp ra biển.
+D. Săn bắt động vật quý hiếm.
+3. Phát triển bền vững được hiểu là sự phát triển như thế nào trong đời sống xã hội?
+A. Đáp ứng nhu cầu hiện tại nhưng vẫn đảm bảo lợi ích của các thế hệ tương lai.
+B. Khai thác tối đa mọi nguồn tài nguyên khoáng sản để đạt tốc độ tăng trưởng nhanh.
+C. Chỉ tập trung bảo vệ rừng nguyên sinh mà không quan tâm đến phát triển kinh tế.
+D. Ngừng mọi hoạt động sản xuất công nghiệp để giữ nguyên trạng thái tự nhiên.
+4. Nguyên nhân chính dẫn đến tình trạng suy giảm diện tích rừng trên thế giới là gì?
+A. Sự biến đổi khí hậu tự nhiên.
+B. Hoạt động khai thác và chặt phá rừng.
+C. Hiện tượng triều cường dâng cao.
+D. Sét đánh gây ra các vụ cháy lớn.
+
+### sudia-6-2-dia-li-lesson-30
+Bài: Lịch sử và Địa lí 6 – Thực hành: Tìm hiểu mối quan hệ giữa con người và thiên nhiên ở địa phương
+## Mục tiêu
+- Nắm được cách quan sát và thu thập thông tin về mối quan hệ giữa con người và thiên nhiên tại địa phương.
+- Biết cách trình bày các tác động qua lại giữa hoạt động sản xuất của con người và các yếu tố tự nhiên.
+
+## Kiến thức cần nhớ
+Khi em quan sát cánh đồng lúa xanh mướt được tưới tiêu nhờ con sông uốn lượn cạnh nhà, em đang nhìn thấy mối quan hệ gắn bó giữa con người và tự nhiên. Địa phương nơi em sinh sống chính là bức tranh sinh động thể hiện rõ cách tự nhiên cung cấp nguồn lực cho con người và ngược lại con người tác động vào tự nhiên. Để tìm hiểu mối quan hệ này, em cần thực hiện các bước chuẩn bị kỹ lưỡng trước khi đi khảo sát thực tế. Em cần xác định rõ mục đích chuyến đi là tìm hiểu về địa hình, nguồn nước, thảm thực vật hoặc các hoạt động kinh tế như nông nghiệp và du lịch. Tiếp theo, em chuẩn bị các dụng cụ cần thiết gồm sổ tay, bút viết, máy ảnh hoặc điện thoại để ghi chép lại các hiện tượng thực tế. Trong quá trình quan sát, em chú ý ghi nhận xem người dân đang sử dụng đất đai ra sao, nguồn nước bị ảnh hưởng thế nào và thiên nhiên tác động gì đến đời sống. Cuối cùng, em tổng hợp thông tin, viết báo cáo ngắn gọn để trình bày trước lớp về những điều em đã thu thập được từ thực tế địa phương.
+
+## Ví dụ
+**Ví dụ 1.** Em muốn tìm hiểu về nguồn nước và hoạt động sản xuất nông nghiệp của người dân ven sông ở địa phương mình.
+Bước 1. Xác định nội dung cần quan sát là nguồn nước sông phục vụ tưới tiêu và cách người dân canh tác lúa nước.
+Bước 2. Chuẩn bị sổ ghi chép, máy ảnh và lập bảng các câu hỏi phỏng vấn người dân về thời điểm mùa nước nổi hoặc mùa khô.
+Bước 3. Đến thực tế tại bờ sông, quan sát hiện trạng dòng chảy, màu sắc nước và ghi chép lại các hoạt động bơm nước tưới ruộng.
+Bước 4. Tổng hợp thông tin, viết báo cáo ngắn và chia sẻ kết quả quan sát với các bạn trong lớp.
+
+## Dễ nhầm
+- Nhầm lẫn giữa việc chỉ miêu tả cảnh đẹp thiên nhiên với việc phân tích mối quan hệ tác động qua lại giữa con người và tự nhiên.
+- Quên không chuẩn bị sổ ghi chép hoặc không xác định trước nội dung trọng tâm cần tìm hiểu khi đi thực tế tại địa phương.
+
+## Tóm tắt
+- Tìm hiểu mối quan hệ giữa con người và thiên nhiên giúp em hiểu rõ hơn về cuộc sống và môi trường xung quanh.
+- Các bước thực hiện gồm chuẩn bị, quan sát thực tế, thu thập thông tin và tổng hợp báo cáo kết quả.
+CÂU HỎI
+1. Khi chuẩn bị cho chuyến tìm hiểu thực tế về mối quan hệ giữa con người và thiên nhiên ở địa phương, việc đầu tiên em cần làm là gì?
+A. Xác định mục đích và nội dung cần tìm hiểu
+B. Viết báo cáo tổng kết toàn bộ chuyến đi ngay
+C. Phỏng vấn tất cả người dân trong xã phường
+D. Chụp ảnh phong cảnh thiên nhiên thật nhiều
+2. Dụng cụ nào sau đây là cần thiết nhất để em ghi lại các số liệu và hiện tượng quan sát được trong quá trình đi khảo sát thực tế?
+A. Thước dây dài và máy đo độ cao
+B. Sổ tay ghi chép và bút viết
+C. La bàn định hướng quân sự
+D. Kính thiên văn quan sát sao
+3. Hoạt động nào sau đây thể hiện rõ nhất sự tác động của con người đối với các yếu tố tự nhiên ở địa phương?
+A. Ngắm nhìn cảnh quan núi non hùng vĩ
+B. Đào kênh mương để dẫn nước tưới tiêu
+C. Lắng nghe tiếng gió thổi qua tán cây
+D. Quan sát dòng sông chảy qua thung lũng
+4. Bước cuối cùng trong quá trình thực hành tìm hiểu môi trường và con người tại địa phương là gì?
+A. Lên danh sách các địa điểm sẽ đến tham quan
+B. Chuẩn bị trang phục và dụng cụ cá nhân
+C. Tổng hợp thông tin và viết báo cáo kết quả
+D. Tìm kiếm hình ảnh trên mạng internet về địa phương
+
+### sudia-7-1-lich-su-lesson-9
+Bài: Lịch sử và Địa lí 7 – Đất nước buổi đầu độc lập (939 – 967)
+## Mục tiêu
+- Trình bày được sự ra đời của nhà Ngô sau chiến thắng Bạch Đằng năm 938.
+- Nêu được những việc làm của Ngô Quyền khi xây dựng đất nước và ý nghĩa của chúng.
+- Hiểu được tình hình đất nước sau khi Ngô Quyền mất, đặc biệt là loạn 12 sứ quân.
+
+## Kiến thức cần nhớ
+Em hãy hình dung: sau khi đánh tan quân Nam Hán, đất nước ta bước vào một thời kì mới, tự chủ nhưng còn nhiều khó khăn. Những nét chính cần ghi nhớ:
+
+- Cuối năm 938, Ngô Quyền đánh bại quân Nam Hán trên sông Bạch Đằng. Năm 939, ông lên ngôi vua, lập ra nhà Ngô, đóng đô ở Cổ Loa (Đông Anh, Hà Nội ngày nay).
+- Ngô Quyền bỏ chức tiết độ sứ, đặt lại các chức quan văn, quan võ, cử người trông coi việc nước. Ông cho xây dựng chính quyền mới, khẳng định nền độc lập tự chủ.
+- Năm 944, Ngô Quyền mất. Sau đó, các con ông nối nhau giữ ngôi nhưng không đủ sức quản lí đất nước. Triều đình trung ương suy yếu, các thế lực địa phương nổi dậy.
+- Loạn 12 sứ quân: nhiều thủ lĩnh địa phương tự xưng, chiếm giữ các vùng, đánh lẫn nhau. Đất nước rơi vào tình trạng chia cắt, loạn lạc kéo dài.
+- Ý nghĩa: nhà Ngô mở đầu thời kì độc lập tự chủ lâu dài của dân tộc, tạo nền tảng cho việc củng cố chính quyền và bảo vệ đất nước.
+
+## Ví dụ
+**Ví dụ 1.** Việc Ngô Quyền lên ngôi năm 939 có ý nghĩa gì?
+Bước 1. Xác định bối cảnh: sau chiến thắng Bạch Đằng, quân Nam Hán bị đánh bại.
+Bước 2. Nêu việc làm: Ngô Quyền lên ngôi, lập nhà Ngô, bỏ chức tiết độ sứ.
+Bước 3. Kết luận: khẳng định nền độc lập tự chủ, mở đầu thời kì mới của dân tộc.
+
+## Dễ nhầm
+- Nhầm năm Ngô Quyền lên ngôi (939) với năm chiến thắng Bạch Đằng (938).
+- Nhầm Cổ Loa là kinh đô của nhà Đinh, trong khi đây là kinh đô của nhà Ngô.
+- Nhầm loạn 12 sứ quân xảy ra ngay sau chiến thắng Bạch Đằng, thực tế là sau khi Ngô Quyền mất (944).
+
+## Tóm tắt
+- Năm 939, Ngô Quyền lập nhà Ngô, đóng đô ở Cổ Loa, xây dựng chính quyền tự chủ.
+- Năm 944, Ngô Quyền mất, đất nước rơi vào loạn 12 sứ quân, bị chia cắt.
+- Nhà Ngô mở đầu thời kì độc lập tự chủ của dân tộc.
+CÂU HỎI
+1. Ngô Quyền lên ngôi vua và lập ra nhà Ngô vào năm nào?
+A. 938
+B. 939
+C. 944
+D. 967
+2. Kinh đô của nhà Ngô được đặt ở đâu?
+A. Cổ Loa
+B. Hoa Lư
+C. Thăng Long
+D. Phú Xuân
+3. Sau khi Ngô Quyền mất, đất nước ta rơi vào tình trạng gì?
+A. Nhà Đinh thống nhất đất nước
+B. Quân Nam Hán xâm lược trở lại
+C. Loạn 12 sứ quân, chia cắt
+D. Nhà Lê lên nắm quyền
+4. Việc Ngô Quyền bỏ chức tiết độ sứ, đặt các chức quan văn võ thể hiện điều gì?
+A. Sự phụ thuộc vào phong kiến phương Bắc
+B. Ý chí khẳng định nền độc lập tự chủ
+C. Việc chia lại ruộng đất cho dân
+D. Việc mở rộng lãnh thổ về phía nam
+
+### sudia-7-1-dia-li-lesson-1
+Bài: Lịch sử và Địa lí 7 – Vị trí địa lí, đặc điểm tự nhiên châu Âu
+## Mục tiêu
+- Nêu được vị trí địa lí và phạm vi lãnh thổ của châu Âu trên bản đồ thế giới.
+- Trình bày được các đặc điểm tự nhiên cơ bản về địa hình, khí hậu, sông ngòi và các đới thiên nhiên của châu Âu.
+
+## Kiến thức cần nhớ
+Khi em nhìn lên bản đồ thế giới, em sẽ thấy châu Âu nằm ở phía tây của lục địa Á - Âu, được bao bọc bởi các đại dương và biển lớn.
+
+- Vị trí và giới hạn: Nằm hoàn toàn ở bán cầu Bắc, phần lớn thuộc ôn đới, tiếp giáp châu Á ở phía đông, Bắc Băng Dương ở phía bắc, Đại Tây Dương ở phía tây và Địa Trung Hải ở phía nam.
+- Địa hình: Chia thành ba khu vực chính là miền núi già ở phía bắc, đồng bằng rộng lớn ở trung tâm và miền núi trẻ ở phía nam.
+- Khí hậu: Phân hóa đa dạng gồm ôn hải dương, ôn đới lục địa, cận nhiệt địa trung hải và khí hậu hàn đới ở vùng phía bắc.
+- Sông ngòi và thiên nhiên: Mật độ sông dày đặc như sông Đa-nuýp, sông Von-ga; các đới thiên nhiên thay đổi từ bắc xuống nam và từ tây sang đông.
+
+## Ví dụ
+**Ví dụ 1.** Xác định đặc điểm địa hình phổ biến của phần trung tâm châu Âu.
+Bước 1. Quan sát lược đồ tự nhiên châu Âu trong sách giáo khoa.
+Bước 2. Nhận biết khu vực trung tâm có màu xanh lá cây chiếm diện tích lớn, thể hiện dạng địa hình đồng bằng.
+Bước 3. Rút ra kết luận phần trung tâm châu Âu chủ yếu là các đồng bằng rộng lớn, thuận lợi cho phát triển kinh tế.
+
+## Dễ nhầm
+- Nhầm lẫn giữa ranh giới phía đông của châu Âu là dãy núi U-ran với các dãy núi trẻ ở phía nam như An-pơ.
+
+## Tóm tắt
+- Châu Âu có vị trí thuận lợi ở bán cầu Bắc với diện tích tương đối nhỏ.
+- Thiên nhiên phân hóa phong phú với ba khu vực địa hình chính và nhiều đới khí hậu ôn hòa.
+CÂU HỎI
+1. Châu Âu tiếp giáp với đại dương nào ở phía bắc?
+A. Đại Tây Dương.
+B. Thái Bình Dương.
+C. Bắc Băng Dương.
+D. Ấn Độ Dương.
+2. Dãy núi nào đóng vai trò là ranh giới tự nhiên giữa châu Âu và châu Á?
+A. Dãy An-pơ.
+B. Dãy U-ran.
+C. Dãy Ca-pát.
+D. Dãy Py-rê-nê.
+3. Địa hình châu Âu được chia thành mấy khu vực chính?
+A. Hai khu vực.
+B. Ba khu vực.
+C. Bốn khu vực.
+D. Năm khu vực.
+4. Kiểu khí hậu nào chiếm diện tích lớn nhất ở khu vực Tây Âu?
+A. Khí hậu hàn đới.
+B. Khí hậu cận nhiệt.
+C. Khí hậu ôn hải dương.
+D. Khí hậu gió mùa.
+
+### sudia-7-1-dia-li-lesson-2
+Bài: Lịch sử và Địa lí 7 – Đặc điểm dân cư, xã hội châu Âu
+## Mục tiêu
+- Nêu được đặc điểm cơ bản về quy mô dân số và cơ cấu dân cư châu Âu.
+- Trình bày được đặc điểm về đô thị hóa và các tôn giáo chính ở châu Âu.
+
+## Kiến thức cần nhớ
+Em thấy lớp mình mỗi năm lại đông học sinh hơn đúng không. Châu Âu cũng có sự thay đổi về dân số và xã hội mà hôm nay chúng ta cùng tìm hiểu.
+
+- Quy mô dân số: Châu Âu có quy mô dân số lớn, tốc độ gia tăng dân số thấp, thậm chí nhiều nước có mức gia tăng dân số tự nhiên âm.
+- Cơ cấu dân cư: Cơ cấu dân cư già hóa rõ rệt, tỉ lệ người dưới mười lăm tuổi thấp trong khi tỉ lệ người trên sáu mươi lăm tuổi cao. Châu Âu là nơi có tỉ lệ dân di cư lớn.
+- Đô thị hóa: Lịch sử đô thị hóa lâu đời, phần lớn dân cư sinh sống trong các đô thị với lối sống đô thị phổ biến rộng rãi.
+- Tôn giáo và ngôn ngữ: Đa số người dân theo đạo Thiên Chúa giáo, ngoài ra còn có Hồi giáo và Do Thái giáo. Hệ thống ngôn ngữ rất đa dạng thuộc các nhóm khác nhau.
+
+## Ví dụ
+**Ví dụ 1.** Em hãy cho biết vì sao châu Âu có cơ cấu dân số già.
+Bước 1. Xác định nguyên nhân chính là mức gia tăng dân số tự nhiên thấp và tuổi thọ trung bình của người dân ngày càng tăng lên.
+Bước 2. Kết luận rằng tỉ lệ người cao tuổi chiếm tỉ trọng lớn trong tổng số dân của khu vực này.
+
+## Dễ nhầm
+- Nhầm lẫn giữa tỉ lệ gia tăng dân số tự nhiên thấp với việc dân số châu Âu giảm sút nhanh chóng vì khu vực này vẫn nhận được lượng lớn dân di cư đến từ nơi khác.
+
+## Tóm tắt
+- Dân số châu Âu tăng chậm và có cơ cấu dân số già.
+- Mức độ đô thị hóa cao với mạng lưới đô thị phát triển rộng khắp.
+- Xã hội đa dạng về ngôn ngữ, tôn giáo và văn hóa.
+CÂU HỎI
+1. Đặc điểm nổi bật về cơ cấu dân cư của châu Âu là gì?
+A. Cơ cấu dân số trẻ với tỉ lệ trẻ em dưới mười lăm tuổi rất cao.
+B. Cơ cấu dân số già với tỉ lệ người trên sáu mươi lăm tuổi lớn.
+C. Tỉ lệ gia tăng dân số tự nhiên thuộc hàng cao nhất thế giới.
+D. Số lượng người trong độ tuổi lao động giảm hoàn toàn về con số không.
+2. Quá trình đô thị hóa ở châu Âu có đặc điểm nào sau đây?
+A. Diễn ra trong thời gian ngắn và bắt đầu từ thế kỉ hai mươi mốt.
+B. Có lịch sử phát triển lâu đời với phần lớn dân sống ở nông thôn.
+C. Lịch sử đô thị hóa lâu đời và phần lớn dân cư sống ở các đô thị.
+D. Tỉ lệ dân số đô thị thấp nhất so với các châu lục khác trên thế giới.
+3. Tôn giáo nào có số lượng tín đồ lớn nhất tại châu Âu hiện nay?
+A. Đạo Hồi.
+B. Đạo Phật.
+C. Ấn Độ giáo.
+D. Thiên Chúa giáo.
+4. Nguyên nhân chính dẫn đến tình trạng gia tăng dân số tự nhiên thấp ở châu Âu là gì?
+A. Tỉ suất sinh thấp và số người trong độ tuổi sinh đẻ giảm nhiều.
+B. Tỉ lệ tử vong do dịch bệnh bùng phát hằng năm ở mức rất cao.
+C. Lượng người di cư rời khỏi châu Âu để đến các châu lục khác.
+D. Chính sách cấm người dân kết hôn của các chính phủ châu Âu.
+
+### sudia-7-1-dia-li-lesson-3
+Bài: Lịch sử và Địa lí 7 – Khai thác, sử dụng và bảo vệ thiên nhiên ở châu Âu
+## Mục tiêu
+- Hiểu được việc khai thác và sử dụng tài nguyên thiên nhiên tại châu Âu.
+- Nắm vững các giải pháp bảo vệ môi trường và thiên nhiên của châu Âu.
+
+## Kiến thức cần nhớ
+Em thấy nước sạch và rừng xanh quanh nhà mình rất quan trọng, đúng không nào. Ở châu Âu, con người cũng luôn tìm cách sử dụng hợp lý và bảo vệ thiên nhiên.
+
+- Khai thác tài nguyên: Châu Âu đẩy mạnh phát triển kinh tế nhưng chú trọng công nghệ cao để tiết kiệm tài nguyên.
+- Bảo vệ môi trường không khí: Các nước giảm lượng khí thải ra môi trường và chuyển sang dùng năng lượng sạch.
+- Bảo vệ nguồn nước: Nguồn nước sông hồ được làm sạch và quản lý rất chặt chẽ.
+- Bảo vệ rừng: Rừng được trồng mới nhiều hơn và phòng chống cháy rừng hiệu quả.
+
+## Ví dụ
+**Ví dụ 1.** Nêu một biện pháp bảo vệ môi trường không khí ở châu Âu.
+Bước 1. Xác định vấn đề là khí thải nhà kính làm ô nhiễm không khí.
+Bước 2. Tìm giải pháp châu Âu đang áp dụng là phát triển năng lượng gió và mặt trời để thay thế than đá.
+
+## Dễ nhầm
+- Chỉ nghĩ châu Âu chỉ khai thác kiệt quệ tài nguyên mà quên mất họ rất chú trọng việc phục hồi và bảo vệ thiên nhiên.
+
+## Tóm tắt
+- Châu Âu khai thác thiên nhiên đi đôi với bảo vệ môi trường.
+- Các biện pháp chính gồm sử dụng năng lượng sạch, làm sạch nguồn nước và trồng rừng.
+CÂU HỎI
+1. Biện pháp nào sau đây được châu Âu ưu tiên sử dụng để giảm ô nhiễm không khí?
+A. Đốt nhiều than đá hơn để phát triển công nghiệp nặng.
+B. Chuyển sang dùng các nguồn năng lượng sạch và tái tạo.
+C. Chặt hạ rừng nguyên sinh để xây dựng thêm nhà máy.
+D. Xả trực tiếp nước thải chưa qua xử lý ra các dòng sông.
+2. Hoạt động nào góp phần tích cực vào việc bảo vệ nguồn tài nguyên rừng ở châu Âu?
+A. Đẩy mạnh việc khai thác gỗ quý trái phép trong rừng già.
+B. Trồng mới rừng kết hợp với phòng chống cháy rừng hiệu quả.
+C. Chuyển đổi toàn bộ diện tích rừng thành đất trồng cây công nghiệp.
+D. Xây dựng các khu đô thị lớn ngay giữa các khu rừng nguyên sinh.
+3. Phát biểu nào sau đây chính xác về cách châu Âu khai thác và sử dụng thiên nhiên?
+A. Khai thác cạn kiệt mọi nguồn tài nguyên khoáng sản trong thời gian ngắn.
+B. Chỉ tập trung phát triển nông nghiệp truyền thống mà bỏ qua công nghệ.
+C. Khai thác hợp lý đi đôi với bảo vệ và phục hồi môi trường tự nhiên.
+D. Không sử dụng bất kỳ nguồn tài nguyên thiên nhiên nào từ đất đai.
+4. Mục đích chính của việc làm sạch nguồn nước sông hồ ở châu Âu là gì?
+A. Phục vụ nhu cầu sinh hoạt của người dân và bảo vệ hệ sinh thái nước.
+B. Tăng cường lượng nước để xả thải các nhà máy hóa chất trực tiếp.
+C. Làm cạn kiệt nguồn nước ngầm phục vụ cho việc khai thác khoáng sản.
+D. Ngăn cản hoàn toàn các hoạt động giao thông đường thủy nội địa.
+
+### sudia-7-1-dia-li-lesson-4
+Bài: Lịch sử và Địa lí 7 – Liên minh châu Âu
+## Mục tiêu
+- Nêu được quá trình hình thành và phát triển của Liên minh châu Âu.
+- Trình bày được đặc điểm của Liên minh châu Âu như một trung tâm kinh tế lớn.
+
+## Kiến thức cần nhớ
+Em hãy tưởng tượng khu vực châu Âu như một ngôi nhà chung lớn, nơi các quốc gia cùng bắt tay hợp tác để phát triển kinh tế và đời sống người dân tốt hơn. 
+- Liên minh châu Âu gọi tắt là EU, ra đời qua quá trình liên kết và mở rộng lâu dài giữa nhiều nước.
+- EU là một trong bốn trung tâm kinh tế lớn nhất trên thế giới hiện nay.
+- Khối này đứng hàng đầu về thương mại thế giới với các mặt hàng công nghiệp và dịch vụ chất lượng cao.
+- EU sử dụng đồng tiền chung là Euro ở nhiều quốc gia thành viên, giúp việc buôn bán và du lịch rất thuận tiện.
+- Việc đi lại, học tập và làm việc giữa các nước trong khối được tự do, không bị cản trở bởi biên giới cứng.
+
+## Ví dụ
+**Ví dụ 1.** Em hãy tìm hiểu vì sao đồng tiền chung Euro lại quan trọng với Liên minh châu Âu.
+Bước 1. Xác định đồng Euro được dùng ở các nước khu vực đồng tiền chung châu Âu.
+Bước 2. Nhận xét rằng đồng tiền này giúp giảm chi phí đổi tiền và thúc đẩy thương mại phát triển mạnh mẽ.
+
+## Dễ nhầm
+- Nhầm lẫn giữa Liên minh châu Âu là một quốc gia với tổ chức liên kết kinh tế chính trị gồm nhiều quốc gia có chủ quyền.
+
+## Tóm tắt
+- Liên minh châu Âu là tổ chức liên kết khu vực lớn và thành công trên thế giới.
+- EU giữ vai trò là trung tâm kinh tế hàng đầu toàn cầu.
+CÂU HỎI
+1. Liên minh châu Âu có tên viết tắt phổ biến theo tiếng Anh là gì?
+A. NATO
+B. ASEAN
+C. EU
+D. UN
+2. Đồng tiền chung được sử dụng ở nhiều nước thuộc Liên minh châu Âu là gì?
+A. Đô la Mỹ
+B. Euro
+C. Bảng Anh
+D. Yên Nhật
+3. Liên minh châu Âu được xem là một trong những trung tâm kinh tế như thế nào trên thế giới?
+A. Nhỏ bé
+B. Lớn nhất
+C. Đang chìm
+D. Kém phát triển
+4. Việc tự do lưu thông giữa các nước trong Liên minh châu Âu không bao gồm điều gì?
+A. Hàng hóa
+B. Dịch vụ
+C. Tiền tệ
+D. Thời tiết
+
+### tin-8-1-lesson-8a
+Bài: Tin học 8 – Làm việc với danh sách dạng liệt kê và hình ảnh trong văn bản
+## Mục tiêu
+- Biết cách tạo danh sách dạng liệt kê trong phần mềm soạn thảo văn bản.
+- Biết cách đưa hình ảnh vào văn bản và điều chỉnh cơ bản.
+
+## Kiến thức cần nhớ
+Khi em làm báo cáo hay bài tập trên máy tính, trang văn bản sẽ rõ ràng và đẹp hơn nếu em biết cách trình bày hợp lý.
+
+- Danh sách dạng liệt kê giúp em sắp xếp các ý chính, các bước thực hiện hoặc các mục một cách ngắn gọn. Em chọn phần văn bản cần làm danh sách, sau đó dùng các lệnh ký hiệu hoặc số thứ tự trên thanh công cụ.
+- Hình ảnh minh họa làm cho trang viết sinh động và dễ hiểu hơn. Em chọn lệnh chèn hình ảnh từ tệp tin lưu trên máy tính, sau đó chỉnh sửa kích thước hoặc vị trí để ảnh nằm hài hòa với chữ.
+- Em có thể thay đổi cách hiển thị của ảnh so với văn bản xung quanh như để ảnh nằm trên một dòng riêng hoặc nằm ngay giữa các dòng chữ.
+
+## Ví dụ
+**Ví dụ 1.** Em muốn tạo danh sách ba món đồ dùng học tập gồm bút, thước và tẩy trong văn bản.
+Bước 1. Em gõ ba từ đó thành ba dòng riêng biệt.
+Bước 2. Em bôi đen ba dòng vừa gõ.
+Bước 3. Em nhấn chuột vào biểu tượng danh sách ký hiệu trên thanh công cụ để tạo dấu chấm tròn trước mỗi dòng.
+
+## Dễ nhầm
+- Nhầm lẫn giữa việc tạo danh sách thủ công bằng cách tự gõ dấu chấm với việc dùng lệnh tự động của phần mềm, dẫn đến khi xuống dòng hoặc thêm ý mới thì số thứ tự không tự động cập nhật.
+
+## Tóm tắt
+- Dùng lệnh danh sách dạng liệt kê giúp văn bản ngăn nắp, dễ theo dõi.
+- Chèn ảnh giúp minh họa nội dung và làm bài làm sinh động hơn.
+CÂU HỎI
+1. Lệnh nào sau đây dùng để tạo danh sách dạng liệt kê bằng ký hiệu chấm tròn?
+A. Numbering
+B. Bullets
+C. Picture
+D. Align Left
+2. Để đưa một bức ảnh từ máy tính vào trang soạn thảo văn bản, em chọn nhóm lệnh nào?
+A. Insert hình ảnh
+B. Home định dạng
+C. View xem trang
+D. Page Layout khổ giấy
+3. Sau khi chèn ảnh vào văn bản, nếu thấy ảnh quá lớn so với trang giấy, em cần làm gì để thu nhỏ ảnh?
+A. Xóa ảnh đi rồi gõ lại từ đầu
+B. Nháy đúp chuột vào chữ xung quanh
+C. Kéo thả các nút tròn ở góc bức ảnh
+D. Nhấn phím Enter để đẩy ảnh xuống dưới
+4. Việc sử dụng danh sách dạng liệt kê trong văn bản có tác dụng chính là gì?
+A. Làm cho văn bản dài hơn mức bình thường
+B. Giúp người đọc dễ theo dõi các ý chính
+C. Giúp máy tính in trang giấy nhanh hơn
+D. Biến toàn bộ chữ viết thành hình ảnh
+
+### tin-8-1-lesson-8b
+Bài: Tin học 8 – Phần mềm chỉnh sửa ảnh
+## Mục tiêu
+- Biết khái niệm và vai trò của phần mềm chỉnh sửa ảnh trong cuộc sống.
+- Nhận biết các tính năng cơ bản của phần mềm chỉnh sửa ảnh trên máy tính.
+
+## Kiến thức cần nhớ
+Khi em muốn làm cho bức ảnh của mình đẹp hơn hoặc loại bỏ những chi tiết thừa, em cần dùng đến công cụ gì trên máy tính? 
+- Phần mềm chỉnh sửa ảnh là công cụ giúp em thay đổi nội dung, màu sắc, ánh sáng và kích thước của một bức ảnh kỹ thuật số.
+- Các tính năng chính bao gồm cắt, ghép, thay đổi độ sáng, độ tương phản và thêm văn bản vào ảnh.
+- Phần mềm này giúp em tạo ra các sản phẩm truyền thông, bài trình bày hoặc lưu giữ kỷ niệm đẹp hơn.
+
+## Ví dụ
+**Ví dụ 1.** Em chụp một bức ảnh phong cảnh nhưng có một người đi ngang qua làm mất đi vẻ đẹp tự nhiên.
+Bước 1. Mở bức ảnh đó bằng phần mềm chỉnh sửa ảnh.
+Bước 2. Sử dụng công cụ cắt ảnh hoặc công cụ tẩy xóa để loại bỏ người đi ngang qua.
+Bước 3. Lưu lại tệp ảnh mới sau khi đã hoàn thành.
+
+## Dễ nhầm
+- Nhầm lẫn giữa việc xem ảnh bằng ứng dụng mặc định và chỉnh sửa ảnh bằng phần mềm chuyên dụng.
+
+## Tóm tắt
+- Phần mềm chỉnh sửa ảnh giúp làm đẹp và thay đổi nội dung ảnh số.
+- Các tính năng thường dùng là cắt ảnh, chỉnh màu và xóa chi tiết thừa.
+CÂU HỎI
+1. Phần mềm chỉnh sửa ảnh có vai trò chính là gì?
+A. Soạn thảo văn bản và tính toán số liệu trên trang tính.
+B. Thay đổi nội dung, màu sắc và làm đẹp cho bức ảnh.
+C. Kết nối máy tính với mạng internet để tìm kiếm tài liệu.
+D. Lưu trữ dữ liệu an toàn trên các thiết bị nhớ ngoài.
+2. Tính năng nào sau đây thường có trong phần mềm chỉnh sửa ảnh?
+A. Lập công thức tính toán.
+B. Cắt bỏ chi tiết thừa.
+C. Kiểm tra lỗi chính tả.
+D. Tạo danh sách liệt kê.
+3. Khi muốn loại bỏ một phần rìa không cần thiết của bức ảnh, em dùng tính năng gì?
+A. Tính năng vẽ đường thẳng.
+B. Tính năng cắt ảnh.
+C. Tính năng lọc dữ liệu.
+D. Tính năng tô màu nền.
+4. Đâu là một ứng dụng thực tế của phần mềm chỉnh sửa ảnh?
+A. Làm cho bức ảnh kỷ yếu của lớp trở nên sáng và đẹp hơn.
+B. Tính toán điểm số trung bình của các bạn trong lớp.
+C. Soạn thảo một bài báo cáo môn văn bằng chữ viết.
+D. Sắp xếp danh sách học sinh theo thứ tự bảng chữ cái.
+
+### tin-9-1-lesson-5
+Bài: Tin học 9 – Tìm hiểu phần mềm mô phỏng
+## Mục tiêu
+- Nêu được phần mềm mô phỏng là gì và kể được vài ví dụ.
+- Giải thích được vì sao mô phỏng giúp khám phá kiến thức, đồng thời chỉ ra hạn chế của nó.
+
+## Kiến thức cần nhớ
+Phi công phải biết xử lí khi một động cơ ngừng chạy. Không ai tắt động cơ thật giữa trời để tập. Họ tập trong buồng lái mô phỏng: mọi thứ diễn ra như thật, nhưng sai thì chỉ cần làm lại.
+
+**Phần mềm mô phỏng** là phần mềm thể hiện hoạt động của một sự vật, hiện tượng dựa trên một mô hình. Em thay đổi thông số đầu vào rồi quan sát kết quả thay đổi theo. Chính chỗ này làm nó khác với một đoạn video, vì video thì em chỉ xem được.
+
+**Vì sao nên dùng mô phỏng?**
+- An toàn: thử phản ứng hoá học nguy hiểm mà không sợ cháy nổ.
+- Tiết kiệm: không tốn hoá chất, thiết bị.
+- Thấy được điều khó thấy: nguyên tử quá nhỏ, hệ Mặt Trời quá lớn, cây lớn lên quá chậm.
+- Làm lại nhiều lần với các thông số khác nhau.
+
+**Một số phần mềm mô phỏng**
+
+| Phần mềm | Mô phỏng gì |
+|---|---|
+| PhET | Thí nghiệm vật lí, hoá học, sinh học, toán |
+| GeoGebra | Hình học và đồ thị của hàm số |
+| Solar System Scope | Chuyển động của các hành tinh quanh Mặt Trời |
+| Phần mềm tập lái | Lái xe, lái máy bay |
+
+**Hạn chế.** Mô hình luôn đơn giản hơn thực tế. Một mô phỏng vật rơi có thể bỏ qua sức cản không khí, nên kết quả khác với khi em thả chiếc lá thật. Mô phỏng hỗ trợ chứ không thay thế hoàn toàn việc thực hành thật.
+
+## Ví dụ
+**Ví dụ 1.** Dùng mô phỏng mạch điện để xem bóng đèn sáng thế nào khi đổi số pin.
+Bước 1. Thông số đầu vào: số pin trong mạch.
+Bước 2. Lắp 1 pin, đóng công tắc, quan sát độ sáng.
+Bước 3. Thêm 1 pin nối tiếp, quan sát lại. Bóng sáng hơn.
+Kiến thức thu được: hiệu điện thế tăng thì dòng điện qua bóng tăng. Với mạch thật, dùng quá nhiều pin có thể làm cháy bóng.
+
+**Ví dụ 2.** Bạn Hà có hai thứ: video quay núi lửa phun và phần mềm cho chọn loại dung nham rồi xem núi lửa phun. Cái nào là mô phỏng?
+Bước 1. Hỏi: em có thay đổi được thông số không?
+Bước 2. Với video thì không. Với phần mềm thì có, và kết quả đổi theo. Vậy phần mềm là mô phỏng.
+
+## Dễ nhầm
+- Coi mọi hình động, video là phần mềm mô phỏng. Mô phỏng phải cho em thay đổi thông số và xem kết quả.
+- Tin rằng kết quả mô phỏng luôn giống hệt thực tế. Mô hình có thể đã bỏ bớt một số yếu tố.
+
+## Tóm tắt
+- Phần mềm mô phỏng dựa trên mô hình, cho thay đổi thông số và quan sát kết quả.
+- Mô phỏng an toàn, tiết kiệm, cho thấy điều khó quan sát.
+- Kết quả mô phỏng cần được đối chiếu với kiến thức và thực tế.
+CÂU HỎI
+1. Điểm khác nhau chính giữa phần mềm mô phỏng và video là gì?
+A. Phần mềm mô phỏng luôn có màu sắc đẹp hơn video
+B. Phần mềm mô phỏng cho thay đổi thông số để xem kết quả
+C. Video luôn cho thông tin sai, mô phỏng luôn đúng
+D. Video cần máy tính, phần mềm mô phỏng thì không
+2. Phi công tập xử lí sự cố hỏng động cơ trong buồng lái mô phỏng. Lợi ích quan trọng nhất là gì?
+A. An toàn cho người tập dù thao tác sai
+B. Máy bay thật sẽ không bao giờ hỏng nữa
+C. Phi công không cần tập trên máy bay thật
+D. Buồng lái mô phỏng bay nhanh hơn máy bay thật
+3. Trong một mô phỏng, chiếc lông chim và viên bi rơi chạm đất cùng lúc. Ngoài sân trường thì lông chim rơi chậm hơn. Vì sao?
+A. Vì máy tính không thể mô phỏng vật nhẹ
+B. Vì viên bi ngoài sân trường nặng hơn bình thường
+C. Vì ngoài sân trường không có trọng lực
+D. Vì mô hình đã bỏ qua sức cản của không khí
+4. Việc nào phù hợp nhất để dùng phần mềm mô phỏng?
+A. Gửi lời chúc sinh nhật cho một người bạn
+B. Tính tổng số tiền mua đồ dùng học tập
+C. Quan sát chuyển động của các hành tinh quanh Mặt Trời
+D. Viết đơn xin nghỉ học gửi cô giáo chủ nhiệm
+
+### tin-9-1-lesson-6
+Bài: Tin học 9 – Thực hành: Khai thác phần mềm mô phỏng
+## Mục tiêu
+- Thao tác được với một phần mềm mô phỏng: đổi thông số, chạy thử, ghi kết quả.
+- Nêu được kiến thức mình rút ra sau khi dùng phần mềm mô phỏng.
+
+## Kiến thức cần nhớ
+Hai bạn cùng mở một phần mềm mô phỏng mạch điện. Bạn thứ nhất kéo lung tung cho vui rồi tắt. Bạn thứ hai có một câu hỏi, đổi từng thông số và ghi lại. Sau 10 phút, chỉ bạn thứ hai rút ra được điều gì đó. Khác nhau ở cách làm.
+
+**Năm bước khai thác phần mềm mô phỏng**
+1. **Nêu câu hỏi.** Ví dụ: hiệu điện thế tăng thì dòng điện thay đổi thế nào?
+2. **Tìm hiểu màn hình.** Chỗ nào để đổi thông số, chỗ nào hiện kết quả, nút nào để làm lại từ đầu?
+3. **Thử có kế hoạch.** Mỗi lần chỉ đổi một thông số, giữ nguyên các thông số khác.
+4. **Ghi kết quả vào bảng.** Ghi cả đơn vị.
+5. **Rút ra kết luận.** So với kiến thức đã học. Nếu khác, kiểm tra và thử lại.
+
+**Hai phần mềm dễ dùng**
+- PhET (trang phet.colorado.edu): có nhiều mô phỏng khoa học và toán, chạy ngay trên trình duyệt, nhiều bài có tiếng Việt.
+- GeoGebra (trang geogebra.org): vẽ hình và đồ thị. Em kéo thanh trượt để đổi giá trị và xem hình đổi theo.
+
+**Khi báo cáo**, em nêu đủ: câu hỏi ban đầu, thông số đã đổi, bảng kết quả, kết luận và điều còn thắc mắc.
+
+## Ví dụ
+**Ví dụ 1.** Dùng mô phỏng Định luật Ohm trong PhET. Giữ điện trở 500 Ω, lần lượt đổi hiệu điện thế.
+
+| Hiệu điện thế (V) | Cường độ dòng điện (mA) |
+|---|---|
+| 1,5 | 3 |
+| 3 | 6 |
+| 4,5 | 9 |
+
+Nhận xét: hiệu điện thế tăng 2 lần thì dòng điện tăng 2 lần, tăng 3 lần thì dòng điện tăng 3 lần.
+Kết luận: khi điện trở không đổi, cường độ dòng điện tỉ lệ thuận với hiệu điện thế.
+
+**Ví dụ 2.** Dùng GeoGebra xem hệ số $a$ ảnh hưởng thế nào đến đồ thị $y = ax^2$.
+Bước 1. Nhập y = a x^2 vào ô nhập, tạo thanh trượt cho a.
+Bước 2. Kéo a qua các giá trị dương. Đồ thị có bề lõm quay lên trên, a càng lớn thì đồ thị càng hẹp.
+Bước 3. Kéo a sang giá trị âm. Bề lõm quay xuống dưới.
+Kết luận: dấu của a quyết định hướng bề lõm của đồ thị.
+
+## Dễ nhầm
+- Đổi hai thông số cùng lúc. Khi kết quả thay đổi, em không biết do thông số nào.
+- Chỉ ghi kết luận mà không có số liệu. Người khác không thể kiểm tra lại.
+
+## Tóm tắt
+- Bắt đầu bằng một câu hỏi rõ ràng.
+- Mỗi lần chỉ đổi một thông số và ghi kết quả vào bảng.
+- Rút ra kết luận, đối chiếu với kiến thức đã học.
+CÂU HỎI
+1. Em muốn biết điện trở ảnh hưởng thế nào đến dòng điện. Em nên làm gì trong phần mềm mô phỏng?
+A. Đổi cả điện trở và hiệu điện thế cùng lúc
+B. Giữ nguyên điện trở, chỉ đổi hiệu điện thế
+C. Giữ nguyên hiệu điện thế, chỉ đổi điện trở
+D. Không đổi thông số nào, chỉ nhìn màn hình
+2. Với điện trở 500 Ω, hiệu điện thế 1,5 V cho dòng điện 3 mA, hiệu điện thế 3 V cho 6 mA. Với 6 V, dòng điện là bao nhiêu?
+A. 6 mA
+B. 8 mA
+C. 9 mA
+D. 12 mA
+3. Trong GeoGebra, em kéo thanh trượt để $a$ đổi từ 1 thành -1 ở đồ thị $y = ax^2$. Điều gì xảy ra?
+A. Bề lõm của đồ thị chuyển từ quay lên thành quay xuống
+B. Đồ thị biến thành một đường thẳng nằm ngang
+C. Đồ thị dịch sang phải nhưng không đổi hình dạng
+D. Đồ thị giữ nguyên vì 1 và -1 có cùng độ lớn
+4. Kết quả mô phỏng khác với điều em dự đoán. Nên làm gì trước tiên?
+A. Sửa số liệu trong bảng cho khớp với dự đoán
+B. Kiểm tra lại thông số, chạy lại rồi đối chiếu kiến thức
+C. Kết luận ngay rằng phần mềm mô phỏng bị hỏng
+D. Bỏ qua và chuyển sang một mô phỏng khác

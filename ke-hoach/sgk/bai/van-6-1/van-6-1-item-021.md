@@ -1,60 +1,69 @@
 ---
 id: van-6-1-item-021
 title: Bức tranh của em gái tôi (Tạ Duy Anh)
-nguon: gemini
-timanh: painting children, brother and sister
 images:
 videos:
-  - kLh4txWhnRQ | Bài giảng cùng bài trên YouTube.
+sources:
+  - https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/ngu-van-6-tap-mot-939788653.939788653
 ---
 ## Mục tiêu
-- Hiểu được nội dung và nghệ thuật của truyện ngắn Bức tranh của em gái tôi.
-- Nhận ra tình cảm anh em trong gia đình qua câu chuyện.
+
+- Kể lại sự thay đổi của người anh khi tài năng của em gái được phát hiện.
+- Giải thích vì sao bức chân dung khiến người anh xấu hổ.
 
 ## Kiến thức cần nhớ
-Em có bao giờ cảm thấy ghen tị khi thấy người thân của mình giỏi giang hơn không? Truyện ngắn Bức tranh của em gái tôi của nhà văn Tạ Duy Anh sẽ giúp em hiểu thêm về tình cảm gia đình. Truyện kể về người anh có tên là Kiều Phương, hay được gọi là Mèo vì cô bé thích vẽ mặt. Người anh ban đầu cảm thấy buồn và khó chịu khi phát hiện em gái có năng khiếu hội họa và được mọi người chú ý. Thế nhưng, khi đứng trước bức tranh đạt giải nhất của em gái vẽ chính mình, người anh đã nhận ra sự đố kỵ nhỏ nhen của bản thân. Tác phẩm ca ngợi tình cảm anh em trong sáng, đồng thời nhắc nhở chúng ta biết vượt qua lòng ích kỷ để yêu thương người thân thật lòng.
+
+Kiều Phương hay để màu vẽ lấm lên mặt nên anh gọi em là Mèo. Ban đầu, anh tò mò theo dõi em tự chế màu. Khi chú Tiến Lê nhận ra năng khiếu hội họa của Phương, cả nhà vui mừng. Riêng người anh thấy mình chẳng có tài gì. Anh dần xa em, dễ cáu ngay cả khi em muốn chia sẻ niềm vui.
+
+Tranh của Phương đoạt giải nhất. Đến phòng trưng bày, người anh bất ngờ nhận ra cậu bé có vẻ đẹp trong sáng trong tranh chính là mình. Anh hãnh diện rồi xấu hổ. Bấy lâu anh chỉ thấy ở em một người khiến mình thua kém, còn em vẫn nhìn anh bằng tình thương.
+
+Truyện do người anh kể ở ngôi thứ nhất. Người đọc được nghe cả những ý nghĩ mà cậu khó thú nhận với gia đình. Nhờ vậy, phút tự nhận ra lòng đố kị ở cuối truyện trở nên thuyết phục.
 
 ## Ví dụ
-**Ví dụ 1.** Phân tích tâm trạng của người anh khi em gái vẽ tranh.
-Bước 1. Xác định thời điểm nhân vật người anh bắt đầu cảm thấy khó chịu.
-Bước 2. Nhận ra sự thay đổi từ ghen tị sang ngạc nhiên và xúc động khi xem bức tranh.
+
+**Vì sao cùng một bức tranh lại gợi hai cảm xúc trái ngược?** Được em chọn làm nhân vật khiến anh tự hào. Nhưng khi so sánh hình ảnh đẹp đẽ ấy với cách mình từng đối xử với em, anh nhận ra mình đã thiếu rộng lượng.
 
 ## Dễ nhầm
-- Nhầm lẫn giữa nhân vật xưng tôi là em gái Kiều Phương trong khi người kể chuyện thực sự là người anh.
+
+- Đừng đồng nhất người kể chuyện với tác giả Tạ Duy Anh.
+- Phân biệt người vẽ tranh với người được vẽ.
 
 ## Tóm tắt
-- Nhân vật Kiều Phương có tài năng hội họa và rất yêu quý người anh của mình.
-- Người anh từng ghen tị nhưng sau đó đã thức tỉnh trước bức tranh vẽ chính mình.
+
+- Phương yêu hội họa và yêu anh.
+- Sự tự ti khiến anh xa cách em.
+- Bức chân dung giúp anh tự nhìn lại.
 
 ## Câu hỏi
-1. Truyện ngắn Bức tranh của em gái tôi do ai sáng tác?
-A. Tạ Duy Anh.
-B. Xuân Quỳnh.
-C. Hoàng Trung Thông.
-D. Ra-bin-đơ-ra-nát Ta-go.
-Đáp án: A
-Giải thích: Tác giả của truyện ngắn Bức tranh của em gái tôi là nhà văn Tạ Duy Anh.
-
-2. Nhân vật người anh trong truyện có biệt hiệu là gì?
-A. Cún.
-B. Mèo.
-C. Sóc.
-D. Gấu.
+1. Ai kể chuyện?
+A. Kiều Phương
+B. Người anh
+C. Chú Tiến Lê
+D. Người mẹ
 Đáp án: B
-Giải thích: Em gái Kiều Phương đặt biệt hiệu cho anh là Mèo vì anh hay quét mực lên mặt.
+Giải thích: Người anh xưng tôi và kể cả ý nghĩ riêng.
 
-3. Chi tiết nào đánh dấu sự chuyển biến trong tâm trạng của người anh?
-A. Thấy em gái say sưa pha màu vẽ.
-B. Nghe chú Tiến Lê khen ngợi tài năng.
-C. Xem bức tranh em vẽ mình đạt giải nhất.
-D. Nhìn thấy em gái nhận giải thưởng lớn.
+2. Điều gì khiến anh thấy mình kém cỏi?
+A. Em làm mất màu
+B. Mẹ phạt anh
+C. Em được công nhận tài năng
+D. Anh thi vẽ trượt
 Đáp án: C
-Giải thích: Người anh thay đổi tâm trạng, từ ghen tị sang xúc động khi đứng trước bức tranh vẽ chính mình.
+Giải thích: Anh so sánh mình với em khi mọi người khen em.
 
-4. Qua câu chuyện, tác giả muốn gửi gắm bài học gì về tình cảm gia đình?
-A. Cần biết ganh đua để vượt qua người thân trong cuộc sống.
-B. Phải luôn giấu giếm tài năng của mình trước mặt người khác.
-C. Nên biết vượt qua lòng ghen tị để yêu thương chân thành.
-D. Chỉ cần quan tâm đến thành tích cá nhân của bản thân mình.
-Đáp án: C
-Giải thích: Truyện dạy chúng ta biết vượt qua sự ích kỷ, đố kỵ để thêm yêu thương người thân.
+3. Tranh đoạt giải vẽ ai?
+A. Người anh
+B. Bố
+C. Chú Tiến Lê
+D. Người mẹ
+Đáp án: A
+Giải thích: Anh nhận ra mình khi xem tranh ở phòng trưng bày.
+
+4. Vì sao anh xấu hổ?
+A. Tranh bị hỏng
+B. Anh bị phê bình
+C. Em vẽ sai
+D. Anh nhận ra sự đố kị của mình
+Đáp án: D
+Giải thích: Cái nhìn yêu thương của em khiến anh tự xét lại cách cư xử.
+

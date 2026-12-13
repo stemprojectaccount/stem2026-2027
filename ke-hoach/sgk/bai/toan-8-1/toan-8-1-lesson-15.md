@@ -1,8 +1,9 @@
 ---
 id: toan-8-1-lesson-15
 title: Định lí Thalès trong tam giác
+checked: yes
 images:
-  - Intercept theorem.svg | Xét hình bên trái trong tam giác SBD. AC song song với BD nên SA chia SB bằng SC chia SD.
+  - Mid-segment of a triangle.svg | Trong tam giác ABC, DE song song với BC. Các dấu gạch cho biết AD bằng DB và AE bằng EC.
 videos:
   - yf8Sy2Uacr8 | Phân biệt cách dùng định lí Thalès thuận để tính độ dài và định lí đảo để chứng minh song song.
   - HBVpEql5NK8 | Bài giảng trên kênh VietJack Tiểu học & THCS.

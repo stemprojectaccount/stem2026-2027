@@ -1,6 +1,7 @@
 ---
 id: toan-8-2-lesson-29
 title: Hệ số góc của đường thẳng
+checked: yes
 nguon: gemini
 timanh: linear function graph; slope of line
 images:
@@ -14,7 +15,7 @@ videos:
 ---
 ## Mục tiêu
 - Hiểu ý nghĩa của hệ số góc của đường thẳng $y = ax + b$ với $a \neq 0$.
-- Biết cách tìm hệ số góc và góc tạo bởi đường thẳng với trục hoành.
+- Nhận biết góc nhọn, góc tù và xét vị trí tương đối của hai đường thẳng.
 
 ## Kiến thức cần nhớ
 Khi em vẽ đồ thị hàm số bậc nhất lên bảng, em có thấy đường thẳng nào cũng nghiêng một góc so với trục ngang không? Độ nghiêng đó được quyết định bởi hệ số $a$. 
@@ -22,7 +23,7 @@ Khi em vẽ đồ thị hàm số bậc nhất lên bảng, em có thấy đư�
 - Cho hàm số bậc nhất $y = ax + b$ với $a \neq 0$. Số $a$ được gọi là hệ số góc của đường thẳng.
 - Khi hệ số $a > 0$, góc tạo bởi đường thẳng và trục $Ox$ là góc nhọn. Giá trị của $a$ càng lớn thì góc càng lớn và đường thẳng càng dốc đứng.
 - Khi hệ số $a < 0$, góc tạo bởi đường thẳng và trục $Ox$ là góc tù.
-- Hai đường thẳng có cùng hệ số $a$ và khác số $b$ thì song song với nhau. Hai đường thẳng có tích hai hệ số góc bằng $-1$ thì vuông góc với nhau.
+- Hai đường thẳng có cùng hệ số $a$ và khác số $b$ thì song song với nhau. Hai đường thẳng có hệ số góc khác nhau thì cắt nhau. Nếu cả hai hệ số $a$ và $b$ tương ứng đều bằng nhau thì hai đường thẳng trùng nhau.
 
 ## Ví dụ
 **Ví dụ 1.** Tìm hệ số góc của đường thẳng $y = 3x - 2$.
@@ -40,6 +41,8 @@ Bước 2. Hệ số góc của đường thẳng là $-2$.
 ## Tóm tắt
 - Hệ số $a$ trong hàm số $y = ax + b$ là hệ số góc của đường thẳng.
 - Hệ số góc quyết định độ nghiêng của đường thẳng trên mặt phẳng tọa độ.
+
+- So sánh hệ số góc trước. Nếu chúng bằng nhau, so sánh tiếp tung độ gốc để phân biệt song song và trùng nhau.
 
 ## Câu hỏi
 1. Cho hàm số bậc nhất $y = -5x + 3$, hệ số góc của đường thẳng này là số nào?

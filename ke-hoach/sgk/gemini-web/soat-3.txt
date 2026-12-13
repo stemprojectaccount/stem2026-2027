@@ -1,0 +1,1688 @@
+### khtn-8-1-lesson-8
+Bài: Khoa học tự nhiên 8 – Acid
+## Mục tiêu
+- Nêu được khái niệm acid và tính chất hóa học cơ bản của acid.
+- Nhận biết được một số acid thông dụng qua công thức hóa học và ứng dụng.
+
+## Kiến thức cần nhớ
+Em hãy nhớ lại vị chua của chanh hay giấm ăn, đó chính là tính chất quen thuộc của acid trong đời sống. Acid là những hợp chất mà phân tử gồm có nguyên tử liên kết với gốc acid. Khi tan trong nước, acid tạo ra ion $H^+$. Công thức hóa học của acid thường bắt đầu bằng nguyên tử $H$. Ví dụ như hydrochloric acid có công thức $HCl$ hay sulfuric acid có công thức $H_2SO_4$. Tính chất hóa học quan trọng của dung dịch acid là làm quỳ tím chuyển sang màu đỏ. Acid tác dụng với kim loại tạo ra muối và giải phóng khí $hydrogen$. Acid còn tác dụng với oxide kim loại và base để tạo ra muối và nước. Trong công nghiệp và đời sống, acid được dùng để sản xuất phân bón, chất dẻo, acquy và nhiều sản phẩm thiết yếu khác.
+
+## Ví dụ
+**Ví dụ 1.** Nhúng giấy quỳ tím vào ống nghiệm chứa dung dịch $HCl$ loãng, hiện tượng quan sát được là gì và vì sao?
+Bước 1. Xác định dung dịch $HCl$ thuộc loại hợp chất acid và có tính chất đổi màu chất chỉ thị.
+Bước 2. Kết luận giấy quỳ tím chuyển sang màu đỏ do sự có mặt của ion $H^+$ trong dung dịch acid.
+
+## Dễ nhầm
+- Nhầm lẫn công thức hóa học của acid với base do chưa thuộc hóa trị của gốc acid.
+- Quên rằng khí thoát ra khi acid tác dụng với kim loại đứng trước $H$ chính là khí $hydrogen$.
+
+## Tóm tắt
+- Acid là hợp chất tạo ra ion $H^+$ trong nước.
+- Dung dịch acid làm quỳ tím hóa đỏ.
+- Acid tác dụng với kim loại tạo muối và khí $hydrogen$.
+CÂU HỎI
+1. Khi cho dung dịch hydrochloric acid tác dụng với kim loại zinc, khí thu được là chất nào sau đây?
+A. Khí carbon dioxide.
+B. Khí oxygen.
+C. Khí hydrogen.
+D. Khí nitrogen.
+2. Công thức hóa học của sulfuric acid là gì?
+A. $H_2SO_4$
+B. $HCl$
+C. $HNO_3$
+D. $H_3PO_4$
+3. Hiện tượng xảy ra khi cho mẫu giấy quỳ tím vào ống nghiệm chứa dung dịch acid là gì?
+A. Quỳ tím chuyển sang màu xanh.
+B. Quỳ tím chuyển sang màu đỏ.
+C. Quỳ tím không đổi màu.
+D. Quỳ tím bị mất màu hoàn toàn.
+4. Ứng dụng nào sau đây không phải của sulfuric acid?
+A. Sản xuất phân bón hóa học.
+B. Chế tạo chất dẻo và phẩm nhuộm.
+C. Pha chế chất điện phân cho acquy.
+D. Làm chất phụ gia tạo vị chua cho nước ngọt.
+
+### khtn-8-1-lesson-9
+Bài: Khoa học tự nhiên 8 – Base. Thang pH
+## Mục tiêu
+- Nêu được khái niệm base, thang pH và biết cách sử dụng pH để đánh giá độ acid, độ base của dung dịch.
+- Thực hiện được thí nghiệm kiểm tra tính chất của base và đo pH.
+
+## Kiến thức cần nhớ
+Em pha xà phòng vào nước rồi nhúng giấy quỳ tím vào, thấy giấy quỳ đổi sang màu xanh phải không nào.
+- Base là những hợp chất mà phân tử có một nguyên tử kim loại liên kết với một hay nhiều nhóm hydroxide. Khi tan trong nước, base tạo ra ion hydroxide.
+- Thang pH dùng để biểu thị độ acid hoặc độ base của dung dịch, có giá trị từ $0$ đến $14$.
+- Dung dịch có pH $< 7$ là dung dịch acid, pH $= 7$ là dung dịch trung tính, còn pH $> 7$ là dung dịch base.
+- Chất chỉ thị acid - base như quỳ tím hoặc giấy pH giúp em nhận biết nhanh chóng môi trường của dung dịch.
+
+## Ví dụ
+**Ví dụ 1.** Xác định tính chất dung dịch nước chanh khi biết giá trị pH của nó là $2$.
+Bước 1. So sánh giá trị pH của dung dịch với số $7$. Ta có $2 < 7$.
+Bước 2. Kết luận dung dịch nước chanh có tính acid.
+
+**Ví dụ 2.** Xác định môi trường của dung dịch xà phòng có pH là $10$.
+Bước 1. So sánh giá trị pH với số $7$. Ta thấy $10 > 7$.
+Bước 2. Kết luận dung dịch xà phòng có tính base.
+
+## Dễ nhầm
+- Nhầm lẫn giữa chiều tăng pH và chiều tăng độ acid. Thang pH càng nhỏ thì độ acid càng lớn.
+
+## Tóm tắt
+- Base tạo ra ion hydroxide trong nước và làm quỳ tím hóa xanh.
+- Thang pH từ $0$ đến $14$ dùng để đo độ acid và độ base của dung dịch.
+CÂU HỎI
+1. Dung dịch nào sau đây có giá trị pH lớn hơn $7$?
+A. Dung dịch nước cam
+B. Dung dịch nước chanh
+C. Dung dịch nước vôi trong
+D. Dung dịch giấm ăn chua
+2. Khi nhúng giấy quỳ tím vào dung dịch sodium hydroxide, hiện tượng quan sát được là gì?
+A. Giấy quỳ tím chuyển sang màu xanh
+B. Giấy quỳ tím không đổi màu ban đầu
+C. Giấy quỳ tím chuyển sang màu đỏ
+D. Giấy quỳ tím bị mất màu hoàn toàn
+3. Giá trị nào trên thang pH biểu thị dung dịch có môi trường trung tính?
+A. Giá trị pH bằng $0$
+B. Giá trị pH bằng $7$
+C. Giá trị pH bằng $14$
+D. Giá trị pH nhỏ hơn $7$
+4. Dãy chất nào sau đây gồm toàn các base?
+A. $NaOH, KOH, Cu(OH)_2$
+B. $HCl, H_2SO_4, NaOH$
+C. $NaCl, K_2SO_4, KOH$
+D. $CaO, Na_2O, Ca(OH)_2$
+
+### khtn-8-1-lesson-10
+Bài: Khoa học tự nhiên 8 – Oxide
+## Mục tiêu
+- Nêu được khái niệm oxide và phân loại được oxide thành oxide acid và oxide base.
+- Viết được công thức hóa học và gọi tên một số oxide thông dụng.
+
+## Kiến thức cần nhớ
+Em hãy tưởng tượng khi em để một thanh sắt ngoài trời ẩm, trên bề mặt sắt sẽ xuất hiện lớp gỉ màu nâu đỏ, đó chính là hợp chất của sắt và oxygen mà chúng ta gọi là oxide. 
+- Oxide là hợp chất gồm hai nguyên tố, trong đó có một nguyên tố là oxygen. Công thức chung của oxide thường được viết là $M_xO_y$, với $M$ là nguyên tố hóa học khác.
+- Cách gọi tên oxide: Tên nguyên tố kèm theo từ oxide. Nếu kim loại có nhiều hóa trị hoặc phi kim có nhiều số oxi hóa, ta thêm hóa trị hoặc tiền tố chỉ số nguyên tử.
+- Phân loại oxide: Oxide được chia thành hai nhóm chính là oxide base và oxide acid. Oxide base thường là oxide của kim loại tác dụng với acid tạo thành muối và nước. Oxide acid thường là oxide của phi kim tác dụng với base tạo thành muối và nước.
+
+## Ví dụ
+**Ví dụ 1.** Em hãy phân loại oxide $SO_2$ và $Na_2O$.
+Bước 1. Xác định nguyên tố kết hợp với oxygen trong từng công thức.
+Bước 2. $SO_2$ là oxide của phi kim nên thuộc nhóm oxide acid. $Na_2O$ là oxide của kim loại nên thuộc nhóm oxide base.
+
+## Dễ nhầm
+- Nhầm lẫn giữa oxide và các hợp chất khác như acid hoặc base vì chỉ nhìn thấy có nguyên tố oxygen mà quên mất định nghĩa oxide chỉ gồm đúng hai nguyên tố.
+
+## Tóm tắt
+- Oxide là hợp chất của hai nguyên tố, trong đó có một nguyên tố là oxygen.
+- Oxide phân thành hai loại chính là oxide base và oxide acid.
+CÂU HỎI
+1. Hợp chất nào sau đây thuộc loại oxide base?
+A. Khí carbon dioxide kí hiệu là $CO_2$.
+B. Khí sulfur dioxide kí hiệu là $SO_2$.
+C. Kim loại đồng hóa trị II kí hiệu là $CuO$.
+D. Khí dinitrogen pentoxide kí hiệu là $N_2O_5$.
+2. Công thức hóa học của hợp chất sắt(III) oxide là gì?
+A. Sắp xếp công thức hóa học là $Fe_2O_3$.
+B. Sắp xếp công thức hóa học là $FeO$.
+C. Sắp xếp công thức hóa học là $Fe_3O_4$.
+D. Sắp xếp công thức hóa học là $Fe(OH)_3$.
+3. Phát biểu nào sau đây đúng khi nói về định nghĩa của oxide?
+A. Oxide là hợp chất gồm có ba nguyên tố hóa học khác nhau.
+B. Oxide là hợp chất gồm hai nguyên tố trong đó có oxygen.
+C. Oxide là đơn chất kim loại tác dụng trực tiếp với phi kim.
+D. Oxide là dung dịch làm đổi màu giấy quỳ tím thành đỏ.
+4. Oxide nào sau đây được xếp vào nhóm oxide acid?
+A. Sắp xếp công thức oxide là $Na_2O$.
+B. Sắp xếp công thức oxide là $CaO$.
+C. Sắp xếp công thức oxide là $CO_2$.
+D. Sắp xếp công thức oxide là $MgO$.
+
+### khtn-8-1-lesson-11
+Bài: Khoa học tự nhiên 8 – Muối
+## Mục tiêu
+- Nêu được khái niệm muối và biết cách gọi tên một số muối thông thường.
+- Trình bày được một số tính chất hóa học cơ bản và ứng dụng của muối trong đời sống.
+
+## Kiến thức cần nhớ
+Em hãy tưởng tượng mình đang nêm gia vị bột canh vào món canh chua hằng ngày, chất rắn màu trắng ta dùng chính là muối ăn. 
+
+- Khái niệm: Muối là hợp chất được tạo thành khi thay thế ion hydrogen trong acid bằng ion kim loại hoặc ion ammonium. Công thức hóa học gồm phần kim loại và phần gốc acid.
+- Tên gọi: Tên muối bằng tên kim loại kèm hóa trị (nếu có) cộng với tên gốc acid. Ví dụ: $NaCl$ là sodium chloride, $CuSO_4$ là copper(II) sulfate.
+- Tính chất hóa học: Muối có thể tác dụng với kim loại tạo muối mới và kim loại mới, tác dụng với dung dịch acid tạo muối mới và acid mới, tác dụng với dung dịch base tạo muối mới và base mới, hoặc tác dụng với dung dịch muối khác tạo ra hai muối mới. Phản ứng trao đổi trong dung dịch xảy ra khi sản phẩm có chất kết tủa, chất khí hoặc nước.
+- Ứng dụng: Muối ăn là gia vị quan trọng, chất bảo quản thực phẩm. Nhiều loại muối khác dùng làm nguyên liệu sản xuất hóa chất, phân bón, vật liệu xây dựng.
+
+## Ví dụ
+**Ví dụ 1.** Viết phương trình hóa học khi cho dung dịch $BaCl_2$ tác dụng với dung dịch $Na_2SO_4$.
+Bước 1. Xác định hiện tượng xảy ra là xuất hiện kết tủa trắng $BaSO_4$ không tan trong acid.
+Bước 2. Lập phương trình hóa học: $BaCl_2 + Na_2SO_4 \rightarrow BaSO_4\downarrow + 2NaCl$.
+
+**Ví dụ 2.** Gọi tên muối có công thức hóa học là $CaCO_3$.
+Bước 1. Nhận diện phần kim loại là calcium và gốc acid là carbonate.
+Bước 2. Viết tên gọi đầy đủ là calcium carbonate.
+
+## Dễ nhầm
+- Nhầm lẫn giữa hóa trị của kim loại khi gọi tên các muối của kim loại có nhiều hóa trị như sắt hoặc đồng.
+- Quên điều kiện phản ứng trao đổi trong dung dịch muối phải thỏa mãn điều kiện sinh ra chất kết tủa, chất khí hoặc chất điện ly yếu như nước.
+
+## Tóm tắt
+- Muối là hợp chất gồm ion kim loại liên kết với gốc acid.
+- Tên muối gồm tên kim loại và tên gốc acid.
+- Muối tham gia nhiều phản ứng hóa học quan trọng như phản ứng trao đổi và phản ứng với kim loại.
+CÂU HỎI
+1. Hợp chất nào sau đây thuộc loại muối theo định nghĩa hóa học?
+A. $H_2SO_4$
+B. $NaOH$
+C. $NaCl$
+D. $CaO$
+2. Tên gọi chính xác theo danh pháp hóa học của muối $CuSO_4$ là gì?
+A. Copper(I) sulfate
+B. Copper(II) sulfate
+C. Copper chloride
+D. Copper sulfide
+3. Khi cho dung dịch $HCl$ tác dụng với đá vôi $CaCO_3$, hiện tượng quan sát được và chất khí sinh ra là gì?
+A. Xuất hiện kết tủa màu xanh và khí hydrogen
+B. Sủi bọt khí không màu carbon dioxide và đá vôi tan dần
+C. Dung dịch chuyển sang màu đỏ và có khí oxygen bay lên
+D. Không có hiện tượng gì xảy ra ở điều kiện thường
+4. Phản ứng nào sau đây giữa hai dung dịch muối có thể xảy ra để tạo ra chất kết tủa?
+A. $NaCl + KNO_3$
+B. $BaCl_2 + Na_2SO_4$
+C. $NaNO_3 + KCl$
+D. $K_2SO_4 + NaCl$
+
+### khtn-8-1-lesson-12
+Bài: Khoa học tự nhiên 8 – Phân bón hoá học
+## Mục tiêu
+- Nêu được khái niệm và tầm quan trọng của phân bón hoá học đối với cây trồng.
+- Kể tên các loại phân bón hoá học chính và hiểu cách sử dụng hợp lý.
+
+## Kiến thức cần nhớ
+Khi nhà em bón phân cho cây rau xanh tốt nhanh hơn, em đang dùng phân bón hoá học để cung cấp dinh dưỡng cho đất. 
+
+- Phân bón hoá học là những hoá chất chứa các nguyên tố dinh dưỡng, được bón cho cây nhằm nâng cao năng suất mùa màng.
+- Các loại phân bón chính gồm phân đạm cung cấp nitơ, phân lân cung cấp phốt pho, và phân kali cung cấp kali.
+- Phân kép là loại phân chứa hai hoặc ba nguyên tố dinh dưỡng cơ bản như nitơ, phốt pho và kali.
+- Phân vi lượng chứa một lượng rất nhỏ các nguyên tố như bo, kẽm, đồng cần thiết cho sự phát triển của cây.
+- Sử dụng phân bón hoá học cần đúng liều lượng, đúng cách và đúng thời điểm để bảo vệ môi trường đất và nguồn nước.
+
+## Ví dụ
+**Ví dụ 1.** Tính thành phần phần trăm theo khối lượng của nguyên tố dinh dưỡng nitơ có trong phân đạm ammonium nitrate ($NH_4NO_3$).
+Bước 1. Tính khối lượng mol của $NH_4NO_3$: $14 \times 1 + 1 \times 4 + 16 \times 3 = 80$ gam trên mol.
+Bước 2. Tính phần trăm khối lượng của nguyên tố nitơ: $(14 : 80) \times 100\% = 17,5\%$.
+
+**Ví dụ 2.** Xác định loại phân bón hoá học thích hợp để cung cấp nguyên tố kali cho cây trồng.
+Bước 1. Nhận biết nhu cầu dinh dưỡng của cây cần nguyên tố kali.
+Bước 2. Chọn loại phân kali như potassium chloride ($KCl$) hoặc potassium sulfate ($K_2SO_4$).
+
+## Dễ nhầm
+- Nhầm lẫn giữa phân đơn chỉ chứa một nguyên tố dinh dưỡng chính và phân kép chứa từ hai nguyên tố dinh dưỡng trở lên.
+- Lạm dụng phân bón hoá học gây ô nhiễm môi trường đất thay vì bón đúng liều lượng.
+
+## Tóm tắt
+- Phân bón hoá học cung cấp các chất dinh dưỡng thiết yếu cho cây trồng.
+- Các loại chính gồm phân đạm, phân lân, phân kali và phân kép.
+- Cần sử dụng phân bón hợp lý để bảo vệ môi trường và cây trồng.
+CÂU HỎI
+1. Loại phân bón hóa học nào sau đây cung cấp nguyên tố dinh dưỡng nitơ cho cây trồng?
+A. Phân kali.
+B. Phân đạm.
+C. Phân lân.
+D. Phân vi lượng.
+2. Phân kép là loại phân bón hóa học chứa những thành phần nào?
+A. Chỉ chứa duy nhất một nguyên tố dinh dưỡng nitơ, phốt pho hoặc kali.
+B. Chỉ chứa các nguyên tố vi lượng rất nhỏ cần thiết cho cây trồng.
+C. Chứa từ hai đến ba nguyên tố dinh dưỡng cơ bản cho cây trồng.
+D. Chỉ chứa các hợp chất hữu cơ tự nhiên từ động thực vật.
+3. Hợp chất nào sau đây thường được sử dụng làm phân đạm?
+A. $NaCl$
+B. $CaSO_4$
+C. $NH_4NO_3$
+D. $K_2SO_4$
+4. Việc lạm dụng phân bón hóa học trong nông nghiệp có thể dẫn đến hiện tượng gì?
+A. Làm cho đất đai trở nên màu mỡ hơn và giữ nước tốt hơn.
+B. Gây ô nhiễm môi trường đất và nguồn nước ngầm xung quanh.
+C. Giúp cây trồng phát triển mạnh mà không cần tưới nước.
+D. Tiêu diệt hoàn toàn tất cả các loại cỏ dại có hại cho ruộng.
+
+### khtn-8-1-lesson-13
+Bài: Khoa học tự nhiên 8 – Khối lượng riêng
+## Mục tiêu
+- Hiểu được khối lượng riêng là gì và biết cách tính khối lượng riêng của một chất.
+- Nắm vững công thức và đơn vị đo khối lượng riêng trong thực tế.
+
+## Kiến thức cần nhớ
+Em thấy một viên gạch và một miếng xốp có cùng kích thước nhưng viên gạch nặng hơn rất nhiều. Để hiểu vì sao, chúng ta dùng khái niệm khối lượng riêng.
+
+- Khối lượng riêng của một chất cho biết khối lượng của một đơn vị thể tích chất đó.
+- Công thức tính khối lượng riêng là $D = \frac{m}{V}$, trong đó $m$ là khối lượng, $V$ là thể tích.
+- Đơn vị chuẩn của khối lượng riêng là kilogam trên mét khối, kí hiệu là $kg/m^3$. Ngoài ra, người ta còn dùng đơn vị gam trên xăng-ti-mét khối, kí hiệu là $g/cm^3$.
+- Ý nghĩa: Khối lượng riêng đặc trưng cho mức độ nặng nhẹ của các chất khác nhau khi xét trên cùng một thể tích nhất định.
+
+## Ví dụ
+**Ví dụ 1.** Tính khối lượng riêng của một khối sắt có thể tích $0,02\ m^3$ và khối lượng $156\ kg$.
+Bước 1. Xác định các đại lượng đã cho gồm thể tích $V = 0,02\ m^3$ và khối lượng $m = 156\ kg$.
+Bước 2. Áp dụng công thức $D = \frac{m}{V}$ để tính toán: $D = \frac{156}{0,02} = 7800\ kg/m^3$.
+
+**Ví dụ 2.** Một khối gỗ có thể tích $50\ cm^3$ và khối lượng $30\ g$. Tính khối lượng riêng của gỗ theo đơn vị $g/cm^3$.
+Bước 1. Lấy khối lượng chia cho thể tích vì các đại lượng đã đúng đơn vị yêu cầu.
+Bước 2. Thực hiện phép tính $D = \frac{30}{50} = 0,6\ g/cm^3$.
+
+## Dễ nhầm
+- Nhầm lẫn giữa đơn vị $kg/m^3$ và $g/cm^3$ khi thay số vào công thức mà chưa đổi đơn vị cho đồng bộ.
+
+## Tóm tắt
+- Khối lượng riêng tính bằng thương số giữa khối lượng và thể tích của vật.
+- Công thức tính là $D = \frac{m}{V}$.
+CÂU HỎI
+1. Đại lượng nào sau đây đặc trưng cho tính chất nặng nhẹ của các chất cấu tạo nên vật?
+A. Trọng lượng riêng của vật.
+B. Khối lượng riêng của chất.
+C. Thể tích của khối chất đó.
+D. Trọng lực tác dụng lên vật.
+2. Công thức nào dùng để tính khối lượng riêng của một chất?
+A. $D = m \cdot V$
+B. $D = \frac{V}{m}$
+C. $D = \frac{m}{V}$
+D. $D = \frac{P}{V}$
+3. Đơn vị đo nào sau đây là đơn vị của khối lượng riêng?
+A. $kg/m^3$
+B. $N/m^3$
+C. $m^3/kg$
+D. $kg \cdot m^3$
+4. Một khối đá có thể tích $0,5\ m^3$ và khối lượng $1300\ kg$ thì có khối lượng riêng bằng bao nhiêu?
+A. $650\ kg/m^3$
+B. $2600\ kg/m^3$
+C. $1300\ kg/m^3$
+D. $5200\ kg/m^3$
+
+### khtn-8-1-lesson-14
+Bài: Khoa học tự nhiên 8 – Thực hành xác định khối lượng riêng
+## Mục tiêu
+- Biết cách dùng cân và bình tràn để đo khối lượng riêng của một vật rắn không thấm nước.
+- Tính được khối lượng riêng theo công thức $D = \frac{m}{V}$ và rèn luyện kỹ năng thực hành thí nghiệm an toàn.
+
+## Kiến thức cần nhớ
+Em muốn biết một hòn đá nặng nhẹ ra sao so với thể tích của nó thì phải làm thí nghiệm thế nào?
+- Dụng cụ cần có gồm cân điện tử để đo khối lượng và bình tràn kết hợp bình chứa để đo thể tích nước dâng lên bằng thể tích vật.
+- Bước một là đo khối lượng $m$ của vật bằng cân.
+- Bước hai là thả vật chìm hoàn toàn trong bình đầy nước, lượng nước tràn ra chính là thể tích $V$ của vật.
+- Bước ba là tính khối lượng riêng bằng cách lấy khối lượng chia cho thể tích.
+- Đơn vị đo khối lượng là kilôgam, đơn vị đo thể tích là mét khối và đơn vị khối lượng riêng là kilôgam trên mét khối.
+- Cần chú ý đọc đúng vạch chia của bình đo thể tích và lau khô vật trước khi cân để kết quả chính xác.
+
+## Ví dụ
+**Ví dụ 1.** Một hòn sỏi có khối lượng $0,1\text{ kg}$ được thả vào bình tràn chứa đầy nước, lượng nước tràn ra có thể tích là $0,00004\text{ m}^3$. Tính khối lượng riêng của hòn sỏi đó.
+Bước 1. Tóm tắt đề bài cho khối lượng $m = 0,1\text{ kg}$ và thể tích $V = 0,00004\text{ m}^3$.
+Bước 2. Áp dụng công thức tính khối lượng riêng $D = \frac{m}{V}$.
+Bước 3. Thay số vào ta có $D = \frac{0,1}{0,00004} = 2500\text{ kg/m}^3$.
+
+## Dễ nhầm
+- Nhầm lẫn giữa thể tích của nước tràn ra và tổng thể tích nước có trong bình chứa ban đầu.
+
+## Tóm tắt
+- Xác định khối lượng riêng của vật rắn cần đo khối lượng và thể tích của vật đó.
+- Công thức tính là $D = \frac{m}{V}$ với các dụng cụ quen thuộc như cân và bình tràn.
+CÂU HỎI
+1. Để đo thể tích của một hòn đá không thấm nước và chìm hoàn toàn trong nước, em nên dùng dụng cụ nào sau đây?
+A. Bình tràn và bình chứa nước.
+B. Thước kẻ có vạch chia milimét.
+C. Nhiệt kế y tế để đo nhiệt độ.
+D. Cân điện tử để đo trọng lượng.
+2. Công thức nào sau đây được dùng để tính khối lượng riêng của một chất?
+A. $D = m \cdot V$
+B. $D = \frac{m}{V}$
+C. $D = \frac{V}{m}$
+D. $D = m - V$
+3. Khi em dùng cân điện tử để đo khối lượng của một vật rắn, thao tác nào sau đây là đúng trước khi đặt vật lên cân?
+A. Rửa sạch vật bằng nước nóng.
+B. Đun nóng vật để vật nở ra.
+C. Chỉnh cân về số không.
+D. Ngâm vật vào trong chậu nước.
+4. Một khối kim loại có khối lượng $7,8\text{ kg}$ và thể tích $0,001\text{ m}^3$. Khối lượng riêng của khối kim loại đó là bao nhiêu?
+A. $780\text{ kg/m}^3$
+B. $78\text{ kg/m}^3$
+C. $78000\text{ kg/m}^3$
+D. $7800\text{ kg/m}^3$
+
+### khtn-8-1-lesson-15
+Bài: Khoa học tự nhiên 8 – Áp suất trên một bề mặt
+## Mục tiêu
+- Nêu được khái niệm áp suất và viết đúng công thức tính áp suất trên một bề mặt.
+- Vận dụng được công thức để giải thích các hiện tượng thực tế liên quan.
+
+## Kiến thức cần nhớ
+Em đi giày cao gót thường dễ lún sâu xuống nền đất ẩm hơn so với khi em đi giày đế bẹt, dù trọng lượng của em trong hai trường hợp là như nhau.
+
+- Áp lực là lực ép có phương vuông góc với mặt bị ép.
+- Áp suất là độ lớn của áp suất trên một đơn vị diện tích bị ép.
+- Công thức tính áp suất là $p = \frac{F}{S}$.
+- Trong đó $p$ là áp suất, $F$ là áp lực và $S$ là diện tích mặt bị ép.
+- Đơn vị của áp suất là Pascal, kí hiệu là Pa, với $1\text{ Pa} = 1\text{ N/m}^2$.
+
+## Ví dụ
+**Ví dụ 1.** Tính áp suất của một lực có độ lớn $200\text{ N}$ tác dụng lên mặt bị ép có diện tích $0{,}5\text{ m}^2$.
+Bước 1. Xác định các đại lượng đã cho gồm áp lực $F = 200\text{ N}$ và diện tích $S = 0{,}5\text{ m}^2$.
+Bước 2. Áp dụng công thức tính áp suất $p = \frac{F}{S}$.
+Bước 3. Thay số ta có $p = \frac{200}{0{,}5} = 400\text{ Pa}$.
+
+## Dễ nhầm
+- Nhầm lẫn giữa diện tích mặt bị ép và tổng diện tích của vật.
+- Quên đổi đơn vị diện tích sang mét vuông trước khi tính toán.
+
+## Tóm tắt
+- Áp lực là lực ép vuông góc với mặt bị ép.
+- Áp suất đặc trưng cho tác dụng của áp lực và được tính bằng công thức $p = \frac{F}{S}$.
+- Tăng diện tích hoặc giảm áp lực giúp giảm áp suất và ngược lại.
+CÂU HỎI
+1. Đại lượng nào sau đây đặc trưng cho tác dụng của lực ép vuông góc lên một đơn vị diện tích bị ép?
+A. Khối lượng riêng của vật rắn
+B. Áp suất tác dụng lên bề mặt
+C. Trọng lượng của vật nặng
+D. Công suất của lực tác dụng
+2. Công thức nào sau đây dùng để tính áp suất khi biết áp lực $F$ và diện tích mặt bị ép $S$?
+A. $p = F \cdot S$
+B. $p = \frac{S}{F}$
+C. $p = \frac{F}{S}$
+D. $p = \frac{F}{m}$
+3. Đơn vị nào sau đây là đơn vị của áp suất trong hệ đo lường chính thức?
+A. Newton, kí hiệu là N
+B. Pascal, kí hiệu là Pa
+C. Met vuông, kí hiệu là m$^2$
+D. Kilogam, kí hiệu là kg
+4. Một lực có độ lớn $100\text{ N}$ tác dụng vuông góc lên mặt bị ép có diện tích $2\text{ m}^2$. Giá trị của áp suất là bao nhiêu?
+A. $200\text{ Pa}$
+B. $50\text{ Pa}$
+C. $100\text{ Pa}$
+D. $2\text{ Pa}$
+
+### khtn-8-1-lesson-16
+Bài: Khoa học tự nhiên 8 – Áp suất chất lỏng. Áp suất khí quyển
+## Mục tiêu
+- Hiểu được chất lỏng gây ra áp suất theo mọi hướng và áp suất đó tăng theo độ sâu.
+- Nhận biết sự tồn tại của áp suất khí quyển và ảnh hưởng của nó trong đời sống.
+
+## Kiến thức cần nhớ
+Em hãy tưởng tượng khi em lặn sâu xuống hồ nước, tai em sẽ bị ù và cảm giác tức ngực tăng dần. Đó là vì chất lỏng và không khí quanh ta đều gây ra áp suất lên các vật thể.
+- Áp suất chất lỏng: Tác dụng lên các vật ở trong lòng chất lỏng theo mọi phương. Công thức tính áp suất chất lỏng là $p = d \cdot h$, trong đó $d$ là trọng lượng riêng của chất lỏng, $h$ là độ sâu tính từ thoáng chất lỏng đến điểm tính áp suất. Càng xuống sâu, áp suất chất lỏng càng lớn.
+- Áp suất khí quyển: Trái Đất được bao bọc bởi một lớp không khí dày, gây ra áp suất khí quyển lên mọi vật trên mặt đất. Áp suất này giảm dần theo độ cao so với mặt nước biển.
+
+## Ví dụ
+**Ví dụ 1.** Tính áp suất của nước tác dụng lên một điểm ở độ sâu $2\text{ m}$ dưới mặt nước. Biết trọng lượng riêng của nước là $10000\text{ N/m}^3$.
+Bước 1. Xác định các đại lượng đã cho: độ sâu $h = 2\text{ m}$, trọng lượng riêng $d = 10000\text{ N/m}^3$.
+Bước 2. Áp dụng công thức tính áp suất chất lỏng $p = d \cdot h$. Thay số vào ta có $p = 10000 \cdot 2 = 20000\text{ Pa}$.
+
+## Dễ nhầm
+- Nhầm lẫn cho rằng áp suất chất lỏng chỉ tác dụng theo phương thẳng đứng hướng xuống dưới, trong khi thực tế chất lỏng tác dụng áp suất theo mọi phương lên các vật ở trong lòng nó.
+
+## Tóm tắt
+- Chất lỏng gây ra áp suất theo mọi hướng và tăng dần theo độ sâu.
+- Không khí gây ra áp suất khí quyển tác dụng lên mọi vật xung quanh ta.
+CÂU HỎI
+1. Công thức nào sau đây dùng để tính áp suất chất lỏng trong một cột chất lỏng đồng chất đứng yên?
+A. Áp suất bằng trọng lượng riêng nhân với chiều cao cột chất lỏng.
+B. Áp suất bằng lực ép chia cho diện tích mặt bị ép.
+C. Áp suất bằng khối lượng nhân với gia tốc trọng trường.
+D. Áp suất bằng công suất nhân với thời gian tác dụng.
+2. Đại lượng nào sau đây quyết định giá trị của áp suất chất lỏng tại một điểm ở trong lòng chất lỏng?
+A. Thể tích toàn bộ của khối chất lỏng chứa trong bình đựng.
+B. Trọng lượng riêng của chất lỏng và độ sâu của điểm đó.
+C. Diện tích đáy của bình chứa chất lỏng đang xét.
+D. Khối lượng riêng của vật đặt chìm trong chất lỏng.
+3. Hiện tượng nào sau đây là minh chứng rõ ràng nhất cho sự tồn tại của áp suất khí quyển?
+A. Nước chảy từ trên cao xuống các con suối và sông ngòi.
+B. Chiếc lá vàng rụng từ trên cây cao rơi xuống mặt đất.
+C. Lấy nước vào ống hút bằng cách hút bớt không khí trong ống.
+D. Quả bóng đá nằm yên trên sân cỏ không bị di chuyển.
+4. Càng lên cao so với mặt nước biển thì giá trị của áp suất khí quyển sẽ thay đổi như thế nào?
+A. Áp suất khí quyển tăng dần đều theo độ cao.
+B. Áp suất khí quyển giảm dần khi độ cao tăng.
+C. Áp suất khí quyển giữ nguyên không thay đổi.
+D. Áp suất khí quyển tăng rồi giảm đột ngột.
+
+### khtn-8-1-lesson-17
+Bài: Khoa học tự nhiên 8 – Lực đẩy Archimedes
+## Mục tiêu
+- Nêu được lực đẩy Archimedes tác dụng lên vật nhúng trong chất lỏng.
+- Tính được độ lớn của lực đẩy Archimedes theo công thức chuẩn.
+
+## Kiến thức cần nhớ
+Em có bao giờ tự hỏi vì sao khi thả một quả bóng bàn vào chậu nước, em lại cảm thấy có một lực đẩy nó nổi lên không? Đó chính là lực đẩy Archimedes, một lực đặc biệt mà chất lỏng tác dụng lên mọi vật ở bên trong nó. Khi một vật được nhúng hoàn toàn hay một phần vào chất lỏng, chất lỏng sẽ đẩy vật đó hướng thẳng đứng lên trên từ dưới lên. 
+
+Độ lớn của lực đẩy Archimedes phụ thuộc vào trọng lượng phần chất lỏng bị vật chiếm chỗ. Công thức tính lực đẩy này là $F_A = d \cdot V$ hoặc $F_A = D \cdot g \cdot V$, trong đó $F_A$ là lực đẩy Archimedes tính bằng Newton, $d$ là trọng lượng riêng của chất lỏng, $D$ là khối lượng riêng của chất lỏng, $V$ là thể tích phần chất lỏng bị vật chiếm chỗ, và $g$ là gia tốc trọng trường. Nhờ lực này mà các con tàu nặng hàng nghìn tấn vẫn có thể nổi trên mặt nước biển rộng lớn.
+
+## Ví dụ
+**Ví dụ 1.** Tính lực đẩy Archimedes tác dụng lên một khối sắt có thể tích $0,02 \text{ m}^3$ được nhúng chìm hoàn toàn trong nước. Biết trọng lượng riêng của nước là $10000 \text{ N/m}^3$.
+Bước 1. Xác định các đại lượng đã cho gồm thể tích phần chìm $V = 0,02 \text{ m}^3$ và trọng lượng riêng của nước $d = 10000 \text{ N/m}^3$.
+Bước 2. Áp dụng công thức tính lực đẩy Archimedes $F_A = d \cdot V$ để tìm kết quả.
+Bước 3. Thay số vào ta có $F_A = 10000 \cdot 0,02 = 200 \text{ N}$.
+
+**Ví dụ 2.** Một quả cầu nhôm có thể tích $0,005 \text{ m}^3$ chìm hoàn toàn trong một bình dầu có trọng lượng riêng $8000 \text{ N/m}^3$. Tính độ lớn lực đẩy Archimedes của dầu tác dụng lên quả cầu.
+Bước 1. Tóm tắt đề bài với $V = 0,005 \text{ m}^3$ và $d = 8000 \text{ N/m}^3$.
+Bước 2. Sử dụng công thức $F_A = d \cdot V$.
+Bước 3. Tính toán ra kết quả $F_A = 8000 \cdot 0,005 = 40 \text{ N}$.
+
+## Dễ nhầm
+- Nhầm lẫn giữa thể tích toàn bộ của vật và thể tích phần vật thực sự chìm trong chất lỏng khi tính lực đẩy.
+- Quên đổi đơn vị thể tích từ đề bài sang mét khối trước khi tiến hành tính toán.
+
+## Tóm tắt
+- Lực đẩy Archimedes là lực hướng lên do chất lỏng tác dụng lên vật nhúng trong đó.
+- Công thức tính là $F_A = d \cdot V$ với $d$ là trọng lượng riêng chất lỏng và $V$ là thể tích phần chìm.
+CÂU HỎI
+1. Đại lượng nào sau đây không tham gia vào công thức tính lực đẩy Archimedes?
+A. Gia tốc trọng trường tại nơi đặt bình thí nghiệm.
+B. Thể tích phần chất lỏng bị vật chiếm chỗ.
+C. Khối lượng riêng của chất liệu làm vật.
+D. Trọng lượng riêng của chất lỏng.
+2. Một vật có thể tích $0,01 \text{ m}^3$ chìm hoàn toàn trong nước có trọng lượng riêng $10000 \text{ N/m}^3$. Lực đẩy Archimedes tác dụng lên vật là bao nhiêu?
+A. $100 \text{ N}$
+B. $10 \text{ N}$
+C. $1000 \text{ N}$
+D. $1 \text{ N}$
+3. Phát biểu nào sau đây là đúng khi nói về chiều của lực đẩy Archimedes?
+A. Có phương ngang và chiều từ trái sang phải.
+B. Có phương thẳng đứng và chiều hướng từ dưới lên trên.
+C. Có phương ngang và chiều từ phải sang trái.
+D. Có phương thẳng đứng và chiều hướng từ trên xuống dưới.
+4. Khi một vật được thả chìm sâu hơn trong cùng một loại chất lỏng, độ lớn lực đẩy Archimedes tác dụng lên vật sẽ thay đổi thế nào nếu thể tích phần chìm không đổi?
+A. Giảm đi vì áp suất chất lỏng tăng theo độ sâu.
+B. Tăng lên do vật nằm ở vị trí sâu hơn trong bình.
+C. Không thay đổi vì thể tích phần chìm giữ nguyên.
+D. Bằng không vì lực đã bị triệt tiêu ở dưới sâu.
+
+### khtn-8-1-lesson-18
+Bài: Khoa học tự nhiên 8 – Tác dụng làm quay của lực. Moment lực
+## Mục tiêu
+- Hiểu được tác dụng làm quay của lực và khái niệm moment lực.
+- Vận dụng được kiến thức về moment lực để giải thích một số hiện tượng quen thuộc trong đời sống.
+
+## Kiến thức cần nhớ
+Khi em dùng tay vặn bản lề để mở cửa hay dùng cờ lê siết chặt ốc vít, lực tác dụng không chỉ làm vật chuyển động thẳng mà còn làm vật quay quanh một điểm hoặc một trục cố định. Tác dụng làm quay của lực này mạnh hay yếu phụ thuộc vào độ lớn của lực và khoảng cách từ trục quay đến giá của lực. 
+
+Đại lượng đặc trưng cho tác dụng làm quay của lực gọi là moment lực. 
+- Trục quay là đường thẳng mà vật quay quanh đó.
+- Khoảng cách từ trục quay đến giá của lực gọi là tay đòn.
+- Công thức tính moment lực là $M = F \cdot d$, trong đó $M$ là moment lực đơn vị là ni-mét ki-lô-gam trên giây bình phương hoặc ni-tô mét, $F$ là lực tác dụng đơn vị là ni-tô, $d$ là tay đòn đơn vị là mét.
+
+## Ví dụ
+**Ví dụ 1.** Tính moment lực tác dụng lên một cánh cửa khi em dùng lực $10\text{ N}$ tác dụng vuông góc ở khoảng cách $0,5\text{ m}$ từ bản lề.
+Bước 1. Xác định các đại lượng đã cho gồm lực $F = 10\text{ N}$ và tay đòn $d = 0,5\text{ m}$.
+Bước 2. Áp dụng công thức tính moment lực ta có $M = 10 \cdot 0,5 = 5\text{ N}\cdot\text{m}$.
+
+## Dễ nhầm
+- Nhầm lẫn giữa khoảng cách từ điểm đặt lực đến trục quay và tay đòn. Tay đòn bắt buộc phải là khoảng cách vuông góc từ trục quay đến giá của lực.
+
+## Tóm tắt
+- Lực có thể làm vật quay quanh một trục.
+- Moment lực đặc trưng cho tác dụng làm quay và được tính bằng tích của lực với tay đòn.
+CÂU HỎI
+1. Đại lượng nào sau đây đặc trưng cho tác dụng làm quay của lực lên một vật quanh trục?
+A. Trọng lực của vật.
+B. Công suất của lực.
+C. Moment của lực.
+D. Áp lực của mặt sàn.
+2. Đơn vị của moment lực trong hệ đơn vị đo lường hợp pháp là gì?
+A. Ni-tô trên mét vuông.
+B. Ni-tô nhân mét.
+C. Jun trên giây.
+D. Ki-lô-gam trên mét khối.
+3. Khi em mở một cánh cửa, trục quay của cửa nằm ở vị trí nào?
+A. Tay nắm cửa ở phía đối diện.
+B. Đường thẳng đi qua các bản lề cửa.
+C. Tâm chính giữa của cánh cửa.
+D. Cạnh dưới sát mặt nền nhà.
+4. Nếu tăng gấp đôi lực tác dụng vuông góc vào cánh cửa và giữ nguyên khoảng cách từ trục quay đến điểm đặt lực thì điều gì xảy ra với moment lực?
+A. Giảm đi một nửa so với ban đầu.
+B. Tăng lên gấp bốn lần ban đầu.
+C. Không thay đổi so với ban đầu.
+D. Tăng lên gấp đôi ban đầu.
+
+### khtn-8-1-lesson-19
+Bài: Khoa học tự nhiên 8 – Đòn bẩy và ứng dụng
+## Mục tiêu
+- Nêu được cấu tạo chung của đòn bẩy và lấy được ví dụ về đòn bẩy trong thực tế cuộc sống.
+- Giải thích được cách đòn bẩy giúp con người làm việc dễ dàng hơn và áp dụng được vào các bài tập cơ bản.
+
+## Kiến thức cần nhớ
+Khi em dùng cây gậy để bẩy một hòn đá to lên, em đang sử dụng một máy cơ đơn giản gọi là đòn bẩy.
+- Cấu tạo của đòn bẩy gồm có điểm tựa gọi là ký hiệu là $O$, điểm tác dụng của lực cần nâng gọi là điểm tác dụng của lực $F_1$, và điểm tác dụng của lực của tay người tác dụng vào gọi là điểm tác dụng của lực $F_2$.
+- Đòn bẩy giúp con người làm việc nhẹ nhàng hơn bằng cách thay đổi hướng của lực hoặc làm thay đổi độ lớn của lực tác dụng.
+- Khi khoảng cách từ điểm tựa đến điểm đặt lực của tay lớn hơn khoảng cách từ điểm tựa đến điểm đặt lực của vật, ta dùng lực nhỏ hơn để nâng vật.
+
+## Ví dụ
+**Ví dụ 1.** Một cái bập bênh ở công viên có điểm tựa nằm ở chính giữa thanh gỗ. Bạn An ngồi ở một đầu, hỏi bạn Bình muốn bập bênh thăng bằng thì phải ngồi thế nào.
+Bước 1. Xác định điểm tựa là trục chính giữa của bập bênh, khoảng cách từ điểm tựa đến hai đầu ghế là bằng nhau.
+Bước 2. Để bập bênh thăng bằng, trọng lượng của hai bạn nhân với khoảng cách từ vị trí ngồi đến điểm tựa phải bằng nhau, nghĩa là bạn Bình phải ngồi ở đầu bên kia và có cân nặng tương đương bạn An.
+
+## Dễ nhầm
+- Nhầm lẫn giữa vị trí của điểm tựa và vị trí tay người cầm khi phân tích các loại đòn bẩy trong thực tế.
+
+## Tóm tắt
+- Đòn bẩy là máy cơ đơn giản giúp biến đổi lực để làm việc dễ hơn.
+- Cấu tạo đòn bẩy luôn có điểm tựa, điểm tác dụng lực của vật và điểm tác dụng lực của tay.
+CÂU HỎI
+1. Bộ phận nào sau đây luôn có trên mọi loại đòn bẩy khi chúng ta sử dụng trong thực tế đời sống hàng ngày?
+A. Ròng rọc cố định giúp thay đổi chiều của lực kéo dây.
+B. Điểm tựa để thanh cứng có thể quay quanh đó.
+C. Mặt phẳng nghiêng giúp kéo vật lên cao nhẹ nhàng.
+D. Bánh xe có rãnh để luồn sợi dây cáp qua.
+2. Đâu là dụng cụ hoạt động theo nguyên tắc của đòn bẩy khi chúng ta dùng để cắt các vật liệu mỏng?
+A. Cái kéo cắt giấy.
+B. Cái thước kẻ bằng nhựa.
+C. Cái com pa vẽ hình tròn.
+D. Cuốn sách giáo khoa.
+3. Khi sử dụng đòn bẩy để nâng một vật nặng lên cao, điều kiện nào giúp chúng ta dùng lực kéo nhỏ hơn trọng lượng của vật?
+A. Khoảng cách từ điểm tựa đến điểm đặt lực của tay nhỏ hơn khoảng cách từ điểm tựa đến vật.
+B. Khoảng cách từ điểm tựa đến điểm đặt lực của tay lớn hơn khoảng cách từ điểm tựa đến vật.
+C. Đặt điểm tựa dịch chuyển đến sát vị trí của vật nặng cần nâng lên.
+D. Tác dụng lực trực tiếp vào vật nặng mà không thông qua thanh đòn bẩy.
+4. Trong các dụng cụ sau đây, dụng cụ nào không phải là ứng dụng của đòn bẩy trong đời sống?
+A. Cái búa dùng để nhổ đinh ra khỏi gỗ.
+B. Cái cày dùng để lật đất trên ruộng.
+C. Cái bấm móng tay nhỏ gọn.
+D. Cái xe cút kít chở vật liệu.
+
+### khtn-8-2-lesson-20
+Bài: Khoa học tự nhiên 8 – Hiện tượng nhiễm điện do cọ xát
+## Mục tiêu
+- Nêu được hiện tượng nhiễm điện do cọ xát và giải thích vì sao các vật có thể nhiễm điện.
+- Thực hiện được thí nghiệm tạo ra vật nhiễm điện bằng cách cọ xát để quan sát các biểu hiện của chúng.
+
+## Kiến thức cần nhớ
+Em hãy quan sát chiếc thước nhựa sau khi cọ xát vào tóc khô lại có thể hút các mẩu giấy vụn nhỏ. Đó chính là hiện tượng nhiễm điện do cọ xát, một hiện tượng rất thú vị trong chương trình Khoa học tự nhiên lớp tám.
+- Khi cọ xát các vật khác nhau như thước nhựa, thanh thủy tinh vào vải khô hay tóc, vật có khả năng hút các vật nhẹ khác hoặc làm sáng bóng đèn bút thử điện.
+- Vật bị nhiễm điện còn gọi là vật mang điện tích. Điện tích gồm hai loại là điện tích dương và điện tích âm.
+- Các vật nhiễm điện cùng loại thì đẩy nhau, khác loại thì hút nhau. Nguyên nhân là do sự dịch chuyển của các hạt electron từ vật này sang vật khác khi có cọ xát.
+
+## Ví dụ
+**Ví dụ 1.** Dùng khăn vải khô cọ xát mạnh vào một thanh thước nhựa rồi đưa lại gần các mẩu giấy vụn. Hiện tượng gì sẽ xảy ra với các mẩu giấy vụn.
+Bước 1. Xác định hiện tượng cọ xát làm thước nhựa nhiễm điện.
+Bước 2. Vật nhiễm điện có khả năng hút các vật nhẹ như mẩu giấy vụn.
+
+## Dễ nhầm
+- Nhầm lẫn cho rằng mọi vật cọ xát đều nhiễm điện mạnh như nhau, thực tế mức độ phụ thuộc vào bản chất chất liệu của vật.
+
+## Tóm tắt
+- Cọ xát làm cho nhiều vật bị nhiễm điện.
+- Vật nhiễm điện có khả năng hút các vật nhẹ.
+CÂU HỎI
+1. Hiện tượng nào xảy ra khi chải đầu bằng lược nhựa khô vào những ngày thời tiết khô ráo?
+A. Tóc bị đẩy ra xa và không dính vào lược nhựa nữa.
+B. Tóc bị lược nhựa hút lại gần do đã bị nhiễm điện.
+C. Tóc và lược nhựa đều không có sự thay đổi nào.
+D. Tóc tự động rụng xuống do tác dụng của trọng lực.
+2. Phát biểu nào sau đây là đúng khi nói về hai vật mang điện tích?
+A. Hai vật mang điện tích cùng loại thì đẩy nhau.
+B. Hai vật mang điện tích khác loại thì đẩy nhau.
+C. Hai vật mang điện tích cùng loại thì hút nhau.
+D. Hai vật mang điện tích trái dấu thì đứng yên.
+3. Nguyên nhân chính khiến thước nhựa bị nhiễm điện sau khi cọ xát với vải khô là gì?
+A. Do sự truyền nhiệt độ từ vải sang thước nhựa.
+B. Do sự dịch chuyển của các electron qua lại.
+C. Do sự bay hơi của nước có trên bề mặt thước.
+D. Do áp suất tác dụng lên bề mặt thước nhựa.
+4. Để nhận biết một vật có bị nhiễm điện hay không, em có thể làm cách nào sau đây?
+A. Đưa vật lại gần nguồn điện xoay chiều trong nhà.
+B. Đưa vật lại gần các mẩu giấy vụn nhỏ và nhẹ.
+C. Cho vật tiếp xúc trực tiếp với một chậu nước sạch.
+D. Chiếu đèn pin sáng vào bề mặt của vật nhiễm điện.
+
+### khtn-8-2-lesson-21
+Bài: Khoa học tự nhiên 8 – Dòng điện, nguồn điện
+## Mục tiêu
+- Nêu được khái niệm dòng điện và kể tên được các nguồn điện thường gặp trong thực tế.
+- Lắp ráp được một mạch điện đơn giản để bóng đèn sáng nhờ nguồn điện.
+
+## Kiến thức cần nhớ
+Em hãy quan sát chiếc đèn pin sáng khi bật công tắc để thấy vai trò của nguồn điện trong việc tạo ra dòng các hạt mang điện. Dòng điện là dòng các điện tích dịch chuyển có hướng. Nguồn điện là thiết bị có khả năng cung cấp dòng điện để duy trì các thiết bị điện hoạt động ổn định. Mỗi nguồn điện đều có hai cực là cực dương và cực âm. Pin và ắc quy là hai loại nguồn điện quen thuộc. Cực dương của nguồn điện thường được kí hiệu bằng dấu cộng và cực âm kí hiệu bằng dấu trừ. Dòng điện chỉ chạy qua mạch điện kín bao gồm các thiết bị điện nối liền với hai cực của nguồn điện bằng dây dẫn.
+
+## Ví dụ
+**Ví dụ 1.** Xác định thiết bị nào sau đây là nguồn điện trong các dụng cụ dùng pin.
+Bước 1. Quan sát cấu tạo của các dụng cụ như đèn pin, máy tính bỏ túi hay đồng hồ treo tường.
+Bước 2. Nhận biết bộ phận cung cấp điện năng cho dụng cụ hoạt động chính là viên pin.
+
+## Dễ nhầm
+- Nhầm lẫn giữa dòng điện và điện tích tự do. Dòng điện yêu cầu các điện tích phải dịch chuyển có hướng, không phải đứng yên hay chuyển động hỗn loạn.
+
+## Tóm tắt
+- Dòng điện là dòng các điện tích dịch chuyển có hướng.
+- Nguồn điện cung cấp dòng điện và có hai cực dương, cực âm.
+CÂU HỎI
+1. Bộ phận nào dưới đây đóng vai trò là nguồn điện trong mạch điện của một chiếc đèn pin thông thường?
+A. Công tắc bật tắt
+B. Viên pin gắn bên trong
+C. Bóng đèn nhỏ phát sáng
+D. Dây dẫn nối các bộ phận
+2. Dòng điện được định nghĩa là gì?
+A. Dòng các nguyên tử chuyển động hỗn loạn không ngừng trong vật dẫn
+B. Dòng các điện tích dịch chuyển có hướng qua các thiết bị tiêu thụ
+C. Dòng không khí chuyển động từ nơi áp suất cao đến nơi áp suất thấp
+D. Dòng nước chảy từ trên cao xuống thấp qua các ống dẫn nước
+3. Kí hiệu nào sau đây dùng để chỉ cực âm của một nguồn điện?
+A. Kí hiệu dấu trừ
+B. Kí hiệu chữ N
+C. Kí hiệu dấu cộng
+D. Kí hiệu chữ S
+4. Thiết bị nào sau đây không phải là nguồn điện thường dùng trong đời sống?
+A. Ắc quy xe máy
+B. Pin mặt trời
+C. Bóng đèn sợi đốt
+D. Pin tiểu của đồng hồ
+
+### khtn-8-2-lesson-22
+Bài: Khoa học tự nhiên 8 – Mạch điện đơn giản
+## Mục tiêu
+- Nêu được các bộ phận chính của một mạch điện đơn giản gồm nguồn điện, dây dẫn, công tắc và thiết bị tiêu thụ điện.
+- Lắp ráp được một mạch điện đơn giản để bóng đèn sáng bình thường.
+
+## Kiến thức cần nhớ
+Em hãy quan sát một chiếc đèn pin khi bật sáng để thấy các bộ phận kết nối với nhau như thế nào nhé. Mạch điện đơn giản là tập hợp các thiết bị được nối với nhau để dòng điện chạy qua. 
+
+- Nguồn điện: cung cấp dòng điện để duy trì hoạt động, ví dụ như pin.
+- Dây dẫn điện: làm bằng kim loại để truyền điện từ nguồn tới các thiết bị.
+- Công tắc (khóa điện): dùng để đóng hoặc mở mạch điện, giúp bật hoặc tắt thiết bị.
+- Thiết bị tiêu thụ điện: nhận năng lượng điện để hoạt động, ví dụ như bóng đèn $6\text{ V}$.
+- Chiều dòng điện quy ước trong mạch là chiều đi từ cực dương qua dây dẫn và các thiết bị điện tới cực âm của nguồn điện.
+
+## Ví dụ
+**Ví dụ 1.** Em hãy cho biết bộ phận nào dùng để bật hoặc tắt bóng đèn trong mạch điện đơn giản?
+Bước 1. Xác định chức năng của các linh kiện trong mạch điện.
+Bước 2. Chọn linh kiện có nhiệm vụ đóng mở mạch là công tắc.
+
+**Ví dụ 2.** Chiều quy ước của dòng điện trong mạch đi qua bóng đèn là gì?
+Bước 1. Nhớ lại quy ước chiều dòng điện trong mạch điện kín.
+Bước 2. Xác định dòng điện đi ra từ cực dương và đi vào cực âm của nguồn điện.
+
+## Dễ nhầm
+- Nhầm lẫn giữa chiều dòng điện quy ước với chiều dịch chuyển thực tế của các electron tự do bên trong dây dẫn kim loại.
+
+## Tóm tắt
+- Mạch điện đơn giản gồm nguồn điện, dây dẫn, công tắc và thiết bị tiêu thụ điện.
+- Dòng điện chỉ chạy trong mạch điện kín.
+- Chiều dòng điện quy ước đi từ cực dương qua thiết bị điện đến cực âm.
+CÂU HỎI
+1. Bộ phận nào dưới đây đóng vai trò cung cấp năng lượng điện cho mạch điện hoạt động?
+A. Dây dẫn điện bằng đồng
+B. Bóng đèn sợi đốt nhỏ
+C. Cục pin tiểu $1,5\text{ V}$
+D. Công tắc bằng nhựa
+2. Để dòng điện có thể chạy qua một bóng đèn và làm đèn sáng thì điều kiện cần là gì?
+A. Mạch điện phải là một mạch kín hoàn toàn
+B. Chỉ cần nối bóng đèn trực tiếp với công tắc
+C. Phải dùng dây dẫn bằng nhựa hoặc bằng sứ
+D. Chỉ cần nguồn điện và dây dẫn không cần bóng đèn
+3. Chiều quy ước của dòng điện trong một mạch điện kín được xác định như thế nào?
+A. Đi từ cực âm của nguồn điện qua dây dẫn tới cực dương
+B. Đi từ cực dương qua thiết bị điện và dây dẫn tới cực âm
+C. Chạy vòng tròn ngược chiều kim loại bên trong dây dẫn
+D. Chạy từ công tắc qua bóng đèn rồi quay về công tắc
+4. Trong một sơ đồ mạch điện đơn giản, ký hiệu của công tắc mở biểu thị điều gì?
+A. Dòng điện đang chạy mạnh qua bóng đèn
+B. Mạch điện đang hở và không có dòng điện
+C. Bóng đèn đang sáng với độ sáng tối đa
+D. Nguồn điện đang được sạc thêm năng lượng
+
+### khtn-8-2-lesson-23
+Bài: Khoa học tự nhiên 8 – Tác dụng của dòng điện
+## Mục tiêu
+- Nêu được các tác dụng chính của dòng điện gồm tác dụng nhiệt, phát sáng, từ, hóa học và sinh lý.
+- Lấy được ví dụ thực tế cho mỗi tác dụng của dòng điện trong đời sống và học tập.
+
+## Kiến thức cần nhớ
+Khi em cắm bàn là vào ổ điện thấy nó nóng lên, đó chính là nhờ tác dụng của dòng điện. Dòng điện khi chạy qua các thiết bị khác nhau sẽ gây ra các tác dụng đặc trưng phục vụ đời sống con người.
+- Tác dụng nhiệt: Dòng điện chạy qua vật dẫn làm vật dẫn nóng lên. Ví dụ: bếp điện, nồi cơm điện.
+- Tác dụng phát sáng: Dòng điện có thể làm sáng các loại đèn như đèn LED, đèn huỳnh quang hoặc đèn bút thử điện.
+- Tác dụng từ: Dòng điện chạy qua cuộn dây dẫn quấn quanh lõi sắt làm lõi sắt trở thành nam châm điện. Ví dụ: chuông cửa điện.
+- Tác dụng hóa học: Dòng điện khi chạy qua dung dịch muối hoặc dung dịch axit có thể tách kim loại ra khỏi dung dịch. Ví dụ: mạ vàng, mạ bạc cho trang sức.
+- Tác dụng sinh lý: Dòng điện đi qua cơ thể người hoặc động vật gây ra hiện tượng co cơ hoặc giật điện. Ví dụ: châm cứu bằng điện trong y học.
+
+## Ví dụ
+**Ví dụ 1.** Xác định tác dụng chính khi sử dụng bàn ủi điện để là quần áo.
+Bước 1. Quan sát hoạt động của bàn ủi điện khi cắm điện và thấy bộ phận dây nung nóng lên để là thẳng quần áo.
+Bước 2. Kết luận tác dụng nhiệt là tác dụng chủ yếu của bàn ủi điện.
+
+**Ví dụ 2.** Xác định tác dụng của dòng điện khi dòng điện chạy qua dung dịch đồng sulfate để mạ đồng cho chiếc chìa khóa.
+Bước 1. Theo dõi hiện tượng lớp đồng bám dần vào bề mặt chiếc chìa khóa khi có dòng điện chạy qua dung dịch.
+Bước 2. Kết luận đây là tác dụng hóa học của dòng điện.
+
+## Dễ nhầm
+- Nhầm lẫn giữa tác dụng nhiệt và tác dụng phát sáng của bóng đèn dây tóc vì đèn vừa sáng vừa tỏa nhiệt rất nhiều.
+- Quên mất tác dụng sinh lý của dòng điện có thể gây nguy hiểm chết người nếu không cẩn thận khi sử dụng điện.
+
+## Tóm tắt
+- Dòng điện có năm tác dụng chính gồm nhiệt, phát sáng, từ, hóa học và sinh lý.
+- Mỗi tác dụng đều có nhiều ứng dụng thiết thực trong đời sống, kỹ thuật và y học.
+CÂU HỎI
+1. Dòng điện chạy qua dây dẫn của bóng đèn dây tóc làm bóng đèn vừa phát sáng vừa nóng lên. Tác dụng nào là chủ yếu của bóng đèn dây tóc khi hoạt động bình thường?
+A. Tác dụng sinh lý
+B. Tác dụng phát sáng
+C. Tác dụng hóa học
+D. Tác dụng từ
+2. Thiết bị nào sau đây hoạt động dựa trên tác dụng từ của dòng điện?
+A. Nồi cơm điện
+B. Bút thử điện
+C. Chuông cửa điện
+D. Đèn LED
+3. Hiện tượng lớp kim loại bám vào vật khi có dòng điện chạy qua dung dịch muối kim loại chứng tỏ dòng điện có tác dụng gì?
+A. Tác dụng nhiệt
+B. Tác dụng từ
+C. Tác dụng sinh lý
+D. Tác dụng hóa học
+4. Khi dòng điện đi qua cơ thể người gây co cơ, hiện tượng này thể hiện tác dụng nào của dòng điện?
+A. Tác dụng sinh lý
+B. Tác dụng phát sáng
+C. Tác dụng nhiệt
+D. Tác dụng hóa học
+
+### khtn-8-2-lesson-24
+Bài: Khoa học tự nhiên 8 – Cường độ dòng điện và hiệu điện thế
+## Mục tiêu
+- Nêu được định nghĩa và đơn vị đo của cường độ dòng điện trong mạch điện.
+- Hiểu được hiệu điện thế là gì, đơn vị đo và cách dùng dụng cụ để đo.
+
+## Kiến thức cần nhớ
+Em hãy tưởng tượng dòng điện chạy qua dây dẫn giống như nước chảy trong ống nước. Cường độ dòng điện cho biết mức độ mạnh hay yếu của dòng điện, được đo bằng ampe kế với đơn vị là ampe, kí hiệu là $A$. Số chỉ của ampe kế càng lớn thì dòng điện chạy qua mạch càng mạnh. Trong khi đó, hiệu điện thế là đại lượng đặc trưng cho khả năng thực hiện công để di chuyển các hạt mang điện, được đo bằng vôn kế với đơn vị là vôn, kí hiệu là $V$. Hiệu điện thế tạo ra dòng điện giống như sự chênh lệch độ cao tạo ra dòng chảy của nước. Cả hai đại lượng này đóng vai trò rất quan trọng trong việc khảo sát và sử dụng các thiết bị điện an toàn trong gia đình.
+
+## Ví dụ
+**Ví dụ 1.** Số chỉ của ampe kế trong một mạch điện là $0,5\text{ A}$. Em hãy cho biết ý nghĩa của con số này.
+Bước 1. Xác định đơn vị và dụng cụ đo là ampe kế đo cường độ dòng điện.
+Bước 2. Kết luận cường độ dòng điện chạy qua mạch có độ lớn là $0,5\text{ A}$.
+
+**Ví dụ 2.** Hai đầu bóng đèn có hiệu điện thế là $12\text{ V}$. Con số này cho biết điều gì?
+Bước 1. Nhận diện đơn vị vôn đo hiệu điện thế.
+Bước 2. Khẳng định hiệu điện thế giữa hai đầu bóng đèn là $12\text{ V}$.
+
+## Dễ nhầm
+- Nhầm lẫn giữa đơn vị đo của cường độ dòng điện là ampe và hiệu điện thế là vôn.
+- Quên đổi đơn vị khi làm bài tập tính toán.
+
+## Tóm tắt
+- Cường độ dòng điện đo mức độ mạnh yếu của dòng điện, đơn vị là ampe ($A$).
+- Hiệu điện thế tạo ra dòng điện, đơn vị là vôn ($V$).
+CÂU HỎI
+1. Dụng cụ nào dưới đây được dùng để đo trực tiếp cường độ dòng điện trong mạch?
+A. Vôn kế
+B. Nhiệt kế
+C. Ampe kế
+D. Thước kẻ
+2. Đại lượng nào sau đây đặc trưng cho khả năng thực hiện công của dòng điện và có đơn vị là vôn?
+A. Điện trở suất
+B. Hiệu điện thế
+C. Công suất định mức
+D. Cường độ dòng điện
+3. Khi số chỉ trên mặt ampe kế tăng lên, điều này thể hiện hiện tượng gì trong mạch điện?
+A. Dòng điện trở nên yếu hơn lúc trước
+B. Dòng điện đi qua mạch mạnh hơn
+C. Nguồn điện đã hoàn toàn cạn kiệt pin
+D. Hiệu điện thế trong mạch bằng không
+4. Trong các biểu thức và kí hiệu vật lí thông thường, chữ cái nào được dùng để kí hiệu cho đơn vị của hiệu điện thế?
+A. V
+B. A
+C. W
+D. J
+
+### khtn-8-2-lesson-25
+Bài: Khoa học tự nhiên 8 – Thực hành đo cường độ dòng điện và hiệu điện thế
+## Mục tiêu
+- Biết cách sử dụng ampe kế để đo cường độ dòng điện và vôn kế để đo hiệu điện thế trong mạch điện.
+- Rèn luyện kĩ năng lắp ráp mạch điện thực tế an toàn và ghi chép số liệu chính xác.
+
+## Kiến thức cần nhớ
+Em muốn biết các thiết bị trong nhà hoạt động tốt không thì phải đo đạc dòng điện đúng cách. Để đo cường độ dòng điện đi qua một thiết bị, em dùng ampe kế mắc nối tiếp với thiết bị đó trong mạch. Chốt dương của ampe kế phải nối về phía cực dương của nguồn điện. Để đo hiệu điện thế giữa hai đầu thiết bị, em dùng vôn kế mắc song song vào hai đầu thiết bị đó. Chốt dương của vôn kế cũng phải nối với phía cực dương của nguồn. Em cần chọn dụng cụ có giới hạn đo phù hợp với giá trị cần đo để bảo vệ thiết bị. Khi làm thí nghiệm, em phải kiểm tra kĩ các mối nối dây dẫn trước khi đóng công tắc nguồn.
+
+## Ví dụ
+**Ví dụ 1.** Em cần đo cường độ dòng điện chạy qua một bóng đèn với giá trị dự tính là $0,3\text{ A}$. Em nên chọn ampe kế có giới hạn đo và độ chia nhỏ nhất là bao nhiêu để đo chính xác nhất?
+Bước 1. Xác định giá trị cần đo là $0,3\text{ A}$ nhỏ hơn giới hạn đo của dụng cụ.
+Bước 2. Chọn ampe kế có giới hạn đo $0,5\text{ A}$ hoặc $1\text{ A}$ và độ chia nhỏ nhất phù hợp.
+
+## Dễ nhầm
+- Mắc nhầm vôn kế nối tiếp hoặc ampe kế song song làm hỏng thiết bị đo.
+- Đọc sai kết quả do không nhìn vuông góc với vạch chia trên mặt thước của dụng cụ.
+
+## Tóm tắt
+- Ampe kế đo cường độ dòng điện, mắc nối tiếp.
+- Vôn kế đo hiệu điện thế, mắc song song.
+CÂU HỎI
+1. Khi sử dụng ampe kế để đo cường độ dòng điện trong mạch điện một chiều, em phải mắc dụng cụ này như thế nào?
+A. Mắc song song với đoạn mạch cần đo cường độ dòng điện.
+B. Mắc nối tiếp với thiết bị cần đo cường độ dòng điện.
+C. Mắc trực tiếp vào hai cực của nguồn điện không cần tải.
+D. Mắc chéo vào hai đầu dây dẫn chính của mạch điện kín.
+2. Để đo hiệu điện thế giữa hai đầu một bóng đèn bằng vôn kế, cách mắc nào sau đây là đúng quy tắc an toàn?
+A. Mắc nối tiếp vôn kế vào cùng một nhánh với bóng đèn trong mạch.
+B. Mắc song song vôn kế vào hai đầu của bóng đèn cần đo điện thế.
+C. Mắc vôn kế nối tiếp trực tiếp giữa hai cực của nguồn điện một chiều.
+D. Mắc vôn kế song song với nguồn điện và bỏ qua bóng đèn của mạch.
+3. Trước khi tiến hành cắm dây và đóng công tắc để đo cường độ dòng điện bằng ampe kế, em cần chú ý điều gì nhất?
+A. Đảm bảo giới hạn đo của ampe kế nhỏ hơn dòng điện mạch.
+B. Chọn ampe kế có giới hạn đo lớn hơn giá trị dự tính đo.
+C. Đặt ngược cực dương và cực âm của ampe kế so với nguồn.
+D. Tháo bỏ nguồn điện ra khỏi mạch rồi mới cắm ampe kế vào.
+4. Trong một mạch điện kín, nếu em cắm nhầm cực dương của vôn kế vào phía cực âm của nguồn điện thì hiện tượng gì xảy ra?
+A. Kim của vôn kế sẽ quay ngược chiều kim đồng hồ và có thể bị hỏng.
+B. Vôn kế vẫn chỉ đúng giá trị hiệu điện thế mà không thay đổi gì.
+C. Đèn trong mạch điện sẽ lập tức bị cháy sáng do quá tải điện.
+D. Nguồn điện sẽ bị ngắn mạch và làm đứt cầu chì của mạch.
+
+### khtn-8-2-lesson-26
+Bài: Khoa học tự nhiên 8 – Năng lượng nhiệt và nội năng
+## Mục tiêu
+- Hiểu được năng lượng nhiệt là gì và mối liên hệ của nó với nhiệt độ.
+- Nắm vững khái niệm nội năng của một vật và các cách làm thay đổi nội năng.
+
+## Kiến thức cần nhớ
+Khi em chạm tay vào một cốc nước nóng, em cảm nhận được sự ấm áp truyền từ cốc vào tay mình. Để hiểu rõ hiện tượng này, chúng ta cần tìm hiểu về năng lượng nhiệt và nội năng.
+
+- Năng lượng nhiệt: Mọi vật đều được cấu tạo từ các hạt nhỏ bé chuyển động không ngừng. Động năng của các hạt này tạo ra năng lượng nhiệt của vật. 
+- Nhiệt độ và năng lượng nhiệt: Nhiệt độ của vật càng cao thì các hạt cấu tạo nên vật chuyển động càng nhanh và năng lượng nhiệt của vật càng lớn.
+- Nội năng: Tổng động năng và thế năng của tất cả các hạt cấu tạo nên vật gọi là nội năng của vật đó.
+- Cách thay đổi nội năng: Có hai cách chính để làm thay đổi nội năng của một vật là thực hiện công và truyền nhiệt.
+
+## Ví dụ
+**Ví dụ 1.** Tính nhiệt lượng cần thiết để làm nóng một vật.
+Bước 1. Xác định khối lượng $m$ của vật và độ biến thiên nhiệt độ $\Delta t$.
+Bước 2. Áp dụng công thức tính nhiệt lượng $Q = m \cdot c \cdot \Delta t$ để tìm kết quả.
+
+## Dễ nhầm
+- Nhầm lẫn giữa nhiệt độ và năng lượng nhiệt vì vật có nhiệt độ cao hơn chưa chắc đã có năng lượng nhiệt lớn hơn nếu khối lượng nhỏ hơn nhiều.
+
+## Tóm tắt
+- Năng lượng nhiệt liên quan trực tiếp đến chuyển động nhiệt của các hạt.
+- Nội năng là tổng năng lượng của các hạt trong vật.
+- Thực hiện công và truyền nhiệt là hai cách làm thay đổi nội năng.
+CÂU HỎI
+1. Đại lượng nào sau đây cho biết mức độ chuyển động nhiệt của các hạt cấu tạo nên vật?
+A. Nội năng
+B. Nhiệt độ
+C. Khối lượng
+D. Thể tích
+2. Tổng động năng và thế năng của tất cả các hạt cấu tạo nên vật được gọi là gì?
+A. Năng lượng toàn phần
+B. Cơ năng của vật
+C. Nhiệt lượng truyền đi
+D. Nội năng của vật
+3. Có mấy cách chính để làm thay đổi nội năng của một vật trong quá trình cơ học và nhiệt học?
+A. Một cách
+B. Hai cách
+C. Ba cách
+D. Bốn cách
+4. Khi em chà xát hai bàn tay vào nhau thì tay ấm lên, hiện tượng này thể hiện sự thay đổi nội năng bằng cách nào?
+A. Truyền nhiệt
+B. Tỏa nhiệt
+C. Thực hiện công
+D. Bay hơi nước
+
+### khtn-8-2-lesson-27
+Bài: Khoa học tự nhiên 8 – Thực hành đo năng lượng nhiệt bằng joulemeter
+## Mục tiêu
+- Biết cách sử dụng joulemeter và cảm biến nhiệt độ để đo năng lượng nhiệt trong thí nghiệm.
+- Tính toán chính xác năng lượng nhiệt truyền cho nước dựa trên các số liệu thực tế thu được.
+
+## Kiến thức cần nhớ
+Em hãy tưởng tượng mình đang làm nhà khoa học nhỏ để đo xem cần bao nhiêu nhiệt lượng làm ấm nước. Để thực hiện thí nghiệm này, em cần chuẩn bị bộ dụng cụ gồm bình nhiệt lượng kế, joulemeter, cảm biến nhiệt độ, nguồn điện và cân điện tử để cân khối lượng nước.
+
+- Bước một, em cân khối lượng nước cho vào bình nhiệt lượng kế và ghi lại con số này.
+- Bước hai, em nối joulemeter với nguồn điện và bộ phận nung nóng nước đặt trong bình.
+- Bước ba, em đọc nhiệt độ ban đầu của nước trên cảm biến nhiệt độ trước khi bật nguồn.
+- Bước bốn, em bật nguồn điện, theo dõi thời gian và số đo năng lượng nhiệt trên joulemeter cùng nhiệt độ cuối cùng của nước khi kết thúc.
+
+## Ví dụ
+**Ví dụ 1.** Tính năng lượng nhiệt cung cấp cho nước khi joulemeter chỉ số liệu $E = 1200\text{ J}$ trong quá trình nung nóng.
+Bước 1. Xác định trực tiếp giá trị năng lượng nhiệt từ màn hình joulemeter là $1200\text{ J}$.
+
+## Dễ nhầm
+- Quên không ghi lại nhiệt độ ban đầu của nước trước khi bật nguồn điện làm sai lệch kết quả tính toán.
+
+## Tóm tắt
+- Đo năng lượng nhiệt bằng joulemeter giúp em hiểu rõ hơn về sự truyền nhiệt và định luật bảo toàn năng lượng.
+CÂU HỎI
+1. Dụng cụ nào dùng để đo trực tiếp năng lượng nhiệt trong bài thực hành này?
+A. Cân điện tử dùng để xác định chính xác khối lượng của nước.
+B. Joulemeter hiển thị số đo năng lượng nhiệt cung cấp cho hệ thống.
+C. Nhiệt kế y tế dùng để đo thân nhiệt của người làm thí nghiệm.
+D. Bình nhiệt lượng kế giữ cho nhiệt độ nước không bị thoát ra ngoài.
+2. Trước khi bật nguồn điện để nung nóng nước, em cần làm gì với cảm biến nhiệt độ?
+A. Đọc và ghi lại giá trị nhiệt độ ban đầu của nước trong bình.
+B. Rút cảm biến ra ngoài để tránh làm hỏng thiết bị đo số liệu.
+C. Đặt cảm biến ở ngoài không khí để đo nhiệt độ phòng học.
+D. Chỉnh lại thông số kỹ thuật của cảm biến về mức số không.
+3. Đại lượng nào sau đây cần được đo bằng cân điện tử trước khi tiến hành thí nghiệm?
+A. Thể tích của không gian phòng thí nghiệm.
+B. Khối lượng của lượng nước cho vào bình.
+C. Thời gian dòng điện chạy qua điện trở.
+D. Nhiệt độ cao nhất mà nước có thể đạt.
+4. Thiết bị nào kết hợp với joulemeter để theo dõi sự thay đổi nhiệt độ của nước trong bình?
+A. Đồng hồ bấm giây đo thời gian.
+B. Cảm biến nhiệt độ gắn với màn hình.
+C. Thước kẻ dài dùng đo mực nước.
+D. Đèn cồn cung cấp ngọn lửa nhỏ.
+
+### khtn-8-2-lesson-28
+Bài: Khoa học tự nhiên 8 – Sự truyền nhiệt
+## Mục tiêu
+- Nêu được ba hình thức truyền nhiệt là dẫn nhiệt, đối lưu và bức xạ nhiệt.
+- Lấy được ví dụ thực tế về sự truyền nhiệt trong đời sống.
+
+## Kiến thức cần nhớ
+Khi em chạm tay vào một chiếc thìa kim loại cắm trong cốc nước nóng, em thấy tay mình nóng lên, đó là hiện tượng truyền nhiệt từ vật này sang vật khác.
+
+- Sự truyền nhiệt là quá trình dịch chuyển năng lượng nhiệt từ vật có nhiệt độ cao hơn sang vật có nhiệt độ thấp hơn.
+- Dẫn nhiệt là hình thức truyền nhiệt chủ yếu ở chất rắn, trong đó nhiệt năng được truyền từ phần này sang phần khác của vật hoặc giữa các vật tiếp xúc nhau.
+- Đối lưu là hình thức truyền nhiệt bằng các dòng chất lỏng hoặc chất khí chuyển động thành dòng, phổ biến ở chất lỏng và chất khí.
+- Bức xạ nhiệt là hình thức truyền nhiệt bằng các tia nhiệt truyền thẳng qua không gian, có thể diễn ra ngay cả trong chân không.
+
+## Ví dụ
+**Ví dụ 1.** Giải thích vì sao khi bật quạt sưởi ở trong phòng, em đứng ở xa vẫn cảm thấy ấm.
+Bước 1. Xác định hiện tượng tia nhiệt từ bóng đèn của quạt sưởi truyền qua không khí đến cơ thể người mà không cần chất trung gian môi trường truyền nhiệt trực tiếp.
+Bước 2. Kết luận đây là hình thức bức xạ nhiệt.
+
+## Dễ nhầm
+- Nhầm lẫn giữa dẫn nhiệt và đối lưu khi giải thích các hiện tượng truyền nhiệt trong chất lỏng và chất khí.
+
+## Tóm tắt
+- Nhiệt luôn tự truyền từ vật có nhiệt độ cao sang vật có nhiệt độ thấp.
+- Ba hình thức truyền nhiệt chính gồm dẫn nhiệt, đối lưu và bức xạ nhiệt.
+CÂU HỎI
+1. Hình thức truyền nhiệt chủ yếu diễn ra ở chất rắn là gì?
+A. Đối lưu bằng cách chuyển động thành dòng của các lớp chất lỏng.
+B. Bức xạ nhiệt bằng cách phát ra các tia nhiệt đi qua không gian.
+C. Dẫn nhiệt từ phần này sang phần khác hoặc qua tiếp xúc trực tiếp.
+D. Truyền nhiệt qua không gian chân không mà không cần vật chất.
+2. Quá trình truyền nhiệt năng từ Mặt Trời tới Trái Đất diễn ra qua hình thức nào?
+A. Dẫn nhiệt qua lớp không khí mỏng bao quanh Trái Đất.
+B. Bức xạ nhiệt truyền thẳng qua khoảng không gian vũ trụ.
+C. Đối lưu tạo thành các dòng không khí nóng đi lên cao.
+D. Truyền nhiệt trực tiếp bằng sự tiếp xúc giữa các vật.
+3. Đun nước trong một cái ấm bằng kim loại đặt trên bếp lửa, hiện tượng nào sau đây không xảy ra?
+A. Dẫn nhiệt từ ngọn lửa qua đáy ấm kim loại làm nước nóng lên.
+B. Đối lưu tạo ra các dòng nước chuyển động đối lưu trong ấm.
+C. Bức xạ nhiệt từ dây tóc bóng đèn truyền thẳng vào trong nước.
+D. Truyền nhiệt làm cho lớp nước ở đáy ấm nóng lên trước tiên.
+4. Phát biểu nào sau đây là đúng khi nói về chiều truyền nhiệt giữa hai vật?
+A. Nhiệt luôn tự truyền từ vật có nhiệt độ thấp sang vật có nhiệt độ cao hơn.
+B. Nhiệt chỉ truyền từ vật có nhiệt độ cao sang vật có nhiệt độ thấp hơn.
+C. Hai vật có cùng nhiệt độ thì vẫn có sự truyền nhiệt qua lại lẫn nhau.
+D. Chiều truyền nhiệt phụ thuộc vào khối lượng của hai vật tiếp xúc.
+
+### khtn-8-2-lesson-29
+Bài: Khoa học tự nhiên 8 – Sự nở vì nhiệt
+## Mục tiêu
+- Nêu được hiện tượng nở vì nhiệt của chất rắn, chất lỏng và chất khí.
+- Giải thích được một số hiện tượng thực tế đơn giản về sự nở vì nhiệt.
+
+## Kiến thức cần nhớ
+Khi em đun nóng một thanh đồng, em có thấy nó dài ra một chút không? Sự tăng thể tích của vật khi nóng lên gọi là sự nở vì nhiệt. Chất rắn, chất lỏng và chất khí đều nở ra khi nóng lên và co lại khi lạnh đi.
+
+- Chất rắn nở vì nhiệt ít nhất, chất khí nở vì nhiệt nhiều nhất.
+- Các chất khí khác nhau nở vì nhiệt giống nhau.
+- Chất rắn và chất lỏng khác nhau thì nở vì nhiệt khác nhau.
+
+## Ví dụ
+**Ví dụ 1.** Giải thích vì sao các ống dẫn nước bằng kim loại dài thường được đặt có các đoạn uốn cong hình vòng cung ở một số chỗ.
+Bước 1. Nhận biết khi trời nắng nóng, nhiệt độ tăng làm cho ống dẫn nước bằng kim loại nở dài ra.
+Bước 2. Các đoạn uốn cong giúp ống có không gian co giãn an toàn, tránh làm gãy hỏng đường ống.
+
+## Dễ nhầm
+- Nhầm lẫn mức độ nở vì nhiệt giữa các chất. Chất khí nở nhiều nhất, rồi đến chất lỏng, cuối cùng là chất rắn nở ít nhất.
+
+## Tóm tắt
+- Chất rắn, lỏng, khí đều nở ra khi nóng và co lại khi lạnh.
+- Chất khí nở vì nhiệt nhiều hơn chất lỏng và chất rắn.
+CÂU HỎI
+1. Khi nung nóng một khối chất lỏng thì thể tích của khối chất lỏng đó sẽ thay đổi như thế nào?
+A. Thể tích của khối chất lỏng đó sẽ tăng lên do hiện tượng nở vì nhiệt.
+B. Thể tích của khối chất lỏng đó sẽ giảm đi vì các phân tử co lại gần nhau.
+C. Thể tích của khối chất lỏng đó hoàn toàn không thay đổi trong mọi trường hợp.
+D. Thể tích của khối chất lỏng đó lúc đầu tăng nhưng sau đó sẽ giảm mạnh mẽ.
+2. Phát biểu nào sau đây là đúng khi so sánh sự nở vì nhiệt của các chất khác nhau?
+A. Chất rắn nở vì nhiệt nhiều hơn chất lỏng và chất khí trong cùng điều kiện.
+B. Chất khí nở vì nhiệt nhiều hơn chất lỏng và chất rắn khi tăng cùng nhiệt độ.
+C. Chất lỏng nở vì nhiệt nhiều nhất so với chất rắn và cả chất khí xung quanh.
+D. Các chất rắn, lỏng, khí khác nhau đều nở vì nhiệt hoàn toàn giống nhau.
+3. Hiện tượng nào sau đây ứng dụng sự nở vì nhiệt của chất khí trong đời sống hằng ngày?
+A. Quả bóng bàn bị móp thả vào nước nóng có thể phồng tròn trở lại như cũ.
+B. Thanh ray tàu hỏa phải để một khoảng hở nhỏ ở các mối nối giữa hai thanh.
+C. Đổ nước sôi vào cốc thủy tinh dày dễ làm cho cốc thủy tinh bị nứt vỡ.
+D. Nhiệt kế y tế dùng để đo nhiệt độ cơ thể người nở ra khi gặp nhiệt độ cao.
+4. Vì sao người ta không nên đổ nước thật đầy vào ấm khi đun nước trên bếp lửa?
+A. Nước sẽ bay hơi nhanh hơn làm cho lượng nước trong ấm cạn đi rất nhanh.
+B. Nước trong ấm sẽ không thể sôi lên được vì nhiệt lượng bị truyền ra ngoài.
+C. Nước nóng lên sẽ nở ra và tràn qua miệng ấm gây mất an toàn điện nước.
+D. Ấm đun nước bằng kim loại sẽ bị co lại khi gặp nhiệt độ cao từ ngọn lửa.
+
+### khtn-8-2-lesson-30
+Bài: Khoa học tự nhiên 8 – Khái quát về cơ thể người
+## Mục tiêu
+- Nêu được cấu trúc bao quát và các cơ quan chính trong cơ thể người.
+- Kể tên được các hệ cơ quan chính và chức năng khái quát của chúng.
+
+## Kiến thức cần nhớ
+Em thấy cơ thể mình thật kỳ diệu phải không nào, hãy cùng khám phá cấu trúc bên trong nhé. Cơ thể người được cấu tạo từ hàng nghìn tỉ tế bào, tập hợp thành mô, cơ quan, hệ cơ quan và cơ thể hoàn chỉnh. 
+- Cấu trúc cơ thể: Gồm bốn phần chính là đầu, cổ, thân và hai đôi chi. Khoang ngực và khoang bụng ngăn cách nhau bởi cơ hoành.
+- Các hệ cơ quan: Gồm hệ vận động, hệ tiêu hóa, hệ tuần hoàn, hệ hô hấp, hệ bài tiết, hệ thần kinh, hệ nội tiết, hệ sinh dục và da. Mỗi hệ có cơ quan chủ đạo đảm nhận chức năng riêng nhưng phối hợp nhịp nhàng nhờ hệ thần kinh và thể dịch.
+- Chức năng chung: Duy trì sự sống, trao đổi chất với môi trường và thích nghi với điều kiện sống thay đổi.
+
+## Ví dụ
+**Ví dụ 1.** Xác định vị trí của dạ dày trong các khoang cơ thể người.
+Bước 1. Nhớ lại cấu trúc các khoang cơ thể gồm khoang ngực và khoang bụng.
+Bước 2. Xác định dạ dày nằm ở phần trên của khoang bụng, ngay dưới cơ hoành.
+
+**Ví dụ 2.** Kể tên hai hệ cơ quan tham gia trực tiếp vào quá trình trao đổi chất của cơ thể.
+Bước 1. Xác định hệ cơ quan lấy chất dinh dưỡng và khí oxy là hệ tiêu hóa và hệ hô hấp.
+Bước 2. Xác định hệ cơ quan thải chất cặn bã là hệ bài tiết và hệ tuần hoàn.
+
+## Dễ nhầm
+- Nhầm lẫn giữa cơ quan và hệ cơ quan; hệ cơ quan là tập hợp nhiều cơ quan cùng phối hợp thực hiện một chức năng sống.
+
+## Tóm tắt
+- Cơ thể người gồm bốn phần chính: đầu, cổ, thân, chi và chứa các hệ cơ quan.
+- Có nhiều hệ cơ quan phối hợp hoạt động giúp cơ thể tồn tại và phát triển.
+CÂU HỎI
+1. Khoang ngực và khoang bụng của cơ thể người được ngăn cách trực tiếp bởi bộ phận nào?
+A. Xương ức
+B. Cơ hoành
+C. Xương sườn
+D. Cột sống
+2. Hệ cơ quan nào dưới đây chịu trách nhiệm chính trong việc vận chuyển chất dinh dưỡng đến các tế bào?
+A. Hệ hô hấp
+B. Hệ bài tiết
+C. Hệ tuần hoàn
+D. Hệ tiêu hóa
+3. Tập hợp nhiều cơ quan cùng phối hợp hoạt động để thực hiện một chức năng nhất định trong cơ thể được gọi là gì?
+A. Hệ cơ quan
+B. Tế bào
+C. Mô
+D. Cơ thể
+4. Phần nào sau đây không thuộc các phần chính của cơ thể người theo cấu trúc giải phẫu học cơ bản?
+A. Đầu
+B. Cổ
+C. Thân
+D. Cánh
+
+### khtn-8-2-lesson-31
+Bài: Khoa học tự nhiên 8 – Hệ vận động ở người
+## Mục tiêu
+- Nêu được cấu tạo và chức năng của hệ vận động ở người.
+- Trình bày được một số bệnh, tật về hệ vận động và cách phòng tránh.
+
+## Kiến thức cần nhớ
+Hôm nay em tham gia môn thể thao ở trường và tự hỏi vì sao cơ thể mình lại có thể chạy nhảy linh hoạt như vậy. Hệ vận động ở người chính là khung đỡ và là bộ phận giúp cơ thể di chuyển dễ dàng.
+- Hệ vận động bao gồm bộ xương và hệ cơ, phối hợp nhịp nhàng với nhau để thực hiện mọi cử động.
+- Bộ xương được chia thành ba phần chính là xương đầu, xương thân và xương chi, có chức năng tạo khung nâng đỡ, bảo vệ nội quan và là nơi bám của cơ.
+- Khớp xương là điểm nối giữa các xương, gồm khớp động giúp cử động linh hoạt, khớp bán động cử động hạn chế và khớp bất động không cử động được.
+- Hệ cơ gồm cơ vân, cơ trơn và cơ tim, trong đó cơ vân bám vào xương tham gia vào hoạt động co duỗi.
+- Khi cơ co hoặc duỗi, cơ sẽ kéo xương chuyển động tạo nên các động tác của cơ thể.
+- Để hệ vận động khỏe mạnh, em cần rèn luyện thể thao đều đặn, ngồi đúng tư thế và ăn uống đủ chất dinh dưỡng, đặc biệt là bổ sung canxi và vitamin D.
+
+## Ví dụ
+**Ví dụ 1.** Khi em gập cẳng tay lại phía sát bả vai, hiện tượng gì xảy ra với cơ bắp ở cánh tay.
+Bước 1. Cơ nhị đầu ở mặt trước cánh tay co lại ngắn và to ra.
+Bước 2. Cơ tam đầu ở mặt sau cánh tay duỗi ra, kéo theo xương cẳng tay chuyển động về phía trước.
+
+**Ví dụ 2.** Phân loại các khớp xương dựa theo biên độ cử động của chúng trong cơ thể người.
+Bước 1. Xác định vị trí và tính chất của khớp hộp sọ là khớp bất động.
+Bước 2. Xác định các khớp ở chi như khớp gối, khớp khuỷu tay là khớp động, còn khớp giữa các đốt sống là khớp bán động.
+
+## Dễ nhầm
+- Nhầm lẫn giữa chức năng của khớp động và khớp bán động trong việc tạo ra biên độ cử động của cơ thể.
+- Quên mất vai trò phối hợp giữa xương và cơ khi thực hiện một động tác cử động đơn giản hàng ngày.
+
+## Tóm tắt
+- Hệ vận động gồm bộ xương và hệ cơ giúp cơ thể nâng đỡ và di chuyển.
+- Xương kết nối với nhau qua các khớp tạo thành khung vững chắc.
+- Cơ co duỗi làm xương chuyển động theo ý muốn.
+- Cần chăm sóc hệ vận động bằng dinh dưỡng và vận động hợp lý.
+CÂU HỎI
+1. Bộ phận nào sau đây thuộc về phần xương thân của cơ thể người?
+A. Xương sọ và xương mặt
+B. Xương cột sống và lồng ngực
+C. Xương đùi và xương cẳng chân
+D. Xương cánh tay và xương bàn tay
+2. Loại khớp nào dưới đây cho phép các xương cử động linh hoạt nhất ở người?
+A. Khớp động
+B. Khớp bán động
+C. Khớp bất động
+D. Khớp cố định
+3. Khi một cơ ở cánh tay co lại thì hiện tượng trực tiếp xảy ra đối với xương mà nó bám vào là gì?
+A. Xương sẽ dài ra thêm
+B. Xương sẽ bị gãy hoặc nứt
+C. Xương sẽ di chuyển theo cơ
+D. Xương sẽ đứng yên bất động
+4. Biện pháp nào sau đây giúp phòng tránh các bệnh và tật về hệ vận động hiệu quả nhất?
+A. Ngồi học một tư thế lâu ngày
+B. Mang vác vật nặng quá sức mình
+C. Rèn luyện thể lực và ăn uống đủ chất
+D. Hạn chế tối đa việc đi lại hàng ngày
+
+### khtn-8-2-lesson-32
+Bài: Khoa học tự nhiên 8 – Dinh dưỡng và tiêu hoá ở người
+## Mục tiêu
+- Nêu được vai trò của chất dinh dưỡng và quá trình tiêu hoá ở người.
+- Mô tả sơ lược cấu trúc và chức năng của các cơ quan trong ống tiêu hoá.
+
+## Kiến thức cần nhớ
+Em hãy nhớ lại cảm giác đói bụng sau giờ thể dục, lúc đó cơ thể em đang cần năng lượng từ thức ăn đấy. Bài học hôm nay giúp em hiểu thức ăn đi vào cơ thể và được xử lý thế nào để nuôi sống chúng ta.
+
+- Dinh dưỡng là quá trình thu nhận, biến đổi và sử dụng chất dinh dưỡng để duy trì sự sống. Các chất cần thiết gồm carbohydrate, lipid, protein, vitamin, khoáng chất và nước.
+- Tiêu hoá là quá trình biến đổi thức ăn thành các chất dinh dưỡng đơn giản mà cơ thể hấp thụ được qua thành ruột.
+- Ống tiêu hoá ở người đi từ miệng qua thực quản, dạ dày, ruột non, ruột già đến hậu môn, kết hợp với các tuyến tiêu hoá như tuyến nước bọt, gan, tụy.
+- Ruột non là nơi diễn ra phần lớn quá trình tiêu hóa và hấp thụ chất dinh dưỡng vào máu.
+- Để hệ tiêu hoá khoẻ mạnh, em cần ăn uống điều độ, nhai kĩ, không chạy nhảy ngay sau khi ăn và uống đủ nước mỗi ngày.
+
+## Ví dụ
+**Ví dụ 1.** Tính khối lượng protein cần thiết cho một học sinh nặng $40\text{ kg}$, biết nhu cầu trung bình là $1,2\text{ g}$ protein cho mỗi kg thể tích cơ thể trong một ngày.
+Bước 1. Lấy khối lượng cơ thể nhân với định mức protein theo quy đổi $40 \times 1,2 = 48\text{ g}$.
+Bước 2. Kết luận học sinh đó cần khoảng $48\text{ g}$ protein mỗi ngày.
+
+**Ví dụ 2.** Xác định cơ quan chính hấp thụ chất dinh dưỡng trong ống tiêu hoá.
+Bước 1. Nhớ lại chức năng các đoạn ruột và dạ dày trong cơ thể.
+Bước 2. Xác định ruột non có bề mặt hấp thụ rất lớn nhờ các lông ruột nên là nơi hấp thụ chính.
+
+## Dễ nhầm
+- Nhầm lẫn giữa ruột non là nơi hấp thụ chất dinh dưỡng chính với dạ dày chỉ là nơi tiêu hoá một phần protein.
+- Quên mất vai trò hỗ trợ tiêu hoá dịch mật của gan và dịch tụy của tuyến tụy dù chúng không nằm trực tiếp trong ống tiêu hoá.
+
+## Tóm tắt
+- Thức ăn cung cấp chất dinh dưỡng và năng lượng cho cơ thể qua quá trình tiêu hoá.
+- Ống tiêu hoá gồm miệng, thực quản, dạ dày, ruột non, ruột già và hậu môn.
+- Ruột non là cơ quan quan trọng nhất trong việc tiêu hoá và hấp thụ chất dinh dưỡng.
+CÂU HỎI
+1. Cơ quan nào sau đây thuộc ống tiêu hoá ở người?
+A. Gan
+B. Tuyến tụy
+C. Dạ dày
+D. Tuyến nước bọt
+2. Quá trình biến đổi thức ăn thành các chất dinh dưỡng mà cơ thể hấp thụ được gọi là gì?
+A. Tiêu hoá
+B. Hô hấp
+C. Tuần hoàn
+D. Bài tiết
+3. Chất dinh dưỡng chủ yếu được hấp thụ ở cơ quan nào?
+A. Thực quản
+B. Dạ dày
+C. Ruột non
+D. Ruột già
+4. Tuyến tiêu hoá nào sau đây không nằm trong ống tiêu hoá nhưng tiết dịch đổ vào ruột non?
+A. Tuyến vị
+B. Tuyến ruột
+C. Tuyến nước bọt
+D. Tuyến tụy
+
+### khtn-8-2-lesson-33
+Bài: Khoa học tự nhiên 8 – Máu và hệ tuần hoàn của cơ thể người
+## Mục tiêu
+- Nêu được thành phần cấu tạo của máu và chức năng chính của máu trong cơ thể người.
+- Trình bày được cấu tạo và chức năng của hệ tuần hoàn, đường đi của máu qua các vòng tuần hoàn.
+
+## Kiến thức cần nhớ
+Hôm nay em sẽ tìm hiểu về dòng chảy nuôi dưỡng cơ thể, giống như hệ thống giao thông vận chuyển hàng hóa đến mọi nơi. Máu và hệ tuần hoàn đóng vai trò quan trọng trong việc vận chuyển chất dinh dưỡng, khí và chất thải.
+
+- Máu gồm huyết tương (lỏng, chở chất dinh dưỡng và chất thải) và các tế bào máu (hồng cầu vận chuyển khí $O_2$ và $CO_2$, bạch cầu bảo vệ cơ thể, tiểu cầu giúp đông máu).
+- Hệ tuần hoàn gồm tim và hệ thống mạch máu gồm động mạch, mao mạch và tĩnh mạch.
+- Tim có cấu tạo 4 ngăn gồm tâm nhĩ phải, tâm nhĩ trái, tâm thất phải và tâm thất trái.
+- Vòng tuần hoàn nhỏ đưa máu qua phổi để trao đổi khí, còn vòng tuần hoàn lớn đưa máu đi nuôi toàn bộ cơ thể.
+
+## Ví dụ
+**Ví dụ 1.** Xác định vai trò của hồng cầu trong máu người.
+Bước 1. Quan sát chức năng vận chuyển chất khí của các tế bào máu.
+Bước 2. Hồng cầu chứa hemoglobin có khả năng kết hợp với $O_2$ để đưa đến tế bào và nhận $CO_2$ thải ra.
+
+**Ví dụ 2.** Mô tả đường đi của máu trong vòng tuần hoàn lớn.
+Bước 1. Xác định vị trí xuất phát từ tâm thất trái theo động mạch chủ.
+Bước 2. Máu đi nuôi cơ thể, trao đổi chất rồi theo tĩnh mạch chủ trở về tâm nhĩ phải.
+
+## Dễ nhầm
+- Nhầm lẫn giữa chức năng của động mạch và tĩnh mạch về chiều vận chuyển máu so với tim.
+- Quên rằng vòng tuần hoàn nhỏ đi qua phổi để trao đổi khí, còn vòng lớn đi qua các cơ quan.
+
+## Tóm tắt
+- Máu gồm huyết tương và các tế bào máu thực hiện chức năng vận chuyển và bảo vệ.
+- Hệ tuần hoàn gồm tim và mạch máu, vận chuyển máu qua hai vòng tuần hoàn lớn và nhỏ.
+CÂU HỎI
+1. Thành phần nào sau đây thuộc về các tế bào máu?
+A. Huyết tương lỏng
+B. Khí oxygen
+C. Tế bào hồng cầu
+D. Chất dinh dưỡng
+2. Tim người có cấu tạo mấy ngăn để phân chia máu giàu oxygen và nghèo oxygen?
+A. Hai ngăn
+B. Ba ngăn
+C. Bốn ngăn
+D. Năm ngăn
+3. Vòng tuần hoàn lớn trong cơ thể người có chức năng chính là gì?
+A. Đưa máu qua phổi để thực hiện quá trình trao đổi khí
+B. Vận chuyển máu đi nuôi dưỡng toàn bộ các cơ quan
+C. Chỉ bơm máu đi nuôi riêng phần đầu và hai chi trên
+D. Lọc sạch chất thải có trong huyết tương qua thận
+4. Loại mạch máu nào thực hiện chức năng đưa máu từ tim đi đến các cơ quan?
+A. Mao mạch
+B. Tĩnh mạch
+C. Động mạch
+D. Tiểu tĩnh mạch
+
+### khtn-8-2-lesson-34
+Bài: Khoa học tự nhiên 8 – Hệ hô hấp ở người
+## Mục tiêu
+- Nêu được cấu tạo và chức năng của hệ hô hấp ở người.
+- Giải thích được cơ chế thông khí ở phổi và quá trình trao đổi khí.
+
+## Kiến thức cần nhớ
+Em hãy tưởng tượng cơ thể chúng ta giống như một cỗ máy cần cung cấp nhiên liệu liên tục để hoạt động. Hệ hô hấp chính là bộ máy giúp cơ thể lấy không khí từ môi trường để duy trì sự sống.
+
+- Hệ hô hấp gồm hai phần chính là đường dẫn khí và các cơ quan trao đổi khí.
+- Đường dẫn khí gồm mũi, hầu, thanh quản, khí quản và phế quản, có nhiệm vụ dẫn, làm ấm, làm ẩm và lọc sạch không khí trước khi đưa vào phổi.
+- Phổi là cơ quan trao đổi khí chính, bên trong chứa hàng triệu phế nang có màng rất mỏng và hệ thống mao mạch dày đặc.
+- Quá trình trao đổi khí diễn ra theo cơ chế khuếch tán: $O_2$ từ phế nang khuếch tán vào máu, còn $CO_2$ từ máu khuếch tán vào phế nang.
+- Để bảo vệ hệ hô hấp, em cần đeo khẩu trang nơi bụi bẩn, không hút thuốc lá và tập thể dục đều đặn.
+
+## Ví dụ
+**Ví dụ 1.** Xác định cơ quan nằm ở phần trên của đường dẫn khí có chức năng làm ấm và lọc sạch không khí khi em hít vào.
+Bước 1. Nhớ lại cấu tạo đường dẫn khí gồm mũi, hầu, thanh quản, khí quản và phế quản.
+Bước 2. Xác định cơ quan tiếp xúc đầu tiên với không khí bên ngoài là mũi.
+
+**Ví dụ 2.** Khi cơ hoành co và lồng ngực mở rộng, hiện tượng gì sẽ xảy ra ở phổi?
+Bước 1. Xác định đây là thì hít vào trong cơ chế thông khí.
+Bước 2. Khi lồng ngực nở rộng, áp suất trong phổi giảm xuống thấp hơn áp suất không khí bên ngoài, khiến không khí tràn vào phổi.
+
+## Dễ nhầm
+- Nhầm lẫn giữa cơ chế trao đổi khí ở phổi và ở tế bào. Ở phổi diễn ra sự trao đổi khí giữa phế nang và máu, còn ở tế bào diễn ra sự trao đổi khí giữa máu và tế bào cơ quan.
+- Quên vai trò của cơ hoành và các cơ liên sườn trong hoạt động thở ra và hít vào.
+
+## Tóm tắt
+- Hệ hô hấp gồm đường dẫn khí và phổi.
+- Chức năng chính là lấy $O_2$ cung cấp cho tế bào và thải $CO_2$ ra ngoài.
+- Bảo vệ hệ hô hấp giúp cơ thể khỏe mạnh và phòng tránh bệnh tật.
+CÂU HỎI
+1. Bộ phận nào sau đây thuộc đường dẫn khí của hệ hô hấp ở người?
+A. Phế nang
+B. Tâm thất
+C. Phế quản
+D. Dạ dày
+2. Quá trình trao đổi khí ở phổi diễn ra theo cơ chế nào?
+A. Vận chuyển chủ động cần tiêu tốn năng lượng của tế bào
+B. Khuếch tán từ nơi có nồng độ cao đến nơi có nồng độ thấp
+C. Lọc dưới áp suất cao qua màng sinh chất của phế nang
+D. Thẩm thấu qua màng tế bào của các cơ quan hô hấp
+3. Khi thực hiện động tác hít vào bình thường, trạng thái của các cơ hô hấp và lồng ngực như thế nào?
+A. Cơ hoành và cơ liên sườn dãn, lồng ngực thu hẹp lại
+B. Cơ hoành và cơ liên sườn co, lồng ngực mở rộng ra
+C. Cơ hoành co nhưng cơ liên sườn dãn, lồng ngực không đổi
+D. Cơ hoành dãn nhưng cơ liên sườn co, lồng ngực thu nhỏ
+4. Biện pháp nào sau đây giúp bảo vệ hệ hô hấp tránh khỏi các tác nhân gây hại?
+A. Thường xuyên hút thuốc lá điện tử để giảm căng thẳng
+B. Đeo khẩu trang khi đi đến những nơi có nhiều bụi bẩn
+C. Đóng kín cửa phòng ngủ để tránh gió lùa vào ban đêm
+D. Tập thể dục gắng sức trong không gian hẹp và bí gió
+
+### khtn-8-2-lesson-35
+Bài: Khoa học tự nhiên 8 – Hệ bài tiết ở người
+## Mục tiêu
+- Nêu được cấu tạo sơ lược và chức năng của hệ bài tiết nước tiểu.
+- Trình bày được một số bệnh về hệ bài tiết và cách phòng bệnh.
+
+## Kiến thức cần nhớ
+Em có thấy cơ thể mình giống như một nhà máy luôn cần lọc sạch chất cặn bã để khỏe mạnh không. 
+- Chức năng chính của hệ bài tiết nước tiểu là lọc máu, loại bỏ các chất thải độc hại ra khỏi cơ thể qua nước tiểu để duy trì cân bằng môi trường bên trong.
+- Cấu tạo gồm hai quả thận chứa các đơn vị chức năng để lọc máu, hai ống dẫn nước tiểu, bóng đái để chứa nước tiểu và ống đái đưa nước tiểu ra ngoài.
+- Thận là cơ quan quan trọng nhất, giữ lại các chất dinh dưỡng và nước cần thiết, đồng thời thải bỏ ure, axit uric và các chất thừa.
+- Một số bệnh thường gặp là sỏi thận, viêm đường tiết đường tiểu và suy thận.
+- Cách bảo vệ hệ bài tiết là uống đủ nước mỗi ngày, không nhịn tiểu, ăn uống lành mạnh và giữ vệ sinh sạch sẽ.
+
+## Ví dụ
+**Ví dụ 1.** Tính lượng nước tiểu trung bình một người lớn bài tiết ra trong một ngày biết mỗi phút thận lọc tạo ra khoảng $1\text{ ml}$ nước tiểu và tốc độ tạo nước tiểu ban đêm giảm một nửa, giả sử ban ngày có $16$ giờ và ban đêm có $8$ giờ.
+Bước 1. Tính lượng nước tiểu ban ngày: $16 \times 60 \text{ phút} \times 1\text{ ml/phút} = 960\text{ ml}$.
+Bước 2. Tính lượng nước tiểu ban đêm: $8 \times 60 \text{ phút} \times 0,5\text{ ml/phút} = 240\text{ ml}$.
+Bước 3. Tổng lượng nước tiểu trong ngày là $960 + 240 = 1200\text{ ml}$.
+
+**Ví dụ 2.** Xác định cơ quan giữ chức năng lọc máu để tạo nước tiểu trong hệ bài tiết.
+Bước 1. Quan sát sơ đồ cấu tạo hệ bài tiết nước tiểu gồm thận, ống dẫn, bóng đái và ống đái.
+Bước 2. Xác định cơ quan có nhiệm vụ lọc máu và hình thành nước tiểu là thận.
+
+## Dễ nhầm
+- Nhầm lẫn giữa ống dẫn nước tiểu và ống đái.
+- Quên uống đủ nước khiến thận dễ bị sỏi.
+
+## Tóm tắt
+- Hệ bài tiết nước tiểu giúp lọc máu và thải chất độc.
+- Thận là cơ quan quan trọng nhất của hệ bài tiết.
+- Cần uống đủ nước và không nhịn tiểu để bảo vệ thận.
+CÂU HỎI
+1. Cơ quan nào đóng vai trò chính trong việc lọc máu và tạo ra nước tiểu của cơ thể người?
+A. Bóng đái.
+B. Ống đái.
+C. Thận.
+D. Gan.
+2. Bộ phận nào trong hệ bài tiết có chức năng chứa nước tiểu trước khi thải ra ngoài môi trường?
+A. Ống dẫn nước tiểu.
+B. Bóng đái.
+C. Thận.
+D. Ống đái.
+3. Việc làm nào sau đây có hại cho sức khỏe của hệ bài tiết nước tiểu ở người?
+A. Uống đủ nước mỗi ngày.
+B. Không nhịn đi tiểu quá lâu.
+C. Ăn mặn và nhịn tiểu thường xuyên.
+D. Giữ gìn vệ sinh cơ thể sạch sẽ.
+4. Đâu là tên một bệnh lý phổ biến liên quan đến hệ bài tiết nước tiểu ở người?
+A. Bệnh tiểu đường.
+B. Bệnh sỏi thận.
+C. Bệnh huyết áp cao.
+D. Bệnh loãng xương.
+
+### khtn-8-2-lesson-36
+Bài: Khoa học tự nhiên 8 – Điều hoà môi trường trong của cơ thể người
+## Mục tiêu
+- Nêu được khái niệm môi trường trong của cơ thể người.
+- Hiểu được vai trò của thận và các cơ quan trong việc duy trì ổn định môi trường trong.
+
+## Kiến thức cần nhớ
+Em thấy khi trời nóng cơ thể tiết mồ hôi, còn khi uống nhiều nước thì đi tiểu nhiều, đó là cách cơ thể tự cân bằng. Môi trường trong của cơ thể gồm máu, nước mô và bạch huyết. Sự ổn định của môi trường trong gọi là cân bằng nội môi. Thận đóng vai trò quan trọng nhất trong việc duy trì cân bằng áp suất thẩm thấu và nồng độ các chất trong máu. Khi lượng nước hoặc muối kho chất trong máu thay đổi, hệ thần kinh và hệ nội tiết sẽ gửi tín hiệu để thận điều chỉnh lượng nước tiểu bài tiết ra ngoài. Qua đó, cơ thể duy trì được pH, nhiệt độ và các chỉ số sinh lý luôn ở mức ổn định để các tế bào hoạt động bình thường.
+
+## Ví dụ
+**Ví dụ 1.** Khi cơ thể mất nhiều mồ hôi do vận động mạnh, thận sẽ làm gì để duy trì cân bằng nước?
+Bước 1. Nhận tín hiệu từ hệ thần kinh về việc lượng nước trong máu giảm và áp suất thẩm thấu tăng.
+Bước 2. Thận tăng cường tái hấp thu nước trả về máu và làm giảm lượng nước tiểu tạo ra, giúp cơ thể giữ nước.
+
+## Dễ nhầm
+- Nhầm lẫn giữa môi trường trong là bên trong các tế bào với môi trường trong là không gian bao quanh tế bào gồm máu, nước mô và bạch huyết.
+
+## Tóm tắt
+- Môi trường trong gồm máu, nước mô và bạch huyết.
+- Thận giữ vai trò chủ chốt trong việc điều hoà môi trường trong.
+CÂU HỎI
+1. Môi trường trong của cơ thể người bao gồm những thành phần nào?
+A. Máu, nước mô và bạch huyết.
+B. Tế bào, dịch tế bào và huyết tương.
+C. Nước tiểu, mồ hôi và dịch tiêu hoá.
+D. Hồng cầu, tiểu cầu và dịch não tủy.
+2. Bộ phận nào đóng vai trò quan trọng hàng đầu trong việc duy trì ổn định môi trường trong của cơ thể?
+A. Gan.
+B. Thận.
+C. Phổi.
+D. Dạ dày.
+3. Hiện tượng nào sau đây thể hiện cơ chế điều hoà môi trường trong khi trời lạnh?
+A. Tuyến mồ hôi hoạt động tối đa để làm mát.
+B. Mạch máu dưới da dãn rộng để thoát nhiệt.
+C. Cơ co rút liên tục tạo ra phản ứng run để sinh nhiệt.
+D. Tim đập chậm lại để giảm lượng máu tuần hoàn.
+4. Yếu tố nào sau đây không thuộc về việc duy trì cân bằng nội môi của cơ thể người?
+A. Duy trì ổn định nồng độ đường glucose trong máu.
+B. Giữ cho độ pH của máu luôn ở mức ổn định khoảng $7,35$ đến $7,45$.
+C. Duy trì thân nhiệt ổn định ở mức khoảng $37^\circ\text{C}$.
+D. Thay đổi liên tục nồng độ các chất theo môi trường bên ngoài.
+
+### khtn-8-2-lesson-37
+Bài: Khoa học tự nhiên 8 – Hệ thần kinh và các giác quan ở người
+## Mục tiêu
+- Nêu được cấu tạo và chức năng cơ bản của hệ thần kinh cùng các giác quan ở người.
+- Giải thích được vai trò điều khiển, điều hòa hoạt động của hệ thần kinh và cách bảo vệ sức khỏe hệ thần kinh, các giác quan.
+
+## Kiến thức cần nhớ
+Em có bao giờ tự hỏi vì sao tay ta rụt lại ngay khi chạm vào vật nóng không. Đó là nhờ hệ thần kinh và các giác quan giúp cơ thể nhận biết và phản ứng rất nhanh với thế giới xung quanh.
+- Hệ thần kinh gồm trung ương thần kinh là não bộ và tủy sống, cùng với các dây thần kinh và hạch thần kinh dẫn truyền tín hiệu.
+- Cấu trúc cơ bản của hệ thần kinh là tế bào thần kinh, hay còn gọi là nơron, có chức năng tiếp nhận và truyền xung thần kinh.
+- Các giác quan như thị giác ở mắt và thính giác ở tai giúp ta thu nhận kích thích từ ánh sáng và âm thanh để truyền về não xử lý.
+- Phản xạ là phản ứng của cơ thể trả lời các kích thích từ môi trường thông qua hệ thần kinh, thực hiện qua cung phản xạ gồm bộ phận tiếp nhận, đường truyền vào, trung ương thần kinh, đường truyền ra và bộ phận phản ứng.
+- Để bảo vệ hệ thần kinh và các giác quan, em cần ngủ đủ giấc, tránh xa chất kích thích, giữ vệ sinh mắt và tai, không nghe nhạc quá lớn.
+
+## Ví dụ
+**Ví dụ 1.** Em hãy xác định các thành phần của một cung phản xạ khi chân bước phải vật nhọn và rụt lại.
+Bước 1. Xác định bộ phận tiếp nhận kích thích là các thụ thể cảm giác ở da bàn chân.
+Bước 2. Xung thần kinh theo đường truyền vào đến tủy sống là trung ương thần kinh xử lý thông tin.
+Bước 3. Tủy sống phát tín hiệu theo đường truyền ra đến cơ chân là bộ phận phản ứng để co cơ lại.
+
+## Dễ nhầm
+- Nhầm lẫn giữa não bộ là trung ương thần kinh với dây thần kinh chỉ làm nhiệm vụ dẫn truyền tín hiệu.
+- Quên rằng cung phản xạ bắt buộc phải có đủ năm thành phần mới thực hiện được một phản ứng hoàn chỉnh.
+
+## Tóm tắt
+- Hệ thần kinh cấu tạo từ nơron, gồm trung ương thần kinh và các dây thần kinh giúp điều khiển mọi hoạt động của cơ thể.
+- Các giác quan giúp con người cảm nhận môi trường thông qua mắt, tai và các cơ quan thụ cảm khác.
+- Cung phản xạ là con đường truyền tín hiệu từ kích thích đến khi cơ thể đưa ra phản ứng đáp trả.
+CÂU HỎI
+1. Đâu là các cơ quan thuộc trung ương thần kinh trong cơ thể người?
+A. Não bộ và tủy sống.
+B. Não bộ và dây thần kinh.
+C. Tủy sống và hạch thần kinh.
+D. Dây thần kinh và hạch thần kinh.
+2. Đâu là thành phần không nằm trong một cung phản xạ cơ bản?
+A. Đường truyền vào.
+B. Cơ quan thụ cảm.
+C. Hạch bạch huyết.
+D. Bộ phận phản ứng.
+3. Tế bào nào là đơn vị cấu tạo và chức năng cơ bản của hệ thần kinh?
+A. Tế bào cơ.
+B. Tế bào thần kinh.
+C. Tế bào biểu bì.
+D. Tế bào hồng cầu.
+4. Biện pháp nào dưới đây giúp bảo vệ hệ thần kinh và nâng cao hiệu quả học tập?
+A. Thức khuya để học tập liên tục không nghỉ ngơi.
+B. Ngủ đủ giấc và giữ tinh thần thoải mái, vui vẻ.
+C. Sử dụng nhiều đồ uống chứa chất kích thích mạnh.
+D. Tiếp xúc với âm thanh cường độ cao trong thời gian dài.
+
+### khtn-8-2-lesson-38
+Bài: Khoa học tự nhiên 8 – Hệ nội tiết ở người
+## Mục tiêu
+- Nêu được tên và vị trí của các tuyến nội tiết chính trong cơ thể người.
+- Trình bày được chức năng chính của hormone do các tuyến nội tiết tiết ra.
+
+## Kiến thức cần nhớ
+Em có bao giờ tự hỏi vì sao chiều cao của chúng ta tăng lên mỗi ngày và cơ thể lớn lên không. Đó là nhờ các tuyến nội tiết trong cơ thể âm thầm làm việc. Hệ nội tiết gồm các tuyến không có ống dẫn, sản xuất ra các chất hóa học gọi là hormone rồi tiết thẳng vào máu để đến cơ quan đích. Tuyến yên nằm ở nền não, tiết hormone kích thích sự tăng trưởng và điều hòa hoạt động của các tuyến khác. Tuyến giáp nằm trước khí quản, tiết hormone thyroxine giúp điều hòa quá trình trao đổi chất. Tuyến tụy vừa tiết dịch tiêu hóa vừa tiết insulin giúp điều hòa lượng đường trong máu. Tuyến trên thận nằm phía trên thận, tiết adrenaline giúp cơ thể ứng phó khi sợ hãi hoặc căng thẳng. Các hormone này dù với lượng rất nhỏ nhưng giữ vai trò quyết định giúp cơ thể phát triển cân đối, ổn định các hoạt động sinh lý và duy trì môi trường bên trong luôn ổn định.
+
+## Ví dụ
+**Ví dụ 1.** Xác định vai trò của tuyến tụy trong việc điều hòa lượng đường $Glucose$ ở trong máu người.
+Bước 1. Tuyến tụy tiết ra hormone $Insulin$ khi lượng đường trong máu tăng cao sau bữa ăn.
+Bước 2. Hormone $Insulin$ thúc đẩy các tế bào hấp thụ $Glucose$ từ máu, giúp đưa nồng độ đường trở về mức ổn định bình thường.
+
+## Dễ nhầm
+- Nhầm lẫn giữa tuyến có ống dẫn là tuyến ngoại tiết và tuyến không có ống dẫn là tuyến nội tiết.
+- Nhầm lẫn chức năng điều hòa lượng đường trong máu của hormone $Insulin$ do tuyến tụy tiết ra.
+
+## Tóm tắt
+- Hệ nội tiết gồm các tuyến không ống dẫn tiết hormone trực tiếp vào máu.
+- Hormone vận chuyển theo đường máu để điều hòa hoạt động của các cơ quan đích.
+- Các tuyến chính gồm tuyến yên, tuyến giáp, tuyến tụy và tuyến trên thận.
+CÂU HỎI
+1. Tuyến nào sau đây đóng vai trò tiết hormone $Insulin$ giúp điều hòa lượng đường ở trong máu?
+A. Tuyến yên
+B. Tuyến giáp
+C. Tuyến tụy
+D. Tuyến trên thận
+2. Bộ phận nào trong cơ thể người có vị trí nằm ở nền não và được xem là tuyến đạo diễn hoạt động của nhiều tuyến khác?
+A. Tuyến giáp
+B. Tuyến yên
+C. Tuyến tụy
+D. Tuyến trên thận
+3. Khi một người gặp tình trạng sợ hãi hoặc chạy trốn nguy hiểm, tuyến nội tiết nào sau đây sẽ tiết hormone $Adrenaline$ để tăng nhịp tim và nhịp thở?
+A. Tuyến trên thận
+B. Tuyến tụy
+C. Tuyến yên
+D. Tuyến giáp
+4. Loại hormone nào sau đây do tuyến giáp tiết ra đóng vai trò quan trọng trong việc điều hòa quá trình trao đổi chất và năng lượng của cơ thể?
+A. $Insulin$
+B. $Thyroxine$
+C. $Adrenaline$
+D. $Glucagon$
+
+### khtn-8-2-lesson-39
+Bài: Khoa học tự nhiên 8 – Da và điều hoà thân nhiệt ở người
+## Mục tiêu
+- Nêu được cấu tạo sơ lược và các chức năng của da người.
+- Giải thích được cơ chế điều hòa thân nhiệt và cách phòng bệnh về da.
+
+## Kiến thức cần nhớ
+Em hãy tưởng tượng da giống như một lớp áo giáp vừa mềm mại vừa thông minh che chở toàn bộ cơ thể.
+- Cấu tạo của da: Gồm ba lớp chính là lớp biểu bì, lớp bì và lớp mỡ dưới da. Bên trong da có các thụ quan, tuyến mồ hôi, tuyến nhờn và lông.
+- Chức năng của da: Bảo vệ cơ thể khỏi tác nhân có hại, bài tiết chất thải, tiếp nhận cảm giác và quan trọng nhất là tham gia điều hòa thân nhiệt.
+- Điều hòa thân nhiệt: Khi trời nóng, mạch máu ở da giãn ra, tuyến mồ hoả tiết mồ hôi để tỏa nhiệt. Khi trời lạnh, mạch máu co lại, cơ chân lông co để giảm thoát nhiệt.
+
+## Ví dụ
+**Ví dụ 1.** Khi tập thể dục vào một ngày hè oi bức, cơ thể em sẽ tiết ra rất nhiều mồ hôi. Em hãy giải thích hiện tượng này.
+Bước 1. Xác định đây là phản ứng điều hòa thân nhiệt của cơ thể khi nhiệt độ môi trường và vận động cao.
+Bước 2. Tuyến mồ hôi dưới da tăng cường tiết nước lên bề mặt da, quá trình bay hơi mồ hôi sẽ lấy đi nhiệt lượng của cơ thể, giúp làm mát và giữ ổn định thân nhiệt ở mức $37^\circ\text{C}$.
+
+## Dễ nhầm
+- Nhầm lẫn giữa lớp biểu bì nằm ở ngoài cùng có chức năng bảo vệ với lớp bì chứa nhiều dây thần kinh và mạch máu ở phía dưới.
+
+## Tóm tắt
+- Da gồm ba lớp và đóng vai trò như lá chắn bảo vệ cơ thể.
+- Da đóng vai trò chủ đạo trong việc duy trì thân nhiệt ổn định.
+CÂU HỎI
+1. Lớp nào của da chứa các tuyến mồ hôi và thụ quan cảm giác?
+A. Lớp mỡ dưới da
+B. Lớp biểu bì
+C. Lớp bì
+D. Lớp sừng
+2. Bộ phận nào đóng vai trò chủ đạo trong việc điều hòa thân nhiệt của cơ thể người?
+A. Da
+B. Dạ dày
+C. Phổi
+D. Tim
+3. Khi trời lạnh, phản ứng nào sau đây của da giúp cơ thể giảm thoát nhiệt?
+A. Tuyến mồ hôi tiết ra nhiều nước hơn để làm ấm bề mặt da
+B. Mạch máu dưới da giãn nở tối đa để tăng cường tỏa nhiệt
+C. Cơ chân lông co lại làm nổi da gà và mạch máu dưới da co lại
+D. Lớp mỡ dưới da ngừng hoạt động để sinh ra năng lượng mới
+4. Biện pháp nào sau đây giúp em bảo vệ và chăm sóc da đúng cách?
+A. Rửa mặt bằng nước nóng nhiều lần trong ngày để diệt khuẩn
+B. Giữ gìn da sạch sẽ, tránh để da bị xây xát hoặc bỏng nắng
+C. Nặn mụn thường xuyên bằng tay không để nhanh khỏi bệnh
+D. Dùng mỹ phẩm không rõ nguồn gốc để làm trắng da nhanh
+
+### khtn-8-2-lesson-40
+Bài: Khoa học tự nhiên 8 – Sinh sản ở người
+## Mục tiêu
+- Nêu được chức năng của cơ quan sinh dục nam và cơ quan sinh dục nữ trong cơ thể người.
+- Trình bày được khái niệm thụ tinh, thụ thai và sự phát triển của thai nhi.
+
+## Kiến thức cần nhớ
+Em hãy tưởng tượng cơ thể con người chúng ta được tạo ra từ sự kết hợp kỳ diệu giữa hai tế bào sinh dục của bố và mẹ. Cơ quan sinh dục nam có nhiệm vụ sản xuất tinh trùng là tế bào sinh dục đực. Cơ quan sinh dục nữ có nhiệm vụ sản xuất trứng là tế bào sinh dục cái. Quá trình thụ tinh xảy ra khi một tinh trùng kết hợp với một trứng tạo thành hợp tử ở vòi dẫn trứng. Sau đó, hợp tử di chuyển vào tử cung để làm tổ và phát triển thành thai nhi gọi là quá trình thụ thai. Trong suốt chín tháng mười ngày mang thai, người mẹ cung cấp chất dinh dưỡng và oxy cho thai nhi qua nhau thai. Khi đủ tháng, cơ thể em bé hoàn thiện và được sinh ra ngoài qua đường âm đạo hoặc phẫu thuật.
+
+## Ví dụ
+**Ví dụ 1.** Xác định nơi diễn ra quá trình thụ tinh trong cơ thể người.
+Bước 1. Nhớ lại kiến thức về hệ sinh dục nữ và quá trình sinh sản.
+Bước 2. Xác định vị trí gặp nhau của tinh trùng và trứng là ở vòi dẫn trứng.
+
+## Dễ nhầm
+- Nhầm lẫn giữa khái niệm thụ tinh là sự kết hợp giữa trứng và tinh trùng với thụ thai là quá trình hợp tử làm tổ trong tử cung.
+
+## Tóm tắt
+- Cơ quan sinh dục nam tạo tinh trùng, cơ quan sinh dục nữ tạo trứng.
+- Thụ tinh là trứng kết hợp với tinh trùng tạo thành hợp tử.
+- Thụ thai là hợp tử làm tổ ở tử cung và phát triển thành thai nhi.
+CÂU HỎI
+1. Quá trình thụ tinh ở người thường diễn ra tại cơ quan nào sau đây?
+A. Buồng trứng của cơ thể nữ.
+B. Vòi dẫn trứng của cơ thể nữ.
+C. Tử cung trong cơ thể người mẹ.
+D. Âm đạo của hệ sinh dục nữ.
+2. Bộ phận nào là nơi sản xuất ra tế bào sinh dục đực trong cơ thể nam giới?
+A. Ống dẫn tinh.
+B. Tuyến tiền liệt.
+C. Tinh hoàn.
+D. Dương vật.
+3. Sự kiện nào đánh dấu mốc hợp tử bắt đầu làm tổ và phát triển thành thai nhi?
+A. Thụ tinh.
+B. Thụ thai.
+C. Sinh con.
+D. Rụng trứng.
+4. Thai nhi nhận chất dinh dưỡng và oxy trực tiếp từ cơ thể mẹ thông qua bộ phận nào?
+A. Nước ối.
+B. Dây rốn và nhau thai.
+C. Vách tử cung.
+D. Thành vòi trứng.
+
+### khtn-8-2-lesson-41
+Bài: Khoa học tự nhiên 8 – Môi trường và các nhân tố sinh thái
+## Mục tiêu
+- Nêu được khái niệm môi trường sống và các nhân tố sinh thái của sinh vật.
+- Phân biệt được các nhân tố sinh thái vô sinh và hữu sinh.
+
+## Kiến thức cần nhớ
+Em hãy quan sát một con cá chép sống trong ao, nơi đó cung cấp nước, thức ăn và không khí để nó sinh trưởng. 
+- Môi trường sống là không gian quanh sinh vật, gồm tất cả các yếu tố tác động trực tiếp hoặc gián tiếp lên sự sống của chúng.
+- Có bốn loại môi trường phổ biến là môi trường nước, môi trường trên cạn, môi trường trong đất và môi trường sinh vật.
+- Nhân tố sinh thái là các yếu tố của môi trường có ảnh hưởng tới đời sống sinh vật.
+- Nhân tố vô sinh gồm các yếu tố không sống như ánh sáng, nhiệt độ, độ ẩm, đất và nước.
+- Nhân tố hữu sinh gồm thế giới hữu cơ xung quanh, trong đó con người giữ vai trò đặc biệt, cùng với động vật và thực vật tác động lẫn nhau.
+
+## Ví dụ
+**Ví dụ 1.** Xác định nhân tố vô sinh trong hệ sinh thái ao hồ.
+Bước 1. Phân tích các thành phần có trong ao hồ gồm nước, nhiệt độ ánh sáng, cá, rong rêu và vi khuẩn.
+Bước 2. Lọc ra các yếu tố không có sự sống, kết quả là nhiệt độ, ánh sáng và nước thuộc nhóm nhân tố vô sinh.
+
+## Dễ nhầm
+- Nhầm lẫn giữa môi trường sống của kí sinh trùng trong cơ thể vật chủ là môi trường sinh vật chứ không phải môi trường trong đất.
+
+## Tóm tắt
+- Môi trường sống bao gồm bốn loại chính là nước, trên cạn, trong đất và sinh vật.
+- Nhân tố sinh thái chia thành hai nhóm là nhân tố vô sinh và nhân tố hữu sinh.
+CÂU HỎI
+1. Nhóm nào sau đây gồm toàn các nhân tố vô sinh tác động lên cây trồng?
+A. Nhiệt độ, độ ẩm không khí, cường độ ánh sáng và hàm lượng khoáng trong đất.
+B. Vi khuẩn gây bệnh, sâu ăn lá, cỏ dại xung quanh và lượng mưa hằng năm.
+C. Con người chặt cây, gia súc dẫm đạp, giun đất làm tơi xốp và nhiệt độ.
+D. Nấm mốc, côn trùng thụ phấn, độ ẩm đất và độ pH của nguồn nước tư tiêu.
+2. Cây lúa nước phát triển tốt trên đồng ruộng thuộc loại môi trường nào sau đây?
+A. Môi trường trong đất vì rễ cây luôn cắm sâu xuống lớp bùn đất.
+B. Môi trường nước vì ruộng lúa luôn ngập nước trong mùa vụ.
+C. Môi trường trên cạn vì thân và lá cây mọc vươn lên trong không khí.
+D. Môi trường sinh vật vì cây lúa sống chung với nhiều loài sinh vật khác.
+3. Phát biểu nào sau đây đúng khi nói về nhân tố sinh thái hữu sinh?
+A. Chỉ bao gồm các loài động vật ăn thịt sống trong cùng một khu vực rừng.
+B. Gồm toàn bộ các yếu tố không có sự sống tác động trực tiếp lên sinh vật.
+C. Gồm con người, động vật, thực vật và vi sinh vật tác động đến sinh vật.
+D. Chỉ tính riêng các loài thực vật có khả năng quang hợp tạo ra chất hữu cơ.
+4. Yếu tố nào sau đây không thuộc nhóm nhân tố sinh thái vô sinh của tự nhiên?
+A. Lượng mưa trung bình năm tại khu vực nghiên cứu sinh thái.
+B. Độ dốc của sườn đồi nơi các loài thực vật đang sinh trưởng.
+C. Thành phần loài động vật ăn thịt đứng đầu chuỗi thức ăn.
+D. Nồng độ khí ôxy hòa tan trong các tầng nước của hồ tự nhiên.
+
+### khtn-8-2-lesson-42
+Bài: Khoa học tự nhiên 8 – Quần thể sinh vật
+## Mục tiêu
+- Nêu được khái niệm quần thể sinh vật và lấy ví dụ minh họa thực tế.
+- Nhận biết các đặc trưng cơ bản của quần thể sinh vật như mật độ và tỉ lệ giới tính.
+
+## Kiến thức cần nhớ
+Em hãy quan sát một rừng cây thông đang cùng sinh sống trên một ngọn đồi. Quần thể sinh vật là tập hợp các cá thể cùng loài, cùng sinh sống trong một không gian nhất định, ở một thời điểm nhất định và có khả năng sinh sản tạo ra thế hệ mới. 
+
+- Các cá thể trong quần thể phải cùng một loài sinh vật, ví dụ như đàn cá chép trong hồ nước hoặc rừng cây tràm.
+- Mật độ quần thể là số lượng cá thể trên một đơn vị diện tích hoặc thể tích, ví dụ như số con chim trên một hecta rừng.
+- Tỉ lệ giới tính là tỉ lệ giữa số lượng cá thể đực và cái, ảnh hưởng lớn tới khả năng sinh sản của loài.
+- Nhóm tuổi của quần thể gồm tuổi trước sinh sản, tuổi sinh sản và tuổi sau sinh sản, quyết định mức độ sinh sản của quần thể.
+- Sự tăng trưởng của quần thể là mức độ tăng số lượng cá thể theo thời gian tùy thuộc vào nguồn sống và điều kiện môi trường.
+
+## Ví dụ
+**Ví dụ 1.** Xác định đâu là một quần thể sinh vật trong tự nhiên.
+Bước 1. Xét các tập hợp sinh vật gồm: đàn ong mật làm tổ trong một khu vườn, tập hợp các loài cá ở một khúc sông, các con chim trên một cái cây.
+Bước 2. Chỉ có đàn ong mật là tập hợp các cá thể cùng loài, cùng sống ở một khu vườn và giao phối với nhau, nên đó là quần thể sinh vật.
+
+## Dễ nhầm
+- Nhầm lẫn giữa quần thể sinh vật với quần xã sinh vật vì quần thể chỉ gồm một loài còn quần xã gồm nhiều loài khác nhau.
+
+## Tóm tắt
+- Quần thể sinh vật là tập hợp cá thể cùng loài, cùng không gian và thời gian.
+- Các đặc trưng cơ bản gồm mật độ, tỉ lệ giới tính, nhóm tuổi và sự tăng trưởng.
+CÂU HỎI
+1. Tập hợp nào sau đây được coi là một quần thể sinh vật?
+A. Các con vi khuẩn sống trong dạ dày của một con bò.
+B. Rừng cây thông nhựa cùng sống trên một sườn đồi.
+C. Tất cả các loài cá và tôm sống trong một cái hồ lớn.
+D. Các con chim và côn trùng trên một cánh đồng lúa.
+2. Đặc trưng nào sau đây không phải là đặc trưng cơ bản của quần thể sinh vật?
+A. Mật độ cá thể trong không gian sống.
+B. Tỉ lệ cá thể đực và cái của loài.
+C. Thành phần loài sinh sống trong khu vực.
+D. Các nhóm tuổi sinh học của quần thể.
+3. Mật độ của quần thể sinh vật được tính bằng cách nào?
+A. Số lượng cá thể trên một đơn vị diện tích hoặc thể tích.
+B. Tổng số lượng các loài sinh vật có trong khu vực sống.
+C. Khối lượng trung bình của tất cả cá thể trong quần thể.
+D. Tỉ lệ phần trăm giữa cá thể non và cá thể trưởng thành.
+4. Nhóm tuổi nào đóng vai trò quyết định chủ yếu đến mức độ sinh sản của quần thể?
+A. Nhóm tuổi trước sinh sản.
+B. Nhóm tuổi đang sinh sản.
+C. Nhóm tuổi sau sinh sản.
+D. Nhóm tuổi già và yếu.
