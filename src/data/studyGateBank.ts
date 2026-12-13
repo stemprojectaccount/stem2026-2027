@@ -16,7 +16,7 @@ export interface GateQuestion {
 export const GATE_SUBJECTS = [
   { id: "toan", label: "Toán", emoji: "📐" },
   { id: "ngu-van", label: "Ngữ văn", emoji: "📖" },
-  { id: "tieng-anh", label: "Tiếng Anh", emoji: "🇬🇧" },
+  { id: "tieng-anh", label: "Tiếng Anh", emoji: "🔤" },
   { id: "khtn", label: "Khoa học tự nhiên", emoji: "🔬" },
   { id: "lich-su-dia-ly", label: "Lịch sử và Địa lí", emoji: "🌏" },
   { id: "tin-hoc", label: "Tin học", emoji: "💻" },

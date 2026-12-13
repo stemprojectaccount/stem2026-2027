@@ -140,7 +140,7 @@ export const SUBJECT_DEFINITIONS: SubjectItem[] = [
     id: "english",
     name: "Tiếng Anh",
     shortName: "Tiếng Anh",
-    icon: "🇬🇧",
+    icon: "🔤",
     accentColor: "emerald",
     borderActive: "border-emerald-500",
     bgActive: "bg-emerald-600 text-white shadow-sm",
@@ -369,7 +369,7 @@ export function detectLessonContentType(lesson: Lesson): {
  * Renders subject icon cleanly without broken Windows flag glyphs ("GB")
  */
 export function renderSubjectBadgeIcon(sub: { id: string; icon: string }): string {
-  if (sub.id === "english" || sub.icon === "🇬🇧") return "EN";
+  if (sub.id === "english" || sub.icon === "🔤") return "EN";
   if (sub.id === "all") return "ALL";
   if (sub.id === "math") return "∑";
   if (sub.id === "literature") return "VĂN";

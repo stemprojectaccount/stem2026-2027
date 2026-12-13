@@ -182,7 +182,7 @@ export default function PKArena({ progress, selectedAvatarIdx, updateProgress, t
       { id: "lichsu", name: "Lịch Sử", subject: "Lịch Sử", icon: "📜" },
       { id: "dialy", name: "Địa Lý", subject: "Địa Lý", icon: "🌍" },
       { id: "khoahoc", name: "Khoa Học", subject: "Khoa Học", icon: "🧪" },
-      { id: "tienganh", name: "Tiếng Anh", subject: "Tiếng Anh", icon: "🇬🇧" },
+      { id: "tienganh", name: "Tiếng Anh", subject: "Tiếng Anh", icon: "🔤" },
     ];
 
     if (!lessons || lessons.length === 0) {
@@ -212,9 +212,9 @@ export default function PKArena({ progress, selectedAvatarIdx, updateProgress, t
         subject = "Địa Lý";
       } else if (lowerBook.includes("văn") || lowerTitle.includes("văn") || lowerTopic.includes("văn") || lowerTitle.includes("chữ")) {
         icon = "✍️";
-        subject = "Tiếng Anh";
+        subject = "Ngữ Văn";
       } else if (lowerBook.includes("anh") || lowerTitle.includes("anh") || lowerTopic.includes("anh")) {
-        icon = "🇬🇧";
+        icon = "🔤";
         subject = "Tiếng Anh";
       } else if (lowerBook.includes("khoa") || lowerTitle.includes("khoa") || lowerTopic.includes("khoa") || lowerTitle.includes("nước") || lowerTopic.includes("nước") || lowerTitle.includes("sinh")) {
         icon = "🧪";
@@ -1069,7 +1069,7 @@ export default function PKArena({ progress, selectedAvatarIdx, updateProgress, t
 
   // Clean display helper for category icon (avoids broken "GB" flag glyph on Windows while keeping data intact)
   const renderCategoryBadge = (cat: { icon: string; subject: string }) => {
-    if (cat.icon === "🇬🇧") return "EN";
+    if (cat.icon === "🔤") return "EN";
     return cat.icon;
   };
 
