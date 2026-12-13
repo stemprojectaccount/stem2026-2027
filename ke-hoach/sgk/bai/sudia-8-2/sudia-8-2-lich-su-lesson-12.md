@@ -3,6 +3,16 @@ id: sudia-8-2-lich-su-lesson-12
 title: Chiến tranh thế giới thứ nhất (1914 – 1918) và Cách mạng tháng Mười Nga năm 1917
 timanh: World War I trench; Winter Palace Petrograd
 images:
+  - British Army on the Western Front, 1914-1918. Q527.jpg | Binh sĩ trong chiến hào mặt trận Tây
+  - Dressing wounded in trench during the battle of Courcelette. Sept. 15, 1916.jpg | Băng bó thương binh ngay trong chiến hào
+  - French troops manning a bomb thrower in the trench in front of La Ville-aux-Bois, 8 February 1918. (IWM Q 70053).jpg | Lính Pháp chiến đấu dưới giao thông hào
+  - Mealtime in the front line trench, within 250 yards of the enemy, La Synge Farm, France (21697693871).jpg | Binh sĩ nghỉ ăn uống trong chiến hào
+  - LIFE IN THE TRENCHES - DPLA - 63848cc06500134d9e01d56575989802.jpg | Sinh hoạt của binh lính dưới chiến hào
+  - Soldiers at the Hermitage Museum.jpg | Binh sĩ trước Cung điện Mùa Đông Nga
+  - Зимний дв.jpg | Mặt tiền Cung điện Mùa Đông ở Petrograd
+  - Цвет Зимнего дворца.JPG | Kiến trúc Cung điện Mùa Đông quảng trường
+  - Spb 06-2012 Winter Palace from Isaac Cathedral.jpg | Toàn cảnh Cung điện Mùa Đông trên cao
+  - Saint Petersburg, Russia (38712887830).jpg | Quảng trường rộng trước Cung điện Mùa Đông
 videos:
   - EFemcNKz2TM | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---

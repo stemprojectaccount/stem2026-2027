@@ -3,6 +3,15 @@ id: sudia-8-2-lich-su-lesson-15
 title: Ấn Độ và Đông Nam Á từ nửa sau thế kỉ XIX đến đầu thế kỉ XX
 timanh: Indian Rebellion 1857; King Chulalongkorn
 images:
+  - Depiction of the Battle of Saragarhi of the Tirah Campaign, fought on 12 September 1897.jpg | Tranh vẽ trận chiến ở Ấn Độ năm 1897
+  - Delhi Durbar 1911 Jharokhan Darshan.jpg | Cảnh nghi lễ hoàng gia tại Delhi năm 1911
+  - British-raj-coins.jpg | Tiền xu lưu hành ở Ấn Độ thuộc Anh
+  - FAMOUS MONUMENT OF KOLKATA - VICTORIA MEMORIAL.jpg | Công trình kiến trúc Victoria Memorial tại Kolkata
+  - (2019) วัดเบญจมบพิตรดุสิตวนารามราชวรวิหาร เขตดุสิต กรุงเทพมหานคร.jpg | Chùa cẩm thạch xây dựng thời vua Chulalongkorn
+  - Benchamabophit Dusitwanaram Temple Photographs by Peak Hora (1).jpg | Mặt tiền ngôi chùa thời vua Rama V
+  - 1916 Dutch East Indies - Art.jpg | Tranh minh họa đời sống Đông Ấn Hà Lan
+  - Edge of the moat of Angkor Wat temples in Siem Reap region - 1918-1921.jpg | Hào nước quanh đền Angkor Wat đầu thế kỉ
+  - Coffee Trees of the Bourbon Variety, French Indo-China.jpg | Đồn điền cây cà phê thời Đông Dương
 videos:
   - csWteLXshm0 | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - C0fWKZeFWwg | Bài giảng trên kênh VietJack Tiểu học & THCS.

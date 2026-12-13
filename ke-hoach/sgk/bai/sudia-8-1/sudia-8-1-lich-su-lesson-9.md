@@ -3,6 +3,16 @@ id: sudia-8-1-lich-su-lesson-9
 title: Tình hình kinh tế, văn hoá, tôn giáo trong các thế kỉ XVI – XVIII
 timanh: Hoi An Japanese bridge; But Thap Guanyin statue
 images:
+  - Chua Cau Hoi An.jpg | Chùa Cầu mái ngói bắc qua lạch nước
+  - Chua Cau Japanese Bridge.jpg | Kiến trúc gỗ cổ kính của Chùa Cầu
+  - Japanese Bridge in Hoi An.jpg | Toàn cảnh Chùa Cầu Hội An ban ngày
+  - Japanese Bridge.jpg | Cầu gỗ có mái che tại Hội An
+  - Chùa Cầu, Hội An.jpg | Mặt trước Chùa Cầu cổ ở Hội An
+  - Hoi An Ancient Town.jpg | Dãy nhà cổ mái ngói tại Hội An
+  - Chinese house Hoi An.jpg | Ngôi nhà gỗ truyền thống ở Hội An
+  - Dức An Ancient House (40481939392).jpg | Mặt tiền nhà cổ Đức An Hội An
+  - Gom Thanh Ha.JPG | Sản phẩm gốm thủ công làng Thanh Hà
+  - Channels of Hoi An Ancient Town with traditional wooden fishing vessels.jpg | Thuyền gỗ neo đậu trên sông Hội An
 videos:
   - Z8IbyTCq3ds | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - 4oMX3dJLz8o | Bài giảng trên kênh VietJack Tiểu học & THCS.

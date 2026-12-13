@@ -4,6 +4,15 @@ title: Thổ nhưỡng Việt Nam
 nguon: gemini
 timanh: soil layers Vietnam; terraced rice fields Vietnam
 images:
+  - Ferralsol.JPG | Phẫu diện tầng đất đỏ vàng feralit đặc trưng
+  - Geric Ferralsol.JPG | Mẫu phẫu diện đất feralit phong hóa mạnh tự nhiên
+  - Fluvisol.JPG | Phẫu diện lớp đất phù sa màu mỡ ven sông
+  - Calcaric Fluvisol.JPG | Mẫu phẫu diện tầng đất phù sa bồi tụ
+  - Gleysol.JPG | Phẫu diện đất glây hình thành nơi ngập nước
+  - Haplic Acrisol.JPG | Mẫu phẫu diện tầng đất xám vùng đồi núi
+  - Haplic Solonetz.JPG | Phẫu diện đất nhiễm mặn phân tầng rõ rệt
+  - Arenosol.JPG | Mẫu phẫu diện tầng đất cát ven bờ biển
+  - Calcari-eutric Vertisol.JPG | Phẫu diện lớp đất sét nứt nẻ mùa khô
 videos:
   - GBMWLqyadPc | Bài giảng cùng bài trên YouTube.
   - yfXZsmg6SsU | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

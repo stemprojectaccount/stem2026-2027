@@ -4,6 +4,16 @@ title: Phạm vi Biển Đông. Vùng biển đảo và đặc điểm tự nhi�
 nguon: gemini
 timanh: south china sea map; vietnamese island beach
 images:
+  - Bai Tu Long Bay - Quang Ninh - Vietnam (35892945123).jpg | Các đảo đá vôi trên vịnh Bái Tử Long
+  - Cham Island (Cù Lao Chàm) seen from Mỹ Khê Beach, Đà Nẵng, Vietnam.jpg | Đảo Cù Lao Chàm nhìn từ bờ biển Đà Nẵng
+  - DabacIsletCamau.jpg | Hòn Đá Bạc ven vùng biển tỉnh Cà Mau
+  - Hon Khoai 1 Island.jpg | Cảnh quan rừng và biển tại đảo Hòn Khoai
+  - Hon Khoai Island.jpg | Đảo Hòn Khoai xanh tươi giữa vùng biển khơi
+  - Hòn Tre (Kiên Giang).JPG | Đảo Hòn Tre nhìn từ ngoài khơi Kiên Giang
+  - Island in Ha Long (3695255340).jpg | Đảo đá tự nhiên trên vùng biển vịnh Hạ Long
+  - Limestone Island in Halong Bay, Vietnam.jpg | Núi đá vôi nhô lên giữa biển Hạ Long
+  - Quan Lan Island, Vân Đồn District.jpg | Bãi cát và hàng phi lao đảo Quan Lạn
+  - Tuần Châu.jpg | Bờ biển và cảnh quan thiên nhiên đảo Tuần Châu
 videos:
   - YV1HQicCcI8 | Bài giảng cùng bài trên YouTube.
   - EWt39l2-zQs | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

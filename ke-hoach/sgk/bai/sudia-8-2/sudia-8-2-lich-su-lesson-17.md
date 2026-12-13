@@ -3,6 +3,16 @@ id: sudia-8-2-lich-su-lesson-17
 title: Cuộc kháng chiến chống thực dân Pháp xâm lược từ năm 1858 đến năm 1884
 timanh: Siege of Tourane; Hanoi Citadel
 images:
+  - Admiral Courbet in Hue.jpg | Đô đốc Courbet cùng sĩ quan Pháp tại Huế
+  - Arrivee Millot Saigon 1884.jpg | Tranh vẽ quân đội Pháp đổ bộ năm 1884
+  - Bichot at Quatre Colonnes.jpg | Sĩ quan Pháp chỉ huy binh lính ở Bắc Kì
+  - Campagne du Tonkin Jonque de guerre capturee a Haiphong.jpg | Chiến thuyền bị quân Pháp thu giữ ở Hải Phòng
+  - Campagne du Tonkin Reconnaissance du navire le Mousqueton.jpeg | Tàu chiến Pháp hoạt động trên sông Bắc Kì
+  - Canonières à Loc-Nan 2 X 1884.jpg | Pháo hạm Pháp trên sông Lục Nam năm 1884
+  - Capture of Haiduong.jpg | Quân Pháp tấn công thành Hải Dương năm 1883
+  - French artillery at Gia Cuc.jpeg | Trận địa pháo của quân Pháp tại Gia Quất
+  - Occupation of Quang Yen.jpg | Cảnh quân Pháp chiếm đóng vùng Quảng Yên xưa
+  - Pagoda bell from the siege of Tuyen Quang.jpg | Quả chuông chùa trong trận chiến ở Tuyên Quang
 videos:
   - tWlZK0x2vw0 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---

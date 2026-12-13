@@ -3,6 +3,16 @@ id: sudia-8-1-dia-li-lesson-3
 title: Khoáng sản Việt Nam
 timanh: coal mine Quang Ninh; bauxite ore
 images:
+  - Bauxite.jpg | Mẫu quặng bô-xít màu nâu đỏ tự nhiên
+  - Bauxite rock.jpg | Khối đá chứa quặng bô-xít thô
+  - Bauxite sample.jpg | Mẫu khoáng sản quặng bô-xít dạng hạt
+  - Bauxite, Aluminium Hydroxide, Polished Slice, Kalgoorlie WA.jpg | Mặt cắt đánh bóng của quặng bô-xít
+  - Pisolitic bauxite 1.jpg | Quặng bô-xít cấu trúc hạt tròn nhỏ
+  - Eroded bauxite mound in the Gant bauxite mine 2026.jpg | Khu vực khai thác mỏ quặng bô-xít
+  - Overburden at Opencut Coal Mine.png | Khai trường mỏ than lộ thiên tầng bậc
+  - Panaromic View of Dudhichua Coal Mine of NCL.jpg | Toàn cảnh mỏ khai thác than lộ thiên
+  - Hitachi Excavator Loads Coal.png | Máy xúc đang khai thác than tại mỏ
+  - Leatherwoodcoal.jpg | Mẫu than đá màu đen bóng tự nhiên
 videos:
   - 08FyjgEa0lw | Bài giảng đi lần lượt từ đặc điểm chung đến nơi phân bố từng loại khoáng sản
   - Za5s72Ohwpk | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

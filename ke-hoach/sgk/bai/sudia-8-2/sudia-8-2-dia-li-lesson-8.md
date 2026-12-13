@@ -4,6 +4,16 @@ title: Tác động của biến đổi khí hậu đối với tự nhiên Vi�
 nguon: gemini
 timanh: climate change vietnam; natural disasters vietnam
 images:
+  - Flooding on the Mekong River Flood Plain.jpg | Vùng đồng bằng sông Cửu Long ngập nước lũ
+  - 2022 లో బోడసకుర్రు వరద1.jpg | Cảnh nước lũ dâng cao ngập nhà cửa dân
+  - 2023 Fargo Flood at Jack Williams Stadium - Facing South.jpg | Nước lũ tràn ngập trên diện rộng ngoài trời
+  - 2024 floods 011.jpg | Nước lũ ngập sâu tuyến đường và khu dân cư
+  - 2024 Floods 04.jpg | Mực nước lũ dâng cao sau mưa lớn kéo dài
+  - 2026 Rain.jpg | Cơn mưa lớn gây ngập nước trên mặt đường
+  - 1930- Sea level trend - Annapolis MD US.svg | Biểu đồ xu hướng mực nước biển dâng cao
+  - A bench lays on the road after flood waters carried it away. (415e154c-3e18-440e-8ac3-50869b1afcc2).jpg | Thiệt hại vật chất sau khi nước lũ rút
+  - A Biker in Rain.JPG | Người đi xe di chuyển trong mưa bão lớn
+  - Hyacinth-clogged Canals.jpg | Kênh rạch vùng đồng bằng bị lục bình phủ kín
 videos:
 ---
 ## Mục tiêu

@@ -3,6 +3,16 @@ id: sudia-9-1-lich-su-lesson-4
 title: Chiến tranh thế giới thứ hai (1939 – 1945)
 timanh: Normandy landings 1944; Hiroshima Peace Memorial
 images:
+  - SC 275417 - Supplies are unloaded from the Dumb Barge on 6th Engineer Special Brigade Beach. Omaha Beach, France. (51447345128).jpg | Quân Đồng minh bốc dỡ khí tài tại Omaha
+  - SC 275419 - At hightide troops debark from LCT on to causeway at Omaha Beach, France. 4 August, 1944. (50752209707).jpg | Binh lính đổ bộ lên bãi biển Omaha Pháp
+  - SC 275787 - American soldiers loading a truck with ammo to be taken to Carentan, France, and will be transported from there by rail to the front lines. Omaha Beach, France. (51225791287).jpg | Binh sĩ chuyển đạn dược lên xe ở Normandie
+  - Normandy, France, D-day Omaha Beach.jpg | Cảnh đổ bộ của quân Đồng minh tại Normandie
+  - Omaha Beach 1944 2017 (36503434025).jpg | Bãi biển Omaha trong cuộc đổ bộ năm 1944
+  - Hiroshima Gokoku Shrine after the atomic bombing of Hiroshima.jpg | Thành phố Hiroshima hoang tàn sau vụ ném bom
+  - Hiroden-A-Bombed-Tramcar-651-652-at-Genbaku-Dome-mae-Station-in-2006-08-06-A-Bomb-memorial-day.jpg | Tàu điện lịch sử gần mái vòm bom nguyên tử
+  - Japanese clock melted by WWII nuclear bomb.jpg | Chiếc đồng hồ biến dạng vì bom nguyên tử
+  - Стрелки почти всех часов в Хиросиме остановились в момент взрыва в 08-15 утра. .webp | Mặt đồng hồ dừng lại lúc bom nổ Hiroshima
+  - City of Hiroshima 1952 SLNSW FL9760667.jpg | Khung cảnh thành phố Hiroshima đang tái thiết 1952
 videos:
   - OeAfZ_AnBmA | Giảng đúng bài Chiến tranh thế giới thứ hai, có diễn biến theo từng mốc.
 ---

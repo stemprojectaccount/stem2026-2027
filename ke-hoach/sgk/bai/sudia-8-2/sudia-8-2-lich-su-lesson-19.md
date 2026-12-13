@@ -3,6 +3,16 @@ id: sudia-8-2-lich-su-lesson-19
 title: Phong trào yêu nước chống Pháp ở Việt Nam từ đầu thế kỉ XX đến năm 1917
 timanh: Phan Boi Chau; Long Bien Bridge
 images:
+  - Phan Bội Châu and Cường Để in Japan.png | Phan Bội Châu và Cường Để tại Nhật Bản
+  - Phan Bội Châu sitting.jpg | Chân dung nhà yêu nước Phan Bội Châu ngồi
+  - Phan Bội Châu sitting 2.jpg | Ảnh chụp cụ Phan Bội Châu mặc áo dài
+  - Portrait of Phan Bội Châu 1928.jpg | Ảnh chân dung nhà cách mạng Phan Bội Châu
+  - Portrait of Phan Bội Châu, Huế, 1936.png | Cụ Phan Bội Châu chụp tại Huế năm 1936
+  - Trang đầu sách Tân Việt Nam (新越南).jpg | Trang đầu tác phẩm Tân Việt Nam chữ Hán
+  - Cover page of "Thiên hồ Đế hồ" (天乎帝乎) by Phan Bội Châu.png | Bìa tác phẩm Thiên hồ Đế hồ của Phan Bội Châu
+  - Ấu Triệu-bi đình.jpg | Nhà bia tưởng niệm nữ sĩ Ấu Triệu xưa
+  - Les professeurs de l'École libre du Tonkin.jpg | Các thầy giáo trường Đông Kinh Nghĩa Thục 1907
+  - Arrests of the anti- taxation revolts having occured in the central Vietnam in 1908.png | Người tham gia phong trào chống thuế Trung Kì
 videos:
   - vkBFLQgLH8c | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---

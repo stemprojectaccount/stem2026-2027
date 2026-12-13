@@ -3,6 +3,16 @@ id: sudia-8-1-dia-li-lesson-1
 title: Vị trí địa lí và phạm vi lãnh thổ Việt Nam
 timanh: Lung Cu flag tower; Cape Ca Mau
 images:
+  - Cotmocso0HaGiang.jpg | Cột mốc số không đá ở Hà Giang
+  - Milestone 0 in Ha Giang Province.jpg | Bia cột mốc km số không Hà Giang
+  - Lũng Cú Hà Giang - panoramio.jpg | Cảnh núi non hùng vĩ vùng Lũng Cú
+  - Ma Pi Leng Pass winding road Ha Giang Vietnam.jpg | Con đường đèo uốn lượn qua núi đá
+  - Bản H' Mông bên dòng Sông Nho Quế - panoramio.jpg | Dòng sông Nho Quế chảy giữa hẻm núi
+  - Ha Giang panorama.jpg | Toàn cảnh cao nguyên đá vùng cực Bắc
+  - Lô Lô Chải 2022 - NKS.jpg | Bản làng dưới chân núi vùng Lũng Cú
+  - Misty mountains and hills in the Ha Giang province in 2014 01.jpg | Dãy núi đá vôi phủ sương mù sớm
+  - Khu pho co, tt Dong van, tinh Hagiang Việt Nam - panoramio.jpg | Khu phố cổ mái ngói tại Đồng Văn
+  - Lungcam to Lunar terrain route sign.jpg | Biển chỉ dẫn địa hình đá Đồng Văn
 videos:
   - Q3Dnb4DEdBc | Giảng vị trí, phạm vi lãnh thổ nước ta theo đúng bài trong sách.
   - OnbokLcJE7I | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

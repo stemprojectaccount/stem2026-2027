@@ -3,6 +3,15 @@ id: sudia-9-1-lich-su-lesson-2
 title: Châu Âu và nước Mỹ từ năm 1918 đến năm 1945
 timanh: Great Depression bread line; Wall Street crash 1929
 images:
+  - Bank of the United States failure NYWTS.jpg | Đám đông tập trung trước ngân hàng phá sản
+  - Bank Run in Michigan, USA, February 1933.jpg | Người dân xếp hàng rút tiền ở ngân hàng
+  - Unemployed men queued outside a depression soup kitchen opened in Chicago by Al Capone, 02-1931 - NARA - 541927 (cropped).jpg | Người thất nghiệp xếp hàng nhận súp ở Chicago
+  - Farmer in despair over the depression in 1932. - NARA - 512819.jpg | Người nông dân Mỹ buồn bã trong khủng hoảng
+  - Gdp29-41.svg | Biểu đồ suy giảm tổng sản phẩm nội địa Mỹ
+  - Poor mother and children, Oklahoma, 1936 by Dorothea Lange.jpg | Gia đình nghèo khổ thời đại suy thoái Mỹ
+  - Unemployed people gathering outside City Hall.jpg | Đám đông người thất nghiệp tập trung trước tòa thị chính
+  - Women working in the WPA.jpg | Phụ nữ làm việc trong dự án tạo việc làm
+  - People lining up at Times Square.jpg | Dòng người xếp hàng dài tại quảng trường Thời Đại
 videos:
   - 3tAPSwMrEf0 | Giảng đúng bài châu Âu và nước Mỹ giai đoạn 1918 – 1945, rõ phần Đại suy thoái.
 ---

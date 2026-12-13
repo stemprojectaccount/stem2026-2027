@@ -3,6 +3,16 @@ id: sudia-8-2-lich-su-lesson-10
 title: Sự hình thành chủ nghĩa đế quốc ở các nước Âu – Mỹ (cuối thế kỉ XIX – đầu thế kỉ XX)
 timanh: British Empire map; Standard Oil refinery
 images:
+  - Standard Oil Refineries, Cleveland, Ohio - DPLA - 3eccc421ede7dd0d68b71833f4acf38c (page 1).jpg | Nhà máy lọc dầu của Standard Oil
+  - Standard Oil Works, Cleveland, Ohio - DPLA - 395f86e83e0b615af332d752a89122d5 (page 1).jpg | Khu công nghiệp lọc dầu tại Cleveland
+  - Joseph Pennell - Standard Oil Works, Staten Island, New York.jpg | Tranh vẽ nhà máy lọc dầu lớn
+  - Standard Oil Company 1889 CP04381 - DPLA - 032e381bb16b1a45abecfd1a6a86ae3a.jpg | Cơ sở lọc dầu cuối thế kỉ XIX
+  - Standard Oil Co. wells, near Pawee, Oklahoma.jpg | Các giàn khoan khai thác dầu mỏ xưa
+  - Standard Oil Building.jpg | Tòa nhà trụ sở công ti độc quyền
+  - Standard Oil Trust 1882.jpg | Chứng nhận cổ phần tập đoàn dầu mỏ
+  - Standard Oil Company 1878.JPG | Bản vẽ khu nhà máy công nghiệp dầu
+  - Standard Oil Tank Truck.jpg | Xe bồn chở dầu của hãng Standard Oil
+  - Standard Oil Company 1910 CP05452 Wagon Works - DPLA - 9cbdb6b86c3b3400548c267c01e0242b.jpg | Xưởng sản xuất xe bồn chở dầu
 videos:
   - WeeBOWClqP8 | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - G3Fcz9tUmNg | Bài giảng trên kênh VietJack Tiểu học & THCS.

@@ -3,6 +3,14 @@ id: sudia-8-2-lich-su-lesson-13
 title: Sự phát triển của khoa học, kĩ thuật, văn học, nghệ thuật trong các thế kỉ XVIII – XIX
 timanh: steam locomotive 19th century; Edison light bulb
 images:
+  - The "Rocket," the First Engine made by Geo. Stephenson for the Liverpool and Manchester Railway in 1829.png | Đầu máy xe lửa hơi nước Rocket 1829
+  - Stephenson's Rocket National Railway Museum.jpg | Hiện vật đầu máy hơi nước của Stephenson
+  - First passenger railway 1830.jpg | Tranh đoàn tàu hơi nước chở khách 1830
+  - George Stephenson's Locomotive, the "Rocket" - DPLA - eecacab18bb21c2739be253c7d20c0be.jpg | Bản vẽ kỹ thuật đầu máy hơi nước
+  - George Stephenson (1216133265).jpg | Chân dung nhà sáng chế George Stephenson
+  - An incandescent light bulb with its numbered components..svg | Sơ đồ cấu tạo bóng đèn sợi đốt
+  - A Light Bulb.jpg | Bóng đèn điện dây tóc phát sáng
+  - Bec sec XIX.jpg | Mẫu bóng đèn điện cổ thế kỉ XIX
 videos:
   - 3mmbyDmi3dc | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---

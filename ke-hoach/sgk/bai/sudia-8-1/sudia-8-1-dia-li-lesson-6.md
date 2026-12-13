@@ -3,6 +3,16 @@ id: sudia-8-1-dia-li-lesson-6
 title: Thuỷ văn Việt Nam
 timanh: Ba Be Lake; Mekong Delta river
 images:
+  - Ba Be Lake - 01.jpg | Mặt hồ Ba Bể phẳng lặng giữa núi
+  - Ba Be Lake - 02.jpg | Hồ nước ngọt Ba Bể bao quanh rừng
+  - Ba Be Lake 2014.jpg | Phong cảnh hồ Ba Bể và núi đá
+  - 680 Der Wasserfall des Nam Nang.JPG | Thác nước Đầu Đẳng chảy trắng xóa
+  - Scene at Ba Be Lake - Ba Be - Vietnam - 01 (48096891367).jpg | Thuyền nhỏ trên mặt hồ Ba Bể xanh
+  - Mekong Delta river -a.jpg | Dòng sông lớn chảy qua vùng đồng bằng
+  - Can Tho River (11184049773).jpg | Sông Cần Thơ rộng lớn nhiều thuyền bè
+  - Cho Gao Canal.jpg | Tuyến kênh đào Chợ Gạo tấp nập thuyền
+  - Flooding on the Mekong River Flood Plain.jpg | Vùng ngập lũ mùa nước nổi đồng bằng
+  - Cái Mít River.jpg | Dòng sông nhỏ uốn lượn giữa vườn cây
 videos:
   - grSyePU__ec | Bài giảng chỉ từng hệ thống sông trên lược đồ và so sánh mùa lũ của chúng
   - bcfTn0-4lk4 | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

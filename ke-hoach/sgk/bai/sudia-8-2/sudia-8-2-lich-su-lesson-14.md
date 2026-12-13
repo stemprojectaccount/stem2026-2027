@@ -3,6 +3,15 @@ id: sudia-8-2-lich-su-lesson-14
 title: Trung Quốc và Nhật Bản từ nửa sau thế kỉ XIX đến đầu thế kỉ XX
 timanh: Sun Yat-sen; Emperor Meiji
 images:
+  - Revolutionary soldiers on the Shanghai Daodai's yamen.jpg | Binh sĩ cách mạng Tân Hợi năm 1911
+  - Révolution chinoise, groupe d'officiers révolutionnaires - btv1b531124648.jpg | Nhóm sĩ quan quân cách mạng năm 1911
+  - Révolution chinoise (foule dans une rue de Han-Keou) - btv1b6917603m.jpg | Người dân tập trung trên phố Hán Khẩu
+  - Révolution chinoise (hommes avec fusils) - btv1b6917719t.jpg | Chiến sĩ cầm súng Cách mạng Tân Hợi
+  - Mutsuhito.jpg | Chân dung Thiên hoàng Minh Trị Nhật Bản
+  - 明治天皇像.jpg | Bức chân dung Thiên hoàng Minh Trị
+  - Statue of Emperor Meiji by Watanabe Osao.jpg | Tượng điêu khắc Thiên hoàng Minh Trị
+  - Kenpohapu-chikanobu.jpg | Tranh lễ ban bố Hiến pháp Minh Trị
+  - The Japanese Parliament.jpg | Tranh vẽ phiên họp Quốc hội Nhật Bản
 videos:
   - 1qZlkcIXTSo | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - cIAEgoNACH0 | Bài giảng trên kênh VietJack Tiểu học & THCS.

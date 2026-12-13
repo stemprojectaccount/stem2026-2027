@@ -3,6 +3,16 @@ id: sudia-8-1-dia-li-lesson-4
 title: Khí hậu Việt Nam
 timanh: Hai Van Pass; Fansipan mountain
 images:
+  - Hai Van Pass in dense fog, Vietnam.jpg | Sương mù dày phủ kín đèo Hải Vân
+  - Hai Van Pass under fog, Vietnam.jpg | Mây mù che phủ đường đèo Hải Vân
+  - Hai Van Pass.jpg | Đèo Hải Vân nhìn ra biển trời xanh
+  - Da Nang Lang Co Deo Hai Van.jpg | Dãy núi đèo Hải Vân giáp vịnh biển
+  - Snowfall in Sa Pa.jpg | Tuyết trắng phủ cành cây vùng núi cao
+  - Road Sapa Lao Cai in rainy weather.jpg | Đường núi Sa Pa trong trời mưa ẩm
+  - Summit of Fansipan.jpg | Đỉnh núi Fansipan chìm trong biển mây trắng
+  - Sunset on the roof of Indochina.jpg | Biển mây bồng bềnh quanh đỉnh núi Fansipan
+  - View from Hai Van pass (5679784228).jpg | Trời quang mây tạnh trên đèo Hải Vân
+  - Full circle rainbow phenomena observed in Hoi An, Vietnam 2003.jpg | Hiện tượng cầu vồng tròn trên bầu trời
 videos:
   - aAig5CNvKnU | Bài giảng giải thích hai mùa gió và cách khí hậu thay đổi theo từng vùng
   - O_XOGTgK17g | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

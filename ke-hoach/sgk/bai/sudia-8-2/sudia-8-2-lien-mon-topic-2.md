@@ -4,6 +4,16 @@ title: Bảo vệ chủ quyền, các quyền và lợi ích hợp pháp của V
 nguon: gemini
 timanh: South China Sea map Vietnam; Spratly Islands Vietnam
 images:
+  - Dien Cape Lighthouse.jpg | Ngọn hải đăng Mũi Điện hướng ra Biển Đông
+  - Dien Cape.jpg | Bờ biển đá và ngọn hải đăng Mũi Điện
+  - Hai Dai Lighthouse seen from the Cua Dai Bridge.jpg | Ngọn hải đăng ven cửa biển Cửa Đại
+  - Hai dang Hon Dau.jpg | Tháp hải đăng cổ kính trên đảo Hòn Dáu
+  - Hải Đăng Khu Bến Đò Đình Vũ - panoramio.jpg | Trạm hải đăng dẫn đường tàu thuyền ven biển
+  - Majak na Spratlyho ostrove.jpg | Ngọn hải đăng chiếu sáng trên đảo Trường Sa
+  - VinhThucHaiDang.jpg | Công trình hải đăng trên đảo Vĩnh Thực Quảng Ninh
+  - Đèn biển trên đảo An Bang.JPG | Ngọn đèn biển sừng sững trên đảo An Bang
+  - Collins Reef building by Vietnam.jpg | Công trình bảo vệ chủ quyền tại đá Cô Lin
+  - Đảo Cô Lin 2.jpg | Khu vực đảo Cô Lin thuộc quần đảo Trường Sa
 videos:
 ---
 ## Mục tiêu

@@ -3,6 +3,16 @@ id: sudia-8-1-dia-li-lesson-2
 title: Địa hình Việt Nam
 timanh: Hoang Lien Son mountains; Mekong Delta aerial
 images:
+  - Fansipan.jpg | Đỉnh núi Fansipan cao trên dãy Hoàng Liên
+  - View of the Fansipan.jpg | Sườn núi đá dốc tại dãy Hoàng Liên
+  - Fansipan cable car misty mountain valley Sa Pa Vietnam.png | Thung lũng núi cao phủ mây trắng xóa
+  - Earth from Space- The Mekong Delta ESA268.jpg | Ảnh vệ tinh đồng bằng sông Cửu Long
+  - Mekong Delta ESA510396.jpg | Hệ thống kênh rạch đồng bằng Cửu Long
+  - Mekong Delta, Vietnam (Copernicus).jpg | Ảnh viễn thám vùng châu thổ Mê Kông
+  - Envisat image of the Mekong Delta in Vietnam ESA210677.jpg | Đồng bằng châu thổ nhìn từ vũ trụ
+  - Misty mountains and hills in the Ha Giang province in 2014 02.jpg | Địa hình núi đá vôi trùng điệp
+  - Mai Chau 2.jpg | Thung lũng phẳng giữa vùng núi đá
+  - Canal in Mekong Delta - My Tho - Vietnam (15726848817).jpg | Kênh rạch xanh mát ở đồng bằng
 videos:
   - lHJgG1b-YEk | Giảng đặc điểm chung và các khu vực địa hình Việt Nam theo bài trong sách.
   - 0vtfbqKdbZo | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

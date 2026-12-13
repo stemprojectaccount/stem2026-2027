@@ -3,6 +3,16 @@ id: sudia-8-2-lich-su-lesson-18
 title: Phong trào chống Pháp trong những năm 1885 – 1896
 timanh: Emperor Ham Nghi; Hoang Hoa Tham
 images:
+  - Combat de Yan The-1884.jpg | Tranh minh họa trận giao chiến ở Yên Thế
+  - Tirailleurs Tonkinois 1885.JPG | Lính khố đỏ tại Bắc Kì năm 1885
+  - French uniforms Tonkin.jpg | Trang phục binh lính Pháp ở Bắc Kì xưa
+  - General Louis Brière de l'Isle, and staff.jpg | Tướng Pháp Brière de l'Isle cùng bộ tham mưu
+  - Hocquard and Tonkinese.jpg | Bác sĩ Hocquard chụp ảnh cùng người dân Bắc Kì
+  - Phu dan tonkin 1885 tirailleurs algeriens 1107411.jpg | Binh lính và dân phu ở Bắc Kì 1885
+  - Les troupes du Tonkin. - La compagnie médaillée d'infanterie de marine, capitaine Cramoisy et Lieutenant Aublet, passant, Paris Musées 20230514231037.jpg | Tranh vẽ đơn vị bộ binh Pháp tại Bắc Kì
+  - Chemin de fer de Hatou - 1000mm gauge Port-Courbet (Hòn Gai)–Hà Tu mining tramway in Tonkin, built after 1888 by the Société de charbonnages de Hon-gay.jpg | Đường sắt khai thác than ở Hòn Gai xưa
+  - Boulevard Francis Garnier à Hanoï.jpg | Con đường ven hồ Hoàn Kiếm thời Pháp thuộc
+  - Citadellehanoi3.jpg | Cổng thành cổ Hà Nội cuối thế kỉ XIX
 videos:
   - uWz0uQlHsJU | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - EUL1w8X564k | Bài giảng trên kênh VietJack Tiểu học & THCS.

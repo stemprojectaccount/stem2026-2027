@@ -3,6 +3,16 @@ id: sudia-8-2-lich-su-lesson-16
 title: Việt Nam dưới thời Nguyễn (nửa đầu thế kỉ XIX)
 timanh: Imperial City Hue; Nine Tripod Cauldrons Hue
 images:
+  - Aerial view hoang thanh hue.jpg | Toàn cảnh Hoàng thành Huế nhìn từ trên cao
+  - Diên Thọ palace.jpg | Kiến trúc cung Diên Thọ trong Hoàng thành Huế
+  - Gate in Imperial City, Huế (I).jpg | Cổng thành cổ kính bên trong Đại Nội Huế
+  - Gateway in the Imperial City.jpg | Lối cổng vào khu cung điện triều Nguyễn
+  - Hưng Tổ Miếu 20190917.jpg | Kiến trúc Hưng Tổ Miếu tại Hoàng thành Huế
+  - Kỳ lân Việt tại Hoàng thành Huế, tháng 3 năm 2021 (1).jpg | Tượng kỳ lân bằng đồng trong Hoàng thành Huế
+  - Looking toward the Great Palace Gate in the Imperial City of Huế.jpg | Sân chầu hướng về Đại Cung Môn ở Huế
+  - Moat of the Citadel of Huế.jpg | Hào nước bao quanh tường thành kinh đô Huế
+  - Nhật Thành Pavilion 20190917-1.jpg | Lầu Nhật Thành trong khuôn viên Hoàng thành Huế
+  - Palace in the Imperial City.jpg | Ngôi điện mái ngói vàng tại Hoàng thành Huế
 videos:
   - SunxipJUutY | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - vG4C_0WbsN0 | Bài giảng trên kênh VietJack Tiểu học & THCS.

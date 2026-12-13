@@ -3,6 +3,15 @@ id: sudia-8-1-lich-su-lesson-7
 title: Khởi nghĩa nông dân ở Đàng Ngoài thế kỉ XVIII
 timanh: Tam Dao mountains; Dien Bien Muong Thanh valley
 images:
+  - Panorama of Ricefields in Muong Thanh Valley - Dien Bien Phu - Vietnam - 01 (48178533987).jpg | Toàn cảnh ruộng lúa thung lũng Mường Thanh
+  - Panorama of Ricefields in Muong Thanh Valley - Dien Bien Phu - Vietnam - 02 (48178461326).jpg | Cánh đồng lúa rộng lớn vùng Điện Biên
+  - Landscape on Edge of Dien Bien Phu - Vietnam (48168741986).jpg | Cảnh quan đồng ruộng và núi Điện Biên
+  - Countryside on Edge of Town - Dien Bien Phu - Vietnam (48159158386).jpg | Vùng nông thôn ven cánh đồng Điện Biên
+  - Detail of Rice Paddy - Dien Bien Phu - Vietnam (48159144451).jpg | Cận cảnh ruộng lúa xanh ở Điện Biên
+  - Traditional Thai Dam House - Muong Thanh Valley - Dien Bien Phu - Vietnam - 01 (48178539312).jpg | Ngôi nhà sàn truyền thống tại Mường Thanh
+  - Traditional Thai Dam House - Muong Thanh Valley - Dien Bien Phu - Vietnam - 02 (48178530927).jpg | Nhà sàn gỗ mái lá ở Mường Thanh
+  - Ron River View - Dien Bien Phu - Vietnam (48159135931).jpg | Dòng sông Nậm Rốm chảy qua Điện Biên
+  - Scenery en Route from Dien Bien Phu to Lao Cai - Vietnam - 01 (48195165937).jpg | Cảnh núi rừng Tây Bắc trên đường đèo
 videos:
   - q_4u9ZLztgY | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - gG9Csmjad80 | Bài giảng trên kênh VietJack Tiểu học & THCS.

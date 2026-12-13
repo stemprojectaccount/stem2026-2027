@@ -3,6 +3,14 @@ id: sudia-9-1-lich-su-lesson-1
 title: Nước Nga và Liên Xô từ năm 1918 đến năm 1945
 timanh: Dnieper hydroelectric station; Soviet Union map 1922
 images:
+  - Construction of the Dnieper Hydroelectric Power Station dam.jpg | Công trường xây dựng đập thủy điện Dnieper xưa
+  - Dneproges1936.jpg | Nhà máy thủy điện Dnieper hoàn thành năm 1936
+  - Dnieper Hydroelectric Station in 2005.JPG | Đập thủy điện Dnieper đồ sộ bắc qua sông
+  - Water turbine construction.png | Lắp đặt tua bin nước trong nhà máy thủy điện
+  - Turbine hall.jpg | Gian máy phát điện bên trong nhà máy Dnieper
+  - GE DneprostroiDamGenerator.jpg | Tổ máy phát điện công suất lớn tại Dnieper
+  - Colonel Hugh Lincoln Cooper and Alexander Vinter on the Dneprostroi.jpg | Kĩ sư chỉ huy tại công trường thủy điện Dnieper
+  - DneproGES 1947.JPG | Đập thủy điện Dnieper được khôi phục sau chiến tranh
 videos:
   - 1LGBDEUBbyI | Giảng đúng bài nước Nga và Liên Xô giai đoạn 1918 – 1945, có sơ đồ các mốc chính.
 ---

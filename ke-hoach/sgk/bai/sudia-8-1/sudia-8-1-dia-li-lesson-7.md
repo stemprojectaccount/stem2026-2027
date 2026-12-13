@@ -3,6 +3,16 @@ id: sudia-8-1-dia-li-lesson-7
 title: Vai trò của tài nguyên khí hậu và tài nguyên nước đối với sự phát triển kinh tế – xã hội của nước ta
 timanh: Hoa Binh Dam; Sa Pa rice terraces
 images:
+  - Hoa Binh Dam in Vietnam.jpg | Đập thủy điện Hòa Bình chắn ngang sông
+  - Close-up view of Hoa Binh Dam.jpg | Cận cảnh công trình đập thủy điện
+  - Sa Pa Rice Terrace I.jpg | Ruộng bậc thang trồng lúa trên sườn núi
+  - Sa Pa Rice Terrace II.jpg | Cánh đồng ruộng bậc thang xanh mướt mùa
+  - Rice terraces in Sapa, Vietnam.jpg | Ruộng bậc thang uốn lượn theo sườn đồi
+  - Fansipan cable car aerial view terraced rice fields Sa Pa Viet Nam.jpg | Toàn cảnh ruộng bậc thang nhìn từ trên
+  - Flower farming in Fansipan.jpg | Vùng trồng hoa ôn đới trên núi cao
+  - Đồi chè Ô Quý Hồ.jpg | Đồi chè xanh tươi trồng trên sườn núi
+  - Cát Cát Village 3 - Water Reel.jpg | Cọn nước bằng tre dẫn nước vào ruộng
+  - CanThoFloatingMarket.jpg | Chợ nổi họp trên sông vùng đồng bằng
 videos:
   - TIK9OLbyAtA | Bài giảng nêu nhiều ví dụ về khí hậu, nguồn nước trong nông nghiệp và du lịch
 ---

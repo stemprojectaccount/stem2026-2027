@@ -4,6 +4,16 @@ title: Văn minh châu thổ sông Hồng và sông Cửu Long
 nguon: gemini
 timanh: Red River Delta Vietnam; Mekong Delta Vietnam
 images:
+  - Bai tam Dao Khi.JPG | Bờ biển và cát trắng vùng châu thổ Bắc Bộ
+  - HoMatsonTxChiLinh0.jpg | Mặt hồ nước rộng lớn vùng đồng bằng Bắc Bộ
+  - 2005-07-23 Mekong - Maisons.jpg | Nhà dân xây dựng dọc theo bờ sông Cửu Long
+  - A small vehicle ferry on the Mekong River -a.jpg | Chuyến phà chở khách qua dòng sông Cửu Long
+  - Ben Tre -Bootsverkehr auf dem Mekong, Anleger.jpg | Tàu thuyền giao thương trên sông nước Bến Tre
+  - CaiMonVillage.jpg | Vườn cây ăn trái xanh tốt vùng đồng bằng
+  - Can Tho City - Schwimmender Markt auf dem Mekong.jpg | Cảnh họp chợ nổi trên sông nước Cần Thơ
+  - Canal in Mekong Delta - My Tho - Vietnam (15726848817).jpg | Kênh rạch chằng chịt rợp bóng dừa Mỹ Tho
+  - CanThoFloatingMarket.jpg | Thuyền ghe tấp nập buôn bán trên chợ nổi
+  - Dừa nước.jpg | Rặng dừa nước mọc dọc kênh rạch Nam Bộ
 videos:
 ---
 ## Mục tiêu

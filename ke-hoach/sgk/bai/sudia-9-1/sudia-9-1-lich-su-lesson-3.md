@@ -3,6 +3,16 @@ id: sudia-9-1-lich-su-lesson-3
 title: Châu Á từ năm 1918 đến năm 1945
 timanh: Gandhi Salt March; May Fourth Movement
 images:
+  - Gandhi at Dandi 5 April 1930.jpg | Mahatma Gandhi tại bờ biển Dandi năm 1930
+  - Gandhi during the Salt March.jpg | Mahatma Gandhi dẫn đầu đoàn người biểu tình muối
+  - Gandhi Salt March.jpg | Đoàn người Ấn Độ tham gia cuộc diễu hành muối
+  - Gandhi et Mme Sarojini Naïdu.jpg | Gandhi cùng bà Sarojini Naidu trong phong trào muối
+  - Marche sel.jpg | Đông đảo người dân đi theo Gandhi biểu tình
+  - Salt March meal preparation.jpg | Chuẩn bị bữa ăn cho đoàn diễu hành muối
+  - Beijing students protesting the Treaty of Versailles (May 4, 1919).jpg | Sinh viên Bắc Kinh biểu tình ngày 4 tháng 5
+  - Chinese protestors march against the Treaty of Versailles (May 4, 1919).jpg | Đoàn người tuần hành trong phong trào Ngũ Tứ
+  - Female students participate in demonstration as part of the May Fourth Movement, in 1919.jpg | Nữ sinh viên tham gia biểu tình Ngũ Tứ
+  - Arrested Students Going to Jail.jpg | Các sinh viên Ngũ Tứ bị bắt giữ năm 1919
 videos:
   - dkFFOWvH60U | Giảng đúng bài châu Á giai đoạn 1918 – 1945, gồm Nhật Bản, Trung Quốc, Ấn Độ và Đông Nam Á.
 ---

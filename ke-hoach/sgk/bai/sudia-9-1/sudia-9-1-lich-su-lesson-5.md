@@ -3,6 +3,15 @@ id: sudia-9-1-lich-su-lesson-5
 title: Phong trào dân tộc dân chủ trong những năm 1918 – 1930
 timanh: Ba Son Shipyard Saigon; Phan Chau Trinh
 images:
+  - Phan Chu Trinh and other patriots, 1922.jpg | Phan Châu Trinh cùng các nhà yêu nước 1922
+  - Phan Châu Dật and his father in Paris.jpg | Phan Châu Trinh cùng con trai tại thủ đô Paris
+  - Phan Châu Trinh at the age of 37.jpg | Chân dung nhà yêu nước Phan Châu Trinh trẻ
+  - Funeral of Phan Châu Trinh in Saigon.jpg | Đông đảo người dân dự lễ tang Phan Châu Trinh
+  - Mấy trăm thợ sở Ba-son (Arsenal).png | Công nhân xưởng Ba Son dự tang lễ 1926
+  - Female students of Institution Nguyễn Phan Long at Phan Châu Trinh's funeral.png | Nữ sinh Sài Gòn trong lễ tang năm 1926
+  - Hearse of Mr. Phan Châu Trinh.jpg | Xe tang cụ Phan Châu Trinh trên đường phố
+  - Phan Bội Châu L'Écho annamite 1928-11-24.png | Chân dung Phan Bội Châu trên báo năm 1928
+  - Portrait of Phan Bội Châu 1928 - Cao dang quoc dan.jpg | Ảnh chụp cụ Phan Bội Châu năm 1928
 videos:
   - 6kG8jdlaXRM | Giảng đúng bài phong trào dân tộc dân chủ 1918 – 1930 ở Việt Nam.
 ---

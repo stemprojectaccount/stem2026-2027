@@ -3,6 +3,16 @@ id: sudia-8-2-lich-su-lesson-11
 title: Phong trào công nhân từ cuối thế kỉ XVIII đến đầu thế kỉ XX và sự ra đời của chủ nghĩa xã hội khoa học
 timanh: Paris Commune barricade; Karl Marx portrait
 images:
+  - Karl Marx 001.jpg | Ảnh chân dung nhà tư tưởng Karl Marx
+  - Karl Marx, 1875.jpg | Chân dung Karl Marx chụp năm 1875
+  - Karl Marx by John Jabez Edwin Mayall 1875 - Restored.png | Ảnh chụp chân dung Karl Marx năm 1875
+  - Barricade de l'entrée du Faubourg Saint-Antoine, place de la Bastille, 18 mars 1871. PH4142-177.jpg | Chiến lũy đá trên đường phố Paris 1871
+  - Barricade de la rue de la Paix, le 24 mai 1871, place Vendôme, 1er arrondissement, Paris. PH29379.jpg | Chiến lũy bảo vệ Công xã Paris 1871
+  - Barricade place vendome Braquehais.jpg | Chiến sĩ Công xã bên chiến lũy đá
+  - Commune de Paris barricade sur la butte Montmartre.jpg | Chiến lũy trên đồi Montmartre thời Công xã
+  - Construction d'une barricade.jpg | Người dân cùng dựng chiến lũy đường phố
+  - Barricades at Clichy, 1871.jpg | Tranh vẽ chiến lũy tại Clichy năm 1871
+  - Manet. Barricade.jpg | Tranh khắc họa cảnh chiến đấu chiến lũy
 videos:
 ---
 ## Mục tiêu

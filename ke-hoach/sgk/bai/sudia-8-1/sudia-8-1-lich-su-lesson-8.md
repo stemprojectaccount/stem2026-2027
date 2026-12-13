@@ -3,6 +3,10 @@ id: sudia-8-1-lich-su-lesson-8
 title: Phong trào Tây Sơn
 timanh: Quang Trung statue; Dong Da mound Hanoi
 images:
+  - Đại Nội, Huế.jpg | Cổng thành cổ kính tại kinh đô Huế
+  - Chùa Thiên Mụ, Huế.jpg | Tháp Phước Duyên bên sông Hương ở Huế
+  - FishFarming on Mekong- Song Tien Vietnam.jpg | Dòng sông Tiền rộng lớn vùng đồng bằng
+  - Mekong Delta Ham Luong River.jpg | Mặt sông rộng và hàng dừa ven bờ
 videos:
   - P3MO9paM09k | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - jIV7dC8Ciuk | Bài giảng trên kênh VietJack Tiểu học & THCS.

@@ -3,6 +3,16 @@ id: sudia-8-1-dia-li-lesson-5
 title: Thực hành: Đọc biểu đồ khí hậu
 timanh: climate diagram Hanoi; climate chart
 images:
+  - Klimogramm.png | Biểu đồ lượng mưa và nhiệt độ tháng
+  - Phnom Penh Climate.png | Biểu đồ khí hậu nhiệt độ lượng mưa
+  - Klimadiagramm Monsunklima - Kanpur (Indien).png | Biểu đồ khí hậu gió mùa nhiệt đới
+  - Munbaibieudokhihau.jpg | Biểu đồ diễn biến nhiệt độ lượng mưa
+  - Almeria-diagr.svg | Biểu đồ khí hậu mười hai tháng
+  - Athen-klimadiagramm.svg | Biểu đồ đường nhiệt và cột mưa tháng
+  - Helsinki-klimadiagramm.svg | Biểu đồ khí hậu biểu diễn nhiệt mưa
+  - Sydney-klima.svg | Biểu đồ khí hậu theo từng tháng
+  - Climate diagram Kigali.png | Biểu đồ lượng mưa và nhiệt độ năm
+  - Sanfrancisco Klimadiagramm.svg | Biểu đồ khí hậu gồm cột mưa nhiệt
 videos:
   - OhshdR17AVU | Bài giảng làm mẫu từng thao tác vẽ và phân tích biểu đồ khí hậu
   - QlsqLCx04M4 | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
