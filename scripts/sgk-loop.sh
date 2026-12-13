@@ -7,6 +7,7 @@ count() { find ke-hoach/sgk/bai -name '*.md' | wc -l; }
 review() {
   node scripts/sgk-build.cjs | grep -E '✗|LỖI'
   npx tsx scripts/sgk-check.mts 2>&1 | grep -E 'đã kiểm tra|lỗi:'
+  npx tsx scripts/sgk-image-check.mts --fix 2>&1 | grep -E 'đã xem|đã viết|lỗi:'
   node scripts/sgk-build.cjs --checked | grep -E 'index|khác nhau'
 }
 last=$(count); checked=0; pushed=$last; still=0; next=0

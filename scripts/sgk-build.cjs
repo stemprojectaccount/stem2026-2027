@@ -20,6 +20,8 @@ const SUBJECT = { toan: "math", van: "literature", anh: "english", khtn: "scienc
 const CHECKED_ONLY = process.argv.includes("--checked");
 const CHECK_FILE = path.join(ROOT, "ke-hoach", "sgk", "kiem-tra-cheo.json");
 const checks = CHECKED_ONLY && fs.existsSync(CHECK_FILE) ? JSON.parse(fs.readFileSync(CHECK_FILE, "utf8")) : {};
+const LOOK_FILE = path.join(ROOT, "ke-hoach", "sgk", "kiem-tra-anh.json");
+const looks = CHECKED_ONLY && fs.existsSync(LOOK_FILE) ? JSON.parse(fs.readFileSync(LOOK_FILE, "utf8")) : {}; // by sgk-image-check.mts
 const hashOf = (l) => crypto.createHash("sha1").update(l.content + JSON.stringify(l.quiz)).digest("hex").slice(0, 12); // same as sgk-check.mts
 const SECTIONS = ["Mục tiêu", "Kiến thức cần nhớ", "Ví dụ", "Dễ nhầm", "Tóm tắt"];
 
@@ -175,6 +177,7 @@ async function buildFolder(folder) {
       const [name, caption] = split(s);
       const info = cache.images[name.replace(/^File:/i, "")];
       if (!info) { warnings.push(`${x.id}: không có ảnh "${name}" trên Wikimedia`); return null; }
+      if (looks[crypto.createHash("sha1").update(x.id + info.src + caption).digest("hex").slice(0, 14)]?.ok === false) { warnings.push(`${x.id}: ảnh "${name}" chưa hợp bài, tạm gỡ`); return null; }
       return { ...info, caption };
     }).filter(Boolean);
     const videos = (p.meta.videos || []).map((s) => {

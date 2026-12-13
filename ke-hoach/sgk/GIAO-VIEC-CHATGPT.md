@@ -60,6 +60,8 @@ Chữ tiếng Việt để ngoài dấu $…$ khi được. Mỗi bài 4 câu h�
 ## Ảnh (1–3 ảnh mỗi bài)
 - Chỉ dùng **Wikimedia Commons**. Ghi đúng tên file (phần sau `File:`), chú thích tiếng Việt. Không ghi link, script tự lấy link, tác giả, giấy phép.
 - Tìm bằng từ khóa tiếng Anh, **mở xem ảnh thật** trước khi chọn. Ảnh phải giúp hiểu bài, chữ trong ảnh nên ít hoặc dễ đọc. Không ảnh máu me, phản cảm. Bản đồ Việt Nam phải có Hoàng Sa, Trường Sa, không chắc thì không dùng.
+- **Chú thích chỉ nói điều nhìn thấy được trong ảnh**: đúng con số, đúng tên điểm, đúng loại hình. Ảnh không dùng kiến thức vượt lớp (ví dụ không dùng hệ trục tọa độ ở lớp 6).
+- Một AI khác nhìn từng ảnh rồi ghi ảnh chưa hợp vào `ke-hoach/sgk/anh-can-xem.md`. Mỗi lần xong một thư mục thì mở file đó, đổi ảnh cho các bài của mình có ghi "ĐỔI ẢNH".
 - Không có ảnh hợp thì để trống `images:`, không gắn ảnh cho có.
 
 ## Video (1–2 video mỗi bài)
