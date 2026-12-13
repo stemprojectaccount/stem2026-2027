@@ -4725,5 +4725,237 @@
    }
   ],
   "notes": []
+ },
+ "tin-8-1-lesson-3": {
+  "hash": "086e0bd5e8dd",
+  "wrong": [],
+  "notes": []
+ },
+ "van-6-2-item-032": {
+  "hash": "b43f68f4d3c8",
+  "wrong": [],
+  "notes": []
+ },
+ "van-6-2-item-033": {
+  "hash": "91f37fe33bd8",
+  "wrong": [],
+  "notes": []
+ },
+ "van-6-2-item-034": {
+  "hash": "8af536546c80",
+  "wrong": [],
+  "notes": []
+ },
+ "van-6-2-item-035": {
+  "hash": "c4eb84332dcd",
+  "wrong": [],
+  "notes": []
+ },
+ "van-8-2-item-023": {
+  "hash": "ae03f7fc7c33",
+  "wrong": [
+   {
+    "n": 2,
+    "key": "A",
+    "other": "B",
+    "why": "Phân tích yêu cầu sáng tác thơ tự do: Thơ tự do không bị gò bó bởi niêm luật, vần điệu cứng nhắc như thơ cổ điển mà chú trọng vào cảm xúc tự nhiên và hình ảnh sinh động từ thực tế đời sống. Xét các phương án: Phương án A sai vì thơ tự do không dùng quy tắc gieo vần khó của thơ Đường luật. Phương án C sai vì thơ tự do không bắt buộc phải đếm số lượng từ ngữ gò bó trong từng dòng. Phương án D sai vì"
+   }
+  ],
+  "notes": []
+ },
+ "van-8-2-item-024": {
+  "hash": "8df2a3d48ca6",
+  "wrong": [],
+  "notes": []
+ },
+ "van-8-2-item-026": {
+  "hash": "8f275b2d2e60",
+  "wrong": [],
+  "notes": []
+ },
+ "van-8-2-item-029": {
+  "hash": "452aadfc423f",
+  "wrong": [],
+  "notes": []
+ },
+ "van-9-2-item-020": {
+  "hash": "442202da8609",
+  "wrong": [],
+  "notes": []
+ },
+ "van-9-2-item-066": {
+  "hash": "499543a84ec7",
+  "wrong": [],
+  "notes": []
+ },
+ "van-9-2-item-068": {
+  "hash": "1eeb70e6a914",
+  "wrong": [
+   {
+    "n": 4,
+    "key": "D",
+    "other": "B",
+    "why": "Phân tích các phương án trong công tác chuẩn bị cho ngày hội với sách: Phương án A sai vì trang trí khi chưa có kế hoạch sẽ gây lãng phí và hỗn loạn. Phương án B đúng vì việc lập kế hoạch chi tiết (mục đích, thời gian, địa điểm, phân công nhiệm vụ) luôn là bước đầu tiên và quan trọng nhất trong mọi sự kiện. Phương án C sai vì mời khách mời mà không chuẩn bị trước là bất khả thi và thiếu chuyên ngh"
+   }
+  ],
+  "notes": []
+ },
+ "van-9-2-item-069": {
+  "hash": "a059efd00a81",
+  "wrong": [],
+  "notes": []
+ },
+ "van-6-2-item-052": {
+  "hash": "8c7dee1d3b3b",
+  "wrong": [],
+  "notes": []
+ },
+ "van-6-2-item-053": {
+  "hash": "35581665f6bc",
+  "wrong": [],
+  "notes": []
+ },
+ "van-7-1-item-036": {
+  "hash": "23337c5a5c0f",
+  "wrong": [],
+  "notes": []
+ },
+ "van-7-1-item-065": {
+  "hash": "37b62d065974",
+  "wrong": [
+   {
+    "n": 3,
+    "key": "C",
+    "other": "B",
+    "why": "Phần lễ trong hội Lồng tồng (hội xuống đồng của đồng bào các dân tộc thiểu số vùng Việt Bắc) là phần mang tính tâm linh, tín ngưỡng, diễn ra với các nghi thức cúng tế trang nghiêm để tạ ơn thần linh, Thành hoàng làng, trời đất đã phù hộ cho mưa thuận gió hòa, mùa màng bội thu. Xét các phương án: Phương án A không phù hợp vì thể thao hiện đại và biểu diễn thời trang không phải là hoạt động phần lễ "
+   },
+   {
+    "n": 4,
+    "key": "D",
+    "other": "C",
+    "why": "Phân tích câu hỏi về lễ hội Lồng tồng (lễ hội xuống đồng của đồng bào các dân tộc thiểu số ở Việt Nam, đặc biệt là người Tày, Nùng). Xét từng phương án: Phương án A sai vì lễ hội mang không khí vui tươi, phấn khởi chứ không buồn bã, tĩnh lặng. Phương án B sai vì lễ hội là dịp vui chơi, sinh hoạt văn hóa cộng đồng chứ không căng thẳng, áp lực. Phương án C đúng vì phần hội có rất nhiều hoạt động sôi"
+   }
+  ],
+  "notes": []
+ },
+ "van-7-1-item-067": {
+  "hash": "c3669219ab8e",
+  "wrong": [
+   {
+    "n": 2,
+    "key": "A",
+    "other": "B",
+    "why": "Phần mở đầu của một văn bản tường trình (theo chuẩn chương trình Ngữ văn THCS Việt Nam) bắt buộc phải tuân theo thể thức hành chính, bao gồm: Quốc hiệu, tiêu ngữ, tên văn bản (Tường trình) và địa điểm, thời gian viết. Xét các phương án: Phương án A sai vì có 'lời chào hỏi' không đúng thể thức tường trình. Phương án B chính xác vì có đủ quốc hiệu, tiêu ngữ, tên văn bản và địa điểm, thời gian viết. "
+   },
+   {
+    "n": 3,
+    "key": "C",
+    "other": "B",
+    "why": "Bước 1: Tìm hiểu yêu cầu của đề bài về văn bản tường trình trong chương trình THCS. Văn bản tường trình là loại văn bản nhằm ghi lại một sự việc đã xảy ra (thường là sự việc vi phạm nội quy, sự cố...) để báo cáo với người có thẩm quyền. \nBước 2: Xét phương án A (Sử dụng nhiều từ ngữ biểu cảm...) - Sai, vì văn bản tường trình cần tính chính xác, khách quan, không lạm dụng từ ngữ biểu cảm.\nBước 3: X"
+   },
+   {
+    "n": 4,
+    "key": "D",
+    "other": "A",
+    "why": "Xét từng phương án:\n- Phương án A: Đơn dùng để trình bày nguyện vọng (ví dụ: xin nghỉ học, xin gia nhập Đội), còn tường trình dùng để kể lại một sự việc vi phạm hoặc sự việc xảy ra để làm rõ trách nhiệm. Đây là điểm khác biệt cơ bản về mục đích sử dụng. Nhận định này đúng.\n- Phương án B: Cả đơn và văn bản tường trình đều bắt buộc phải có chữ ký của người viết (và tùy trường hợp có thể cần chữ ký p"
+   }
+  ],
+  "notes": []
+ },
+ "van-7-2-unit-7": {
+  "hash": "e4d4bfa96171",
+  "wrong": [
+   {
+    "n": 2,
+    "key": "A",
+    "other": "B",
+    "why": "Bước 1: Tìm hiểu khái niệm và đề tài thường gặp của truyện viễn tưởng. Truyện viễn tưởng thường khai thác các đề tài liên quan đến khoa học, công nghệ giả định, không gian vũ trụ, đại dương sâu thẳm, tương lai hoặc quá khứ xa xôi.\nBước 2: Xét phương án A (Khám phá vũ trụ và các hành tinh khác) - Đây là đề tài rất phổ biến của truyện viễn tưởng.\nBước 3: Xét phương án B (Cuộc sống sinh hoạt của ngườ"
+   },
+   {
+    "n": 3,
+    "key": "C",
+    "other": "A",
+    "why": "Xét phương án A: Trí tưởng tượng bay bổng dựa trên khoa học. Đây là đặc trưng và yếu tố cốt lõi của thể loại truyện viễn tưởng, giúp tạo nên sức hấp dẫn cho người đọc. Phương án này đúng.\nXét phương án B: Những sự kiện lịch sử đã diễn ra trong quá khứ. Đây là đặc điểm của truyện lịch sử hoặc kí sự, không phải cốt lõi của truyện viễn tưởng. Phương án này sai.\nXét phương án C: Cốt truyện đơn giản ch"
+   },
+   {
+    "n": 4,
+    "key": "D",
+    "other": "C",
+    "why": "Phân tích từng phương án đối với mục đích của việc học chủ đề 'Thế giới viễn tưởng' trong chương trình Ngữ văn THCS:\n- Phương án A: Giúp học sinh nắm vững các quy tắc làm thơ năm chữ. (Sai, đây là mục đích của việc học các văn bản thơ năm chữ, không liên quan đến thế giới viễn tưởng).\n- Phương án B: Rèn luyện kỹ năng giải các bài toán khoa học tự nhiên. (Sai, đây là mục đích của các môn học tự nhi"
+   }
+  ],
+  "notes": []
+ },
+ "van-7-2-item-035": {
+  "hash": "f2b47f11f71d",
+  "wrong": [],
+  "notes": []
+ },
+ "van-7-2-item-068": {
+  "hash": "d357c09da925",
+  "wrong": [],
+  "notes": []
+ },
+ "van-7-2-item-070": {
+  "hash": "4d6eb931ce6b",
+  "wrong": [],
+  "notes": []
+ },
+ "van-8-1-item-018": {
+  "hash": "ea4874d32c65",
+  "wrong": [],
+  "notes": []
+ },
+ "van-8-1-item-019": {
+  "hash": "124dfcacc921",
+  "wrong": [],
+  "notes": []
+ },
+ "van-8-1-item-020": {
+  "hash": "5d755c4382d2",
+  "wrong": [],
+  "notes": []
+ },
+ "van-8-1-item-021": {
+  "hash": "4b1d7bf4d65c",
+  "wrong": [],
+  "notes": []
+ },
+ "van-8-1-item-023": {
+  "hash": "758a658163e0",
+  "wrong": [],
+  "notes": []
+ },
+ "van-8-1-item-025": {
+  "hash": "cb6173f75d70",
+  "wrong": [],
+  "notes": []
+ },
+ "van-8-1-item-042": {
+  "hash": "7b1c88c486eb",
+  "wrong": [],
+  "notes": []
+ },
+ "van-8-1-unit-4": {
+  "hash": "e28f422c5ce9",
+  "wrong": [],
+  "notes": []
+ },
+ "van-8-1-item-046": {
+  "hash": "28b6421b197d",
+  "wrong": [
+   {
+    "n": 2,
+    "key": "A",
+    "other": "B",
+    "why": "Đây là câu hỏi quen thuộc liên quan đến tác phẩm 'Vịnh khoa thi hương' của nhà thơ Trần Tế Xương (Tú Xương). Ta xét từng phương án: \n- Phương án A: Buổi lễ đăng quang không phải là sự kiện chính được Tú Xương châm biếm trong bài thơ.\n- Phương án B: Kỳ thi chữ Hán dưới sự kiểm soát của thực dân (thực dân Pháp) là sự kiện trường thi Nam Định, nơi diễn ra cảnh nhốn nháo, lai căng, 'lôi thôi sĩ tử' mà"
+   }
+  ],
+  "notes": []
+ },
+ "van-8-2-item-036": {
+  "hash": "ec1d5c69fccc",
+  "wrong": [],
+  "notes": []
  }
 }

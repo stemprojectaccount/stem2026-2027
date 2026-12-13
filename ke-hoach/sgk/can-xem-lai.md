@@ -2,7 +2,7 @@
 
 Đây là chỗ hai AI **không thống nhất**, chưa chắc bài sai. Người soạn giải lại, sai thì sửa file .md, đúng thì để nguyên. Thầy cô bộ môn là người quyết định cuối.
 
-Đã kiểm tra 821 bài, 78 bài có chỗ cần xem.
+Đã kiểm tra 853 bài, 84 bài có chỗ cần xem.
 
 ## toan-6-1-lesson-6 – Toán 6 – Bài 6 Luỹ thừa với số mũ tự nhiên
 - Nội dung: Ví dụ 2 sai: ban đầu có 3 viên, sau mỗi lượt gấp 3 lần. Sau lượt 1: 3·3=9; sau lượt 2: 9·3=27; sau lượt 3: 27·3=81 = 3^4. Bài giảng ghi 'Sau lượt 1 có 3·3=9 viên. Bước 2: Sau lượt 2 có 27 viên. Bước 3: Sau lượt 3 có 3^4=81 viên' — số liệu đúng nhưng lập luận 'Sau lượt 3 có 3^4' là sai vì ban đầu đã có 3 viên (3^1), sau 3 lượt là 3^4 đúng; tuy nhiên câu 'Sau lượt 1 có 3·3=9' đúng. Không có lỗi số liệu rõ ràng. Tuy nhiên, câu 'Sau lượt 3 có 3^4=81' là đúng. Vậy không có lỗi.
@@ -377,3 +377,38 @@ Bước 3: Xét phương án B, 'Phân tích nội dung tâm trạng và các y�
 - Xét phương án B (Truyện ngắn hiện đại): Tác phẩm này được viết theo thể loại kịch, không phải truyện ngắn.
 - Xét phương án C (Kịch bi thảm): 'Âm mưu và tình yêu' là một vở kịch nổi tiếng thuộc thể loại kịch bi thảm (được học trong chương trình Ngữ văn THCS Việt Nam).
 - Xét phương á
+
+## van-8-2-item-023 – Ngữ văn 8 –  Tập làm một bài thơ tự do
+- Câu 2: đáp án đang là **A**, AI thứ hai chọn **B**. Phân tích yêu cầu sáng tác thơ tự do: Thơ tự do không bị gò bó bởi niêm luật, vần điệu cứng nhắc như thơ cổ điển mà chú trọng vào cảm xúc tự nhiên và hình ảnh sinh động từ thực tế đời sống. Xét các phương án: Phương án A sai vì thơ tự do không dùng quy tắc gieo vần khó của thơ Đường luật. Phương án C sai vì thơ tự do không bắt buộc phải đếm số lượng từ ngữ gò bó trong từng dòng. Phương án D sai vì
+
+## van-9-2-item-068 – Ngữ văn 9 –  Về đích: Ngày hội với sách
+- Câu 4: đáp án đang là **D**, AI thứ hai chọn **B**. Phân tích các phương án trong công tác chuẩn bị cho ngày hội với sách: Phương án A sai vì trang trí khi chưa có kế hoạch sẽ gây lãng phí và hỗn loạn. Phương án B đúng vì việc lập kế hoạch chi tiết (mục đích, thời gian, địa điểm, phân công nhiệm vụ) luôn là bước đầu tiên và quan trọng nhất trong mọi sự kiện. Phương án C sai vì mời khách mời mà không chuẩn bị trước là bất khả thi và thiếu chuyên ngh
+
+## van-7-1-item-065 – Ngữ văn 7 –  Hội lồng tồng (Trần Quốc Vượng – Lê Văn Hảo – Dương Tất Từ)
+- Câu 3: đáp án đang là **C**, AI thứ hai chọn **B**. Phần lễ trong hội Lồng tồng (hội xuống đồng của đồng bào các dân tộc thiểu số vùng Việt Bắc) là phần mang tính tâm linh, tín ngưỡng, diễn ra với các nghi thức cúng tế trang nghiêm để tạ ơn thần linh, Thành hoàng làng, trời đất đã phù hộ cho mưa thuận gió hòa, mùa màng bội thu. Xét các phương án: Phương án A không phù hợp vì thể thao hiện đại và biểu diễn thời trang không phải là hoạt động phần lễ 
+- Câu 4: đáp án đang là **D**, AI thứ hai chọn **C**. Phân tích câu hỏi về lễ hội Lồng tồng (lễ hội xuống đồng của đồng bào các dân tộc thiểu số ở Việt Nam, đặc biệt là người Tày, Nùng). Xét từng phương án: Phương án A sai vì lễ hội mang không khí vui tươi, phấn khởi chứ không buồn bã, tĩnh lặng. Phương án B sai vì lễ hội là dịp vui chơi, sinh hoạt văn hóa cộng đồng chứ không căng thẳng, áp lực. Phương án C đúng vì phần hội có rất nhiều hoạt động sôi
+
+## van-7-1-item-067 – Ngữ văn 7 –  Viết văn bản tường trình
+- Câu 2: đáp án đang là **A**, AI thứ hai chọn **B**. Phần mở đầu của một văn bản tường trình (theo chuẩn chương trình Ngữ văn THCS Việt Nam) bắt buộc phải tuân theo thể thức hành chính, bao gồm: Quốc hiệu, tiêu ngữ, tên văn bản (Tường trình) và địa điểm, thời gian viết. Xét các phương án: Phương án A sai vì có 'lời chào hỏi' không đúng thể thức tường trình. Phương án B chính xác vì có đủ quốc hiệu, tiêu ngữ, tên văn bản và địa điểm, thời gian viết. 
+- Câu 3: đáp án đang là **C**, AI thứ hai chọn **B**. Bước 1: Tìm hiểu yêu cầu của đề bài về văn bản tường trình trong chương trình THCS. Văn bản tường trình là loại văn bản nhằm ghi lại một sự việc đã xảy ra (thường là sự việc vi phạm nội quy, sự cố...) để báo cáo với người có thẩm quyền. 
+Bước 2: Xét phương án A (Sử dụng nhiều từ ngữ biểu cảm...) - Sai, vì văn bản tường trình cần tính chính xác, khách quan, không lạm dụng từ ngữ biểu cảm.
+Bước 3: X
+- Câu 4: đáp án đang là **D**, AI thứ hai chọn **A**. Xét từng phương án:
+- Phương án A: Đơn dùng để trình bày nguyện vọng (ví dụ: xin nghỉ học, xin gia nhập Đội), còn tường trình dùng để kể lại một sự việc vi phạm hoặc sự việc xảy ra để làm rõ trách nhiệm. Đây là điểm khác biệt cơ bản về mục đích sử dụng. Nhận định này đúng.
+- Phương án B: Cả đơn và văn bản tường trình đều bắt buộc phải có chữ ký của người viết (và tùy trường hợp có thể cần chữ ký p
+
+## van-7-2-unit-7 – Ngữ văn 7 – Bài 7 Thế giới viễn tưởng
+- Câu 2: đáp án đang là **A**, AI thứ hai chọn **B**. Bước 1: Tìm hiểu khái niệm và đề tài thường gặp của truyện viễn tưởng. Truyện viễn tưởng thường khai thác các đề tài liên quan đến khoa học, công nghệ giả định, không gian vũ trụ, đại dương sâu thẳm, tương lai hoặc quá khứ xa xôi.
+Bước 2: Xét phương án A (Khám phá vũ trụ và các hành tinh khác) - Đây là đề tài rất phổ biến của truyện viễn tưởng.
+Bước 3: Xét phương án B (Cuộc sống sinh hoạt của ngườ
+- Câu 3: đáp án đang là **C**, AI thứ hai chọn **A**. Xét phương án A: Trí tưởng tượng bay bổng dựa trên khoa học. Đây là đặc trưng và yếu tố cốt lõi của thể loại truyện viễn tưởng, giúp tạo nên sức hấp dẫn cho người đọc. Phương án này đúng.
+Xét phương án B: Những sự kiện lịch sử đã diễn ra trong quá khứ. Đây là đặc điểm của truyện lịch sử hoặc kí sự, không phải cốt lõi của truyện viễn tưởng. Phương án này sai.
+Xét phương án C: Cốt truyện đơn giản ch
+- Câu 4: đáp án đang là **D**, AI thứ hai chọn **C**. Phân tích từng phương án đối với mục đích của việc học chủ đề 'Thế giới viễn tưởng' trong chương trình Ngữ văn THCS:
+- Phương án A: Giúp học sinh nắm vững các quy tắc làm thơ năm chữ. (Sai, đây là mục đích của việc học các văn bản thơ năm chữ, không liên quan đến thế giới viễn tưởng).
+- Phương án B: Rèn luyện kỹ năng giải các bài toán khoa học tự nhiên. (Sai, đây là mục đích của các môn học tự nhi
+
+## van-8-1-item-046 – Ngữ văn 8 –  Lễ xướng danh khoa Đinh Dậu (Trần Tế Xương)
+- Câu 2: đáp án đang là **A**, AI thứ hai chọn **B**. Đây là câu hỏi quen thuộc liên quan đến tác phẩm 'Vịnh khoa thi hương' của nhà thơ Trần Tế Xương (Tú Xương). Ta xét từng phương án: 
+- Phương án A: Buổi lễ đăng quang không phải là sự kiện chính được Tú Xương châm biếm trong bài thơ.
+- Phương án B: Kỳ thi chữ Hán dưới sự kiểm soát của thực dân (thực dân Pháp) là sự kiện trường thi Nam Định, nơi diễn ra cảnh nhốn nháo, lai căng, 'lôi thôi sĩ tử' mà
