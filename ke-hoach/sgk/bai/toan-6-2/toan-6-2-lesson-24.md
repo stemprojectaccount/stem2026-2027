@@ -2,7 +2,7 @@
 id: toan-6-2-lesson-24
 title: So sánh phân số. Hỗn số dương
 images:
-  - FractionStrips.PNG | Các dải phân số có cùng chiều dài toàn phần, đập vào mắt sự khác nhau giữa các phần như 1/2 và 1/3.
+  - FractionStrips.PNG | Các dải phân số có cùng chiều dài toàn phần, giúp quan sát sự khác nhau giữa các phần như 1/2 và 1/3.
 videos:
   - TSqn9H13UCc | Ôn lý thuyết trọng tâm về quy đồng, so sánh và hỗn số dương.
 sources:

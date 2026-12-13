@@ -58,7 +58,7 @@ D. $\frac{-2}{6}$
 Đáp án: A
 Giải thích: Nhân tử và mẫu của phân số đã cho với -2.
 
-3. Rút gọn $\frac{18}{-24}$.
+3. Rút gọn đến phân số tối giản $\frac{18}{-24}$.
 A. $\frac34$
 B. $\frac{-2}{3}$
 C. $\frac{-9}{12}$
