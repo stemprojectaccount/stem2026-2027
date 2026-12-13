@@ -4,6 +4,8 @@ title: Thực hành tiếng Việt
 nguon: gemini
 timanh: Vietnamese school classroom; teacher talking to students
 images:
+  - Spring with Flowers.jpg | Hoa nở rộ vào mùa xuân.
+  - Spring meadow flowers, Runnymede - geograph.org.uk - 4498578.jpg | Hoa đồng cỏ mùa xuân ở Anh.
 videos:
 ---
 ## Mục tiêu

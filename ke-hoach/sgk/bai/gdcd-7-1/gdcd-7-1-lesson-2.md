@@ -3,6 +3,8 @@ id: gdcd-7-1-lesson-2
 title: Quan tâm, cảm thông và chia sẻ
 timanh: children hugging; volunteers helping elderly
 images:
+  - Red cross volunteers.jpg | Tình nguyện viên Hội Chữ thập đỏ
+  - FEMA - 35444 - Red Cross deliving supplies to volunteers in Colorado.jpg | Hội Chữ thập đỏ phát nước cho tình nguyện viên ở Colorado, Mỹ
 videos:
   - iQlA5OHxpF8 | Giảng lại cả bài, hợp để nghe trước khi em xử lí tình huống.
   - Z26CafA5VMs | Bài giảng trên kênh VietJack Tiểu học & THCS.

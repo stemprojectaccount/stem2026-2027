@@ -4,6 +4,8 @@ title: Festivals around the world
 nguon: gemini
 timanh: world festival; international celebration
 images:
+  - Venice Carnival - Masked Lovers (2010).jpg | Lễ hội hóa trang ở Venice, Ý.
+  - Spring folk carnival, Varna, Bulgaria.jpg | Lễ hội mùa xuân ở Varna, Bungari.
 videos:
   - Eli0NOT-IOM | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - qQK69j8hYsw | Bài giảng trên kênh VietJack Tiểu học & THCS.

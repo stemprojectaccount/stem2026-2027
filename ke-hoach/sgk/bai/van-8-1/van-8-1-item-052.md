@@ -6,7 +6,6 @@ timanh: satirical poem book; writing notebook student
 images:
   - Oscar Wilde Caricature by James McNeill Whistler A.jpg | Tranh biếm họa Oscar Wilde của Whistler
   - Jules Alciatore caricature by Sidney Smith.jpg | Tranh biếm họa Jules Alciatore, chủ nhà hàng
-  - Oscar Wilde and lord Douglas caricature the new rattle 1893.jpg | Tranh biếm họa Oscar Wilde và Lord Douglas, 1893
 videos:
   - NwTjQqM4U38 | Bài giảng cùng bài trên YouTube.
   - u6oXMJCfdAQ | Bài giảng trên kênh VietJack Tiểu học & THCS.

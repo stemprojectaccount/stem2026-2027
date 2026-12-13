@@ -4,6 +4,9 @@ title: Thực hành tiếng Việt
 nguon: gemini
 timanh: vietnamese poetry books; students reading books
 images:
+  - Outlook of stilt house in Khe Ran village, Con Cuong, Nghe An, Vietnam①.jpg | Nhà sàn ở làng Khe Ran, Con Cuông, Nghệ An.
+  - Cat Ba Island, Vietnam, 20240131 1431 4699.jpg | Làng chài ven biển đảo Cát Bà, Việt Nam.
+  - Vietnam, Mui Ne harbor, Vietnamese women at work.jpg | Phụ nữ làm việc ở cảng Mũi Né.
 videos:
 ---
 ## Mục tiêu

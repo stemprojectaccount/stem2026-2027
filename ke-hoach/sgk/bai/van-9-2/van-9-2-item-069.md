@@ -4,6 +4,9 @@ title: Phát triển văn hoá đọc
 nguon: gemini
 timanh: reading books; teenagers reading library
 images:
+  - Mungar State School library, 2023.jpg | Thư viện trường Mungar State School, Úc, 2023.
+  - Library, Woombye State School, 2011 01.jpg | Thư viện Woombye State School, Úc, 2011.
+  - Library, Patricks Road State School, 2025.jpg | Thư viện Patricks Road State School, Úc, 2025.
 videos:
   - AOTAzGTZbys | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---

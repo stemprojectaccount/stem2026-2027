@@ -5,6 +5,9 @@ checked: yes
 nguon: gemini
 timanh: book challenge reading; library bookshelf
 images:
+  - Marburg asv2022-02 img06 Reitgasse.jpg | Hiệu sách N.G. Elwert ở Marburg, Đức.
+  - Paris 75005 Quai de Montebello Bouquinistes 20071014.jpg | Quầy sách cũ bên sông Seine, Paris, Pháp.
+  - Richard Booth's Bookshop 09.jpg | Hiệu sách Richard Booth tại Hay-on-Wye, Wales.
 videos:
 ---
 ## Mục tiêu

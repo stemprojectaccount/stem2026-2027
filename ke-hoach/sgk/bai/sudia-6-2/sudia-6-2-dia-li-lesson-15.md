@@ -5,6 +5,9 @@ checked: yes
 nguon: gemini
 timanh: sky atmosphere; weather wind
 images:
+  - Vrstvy atmosféry.svg | Các tầng của khí quyển
+  - Atmosphere composition diagram-en.svg | Sơ đồ thành phần của khí quyển
+  - Top of Atmosphere.jpg | Mặt Trăng khuyết nhìn qua đỉnh khí quyển
 videos:
   - OmCCXsNw2gQ | Bài giảng cùng bài trên YouTube.
   - bKTmX7fGaic | Bài giảng trên kênh VietJack Tiểu học & THCS.

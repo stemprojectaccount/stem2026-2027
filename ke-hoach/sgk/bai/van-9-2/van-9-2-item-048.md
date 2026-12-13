@@ -4,6 +4,9 @@ title: Thực hành tiếng Việt
 checked: yes
 timanh: Vietnamese textbook writing; student notebook
 images:
+  - Logo huyện Văn Yên, tỉnh Yên Bái, Việt Nam.svg | Logo huyện Văn Yên, tỉnh Yên Bái.
+  - Logo of Nghĩa Lộ Town, Yên Bái Province, Việt Nam.svg | Logo thị xã Nghĩa Lộ, tỉnh Yên Bái.
+  - Cây đại cổ.jpg | Cây đại cổ trên 700 tuổi gần chùa Hoa Yên.
 videos:
 ---
 ## Mục tiêu

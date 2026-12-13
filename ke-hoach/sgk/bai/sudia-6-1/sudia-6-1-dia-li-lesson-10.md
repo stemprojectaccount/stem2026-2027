@@ -5,6 +5,9 @@ checked: yes
 nguon: gemini
 timanh: Earth interior structure; tectonic plates map
 images:
+  - Earth poster.svg | Sơ đồ cấu tạo Trái Đất
+  - Earth Differentiation.png | Trái Đất ban đầu là hỗn hợp nóng chảy
+  - Structure de PREM 1.png | Lớp vỏ và manti trên trong mô hình PREM
 videos:
   - b8FO7405wV0 | Bài giảng cùng bài trên YouTube.
   - INc2oNGlxvU | Bài giảng trên kênh VietJack Tiểu học & THCS.

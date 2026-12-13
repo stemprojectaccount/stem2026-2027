@@ -4,6 +4,8 @@ title: Thực hành tiếng Việt
 nguon: gemini
 timanh: vietnamese textbook open; studying literature class
 images:
+  - Books on shelves (121).jpg | Kệ sách ngành nhân văn ở thư viện.
+  - Shelves in Wisdom Library.jpg | Sách xếp ngay ngắn trên kệ thư viện.
 videos:
 ---
 ## Mục tiêu

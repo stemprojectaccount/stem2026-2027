@@ -4,6 +4,8 @@ title: Hệ nội tiết ở người
 nguon: gemini
 timanh: human endocrine system; endocrine glands anatomy
 images:
+  - Endocrine English.svg | Sơ đồ hệ nội tiết của người
+  - Endocrine glands & their hormones.svg | Các tuyến nội tiết và hormone của chúng
 videos:
   - OUDhaF0Wu6A | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 ---

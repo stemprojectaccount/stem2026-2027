@@ -4,6 +4,8 @@ title: Kiều ở lầu Ngưng Bích (trích Truyện Kiều, Nguyễn Du)
 nguon: gemini
 timanh: lonely tower sea; sad girl sunset
 images:
+  - Sunset Seaside 3750.jpg | Hoàng hôn trên bãi biển đẹp.
+  - Seaside Momochi Seaside Park the sunset Momochihama 2-chōme Sawara-ku Fukuoka 20240116.jpg | Hoàng hôn bên biển Momochi, Fukuoka, Nhật Bản.
 videos:
   - _V8UlPTtuWs | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - hicA9-mdCRQ | Bài giảng trên kênh VietJack Tiểu học & THCS.

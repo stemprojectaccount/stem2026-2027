@@ -4,6 +4,9 @@ title: Khu Trung tâm Hoàng thành Thăng Long – Hà Nội
 nguon: gemini
 timanh: Imperial Citadel of Hanoi; ancient citadel gate
 images:
+  - Cổng trái Đoan Môn, Hoàng thành Thăng Long, Hà Nội 001.JPG | Cổng trái Đoan Môn, Hoàng thành Thăng Long.
+  - Chữ Hán trên Đoan Môn, Hoàng thành Thăng Long, Hà Nội 001.JPG | Chữ Hán trên Đoan Môn, Hoàng thành Thăng Long.
+  - Cây cảnh, Hoàng thành Thăng Long, Hà Nội 001.JPG | Cây cảnh trong Hoàng thành Thăng Long.
 videos:
   - m_IANFtD40c | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---

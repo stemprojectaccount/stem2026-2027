@@ -3,6 +3,9 @@ id: van-9-2-item-017
 title: Tiếng Việt (Lưu Quang Vũ)
 timanh: egret rice field Vietnam; bamboo village Vietnam
 images:
+  - Vietnamese calligraphy in Ecopark 2016 01.jpg | Thư pháp tiếng Việt tại Ecopark, năm 2016.
+  - Latin script written in Vietnamese calligraphic-style.jpg | Chữ Latin viết theo lối thư pháp Trung Hoa.
+  - Vietnamese calligraphic posters at the EcoSunday Market, Ecopark (2018) 01.jpg | Tranh thư pháp chữ Hán tại chợ Ecopark, 2018.
 videos:
   - IVs-5qlH6rc | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
   - ZFQlZ0hWC2o | Bài giảng trên kênh VietJack Tiểu học & THCS.

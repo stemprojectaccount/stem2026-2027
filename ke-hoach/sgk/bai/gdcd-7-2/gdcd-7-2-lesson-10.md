@@ -4,6 +4,8 @@ title: Quyền và nghĩa vụ của công dân trong gia đình
 nguon: gemini
 timanh: family responsibilities; Vietnamese family
 images:
+  - Vietnamese family daily meal, by Baoothersks.jpg | Bữa cơm gia đình Việt Nam hằng ngày.
+  - Family meal, Japan LCCN2002716187.jpg | Bữa cơm gia đình ở Nhật Bản.
 videos:
   - 8BUOvEJngn0 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---

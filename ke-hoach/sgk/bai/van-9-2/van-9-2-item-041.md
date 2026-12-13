@@ -4,6 +4,9 @@ title: Trình bày ý kiến về một sự việc có tính thời sự (trong
 checked: yes
 timanh: student public speaking; classroom presentation
 images:
+  - Old man reading newspaper early in the morning at Basantapur-IMG 6800.jpg | Cụ già đọc báo sáng sớm ở Basantapur, Nepal.
+  - Reading a newspaper. Catania, Italy.jpg | Đọc báo tại Catania, nước Ý.
+  - Man reading a newspaper at a café terrace in Athens, Greece - 1979.jpg | Người đàn ông đọc báo ở Athens, Hy Lạp, 1979.
 videos:
   - xnJoUjThPjY | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---

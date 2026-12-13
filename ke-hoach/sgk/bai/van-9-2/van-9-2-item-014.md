@@ -4,6 +4,8 @@ title: Ba viên ngọc bích (trích, Phạm Cao Củng)
 timanh: Hanoi 1930s street; magnifying glass
 review: bài viết tập trung vào tác giả, thám tử Kỳ Phát và cách đọc; chi tiết cốt truyện đoạn trích cần thầy cô bổ sung
 images:
+  - Cong tubes (Jade on left, stone on right) possibly Liangzhu period southern China (3300-2200 BCE).jpg | Ống ngọc cong, có lẽ thời Lương Chử, Trung Quốc.
+  - Jade Stone Forest (6).jpg | Rừng đá Quảng Tây, Trung Quốc.
 videos:
   - L-jXZ7hr_q8 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---

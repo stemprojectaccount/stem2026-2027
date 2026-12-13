@@ -2,6 +2,9 @@
 id: van-9-2-item-034
 title: Thực hành tiếng Việt
 images:
+  - A-Bomb Dome.jpg | Người dân Hiroshima đi qua Mái vòm nguyên tử.
+  - HiroshimaPeaceMemorialPanorama-2.jpg | Toàn cảnh Công viên Hòa bình Hiroshima.
+  - Genbaku Dome04-r.JPG | Mái vòm Genbaku, tỉnh Hiroshima, Nhật Bản.
 videos:
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-9-tap-hai.4714685580

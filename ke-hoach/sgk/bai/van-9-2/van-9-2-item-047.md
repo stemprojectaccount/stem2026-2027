@@ -4,6 +4,9 @@ title: Yên Tử, núi thiêng (Thi Sảnh)
 checked: yes
 timanh: Yên Tử pagoda; Yen Tu mountain Quang Ninh
 images:
+  - Núi Yên Tử.jpg | Núi Yên Tử, tỉnh Quảng Ninh.
+  - Đường lên Yên Tử.jpg | Con đường lên núi Yên Tử, Quảng Ninh.
+  - Hoa Yên.JPG | Chùa Hoa Yên trên núi Yên Tử, Quảng Ninh.
 videos:
   - d52OoMS0zw8 | Giảng bài 9: Yên Tử, núi thiêng.
   - XWvw02SwtRc | Bài giảng trên kênh VietJack Tiểu học & THCS.

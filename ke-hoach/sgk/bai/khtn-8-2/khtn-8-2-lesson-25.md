@@ -4,6 +4,9 @@ title: Thực hành đo cường độ dòng điện và hiệu điện thế
 nguon: gemini
 timanh: ammeter voltmeter; electrical circuit measurement
 images:
+  - Series circuit 1 bulb with ammeters.png | Mạch nối tiếp một bóng đèn, gắn hai ampe kế.
+  - Series circuit 1 bulb with voltmeters.png | Mạch nối tiếp một bóng đèn, gắn hai vôn kế.
+  - Series circuit 1 bulb both meters.png | Mạch một bóng đèn, gắn ampe kế và vôn kế.
 videos:
   - aQE2ICkHq5s | Bài giảng cùng bài trên YouTube.
   - 3mBVqlW8OSo | Bài giảng trên kênh VietJack Tiểu học & THCS.

@@ -4,6 +4,9 @@ title: Hệ bài tiết ở người
 nguon: gemini
 timanh: human urinary system; kidney anatomy diagram
 images:
+  - Kidney section vertical.png | Mặt cắt dọc của quả thận
+  - Human Kidney (NIH BioArt 229).png | Hình minh họa thận người
+  - Didactic model of a mammal Kidney with numbered parts.png | Mô hình thận có các phần đánh số
 videos:
   - XNukv89C_JE | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 ---

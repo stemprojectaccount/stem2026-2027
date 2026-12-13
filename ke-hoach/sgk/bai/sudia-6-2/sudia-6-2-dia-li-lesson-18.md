@@ -4,6 +4,9 @@ title: Thực hành: Phân tích biểu đồ nhiệt độ, lượng mưa
 nguon: gemini
 timanh: climate chart weather graph; temperature precipitation chart
 images:
+  - 250mm Rain Gauge.jpg | Dụng cụ đo lượng mưa 250 mm
+  - AcuRite Wireless Digital Rain Gauge - Sarah Stierch 01.jpg | Máy đo lượng mưa điện tử không dây
+  - Ott Pluvio2 S rain gauge SMEAR-Agri Viikki.jpg | Máy đo mưa Ott Pluvio 2 S ở Helsinki
 videos:
   - H06bHQd5OqU | Bài giảng cùng bài trên YouTube.
   - v3knwTdnqw0 | Bài giảng trên kênh VietJack Tiểu học & THCS.

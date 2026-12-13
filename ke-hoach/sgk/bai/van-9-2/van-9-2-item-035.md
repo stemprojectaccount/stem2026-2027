@@ -2,6 +2,9 @@
 id: van-9-2-item-035
 title: Biến đổi khí hậu – mối đe doạ sự tồn vong của hành tinh chúng ta (trích Phát biểu của Tổng Thư kí Liên hợp quốc về biến đổi khí hậu, An-tô-ni-ô Gu-tê-rét)
 images:
+  - Climate change numbered.svg | Các yếu tố tác động đến biến đổi khí hậu.
+  - 20200118 Global warming and climate change - vertical block diagram - causes effects feedback.png | Sơ đồ nguyên nhân, hệ quả nóng lên toàn cầu.
+  - 20200505 Global warming variability - Northern vs Southern hemispheres.svg | Biểu đồ nhiệt độ Bắc và Nam bán cầu.
 videos:
   - xIJqVvhaQVI | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:

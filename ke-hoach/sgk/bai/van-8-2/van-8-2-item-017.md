@@ -4,6 +4,8 @@ title: Đồng chí (Chính Hữu)
 nguon: gemini
 timanh: Vietnamese soldier comradeship poetry; Chinh Huu Dong Chi poem illustration
 images:
+  - The Museum of Dien Bien Phu Victory (front, 2022).jpg | Bảo tàng Chiến thắng Điện Biên Phủ.
+  - Facade of Museum through Foliage - Dien Bien Phu Victory Museum - Dien Bien Phu - Vietnam (48159218337).jpg | Mặt tiền bảo tàng Điện Biên Phủ.
 videos:
   - qxItGAQmPxg | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - 9R3MA3xQ9NU | Bài giảng trên kênh VietJack Tiểu học & THCS.

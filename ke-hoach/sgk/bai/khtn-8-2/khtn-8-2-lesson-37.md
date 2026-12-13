@@ -4,6 +4,9 @@ title: Hệ thần kinh và các giác quan ở người
 nguon: gemini
 timanh: human nervous system; sensory organs anatomy
 images:
+  - Human brain NIH.png | Hình minh họa não người
+  - Human-brain-vector.svg | Não người nhìn từ bên
+  - Skull and brain normal human.svg | Sơ đồ hộp sọ và não người
 videos:
   - l6s8UTs7y_E | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 ---

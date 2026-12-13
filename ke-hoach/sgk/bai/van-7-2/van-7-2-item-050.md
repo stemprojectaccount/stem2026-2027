@@ -4,6 +4,9 @@ title: Lễ rửa làng của người Lô Lô (Phạm Thuỳ Dung)
 nguon: gemini
 timanh: Lolo ethnic festival Vietnam; traditional ritual mountains Vietnam
 images:
+  - Lũng Cú, Đồng Văn, Hà Giang, Vietnam - panoramio (2).jpg | Vùng Lũng Cú, Đồng Văn, nơi có người Lô Lô sinh sống
+  - Sủng Là, Đồng Văn, Hà Giang, Vietnam - panoramio.jpg | Sủng Là trên cao nguyên đá Đồng Văn
+  - Terraced paddy fields, Ha Giang, Vietnam.jpg | Ruộng bậc thang ở Hà Giang
 videos:
   - TgCZhMlsnxo | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - tVrrcDdwptg | Bài giảng trên kênh VietJack Tiểu học & THCS.

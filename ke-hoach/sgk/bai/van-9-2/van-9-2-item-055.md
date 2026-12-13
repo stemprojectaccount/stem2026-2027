@@ -4,6 +4,9 @@ title: Thuyết minh về một danh lam thắng cảnh hay một di tích lịc
 nguon: gemini
 timanh: historic citadel vietnam; ancient temple architecture
 images:
+  - Halong Bay in Vietnam.jpg | Vịnh Hạ Long, Việt Nam.
+  - Bai Chay beach, Ha Long, Vietnam, 20240129 0915 3958.jpg | Bãi Cháy, Hạ Long, Việt Nam.
+  - Hạ Long Bay, Ti Tốp Island, 2020-01 CN-01.jpg | Vịnh Hạ Long nhìn từ đảo Ti Tốp.
 videos:
   - wIm27CvUxMI | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - G3w23y_jLoU | Bài giảng trên kênh VietJack Tiểu học & THCS.

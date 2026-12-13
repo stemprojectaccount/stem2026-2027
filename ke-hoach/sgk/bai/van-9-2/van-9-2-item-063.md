@@ -4,6 +4,9 @@ title: Đọc để trưởng thành
 nguon: gemini
 timanh: reading books students; teenagers studying library
 images:
+  - Girl reading a book (15072194361).jpg | Một cô gái đang đọc sách.
+  - Eva Dora Cowdery Young Girl Reading a Book.jpg | Tranh Cô gái đọc sách của Eva Dora Cowdery.
+  - Thai girl reading a book.JPG | Cô gái Thái Lan tên Kreem đang đọc sách.
 videos:
 ---
 ## Mục tiêu

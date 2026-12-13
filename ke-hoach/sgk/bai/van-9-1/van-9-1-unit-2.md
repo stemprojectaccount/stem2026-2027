@@ -3,6 +3,8 @@ id: van-9-1-unit-2
 title: Những cung bậc tâm trạng
 timanh: moon lute Vietnam; rain on window
 images:
+  - Ðàn Tranh.jpg | Đàn tranh 16 dây, nhạc cụ dân tộc.
+  - Ps 1404537182 195.jpg | Đàn tranh 17 dây khảm trai.
 videos:
 ---
 ## Mục tiêu

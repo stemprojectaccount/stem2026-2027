@@ -4,6 +4,8 @@ title: Sắp xếp và lọc dữ liệu
 nguon: gemini
 timanh: spreadsheet sort filter; data table sorting
 images:
+  - WIP Table Excel Data.jpg | Ví dụ dữ liệu bảng tính trong Excel.
+  - Contoh Pengaplikasian Fungsi Concatenate dan Textsplit.jpg | Ảnh chụp màn hình Excel về hàm nối và tách chữ.
 videos:
   - yb-EAWEzoCc | Bài giảng cùng bài trên YouTube.
   - iChpdsJcT0Y | Bài giảng trên kênh VietJack Tiểu học & THCS.

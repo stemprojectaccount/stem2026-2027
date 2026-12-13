@@ -4,6 +4,9 @@ title: Điều hoà môi trường trong của cơ thể người
 nguon: gemini
 timanh: human body balance diagram; internal environment homeostasis biology
 images:
+  - Blood glucose steady state.svg | Sơ đồ đường huyết ở trạng thái cân bằng
+  - Blood glucose control.png | Gan và glycogen góp phần điều hòa đường huyết
+  - Suckale08 fig3 glucose insulin day.png | Đồ thị đường huyết và insulin trong ngày
 videos:
   - 9xFSAzzm8LU | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 ---

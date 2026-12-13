@@ -5,6 +5,9 @@ checked: yes
 nguon: gemini
 timanh: tectonic plates movement; mountain building process
 images:
+  - Gebirgsfaltung am Fusse des Fronalpstock (2014).jpg | Nếp uốn núi ở chân dãy Fronalpstock
+  - Mt hotham summer scenery02 edit.jpg | Cảnh núi Hotham mùa hè ở Victoria, Úc
+  - Mt Sugarloaf (1238m) by Lake Heron, New Zealand.jpg | Núi Sugarloaf bên hồ Heron ở New Zealand
 videos:
   - 7FKdo6uUHBs | Bài giảng cùng bài trên YouTube.
   - S0ZMM8YmChA | Bài giảng trên kênh VietJack Tiểu học & THCS.

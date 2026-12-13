@@ -4,6 +4,9 @@ title: Hệ hô hấp ở người
 nguon: gemini
 timanh: human respiratory system; lungs breathing diagram
 images:
+  - Anatomytool Lungs and chest wall English.jpg | Phổi và thành ngực của cơ thể
+  - Thorax Lung 3d from ct scans.jpg | Phổi tái tạo 3D từ ảnh CT
+  - Birikak.png | Hình minh họa phổi của người
 videos:
   - SNphbCGJbuw | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 ---

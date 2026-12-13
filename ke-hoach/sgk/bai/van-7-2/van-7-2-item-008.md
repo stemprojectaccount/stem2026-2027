@@ -2,6 +2,8 @@
 id: van-7-2-item-008
 title: Thực hành tiếng Việt
 images:
+  - Rice Farmer in Hoi An, Vietnam.jpg | Nông dân bên ruộng lúa ở Hội An.
+  - Rice Cultivation Vietnam farmers.1024x768.jpg | Nông dân trồng lúa ở Việt Nam.
 videos:
 ---
 ## Mục tiêu

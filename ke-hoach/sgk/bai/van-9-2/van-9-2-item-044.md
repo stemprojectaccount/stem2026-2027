@@ -4,6 +4,9 @@ title: Chuẩn bị hành trang (Vũ Khoan)
 checked: yes
 timanh: Vietnamese students classroom; students computer lab
 images:
+  - Study-abroad students of Qing Dynasty.jpg | Du học sinh thời nhà Thanh, Trung Quốc.
+  - First female study-abroad students.jpg | Nữ du học sinh Nhật Bản đầu tiên sang Mỹ.
+  - International Students House London.jpg | Nhà sinh viên quốc tế tại London, Anh.
 videos:
   - ttpCEJpztVc | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---

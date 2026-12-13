@@ -4,6 +4,9 @@ title: Hệ vận động ở người
 nguon: gemini
 timanh: human skeleton model; muscular system anatomy
 images:
+  - Human skeleton front en.svg | Sơ đồ bộ xương người nhìn từ trước
+  - Human skeleton back en.svg | Sơ đồ bộ xương người nhìn từ sau
+  - Haultain and Ferguson - female skeleton in colour.svg | Bộ xương người nữ được tô màu
 videos:
   - 1k716WZNhmk | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---

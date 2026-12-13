@@ -5,6 +5,9 @@ checked: yes
 nguon: gemini
 timanh: active volcano; seismograph station
 images:
+  - Structure volcano numbered.svg | Sơ đồ minh họa núi lửa phun trào
+  - Tavurvur volcano edit.jpg | Núi lửa Tavurvur ở Papua New Guinea
+  - Fimmvorduhals 2010 03 27 dawn.jpg | Núi lửa phun lúc hoàng hôn
 videos:
   - FmtBU8nHrdE | Bài giảng cùng bài trên YouTube.
   - WR4VwqoGvxE | Bài giảng trên kênh VietJack Tiểu học & THCS.

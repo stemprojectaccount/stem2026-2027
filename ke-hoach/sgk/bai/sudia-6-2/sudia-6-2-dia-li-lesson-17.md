@@ -5,6 +5,9 @@ checked: yes
 nguon: gemini
 timanh: weather forecast climate change; earth atmosphere weather
 images:
+  - Climate change numbered.svg | Các yếu tố ảnh hưởng đến biến đổi khí hậu
+  - 20200118 Global warming and climate change - vertical block diagram - causes effects feedback.png | Sơ đồ nguyên nhân và hệ quả nóng lên
+  - River is dying.jpg | Sông bị ảnh hưởng bởi biến đổi khí hậu
 videos:
   - zwu_w_H-4Gc | Bài giảng cùng bài trên YouTube.
   - 53PabizQldI | Bài giảng trên kênh VietJack Tiểu học & THCS.

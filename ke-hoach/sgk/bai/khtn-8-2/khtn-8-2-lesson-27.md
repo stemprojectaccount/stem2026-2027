@@ -4,6 +4,8 @@ title: Thực hành đo năng lượng nhiệt bằng joulemeter
 nguon: gemini
 timanh: science lab joulemeter; measuring thermal energy
 images:
+  - Aluminium Calorimeter.jpg | Nhiệt lượng kế bằng nhôm.
+  - Ice-calorimeter.jpg | Nhiệt lượng kế băng của Lavoisier.
 videos:
   - rlJIYCdO9X4 | Bài giảng cùng bài trên YouTube.
   - pkj82U0wQYA | Bài giảng trên kênh VietJack Tiểu học & THCS.

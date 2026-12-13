@@ -3,6 +3,8 @@ id: tin-8-2-lesson-11a
 title: Sử dụng bản mẫu tạo bài trình chiếu
 timanh: presentation slide; slide show presentation
 images:
+  - Power point presentation in class room.jpg | Trình chiếu PowerPoint trong lớp học.
+  - Microsoft PowerPoint 2013-2019 logo.svg | Biểu tượng Microsoft PowerPoint 2013-2019.
 videos:
   - R_FiZonbsFU | Bài giảng làm mẫu cách mở bản mẫu, thay nội dung và chèn đường dẫn vào trang chiếu.
   - rnt_7TRCF74 | Bài giảng trên kênh VietJack Tiểu học & THCS.

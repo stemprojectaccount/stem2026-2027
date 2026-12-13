@@ -4,6 +4,9 @@ title: Năng lượng nhiệt và nội năng
 nguon: gemini
 timanh: hot water steam; metal spoon in hot tea
 images:
+  - CelsiusKelvinThermometer.jpg | Nhiệt kế hiển thị cả độ C và kelvin.
+  - Medical mercury thermometer with velvet-lined cardboard box - focus stack (2020-05-25).jpg | Nhiệt kế y tế thủy ngân và hộp bảo quản.
+  - 2023 Termometr kuchenny.jpg | Nhiệt kế nấu ăn dùng trong bếp.
 videos:
   - wPeRi6cF2c8 | Bài giảng cùng bài trên YouTube.
   - 6upqE1iLcJQ | Bài giảng trên kênh VietJack Tiểu học & THCS.

@@ -4,6 +4,9 @@ title: Văn học – lịch sử tâm hồn
 nguon: gemini
 timanh: teen reading books; students in library
 images:
+  - Liji 2.jpg | Kinh Lễ Ký, một trong Ngũ Kinh của Nho giáo.
+  - 13-11-02-olb-by-RalfR-03.jpg | Thư viện khoa học Upper Lusatia ở Görlitz, Đức.
+  - Grandes Heures Anne de Bretagne Saint Marc.jpg | Thánh Marc, tranh thu nhỏ trong sách Grandes Heures.
 videos:
 ---
 ## Mục tiêu

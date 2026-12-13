@@ -4,6 +4,8 @@ title: Sự truyền nhiệt
 nguon: gemini
 timanh: heat transfer examples; hot and cold objects
 images:
+  - Heat Conduction through three solid walls.png | Dẫn nhiệt qua ba bức tường rắn.
+  - Heat-conduction-between-two-resavoirs.svg | Dẫn nhiệt giữa hai nguồn nhiệt.
 videos:
   - hBSQaYvwxp0 | Bài giảng cùng bài trên YouTube.
   - l08jKoLlNQQ | Bài giảng trên kênh VietJack Tiểu học & THCS.

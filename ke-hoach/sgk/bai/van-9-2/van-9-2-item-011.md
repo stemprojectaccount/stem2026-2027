@@ -3,6 +3,9 @@ id: van-9-2-item-011
 title: Kể một câu chuyện tưởng tượng
 timanh: storytelling campfire; microphone stage
 images:
+  - Fantasy Afrt The Dragon Revives.png | Rồng tỉnh giấc khi băng ở cực tan chảy.
+  - Fantasy Fiction magazine cover November 1953 by Hannes Bok.jpg | Bìa tạp chí Fantasy Fiction tháng 11 năm 1953.
+  - A. Merrit's Fantasy Magazine October 1950.jpg | Bìa tạp chí Fantasy, tháng 10 năm 1950.
 videos:
   - EkYHKgbxubA | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - S5QQ6nyuOm8 | Bài giảng trên kênh VietJack Tiểu học & THCS.

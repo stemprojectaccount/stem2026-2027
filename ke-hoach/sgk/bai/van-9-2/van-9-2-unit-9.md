@@ -4,6 +4,9 @@ title: Đi và suy ngẫm
 checked: yes
 timanh: Vietnam landscape travel; Ha Long Bay
 images:
+  - River and tourists boats, northern Vietnam.jpg | Thuyền du lịch trên sông ở miền Bắc Việt Nam.
+  - View of sea from Titov Island, Ha Long Bay, Vietnam, 20240128 1337 3732.jpg | Thuyền du lịch trên biển, Vịnh Hạ Long.
+  - Vietnam 08 - 176 - tourists visiting a minority village (3186676457).jpg | Du khách đi thuyền thăm làng dân tộc thiểu số.
 videos:
 ---
 ## Mục tiêu

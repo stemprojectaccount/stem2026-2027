@@ -2,6 +2,9 @@
 id: van-9-2-item-029
 title: Miền quê (Nguyễn Khoa Điềm)
 images:
+  - Panen padi di sawah.jpg | Gặt lúa thủ công trên ruộng
+  - Four seasons (4260985963).jpg | Bốn mùa rõ rệt ở Hàn Quốc
+  - Majestic Mount Isarog Horizon.jpg | Cảnh đồng quê yên bình dưới núi Isarog
 videos:
   - -p7laAY6pCo | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:

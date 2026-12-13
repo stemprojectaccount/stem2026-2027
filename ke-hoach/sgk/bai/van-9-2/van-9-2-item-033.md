@@ -2,6 +2,9 @@
 id: van-9-2-item-033
 title: Đấu tranh cho một thế giới hoà bình (trích, Ga-bri-en Gác-xi-a Mác-két)
 images:
+  - Hiroshima montage2.jpg | Ghép ảnh thành phố Hiroshima, Nhật Bản.
+  - 20100722 Hiroshima Shukkeien 4387.jpg | Vườn Shukkei-en ở thành phố Hiroshima, Nhật Bản.
+  - City of Hiroshima 1952 SLNSW FL9760667.jpg | Đài tưởng niệm hòa bình Hiroshima năm 1952.
 videos:
   - KjDGjrLo1h8 | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
   - X9qlkY1rdkg | Bài giảng trên kênh VietJack Tiểu học & THCS.

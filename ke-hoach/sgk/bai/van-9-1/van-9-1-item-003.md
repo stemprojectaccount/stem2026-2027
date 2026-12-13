@@ -3,6 +3,8 @@ id: van-9-1-item-003
 title: Chuyện người con gái Nam Xương (Nguyễn Dữ)
 timanh: shadow on wall; oil lamp night
 images:
+  - Chinese Lantern (made with paper).jpg | Đèn lồng giấy cầm tay dịp Trung thu.
+  - White paper lanterns hanging in Buden Yasaka Shrine in Kyoto Japan.jpg | Đèn giấy treo ở đền Yasaka, Nhật Bản.
 videos:
   - gnGyH8FSgn4 | Giảng lần lượt nhân vật Vũ Nương và các chi tiết kì ảo của truyện.
   - APqA3PoVCR0 | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

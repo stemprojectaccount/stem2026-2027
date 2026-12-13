@@ -5,6 +5,8 @@ checked: yes
 nguon: gemini
 timanh: battlefield landscape; poem book
 images:
+  - Lối vào chùa Phổ Minh (3885413985).jpg | Lối vào chùa Phổ Minh, Nam Định.
+  - Bich Dong2 tango7174.JPG | Chùa Trung, Bích Động, tỉnh Ninh Bình.
 videos:
   - rm5kyltOK5E | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---

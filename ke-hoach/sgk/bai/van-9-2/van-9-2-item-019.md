@@ -2,6 +2,9 @@
 id: van-9-2-item-019
 title: Mưa xuân (Nguyễn Bính)
 images:
+  - Spring Rain by William Anderson Coffin.jpg | Tranh sơn dầu Mưa xuân của William Anderson Coffin.
+  - Shimomura Kanzan - Spring Rain (right screen).jpg | Tranh Mưa xuân của Shimomura Kanzan.
+  - Spring rain on the way 22-02-2026. Học Phi Street E5.jpg | Mưa xuân đầu tiên trên đường Học Phi, 2026.
 videos:
   - nZGEPdjXZlE | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
   - r_fvSuOaK_U | Bài giảng trên kênh VietJack Tiểu học & THCS.

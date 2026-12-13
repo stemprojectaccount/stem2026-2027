@@ -2,6 +2,9 @@
 id: van-9-2-item-037
 title: Bài ca chúc Tết thanh niên (Phan Bội Châu)
 images:
+  - Portrait of Phan Bội Châu 1928.jpg | Chân dung Phan Bội Châu, năm 1928.
+  - Phan Bội Châu Monument HUẾ (2024).jpg | Tượng đài Phan Bội Châu tại Huế, năm 2024.
+  - Mr. Phan Bội Châu and Asaba Sakitarō Monument.jpg | Cụ Phan Bội Châu cùng dân làng Asaba, Nhật Bản.
 videos:
   - AYGSVrGnR4A | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
   - qgaNHbk_IZM | Bài giảng trên kênh VietJack Tiểu học & THCS.

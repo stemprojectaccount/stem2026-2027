@@ -2,6 +2,8 @@
 id: van-7-2-item-006
 title: Thực hành tiếng Việt
 images:
+  - Green pond frog (Euphlyctis hexadactylus).jpg | Ếch xanh sống trong ao.
+  - 2013-09-05-frog-in-pond-1.jpg | Con ếch đang sống trong ao nước.
 videos:
 ---
 ## Mục tiêu

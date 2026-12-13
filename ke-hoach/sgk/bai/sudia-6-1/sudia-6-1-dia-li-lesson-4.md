@@ -4,6 +4,8 @@ title: Kí hiệu và bảng chú giải bản đồ. Tìm đường đi trên b
 checked: yes
 nguon: gemini
 images:
+  - Hiker's compass, Crockunna - geograph.org.uk - 3534383.jpg | La bàn của người đi bộ đường dài.
+  - Oregon Badlands Wilderness Map (13273318533).jpg | Bản đồ vùng hoang dã Oregon, Mỹ.
 videos:
   - y0Zyjeeutlc | Bài giảng cùng bài trên YouTube.
   - VPmb67ajIeM | Bài giảng trên kênh VietJack Tiểu học & THCS.

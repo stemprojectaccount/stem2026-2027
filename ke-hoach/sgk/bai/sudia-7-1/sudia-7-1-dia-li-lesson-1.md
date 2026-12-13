@@ -5,6 +5,9 @@ checked: yes
 nguon: gemini
 timanh: Europe map; Europe landscape
 images:
+  - Malojapass Böhringer 2018.jpg | Đèo Maloja lúc giờ xanh
+  - Julian Alps with Prisojnik and Razor.jpg | Dãy Julian Alps nhìn từ Kranjska Gora
+  - Hochtor from Hesshütte, Ennstal Alps, Austria.jpg | Núi Hochtor ở dãy Alps, nước Áo
 videos:
   - 6P-Btf1AlEc | Bài giảng cùng bài trên YouTube.
 ---

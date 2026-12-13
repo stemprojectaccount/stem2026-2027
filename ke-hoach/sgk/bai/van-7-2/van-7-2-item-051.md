@@ -2,6 +2,9 @@
 id: van-7-2-item-051
 title: Bản tin về hoa anh đào (Nguyễn Vĩnh Nguyên)
 images:
+  - Cherry blossom, Japan; March 2013 (03).jpg | Hoa anh đào nở rộ ở Nhật Bản.
+  - Lake Kawaguchiko Sakura Mount Fuji 4.JPG | Hoa anh đào và núi Phú Sĩ.
+  - Rail tracks and cherry trees in Ashino Park.jpg | Đường ray xe lửa giữa hàng anh đào.
 videos:
   - xW8WtpvhxTI | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:

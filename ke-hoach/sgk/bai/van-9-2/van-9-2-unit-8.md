@@ -2,6 +2,9 @@
 id: van-9-2-unit-8
 title: Tiếng nói của lương tri
 images:
+  - Bakearen Usoa.jpg | Tác phẩm Bakearen Usoa tại Donostia, Tây Ban Nha.
+  - Peace symbol and peace cranes - Melbourne Vigil for Japan.jpg | Biểu tượng hòa bình và hạc giấy tại Melbourne, Úc.
+  - Peace Symbols.png | Nhiều biểu tượng hòa bình khác nhau.
 videos:
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-9-tap-hai.4714685580

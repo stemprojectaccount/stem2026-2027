@@ -3,6 +3,8 @@ id: anh-8-1-unit-1
 title: Leisure time
 timanh: origami paper crane; friendship bracelet making
 images:
+  - Kite flying over Pasing 04.jpg | Thả diều ở Munich, Đức.
+  - Dalian Liaoning China Flying-a-kite-01.jpg | Thả diều ở Đại Liên, Trung Quốc.
 videos:
   - 87w9TQki8l8 | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - T4CDuVgw-wI | Bài giảng trên kênh VietJack Tiểu học & THCS.

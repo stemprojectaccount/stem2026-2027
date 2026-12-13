@@ -4,6 +4,9 @@ title: Quảng bá giá trị của sách
 nguon: gemini
 timanh: teenage students reading books; school library book exhibition
 images:
+  - Noto Emoji v2.034 1f4da.svg | Biểu tượng quyển sách màu, theo bộ Noto Emoji.
+  - Three stacked books Pinhead icon.svg | Biểu tượng ba cuốn sách xếp chồng lên nhau.
+  - Books stack icon.svg | Biểu tượng chồng sách đơn giản.
 videos:
 ---
 ## Mục tiêu

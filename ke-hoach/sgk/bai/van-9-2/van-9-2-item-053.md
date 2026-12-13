@@ -4,6 +4,9 @@ title: Viết bài thuyết minh về một danh lam thắng cảnh hay một di
 nguon: gemini
 timanh: historic temple Vietnam; scenic landscape travel
 images:
+  - Phố Chùa Một Cột, Hà Nội 001.JPG | Phố Chùa Một Cột, Hà Nội.
+  - Phố Chùa Một Cột, Hà Nội 003.JPG | Khung cảnh phố Chùa Một Cột, Hà Nội.
+  - One Pillar Pagoda, Hanoi (1345321938).jpg | Chùa Một Cột (One Pillar Pagoda), Hà Nội.
 videos:
   - wIm27CvUxMI | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - y79N2e9MLxE | Bài giảng trên kênh VietJack Tiểu học & THCS.

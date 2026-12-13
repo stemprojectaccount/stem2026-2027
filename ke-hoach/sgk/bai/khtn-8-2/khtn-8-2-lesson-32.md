@@ -4,6 +4,9 @@ title: Dinh dưỡng và tiêu hoá ở người
 nguon: gemini
 timanh: human digestive system; healthy food plate
 images:
+  - Digestive system diagram en.svg | Sơ đồ hệ tiêu hóa của người
+  - Digestive system - Complete digestive apparatus 1 -- Smart-Servier.png | Bộ máy tiêu hóa hoàn chỉnh
+  - Digestive system diagram edit.svg | Ống tiêu hóa, còn gọi là đường tiêu hóa
 videos:
   - _RwlK5jqBoI | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
   - ebpDgpQq5RI | Bài giảng trên kênh VietJack Tiểu học & THCS.

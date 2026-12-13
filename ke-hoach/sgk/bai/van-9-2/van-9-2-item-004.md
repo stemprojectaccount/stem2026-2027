@@ -2,6 +2,8 @@
 id: van-9-2-item-004
 title: Thực hành tiếng Việt
 images:
+  - Sherlock Holmes Statue, Edinburgh.JPG | Tượng Sherlock Holmes ở Edinburgh, Scotland.
+  - Sherlock Holmes Baker Street Statue In London (23rd March 2013).jpg | Tượng Sherlock Holmes ở Luân Đôn, Anh.
 videos:
 ---
 ## Mục tiêu

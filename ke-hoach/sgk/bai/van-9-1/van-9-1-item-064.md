@@ -4,6 +4,8 @@ title: Thực hành tiếng Việt
 nguon: gemini
 timanh: vietnamese textbook; literature study
 images:
+  - Terraced fields Sa Pa Vietnam.JPG | Ruộng bậc thang ở Sa Pa.
+  - Road and paddy fields in Sa Pa, Vietnam, 20240126 1203 3590.jpg | Đường và ruộng lúa gần thị trấn Sa Pa.
 videos:
 ---
 ## Mục tiêu

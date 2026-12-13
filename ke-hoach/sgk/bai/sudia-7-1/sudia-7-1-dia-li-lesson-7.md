@@ -4,6 +4,8 @@ title: Bản đồ chính trị châu Á, các khu vực của châu Á
 nguon: gemini
 timanh: Asia political map; Asia regions map
 images:
+  - Himalayas.jpg | Dãy Himalaya nhìn từ Trạm vũ trụ quốc tế.
+  - Everest, Himalayas.jpg | Đỉnh Everest trong dãy Himalaya.
 videos:
   - vDphG5B6feg | Bài giảng cùng bài trên YouTube.
 ---

@@ -3,6 +3,9 @@ id: sudia-6-2-lich-su-lesson-18
 title: Bước ngoặt lịch sử đầu thế kỉ X
 timanh: Bach Dang river stakes; Ngo Quyen
 images:
+  - Bạch Đằng Giang chi chiến (938).jpg | Tranh ghép đá về trận Bạch Đằng năm 938
+  - Citadelle de Cổ Loa.jpg | Đình Ngự Triều Di Quy trong thành Cổ Loa, nơi Ngô Quyền đóng đô
+  - Thanh co loa2.jpg | Một đoạn tường thành Cổ Loa mùa lễ hội
 videos:
   - ujtmQgpbz44 | Giảng công lao họ Khúc, họ Dương và diễn biến trận Bạch Đằng năm 938.
   - 5xUOj80URW0 | Bài giảng trên kênh VietJack Tiểu học & THCS.

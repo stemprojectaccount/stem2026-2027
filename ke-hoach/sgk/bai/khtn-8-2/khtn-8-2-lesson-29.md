@@ -4,6 +4,8 @@ title: Sự nở vì nhiệt
 nguon: gemini
 timanh: thermal expansion science; metal expansion experiment
 images:
+  - Thermal expansion cartoon.jpg | Hình minh họa sự nở vì nhiệt.
+  - Thermal-expansion-volume.svg | Sự nở vì nhiệt theo thể tích.
 videos:
   - ozoJ1EYH5Ik | Bài giảng cùng bài trên YouTube.
   - _U9yERksMNs | Bài giảng trên kênh VietJack Tiểu học & THCS.

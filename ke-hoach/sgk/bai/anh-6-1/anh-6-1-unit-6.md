@@ -3,6 +3,8 @@ id: anh-6-1-unit-6
 title: Our tet holiday
 timanh: Tet peach blossom; banh chung
 images:
+  - Banh chung vuong.jpg | Bánh chưng vuông truyền thống Việt Nam.
+  - Goi banh chung (dung khuon).jpg | Quy trình gói bánh chưng bằng khuôn.
 videos:
   - Re49M93oB5I | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - fYLjgPo13lM | Bài giảng trên kênh VietJack Tiểu học & THCS.

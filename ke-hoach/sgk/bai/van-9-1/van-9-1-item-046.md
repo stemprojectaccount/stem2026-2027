@@ -4,6 +4,8 @@ title: “Người con gái Nam Xương” – một bi kịch của con ngườ
 nguon: gemini
 timanh: Nguyen Dang Na; Truyen Nguoi con gai Nam Xuong
 images:
+  - DiwaliOilLampCrop.JPG | Đèn dầu đất nung dịp lễ Diwali, Ấn Độ.
+  - Oil lamp 2.jpg | Chiếc đèn dầu truyền thống thắp sáng.
 videos:
   - APqA3PoVCR0 | Bài giảng cùng bài trên YouTube.
   - Ti-Obk1C3yY | Bài giảng trên kênh VietJack Tiểu học & THCS.

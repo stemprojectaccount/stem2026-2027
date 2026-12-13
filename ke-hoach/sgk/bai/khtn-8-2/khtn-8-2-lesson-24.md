@@ -4,6 +4,9 @@ title: Cường độ dòng điện và hiệu điện thế
 nguon: gemini
 timanh: electric circuit meter; voltage and current
 images:
+  - Zero-Center Ammeter.JPG | Ampe kế có điểm 0 ở giữa.
+  - An Ammeter.jpg | Một chiếc ampe kế để đo dòng điện.
+  - Moving iron ammeter.jpg | Mặt ampe kế kiểu cũ, thang đo 10A, Turin, Ý.
 videos:
   - JZLTL9-FSis | Bài giảng cùng bài trên YouTube.
   - 3ffvH0LF99U | Bài giảng trên kênh VietJack Tiểu học & THCS.

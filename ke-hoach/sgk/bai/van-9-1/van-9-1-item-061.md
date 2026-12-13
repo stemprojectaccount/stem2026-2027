@@ -2,6 +2,8 @@
 id: van-9-1-item-061
 title: Thực hành tiếng Việt
 images:
+  - Juliet's House, Via Cappello, Verona - Quote from Shakespeare's Romeo and Juliet - Act II Scene II.jpg | Nhà Juliet ở Verona, Ý.
+  - Romeo and Juliet love locket wall Verona.jpg | Tường khóa tình yêu ở Verona, Ý.
 videos:
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-9-tap-mot.4700220434

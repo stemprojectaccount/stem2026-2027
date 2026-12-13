@@ -2,6 +2,9 @@
 id: van-9-2-item-018
 title: Thực hành tiếng Việt
 images:
+  - Van Mieu han tu 5412926827 072c42c3a1 t.jpg | Viết chữ Hán tại Văn Miếu, tháng Giêng.
+  - Ông đồ viết câu đối tết.jpg | Ông đồ viết câu đối ngày Tết.
+  - Personalised calligraphic message from the Temple of Literature, 2017 (A).jpg | Viết thư pháp cá nhân tại Văn Miếu, năm 2017.
 videos:
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-9-tap-hai.4714685580

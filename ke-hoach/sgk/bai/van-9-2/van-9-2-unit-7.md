@@ -3,6 +3,9 @@ id: van-9-2-unit-7
 title: Hồn thơ muôn điệu
 timanh: open poetry book; spring rain leaves
 images:
+  - Poetry collections by Martin Newell.jpg | Các tập thơ của Martin Newell.
+  - Three poetry collections by Morris Bishop.jpg | Ba tập thơ của Morris Bishop.
+  - Megh Ghora Poetry by Dwijen Kumar Das Cover Design by Sanjib Borah.jpg | Tập thơ Megh Ghora của Dwijen Kumar Das.
 videos:
 ---
 ## Mục tiêu

@@ -3,6 +3,8 @@ id: tin-8-2-lesson-10a
 title: Định dạng nâng cao cho trang chiếu
 timanh: color wheel; projector presentation classroom
 images:
+  - Slide show projector for education.png | Máy chiếu dùng trong một lớp Sinh học
+  - Norfork NFH Norfolk High School EAST class 23 April 2025.png | Một nhà sinh học thuyết trình bằng PowerPoint cho học sinh
 videos:
   - fsWkyMreu-o | Bài giảng chỉ cách chọn màu, cỡ chữ và thêm số trang, chân trang cho trang chiếu.
   - 1rNcnHC7qHM | Bài giảng trên kênh VietJack Tiểu học & THCS.

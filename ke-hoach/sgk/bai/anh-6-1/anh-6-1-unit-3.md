@@ -3,6 +3,8 @@ id: anh-6-1-unit-3
 title: My friends
 timanh: students picnic park; friends playing chess
 images:
+  - Playground in Arnulfpark 05.jpg | Sân chơi trẻ em ở Munich, Đức.
+  - Playground at Gayton Playing Fields.jpg | Khu vui chơi trẻ em ở Anh.
 videos:
   - fjfXwG5rn9w | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - V0PGeMD1i8g | Bài giảng trên kênh VietJack Tiểu học & THCS.

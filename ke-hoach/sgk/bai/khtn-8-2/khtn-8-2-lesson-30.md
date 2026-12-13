@@ -4,6 +4,8 @@ title: Khái quát về cơ thể người
 nguon: gemini
 timanh: human body system diagram; anatomy education chart
 images:
+  - Human body parts diagram.jpg | Sơ đồ các bộ phận cơ thể người
+  - SVG Human Silhouette.svg | Hình bóng cơ thể người đơn giản
 videos:
   - 3bKo3peAjqE | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---

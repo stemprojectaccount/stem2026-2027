@@ -2,6 +2,9 @@
 id: van-9-2-item-021
 title: Một kiểu phát biểu luận đề độc đáo của Xuân Diệu ở bài thơ “Vội vàng” (Phan Huy Dũng)
 images:
+  - Xuan Dieu Street, Hanoi (7069140919).jpg | Phố Xuân Diệu, Tây Hồ, Hà Nội.
+  - Xuan Dieu, West Lake, Hanoi (6923138322).jpg | Phố Xuân Diệu bên Hồ Tây, Hà Nội.
+  - Xuan Dieu Street, Tay Ho, Hanoi, March 2012.jpg | Phố Xuân Diệu, Hà Nội, tháng 3 năm 2012.
 videos:
   - R3hdjQH0UPA | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - 2J8AtN8FR7o | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

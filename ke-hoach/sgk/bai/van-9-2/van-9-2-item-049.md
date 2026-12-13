@@ -4,6 +4,9 @@ title: Văn hoá hoa – cây cảnh (Trần Quốc Vượng)
 checked: yes
 timanh: bonsai Vietnam; peach blossom Tet Hanoi; flower market Vietnam
 images:
+  - BonsaiTridentMaple.jpg | Bộ sưu tập penjing tại bảo tàng bonsai quốc gia.
+  - Shanghai Jade Buddha Temple Bonsai-20150517-RM-095000.jpg | Cây bonsai trong sân chùa Phật Ngọc ở Thượng Hải.
+  - Bonsai Adam and Eve (PPL2-Enhanced) julesvernex2.jpg | Bonsai Adam và Eve, làm từ cây đa.
 videos:
   - FxTePiCxbLs | Giảng bài 9: Văn hoá hoa – cây cảnh.
   - kIKEKjsbqNM | Bài giảng trên kênh VietJack Tiểu học & THCS.

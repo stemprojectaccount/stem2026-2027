@@ -3,6 +3,8 @@ id: tin-7-2-lesson-16
 title: Thuật toán sắp xếp
 timanh: bubble sort; selection sort
 images:
+  - Sorting the Cards (14523861902).jpg | Sắp xếp các quân bài theo thứ tự.
+  - Sorting the cards (14362725889).jpg | Sắp xếp bộ bài theo thứ tự.
 videos:
   - SjpJtRKeQyo | Giảng đúng bài này theo sách Kết nối tri thức, có mô phỏng các vòng sắp xếp.
   - fMgldMkDFDo | Bài giảng trên kênh VietJack Tiểu học & THCS.

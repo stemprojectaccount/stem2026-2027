@@ -3,6 +3,8 @@ id: tin-9-2-lesson-17
 title: Tin học và thế giới nghề nghiệp
 timanh: Margaret Hamilton Apollo; server room technician
 images:
+  - Programmer writing code with Unit Tests.jpg | Lập trình viên viết mã Java.
+  - Programmers.jpg | Hình ảnh các lập trình viên.
 videos:
   - hbU50VmtFFI | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---

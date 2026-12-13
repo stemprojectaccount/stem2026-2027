@@ -5,6 +5,9 @@ checked: yes
 nguon: gemini
 timanh: water cycle science diagram; earth oceans rivers from space
 images:
+  - Water cycle diagram-vi.svg | Sơ đồ chu trình nước tiếng Việt
+  - Water cycle flowchart.png | Lưu đồ các bước của vòng tuần hoàn nước
+  - Simplified-water-cycle.jpg | Sơ đồ chu trình nước đơn giản
 videos:
   - s-GTbRYjFVI | Bài giảng cùng bài trên YouTube.
   - QLJUJtJanKg | Bài giảng trên kênh VietJack Tiểu học & THCS.

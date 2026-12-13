@@ -5,6 +5,9 @@ checked: yes
 nguon: gemini
 timanh: young reader reading book; teenagers studying literature
 images:
+  - Giuseppe Maria Crespi - Bookshelves - WGA05755.jpg | Tranh kệ sách của Giuseppe Maria Crespi.
+  - Bookshelves in Hove Library 2025-08-20.jpg | Kệ sách tại thư viện Hove, Anh.
+  - Bookshelves in Faculty of Arts Library, Chulalongkorn University.jpg | Kệ sách thư viện Đại học Chulalongkorn, Thái Lan.
 videos:
 ---
 ## Mục tiêu

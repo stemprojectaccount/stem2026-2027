@@ -3,6 +3,9 @@ id: sudia-6-2-lich-su-lesson-20
 title: Vương quốc Phù Nam
 timanh: Oc Eo culture artifacts; Funan Vishnu statue
 images:
+  - Oc Eo Culture Statue.jpg | Bức tượng thuộc văn hóa Óc Eo.
+  - Oc Eo Culture Gold Coin 2.jpg | Tiền vàng văn hóa Óc Eo.
+  - Oc Eo Culture Bronze Coin 4.jpg | Tiền đồng văn hóa Óc Eo.
 videos:
   - NxGjathoblE | Giảng lịch sử Phù Nam và các hiện vật tìm thấy ở Óc Eo.
   - 0vzHHHqyQMc | Bài giảng trên kênh VietJack Tiểu học & THCS.

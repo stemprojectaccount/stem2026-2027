@@ -4,6 +4,9 @@ title: Viết bài văn nghị luận về một vấn đề cần giải quyế
 checked: yes
 timanh: students discussing environment; plastic waste collection
 images:
+  - OfflinePedia volunteers talking with a community leader of "Cajas Jurídica".jpg | Tình nguyện viên trò chuyện với lãnh đạo cộng đồng.
+  - Volunteers helping serve the Wiesbaden Community (6623597).jpg | Tình nguyện viên hỗ trợ tiêm chủng tại Wiesbaden, Đức.
+  - Volunteerism and Community Service in Ukraine Photo Contest, Sept-Nov, 2013 (10959126534).jpg | Ảnh dự thi về tình nguyện ở Ukraine, 2013.
 videos:
   - dm47pL9kNBI | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---

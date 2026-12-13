@@ -4,6 +4,9 @@ title: Thực hành tiếng Việt
 checked: yes
 timanh: student writing notebook; Vietnamese handwriting
 images:
+  - Tokio Happo-En Bonsai-20091016-RM-100259.jpg | Cây thông đen Nhật Bản bonsai tại Tokyo.
+  - Japanese Garden Yaupon Holly Bonsai NBG LR.jpg | Cây bonsai Ilex vomitoria ở vườn Nhật Bản.
+  - Chinesischer Wacholder Bonsai.png | Bonsai Juniperus chinensis, 25 năm tuổi.
 videos:
 ---
 ## Mục tiêu

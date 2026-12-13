@@ -2,6 +2,8 @@
 id: van-9-2-item-007
 title: Thực hành tiếng Việt
 images:
+  - Olivetti Lettera 82 portable mechanical typewriter.jpg | Máy chữ cơ Olivetti Lettera 82.
+  - Typewriter-12 hg.jpg | Máy chữ Franklin của Mỹ.
 videos:
 ---
 ## Mục tiêu

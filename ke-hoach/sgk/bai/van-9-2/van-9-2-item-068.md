@@ -5,6 +5,9 @@ checked: yes
 nguon: gemini
 timanh: book festival exhibition; students reading books together
 images:
+  - Library of Congress National Book Festival - 2025 - 21.jpg | Ngày hội sách quốc gia 2025 tại Mỹ.
+  - Boston Book Festival 2023.jpg | Lễ hội sách Boston năm 2023, Mỹ.
+  - Stall enclosure of Pune Book Festival 2025.jpg | Gian hàng Lễ hội sách Pune 2025, Ấn Độ.
 videos:
 ---
 ## Mục tiêu

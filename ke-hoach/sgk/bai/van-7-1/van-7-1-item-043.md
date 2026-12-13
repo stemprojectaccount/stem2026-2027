@@ -4,6 +4,8 @@ title: Trong lòng mẹ (trích Những ngày thơ ấu, Nguyên Hồng)
 nguon: gemini
 timanh: mother and child reunion; vintage Vietnamese family
 images:
+  - Portrait of writer Nguyên Hồng.jpg | Chân dung nhà văn Nguyên Hồng.
+  - Nguyễn Nguyên Hồng.jpg | Nhà văn Nguyên Hồng, quê Nam Định.
 videos:
   - SALZsoDrtkM | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - ESFCOOn3sGk | Bài giảng trên kênh VietJack Tiểu học & THCS.

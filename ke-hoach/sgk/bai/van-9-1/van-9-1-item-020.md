@@ -4,6 +4,8 @@ title: Thực hành tiếng Việt
 nguon: gemini
 timanh: Vietnamese poetry recitation; emotional expression in literature
 images:
+  - Thiếu nữ chơi đàn bầu.JPG | Thiếu nữ đang chơi đàn bầu.
+  - Vietnamese musical instrument Dan bau 2.jpg | Người chơi đàn bầu, nhạc cụ Việt Nam.
 videos:
 ---
 ## Mục tiêu

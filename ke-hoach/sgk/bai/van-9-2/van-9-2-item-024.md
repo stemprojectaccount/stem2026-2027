@@ -3,6 +3,8 @@ id: van-9-2-item-024
 title: Viết đoạn văn ghi lại cảm nghĩ về một bài thơ tám chữ
 checked: yes
 images:
+  - Manuscript of Persian poetry handwritten of Shah Akbar Abulolai Danapuri..jpg | Bản chép tay thơ tiếng Ba Tư.
+  - Illustrated page from a Diwan-i-Rahman (poetry collection) manuscript of the Pashtun Sufi poet Rahman Baba.jpg | Trang minh họa Diwan-i-Rahman, thơ của Rahman Baba.
 videos:
   - PhBkZOVT-nY | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:

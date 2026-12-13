@@ -4,6 +4,9 @@ title: Máu và hệ tuần hoàn của cơ thể người
 nguon: gemini
 timanh: human blood circulation; circulatory system diagram
 images:
+  - Heart diagram-en.svg | Sơ đồ tim có chú thích tiếng Anh
+  - Circulatory System en.svg | Sơ đồ hệ tuần hoàn đơn giản của người
+  - Human heart model.jpg | Mô hình tim của người
 videos:
 ---
 ## Mục tiêu

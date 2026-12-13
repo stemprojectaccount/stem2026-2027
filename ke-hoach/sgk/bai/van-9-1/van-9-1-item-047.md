@@ -3,6 +3,8 @@ id: van-9-1-item-047
 title: Thực hành tiếng Việt
 checked: yes
 images:
+  - Marginalia (5095211566).jpg | Ghi chú bên lề trong sách Opticks.
+  - Gorgias marginalia 09. Clarke Plato.jpg | Ghi chú bên lề một trang sách Plato.
 videos:
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-9-tap-mot.4700220434

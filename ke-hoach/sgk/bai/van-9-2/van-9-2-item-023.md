@@ -2,6 +2,9 @@
 id: van-9-2-item-023
 title: Tập làm một bài thơ tám chữ
 images:
+  - Maksim Bahdanovich - Autograph poetry notebook Zelenia (1914) - Maksim Bahdanovich Museum.jpg | Sổ thơ viết tay Zelenia, 1914, của Maksim Bahdanovich.
+  - Handwritten poem Kij moj verny druh by Jazep Drazdovic (1936).jpg | Bài thơ viết tay của Jazep Drazdovič, 1936.
+  - Selection of Omar Khayyam's Rub'ayyat (Quatrains) by Umrao Singh Sher-Gil, Paris, 7 June 1933.jpg | Tuyển Rubaiyat của Omar Khayyam, Paris, 1933.
 videos:
   - 6PgQUxWQdpY | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:

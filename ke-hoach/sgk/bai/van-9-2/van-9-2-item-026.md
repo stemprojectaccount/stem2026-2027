@@ -2,6 +2,9 @@
 id: van-9-2-item-026
 title: Thảo luận về một vấn đề đáng quan tâm trong đời sống phù hợp với lứa tuổi (được gợi ra từ tác phẩm văn học)
 images:
+  - Students doing group work with slates in Antsiranana Madagascar.JPG | Học sinh làm việc nhóm trên bảng lớn ở Madagascar.
+  - Group of students at school.jpg | Nhóm học sinh Indonesia tại trường.
+  - Group Dances by Physically Challenge Students-008.jpg | Học sinh khuyết tật tham gia thi nhảy múa nhóm.
 videos:
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-9-tap-hai.4714685580

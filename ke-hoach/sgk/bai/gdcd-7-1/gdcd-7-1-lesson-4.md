@@ -4,6 +4,8 @@ title: Giữ chữ tín
 nguon: gemini
 timanh: keeping promises; trust and honesty
 images:
+  - East and West Shaking hands at the laying of last rail Union Pacific Railroad - Restoration.jpg | Bắt tay khi đặt thanh ray cuối, nước Mỹ.
+  - Hermandad - friendship.jpg | Bắt tay thể hiện tình hữu nghị.
 videos:
   - RiW9shBpS0k | Bài giảng cùng bài trên YouTube.
   - -Zoclv2Qw5s | Bài giảng trên kênh VietJack Tiểu học & THCS.

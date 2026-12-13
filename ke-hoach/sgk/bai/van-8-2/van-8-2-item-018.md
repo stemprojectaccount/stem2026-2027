@@ -4,6 +4,8 @@ title: Thực hành tiếng Việt
 nguon: gemini
 timanh: vietnamese classroom; teacher teaching students
 images:
+  - A banyan tree at a village in Howrah district of West Bengal.jpg | Cây đa bên làng ở Tây Bengal, Ấn Độ.
+  - Houses and a banyan tree.jpg | Nhà cửa và cây đa trong làng, Ấn Độ.
 videos:
 ---
 ## Mục tiêu

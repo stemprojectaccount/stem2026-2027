@@ -4,6 +4,8 @@ title: Thực hành tiếng Việt
 nguon: gemini
 timanh: Vietnamese poetry emotional expression; classical Vietnamese literature illustration
 images:
+  - Đàn nguyệt Việt Nam.jpg | Chiếc đàn nguyệt Việt Nam.
+  - Dan Nguyet (Vietnamese moon lute).jpg | Nghệ sĩ chơi đàn nguyệt ở Úc.
 videos:
 ---
 ## Mục tiêu

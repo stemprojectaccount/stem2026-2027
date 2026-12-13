@@ -4,6 +4,8 @@ title: Thực hành tiếng Việt
 nguon: gemini
 timanh: Vietnamese traditional books; student reading poetry
 images:
+  - National Museum Vietnamese History 26.jpg | Cán dao hình người, Bảo tàng Lịch sử Việt Nam.
+  - Short Sword MET 269676.jpg | Kiếm ngắn cổ của Việt Nam.
 videos:
 ---
 ## Mục tiêu
