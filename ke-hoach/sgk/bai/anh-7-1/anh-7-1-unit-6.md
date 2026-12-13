@@ -1,6 +1,7 @@
 ---
 id: anh-7-1-unit-6
 title: A visit to a school
+checked: yes
 nguon: gemini
 timanh: school campus Vietnam; students in classroom
 images:

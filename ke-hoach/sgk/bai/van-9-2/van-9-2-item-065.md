@@ -1,6 +1,7 @@
 ---
 id: van-9-2-item-065
 title: Thách thức thứ hai
+checked: yes
 nguon: gemini
 timanh: book challenge reading; library bookshelf
 images:
@@ -59,7 +60,7 @@ Giải thích: Hoàn cảnh lịch sử là chìa khóa quan trọng giúp em l�
 4. Văn học được ví là lịch sử tâm hồn vì lý do nào sau đây?
 A. Văn học ghi lại mọi sự kiện chiến tranh và chính xác từng con số lịch sử.
 B. Văn học lưu giữ những rung động, khát vọng và tư tưởng của con người qua thời gian.
-C. Văn học chỉ phản ánh những câu chuyện cổ tích ho đường không có thực.
+C. Văn học chỉ phản ánh những câu chuyện cổ tích hoang đường không có thực.
 D. Văn học là môn khoa học tự nhiên chuyên nghiên cứu về tâm lý con người.
-Đáp án: A
-Giải thích: Tùy thuộc vào nội dung học tập, văn học phản ánh đời sống tinh thần, những rung động sâu kín và khát vọng của con người, nên được xem là lịch sử tâm hồn. (Đáp án đúng: A theo hệ thống câu hỏi tương đương phương án).
+Đáp án: B
+Giải thích: Văn học lưu giữ rung động, khát vọng và tư tưởng của con người qua các thời đại nên được ví là lịch sử tâm hồn.

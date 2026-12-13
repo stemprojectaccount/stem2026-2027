@@ -1,6 +1,7 @@
 ---
 id: sudia-7-2-dia-li-lesson-10
 title: Đặc điểm dân cư, xã hội châu Phi
+checked: yes
 nguon: gemini
 timanh: Africa population map; crowded African market
 images:
@@ -56,5 +57,5 @@ A. Thiếu hụt nghiêm trọng nguồn lao động trẻ cho sản xuất côn
 B. Gây áp lực lớn đến giáo dục, y tế, việc làm và nâng cao đời sống.
 C. Làm cho các đô thị lớn trở nên thưa dân và thiếu nhân lực trầm trọng.
 D. Chấm dứt hoàn toàn tình trạng đói nghèo tại các vùng nông thôn.
-Đáp án: D
+Đáp án: B
 Giải thích: Dân số tăng nhanh tạo áp lực lớn cho y tế, giáo dục, việc làm và đời sống.

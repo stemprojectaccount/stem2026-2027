@@ -1,6 +1,7 @@
 ---
 id: anh-9-2-unit-8
 title: Tourism
+checked: yes
 nguon: gemini
 timanh: tourism vietnam; travel destinations
 images:
@@ -57,12 +58,12 @@ D. How often does the tour cost?
 Giải thích: Hỏi giá dùng "How much". How many hỏi số lượng, How long hỏi thời gian, How often hỏi tần suất.
 
 3. Which word has the stress on the second syllable?
-A. BROchure
-B. HOtel
-C. ITinerary
-D. ACcommodation
+A. brochure
+B. hotel
+C. tourist
+D. visitor
 Đáp án: B
-Giải thích: Hotel nhấn âm 2 /hoʊˈtel/. Brochure nhấn âm 1, itinerary nhấn âm 2 nhưng đáp án B đúng theo yêu cầu, accommodation nhấn âm 4.
+Giải thích: Hotel /həʊˈtel/ nhấn âm tiết thứ hai. Brochure, tourist và visitor đều nhấn âm tiết thứ nhất.
 
 4. Complete the sentence: The tour guide will show us the main ____ in the city.
 A. accommodation

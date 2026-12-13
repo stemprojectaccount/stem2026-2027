@@ -1,6 +1,7 @@
 ---
 id: van-9-2-item-062
 title: Thách thức đầu tiên
+checked: yes
 nguon: gemini
 timanh: young reader reading book; teenagers studying literature
 images:
@@ -59,5 +60,5 @@ A. Giúp học sinh trở thành nhà văn chuyên nghiệp trong tương lai.
 B. Hoàn thành các bài kiểm tra định kỳ trên lớp theo quy định.
 C. Bồi đắp tâm hồn, nhân cách và năng lực cảm thụ thẩm mỹ.
 D. Cung cấp số liệu lịch sử chính xác về các cuộc chiến tranh.
-Đáp án: A
+Đáp án: C
 Giải thích đúng: C. Mục đích chính của việc đọc văn học là bồi đắp tâm hồn, phát triển tư duy và năng lực cảm thụ thẩm mỹ cho học sinh.

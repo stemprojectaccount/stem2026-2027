@@ -1,6 +1,7 @@
 ---
 id: van-9-2-item-051
 title: Tình sông núi (Trần Mai Ninh)
+checked: yes
 nguon: gemini
 timanh: battlefield landscape; poem book
 images:
@@ -42,8 +43,8 @@ A. Tự sự kết hợp miêu tả và biểu cảm.
 B. Biểu cảm kết hợp miêu tả và tự sự.
 C. Nghị luận kết hợp thuyết minh biểu cảm.
 D. Thuyết minh kết hợp miêu tả và nghị luận.
-Đáp án: A
-Giải thích: Bài thơ sử dụng phương thức tự sự kết hợp miêu tả và biểu cảm để khắc họa bức tranh chiến trường và tình yêu quê hương.
+Đáp án: B
+Giải thích: Đây là bài thơ trữ tình nên biểu cảm là phương thức chính, miêu tả và tự sự hỗ trợ để làm nổi bật tình yêu đất nước.
 
 3. Hình ảnh trung tâm xuyên suốt đoạn trích Tình sông núi là gì?
 A. Dòng sông quê hương hiền hòa.

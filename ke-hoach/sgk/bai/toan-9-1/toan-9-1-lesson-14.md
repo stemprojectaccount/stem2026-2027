@@ -1,6 +1,7 @@
 ---
 id: toan-9-1-lesson-14
 title: Cung và dây của một đường tròn
+checked: yes
 nguon: gemini
 timanh: circle arc chord math; geometry student studying
 images:
@@ -13,7 +14,7 @@ videos:
 - Vận dụng quan hệ giữa đường kính và dây cung để giải toán.
 
 ## Kiến thức cần nhớ
-Khi em học về đường tròn, mỗi điểm trên đường tròn chia đường tròn thành hai phần gọi là cung tròn. Dây cung là đoạn thẳng nối hai điểm bất kì trên đường tròn. Dây đi qua tâm là đường kính, và đường kính chính là dây cung lớn nhất của đường tròn. 
+Khi em học về đường tròn, hai điểm phân biệt trên đường tròn chia đường tròn thành hai phần, mỗi phần gọi là một cung tròn. Dây cung là đoạn thẳng nối hai điểm bất kì trên đường tròn. Dây đi qua tâm là đường kính, và đường kính chính là dây cung lớn nhất của đường tròn. 
 
 Trong một đường tròn, đường kính vuông góc với một dây thì đi qua trung điểm của dây ấy. Ngược lại, đường kính đi qua trung điểm của một dây không đi qua tâm thì vuông góc với dây đó. Hơn nữa, hai dây bằng nhau thì cách đều tâm và ngược lại, hai dây cách đều tâm thì bằng nhau. Các định lí này giúp em tính độ dài đoạn thẳng và số đo góc trong hình học.
 
@@ -59,5 +60,5 @@ A. $6$ cm
 B. $7$ cm
 C. $5$ cm
 D. $8$ cm
-Đáp án: B
-Giải thích: Gọi $H$ là trung điểm của dây cung, ta có nửa độ dài dây cung là $12$ cm. Áp dụng định lí Pythagore trong tam giác vuông với cạnh huyền là bán kính $13$ cm, khoảng cách từ tâm là $OH = \sqrt{13^2 - 12^2} = \sqrt{169 - 144} = 7$ cm.
+Đáp án: C
+Giải thích: Nửa dây dài $12$ cm. Áp dụng định lí Pythagore: $OH = \sqrt{13^2 - 12^2} = \sqrt{25} = 5$ cm.

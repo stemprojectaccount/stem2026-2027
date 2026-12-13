@@ -1,6 +1,7 @@
 ---
 id: sudia-9-2-dia-li-lesson-18
 title: Thực hành: Phân tích ý nghĩa của việc tăng cường kết nối liên vùng đối với sự phát triển của vùng Đông Nam Bộ
+checked: yes
 nguon: gemini
 timanh: Southeast Vietnam map; modern highway Vietnam
 images:
@@ -60,5 +61,5 @@ A. Giảm chi phí logistics và thúc đẩy hoạt động xuất nhập khẩ
 B. Thay thế hoàn toàn vai trò vận tải của hệ thống đường sắt quốc gia
 C. Biến tất cả các tỉnh trong vùng thành địa phương có cảng biển nước sâu
 D. Ngăn chặn triệt để tình trạng ngập lụt tại các đô thị lớn trong vùng
-Đáp án: D
+Đáp án: A
 Giải thích: Phát triển hạ tầng kết nối cảng biển giúp tối ưu hóa vận tải, giảm chi phí logistics và tạo động lực mạnh mẽ cho xuất nhập khẩu của toàn vùng.

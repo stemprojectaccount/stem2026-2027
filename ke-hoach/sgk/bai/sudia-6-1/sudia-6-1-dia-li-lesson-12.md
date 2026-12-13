@@ -1,6 +1,7 @@
 ---
 id: sudia-6-1-dia-li-lesson-12
 title: Núi lửa và động đất
+checked: yes
 nguon: gemini
 timanh: active volcano; seismograph station
 images:
@@ -48,10 +49,10 @@ Giải thích: Núi lửa là hiện tượng mác-ma từ dưới sâu phun tr�
 2. Điểm nằm ngay trên mặt đất phía trên tâm chấn động đất dưới sâu gọi là gì?
 A. Miệng núi lửa
 B. Khe nứt lớn
-C. Tâm chấn bề mặt
-D. Tâm chấn động đất
-Đáp án: D
-Giải thích: Tâm chấn là vị trí trên mặt đất chịu ảnh hưởng mạnh nhất từ tâm động đất ở sâu trong lòng đất.
+C. Tâm chấn (chấn tâm)
+D. Lò mắc-ma
+Đáp án: C
+Giải thích: Tâm chấn (chấn tâm) là điểm trên mặt đất nằm ngay phía trên nơi phát sinh động đất trong lòng đất.
 
 3. Đâu là một tác động tích cực do hoạt động của núi lửa mang lại cho con người?
 A. Tạo ra các trận sóng thần lớn

@@ -1,6 +1,7 @@
 ---
 id: sudia-7-2-dia-li-lesson-19
 title: Châu Nam Cực
+checked: yes
 nguon: gemini
 timanh: Antarctica landscape; South Pole ice sheet
 images:
@@ -56,5 +57,5 @@ A. Gấu Bắc Cực và tuần lộc.
 B. Hổ và báo tuyết vùng núi cao.
 C. Chim cánh cụt và hải cẩu.
 D. Voi rừng và khỉ đột nhiệt đới.
-Đáp án: A
-Giải thích: Sửa lại theo lựa chọn C là chim cánh cụt và hải cẩu sinh sống quen với giá lạnh. (Đáp án đúng: C)
+Đáp án: C
+Giải thích: Chim cánh cụt và hải cẩu quen với giá lạnh nên sống được ở ven biển châu Nam Cực. Gấu Bắc Cực chỉ sống ở vùng cực Bắc.

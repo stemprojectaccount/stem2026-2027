@@ -1,6 +1,7 @@
 ---
 id: sudia-7-1-dia-li-lesson-1
 title: Vị trí địa lí, đặc điểm tự nhiên châu Âu
+checked: yes
 nguon: gemini
 timanh: Europe map; Europe landscape
 images:
@@ -15,7 +16,7 @@ videos:
 Khi em nhìn lên bản đồ thế giới, em sẽ thấy châu Âu nằm ở phía tây của lục địa Á - Âu, được bao bọc bởi các đại dương và biển lớn.
 
 - Vị trí và giới hạn: Nằm hoàn toàn ở bán cầu Bắc, phần lớn thuộc ôn đới, tiếp giáp châu Á ở phía đông, Bắc Băng Dương ở phía bắc, Đại Tây Dương ở phía tây và Địa Trung Hải ở phía nam.
-- Địa hình: Chia thành ba khu vực chính là miền núi già ở phía bắc, đồng bằng rộng lớn ở trung tâm và miền núi trẻ ở phía nam.
+- Địa hình: Gồm hai khu vực chính là đồng bằng (chiếm khoảng 2/3 diện tích) và miền núi. Miền núi có núi già ở phía bắc và trung tâm, núi trẻ ở phía nam.
 - Khí hậu: Phân hóa đa dạng gồm ôn hải dương, ôn đới lục địa, cận nhiệt địa trung hải và khí hậu hàn đới ở vùng phía bắc.
 - Sông ngòi và thiên nhiên: Mật độ sông dày đặc như sông Đa-nuýp, sông Von-ga; các đới thiên nhiên thay đổi từ bắc xuống nam và từ tây sang đông.
 
@@ -30,7 +31,7 @@ Bước 3. Rút ra kết luận phần trung tâm châu Âu chủ yếu là các
 
 ## Tóm tắt
 - Châu Âu có vị trí thuận lợi ở bán cầu Bắc với diện tích tương đối nhỏ.
-- Thiên nhiên phân hóa phong phú với ba khu vực địa hình chính và nhiều đới khí hậu ôn hòa.
+- Thiên nhiên phân hóa phong phú với hai khu vực địa hình chính và nhiều đới khí hậu ôn hòa.
 
 ## Câu hỏi
 1. Châu Âu tiếp giáp với đại dương nào ở phía bắc?
@@ -54,8 +55,8 @@ A. Hai khu vực.
 B. Ba khu vực.
 C. Bốn khu vực.
 D. Năm khu vực.
-Đáp án: B
-Giải thích: Địa hình châu Âu chia làm ba khu vực chính gồm miền núi già phía bắc, đồng bằng ở giữa và miền núi trẻ phía nam.
+Đáp án: A
+Giải thích: Châu Âu có hai khu vực địa hình chính là đồng bằng và miền núi; miền núi gồm núi già và núi trẻ.
 
 4. Kiểu khí hậu nào chiếm diện tích lớn nhất ở khu vực Tây Âu?
 A. Khí hậu hàn đới.

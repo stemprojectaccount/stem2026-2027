@@ -1,6 +1,7 @@
 ---
 id: sudia-6-1-dia-li-lesson-4
 title: Kí hiệu và bảng chú giải bản đồ. Tìm đường đi trên bản đồ
+checked: yes
 nguon: gemini
 images:
 videos:
@@ -41,7 +42,7 @@ A. Kí hiệu diện tích
 B. Kí hiệu đường
 C. Kí hiệu điểm
 D. Kí hiệu chữ viết
-Đáp án: A
+Đáp án: B
 Giải thích: Kí hiệu đường dùng để thể hiện các đối tượng kéo dài theo chiều dài như đường giao thông, sông ngòi hoặc đường biên giới.
 
 3. Khi bắt đầu tìm đường đi trên bản đồ, việc đầu tiên em cần làm là gì để không bị nhầm hướng?
@@ -49,7 +50,7 @@ A. Đo chiều dài tuyến đường
 B. Xác định phương hướng
 C. Đếm số lượng nhà cửa
 D. Tô màu lên các kí hiệu
-Đáp án: C
+Đáp án: B
 Giải thích: Xác định phương hướng là bước cơ bản đầu tiên giúp em biết rõ mình cần di chuyển theo chiều nào trên bản đồ.
 
 4. Kí hiệu mỏ khoáng sản hoặc thành phố trên bản đồ thường thuộc nhóm kí hiệu nào sau đây?
@@ -57,5 +58,5 @@ A. Kí hiệu diện tích
 B. Kí hiệu đường
 C. Kí hiệu điểm
 D. Kí hiệu biên giới
-Đáp án: D
+Đáp án: C
 Giải thích: Các đối tượng nhỏ gọn mang tính tập trung ở một vị trí như mỏ khoáng sản hay thành phố thường dùng kí hiệu điểm để thể hiện.

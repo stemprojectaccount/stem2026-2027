@@ -1,6 +1,7 @@
 ---
 id: toan-9-1-lesson-15
 title: Độ dài của cung tròn. Diện tích hình quạt tròn và hình vành khuyên
+checked: yes
 nguon: gemini
 timanh: circle sector; math geometry
 images:
@@ -48,8 +49,8 @@ A. $6\pi$ cm$^2$
 B. $4\pi$ cm$^2$
 C. $3\pi$ cm$^2$
 D. $2\pi$ cm$^2$
-Đáp án: C
-Giải thích: Dùng công thức diện tích hình quạt tròn $S = \frac{\pi R^2 n}{360}$, ta có $S = \frac{\pi \cdot 6^2 \cdot 60}{360} = 6\pi$ cm$^2$, kết quả này chưa đúng, ta tính lại $36 \cdot 60 / 360 = 6$, vậy diện tích là $6\pi$. Xin lỗi, đáp án đúng phải là $6\pi$ cm$^2$ tương ứng với phương án A. Sửa lại: Đáp án A.
+Đáp án: A
+Giải thích: Áp dụng công thức $S = \frac{\pi R^2 n}{360} = \frac{\pi \cdot 6^2 \cdot 60}{360} = 6\pi$ cm$^2$.
 
 3. Hình vành khuyên tạo bởi hai đường tròn đồng tâm có bán kính lớn $R = 7$ cm và bán kính nhỏ $r = 4$ cm có diện tích là bao nhiêu?
 A. $33\pi$ cm$^2$

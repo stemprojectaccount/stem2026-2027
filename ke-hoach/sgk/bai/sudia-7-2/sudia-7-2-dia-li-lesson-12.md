@@ -1,6 +1,7 @@
 ---
 id: sudia-7-2-dia-li-lesson-12
 title: Thực hành: Tìm hiểu khái quát Cộng hoà Nam Phi
+checked: yes
 nguon: gemini
 timanh: South Africa map; Cape Town city
 images:
@@ -42,7 +43,7 @@ Giải thích: Cộng hoà Nam Phi nằm ở cực nam của châu Phi, tiếp g
 2. Quốc gia nào sau đây được mệnh danh là quốc gia cầu vồng nhờ sự đa dạng về dân tộc?
 A. Ai Cập
 B. Nam Phi
-C. Lu-dát-cô
+C. Ma-đa-ga-xca
 D. Na-mi-bi-a
 Đáp án: B
 Giải thích: Cộng hoà Nam Phi nổi tiếng với sự đa dạng sắc tộc và văn hóa nên được ví là quốc gia cầu vồng.
@@ -60,5 +61,5 @@ A. Khai thác khoáng sản
 B. Trồng lúa nước nhiệt đới
 C. Đánh bắt cá xa bờ lớn
 D. Lâm nghiệp gỗ ôn đới
-Đáp án: D
+Đáp án: A
 Giải thích: Nam Phi nổi tiếng thế giới với nguồn tài nguyên khoáng sản phong phú, đặc biệt là vàng và kim cương, giúp ngành khai thác khoáng sản phát triển mạnh.

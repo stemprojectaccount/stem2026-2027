@@ -1,6 +1,7 @@
 ---
 id: toan-9-2-lesson-20
 title: Định lí Viète và ứng dụng
+checked: yes
 nguon: gemini
 timanh: vietnamese math classroom; students studying quadratic equation
 images:

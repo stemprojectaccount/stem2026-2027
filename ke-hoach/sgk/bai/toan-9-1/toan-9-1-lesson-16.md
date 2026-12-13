@@ -1,6 +1,7 @@
 ---
 id: toan-9-1-lesson-16
 title: Vị trí tương đối của đường thẳng và đường tròn
+checked: yes
 nguon: gemini
 timanh: line and circle geometry; math education vector
 images:
@@ -61,9 +62,9 @@ D. Đúng hai điểm chung phân biệt.
 Giải thích: Theo định nghĩa, khi đường thẳng cắt đường tròn thì khoảng cách từ tâm đến đường thẳng nhỏ hơn bán kính và chúng có đúng hai điểm chung.
 
 4. Cho điểm $I$ nằm ngoài đường tròn $(O; R)$. Vẽ đường thẳng đi qua $I$ sao cho khoảng cách từ $O$ đến đường thẳng đó bằng $R$. Đường thẳng này có vị trí thế nào với đường tròn?
-A. Là tiếp tuyến của đường tròn tại điểm $I$.
+A. Là tiếp tuyến của đường tròn.
 B. Là một cát tuyến của đường tròn.
 C. Không có điểm chung với đường tròn.
 D. Đi qua tâm của đường tròn.
 Đáp án: A
-Giải thích: Đường thẳng đi qua điểm cách tâm một khoảng bằng bán kính và vuông góc với bán kính tại điểm đó chính là tiếp tuyến của đường tròn.
+Giải thích: Khoảng cách từ tâm đến đường thẳng bằng bán kính ($d = R$) nên đường thẳng tiếp xúc với đường tròn, tức là tiếp tuyến của đường tròn đi qua điểm $I$.

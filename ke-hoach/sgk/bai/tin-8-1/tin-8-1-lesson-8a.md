@@ -1,6 +1,7 @@
 ---
 id: tin-8-1-lesson-8a
 title: Làm việc với danh sách dạng liệt kê và hình ảnh trong văn bản
+checked: yes
 nguon: gemini
 timanh: bullet list in text document; insert image into document
 images:
@@ -61,5 +62,5 @@ A. Làm cho văn bản dài hơn mức bình thường
 B. Giúp người đọc dễ theo dõi các ý chính
 C. Giúp máy tính in trang giấy nhanh hơn
 D. Biến toàn bộ chữ viết thành hình ảnh
-Đáp án: D
+Đáp án: B
 Giải thích: Danh sách dạng liệt kê giúp các ý, các mục được tách bạch rõ ràng, giúp người đọc nắm bắt thông tin nhanh chóng và dễ dàng hơn.

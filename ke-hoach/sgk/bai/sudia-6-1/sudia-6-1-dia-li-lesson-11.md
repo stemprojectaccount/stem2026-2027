@@ -1,6 +1,7 @@
 ---
 id: sudia-6-1-dia-li-lesson-11
 title: Quá trình nội sinh và quá trình ngoại sinh. Hiện tượng tạo núi
+checked: yes
 nguon: gemini
 timanh: tectonic plates movement; mountain building process
 images:
@@ -38,7 +39,7 @@ A. Năng lượng từ bức xạ của Mặt Trời chiếu xuống bề mặt 
 B. Năng lượng từ các bức xạ nhiệt và ánh sáng của các vì sao khác.
 C. Năng lượng từ bên trong lòng Trái Đất truyền ra ngoài.
 D. Năng lượng sinh ra từ các hoạt động sản xuất của con người.
-Đáp án: A
+Đáp án: C
 Giải thích: Quá trình ngoại sinh sử dụng năng lượng Mặt Trời, còn quá trình nội sinh sử dụng năng lượng từ bên trong Trái Đất.
 
 2. Lực nào sau đây thuộc về quá trình ngoại sinh trên bề mặt Trái Đất?
@@ -46,7 +47,7 @@ A. Lực làm uốn nếp các lớp đất đá sâu trong lòng Trái Đất.
 B. Lực làm đứt gãy và dịch chuyển các mảng kiến tạo lớn.
 C. Lực do nước chảy, gió thổi làm mài mòn và bồi tụ đất đá.
 D. Lực sinh ra các hiện tượng phun trào dung nham núi lửa.
-Đáp án: B
+Đáp án: C
 Giải thích: Quá trình ngoại sinh bao gồm các tác động bên ngoài như gió, nước, băng hà làm phá hủy và san bằng địa hình.
 
 3. Hiện tượng tạo núi chủ yếu là kết quả trực tiếp của quá trình nào?
@@ -54,7 +55,7 @@ A. Quá trình ngoại sinh kết hợp với hoạt động sản xuất nông 
 B. Quá trình nội sinh làm nén ép các lớp đất đá dịch chuyển lên cao.
 C. Quá trình phong hóa lý học do sự thay đổi nhiệt độ không khí.
 D. Quá trình dòng chảy nước mưa xói mòn các sườn núi dốc.
-Đáp án: C
+Đáp án: B
 Giải thích: Hiện tượng tạo núi diễn ra do các lực nội sinh nén ép làm uốn nếp các lớp đất đá.
 
 4. Phát biểu nào sau đây đúng khi nói về mối quan hệ giữa nội sinh và ngoại sinh?

@@ -1,6 +1,7 @@
 ---
 id: sudia-6-2-dia-li-lesson-19
 title: Thuỷ quyển và vòng tuần hoàn lớn của nước
+checked: yes
 nguon: gemini
 timanh: water cycle science diagram; earth oceans rivers from space
 images:
@@ -64,5 +65,5 @@ A. Sức hút của Mặt Trăng
 B. Năng lượng từ Mặt Trời
 C. Chuyển động quay Trái Đất
 D. Lực hấp dẫn của không gian
-Đáp án: D
+Đáp án: B
 Giải thích: Tác dụng nhiệt từ năng lượng Mặt Trời làm nước bốc hơi, kết hợp với trọng lực tạo nên vòng tuần hoàn nước khép kín trong tự nhiên.

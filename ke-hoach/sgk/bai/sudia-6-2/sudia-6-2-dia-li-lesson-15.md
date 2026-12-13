@@ -1,6 +1,7 @@
 ---
 id: sudia-6-2-dia-li-lesson-15
 title: Lớp vỏ khí của Trái Đất. Khí áp và gió
+checked: yes
 nguon: gemini
 timanh: sky atmosphere; weather wind
 images:
@@ -53,7 +54,7 @@ D. Sự biến đổi của các loài sinh vật.
 Đáp án: A
 Giải thích: Gió hình thành do sự chênh lệch khí áp, không khí luôn chuyển động từ nơi áp cao về nơi áp thấp.
 
-4. Gió thổi thường xuyên từ các đai áp cận chí tuyến về đai áp thấp xích đạo gọi là gì?
+4. Gió thổi thường xuyên từ các đai áp cao cận chí tuyến về đai áp thấp xích đạo gọi là gì?
 A. Gió mùa.
 B. Gió đất.
 C. Gió biển.

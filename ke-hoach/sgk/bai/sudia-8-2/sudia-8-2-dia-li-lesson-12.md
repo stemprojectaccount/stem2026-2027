@@ -1,6 +1,7 @@
 ---
 id: sudia-8-2-dia-li-lesson-12
 title: Môi trường và tài nguyên biển đảo Việt Nam
+checked: yes
 nguon: gemini
 timanh: ocean environment; vietnam marine resources
 images:
@@ -45,8 +46,8 @@ A. Rừng ngập mặn
 B. Sa mạc ven bờ
 C. Đất trống đồi trọc
 D. Thung lũng núi cao
-Đáp án: B
-Giải thích: Rừng ngập mặn, rạn san hô và cỏ biển là những hệ sinh thái quan trọng ven biển, không phải sa mạc ven bờ.
+Đáp án: A
+Giải thích: Rừng ngập mặn chắn sóng, giữ đất ven biển và là nơi nhiều loài thuỷ sản sinh sản, trú ẩn.
 
 3. Nguyên nhân chủ yếu gây ô nhiễm môi trường biển đảo nước ta hiện nay là gì?
 A. Hoạt động phun trào nham thạch ngầm dưới đáy biển

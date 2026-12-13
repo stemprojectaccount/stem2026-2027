@@ -1,6 +1,7 @@
 ---
 id: sudia-8-2-dia-li-lesson-10
 title: Sinh vật Việt Nam
+checked: yes
 nguon: gemini
 timanh: Vietnam forest nature; Vietnamese animals landscape
 images:
@@ -45,7 +46,7 @@ A. Địa hình đồng bằng rộng lớn và ít đồi núi cao.
 B. Khí hậu nhiệt đới gió mùa ẩm và địa hình đa dạng.
 C. Nền kinh tế công nghiệp phát triển rất nhanh chóng.
 D. Mạng lưới sông ngòi chằng chịt khắp mọi miền.
-Đáp án: A
+Đáp án: B
 Giải thích: Khí hậu nhiệt đới gió mùa ẩm cùng địa hình đa dạng từ núi cao đến đồng bằng và biển đảo tạo môi trường sống phong phú cho sinh vật.
 
 3. Loại rừng nào chiếm diện tích lớn nhất ở nước ta hiện nay?

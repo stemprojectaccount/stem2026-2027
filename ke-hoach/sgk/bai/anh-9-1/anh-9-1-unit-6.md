@@ -1,6 +1,7 @@
 ---
 id: anh-9-1-unit-6
 title: Vietnamese lifestyle: Then and now
+checked: yes
 nguon: gemini
 timanh: traditional lifestyle Vietnam; modern daily life
 images:

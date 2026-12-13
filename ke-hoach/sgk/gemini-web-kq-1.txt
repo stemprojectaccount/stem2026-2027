@@ -1,0 +1,81 @@
+ntoan-8-2-lesson-31 | BDAB | -
+ntoan-8-2-lesson-32 | ABCB | -
+ntoan-8-2-lesson-33 | BBBC | -
+ntoan-8-2-lesson-34 | ABCC | -
+ntoan-8-2-lesson-35 | ABBA | -
+ntoan-8-2-lesson-36 | DAXX | c3: đề sai cạnh huyền HJ (vuông tại H); c4: thiếu giả thiết tam giác ABC vuông tại A
+ntoan-8-2-lesson-37 | CABD | -
+ntoan-8-2-lesson-38 | AACB | -
+ntoan-8-2-lesson-39 | BCBD | -
+ntoan-8-2-item-033 | ACBC | -
+ntoan-8-2-item-034 | AXAB | c2: tam giác ABC đồng dạng ADE thì cạnh tương ứng với DE là BC chứ không phải AB
+ntoan-8-2-item-035 | BBBB | -
+ntoan-8-2-item-036 | ABBB | -
+ntoan-9-1-lesson-1 | ABAB | -
+ntoan-9-1-lesson-2 | CAXB | c3: cả B (trừ vế khử x) và C (cộng vế khử y) đều đúng
+ntoan-9-1-lesson-3 | BCBA | -
+ntoan-9-1-lesson-4 | ABCB | -
+ntoan-9-1-lesson-5 | BCDC | -
+ntoan-9-1-lesson-6 | CBBB | -
+ntoan-9-1-lesson-7 | BACD | -
+ntoan-9-1-lesson-8 | BADA | -
+ntoan-9-1-lesson-9 | ABCB | -
+ntoan-9-1-lesson-10 | ABBC | -
+ntoan-9-1-lesson-11 | BACB | -
+ntoan-9-1-lesson-12 | AADB | -
+ntoan-9-1-lesson-13 | CABC | -
+ntoan-9-1-lesson-14 | ACAC | -
+ntoan-9-1-lesson-15 | BAAB | -
+ntoan-9-1-lesson-16 | ACDX | c4: I nằm ngoài đường tròn nên tiếp tuyến không thể tiếp xúc tại I
+ntoan-9-1-lesson-17 | BABA | -
+ntoan-9-1-item-030 | ACCB | -
+ntoan-9-1-item-031 | BAAC | -
+ntoan-9-2-lesson-18 | AAAC | -
+ntoan-9-2-lesson-19 | CABA | -
+ntoan-9-2-lesson-20 | CBAX | c4: cả A (2-5+3=0) và C (3+2-5=0) đều có a+b+c=0
+ntoan-9-2-lesson-21 | ACBB | c1: dữ kiện mâu thuẫn (chu vi 34, dài hơn rộng 5 thì diện tích là 66, không phải 60)
+ntoan-9-2-lesson-22 | BABB | -
+ntoan-9-2-lesson-23 | CABD | -
+ntoan-9-2-lesson-24 | ABAB | -
+ntoan-9-2-lesson-25 | BACD | -
+ntoan-9-2-lesson-26 | AAAA | -
+ntoan-9-2-lesson-27 | AABC | -
+ntoan-9-2-lesson-28 | BCDA | -
+ntoan-9-2-lesson-29 | BCDA | -
+ntoan-9-2-lesson-30 | DABB | -
+ntoan-9-2-lesson-31 | ACAA | -
+ntoan-9-2-lesson-32 | BABC | -
+ntoan-9-2-item-028 | ABBB | -
+ntoan-9-2-item-029 | BABB | c4: tên công cụ chưa chuẩn (đúng là Đường tròn khi biết tâm và bán kính)
+ntoan-9-2-item-030 | BBBA | -
+ntoan-9-2-item-031 | ACAB | -
+nvan-6-1-item-014 | BACD | -
+nvan-6-1-unit-2 | BACB | -
+nvan-6-1-item-017 | ABCC | -
+nvan-6-1-item-021 | BCAD | -
+nvan-6-1-item-034 | BCAD | -
+nvan-6-1-unit-4 | BCAD | -
+nvan-6-1-item-046 | BACD | -
+nvan-6-1-item-047 | CABD | -
+nvan-6-1-item-049 | ABCD | -
+nvan-6-1-item-053 | BCAD | -
+nvan-6-1-item-058 | ABCD | -
+nvan-6-1-unit-5 | BCAD | -
+nvan-6-1-item-062 | BCAD | -
+nvan-6-2-item-050 | BCBB | -
+nvan-8-1-item-039 | ABCA | -
+nvan-9-1-unit-4 | ABCD | -
+nvan-9-1-item-046 | BBBB | -
+nvan-9-1-item-047 | BCBX | c4: cả C và D đều là câu đơn (chỉ có 1 chủ ngữ), không phải câu ghép
+nkhtn-7-2-lesson-39 | BCBB | -
+nkhtn-7-2-lesson-40 | BDCB | -
+nkhtn-7-2-lesson-41 | BBAD | -
+nkhtn-7-2-lesson-42 | ABCB | -
+nkhtn-8-1-lesson-1 | CACB | -
+nkhtn-8-1-lesson-2 | BCCD | -
+nkhtn-8-1-lesson-3 | BBBB | -
+nkhtn-8-1-lesson-4 | ACCB | -
+nkhtn-8-1-lesson-5 | ABBC | -
+nkhtn-8-1-lesson-6 | BBAD | -
+ntin-9-1-lesson-5 | BADC | -
+ntin-9-1-lesson-6 | CDAB | -

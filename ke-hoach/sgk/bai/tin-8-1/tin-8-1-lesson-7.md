@@ -1,6 +1,7 @@
 ---
 id: tin-8-1-lesson-7
 title: Trình bày dữ liệu bằng biểu đồ
+checked: yes
 nguon: gemini
 timanh: excel chart; data visualization
 images:
@@ -56,7 +57,7 @@ A. Home
 B. Insert
 C. Formulas
 D. View
-Đáp án: C
+Đáp án: B
 Giải thích: Thẻ Insert trên thanh dải lệnh chứa các nhóm công cụ để chèn hình ảnh, đồ họa và các loại biểu đồ vào trang tính.
 
 4. Mục đích chính của việc sử dụng biểu đồ trong bảng tính là gì?
@@ -64,5 +65,5 @@ A. Giúp lưu trữ tệp dữ liệu với dung lượng nhẹ hơn
 B. Làm cho bảng tính có nhiều màu sắc và trang trí đẹp
 C. Giúp người xem dễ dàng so sánh và nắm bắt xu hướng số liệu
 D. Tự động tính toán các hàm toán học phức tạp thay cho ô tính
-Đáp án: D
+Đáp án: C
 Giải thích: Biểu đồ trực quan hóa số liệu giúp người xem dễ dàng phân tích xu hướng, so sánh và đưa ra nhận xét nhanh hơn bảng số.

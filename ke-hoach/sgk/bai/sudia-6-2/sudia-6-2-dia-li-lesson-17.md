@@ -1,6 +1,7 @@
 ---
 id: sudia-6-2-dia-li-lesson-17
 title: Thời tiết và khí hậu. Biến đổi khí hậu
+checked: yes
 nguon: gemini
 timanh: weather forecast climate change; earth atmosphere weather
 images:

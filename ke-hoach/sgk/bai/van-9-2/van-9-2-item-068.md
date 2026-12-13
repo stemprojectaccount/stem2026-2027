@@ -1,6 +1,7 @@
 ---
 id: van-9-2-item-068
 title: Về đích: Ngày hội với sách
+checked: yes
 nguon: gemini
 timanh: book festival exhibition; students reading books together
 images:
@@ -62,5 +63,5 @@ A. Tiến hành trang trí ngay lập tức khu vực sân trường khi chưa c
 B. Lập kế hoạch chi tiết về mục đích, thời gian, địa điểm và phân công nhiệm vụ cụ thể.
 C. Mời tất cả các nhà văn nổi tiếng trong nước đến phát biểu mà không cần chuẩn bị trước.
 D. Thu gom tất cả sách vở cũ của học sinh toàn trường đem đi bán ve chai lấy quỹ lớp.
-Đáp án: D
+Đáp án: B
 Giải thích: Lập kế hoạch chi tiết là bước đầu tiên và quan trọng nhất để đảm bảo ngày hội với sách diễn ra suôn sẻ, đúng mục đích.

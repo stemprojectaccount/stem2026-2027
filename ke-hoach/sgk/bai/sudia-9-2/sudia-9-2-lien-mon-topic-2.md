@@ -1,6 +1,7 @@
 ---
 id: sudia-9-2-lien-mon-topic-2
 title: Văn minh châu thổ sông Hồng và sông Cửu Long (2)
+checked: yes
 nguon: gemini
 timanh: delta river vietnam; red river delta
 images:
@@ -42,7 +43,7 @@ A. Xây dựng hệ thống đê điều chống lũ lụt.
 B. Đào các hệ thống kênh rạch thoát nước.
 C. Trồng rừng ngập mặn ven biển rộng lớn.
 D. Xây dựng các hồ chứa nước trên núi cao.
-Đáp án: B
+Đáp án: A
 Giải thích: Châu thổ sông Hồng gắn liền với nền văn minh lúa nước và hệ thống đê điều vững chắc để ngăn lũ lụt từ các con sông lớn.
 
 3. Điểm chung nổi bật nhất về kinh tế của hai châu thổ sông Hồng và sông Cửu Long trong lịch sử là gì?
@@ -58,5 +59,5 @@ A. Để tạo ra các tuyến đường giao thông cho xe ô tô.
 B. Để tháo nước chua mặn và phát triển giao thương.
 C. Để cung cấp nguồn nước ngọt cho các nhà máy lớn.
 D. Để nuôi trồng thủy hải sản nước lạnh trên diện rộng.
-Đáp án: D
+Đáp án: B
 Giải thích: Kênh rạch ở sông Cửu Long giúp tháo chua rửa mặn, tiêu thoát nước và làm tuyến giao thông thủy huyết mạch.

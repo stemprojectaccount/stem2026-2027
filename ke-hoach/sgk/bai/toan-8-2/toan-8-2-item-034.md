@@ -1,6 +1,7 @@
 ---
 id: toan-8-2-item-034
 title: Ứng dụng định lí Thalès, định lí Pythagore và tam giác đồng dạng để đo chiều cao, khoảng cách
+checked: yes
 nguon: gemini
 timanh: measuring tree height using shadow; using triangle similarity outdoors
 images:
@@ -46,13 +47,13 @@ D. $14\text{ m}$
 Đáp án: A
 Giải thích: Tỉ số giữa chiều cao tòa nhà và chiều cao cọc bằng tỉ số giữa bóng của tòa nhà và bóng của cọc. Gọi chiều cao tòa nhà là $h$, ta có $h / 2 = 12 / 1,5$, suy ra $h = (12 \cdot 2) / 1,5 = 16\text{ m}$.
 
-2. Để đo khoảng cách giữa hai điểm $A$ và $B$ ở hai bên một hồ nước, em dựng các mốc phụ và tạo ra tam giác $ABC$ đồng dạng với tam giác nhỏ $ADE$ mà em đo được. Nếu tỉ số đồng dạng là $3$, cạnh $DE$ đo được $5\text{ m}$ thì khoảng cách $AB$ là bao nhiêu?
+2. Để đo khoảng cách giữa hai điểm $A$ và $B$ ở hai bên một hồ nước, em dựng các mốc phụ và tạo ra tam giác $ABC$ đồng dạng với tam giác nhỏ $ADE$ mà em đo được. Nếu tỉ số đồng dạng là $3$, cạnh $AD$ đo được $5\text{ m}$ thì khoảng cách $AB$ là bao nhiêu?
 A. $15\text{ m}$
 B. $20\text{ m}$
 C. $10\text{ m}$
 D. $25\text{ m}$
 Đáp án: A
-Giải thích: Vì tam giác $ABC$ đồng dạng với tam giác $ADE$ theo tỉ số $3$, cạnh $AB$ gấp $3$ lần cạnh $DE$. Do đó, khoảng cách $AB = 3 \cdot 5 = 15\text{ m}$.
+Giải thích: Hai tam giác $ABC$ và $ADE$ đồng dạng theo tỉ số $3$, cạnh $AB$ ứng với cạnh $AD$ nên $AB = 3 \cdot 5 = 15\text{ m}$.
 
 3. Em dùng định lí Pythagore để tính khoảng cách từ chân thang đến tường. Biết chiều dài chiếc thang là $5\text{ m}$ và chân thang đặt cách tường $3\text{ m}$. Chiều cao bức tường mà thang chạm tới là bao nhiêu?
 A. $4\text{ m}$

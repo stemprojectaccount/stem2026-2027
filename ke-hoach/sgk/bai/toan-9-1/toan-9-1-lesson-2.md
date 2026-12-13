@@ -1,6 +1,7 @@
 ---
 id: toan-9-1-lesson-2
 title: Giải hệ hai phương trình bậc nhất hai ẩn
+checked: yes
 nguon: gemini
 timanh: math lesson, two linear equations
 images:

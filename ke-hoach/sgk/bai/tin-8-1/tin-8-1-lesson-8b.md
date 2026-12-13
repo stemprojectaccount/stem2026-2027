@@ -1,6 +1,7 @@
 ---
 id: tin-8-1-lesson-8b
 title: Phần mềm chỉnh sửa ảnh
+checked: yes
 nguon: gemini
 timanh: photo editing software; computer editing tools
 images:
@@ -45,7 +46,7 @@ A. Lập công thức tính toán.
 B. Cắt bỏ chi tiết thừa.
 C. Kiểm tra lỗi chính tả.
 D. Tạo danh sách liệt kê.
-Đáp án: A
+Đáp án: B
 Giải thích: Cắt bỏ chi tiết thừa là một trong những tính năng cơ bản của phần mềm chỉnh sửa ảnh.
 
 3. Khi muốn loại bỏ một phần rìa không cần thiết của bức ảnh, em dùng tính năng gì?
@@ -53,7 +54,7 @@ A. Tính năng vẽ đường thẳng.
 B. Tính năng cắt ảnh.
 C. Tính năng lọc dữ liệu.
 D. Tính năng tô màu nền.
-Đáp án: C
+Đáp án: B
 Giải thích: Tính năng cắt ảnh giúp loại bỏ các phần không mong muốn ở rìa bức ảnh.
 
 4. Đâu là một ứng dụng thực tế của phần mềm chỉnh sửa ảnh?
@@ -61,5 +62,5 @@ A. Làm cho bức ảnh kỷ yếu của lớp trở nên sáng và đẹp hơn.
 B. Tính toán điểm số trung bình của các bạn trong lớp.
 C. Soạn thảo một bài báo cáo môn văn bằng chữ viết.
 D. Sắp xếp danh sách học sinh theo thứ tự bảng chữ cái.
-Đáp án: D
+Đáp án: A
 Giải thích: Làm đẹp ảnh kỷ yếu là ứng dụng trực tiếp của việc chỉnh sửa ảnh.

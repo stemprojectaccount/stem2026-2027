@@ -1,6 +1,7 @@
 ---
 id: sudia-6-1-dia-li-lesson-8
 title: Chuyển động của Trái Đất quanh Mặt Trời và hệ quả
+checked: yes
 nguon: gemini
 timanh: Earth orbit diagram; seasons of the year illustration
 images:
@@ -54,8 +55,8 @@ A. Vùng xích đạo.
 B. Các vùng cực.
 C. Cả hai nửa cầu.
 D. Vùng vĩ độ thấp.
-Đáp án: C
-Giải thích: Hiện tượng ngày đêm dài ngắn theo mùa diễn ra ở cả hai nửa cầu, càng về phía hai cực thì sự chênh lệch độ dài ngày và đêm giữa các mùa càng lớn.
+Đáp án: B
+Giải thích: Càng xa xích đạo về phía hai cực, độ dài ngày và đêm chênh lệch càng lớn. Ở vùng cực có những ngày dài suốt 24 giờ là ngày hoặc là đêm.
 
 4. Khi nửa cầu Bắc ngả về phía Mặt Trời thì nửa cầu Bắc đang là mùa gì?
 A. Mùa xuân.

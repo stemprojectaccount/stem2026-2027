@@ -1,6 +1,7 @@
 ---
 id: gdcd-9-2-lesson-6
 title: Quản lí thời gian hiệu quả
+checked: yes
 nguon: gemini
 timanh: student studying; clock planning
 images:
@@ -52,7 +53,7 @@ A. Lên danh sách các việc cần làm cho ngày hôm sau từ tối hôm tr�
 B. Vừa học bài vừa nhắn tin trò chuyện và lướt mạng xã hội liên tục.
 C. Tập trung hoàn thành dứt điểm từng nhiệm vụ theo thời gian biểu.
 D. Chủ động từ chối những việc không cần thiết để tập trung học tập.
-Đáp án: C
+Đáp án: B
 Giải thích: Vừa học vừa làm việc riêng khiến sự tập trung bị phân tán, mất nhiều thời gian hơn và làm giảm chất lượng công việc.
 
 4. Khi lập thời gian biểu cá nhân hằng ngày, em nên chú ý điều gì nhất?
@@ -60,5 +61,5 @@ A. Xếp thời gian học liên tục không nghỉ để nhanh chóng xong vi�
 B. Chỉ ghi lại những môn học yêu thích và bỏ qua các môn khác.
 C. Cân đối hài hòa giữa thời gian học tập, giúp đỡ gia đình và nghỉ ngơi.
 D. Dành toàn bộ thời gian trong ngày cho việc tham gia các câu lạc bộ.
-Đáp án: D
+Đáp án: C
 Giải thích: Một thời gian biểu khoa học cần đảm bảo sự cân đối giữa học tập, lao động giúp gia đình, hoạt động ngoại khóa và nghỉ ngơi.

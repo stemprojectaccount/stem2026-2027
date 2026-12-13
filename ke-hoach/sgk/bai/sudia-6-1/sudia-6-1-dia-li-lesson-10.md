@@ -1,6 +1,7 @@
 ---
 id: sudia-6-1-dia-li-lesson-10
 title: Cấu tạo của Trái Đất. Các mảng kiến tạo
+checked: yes
 nguon: gemini
 timanh: Earth interior structure; tectonic plates map
 images:
@@ -15,7 +16,7 @@ videos:
 ## Kiến thức cần nhớ
 Khi em bổ đôi một quả trứng luộc, em sẽ thấy có lớp vỏ mỏng, lớp lòng trắng ở giữa và lòng đỏ ở trong cùng, đúng không nào? Trái Đất của chúng ta cũng có cấu tạo bên trong tương tự như vậy đấy. 
 - Lớp vỏ Trái Đất: Là lớp ngoài cùng, rất mỏng, rắn chắc, gồm các lục địa và đáy đại dương.
-- Lớp trung gian: Nằm ở giữa, dày nhất, vật chất ở trạng thái từ quánh dẻo đến lỏng.
+- Lớp trung gian: Nằm ở giữa, dày gần 3 000 km, vật chất ở trạng thái từ quánh dẻo đến lỏng.
 - Lớp nhân: Là tâm của Trái Đất, nhiệt độ rất cao, chia thành nhân ngoài lỏng và nhân trong rắn.
 - Các mảng kiến tạo: Lớp vỏ Trái Đất không liền một khối mà bị cắt rách thành nhiều mảnh ghép lại, gọi là các mảng kiến tạo. Các mảng này luôn di chuyển chậm chạp trên lớp quánh dẻo. Khi chúng xô vào nhau hoặc tách xa nhau sẽ sinh ra động đất và núi lửa.
 
@@ -25,7 +26,7 @@ Bước 1. Nhớ lại cấu tạo ba lớp đồng tâm của Trái Đất theo
 Bước 2. Xác định vị trí trong cùng là lớp nhân.
 
 ## Dễ nhầm
-- Nhầm lẫn giữa độ dày của lớp vỏ Trái Đất với lớp trung gian. Lớp vỏ rất mỏng so với thể tích chung, còn lớp trung gian mới là lớp dày nhất.
+- Nhầm lẫn giữa độ dày của lớp vỏ Trái Đất với lớp trung gian. Lớp vỏ rất mỏng so với thể tích chung, còn lớp trung gian dày gần 3 000 km.
 
 ## Tóm tắt
 - Trái Đất gồm ba lớp chính là lớp vỏ, lớp trung gian và lớp nhân.
@@ -60,6 +61,6 @@ Giải thích: Các mảng kiến tạo dịch chuyển, xô vào hoặc tách x
 A. Mỏng nhất trong các lớp
 B. Trạng thái rắn hoàn toàn
 C. Nằm ở tâm của Trái Đất
-D. Dày nhất trong cấu tạo
+D. Nằm giữa lớp vỏ và lớp nhân
 Đáp án: D
-Giải thích: Lớp trung gian nằm dưới lớp vỏ, có độ dày lớn nhất trong ba lớp của Trái Đất.
+Giải thích: Lớp trung gian (man-ti) nằm dưới lớp vỏ và bao quanh lớp nhân của Trái Đất.

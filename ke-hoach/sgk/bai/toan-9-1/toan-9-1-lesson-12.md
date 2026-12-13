@@ -1,6 +1,7 @@
 ---
 id: toan-9-1-lesson-12
 title: Một số hệ thức giữa cạnh, góc trong tam giác vuông và ứng dụng
+checked: yes
 nguon: gemini
 timanh: right triangle formulas; math classroom
 images:
@@ -44,8 +45,8 @@ A. $mn = mp \cdot \cot N$
 B. $mn = mp \cdot \tan N$
 C. $mn = mp \cdot \sin N$
 D. $mn = mp \cdot \cos N$
-Đáp án: B
-Giải thích: Trong tam giác vuông $MNP$ vuông tại $M$, cạnh góc vuông $mn$ kề với góc $N$ nhưng ta xét theo định nghĩa tỉ số lượng giác $\tan N = \frac{\text{cạnh đối}}{\text{cạnh kề}} = \frac{mp}{mn}$, suy ra $mn = mp \cdot \cot N$ hoặc xét $\cot N = \frac{mn}{mp}$ suy ra $mn = mp \cdot \cot N$. Ta kiểm tra lại: góc $N = 45^\circ$ nên $\tan 45^\circ = 1$, cạnh $mn = mp \cdot \tan P$ hoặc $mn = mp \cdot \cot N$. Do đó công thức đúng là $mn = mp \cdot \cot N$ (đáp án A). Xin lỗi, ta dùng $\cot N = \frac{mn}{mp}$ nên $mn = mp \cdot \cot N$. Vậy đáp án A đúng.
+Đáp án: A
+Giải thích: Cạnh $mp$ đối diện góc $N$, cạnh $mn$ kề góc $N$. Vì $\cot N = \frac{mn}{mp}$ nên $mn = mp \cdot \cot N$.
 
 3. Trong tam giác vuông, một cạnh góc vuông bằng cạnh huyền nhân với tỉ số lượng giác nào của góc đối?
 A. Tang
@@ -60,5 +61,5 @@ A. $6\sqrt{3}$
 B. $2\sqrt{3}$
 C. $3\sqrt{3}$
 D. $12$
-Đáp án: A
-Giải thích: Ta có hệ thức $b = c \cdot \tan B$ hoặc $c = b \cdot \cot C$. Vì góc $C = 30^\circ$ thì góc $B = 60^\circ$, ta có $c = b \cdot \tan C = 6 \cdot \tan 30^\circ = 6 \cdot \frac{\sqrt{3}}{3} = 2\sqrt{3}$ hoặc tính theo $c = b \cdot \cot C = 6 \cdot \cot 30^\circ = 6\sqrt{3}$. Vậy đáp án đúng là A.
+Đáp án: B
+Giải thích: Cạnh $c$ đối diện góc $C$, cạnh $b$ kề góc $C$ nên $c = b \cdot \tan C = 6 \cdot \tan 30^\circ = 6 \cdot \frac{\sqrt{3}}{3} = 2\sqrt{3}$.

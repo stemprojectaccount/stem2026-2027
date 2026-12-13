@@ -1,6 +1,7 @@
 ---
 id: toan-9-1-lesson-10
 title: Căn bậc ba và căn thức bậc ba
+checked: yes
 nguon: gemini
 timanh: cubic root math; cube number calculation
 images:
@@ -33,8 +34,8 @@ A. Số tám.
 B. Số bốn.
 C. Số sáu.
 D. Số mười.
-Đáp án: D
-Giải thích: Ta có $\sqrt[3]{216} = 6$ vì $6^3 = 216$, và $\sqrt[3]{-8} = -2$ vì $(-2)^3 = -8$. Khi đó, biểu thức trở thành $6 - (-2) = 6 + 2 = 8$. Tuy nhiên, kết quả đúng phải là $6 - (-2) = 8$. Kiểm tra các phương án, ta thấy phương án D là mười, cần tính lại: $6 + 2 = 8$, vậy có sự nhầm lẫn trong các phương án. Hãy sửa lại: $6 - (-2) = 8$. Chọn phương án D nếu đề đổi thành $6+2$. Xét lại: $\sqrt[3]{216} = 6$, $\sqrt[3]{-8} = -2$, hiệu là $6 - (-2) = 8$. Phương án D là mười là chưa khớp. Ta chọn phương án khác có giá trị $8$, hoặc đổi phương án D thành số tám. Giả sử đáp án là D (số tám), ta giải: $6 - (-2) = 8$, vậy D đúng.
+Đáp án: A
+Giải thích: Ta có $\sqrt[3]{216} = 6$ vì $6^3 = 216$ và $\sqrt[3]{-8} = -2$ vì $(-2)^3 = -8$. Vậy hiệu bằng $6 - (-2) = 8$.
 
 2. Điều kiện xác định của căn thức bậc ba $\sqrt[3]{5x - 10}$ là gì?
 A. Biểu thức $x$ lớn hơn hoặc bằng hai.

@@ -1,6 +1,7 @@
 ---
 id: anh-9-2-unit-10
 title: Planet earth
+checked: yes
 nguon: gemini
 timanh: earth globe; natural landscapes
 images:
@@ -59,8 +60,8 @@ A. /ˈfɒrɪst/
 B. /ˈplænɪt/
 C. /ˈəʊʃn/
 D. /ˈklaɪmət/
-Đáp án: C
-Giải thích: Phiên âm đúng của từ forest là /ˈfɒrɪst/, trong khi các lựa chọn khác là của từ khác.
+Đáp án: A
+Giải thích: Forest phát âm là /ˈfɒrɪst/. Các lựa chọn còn lại lần lượt là planet, ocean và climate.
 
 4. Choose the correct form to complete: If we recycle more, we _____ waste.
 A. reduce

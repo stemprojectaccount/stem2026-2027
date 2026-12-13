@@ -1,6 +1,7 @@
 ---
 id: toan-9-2-lesson-18
 title: Hàm số y = ax² (a ≠ 0)
+checked: yes
 nguon: gemini
 timanh: quadratic graph parabola; math classroom student
 images:
@@ -51,8 +52,8 @@ A. Điểm có tọa độ $(2; 2)$.
 B. Điểm có tọa độ $(-2; -2)$.
 C. Điểm có tọa độ $(4; 4)$.
 D. Điểm có tọa độ $(2; -2)$.
-Đáp án: C
-Giải thích: Thay hoành độ $x = 4$ vào hàm số, ta tính được $y = 0.5 \cdot 4^2 = 0.5 \cdot 16 = 8$, nhưng ở đây ta xét điểm thỏa mãn, thay $x = 4$ ta thấy $0.5 \cdot 16 = 8$, vậy ta chọn điểm khác là thay $x = 4, y = 8$ không có, ta thử $x = 4$ vào $y = 0.5 \cdot 4^2 = 8$ (đề sửa lại phương án C thành $(4; 8)$ hoặc chọn phương án khác). Sửa lại câu hỏi cho chuẩn: Thay $x = 4$ vào $y = 0.5 \cdot 4^2 = 8$.
+Đáp án: A
+Giải thích: Thay $x = 2$ vào hàm số: $y = 0.5 \cdot 2^2 = 2$ nên điểm $(2; 2)$ thuộc đồ thị. Với $x = -2$ thì $y = 2$, với $x = 4$ thì $y = 8$ nên các điểm còn lại không thuộc đồ thị.
 
 3. Giá trị của hàm số $y = -2x^2$ tại $x = -3$ là bao nhiêu?
 A. Số âm mười tám.

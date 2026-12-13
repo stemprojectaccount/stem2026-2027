@@ -1,6 +1,7 @@
 ---
 id: toan-9-2-lesson-21
 title: Giải bài toán bằng cách lập phương trình
+checked: yes
 nguon: gemini
 timanh: word problem math. student studying
 images:
@@ -13,7 +14,7 @@ videos:
 - Vận dụng thành thạo để giải các bài toán thực tế về số học, hình học và chuyển động.
 
 ## Kiến thức cần nhớ
-Em muốn tính tuổi của bạn An, biết rằng bình phương số tuổi của An sau đây ba năm lớn hơn bình phương số tuổi của An trước đây ba năm là $108$. 
+Em muốn tính tuổi của bạn An, biết rằng bình phương số tuổi của An ba năm sau lớn hơn bình phương số tuổi của An trước đây ba năm là $108$. 
 - Bước 1: Lập phương trình bằng cách chọn ẩn số, đặt điều kiện thích hợp cho ẩn số và biểu diễn các đại lượng chưa biết theo ẩn và các đại lượng đã biết.
 - Bước 2: Giải phương trình vừa tìm được bằng phương pháp phân tích đa thức thành nhân tử hoặc dùng công thức nghiệm.
 - Bước 3: Đối chiếu các nghiệm của phương trình với điều kiện ban đầu, chọn nghiệm thích hợp và kết luận bài toán.
@@ -32,13 +33,13 @@ Bước 3. Giải ra ta được hai nghiệm là $x = 9$ và $x = -8$. Đối c
 - Giải bài toán bằng cách lập phương trình gồm ba bước chính là lập phương trình, giải phương trình và chọn nghiệm thích hợp để kết luận.
 
 ## Câu hỏi
-1. Một hình chữ nhật có chu vi $34$ cm và chiều dài hơn chiều rộng $5$ cm. Gọi chiều rộng là $x$ (cm) với điều kiện $x > 0$. Phương trình nào biểu thị diện tích hình chữ nhật bằng $60$ cm vuông là gì?
+1. Một hình chữ nhật có chiều dài hơn chiều rộng $5$ cm. Gọi chiều rộng là $x$ (cm) với điều kiện $x > 0$. Phương trình nào biểu thị diện tích hình chữ nhật bằng $60$ cm vuông?
 A. $x(x + 5) = 60$
 B. $x(x - 5) = 60$
 C. $x(2x + 5) = 60$
 D. $x(x + 2,5) = 60$
 Đáp án: A
-Giải thích: Nửa chu vi hình chữ nhật là $34 : 2 = 17$ (cm). Vì chiều rộng là $x$ nên chiều dài là $x + 5$. Mặt khác, tổng chiều dài và chiều rộng là nửa chu vi nhưng ở đây ta dùng giả thiết diện tích. Chu vi là $34$ nên chiều dài cộng chiều rộng bằng $17$, suy ra chiều dài là $17 - x$. Theo đề bài chiều dài hơn chiều rộng $5$ cm nên $(17 - x) - x = 5$, hay $2x = 12$, suy ra $x = 6$. Theo phương trình diện tích: chiều rộng là $x$, chiều dài là $x + 5$, ta có phương trình $x(x + 5) = 60$. Vậy phương trình cần tìm là $x(x + 5) = 60$.
+Giải thích: Chiều rộng là $x$ (cm) nên chiều dài là $x + 5$ (cm). Diện tích bằng $60$ cm vuông nên $x(x + 5) = 60$.
 
 2. Tìm hai số tự nhiên liên tiếp có tích bằng $156$. Gọi số nhỏ là $x$ với điều kiện $x \in \mathbb{N}$. Phương trình của bài toán này là gì?
 A. $x(x - 1) = 156$

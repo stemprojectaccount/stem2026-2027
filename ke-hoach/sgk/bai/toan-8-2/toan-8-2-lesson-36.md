@@ -1,6 +1,7 @@
 ---
 id: toan-8-2-lesson-36
 title: Các trường hợp đồng dạng của hai tam giác vuông
+checked: yes
 nguon: gemini
 timanh: right angle triangles, similar geometric shapes
 images:
@@ -44,8 +45,8 @@ A. Tam giác $ABC$ đồng dạng với tam giác $PMN$
 B. Tam giác $ABC$ đồng dạng với tam giác $NMP$
 C. Tam giác $ABC$ đồng dạng với tam giác $NPM$
 D. Tam giác $ABC$ đồng dạng với tam giác $MNP$
-Đáp án: B
-Giải thích: Hai tam giác vuông $ABC$ và $NMP$ có góc $B$ bằng góc $N$ nên chúng đồng dạng theo trường hợp góc nhọn, viết đúng thứ tự đỉnh tương ứng là $A$ ứng với $M$, $B$ ứng với $N$, $C$ ứng với $P$.
+Đáp án: D
+Giải thích: Hai tam giác vuông có $\angle A = \angle M = 90^\circ$ và $\angle B = \angle N$ nên đồng dạng theo trường hợp góc nhọn. Viết đúng thứ tự đỉnh: $A$ ứng với $M$, $B$ ứng với $N$, $C$ ứng với $P$.
 
 2. Cho tam giác $XYZ$ vuông tại $Y$ có $XY = 6$, $YZ = 8$. Tam giác $STV$ vuông tại $T$ có $ST = 3$, $TV = 4$. Tỉ số đồng dạng của tam giác $XYZ$ và tam giác $STV$ là bao nhiêu?
 A. Hai
@@ -63,10 +64,10 @@ D. Hai tam giác không đồng dạng vì các tỉ số cạnh huyền không 
 Đáp án: A
 Giải thích: Ta tính cạnh góc vuông còn lại của tam giác $EFG$ là $\sqrt{15^2 - 9^2} = 12$ và của tam giác $HIJ$ là $\sqrt{5^2 - 3^2} = 4$. Tỉ số cạnh huyền là $\frac{15}{5} = 3$ và tỉ số cạnh góc vuông là $\frac{9}{3} = 3$, nên hai tam giác đồng dạng theo trường hợp cạnh huyền và cạnh góc vuông.
 
-4. Cho tam giác $ABC$ có chiều cao $AH$. Khẳng định nào sau đây sai khi nói về các tam giác vuông trong hình vẽ?
+4. Cho tam giác $ABC$ vuông tại $A$, $AB \neq AC$, đường cao $AH$. Khẳng định nào sau đây sai khi nói về các tam giác vuông ?
 A. Tam giác $AHB$ đồng dạng với tam giác $CHA$
 B. Tam giác $AHB$ đồng dạng với tam giác $CAB$
 C. Tam giác $AHC$ đồng dạng với tam giác $BAC$
 D. Tam giác $AHB$ đồng dạng với tam giác $AHC$
 Đáp án: D
-Giải thích: Tam giác $AHB$ và tam giác $AHC$ có các góc không tương ứng bằng nhau nên chúng không đồng dạng, trong khi các cặp tam giác ở các phương án còn lại đều đồng dạng do có chung góc nhọn hoặc góc vuông với tam giác lớn ban đầu.
+Giải thích: Góc $BAH$ bằng góc $C$ nên đỉnh $A$ của tam giác $AHB$ ứng với đỉnh $C$, viết đúng là tam giác $AHB$ đồng dạng với tam giác $CHA$. Cách viết ở phương án D đặt sai thứ tự đỉnh.
