@@ -1,0 +1,79 @@
+---
+id: toan-7-1-lesson-3
+title: Luỹ thừa với số mũ tự nhiên của một số hữu tỉ
+images:
+videos:
+  - S1VYDj5F3OE | Phân biệt các quy tắc tính tích, thương và lũy thừa của một lũy thừa.
+sources:
+  - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-7-tap-mot.4714106181
+---
+## Mục tiêu
+- Tính lũy thừa của một số hữu tỉ với số mũ tự nhiên.
+- Chọn đúng quy tắc để thu gọn biểu thức chứa lũy thừa.
+
+## Kiến thức cần nhớ
+Mỗi lần gấp đôi một dải giấy theo chiều dài, chiều dài còn lại bằng một nửa trước đó. Sau ba lần, phần chiều dài còn lại so với ban đầu là $\frac12\cdot\frac12\cdot\frac12=(\frac12)^3$.
+
+Với số hữu tỉ $x$ và số tự nhiên $n>1$, lũy thừa $x^n$ là tích của $n$ thừa số đều bằng $x$. Ta gọi $x$ là cơ số, $n$ là số mũ. Quy ước $x^1=x$ và $x^0=1$ nếu $x\ne0$.
+
+Khi nâng phân số lên lũy thừa, ta nâng cả tử và mẫu lên cùng số mũ. Chẳng hạn $(\frac23)^2=\frac49$.
+
+Với các số mũ tự nhiên và các lũy thừa đã xác định, hãy nhìn phép toán nối chúng.
+
+- Nhân cùng cơ số, $x^m\cdot x^n=x^{m+n}$.
+- Chia cùng cơ số, $x^m:x^n=x^{m-n}$ khi $x\ne0$ và $m\ge n$.
+- Nâng một lũy thừa lên lũy thừa, $(x^m)^n=x^{mn}$.
+
+## Ví dụ
+**Ví dụ 1.** Tính $(-\frac23)^3$ và $(-\frac23)^4$.
+
+- Ba thừa số âm cho tích âm, nên $(-\frac23)^3=-\frac8{27}$.
+- Nhân thêm một lần với $-\frac23$ được $\frac{16}{81}$. Số mũ chẵn làm các dấu âm triệt tiêu từng cặp.
+
+**Ví dụ 2.** Một dải giấy dài 96 cm được gấp đôi liên tiếp ba lần như trên. Sau đó mở ra một nếp gấp vừa tạo. Dải giấy đang gấp dài bao nhiêu?
+
+- Sau ba lần gấp, chiều dài là $96\cdot(\frac12)^3=12$ cm.
+- Mở một nếp làm chiều dài gấp đôi, được $12\cdot2=24$ cm. Có thể kiểm tra bằng $96\cdot(\frac12)^2=24$.
+
+## Dễ nhầm
+- $(-3)^2=9$ còn $-3^2=-(3^2)=-9$.
+- Quy tắc cộng số mũ áp dụng cho phép nhân cùng cơ số, không áp dụng cho tổng.
+
+## Tóm tắt
+- Số mũ cho biết số thừa số bằng nhau khi số mũ dương.
+- Nhân hoặc chia cùng cơ số thì cộng hoặc trừ số mũ theo điều kiện.
+- Lũy thừa của lũy thừa thì nhân số mũ.
+
+## Câu hỏi
+1. $(-0{,}5)^2$ bằng bao nhiêu?
+A. $-1$
+B. $-0{,}25$
+C. $1$
+D. $0{,}25$
+Đáp án: D
+Giải thích: Hai thừa số âm cho tích dương bằng $\frac14$.
+
+2. $(\frac35)^7:(\frac35)^3$ bằng lũy thừa nào?
+A. $(\frac35)^{10}$
+B. $(\frac35)^4$
+C. $(\frac35)^{21}$
+D. $(\frac35)^3$
+Đáp án: B
+Giải thích: Hiệu hai số mũ là $7-3=4$.
+
+3. $(2^3)^4$ bằng bao nhiêu?
+A. $2^7$
+B. $2^1$
+C. $2^{12}$
+D. $2^{34}$
+Đáp án: C
+Giải thích: Tích bốn nhóm, mỗi nhóm ba thừa số 2, có 12 thừa số 2.
+
+4. $(-\frac79)^0$ bằng bao nhiêu?
+A. 1
+B. 0
+C. $-\frac79$
+D. $-1$
+Đáp án: A
+Giải thích: Cơ số khác 0 nên lũy thừa bậc 0 bằng 1.
+
