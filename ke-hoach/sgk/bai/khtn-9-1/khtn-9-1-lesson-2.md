@@ -1,6 +1,7 @@
 ---
 id: khtn-9-1-lesson-2
 title: Động năng. Thế năng
+checked: yes
 images:
   - Wooden roller coaster txgi.jpg | Tàu lượn có độ cao và tốc độ khác nhau trên đường ray nên động năng và thế năng thay đổi.
   - Simple gravity pendulum-tr.svg | Sơ đồ con lắc đơn lý tưởng
