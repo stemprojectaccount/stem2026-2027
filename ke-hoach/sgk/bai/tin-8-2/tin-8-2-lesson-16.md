@@ -3,6 +3,9 @@ id: tin-8-2-lesson-16
 title: Tin học với nghề nghiệp
 timanh: women programmers computer; smart farming sensor
 images:
+  - African software developer at work, Nigeria.jpg | Lập trình viên làm việc tại Nigeria
+  - Software developer at work 01.jpg | Lập trình viên làm việc ở châu Phi
+  - JavaScript code.png | Đoạn mã JavaScript hiển thị danh sách ngày trong tuần
 videos:
   - HIy83NtVGC4 | Bài giảng nêu nhiều nghề cần tin học và vấn đề bình đẳng giới khi chọn nghề.
   - B19dmtVg6G0 | Bài giảng trên kênh VietJack Tiểu học & THCS.

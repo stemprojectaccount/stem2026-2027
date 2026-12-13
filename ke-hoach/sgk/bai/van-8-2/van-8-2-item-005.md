@@ -3,6 +3,9 @@ id: van-8-2-item-005
 title: Lặng lẽ Sa Pa (trích, Nguyễn Thành Long)
 timanh: Sa Pa mountains clouds; mountain weather station
 images:
+  - Nhà thờ đá Sa Pa.jpg | Nhà thờ đá ở trung tâm Sa Pa
+  - Mountains over Cat Cat village near Sa Pa, Vietnam, 20240126 1123 3506.jpg | Núi trên làng Cát Cát gần Sa Pa
+  - Ham Rong, Ta Phin, QL.4D.Sa Pa, rice fields (70725).jpg | Ruộng lúa ở Hàm Rồng, Sa Pa
 videos:
   - iKCmcmAuy_E | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - WWtC1nFGSgc | Bài giảng trên kênh VietJack Tiểu học & THCS.

@@ -3,6 +3,11 @@ id: van-9-1-item-004
 title: Thực hành tiếng Việt
 timanh: Achilles statue; Trojan horse
 images:
+  - Dan Nam Giao Hue.jpg | Đàn Nam Giao triều Nguyễn ở Huế
+  - Trên Viên Đàn.jpg | Viên Đàn, tầng trên cùng của Đàn Nam Giao
+  - Offering altar inside Bằng An Tower, Da Nang, Vietnam.jpg | Bàn thờ dâng lễ trong tháp Bằng An, Đà Nẵng
+  - Interior of Bằng An Tower, Da Nang, Vietnam - Stone lingam and modern altar.jpg | Bên trong tháp Bằng An có linga đá và bàn thờ
+  - Buddhist Funeral Altar DN.JPG | Bàn thờ Phật giáo trong đám tang ở Đà Nẵng
 videos:
   - IVs-5qlH6rc | Chữa bài tập về điển tích, điển cố ở phần đầu video.
 ---

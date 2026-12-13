@@ -4,6 +4,8 @@ title: Viết bài văn phân tích đặc điểm nhân vật trong một tác 
 nguon: gemini
 timanh: character analysis mind map; literature essay structure
 images:
+  - Student writing on a blackboard 02.jpg | Học sinh viết bài trên bảng trong lớp.
+  - Students writing notes in class.jpg | Học sinh ghi chép bài trong lớp.
 videos:
   - YW-g1_sUs3E | Bài giảng cùng bài trên YouTube.
   - ffrGEgNGLoM | Bài giảng trên kênh VietJack Tiểu học & THCS.

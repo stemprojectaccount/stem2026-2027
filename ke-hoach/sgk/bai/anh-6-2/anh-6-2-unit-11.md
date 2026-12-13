@@ -3,6 +3,9 @@ id: anh-6-2-unit-11
 title: Our greener world
 timanh: recycling bins; reusable shopping bag
 images:
+  - Tree Planter in British Columbia, Canada 2019.jpg | Người trồng cây ở British Columbia, Canada
+  - Tree planters in British Columbia, Canada.jpg | Người trồng cây mang cây con ở British Columbia, Canada
+  - Students on a tree planting exercise.jpg | Sinh viên thực hành trồng cây
 videos:
   - VhnXQOY5vzo | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - -X1ia3b3Va4 | Bài giảng trên kênh VietJack Tiểu học & THCS.

@@ -4,6 +4,9 @@ title: Thực hành tiếng Việt
 nguon: gemini
 timanh: satirical poetry funny cartoon; funny classroom lesson
 images:
+  - Nhà hát chèo Trung ương.JPG | Nhà hát Chèo Trung ương
+  - Cheovietnam.jpg | Cổng vào nhà hát Chèo Việt Nam, Hà Nội
+  - NhaHatCheoHN15NDC-120820091532.jpg | Nhà hát chèo ở Hà Nội
 videos:
 ---
 ## Mục tiêu

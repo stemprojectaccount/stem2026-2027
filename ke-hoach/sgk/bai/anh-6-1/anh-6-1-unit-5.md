@@ -3,6 +3,9 @@ id: anh-6-1-unit-5
 title: Natural wonders of viet nam
 timanh: Ha Long Bay; hiking compass
 images:
+  - Halong Bay in Vietnam.jpg | Vịnh Hạ Long, Việt Nam
+  - View of sea from Titov Island, Ha Long Bay, Vietnam, 20240128 1337 3732.jpg | Biển nhìn từ đảo Titov, Vịnh Hạ Long
+  - Bai Chay beach, Ha Long, Vietnam, 20240129 0915 3958.jpg | Bãi biển Bãi Cháy, Hạ Long, Việt Nam
 videos:
   - ECQwk2sH2dY | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - 2mxztUO6ybc | Bài giảng trên kênh VietJack Tiểu học & THCS.

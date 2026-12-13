@@ -4,6 +4,13 @@ title: “Nắng mới” – sự thành thực của một tâm hồn giàu m�
 nguon: gemini
 timanh: autumn sunshine, vietnamese poetry
 images:
+  - Morning Sunlight.jpg | Cảnh ánh nắng buổi sáng chiếu xuống
+  - Charles Harold Davis - Morning Sunlight - 11.1278 - Museum of Fine Arts.jpg | Tranh Morning Sunlight của Charles Harold Davis
+  - Beinn an Dothaidh in morning sun, Scotland.jpg | Núi Beinn an Dòthaidh đón nắng sớm ở Scotland
+  - Sunlight in a winter morning.jpg | Nắng sớm mùa đông chiếu lên một cái cây
+  - Morning sunlight in Gill Lane - geograph.org.uk - 7453882.jpg | Nắng sớm trên đường Gill Lane
+  - Morning sunlight, Stanford Street - geograph.org.uk - 7555178.jpg | Nắng sớm trên đường Stanford Street
+  - Morning sunlight - geograph.org.uk - 7171426.jpg | Ánh nắng buổi sáng chiếu sáng cảnh vật
 videos:
 ---
 ## Mục tiêu

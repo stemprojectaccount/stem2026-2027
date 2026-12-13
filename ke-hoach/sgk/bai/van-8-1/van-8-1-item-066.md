@@ -4,6 +4,9 @@ title: Viết bài văn nghị luận về một vấn đề đời sống (mộ
 nguon: gemini
 timanh: bad habit modern society; writing argumentative essay social issue
 images:
+  - Student writing on a blackboard 02.jpg | Học sinh viết bài trên bảng lớp
+  - Female student writing and studying at dorm room desk.jpg | Nữ sinh viết bài bên bàn học
+  - A student doing feature writing.jpg | Học sinh đang luyện viết bài phóng sự
 videos:
   - Cy3bU4DJJLY | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - r7koGiGzM-0 | Bài giảng trên kênh VietJack Tiểu học & THCS.

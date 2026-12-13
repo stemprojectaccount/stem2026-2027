@@ -4,6 +4,9 @@ title: Chùm ca dao trào phúng
 nguon: gemini
 timanh: Vietnamese satirical folk poetry; chùm ca dao trào phúng
 images:
+  - Tranh Đông Hồ Ông Táo.jpg | Tranh dân gian Đông Hồ vẽ Ông Táo
+  - Tranh Đông Hồ - Cá chép.jpg | Tranh dân gian Đông Hồ vẽ cá chép
+  - Dong Ho painting - Muc dong doc sach.jpg | Tranh Đông Hồ vẽ mục đồng đọc sách
 videos:
   - IOAxKvAAEXk | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - twvFbIMTiJM | Bài giảng trên kênh VietJack Tiểu học & THCS.

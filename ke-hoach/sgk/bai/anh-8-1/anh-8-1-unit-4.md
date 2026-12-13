@@ -3,6 +3,9 @@ id: anh-8-1-unit-4
 title: Ethnic groups of viet nam
 timanh: Rong house Kon Tum; terraced rice fields Vietnam
 images:
+  - Hmong people at a marketplace in the Ha Giang Province in 2014.jpg | Người Hmong tại chợ ở Hà Giang năm 2014
+  - Hmong people in Sichuan.jpg | Người Hmong ở Tứ Xuyên, Trung Quốc
+  - Fabrication d'argenterie Hmong-Miao, Hainan.jpg | Nghề bạc của người Hmong ở Hải Nam, Trung Quốc
 videos:
   - QYbb-rAWG0s | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - EkDc7Fz9b9s | Bài giảng trên kênh VietJack Tiểu học & THCS.

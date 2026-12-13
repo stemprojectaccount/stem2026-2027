@@ -3,6 +3,12 @@ id: tin-8-2-lesson-11b
 title: Thực hành tổng hợp
 timanh: poster design; book fair poster
 images:
+  - Zürich Stadthaus, Privacy Exhibition (Ank Kumar) 03.jpg | Triển lãm quyền riêng tư ở Zürich, Thụy Sĩ
+  - Zürich Stadthaus, Privacy Exhibition (Ank Kumar) 04.jpg | Triển lãm quyền riêng tư ở Zürich, Thụy Sĩ
+  - Zürich Stadthaus, Privacy Exhibition (Ank Kumar) 11.jpg | Triển lãm quyền riêng tư ở Zürich, Thụy Sĩ
+  - Zürich Stadthaus, Privacy Exhibition (Ank Kumar) 12.jpg | Triển lãm quyền riêng tư ở Zürich, Thụy Sĩ
+  - Freies Wissen Fellow Presentation.jpg | Buổi giới thiệu chương trình Freies Wissen
+  - UNC QEP Expo Presentation.jpg | Trình bày nghiên cứu tại UNC QEP Expo
 videos:
   - j6Et7-b4WYA | Bài giảng làm trọn một sản phẩm ảnh, giúp em thấy thứ tự các bước.
 ---

@@ -3,6 +3,8 @@ id: van-7-1-item-014
 title: Ngôi nhà trên cây (trích Tốt-tô-chan bên cửa sổ, Cư-rô-ya-na-gi Tê-sư-cô)
 timanh: Tetsuko Kuroyanagi; wooden ladder tree
 images:
+  - Tokyo-Station-2005-7-21 4.jpg | Sân ga tàu Shinkansen tại ga Tokyo, Nhật Bản.
+  - Tokyo Metro and JR East at Ochanomizu, Tokyo.jpg | Tàu điện ngầm Tokyo Metro tại Ochanomizu, Nhật Bản.
 videos:
   - chP5bQl9Ido | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - M8EvmoQUs2w | Bài giảng trên kênh VietJack Tiểu học & THCS.

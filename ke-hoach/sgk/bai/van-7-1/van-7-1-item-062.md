@@ -4,6 +4,9 @@ title: Thực hành tiếng Việt
 nguon: gemini
 timanh: Vietnamese countryside landscape; spring food market
 images:
+  - Den ong sao.JPG | Trẻ em vui Tết Trung Thu với đèn ông sao
+  - Dochoitrungthu01102017.jpg | Đồ chơi dịp Tết Trung Thu
+  - Star-shaped lanterns.jpg | Làm đèn ông sao cho trẻ em dịp Trung Thu
 videos:
 ---
 ## Mục tiêu

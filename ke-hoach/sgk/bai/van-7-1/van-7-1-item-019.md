@@ -3,6 +3,8 @@ id: van-7-1-item-019
 title: Gặp lá cơm nếp (Thanh Thảo)
 timanh: sticky rice Vietnam dish; Truong Son mountains
 images:
+  - Poet Thanh Thao.JPG | Nhà thơ Thanh Thảo tại nhà ở Quảng Ngãi.
+  - Thanh Thảo 2024.png | Nhà thơ Thanh Thảo năm 2024.
 videos:
   - h7cHi6uDNk4 | Giảng bài thơ theo từng khổ, giúp em thấy mạch cảm xúc của người lính.
   - KbPH9YWHobk | Bài giảng trên kênh VietJack Tiểu học & THCS.

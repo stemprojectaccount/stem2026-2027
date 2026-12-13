@@ -4,6 +4,9 @@ title: Thực hành tiếng Việt
 nguon: gemini
 timanh: funny poem; classroom board
 images:
+  - Water Puppet Show in Vietnam with Two Birds.jpg | Cảnh rối nước có hình hai con chim
+  - Water-Puppet-Show5.jpg | Múa rối nước ở Hà Nội
+  - Water-Puppet-4.jpg | Rối nước biểu diễn tại Hà Nội
 videos:
 ---
 ## Mục tiêu

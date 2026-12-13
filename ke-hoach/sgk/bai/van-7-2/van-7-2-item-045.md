@@ -4,6 +4,8 @@ title: Câu chuyện về con đường (Đoàn Công Lê Huy)
 nguon: gemini
 timanh: road in countryside; walking on path
 images:
+  - 2014 Yorkshire Dales country road Swaledale Askrigg.jpg | Con đường quê ở Yorkshire Dales
+  - Harald Sohlberg - Country Road I (left part).jpg | Tranh Con đường quê của Harald Sohlberg
 videos:
   - 7IduiJKbpnY | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - eok9gMJ6MHg | Bài giảng trên kênh VietJack Tiểu học & THCS.

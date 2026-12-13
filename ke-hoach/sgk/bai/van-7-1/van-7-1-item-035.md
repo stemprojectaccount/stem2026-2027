@@ -4,6 +4,9 @@ title: Thực hành tiếng Việt
 nguon: gemini
 timanh: Vietnamese mother and child reading book; classroom Vietnamese students studying grammar
 images:
+  - Old Village School - geograph.org.uk - 2776279.jpg | Một ngôi trường làng cũ kỹ
+  - Old Village School Door - geograph.org.uk - 2776282.jpg | Cửa vào ngôi trường làng cũ
+  - District School interior, Old Sturbridge Village 2026-09-05.jpg | Bên trong trường học cũ ở Old Sturbridge, Mỹ
 videos:
 ---
 ## Mục tiêu

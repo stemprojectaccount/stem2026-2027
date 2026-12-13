@@ -2,6 +2,11 @@
 id: van-7-2-item-023
 title: Dấu ấn Hồ Khanh (Nhật Văn)
 images:
+  - Adarga (Nymphaea alba), Ciudad Ho Chi Minh, Vietnam, 2013-08-14, DD 01.jpg | Hoa súng trồng trong vườn ở Thành phố Hồ Chí Minh
+  - Puente Mong, Ciudad Ho Chi Minh, Vietnam, 2013-08-14, DD 01.JPG | Cầu Mong, Thành phố Hồ Chí Minh
+  - Vista de Ciudad Ho Chi Minh desde Bitexco Financial Tower, Vietnam, 2013-08-14, DD 13.JPG | Toàn cảnh Thành phố Hồ Chí Minh từ tháp Bitexco
+  - Ayuntamiento, Ciudad Ho Chi Minh, Vietnam, 2013-08-14, DD 08.JPG | Tòa thị chính Thành phố Hồ Chí Minh
+  - Palacio de la Reunificación, Ciudad Ho Chi Minh, Vietnam, 2013-08-14, DD 37.JPG | Dinh Thống Nhất, Thành phố Hồ Chí Minh
 videos:
   - PkSr9QLZaKk | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:

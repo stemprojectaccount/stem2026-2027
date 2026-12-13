@@ -4,6 +4,9 @@ title: Nam quốc sơn hà
 nguon: gemini
 timanh: Vietnamese patriotic poem illustration; ancient Vietnamese temple and river
 images:
+  - Tuong Ly Thuong Kiet, DNQT.jpg | Tượng Lý Thường Kiệt trong Đại Nam Quốc Tự
+  - Phố Lý Thường Kiệt, Hà Nội 001.JPG | Phố Lý Thường Kiệt, Hà Nội
+  - Lý Thường Kiệt q10 saigon vn - panoramio.jpg | Đường Lý Thường Kiệt, Quận 10, TP. Hồ Chí Minh
 videos:
   - p7NyDxG2sQk | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - w3gDuJOR2l8 | Bài giảng trên kênh VietJack Tiểu học & THCS.

@@ -4,6 +4,11 @@ title: Thực hành tiếng Việt
 nguon: gemini
 timanh: vietnamese school classroom; students learning environment
 images:
+  - Indigenous Americans by state.svg | Bản đồ tỉ lệ người Mỹ bản địa theo từng bang
+  - Indigenous Americans by county-2.png | Tỉ lệ người Mỹ bản địa theo từng hạt
+  - Native American vendors on the Santa Fe Plaza.jpg | Nghệ nhân bản địa bán hàng ở Santa Fe, Mỹ
+  - Native American beadwork.jpg | Đồ thủ công kết hạt bày bán trên Route 66, Mỹ
+  - Entiat NFH Native American Chinook salmon 23 November 2021.png | Người bản địa cầm cá hồi Chinook ở Entiat
 videos:
 ---
 ## Mục tiêu

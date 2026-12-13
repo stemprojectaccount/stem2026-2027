@@ -4,6 +4,9 @@ title: Chùm truyện cười dân gian Việt Nam
 nguon: gemini
 timanh: Vietnamese funny stories; traditional cartoon books
 images:
+  - Tranh Đông Hồ Ông Táo.jpg | Tranh Đông Hồ vẽ ông Táo
+  - Tranh Đông Hồ vẽ Phù Đổng Thiên Vương.jpg | Tranh Đông Hồ vẽ Phù Đổng Thiên Vương
+  - Dong Ho painting - Ly Ngu vong nguyet.jpg | Tranh Đông Hồ cá chép ngắm trăng
 videos:
   - rxKOPRHxQsE | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - zGW4JhO-QFE | Bài giảng trên kênh VietJack Tiểu học & THCS.

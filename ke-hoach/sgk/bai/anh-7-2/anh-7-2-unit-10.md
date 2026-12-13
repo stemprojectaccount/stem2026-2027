@@ -4,6 +4,9 @@ title: Energy sources
 nguon: gemini
 timanh: renewable energy sources; solar panels wind turbines
 images:
+  - Paneles solares en Cariñena, España, 2015-01-08, DD 09-12 PAN.JPG | Trang trại điện mặt trời ở Cariñena, Tây Ban Nha
+  - Ground mounted solar panels.gk.jpg | Tấm pin mặt trời lắp trên đất ở Storrs, Mỹ
+  - Photovoltaic Panels at the Travers Solar Farm.jpg | Tấm pin quang điện tại trang trại Travers
 videos:
   - VQF5jYp4sxU | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - AWqiTzntYYM | Bài giảng trên kênh VietJack Tiểu học & THCS.

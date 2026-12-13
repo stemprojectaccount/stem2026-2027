@@ -5,6 +5,9 @@ checked: yes
 nguon: gemini
 timanh: delta river vietnam; red river delta
 images:
+  - Can Tho Mekong Delta Virginia (12644).jpg | Cần Thơ, đồng bằng sông Cửu Long
+  - Mekong Delta 2024 360.jpg | Ảnh toàn cảnh 360 độ đồng bằng sông Cửu Long
+  - Mekong Delta ESA510396.jpg | Đồng bằng sông Cửu Long nhiều sông rạch
 videos:
   - 2hSIZiBDsR0 | Bài giảng cùng bài trên YouTube.
 ---

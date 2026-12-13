@@ -2,6 +2,9 @@
 id: van-8-2-item-006
 title: Thực hành tiếng Việt
 images:
+  - Notebook with english handwriting.jpg | Vở ghi chép có chữ viết tay tiếng Anh
+  - Cursive Writing on Notebook paper.jpg | Chữ viết nối liền trên giấy vở
+  - Handwriting style.jpg | Chữ viết tay nằm gọn giữa các dòng kẻ
 videos:
 ---
 ## Mục tiêu

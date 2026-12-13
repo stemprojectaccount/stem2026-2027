@@ -5,6 +5,10 @@ checked: yes
 nguon: gemini
 timanh: photo editing software; computer editing tools
 images:
+  - Harpy-Hawk-Owl Photo Editing extreme.jpg | Ảnh ghép chỉnh sửa chim cú
+  - Before-and-after image of photo retouche on image of Tony Stark and a middle man and Iron Man (Cosplayers).jpg | Ảnh cosplay trước và sau khi chỉnh sửa
+  - 2021 Southwark Cathedral - image editing before and after.jpg | Nhà thờ Southwark ở Anh trước và sau khi sửa
+  - An example of photo editing in Tonality.png | Thanh trượt chỉnh sửa trong Tonality
 videos:
   - RW1FSU2trno | Bài giảng cùng bài trên YouTube.
   - GOI8P4qcHE8 | Bài giảng trên kênh VietJack Tiểu học & THCS.

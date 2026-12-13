@@ -2,6 +2,9 @@
 id: van-8-1-item-006
 title: Thực hành tiếng Việt
 images:
+  - Cổng phải Đoan Môn, Hoàng thành Thăng Long, Hà Nội 001.JPG | Cổng phải Đoan Môn, Hoàng thành Thăng Long
+  - Bánh xe cửa Đoan Môn, Hoàng thành Thăng Long, Hà Nội 001.JPG | Bánh xe cửa Đoan Môn ở Hoàng thành
+  - Chữ Hán trên Đoan Môn, Hoàng thành Thăng Long, Hà Nội 001.JPG | Chữ Hán trên cổng Đoan Môn
 videos:
 ---
 ## Mục tiêu

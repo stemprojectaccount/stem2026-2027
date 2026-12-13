@@ -4,6 +4,9 @@ title: Films
 nguon: gemini
 timanh: film genres; movie poster
 images:
+  - Commodore Cinema, Stanley Road.jpg | Rạp Commodore cũ ở Liverpool, Anh
+  - Dülmen, Cinema-Center -- 2012 -- 3398.jpg | Trung tâm chiếu phim ở Dülmen, Đức
+  - Cinéma Le Mélies à Saint-Étienne.jpg | Rạp Le Mélies ở Saint-Étienne, Pháp
 videos:
   - 3ATjpYZWTOI | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - X91BAGvIlio | Bài giảng trên kênh VietJack Tiểu học & THCS.

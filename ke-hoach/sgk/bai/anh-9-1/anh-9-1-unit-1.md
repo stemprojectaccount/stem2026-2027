@@ -3,6 +3,14 @@ id: anh-9-1-unit-1
 title: Local community
 timanh: Bat Trang pottery; conical hat making
 images:
+  - Korea-Gyeongju Folk Craft Village-Hanok-03.jpg | Nhà hanok ở làng thủ công Gyeongju, Hàn Quốc
+  - Korea-Gyeongju Folk Craft Village-Chogajip-02.jpg | Nhà tranh ở làng thủ công Gyeongju, Hàn Quốc
+  - Craft village entrance with thatched roof.jpg | Cổng làng thủ công với mái tranh
+  - Mary Alice Warren Community Center & Jack Warren Park direction signs Lewisville NC.jpg | Biển chỉ đường đến trung tâm cộng đồng
+  - Royal Oak Community Hall, Saanich, British Columbia, Canada 12.jpg | Hội trường cộng đồng Royal Oak, Canada
+  - Heights Community Center Albuquerque 2003.jpg | Trung tâm cộng đồng Heights ở Albuquerque, Mỹ
+  - Maeganeku community center 2.jpg | Một góc của trung tâm cộng đồng Maeganeku
+  - Ardmore Avenue Community Center, Ardmore, Pennsylvania.jpg | Trung tâm cộng đồng Ardmore, Pennsylvania, Mỹ
 videos:
   - zJXDCis64a0 | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - 0Qk5eket0t4 | Bài giảng trên kênh VietJack Tiểu học & THCS.

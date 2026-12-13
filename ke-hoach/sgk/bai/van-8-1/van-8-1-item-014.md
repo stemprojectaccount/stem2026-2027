@@ -4,6 +4,9 @@ title: Minh sư (trích, Thái Bá Lợi)
 timanh: Hai Van Pass; Lord Nguyen Hoang
 review: chưa đối chiếu được từng chi tiết của đoạn trích trong SGK, nhờ thầy cô xem lại phần tóm tắt
 images:
+  - Lam Kinh.jpg | Ngọ Môn và cây đa nhìn từ sân Rồng
+  - Thư Uyển Xuân Quang (cảnh vườn Thư Quang trong Kinh thành Huế) result.jpg | Tranh cảnh vườn Thư Quang trong Kinh thành Huế
+  - Tịnh Hồ Hạ Hứng (cảnh hồ Tịnh Tâm trong Kinh thành Huế) result.jpg | Tranh cảnh hồ Tịnh Tâm trong Kinh thành Huế
 videos:
   - GEUCUGb2gCA | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---

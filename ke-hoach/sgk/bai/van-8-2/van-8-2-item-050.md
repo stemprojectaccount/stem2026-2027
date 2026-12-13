@@ -4,6 +4,13 @@ title: Diễn từ ứng khẩu của thủ lĩnh da đỏ Xi-át-tơn (Xi-át-t
 nguon: gemini
 timanh: Native American leader speaking; nature and environment protection
 images:
+  - Chief seattle.jpg | Thủ lĩnh Si'ahl, người định cư gọi là Seattle
+  - NoahSealth.jpg | Tượng đồng thủ lĩnh Noah Sealth ở Seattle
+  - Chief Si'ahl (Chief Seattle) fountain, Seattle, circa 1925 (MOHAI 4104).jpg | Đài phun nước thủ lĩnh Si'ahl, Seattle, khoảng 1925
+  - Dedication of Chief Seattle statue, 1912.jpg | Lễ khánh thành tượng thủ lĩnh Seattle năm 1912
+  - Tilikum Place Chief Seattle statue 01A.jpg | Tượng đồng thủ lĩnh Seattle ở Tilikum Place
+  - Chief Seattle expression.jpg | Trích dẫn của thủ lĩnh Seattle về sự tự hủy diệt
+  - Seattle skyline 2021.jpg | Đường chân trời thành phố Seattle, Mỹ, năm 2021
 videos:
   - 4Y2ljkTY1Ms | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - IwW3KF0kbkg | Bài giảng trên kênh VietJack Tiểu học & THCS.

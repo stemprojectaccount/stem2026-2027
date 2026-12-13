@@ -2,6 +2,9 @@
 id: van-7-1-item-065
 title: Hội lồng tồng (Trần Quốc Vượng – Lê Văn Hảo – Dương Tất Từ)
 images:
+  - Tay Women.jpg | Phụ nữ dân tộc Tày
+  - Nhà người Tày (Định Hóa - Thái Nguyên).jpg | Nhà người Tày ở Định Hóa, Thái Nguyên
+  - Tay.png | Phân bố địa lý của người Tày
 videos:
   - SAhthICX9n0 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:

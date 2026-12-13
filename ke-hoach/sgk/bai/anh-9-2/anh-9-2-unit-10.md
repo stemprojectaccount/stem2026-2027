@@ -5,6 +5,16 @@ checked: yes
 nguon: gemini
 timanh: earth globe; natural landscapes
 images:
+  - The Earth seen from Apollo 17.jpg | Trái Đất chụp từ tàu Apollo 17
+  - Earth's City Lights by DMSP, 1994-1995 (large).jpg | Ánh đèn thành phố nhìn từ Trái Đất
+  - North America from low orbiting satellite Suomi NPP.jpg | Bắc Mỹ nhìn từ vệ tinh Suomi NPP
+  - STS-135 final flyaround of ISS 1.jpg | Trạm ISS bay vòng trong sứ mệnh STS-135
+  - NASA-Apollo8-Dec24-Earthrise.jpg | Trái Đất mọc, chụp từ Apollo 8 năm 1968
+  - Earth, Moon and Lunar Module, AS11-44-6643.jpg | Trái Đất và Mặt Trăng nhìn từ tàu Apollo 11
+  - Africa and Europe from a Million Miles Away.png | Châu Phi và châu Âu nhìn từ xa
+  - Cheow Lan Lake, Rainforest, Khao Sok, Thailand.jpg | Hồ Cheow Lan, rừng mưa Khao Sok, Thái Lan
+  - Tropical rainforest, Koh Chang, Thailand.jpg | Rừng mưa nhiệt đới đảo Koh Chang, Thái Lan
+  - Palawan Island, Tropical rainforest, Philippines.jpg | Rừng mưa nhiệt đới đảo Palawan, Philippines
 videos:
   - 5izl5K6ChBk | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---

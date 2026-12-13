@@ -4,6 +4,12 @@ title: Thảo luận về một vấn đề trong đời sống phù hợp với
 nguon: gemini
 timanh: teenage daily routine; study schedule planning
 images:
+  - Personal organizer book (India, 2026).jpg | Sổ tay kế hoạch cá nhân, ảnh chụp ở Ấn Độ
+  - Personal organizer with metallic ring binder.jpg | Sổ kế hoạch cá nhân có gáy vòng kim loại
+  - Agenda et crayon.jpg | Sổ kế hoạch có bút chì gắn sẵn
+  - Icons8 flat planner calendar.png | Biểu tượng lịch kiểu phẳng cho kế hoạch
+  - Mo 2007 pocket daily planner - Flickr - lexly87 aka Duc N. Ly.jpg | Sổ kế hoạch bỏ túi, dùng giấy note nhiều màu
+  - 2014 Grasslands Planner ~ January (12001529683).jpg | Mẫu kế hoạch tháng Một, tải về và in được
 videos:
   - 5HNvfEibSIg | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - 9k5LdSZlKSE | Bài giảng trên kênh VietJack Tiểu học & THCS.

@@ -3,6 +3,12 @@ id: tin-8-2-lesson-10b
 title: Thêm văn bản, tạo hiệu ứng cho ảnh
 timanh: GIMP screenshot; blurred background photo
 images:
+  - Neutral density filter demonstration.jpg | Kính lọc ND dùng khi chụp ảnh
+  - Cross-screen photo filter.jpg | Kính lọc cross-screen khi chụp ảnh
+  - B+W HTC-PL KSM MRC nano XS-Pro 77 mm collage.jpg | Kính lọc phân cực tròn B+W
+  - Pictures With Star filter 03.jpg | Ảnh chụp đêm với kính lọc hiệu ứng sao
+  - Filters 6187.jpg | Bốn kính lọc ảnh khác nhau
+  - 55mm Tiffen Polarizing filter (6979503930).jpg | Kính lọc phân cực Tiffen 55mm
 videos:
   - GFAzq720tjQ | Bài giảng làm mẫu cách viết chữ lên ảnh và áp dụng hiệu ứng cho ảnh.
   - TBqTFwAytkc | Bài giảng trên kênh VietJack Tiểu học & THCS.

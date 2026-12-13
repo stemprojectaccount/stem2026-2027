@@ -4,6 +4,9 @@ title: Thách thức thứ hai
 nguon: gemini
 timanh: book fair students; reading challenge project
 images:
+  - Reading book Ada Zangemann school France 2024 06.jpg | Học sinh đọc sách Ada & Zangemann ở Pháp
+  - School student reading a book; May 2010.jpg | Học sinh đọc sách
+  - A student reading a text book.jpg | Nữ sinh học từ sách giáo khoa
 videos:
 ---
 ## Mục tiêu

@@ -4,6 +4,9 @@ title: Viết bài văn phân tích một tác phẩm văn học (bài thơ th�
 nguon: gemini
 timanh: writing essay, analyzing poem
 images:
+  - Four treasures of the study (chinese calligraphy set to the uninitiated), Gurgaon, near Delhi.jpg | Bộ tứ bảo gồm bút, nghiên, mực và con dấu
+  - Xuan Brushes for Chinese Brush painting and calligraphy.jpg | Bút lông dùng để vẽ tranh và viết thư pháp
+  - East Asian calligraphy scheme 04-en.svg | Cấu tạo cây bút lông thư pháp Đông Á
 videos:
   - NwTjQqM4U38 | Bài giảng cùng bài trên YouTube.
   - u6oXMJCfdAQ | Bài giảng trên kênh VietJack Tiểu học & THCS.

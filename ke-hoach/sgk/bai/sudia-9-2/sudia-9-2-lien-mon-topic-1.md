@@ -4,6 +4,9 @@ title: Đô thị: Lịch sử và hiện tại (2)
 nguon: gemini
 timanh: modern city street; ancient capital map
 images:
+  - Hội An, Ancient Town, 2020-01 CN-06.jpg | Phố cổ Hội An, di sản thế giới
+  - Hội An, Museum of Trade Ceramics, 2020-01 CN-02.jpg | Bảo tàng gốm thương mại ở Hội An
+  - Hội An 2024 - Fujian Assembly Hall (Hội quán Phúc Kiến , 會安福建會館) - img 01.jpg | Hội quán Phúc Kiến ở Hội An
 videos:
   - uG5FfOQKAqA | Bài giảng cùng bài trên YouTube.
 ---

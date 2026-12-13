@@ -3,6 +3,8 @@ id: anh-6-1-unit-2
 title: My house
 timanh: stilt house Vietnam; chest of drawers
 images:
+  - Living room of a typical rural house in northeast Brazil.jpg | Phòng khách nhà nông thôn ở Đông Bắc Brazil
+  - Living room in apartment of Condomínio do Edifício Zaher, Le Blond, Rio de Janeiro, Brazil.jpg | Phòng khách căn hộ ở Rio de Janeiro, Brazil
 videos:
   - j1KrlhbxOjM | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - fgmnA8RGbnA | Bài giảng trên kênh VietJack Tiểu học & THCS.

@@ -4,6 +4,9 @@ title: Viết đoạn văn ghi lại cảm xúc sau khi đọc một bài thơ b
 nguon: gemini
 timanh: vietnamese student writing essay; four line poem five line poem
 images:
+  - Poetry for children (1898) (14566466419).jpg | Sách thơ thiếu nhi, xuất bản năm 1898.
+  - Illustration Woman writing poetry at the seaside PK-P-111.693.jpg | Minh họa người phụ nữ viết thơ bên bờ biển.
+  - National Poetry Month, 2005 (540893305).jpg | Học sinh tham gia Tháng Thơ Mỹ năm 2005.
 videos:
   - vcxrh8D6Cug | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---

@@ -2,6 +2,9 @@
 id: van-7-1-item-067
 title: Viết văn bản tường trình
 images:
+  - 1950 City of Columbus Annual Report - DPLA - 7dc05d524ef3cecd8ea3702bfc8c1439 (page 74).jpg | Báo cáo thường niên thành phố Columbus năm 1950
+  - Report on the absence of two workmen from the gang due to scorpion bites, Ashmolean Museum, Oxford.jpg | Báo cáo cổ đại về hai công nhân nghỉ việc
+  - India Industrial Development Report 2024-25.png | Báo cáo phát triển công nghiệp Ấn Độ 2024-25
 videos:
   - kvfsiTJXtgI | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:

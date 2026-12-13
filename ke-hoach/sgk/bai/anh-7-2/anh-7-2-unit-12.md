@@ -4,6 +4,9 @@ title: English-speaking countries
 nguon: gemini
 timanh: English speaking countries map; flags of English speaking countries
 images:
+  - Big Ben at sunset - 2014-10-27 17-30.jpg | Big Ben lúc hoàng hôn ở London, Anh
+  - Big Ben Elizabeth Tower London 2023 01.jpg | Tháp Elizabeth (Big Ben) ở London, Anh
+  - Big Ben in the June evening.jpg | Big Ben vào buổi tối tháng Sáu
 videos:
   - 1NM4utgCCZU | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - 5hMUo0jlbvo | Bài giảng trên kênh VietJack Tiểu học & THCS.

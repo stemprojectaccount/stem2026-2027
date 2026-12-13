@@ -3,6 +3,12 @@ id: van-7-2-unit-7
 title: Thế giới viễn tưởng
 checked: yes
 images:
+  - Fultondesign7.jpg | Bản vẽ tàu ngầm của Fulton
+  - Fulton's Nautilus 1798 drawing.jpg | Bản vẽ tàu ngầm Nautilus năm 1798
+  - Elbauenpark-Nautilus.jpg | Tàu ngầm Nautilus tại Elbauenpark
+  - FultonNautilus1.JPG | Mô phỏng mặt cắt tàu Nautilus năm 1799
+  - Hubble2005-01-barred-spiral-galaxy-NGC1300.jpg | Thiên hà xoắn ốc NGC 1300 chụp bằng Hubble
+  - Blackeyegalaxy.jpg | Thiên hà M64 chụp bằng kính Hubble
 videos:
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-7-tap-hai.4700000210

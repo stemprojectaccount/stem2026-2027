@@ -2,6 +2,9 @@
 id: van-7-1-item-050
 title: Thực hành tiếng Việt
 images:
+  - Paddy fields near Sa Pa, Vietnam, 20240126 1152 3570.jpg | Ruộng lúa ở làng Cát Cát, gần Sa Pa.
+  - Paddy fields in Lào Cai, Sa Pa, Vietnam, 20240125 1050 3422.jpg | Ruộng lúa ở Lao Chải, Sa Pa, Lào Cai.
+  - Terraced paddy fields, Sonla, Vietnam.jpg | Ruộng bậc thang ở Sơn La, Việt Nam.
 videos:
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-7-tap-mot.4699959987

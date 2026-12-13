@@ -3,6 +3,9 @@ id: anh-8-1-unit-3
 title: Teenagers
 timanh: teenagers using smartphones; school chess club
 images:
+  - Students in Class at Central High School - DPLA - 01bcbd3ba7b2a3db3a3d85d9cfbfe6fa.jpg | Lớp học của học sinh trung học
+  - Sagada National High School Basic Wikipedia Editing Workshop.jpg | Học sinh nghe lớp Wikipedia tại Sagada, Philippines
+  - Students in front of St Bernards High School Fitchburg MA.jpg | Học sinh trước trường St Bernards, Fitchburg, Mỹ
 videos:
   - E6q81eeaVdg | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - E5-lj0F2XP0 | Bài giảng trên kênh VietJack Tiểu học & THCS.

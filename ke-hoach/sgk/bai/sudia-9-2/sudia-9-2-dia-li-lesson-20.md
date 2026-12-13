@@ -4,6 +4,9 @@ title: Thực hành: Tìm hiểu về tác động của biến đổi khí hậ
 nguon: gemini
 timanh: Mekong Delta climate change impacts; saltwater intrusion rice fields Vietnam
 images:
+  - Mekong delta.jpg | Đồng bằng sông Cửu Long nhìn về phía Tây Nam
+  - Mekong Delta Ham Luong River.jpg | Sông Hàm Luông ở đồng bằng sông Cửu Long
+  - The Mekong Delta, Vietnam (Copernicus 2025-08-07).png | Ảnh vệ tinh đồng bằng sông Cửu Long năm 2025
 videos:
 ---
 ## Mục tiêu

@@ -4,6 +4,9 @@ title: Music and arts
 nguon: gemini
 timanh: music instruments; art gallery
 images:
+  - Dublin Philharmonic Orchestra performing Tchaikovsky's Symphony No 4 in Charlotte, North Carolina.jpg | Dàn nhạc giao hưởng biểu diễn ở Charlotte, Mỹ
+  - Moreton Hall Orchestra (1477436).jpg | Dàn nhạc trường Moreton Hall biểu diễn
+  - Moreton Hall Orchestra (1477439).jpg | Dàn nhạc trường Moreton Hall biểu diễn
 videos:
   - VMwkAJN5lzs | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - legDhilXG9U | Bài giảng trên kênh VietJack Tiểu học & THCS.

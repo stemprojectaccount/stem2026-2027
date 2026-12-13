@@ -3,6 +3,9 @@ id: anh-6-2-unit-9
 title: Cities of the world
 timanh: Sydney Opera House; floating market boats
 images:
+  - Lower Manhattan from Jersey City November 2014 panorama 3.jpg | Khu Hạ Manhattan, thành phố New York
+  - Skyline Frankfurt am Main.jpg | Đường chân trời trung tâm Frankfurt, Đức
+  - Prague skyline at dawn.jpg | Đường chân trời Praha lúc bình minh, Séc
 videos:
   - 8IG4NgwA1Ak | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - iPh17PU7ON4 | Bài giảng trên kênh VietJack Tiểu học & THCS.

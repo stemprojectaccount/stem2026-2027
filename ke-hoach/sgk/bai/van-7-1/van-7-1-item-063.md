@@ -4,6 +4,9 @@ title: Chuyện cơm hến (Hoàng Phủ Ngọc Tường)
 nguon: gemini
 timanh: bowl of rice with clams; spicy vietnamese food
 images:
+  - Hến trộn.jpg | Món hến trộn ăn kèm bánh tráng
+  - Lễ hội ẩm thực Cửa Việt th4n2023 đặc sản cơm hến Vĩ Dạ (3).jpg | Đặc sản cơm hến Vĩ Dạ tại lễ hội ẩm thực
+  - Lễ hội ẩm thực Cửa Việt th4n2023 (gian hàng cơm hến Thôn Vĩ).jpg | Gian hàng cơm hến Thôn Vĩ tại lễ hội
 videos:
   - kK4m9Mzz2zw | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - 27gUsYi9LCE | Bài giảng trên kênh VietJack Tiểu học & THCS.

@@ -4,6 +4,8 @@ title: Chiều sông Thương (Hữu Thỉnh)
 nguon: gemini
 timanh: Hữu Thỉnh Chiều sông Thương; sông Thương Bắc Giang
 images:
+  - Hữu Thỉnh.jpg | Ảnh chân dung nhà thơ Hữu Thỉnh.
+  - Hữu Thỉnh & Phan Trọng Thưởng.jpg | Nhà thơ Hữu Thỉnh gặp PGS.TS. Phan Trọng Thưởng.
 videos:
   - 8Thf2K9pjzI | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - Qu08pdZS5j8 | Bài giảng trên kênh VietJack Tiểu học & THCS.

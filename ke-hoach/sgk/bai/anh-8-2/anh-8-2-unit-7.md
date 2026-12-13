@@ -3,6 +3,9 @@ id: anh-8-2-unit-7
 title: Environmental protection
 timanh: beach cleanup volunteers; coral reef fish
 images:
+  - Underground sorted waste containers in Ljubljana 01.jpg | Thùng rác phân loại ngầm ở Ljubljana, Slovenia
+  - Plastic recycling bin in Reykjavik.jpg | Thùng tái chế nhựa ở Reykjavík, Iceland
+  - Sorted waste containers at Seocho-gu, Seoul 01.jpg | Thùng phân loại rác ở Seocho-gu, Seoul, Hàn Quốc
 videos:
   - AzAR1W7Bjq8 | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - HlEbP1564ZA | Bài giảng trên kênh VietJack Tiểu học & THCS.

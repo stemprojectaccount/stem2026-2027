@@ -3,6 +3,14 @@ id: van-7-2-item-007
 title: Một số câu tục ngữ Việt Nam
 timanh: rice paddy Vietnam; dragonfly on leaf
 images:
+  - Rice Farmer in Hoi An, Vietnam.jpg | Nông dân bên ruộng lúa ở Hội An
+  - Paddy field in Vietnam with farmer, 2009.jpg | Ruộng lúa Việt Nam với người nông dân
+  - Agriculture in Vietnam with farmers.jpg | Nông trại trồng nhiều loại cây ở Việt Nam
+  - Farmer in North Vietnam (near Lao Cai) - panoramio.jpg | Nông dân miền Bắc Việt Nam gần Lào Cai
+  - Duck herding in harvested rice field, Vietnam.jpg | Đàn vịt đi qua ruộng lúa sau gặt
+  - Vietnam - Rice fields near Da Lat.jpg | Ruộng lúa gần Đà Lạt, Việt Nam
+  - Road and paddy fields in Sa Pa, Vietnam, 20240126 1203 3590.jpg | Con đường và ruộng lúa gần Sa Pa
+  - Vietnamese rice fields.jpg | Ruộng lúa và thác nước ở Việt Nam
 videos:
   - 78H9iXh8qgE | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - RVnf03A8SOA | Bài giảng trên kênh VietJack Tiểu học & THCS.

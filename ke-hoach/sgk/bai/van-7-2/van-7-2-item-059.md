@@ -4,6 +4,9 @@ title: “Thân thiện với môi trường” (Nguyễn Hữu Quỳnh Hương)
 nguon: gemini
 timanh: eco friendly activity; green living habits
 images:
+  - Recycling bins Drammen.jpg | Thùng tái chế ở Drammen, Na Uy
+  - Sorted waste containers close-up.jpg | Thùng phân loại rác
+  - Nusa-Dua Bali Indonesia Recycle-bin-01.jpg | Thùng tái chế ở Nusa Dua, Bali, Indonesia
 videos:
   - bh_qF_WPP58 | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - BDA2y7f-GF8 | Bài giảng trên kênh VietJack Tiểu học & THCS.

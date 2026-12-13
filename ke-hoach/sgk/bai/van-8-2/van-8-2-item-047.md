@@ -4,6 +4,14 @@ title: Miền châu thổ sông Cửu Long cần chuyển đổi từ sống chu
 nguon: gemini
 timanh: mekong delta flood; climate change vietnam
 images:
+  - Vietnam, Phong Dien, Mekong Delta, River.jpg | Đồng bằng sông Cửu Long ở Phong Điền, Cần Thơ
+  - Mekong delta.jpg | Đồng bằng sông Mê Kông nhìn về hướng tây nam
+  - Mekong Delta Ham Luong River.jpg | Đồng bằng sông Mê Kông, bên sông Hàm Luông
+  - Vietnam, Barge on Bassac River, Mekong Delta.jpg | Sà lan trên sông Bassac, đầu đồng bằng Mê Kông
+  - Flood Vietnam.jpg | Lũ ngập trên đường phố Cần Thơ
+  - Devastating flooding in Vietnam (Copernicus 2025-10-27).webp | Lũ lụt nghiêm trọng ở Việt Nam, cuối tháng 10/2025
+  - Floods in Vietnam.jpg | Mưa lớn tháng 10/2020 gây lũ ở miền Trung
+  - Cau River flood in Cao Ngan.jpg | Lũ sông Cầu ở Cao Ngạn, Thái Nguyên
 videos:
   - OhQrZ1DbWGI | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - kY4Wl6BEqiE | Bài giảng trên kênh VietJack Tiểu học & THCS.

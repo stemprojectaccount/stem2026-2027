@@ -3,6 +3,8 @@ id: van-7-1-item-020
 title: Trở gió (Nguyễn Ngọc Tư)
 timanh: Mekong Delta rice harvest; star apple fruit tree
 images:
+  - Nguyen-ngoc-tu-1421983983443.jpg | Nhà văn Nguyễn Ngọc Tư.
+  - Nguyen Ngoc Tu (cropped).jpg | Chân dung nhà văn Nguyễn Ngọc Tư.
 videos:
   - 4emzK8yQypY | Giảng tản văn này, chú ý phần tâm trạng của nhân vật "tôi" khi gió về.
   - 6QannTr3ncQ | Bài giảng trên kênh VietJack Tiểu học & THCS.

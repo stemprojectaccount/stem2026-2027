@@ -4,6 +4,9 @@ title: Trang sách và cuộc sống
 nguon: gemini
 timanh: book fair students; reading corner classroom
 images:
+  - Bookshelves Suzzallo Allen Library University of Washington Seattle Washington 2026.jpg | Kệ sách Thư viện Đại học Washington
+  - Chita City Central Library bookshelves ac (4).jpg | Kệ sách thư viện trung tâm thành phố Chita
+  - Minamiuonuma City Library bookshelves ac (3).jpg | Kệ sách thư viện thành phố Minamiuonuma
 videos:
 ---
 ## Mục tiêu

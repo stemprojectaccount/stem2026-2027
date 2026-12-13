@@ -4,6 +4,11 @@ title: Nói với con (Y Phương)
 nguon: gemini
 timanh: ethnic minority family; father and son walking
 images:
+  - Tay Women.jpg | Phụ nữ dân tộc Tày
+  - Costume, Tay, Lao Cai, 2003, cotton, indigo - Vietnamese Women's Museum - Hanoi, Vietnam - DSC03868.JPG | Trang phục Tày, Lào Cai, năm 2003
+  - Hat, Tay, Cao Bang, 1999, bamboo - Vietnamese Women's Museum - Hanoi, Vietnam - DSC04005.JPG | Nón Tày, Cao Bằng, năm 1999
+  - Dan Tinh lute from Vietnam.jpg | Đàn tính, nhạc cụ Việt Nam
+  - Tay.png | Phân bố địa lý của người Tày
 videos:
   - dznAly9L_-g | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - NtitHVyzfAg | Bài giảng trên kênh VietJack Tiểu học & THCS.

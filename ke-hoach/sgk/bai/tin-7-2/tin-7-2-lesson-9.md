@@ -3,6 +3,11 @@ id: tin-7-2-lesson-9
 title: Trình bày bảng tính
 timanh: spreadsheet table; LibreOffice Calc screenshot
 images:
+  - Temperature Bar Chart Ocean-Indian Ocean--1851-2020--2021-07-13.png | Biểu đồ cột nhiệt độ Ấn Độ Dương 1851-2020
+  - Ipcc 2014 bar graph.png | Biểu đồ cột của IPCC năm 2014
+  - Bar Chart Showing South African Internet Usage by Year.png | Biểu đồ cột sử dụng Internet ở Nam Phi
+  - Tri-parametric-bar-chart.svg | Biểu đồ cột ba thông số: nhiệt độ, độ ẩm
+  - Temperature Bar Chart Pacific-Nauru--1909-2020--2021-07-13.png | Biểu đồ cột nhiệt độ Nauru, 1909-2020
 videos:
   - 44dciVzs7bY | Giảng đúng bài này theo sách Kết nối tri thức, có định dạng số và gộp ô.
   - HWxQw7yGcwc | Bài giảng trên kênh VietJack Tiểu học & THCS.

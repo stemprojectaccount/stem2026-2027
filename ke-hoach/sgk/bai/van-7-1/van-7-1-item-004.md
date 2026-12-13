@@ -2,6 +2,9 @@
 id: van-7-1-item-004
 title: Thực hành tiếng Việt
 images:
+  - John Singer Sargent - Village Children - 1937.4151 - Yale University Art Gallery.jpg | Tranh "Village Children" của John Singer Sargent.
+  - Village children in Bangladesh.jpg | Trẻ em làng quê ở Bangladesh.
+  - Himba children playing in a village in northern Namibia, 2007.jpg | Trẻ em tộc Himba chơi trong làng, Namibia.
 videos:
 ---
 ## Mục tiêu

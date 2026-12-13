@@ -4,6 +4,13 @@ title: Viết bài văn phân tích một tác phẩm (truyện)
 nguon: gemini
 timanh: writing book review; student studying literature
 images:
+  - Great Short Stories - Detective Stories - book cover.png | Bìa sách Great Short Stories: truyện trinh thám
+  - Ten Short Stories from the Bible - book cover.png | Bìa sách Ten Short Stories from the Bible
+  - Short Stories for Short People book cover.png | Bìa sách Short Stories for Short People
+  - Magnifying glass.jpg | Chiếc kính lúp phóng to chi tiết
+  - Magnifying glass on the page of a book.jpg | Kính lúp đặt trên trang sách
+  - Magnifying glass with focus on paper.png | Kính lúp soi lên trang giấy
+  - Convex lens (magnifying glass) and upside-down image.jpg | Thấu kính lồi cho ảnh ngược của cảnh xa
 videos:
 ---
 ## Mục tiêu

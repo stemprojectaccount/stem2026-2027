@@ -2,6 +2,12 @@
 id: van-7-2-item-022
 title: Thực hành tiếng Việt
 images:
+  - STS-116 spacewalk 1.jpg | Phi hành gia đi bộ ngoài không gian
+  - Michael Gernhardt in space during STS-69 in 1995.jpg | Phi hành gia Michael Gernhardt ngoài vũ trụ
+  - Guion Bluford.jpg | Chân dung phi hành gia Guion Bluford
+  - Mae Carol Jemison.jpg | Chân dung phi hành gia Mae Jemison
+  - Kométa C-2020 F3 (NEOWISE).jpg | Sao chổi NEOWISE chụp năm 2020
+  - James Webb Space Telescope Mirror37.jpg | Gương kính viễn vọng James Webb
 videos:
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-7-tap-hai.4700000210

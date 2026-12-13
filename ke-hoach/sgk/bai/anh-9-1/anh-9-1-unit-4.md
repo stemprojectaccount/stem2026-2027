@@ -4,6 +4,15 @@ title: Remembering the past
 nguon: gemini
 timanh: historical artifacts; traditional Vietnamese crafts
 images:
+  - Prague 07-2016 View from Old Town Hall Tower img3.jpg | Nhìn từ tháp Tòa thị chính cũ ở Prague
+  - Old house typical of the island of Margarita.jpg | Ngôi nhà cổ trên đảo Margarita, Venezuela
+  - The Old Fortress and the Old Town of Corfu - September 2017.jpg | Pháo đài cổ và phố cổ Corfu, Hy Lạp
+  - Photograph of Frederic Edwin Church by Napoleon Sarony.jpg | Ảnh chụp họa sĩ Frederic Edwin Church
+  - Waterworks Museum (85472)bw.jpg | Bảo tàng Waterworks ở Boston, Mỹ
+  - Oxford University Museum of Natural History, Oxford, UK - Diliff.jpg | Bên trong Bảo tàng Lịch sử Tự nhiên Oxford, Anh
+  - Archeological Museum of Macedonia by night.jpg | Bảo tàng Khảo cổ Macedonia về đêm
+  - Chiang-Mai Thailand Buddhist-Manuscript-Library-and-Museum-01.jpg | Bảo tàng kinh Phật ở Chiang Mai, Thái Lan
+  - Museo Estatal de Historia, Moscú, Rusia, 2016-10-03, DD 49.jpg | Bảo tàng Lịch sử Nhà nước ở Moskva, Nga
 videos:
   - YhjqzwAAYzo | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - mOk_P-rBxWM | Bài giảng trên kênh VietJack Tiểu học & THCS.

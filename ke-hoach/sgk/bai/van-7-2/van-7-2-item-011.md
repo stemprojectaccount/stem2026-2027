@@ -3,6 +3,12 @@ id: van-7-2-item-011
 title: Viết bài văn nghị luận về một vấn đề trong đời sống (trình bày ý kiến tán thành)
 timanh: student writing notebook; students classroom debate
 images:
+  - Oregon-spring-beach-cleanup-projects-by-ocean-blue-project.jpg | Tình nguyện viên dọn bãi biển, Oregon
+  - Oregon-beach-cleanup-ocean-blue-project-volunteers.jpg | Dọn bãi biển ở Oregon, Hoa Kỳ
+  - Coastal-cleanup-month-ocean-blue-projects.jpg | Hoạt động dọn dẹp bờ biển theo tháng
+  - Beach-cleanup-reusable-bags-no-plastic-bags-by-ocean-blue-project.jpg | Dọn bờ biển, không dùng túi nilon
+  - Volunteers participate in beach debris cleanup - 52751597181.jpg | Tình nguyện viên dọn rác trên bãi biển
+  - Beaches cleanup volunteers (16749394444).jpg | Tình nguyện viên dọn các bãi biển
 videos:
   - hmHtvoc8GR4 | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - UIFfYqL-DMk | Bài giảng trên kênh VietJack Tiểu học & THCS.

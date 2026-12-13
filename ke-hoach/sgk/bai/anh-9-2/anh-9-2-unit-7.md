@@ -4,6 +4,15 @@ title: Natural wonders of the world
 nguon: gemini
 timanh: natural wonder landscape; Ha Long Bay Vietnam
 images:
+  - Halong Bay in Vietnam.jpg | Vịnh Hạ Long, Việt Nam
+  - View of sea from Titov Island, Ha Long Bay, Vietnam, 20240128 1337 3732.jpg | Biển và tàu du lịch nhìn từ đảo Titov
+  - Bai Chay beach, Ha Long, Vietnam, 20240129 0915 3958.jpg | Bãi biển Bãi Cháy ở Hạ Long
+  - Halong ensemble (colour corrected).jpg | Toàn cảnh vịnh Hạ Long, Việt Nam
+  - Ha Long Bay 24.jpg | Cảnh đẹp vịnh Hạ Long
+  - Grand Canyon South Rim at Sunset.jpg | Hẻm Grand Canyon ở bờ Nam lúc hoàng hôn
+  - Grand Canyon Hopi Point with rainbow 2013.jpg | Cầu vồng trên hẻm Grand Canyon, Mỹ
+  - Grand canyon march 2013.jpg | Hẻm Grand Canyon ở Arizona, Mỹ
+  - Grand Canyon West – panoramic view from Guano Point.jpg | Toàn cảnh Grand Canyon West từ Guano Point
 videos:
   - vccOuUXTPSo | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - eFutOlxWkvs | Bài giảng trên kênh VietJack Tiểu học & THCS.

@@ -3,6 +3,8 @@ id: van-8-2-item-007
 title: Bếp lửa (Bằng Việt)
 timanh: wood cooking fire; Asian koel
 images:
+  - Cooking on a Clay stove with fire wood.jpg | Nấu ăn trên bếp đất bằng củi
+  - Traditional wood-burning stove in Bangka Island.jpg | Bếp củi truyền thống ở đảo Bangka, Indonesia
 videos:
   - 4wT7nW8ILx8 | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - UpteJsi6Ew0 | Bài giảng trên kênh VietJack Tiểu học & THCS.

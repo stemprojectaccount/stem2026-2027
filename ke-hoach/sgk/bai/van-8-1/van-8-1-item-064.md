@@ -4,6 +4,9 @@ title: Thực hành tiếng Việt
 nguon: gemini
 timanh: vietnamese humorous stories; funny traditional theater
 images:
+  - Le Bourgeois Gentilhomme, Molière, couverture.png | Bìa vở hài kịch Le Bourgeois Gentilhomme của Molière
+  - Le-bourgeois-gentilhomme.jpg | Nhân vật M. Jourdain trong vở kịch của Molière
+  - William Powell Frith, A Scene from 'Le Bourgeois Gentilhomme'.jpg | Tranh cảnh trong vở Le Bourgeois Gentilhomme
 videos:
 ---
 ## Mục tiêu

@@ -3,6 +3,13 @@ id: tin-7-2-lesson-10
 title: Hoàn thiện bảng tính
 timanh: spreadsheet software window; laser printer paper
 images:
+  - Printing Press Machine.jpg | Máy in ấn in tạp chí
+  - Wallpaper-surface-printing-machine.jpg | Máy in bề mặt in giấy dán tường
+  - Chodowiecki Basedow Tafel 21 c Z.jpg | Minh họa nhà in ấn thời xưa
+  - Printing demo at Cherryburn.jpg | Trình diễn in ấn tại Cherryburn
+  - 2009-04-18-noerdlingen-rr-05.jpg | Bộ chữ chì cổ ở Nördlingen, Đức
+  - Printing machine of Johanes Gutenbrg1.jpg | Bản sao máy in của Johannes Gutenberg
+  - A printing company in Euljiro printing alley.jpg | Xưởng in ở phố in Euljiro, Hàn Quốc
 videos:
   - F7orFxDDtEM | Giảng đúng bài này theo sách Kết nối tri thức, có thao tác với trang tính và in.
   - C-auD1DunLg | Bài giảng trên kênh VietJack Tiểu học & THCS.

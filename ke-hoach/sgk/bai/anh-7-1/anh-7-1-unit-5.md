@@ -4,6 +4,9 @@ title: Food and drink
 nguon: gemini
 timanh: food and drink vocabulary; healthy eating plate
 images:
+  - Pho Vietnamese noodle soup in Ho Chi Minh City, Vietnam.jpg | Phở truyền thống tại TP. Hồ Chí Minh
+  - Pho, popular Vietnamese noodle soup.jpg | Phở, món súp mì phổ biến của Việt Nam
+  - Pho ga (noodle soup with chicken), Hanoi (6945821707).jpg | Phở gà ở Hà Nội
 videos:
   - URALwXz7q8k | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - wekeCiNj27A | Bài giảng trên kênh VietJack Tiểu học & THCS.

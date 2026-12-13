@@ -4,6 +4,9 @@ title: Trình bày ý kiến về những hoạt động thiện nguyện vì c�
 nguon: gemini
 timanh: volunteer work community; students sharing ideas
 images:
+  - Kaid charity volunteers.jpg | Tình nguyện viên của tổ chức từ thiện Kaid.
+  - Sue Ryder charity shop volunteering.jpg | Tình nguyện viên cửa hàng từ thiện Sue Ryder.
+  - Asda staff and Brushstrokes charity volunteers, Smethwick (3310930821).jpg | Nhân viên ASDA cùng tình nguyện viên, Smethwick, Anh.
 videos:
   - 4BkIrK_r5X4 | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - r7COkfy5cWw | Bài giảng trên kênh VietJack Tiểu học & THCS.

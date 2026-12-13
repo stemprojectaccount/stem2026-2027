@@ -3,6 +3,9 @@ id: van-8-1-item-011
 title: Trình bày bài giới thiệu ngắn về một cuốn sách (cuốn truyện lịch sử)
 timanh: student giving presentation; children reading books library
 images:
+  - Nikolaos Gyzis - Historia.jpg | Tranh Historia của Nikolaos Gyzis
+  - Dog in Philippine History Book.jpg | Sách Chó trong lịch sử Philippines
+  - History, by Josef Mauder.jpg | Tượng Lịch sử của Josef Mauder
 videos:
   - czJdve5odHg | Hướng dẫn cách chuẩn bị và trình bày bài giới thiệu sách.
   - C4OYPSVCr2Y | Bài giảng trên kênh VietJack Tiểu học & THCS.

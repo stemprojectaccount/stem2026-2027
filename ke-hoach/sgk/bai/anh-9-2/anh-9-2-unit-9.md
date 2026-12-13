@@ -4,6 +4,16 @@ title: World englishes
 nguon: gemini
 timanh: world englishes map; english speaking countries flags
 images:
+  - Big Ben at sunset - 2014-10-27 17-30.jpg | Big Ben lúc hoàng hôn trên cầu Westminster
+  - Big Ben Elizabeth Tower London 2023 01.jpg | Chi tiết Big Ben, tháp Elizabeth ở London
+  - London Big Ben Inner Clock Face 1070925-PSD.jpg | Mặt đồng hồ Big Ben năm 2009
+  - Elizabeth Tower 2014-09-21 205MP.jpg | Tháp Elizabeth nhìn từ Methodist Central Hall
+  - Big Ben in the June evening.jpg | Big Ben vào buổi tối tháng Sáu
+  - Cape Town (ZA), Waterfront, Clock Tower, Detail -- 2024 -- 2911.jpg | Tháp đồng hồ ở Waterfront, Cape Town, Nam Phi
+  - Clock Tower - Palace of Westminster, London - September 2006-2.jpg | Tháp đồng hồ Cung điện Westminster, London
+  - Sydney Opera House - Dec 2008.jpg | Nhà hát Opera Sydney, Úc
+  - Sydney opera house side view.jpg | Nhà hát Opera Sydney nhìn từ bên hông
+  - Sydneyoperahouse at night.jpg | Nhà hát Opera Sydney về đêm
 videos:
   - CUBx9iBXKW8 | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - 9kE7qodpg_s | Bài giảng trên kênh VietJack Tiểu học & THCS.

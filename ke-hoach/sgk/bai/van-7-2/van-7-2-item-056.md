@@ -4,6 +4,9 @@ title: Giải thích quy tắc hoặc luật lệ trong một trò chơi hay ho�
 nguon: gemini
 timanh: board game rules; team game instructions
 images:
+  - Children gather over a game of Ayo.jpg | Trẻ em chơi trò Ayo truyền thống
+  - Kids playing Ampe 05.jpg | Trẻ em Ghana chơi trò Ampe
+  - Iranian Baluchi children playing beach soccer. South kerman 03.jpg | Trẻ em chơi bóng đá bãi biển ở Iran
 videos:
   - W9tTu_HsICM | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - dkhC7WJDWsM | Bài giảng trên kênh VietJack Tiểu học & THCS.

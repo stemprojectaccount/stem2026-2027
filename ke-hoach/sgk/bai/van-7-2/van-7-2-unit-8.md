@@ -4,6 +4,13 @@ title: Trải nghiệm để trưởng thành
 nguon: gemini
 timanh: growth mindset illustration; teenager overcoming challenge
 images:
+  - Alpinistes Aiguille du Midi 03.JPG | Nhà leo núi rời trạm Aiguille du Midi
+  - Mountains in snow, Mountain lake, Chola Valley, Nepal, Himalayas.jpg | Núi tuyết và hồ núi ở Nepal
+  - Mount Fuji from Mount Aino.jpg | Núi Phú Sĩ nhìn từ núi Aino
+  - Mountaineering training in a snowy mountain landscape.jpg | Huấn luyện leo núi trên tuyết
+  - Mountaineering at Dinara -Croatia- in 2010.jpg | Leo núi Dinara, Croatia năm 2010
+  - Vietnam, Ha Long Bay, Tourist boat.jpg | Thuyền du lịch trên vịnh Hạ Long
+  - River and tourists boats, northern Vietnam.jpg | Thuyền du lịch trên sông miền Bắc Việt Nam
 videos:
 ---
 ## Mục tiêu

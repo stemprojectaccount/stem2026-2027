@@ -2,6 +2,8 @@
 id: van-8-1-item-031
 title: Hịch tướng sĩ (Trần Quốc Tuấn)
 images:
+  - Tượng Trần Quốc Tuấn ở Nam Định.JPG | Tượng Trần Quốc Tuấn ở Nam Định
+  - Hưng Đạo Vương Trần Quốc Tuấn.jpg | Hưng Đạo Vương Trần Quốc Tuấn
 videos:
   - G0XbfRRATTA | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:

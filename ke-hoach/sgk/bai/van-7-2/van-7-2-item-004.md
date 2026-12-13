@@ -3,6 +3,12 @@ id: van-7-2-item-004
 title: Ếch ngồi đáy giếng (Trang Tử)
 timanh: frog in well; sea turtle swimming
 images:
+  - Green pond frog (Euphlyctis hexadactylus).jpg | Con ếch xanh ở ao
+  - Frog and waterlily at Trustom Pond (12300).jpg | Ếch bò và hoa súng bên ao
+  - 2013-09-05-frog-in-pond-1.jpg | Một con ếch trong ao
+  - 2013-09-05-frog-in-pond-2.jpg | Một chú ếch khác trong ao
+  - Water well in Yangdong Village.jpg | Giếng nước làng Yangdong, Hàn Quốc
+  - Village Well Head - geograph.org.uk - 307406.jpg | Giếng nước làng Buscot, Vương quốc Anh
 videos:
   - SbeYkel3y_4 | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - 1NxevxyDt78 | Bài giảng trên kênh VietJack Tiểu học & THCS.

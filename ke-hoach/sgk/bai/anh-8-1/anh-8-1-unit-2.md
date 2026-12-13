@@ -3,6 +3,9 @@ id: anh-8-1-unit-2
 title: Life in the countryside
 timanh: combine harvester rice field; paddy field Vietnam
 images:
+  - Vietnamese rice fields.jpg | Cánh đồng lúa ở Việt Nam
+  - Vietnam rice terrace (Unsplash).jpg | Ruộng bậc thang ở Việt Nam
+  - Working in the rice field - Vietnam (15830686452).jpg | Người lao động trên cánh đồng lúa ở Việt Nam
 videos:
   - HVLTt5_Acos | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - I6va9Fppxw4 | Bài giảng trên kênh VietJack Tiểu học & THCS.

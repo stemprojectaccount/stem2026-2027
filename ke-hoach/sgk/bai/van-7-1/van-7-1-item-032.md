@@ -4,6 +4,8 @@ title: Vừa nhắm mắt vừa mở cửa sổ (trích, Nguyễn Ngọc Thuần
 nguon: gemini
 timanh: children playing blindfold game; boy opening window garden
 images:
+  - Garden Window (11348716025).jpg | Cửa sổ nhìn ra khu vườn
+  - Cottage Garden with Summer Flowers - geograph.org.uk - 1632414.jpg | Khu vườn nhỏ đầy hoa mùa hè
 videos:
   - 19RCCyqqfLM | Bài giảng cùng bài trên YouTube.
   - 5so0UqDd-m8 | Bài giảng trên kênh VietJack Tiểu học & THCS.

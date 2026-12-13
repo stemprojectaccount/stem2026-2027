@@ -2,6 +2,9 @@
 id: van-7-2-item-048
 title: Thuỷ tiên tháng Một (Thô-mát L. Phrít-man)
 images:
+  - Narcissus flowers.jpg | Hoa thủy tiên
+  - Narcissus 'Ice Follies' 02.jpg | Hoa thủy tiên Ice Follies màu trắng kem
+  - Narcissus poeticus Spechtensee 01.JPG | Hoa thủy tiên trên đồng cỏ ẩm
 videos:
   - aggXoIvsTRs | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:

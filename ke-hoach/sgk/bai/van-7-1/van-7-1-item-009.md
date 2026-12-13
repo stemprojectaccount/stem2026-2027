@@ -3,6 +3,8 @@ id: van-7-1-item-009
 title: Tóm tắt văn bản theo những yêu cầu khác nhau về độ dài
 timanh: starfruit tree; student writing notebook
 images:
+  - Student writing on a blackboard 02.jpg | Học sinh viết bài trên bảng trong lớp.
+  - Students writing notes in class.jpg | Học sinh ghi chép bài trong lớp.
 videos:
   - VC4a9JlgZaE | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - Viqqw1U7YIE | Bài giảng trên kênh VietJack Tiểu học & THCS.

@@ -2,6 +2,14 @@
 id: van-9-1-item-006
 title: Thực hành tiếng Việt
 images:
+  - Roesel's bush-cricket (Metrioptera roeselii diluta) male.jpg | Con dế đực loài Metrioptera roeselii
+  - Camouflaged cricket-grasshopper insect..jpg | Con dế ngụy trang giống châu chấu
+  - Cricket insect near Lantana flower Karnataka India.jpg | Con dế gần hoa Lantana ở Karnataka, Ấn Độ
+  - True crickets - Home crickets.jpg | Dế nhà, một loài dế thật
+  - Cricket after rain.jpg | Con dế sau cơn mưa ở Bắc Sydney, Úc
+  - Gryllus campestris Sant'Agata 03.jpg | Dế đồng Gryllus campestris ở Trento, Ý
+  - Gryllus campestris 3.jpg | Dế đồng cái loài Gryllus campestris
+  - Świerszcz polny (Gryllus campestris).jpg | Dế đồng giữa đám cỏ
 videos:
   - IVs-5qlH6rc | Phần sau video chữa bài tập về yếu tố Hán Việt.
 ---

@@ -3,6 +3,12 @@ id: van-7-2-item-013
 title: Kể lại một truyện ngụ ngôn
 timanh: storytelling to children; fox and grapes
 images:
+  - Page 81 illustration from The Fables of Æsop (Jacobs).png | Minh hoạ trong sách ngụ ngôn Aesop
+  - Page 100 illustration from The Fables of Æsop (Jacobs).png | Hình minh hoạ trang 100, sách Aesop
+  - Page 49 illustration from The Fables of Æsop (Jacobs).png | Tuyển tập ngụ ngôn có hình minh hoạ
+  - Page 13 illustration from The Fables of Æsop (Jacobs).png | Minh hoạ truyện ngụ ngôn của Aesop
+  - Page 130 illustration from The Fables of Æsop (Jacobs).png | Hình minh hoạ trang 130, sách Aesop
+  - Page 89 illustration from The Fables of Æsop (Jacobs).png | Hình minh hoạ trang 89, sách Aesop
 videos:
   - 7w3k363JxhI | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - zV89-kktCwE | Bài giảng trên kênh VietJack Tiểu học & THCS.

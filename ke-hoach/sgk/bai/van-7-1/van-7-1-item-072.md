@@ -4,6 +4,9 @@ title: Những khuôn cửa dấu yêu (Trương Anh Ngọc)
 nguon: gemini
 timanh: window view; old house architecture
 images:
+  - Old style wooden window.jpg | Khung cửa sổ gỗ kiểu cũ
+  - Window on old wooden barn in Rixö 5.jpg | Cửa sổ nhà kho gỗ cũ ở Thụy Điển
+  - Window on a barn in Färlev.jpg | Cửa sổ nhà kho gỗ đỏ ở Thụy Điển
 videos:
   - azmmZdzqIuI | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - Tj_oUfJGXeg | Bài giảng trên kênh VietJack Tiểu học & THCS.

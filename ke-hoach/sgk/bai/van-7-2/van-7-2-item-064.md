@@ -4,6 +4,9 @@ title: Chinh phục những cuốn sách mới
 nguon: gemini
 timanh: reading a book; teenager studying
 images:
+  - Pragati Maidan Book Fair 4.jpg | Hội sách Pragati Maidan, Ấn Độ
+  - Ágnes Heller Göteborg Book Fair 2015.jpg | Ágnes Heller tại hội sách Göteborg 2015
+  - Áslaug Jónsdóttir Göteborg Book Fair 2015.jpg | Áslaug Jónsdóttir tại hội sách Göteborg 2015
 videos:
   - pflHpUhBdpE | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - vVNcMlzo47w | Bài giảng trên kênh VietJack Tiểu học & THCS.

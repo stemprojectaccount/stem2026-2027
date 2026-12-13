@@ -4,6 +4,11 @@ title: Our experiences
 nguon: gemini
 timanh: english grammar past simple vs present perfect; english vocabulary travel experiences
 images:
+  - Backpacker in Goat Rocks Wilderness.jpg | Du khách ba lô ở vùng hoang dã Goat Rocks
+  - Backpacker and dog in Goat Rocks Wilderness.jpg | Du khách ba lô cùng chú chó ở Goat Rocks
+  - Backpacker crossing stream in Goat Rocks Wilderness.jpg | Du khách ba lô băng qua suối ở Goat Rocks
+  - Backpacker takes in landscape in Goat Rocks Wilderness.jpg | Du khách ba lô ngắm cảnh ở Goat Rocks
+  - The Backpacker Chef (백패커) Baek Jong-won, Oh Dae-hwan, Ahn Bo-hyun, DinDin (1).png | Chương trình truyền hình The Backpacker Chef, Hàn Quốc
 videos:
   - HGJWjZLG5aM | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - E-IXX1DWfGI | Bài giảng trên kênh VietJack Tiểu học & THCS.

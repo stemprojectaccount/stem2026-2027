@@ -3,6 +3,9 @@ id: anh-8-2-unit-9
 title: Natural disasters
 timanh: volcano eruption lava; tornado funnel cloud
 images:
+  - KatrinaNewOrleansFlooded edit2.jpg | Thành phố New Orleans ngập sau bão Katrina
+  - Flooded building and tree trunk in the muddy water of the Mekong in Si Phan Don, Laos, September 2019.jpg | Ngôi nhà ngập nước trên sông Mekong, Lào
+  - Flood affected village (a).jpg | Nhà cửa trong làng bị ngập lụt
 videos:
   - P_cJ5NhaugM | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - P-wed3bkH7k | Bài giảng trên kênh VietJack Tiểu học & THCS.

@@ -3,6 +3,12 @@ id: tin-8-1-lesson-1
 title: Lược sử công cụ tính toán
 timanh: Pascaline calculator; ENIAC computer
 images:
+  - ENIAC Penn1.jpg | Hai bộ phận máy ENIAC được trưng bày
+  - ENIAC capacitors.jpg | Tụ điện của máy ENIAC
+  - Glen Beck and Betty Snyder program the ENIAC in building 328 at the Ballistic Research Laboratory.jpg | Hai người lập trình máy ENIAC
+  - Eniac Aberdeen.jpg | Máy ENIAC, máy tính điện tử số đầu tiên
+  - Arthur Burks, with a section of the ENIAC computer.jpg | Arthur Burks bên một phần máy ENIAC
+  - ENIAC Pennsylvania state historical marker.jpg | Bảng di tích lịch sử bang Pennsylvania
 videos:
   - Sdgod71JJv8 | Giảng đúng bài này theo sách Kết nối tri thức, có hình các máy tính đời đầu.
 ---

@@ -4,6 +4,9 @@ title: Thiên Trường vãn vọng (Trần Nhân Tông)
 nguon: gemini
 timanh: Tran Nhan Tong Thien Truong van vong; ancient temple sunset Vietnam
 images:
+  - Trần Nhân Tông.jpg | Ảnh vua Trần Nhân Tông
+  - Trần Nhân Tông TLĐSXSCĐ.png | Tranh Trúc Lâm Đại Sĩ Xuất Sơn Chi Đồ
+  - Lăng Trần Nhân Tông.jpg | Lăng Trần Nhân Tông ở Long Hưng, Thái Bình
 videos:
   - 58UBv-vg-GA | Bài giảng cùng bài trên YouTube.
   - 51MVhF30z-8 | Bài giảng trên kênh VietJack Tiểu học & THCS.

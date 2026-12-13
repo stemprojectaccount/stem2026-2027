@@ -4,6 +4,11 @@ title: Thực hành tiếng Việt
 nguon: gemini
 timanh: Vietnamese countryside landscape; books and reading
 images:
+  - NYC Public Library Research Room Jan 2006-1- 3.jpg | Phòng đọc Thư viện Công cộng New York
+  - Graz University-Library reading-room.jpg | Phòng đọc Thư viện Đại học Graz
+  - State Library of Victoria La Trobe Reading room 5th floor view.jpg | Phòng đọc La Trobe, Thư viện bang Victoria
+  - LOC Main Reading Room Highsmith.jpg | Phòng đọc chính Thư viện Quốc hội Mỹ
+  - Suzzallo Reading Room University of Washington restoration Seattle Washington 2026.jpg | Phòng đọc Suzzallo, Đại học Washington
 videos:
 ---
 ## Mục tiêu

@@ -4,6 +4,9 @@ title: Thực hành tiếng Việt
 nguon: gemini
 timanh: Vietnamese funny story illustration; comedy theater stage
 images:
+  - Chaplin The Kid edit.jpg | Ảnh quảng bá phim The Kid của Chaplin
+  - Glynis Johns with baby on stage.png | Nữ diễn viên Glynis Johns trên sân khấu
+  - Gordon Nelson, stage actor (SAYRE 7875).jpg | Diễn viên sân khấu Gordon Nelson
 videos:
 ---
 ## Mục tiêu

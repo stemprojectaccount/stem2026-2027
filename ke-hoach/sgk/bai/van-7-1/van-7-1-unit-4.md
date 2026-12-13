@@ -4,6 +4,9 @@ title: Giai điệu đất nước
 nguon: gemini
 timanh: Vietnamese folk music performance; traditional Vietnamese instruments
 images:
+  - Terraced paddy fields, Sonla, Vietnam.jpg | Ruộng bậc thang ở Sơn La, Việt Nam.
+  - Terraced fields Sa Pa Vietnam.JPG | Ruộng bậc thang trong thung lũng Sa Pa.
+  - Terraced paddy fields, Ha Giang, Vietnam.jpg | Ruộng bậc thang ở Hà Giang, Việt Nam.
 videos:
 ---
 ## Mục tiêu

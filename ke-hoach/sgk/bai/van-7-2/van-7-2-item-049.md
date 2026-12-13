@@ -2,6 +2,9 @@
 id: van-7-2-item-049
 title: Thực hành tiếng Việt
 images:
+  - Arseny Meshchersky - Forest Stream.jpg | Tranh vẽ dòng suối chảy trong rừng
+  - A forest stream..png | Dòng suối nhỏ chảy giữa rừng
+  - Forest Stream - geograph.org.uk - 1516516.jpg | Suối nhỏ chảy từ đồng hoang vào rừng
 videos:
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-7-tap-hai.4700000210

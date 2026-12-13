@@ -5,6 +5,16 @@ checked: yes
 nguon: gemini
 timanh: electronic devices; modern technology
 images:
+  - Notebook computer.jpeg | Một chiếc máy tính xách tay
+  - IBM Thinkpad R51.jpg | Máy tính xách tay IBM ThinkPad R51
+  - Schenker VIA14 Laptop asv2021-01.jpg | Chiếc laptop Schenker VIA 14
+  - Huawei Smartwatch Fit 2.jpg | Đồng hồ thông minh Huawei Fit 2
+  - Huawei Smartwatch (Band 4).jpg | Đồng hồ thông minh Huawei Band 4
+  - Samsung Galaxy Gear in cradle.jpg | Đồng hồ Samsung Galaxy Gear trong đế sạc
+  - Smartwatch-828786.jpg | Người đeo đồng hồ thông minh Apple Watch
+  - Smartwatch-health2.png | Chia sẻ dữ liệu sức khỏe từ thiết bị thông minh
+  - PineTime smartwatch.jpg | Đồng hồ thông minh PineTime chạy InfiniTime
+  - Black Olio Brown Leather Strap Front.jpg | Mặt trước đồng hồ thông minh dây da nâu
 videos:
   - uSY-ajhEVVg | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---

@@ -4,6 +4,8 @@ title: Tinh thần yêu nước của nhân dân ta (Hồ Chí Minh)
 nguon: gemini
 timanh: patriotic speech; Ho Chi Minh portrait
 images:
+  - Ho Chi Minh City, Ho Chi Minh Statue, 2020-01 CN-01.jpg | Tượng Hồ Chí Minh ở TP. Hồ Chí Minh
+  - Palacio de la Reunificación, Ciudad Ho Chi Minh, Vietnam, 2013-08-14, DD 37.JPG | Dinh Thống Nhất, TP. Hồ Chí Minh
 videos:
   - EcPcA2BTY1A | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - bwBUfqy8mRY | Bài giảng trên kênh VietJack Tiểu học & THCS.

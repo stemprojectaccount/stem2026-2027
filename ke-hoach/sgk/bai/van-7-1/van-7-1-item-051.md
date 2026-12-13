@@ -2,6 +2,9 @@
 id: van-7-1-item-051
 title: Bài thơ “Đường núi” của Nguyễn Đình Thi (Vũ Quần Phương)
 images:
+  - Mountains of Vietnam.jpg | Núi non ở Việt Nam
+  - Vietnam road 2.jpg | Con đường đèo trên núi Việt Nam
+  - Road on the Son Tra Mountain 2.jpg | Con đường trên núi Sơn Trà, Đà Nẵng
 videos:
   - QfkjdooOnIs | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:

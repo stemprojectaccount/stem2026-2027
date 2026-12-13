@@ -4,6 +4,9 @@ title: Ca Huế trên sông Hương (Hà Ánh Minh)
 nguon: gemini
 timanh: Hue city; Vietnamese boat song
 images:
+  - Dàn nhạc ca Huế trên sông Huế.JPG | Dàn nhạc ca Huế trên sông Huế
+  - Ca Huế.JPG | Ca Huế trên sông Hương
+  - Buổi biểu diễn ca Huế trong không gian thính phòng.jpg | Biểu diễn ca Huế trong thính phòng
 videos:
   - MO9tUen4OII | Bài giảng cùng bài trên YouTube.
   - PVFJ9RkW7Vc | Bài giảng trên kênh VietJack Tiểu học & THCS.

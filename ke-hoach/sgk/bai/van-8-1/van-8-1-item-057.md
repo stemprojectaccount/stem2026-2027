@@ -2,6 +2,9 @@
 id: van-8-1-item-057
 title: Vịnh cây vông (Nguyễn Công Trứ)
 images:
+  - Nguyen Cong Tru bronze statue.jpg | Tượng đồng Nguyễn Công Trứ
+  - Portrait of Nguyễn Công Trứ (1778 -1858).jpg | Chân dung Nguyễn Công Trứ, 1778–1858
+  - Nguyễn Công Trứ Street, Hanoi 12-Jun-22 02.jpg | Phố Nguyễn Công Trứ, Hà Nội
 videos:
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-8-tap-mot.4700073646

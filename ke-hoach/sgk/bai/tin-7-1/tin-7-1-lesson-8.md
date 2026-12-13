@@ -3,6 +3,13 @@ id: tin-7-1-lesson-8
 title: Công cụ hỗ trợ tính toán
 timanh: spreadsheet sum function; LibreOffice Calc
 images:
+  - Aurora electronic calculator DT210 10.jpg | Máy tính Aurora DT210 hiển thị 8 chữ số
+  - Mechanical-calculator-Brunsviga-800-02.jpg | Máy tính cơ học Brunsviga 800
+  - Casio fx-83ES calculator (front) (minor retouch).jpg | Máy tính Casio fx-83ES hiển thị phép tính
+  - Marchant F80 with a leather carry case -power up.jpg | Máy tính Smith Corona Marchant F80
+  - USSR. Calculator. Elektronika MK-51. Calculator keyboard.jpg | Máy tính Elektronika MK-51 của Liên Xô
+  - Aurora electronic calculator DT210 04.jpg | Bàn phím máy tính Aurora DT210
+  - Texas Instruments SR-10 Calculator.jpg | Máy tính bỏ túi Texas Instruments SR-10
 videos:
   - huXI3Xk0Wxs | Giảng đúng bài này theo sách Kết nối tri thức, có cách dùng từng hàm.
   - Se2rOiXVfLU | Bài giảng trên kênh VietJack Tiểu học & THCS.

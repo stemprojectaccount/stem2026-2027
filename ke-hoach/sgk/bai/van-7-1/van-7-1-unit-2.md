@@ -3,6 +3,8 @@ id: van-7-1-unit-2
 title: Khúc nhạc tâm hồn
 timanh: rice field Vietnam morning; children reading poetry
 images:
+  - Poetry collection cover.jpg | Trang bìa tập thơ đầu tiên.
+  - Hrudayalaapana poetry book.jpg | Sách thơ Hrudayalaapana của Ch. Kishore Kumar.
 videos:
 ---
 ## Mục tiêu

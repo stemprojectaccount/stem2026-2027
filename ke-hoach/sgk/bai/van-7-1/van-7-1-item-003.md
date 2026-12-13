@@ -3,6 +3,8 @@ id: van-7-1-item-003
 title: Bầy chim chìa vôi (Nguyễn Quang Thiều)
 timanh: white wagtail bird; river sandbank
 images:
+  - Bachstelze - Bergeronnette grise - White wagtail - Motacilla alba - 03.jpg | Chim chìa vôi trắng đang tha vật liệu làm tổ
+  - White Wagtail (Chinese) in Baruipur October 2025 by Tisha Mukherjee 01.jpg | Chim chìa vôi trắng chụp ở Baruipur
 videos:
   - C0lqz4e9W3c | Bài giảng riêng về truyện này, giúp em theo dõi sự việc và hai nhân vật.
   - 1ASTz8n1_Pc | Bài giảng trên kênh VietJack Tiểu học & THCS.

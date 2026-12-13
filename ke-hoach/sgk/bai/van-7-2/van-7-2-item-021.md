@@ -4,6 +4,11 @@ title: Đường vào trung tâm vũ trụ (trích Thiên Mã, Hà Thuỷ Nguyê
 nguon: gemini
 timanh: science fiction book; spaceship interior
 images:
+  - NASA spacecraft comparison.jpg | So sánh kích thước các tàu vũ trụ
+  - STS120LaunchHiRes-edit1.jpg | Tàu con thoi Discovery chuẩn bị phóng
+  - Soyuz TMA-16 approaching ISS.jpg | Tàu Soyuz TMA-16 tiến gần trạm ISS
+  - SES-10 Launch - world's first reflight of an orbital class rocket (33361035200).jpg | Tên lửa Falcon 9 phóng vệ tinh SES-10
+  - Milky Way IR Spitzer.jpg | Trung tâm Dải Ngân Hà chụp bằng Spitzer
 videos:
   - n223c1mUSKs | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - 2pgYAgZKZNQ | Bài giảng trên kênh VietJack Tiểu học & THCS.

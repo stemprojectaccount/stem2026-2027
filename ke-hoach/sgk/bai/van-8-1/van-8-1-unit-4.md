@@ -4,6 +4,9 @@ title: Tiếng cười trào phúng trong thơ
 nguon: gemini
 timanh: Vietnamese satire poem; school students laughing
 images:
+  - Oscar Wilde Caricature by Max Beerbohm.jpg | Tranh biếm họa Oscar Wilde của Max Beerbohm
+  - Caricature Nietzsche 2007.svg | Tranh biếm họa Nietzsche năm 2007
+  - Caricatures by Georges Schreiber (1904–1977) from Theatre Magazine, April 1929.png | Tranh biếm họa của Georges Schreiber, 1929
 videos:
   - 9_iNdVVsRk4 | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - B6Bim1SCMpA | Bài giảng trên kênh VietJack Tiểu học & THCS.

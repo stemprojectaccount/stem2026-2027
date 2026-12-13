@@ -4,6 +4,12 @@ title: Lá đỏ (Nguyễn Đình Thi)
 nguon: gemini
 timanh: Truong Son trail; red leaf poem
 images:
+  - Red Maple Leaves in Yahiko.JPG | Lá phong đỏ mùa thu
+  - Red aspen leaves by Myrstigen 1.jpg | Lá dương đỏ mùa thu
+  - Red cherry leaves on branches in Tuntorp.jpg | Lá anh đào đỏ trên cành
+  - Red leaves, Ehrenbach.jpg | Lá đỏ mùa thu ở Ehrenbach
+  - Red maple leaf on paper birch.jpg | Lá phong đỏ trên thân bạch dương
+  - Dew on red leaves 20251108.jpg | Giọt sương trên lá đỏ
 videos:
   - lSBWAwSdGpg | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - ffMnJviecms | Bài giảng trên kênh VietJack Tiểu học & THCS.

@@ -4,6 +4,9 @@ title: Trình bày ý kiến về một vấn đề đời sống (được gợ
 nguon: gemini
 timanh: public speaking opinion; character discussion illustration
 images:
+  - Japanese students girls discussion group.jpg | Nhóm nữ sinh Nhật Bản thảo luận.
+  - Teacher and Students of Baozhong Junior High School 20191213.jpg | Giáo viên và học sinh Trường Baozhong, Đài Loan.
+  - Discusing students CTU.jpg | Sinh viên Đại học Kỹ thuật Séc tại Praha.
 videos:
   - fEkrPKXa1J8 | Bài giảng cùng bài trên YouTube.
   - P9xohZROxzs | Bài giảng trên kênh VietJack Tiểu học & THCS.

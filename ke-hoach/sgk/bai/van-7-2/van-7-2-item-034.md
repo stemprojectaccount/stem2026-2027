@@ -4,6 +4,11 @@ title: Bản đồ dẫn đường (Đa-ni-en Gốt-li-ép)
 nguon: gemini
 timanh: road map sign; person reading book
 images:
+  - Reinel compass rose.svg | Hoa la bàn trên hải đồ năm 1504
+  - Compass rose Cantino.svg | Hoa la bàn trên bản đồ Cantino 1502
+  - 2016 Busola.JPG | La bàn có ống ngắm
+  - Plastic-compass.jpg | La bàn nhựa giá rẻ
+  - Rotring S0214750 with Rapidograph 0.5 mm drawing 1.5–15 mm circles.jpg | Compa Rotring với bút vẽ kỹ thuật
 videos:
   - VlucPYbmOkU | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - H7SgZXL6pYw | Bài giảng trên kênh VietJack Tiểu học & THCS.

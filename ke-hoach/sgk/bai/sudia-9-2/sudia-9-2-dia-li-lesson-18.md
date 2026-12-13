@@ -5,6 +5,8 @@ checked: yes
 nguon: gemini
 timanh: Southeast Vietnam map; modern highway Vietnam
 images:
+  - Puente Mong, Ciudad Ho Chi Minh, Vietnam, 2013-08-14, DD 01.JPG | Cầu Mống ở Thành phố Hồ Chí Minh
+  - Vista de Ciudad Ho Chi Minh desde Bitexco Financial Tower, Vietnam, 2013-08-14, DD 13.JPG | Nhìn TP. Hồ Chí Minh từ tòa nhà Bitexco
 videos:
 ---
 ## Mục tiêu

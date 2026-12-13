@@ -4,6 +4,8 @@ title: Tập làm một bài thơ bốn chữ hoặc năm chữ
 nguon: gemini
 timanh: four-line poem writing; five-word poem examples
 images:
+  - Elizabeth Bishop writing at her desk in the Library’s Poetry Office (circa 1949-1950).jpg | Nhà thơ Elizabeth Bishop viết tại bàn làm việc.
+  - Fei Yigeng - Lady Writing Poetry - Walters 35101F.jpg | Tranh người phụ nữ đang viết thơ.
 videos:
   - uKlBfEACgnQ | Bài giảng cùng bài trên YouTube.
   - r8GGkm9CGMs | Bài giảng trên kênh VietJack Tiểu học & THCS.

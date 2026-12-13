@@ -2,6 +2,14 @@
 id: van-8-2-unit-9
 title: Hôm nay và ngày mai
 images:
+  - Climate change numbered.svg | Sơ đồ các yếu tố chính gây biến đổi khí hậu
+  - River is dying.jpg | Sông bị đe dọa bởi phá rừng, đập và đô thị hóa
+  - 20200118 Global warming and climate change - vertical block diagram - causes effects feedback.png | Sơ đồ nguyên nhân và hệ quả của nóng lên toàn cầu
+  - 20200107 "Global warming" vs "Climate change" Google search term ratio.png | Biểu đồ so sánh tìm kiếm "Global warming" và "Climate change"
+  - Street art in Sydney - Climate change - 2026 - 165.jpg | Tranh đường phố ở Sydney, Úc, về biến đổi khí hậu
+  - 20200505 Global warming variability - global vs Caribbean.svg | So sánh biến đổi nhiệt độ toàn cầu và vùng Caribe
+  - 20200505 Global warming variability - Northern vs Southern hemispheres.svg | Nhiệt độ trung bình Bắc bán cầu và Nam bán cầu
+  - Sorted waste containers close-up.jpg | Các thùng rác được phân loại sẵn
 videos:
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-8-tap-hai.4700085484

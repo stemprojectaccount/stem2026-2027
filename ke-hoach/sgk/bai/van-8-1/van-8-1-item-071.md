@@ -4,6 +4,9 @@ title: Giá không có ruồi! (trích, A-dít Ne-xin)
 nguon: gemini
 timanh: dead flies; courtroom scene
 images:
+  - Housefly on a leaf crop.jpg | Ruồi nhà đậu trên chiếc lá
+  - Musca domestica September 2007-1.jpg | Con ruồi nhà Musca domestica
+  - Musca domestica, Burdwan, West Bengal, India 12 03 2012 (2).JPG | Ruồi nhà chụp ở Burdwan, Ấn Độ
 videos:
 ---
 ## Mục tiêu

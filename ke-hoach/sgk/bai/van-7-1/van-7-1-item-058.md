@@ -2,6 +2,9 @@
 id: van-7-1-item-058
 title: Chiều biên giới (Lò Ngân Sủn)
 images:
+  - Panoramic sunset in Conques 02.jpg | Hoàng hôn toàn cảnh ở Conques, nước Pháp
+  - Sunset 2007-1.jpg | Hoàng hôn trên bờ biển Porto Covo, Bồ Đào Nha
+  - Aitutaki sunset 1.jpg | Hoàng hôn trên đảo Aitutaki, quần đảo Cook
 videos:
   - PeYQih8ONhQ | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:

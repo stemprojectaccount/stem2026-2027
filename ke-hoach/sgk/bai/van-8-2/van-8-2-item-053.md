@@ -4,6 +4,14 @@ title: Viết văn bản thuyết minh giải thích một hiện tượng tự 
 nguon: gemini
 timanh: natural phenomenon science; volcano eruption classroom
 images:
+  - WhereRainbowRises.jpg | Nơi chân cầu vồng chạm xuống mặt đất
+  - 2013 Rainbow over Washfold.jpg | Cầu vồng trên Washfold, North Yorkshire, Anh
+  - Landscape with rainbow and the Old Bridge over the Nam Khan river in Luang Prabang Laos.jpg | Cầu vồng trên sông Nam Khan ở Luang Prabang, Lào
+  - Coventry Cathedral Ruins with Rainbow edit.jpg | Cầu vồng trên tàn tích nhà thờ Coventry, Anh
+  - Port and lighthouse overnight storm with lightning in Port-la-Nouvelle.jpg | Sấm chớp trong đêm ở cảng Port-la-Nouvelle
+  - Joshua Tree Park approaching thunderstorm 02 2013.jpg | Giông sắp đến ở Công viên Quốc gia Joshua Tree, Mỹ
+  - Lightning Pritzerbe 01 (MK).jpg | Sấm chớp gần Pritzerbe, Đức
+  - Sheet Lightning over Mt Wellington.jpg | Chớp sáng trên núi Wellington, Tasmania, Úc
 videos:
   - EoluuwA1w5s | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---

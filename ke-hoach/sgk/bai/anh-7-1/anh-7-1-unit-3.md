@@ -3,6 +3,9 @@ id: anh-7-1-unit-3
 title: Community service
 timanh: volunteers planting trees; beach cleanup volunteers
 images:
+  - BC Tree Planting May 2018 Photos.jpg | Trồng cây ở British Columbia, Canada
+  - Tree planting - geograph.org.uk - 440584.jpg | Trồng cây cao 25 feet bằng cần cẩu
+  - Tree planter planting trees in British Columbia, Canada.jpg | Người trồng cây ở British Columbia, Canada
 videos:
   - nqmW7dH70HQ | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - dlzt8Hu6UME | Bài giảng trên kênh VietJack Tiểu học & THCS.

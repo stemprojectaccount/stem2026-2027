@@ -4,6 +4,9 @@ title: Vùng Đông Nam Bộ
 nguon: gemini
 timanh: Dong Nam Bo Vietnam map; Ho Chi Minh City skyline
 images:
+  - Ho Chi Minh City, Ho Chi Minh Statue, 2020-01 CN-04.jpg | Tượng Hồ Chí Minh tại TP. Hồ Chí Minh
+  - Ho Chi Minh City, Vietcombank Tower, 2020-01 CN-01.jpg | Tòa tháp Vietcombank tại TP. Hồ Chí Minh
+  - Go Vap District, Ho Chi Minh (LRM 20230822 160758).jpg | Giao thông ở công viên Làng Hoa, Gò Vấp
 videos:
   - 3ZZoiRVNpnk | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---

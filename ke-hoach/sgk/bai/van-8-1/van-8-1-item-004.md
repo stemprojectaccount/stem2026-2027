@@ -2,6 +2,9 @@
 id: van-8-1-item-004
 title: Thực hành tiếng Việt
 images:
+  - Bảng tên, Hoàng thành Thăng Long, Hà Nội 001.JPG | Bảng tên Hoàng thành Thăng Long
+  - Cây cảnh, Hoàng thành Thăng Long, Hà Nội 001.JPG | Cây cảnh trong Hoàng thành Thăng Long
+  - Đèn chiều sáng, Hoàng thành Thăng Long, Hà Nội 002.JPG | Đèn chiếu sáng ở Hoàng thành Thăng Long
 videos:
 ---
 ## Mục tiêu

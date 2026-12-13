@@ -3,6 +3,9 @@ id: anh-7-1-unit-1
 title: Hobbies
 timanh: dollhouse; horse riding
 images:
+  - Music collection, Postage stamps, Rostov-on-Don, Russia.jpg | Sưu tập tem và đĩa nhạc ở Rostov-on-Don, Nga
+  - Jongen bezig met een postzegelverzameling, Bestanddeelnr 252-8770.jpg | Cậu bé đang sưu tập tem
+  - Stamp. USSR. Revenue stamps of the Soviet Union. img 02.jpg | Tem thu thuế của Liên Xô
 videos:
   - yEcCKuEd9pM | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - TGt8KkUW7BI | Bài giảng trên kênh VietJack Tiểu học & THCS.

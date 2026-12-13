@@ -3,6 +3,9 @@ id: anh-6-2-unit-12
 title: Robots
 timanh: humanoid robot; industrial robot arm
 images:
+  - Toyota Robot at Toyota Kaikan.jpg | Robot trưng bày tại Toyota Kaikan
+  - Curiosity - Robot Geologist and Chemist in One!.jpg | Robot khám phá Curiosity của NASA
+  - VEX Robotics Competition Robot with Cap.jpg | Robot thi đấu VEX do học sinh chế tạo
 videos:
   - VZqOfUYWbUc | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - pSS8B0eV_B4 | Bài giảng trên kênh VietJack Tiểu học & THCS.

@@ -4,6 +4,16 @@ title: Life on other planets
 timanh: Mars surface rover; solar system planets
 review: chưa xác nhận được mục phát âm của Unit 12 trong SGK, bài đang dạy ngữ điệu câu hỏi đi kèm phần ngữ pháp
 images:
+  - OSIRIS Mars true color.jpg | Ảnh màu thật của sao Hỏa
+  - Phobos colour 2008.jpg | Mặt trăng Phobos chụp màu năm 2008
+  - Mars - August 30 2021 - Flickr - Kevin M. Gill.png | Sao Hỏa chụp ngày 30 tháng 8 năm 2021
+  - Olympus Mons alt.jpg | Núi lửa Olympus Mons trên sao Hỏa
+  - Mars Valles Marineris EDIT.jpg | Hẻm núi Valles Marineris trên sao Hỏa
+  - ISS-32 American EVA b3 Aki Hoshide.jpg | Phi hành gia Akihiko Hoshide đi bộ ngoài vũ trụ
+  - Tracy Caldwell Dyson in Cupola ISS.jpg | Phi hành gia Tracy Dyson trong mô-đun Cupola
+  - Aldrin Apollo 11.jpg | Phi hành gia Buzz Aldrin trên Mặt Trăng
+  - Soichi 20Noguchi em 20alta.jpg | Phi hành gia Soichi Noguchi vẫy tay
+  - Jessica Meir official portrait in an EMU (B&W).jpg | Phi hành gia Jessica Meir trong bộ đồ vũ trụ
 videos:
   - ERAi7jL3C2I | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - ppJa7mVM4Kg | Bài giảng trên kênh VietJack Tiểu học & THCS.

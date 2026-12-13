@@ -4,6 +4,9 @@ title: Viết bài văn thuyết minh về quy tắc hoặc luật lệ trong tr
 nguon: gemini
 timanh: board game instructions; rules of the game
 images:
+  - Boys playing street football in Egypt.jpg | Trẻ em chơi bóng đá đường phố ở Ai Cập
+  - Girls and boys are playing a game of shooting marbles 2019-02-24.jpg | Trẻ em chơi trò bắn bi
+  - Anna Palm - A game of L'hombre in Brøndum's Hotel - Google Art Project.jpg | Tranh vẽ người chơi bài L'hombre
 videos:
   - dkhC7WJDWsM | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---

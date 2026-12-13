@@ -2,6 +2,14 @@
 id: van-8-2-unit-10
 title: Sách – người bạn đồng hành
 images:
+  - Noto Emoji v2.034 1f4da.svg | Emoji quyển sách của dự án Noto
+  - Three stacked books Pinhead icon.svg | Biểu tượng ba cuốn sách xếp chồng
+  - Twemoji12 1f4da.svg | Emoji quyển sách màu từ dự án Twemoji
+  - Books stack icon.svg | Biểu tượng hình chồng sách xếp lên nhau
+  - Stack of Books for decor.jpg | Chồng sách trang trí có dòng chữ have faith
+  - Coffee Table book stack.jpg | Chồng sách bìa lớn để bàn phòng khách
+  - Library, King Edward's School, Witley, Surrey - September 2025 - 01.jpg | Thư viện Trường King Edward's, Witley, Anh
+  - Witheridge Library, Charterhouse School, Godalming, Surrey - September 2025 - 01.jpg | Thư viện Witheridge, Trường Charterhouse, Anh
 videos:
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-8-tap-hai.4700085484

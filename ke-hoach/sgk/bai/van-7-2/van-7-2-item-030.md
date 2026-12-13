@@ -4,6 +4,13 @@ title: Chiếc đũa thần (trích Tinh vân Tiên Nữ, I. A. E-phơ-rê-mốp
 nguon: gemini
 timanh: futuristic city science fiction; magic wand technology
 images:
+  - Andromeda Galaxy (with h-alpha).jpg | Thiên hà Tiên Nữ chụp với H-alpha
+  - Andromeda Galaxy Hubble M31Mosaic 2025 42208x9870.jpg | Khảm ảnh thiên hà Tiên Nữ từ Hubble
+  - Andromeda galaxy Ssc2005-20a1.jpg | Thiên hà Tiên Nữ qua ảnh Spitzer hồng ngoại
+  - Andromeda Galaxy 2025.png | Thiên hà Tiên Nữ ảnh màu thật
+  - Czechoslovak fairy tales, illustration.jpg | Minh họa truyện cổ Tiệp Khắc
+  - Czechoslovak fairy tales, dragon.jpg | Minh họa truyện cổ có con rồng
+  - Deer, fairy tale, silhouette,.jpg | Hươu trong minh họa truyện cổ tích
 videos:
   - c8Ah00EGLms | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - QkQEX2gTyL4 | Bài giảng trên kênh VietJack Tiểu học & THCS.

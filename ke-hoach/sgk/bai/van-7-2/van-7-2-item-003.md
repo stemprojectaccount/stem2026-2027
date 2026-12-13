@@ -3,6 +3,8 @@ id: van-7-2-item-003
 title: Đẽo cày giữa đường (Ngụ ngôn Việt Nam)
 timanh: wooden plough; carpenter hand tools wood
 images:
+  - A Village Carpenter Making Ploughs - American Colony.jpg | Người thợ mộc làng đang làm cái cày
+  - E. W. Carpenter's Plough Plane - DPLA - 2f4893ae4c713b4ce7b426699b0fa5c6.jpg | Dụng cụ bào cày của thợ mộc
 videos:
   - SbeYkel3y_4 | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - nxJ-H-K2tVM | Bài giảng trên kênh VietJack Tiểu học & THCS.

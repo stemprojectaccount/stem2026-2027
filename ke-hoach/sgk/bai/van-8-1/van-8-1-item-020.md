@@ -4,6 +4,9 @@ title: Thực hành tiếng Việt
 nguon: gemini
 timanh: classical Chinese poetry; Vietnamese poetry recitation
 images:
+  - Thuy Trung Tien Pagoda, Hanoi, Vietnam, 20240204 1400 5792.jpg | Chùa Thủy Trung Tiên, Hà Nội
+  - Seven-story Stone Pagoda at Naksansa 01.jpg | Tháp đá bảy tầng ở chùa Naksansa
+  - 2016 Rangun, Pagoda Sule (22).jpg | Tháp Sule ở Yangon, Myanmar
 videos:
 ---
 ## Mục tiêu

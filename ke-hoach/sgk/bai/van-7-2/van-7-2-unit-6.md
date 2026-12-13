@@ -3,6 +3,9 @@ id: van-7-2-unit-6
 title: Bài học cuộc sống
 timanh: Aesop fables illustration; tortoise and hare
 images:
+  - Fable-Esope-Rackham-08.jpg | Tranh minh họa ngụ ngôn con dê và sói
+  - Fable-Esope-Rackham 04.jpg | Tranh minh họa ngụ ngôn con mèo và gà
+  - Fable-Esope-Rackham 32.jpg | Tranh minh họa ngụ ngôn con chó và thỏ rừng
 videos:
 ---
 ## Mục tiêu

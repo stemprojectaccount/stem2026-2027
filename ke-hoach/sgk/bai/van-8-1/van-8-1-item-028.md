@@ -4,6 +4,9 @@ title: Qua Đèo Ngang (Bà Huyện Thanh Quan)
 nguon: gemini
 timanh: Ba Huyen Thanh Quan poet; Deo Ngang mountain pass
 images:
+  - Phố Bà Huyện Thanh Quan, Hà Nội 001.JPG | Phố Bà Huyện Thanh Quan, Hà Nội
+  - Phố Bà Huyện Thanh Quan, Hà Nội 003.JPG | Phố Bà Huyện Thanh Quan, Hà Nội
+  - Bà huyện thanh quan-phường 7, Quận 3, TPHCM, Việt Nam - panoramio.jpg | Bà Huyện Thanh Quan, Quận 3, TP. Hồ Chí Minh
 videos:
   - 7R2yn-R5Kzo | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---

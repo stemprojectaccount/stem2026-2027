@@ -5,6 +5,9 @@ checked: yes
 nguon: gemini
 timanh: ocean environment; vietnam marine resources
 images:
+  - Coral Outcrop Flynn Reef.jpg | Rạn san hô Flynn Reef, Great Barrier Reef, Úc
+  - Coral reef fish swim above the coral slope.jpg | Cá rạn san hô bơi trên sườn rạn
+  - Coral reef on Dahlak Island (Eritrea), Red Sea.jpg | Rạn san hô ở đảo Dahlak, Eritrea
 videos:
   - ROOUzgbXSvU | Bài giảng cùng bài trên YouTube.
   - CKEZmzTiQ3M | Bài giảng trên kênh VietJack Tiểu học & THCS.

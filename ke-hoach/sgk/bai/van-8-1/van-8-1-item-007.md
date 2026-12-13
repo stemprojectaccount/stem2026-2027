@@ -3,6 +3,9 @@ id: van-8-1-item-007
 title: Ta đi tới (trích, Tố Hữu)
 timanh: Viet Bac mountains Vietnam; palm forest Phu Tho
 images:
+  - To Huu's grave.jpg | Mộ nhà thơ Tố Hữu tại nghĩa trang Mai Dịch
+  - Vườn hoa Tố Hữu, Hải Phòng (49358110322).jpg | Vườn hoa Tố Hữu ở Hải Phòng
+  - Huu Tiep Lake plaque.jpg | Bảng ghi tên Hồ Hữu Tiệp
 videos:
   - Q6Ds8K8kiwM | Giảng hoàn cảnh ra đời và từng hình ảnh trong bài thơ.
   - Vpb-6VZhIjk | Bài giảng trên kênh VietJack Tiểu học & THCS.

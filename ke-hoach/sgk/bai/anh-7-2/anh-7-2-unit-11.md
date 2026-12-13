@@ -4,6 +4,9 @@ title: Travelling in the future
 nguon: gemini
 timanh: future transport; futuristic vehicles
 images:
+  - Electric Car recharging.jpg | Xe điện đang sạc ở Berlin, Đức
+  - Electric charging of Tokyo Gas car 3.jpg | Sạc xe điện của Tokyo Gas
+  - MacConachie electric car.jpg | Xe điện do Donald MacConachie chế tạo
 videos:
   - BtLSJOyLqlQ | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - BDahtRA2DJg | Bài giảng trên kênh VietJack Tiểu học & THCS.

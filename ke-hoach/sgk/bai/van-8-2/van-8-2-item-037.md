@@ -4,6 +4,14 @@ title: Xe đêm (trích, Côn-xtan-tin Pau-xtốp-xki)
 nguon: gemini
 timanh: Pauxtopxki Xe đêm; train night reading literature
 images:
+  - Paustovsky.jpg | Nhà văn Nga Konstantin Paustovsky
+  - Паустовский.jpg | Ảnh chân dung nhà văn Paustovsky
+  - К.Г. Паустовский в Солотче.jpg | Paustovsky trên tàu khổ hẹp ở Solotsha, Nga
+  - Паустовский на Адамовской мельнице.jpg | Paustovsky tại Cối xay Adamovskaya
+  - Museum-Odessa-2.jpg | Bảo tàng Paustovsky ở Odesa, Ukraina
+  - FedEx Ground truck at night I-240 Memphis TN.jpg | Xe tải FedEx chạy đêm ở Memphis, Mỹ
+  - SZ 深圳 Shenzhen 寶安區 BaoAn 同富路 Tongfu Road gas tang truck car parking night June 2024 R12S.jpg | Xe tải đậu đêm trên đường Tongfu, Thâm Quyến
+  - Egyptian Mercedes-Benz 3838 Truck R01.jpg | Xe tải Mercedes-Benz chạy đêm ở Ai Cập
 videos:
   - zAqCo5Re7NA | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - Ea5CYWtnZjk | Bài giảng trên kênh VietJack Tiểu học & THCS.

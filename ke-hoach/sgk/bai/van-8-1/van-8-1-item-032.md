@@ -4,6 +4,9 @@ title: Thực hành tiếng Việt
 nguon: gemini
 timanh: historical map; old documents
 images:
+  - Hanoi Temple of Literature.jpg | Cổng chính Văn Miếu ở Hà Nội
+  - Văn Miếu, Đống Đa, Hà Nội, Vietnam - panoramio.jpg | Văn Miếu ở quận Đống Đa, Hà Nội
+  - Văn Miếu, Đống Đa, Hà Nội, Vietnam - panoramio (7).jpg | Khung cảnh Văn Miếu ở Đống Đa, Hà Nội
 videos:
 ---
 ## Mục tiêu

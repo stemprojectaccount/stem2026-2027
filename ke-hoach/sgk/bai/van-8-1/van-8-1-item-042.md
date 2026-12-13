@@ -4,6 +4,9 @@ title: Chiếu dời đô (Lý Công Uẩn)
 nguon: gemini
 timanh: ancient capital vietnam; imperial citadel hanoi
 images:
+  - Ly Thai To.jpg | Hình ảnh vua Lý Thái Tổ của Việt Nam
+  - Lý Thái Tổ monument.jpg | Tượng đài Lý Thái Tổ ở Hà Nội
+  - Lý Thái Tổ, Hoàn Kiếm, Hà Nội, Vietnam - panoramio.jpg | Lý Thái Tổ, quận Hoàn Kiếm, Hà Nội
 videos:
   - JT5qfGx_INc | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---

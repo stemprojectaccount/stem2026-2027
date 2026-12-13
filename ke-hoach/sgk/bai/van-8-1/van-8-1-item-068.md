@@ -4,6 +4,8 @@ title: Trình bày ý kiến về một vấn đề xã hội (một thói xấu
 nguon: gemini
 timanh: modern social bad habits; people using smartphones
 images:
+  - A STUDENT SPEAKING AT WIKI STUDENT SUMMIT 2024.jpg | Học sinh phát biểu tại Wiki Student Summit 2024
+  - HKU campus at a Student public speaking evening Nov-2012.jpg | Buổi tối phát biểu của sinh viên tại Hồng Kông
 videos:
   - 21nSza2xXto | Bài giảng cùng bài trên YouTube.
   - 51rGWrRA-wE | Bài giảng trên kênh VietJack Tiểu học & THCS.

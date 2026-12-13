@@ -5,6 +5,13 @@ checked: yes
 nguon: gemini
 timanh: excel chart; data visualization
 images:
+  - Pie-chart.jpg | Biểu đồ tròn vẽ bằng OpenOffice Calc
+  - Pie-chart.svg | Ví dụ về biểu đồ tròn
+  - Pie chart of century high school, santa ana california.png | Biểu đồ tròn trường Century ở California
+  - Composition of Milk Pie Chart-mr.svg | Biểu đồ tròn thành phần của sữa
+  - Watertown, NY Population Line chart 1870-2020.svg | Biểu đồ dân số Watertown, New York, Hoa Kỳ
+  - ScientificGraphSpeedVsTime.svg | Biểu đồ đường tốc độ theo thời gian
+  - Line Graph GDP and Year.png | Biểu đồ đường chi tiêu giáo dục Ấn Độ theo năm
 videos:
   - _qeKJcSIN7c | Bài giảng cùng bài trên YouTube.
   - 73_Eu3-P0nw | Bài giảng trên kênh VietJack Tiểu học & THCS.

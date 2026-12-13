@@ -4,6 +4,9 @@ title: Quê hương (Tế Hanh)
 nguon: gemini
 timanh: fisherman boat at sunrise; Vietnamese fishing village
 images:
+  - Vietnam, Fishing boats in Mui Ne harbor.jpg | Thuyền đánh cá ở cảng Mũi Né, Việt Nam
+  - Fishing boats at anchor in Vietnam.jpg | Thuyền đánh cá neo đậu ở Việt Nam
+  - Vietnamese fishing boats, Lang Co beach, Vietnam.jpg | Thuyền đánh cá trên bãi biển Lăng Cô
 videos:
   - h9k3QuXSOgQ | Bài giảng cùng bài trên YouTube.
   - Fe1tvyAYRm0 | Bài giảng trên kênh VietJack Tiểu học & THCS.

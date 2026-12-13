@@ -2,6 +2,9 @@
 id: van-7-1-item-069
 title: Trình bày ý kiến về vấn đề văn hoá truyền thống trong xã hội hiện đại
 images:
+  - Thi hát Tết Trung Thu.jpg | Thi hát Tết Trung Thu ở New Zealand
+  - Tet trung thu Yen Loc 2015.jpg | Tết Trung Thu 2015 tại xã Yên Lộc
+  - Cham women with traditional costume, Vietnam.jpg | Phụ nữ Chăm mặc trang phục truyền thống
 videos:
   - bpwhqPIAgl8 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:

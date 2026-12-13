@@ -2,6 +2,8 @@
 id: van-8-1-item-046
 title: Lễ xướng danh khoa Đinh Dậu (Trần Tế Xương)
 images:
+  - Ngôi nhà của Trần Tế Xương 2.JPG | Nhà của Trần Tế Xương ở Nam Định
+  - Mộ Trần Tế Xương.JPG | Mộ Trần Tế Xương ở Nam Định
 videos:
   - GQgaXqKgdD4 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:

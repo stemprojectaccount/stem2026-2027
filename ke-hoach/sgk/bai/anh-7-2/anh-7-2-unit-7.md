@@ -4,6 +4,9 @@ title: Traffic
 nguon: gemini
 timanh: traffic safety; road signs
 images:
+  - Traffic lights at Manchester St, Christchurch, New Zealand 04.jpg | Đèn giao thông ở Christchurch, New Zealand
+  - Flashing yellow traffic light 3086.jpg | Đèn vàng nhấp nháy chạy bằng năng lượng mặt trời
+  - Traffic lights in Turin 2021.jpg | Đèn giao thông ở Turin, Ý
 videos:
   - 9whDCfvHTW0 | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - FyLQFV55idk | Bài giảng trên kênh VietJack Tiểu học & THCS.

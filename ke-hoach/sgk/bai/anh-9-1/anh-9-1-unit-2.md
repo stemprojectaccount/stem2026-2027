@@ -3,6 +3,14 @@ id: anh-9-1-unit-2
 title: City life
 timanh: Ho Chi Minh City traffic; Hanoi metro train
 images:
+  - Skyscraper Los Angeles Downtown 2013.jpg | Nhà chọc trời ở trung tâm Los Angeles, Mỹ
+  - Hong Kong skyscrapers in a night of typhoon.jpg | Nhà cao tầng Hồng Kông trong đêm bão
+  - Victoria Harbour skyscrapers.jpg | Nhà cao tầng bên cảng Victoria, Hồng Kông
+  - Bangkok Night Wikimedia Commons.jpg | Thành phố Bangkok về đêm, Thái Lan
+  - ArtScience Museum, Marina Bay Sands, Singapore.jpg | Bảo tàng ArtScience ở Marina Bay, Singapore
+  - Fishmonger smiling, Maracaibo street market, Venezuela.jpg | Người bán cá cười tại chợ Maracaibo, Venezuela
+  - Municipal Market of São Paulo city.jpg | Người bán rau trong chợ São Paulo, Brazil
+  - Spices of Saúde flea market, São Paulo, Brazil.jpg | Gia vị bày bán ở chợ trời São Paulo, Brazil
 videos:
   - XDh0PKq-CuQ | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - Szm5IJsBENU | Bài giảng trên kênh VietJack Tiểu học & THCS.

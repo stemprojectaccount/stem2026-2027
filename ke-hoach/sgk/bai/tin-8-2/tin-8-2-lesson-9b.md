@@ -3,6 +3,11 @@ id: tin-8-2-lesson-9b
 title: Thay đổi khung hình, kích thước ảnh
 timanh: image cropping; aspect ratio comparison
 images:
+  - Image cropping 133x1.jpg | Cắt ảnh theo tỉ lệ 1.33:1
+  - Image cropping 185x1.jpg | Cắt ảnh theo tỉ lệ 1.85:1
+  - Image cropping aspect ratios.jpg | Các tỉ lệ khung hình khi cắt ảnh
+  - Image cropping 155x1.jpg | Cắt ảnh theo tỉ lệ 1.55:1
+  - Cropped card.jpg | Danh thiếp có dấu cắt trước khi cắt
 videos:
   - dF1htqrABDk | Bài giảng làm mẫu thao tác cắt ảnh, xoay ảnh và đổi kích thước ảnh.
   - EMKBm6wHBBk | Bài giảng trên kênh VietJack Tiểu học & THCS.

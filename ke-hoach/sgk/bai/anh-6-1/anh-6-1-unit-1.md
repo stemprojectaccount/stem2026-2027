@@ -3,6 +3,9 @@ id: anh-6-1-unit-1
 title: My new school
 timanh: Vietnamese school students; drawing compass
 images:
+  - A high school classroom in North Carolina 04.jpg | Lớp học trung học ở North Carolina, Mỹ
+  - A public school, high school classroom in the United States 01.jpg | Lớp học trung học công lập ở Hoa Kỳ
+  - Students in a high school classroom in North Carolina 02.jpg | Học sinh trong lớp học ở North Carolina, Mỹ
 videos:
   - KTSP-_gxlTU | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - xAFqh5Yku-Y | Bài giảng trên kênh VietJack Tiểu học & THCS.

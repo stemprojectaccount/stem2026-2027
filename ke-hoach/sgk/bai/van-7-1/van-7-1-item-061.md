@@ -4,6 +4,9 @@ title: Tháng Giêng, mơ về trăng non rét ngọt (trích, Vũ Bằng)
 nguon: gemini
 timanh: northern vietnam spring landscape; traditional vietnamese family preparing for tet
 images:
+  - Under the peach blossom tree of Yên Hòa Parkview City 25-02-2026 E1.jpg | Dưới cây hoa đào ở Yên Hòa Parkview City
+  - Morning with the peach blossom tree of YHPV 26-02-2026 E1.jpg | Buổi sáng bên cây hoa đào Yên Hòa
+  - Last peach blossom branches of the Spring at YHPV 01-03-2026.jpg | Cành hoa đào cuối mùa xuân
 videos:
   - 5WjbB1JJd70 | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - tn1JV-dWk4A | Bài giảng trên kênh VietJack Tiểu học & THCS.

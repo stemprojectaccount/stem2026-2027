@@ -3,6 +3,9 @@ id: anh-8-1-unit-5
 title: Our customs and traditions
 timanh: ancestor altar Vietnam; banh chung Tet
 images:
+  - Vietnamese Ancestors Altar.jpg | Bàn thờ tổ tiên của một gia đình Việt Nam
+  - Ancestors Altar or Gods Altar in Tet, North Vietnam.jpg | Bàn thờ tổ tiên ngày Tết ở miền Bắc Việt Nam
+  - In-house ancestor worship altar placed against a wall, Ecopark (2018).jpg | Bàn thờ tổ tiên đặt sát tường trong nhà
 videos:
   - Oy6RTostRpw | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - mYwZ9jE-hHM | Bài giảng trên kênh VietJack Tiểu học & THCS.

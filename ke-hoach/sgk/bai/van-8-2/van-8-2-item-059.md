@@ -4,6 +4,11 @@ title: “Dấu chân sinh thái” của mỗi người và thông điệp từ
 nguon: gemini
 timanh: ecological footprint Earth; saving nature environment
 images:
+  - World map of countries by ecological footprint.svg | Bản đồ thế giới theo dấu chân sinh thái các nước
+  - Ecological Footprint per person and HDI of countries by world regions (2014).jpg | Dấu chân sinh thái mỗi người và chỉ số phát triển
+  - Ecological footprint.png | Các nước sống trong giới hạn sinh thái hay vượt quá
+  - Ecological footprint 2018.png | Dấu chân sinh thái trung bình mỗi người năm 2018
+  - Earth From the Perspective of Artemis II.jpg | Trái Đất nhìn từ tàu Artemis II của NASA
 videos:
 ---
 ## Mục tiêu

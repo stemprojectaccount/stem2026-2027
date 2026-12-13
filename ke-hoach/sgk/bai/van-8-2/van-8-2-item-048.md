@@ -4,6 +4,14 @@ title: Thực hành tiếng Việt
 nguon: gemini
 timanh: vietnamese delta flood; environmental warning science
 images:
+  - Floating Market - Can Tho - Vietnam.JPG | Chợ nổi Cần Thơ, Việt Nam, tháng 7/2009
+  - Can Tho, Vietnam, Floating Market, Sale.jpg | Chợ nổi Cần Thơ, cảnh buôn bán sáng sớm
+  - Can Tho, Vietnam, Floating market, Early morning.jpg | Chợ nổi Cần Thơ vào sáng sớm
+  - Can Tho, Vietnam, Floating Market, Boats.jpg | Thuyền bè trên chợ nổi Cần Thơ
+  - Can Tho, Vietnam, Floating Market, Woman.jpg | Người phụ nữ bán hàng ở chợ nổi Cần Thơ
+  - Outlook of stilt house in Khe Ran village, Con Cuong, Nghe An, Vietnam①.jpg | Nhà sàn ở bản Khe Rạn, Con Cuông, Nghệ An
+  - Stilt house, Black Thai - Vietnam Museum of Ethnology - Hanoi, Vietnam - DSC02781.JPG | Nhà sàn người Thái Đen, Bảo tàng Dân tộc học Hà Nội
+  - Stilt house at Vietnam Museum of Ethnology 2009.jpg | Nhà sàn trong Bảo tàng Dân tộc học Việt Nam
 videos:
 ---
 ## Mục tiêu

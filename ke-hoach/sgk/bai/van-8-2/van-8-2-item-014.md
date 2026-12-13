@@ -4,6 +4,9 @@ title: Chiếc lá cuối cùng (O. Hen-ry)
 nguon: gemini
 timanh: last leaf O. Henry illustration; autumn ivy vine window
 images:
+  - William Sydney Porter by doubleday.jpg | Chân dung William Sydney Porter
+  - William Sydney Porter, 1910.jpg | Chân dung William Sydney Porter năm 1910
+  - O. Henry in 1886.jpg | O. Henry chụp năm 1886
 videos:
 ---
 ## Mục tiêu

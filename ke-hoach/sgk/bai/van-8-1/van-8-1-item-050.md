@@ -2,6 +2,9 @@
 id: van-8-1-item-050
 title: Một số giọng điệu của tiếng cười trong thơ trào phúng (Trần Thị Hoa Lê)
 images:
+  - Caricature of Berlioz, from La Caricature Provisoire, no. 1 MET DP818604.jpg | Tranh biếm họa về Berlioz, tạp chí La Caricature
+  - Caricature of Cleon Francis Throckmorton (1897–1965).png | Tranh biếm họa Cleon Francis Throckmorton
+  - Oscar Wilde Caricature by Max Beerbohm.jpg | Tranh biếm họa Oscar Wilde của Max Beerbohm
 videos:
   - 9_iNdVVsRk4 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:

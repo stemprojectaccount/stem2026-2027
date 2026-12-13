@@ -4,6 +4,9 @@ title: Viết bài văn nghị luận về một vấn đề đời sống (con 
 nguon: gemini
 timanh: community responsibility essay; students volunteering community
 images:
+  - Tree planter planting trees in British Columbia, Canada.jpg | Người trồng cây ở British Columbia, Canada
+  - Tree planting kaduna.jpg | Trồng cây tại Đại học bang Kaduna
+  - ESTEEMHUB TREE PLANTING.jpg | Trồng cây giúp bảo vệ đa dạng sinh học
 videos:
   - Cy3bU4DJJLY | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - r7koGiGzM-0 | Bài giảng trên kênh VietJack Tiểu học & THCS.

@@ -2,6 +2,9 @@
 id: van-8-1-item-039
 title: Thảo luận về một vấn đề trong đời sống phù hợp với lứa tuổi (ý thức trách nhiệm với cộng đồng của học sinh)
 images:
+  - Japanese students girls discussion group.jpg | Nữ sinh Nhật Bản thảo luận trong lớp
+  - Teacher and Students of Baozhong Junior High School 20191213.jpg | Thầy cô và học sinh trường Baozhong
+  - Discusing students CTU.jpg | Sinh viên Đại học Kỹ thuật Séc, Praha
 videos:
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-8-tap-mot.4700073646

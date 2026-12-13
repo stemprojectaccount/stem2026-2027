@@ -5,6 +5,15 @@ checked: yes
 nguon: gemini
 timanh: tourism vietnam; travel destinations
 images:
+  - View west along Duomo roof, Milan.jpg | Mái nhà thờ Duomo ở Milan, Ý
+  - VaticanMuseumStaircase.jpg | Cầu thang trong Bảo tàng Vatican
+  - Paris 06 Eiffelturm 4828.jpg | Tháp Eiffel ở Paris, Pháp
+  - Turistid Tallinna vanalinnas. 2016. aasta juuni..jpg | Du khách ở phố cổ Tallinn, Estonia
+  - Hội An, Ancient Town, 2020-01 CN-06.jpg | Nhà cổ ở phố cổ Hội An
+  - Hội An, Museum of Trade Ceramics, 2020-01 CN-02.jpg | Bảo tàng gốm mậu dịch ở Hội An
+  - Hội An 2024 - Fujian Assembly Hall (Hội quán Phúc Kiến , 會安福建會館) - img 01.jpg | Hội quán Phúc Kiến ở Hội An
+  - 2024 Hội An - Hội Quán Ngũ Bang (Trung Tâm Hoa Văn Lễ Nghĩa) - img 01.jpg | Hội quán Ngũ Bang ở Hội An
+  - Hoi An in Vietnam.jpg | Thành phố Hội An, Việt Nam
 videos:
   - etANyN6aO3g | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---

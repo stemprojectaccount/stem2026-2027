@@ -3,6 +3,15 @@ id: anh-8-2-unit-11
 title: Science and technology
 timanh: fingerprint scanner device; educational robot classroom
 images:
+  - Toyota Robot at Toyota Kaikan.jpg | Robot tại Toyota Kaikan
+  - Curiosity - Robot Geologist and Chemist in One!.jpg | Robot Curiosity của phòng thí nghiệm NASA
+  - Set of Robot Images.png | Bộ sưu tập hình ảnh robot
+  - Robot Bug.jpg | Nguyên mẫu robot bọ do NASA nghiên cứu năm 1992
+  - Rocket robot bottom.png | Robot tên lửa nhìn từ phía dưới
+  - VEX Robotics Competition Robot with Cap.jpg | Robot thi đấu VEX do học sinh chế tạo
+  - Barbara McClintock (1902-1992) shown in her laboratory in 1947.jpg | Nhà khoa học Barbara McClintock trong phòng thí nghiệm
+  - M Faraday Lab H Moore.jpg | Michael Faraday trong phòng thí nghiệm
+  - Biochemistry laboratory MPI-CBG-panorama.JPG | Phòng thí nghiệm sinh hóa hiện đại
 videos:
   - aetdTpJ-DDQ | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - qDjhT1dD6Lg | Bài giảng trên kênh VietJack Tiểu học & THCS.

@@ -4,6 +4,9 @@ title: Phát triển tổng hợp kinh tế và bảo vệ tài nguyên, môi tr
 nguon: gemini
 timanh: ocean shipping cargo; modern fishing boat
 images:
+  - Oil platform P-51 (Brazil).jpg | Giàn khoan P-51 của Brazil
+  - 00 3783 Oil and gas platform in Norway.jpg | Giàn khoan dầu khí ở Na Uy
+  - Tender and offshore oil rig platform, Louisiana.jpg | Giàn khoan ngoài khơi bang Louisiana, Mỹ
 videos:
   - KpiAcFzvwDg | Bài giảng cùng bài trên YouTube.
   - XNsaNtG1cSU | Bài giảng trên kênh VietJack Tiểu học & THCS.

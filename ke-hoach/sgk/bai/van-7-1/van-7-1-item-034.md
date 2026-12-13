@@ -4,6 +4,9 @@ title: Người thầy đầu tiên (trích, Trin-ghi-dơ Ai-tơ-ma-tốp)
 nguon: gemini
 timanh: teacher portrait classroom; Kyrgyzstan village landscape
 images:
+  - Populus angustifolia CO.jpg | Cây dương lá hẹp mọc ở Crestone, Mỹ
+  - 2020 year. Herbarium. Populus. img-028.jpg | Mẫu lá dương trong bộ sưu tập thực vật
+  - Zwarte populier (Populus nigra), 06-02-2026. (d.j.b.).jpg 04.jpg | Chồi cây dương đen (Populus nigra) vào tháng Hai
 videos:
   - iFajIMVVLMo | Bài giảng cùng bài trên YouTube.
   - Ngsc8MEc0Rc | Bài giảng trên kênh VietJack Tiểu học & THCS.

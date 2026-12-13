@@ -2,6 +2,9 @@
 id: van-7-1-item-018
 title: Thực hành tiếng Việt
 images:
+  - Young person reads poetry book (Unsplash).jpg | Người trẻ đọc sách thơ.
+  - Contemporary Filipino Poetry Book Exhibit.jpg | Triển lãm sách thơ đương đại Philippines.
+  - Robert Burns Poetry book. 1825.jpg | Trang tiêu đề sách thơ Robert Burns, 1825.
 videos:
 ---
 ## Mục tiêu

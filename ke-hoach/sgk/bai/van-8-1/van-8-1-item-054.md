@@ -4,6 +4,9 @@ title: Trình bày ý kiến về một vấn đề xã hội (ý nghĩa của t
 nguon: gemini
 timanh: laughter happiness; people laughing together
 images:
+  - 35. Ulica - Agro the Clown - ImproLocura - 20220710 1510 8248.jpg | Chú hề Agro trong show ImproLocura
+  - Bhutanese clown, Paro.jpg | Chú hề ở Paro, Bhutan
+  - Clowns in Tunis 2.jpg | Các chú hề biểu diễn ở Tunis
 videos:
   - 21nSza2xXto | Bài giảng cùng bài trên YouTube.
   - 51rGWrRA-wE | Bài giảng trên kênh VietJack Tiểu học & THCS.

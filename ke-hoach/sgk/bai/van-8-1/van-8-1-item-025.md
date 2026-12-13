@@ -4,6 +4,9 @@ title: Trình bày ý kiến về một vấn đề xã hội (một sản phẩ
 nguon: gemini
 timanh: traditional product vietnam; cultural heritage discussion
 images:
+  - Áo dài bé trai thiết kế Nhiên Kids.jpg | Áo dài dành cho bé trai
+  - Áo dài hoa phượng - Phát Trương - 51231007393 (extend cropped).jpg | Cô gái mặc áo dài, cầm hoa phượng
+  - Áo dài trắng 2015-01-26.jpg | Cô gái mặc áo dài trắng
 videos:
   - 21nSza2xXto | Bài giảng cùng bài trên YouTube.
   - 51rGWrRA-wE | Bài giảng trên kênh VietJack Tiểu học & THCS.

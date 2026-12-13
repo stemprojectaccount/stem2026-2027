@@ -3,6 +3,9 @@ id: anh-6-2-unit-8
 title: Sports and games
 timanh: badminton racket; swimming goggles
 images:
+  - Spanish national football team before the friendly match against France in Bordeaux, 1922.jpg | Đội tuyển Tây Ban Nha trước trận giao hữu
+  - Sarn v Bronington football match (1529912).jpg | Trận bóng đá Sarn gặp Bronington
+  - Shrewsbury Schoolboys v Stafford football match (1463473).jpg | Trận bóng đá học sinh Shrewsbury gặp Stafford
 videos:
   - QNQW2Y1F6Rg | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - I9k1VJPuJL8 | Bài giảng trên kênh VietJack Tiểu học & THCS.

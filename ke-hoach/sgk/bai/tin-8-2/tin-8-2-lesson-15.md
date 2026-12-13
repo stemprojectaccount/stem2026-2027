@@ -3,6 +3,8 @@ id: tin-8-2-lesson-15
 title: Gỡ lỗi
 timanh: software debugging; first computer bug moth
 images:
+  - Programmer writing code with Unit Tests.jpg | Lập trình viên viết mã kiểm thử đơn vị
+  - Informatics General programmer at terminal.jpg | Lập trình viên làm việc bên màn hình máy tính
 videos:
   - PGTrlKYg11k | Bài giảng chạy thử chương trình có lỗi, tìm nguyên nhân rồi sửa từng bước.
   - Wueh926qAuI | Bài giảng trên kênh VietJack Tiểu học & THCS.

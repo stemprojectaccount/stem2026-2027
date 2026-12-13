@@ -4,6 +4,9 @@ title: Gò Me (trích, Hoàng Tố Nguyên)
 nguon: gemini
 timanh: green rice fields in Vietnam; peaceful countryside river Vietnam
 images:
+  - Mekong delta.jpg | Đồng bằng sông Cửu Long, Việt Nam.
+  - Mekong Delta Ham Luong River.jpg | Sông Hàm Luông ở đồng bằng sông Mê Kông.
+  - Vietnam, Phong Dien, Mekong Delta, River.jpg | Sông ở Phong Điền, Cần Thơ, Việt Nam.
 videos:
   - K2jMPKzrCXg | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - S6ADQT9AtNg | Bài giảng trên kênh VietJack Tiểu học & THCS.

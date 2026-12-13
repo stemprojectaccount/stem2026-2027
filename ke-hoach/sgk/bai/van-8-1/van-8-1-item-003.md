@@ -3,6 +3,8 @@ id: van-8-1-item-003
 title: Lá cờ thêu sáu chữ vàng (trích, Nguyễn Huy Tưởng)
 timanh: orange fruit; Tran dynasty dragon
 images:
+  - Đường Nguyễn Huy Tưởng, Hà Nội 002.JPG | Đường Nguyễn Huy Tưởng ở Hà Nội
+  - Đường Nguyễn Huy Tưởng, Hà Nội 001.JPG | Đường Nguyễn Huy Tưởng ở Hà Nội
 videos:
   - JYFUiOXtT_Y | Giảng từng phần đoạn trích và nhân vật Trần Quốc Toản.
   - __DTF2MkoKY | Bài giảng trên kênh VietJack Tiểu học & THCS.

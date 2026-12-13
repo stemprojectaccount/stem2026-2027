@@ -3,6 +3,14 @@ id: anh-8-2-unit-10
 title: Communication in the future
 timanh: video conference call; homing pigeon message
 images:
+  - FEMA - 31483 - Video teleconference at FEMA headquarters.jpg | Hội nghị truyền hình tại trụ sở FEMA
+  - Smartphone display screen.jpg | Màn hình điện thoại thông minh
+  - Smartphone ownership in 2013.jpg | Tỷ lệ sở hữu điện thoại thông minh năm 2013
+  - Smartphone di varie marche.png | Điện thoại thông minh nhiều hãng khác nhau
+  - Smartphone Use.jpg | Sử dụng điện thoại thông minh
+  - Beware of smartphone zombies.svg | Cảnh báo về việc lạm dụng điện thoại
+  - Smartphone use at railway station.jpg | Mọi người dùng điện thoại tại ga tàu
+  - 5 different Smartphones.jpg | Năm mẫu điện thoại thông minh khác nhau
 videos:
   - aDhw8LDzRnk | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - t1HnceEoOlw | Bài giảng trên kênh VietJack Tiểu học & THCS.

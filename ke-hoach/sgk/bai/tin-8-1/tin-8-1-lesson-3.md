@@ -4,6 +4,14 @@ title: Thực hành: Khai thác thông tin số
 nguon: gemini
 timanh: digital information search; online search skills
 images:
+  - Search Engine Results Page (SERP) Graphic Illustration.png | Trang kết quả tìm kiếm (SERP)
+  - Search-engine-diagram-en.svg | Sơ đồ khái niệm công cụ tìm kiếm
+  - You(search engine).jpg | Trang chủ công cụ tìm kiếm
+  - Homepage of Go! (Search Engine).png | Trang chủ công cụ tìm kiếm Go!
+  - Web Browser, Search Engine Page, Gear Cogwheel.png | Trình duyệt web và trang tìm kiếm
+  - Pros and cons of Search Engines, Knowledge Graphs and Large Language Modells, 2025.png | Bảng so sánh tìm kiếm, đồ thị tri thức và AI
+  - Navigateur Sepia 03-2021.png | Giao diện tìm kiếm Sepia bằng tiếng Pháp
+  - World Digital Library - Launch.png | Thư viện số thế giới ngày ra mắt
 videos:
   - 0wLKpnhX4_o | Bài giảng cùng bài trên YouTube.
   - 4KEJHyBoAAA | Bài giảng trên kênh VietJack Tiểu học & THCS.

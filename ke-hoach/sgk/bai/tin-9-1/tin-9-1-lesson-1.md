@@ -3,6 +3,9 @@ id: tin-9-1-lesson-1
 title: Thế giới kĩ thuật số
 timanh: microcontroller chip; barcode scanner supermarket
 images:
+  - Smartphone display screen.jpg | Màn hình điện thoại thông minh hiển thị giờ
+  - Smartphone ownership in 2013.jpg | Tỉ lệ sở hữu điện thoại thông minh năm 2013
+  - Smartphone Use.jpg | Người dùng điện thoại thông minh
 videos:
   - VfcJPAmpAUY | Bài giảng cho nhiều ví dụ về thiết bị có bộ xử lí và ứng dụng của máy tính.
   - ndUIdswVNP8 | Bài giảng trên kênh VietJack THPT Official.

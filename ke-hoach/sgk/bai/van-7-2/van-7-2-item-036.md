@@ -2,6 +2,12 @@
 id: van-7-2-item-036
 title: Hãy cầm lấy và đọc (Huỳnh Như Phương)
 images:
+  - Mungar State School library, 2023.jpg | Thư viện Trường Mungar, năm 2023
+  - Library, Patricks Road State School, 2025.jpg | Thư viện Trường Patricks Road, năm 2025
+  - Saint Edward's School Library (2023).jpg | Thư viện Trường Saint Edward, Florida
+  - Close-up of child reading a book.jpg | Trẻ em đọc sách, ảnh cận cảnh
+  - Child reading book.jpg | Trẻ em đang đọc sách
+  - Sweet moment between a child and adult while reading a book.jpg | Bé và người lớn cùng đọc sách
 videos:
   - R5bFgVFI5J4 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:

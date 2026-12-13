@@ -5,6 +5,9 @@ checked: yes
 nguon: gemini
 timanh: Africa population map; crowded African market
 images:
+  - Uhuru Park in Nairobi, Kenya, during sunset.jpg | Công viên Uhuru ở Nairobi, Kenya lúc hoàng hôn
+  - Nairobi, Kenya.JPG | Ảnh phi hành gia chụp Nairobi, Kenya
+  - Aéroport Nairobi Kenya.jpg | Sân bay Nairobi, Kenya
 videos:
   - 69bEiU_hA_w | Bài giảng cùng bài trên YouTube.
   - tO6lvyBqNsU | Bài giảng trên kênh VietJack Tiểu học & THCS.

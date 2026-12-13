@@ -2,6 +2,14 @@
 id: van-8-2-item-067
 title: Kết nối cộng đồng người đọc
 images:
+  - Left Book Club logo.png | Logo Câu lạc bộ Left Book Club, 1936–1948
+  - Left Book Club editions.jpg | Hai cuốn sách trong bộ Left Book Club
+  - Tallulah Book Club Building 01.jpg | Tòa nhà Câu lạc bộ sách Tallulah, ảnh số 1
+  - Tallulah Book Club Building 05.jpg | Tòa nhà Câu lạc bộ sách Tallulah, ảnh số 5
+  - Bookshelves of Oya Soichi Library 1 20231021.jpg | Kệ sách Thư viện Oya Soichi, Nhật Bản
+  - Minamiuonuma City Library bookshelves ac (3).jpg | Kệ sách Thư viện thành phố Minamiuonuma, Nhật Bản
+  - Chita City Central Library bookshelves ac (4).jpg | Kệ sách Thư viện Trung tâm thành phố Chita, Nhật Bản
+  - Nonoichi City Library bookshelves ac (7).jpg | Kệ sách Thư viện thành phố Nonoichi, Nhật Bản
 videos:
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-8-tap-hai.4700085484

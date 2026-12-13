@@ -2,6 +2,9 @@
 id: van-8-2-item-009
 title: Viết bài văn phân tích một tác phẩm (truyện)
 images:
+  - Students writing in class.jpg | Học sinh viết bài trong lớp
+  - Students writing notes in class.jpg | Học sinh ghi chép trong lớp
+  - Smiling Student Working on Assignments at Desk.jpg | Học sinh làm bài tập bên bàn học
 videos:
 ---
 ## Mục tiêu

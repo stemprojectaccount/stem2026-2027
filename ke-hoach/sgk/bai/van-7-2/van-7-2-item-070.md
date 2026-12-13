@@ -4,6 +4,9 @@ title: Về đích: Ngày hội với sách
 nguon: gemini
 timanh: book festival; students book display
 images:
+  - Pragati Maidan Book Fair 2.jpg | Hội sách Pragati Maidan, Ấn Độ
+  - Slate School Students at 38th Hyderabad Book Fair 5.jpg | Học sinh tại hội sách Hyderabad lần thứ 38
+  - Mircea Cărtărescu Göteborg Book Fair 2019 01.jpg | Nhà văn Mircea Cărtărescu tại hội sách Göteborg
 videos:
   - cSH0572CQsE | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---

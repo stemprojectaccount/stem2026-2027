@@ -4,6 +4,9 @@ title: Từ ý tưởng đến sản phẩm
 nguon: gemini
 timanh: book fair exhibition; creative product display
 images:
+  - MA I314610 TePapa Poster-Making-Electrical full.jpg | Áp phích quảng bá chế tạo máy điện
+  - Poster making at intern workshop (54025916368).jpg | Thực tập sinh làm áp phích trong xưởng
+  - Students making posters in Arlington State College Student Government Office (10004201).jpg | Sinh viên làm áp phích tại văn phòng hội sinh viên
 videos:
   - kTHqBfoAo88 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---

@@ -4,6 +4,11 @@ title: Sử dụng bảng tính giải quyết bài toán thực tế
 nguon: gemini
 timanh: spreadsheet data; computer screen finance
 images:
+  - Supermarket in recife, pernambuco, Brazil.jpg | Siêu thị ở Recife, Pernambuco, Brazil
+  - Supermarket, Ferney-Voltaire (EB190326).jpg | Siêu thị Grand Frais ở Ferney-Voltaire, Pháp
+  - Fredmeyer edit 1.jpg | Siêu thị Fred Meyer trên đường Lombard
+  - Plus Supermarket in Bulgaria.png | Siêu thị Plus mới khai trương ở Bulgaria
+  - Supermarket na Rua Santo Cristo, Rio de Janeiro.jpg | Siêu thị ở Rio de Janeiro, Brazil
 videos:
   - YJsXsjwXk-E | Bài giảng cùng bài trên YouTube.
   - zuDFzgvpTVU | Bài giảng trên kênh VietJack Tiểu học & THCS.

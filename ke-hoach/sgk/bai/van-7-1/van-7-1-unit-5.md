@@ -3,6 +3,9 @@ id: van-7-1-unit-5
 title: Màu sắc trăm miền
 checked: yes
 images:
+  - Trung thu in 2014.jpg | Ảnh Tết Trung thu năm 2014.
+  - Đèn lồng thỏ Trung Thu khổng lồ Times City.jpg | Đèn lồng thỏ khổng lồ tại Times City.
+  - Cỗ trung thu.JPG | Phá cỗ trung thu trong gia đình ở Hà Nội.
 videos:
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-7-tap-mot.4699959987

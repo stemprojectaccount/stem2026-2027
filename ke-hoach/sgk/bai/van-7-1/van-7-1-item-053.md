@@ -4,6 +4,9 @@ title: Viết bài văn biểu cảm về con người hoặc sự việc
 nguon: gemini
 timanh: vietnamese children writing; student writing essay
 images:
+  - Terraced paddy fields, Vietnam.jpg | Ruộng bậc thang ở Việt Nam.
+  - Terraced fields Sa Pa 6.jpg | Ruộng bậc thang ở Sa Pa, Việt Nam.
+  - Terraced paddy fields, Ha Giang, Vietnam.jpg | Ruộng bậc thang ở Hà Giang, Việt Nam.
 videos:
   - dznAly9L_-g | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - Y67eA71d-IY | Bài giảng trên kênh VietJack Tiểu học & THCS.

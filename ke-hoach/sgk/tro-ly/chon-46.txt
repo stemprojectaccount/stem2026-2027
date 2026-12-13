@@ -1,0 +1,356 @@
+## tin-9-1-lesson-2 | Tin học 9 | Thông tin trong giải quyết vấn đề
+Search Engine Results Page (SERP) Graphic Illustration.png :: SERP stands for Search Engine Results Page and it refers to the result
+Search-engine-diagram-en.svg :: Diagram of the search engine concept (en)
+You(search engine).jpg :: You search site. Main page
+Homepage of Go! (Search Engine).png :: The Homepage of Go! (Search Engine)
+Web Browser, Search Engine Page, Gear Cogwheel.png :: Penjelajah, peramban, penelusur web menampilkan mesin pencari dan roda
+Pros and cons of Search Engines, Knowledge Graphs and Large Language Modells, 2025.png :: Table 1 from https://arxiv.org/abs/2501.06699v1 comparing Search Engin
+3D models search techniques.png :: 3D search engine techniques
+
+## tin-9-1-lesson-3 | Tin học 9 | Thực hành: Đánh giá chất lượng thông tin
+Navigateur web nintendo 3ds.png :: Photo of the Nintendo 3DS web browser on the Wikipedia home page.
+Joana Chicau live coding browser Javascript.png :: screenshot of Joana Chicau performing live coded visuals on web consol
+Joana Chicau - Tango - live coding browser Javascript.png :: screenshot of Joana Chicau performing live coded visuals on web consol
+StatCounter Web browsers 2018.png :: Nabigatzaileen erabilpenari buruzko estatistikak, 2018.
+Joana Chicau - Act 2 - live coding browser Javascript.png :: screenshot of Joana Chicau performing live coded visuals on web consol
+StatCounter-browser-ww-monthly-map.svg :: Map of worldwide browser market share
+AUSKey Browser.png :: The AUSKey browser on 03 March 2020
+
+## tin-9-1-lesson-4 | Tin học 9 | Một số vấn đề pháp lí về sử dụng dịch vụ Internet
+MontreGousset001.jpg :: Pocket watch, savonette-type.
+Copyright-tan.png :: Personified version of Copyright. She wears a white silk blouse with a
+Copyright consent -- the 2-stage process.png :: A chart of the process for obtaining a copyright owner’s consent to li
+All rights reserved.jpg :: Image of DVD disc from Paramount Pictures . Reads: "Photo of DVD: All 
+Copyright Reform Now (FN03).jpg :: This image and its elements are released into the public domain for us
+OS-ADM Workflow B Fig 14 Copyright clearance and personal data processing consent.svg :: Workflow: Copyright clearance and personal data processing consent. Fr
+Copyright infringement diagram.svg :: Diagram comparing theft versus copyright infringement, using a CD.
+
+## tin-9-1-lesson-5 | Tin học 9 | Tìm hiểu phần mềm mô phỏng
+PhET sample simulation.png :: Screenshot of PhET software. Example experiment called states of matte
+PhET Colorado Diffusion Simulation.png :: Screenshot of the diffusion simulation on PhET.
+PhET Circuit Construction Kit screenshot.jpg :: A screenshot of the Circuit Construction Kit: DC activity in PhET Inte
+PhET interactive logo.svg :: The logo of PhET Interactive Simulations – non-profit open educational
+Waste block turbine and generator in Iru Thermal Power Plant.jpg :: This is the turbine hall of the Iru Thermal Power Plant in Estonia. Th
+Radioisotope thermoelectric generator plutonium pellet.jpg :: This is an image of a glowing red hot pellet of plutonium-238 dioxide 
+Airborne wind generator-mk.svg :: Helium or hydrogen inflated airborne wind generator (Macedonian labels
+
+## tin-9-1-lesson-6 | Tin học 9 | Thực hành: Khai thác phần mềm mô phỏng
+Muller Van de Graaff generator demonstration.jpg :: Richard A. Muller demonstrates a Van de Graaff generator during class.
+Round Hill van de Graaff generator 1.png :: Electrical streamers emanate from the demonstration Van de Graaff gene
+Generator View.jpg :: Tonegenreator components
+Conrad Schnitzler, Generator (1989).jpg :: Gen Ken Montgomery, Conrad Schnitzler and David Prescott at Generator 
+Hostel Generator am S-Bahnhof Landsberger Allee (2010).jpg :: Hostel "Generator" next to Berlin S-Bahn station "Landsberger Allee" .
+Van der Graaf Generator @ Bluesfest.jpg :: Hugh Banton live on stage with Van Der Graaf Generator, 2009, Ottawa, 
+Character generator scheme.svg :: A simple character generator, see Text mode on Wikipedia . Both scan l
+
+## tin-9-1-lesson-7 | Tin học 9 | Trình bày thông tin trong trao đổi và hợp tác
+Microsoft Office PowerPoint (2000–03).svg :: The Microsoft Office 2000 and Microsoft Office XP logo for PowerPoint 
+Microsoft Office PowerPoint (2025–present).svg :: Logo for Microsoft Powerpoint
+Microsoft-powerpoint-icon.svg :: Pour retouch
+Microsoft PowerPoint update notice (Windows 10 Mobile).png :: An update notice for a Microsoft Office application installed on a Mic
+Microsoft PowerPoint 2013-2019 logo.svg :: This is a logo for Microsoft PowerPoint.
+Death by powerpoint.jpg :: Death by powerpoint
+Microsoft PowerPoint Logo.png :: New logo
+
+## tin-9-2-lesson-8 | Tin học 9 | Thực hành: Sử dụng công cụ trực quan trình bày thông tin trong trao đổi và hợp tác
+American culture mind map.png :: American culture mind map
+Disciplines mind map.jpg :: Mind map of disciplines and professions
+Mindomo-assistive-body-systems-mind-map.png :: mindomo-assistive-body-systems-mind-map
+Mind map of TTM models.png :: Mind map for the selection of the most appropriate TTM
+Water mind mapping.png :: Concept mind mapping of water
+Stefan png mind map.png :: mind map democracy stereotypes
+Mind map.jpg :: university work
+
+## tin-9-2-lesson-9a | Tin học 9 | Sử dụng công cụ xác thực dữ liệu
+Excel chart.PNG :: Plot of y=x 2 made in Microsoft Excel. All proprietary art work is str
+Office Excel 2007 logo.svg :: The image shows the logo of the Microsoft Office Excel 2007 service. T
+Microsoft Office Excel (2025–present).svg :: Microsoft Excel Icon
+Microsoft Office Excel (2013–2019).svg :: The official logo for Excel , a spreadsheet program included in the Mi
+20231112 12 21 14-Microsoft Excel reagiert nicht NO ICON.png :: Information message about the status of Microsoft Excel, which does no
+Microsoft Office Excel (2000–03).svg :: The Microsoft Office 2000 and Microsoft Office XP logo for Excel , a a
+Closeup of Excel Spreadsheet template to track printouts (29911005444).jpg :: Closeup of Excel Spreadsheet template to track printouts
+
+## tin-9-2-lesson-10a | Tin học 9 | Sử dụng hàm COUNTIF
+Microsoft Excel Bezug.jpg :: Microsoft Excel Fehler Bezug
+Microsoft Excel Shortcut Keys.jpg :: Excel Shortcuts
+Microsoft Excel 2013-2019 logo.svg :: This SVG file was uploaded with Commonist . This is a logo for w:Micro
+Fungsi Proper Pada Microsoft Excel.png :: Gambar ini merupakan gambar hasil tangkapan layar lembar kerja Excel y
+Excel fifteen figure.PNG :: Fifteen figure accuracy in Excel
+Seasonal Adjustment with X-13ARIMA-SEATS program in NumXL.png :: This screenshot shows a plot of the seasonally adjusted international 
+Yearfrac and Datedif in Excel.jpg :: Gambar ini merupakan hasil tangkapan layar pada lembar kerja Excel yan
+
+## tin-9-2-lesson-11a | Tin học 9 | Sử dụng hàm SUMIF
+Pengaplikasian Fungsi Upper pada Excel.png :: Gambar ini merupakan hasil tangkapan layar dari laman Microsoft Excel 
+Screenshot Excel RK01.jpg :: Screenshot of the spreadsheet Excel with matrix functions
+Excel errors.PNG :: Excel error tabulation. The evaluation of 1+x-1 should be x, and the d
+Excel error.PNG :: A simple test of Excle spreadsheet accuracy; the plotted function is i
+Excel chart.PNG :: Plot of y=x 2 made in Microsoft Excel. All proprietary art work is str
+Office Excel 2007 logo.svg :: The image shows the logo of the Microsoft Office Excel 2007 service. T
+Microsoft Office Excel (2025–present).svg :: Microsoft Excel Icon
+
+## tin-9-2-lesson-12a | Tin học 9 | Sử dụng hàm IF
+Microsoft Office Excel (2013–2019).svg :: The official logo for Excel , a spreadsheet program included in the Mi
+20231112 12 21 14-Microsoft Excel reagiert nicht NO ICON.png :: Information message about the status of Microsoft Excel, which does no
+Microsoft Office Excel (2000–03).svg :: The Microsoft Office 2000 and Microsoft Office XP logo for Excel , a a
+Closeup of Excel Spreadsheet template to track printouts (29911005444).jpg :: Closeup of Excel Spreadsheet template to track printouts
+Microsoft Excel Bezug.jpg :: Microsoft Excel Fehler Bezug
+Microsoft Excel Shortcut Keys.jpg :: Excel Shortcuts
+Microsoft Excel 2013-2019 logo.svg :: This SVG file was uploaded with Commonist . This is a logo for w:Micro
+
+## tin-9-2-lesson-13a | Tin học 9 | Hoàn thiện bảng tính quản lí tài chính gia đình
+20250425 Radar chart example.svg :: One particular example of a radar chart, much of whose SVG code was au
+20260531 WAFFLE CHART SVG example.svg :: Example of 10x10 waffle chart (one type of a dot matrix chart) Technic
+Antu-x-office-spreadsheet-32.svg :: Elegant Alternative Suite for Plasma 5.
+Antu-x-office-spreadsheet-64.svg :: Elegant Alternative Suite for Plasma 5.
+20210601 Spreadsheet automatically generates XML code for SVG graphics - flow chart.svg :: Flow chart showing spreadsheet automatically generating XML code for S
+20230606 Composite of bar chart (Sankey diagram), bubble chart, pie chart - all showing same data.svg :: Composite of bar chart (Sankey diagram), bubble chart, pie chart - all
+20241229 Using concatenate function in spreadsheet to create SVG code - demo.svg :: Diagram demonstrating how to use a spreadsheet's concatenate function 
+
+## tin-9-2-lesson-9b | Tin học 9 | Các chức năng chính của phần mềm làm video
+VSDC quick video styles.jpg :: VSDC includes a set of quick Instagram-style filters for videos and im
+Esempio di impostazioni output video editing.jpg :: Esempio di impostazioni output video editing
+Olive Video Editor Logo.png :: Olive Video Editor Logo
+Evercast logo - logo of Scottsdale AZ-based software company.png :: The most recent logo of Evercast, LLC.
+Blender 28 Editing Workspace.png :: The default video editing workspace in blender 2.8
+Editing Department of Faculty of Dramatic Arts in Belgrade, students work (1).jpg :: Editing Department of Faculty of Dramatic Arts in Belgrade, students w
+Tela principal na Visualizacao Simples.png :: OpenShot Video Editor's main screen at Windows 10 Home SL 64bits.
+
+## tin-9-2-lesson-10b | Tin học 9 | Chuẩn bị dữ liệu và dựng video
+Olive video editor Alpha 0.1.0 2019-10 1e3cf533-fr.png :: Olive, éditeur vidéo non linéaire, capture d'écran, version en langue 
+Olive video editor Alpha 0.1.0 2019-04 1e3cf533.png :: A screenshot of the 0.1.0 Alpha version of the video editor Olive runn
+Olive video editor Alpha 0.2.0 2020-09 3103359.png :: A screenshot of the 0.2.0 Alpha version of the video editor Olive runn
+Video Producer in Cape Town.jpg :: This is an image of "African people at work" from
+Big Black Cube of Software.jpg :: This box has been sitting here a while, patiently waiting to get insta
+Tela de exportação avançada- Windows.png :: Advanced exporting screen of OpenOpenShot Video Editor v2.5.1 at Windo
+Seleção de modelos de títulos- Windows.png :: Titles models selection screen of OpenOpenShot Video Editor v2.5.1 at 
+
+## tin-9-2-lesson-11b | Tin học 9 | Thực hành: Dựng video theo kịch bản
+Storyboard - Iván López Fuente.jpg :: Se trata de la elaboración a mano de un storyboard con el fin educativ
+Ryzom storyboard 1.jpg :: A storyboard from the open-sourced video game Ryzom.
+Ryzom storyboard 2.jpg :: A storyboard from the open-sourced video game Ryzom.
+The Storyboard tool in Celtx.png :: A screenshot of the Celtx Studio's Storyboard tool.
+Ryzom storyboard 4.jpg :: A storyboard from the open-sourced video game Ryzom.
+Ryzom storyboard 6.jpg :: A storyboard from the open-sourced video game Ryzom.
+Ryzom storyboard 5.jpg :: A storyboard from the open-sourced video game Ryzom.
+
+## tin-9-2-lesson-12b | Tin học 9 | Hoàn thành việc dựng video
+Tela de exportação simples- Windows.png :: Simple exporting screen of OpenOpenShot Video Editor v2.5.1 at Windows
+CorelVideoStudioX7Logo.svg :: Logo of Corel VideoStudio X7
+Linear video editing console.jpg :: A " Sony BVE-910" linear video editing console.
+VSDC quick video styles.jpg :: VSDC includes a set of quick Instagram-style filters for videos and im
+Esempio di impostazioni output video editing.jpg :: Esempio di impostazioni output video editing
+Olive Video Editor Logo.png :: Olive Video Editor Logo
+Evercast logo - logo of Scottsdale AZ-based software company.png :: The most recent logo of Evercast, LLC.
+
+## tin-9-2-lesson-13b | Tin học 9 | Biên tập và xuất video
+Blender 28 Editing Workspace.png :: The default video editing workspace in blender 2.8
+Editing Department of Faculty of Dramatic Arts in Belgrade, students work (1).jpg :: Editing Department of Faculty of Dramatic Arts in Belgrade, students w
+Tela principal na Visualizacao Simples.png :: OpenShot Video Editor's main screen at Windows 10 Home SL 64bits.
+Olive video editor Alpha 0.1.0 2019-10 1e3cf533-fr.png :: Olive, éditeur vidéo non linéaire, capture d'écran, version en langue 
+Olive video editor Alpha 0.1.0 2019-04 1e3cf533.png :: A screenshot of the 0.1.0 Alpha version of the video editor Olive runn
+Olive video editor Alpha 0.2.0 2020-09 3103359.png :: A screenshot of the 0.2.0 Alpha version of the video editor Olive runn
+Video Producer in Cape Town.jpg :: This is an image of "African people at work" from
+
+## tin-9-2-lesson-14 | Tin học 9 | Giải quyết vấn đề
+Flowchart Program.png :: The Symbol of Program Flowchart
+Flowchart Sistem.png :: The Symbol of System Flowchart
+BlackMirror Bandersnatch Path v1.3.svg :: Flow Chart for BlackMirror Bandersnatch
+Flowchart sw wdt baremetal.svg :: Flowchart of generic bare metal application with software watchdog tim
+Coradir TITO selection flowchart es.svg :: This represents a sequence of questions to be asked according to funct
+Total Eclipse of the Heart flowchart lyrics.png :: This image is of a flowchart of the lyrics to Total Eclipse of the Hea
+Flowchart icon.svg :: A simple black icon representing a flowchart. This can be used e.g. to
+
+## tin-9-2-lesson-15 | Tin học 9 | Bài toán tin học
+Euclid algorithm flowchart diagram in Breton.svg :: This diagram explains how Euclides’ algoritm works in Breton. It is a 
+Cornacchia algorithm flowchart ru.svg :: Flowchart of Cornacchia's algorithm for solving x² + dy² = m (Russian 
+Imperialist-competitive-algorithm-flowchart-bg.png :: Илюстрация към Алгоритъм на империалистическата конкуренция с текстове
+Epistocracy algorithm flowchart.svg :: A flowchart illustrating the steps of the Epistocracy Algorithm
+
+## tin-9-2-lesson-16 | Tin học 9 | Thực hành: Lập chương trình máy tính
+CPT-TheoryOfComp-Binary-Search-Python.png :: Python binary search script.
+Python Code.png :: This is really just a python code, there's nothing really interesting 
+(Python Library) context menu.gif :: context_menu was created as due to the lack of an intuitive and easy t
+Python sul Terminale.jpg :: Foto di Python sul terminale dopo esser stato eseguito qualche comando
+Python Turtle Graphics example.png :: Roba di Python (linguaggio informatico) che è perfettamente inutile ma
+Liburua - Python progrmazio-lengoaiaren hastapenak.png :: Python progrmazio-lengoaiaren hastapenak - Liburuaren azala
+Python, schema toku kodu v 1.png :: Schéma co se děje z kódem Pythonu při interpretaci.
+
+## gdcd-6-1-lesson-1 | Giáo dục công dân 6 | Tự hào về truyền thống gia đình, dòng họ
+Family Tree of the Dahis and Ghabra leaders.jpg :: The family tree of the leaders during the war of Dahis and Ghabra. Cre
+Ajilesoro Family Tree(SAKA OLADELE AJILESORO).png :: Ajilesoro Family Tree(SAKA OLADELE AJILESORO)
+Family-tree-magazine-logo-300x100.jpg :: Family Tree Magazine Logo
+Ajilesoro Family Tree.jpg :: Ajilesoro Family Tree
+Alvi Family Tree Page 01.jpg :: Alvi Family Tree Page 01
+Family tree of abro.jpg :: family tree of abro
+Family tree lineage.jpg :: A brief history of the Clan's lineage, a record of the al-Daraj family
+
+## gdcd-6-1-lesson-2 | Giáo dục công dân 6 | Yêu thương con người
+Helping elderly community.jpg :: took a photo when mydearpa bring elders for a temple visit
+Boy scout helping an elderly man with directions (4419510496).jpg :: The notation on the photo points out that the photo was not posed for 
+Authenticity helping an elderly person use their cell phone.jpg :: This photo depicts a person who has received online empathy as she was
+FEMA - 37751 - US Army Core of Engineer helping the elderly evacuate Louisiana by air.jpg :: New Orleans, LA, August 30, 2008 -- The Army Core helps an elderly Spe
+Teensy helping step for the elderly. There's even a Respect for the Aged day here in Japan. (3154375282).jpg :: [1]
+Military officer helping elderly.jpg :: U.S. Air Force Senior Airman Aimee Figueroa, with the 108th Wing, rece
+Elderly Club, 2018 Karcag.jpg :: : Elderly Club (services: providing warm food; organization of recreat
+
+## gdcd-6-1-lesson-3 | Giáo dục công dân 6 | Siêng năng, kiên trì
+Pupil washes hands during COVID-19 pandemic in Ghana.jpg :: This is an image with the theme " Health and Wellness in Africa " from
+African student studying at dormitory from tablet computer,.jpg :: This is an image of "African people at work" from
+Student studying Honduras.jpg :: A Honduran student making use of virtual classes in coronavirus pandem
+Sias Library - Students Studying 2017.jpg :: Sias International University, Xinzheng, Henan, China. Complete indexe
+Students studying in Reading visit london.jpg :: Students studying in Reading visit london
+Student Studying (GIMPA).jpg :: Group Study
+Students studying media.jpg :: Two male students in a classroom
+
+## gdcd-6-1-lesson-4 | Giáo dục công dân 6 | Tôn trọng sự thật
+Le avventure di Pinocchio-pag146.jpg :: Illustrations from "Le avventure di Pinocchio, storia di un burattino"
+Pinocchio.jpg :: Pinocchio by Enrico Mazzanti (1852-1910) - the first illustrator (1883
+Le avventure di Pinocchio-pag121.jpg :: Illustrations from "Le avventure di Pinocchio, storia di un burattino"
+Le avventure di Pinocchio-pag129.jpg :: Illustrations from "Le avventure di Pinocchio, storia di un burattino"
+Le avventure di Pinocchio-pag299.jpg :: Illustrations from "Le avventure di Pinocchio, storia di un burattino"
+Le avventure di Pinocchio-pag020.jpg :: Illustrations from "Le avventure di Pinocchio, storia di un burattino"
+Le avventure di Pinocchio-pag058.jpg :: Illustrations from "Le avventure di Pinocchio, storia di un burattino"
+
+## gdcd-6-1-lesson-5 | Giáo dục công dân 6 | Tự lập
+Student in Cooking, Hampton Institute.jpg :: A student in cooking at the Hampton Normal and Industrial Institute in
+Boarding school students cooking, Bihar, India, 1958 (16749464428).jpg :: Caption: Some of the boarding school girls cooking paratis (Indian bre
+Student cooking in homemaking apartment in Lodge, 1917. (3857189362).jpg :: Collection : Human Ecology Historical Photographs Title : Student cook
+Dutch Oven Cooking Basics (5740098391).jpg :: A batch of buscuits is served for the students of the Dutch Oven Cooki
+Student News Network - Rouhani cooking a tasteless dish.jpg :: طرح خبرگزاری دانشجو (وابسته به بسیج) تحت عنوان «تدبیر‌های شلم شوربا».
+Oxford College students in cooking laboratory 1919 (3191548812).jpg :: Persistent URL: digital.lib.muohio.edu/u?/snyder,583 Subject (TGM): Co
+Cooking over an open fire.jpg :: A student cooking over an open fire from the 1921–1922 Sturgeon Bay Hi
+
+## gdcd-6-1-lesson-6 | Giáo dục công dân 6 | Tự nhận thức bản thân
+Mount Hood reflected in Mirror Lake, Oregon.jpg :: Mount Hood reflected in Mirror Lake , Oregon , USA.
+Wonder eye.png :: Reflection in eye. Looking up at the ceiling of the Bahá'í Centre of L
+Bicycle reflections.jpg :: Reflexions on a rainy day...
+Thunderbirds mirror image 2014.jpg :: Two U.S. Air Force Thunderbird F-16 Fighting Falcons execute a precisi
+Horodkivka Catholic Church RB.jpg :: St. Clara's Cathedral of the beginning of XX century (architectural mo
+Water reflection of a boy feeding hay to a cow in a paddy field at golden hour in Laos.jpg :: Water reflection of a boy feeding hay to a cow in a paddy field at gol
+Walking reflection.jpg :: A reflection on sand and water.
+
+## gdcd-6-2-lesson-7 | Giáo dục công dân 6 | Ứng phó với tình huống nguy hiểm
+Estintori.jpg :: Fire extinguishers
+Fire extinguisher 1 2.jpg :: Fire extinguisher
+Fire extinguisher tool.jpg :: This is an equipment used to put off fire.
+Fire extinguisher guide.jpg :: Fire extinguisher guide
+Portable fire extinguisher station.jpg :: A portable fire extinguisher stand at the Orange County Fairground, Co
+Fire extinguisher (70241).jpg :: fire extinguisher
+Fire extinguisher bottle.jpg :: Fire extinguisher bottle
+
+## gdcd-6-2-lesson-8 | Giáo dục công dân 6 | Tiết kiệm
+Model 1925 Kenworth Collectible Piggy Bank front view 2.jpg :: A Model 1925 Kenworth with Watkins Products Markings used as a collect
+Model 1925 Kenworth Collectible piggy bank sitting on a shelf.jpg :: A Model 1925 Kenworth Collectible piggy bank sitting on a shelf.
+A Model 1925 Kenworth Collectible piggy bank sitting on table.jpg :: A Model 1925 Kenworth Collectible piggy bank sitting on a table. A cha
+A Model 1925 Kenworth Collectible piggy bank sitting on a shelf 2.jpg :: A Model 1925 Kenworth Collectible piggy bank sitting on a shelf. Right
+A Model 1925 Kenworth Collectible piggy bank sitting on a shelf 3.jpg :: A Model 1925 Kenworth Collectible piggy bank sitting on a shelf. Right
+Model 1925 Kenworth Truck Piggy Bank.jpg :: A Model 1925 Kenworth with Watkins Products Markings used as a collect
+Model 1925 Kenworth Collectible Piggy Bank.jpg :: A Model 1925 Kenworth with Watkins Products Markings used as a collect
+
+## gdcd-6-2-lesson-9 | Giáo dục công dân 6 | Công dân nước Cộng hoà xã hội chủ nghĩa Việt Nam
+Mongolian Citizen Identity Card.png :: Mongolian Citizen Identity Card
+Biometric Argentine Identity Card for Citizens-Foreigners Merged.png :: Argentine Identity Card for Citizens and foreigners merged file
+Cartão de Cidadão Português.jpg :: Portuguese citizen card.
+Stylized Vietnamese Citizen Identity Card sample.jpg :: A stylized illustration of the Vietnamese Citizen Identity Card issued
+Argentina-identity-card-citizens-foreigners rev-2-reverse.png :: Argentine biometric identity card for citizens and foreigners specimen
+Argentina-identity-card-citizens-foreigners rev-2-Obverse.png :: Argentine biometric identity card for citizens and foreigners specimen
+Disp55-anexo1-3 argentina-identity-card-citizens-foreigners rev-2.jpg :: Argentine identity card 2026 specimen. Free version from InfoLEG. Revi
+
+## gdcd-6-2-lesson-10 | Giáo dục công dân 6 | Quyền và nghĩa vụ cơ bản của công dân
+Voting 1.jpg :: Voting is a method by which a group, such as a meeting or an electorat
+Thomas Matthew Crooks Voting Records.webp :: On January 20, 2021 when he was 17, he donated $15 to the Progressive 
+Ryan Wesley Routh Voting Records (as of 2024).png :: The voting records of Ryan Wesley Routh, the man who attempted to assa
+Voting age in Europe.jpg :: Voting age in Europe
+A senior citizen above 80 is casting her vote from home in Bhopal-01.jpg :: A senior citizen above 80 is casting her vote from home in Bhopal-01
+1996- Voting by mail - trends (US).svg :: Chart showing trends in voting methods in the United States, over time
+Voting officers visit to collect ballot papers from home- 02.jpg :: Voting officers visit to collect ballot papers from home
+
+## gdcd-6-2-lesson-11 | Giáo dục công dân 6 | Quyền cơ bản của trẻ em
+Children playing in the rice mill (edited).jpg :: Boys weave in and out of scores of giant cones as they roll bike tyres
+Playing in the Nuba mountains.jpg :: South Sudan, Unity State. Yida refugee camp in South Sudanese territor
+Children playing at sunset on a Mekong bank in Si Phan Don.jpg :: Children playing at sunset on a Mekong bank, near a submerged fence re
+Mother and Children Playing by Peter Laszlo Peri, London.png :: Mother and Children Playing by Peter Laszlo Peri, 1949. Bolney Meadow 
+Mother and Children Playing sculpture.jpg :: Mother and Children Playing
+Mother and Children Playing by Peter Laszlo Peri, London - 2.png :: Mother and Children Playing by Peter Laszlo Peri, 1949. Bolney Meadow 
+Baby playing with yellow paint. Work by Dutch artist Peter Klashorst entitled "Experimental".jpg :: Baby playing with yellow paint. Work by Dutch artist Peter Klashorst e
+
+## gdcd-6-2-lesson-12 | Giáo dục công dân 6 | Thực hiện quyền trẻ em
+School children acclaim President Diem.jpg :: School children acclaim President Diem.
+Popular Forces guards prepare to escort Vietnamese children to school in Le Loi.jpg :: Popular Forces guards prepare to escort Vietnamese children to school 
+Vietnam 1999.Hanoi (13).jpg :: Vietnam 1999.Hanoi
+Angelo Battista Passes Out School Supplies and Candy to Vietnamese Children, circa 1968.jpg :: "Cubs-to-Kids Program: Marine Chief Warrant Officer Angelo Battista pa
+Phyllis Colyer Teaching English In Vietnam (9659312324).jpg :: Caption: Phyllis Colyer, IVS, teaching English in Vietnam. Students ar
+Chu Văn An High School, School Year opening ceremony.JPG :: A school-year opening ceremony at Chu Văn An High School, Hanoi, Vietn
+Vietnam phusical therapy school orphanage.jpg :: A teacher helps her student at an orphanage in central Vietnam. The or
+
+## gdcd-7-1-lesson-1 | Giáo dục công dân 7 | Tự hào về truyền thống quê hương
+Incense in Vietnam.jpg :: Incense plays an important role in Vietnamese life. It is considered a
+Water wheels in Cat Cat village, Sa Pa, Vietnam, 20240126 1220 3606.jpg :: Water wheels in Cat Cat village, Sa Pa, Vietnam
+Water wheel in Cat Cat village, Sa Pa, Vietnam, 20240126 1142 3546.jpg :: Water wheel in Cat Cat village, Sa Pa, Vietnam
+Vietnam - village gate of Tho Ha.jpg :: Village gate of Tho Ha in Bac Giang province, Vietnam
+Vietnam Craft Village Festival.jpg :: Craft Village Festival in Hanoi
+Vietnam - Tho Ha Ancient Village.jpg :: Tho Ha (Thổ Hà) Ancient Village, located on the north bank of the Cau 
+Vietnam, Chau Doc, Floating village.jpg :: Vietnam, Châu Đốc, a city in the heart of the Mekong Delta bordering C
+
+## gdcd-7-1-lesson-2 | Giáo dục công dân 7 | Quan tâm, cảm thông và chia sẻ
+Veterans receive recognition for helping out (8125667243).jpg :: Col. James A. Laterza, U.S. Army Aeromedical Center commander, acknowl
+Chronic eczema new photo for helping in diagnosis.jpg :: The terms dermatitis and eczema are often used interchangeably. In som
+Calvin Roberts talks with a San Francisco Sheriff's deputy to help expedite elderly evicted tenants.jpg :: International Hotel supporter Calvin Roberts talks with San Francisco 
+US Navy 111214-N-GO535-026 A Sailor distribute Christmas presents to homebound and elderly people.jpg :: FORT WORTH, Texas (Dec. 14, 2011) Program Analyst Pam Howell, Yeoman 2
+Slovakia- kolovratko.jpg :: The picture shows an elderly lady in traditional Slovak costume workin
+, geneeskunde, Bestanddeelnr 900-8145.jpg :: Collectie / Archief : Fotocollectie Anefo Reportage / Serie : Reportag
+Base-Ball Ballads – The Major Leaguer's Daughter.jpg :: Cartoon: a ballplayer, bat in hand and crowned with laurels, makes his
+
+## gdcd-7-1-lesson-3 | Giáo dục công dân 7 | Học tập tự giác, tích cực
+Disabled student studying.jpg :: A disabled student studying at Patandi Maalum Sec. School
+Four Tulane University Students Studying January 2008.jpg :: Studying
+Student Listening During Study Session.jpg :: A student sits in a classroom, listening attentively during a study se
+India student studying.jpg :: India student studying
+Patandi Maalum students studying.jpg :: Patandi Maalum Sec. School students studying in class
+Female student writing and studying at dorm room desk.jpg :: studying in dorm room
+A student studying (5489375111).jpg :: Students will finish the rest of this school year. Though some parents
+
+## gdcd-7-1-lesson-4 | Giáo dục công dân 7 | Giữ chữ tín
+Promise (porn star) at World Modelling 20050216 4.JPG :: Porn star Promise at the World Modeling Talent Agency
+Lyndon B. Johnson taking the oath of office, November 1963.jpg :: Lyndon B. Johnson taking the oath of office aboard Air Force One at Lo
+Promise (porn star) at World Modelling 20050216 6.JPG :: Porn star Promise at the World Modeling Talent Agency
+Promise, Dee at a screening of Deep Throat 3.jpg :: Porn stars Promise and Sophie Dee at a screening of the classic film D
+Promise, Dee at a screening of Deep Throat 2.jpg :: Porn stars Promise and Sophie Dee at a screening of the classic film D
+Promise (porn star) at World Modelling 20050216 2.jpg :: Porn star Promise at the World Modeling Talent Agency
+Promise (porn star) at World Modelling 20050216 3.jpg :: Porn star Promise at the World Modeling Talent Agency
+
+## gdcd-7-1-lesson-5 | Giáo dục công dân 7 | Bảo tồn di sản văn hoá
+Hoi An Ancient town (21195).jpg :: Hoi An Ancient town Vietnam
+Hoi An - Roofline, Cantonese Assembly Hall.jpg :: Roofline, Cantonese Assembly Hall, Hoi An, Vietnam
+Hoi An Ancient town (98823).jpg :: Hoi An Ancient town Vietnam
+Hoi An Ancient town (49329).jpg :: Hoi An Ancient town Vietnam
+Hoi An Ancient town (98064).jpg :: Hoi An Ancient town Vietnam
+Hoi An Ancient town (96197).jpg :: Hoi An Ancient town
+Văn chỉ Minh Hương (Hội An) 2024 - img 02.jpg :: Minh Huong Temple of Literature (Văn chỉ Minh Hương) in Hội An
+
+## gdcd-7-2-lesson-6 | Giáo dục công dân 7 | Ứng phó với tâm lí căng thẳng
+Ambigram Body Yoga, mirror symmetry.png :: Ambigram Body / Yoga . Mirror symmetry (horizontal axis).
+Yoga (IMO 9790921) Liverpool 2019.jpg :: Bulk carrier Yoga manoeuvring in Liverpool's Gladstone branch dock num
+Bharadwaja.jpg :: Bharadwaja, a Rishi who Rāma, Sita and Laksmana spent time with during
+State Yoga Championship 05.jpg :: State Yoga Championship at Howrah
+Eight Limbs of Yoga diagram.svg :: Ashtanga, the Eight Limbs of Yoga, as defined in the Yoga Sutras of Pa
+State Yoga Championship 03.jpg :: State Yoga Championship at Howrah
+State Yoga Championship 07.jpg :: State Yoga Championship at Howrah
+
+## gdcd-7-2-lesson-7 | Giáo dục công dân 7 | Phòng, chống bạo lực học đường
+High school students waiting at Aguinaldo Highway, Dasmariñas, Cavite 07-02-2019.jpg :: High school students waiting at Aguinaldo Highway, Dasmariñas, Cavite
+Students in Class at Central High School - DPLA - 01bcbd3ba7b2a3db3a3d85d9cfbfe6fa.jpg :: A teacher and her class in a classroom at Central High School between 
+Students in Class at Central High School - DPLA - bdd913bef8c03794e08aa9c04927bd54.jpg :: A teacher and her pupils in a classroom at Central High School between
+Sagada National High School Basic Wikipedia Editing Workshop.jpg :: Sagada high school students listening to basic Wikipedia editing works
+BRKM Independence day 2019.jpg :: Independence day celebration at BRKMAHS
+Students in front of St Bernards High School Fitchburg MA.jpg :: Private co-ed high school in Fitchburg, MA. St. Bernard's recognizes a
+Licking Heights High School 1.jpg :: Licking Heights High School located in Pataskala, Ohio is the only hig
+
+## gdcd-7-2-lesson-8 | Giáo dục công dân 7 | Quản lí tiền
+Colorful-plastic-chicken-piggy-bank-indonesia.jpg :: Colorful plastic chicken-shaped piggy banks displayed on a wooden shel
+Local piggy banks.jpg :: This is an image with the theme " Health and Wellness in Africa " from
+20250828 ceramic piggy banks.jpg :: Ceramic piggy banks, Auchan, Mikołów, Poland.
+South Beach Piggy Bank.jpg :: A South Beach, Florida themed piggy bank.
+Piggy bank bandit.png :: A photograph of the unknown "Piggy Bank Bandit" as he committed a bank
+Model 1925 Kenworth Piggy Bank.jpg :: A model 1925 Kenworth with Watkins Products Markings with a visible co
+A plastic container used as a piggy bank.jpg :: A plastic container used as a piggy bank filled with Russian Coins and

@@ -4,6 +4,12 @@ title: Viết bài văn kể lại sự việc có thật liên quan đến mộ
 nguon: gemini
 timanh: historical figure memorial; Vietnamese history museum
 images:
+  - Martial-arts-statue,-Quy-Nhon-beach,-1500px.jpg | Tượng võ sĩ trên bờ biển Quy Nhơn
+  - HistoricalBuddha.JPG | Tượng Phật lịch sử, Việt Nam
+  - My Son Cham Ruins, Groups E,F - bull statue.jpg | Tượng bò trong tháp Chăm Mỹ Sơn
+  - Temple of the Jade Mountain, Hanoi, Vietnam, 20240204 1309 5741.jpg | Đền Ngọc Sơn ở Hà Nội
+  - Hanoi - Altar, Ngọc Sơn Temple.jpg | Bàn thờ trong đền Ngọc Sơn, Hà Nội
+  - Hue Vietnam Thien-Mu-Temple-and-Pagoda-03.jpg | Chú tiểu chùa Thiên Mụ ở Huế
 videos:
   - KYYE5mNHiR0 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---

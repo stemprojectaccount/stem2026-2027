@@ -3,6 +3,13 @@ id: anh-9-1-unit-3
 title: Healthy living for teens
 timanh: balanced diet food plate; teenagers jogging park
 images:
+  - Teens sharing a song.jpg | Thiếu niên cùng nghe nhạc ngoài trời
+  - Tuoi teen.jpg | Một bạn thiếu niên tuổi teen
+  - Healthy Food - Colourful Fruit and Veg - 50191699151.jpg | Trái cây và rau củ nhiều màu sắc
+  - Healthy Fats - Avocado and Nuts - 50191958402.jpg | Bơ và hạt, nguồn chất béo lành mạnh
+  - Healthy food 2.jpg | Các loại thực phẩm lành mạnh
+  - Healthy food 3.jpg | Thực phẩm lành mạnh cho cơ thể
+  - Healthy food promotes wellness.jpg | Thực phẩm giúp cơ thể khỏe mạnh
 videos:
   - yIKbD6XbrZE | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - tyMF1LTBwjU | Bài giảng trên kênh VietJack Tiểu học & THCS.

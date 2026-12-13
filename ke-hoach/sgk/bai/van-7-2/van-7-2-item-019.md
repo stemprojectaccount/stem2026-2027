@@ -4,6 +4,11 @@ title: Cuộc chạm trán trên đại dương (trích Hai vạn dặm dưới 
 nguon: gemini
 timanh: giant squid ocean; submarine underwater
 images:
+  - Jules Verne by Étienne Carjat.jpg | Chân dung nhà văn Jules Verne
+  - Félix Nadar 1820-1910 portraits Jules Verne (restoration).jpg | Ảnh chân dung Jules Verne do Nadar chụp
+  - Jules verne nypl.jpg | Jules Verne, nhà văn người Pháp
+  - Fulton's submarine design.jpg | Bản vẽ tàu ngầm của Fulton
+  - Argonaute submarine exhibition - model of the US nuclear submarine Nautilus.jpg | Mô hình tàu ngầm hạt nhân Nautilus
 videos:
   - YF8B1aPnKiY | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - Bj3i87hwsxw | Bài giảng trên kênh VietJack Tiểu học & THCS.

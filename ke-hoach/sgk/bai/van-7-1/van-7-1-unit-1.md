@@ -3,6 +3,9 @@ id: van-7-1-unit-1
 title: Bầu trời tuổi thơ
 timanh: children flying kites; wagtail bird
 images:
+  - Duck herding in harvested rice field, Vietnam.jpg | Đàn vịt đi qua cánh đồng lúa Việt Nam.
+  - Vietnam - Rice fields near Da Lat.jpg | Cánh đồng lúa gần Đà Lạt, Việt Nam.
+  - Rice Farmer in Hoi An, Vietnam.jpg | Nông dân trồng lúa ở Hội An, Việt Nam.
 videos:
 ---
 ## Mục tiêu

@@ -4,6 +4,9 @@ title: Bảo vệ chủ quyền, các quyền và lợi ích hợp pháp của V
 nguon: gemini
 timanh: South China Sea map; Vietnamese coastline security
 images:
+  - Ly Son3.jpg | Đảo Lý Sơn, Việt Nam
+  - Chùa Hang - Thiên Khổng Thạch Tự - Lý Sơn -Quảng Ngãi.jpg | Chùa Hang ở Lý Sơn, Quảng Ngãi
+  - Ly Son Island 01 - panoramio.jpg | Cảnh đẹp đảo Lý Sơn, Quảng Ngãi
 videos:
   - QdUzXanJ9hs | Bài giảng cùng bài trên YouTube.
 ---

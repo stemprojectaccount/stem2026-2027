@@ -3,6 +3,9 @@ id: van-8-1-unit-1
 title: Câu chuyện của lịch sử
 timanh: Bach Dang wooden stakes; Tran Hung Dao statue
 images:
+  - Vietnamese student girls in Imperial Citadel of Thăng Long.JPG | Nữ sinh Việt Nam mặc áo dài ở Hoàng thành
+  - Central Sector of the Imperial Citadel of Thang Long - Hanoi.jpg | Khu trung tâm Hoàng thành Thăng Long
+  - Imperial Citadel of Thang Long (26910835332).jpg | Hoàng thành Thăng Long
 videos:
 ---
 ## Mục tiêu

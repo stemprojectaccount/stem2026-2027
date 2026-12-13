@@ -5,6 +5,15 @@ checked: yes
 nguon: gemini
 timanh: traditional lifestyle Vietnam; modern daily life
 images:
+  - Áo dài bé trai thiết kế Nhiên Kids.jpg | Áo dài dành cho bé trai
+  - Áo dài hoa phượng - Phát Trương - 51231007393 (extend cropped).jpg | Cô gái áo dài cầm hoa phượng đỏ
+  - Vietnamese girl wearing ao dai 3.jpg | Cô gái mặc áo dài chụp ảnh
+  - Áo dài trắng 2015-01-26.jpg | Cô gái mặc áo dài trắng
+  - Ao Dai (modern).jpg | Áo dài hiện đại, chụp tại Estonia
+  - Mực luộc (mực Cửa Việt) trong mâm cơm gia đình năm 2017 (1).jpg | Mực luộc trong mâm cơm gia đình năm 2017
+  - Mâm cơm trong gia đình ở P3 Đông Hà năm 2016 (1).jpg | Mâm cơm gia đình ở Đông Hà năm 2016
+  - Lồng bàn (cặp lồng) đậy mâm cơm, tháng 5 năm 2018 (1).jpg | Lồng bàn đậy mâm cơm tháng 5 năm 2018
+  - Món dồi (nước mắm, rau, ớt, mắm cà) tại nhà hàng cơm niêu Việt Nam ở Đông Hà (3).jpg | Món dồi ăn kèm rau và nước mắm
 videos:
   - 1ml37Ybd9cg | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---

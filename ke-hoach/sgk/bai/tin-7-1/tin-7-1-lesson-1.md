@@ -3,6 +3,15 @@ id: tin-7-1-lesson-1
 title: Thiết bị vào – ra
 timanh: computer input devices; HDMI USB ports
 images:
+  - Mouse mechanism diagram.svg | Sơ đồ cấu tạo chuột cơ học
+  - Personal computer, exploded 4.svg | Sơ đồ tách rời các bộ phận máy tính
+  - Amiga500 system.jpg | Máy tính Commodore Amiga 500
+  - 2023 Mysz komputerowa Logitech G903 Lightspeed.jpg | Chuột máy tính Logitech G903 Lightspeed
+  - Computer mouse 1 2015-02-28.JPG | Một chiếc chuột máy tính
+  - Crispy-Computer-mouse-top-down-view.svg | Chuột máy tính nhìn từ trên xuống
+  - Two button computer mouse with scroll wheel Pinhead icon.svg | Biểu tượng chuột máy tính hai nút
+  - Canon S520 ink jet printer.jpg | Máy in phun Canon S520
+  - Telex T3300 High Speed Line Printer 1961 by Richard G Gersch.jpg | Máy in dòng tốc độ cao Telex T-3300 năm 1961
 videos:
   - EImF0T_4KHA | Giảng đúng bài này theo sách Kết nối tri thức, xem để nhận mặt từng thiết bị.
 ---

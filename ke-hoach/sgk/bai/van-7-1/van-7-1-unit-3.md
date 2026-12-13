@@ -4,6 +4,8 @@ title: Cội nguồn yêu thương
 nguon: gemini
 timanh: family love illustration; Vietnamese family gathering
 images:
+  - Grandmother and Grandchild.jpg | Bà tết tóc cho cháu gái ở làng quê
+  - Grandmother with Grandchild.JPG | Bà bế cháu gái mới chào đời
 videos:
 ---
 ## Mục tiêu

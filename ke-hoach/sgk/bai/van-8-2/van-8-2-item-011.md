@@ -3,6 +3,9 @@ id: van-8-2-item-011
 title: Giới thiệu về một cuốn sách (truyện)
 timanh: children reading books; library bookshelf
 images:
+  - Student reading a book in the library.jpg | Học sinh đọc sách trong thư viện
+  - Student reading.jpg | Học sinh đang đọc một cuốn sách
+  - Reading book Ada Zangemann school France 2024 14.jpg | Đọc sách Ada & Zangemann trong lớp học
 videos:
   - czJdve5odHg | Xem cách sắp xếp ý và trình bày một bài giới thiệu sách ngắn.
   - C4OYPSVCr2Y | Bài giảng trên kênh VietJack Tiểu học & THCS.

@@ -3,6 +3,14 @@ id: tin-7-2-lesson-13
 title: Thực hành tổng hợp: Hoàn thiện bài trình chiếu
 timanh: student presentation classroom; presentation slides screen
 images:
+  - Children's Hearing presentation at Rotary meeting in Scotland 2021.jpg | Buổi thuyết trình tại cuộc họp Rotary, Scotland
+  - UNC QEP Expo Presentation.jpg | Thuyết trình về kỳ thị sức khỏe tâm thần
+  - University of Edinburgh Lecture Theatre (28779436435).jpg | Giảng đường 1 tại Đại học Edinburgh
+  - Rutherfords lecture theatre Christchurch May 2025.jpg | Giảng đường Rutherford ở Christchurch
+  - Lecture Hall TH325 at Brock University.jpg | Giảng đường TH325 Đại học Brock, Canada
+  - Lecture hall 2, Henan University of Chinese Medicine.jpg | Giảng đường Đại học Trung y Hà Nam
+  - University of Limpopo Lecture Hall.jpg | Giảng đường Đại học Limpopo, Nam Phi
+  - Wageningen University Orion Lecture Hall.jpg | Giảng đường tòa Orion, Đại học Wageningen
 videos:
   - typ1_RiCOcM | Giảng đúng bài thực hành này theo sách Kết nối tri thức.
   - XhS5FdOhhOQ | Bài giảng trên kênh VietJack Tiểu học & THCS.

@@ -4,6 +4,9 @@ title: Vùng Đồng bằng sông Cửu Long
 nguon: gemini
 timanh: delta landscape; mekong river vietnam
 images:
+  - Can Tho, Vietnam, Floating Market, Sale.jpg | Chợ nổi Cái Răng ở Cần Thơ
+  - Banjarmasin floating market, 2018.jpg | Chợ nổi trên sông ở Banjarmasin, Indonesia
+  - Floating market in khlong in Bangkok 1963 15.jpg | Chợ nổi trên kênh ở Bangkok, năm 1963
 videos:
   - lTHq2XPDaw0 | Bài giảng cùng bài trên YouTube.
   - tr84AbAqYpQ | Bài giảng trên kênh VietJack Tiểu học & THCS.

@@ -4,6 +4,11 @@ title: Thực hành tiếng Việt
 nguon: gemini
 timanh: vietnamese textbook reading; studying together
 images:
+  - Hue Vietnam Citadel-of-Huế-21.jpg | Cửa gỗ trong Hoàng thành Huế
+  - Sitting elderly female and children Vietnam.jpg | Cụ bà và trẻ em ở Việt Nam
+  - Hanoi - Vietnam - Children.JPG | Trẻ em ở Hà Nội, tháng 6 năm 2009
+  - Hanoi Vietnam Waiting-at-the-red-lights-02.jpg | Bé ngồi xe máy chờ đèn đỏ ở Hà Nội
+  - Children in Middle Vietnam.jpg | Trẻ em ở miền Trung Việt Nam
 videos:
 ---
 ## Mục tiêu

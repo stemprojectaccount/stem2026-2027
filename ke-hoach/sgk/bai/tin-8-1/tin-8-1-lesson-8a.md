@@ -5,6 +5,14 @@ checked: yes
 nguon: gemini
 timanh: bullet list in text document; insert image into document
 images:
+  - Ted-screenshot.png | Trình soạn thảo Ted có bảng và ảnh
+  - CPT 8100 Word Processor Desktop Microcomputer 5185A65A.png | Máy soạn thảo văn bản CPT 8100
+  - GNU scientific word processor TeXmacs screenshot.png | Trình soạn thảo khoa học TeXmacs
+  - Japanese word processor printing image 2022-11-29.svg | Máy soạn thảo tiếng Nhật khi in
+  - Panasonic Personal Word Processor FW-U1P607.jpg | Máy soạn thảo cá nhân Panasonic FW-U1P607
+  - Akhar Indic Word Processor.png | Trình soạn thảo Akhar cho chữ Ấn Độ
+  - Philips 5002 word processor terminal (1).jpg | Thiết bị đầu cuối máy soạn thảo Philips 5002
+  - Astrohaus Freewrite Alpha Raven Black.png | Máy Freewrite Alpha màu đen
 videos:
   - nFTHJckgBFA | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---

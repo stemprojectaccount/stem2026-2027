@@ -3,6 +3,9 @@ id: van-7-1-item-011
 title: Trao đổi về một vấn đề mà em quan tâm
 timanh: classroom discussion students; birds in trees
 images:
+  - Japanese students girls discussion group.jpg | Nhóm nữ sinh Nhật Bản thảo luận.
+  - Teacher and Students of Baozhong Junior High School 20191213.jpg | Giáo viên và học sinh Trường Baozhong, Đài Loan.
+  - Discusing students CTU.jpg | Sinh viên Đại học Kỹ thuật Séc tại Praha.
 videos:
   - Qdh1SDSJNR4 | Hướng dẫn cách chọn vấn đề và trao đổi trước lớp, có gợi ý cho người nghe.
   - hEUT782wCx8 | Bài giảng trên kênh VietJack Tiểu học & THCS.

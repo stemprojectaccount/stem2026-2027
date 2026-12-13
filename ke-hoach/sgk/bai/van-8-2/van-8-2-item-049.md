@@ -4,6 +4,15 @@ title: Choáng ngợp và đau đớn những cảnh báo từ loạt phim “H�
 nguon: gemini
 timanh: Earth planet documentary; environmental destruction documentary
 images:
+  - David Pratt, David Attenborough, Dr. V. E. Fuchs on The Trans-Antarctic Expedition.jpg | Sir David Attenborough trong chương trình BBC về Nam Cực
+  - David Attenborough 2019.jpg | Sir David Attenborough nhận Huy chương Landscape Institute
+  - Sir David Attenborough 1982 press photo.jpg | Ảnh báo chí năm 1982 của Sir David Attenborough
+  - Sir David Attenborough (2018).jpg | Sir David Attenborough nhận giải thưởng năm 2018
+  - RRS Sir David Attenborough at Liverpool Cruise Terminal 3.jpg | Tàu RRS Sir David Attenborough ở Liverpool
+  - Neptune Full.jpg | Sao Hải Vương với màu sắc được tăng cường
+  - Mercury in color - Prockter07 centered.jpg | Sao Thủy chụp màu từ lần bay qua đầu tiên của MESSENGER
+  - Planets To Scale annotated.png | Các hành tinh, hành tinh lùn và Mặt Trăng vẽ đúng tỉ lệ
+  - City Lights of Asia and Middle East 2016.png | Ánh đèn thành phố ở châu Á và Trung Đông năm 2016
 videos:
   - 929zIXeAsOE | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - d-eZYQCcRt8 | Bài giảng trên kênh VietJack Tiểu học & THCS.

@@ -3,6 +3,14 @@ id: tin-7-2-lesson-14
 title: Thuật toán tìm kiếm tuần tự
 timanh: linear search algorithm; library card catalog
 images:
+  - Whot-cards Nigerian playing rules example1.jpg | Bài Whot Nigeria, ví dụ luật chơi 1
+  - Whot-Cards-Nigeria-2.jpg | Bài Whot Nigeria, ví dụ luật chơi 2
+  - Original Stag playing cards, printed by the Canadian Playing Card Company.png | Bộ bài Stag của Canadian Playing Card Company
+  - 9 of Collars, from The Cloisters Playing Cards MET DP354533.jpg | Lá bài 9 of Collars, bộ bài The Cloisters
+  - Part of a bookshelf containing books by Aristotle (1).jpg | Kệ sách có sách của Aristotle
+  - Bookshelf Prunksaal OeNB Vienna AT matl00786ch.jpg | Kệ sách Prunksaal ở Vienna, Áo
+  - Public bookcase Stadtgarten Ettlingen.jpg | Tủ sách công cộng ở công viên Ettlingen
+  - Wooden public bookcase Groenstraat Heverlee.jpg | Tủ sách gỗ công cộng ở Heverlee
 videos:
   - hem9qnz8LBc | Giảng đúng bài này theo sách Kết nối tri thức, có mô phỏng từng bước tìm kiếm.
   - knZ-vKWR8iQ | Bài giảng trên kênh VietJack Tiểu học & THCS.

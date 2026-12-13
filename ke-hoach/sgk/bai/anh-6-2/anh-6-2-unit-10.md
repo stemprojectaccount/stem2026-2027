@@ -3,6 +3,9 @@ id: anh-6-2-unit-10
 title: Our houses in the future
 timanh: solar panels roof; robot vacuum cleaner
 images:
+  - EHouse WiFi (IOT) Smart home controller DIY.jpg | Bộ điều khiển nhà thông minh EHouse WiFi
+  - TP-Link-Kasa-Amazon-Alexa-Zubehör-Smart-Home-WLAN-Steckdose-HS110.4.jpg | Ổ cắm wifi nhà thông minh TP-Link HS110
+  - Smart home automation.png | Tự động hóa nhà thông minh
 videos:
   - u4tOpZbwZmw | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - zqYQsvTUKY4 | Bài giảng trên kênh VietJack Tiểu học & THCS.

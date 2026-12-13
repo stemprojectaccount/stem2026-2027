@@ -3,6 +3,11 @@ id: tin-8-2-lesson-13
 title: Biểu diễn dữ liệu
 timanh: Scratch programming blocks; computer variable
 images:
+  - Binary image 1.png | Ảnh đen trắng biểu diễn bằng số 0 và 1
+  - Binary to Gray Code conversion method.jpg | Cách chuyển nhị phân sang mã Gray
+  - Binary Code (cropped and enhanced).jpg | Hình mã nhị phân đã được cắt
+  - Number-systems.svg | Sơ đồ quan hệ các tập hợp số
+  - Sets of Numbers (Without Complex Numbers).svg | Các tập hợp số không gồm số phức
 videos:
   - bf0WmKS0z4E | Bài giảng giải thích biến, hằng, kiểu dữ liệu và biểu thức bằng khối lệnh Scratch.
   - lhuzW3mb0ww | Bài giảng trên kênh VietJack Tiểu học & THCS.

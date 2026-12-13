@@ -2,6 +2,9 @@
 id: van-7-2-item-042
 title: Trình bày ý kiến về một vấn đề đời sống
 images:
+  - Teacher and Students of Baozhong Junior High School 20191213.jpg | Thầy trò trường THCS Baozhong
+  - Japanese students girls discussion group.jpg | Nhóm nữ sinh Nhật Bản đang thảo luận
+  - Discusing students CTU.jpg | Sinh viên Đại học Kỹ thuật Séc ở Praha
 videos:
   - fEkrPKXa1J8 | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
   - P9xohZROxzs | Bài giảng trên kênh VietJack Tiểu học & THCS.

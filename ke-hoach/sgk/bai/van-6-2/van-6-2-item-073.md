@@ -4,6 +4,9 @@ title: Giới thiệu sản phẩm minh hoạ sách
 nguon: gemini
 timanh: book illustration display; student book project
 images:
+  - Bookshelves in Hove Library 2025-08-20.jpg | Kệ sách trong thư viện Hove, Anh.
+  - Bookshelves at Mansueto Library, Kiboga.jpg | Kệ sách tại thư viện Mansueto, Kiboga, Uganda.
+  - Bookshelves in Faculty of Arts Library, Chulalongkorn University.jpg | Kệ sách tại thư viện Chulalongkorn, Thái Lan.
 videos:
   - i_wrqikH5lk | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---

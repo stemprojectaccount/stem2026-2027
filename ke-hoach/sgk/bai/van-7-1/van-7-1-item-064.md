@@ -4,6 +4,9 @@ title: Thực hành tiếng Việt
 nguon: gemini
 timanh: Vietnamese food market; traditional rice dish
 images:
+  - Banhtrungthu.jpg | Bánh trung thu hình con lợn
+  - Different flavours of Vietnamese mid-Autumn festival moon cakes (2017).jpg | Các loại bánh trung thu Việt Nam
+  - Cỗ trung thu.JPG | Phá cỗ trung thu trong gia đình
 videos:
 ---
 ## Mục tiêu

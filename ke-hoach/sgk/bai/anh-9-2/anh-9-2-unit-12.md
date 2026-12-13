@@ -4,6 +4,16 @@ title: Career choices
 nguon: gemini
 timanh: teenager choosing career; job interview teenagers
 images:
+  - Kitty Joyner - Electrical Engineer - GPN-2000-001933.jpg | Kỹ sư điện Kitty Joyner năm 1952
+  - Engineer at audio console at Danish Broadcasting Corporation.png | Kỹ sư âm thanh bên bàn trộn, Đan Mạch
+  - Japanese audio engineer at mixing console.jpg | Kỹ sư âm thanh Nhật Bản bên bàn trộn
+  - Engineer working on a 3d-model.jpg | Kỹ sư làm việc với mô hình 3D
+  - Halodi Robotics' Perception Engineer With a Humanoid Collaborative Robot.jpg | Kỹ sư thị giác cùng robot hình người hợp tác
+  - Typhoid inoculation2.jpg | Bác sĩ tiêm phòng thương hàn ở vùng nông thôn
+  - Covid-19 San Salvatore 02.jpg | Bác sĩ và y tá bệnh viện San Salvatore
+  - Medical Doctor on a microscope in a medical lab. Hopital Douala Cameroun 29.jpg | Bác sĩ dùng kính hiển vi ở Douala, Cameroon
+  - Figure 1- Maritime medical doctor in dialogue with seafarer.png | Bác sĩ hàng hải trò chuyện với thuyền viên
+  - Doctor showing form.jpg | Bác sĩ đưa mẫu đơn cho bệnh nhân
 videos:
   - Z9kGADL7f5U | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - KvpGsic6Q8k | Bài giảng trên kênh VietJack Tiểu học & THCS.

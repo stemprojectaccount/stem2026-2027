@@ -4,6 +4,9 @@ title: Viết bài văn phân tích một nhân vật văn học yêu thích tro
 nguon: gemini
 timanh: book character analysis; student reading books
 images:
+  - Students writing in class.jpg | Học sinh viết bài trong lớp học
+  - Student writing on a blackboard.jpg | Học sinh viết lên bảng trong lớp
+  - Smiling Student Working on Assignments at Desk.jpg | Học sinh cười khi làm bài tập
 videos:
   - I9d55RSq0sY | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---

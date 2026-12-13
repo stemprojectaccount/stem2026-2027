@@ -2,6 +2,9 @@
 id: van-8-1-unit-5
 title: Những câu chuyện hài
 images:
+  - Auguste clown holding a pie.jpg | Chú hề Auguste cầm chiếc bánh
+  - Auguste clown reading a book upside-down.jpg | Chú hề Auguste đọc sách ngược
+  - Auguste clown holding a rubber chicken.jpg | Chú hề Auguste cầm con gà cao su
 videos:
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-8-tap-mot.4700073646

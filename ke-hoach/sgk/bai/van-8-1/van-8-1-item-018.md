@@ -4,6 +4,9 @@ title: Thực hành tiếng Việt
 nguon: gemini
 timanh: vietnamese autumn poetry; traditional literature books
 images:
+  - Three-storied Stone Pagoda in Ongryongam Temple.jpg | Tháp đá ba tầng ở chùa Ongryongam
+  - Five-Story Pagoda at Tongdosa Temple.jpg | Tháp năm tầng ở chùa Tongdosa, Hàn Quốc
+  - Ein Daw Yar Pagoda-14.jpg | Chùa Ein Daw Yar ở Mandalay, Myanmar
 videos:
 ---
 ## Mục tiêu

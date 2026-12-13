@@ -3,6 +3,9 @@ id: anh-8-2-unit-8
 title: Shopping
 timanh: farmers market stall; supermarket price tags
 images:
+  - Supermarket in recife, pernambuco, Brazil.jpg | Siêu thị ở Recife, Brazil
+  - Supermarket, Ferney-Voltaire (EB190326).jpg | Siêu thị Grand Frais ở Ferney-Voltaire, Pháp
+  - Supermarket na Rua Santo Cristo, Rio de Janeiro.jpg | Siêu thị ở Rio de Janeiro, Brazil
 videos:
   - hOhXRD3zY6s | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - vN638CROe9A | Bài giảng trên kênh VietJack Tiểu học & THCS.

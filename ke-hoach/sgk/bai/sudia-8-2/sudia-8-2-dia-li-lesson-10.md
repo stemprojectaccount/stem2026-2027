@@ -5,6 +5,9 @@ checked: yes
 nguon: gemini
 timanh: Vietnam forest nature; Vietnamese animals landscape
 images:
+  - Cuc Phuong 01.jpg | Vườn quốc gia Cúc Phương, Việt Nam
+  - Cuc Phuong Map.JPG | Bản đồ Vườn quốc gia Cúc Phương
+  - Acanthosaura Cúc Phương 11.jpg | Loài Acanthosaura ở Vườn quốc gia Cúc Phương
 videos:
   - OLJtS1wfH6k | Bài giảng cùng bài trên YouTube.
   - 9ujVeu1USqA | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

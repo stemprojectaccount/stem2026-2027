@@ -3,6 +3,13 @@ id: van-9-1-unit-1
 title: Thế giới kì ảo
 timanh: Vietnamese Dong Ho painting; old Han Nom book
 images:
+  - Tranh Đông Hồ Ông Táo.jpg | Tranh Đông Hồ vẽ ông Táo
+  - Dong Ho painting - Nhan nghia.jpg | Tranh Đông Hồ Nhân nghĩa, khắc gỗ
+  - Dong Ho painting - Dai cat.jpg | Tranh Đông Hồ Đại cát
+  - Dong Ho painting - Ly Ngu vong nguyet.jpg | Tranh Đông Hồ Cá chép trông trăng
+  - Hai ba trung Dong Ho painting.jpg | Tranh Đông Hồ Hai Bà Trưng cưỡi voi
+  - Tranh Đông Hồ - Cá chép.jpg | Tranh Đông Hồ vẽ cá chép
+  - Tranh Đông Hồ vẽ Phù Đổng Thiên Vương.jpg | Tranh Đông Hồ vẽ Phù Đổng Thiên Vương
 videos:
 ---
 ## Mục tiêu

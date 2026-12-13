@@ -3,6 +3,8 @@ id: tin-8-2-lesson-9a
 title: Tạo đầu trang, chân trang cho văn bản
 timanh: page number book; book page header
 images:
+  - Header in a book.jpg | Tiêu đề đầu trang trong một cuốn sách
+  - First folio, header, pg13.png | Tiêu đề trang 13, First Folio
 videos:
   - qYYCF6ruAFI | Bài giảng làm từng thao tác thêm đầu trang, chân trang để em làm theo trên máy.
   - BwPm65YT_4Y | Bài giảng trên kênh VietJack Tiểu học & THCS.

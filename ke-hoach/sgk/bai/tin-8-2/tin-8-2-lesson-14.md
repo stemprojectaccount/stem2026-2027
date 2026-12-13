@@ -3,6 +3,12 @@ id: tin-8-2-lesson-14
 title: Cấu trúc điều khiển
 timanh: robot vacuum cleaner; loop flowchart
 images:
+  - Flowchart Program.png | Ký hiệu sơ đồ khối chương trình
+  - Flowchart Sistem.png | Ký hiệu sơ đồ khối hệ thống
+  - Flowchart icon.svg | Biểu tượng đơn giản của sơ đồ khối
+  - Flowchart sw wdt baremetal.svg | Sơ đồ ứng dụng nhúng có bộ đếm watchdog
+  - Coradir TITO selection flowchart en.svg | Sơ đồ lựa chọn theo chuỗi câu hỏi
+  - BlackMirror Bandersnatch Path v1.3.svg | Sơ đồ nhánh của phim Bandersnatch
 videos:
   - 7eQssdDo0_Q | Bài giảng trình bày cấu trúc tuần tự, rẽ nhánh, lặp kèm khối lệnh Scratch.
   - k2Fao09vFvo | Bài giảng trên kênh VietJack Tiểu học & THCS.

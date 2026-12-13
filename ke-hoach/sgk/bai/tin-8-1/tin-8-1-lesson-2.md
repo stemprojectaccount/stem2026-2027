@@ -3,6 +3,10 @@ id: tin-8-1-lesson-2
 title: Thông tin trong môi trường số
 timanh: data center servers; fake news
 images:
+  - Binary-code.png | Dãy mã nhị phân kiểu ma trận
+  - Binary Code.jpg | Hình minh hoạ mã nhị phân
+  - Binary-inscription in memory-stone.jpg | Bia đá khắc mã nhị phân
+  - Memorial stones at Ralph Baer memorial including the stone with the binary inscription, high resolution.jpg | Các bia đá có mã nhị phân
 videos:
   - xGF-8cBeTZo | Giảng đúng bài này theo sách Kết nối tri thức, có đặc điểm của thông tin số.
   - -EOi25Ad0bY | Bài giảng trên kênh VietJack Tiểu học & THCS.

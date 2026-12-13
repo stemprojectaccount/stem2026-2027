@@ -4,6 +4,13 @@ title: Thách thức thứ hai
 nguon: gemini
 timanh: reading challenge books; book fair community
 images:
+  - Marburg asv2022-02 img06 Reitgasse.jpg | Hiệu sách N.G. Elwert ở Marburg, Đức
+  - Paris 75005 Quai de Montebello Bouquinistes 20071014.jpg | Quầy sách cũ ở bờ kè Paris, Pháp
+  - Bookseller 1919.png | Tranh minh họa người bán sách năm 1919
+  - Richard Booth's Bookshop 09.jpg | Hiệu sách Richard Booth ở Hay-on-Wye, Wales
+  - Collected bookshop, Durham.jpg | Hiệu sách chỉ bán tác phẩm của nữ tác giả, Durham, Anh
+  - Books, anyone? Haslam's Book Store, St. Petersburg, Florida, interior.jpg | Hiệu sách Haslam's ở St. Petersburg, Florida, Mỹ
+  - Bookshop in Halytskyi District, Lviv, Ukraine - July, 2019.jpg | Hiệu sách ở quận Halytskyi, Lviv, Ukraina
 videos:
 ---
 ## Mục tiêu

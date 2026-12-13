@@ -5,6 +5,9 @@ checked: yes
 nguon: gemini
 timanh: South Africa map; Cape Town city
 images:
+  - Cape Town (ZA), Wale Street -- 2024 -- 3536.jpg | Nhà nhiều màu trên phố Wale, Cape Town, Nam Phi
+  - CapeTown CityHall.jpg | Tòa thị chính Cape Town, Nam Phi
+  - Mardi Gras, Cape Town (P1050737).jpg | Cửa hàng trang phục ở Cape Town, Nam Phi
 videos:
   - WlS7rjaYFRE | Bài giảng cùng bài trên YouTube.
   - 3SpkkquCSgo | Bài giảng trên kênh VietJack Tiểu học & THCS.

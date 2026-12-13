@@ -3,6 +3,9 @@ id: van-8-1-item-009
 title: Viết bài văn kể lại một chuyến đi (tham quan một di tích lịch sử, văn hoá)
 timanh: Temple of Literature Hanoi; Khue Van Cac
 images:
+  - Main gate of the Temple of Literature, Hanoi, Vietnam, 20240123 0929 3068.jpg | Cổng chính Văn Miếu, Hà Nội
+  - Constellation of Literature pavilion, Temple of Literature, Hanoi, Vietnam, 20240123 0939 3103.jpg | Gác Khuê Văn Các ở Văn Miếu
+  - Temple of Literature, 2003 July Hanoi.jpg | Văn Miếu, Hà Nội, tháng 7 năm 2003
 videos:
   - 6RO4GI9BzW0 | Hướng dẫn từng bước viết bài văn kể lại một chuyến đi.
   - AuA1ZoFZwGY | Bài giảng trên kênh VietJack Tiểu học & THCS.

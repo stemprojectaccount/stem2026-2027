@@ -5,6 +5,8 @@ checked: yes
 nguon: gemini
 timanh: school campus Vietnam; students in classroom
 images:
+  - Students in a high school classroom in North Carolina 09.jpg | Học sinh trong lớp học ở North Carolina, Mỹ
+  - A public high school teacher in a classroom in the United States 08.jpg | Giáo viên và học sinh trong lớp học ở Mỹ
 videos:
   - MDcK4jU4RnA | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---

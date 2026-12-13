@@ -3,6 +3,14 @@ id: tin-7-2-lesson-11
 title: Tạo bài trình chiếu
 timanh: classroom presentation projector; LibreOffice Impress
 images:
+  - Microsoft Office PowerPoint (2000–03).svg | Logo PowerPoint của Office 2000 và XP
+  - Microsoft PowerPoint 2013-2019 logo.svg | Logo Microsoft PowerPoint 2013-2019
+  - Microsoft Office PowerPoint (2025–present).svg | Logo PowerPoint từ năm 2025
+  - Microsoft PowerPoint Logo.png | Logo Microsoft PowerPoint mới
+  - Logo Microsoft PowerPoint.svg | Biểu tượng logo Microsoft PowerPoint
+  - Office 2019-Word-Visio.jpg | Các ứng dụng Office 2019 gồm Word, Excel, PowerPoint
+  - BenQ DLP projector MP515 20101213.jpg | Máy chiếu DLP BenQ MP515
+  - A projector at the wiki training.jpg | Máy chiếu trong buổi đào tạo wiki
 videos:
   - zLuIrs4_DvU | Giảng đúng bài này theo sách Kết nối tri thức, có trang tiêu đề và trang nội dung.
   - 41-aBRvpY0o | Bài giảng trên kênh VietJack Tiểu học & THCS.

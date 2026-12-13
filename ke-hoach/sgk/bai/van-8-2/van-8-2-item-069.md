@@ -4,6 +4,13 @@ title: Về đích: Ngày hội với sách
 nguon: gemini
 timanh: book festival community; reading event students
 images:
+  - Library of Congress National Book Festival - 2025 - 21.jpg | Ngày hội Sách Quốc gia 2025, Thư viện Quốc hội Mỹ
+  - Judy Blume, National Book Festival 2009.jpg | Nhà văn Judy Blume tại Ngày hội Sách Quốc gia 2009
+  - Boston Book Festival 2023.jpg | Ngày hội sách trên quảng trường Copley, Boston, Mỹ
+  - Stall enclosure of Pune Book Festival 2025.jpg | Gian hàng Hội sách Pune 2025, Ấn Độ
+  - Gaithersburg Book Festival 2024-05-18 154729-kennedy-ryan.jpg | Nhà văn Kennedy Ryan tại Hội sách Gaithersburg 2024
+  - Pragati Maidan Book Fair 4.jpg | Hội sách Pragati Maidan, Ấn Độ
+  - Cute little boy in Ekushe book fair Bangladesh.jpg | Em bé tại hội sách Ekushe ở Dhaka, Bangladesh
 videos:
   - -S5kXpOFLik | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---

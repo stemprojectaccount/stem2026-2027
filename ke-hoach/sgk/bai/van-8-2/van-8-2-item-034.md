@@ -4,6 +4,13 @@ title: Thực hành tiếng Việt
 nguon: gemini
 timanh: Vietnamese literature classroom; writer writing at wooden desk
 images:
+  - Đình Bảng communal house.JPG | Đình làng Đình Bảng, công trình cổ
+  - Gate Dinh Bang communal house.JPG | Cổng đình làng Đình Bảng
+  - Đình Làng Cổ Luỹ.jpg | Ảnh chụp đình làng Cổ Luỹ
+  - Đình làng Dư Khánh, Ninh Hải, Ninh Thuận.jpg | Đình làng Dư Khánh, Ninh Thuận
+  - Đình làng Tử đôi 01072009381.jpg | Đình làng Tử Đôi, thờ thành hoàng làng
+  - Cổng làng Then.jpg | Cổng làng Then, xây gần 100 năm trước
+  - Cổng làng Thanh Lương nhìn từ xa.JPG | Cổng làng Thanh Lương nhìn từ xa
 videos:
 ---
 ## Mục tiêu

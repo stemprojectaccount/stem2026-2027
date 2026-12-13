@@ -4,6 +4,9 @@ title: Trình bày ý kiến về một vấn đề trong đời sống được
 nguon: gemini
 timanh: book discussion students; classroom presentation speaking
 images:
+  - Student reading a book in the library.jpg | Học sinh đọc sách trong thư viện.
+  - Student reading.jpg | Học sinh đang đọc sách.
+  - A student reading a text book.jpg | Học sinh đọc sách giáo khoa.
 videos:
 ---
 ## Mục tiêu

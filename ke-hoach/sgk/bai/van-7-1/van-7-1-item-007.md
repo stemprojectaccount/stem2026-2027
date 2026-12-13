@@ -3,6 +3,9 @@ id: van-7-1-item-007
 title: Ngàn sao làm việc (Võ Quảng)
 timanh: Milky Way night sky; Big Dipper constellation
 images:
+  - Milky way1.jpg | Dải Ngân Hà trải dài trên bầu trời đêm
+  - Laser Towards Milky Ways Centre.jpg | Tia laser hướng về tâm Dải Ngân Hà
+  - Copper Breaks State Park with the Milky Way Galaxy.jpg | Ngắm sao đêm tại công viên Copper Breaks, Mỹ
 videos:
   - w4obbVJC-Cw | Giảng từng hình ảnh sao trong bài thơ, nên xem sau khi em đã đọc thơ.
   - BIc_SuDhUys | Bài giảng trên kênh VietJack Tiểu học & THCS.

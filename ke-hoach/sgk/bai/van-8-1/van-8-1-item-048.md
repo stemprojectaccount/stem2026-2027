@@ -2,6 +2,9 @@
 id: van-8-1-item-048
 title: Lai Tân (Hồ Chí Minh)
 images:
+  - Parque Tao Dan, Ciudad Ho Chi Minh, Vietnam, 2013-08-15, DD 05.JPG | Công viên Tao Đàn, TP. Hồ Chí Minh
+  - District 3, Ho Chi Minh (LRM 20230822 101244).jpg | Vòng xoay ở Quận 3, TP. Hồ Chí Minh
+  - District 3, Ho Chi Minh (LRM 20230822 091333).jpg | Khách sạn Victory ở Quận 3, TP.HCM
 videos:
   - H45FS72KlEg | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:

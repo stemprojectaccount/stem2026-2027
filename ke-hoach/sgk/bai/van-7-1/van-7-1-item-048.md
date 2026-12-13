@@ -4,6 +4,9 @@ title: Thực hành tiếng Việt
 nguon: gemini
 timanh: vietnamese countryside landscape; traditional vietnam poetry book
 images:
+  - Terraced fields Sa Pa 3.jpg | Ruộng bậc thang ở Sa Pa, Việt Nam.
+  - Terraced Coffee Plants in Vietnam.jpg | Ruộng bậc thang trồng cà phê, Việt Nam.
+  - Fansipan cable car aerial view terraced rice fields Sa Pa Viet Nam.jpg | Cáp treo Fansipan bay qua ruộng bậc thang.
 videos:
 ---
 ## Mục tiêu

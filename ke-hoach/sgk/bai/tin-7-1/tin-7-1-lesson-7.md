@@ -3,6 +3,13 @@ id: tin-7-1-lesson-7
 title: Tính toán tự động trên bảng tính
 timanh: spreadsheet formula cell; spreadsheet animation
 images:
+  - Citizen SLD-100NR calculator.jpg | Máy tính bỏ túi Citizen chạy bằng pin mặt trời
+  - Sharp Scientific Calculator.jpg | Máy tính khoa học Sharp EL-546R
+  - Metalmate Calculator 02.jpg | Máy tính chuyên dụng Metalmate
+  - Aurora electronic calculator DT210 08.jpg | Máy tính điện tử Aurora DT210
+  - Calculator – Calc fx-991ms.svg | Máy tính khoa học fx-991ms
+  - HP 35 Calculator.jpg | Máy tính HP 35 cổ điển
+  - Texas Instruments Longines Symphonette Calculator 1st version.jpg | Máy tính Texas Instruments Longines Symphonette
 videos:
   - kBGEloWB70w | Giảng đúng bài này theo sách Kết nối tri thức, có thao tác nhập và sao chép công thức.
   - woRdEcI-LaQ | Bài giảng trên kênh VietJack Tiểu học & THCS.

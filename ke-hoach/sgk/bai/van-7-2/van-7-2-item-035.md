@@ -4,6 +4,11 @@ title: Thực hành tiếng Việt
 nguon: gemini
 timanh: vietnamese school classroom; students reading books
 images:
+  - Page from the Alphabet Children's Book.png | Trang sách bảng chữ cái cho trẻ em
+  - Book page Xmas decoration Dokk1 library.jpg | Trang sách cũ làm trang trí Giáng sinh
+  - Book page Xmas angel Dokk1 library 02.jpg | Thiên thần trang trí làm từ trang sách
+  - The butterfly book (Page 277) BHL21686245.jpg | Trang sách hướng dẫn về các loài bướm
+  - Open book Pinhead icon.svg | Biểu tượng sách mở đơn giản
 videos:
 ---
 ## Mục tiêu

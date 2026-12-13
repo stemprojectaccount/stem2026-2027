@@ -4,6 +4,8 @@ title: Lời sông núi
 nguon: gemini
 timanh: vietnamese flag landscape; ancient scroll poetry
 images:
+  - Dai Trung gate, Temple of Literature, Hanoi, Vietnam, 20240123 0929 3066.jpg | Cổng Đại Trung của Văn Miếu, Hà Nội
+  - Temple of Literature, 2003 July Hanoi 13.jpg | Khung cảnh Văn Miếu ở Hà Nội
 videos:
 ---
 ## Mục tiêu

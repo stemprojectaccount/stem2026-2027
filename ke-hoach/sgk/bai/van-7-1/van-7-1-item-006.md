@@ -2,6 +2,8 @@
 id: van-7-1-item-006
 title: Thực hành tiếng Việt
 images:
+  - Children's playground in the sanatorium park in Shklo.jpg | Sân chơi trẻ em trong công viên ở Shklo, Ukraina.
+  - Luang Prabang SOS Children-s village 20110416-07.jpg | Làng trẻ em SOS ở Luang Prabang, Lào.
 videos:
 ---
 ## Mục tiêu

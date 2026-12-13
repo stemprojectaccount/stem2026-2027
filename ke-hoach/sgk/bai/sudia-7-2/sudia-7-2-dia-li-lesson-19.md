@@ -5,6 +5,9 @@ checked: yes
 nguon: gemini
 timanh: Antarctica landscape; South Pole ice sheet
 images:
+  - Adelie penguins in the South Shetland Islands.jpg | Chim cánh cụt Adelie ở quần đảo South Shetland
+  - Adelie Penguins on iceberg.jpg | Chim cánh cụt Adelie trên tảng băng trôi
+  - King Penguins (Youngs).jpg | Chim cánh cụt vua ở Gold Harbour
 videos:
   - eEZZ9Ul14qo | Bài giảng cùng bài trên YouTube.
   - 7Jve3ZlYRhU | Bài giảng trên kênh VietJack Tiểu học & THCS.

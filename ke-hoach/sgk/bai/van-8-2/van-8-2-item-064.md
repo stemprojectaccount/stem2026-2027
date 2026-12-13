@@ -4,6 +4,12 @@ title: Đọc như một hành trình
 nguon: gemini
 timanh: reading journey books; reading community
 images:
+  - Mother reading to child 1850.png | Người mẹ đọc sách cho con, tranh năm 1850
+  - A young child is focused on reading a worn yellow book while sitting in a comfortable environment.jpg | Em bé chăm chú đọc quyển sách cũ màu vàng
+  - Child reading board books at a bookstore.jpg | Em bé đọc sách bìa cứng ở hiệu sách
+  - Child and adult point to pages in an open book during a daytime reading.jpg | Em bé và người lớn cùng chỉ vào trang sách
+  - A child reading a book from Pratham Books - Flickr - Pratham Books.jpg | Em bé đọc sách của nhà xuất bản Pratham Books
+  - A child reading a book by Pratham Books - Flickr - Pratham Books (3).jpg | Em bé đọc sách của Pratham Books, nhà xuất bản phi lợi nhuận
 videos:
   - SjNUpZ5fO30 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---

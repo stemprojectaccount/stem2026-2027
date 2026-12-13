@@ -3,6 +3,9 @@ id: van-8-1-item-005
 title: Quang Trung đại phá quân Thanh (trích Hoàng Lê nhất thống chí, Ngô gia văn phái)
 timanh: Quang Trung monument; Dong Da mound festival
 images:
+  - Quang Trung statue 02.jpg | Tượng vua Quang Trung trước Bảo tàng Quang Trung
+  - Tượng đài Quang Trung 2.jpg | Tượng đài Quang Trung ở Bảo tàng Quang Trung
+  - Quang Trung Nguyễn Huệ, Gò Đống Đa.JPG | Tượng Quang Trung Nguyễn Huệ ở Gò Đống Đa
 videos:
   - CmFCf65Gkc4 | Giảng diễn biến trận đánh và hình tượng vua Quang Trung.
   - 00WX3GIZ2zs | Bài giảng trên kênh VietJack Tiểu học & THCS.

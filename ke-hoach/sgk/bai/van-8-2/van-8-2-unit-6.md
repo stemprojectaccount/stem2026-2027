@@ -3,6 +3,9 @@ id: van-8-2-unit-6
 title: Chân dung cuộc sống
 timanh: Vietnam street vendor; Vietnam market
 images:
+  - Mona Lisa, by Leonardo da Vinci, from C2RMF retouched.jpg | Tranh Mona Lisa của Leonardo da Vinci
+  - John Jay (Gilbert Stuart portrait).jpg | Chân dung John Jay của Gilbert Stuart
+  - Joseph Ducreux (French) - Self-Portrait, Yawning - Google Art Project.jpg | Tự họa ngáp của Joseph Ducreux
 videos:
 ---
 ## Mục tiêu

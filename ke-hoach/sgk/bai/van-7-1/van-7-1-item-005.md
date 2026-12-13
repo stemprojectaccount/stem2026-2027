@@ -3,6 +3,9 @@ id: van-7-1-item-005
 title: Đi lấy mật (trích Đất rừng phương Nam, Đoàn Giỏi)
 timanh: Apis dorsata honeycomb; melaleuca forest Vietnam
 images:
+  - European honey bee extracts nectar.jpg | Ong mật châu Âu đang hút mật hoa.
+  - Apis mellifera flying.jpg | Ong mật bay về tổ.
+  - Apis mellifera - Cirsium arvense - Keila.jpg | Ong mật thụ phấn cho hoa cỏ kế.
 videos:
   - XmWPVsrrjzM | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - 6fpOEzjRrMo | Bài giảng trên kênh VietJack Tiểu học & THCS.

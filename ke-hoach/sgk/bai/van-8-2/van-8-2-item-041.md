@@ -4,6 +4,13 @@ title: Trình bày ý kiến về một vấn đề xã hội (văn học trong 
 nguon: gemini
 timanh: literature and life; books reading community
 images:
+  - Giuseppe Maria Crespi - Bookshelves - WGA05755.jpg | Tranh vẽ kệ sách của Giuseppe Maria Crespi
+  - Bookshelves in Hove Library 2025-08-20.jpg | Kệ sách trong Thư viện Hove, Anh
+  - Bologna, Museo internazionale e biblioteca della musica (2).jpg | Thư viện âm nhạc quốc tế ở Bologna, Ý
+  - Bookshelves in Faculty of Arts Library, Chulalongkorn University.jpg | Kệ sách Thư viện Đại học Chulalongkorn, Thái Lan
+  - Bookshelves at Mansueto Library, Kiboga.jpg | Kệ sách Thư viện Mansueto ở Kiboga, Uganda
+  - Bookshelves Suzzallo Allen Library University of Washington Seattle Washington 2026.jpg | Kệ sách Thư viện Suzzallo, Đại học Washington, Mỹ
+  - Covers of magazines and newspapers Ron Edmonds.jpg | Bìa báo và tạp chí, ảnh của Ron Edmonds
 videos:
   - 21nSza2xXto | Bài giảng cùng bài trên YouTube.
   - 51rGWrRA-wE | Bài giảng trên kênh VietJack Tiểu học & THCS.

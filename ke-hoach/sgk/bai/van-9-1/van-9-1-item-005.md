@@ -3,6 +3,15 @@ id: van-9-1-item-005
 title: Dế chọi (Bồ Tùng Linh)
 timanh: cricket fighting China; field cricket
 images:
+  - Cricket fighting in China.JPG | Đấu dế ở Trung Quốc
+  - Cricket fighting - container of crickets.jpg | Hộp đựng dế dùng cho trò đấu dế
+  - The Fighting Cricket.png | Minh họa thế kỷ 19 cảnh trong truyện Dế chọi
+  - Grillenkampf in China 1903.jpg | Đấu dế ở Trung Quốc năm 1903
+  - Shanghai Urban History Development Museum, Cricket Fighting (10178958006).jpg | Bảo tàng Thượng Hải trưng bày cảnh đấu dế
+  - A cricket match- tickling crickets with rats' whiskers to encourage them to fight. (1910).jpg | Đấu dế năm 1910, dùng râu chuột kích dế
+  - Native sport in China- a cricket fight. (1903).jpg | Thú đấu dế bản địa ở Trung Quốc năm 1903
+  - Pu Songling.jpg | Ảnh chân dung tác giả Bồ Tùng Linh
+  - Cricket cages gourd and ivory 18th-19th centuries CE Qing Dynasty (1644-1911 CE) Beijing China.jpg | Lồng dế bằng bầu và ngà, thời nhà Thanh
 videos:
   - lPsI1sCt86s | Giảng kĩ các chặng của cốt truyện và chi tiết người hoá dế.
   - mmMdFysWe2E | Bài giảng trên kênh VietJack Tiểu học & THCS.

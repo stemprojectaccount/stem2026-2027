@@ -3,6 +3,15 @@ id: tin-7-2-lesson-15
 title: Thuật toán tìm kiếm nhị phân
 timanh: binary search algorithm; dictionary pages
 images:
+  - Latin dictionary.jpg | Bộ từ điển tiếng Latinh nhiều tập
+  - Dictionary indents headon.jpg | Từ điển có chỉ mục ở mép trang
+  - Diccionario-basico-escolar 2010.jpg | Từ điển cơ bản dành cho học sinh
+  - Serbian-English and English-Serbian dictionaries.jpg | Từ điển Serbia-Anh và Anh-Serbia
+  - Auerbach open.jpg | Từ điển Thụy Điển và Đức mở ra
+  - Rotary phone 1946 phone book Workhouse Svendborg.jpg | Điện thoại quay số năm 1946 bên danh bạ
+  - San Francisco and Bay counties telephone directory (1917) (14570058278).jpg | Danh bạ điện thoại San Francisco năm 1917
+  - Page 33 of the 1919 Central Ontario telephone directory, showing numbers for Deseronto. (5884134337).jpg | Trang danh bạ điện thoại Ontario, Canada, 1919
+  - National Telephone Directory from October 1896.jpg | Danh bạ điện thoại quốc gia tháng 10 năm 1896
 videos:
   - qPS1RRoBqDg | Giảng đúng bài này theo sách Kết nối tri thức, có mô phỏng cách chia đôi danh sách.
   - DVV0VavdEAU | Bài giảng trên kênh VietJack Tiểu học & THCS.

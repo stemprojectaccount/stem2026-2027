@@ -3,6 +3,14 @@ id: tin-7-2-lesson-12
 title: Định dạng đối tượng trên trang chiếu
 timanh: color contrast text; LibreOffice Impress slide
 images:
+  - Burger clip art.png | Clip art hình bánh hamburger
+  - Soft drink clip art.png | Clip art hình nước ngọt
+  - Red peas clip art.png | Clip art hình đậu đỏ
+  - Cliparts (examples).png | Một số ví dụ về clip art
+  - Weighing machine clip art.png | Clip art hình chiếc cân
+  - Coffee in a cup clip art.png | Clip art hình cà phê trong cốc
+  - Plate clip art 1.png | Clip art hình chiếc đĩa
+  - Bread 6.png | Clip art hình lát bánh mì
 videos:
   - TCsgu7UwpQs | Giảng đúng bài này theo sách Kết nối tri thức, có chỉnh chữ và hình trên trang chiếu.
   - f0z-rC5bdus | Bài giảng trên kênh VietJack Tiểu học & THCS.

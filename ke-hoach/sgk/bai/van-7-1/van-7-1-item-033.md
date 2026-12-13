@@ -4,6 +4,9 @@ title: Thực hành tiếng Việt
 nguon: gemini
 timanh: Vietnamese school classroom; grammar lesson whiteboard
 images:
+  - View into a garden through an open ground floor window in Germany.jpg | Cửa sổ mở nhìn ra khu vườn ở Đức
+  - Open window Harlow Museum & Walled Gardens, Essex 01 lighter.jpg | Cửa sổ mở tại vườn Harlow, nước Anh
+  - A Japanese garden scene from a chickee in Keitaku-en.jpg | Khung cảnh vườn Nhật Bản ở Keitaku-en
 videos:
 ---
 ## Mục tiêu

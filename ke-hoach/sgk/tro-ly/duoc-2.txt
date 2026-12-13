@@ -1,0 +1,117 @@
+tin-8-1-lesson-1 | Two women operating ENIAC.gif | Hai phụ nữ vận hành máy ENIAC
+tin-8-1-lesson-1 | ENIAC Penn1.jpg | Hai bộ phận máy ENIAC được trưng bày
+tin-8-1-lesson-1 | ENIAC capacitors.jpg | Tụ điện của máy ENIAC
+tin-8-1-lesson-1 | Glen Beck and Betty Snyder program the ENIAC in building 328 at the Ballistic Research Laboratory.jpg | Hai người lập trình máy ENIAC
+tin-8-1-lesson-1 | Eniac Aberdeen.jpg | Máy ENIAC, máy tính điện tử số đầu tiên
+tin-8-1-lesson-1 | Arthur Burks, with a section of the ENIAC computer.jpg | Arthur Burks bên một phần máy ENIAC
+tin-8-1-lesson-1 | ENIAC Pennsylvania state historical marker.jpg | Bảng di tích lịch sử bang Pennsylvania
+tin-8-1-lesson-2 | Binary-code.png | Dãy mã nhị phân kiểu ma trận
+tin-8-1-lesson-2 | Binary Code.jpg | Hình minh hoạ mã nhị phân
+tin-8-1-lesson-2 | Binary-inscription in memory-stone.jpg | Bia đá khắc mã nhị phân
+tin-8-1-lesson-2 | Memorial stones at Ralph Baer memorial including the stone with the binary inscription, high resolution.jpg | Các bia đá có mã nhị phân
+tin-8-1-lesson-3 | Search Engine Results Page (SERP) Graphic Illustration.png | Trang kết quả tìm kiếm (SERP)
+tin-8-1-lesson-3 | Search-engine-diagram-en.svg | Sơ đồ khái niệm công cụ tìm kiếm
+tin-8-1-lesson-3 | You(search engine).jpg | Trang chủ công cụ tìm kiếm
+tin-8-1-lesson-3 | Homepage of Go! (Search Engine).png | Trang chủ công cụ tìm kiếm Go!
+tin-8-1-lesson-3 | Web Browser, Search Engine Page, Gear Cogwheel.png | Trình duyệt web và trang tìm kiếm
+tin-8-1-lesson-3 | Pros and cons of Search Engines, Knowledge Graphs and Large Language Modells, 2025.png | Bảng so sánh tìm kiếm, đồ thị tri thức và AI
+tin-8-1-lesson-3 | Navigateur Sepia 03-2021.png | Giao diện tìm kiếm Sepia bằng tiếng Pháp
+tin-8-1-lesson-3 | World Digital Library - Launch.png | Thư viện số thế giới ngày ra mắt
+tin-8-1-lesson-4 | Copyright-tan.png | Nhân vật minh hoạ bản quyền
+tin-8-1-lesson-4 | Copyright consent -- the 2-stage process.png | Quy trình xin phép bản quyền hai bước
+tin-8-1-lesson-4 | Copyright infringement diagram.svg | So sánh trộm cắp và xâm phạm bản quyền
+tin-8-1-lesson-4 | Anti-copyright notification.jpg | Thông báo phản đối bản quyền
+tin-8-1-lesson-4 | Factcheck1 by DCO.png | Áp phích tiếng Ả Rập về kiểm chứng thông tin
+tin-8-1-lesson-4 | Factcheck2 by DCO.png | Áp phích kiểm chứng thông tin trực tuyến
+tin-8-1-lesson-4 | ShadowBanning 1 by DCO.png | Áp phích về hiện tượng shadow ban
+tin-8-1-lesson-4 | STAY INFORMED 1 by DCO.png | Áp phích chống thông tin sai lệch
+tin-8-1-lesson-5 | Supermarket in recife, pernambuco, Brazil.jpg | Siêu thị ở Recife, Pernambuco, Brazil
+tin-8-1-lesson-5 | Supermarket, Ferney-Voltaire (EB190326).jpg | Siêu thị Grand Frais ở Ferney-Voltaire, Pháp
+tin-8-1-lesson-5 | Fredmeyer edit 1.jpg | Siêu thị Fred Meyer trên đường Lombard
+tin-8-1-lesson-5 | Plus Supermarket in Bulgaria.png | Siêu thị Plus mới khai trương ở Bulgaria
+tin-8-1-lesson-5 | Supermarket na Rua Santo Cristo, Rio de Janeiro.jpg | Siêu thị ở Rio de Janeiro, Brazil
+tin-8-1-lesson-7 | Pie-chart.jpg | Biểu đồ tròn vẽ bằng OpenOffice Calc
+tin-8-1-lesson-7 | Pie-chart.svg | Ví dụ về biểu đồ tròn
+tin-8-1-lesson-7 | Pie chart of century high school, santa ana california.png | Biểu đồ tròn trường Century ở California
+tin-8-1-lesson-7 | Animated pie chart green pink with legend.gif | Biểu đồ tròn động màu xanh và hồng
+tin-8-1-lesson-7 | Composition of Milk Pie Chart-mr.svg | Biểu đồ tròn thành phần của sữa
+tin-8-1-lesson-7 | Watertown, NY Population Line chart 1870-2020.svg | Biểu đồ dân số Watertown, New York, Hoa Kỳ
+tin-8-1-lesson-7 | ScientificGraphSpeedVsTime.svg | Biểu đồ đường tốc độ theo thời gian
+tin-8-1-lesson-7 | Line Graph GDP and Year.png | Biểu đồ đường chi tiêu giáo dục Ấn Độ theo năm
+tin-8-1-lesson-8a | Ted-screenshot.png | Trình soạn thảo Ted có bảng và ảnh
+tin-8-1-lesson-8a | CPT 8100 Word Processor Desktop Microcomputer 5185A65A.png | Máy soạn thảo văn bản CPT 8100
+tin-8-1-lesson-8a | GNU scientific word processor TeXmacs screenshot.png | Trình soạn thảo khoa học TeXmacs
+tin-8-1-lesson-8a | Japanese word processor printing image 2022-11-29.svg | Máy soạn thảo tiếng Nhật khi in
+tin-8-1-lesson-8a | Panasonic Personal Word Processor FW-U1P607.jpg | Máy soạn thảo cá nhân Panasonic FW-U1P607
+tin-8-1-lesson-8a | Akhar Indic Word Processor.png | Trình soạn thảo Akhar cho chữ Ấn Độ
+tin-8-1-lesson-8a | Philips 5002 word processor terminal (1).jpg | Thiết bị đầu cuối máy soạn thảo Philips 5002
+tin-8-1-lesson-8a | Astrohaus Freewrite Alpha Raven Black.png | Máy Freewrite Alpha màu đen
+tin-8-1-lesson-8b | Harpy-Hawk-Owl Photo Editing extreme.jpg | Ảnh ghép chỉnh sửa chim cú
+tin-8-1-lesson-8b | Before-and-after image of photo retouche on image of Tony Stark and a middle man and Iron Man (Cosplayers).jpg | Ảnh cosplay trước và sau khi chỉnh sửa
+tin-8-1-lesson-8b | 2021 Southwark Cathedral - image editing before and after.jpg | Nhà thờ Southwark ở Anh trước và sau khi sửa
+tin-8-1-lesson-8b | An example of photo editing in Tonality.png | Thanh trượt chỉnh sửa trong Tonality
+tin-8-2-lesson-9a | Header in a book.jpg | Tiêu đề đầu trang trong một cuốn sách
+tin-8-2-lesson-9a | First folio, header, pg13.png | Tiêu đề trang 13, First Folio
+tin-8-2-lesson-9b | Image cropping 133x1.jpg | Cắt ảnh theo tỉ lệ 1.33:1
+tin-8-2-lesson-9b | Image cropping 185x1.jpg | Cắt ảnh theo tỉ lệ 1.85:1
+tin-8-2-lesson-9b | Image cropping aspect ratios.jpg | Các tỉ lệ khung hình khi cắt ảnh
+tin-8-2-lesson-9b | Image cropping 155x1.jpg | Cắt ảnh theo tỉ lệ 1.55:1
+tin-8-2-lesson-9b | Cropping-a-photo.gif | Minh hoạ thao tác cắt ảnh
+tin-8-2-lesson-9b | Cropped card.jpg | Danh thiếp có dấu cắt trước khi cắt
+tin-8-2-lesson-10b | Neutral density filter demonstration.jpg | Kính lọc ND dùng khi chụp ảnh
+tin-8-2-lesson-10b | Cross-screen photo filter.jpg | Kính lọc cross-screen khi chụp ảnh
+tin-8-2-lesson-10b | B+W HTC-PL KSM MRC nano XS-Pro 77 mm collage.jpg | Kính lọc phân cực tròn B+W
+tin-8-2-lesson-10b | Pictures With Star filter 03.jpg | Ảnh chụp đêm với kính lọc hiệu ứng sao
+tin-8-2-lesson-10b | Filters 6187.jpg | Bốn kính lọc ảnh khác nhau
+tin-8-2-lesson-10b | 55mm Tiffen Polarizing filter (6979503930).jpg | Kính lọc phân cực Tiffen 55mm
+tin-8-2-lesson-11b | Zürich Stadthaus, Privacy Exhibition (Ank Kumar) 03.jpg | Triển lãm quyền riêng tư ở Zürich, Thụy Sĩ
+tin-8-2-lesson-11b | Zürich Stadthaus, Privacy Exhibition (Ank Kumar) 04.jpg | Triển lãm quyền riêng tư ở Zürich, Thụy Sĩ
+tin-8-2-lesson-11b | Zürich Stadthaus, Privacy Exhibition (Ank Kumar) 11.jpg | Triển lãm quyền riêng tư ở Zürich, Thụy Sĩ
+tin-8-2-lesson-11b | Zürich Stadthaus, Privacy Exhibition (Ank Kumar) 12.jpg | Triển lãm quyền riêng tư ở Zürich, Thụy Sĩ
+tin-8-2-lesson-11b | Freies Wissen Fellow Presentation.jpg | Buổi giới thiệu chương trình Freies Wissen
+tin-8-2-lesson-11b | UNC QEP Expo Presentation.jpg | Trình bày nghiên cứu tại UNC QEP Expo
+tin-8-2-lesson-12 | Python logo (icon only).svg | Logo ngôn ngữ lập trình Python
+tin-8-2-lesson-12 | Python Code.png | Một đoạn mã lệnh Python
+tin-8-2-lesson-12 | CPT-TheoryOfComp-Binary-Search-Python.png | Script tìm kiếm nhị phân bằng Python
+tin-8-2-lesson-12 | Fibonnacci-Python.png | Dãy Fibonacci viết bằng Python
+tin-8-2-lesson-12 | Python Turtle Graphics example.png | Ví dụ đồ hoạ Turtle bằng Python
+tin-8-2-lesson-12 | Python sul Terminale.jpg | Python chạy trên màn hình terminal
+tin-8-2-lesson-12 | Python, schema toku kodu v 1.png | Sơ đồ thông dịch mã Python
+tin-8-2-lesson-12 | Java code demonstrating source-code abilities.jpg | Ảnh chụp đoạn mã nguồn Java
+tin-8-2-lesson-13 | Binary image 1.png | Ảnh đen trắng biểu diễn bằng số 0 và 1
+tin-8-2-lesson-13 | Binary to Gray Code conversion method.jpg | Cách chuyển nhị phân sang mã Gray
+tin-8-2-lesson-13 | Binary Code (cropped and enhanced).jpg | Hình mã nhị phân đã được cắt
+tin-8-2-lesson-13 | Number-systems.svg | Sơ đồ quan hệ các tập hợp số
+tin-8-2-lesson-13 | Sets of Numbers (Without Complex Numbers).svg | Các tập hợp số không gồm số phức
+tin-8-2-lesson-14 | Flowchart Program.png | Ký hiệu sơ đồ khối chương trình
+tin-8-2-lesson-14 | Flowchart Sistem.png | Ký hiệu sơ đồ khối hệ thống
+tin-8-2-lesson-14 | Flowchart icon.svg | Biểu tượng đơn giản của sơ đồ khối
+tin-8-2-lesson-14 | Flowchart sw wdt baremetal.svg | Sơ đồ ứng dụng nhúng có bộ đếm watchdog
+tin-8-2-lesson-14 | Coradir TITO selection flowchart en.svg | Sơ đồ lựa chọn theo chuỗi câu hỏi
+tin-8-2-lesson-14 | BlackMirror Bandersnatch Path v1.3.svg | Sơ đồ nhánh của phim Bandersnatch
+van-7-2-item-004 | Green pond frog (Euphlyctis hexadactylus).jpg | Con ếch xanh ở ao
+van-7-2-item-004 | Frog and waterlily at Trustom Pond (12300).jpg | Ếch bò và hoa súng bên ao
+van-7-2-item-004 | 2013-09-05-frog-in-pond-1.jpg | Một con ếch trong ao
+van-7-2-item-004 | 2013-09-05-frog-in-pond-2.jpg | Một chú ếch khác trong ao
+van-7-2-item-004 | Water well in Yangdong Village.jpg | Giếng nước làng Yangdong, Hàn Quốc
+van-7-2-item-004 | Village Well Head - geograph.org.uk - 307406.jpg | Giếng nước làng Buscot, Vương quốc Anh
+van-7-2-item-007 | Rice Farmer in Hoi An, Vietnam.jpg | Nông dân bên ruộng lúa ở Hội An
+van-7-2-item-007 | Paddy field in Vietnam with farmer, 2009.jpg | Ruộng lúa Việt Nam với người nông dân
+van-7-2-item-007 | Agriculture in Vietnam with farmers.jpg | Nông trại trồng nhiều loại cây ở Việt Nam
+van-7-2-item-007 | Farmer in North Vietnam (near Lao Cai) - panoramio.jpg | Nông dân miền Bắc Việt Nam gần Lào Cai
+van-7-2-item-007 | Duck herding in harvested rice field, Vietnam.jpg | Đàn vịt đi qua ruộng lúa sau gặt
+van-7-2-item-007 | Vietnam - Rice fields near Da Lat.jpg | Ruộng lúa gần Đà Lạt, Việt Nam
+van-7-2-item-007 | Road and paddy fields in Sa Pa, Vietnam, 20240126 1203 3590.jpg | Con đường và ruộng lúa gần Sa Pa
+van-7-2-item-007 | Vietnamese rice fields.jpg | Ruộng lúa và thác nước ở Việt Nam
+van-7-2-item-011 | Oregon-spring-beach-cleanup-projects-by-ocean-blue-project.jpg | Tình nguyện viên dọn bãi biển, Oregon
+van-7-2-item-011 | Oregon-beach-cleanup-ocean-blue-project-volunteers.jpg | Dọn bãi biển ở Oregon, Hoa Kỳ
+van-7-2-item-011 | Coastal-cleanup-month-ocean-blue-projects.jpg | Hoạt động dọn dẹp bờ biển theo tháng
+van-7-2-item-011 | Beach-cleanup-reusable-bags-no-plastic-bags-by-ocean-blue-project.jpg | Dọn bờ biển, không dùng túi nilon
+van-7-2-item-011 | Volunteers participate in beach debris cleanup - 52751597181.jpg | Tình nguyện viên dọn rác trên bãi biển
+van-7-2-item-011 | Beaches cleanup volunteers (16749394444).jpg | Tình nguyện viên dọn các bãi biển
+van-7-2-item-013 | Page 81 illustration from The Fables of Æsop (Jacobs).png | Minh hoạ trong sách ngụ ngôn Aesop
+van-7-2-item-013 | Page 100 illustration from The Fables of Æsop (Jacobs).png | Hình minh hoạ trang 100, sách Aesop
+van-7-2-item-013 | Page 49 illustration from The Fables of Æsop (Jacobs).png | Tuyển tập ngụ ngôn có hình minh hoạ
+van-7-2-item-013 | Page 13 illustration from The Fables of Æsop (Jacobs).png | Minh hoạ truyện ngụ ngôn của Aesop
+van-7-2-item-013 | Page 130 illustration from The Fables of Æsop (Jacobs).png | Hình minh hoạ trang 130, sách Aesop
+van-7-2-item-013 | Page 89 illustration from The Fables of Æsop (Jacobs).png | Hình minh hoạ trang 89, sách Aesop

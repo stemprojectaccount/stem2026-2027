@@ -4,6 +4,9 @@ title: Trưởng giả học làm sang (trích, Mô-li-e)
 nguon: gemini
 timanh: rich man costume; funny theatrical play
 images:
+  - Pierre Mignard - Portrait de Jean-Baptiste Poquelin dit Molière (1622-1673) - Google Art Project (cropped).jpg | Chân dung Molière của Pierre Mignard
+  - Statue of Moliere Avignon opera.jpg | Tượng Molière ở Opéra d'Avignon
+  - Molière - Nicolas Mignard (1658).jpg | Molière, tranh của Nicolas Mignard, 1658
 videos:
   - Sb7fGtxXqwk | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - opO0BOf4BhI | Bài giảng trên kênh VietJack Tiểu học & THCS.

@@ -3,6 +3,9 @@ id: anh-7-1-unit-2
 title: Healthy living
 timanh: fresh vegetables market; lip balm
 images:
+  - Municipal Market of São Paulo city.jpg | Quầy rau củ ở chợ São Paulo, Brazil
+  - Fruits and vegetables in Analakely market in Antananarivo.jpg | Trái cây và rau củ ở chợ Analakely, Madagascar
+  - Fresh fruits and vegetables in 2020 09.jpg | Trái cây và rau củ tươi ở Stockholm
 videos:
   - v3SFetA6V_k | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - ChbaZtRwsi0 | Bài giảng trên kênh VietJack Tiểu học & THCS.

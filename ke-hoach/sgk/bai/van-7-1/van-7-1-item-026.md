@@ -4,6 +4,9 @@ title: Trình bày suy nghĩ về một vấn đề đời sống (được gợ
 nguon: gemini
 timanh: writing an opinion essay; expressing thoughts about life
 images:
+  - Student writing on a blackboard.jpg | Học sinh viết bài trên bảng lớp.
+  - Smiling Student Working on Assignments at Desk.jpg | Học sinh mỉm cười làm bài tập bên bàn.
+  - Students writing exams.jpg | Học sinh làm bài thi cuối năm.
 videos:
   - WeEnMXIBsZM | Bài giảng cùng bài trên YouTube.
   - 0l4nYuc1584 | Bài giảng trên kênh VietJack Tiểu học & THCS.

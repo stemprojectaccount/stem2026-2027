@@ -3,6 +3,14 @@ id: van-8-2-item-063
 title: Thách thức đầu tiên
 checked: yes
 images:
+  - Bookshelf of Sanko Library 1.jpg | Một góc kệ sách Thư viện Sanko, Nhật Bản
+  - Bookshelf of Sanko Library 2.jpg | Một góc kệ sách Thư viện Sanko, Nhật Bản
+  - Public Bookcase Rathaus Glienicke Nordbahn Germany.jpg | Tủ sách công cộng màu đỏ cạnh tòa thị chính Glienicke, Đức
+  - Wooden public bookcase Herendreef Heverlee.jpg | Tủ sách công cộng hình thoi ở Heverlee, Bỉ
+  - Orange public bookcase Geldenaaksebaan Heverlee.jpg | Tủ sách công cộng màu cam ở Heverlee, Bỉ
+  - Library of Congress main reading room alcove 4.jpg | Ngách phòng đọc chính của Thư viện Quốc hội Mỹ
+  - Rammohun Library And Free Reading Room - Kolkata 07.jpg | Phòng đọc Thư viện Rammohun, Kolkata, Ấn Độ
+  - Reading room of the State Library of Massachusetts-9318.jpg | Phòng đọc Thư viện Bang Massachusetts, Boston, Mỹ
 videos:
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-8-tap-hai.4700085484

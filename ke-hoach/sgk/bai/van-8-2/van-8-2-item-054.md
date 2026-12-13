@@ -4,6 +4,13 @@ title: Viết văn bản kiến nghị về một vấn đề của đời sốn
 nguon: gemini
 timanh: student writing; school petition paper
 images:
+  - Air pollution3.jpg | Ô nhiễm không khí từ các lò gạch
+  - Air pollution by diesel locomotive.jpg | Ô nhiễm không khí do đầu máy diesel ở Nga
+  - Particulate matter air pollution has numerous sources both natural and human-produced.webp | Bụi mịn có nhiều nguồn, cả tự nhiên và do người
+  - Air pollution by refrigerated truck Lille France 2018 janvier.jpg | Ô nhiễm không khí do xe tải lạnh ở Lille, Pháp
+  - AWAIR air pollution device Peckham Nov 2025.jpg | Thiết bị đo ô nhiễm không khí AWAIR ở Peckham, Anh
+  - Air pollution amid blue skies, the day after reopening from lockdown near Mumbai.jpg | Khí thải công nghiệp gần Mumbai, Ấn Độ
+  - Air pollution near homes.jpg | Nhà máy luyện nhôm gần nhà dân ở Shawinigan, Canada
 videos:
   - fN_O0RPVXRg | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - rCISnqIKxBw | Bài giảng trên kênh VietJack Tiểu học & THCS.

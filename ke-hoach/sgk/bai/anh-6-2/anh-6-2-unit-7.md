@@ -3,6 +3,9 @@ id: anh-6-2-unit-7
 title: Television
 timanh: television studio; remote control television
 images:
+  - 1990s Television Set.jpg | Tivi CRT trên giá, gắn đầu VCR
+  - Polytechnical Museum television set Volna 20150214 164839.jpg | Tivi Volna tại Bảo tàng Bách khoa
+  - Television receiver, model TRK-12, LACMA, October 2026.jpg | Máy thu hình TRK-12 tại LACMA, Mỹ
 videos:
   - r2ohXQS_ADc | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - tgh8WFkxMjY | Bài giảng trên kênh VietJack Tiểu học & THCS.

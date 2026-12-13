@@ -4,6 +4,14 @@ title: Đạo đức và văn hoá trong sử dụng công nghệ kĩ thuật s�
 nguon: gemini
 timanh: digital ethics; online culture
 images:
+  - Copyright-tan.png | Nhân vật minh hoạ bản quyền
+  - Copyright consent -- the 2-stage process.png | Quy trình xin phép bản quyền hai bước
+  - Copyright infringement diagram.svg | So sánh trộm cắp và xâm phạm bản quyền
+  - Anti-copyright notification.jpg | Thông báo phản đối bản quyền
+  - Factcheck1 by DCO.png | Áp phích tiếng Ả Rập về kiểm chứng thông tin
+  - Factcheck2 by DCO.png | Áp phích kiểm chứng thông tin trực tuyến
+  - ShadowBanning 1 by DCO.png | Áp phích về hiện tượng shadow ban
+  - STAY INFORMED 1 by DCO.png | Áp phích chống thông tin sai lệch
 videos:
   - HXdDLqJNk2E | Bài giảng cùng bài trên YouTube.
   - cgGv7FECwMU | Bài giảng trên kênh VietJack Tiểu học & THCS.

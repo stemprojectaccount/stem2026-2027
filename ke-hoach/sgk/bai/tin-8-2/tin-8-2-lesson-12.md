@@ -3,6 +3,14 @@ id: tin-8-2-lesson-12
 title: Từ thuật toán đến chương trình
 timanh: Scratch programming; algorithm flowchart
 images:
+  - Python logo (icon only).svg | Logo ngôn ngữ lập trình Python
+  - Python Code.png | Một đoạn mã lệnh Python
+  - CPT-TheoryOfComp-Binary-Search-Python.png | Script tìm kiếm nhị phân bằng Python
+  - Fibonnacci-Python.png | Dãy Fibonacci viết bằng Python
+  - Python Turtle Graphics example.png | Ví dụ đồ hoạ Turtle bằng Python
+  - Python sul Terminale.jpg | Python chạy trên màn hình terminal
+  - Python, schema toku kodu v 1.png | Sơ đồ thông dịch mã Python
+  - Java code demonstrating source-code abilities.jpg | Ảnh chụp đoạn mã nguồn Java
 videos:
   - G22HvXgNx1Q | Bài giảng đi từ lời kể tình huống đến thuật toán rồi đến chương trình Scratch.
   - f57-AVWDs6w | Bài giảng trên kênh VietJack Tiểu học & THCS.

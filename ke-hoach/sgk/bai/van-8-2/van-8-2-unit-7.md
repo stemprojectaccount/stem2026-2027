@@ -4,6 +4,9 @@ title: Tin yêu và ước vọng
 nguon: gemini
 timanh: open book reading; teenage students studying
 images:
+  - Sunrise over Benmore Range, New Zealand.jpg | Bình minh trên dãy Benmore, New Zealand
+  - Sunrise at viru bog.jpg | Bình minh tại đầm lầy Viru, Estonia
+  - Tessellated Pavement Sunrise Landscape.jpg | Bình minh tại Eaglehawk Neck, Tasmania, Úc
 videos:
 ---
 ## Mục tiêu

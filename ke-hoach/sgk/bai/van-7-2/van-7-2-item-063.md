@@ -4,6 +4,9 @@ title: Thách thức đầu tiên
 nguon: gemini
 timanh: book fair students; reading challenge project
 images:
+  - Reading book Ada Zangemann school France 2024 14.jpg | Học sinh Pháp đọc sách Ada & Zangemann
+  - Reading book Ada Zangemann school France 2024 05.jpg | Học sinh đọc sách Ada & Zangemann ở Pháp
+  - Reading book Ada Zangemann school France 2024 09.jpg | Lớp học đọc sách Ada & Zangemann
 videos:
 ---
 ## Mục tiêu

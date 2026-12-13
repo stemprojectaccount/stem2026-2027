@@ -4,6 +4,12 @@ title: Những ngôi sao xa xôi (trích, Lê Minh Khuê)
 nguon: gemini
 timanh: young Vietnamese volunteers; Truong Son trail
 images:
+  - Le Minh Khue2.JPG | Chân dung nhà văn Lê Minh Khuê
+  - Le Minh Khue 3.JPG | Chân dung nhà văn Lê Minh Khuê
+  - Le Minh Khue 1.JPG | Lê Minh Khuê chụp năm 2014
+  - Ho Chi Minh Trail (Colorized).jpg | Vận chuyển hàng trên đường Hồ Chí Minh
+  - Bike used in the Ho Chi Minh Trail.jpg | Xe đạp dùng trên đường Hồ Chí Minh
+  - Ho Chi Minh Trail network map.jpg | Bản đồ mạng lưới đường Hồ Chí Minh
 videos:
   - vDZVMZ5vKKM | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - 67dI0qGVRZ8 | Bài giảng trên kênh VietJack Tiểu học & THCS.

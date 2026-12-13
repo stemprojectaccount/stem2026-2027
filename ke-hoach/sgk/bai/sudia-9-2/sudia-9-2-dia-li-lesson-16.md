@@ -4,6 +4,9 @@ title: Vùng Duyên hải Nam Trung Bộ và Tây Nguyên
 nguon: gemini
 timanh: coastal landscape vietnam; central highlands nature
 images:
+  - Coffee and banana plantation in Uganda.jpg | Trồng cà phê xen chuối ở Uganda
+  - Coffee plantation in Kinkiizi in Kanungu District 02.jpg | Đồn điền cà phê ở Kanungu, Uganda
+  - Plantation Coffee Harvester Kaui 2020.jpg | Máy thu hoạch cà phê trên đồn điền
 videos:
   - yiR0v7ukuOo | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - chWGFarOl7I | Bài giảng trên kênh VietJack Tiểu học & THCS.

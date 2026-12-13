@@ -4,6 +4,9 @@ title: Thực hành tiếng Việt
 nguon: gemini
 timanh: Vietnamese poetry classroom; language exercise book
 images:
+  - Book of Knowledge 1919 Vol 20, Poetry Index Start.jpg | Mục lục thơ trong Book of Knowledge 1919.
+  - Poetry Anthology, a book printed by the Espresso Book Machine.jpg | Sách Poetry Anthology in bằng máy in sách.
+  - The Cambridge book of poetry and song (1882) (14779950072).jpg | Sách The Cambridge book of poetry and song, 1882.
 videos:
 ---
 ## Mục tiêu

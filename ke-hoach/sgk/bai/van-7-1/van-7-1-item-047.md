@@ -4,6 +4,9 @@ title: Mùa xuân nho nhỏ (Thanh Hải)
 nguon: gemini
 timanh: spring landscape vietnam; vietnamese spring poetry
 images:
+  - Hue Vietnam Perfume-River-03.jpg | Sông Hương và cầu Phú Xuân ở Huế
+  - Hue Vietnam Ferry-over-the-Perfume-River-01.jpg | Chiếc phà qua sông Hương ở Huế
+  - Huế - Vietnamese dragon boat operating as a tourist vessel on the Perfume River.jpg | Thuyền rồng chở khách du lịch trên sông Hương
 videos:
   - 4aPQMoiHWQs | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - KvxrSveiwho | Bài giảng trên kênh VietJack Tiểu học & THCS.

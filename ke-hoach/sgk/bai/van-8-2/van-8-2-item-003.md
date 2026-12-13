@@ -3,6 +3,9 @@ id: van-8-2-item-003
 title: Mắt sói (trích, Đa-ni-en Pen-nắc)
 timanh: gray wolf portrait; wolf eye
 images:
+  - Front view of a resting Canis lupus ssp.jpg | Sói xám đang nghỉ ngơi
+  - Eurasian wolf 2.jpg | Sói Á-Âu chụp tại Polar Zoo, Na Uy
+  - Scandinavian grey wolf Canis lupus.jpg | Sói xám vùng Scandinavia
 videos:
   - yZpmH6RIGpo | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - gDa057jvcZs | Bài giảng trên kênh VietJack Tiểu học & THCS.

@@ -3,6 +3,9 @@ id: van-7-1-item-017
 title: Đồng dao mùa xuân (Nguyễn Khoa Điềm)
 timanh: Ochna integerrima flowers; Truong Son trail
 images:
+  - Spring-pear-tree-blossom ForestWander.JPG | Hoa lê nở rộ vào mùa xuân
+  - Plum-tree-spring-blossom - West Virginia - ForestWander.jpg | Hoa mận nở vào mùa xuân
+  - Pink-tree-blossom-spring - West Virginia - ForestWander.jpg | Cây hoa màu hồng nở vào mùa xuân
 videos:
   - BG6_0zrQOpc | Giảng kĩ hình ảnh người lính trong bài thơ và cách gieo vần bốn chữ.
   - Iq-VaEJcMmg | Bài giảng trên kênh VietJack Tiểu học & THCS.

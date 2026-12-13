@@ -4,6 +4,9 @@ title: Thực hành tiếng Việt
 nguon: gemini
 timanh: green leaves; vietnamese school
 images:
+  - Tropical forest, Koh Chang, Thailand.jpg | Rừng nhiệt đới ở đảo Koh Chang, Thái Lan
+  - Dense lianas in a tropical lowland coastal forest in Mindanao, Philippines 02.jpg | Dây leo dày đặc trong rừng nhiệt đới ở Philippines
+  - Tropical evergreen jungle, Khao Lak, Thailand.jpg | Rừng nhiệt đới thường xanh ở Khao Lak, Thái Lan
 videos:
 ---
 ## Mục tiêu

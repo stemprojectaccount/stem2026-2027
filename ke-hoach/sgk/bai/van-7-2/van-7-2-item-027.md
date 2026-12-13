@@ -4,6 +4,11 @@ title: Thảo luận về vai trò của công nghệ đối với đời sống
 nguon: gemini
 timanh: technology discussion classroom; students group discussion
 images:
+  - Science Museum - Robots - Robot for autistic children (32781592346).jpg | Robot hỗ trợ trẻ tự kỷ
+  - Artaic Mosaic Fabrication Robot.png | Robot làm tranh khảm gạch mosaic
+  - Robot-cong-nghiep-the-he-moi.jpg | Robot công nghiệp thế hệ mới
+  - Laboratory robot Eve.jpg | Robot phòng thí nghiệm Eve
+  - Topo I robot without extended arms.png | Robot Topo I năm 1983
 videos:
   - XyeNQUQ0TZ0 | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - E0v4ctg53jE | Bài giảng trên kênh VietJack Tiểu học & THCS.

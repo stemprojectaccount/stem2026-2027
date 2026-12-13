@@ -4,6 +4,13 @@ title: Nhà văn và trang viết
 nguon: gemini
 timanh: Vietnamese writer portrait; open notebook and pen
 images:
+  - Fountain pen writing (literacy).jpg | Viết bằng bút máy trên giấy
+  - Noodler's Black fountain pen ink writing samples.jpg | Mẫu chữ viết bằng mực bút máy
+  - Lamy Fountain pen writing samples 2.jpg | Mẫu chữ viết bằng bút máy Lamy
+  - Billet-Doux - Japanese woman writing a letter on paper roll with an ink brush (1911 by Elstner Hilton).jpg | Phụ nữ Nhật viết thư bằng bút lông
+  - Four treasures of the study (chinese calligraphy set to the uninitiated), Gurgaon, near Delhi.jpg | Bộ văn phòng phẩm thư pháp Trung Hoa
+  - Inkstick.jpg | Thỏi mực truyền thống của thư pháp
+  - Bläcksten2.jpg | Nghiên mực, bút lông và thước chặn
 videos:
   - g5rCXgCbGmQ | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---

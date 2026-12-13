@@ -3,6 +3,9 @@ id: van-8-1-item-017
 title: Thu điếu (Nguyễn Khuyến)
 timanh: fishing pond Vietnam village; bamboo lane Vietnam
 images:
+  - Portrait painting of Mr Nguyễn Khuyến.jpg | Chân dung thi hào Nguyễn Khuyến
+  - Nguyễn Khuyến Street, Hanoi 01.jpg | Phố Nguyễn Khuyến, Hà Nội
+  - Thi hào Nguyễn Khuyến - Đời và thơ, Nguyễn Huệ Chi chủ biên, 1994.jpg | Sách Thi hào Nguyễn Khuyến, đời và thơ
 videos:
   - V8ESzpHUnbE | Giảng bức tranh thu và tâm trạng nhà thơ trong bài Thu điếu.
   - 6iQJ54DK87Y | Bài giảng trên kênh VietJack Tiểu học & THCS.

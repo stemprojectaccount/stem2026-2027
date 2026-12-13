@@ -3,6 +3,9 @@ id: anh-8-1-unit-6
 title: Lifestyles
 timanh: dog sled Alaska; igloo snow house
 images:
+  - Morning Jog.jpg | Chạy bộ buổi sáng trời nắng
+  - Jogging 20210116 161032.jpg | Chạy bộ trên đê sông Edo, Nhật Bản
+  - Joggers 02.jpg | Hai người đang chạy bộ
 videos:
   - QivW6JfZopc | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - EDcZNyuVvmA | Bài giảng trên kênh VietJack Tiểu học & THCS.

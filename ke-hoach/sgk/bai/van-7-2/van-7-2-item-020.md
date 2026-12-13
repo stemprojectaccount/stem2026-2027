@@ -4,6 +4,12 @@ title: Thực hành tiếng Việt
 nguon: gemini
 timanh: science fiction; futuristic technology
 images:
+  - Architeuthis dux 68146399.jpg | Mực khổng lồ Architeuthis dux
+  - Giant squid Architeuthis dux Steenstrup 1857 holotype specimen.jpg | Mẫu vật mực khổng lồ trong lọ
+  - Architeuthis dux NHMD-141565.png | Mẫu mực khổng lồ từ Skagen, Đan Mạch
+  - Architeuthis dux specimen F 88555.jpg | Mẫu mực khổng lồ trưng bày trong bảo tàng
+  - Kaliningrad - World Ocean Museum - Underwater vehicle.jpg | Phương tiện dưới nước tại bảo tàng Kaliningrad
+  - NOAA autonomous underwater vehicle.png | Robot tự hành dưới nước của NOAA
 videos:
 ---
 ## Mục tiêu

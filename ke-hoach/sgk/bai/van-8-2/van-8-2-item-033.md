@@ -4,6 +4,11 @@ title: Nhà thơ của quê hương làng cảnh Việt Nam (trích, Xuân Diệ
 nguon: gemini
 timanh: Xuân Diệu chân dung; làng quê Việt Nam tranh
 images:
+  - Xuan Dieu Street, Hanoi (7069140919).jpg | Phố Xuân Diệu, Hà Nội
+  - Xuan Dieu, West Lake, Hanoi (6923138322).jpg | Phố Xuân Diệu gần Hồ Tây, Hà Nội
+  - Xuan Dieu Street, Tay Ho, Hanoi, March 2012.jpg | Phố Xuân Diệu, Tây Hồ, tháng 3 năm 2012
+  - Flowers for sale on Xuan Dieu, Hanoi (6955574194).jpg | Bán hoa trên phố Xuân Diệu
+  - Florist, Xuan Dieu, Tay Ho (7069213271).jpg | Cửa hàng hoa trên phố Xuân Diệu
 videos:
   - AgYYNWS-uzw | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - g5rCXgCbGmQ | Bài giảng trên kênh VietJack Tiểu học & THCS.

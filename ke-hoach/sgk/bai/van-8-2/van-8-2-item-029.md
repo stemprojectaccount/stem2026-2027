@@ -4,6 +4,10 @@ title: Bài thơ về tiểu đội xe không kính (Phạm Tiến Duật)
 nguon: gemini
 timanh: military truck; poem book
 images:
+  - GAZ-63 truck.jpg | Xe tải GAZ-63 của Liên Xô
+  - Gaz 63 truck.png | Xe tải GAZ-63 dẫn động bốn bánh
+  - GAZ-63 was the best known, most popular, and longest produced Soviet truck pic1.jpg | Xe tải GAZ-63 phổ biến của Liên Xô
+  - GAZ-63 was the best known, most popular, and longest produced Soviet truck pic2.jpg | Xe tải GAZ-63 được sản xuất lâu nhất
 videos:
 ---
 ## Mục tiêu
