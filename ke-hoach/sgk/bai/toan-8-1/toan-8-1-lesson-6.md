@@ -2,7 +2,7 @@
 id: toan-8-1-lesson-6
 title: Hiệu hai bình phương. Bình phương của một tổng hay một hiệu
 images:
-  - Difference of squares visual proof.svg | Cắt bỏ hình vuông nhỏ cạnh b khỏi hình vuông cạnh a, rồi ghép phần còn lại với hình chữ nhật b × (a − b) để được hình chữ nhật có hai cạnh a − b và a; diện tích là (a − b)(a + b).
+  - Difference of squares visual proof.svg | Cắt hình vuông nhỏ cạnh b khỏi hình vuông cạnh a, rồi ghép phần còn lại thành hình chữ nhật có hai cạnh a − b và a + b; diện tích là (a − b)(a + b).
 videos:
   - uCRqHWb-1vE | Phân biệt hiệu hai bình phương với bình phương của một hiệu.
 sources:

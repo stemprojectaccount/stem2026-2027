@@ -128,47 +128,11 @@ AI nhìn ảnh và thấy chú thích hoặc ảnh chưa khớp bài. Mở ảnh
 - Vấn đề: Chú thích khẳng định hai góc bằng nhau nhưng ảnh không có kí hiệu bằng nhau; ngoài ra ảnh có nhiều kí hiệu lạ (Σ, δ, ψ, x) và kí hiệu vuông góc không liên quan, dễ gây nhiễu cho học sinh lớp 7.
 - Gợi ý: ĐỔI ẢNH: angle bisector two equal angles geometry
 
-## toan-7-2-lesson-31 – Toán 7 – Bài 31 Quan hệ giữa góc và cạnh đối diện trong một tam giác
-- Chú thích đang là: Góc vuông là góc lớn nhất. Cạnh đối diện dấu vuông đỏ là cạnh huyền, cũng là cạnh dài nhất.
-- Thấy trong ảnh: Một tam giác vuông màu xám, góc vuông ở bên trái phía dưới có kí hiệu vuông màu đỏ và chữ số màu đỏ '90°'.
-- Vấn đề: Chú thích nói 'góc vuông là góc lớn nhất' và 'cạnh huyền là cạnh dài nhất' nhưng ảnh không thể hiện các so sánh này; ngoài ra câu 'góc vuông là góc lớn nhất' chưa chính xác trong mọi tam giác.
-- Gợi ý: Tam giác vuông có kí hiệu góc vuông 90° ở một đỉnh; cạnh đối diện góc vuông là cạnh huyền.
-
-## toan-7-2-lesson-34 – Toán 7 – Bài 34 Sự đồng quy của ba đường trung tuyến, ba đường phân giác trong một tam giác
-- Chú thích đang là: Ba trung tuyến nét đứt nối đỉnh với trung điểm cạnh đối diện và gặp nhau ở điểm màu hồng.
-- Thấy trong ảnh: Tam giác có các đỉnh màu: A (xanh), B (tím), C (đỏ). Các cạnh AB màu đỏ, AC màu tím, BC màu xanh. Có các chấm nhỏ trên cạnh: trên BC có điểm chia a và a/2; trên AC có điểm chia b và b/2; trên AB có điểm chia c và c/2. Ở trong tam giác có một vòng tròn nhỏ màu hồng. Có các chữ cái a, b, c, a/2, b/2, c/2.
-- Vấn đề: Chú thích nói 'nét đứt' nhưng trong ảnh các đoạn nối không phải nét đứt; ngoài ra ảnh chỉ thể hiện các trung điểm trên cạnh chứ không vẽ rõ ba trung tuyến nối từ đỉnh.
-- Gợi ý: Ba trung điểm trên các cạnh được đánh dấu bằng chấm nhỏ; ba đường trung tuyến (nối đỉnh với trung điểm cạnh đối diện) cùng đi qua một điểm, biểu diễn bằng vòng tròn màu hồng.
-
 ## toan-7-2-lesson-36 – Toán 7 – Bài 36 Hình hộp chữ nhật và hình lập phương
 - Chú thích đang là: Dò cạnh AA₁, đường chéo mặt AC và đường chéo hình hộp AC₁ trên hình có ghi tên đỉnh.
 - Thấy trong ảnh: Hình hộp chữ nhật vẽ nét đen trên nền trắng, có các cạnh khuất nét đứt; chỉ thấy hai nhãn chữ B và D₁; không thấy nhãn A, A₁, C, C₁; không thấy đường chéo AC hay AC₁ được vẽ.
 - Vấn đề: Chú thích nhắc các điểm A, A₁, C, C₁ và đường chéo AC, AC₁ nhưng ảnh chỉ có nhãn B và D₁, không vẽ các đường chéo này.
 - Gợi ý: ĐỔI ẢNH: rectangular box edges diagonals labeled vertices
-
-## toan-7-2-item-034 – Toán 7 –  Vòng quay may mắn
-- Chú thích đang là: Sáu tia từ tâm đi qua sáu đỉnh chia một vòng tròn cùng tâm thành sáu phần bằng nhau. Dùng các tia này làm ranh giới các ô màu.
-- Thấy trong ảnh: Hai hình lục giác đều màu đen trên nền trắng. Hình bên trái là lục giác đều không có đường chéo. Hình bên phải là lục giác đều có ba đường chéo chính (nối các đỉnh đối diện) cắt nhau tại tâm, chia lục giác thành 6 tam giác đều. Không có màu sắc nổi bật, không có chữ hay số.
-- Vấn đề: Chú thích nói về vòng tròn và các ô màu, nhưng ảnh chỉ có hai hình lục giác đen trắng, không có vòng tròn, không có ô màu. Hình bên phải chia lục giác thành 6 tam giác bằng ba đường chéo, không phải bằng sáu tia từ tâm.
-- Gợi ý: Hai hình lục giác đều: hình bên trái chưa chia, hình bên phải được chia thành 6 tam giác đều bằng ba đường chéo nối các đỉnh đối diện.
-
-## toan-7-2-item-035 – Toán 7 –  Hộp quà và chân đế lịch để bàn của em
-- Chú thích đang là: Để làm chân đế lịch hở hai đầu, dùng ba mặt chữ nhật và bỏ hai đáy tam giác.
-- Thấy trong ảnh: Hình khai triển gồm ba hình chữ nhật màu vàng và hai hình tam giác màu xanh lá; không có số, phân số hay chữ cái.
-- Vấn đề: Chú thích nói 'bỏ hai đáy tam giác' nhưng ảnh vẫn vẽ hai tam giác màu xanh; chi tiết 'hở hai đầu' không thể hiện trong ảnh.
-- Gợi ý: Hình khai triển gồm ba mặt chữ nhật màu vàng và hai đáy tam giác màu xanh; nếu bỏ hai tam giác thì được chân đế lịch hở hai đầu.
-
-## toan-8-1-lesson-5 – Toán 8 – Bài 5 Phép chia đa thức cho đơn thức
-- Chú thích đang là: Với hình hộp chữ nhật, lấy thể tích chia diện tích đáy để tìm chiều cao. Ví dụ 2 dùng kích thước chứa biến.
-- Thấy trong ảnh: Hình hộp chữ nhật màu xanh đậm, vàng và đỏ, các đỉnh đánh dấu chấm đỏ; không có số, biến hay chữ cái.
-- Vấn đề: Ảnh chỉ là hình hộp chữ nhật, không có số đo, biến hay phép chia đa thức; chú thích nhắc 'ví dụ 2' và 'kích thước chứa biến' nhưng không thấy trong ảnh.
-- Gợi ý: Hình hộp chữ nhật minh họa quan hệ thể tích bằng diện tích đáy nhân chiều cao; cần thêm số đo cụ thể để minh họa phép chia đa thức.
-
-## toan-8-1-lesson-6 – Toán 8 – Bài 6 Hiệu hai bình phương. Bình phương của một tổng hay một hiệu
-- Chú thích đang là: Cắt bỏ hình vuông nhỏ rồi ghép hai phần còn lại thành hình chữ nhật có hai cạnh a − b và a + b.
-- Thấy trong ảnh: Ảnh minh họa gồm bốn hình: hình vuông cạnh a (ký hiệu a²); hình vuông đó bị cắt một hình vuông nhỏ cạnh b ở góc trên phải (ký hiệu b²), phần còn lại ghi a² − b²; phần trên được tách ra thành hình chữ nhật có cạnh b và a − b, gắn lên trên phần còn lại; cuối cùng ghép thành hình chữ nhật có cạnh a − b và a, ghi (a − b) · (a + b). Có các mũi tên chuyển bước, màu xanh nhạt cho hình lớn, hồng nhạt cho phần ghép thêm, viền đỏ mảnh.
-- Vấn đề: Chú thích nói hình chữ nhật có hai cạnh a − b và a + b, nhưng trên ảnh cạnh dài được ghi là a (không phải a + b); chỉ có biểu thức diện tích (a − b)(a + b) trong hình. Chi tiết a + b bị sai so với ảnh.
-- Gợi ý: Cắt bỏ hình vuông nhỏ cạnh b khỏi hình vuông cạnh a, rồi ghép phần còn lại với hình chữ nhật b × (a − b) để được hình chữ nhật có hai cạnh a − b và a; diện tích là (a − b)(a + b).
 
 ## toan-8-1-lesson-10 – Toán 8 – Bài 10 Tứ giác
 - Chú thích đang là: Đường chéo BD chia tứ giác thành hai tam giác ABD và BCD. Cách chia này cũng áp dụng cho tứ giác lồi bất kì.
@@ -176,14 +140,26 @@ AI nhìn ảnh và thấy chú thích hoặc ảnh chưa khớp bài. Mở ảnh
 - Vấn đề: Ảnh đen, không có nội dung gì để học sinh quan sát; chú thích mô tả hình vẽ và nhãn điểm ABD, BCD nhưng ảnh không thể hiện.
 - Gợi ý: ĐỔI ẢNH: quadrilateral diagonal BD triangles ABD BCD diagram
 
-## toan-8-1-lesson-11 – Toán 8 – Bài 11 Hình thang cân
-- Chú thích đang là: Hai cạnh nằm ngang là hai đáy song song. Đường nét đứt đi qua trung điểm hai đáy là trục đối xứng.
-- Thấy trong ảnh: Hình thang cân viền xanh dương trên nền trắng; hai cạnh nằm ngang song song, hai cạnh bên xiên đối xứng; không thấy đường nét đứt, không thấy trung điểm hay trục đối xứng, không có chữ cái hay con số.
-- Vấn đề: Chú thích nói có đường nét đứt là trục đối xứng nhưng ảnh không vẽ đường nét đứt này.
-- Gợi ý: Hình thang cân có hai đáy nằm ngang song song; trục đối xứng (nếu có) là đường thẳng đứng đi qua trung điểm hai đáy (chưa được vẽ trong ảnh).
-
 ## toan-8-1-lesson-15 – Toán 8 – Bài 15 Định lí Thalès trong tam giác
 - Chú thích đang là: Xét hình bên trái trong tam giác SBD. AC song song với BD nên SA chia SB bằng SC chia SD.
 - Thấy trong ảnh: Ảnh gồm hai hình vẽ hai hệ hai đường thẳng cắt nhau bởi hai đường thẳng song song có các điểm S, A, B, C, D. Phía trên có các tỉ lệ thức chứa giá trị tuyệt đối như |SA|/|AB| = |SC|/|CD|.
 - Vấn đề: Chú thích nói AC song song với BD nhưng trong hình AC và BD cắt nhau (hoặc không song song theo hệ thống đường thẳng đồng quy), và công thức chứa giá trị tuyệt đối không phù hợp với chương trình lớp 8.
 - Gợi ý: ĐỔI ẢNH: Thales theorem triangle
+
+## toan-8-1-lesson-5 – Toán 8 – Bài 5 Phép chia đa thức cho đơn thức
+- Chú thích đang là: Hình hộp chữ nhật minh họa quan hệ thể tích bằng diện tích đáy nhân chiều cao; cần thêm số đo cụ thể để minh họa phép chia đa thức.
+- Thấy trong ảnh: Hình hộp chữ nhật vẽ phối cảnh trên nền đen: mặt trên màu đỏ, mặt bên trái màu xanh dương, mặt bên phải màu vàng; các đỉnh là chấm đỏ, một số cạnh khuất vẽ nét đứt. Không có chữ, số đo, ký hiệu hay nhãn nào.
+- Vấn đề: Ảnh chỉ là hình khối không có số đo/nhãn, không gắn với nội dung phép chia đa thức cho đơn thức của Bài 5.
+- Gợi ý: ĐỔI ẢNH: algebra tiles polynomial division
+
+## toan-8-1-lesson-6 – Toán 8 – Bài 6 Hiệu hai bình phương. Bình phương của một tổng hay một hiệu
+- Chú thích đang là: Cắt bỏ hình vuông nhỏ cạnh b khỏi hình vuông cạnh a, rồi ghép phần còn lại với hình chữ nhật b × (a − b) để được hình chữ nhật có hai cạnh a − b và a; diện tích là (a − b)(a + b).
+- Thấy trong ảnh: Bốn hình trên nền đen/trong suốt, dùng màu xanh nhạt, hồng nhạt và trắng: (1) hình vuông ghi a²; (2) hình vuông bị khoét hình vuông nhỏ viền nét đứt ở góc trên bên phải, hình nhỏ ghi b², phần còn lại ghi a² − b², có nhãn b; (3) phần xanh ghi a² − b² ghép với hình hồng phía trên, có nhãn a − b; (4) hình xanh ghép với dải hồng bên phải, trong hình ghi (a − b) · (a + b). Không thấy nhãn a + b đứng riêng.
+- Vấn đề: Chú thích ghi hình chữ nhật cuối có cạnh là a, trong khi ảnh và công thức cho thấy cạnh còn lại phải là a + b, không phải a.
+- Gợi ý: Cắt hình vuông nhỏ cạnh b khỏi hình vuông cạnh a, rồi ghép phần còn lại thành hình chữ nhật có hai cạnh a − b và a + b; diện tích là (a − b)(a + b).
+
+## toan-8-1-lesson-11 – Toán 8 – Bài 11 Hình thang cân
+- Chú thích đang là: Hình thang cân có hai đáy nằm ngang song song; trục đối xứng (nếu có) là đường thẳng đứng đi qua trung điểm hai đáy (chưa được vẽ trong ảnh).
+- Thấy trong ảnh: Hình thang màu xanh dương viền đậm, đáy trên ngắn hơn đáy dưới, hai cạnh bên xiên đối xứng; có một đường nét đứt màu đen thẳng đứng đi qua trung điểm hai đáy và kéo dài lên trên, xuống dưới; nền trắng; không có chữ, số hay ký hiệu.
+- Vấn đề: Chú thích nói trục đối xứng chưa được vẽ, nhưng trong ảnh đã có đường nét đứt thẳng đứng ở giữa.
+- Gợi ý: Hình thang cân có hai đáy nằm ngang song song; đường nét đứt màu đen là trục đối xứng thẳng đứng đi qua trung điểm hai đáy.

@@ -1702,5 +1702,61 @@
   "seen": "Ảnh vẽ tam giác ABC với các điểm A, B, C, D, E. Có các điểm màu xanh dương A, B, C, D, E. Đường thẳng đi qua A và D cắt BC tại D. Đường thẳng qua B song song với AD cắt phần kéo dài của CA tại E. Có các ký hiệu góc bằng nhau màu xanh lá ở các góc đỉnh A, E, B. Có ký hiệu đoạn thẳng bằng nhau trên AE và AB. Màu chủ đạo là đen, xanh dương và xanh lá nhạt.",
   "problem": "",
   "fix": "Hình minh họa tính chất đường phân giác trong tam giác ABC với tia phân giác AD và đường thẳng song song phụ trợ."
+ },
+ "8884ab7b05ec97": {
+  "id": "toan-7-2-lesson-31",
+  "caption": "Tam giác vuông có kí hiệu góc vuông 90° ở một đỉnh; cạnh đối diện góc vuông là cạnh huyền.",
+  "ok": true,
+  "seen": "Hình tam giác vuông tô màu xám, viền đen; ở góc dưới bên trái có kí hiệu góc vuông và chữ số đỏ 90°; không có nhãn đỉnh hay tên cạnh.",
+  "problem": "",
+  "fix": "Tam giác vuông với kí hiệu góc vuông 90° ở đỉnh dưới bên trái; cạnh nằm đối diện góc vuông là cạnh huyền."
+ },
+ "55539e192a030d": {
+  "id": "toan-7-2-lesson-34",
+  "caption": "Ba trung điểm trên các cạnh được đánh dấu bằng chấm nhỏ; ba đường trung tuyến (nối đỉnh với trung điểm cạnh đối diện) cùng đi qua một điểm, biểu diễn bằng vòng tròn màu hồng.",
+  "ok": true,
+  "seen": "Tam giác ABC với B ở trên bên trái, C ở dưới bên trái, A bên phải; cạnh AB màu đỏ, AC màu tím, BC màu xanh teal. Ba chấm nhỏ nằm trên ba cạnh; các đường nét đứt nối đỉnh với trung điểm cạnh đối diện cắt nhau tại một vòng tròn nhỏ màu hồng. Có các nhãn A, B, C và a, a/2, b, b/2, c, c/2.",
+  "problem": "",
+  "fix": "Ba trung điểm của các cạnh được đánh dấu bằng chấm nhỏ; ba đường trung tuyến nối mỗi đỉnh với trung điểm cạnh đối diện đồng quy tại một điểm, được biểu diễn bằng vòng tròn màu hồng."
+ },
+ "34d10fe3e55d31": {
+  "id": "toan-7-2-item-034",
+  "caption": "Hai hình lục giác đều: hình bên trái chưa chia, hình bên phải được chia thành 6 tam giác đều bằng ba đường chéo nối các đỉnh đối diện.",
+  "ok": true,
+  "seen": "Hai hình lục giác đều màu đen trên nền trắng: hình bên trái không có đường chia, hình bên phải có ba đường chéo nối các đỉnh đối diện tạo thành 6 tam giác đều.",
+  "problem": "",
+  "fix": "Hai hình lục giác đều: hình bên trái chưa chia, hình bên phải được chia thành 6 tam giác đều bằng ba đường chéo nối các đỉnh đối diện."
+ },
+ "2d18ac454f0a6b": {
+  "id": "toan-7-2-item-035",
+  "caption": "Hình khai triển gồm ba mặt chữ nhật màu vàng và hai đáy tam giác màu xanh; nếu bỏ hai tam giác thì được chân đế lịch hở hai đầu.",
+  "ok": true,
+  "seen": "Hình khai triển gồm ba hình chữ nhật màu vàng xếp liền nhau và hai hình tam giác màu xanh lá gắn ở hai cạnh đối diện của hình chữ nhật giữa.",
+  "problem": "",
+  "fix": "Hình khai triển gồm ba mặt chữ nhật màu vàng và hai đáy tam giác màu xanh; nếu bỏ hai tam giác thì được chân đế lịch hở hai đầu."
+ },
+ "444fdfa97738ab": {
+  "id": "toan-8-1-lesson-5",
+  "caption": "Hình hộp chữ nhật minh họa quan hệ thể tích bằng diện tích đáy nhân chiều cao; cần thêm số đo cụ thể để minh họa phép chia đa thức.",
+  "ok": false,
+  "seen": "Hình hộp chữ nhật vẽ phối cảnh trên nền đen: mặt trên màu đỏ, mặt bên trái màu xanh dương, mặt bên phải màu vàng; các đỉnh là chấm đỏ, một số cạnh khuất vẽ nét đứt. Không có chữ, số đo, ký hiệu hay nhãn nào.",
+  "problem": "Ảnh chỉ là hình khối không có số đo/nhãn, không gắn với nội dung phép chia đa thức cho đơn thức của Bài 5.",
+  "fix": "ĐỔI ẢNH: algebra tiles polynomial division"
+ },
+ "b0ea35b9ab7812": {
+  "id": "toan-8-1-lesson-6",
+  "caption": "Cắt bỏ hình vuông nhỏ cạnh b khỏi hình vuông cạnh a, rồi ghép phần còn lại với hình chữ nhật b × (a − b) để được hình chữ nhật có hai cạnh a − b và a; diện tích là (a − b)(a + b).",
+  "ok": false,
+  "seen": "Bốn hình trên nền đen/trong suốt, dùng màu xanh nhạt, hồng nhạt và trắng: (1) hình vuông ghi a²; (2) hình vuông bị khoét hình vuông nhỏ viền nét đứt ở góc trên bên phải, hình nhỏ ghi b², phần còn lại ghi a² − b², có nhãn b; (3) phần xanh ghi a² − b² ghép với hình hồng phía trên, có nhãn a − b; (4) hình xanh ghép với dải hồng bên phải, trong hình ghi (a − b) · (a + b). Không thấy nhãn a + b đứng riêng.",
+  "problem": "Chú thích ghi hình chữ nhật cuối có cạnh là a, trong khi ảnh và công thức cho thấy cạnh còn lại phải là a + b, không phải a.",
+  "fix": "Cắt hình vuông nhỏ cạnh b khỏi hình vuông cạnh a, rồi ghép phần còn lại thành hình chữ nhật có hai cạnh a − b và a + b; diện tích là (a − b)(a + b)."
+ },
+ "94b8d003868f3c": {
+  "id": "toan-8-1-lesson-11",
+  "caption": "Hình thang cân có hai đáy nằm ngang song song; trục đối xứng (nếu có) là đường thẳng đứng đi qua trung điểm hai đáy (chưa được vẽ trong ảnh).",
+  "ok": false,
+  "seen": "Hình thang màu xanh dương viền đậm, đáy trên ngắn hơn đáy dưới, hai cạnh bên xiên đối xứng; có một đường nét đứt màu đen thẳng đứng đi qua trung điểm hai đáy và kéo dài lên trên, xuống dưới; nền trắng; không có chữ, số hay ký hiệu.",
+  "problem": "Chú thích nói trục đối xứng chưa được vẽ, nhưng trong ảnh đã có đường nét đứt thẳng đứng ở giữa.",
+  "fix": "Hình thang cân có hai đáy nằm ngang song song; đường nét đứt màu đen là trục đối xứng thẳng đứng đi qua trung điểm hai đáy."
  }
 }

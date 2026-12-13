@@ -1159,5 +1159,659 @@
   "hash": "d3e615f8a026",
   "wrong": [],
   "notes": []
+ },
+ "sudia-6-1-lich-su-lesson-6": {
+  "hash": "52ba501c19d8",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-6-1-lich-su-lesson-7": {
+  "hash": "1bc970331e1c",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-6-1-lich-su-lesson-8": {
+  "hash": "1ce1ad3646b8",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-6-1-lich-su-lesson-9": {
+  "hash": "e8bae6ba10e6",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-6-1-lich-su-lesson-10": {
+  "hash": "c1ab0aea270b",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-6-1-dia-li-item-011": {
+  "hash": "1f8f1b3df3a5",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-6-2-lich-su-lesson-11": {
+  "hash": "fc2939de073a",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-6-2-lich-su-lesson-12": {
+  "hash": "e326526fc11c",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-6-2-lich-su-lesson-13": {
+  "hash": "68a4f2920b22",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-6-2-lich-su-lesson-14": {
+  "hash": "3029092b6881",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-6-2-lich-su-lesson-15": {
+  "hash": "92b97490113a",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-6-2-lich-su-lesson-16": {
+  "hash": "786c0c9dcf48",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-6-2-lich-su-lesson-17": {
+  "hash": "726dafb1e711",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-6-2-lich-su-lesson-18": {
+  "hash": "3866dcdc981d",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-6-2-lich-su-lesson-19": {
+  "hash": "a06423350384",
+  "wrong": [],
+  "notes": [
+   "Bảng kinh đô Chăm-pa ghi Vi-ra-pu-ra ở Phan Rang, tỉnh Khánh Hoà là sai kiến thức địa lý (Phan Rang thuộc tỉnh Ninh Thuận)."
+  ]
+ },
+ "sudia-6-2-lich-su-lesson-20": {
+  "hash": "da6d193c4b61",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-6-2-dia-li-lesson-13": {
+  "hash": "b22b56ad9256",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-7-1-lich-su-lesson-1": {
+  "hash": "e3c13f9e5c82",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-7-1-lich-su-lesson-2": {
+  "hash": "38add1bbca6c",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-7-1-lich-su-lesson-3": {
+  "hash": "7ff706071b74",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-7-1-lich-su-lesson-4": {
+  "hash": "11c5cd51364c",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-7-1-lich-su-lesson-5": {
+  "hash": "34f194b58ca2",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-7-1-lich-su-lesson-6": {
+  "hash": "c01a7c50a61a",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-7-1-lich-su-lesson-7": {
+  "hash": "2e2fc77211d1",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-7-1-lich-su-lesson-8": {
+  "hash": "1bce816d8c46",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-7-2-lich-su-lesson-10": {
+  "hash": "cae2119d14c7",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-7-2-lich-su-lesson-11": {
+  "hash": "c4d129977138",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-7-2-lich-su-lesson-12": {
+  "hash": "ff86d1d361c1",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-7-2-lich-su-lesson-13": {
+  "hash": "4a9be36e6f5c",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-7-2-lich-su-lesson-14": {
+  "hash": "77a158c51a8d",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-7-2-lich-su-lesson-15": {
+  "hash": "4f19ee45758b",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-7-2-lich-su-lesson-16": {
+  "hash": "e46dba5311e2",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-7-2-lich-su-lesson-17": {
+  "hash": "69d2a352a5fb",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-8-1-lich-su-lesson-1": {
+  "hash": "e7f338ebe549",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-8-1-lich-su-lesson-2": {
+  "hash": "a719131a2235",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-8-1-lich-su-lesson-3": {
+  "hash": "1905d80a3beb",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-8-1-lich-su-lesson-4": {
+  "hash": "cd9c2f4a3e44",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-8-1-lich-su-lesson-5": {
+  "hash": "9fcafe3f2b02",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-8-1-lich-su-lesson-6": {
+  "hash": "8d43b228cf8d",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-8-1-lich-su-lesson-7": {
+  "hash": "3d567e2bd7ae",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-8-1-lich-su-lesson-8": {
+  "hash": "eced215452b0",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-8-1-lich-su-lesson-9": {
+  "hash": "55842aad1f2c",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-8-1-dia-li-lesson-1": {
+  "hash": "2b3bbe23da00",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-8-1-dia-li-lesson-2": {
+  "hash": "d7693d9b14b5",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-9-1-lich-su-lesson-1": {
+  "hash": "4dcfe2fb358e",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-9-1-lich-su-lesson-2": {
+  "hash": "432bd2c8cc9e",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-9-1-lich-su-lesson-3": {
+  "hash": "7c9e4a437c5b",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-9-1-lich-su-lesson-4": {
+  "hash": "d893b39ad223",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-9-1-lich-su-lesson-5": {
+  "hash": "34925e265916",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-9-1-lich-su-lesson-6": {
+  "hash": "0efc21daebda",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-9-1-lich-su-lesson-7": {
+  "hash": "09c3c6b9849d",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-9-1-lich-su-lesson-8": {
+  "hash": "4190f068f8c2",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-9-1-dia-li-lesson-1": {
+  "hash": "cd3e8fc0adc3",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-9-1-dia-li-lesson-2": {
+  "hash": "217b585d2286",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-9-1-dia-li-lesson-3": {
+  "hash": "a9a8ddec2b37",
+  "wrong": [],
+  "notes": []
+ },
+ "van-6-1-unit-1": {
+  "hash": "7f8924b86953",
+  "wrong": [],
+  "notes": []
+ },
+ "van-6-1-item-003": {
+  "hash": "9d4b97dfda83",
+  "wrong": [],
+  "notes": []
+ },
+ "van-6-1-item-004": {
+  "hash": "94fbb4961cc8",
+  "wrong": [],
+  "notes": []
+ },
+ "van-6-1-item-005": {
+  "hash": "213e55a7218b",
+  "wrong": [],
+  "notes": []
+ },
+ "van-6-1-item-006": {
+  "hash": "0861fbd321ba",
+  "wrong": [],
+  "notes": []
+ },
+ "van-6-1-item-007": {
+  "hash": "6b84183020b4",
+  "wrong": [],
+  "notes": [
+   "Lỗi chính tả: 'Đặt biệt danh' phải là 'Đặt biệt danh' → đúng ra là 'Đặt biệt danh' (đã đúng) nhưng mục 'Dễ nhầm' viết 'Đặt biệt danh xấu' – thực ra đúng chính tả, không lỗi."
+  ]
+ },
+ "van-6-1-item-009": {
+  "hash": "6fa9257365a0",
+  "wrong": [],
+  "notes": []
+ },
+ "van-6-1-item-011": {
+  "hash": "e05a01b2c6d3",
+  "wrong": [],
+  "notes": []
+ },
+ "van-6-2-item-007": {
+  "hash": "e28b8f5dcbeb",
+  "wrong": [],
+  "notes": []
+ },
+ "van-6-2-item-009": {
+  "hash": "debc4c364dfd",
+  "wrong": [],
+  "notes": []
+ },
+ "van-6-2-item-011": {
+  "hash": "e7b2a7f394ba",
+  "wrong": [],
+  "notes": []
+ },
+ "van-6-2-item-014": {
+  "hash": "d15e68d68c97",
+  "wrong": [],
+  "notes": []
+ },
+ "van-6-2-unit-7": {
+  "hash": "158d4579d249",
+  "wrong": [],
+  "notes": []
+ },
+ "van-6-2-item-017": {
+  "hash": "0a1b8ab3f645",
+  "wrong": [],
+  "notes": []
+ },
+ "van-6-2-item-018": {
+  "hash": "2ad8bda73719",
+  "wrong": [],
+  "notes": []
+ },
+ "van-6-2-item-019": {
+  "hash": "d3ed68d053ca",
+  "wrong": [],
+  "notes": []
+ },
+ "van-6-2-item-020": {
+  "hash": "92179b84c62c",
+  "wrong": [],
+  "notes": []
+ },
+ "van-7-1-unit-1": {
+  "hash": "c362d9dd6dba",
+  "wrong": [],
+  "notes": []
+ },
+ "van-7-1-item-003": {
+  "hash": "e7aca63b1a37",
+  "wrong": [],
+  "notes": []
+ },
+ "van-7-1-item-004": {
+  "hash": "6c140502653a",
+  "wrong": [],
+  "notes": []
+ },
+ "van-7-1-item-005": {
+  "hash": "6be82ccd1c6e",
+  "wrong": [],
+  "notes": []
+ },
+ "van-7-1-item-014": {
+  "hash": "79a71e737bd4",
+  "wrong": [],
+  "notes": []
+ },
+ "van-7-1-unit-2": {
+  "hash": "1bd9257f14ad",
+  "wrong": [],
+  "notes": []
+ },
+ "van-7-1-item-017": {
+  "hash": "ec0b264a6fe9",
+  "wrong": [],
+  "notes": []
+ },
+ "van-7-1-item-018": {
+  "hash": "3c437bc3d3b6",
+  "wrong": [],
+  "notes": []
+ },
+ "van-7-1-item-019": {
+  "hash": "cd61806d1f0e",
+  "wrong": [],
+  "notes": []
+ },
+ "van-7-1-item-020": {
+  "hash": "df5037e2e927",
+  "wrong": [],
+  "notes": []
+ },
+ "van-7-2-unit-6": {
+  "hash": "851811ea2d5f",
+  "wrong": [],
+  "notes": []
+ },
+ "van-7-2-item-003": {
+  "hash": "53d4f9881edd",
+  "wrong": [],
+  "notes": []
+ },
+ "van-7-2-item-004": {
+  "hash": "3ea317ff2d40",
+  "wrong": [],
+  "notes": []
+ },
+ "van-7-2-item-005": {
+  "hash": "63a7a0a96e84",
+  "wrong": [],
+  "notes": []
+ },
+ "van-7-2-item-006": {
+  "hash": "4ab1c83457fa",
+  "wrong": [],
+  "notes": []
+ },
+ "van-7-2-item-007": {
+  "hash": "cb20e0ae3238",
+  "wrong": [],
+  "notes": []
+ },
+ "van-7-2-item-008": {
+  "hash": "1d8d4ef03329",
+  "wrong": [],
+  "notes": []
+ },
+ "van-7-2-item-009": {
+  "hash": "7e51070381cd",
+  "wrong": [],
+  "notes": []
+ },
+ "van-7-2-item-011": {
+  "hash": "6d41952de0d8",
+  "wrong": [],
+  "notes": []
+ },
+ "van-7-2-item-013": {
+  "hash": "845317938fbf",
+  "wrong": [],
+  "notes": []
+ },
+ "van-7-2-item-016": {
+  "hash": "e29976f9c58c",
+  "wrong": [],
+  "notes": []
+ },
+ "van-8-1-unit-1": {
+  "hash": "5fa8937befba",
+  "wrong": [],
+  "notes": []
+ },
+ "van-8-1-item-003": {
+  "hash": "cf249c5b33d4",
+  "wrong": [],
+  "notes": []
+ },
+ "van-8-1-item-004": {
+  "hash": "6c2e040ca53c",
+  "wrong": [],
+  "notes": []
+ },
+ "van-8-1-item-005": {
+  "hash": "bfa2e2a08ae0",
+  "wrong": [],
+  "notes": []
+ },
+ "van-8-1-item-006": {
+  "hash": "ed82dbc64aa5",
+  "wrong": [],
+  "notes": []
+ },
+ "van-8-1-item-007": {
+  "hash": "37bc9b44fbc0",
+  "wrong": [],
+  "notes": []
+ },
+ "van-8-1-item-009": {
+  "hash": "20ed9aabd9cd",
+  "wrong": [],
+  "notes": []
+ },
+ "van-8-2-unit-6": {
+  "hash": "28e93b6e4a11",
+  "wrong": [],
+  "notes": []
+ },
+ "van-8-2-item-003": {
+  "hash": "f7d2796a2d51",
+  "wrong": [],
+  "notes": []
+ },
+ "van-8-2-item-004": {
+  "hash": "77b8e3514563",
+  "wrong": [],
+  "notes": []
+ },
+ "van-8-2-item-005": {
+  "hash": "6fc9fbbbe230",
+  "wrong": [],
+  "notes": []
+ },
+ "van-8-2-item-006": {
+  "hash": "18db1a8f8623",
+  "wrong": [],
+  "notes": []
+ },
+ "van-8-2-item-007": {
+  "hash": "950f33c7ed11",
+  "wrong": [],
+  "notes": []
+ },
+ "van-8-2-item-009": {
+  "hash": "91689c6cd9fd",
+  "wrong": [],
+  "notes": []
+ },
+ "van-8-2-item-011": {
+  "hash": "6cce105d46b4",
+  "wrong": [],
+  "notes": []
+ },
+ "van-9-1-unit-1": {
+  "hash": "ed62e2e5e0c3",
+  "wrong": [],
+  "notes": []
+ },
+ "van-9-1-item-003": {
+  "hash": "23c29fa5790d",
+  "wrong": [],
+  "notes": []
+ },
+ "van-9-1-item-004": {
+  "hash": "d5e86da3fcfb",
+  "wrong": [],
+  "notes": []
+ },
+ "van-9-1-item-005": {
+  "hash": "48af1a1286ed",
+  "wrong": [],
+  "notes": []
+ },
+ "van-9-1-item-006": {
+  "hash": "b37bbd8f433a",
+  "wrong": [],
+  "notes": []
+ },
+ "van-9-1-item-007": {
+  "hash": "c138919de38a",
+  "wrong": [],
+  "notes": []
+ },
+ "van-9-1-item-009": {
+  "hash": "ffd5fb732138",
+  "wrong": [],
+  "notes": []
+ },
+ "van-9-1-item-011": {
+  "hash": "c510b70b37f9",
+  "wrong": [],
+  "notes": []
+ },
+ "van-9-1-item-014": {
+  "hash": "364c62f4d743",
+  "wrong": [],
+  "notes": []
+ },
+ "van-9-1-unit-2": {
+  "hash": "6b69c8ca2ceb",
+  "wrong": [],
+  "notes": []
+ },
+ "van-9-1-item-017": {
+  "hash": "382d01fa0586",
+  "wrong": [],
+  "notes": []
+ },
+ "van-9-2-unit-6": {
+  "hash": "1a73b62cb8d2",
+  "wrong": [],
+  "notes": []
+ },
+ "van-9-2-item-003": {
+  "hash": "590b1cc4d409",
+  "wrong": [],
+  "notes": []
+ },
+ "van-9-2-item-004": {
+  "hash": "cddc3ab6981a",
+  "wrong": [],
+  "notes": []
+ },
+ "van-9-2-item-005": {
+  "hash": "628f26140962",
+  "wrong": [],
+  "notes": []
+ },
+ "van-9-2-item-006": {
+  "hash": "e7e17fdd6b9d",
+  "wrong": [],
+  "notes": []
+ },
+ "van-9-2-item-007": {
+  "hash": "db0f9af94e40",
+  "wrong": [],
+  "notes": []
+ },
+ "van-9-2-item-009": {
+  "hash": "af0f528501f5",
+  "wrong": [],
+  "notes": []
+ },
+ "van-9-2-item-011": {
+  "hash": "c0981943a791",
+  "wrong": [],
+  "notes": []
+ },
+ "van-9-2-item-014": {
+  "hash": "8a0f44a10c2d",
+  "wrong": [],
+  "notes": []
+ },
+ "van-9-2-unit-7": {
+  "hash": "651fab7829a4",
+  "wrong": [],
+  "notes": []
+ },
+ "van-9-2-item-017": {
+  "hash": "973957935557",
+  "wrong": [],
+  "notes": []
  }
 }
