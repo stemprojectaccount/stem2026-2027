@@ -30,10 +30,23 @@ Khi em quan sát các thế hệ cây đậu Hà Lan trong thí nghiệm của M
 - Tỉ lệ phân ly kiểu hình ở thế hệ lai thứ hai thường xấp xỉ $3:1$ đối với một cặp tính trạng tương phản.
 - Xác suất xuất hiện một tính trạng được tính bằng tỉ số giữa số cây mang tính trạng đó và tổng số cây trong quần thể.
 
+**Quy ước kí hiệu.** Gọi $A$ là gene trội, $a$ là gene lặn. Cơ thể $AA$ và $aa$ là đồng hợp, cơ thể $Aa$ là dị hợp. Kiểu hình trội xuất hiện ở $AA$ và $Aa$, kiểu hình lặn chỉ xuất hiện ở $aa$.
+
+**Bảng Punnett.** Mỗi cơ thể cho các giao tử với xác suất bằng nhau. Em ghi các giao tử của bố ở hàng, của mẹ ở cột; mỗi ô là một kiểu gene của đời con. Mỗi ô có xác suất như nhau, nên xác suất một kiểu gene bằng số ô có kiểu gene đó chia cho tổng số ô.
+
+Phép lai $Aa \times Aa$: giao tử $A$, $a$ ở mỗi bên, bốn ô là $AA$, $Aa$, $Aa$, $aa$. Vậy tỉ lệ kiểu gene là $1 AA : 2 Aa : 1 aa$ và tỉ lệ kiểu hình là $3$ trội $: 1$ lặn.
+
 ## Ví dụ
 **Ví dụ 1.** Trong một phép lai giữa hai cây đậu thuần chủng khác nhau về một cặp tính trạng, thế hệ thứ hai thu được tổng số $400$ cây, trong đó có $300$ cây mang tính trạng trội và $100$ cây mang tính trạng lặn. Hãy tính tần số xuất hiện của cây mang gene trội.
 Bước 1. Xác định tổng số cây thu được là $N = 400$ và số cây mang tính trạng trội là $k = 300$.
 Bước 2. Tính tỉ lệ phần trăm hoặc tần số tương đối bằng cách lấy số cây mang tính trạng trội chia cho tổng số cây, ta có $\frac{300}{400} = 0,75$ hay $75\%$.
+
+**Ví dụ 2.** Tính xác suất các kiểu gene ở đời con của phép lai $Aa \times Aa$.
+Bảng Punnett có $4$ ô: $AA$, $Aa$, $Aa$, $aa$. Do đó $P(AA) = \frac{1}{4}$, $P(Aa) = \frac{2}{4} = \frac{1}{2}$, $P(aa) = \frac{1}{4}$. Xác suất con có kiểu hình trội là $\frac{1}{4} + \frac{2}{4} = \frac{3}{4}$.
+
+**Ví dụ 3 (lai phân tích).** Với phép lai $Aa \times aa$, giao tử của bố là $A$, $a$ và giao tử của mẹ là $a$, $a$, bốn ô gồm $Aa$, $Aa$, $aa$, $aa$. Xác suất con có kiểu hình lặn là $\frac{2}{4} = \frac{1}{2}$.
+
+**Ví dụ 4.** Ở đời $F_2$ của phép lai $Aa \times Aa$ có $800$ cây. Số cây trội dự kiến là $\frac{3}{4} \cdot 800 = 600$; số cây $AA$ dự kiến $\frac{1}{4} \cdot 800 = 200$, số cây $Aa$ dự kiến $\frac{1}{2} \cdot 800 = 400$, số cây $aa$ dự kiến $200$.
 
 ## Dễ nhầm
 - Nhầm lẫn giữa tỉ lệ lý thuyết $3:1$ với số liệu thực tế thu được trong các thí nghiệm mẫu.
@@ -75,3 +88,19 @@ C. Giá trị trung bình
 D. Phương sai thống kê
 Đáp án: B
 Giải thích: Tần số tương đối thể hiện tỉ lệ phần trăm hoặc tỉ số giữa số lượng cá thể của một tính trạng so với tổng số toàn bộ cá thể trong quần thể.
+
+5. Trong phép lai $Aa \times Aa$, xác suất đời con có kiểu gene $Aa$ là
+A. $\frac{1}{4}$
+B. $\frac{3}{4}$
+C. $\frac{1}{2}$
+D. $1$
+Đáp án: C
+Giải thích: Bảng Punnett có $4$ ô là $AA$, $Aa$, $Aa$, $aa$, trong đó có $2$ ô $Aa$ nên xác suất là $\frac{2}{4} = \frac{1}{2}$.
+
+6. Phép lai $Aa \times Aa$ cho $800$ cây ở đời con. Số cây có kiểu gene $AA$ dự kiến là
+A. $100$ cây
+B. $200$ cây
+C. $400$ cây
+D. $600$ cây
+Đáp án: B
+Giải thích: Xác suất kiểu gene $AA$ là $\frac{1}{4}$ nên số cây dự kiến là $800 : 4 = 200$ cây.

@@ -28,11 +28,22 @@ Chủ nhật, khu phố dọn rác bờ kênh. Minh ở nhà chơi game vì ngh�
 | Môi trường | Dọn rác, trồng cây |
 | Văn hoá, an toàn | Giữ gìn lễ hội, tuyên truyền an toàn giao thông |
 
+**Phê phán thờ ơ, thiếu trách nhiệm với hoạt động cộng đồng:**
+- Biểu hiện: nói "không phải việc của mình", vắng mặt khi đã nhận phần việc, làm cho có, chỉ đến chụp ảnh rồi về.
+- Hậu quả: việc chung dồn lên vài người, hoạt động kém hiệu quả, khu phố, lớp mất đoàn kết.
+- Cách góp ý: nói riêng, nêu việc cụ thể và ích lợi chung: "Hôm qua cả tổ dọn kênh hơi vất vả vì thiếu cậu. Chủ nhật này đi cùng tớ nhé?"
+- Làm gương và khen khi bạn tham gia.
+
 ## Ví dụ
 **Ví dụ 1.** Lớp 9A tổ chức tặng sách cũ cho các em nhỏ trong xã.
 Bước 1. Tìm hiểu: hỏi thầy cô xem các em thiếu sách nào.
 Bước 2. Phân công người gom, người phân loại, người trao. Xin phép trường, chọn giờ không trùng giờ học.
 Bước 3. Làm xong thì rút kinh nghiệm cho lần sau.
+
+**Ví dụ 2.** Nhóm lớp 9B dọn rác bờ kênh. Minh nhận cầm túi đựng rác nhưng không đến, sau đó nói "đông người rồi". Nhận xét và góp ý.
+Bước 1. Nhận xét: Minh thờ ơ, thiếu trách nhiệm vì đã nhận việc mà bỏ.
+Bước 2. Hậu quả: cả tổ thiếu túi, phải chia thêm việc; có bạn mệt vì làm thay.
+Bước 3. Góp ý: nói riêng, nhắc việc cụ thể, hỏi Minh gặp khó khăn gì, rủ cùng đi buổi sau.
 
 ## Dễ nhầm
 - Nghĩ phải có tiền mới giúp được. Em góp được thời gian, công sức, kĩ năng.
@@ -75,3 +86,19 @@ C. Đi trước một mình rồi về báo bố mẹ sau
 D. Chọn việc vừa sức như quyên góp ở trường
 Đáp án: D
 Giải thích: Vùng lũ rất nguy hiểm. Quyên góp ở trường vẫn giúp được người mà em an toàn.
+
+5. Nếu nhiều người đều nghĩ "đông người rồi, thiếu mình cũng xong" thì điều gì xảy ra?
+A. Việc chung được làm tốt hơn
+B. Không ai tham gia, việc chung không thực hiện được
+C. Mọi người đều vui hơn
+D. Cộng đồng gắn bó hơn
+Đáp án: B
+Giải thích: Nếu ai cũng nghĩ vậy thì không còn người làm. Mỗi người góp một phần mới có kết quả.
+
+6. Cách góp ý nào phù hợp với bạn thờ ơ, hay vắng hoạt động cộng đồng?
+A. Chê bạn là đồ vô trách nhiệm trước lớp
+B. Loại bạn khỏi nhóm vĩnh viễn
+C. Nói riêng, nêu ích lợi của hoạt động và rủ bạn đi cùng
+D. Mặc kệ vì bạn không thích
+Đáp án: C
+Giải thích: Rủ cùng làm và nói rõ ích lợi giúp bạn tự nguyện tham gia.

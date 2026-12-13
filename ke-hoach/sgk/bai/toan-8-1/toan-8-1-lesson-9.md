@@ -25,6 +25,13 @@ Có thể lần lượt đặt ba câu hỏi khi nhìn vào một đa thức.
 - Có thể nhóm các hạng tử để làm xuất hiện nhân tử chung không? Khi đặt dấu trừ trước một nhóm, nhớ đổi dấu các hạng tử trong nhóm để giữ nguyên giá trị.
 
 Sau mỗi bước, xét xem từng nhân tử có thể phân tích tiếp hay không. Cuối cùng nhân ngược để kiểm tra.
+**Thứ tự nên thử.** Luôn tìm nhân tử chung trước, rồi mới nghĩ đến hằng đẳng thức, cuối cùng mới nhóm hạng tử.
+
+**Đặt nhân tử chung.** Lấy hệ số là ước chung lớn nhất của các hệ số, lấy biến chung với số mũ nhỏ nhất. Nếu hạng tử đầu mang dấu trừ, có thể đặt cả dấu trừ làm nhân tử chung: $-x^2+2x=-x(x-2)$.
+
+**Tách hạng tử để nhóm.** Với đa thức dạng $x^2+px+q$, ta tìm hai số có tổng $p$ và tích $q$ rồi tách hạng tử giữa. Ví dụ $x^2-5x+6$ có hai số $-2$ và $-3$ (tổng $-5$, tích $6$).
+
+**Tích bằng 0.** $AB=0$ khi $A=0$ hoặc $B=0$. Nhờ đó phân tích thành nhân tử giúp giải phương trình.
 
 ## Ví dụ
 **Ví dụ 1.** Phân tích $3x^3-12xy^2$ thành nhân tử.
@@ -37,6 +44,9 @@ Sau mỗi bước, xét xem từng nhân tử có thể phân tích tiếp hay k
 - Nhóm hai hạng tử đầu và hai hạng tử cuối, được $x(x+2)-5(x+2)=0$.
 - Đặt nhân tử chung $x+2$, suy ra $(x+2)(x-5)=0$.
 - Một tích bằng 0 khi ít nhất một thừa số bằng 0. Vậy $x=-2$ hoặc $x=5$. Thay lại được $4-4+10-10=0$ và $25+10-25-10=0$.
+**Ví dụ 3.** Phân tích $x^2-5x+6$ thành nhân tử rồi tính nhanh $85^2-15^2$.
+- Tách $-5x=-2x-3x$, được $x^2-2x-3x+6=x(x-2)-3(x-2)=(x-2)(x-3)$. Nhân ngược: $x^2-3x-2x+6$ khớp.
+- Tính nhanh: $85^2-15^2=(85-15)(85+15)=70\cdot100=7000$.
 
 ## Dễ nhầm
 - Khi đặt $x$ ra ngoài $x^2+x$, phải viết $x(x+1)$ vì $x:x=1$ trong phép chia đơn thức.
@@ -79,4 +89,17 @@ C. 0 và 4
 D. 0 và $-4$
 Đáp án: C
 Giải thích: $x(x-4)=0$ cho $x=0$ hoặc $x=4$.
-
+5. Giá trị của $85^2-15^2$ là bao nhiêu?
+A. $70$
+B. $700$
+C. $7225$
+D. $7000$
+Đáp án: D
+Giải thích: $(85-15)(85+15)=70\cdot100=7000$.
+6. $x^2-5x+6$ bằng tích nào?
+A. $(x+2)(x+3)$
+B. $(x-1)(x-6)$
+C. $(x-2)(x-3)$
+D. $(x+1)(x-6)$
+Đáp án: C
+Giải thích: $(x-2)(x-3)=x^2-3x-2x+6=x^2-5x+6$.

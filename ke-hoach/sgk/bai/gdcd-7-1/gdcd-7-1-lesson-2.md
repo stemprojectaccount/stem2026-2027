@@ -33,6 +33,17 @@ Hai tuần nay, giờ ra chơi nào Khánh cũng ngồi một mình, vào lớp 
 
 **Cách an ủi một người đang buồn:** ngồi cạnh, lắng nghe, gọi tên cảm xúc của họ ("chắc cậu buồn lắm"), hỏi họ cần gì, rồi giúp một việc trong khả năng.
 
+**Khích lệ bạn bè quan tâm, chia sẻ:**
+- Làm gương: em là người đầu tiên đến hỏi thăm, giúp đỡ.
+- Rủ bạn cùng làm: "Tớ định góp vở cho bạn Nam, cậu đi cùng tớ nhé."
+- Khen khi bạn làm tốt: "Cậu giảng bài cho bạn ấy rất nhẹ nhàng."
+- Tổ chức hoạt động nhỏ: hộp quà hỗ trợ bạn khó khăn, nhóm giúp nhau học.
+
+**Phê phán thói ích kỉ, thờ ơ:**
+- Ích kỉ: chỉ nghĩ cho mình, không muốn cho mượn đồ, không giúp bạn khi bạn nhờ.
+- Thờ ơ: bạn buồn, bạn ốm mà làm như không thấy.
+- Cách phê phán đúng mực: nói riêng, nêu việc cụ thể, nhắc bạn đặt mình vào vị trí người gặp khó khăn; không nói xấu sau lưng.
+
 ## Ví dụ
 **Ví dụ 1.** Lớp có bạn mới chuyển từ vùng khác tới, giọng nói khác các bạn. Vài bạn nhại giọng rồi cười. Em làm gì?
 Bước 1. Quan tâm: để ý thấy bạn cúi mặt, không dám phát biểu.
@@ -43,6 +54,11 @@ Bước 3. Chia sẻ: nhắc các bạn dừng lại, rủ bạn mới vào nhó
 Bước 1. Câu thứ nhất coi nhẹ nỗi buồn, bạn dễ thấy mình không được hiểu.
 Bước 2. Câu thứ hai công nhận cảm xúc và mở lời lắng nghe.
 Bước 3. Chọn câu thứ hai, sau đó rủ bạn tập tiếp khi bạn đã bình tĩnh.
+
+**Ví dụ 3.** Bạn Tuấn thấy bạn Lệ bị ốm nghỉ học liền ba ngày nhưng nói: "Chuyện của cậu ta, kệ đi." Em xử lí thế nào?
+Bước 1. Nhận xét: Tuấn thờ ơ, thiếu quan tâm.
+Bước 2. Nói riêng với Tuấn: "Lệ ốm chắc đang buồn vì bỏ lỡ bài. Mình chép bài giúp bạn nhé?"
+Bước 3. Rủ Tuấn cùng chép bài và gọi hỏi thăm. Nếu Tuấn đồng ý, hãy khen Tuấn để khích lệ.
 
 ## Dễ nhầm
 - Lẫn quan tâm với tò mò. Hỏi dồn chuyện riêng rồi đem kể cho người khác không phải là quan tâm.
@@ -85,3 +101,19 @@ C. Minh nói đúng, vì học sinh chưa cần chia sẻ với ai
 D. Minh nói sai, vì ai cũng phải góp tiền như nhau cả
 Đáp án: B
 Giải thích: Chia sẻ là giúp đỡ theo khả năng. Một buổi giảng bài hay một lần lắng nghe đều có giá trị.
+
+5. Bạn thờ ơ khi lớp quyên góp giúp một bạn khó khăn. Em khích lệ bạn thế nào là phù hợp?
+A. Rủ bạn cùng góp một việc vừa sức và giải thích vì sao bạn ấy cần giúp
+B. Ép bạn phải góp bằng được số tiền như người khác
+C. Kể xấu bạn với cả lớp
+D. Làm ngơ để khỏi mất lòng
+Đáp án: A
+Giải thích: Rủ và giải thích giúp bạn hiểu và tự nguyện tham gia. Ép buộc hoặc nói xấu làm bạn xa em hơn.
+
+6. Câu nào thể hiện thói ích kỉ?
+A. Tớ cho cậu mượn quyển sách này nhé
+B. Tớ chưa hiểu bài, nhờ cậu chỉ giúp được không
+C. Sách của tớ, ai cũng đừng hòng mượn, kể cả bạn đang cần
+D. Cậu cần giúp việc gì, nói với tớ nhé
+Đáp án: C
+Giải thích: Chỉ nghĩ cho mình, từ chối giúp cả khi bạn thật sự cần là ích kỉ. Ba câu còn lại thể hiện sự sẵn lòng giúp đỡ.

@@ -1,0 +1,41 @@
+### khtn-8-2-lesson-41
+ke-hoach/sgk/bai/khtn-8-2/khtn-8-2-lesson-41.md
+- [MONG] Sơ lược giới hạn sinh thái; ví dụ → Có khái niệm; thiếu ví dụ cụ thể (cá rô phi nhiệt độ, thực vật ánh sáng) và đồ thị giới hạn
+- [MỎNG] bài mới có 1706 kí tự
+
+### khtn-8-2-lesson-42
+ke-hoach/sgk/bai/khtn-8-2/khtn-8-2-lesson-42.md
+- [MONG] Khái niệm quần thể sinh vật; đặc trưng số lượng, giới tính, tuổi, phân bố → Có mật độ, giới tính, nhóm tuổi; thiếu đặc trưng phân bố (đều, ngẫu nhiên, theo nhóm) và ví dụ
+- [THIEU] Một số biện pháp bảo vệ quần thể → Thêm biện pháp bảo vệ quần thể: bảo vệ sinh cảnh, hạn chế săn bắt, nhân nuôi, thả về tự nhiên
+- [MỎNG] bài mới có 1690 kí tự
+
+### khtn-8-2-lesson-43
+ke-hoach/sgk/bai/khtn-8-2/khtn-8-2-lesson-43.md
+- [THIEU] Một số biện pháp bảo vệ đa dạng sinh học trong quần xã → Thêm biện pháp bảo vệ đa dạng sinh học: khu bảo tồn, chống săn bắt, trồng rừng
+- [MỎNG] bài mới có 1604 kí tự
+
+### khtn-8-2-lesson-44
+ke-hoach/sgk/bai/khtn-8-2/khtn-8-2-lesson-44.md
+- [MONG] Khái niệm hệ sinh thái; các kiểu hệ sinh thái; ví dụ → Có khái niệm; thiếu các kiểu hệ sinh thái trên cạn, nước mặn, nước ngọt kèm ví dụ
+- [MONG] Khái niệm chuỗi, lưới thức ăn; sinh vật sản xuất, tiêu thụ, phân giải; tháp sinh thái → Có ba nhóm sinh vật; thiếu chuỗi, lưới thức ăn, tháp sinh thái và ví dụ
+- [THIEU] Sơ đồ vòng tuần hoàn chất; trao đổi chất, chuyển hoá năng lượng trong hệ sinh thái → Thêm vòng tuần hoàn chất và dòng năng lượng trong hệ sinh thái, hiệu suất giữa các bậc
+- [THIEU] Tầm quan trọng bảo vệ hệ sinh thái rừng, biển, ven biển, nông nghiệp ở Việt Nam → Thêm vai trò và nguy cơ của rừng, biển, ven biển, nông nghiệp ở Việt Nam, biện pháp bảo vệ
+- [THIEU] Thực hành điều tra thành phần quần xã trong hệ sinh thái → Thêm hướng dẫn điều tra: chọn ô, ghi loài, đếm cá thể, lập bảng
+
+### khtn-8-2-lesson-45
+ke-hoach/sgk/bai/khtn-8-2/khtn-8-2-lesson-45.md
+- [MỎNG] bài mới có 1420 kí tự
+
+### khtn-8-2-lesson-46
+ke-hoach/sgk/bai/khtn-8-2/khtn-8-2-lesson-46.md
+- [MONG] Phân tích biện pháp bảo vệ, duy trì cân bằng tự nhiên → Có biện pháp ngắn; thiếu phân tích và ví dụ thực tế (loài ngoại lai, chuỗi thức ăn)
+- [MỎNG] bài mới có 1530 kí tự
+
+### khtn-8-2-lesson-47
+ke-hoach/sgk/bai/khtn-8-2/khtn-8-2-lesson-47.md
+- [MONG] Tác động của con người với môi trường qua các thời kì; vai trò bảo vệ, cải tạo → Có các thời kì; thiếu vai trò con người trong bảo vệ, cải tạo môi trường (trồng rừng, xử lí ô nhiễm)
+- [MONG] Khái niệm ô nhiễm môi trường; nguyên nhân (hoá chất BVTV, phóng xạ, sinh vật gây bệnh); biện pháp → Thiếu ô nhiễm do hoá chất bảo vệ thực vật, phóng xạ, sinh vật gây bệnh, chất thải công nghiệp
+- [MONG] Sự cần thiết bảo vệ động vật hoang dã; CITES; voi, tê giác, hổ → Có CITES; thiếu ví dụ loài nguy cấp (voi, tê giác, hổ, sếu đầu đỏ, linh trưởng) và lí do bảo vệ
+- [THIEU] Khái niệm biến đổi khí hậu; biện pháp thích ứng → Thêm biến đổi khí hậu: khái niệm, nguyên nhân, biểu hiện ở Việt Nam, biện pháp thích ứng
+- [THIEU] Điều tra hiện trạng ô nhiễm môi trường ở địa phương → Thêm hướng dẫn điều tra: quan sát, phiếu, đo đếm, báo cáo và đề xuất
+- [MỎNG] bài mới có 1626 kí tự

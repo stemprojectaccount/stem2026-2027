@@ -24,10 +24,22 @@ Em muốn tính toán nhanh các biểu thức chứa căn phức tạp thì c�
 - Khử mẫu của biểu thức lấy căn: Với $a \ge 0$ và $b > 0$, ta có $\sqrt{\frac{a}{b}} = \frac{\sqrt{ab}}{b}$.
 - Trục căn thức ở mẫu: Biểu đổi để mẫu số không còn chứa căn thức, ví dụ $\frac{c}{\sqrt{a}} = \frac{c\sqrt{a}}{a}$ với $a > 0$.
 
+**Căn của bình phương trong biến đổi.** Luôn nhớ $\sqrt{A^2} = |A|$. Khi biểu thức trong dấu giá trị tuyệt đối âm thì phải đổi dấu. Em thường gặp dạng $\sqrt{7 - 4\sqrt{3}} = \sqrt{(2 - \sqrt{3})^2} = 2 - \sqrt{3}$.
+
+**Trục căn thức ở mẫu có hai số hạng.** Với mẫu dạng $\sqrt{a} - \sqrt{b}$ hoặc $\sqrt{a} + \sqrt{b}$, em nhân cả tử và mẫu với biểu thức liên hợp ($\sqrt{a} + \sqrt{b}$ hoặc $\sqrt{a} - \sqrt{b}$) để dùng hằng đẳng thức $(\sqrt{a} - \sqrt{b})(\sqrt{a} + \sqrt{b}) = a - b$, mẫu không còn căn.
+
 ## Ví dụ
 **Ví dụ 1.** Rút gọn biểu thức $A = \sqrt{12} + \sqrt{27}$.
 Bước 1. Phân tích các số dưới dấu căn thành tích của các thừa số có căn bậc hai đúng: $A = \sqrt{4 \cdot 3} + \sqrt{9 \cdot 3}$.
 Bước 2. Đưa thừa số ra ngoài dấu căn và cộng các căn thức đồng dạng: $A = 2\sqrt{3} + 3\sqrt{3} = 5\sqrt{3}$.
+
+**Ví dụ 2.** Trục căn thức ở mẫu: $\frac{4}{\sqrt{5} - 1}$.
+Bước 1. Nhân cả tử và mẫu với $\sqrt{5} + 1$: $\frac{4(\sqrt{5} + 1)}{(\sqrt{5} - 1)(\sqrt{5} + 1)}$.
+Bước 2. Mẫu bằng $5 - 1 = 4$ nên kết quả là $\frac{4(\sqrt{5} + 1)}{4} = \sqrt{5} + 1$.
+
+**Ví dụ 3.** Rút gọn $\sqrt{7 - 4\sqrt{3}}$. Vì $(2 - \sqrt{3})^2 = 4 - 4\sqrt{3} + 3 = 7 - 4\sqrt{3}$ nên biểu thức bằng $|2 - \sqrt{3}|$. Do $2 > \sqrt{3}$ nên kết quả là $2 - \sqrt{3}$.
+
+**Ví dụ 4.** Khử mẫu của biểu thức lấy căn: $\sqrt{\frac{3}{5}} = \sqrt{\frac{3 \cdot 5}{5 \cdot 5}} = \frac{\sqrt{15}}{5}$.
 
 ## Dễ nhầm
 - Quên điều kiện của biến số khi đưa biểu thức có chứa chữ ra ngoài dấu căn.
@@ -69,3 +81,19 @@ C. $\sqrt{18}$
 D. $\sqrt{24}$
 Đáp án: B
 Giải thích: Ta bình phương thừa số bên ngoài rồi nhân với số bên trong dấu căn: $2\sqrt{3} = \sqrt{2^2 \cdot 3} = \sqrt{4 \cdot 3} = \sqrt{12}$. Do đó, phương án đúng là B.
+
+5. Kết quả trục căn thức ở mẫu của $\frac{6}{\sqrt{7} + 1}$ là
+A. $\sqrt{7} + 1$
+B. $6(\sqrt{7} - 1)$
+C. $\frac{\sqrt{7} - 1}{6}$
+D. $\sqrt{7} - 1$
+Đáp án: D
+Giải thích: Nhân tử và mẫu với $\sqrt{7} - 1$ được $\frac{6(\sqrt{7} - 1)}{7 - 1} = \sqrt{7} - 1$.
+
+6. Giá trị của $\sqrt{(\sqrt{2} - 3)^2}$ là
+A. $3 - \sqrt{2}$
+B. $\sqrt{2} - 3$
+C. $3 + \sqrt{2}$
+D. $-3 - \sqrt{2}$
+Đáp án: A
+Giải thích: $\sqrt{(\sqrt{2} - 3)^2} = |\sqrt{2} - 3|$. Vì $\sqrt{2} < 3$ nên $\sqrt{2} - 3 < 0$, kết quả là $3 - \sqrt{2}$.

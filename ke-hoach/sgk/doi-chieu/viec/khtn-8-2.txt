@@ -1,0 +1,71 @@
+### khtn-8-1-lesson-15
+ke-hoach/sgk/bai/khtn-8-1/khtn-8-1-lesson-15.md
+- [MONG] Áp suất = áp lực/diện tích bề mặt; thí nghiệm → Có công thức, định nghĩa áp suất chưa chính xác; thiếu thí nghiệm khối vật trên cát/bọt biển
+- [MONG] Liệt kê một số đơn vị đo áp suất thông dụng → Chỉ có Pa; thêm N/m2, bar, atm, mmHg và quan hệ đổi
+- [MONG] Thảo luận công dụng tăng, giảm áp suất qua hiện tượng thực tế → Chỉ có giày cao gót; thêm dao sắc, đinh nhọn, xe tăng bánh xích, móng nhà
+- [MỎNG] bài mới có 1362 kí tự
+
+### khtn-8-1-lesson-16
+ke-hoach/sgk/bai/khtn-8-1/khtn-8-1-lesson-16.md
+- [THIEU] Áp suất tác dụng lên chất lỏng được truyền nguyên vẹn theo mọi hướng → Thêm nguyên lí Pascal, máy ép thuỷ lực, phanh thuỷ lực và ví dụ
+- [THIEU] Thí nghiệm chứng tỏ tồn tại áp suất khí quyển, tác dụng mọi phương → Thêm thí nghiệm cốc nước úp giấy, hút hộp sữa, bán cầu Magdeburg; mô tả và giải thích
+- [THIEU] Sự tạo thành tiếng động trong tai khi áp suất thay đổi đột ngột → Thêm giải thích ù tai khi đi máy bay, lặn nước, áp suất hai bên màng nhĩ
+- [THIEU] Giải thích ứng dụng áp suất không khí: giác mút, bình xịt, tàu đệm khí → Thêm giải thích giác mút, bình xịt, tàu đệm khí, hút bằng ống hút
+- [MỎNG] bài mới có 1574 kí tự
+
+### khtn-8-1-lesson-17
+ke-hoach/sgk/bai/khtn-8-1/khtn-8-1-lesson-17.md
+- [MONG] Thí nghiệm chất lỏng tác dụng lên vật; vật nổi, vật chìm; định luật Archimedes → Có công thức F_A; thiếu thí nghiệm, điều kiện nổi chìm (so P và F_A hoặc D) và phát biểu định luật
+
+### khtn-8-1-lesson-18
+ke-hoach/sgk/bai/khtn-8-1/khtn-8-1-lesson-18.md
+- [MONG] Thí nghiệm mô tả tác dụng làm quay của lực → Có ví dụ vặn ốc, cửa; thiếu thí nghiệm đo bằng thước, lực kế với tay đòn khác nhau
+- [MONG] Tác dụng làm quay của lực đặc trưng bằng moment lực → Có M = F.d; đơn vị ghi sai (ni-mét ki-lô-gam trên giây bình phương), thiếu chiều quay và quy tắc moment
+- [MỎNG] bài mới có 1521 kí tự
+
+### khtn-8-1-lesson-19
+ke-hoach/sgk/bai/khtn-8-1/khtn-8-1-lesson-19.md
+- [MONG] Đòn bẩy làm thay đổi hướng tác dụng của lực → Có nói đổi hướng, thiếu thí nghiệm và ví dụ minh hoạ cụ thể
+- [MONG] Ví dụ về các loại đòn bẩy trong thực tiễn → Thiếu phân loại ba loại đòn bẩy (kéo, xe cút kít, nhíp) và ví dụ
+- [MONG] Dùng đòn bẩy giải quyết vấn đề thực tiễn → Chỉ có bập bênh; thêm điều kiện cân bằng F1.d1 = F2.d2 và bài toán về kéo, xà beng
+- [MỎNG] bài mới có 1590 kí tự
+
+### khtn-8-2-lesson-20
+ke-hoach/sgk/bai/khtn-8-2/khtn-8-2-lesson-20.md
+- [MONG] Giải thích hiện tượng thực tế liên quan đến nhiễm điện do cọ xát → Thêm ví dụ sét, bụi bám quạt, tiếng lách tách khi cởi áo, cách phòng tránh
+- [MỎNG] bài mới có 1396 kí tự
+
+### khtn-8-2-lesson-21
+ke-hoach/sgk/bai/khtn-8-2/khtn-8-2-lesson-21.md
+- [MONG] Phân loại vật dẫn điện, vật không dẫn điện → Chưa có khái niệm chất dẫn điện, cách điện và danh sách ví dụ (đồng, nhựa, gỗ khô, nước muối)
+- [MỎNG] bài mới có 1346 kí tự
+
+### khtn-8-2-lesson-22
+ke-hoach/sgk/bai/khtn-8-2/khtn-8-2-lesson-22.md
+- [THIEU] Nhận biết thiết bị điện và cách sử dụng điện an toàn → Thêm nhận biết thiết bị điện, quy tắc an toàn khi dùng điện (ổ cắm, dây hở, tay ướt), cầu chì; thêm vào bài 22 hoặc 25
+- [THIEU] Vẽ sơ đồ mạch điện với kí hiệu điện trở, biến trở, chuông, ampe kế, vôn kế, diode, LED → Thêm bảng kí hiệu các thiết bị và cách vẽ sơ đồ mạch
+- [MONG] Mắc mạch điện đơn giản với pin, công tắc, dây nối, bóng đèn → Có thành phần; thiếu các bước mắc mạch và kiểm tra, mạch nối tiếp
+- [MỎNG] bài mới có 1638 kí tự
+
+### khtn-8-2-lesson-23
+ke-hoach/sgk/bai/khtn-8-2/khtn-8-2-lesson-23.md
+- [MONG] Thí nghiệm minh hoạ tác dụng nhiệt, phát sáng, hoá học, sinh lí của dòng điện → Có nêu tác dụng; thiếu thí nghiệm thực hiện với các bước
+- [MONG] Công dụng của cầu chì, rơ le, cầu dao tự động, chuông điện → Chỉ nhắc chuông điện; thiếu cầu chì, rơ le, cầu dao tự động và cách hoạt động
+
+### khtn-8-2-lesson-24
+ke-hoach/sgk/bai/khtn-8-2/khtn-8-2-lesson-24.md
+- [MỎNG] bài mới có 1595 kí tự
+
+### khtn-8-2-lesson-25
+ke-hoach/sgk/bai/khtn-8-2/khtn-8-2-lesson-25.md
+- [MONG] Thí nghiệm số chỉ ampe kế là cường độ dòng điện → Có cách mắc ampe kế; thiếu các bước thí nghiệm đọc số chỉ, bảng ghi kết quả
+- [MONG] Thí nghiệm khả năng sinh dòng của pin đo bằng hiệu điện thế → Có cách mắc vôn kế; thiếu thí nghiệm đo hiệu điện thế hai cực pin, ắc quy và kết luận
+- [MỎNG] bài mới có 1469 kí tự
+
+### khtn-8-2-lesson-26
+ke-hoach/sgk/bai/khtn-8-2/khtn-8-2-lesson-26.md
+- [MỎNG] bài mới có 1471 kí tự
+
+### khtn-8-2-lesson-27
+ke-hoach/sgk/bai/khtn-8-2/khtn-8-2-lesson-27.md
+- [MỎNG] bài mới có 1353 kí tự

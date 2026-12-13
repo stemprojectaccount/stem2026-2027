@@ -39,6 +39,13 @@ videos:
 
 **Thói quen tốt:** so sánh giá trước khi mua, không mua chỉ vì bạn rủ hay vì giảm giá.
 
+**Giúp bạn bè, người thân lập kế hoạch chi tiêu:**
+- Hỏi trước: "Cậu có bao nhiêu tiền, cần mua gì?" thay vì chê "cậu tiêu hoang".
+- Cùng liệt kê khoản cần, khoản muốn, khoản để dành.
+- Gợi ý nhẹ: "Hay mình để dành 20% trước, rồi mới mua đồ muốn nhé."
+- Cùng ghi chi tiêu mỗi tuần, nhắc nhau kiểm tra.
+- Với người thân (ông bà, bố mẹ), hỏi ý kiến và tôn trọng quyết định của họ.
+
 ## Ví dụ
 **Ví dụ 1.** Tùng có 400 nghìn đồng mỗi tháng, muốn mua quả bóng 240 nghìn sau 3 tháng. Lập kế hoạch cho Tùng.
 Bước 1. Mục tiêu: mỗi tháng để dành 240 : 3 = 80 nghìn.
@@ -50,6 +57,11 @@ Bước 4. Để dành: 20% là 80 nghìn, vừa đủ cho mục tiêu.
 Bước 1. So với kế hoạch: khoản này chỉ còn 120 - 100 = 20 nghìn cho hai tuần sau.
 Bước 2. Tìm nguyên nhân: mua trà sữa 4 lần, mỗi lần 25 nghìn.
 Bước 3. Điều chỉnh: mang nước từ nhà, chỉ tiêu thêm tối đa 20 nghìn, không lấy tiền để dành bù vào.
+
+**Ví dụ 3.** Bạn Linh có 300 nghìn đồng, tiêu hết một nửa trong tuần đầu vì mua trang sức. Em giúp Linh thế nào?
+Bước 1. Nói nhẹ: "Tuần đầu cậu tiêu 150 nghìn rồi, còn $300 - 150 = 150$ nghìn cho ba tuần sau."
+Bước 2. Cùng chia: mỗi tuần $150 : 3 = 50$ nghìn, ghi lại từng khoản.
+Bước 3. Rủ Linh để dành 10 nghìn mỗi tuần, tuần sau kiểm tra lại cùng nhau.
 
 ## Dễ nhầm
 - Nghĩ ít tiền thì không cần kế hoạch. Càng ít tiền càng cần tính trước để đủ dùng.
@@ -92,3 +104,19 @@ C. Mượn tiền bạn rồi tính cách trả vào tháng sau
 D. Ngừng ghi chép vì kế hoạch đã không còn đúng
 Đáp án: B
 Giải thích: Kiểm tra sổ giúp Sơn thấy tiền đi đâu để điều chỉnh. Nhịn ăn hại sức khoẻ, còn vay mượn làm tháng sau thiếu thêm.
+
+5. Bạn em liên tục mua đồ trang trí dù đã hết tiền ăn sáng. Lời góp ý nào phù hợp?
+A. Cậu ngốc quá, sao tiêu hết như vậy
+B. Để tớ cho cậu mượn tiền mua tiếp
+C. Mình cùng ghi chi tiêu tuần này rồi chia lại khoản cần trước nhé
+D. Đừng nói với tớ chuyện tiền của cậu
+Đáp án: C
+Giải thích: Cùng ghi và chia lại giúp bạn thấy vấn đề. Chê hay cho mượn thêm không giải quyết gốc.
+
+6. Ông bà em muốn mua nhiều thuốc bổ theo quảng cáo. Em nên làm gì?
+A. Mua giúp thật nhiều cho ông bà vui
+B. Giận ông bà vì tiêu tiền phí
+C. Mặc kệ vì tiền của ông bà
+D. Nhẹ nhàng hỏi ý kiến bác sĩ cùng ông bà và bàn với bố mẹ
+Đáp án: D
+Giải thích: Cùng tìm thông tin đáng tin và bàn với người lớn giúp ông bà chi tiêu hợp lí, tôn trọng quyết định của ông bà.

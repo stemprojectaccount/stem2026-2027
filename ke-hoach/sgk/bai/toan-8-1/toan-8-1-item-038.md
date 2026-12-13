@@ -25,12 +25,31 @@ Khi em muốn tìm hiểu xem thời tiết nơi mình sống nóng lạnh ra sa
 - Thu thập số liệu: Lấy dữ liệu khí hậu từ các nguồn tin cậy như Tổng cục Thống kê hoặc trạm khí tượng địa phương.
 - Xử lý số liệu: Tính nhiệt độ trung bình năm bằng cách cộng tổng nhiệt độ các tháng rồi chia cho mười hai. Tính tổng lượng mưa năm bằng cách cộng dồn lượng mưa của tất cả các tháng.
 - Phân tích biểu đồ: Quan sát biểu đồ cột kết hợp đường để thấy rõ mùa mưa và mùa khô, tháng nào nóng nhất và tháng nào lạnh nhất.
+**Thống kê gắn với các môn học khác.**
+- Khoa học tự nhiên 8: ghi nhiệt độ của nước theo từng phút khi đun, lập bảng và nêu quy luật.
+- Lịch sử: bảng niên biểu, số liệu dân số hay sản lượng qua các năm, đọc để thấy xu hướng.
+- Giá cả: giá gạo, rau theo từng tháng, tính giá trung bình và tháng giá cao nhất.
+- Y tế: nhịp tim, thân nhiệt, chiều cao, cân nặng của các bạn trong lớp để nhận xét sức khoẻ chung.
+
+**Đọc khí hậu.** Nhiệt độ trung bình năm bằng tổng nhiệt độ 12 tháng chia 12. Biên độ nhiệt năm bằng nhiệt độ cao nhất trừ nhiệt độ thấp nhất. Mùa mưa là các tháng có lượng mưa lớn; có thể tính phần trăm lượng mưa của mùa mưa so với cả năm.
+
+**Chú ý.** Các bảng dưới đây là số liệu minh hoạ để luyện tính, không phải số đo của một trạm cụ thể.
 
 ## Ví dụ
 **Ví dụ 1.** Cho bảng nhiệt độ trung bình các tháng trong năm của một tỉnh miền Bắc lần lượt là từ mười bảy độ đến ba mươi độ C. Em hãy tính nhiệt độ trung bình năm.
 Bước 1. Lập bảng thống kê nhiệt độ mười hai tháng trong năm.
 Bước 2. Cộng tổng số đo nhiệt độ của cả mười hai tháng lại với nhau.
 Bước 3. Chia tổng đó cho mười hai để tìm ra kết quả nhiệt độ trung bình năm.
+**Ví dụ 2.** Nhiệt độ trung bình 12 tháng ($^\circ$C) của một địa phương (số liệu minh hoạ): 17, 18, 20, 24, 28, 30, 30, 29, 29, 25, 22, 16. Tính nhiệt độ trung bình năm và biên độ nhiệt.
+- Tổng: $17+18+20+24+28+30+30+29+29+25+22+16=288$.
+- Trung bình: $288:12=24^\circ$C.
+- Biên độ nhiệt: $30-16=14^\circ$C.
+**Ví dụ 3.** Lượng mưa 12 tháng (mm, minh hoạ): 20, 30, 40, 90, 180, 250, 300, 320, 240, 130, 50, 20. Tính tổng lượng mưa năm và phần trăm của sáu tháng mưa nhiều nhất (tháng 5 đến tháng 10).
+- Tổng cả năm: $1670$ mm.
+- Sáu tháng 5 đến 10: $180+250+300+320+240+130=1420$ mm.
+- Tỉ lệ: $\dfrac{1420}{1670}\approx0,85$, tức khoảng $85\%$. Lượng mưa tập trung vào mùa mưa.
+**Ví dụ 4 (KHTN 8).** Đun nước, nhiệt độ ghi mỗi phút (minh hoạ): 25, 40, 55, 70, 85, 100 ($^\circ$C).
+- Hiệu hai lần đo liên tiếp luôn là $15^\circ$C, nên nhiệt độ tăng đều $15^\circ$C mỗi phút trong thí nghiệm này.
 
 ## Dễ nhầm
 - Nhầm lẫn giữa việc tính trung bình cộng nhiệt độ với việc cộng dồn tổng lượng mưa các tháng trong năm.
@@ -71,3 +90,17 @@ C. Thay thế hoàn toàn các bản tin dự báo thời tiết hàng ngày.
 D. Đo đạc chính xác diện tích đất trồng trọt của địa phương.
 Đáp án: B
 Giải thích: Việc phân tích số liệu khí hậu giúp học sinh rèn luyện kĩ năng xử lý số liệu thống kê và hiểu biết thực tế.
+5. Nhiệt độ cao nhất trong năm là $30^\circ$C, thấp nhất là $16^\circ$C. Biên độ nhiệt năm là bao nhiêu?
+A. $23^\circ$C
+B. $46^\circ$C
+C. $16^\circ$C
+D. $14^\circ$C
+Đáp án: D
+Giải thích: Biên độ nhiệt là $30-16=14^\circ$C.
+6. Giá gạo ba tháng liên tiếp là $16$, $17$, $18$ nghìn đồng một kilôgam. Giá trung bình là bao nhiêu?
+A. $17$ nghìn đồng
+B. $18$ nghìn đồng
+C. $51$ nghìn đồng
+D. $16$ nghìn đồng
+Đáp án: A
+Giải thích: $(16+17+18):3=51:3=17$.

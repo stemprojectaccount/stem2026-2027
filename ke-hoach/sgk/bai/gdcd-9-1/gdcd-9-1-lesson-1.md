@@ -26,11 +26,31 @@ Mai mong làm bác sĩ để chữa bệnh cho bà con xã mình, nên bạn h�
 | Có mục đích rõ, nghĩ cho người khác | Chỉ nghĩ cho mình, đua đòi |
 | Bền bỉ rèn luyện | Gặp khó là bỏ cuộc |
 
+**Cách xác định lí tưởng sống của bản thân (4 bước):**
+1. Tự hỏi: Em thích làm gì? Em giỏi gì? Việc đó giúp ích gì cho người khác?
+2. Nghe góp ý của cha mẹ, thầy cô, tìm hiểu nghề nghiệp mình quan tâm.
+3. Viết một câu về mục đích sống, ví dụ: "Em muốn trở thành kĩ sư để làm cầu đường cho quê em."
+4. Chia thành mục tiêu nhỏ cho từng năm, từng học kì.
+
+**Bảng kế hoạch rèn luyện mẫu:**
+
+| Lí tưởng | Việc làm | Thời hạn | Kết quả mong muốn |
+|---|---|---|---|
+| Trở thành giáo viên | Học tốt Ngữ văn, kèm bạn học yếu | Học kì I | Điểm Ngữ văn từ 7 lên 8 |
+| | Đọc 2 quyển sách/tháng | Hằng tháng | Kể lại được nội dung |
+| | Tham gia câu lạc bộ đội | Cả năm | Tự tin nói trước lớp |
+
 ## Ví dụ
 **Ví dụ 1.** Giúp Mai biến lí tưởng thành việc làm.
 Bước 1. Viết mục đích: làm bác sĩ để chữa bệnh cho người dân quê mình.
 Bước 2. Chọn việc cho năm lớp 9: học chắc Toán, Khoa học tự nhiên; tập sơ cứu; rèn sức khoẻ.
 Bước 3. Mỗi tháng xem lại, việc nào chưa tốt thì sửa.
+
+**Ví dụ 2.** Hải muốn làm kĩ sư xây dựng nhưng điểm Toán mới 6. Hải nên làm gì?
+Bước 1. Xác định điểm yếu: Toán chưa chắc.
+Bước 2. Đặt mục tiêu: sau học kì I đạt 8 điểm Toán.
+Bước 3. Việc làm: mỗi ngày làm 3 bài, hỏi thầy cô chỗ chưa hiểu, ghi sổ lỗi sai, cuối tuần làm lại.
+Bước 4. Kiểm tra cuối kì: nếu chưa đạt thì điều chỉnh cách học, không bỏ lí tưởng.
 
 ## Dễ nhầm
 - Nghĩ lí tưởng phải là việc to tát. Lí tưởng được nuôi bằng việc nhỏ, có ích mỗi ngày.
@@ -73,3 +93,19 @@ C. Học tốt và tham gia việc cộng đồng
 D. Chỉ học những môn mình thấy dễ
 Đáp án: C
 Giải thích: Học tập và làm việc có ích là cách rèn luyện hằng ngày của học sinh.
+
+5. Lan nói: "Mình chưa biết thích nghề gì nên chưa cần rèn luyện." Cách làm nào phù hợp nhất?
+A. Chờ đến lúc lớn mới tính
+B. Chọn đại một nghề cho xong
+C. Cứ chơi cho thoải mái
+D. Học tốt, thử nhiều hoạt động, hỏi thầy cô để dần xác định lí tưởng
+Đáp án: D
+Giải thích: Học tốt và trải nghiệm giúp em hiểu mình hợp với gì. Chờ hoặc chọn đại đều không có định hướng.
+
+6. Mục tiêu nào trong kế hoạch rèn luyện theo lí tưởng là cụ thể nhất?
+A. Phải thật giỏi
+B. Đọc 2 quyển sách mỗi tháng trong học kì I
+C. Cố gắng hơn
+D. Làm người có ích
+Đáp án: B
+Giải thích: Mục tiêu tốt có việc làm, số lượng và thời hạn rõ ràng.

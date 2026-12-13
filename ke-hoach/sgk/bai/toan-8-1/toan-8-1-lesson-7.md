@@ -23,6 +23,11 @@ Nhân ngoặc đầu với $A$ cho $A^3+2A^2B+AB^2$. Nhân với $B$ cho $A^2B+2
 - **Lập phương của một hiệu** là $(A-B)^3=A^3-3A^2B+3AB^2-B^3$.
 
 Công thức thứ hai nhận được bằng cách thay $B$ bằng $-B$ trong công thức thứ nhất. Các hạng tử chứa lũy thừa bậc lẻ của $B$ đổi dấu. Trong mỗi hạng tử, tổng số mũ của $A$ và $B$ luôn bằng 3.
+**Nhớ nhanh các hệ số.** Các hệ số của khai triển lập phương lần lượt là $1,3,3,1$. Số mũ của $A$ giảm dần từ 3 xuống 0, còn số mũ của $B$ tăng dần từ 0 lên 3.
+
+**Dấu.** Với $(A+B)^3$, mọi hạng tử đều dương. Với $(A-B)^3$, dấu xen kẽ $+,-,+,-$ vì $B$ mang dấu trừ.
+
+**Dùng ngược chiều.** Nếu một đa thức có bốn hạng tử dạng $A^3\pm3A^2B+3AB^2\pm B^3$ thì viết gọn thành $(A\pm B)^3$. Cách kiểm tra: tìm $A$ và $B$ từ hạng tử đầu và cuối, rồi tính thử hai hạng tử giữa.
 
 ## Ví dụ
 **Ví dụ 1.** Khai triển $(2x-y)^3$.
@@ -35,6 +40,10 @@ Công thức thứ hai nhận được bằng cách thay $B$ bằng $-B$ trong c
 
 - Viết $21=20+1$. Theo công thức lập phương của tổng, $21^3=20^3+3\cdot20^2+3\cdot20+1$.
 - Cộng lại được $8000+1200+60+1=9261$. Kiểm tra bằng $441\cdot21=9261$.
+**Ví dụ 3.** Viết $8x^3-12x^2+6x-1$ thành lập phương của một hiệu rồi tính nhẩm $19^3$.
+- Hạng tử đầu $8x^3=(2x)^3$ và hạng tử cuối $1=1^3$, nên thử $A=2x$, $B=1$.
+- Kiểm tra: $3A^2B=3\cdot4x^2\cdot1=12x^2$ và $3AB^2=3\cdot2x\cdot1=6x$. Đúng nên đa thức bằng $(2x-1)^3$.
+- Tính nhẩm: $19^3=(20-1)^3=8000-3\cdot400+3\cdot20-1=8000-1200+60-1=6859$.
 
 ## Dễ nhầm
 - $(A+B)^3$ có thêm hai tích ở giữa so với $A^3+B^3$.
@@ -77,4 +86,17 @@ C. $x^3+1$
 D. $(x+3)^3$
 Đáp án: B
 Giải thích: Nhận dạng công thức với $A=x$, $B=1$.
-
+5. $19^3$ bằng bao nhiêu?
+A. $6841$
+B. $6859$
+C. $6879$
+D. $7019$
+Đáp án: B
+Giải thích: $(20-1)^3=8000-1200+60-1=6859$.
+6. Hệ số của $x^2$ trong khai triển $(2x-1)^3$ là bao nhiêu?
+A. $12$
+B. $-6$
+C. $6$
+D. $-12$
+Đáp án: D
+Giải thích: Hạng tử đó là $3\cdot(2x)^2\cdot(-1)=-12x^2$.

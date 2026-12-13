@@ -39,6 +39,13 @@ Mấy hôm nay, Hoà hay ngủ gật trong lớp. Bạn kể tối nào bố cũ
 - Khi nguy hiểm: rời chỗ đó, đến nơi an toàn, gọi 113 (công an) hoặc 111 (tổng đài bảo vệ trẻ em).
 - Kể với người lớn tin cậy như ông bà, thầy cô.
 
+**Phê phán hành vi bạo lực gia đình và cách lên tiếng:**
+- Phê phán hành vi, không phê phán người: "Đánh con không phải cách dạy" thay cho "Ông là người xấu".
+- Với người trong cuộc: nói riêng, bình tĩnh, mời cùng tìm cách khác như nói chuyện, nhờ người thân can thiệp.
+- Với người xung quanh: kể với ông bà, thầy cô, tổ trưởng dân phố, hàng xóm đáng tin; khi nguy hiểm gọi 113, tổng đài 111 (trẻ em).
+- Không im lặng, không đồng tình, không cười khi người khác kể chuyện bị đánh.
+- Không bình luận ác ý, lan truyền thông tin cá nhân của nạn nhân lên mạng.
+
 ## Ví dụ
 **Ví dụ 1.** Gọi tên hình thức bạo lực trong ba việc sau.
 Bước 1. Bố tát con vì con làm vỡ bát: bạo lực thể chất.
@@ -49,6 +56,11 @@ Bước 3. Chồng giữ hết tiền lương của vợ để vợ phải phụ
 Bước 1. Giữ an toàn: tránh xa, không lao vào can, sang nhà hàng xóm hoặc người thân.
 Bước 2. Nhờ người lớn giúp và gọi 113 nếu có người bị đánh.
 Bước 3. Kể với cô chủ nhiệm hoặc gọi 111 để được tư vấn cách giúp lâu dài.
+
+**Ví dụ 3.** Bạn em kể bố hay đánh mẹ, còn nói "chuyện nhà tớ, đừng nói ai". Em làm gì?
+Bước 1. Nhận xét: đây là bạo lực gia đình, không phải chuyện riêng. Bạn không có lỗi.
+Bước 2. Động viên: "Tớ rất lo cho bạn và cô. Mình nói với cô chủ nhiệm nhé."
+Bước 3. Cùng bạn kể với cô chủ nhiệm, hoặc gọi 111. Nếu đang có nguy hiểm thì gọi 113.
 
 ## Dễ nhầm
 - Nghĩ đánh con là cách dạy con. Đánh đập, xúc phạm trẻ em là trái pháp luật.
@@ -91,3 +103,19 @@ C. Bắt cả nhà giữ kín chuyện đã xảy ra
 D. Tự ý lấy hết tài sản chung của gia đình
 Đáp án: B
 Giải thích: Pháp luật cho người bị bạo lực quyền được bảo vệ, chăm sóc và tư vấn, không cho phép trả thù.
+
+5. Hàng xóm nhà em thường có tiếng la hét và đánh đập vào ban đêm. Nhận xét nào đúng?
+A. Đây là chuyện riêng, không ai được nói ra
+B. Đây là chuyện bình thường của người lớn
+C. Đây là hành vi bạo lực, nên báo người lớn hoặc cơ quan chức năng
+D. Em nên sang đánh trả người gây bạo lực
+Đáp án: C
+Giải thích: Bạo lực gia đình là hành vi cấm; ai phát hiện đều nên báo để nạn nhân được giúp đỡ. Tự đánh trả có thể gây nguy hiểm.
+
+6. Cách lên tiếng nào phù hợp khi em thấy bạn chịu bạo lực gia đình?
+A. Kể cho cả lớp nghe để mọi người bàn tán
+B. Đăng ảnh và tên gia đình bạn lên mạng
+C. Động viên bạn và cùng nói với cô chủ nhiệm hoặc gọi 111
+D. Giả vờ không biết để bạn đỡ ngại
+Đáp án: C
+Giải thích: Cách đúng là hỗ trợ bạn và nhờ người có trách nhiệm giúp. Đăng tin hay bàn tán gây tổn thương thêm.

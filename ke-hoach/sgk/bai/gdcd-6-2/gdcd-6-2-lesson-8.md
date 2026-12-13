@@ -37,6 +37,23 @@ Mỗi tuần Bảo và Chi đều có 100 000 đồng để ăn sáng và tiêu 
 
 **Cách rèn luyện:** ghi lại tiền đã tiêu, hỏi "mình cần hay chỉ thích" trước khi mua, tắt thiết bị khi không dùng.
 
+**Bảng ghi chi tiêu và tự đánh giá tuần.** Em ghi mỗi ngày một dòng:
+
+| Ngày | Khoản chi | Số tiền | Cần hay thích? |
+|---|---|---|---|
+| T2 | Ăn sáng | 15 000 | Cần |
+| T3 | Bút bi | 5 000 | Cần |
+| T4 | Trà sữa | 30 000 | Thích |
+
+Cuối tuần cộng lại. Tổng $15\,000 + 5\,000 + 30\,000 = 50\,000$ đồng. Khoản "thích" chiếm $30\,000$ trên $50\,000$, tức hơn một nửa, nên tuần sau em giảm lại.
+
+**Phê phán biểu hiện lãng phí:**
+- Điện: bật đèn, quạt, tivi khi không ai dùng.
+- Nước: để vòi chảy khi đánh răng, rửa tay.
+- Đồ ăn: lấy quá nhiều rồi bỏ thừa; mua đồ không ăn hết.
+- Thời gian: lướt điện thoại hàng giờ, đi học muộn, làm việc dây dưa.
+- Cách phê phán: nói nhẹ, nêu việc cụ thể ("Cậu để vòi chảy, mình khoá lại nhé") và làm gương trước.
+
 ## Ví dụ
 **Ví dụ 1.** Chi muốn mua một quyển truyện giá 80 000 đồng. Mỗi tuần Chi để dành 20 000 đồng. Chi nên làm thế nào?
 Bước 1. Xem có thật cần mua không: thư viện trường chưa có quyển này và Chi sẽ đọc nhiều lần.
@@ -47,6 +64,11 @@ Bước 3. Để riêng tiền vào hộp, không lấy ra mua thứ khác. Sau 
 Bước 1. Tính lượng nước mất: một ngày mất $2 \times 24 = 48$ lít, một tuần mất $48 \times 7 = 336$ lít.
 Bước 2. Làm ngay việc vừa sức: thử vặn chặt vòi, hứng xô lấy nước tưới cây.
 Bước 3. Báo cho bác bảo vệ hoặc thầy cô để sửa vòi.
+
+**Ví dụ 3.** Bạn Lan được cho 50 000 đồng mỗi tuần. Tuần này Lan tiêu 15 000 + 8 000 + 22 000 = ? và còn bao nhiêu? Nhận xét việc tiết kiệm của Lan nếu 22 000 là mua đồ chơi mới chưa cần.
+Bước 1. Tính tổng chi: $15\,000 + 8\,000 + 22\,000 = 45\,000$ đồng.
+Bước 2. Còn lại: $50\,000 - 45\,000 = 5\,000$ đồng.
+Bước 3. Nhận xét: gần hết tiền, trong đó khoản đồ chơi chưa cần chiếm gần một nửa. Lan nên cân nhắc "cần hay thích" trước khi mua và để dành một phần.
 
 ## Dễ nhầm
 - Lẫn tiết kiệm với keo kiệt. Người tiết kiệm vẫn chi cho việc cần và sẵn lòng giúp người khác.
@@ -89,3 +111,19 @@ C. Bắt bạn vừa đề nghị tự trả tiền cho phần mua thêm
 D. Đếm số người dự rồi mua vừa đủ cho cả lớp ăn
 Đáp án: D
 Giải thích: Mua vừa đủ thì buổi liên hoan vẫn vui mà không bỏ phí thức ăn. Mua thừa là lãng phí, còn bỏ hẳn buổi vui chung là không cần thiết.
+
+5. Bạn Dũng ăn cơm hay gắp nhiều rồi bỏ thừa. Em góp ý thế nào là đúng mực?
+A. Chê Dũng là đứa phí phạm trước cả lớp
+B. Làm lơ vì không phải việc của mình
+C. Nói nhẹ: "Cậu lấy vừa ăn thôi, thiếu thì lấy thêm nhé"
+D. Báo thầy cô phạt Dũng ngay lập tức
+Đáp án: C
+Giải thích: Góp ý nhẹ, nêu việc cụ thể và gợi cách làm đúng giúp bạn dễ sửa. Chê trước lớp hay làm lơ đều không hiệu quả.
+
+6. Quan sát bảng chi tiêu tuần, em thấy khoản "thích" chiếm hơn nửa tổng chi. Em nên làm gì?
+A. Không sao, tuần sau cứ tiêu như vậy
+B. Bỏ hết mọi khoản chi tiêu để dành tiền
+C. Giảm khoản "thích" tuần sau và để dành một phần
+D. Xin thêm tiền bố mẹ cho đủ tiêu
+Đáp án: C
+Giải thích: Nhìn bảng giúp em biết mình tiêu vào đâu và điều chỉnh. Bỏ hết chi tiêu là keo kiệt, xin thêm tiền là không giải quyết gốc.

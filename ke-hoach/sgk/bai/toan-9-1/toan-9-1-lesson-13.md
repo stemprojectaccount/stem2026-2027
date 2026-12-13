@@ -26,6 +26,10 @@ Em hãy tưởng tượng khi em cắm mũi nhọn của compa xuống giấy v�
 - Đường tròn có vô số trục đối xứng là bất kỳ đường thẳng nào đi qua tâm $O$.
 - Qua ba điểm không thẳng hàng, em chỉ vẽ được duy nhất một đường tròn đi qua các điểm đó.
 
+**Đường kính và bán kính.** Đường kính là đoạn thẳng đi qua tâm nối hai điểm của đường tròn, có độ dài bằng $2R$. Em cần phân biệt đường tròn $(O; R)$ (chỉ gồm các điểm cách $O$ một khoảng $R$) với hình tròn (gồm cả các điểm bên trong).
+
+**Đường tròn ngoại tiếp tam giác.** Tâm đường tròn đi qua ba đỉnh của tam giác là giao điểm ba đường trung trực của tam giác. Với tam giác vuông, tâm là trung điểm cạnh huyền và bán kính bằng nửa cạnh huyền.
+
 ## Ví dụ
 **Ví dụ 1.** Cho đường tròn tâm $O$ bán kính $5$ cm. Xác định vị trí của điểm $A$ biết độ dài đoạn thẳng $OA = 4$ cm.
 Bước 1. So sánh độ dài $OA$ với bán kính $R$. Ta thấy $4 < 5$, suy ra $OA < R$.
@@ -34,6 +38,12 @@ Bước 2. Kết luận điểm $A$ nằm trong đường tròn tâm $O$.
 **Ví dụ 2.** Cho tam giác $ABC$ vuông tại $A$. Xác định tâm đường tròn đi qua ba đỉnh của tam giác này.
 Bước 1. Gọi $M$ là trung điểm của cạnh huyền $BC$.
 Bước 2. Tam giác vuông nhận trung điểm cạnh huyền làm tâm đường tròn ngoại tiếp, vậy đường tròn đi qua ba điểm $A$, $B$, $C$ có tâm $M$.
+
+**Ví dụ 3.** Cho tam giác $ABC$ vuông tại $A$ có $AB = 6$ cm, $AC = 8$ cm. Tính bán kính đường tròn đi qua ba đỉnh.
+Bước 1. Theo định lí Pythagore, $BC = \sqrt{6^2 + 8^2} = \sqrt{100} = 10$ cm.
+Bước 2. Bán kính bằng nửa cạnh huyền nên $R = 10 : 2 = 5$ cm.
+
+**Ví dụ 4.** Cho đường tròn $(O; 5\text{ cm})$ và ba điểm $A$, $B$, $C$ có $OA = 3$ cm, $OB = 5$ cm, $OC = 7$ cm. Vì $OA < 5$ nên $A$ nằm trong đường tròn; $OB = 5$ nên $B$ nằm trên đường tròn; $OC > 5$ nên $C$ nằm ngoài đường tròn.
 
 ## Dễ nhầm
 - Nhầm lẫn giữa hình tròn và đường tròn, trong đó đường tròn chỉ là đường viền bao quanh còn hình tròn gồm cả phần bên trong.
@@ -75,3 +85,19 @@ C. Vẽ được đúng một đường tròn
 D. Vẽ được vô số đường tròn khác
 Đáp án: C
 Giải thích: Qua ba điểm không thẳng hàng, ta luôn xác định và vẽ được duy nhất một đường tròn đi qua các điểm đó.
+
+5. Tam giác vuông có hai cạnh góc vuông là $6$ cm và $8$ cm. Bán kính đường tròn đi qua ba đỉnh của tam giác là
+A. $5$ cm
+B. $4$ cm
+C. $10$ cm
+D. $7$ cm
+Đáp án: A
+Giải thích: Cạnh huyền bằng $\sqrt{36 + 64} = 10$ cm, bán kính bằng nửa cạnh huyền là $5$ cm.
+
+6. Cho đường tròn $(O; 4\text{ cm})$ và điểm $M$ có $OM = 4$ cm. Vị trí của $M$ so với đường tròn là
+A. Nằm trong đường tròn
+B. Nằm ngoài đường tròn
+C. Trùng với tâm $O$
+D. Nằm trên đường tròn
+Đáp án: D
+Giải thích: Vì $OM = R = 4$ cm nên điểm $M$ nằm trên đường tròn.

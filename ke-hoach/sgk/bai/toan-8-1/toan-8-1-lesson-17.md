@@ -23,6 +23,14 @@ Có thể giải thích định lí bằng hình minh họa. Qua $B$ kẻ đư�
 
 - Từ các góc tạo bởi hai đường song song, $\widehat{ABE}=\widehat{BAD}$ và $\widehat{BEA}=\widehat{DAC}$. Vì $AD$ là phân giác nên tam giác $ABE$ cân, $AE=AB$.
 - Trong tam giác $CBE$, do $AD\parallel BE$, định lí Thalès cho $\frac{BD}{DC}=\frac{AE}{AC}$. Thay $AE$ bằng $AB$ được điều cần chứng minh.
+**Dạng dùng tổng.** Vì $BD+DC=BC$ nên từ $\frac{BD}{DC}=\frac{AB}{AC}$ ta suy ra $\frac{BD}{BC}=\frac{AB}{AB+AC}$ và $\frac{DC}{BC}=\frac{AC}{AB+AC}$. Dạng này giúp tính ngay từng đoạn khi biết ba cạnh.
+
+**Liên hệ diện tích.** Tam giác $ABD$ và $ACD$ có chung chiều cao hạ từ $A$ nên $\frac{S_{ABD}}{S_{ACD}}=\frac{BD}{DC}=\frac{AB}{AC}$.
+
+**Lưu ý khi làm bài.**
+- Chỉ dùng định lí cho phân giác của góc ở đỉnh $A$ và cắt cạnh đối diện $BC$.
+- Đoạn gần cạnh nào thì tỉ lệ với cạnh đó: $BD$ ứng với $AB$.
+- Thử lại bằng cách kiểm tra $BD+DC=BC$.
 
 ## Ví dụ
 **Ví dụ 1.** Cho $AB=6$ cm, $AC=9$ cm và $BD=4$ cm. Tính $DC$.
@@ -34,6 +42,10 @@ Có thể giải thích định lí bằng hình minh họa. Qua $B$ kẻ đư�
 
 - Ta có $BD:DC=10:15=2:3$. Cả cạnh $BC$ gồm $2+3=5$ phần bằng nhau.
 - Mỗi phần dài $20:5=4$ cm. Vậy $BD=8$ cm và $DC=12$ cm. Tổng đúng bằng 20 cm.
+**Ví dụ 3.** Tam giác $ABC$ vuông tại $A$ có $AB=6$ cm, $AC=8$ cm, phân giác $AD$. Tính $BD$ và $DC$.
+- Tính $BC=\sqrt{36+64}=10$ cm.
+- Ta có $BD:DC=6:8=3:4$. Vậy $BD=\frac{3}{7}\cdot10=\frac{30}7$ cm và $DC=\frac47\cdot10=\frac{40}7$ cm.
+- Kiểm tra: $\frac{30}7+\frac{40}7=10$. Đúng.
 
 ## Dễ nhầm
 - Không đảo riêng một vế của tỉ lệ thức.
@@ -76,4 +88,17 @@ C. $AB>AC$
 D. $AD=BC$
 Đáp án: C
 Giải thích: $\frac{AB}{AC}=\frac{BD}{DC}>1$ nên $AB>AC$.
-
+5. Tam giác $ABC$ vuông tại $A$ có $AB=6$ cm, $AC=8$ cm, $AD$ là phân giác. Độ dài $BD$ bằng bao nhiêu?
+A. $5$ cm
+B. $\frac{30}7$ cm
+C. $4$ cm
+D. $6$ cm
+Đáp án: B
+Giải thích: $BC=10$ cm và $BD:DC=3:4$ nên $BD=\frac37\cdot10=\frac{30}7$ cm.
+6. Tam giác $ABC$ có $AB=5$, $AC=7$, $AD$ là phân giác. Tỉ số diện tích $\frac{S_{ABD}}{S_{ACD}}$ bằng bao nhiêu?
+A. $\frac75$
+B. $\frac{25}{49}$
+C. $\frac57$
+D. $1$
+Đáp án: C
+Giải thích: Hai tam giác có chung chiều cao hạ từ $A$ nên tỉ số diện tích bằng $\frac{BD}{DC}=\frac{AB}{AC}=\frac57$.

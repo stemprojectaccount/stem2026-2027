@@ -18,10 +18,23 @@ videos:
 ## Kiến thức cần nhớ
 Khi em muốn tính chiều cao của một ngọn cây lớn mà không thể trèo lên đo trực tiếp, em phải làm thế nào? Ta có thể dùng các hệ thức giữa cạnh và góc trong tam giác vuông để giải quyết nhanh chóng bài toán này. Cho tam giác vuông $ABC$ có góc $A$ bằng $90^\circ$. Độ dài các cạnh đối diện với các đỉnh $A, B, C$ lần lượt là $a, b, c$. Các hệ thức cơ bản gồm có $b = a \cdot \sin B = a \cdot \cos C$ và $b = c \cdot \tan B = c \cdot \cot C$. Từ các công thức này, em chỉ cần biết một cạnh và một góc nhọn là có thể tìm được tất cả các yếu tố còn lại của tam giác vuông. Ứng dụng quan trọng nhất là giải tam giác vuông và tính chiều cao, khoảng cách trong thực tế.
 
+**Vì sao có các hệ thức?** Trong tam giác $ABC$ vuông tại $A$, cạnh huyền $a = BC$, hai cạnh góc vuông $b = AC$ và $c = AB$.
+- Theo định nghĩa $\sin B = \frac{b}{a}$ nên $b = a \sin B$. Tương tự $\cos C = \frac{b}{a}$ nên $b = a \cos C$.
+- Theo định nghĩa $\tan B = \frac{b}{c}$ (đối chia kề) nên $b = c \tan B$. Còn $\cot C = \frac{b}{c}$ (kề chia đối) nên $b = c \cot C$.
+- Tương tự cho cạnh $c$: $c = a \sin C = a \cos B = b \tan C = b \cot B$.
+
+**Cách dùng.** Gọi tên cạnh đối, cạnh kề, cạnh huyền của góc đang xét, chọn tỉ số có chứa cạnh cần tìm và cạnh đã biết, rồi biến đổi để tìm cạnh còn lại.
+
 ## Ví dụ
 **Ví dụ 1.** Cho tam giác $ABC$ vuông tại $A$, cạnh huyền $a = 10$, góc nhọn $B = 30^\circ$. Tính cạnh góc vuông $b$.
 Bước 1. Áp dụng hệ thức giữa cạnh và góc, ta có $b = a \cdot \sin B$.
 Bước 2. Thay số vào công thức: $b = 10 \cdot \sin 30^\circ = 10 \cdot 0,5 = 5$.
+
+**Ví dụ 2 (tang).** Một người đứng cách gốc cây $12$ m, mắt cao $1,6$ m, nhìn thấy ngọn cây dưới góc $35^\circ$ so với phương ngang. Phần cây cao hơn mắt là $12 \cdot \tan 35^\circ \approx 12 \cdot 0,7002 \approx 8,40$ m. Chiều cao cây khoảng $8,40 + 1,6 = 10,0$ m.
+
+**Ví dụ 3 (côtang).** Tam giác $ABC$ vuông tại $A$, $AC = 9$, $\widehat{B} = 60^\circ$. Tính $AB$. Vì $c = b \cot B$ nên $AB = 9 \cdot \cot 60^\circ = 9 \cdot \frac{\sqrt{3}}{3} = 3\sqrt{3}$.
+
+**Ví dụ 4 (cạnh huyền).** Tam giác $ABC$ vuông tại $A$, $AB = 5$, $\widehat{B} = 60^\circ$. Vì $c = a \cos B$ nên $a = \frac{5}{\cos 60^\circ} = \frac{5}{0,5} = 10$.
 
 ## Dễ nhầm
 - Nhầm lẫn giữa tỉ số sin và cos khi đổi góc đối và góc kề.
@@ -63,3 +76,19 @@ C. $3\sqrt{3}$
 D. $12$
 Đáp án: B
 Giải thích: Cạnh $c$ đối diện góc $C$, cạnh $b$ kề góc $C$ nên $c = b \cdot \tan C = 6 \cdot \tan 30^\circ = 6 \cdot \frac{\sqrt{3}}{3} = 2\sqrt{3}$.
+
+5. Tam giác $ABC$ vuông tại $A$ có $AB = 8$ và $\widehat{B} = 45^\circ$. Độ dài $AC$ là
+A. $4$
+B. $8\sqrt{2}$
+C. $8$
+D. $16$
+Đáp án: C
+Giải thích: Ta có $AC = AB \cdot \tan B = 8 \cdot \tan 45^\circ = 8 \cdot 1 = 8$.
+
+6. Tam giác $ABC$ vuông tại $A$ có $AC = 9$ và $\widehat{B} = 60^\circ$. Độ dài $AB$ là
+A. $9\sqrt{3}$
+B. $3\sqrt{3}$
+C. $18$
+D. $3$
+Đáp án: B
+Giải thích: $AB = AC \cdot \cot B = 9 \cdot \cot 60^\circ = 9 \cdot \frac{\sqrt{3}}{3} = 3\sqrt{3}$.

@@ -1,0 +1,74 @@
+### toan-8-2-lesson-26
+ke-hoach/sgk/bai/toan-8-2/toan-8-2-lesson-26.md
+- [MONG] Giải quyết vấn đề thực tiễn với phương trình bậc nhất (chuyển động, Hoá học) → Chỉ một ví dụ số học; thêm bài toán chuyển động, năng suất, nồng độ dung dịch, tuổi
+- [THIEU] HĐ liên môn: dùng phương trình bậc nhất tính nồng độ phần trăm (Hoá học, Sinh học) → Thêm bài toán pha dung dịch lập phương trình, hoạt động quy tắc Hoá học, Sinh học
+- [MỎNG] bài mới có 1304 kí tự
+
+### toan-8-2-lesson-27
+ke-hoach/sgk/bai/toan-8-2/toan-8-2-lesson-27.md
+- [MONG] Xác định toạ độ của điểm trên mặt phẳng toạ độ; xác định điểm khi biết toạ độ → Thêm cách đọc toạ độ điểm từ hình, cách vẽ điểm theo toạ độ, điểm trên trục, bốn góc phần tư
+- [MONG] Nhận biết đồ thị hàm số → Chỉ nêu định nghĩa; thêm ví dụ lập bảng giá trị, biểu diễn điểm và nhận biết điểm thuộc đồ thị
+- [MỎNG] bài mới có 1664 kí tự
+
+### toan-8-2-lesson-28
+ke-hoach/sgk/bai/toan-8-2/toan-8-2-lesson-28.md
+- [THIEU] Thiết lập bảng giá trị của hàm số bậc nhất y = ax + b → Thêm ví dụ lập bảng giá trị với vài giá trị x và nêu tính đồng biến, nghịch biến qua bảng
+- [THIEU] Vẽ đồ thị của hàm số bậc nhất y = ax + b → Thêm các bước vẽ đường thẳng qua hai điểm (giao hai trục), ví dụ vẽ y = 2x - 1 và y = -x + 3
+- [MỎNG] bài mới có 1184 kí tự
+
+### toan-8-2-lesson-29
+ke-hoach/sgk/bai/toan-8-2/toan-8-2-lesson-29.md
+- [MONG] Dùng hệ số góc nhận biết và giải thích hai đường thẳng cắt nhau hoặc song song → Chỉ nêu quy tắc; thêm ví dụ xét vị trí hai đường thẳng và tìm tham số m để song song, cắt nhau
+- [MỎNG] bài mới có 1585 kí tự
+
+### toan-8-2-lesson-30
+ke-hoach/sgk/bai/toan-8-2/toan-8-2-lesson-30.md
+- [MỎNG] bài mới có 1178 kí tự
+
+### toan-8-2-lesson-31
+ke-hoach/sgk/bai/toan-8-2/toan-8-2-lesson-31.md
+- [MỎNG] bài mới có 1646 kí tự
+
+### toan-8-2-lesson-32
+ke-hoach/sgk/bai/toan-8-2/toan-8-2-lesson-32.md
+- [THIEU] Dùng phần mềm xác định tần số → Thêm hướng dẫn hàm COUNTIF, bảng tần số trong Excel cho dữ liệu thí nghiệm
+- [MỎNG] bài mới có 1558 kí tự
+
+### toan-8-2-lesson-33
+ke-hoach/sgk/bai/toan-8-2/toan-8-2-lesson-33.md
+- [MỎNG] bài mới có 1356 kí tự
+
+### toan-8-2-lesson-34
+ke-hoach/sgk/bai/toan-8-2/toan-8-2-lesson-34.md
+- [MONG] Giải thích các trường hợp đồng dạng của hai tam giác → Chỉ phát biểu và một ví dụ c.c.c; thêm giải thích bằng Thalès, ví dụ c.g.c, g.g và chứng minh
+- [MỎNG] bài mới có 1360 kí tự
+
+### toan-8-2-lesson-35
+ke-hoach/sgk/bai/toan-8-2/toan-8-2-lesson-35.md
+- [MONG] Giải thích định lí Pythagore → Chỉ phát biểu; thêm giải thích bằng diện tích (ghép hình vuông) và ví dụ định lí đảo
+- [MONG] Tính độ dài cạnh trong tam giác vuông bằng định lí Pythagore → Chỉ ví dụ tìm cạnh huyền; thêm tìm cạnh góc vuông, bộ ba Pythagore và kiểm tra tam giác vuông
+- [MONG] Giải quyết vấn đề thực tiễn với định lí Pythagore (tính khoảng cách giữa hai vị trí) → Thêm bài toán thang dựa tường, đường chéo màn hình, khoảng cách hai điểm trên bản đồ
+- [MỎNG] bài mới có 1707 kí tự
+
+### toan-8-2-lesson-36
+ke-hoach/sgk/bai/toan-8-2/toan-8-2-lesson-36.md
+- [MONG] Giải thích các trường hợp đồng dạng của hai tam giác vuông → Chỉ có một ví dụ; thêm ví dụ trường hợp góc nhọn, cạnh huyền - cạnh góc vuông và chứng minh
+- [THIEU] Tính đường cao hạ xuống cạnh huyền theo tích hai hình chiếu hai cạnh góc vuông → Thêm hệ thức h^2 = b'c' và b^2 = a·b' từ tam giác đồng dạng, ví dụ tính đường cao
+
+### toan-8-2-lesson-37
+ke-hoach/sgk/bai/toan-8-2/toan-8-2-lesson-37.md
+- [MONG] Nhận biết hình đồng dạng phối cảnh (hình vị tự), hình đồng dạng qua hình ảnh → Có hình đồng dạng; thiếu hình đồng dạng phối cảnh (tâm vị tự, tỉ số) và cách vẽ phóng, thu
+- [MONG] Nhận biết vẻ đẹp trong tự nhiên, nghệ thuật, kiến trúc, công nghệ qua hình đồng dạng → Chỉ có lá, bản đồ, mô hình; thêm ví dụ kiến trúc, nghệ thuật, vỏ ốc, hoa
+- [THIEU] HĐ tìm hoặc tạo video về hình chóp, hình đồng dạng phối cảnh trong tự nhiên → Thêm hoạt động dự án sưu tầm hình chóp, đồng dạng trong tự nhiên, kiến trúc, làm video
+- [MỎNG] bài mới có 1256 kí tự
+
+### toan-8-2-lesson-38
+ke-hoach/sgk/bai/toan-8-2/toan-8-2-lesson-38.md
+- [MONG] Mô tả (đỉnh, mặt đáy, mặt bên, cạnh bên) và tạo lập hình chóp tam giác đều, tứ giác đều → Có mô tả; thiếu tạo lập (gấp, ghép từ hình trải) và bảng đếm đỉnh, cạnh, mặt
+- [MONG] HĐ tính diện tích, thể tích hình khối trong thực tế → Thêm hoạt động đo đồ vật dạng chóp và lăng trụ, tính diện tích, thể tích, đối chiếu
+- [MỎNG] bài mới có 1472 kí tự
+
+### toan-8-2-lesson-39
+ke-hoach/sgk/bai/toan-8-2/toan-8-2-lesson-39.md
+- [MONG] Giải quyết vấn đề thực tiễn thể tích, diện tích xung quanh chóp tam giác đều, tứ giác đều → Thêm bài toán đồ vật thực (lều, mái chóp, kim tự tháp) và ví dụ tính trung đoạn từ cạnh bên
+- [MỎNG] bài mới có 1735 kí tự

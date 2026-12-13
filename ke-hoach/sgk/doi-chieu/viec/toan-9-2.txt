@@ -1,0 +1,77 @@
+### toan-9-1-lesson-15
+ke-hoach/sgk/bai/toan-9-1/toan-9-1-lesson-15.md
+- [THIEU] Giải quyết vấn đề thực tiễn với đường tròn (chuyển động tròn, hình viên phân) → Thêm bài toán bánh xe, kim đồng hồ, tính diện tích hình viên phân bằng quạt trừ tam giác
+- [MỎNG] bài mới có 1613 kí tự
+
+### toan-9-1-lesson-16
+ke-hoach/sgk/bai/toan-9-1/toan-9-1-lesson-16.md
+- [THIEU] Giải thích dấu hiệu nhận biết tiếp tuyến và tính chất hai tiếp tuyến cắt nhau → Thêm dấu hiệu tiếp tuyến (vuông góc bán kính tại tiếp điểm), tính chất hai tiếp tuyến cắt nhau, ví dụ chứng minh
+
+### toan-9-1-lesson-17
+ke-hoach/sgk/bai/toan-9-1/toan-9-1-lesson-17.md
+- [MỎNG] bài mới có 1587 kí tự
+
+### toan-9-2-item-028
+ke-hoach/sgk/bai/toan-9-2/toan-9-2-item-028.md
+- [MỎNG] bài mới có 1795 kí tự
+
+### toan-9-2-item-029
+ke-hoach/sgk/bai/toan-9-2/toan-9-2-item-029.md
+- [MONG] Dùng phần mềm hỗ trợ vẽ hình liên quan đường tròn, tam giác vuông, đa giác đều → Chỉ đoạn thẳng, đường tròn, tam giác tuỳ ý; thêm công cụ đa giác đều, tam giác vuông, góc, phép quay
+- [MỎNG] bài mới có 1689 kí tự
+
+### toan-9-2-item-030
+ke-hoach/sgk/bai/toan-9-2/toan-9-2-item-030.md
+- [MỎNG] bài mới có 1414 kí tự
+
+### toan-9-2-item-031
+ke-hoach/sgk/bai/toan-9-2/toan-9-2-item-031.md
+- [MONG] HĐ liên môn: xác suất kết quả đời con của các phép lai → Chỉ tỉ lệ 3:1; thêm bảng Punnett, xác suất kiểu gene, kiểu hình bằng kiểm đếm
+- [MỎNG] bài mới có 1691 kí tự
+
+### toan-9-2-lesson-18
+ke-hoach/sgk/bai/toan-9-2/toan-9-2-lesson-18.md
+- [THIEU] Thiết lập bảng giá trị của hàm số y = ax^2 (a khác 0) → Thêm ví dụ lập bảng giá trị với x đối nhau và nhận xét y bằng nhau
+- [THIEU] Vẽ đồ thị của hàm số y = ax^2 (a khác 0) → Thêm các bước vẽ parabol từ bảng giá trị, ví dụ y=2x^2 và y=-x^2/2, điểm thuộc đồ thị
+- [THIEU] Giải quyết vấn đề thực tiễn với y = ax^2 và đồ thị (chuyển động trong Vật lí) → Thêm bài toán rơi tự do s = gt^2/2, quỹ đạo ném, đọc giá trị từ đồ thị
+- [MỎNG] bài mới có 1633 kí tự
+
+### toan-9-2-lesson-19
+ke-hoach/sgk/bai/toan-9-2/toan-9-2-lesson-19.md
+- [MONG] Nhận biết khái niệm phương trình bậc hai một ẩn; giải phương trình bậc hai một ẩn → Thêm phương trình khuyết b hoặc c, công thức nghiệm thu gọn Δ', ví dụ nghiệm kép và vô nghiệm
+- [THIEU] Tính nghiệm phương trình bậc hai một ẩn bằng máy tính cầm tay → Thêm hướng dẫn MODE EQN bậc hai trên Casio, đọc nghiệm thực, kiểm tra bằng Δ
+- [MỎNG] bài mới có 1429 kí tự
+
+### toan-9-2-lesson-20
+ke-hoach/sgk/bai/toan-9-2/toan-9-2-lesson-20.md
+- [MONG] Giải thích định lí Viète và ứng dụng (nhẩm nghiệm, tìm hai số biết tổng và tích) → Chỉ phát biểu và một ví dụ; thêm giải thích từ công thức nghiệm, ví dụ nhẩm nghiệm a+b+c=0, tìm hai số
+- [MỎNG] bài mới có 1501 kí tự
+
+### toan-9-2-lesson-21
+ke-hoach/sgk/bai/toan-9-2/toan-9-2-lesson-21.md
+- [MONG] Vận dụng phương trình bậc hai giải bài toán thực tiễn → Chỉ một ví dụ số học; thêm bài toán diện tích, chuyển động, năng suất lập phương trình bậc hai
+- [THIEU] HĐ tài chính: lập kế hoạch đầu tư cá nhân → Thêm hoạt động lập kế hoạch đầu tư với số liệu giả định, lãi suất, rủi ro, mục tiêu
+- [THIEU] HĐ tài chính: bài toán tăng trưởng (xác định vốn đầu tư để đạt tỉ lệ tăng trưởng mong đợi) → Thêm bài toán tăng trưởng, giải phương trình tìm vốn hoặc tỉ lệ tăng trưởng mỗi kì
+- [MỎNG] bài mới có 1480 kí tự
+
+### toan-9-2-lesson-22
+ke-hoach/sgk/bai/toan-9-2/toan-9-2-lesson-22.md
+- [MONG] Lí giải, thiết lập dữ liệu vào bảng, biểu đồ các dạng (bảng, tranh, cột/cột kép, quạt tròn, đoạn thẳng) → Chỉ biểu đồ cột và quạt tròn; thêm biểu đồ tranh, cột kép, đoạn thẳng và cách chọn dạng phù hợp
+- [MONG] Thiết lập bảng tần số, biểu đồ tần số (cột hoặc đoạn thẳng) → Có lập bảng; thiếu ví dụ vẽ biểu đồ cột và biểu đồ đoạn thẳng từ bảng tần số
+- [MONG] Giải thích ý nghĩa và vai trò của tần số trong thực tiễn → Thêm ví dụ giá trị có tần số cao nhất (mốt), ứng dụng đọc dữ liệu cỡ giày, điểm số
+- [MỎNG] bài mới có 1441 kí tự
+
+### toan-9-2-lesson-23
+ke-hoach/sgk/bai/toan-9-2/toan-9-2-lesson-23.md
+- [THIEU] Phát hiện, lí giải số liệu không chính xác dựa trên mối liên hệ toán học đơn giản → Thêm ví dụ tổng tần số tương đối khác 100%, tần số vượt tổng, số liệu mâu thuẫn giữa bảng và biểu đồ
+- [THIEU] Lí giải và thực hiện chuyển dữ liệu từ dạng biểu diễn này sang dạng khác → Thêm ví dụ chuyển bảng tần số sang biểu đồ cột, quạt tròn (đổi ra phần trăm, góc ở tâm)
+- [MONG] Thiết lập bảng tần số tương đối, biểu đồ tần số tương đối (cột hoặc quạt tròn) → Chỉ tính một giá trị; thêm ví dụ lập đủ bảng, vẽ biểu đồ cột và quạt tròn với góc ở tâm
+- [MONG] Giải thích ý nghĩa và vai trò của tần số tương đối trong thực tiễn → Thêm ví dụ so sánh hai mẫu có cỡ khác nhau nhờ tần số tương đối
+- [THIEU] HĐ tài chính: làm quen với bảo hiểm → Thêm hoạt động tính phí bảo hiểm, xác suất rủi ro, quyền lợi theo số liệu giả định
+- [MỎNG] bài mới có 1663 kí tự
+
+### toan-9-2-lesson-24
+ke-hoach/sgk/bai/toan-9-2/toan-9-2-lesson-24.md
+- [MONG] Thiết lập bảng tần số ghép nhóm, bảng tần số tương đối ghép nhóm → Số liệu cho sẵn theo nhóm; thêm cách chọn các nhóm từ dữ liệu thô, đếm tần số, quy ước đầu mút
+- [MONG] Thiết lập biểu đồ tần số tương đối ghép nhóm (histogram, cột hoặc đoạn thẳng) → Chỉ nhắc tên; thêm ví dụ vẽ histogram, đa giác tần số từ bảng ghép nhóm
+- [MỎNG] bài mới có 1680 kí tự

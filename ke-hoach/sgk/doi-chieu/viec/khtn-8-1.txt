@@ -1,0 +1,82 @@
+### khtn-8-1-lesson-1
+ke-hoach/sgk/bai/khtn-8-1/khtn-8-1-lesson-1.md
+- [MONG] Nêu quy tắc sử dụng hoá chất an toàn → Có nhãn, không nếm ngửi; thiếu lấy hoá chất, đun ống nghiệm, xử lí đổ hoá chất, bỏ chất thải và mắt, da dính acid
+- [MỎNG] bài mới có 1716 kí tự
+
+### khtn-8-1-lesson-2
+ke-hoach/sgk/bai/khtn-8-1/khtn-8-1-lesson-2.md
+- [THIEU] Thí nghiệm về biến đổi vật lí và biến đổi hoá học → Thêm thí nghiệm hoà tan muối, đun đường, nung CuSO4 hoặc đốt giấy: các bước, hiện tượng, kết luận
+- [THIEU] Khái niệm và ví dụ phản ứng toả nhiệt, thu nhiệt → Thêm khái niệm toả nhiệt, thu nhiệt (đốt than, nung vôi), ví dụ, thí nghiệm đơn giản; bổ sung vào bài 2
+- [THIEU] Ứng dụng phản ứng toả nhiệt: đốt than, xăng, dầu → Thêm ứng dụng phản ứng toả nhiệt trong đời sống, sản xuất: đốt nhiên liệu, hàn, bếp ga
+
+### khtn-8-1-lesson-4
+ke-hoach/sgk/bai/khtn-8-1/khtn-8-1-lesson-4.md
+- [THIEU] Định nghĩa độ tan của một chất trong nước → Thêm khái niệm độ tan (g chất tan/100 g nước), dung dịch bão hoà, ảnh hưởng nhiệt độ, bảng độ tan
+- [MONG] Tính độ tan, nồng độ phần trăm, nồng độ mol → Có C% và CM; thiếu tính độ tan, đổi qua lại giữa C% và CM với khối lượng riêng
+- [THIEU] Thí nghiệm pha dung dịch theo nồng độ cho trước → Thêm các bước pha dung dịch NaCl hoặc CuSO4 nồng độ cho trước: cân, đong, hoà tan, định mức
+- [MỎNG] bài mới có 1695 kí tự
+
+### khtn-8-1-lesson-5
+ke-hoach/sgk/bai/khtn-8-1/khtn-8-1-lesson-5.md
+- [MONG] Sự sắp xếp khác nhau của nguyên tử trong chất đầu và sản phẩm → Chỉ nhắc liên kết thay đổi; thêm hình mô hình phân tử H2 + O2 thành H2O, nguyên tử không mất đi
+- [THIEU] Thí nghiệm chứng minh khối lượng được bảo toàn → Thêm thí nghiệm cân trước sau phản ứng (BaCl2 + Na2SO4 hoặc NaOH + CuSO4): các bước, số liệu
+- [MONG] Ý nghĩa của phương trình hoá học → Có tỉ lệ mol ở bài 6; thiếu ý nghĩa tỉ lệ số phân tử, nguyên tử, và chất đầu, sản phẩm
+- [MONG] Lập sơ đồ phản ứng dạng chữ và phương trình hoá học → Chỉ có ví dụ H2 + O2; thêm nhiều phản ứng (Mg, Fe, CH4, NaOH) và cách cân bằng phức tạp hơn
+
+### khtn-8-1-lesson-6
+ke-hoach/sgk/bai/khtn-8-1/khtn-8-1-lesson-6.md
+- [MONG] Khái niệm thể tích mol của chất khí ở 1 bar và 25 độ C → Chỉ có V = 24,79n; thiếu định nghĩa thể tích mol (24,79 L/mol) và khái niệm điều kiện chuẩn ở bài 3
+- [MONG] Tính lượng chất theo phương trình hoá học (mol, khối lượng, thể tích) → Có trình tự; thiếu ví dụ giải đầy đủ về khối lượng và thể tích khí, lượng chất dư
+- [MONG] Khái niệm hiệu suất phản ứng; tính hiệu suất → Có công thức; thiếu ví dụ có số liệu, tính lượng thực tế từ hiệu suất, lượng lí thuyết
+- [MỎNG] bài mới có 1536 kí tự
+
+### khtn-8-1-lesson-7
+ke-hoach/sgk/bai/khtn-8-1/khtn-8-1-lesson-7.md
+- [MONG] Yếu tố ảnh hưởng đến tốc độ phản ứng và ứng dụng thực tế → Có bốn yếu tố; thiếu giải thích bằng va chạm hạt và ứng dụng (bảo quản thực phẩm, nghiền nguyên liệu, men)
+- [MONG] Thí nghiệm so sánh tốc độ phản ứng; yếu tố làm thay đổi tốc độ → Chỉ có một ví dụ bột kẽm và viên kẽm; thêm thí nghiệm nồng độ, nhiệt độ, xúc tác (H2O2 và MnO2)
+- [MỎNG] bài mới có 1424 kí tự
+
+### khtn-8-1-lesson-8
+ke-hoach/sgk/bai/khtn-8-1/khtn-8-1-lesson-8.md
+- [MONG] Thí nghiệm HCl: đổi màu chỉ thị, phản ứng với kim loại; viết phương trình → Chỉ nêu tính chất; thiếu thí nghiệm, hiện tượng, phương trình hoá học (Zn/Mg + HCl) và nhận xét
+- [MONG] Ứng dụng của acid thông dụng HCl, H2SO4, CH3COOH → Có ứng dụng chung; thiếu từng acid cụ thể (HCl trong dạ dày, H2SO4 sản xuất, giấm ăn CH3COOH)
+- [MỎNG] bài mới có 1549 kí tự
+
+### khtn-8-1-lesson-9
+ke-hoach/sgk/bai/khtn-8-1/khtn-8-1-lesson-9.md
+- [THIEU] Kiềm là các hydroxide tan tốt trong nước → Thêm khái niệm kiềm (NaOH, KOH, Ca(OH)2, Ba(OH)2) và phân biệt với base không tan
+- [THIEU] Thí nghiệm base: đổi màu chỉ thị, tác dụng với acid tạo muối → Thêm thí nghiệm NaOH với phenolphthalein, quỳ tím và HCl, hiện tượng và phương trình hoá học
+- [THIEU] Tra bảng tính tan để biết hydroxide là kiềm hay base không tan → Thêm bảng tính tan và bài tập tra: NaOH, Cu(OH)2, Fe(OH)3, Mg(OH)2
+- [MONG] Thí nghiệm đo pH bằng giấy chỉ thị với thực phẩm → Thiếu các bước dùng giấy pH, đối chiếu thang màu, bảng pH đồ uống, nước chanh, sữa; thêm thực hành
+- [MONG] Liên hệ pH trong dạ dày, máu, nước mưa, đất → Chỉ có chanh và xà phòng; thêm pH dạ dày, máu, nước mưa, đất chua, đất kiềm và ý nghĩa
+- [MỎNG] bài mới có 1415 kí tự
+
+### khtn-8-1-lesson-10
+ke-hoach/sgk/bai/khtn-8-1/khtn-8-1-lesson-10.md
+- [THIEU] Viết phương trình tạo oxide từ kim loại, phi kim với oxygen → Thêm phản ứng Mg, Fe, Al, S, C, P với O2 và viết phương trình hoá học
+- [MONG] Phân loại oxide: acid, base, lưỡng tính, trung tính → Chỉ có oxide acid và base; thiếu oxide lưỡng tính (Al2O3, ZnO) và trung tính (CO, NO)
+- [THIEU] Thí nghiệm oxide kim loại với acid; oxide phi kim với base → Thêm thí nghiệm CuO + H2SO4, CO2 + Ca(OH)2, hiện tượng, phương trình và nhận xét
+- [MỎNG] bài mới có 1507 kí tự
+
+### khtn-8-1-lesson-11
+ke-hoach/sgk/bai/khtn-8-1/khtn-8-1-lesson-11.md
+- [THIEU] Chỉ ra muối tan và muối không tan từ bảng tính tan → Thêm bảng tính tan và bài tập nhận biết muối tan, không tan (BaSO4, AgCl, CaCO3, NaCl)
+- [THIEU] Một số phương pháp điều chế muối → Thêm các cách điều chế muối: kim loại + acid, base + acid, oxide + acid, muối + muối
+- [MONG] Thí nghiệm muối với kim loại, acid, base, muối; phương trình → Có tính chất; thiếu thí nghiệm (Fe + CuSO4, CaCO3 + HCl, CuSO4 + NaOH), hiện tượng và phương trình
+- [THIEU] Mối quan hệ acid, base, oxide, muối; kết luận tính chất hoá học → Thêm sơ đồ mối quan hệ acid, base, oxide, muối và bảng tóm tắt tính chất hoá học
+
+### khtn-8-1-lesson-12
+ke-hoach/sgk/bai/khtn-8-1/khtn-8-1-lesson-12.md
+- [MONG] Vai trò của phân bón: đa lượng, trung lượng, vi lượng; vô cơ, hữu cơ → Thiếu nhóm trung lượng, phân hữu cơ, vai trò với đất; chưa phân loại đa, trung, vi lượng
+- [MONG] Thành phần và tác dụng phân đạm, lân, kali, N-P-K → Có phân loại; thiếu công thức (urea, NH4NO3, superphosphate, KCl), tác dụng từng loại và cách đọc N-P-K
+- [MONG] Ảnh hưởng của bón phân không đúng cách đến đất, nước, sức khoẻ → Chỉ nói đúng liều lượng; thêm chua đất, phú dưỡng nguồn nước, dư lượng nitrate trong rau
+- [MONG] Đề xuất biện pháp giảm thiểu ô nhiễm của phân bón → Thêm bón cân đối, bón hữu cơ kết hợp, không bón sát mưa; còn thiếu đề xuất cụ thể
+
+### khtn-8-1-lesson-13
+ke-hoach/sgk/bai/khtn-8-1/khtn-8-1-lesson-13.md
+- [MỎNG] bài mới có 1624 kí tự
+
+### khtn-8-1-lesson-14
+ke-hoach/sgk/bai/khtn-8-1/khtn-8-1-lesson-14.md
+- [MONG] Thí nghiệm xác định khối lượng riêng khối hộp, vật bất kì, chất lỏng → Có vật bất kì bằng bình tràn; thiếu khối hộp chữ nhật (thước, cân) và chất lỏng (ống đong, cân)
+- [MỎNG] bài mới có 1639 kí tự

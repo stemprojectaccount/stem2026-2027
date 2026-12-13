@@ -1,0 +1,78 @@
+### khtn-9-2-lesson-40
+ke-hoach/sgk/bai/khtn-9-2/khtn-9-2-lesson-40.md
+- [MONG] Khái niệm mã di truyền; đa dạng mã di truyền; ý nghĩa → Có codon; thiếu khái niệm mã di truyền, 64 bộ ba, tính đa dạng và ý nghĩa
+- [MONG] Cơ sở sự đa dạng tính trạng của các loài từ gene đến tính trạng → Có ví dụ enzyme sắc tố; thiếu giải thích đa dạng loài từ khác biệt gene và protein
+- [MỎNG] bài mới có 1634 kí tự
+
+### khtn-9-2-lesson-41
+ke-hoach/sgk/bai/khtn-9-2/khtn-9-2-lesson-41.md
+- [MONG] Khái niệm đột biến gene; ví dụ; ý nghĩa và tác hại → Thiếu ví dụ cụ thể (bệnh hồng cầu hình liềm, bạch tạng) và nêu rõ tác hại, có lợi
+- [MỎNG] bài mới có 1661 kí tự
+
+### khtn-9-2-lesson-42
+ke-hoach/sgk/bai/khtn-9-2/khtn-9-2-lesson-42.md
+- [MONG] Hình dạng NST kì giữa với tâm động, các cánh → Có tâm động, chromatid; thiếu hình NST kì giữa với các cánh và các dạng hình NST
+- [MONG] Cấu trúc NST có lõi DNA và sự sắp xếp gene → Có DNA liên kết protein; thiếu sơ đồ gói DNA và sự sắp xếp gene trên NST
+- [THIEU] Quan sát tiêu bản NST dưới kính hiển vi → Thêm thực hành quan sát tiêu bản NST: các bước, hình, nhận biết NST
+- [MONG] NST vừa mang thông tin di truyền vừa là đơn vị truyền đạt qua thế hệ → Thiếu nêu rõ nhận định này (mang gene, truyền qua phân bào và giảm phân, thụ tinh)
+- [MỎNG] bài mới có 1401 kí tự
+
+### khtn-9-2-lesson-43
+ke-hoach/sgk/bai/khtn-9-2/khtn-9-2-lesson-43.md
+- [MONG] Khái niệm nguyên phân (hình vẽ, sơ đồ) → Có mô tả; thiếu các kì và hình sơ đồ nguyên phân
+- [MONG] Khái niệm giảm phân (hình vẽ, sơ đồ) → Có hai lần phân chia; thiếu các kì, hình sơ đồ giảm phân
+- [MONG] Phân biệt nguyên phân và giảm phân; ý nghĩa; quan hệ trong sinh sản hữu tính → Thiếu bảng so sánh và ý nghĩa trong di truyền; chỉ có thụ tinh duy trì bộ NST
+- [MONG] Cơ chế biến dị tổ hợp qua giảm phân và thụ tinh; sơ đồ lai 2 cặp gene → Có đề cập biến dị tổ hợp; thiếu sơ đồ giảm phân và thụ tinh minh hoạ lai 2 cặp gene
+- [MONG] Ứng dụng và ví dụ của nguyên phân, giảm phân trong thực tiễn → Có nguyên phân sinh trưởng; thiếu ví dụ ứng dụng (giâm cành, nuôi cấy mô, lai tạo giống)
+- [MỎNG] bài mới có 1513 kí tự
+
+### khtn-9-2-lesson-44
+ke-hoach/sgk/bai/khtn-9-2/khtn-9-2-lesson-44.md
+- [MONG] Cơ chế xác định giới tính; yếu tố ảnh hưởng phân hoá giới tính → Có XX XY; thiếu yếu tố môi trường, hormone ảnh hưởng đến phân hoá giới tính
+- [MỎNG] bài mới có 1566 kí tự
+
+### khtn-9-2-lesson-45
+ke-hoach/sgk/bai/khtn-9-2/khtn-9-2-lesson-45.md
+- [MONG] Di truyền liên kết qua sơ đồ lai; phân biệt với phân li độc lập; ứng dụng → Có khái niệm, so sánh; thiếu sơ đồ lai ruồi giấm và ứng dụng thực tiễn
+- [MỎNG] bài mới có 1693 kí tự
+
+### khtn-9-2-lesson-46
+ke-hoach/sgk/bai/khtn-9-2/khtn-9-2-lesson-46.md
+- [MONG] Khái niệm đột biến NST; ví dụ; ý nghĩa và tác hại → Có ví dụ Down; thiếu ý nghĩa, tác hại và ví dụ thực vật đa bội (dưa hấu, lúa)
+- [MỎNG] bài mới có 1428 kí tự
+
+### khtn-9-2-lesson-47
+ke-hoach/sgk/bai/khtn-9-2/khtn-9-2-lesson-47.md
+- [MONG] Ví dụ tính trạng ở người → Thiếu ví dụ tính trạng thông thường (nhóm máu, màu mắt, tóc quăn, tính trạng trội, lặn)
+- [MONG] Khái niệm bệnh và tật di truyền ở người → Có ví dụ; thiếu định nghĩa bệnh di truyền và tật di truyền
+- [MONG] Tác nhân gây bệnh di truyền: phóng xạ, hoá chất, thuốc trừ sâu, diệt cỏ → Chỉ nhắc khói thuốc, hoá chất độc, bức xạ; thiếu phóng xạ từ thử vũ khí, hoá chất công nghiệp, thuốc trừ sâu
+- [MONG] Kể tên hội chứng và bệnh di truyền: Down, Turner, câm điếc, bạch tạng → Có Down, mù màu; thiếu Turner, câm điếc bẩm sinh, bạch tạng
+- [THIEU] Kể tên một số tật di truyền (hở khe môi, hàm; dính ngón tay) → Thêm các tật di truyền: hở khe môi, hàm, dính ngón tay; hình ảnh, đặc điểm
+- [THIEU] Tìm hiểu bệnh di truyền ở địa phương → Thêm hướng dẫn tìm hiểu: phiếu, thông tin y tế, lưu ý bảo mật
+- [THIEU] Vai trò di truyền học với hôn nhân; chọn giới tính; cấm kết hôn gần huyết thống → Thêm tác hại kết hôn gần huyết thống, tư vấn di truyền hôn nhân, quan điểm chọn giới tính
+- [THIEU] Tìm hiểu tuổi kết hôn ở địa phương → Thêm quy định tuổi kết hôn và hướng dẫn tìm hiểu ở địa phương
+
+### khtn-9-2-lesson-48
+ke-hoach/sgk/bai/khtn-9-2/khtn-9-2-lesson-48.md
+- [MONG] Tính đặc trưng cá thể hệ gene; ứng dụng phân tích DNA (huyết thống, tội phạm) → Chỉ có nhận dạng; thiếu tính đặc trưng cá thể của hệ gene và giải thích cách phân tích DNA
+- [MONG] Ứng dụng công nghệ di truyền trong y học, pháp y, làm sạch môi trường, nông nghiệp, an toàn sinh học → Có nông nghiệp, y học, nhận dạng; thiếu làm sạch môi trường (vi sinh vật xử lí) và an toàn sinh học
+- [MONG] Vấn đề đạo đức sinh học trong nghiên cứu, ứng dụng công nghệ di truyền → Có nhắc đạo đức và quyền riêng tư; thiếu ví dụ (nhân bản, chỉnh sửa gene người, GMO)
+- [THIEU] Tìm hiểu sản phẩm ứng dụng công nghệ di truyền tại địa phương → Thêm hướng dẫn tìm hiểu sản phẩm (giống cây biến đổi gene, vaccine, giống mới) ở địa phương
+- [MỎNG] bài mới có 1749 kí tự
+
+### khtn-9-2-lesson-49
+ke-hoach/sgk/bai/khtn-9-2/khtn-9-2-lesson-49.md
+- [MONG] Bằng chứng chọn lọc nhân tạo tạo đa dạng và thích nghi vật nuôi, cây trồng → Có ví dụ cải Brassica; thiếu vật nuôi (chó, gà, lợn) và bằng chứng từ dạng hoang dại
+- [MONG] Khái niệm chọn lọc tự nhiên; mô tả quá trình qua hình, sơ đồ → Có khái niệm; thiếu sơ đồ, hình mô tả quá trình chọn lọc tự nhiên
+- [MONG] Phân tích tiến hoá thích nghi; vai trò chọn lọc tự nhiên → Thiếu ví dụ phân tích (bướm sâu đo, vi khuẩn kháng thuốc) về vai trò chọn lọc tự nhiên
+- [MỎNG] bài mới có 1676 kí tự
+
+### khtn-9-2-lesson-50
+ke-hoach/sgk/bai/khtn-9-2/khtn-9-2-lesson-50.md
+- [MONG] Luận điểm thuyết tiến hoá tổng hợp hiện đại: nguồn biến dị, nhân tố tiến hoá, tiến hoá lớn → Có đột biến, tái tổ hợp, chọn lọc, dòng gene, biến động; thiếu nguồn biến dị của quần thể và thuyết rõ tiến hoá lớn
+
+### khtn-9-2-lesson-51
+ke-hoach/sgk/bai/khtn-9-2/khtn-9-2-lesson-51.md
+- [MONG] Sự phát triển của sinh giới qua sơ đồ; sinh vật nhân thực từ nhân sơ → Có các đại địa chất; thiếu nguồn gốc nhân thực từ nhân sơ (nội cộng sinh) và sơ đồ
+- [MONG] Khái quát sự hình thành loài người → Chỉ nhắc loài người ở đại Tân sinh; thiếu các giai đoạn tiến hoá (vượn người, Homo habilis, erectus, sapiens)
+- [MỎNG] bài mới có 1674 kí tự

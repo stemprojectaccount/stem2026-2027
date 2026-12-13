@@ -34,6 +34,13 @@ Hè này, Trang đón bạn từ Cần Thơ ra chơi. Bạn hỏi: "Quê cậu �
 - Giới thiệu quê hương với bạn bè bằng bài viết, tranh, video đúng sự thật.
 - Giữ gìn di tích, nhắc nhở người vẽ bậy, xả rác nơi thờ tự.
 
+**Truyền thống yêu nước, chống giặc ngoại xâm của quê hương.** Hầu như mỗi miền quê đều có người và nơi gắn với lịch sử giữ nước. Em có thể tìm theo ba hướng:
+- Anh hùng, danh nhân: Hai Bà Trưng ở Mê Linh (Hà Nội), Trần Hưng Đạo lãnh đạo ba lần kháng chiến chống quân Mông - Nguyên ở thế kỉ XIII, Quang Trung - Nguyễn Huệ đại phá quân Thanh năm 1789.
+- Di tích kháng chiến: chiến trường Điện Biên Phủ (Điện Biên), Thành cổ Quảng Trị (Quảng Trị), địa đạo Củ Chi (TP. Hồ Chí Minh), sông Bạch Đằng (Hải Phòng).
+- Người dân thường: các bà mẹ Việt Nam anh hùng, người đưa thư, dân công hoả tuyến, người dân làng nuôi giấu cán bộ.
+
+Biết những điều này, em hiểu hoà bình hôm nay có được nhờ biết bao người đi trước. Em tìm hiểu bằng cách hỏi ông bà, đến bảo tàng, di tích, đọc sách địa phương chí, rồi ghi tên người, nơi chốn, sự kiện và thời gian cho đúng.
+
 ## Ví dụ
 **Ví dụ 1.** Nhóm của Trang muốn giới thiệu quan họ với các bạn lớp khác. Nhóm nên làm thế nào?
 Bước 1. Chọn nội dung hẹp: trang phục và lối hát đối đáp của liền anh, liền chị.
@@ -44,6 +51,11 @@ Bước 3. Trình bày: làm áp phích có tranh tự vẽ, mời một cô tro
 Bước 1. Nhớ lại khái niệm: truyền thống phải là giá trị tốt đẹp.
 Bước 2. Đánh bạc ăn tiền gây hại và vi phạm pháp luật, nên không phải truyền thống.
 Bước 3. Cách làm đúng: giữ phần hay như rước kiệu, hát, kéo co, đồng thời báo ban tổ chức dẹp sòng bài.
+
+**Ví dụ 3.** Lớp em làm bảng giới thiệu truyền thống yêu nước ở quê. Em làm theo các bước nào?
+Bước 1. Chọn một địa điểm hoặc một người của quê: ví dụ một di tích kháng chiến gần trường.
+Bước 2. Thu thập: hỏi cán bộ phụ trách di tích, xem bảng giới thiệu, chụp ảnh khi được phép, ghi nguồn.
+Bước 3. Viết ba ý: sự kiện xảy ra khi nào, ai tham gia, em học được điều gì. Chỉ viết điều đã kiểm chứng, không thêm chi tiết bịa.
 
 ## Dễ nhầm
 - Nghĩ chỉ nơi có di sản nổi tiếng mới có truyền thống. Một xóm nhỏ biết đùm bọc nhau cũng có truyền thống đáng quý.
@@ -86,3 +98,19 @@ C. Xin phép quay người thợ dệt và kể đúng về nghề
 D. Quay lén người thợ rồi ghép nhạc vui để nhiều người xem
 Đáp án: C
 Giải thích: Giới thiệu quê hương cần đúng sự thật và tôn trọng người được quay. Ba cách còn lại sai sự thật hoặc thiếu tôn trọng.
+
+5. Hoạt động nào giúp em tìm hiểu truyền thống chống giặc ngoại xâm của quê?
+A. Chỉ xem phim hành động trên điện thoại
+B. Nghe một lời kể không rõ nguồn rồi đăng ngay lên mạng
+C. Hỏi ông bà, đến di tích, ghi chép sự việc đúng nguồn
+D. Chờ người khác kể rồi không kiểm tra lại
+Đáp án: C
+Giải thích: Hỏi người lớn tuổi và đến tận di tích cho thông tin đáng tin. Đăng ngay chuyện không rõ nguồn dễ làm sai sự thật.
+
+6. Một ngôi đình ở quê từng là nơi hội họp của nghĩa quân. Việc nào của học sinh góp phần giữ gìn di tích này?
+A. Viết tên mình lên tường để lưu niệm
+B. Giữ vệ sinh, nhắc bạn không viết vẽ bậy và tìm hiểu lịch sử nơi đó
+C. Lấy bớt đồ cổ ở đó về làm kỉ niệm
+D. Bỏ mặc vì di tích đã cũ
+Đáp án: B
+Giải thích: Giữ sạch, không làm hư hại và tìm hiểu lịch sử là cách học sinh tôn trọng di tích. Viết vẽ, lấy đồ cổ là phá hoại.

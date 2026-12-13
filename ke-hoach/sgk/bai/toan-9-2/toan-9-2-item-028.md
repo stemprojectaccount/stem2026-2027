@@ -30,11 +30,22 @@ Em muốn kiểm tra nhanh nghiệm của hệ phương trình hay xem đồ th�
 - Để vẽ đồ thị hàm số dạng $y = ax + b$, em gõ biểu thức hàm số vào thanh nhập lệnh, phần mềm sẽ tự động vẽ đường thẳng tương ứng.
 - Để tìm giao điểm của hai đồ thị, em dùng lệnh giao điểm hoặc nhấp chuột vào điểm cắt nhau của hai đường thẳng trên màn hình.
 
+**Các lệnh thường dùng trong GeoGebra.**
+- Gõ phương trình đường thẳng, ví dụ $x + y = 3$, vào thanh nhập lệnh để vẽ đường thẳng đó.
+- Gõ lệnh Intersect(a, b) (giao điểm) để tạo giao điểm của hai đường $a$ và $b$; toạ độ hiện ở vùng nhìn đại số.
+- Ở cửa sổ CAS, gõ Solve để giải phương trình hoặc hệ phương trình.
+
+**Đọc kết quả.** Nghiệm của hệ hai phương trình bậc nhất hai ẩn chính là toạ độ giao điểm của hai đường thẳng. Hai đường thẳng cắt nhau thì hệ có một nghiệm, song song thì hệ vô nghiệm, trùng nhau thì hệ có vô số nghiệm.
+
 ## Ví dụ
 **Ví dụ 1.** Em hãy dùng phần mềm GeoGebra để tìm nghiệm của hệ phương trình $\begin{cases} x + y = 3 \\ 2x - y = 0 \end{cases}$.
 Bước 1. Mở phần mềm GeoGebra, tại thanh nhập lệnh phía dưới, em gõ phương trình thứ nhất là $x + y = 3$ rồi ấn phím enter.
 Bước 2. Tiếp tục gõ phương trình thứ hai là $2x - y = 0$ vào thanh nhập lệnh rồi ấn enter để hiện ra đường thẳng thứ hai.
 Bước 3. Dùng công cụ tìm giao điểm của hai đường thẳng, em nhấn chọn lần lượt hai đồ thị vừa vẽ, màn hình sẽ hiển thị điểm giao nhau có tọa độ là $(1, 2)$, đó chính là nghiệm của hệ phương trình.
+
+**Ví dụ 2.** Giải hệ $\begin{cases} x - y = 1 \\ 2x + y = 5 \end{cases}$ bằng GeoGebra. Gõ lần lượt hai phương trình rồi tạo giao điểm, máy cho điểm $(2; 1)$. Kiểm tra: $2 - 1 = 1$ và $2 \cdot 2 + 1 = 5$, đúng.
+
+**Ví dụ 3.** Vẽ hai đường thẳng $x + y = 2$ và $2x + 2y = 5$. Trên màn hình hai đường song song nên không có giao điểm, hệ vô nghiệm. Em cũng giải thích được bằng tính toán: nhân phương trình thứ nhất với $2$ được $2x + 2y = 4$, mâu thuẫn với $5$.
 
 ## Dễ nhầm
 - Gõ sai cú pháp lệnh hoặc thiếu dấu ngoặc nhọn khi nhập hệ phương trình khiến phần mềm không nhận diện được.
@@ -76,3 +87,19 @@ C. Chỉ dùng để vẽ các hình học không gian phức tạp mà không t
 D. Bắt buộc phải kết nối mạng internet tốc độ cao mới có thể mở được phần mềm.
 Đáp án: B
 Giải thích: Phần mềm GeoGebra giúp học sinh kiểm tra nhanh kết quả tính toán và trực quan hóa các đồ thị hàm số một cách sinh động, hỗ trợ đắc lực cho việc học toán.
+
+5. Dùng GeoGebra giải hệ $\begin{cases} x - y = 1 \\ 2x + y = 5 \end{cases}$, giao điểm của hai đường thẳng cho nghiệm
+A. $(1; 2)$
+B. $(3; 1)$
+C. $(2; 1)$
+D. $(1; 0)$
+Đáp án: C
+Giải thích: Thay $(2; 1)$: $2 - 1 = 1$ và $2 \cdot 2 + 1 = 5$, cả hai đều đúng.
+
+6. Khi hai đường thẳng biểu diễn hai phương trình của một hệ song song với nhau trên GeoGebra thì hệ phương trình đó
+A. Có đúng một nghiệm
+B. Có đúng hai nghiệm
+C. Có vô số nghiệm
+D. Vô nghiệm
+Đáp án: D
+Giải thích: Nghiệm của hệ là toạ độ giao điểm. Hai đường thẳng song song không có điểm chung nên hệ vô nghiệm.

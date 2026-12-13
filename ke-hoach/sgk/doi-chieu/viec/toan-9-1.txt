@@ -1,0 +1,69 @@
+### toan-9-1-lesson-1
+ke-hoach/sgk/bai/toan-9-1/toan-9-1-lesson-1.md
+- [MỎNG] bài mới có 1373 kí tự
+
+### toan-9-1-lesson-2
+ke-hoach/sgk/bai/toan-9-1/toan-9-1-lesson-2.md
+- [MONG] Giải được hệ hai phương trình bậc nhất hai ẩn → Chỉ một ví dụ cộng đại số; thêm ví dụ phương pháp thế, hệ cần nhân hệ số, hệ vô nghiệm, vô số nghiệm
+- [THIEU] Tính nghiệm của hệ hai phương trình bậc nhất hai ẩn bằng máy tính cầm tay → Thêm hướng dẫn chế độ giải hệ (MODE EQN) trên Casio fx-570VN, nhập hệ số, đọc nghiệm
+- [MỎNG] bài mới có 1278 kí tự
+
+### toan-9-1-lesson-3
+ke-hoach/sgk/bai/toan-9-1/toan-9-1-lesson-3.md
+- [MONG] Giải quyết vấn đề thực tiễn với hệ hai phương trình bậc nhất hai ẩn (cân bằng phản ứng Hoá học) → Chỉ bài toán hai số; thêm bài toán chuyển động, năng suất, cân bằng phương trình hoá học
+- [THIEU] HĐ liên môn: hệ phương trình bậc nhất hai ẩn cân bằng phương trình hoá học → Thêm hoạt động cân bằng phương trình hoá học bằng lập hệ phương trình
+- [MỎNG] bài mới có 1681 kí tự
+
+### toan-9-1-lesson-4
+ke-hoach/sgk/bai/toan-9-1/toan-9-1-lesson-4.md
+- [MONG] Giải phương trình tích dạng (a1x + b1)(a2x + b2) = 0 → Chỉ nhắc đến phương trình tích, chưa có ví dụ; thêm ví dụ phương trình tích và phân tích nhân tử rồi giải
+- [MỎNG] bài mới có 1455 kí tự
+
+### toan-9-1-lesson-5
+ke-hoach/sgk/bai/toan-9-1/toan-9-1-lesson-5.md
+- [MONG] Nhận biết thứ tự trên tập hợp các số thực → Thêm so sánh số thực (căn, phân số, số thập phân) và biểu diễn trên trục số
+- [MỎNG] bài mới có 1247 kí tự
+
+### toan-9-1-lesson-6
+ke-hoach/sgk/bai/toan-9-1/toan-9-1-lesson-6.md
+- [MONG] Nhận biết khái niệm bất phương trình bậc nhất một ẩn, nghiệm của bất phương trình → Thiếu khái niệm nghiệm, kiểm tra một số có là nghiệm, biểu diễn tập nghiệm trên trục số
+- [MONG] Giải được bất phương trình bậc nhất một ẩn → Chỉ một ví dụ đơn giản; thêm ví dụ có hệ số âm đổi chiều, có ngoặc, có mẫu và bài toán thực tế
+- [MỎNG] bài mới có 1439 kí tự
+
+### toan-9-1-lesson-7
+ke-hoach/sgk/bai/toan-9-1/toan-9-1-lesson-7.md
+- [THIEU] Tính giá trị căn bậc hai, căn bậc ba của số hữu tỉ bằng máy tính cầm tay → Thêm hướng dẫn phím căn bậc hai, căn bậc ba trên Casio, đọc kết quả đúng hoặc gần đúng, làm tròn
+- [MỎNG] bài mới có 1254 kí tự
+
+### toan-9-1-lesson-8
+ke-hoach/sgk/bai/toan-9-1/toan-9-1-lesson-8.md
+- [MONG] Thực hiện phép tính căn bậc hai: căn của bình phương, tích, thương, đưa thừa số ra, vào trong dấu căn → Thiếu căn của bình phương √(a²)=
+- [MỎNG] bài mới có 1430 kí tự
+
+### toan-9-1-lesson-9
+ke-hoach/sgk/bai/toan-9-1/toan-9-1-lesson-9.md
+- [MONG] Biến đổi căn thức bậc hai: căn của bình phương, tích, thương, trục căn thức ở mẫu → Thêm √(A²)=
+- [MỎNG] bài mới có 1392 kí tự
+
+### toan-9-1-lesson-10
+ke-hoach/sgk/bai/toan-9-1/toan-9-1-lesson-10.md
+- [MỎNG] bài mới có 1455 kí tự
+
+### toan-9-1-lesson-11
+ke-hoach/sgk/bai/toan-9-1/toan-9-1-lesson-11.md
+- [THIEU] Giải thích tỉ số lượng giác của góc 30, 45, 60 độ và của hai góc phụ nhau → Thêm bảng tỉ số góc đặc biệt suy ra từ tam giác nửa đều, vuông cân; sinα=cos(90-α), tanα·cotα=1
+- [THIEU] Tính tỉ số lượng giác của góc nhọn bằng máy tính cầm tay → Thêm hướng dẫn phím sin, cos, tan, đổi chế độ độ (DEG), tìm góc từ tỉ số bằng phím shift
+- [MỎNG] bài mới có 1276 kí tự
+
+### toan-9-1-lesson-12
+ke-hoach/sgk/bai/toan-9-1/toan-9-1-lesson-12.md
+- [MONG] Giải thích hệ thức về cạnh và góc trong tam giác vuông → Chỉ nêu công thức; thêm giải thích từ định nghĩa tỉ số lượng giác và ví dụ tang, côtang
+- [MỎNG] bài mới có 1429 kí tự
+
+### toan-9-1-lesson-13
+ke-hoach/sgk/bai/toan-9-1/toan-9-1-lesson-13.md
+- [MỎNG] bài mới có 1751 kí tự
+
+### toan-9-1-lesson-14
+ke-hoach/sgk/bai/toan-9-1/toan-9-1-lesson-14.md
+- [MỎNG] bài mới có 1403 kí tự

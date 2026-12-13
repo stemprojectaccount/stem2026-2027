@@ -40,6 +40,21 @@ Một số nghĩa vụ:
 
 **Việc học sinh làm được:** chăm học, giữ vệ sinh chung, chấp hành luật giao thông, nhắc người thân làm đúng pháp luật.
 
+**Một số quy định của Hiến pháp năm 2013:**
+- Điều 15: quyền công dân không tách rời nghĩa vụ; thực hiện quyền không được xâm phạm quyền và lợi ích hợp pháp của người khác.
+- Điều 19: mọi người có quyền sống, tính mạng được pháp luật bảo hộ.
+- Điều 24: quyền tự do tín ngưỡng, tôn giáo.
+- Điều 25: quyền tự do ngôn luận, báo chí, tiếp cận thông tin.
+- Điều 27: công dân đủ 18 tuổi có quyền bầu cử, đủ 21 tuổi có quyền ứng cử.
+- Điều 33: quyền tự do kinh doanh trong ngành nghề pháp luật không cấm.
+- Điều 38 và Điều 39: quyền được chăm sóc sức khoẻ; quyền và nghĩa vụ học tập.
+
+**Nghĩa vụ đầy đủ của công dân:**
+- Trung thành với Tổ quốc, bảo vệ Tổ quốc là nghĩa vụ thiêng liêng và quyền cao quý (Điều 44, 45).
+- Tuân theo Hiến pháp và pháp luật (Điều 46).
+- Nộp thuế theo luật định (Điều 47): tiền thuế dùng xây trường, bệnh viện, đường sá.
+- Bảo vệ môi trường và học tập.
+
 ## Ví dụ
 **Ví dụ 1.** Bố mẹ Hà mở một quán phở. Hãy chỉ ra quyền và nghĩa vụ của bố mẹ Hà.
 Bước 1. Tìm quyền: mở quán là thực hiện quyền tự do kinh doanh.
@@ -50,6 +65,11 @@ Bước 3. Kết luận: bố mẹ Hà vừa hưởng quyền vừa phải làm 
 Bước 1. Phần đúng: công dân có quyền tự do ngôn luận.
 Bước 2. Phần sai: bịa đặt, xúc phạm người khác là xâm phạm danh dự của họ và vi phạm pháp luật.
 Bước 3. Cách làm đúng: góp ý đúng sự thật, lời lẽ lịch sự, nói trực tiếp với người liên quan.
+
+**Ví dụ 3.** Em thấy bạn Quân nói: "Mình có quyền tự do tín ngưỡng nên có quyền chê bạn khác theo đạo khác là sai." Nhận xét thế nào?
+Bước 1. Quyền của Quân: Quân được tự do theo hoặc không theo tín ngưỡng nào (Điều 24).
+Bước 2. Giới hạn: quyền không được xâm phạm quyền của người khác (Điều 15), mọi người đều có quyền tự do tín ngưỡng như nhau.
+Bước 3. Kết luận: Quân sai khi chê bạn, cần tôn trọng niềm tin của bạn.
 
 ## Dễ nhầm
 - Nghĩ chưa đủ 18 tuổi thì chưa có quyền gì. Em có quyền sống, quyền học tập, quyền được chăm sóc từ nhỏ. Quyền bầu cử mới cần đủ 18 tuổi.
@@ -92,3 +112,19 @@ C. Bảo vệ Tổ quốc, nộp thuế, tuân theo pháp luật
 D. Tự do kinh doanh, học tập, bảo vệ Tổ quốc
 Đáp án: C
 Giải thích: Cả ba việc ở câu C công dân đều phải làm. Mỗi nhóm còn lại đều lẫn một quyền tự do.
+
+5. Theo Hiến pháp 2013, bảo vệ Tổ quốc là gì?
+A. Chỉ là quyền, ai muốn thì thực hiện
+B. Là nghĩa vụ thiêng liêng và quyền cao quý của công dân
+C. Chỉ là việc của người từ 40 tuổi trở lên
+D. Chỉ là việc của quân đội
+Đáp án: B
+Giải thích: Hiến pháp ghi bảo vệ Tổ quốc là nghĩa vụ thiêng liêng và quyền cao quý của công dân, ai cũng có phần.
+
+6. Người làm điều nào sau đây vừa dùng quyền vừa xâm phạm quyền của người khác?
+A. Đi bầu cử khi đủ 18 tuổi
+B. Mở quán và nộp thuế đầy đủ
+C. Bật nhạc rất to đêm khuya, làm cả xóm mất ngủ
+D. Học tập chăm chỉ ở trường
+Đáp án: C
+Giải thích: Ai cũng có quyền tự do nhưng không được làm ảnh hưởng đến quyền nghỉ ngơi của người khác (Điều 15).

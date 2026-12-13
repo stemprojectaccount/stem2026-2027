@@ -21,6 +21,14 @@ Với hai đa thức $A,B$ và $B$ khác đa thức 0, nếu tìm được đa t
 **Chia hai đơn thức khác 0.** Thu gọn mỗi đơn thức. Từng biến xuất hiện trong đơn thức chia phải có mặt trong đơn thức bị chia với số mũ lớn hơn hoặc bằng số mũ tương ứng. Khi đó, chia các hệ số và trừ số mũ của từng biến cùng tên. Nếu hai số mũ bằng nhau, biến đó không còn trong thương.
 
 **Chia đa thức cho đơn thức.** Thu gọn đa thức trước. Nếu từng hạng tử đều chia hết cho đơn thức chia, ta chia từng hạng tử rồi cộng các thương. Đa thức 0 chia cho đơn thức khác 0 có thương bằng 0.
+**Điều kiện chia hết, nói gọn.** Đơn thức $A$ chia hết cho đơn thức $B$ khác 0 khi mọi biến của $B$ đều có trong $A$ và số mũ trong $A$ không nhỏ hơn số mũ trong $B$. Hệ số có thể là số bất kì, kể cả phân số.
+
+**Các bước chia đa thức cho đơn thức.**
+- Bước 1: thu gọn đa thức bị chia.
+- Bước 2: chia từng hạng tử cho đơn thức chia theo quy tắc ở trên.
+- Bước 3: cộng các thương, rồi nhân ngược để kiểm tra.
+
+**Khi không chia hết.** Nếu có một hạng tử không chia hết cho đơn thức chia thì ở lớp 8 ta nói đa thức không chia hết cho đơn thức ấy.
 
 ## Ví dụ
 **Ví dụ 1.** Tính $(12x^3y^2-8x^2y+4xy):(4xy)$.
@@ -33,6 +41,11 @@ Với hai đa thức $A,B$ và $B$ khác đa thức 0, nếu tìm được đa t
 
 - Chia thể tích cho diện tích đáy, ta có $(6x^2y+9xy^2):(3xy)$.
 - Hạng tử thứ nhất cho $2x$, hạng tử thứ hai cho $3y$. Chiều cao bằng $2x+3y$ cm.
+**Ví dụ 3.** Tính $(9x^4y^3-6x^3y^2+3x^2y):(3x^2y)$.
+- Hạng tử thứ nhất: $9:3=3$, $x^4:x^2=x^2$, $y^3:y=y^2$, được $3x^2y^2$.
+- Hạng tử thứ hai: $-6:3=-2$, $x^3:x^2=x$, $y^2:y=y$, được $-2xy$.
+- Hạng tử thứ ba: $3x^2y:3x^2y=1$.
+- Thương là $3x^2y^2-2xy+1$.
 
 ## Dễ nhầm
 - $x^4y$ không chia hết cho $xy^2$ vì số mũ của $y$ chỉ là 1. Tổng bậc lớn hơn chưa đủ.
@@ -75,4 +88,17 @@ C. $x+1$
 D. $y^2+2$
 Đáp án: B
 Giải thích: Thương là $\frac12x+\frac12y$. Các phương án khác có hạng tử thiếu $x$.
-
+5. $(-6x^3y^2):(2x^2y)$ bằng gì?
+A. $3xy$
+B. $-3xy^2$
+C. $-3x^2y$
+D. $-3xy$
+Đáp án: D
+Giải thích: $-6:2=-3$, $x^3:x^2=x$ và $y^2:y=y$.
+6. Đơn thức $A$ thoả mãn $A\cdot2xy=6x^3y^2$ là đơn thức nào?
+A. $3x^2y$
+B. $4x^2y$
+C. $3x^3y$
+D. $12x^4y^3$
+Đáp án: A
+Giải thích: $A=6x^3y^2:(2xy)=3x^2y$.

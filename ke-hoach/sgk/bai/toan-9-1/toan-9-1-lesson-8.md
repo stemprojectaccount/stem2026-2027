@@ -23,6 +23,12 @@ Khi em đi chợ mua hai món quà có giá trị nhân với nhau rồi tính t
 - Với số $a$ không âm và số $b$ dương, ta có công thức khai phương một thương: $\sqrt{\frac{a}{b}} = \frac{\sqrt{a}}{\sqrt{b}}$.
 - Chiều ngược lại của hai quy tắc này cũng luôn đúng, nghĩa là tích hoặc thương các căn bậc hai có thể gộp lại thành một căn chung.
 
+**Căn của bình phương.** Với mọi số $a$, $\sqrt{a^2} = |a|$. Nghĩa là $\sqrt{a^2} = a$ nếu $a \ge 0$ và $\sqrt{a^2} = -a$ nếu $a < 0$. Ví dụ $\sqrt{(-5)^2} = 5$. Kết quả của căn bậc hai số học luôn không âm.
+
+**Đưa thừa số ra ngoài và vào trong dấu căn.**
+- Với $b \ge 0$: $\sqrt{a^2 b} = |a|\sqrt{b}$.
+- Với $a \ge 0$ và $b \ge 0$: $a\sqrt{b} = \sqrt{a^2 b}$ (đưa thừa số dương vào trong căn bằng cách bình phương nó).
+
 ## Ví dụ
 **Ví dụ 1.** Tính giá trị của biểu thức $\sqrt{16 \cdot 25}$.
 Bước 1. Áp dụng quy tắc khai phương một tích, em tách thành $\sqrt{16} \cdot \sqrt{25}$.
@@ -31,6 +37,12 @@ Bước 2. Tính giá trị từng căn rồi nhân lại: $4 \cdot 5 = 20$.
 **Ví dụ 2.** Tính giá trị của biểu thức $\sqrt{\frac{49}{9}}$.
 Bước 1. Áp dụng quy tắc khai phương một thương, em tách thành $\frac{\sqrt{49}}{\sqrt{9}}$.
 Bước 2. Tính giá trị tử và mẫu rồi chia kết quả: $\frac{7}{3}$.
+
+**Ví dụ 3.** Tính $\sqrt{(-7)^2}$ và $\sqrt{(3 - \sqrt{10})^2}$.
+Bước 1. $\sqrt{(-7)^2} = |-7| = 7$.
+Bước 2. $\sqrt{(3 - \sqrt{10})^2} = |3 - \sqrt{10}|$. Vì $\sqrt{10} > 3$ (do $10 > 9$) nên $3 - \sqrt{10} < 0$, suy ra kết quả là $\sqrt{10} - 3$.
+
+**Ví dụ 4.** Đưa thừa số ra ngoài dấu căn: $\sqrt{18} = \sqrt{9 \cdot 2} = 3\sqrt{2}$. Đưa thừa số vào trong dấu căn: $5\sqrt{2} = \sqrt{5^2 \cdot 2} = \sqrt{50}$.
 
 ## Dễ nhầm
 - Áp dụng sai công thức khi gặp phép cộng hoặc phép trừ bên trong căn.
@@ -72,3 +84,19 @@ C. $\sqrt{25}$
 D. 15
 Đáp án: A
 Giải thích: Em dùng chiều ngược lại của quy tắc khai phương một thương để đưa chung về một căn lớn $\sqrt{\frac{75}{3}}$. Thực hiện phép chia bên trong ta thu được $\sqrt{25}$, và căn bậc hai của $25$ chính là $5$.
+
+5. Giá trị của $\sqrt{(1 - \sqrt{3})^2}$ là
+A. $1 - \sqrt{3}$
+B. $1 + \sqrt{3}$
+C. $-1 - \sqrt{3}$
+D. $\sqrt{3} - 1$
+Đáp án: D
+Giải thích: $\sqrt{(1 - \sqrt{3})^2} = |1 - \sqrt{3}|$. Vì $\sqrt{3} > 1$ nên $1 - \sqrt{3} < 0$ và kết quả là $\sqrt{3} - 1$.
+
+6. Khi đưa thừa số vào trong dấu căn, $3\sqrt{5}$ bằng
+A. $\sqrt{15}$
+B. $\sqrt{35}$
+C. $\sqrt{45}$
+D. $\sqrt{60}$
+Đáp án: C
+Giải thích: $3\sqrt{5} = \sqrt{3^2 \cdot 5} = \sqrt{9 \cdot 5} = \sqrt{45}$.

@@ -23,11 +23,26 @@ Em muốn vẽ hình nhanh và chính xác trên máy tính thì phần mềm Ge
 - Sử dụng thanh công cụ để chọn các đối tượng hình học cần vẽ như điểm, đường thẳng, đoạn thẳng hoặc đa giác.
 - Nháy chuột lên vùng làm việc để xác định vị trí các điểm và tạo hình theo yêu cầu.
 - Sử dụng công cụ di chuyển để điều chỉnh vị trí các điểm hoặc ẩn hiện nhãn tên của hình vẽ.
+**Dựng hình đồng dạng bằng phép vị tự.** Phép vị tự tâm $O$ tỉ số $k$ biến mỗi điểm $A$ thành điểm $A'$ nằm trên đường thẳng $OA$ sao cho $OA'=|k|\cdot OA$. Với $k>0$, $A'$ cùng phía với $A$ so với $O$. Ảnh của tam giác là tam giác đồng dạng với tam giác ban đầu theo tỉ số $|k|$.
+
+**Các bước trong GeoGebra.**
+- Bước 1: dùng công cụ Đa giác vẽ tam giác $ABC$ và công cụ Điểm tạo tâm $O$.
+- Bước 2: chọn công cụ Vị tự (cùng nhóm với Đối xứng, Quay, Tịnh tiến), nháy vào tam giác, nháy vào tâm $O$, rồi nhập tỉ số $k$, chẳng hạn 2. Cũng có thể gõ lệnh Dilate(ABC, 2, O) vào ô nhập lệnh.
+- Bước 3: đo độ dài các cạnh bằng công cụ Khoảng cách hoặc Độ dài, đo các góc bằng công cụ Góc.
+- Bước 4: gõ phép chia, chẳng hạn $A'B'/AB$, để xem tỉ số. Kéo điểm $A$ bằng công cụ Di chuyển và quan sát: các góc vẫn bằng nhau, tỉ số các cạnh luôn bằng $k$.
+
+**Ứng dụng thiết kế.** Muốn thu nhỏ hoặc phóng to một biểu tượng mà không méo hình, dùng chung một tỉ số cho mọi điểm.
 
 ## Ví dụ
 **Ví dụ 1.** Vẽ đoạn thẳng AB có độ dài bất kỳ bằng phần mềm GeoGebra.
 Bước 1. Mở phần mềm GeoGebra, chọn công cụ Đoạn thẳng trên thanh công cụ.
 Bước 2. Nháy chuột tại vị trí bất kỳ trên vùng làm việc để tạo điểm A, sau đó nháy chuột lần nữa để tạo điểm B và hoàn thành đoạn thẳng.
+**Ví dụ 2.** Vẽ tam giác $A'B'C'$ đồng dạng với tam giác $ABC$ theo tỉ số $2$ bằng GeoGebra.
+- Vẽ tam giác $ABC$ và chọn một điểm $O$ làm tâm. Gõ Dilate(ABC, 2, O). Phần mềm vẽ tam giác $A'B'C'$ và tự đặt tên các đỉnh.
+- Đo $AB$ và $A'B'$. Nếu $AB=3$ thì $A'B'=6$. Tỉ số $A'B'/AB=2$ đúng với mọi cặp cạnh tương ứng.
+- Đo các góc: $\widehat A=\widehat{A'}$, $\widehat B=\widehat{B'}$, $\widehat C=\widehat{C'}$.
+**Ví dụ 3.** Thu nhỏ tam giác $ABC$ theo tỉ số $0,5$.
+- Gõ Dilate(ABC, 0.5, O). Tam giác mới có mỗi cạnh bằng một nửa cạnh tương ứng và vẫn đồng dạng với tam giác $ABC$.
 
 ## Dễ nhầm
 - Nhầm lẫn giữa công cụ vẽ đường thẳng kéo dài vô hạn và công cụ vẽ đoạn thẳng có độ dài giới hạn.
@@ -69,3 +84,17 @@ C. Lập trình trò chơi điện tử và thiết kế đồ họa 3D.
 D. Kết nối internet và tìm kiếm tài liệu học tập nhanh.
 Đáp án: B
 Giải thích: GeoGebra là phần mềm toán học động, giúp vẽ hình và kiểm tra các mối quan hệ hình học một cách trực quan, sinh động.
+5. Dùng GeoGebra vị tự tam giác $ABC$ với tỉ số $2$. Nếu $AB=3$ cm thì cạnh tương ứng của ảnh dài bao nhiêu?
+A. $1,5$ cm
+B. $5$ cm
+C. $6$ cm
+D. $9$ cm
+Đáp án: C
+Giải thích: Ảnh đồng dạng theo tỉ số $2$ nên $A'B'=2\cdot3=6$ cm.
+6. Để kiểm tra hai tam giác vẽ trong GeoGebra có đồng dạng hay không, em nên làm gì?
+A. Đổi màu hai tam giác cho giống nhau
+B. Ẩn tên các điểm
+C. Kéo hai tam giác lại gần nhau
+D. Đo các góc và tỉ số các cặp cạnh tương ứng
+Đáp án: D
+Giải thích: Hai tam giác đồng dạng khi các góc tương ứng bằng nhau hoặc các cạnh tương ứng tỉ lệ.

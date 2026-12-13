@@ -26,11 +26,35 @@ videos:
 - Bảng thống kê: Sắp xếp dữ liệu theo hàng và cột giúp em dễ dàng so sánh các số liệu với nhau.
 - Biểu đồ tranh: Dùng các hình ảnh hoặc biểu tượng để thể hiện số liệu của từng đối tượng.
 - Biểu đồ cột: Dùng các cột có chiều cao tỉ lệ với số liệu để so sánh độ lớn giữa các đối tượng khác nhau.
+**Chọn loại biểu đồ nào cho phù hợp.**
+- Biểu đồ cột: so sánh độ lớn giữa các đối tượng rời nhau.
+- Biểu đồ cột kép: so sánh hai nhóm (hai lớp, hai năm) trên cùng các đối tượng.
+- Biểu đồ quạt tròn: cho thấy tỉ lệ mỗi phần trong một tổng. Toàn bộ hình tròn là $100\%$, ứng với góc $360^\circ$.
+- Biểu đồ đoạn thẳng: theo dõi một đại lượng thay đổi theo thời gian, nhìn được xu hướng tăng, giảm.
+
+**Chuyển dữ liệu giữa các dạng.**
+- Bảng sang biểu đồ cột: chọn thang chia trên trục đứng, vẽ mỗi cột cao tương ứng với số liệu.
+- Cột sang quạt tròn: tính tỉ lệ phần trăm bằng $\frac{\text{giá trị}}{\text{tổng}}\cdot100\%$, rồi góc ở tâm bằng $\frac{\text{giá trị}}{\text{tổng}}\cdot360^\circ$.
+
+**Phát hiện số liệu chưa chính xác.** Kiểm tra tổng các phần có bằng tổng thể không, các phần trăm có cộng thành $100\%$ không, và số liệu trong bảng có khớp với biểu đồ không.
+
+**Dùng phần mềm Excel hoặc Google Sheets.**
+- Bước 1: nhập bảng dữ liệu, dòng đầu ghi tên các nhóm.
+- Bước 2: bôi đen vùng dữ liệu, chọn Insert (Chèn), rồi Chart (Biểu đồ).
+- Bước 3: chọn loại biểu đồ cột, quạt tròn hoặc đường (đoạn thẳng), sau đó đặt tên biểu đồ và ghi chú trục.
 
 ## Ví dụ
 **Ví dụ 1.** Lớp em có số học sinh giỏi các môn như sau: Toán là $12$ em, Văn là $10$ em, Anh là $15$ em. Hãy biểu diễn số liệu này bằng bảng thống kê.
 Bước 1. Kẻ bảng gồm hai hàng: hàng trên ghi tên môn học, hàng dưới ghi số học sinh giỏi tương ứng.
 Bước 2. Điền các số liệu đã cho vào các ô thích hợp trong bảng để hoàn thành.
+**Ví dụ 2.** Bảng số học sinh chọn môn thể thao ở lớp 40 em: bóng đá 20, bóng rổ 10, cầu lông 6, bơi lội 4. Chuyển sang biểu đồ quạt tròn.
+- Tính tỉ lệ: $\frac{20}{40}=50\%$, $\frac{10}{40}=25\%$, $\frac6{40}=15\%$, $\frac4{40}=10\%$. Tổng là $100\%$.
+- Tính góc ở tâm: $180^\circ$, $90^\circ$, $54^\circ$ và $36^\circ$. Tổng $180+90+54+36=360$.
+**Ví dụ 3.** Số học sinh giỏi của hai lớp trong bốn tuần: lớp 8A là 5, 7, 6, 9; lớp 8B là 4, 6, 8, 7. Chọn biểu đồ và so sánh.
+- Cột kép: mỗi tuần vẽ hai cột cạnh nhau, dễ so sánh hai lớp trong cùng tuần.
+- Đoạn thẳng: vẽ hai đường nối các điểm theo tuần, nhìn rõ xu hướng. Nhược điểm của cột kép là khó thấy xu hướng; nhược điểm của đoạn thẳng là ít hợp để so sánh nhiều nhóm rời nhau. Quạt tròn không phù hợp vì dữ liệu không phải là các phần của một tổng.
+**Ví dụ 4.** Khảo sát 50 học sinh cách đến trường: đi bộ 18, xe đạp 22, xe buýt 14. Số liệu có hợp lí không?
+- Cộng: $18+22+14=54$, lớn hơn 50. Nếu mỗi em chỉ đi một cách thì số liệu không chính xác, cần kiểm tra lại.
 
 ## Dễ nhầm
 - Quên không ghi chú thích về giá trị của mỗi hình ảnh trong biểu đồ tranh.
@@ -72,3 +96,17 @@ C. Chỉ dùng các con số viết rời rạc
 D. Chỉ vẽ hình ảnh minh họa tự do
 Đáp án: B
 Giải thích: Dữ liệu theo thời gian (các tháng) có số lượng rõ ràng nên dùng bảng thống kê hoặc biểu đồ để người đọc dễ theo dõi xu hướng thay đổi.
+5. Trong biểu đồ quạt tròn, nhóm chiếm $15\%$ có góc ở tâm là bao nhiêu độ?
+A. $15^\circ$
+B. $54^\circ$
+C. $90^\circ$
+D. $150^\circ$
+Đáp án: B
+Giải thích: $15\%\cdot360^\circ=0{,}15\cdot360^\circ=54^\circ$.
+6. Khảo sát 50 học sinh, mỗi em đi đến trường bằng một cách: đi bộ 18, xe đạp 22, xe buýt 14. Nhận xét nào đúng?
+A. Số liệu đúng vì có ba cách đi
+B. Số liệu đúng vì $22$ lớn nhất
+C. Số liệu không hợp lí vì tổng $54$ khác $50$
+D. Số liệu không hợp lí vì xe buýt ít nhất
+Đáp án: C
+Giải thích: $18+22+14=54\ne50$.

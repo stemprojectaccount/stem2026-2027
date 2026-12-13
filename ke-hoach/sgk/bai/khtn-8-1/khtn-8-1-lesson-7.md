@@ -29,11 +29,35 @@ Hôm nay em làm thí nghiệm đinh sắt rỉ sét nhanh hơn ở ngoài trờ
 - Các yếu tố ảnh hưởng đến tốc độ phản ứng gồm diện tích bề mặt, nồng độ chất phản ứng, nhiệt độ và chất xúc tác.
 - Chất xúc tác là chất làm tăng tốc độ phản ứng nhưng không bị mất đi hay thay đổi sau khi phản ứng kết thúc.
 - Tăng nhiệt độ hoặc tăng nồng độ chất phản ứng thường làm cho tốc độ phản ứng tăng lên.
+**Giải thích bằng sự va chạm của các hạt**
+- Phản ứng xảy ra khi các hạt (phân tử, nguyên tử, ion) va chạm hiệu quả với nhau. Càng nhiều va chạm hiệu quả trong một đơn vị thời gian thì phản ứng càng nhanh.
+- Tăng nồng độ: trong cùng thể tích có nhiều hạt hơn nên va chạm nhiều hơn.
+- Tăng nhiệt độ: hạt chuyển động nhanh hơn, va chạm nhiều và mạnh hơn.
+- Tăng diện tích bề mặt (nghiền nhỏ chất rắn): nhiều hạt ở bề mặt tiếp xúc với chất kia hơn.
+- Chất xúc tác tạo điều kiện để phản ứng xảy ra dễ hơn, làm phản ứng nhanh hơn rồi được tạo lại, không bị tiêu hao.
+
+**Ứng dụng trong thực tế**
+- Bảo quản thực phẩm trong tủ lạnh: nhiệt độ thấp làm giảm tốc độ hư hỏng.
+- Nghiền nhỏ nguyên liệu (than, đá vôi) trước khi dùng để phản ứng nhanh hơn; chẻ nhỏ củi cho dễ cháy.
+- Nồi áp suất: nhiệt độ cao hơn nên thực phẩm nhanh chín.
+- Men (enzyme) là chất xúc tác sinh học, dùng làm bánh mì, sữa chua, rượu.
+
+**Thí nghiệm so sánh tốc độ phản ứng**
+- Nồng độ: hai ống nghiệm, mỗi ống một viên kẽm giống nhau; ống 1 thêm dung dịch HCl nồng độ lớn hơn, ống 2 thêm HCl loãng hơn cùng thể tích. Hiện tượng: ống 1 sủi bọt khí $\text{H}_2$ nhanh hơn. Kết luận: nồng độ lớn thì phản ứng nhanh hơn. Lưu ý: dùng acid loãng, đeo kính, găng tay.
+- Nhiệt độ: thả hai viên sủi giống nhau vào hai cốc nước, một cốc nước nóng, một cốc nước lạnh; cốc nước nóng sủi nhanh hơn.
+- Xúc tác: hai ống nghiệm đựng dung dịch $\text{H}_2\text{O}_2$ loãng; ống 2 thêm một ít bột $\text{MnO}_2$. Ống 2 sủi bọt khí oxygen mạnh hơn nhiều: $2\text{H}_2\text{O}_2 \xrightarrow{\text{MnO}_2} 2\text{H}_2\text{O} + \text{O}_2$. Que đóm còn tàn đỏ cháy bùng lên khi đưa vào miệng ống. Sau phản ứng, $\text{MnO}_2$ còn nguyên.
 
 ## Ví dụ
 **Ví dụ 1.** Tính toán lượng chất và xét tốc độ phản ứng trong quá trình hòa tan kẽm.
 Bước 1. Lấy một lượng bột kẽm và một viên kẽm có cùng khối lượng cho vào hai ống nghiệm chứa dung dịch axit hydrochloric $HCl$ ở cùng nồng độ.
 Bước 2. Quan sát hiện tượng và thấy ống nghiệm chứa bột kẽm thoát ra khí hydrogen $H_2$ nhanh hơn ống nghiệm chứa viên kẽm, do diện tích bề mặt của bột lớn hơn làm tăng tốc độ phản ứng $v = \frac{\Delta C}{\Delta t}$.
+**Ví dụ 2.** Vì sao thức ăn để trong tủ lạnh lâu hỏng hơn để ngoài trời nóng?
+Bước 1. Sự hỏng thức ăn là các phản ứng hoá học do vi sinh vật và enzyme gây ra.
+Bước 2. Nhiệt độ thấp trong tủ lạnh làm các hạt chuyển động chậm, va chạm ít nên tốc độ phản ứng giảm, thức ăn lâu hỏng hơn.
+
+**Ví dụ 3.** Hai cốc đựng cùng thể tích giấm, thả vào cốc A một thìa muối nở nguyên khối nhỏ, cốc B một thìa bột muối nở mịn có cùng khối lượng. Cốc nào sủi nhanh hơn?
+Bước 1. Hai cốc khác nhau về diện tích bề mặt chất rắn.
+Bước 2. Bột mịn có diện tích tiếp xúc lớn hơn nên cốc B sủi nhanh hơn.
 
 ## Dễ nhầm
 - Nhầm lẫn chất xúc tác là chất tham gia phản ứng bị tiêu hao hoàn toàn.
@@ -74,3 +98,19 @@ C. Tốc độ phản ứng không đổi
 D. Phản ứng lập tức dừng lại
 Đáp án: A
 Giải thích: Khi tăng nhiệt độ, các hạt chất phản ứng chuyển động nhanh hơn, va chạm nhiều hơn nên tốc độ phản ứng hóa học sẽ tăng lên.
+
+5. Trong thí nghiệm phân huỷ $\text{H}_2\text{O}_2$, thêm bột $\text{MnO}_2$ vào làm phản ứng nhanh hơn. $\text{MnO}_2$ đóng vai trò gì?
+A. Chất tham gia bị tiêu hao hết
+B. Chất sản phẩm
+C. Dung môi
+D. Chất xúc tác
+Đáp án: D
+Giải thích: $\text{MnO}_2$ làm tăng tốc độ phản ứng và còn nguyên sau phản ứng nên là chất xúc tác.
+
+6. Biện pháp nào sau đây KHÔNG nhằm làm tăng tốc độ phản ứng?
+A. Nghiền nhỏ đá vôi trước khi cho vào lò
+B. Cất thực phẩm vào tủ lạnh
+C. Dùng nồi áp suất để hầm xương
+D. Thêm men vào bột làm bánh mì
+Đáp án: B
+Giải thích: Tủ lạnh làm giảm nhiệt độ nên làm chậm các phản ứng hư hỏng; các biện pháp khác làm phản ứng nhanh hơn.

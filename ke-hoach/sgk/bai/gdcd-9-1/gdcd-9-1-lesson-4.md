@@ -27,11 +27,22 @@ Hà làm giám khảo văn nghệ của trường. Trong các đội thi có đ�
 | Nghe nhiều phía, kiểm tra thông tin | Tin lời đồn, kết luận vội |
 | Khen, chê theo cùng một tiêu chí | Bênh người thân, trù người mình ghét |
 
+**Phê phán những biểu hiện không khách quan, công bằng:**
+- Thiên vị: chấm điểm cao cho bạn thân, ghi lỗi của người mình ghét.
+- Định kiến: cho rằng bạn nghèo thì lười, bạn học yếu thì hư, bạn từ vùng khác thì "quê".
+- Nghe một phía rồi kết luận, tin lời đồn.
+- Cách phê phán: nêu sự việc cụ thể, đề nghị cùng xem lại bằng chứng, dùng chung một tiêu chí; không công kích cá nhân.
+
 ## Ví dụ
 **Ví dụ 1.** Hà nên chấm thi thế nào?
 Bước 1. Cùng các giám khảo thống nhất tiêu chí và thang điểm trước khi thi.
 Bước 2. Chấm mọi đội theo cùng tiêu chí, ghi lí do cho từng điểm.
 Bước 3. Báo với ban tổ chức về đội của bạn thân. Nếu khó giữ công tâm, Hà xin không chấm đội đó.
+
+**Ví dụ 2.** Lớp trưởng Dũng nhận định "Tú nghèo nên chắc lấy tiền quỹ" khi quỹ lớp mất tiền, dù chưa có bằng chứng. Nhận xét.
+Bước 1. Nhận xét: Dũng có định kiến, kết luận chỉ vì hoàn cảnh nghèo, không khách quan.
+Bước 2. Phê phán đúng mực: "Chưa có bằng chứng, nghi ngờ Tú như vậy là không công bằng."
+Bước 3. Đề nghị: cùng cô chủ nhiệm kiểm tra lại, hỏi nhiều bạn, kiểm tra sổ quỹ rồi mới kết luận.
 
 ## Dễ nhầm
 - Nghĩ công bằng là luôn giống hệt nhau. Bạn mắt kém được xếp ngồi bàn đầu vẫn là công bằng.
@@ -74,3 +85,19 @@ C. Không tin vì mình quen chủ cửa hàng ấy
 D. Chia sẻ ngay để người khác cùng bàn luận
 Đáp án: B
 Giải thích: Cần kiểm tra thông tin trước khi tin hay chia sẻ.
+
+5. Cô giáo chỉ phạt bạn không thuộc bài của một bạn học yếu, còn bạn khác không thuộc thì bỏ qua. Nhận xét đúng?
+A. Việc làm công bằng vì bạn học yếu cần bị phạt
+B. Việc làm thiên vị, chưa khách quan, công bằng
+C. Việc làm đúng vì cô được quyền phạt
+D. Việc làm bình thường, không cần nghĩ
+Đáp án: B
+Giải thích: Cùng lỗi thì xử lí như nhau mới công bằng.
+
+6. Em nghe bạn kể xấu một bạn khác qua mạng, em nên làm gì?
+A. Tin ngay và chia sẻ
+B. Hỏi bạn bị nói xấu và tìm bằng chứng trước khi kết luận
+C. Cười và nói thêm vào
+D. Chặn tất cả bạn bè
+Đáp án: B
+Giải thích: Nghe nhiều phía và kiểm tra bằng chứng giúp tránh làm oan người khác.

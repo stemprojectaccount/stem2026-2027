@@ -27,11 +27,28 @@ Trên thời sự, em thấy trẻ em vùng chiến sự phải học dưới h�
 | Nước ta | Đối thoại, hợp tác; tham gia gìn giữ hoà bình của Liên hợp quốc từ năm 2014 |
 | Học sinh | Giải quyết mâu thuẫn bằng lời nói, kết bạn quốc tế, lên án bạo lực |
 
+**Lựa chọn và tham gia hoạt động bảo vệ hoà bình phù hợp học sinh:**
+- Trong trường: thi vẽ tranh, viết thư gửi bạn nhỏ vùng chiến sự, hội thảo "Nói không với bạo lực".
+- Giao lưu: làm bạn qua thư với học sinh quốc gia khác, tham gia câu lạc bộ ngoại ngữ, ngày hội văn hoá.
+- Dự án: gây quỹ giúp trẻ em nạn nhân bom mìn, thăm gia đình có công.
+- Cách chọn: hợp lứa tuổi, an toàn, có người lớn hướng dẫn, không trùng giờ học, thật sự có ích.
+
+**Phê phán xung đột sắc tộc và chiến tranh phi nghĩa:**
+- Xung đột sắc tộc: thù hận, kì thị, tấn công nhau chỉ vì khác dân tộc. Cuộc diệt chủng ở Rwanda năm 1994 là ví dụ đau thương.
+- Chiến tranh phi nghĩa: chiến tranh xâm lược xâm phạm độc lập chủ quyền nước khác, như chiến tranh phát xít gây ra trong Chiến tranh thế giới thứ hai.
+- Hậu quả: chết chóc, mất nhà cửa, nạn đói, trẻ em mất cha mẹ, bom mìn còn sót lại nhiều năm.
+- Cách lên án: nói rõ lập trường, không cổ vũ thù hận, kiểm chứng thông tin trước khi chia sẻ, ủng hộ giải pháp hoà bình.
+
 ## Ví dụ
 **Ví dụ 1.** Hai nhóm tranh sân bóng, định đánh nhau. Giải quyết thế nào?
 Bước 1. Dừng lại, không nói lời kích động.
 Bước 2. Mỗi nhóm cử một bạn nêu mong muốn.
 Bước 3. Thương lượng chia giờ hoặc đá chung. Không xong thì nhờ thầy cô.
+
+**Ví dụ 2.** Lớp em muốn tổ chức một hoạt động vì hoà bình. Em chọn thế nào?
+Bước 1. Liệt kê ý tưởng: thi vẽ tranh, giao lưu bạn nước ngoài, gây quỹ.
+Bước 2. Đánh giá: vẽ tranh dễ làm, an toàn, có ý nghĩa, có thầy cô hướng dẫn.
+Bước 3. Chọn thi vẽ tranh "Em yêu hoà bình", triển lãm ở sân trường và viết lời kêu gọi dừng bạo lực.
 
 ## Dễ nhầm
 - Nghĩ hoà bình chỉ là không có tiếng súng. Hoà bình còn cần tôn trọng và hợp tác.
@@ -74,3 +91,19 @@ C. Giao lưu, kết bạn với học sinh nước khác
 D. Không quan tâm đến chuyện ngoài lớp học
 Đáp án: C
 Giải thích: Giao lưu giúp các dân tộc hiểu và tôn trọng nhau, từ đó bớt xung đột.
+
+5. Hoạt động nào phù hợp nhất để học sinh góp phần bảo vệ hoà bình?
+A. Tham gia ném đá vào bạn khác lớp
+B. Cổ vũ nhóm bạn đánh nhau
+C. Chia sẻ tin giật gân về chiến tranh chưa kiểm chứng
+D. Tham gia thi vẽ tranh về hoà bình và giao lưu bạn bè
+Đáp án: D
+Giải thích: Vẽ tranh và giao lưu lan toả tinh thần hoà bình, an toàn và có ích.
+
+6. Cách lên án xung đột sắc tộc nào đúng?
+A. Nói xấu cả dân tộc có người gây hấn
+B. Phê phán hành vi kì thị, không đổ lỗi cho cả một dân tộc
+C. Cổ vũ trả thù
+D. Giữ im lặng để không gặp rắc rối
+Đáp án: B
+Giải thích: Lên án hành vi sai trái mà không quy kết cả một dân tộc.

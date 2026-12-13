@@ -26,16 +26,33 @@ videos:
 Em đi giày cao gót thường dễ lún sâu xuống nền đất ẩm hơn so với khi em đi giày đế bẹt, dù trọng lượng của em trong hai trường hợp là như nhau.
 
 - Áp lực là lực ép có phương vuông góc với mặt bị ép.
-- Áp suất là độ lớn của áp suất trên một đơn vị diện tích bị ép.
+- Áp suất là độ lớn của áp lực tác dụng lên một đơn vị diện tích bị ép.
 - Công thức tính áp suất là $p = \frac{F}{S}$.
 - Trong đó $p$ là áp suất, $F$ là áp lực và $S$ là diện tích mặt bị ép.
 - Đơn vị của áp suất là Pascal, kí hiệu là Pa, với $1\text{ Pa} = 1\text{ N/m}^2$.
+**Thí nghiệm: áp suất phụ thuộc diện tích bị ép**
+- Dụng cụ: một khối hộp chữ nhật (hoặc cục gạch), khay cát mịn hoặc miếng bọt biển. Cách làm: đặt khối hộp lên cát lần lượt theo mặt có diện tích nhỏ rồi mặt có diện tích lớn (trọng lượng như nhau), quan sát độ lún. Hiện tượng: mặt có diện tích nhỏ làm cát lún sâu hơn. Kết luận: cùng áp lực, diện tích bị ép càng nhỏ thì áp suất càng lớn. Có thể đặt thêm vật nặng lên khối để thấy: cùng diện tích, áp lực càng lớn thì lún càng sâu.
+
+**Các đơn vị đo áp suất thông dụng**
+- $1\ Pa = 1\ N/m^2$; $1\ bar = 100000\ Pa = 10^5\ Pa$; $1\ atm \approx 101325\ Pa$; $1\ mmHg \approx 133,3\ Pa$ và $1\ atm = 760\ mmHg$.
+
+**Tăng, giảm áp suất trong đời sống**
+- Tăng áp suất bằng cách giảm diện tích bị ép: dao sắc có lưỡi mỏng, đinh có đầu nhọn dễ đâm vào vật.
+- Giảm áp suất bằng cách tăng diện tích: xe tăng dùng bánh xích bản rộng nên không lún trên đất mềm; móng nhà xây rộng hơn tường để nhà không bị lún.
+- Giày cao gót làm diện tích tiếp xúc nhỏ nên áp suất lớn, dễ lún trên nền mềm.
 
 ## Ví dụ
 **Ví dụ 1.** Tính áp suất của một lực có độ lớn $200\text{ N}$ tác dụng lên mặt bị ép có diện tích $0{,}5\text{ m}^2$.
 Bước 1. Xác định các đại lượng đã cho gồm áp lực $F = 200\text{ N}$ và diện tích $S = 0{,}5\text{ m}^2$.
 Bước 2. Áp dụng công thức tính áp suất $p = \frac{F}{S}$.
 Bước 3. Thay số ta có $p = \frac{200}{0{,}5} = 400\text{ Pa}$.
+**Ví dụ 2.** Hộp nặng $60\ N$ đặt trên bàn. Mặt đáy lớn $0,06\ m^2$, mặt đáy nhỏ $0,02\ m^2$. So sánh áp suất khi đặt hai mặt.
+Bước 1. Mặt nhỏ: $p = \frac{60}{0,02} = 3000\ Pa$.
+Bước 2. Mặt lớn: $p = \frac{60}{0,06} = 1000\ Pa$. Mặt nhỏ gây áp suất lớn gấp $3$ lần.
+
+**Ví dụ 3.** Người nặng $50\ kg$ ($P = 500\ N$) đứng hai chân, tổng diện tích tiếp xúc $0,04\ m^2$. Tính áp suất lên mặt đất.
+Bước 1. Áp lực bằng trọng lượng: $F = 500\ N$.
+Bước 2. $p = \frac{500}{0,04} = 12500\ Pa$.
 
 ## Dễ nhầm
 - Nhầm lẫn giữa diện tích mặt bị ép và tổng diện tích của vật.
@@ -78,3 +95,19 @@ C. $100\text{ Pa}$
 D. $2\text{ Pa}$
 Đáp án: B
 Giải thích: Áp dụng công thức tính áp suất ta có $p = \frac{F}{S} = \frac{100}{2} = 50\text{ Pa}$.
+
+5. Đổi $2\ bar$ sang Pa, kết quả là bao nhiêu?
+A. $200000\ Pa$
+B. $2000\ Pa$
+C. $20000\ Pa$
+D. $2\ Pa$
+Đáp án: A
+Giải thích: $1\ bar = 10^5\ Pa$ nên $2\ bar = 200000\ Pa$.
+
+6. Vì sao xe tăng dùng bánh xích bản rộng?
+A. Để tăng áp lực lên mặt đất
+B. Để xe nhẹ hơn
+C. Để tăng áp suất lên mặt đất
+D. Để tăng diện tích tiếp xúc, giảm áp suất nên không bị lún
+Đáp án: D
+Giải thích: Cùng áp lực, diện tích bị ép lớn làm áp suất nhỏ nên xe không lún trên đất mềm.

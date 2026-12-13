@@ -24,11 +24,35 @@ Giờ ra chơi, em thấy một bạn bị nhóm khác chặn ở hành lang, gi
 - **Hậu quả:** nạn nhân lo lắng, sợ đến trường, học sa sút; người gây bạo lực bị kỉ luật, ảnh hưởng tương lai.
 - **Cách phòng, chống:** tôn trọng bạn bè, không cổ vũ bạo lực, báo ngay cho thầy cô và gia đình khi thấy dấu hiệu nguy hiểm.
 
+**Quy định của pháp luật liên quan đến bạo lực học đường:**
+- Nội quy nhà trường: học sinh không đánh nhau, không xúc phạm, bắt nạt bạn; vi phạm bị xử lí kỉ luật theo mức độ, ví dụ khiển trách, cảnh cáo hoặc đình chỉ học tập có thời hạn.
+- Xử phạt hành chính: người từ đủ 14 tuổi đến dưới 16 tuổi bị xử phạt hành chính khi cố ý vi phạm; hành vi đánh người, làm nhục người khác đều có thể bị phạt.
+- Trách nhiệm hình sự: Bộ luật Hình sự quy định các tội như cố ý gây thương tích, làm nhục người khác, vu khống. Người từ đủ 14 đến dưới 16 tuổi chỉ chịu trách nhiệm hình sự về tội rất nghiêm trọng do cố ý hoặc đặc biệt nghiêm trọng; từ đủ 16 tuổi chịu trách nhiệm về mọi tội.
+- Nhà trường, gia đình và học sinh đều có trách nhiệm phòng ngừa, phát hiện và xử lí bạo lực học đường.
+
+**Cách ứng phó:**
+- Trước khi xảy ra: kết bạn tốt, không đi một mình nơi vắng, biết số điện thoại thầy cô, bố mẹ; không đăng thông tin riêng tư lên mạng.
+- Khi xảy ra: giữ bình tĩnh, lùi lại, nói to "dừng lại", chạy tới chỗ đông người hoặc phòng thầy cô; không đáp trả bạo lực.
+- Sau khi xảy ra: kể với người lớn tin cậy, lưu bằng chứng (tin nhắn, ảnh), đi khám nếu bị thương, tâm sự với người thân, có thể gặp tư vấn tâm lí.
+
+**Tham gia tuyên truyền:** thi vẽ tranh, viết khẩu hiệu, thành lập câu lạc bộ "Bạn tốt", văn nghệ về chủ đề kết bạn, in số đường dây nóng bảo vệ trẻ em 111 lên bảng tin lớp.
+
+**Từ chối khi bị rủ rê, sống tự chủ:**
+- Nói rõ, ngắn: "Tớ không tham gia, việc đó sai."
+- Rời đi, không tranh cãi; kể lại cho người lớn.
+- Không cổ vũ, không quay clip bạn bị đánh để đăng lên mạng.
+- Can ngăn an toàn: gọi thầy cô, bảo vệ, hoặc nhờ người lớn; không tự lao vào can khi đông và nguy hiểm.
+
 ## Ví dụ
 **Ví dụ 1.** Bạn H bị một nhóm bạn trong lớp lập nhóm chat để chế giễu, tung ảnh sai sự thật.
 Bước 1. H nhận ra đây là bạo lực tinh thần, không phải trò đùa.
 Bước 2. H lưu lại bằng chứng, không đáp trả bằng lời xúc phạm.
 Bước 3. H báo cho giáo viên chủ nhiệm và bố mẹ để được hỗ trợ.
+
+**Ví dụ 2.** Nhóm bạn lớp trên rủ Quý: "Đi đánh thằng Long, đi cùng cho đông." Quý nên làm gì?
+Bước 1. Nhận ra đây là rủ rê gây bạo lực, nếu tham gia Quý cũng phải chịu trách nhiệm.
+Bước 2. Từ chối ngắn gọn: "Tớ không đi, đánh người là sai."
+Bước 3. Báo thầy cô để ngăn chuyện, nhắn bạn Long cẩn thận và tránh nơi vắng.
 
 ## Dễ nhầm
 - Nghĩ rằng chỉ đánh nhau mới là bạo lực. Thực ra chửi bới, cô lập, tung tin sai cũng là bạo lực học đường.
@@ -72,3 +96,19 @@ C. Im lặng khi thấy bạn bị bắt nạt.
 D. Tôn trọng bạn bè và báo kịp thời khi thấy nguy hiểm.
 Đáp án: D
 Giải thích: Tôn trọng bạn và báo kịp thời là cách phòng, chống bạo lực học đường phù hợp với học sinh.
+
+5. Quy định nào đúng về trách nhiệm pháp lí của học sinh khi gây bạo lực?
+A. Học sinh gây bạo lực không bao giờ bị xử lí
+B. Chỉ bị nhà trường nhắc nhở và không bị xử phạt gì khác
+C. Chỉ người từ đủ 18 tuổi mới phải chịu trách nhiệm
+D. Có thể bị kỉ luật; từ đủ 14 tuổi có thể bị xử phạt hành chính hoặc chịu trách nhiệm theo mức độ
+Đáp án: D
+Giải thích: Tuỳ độ tuổi và mức độ, học sinh có thể bị kỉ luật, xử phạt hành chính hoặc chịu trách nhiệm hình sự theo quy định.
+
+6. Khi bị một nhóm bạn chặn đường doạ đánh, việc nào nên làm trước tiên?
+A. Đánh trả để họ sợ
+B. Giữ bình tĩnh, nói to, chạy tới chỗ đông người hoặc nhờ người lớn
+C. Im lặng chịu đựng để khỏi mất mặt
+D. Rủ thêm bạn đến đánh lại
+Đáp án: B
+Giải thích: Tránh nguy hiểm và nhờ người lớn là cách bảo vệ mình an toàn nhất. Đánh trả làm sự việc nặng hơn.

@@ -27,11 +27,23 @@ Khi em đun nước bằng ống nghiệm trên ngọn lửa đèn cồn, em ph�
 - Thiết bị đo nhiệt độ là nhiệt kế dùng để đo nhiệt độ của chất lỏng hoặc dung dịch trong các thí nghiệm đun nóng hoặc làm lạnh.
 - Thiết bị đo pH gồm giấy đo pH hoặc máy đo pH giúp xác định độ acid hoặc độ bazơ của dung dịch cần khảo sát.
 - Hoá chất thí nghiệm thường đựng trong lọ kín, có dán nhãn ghi rõ tên, nồng độ và các ký hiệu cảnh báo nguy hiểm như chất độc, chất dễ cháy hoặc chất ăn mòn. Em tuyệt đối không được nếm hoặc ngửi trực tiếp hoá chất.
+**Quy tắc an toàn khi dùng hoá chất**
+- Chỉ dùng hoá chất có nhãn rõ ràng. Đọc tên, nồng độ và kí hiệu cảnh báo (độc, ăn mòn, dễ cháy, dễ nổ) trước khi lấy. Không nếm, không đưa hoá chất lên mũi ngửi trực tiếp; nếu cần nhận biết mùi, dùng tay phẩy nhẹ hơi về phía mũi theo hướng dẫn của giáo viên.
+- Đeo kính bảo vệ mắt, găng tay, mặc áo choàng. Buộc gọn tóc. Không ăn uống, không đùa nghịch trong phòng thí nghiệm.
+- **Lấy hoá chất:** chất rắn dạng bột lấy bằng thìa hoặc muỗng sạch; chất lỏng rót sao cho mặt nhãn hướng lên trên để giọt chảy không làm hỏng nhãn. Chỉ lấy đúng lượng cần dùng, thường rất ít. Nếu lỡ lấy dư, không đổ trở lại lọ gốc (tránh làm bẩn hoá chất) mà bỏ vào chỗ thu gom theo hướng dẫn của giáo viên. Nếu thiếu thì lấy thêm, không dùng chung thìa hoặc ống hút cho hai hoá chất.
+- **Đun ống nghiệm:** lượng chất lỏng không quá khoảng một phần ba ống. Dùng kẹp gỗ kẹp ở khoảng một phần ba ống tính từ miệng, nghiêng ống một góc nhỏ, hơ nóng đều cả ống rồi mới đun ở phần có chất lỏng, lắc nhẹ. Miệng ống nghiệm không được hướng vào mình hoặc người bên cạnh. Không đun chất lỏng khi ống đã đậy kín.
+- **Khi làm đổ hoá chất:** giữ bình tĩnh, báo ngay cho giáo viên; không tự dùng tay không để lau. Giáo viên sẽ hướng dẫn cách xử lí phù hợp với từng chất.
+- **Chất thải sau thí nghiệm:** không đổ bừa xuống bồn rửa hay vứt vào thùng rác thường. Hoá chất thừa và dung dịch sau phản ứng cần cho vào bình hoặc thùng thu gom riêng theo chỉ dẫn của giáo viên.
+- **Khi acid hoặc hoá chất dính vào mắt hoặc da:** rửa ngay bằng thật nhiều nước sạch chảy liên tục, rồi báo ngay cho giáo viên để được hỗ trợ y tế. Không tự bôi thuốc hoặc hoá chất khác lên chỗ bị dính.
 
 ## Ví dụ
 **Ví dụ 1.** Em cần đong chính xác $15\text{ mL}$ nước cất để làm thí nghiệm thì nên dùng dụng cụ nào trong phòng thực hành?
 Bước 1. Xác định giới hạn đo và độ chia nhỏ nhất của dụng cụ cần dùng cho phù hợp với thể tích $15\text{ mL}$.
 Bước 2. Chọn ống đong có dung tích thích hợp, rót nước vào đến vạch $15\text{ mL}$ rồi đặt mắt nhìn ngang với mực chất lỏng.
+**Ví dụ 2.** Em cần đun nóng khoảng $3\text{ mL}$ nước trong ống nghiệm. Hãy nêu các bước thực hiện an toàn.
+Bước 1. Dùng ống đong lấy $3\text{ mL}$ nước rồi rót vào ống nghiệm; lượng này nhỏ hơn một phần ba ống nên đạt yêu cầu.
+Bước 2. Dùng kẹp gỗ kẹp ống ở khoảng một phần ba ống tính từ miệng, nghiêng ống, hơ đều trên ngọn lửa đèn cồn rồi đun phần có nước, vừa đun vừa lắc nhẹ.
+Bước 3. Giữ miệng ống nghiệm hướng ra phía không có người. Đun xong, tắt đèn cồn bằng nắp đậy, để ống nguội rồi mới rửa.
 
 ## Dễ nhầm
 - Nhầm lẫn giữa thể tích thực tế và cách nhìn vạch chia, em phải đặt mắt ngang với mặt khum của chất lỏng trong ống đong.
@@ -72,3 +84,19 @@ C. Đeo kính bảo mắt và găng tay
 D. Rửa tay sạch sau khi kết thúc
 Đáp án: B
 Giải thích: Tuyệt đối không được nếm hoặc ngửi trực tiếp bất kỳ hoá chất nào vì có thể gây ngộ độc hoặc tổn thương đường tiêu hóa.
+
+5. Khi làm việc với hoá chất, chẳng may acid dính vào da, việc làm đầu tiên đúng là gì?
+A. Bôi kem hoặc dầu ăn lên chỗ bị dính
+B. Rửa ngay bằng thật nhiều nước sạch rồi báo giáo viên
+C. Dùng khăn khô lau mạnh cho sạch
+D. Chờ xem da có đau không rồi mới xử lí
+Đáp án: B
+Giải thích: Nước sạch chảy nhiều làm loãng và rửa trôi acid; sau đó cần báo ngay cho giáo viên. Không bôi thêm chất lạ lên da.
+
+6. Khi đun chất lỏng trong ống nghiệm trên đèn cồn, cách làm nào sau đây là đúng?
+A. Đổ đầy chất lỏng vào ống và đậy kín nút
+B. Hướng miệng ống nghiệm về phía bạn bên cạnh
+C. Đun tập trung ở đáy ống ngay từ đầu, không lắc
+D. Kẹp ống bằng kẹp gỗ, nghiêng ống, hơ đều rồi đun và lắc nhẹ
+Đáp án: D
+Giải thích: Hơ đều và lắc nhẹ giúp ống không nóng cục bộ dễ vỡ; miệng ống phải tránh người; chất lỏng chỉ nên chiếm khoảng một phần ba ống và không đun ống đậy kín.

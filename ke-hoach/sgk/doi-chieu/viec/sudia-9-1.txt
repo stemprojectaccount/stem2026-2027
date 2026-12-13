@@ -1,0 +1,83 @@
+### sudia-9-1-dia-li-lesson-1
+ke-hoach/sgk/bai/sudia-9-1/sudia-9-1-dia-li-lesson-1.md
+- [MONG] Vẽ và nhận xét biểu đồ về gia tăng dân số → Thêm các bước vẽ biểu đồ cột hoặc đường gia tăng dân số từ bảng số liệu và mẫu nhận xét
+
+### sudia-9-1-dia-li-lesson-2
+ke-hoach/sgk/bai/sudia-9-1/sudia-9-1-dia-li-lesson-2.md
+- [MONG] Đọc bản đồ Dân số Việt Nam rút ra đặc điểm phân bố dân cư → Thêm cách đọc bản đồ mật độ dân số: màu, kí hiệu đô thị, rút nhận xét vùng đông, vùng thưa
+
+### sudia-9-1-dia-li-lesson-4
+ke-hoach/sgk/bai/sudia-9-1/sudia-9-1-dia-li-lesson-4.md
+- [MONG] Nhận xét sự phân hoá thu nhập theo vùng từ bảng số liệu → Thêm bảng thu nhập bình quân theo vùng và ví dụ đọc, so sánh, nhận xét có tính toán
+
+### sudia-9-1-dia-li-lesson-5
+ke-hoach/sgk/bai/sudia-9-1/sudia-9-1-dia-li-lesson-5.md
+- [MONG] Phân tích một nhân tố chính ảnh hưởng đến phát triển và phân bố nông nghiệp → Thêm nhóm nhân tố: tự nhiên, dân cư, thị trường, chính sách, khoa học kĩ thuật và ví dụ từng nhân tố
+- [MONG] Trình bày sự phát triển và phân bố nông, lâm, thuỷ sản → Thêm số liệu sản lượng lúa, thuỷ sản, gỗ và phân bố vùng chuyên canh trên bản đồ
+- [MONG] Ý nghĩa của việc phát triển nông nghiệp xanh → Thêm khái niệm nông nghiệp xanh, biện pháp (hữu cơ, tiết kiệm nước, giảm phân thuốc) và ý nghĩa kinh tế, môi trường
+
+### sudia-9-1-dia-li-lesson-6
+ke-hoach/sgk/bai/sudia-9-1/sudia-9-1-dia-li-lesson-6.md
+- [MONG] Phân tích đặc điểm phân bố tài nguyên rừng và nguồn lợi thuỷ sản → Thêm phân bố rừng (đầu nguồn, ven biển), ngư trường, vùng nuôi trồng và số liệu diện tích rừng
+- [MỎNG] bài mới có 1614 kí tự
+
+### sudia-9-1-dia-li-lesson-8
+ke-hoach/sgk/bai/sudia-9-1/sudia-9-1-dia-li-lesson-8.md
+- [MONG] Phân tích vai trò một nhân tố quan trọng ảnh hưởng đến công nghiệp → Thêm nhóm nhân tố (tài nguyên, lao động, thị trường, vốn, chính sách) và phân tích một nhân tố có ví dụ
+- [MONG] Phát triển và phân bố một ngành công nghiệp chủ yếu → Thêm một ngành cụ thể (điện, dệt may hoặc điện tử): sản lượng, nơi phân bố, nguyên nhân
+- [MONG] Giải thích tại sao cần phát triển công nghiệp xanh → Thêm khái niệm công nghiệp xanh, ô nhiễm do công nghiệp, lợi ích; ví dụ doanh nghiệp xanh
+
+### sudia-9-1-dia-li-lesson-10
+ke-hoach/sgk/bai/sudia-9-1/sudia-9-1-dia-li-lesson-10.md
+- [THIEU] Phân tích vai trò một nhân tố ảnh hưởng đến phát triển và phân bố dịch vụ → Thêm các nhân tố: dân cư, kinh tế, hạ tầng, vị trí, chính sách, ví dụ phân tích một nhân tố
+- [THIEU] Xác định trên bản đồ đường bộ huyết mạch, đường sắt, cảng biển lớn, sân bay quốc tế → Thêm tên tuyến quốc lộ 1, Hồ Chí Minh, đường sắt Bắc - Nam, cảng, sân bay quốc tế và hướng dẫn xác định trên bản đồ
+- [MONG] Sự phát triển ngành bưu chính viễn thông → Thêm số liệu thuê bao, Internet, bưu chính; mốc phát triển và vai trò chuyển đổi số
+
+### sudia-9-1-lich-su-lesson-4
+ke-hoach/sgk/bai/sudia-9-1/sudia-9-1-lich-su-lesson-4.md
+- [MONG] Nguyên nhân thắng lợi, ý nghĩa, vai trò của Liên Xô và Đồng minh trong chiến thắng phát xít → Thêm nguyên nhân thắng lợi rõ ràng và đánh giá vai trò Liên Xô (Xta-lin-grát, Beclin), Mỹ, Anh, phong trào kháng chiến
+
+### sudia-9-1-lich-su-lesson-8
+ke-hoach/sgk/bai/sudia-9-1/sudia-9-1-lich-su-lesson-8.md
+- [MONG] Nguyên nhân thắng lợi, ý nghĩa Cách mạng tháng Tám; vai trò của Đảng Cộng sản Đông Dương → Thêm đánh giá vai trò Đảng: đường lối, tổ chức Việt Minh, lực lượng vũ trang, nắm thời cơ
+
+### sudia-9-2-dia-li-lesson-12
+ke-hoach/sgk/bai/sudia-9-2/sudia-9-2-dia-li-lesson-12.md
+- [MONG] Xác định trên bản đồ vị trí, phạm vi lãnh thổ vùng Trung du và miền núi Bắc Bộ → Thêm phạm vi theo tỉnh, ranh giới và hướng dẫn xác định trên bản đồ
+- [THIEU] Vẽ sơ đồ tư duy thế mạnh tự nhiên để phát triển kinh tế - xã hội của vùng → Thêm hướng dẫn và mẫu sơ đồ tư duy thế mạnh tự nhiên của vùng
+- [MONG] Nhận xét thành phần dân tộc, phân bố dân cư, chất lượng cuộc sống (bản đồ, bảng số liệu) → Thêm bảng số liệu mật độ, thu nhập, tỉ lệ nghèo và ví dụ nhận xét
+
+### sudia-9-2-dia-li-lesson-13
+ke-hoach/sgk/bai/sudia-9-2/sudia-9-2-dia-li-lesson-13.md
+- [MONG] Vị trí địa lí và phạm vi lãnh thổ vùng Đồng bằng sông Hồng → Thêm phạm vi các tỉnh, thành phố và ý nghĩa của vị trí
+- [MONG] Thế mạnh tài nguyên đối với nông - lâm - thuỷ sản; phát triển kinh tế biển (Đồng bằng sông Hồng) → Thêm phát triển kinh tế biển: cảng, du lịch Hạ Long, thuỷ sản, dầu khí; phân tích thế mạnh từng tài nguyên
+- [MONG] Vấn đề đô thị hoá ở Đồng bằng sông Hồng; vị thế của Hà Nội → Thêm tỉ lệ đô thị hoá, các đô thị lớn, vấn đề đi kèm; vị thế Hà Nội về kinh tế, văn hoá, số liệu
+- [THIEU] Sưu tầm tư liệu, trình bày vùng kinh tế trọng điểm Bắc Bộ → Thêm vùng KTTĐ Bắc Bộ: phạm vi, thế mạnh, vai trò, cách sưu tầm tư liệu
+
+### sudia-9-2-dia-li-lesson-14
+ke-hoach/sgk/bai/sudia-9-2/sudia-9-2-dia-li-lesson-14.md
+- [MONG] Trình bày và giải thích đặc điểm phân bố dân cư Bắc Trung Bộ → Thêm số liệu mật độ và giải thích: đồng bằng đông dân vì đất, nước, kinh tế; miền núi thưa vì địa hình
+- [MONG] Phát triển và phân bố kinh tế vùng Bắc Trung Bộ (bản đồ, bảng số liệu) → Thêm bảng số liệu và bản đồ phân bố nông, lâm, công nghiệp; phân tích ngành
+- [MONG] Phát triển kinh tế biển Bắc Trung Bộ → Thêm thuỷ sản (đánh bắt, nuôi), cảng biển, du lịch biển; số liệu và khó khăn
+
+### sudia-9-2-dia-li-lesson-16
+ke-hoach/sgk/bai/sudia-9-2/sudia-9-2-dia-li-lesson-16.md
+- [MONG] Đặc điểm vị trí địa lí, phạm vi lãnh thổ Duyên hải Nam Trung Bộ → Tách riêng vùng Duyên hải Nam Trung Bộ: phạm vi các tỉnh, thành phố, vị trí và ý nghĩa
+- [MONG] Duyên hải Nam Trung Bộ: tự nhiên, tài nguyên, thế mạnh và hạn chế → Thêm địa hình, khí hậu khô hạn, biển; thế mạnh biển, du lịch; hạn chế thiếu nước, bão, hạn hán
+- [THIEU] Duyên hải Nam Trung Bộ: phân bố dân cư, dân tộc → Thêm dân cư, dân tộc (Kinh, Chăm...), phân bố và đô thị ven biển
+- [THIEU] Duyên hải Nam Trung Bộ: chuyển biến phát triển và phân bố kinh tế → Thêm chuyển biến kinh tế (công nghiệp, dịch vụ, cảng biển), phân bố, số liệu
+- [MONG] Duyên hải Nam Trung Bộ: phát triển một số ngành thế mạnh (bản đồ, bảng số liệu) → Thêm số liệu và phân tích thuỷ sản, du lịch biển, công nghiệp
+- [THIEU] Sơ đồ tư duy ảnh hưởng của hạn hán, sa mạc hoá ở Ninh Thuận - Bình Thuận → Thêm bài vùng khô hạn: nguyên nhân, tác động, giải pháp; hướng dẫn vẽ sơ đồ tư duy
+- [THIEU] Vùng kinh tế trọng điểm miền Trung → Thêm vùng KTTĐ miền Trung: phạm vi, thế mạnh, vai trò
+- [THIEU] Tây Nguyên: vị trí địa lí, phạm vi lãnh thổ → Thêm riêng Tây Nguyên: vị trí, phạm vi, không giáp biển, giáp Lào và Cam-pu-chia; sửa nội dung đang lẫn với Duyên hải
+- [MONG] Tây Nguyên: thế mạnh và hạn chế về tự nhiên, tài nguyên → Thêm khí hậu, rừng, thuỷ điện, khoáng sản bô-xit; hạn chế mùa khô, thiếu nước, xói mòn
+- [THIEU] Tây Nguyên: dân cư, văn hoá các dân tộc → Thêm các dân tộc, nhà rông, cồng chiêng, lễ hội và nhận xét
+- [MONG] Tây Nguyên: ngành kinh tế thế mạnh và vấn đề môi trường → Thêm số liệu cà phê, cao su, thuỷ điện; vấn đề mất rừng, thiếu nước, xói mòn
+- [MỎNG] bài mới có 1639 kí tự
+
+### sudia-9-2-dia-li-lesson-17
+ke-hoach/sgk/bai/sudia-9-2/sudia-9-2-dia-li-lesson-17.md
+- [MONG] Đông Nam Bộ: thế mạnh và hạn chế về tự nhiên, tài nguyên → Thêm hạn chế: thiếu nước mùa khô, ô nhiễm, tài nguyên khoáng sản hạn chế, nguy cơ suy giảm rừng
+- [MONG] Đông Nam Bộ: phát triển và phân bố một ngành kinh tế thế mạnh (bản đồ, bảng số liệu) → Thêm bảng số liệu công nghiệp hoặc dịch vụ, phân bố trung tâm trên bản đồ
+- [MONG] Phân tích vị thế của Thành phố Hồ Chí Minh → Thêm bài riêng về Thành phố Hồ Chí Minh: GDP, trung tâm tài chính, cảng, sân bay, vai trò đầu tàu
+- [THIEU] Tìm kiếm thông tin, báo cáo vùng kinh tế trọng điểm phía Nam → Thêm vùng KTTĐ phía Nam: phạm vi, đóng góp GDP, hướng dẫn tìm thông tin và viết báo cáo

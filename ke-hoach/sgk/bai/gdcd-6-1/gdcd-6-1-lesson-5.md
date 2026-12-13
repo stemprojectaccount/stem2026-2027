@@ -38,6 +38,13 @@ Trái với tự lập là ỷ lại, dựa dẫm, việc gì cũng chờ ngư�
 
 **Cách rèn luyện:** bắt đầu từ việc nhỏ, làm đều mỗi ngày. Gặp việc khó thì tự thử trước rồi mới hỏi. Tham gia việc chung của lớp để dạn dĩ hơn.
 
+**Bảng tự đánh giá khả năng tự lập.** Em tự trả lời "thường xuyên", "thỉnh thoảng" hoặc "chưa":
+- Em tự dậy, tự soạn cặp mà không cần nhắc.
+- Em tự làm bài tập, gặp khó thì thử trước rồi mới hỏi.
+- Em tự giặt, gấp đồ nhỏ và dọn góc học tập.
+- Em tự quyết việc nhỏ của mình và chịu trách nhiệm kết quả.
+
+Có 3 đến 4 việc "thường xuyên" là em đã khá tự lập. Việc nào "chưa", em chọn một việc để tập trong tuần này.
 ## Ví dụ
 **Ví dụ 1.** Sáng nào mẹ cũng phải gọi Nam dậy và soạn cặp cho Nam. Nam muốn thay đổi. Nam nên làm thế nào?
 Bước 1. Liệt kê việc Nam tự làm được: dậy đúng giờ, gấp chăn, soạn cặp.
@@ -48,6 +55,10 @@ Bước 3. Làm đều một tuần cho quen, sau đó thêm việc mới như t
 Bước 1. Tìm chỗ sai: tự lập không có nghĩa là từ chối mọi sự giúp đỡ.
 Bước 2. Cách làm hợp lí: Hoa đọc lại đề, thử hai cách. Vẫn vướng thì hỏi bạn đúng chỗ chưa hiểu, rồi tự làm lại từ đầu.
 
+**Ví dụ 3.** Hà kể: "Anh Nam lớp 8 ngày nào cũng tự nấu cơm trưa cho em, tự đi học, còn nhờ mẹ kí sổ liên lạc." Anh Nam có tự lập không?
+Bước 1. Xem việc anh làm được: tự nấu cơm, tự đi học, tự lo bữa trưa cho em. Đó là biểu hiện tự lập.
+Bước 2. Xem chuyện nhờ mẹ kí sổ: đó là việc của người lớn, nhờ là hợp lí, không mâu thuẫn với tự lập.
+Bước 3. Kết luận: anh Nam khá tự lập, đáng để Hà học tập.
 ## Dễ nhầm
 - Lẫn tự lập với làm một mình. Người tự lập vẫn hợp tác và nhận giúp đỡ khi thật sự cần.
 - Lẫn tự lập với làm theo ý thích. Tự ý đi chơi xa mà không xin phép là liều lĩnh, không phải tự lập.
@@ -89,3 +100,19 @@ C. Được bạn bè tin tưởng giao cho việc quan trọng
 D. Ngày càng tự tin vì luôn có người làm thay mình
 Đáp án: B
 Giải thích: Ít khi tự làm nên họ thiếu kinh nghiệm và thiếu tự tin. Khi không có người giúp, họ không biết bắt đầu từ đâu.
+
+5. Em tự đánh giá thấy mình việc gì cũng chờ bố mẹ nhắc. Việc làm nào giúp em tiến bộ nhất?
+A. Chờ lớn rồi sẽ tự biết làm mọi việc
+B. Nhờ anh chị làm hộ để đỡ bị mẹ la
+C. Làm tất cả các việc một lúc cho nhanh quen
+D. Chọn một việc nhỏ và tự làm đều mỗi ngày
+Đáp án: D
+Giải thích: Bắt đầu từ việc nhỏ và làm đều mỗi ngày giúp quen dần. Làm tất cả cùng lúc dễ nản, chờ lớn hay nhờ làm hộ không rèn được tự lập.
+
+6. Bạn Phúc 12 tuổi tự đi xe buýt tới nhà bà mà không báo ai. Nhận xét nào đúng?
+A. Phúc rất tự lập vì tự đi một mình
+B. Phúc liều lĩnh vì không xin phép, không báo ai
+C. Phúc không tự lập vì đi xe buýt
+D. Phúc đúng vì trẻ lớn không cần xin phép
+Đáp án: B
+Giải thích: Tự lập là làm việc vừa sức và có trách nhiệm. Đi xa mà không báo cha mẹ là liều lĩnh, có thể gặp nguy hiểm.

@@ -29,6 +29,12 @@ Muốn chứng minh một hình bình hành là hình thoi, chỉ cần thêm m�
 - Một đường chéo là phân giác của một góc.
 
 **Hình vuông** là tứ giác có bốn góc vuông và bốn cạnh bằng nhau. Nó vừa là hình chữ nhật vừa là hình thoi. Vì thế, hai đường chéo của hình vuông bằng nhau, vuông góc và cắt nhau tại trung điểm của mỗi đường.
+**Giải thích tính chất đường chéo của hình thoi.** Cho hình thoi $ABCD$, hai đường chéo cắt nhau tại $O$. Vì hình thoi là hình bình hành nên $O$ là trung điểm của $BD$. Tam giác $ABD$ có $AB=AD$ nên cân tại $A$. Trong tam giác cân, đường trung tuyến $AO$ đồng thời là đường cao và đường phân giác. Vậy $AC\perp BD$ và $AC$ là phân giác của góc $A$. Tương tự, $BD$ là phân giác của góc $B$.
+
+**Dấu hiệu nhận biết hình vuông từ hình chữ nhật.** Hình chữ nhật là hình vuông nếu có một trong hai điều kiện:
+- Hai cạnh kề bằng nhau. Vì hai cạnh đối của hình chữ nhật bằng nhau nên cả bốn cạnh bằng nhau.
+- Hai đường chéo vuông góc. Khi đó nó vừa là hình chữ nhật vừa là hình thoi.
+Tương tự, hình thoi có một góc vuông, hoặc hai đường chéo bằng nhau, thì là hình vuông.
 
 ## Ví dụ
 **Ví dụ 1.** Hình thoi $ABCD$ có $\widehat A=76^\circ$. Tính góc $BAC$ và góc $ABC$.
@@ -41,6 +47,13 @@ Muốn chứng minh một hình bình hành là hình thoi, chỉ cần thêm m�
 - Hai đường chéo bằng nhau nên hình bình hành là hình chữ nhật.
 - Hai đường chéo vuông góc nên hình bình hành cũng là hình thoi.
 - Vậy tứ giác có bốn góc vuông và bốn cạnh bằng nhau, tức là hình vuông.
+**Ví dụ 3.** Hình thoi có hai đường chéo dài $6$ cm và $8$ cm. Tính cạnh của hình thoi.
+- Hai đường chéo vuông góc và cắt nhau tại trung điểm của mỗi đường nên $OA=3$ cm và $OB=4$ cm.
+- Tam giác $OAB$ vuông tại $O$: $AB^2=3^2+4^2=25$, nên $AB=5$ cm.
+- Chu vi hình thoi là $4\cdot5=20$ cm.
+**Ví dụ 4.** Hình chữ nhật $ABCD$ có hai đường chéo $AC\perp BD$. Chứng minh $ABCD$ là hình vuông.
+- Hình chữ nhật là hình bình hành. Hình bình hành có hai đường chéo vuông góc là hình thoi, nên $AB=BC$.
+- Hình chữ nhật có bốn góc vuông và có hai cạnh kề bằng nhau, nên cả bốn cạnh bằng nhau. Vậy $ABCD$ là hình vuông.
 
 ## Dễ nhầm
 - Một tứ giác bất kì có hai đường chéo vuông góc chưa chắc là hình thoi. Hãy kiểm tra thêm tính chất hình bình hành.
@@ -83,4 +96,17 @@ C. $90^\circ$
 D. $45^\circ$
 Đáp án: D
 Giải thích: $AC$ chia đôi góc vuông tại $A$.
-
+5. Hình thoi có hai đường chéo dài $6$ cm và $8$ cm. Cạnh của hình thoi dài bao nhiêu?
+A. $7$ cm
+B. $10$ cm
+C. $5$ cm
+D. $14$ cm
+Đáp án: C
+Giải thích: Nửa hai đường chéo là $3$ và $4$, cạnh là $\sqrt{9+16}=5$ cm.
+6. Hình chữ nhật có hai đường chéo vuông góc với nhau là hình gì?
+A. Hình thang cân
+B. Hình bình hành bất kì
+C. Hình thoi nhưng không có góc vuông
+D. Hình vuông
+Đáp án: D
+Giải thích: Có hai đường chéo vuông góc thì nó là hình thoi, lại là hình chữ nhật nên là hình vuông.

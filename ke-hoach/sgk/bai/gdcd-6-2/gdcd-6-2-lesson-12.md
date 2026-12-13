@@ -37,6 +37,18 @@ Ba buổi sáng liền, Dũng bị mấy anh lớn chặn đường lấy tiền
 - Gọi Tổng đài quốc gia bảo vệ trẻ em **111**, miễn phí và hoạt động cả ngày lẫn đêm.
 - Không im lặng, không tự trách mình.
 
+**Tự đánh giá việc thực hiện quyền trẻ em.** Em tự hỏi mình ở từng nơi:
+- Gia đình: em có được ăn no, mặc ấm, đi học, được nói ý kiến không?
+- Nhà trường: em có được học trong môi trường an toàn, không bị bạo lực không?
+- Cộng đồng: em có chỗ vui chơi, thư viện, sân chơi an toàn không?
+Nếu có điều chưa đủ, em ghi lại để nói với người có trách nhiệm.
+
+**Cách bày tỏ nhu cầu:**
+- Chọn lúc người lớn rảnh, nói lễ phép, nêu rõ điều em cần.
+- Nói lí do và lợi ích: "Con muốn có góc học tập yên tĩnh để học tốt hơn."
+- Với nhà trường: nói với giáo viên chủ nhiệm, hộp thư góp ý hoặc buổi sinh hoạt lớp.
+- Lắng nghe lí do của người lớn và cùng tìm cách phù hợp.
+
 ## Ví dụ
 **Ví dụ 1.** Giúp Dũng xử lí chuyện bị lấy tiền ăn sáng.
 Bước 1. Gọi đúng tên sự việc: đây là trấn lột, xâm phạm quyền được bảo vệ.
@@ -47,6 +59,11 @@ Bước 3. Dũng kể với bố mẹ và cô chủ nhiệm. Nhà trường và 
 Bước 1. Hoà có quyền vui chơi và có quyền nêu ý kiến, nên có thể trình bày mong muốn.
 Bước 2. Lập thời gian biểu cho thấy vẫn đủ giờ học bài.
 Bước 3. Nói chuyện lễ phép, nghe ý kiến bố mẹ, xin thử một tháng rồi cùng xem lại kết quả.
+
+**Ví dụ 3.** Em muốn nhà trường có thêm giờ sinh hoạt thư viện. Em bày tỏ thế nào?
+Bước 1. Xác định nhu cầu: thêm giờ đọc sách mỗi tuần.
+Bước 2. Chuẩn bị lí do: nhiều bạn chưa có sách, đọc sách giúp học tốt hơn.
+Bước 3. Trình bày với cô chủ nhiệm hoặc ghi vào hộp thư góp ý lớp, lời lẽ lễ phép, và sẵn sàng giúp cô sắp xếp sách.
 
 ## Dễ nhầm
 - Nghĩ chỉ bố mẹ lo việc thực hiện quyền trẻ em. Nhà trường, Nhà nước, xã hội và chính em đều có phần.
@@ -89,3 +106,19 @@ C. Yến chú ý nghe giảng và hỏi lại chỗ chưa hiểu
 D. Phúc nhờ bạn học giỏi làm hộ bài tập về nhà
 Đáp án: C
 Giải thích: Yến dùng quyền học tập để thật sự hiểu bài và làm đúng bổn phận của học sinh. Ba bạn kia đòi hỏi, bỏ môn hoặc dựa dẫm.
+
+5. Em muốn xin bố mẹ một góc học tập riêng. Cách bày tỏ nào hợp lí nhất?
+A. Giận dỗi, bỏ cơm để bố mẹ chiều ý
+B. Nói lễ phép, nêu lí do để học tốt hơn và hỏi ý bố mẹ
+C. Tự dọn phòng của bố mẹ mà không xin phép
+D. Im lặng và chờ bố mẹ tự đoán ra
+Đáp án: B
+Giải thích: Nói rõ nhu cầu và lí do, giữ thái độ lễ phép thì người lớn dễ lắng nghe. Giận dỗi hay im lặng không giải quyết được.
+
+6. Việc nào cho thấy em đang tự đánh giá việc thực hiện quyền trẻ em ở trường?
+A. Tự hỏi: lớp mình có an toàn, có ai bị bắt nạt không
+B. Gây gổ với bạn để bảo vệ quyền của mình
+C. Nghỉ học vì thấy trường chưa tốt
+D. Chép bài của bạn để có điểm cao
+Đáp án: A
+Giải thích: Tự đánh giá là xem mình và bạn có được hưởng quyền được học, được bảo vệ hay không để nói ra khi cần.

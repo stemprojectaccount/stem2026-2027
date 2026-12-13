@@ -27,11 +27,23 @@ Vy lỡ tay làm rách quyển truyện của Khánh. Vy đã xin lỗi và dán
 | Tôn trọng sở thích, ý kiến khác mình | Chê bai, áp đặt |
 | Góp ý nhẹ nhàng, chân thành | Mắng nhiếc, bêu xấu trên mạng |
 
+**Biểu hiện thiếu khoan dung và cách phê phán:**
+- Nhắc mãi lỗi cũ của bạn, không chịu tha thứ dù bạn đã xin lỗi.
+- Trả đũa: bạn làm mình buồn thì làm bạn buồn lại.
+- Chê bai, kì thị sở thích, quê quán, dáng vẻ hay ý kiến khác mình.
+- Bêu xấu bạn trên mạng, lan truyền ảnh, tin xấu.
+- Cách phê phán đúng mực: nêu hành vi cụ thể ("Cậu nhắc chuyện cũ hoài, bạn sẽ buồn"), mời người đó đặt mình vào vị trí bạn, đề nghị cách tốt hơn, không chê người.
+
 ## Ví dụ
 **Ví dụ 1.** Khánh nên cư xử thế nào với Vy?
 Bước 1. Xét sự việc: Vy vô ý, đã xin lỗi và khắc phục.
 Bước 2. Nghĩ cho bạn: Vy đang áy náy, trách thêm chỉ làm hai bạn xa nhau.
 Bước 3. Nói nhẹ nhàng: "Không sao, lần sau bạn cẩn thận hơn nhé."
+
+**Ví dụ 2.** Hoa lỡ nói xấu Lan. Hoa đã xin lỗi nhưng cả tuần Lan vẫn nhắc chuyện đó trước lớp và rủ bạn tẩy chay Hoa. Nhận xét và góp ý.
+Bước 1. Nhận xét: Lan thiếu khoan dung vì Hoa đã nhận lỗi, xin lỗi.
+Bước 2. Góp ý riêng với Lan: "Hoa đã xin lỗi rồi, cậu nhắc mãi bạn buồn lắm. Nếu cậu là Hoa thì sao?"
+Bước 3. Gợi ý: Lan tha thứ và nói rõ điều mình không muốn bị nói nữa; Hoa cũng cần giữ lời hứa không tái phạm.
 
 ## Dễ nhầm
 - Lẫn khoan dung với bao che. Em tha thứ cho bạn lấy đồ, nhưng bạn vẫn phải nhận lỗi và trả lại.
@@ -74,3 +86,19 @@ C. Giấu giúp để lần sau bạn giấu cho mình
 D. Đòi bạn trả thêm tiền rồi mới bỏ qua
 Đáp án: B
 Giải thích: Em cho bạn cơ hội sửa sai nhưng không che giấu việc làm sai.
+
+5. Nhóm bạn nhắn tin chế giễu giọng nói vùng miền của Quý. Cách phê phán nào phù hợp nhất?
+A. Đăng ảnh các bạn lên mạng để chê lại
+B. Tham gia trêu để hoà đồng
+C. Nhắn riêng: "Mỗi vùng có giọng riêng, đừng chê bạn nhé", hoặc báo cô khi lặp lại
+D. Im lặng cho qua
+Đáp án: C
+Giải thích: Góp ý nhẹ nhàng và báo người lớn khi cần giúp chấm dứt việc kì thị mà không gây thêm mâu thuẫn.
+
+6. Câu nào cho thấy sự thiếu khoan dung?
+A. "Bạn xin lỗi rồi, mình bỏ qua nhé"
+B. "Cậu làm vậy hơi vội, nhưng mình hiểu"
+C. "Lần sau cậu cẩn thận hơn nhé"
+D. "Cậu từng làm hỏng đồ của tớ, tớ sẽ không bao giờ tha thứ"
+Đáp án: D
+Giải thích: Không bao giờ tha thứ dù bạn nhận lỗi là thiếu khoan dung.

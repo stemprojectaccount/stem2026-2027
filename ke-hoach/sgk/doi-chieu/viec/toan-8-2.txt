@@ -1,0 +1,69 @@
+### toan-8-1-lesson-15
+ke-hoach/sgk/bai/toan-8-1/toan-8-1-lesson-15.md
+- [MONG] Giải thích định lí Thalès trong tam giác (thuận và đảo) → Chỉ phát biểu; thêm giải thích bằng diện tích hoặc đoạn chắn, thêm ví dụ dùng định lí đảo ở hình có điểm ngoài cạnh
+- [MỎNG] bài mới có 1783 kí tự
+
+### toan-8-1-lesson-17
+ke-hoach/sgk/bai/toan-8-1/toan-8-1-lesson-17.md
+- [MỎNG] bài mới có 1735 kí tự
+
+### toan-8-1-lesson-18
+ke-hoach/sgk/bai/toan-8-1/toan-8-1-lesson-18.md
+- [THIEU] Chứng tỏ tính hợp lí của dữ liệu (số liệu điều tra, quảng cáo) → Thêm ví dụ kiểm tra tổng phần trăm, so sánh số liệu, đánh giá quảng cáo bằng tiêu chí toán học
+
+### toan-8-1-lesson-19
+ke-hoach/sgk/bai/toan-8-1/toan-8-1-lesson-19.md
+- [MONG] Lựa chọn, biểu diễn dữ liệu vào bảng, biểu đồ tranh, cột/cột kép, quạt tròn, đoạn thẳng → Chỉ bảng, tranh, cột; thiếu cột kép, quạt tròn, đoạn thẳng và cách chọn biểu đồ phù hợp
+- [THIEU] Nhận biết mối liên hệ toán học giữa các số liệu; nhận biết số liệu không chính xác → Thêm ví dụ tổng thành phần không khớp tổng thể, số liệu mâu thuẫn giữa bảng và biểu đồ
+- [THIEU] So sánh các dạng biểu diễn khác nhau cho một tập dữ liệu → Thêm bài biểu diễn cùng dữ liệu bằng cột, quạt tròn, đoạn thẳng rồi so sánh ưu nhược điểm
+- [THIEU] Mô tả cách chuyển dữ liệu từ dạng biểu diễn này sang dạng khác → Thêm ví dụ chuyển bảng sang biểu đồ cột, cột sang quạt tròn (tính phần trăm, góc ở tâm)
+- [THIEU] Dùng phần mềm vẽ biểu đồ → Thêm hướng dẫn Excel/Google Sheets vẽ biểu đồ cột, quạt tròn, đoạn thẳng
+- [MỎNG] bài mới có 1272 kí tự
+
+### toan-8-1-lesson-20
+ke-hoach/sgk/bai/toan-8-1/toan-8-1-lesson-20.md
+- [MONG] Phát hiện vấn đề hoặc quy luật đơn giản từ bảng, biểu đồ các loại → Chỉ một ví dụ biểu đồ cột; thêm ví dụ quạt tròn, đoạn thẳng, cột kép và nhận xét xu hướng
+- [MONG] Giải quyết vấn đề đơn giản liên quan đến số liệu trên bảng, biểu đồ các loại → Thêm ví dụ tính tổng, tỉ lệ, chênh lệch, trung bình trên biểu đồ quạt tròn và đoạn thẳng
+
+### toan-8-2-item-033
+ke-hoach/sgk/bai/toan-8-2/toan-8-2-item-033.md
+- [MONG] Vận dụng hàm số bậc nhất và đồ thị vào bài toán thực tiễn (chuyển động đều trong Vật lí) → Có tài chính; thêm bài toán chuyển động đều s = vt + s0, vẽ đồ thị và đọc đồ thị
+- [MỎNG] bài mới có 1299 kí tự
+
+### toan-8-2-item-034
+ke-hoach/sgk/bai/toan-8-2/toan-8-2-item-034.md
+- [MONG] HĐ vận dụng đồng dạng và Pythagore đo khoảng cách có vật cản → Có đồng dạng đo chiều cao; thêm đo khoảng cách qua ao, sông bằng đồng dạng và Pythagore
+- [MỎNG] bài mới có 1700 kí tự
+
+### toan-8-2-item-035
+ke-hoach/sgk/bai/toan-8-2/toan-8-2-item-035.md
+- [MỎNG] bài mới có 1607 kí tự
+
+### toan-8-2-item-036
+ke-hoach/sgk/bai/toan-8-2/toan-8-2-item-036.md
+- [MỎNG] bài mới có 1244 kí tự
+
+### toan-8-2-lesson-21
+ke-hoach/sgk/bai/toan-8-2/toan-8-2-lesson-21.md
+- [MONG] Nhận biết phân thức đại số: định nghĩa, điều kiện xác định, giá trị, hai phân thức bằng nhau → Thiếu hai phân thức bằng nhau (AD=BC); thêm ví dụ tìm điều kiện xác định mẫu là đa thức bậc hai
+- [MỎNG] bài mới có 1539 kí tự
+
+### toan-8-2-lesson-22
+ke-hoach/sgk/bai/toan-8-2/toan-8-2-lesson-22.md
+- [MONG] Mô tả tính chất cơ bản của phân thức đại số → Ví dụ quá đơn giản; thêm rút gọn có phân tích thành nhân tử, đổi dấu tử và mẫu, quy đồng mẫu
+- [MỎNG] bài mới có 1504 kí tự
+
+### toan-8-2-lesson-23
+ke-hoach/sgk/bai/toan-8-2/toan-8-2-lesson-23.md
+- [MONG] Thực hiện phép cộng, trừ, nhân, chia hai phân thức đại số → Cộng trừ chỉ có cùng mẫu; thêm tìm mẫu thức chung, quy đồng, ví dụ nhiều bước; thêm ví dụ chia
+- [THIEU] Vận dụng giao hoán, kết hợp, phân phối, quy tắc dấu ngoặc với phân thức trong tính toán → Thêm mục tính chất phép tính phân thức, ví dụ tính hợp lí biểu thức nhiều phân thức có ngoặc
+- [MỎNG] bài mới có 1125 kí tự
+
+### toan-8-2-lesson-24
+ke-hoach/sgk/bai/toan-8-2/toan-8-2-lesson-24.md
+- [MỎNG] bài mới có 1436 kí tự
+
+### toan-8-2-lesson-25
+ke-hoach/sgk/bai/toan-8-2/toan-8-2-lesson-25.md
+- [MONG] Hiểu khái niệm phương trình bậc nhất một ẩn và cách giải → Chỉ có dạng ax+b=0; thêm phương trình có ngoặc, có mẫu số, đưa về dạng ax+b=0, vô nghiệm, vô số nghiệm
+- [MỎNG] bài mới có 1724 kí tự

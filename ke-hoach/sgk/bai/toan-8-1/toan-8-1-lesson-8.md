@@ -25,6 +25,11 @@ Với hai biểu thức $A,B$, cách nhân trên cho hai hằng đẳng thức.
 Trong ngoặc thứ nhất, giữ dấu của tổng hoặc hiệu ban đầu. Trong ngoặc thứ hai, hạng tử $AB$ mang dấu ngược lại, còn hai bình phương luôn mang dấu cộng. Hệ số của tích $AB$ ở đây có độ lớn là 1.
 
 Khi gặp lũy thừa bậc 6, có thể xem đó là lập phương của một bình phương, chẳng hạn $y^6=(y^2)^3$.
+**Cách nhận biết.** Hai hạng tử cuối đều là lập phương của một biểu thức. Để tìm $A$ và $B$, lấy "căn bậc ba" của từng hạng tử, chẳng hạn $27y^3=(3y)^3$ và $64=4^3$.
+
+**Phân biệt với lập phương của tổng.** $(A+B)^3$ có các hệ số $3$ ở hai hạng tử giữa, còn $A^3+B^3$ chỉ có hai hạng tử. Ngoặc thứ hai $A^2-AB+B^2$ không phải là $(A-B)^2$ vì hệ số của $AB$ là 1, không phải 2.
+
+**Ứng dụng.** Hai hằng đẳng thức này dùng để phân tích đa thức thành nhân tử và rút gọn phân thức. Khi rút gọn, nhớ điều kiện nhân tử bị chia khác 0.
 
 ## Ví dụ
 **Ví dụ 1.** Viết $8x^3+27y^3$ thành tích.
@@ -36,6 +41,10 @@ Khi gặp lũy thừa bậc 6, có thể xem đó là lập phương của một
 
 - Viết tử số thành $(31-30)(31^2+31\cdot30+30^2)$.
 - Vì $31-30=1\ne0$, rút gọn được $961+930+900=2791$.
+**Ví dụ 3.** Rút gọn $\dfrac{x^3-27}{x-3}$ với $x\ne3$.
+- Viết $27=3^3$, dùng hiệu hai lập phương: $x^3-27=(x-3)(x^2+3x+9)$.
+- Vì $x\ne3$ nên chia cả tử và mẫu cho $x-3$. Kết quả là $x^2+3x+9$.
+- Thử với $x=4$: vế trái $=\frac{64-27}{1}=37$; vế phải $=16+12+9=37$. Khớp.
 
 ## Dễ nhầm
 - $(A+B)^3$ có thêm $3A^2B+3AB^2$ so với $A^3+B^3$.
@@ -78,4 +87,17 @@ C. $2x^2$
 D. $4x^2$
 Đáp án: D
 Giải thích: $(4x^2)^3=4^3x^6=64x^6$.
-
+5. Với $x\ne-2$, biểu thức $\dfrac{x^3+8}{x+2}$ bằng gì?
+A. $x^2+2x+4$
+B. $x^2-2x+4$
+C. $x^2-4x+4$
+D. $x^2+4$
+Đáp án: B
+Giải thích: $x^3+8=(x+2)(x^2-2x+4)$, chia cho $x+2$ được $x^2-2x+4$.
+6. $a^3+27$ bằng biểu thức nào?
+A. $(a+3)^3$
+B. $(a+3)(a^2+3a+9)$
+C. $(a+3)(a^2-3a+9)$
+D. $(a-3)(a^2+3a+9)$
+Đáp án: C
+Giải thích: Với $B=3$, ngoặc thứ hai là $a^2-3a+9$.

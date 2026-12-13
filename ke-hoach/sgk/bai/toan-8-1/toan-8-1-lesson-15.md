@@ -26,6 +26,11 @@ Xét tam giác $ABC$ với $M$ nằm giữa $A,B$ và $N$ nằm giữa $A,C$.
 **Định lí đảo.** Nếu $\frac{AM}{MB}=\frac{AN}{NC}$ thì $MN\parallel BC$. Có thể dùng điều kiện tương đương $\frac{AM}{AB}=\frac{AN}{AC}$.
 
 **Hệ quả.** Khi $MN\parallel BC$, ba cạnh của tam giác nhỏ tỉ lệ với ba cạnh tương ứng của tam giác ban đầu, nên $\frac{AM}{AB}=\frac{AN}{AC}=\frac{MN}{BC}$.
+**Giải thích định lí Thalès bằng diện tích.** Cho $MN\parallel BC$. Hai tam giác $AMN$ và $BMN$ có chung chiều cao hạ từ $N$ xuống $AB$, nên $\frac{S_{AMN}}{S_{BMN}}=\frac{AM}{MB}$. Tương tự, hai tam giác $AMN$ và $CMN$ có chung chiều cao hạ từ $M$ xuống $AC$, nên $\frac{S_{AMN}}{S_{CMN}}=\frac{AN}{NC}$. Vì $MN\parallel BC$ nên hai tam giác $BMN$ và $CMN$ có chung đáy $MN$ và chiều cao bằng nhau, do đó $S_{BMN}=S_{CMN}$. Suy ra $\frac{AM}{MB}=\frac{AN}{NC}$.
+
+**Khi nào dùng định lí đảo.** Định lí đảo cho phép kết luận hai đường thẳng song song từ hai tỉ số bằng nhau. Cần hai điều kiện: hai điểm nằm trên hai cạnh (hoặc hai tia chứa cạnh) của cùng một tam giác, và các tỉ số được lập theo cùng thứ tự đỉnh.
+
+**Điểm nằm ngoài cạnh.** Định lí vẫn đúng khi hai điểm nằm trên phần kéo dài của hai cạnh về cùng một phía. Khi đó ta xét tam giác lớn hơn có hai điểm này nằm trên hai cạnh.
 
 ## Ví dụ
 **Ví dụ 1.** Cho $MN\parallel BC$, $AM=4$ cm, $MB=6$ cm, $AC=15$ cm và $BC=12$ cm. Tính $AN,MN$.
@@ -37,6 +42,10 @@ Xét tam giác $ABC$ với $M$ nằm giữa $A,B$ và $N$ nằm giữa $A,C$.
 
 - So sánh hai tỉ số $\frac{AM}{MB}=\frac35$ và $\frac{AN}{NC}=\frac6{10}=\frac35$.
 - Hai tỉ số bằng nhau và các điểm nằm trên hai cạnh như giả thiết. Theo định lí Thalès đảo, $MN\parallel BC$.
+**Ví dụ 3.** Cho tam giác $ABC$. Điểm $M$ nằm trên tia $AB$ sao cho $B$ nằm giữa $A$ và $M$, điểm $N$ nằm trên tia $AC$ sao cho $C$ nằm giữa $A$ và $N$. Biết $AB=4$, $BM=2$, $AC=6$, $CN=3$. Chứng minh $BC\parallel MN$.
+- Tính $AM=4+2=6$ và $AN=6+3=9$.
+- Xét tam giác $AMN$ có $B\in AM$ và $C\in AN$. Ta có $\frac{AB}{AM}=\frac46=\frac23$ và $\frac{AC}{AN}=\frac69=\frac23$.
+- Hai tỉ số bằng nhau, theo định lí Thalès đảo thì $BC\parallel MN$.
 
 ## Dễ nhầm
 - Nếu vế trái là phần đầu chia toàn cạnh thì vế phải cũng phải theo thứ tự ấy.
@@ -79,4 +88,17 @@ C. Định lí Thalès đảo
 D. Tính chất phân giác
 Đáp án: C
 Giải thích: Đây là chiều từ tỉ lệ đoạn thẳng đến quan hệ song song.
-
+5. Tam giác $ABC$ có $M\in AB$, $N\in AC$ và $MN\parallel BC$. Biết $AM=3$, $MB=2$, $AN=4{,}5$. Độ dài $NC$ bằng bao nhiêu?
+A. $3$
+B. $2{,}7$
+C. $6{,}75$
+D. $3{,}5$
+Đáp án: A
+Giải thích: $\frac{AM}{MB}=\frac{AN}{NC}$ suy ra $\frac32=\frac{4{,}5}{NC}$, nên $NC=3$.
+6. Điểm $B$ nằm giữa $A$ và $M$, điểm $C$ nằm giữa $A$ và $N$, với $AB=4$, $AM=6$, $AC=6$, $AN=9$. Kết luận nào đúng?
+A. $BC$ cắt $MN$
+B. $BC\perp MN$
+C. Không kết luận được
+D. $BC\parallel MN$
+Đáp án: D
+Giải thích: $\frac{AB}{AM}=\frac{AC}{AN}=\frac23$, theo định lí Thalès đảo thì $BC\parallel MN$.

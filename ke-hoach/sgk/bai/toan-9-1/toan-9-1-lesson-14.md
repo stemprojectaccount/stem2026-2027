@@ -21,10 +21,19 @@ Khi em học về đường tròn, hai điểm phân biệt trên đường trò
 
 Trong một đường tròn, đường kính vuông góc với một dây thì đi qua trung điểm của dây ấy. Ngược lại, đường kính đi qua trung điểm của một dây không đi qua tâm thì vuông góc với dây đó. Hơn nữa, hai dây bằng nhau thì cách đều tâm và ngược lại, hai dây cách đều tâm thì bằng nhau. Các định lí này giúp em tính độ dài đoạn thẳng và số đo góc trong hình học.
 
+**Độ dài dây theo khoảng cách đến tâm.** Gọi $R$ là bán kính, $d$ là khoảng cách từ tâm $O$ đến dây $AB$. Hạ $OH \perp AB$ thì $H$ là trung điểm của $AB$. Theo định lí Pythagore, $AH = \sqrt{R^2 - d^2}$ nên $AB = 2\sqrt{R^2 - d^2}$.
+
+**So sánh hai dây.** Dây nào gần tâm hơn (khoảng cách $d$ nhỏ hơn) thì dài hơn. Dây dài nhất là đường kính, có độ dài $2R$ (khi $d = 0$). Mọi dây đều có độ dài không vượt quá $2R$.
+
 ## Ví dụ
 **Ví dụ 1.** Cho đường tròn tâm $O$ bán kính $10$ cm có dây cung $AB = 16$ cm. Tính khoảng cách từ tâm $O$ đến dây cung $AB$.
 Bước 1. Vẽ đường kính vuông góc với dây $AB$ tại điểm $H$, ta có $H$ là trung điểm của $AB$ nên $AH = 8$ cm.
 Bước 2. Xét tam giác vuông $OHA$ tại $H$, áp dụng định lí Pythagore có $OH = \sqrt{OA^2 - AH^2} = \sqrt{10^2 - 8^2} = 6$ cm.
+
+**Ví dụ 2.** Đường tròn $(O; 5\text{ cm})$ có dây $AB$ cách tâm $3$ cm. Tính $AB$.
+Ta có $AH = \sqrt{5^2 - 3^2} = \sqrt{16} = 4$ cm nên $AB = 2 \cdot 4 = 8$ cm.
+
+**Ví dụ 3.** Trong đường tròn $(O; 10\text{ cm})$, dây $AB$ cách tâm $6$ cm, dây $CD$ cách tâm $8$ cm. Ta có $AB = 2\sqrt{100 - 36} = 16$ cm và $CD = 2\sqrt{100 - 64} = 12$ cm. Dây $AB$ gần tâm hơn nên dài hơn, đúng với $16 > 12$.
 
 ## Dễ nhầm
 - Nhầm lẫn giữa dây cung và cung tròn, trong đó dây là đoạn thẳng còn cung là phần đường tròn.
@@ -65,3 +74,19 @@ C. $5$ cm
 D. $8$ cm
 Đáp án: C
 Giải thích: Nửa dây dài $12$ cm. Áp dụng định lí Pythagore: $OH = \sqrt{13^2 - 12^2} = \sqrt{25} = 5$ cm.
+
+5. Đường tròn bán kính $10$ cm có một dây cách tâm $6$ cm. Độ dài dây đó là
+A. $8$ cm
+B. $12$ cm
+C. $16$ cm
+D. $20$ cm
+Đáp án: C
+Giải thích: Nửa dây bằng $\sqrt{10^2 - 6^2} = 8$ cm nên dây dài $2 \cdot 8 = 16$ cm.
+
+6. Trong các dây của đường tròn bán kính $7$ cm, dây dài nhất có độ dài là
+A. $7$ cm
+B. $14$ cm
+C. $21$ cm
+D. $28$ cm
+Đáp án: B
+Giải thích: Dây dài nhất là đường kính nên có độ dài $2 \cdot 7 = 14$ cm.

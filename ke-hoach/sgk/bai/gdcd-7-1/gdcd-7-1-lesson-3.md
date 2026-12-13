@@ -41,6 +41,14 @@ Tối thứ năm, mẹ đi trực, Phúc ở nhà một mình. Phúc cất đi�
 - Chọn giờ học cố định, nơi yên tĩnh, cất điện thoại.
 - Cuối tuần xem lại: việc nào xong, việc nào cần đổi.
 
+**Góp ý, nhắc nhở bạn chưa tự giác học tập:**
+- Chọn lúc riêng tư, giọng thân thiện, không chê bạn lười.
+- Nêu việc cụ thể và nói điều mình lo cho bạn: "Tớ thấy hai tuần nay cậu chưa nộp bài Toán, tớ lo cậu hụt kiến thức."
+- Đưa ra cách giúp: rủ học nhóm, chia sẻ lịch học, cùng đặt mục tiêu.
+- Khen khi bạn có tiến bộ.
+
+**Rủ bạn học nhóm:** hẹn giờ, địa điểm; mỗi bạn chuẩn bị một phần; hết giờ mới nghỉ, không để chuyện riêng làm mất thời gian.
+
 ## Ví dụ
 **Ví dụ 1.** Tối nay Phúc cần làm Toán (30 phút), soạn Ngữ văn (25 phút), học từ tiếng Anh (15 phút). Phúc học từ 19 giờ 30 và muốn xong lúc 21 giờ. Có kịp không?
 Bước 1. Tính thời gian học: $30 + 25 + 15 = 70$ phút.
@@ -51,6 +59,11 @@ Bước 3. Còn dư $90 - 70 = 20$ phút. Phúc nghỉ 10 phút giữa hai môn,
 Bước 1. Tìm nguyên nhân: Hương làm cho đủ bài chứ chưa tự suy nghĩ.
 Bước 2. Đổi cách làm: tự làm 15 phút trước, bí mới xem gợi ý, sau đó gấp lời giải và tự làm lại.
 Bước 3. Ghi bài sai vào một cuốn sổ, cuối tuần làm lại.
+
+**Ví dụ 3.** Bạn Dương hay quên làm bài tập, đến lớp mới mượn bạn chép. Em góp ý thế nào?
+Bước 1. Chọn lúc: ra về, chỉ hai bạn với nhau.
+Bước 2. Nói: "Tớ thấy cậu hay chép bài, tớ sợ cuối kì cậu bị hụt kiến thức. Tối nay mình làm bài chung qua video nhé?"
+Bước 3. Rủ Dương học nhóm 30 phút mỗi tối, mỗi bạn làm hai bài rồi đổi chéo kiểm tra. Khen Dương khi tự làm được.
 
 ## Dễ nhầm
 - Nghĩ ngồi học nhiều giờ là tích cực. Ngồi ba giờ mà vừa học vừa xem điện thoại thì hiệu quả rất thấp.
@@ -93,3 +106,19 @@ C. Vì người tự giác được thầy cô cho làm đề dễ hơn
 D. Vì người học đối phó không bao giờ làm bài tập
 Đáp án: B
 Giải thích: Khi tự nghĩ và tự làm, em hiểu vì sao có kết quả đó nên nhớ lâu. Chép bài chỉ làm tay bận, đầu không phải suy nghĩ.
+
+5. Bạn thân hay chép bài của em. Cách nhắc nhở nào tế nhị nhất?
+A. Cho bạn chép tiếp để khỏi mất bạn
+B. Nói trước lớp: "Cậu lười lắm, ai cũng biết rồi"
+C. Mách cô và nói bạn rất lười
+D. Nói riêng, nói lo cho bạn và rủ cùng làm bài
+Đáp án: D
+Giải thích: Nói riêng, chân thành và đề nghị cách giúp thì bạn dễ nghe. Cho chép hay chê trước lớp đều không giúp bạn tự giác.
+
+6. Bạn em hay xin nghỉ học nhóm vì mệt. Em nên làm gì?
+A. Hỏi lí do, hẹn lịch khác phù hợp rồi cùng học
+B. Bỏ bạn ra khỏi nhóm
+C. Nhắc đi nhắc lại cho bạn khó chịu
+D. Học một mình và không nói gì với bạn
+Đáp án: A
+Giải thích: Hỏi lí do và điều chỉnh lịch giúp bạn tiếp tục học, thể hiện sự quan tâm.

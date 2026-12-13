@@ -29,6 +29,15 @@ Mỗi tháng em được bố mẹ cho một khoản tiền tiêu vặt. Nếu t
   + Không tiêu hoang, không đua đòi theo bạn bè.
 - Tiết kiệm không có nghĩa là keo kiệt. Tiết kiệm là chi tiêu hợp lí, không lãng phí, vẫn biết chia sẻ khi cần.
 
+**Tạo nguồn thu nhập phù hợp với lứa tuổi:**
+- Em là học sinh, trước hết lo học. Nguồn thu nhập của em là nhỏ, hợp pháp và an toàn.
+- Làm việc nhà vừa sức theo thoả thuận với bố mẹ: rửa xe, quét sân, bán hàng giúp gia đình, được thưởng.
+- Làm và bán đồ tự làm trong chợ phiên của trường: vòng tay, thiệp, bánh làm cùng người lớn.
+- Bán lại sách, đồ dùng còn tốt mà mình không dùng nữa.
+- Không làm việc nặng, nguy hiểm hay ảnh hưởng giờ học; không vay mượn, không tham gia cờ bạc, cá độ để "kiếm tiền".
+
+**Bảng kế hoạch thu - chi hằng tháng.** Ví dụ: thu 150 nghìn (tiền tiêu vặt) + 50 nghìn (làm việc nhà được thưởng) = 200 nghìn. Chi 120 nghìn (ăn sáng, đồ dùng), để dành 60 nghìn, giữ lại 20 nghìn dự phòng. Kiểm tra: $120 + 60 + 20 = 200$ nghìn, khớp.
+
 ## Ví dụ
 **Ví dụ 1.** Bạn Lan được mẹ cho 100 nghìn đồng tiêu trong một tuần. Lan muốn mua một quyển truyện giá 45 nghìn đồng và cần mua bút, vở hết 30 nghìn đồng.
 
@@ -36,6 +45,11 @@ Bước 1. Lan liệt kê các khoản cần chi: bút, vở (30 nghìn) là vi�
 Bước 2. Lan ưu tiên mua bút, vở trước, còn lại 70 nghìn đồng.
 Bước 3. Lan quyết định để dành 25 nghìn đồng tiết kiệm, chỉ dùng 45 nghìn đồng mua truyện.
 Bước 4. Lan ghi lại các khoản đã chi để cuối tuần kiểm tra, nhờ vậy vẫn còn tiền dự phòng.
+
+**Ví dụ 2.** Hà muốn mua đôi giày 240 nghìn đồng. Mỗi tháng Hà để dành 40 nghìn từ tiền tiêu vặt và kiếm thêm 20 nghìn nhờ phụ mẹ bán hàng cuối tuần. Bao lâu Hà đủ tiền?
+Bước 1. Mỗi tháng Hà để được: $40 + 20 = 60$ nghìn đồng.
+Bước 2. Số tháng cần: $240 : 60 = 4$ tháng.
+Bước 3. Kết luận: sau 4 tháng Hà đủ tiền, mà không ảnh hưởng việc học.
 
 ## Dễ nhầm
 - Nghĩ rằng quản lí tiền chỉ dành cho người lớn có thu nhập. Thực ra học sinh cũng cần quản lí khoản tiền nhỏ của mình.
@@ -79,3 +93,19 @@ C. Vì quản lí tiền giúp em tự lập, chủ động và có tiền dự 
 D. Vì quản lí tiền giúp em khỏi phải nghe lời bố mẹ.
 Đáp án: C
 Giải thích: Quản lí tiền giúp em cân đối chi tiêu, tự lập, chủ động và có tiền dự phòng. Các phương án còn lại không phải là lợi ích đúng của việc quản lí tiền.
+
+5. Cách tạo thu nhập nào phù hợp nhất với học sinh lớp 7?
+A. Nghỉ học đi làm thuê cả ngày
+B. Nhờ bạn cùng rủ chơi cá độ để kiếm tiền
+C. Vay tiền bạn rồi cho bạn khác vay lãi
+D. Làm việc nhà vừa sức theo thoả thuận với bố mẹ và được thưởng
+Đáp án: D
+Giải thích: Việc nhà vừa sức không ảnh hưởng học tập và an toàn. Nghỉ học, cá độ hay cho vay lãi đều không phù hợp hoặc vi phạm pháp luật.
+
+6. Bảng thu - chi tháng của An: thu 200 nghìn; chi 130 nghìn; để dành 50 nghìn. An còn lại bao nhiêu để dự phòng?
+A. 10 nghìn
+B. 20 nghìn
+C. 30 nghìn
+D. 70 nghìn
+Đáp án: B
+Giải thích: $200 - 130 - 50 = 20$ nghìn đồng dự phòng.

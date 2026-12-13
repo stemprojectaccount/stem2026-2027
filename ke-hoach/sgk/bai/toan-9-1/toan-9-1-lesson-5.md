@@ -21,10 +21,26 @@ Khi em so sánh chi phí mua một món quà với số tiền em đang có, em 
 - Tính chất cộng: Khi cộng cùng một số vào cả hai vế của bất đẳng thức, ta được bất đẳng thức mới cùng chiều.
 - Tính chất nhân: Khi nhân cả hai vế của bất đẳng thức với cùng một số dương, ta được bất đẳng thức mới cùng chiều. Khi nhân với số âm, bất đẳng thức đổi chiều.
 
+**Thứ tự trên tập hợp các số thực.** Hai số thực bất kì luôn so sánh được: hoặc $a < b$, hoặc $a = b$, hoặc $a > b$. Trên trục số nằm ngang, số nhỏ hơn nằm bên trái, số lớn hơn nằm bên phải. Mỗi điểm trên trục số biểu diễn đúng một số thực.
+
+**Cách so sánh các số thực.**
+- Đưa về cùng dạng số thập phân rồi so sánh từng hàng, ví dụ $\frac{3}{4} = 0,75$ nhỏ hơn $0,8$.
+- Với hai số dương, số nào có bình phương lớn hơn thì số đó lớn hơn. Ví dụ so sánh $\sqrt{7}$ với $2,5$: vì $2,5^2 = 6,25 < 7$ nên $\sqrt{7} > 2,5$.
+- Với hai số âm, số có giá trị tuyệt đối lớn hơn thì nhỏ hơn.
+- Có thể xét hiệu $a - b$: hiệu dương thì $a > b$, hiệu âm thì $a < b$.
+
 ## Ví dụ
 **Ví dụ 1.** Cho biết $a > b$. Hãy so sánh $2a - 3$ và $2b - 3$.
 Bước 1. Nhân cả hai vế của bất đẳng thức $a > b$ với số dương $2$, ta được $2a > 2b$.
 Bước 2. Cộng cả hai vế của bất đẳng thức mới với số $-3$, ta được $2a - 3 > 2b - 3$.
+
+**Ví dụ 2.** So sánh $-\sqrt{2}$ và $-1,5$.
+Bước 1. So sánh hai số dương $\sqrt{2}$ và $1,5$: vì $2 < 2,25 = 1,5^2$ nên $\sqrt{2} < 1,5$.
+Bước 2. Nhân hai vế với $-1$ thì đổi chiều: $-\sqrt{2} > -1,5$.
+
+**Ví dụ 3.** Sắp xếp theo thứ tự tăng dần và biểu diễn trên trục số các số $\sqrt{2}$, $\frac{1}{2}$, $-\sqrt{3}$, $0$.
+Bước 1. Ước lượng: $\sqrt{2} \approx 1,41$; $\frac{1}{2} = 0,5$; $-\sqrt{3} \approx -1,73$.
+Bước 2. Thứ tự tăng dần: $-\sqrt{3} < 0 < \frac{1}{2} < \sqrt{2}$. Trên trục số, các điểm lần lượt từ trái sang phải theo đúng thứ tự này.
 
 ## Dễ nhầm
 - Quên đổi chiều bất đẳng thức khi nhân hoặc chia cả hai vế với một số âm.
@@ -65,3 +81,19 @@ C. $4x > 12$
 D. $4x \le 12$
 Đáp án: C
 Giải thích: Nhân cả hai vế của $x > 3$ với số dương $4$, ta được $4x > 4 \cdot 3$, tức là $4x > 12$, bất đẳng thức giữ nguyên chiều.
+
+5. Khẳng định nào sau đây đúng?
+A. $\sqrt{5} < 2,3$
+B. $\sqrt{5} > 2,3$
+C. $\sqrt{5} = 2,3$
+D. $\sqrt{5} \ge 2,5$
+Đáp án: A
+Giải thích: Ta có $2,3^2 = 5,29 > 5$ nên $\sqrt{5} < 2,3$. Vì $2,5^2 = 6,25 > 5$ nên phương án D cũng sai.
+
+6. Sắp xếp các số $-\sqrt{2}$, $-\frac{3}{2}$, $1$ theo thứ tự tăng dần ta được
+A. $-\sqrt{2} < -\frac{3}{2} < 1$
+B. $-\frac{3}{2} < -\sqrt{2} < 1$
+C. $1 < -\sqrt{2} < -\frac{3}{2}$
+D. $-\frac{3}{2} < 1 < -\sqrt{2}$
+Đáp án: B
+Giải thích: $-\sqrt{2} \approx -1,41$ và $-\frac{3}{2} = -1,5$. Vì $-1,5 < -1,41 < 1$ nên thứ tự tăng dần là $-\frac{3}{2}, -\sqrt{2}, 1$.

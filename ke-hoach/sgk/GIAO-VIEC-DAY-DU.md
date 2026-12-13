@@ -7,3 +7,4 @@ Với mỗi bài:
 5. Phần trước "## Câu hỏi" nên dài 2.200–3.500 kí tự. Không kéo dài bằng câu rỗng.
 Đúng sự thật: không bịa số liệu, số điều luật, tên người, ngày tháng. Luật: chỉ nêu tên luật và nội dung chắc chắn, không ghi mức phạt cụ thể nếu không chắc. Địa lí Việt Nam theo 34 tỉnh, thành (từ 1/7/2025). Không chép sách giáo khoa hay tác phẩm văn học. Công thức trong $…$, số dấu $ chẵn. Tiếng Việt đơn giản cho học sinh THCS.
 Không sửa file khác, không tra mạng, không gọi trợ lý. Xong mỗi bài mới sang bài sau. Trả lời một dòng: số bài đã xong, mã bài chưa xong hoặc không chắc.
+Lưu ý Địa 9: sau sắp xếp tỉnh, các tỉnh mới Gia Lai, Đắk Lắk, Lâm Đồng có cả phần cao nguyên lẫn phần giáp biển; vì vậy phải nói rõ "vùng cao nguyên phía tây" và "dải ven biển phía đông", không coi cao nguyên là vùng ven biển và cũng không nói các tỉnh mới này không giáp biển. Số liệu theo tỉnh cũ phải ghi rõ là trước sắp xếp.

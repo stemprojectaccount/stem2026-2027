@@ -1,0 +1,61 @@
+### toan-8-1-item-035
+ke-hoach/sgk/bai/toan-8-1/toan-8-1-item-035.md
+- [THIEU] HĐ tài chính: lập kế hoạch chi tiêu của bản thân → Thêm hoạt động lập bảng thu chi cá nhân, tỉ lệ phần trăm từng khoản, kế hoạch tiết kiệm
+- [MONG] HĐ tài chính: bài toán đầu tư cá nhân (vốn đầu tư để đạt lãi suất mong đợi) → Có công thức lãi kép; thêm bài tìm vốn P hoặc lãi suất r để đạt số tiền mục tiêu
+- [THIEU] HĐ tài chính: hiểu bản sao kê ngân hàng; chọn hình thức thanh toán → Thêm hoạt động đọc bản sao kê mẫu, xác định giao dịch, so sánh tiền mặt, thẻ, chuyển khoản
+- [MỎNG] bài mới có 1143 kí tự
+
+### toan-8-1-item-037
+ke-hoach/sgk/bai/toan-8-1/toan-8-1-item-037.md
+- [THIEU] Dùng phần mềm vẽ hình và thiết kế đồ hoạ liên quan hình đồng dạng → Thêm hướng dẫn GeoGebra: công cụ Vị tự, dựng tam giác đồng dạng, đo tỉ số
+- [MỎNG] bài mới có 1327 kí tự
+
+### toan-8-1-item-038
+ke-hoach/sgk/bai/toan-8-1/toan-8-1-item-038.md
+- [MONG] Nhận biết liên hệ thống kê với môn học lớp 8 và thực tiễn → Có khí hậu (Địa lí); thêm ví dụ KHTN 8, Lịch sử, giá cả, y tế
+- [MỎNG] bài mới có 1529 kí tự
+
+### toan-8-1-lesson-1
+ke-hoach/sgk/bai/toan-8-1/toan-8-1-lesson-1.md
+- [MỎNG] bài mới có 1652 kí tự
+
+### toan-8-1-lesson-2
+ke-hoach/sgk/bai/toan-8-1/toan-8-1-lesson-2.md
+- [MỎNG] bài mới có 1640 kí tự
+
+### toan-8-1-lesson-3
+ke-hoach/sgk/bai/toan-8-1/toan-8-1-lesson-3.md
+- [MỎNG] bài mới có 1553 kí tự
+
+### toan-8-1-lesson-4
+ke-hoach/sgk/bai/toan-8-1/toan-8-1-lesson-4.md
+- [MỎNG] bài mới có 1523 kí tự
+
+### toan-8-1-lesson-5
+ke-hoach/sgk/bai/toan-8-1/toan-8-1-lesson-5.md
+- [MỎNG] bài mới có 1673 kí tự
+
+### toan-8-1-lesson-6
+ke-hoach/sgk/bai/toan-8-1/toan-8-1-lesson-6.md
+- [MỎNG] bài mới có 1583 kí tự
+
+### toan-8-1-lesson-7
+ke-hoach/sgk/bai/toan-8-1/toan-8-1-lesson-7.md
+- [MỎNG] bài mới có 1479 kí tự
+
+### toan-8-1-lesson-8
+ke-hoach/sgk/bai/toan-8-1/toan-8-1-lesson-8.md
+- [MỎNG] bài mới có 1509 kí tự
+
+### toan-8-1-lesson-9
+ke-hoach/sgk/bai/toan-8-1/toan-8-1-lesson-9.md
+- [MỎNG] bài mới có 1701 kí tự
+
+### toan-8-1-lesson-11
+ke-hoach/sgk/bai/toan-8-1/toan-8-1-lesson-11.md
+- [MONG] Giải thích tính chất góc kề một đáy, cạnh bên, đường chéo của hình thang cân → Chỉ nêu tính chất; thêm chứng minh cạnh bên và đường chéo bằng nhau bằng tam giác bằng nhau
+
+### toan-8-1-lesson-14
+ke-hoach/sgk/bai/toan-8-1/toan-8-1-lesson-14.md
+- [MONG] Giải thích tính chất đường chéo của hình thoi → Chỉ nêu đường chéo vuông góc và phân giác; thêm giải thích bằng tam giác cân hoặc bằng nhau
+- [MONG] Nhận biết dấu hiệu hình chữ nhật là hình vuông (hai đường chéo vuông góc) → Thêm dấu hiệu chữ nhật có hai cạnh kề bằng nhau hoặc hai đường chéo vuông góc và ví dụ chứng minh

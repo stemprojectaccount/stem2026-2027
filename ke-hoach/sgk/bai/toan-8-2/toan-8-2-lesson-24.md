@@ -19,11 +19,22 @@ Khi em giúp mẹ tính diện tích mảnh vườn hình chữ nhật có kích
 - Phép nhân hai phân thức: Muốn nhân hai phân thức, em nhân các tử thức với nhau và nhân các mẫu thức với nhau. Công thức là $\frac{A}{B} \cdot \frac{C}{D} = \frac{A \cdot C}{B \cdot D}$.
 - Phép chia hai phân thức: Muốn chia một phân thức cho một phân thức khác khác không, em nhân phân thức bị chia với phân thức nghịch đảo của phân thức chia. Công thức là $\frac{A}{B} : \frac{C}{D} = \frac{A}{B} \cdot \frac{D}{C} = \frac{A \cdot D}{B \cdot C}$.
 - Chú ý rút gọn phân thức kết quả nếu có thể để biểu thức gọn gàng hơn.
+**Điều kiện của phép chia.** Chia cho phân thức $\frac CD$ chỉ thực hiện được khi $\frac CD\ne0$, tức $C\ne0$. Ngoài điều kiện xác định của từng phân thức, còn cần $C\ne0$.
+
+**Mẹo làm bài.** Phân tích tử và mẫu của từng phân thức thành nhân tử trước khi nhân. Khi đó có thể rút gọn chéo giữa tử của phân thức này và mẫu của phân thức kia, giúp phép tính ngắn hơn.
+
+**Tính chất.** Phép nhân phân thức có tính giao hoán, kết hợp và phân phối đối với phép cộng. Hai phân thức nghịch đảo của nhau khi tích bằng 1, ví dụ $\frac AB$ và $\frac BA$ với $A,B\ne0$.
 
 ## Ví dụ
 **Ví dụ 1.** Thực hiện phép tính nhân hai phân thức sau: $\frac{2x}{y^2} \cdot \frac{3y}{4x^2}$.
 Bước 1. Nhân tử với tử và mẫu với mẫu ta được $\frac{2x \cdot 3y}{y^2 \cdot 4x^2} = \frac{6xy}{4x^2y^2}$.
 Bước 2. Rút gọn phân thức vừa nhận được cho nhân tử chung là $2xy$, kết quả là $\frac{3}{2xy}$.
+**Ví dụ 2.** Tính $\dfrac{x^2-4}{x+3}\cdot\dfrac{x+3}{x-2}$ với $x\ne-3$, $x\ne2$.
+- Phân tích $x^2-4=(x-2)(x+2)$. Viết tích: $\dfrac{(x-2)(x+2)(x+3)}{(x+3)(x-2)}$.
+- Rút gọn $x-2$ và $x+3$, kết quả là $x+2$.
+**Ví dụ 3.** Tính $\dfrac{2x}{x^2-1}:\dfrac{4x^2}{x+1}$ với $x\ne0$, $x\ne\pm1$.
+- Nhân với nghịch đảo: $\dfrac{2x}{(x-1)(x+1)}\cdot\dfrac{x+1}{4x^2}$.
+- Rút gọn $x+1$ và $2x$: $\dfrac1{2x(x-1)}$.
 
 ## Dễ nhầm
 - Quên không tìm phân thức nghịch đảo khi thực hiện phép chia.
@@ -65,3 +76,17 @@ C. $\frac{x+2}{2}$
 D. $\frac{x-2}{x+2}$
 Đáp án: A
 Giải thích: Ta nhân phân thức thứ nhất với nghịch đảo của phân thức thứ hai và đặt nhân tử chung: $\frac{x+2}{x-2} \cdot \frac{2(x-2)}{(x+2)^2} = \frac{2(x+2)(x-2)}{(x-2)(x+2)^2}$. Rút gọn cho $(x-2)(x+2)$, ta được $\frac{2}{x+2}$.
+5. Với $x\ne-3$, $x\ne2$, tích $\dfrac{x^2-4}{x+3}\cdot\dfrac{x+3}{x-2}$ bằng gì?
+A. $x-2$
+B. $x+2$
+C. $\dfrac{x+2}{x+3}$
+D. $(x+2)(x+3)$
+Đáp án: B
+Giải thích: $x^2-4=(x-2)(x+2)$, rút gọn $x-2$ và $x+3$ còn $x+2$.
+6. Với $x\ne0$, $x\ne-1$, $\dfrac{x^2}{x+1}:\dfrac x{x+1}$ bằng gì?
+A. $x^2$
+B. $\dfrac1x$
+C. $\dfrac{x^3}{(x+1)^2}$
+D. $x$
+Đáp án: D
+Giải thích: $\dfrac{x^2}{x+1}\cdot\dfrac{x+1}x=x$.

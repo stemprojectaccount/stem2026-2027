@@ -31,11 +31,20 @@ Em muốn vẽ biểu đồ cho điểm số của các bạn trong lớp một 
 - Chọn dạng biểu đồ cột (Column) hoặc biểu đồ hình quạt tròn (Pie) phù hợp với yêu cầu.
 - Đặt tên cho biểu đồ và chỉnh sửa màu sắc, nhãn tên để người xem dễ dàng đọc hiểu.
 
+**Lập bảng tần số bằng Excel.** Nhập dữ liệu thô vào một cột (ví dụ ô A1 đến A10). Ở bảng tần số, dùng hàm COUNTIF(vùng dữ liệu; giá trị) để đếm số lần xuất hiện của từng giá trị, ví dụ COUNTIF(A1:A10; 7). Hàm SUM cộng tổng các tần số.
+
+**Tần số tương đối.** Bằng tần số của từng giá trị chia cho tổng số dữ liệu. Trong Excel, nhập công thức chia ô tần số cho ô tổng, rồi định dạng ô theo kiểu phần trăm. Biểu đồ cột dùng để so sánh các tần số, biểu đồ quạt tròn dùng để thể hiện tỉ lệ phần trăm của từng phần.
+
 ## Ví dụ
 **Ví dụ 1.** Em hãy vẽ biểu đồ cột thể hiện bảng tần số số lượng học sinh đạt điểm giỏi của các tổ.
 Bước 1. Nhập bảng tần số gồm hai hàng là điểm số và số lượng học sinh vào trang tính Excel.
 Bước 2. Bôi đen toàn bộ bảng số liệu vừa nhập bằng chuột máy tính.
 Bước 3. Nhấp vào thẻ Insert trên thanh công cụ, chọn mục Insert Column Chart và chọn kiểu biểu đồ cột mong muốn.
+
+**Ví dụ 2.** Điểm kiểm tra của $10$ bạn là $7; 8; 8; 9; 7; 10; 8; 9; 7; 8$.
+Bước 1. Đếm tần số: điểm $7$ có $3$ lần, điểm $8$ có $4$ lần, điểm $9$ có $2$ lần, điểm $10$ có $1$ lần. Tổng là $3 + 4 + 2 + 1 = 10$.
+Bước 2. Tần số tương đối: $\frac{3}{10} = 30\%$, $\frac{4}{10} = 40\%$, $\frac{2}{10} = 20\%$, $\frac{1}{10} = 10\%$. Tổng bằng $100\%$.
+Bước 3. Bôi đen cột giá trị và cột tần số, vào thẻ Insert chọn biểu đồ cột; bôi đen cột giá trị và cột tần số tương đối, chọn biểu đồ quạt tròn.
 
 ## Dễ nhầm
 - Quên bôi đen toàn bộ bảng số liệu trước khi bấm chọn vẽ biểu đồ trong phần mềm.
@@ -77,3 +86,19 @@ C. Giá trị trung bình cộng của tất cả các số liệu có trong b�
 D. Khoảng cách giữa giá trị lớn nhất và giá trị nhỏ nhất của dãy số liệu thống kê.
 Đáp án: A
 Giải thích: Biểu đồ hình quạt tròn chia một hình tròn thành các phần tương ứng với tỉ lệ phần trăm hoặc tần số tương đối, rất thích hợp để biểu diễn cơ cấu tỉ lệ.
+
+5. Trong Excel, hàm nào dùng để đếm số ô trong một vùng có giá trị bằng một số cho trước?
+A. SUM
+B. AVERAGE
+C. MAX
+D. COUNTIF
+Đáp án: D
+Giải thích: Hàm COUNTIF đếm số ô thoả điều kiện, ví dụ COUNTIF(A1:A10; 8) cho số lần điểm $8$ xuất hiện. SUM là hàm tính tổng, AVERAGE tính trung bình, MAX tìm giá trị lớn nhất.
+
+6. Một bảng tần số có điểm $8$ xuất hiện $4$ lần trong tổng số $10$ bạn. Tần số tương đối của điểm $8$ là
+A. $4\%$
+B. $25\%$
+C. $40\%$
+D. $80\%$
+Đáp án: C
+Giải thích: Tần số tương đối bằng $\frac{4}{10} = 0,4 = 40\%$.

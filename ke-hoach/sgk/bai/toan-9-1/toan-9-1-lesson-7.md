@@ -27,11 +27,26 @@ Khi em giải bài toán tìm cạnh hình vuông từ diện tích cho trước
 - Căn thức bậc hai có dạng $\sqrt{A}$, trong đó $A$ là một biểu thức đại số.
 - Biểu thức $\sqrt{A}$ có nghĩa khi và chỉ khi biểu thức $A$ nhận giá trị không âm, tức là $A \ge 0$.
 
+**Tính căn bằng máy tính cầm tay (Casio).**
+- Căn bậc hai: bấm phím $\sqrt{\ }$, nhập số (ví dụ $\frac{9}{16}$ nhập bằng phím phân số), đóng ngoặc nếu cần rồi bấm =.
+- Căn bậc ba: bấm phím $\sqrt[3]{\ }$ (ký hiệu in phía trên phím, bấm SHIFT trước), nhập số rồi bấm =. Căn bậc ba nhận cả số âm.
+- Nhấn phím S$\Leftrightarrow$D để đổi qua lại giữa dạng phân số (hoặc dạng căn) và dạng số thập phân.
+
+**Đọc kết quả.** Nếu số là chính phương hữu tỉ thì máy cho kết quả đúng, ví dụ $\sqrt{\frac{9}{16}} = \frac{3}{4}$. Nếu không, máy chỉ cho giá trị gần đúng (số thập phân vô hạn không tuần hoàn), em làm tròn theo yêu cầu: làm tròn đến hàng phần trăm là giữ hai chữ số sau dấu phẩy, nhìn chữ số tiếp theo, từ $5$ trở lên thì cộng thêm $1$.
+
 ## Ví dụ
 **Ví dụ 1.** Tìm điều kiện xác định của căn thức bậc hai $\sqrt{2x - 6}$.
 Bước 1. Xác định biểu thức lấy căn là $2x - 6$.
 Bước 2. Cho biểu thức lấy căn lớn hơn hoặc bằng $0$, ta có $2x - 6 \ge 0$.
 Bước 3. Giải bất phương trình để tìm $x$, ta được $x \ge 3$.
+
+**Ví dụ 2.** Tính $\sqrt{\frac{9}{16}}$ và $\sqrt[3]{-\frac{27}{64}}$.
+Bước 1. $\sqrt{\frac{9}{16}} = \frac{3}{4}$ vì $\left(\frac{3}{4}\right)^2 = \frac{9}{16}$.
+Bước 2. $\sqrt[3]{-\frac{27}{64}} = -\frac{3}{4}$ vì $\left(-\frac{3}{4}\right)^3 = -\frac{27}{64}$. Máy tính cho cùng kết quả $0,75$ và $-0,75$.
+
+**Ví dụ 3.** Tính $\sqrt{2}$ và $\sqrt[3]{5}$, làm tròn đến hàng phần trăm.
+Bước 1. Bấm $\sqrt{\ }$ $2$ = được $1,414213\ldots$ Chữ số thứ ba sau dấu phẩy là $4$ nên làm tròn xuống: $\sqrt{2} \approx 1,41$.
+Bước 2. Bấm $\sqrt[3]{\ }$ $5$ = được $1,70997\ldots$ Chữ số thứ ba là $9$ nên làm tròn lên: $\sqrt[3]{5} \approx 1,71$.
 
 ## Dễ nhầm
 - Nhầm lẫn giữa căn bậc hai số học và hai căn bậc hai đối nhau của một số dương.
@@ -73,3 +88,19 @@ C. Số $-25$ có căn bậc hai là $-5$.
 D. Số $-25$ không có căn bậc hai.
 Đáp án: D
 Giải thích: Theo định nghĩa, các số âm không có căn bậc hai trong tập hợp số thực. Vì $-25$ là số âm nên nó không có căn bậc hai.
+
+5. Giá trị của $\sqrt{3}$ làm tròn đến hàng phần trăm là
+A. $1,72$
+B. $1,73$
+C. $1,74$
+D. $1,70$
+Đáp án: B
+Giải thích: $\sqrt{3} = 1,7320\ldots$ Chữ số thứ ba sau dấu phẩy là $2$ nên làm tròn xuống được $1,73$.
+
+6. Giá trị của $\sqrt[3]{-\frac{8}{125}}$ là
+A. $\frac{2}{5}$
+B. $\frac{4}{25}$
+C. $-\frac{4}{25}$
+D. $-\frac{2}{5}$
+Đáp án: D
+Giải thích: Vì $\left(-\frac{2}{5}\right)^3 = -\frac{8}{125}$ nên căn bậc ba của $-\frac{8}{125}$ là $-\frac{2}{5}$.

@@ -23,11 +23,24 @@ Em hãy tưởng tượng khi chia một đa thức cho một đa thức khác m
 - Số thực $a$ cũng là một phân thức đại số.
 - Điều kiện xác định của phân thức là điều kiện của biến để mẫu thức khác $0$.
 - Giá trị của phân thức tại một giá trị của biến là kết quả tính toán sau khi thay giá trị đó vào phân thức, với điều kiện giá trị đó phải thỏa mãn điều kiện xác định.
+**Hai phân thức bằng nhau.** Hai phân thức $\frac AB$ và $\frac CD$ gọi là bằng nhau nếu $A\cdot D=B\cdot C$, và viết $\frac AB=\frac CD$. Quy tắc này giống như với phân số: $\frac12=\frac24$ vì $1\cdot4=2\cdot2$.
+
+**Điều kiện xác định khi mẫu là đa thức bậc hai.** Cho mẫu khác 0, rồi phân tích mẫu thành nhân tử. Một tích khác 0 khi mọi thừa số đều khác 0.
+- Mẫu $x^2-4=(x-2)(x+2)$ khác 0 khi $x\ne2$ và $x\ne-2$.
+- Mẫu $x^2-5x+6=(x-2)(x-3)$ khác 0 khi $x\ne2$ và $x\ne3$.
+
+**Các bước tính giá trị phân thức.** Tìm điều kiện xác định, kiểm tra giá trị cho trước có thoả mãn không, rồi thay vào. Nếu không thoả mãn thì không có giá trị.
 
 ## Ví dụ
 **Ví dụ 1.** Cho biểu thức $\frac{2x}{x - 3}$. Tìm điều kiện xác định và tính giá trị của phân thức khi $x = 5$.
 Bước 1. Tìm điều kiện xác định bằng cách cho mẫu thức khác không, ta có $x - 3 \neq 0$, suy ra $x \neq 3$.
 Bước 2. Thay $x = 5$ vào phân thức vì thỏa mãn điều kiện, ta có $\frac{2 \cdot 5}{5 - 3} = \frac{10}{2} = 5$.
+**Ví dụ 2.** Tìm điều kiện xác định của $\dfrac{3}{x^2-5x+6}$ và tính giá trị tại $x=1$.
+- Phân tích $x^2-5x+6=(x-2)(x-3)$. Điều kiện: $x\ne2$ và $x\ne3$.
+- $x=1$ thoả mãn điều kiện. Giá trị là $\dfrac{3}{1-5+6}=\dfrac32$.
+**Ví dụ 3.** Chứng tỏ $\dfrac2x=\dfrac{2x+2}{x^2+x}$ với $x\ne0$ và $x\ne-1$.
+- Tính hai tích chéo: $2\cdot(x^2+x)=2x^2+2x$ và $x\cdot(2x+2)=2x^2+2x$.
+- Hai tích bằng nhau nên hai phân thức bằng nhau.
 
 ## Dễ nhầm
 - Quên không đặt điều kiện cho mẫu thức khác không trước khi tính toán.
@@ -69,3 +82,17 @@ C. $B$ phải là đa thức khác không
 D. $B$ phải lớn hơn hoặc bằng không
 Đáp án: C
 Giải thích: Theo định nghĩa phân thức đại số, mẫu thức $B$ phải là một đa thức và $B$ phải khác đa thức không để biểu thức có nghĩa.
+5. Điều kiện xác định của phân thức $\dfrac1{x^2-9}$ là gì?
+A. $x\ne3$
+B. $x\ne-3$
+C. $x\ne9$
+D. $x\ne3$ và $x\ne-3$
+Đáp án: D
+Giải thích: $x^2-9=(x-3)(x+3)\ne0$ khi $x\ne3$ và $x\ne-3$.
+6. Cặp phân thức nào sau đây bằng nhau (với các giá trị biến làm mẫu khác 0)?
+A. $\dfrac2x$ và $\dfrac{2x+2}{x^2+x}$
+B. $\dfrac xy$ và $\dfrac yx$
+C. $\dfrac x3$ và $\dfrac{x+1}3$
+D. $\dfrac1x$ và $\dfrac1{x+1}$
+Đáp án: A
+Giải thích: $2(x^2+x)=x(2x+2)$, còn ba cặp còn lại có hai tích chéo khác nhau.

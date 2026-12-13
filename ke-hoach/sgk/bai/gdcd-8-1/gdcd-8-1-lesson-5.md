@@ -43,6 +43,12 @@ Những quy định này có trong Luật Bảo vệ môi trường, Luật Lâm
 - Trồng cây, không mua sản phẩm từ động vật hoang dã.
 - Báo người lớn, chính quyền khi thấy hành vi gây ô nhiễm.
 
+**Phê phán, đấu tranh với hành vi gây ô nhiễm, phá hoại tài nguyên:**
+- Phê phán đúng mực: nói với người làm sai, nêu hậu quả và việc nên làm. Ví dụ: "Bác đừng xả rác xuống kênh, nước bẩn sẽ làm cá chết và sinh muỗi."
+- Góp ý bạn bè, người thân: nhắc nhở nhẹ nhàng, làm gương trước.
+- Tố giác khi nghiêm trọng: chặt phá rừng, săn bắt động vật hoang dã, xả thải lớn. Em ghi nhớ thời gian, địa điểm, nhờ bố mẹ hoặc thầy cô báo uỷ ban nhân dân xã, phường, công an hoặc cơ quan quản lí môi trường; có thể báo tin qua đường dây nóng.
+- Không tự đối đầu khi nguy hiểm, không quay phim đăng mạng nếu có thể bị đe doạ.
+
 ## Ví dụ
 **Ví dụ 1.** Sau buổi liên hoan, lớp em có vỏ lon, vỏ chuối, hộp xốp dính dầu. Phân loại thế nào?
 Bước 1. Vỏ lon, chai nhựa: tráng qua, để vào rác tái chế.
@@ -53,6 +59,11 @@ Bước 3. Hộp xốp dính dầu, khăn giấy bẩn: là rác còn lại.
 Bước 1. Giữ an toàn: không lại gần, không đối đầu.
 Bước 2. Ghi nhớ thời gian, địa điểm, đặc điểm xe rồi kể với bố mẹ.
 Bước 3. Cùng bố mẹ báo công an hoặc uỷ ban nhân dân xã, phường.
+
+**Ví dụ 3.** Em thấy nhóm người mang lưới và điện kích cá ở suối gần nhà. Em làm gì?
+Bước 1. Nhận ra: kích điện bắt cá là hành vi bị cấm, giết cá hàng loạt, nguy hiểm cho người.
+Bước 2. Giữ khoảng cách, ghi nhớ thời gian, địa điểm, số người; không nói chuyện hay đe doạ họ.
+Bước 3. Kể với bố mẹ, cùng báo công an xã hoặc cán bộ môi trường, nhờ họ đến xử lí.
 
 ## Dễ nhầm
 - Nghĩ bảo vệ môi trường là việc của nhà máy hay nhà nước. Học sinh cũng có trách nhiệm và làm được nhiều việc.
@@ -95,3 +106,19 @@ C. Mang bình nước riêng và phân loại rác mỗi ngày
 D. Mua thêm thùng rác nhưng vẫn để lẫn mọi loại rác
 Đáp án: C
 Giải thích: Giảm dùng đồ nhựa và phân loại đều đặn làm rác ít đi thật sự. Đốt nhựa sinh khói độc.
+
+5. Em thấy bạn vứt vỏ chai nhựa xuống hồ. Cách phê phán nào phù hợp nhất?
+A. Quay clip rồi đăng lên mạng chế giễu
+B. Nhắc nhẹ nhàng: "Cậu nhặt lên bỏ vào thùng rác nhé, hồ sẽ sạch hơn"
+C. Làm ngơ vì chuyện nhỏ
+D. Ném lại chai vào bạn để bạn nhớ
+Đáp án: B
+Giải thích: Nhắc nhẹ, nêu việc cần làm giúp bạn sửa. Chế giễu, ném lại đều không đúng mực.
+
+6. Em phát hiện người lạ chặt gỗ lớn trong rừng phòng hộ vào ban đêm. Em nên làm gì?
+A. Chạy tới ngăn họ một mình
+B. Ghi nhớ địa điểm, thời gian, nhờ người lớn báo chính quyền hoặc công an
+C. Im lặng vì không liên quan đến mình
+D. Quay lại lấy một khúc gỗ mang về
+Đáp án: B
+Giải thích: Báo cho cơ quan có trách nhiệm là cách an toàn và đúng pháp luật. Một mình ngăn cản dễ gặp nguy hiểm.

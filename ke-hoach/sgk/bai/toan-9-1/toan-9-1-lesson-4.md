@@ -19,12 +19,31 @@ videos:
 ## Kiến thức cần nhớ
 Em thấy bài toán thực tế đôi khi cho ra phương trình phức tạp, nhưng ta có thể biến đổi chúng về dạng quen thuộc. Phương trình quy về phương trình bậc nhất một ẩn là phương trình mà sau khi rút gọn hoặc khử mẫu, nó trở thành phương trình bậc nhất $ax + b = 0$. Các bước giải cơ bản gồm: tìm điều kiện xác định nếu có ẩn ở mẫu, quy đồng khử mẫu hoặc phân tích đa thức thành nhân tử để đưa về dạng phương trình tích, giải phương trình nhận được, và cuối cùng là đối chiếu điều kiện để kết luận nghiệm.
 
+**Phương trình tích.** Phương trình có dạng $A(x) \cdot B(x) = 0$, đặc biệt $(a_1x + b_1)(a_2x + b_2) = 0$. Một tích bằng $0$ khi và chỉ khi có ít nhất một thừa số bằng $0$. Vì vậy:
+- $A(x) \cdot B(x) = 0$ khi $A(x) = 0$ hoặc $B(x) = 0$.
+- Em giải từng phương trình bậc nhất $A(x) = 0$ và $B(x) = 0$, rồi gộp các nghiệm lại.
+
+**Phân tích thành nhân tử.** Nếu phương trình chưa có dạng tích, em chuyển hết các hạng tử về một vế (vế kia bằng $0$), rồi đặt nhân tử chung hoặc dùng hằng đẳng thức để biến vế trái thành tích. Sau đó giải như phương trình tích.
+
 ## Ví dụ
 **Ví dụ 1.** Giải phương trình $\frac{x}{x-2} = 3 + \frac{2}{x-2}$.
 Bước 1. Điều kiện xác định của phương trình là $x \neq 2$.
 Bước 2. Quy đồng mẫu thức hai vế rồi khử mẫu, ta được phương trình $x = 3(x-2) + 2$.
 Bước 3. Giải phương trình bậc nhất thu gọn thành $x = 3x - 6 + 2$, suy ra $-2x = -4$ nên $x = 2$.
 Bước 4. Đối chiếu điều kiện $x \neq 2$, ta thấy nghiệm này không thỏa mãn. Vậy phương trình vô nghiệm.
+
+**Ví dụ 2.** Giải phương trình $(2x - 3)(x + 5) = 0$.
+Bước 1. Một tích bằng $0$ nên $2x - 3 = 0$ hoặc $x + 5 = 0$.
+Bước 2. Từ $2x - 3 = 0$ ta có $x = \frac{3}{2}$. Từ $x + 5 = 0$ ta có $x = -5$.
+Bước 3. Tập nghiệm là $\left\{\frac{3}{2}; -5\right\}$.
+
+**Ví dụ 3.** Giải phương trình $x^2 - 5x = 0$.
+Bước 1. Đặt nhân tử chung: $x(x - 5) = 0$.
+Bước 2. Suy ra $x = 0$ hoặc $x - 5 = 0$, tức $x = 5$. Tập nghiệm là $\{0; 5\}$.
+
+**Ví dụ 4.** Giải phương trình $(x - 1)(x + 2) - (x - 1)(2x - 3) = 0$.
+Bước 1. Đặt nhân tử chung $(x - 1)$: $(x - 1)[(x + 2) - (2x - 3)] = 0$, tức $(x - 1)(5 - x) = 0$.
+Bước 2. Suy ra $x = 1$ hoặc $x = 5$. Thử lại với $x = 5$: $4 \cdot 7 - 4 \cdot 7 = 0$, đúng.
 
 ## Dễ nhầm
 - Quên đặt điều kiện xác định khi phương trình có chứa ẩn ở mẫu số.
@@ -66,3 +85,19 @@ C. Đổi dấu giá trị đó thành số đối.
 D. Thay đổi mẫu số của phương trình ban đầu.
 Đáp án: B
 Giải thích: Điều kiện xác định là bắt buộc đối với phương trình chứa ẩn ở mẫu. Giá trị nào làm mẫu bằng không thì không có nghĩa trong phương trình ban đầu, do đó phải loại bỏ giá trị ấy dù nó thỏa mãn phương trình sau khi khử mẫu.
+
+5. Tập nghiệm của phương trình $(3x - 6)(x + 4) = 0$ là
+A. $\{2; -4\}$
+B. $\{-2; 4\}$
+C. $\{2; 4\}$
+D. $\{-2; -4\}$
+Đáp án: A
+Giải thích: $3x - 6 = 0$ cho $x = 2$ và $x + 4 = 0$ cho $x = -4$. Vậy tập nghiệm là $\{2; -4\}$.
+
+6. Phương trình $x^2 - 7x = 0$ có tập nghiệm là
+A. $\{7\}$
+B. $\{0; -7\}$
+C. $\{0; 7\}$
+D. $\{0\}$
+Đáp án: C
+Giải thích: Đặt nhân tử chung được $x(x - 7) = 0$, suy ra $x = 0$ hoặc $x = 7$.

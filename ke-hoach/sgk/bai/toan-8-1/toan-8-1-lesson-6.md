@@ -30,6 +30,13 @@ Với hai biểu thức $A,B$, ta có ba công thức.
 Để nhớ nguồn gốc của $2AB$, hãy nhân $(A+B)(A+B)$. Hai tích $AB$ và $BA$ cộng lại thành $2AB$. Trong tích $(A-B)(A+B)$, hai tích chéo lại là $AB$ và $-AB$ nên triệt tiêu.
 
 Nếu $A,B$ là độ dài dương và $A>B$, hình minh họa cho thấy diện tích còn lại sau khi cắt đi hình vuông nhỏ bằng diện tích hình chữ nhật có hai cạnh $A-B$ và $A+B$.
+**Vì sao công thức đúng (cách nhìn bằng diện tích).** Hình vuông cạnh $A+B$ chia được thành bốn phần: hình vuông cạnh $A$, hình vuông cạnh $B$ và hai hình chữ nhật $A\times B$. Diện tích toàn bộ là $A^2+B^2+2AB$, chính là $(A+B)^2$.
+
+**Dùng công thức theo chiều ngược.** Nếu thấy dạng $A^2+2AB+B^2$ hoặc $A^2-2AB+B^2$, ta viết lại thành bình phương. Ví dụ $x^2+6x+9=x^2+2\cdot x\cdot3+3^2=(x+3)^2$. Hạng tử giữa phải đúng bằng hai lần tích của hai căn.
+
+**Hai điều cần nhớ.**
+- $(A-B)^2=(B-A)^2$ vì hai biểu thức trong ngoặc là số đối nhau.
+- $(A+B)^2$ khác $A^2+B^2$: luôn có thêm hạng tử $2AB$.
 
 ## Ví dụ
 **Ví dụ 1.** Khai triển $(3x-2y)^2$.
@@ -41,6 +48,9 @@ Nếu $A,B$ là độ dài dương và $A>B$, hình minh họa cho thấy diện
 
 - Hai số cách 100 cùng 3 đơn vị. Viết tích thành $(100-3)(100+3)$.
 - Dùng hiệu hai bình phương, được $100^2-3^2=10000-9=9991$.
+**Ví dụ 3.** Rút gọn $(x+3)^2-(x-3)^2$ rồi tính nhẩm $51^2$.
+- Khai triển: $(x^2+6x+9)-(x^2-6x+9)$. Bỏ ngoặc ta có $x^2+6x+9-x^2+6x-9=12x$.
+- Tính nhẩm: $51^2=(50+1)^2=50^2+2\cdot50\cdot1+1^2=2500+100+1=2601$.
 
 ## Dễ nhầm
 - $(A-B)^2$ có hạng tử cuối là $+B^2$ vì $(-B)^2=B^2$.
@@ -83,4 +93,17 @@ C. $-8$
 D. $-4$
 Đáp án: C
 Giải thích: Hạng tử giữa là $-2x\cdot4y=-8xy$.
-
+5. $x^2-10x+25$ bằng biểu thức nào?
+A. $(x+5)^2$
+B. $(x-25)^2$
+C. $(x-5)(x+5)$
+D. $(x-5)^2$
+Đáp án: D
+Giải thích: $10x=2\cdot x\cdot5$ và $25=5^2$ nên đây là bình phương của hiệu $x-5$.
+6. $(x+3)^2-(x-3)^2$ bằng gì?
+A. $12x$
+B. $18$
+C. $2x^2+18$
+D. $0$
+Đáp án: A
+Giải thích: $x^2+6x+9-x^2+6x-9=12x$.

@@ -21,11 +21,29 @@ Khi em giải bài toán về phân thức, việc nắm rõ các tính chất c
 
 - Tính chất 1: $\frac{A}{B} = \frac{A \cdot M}{B \cdot M}$ với $M$ là một đa thức khác không.
 - Tính chất 2: $\frac{A}{B} = \frac{A : N}{B : N}$ với $N$ là nhân tử chung của $A$ và $B$.
+**Đổi dấu tử và mẫu.** Nhân cả tử và mẫu với $-1$ ta có $\frac AB=\frac{-A}{-B}$. Đổi dấu một nhân tử trong ngoặc như $3-x=-(x-3)$ giúp tìm nhân tử chung.
+
+**Các bước rút gọn.**
+- Phân tích tử và mẫu thành nhân tử.
+- Tìm nhân tử chung, nhớ đổi dấu nếu cần.
+- Chia cả tử và mẫu cho nhân tử chung. Giữ điều kiện xác định của phân thức ban đầu.
+
+**Quy đồng mẫu thức.** Là biến đổi nhiều phân thức thành các phân thức bằng chúng và có cùng mẫu. Phân tích mẫu thành nhân tử, tìm mẫu thức chung, rồi nhân tử và mẫu của từng phân thức với nhân tử phụ tương ứng.
+
+**Lưu ý.** Không "gạch" các hạng tử trong tổng. Ví dụ không thể rút $x$ trong $\frac{x+2}{x}$ để thành 3.
 
 ## Ví dụ
 **Ví dụ 1.** Rút gọn phân thức $\frac{2x^2}{4x}$ với điều kiện $x \neq 0$.
 Bước 1. Phân tích tử và mẫu thành nhân tử để tìm nhân tử chung. Tử số là $2x^2$, mẫu số là $4x$, nhân tử chung là $2x$.
 Bước 2. Chia cả tử và mẫu cho nhân tử chung $2x$, ta được kết quả là $\frac{x}{2}$.
+**Ví dụ 2.** Rút gọn $\dfrac{x^2-4}{x^2-2x}$ với $x\ne0$, $x\ne2$.
+- Tử: $x^2-4=(x-2)(x+2)$. Mẫu: $x^2-2x=x(x-2)$.
+- Chia cho nhân tử chung $x-2$: kết quả là $\dfrac{x+2}{x}$.
+**Ví dụ 3.** Rút gọn $\dfrac{x-3}{3-x}$ với $x\ne3$.
+- Viết $3-x=-(x-3)$. Vậy $\dfrac{x-3}{-(x-3)}=-1$.
+**Ví dụ 4.** Quy đồng mẫu thức hai phân thức $\dfrac1{x-1}$ và $\dfrac2{x+1}$.
+- Mẫu thức chung là $(x-1)(x+1)=x^2-1$.
+- Nhân phụ: $\dfrac1{x-1}=\dfrac{x+1}{x^2-1}$ và $\dfrac2{x+1}=\dfrac{2(x-1)}{x^2-1}=\dfrac{2x-2}{x^2-1}$.
 
 ## Dễ nhầm
 - Quên điều kiện xác định của mẫu thức khi thực hiện rút gọn.
@@ -67,3 +85,17 @@ C. Nhân cả tử và mẫu với cùng một đa thức khác không thì đư
 D. Chỉ được chia tử và mẫu cho các số nguyên tố.
 Đáp án: C
 Giải thích: Theo lý thuyết về tính chất cơ bản, nếu nhân cả tử và mẫu của một phân thức với cùng một đa thức khác không thì ta được một phân thức bằng phân thức đã cho.
+5. Với $x\ne3$, phân thức $\dfrac{x-3}{3-x}$ bằng bao nhiêu?
+A. $1$
+B. $-1$
+C. $x$
+D. $0$
+Đáp án: B
+Giải thích: $3-x=-(x-3)$ nên phân thức bằng $-1$.
+6. Rút gọn $\dfrac{x^2-9}{x^2+3x}$ với $x\ne0$, $x\ne-3$.
+A. $\dfrac{x+3}x$
+B. $x-3$
+C. $\dfrac{x^2-9}{x(x+3)}$
+D. $\dfrac{x-3}x$
+Đáp án: D
+Giải thích: $\dfrac{(x-3)(x+3)}{x(x+3)}=\dfrac{x-3}x$.

@@ -37,6 +37,21 @@ Trái với siêng năng, kiên trì là lười biếng, ỷ lại, làm qua lo
 - Đánh dấu vào lịch để thấy mình tiến bộ.
 - Khi nản, đổi cách làm hoặc nhờ người giúp, không bỏ mục tiêu.
 
+**Bảng tự đánh giá trong tuần.** Mỗi tối, em tô một ô nếu làm được:
+
+| Việc | T2 | T3 | T4 | T5 | T6 | T7 | CN |
+|---|---|---|---|---|---|---|---|
+| Tự học bài đúng giờ (siêng năng) | | | | | | | |
+| Làm một việc nhà | | | | | | | |
+| Gặp bài khó, thử thêm cách khác (kiên trì) | | | | | | | |
+
+Cuối tuần đếm số ô đã tô: 6 đến 7 ô là tốt, 3 đến 5 ô là tạm được, dưới 3 ô thì cần cố gắng hơn. Điều quan trọng là tuần sau nhiều ô hơn tuần trước.
+
+**Góp ý bạn lười biếng, hay nản lòng:**
+- Nói riêng, giọng nhẹ nhàng, nêu việc cụ thể, không chê bạn lười.
+- Lời mẫu: "Tớ thấy bài này khó nên cậu chán. Mình chia làm hai phần, hôm nay làm một phần nhé."
+- Rủ bạn học chung và khen khi bạn tiến bộ.
+
 ## Ví dụ
 **Ví dụ 1.** Hùng muốn thuộc thêm 300 từ tiếng Anh trong 10 tuần. Giúp Hùng lập kế hoạch.
 Bước 1. Chia theo tuần: 300 từ chia 10 tuần là 30 từ mỗi tuần.
@@ -47,6 +62,11 @@ Bước 3. Theo dõi: học xong ngày nào đánh dấu ngày đó. Hôm nào l
 Bước 1. Tìm nguyên nhân: Mai tập cả bản nhạc dài một lúc nên mệt và sai nhiều.
 Bước 2. Đổi cách làm: mỗi ngày tập 20 phút, chỉ tập một đoạn ngắn thật chậm, quen tay mới sang đoạn sau.
 Bước 3. Nhận xét: Mai giữ mục tiêu và đổi cách tập, như vậy là kiên trì.
+
+**Ví dụ 3.** Bình hay bỏ dở: tập bóng đá được ba buổi thì nghỉ, bài tập còn dở thì đi chơi. Em là bạn thân của Bình, em nhận xét và góp ý thế nào?
+Bước 1. Nhận xét: Bình thiếu kiên trì, vì gặp mệt hoặc chán là bỏ.
+Bước 2. Chọn lúc phù hợp: nói riêng khi hai bạn đi học về, không nói trước đông người.
+Bước 3. Góp ý: "Tớ thấy cậu làm giỏi lúc đầu. Mình đặt mục tiêu nhỏ, mỗi ngày tập 15 phút, tớ tập cùng nhé."
 
 ## Dễ nhầm
 - Nghĩ siêng năng là làm thật nhiều trong một hôm. Học dồn cả đêm trước ngày kiểm tra không phải siêng năng, vì thiếu sự đều đặn.
@@ -89,3 +109,19 @@ C. Nhổ hết rau rồi mua cây lớn về trồng cho nhanh
 D. Chia lịch tưới từng ngày và cùng ghi lại rau lớn lên
 Đáp án: D
 Giải thích: Có lịch rõ ràng thì ai cũng làm đều, ghi lại sự thay đổi thì cả nhóm thấy kết quả và bớt nản. Làm thay hay bỏ dở đều không rèn được sự kiên trì cho nhóm.
+
+5. Bạn Lâm hay nản lòng khi làm bài khó. Lời góp ý nào của em phù hợp nhất?
+A. Cậu lười quá, bài thế mà cũng không làm được
+B. Thôi bỏ đi, bài này khó thì cô không chấm đâu
+C. Mình chia bài thành hai phần, làm từng phần nhé
+D. Để tớ làm hộ cậu rồi cậu chép lại là xong
+Đáp án: C
+Giải thích: Chia nhỏ việc và đi cùng bạn giúp bạn bớt nản. Chê bạn, khuyên bỏ hoặc làm hộ đều không giúp bạn kiên trì.
+
+6. Muốn biết mình có siêng năng trong tuần hay không, cách nào hợp lí nhất?
+A. Chỉ nhớ lại hôm gần nhất em học bài rất chăm
+B. Hỏi bạn thân rồi tin ngay mà không nghĩ lại
+C. Cho là mình siêng năng vì em học khá giỏi
+D. Ghi lại việc làm mỗi ngày rồi đếm số ngày làm được
+Đáp án: D
+Giải thích: Siêng năng là làm đều đặn, nên ghi từng ngày và đếm mới có dẫn chứng đúng. Chỉ nhớ một hôm thì chưa đủ.

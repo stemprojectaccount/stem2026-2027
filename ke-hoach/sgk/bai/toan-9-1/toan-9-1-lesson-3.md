@@ -27,12 +27,29 @@ Chào em, để giải một bài toán đố phức tạp bằng cách lập h�
 - Bước 2: Giải hệ phương trình vừa lập.
 - Bước 3: Kiểm tra xem nghiệm tìm được có thỏa mãn điều kiện của ẩn không, sau đó kết luận.
 
+**Dạng toán chuyển động.** Dùng công thức quãng đường $s = v \cdot t$. Hai vật đi ngược chiều gặp nhau thì tổng quãng đường hai vật đi được bằng khoảng cách ban đầu.
+
+**Dạng toán năng suất.** Khối lượng công việc bằng năng suất nhân với thời gian. Em gọi ẩn là năng suất của từng người hoặc từng máy.
+
+**Hoạt động liên môn: cân bằng phương trình hoá học bằng hệ phương trình.** Trong một phản ứng, số nguyên tử của mỗi nguyên tố ở hai vế phải bằng nhau. Em gọi hệ số cần tìm là $a$, $b$, $c$, ... rồi lập phương trình cho từng nguyên tố. Hệ có nhiều nghiệm tỉ lệ với nhau nên em chọn một ẩn bằng $1$ (hoặc số nhỏ nhất) rồi tìm các ẩn còn lại, cuối cùng nhân để các hệ số là số nguyên.
+
 ## Ví dụ
 **Ví dụ 1.** Tìm hai số tự nhiên biết tổng của chúng bằng $35$ và hiệu của chúng bằng $5$.
 Bước 1. Gọi số lớn là $x$, số bé là $y$ (điều kiện: $x, y \in \mathbb{N}$ và $x > y$).
 Bước 2. Theo đề bài, ta có tổng là $x + y = 35$ và hiệu là $x - y = 5$. Ta lập được hệ phương trình:
 $\left\{ \begin{array}{l} x + y = 35 \\ x - y = 5 \end{array} \right.$
 Bước 3. Cộng từng vế hai phương trình, ta được $2x = 40$, suy ra $x = 20$. Thay vào phương trình đầu, ta tính được $y = 15$. Cả hai giá trị đều thỏa mãn điều kiện. Vậy hai số cần tìm là $20$ và $15$.
+
+**Ví dụ 2 (chuyển động).** Hai ô tô khởi hành cùng lúc từ $A$ và $B$ cách nhau $180$ km, đi ngược chiều và gặp nhau sau $2$ giờ. Xe đi từ $A$ nhanh hơn xe kia $10$ km/h. Tính vận tốc mỗi xe.
+Bước 1. Gọi vận tốc xe từ $A$ là $x$ (km/h), xe từ $B$ là $y$ (km/h), $x > y > 0$.
+Bước 2. Sau $2$ giờ hai xe đi tổng cộng $180$ km nên $2x + 2y = 180$, tức $x + y = 90$. Mặt khác $x - y = 10$.
+Bước 3. Cộng hai phương trình: $2x = 100$ nên $x = 50$, suy ra $y = 40$. Thoả mãn điều kiện. Vậy vận tốc hai xe là $50$ km/h và $40$ km/h.
+
+**Ví dụ 3 (năng suất).** Máy I chạy $3$ giờ và máy II chạy $2$ giờ thì làm được $230$ sản phẩm. Máy I chạy $1$ giờ và máy II chạy $4$ giờ thì làm được $190$ sản phẩm. Tính số sản phẩm mỗi giờ của mỗi máy.
+Gọi $x$, $y$ lần lượt là số sản phẩm mỗi giờ của máy I và máy II. Ta có hệ $\begin{cases} 3x + 2y = 230 \\ x + 4y = 190 \end{cases}$. Từ phương trình thứ hai $x = 190 - 4y$. Thế vào phương trình thứ nhất: $570 - 12y + 2y = 230$, suy ra $y = 34$ và $x = 54$. Vậy máy I làm $54$ sản phẩm mỗi giờ, máy II làm $34$ sản phẩm mỗi giờ.
+
+**Ví dụ 4 (cân bằng phương trình hoá học).** Cân bằng $a\,\mathrm{CH_4} + b\,\mathrm{O_2} \to c\,\mathrm{CO_2} + d\,\mathrm{H_2O}$.
+Nguyên tố C: $a = c$. Nguyên tố H: $4a = 2d$. Nguyên tố O: $2b = 2c + d$. Chọn $a = 1$ thì $c = 1$, $d = 2$ và $2b = 2 + 2 = 4$ nên $b = 2$. Phương trình đã cân bằng là $\mathrm{CH_4} + 2\mathrm{O_2} \to \mathrm{CO_2} + 2\mathrm{H_2O}$.
 
 ## Dễ nhầm
 - Quên đặt điều kiện cho ẩn số hoặc không kiểm tra lại điều kiện của ẩn sau khi giải xong hệ phương trình.
@@ -74,3 +91,19 @@ C. $x = 8, y = 2$
 D. $x = 9, y = 1$
 Đáp án: A
 Giải thích: Cộng vế theo vế hai phương trình ta được $2x = 14$, suy ra $x = 7$. Thay vào phương trình đầu ta được $7 + y = 10$, suy ra $y = 3$. Nghiệm của hệ là $x = 7$ và $y = 3$.
+
+5. Hai xe khởi hành cùng lúc từ hai tỉnh cách nhau $120$ km, đi ngược chiều và gặp nhau sau $2$ giờ. Xe thứ nhất nhanh hơn xe thứ hai $20$ km/h. Vận tốc của xe thứ nhất là bao nhiêu?
+A. $30$ km/h
+B. $35$ km/h
+C. $40$ km/h
+D. $45$ km/h
+Đáp án: C
+Giải thích: Tổng vận tốc là $120 : 2 = 60$ km/h, hiệu vận tốc là $20$ km/h. Do đó vận tốc xe thứ nhất là $(60 + 20) : 2 = 40$ km/h, xe thứ hai là $20$ km/h.
+
+6. Khi cân bằng $a\,\mathrm{Mg} + b\,\mathrm{O_2} \to c\,\mathrm{MgO}$ với hệ số nguyên nhỏ nhất, các hệ số $a$, $b$, $c$ lần lượt là
+A. $1, 1, 1$
+B. $2, 1, 2$
+C. $2, 2, 1$
+D. $1, 2, 2$
+Đáp án: B
+Giải thích: Nguyên tố Mg: $a = c$. Nguyên tố O: $2b = c$. Chọn $b = 1$ thì $c = 2$ và $a = 2$. Vậy $2\mathrm{Mg} + \mathrm{O_2} \to 2\mathrm{MgO}$.

@@ -24,11 +24,34 @@ Em hãy nghĩ đến ngôi đình làng hay chùa cổ ở quê mình. Đó là 
 - Bảo tồn di sản giúp em hiểu thêm về lịch sử, truyền thống của dân tộc, nuôi dưỡng lòng tự hào và gắn kết cộng đồng.
 - Việc làm phù hợp: giữ gìn vệ sinh nơi di tích, không viết vẽ bậy, tham gia lễ hội truyền thống, tìm hiểu và giới thiệu di sản quê hương, nhắc nhở bạn bè cùng giữ gìn.
 
+**Quyền và nghĩa vụ trong bảo vệ di sản văn hoá (Luật Di sản văn hoá).** Luật xác định di sản văn hoá là tài sản quý của dân tộc, mọi tổ chức, cá nhân đều có trách nhiệm bảo vệ.
+
+| Chủ thể | Quyền | Nghĩa vụ |
+|---|---|---|
+| Cá nhân | Được tham quan, học tập, nghiên cứu di sản; được khen thưởng khi có công bảo vệ | Giữ gìn di sản; không làm hư hỏng; phát hiện thì báo cơ quan có thẩm quyền |
+| Tổ chức, chủ sở hữu | Được hướng dẫn, hỗ trợ bảo quản | Bảo vệ, tu bổ đúng quy định, giao nộp cổ vật phát hiện được |
+
+**Hành vi vi phạm pháp luật về di sản văn hoá:**
+- Huỷ hoại hoặc làm sai lệch di tích: khắc, vẽ bậy, đập phá, tự ý sửa chữa.
+- Chiếm đoạt hoặc lấn chiếm đất của di tích.
+- Đào bới trái phép để tìm cổ vật; mua bán, vận chuyển cổ vật trái phép.
+- Làm giả cổ vật rồi bán như đồ thật.
+
+**Cách đấu tranh, ngăn chặn:**
+- Khuyên can nhẹ nhàng khi bạn định làm sai.
+- Thấy hành vi nghiêm trọng thì ghi nhớ thời gian, địa điểm và báo ban quản lí di tích, uỷ ban nhân dân xã, phường hoặc công an; báo thầy cô, cha mẹ.
+- Không tự đối đầu với người xấu nếu nguy hiểm.
+
 ## Ví dụ
 **Ví dụ 1.** Lớp em đi tham quan một ngôi đình cổ. Một bạn định khắc tên mình lên cột đình.
 Bước 1. Em nhận ra đây là hành vi làm hỏng di sản văn hoá.
 Bước 2. Em nhẹ nhàng khuyên bạn không nên làm vậy, giải thích rằng cột đình là hiện vật quý cần được giữ gìn.
 Bước 3. Em cùng các bạn nhặt rác, giữ sạch khuôn viên đình. Đó là việc làm bảo tồn di sản.
+
+**Ví dụ 2.** Em đi chơi cùng bạn, thấy một nhóm người dùng xẻng đào gần một ngôi mộ cổ vào buổi tối. Em làm gì?
+Bước 1. Nhận ra: đào bới trái phép có thể là phá hoại di tích.
+Bước 2. Giữ khoảng cách an toàn, ghi nhớ địa điểm, thời gian, đặc điểm người, không tự đến gần.
+Bước 3. Báo ngay bố mẹ hoặc thầy cô để cùng báo công an xã, phường hay ban quản lí di tích.
 
 ## Dễ nhầm
 - Nhầm di sản văn hoá vật thể với phi vật thể. Vật thể là cái nhìn thấy, chạm được như đình, chùa, trống đồng. Phi vật thể là cái vô hình như làn điệu dân ca, lễ hội, nghề truyền thống.
@@ -72,3 +95,19 @@ C. Vì đó là việc làm giúp em kiếm được nhiều tiền.
 D. Vì đó là việc làm giúp em nổi tiếng trên mạng xã hội.
 Đáp án: B
 Giải thích: Bảo tồn di sản giúp em hiểu thêm về lịch sử, truyền thống của dân tộc, nuôi dưỡng lòng tự hào và gắn kết cộng đồng. Các phương án còn lại không phải là mục đích đúng.
+
+5. Theo Luật Di sản văn hoá, cá nhân phát hiện cổ vật khi đào móng nhà cần làm gì?
+A. Giữ lại bán lấy tiền
+B. Tự đem đi cất giấu
+C. Báo cơ quan có thẩm quyền và bàn giao theo quy định
+D. Cho bạn bè xem rồi chôn lại
+Đáp án: C
+Giải thích: Cổ vật là di sản chung, người phát hiện có nghĩa vụ báo và giao nộp theo quy định, không được tự giữ hay bán.
+
+6. Hành vi nào dưới đây vi phạm pháp luật về bảo tồn di sản văn hoá?
+A. Dọn rác ở khuôn viên đền
+B. Khắc tên mình lên tường của di tích
+C. Hướng dẫn bạn tìm hiểu lịch sử ngôi chùa
+D. Báo cho ban quản lí khi thấy chỗ hư hỏng
+Đáp án: B
+Giải thích: Khắc, vẽ lên di tích là làm hư hại di sản. Ba việc còn lại là bảo vệ, tìm hiểu hoặc báo cáo.

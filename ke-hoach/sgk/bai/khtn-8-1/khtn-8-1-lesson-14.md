@@ -30,12 +30,25 @@ Em muốn biết một hòn đá nặng nhẹ ra sao so với thể tích của 
 - Bước ba là tính khối lượng riêng bằng cách lấy khối lượng chia cho thể tích.
 - Đơn vị đo khối lượng là kilôgam, đơn vị đo thể tích là mét khối và đơn vị khối lượng riêng là kilôgam trên mét khối.
 - Cần chú ý đọc đúng vạch chia của bình đo thể tích và lau khô vật trước khi cân để kết quả chính xác.
+**Đo khối lượng riêng của khối hộp chữ nhật**
+- Dụng cụ: một khối hộp chữ nhật đặc, thước, cân. Cách làm: dùng thước đo chiều dài $a$, chiều rộng $b$, chiều cao $c$ (đo vài lần, lấy trung bình); tính $V = a \cdot b \cdot c$. Đặt khối lên cân để đo $m$. Tính $D = \frac{m}{V}$.
+
+**Đo khối lượng riêng của chất lỏng**
+- Dụng cụ: ống đong, cân, chất lỏng cần đo. Cách làm: cân ống đong rỗng, khô được $m_1$. Rót chất lỏng vào ống đong, đọc thể tích $V$ ở vạch (mắt ngang mặt khum). Cân lại cả ống đong và chất lỏng được $m_2$. Khối lượng chất lỏng $m = m_2 - m_1$; $D = \frac{m}{V}$.
+- Lưu ý: đặt cân trên mặt phẳng, chỉnh cân về số không; lau khô vật; làm lại $3$ lần rồi lấy giá trị trung bình để giảm sai số. Thao tác nhẹ nhàng với dụng cụ thuỷ tinh, lau sạch nước đổ ra bàn.
 
 ## Ví dụ
 **Ví dụ 1.** Một hòn sỏi có khối lượng $0,1\text{ kg}$ được thả vào bình tràn chứa đầy nước, lượng nước tràn ra có thể tích là $0,00004\text{ m}^3$. Tính khối lượng riêng của hòn sỏi đó.
 Bước 1. Tóm tắt đề bài cho khối lượng $m = 0,1\text{ kg}$ và thể tích $V = 0,00004\text{ m}^3$.
 Bước 2. Áp dụng công thức tính khối lượng riêng $D = \frac{m}{V}$.
 Bước 3. Thay số vào ta có $D = \frac{0,1}{0,00004} = 2500\text{ kg/m}^3$.
+**Ví dụ 2.** Khối hộp có kích thước $4\ cm \times 5\ cm \times 2\ cm$, cân được $108\ g$. Tính khối lượng riêng.
+Bước 1. $V = 4 \cdot 5 \cdot 2 = 40\ cm^3$.
+Bước 2. $D = \frac{108}{40} = 2,7\ g/cm^3 = 2700\ kg/m^3$.
+
+**Ví dụ 3.** Ống đong rỗng nặng $85\ g$. Rót $50\ mL$ chất lỏng vào, cân cả ống được $125\ g$. Tính $D$ của chất lỏng.
+Bước 1. $m = 125 - 85 = 40\ g$; $V = 50\ mL = 50\ cm^3$.
+Bước 2. $D = \frac{40}{50} = 0,8\ g/cm^3 = 800\ kg/m^3$.
 
 ## Dễ nhầm
 - Nhầm lẫn giữa thể tích của nước tràn ra và tổng thể tích nước có trong bình chứa ban đầu.
@@ -76,3 +89,19 @@ C. $78000\text{ kg/m}^3$
 D. $7800\text{ kg/m}^3$
 Đáp án: D
 Giải thích: Em áp dụng công thức tính khối lượng riêng $D = \frac{m}{V}$, thay số vào ta có $D = \frac{7,8}{0,001} = 7800\text{ kg/m}^3$.
+
+5. Khi đo khối lượng riêng của chất lỏng bằng ống đong và cân, khối lượng chất lỏng được tính như thế nào?
+A. Lấy số chỉ cân khi chưa rót chất lỏng
+B. Cân cả ống đong và chất lỏng, trừ đi khối lượng ống đong rỗng
+C. Lấy thể tích chia cho khối lượng ống
+D. Chỉ cần đọc thể tích trên ống đong
+Đáp án: B
+Giải thích: $m = m_2 - m_1$, với $m_2$ là khối lượng ống chứa chất lỏng và $m_1$ là khối lượng ống rỗng.
+
+6. Một khối hộp chữ nhật có $V = 40\ cm^3$ và khối lượng $108\ g$. Khối lượng riêng của chất làm hộp là bao nhiêu?
+A. $0,37\ g/cm^3$
+B. $4320\ g/cm^3$
+C. $2,7\ g/cm^3$
+D. $148\ g/cm^3$
+Đáp án: C
+Giải thích: $D = \frac{108}{40} = 2,7\ g/cm^3$.

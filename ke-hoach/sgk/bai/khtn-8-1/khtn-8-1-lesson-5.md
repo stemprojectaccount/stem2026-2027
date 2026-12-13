@@ -30,6 +30,22 @@ Em hãy tưởng tượng khi nướng một chiếc bánh mì, khối lượng 
   - Viết sơ đồ phản ứng bằng công thức hoá học.
   - Cân bằng số nguyên tử của từng nguyên tố ở hai vế bằng cách đặt hệ số thích hợp.
   - Viết thành phương trình hoá học hoàn chỉnh.
+**Sự sắp xếp lại nguyên tử trong phản ứng**
+- Ví dụ $2\text{H}_2 + \text{O}_2 \rightarrow 2\text{H}_2\text{O}$: trước phản ứng có $2$ phân tử $\text{H}_2$ (tổng $4$ nguyên tử H) và $1$ phân tử $\text{O}_2$ ($2$ nguyên tử O). Liên kết H-H và O=O bị đứt, các nguyên tử sắp xếp lại tạo $2$ phân tử $\text{H}_2\text{O}$, trong đó có $4$ nguyên tử H và $2$ nguyên tử O. Nguyên tử không tự mất đi hay sinh ra, chỉ thay đổi liên kết, nên khối lượng được bảo toàn.
+
+**Thí nghiệm kiểm chứng định luật bảo toàn khối lượng**
+- Dụng cụ: cân, một cốc đựng dung dịch $\text{BaCl}_2$ và một ống nghiệm nhỏ đựng dung dịch $\text{Na}_2\text{SO}_4$ (đặt cả ống trong cốc, không để hai dung dịch trộn).
+- Cách làm: cân cả hệ trước phản ứng, ghi số liệu $m_1$. Nghiêng cốc cho hai dung dịch trộn nhau, quan sát kết tủa trắng. Đặt hệ lại lên cân, ghi $m_2$.
+- Hiện tượng: xuất hiện kết tủa trắng $\text{BaSO}_4$. Số liệu minh hoạ: $m_1 = 85,40\ g$ và $m_2 = 85,40\ g$ (đúng bằng nhau trong sai số cân). Kết luận: khối lượng không đổi. $\text{BaCl}_2 + \text{Na}_2\text{SO}_4 \rightarrow \text{BaSO}_4\downarrow + 2\text{NaCl}$.
+- Có thể thay bằng $2\text{NaOH} + \text{CuSO}_4 \rightarrow \text{Cu(OH)}_2\downarrow + \text{Na}_2\text{SO}_4$ (kết tủa xanh). Lưu ý: muối barium và đồng độc, không để dính vào da, mắt, miệng; làm việc dưới hướng dẫn của giáo viên.
+
+**Ý nghĩa của phương trình hoá học**
+- Cho biết chất tham gia, sản phẩm và tỉ lệ số nguyên tử, phân tử giữa các chất. Ví dụ $2\text{Mg} + \text{O}_2 \rightarrow 2\text{MgO}$: cứ $2$ nguyên tử Mg phản ứng với $1$ phân tử $\text{O}_2$ tạo $2$ phân tử MgO (cũng là tỉ lệ mol $2:1:2$).
+
+**Cân bằng phương trình phức tạp hơn**
+- Sơ đồ chữ: magnesium + oxygen $\rightarrow$ magnesium oxide. Khi đã quen thì viết bằng công thức rồi đặt hệ số.
+- Mẹo: cân bằng nguyên tố xuất hiện ở ít chất trước, để nguyên tố ở đơn chất (như $\text{O}_2$) sau cùng. Nếu hệ số lẻ thì nhân đôi cả phương trình.
+- $3\text{Fe} + 2\text{O}_2 \xrightarrow{t^\circ} \text{Fe}_3\text{O}_4$; $\text{CH}_4 + 2\text{O}_2 \xrightarrow{t^\circ} \text{CO}_2 + 2\text{H}_2\text{O}$; $2\text{NaOH} + \text{H}_2\text{SO}_4 \rightarrow \text{Na}_2\text{SO}_4 + 2\text{H}_2\text{O}$.
 
 ## Ví dụ
 **Ví dụ 1.** Đốt cháy hoàn toàn $4\text{ g}$ khí hydrogen trong $32\text{ g}$ khí oxygen, thu được nước. Tính khối lượng nước tạo thành.
@@ -41,6 +57,13 @@ Bước 3. Thay số và tính toán: $m_{\text{water}} = 4 + 32 = 36\text{ g}$.
 Bước 1. Viết sơ đồ: $\text{H}_2 + \text{O}_2 \rightarrow \text{H}_2\text{O}$.
 Bước 2. Đặt hệ số cân bằng nguyên tố oxygen: $\text{H}_2 + \text{O}_2 \rightarrow 2\text{H}_2\text{O}$.
 Bước 3. Đặt hệ số cân bằng nguyên tố hydrogen: $2\text{H}_2 + \text{O}_2 \rightarrow 2\text{H}_2\text{O}$.
+**Ví dụ 3.** Lập phương trình: $\text{Fe} + \text{O}_2 \rightarrow \text{Fe}_3\text{O}_4$.
+Bước 1. Vế phải có $3$ Fe và $4$ O. Đặt $2$ trước $\text{O}_2$ để có $4$ O.
+Bước 2. Đặt $3$ trước Fe để có $3$ Fe: $3\text{Fe} + 2\text{O}_2 \rightarrow \text{Fe}_3\text{O}_4$. Đếm lại: mỗi vế $3$ Fe, $4$ O.
+
+**Ví dụ 4.** Lập phương trình đốt cháy methane: $\text{CH}_4 + \text{O}_2 \rightarrow \text{CO}_2 + \text{H}_2\text{O}$.
+Bước 1. C đã cân bằng ($1$ ở mỗi vế). Có $4$ H bên trái nên đặt $2$ trước $\text{H}_2\text{O}$.
+Bước 2. Vế phải có $2 + 2 = 4$ nguyên tử O nên đặt $2$ trước $\text{O}_2$: $\text{CH}_4 + 2\text{O}_2 \rightarrow \text{CO}_2 + 2\text{H}_2\text{O}$.
 
 ## Dễ nhầm
 - Nhầm lẫn giữa tổng số mol chất tham gia và tổng khối lượng chất tham gia. Định luật bảo toàn chỉ đúng với khối lượng.
@@ -82,3 +105,19 @@ C. Tổng số nguyên tử của mỗi nguyên tố
 D. Thể tích tổng cộng của các chất
 Đáp án: C
 Giải thích: Bản chất phản ứng hoá học chỉ làm thay đổi liên kết giữa các nguyên tử, còn tổng số nguyên tử của mỗi nguyên tố được giữ nguyên trước và sau phản ứng.
+
+5. Phương trình $2\text{Mg} + \text{O}_2 \rightarrow 2\text{MgO}$ cho biết tỉ lệ số nguyên tử Mg : phân tử $\text{O}_2$ : phân tử MgO là bao nhiêu?
+A. $1:1:1$
+B. $1:2:1$
+C. $2:2:1$
+D. $2:1:2$
+Đáp án: D
+Giải thích: Hệ số trong phương trình lần lượt là $2$, $1$, $2$ nên tỉ lệ là $2:1:2$.
+
+6. Hệ số của $\text{O}_2$ trong phương trình $\text{CH}_4 + ?\text{O}_2 \rightarrow \text{CO}_2 + 2\text{H}_2\text{O}$ là bao nhiêu?
+A. $2$
+B. $1$
+C. $3$
+D. $4$
+Đáp án: A
+Giải thích: Vế phải có $2 + 2 = 4$ nguyên tử O nên vế trái cần $2$ phân tử $\text{O}_2$.

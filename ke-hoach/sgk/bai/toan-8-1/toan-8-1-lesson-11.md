@@ -22,6 +22,15 @@ Hai góc kề cùng một cạnh bên bù nhau vì chúng là hai góc trong cù
 **Hình thang cân** là hình thang có hai góc kề một đáy bằng nhau. Khi đó hai góc kề đáy còn lại cũng bằng nhau. Hình thang cân có hai cạnh bên bằng nhau và hai đường chéo bằng nhau.
 
 Để nhận biết, sau khi chứng minh tứ giác là hình thang, em có thể chỉ ra hai góc kề một đáy bằng nhau hoặc hai đường chéo bằng nhau.
+**Giải thích cạnh bên bằng nhau.** Cho hình thang cân $ABCD$ với $AB\parallel CD$ và $\widehat C=\widehat D$. Kẻ hai đường cao $AH$ và $BK$ xuống $CD$. Hai đường thẳng $AB$ và $CD$ song song nên $AH=BK$. Hai tam giác vuông $AHD$ và $BKC$ có $AH=BK$ và $\widehat D=\widehat C$ nên bằng nhau (cạnh góc vuông và góc nhọn kề). Suy ra $AD=BC$.
+
+**Giải thích hai đường chéo bằng nhau.** Xét hai tam giác $ADC$ và $BCD$.
+- $DC$ là cạnh chung.
+- $\widehat{ADC}=\widehat{BCD}$ vì hình thang cân.
+- $AD=BC$ vừa chứng minh.
+Vậy $\triangle ADC=\triangle BCD$ (c.g.c), suy ra $AC=BD$.
+
+**Hệ quả hữu ích.** Hai đường cao hạ từ hai đỉnh của đáy nhỏ cắt đáy lớn tạo ra hai đoạn bằng nhau ở hai đầu, mỗi đoạn dài $\frac{CD-AB}2$.
 
 ## Ví dụ
 **Ví dụ 1.** Hình thang cân $ABCD$ có $AB\parallel CD$ và $\widehat C=68^\circ$. Tìm ba góc kia.
@@ -34,6 +43,10 @@ Hai góc kề cùng một cạnh bên bù nhau vì chúng là hai góc trong cù
 
 - Hình thang có hai đường chéo bằng nhau nên là hình thang cân.
 - Tổng hai cạnh bên là $68-18-30=20$ cm. Vì chúng bằng nhau nên mỗi cạnh dài $20:2=10$ cm.
+**Ví dụ 3.** Hình thang cân $ABCD$ ($AB\parallel CD$) có $AB=6$ cm, $CD=14$ cm, cạnh bên $AD=5$ cm. Tính đường cao $AH$.
+- Kẻ $AH$ và $BK$ vuông góc với $CD$. Vì $ABKH$ là hình chữ nhật nên $HK=AB=6$ cm.
+- Hai đoạn ở hai đầu bằng nhau: $DH=KC=\frac{14-6}2=4$ cm.
+- Tam giác $AHD$ vuông tại $H$: $AH^2=AD^2-DH^2=25-16=9$, nên $AH=3$ cm.
 
 ## Dễ nhầm
 - Góc kề cùng một đáy khác với góc kề cùng một cạnh bên.
@@ -76,4 +89,17 @@ C. Hai đường chéo bằng nhau
 D. Có một cạnh bên dài 6 cm
 Đáp án: C
 Giải thích: Hai đường chéo bằng nhau là dấu hiệu nhận biết hình thang cân khi đã có hình thang.
-
+5. Hình thang cân $ABCD$ ($AB\parallel CD$) có $AD=7$ cm. Độ dài $BC$ bằng bao nhiêu?
+A. $14$ cm
+B. $3{,}5$ cm
+C. $7$ cm
+D. Không xác định được
+Đáp án: C
+Giải thích: Hai cạnh bên của hình thang cân bằng nhau nên $BC=AD=7$ cm.
+6. Hình thang cân có hai đáy $6$ cm và $14$ cm, cạnh bên $5$ cm. Đường cao bằng bao nhiêu?
+A. $4$ cm
+B. $3$ cm
+C. $5$ cm
+D. $8$ cm
+Đáp án: B
+Giải thích: Hình chiếu của cạnh bên lên đáy lớn là $\frac{14-6}2=4$ cm, nên đường cao là $\sqrt{25-16}=3$ cm.

@@ -26,11 +26,25 @@ Em muốn tính chiều cao của một cái cây lớn mà không thể trèo l
 - Đo chiều cao bằng bóng nắng: Dựa vào tỉ số đồng dạng giữa tam giác tạo bởi cây với bóng của nó và tam giác tạo bởi một cái cọc với bóng của cọc ở cùng một thời điểm trong ngày.
 - Đo khoảng cách bằng tam giác đồng dạng: Tạo ra các tam giác đồng dạng có chứa đoạn thẳng cần tính và các đoạn thẳng dễ đo đạc.
 - Đo chiều cao bằng dụng cụ phản chiếu hoặc thước ngắm: Sử dụng tính chất của tam giác đồng dạng để tính chiều cao của vật thể cao lớn.
+**Đo khoảng cách qua ao, qua hồ.** Muốn tìm $AB$ khi giữa $A$ và $B$ là ao. Chọn điểm $C$ trên đất liền để đo được $CA$ và $CB$. Lấy $D$ trên $CA$ và $E$ trên $CB$ sao cho $\frac{CD}{CA}=\frac{CE}{CB}=\frac1k$ (ví dụ lấy trung điểm). Hai tam giác $CDE$ và $CAB$ đồng dạng theo tỉ số $\frac1k$, nên $AB=k\cdot DE$. Đoạn $DE$ nằm trên đất liền nên đo được.
+
+**Đo bề rộng sông.** Gọi $B$ là một cây ở bờ bên kia, $A$ là điểm đối diện bên này. Kẻ $AC$ dọc bờ vuông góc với $AB$. Chọn $D$ trên $AC$, đóng cọc $E$ sao cho $CE\perp AC$ và $B,D,E$ thẳng hàng. Hai tam giác vuông $ABD$ và $CED$ đồng dạng (hai góc nhọn đối đỉnh bằng nhau), suy ra $\frac{AB}{CE}=\frac{AD}{CD}$.
+
+**Dùng định lí Pythagore.** Khi có thể đi theo hai hướng vuông góc, khoảng cách thẳng giữa hai điểm là cạnh huyền của tam giác vuông.
 
 ## Ví dụ
 **Ví dụ 1.** Em muốn đo chiều cao $h$ của một cột đèn. Tại cùng một thời điểm, một cái cọc dài $1,5\text{ m}$ cắm vuông góc với mặt đất có bóng dài $1\text{ m}$, còn bóng của cột đèn dài $4\text{ m}$. Tính chiều cao của cột đèn.
 Bước 1. Xác định tỉ số đồng dạng giữa tam giác tạo bởi cột đèn và tam giác tạo bởi cái cọc dựa vào ánh sáng mặt trời.
 Bước 2. Lập tỉ lệ thức $h / 4 = 1,5 / 1$ rồi tính ra $h = 6\text{ m}$.
+**Ví dụ 2.** Hai điểm $A$ và $B$ nằm hai phía một ao. Chọn $C$ ngoài ao, $D$ là trung điểm $CA$, $E$ là trung điểm $CB$. Đo được $DE=22$ m. Tính $AB$.
+- $\frac{CD}{CA}=\frac{CE}{CB}=\frac12$ và góc $C$ chung nên $\triangle CDE\backsim\triangle CAB$ theo tỉ số $\frac12$.
+- Vậy $AB=2\cdot DE=2\cdot22=44$ m.
+**Ví dụ 3.** Đo bề rộng sông theo cách trên. Biết $AD=20$ m, $DC=10$ m, $CE=15$ m. Tính $AB$.
+- $\triangle ABD\backsim\triangle CED$ nên $\frac{AB}{CE}=\frac{AD}{CD}$, tức $\frac{AB}{15}=\frac{20}{10}=2$.
+- Suy ra $AB=30$ m.
+**Ví dụ 4.** Từ $A$ đi thẳng về phía đông $60$ m tới $C$, rẽ vuông góc về phía bắc $80$ m tới $B$. Khoảng cách $AB$ qua ao bằng bao nhiêu?
+- Tam giác $ACB$ vuông tại $C$: $AB^2=60^2+80^2=3600+6400=10000$.
+- Vậy $AB=100$ m.
 
 ## Dễ nhầm
 - Quên đổi các đại lượng về cùng một đơn vị đo trước khi tính toán.
@@ -72,3 +86,17 @@ C. Đo khoảng cách từ em đứng đến gốc cây
 D. Đo góc nghiêng của thân cây so với mặt đất
 Đáp án: B
 Giải thích: Khi đo chiều cao bằng bóng nắng theo định lí Thalès và tam giác đồng dạng, ta cần đo chiều dài bóng của cây và bóng của cọc đặt thẳng đứng ở cùng một thời điểm.
+5. Hai điểm $A$, $B$ nằm hai phía ao. $D$, $E$ là trung điểm của $CA$, $CB$ và $DE=18$ m. Khoảng cách $AB$ là bao nhiêu?
+A. $9$ m
+B. $36$ m
+C. $54$ m
+D. $18$ m
+Đáp án: B
+Giải thích: Tam giác $CDE$ đồng dạng với $CAB$ theo tỉ số $\frac12$ nên $AB=2DE=36$ m.
+6. Từ $A$ đi $60$ m về phía đông tới $C$, rồi đi $80$ m về phía bắc tới $B$ (đường đi vuông góc). Khoảng cách thẳng $AB$ là bao nhiêu?
+A. $140$ m
+B. $20$ m
+C. $100$ m
+D. $70$ m
+Đáp án: C
+Giải thích: $AB=\sqrt{60^2+80^2}=\sqrt{10000}=100$ m.

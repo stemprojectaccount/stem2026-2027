@@ -1,0 +1,195 @@
+Nhận biết một số dụng cụ và hoá chất dùng trong KHTN 9 | khtn-9-1-lesson-1 | DU | -
+Các bước viết và trình bày báo cáo; làm bài thuyết trình khoa học | khtn-9-1-lesson-1 | MONG | Có thuyết trình; thiếu các bước viết báo cáo (mục tiêu, phương pháp, kết quả, kết luận) và mẫu báo cáo
+Biểu thức tính động năng | khtn-9-1-lesson-2 | DU | -
+Biểu thức tính thế năng của vật ở gần mặt đất | khtn-9-1-lesson-2 | DU | -
+Cơ năng là tổng động năng và thế năng | khtn-9-1-lesson-3 | DU | -
+Vận dụng cơ năng phân tích chuyển hoá năng lượng trong trường hợp đơn giản | khtn-9-1-lesson-3 | DU | -
+Phân tích ví dụ rút ra công = lực nhân quãng đường; công suất là tốc độ thực hiện công | khtn-9-1-lesson-4 | DU | -
+Liệt kê một số đơn vị thường dùng đo công và công suất | khtn-9-1-lesson-4 | MONG | Có J, W, kW; thêm kJ, kWh, mã lực và quan hệ đổi đơn vị
+Tính công và công suất trong một số trường hợp đơn giản | khtn-9-1-lesson-4 | DU | -
+Thí nghiệm chứng tỏ tia sáng bị khúc xạ khi truyền qua môi trường khác | khtn-9-1-lesson-5 | MONG | Có hiện tượng; thiếu thí nghiệm với bản mặt song song hoặc bình nước, tia laser và cách quan sát
+Chiết suất bằng tỉ số tốc độ ánh sáng trong chân không và trong môi trường | khtn-9-1-lesson-5 | DU | -
+Thí nghiệm rút ra và phát biểu định luật khúc xạ ánh sáng | khtn-9-1-lesson-5 | MONG | Có công thức n1.sin i = n2.sin r; thiếu thí nghiệm đo góc i, r và bảng số liệu
+Vận dụng n = sin i / sin r trong trường hợp đơn giản | khtn-9-1-lesson-5 | MONG | Có công thức, thiếu bài tập vận dụng tính chiết suất, góc khúc xạ; thêm ví dụ có số
+Vẽ sơ đồ đường truyền tia sáng qua lăng kính | khtn-9-1-lesson-7 | MONG | Chỉ mô tả bằng lời; thêm hình vẽ tia tới, tia ló và góc lệch
+Thí nghiệm với lăng kính tạo quang phổ ánh sáng trắng | khtn-9-1-lesson-7 | MONG | Có mô tả kết quả; thiếu bố trí thí nghiệm (khe sáng, lăng kính, màn) và các bước
+Giải thích định tính sự tán sắc ánh sáng Mặt Trời qua lăng kính | khtn-9-1-lesson-7 | DU | -
+Khái niệm ánh sáng màu từ thí nghiệm lăng kính | khtn-9-1-lesson-7 | MONG | Thêm ánh sáng đơn sắc, ánh sáng màu, trộn ánh sáng màu và tìm hiểu bằng thí nghiệm
+Màu của vật phụ thuộc ánh sáng bị hấp thụ và phản xạ | khtn-9-1-lesson-7 | DU | -
+Thí nghiệm điều kiện phản xạ toàn phần và xác định góc tới hạn | khtn-9-1-lesson-6 | MONG | Có điều kiện và công thức góc tới hạn; thiếu thí nghiệm đo góc tới hạn và số liệu
+Giải thích nguyên lí hoạt động của thấu kính bằng các lăng kính nhỏ | khtn-9-1-lesson-8 | THIEU | Thêm hình thấu kính như nhiều lăng kính nhỏ, giải thích vì sao hội tụ, phân kì
+Khái niệm quang tâm, trục chính, tiêu điểm chính, tiêu cự | khtn-9-1-lesson-8 | DU | -
+Thí nghiệm đường đi của tia qua quang tâm, tia song song trục chính | khtn-9-1-lesson-8 | MONG | Có mô tả tia; thiếu thí nghiệm dùng đèn laser hoặc khe sáng qua thấu kính
+Vẽ ảnh qua thấu kính | khtn-9-1-lesson-8, khtn-9-1-lesson-10 | MONG | Mô tả bằng lời; thiếu hình dựng ảnh cho từng trường hợp (vật xa, gần, trong tiêu cự) của hai loại thấu kính
+Thí nghiệm khẳng định ảnh thật hứng được trên màn, ảnh ảo thì không | khtn-9-1-lesson-9, khtn-9-1-lesson-8 | MONG | Có phân biệt; thiếu thí nghiệm dùng màn để hứng và so sánh ảnh thật, ảnh ảo
+Vẽ sơ đồ tỉ lệ giải bài tập đơn giản về thấu kính hội tụ | khtn-9-1-lesson-10 | MONG | Có tia dựng; thiếu ví dụ giải có tỉ lệ xích, tính khoảng cách ảnh và chiều cao ảnh
+Mô tả cấu tạo và sử dụng kính lúp | khtn-9-1-lesson-10 | DU | -
+Đo tiêu cự của thấu kính hội tụ bằng dụng cụ thực hành | khtn-9-1-lesson-9 | DU | -
+Vận dụng sự truyền ánh sáng, màu sắc giải thích hiện tượng thực tế | khtn-9-1-lesson-5, khtn-9-1-lesson-7 | MONG | Chưa có hiện tượng thực tế; thêm giải thích cầu vồng, ảo ảnh, cá trông nông hơn, màu vật dưới đèn
+Thí nghiệm nêu điện trở cản trở dòng điện | khtn-9-1-lesson-11 | MONG | Có định nghĩa; thiếu thí nghiệm so sánh dòng khi thay điện trở khác nhau
+Nêu công thức điện trở dây dẫn (độ dài, tiết diện, điện trở suất), điện trở tương đương | khtn-9-1-lesson-11, khtn-9-1-lesson-12 | DU | -
+Tính điện trở dây dẫn, điện trở tương đương nối tiếp, song song | khtn-9-1-lesson-11, khtn-9-1-lesson-12 | MONG | Có công thức; thiếu bảng điện trở suất và ví dụ có số tính điện trở dây và điện trở tương đương
+Thí nghiệm xây dựng định luật Ohm | khtn-9-1-lesson-11 | MONG | Có định luật; thiếu thí nghiệm đo U, I, lập bảng, vẽ đồ thị I theo U
+Thí nghiệm rút ra tính chất dòng điện trong mạch nối tiếp và song song | khtn-9-1-lesson-12 | MONG | Có kết luận; thiếu thí nghiệm đo dòng tại các điểm và bảng kết quả
+Tính cường độ dòng điện trong đoạn mạch nối tiếp, song song | khtn-9-1-lesson-12 | MONG | Thiếu ví dụ giải có số và mạch hỗn hợp đơn giản; thêm bài tập
+Công suất điện định mức của dụng cụ điện | khtn-9-1-lesson-13 | DU | -
+Ví dụ chứng tỏ dòng điện có năng lượng | khtn-9-1-lesson-13 | DU | -
+Tính năng lượng của dòng điện và công suất điện | khtn-9-1-lesson-13 | DU | -
+Lắp mạch và đo cường độ dòng điện đoạn mạch nối tiếp | khtn-9-1-lesson-12 | THIEU | Thêm thực hành lắp mạch nối tiếp, cách mắc ampe kế, đọc số và ghi bảng
+Lắp mạch và đo cường độ dòng điện đoạn mạch song song | khtn-9-1-lesson-12 | THIEU | Thêm thực hành lắp mạch song song, đo dòng ở các nhánh và mạch chính, so sánh
+Thí nghiệm khi số đường sức từ biến thiên thì xuất hiện dòng điện cảm ứng | khtn-9-1-lesson-14 | MONG | Có mô tả nam châm và cuộn dây; thiếu các bước thí nghiệm, nhiều cách làm biến thiên và kết luận
+Thí nghiệm nêu nguyên tắc tạo dòng điện xoay chiều | khtn-9-1-lesson-14 | MONG | Có nguyên tắc; thiếu mô hình máy phát điện, đồ thị dòng xoay chiều và thí nghiệm
+Ví dụ dòng xoay chiều có tác dụng nhiệt, phát sáng, từ, sinh lí | khtn-9-1-lesson-15 | DU | -
+Mô tả vòng năng lượng trên Trái Đất; năng lượng đến từ Mặt Trời | khtn-9-1-lesson-16 | DU | -
+Ưu điểm và nhược điểm của năng lượng hoá thạch | khtn-9-1-lesson-16 | MONG | Có hữu hạn và phát thải; thiếu ưu điểm (năng lượng lớn, giá, dễ dùng) so sánh rõ
+Ví dụ đốt nhiên liệu hoá thạch gây ô nhiễm môi trường | khtn-9-1-lesson-16, khtn-9-2-lesson-35 | MONG | Chỉ nói chung; thêm ví dụ cụ thể (SO2 mưa acid, bụi mịn, khí thải nhà máy nhiệt điện, xe cộ)
+Thảo luận giá nhiên liệu phụ thuộc chi phí khai thác | khtn-9-1-lesson-16 | THIEU | Thêm thảo luận chi phí khai thác, vận chuyển, chế biến, thuế, cung cầu ảnh hưởng giá nhiên liệu
+Ưu và nhược điểm năng lượng Mặt Trời, gió, sóng biển, dòng sông | khtn-9-1-lesson-17 | MONG | Có Mặt Trời, gió, thuỷ điện; thiếu năng lượng sóng biển và so sánh ưu nhược rõ từng nguồn
+Thảo luận biện pháp sử dụng hiệu quả năng lượng và bảo vệ môi trường | khtn-9-1-lesson-16, khtn-9-1-lesson-17 | MONG | Chỉ nêu ngắn; thêm hoạt động thảo luận, đề xuất biện pháp ở gia đình, trường học
+Tính chất vật lí của kim loại | khtn-9-1-lesson-18 | DU | -
+Tính chất hoá học kim loại: với phi kim, nước, HCl, dung dịch muối | khtn-9-1-lesson-18, khtn-9-1-lesson-19 | MONG | Có O2, S, HCl, muối; thiếu tác dụng với chlorine và với nước (K, Na, Ca) phương trình cụ thể
+Khác biệt tính chất giữa nhôm, sắt, vàng... | khtn-9-1-lesson-18 | MONG | Chỉ nói mức độ khác nhau; thêm bảng so sánh Al, Fe, Au, Cu (dẫn điện, nhẹ, bền, ăn mòn)
+Thí nghiệm kim loại với nước, HCl | khtn-9-1-lesson-19 | MONG | Thiếu mô tả thí nghiệm, hiện tượng (Na, Mg, Zn, Fe, Cu) và phương trình; thêm hình thí nghiệm
+Nêu dãy hoạt động hoá học | khtn-9-1-lesson-19 | DU | -
+Ý nghĩa của dãy hoạt động hoá học | khtn-9-1-lesson-19 | DU | -
+Phương pháp tách kim loại theo mức độ hoạt động hoá học | khtn-9-1-lesson-20 | DU | -
+Tách sắt khỏi iron(III) oxide bằng CO; nhôm bằng điện phân; kẽm từ ZnS | khtn-9-1-lesson-20 | MONG | Có Fe và Al sơ lược; thiếu sơ đồ điện phân Al2O3 và quá trình tách kẽm từ ZnS (nung, khử bằng C)
+Khái niệm hợp kim | khtn-9-1-lesson-20 | DU | -
+Giải thích vì sao dùng kim loại dưới dạng hợp kim | khtn-9-1-lesson-20 | MONG | Chỉ có độ bền, cứng, chống ăn mòn; thêm ví dụ so sánh với kim loại nguyên chất
+Thành phần, tính chất của một số hợp kim phổ biến | khtn-9-1-lesson-20 | MONG | Chỉ có thép; thêm gang, đồng thau, duralumin, inox: thành phần và ứng dụng
+Các giai đoạn sản xuất gang và thép trong lò cao | khtn-9-1-lesson-20 | THIEU | Thêm sơ đồ lò cao, nguyên liệu (quặng, than cốc, đá vôi), phản ứng, luyện gang thành thép
+Ứng dụng đơn chất phi kim: than, lưu huỳnh, chlorine | khtn-9-1-lesson-21 | MONG | Chỉ nói ứng dụng phụ thuộc tính chất; thêm ứng dụng cụ thể của C, S, Cl2
+Khác nhau giữa phi kim và kim loại: dẫn điện, nóng chảy, sôi, khối lượng riêng, ion, oxide | khtn-9-1-lesson-21 | MONG | Thiếu so sánh nhiệt độ nóng chảy, sôi, khối lượng riêng; thêm bảng số liệu so sánh
+Hàm lượng các nguyên tố chủ yếu trong vỏ Trái Đất | khtn-9-2-lesson-33 | MONG | Có thứ tự nguyên tố; thiếu số liệu phần trăm khối lượng (O khoảng 46%, Si khoảng 28%)
+Phân loại các dạng chất chủ yếu trong vỏ Trái Đất | khtn-9-2-lesson-33 | DU | -
+Lợi ích kinh tế, xã hội khai thác vỏ Trái Đất; tiết kiệm, tái chế | khtn-9-2-lesson-33 | MONG | Nhấn mạnh tác hại; thiếu lợi ích kinh tế, xã hội (nhiên liệu, vật liệu, việc làm) và lợi ích của tái chế
+Nguồn đá vôi, thành phần; ứng dụng: đá nghiền, CaO, Ca(OH)2, xi măng | khtn-9-2-lesson-34 | DU | -
+Ứng dụng của silicon và hợp chất của silicon | khtn-9-2-lesson-34 | MONG | Chỉ nói silica, silicate; thêm silicon trong chip, pin mặt trời, cát thạch anh
+Sơ lược ngành công nghiệp silicate | khtn-9-2-lesson-34 | DU | -
+Các công đoạn chính sản xuất gốm, thuỷ tinh, xi măng | khtn-9-2-lesson-34 | MONG | Có nguyên liệu; thiếu từng công đoạn (nghiền, trộn, nung, làm nguội, nghiền clinker) rõ ràng
+Khái niệm nhiên liệu hoá thạch | khtn-9-2-lesson-35 | DU | -
+Lợi ích của nhiên liệu hoá thạch và thực trạng khai thác hiện nay | khtn-9-2-lesson-35 | MONG | Có khai thác chung; thiếu lợi ích và thực trạng (sản lượng, trữ lượng, tốc độ cạn kiệt)
+Một số giải pháp hạn chế sử dụng nhiên liệu hoá thạch | khtn-9-2-lesson-35 | MONG | Có giải pháp ngắn; thêm giải pháp cụ thể (nguồn tái tạo, giao thông điện, tiết kiệm)
+Dạng tồn tại phổ biến của carbon: than, kim cương, CO2, carbonate, hữu cơ | khtn-9-2-lesson-35 | MONG | Có CO2, carbonate, hữu cơ; thiếu than, kim cương, than chì (đơn chất carbon)
+Sản phẩm và năng lượng từ đốt than, hợp chất hữu cơ; chu trình carbon | khtn-9-2-lesson-35 | MONG | Có chu trình; thiếu phản ứng cháy than, hợp chất hữu cơ (phương trình, toả nhiệt)
+Nguồn gốc tự nhiên và nhân tạo của methane | khtn-9-2-lesson-35 | THIEU | Thêm methane: đầm lầy, tiêu hoá của gia súc, ruộng lúa, bãi rác, khai thác khí
+CO2 và methane gây hiệu ứng nhà kính, ấm lên toàn cầu | khtn-9-2-lesson-35 | MONG | Có CO2 và khí nhà kính chung; thiếu methane rõ ràng, so sánh mức gây ấm, thí nghiệm mô hình
+Bằng chứng biến đổi khí hậu do ấm lên toàn cầu; dự đoán tác động | khtn-9-2-lesson-35 | THIEU | Thêm bằng chứng (nhiệt độ tăng, băng tan, mực nước biển, thiên tai) và dự báo tác động trước mắt, lâu dài
+Một số biện pháp giảm khí thải CO2 trong nước và toàn cầu | khtn-9-2-lesson-35 | MONG | Có vài biện pháp; thêm biện pháp ở Việt Nam, thoả thuận toàn cầu, trồng rừng, trung hoà carbon
+Khái niệm hợp chất hữu cơ, hoá học hữu cơ | khtn-9-1-lesson-22 | DU | -
+Công thức phân tử, công thức cấu tạo, ý nghĩa; đặc điểm cấu tạo | khtn-9-1-lesson-22 | DU | -
+Phân biệt chất vô cơ hay hữu cơ theo công thức phân tử | khtn-9-1-lesson-22 | MONG | Có khái niệm; thiếu quy tắc nhận biết và ví dụ phân loại (CH4, CO2, C2H6O, Na2CO3)
+Phân loại sơ bộ hợp chất hữu cơ: hydrocarbon và dẫn xuất | khtn-9-1-lesson-22 | DU | -
+Khái niệm hydrocarbon, alkane | khtn-9-1-lesson-22, khtn-9-1-lesson-23 | DU | -
+Viết công thức cấu tạo và gọi tên alkane C1-C4 | khtn-9-1-lesson-23 | MONG | Có tên và công thức phân tử; thiếu công thức cấu tạo triển khai, đồng phân butane và cách gọi tên
+Viết phương trình cháy của butane | khtn-9-1-lesson-23 | MONG | Có phương trình cháy methane; thiếu phương trình cháy butane C4H10 (cân bằng 2C4H10 + 13O2)
+Thí nghiệm đốt butane và tính chất hoá học cơ bản của alkane | khtn-9-1-lesson-23 | MONG | Chỉ nêu phản ứng cháy; thiếu thí nghiệm đốt butane (hiện tượng, nước vôi trong) và nhận xét
+Ứng dụng làm nhiên liệu của alkane | khtn-9-1-lesson-23, khtn-9-2-lesson-25 | DU | -
+Khái niệm alkene | khtn-9-1-lesson-24 | DU | -
+Công thức cấu tạo và tính chất vật lí của ethylene | khtn-9-1-lesson-24 | MONG | Có công thức, thể khí; thiếu màu, mùi, tan trong nước, khối lượng riêng
+Tính chất hoá học ethylene: cháy, làm mất màu bromine, trùng hợp; phương trình | khtn-9-1-lesson-24 | MONG | Có cháy, cộng bromine bằng lời; thiếu phương trình cộng Br2 và phương trình trùng hợp
+Thí nghiệm ethylene: đốt cháy, mất màu nước bromine | khtn-9-1-lesson-24 | MONG | Chỉ nhắc giáo viên biểu diễn; thiếu hiện tượng, giải thích và nhận xét chi tiết
+Ứng dụng ethylene: tổng hợp ethylic alcohol, polyethylene | khtn-9-1-lesson-24 | MONG | Có PE; thiếu tổng hợp ethylic alcohol từ ethylene (cộng nước)
+Khái niệm, thành phần, trạng thái tự nhiên của dầu mỏ, khí thiên nhiên, khí mỏ dầu | khtn-9-2-lesson-25 | DU | -
+Phương pháp khai thác dầu mỏ, khí; sản phẩm chế biến; ứng dụng | khtn-9-2-lesson-25 | MONG | Có chưng cất phân đoạn; thiếu cách khai thác (giàn khoan, bơm), sản phẩm và ứng dụng chi tiết
+Khái niệm nhiên liệu; các dạng nhiên liệu rắn, lỏng, khí | khtn-9-2-lesson-25 | DU | -
+Cách sử dụng nhiên liệu (gas, xăng, dầu hoả, than) và ứng xử thích hợp | khtn-9-2-lesson-25 | MONG | Chỉ nói chung; thêm hướng dẫn an toàn gas, xăng, than tổ ong, phòng cháy nổ và ngộ độc CO
+Công thức phân tử, cấu tạo, đặc điểm cấu tạo ethylic alcohol | khtn-9-2-lesson-26 | DU | -
+Tính chất vật lí ethylic alcohol: trạng thái, màu, mùi vị, tan, khối lượng riêng, sôi | khtn-9-2-lesson-26 | MONG | Thiếu mùi vị, khối lượng riêng, nhiệt độ sôi
+Khái niệm và ý nghĩa của độ cồn | khtn-9-2-lesson-26 | MONG | Có khái niệm; thiếu ví dụ tính độ cồn, ý nghĩa với rượu bia và cồn sát khuẩn
+Tính chất hoá học ethylic alcohol: cháy, phản ứng với natri; phương trình | khtn-9-2-lesson-26 | MONG | Có cháy; thiếu phương trình phản ứng với sodium (2C2H5OH + 2Na)
+Thí nghiệm ethylic alcohol cháy và phản ứng với natri | khtn-9-2-lesson-26 | MONG | Chỉ quan sát qua tài liệu; thiếu mô tả hiện tượng, giải thích và kết luận
+Điều chế ethylic alcohol từ tinh bột và từ ethylene | khtn-9-2-lesson-26, khtn-9-2-lesson-30 | THIEU | Thêm điều chế bằng lên men tinh bột (glucose lên men) và cộng nước vào ethylene, kèm phương trình
+Ứng dụng ethylic alcohol | khtn-9-2-lesson-26 | DU | -
+Tác hại của việc lạm dụng rượu bia | khtn-9-2-lesson-26 | MONG | Có nhắc hại cho sức khoẻ; thiếu tác hại cụ thể (thần kinh, gan, tai nạn giao thông) và luật
+Công thức phân tử, cấu tạo, đặc điểm cấu tạo acetic acid | khtn-9-2-lesson-27 | DU | -
+Tính chất vật lí acetic acid: trạng thái, màu, mùi vị, tan, sôi | khtn-9-2-lesson-27 | MONG | Chỉ có tan trong nước; thiếu trạng thái, màu, mùi vị, khối lượng riêng, nhiệt độ sôi
+Điều chế acetic acid bằng lên men ethylic alcohol | khtn-9-2-lesson-27 | THIEU | Thêm lên men giấm: ethylic alcohol + O2 bằng men giấm tạo acetic acid, phương trình, sản xuất giấm
+Tính chất hoá học acetic acid; phương trình | khtn-9-2-lesson-27 | MONG | Có quỳ tím, base, carbonate, ester hoá; thiếu phản ứng với kim loại, oxide kim loại, phản ứng cháy; thiếu cân bằng
+Thí nghiệm acetic acid với quỳ tím, đá vôi, kim loại, oxide, base, cháy, ester hoá | khtn-9-2-lesson-27 | MONG | Không có thí nghiệm; thêm các bước, hiện tượng và nhận xét từng phản ứng
+Khái niệm ester và phản ứng ester hoá | khtn-9-2-lesson-27 | MONG | Có tạo ethyl acetate; thiếu định nghĩa ester, điều kiện (H2SO4 đặc, đun), phương trình đầy đủ
+Ứng dụng acetic acid (nguyên liệu, làm giấm) | khtn-9-2-lesson-27 | DU | -
+Khái niệm lipid, chất béo, trạng thái tự nhiên, công thức, đặc điểm cấu tạo | khtn-9-2-lesson-28 | DU | -
+Tính chất vật lí chất béo; phản ứng xà phòng hoá; phương trình | khtn-9-2-lesson-28 | MONG | Có xà phòng hoá bằng lời; thiếu phương trình hoá học và điều kiện, hiện tượng
+Vai trò lipid: cấu tạo tế bào, tích luỹ năng lượng | khtn-9-2-lesson-28 | DU | -
+Ứng dụng chất béo; đề xuất sử dụng phù hợp, tránh béo phì | khtn-9-2-lesson-28 | MONG | Chỉ nói chế độ đa dạng; thiếu ứng dụng (xà phòng, dầu ăn, nhiên liệu sinh học) và khuyến nghị tránh béo phì
+Thành phần nguyên tố và công thức chung của carbohydrate | khtn-9-2-lesson-29 | DU | -
+Công thức, trạng thái tự nhiên, tính chất vật lí glucose và saccharose | khtn-9-2-lesson-29 | MONG | Thiếu màu, mùi, khối lượng riêng; mô tả còn ngắn
+Tính chất hoá học glucose (tráng bạc, lên men rượu), saccharose (thuỷ phân); phương trình | khtn-9-2-lesson-29 | MONG | Có tên phản ứng; thiếu phương trình hoá học dạng công thức phân tử (tráng bạc, lên men, thuỷ phân)
+Thí nghiệm phản ứng tráng bạc của glucose | khtn-9-2-lesson-29 | MONG | Chỉ nhắc giáo viên biểu diễn; thiếu các bước, hiện tượng (lớp bạc), giải thích
+Vai trò, ứng dụng glucose và saccharose; sử dụng hợp lí saccharose | khtn-9-2-lesson-29 | MONG | Có cung cấp năng lượng; thiếu ứng dụng (truyền dịch, thực phẩm) và sử dụng hợp lí đường, bệnh tiểu đường
+Trạng thái tự nhiên, tính chất vật lí tinh bột và cellulose | khtn-9-2-lesson-30 | DU | -
+Tính chất hoá học tinh bột, cellulose: thuỷ phân, màu với iodine; phương trình | khtn-9-2-lesson-30 | MONG | Có thuỷ phân bằng lời; thiếu phương trình (C6H10O5)n + nH2O và điều kiện
+Thí nghiệm thuỷ phân và phản ứng màu iodine của tinh bột | khtn-9-2-lesson-30 | MONG | Có hiện tượng với iodine; thiếu thí nghiệm có bước, thí nghiệm thuỷ phân và nhận xét
+Ứng dụng tinh bột, cellulose; sự tạo thành trong cây xanh; vai trò | khtn-9-2-lesson-30 | MONG | Có vai trò; thiếu sự tạo thành qua quang hợp và ứng dụng sản xuất (giấy, sợi, bia rượu)
+Tầm quan trọng của sự tạo thành tinh bột, cellulose trong cây xanh | khtn-9-2-lesson-30 | MONG | Chỉ có dự trữ, nâng đỡ; thiếu liên hệ quang hợp và vai trò với hệ sinh thái
+Nhận biết lương thực, thực phẩm giàu tinh bột; sử dụng hợp lí | khtn-9-2-lesson-30 | MONG | Chỉ có gạo, ngô, khoai; thêm danh sách thực phẩm giàu tinh bột và khuyến nghị sử dụng hợp lí
+Khái niệm, cấu tạo phân tử protein (amino acid, liên kết peptit), khối lượng phân tử | khtn-9-2-lesson-31 | MONG | Có amino acid, thiếu liên kết peptit và khối lượng phân tử lớn
+Tính chất hoá học protein: thuỷ phân, đông tụ, phân huỷ khi đun mạnh | khtn-9-2-lesson-31 | MONG | Có thuỷ phân, biến tính; thiếu đông tụ bởi acid, base và phân huỷ khi đun mạnh (mùi khét)
+Thí nghiệm protein đông tụ bởi HCl, nhiệt độ; phân huỷ khi đun mạnh | khtn-9-2-lesson-31 | MONG | Chỉ có luộc trứng; thiếu thí nghiệm với HCl và đốt sợi, hiện tượng
+Phân biệt protein (len, tơ tằm) với chất khác (tơ nylon) | khtn-9-2-lesson-31 | THIEU | Thêm cách phân biệt bằng đốt (mùi khét, tro) len, tơ tằm với tơ nylon
+Vai trò của protein đối với cơ thể người | khtn-9-2-lesson-31 | DU | -
+Khái niệm polymer, monomer, mắt xích; cấu tạo, phân loại | khtn-9-2-lesson-32 | DU | -
+Tính chất vật lí chung của polymer | khtn-9-2-lesson-32 | DU | -
+Phương trình điều chế PE, PP từ monomer | khtn-9-2-lesson-32 | MONG | Có PE bằng lời; thiếu phương trình hoá học PE, PP bằng công thức cấu tạo
+Chất dẻo, tơ, cao su, composite; sử dụng, bảo quản đồ dùng an toàn | khtn-9-2-lesson-32 | MONG | Có chất dẻo, cao su, tơ; thiếu composite và cách sử dụng, bảo quản an toàn trong gia đình
+Ứng dụng PE; ô nhiễm do polymer không phân huỷ; cách hạn chế | khtn-9-2-lesson-32, khtn-9-1-lesson-24 | DU | -
+Khái niệm di truyền, biến dị | khtn-9-2-lesson-36 | DU | -
+Gene quy định di truyền, biến dị; gene là trung tâm di truyền học | khtn-9-2-lesson-36 | MONG | Có gene, allele; thiếu nêu gene quy định di truyền và biến dị, vai trò trung tâm
+Ý tưởng Mendel là cơ sở nghiên cứu nhân tố di truyền (gene) | khtn-9-2-lesson-36 | DU | -
+Thuật ngữ: tính trạng, thuần chủng, tương phản, trội, lặn, kiểu hình, kiểu gene | khtn-9-2-lesson-36, khtn-9-2-lesson-37 | MONG | Thiếu thuần chủng, cặp tính trạng tương phản, trội lặn rõ ràng; thêm thuật ngữ và ví dụ đậu Hà Lan
+Phân biệt, sử dụng kí hiệu P, F1, F2 | khtn-9-2-lesson-37 | THIEU | Thêm kí hiệu P, F1, F2, x, giao tử, cách viết sơ đồ lai
+Quy luật phân li; giải thích kết quả thí nghiệm của Mendel | khtn-9-2-lesson-37 | MONG | Có phát biểu; thiếu thí nghiệm lai 1 cặp (3:1), sơ đồ lai P, F1, F2 và giải thích
+Thí nghiệm lai phân tích; vai trò | khtn-9-2-lesson-37 | THIEU | Thêm lai phân tích: khái niệm, sơ đồ lai, vai trò xác định kiểu gene
+Quy luật phân li độc lập, tổ hợp tự do; giải thích | khtn-9-2-lesson-37 | MONG | Có AaBb x AaBb 9:3:3:1; thiếu thí nghiệm hạt vàng trơn x xanh nhăn, sơ đồ lai và phát biểu quy luật
+Khái niệm nucleic acid; DNA và RNA | khtn-9-2-lesson-38 | DU | -
+Cấu trúc xoắn kép của DNA, 4 loại nucleotide, nguyên tắc bổ sung | khtn-9-2-lesson-38 | DU | -
+Chức năng của DNA: lưu giữ, bảo quản, truyền đạt thông tin di truyền | khtn-9-2-lesson-38 | MONG | Có lưu giữ thông tin; thiếu bảo quản và truyền đạt (qua tái bản, phân bào)
+Vì sao 4 loại nucleotide tạo sự đa dạng của DNA | khtn-9-2-lesson-38 | DU | -
+RNA một mạch, 4 loại ribonucleotide | khtn-9-2-lesson-38 | DU | -
+Phân biệt các loại RNA theo chức năng | khtn-9-2-lesson-38 | DU | -
+Khái niệm gene | khtn-9-2-lesson-38, khtn-9-2-lesson-36 | DU | -
+Khái niệm đột biến gene; ví dụ; ý nghĩa và tác hại | khtn-9-2-lesson-41 | MONG | Thiếu ví dụ cụ thể (bệnh hồng cầu hình liềm, bạch tạng) và nêu rõ tác hại, có lợi
+Tính đặc trưng cá thể hệ gene; ứng dụng phân tích DNA (huyết thống, tội phạm) | khtn-9-2-lesson-48 | MONG | Chỉ có nhận dạng; thiếu tính đặc trưng cá thể của hệ gene và giải thích cách phân tích DNA
+Mô tả sơ lược quá trình tái bản DNA | khtn-9-2-lesson-39 | DU | -
+Khái niệm phiên mã | khtn-9-2-lesson-39 | DU | -
+Khái niệm mã di truyền; đa dạng mã di truyền; ý nghĩa | khtn-9-2-lesson-40 | MONG | Có codon; thiếu khái niệm mã di truyền, 64 bộ ba, tính đa dạng và ý nghĩa
+Khái niệm dịch mã | khtn-9-2-lesson-40 | DU | -
+Mối quan hệ DNA - RNA - protein - tính trạng; ý nghĩa | khtn-9-2-lesson-40 | DU | -
+Cơ sở sự đa dạng tính trạng của các loài từ gene đến tính trạng | khtn-9-2-lesson-40 | MONG | Có ví dụ enzyme sắc tố; thiếu giải thích đa dạng loài từ khác biệt gene và protein
+Khái niệm nhiễm sắc thể; mỗi loài có bộ NST đặc trưng | khtn-9-2-lesson-42 | DU | -
+Hình dạng NST kì giữa với tâm động, các cánh | khtn-9-2-lesson-42 | MONG | Có tâm động, chromatid; thiếu hình NST kì giữa với các cánh và các dạng hình NST
+Cấu trúc NST có lõi DNA và sự sắp xếp gene | khtn-9-2-lesson-42 | MONG | Có DNA liên kết protein; thiếu sơ đồ gói DNA và sự sắp xếp gene trên NST
+Phân biệt bộ NST lưỡng bội, đơn bội; ví dụ | khtn-9-2-lesson-42 | DU | -
+Khái niệm đột biến NST; ví dụ; ý nghĩa và tác hại | khtn-9-2-lesson-46 | MONG | Có ví dụ Down; thiếu ý nghĩa, tác hại và ví dụ thực vật đa bội (dưa hấu, lúa)
+Quan sát tiêu bản NST dưới kính hiển vi | khtn-9-2-lesson-42 | THIEU | Thêm thực hành quan sát tiêu bản NST: các bước, hình, nhận biết NST
+Khái niệm nguyên phân (hình vẽ, sơ đồ) | khtn-9-2-lesson-43 | MONG | Có mô tả; thiếu các kì và hình sơ đồ nguyên phân
+Khái niệm giảm phân (hình vẽ, sơ đồ) | khtn-9-2-lesson-43 | MONG | Có hai lần phân chia; thiếu các kì, hình sơ đồ giảm phân
+Phân biệt nguyên phân và giảm phân; ý nghĩa; quan hệ trong sinh sản hữu tính | khtn-9-2-lesson-43 | MONG | Thiếu bảng so sánh và ý nghĩa trong di truyền; chỉ có thụ tinh duy trì bộ NST
+NST vừa mang thông tin di truyền vừa là đơn vị truyền đạt qua thế hệ | khtn-9-2-lesson-42, khtn-9-2-lesson-43 | MONG | Thiếu nêu rõ nhận định này (mang gene, truyền qua phân bào và giảm phân, thụ tinh)
+Cơ chế biến dị tổ hợp qua giảm phân và thụ tinh; sơ đồ lai 2 cặp gene | khtn-9-2-lesson-43, khtn-9-2-lesson-37 | MONG | Có đề cập biến dị tổ hợp; thiếu sơ đồ giảm phân và thụ tinh minh hoạ lai 2 cặp gene
+Ứng dụng và ví dụ của nguyên phân, giảm phân trong thực tiễn | khtn-9-2-lesson-43 | MONG | Có nguyên phân sinh trưởng; thiếu ví dụ ứng dụng (giâm cành, nuôi cấy mô, lai tạo giống)
+Khái niệm NST giới tính, NST thường | khtn-9-2-lesson-44 | DU | -
+Cơ chế xác định giới tính; yếu tố ảnh hưởng phân hoá giới tính | khtn-9-2-lesson-44 | MONG | Có XX XY; thiếu yếu tố môi trường, hormone ảnh hưởng đến phân hoá giới tính
+Di truyền liên kết qua sơ đồ lai; phân biệt với phân li độc lập; ứng dụng | khtn-9-2-lesson-45 | MONG | Có khái niệm, so sánh; thiếu sơ đồ lai ruồi giấm và ứng dụng thực tiễn
+Ví dụ tính trạng ở người | khtn-9-2-lesson-47 | MONG | Thiếu ví dụ tính trạng thông thường (nhóm máu, màu mắt, tóc quăn, tính trạng trội, lặn)
+Khái niệm bệnh và tật di truyền ở người | khtn-9-2-lesson-47 | MONG | Có ví dụ; thiếu định nghĩa bệnh di truyền và tật di truyền
+Tác nhân gây bệnh di truyền: phóng xạ, hoá chất, thuốc trừ sâu, diệt cỏ | khtn-9-2-lesson-47 | MONG | Chỉ nhắc khói thuốc, hoá chất độc, bức xạ; thiếu phóng xạ từ thử vũ khí, hoá chất công nghiệp, thuốc trừ sâu
+Kể tên hội chứng và bệnh di truyền: Down, Turner, câm điếc, bạch tạng | khtn-9-2-lesson-47 | MONG | Có Down, mù màu; thiếu Turner, câm điếc bẩm sinh, bạch tạng
+Kể tên một số tật di truyền (hở khe môi, hàm; dính ngón tay) | khtn-9-2-lesson-47 | THIEU | Thêm các tật di truyền: hở khe môi, hàm, dính ngón tay; hình ảnh, đặc điểm
+Tìm hiểu bệnh di truyền ở địa phương | khtn-9-2-lesson-47 | THIEU | Thêm hướng dẫn tìm hiểu: phiếu, thông tin y tế, lưu ý bảo mật
+Vai trò di truyền học với hôn nhân; chọn giới tính; cấm kết hôn gần huyết thống | khtn-9-2-lesson-47 | THIEU | Thêm tác hại kết hôn gần huyết thống, tư vấn di truyền hôn nhân, quan điểm chọn giới tính
+Tìm hiểu tuổi kết hôn ở địa phương | khtn-9-2-lesson-47 | THIEU | Thêm quy định tuổi kết hôn và hướng dẫn tìm hiểu ở địa phương
+Ứng dụng công nghệ di truyền trong y học, pháp y, làm sạch môi trường, nông nghiệp, an toàn sinh học | khtn-9-2-lesson-48 | MONG | Có nông nghiệp, y học, nhận dạng; thiếu làm sạch môi trường (vi sinh vật xử lí) và an toàn sinh học
+Vấn đề đạo đức sinh học trong nghiên cứu, ứng dụng công nghệ di truyền | khtn-9-2-lesson-48 | MONG | Có nhắc đạo đức và quyền riêng tư; thiếu ví dụ (nhân bản, chỉnh sửa gene người, GMO)
+Tìm hiểu sản phẩm ứng dụng công nghệ di truyền tại địa phương | khtn-9-2-lesson-48 | THIEU | Thêm hướng dẫn tìm hiểu sản phẩm (giống cây biến đổi gene, vaccine, giống mới) ở địa phương
+Khái niệm tiến hoá | khtn-9-2-lesson-49 | DU | -
+Khái niệm chọn lọc nhân tạo | khtn-9-2-lesson-49 | DU | -
+Bằng chứng chọn lọc nhân tạo tạo đa dạng và thích nghi vật nuôi, cây trồng | khtn-9-2-lesson-49 | MONG | Có ví dụ cải Brassica; thiếu vật nuôi (chó, gà, lợn) và bằng chứng từ dạng hoang dại
+Khái niệm chọn lọc tự nhiên; mô tả quá trình qua hình, sơ đồ | khtn-9-2-lesson-49 | MONG | Có khái niệm; thiếu sơ đồ, hình mô tả quá trình chọn lọc tự nhiên
+Phân tích tiến hoá thích nghi; vai trò chọn lọc tự nhiên | khtn-9-2-lesson-49 | MONG | Thiếu ví dụ phân tích (bướm sâu đo, vi khuẩn kháng thuốc) về vai trò chọn lọc tự nhiên
+Quan điểm của Lamarck về cơ chế tiến hoá | khtn-9-2-lesson-50 | DU | -
+Quan điểm của Darwin về cơ chế tiến hoá | khtn-9-2-lesson-50 | DU | -
+Luận điểm thuyết tiến hoá tổng hợp hiện đại: nguồn biến dị, nhân tố tiến hoá, tiến hoá lớn | khtn-9-2-lesson-50 | MONG | Có đột biến, tái tổ hợp, chọn lọc, dòng gene, biến động; thiếu nguồn biến dị của quần thể và thuyết rõ tiến hoá lớn
+Sự phát triển của sinh giới qua sơ đồ; sinh vật nhân thực từ nhân sơ | khtn-9-2-lesson-51 | MONG | Có các đại địa chất; thiếu nguồn gốc nhân thực từ nhân sơ (nội cộng sinh) và sơ đồ
+Khái quát sự hình thành loài người | khtn-9-2-lesson-51 | MONG | Chỉ nhắc loài người ở đại Tân sinh; thiếu các giai đoạn tiến hoá (vượn người, Homo habilis, erectus, sapiens)

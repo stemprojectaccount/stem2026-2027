@@ -21,6 +21,14 @@ Khi em bơm xe đạp, nếu thanh kim loại chạm vào vành xe tại một �
 - Đường thẳng và đường tròn tiếp xúc nhau khi $d = R$. Hai đối tượng có một điểm chung duy nhất, đường thẳng được gọi là tiếp tuyến.
 - Đường thẳng và đường tròn không giao nhau khi $d > R$. Hai đối tượng không có điểm chung nào.
 
+**Dấu hiệu nhận biết tiếp tuyến.** Nếu một đường thẳng đi qua một điểm của đường tròn và vuông góc với bán kính tại điểm đó thì đường thẳng ấy là tiếp tuyến của đường tròn. Ngược lại, tiếp tuyến vuông góc với bán kính đi qua tiếp điểm.
+
+**Hai tiếp tuyến cắt nhau.** Từ điểm $M$ nằm ngoài đường tròn $(O)$ kẻ hai tiếp tuyến $MA$, $MB$ ($A$, $B$ là tiếp điểm). Khi đó:
+- $MA = MB$.
+- $MO$ là tia phân giác của góc $AMB$.
+- $OM$ là tia phân giác của góc $AOB$.
+Lí do: hai tam giác vuông $OAM$ và $OBM$ có $OA = OB$ (bán kính) và chung cạnh huyền $OM$ nên bằng nhau.
+
 ## Ví dụ
 **Ví dụ 1.** Cho đường tròn $(O; 5\text{ cm})$ và đường thẳng $a$. Biết khoảng cách từ $O$ đến đường thẳng $a$ là $d = 3\text{ cm}$. Xác định vị trí tương đối của đường thẳng $a$ và đường tròn $(O)$.
 Bước 1. So sánh khoảng cách $d$ và bán kính $R$, ta có $3 < 5$, suy ra $d < R$.
@@ -29,6 +37,11 @@ Bước 2. Kết luận đường thẳng $a$ và đường tròn $(O)$ cắt nh
 **Ví dụ 2.** Cho đường tròn $(O)$ bán kính $R = 4\text{ cm}$ và điểm $H$ nằm trên đường thẳng $b$ sao cho đoạn thẳng $OH = 4\text{ cm}$. Xác định vị trí tương đối.
 Bước 1. Khoảng cách từ tâm $O$ đến đường thẳng $b$ là $d = OH = 4\text{ cm}$.
 Bước 2. Vì $d = R = 4\text{ cm}$, đường thẳng $b$ và đường tròn $(O)$ tiếp xúc nhau.
+
+**Ví dụ 3.** Cho tam giác $ABC$ có $AB = 3$, $AC = 4$, $BC = 5$. Chứng minh $AC$ là tiếp tuyến của đường tròn $(B; 3)$.
+Ta có $AB^2 + AC^2 = 9 + 16 = 25 = BC^2$ nên tam giác vuông tại $A$, tức $AC \perp AB$. Điểm $A$ thuộc đường tròn $(B; 3)$ vì $BA = 3$, và $AC$ vuông góc với bán kính $BA$ tại $A$. Vậy $AC$ là tiếp tuyến.
+
+**Ví dụ 4.** Đường tròn $(O; 3\text{ cm})$, điểm $M$ có $OM = 5$ cm, $MA$ là tiếp tuyến tại $A$. Tam giác $OAM$ vuông tại $A$ nên $MA = \sqrt{5^2 - 3^2} = 4$ cm.
 
 ## Dễ nhầm
 - Nhầm lẫn giữa số điểm chung và độ dài đoạn thẳng $d$ so với bán kính $R$.
@@ -70,3 +83,19 @@ C. Không có điểm chung với đường tròn.
 D. Đi qua tâm của đường tròn.
 Đáp án: A
 Giải thích: Khoảng cách từ tâm đến đường thẳng bằng bán kính ($d = R$) nên đường thẳng tiếp xúc với đường tròn, tức là tiếp tuyến của đường tròn đi qua điểm $I$.
+
+5. Từ điểm $M$ ngoài đường tròn $(O; 6\text{ cm})$ kẻ tiếp tuyến $MA$. Biết $OM = 10$ cm. Độ dài $MA$ là
+A. $4$ cm
+B. $8$ cm
+C. $12$ cm
+D. $16$ cm
+Đáp án: B
+Giải thích: Tam giác $OAM$ vuông tại $A$ nên $MA = \sqrt{10^2 - 6^2} = \sqrt{64} = 8$ cm.
+
+6. Từ điểm $M$ kẻ hai tiếp tuyến $MA$, $MB$ tới đường tròn $(O)$, biết $\widehat{AMB} = 60^\circ$. Số đo góc $\widehat{AMO}$ là
+A. $60^\circ$
+B. $120^\circ$
+C. $30^\circ$
+D. $90^\circ$
+Đáp án: C
+Giải thích: $MO$ là tia phân giác của góc $AMB$ nên $\widehat{AMO} = 60^\circ : 2 = 30^\circ$.

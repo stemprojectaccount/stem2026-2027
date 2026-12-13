@@ -1,0 +1,83 @@
+### khtn-9-1-lesson-14
+ke-hoach/sgk/bai/khtn-9-1/khtn-9-1-lesson-14.md
+- [MONG] Thí nghiệm khi số đường sức từ biến thiên thì xuất hiện dòng điện cảm ứng → Có mô tả nam châm và cuộn dây; thiếu các bước thí nghiệm, nhiều cách làm biến thiên và kết luận
+- [MONG] Thí nghiệm nêu nguyên tắc tạo dòng điện xoay chiều → Có nguyên tắc; thiếu mô hình máy phát điện, đồ thị dòng xoay chiều và thí nghiệm
+- [MỎNG] bài mới có 1650 kí tự
+
+### khtn-9-1-lesson-15
+ke-hoach/sgk/bai/khtn-9-1/khtn-9-1-lesson-15.md
+- [MỎNG] bài mới có 1535 kí tự
+
+### khtn-9-1-lesson-16
+ke-hoach/sgk/bai/khtn-9-1/khtn-9-1-lesson-16.md
+- [MONG] Ưu điểm và nhược điểm của năng lượng hoá thạch → Có hữu hạn và phát thải; thiếu ưu điểm (năng lượng lớn, giá, dễ dùng) so sánh rõ
+- [MONG] Ví dụ đốt nhiên liệu hoá thạch gây ô nhiễm môi trường → Chỉ nói chung; thêm ví dụ cụ thể (SO2 mưa acid, bụi mịn, khí thải nhà máy nhiệt điện, xe cộ)
+- [THIEU] Thảo luận giá nhiên liệu phụ thuộc chi phí khai thác → Thêm thảo luận chi phí khai thác, vận chuyển, chế biến, thuế, cung cầu ảnh hưởng giá nhiên liệu
+- [MONG] Thảo luận biện pháp sử dụng hiệu quả năng lượng và bảo vệ môi trường → Chỉ nêu ngắn; thêm hoạt động thảo luận, đề xuất biện pháp ở gia đình, trường học
+- [MỎNG] bài mới có 1719 kí tự
+
+### khtn-9-1-lesson-17
+ke-hoach/sgk/bai/khtn-9-1/khtn-9-1-lesson-17.md
+- [MONG] Ưu và nhược điểm năng lượng Mặt Trời, gió, sóng biển, dòng sông → Có Mặt Trời, gió, thuỷ điện; thiếu năng lượng sóng biển và so sánh ưu nhược rõ từng nguồn
+- [MỎNG] bài mới có 1599 kí tự
+
+### khtn-9-1-lesson-18
+ke-hoach/sgk/bai/khtn-9-1/khtn-9-1-lesson-18.md
+- [MONG] Tính chất hoá học kim loại: với phi kim, nước, HCl, dung dịch muối → Có O2, S, HCl, muối; thiếu tác dụng với chlorine và với nước (K, Na, Ca) phương trình cụ thể
+- [MONG] Khác biệt tính chất giữa nhôm, sắt, vàng... → Chỉ nói mức độ khác nhau; thêm bảng so sánh Al, Fe, Au, Cu (dẫn điện, nhẹ, bền, ăn mòn)
+- [MỎNG] bài mới có 1458 kí tự
+
+### khtn-9-1-lesson-19
+ke-hoach/sgk/bai/khtn-9-1/khtn-9-1-lesson-19.md
+- [MONG] Thí nghiệm kim loại với nước, HCl → Thiếu mô tả thí nghiệm, hiện tượng (Na, Mg, Zn, Fe, Cu) và phương trình; thêm hình thí nghiệm
+- [MỎNG] bài mới có 1530 kí tự
+
+### khtn-9-1-lesson-20
+ke-hoach/sgk/bai/khtn-9-1/khtn-9-1-lesson-20.md
+- [MONG] Tách sắt khỏi iron(III) oxide bằng CO; nhôm bằng điện phân; kẽm từ ZnS → Có Fe và Al sơ lược; thiếu sơ đồ điện phân Al2O3 và quá trình tách kẽm từ ZnS (nung, khử bằng C)
+- [MONG] Giải thích vì sao dùng kim loại dưới dạng hợp kim → Chỉ có độ bền, cứng, chống ăn mòn; thêm ví dụ so sánh với kim loại nguyên chất
+- [MONG] Thành phần, tính chất của một số hợp kim phổ biến → Chỉ có thép; thêm gang, đồng thau, duralumin, inox: thành phần và ứng dụng
+- [THIEU] Các giai đoạn sản xuất gang và thép trong lò cao → Thêm sơ đồ lò cao, nguyên liệu (quặng, than cốc, đá vôi), phản ứng, luyện gang thành thép
+- [MỎNG] bài mới có 1588 kí tự
+
+### khtn-9-1-lesson-21
+ke-hoach/sgk/bai/khtn-9-1/khtn-9-1-lesson-21.md
+- [MONG] Ứng dụng đơn chất phi kim: than, lưu huỳnh, chlorine → Chỉ nói ứng dụng phụ thuộc tính chất; thêm ứng dụng cụ thể của C, S, Cl2
+- [MONG] Khác nhau giữa phi kim và kim loại: dẫn điện, nóng chảy, sôi, khối lượng riêng, ion, oxide → Thiếu so sánh nhiệt độ nóng chảy, sôi, khối lượng riêng; thêm bảng số liệu so sánh
+- [MỎNG] bài mới có 1591 kí tự
+
+### khtn-9-1-lesson-22
+ke-hoach/sgk/bai/khtn-9-1/khtn-9-1-lesson-22.md
+- [MONG] Phân biệt chất vô cơ hay hữu cơ theo công thức phân tử → Có khái niệm; thiếu quy tắc nhận biết và ví dụ phân loại (CH4, CO2, C2H6O, Na2CO3)
+- [MỎNG] bài mới có 1465 kí tự
+
+### khtn-9-1-lesson-23
+ke-hoach/sgk/bai/khtn-9-1/khtn-9-1-lesson-23.md
+- [MONG] Viết công thức cấu tạo và gọi tên alkane C1-C4 → Có tên và công thức phân tử; thiếu công thức cấu tạo triển khai, đồng phân butane và cách gọi tên
+- [MONG] Viết phương trình cháy của butane → Có phương trình cháy methane; thiếu phương trình cháy butane C4H10 (cân bằng 2C4H10 + 13O2)
+- [MONG] Thí nghiệm đốt butane và tính chất hoá học cơ bản của alkane → Chỉ nêu phản ứng cháy; thiếu thí nghiệm đốt butane (hiện tượng, nước vôi trong) và nhận xét
+- [MỎNG] bài mới có 1384 kí tự
+
+### khtn-9-1-lesson-24
+ke-hoach/sgk/bai/khtn-9-1/khtn-9-1-lesson-24.md
+- [MONG] Công thức cấu tạo và tính chất vật lí của ethylene → Có công thức, thể khí; thiếu màu, mùi, tan trong nước, khối lượng riêng
+- [MONG] Tính chất hoá học ethylene: cháy, làm mất màu bromine, trùng hợp; phương trình → Có cháy, cộng bromine bằng lời; thiếu phương trình cộng Br2 và phương trình trùng hợp
+- [MONG] Thí nghiệm ethylene: đốt cháy, mất màu nước bromine → Chỉ nhắc giáo viên biểu diễn; thiếu hiện tượng, giải thích và nhận xét chi tiết
+- [MONG] Ứng dụng ethylene: tổng hợp ethylic alcohol, polyethylene → Có PE; thiếu tổng hợp ethylic alcohol từ ethylene (cộng nước)
+- [MỎNG] bài mới có 1438 kí tự
+
+### khtn-9-2-lesson-25
+ke-hoach/sgk/bai/khtn-9-2/khtn-9-2-lesson-25.md
+- [MONG] Phương pháp khai thác dầu mỏ, khí; sản phẩm chế biến; ứng dụng → Có chưng cất phân đoạn; thiếu cách khai thác (giàn khoan, bơm), sản phẩm và ứng dụng chi tiết
+- [MONG] Cách sử dụng nhiên liệu (gas, xăng, dầu hoả, than) và ứng xử thích hợp → Chỉ nói chung; thêm hướng dẫn an toàn gas, xăng, than tổ ong, phòng cháy nổ và ngộ độc CO
+- [MỎNG] bài mới có 1586 kí tự
+
+### khtn-9-2-lesson-26
+ke-hoach/sgk/bai/khtn-9-2/khtn-9-2-lesson-26.md
+- [MONG] Tính chất vật lí ethylic alcohol: trạng thái, màu, mùi vị, tan, khối lượng riêng, sôi → Thiếu mùi vị, khối lượng riêng, nhiệt độ sôi
+- [MONG] Khái niệm và ý nghĩa của độ cồn → Có khái niệm; thiếu ví dụ tính độ cồn, ý nghĩa với rượu bia và cồn sát khuẩn
+- [MONG] Tính chất hoá học ethylic alcohol: cháy, phản ứng với natri; phương trình → Có cháy; thiếu phương trình phản ứng với sodium (2C2H5OH + 2Na)
+- [MONG] Thí nghiệm ethylic alcohol cháy và phản ứng với natri → Chỉ quan sát qua tài liệu; thiếu mô tả hiện tượng, giải thích và kết luận
+- [THIEU] Điều chế ethylic alcohol từ tinh bột và từ ethylene → Thêm điều chế bằng lên men tinh bột (glucose lên men) và cộng nước vào ethylene, kèm phương trình
+- [MONG] Tác hại của việc lạm dụng rượu bia → Có nhắc hại cho sức khoẻ; thiếu tác hại cụ thể (thần kinh, gan, tai nạn giao thông) và luật
+- [MỎNG] bài mới có 1643 kí tự

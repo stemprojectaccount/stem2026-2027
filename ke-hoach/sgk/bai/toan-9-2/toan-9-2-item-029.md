@@ -25,10 +25,23 @@ videos:
 ## Kiến thức cần nhớ
 Em muốn vẽ hình học nhanh chóng và chính xác mà không cần dùng thước hay compa thì làm thế nào nhỉ. Phần mềm GeoGebra chính là công cụ hỗ trợ rất tốt cho việc này. Khởi động phần mềm, em sẽ thấy màn hình chính gồm vùng làm việc để vẽ hình và thanh công cụ chứa các biểu tượng điểm, đường thẳng, đường tròn. Để vẽ một đoạn thẳng, em chọn công cụ đoạn thẳng trên thanh menu rồi nhấp chuột vào hai điểm bất kỳ trên màn hình. Để vẽ đường tròn, em chọn công cụ đường tròn, nhấp chuột chọn tâm và kéo ra một điểm trên bán kính mong muốn. Em cũng có thể dùng công cụ đa giác để vẽ các hình tam giác hoặc tứ giác bằng cách nối các đỉnh lại với nhau. Các lệnh này giúp em tạo ra các hình vẽ trực quan, phục vụ tốt cho việc học hình học ở cấp Trung học cơ sở.
 
+**Công cụ vẽ hình thường dùng.**
+- Đa giác đều: chọn công cụ Đa giác đều, nhấp hai điểm làm một cạnh, rồi nhập số đỉnh. Có thể gõ lệnh Polygon(A, B, 6) để vẽ lục giác đều có cạnh $AB$.
+- Tam giác vuông: vẽ đoạn $AB$, dựng đường thẳng vuông góc với $AB$ tại $A$, lấy điểm $C$ trên đường vuông góc rồi nối thành tam giác.
+- Đường tròn ngoại tiếp: dùng công cụ Đường tròn đi qua ba điểm hoặc lệnh Circle(A, B, C).
+- Góc: dùng công cụ Góc để đo số đo góc, hoặc lệnh Angle(A, B, C).
+- Phép quay: chọn công cụ Quay quanh một điểm, nhấp hình cần quay, nhấp tâm quay rồi nhập số đo góc, hoặc gõ lệnh Rotate(hình, góc, tâm).
+
 ## Ví dụ
 **Ví dụ 1.** Em hãy nêu các bước cơ bản để vẽ một hình tam giác đơn giản bằng phần mềm GeoGebra.
 Bước 1. Mở phần mềm GeoGebra, chọn công cụ Đoạn thẳng trên thanh công cụ và nhấp chuột vẽ cạnh đáy của tam giác.
 Bước 2. Chọn tiếp công cụ Đoạn thẳng, nối từ hai đầu mút của cạnh đáy đến một điểm mới trên màn hình để tạo thành ba cạnh của tam giác.
+
+**Ví dụ 2.** Vẽ lục giác đều và đường tròn ngoại tiếp. Dùng công cụ Đa giác đều nối hai điểm $A$, $B$ rồi nhập $6$. Dùng công cụ Đường tròn đi qua ba điểm để chọn ba đỉnh liên tiếp. Em thấy tâm đường tròn trùng tâm lục giác và mọi đỉnh nằm trên đường tròn.
+
+**Ví dụ 3.** Quay tam giác $ABC$ quanh điểm $O$ một góc $60^\circ$. Chọn công cụ Quay quanh một điểm, nhấp vào tam giác, nhấp điểm $O$, nhập $60^\circ$ rồi xác nhận. Ảnh $A'B'C'$ xuất hiện; em đo thấy $A'B' = AB$, tức phép quay giữ nguyên độ dài.
+
+**Ví dụ 4.** Vẽ tam giác vuông $ABC$ vuông tại $A$, dựng đường tròn qua $A$, $B$, $C$. Em thấy tâm đường tròn là trung điểm của cạnh huyền $BC$.
 
 ## Dễ nhầm
 - Nhầm lẫn giữa công cụ đường thẳng kéo dài vô hạn và công cụ đoạn thẳng có độ dài giới hạn.
@@ -70,3 +83,19 @@ C. Công cụ vẽ tam giác đều tự động.
 D. Công cụ vẽ tia số nằm ngang.
 Đáp án: B
 Giải thích: Công cụ đường tròn qua một điểm giúp em xác định tâm và một điểm nằm trên đường tròn để vẽ hình tròn nhanh chóng.
+
+5. Để vẽ nhanh một hình lục giác đều trong GeoGebra, em nên dùng công cụ nào?
+A. Công cụ Đoạn thẳng nối sáu điểm bất kì
+B. Công cụ Đường tròn rồi nhập sáu bán kính
+C. Công cụ Đa giác đều rồi nhập số đỉnh là $6$
+D. Công cụ Đường thẳng song song
+Đáp án: C
+Giải thích: Công cụ Đa giác đều cần hai điểm làm một cạnh và số đỉnh, nên nhập $6$ sẽ được lục giác đều.
+
+6. Để xoay một tam giác quanh điểm $O$ góc $60^\circ$ trong GeoGebra, em dùng công cụ nào?
+A. Đối xứng qua một đường thẳng
+B. Tịnh tiến theo vectơ
+C. Phóng to theo tâm
+D. Quay quanh một điểm
+Đáp án: D
+Giải thích: Công cụ Quay quanh một điểm cho phép chọn hình, tâm quay và số đo góc quay.

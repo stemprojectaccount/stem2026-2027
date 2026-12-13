@@ -26,11 +26,44 @@ Nghỉ hè, Long (14 tuổi) được một xưởng gỗ nhận vào đứng m�
 | Người lao động | Nhận đủ lương, được nghỉ ngơi | Làm đúng hợp đồng, nội quy |
 | Người sử dụng lao động | Tuyển, phân công, quản lí | Trả lương đúng hạn, giữ an toàn |
 
+**Tầm quan trọng của lao động:**
+- Với cá nhân: có thu nhập, rèn sức khoẻ, kĩ năng, ý chí, tìm thấy niềm vui khi làm ra sản phẩm có ích.
+- Với gia đình: có thêm thu nhập, việc nhà được chia sẻ, các thành viên gắn bó.
+- Với xã hội: tạo ra của cải vật chất, dịch vụ, góp phần phát triển kinh tế.
+Ví dụ: bác nông dân trồng lúa nuôi sống nhiều người; cô y tá chăm sóc người bệnh; em quét lớp giúp lớp sạch đẹp.
+
+**Mẫu hợp đồng lao động đơn giản (ví dụ minh hoạ):**
+- Bên A (người sử dụng lao động): họ tên, địa chỉ.
+- Bên B (người lao động): họ tên, ngày sinh, địa chỉ.
+- Công việc, địa điểm: ví dụ bán hàng ở cửa hàng tạp hoá.
+- Thời hạn hợp đồng: từ ngày ... đến ngày ...
+- Giờ làm, ngày nghỉ.
+- Tiền lương: mức lương, ngày trả.
+- Bảo hộ lao động, an toàn.
+- Quyền và nghĩa vụ hai bên; chữ kí hai bên.
+Với người dưới 15 tuổi, hợp đồng cần có sự đồng ý của cha mẹ hoặc người đại diện.
+
+**Lao động vừa sức, phù hợp lứa tuổi:**
+- Ở nhà: dọn dẹp, nấu ăn đơn giản, chăm em, giặt đồ nhỏ.
+- Ở trường, lớp: trực nhật, chăm cây, giữ vệ sinh.
+- Ở cộng đồng: dọn vệ sinh khu phố, trồng cây, quyên góp.
+- Lập kế hoạch: viết việc, ngày làm, thời gian; không ảnh hưởng giờ học.
+
 ## Ví dụ
 **Ví dụ 1.** Nhận xét việc xưởng gỗ nhận Long.
 Bước 1. Long 14 tuổi, chỉ được làm việc nhẹ. Đứng máy cưa là việc nguy hiểm.
 Bước 2. Thuê người dưới 15 tuổi phải có hợp đồng bằng văn bản với cả người đại diện như bố mẹ.
 Bước 3. Kết luận: xưởng làm sai luật. Long nên từ chối và chọn việc nhà vừa sức.
+
+**Ví dụ 2.** Điền một hợp đồng đơn giản: chị Hoa thuê bạn Nam (16 tuổi) bán hàng cuối tuần. Cần có mục nào?
+Bước 1. Ghi rõ hai bên: chị Hoa là bên A, Nam là bên B, kèm đồng ý của cha mẹ Nam.
+Bước 2. Ghi công việc (bán hàng nhẹ), giờ làm (hai buổi chiều cuối tuần), lương (ghi con số hai bên đã thoả thuận), ngày trả.
+Bước 3. Ghi an toàn lao động, quyền nghĩa vụ và hai bên kí tên.
+
+**Ví dụ 3.** Lập kế hoạch lao động tuần của Mai. Việc: quét nhà (T2, T4, T6), trực nhật (T3, T5), dọn vườn (CN). Mỗi buổi 20 phút. Tổng thời gian?
+Bước 1. Quét nhà 3 buổi, trực nhật 2 buổi, dọn vườn 1 buổi: $3 + 2 + 1 = 6$ buổi.
+Bước 2. Tổng thời gian: $6 \times 20 = 120$ phút, tức 2 giờ.
+Bước 3. Kết luận: kế hoạch vừa sức, mỗi buổi ngắn nên không ảnh hưởng học tập.
 
 ## Dễ nhầm
 - Nghĩ học sinh chưa cần lao động. Em vẫn nên làm việc nhà, trực nhật vừa sức.
@@ -73,3 +106,19 @@ C. Công việc, tiền lương, nơi làm việc
 D. Tên các mạng xã hội đang sử dụng
 Đáp án: C
 Giải thích: Đây là những điều hai bên phải thống nhất để thực hiện công việc.
+
+5. Lao động có vai trò gì đối với gia đình?
+A. Không có vai trò gì
+B. Chỉ làm gia đình bận rộn
+C. Tạo thu nhập, chia sẻ việc nhà và gắn bó thành viên
+D. Chỉ có ích cho người lớn
+Đáp án: C
+Giải thích: Lao động tạo thu nhập và giúp các thành viên chia sẻ trách nhiệm, gắn bó với nhau.
+
+6. Mục nào không cần có trong một hợp đồng lao động đơn giản?
+A. Tiền lương
+B. Công việc và địa điểm
+C. Giờ làm và ngày nghỉ
+D. Sở thích ăn uống của người sử dụng lao động
+Đáp án: D
+Giải thích: Hợp đồng cần có công việc, lương, giờ làm... chứ không cần sở thích cá nhân.

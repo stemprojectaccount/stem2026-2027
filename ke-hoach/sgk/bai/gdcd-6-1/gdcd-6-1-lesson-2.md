@@ -38,6 +38,13 @@ Trái với yêu thương là thờ ơ, ích kỉ, bắt nạt, chế giễu n�
 
 **Cách rèn luyện:** để ý người xung quanh, hỏi trước khi giúp, giúp việc vừa sức. Gặp việc nguy hiểm như có bạn đuối nước, em gọi to cho người lớn, không tự nhảy xuống.
 
+**Nhận xét việc làm của người khác.** Khi thấy một việc làm, em hỏi ba điều: (1) Việc đó có giúp người cần giúp không? (2) Có làm hại ai không? (3) Người làm có thật lòng không, hay chỉ muốn khoe?
+
+**Phê phán điều trái với yêu thương:**
+- Thờ ơ: thấy bạn ngã, bạn khóc mà làm như không biết.
+- Ích kỉ: chỉ nghĩ cho mình, không chịu chia sẻ khi bạn gặp khó.
+- Bắt nạt, chế giễu: đặt biệt danh, cười nỗi đau của bạn.
+- Cách phê phán đúng mực: nói riêng với bạn, nêu việc cụ thể, không chê con người. Việc nghiêm trọng thì báo thầy cô.
 ## Ví dụ
 **Ví dụ 1.** Trong lớp có bạn nói lắp. Khi bạn đọc bài, vài bạn cười và nhại lại. Em ngồi cạnh thì làm gì?
 Bước 1. Đặt mình vào chỗ của bạn: bị nhại giọng, bạn sẽ xấu hổ và sợ đọc bài.
@@ -48,6 +55,10 @@ Bước 3. Sau giờ học, rủ bạn luyện đọc. Nếu việc trêu chọc
 Bước 1. Tự hỏi việc đó có tốt cho bạn không. Không tốt, vì bạn vẫn không hiểu bài và cả hai đều gian lận.
 Bước 2. Chọn cách thương đúng: từ chối nhẹ nhàng, hẹn bạn cuối giờ giảng lại phần chưa hiểu.
 
+**Ví dụ 3.** Cả lớp quyên góp ủng hộ một bạn bị cháy nhà. Tú nói: "Tớ không góp, chuyện nhà người ta." Hùng góp một ít rồi chụp ảnh đăng mạng để khoe. Nhận xét hai bạn.
+Bước 1. Xét Tú: Tú thờ ơ, không cảm thông với bạn đang khó khăn. Đây là điều trái với yêu thương.
+Bước 2. Xét Hùng: Hùng có góp, việc giúp bạn là tốt, nhưng khoe khoang làm bạn bị cháy nhà thêm ngại ngùng. Hùng cần giúp kín đáo hơn.
+Bước 3. Cách góp ý: em nói riêng với Tú: "Bạn ấy đang rất cần mọi người, cậu góp một chút được không?"
 ## Dễ nhầm
 - Nghĩ giúp người là phải có nhiều tiền. Một lời hỏi thăm, một buổi giảng bài cũng là yêu thương.
 - Lẫn yêu thương với bao che. Thương bạn là mong điều tốt cho bạn, không che giấu việc làm sai.
@@ -89,3 +100,19 @@ C. Sai, vì người giúp cũng thấy vui và được quý trọng
 D. Sai, vì người giúp luôn được trả công xứng đáng
 Đáp án: C
 Giải thích: Tình yêu thương đem lại niềm vui cho cả hai phía. Giúp người không phải để được trả công.
+
+5. Bạn Minh thấy một bạn bị trêu vì béo, Minh cũng cười theo cho vui. Nhận xét nào đúng?
+A. Minh chỉ cười chứ không nói nên không có lỗi gì
+B. Minh thiếu yêu thương vì cười nỗi đau của bạn
+C. Minh đúng vì mọi người trong lớp đều cười
+D. Minh đúng vì đó chỉ là chuyện đùa vui thôi
+Đáp án: B
+Giải thích: Cười theo là tiếp tay cho việc chế giễu, làm bạn buồn. Người biết yêu thương sẽ nhắc mọi người dừng lại.
+
+6. Em muốn góp ý bạn hay thờ ơ khi bạn khác gặp khó khăn. Cách nào đúng mực nhất?
+A. Nói to trước lớp để bạn biết xấu hổ mà sửa
+B. Kể với cả lớp để mọi người tránh xa bạn ấy
+C. Im lặng vì chuyện của người khác không liên quan
+D. Nói riêng, nêu việc cụ thể và rủ bạn cùng giúp
+Đáp án: D
+Giải thích: Góp ý riêng, nói việc cụ thể và rủ bạn làm cùng giúp bạn dễ sửa. Làm bạn xấu hổ trước lớp là thiếu tôn trọng.

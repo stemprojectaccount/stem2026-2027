@@ -35,6 +35,17 @@ Ra bờ ruộng, Phúc thấy một vật bằng sắt rỉ, thuôn dài, nhô l
 - Không đựng hoá chất trong chai nước uống, để xa tầm tay trẻ nhỏ.
 - Khi cháy: báo động, cúi thấp, che mũi bằng khăn ướt, thoát theo thang bộ.
 
+**Hậu quả cụ thể của từng loại tai nạn:**
+- Vũ khí, vật liệu nổ: sau chiến tranh, bom mìn còn sót lại vẫn gây thương vong. Một vụ nổ có thể làm mất tay, chân, mắt, hoặc cướp đi mạng sống của cả nhóm trẻ chơi gần đó. Pháo tự chế cũng làm cháy nổ, bỏng nặng, mất ngón tay.
+- Cháy: khói độc làm ngạt, bỏng nặng, mất nhà cửa. Nhiều vụ cháy nhà trọ xảy ra vì sạc pin xe điện qua đêm hoặc chập điện, khi lối thoát bị chặn.
+- Nổ khí ga: rò khí, gặp tia lửa gây nổ, sập tường, thương vong cho cả hàng xóm.
+- Chất độc hại: uống nhầm thuốc trừ sâu có thể ngộ độc nặng; đốt than trong phòng kín gây ngộ độc khí CO.
+
+**Nhắc nhở, tuyên truyền người thân, bạn bè:**
+- Nhắc nhẹ, đúng lúc: "Mẹ ơi, đừng để bình ga gần bếp lửa, nguy hiểm lắm."
+- Dán áp phích "5 điều không làm" ở lớp: không nghịch lửa, không chạm vật lạ, không sạc qua đêm, không đựng hoá chất trong chai nước, không đốt than trong phòng kín.
+- Tổ chức buổi sinh hoạt lớp: xem video, tập tình huống báo cháy, học cách gọi 114.
+
 ## Ví dụ
 **Ví dụ 1.** Phúc nên làm gì với vật lạ ở bờ ruộng?
 Bước 1. Nhận diện: đó có thể là bom, mìn hay đạn còn sót lại.
@@ -45,6 +56,11 @@ Bước 3. Nhớ vị trí, báo ngay người lớn và công an xã.
 Bước 1. Không bật, tắt công tắc điện, không dùng lửa, vì tia lửa nhỏ có thể gây nổ.
 Bước 2. Khoá van bình ga, mở rộng cửa cho thoáng, không bật quạt.
 Bước 3. Ra ngoài, gọi người lớn. Nếu có cháy, gọi 114.
+
+**Ví dụ 3.** Em thấy anh họ sạc pin xe điện cả đêm trong phòng ngủ. Em nhắc thế nào?
+Bước 1. Nhận ra nguy cơ: quá nhiệt, chập điện, cháy khi cả nhà ngủ.
+Bước 2. Nhắc nhẹ: "Anh ơi, sạc ngoài trời hoặc ở chỗ thoáng, và rút khi đầy nhé, em thấy nguy hiểm."
+Bước 3. Nếu anh chưa nghe, nói với bố mẹ để cùng nhắc.
 
 ## Dễ nhầm
 - Nghĩ bom mìn cũ, rỉ sét thì không nổ nữa. Chúng vẫn có thể nổ khi bị đập, cưa hay đốt nóng.
@@ -87,3 +103,19 @@ C. Từ chối nhưng giữ kín để bạn không bị mắng
 D. Từ chối, khuyên bạn dừng và báo người lớn biết
 Đáp án: D
 Giải thích: Tự chế pháo nổ là trái pháp luật và rất dễ gây tai nạn. Báo người lớn giúp ngăn chuyện xấu xảy ra.
+
+5. Hậu quả nào có thể xảy ra khi đốt than sưởi trong phòng kín?
+A. Phòng ấm hơn và không có nguy hiểm gì
+B. Ngộ độc khí CO, có thể gây ngất hoặc tử vong
+C. Chỉ gây mùi khó chịu một lát
+D. Giúp không khí trong phòng sạch hơn
+Đáp án: B
+Giải thích: Khí CO không màu, không mùi nên rất nguy hiểm khi ở phòng kín.
+
+6. Cách tuyên truyền phòng tai nạn nào hiệu quả và phù hợp học sinh?
+A. Doạ bạn bè thật dữ cho sợ
+B. Đăng tin giật gân, chưa kiểm chứng
+C. Chỉ nói miệng một lần rồi thôi
+D. Làm áp phích, tổ chức buổi sinh hoạt lớp và nhắc nhở nhẹ nhàng
+Đáp án: D
+Giải thích: Áp phích và sinh hoạt lớp giúp nhiều người nhớ; nhắc nhẹ nhàng dễ được lắng nghe.

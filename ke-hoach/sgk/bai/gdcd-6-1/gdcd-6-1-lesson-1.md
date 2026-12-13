@@ -36,7 +36,6 @@ Một số truyền thống thường gặp:
 - Trân trọng và kể lại với thái độ tự hào, không khoe khoang.
 - Nối tiếp bằng việc vừa sức: chăm học, phụ việc nhà, tập làm nghề của gia đình, lễ phép với người lớn.
 - Không làm điều gì khiến gia đình mang tiếng xấu.
-
 ## Ví dụ
 **Ví dụ 1.** Nhà Lan ba đời làm gốm. Một bạn cùng lớp nói: "Nghề đó lấm lem lắm, có gì mà tự hào." Lan nên làm gì?
 Bước 1. Xác định truyền thống: nhà Lan có nghề làm gốm, đi kèm đức tính khéo léo và cần cù.
@@ -46,7 +45,6 @@ Bước 3. Chọn cách ứng xử: Lan bình tĩnh kể một chiếc bình đ�
 **Ví dụ 2.** Dòng họ của Minh có nhiều người học giỏi. Minh nghĩ: "Họ mình giỏi sẵn rồi, mình chẳng cần cố."
 Bước 1. Tìm chỗ sai: Minh tự hào về người đi trước nhưng không nối tiếp.
 Bước 2. Sửa lại: mỗi ngày Minh đọc sách 30 phút, chưa hiểu thì hỏi thầy cô. Làm như vậy mới là giữ truyền thống hiếu học.
-
 ## Dễ nhầm
 - Nghĩ rằng nhà giàu hoặc có người nổi tiếng mới có truyền thống. Gia đình bình thường sống thật thà, thương yêu nhau cũng có truyền thống đáng quý.
 - Lẫn truyền thống với hủ tục. Ép cưới sớm, cúng bái tốn kém là thói quen lạc hậu, cần bỏ chứ không giữ.

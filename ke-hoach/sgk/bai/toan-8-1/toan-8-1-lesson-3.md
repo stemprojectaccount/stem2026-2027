@@ -25,6 +25,13 @@ Hai tấm bìa có diện tích lần lượt là $2xy+x^2$ và $3xy+y^2$. Khi g
 Để **trừ hai đa thức**, giữ nguyên đa thức thứ nhất và cộng với đa thức đối của đa thức thứ hai. Khi bỏ ngoặc có dấu trừ phía trước, đổi dấu từng hạng tử bên trong, kể cả hạng tử tự do.
 
 Nếu $A-B=C$ thì $A=B+C$. Quan hệ này giúp tìm đa thức chưa biết hoặc kiểm tra lại phép trừ.
+**Cộng, trừ theo cột.** Có thể viết hai đa thức thẳng hàng sao cho các hạng tử đồng dạng nằm cùng một cột, rồi cộng (hoặc trừ) từng cột. Cách này hữu ích khi đa thức có nhiều hạng tử.
+
+**Các bước làm một phép tính.**
+- Bước 1: viết phép tính, đặt mỗi đa thức trong ngoặc.
+- Bước 2: bỏ ngoặc. Ngoặc có dấu $+$ đứng trước thì giữ dấu, có dấu $-$ đứng trước thì đổi dấu mọi hạng tử.
+- Bước 3: nhóm hạng tử đồng dạng và cộng các hệ số.
+- Bước 4: kiểm tra bằng cách thay một giá trị nhỏ của biến vào cả hai vế.
 
 ## Ví dụ
 **Ví dụ 1.** Cho $P=3x^2-2xy+y$ và $Q=5xy-x^2-4y$. Tính $P+Q$.
@@ -37,6 +44,11 @@ Nếu $A-B=C$ thì $A=B+C$. Quan hệ này giúp tìm đa thức chưa biết ho
 - Trừ cả hai vế cho đa thức trong ngoặc, $M=5ab+b^2-1-(2ab-b^2+4)$.
 - Bỏ ngoặc được $M=5ab+b^2-1-2ab+b^2-4=3ab+2b^2-5$.
 - Cộng lại với đa thức ban đầu, các hệ số lần lượt là $3+2=5$, $2-1=1$ và $-5+4=-1$. Kết quả khớp với vế phải.
+**Ví dụ 3.** Cho $A=x^2-2xy+3y^2$ và $B=2x^2+xy-y^2$. Tính $A-B$.
+- Bỏ ngoặc: $A-B=x^2-2xy+3y^2-2x^2-xy+y^2$.
+- Nhóm: $(x^2-2x^2)+(-2xy-xy)+(3y^2+y^2)$.
+- Kết quả: $A-B=-x^2-3xy+4y^2$.
+- Kiểm tra với $x=1$, $y=1$: $A=2$, $B=2$, nên $A-B=0$; còn $-1-3+4=0$. Khớp.
 
 ## Dễ nhầm
 - $-(x-y+2)=-x+y-2$. Dấu của số 2 cũng thay đổi.
@@ -79,4 +91,17 @@ C. $P+Q$
 D. $-P-Q$
 Đáp án: B
 Giải thích: Trừ cả hai vế cho $P$ được $M=Q-P$.
-
+5. $(2x+y)+(x-3y)$ bằng gì?
+A. $3x-2y$
+B. $3x+4y$
+C. $x-2y$
+D. $3x-4y$
+Đáp án: A
+Giải thích: $2x+x=3x$ và $y-3y=-2y$.
+6. $(x^2-3xy)-(2x^2-xy)$ bằng gì?
+A. $-x^2-4xy$
+B. $3x^2-4xy$
+C. $-x^2-2xy$
+D. $x^2-2xy$
+Đáp án: C
+Giải thích: Bỏ ngoặc được $x^2-3xy-2x^2+xy$. Gộp: $x^2-2x^2=-x^2$ và $-3xy+xy=-2xy$.

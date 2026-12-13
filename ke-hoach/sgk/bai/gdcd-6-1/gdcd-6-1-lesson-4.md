@@ -37,7 +37,6 @@ Giờ ra chơi, Khoa sút bóng làm vỡ chậu cây trước lớp. Cô giáo 
 - Nói đúng điều mình thấy, không suy diễn thêm.
 - Nói với người có thể giải quyết, như thầy cô hoặc cha mẹ.
 - Chọn lời lẽ bình tĩnh, tôn trọng người nghe.
-
 ## Ví dụ
 **Ví dụ 1.** Một tài khoản lạ đăng: "Ngày mai toàn thành phố được nghỉ học." Bạn em định gửi vào nhóm lớp. Em xử lí ra sao?
 Bước 1. Xem nguồn tin: ai đăng, có phải nhà trường hay cơ quan có trách nhiệm không.
@@ -48,7 +47,6 @@ Bước 3. Quyết định: chưa xác minh được thì không chuyển tiếp
 Bước 1. Gọi đúng tên sự việc: đây là lấy đồ của người khác, im lặng là bao che.
 Bước 2. Nói riêng với bạn, khuyên bạn trả lại hộp bút và xin lỗi.
 Bước 3. Nếu bạn không nghe, kể cho cô giáo đúng điều em đã thấy, không thêm bớt.
-
 ## Dễ nhầm
 - Nghĩ nói thật là muốn nói gì cũng được. Nói thật cần đúng lúc, đúng cách, không dùng lời làm người khác tổn thương.
 - Nghĩ bao che cho bạn mới là bạn tốt. Bao che khiến bạn không sửa được lỗi và người bị hại chịu thiệt.

@@ -25,6 +25,28 @@ Giả sử một bạn trong lớp bị rủ rê chơi game cá độ, em sẽ n
 - Phòng, chống: sống lành mạnh, có mục tiêu học tập, chọn bạn tốt, từ chối lời rủ rê, báo ngay cho cha mẹ hoặc thầy cô khi bị đe dọa.
 - Trách nhiệm của học sinh: không tham gia, không cổ vũ, không che giấu, tuyên truyền điều đúng cho bạn bè.
 
+**Quy định pháp luật về một số tệ nạn xã hội:**
+
+| Tệ nạn | Quy định |
+|---|---|
+| Cờ bạc | Bộ luật Hình sự có tội đánh bạc, tổ chức đánh bạc; cá độ qua mạng cũng là vi phạm |
+| Ma tuý | Luật Phòng, chống ma tuý: cấm sản xuất, mua bán, tàng trữ, vận chuyển, sử dụng trái phép chất ma tuý; người nghiện phải cai nghiện |
+| Mại dâm | Pháp luật cấm mua dâm, bán dâm, tổ chức mại dâm |
+
+Mức xử lí tuỳ tính chất, mức độ và độ tuổi: có thể là nhắc nhở, xử phạt hành chính, kỉ luật hoặc truy cứu trách nhiệm hình sự. Học sinh có trách nhiệm không tham gia, không che giấu và không tiếp tay.
+
+**Việc làm cụ thể của học sinh:**
+- Không chơi bài ăn tiền, không cá cược qua mạng, không thử ma tuý dù ai rủ.
+- Không mang chất cấm vào trường; không nhận giữ hộ đồ lạ của người khác.
+- Khi bị rủ, từ chối, rời đi, báo thầy cô hoặc bố mẹ.
+
+**Hoạt động ở trường, địa phương:** tham gia Ngày Quốc tế phòng, chống ma tuý (26 tháng 6), thi tìm hiểu pháp luật, văn nghệ, vẽ tranh, thành lập đội tuyên truyền. Em đăng kí với giáo viên chủ nhiệm và Đoàn, Đội.
+
+**Phê phán, báo cáo và vận động:**
+- Phê phán việc sai, không phê phán con người: "Cá độ rất hại, cậu nên dừng lại."
+- Báo cho thầy cô, công an khu vực khi thấy người rủ rê, buôn bán chất cấm, nhờ người lớn xử lí; không tự đối đầu.
+- Vận động: làm áp phích, nói chuyện với bạn bè, gia đình về hậu quả của tệ nạn.
+
 ## Ví dụ
 **Ví dụ 1.** Bạn Hùng được một nhóm bạn rủ chơi bài ăn tiền trong giờ ra chơi.
 Bước 1. Hùng nhận ra đây là tệ nạn cờ bạc, dù số tiền nhỏ vẫn là hành vi sai.
@@ -35,6 +57,11 @@ Bước 3. Hùng rời khỏi chỗ đó và báo cho thầy cô chủ nhiệm b
 Bước 1. Bạn kiên quyết nói không.
 Bước 2. Bạn đi ra chỗ đông người.
 Bước 3. Bạn kể ngay với cha mẹ và thầy cô để được bảo vệ.
+
+**Ví dụ 3.** Em thấy một người lạ đưa kẹo cho bạn cùng lớp và nói "thử đi, vui lắm". Em làm gì?
+Bước 1. Cảnh giác: có thể là chất cấm; bảo bạn không nhận.
+Bước 2. Cùng bạn rời đi chỗ đông người.
+Bước 3. Báo thầy cô, bố mẹ hoặc công an nếu thấy người đó thường xuất hiện gần trường.
 
 ## Dễ nhầm
 - Nghĩ rằng chỉ tệ nạn lớn như ma túy mới nguy hiểm, còn cá độ nhỏ thì không sao. Thực ra mọi tệ nạn đều bắt đầu từ thói quen nhỏ.
@@ -78,3 +105,19 @@ C. Được bạn bè nể phục
 D. Có nhiều thời gian rảnh
 Đáp án: A
 Giải thích: Tệ nạn làm hao tiền, hại sức khỏe và kéo kết quả học tập đi xuống. Các phương án còn lại không đúng.
+
+5. Việc làm nào của học sinh thực hiện đúng pháp luật về phòng, chống ma tuý?
+A. Nhận giữ hộ túi đồ lạ cho người quen
+B. Từ chối ngay khi bị rủ thử, báo người lớn
+C. Thử một lần rồi không dùng nữa
+D. Xem lén cho biết rồi không nói ai
+Đáp án: B
+Giải thích: Từ chối và báo người lớn bảo vệ bản thân và bạn. Nhận giữ hộ hay thử dù một lần đều nguy hiểm và vi phạm.
+
+6. Ngày 26 tháng 6 hằng năm là ngày gì?
+A. Ngày Quốc tế phòng, chống ma tuý
+B. Ngày hội đọc sách
+C. Ngày bảo vệ môi trường thế giới
+D. Ngày Quốc tế thiếu nhi
+Đáp án: A
+Giải thích: 26 tháng 6 là Ngày Quốc tế phòng, chống ma tuý, trường học thường tổ chức hoạt động tuyên truyền vào dịp này.

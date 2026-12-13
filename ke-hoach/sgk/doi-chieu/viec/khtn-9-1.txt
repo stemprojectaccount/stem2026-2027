@@ -1,0 +1,73 @@
+### khtn-9-1-lesson-1
+ke-hoach/sgk/bai/khtn-9-1/khtn-9-1-lesson-1.md
+- [MONG] Các bước viết và trình bày báo cáo; làm bài thuyết trình khoa học → Có thuyết trình; thiếu các bước viết báo cáo (mục tiêu, phương pháp, kết quả, kết luận) và mẫu báo cáo
+- [MỎNG] bài mới có 1555 kí tự
+
+### khtn-9-1-lesson-2
+ke-hoach/sgk/bai/khtn-9-1/khtn-9-1-lesson-2.md
+- [MỎNG] bài mới có 1349 kí tự
+
+### khtn-9-1-lesson-3
+ke-hoach/sgk/bai/khtn-9-1/khtn-9-1-lesson-3.md
+- [MỎNG] bài mới có 1456 kí tự
+
+### khtn-9-1-lesson-4
+ke-hoach/sgk/bai/khtn-9-1/khtn-9-1-lesson-4.md
+- [MONG] Liệt kê một số đơn vị thường dùng đo công và công suất → Có J, W, kW; thêm kJ, kWh, mã lực và quan hệ đổi đơn vị
+- [MỎNG] bài mới có 1355 kí tự
+
+### khtn-9-1-lesson-5
+ke-hoach/sgk/bai/khtn-9-1/khtn-9-1-lesson-5.md
+- [MONG] Thí nghiệm chứng tỏ tia sáng bị khúc xạ khi truyền qua môi trường khác → Có hiện tượng; thiếu thí nghiệm với bản mặt song song hoặc bình nước, tia laser và cách quan sát
+- [MONG] Thí nghiệm rút ra và phát biểu định luật khúc xạ ánh sáng → Có công thức n1.sin i = n2.sin r; thiếu thí nghiệm đo góc i, r và bảng số liệu
+- [MONG] Vận dụng n = sin i / sin r trong trường hợp đơn giản → Có công thức, thiếu bài tập vận dụng tính chiết suất, góc khúc xạ; thêm ví dụ có số
+- [MONG] Vận dụng sự truyền ánh sáng, màu sắc giải thích hiện tượng thực tế → Chưa có hiện tượng thực tế; thêm giải thích cầu vồng, ảo ảnh, cá trông nông hơn, màu vật dưới đèn
+- [MỎNG] bài mới có 1462 kí tự
+
+### khtn-9-1-lesson-6
+ke-hoach/sgk/bai/khtn-9-1/khtn-9-1-lesson-6.md
+- [MONG] Thí nghiệm điều kiện phản xạ toàn phần và xác định góc tới hạn → Có điều kiện và công thức góc tới hạn; thiếu thí nghiệm đo góc tới hạn và số liệu
+- [MỎNG] bài mới có 1428 kí tự
+
+### khtn-9-1-lesson-7
+ke-hoach/sgk/bai/khtn-9-1/khtn-9-1-lesson-7.md
+- [MONG] Vẽ sơ đồ đường truyền tia sáng qua lăng kính → Chỉ mô tả bằng lời; thêm hình vẽ tia tới, tia ló và góc lệch
+- [MONG] Thí nghiệm với lăng kính tạo quang phổ ánh sáng trắng → Có mô tả kết quả; thiếu bố trí thí nghiệm (khe sáng, lăng kính, màn) và các bước
+- [MONG] Khái niệm ánh sáng màu từ thí nghiệm lăng kính → Thêm ánh sáng đơn sắc, ánh sáng màu, trộn ánh sáng màu và tìm hiểu bằng thí nghiệm
+- [MỎNG] bài mới có 1558 kí tự
+
+### khtn-9-1-lesson-8
+ke-hoach/sgk/bai/khtn-9-1/khtn-9-1-lesson-8.md
+- [THIEU] Giải thích nguyên lí hoạt động của thấu kính bằng các lăng kính nhỏ → Thêm hình thấu kính như nhiều lăng kính nhỏ, giải thích vì sao hội tụ, phân kì
+- [MONG] Thí nghiệm đường đi của tia qua quang tâm, tia song song trục chính → Có mô tả tia; thiếu thí nghiệm dùng đèn laser hoặc khe sáng qua thấu kính
+- [MONG] Vẽ ảnh qua thấu kính → Mô tả bằng lời; thiếu hình dựng ảnh cho từng trường hợp (vật xa, gần, trong tiêu cự) của hai loại thấu kính
+- [MỎNG] bài mới có 1502 kí tự
+
+### khtn-9-1-lesson-9
+ke-hoach/sgk/bai/khtn-9-1/khtn-9-1-lesson-9.md
+- [MONG] Thí nghiệm khẳng định ảnh thật hứng được trên màn, ảnh ảo thì không → Có phân biệt; thiếu thí nghiệm dùng màn để hứng và so sánh ảnh thật, ảnh ảo
+- [MỎNG] bài mới có 1331 kí tự
+
+### khtn-9-1-lesson-10
+ke-hoach/sgk/bai/khtn-9-1/khtn-9-1-lesson-10.md
+- [MONG] Vẽ sơ đồ tỉ lệ giải bài tập đơn giản về thấu kính hội tụ → Có tia dựng; thiếu ví dụ giải có tỉ lệ xích, tính khoảng cách ảnh và chiều cao ảnh
+- [MỎNG] bài mới có 1347 kí tự
+
+### khtn-9-1-lesson-11
+ke-hoach/sgk/bai/khtn-9-1/khtn-9-1-lesson-11.md
+- [MONG] Thí nghiệm nêu điện trở cản trở dòng điện → Có định nghĩa; thiếu thí nghiệm so sánh dòng khi thay điện trở khác nhau
+- [MONG] Tính điện trở dây dẫn, điện trở tương đương nối tiếp, song song → Có công thức; thiếu bảng điện trở suất và ví dụ có số tính điện trở dây và điện trở tương đương
+- [MONG] Thí nghiệm xây dựng định luật Ohm → Có định luật; thiếu thí nghiệm đo U, I, lập bảng, vẽ đồ thị I theo U
+- [MỎNG] bài mới có 1389 kí tự
+
+### khtn-9-1-lesson-12
+ke-hoach/sgk/bai/khtn-9-1/khtn-9-1-lesson-12.md
+- [MONG] Thí nghiệm rút ra tính chất dòng điện trong mạch nối tiếp và song song → Có kết luận; thiếu thí nghiệm đo dòng tại các điểm và bảng kết quả
+- [MONG] Tính cường độ dòng điện trong đoạn mạch nối tiếp, song song → Thiếu ví dụ giải có số và mạch hỗn hợp đơn giản; thêm bài tập
+- [THIEU] Lắp mạch và đo cường độ dòng điện đoạn mạch nối tiếp → Thêm thực hành lắp mạch nối tiếp, cách mắc ampe kế, đọc số và ghi bảng
+- [THIEU] Lắp mạch và đo cường độ dòng điện đoạn mạch song song → Thêm thực hành lắp mạch song song, đo dòng ở các nhánh và mạch chính, so sánh
+- [MỎNG] bài mới có 1338 kí tự
+
+### khtn-9-1-lesson-13
+ke-hoach/sgk/bai/khtn-9-1/khtn-9-1-lesson-13.md
+- [MỎNG] bài mới có 1293 kí tự

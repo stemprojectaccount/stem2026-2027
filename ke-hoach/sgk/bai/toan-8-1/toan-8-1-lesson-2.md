@@ -28,6 +28,14 @@ Ghép một hình vuông cạnh $x$ với một hình chữ nhật có hai cạn
 Đa thức đã thu gọn không còn hai hạng tử nào đồng dạng. Để thu gọn, viết các biến theo thứ tự thống nhất, ghép các hạng tử có cùng phần biến rồi cộng hệ số. Nếu hệ số của một nhóm bằng 0, bỏ nhóm ấy.
 
 **Bậc của đa thức khác 0** là bậc cao nhất trong các hạng tử sau khi thu gọn. Với mỗi hạng tử, phải cộng số mũ của tất cả biến. Đa thức 0 không có bậc.
+**Hạng tử tự do.** Hạng tử không chứa biến gọi là hạng tử tự do. Trong $x^2-3xy+2$, hạng tử tự do là 2.
+
+**Cách tìm bậc không nhầm lẫn.**
+- Thu gọn đa thức trước, vì các hạng tử bậc cao có thể triệt tiêu nhau.
+- Với mỗi hạng tử còn lại, cộng số mũ của mọi biến.
+- Lấy số lớn nhất trong các bậc đó.
+
+**Tính giá trị.** Thay mỗi biến bằng số đã cho, đặt số âm trong ngoặc, tính lũy thừa rồi mới nhân, cuối cùng cộng trừ. Nên thu gọn trước khi thay để ít phép tính hơn.
 
 ## Ví dụ
 **Ví dụ 1.** Thu gọn $P=2x^3y+5xy^2-2yx^3+3xy^2-4$ rồi tìm bậc.
@@ -39,6 +47,10 @@ Ghép một hình vuông cạnh $x$ với một hình chữ nhật có hai cạn
 
 - Thay số có ngoặc, $Q=(-2)^2-2(-2)\cdot3+3^2$.
 - Tính từng hạng tử được $4+12+9=25$. Dấu của hạng tử giữa là dương vì có hai thừa số âm.
+**Ví dụ 3.** Thu gọn $R=3x^2y-5xy^3+x^2y+2xy^3-7$, tìm bậc và tính giá trị tại $x=1$, $y=-1$.
+- Gộp các hạng tử cùng phần biến: $x^2y$ có hệ số $3+1=4$, $xy^3$ có hệ số $-5+2=-3$. Vậy $R=4x^2y-3xy^3-7$.
+- Bậc của $4x^2y$ là 3, bậc của $-3xy^3$ là 4, hạng tử $-7$ có bậc 0. Bậc của $R$ là 4.
+- Thay số: $R=4\cdot1\cdot(-1)-3\cdot1\cdot(-1)^3-7=-4+3-7=-8$.
 
 ## Dễ nhầm
 - $x^2$ và $xy$ cùng bậc nhưng không đồng dạng.
@@ -81,4 +93,17 @@ C. 2
 D. 3
 Đáp án: C
 Giải thích: $2^2+2(-1)=4-2=2$.
-
+5. Hạng tử tự do của đa thức $3x^2-xy+5$ là gì?
+A. $3x^2$
+B. $-xy$
+C. $5$
+D. $0$
+Đáp án: C
+Giải thích: Hạng tử không chứa biến là $5$.
+6. Đa thức $R=4x^2y-3xy^3-7$ có giá trị bao nhiêu tại $x=1$, $y=-1$?
+A. $-8$
+B. $-6$
+C. $8$
+D. $-14$
+Đáp án: A
+Giải thích: $(-1)^3=-1$ nên $-3\cdot1\cdot(-1)=+3$. Ta có $-4+3-7=-8$.

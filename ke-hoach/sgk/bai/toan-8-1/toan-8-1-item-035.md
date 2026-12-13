@@ -19,11 +19,31 @@ videos:
 
 ## Kiến thức cần nhớ
 Em muốn gửi một khoản tiền tiết kiệm vào ngân hàng để mua chiếc xe đạp mới, vậy số tiền nhận được sau nhiều năm sẽ tính thế nào? Lãi kép là hình thức tiền lãi của kỳ hạn trước nếu em không rút ra thì sẽ được gộp vào vốn để tính lãi cho kỳ hạn tiếp theo. Công thức tính tổng số tiền $A$ nhận được sau $n$ kì hạn là $A = P(1 + r)^n$. Trong đó, $P$ là số tiền gửi ban đầu, $r$ là lãi suất một kì hạn tính theo phần trăm, và $n$ là số kì hạn gửi.
+**Tìm vốn hoặc lãi suất để đạt mục tiêu.** Từ $A=P(1+r)^n$ ta suy ra hai cách làm ngược.
+- Tìm số tiền gửi ban đầu: $P=\dfrac{A}{(1+r)^n}$. Đây là số vốn cần có để sau $n$ kì hạn đạt số tiền mục tiêu $A$.
+- Tìm lãi suất: tính $(1+r)^n=\dfrac AP$, rồi tìm $1+r$ và suy ra $r$.
+
+**Lập kế hoạch chi tiêu cá nhân.** Ghi tổng khoản thu mỗi tháng (tiền tiêu vặt, tiền mừng). Chia các khoản chi thành nhóm: ăn uống, học tập, giải trí, tiết kiệm. Tính tỉ lệ phần trăm từng nhóm bằng $\dfrac{\text{khoản}}{\text{tổng thu}}\cdot100\%$; tổng các tỉ lệ phải bằng $100\%$. Nên dành một khoản cố định cho tiết kiệm trước khi tiêu.
+
+**Đọc bản sao kê.** Bản sao kê ghi ngày, nội dung, khoản tiền vào (cộng), khoản tiền ra (trừ) và số dư. Số dư cuối kì bằng số dư đầu kì cộng các khoản vào, trừ các khoản ra.
+
+**Chọn hình thức thanh toán.** Tiền mặt dễ dùng nhưng khó theo dõi và dễ thất lạc. Thẻ hoặc ví điện tử tiện, có lịch sử giao dịch, nhưng phải giữ kín mã PIN, mã OTP. Chuyển khoản phù hợp với khoản lớn và để lại chứng từ.
 
 ## Ví dụ
 **Ví dụ 1.** Em gửi vào ngân hàng $10.000.000$ đồng với lãi suất kép $5\%$ một năm và để trong $2$ năm. Tính tổng số tiền em nhận được.
 Bước 1. Xác định các đại lượng gồm $P = 10.000.000$, $r = 5\% = 0,05$ và $n = 2$.
 Bước 2. Thay số vào công thức $A = 10.000.000(1 + 0,05)^2 = 10.000.000 \times 1,1025 = 11.025.000$ đồng.
+**Ví dụ 2.** Muốn có $12.100.000$ đồng sau $2$ năm, gửi lãi kép $10\%$ một năm. Cần gửi ban đầu bao nhiêu?
+- Ta có $(1+0,1)^2=1,21$. Vậy $P=\dfrac{12.100.000}{1,21}=10.000.000$ đồng.
+- Kiểm tra: $10.000.000\cdot1,21=12.100.000$.
+**Ví dụ 3.** Gửi $8.000.000$ đồng, sau $2$ năm nhận $8.820.000$ đồng theo lãi kép. Tìm lãi suất mỗi năm.
+- $(1+r)^2=\dfrac{8.820.000}{8.000.000}=1,1025$, nên $1+r=1,05$ vì $1,05^2=1,1025$.
+- Vậy $r=0,05=5\%$ một năm.
+**Ví dụ 4.** Bạn Nam có $600.000$ đồng mỗi tháng. Kế hoạch: ăn uống $240.000$, sách vở $90.000$, giải trí $90.000$, tiết kiệm $180.000$.
+- Tỉ lệ: $40\%$, $15\%$, $15\%$, $30\%$. Tổng $100\%$.
+- Mỗi năm tiết kiệm $180.000\cdot12=2.160.000$ đồng.
+**Ví dụ 5.** Bản sao kê (số liệu giả định): số dư đầu kì $500.000$; ngày 3 nhận $+300.000$; ngày 8 trả tiền ăn bằng thẻ $-45.000$; ngày 15 mua sách chuyển khoản $-120.000$; ngày 20 nhận $+100.000$.
+- Số dư cuối kì: $500.000+300.000-45.000-120.000+100.000=735.000$ đồng.
 
 ## Dễ nhầm
 - Nhầm lẫn giữa lãi đơn và lãi kép, quên không cộng $1$ với lãi suất $r$ trong ngoặc.
@@ -64,3 +84,17 @@ C. Tiền lãi phát sinh sau một năm
 D. Số tiền lãi thực tế nhận được
 Đáp án: B
 Giải thích: Trong công thức lãi kép, $n$ chính là số chu kì hoặc số kì hạn mà tiền được gửi tính lãi.
+5. Muốn có $12.100.000$ đồng sau $2$ năm với lãi kép $10\%$ một năm, số tiền gửi ban đầu là bao nhiêu?
+A. $10.000.000$ đồng
+B. $9.680.000$ đồng
+C. $10.500.000$ đồng
+D. $11.000.000$ đồng
+Đáp án: A
+Giải thích: $P=12.100.000:1,21=10.000.000$ đồng.
+6. Số dư đầu kì $500.000$ đồng, sau đó nhận $300.000$, chi $45.000$, chi $120.000$, nhận $100.000$. Số dư cuối kì là bao nhiêu?
+A. $1.065.000$ đồng
+B. $635.000$ đồng
+C. $835.000$ đồng
+D. $735.000$ đồng
+Đáp án: D
+Giải thích: $500.000+300.000-45.000-120.000+100.000=735.000$.

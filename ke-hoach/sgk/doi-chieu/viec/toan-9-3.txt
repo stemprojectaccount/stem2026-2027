@@ -1,0 +1,49 @@
+### toan-9-2-lesson-25
+ke-hoach/sgk/bai/toan-9-2/toan-9-2-lesson-25.md
+- [MỎNG] bài mới có 1175 kí tự
+
+### toan-9-2-lesson-26
+ke-hoach/sgk/bai/toan-9-2/toan-9-2-lesson-26.md
+- [MONG] Tính xác suất của biến cố bằng kiểm đếm trường hợp thuận lợi trong mô hình đơn giản → Chỉ một xúc xắc; thêm ví dụ hai lần tung đồng xu, hai xúc xắc, lấy thẻ hoặc bóng, biến cố đối
+- [THIEU] Dùng phần mềm mô tả thí nghiệm ngẫu nhiên → Thêm hướng dẫn Excel RANDBETWEEN mô phỏng tung đồng xu, xúc xắc; so tần số thực nghiệm với xác suất
+- [MỎNG] bài mới có 1345 kí tự
+
+### toan-9-2-lesson-27
+ke-hoach/sgk/bai/toan-9-2/toan-9-2-lesson-27.md
+- [MONG] Nhận biết góc ở tâm, góc nội tiếp → Có góc nội tiếp; thiếu định nghĩa góc ở tâm, cung bị chắn và ví dụ nhận biết hai loại góc
+- [MONG] Giải thích mối liên hệ giữa số đo cung với số đo góc ở tâm, góc nội tiếp → Chỉ phát biểu; thêm số đo cung bằng góc ở tâm, giải thích bằng tam giác cân, ví dụ cung lớn
+- [THIEU] Giải thích mối liên hệ giữa góc nội tiếp và góc ở tâm cùng chắn một cung → Thêm mục góc nội tiếp bằng nửa góc ở tâm cùng chắn một cung, giải thích các trường hợp, ví dụ
+- [MỎNG] bài mới có 1152 kí tự
+
+### toan-9-2-lesson-28
+ke-hoach/sgk/bai/toan-9-2/toan-9-2-lesson-28.md
+- [MONG] Xác định tâm, bán kính đường tròn ngoại tiếp tam giác (vuông, đều) → Có tam giác vuông; thiếu tam giác đều (R=a√3/3) và ví dụ tính bán kính từ cạnh
+- [MONG] Xác định tâm, bán kính đường tròn nội tiếp tam giác (đều) → Thiếu ví dụ tính r, tam giác đều (r=a√3/6), tam giác vuông và công thức diện tích S=pr
+
+### toan-9-2-lesson-29
+ke-hoach/sgk/bai/toan-9-2/toan-9-2-lesson-29.md
+- [MONG] Nhận biết tứ giác nội tiếp và giải thích tổng hai góc đối bằng 180 độ → Chỉ phát biểu; thêm giải thích bằng góc nội tiếp, dấu hiệu nhận biết tứ giác nội tiếp
+- [THIEU] Xác định tâm, bán kính đường tròn ngoại tiếp hình chữ nhật, hình vuông → Thêm ví dụ tâm là giao hai đường chéo, bán kính bằng nửa đường chéo
+- [MỎNG] bài mới có 1686 kí tự
+
+### toan-9-2-lesson-30
+ke-hoach/sgk/bai/toan-9-2/toan-9-2-lesson-30.md
+- [THIEU] Nhận biết phép quay → Thêm định nghĩa phép quay (tâm, góc, chiều), vẽ ảnh của điểm và của hình qua phép quay
+- [THIEU] Mô tả các phép quay giữ nguyên hình đa giác đều → Thêm các phép quay góc 360/n độ giữ nguyên đa giác đều, ví dụ tam giác đều, hình vuông, lục giác đều
+- [THIEU] Nhận biết hình phẳng đều trong tự nhiên, nghệ thuật, kiến trúc, công nghệ → Thêm ví dụ tổ ong, bông tuyết, hoa văn, gạch lát, bánh răng, kèm hình nhận biết
+- [THIEU] Nhận biết vẻ đẹp của thế giới tự nhiên biểu hiện qua tính đều → Thêm hoạt động quan sát hoa, sao biển, tinh thể có tính đều, nhận xét vẻ đẹp
+- [THIEU] HĐ tìm hoặc tạo video về đường tròn, tam giác vuông, đa giác đều, phép quay → Thêm hoạt động dự án làm video minh hoạ phép quay, đa giác đều trong tự nhiên và kiến trúc
+- [MỎNG] bài mới có 1389 kí tự
+
+### toan-9-2-lesson-31
+ke-hoach/sgk/bai/toan-9-2/toan-9-2-lesson-31.md
+- [MONG] Mô tả, tạo lập được hình trụ (đường sinh, chiều cao, bán kính đáy) → Thiếu đường sinh, chiều cao; thêm cách tạo lập bằng quay hình chữ nhật, hình khai triển mặt xung quanh
+- [MONG] Mô tả, tạo lập được hình nón (đỉnh, đường sinh, chiều cao, bán kính đáy) → Thiếu mô tả đỉnh, chiều cao, quan hệ l^2=r^2+h^2; thêm cách tạo lập bằng quay tam giác vuông
+- [THIEU] Giải quyết vấn đề thực tiễn diện tích xung quanh, thể tích hình trụ, hình nón, hình cầu → Thêm bài toán lon, xô, phễu, quả bóng, bể nước; tính thể tích nước, diện tích vật liệu
+- [THIEU] HĐ đo đạc, tính diện tích, thể tích hình trụ, nón, cầu trong khuôn viên trường → Thêm hoạt động đo cột cờ, bồn nước, mái nón, quả bóng và tính diện tích, thể tích
+- [MỎNG] bài mới có 1728 kí tự
+
+### toan-9-2-lesson-32
+ke-hoach/sgk/bai/toan-9-2/toan-9-2-lesson-32.md
+- [MONG] Mô tả (tâm, bán kính), tạo lập hình cầu, mặt cầu; phần chung của mặt phẳng và hình cầu → Thiếu cách tạo lập (quay nửa hình tròn), bán kính hình tròn giao theo khoảng cách từ tâm đến mặt phẳng
+- [MỎNG] bài mới có 1563 kí tự

@@ -28,10 +28,21 @@ Khi em vẽ hai đường tròn trên một mặt phẳng, chúng có thể cắ
 - Hai đường tròn tiếp xúc nhau khi chúng có một điểm chung duy nhất. Tiếp xúc ngoài khi $d = R + r$ và tiếp xúc trong khi $d = R - r$.
 - Hai đường tròn không giao nhau khi chúng không có điểm chung nào. Ở ngoài nhau khi $d > R + r$ và đựng nhau khi $d < R - r$. Trường hợp đặc biệt khi $d = 0$ thì hai đường tròn đồng tâm.
 
+**Số tiếp tuyến chung.** Số đường thẳng tiếp xúc cả hai đường tròn phụ thuộc vị trí tương đối: ở ngoài nhau có $4$, tiếp xúc ngoài có $3$, cắt nhau có $2$, tiếp xúc trong có $1$, đựng nhau không có.
+
+**Tìm khoảng cách tâm.** Hai đường tròn bán kính $R$ và $r$ tiếp xúc nhau thì $d = R + r$ (tiếp xúc ngoài) hoặc $d = R - r$ (tiếp xúc trong). Khi bài toán chưa nói rõ kiểu tiếp xúc, em xét cả hai trường hợp.
+
 ## Ví dụ
 **Ví dụ 1.** Cho hai đường tròn $(O; 5\text{ cm})$ và $(O'; 3\text{ cm})$ có khoảng cách giữa hai tâm là $OO' = 6\text{ cm}$. Xác định vị trí tương đối của hai đường tròn này.
 Bước 1. Ta tính hiệu và tổng hai bán kính là $R - r = 5 - 3 = 2\text{ cm}$ và $R + r = 5 + 3 = 8\text{ cm}$.
 Bước 2. So sánh khoảng cách tâm $d = 6\text{ cm}$, ta thấy $2 < 6 < 8$, tức là $R - r < d < R + r$. Vậy hai đường tròn cắt nhau.
+
+**Ví dụ 2.** Hai đường tròn bán kính $6$ cm và $4$ cm tiếp xúc nhau. Tính khoảng cách giữa hai tâm.
+Nếu tiếp xúc ngoài thì $d = 6 + 4 = 10$ cm. Nếu tiếp xúc trong thì $d = 6 - 4 = 2$ cm.
+
+**Ví dụ 3.** Hai đường tròn $(O; 5\text{ cm})$ và $(O'; 3\text{ cm})$ có $OO' = 8$ cm. Vì $d = 8 = 5 + 3$ nên chúng tiếp xúc ngoài và có $3$ tiếp tuyến chung.
+
+**Ví dụ 4.** Hai đường tròn cùng tâm có bán kính $5$ cm và $3$ cm. Khi đó $d = 0 < R - r = 2$ nên đường tròn nhỏ nằm trong đường tròn lớn, hai đường tròn đựng nhau và không có tiếp tuyến chung.
 
 ## Dễ nhầm
 - Nhầm lẫn giữa điều kiện tiếp xúc ngoài $d = R + r$ và tiếp xúc trong $d = R - r$.
@@ -73,3 +84,19 @@ C. Tiếp xúc ngoài.
 D. Đựng nhau.
 Đáp án: A
 Giải thích: Tổng hai bán kính là $R + r = 10 + 4 = 14\text{ cm}$. Vì khoảng cách giữa hai tâm $d = 15\text{ cm}$ lớn hơn tổng hai bán kính ($15 > 14$), hai đường tròn không giao nhau và ở về hai phía của nhau nên chúng ở ngoài nhau.
+
+5. Hai đường tròn có bán kính $9$ cm và $4$ cm, khoảng cách giữa hai tâm là $5$ cm. Vị trí tương đối của chúng là
+A. Ở ngoài nhau
+B. Cắt nhau
+C. Tiếp xúc trong
+D. Tiếp xúc ngoài
+Đáp án: C
+Giải thích: Hiệu hai bán kính là $9 - 4 = 5$ cm, bằng khoảng cách hai tâm nên hai đường tròn tiếp xúc trong.
+
+6. Hai đường tròn cắt nhau có bao nhiêu tiếp tuyến chung?
+A. $1$
+B. $2$
+C. $3$
+D. $4$
+Đáp án: B
+Giải thích: Hai đường tròn cắt nhau có đúng hai tiếp tuyến chung. Tiếp xúc ngoài có ba, ở ngoài nhau có bốn.

@@ -37,6 +37,22 @@ Em có thể ghi vào bảng như sau:
 | Điểm mạnh: vẽ đẹp | Hai lần được chọn vẽ báo tường | Vào câu lạc bộ mĩ thuật |
 | Điểm yếu: hay nóng nảy | Tuần trước to tiếng với em | Dừng lại, thở sâu rồi mới nói |
 
+**Tự nhận thức các mặt khác của bản thân.** Ngoài điểm mạnh, điểm yếu, em còn cần hiểu:
+- **Giá trị của bản thân:** điều em coi là quan trọng và muốn giữ, như trung thực, biết ơn, chăm học.
+- **Vị trí của bản thân:** em là con, là học sinh, là bạn, là thành viên của lớp. Mỗi vị trí có trách nhiệm riêng.
+- **Tình cảm của bản thân:** em đang vui, buồn, lo, giận vì điều gì và gọi đúng tên cảm xúc ấy.
+- **Các mối quan hệ:** em với gia đình, thầy cô, bạn bè; ai gần gũi, ai cần em quan tâm thêm.
+
+**Tôn trọng bản thân** là thấy mình có giá trị, giữ gìn danh dự và cư xử đúng mực.
+- Biểu hiện: giữ lời hứa, ăn mặc gọn gàng, nói thật, không làm điều xấu, không tự chê mình quá mức.
+- Vì sao cần: người biết tôn trọng mình thì tự tin và được người khác tôn trọng.
+- Cách làm: đặt chuẩn mực cho mình và làm đúng; từ chối khi bị rủ làm sai; biết xin lỗi khi mắc lỗi.
+
+**Lập kế hoạch phát huy điểm mạnh, hạn chế điểm yếu** theo 4 bước:
+1. Viết rõ một điểm mạnh và một điểm yếu, kèm dẫn chứng.
+2. Đặt mục tiêu cụ thể: "đọc sách 15 phút mỗi ngày".
+3. Chọn việc làm và thời hạn: "từ thứ hai, trong 4 tuần".
+4. Cuối thời hạn xem kết quả rồi điều chỉnh.
 ## Ví dụ
 **Ví dụ 1.** Phong nói: "Mình học môn nào cũng dở." Điểm của Phong: Toán 8, Khoa học tự nhiên 8, Ngữ văn 5, Tiếng Anh 5. Phong nhận xét về mình đã đúng chưa?
 Bước 1. Đối chiếu với dẫn chứng: hai môn được 8 là tốt, hai môn được 5 cần cố thêm.
@@ -48,6 +64,11 @@ Bước 1. Bình tĩnh, nhờ các bạn kể một lần cụ thể.
 Bước 2. Nhớ lại buổi họp nhóm: đúng là Hân đã nói chen vào mấy lần.
 Bước 3. Kết luận: Hân cởi mở, nhưng cần tập nghe hết câu rồi mới nói.
 
+**Ví dụ 3.** Vy vẽ đẹp nhưng hay nói to, ngắt lời bạn. Em giúp Vy lập kế hoạch 4 tuần.
+Bước 1. Điểm mạnh: vẽ đẹp, dẫn chứng là Vy được chọn vẽ báo tường. Điểm yếu: ngắt lời bạn.
+Bước 2. Mục tiêu: mỗi tuần vẽ thêm một tranh cho lớp; trong họp nhóm chờ bạn nói xong mới nói.
+Bước 3. Thời hạn: 4 tuần, mỗi tối Vy tự ghi mình đã ngắt lời mấy lần.
+Bước 4. Kết quả: tuần cuối còn không quá 2 lần thì đạt mục tiêu.
 ## Dễ nhầm
 - Nghĩ tự nhận thức là chỉ đi tìm lỗi của mình. Em cần thấy cả điểm mạnh lẫn điểm yếu.
 - Tin ngay mọi lời nhận xét. Lời khen chê không có dẫn chứng, nhất là trên mạng, cần xem lại trước khi tin.
@@ -89,3 +110,19 @@ C. Kể ra khuyết điểm của bạn để hai bên hoà nhau
 D. Nghĩ rằng mình chẳng có được ưu điểm nào cả
 Đáp án: B
 Giải thích: Đối chiếu lời góp ý với việc đã xảy ra giúp em biết mình có mắc lỗi hay không. Giận hay chê lại bạn không giúp em hiểu mình hơn.
+
+5. Bạn An biết mình hay nói dối khi sợ bị mắng. Việc nào thể hiện tôn trọng bản thân?
+A. Giấu lỗi và hi vọng không ai biết
+B. Đổ lỗi cho bạn để không bị mắng
+C. Nhận lỗi, xin lỗi và hứa sửa
+D. Tự chê mình là đứa hèn nhát mãi
+Đáp án: C
+Giải thích: Tôn trọng bản thân là giữ danh dự, dám nhận lỗi và sửa. Giấu lỗi hay đổ lỗi làm mất niềm tin.
+
+6. Trong bước lập kế hoạch phát huy điểm mạnh, mục tiêu nào rõ ràng nhất?
+A. Mỗi ngày học 5 từ tiếng Anh trong 4 tuần
+B. Phải học thật giỏi
+C. Cố gắng hơn trong tương lai
+D. Không bao giờ mắc lỗi nữa
+Đáp án: A
+Giải thích: Mục tiêu tốt có việc cụ thể, số lượng và thời hạn. Các mục tiêu còn lại chung chung hoặc không thể đo.
