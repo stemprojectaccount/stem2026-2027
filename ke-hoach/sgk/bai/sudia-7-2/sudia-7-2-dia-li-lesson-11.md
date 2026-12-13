@@ -1,0 +1,66 @@
+---
+id: sudia-7-2-dia-li-lesson-11
+title: Phương thức con người khai thác, sử dụng và bảo vệ thiên nhiên ở châu Phi
+nguon: gemini
+timanh: Africa land use; Africa nature conservation
+images:
+videos:
+---
+## Mục tiêu
+- Nêu được cách người dân châu Phi khai thác, sử dụng thiên nhiên.
+- Trình bày được một số biện pháp bảo vệ thiên nhiên ở châu Phi.
+
+## Kiến thức cần nhớ
+Quan sát vùng đất quanh em, em thấy con người khai thác tự nhiên phụ thuộc điều kiện tự nhiên. Ở châu Phi:
+- Trồng trọt: phổ biến canh tác nương rẫy; nhiều nơi trồng cây công nghiệp như cà phê, ca cao, cao su, bông, lạc để xuất khẩu.
+- Chăn nuôi: du mục ở vùng khô hạn, chăn thả bò, dê, cừu, lạc đà; phụ thuộc nguồn nước và đồng cỏ.
+- Khai thác khoáng sản: dầu mỏ, khí đốt, vàng, kim cương, đồng, sắt; mang lại nguồn thu nhưng dễ gây ô nhiễm.
+- Du lịch: dựa vào cảnh quan, vườn quốc gia, động vật hoang dã.
+- Bảo vệ thiên nhiên: lập khu bảo tồn, vườn quốc gia; trồng rừng, chống sa mạc hóa, dùng nước hợp lí, bảo vệ đất và sinh vật.
+
+## Ví dụ
+**Ví dụ 1.** Tìm hiểu vùng trồng cây công nghiệp xuất khẩu.
+Bước 1. Xác định cây trồng và điều kiện tự nhiên phù hợp.
+Bước 2. Nêu mục đích trồng (xuất khẩu, chế biến).
+Bước 3. Đề xuất việc dùng nước, phân bón hợp lí để bảo vệ đất, nước.
+
+## Dễ nhầm
+- Không phải mọi nơi châu Phi đều khô hạn; vẫn có vùng mưa nhiều, rừng và đồng cỏ.
+- Khai thác khoáng sản tạo việc làm nhưng cần bảo vệ môi trường.
+
+## Tóm tắt
+- Người dân châu Phi khai thác thiên nhiên theo điều kiện tự nhiên và nhu cầu kinh tế.
+- Cần khai thác hợp lí, bảo vệ rừng, đất, nước và đa dạng sinh học.
+
+## Câu hỏi
+1. Phương thức trồng trọt phổ biến ở nhiều vùng nông thôn châu Phi là gì?
+A. Canh tác nương rẫy còn phổ biến.
+B. Trồng cây trong nhà kính hiện đại.
+C. Canh tác bằng máy bay không người lái.
+D. Trồng cây thủy canh quy mô lớn.
+Đáp án: A
+Giải thích: Canh tác nương rẫy là phương thức phổ biến ở nhiều vùng châu Phi, gắn với điều kiện tự nhiên và kĩ thuật còn hạn chế.
+
+2. Ở vùng khô hạn của châu Phi, phương thức chăn nuôi phổ biến là gì?
+A. Chăn nuôi công nghiệp trong chuồng kín.
+B. Chăn nuôi du mục, chăn thả tự nhiên.
+C. Nuôi trồng thủy sản nước ngọt trong ao.
+D. Nuôi gia cầm trong nhà lạnh khép kín.
+Đáp án: B
+Giải thích: Vùng khô hạn thường có chăn nuôi du mục, chăn thả gia súc trên đồng cỏ và phụ thuộc nguồn nước.
+
+3. Biện pháp nào góp phần bảo vệ thiên nhiên ở châu Phi?
+A. Mở rộng khai thác rừng không hạn chế.
+B. Tăng xả chất thải xuống sông hồ.
+C. Thành lập khu bảo tồn, vườn quốc gia.
+D. Dùng nước ngầm không kiểm soát.
+Đáp án: C
+Giải thích: Thành lập khu bảo tồn và vườn quốc gia giúp bảo vệ động vật, thực vật và cảnh quan tự nhiên.
+
+4. Việc khai thác khoáng sản ở châu Phi mang lại lợi ích nhưng cần chú ý điều gì?
+A. Chỉ khai thác để xuất khẩu thô.
+B. Không cần phục hồi môi trường.
+C. Tăng khai thác bất chấp ô nhiễm.
+D. Bảo vệ môi trường, dùng hợp lí.
+Đáp án: D
+Giải thích: Khai thác khoáng sản cần đi đôi với bảo vệ môi trường, sử dụng tài nguyên hợp lí và hạn chế ô nhiễm.

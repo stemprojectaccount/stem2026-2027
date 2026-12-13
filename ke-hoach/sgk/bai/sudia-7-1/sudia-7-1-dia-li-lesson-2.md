@@ -1,0 +1,66 @@
+---
+id: sudia-7-1-dia-li-lesson-2
+title: Đặc điểm dân cư, xã hội châu Âu
+nguon: gemini
+timanh: Europe population map; diverse European cultures
+images:
+videos:
+  - e5aj0_07uOA | Bài giảng cùng bài trên YouTube.
+---
+## Mục tiêu
+- Nêu được đặc điểm cơ bản về quy mô dân số và cơ cấu dân cư châu Âu.
+- Trình bày được đặc điểm về đô thị hóa và các tôn giáo chính ở châu Âu.
+
+## Kiến thức cần nhớ
+Em thấy lớp mình mỗi năm lại đông học sinh hơn đúng không. Châu Âu cũng có sự thay đổi về dân số và xã hội mà hôm nay chúng ta cùng tìm hiểu.
+
+- Quy mô dân số: Châu Âu có quy mô dân số lớn, tốc độ gia tăng dân số thấp, thậm chí nhiều nước có mức gia tăng dân số tự nhiên âm.
+- Cơ cấu dân cư: Cơ cấu dân cư già hóa rõ rệt, tỉ lệ người dưới mười lăm tuổi thấp trong khi tỉ lệ người trên sáu mươi lăm tuổi cao. Châu Âu là nơi có tỉ lệ dân di cư lớn.
+- Đô thị hóa: Lịch sử đô thị hóa lâu đời, phần lớn dân cư sinh sống trong các đô thị với lối sống đô thị phổ biến rộng rãi.
+- Tôn giáo và ngôn ngữ: Đa số người dân theo đạo Thiên Chúa giáo, ngoài ra còn có Hồi giáo và Do Thái giáo. Hệ thống ngôn ngữ rất đa dạng thuộc các nhóm khác nhau.
+
+## Ví dụ
+**Ví dụ 1.** Em hãy cho biết vì sao châu Âu có cơ cấu dân số già.
+Bước 1. Xác định nguyên nhân chính là mức gia tăng dân số tự nhiên thấp và tuổi thọ trung bình của người dân ngày càng tăng lên.
+Bước 2. Kết luận rằng tỉ lệ người cao tuổi chiếm tỉ trọng lớn trong tổng số dân của khu vực này.
+
+## Dễ nhầm
+- Nhầm lẫn giữa tỉ lệ gia tăng dân số tự nhiên thấp với việc dân số châu Âu giảm sút nhanh chóng vì khu vực này vẫn nhận được lượng lớn dân di cư đến từ nơi khác.
+
+## Tóm tắt
+- Dân số châu Âu tăng chậm và có cơ cấu dân số già.
+- Mức độ đô thị hóa cao với mạng lưới đô thị phát triển rộng khắp.
+- Xã hội đa dạng về ngôn ngữ, tôn giáo và văn hóa.
+
+## Câu hỏi
+1. Đặc điểm nổi bật về cơ cấu dân cư của châu Âu là gì?
+A. Cơ cấu dân số trẻ với tỉ lệ trẻ em dưới mười lăm tuổi rất cao.
+B. Cơ cấu dân số già với tỉ lệ người trên sáu mươi lăm tuổi lớn.
+C. Tỉ lệ gia tăng dân số tự nhiên thuộc hàng cao nhất thế giới.
+D. Số lượng người trong độ tuổi lao động giảm hoàn toàn về con số không.
+Đáp án: B
+Giải thích: Châu Âu có tỉ lệ sinh thấp và tuổi thọ tăng nên cơ cấu dân số thuộc diện già hóa rõ rệt.
+
+2. Quá trình đô thị hóa ở châu Âu có đặc điểm nào sau đây?
+A. Diễn ra trong thời gian ngắn và bắt đầu từ thế kỉ hai mươi mốt.
+B. Có lịch sử phát triển lâu đời với phần lớn dân sống ở nông thôn.
+C. Lịch sử đô thị hóa lâu đời và phần lớn dân cư sống ở các đô thị.
+D. Tỉ lệ dân số đô thị thấp nhất so với các châu lục khác trên thế giới.
+Đáp án: C
+Giải thích: Châu Âu là nơi khởi nguồn của công nghiệp hóa nên đô thị hóa diễn ra sớm và tỉ lệ dân đô thị rất cao.
+
+3. Tôn giáo nào có số lượng tín đồ lớn nhất tại châu Âu hiện nay?
+A. Đạo Hồi.
+B. Đạo Phật.
+C. Ấn Độ giáo.
+D. Thiên Chúa giáo.
+Đáp án: D
+Giải thích: Thiên Chúa giáo là tôn giáo truyền thống và chiếm đa số tín đồ tại các quốc gia châu Âu.
+
+4. Nguyên nhân chính dẫn đến tình trạng gia tăng dân số tự nhiên thấp ở châu Âu là gì?
+A. Tỉ suất sinh thấp và số người trong độ tuổi sinh đẻ giảm nhiều.
+B. Tỉ lệ tử vong do dịch bệnh bùng phát hằng năm ở mức rất cao.
+C. Lượng người di cư rời khỏi châu Âu để đến các châu lục khác.
+D. Chính sách cấm người dân kết hôn của các chính phủ châu Âu.
+Đáp án: A
+Giải thích: Đời sống phát triển khiến nhiều người kết hôn muộn và sinh ít con, làm giảm tỉ suất sinh tự nhiên.

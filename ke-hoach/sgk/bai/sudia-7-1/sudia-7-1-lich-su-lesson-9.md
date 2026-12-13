@@ -1,0 +1,70 @@
+---
+id: sudia-7-1-lich-su-lesson-9
+title: Đất nước buổi đầu độc lập (939 – 967)
+nguon: gemini
+timanh: Ngo Quyen victory Bach Dang; Co Loa citadel ancient
+images:
+videos:
+---
+## Mục tiêu
+- Trình bày được sự ra đời của nhà Ngô sau chiến thắng Bạch Đằng năm 938.
+- Nêu được những việc làm của Ngô Quyền khi xây dựng đất nước và ý nghĩa của chúng.
+- Hiểu được tình hình đất nước sau khi Ngô Quyền mất, đặc biệt là loạn 12 sứ quân.
+
+## Kiến thức cần nhớ
+Em hãy hình dung: sau khi đánh tan quân Nam Hán, đất nước ta bước vào một thời kì mới, tự chủ nhưng còn nhiều khó khăn. Những nét chính cần ghi nhớ:
+
+- Cuối năm 938, Ngô Quyền đánh bại quân Nam Hán trên sông Bạch Đằng. Năm 939, ông lên ngôi vua, lập ra nhà Ngô, đóng đô ở Cổ Loa (Đông Anh, Hà Nội ngày nay).
+- Ngô Quyền bỏ chức tiết độ sứ, đặt lại các chức quan văn, quan võ, cử người trông coi việc nước. Ông cho xây dựng chính quyền mới, khẳng định nền độc lập tự chủ.
+- Năm 944, Ngô Quyền mất. Sau đó, các con ông nối nhau giữ ngôi nhưng không đủ sức quản lí đất nước. Triều đình trung ương suy yếu, các thế lực địa phương nổi dậy.
+- Loạn 12 sứ quân: nhiều thủ lĩnh địa phương tự xưng, chiếm giữ các vùng, đánh lẫn nhau. Đất nước rơi vào tình trạng chia cắt, loạn lạc kéo dài.
+- Ý nghĩa: nhà Ngô mở đầu thời kì độc lập tự chủ lâu dài của dân tộc, tạo nền tảng cho việc củng cố chính quyền và bảo vệ đất nước.
+
+## Ví dụ
+**Ví dụ 1.** Việc Ngô Quyền lên ngôi năm 939 có ý nghĩa gì?
+Bước 1. Xác định bối cảnh: sau chiến thắng Bạch Đằng, quân Nam Hán bị đánh bại.
+Bước 2. Nêu việc làm: Ngô Quyền lên ngôi, lập nhà Ngô, bỏ chức tiết độ sứ.
+Bước 3. Kết luận: khẳng định nền độc lập tự chủ, mở đầu thời kì mới của dân tộc.
+
+## Dễ nhầm
+- Nhầm năm Ngô Quyền lên ngôi (939) với năm chiến thắng Bạch Đằng (938).
+- Nhầm Cổ Loa là kinh đô của nhà Đinh, trong khi đây là kinh đô của nhà Ngô.
+- Nhầm loạn 12 sứ quân xảy ra ngay sau chiến thắng Bạch Đằng, thực tế là sau khi Ngô Quyền mất (944).
+
+## Tóm tắt
+- Năm 939, Ngô Quyền lập nhà Ngô, đóng đô ở Cổ Loa, xây dựng chính quyền tự chủ.
+- Năm 944, Ngô Quyền mất, đất nước rơi vào loạn 12 sứ quân, bị chia cắt.
+- Nhà Ngô mở đầu thời kì độc lập tự chủ của dân tộc.
+
+## Câu hỏi
+1. Ngô Quyền lên ngôi vua và lập ra nhà Ngô vào năm nào?
+A. 938
+B. 939
+C. 944
+D. 967
+Đáp án: B
+Giải thích: Sau chiến thắng Bạch Đằng cuối năm 938, đến năm 939 Ngô Quyền lên ngôi, lập nhà Ngô.
+
+2. Kinh đô của nhà Ngô được đặt ở đâu?
+A. Cổ Loa
+B. Hoa Lư
+C. Thăng Long
+D. Phú Xuân
+Đáp án: A
+Giải thích: Ngô Quyền đóng đô ở Cổ Loa, nay thuộc Đông Anh, Hà Nội.
+
+3. Sau khi Ngô Quyền mất, đất nước ta rơi vào tình trạng gì?
+A. Nhà Đinh thống nhất đất nước
+B. Quân Nam Hán xâm lược trở lại
+C. Loạn 12 sứ quân, chia cắt
+D. Nhà Lê lên nắm quyền
+Đáp án: C
+Giải thích: Năm 944 Ngô Quyền mất, triều đình suy yếu, các thế lực địa phương nổi dậy tạo ra loạn 12 sứ quân.
+
+4. Việc Ngô Quyền bỏ chức tiết độ sứ, đặt các chức quan văn võ thể hiện điều gì?
+A. Sự phụ thuộc vào phong kiến phương Bắc
+B. Ý chí khẳng định nền độc lập tự chủ
+C. Việc chia lại ruộng đất cho dân
+D. Việc mở rộng lãnh thổ về phía nam
+Đáp án: B
+Giải thích: Bỏ chức tiết độ sứ của phương Bắc và tự đặt quan lại là cách khẳng định chính quyền độc lập tự chủ của dân tộc.

@@ -1870,7 +1870,7 @@
   "notes": []
  },
  "anh-6-1-unit-4": {
-  "hash": "13933010e623",
+  "hash": "fbbe80427e75",
   "wrong": [],
   "notes": []
  },
@@ -2031,6 +2031,816 @@
  },
  "tin-9-2-lesson-17": {
   "hash": "74baf6ba6123",
+  "wrong": [],
+  "notes": []
+ },
+ "anh-6-1-unit-5": {
+  "hash": "17b8b587352b",
+  "wrong": [],
+  "notes": []
+ },
+ "anh-6-1-unit-6": {
+  "hash": "d84206e23d49",
+  "wrong": [],
+  "notes": []
+ },
+ "anh-6-2-unit-7": {
+  "hash": "8edbe500586e",
+  "wrong": [],
+  "notes": []
+ },
+ "anh-6-2-unit-8": {
+  "hash": "30d360f56c4b",
+  "wrong": [],
+  "notes": []
+ },
+ "anh-6-2-unit-9": {
+  "hash": "8f7de7f9bfe4",
+  "wrong": [],
+  "notes": []
+ },
+ "anh-6-2-unit-10": {
+  "hash": "67e4ab9ff1e3",
+  "wrong": [],
+  "notes": []
+ },
+ "anh-6-2-unit-11": {
+  "hash": "8f54919be53b",
+  "wrong": [],
+  "notes": []
+ },
+ "anh-6-2-unit-12": {
+  "hash": "0ebfcb5d7088",
+  "wrong": [],
+  "notes": []
+ },
+ "anh-7-1-unit-1": {
+  "hash": "218747d2f74c",
+  "wrong": [],
+  "notes": []
+ },
+ "anh-7-1-unit-2": {
+  "hash": "6bfe12860bb5",
+  "wrong": [],
+  "notes": []
+ },
+ "anh-7-1-unit-3": {
+  "hash": "ea372fcf3ef7",
+  "wrong": [],
+  "notes": []
+ },
+ "anh-8-2-unit-7": {
+  "hash": "ab7a73e1cb74",
+  "wrong": [],
+  "notes": []
+ },
+ "anh-8-2-unit-8": {
+  "hash": "54d0b3f8947a",
+  "wrong": [],
+  "notes": []
+ },
+ "anh-8-2-unit-9": {
+  "hash": "6ca2d3c1a0ab",
+  "wrong": [],
+  "notes": []
+ },
+ "anh-8-2-unit-10": {
+  "hash": "a95940e9748b",
+  "wrong": [],
+  "notes": []
+ },
+ "anh-8-2-unit-11": {
+  "hash": "70a057e62ee8",
+  "wrong": [],
+  "notes": []
+ },
+ "anh-8-2-unit-12": {
+  "hash": "a20d76189a51",
+  "wrong": [],
+  "notes": []
+ },
+ "gdcd-6-2-lesson-7": {
+  "hash": "8fa2704f7618",
+  "wrong": [],
+  "notes": []
+ },
+ "gdcd-6-2-lesson-8": {
+  "hash": "9b55e4c77cd1",
+  "wrong": [],
+  "notes": []
+ },
+ "gdcd-6-2-lesson-9": {
+  "hash": "a7d39732a6d7",
+  "wrong": [],
+  "notes": []
+ },
+ "gdcd-6-2-lesson-10": {
+  "hash": "ad76a4d4fc63",
+  "wrong": [],
+  "notes": []
+ },
+ "gdcd-6-2-lesson-11": {
+  "hash": "27c1024ccd7d",
+  "wrong": [],
+  "notes": []
+ },
+ "gdcd-6-2-lesson-12": {
+  "hash": "6d8cb85c7cdd",
+  "wrong": [],
+  "notes": []
+ },
+ "gdcd-7-1-lesson-1": {
+  "hash": "2a59a05fed77",
+  "wrong": [],
+  "notes": []
+ },
+ "gdcd-7-1-lesson-2": {
+  "hash": "f36a0c9a0dcc",
+  "wrong": [],
+  "notes": []
+ },
+ "gdcd-7-1-lesson-3": {
+  "hash": "f31a5645e4e7",
+  "wrong": [],
+  "notes": []
+ },
+ "gdcd-8-1-lesson-4": {
+  "hash": "8160404a36dc",
+  "wrong": [],
+  "notes": []
+ },
+ "gdcd-8-1-lesson-5": {
+  "hash": "e91cf3e4527d",
+  "wrong": [],
+  "notes": []
+ },
+ "gdcd-8-2-lesson-6": {
+  "hash": "db445e007efa",
+  "wrong": [],
+  "notes": []
+ },
+ "gdcd-8-2-lesson-7": {
+  "hash": "e3fc13a48522",
+  "wrong": [],
+  "notes": []
+ },
+ "gdcd-8-2-lesson-8": {
+  "hash": "1a416531e768",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-8-2-lich-su-lesson-11": {
+  "hash": "df74b1d28835",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-8-2-lich-su-lesson-12": {
+  "hash": "81dcf0f24555",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-8-2-lich-su-lesson-13": {
+  "hash": "8fd6a0030f62",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-9-2-lich-su-lesson-15": {
+  "hash": "066e009f6086",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-9-2-lich-su-lesson-16": {
+  "hash": "27d81d908f1b",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-9-2-lich-su-lesson-17": {
+  "hash": "b1aceec0ece0",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-9-2-lich-su-lesson-18": {
+  "hash": "91999d0b7c92",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-9-2-lich-su-lesson-19": {
+  "hash": "67e84f7bc7fa",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-9-2-lich-su-lesson-20": {
+  "hash": "573c8044a9dc",
+  "wrong": [],
+  "notes": [
+   "Từ ngày 1/7/2025, cả nước có 34 tỉnh, thành phố, không còn cấp huyện"
+  ]
+ },
+ "tin-7-1-lesson-4": {
+  "hash": "6a7926381c9c",
+  "wrong": [],
+  "notes": []
+ },
+ "tin-7-1-lesson-5": {
+  "hash": "41a62cf5a35f",
+  "wrong": [],
+  "notes": []
+ },
+ "tin-7-1-lesson-6": {
+  "hash": "232cb023967f",
+  "wrong": [],
+  "notes": []
+ },
+ "tin-7-1-lesson-7": {
+  "hash": "69b6a7ef008e",
+  "wrong": [],
+  "notes": []
+ },
+ "tin-7-1-lesson-8": {
+  "hash": "d4e456f7404e",
+  "wrong": [],
+  "notes": []
+ },
+ "tin-7-2-lesson-9": {
+  "hash": "82c964791d33",
+  "wrong": [],
+  "notes": []
+ },
+ "tin-7-2-lesson-10": {
+  "hash": "226e529be98d",
+  "wrong": [],
+  "notes": []
+ },
+ "tin-7-2-lesson-11": {
+  "hash": "7e9c7975682e",
+  "wrong": [],
+  "notes": []
+ },
+ "tin-7-2-lesson-12": {
+  "hash": "8b4cee06e35d",
+  "wrong": [],
+  "notes": []
+ },
+ "tin-8-2-lesson-10a": {
+  "hash": "10b0a53fbde1",
+  "wrong": [],
+  "notes": []
+ },
+ "tin-8-2-lesson-11a": {
+  "hash": "66af45f2cdc3",
+  "wrong": [],
+  "notes": []
+ },
+ "tin-8-2-lesson-9b": {
+  "hash": "08d46d4ad0cc",
+  "wrong": [],
+  "notes": []
+ },
+ "tin-8-2-lesson-10b": {
+  "hash": "f2e8059b324a",
+  "wrong": [],
+  "notes": []
+ },
+ "tin-8-2-lesson-12": {
+  "hash": "9596e8b4e9ea",
+  "wrong": [],
+  "notes": []
+ },
+ "tin-8-2-lesson-13": {
+  "hash": "c68ec4f0b800",
+  "wrong": [],
+  "notes": []
+ },
+ "tin-8-2-lesson-14": {
+  "hash": "e955c0f6aafd",
+  "wrong": [],
+  "notes": []
+ },
+ "tin-8-2-lesson-15": {
+  "hash": "dcbd17efc434",
+  "wrong": [],
+  "notes": []
+ },
+ "tin-8-2-lesson-16": {
+  "hash": "f54223a13de2",
+  "wrong": [],
+  "notes": []
+ },
+ "tin-9-1-lesson-1": {
+  "hash": "b57ab78cf7e4",
+  "wrong": [],
+  "notes": []
+ },
+ "tin-9-1-lesson-2": {
+  "hash": "7173f4254ea5",
+  "wrong": [],
+  "notes": []
+ },
+ "tin-9-1-lesson-3": {
+  "hash": "9a33ee010d8c",
+  "wrong": [],
+  "notes": []
+ },
+ "tin-9-1-lesson-4": {
+  "hash": "18b8b9a75a15",
+  "wrong": [],
+  "notes": []
+ },
+ "tin-9-2-lesson-9b": {
+  "hash": "51d393dbb71e",
+  "wrong": [],
+  "notes": []
+ },
+ "tin-9-2-lesson-10b": {
+  "hash": "0fcfc5d6476d",
+  "wrong": [],
+  "notes": []
+ },
+ "tin-9-2-lesson-11b": {
+  "hash": "1f4a911cff34",
+  "wrong": [],
+  "notes": []
+ },
+ "tin-9-2-lesson-12b": {
+  "hash": "a05c36ce9d64",
+  "wrong": [],
+  "notes": []
+ },
+ "tin-9-2-lesson-13b": {
+  "hash": "670f5cca97cb",
+  "wrong": [],
+  "notes": []
+ },
+ "anh-7-1-unit-4": {
+  "hash": "6df5ed1dc341",
+  "wrong": [],
+  "notes": []
+ },
+ "anh-7-1-unit-5": {
+  "hash": "dd6af0657830",
+  "wrong": [],
+  "notes": []
+ },
+ "anh-7-1-unit-6": {
+  "hash": "b6283c4e3acc",
+  "wrong": [],
+  "notes": [
+   "Câu “Quên thêm -ing sau động từ khuyết ‘be’” dùng sai thuật ngữ: “be” là trợ động từ/động từ nối, không phải động từ khuyết."
+  ]
+ },
+ "anh-7-2-unit-7": {
+  "hash": "cfa4c15989b2",
+  "wrong": [],
+  "notes": []
+ },
+ "anh-7-2-unit-12": {
+  "hash": "97d4a236dc5b",
+  "wrong": [],
+  "notes": []
+ },
+ "anh-9-1-unit-1": {
+  "hash": "c40bf9bb0bc4",
+  "wrong": [],
+  "notes": []
+ },
+ "anh-9-1-unit-2": {
+  "hash": "40854585077c",
+  "wrong": [],
+  "notes": []
+ },
+ "anh-9-1-unit-3": {
+  "hash": "bd34cf2f1d23",
+  "wrong": [],
+  "notes": []
+ },
+ "anh-9-1-unit-4": {
+  "hash": "874984bf8ba7",
+  "wrong": [],
+  "notes": []
+ },
+ "anh-9-1-unit-5": {
+  "hash": "ce846f4f19ea",
+  "wrong": [],
+  "notes": []
+ },
+ "anh-9-1-unit-6": {
+  "hash": "abdcc79b8402",
+  "wrong": [
+   {
+    "n": 4,
+    "key": "D",
+    "other": "A",
+    "why": "Bước 1: Phân tích nghĩa của từ cần tìm từ trái nghĩa. Từ 'modern' có nghĩa là 'hiện đại'. \nBước 2: Xét từng phương án:\n- Phương án A ('Traditional'): có nghĩa là 'truyền thống', đây là từ trái nghĩa với 'hiện đại'.\n- Phương án B ('Current'): có nghĩa là 'hiện tại', đồng nghĩa với 'modern'.\n- Phương án C ('Recent'): có nghĩa là 'gần đây', gần nghĩa với 'modern'.\n- Phương án D ('New'): có nghĩa là '"
+   }
+  ],
+  "notes": []
+ },
+ "anh-9-2-unit-7": {
+  "hash": "d2aa524f57fb",
+  "wrong": [],
+  "notes": []
+ },
+ "anh-9-2-unit-8": {
+  "hash": "f5f1ddf3a305",
+  "wrong": [],
+  "notes": [
+   "Phần Phát âm ghi 'desTI nation' sai chính tả/phiên âm: từ đúng là 'destination' (trọng âm âm 3: des-ti-NA-tion), không phải 'desTI nation'."
+  ]
+ },
+ "anh-9-2-unit-9": {
+  "hash": "b133e35a8056",
+  "wrong": [],
+  "notes": []
+ },
+ "anh-9-2-unit-10": {
+  "hash": "bb7cb385d246",
+  "wrong": [
+   {
+    "n": 3,
+    "key": "C",
+    "other": "A",
+    "why": "Từ \"forest\" trong tiếng Anh được phiên âm là /ˈfɒrɪst/ (Anh-Anh) hoặc /ˈfɔːrɪst/ (Anh-Mỹ). Xét các phương án: A. /ˈfɒrɪst/ đúng là phiên âm của \"forest\". B. /ˈplænɪt/ là phiên âm của \"planet\". C. /ˈəʊʃn/ là phiên âm của \"ocean\". D. /ˈklaɪmət/ là phiên âm của \"climate\". Chỉ có A đúng."
+   }
+  ],
+  "notes": []
+ },
+ "anh-9-2-unit-11": {
+  "hash": "36afef7d3a0d",
+  "wrong": [],
+  "notes": [
+   "Phiên âm của 'smartphone' ghi /ˈsmɑːtɡfəʊn/ sai: có ký tự 'ɡ' thừa, đúng là /ˈsmɑːtfəʊn/.",
+   "Diễn đạt 'động từ chính đổi thành dạng quá khứ phân thế' sai thuật ngữ, phải là 'quá khứ phân từ' (past participle)."
+  ]
+ },
+ "anh-9-2-unit-12": {
+  "hash": "f8bf2251c8cc",
+  "wrong": [],
+  "notes": []
+ },
+ "gdcd-7-1-lesson-4": {
+  "hash": "87bea993cd31",
+  "wrong": [],
+  "notes": []
+ },
+ "gdcd-7-1-lesson-5": {
+  "hash": "8442c78662b7",
+  "wrong": [],
+  "notes": []
+ },
+ "gdcd-7-2-lesson-6": {
+  "hash": "6c1747620ef9",
+  "wrong": [],
+  "notes": []
+ },
+ "gdcd-7-2-lesson-7": {
+  "hash": "69bec3e2b60e",
+  "wrong": [],
+  "notes": []
+ },
+ "gdcd-7-2-lesson-8": {
+  "hash": "e0343267a5cd",
+  "wrong": [],
+  "notes": []
+ },
+ "gdcd-7-2-lesson-9": {
+  "hash": "e8c5c0958dc1",
+  "wrong": [],
+  "notes": []
+ },
+ "gdcd-7-2-lesson-10": {
+  "hash": "7389407911c4",
+  "wrong": [],
+  "notes": []
+ },
+ "gdcd-8-2-lesson-9": {
+  "hash": "21591a52c854",
+  "wrong": [],
+  "notes": []
+ },
+ "gdcd-8-2-lesson-10": {
+  "hash": "33bb17ca2911",
+  "wrong": [],
+  "notes": []
+ },
+ "gdcd-9-1-lesson-1": {
+  "hash": "bc02c4cad78a",
+  "wrong": [],
+  "notes": []
+ },
+ "gdcd-9-1-lesson-2": {
+  "hash": "e62a50b3789e",
+  "wrong": [],
+  "notes": []
+ },
+ "gdcd-9-1-lesson-3": {
+  "hash": "872410d7a7b9",
+  "wrong": [],
+  "notes": []
+ },
+ "gdcd-9-1-lesson-4": {
+  "hash": "1c15c8287809",
+  "wrong": [],
+  "notes": []
+ },
+ "gdcd-9-1-lesson-5": {
+  "hash": "cac3a5178bc2",
+  "wrong": [],
+  "notes": []
+ },
+ "gdcd-9-2-lesson-6": {
+  "hash": "f54007bad468",
+  "wrong": [
+   {
+    "n": 3,
+    "key": "C",
+    "other": "B",
+    "why": "Xét từng phương án: A là lập danh sách việc cần làm từ tối hôm trước, giúp quản lí thời gian hiệu quả nên không phải hành vi cản trở. B là vừa học vừa nhắn tin, lướt mạng xã hội liên tục, gây xao nhãng, phân tán sự chú ý và làm giảm hiệu quả quản lí thời gian nên đây là hành vi cản trở. C là tập trung hoàn thành từng nhiệm vụ theo thời gian biểu, giúp quản lí thời gian hiệu quả. D là chủ động từ c"
+   },
+   {
+    "n": 4,
+    "key": "D",
+    "other": "C",
+    "why": "Phân tích từng phương án khi lập thời gian biểu cá nhân hằng ngày:\n- Phương án A: Xếp thời gian học liên tục không nghỉ là không khoa học, gây mệt mỏi và giảm hiệu quả tiếp thu kiến thức.\n- Phương án B: Chỉ ghi lại những môn yêu thích và bỏ qua các môn khác sẽ khiến việc học bị lệch lạc, không toàn diện.\n- Phương án C: Cân đối hài hòa giữa thời gian học tập, giúp đỡ gia đình và nghỉ ngơi giúp phát"
+   }
+  ],
+  "notes": []
+ },
+ "gdcd-9-2-lesson-7": {
+  "hash": "8aec74358399",
+  "wrong": [],
+  "notes": []
+ },
+ "gdcd-9-2-lesson-8": {
+  "hash": "770f4a62ffa5",
+  "wrong": [],
+  "notes": []
+ },
+ "gdcd-9-2-lesson-9": {
+  "hash": "3cf2b54bf8bd",
+  "wrong": [],
+  "notes": []
+ },
+ "gdcd-9-2-lesson-10": {
+  "hash": "24711c1892b9",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-6-1-dia-li-lesson-1": {
+  "hash": "ce10ccc3ed01",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-6-1-dia-li-lesson-2": {
+  "hash": "b6338f393aee",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-6-1-dia-li-lesson-3": {
+  "hash": "1a5f12286fd4",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-6-1-dia-li-lesson-4": {
+  "hash": "40c53e0d712d",
+  "wrong": [
+   {
+    "n": 2,
+    "key": "A",
+    "other": "B",
+    "why": "Bước 1: Phân tích yêu cầu đề bài là tìm loại kí hiệu thường dùng để thể hiện các đối tượng địa lí kéo dài như con đường hoặc dòng sông.\nBước 2: Xét phương án A (Kí hiệu diện tích): Dùng để thể hiện các đối tượng phân bố theo diện tích như rừng, hồ nước, vùng trồng trọt... Không phù hợp.\nBước 3: Xét phương án B (Kí hiệu đường): Dùng để thể hiện các đối tượng địa lí kéo dài theo tuyến như con đường,"
+   },
+   {
+    "n": 3,
+    "key": "C",
+    "other": "B",
+    "why": "Phân tích yêu cầu bài toán tìm đường đi trên bản đồ và xét từng phương án: Phương án A (Đo chiều dài tuyến đường): Việc đo đạc chỉ thực hiện sau khi đã biết rõ lộ trình và hướng đi. Phương án B (Xác định phương hướng): Khi bắt đầu tìm đường trên bản đồ, việc đầu tiên cần làm là xác định phương hướng (bắc, nam, đông, tây) để biết mình cần đi về phía nào, tránh bị nhầm hướng. Phương án C (Đếm số lượ"
+   },
+   {
+    "n": 4,
+    "key": "D",
+    "other": "C",
+    "why": "Xét phương án A: Kí hiệu diện tích dùng để thể hiện các đối tượng phân bố theo diện tích như rừng, vùng trồng trọt, v.v. - Sai. Xét phương án B: Kí hiệu đường dùng để thể hiện các đối tượng phân bố theo tuyến như đường giao thông, sông ngòi, biên giới, v.v. - Sai. Xét phương án C: Kí hiệu điểm dùng để thể hiện các đối tượng tập trung tại một điểm cụ thể trên bản đồ như mỏ khoáng sản, thành phố, hả"
+   }
+  ],
+  "notes": []
+ },
+ "sudia-6-1-dia-li-lesson-5": {
+  "hash": "5ae7835d1fc1",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-6-1-dia-li-lesson-6": {
+  "hash": "0ed3d0972540",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-6-1-dia-li-lesson-7": {
+  "hash": "6859d58c25ec",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-6-1-dia-li-lesson-8": {
+  "hash": "364acf8232a6",
+  "wrong": [
+   {
+    "n": 3,
+    "key": "C",
+    "other": "B",
+    "why": "Xét phương án A: Vùng xích đạo là nơi quanh năm có thời gian ngày và đêm gần như bằng nhau (12 giờ ngày và 12 giờ đêm), hiện tượng ngày đêm dài ngắn theo mùa không rõ rệt. Xét phương án B: Các vùng cực là nơi hiện tượng ngày đêm dài ngắn theo mùa diễn ra rõ rệt nhất, thậm chí có thời gian ngày hoặc đêm kéo dài suốt 24 giờ (ngày/đêm cực). Xét phương án C: 'Cả hai nửa cầu' là quá chung chung, không "
+   }
+  ],
+  "notes": []
+ },
+ "sudia-6-2-dia-li-lesson-14": {
+  "hash": "46effe4a3365",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-6-2-dia-li-lesson-15": {
+  "hash": "e41116d807e5",
+  "wrong": [],
+  "notes": [
+   "Lỗi chính tả mục tiêu: 'Trbnh bày' sửa thành 'Trình bày'."
+  ]
+ },
+ "sudia-6-2-dia-li-lesson-16": {
+  "hash": "38675aaacb70",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-6-2-dia-li-lesson-17": {
+  "hash": "c0bcb0bfdc7f",
+  "wrong": [],
+  "notes": [
+   "Lỗi chính tả kiến thức cần nhớ: 'Kh khí hậu' sửa thành 'Khí hậu'.",
+   "Lỗi thuật ngữ nguyên nhân biến đổi khí hậu: 'nhiên liệu hóa học' sửa thành 'nhiên liệu hóa thạch'."
+  ]
+ },
+ "sudia-6-2-dia-li-lesson-18": {
+  "hash": "ad645367e3a3",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-6-2-dia-li-lesson-19": {
+  "hash": "a3e11bc0052d",
+  "wrong": [
+   {
+    "n": 4,
+    "key": "D",
+    "other": "B",
+    "why": "Phân tích các phương án cho câu hỏi về động lực chính thúc đẩy vòng tuần hoàn lớn của nước trên Trái Đất: - Phương án A: Sức hút của Mặt Trăng gây ra hiện tượng thủy triều, không phải là động lực chính của vòng tuần hoàn nước. - Phương án B: Năng lượng từ Mặt Trời làm cho nước bốc hơi mạnh mẽ ở đại dương và bề mặt lục địa, cung cấp nguồn năng lượng khổng lồ để duy trì sự vận động liên tục của nước"
+   }
+  ],
+  "notes": []
+ },
+ "sudia-6-2-dia-li-lesson-20": {
+  "hash": "bbc11b561409",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-6-2-dia-li-lesson-21": {
+  "hash": "ca26a44472c2",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-6-2-dia-li-lesson-23": {
+  "hash": "468dc1b53f94",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-6-2-dia-li-lesson-24": {
+  "hash": "395ed3067b5a",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-8-1-dia-li-lesson-6": {
+  "hash": "0a025a0cdf3a",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-8-1-dia-li-lesson-7": {
+  "hash": "2cf5bdfedfed",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-8-2-lich-su-lesson-17": {
+  "hash": "9d1abac9193c",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-8-2-lich-su-lesson-18": {
+  "hash": "f9eb9e337634",
+  "wrong": [],
+  "notes": [
+   "Khởi nghĩa Bãi Sậy diễn ra trong khoảng thời gian từ năm 1883 đến năm 1892 là chưa chính xác (phong trào Cần vương và khởi nghĩa Bãi Sậy bùng nổ từ sau năm 1885)."
+  ]
+ },
+ "sudia-8-2-lich-su-lesson-19": {
+  "hash": "d44902d37fb8",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-9-2-lich-su-lesson-21": {
+  "hash": "e7fa087bdab6",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-9-2-dia-li-lesson-11": {
+  "hash": "9cdef2b46f53",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-9-2-dia-li-lesson-12": {
+  "hash": "6025134d91c4",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-9-2-dia-li-lesson-13": {
+  "hash": "48d1ad73eaba",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-9-2-dia-li-lesson-14": {
+  "hash": "604a5d0b531a",
+  "wrong": [],
+  "notes": []
+ },
+ "tin-8-1-lesson-4": {
+  "hash": "c20e0785e7cc",
+  "wrong": [],
+  "notes": []
+ },
+ "tin-8-1-lesson-5": {
+  "hash": "ef4695b909ae",
+  "wrong": [],
+  "notes": []
+ },
+ "tin-8-1-lesson-6": {
+  "hash": "d8616fdb5e14",
+  "wrong": [],
+  "notes": []
+ },
+ "tin-8-1-lesson-7": {
+  "hash": "154ec7cd32c7",
+  "wrong": [
+   {
+    "n": 2,
+    "key": "A",
+    "other": "B",
+    "why": "Phân tích từng phương án để tạo biểu đồ từ bảng dữ liệu trong phần mềm bảng tính (như Excel):\n- Phương án A: Nháy chọn thẻ File và lưu lại tệp - Đây là thao tác lưu tệp, không phải bước đầu để tạo biểu đồ.\n- Phương án B: Chọn toàn bộ vùng dữ liệu cần vẽ - Đây là bước đầu tiên và bắt buộc phải làm để phần mềm biết cần lấy dữ liệu nào để vẽ biểu đồ.\n- Phương án C: Nhấn phím Delete để xóa bảng tính -"
+   },
+   {
+    "n": 3,
+    "key": "C",
+    "other": "B",
+    "why": "Phân tích các thẻ lệnh trong phần mềm bảng tính phổ biến (như Microsoft Excel):\n- Thẻ Home chứa các công cụ định dạng văn bản, căn chỉnh, màu sắc, và các thao tác chỉnh sửa cơ bản.\n- Thẻ Insert chứa các công cụ để chèn các đối tượng vào bảng tính, bao gồm hình ảnh, hình vẽ, liên kết và đặc biệt là các loại biểu đồ (Charts).\n- Thẻ Formulas chứa các công cụ để quản lý, chèn và tính toán các hàm và c"
+   },
+   {
+    "n": 4,
+    "key": "D",
+    "other": "C",
+    "why": "Bước 1: Đọc kỹ câu hỏi về mục đích chính của việc sử dụng biểu đồ trong bảng tính.\nBước 2: Xét từng phương án:\n- Phương án A: Giúp lưu trữ tệp dữ liệu với dung lượng nhẹ hơn (Sai, biểu đồ không làm giảm dung lượng tệp dữ liệu).\n- Phương án B: Làm cho bảng tính có nhiều màu sắc và trang trí đẹp (Sai, dù biểu đồ làm tăng tính trực quan nhưng mục đích chính là để phân tích dữ liệu chứ không chỉ để tr"
+   }
+  ],
+  "notes": []
+ },
+ "tin-9-1-lesson-7": {
+  "hash": "2cc3104ffb01",
+  "wrong": [],
+  "notes": []
+ },
+ "tin-9-2-lesson-8": {
+  "hash": "b70da823cf49",
+  "wrong": [],
+  "notes": []
+ },
+ "tin-9-2-lesson-9a": {
+  "hash": "541cdb1370f8",
+  "wrong": [],
+  "notes": []
+ },
+ "tin-9-2-lesson-10a": {
+  "hash": "a1f26ae49bcd",
+  "wrong": [],
+  "notes": []
+ },
+ "tin-9-2-lesson-11a": {
+  "hash": "13eeb9a13cff",
+  "wrong": [],
+  "notes": []
+ },
+ "tin-9-2-lesson-12a": {
+  "hash": "3f5ccee10d31",
+  "wrong": [],
+  "notes": []
+ },
+ "tin-9-2-lesson-13a": {
+  "hash": "4447ee325522",
+  "wrong": [],
+  "notes": []
+ },
+ "tin-9-2-lesson-14": {
+  "hash": "ae0faf82c561",
   "wrong": [],
   "notes": []
  }

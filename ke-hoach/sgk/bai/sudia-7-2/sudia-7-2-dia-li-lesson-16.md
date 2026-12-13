@@ -1,0 +1,63 @@
+---
+id: sudia-7-2-dia-li-lesson-16
+title: Đặc điểm tự nhiên Trung và Nam Mỹ
+nguon: gemini
+timanh: South America landscape; Andes mountains nature
+images:
+videos:
+  - S41auRZkvxM | Bài giảng cùng bài trên YouTube.
+---
+## Mục tiêu
+- Nêu được đặc điểm địa hình và sự phân hóa khí hậu của khu vực Trung và Nam Mỹ.
+- Trình bày được đặc điểm các đới thiên nhiên và sự phân hóa thiên nhiên theo chiều đông tây, cao thấp.
+
+## Kiến thức cần nhớ
+Em hãy quan sát một lát cắt tự nhiên từ tây sang đông của khu vực Nam Mỹ để thấy sự thay đổi rõ rệt của cảnh quan. 
+
+Khu vực Trung và Nam Mỹ có diện tích rộng lớn với các đặc điểm tự nhiên phân hóa đa dạng. Địa hình chia làm ba khu vực chính gồm hệ thống núi trẻ An-đét ở phía tây, các sơn nguyên ở phía đông và các đồng bằng rộng lớn ở giữa. Khí hậu trải dài trên nhiều đới khác nhau từ xích đạo, cận xích đạo, nhiệt đới đến ôn đới, trong đó đới khí hậu nhiệt đới chiếm diện tích lớn nhất. Thiên nhiên phân hóa rất phong phú theo chiều đông tây, từ bắc xuống nam và từ thấp lên cao. Rừng xích đạo và cận xích đạo xanh quanh năm phát triển mạnh ở lưu vực sông A-ma-dôn, mang lại nguồn sinh quyển vô giá cho Trái Đất.
+
+## Ví dụ
+**Ví dụ 1.** Xác định đặc điểm nổi bật của địa hình Trung và Nam Mỹ.
+Bước 1. Nhận diện các khu vực địa hình chính gồm núi trẻ An-đét, các đồng bằng và sơn nguyên.
+Bước 2. Xác định hệ thống núi trẻ An-đét chạy dọc bờ biển phía tây là dạng địa hình hiểm trở nhất.
+
+## Dễ nhầm
+- Nhầm lẫn giữa vị trí của các đồng bằng lớn như đồng bằng Ô-ri-nô-cô, đồng bằng A-ma-dôn và đồng bằng La Pลา-ta.
+
+## Tóm tắt
+- Địa hình Trung và Nam Mỹ chia thành ba khu vực gồm núi An-đét, các đồng bằng ở giữa và sơn nguyên ở phía đông.
+- Khí hậu phân hóa đa dạng theo chiều bắc nam, đông tây và theo độ cao của địa hình.
+- Thiên nhiên phong phú, nổi bật với rừng mưa nhiệt đới lớn nhất thế giới ở lưu vực sông A-ma-dôn.
+
+## Câu hỏi
+1. Dạng địa hình nào chiếm phần lớn diện tích ở phía tây khu vực Trung và Nam Mỹ?
+A. Hệ thống núi trẻ An-đét hiểm trở
+B. Các đồng bằng phù sa rộng lớn
+C. Các sơn nguyên cổ thấp và rộng
+D. Vùng đồi gò trung du thoai thoải
+Đáp án: A
+Giải thích: Phía tây khu vực Trung và Nam Mỹ là hệ thống núi trẻ An-đét chạy dọc bờ biển, có chiều dài lớn và địa hình rất hiểm trở.
+
+2. Đới khí hậu nào chiếm diện tích lớn nhất ở khu vực Trung và Nam Mỹ?
+A. Đới khí hậu ôn đới
+B. Đới khí hậu nhiệt đới
+C. Đới khí hậu hàn đới
+D. Đới khí hậu cận xích đạo
+Đáp án: B
+Giải thích: Do nằm chủ yếu hai bên đường xích đạo và chí tuyến, đới khí hậu nhiệt đới chiếm diện tích lớn nhất ở khu vực này.
+
+3. Lưu vực sông nào ở Trung và Nam Mỹ có diện tích lớn nhất và nổi tiếng với rừng mưa nhiệt đới?
+A. Sông Mi-xi-xi-pi
+B. Sông Ô-ri-nô-cô
+C. Sông A-ma-dôn
+D. Sông La Pลา-ta
+Đáp án: C
+Giải thích: Sông A-ma-dôn sở hữu lưu vực lớn nhất thế giới cùng với diện tích rừng mưa nhiệt đới phong phú bậc nhất.
+
+4. Sự phân hóa thiên nhiên theo chiều cao ở hệ thống núi An-đét thể hiện rõ nhất qua yếu tố nào?
+A. Các vành đai thực vật thay đổi từ chân núi lên đỉnh núi
+B. Lượng mưa hàng năm ở mọi sườn núi đều hoàn toàn giống nhau
+C. Sông ngòi trên núi chỉ có nguồn nước do băng tuyết tan duy nhất
+D. Nhiệt độ ở các đỉnh núi cao luôn luôn cao hơn vùng đồng bằng
+Đáp án: A
+Giải thích: Càng lên cao, nhiệt độ và độ ẩm thay đổi tạo ra các vành đai thực vật khác nhau rõ rệt từ chân núi lên đỉnh núi An-đét.

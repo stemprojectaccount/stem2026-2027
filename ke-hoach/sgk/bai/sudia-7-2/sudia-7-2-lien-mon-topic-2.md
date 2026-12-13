@@ -1,0 +1,60 @@
+---
+id: sudia-7-2-lien-mon-topic-2
+title: Đô thị: Lịch sử và hiện tại
+nguon: gemini
+timanh: ancient city landscape; modern urban skyline
+images:
+videos:
+---
+## Mục tiêu
+- Nêu được khái niệm đô thị và vai trò của đô thị trong lịch sử loài người.
+- Phân tích được sự phát triển của các đô thị từ thời cổ đại đến hiện đại.
+
+## Kiến thức cần nhớ
+Khi em quan sát một thành phố đông đúc ngày nay, em có tự hỏi những nơi này hình thành từ bao giờ không? Đô thị là trung tâm kinh tế, chính trị và văn hóa của một vùng. Trong lịch sử, đô thị ra đời từ thời cổ đại gắn liền với sự phát triển của sản xuất thủ công nghiệp và thương nghiệp. Thời kỳ trung đại chứng kiến sự phục hồi và phát triển mạnh mẽ của các thành phố tự trị ở châu Âu. Đến thời hiện đại, các siêu đô thị xuất hiện với quy mô rất lớn nhờ công nghiệp hóa và đô thị hóa nhanh chóng. Đô thị đóng vai trò thúc đẩy kinh tế phát triển, tạo ra nhiều việc làm và thay đổi lối sống của con người, nhưng cũng đặt ra nhiều thách thức về môi trường và giao thông.
+
+## Ví dụ
+**Ví dụ 1.** Em hãy tìm hiểu quá trình hình thành của một đô thị cổ.
+Bước 1. Xác định vị trí địa lí thuận lợi của đô thị bên các con sông lớn như sông Nin hoặc sông Ti-grít.
+Bước 2. Phân tích nguyên nhân ra đời do nhu cầu trao đổi hàng hóa và quản lý xã hội.
+
+## Dễ nhầm
+- Nhầm lẫn giữa mốc thời gian xuất hiện đô thị thời cổ đại và thời trung đại.
+
+## Tóm tắt
+- Đô thị là trung tâm kinh tế, chính trị, văn hóa.
+- Đô thị phát triển qua các thời kỳ: cổ đại, trung đại và hiện đại.
+- Đô thị mang lại nhiều lợi ích kinh tế nhưng cũng có thách thức về môi trường.
+
+## Câu hỏi
+1. Đô thị trong lịch sử nhân loại ra đời gắn liền với sự phát triển của ngành kinh tế nào?
+A. Nông nghiệp truyền thống và chăn nuôi du mục.
+B. Thủ công nghiệp và hoạt động thương nghiệp.
+C. Khai thác khoáng sản và công nghiệp nặng.
+D. Lâm nghiệp và nuôi trồng thủy sản nước ngọt.
+Đáp án: B
+Giải thích: Đô thị ra đời khi lực lượng sản xuất phát triển, thủ công nghiệp tách khỏi nông nghiệp và thương nghiệp phát triển tạo ra nhu cầu tập trung dân cư trao đổi hàng hóa.
+
+2. Yếu tố nào sau đây là đặc điểm nổi bật của các siêu đô thị thời hiện đại?
+A. Quy mô dân số rất lớn và không gian mở rộng nhanh.
+B. Chỉ tập trung phát triển ngành nông nghiệp lúa nước.
+C. Không có sự tham gia của các hoạt động thương mại.
+D. Dân cư sống hoàn toàn bằng nghề đánh bắt hải sản.
+Đáp án: A
+Giải thích: Thời hiện đại, quá trình đô thị hóa mạnh mẽ làm xuất hiện các siêu đô thị với quy mô dân số khổng lồ và diện tích mở rộng.
+
+3. Đô thị thời trung đại ở châu Âu có điểm gì nổi bật trong quá trình phát triển?
+A. Hoàn toàn phụ thuộc vào các lãnh chúa phong kiến địa phương.
+B. Sự hình thành và phát triển của các thành phố tự trị sôi động.
+C. Chỉ tồn tại duy nhất một trung tâm hành chính của nhà vua.
+D. Không có hoạt động buôn bán trao đổi hàng hóa bên ngoài.
+Đáp án: B
+Giải thích: Trong thời trung đại ở châu Âu, các thành phố tự trị dần hình thành, thoát khỏi sự kiểm soát của lãnh chúa và đẩy mạnh thương mại.
+
+4. Đô thị mang lại vai trò quan trọng nào đối với sự phát triển kinh tế xã hội?
+A. Làm trì trệ sự phát triển khoa học kỹ thuật toàn cầu.
+B. Gây cản trở hoàn toàn các hoạt động giao lưu văn hóa.
+C. Thúc đẩy kinh tế tăng trưởng và tạo ra nhiều việc làm.
+D. Giảm số lượng lao động làm việc trong mọi lĩnh vực.
+Đáp án: C
+Giải thích: Đô thị là động lực phát triển kinh tế, tập trung thị trường lớn và tạo ra nhiều cơ hội việc làm cho người lao động.

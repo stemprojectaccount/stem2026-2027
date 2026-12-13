@@ -1,0 +1,93 @@
+---
+id: anh-7-2-unit-11
+title: Travelling in the future
+nguon: gemini
+timanh: future transport; futuristic vehicles
+images:
+videos:
+---
+## Mục tiêu
+- Nắm được từ vựng về phương tiện giao thông trong tương lai.
+- Dùng được "will" và "might" để nói về dự đoán phương tiện tương lai.
+- Phát âm đúng trọng âm câu (sentence stress) cho câu khẳng định và câu hỏi.
+- Đọc và nói về các phương tiện giao thông tương lai.
+
+## Kiến thức cần nhớ
+Em hãy tưởng tượng năm 2050 em đi học bằng xe tự lái trên không. Đó là chủ đề Unit 11: Travelling in the future.
+
+**Từ vựng chính**
+
+| Từ | Phiên âm | Nghĩa |
+|---|---|---|
+| futuristic | /ˌfjuːtʃəˈrɪstɪk/ | mang tính tương lai |
+| driverless | /ˈdraɪvələs/ | không người lái |
+| flying car | /ˈflaɪɪŋ kɑː(r)/ | ô tô bay |
+| high-speed train | /ˌhaɪ spiːd ˈtreɪn/ | tàu cao tốc |
+| solar-powered | /ˈsəʊlə paʊəd/ | chạy bằng năng lượng mặt trời |
+| eco-friendly | /ˌiːkəʊ ˈfrendli/ | thân thiện môi trường |
+| traffic jam | /ˈtræfɪk dʒæm/ | tắc đường |
+| passenger | /ˈpæsɪndʒə(r)/ | hành khách |
+
+**Ngữ pháp: will và might**
+- "Will" dùng khi em chắc chắn về tương lai. Ví dụ: Cars will fly in 2050.
+- "Might" dùng khi em không chắc, chỉ là khả năng. Ví dụ: People might travel to the Moon.
+- Cấu trúc: S + will/might + V (nguyên thể). Phủ định: will not (won't), might not.
+
+**Phát âm: trọng âm câu**
+Trong câu, từ mang nghĩa chính được nhấn mạnh. Từ chức năng như "to", "the", "and" thường không nhấn. Ví dụ: I WILL travel BY flying CAR.
+
+## Ví dụ
+**Ví dụ 1.** Chọn will hoặc might.
+Câu: In the future, people ___ use flying cars because they are fast.
+Bước 1. Xác định mức độ chắc chắn. Đây là dự đoán có lí do rõ ràng nên dùng "will".
+Bước 2. Điền: will.
+
+**Ví dụ 2.** Đọc câu và xác định từ được nhấn mạnh.
+Câu: We might go to school by driverless bus.
+Bước 1. Từ mang nghĩa chính: go, school, driverless, bus.
+Bước 2. Nhấn các từ đó, không nhấn "We", "to", "by".
+
+## Dễ nhầm
+- "Will" và "might": "will" là chắc chắn, "might" là có thể. Không dùng "might" khi chắc chắn 100%.
+- Sau "will/might" phải là động từ nguyên thể, không thêm "to" hay "s".
+- "Driverless" viết liền, không viết "driver less".
+- Trọng âm câu không rơi vào giới từ và mạo từ.
+
+## Tóm tắt
+- Từ vựng: phương tiện giao thông tương lai (flying car, driverless, high-speed train...).
+- Ngữ pháp: will (chắc chắn), might (không chắc) + V nguyên thể.
+- Phát âm: nhấn từ mang nghĩa chính trong câu.
+- Kĩ năng: đọc, nói về phương tiện tương lai.
+
+## Câu hỏi
+1. In the future, cars ___ fly because technology is developing fast.
+A. might
+B. will
+C. are
+D. do
+Đáp án: B
+Giải thích: Câu khẳng định chắc chắn về tương lai nên dùng "will". "Might" chỉ khả năng không chắc.
+
+2. Which word has the stress when we say: "People might travel by flying car"?
+A. People
+B. by
+C. flying
+D. might
+Đáp án: C
+Giải thích: Từ mang nghĩa chính "flying" được nhấn mạnh. "by" là giới từ, "might" là trợ động từ, "People" là chủ ngữ ít nhấn.
+
+3. A bus with no driver is called a ___ bus.
+A. solar-powered
+B. high-speed
+C. eco-friendly
+D. driverless
+Đáp án: D
+Giải thích: "Driverless" nghĩa là không người lái. Các từ còn lại chỉ nguồn năng lượng, tốc độ, thân thiện môi trường.
+
+4. Choose the correct sentence.
+A. She might to go by train.
+B. She might goes by train.
+C. She might go by train.
+D. She will goes by train.
+Đáp án: C
+Giải thích: Sau "might" dùng động từ nguyên thể "go". Các câu còn lại sai vì thêm "to" hoặc "s".
