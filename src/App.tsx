@@ -2456,7 +2456,7 @@ export default function App() {
         if (handledDeepLinkRef.current === rawLessonParam) return;
 
         // a shared textbook lesson is loaded by id; it need not be in this student's list
-        const sgkId = /(?:toan|van|anh|khtn|sudia|tin|gdcd)-[6-9]-[12]-(?:[a-z]+-)*?\d+/.exec(rawLessonParam)?.[0];
+        const sgkId = /(?:toan|van|anh|khtn|sudia|tin|gdcd)-[6-9]-[12]-(?:[a-z]+-)*?\d+(?:[a-z](?![a-z]))?/.exec(rawLessonParam)?.[0];
         if (sgkId && !lessons.length && !deepLinkWaitedRef.current) return; // wait for the saved list, so notes are kept
         if (sgkId) {
           handledDeepLinkRef.current = rawLessonParam;

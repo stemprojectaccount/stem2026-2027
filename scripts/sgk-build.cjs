@@ -170,16 +170,19 @@ async function buildFolder(folder) {
   await lookUpImages(Object.values(parsed).flatMap((p) => (p.meta.images || []).map((s) => split(s)[0].replace(/^File:/i, ""))));
   await lookUpVideos(Object.values(parsed).flatMap((p) => (p.meta.videos || []).map((s) => videoId(split(s)[0]))));
 
-  const lessons = {};
+  const lessons = {}, outFile = path.join(OUT, `${folder}.json`);
+  // A rewritten lesson that is not checked yet keeps its published version, so no lesson ever disappears from the app.
+  const before = CHECKED_ONLY && fs.existsSync(outFile) ? JSON.parse(fs.readFileSync(outFile, "utf8")).lessons : {};
+  const hold = (id) => { held++; if (before[id]) lessons[id] = before[id]; };
   let held = 0;
   for (const x of want) {
     const p = parsed[x.id];
     if (!p) continue;
     if (CHECKED_ONLY && !/^(yes|có)$/i.test(p.meta.checked || "")) {
       const c = checks[x.id];
-      if (c?.hash !== hashOf(p)) { held++; continue; } // not checked yet
-      if (c.wrong.length) { held++; warnings.push(`${x.id}: hai AI ra đáp án khác nhau, giữ lại chờ sửa`); continue; }
-      if (p.meta.nguon === "gemini" && c.notes.length) { held++; warnings.push(`${x.id}: bài Gemini viết có chỗ nghi ngờ, giữ lại chờ xem`); continue; }
+      if (c?.hash !== hashOf(p)) { hold(x.id); continue; } // not checked yet
+      if (c.wrong.length) { hold(x.id); warnings.push(`${x.id}: hai AI ra đáp án khác nhau, giữ lại chờ sửa`); continue; }
+      if (p.meta.nguon === "gemini" && c.notes.length) { hold(x.id); warnings.push(`${x.id}: bài Gemini viết có chỗ nghi ngờ, giữ lại chờ xem`); continue; }
     }
     const images = (p.meta.images || []).map((s) => {
       const [name, caption] = split(s);
@@ -199,7 +202,7 @@ async function buildFolder(folder) {
     lessons[x.id] = { content: p.content, quiz: p.quiz, images, videos, ...(p.meta.review ? { review: p.meta.review } : {}) };
   }
   fs.mkdirSync(OUT, { recursive: true });
-  if (files.length) fs.writeFileSync(path.join(OUT, `${folder}.json`), JSON.stringify({ lessons }));
+  if (files.length) fs.writeFileSync(outFile, JSON.stringify({ lessons }));
   const n = Object.keys(lessons).length;
   console.log(`${problems.length ? "✗" : "✓"} ${folder}: ${n}/${want.length} bài đạt, ${Object.values(lessons).reduce((a, l) => a + l.images.length, 0)} ảnh, ${Object.values(lessons).reduce((a, l) => a + l.videos.length, 0)} video${held ? `, giữ lại ${held} bài chưa soát xong` : ""}`);
   problems.forEach((p) => console.log("   LỖI  ", p));
