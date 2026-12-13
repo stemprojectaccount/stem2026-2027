@@ -1,0 +1,44 @@
+### tin-9-1-lesson-5 (Tin học 9: Tìm hiểu phần mềm mô phỏng)
+1. Điểm khác nhau chính giữa phần mềm mô phỏng và video là gì?
+A. Phần mềm mô phỏng luôn có màu sắc đẹp hơn video
+B. Phần mềm mô phỏng cho thay đổi thông số để xem kết quả
+C. Video luôn cho thông tin sai, mô phỏng luôn đúng
+D. Video cần máy tính, phần mềm mô phỏng thì không
+2. Phi công tập xử lí sự cố hỏng động cơ trong buồng lái mô phỏng. Lợi ích quan trọng nhất là gì?
+A. An toàn cho người tập dù thao tác sai
+B. Máy bay thật sẽ không bao giờ hỏng nữa
+C. Phi công không cần tập trên máy bay thật
+D. Buồng lái mô phỏng bay nhanh hơn máy bay thật
+3. Trong một mô phỏng, chiếc lông chim và viên bi rơi chạm đất cùng lúc. Ngoài sân trường thì lông chim rơi chậm hơn. Vì sao?
+A. Vì máy tính không thể mô phỏng vật nhẹ
+B. Vì viên bi ngoài sân trường nặng hơn bình thường
+C. Vì ngoài sân trường không có trọng lực
+D. Vì mô hình đã bỏ qua sức cản của không khí
+4. Việc nào phù hợp nhất để dùng phần mềm mô phỏng?
+A. Gửi lời chúc sinh nhật cho một người bạn
+B. Tính tổng số tiền mua đồ dùng học tập
+C. Quan sát chuyển động của các hành tinh quanh Mặt Trời
+D. Viết đơn xin nghỉ học gửi cô giáo chủ nhiệm
+
+### tin-9-1-lesson-6 (Tin học 9: Thực hành: Khai thác phần mềm mô phỏng)
+1. Em muốn biết điện trở ảnh hưởng thế nào đến dòng điện. Em nên làm gì trong phần mềm mô phỏng?
+A. Đổi cả điện trở và hiệu điện thế cùng lúc
+B. Giữ nguyên điện trở, chỉ đổi hiệu điện thế
+C. Giữ nguyên hiệu điện thế, chỉ đổi điện trở
+D. Không đổi thông số nào, chỉ nhìn màn hình
+2. Với điện trở 500 Ω, hiệu điện thế 1,5 V cho dòng điện 3 mA, hiệu điện thế 3 V cho 6 mA. Với 6 V, dòng điện là bao nhiêu?
+A. 6 mA
+B. 8 mA
+C. 9 mA
+D. 12 mA
+3. Trong GeoGebra, em kéo thanh trượt để $a$ đổi từ 1 thành -1 ở đồ thị $y = ax^2$. Điều gì xảy ra?
+A. Bề lõm của đồ thị chuyển từ quay lên thành quay xuống
+B. Đồ thị biến thành một đường thẳng nằm ngang
+C. Đồ thị dịch sang phải nhưng không đổi hình dạng
+D. Đồ thị giữ nguyên vì 1 và -1 có cùng độ lớn
+4. Kết quả mô phỏng khác với điều em dự đoán. Nên làm gì trước tiên?
+A. Sửa số liệu trong bảng cho khớp với dự đoán
+B. Kiểm tra lại thông số, chạy lại rồi đối chiếu kiến thức
+C. Kết luận ngay rằng phần mềm mô phỏng bị hỏng
+D. Bỏ qua và chuyển sang một mô phỏng khác
+

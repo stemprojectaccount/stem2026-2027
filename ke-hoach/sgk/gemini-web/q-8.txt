@@ -1,0 +1,132 @@
+### toan-9-2-item-028 (Toán 9: Giải phương trình, hệ phương trình và vẽ đồ thị hàm số với phần mềm GeoGebra)
+1. Khi sử dụng phần mềm GeoGebra để vẽ đồ thị hàm số $y = 2x - 4$, em cần làm gì ở thanh nhập lệnh?
+A. Gõ trực tiếp biểu thức $y = 2x - 4$ rồi nhấn phím enter để máy tự vẽ đồ thị.
+B. Vẽ thủ công trên giấy rồi dùng camera điện thoại quét để đưa vào phần mềm.
+C. Nhập riêng lẻ từng giá trị của biến số rồi dùng công cụ nối điểm lại với nhau.
+D. Chọn chế độ hình học không gian rồi mới gõ biểu thức hàm số vào ô trống.
+2. Để tìm nghiệm của hệ phương trình bậc nhất hai ẩn bằng phần mềm GeoGebra, em thực hiện thao tác nào sau đây?
+A. Đo chiều dài các đoạn thẳng biểu diễn trên hệ trục tọa độ bằng thước kẻ ảo.
+B. Gõ lần lượt từng phương trình vào thanh nhập lệnh rồi tìm tọa độ giao điểm.
+C. Sử dụng bảng tính Excel tích hợp sẵn để cộng trừ các hệ số của phương trình.
+D. Tính tổng các hệ số tự do rồi chia cho số ẩn có mặt trong hệ phương trình đó.
+3. Phần mềm GeoGebra hiển thị kết quả tọa độ giao điểm của hai đường thẳng nằm ở khu vực nào?
+A. Thanh công cụ nằm ở phía trên cùng của giao diện màn hình chính.
+B. Vùng nhìn đại số hoặc hiển thị trực tiếp ngay trên vùng nhìn hình học.
+C. Hộp thoại cài đặt hệ thống dùng để thay đổi ngôn ngữ của phần mềm.
+D. Thanh trạng thái báo hiệu tình trạng kết nối mạng của thiết bị học tập.
+4. Lợi ích chính khi sử dụng phần mềm GeoGebra trong việc học tập môn Toán là gì?
+A. Thay thế hoàn toàn tư duy logic và các bước trình bày bài giải tự luận của học sinh.
+B. Giúp kiểm tra nhanh kết quả giải phương trình và trực quan hóa đồ thị hàm số.
+C. Chỉ dùng để vẽ các hình học không gian phức tạp mà không tính được đại số.
+D. Bắt buộc phải kết nối mạng internet tốc độ cao mới có thể mở được phần mềm.
+
+### toan-9-2-item-029 (Toán 9: Vẽ hình đơn giản với phần mềm GeoGebra)
+1. Khi muốn vẽ một đoạn thẳng nối hai điểm trên màn hình GeoGebra, em cần chọn công cụ nào trên thanh menu?
+A. Công cụ tạo góc vuông.
+B. Công cụ vẽ đoạn thẳng.
+C. Công cụ vẽ đường tròn.
+D. Công cụ tạo đường thẳng.
+2. Để vẽ một hình tam giác bằng phần mềm GeoGebra, thao tác nào sau đây là chính xác nhất?
+A. Dùng công cụ đa giác nối ba điểm không thẳng hàng lại với nhau.
+B. Sử dụng duy nhất công cụ đường tròn tâm O đi qua điểm bất kỳ.
+C. Chọn công cụ đường thẳng rồi vẽ ba đường song song với nhau.
+D. Nhập trực tiếp tọa độ của bốn đỉnh vào ô nhập lệnh algebraic.
+3. Phần mềm GeoGebra hỗ trợ người học môn Toán thực hiện công việc chính nào dưới đây?
+A. Soạn thảo văn bản và làm trang tính.
+B. Vẽ hình học và biểu đồ hàm số.
+C. Lập trình trò chơi điện tử 3D.
+D. Chỉnh sửa video và hình ảnh.
+4. Để tạo ra một hình tròn có tâm và bán kính cho trước trên GeoGebra, em nên chọn công cụ gì?
+A. Công cụ vẽ đoạn thẳng vuông góc.
+B. Công cụ đường tròn qua một điểm.
+C. Công cụ vẽ tam giác đều tự động.
+D. Công cụ vẽ tia số nằm ngang.
+
+### toan-9-2-item-030 (Toán 9: Xác định tần số, tần số tương đối, vẽ các biểu đồ biểu diễn bảng tần số, tần số tương đối bằng Excel)
+1. Khi dùng phần mềm Excel để vẽ biểu đồ cho bảng tần số, thao tác đầu tiên với bảng số liệu là gì?
+A. Nhấn phím Enter trên bàn phím máy tính để mở hộp thoại vẽ biểu đồ ngay.
+B. Bôi đen toàn bộ vùng chứa bảng số liệu thống kê cần biểu diễn trên trang tính.
+C. Nhấp chuột vào nút lệnh lưu tệp tin bài làm để không bị mất dữ liệu đã nhập.
+D. Chọn ngay một màu sắc nổi bật cho phần nền của bảng số liệu trong trang tính.
+2. Để vẽ biểu đồ cột biểu diễn bảng tần số trong Excel, sau khi bôi đen dữ liệu, em vào thẻ nào trên thanh công cụ?
+A. Thẻ Home để chỉnh sửa định dạng phông chữ và kích thước chữ của bảng số liệu.
+B. Thẻ Insert để chọn các nhóm biểu đồ cột hoặc biểu đồ hình quạt tròn phù hợp.
+C. Thẻ Page Layout để thiết lập lề trang giấy và hướng in ấn tài liệu thống kê.
+D. Thẻ Formulas để kiểm tra các hàm tính toán đã dùng trong bảng tính điện tử.
+3. Dạng biểu đồ nào trong Excel thường được dùng để so sánh số liệu giữa các nhóm trong bảng tần số?
+A. Biểu đồ đoạn thẳng nối các điểm dữ liệu liên tiếp.
+B. Biểu đồ cột biểu diễn trực quan tần số từng nhóm.
+C. Biểu đồ đường thẳng biểu diễn xu hướng thời gian.
+D. Sơ đồ tư duy dạng cây phân nhánh nội dung.
+4. Biểu đồ hình quạt tròn vẽ bằng phần mềm Excel rất thích hợp để biểu diễn nội dung nào dưới đây?
+A. Tỉ lệ phần trăm hoặc tần số tương đối của từng thành phần so với toàn bộ dữ liệu.
+B. Sự thay đổi tăng giảm liên tục của một đại lượng theo thời gian qua các năm học.
+C. Giá trị trung bình cộng của tất cả các số liệu có trong bảng thống kê ban đầu.
+D. Khoảng cách giữa giá trị lớn nhất và giá trị nhỏ nhất của dãy số liệu thống kê.
+
+### toan-9-2-item-031 (Toán 9: Gene trội trong các thế hệ lai)
+1. Trong một thí nghiệm lai giống, nếu thu được tổng số $200$ cây đời con thì số cây mang tính trạng trội theo tỉ lệ lý thuyết cơ bản là bao nhiêu?
+A. Khoảng $150$ cây
+B. Khoảng $100$ cây
+C. Khoảng $50$ cây
+D. Khoảng $120$ cây
+2. Khi đếm số lượng cây ở thế hệ lai, người ta ghi nhận có $240$ cây trội và $80$ cây lặn. Tỉ lệ giữa cây trội và cây lặn là bao nhiêu?
+A. Tỉ lệ $1:3$
+B. Tỉ lệ $2:1$
+C. Tỉ lệ $3:1$
+D. Tỉ lệ $1:1$
+3. Nếu xác suất xuất hiện cây mang gene lặn trong một phép lai là $0,25$, hãy tính số lượng cây mang gene lặn khi tổng số cây là $600$.
+A. $150$ cây
+B. $300$ cây
+C. $450$ cây
+D. $200$ cây
+4. Đại lượng nào sau đây cho biết mức độ phổ biến của tính trạng trội so với tổng số cá thể trong quần thể nghiên cứu?
+A. Tần số tuyệt đối
+B. Tần số tương đối
+C. Giá trị trung bình
+D. Phương sai thống kê
+
+### van-6-1-item-014 (Ngữ văn 6: Những người bạn (trích Tôi là Bê-tô, Nguyễn Nhật Ánh))
+1. Đoạn trích Những người bạn thuộc tác phẩm của nhà văn nào?
+A. Tô Hoài.
+B. Nguyễn Nhật Ánh.
+C. Nguyễn Thế Hoàng Linh.
+D. Ăng-toan đơ Xanh-tơ Éc-xu-pe-ri.
+2. Nhân vật chính đóng vai trò người kể chuyện trong tác phẩm Tôi là Bê-tô tên là gì?
+A. Cún Bê-tô.
+B. Mèo La-ha.
+C. Cún Ha-mi.
+D. Dế Mèn.
+3. Thế giới loài vật trong truyện được miêu tả nhằm mục đích chính nào?
+A. Phản ánh đời sống sinh hoạt nơi nông thôn.
+B. Phê phán những thói hư tật xấu của con người.
+C. Ca ngợi tình bạn trong sáng và lòng nhân ái.
+D. Giới thiệu các loài động vật quý hiếm ở Việt Nam.
+4. Giọng điệu chủ đạo của nhà văn Nguyễn Nhật Ánh trong đoạn trích này là gì?
+A. Trang nghiêm, bi thương.
+B. Hùng hồn, đanh thép.
+C. Châm biếm, đả kích gay gắt.
+D. Hóm hỉnh, nhẹ nhàng, thân thiện.
+
+### van-6-1-unit-2 (Ngữ văn 6: Gõ cửa trái tim)
+1. Thể thơ sáu chữ là thể thơ mỗi dòng có bao nhiêu tiếng?
+A. Năm tiếng
+B. Sáu tiếng
+C. Bảy tiếng
+D. Tám tiếng
+2. Đâu là đặc điểm về nhịp điệu thường gặp của thể thơ sáu chữ?
+A. Nhịp ba ba hoặc hai bốn
+B. Nhịp một năm hoặc năm một
+C. Không có nhịp điệu cố định
+D. Nhịp ngắt hoàn toàn tự do
+3. Nhân vật trữ tình trong các bài thơ sáu chữ thường bộc lộ điều gì?
+A. Những tri thức khoa học khô khan
+B. Các số liệu toán học chính xác
+C. Tình cảm và cảm xúc chân thành
+D. Các quy luật vật lý tự nhiên
+4. Mục đích chính của việc học đọc hiểu thơ sáu chữ là gì?
+A. Ghi nhớ các mốc thời gian lịch sử
+B. Cảm nhận vẻ đẹp và cảm xúc bài thơ
+C. Lập bảng thống kê từ vựng tiếng nước ngoài
+D. Giải các bài toán đố về văn học
+

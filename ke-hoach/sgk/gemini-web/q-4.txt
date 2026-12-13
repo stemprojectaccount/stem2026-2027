@@ -1,0 +1,198 @@
+### toan-9-1-lesson-5 (Toán 9: Bất đẳng thức và tính chất)
+1. Cho $m < n$, khẳng định nào sau đây là đúng khi xét biểu thức $-2m$ và $-2n$?
+A. $-2m \le -2n$
+B. $-2m > -2n$
+C. $-2m < -2n$
+D. $-2m \ge -2n$
+2. Cho bất đẳng thức $a + 2 > b + 2$. Khẳng định nào sau đây là kết quả đúng khi áp dụng tính chất cộng?
+A. $a < b$
+B. $a \le b$
+C. $a > b$
+D. $a = b$
+3. Nếu $x \le y$ và $y < 5$, thì kết quả theo tính chất bắc cầu là gì?
+A. $x > 5$
+B. $x \le 5$
+C. $x \ge 5$
+D. $x < 5$
+4. Cho $x > 3$, khi nhân cả hai vế với $4$, ta thu được bất đẳng thức mới nào dưới đây?
+A. $4x < 12$
+B. $4x \ge 12$
+C. $4x > 12$
+D. $4x \le 12$
+
+### toan-9-1-lesson-6 (Toán 9: Bất phương trình bậc nhất một ẩn)
+1. Bất phương trình nào sau đây là bất phương trình bậc nhất một ẩn?
+A. $x^2 + 1 > 0$
+B. $0x - 5 \le 0$
+C. $2x - 3 < 0$
+D. $xy + 1 \ge 0$
+2. Nghiệm của bất phương trình $-3x > 9$ là gì?
+A. $x > -3$
+B. $x < -3$
+C. $x < 3$
+D. $x > 3$
+3. Khi giải bất phương trình bằng cách chuyển vế hạng tử $-5$ từ vế trái sang vế phải, em cần làm gì?
+A. Giữ nguyên dấu của hạng tử đó thành âm năm
+B. Đổi dấu của hạng tử đó thành năm dương
+C. Bình phương hạng tử đó lên để triệt tiêu
+D. Đổi chiều bất phương trình ngay lập tức
+4. Giá trị nào của $x$ sau đây là nghiệm của bất phương trình $x - 2 \le 3$?
+A. $x = 6$
+B. $x = 5$
+C. $x = 7$
+D. $x = 8$
+
+### toan-9-1-lesson-7 (Toán 9: Căn bậc hai và căn thức bậc hai)
+1. Số nào dưới đây là căn bậc hai số học của số $16$?
+A. $-4$
+B. $4$
+C. $-8$
+D. $8$
+2. Căn thức $\sqrt{5 - x}$ xác định khi nào?
+A. $x \le 5$
+B. $x < 5$
+C. $x \ge 5$
+D. $x > 5$
+3. Giá trị của biểu thức $\sqrt{(-9)^2}$ bằng bao nhiêu?
+A. $-9$
+B. $81$
+C. $9$
+D. $-81$
+4. Khẳng định nào sau đây là đúng về căn bậc hai của số $-25$?
+A. Số $-25$ có hai căn bậc hai là $5$ và $-5$.
+B. Số $-25$ có căn bậc hai số học là $5$.
+C. Số $-25$ có căn bậc hai là $-5$.
+D. Số $-25$ không có căn bậc hai.
+
+### toan-9-1-lesson-8 (Toán 9: Khai căn bậc hai với phép nhân và phép chia)
+1. Giá trị của biểu thức $\sqrt{9 \cdot 36}$ là bao nhiêu?
+A. 12
+B. 18
+C. 24
+D. 30
+2. Kết quả của phép tính $\sqrt{\frac{64}{25}}$ là gì?
+A. $\frac{8}{5}$
+B. $\frac{5}{8}$
+C. $\frac{16}{5}$
+D. $\frac{8}{25}$
+3. Biểu thức nào sau đây bằng với $\sqrt{2} \cdot \sqrt{8}$?
+A. $\sqrt{5}$
+B. $\sqrt{10}$
+C. $\sqrt{12}$
+D. $\sqrt{16}$
+4. Rút gọn biểu thức $\frac{\sqrt{75}}{\sqrt{3}}$ ta được kết quả là bao nhiêu?
+A. 5
+B. 25
+C. $\sqrt{25}$
+D. 15
+
+### toan-9-1-lesson-9 (Toán 9: Biến đổi đơn giản và rút gọn biểu thức chứa căn thức bậc hai)
+1. Biểu thức nào sau đây bằng với $\sqrt{75}$ khi đã đưa thừa số ra ngoài dấu căn?
+A. $5\sqrt{3}$
+B. $3\sqrt{5}$
+C. $25\sqrt{3}$
+D. $3\sqrt{25}$
+2. Kết quả của phép biến đổi khử mẫu của biểu thức lấy căn $\sqrt{\frac{5}{2}}$ là gì?
+A. $\frac{5}{\sqrt{2}}$
+B. $\frac{\sqrt{10}}{2}$
+C. $\frac{\sqrt{5}}{2}$
+D. $\frac{10}{2}$
+3. Giá trị của biểu thức $\frac{6}{\sqrt{3}}$ sau khi trục căn thức ở mẫu là bao nhiêu?
+A. $3\sqrt{3}$
+B. $6\sqrt{3}$
+C. $2\sqrt{3}$
+D. $\sqrt{3}$
+4. Biểu thức $2\sqrt{3}$ khi đưa thừa số vào trong dấu căn sẽ có kết quả nào?
+A. $\sqrt{6}$
+B. $\sqrt{12}$
+C. $\sqrt{18}$
+D. $\sqrt{24}$
+
+### toan-9-1-lesson-10 (Toán 9: Căn bậc ba và căn thức bậc ba)
+1. Giá trị của biểu thức $\sqrt[3]{216} - \sqrt[3]{-8}$ bằng bao nhiêu?
+A. Số tám.
+B. Số bốn.
+C. Số sáu.
+D. Số mười.
+2. Điều kiện xác định của căn thức bậc ba $\sqrt[3]{5x - 10}$ là gì?
+A. Biểu thức $x$ lớn hơn hoặc bằng hai.
+B. Biểu thức $x$ là mọi số thực tùy ý.
+C. Biểu thức $x$ nhỏ hơn hoặc bằng hai.
+D. Biểu thức $x$ khác số hai.
+3. Rút gọn biểu thức $\sqrt[3]{(x - 1)^3}$ với mọi số thực $x$, em thu được kết quả nào?
+A. Biểu thức hiệu $x$ trừ một trong dấu giá trị tuyệt đối.
+B. Biểu thức hiệu $x$ trừ một giữ nguyên không đổi.
+C. Biểu thức một trừ $x$ đổi dấu hoàn toàn.
+D. Bình phương của hiệu $x$ trừ một.
+4. Khẳng định nào sau đây về tính chất của căn bậc ba là đúng nhất?
+A. Căn bậc ba chỉ áp dụng được cho các số thực lớn hơn hoặc bằng không.
+B. Bình phương của căn bậc ba một số luôn bằng chính số đó.
+C. Căn bậc ba của một tích bằng tích các căn bậc ba của các thừa số đó.
+D. Căn bậc ba của một tổng bằng tổng các căn bậc ba của các số hạng.
+
+### toan-9-1-lesson-11 (Toán 9: Tỉ số lượng giác của góc nhọn)
+1. Trong một tam giác vuông, sin của một góc nhọn bằng tỉ số nào dưới đây?
+A. Cạnh kề chia cho cạnh huyền
+B. Cạnh đối chia cho cạnh huyền
+C. Cạnh đối chia cho cạnh kề
+D. Cạnh huyền chia cho cạnh đối
+2. Cho tam giác vuông có các cạnh góc vuông là $6$ và $8$, cạnh huyền là $10$. Giá trị của cosin góc nhọn tạo bởi cạnh góc vuông $6$ và cạnh huyền là bao nhiêu?
+A. $\frac{6}{10}$
+B. $\frac{8}{10}$
+C. $\frac{6}{8}$
+D. $\frac{8}{6}$
+3. Biểu thức nào sau đây dùng để tính tan của góc nhọn trong tam giác vuông?
+A. Cạnh kề chia cho cạnh đối
+B. Cạnh huyền chia cho cạnh kề
+C. Cạnh đối chia cho cạnh kề
+D. Cạnh huyền chia cho cạnh đối
+4. Nếu góc nhọn có sin bằng $\frac{4}{5}$ thì giá trị của cosin góc phụ với nó là bao nhiêu?
+A. $\frac{3}{5}$
+B. $\frac{4}{5}$
+C. $\frac{5}{4}$
+D. $\frac{5}{3}$
+
+### toan-9-1-lesson-12 (Toán 9: Một số hệ thức giữa cạnh, góc trong tam giác vuông và ứng dụng)
+1. Cho tam giác $ABC$ vuông tại $A$ có cạnh huyền $12$ và góc $B = 60^\circ$. Độ dài cạnh góc vuông $b$ là bao nhiêu?
+A. $6\sqrt{3}$
+B. $6$
+C. $12\sqrt{3}$
+D. $4\sqrt{3}$
+2. Tam giác $MNP$ vuông tại $M$ có cạnh $mp = 5$ và góc $N = 45^\circ$. Cạnh góc vuông $mn$ tính theo hệ thức nào?
+A. $mn = mp \cdot \cot N$
+B. $mn = mp \cdot \tan N$
+C. $mn = mp \cdot \sin N$
+D. $mn = mp \cdot \cos N$
+3. Trong tam giác vuông, một cạnh góc vuông bằng cạnh huyền nhân với tỉ số lượng giác nào của góc đối?
+A. Tang
+B. Cotang
+C. Cosin
+D. Sin
+4. Cho tam giác $ABC$ vuông tại $A$, biết $b = 6$ và góc $C = 30^\circ$. Cạnh góc vuông $c$ được tính bằng kết quả nào?
+A. $6\sqrt{3}$
+B. $2\sqrt{3}$
+C. $3\sqrt{3}$
+D. $12$
+
+### toan-9-1-lesson-13 (Toán 9: Mở đầu về đường tròn)
+1. Cho đường tròn tâm $O$ bán kính $6$ cm. Điểm $N$ nằm cách tâm $O$ một khoảng $7$ cm thì điểm $N$ nằm ở vị trí nào?
+A. Nằm trong đường tròn tâm $O$
+B. Nằm trên đường tròn tâm $O$
+C. Nằm ngoài đường trùng tâm $O$
+D. Trùng với tâm của đường tròn
+2. Đường tròn tâm $O$ nhận đường thẳng nào sau đây làm trục đối xứng?
+A. Đường thẳng bất kỳ đi qua tâm $O$
+B. Đường thẳng cách tâm $O$ một khoảng
+C. Bất kỳ đường tiếp tuyến của đường tròn
+D. Đường thẳng nằm hoàn toàn ngoài hình
+3. Cho điểm $P$ nằm trong đường tròn tâm $O$ bán kính $R$. Khẳng định nào sau đây là đúng về khoảng cách $OP$?
+A. $OP$ lớn hơn bán kính $R$
+B. $OP$ nhỏ hơn bán kính $R$
+C. $OP$ bằng với bán kính $R$
+D. $OP$ bằng hai lần bán kính $R$
+4. Cho ba điểm $E$, $F$, $G$ không thẳng hàng. Có thể vẽ được bao nhiêu đường tròn đi qua cả ba điểm này?
+A. Không vẽ được đường tròn nào
+B. Vẽ được đúng hai đường tròn
+C. Vẽ được đúng một đường tròn
+D. Vẽ được vô số đường tròn khác
+

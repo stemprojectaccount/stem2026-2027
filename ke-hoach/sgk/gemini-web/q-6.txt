@@ -1,0 +1,154 @@
+### toan-9-2-lesson-19 (Toán 9: Phương trình bậc hai một ẩn)
+1. Phương trình nào sau đây là phương trình bậc hai một ẩn?
+A. $2x + 3 = 0$
+B. $x^3 - x = 0$
+C. $x^2 - 4x + 4 = 0$
+D. $\frac{1}{x} + 2 = 0$
+2. Biệt thức $\Delta$ của phương trình $2x^2 - 4x + 1 = 0$ có giá trị bằng bao nhiêu?
+A. $\Delta = 8$
+B. $\Delta = 16$
+C. $\Delta = 24$
+D. $\Delta = 12$
+3. Phương trình $3x^2 - 6x = 0$ có tập nghiệm là gì?
+A. S = {0}
+B. S = {0; 2}
+C. S = {2}
+D. S = {-2; 2}
+4. Phương trình $x^2 + x + 5 = 0$ có bao nhiêu nghiệm?
+A. Vô nghiệm
+B. Một nghiệm kép
+C. Hai nghiệm phân biệt
+D. Vô số nghiệm
+
+### toan-9-2-lesson-20 (Toán 9: Định lí Viète và ứng dụng)
+1. Cho phương trình bậc hai $2x^2 - 4x - 6 = 0$. Tổng hai nghiệm của phương trình này là bao nhiêu?
+A. Số âm hai
+B. Số sáu
+C. Số hai
+D. Số ba
+2. Nếu hai số có tổng bằng bảy và tích bằng mười hai thì hai số đó là nghiệm của phương trình nào dưới đây?
+A. $X^2 - 12X + 7 = 0$
+B. $X^2 - 7X + 12 = 0$
+C. $X^2 + 7X + 12 = 0$
+D. $X^2 + 12X - 7 = 0$
+3. Cho phương trình $x^2 + 7x + 10 = 0$. Tích hai nghiệm của phương trình này bằng giá trị nào?
+A. Số mười
+B. Số âm bảy
+C. Số âm mười
+D. Số bảy
+4. Phương trình nào dưới đây có tổng các hệ số $a + b + c = 0$ nên có một nghiệm bằng một?
+A. $2x^2 - 5x + 3 = 0$
+B. $x^2 + 4x + 3 = 0$
+C. $3x^2 + 2x - 5 = 0$
+D. $x^2 - 6x + 8 = 0$
+
+### toan-9-2-lesson-21 (Toán 9: Giải bài toán bằng cách lập phương trình)
+1. Một hình chữ nhật có chu vi $34$ cm và chiều dài hơn chiều rộng $5$ cm. Gọi chiều rộng là $x$ (cm) với điều kiện $x > 0$. Phương trình nào biểu thị diện tích hình chữ nhật bằng $60$ cm vuông là gì?
+A. $x(x + 5) = 60$
+B. $x(x - 5) = 60$
+C. $x(2x + 5) = 60$
+D. $x(x + 2,5) = 60$
+2. Tìm hai số tự nhiên liên tiếp có tích bằng $156$. Gọi số nhỏ là $x$ với điều kiện $x \in \mathbb{N}$. Phương trình của bài toán này là gì?
+A. $x(x - 1) = 156$
+B. $x(x + 2) = 156$
+C. $x(x + 1) = 156$
+D. $2x + 1 = 156$
+3. Tổng của một số tự nhiên và bình phương của nó bằng $90$. Gọi số đó là $x$ với điều kiện $x \in \mathbb{N}$. Phương trình lập được là gì?
+A. $x^2 + 2x = 90$
+B. $x^2 + x = 90$
+C. $x + 2x = 90$
+D. $2x^2 = 90$
+4. Một mảnh vườn hình chữ nhật có diện tích $100$ m vuông, chiều dài lớn hơn chiều rộng $15$ m. Gọi chiều rộng là $x$ (m) với $x > 0$. Phương trình của bài toán là gì?
+A. $x(x - 15) = 100$
+B. $x(x + 15) = 100$
+C. $2x + 15 = 100$
+D. $x^2 + 15 = 100$
+
+### toan-9-2-lesson-22 (Toán 9: Bảng tần số và biểu đồ tần số)
+1. Thống kê số lượng huy chương vàng của một đội thể thao trong $5$ giải đấu là $2, 3, 2, 4, 3$. Tần số của giá trị $2$ là bao nhiêu?
+A. Ba lần xuất hiện trong bảng.
+B. Hai lần xuất hiện trong dãy.
+C. Bốn đơn vị tính theo giá trị.
+D. Một lần thống kê tổng cộng.
+2. Điểm số của một nhóm học sinh gồm các giá trị $5, 6, 5, 7, 6, 5$. Tổng tất cả các tần số trong bảng tần số của dãy số liệu này bằng bao nhiêu?
+A. Tổng số lượng dữ liệu là sáu.
+B. Kết quả tính tổng bằng bảy.
+C. Tổng các tần số bằng tám.
+D. Tổng số liệu thống kê là năm.
+3. Khi vẽ biểu đồ tần số dạng cột cho một bảng thống kê, trục đứng của biểu đồ thường dùng để biểu diễn đại lượng nào sau đây?
+A. Biểu diễn các giá trị khác nhau của dữ liệu.
+B. Biểu diễn tần số hoặc số lần xuất hiện.
+C. Biểu diễn tên của các đối tượng thống kê.
+D. Biểu diễn thứ tự các bước làm bài toán.
+4. Bảng tần số của một dãy dữ liệu có các giá trị $10, 20, 30$ với các tần số lần lượt là $4, 5, 6$. Tổng số dữ liệu đã được thống kê trong bảng này là bao nhiêu?
+A. Tổng số dữ liệu thống kê là mười.
+B. Tổng số dữ liệu thống kê là mười lăm.
+C. Tổng số dữ liệu thống kê là mười bảy.
+D. Tổng số dữ liệu thống kê là mười chín.
+
+### toan-9-2-lesson-23 (Toán 9: Bảng tần số tương đối và biểu đồ tần số tương đối)
+1. Công thức tính tần số tương đối $f$ của một giá trị với tần số $n$ và tổng số dữ liệu $N$ là gì?
+A. $f = \frac{n}{N}$
+B. $f = \frac{N}{n} \cdot 100\%$
+C. $f = \frac{n}{N} \cdot 100\%$
+D. $f = n \cdot N \cdot 100\%$
+2. Trong một cuộc khảo sát $200$ người về màu áo yêu thích, có $50$ người thích màu đỏ. Tần số tương đối của người thích màu đỏ là bao nhiêu?
+A. $25\%$
+B. $50\%$
+C. $20\%$
+D. $10\%$
+3. Tổng các tần số tương đối của tất cả các giá trị trong một bảng thống kê luôn bằng bao nhiêu?
+A. $50\%$
+B. $100\%$
+C. $200\%$
+D. $10\%$
+4. Biểu đồ nào dưới đây thường dùng để biểu diễn bảng tần số tương đối dạng tỉ lệ phần trăm trực quan nhất?
+A. Biểu đồ đoạn thẳng
+B. Biểu đồ tranh
+C. Biểu đồ cột
+D. Biểu đồ hình quạt tròn
+
+### toan-9-2-lesson-24 (Toán 9: Bảng tần số, tần số tương đối ghép nhóm và biểu đồ)
+1. Trong một bảng thống kê, nếu một khoảng ghép nhóm có dạng $[10; 20)$ thì độ dài của khoảng này bằng bao nhiêu?
+A. Khoảng cách này có giá trị đúng bằng mười đơn vị.
+B. Giá trị của khoảng cách này bằng mười lăm đơn vị.
+C. Khoảng cách này được tính ra kết quả là năm.
+D. Độ dài của khoảng này bằng hai mươi đơn vị.
+2. Cho tổng số lượng mẫu số liệu là $N = 50$, tần số của khoảng ghép nhóm $[20; 30)$ là $10$. Tần số tương đối ghép nhóm của khoảng này là bao nhiêu phần trăm?
+A. Tỉ lệ phần trăm được tính ra kết quả là mười phần trăm.
+B. Giá trị của tần số tương đối bằng hai mươi phần trăm.
+C. Kết quả tính toán cho ra con số ba mươi phần trăm.
+D. Tần số tương đối của khoảng này bằng năm mươi phần trăm.
+3. Khi vẽ biểu đồ tần số ghép nhóm dạng cột, trục hoành của biểu đồ biểu diễn đại lượng nào sau đây?
+A. Đại lượng thể hiện các khoảng ghép nhóm của mẫu số liệu.
+B. Trục hoành dùng để biểu diễn tần số tương đối của nhóm.
+C. Trục này biểu diễn tổng số lượng của toàn bộ mẫu số liệu.
+D. Đại lượng thể hiện giá trị trung bình cộng của các nhóm.
+4. Cho bảng tần số ghép nhóm có các khoảng $[0; 5)$ với tần số là $4$, $[5; 10)$ với tần số là $6$. Tổng số lượng mẫu số liệu của bảng thống kê này bằng bao nhiêu?
+A. Tổng số lượng mẫu số liệu của bảng này bằng tám.
+B. Tổng số lượng mẫu số liệu của bảng này bằng mười.
+C. Tổng số lượng mẫu số liệu của bảng này bằng mười hai.
+D. Tổng số lượng mẫu số liệu của bảng này bằng mười lăm.
+
+### toan-9-2-lesson-25 (Toán 9: Phép thử ngẫu nhiên và không gian mẫu)
+1. Khi tung một đồng xu cân đối và đồng chất hai lần liên tiếp, không gian mẫu của phép thử có bao nhiêu phần tử?
+A. $2$
+B. $4$
+C. $6$
+D. $8$
+2. Gieo một con xúc xắc sáu mặt một lần. Không gian mẫu của phép thử này là gì?
+A. $\Omega = \{1; 2; 3; 4; 5; 6\}$
+B. $\Omega = \{0; 1; 2; 3; 4; 5\}$
+C. $\Omega = \{2; 4; 6\}$
+D. $\Omega = \{1; 3; 5\}$
+3. Bạn An chọn ngẫu nhiên một ngày trong tuần để đi chơi. Không gian mẫu của phép thử này có số phần tử là bao nhiêu?
+A. $5$
+B. $6$
+C. $7$
+D. $30$
+4. Trong một hộp có ba chiếc thẻ được đánh số $1$, $2$, $3$. Rút ngẫu nhiên một thẻ từ hộp đó. Không gian mẫu của phép thử là tập hợp nào?
+A. $\Omega = \{1; 2\}$
+B. $\Omega = \{1; 3\}$
+C. $\Omega = \{2; 3\}$
+D. $\Omega = \{1; 2; 3\}$
+

@@ -1,0 +1,176 @@
+### khtn-8-1-lesson-7 (Khoa học tự nhiên 8: Tốc độ phản ứng và chất xúc tác)
+1. Đại lượng nào đặc trưng cho sự nhanh hay chậm của một phản ứng hóa học đang xảy ra?
+A. Nồng độ mol của các chất tham gia
+B. Tốc độ phản ứng hóa học
+C. Khối lượng sản phẩm tạo thành
+D. Nhiệt độ của hệ phản ứng
+2. Yếu tố nào sau đây không làm thay đổi tốc độ của một phản ứng hóa học thông thường?
+A. Thời gian phản ứng kết thúc
+B. Diện tích bề mặt chất tiếp xúc
+C. Nhiệt độ của môi trường phản ứng
+D. Nồng độ của các chất phản ứng
+3. Chất xúc tác có vai trò gì trong quá trình diễn ra một phản ứng hóa học?
+A. Làm giảm hoàn toàn nhiệt lượng tỏa ra
+B. Làm biến đổi thành chất sản phẩm mới
+C. Làm tăng tốc độ phản ứng nhưng không mất đi
+D. Làm chậm lại quá trình tạo ra chất khí
+4. Khi tăng nhiệt độ của hệ phản ứng, hiện tượng thường xảy ra đối với tốc độ phản ứng là gì?
+A. Tốc độ phản ứng tăng lên
+B. Tốc độ phản ứng giảm xuống
+C. Tốc độ phản ứng không đổi
+D. Phản ứng lập tức dừng lại
+
+### khtn-8-1-lesson-8 (Khoa học tự nhiên 8: Acid)
+1. Khi cho dung dịch hydrochloric acid tác dụng với kim loại zinc, khí thu được là chất nào sau đây?
+A. Khí carbon dioxide.
+B. Khí oxygen.
+C. Khí hydrogen.
+D. Khí nitrogen.
+2. Công thức hóa học của sulfuric acid là gì?
+A. $H_2SO_4$
+B. $HCl$
+C. $HNO_3$
+D. $H_3PO_4$
+3. Hiện tượng xảy ra khi cho mẫu giấy quỳ tím vào ống nghiệm chứa dung dịch acid là gì?
+A. Quỳ tím chuyển sang màu xanh.
+B. Quỳ tím chuyển sang màu đỏ.
+C. Quỳ tím không đổi màu.
+D. Quỳ tím bị mất màu hoàn toàn.
+4. Ứng dụng nào sau đây không phải của sulfuric acid?
+A. Sản xuất phân bón hóa học.
+B. Chế tạo chất dẻo và phẩm nhuộm.
+C. Pha chế chất điện phân cho acquy.
+D. Làm chất phụ gia tạo vị chua cho nước ngọt.
+
+### khtn-8-1-lesson-9 (Khoa học tự nhiên 8: Base. Thang pH)
+1. Dung dịch nào sau đây có giá trị pH lớn hơn $7$?
+A. Dung dịch nước cam
+B. Dung dịch nước chanh
+C. Dung dịch nước vôi trong
+D. Dung dịch giấm ăn chua
+2. Khi nhúng giấy quỳ tím vào dung dịch sodium hydroxide, hiện tượng quan sát được là gì?
+A. Giấy quỳ tím chuyển sang màu xanh
+B. Giấy quỳ tím không đổi màu ban đầu
+C. Giấy quỳ tím chuyển sang màu đỏ
+D. Giấy quỳ tím bị mất màu hoàn toàn
+3. Giá trị nào trên thang pH biểu thị dung dịch có môi trường trung tính?
+A. Giá trị pH bằng $0$
+B. Giá trị pH bằng $7$
+C. Giá trị pH bằng $14$
+D. Giá trị pH nhỏ hơn $7$
+4. Dãy chất nào sau đây gồm toàn các base?
+A. $NaOH, KOH, Cu(OH)_2$
+B. $HCl, H_2SO_4, NaOH$
+C. $NaCl, K_2SO_4, KOH$
+D. $CaO, Na_2O, Ca(OH)_2$
+
+### khtn-8-1-lesson-10 (Khoa học tự nhiên 8: Oxide)
+1. Hợp chất nào sau đây thuộc loại oxide base?
+A. Khí carbon dioxide kí hiệu là $CO_2$.
+B. Khí sulfur dioxide kí hiệu là $SO_2$.
+C. Kim loại đồng hóa trị II kí hiệu là $CuO$.
+D. Khí dinitrogen pentoxide kí hiệu là $N_2O_5$.
+2. Công thức hóa học của hợp chất sắt(III) oxide là gì?
+A. Sắp xếp công thức hóa học là $Fe_2O_3$.
+B. Sắp xếp công thức hóa học là $FeO$.
+C. Sắp xếp công thức hóa học là $Fe_3O_4$.
+D. Sắp xếp công thức hóa học là $Fe(OH)_3$.
+3. Phát biểu nào sau đây đúng khi nói về định nghĩa của oxide?
+A. Oxide là hợp chất gồm có ba nguyên tố hóa học khác nhau.
+B. Oxide là hợp chất gồm hai nguyên tố trong đó có oxygen.
+C. Oxide là đơn chất kim loại tác dụng trực tiếp với phi kim.
+D. Oxide là dung dịch làm đổi màu giấy quỳ tím thành đỏ.
+4. Oxide nào sau đây được xếp vào nhóm oxide acid?
+A. Sắp xếp công thức oxide là $Na_2O$.
+B. Sắp xếp công thức oxide là $CaO$.
+C. Sắp xếp công thức oxide là $CO_2$.
+D. Sắp xếp công thức oxide là $MgO$.
+
+### khtn-8-1-lesson-11 (Khoa học tự nhiên 8: Muối)
+1. Hợp chất nào sau đây thuộc loại muối theo định nghĩa hóa học?
+A. $H_2SO_4$
+B. $NaOH$
+C. $NaCl$
+D. $CaO$
+2. Tên gọi chính xác theo danh pháp hóa học của muối $CuSO_4$ là gì?
+A. Copper(I) sulfate
+B. Copper(II) sulfate
+C. Copper chloride
+D. Copper sulfide
+3. Khi cho dung dịch $HCl$ tác dụng với đá vôi $CaCO_3$, hiện tượng quan sát được và chất khí sinh ra là gì?
+A. Xuất hiện kết tủa màu xanh và khí hydrogen
+B. Sủi bọt khí không màu carbon dioxide và đá vôi tan dần
+C. Dung dịch chuyển sang màu đỏ và có khí oxygen bay lên
+D. Không có hiện tượng gì xảy ra ở điều kiện thường
+4. Phản ứng nào sau đây giữa hai dung dịch muối có thể xảy ra để tạo ra chất kết tủa?
+A. $NaCl + KNO_3$
+B. $BaCl_2 + Na_2SO_4$
+C. $NaNO_3 + KCl$
+D. $K_2SO_4 + NaCl$
+
+### khtn-8-1-lesson-12 (Khoa học tự nhiên 8: Phân bón hoá học)
+1. Loại phân bón hóa học nào sau đây cung cấp nguyên tố dinh dưỡng nitơ cho cây trồng?
+A. Phân kali.
+B. Phân đạm.
+C. Phân lân.
+D. Phân vi lượng.
+2. Phân kép là loại phân bón hóa học chứa những thành phần nào?
+A. Chỉ chứa duy nhất một nguyên tố dinh dưỡng nitơ, phốt pho hoặc kali.
+B. Chỉ chứa các nguyên tố vi lượng rất nhỏ cần thiết cho cây trồng.
+C. Chứa từ hai đến ba nguyên tố dinh dưỡng cơ bản cho cây trồng.
+D. Chỉ chứa các hợp chất hữu cơ tự nhiên từ động thực vật.
+3. Hợp chất nào sau đây thường được sử dụng làm phân đạm?
+A. $NaCl$
+B. $CaSO_4$
+C. $NH_4NO_3$
+D. $K_2SO_4$
+4. Việc lạm dụng phân bón hóa học trong nông nghiệp có thể dẫn đến hiện tượng gì?
+A. Làm cho đất đai trở nên màu mỡ hơn và giữ nước tốt hơn.
+B. Gây ô nhiễm môi trường đất và nguồn nước ngầm xung quanh.
+C. Giúp cây trồng phát triển mạnh mà không cần tưới nước.
+D. Tiêu diệt hoàn toàn tất cả các loại cỏ dại có hại cho ruộng.
+
+### khtn-8-1-lesson-13 (Khoa học tự nhiên 8: Khối lượng riêng)
+1. Đại lượng nào sau đây đặc trưng cho tính chất nặng nhẹ của các chất cấu tạo nên vật?
+A. Trọng lượng riêng của vật.
+B. Khối lượng riêng của chất.
+C. Thể tích của khối chất đó.
+D. Trọng lực tác dụng lên vật.
+2. Công thức nào dùng để tính khối lượng riêng của một chất?
+A. $D = m \cdot V$
+B. $D = \frac{V}{m}$
+C. $D = \frac{m}{V}$
+D. $D = \frac{P}{V}$
+3. Đơn vị đo nào sau đây là đơn vị của khối lượng riêng?
+A. $kg/m^3$
+B. $N/m^3$
+C. $m^3/kg$
+D. $kg \cdot m^3$
+4. Một khối đá có thể tích $0,5\ m^3$ và khối lượng $1300\ kg$ thì có khối lượng riêng bằng bao nhiêu?
+A. $650\ kg/m^3$
+B. $2600\ kg/m^3$
+C. $1300\ kg/m^3$
+D. $5200\ kg/m^3$
+
+### khtn-8-1-lesson-14 (Khoa học tự nhiên 8: Thực hành xác định khối lượng riêng)
+1. Để đo thể tích của một hòn đá không thấm nước và chìm hoàn toàn trong nước, em nên dùng dụng cụ nào sau đây?
+A. Bình tràn và bình chứa nước.
+B. Thước kẻ có vạch chia milimét.
+C. Nhiệt kế y tế để đo nhiệt độ.
+D. Cân điện tử để đo trọng lượng.
+2. Công thức nào sau đây được dùng để tính khối lượng riêng của một chất?
+A. $D = m \cdot V$
+B. $D = \frac{m}{V}$
+C. $D = \frac{V}{m}$
+D. $D = m - V$
+3. Khi em dùng cân điện tử để đo khối lượng của một vật rắn, thao tác nào sau đây là đúng trước khi đặt vật lên cân?
+A. Rửa sạch vật bằng nước nóng.
+B. Đun nóng vật để vật nở ra.
+C. Chỉnh cân về số không.
+D. Ngâm vật vào trong chậu nước.
+4. Một khối kim loại có khối lượng $7,8\text{ kg}$ và thể tích $0,001\text{ m}^3$. Khối lượng riêng của khối kim loại đó là bao nhiêu?
+A. $780\text{ kg/m}^3$
+B. $78\text{ kg/m}^3$
+C. $78000\text{ kg/m}^3$
+D. $7800\text{ kg/m}^3$
+

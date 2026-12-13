@@ -1,0 +1,154 @@
+### toan-9-1-lesson-14 (Toán 9: Cung và dây của một đường tròn)
+1. Cho đường tròn tâm $O$ có dây cung $AB$ bằng $12$ cm và khoảng cách từ tâm $O$ đến dây cung này bằng $8$ cm. Bán kính của đường tròn tâm $O$ bằng bao nhiêu?
+A. $10$ cm
+B. $14$ cm
+C. $12$ cm
+D. $16$ cm
+2. Cho đường tròn tâm $O$ có hai dây cung $AB$ và $CD$. Biết khoảng cách từ tâm $O$ đến dây $AB$ lớn hơn khoảng cách từ tâm $O$ đến dây $CD$. Khẳng định nào sau đây đúng về độ dài của hai dây cung này?
+A. Độ dài hai dây cung này luôn luôn bằng nhau
+B. Dây cung $AB$ có độ dài lớn hơn dây cung $CD$
+C. Dây cung $AB$ có độ dài nhỏ hơn dây cung $CD$
+D. Không đủ dữ kiện để so sánh hai dây cung
+3. Cho đường tròn tâm $O$ có dây cung $AB$ không đi qua tâm. Gọi $I$ là trung điểm của dây $AB$. Góc giữa đường thẳng $OI$ và đường thẳng $AB$ bằng bao nhiêu độ?
+A. $90^\circ$
+B. $45^\circ$
+C. $60^\circ$
+D. $30^\circ$
+4. Cho đường tròn tâm $O$ có bán kính bằng $13$ cm. Một dây cung của đường tròn này có độ dài bằng $24$ cm. Khoảng cách từ tâm $O$ đến dây cung đó bằng bao nhiêu?
+A. $6$ cm
+B. $7$ cm
+C. $5$ cm
+D. $8$ cm
+
+### toan-9-1-lesson-15 (Toán 9: Độ dài của cung tròn. Diện tích hình quạt tròn và hình vành khuyên)
+1. Một đường tròn có bán kính $R = 10$ cm, độ dài cung tròn $36^\circ$ trên đường tròn đó bằng bao nhiêu?
+A. $\pi$ cm
+B. $2\pi$ cm
+C. $4\pi$ cm
+D. $5\pi$ cm
+2. Hình quạt tròn bán kính $R = 6$ cm ứng với cung $60^\circ$ có diện tích bằng bao nhiêu?
+A. $6\pi$ cm$^2$
+B. $4\pi$ cm$^2$
+C. $3\pi$ cm$^2$
+D. $2\pi$ cm$^2$
+3. Hình vành khuyên tạo bởi hai đường tròn đồng tâm có bán kính lớn $R = 7$ cm và bán kính nhỏ $r = 4$ cm có diện tích là bao nhiêu?
+A. $33\pi$ cm$^2$
+B. $49\pi$ cm$^2$
+C. $16\pi$ cm$^2$
+D. $65\pi$ cm$^2$
+4. Cho cung tròn có độ dài $l = 5\pi$ cm và bán kính $R = 10$ cm, số đo của cung tròn đó là bao nhiêu?
+A. $45^\circ$
+B. $90^\circ$
+C. $60^\circ$
+D. $120^\circ$
+
+### toan-9-1-lesson-16 (Toán 9: Vị trí tương đối của đường thẳng và đường tròn)
+1. Cho đường tròn $(O; 6\text{ cm})$ và đường thẳng $xy$. Biết khoảng cách từ tâm $O$ đến đường thẳng $xy$ bằng $8\text{ cm}$. Vị trí tương đối của đường thẳng $xy$ và đường tròn $(O)$ là gì?
+A. Đường thẳng và đường tròn không giao nhau vì khoảng cách lớn hơn bán kính.
+B. Đường thẳng và đường tròn tiếp xúc nhau vì khoảng cách bằng bán kính.
+C. Đường thẳng cắt đường tròn tại hai điểm phân biệt vì khoảng cách nhỏ hơn bán kính.
+D. Đường thẳng đi qua tâm của đường tròn cho trước.
+2. Cho đường tròn $(O)$ có bán kính $R = 5\text{ cm}$. Gọi $d$ là khoảng cách từ tâm $O$ đến đường thẳng $c$. Điều kiện của $d$ để đường thẳng $c$ và đường tròn $(O)$ tiếp xúc nhau là gì?
+A. Khoảng cách $d$ lớn hơn $5\text{ cm}$.
+B. Khoảng cách $d$ nhỏ hơn $5\text{ cm}$.
+C. Khoảng cách $d$ bằng $5\text{ cm}$.
+D. Khoảng cách $d$ bằng $0\text{ cm}$.
+3. Khi đường thẳng và đường tròn cắt nhau, số điểm chung giữa chúng là bao nhiêu?
+A. Không có điểm chung nào.
+B. Đúng một điểm chung duy nhất.
+C. Có vô số điểm chung tạo thành đoạn thẳng.
+D. Đúng hai điểm chung phân biệt.
+4. Cho điểm $I$ nằm ngoài đường tròn $(O; R)$. Vẽ đường thẳng đi qua $I$ sao cho khoảng cách từ $O$ đến đường thẳng đó bằng $R$. Đường thẳng này có vị trí thế nào với đường tròn?
+A. Là tiếp tuyến của đường tròn tại điểm $I$.
+B. Là một cát tuyến của đường tròn.
+C. Không có điểm chung với đường tròn.
+D. Đi qua tâm của đường tròn.
+
+### toan-9-1-lesson-17 (Toán 9: Vị trí tương đối của hai đường tròn)
+1. Cho hai đường tròn $(O; 7\text{ cm})$ và $(O'; 2\text{ cm})$ có khoảng cách giữa hai tâm là $9\text{ cm}$. Vị trí tương đối của hai đường tròn này là gì?
+A. Tiếp xúc trong.
+B. Tiếp xúc ngoài.
+C. Cắt nhau.
+D. Ở ngoài nhau.
+2. Cho hai đường tròn có bán kính lần lượt là $8\text{ cm}$ và $3\text{ cm}$, khoảng cách giữa hai tâm là $4\text{ cm}$. Vị trí tương đối của hai đường tròn là gì?
+A. Đựng nhau.
+B. Cắt nhau.
+C. Tiếp xúc trong.
+D. Ở ngoài nhau.
+3. Hai đường tròn $(O; R)$ và $(O'; r)$ với $R > r$ được gọi là cắt nhau khi khoảng cách $d$ giữa hai tâm thỏa mãn điều kiện nào sau đây?
+A. $d = R - r$
+B. $R - r < d < R + r$
+C. $d > R + r$
+D. $d = R + r$
+4. Cho hai đường tròn $(O; 10\text{ cm})$ và $(O'; 4\text{ cm})$ có khoảng cách giữa hai tâm $OO' = 15\text{ cm}$. Hai đường tròn này có vị trí tương đối như thế nào?
+A. Ở ngoài nhau.
+B. Cắt nhau.
+C. Tiếp xúc ngoài.
+D. Đựng nhau.
+
+### toan-9-1-item-030 (Toán 9: Pha chế dung dịch theo nồng độ yêu cầu)
+1. Công thức nào sau đây dùng để tính khối lượng chất tan khi biết khối lượng dung dịch và nồng độ phần trăm $C\%$?
+A. $m_{ct} = \frac{m_{dd} \cdot C\%}{100}$
+B. $m_{ct} = \frac{100}{m_{dd} \cdot C\%}$
+C. $m_{ct} = \frac{C\%}{m_{dd} \cdot 100}$
+D. $m_{ct} = \frac{m_{dd} \cdot 100}{C\%}$
+2. Muốn pha chế $500$ gam dung dịch đường có nồng độ $10\%$, em cần dùng bao nhiêu gam đường nguyên chất?
+A. $25$ gam
+B. $100$ gam
+C. $50$ gam
+D. $200$ gam
+3. Khối lượng dung dịch thu được khi hòa tan $20$ gam muối vào $180$ gam nước là bao nhiêu?
+A. $160$ gam
+B. $180$ gam
+C. $200$ gam
+D. $220$ gam
+4. Nồng độ mol của dung dịch được tính bằng số mol chất tan chia cho đại lượng nào sau đây?
+A. Khối lượng chất tan tính bằng gam
+B. Thể tích dung dịch tính bằng lít
+C. Khối lượng dung dịch tính bằng gam
+D. Thể tích dung môi tính bằng lít
+
+### toan-9-1-item-031 (Toán 9: Tính chiều cao và xác định khoảng cách)
+1. Em đứng cách thân cây $15\text{ m}$ và đo góc nâng từ mắt đến đỉnh cây là $30^\circ$, biết mắt cách đất $1,2\text{ m}$. Chiều cao của cây tính theo công thức nào dưới đây?
+A. $15 \cdot \cos(30^\circ) + 1,2$
+B. $15 \cdot \tan(30^\circ) + 1,2$
+C. $15 \cdot \sin(30^\circ) + 1,2$
+D. $15 \cdot \cot(30^\circ) + 1,2$
+2. Một bạn học sinh đo góc tạo bởi tia nắng mặt trời và mặt đất là $55^\circ$ khi bóng của cột đèn trên mặt đất dài $4\text{ m}$. Chiều cao cột đèn là bao nhiêu?
+A. $4 \cdot \tan(55^\circ)$
+B. $4 \cdot \cot(55^\circ)$
+C. $4 \cdot \sin(55^\circ)$
+D. $4 \cdot \cos(55^\circ)$
+3. Để đo khoảng cách giữa hai điểm $A$ và $B$ ở hai bên một hồ nước mà không đi qua được, em xác định một điểm $C$ sao cho tam giác $ABC$ vuông tại $A$. Đo được cạnh $AC = 30\text{ m}$ và góc $C = 40^\circ$. Khoảng cách $AB$ tính theo công thức nào?
+A. $30 \cdot \tan(40^\circ)$
+B. $30 \cdot \cos(40^\circ)$
+C. $30 \cdot \sin(40^\circ)$
+D. $30 \cdot \cot(40^\circ)$
+4. Khi sử dụng giác kế để đo góc nâng, vị trí đặt mắt của người đo cần được tính toán như thế nào đối với kết quả cuối cùng?
+A. Không cần quan tâm vì chiều cao này rất nhỏ so với chiều cao vật thể.
+B. Trừ đi chiều cao từ mắt đến mặt đất sau khi tính xong chiều cao phần trên.
+C. Cộng thêm chiều cao từ mắt đến mặt đất vào kết quả tính được của tam giác vuông.
+D. Thay thế hoàn toàn cho chiều dài của cạnh kề trong tam giác vuông đo đạc.
+
+### toan-9-2-lesson-18 (Toán 9: Hàm số y = ax² (a ≠ 0))
+1. Cho hàm số $y = -3x^2$. Phát biểu nào sau đây là đúng về tính chất của hàm số này?
+A. Hàm số nghịch biến khi $x$ lớn hơn không và đồng biến khi $x$ nhỏ hơn không.
+B. Hàm số đồng biến khi $x$ lớn hơn không và nghịch biến khi $x$ nhỏ hơn không.
+C. Hàm số đồng biến trên toàn bộ tập số thực.
+D. Hàm số nghịch biến trên toàn bộ tập số thực.
+2. Điểm nào sau đây thuộc đồ thị của hàm số $y = 0.5x^2$?
+A. Điểm có tọa độ $(2; 2)$.
+B. Điểm có tọa độ $(-2; -2)$.
+C. Điểm có tọa độ $(4; 4)$.
+D. Điểm có tọa độ $(2; -2)$.
+3. Giá trị của hàm số $y = -2x^2$ tại $x = -3$ là bao nhiêu?
+A. Số âm mười tám.
+B. Số mười tám.
+C. Số sáu.
+D. Số âm sáu.
+4. Đồ thị của hàm số $y = ax^2$ với $a \neq 0$ có đặc điểm gì?
+A. Là một đường thẳng đi qua gốc tọa độ.
+B. Là một đoạn thẳng nối hai điểm trên mặt phẳng.
+C. Là một đường cong parabol nhận trục tung làm trục đối xứng.
+D. Là hai nhánh của một đường hypebol.
+

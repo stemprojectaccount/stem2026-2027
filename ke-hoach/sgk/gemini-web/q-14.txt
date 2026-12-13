@@ -1,0 +1,154 @@
+### khtn-8-2-lesson-21 (Khoa học tự nhiên 8: Dòng điện, nguồn điện)
+1. Bộ phận nào dưới đây đóng vai trò là nguồn điện trong mạch điện của một chiếc đèn pin thông thường?
+A. Công tắc bật tắt
+B. Viên pin gắn bên trong
+C. Bóng đèn nhỏ phát sáng
+D. Dây dẫn nối các bộ phận
+2. Dòng điện được định nghĩa là gì?
+A. Dòng các nguyên tử chuyển động hỗn loạn không ngừng trong vật dẫn
+B. Dòng các điện tích dịch chuyển có hướng qua các thiết bị tiêu thụ
+C. Dòng không khí chuyển động từ nơi áp suất cao đến nơi áp suất thấp
+D. Dòng nước chảy từ trên cao xuống thấp qua các ống dẫn nước
+3. Kí hiệu nào sau đây dùng để chỉ cực âm của một nguồn điện?
+A. Kí hiệu dấu trừ
+B. Kí hiệu chữ N
+C. Kí hiệu dấu cộng
+D. Kí hiệu chữ S
+4. Thiết bị nào sau đây không phải là nguồn điện thường dùng trong đời sống?
+A. Ắc quy xe máy
+B. Pin mặt trời
+C. Bóng đèn sợi đốt
+D. Pin tiểu của đồng hồ
+
+### khtn-8-2-lesson-22 (Khoa học tự nhiên 8: Mạch điện đơn giản)
+1. Bộ phận nào dưới đây đóng vai trò cung cấp năng lượng điện cho mạch điện hoạt động?
+A. Dây dẫn điện bằng đồng
+B. Bóng đèn sợi đốt nhỏ
+C. Cục pin tiểu $1,5\text{ V}$
+D. Công tắc bằng nhựa
+2. Để dòng điện có thể chạy qua một bóng đèn và làm đèn sáng thì điều kiện cần là gì?
+A. Mạch điện phải là một mạch kín hoàn toàn
+B. Chỉ cần nối bóng đèn trực tiếp với công tắc
+C. Phải dùng dây dẫn bằng nhựa hoặc bằng sứ
+D. Chỉ cần nguồn điện và dây dẫn không cần bóng đèn
+3. Chiều quy ước của dòng điện trong một mạch điện kín được xác định như thế nào?
+A. Đi từ cực âm của nguồn điện qua dây dẫn tới cực dương
+B. Đi từ cực dương qua thiết bị điện và dây dẫn tới cực âm
+C. Chạy vòng tròn ngược chiều kim loại bên trong dây dẫn
+D. Chạy từ công tắc qua bóng đèn rồi quay về công tắc
+4. Trong một sơ đồ mạch điện đơn giản, ký hiệu của công tắc mở biểu thị điều gì?
+A. Dòng điện đang chạy mạnh qua bóng đèn
+B. Mạch điện đang hở và không có dòng điện
+C. Bóng đèn đang sáng với độ sáng tối đa
+D. Nguồn điện đang được sạc thêm năng lượng
+
+### khtn-8-2-lesson-23 (Khoa học tự nhiên 8: Tác dụng của dòng điện)
+1. Dòng điện chạy qua dây dẫn của bóng đèn dây tóc làm bóng đèn vừa phát sáng vừa nóng lên. Tác dụng nào là chủ yếu của bóng đèn dây tóc khi hoạt động bình thường?
+A. Tác dụng sinh lý
+B. Tác dụng phát sáng
+C. Tác dụng hóa học
+D. Tác dụng từ
+2. Thiết bị nào sau đây hoạt động dựa trên tác dụng từ của dòng điện?
+A. Nồi cơm điện
+B. Bút thử điện
+C. Chuông cửa điện
+D. Đèn LED
+3. Hiện tượng lớp kim loại bám vào vật khi có dòng điện chạy qua dung dịch muối kim loại chứng tỏ dòng điện có tác dụng gì?
+A. Tác dụng nhiệt
+B. Tác dụng từ
+C. Tác dụng sinh lý
+D. Tác dụng hóa học
+4. Khi dòng điện đi qua cơ thể người gây co cơ, hiện tượng này thể hiện tác dụng nào của dòng điện?
+A. Tác dụng sinh lý
+B. Tác dụng phát sáng
+C. Tác dụng nhiệt
+D. Tác dụng hóa học
+
+### khtn-8-2-lesson-24 (Khoa học tự nhiên 8: Cường độ dòng điện và hiệu điện thế)
+1. Dụng cụ nào dưới đây được dùng để đo trực tiếp cường độ dòng điện trong mạch?
+A. Vôn kế
+B. Nhiệt kế
+C. Ampe kế
+D. Thước kẻ
+2. Đại lượng nào sau đây đặc trưng cho khả năng thực hiện công của dòng điện và có đơn vị là vôn?
+A. Điện trở suất
+B. Hiệu điện thế
+C. Công suất định mức
+D. Cường độ dòng điện
+3. Khi số chỉ trên mặt ampe kế tăng lên, điều này thể hiện hiện tượng gì trong mạch điện?
+A. Dòng điện trở nên yếu hơn lúc trước
+B. Dòng điện đi qua mạch mạnh hơn
+C. Nguồn điện đã hoàn toàn cạn kiệt pin
+D. Hiệu điện thế trong mạch bằng không
+4. Trong các biểu thức và kí hiệu vật lí thông thường, chữ cái nào được dùng để kí hiệu cho đơn vị của hiệu điện thế?
+A. V
+B. A
+C. W
+D. J
+
+### khtn-8-2-lesson-25 (Khoa học tự nhiên 8: Thực hành đo cường độ dòng điện và hiệu điện thế)
+1. Khi sử dụng ampe kế để đo cường độ dòng điện trong mạch điện một chiều, em phải mắc dụng cụ này như thế nào?
+A. Mắc song song với đoạn mạch cần đo cường độ dòng điện.
+B. Mắc nối tiếp với thiết bị cần đo cường độ dòng điện.
+C. Mắc trực tiếp vào hai cực của nguồn điện không cần tải.
+D. Mắc chéo vào hai đầu dây dẫn chính của mạch điện kín.
+2. Để đo hiệu điện thế giữa hai đầu một bóng đèn bằng vôn kế, cách mắc nào sau đây là đúng quy tắc an toàn?
+A. Mắc nối tiếp vôn kế vào cùng một nhánh với bóng đèn trong mạch.
+B. Mắc song song vôn kế vào hai đầu của bóng đèn cần đo điện thế.
+C. Mắc vôn kế nối tiếp trực tiếp giữa hai cực của nguồn điện một chiều.
+D. Mắc vôn kế song song với nguồn điện và bỏ qua bóng đèn của mạch.
+3. Trước khi tiến hành cắm dây và đóng công tắc để đo cường độ dòng điện bằng ampe kế, em cần chú ý điều gì nhất?
+A. Đảm bảo giới hạn đo của ampe kế nhỏ hơn dòng điện mạch.
+B. Chọn ampe kế có giới hạn đo lớn hơn giá trị dự tính đo.
+C. Đặt ngược cực dương và cực âm của ampe kế so với nguồn.
+D. Tháo bỏ nguồn điện ra khỏi mạch rồi mới cắm ampe kế vào.
+4. Trong một mạch điện kín, nếu em cắm nhầm cực dương của vôn kế vào phía cực âm của nguồn điện thì hiện tượng gì xảy ra?
+A. Kim của vôn kế sẽ quay ngược chiều kim đồng hồ và có thể bị hỏng.
+B. Vôn kế vẫn chỉ đúng giá trị hiệu điện thế mà không thay đổi gì.
+C. Đèn trong mạch điện sẽ lập tức bị cháy sáng do quá tải điện.
+D. Nguồn điện sẽ bị ngắn mạch và làm đứt cầu chì của mạch.
+
+### khtn-8-2-lesson-26 (Khoa học tự nhiên 8: Năng lượng nhiệt và nội năng)
+1. Đại lượng nào sau đây cho biết mức độ chuyển động nhiệt của các hạt cấu tạo nên vật?
+A. Nội năng
+B. Nhiệt độ
+C. Khối lượng
+D. Thể tích
+2. Tổng động năng và thế năng của tất cả các hạt cấu tạo nên vật được gọi là gì?
+A. Năng lượng toàn phần
+B. Cơ năng của vật
+C. Nhiệt lượng truyền đi
+D. Nội năng của vật
+3. Có mấy cách chính để làm thay đổi nội năng của một vật trong quá trình cơ học và nhiệt học?
+A. Một cách
+B. Hai cách
+C. Ba cách
+D. Bốn cách
+4. Khi em chà xát hai bàn tay vào nhau thì tay ấm lên, hiện tượng này thể hiện sự thay đổi nội năng bằng cách nào?
+A. Truyền nhiệt
+B. Tỏa nhiệt
+C. Thực hiện công
+D. Bay hơi nước
+
+### khtn-8-2-lesson-27 (Khoa học tự nhiên 8: Thực hành đo năng lượng nhiệt bằng joulemeter)
+1. Dụng cụ nào dùng để đo trực tiếp năng lượng nhiệt trong bài thực hành này?
+A. Cân điện tử dùng để xác định chính xác khối lượng của nước.
+B. Joulemeter hiển thị số đo năng lượng nhiệt cung cấp cho hệ thống.
+C. Nhiệt kế y tế dùng để đo thân nhiệt của người làm thí nghiệm.
+D. Bình nhiệt lượng kế giữ cho nhiệt độ nước không bị thoát ra ngoài.
+2. Trước khi bật nguồn điện để nung nóng nước, em cần làm gì với cảm biến nhiệt độ?
+A. Đọc và ghi lại giá trị nhiệt độ ban đầu của nước trong bình.
+B. Rút cảm biến ra ngoài để tránh làm hỏng thiết bị đo số liệu.
+C. Đặt cảm biến ở ngoài không khí để đo nhiệt độ phòng học.
+D. Chỉnh lại thông số kỹ thuật của cảm biến về mức số không.
+3. Đại lượng nào sau đây cần được đo bằng cân điện tử trước khi tiến hành thí nghiệm?
+A. Thể tích của không gian phòng thí nghiệm.
+B. Khối lượng của lượng nước cho vào bình.
+C. Thời gian dòng điện chạy qua điện trở.
+D. Nhiệt độ cao nhất mà nước có thể đạt.
+4. Thiết bị nào kết hợp với joulemeter để theo dõi sự thay đổi nhiệt độ của nước trong bình?
+A. Đồng hồ bấm giây đo thời gian.
+B. Cảm biến nhiệt độ gắn với màn hình.
+C. Thước kẻ dài dùng đo mực nước.
+D. Đèn cồn cung cấp ngọn lửa nhỏ.
+
