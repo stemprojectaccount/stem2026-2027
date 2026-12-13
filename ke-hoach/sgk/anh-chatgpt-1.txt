@@ -1,0 +1,77 @@
+toan-9-2-item-028 | Two linear equation add method.PNG | Hai đường thẳng trên mặt phẳng tọa độ cắt nhau tại một điểm.
+toan-9-2-item-028 | Two linear equation sub method.PNG | Đồ thị hai phương trình bậc nhất giao nhau trên lưới tọa độ.
+toan-9-2-item-028 | Linear Equation Intercepts.PNG | Đường thẳng trên lưới tọa độ cắt cả hai trục.
+toan-9-2-item-028 | Geogebra Beispiel Bild.png | Màn hình GeoGebra hiển thị đồ thị parabol trên lưới tọa độ.
+toan-9-2-item-028 | GeoGebra 4.0.30 en español.JPG | Giao diện GeoGebra với vùng đại số và hai trục tọa độ.
+toan-9-2-item-028 | Geogebra 14 Intersect Two Objects.png | Menu công cụ giao điểm của hai đối tượng trong GeoGebra.
+toan-9-2-item-029 | GeoGebra Screenshot (6.0.528.0).png | Giao diện GeoGebra có tam giác, đường tròn và các đường thẳng.
+toan-9-2-item-029 | GeogebraScreenshot.png | Hai hình tam giác với các điểm, cạnh và đường phụ trên vùng vẽ.
+toan-9-2-item-029 | GeoGebra-6.png | Tứ giác được tô màu nhạt cùng các đỉnh trên mặt phẳng tọa độ.
+toan-9-2-item-029 | Geogebra.png | Đường tròn, tam giác và những đoạn thẳng được dựng trên GeoGebra.
+toan-9-2-item-029 | Geogebra 12 Circle with Center and Radius.png | Danh sách công cụ đường tròn, trong đó mục tâm và bán kính được chọn.
+toan-9-2-item-029 | Geogebra 6 Construction a parallel line.png | Công cụ dựng đường song song và hai đường song song trên vùng vẽ.
+toan-9-2-item-029 | Geogebra 9 Segment with Given Length from Point.png | Hộp nhập độ dài đoạn thẳng từ điểm đã chọn trên GeoGebra.
+toan-9-2-item-029 | Geogebra 3 segment between Two points.png | Menu công cụ có mục vẽ đoạn thẳng qua hai điểm.
+toan-9-2-item-029 | Geogebra 11 perpendicular line through point A.png | Đoạn thẳng nằm ngang và đường vuông góc đi qua đầu mút.
+toan-9-2-item-029 | Geogebra 19 Area of the angle.png | Tam giác trong GeoGebra hiển thị số đo các góc và cạnh.
+toan-9-2-item-030 | AELECT candidate questions histogram.svg | Biểu đồ nhiều cột màu biểu diễn số lượng theo từng nhóm.
+toan-9-2-item-030 | R-US state areas-histogram.svg | Biểu đồ tần số diện tích các bang, chia theo khoảng giá trị.
+toan-9-2-item-030 | CricketBattingStrikeRateHistogram.png | Hai biểu đồ phân bố số liệu thể thao theo các khoảng tần số.
+toan-9-2-item-030 | AELECT candidate question ratio histogram.svg | Biểu đồ các cột có màu khác nhau theo từng nhóm dữ liệu.
+toan-9-2-item-030 | Excel graph in three series.png | Bảng số liệu và biểu đồ kết hợp cột với hai đường màu.
+toan-9-2-item-030 | Excel barChart 3D.png | Biểu đồ thanh ngang với nhiều màu và chú giải từng nhóm.
+toan-9-2-item-030 | Firefox-dnl-chart-excel-export1-2006-10-31.png | Hai biểu đồ cột màu cam trình bày những dãy số liệu.
+toan-9-2-item-030 | Excel chart.PNG | Bảng giá trị x, y cạnh biểu đồ được vẽ trong Excel.
+toan-9-2-item-031 | Dominant-recessive inheritance - pea flowers F1 - F2.png | Sơ đồ lai hoa đỏ và hoa trắng qua các thế hệ bố mẹ và con.
+toan-9-2-item-031 | Punnett Square.svg | Bảng lai quả đậu vàng và xanh với bốn ô tổ hợp allele.
+toan-9-2-item-031 | Monohybrid Punnett Square (Aa x Aa).png | Bảng Punnett phép lai Aa với Aa cho ba kiểu gene.
+toan-9-2-item-031 | Punnett square mendel flowers-vi.svg | Bảng lai hoa đậu màu tím và trắng kèm chú thích tiếng Việt.
+toan-9-2-item-031 | Monohybrid Punnett Square (AA x Aa).png | Bốn ô thể hiện kết quả phép lai giữa kiểu gene AA và Aa.
+toan-9-2-item-031 | Punnett Square Test Cross.PNG | Hai bảng lai kiểm tra có các tổ hợp allele và hình quả đậu.
+toan-9-2-item-031 | Punnett square (PSF).png | Sơ đồ bảng lai bốn ô với hình hoa và kí hiệu allele.
+khtn-7-2-lesson-39 | Hydra Budding.svg | Chuỗi hình vẽ thủy tức mọc chồi bên thân, chồi lớn dần rồi tách ra.
+khtn-7-2-lesson-39 | Hydra oligactis.jpg | Thủy tức bám vào giá thể, các tua dài xòe ra quanh cơ thể.
+khtn-7-2-lesson-39 | Spider plant flowers and plantlet 2.jpg | Cụm hoa lan chi cùng cây con nhỏ hình thành trên thân dài.
+khtn-7-2-lesson-39 | Plantlets on plantlets.jpg | Những cây con li ti mọc dọc theo mép lá cây mẹ.
+khtn-7-2-lesson-39 | Spider plant with plantlets and flowers.jpg | Cây lan chi có các thân dài rủ xuống mang hoa và cây con.
+khtn-7-2-lesson-39 | Sedum spectabile 'Autumn Joy'. Clone plantlets.jpg | Các chồi nhỏ mọc tại nhiều vị trí trên đoạn thân cây.
+khtn-7-2-lesson-39 | Root plantlet on Streptocarpus 'Gloria'.JPG | Cây con nhỏ hình thành ở gần phần rễ trên mặt đất.
+khtn-7-2-lesson-39 | Root plantlet of Streptocarpus 'Dales Polar Lava'.jpg | Một lá giâm phát triển các rễ nhỏ ở phần gốc.
+khtn-7-2-lesson-39 | New plantlets.jpg | Nhiều cây non xanh mọc trong các lọ nuôi cây trong suốt.
+khtn-7-2-lesson-40 | Apis florea worker 1.jpg | Ong đậu trên bông hoa màu tím với ống hoa dài.
+khtn-7-2-lesson-40 | Pollinating bee covered with pollen.jpg | Một con ong nhỏ bò trên nhị của bông hoa màu vàng.
+khtn-7-2-lesson-40 | Honeybee Covered in Pollen in a Cholla Flower.jpg | Ong bám giữa nhụy và nhị của bông hoa xương rồng đỏ.
+khtn-7-2-lesson-40 | Pollination Diagram.svg | Sơ đồ hai bông hoa với mũi tên biểu diễn sự chuyển hạt phấn.
+khtn-7-2-lesson-41 | Artificial pollination.svg | Sơ đồ thụ phấn nhân tạo với hoa được bọc và dụng cụ đưa phấn.
+khtn-7-2-lesson-41 | Small greenhouse with grapevines escaping.jpg | Cây nho mọc bên trong và vươn ra khỏi nhà kính nhỏ.
+khtn-7-2-lesson-41 | Стаклењак, Ботаничка башта Јевремовац (greenhouse Jevremovac Botanical Garden, Belgrade, Serbia).jpg | Nhà kính có mái và vách trong suốt tại vườn thực vật.
+khtn-7-2-lesson-41 | DSC07773 Greenhouse 1, Flower Gardens Hirschstetten, 2025-07.jpg | Dãy nhà kính trồng cây có các tấm kính lớn và cửa.
+khtn-7-2-lesson-42 | Photosynthesis en.svg | Sơ đồ cây xanh có rễ hút nước và lá nhận ánh sáng.
+khtn-7-2-lesson-42 | Photosynthesis equation.svg | Phương trình quang hợp thể hiện nước, carbon dioxide, đường và oxygen.
+khtn-7-2-lesson-42 | Carbon uptake and photosynthesis in a seagrass meadow.png | Sơ đồ cây cỏ biển với các mũi tên trao đổi chất.
+khtn-8-1-lesson-1 | Schott Duran glassware.jpg | Cốc chia vạch và các dụng cụ thủy tinh trong suốt lồng vào nhau.
+khtn-8-1-lesson-1 | Volumetric flask.svg | Hình vẽ bình định mức có cổ dài và thân bầu.
+khtn-8-1-lesson-1 | Volumetric flask string.jpg | Bình định mức thủy tinh trong suốt có nút được buộc dây.
+khtn-8-1-lesson-1 | Brand volumetric flask 100ml detail.jpg | Cận cảnh nhãn dung tích một trăm mililit trên thân bình.
+khtn-8-1-lesson-1 | Sovirel volumetric flask, 20 ml.jpg | Bình định mức nhỏ có cổ hẹp, thân bầu và miệng mở.
+khtn-8-1-lesson-1 | Volumetric flask hg.jpg | Bình thủy tinh định mức 500 mililit với cổ dài và hẹp.
+khtn-8-1-lesson-1 | Lab glassware.jpg | Nhiều dụng cụ thủy tinh phòng thí nghiệm đựng chất lỏng có màu.
+khtn-8-1-lesson-2 | Metathesis reaction Chemical equation.png | Phương trình tạo kết tủa bạc chloride từ hai chất ban đầu.
+khtn-8-1-lesson-2 | Rust Bolt.JPG | Bề mặt bu lông kim loại gỉ nâu ở nhiều vị trí.
+khtn-8-1-lesson-3 | Water molecule (1).svg | Mô hình một phân tử nước gồm oxygen và hai hydrogen.
+khtn-8-1-lesson-3 | H2O Molecules as Water Vapor.png | Nhiều mô hình phân tử nước phân bố rời nhau trong không gian.
+khtn-8-1-lesson-3 | Common Molecules.jpg | Ba mô hình phân tử ammonia, carbon dioxide và nước đặt cạnh nhau.
+khtn-8-1-lesson-4 | Volumetric flask with eye.jpg | Hình vẽ mắt ngang với vạch chất lỏng trên cổ bình định mức.
+khtn-8-1-lesson-4 | Solution of CuSO4 in a volumetric flask.jpg | Dung dịch copper sulfate màu xanh dương trong bình định mức.
+khtn-8-1-lesson-4 | Brand volumetric flask 100ml.jpg | Bình định mức một trăm mililit có nút thủy tinh phía trên.
+khtn-8-1-lesson-4 | Titration aspirin - dilution with deonized water in the volumetric flask.jpg | Người đeo găng đang thêm chất lỏng vào bình định mức.
+khtn-8-1-lesson-4 | Solution of CuSO4 in a volumetric flask and KMnO4 in his container.jpg | Lọ hóa chất cạnh bình định mức chứa dung dịch màu xanh.
+khtn-8-1-lesson-5 | Balancing chemical equation - formation of water.png | Phương trình tạo nước với các mô hình phân tử và hai cân minh họa.
+khtn-8-1-lesson-5 | Combustion reaction of methane.jpg | Mô hình phân tử và hệ số của phản ứng cháy methane.
+khtn-8-1-lesson-7 | Reaction Rate Increase with Increasing Temperature.png | Đồ thị các điểm biểu diễn tốc độ phản ứng theo nhiệt độ.
+khtn-8-1-lesson-8 | Litmus paper.JPG | Hai dải giấy quỳ có phần đổi màu từ xanh tím sang đỏ.
+khtn-8-1-lesson-8 | The result of blue litmus paper reaction with an acid.jpg | Giấy quỳ đặt trong đĩa cạnh lọ dung dịch acid hydrochloric.
+khtn-8-1-lesson-8 | Blue and red litmus paper.JPG | Các dải giấy quỳ xanh và đỏ được đặt cạnh nhau.
+khtn-8-1-lesson-8 | Blue and Red litmus papers.jpg | Hai lọ giấy quỳ xanh đỏ và các dải giấy mẫu.
+khtn-8-1-lesson-8 | Blue and Red litmus papers in acid solution.jpg | Hai dải giấy quỳ trong đĩa dung dịch có phần dưới màu đỏ.
+khtn-8-1-lesson-8 | Shot of balsamic vinegar 2026.jpg | Một mẫu giấm balsamic màu nâu đậm đựng trong cốc thủy tinh.

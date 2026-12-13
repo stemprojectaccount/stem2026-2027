@@ -1,65 +1,70 @@
 ---
 id: van-9-1-unit-3
 title: Hồn nước nằm trong tiếng mẹ cha
-nguon: gemini
-timanh: Vietnamese traditional culture; ancient book scroll
 images:
 videos:
+sources:
+  - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-9-tap-mot.4700220434
 ---
 ## Mục tiêu
-- Hiểu được giá trị tư tưởng và nghệ thuật của các tác phẩm thơ ca trung đại Việt Nam.
-- Nhận biết được tình yêu quê hương đất nước và niềm tự hào về tiếng nói dân tộc qua các văn bản trong bài học.
+
+- Nhận biết cách kể chuyện và bộc lộ tình cảm trong truyện thơ Nôm.
+- So sánh cách xây dựng nhân vật qua lời kể, lời thoại và hành động.
 
 ## Kiến thức cần nhớ
-Khi em đọc một bài thơ hay đoạn trích thơ trung đại, em cần chú ý đến hoàn cảnh sáng tác, thể thơ, cốt truyện và nghệ thuật miêu tả tâm lý nhân vật.
 
-- Thể loại: Truyện thơ Nôm, thơ thất ngôn bát cú Đường luật.
-- Nội dung: Ca ngợi tình nghĩa thủy chung, lòng yêu nước, tinh thần nhân đạo và vẻ đẹp của tiếng Việt.
-- Nghệ thuật: Sử dụng từ ngữ tinh tế, bút pháp miêu tả ước lệ, kết hợp tự sự và trữ tình đặc sắc.
+Một câu chuyện có thể được kể bằng những dòng thơ giàu nhạc điệu. Trong truyện thơ Nôm, người đọc vừa theo dõi sự việc vừa cảm nhận tâm trạng qua nhịp thơ, hình ảnh và cách lựa chọn tiếng Việt của tác giả.
+
+Truyện thơ Nôm được viết bằng chữ Nôm, thường sử dụng thể lục bát. Cốt truyện và nhân vật tạo nên phần tự sự. Những đoạn tả cảnh, bộc lộ nỗi lòng hoặc lời bình của người kể có thể đem lại chất trữ tình.
+
+Trong đoạn *Kim – Kiều gặp gỡ*, hãy chú ý sự thay đổi từ cảnh ngày xuân đến khoảnh khắc hai người lưu luyến. Với đoạn trích *Truyện Lục Vân Tiên*, hãy theo dõi việc nhân vật làm và cách chàng đáp lại lời cảm tạ của Kiều Nguyệt Nga. Mỗi tác giả có cách riêng để người đọc hiểu nhân vật.
+
+Chủ đề còn giới thiệu thơ Nôm của Hồ Xuân Hương. Khi đọc, cần phân biệt lời tự bộc lộ tâm trạng với lời kể lại một chuỗi sự việc.
 
 ## Ví dụ
-**Ví dụ 1.** Khi đọc đoạn trích Truyện Kiều, em cần phân tích tâm trạng nhân vật qua hành động và ngôn ngữ đối thoại.
-Bước 1. Xác định vị trí đoạn trích và hoàn cảnh của nhân vật.
-Bước 2. Phân tích các từ ngữ miêu tả cảnh vật và tâm trạng.
-Bước 3. Rút ra ý nghĩa nhân đạo của đoạn thơ.
+
+**Đọc một lời từ chối.** Lục Vân Tiên không muốn nhận sự đền đáp sau khi giúp người. Nếu chỉ nhìn hành động cứu giúp, ta thấy lòng dũng cảm. Đọc thêm lời từ chối, ta hiểu chàng coi việc nghĩa là điều nên làm, không phải cách tìm lợi ích riêng.
 
 ## Dễ nhầm
-- Nhầm lẫn giữa các thể thơ trung đại như lục bát, song thất lục bát và thất ngôn bát cú.
-- Quên phân tích yếu tố nghệ thuật khi đánh giá nội dung văn bản.
+
+- Chữ Nôm là hệ chữ viết. Lục bát là thể thơ. Hai khái niệm này trả lời hai câu hỏi khác nhau.
 
 ## Tóm tắt
-- Bài học giúp em hiểu sâu sắc hơn về kho tàng văn học trung đại nước nhà.
-- Trân trọng những giá trị truyền thống và vẻ đẹp của ngôn từ dân tộc.
+
+- Truyện thơ Nôm kể chuyện bằng thơ.
+- Lời nói và hành động hé lộ phẩm chất.
+- Tiếng Việt giàu khả năng gợi cảm xúc.
 
 ## Câu hỏi
-1. Đoạn trích Kim Kiều gặp gỡ thuộc tác phẩm nổi tiếng nào của đại thi hào Nguyễn Du?
-A. Truyện Kiều.
-B. Lục Vân Tiên.
-C. Chinh phụ ngâm.
-D. Cung oán ngâm khúc.
+1. Truyện thơ Nôm thường sử dụng thể nào?
+A. Lục bát
+B. Thơ tự do
+C. Thơ bốn chữ
+D. Thơ tám chữ
 Đáp án: A
-Giải thích: Đoạn trích Kim Kiều gặp gỡ nằm trong tác phẩm Truyện Kiều của đại thi hào Nguyễn Du.
+Giải thích: Lục bát là thể thơ phổ biến của truyện thơ Nôm.
 
-2. Nhân vật Lục Vân Tiên trong đoạn trích đánh cướp cứu Kiều Nguyệt Nga tiêu biểu cho phẩm chất gì?
-A. Sợ hãi trước cái ác.
-B. Trượng nghĩa cứu người.
-C. Vị kỷ và lạnh lùng.
-D. Ham danh lợi phú quý.
+2. Ai sáng tác Truyện Lục Vân Tiên?
+A. Nguyễn Du
+B. Hồ Xuân Hương
+C. Nguyễn Đình Chiểu
+D. Vũ Cao
+Đáp án: C
+Giải thích: Nguyễn Đình Chiểu là tác giả truyện thơ này.
+
+3. Lời từ chối đền đáp thể hiện điều gì?
+A. Muốn nổi danh
+B. Làm việc nghĩa vô tư
+C. Chờ món quà khác
+D. Không muốn giúp ai
 Đáp án: B
-Giải thích: Lục Vân Tiên đánh cướp cứu Kiều Nguyệt Nga thể hiện tính cách trượng nghĩa, dũng cảm và lòng vị tha.
+Giải thích: Nhân vật không đòi lợi ích cho mình.
 
-3. Bài thơ Tự tình (bài 2) của nhà thơ Hồ Xuân Hương được viết theo thể thơ nào?
-A. Thơ tự do không vần.
-B. Thơ ngũ ngôn tứ tuyệt.
-C. Thất ngôn bát cú Đường luật.
-D. Song thất lục bát truyền thống.
-Đáp án: C
-Giải thích: Bài thơ Tự tình (bài 2) được viết theo thể thơ thất ngôn bát cú Đường luật với niêm luật chặt chẽ.
+4. Yếu tố nào tạo phần tự sự?
+A. Màu mực
+B. Số trang
+C. Khổ giấy
+D. Chuỗi sự việc của nhân vật
+Đáp án: D
+Giải thích: Tự sự gắn với việc kể lại các sự kiện.
 
-4. Đoạn trích Kiều ở lầu Ngưng Bích chủ yếu thể hiện tâm trạng gì của nhân vật Thúy Kiều?
-A. Niềm vui sướng khi tự do.
-B. Sự hào hứng trước cảnh vật.
-C. Nỗi buồn cô đơn và nhớ nhôm.
-D. Tâm trạng bình yên thư thái.
-Đáp án: C
-Giải thích: Kiều ở lầu Ngưng Bích miêu tả tâm trạng cô đơn, buồn tủi và nỗi nhớ thương sâu sắc của Thúy Kiều.

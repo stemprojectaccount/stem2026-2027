@@ -1,59 +1,71 @@
 ---
 id: van-8-2-unit-10
 title: Sách – người bạn đồng hành
-nguon: gemini
-timanh: reading a book; school library books
 images:
 videos:
+sources:
+  - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-8-tap-hai.4700085484
 ---
 ## Mục tiêu
-- Hiểu được tầm quan trọng và ý nghĩa của việc đọc sách trong đời sống con người.
-- Biết cách chọn sách phù hợp và phương pháp đọc sách hiệu quả.
+
+- Nhận biết những thông tin cần có trong bài giới thiệu sách.
+- Giải thích vai trò của tưởng tượng khi sáng tác và đọc văn học.
 
 ## Kiến thức cần nhớ
-Em có bao giờ tự hỏi vì sao chúng ta cần đọc sách mỗi ngày không. Sách chính là kho tàng tri thức vô tận của nhân loại, giúp chúng ta mở rộng hiểu biết về thế giới xung quanh. Khi đọc sách, em không chỉ tiếp thu kiến thức khoa học, lịch sử hay văn hóa mà còn nuôi dưỡng tâm hồn và rèn luyện đạo đức. Mỗi cuốn sách hay giống như một người bạn hiền đồng hành trên con đường trưởng thành của em. Để đọc sách đạt kết quả tốt, em cần xác định rõ mục đích đọc, lựa chọn sách phù hợp với lứa tuổi và ghi chép lại những điều quan trọng. Đọc sách cần sự tập trung, suy ngẫm và liên hệ thực tế để hiểu sâu sắc nội dung tác giả gửi gắm. Xây dựng thói quen đọc sách mỗi ngày sẽ giúp em phát triển toàn diện cả về tư duy lẫn ngôn ngữ. Em hãy bắt đầu hành trình khám phá thế giới từ những trang sách nhỏ bé ngay hôm nay nhé.
+
+Có những cuốn sách ta muốn giới thiệu ngay cho bạn sau khi đọc xong. Để người chưa đọc hiểu điều hấp dẫn của sách, em cần kết hợp thông tin chính xác với cảm nhận có căn cứ.
+
+Một văn bản giới thiệu sách thường nêu nhan đề, tác giả, thể loại, đề tài và vài nét chính về nội dung. Tùy cuốn sách, người giới thiệu có thể nhấn mạnh cách kể, góc nhìn mới hoặc một phát hiện thú vị. Nhận xét sẽ rõ hơn khi đi cùng một chi tiết tiêu biểu.
+
+Khi sáng tác, nhà văn dựa vào vốn sống và trí tưởng tượng để xây dựng nhân vật, hoàn cảnh, sự kiện. Khi đọc, em lại hình dung giọng nói, đường nét và khung cảnh từ những gợi ý trên trang giấy. Vì thế, cùng một đoạn văn có thể gợi những hình dung khác nhau ở mỗi người.
+
+Cuối chủ đề, em có thể chia sẻ sách qua bài viết, bài nói có hình ảnh hoặc một sản phẩm sáng tạo dựa trên trải nghiệm đọc.
 
 ## Ví dụ
-**Ví dụ 1.** Em muốn tìm hiểu về thiên nhiên thì nên chọn loại sách nào.
-Bước 1. Xác định mục đích đọc sách là tìm hiểu kiến thức khoa học tự nhiên.
-Bước 2. Lựa chọn những cuốn sách khoa học thường thức về động thực vật hoặc bảo vệ môi trường.
+
+**Thử giới thiệu Mắt sói của Đa-ni-en Pen-nắc.** Thay vì chỉ khen truyện hấp dẫn, hãy nhắc đến cảnh cậu bé và con sói nhìn nhau qua hàng rào. Từ đó, đặt câu hỏi liệu một ánh nhìn có thể dẫn ta vào kí ức của người khác hay không. Câu hỏi gợi tò mò mà vẫn để bạn tự khám phá.
 
 ## Dễ nhầm
-- Nhầm lẫn giữa việc đọc sách giải trí đơn thuần với việc đọc sách để học tập và nghiên cứu kiến thức mới.
+
+- Đừng đánh đồng điều mình tưởng tượng thêm với sự việc tác giả đã kể.
+- Kiểm tra tên tác giả trên sách trước khi giới thiệu.
 
 ## Tóm tắt
-- Sách là người bạn đồng hành quan trọng giúp mở rộng tri thức và nuôi dưỡng tâm hồn.
-- Cần có phương pháp đọc sách phù hợp để đạt hiệu quả cao nhất.
+
+- Cung cấp thông tin chính xác.
+- Tưởng tượng trên cơ sở văn bản.
+- Chia sẻ điều đáng khám phá.
 
 ## Câu hỏi
-1. Vai trò chính của sách đối với người đọc là gì?
-A. Cung cấp tri thức và nuôi dưỡng tâm hồn.
-B. Chỉ dùng để giải trí trong giờ nghỉ ngơi.
-C. Giúp chúng ta hoàn thành bài tập ở lớp.
-D. Thay thế hoàn toàn việc học thầy cô.
+1. Thông tin nào giúp nhận diện sách?
+A. Nhan đề và tác giả
+B. Chỗ ngồi đọc
+C. Giờ tan học
+D. Tên người mượn trước
 Đáp án: A
-Giải thích: Sách không chỉ cung cấp kiến thức phong phú về mọi mặt đời sống mà còn bồi dưỡng cảm xúc và nhân cách cho người đọc.
+Giải thích: Đây là hai thông tin cơ bản để tìm sách.
 
-2. Để việc đọc sách đạt hiệu quả cao, em cần làm gì?
-A. Đọc thật nhanh để xem hết nội dung cuốn sách.
-B. Chọn sách phù hợp và có phương pháp đọc đúng.
-C. Chỉ đọc những phần có hình ảnh minh họa đẹp.
-D. Mua thật nhiều sách về để trên bàn học tập.
-Đáp án: B
-Giải thích: Lựa chọn sách phù hợp với lứa tuổi cùng phương pháp đọc tập trung, suy ngẫm sẽ giúp em hiểu sâu sắc nội dung.
-
-3. Sách được ví là gì trong đời sống của con người?
-A. Một món quà kỷ niệm.
-B. Một công cụ giải trí.
-C. Người bạn đồng hành.
-D. Một đồ vật trang trí.
+2. Khi đọc, trí tưởng tượng giúp em làm gì?
+A. Đổi tên tác giả
+B. Bỏ qua văn bản
+C. Hình dung khung cảnh
+D. Thay đổi năm xuất bản
 Đáp án: C
-Giải thích: Sách được xem là người bạn đồng hành thân thiết, chia sẻ và hỗ trợ em trên con đường học tập và khôn lớn.
+Giải thích: Người đọc dựng lại cảnh từ ngôn từ.
 
-4. Hành động nào dưới đây thể hiện cách đọc sách tốt?
-A. Vừa đọc sách vừa xem tivi và nghe nhạc.
-B. Đọc qua loa từ đầu đến cuối không suy ngẫm.
-C. Ghi chép lại những điều hay và ý nghĩa.
-D. Chỉ đọc phần mở đầu và phần kết thúc sách.
+3. Ví dụ dùng chi tiết nào?
+A. Cuộc đua
+B. Ánh nhìn giữa cậu bé và sói
+C. Một trận mưa
+D. Bữa cơm
+Đáp án: B
+Giải thích: Ánh nhìn dẫn vào kí ức của nhân vật.
+
+4. Nhận xét nào có căn cứ nhất?
+A. Ai cũng thích.
+B. Sách hay nhất.
+C. Sách rất tuyệt.
+D. Cuộc gặp ít lời gây tò mò vì hai nhân vật chỉ nhìn nhau.
 Đáp án: D
-Giải thích: Việc ghi chép lại những kiến thức hay và ý nghĩa giúp em khắc sâu nội dung và vận dụng tốt hơn vào thực tế cuộc sống.
+Giải thích: Nhận xét gắn cảm giác với chi tiết cụ thể.
+

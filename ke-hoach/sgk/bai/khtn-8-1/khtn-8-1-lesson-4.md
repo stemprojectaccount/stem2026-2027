@@ -4,6 +4,11 @@ title: Dung dịch và nồng độ
 nguon: gemini
 timanh: glass of water stirring salt; measuring cylinder with liquid
 images:
+  - Volumetric flask with eye.jpg | Hình vẽ mắt ngang với vạch chất lỏng trên cổ bình định mức.
+  - Solution of CuSO4 in a volumetric flask.jpg | Dung dịch copper sulfate màu xanh dương trong bình định mức.
+  - Brand volumetric flask 100ml.jpg | Bình định mức một trăm mililit có nút thủy tinh phía trên.
+  - Titration aspirin - dilution with deonized water in the volumetric flask.jpg | Người đeo găng đang thêm chất lỏng vào bình định mức.
+  - Solution of CuSO4 in a volumetric flask and KMnO4 in his container.jpg | Lọ hóa chất cạnh bình định mức chứa dung dịch màu xanh.
 videos:
   - kVgJXiEykHM | Bài giảng cùng bài trên YouTube.
   - QeL8uqPndyA | Bài giảng trên kênh VietJack Tiểu học & THCS.

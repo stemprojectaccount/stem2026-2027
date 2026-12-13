@@ -5591,6 +5591,1454 @@
    "height": 1280,
    "author": "Richard Ling &lt;wikipedia@rling.com&gt;",
    "license": "CC BY-SA 3.0"
+  },
+  "Two linear equation add method.PNG": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Two_linear_equation_add_method.PNG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Two_linear_equation_add_method.PNG",
+   "width": 960,
+   "height": 899,
+   "author": "H Padleckas at English Wikibooks",
+   "license": "Public domain"
+  },
+  "Two linear equation sub method.PNG": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Two_linear_equation_sub_method.PNG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Two_linear_equation_sub_method.PNG",
+   "width": 960,
+   "height": 899,
+   "author": "H Padleckas at English Wikibooks",
+   "license": "Public domain"
+  },
+  "Linear Equation Intercepts.PNG": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Linear_Equation_Intercepts.PNG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Linear_Equation_Intercepts.PNG",
+   "width": 960,
+   "height": 899,
+   "author": "H Padleckas at English Wikibooks",
+   "license": "Public domain"
+  },
+  "Geogebra Beispiel Bild.png": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Geogebra_Beispiel_Bild.png/960px-Geogebra_Beispiel_Bild.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Geogebra_Beispiel_Bild.png",
+   "width": 960,
+   "height": 504,
+   "author": "Felix Lapport",
+   "license": "CC BY-SA 4.0"
+  },
+  "GeoGebra 4.0.30 en español.JPG": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/GeoGebra_4.0.30_en_espa%C3%B1ol.JPG/960px-GeoGebra_4.0.30_en_espa%C3%B1ol.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:GeoGebra_4.0.30_en_espa%C3%B1ol.JPG",
+   "width": 960,
+   "height": 576,
+   "author": "Vivaelcelta",
+   "license": "LGPL"
+  },
+  "Geogebra 14 Intersect Two Objects.png": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/7/75/Geogebra_14_Intersect_Two_Objects.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Geogebra_14_Intersect_Two_Objects.png",
+   "width": 960,
+   "height": 667,
+   "author": "Geogebra Developers",
+   "license": "GPL"
+  },
+  "GeoGebra Screenshot (6.0.528.0).png": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/GeoGebra_Screenshot_%286.0.528.0%29.png/960px-GeoGebra_Screenshot_%286.0.528.0%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:GeoGebra_Screenshot_(6.0.528.0).png",
+   "width": 960,
+   "height": 542,
+   "author": "AndyChen2005121",
+   "license": "CC BY-SA 4.0"
+  },
+  "GeoGebra-6.png": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/GeoGebra-6.png/960px-GeoGebra-6.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:GeoGebra-6.png",
+   "width": 960,
+   "height": 538,
+   "author": "Majavah",
+   "license": "CC0"
+  },
+  "Geogebra.png": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Geogebra.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Geogebra.png",
+   "width": 960,
+   "height": 693,
+   "author": "es:User:DL91M on es.Wikipedia",
+   "license": "GPL"
+  },
+  "Geogebra 12 Circle with Center and Radius.png": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Geogebra_12_Circle_with_Center_and_Radius.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Geogebra_12_Circle_with_Center_and_Radius.png",
+   "width": 960,
+   "height": 690,
+   "author": "Geogebra Developers",
+   "license": "GPL"
+  },
+  "Geogebra 6 Construction a parallel line.png": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Geogebra_6_Construction_a_parallel_line.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Geogebra_6_Construction_a_parallel_line.png",
+   "width": 960,
+   "height": 927,
+   "author": "Geogebra Developers",
+   "license": "GPL"
+  },
+  "Geogebra 9 Segment with Given Length from Point.png": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/8/84/Geogebra_9_Segment_with_Given_Length_from_Point.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Geogebra_9_Segment_with_Given_Length_from_Point.png",
+   "width": 960,
+   "height": 452,
+   "author": "Geogebra Developers",
+   "license": "GPL"
+  },
+  "Geogebra 3 segment between Two points.png": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Geogebra_3_segment_between_Two_points.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Geogebra_3_segment_between_Two_points.png",
+   "width": 960,
+   "height": 761,
+   "author": "Geogebra Developers",
+   "license": "GPL"
+  },
+  "Geogebra 11 perpendicular line through point A.png": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Geogebra_11_perpendicular_line_through_point_A.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Geogebra_11_perpendicular_line_through_point_A.png",
+   "width": 960,
+   "height": 881,
+   "author": "Geogebra Developers",
+   "license": "GPL"
+  },
+  "Geogebra 19 Area of the angle.png": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Geogebra_19_Area_of_the_angle.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Geogebra_19_Area_of_the_angle.png",
+   "width": 960,
+   "height": 1180,
+   "author": "Geogebra Developers",
+   "license": "GPL"
+  },
+  "R-US state areas-histogram.svg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/R-US_state_areas-histogram.svg/960px-R-US_state_areas-histogram.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:R-US_state_areas-histogram.svg",
+   "width": 960,
+   "height": 600,
+   "author": "HYanWong",
+   "license": "Public domain"
+  },
+  "CricketBattingStrikeRateHistogram.png": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/7/76/CricketBattingStrikeRateHistogram.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:CricketBattingStrikeRateHistogram.png",
+   "width": 960,
+   "height": 511,
+   "author": "User:Dmmaus",
+   "license": "Public domain"
+  },
+  "AELECT candidate question ratio histogram.svg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/AELECT_candidate_question_ratio_histogram.svg/960px-AELECT_candidate_question_ratio_histogram.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:AELECT_candidate_question_ratio_histogram.svg",
+   "width": 960,
+   "height": 862,
+   "author": "Bobby Cohn",
+   "license": "CC0"
+  },
+  "Excel graph in three series.png": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Excel_graph_in_three_series.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Excel_graph_in_three_series.png",
+   "width": 960,
+   "height": 661,
+   "author": "Extra999",
+   "license": "CC0"
+  },
+  "Excel barChart 3D.png": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/0/03/Excel_barChart_3D.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Excel_barChart_3D.png",
+   "width": 960,
+   "height": 603,
+   "author": "Srinath.palleboina",
+   "license": "CC BY-SA 4.0"
+  },
+  "Firefox-dnl-chart-excel-export1-2006-10-31.png": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/8/87/Firefox-dnl-chart-excel-export1-2006-10-31.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Firefox-dnl-chart-excel-export1-2006-10-31.png",
+   "width": 960,
+   "height": 1448,
+   "author": "Meph666",
+   "license": "CC BY-SA 3.0"
+  },
+  "Excel chart.PNG": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/2/27/Excel_chart.PNG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Excel_chart.PNG",
+   "width": 960,
+   "height": 602,
+   "author": "Brews ohare",
+   "license": "Public domain"
+  },
+  "Dominant-recessive inheritance - pea flowers F1 - F2.png": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Dominant-recessive_inheritance_-_pea_flowers_F1_-_F2.png/960px-Dominant-recessive_inheritance_-_pea_flowers_F1_-_F2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Dominant-recessive_inheritance_-_pea_flowers_F1_-_F2.png",
+   "width": 960,
+   "height": 720,
+   "author": "Sciencia58",
+   "license": "CC0"
+  },
+  "Punnett Square.svg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Punnett_Square.svg/960px-Punnett_Square.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Punnett_Square.svg",
+   "width": 960,
+   "height": 960,
+   "author": "Pbroks13",
+   "license": "CC BY-SA 3.0"
+  },
+  "Monohybrid Punnett Square (Aa x Aa).png": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Monohybrid_Punnett_Square_%28Aa_x_Aa%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Monohybrid_Punnett_Square_(Aa_x_Aa).png",
+   "width": 960,
+   "height": 589,
+   "author": "RobNobody",
+   "license": "CC0"
+  },
+  "Punnett square mendel flowers-vi.svg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Punnett_square_mendel_flowers-vi.svg/960px-Punnett_square_mendel_flowers-vi.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Punnett_square_mendel_flowers-vi.svg",
+   "width": 960,
+   "height": 960,
+   "author": "Mongrangvebet",
+   "license": "CC BY-SA 4.0"
+  },
+  "Monohybrid Punnett Square (AA x Aa).png": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Monohybrid_Punnett_Square_%28AA_x_Aa%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Monohybrid_Punnett_Square_(AA_x_Aa).png",
+   "width": 960,
+   "height": 589,
+   "author": "RobNobody",
+   "license": "CC0"
+  },
+  "Punnett Square Test Cross.PNG": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Punnett_Square_Test_Cross.PNG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Punnett_Square_Test_Cross.PNG",
+   "width": 960,
+   "height": 1851,
+   "author": "KatieAnn127",
+   "license": "CC BY-SA 4.0"
+  },
+  "Punnett square (PSF).png": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Punnett_square_%28PSF%29.png/960px-Punnett_square_%28PSF%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Punnett_square_(PSF).png",
+   "width": 960,
+   "height": 953,
+   "author": "Pearson Scott Foresman",
+   "license": "Public domain"
+  },
+  "Hydra Budding.svg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Hydra_Budding.svg/960px-Hydra_Budding.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Hydra_Budding.svg",
+   "width": 960,
+   "height": 720,
+   "author": "A.houghton19",
+   "license": "CC BY-SA 4.0"
+  },
+  "Hydra oligactis.jpg": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Hydra_oligactis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Hydra_oligactis.jpg",
+   "width": 960,
+   "height": 673,
+   "author": "Lifetrance (talk)",
+   "license": "CC BY-SA 3.0"
+  },
+  "Spider plant flowers and plantlet 2.jpg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Spider_plant_flowers_and_plantlet_2.jpg/960px-Spider_plant_flowers_and_plantlet_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Spider_plant_flowers_and_plantlet_2.jpg",
+   "width": 960,
+   "height": 1440,
+   "author": "W.carter",
+   "license": "CC0"
+  },
+  "Plantlets on plantlets.jpg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Plantlets_on_plantlets.jpg/960px-Plantlets_on_plantlets.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Plantlets_on_plantlets.jpg",
+   "width": 960,
+   "height": 720,
+   "author": "Netanyahuserious",
+   "license": "CC BY-SA 4.0"
+  },
+  "Spider plant with plantlets and flowers.jpg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Spider_plant_with_plantlets_and_flowers.jpg/960px-Spider_plant_with_plantlets_and_flowers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Spider_plant_with_plantlets_and_flowers.jpg",
+   "width": 960,
+   "height": 720,
+   "author": "W.carter",
+   "license": "CC0"
+  },
+  "Sedum spectabile 'Autumn Joy'. Clone plantlets.jpg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Sedum_spectabile_%27Autumn_Joy%27._Clone_plantlets.jpg/960px-Sedum_spectabile_%27Autumn_Joy%27._Clone_plantlets.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Sedum_spectabile_%27Autumn_Joy%27._Clone_plantlets.jpg",
+   "width": 960,
+   "height": 435,
+   "author": "Rosser1954",
+   "license": "CC BY-SA 4.0"
+  },
+  "Root plantlet on Streptocarpus 'Gloria'.JPG": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Root_plantlet_on_Streptocarpus_%27Gloria%27.JPG/960px-Root_plantlet_on_Streptocarpus_%27Gloria%27.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Root_plantlet_on_Streptocarpus_%27Gloria%27.JPG",
+   "width": 960,
+   "height": 718,
+   "author": "Nzfauna",
+   "license": "CC BY-SA 3.0"
+  },
+  "Root plantlet of Streptocarpus 'Dales Polar Lava'.jpg": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Root_plantlet_of_Streptocarpus_%27Dales_Polar_Lava%27.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Root_plantlet_of_Streptocarpus_%27Dales_Polar_Lava%27.jpg",
+   "width": 960,
+   "height": 757,
+   "author": "Nzfauna",
+   "license": "CC BY-SA 3.0"
+  },
+  "New plantlets.jpg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/New_plantlets.jpg/960px-New_plantlets.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:New_plantlets.jpg",
+   "width": 960,
+   "height": 720,
+   "author": "Chanokpat.kijkar",
+   "license": "CC BY 4.0"
+  },
+  "Apis florea worker 1.jpg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Apis_florea_worker_1.jpg/960px-Apis_florea_worker_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Apis_florea_worker_1.jpg",
+   "width": 960,
+   "height": 703,
+   "author": "Gideon Pisanty (Gidip) גדעון פיזנטי",
+   "license": "CC BY 3.0"
+  },
+  "Pollinating bee covered with pollen.jpg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Pollinating_bee_covered_with_pollen.jpg/960px-Pollinating_bee_covered_with_pollen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Pollinating_bee_covered_with_pollen.jpg",
+   "width": 960,
+   "height": 854,
+   "author": "Leonardo Ré-Jorge",
+   "license": "CC BY-SA 4.0"
+  },
+  "Honeybee Covered in Pollen in a Cholla Flower.jpg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Honeybee_Covered_in_Pollen_in_a_Cholla_Flower.jpg/960px-Honeybee_Covered_in_Pollen_in_a_Cholla_Flower.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Honeybee_Covered_in_Pollen_in_a_Cholla_Flower.jpg",
+   "width": 960,
+   "height": 1280,
+   "author": "Jrmichae",
+   "license": "CC BY-SA 4.0"
+  },
+  "Pollination Diagram.svg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Pollination_Diagram.svg/960px-Pollination_Diagram.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Pollination_Diagram.svg",
+   "width": 960,
+   "height": 469,
+   "author": "YJaredY",
+   "license": "CC BY-SA 4.0"
+  },
+  "Artificial pollination.svg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Artificial_pollination.svg/960px-Artificial_pollination.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Artificial_pollination.svg",
+   "width": 960,
+   "height": 679,
+   "author": "Dorota Paczesniak Dpaczesniak",
+   "license": "CC BY-SA 4.0"
+  },
+  "Small greenhouse with grapevines escaping.jpg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Small_greenhouse_with_grapevines_escaping.jpg/960px-Small_greenhouse_with_grapevines_escaping.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Small_greenhouse_with_grapevines_escaping.jpg",
+   "width": 960,
+   "height": 604,
+   "author": "W.carter",
+   "license": "CC0"
+  },
+  "Стаклењак, Ботаничка башта Јевремовац (greenhouse Jevremovac Botanical Garden, Belgrade, Serbia).jpg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/%D0%A1%D1%82%D0%B0%D0%BA%D0%BB%D0%B5%D1%9A%D0%B0%D0%BA%2C_%D0%91%D0%BE%D1%82%D0%B0%D0%BD%D0%B8%D1%87%D0%BA%D0%B0_%D0%B1%D0%B0%D1%88%D1%82%D0%B0_%D0%88%D0%B5%D0%B2%D1%80%D0%B5%D0%BC%D0%BE%D0%B2%D0%B0%D1%86_%28greenhouse_Jevremovac_Botanical_Garden%2C_Belgrade%2C_Serbia%29.jpg/960px-%D0%A1%D1%82%D0%B0%D0%BA%D0%BB%D0%B5%D1%9A%D0%B0%D0%BA%2C_%D0%91%D0%BE%D1%82%D0%B0%D0%BD%D0%B8%D1%87%D0%BA%D0%B0_%D0%B1%D0%B0%D1%88%D1%82%D0%B0_%D0%88%D0%B5%D0%B2%D1%80%D0%B5%D0%BC%D0%BE%D0%B2%D0%B0%D1%86_%28greenhouse_Jevremovac_Botanical_Garden%2C_Belgrade%2C_Serbia%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%A1%D1%82%D0%B0%D0%BA%D0%BB%D0%B5%D1%9A%D0%B0%D0%BA,_%D0%91%D0%BE%D1%82%D0%B0%D0%BD%D0%B8%D1%87%D0%BA%D0%B0_%D0%B1%D0%B0%D1%88%D1%82%D0%B0_%D0%88%D0%B5%D0%B2%D1%80%D0%B5%D0%BC%D0%BE%D0%B2%D0%B0%D1%86_(greenhouse_Jevremovac_Botanical_Garden,_Belgrade,_Serbia).jpg",
+   "width": 960,
+   "height": 608,
+   "author": "Petar Milošević",
+   "license": "CC BY-SA 4.0"
+  },
+  "DSC07773 Greenhouse 1, Flower Gardens Hirschstetten, 2025-07.jpg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/DSC07773_Greenhouse_1%2C_Flower_Gardens_Hirschstetten%2C_2025-07.jpg/960px-DSC07773_Greenhouse_1%2C_Flower_Gardens_Hirschstetten%2C_2025-07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:DSC07773_Greenhouse_1,_Flower_Gardens_Hirschstetten,_2025-07.jpg",
+   "width": 960,
+   "height": 640,
+   "author": "Aciarium",
+   "license": "CC BY 4.0"
+  },
+  "Photosynthesis equation.svg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Photosynthesis_equation.svg/960px-Photosynthesis_equation.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Photosynthesis_equation.svg",
+   "width": 960,
+   "height": 138,
+   "author": "ZooFari",
+   "license": "Public domain"
+  },
+  "Carbon uptake and photosynthesis in a seagrass meadow.png": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Carbon_uptake_and_photosynthesis_in_a_seagrass_meadow.png/960px-Carbon_uptake_and_photosynthesis_in_a_seagrass_meadow.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Carbon_uptake_and_photosynthesis_in_a_seagrass_meadow.png",
+   "width": 960,
+   "height": 669,
+   "author": "Cullen-Unsworth L, Jones B, Lilley R and Unsworth R",
+   "license": "CC BY 4.0"
+  },
+  "Schott Duran glassware.jpg": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Schott_Duran_glassware.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Schott_Duran_glassware.jpg",
+   "width": 960,
+   "height": 1436,
+   "author": "Skatebiker at English Wikipedia",
+   "license": "Public domain"
+  },
+  "Volumetric flask.svg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Volumetric_flask.svg/960px-Volumetric_flask.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Volumetric_flask.svg",
+   "width": 960,
+   "height": 1600,
+   "author": "Lucasbosch",
+   "license": "CC BY-SA 3.0"
+  },
+  "Volumetric flask string.jpg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Volumetric_flask_string.jpg/960px-Volumetric_flask_string.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Volumetric_flask_string.jpg",
+   "width": 960,
+   "height": 1280,
+   "author": "User:Akaniji",
+   "license": "Public domain"
+  },
+  "Brand volumetric flask 100ml detail.jpg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Brand_volumetric_flask_100ml_detail.jpg/960px-Brand_volumetric_flask_100ml_detail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Brand_volumetric_flask_100ml_detail.jpg",
+   "width": 960,
+   "height": 640,
+   "author": "Lucasbosch",
+   "license": "CC BY-SA 3.0"
+  },
+  "Sovirel volumetric flask, 20 ml.jpg": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/7/79/Sovirel_volumetric_flask%2C_20_ml.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Sovirel_volumetric_flask,_20_ml.jpg",
+   "width": 960,
+   "height": 2413,
+   "author": "Cjp24",
+   "license": "CC BY-SA 4.0"
+  },
+  "Volumetric flask hg.jpg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Volumetric_flask_hg.jpg/960px-Volumetric_flask_hg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Volumetric_flask_hg.jpg",
+   "width": 960,
+   "height": 1460,
+   "author": "Hannes Grobe 19:11, 3 September 2006 (UTC)",
+   "license": "CC BY-SA 2.5"
+  },
+  "Magnesium oxide sample.jpg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Magnesium_oxide_sample.jpg/960px-Magnesium_oxide_sample.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Magnesium_oxide_sample.jpg",
+   "width": 960,
+   "height": 494,
+   "author": "Adam Rędzikowski",
+   "license": "CC BY-SA 4.0"
+  },
+  "Magnesium-oxide-3D-vdW.png": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/7/70/Magnesium-oxide-3D-vdW.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Magnesium-oxide-3D-vdW.png",
+   "width": 960,
+   "height": 917,
+   "author": "Hoa112008",
+   "license": "Public domain"
+  },
+  "Magnesium oxide.jpg": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/1/13/Magnesium_oxide.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Magnesium_oxide.jpg",
+   "width": 960,
+   "height": 927,
+   "author": "No machine-readable author provided. Walkerma assumed (based on copyright claims).",
+   "license": "Public domain"
+  },
+  "Iron oxide-travertine dripstone (Ohio Caverns, western Ohio, USA) 4 (31010221661).jpg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Iron_oxide-travertine_dripstone_%28Ohio_Caverns%2C_western_Ohio%2C_USA%29_4_%2831010221661%29.jpg/960px-Iron_oxide-travertine_dripstone_%28Ohio_Caverns%2C_western_Ohio%2C_USA%29_4_%2831010221661%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Iron_oxide-travertine_dripstone_(Ohio_Caverns,_western_Ohio,_USA)_4_(31010221661).jpg",
+   "width": 960,
+   "height": 1280,
+   "author": "James St. John",
+   "license": "CC BY 2.0"
+  },
+  "Iron oxide quarry Poland Wantuch.jpg": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Iron_oxide_quarry_Poland_Wantuch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Iron_oxide_quarry_Poland_Wantuch.jpg",
+   "width": 960,
+   "height": 1735,
+   "author": "WantuchWaclaw",
+   "license": "CC BY 4.0"
+  },
+  "Iron oxide-stained quartz nodule (Indiana, USA) 2.jpg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Iron_oxide-stained_quartz_nodule_%28Indiana%2C_USA%29_2.jpg/960px-Iron_oxide-stained_quartz_nodule_%28Indiana%2C_USA%29_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Iron_oxide-stained_quartz_nodule_(Indiana,_USA)_2.jpg",
+   "width": 960,
+   "height": 904,
+   "author": "James St. John",
+   "license": "CC BY 2.0"
+  },
+  "Iron oxide along a ditch, Tattykeel - geograph.org.uk - 8291692.jpg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Iron_oxide_along_a_ditch%2C_Tattykeel_-_geograph.org.uk_-_8291692.jpg/960px-Iron_oxide_along_a_ditch%2C_Tattykeel_-_geograph.org.uk_-_8291692.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Iron_oxide_along_a_ditch,_Tattykeel_-_geograph.org.uk_-_8291692.jpg",
+   "width": 960,
+   "height": 720,
+   "author": "Kenneth Allen",
+   "license": "CC BY-SA 2.0"
+  },
+  "Dead Sea salt crystals.jpg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Dead_Sea_salt_crystals.jpg/960px-Dead_Sea_salt_crystals.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Dead_Sea_salt_crystals.jpg",
+   "width": 960,
+   "height": 689,
+   "author": "Petar Milošević",
+   "license": "CC BY-SA 4.0"
+  },
+  "Salt Crystals.JPG": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Salt_Crystals.JPG/960px-Salt_Crystals.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Salt_Crystals.JPG",
+   "width": 960,
+   "height": 640,
+   "author": "Mark Schellhase",
+   "license": "CC BY-SA 3.0"
+  },
+  "Salt crystals, Dead Sea..jpg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Salt_crystals%2C_Dead_Sea..jpg/960px-Salt_crystals%2C_Dead_Sea..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Salt_crystals,_Dead_Sea..jpg",
+   "width": 960,
+   "height": 675,
+   "author": "Klára Nováková (Altáriel)",
+   "license": "CC BY-SA 4.0"
+  },
+  "Salt crystals on the hand.jpg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Salt_crystals_on_the_hand.jpg/960px-Salt_crystals_on_the_hand.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Salt_crystals_on_the_hand.jpg",
+   "width": 960,
+   "height": 1068,
+   "author": "Quangkhanhhuynh",
+   "license": "CC BY-SA 4.0"
+  },
+  "Salt-crystals.jpg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Salt-crystals.jpg/960px-Salt-crystals.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Salt-crystals.jpg",
+   "width": 960,
+   "height": 718,
+   "author": "Nate Steiner",
+   "license": "CC0"
+  },
+  "Table Salt Crystals.jpg": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/2/26/Table_Salt_Crystals.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Table_Salt_Crystals.jpg",
+   "width": 960,
+   "height": 877,
+   "author": "Nolabob",
+   "license": "CC BY-SA 3.0"
+  },
+  "Black Salt (crystals).jpg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Black_Salt_%28crystals%29.jpg/960px-Black_Salt_%28crystals%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Black_Salt_(crystals).jpg",
+   "width": 960,
+   "height": 1015,
+   "author": "Sushant savla",
+   "license": "CC BY-SA 4.0"
+  },
+  "Kitchen salt crystals.jpg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Kitchen_salt_crystals.jpg/960px-Kitchen_salt_crystals.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Kitchen_salt_crystals.jpg",
+   "width": 960,
+   "height": 681,
+   "author": "Misiek1962",
+   "license": "CC BY 4.0"
+  },
+  "Kopalnia soli Wieliczka - salt crystals (2).JPG": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Kopalnia_soli_Wieliczka_-_salt_crystals_%282%29.JPG/960px-Kopalnia_soli_Wieliczka_-_salt_crystals_%282%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Kopalnia_soli_Wieliczka_-_salt_crystals_(2).JPG",
+   "width": 960,
+   "height": 960,
+   "author": "Alexandar Vujadinovic",
+   "license": "CC BY-SA 4.0"
+  },
+  "Kopalnia soli Wieliczka - salt crystals (1).JPG": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Kopalnia_soli_Wieliczka_-_salt_crystals_%281%29.JPG/960px-Kopalnia_soli_Wieliczka_-_salt_crystals_%281%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Kopalnia_soli_Wieliczka_-_salt_crystals_(1).JPG",
+   "width": 960,
+   "height": 960,
+   "author": "Alexandar Vujadinovic",
+   "license": "CC BY-SA 4.0"
+  },
+  "Fertilizer application, Colmworth - geograph.org.uk - 1285534.jpg": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Fertilizer_application%2C_Colmworth_-_geograph.org.uk_-_1285534.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Fertilizer_application,_Colmworth_-_geograph.org.uk_-_1285534.jpg",
+   "width": 960,
+   "height": 720,
+   "author": "Michael Trolove",
+   "license": "CC BY-SA 2.0"
+  },
+  "Fertilizer production by nutrient type, World, 1961 to 2022.png": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Fertilizer_production_by_nutrient_type%2C_World%2C_1961_to_2022.png/960px-Fertilizer_production_by_nutrient_type%2C_World%2C_1961_to_2022.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Fertilizer_production_by_nutrient_type,_World,_1961_to_2022.png",
+   "width": 960,
+   "height": 678,
+   "author": "Our World in Data",
+   "license": "CC BY 4.0"
+  },
+  "Applying Liquid Fertilizer - geograph.org.uk - 138076.jpg": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Applying_Liquid_Fertilizer_-_geograph.org.uk_-_138076.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Applying_Liquid_Fertilizer_-_geograph.org.uk_-_138076.jpg",
+   "width": 960,
+   "height": 596,
+   "author": "Tony Atkin",
+   "license": "CC BY-SA 2.0"
+  },
+  "Man applying fertilizer.jpg": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/1/13/Man_applying_fertilizer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Man_applying_fertilizer.jpg",
+   "width": 960,
+   "height": 1439,
+   "author": "CDC/ Dawn Arlotta",
+   "license": "Public domain"
+  },
+  "Farm fertilizer.jpg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Farm_fertilizer.jpg/960px-Farm_fertilizer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Farm_fertilizer.jpg",
+   "width": 960,
+   "height": 720,
+   "author": "Wikideas1",
+   "license": "CC0"
+  },
+  "A Dusting of Fertilizer near Mayall's Coppice - geograph.org.uk - 156926.jpg": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/b/b0/A_Dusting_of_Fertilizer_near_Mayall%27s_Coppice_-_geograph.org.uk_-_156926.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:A_Dusting_of_Fertilizer_near_Mayall%27s_Coppice_-_geograph.org.uk_-_156926.jpg",
+   "width": 960,
+   "height": 719,
+   "author": "Bob Embleton",
+   "license": "CC BY-SA 2.0"
+  },
+  "Spraying fertilizer - geograph.org.uk - 4696236.jpg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Spraying_fertilizer_-_geograph.org.uk_-_4696236.jpg/960px-Spraying_fertilizer_-_geograph.org.uk_-_4696236.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Spraying_fertilizer_-_geograph.org.uk_-_4696236.jpg",
+   "width": 960,
+   "height": 720,
+   "author": "Jonathan Thacker",
+   "license": "CC BY-SA 2.0"
+  },
+  "NPK 19-19-19 Fertilizer (4).jpg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/NPK_19-19-19_Fertilizer_%284%29.jpg/960px-NPK_19-19-19_Fertilizer_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:NPK_19-19-19_Fertilizer_(4).jpg",
+   "width": 960,
+   "height": 640,
+   "author": "Suyash Dwivedi",
+   "license": "CC BY-SA 4.0"
+  },
+  "NPK 19-19-19 Fertilizer in 1 KG Commercial Packing (2).jpg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/NPK_19-19-19_Fertilizer_in_1_KG_Commercial_Packing_%282%29.jpg/960px-NPK_19-19-19_Fertilizer_in_1_KG_Commercial_Packing_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:NPK_19-19-19_Fertilizer_in_1_KG_Commercial_Packing_(2).jpg",
+   "width": 960,
+   "height": 1200,
+   "author": "Suyash Dwivedi",
+   "license": "CC BY-SA 4.0"
+  },
+  "NPK 19-19-19 Fertilizer in 1 KG Commercial Packing (4).jpg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/NPK_19-19-19_Fertilizer_in_1_KG_Commercial_Packing_%284%29.jpg/960px-NPK_19-19-19_Fertilizer_in_1_KG_Commercial_Packing_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:NPK_19-19-19_Fertilizer_in_1_KG_Commercial_Packing_(4).jpg",
+   "width": 960,
+   "height": 1200,
+   "author": "Suyash Dwivedi",
+   "license": "CC BY-SA 4.0"
+  },
+  "Density column.JPG": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Density_column.JPG/960px-Density_column.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Density_column.JPG",
+   "width": 960,
+   "height": 2410,
+   "author": "PRHaney",
+   "license": "CC BY-SA 3.0"
+  },
+  "Another artsy density column.png": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/9/94/Another_artsy_density_column.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Another_artsy_density_column.png",
+   "width": 960,
+   "height": 3360,
+   "author": "Kelvinsong",
+   "license": "CC BY 3.0"
+  },
+  "Two hydrometer tests.jpg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Two_hydrometer_tests.jpg/960px-Two_hydrometer_tests.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Two_hydrometer_tests.jpg",
+   "width": 960,
+   "height": 720,
+   "author": "Maame1Yaa",
+   "license": "CC0"
+  },
+  "Hydrometer Scale.png": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/2/23/Hydrometer_Scale.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Hydrometer_Scale.png",
+   "width": 960,
+   "height": 1870,
+   "author": "SG0039",
+   "license": "CC0"
+  },
+  "Glass graduated cylinder-250ml 1.jpg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Glass_graduated_cylinder-250ml_1.jpg/960px-Glass_graduated_cylinder-250ml_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Glass_graduated_cylinder-250ml_1.jpg",
+   "width": 960,
+   "height": 1356,
+   "author": "Lilly_M",
+   "license": "CC BY-SA 3.0"
+  },
+  "Ethyl acetate in a graduated cylinder.jpg": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/3/39/Ethyl_acetate_in_a_graduated_cylinder.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Ethyl_acetate_in_a_graduated_cylinder.jpg",
+   "width": 960,
+   "height": 1139,
+   "author": "ERS ROHU",
+   "license": "CC0"
+  },
+  "Graduated Cylinder tall form 250ml.svg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Graduated_Cylinder_tall_form_250ml.svg/960px-Graduated_Cylinder_tall_form_250ml.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Graduated_Cylinder_tall_form_250ml.svg",
+   "width": 960,
+   "height": 3639,
+   "author": "Xavax",
+   "license": "Public domain"
+  },
+  "Graduated cylinder illustration.png": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Graduated_cylinder_illustration.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Graduated_cylinder_illustration.png",
+   "width": 960,
+   "height": 2447,
+   "author": "Praphai Donphaimueang",
+   "license": "CC BY-SA 4.0"
+  },
+  "Different types of graduated cylinder.jpg": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Different_types_of_graduated_cylinder.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Different_types_of_graduated_cylinder.jpg",
+   "width": 960,
+   "height": 794,
+   "author": "Parispary",
+   "license": "CC BY-SA 4.0"
+  },
+  "Graduated cylinder 1000 ml.png": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Graduated_cylinder_1000_ml.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Graduated_cylinder_1000_ml.png",
+   "width": 960,
+   "height": 2575,
+   "author": "Pichitponmos",
+   "license": "CC0"
+  },
+  "Glass graduated cylinder 25ml.jpg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Glass_graduated_cylinder_25ml.jpg/960px-Glass_graduated_cylinder_25ml.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Glass_graduated_cylinder_25ml.jpg",
+   "width": 960,
+   "height": 1344,
+   "author": "real name: Nadina Wiórkiewicz pl.wiki: Nadine90 commons: Nadine90",
+   "license": "CC BY-SA 3.0"
+  },
+  "Leavenworth NFH snowshoe tour.png": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Leavenworth_NFH_snowshoe_tour.png/960px-Leavenworth_NFH_snowshoe_tour.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Leavenworth_NFH_snowshoe_tour.png",
+   "width": 960,
+   "height": 638,
+   "author": "Upper Valley Christian School; U.S. Fish and Wildlife Service source page states \"Media Us",
+   "license": "Public domain"
+  },
+  "Getting ready to snowshoe at Kenai Refuge (51011084815).jpg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Getting_ready_to_snowshoe_at_Kenai_Refuge_%2851011084815%29.jpg/960px-Getting_ready_to_snowshoe_at_Kenai_Refuge_%2851011084815%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Getting_ready_to_snowshoe_at_Kenai_Refuge_(51011084815).jpg",
+   "width": 960,
+   "height": 640,
+   "author": "USFWSAlaska",
+   "license": "Public domain"
+  },
+  "Grey Owl mending a snowshoe inside cabin, Lake Ajawaan, Saskatchewan.jpg": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Grey_Owl_mending_a_snowshoe_inside_cabin%2C_Lake_Ajawaan%2C_Saskatchewan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Grey_Owl_mending_a_snowshoe_inside_cabin,_Lake_Ajawaan,_Saskatchewan.jpg",
+   "width": 960,
+   "height": 768,
+   "author": "W. J. Oliver",
+   "license": "Public domain"
+  },
+  "Inflatable-snowshoes-smallfoot.jpg": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Inflatable-snowshoes-smallfoot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Inflatable-snowshoes-smallfoot.jpg",
+   "width": 960,
+   "height": 613,
+   "author": "Inflatable-snowshoes",
+   "license": "CC BY-SA 3.0"
+  },
+  "Atlas snowshoes.jpg": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/4/47/Atlas_snowshoes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Atlas_snowshoes.jpg",
+   "width": 960,
+   "height": 1226,
+   "author": "Wikimedia Commons",
+   "license": "Public domain"
+  },
+  "Snowshoes of the Nlaka’pamux (Thompson tribe), British Columbia.png": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Snowshoes_of_the_Nlaka%E2%80%99pamux_%28Thompson_tribe%29%2C_British_Columbia.png/960px-Snowshoes_of_the_Nlaka%E2%80%99pamux_%28Thompson_tribe%29%2C_British_Columbia.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Snowshoes_of_the_Nlaka%E2%80%99pamux_(Thompson_tribe),_British_Columbia.png",
+   "width": 960,
+   "height": 537,
+   "author": "James Teit (1864-1922)",
+   "license": "Public domain"
+  },
+  "MSR snowshoes.jpg": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/2/2b/MSR_snowshoes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:MSR_snowshoes.jpg",
+   "width": 960,
+   "height": 1225,
+   "author": "User2004 at English Wikipedia",
+   "license": "Public domain"
+  },
+  "Snowshoes & legs (53452044929).jpg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Snowshoes_%26_legs_%2853452044929%29.jpg/960px-Snowshoes_%26_legs_%2853452044929%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Snowshoes_%26_legs_(53452044929).jpg",
+   "width": 960,
+   "height": 505,
+   "author": "BLM Alaska",
+   "license": "Public domain"
+  },
+  "A pair of snowshoes in the snow (51080358327).jpg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/A_pair_of_snowshoes_in_the_snow_%2851080358327%29.jpg/960px-A_pair_of_snowshoes_in_the_snow_%2851080358327%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:A_pair_of_snowshoes_in_the_snow_(51080358327).jpg",
+   "width": 960,
+   "height": 640,
+   "author": "USFWSAlaska",
+   "license": "Public domain"
+  },
+  "Snowshoeing at Kenai Refuge (51011090375).jpg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Snowshoeing_at_Kenai_Refuge_%2851011090375%29.jpg/960px-Snowshoeing_at_Kenai_Refuge_%2851011090375%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Snowshoeing_at_Kenai_Refuge_(51011090375).jpg",
+   "width": 960,
+   "height": 640,
+   "author": "USFWSAlaska",
+   "license": "Public domain"
+  },
+  "Motor, Pumpe, Manometer 1.jpg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Motor%2C_Pumpe%2C_Manometer_1.jpg/960px-Motor%2C_Pumpe%2C_Manometer_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Motor,_Pumpe,_Manometer_1.jpg",
+   "width": 960,
+   "height": 720,
+   "author": "HelgeRieder",
+   "license": "CC0"
+  },
+  "Manometer.jpg": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Manometer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Manometer.jpg",
+   "width": 960,
+   "height": 1441,
+   "author": "Wikimedia Commons",
+   "license": "CC BY-SA 3.0"
+  },
+  "Manometer.PNG": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/6/65/Manometer.PNG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Manometer.PNG",
+   "width": 960,
+   "height": 1079,
+   "author": "MADe at Dutch Wikipedia",
+   "license": "CC BY-SA 3.0"
+  },
+  "Manometer-a hg.jpg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Manometer-a_hg.jpg/960px-Manometer-a_hg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Manometer-a_hg.jpg",
+   "width": 960,
+   "height": 1270,
+   "author": "Hannes Grobe",
+   "license": "CC BY 3.0"
+  },
+  "Manometer hg.jpg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Manometer_hg.jpg/960px-Manometer_hg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Manometer_hg.jpg",
+   "width": 960,
+   "height": 770,
+   "author": "Hannes Grobe",
+   "license": "CC BY-SA 4.0"
+  },
+  "Computers reading from the Manometer Board of the 16 Foot Wind Tunnel (ARC-1943-AAL-4962).jpg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Computers_reading_from_the_Manometer_Board_of_the_16_Foot_Wind_Tunnel_%28ARC-1943-AAL-4962%29.jpg/960px-Computers_reading_from_the_Manometer_Board_of_the_16_Foot_Wind_Tunnel_%28ARC-1943-AAL-4962%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Computers_reading_from_the_Manometer_Board_of_the_16_Foot_Wind_Tunnel_(ARC-1943-AAL-4962).jpg",
+   "width": 960,
+   "height": 648,
+   "author": "NASA Ames Research Center / NACA",
+   "license": "Public domain"
+  },
+  "Buoyancy-archimedes-principle.svg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Buoyancy-archimedes-principle.svg/960px-Buoyancy-archimedes-principle.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Buoyancy-archimedes-principle.svg",
+   "width": 960,
+   "height": 588,
+   "author": "MikeRun",
+   "license": "CC BY-SA 4.0"
+  },
+  "Archimedes-principle.svg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Archimedes-principle.svg/960px-Archimedes-principle.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Archimedes-principle.svg",
+   "width": 960,
+   "height": 630,
+   "author": "MikeRun",
+   "license": "CC BY-SA 4.0"
+  },
+  "Archimedes principle.svg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Archimedes_principle.svg/960px-Archimedes_principle.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Archimedes_principle.svg",
+   "width": 960,
+   "height": 668,
+   "author": "Jooja",
+   "license": "CC BY-SA 4.0"
+  },
+  "Taking Hydrometer Reading.png": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/7/71/Taking_Hydrometer_Reading.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Taking_Hydrometer_Reading.png",
+   "width": 960,
+   "height": 1087,
+   "author": "SG0039",
+   "license": "CC0"
+  },
+  "Hydrometer.png": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/9/96/Hydrometer.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Hydrometer.png",
+   "width": 960,
+   "height": 960,
+   "author": "Svdmolen at Dutch Wikipedia",
+   "license": "Public domain"
+  },
+  "Monkey wrench Mexico 1900.jpg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Monkey_wrench_Mexico_1900.jpg/960px-Monkey_wrench_Mexico_1900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Monkey_wrench_Mexico_1900.jpg",
+   "width": 960,
+   "height": 636,
+   "author": "Carlos Valenzuela Montuy",
+   "license": "CC BY 4.0"
+  },
+  "Gedore No. 7 combination wrenches 6–19 mm.jpg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Gedore_No._7_combination_wrenches_6%E2%80%9319_mm.jpg/960px-Gedore_No._7_combination_wrenches_6%E2%80%9319_mm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Gedore_No._7_combination_wrenches_6%E2%80%9319_mm.jpg",
+   "width": 960,
+   "height": 1585,
+   "author": "Lucasbosch",
+   "license": "CC BY-SA 3.0"
+  },
+  "Pneumatic Torque Wrench.JPG": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Pneumatic_Torque_Wrench.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Pneumatic_Torque_Wrench.JPG",
+   "width": 960,
+   "height": 848,
+   "author": "Ksabol1",
+   "license": "Public domain"
+  },
+  "Monkey wrench.jpg": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Monkey_wrench.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Monkey_wrench.jpg",
+   "width": 960,
+   "height": 1090,
+   "author": "Wikimedia Commons",
+   "license": "Public domain"
+  },
+  "Universal wrench.jpg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Universal_wrench.jpg/960px-Universal_wrench.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Universal_wrench.jpg",
+   "width": 960,
+   "height": 618,
+   "author": "HobbyAstronaut",
+   "license": "Public domain"
+  },
+  "Open-end wrench and Pin.jpg": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Open-end_wrench_and_Pin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Open-end_wrench_and_Pin.jpg",
+   "width": 960,
+   "height": 540,
+   "author": "Andrew Pertsev",
+   "license": "CC0"
+  },
+  "Lever Principle 3D.svg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Lever_Principle_3D.svg/960px-Lever_Principle_3D.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Lever_Principle_3D.svg",
+   "width": 960,
+   "height": 548,
+   "author": "Tristanevanslee",
+   "license": "CC0"
+  },
+  "Railway switch lever on Grötö.jpg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Railway_switch_lever_on_Gr%C3%B6t%C3%B6.jpg/960px-Railway_switch_lever_on_Gr%C3%B6t%C3%B6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Railway_switch_lever_on_Gr%C3%B6t%C3%B6.jpg",
+   "width": 960,
+   "height": 610,
+   "author": "W.carter",
+   "license": "Public domain"
+  },
+  "Seesaw-aa.jpg": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/d/df/Seesaw-aa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Seesaw-aa.jpg",
+   "width": 960,
+   "height": 720,
+   "author": "Wikimedia Commons",
+   "license": "Public domain"
+  },
+  "Stand-up seesaw playground Achim.jpg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Stand-up_seesaw_playground_Achim.jpg/960px-Stand-up_seesaw_playground_Achim.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Stand-up_seesaw_playground_Achim.jpg",
+   "width": 960,
+   "height": 720,
+   "author": "RogerWiki",
+   "license": "CC0"
+  },
+  "Seesaw at Akutagawa Sakuratsutsumi Park.jpg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Seesaw_at_Akutagawa_Sakuratsutsumi_Park.jpg/960px-Seesaw_at_Akutagawa_Sakuratsutsumi_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Seesaw_at_Akutagawa_Sakuratsutsumi_Park.jpg",
+   "width": 960,
+   "height": 540,
+   "author": "Barsaka2",
+   "license": "CC0"
+  },
+  "SeesawWithKids wb.png": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/8/81/SeesawWithKids_wb.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:SeesawWithKids_wb.png",
+   "width": 960,
+   "height": 384,
+   "author": "Wikimedia Commons",
+   "license": "Public domain"
+  },
+  "Seesaw in Hurghada.jpg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Seesaw_in_Hurghada.jpg/960px-Seesaw_in_Hurghada.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Seesaw_in_Hurghada.jpg",
+   "width": 960,
+   "height": 960,
+   "author": "Gmihail at Serbian Wikipedia",
+   "license": "CC BY-SA 3.0 rs"
+  },
+  "Seesaw with mean.svg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Seesaw_with_mean.svg/960px-Seesaw_with_mean.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Seesaw_with_mean.svg",
+   "width": 960,
+   "height": 682,
+   "author": "Maphry",
+   "license": "CC BY-SA 4.0"
+  },
+  "Wheelbarrow in Tanzania.JPG": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Wheelbarrow_in_Tanzania.JPG/960px-Wheelbarrow_in_Tanzania.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Wheelbarrow_in_Tanzania.JPG",
+   "width": 960,
+   "height": 720,
+   "author": "Wikimedia Commons",
+   "license": "CC BY-SA 3.0"
+  },
+  "Girl pushing wheelbarrow - Little Bright Eyes (circa 1898).png": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Girl_pushing_wheelbarrow_-_Little_Bright_Eyes_%28circa_1898%29.png/960px-Girl_pushing_wheelbarrow_-_Little_Bright_Eyes_%28circa_1898%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Girl_pushing_wheelbarrow_-_Little_Bright_Eyes_(circa_1898).png",
+   "width": 960,
+   "height": 549,
+   "author": "Raphael Tuck & Sons",
+   "license": "Public domain"
+  },
+  "Metathesis reaction Chemical equation.png": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/4/45/Metathesis_reaction_Chemical_equation.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Metathesis_reaction_Chemical_equation.png",
+   "width": 960,
+   "height": 132,
+   "author": "Honeyhuyue",
+   "license": "Public domain"
+  },
+  "Water molecule (1).svg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Water_molecule_%281%29.svg/960px-Water_molecule_%281%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Water_molecule_(1).svg",
+   "width": 960,
+   "height": 1097,
+   "author": "Booyabazooka at English Wikipedia",
+   "license": "Public domain"
+  },
+  "H2O Molecules as Water Vapor.png": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/H2O_Molecules_as_Water_Vapor.png/960px-H2O_Molecules_as_Water_Vapor.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:H2O_Molecules_as_Water_Vapor.png",
+   "width": 960,
+   "height": 462,
+   "author": "Lizard125",
+   "license": "CC BY-SA 4.0"
+  },
+  "Common Molecules.jpg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Common_Molecules.jpg/960px-Common_Molecules.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Common_Molecules.jpg",
+   "width": 960,
+   "height": 618,
+   "author": "SCB2024",
+   "license": "CC0"
+  },
+  "Volumetric flask with eye.jpg": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Volumetric_flask_with_eye.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Volumetric_flask_with_eye.jpg",
+   "width": 960,
+   "height": 1373,
+   "author": "Pradana Aumars",
+   "license": "CC0"
+  },
+  "Brand volumetric flask 100ml.jpg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Brand_volumetric_flask_100ml.jpg/960px-Brand_volumetric_flask_100ml.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Brand_volumetric_flask_100ml.jpg",
+   "width": 960,
+   "height": 1440,
+   "author": "Lucasbosch",
+   "license": "CC BY-SA 3.0"
+  },
+  "Titration aspirin - dilution with deonized water in the volumetric flask.jpg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Titration_aspirin_-_dilution_with_deonized_water_in_the_volumetric_flask.jpg/960px-Titration_aspirin_-_dilution_with_deonized_water_in_the_volumetric_flask.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Titration_aspirin_-_dilution_with_deonized_water_in_the_volumetric_flask.jpg",
+   "width": 960,
+   "height": 640,
+   "author": "BobbyFish88",
+   "license": "CC BY-SA 4.0"
+  },
+  "Solution of CuSO4 in a volumetric flask and KMnO4 in his container.jpg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Solution_of_CuSO4_in_a_volumetric_flask_and_KMnO4_in_his_container.jpg/960px-Solution_of_CuSO4_in_a_volumetric_flask_and_KMnO4_in_his_container.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Solution_of_CuSO4_in_a_volumetric_flask_and_KMnO4_in_his_container.jpg",
+   "width": 960,
+   "height": 964,
+   "author": "Alessandro e Damiano",
+   "license": "CC BY 4.0"
+  },
+  "Balancing chemical equation - formation of water.png": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/5/53/Balancing_chemical_equation_-_formation_of_water.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Balancing_chemical_equation_-_formation_of_water.png",
+   "width": 960,
+   "height": 553,
+   "author": "Kvr.lohith",
+   "license": "CC BY-SA 4.0"
+  },
+  "Reaction Rate Increase with Increasing Temperature.png": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Reaction_Rate_Increase_with_Increasing_Temperature.png/960px-Reaction_Rate_Increase_with_Increasing_Temperature.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Reaction_Rate_Increase_with_Increasing_Temperature.png",
+   "width": 960,
+   "height": 965,
+   "author": "Brazosport College",
+   "license": "CC BY-SA 3.0"
+  },
+  "Litmus paper.JPG": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Litmus_paper.JPG/960px-Litmus_paper.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Litmus_paper.JPG",
+   "width": 960,
+   "height": 720,
+   "author": "Chemicalinterest",
+   "license": "Public domain"
+  },
+  "The result of blue litmus paper reaction with an acid.jpg": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/0/0d/The_result_of_blue_litmus_paper_reaction_with_an_acid.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:The_result_of_blue_litmus_paper_reaction_with_an_acid.jpg",
+   "width": 960,
+   "height": 1280,
+   "author": "Kanesskong",
+   "license": "CC BY-SA 4.0"
+  },
+  "Blue and red litmus paper.JPG": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Blue_and_red_litmus_paper.JPG/960px-Blue_and_red_litmus_paper.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Blue_and_red_litmus_paper.JPG",
+   "width": 960,
+   "height": 717,
+   "author": "Meganbeckett27",
+   "license": "CC BY-SA 3.0"
+  },
+  "Blue and Red litmus papers.jpg": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/5/54/Blue_and_Red_litmus_papers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Blue_and_Red_litmus_papers.jpg",
+   "width": 960,
+   "height": 1280,
+   "author": "Kanesskong",
+   "license": "CC BY-SA 4.0"
+  },
+  "Blue and Red litmus papers in acid solution.jpg": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Blue_and_Red_litmus_papers_in_acid_solution.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Blue_and_Red_litmus_papers_in_acid_solution.jpg",
+   "width": 960,
+   "height": 1280,
+   "author": "Kanesskong",
+   "license": "CC BY-SA 4.0"
+  },
+  "Shot of balsamic vinegar 2026.jpg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Shot_of_balsamic_vinegar_2026.jpg/960px-Shot_of_balsamic_vinegar_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Shot_of_balsamic_vinegar_2026.jpg",
+   "width": 960,
+   "height": 720,
+   "author": "Reconrabbit",
+   "license": "CC0"
+  },
+  "PH Scale.png": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/f/fc/PH_Scale.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:PH_Scale.png",
+   "width": 960,
+   "height": 288,
+   "author": "Christinelmiller",
+   "license": "CC BY-SA 4.0"
+  },
+  "141128 Phil Holliday - pH scale final.png": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/9/93/141128_Phil_Holliday_-_pH_scale_final.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:141128_Phil_Holliday_-_pH_scale_final.png",
+   "width": 960,
+   "height": 470,
+   "author": "The author of this website quoted above.",
+   "license": "CC BY-SA 4.0"
+  },
+  "Making of a pH scale.jpg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Making_of_a_pH_scale.jpg/960px-Making_of_a_pH_scale.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Making_of_a_pH_scale.jpg",
+   "width": 960,
+   "height": 720,
+   "author": "Alvy16",
+   "license": "CC BY 4.0"
+  },
+  "216 pH Scale-01.jpg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/216_pH_Scale-01.jpg/960px-216_pH_Scale-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:216_pH_Scale-01.jpg",
+   "width": 960,
+   "height": 1947,
+   "author": "OpenStax College",
+   "license": "CC BY 3.0"
+  },
+  "PH scale.jpg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/PH_scale.jpg/960px-PH_scale.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:PH_scale.jpg",
+   "width": 960,
+   "height": 352,
+   "author": "Brightyellowjeans",
+   "license": "CC BY-SA 4.0"
+  },
+  "PH scale 3.jpg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/PH_scale_3.jpg/960px-PH_scale_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:PH_scale_3.jpg",
+   "width": 960,
+   "height": 720,
+   "author": "Alvy16",
+   "license": "CC BY 4.0"
+  },
+  "PH Scale.svg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/PH_Scale.svg/960px-PH_Scale.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:PH_Scale.svg",
+   "width": 960,
+   "height": 1814,
+   "author": "Edward Stevens",
+   "license": "CC BY 3.0"
+  },
+  "PH Scale- Acidic vs. Basic (Alkaline).png": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/PH_Scale-_Acidic_vs._Basic_%28Alkaline%29.png/960px-PH_Scale-_Acidic_vs._Basic_%28Alkaline%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:PH_Scale-_Acidic_vs._Basic_(Alkaline).png",
+   "width": 960,
+   "height": 388,
+   "author": "Heinrich-Boll-Stiftung",
+   "license": "CC BY-SA 2.0"
+  },
+  "Static Electricity Attracting Water.jpg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Static_Electricity_Attracting_Water.jpg/960px-Static_Electricity_Attracting_Water.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Static_Electricity_Attracting_Water.jpg",
+   "width": 960,
+   "height": 611,
+   "author": "Joseph Blosser",
+   "license": "CC0"
+  },
+  "Static electricity.jpg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Static_electricity.jpg/960px-Static_electricity.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Static_electricity.jpg",
+   "width": 960,
+   "height": 1707,
+   "author": "H-abs",
+   "license": "CC BY-SA 3.0"
+  },
+  "Cyclic triboelectric series example.png": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Cyclic_triboelectric_series_example.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Cyclic_triboelectric_series_example.png",
+   "width": 960,
+   "height": 866,
+   "author": "Ldm1954",
+   "license": "CC BY-SA 4.0"
+  },
+  "Triboelectric-series EN.svg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Triboelectric-series_EN.svg/960px-Triboelectric-series_EN.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Triboelectric-series_EN.svg",
+   "width": 960,
+   "height": 739,
+   "author": "MikeRun",
+   "license": "CC BY-SA 4.0"
+  },
+  "Electric charge and electric current.svg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Electric_charge_and_electric_current.svg/960px-Electric_charge_and_electric_current.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Electric_charge_and_electric_current.svg",
+   "width": 960,
+   "height": 384,
+   "author": "User:lx0",
+   "license": "CC0"
+  },
+  "Electric-current-comparison.svg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Electric-current-comparison.svg/960px-Electric-current-comparison.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Electric-current-comparison.svg",
+   "width": 960,
+   "height": 735,
+   "author": "MikeRun",
+   "license": "CC BY-SA 4.0"
+  },
+  "Brockhaus-Efron Electric Current 2.jpg": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Brockhaus-Efron_Electric_Current_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Brockhaus-Efron_Electric_Current_2.jpg",
+   "width": 960,
+   "height": 866,
+   "author": "Брокгауз и Ефрон",
+   "license": "Public domain"
+  },
+  "Dry Cell Battery.jpg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Dry_Cell_Battery.jpg/960px-Dry_Cell_Battery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Dry_Cell_Battery.jpg",
+   "width": 960,
+   "height": 727,
+   "author": "Milton Wend",
+   "license": "Public domain"
+  },
+  "Dry cell (PSF).png": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Dry_cell_%28PSF%29.png/960px-Dry_cell_%28PSF%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Dry_cell_(PSF).png",
+   "width": 960,
+   "height": 1391,
+   "author": "Pearson Scott Foresman",
+   "license": "Public domain"
+  },
+  "Philips Dry cell 1.5 volt type R 6 HD Heavy Duty made in Belgium old AA battery (51886880831).jpg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Philips_Dry_cell_1.5_volt_type_R_6_HD_Heavy_Duty_made_in_Belgium_old_AA_battery_%2851886880831%29.jpg/960px-Philips_Dry_cell_1.5_volt_type_R_6_HD_Heavy_Duty_made_in_Belgium_old_AA_battery_%2851886880831%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Philips_Dry_cell_1.5_volt_type_R_6_HD_Heavy_Duty_made_in_Belgium_old_AA_battery_(51886880831).jpg",
+   "width": 960,
+   "height": 979,
+   "author": "Joost J. Bakker IJmuiden",
+   "license": "CC BY 2.0"
+  },
+  "1976 Swedish Tudor 4 5 V A 4 5 dry cell battery.jpg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/1976_Swedish_Tudor_4_5_V_A_4_5_dry_cell_battery.jpg/960px-1976_Swedish_Tudor_4_5_V_A_4_5_dry_cell_battery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:1976_Swedish_Tudor_4_5_V_A_4_5_dry_cell_battery.jpg",
+   "width": 960,
+   "height": 1246,
+   "author": "R. Henrik Nilsson",
+   "license": "CC BY 4.0"
+  },
+  "Dry-cell-Eveready-ca.1923--pila seca.Eveready-aprox.1923.png": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Dry-cell-Eveready-ca.1923--pila_seca.Eveready-aprox.1923.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Dry-cell-Eveready-ca.1923--pila_seca.Eveready-aprox.1923.png",
+   "width": 960,
+   "height": 2378,
+   "author": "Publisher: Bonnier Corporation",
+   "license": "Public domain"
+  },
+  "Simple circuit.png": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Simple_circuit.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Simple_circuit.png",
+   "width": 960,
+   "height": 796,
+   "author": "New Wave Concepts software",
+   "license": "CC BY-SA 2.5"
+  },
+  "Simple-circuit-with-amperemeter.svg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Simple-circuit-with-amperemeter.svg/960px-Simple-circuit-with-amperemeter.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Simple-circuit-with-amperemeter.svg",
+   "width": 960,
+   "height": 543,
+   "author": "MikeRun",
+   "license": "CC BY-SA 4.0"
+  },
+  "Simple-circuit-with-voltmeter.svg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Simple-circuit-with-voltmeter.svg/960px-Simple-circuit-with-voltmeter.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Simple-circuit-with-voltmeter.svg",
+   "width": 960,
+   "height": 543,
+   "author": "MikeRun",
+   "license": "CC BY-SA 4.0"
+  },
+  "Electrical circuit demonstration closeup.jpg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Electrical_circuit_demonstration_closeup.jpg/960px-Electrical_circuit_demonstration_closeup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Electrical_circuit_demonstration_closeup.jpg",
+   "width": 960,
+   "height": 1280,
+   "author": "Anselm Schüler",
+   "license": "CC BY-SA 4.0"
+  },
+  "Electrical circuit bord.jpg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Electrical_circuit_bord.jpg/960px-Electrical_circuit_bord.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Electrical_circuit_bord.jpg",
+   "width": 960,
+   "height": 702,
+   "author": "Dnyaneshwari Dalvi",
+   "license": "CC BY-SA 4.0"
+  },
+  "Electrical circuits.jpg": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Electrical_circuits.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Electrical_circuits.jpg",
+   "width": 960,
+   "height": 540,
+   "author": "Alexa Tasoula",
+   "license": "CC BY-SA 4.0"
+  },
+  "Magnetic field produced by an electric current in a solenoid.png": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/6/60/Magnetic_field_produced_by_an_electric_current_in_a_solenoid.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Magnetic_field_produced_by_an_electric_current_in_a_solenoid.png",
+   "width": 960,
+   "height": 830,
+   "author": "Ponor",
+   "license": "CC BY-SA 4.0"
+  },
+  "Lamp with lit incandescent light bulb and black background.jpg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Lamp_with_lit_incandescent_light_bulb_and_black_background.jpg/960px-Lamp_with_lit_incandescent_light_bulb_and_black_background.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Lamp_with_lit_incandescent_light_bulb_and_black_background.jpg",
+   "width": 960,
+   "height": 640,
+   "author": "Basile Morin",
+   "license": "CC BY-SA 4.0"
+  },
+  "An incandescent light bulb.jpg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/An_incandescent_light_bulb.jpg/960px-An_incandescent_light_bulb.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:An_incandescent_light_bulb.jpg",
+   "width": 960,
+   "height": 1248,
+   "author": "Young asparagus",
+   "license": "CC BY-SA 4.0"
+  },
+  "An incandescent light bulb with its numbered components..svg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/An_incandescent_light_bulb_with_its_numbered_components..svg/960px-An_incandescent_light_bulb_with_its_numbered_components..svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:An_incandescent_light_bulb_with_its_numbered_components..svg",
+   "width": 960,
+   "height": 720,
+   "author": "Mibi88a",
+   "license": "CC BY-SA 4.0"
+  },
+  "Incandescent light bulb.jpg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Incandescent_light_bulb.jpg/960px-Incandescent_light_bulb.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Incandescent_light_bulb.jpg",
+   "width": 960,
+   "height": 720,
+   "author": "Le hollandais volant",
+   "license": "CC BY 4.0"
+  },
+  "Small incandescent light bulb with standard screw (E27).jpg": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Small_incandescent_light_bulb_with_standard_screw_%28E27%29.jpg/960px-Small_incandescent_light_bulb_with_standard_screw_%28E27%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Small_incandescent_light_bulb_with_standard_screw_(E27).jpg",
+   "width": 960,
+   "height": 960,
+   "author": "Jakub \"Ježísheck\" Kolář",
+   "license": "CC BY 3.0"
+  },
+  "Incandescent light bulb-es.png": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Incandescent_light_bulb-es.png/960px-Incandescent_light_bulb-es.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Incandescent_light_bulb-es.png",
+   "width": 960,
+   "height": 887,
+   "author": "Created by Fastfission",
+   "license": "CC BY 4.0"
+  },
+  "Joseph Henry electromagnet closeup.jpg": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/0/02/Joseph_Henry_electromagnet_closeup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Joseph_Henry_electromagnet_closeup.jpg",
+   "width": 960,
+   "height": 1454,
+   "author": "Edward W. Byrn",
+   "license": "Public domain"
+  },
+  "1.5 v electromagnet.png": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/e/ea/1.5_v_electromagnet.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:1.5_v_electromagnet.png",
+   "width": 960,
+   "height": 419,
+   "author": "HuskyMamaArt",
+   "license": "CC BY-SA 4.0"
+  },
+  "Less coils electromagnet.png": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Less_coils_electromagnet.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Less_coils_electromagnet.png",
+   "width": 960,
+   "height": 416,
+   "author": "HuskyMamaArt",
+   "license": "CC BY-SA 4.0"
   }
  },
  "videos": {
@@ -11521,6 +12969,98 @@
   },
   "AA5yw_D793E": {
    "title": "Khoa học tự nhiên 9 Bài 51: Sự phát sinh và phát triển sự sống trên Trái Đất | Kết nối tri thức",
+   "channel": "VietJack Tiểu học & THCS"
+  },
+  "PkSr9QLZaKk": {
+   "title": "Soạn văn lớp 7 Dấu ấn Hồ Khanh - trang 45 | Bài 7 | Tập 2 | Kết nối tri thức (HAY NHẤT)",
+   "channel": "VietJack Tiểu học & THCS"
+  },
+  "R5bFgVFI5J4": {
+   "title": "Soạn văn lớp 7 Hãy cầm lấy và đọc - trang 61, 63 | Bài 8 | Tập 2 | Kết nối tri thức (HAY NHẤT)",
+   "channel": "VietJack Tiểu học & THCS"
+  },
+  "aggXoIvsTRs": {
+   "title": "Soạn văn lớp 7 Thuỷ tiên tháng Một - trang 78, 82 | Bài 9 | Tập 2 | Kết nối tri thức (DỄ HIỂU NHẤT)",
+   "channel": "VietJack Tiểu học & THCS"
+  },
+  "xW8WtpvhxTI": {
+   "title": "Soạn bài Bản tin về hoa anh đào | Ngữ văn 7 - Kết nối tri thức (DỄ HIỂU NHẤT)",
+   "channel": "VietJack Tiểu học & THCS"
+  },
+  "G0XbfRRATTA": {
+   "title": "Hịch tướng sĩ Ngữ văn 8 | Kết nối tri thức - Cô Trương San (HAY NHẤT)",
+   "channel": "VietJack Tiểu học & THCS"
+  },
+  "GQgaXqKgdD4": {
+   "title": "Lễ xướng danh khoa Đinh Dậu - Ngữ văn lớp 8 - Kết nối tri thức - Cô Trương San (DỄ HIỂU NHẤT)",
+   "channel": "VietJack Tiểu học & THCS"
+  },
+  "H45FS72KlEg": {
+   "title": "Lai Tân - Ngữ văn lớp 8 - Kết nối tri thức - Cô Trương San (DỄ HIỂU NHẤT)",
+   "channel": "VietJack Tiểu học & THCS"
+  },
+  "Shm27bMNmQo": {
+   "title": "Soạn bài Tập làm một bài thơ tự do - Trang 49 | Ngữ văn 8 Kết nối tri thức | Bài 7 (DỄ HIỂU NHẤT)",
+   "channel": "VietJack Tiểu học & THCS"
+  },
+  "SHXK-4Cxiyw": {
+   "title": "Ngày xưa | Ngữ văn 9 - Kết nối tri thức - Cô Trương San (HAY NHẤT)",
+   "channel": "VietJack Tiểu học & THCS"
+  },
+  "qi-iV99GKgI": {
+   "title": "Rô-mê-ô và Giu-li-ét | Ngữ văn 9 - Kết nối tri thức - Cô San (HAY NHẤT)",
+   "channel": "VietJack Tiểu học & THCS"
+  },
+  "FFBSkMGctes": {
+   "title": "Soạn bài Âm mưu và tình yêu | Ngữ văn 9 - Kết nối tri thức (DỄ HIỂU NHẤT)",
+   "channel": "VietJack Tiểu học & THCS"
+  },
+  "J7OkkW8zNUA": {
+   "title": "Giảng bài: Ôn tập học kì I | Bài giảng Ngữ văn 9 kết nối tri thức",
+   "channel": "Tech12h - Kênh học tập tốt nhất"
+  },
+  "XWmeGv3oUMA": {
+   "title": "Soạn bài Ôn tập học kì 1 | Ngữ văn 9 - Kết nối tri thức (DỄ HIỂU NHẤT)",
+   "channel": "VietJack Tiểu học & THCS"
+  },
+  "nZGEPdjXZlE": {
+   "title": "Giảng bài 7: Mưa xuân | Bài giảng Ngữ văn 9 kết nối tri thức",
+   "channel": "Tech12h - Kênh học tập tốt nhất"
+  },
+  "r_fvSuOaK_U": {
+   "title": "Mưa xuân | Ngữ văn 9 - Kết nối tri thức (HAY NHẤT)",
+   "channel": "VietJack Tiểu học & THCS"
+  },
+  "R3hdjQH0UPA": {
+   "title": "Một kiểu phát biểu luận đề độc đáo của Xuân Diệu ở bài thơ Vội Vàng | Ngữ văn 9 - Kết nối tri thức",
+   "channel": "VietJack Tiểu học & THCS"
+  },
+  "2J8AtN8FR7o": {
+   "title": "Giảng bài 7: Một kiểu phát biểu luận đề độc đáo của Xuân Diệu | Bài giảng Ngữ văn 9 kết nối tri thức",
+   "channel": "Tech12h - Kênh học tập tốt nhất"
+  },
+  "6PgQUxWQdpY": {
+   "title": "Soạn bài Tập làm một bài thơ tám chữ | Ngữ văn 9 - Kết nối tri thức - Trang 58, 59 (DỄ HIỂU NHẤT)",
+   "channel": "VietJack Tiểu học & THCS"
+  },
+  "PhBkZOVT-nY": {
+   "title": "Soạn bài Viết đoạn văn ghi lại cảm nghĩ về một bài thơ tám chữ | Ngữ văn 9 - Kết nối tri thức",
+   "channel": "VietJack Tiểu học & THCS"
+  },
+  "-p7laAY6pCo": {
+   "title": "Soạn bài Miền quê | Ngữ văn 9 - Kết nối tri thức - Trang 64 (DỄ HIỂU NHẤT)",
+   "channel": "VietJack Tiểu học & THCS"
+  },
+  "KjDGjrLo1h8": {
+   "title": "Giảng bài 8: Đấu tranh cho một thế giới hòa bình | Bài giảng Ngữ văn 9 kết nối tri thức",
+   "channel": "Tech12h - Kênh học tập tốt nhất"
+  },
+  "X9qlkY1rdkg": {
+   "title": "Đấu tranh cho một thế giới hòa bình | Ngữ văn 9 - Kết nối tri thức - Cô San (HAY NHẤT)",
+   "channel": "VietJack Tiểu học & THCS"
+  },
+  "xIJqVvhaQVI": {
+   "title": "Biến đổi khí hậu - Mối đe dọa sự tồn vong của hành tinh chúng ta | Ngữ văn 9 - Kết nối tri thức",
    "channel": "VietJack Tiểu học & THCS"
   }
  }

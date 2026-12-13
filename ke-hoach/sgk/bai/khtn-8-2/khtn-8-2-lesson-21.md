@@ -4,6 +4,14 @@ title: Dòng điện, nguồn điện
 nguon: gemini
 timanh: electrical current, battery and wire
 images:
+  - Electric charge and electric current.svg | Sơ đồ dòng điện với các hạt điện tích trong một dây dẫn.
+  - Electric-current-comparison.svg | Sơ đồ các hạt điện tích chuyển động theo những chiều khác nhau.
+  - Brockhaus-Efron Electric Current 2.jpg | Sơ đồ hai điện cực kẽm và đồng trong các dung dịch.
+  - Dry Cell Battery.jpg | Bản vẽ pin khô dạng trụ và hình cắt dọc của pin.
+  - Dry cell (PSF).png | Hình cắt pin khô có các bộ phận được đánh số.
+  - Philips Dry cell 1.5 volt type R 6 HD Heavy Duty made in Belgium old AA battery (51886880831).jpg | Hai pin khô dạng trụ nhỏ mang nhãn điện áp 1,5 V.
+  - 1976 Swedish Tudor 4 5 V A 4 5 dry cell battery.jpg | Nguồn pin khô hình hộp có hai cực nối phía trên.
+  - Dry-cell-Eveready-ca.1923--pila seca.Eveready-aprox.1923.png | Mẫu pin khô dạng trụ với nhãn thông tin trên thân.
 videos:
   - vO99dYr8Ul8 | Bài giảng cùng bài trên YouTube.
   - Y7NC8YFTRmg | Bài giảng trên kênh VietJack Tiểu học & THCS.

@@ -1,0 +1,71 @@
+---
+id: van-9-2-item-033
+title: Đấu tranh cho một thế giới hoà bình (trích, Ga-bri-en Gác-xi-a Mác-két)
+images:
+videos:
+  - KjDGjrLo1h8 | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
+  - X9qlkY1rdkg | Bài giảng trên kênh VietJack Tiểu học & THCS.
+sources:
+  - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-9-tap-hai.4714685580
+---
+## Mục tiêu
+
+- Tóm tắt lập luận bảo vệ hòa bình của Mác-két.
+- Phân tích tác dụng của cách so sánh và lời kêu gọi cuối văn bản.
+
+## Kiến thức cần nhớ
+
+Trong bài phát biểu năm 1986, Mác-két đặt ra một vấn đề liên quan đến mọi quốc gia. Nguy cơ chiến tranh hạt nhân đe dọa sự sống, vì vậy mỗi người cần góp tiếng nói bảo vệ hòa bình. Khi đọc, hãy đặt các con số trong bối cảnh cuộc chạy đua vũ trang thời bấy giờ.
+
+Trước hết, tác giả nêu mức độ nghiêm trọng của nguy cơ để người nghe thấy vấn đề ở ngay trước mắt. Tiếp theo, ông đặt những khoản chi phí khổng lồ bên cạnh nhu cầu về lương thực, chăm sóc sức khỏe và giáo dục. Cách đối chiếu giúp người đọc hình dung bao nhiêu cơ hội cải thiện đời sống đã bị bỏ lỡ.
+
+Tầm nhìn sau đó mở rộng từ đời sống con người đến lịch sử lâu dài của sự sống trên Trái Đất. Đặt thời gian rất dài để hình thành sự sống bên cạnh nguy cơ mất mát trong thời gian ngắn, tác giả làm nổi bật sự phi lí của chiến tranh.
+
+## Ví dụ
+
+**Vì sao cần nhắc đến trẻ em cần được học hành?** Một khoản tiền lớn có thể khó hình dung. Khi liên hệ với lớp học và cơ hội đến trường, người nghe hiểu rõ hơn con người có thể làm gì cho nhau nếu ưu tiên nguồn lực cho hòa bình. Lí lẽ nhờ vậy chạm tới cả nhận thức lẫn tình cảm.
+
+## Dễ nhầm
+
+- Đừng tách số liệu khỏi năm phát biểu.
+- Phân biệt lời cảnh báo về nguy cơ với lời khẳng định sự việc đã xảy ra.
+
+## Tóm tắt
+
+- Bảo vệ sự sống là mục tiêu.
+- So sánh làm rõ những cơ hội bị mất.
+- Lời kêu gọi hướng tới trách nhiệm chung.
+
+## Câu hỏi
+1. Vấn đề trung tâm của văn bản là gì?
+A. Thiết kế lớp học
+B. Bảo vệ hòa bình
+C. Lịch sử văn tự
+D. Khám phá đại dương
+Đáp án: B
+Giải thích: Các luận điểm đều hướng đến ngăn ngừa chiến tranh.
+
+2. Đối chiếu chi phí với nhu cầu giáo dục làm rõ gì?
+A. Cách tính điểm
+B. Lịch khai giảng
+C. Số môn học
+D. Cơ hội giúp đỡ con người bị bỏ lỡ
+Đáp án: D
+Giải thích: Nguồn lực ấy có thể cải thiện đời sống.
+
+3. Vì sao tác giả nhắc lịch sử sự sống?
+A. Để nhấn mạnh giá trị khó bù đắp
+B. Để giới thiệu du lịch
+C. Để phân loại đá
+D. Để kể tuổi thơ
+Đáp án: A
+Giải thích: Sự sống cần thời gian rất dài để phát triển.
+
+4. Nên hiểu các số liệu theo thời điểm nào?
+A. Hôm nay
+B. Tương lai
+C. Bối cảnh phát biểu năm 1986
+D. Mọi năm đều giống nhau
+Đáp án: C
+Giải thích: Dữ liệu phản ánh hoàn cảnh khi bài phát biểu ra đời.
+

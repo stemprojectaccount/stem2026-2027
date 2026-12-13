@@ -3,6 +3,7 @@ id: van-8-1-item-046
 title: Lễ xướng danh khoa Đinh Dậu (Trần Tế Xương)
 images:
 videos:
+  - GQgaXqKgdD4 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-8-tap-mot.4700073646
 ---

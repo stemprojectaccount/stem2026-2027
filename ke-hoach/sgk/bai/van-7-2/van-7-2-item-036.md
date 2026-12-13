@@ -3,6 +3,7 @@ id: van-7-2-item-036
 title: Hãy cầm lấy và đọc (Huỳnh Như Phương)
 images:
 videos:
+  - R5bFgVFI5J4 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-7-tap-hai.4700000210
 ---

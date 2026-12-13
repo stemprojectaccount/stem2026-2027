@@ -3,6 +3,13 @@ id: khtn-8-1-lesson-1
 title: Sử dụng một số hoá chất, thiết bị cơ bản trong phòng thí nghiệm
 nguon: gemini
 images:
+  - Schott Duran glassware.jpg | Cốc chia vạch và các dụng cụ thủy tinh trong suốt lồng vào nhau.
+  - Volumetric flask.svg | Hình vẽ bình định mức có cổ dài và thân bầu.
+  - Volumetric flask string.jpg | Bình định mức thủy tinh trong suốt có nút được buộc dây.
+  - Brand volumetric flask 100ml detail.jpg | Cận cảnh nhãn dung tích một trăm mililit trên thân bình.
+  - Sovirel volumetric flask, 20 ml.jpg | Bình định mức nhỏ có cổ hẹp, thân bầu và miệng mở.
+  - Volumetric flask hg.jpg | Bình thủy tinh định mức 500 mililit với cổ dài và hẹp.
+  - Lab glassware.jpg | Nhiều dụng cụ thủy tinh phòng thí nghiệm đựng chất lỏng có màu.
 videos:
 ---
 ## Mục tiêu

@@ -3,6 +3,7 @@ id: van-8-1-item-050
 title: Một số giọng điệu của tiếng cười trong thơ trào phúng (Trần Thị Hoa Lê)
 images:
 videos:
+  - 9_iNdVVsRk4 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-8-tap-mot.4700073646
 ---

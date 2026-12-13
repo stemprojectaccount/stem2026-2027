@@ -4,6 +4,10 @@ title: Hiện tượng nhiễm điện do cọ xát
 nguon: gemini
 timanh: glass rod rubbed with silk; plastic ruler rubbed with hair
 images:
+  - Static Electricity Attracting Water.jpg | Dòng nước nhỏ bị lệch về phía một thanh nhựa trắng.
+  - Static electricity.jpg | Quả bóng màu đen đặt gần mẩu vật liệu nhẹ trong suốt.
+  - Cyclic triboelectric series example.png | Sơ đồ các vật liệu kẽm, lụa, giấy, bông và thủy tinh.
+  - Triboelectric-series EN.svg | Dãy vật liệu có mũi tên chỉ xu hướng mang điện tích dương, âm.
 videos:
   - ylvKTdwz06w | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---

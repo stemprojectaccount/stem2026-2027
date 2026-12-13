@@ -4,6 +4,7 @@ title: Tốc độ phản ứng và chất xúc tác
 nguon: gemini
 timanh: chemistry laboratory, science experiment
 images:
+  - Reaction Rate Increase with Increasing Temperature.png | Đồ thị các điểm biểu diễn tốc độ phản ứng theo nhiệt độ.
 videos:
   - TU3cBB3146g | Bài giảng cùng bài trên YouTube.
   - lhEQPvh8REY | Bài giảng trên kênh VietJack Tiểu học & THCS.

@@ -3,6 +3,7 @@ id: van-7-2-item-051
 title: Bản tin về hoa anh đào (Nguyễn Vĩnh Nguyên)
 images:
 videos:
+  - xW8WtpvhxTI | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-7-tap-hai.4700000210
 ---

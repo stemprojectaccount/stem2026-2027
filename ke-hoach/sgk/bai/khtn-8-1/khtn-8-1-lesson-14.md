@@ -4,6 +4,16 @@ title: Thực hành xác định khối lượng riêng
 nguon: gemini
 timanh: measuring cylinder balance; student using scale
 images:
+  - Glass graduated cylinder-250ml 1.jpg | Ống đong thủy tinh 250 mililit có các vạch chia thể tích.
+  - Different types of graduated cylinder- 10ml, 25ml, 50ml and 100 ml graduated cylinder.jpg | Bốn ống đong trong suốt có kích thước và dung tích khác nhau.
+  - Ethyl acetate in a graduated cylinder.jpg | Cận cảnh mặt chất lỏng cạnh các vạch chia trên ống đong.
+  - Graduated Cylinder tall form 250ml.svg | Hình vẽ ống đong cao có đế và dải vạch chia.
+  - Graduated cylinder illustration.png | Hình minh họa mặt khum chất lỏng trong ống đong chia vạch.
+  - 100 ml graduated cylinder.jpg | Ống đong 100 mililit đứng thẳng trên mặt bàn.
+  - Different types of graduated cylinder.jpg | Các ống đong nhỏ và lớn đặt cạnh nhau để so sánh.
+  - 60ml volume measured by graduated cylinder.jpg | Dung dịch màu xanh trong ống đong có các vạch thể tích.
+  - Graduated cylinder 1000 ml.png | Ống đong dung tích lớn có đế rộng và chiều cao dài.
+  - Glass graduated cylinder 25ml.jpg | Ống đong thủy tinh 25 mililit với những vạch chia màu cam.
 videos:
   - B99_MGY-LB8 | Bài giảng cùng bài trên YouTube.
   - rifScmub_c0 | Bài giảng trên kênh VietJack Tiểu học & THCS.

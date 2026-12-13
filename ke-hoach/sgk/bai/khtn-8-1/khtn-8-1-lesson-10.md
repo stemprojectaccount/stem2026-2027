@@ -4,6 +4,13 @@ title: Oxide
 nguon: gemini
 timanh: chemical laboratory bottles; chemistry experiment test tubes
 images:
+  - Magnesium oxide sample.jpg | Mẫu bột magnesium oxide màu trắng đặt trên đĩa kính.
+  - Magnesium-oxide-3D-vdW.png | Mô hình mạng tinh thể magnesium oxide với các quả cầu đỏ xanh.
+  - Magnesium oxide.jpg | Một lượng nhỏ magnesium oxide dạng bột trắng trên mặt kính.
+  - Iron oxide-travertine dripstone (Ohio Caverns, western Ohio, USA) 4 (31010221661).jpg | Những nhũ đá sáng màu xen vùng khoáng vật có màu nâu đỏ.
+  - Iron oxide quarry Poland Wantuch.jpg | Mặt đất đỏ nâu tại khu vực có khoáng vật iron oxide.
+  - Iron oxide-stained quartz nodule (Indiana, USA) 2.jpg | Mẫu đá có những vùng màu vàng nâu và đỏ do oxide sắt.
+  - Iron oxide along a ditch, Tattykeel - geograph.org.uk - 8291692.jpg | Dải lắng đọng màu cam nâu chạy dọc mép rãnh nước.
 videos:
   - FH4cQSORKnw | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
   - bf5QF5YMBJ8 | Bài giảng trên kênh VietJack Tiểu học & THCS.

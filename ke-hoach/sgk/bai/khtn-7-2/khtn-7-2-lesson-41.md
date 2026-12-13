@@ -4,6 +4,10 @@ title: Một số yếu tố ảnh hưởng và điều hoà, điều khiển si
 nguon: gemini
 timanh: plant growth factors; greenhouse control
 images:
+  - Artificial pollination.svg | Sơ đồ thụ phấn nhân tạo với hoa được bọc và dụng cụ đưa phấn.
+  - Small greenhouse with grapevines escaping.jpg | Cây nho mọc bên trong và vươn ra khỏi nhà kính nhỏ.
+  - Стаклењак, Ботаничка башта Јевремовац (greenhouse Jevremovac Botanical Garden, Belgrade, Serbia).jpg | Nhà kính có mái và vách trong suốt tại vườn thực vật.
+  - DSC07773 Greenhouse 1, Flower Gardens Hirschstetten, 2025-07.jpg | Dãy nhà kính trồng cây có các tấm kính lớn và cửa.
 videos:
   - -TujF_E9MNs | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---

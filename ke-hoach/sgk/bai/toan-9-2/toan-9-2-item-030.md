@@ -4,6 +4,14 @@ title: Xác định tần số, tần số tương đối, vẽ các biểu đ�
 nguon: gemini
 timanh: excel frequency table; data chart computer
 images:
+  - AELECT candidate questions histogram.svg | Biểu đồ nhiều cột màu biểu diễn số lượng theo từng nhóm.
+  - R-US state areas-histogram.svg | Biểu đồ tần số diện tích các bang, chia theo khoảng giá trị.
+  - CricketBattingStrikeRateHistogram.png | Hai biểu đồ phân bố số liệu thể thao theo các khoảng tần số.
+  - AELECT candidate question ratio histogram.svg | Biểu đồ các cột có màu khác nhau theo từng nhóm dữ liệu.
+  - Excel graph in three series.png | Bảng số liệu và biểu đồ kết hợp cột với hai đường màu.
+  - Excel barChart 3D.png | Biểu đồ thanh ngang với nhiều màu và chú giải từng nhóm.
+  - Firefox-dnl-chart-excel-export1-2006-10-31.png | Hai biểu đồ cột màu cam trình bày những dãy số liệu.
+  - Excel chart.PNG | Bảng giá trị x, y cạnh biểu đồ được vẽ trong Excel.
 videos:
 ---
 ## Mục tiêu

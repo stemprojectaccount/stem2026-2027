@@ -1,75 +1,71 @@
 ---
 id: van-8-2-unit-9
 title: Hôm nay và ngày mai
-nguon: gemini
-timanh: climate change flood Mekong Delta; nature documentary planet earth
 images:
 videos:
+sources:
+  - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-8-tap-hai.4700085484
 ---
 ## Mục tiêu
-- Nhận biết đặc điểm của văn bản thông tin giải thích một hiện tượng tự nhiên và văn bản nghị luận về một vấn đề của đời sống.
-- Hiểu thông điệp bảo vệ môi trường, ứng phó với biến đổi khí hậu từ các văn bản trong bài.
-- Biết viết văn bản thuyết minh giải thích một hiện tượng tự nhiên và văn bản kiến nghị về một vấn đề đời sống.
-- Biết thảo luận về một vấn đề phù hợp lứa tuổi, tổ chức hợp lí nề nếp sinh hoạt của bản thân.
+
+- Phân biệt thông tin có thể kiểm chứng với nhận xét của người viết.
+- Liên hệ cách ứng xử với thiên nhiên hôm nay và những hệ quả về sau.
 
 ## Kiến thức cần nhớ
-Chủ đề bài 9 là "Hôm nay và ngày mai": nhìn vào những gì đang diễn ra hôm nay để nghĩ về tương lai của con người và Trái Đất.
 
-- Văn bản thông tin giải thích hiện tượng tự nhiên: nêu hiện tượng, nguyên nhân, diễn biến, tác động, giải pháp; dùng số liệu, hình ảnh, thuật ngữ.
-- Văn bản nghị luận về đời sống: nêu vấn đề, lí lẽ, bằng chứng, ý kiến của người viết.
-- Các văn bản trong bài: Miền châu thổ sông Cửu Long cần chuyển đổi từ sống chung sang chào đón lũ (Lê Anh Tuấn); Choáng ngợp và đau đớn những cảnh báo từ loạt phim "Hành tinh của chúng ta" (Lâm Lê); Diễn từ ứng khẩu của thủ lĩnh da đỏ Xi-át-tơn; "Dấu chân sinh thái" của mỗi người và thông điệp từ Trái Đất (Dương Xuân Thảo).
-- Thực hành tiếng Việt: biện pháp tu từ, từ ngữ toàn dân và từ ngữ địa phương, cách triển khai ý trong đoạn văn.
-- Viết: thuyết minh giải thích hiện tượng tự nhiên (bố cục ba phần); kiến nghị về một vấn đề đời sống (nêu thực trạng, nguyên nhân, đề xuất).
-- Nói và nghe: thảo luận nhóm, tôn trọng ý kiến khác, tổ chức nề nếp sinh hoạt hợp lí.
+Một mùa nước lên có thể khiến người dân lo lắng, nhưng cũng đem lại phù sa cho đồng ruộng. Để hiểu hiện tượng ấy, em cần biết nước lên ở đâu, vào thời điểm nào và ảnh hưởng tới những ai. Đó cũng là cách bắt đầu đọc các văn bản thông tin của chủ đề này.
+
+Trong bài viết về miền châu thổ sông Cửu Long, hãy tách những thông tin về tác động của lũ khỏi đề xuất ứng xử với lũ. Với văn bản giới thiệu loạt phim *Hành tinh của chúng ta*, hãy để ý điều người viết kể về hình ảnh trong phim và những cảm xúc nảy sinh khi xem.
+
+Khi đọc một ý kiến, em có thể hỏi người viết đã đưa ra bằng chứng nào và bằng chứng đó giải thích được bao nhiêu phần của nhận định. Một bức ảnh ghi lại cảnh ở một thời điểm, còn kết luận về thay đổi lâu dài thường cần nhiều lần quan sát.
+
+Khi viết, em sẽ luyện giải thích một hiện tượng tự nhiên hoặc trình bày kiến nghị để giải quyết một vấn đề gần gũi.
 
 ## Ví dụ
-**Ví dụ 1.** Viết đoạn mở đầu cho văn bản thuyết minh giải thích hiện tượng lũ ở đồng bằng sông Cửu Long.
-Bước 1. Nêu hiện tượng: hằng năm vào mùa mưa, nước từ thượng nguồn đổ về làm mực nước sông Cửu Long dâng cao.
-Bước 2. Nêu nguyên nhân: mưa lớn kéo dài, địa hình thấp, nước lũ theo sông Mê Công tràn về.
-Bước 3. Nêu tác động: lũ mang phù sa nhưng cũng gây ngập úng, ảnh hưởng sinh hoạt và sản xuất.
-Bước 4. Khái quát: con người cần học cách sống chung và chủ động thích ứng với lũ.
+
+**Phân biệt hai câu.** “Sân trường còn ba vũng nước sau trận mưa sáng nay” là thông tin có thể kiểm tra tại chỗ. “Theo em, trường nên kiểm tra các rãnh thoát nước” là một đề xuất. Muốn thuyết phục, cần tìm thêm nguyên nhân nước đọng.
 
 ## Dễ nhầm
-- Lẫn giữa văn bản thông tin và văn bản nghị luận: thông tin chủ yếu giải thích, cung cấp dữ kiện; nghị luận chủ yếu bàn luận, thuyết phục.
-- Nhầm "dấu chân sinh thái" với dấu chân đi lại thông thường; đây là chỉ số đo mức tiêu thụ tài nguyên của con người.
-- Tưởng lũ chỉ có hại; ở đồng bằng sông Cửu Long, lũ còn mang phù sa và nguồn lợi thủy sản.
-- Nhầm từ ngữ địa phương với từ ngữ toàn dân khi thực hành tiếng Việt.
+
+- Không suy ra mọi trận lũ đều có lợi.
+- Cảm xúc mạnh không thay thế được bằng chứng.
 
 ## Tóm tắt
-- Bài 9 bàn về mối quan hệ giữa hiện tại và tương lai qua các văn bản về môi trường, biến đổi khí hậu.
-- Cần nắm đặc điểm văn bản thông tin và văn bản nghị luận.
-- Biết viết thuyết minh giải thích hiện tượng tự nhiên và kiến nghị về đời sống.
-- Biết thảo luận, tổ chức nề nếp sinh hoạt của bản thân.
+
+- Xác định thông tin chính.
+- Nhận ra quan điểm riêng.
+- Cân nhắc hệ quả trước khi đề xuất.
 
 ## Câu hỏi
-1. Văn bản "Miền châu thổ sông Cửu Long cần chuyển đổi từ sống chung sang chào đón lũ" chủ yếu thuộc loại văn bản nào?
-A. Văn bản nghị luận về một vấn đề đời sống.
-B. Văn bản thông tin giải thích một hiện tượng tự nhiên.
-C. Văn bản tự sự kể lại một câu chuyện.
-D. Văn bản biểu cảm bộc lộ cảm xúc.
+1. Câu nào có thể kiểm tra trực tiếp bằng cách đếm?
+A. Sân đẹp nhất vùng.
+B. Sân có ba vũng nước.
+C. Sân thật buồn.
+D. Nên sửa sân.
 Đáp án: B
-Giải thích: Văn bản trình bày hiện tượng lũ, nguyên nhân và cách ứng phó nên thuộc văn bản thông tin giải thích hiện tượng tự nhiên.
+Giải thích: Số vũng nước có thể quan sát và đếm.
 
-2. Theo nội dung bài học, "dấu chân sinh thái" của mỗi người nói về điều gì?
-A. Quãng đường mà một người đi bộ mỗi ngày.
-B. Số lượng cây xanh trồng được trong một năm.
-C. Mức tiêu thụ tài nguyên và tác động của con người lên Trái Đất.
-D. Diện tích đất mà một gia đình đang sử dụng.
-Đáp án: C
-Giải thích: Dấu chân sinh thái là chỉ số đo mức tiêu thụ tài nguyên và tác động của con người đến môi trường.
-
-3. Khi viết văn bản kiến nghị về một vấn đề của đời sống, em cần nêu rõ điều gì?
-A. Chỉ cần kể lại cảm xúc của bản thân.
-B. Chỉ cần miêu tả quang cảnh nơi mình sống.
-C. Chỉ cần chép lại ý kiến của người khác.
-D. Thực trạng, nguyên nhân và đề xuất giải pháp.
+2. Từ nào trong ví dụ báo hiệu đề xuất?
+A. Ba
+B. Mưa
+C. Sáng
+D. Nên
 Đáp án: D
-Giải thích: Văn bản kiến nghị cần nêu thực trạng, nguyên nhân và đề xuất giải pháp cụ thể.
+Giải thích: Nên thể hiện điều người viết cho là cần làm.
 
-4. Trong diễn từ của thủ lĩnh da đỏ Xi-át-tơn, thông điệp chính mà người nói muốn gửi gắm là gì?
-A. Con người cần tôn trọng và bảo vệ thiên nhiên, đất đai.
-B. Con người nên khai thác tài nguyên tối đa.
-C. Đất đai chỉ có giá trị khi được bán đi.
-D. Thiên nhiên không liên quan đến đời sống con người.
+3. Muốn kiến nghị xử lí nước đọng, cần tìm gì?
+A. Nguyên nhân đọng nước
+B. Tên tác giả phim
+C. Số trang sách
+D. Vần thơ
 Đáp án: A
-Giải thích: Diễn từ nhấn mạnh sự gắn bó thiêng liêng giữa con người với đất đai, thiên nhiên và kêu gọi bảo vệ chúng.
+Giải thích: Biết nguyên nhân giúp đề xuất đúng biện pháp.
+
+4. Một ảnh chụp riêng lẻ cho biết rõ nhất điều gì?
+A. Mọi thay đổi tương lai
+B. Toàn bộ lịch sử
+C. Cảnh tại thời điểm chụp
+D. Ý kiến của mọi người
+Đáp án: C
+Giải thích: Ảnh ghi lại một khoảnh khắc cụ thể.
+

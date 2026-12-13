@@ -4,6 +4,9 @@ title: Cơ thể sinh vật là một thể thống nhất
 nguon: gemini
 timanh: living organism body. biological unity
 images:
+  - Photosynthesis en.svg | Sơ đồ cây xanh có rễ hút nước và lá nhận ánh sáng.
+  - Photosynthesis equation.svg | Phương trình quang hợp thể hiện nước, carbon dioxide, đường và oxygen.
+  - Carbon uptake and photosynthesis in a seagrass meadow.png | Sơ đồ cây cỏ biển với các mũi tên trao đổi chất.
 videos:
   - i1iRlttFZmY | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---

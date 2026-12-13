@@ -4,6 +4,16 @@ title: Đòn bẩy và ứng dụng
 nguon: gemini
 timanh: lever in daily life; simple machines physics
 images:
+  - Lever Principle 3D.svg | Đòn bẩy với điểm tựa, hai vật và hai cánh tay đòn.
+  - Railway switch lever on Grötö.jpg | Tay gạt chuyển đường ray đặt cạnh các thanh ray.
+  - Seesaw-aa.jpg | Ba bập bênh màu đỏ nằm trên các thanh đỡ tại sân chơi.
+  - Stand-up seesaw playground Achim.jpg | Bập bênh đứng có hai mặt sàn nối qua trụ giữa.
+  - Seesaw at Akutagawa Sakuratsutsumi Park.jpg | Bập bênh có hai chỗ ngồi nối với điểm tựa ở giữa.
+  - SeesawWithKids wb.png | Những trẻ em ngồi hai phía trên một bập bênh.
+  - Seesaw in Hurghada.jpg | Bập bênh dài với hai chỗ ngồi ở hai đầu.
+  - Seesaw with mean.svg | Sơ đồ thanh cân bằng với một điểm tựa và ba quả cầu.
+  - Wheelbarrow in Tanzania.JPG | Xe cút kít có một bánh xe và hai tay cầm.
+  - Girl pushing wheelbarrow - Little Bright Eyes (circa 1898).png | Hình vẽ một người đẩy xe cút kít bằng hai tay.
 videos:
   - 66tLq3LnwDk | Bài giảng cùng bài trên YouTube.
   - 00KUPQz0w8w | Bài giảng trên kênh VietJack Tiểu học & THCS.

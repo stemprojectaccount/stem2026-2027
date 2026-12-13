@@ -3,6 +3,7 @@ id: van-7-2-item-023
 title: Dấu ấn Hồ Khanh (Nhật Văn)
 images:
 videos:
+  - PkSr9QLZaKk | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-7-tap-hai.4700000210
 ---

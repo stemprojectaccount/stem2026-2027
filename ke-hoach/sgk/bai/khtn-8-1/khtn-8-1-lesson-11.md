@@ -4,6 +4,16 @@ title: Muối
 nguon: gemini
 timanh: salt crystals laboratory; chemistry experiment salt
 images:
+  - Dead Sea salt crystals.jpg | Những lớp tinh thể muối trắng bám trên đá cạnh Biển Chết.
+  - Salt Crystals.JPG | Các tinh thể muối trong suốt có mặt và cạnh rõ ràng.
+  - Salt crystals, Dead Sea..jpg | Cụm tinh thể muối lớn bám sát nhau trên bề mặt đá.
+  - Salt crystals on the hand.jpg | Những khối tinh thể muối trắng được đặt trong lòng bàn tay.
+  - Salt-crystals.jpg | Cận cảnh nhiều hạt tinh thể muối nhỏ màu trắng hồng.
+  - Table Salt Crystals.jpg | Hạt muối ăn dạng khối vuông nằm cạnh các vạch đo.
+  - Black Salt (crystals).jpg | Các mảnh tinh thể muối đen có màu nâu đỏ sẫm.
+  - Kitchen salt crystals.jpg | Hình phóng đại những tinh thể muối ăn có dạng khối.
+  - Kopalnia soli Wieliczka - salt crystals (2).JPG | Dải tinh thể muối màu trắng trưng bày trong tủ kính.
+  - Kopalnia soli Wieliczka - salt crystals (1).JPG | Khối muối kết tinh lớn với nhiều tinh thể nhỏ trên bề mặt.
 videos:
   - w6CkZ0Um7xg | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
   - VAdswGJ2iGk | Bài giảng trên kênh VietJack Tiểu học & THCS.

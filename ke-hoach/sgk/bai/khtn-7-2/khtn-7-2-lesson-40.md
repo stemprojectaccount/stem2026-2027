@@ -4,6 +4,10 @@ title: Sinh sản hữu tính ở sinh vật
 nguon: gemini
 timanh: flowering plant reproduction; animal mating in nature
 images:
+  - Apis florea worker 1.jpg | Ong đậu trên bông hoa màu tím với ống hoa dài.
+  - Pollinating bee covered with pollen.jpg | Một con ong nhỏ bò trên nhị của bông hoa màu vàng.
+  - Honeybee Covered in Pollen in a Cholla Flower.jpg | Ong bám giữa nhụy và nhị của bông hoa xương rồng đỏ.
+  - Pollination Diagram.svg | Sơ đồ hai bông hoa với mũi tên biểu diễn sự chuyển hạt phấn.
 videos:
   - dq6K8WdlBMk | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---

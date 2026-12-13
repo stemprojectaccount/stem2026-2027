@@ -4,6 +4,16 @@ title: Tác dụng của dòng điện
 nguon: gemini
 timanh: electric current effects; circuit working
 images:
+  - Magnetic field produced by an electric current in a solenoid.png | Mô hình các đường sức từ bao quanh cuộn dây có dòng điện.
+  - Lamp with lit incandescent light bulb and black background.jpg | Bóng đèn dây tóc sáng bên dưới chao đèn màu trắng.
+  - An incandescent light bulb.jpg | Bóng đèn phát ánh sáng vàng cam khi được treo trên tường.
+  - An incandescent light bulb with its numbered components..svg | Hình cắt cấu tạo bóng đèn dây tóc với các bộ phận đánh số.
+  - Incandescent light bulb.jpg | Dây tóc bóng đèn phát sáng màu vàng khi nhìn cận cảnh.
+  - Small incandescent light bulb with standard screw (E27).jpg | Bóng đèn thủy tinh trong suốt cho thấy dây tóc bên trong.
+  - Incandescent light bulb-es.png | Hình cấu tạo bóng đèn có dây tóc, vỏ và đui đèn.
+  - Joseph Henry electromagnet closeup.jpg | Nam châm điện cổ có cuộn dây quấn quanh phần lõi.
+  - 1.5 v electromagnet.png | Sơ đồ nam châm điện gồm lõi sắt, dây quấn và pin.
+  - Less coils electromagnet.png | Sơ đồ lõi sắt với ít vòng dây hơn nối với pin.
 videos:
   - gclp0Zc_xgA | Bài giảng cùng bài trên YouTube.
   - XMzC-pelU_Y | Bài giảng trên kênh VietJack Tiểu học & THCS.

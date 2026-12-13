@@ -1,62 +1,71 @@
 ---
 id: van-9-1-item-050
 title: Ngày xưa (Vũ Cao)
-nguon: gemini
-timanh: Vietnamese old village; poetry book and flower
 images:
 videos:
-  - AFvtfMC7VAU | Bài giảng cùng bài trên YouTube.
+  - AFvtfMC7VAU | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
+  - SHXK-4Cxiyw | Bài giảng trên kênh VietJack Tiểu học & THCS.
+sources:
+  - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-9-tap-mot.4700220434
 ---
 ## Mục tiêu
-- Hiểu được vẻ đẹp của tình yêu quê hương và tình cảm quân dân trong bài thơ Ngày xưa.
-- Phân tích được ý nghĩa của các chi tiết nghệ thuật trong việc thể hiện cảm xúc của tác giả.
+
+- Nhận ra ba thế hệ cùng hiện diện trong cảnh ru cháu.
+- Giải thích cách Vũ Cao gợi sức sống của Truyện Kiều trong gia đình.
 
 ## Kiến thức cần nhớ
-Khi em đọc một bài thơ viết về chiến tranh, những hình ảnh bình dị của làng quê thường gợi lên nỗi nhớ sâu sắc. Bài thơ Ngày xưa của nhà thơ Vũ Cao đưa em về một vùng quê nghèo trong kháng chiến chống Pháp, nơi có tình cảm gắn bó thiết động giữa người ra trận và người ở lại. Tác phẩm kết hợp nhuần nhuyễn giữa phương thức biểu đạt trữ tình và tự sự, qua đó kể lại câu chuyện về một buổi chia tay đầy lưu luyến bên mái tranh nghèo. Hình ảnh đôi bồ câu bay lượn, khóm tre làng hay tiếng vọng từ quá khứ đều góp phần làm nổi bật bức tranh quê hương thanh bình. Qua ngòi bút của nhà thơ, thiên nhiên hiện lên vừa gần gũi vừa đượm buồn trong buổi chiều biên giới. Tình người ấm áp chính là điểm tựa vững chắc để vượt qua mọi gian lao, thử thách của thời kỳ khói lửa.
+
+Bài thơ bắt đầu bằng một cảnh quen thuộc vào buổi chiều. Người mẹ của nhân vật xưng tôi giờ đã thành bà, đang ru cháu bằng những câu thơ trong *Truyện Kiều*. Người con đứng nghe và băn khoăn liệu một đứa trẻ còn nhỏ như vậy có thể hiểu được lời ru hay không.
+
+Người bà không dừng lại giảng giải. Bà ôm cháu và tiếp tục ru. Chính giấc ngủ yên của đứa trẻ đem đến một câu trả lời nhẹ nhàng. Trước khi hiểu hết nghĩa của lời thơ, em bé đã có thể cảm nhận nhịp điệu êm ái và tình thương qua giọng bà.
+
+Ở cuối bài, người mẹ mới nhắc đến nỗi thương dành cho nàng Kiều. Lúc này, người đọc nhận ra lời ru còn giúp người bà gửi gắm sự đồng cảm với một số phận trong văn học. Cùng một lời thơ, người cháu đón nhận bằng cảm giác, người bà đón nhận bằng trải nghiệm cuộc đời.
 
 ## Ví dụ
-**Ví dụ 1.** Em phân tích hình ảnh thiên nhiên trong khổ thơ đầu của bài thơ Ngày xưa.
-Bước 1. Xác định các từ ngữ chỉ không gian và thời gian làng quê.
-Bước 2. Nhận xét về nhịp thơ chậm rãi và giọng điệu tâm tình.
-Bước 3. Chỉ ra ý nghĩa của cảnh sắc đối với tâm trạng người đi và người ở lại.
+
+**Vì sao câu hỏi của người con cần thiết?** Nếu bỏ câu hỏi, cảnh bà ru cháu vẫn rất ấm áp. Nhưng nhờ có điều băn khoăn ấy, ta chú ý hơn đến sự khác nhau giữa hiểu nghĩa từng chữ và cảm được âm điệu. Bài thơ vì thế gợi một cách tiếp xúc tự nhiên với văn chương.
 
 ## Dễ nhầm
-- Nhầm lẫn giữa hoàn cảnh sáng tác trong kháng chiến chống Pháp với các giai đoạn kháng chiến khác.
-- Quên phân tích yếu tố tự sự được đan xen khéo léo trong mạch cảm xúc trữ tình của bài thơ.
+
+- Không nhầm người xưng tôi với em bé.
+- Vũ Cao viết bài thơ kể về lời ru, còn Nguyễn Du là tác giả Truyện Kiều.
 
 ## Tóm tắt
-- Bài thơ khắc họa vẻ đẹp của tình yêu quê hương đất nước qua những kỉ niệm tuổi thơ và tình cảm quân dân.
-- Nghệ thuật tiêu biểu là sự kết hợp giữa tự sự và trữ tình, ngôn ngữ giản dị, hình ảnh gần gũi.
+
+- Ba thế hệ gặp nhau trong lời ru.
+- Đứa trẻ cảm nhận nhạc điệu.
+- Người bà thương số phận Kiều.
 
 ## Câu hỏi
-1. Bài thơ Ngày xưa của nhà thơ Vũ Cao thuộc thể loại chính nào?
-A. Thơ tự do
-B. Thơ bảy chữ
-C. Thơ tám chữ
-D. Thơ lục bát
-Đáp án: A
-Giải thích: Bài thơ Ngày xưa được sáng tác theo thể thơ tự do, nhịp điệu linh hoạt phù hợp với việc kể chuyện kết hợp bộc lộ cảm xúc.
-
-2. Chi tiết nào sau đây không xuất hiện trong bức tranh làng quê ở phần đầu bài thơ?
-A. Khóm tre làng
-B. Con thuyền xuôi mái
-C. Mái tranh nghèo
-D. Đôi bồ câu bay
-Đáp án: B
-Giải thích: Trong bài thơ, không gian làng quê gắn liền với khóm tre, mái tranh và hình ảnh bình dị, không có chi tiết con thuyền xuôi mái ở phần mở đầu.
-
-3. Biện pháp tu từ nào được sử dụng nổi bật để gợi nhắc về những kỷ niệm tuổi thơ trong bài thơ?
-A. Nhân hóa
-B. Ẩn dụ
-C. So sánh
-D. Điệp ngữ
+1. Người ru cháu là ai đối với nhân vật tôi?
+A. Em gái
+B. Con gái
+C. Bạn
+D. Mẹ
 Đáp án: D
-Giải thích: Biện pháp điệp ngữ kết hợp cách xưng hô và gợi nhắc từ ngày xưa tạo điểm nhấn cho mạch cảm xúc hoài niệm.
+Giải thích: Người kể gọi bà của em bé là mẹ mình.
 
-4. Nội dung bao trùm của bài thơ Ngày xưa là gì?
-A. Ca ngợi chiến công hiển hách của quân đội trên chiến trường
-B. Thể hiện tình yêu quê hương và tình cảm quân dân sâu nặng
-C. Phản ánh nỗi buồn cô đơn của người chiến sĩ nơi biên giới
-D. Miêu tả sự đổi thay từng ngày của những vùng quê kháng chiến
+2. Người con thắc mắc về điều gì?
+A. Giờ ăn
+B. Khả năng hiểu lời thơ của cháu
+C. Tên làng
+D. Thời tiết
 Đáp án: B
-Giải thích: Tác phẩm tập trung thể hiện tình yêu quê hương, đất nước và tình cảm gắn bó sâu nặng giữa quân và dân trong khói lửa chiến tranh.
+Giải thích: Người con thấy đứa trẻ còn rất nhỏ.
+
+3. Bà làm gì ngay sau câu hỏi?
+A. Tiếp tục ru
+B. Đi ra ngoài
+C. Mở sách giảng
+D. Gọi người khác
+Đáp án: A
+Giải thích: Bà vẫn ôm cháu và ru.
+
+4. Lời bà cuối bài cho thấy tình cảm gì?
+A. Giận cháu
+B. Trách người con
+C. Thương nàng Kiều
+D. Sợ bóng tối
+Đáp án: C
+Giải thích: Bà bộc lộ sự đồng cảm với số phận nhân vật.
+

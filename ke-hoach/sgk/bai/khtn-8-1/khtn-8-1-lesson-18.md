@@ -4,6 +4,12 @@ title: Tác dụng làm quay của lực. Moment lực
 nguon: gemini
 timanh: opening door, wrench turning nut
 images:
+  - Monkey wrench Mexico 1900.jpg | Ba dụng cụ vặn có cán gỗ và đầu kẹp bằng kim loại.
+  - Gedore No. 7 combination wrenches 6–19 mm.jpg | Bộ cờ lê nhiều kích thước được xếp theo chiều dài cán.
+  - Pneumatic Torque Wrench.JPG | Người cầm dụng cụ siết có đầu nối đặt sát một chi tiết.
+  - Monkey wrench.jpg | Mỏ lết màu đỏ có cán dài và hàm kẹp điều chỉnh.
+  - Universal wrench.jpg | Đầu cờ lê đa năng có hàm kẹp răng cưa.
+  - Open-end wrench and Pin.jpg | Cờ lê hai đầu đặt cạnh bàn tay đang giữ chốt nhỏ.
 videos:
   - PWaTJGcAn0A | Bài giảng cùng bài trên YouTube.
   - KU23OSRBeT0 | Bài giảng trên kênh VietJack Tiểu học & THCS.

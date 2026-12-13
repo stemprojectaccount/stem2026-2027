@@ -4,6 +4,14 @@ title: Base. Thang pH
 nguon: gemini
 timanh: chemistry lab base scale; measuring pH liquid
 images:
+  - PH Scale.png | Thang pH từ 0 đến 14 với các vùng màu đỏ và xanh.
+  - 141128 Phil Holliday - pH scale final.png | Dải thang pH nhiều màu, chỉ vị trí trung tính tại số 7.
+  - Making of a pH scale.jpg | Dàn ống nghiệm chứa các dung dịch nhiều màu trong phòng thí nghiệm.
+  - 216 pH Scale-01.jpg | Thang pH dọc với hình minh họa một số chất thường gặp.
+  - PH scale.jpg | Trục số pH ghi vùng acid, trung tính và base.
+  - PH scale 3.jpg | Hai hàng ống nghiệm chứa dung dịch có màu đỏ đến xanh.
+  - PH Scale.svg | Thang màu pH kèm tên một số chất có pH khác nhau.
+  - PH Scale- Acidic vs. Basic (Alkaline).png | Hình minh họa thang pH và những mẫu chất từ acid đến kiềm.
 videos:
   - nocK741VsuE | Bài giảng cùng bài trên YouTube.
   - U5yQJozv-S4 | Bài giảng trên kênh VietJack Tiểu học & THCS.

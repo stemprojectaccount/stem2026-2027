@@ -4,6 +4,13 @@ title: Gene trội trong các thế hệ lai
 nguon: gemini
 timanh: science experiment classroom; dna model school
 images:
+  - Dominant-recessive inheritance - pea flowers F1 - F2.png | Sơ đồ lai hoa đỏ và hoa trắng qua các thế hệ bố mẹ và con.
+  - Punnett Square.svg | Bảng lai quả đậu vàng và xanh với bốn ô tổ hợp allele.
+  - Monohybrid Punnett Square (Aa x Aa).png | Bảng Punnett phép lai Aa với Aa cho ba kiểu gene.
+  - Punnett square mendel flowers-vi.svg | Bảng lai hoa đậu màu tím và trắng kèm chú thích tiếng Việt.
+  - Monohybrid Punnett Square (AA x Aa).png | Bốn ô thể hiện kết quả phép lai giữa kiểu gene AA và Aa.
+  - Punnett Square Test Cross.PNG | Hai bảng lai kiểm tra có các tổ hợp allele và hình quả đậu.
+  - Punnett square (PSF).png | Sơ đồ bảng lai bốn ô với hình hoa và kí hiệu allele.
 videos:
 ---
 ## Mục tiêu

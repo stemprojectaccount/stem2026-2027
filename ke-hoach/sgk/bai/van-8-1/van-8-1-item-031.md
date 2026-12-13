@@ -3,6 +3,7 @@ id: van-8-1-item-031
 title: Hịch tướng sĩ (Trần Quốc Tuấn)
 images:
 videos:
+  - G0XbfRRATTA | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-8-tap-mot.4700073646
 ---

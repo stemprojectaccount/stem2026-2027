@@ -4,6 +4,8 @@ title: Phản ứng hoá học
 nguon: gemini
 timanh: science experiment chemical reaction; beaker chemical bubbles
 images:
+  - Metathesis reaction Chemical equation.png | Phương trình tạo kết tủa bạc chloride từ hai chất ban đầu.
+  - Rust Bolt.JPG | Bề mặt bu lông kim loại gỉ nâu ở nhiều vị trí.
 videos:
   - wYgS37jBV8k | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---

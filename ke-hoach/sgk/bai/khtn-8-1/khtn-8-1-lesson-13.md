@@ -4,6 +4,10 @@ title: Khối lượng riêng
 nguon: gemini
 timanh: metal cube, measuring cylinder scale
 images:
+  - Density column.JPG | Các lớp chất lỏng đỏ, trong suốt và xanh nằm ở độ cao khác nhau.
+  - Another artsy density column.png | Nhiều lớp chất lỏng có màu khác nhau xếp trong cột đứng.
+  - Two hydrometer tests.jpg | Hai ống chứa huyền phù đất có các tỉ trọng kế bên trong.
+  - Hydrometer Scale.png | Hình tỉ trọng kế và thang chia nhiều khoảng màu bên cạnh.
 videos:
   - 4BQ7tf_-t9o | Bài giảng cùng bài trên YouTube.
   - qzmw1nAns-4 | Bài giảng trên kênh VietJack Tiểu học & THCS.

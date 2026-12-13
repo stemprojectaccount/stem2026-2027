@@ -4,6 +4,12 @@ title: Áp suất chất lỏng. Áp suất khí quyển
 nguon: gemini
 timanh: underwater submarine; atmospheric pressure mountain
 images:
+  - Motor, Pumpe, Manometer 1.jpg | Cụm máy bơm màu xanh có đồng hồ đo áp suất gắn trên thân.
+  - Manometer.jpg | Ba đồng hồ áp suất dạng mặt tròn gắn trên đường ống.
+  - Manometer.PNG | Sơ đồ áp kế ống chữ U với hai mực chất lỏng khác nhau.
+  - Manometer-a hg.jpg | Đồng hồ đo áp suất có kim chỉ trên mặt số tròn.
+  - Manometer hg.jpg | Hai đồng hồ áp suất nối với cụm van và đầu nối.
+  - Computers reading from the Manometer Board of the 16 Foot Wind Tunnel (ARC-1943-AAL-4962).jpg | Hai người đọc các ống đo áp suất trên một bảng lớn.
 videos:
   - s8Yi_SkNEyA | Bài giảng cùng bài trên YouTube.
   - fU2D2jAiZ5Y | Bài giảng trên kênh VietJack Tiểu học & THCS.

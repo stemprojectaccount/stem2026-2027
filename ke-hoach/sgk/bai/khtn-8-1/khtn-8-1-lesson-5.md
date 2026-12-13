@@ -4,6 +4,8 @@ title: Định luật bảo toàn khối lượng và phương trình hoá học
 nguon: gemini
 timanh: chemical balance scale; science laboratory beaker
 images:
+  - Balancing chemical equation - formation of water.png | Phương trình tạo nước với các mô hình phân tử và hai cân minh họa.
+  - Combustion reaction of methane.jpg | Mô hình phân tử và hệ số của phản ứng cháy methane.
 videos:
   - VDPKYEvHkgo | Bài giảng cùng bài trên YouTube.
 ---

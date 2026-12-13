@@ -4,6 +4,12 @@ title: Acid
 nguon: gemini
 timanh: chemical laboratory glass, science drop of liquid
 images:
+  - Litmus paper.JPG | Hai dải giấy quỳ có phần đổi màu từ xanh tím sang đỏ.
+  - The result of blue litmus paper reaction with an acid.jpg | Giấy quỳ đặt trong đĩa cạnh lọ dung dịch acid hydrochloric.
+  - Blue and red litmus paper.JPG | Các dải giấy quỳ xanh và đỏ được đặt cạnh nhau.
+  - Blue and Red litmus papers.jpg | Hai lọ giấy quỳ xanh đỏ và các dải giấy mẫu.
+  - Blue and Red litmus papers in acid solution.jpg | Hai dải giấy quỳ trong đĩa dung dịch có phần dưới màu đỏ.
+  - Shot of balsamic vinegar 2026.jpg | Một mẫu giấm balsamic màu nâu đậm đựng trong cốc thủy tinh.
 videos:
   - BJtMSVqqLvE | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
   - dyELRvaV0A8 | Bài giảng trên kênh VietJack Tiểu học & THCS.

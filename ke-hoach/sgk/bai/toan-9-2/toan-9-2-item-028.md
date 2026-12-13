@@ -4,6 +4,12 @@ title: Giải phương trình, hệ phương trình và vẽ đồ thị hàm s�
 nguon: gemini
 timanh: geogebra software graph; algebra calculator screen
 images:
+  - Two linear equation add method.PNG | Hai đường thẳng trên mặt phẳng tọa độ cắt nhau tại một điểm.
+  - Two linear equation sub method.PNG | Đồ thị hai phương trình bậc nhất giao nhau trên lưới tọa độ.
+  - Linear Equation Intercepts.PNG | Đường thẳng trên lưới tọa độ cắt cả hai trục.
+  - Geogebra Beispiel Bild.png | Màn hình GeoGebra hiển thị đồ thị parabol trên lưới tọa độ.
+  - GeoGebra 4.0.30 en español.JPG | Giao diện GeoGebra với vùng đại số và hai trục tọa độ.
+  - Geogebra 14 Intersect Two Objects.png | Menu công cụ giao điểm của hai đối tượng trong GeoGebra.
 videos:
 ---
 ## Mục tiêu

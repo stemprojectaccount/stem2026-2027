@@ -4,6 +4,15 @@ title: Sinh sản vô tính ở sinh vật
 nguon: gemini
 timanh: asexual reproduction plant; hydra budding
 images:
+  - Hydra Budding.svg | Chuỗi hình vẽ thủy tức mọc chồi bên thân, chồi lớn dần rồi tách ra.
+  - Hydra oligactis.jpg | Thủy tức bám vào giá thể, các tua dài xòe ra quanh cơ thể.
+  - Spider plant flowers and plantlet 2.jpg | Cụm hoa lan chi cùng cây con nhỏ hình thành trên thân dài.
+  - Plantlets on plantlets.jpg | Những cây con li ti mọc dọc theo mép lá cây mẹ.
+  - Spider plant with plantlets and flowers.jpg | Cây lan chi có các thân dài rủ xuống mang hoa và cây con.
+  - Sedum spectabile 'Autumn Joy'. Clone plantlets.jpg | Các chồi nhỏ mọc tại nhiều vị trí trên đoạn thân cây.
+  - Root plantlet on Streptocarpus 'Gloria'.JPG | Cây con nhỏ hình thành ở gần phần rễ trên mặt đất.
+  - Root plantlet of Streptocarpus 'Dales Polar Lava'.jpg | Một lá giâm phát triển các rễ nhỏ ở phần gốc.
+  - New plantlets.jpg | Nhiều cây non xanh mọc trong các lọ nuôi cây trong suốt.
 videos:
   - LBEmBtSc3oI | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---

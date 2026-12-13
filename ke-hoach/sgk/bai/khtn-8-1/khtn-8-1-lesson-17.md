@@ -4,6 +4,11 @@ title: Lực đẩy Archimedes
 nguon: gemini
 timanh: submerged block in water; spring balance measuring weight
 images:
+  - Buoyancy-archimedes-principle.svg | Hai sơ đồ vật trong nước với lực đẩy và trọng lực.
+  - Archimedes-principle.svg | Hai bình tràn và cân minh họa lượng nước bị vật chiếm chỗ.
+  - Archimedes principle.svg | Vật nổi một phần trên nước với mũi tên lực hướng trái chiều.
+  - Taking Hydrometer Reading.png | Sơ đồ đọc vị trí nổi của dụng cụ đo khối lượng riêng.
+  - Hydrometer.png | Tỉ trọng kế nổi thẳng đứng trong một cột chất lỏng.
 videos:
   - 0QNXF-313PE | Bài giảng cùng bài trên YouTube.
   - Du7yGXjgu_E | Bài giảng trên kênh VietJack Tiểu học & THCS.

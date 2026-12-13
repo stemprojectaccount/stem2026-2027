@@ -1,63 +1,71 @@
 ---
 id: van-8-2-item-067
 title: Kết nối cộng đồng người đọc
-nguon: gemini
-timanh: reading book club; teenagers discussing books
 images:
 videos:
+sources:
+  - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-8-tap-hai.4700085484
 ---
 ## Mục tiêu
-- Hiểu được ý nghĩa và cách thức tham gia vào các hoạt động kết nối cộng đồng người đọc sách.
-- Biết cách chia sẻ cảm nhận về sách và lắng nghe ý kiến của người khác một cách hiệu quả.
+
+- Viết bài thuyết minh giới thiệu một cuốn sách cho bạn đọc cùng tuổi.
+- Thử sáng tác từ một chi tiết gợi cảm hứng trong sách và phân biệt phần sáng tạo với nguyên tác.
 
 ## Kiến thức cần nhớ
-Em và các bạn cùng đọc một cuốn sách hay rồi thảo luận với nhau để hiểu thêm về tác phẩm. 
 
-- Khái niệm: Cộng đồng người đọc là tập hợp những người có chung sở thích đọc sách, cùng nhau chia sẻ, trao đổi về các tác phẩm đã đọc.
-- Lợi ích: Giúp em mở rộng vốn hiểu biết, rèn luyện kỹ năng giao tiếp và tìm thêm nhiều bạn mới có cùng đam mê.
-- Cách thức kết nối: Lập câu lạc bộ đọc sách, tham gia các diễn đàn trực tuyến hoặc tổ chức ngày hội đổi sách ở trường học.
+Sau khi đọc, em có thể kết nối với bạn đọc khác bằng cách giới thiệu cuốn sách hoặc viết một tác phẩm mới lấy cảm hứng từ điều đã đọc. Hai sản phẩm có mục đích khác nhau nên cần lựa chọn cách viết phù hợp.
+
+Với bài thuyết minh, hãy nghĩ đến người chưa biết cuốn sách. Mở đầu bằng tên sách, tác giả, thể loại và một lí do đáng đọc. Tiếp theo, tóm lược nội dung vừa đủ, giới thiệu nét riêng về cách tổ chức hoặc cách nhìn của tác giả. Dùng chi tiết tiêu biểu để giải thích nhận xét. Cuối bài, gợi ý đối tượng có thể thích sách và điều họ sẽ khám phá.
+
+Với bài sáng tác, em có thể chọn một nhân vật phụ, một cảnh hoặc một câu hỏi còn bỏ ngỏ để viết truyện hay thơ. Ghi rõ tác phẩm đã gợi cảm hứng và phần nào do mình tưởng tượng.
+
+Trước khi chia sẻ, nhờ một bạn đọc thử và nói xem bạn ấy nhớ nhất điều gì.
 
 ## Ví dụ
-**Ví dụ 1.** Em muốn chia sẻ cuốn sách vừa đọc với các bạn trong lớp thì làm thế nào?
-Bước 1. Chuẩn bị ý kiến ngắn gọn về tên sách, tác giả và cảm xúc nổi bật nhất của em.
-Bước 2. Chọn thời gian phù hợp trong giờ sinh hoạt lớp để trình bày và lắng nghe góp ý.
+
+**Hai cách khai thác một cảnh.** Với cảnh gặp gỡ trong *Mắt sói*, bài thuyết minh có thể giải thích cách ánh mắt kết nối hai số phận. Nếu sáng tác, em thử viết nhật kí tưởng tượng của một người đứng gần hàng rào hôm ấy. Cần giới thiệu rõ đây là trang nhật kí do em viết thêm.
 
 ## Dễ nhầm
-- Nhầm lẫn giữa việc chỉ đọc sách một mình và việc tham gia chia sẻ, thảo luận cùng cộng đồng người đọc.
+
+- Không tiết lộ mọi nút thắt khi muốn mời bạn đọc.
+- Tránh gán lời tự sáng tác cho tác giả sách.
 
 ## Tóm tắt
-- Kết nối cộng đồng người đọc giúp việc đọc sách trở nên thú vị và gắn kết hơn.
-- Cần tích cực tham gia các câu lạc bộ sách để nâng cao kỹ năng sống và tình yêu đọc sách.
+
+- Xác định người đọc.
+- Giới thiệu sách bằng chi tiết thật.
+- Ghi rõ phần sáng tạo thêm.
 
 ## Câu hỏi
-1. Hoạt động nào sau đây thể hiện rõ nhất việc kết nối cộng đồng người đọc?
-A. Tự đọc sách một mình trong phòng kín vào buổi tối muộn
-B. Cùng các bạn trong câu lạc bộ thảo luận về một cuốn tiểu thuyết
-C. Cất sách ngay ngắn lên giá sau khi đã đọc xong trang cuối cùng
-D. Mang sách ra cửa hàng để nhờ nhân viên bọc lại bằng bìa kiếng
-Đáp án: B
-Giải thích: Thảo luận cùng các bạn trong câu lạc bộ là hành động trực tiếp kết nối với cộng đồng những người cùng đọc sách.
-
-2. Lợi ích lớn nhất khi em tham gia vào một cộng đồng yêu sách là gì?
-A. Được tặng miễn phí thật nhiều sách quý hiếm
-B. Không phải làm bài tập về nhà môn Ngữ văn nữa
-C. Có cơ hội chia sẻ cảm nhận và học hỏi từ người khác
-D. Được nhà trường cộng điểm ưu tiên vào các kỳ thi
+1. Ai cần được tính đến khi chọn chi tiết giới thiệu?
+A. Chỉ người in
+B. Chỉ người bán
+C. Bạn đọc dự kiến
+D. Chỉ tác giả
 Đáp án: C
-Giải thích: Tham gia cộng đồng giúp em giao lưu, chia sẻ cảm xúc và mở rộng góc nhìn từ ý kiến của những người đọc khác.
+Giải thích: Người đọc quyết định lượng thông tin cần cung cấp.
 
-3. Khi tham gia buổi sinh hoạt của câu lạc bộ đọc sách, em nên làm gì?
-A. Ngồi im lặng và từ chối mọi câu hỏi của người khác
-B. Lắng nghe tôn trọng ý kiến và chia sẻ cảm nhận của mình
-C. Cố gắng tranh cãi để ý kiến của mình luôn là đúng nhất
-D. Đọc một cuốn sách khác không liên quan đến chủ đề
-Đáp án: D
-Giải thích: Trong câu lạc bộ sách, việc lắng nghe tôn trọng và chia sẻ cởi mở là cách giao tiếp văn minh, hiệu quả.
-
-4. Hình thức nào giúp kết nối những người yêu sách ở các vùng miền khác nhau dễ dàng nhất?
-A. Gửi thư tay qua đường bưu điện mất nhiều ngày
-B. Tham gia các nhóm và diễn đàn sách trên internet
-C. Trực tiếp đi bộ đến từng nhà để hỏi thăm bạn đọc
-D. Dùng loa phóng thanh phát thanh vào mỗi buổi sáng
+2. Điều gì tăng sức thuyết phục cho lời nhận xét?
+A. Chi tiết tiêu biểu
+B. Nhiều dấu chấm than
+C. Khen liên tục
+D. Tăng cỡ chữ
 Đáp án: A
-Giải thích: Internet và các diễn đàn trực tuyến giúp kết nối những người yêu sách ở mọi nơi một cách nhanh chóng và thuận tiện.
+Giải thích: Chi tiết cho thấy nhận xét dựa vào đâu.
+
+3. Trang nhật kí trong ví dụ là gì?
+A. Lời tác giả gốc
+B. Bản dịch
+C. Tư liệu lịch sử
+D. Sáng tác mới
+Đáp án: D
+Giải thích: Người viết tưởng tượng thêm một góc nhìn.
+
+4. Nhờ bạn đọc thử giúp ích gì?
+A. Thay tên tác giả
+B. Kiểm tra điều người đọc tiếp nhận
+C. Bỏ mọi ví dụ
+D. Chép lại sách
+Đáp án: B
+Giải thích: Phản hồi cho biết thông tin nào đã được hiểu rõ.
+

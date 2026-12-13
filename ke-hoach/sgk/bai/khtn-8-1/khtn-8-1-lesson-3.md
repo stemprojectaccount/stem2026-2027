@@ -4,6 +4,9 @@ title: Mol và tỉ khối chất khí
 nguon: gemini
 timanh: mole chemistry concept; gas density comparison
 images:
+  - Water molecule (1).svg | Mô hình một phân tử nước gồm oxygen và hai hydrogen.
+  - H2O Molecules as Water Vapor.png | Nhiều mô hình phân tử nước phân bố rời nhau trong không gian.
+  - Common Molecules.jpg | Ba mô hình phân tử ammonia, carbon dioxide và nước đặt cạnh nhau.
 videos:
   - m41EdplHe3k | Bài giảng cùng bài trên YouTube.
   - I0xsYeSvYss | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

@@ -1,68 +1,70 @@
 ---
 id: van-9-1-item-060
 title: Rô-mê-ô và Giu-li-ét (trích, Uy-li-am Sếch-xpia)
-nguon: gemini
-timanh: Romeo and Juliet theater; sad dramatic mask
 images:
 videos:
-  - NaLnS897bTI | Bài giảng cùng bài trên YouTube.
+  - NaLnS897bTI | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
+  - qi-iV99GKgI | Bài giảng trên kênh VietJack Tiểu học & THCS.
+sources:
+  - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-9-tap-mot.4700220434
 ---
 ## Mục tiêu
-- Hiểu được nội dung và nghệ thuật của đoạn trích Rô-mê-ô và Giu-li-ét.
-- Năng lực phân tích nhân vật kịch trong hoàn cảnh đối diện với nỗi đau.
+
+- Nhận ra xung đột giữa tình yêu và mối thù dòng họ trong đoạn trích.
+- Phân tích sự chuyển đổi giữa độc thoại và đối thoại trên sân khấu.
 
 ## Kiến thức cần nhớ
-Khi em đọc một đoạn trích kịch như Rô-mê-ô và Giu-li-ét của tác giả Uy-li-am Sếch-xpia, em sẽ thấy sự đối lập giữa tình yêu cao đẹp và hận thù dòng họ. Đoạn trích tiêu biểu cho thể loại kịch thơ năm hồi nổi tiếng thế giới.
 
-- Tác giả: Uy-li-am Sếch-xpia là nhà viết kịch vĩ đại người Anh thời Phục hưng.
-- Thể loại: Bi kịch, kết hợp giữa thơ ca và kịch tính căng thẳng.
-- Đề tài: Tình yêu trong sáng bị cản trở bởi mâu thuẫn gia tộc và định kiến xã hội.
-- Xung đột: Giữa khát vọng hạnh phúc cá nhân và lễ giáo phong kiến khắc nghiệt.
-- Nghệ thuật: Xây dựng nhân vật qua hành động, ngôn ngữ đối thoại và độc thoại nội tâm.
+Cảnh kịch diễn ra vào ban đêm trong khu vườn nhà Ca-piu-lét. Rô-mê-ô nhìn thấy Giu-li-ét xuất hiện trên cao. Chàng có thể nghe lời nàng nói, trong khi ban đầu nàng chưa biết có người đang lắng nghe. Cách bố trí ấy tạo nên sự chênh lệch thú vị giữa điều khán giả biết và điều nhân vật biết.
+
+Lúc đầu, Rô-mê-ô mượn hình ảnh ánh sáng và những vì sao để ngợi ca Giu-li-ét. Về phần mình, Giu-li-ét băn khoăn vì người nàng yêu lại mang họ của gia đình có mối thù với nhà mình. Nàng nhận ra tên gọi không quyết định phẩm chất của con người.
+
+Khi Rô-mê-ô lên tiếng, những lời tự bộc bạch chuyển thành đối thoại. Giu-li-ét lo chàng bị phát hiện trong vườn. Rô-mê-ô lại muốn khẳng định sức mạnh của tình yêu. Cách nói khác nhau cho thấy cả hai đều quan tâm sâu sắc đến người kia.
 
 ## Ví dụ
-**Ví dụ 1.** Phân tích tâm trạng của nhân vật Rô-mê-ô khi đứng dưới ban công nhà Giu-li-ét.
-Bước 1. Xác định hoàn cảnh: Ban đêm tĩnh lặng, nơi nguy hiểm vì thù hận dòng họ.
-Bước 2. Phân tích lời thoại: Ngôn ngữ trang trọng, giàu hình ảnh so sánh ví Giu-li-ét như ánh mặt trời.
-Bước 3. Rút ra ý nghĩa: Thể hiện tình yêu chân thành, vượt lên trên nỗi sợ hãi cái chết.
+
+**Vì sao câu hỏi về đường vào khu vườn có nhiều ý nghĩa?** Giu-li-ét biết tường cao và hiểu nguy cơ từ những người trong nhà. Nàng hỏi vì bất ngờ, đồng thời muốn biết người mình yêu có an toàn không. Qua lời hỏi, khán giả nhận ra nỗi lo của nhân vật.
 
 ## Dễ nhầm
-- Nhầm lẫn giữa thể loại bi kịch và hài kịch khi phân tích kết thúc tác phẩm.
-- Quên không chú ý đến chỉ dẫn sân khấu của tác giả trong văn bản kịch.
+
+- Đừng coi hai người trẻ là hai bên thù ghét nhau. Trở ngại đến từ quan hệ giữa hai gia đình.
 
 ## Tóm tắt
-- Đoạn trích thể hiện tình yêu mãnh liệt và sự đồng điệu tâm hồn giữa Rô-mê-ô và Giu-li-ét.
-- Tác phẩm là bài ca ngợi tình người, khát vọng tự do yêu đương và phản đối hận thù vô lý.
+
+- Không gian vườn đêm tạo tình huống.
+- Độc thoại hé lộ tâm tư.
+- Đối thoại làm rõ tình cảm và trở ngại.
 
 ## Câu hỏi
-1. Tác giả Uy-li-am Sếch-xpia là nhà văn nổi tiếng của quốc gia nào?
-A. Nước Anh.
-B. Nước Pháp.
-C. Nước Ý.
-D. Nước Đức.
-Đáp án: A
-Giải thích: Uy-li-am Sếch-xpia là nhà viết kịch và nhà thơ vĩ đại người Anh thời kỳ Phục hưng.
-
-2. Đoạn trích Rô-mê-ô và Giu-li-ét thuộc thể loại văn học nào?
-A. Truyện ngắn trào phúng.
-B. Thơ lãng mạn trữ tình.
-C. Bi kịch năm hồi.
-D. Truyện thơ dân gian.
-Đáp án: C
-Giải thích: Tác phẩm Rô-mê-ô và Giu-li-ét là một vở bi kịch nổi tiếng thế giới của Sếch-xpia.
-
-3. Xung đột chính trong đoạn trích là gì giữa các yếu tố nào?
-A. Giữa tình yêu chân thành và hận thù gia tộc.
-B. Giữa người giàu và người nghèo trong xã hội.
-C. Giữa tri thức khoa học và sự mê tín dị đoan.
-D. Giữa lòng dũng cảm và sự hèn nhát cá nhân.
-Đáp án: A
-Giải thích: Xung đột bao trùm là tình yêu mãnh liệt của đôi trẻ đối lập với mối thù truyền kiếp giữa hai dòng họ.
-
-4. Biện pháp nghệ thuật nào nổi bật trong lời thoại của nhân vật kịch?
-A. Nói quá và chơi chữ.
-B. Ẩn dụ và so sánh.
-C. Liệt kê và nhân hóa.
-D. Tương phản và điệp từ.
+1. Cảnh kịch diễn ra ở đâu?
+A. Ngoài chợ
+B. Vườn nhà Ca-piu-lét
+C. Trên tàu
+D. Trong lớp
 Đáp án: B
-Giải thích: Tác giả sử dụng nhiều hình ảnh ẩn dụ và so sánh tinh tế để bộc lộ vẻ đẹp của người mình yêu.
+Giải thích: Chỉ dẫn sân khấu xác định khu vườn.
+
+2. Ban đầu Giu-li-ét chưa biết điều gì?
+A. Tên mình
+B. Nhà mình ở đâu
+C. Rô-mê-ô đang nghe
+D. Trời đã tối
+Đáp án: C
+Giải thích: Nàng tưởng mình đang nói một mình.
+
+3. Trở ngại chính là gì?
+A. Mối thù dòng họ
+B. Khoảng cách giữa hai nước
+C. Khác ngôn ngữ
+D. Không nhớ tên nhau
+Đáp án: A
+Giải thích: Hai người thuộc hai gia đình thù địch.
+
+4. Hình ảnh ánh sáng trong lời Rô-mê-ô chủ yếu thể hiện gì?
+A. Sự khó chịu
+B. Thái độ chế giễu
+C. Nỗi buồn ngủ
+D. Sự ngưỡng mộ
+Đáp án: D
+Giải thích: Chàng dùng hình ảnh rực rỡ để ngợi ca Giu-li-ét.
+

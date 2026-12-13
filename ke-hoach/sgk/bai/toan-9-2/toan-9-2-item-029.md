@@ -4,6 +4,16 @@ title: Vẽ hình đơn giản với phần mềm GeoGebra
 nguon: gemini
 timanh: Geogebra geometry. computer screen
 images:
+  - GeoGebra Screenshot (6.0.528.0).png | Giao diện GeoGebra có tam giác, đường tròn và các đường thẳng.
+  - GeogebraScreenshot.png | Hai hình tam giác với các điểm, cạnh và đường phụ trên vùng vẽ.
+  - GeoGebra-6.png | Tứ giác được tô màu nhạt cùng các đỉnh trên mặt phẳng tọa độ.
+  - Geogebra.png | Đường tròn, tam giác và những đoạn thẳng được dựng trên GeoGebra.
+  - Geogebra 12 Circle with Center and Radius.png | Danh sách công cụ đường tròn, trong đó mục tâm và bán kính được chọn.
+  - Geogebra 6 Construction a parallel line.png | Công cụ dựng đường song song và hai đường song song trên vùng vẽ.
+  - Geogebra 9 Segment with Given Length from Point.png | Hộp nhập độ dài đoạn thẳng từ điểm đã chọn trên GeoGebra.
+  - Geogebra 3 segment between Two points.png | Menu công cụ có mục vẽ đoạn thẳng qua hai điểm.
+  - Geogebra 11 perpendicular line through point A.png | Đoạn thẳng nằm ngang và đường vuông góc đi qua đầu mút.
+  - Geogebra 19 Area of the angle.png | Tam giác trong GeoGebra hiển thị số đo các góc và cạnh.
 videos:
 ---
 ## Mục tiêu

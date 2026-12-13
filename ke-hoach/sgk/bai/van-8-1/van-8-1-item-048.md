@@ -3,6 +3,7 @@ id: van-8-1-item-048
 title: Lai Tân (Hồ Chí Minh)
 images:
 videos:
+  - H45FS72KlEg | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-8-tap-mot.4700073646
 ---

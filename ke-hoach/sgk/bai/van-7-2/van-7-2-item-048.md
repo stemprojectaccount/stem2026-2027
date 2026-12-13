@@ -3,6 +3,7 @@ id: van-7-2-item-048
 title: Thuỷ tiên tháng Một (Thô-mát L. Phrít-man)
 images:
 videos:
+  - aggXoIvsTRs | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-7-tap-hai.4700000210
 ---

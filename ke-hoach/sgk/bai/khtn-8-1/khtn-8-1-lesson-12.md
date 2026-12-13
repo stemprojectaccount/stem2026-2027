@@ -4,6 +4,16 @@ title: Phân bón hoá học
 nguon: gemini
 timanh: chemical fertilizer in farm; bags of plant fertilizer
 images:
+  - Fertilizer application, Colmworth - geograph.org.uk - 1285534.jpg | Máy kéo cùng thiết bị rải phân đang đi trên đồng cây xanh.
+  - Fertilizer production by nutrient type, World, 1961 to 2022.png | Biểu đồ diện tích xếp chồng về sản lượng phân bón theo nhóm dinh dưỡng.
+  - Applying Liquid Fertilizer - geograph.org.uk - 138076.jpg | Máy nông nghiệp đang làm việc tại cánh đồng trồng cây.
+  - Man applying fertilizer.jpg | Người đang chăm sóc và bón phân quanh gốc một cây lớn.
+  - Farm fertilizer.jpg | Máy rải phân di chuyển giữa các hàng cây trên cánh đồng.
+  - A Dusting of Fertilizer near Mayall's Coppice - geograph.org.uk - 156926.jpg | Máy nông nghiệp trên đồng cỏ xanh với đồi phía sau.
+  - Spraying fertilizer - geograph.org.uk - 4696236.jpg | Thiết bị nông nghiệp kéo dài trên mặt ruộng rộng.
+  - NPK 19-19-19 Fertilizer (4).jpg | Mẫu phân bón NPK dạng hạt nhỏ màu hồng trong đĩa.
+  - NPK 19-19-19 Fertilizer in 1 KG Commercial Packing (2).jpg | Bao phân bón NPK có ghi tỉ lệ các thành phần dinh dưỡng.
+  - NPK 19-19-19 Fertilizer in 1 KG Commercial Packing (4).jpg | Mặt sau bao phân bón có các dòng thông tin thành phần.
 videos:
   - SUJ6JLimJPM | Bài giảng cùng bài trên YouTube.
   - 09NpgiY96Vo | Bài giảng trên kênh VietJack Tiểu học & THCS.

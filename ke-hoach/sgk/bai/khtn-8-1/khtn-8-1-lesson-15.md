@@ -4,6 +4,16 @@ title: Áp suất trên một bề mặt
 nguon: gemini
 timanh: pressure on surface; footwear on snow
 images:
+  - Leavenworth NFH snowshoe tour.png | Nhóm người di chuyển qua lớp tuyết dày trong chuyến đi bộ.
+  - Getting ready to snowshoe at Kenai Refuge (51011084815).jpg | Người đeo ba lô mang giày đi tuyết cạnh biển chỉ đường.
+  - Grey Owl mending a snowshoe inside cabin, Lake Ajawaan, Saskatchewan.jpg | Một người sửa khung giày đi tuyết có diện tích tiếp xúc rộng.
+  - Inflatable-snowshoes-smallfoot.jpg | Giày đi tuyết có khung bơm hơi rộng bao quanh bàn chân.
+  - Atlas snowshoes.jpg | Đôi giày đi tuyết màu đen và vàng đặt cạnh nhau.
+  - Snowshoes of the Nlaka’pamux (Thompson tribe), British Columbia.png | Bản vẽ ba kiểu khung giày đi tuyết có diện tích rộng.
+  - MSR snowshoes.jpg | Đôi giày đi tuyết màu đỏ với bản đế dài.
+  - Snowshoes & legs (53452044929).jpg | Hai chân người mang giày đế rộng đứng trên mặt tuyết.
+  - A pair of snowshoes in the snow (51080358327).jpg | Đôi giày đi tuyết dựng đứng, cho thấy khung đế mở rộng.
+  - Snowshoeing at Kenai Refuge (51011090375).jpg | Người mang giày đế rộng đứng trên lớp tuyết trắng.
 videos:
   - 2qiUlS36Q2c | Bài giảng cùng bài trên YouTube.
   - k9v9uj4raFk | Bài giảng trên kênh VietJack Tiểu học & THCS.

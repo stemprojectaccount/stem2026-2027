@@ -3,6 +3,8 @@ id: van-7-2-item-042
 title: Trình bày ý kiến về một vấn đề đời sống
 images:
 videos:
+  - fEkrPKXa1J8 | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
+  - P9xohZROxzs | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-7-tap-hai.4700000210
 ---

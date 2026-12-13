@@ -4,6 +4,12 @@ title: Mạch điện đơn giản
 nguon: gemini
 timanh: simple electric circuit; science class school
 images:
+  - Simple circuit.png | Sơ đồ mạch điện đơn giản có nguồn, công tắc và bóng đèn.
+  - Simple-circuit-with-amperemeter.svg | Sơ đồ mạch có pin, công tắc, bóng đèn và ampe kế.
+  - Simple-circuit-with-voltmeter.svg | Sơ đồ mạch điện với vôn kế nối vào hai đầu bóng đèn.
+  - Electrical circuit demonstration closeup.jpg | Các dây nối màu đỏ và xanh cắm vào bảng thí nghiệm điện.
+  - Electrical circuit bord.jpg | Bảng mô hình nhiều mạch điện có bóng đèn và công tắc.
+  - Electrical circuits.jpg | Bảng cắm linh kiện điện tử với các dây nối và đèn báo.
 videos:
   - fBcW2K6Tc2w | Bài giảng cùng bài trên YouTube.
   - PLlQgzguePE | Bài giảng trên kênh VietJack Tiểu học & THCS.

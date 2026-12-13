@@ -1,60 +1,77 @@
 ---
 id: van-8-2-item-023
 title: Tập làm một bài thơ tự do
-nguon: gemini
-timanh: writing free verse poetry; teenager writing poem
 images:
 videos:
+  - Shm27bMNmQo | Bài giảng trên kênh VietJack Tiểu học & THCS.
+sources:
+  - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-8-tap-hai.4700085484
 ---
 ## Mục tiêu
-- Nắm được đặc điểm và quy tắc sáng tác một bài thơ tự do ngắn gọn.
-- Biết cách tự làm một bài thơ tự do thể hiện cảm xúc của bản thân.
+
+- Chọn một hình ảnh có khả năng gợi cảm xúc để viết thơ tự do.
+- Biết thử và sửa cách ngắt dòng, tạo nhịp, lựa chọn từ ngữ.
 
 ## Kiến thức cần nhớ
-Khi em muốn chia sẻ một cảm xúc chân thật về cuộc sống quanh mình bằng thơ, em có thể chọn cách viết thơ tự do. Em hãy nhớ thơ tự do không bị gò bó bởi số tiếng trong mỗi dòng hay quy tắc về vần điệu như thơ xưa. Dòng thơ có thể dài ngắn khác nhau tùy theo nhịp đập của cảm xúc trong lòng em. Vần trong thơ tự do có thể có hoặc không, gieo vần linh hoạt ở cuối dòng hoặc giữa dòng. Quan trọng nhất là bài thơ phải có nhạc điệu tự nhiên tạo nên từ nhịp ngắt câu, từ cách ngắt dòng và sự hòa âm của từ ngữ. Em hãy quan sát kỹ sự vật, chọn những chi tiết gợi cảm và dùng từ ngữ giàu hình ảnh để viết nên những dòng thơ chân thành.
+
+Thơ tự do cho phép người viết linh hoạt về số tiếng mỗi dòng, số dòng mỗi khổ và cách gieo vần. Sự linh hoạt ấy giúp em tìm nhịp phù hợp với điều đang cảm thấy. Một dòng ngắn có thể tạo khoảng lặng, còn một dòng dài có thể diễn tả dòng suy nghĩ nối tiếp.
+
+Trước khi viết, nhớ lại một khoảnh khắc cụ thể. Nếu muốn viết về nỗi nhớ lớp học trong kì nghỉ, em có thể bắt đầu bằng tiếng quạt, ô cửa hoặc một vệt phấn sót lại. Chọn một hình ảnh khiến em muốn dừng lại lâu nhất.
+
+Khi viết bản đầu, thử sắp xếp hình ảnh theo hướng nhìn hoặc theo sự thay đổi cảm xúc. Đọc thành tiếng, đánh dấu nơi giọng mình tự nhiên chậm lại. Em có thể xuống dòng ở đó hoặc thử một cách ngắt khác để tạo bất ngờ.
 
 ## Ví dụ
-**Ví dụ 1.** Em muốn làm một bài thơ tự do ngắn về buổi sáng mùa hè.
-Bước 1. Xác định cảm xúc chủ đạo là sự tươi vui và trong trẻo của buổi sớm.
-Bước 2. Ghi lại hình ảnh tiêu biểu như ánh nắng vàng, giọt sương mai và tiếng chim hót.
-Bước 3. Sắp xếp các dòng thơ theo nhịp điệu tự nhiên, không cần đếm số chữ.
+
+**Khổ thơ tự viết.**
+
+Sân trường nghỉ hè  
+Chiếc xích đu còn đung đưa  
+Gió ngồi vào chỗ bạn  
+Một mình.
+
+Dòng cuối chỉ có hai tiếng. Tách riêng hai tiếng ấy làm nhịp đọc chậm lại, gợi khoảng trống khi bạn bè vắng mặt. Việc để gió ngồi vào chỗ bạn khiến cái vắng trở nên dễ hình dung.
 
 ## Dễ nhầm
-- Nhầm lẫn thơ tự do với văn xuôi vì nghĩ rằng thơ tự do không cần có nhịp điệu và hình ảnh đặc sắc.
+
+- Đừng bẻ dòng ngẫu nhiên chỉ để câu văn trông giống thơ.
+- Không ép vần bằng một từ làm sai cảm xúc ban đầu.
 
 ## Tóm tắt
-- Thơ tự do không giới hạn số chữ và không bắt buộc quy tắc gieo vần.
-- Bài thơ cần có nhạc điệu tự nhiên, hình ảnh sinh động và cảm xúc chân thật.
+
+- Chọn khoảnh khắc.
+- Dùng hình ảnh gợi cảm.
+- Đọc thành tiếng để sửa nhịp.
 
 ## Câu hỏi
-1. Đặc điểm nào sau đây là quan trọng nhất của một bài thơ tự do?
-A. Phải có đúng bảy chữ trong mỗi dòng thơ và ngắt nhịp đều đặn.
-B. Không bị gò bó về số chữ và linh hoạt trong cách gieo vần điệu.
-C. Phải tuân theo niêm luật khắt khe giống như thơ cổ phong xưa.
-D. Bắt buộc phải có vần chân ở cuối tất cả các dòng trong bài thơ.
-Đáp án: B
-Giải thích: Thơ tự do không bị giới hạn bởi số tiếng trong dòng và linh hoạt về vần điệu.
-
-2. Khi bắt đầu sáng tác một bài thơ tự do, em cần làm gì trước tiên?
-A. Học thuộc lòng các quy tắc gieo vần khó của thơ đường luật.
-B. Xác định cảm xúc chính và quan sát hình ảnh trong đời sống.
-C. Đếm chính xác số lượng từ ngữ có trong từng dòng thơ sắp viết.
-D. Sửa lại tất cả các dấu câu cho thật giống với văn bản truyện.
+1. Điểm nào có thể thay đổi trong thơ tự do?
+A. Số tiếng mỗi dòng
+B. Tên tác giả sau mỗi dòng
+C. Nghĩa mọi từ theo ý thích
+D. Bảng chữ cái
 Đáp án: A
-Giải thích: (Dùng cho câu 2)
+Giải thích: Thơ tự do không buộc mọi dòng có cùng số tiếng.
 
-3. Nhạc điệu trong bài thơ tự do chủ yếu được tạo nên từ yếu tố nào?
-A. Số lượng từ ngữ hoàn toàn bằng nhau ở tất cả các dòng thơ.
-B. Quy luật bằng trắc vô cùng nghiêm ngặt của văn học trung đại.
-C. Nhịp ngắt câu, cách ngắt dòng và sự hòa âm của các từ ngữ.
-D. Việc lặp lại một từ khóa ở đầu mỗi dòng thơ xuyên suốt bài.
+2. Hình ảnh nào được nhân hóa trong khổ mẫu?
+A. Sân
+B. Kì nghỉ
+C. Gió
+D. Dòng thơ
 Đáp án: C
-Giải thích: (Dùng cho câu 3)
+Giải thích: Gió được hình dung đang ngồi như người.
 
-4. Phát biểu nào sau đây chưa chính xác khi nói về thơ tự do?
-A. Thơ tự do vẫn cần có hình ảnh sinh động và cảm xúc chân thật.
-B. Thơ tự do có thể không cần gieo vần nhưng vẫn đảm bảo tính thơ.
-C. Thơ tự do cho phép người viết tự do sáng tạo độ dài ngắn dòng thơ.
-D. Thơ tự do chính là đoạn văn xuôi được ngắt thành nhiều dòng nhỏ.
+3. Tách “Một mình” thành dòng riêng gợi điều gì?
+A. Không khí đông đúc
+B. Khoảng lặng vắng bạn
+C. Cuộc đua
+D. Tiếng reo hò
+Đáp án: B
+Giải thích: Dòng ngắn khiến người đọc dừng lại ở cảm giác cô đơn.
+
+4. Muốn kiểm tra nhịp nên làm gì?
+A. Chỉ đếm khổ
+B. Bỏ hết dấu câu
+C. Thêm nhiều từ khó
+D. Đọc thành tiếng
 Đáp án: D
-Giải thích: (Dùng cho câu 4)
+Giải thích: Lắng nghe chính mình đọc giúp phát hiện chỗ ngắt chưa tự nhiên.
+
