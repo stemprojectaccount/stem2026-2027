@@ -2,7 +2,7 @@
 
 Đây là chỗ hai AI **không thống nhất**, chưa chắc bài sai. Người soạn giải lại, sai thì sửa file .md, đúng thì để nguyên. Thầy cô bộ môn là người quyết định cuối.
 
-Đã kiểm tra 706 bài, 52 bài có chỗ cần xem.
+Đã kiểm tra 821 bài, 78 bài có chỗ cần xem.
 
 ## toan-6-1-lesson-6 – Toán 6 – Bài 6 Luỹ thừa với số mũ tự nhiên
 - Nội dung: Ví dụ 2 sai: ban đầu có 3 viên, sau mỗi lượt gấp 3 lần. Sau lượt 1: 3·3=9; sau lượt 2: 9·3=27; sau lượt 3: 27·3=81 = 3^4. Bài giảng ghi 'Sau lượt 1 có 3·3=9 viên. Bước 2: Sau lượt 2 có 27 viên. Bước 3: Sau lượt 3 có 3^4=81 viên' — số liệu đúng nhưng lập luận 'Sau lượt 3 có 3^4' là sai vì ban đầu đã có 3 viên (3^1), sau 3 lượt là 3^4 đúng; tuy nhiên câu 'Sau lượt 1 có 3·3=9' đúng. Không có lỗi số liệu rõ ràng. Tuy nhiên, câu 'Sau lượt 3 có 3^4=81' là đúng. Vậy không có lỗi.
@@ -244,3 +244,136 @@ Bước 4: Xét phương án C (Nhận biết thể thơ lục bát và chủ đ
 
 ## van-7-1-unit-5 – Ngữ văn 7 – Bài 5 Màu sắc trăm miền
 - Câu 4: đáp án đang là **D**, AI thứ hai chọn **B**. Xét các phương án: A chỉ phù hợp với một lĩnh vực kỹ thuật nông nghiệp hẹp; C không phải mục đích chính của học tập chủ đề; D quá thiên về kiến thức sinh học chuyên sâu; B phù hợp nhất với mục đích giáo dục tổng quát: bồi dưỡng tình yêu thiên nhiên, con người và lòng tự hào về quê hương, đất nước. Vì vậy chọn B.
+
+## van-7-1-item-051 – Ngữ văn 7 –  Bài thơ “Đường núi” của Nguyễn Đình Thi (Vũ Quần Phương)
+- Câu 4: đáp án đang là **A**, AI thứ hai chọn **B**. Phân tích từng phương án đối với văn bản 'Đường núi' (Nguyễn Khuyến) trong chương trình Ngữ văn THCS: Phương án A sai vì mục đích học văn bản không phải để dạy làm thơ tự do. Phương án B đúng vì văn bản miêu tả cảnh thiên nhiên vùng núi, qua đó bồi dưỡng tình yêu thiên nhiên, quê hương và rèn luyện năng lực cảm thụ văn học cho học sinh. Phương án C sai vì đây là văn bản nghệ thuật (thơ/văn miêu tả
+
+## van-7-1-item-058 – Ngữ văn 7 –  Chiều biên giới (Lò Ngân Sủn)
+- Câu 4: đáp án đang là **D**, AI thứ hai chọn **B**. Phân tích bài thơ 'Chiều biên giới' của tác giả Lò Văn Cẩm: Bài thơ ca ngợi vẻ đẹp thiên nhiên buổi chiều ở vùng biên cương của Tổ quốc, đồng thời thể hiện tình yêu quê hương đất nước, niềm tự hào về mảnh đất biên giới thiêng liêng. Xét từng phương án: Phương án A không đúng vì bài thơ không diễn tả nỗi buồn xa quê. Phương án B chính xác vì thể hiện niềm tự hào và tình yêu thiết tha với Tổ quốc. P
+
+## van-7-2-item-036 – Ngữ văn 7 –  Hãy cầm lấy và đọc (Huỳnh Như Phương)
+- Câu 2: đáp án đang là **A**, AI thứ hai chọn **B**. Phân tích từng phương án dựa trên kiến thức ngữ văn THCS về vai trò và ý nghĩa của việc đọc sách: - Phương án A sai vì đọc sách chủ yếu mang lại giá trị tinh thần và tri thức, không đảm bảo mang lại tài sản vật chất. - Phương án B đúng vì đọc sách giúp bồi dưỡng cảm xúc, tâm hồn, mở rộng hiểu biết về thế giới và phát triển khả năng tư duy, đây là những giá trị cốt lõi mà việc đọc sách mang lại. - 
+- Câu 4: đáp án đang là **D**, AI thứ hai chọn **A**. Phân tích từng phương án dựa trên nội dung giáo dục phổ thông về phương pháp đọc sách:
+- Phương án A: Khuyên thế hệ trẻ cần đọc sách kiên nhẫn, chọn lọc và sâu sắc. Đây là thông điệp đúng đắn và chuẩn mực thường được gửi gắm trong các văn bản bàn về văn hóa đọc.
+- Phương án B: Khuyên dành toàn bộ thời gian chỉ để đọc sách giáo khoa là quá cực đoan, hạn chế sự phát triển toàn diện.
+- Phương án C: C
+
+## van-7-2-item-042 – Ngữ văn 7 –  Trình bày ý kiến về một vấn đề đời sống
+- Câu 2: đáp án đang là **A**, AI thứ hai chọn **B**. Bước 1: Phân tích câu hỏi yêu cầu tìm điều KHÔNG PHẢI là yêu cầu khi trình bày ý kiến trước tập thể. 
+Bước 2: Xét phương án A (Nói to rõ ràng và kết hợp cử chỉ phù hợp): Đây là một kỹ năng giao tiếp tốt, giúp thu hút người nghe khi trình bày trước tập thể. (Loại)
+Bước 3: Xét phương án B (Nhìn thẳng vào giấy đọc từ đầu đến cuối): Việc cắm mặt đọc từ đầu đến cuối giấy mà không giao tiếp bằng ánh mắt
+- Câu 3: đáp án đang là **C**, AI thứ hai chọn **B**. Phân tích cấu trúc của một bài nói trình bày ý kiến (hoặc bài thuyết trình, nghị luận):
+- Phương án A: Gửi lời chào và giới thiệu tên của người nói thuộc phần Mở đầu.
+- Phương án B: Đưa ra lý lẽ và bằng chứng để chứng minh thuộc phần Thân bài, nhằm làm rõ ý kiến và thuyết phục người nghe.
+- Phương án C: Kể lại một câu chuyện dài không liên quan là nội dung không phù hợp và lạc đề.
+- Phương án D: C
+- Câu 4: đáp án đang là **D**, AI thứ hai chọn **C**. Bước 1: Xét phương án A: 'Cắt ngang lời ngay lập tức để phản bác lại' - Đây là thái độ thiếu tôn trọng trong giao tiếp và thảo luận, loại.
+Bước 2: Xét phương án B: 'Tỏ ra khó chịu và không muốn nghe nữa' - Đây là thái độ tiêu cực, không cầu thị khi gặp ý kiến trái chiều, loại.
+Bước 3: Xét phương án C: 'Tôn trọng lắng nghe và trao đổi ôn hòa' - Đây là thái độ đúng đắn, văn minh và lịch sự khi tham 
+
+## van-7-2-item-048 – Ngữ văn 7 –  Thuỷ tiên tháng Một (Thô-mát L. Phrít-man)
+- Câu 4: đáp án đang là **C**, AI thứ hai chọn **A**. Văn bản 'Thủy tiên tháng Một' (trích trong 'Yêu những điều không hoàn hảo' của đại đức Haemin) thuộc thể loại tản văn/kỹ năng sống, có nội dung chia sẻ những chiêm nghiệm về cuộc sống, bộc lộ trực tiếp cảm xúc, suy nghĩ của tác giả (biểu cảm), đồng thời kể lại những câu chuyện nhỏ, kỷ niệm (tự sự) và khắc họa hình ảnh sự vật, con người (miêu tả). Xét các phương án: A đúng vì có sự kết hợp giữa biể
+
+## van-7-2-item-049 – Ngữ văn 7 –  Thực hành tiếng Việt
+- Câu 3: đáp án đang là **D**, AI thứ hai chọn **C**. Bước 1: Xét phương án A 'Thiên nhiên' - gồm các yếu tố gốc Hán (Thiên: trời, nhiên: như thế), là từ Hán Việt.
+Bước 2: Xét phương án B 'Môi trường' - gồm các yếu tố gốc Hán (Môi: bao quanh, trường: nơi chốn), là từ Hán Việt.
+Bước 3: Xét phương án C 'Cây cỏ' - gồm hai tiếng thuần Việt (cây và cỏ), không phải từ Hán Việt.
+Bước 4: Xét phương án D 'Sinh thái' - gồm các yếu tố gốc Hán (Sinh: sống, thái:
+
+## van-7-2-item-051 – Ngữ văn 7 –  Bản tin về hoa anh đào (Nguyễn Vĩnh Nguyên)
+- Câu 3: đáp án đang là **A**, AI thứ hai chọn **B**. Phân tích đặc điểm của văn bản bản tin trong chương trình Ngữ văn THCS:
+- Phương án A: 'Dài dòng, nhiều hình ảnh ẩn dụ phức tạp' - Sai, bản tin đòi hỏi sự cô đọng, súc tích.
+- Phương án B: 'Ngắn gọn, rõ ràng, trung thực và chính xác' - Đúng, đây là các tiêu chí cốt lõi của ngôn ngữ báo chí, bản tin.
+- Phương án C: 'Sử dụng rất nhiều tiếng lóng của tuổi teen' - Sai, ngôn ngữ bản tin là ngôn ngữ chu
+
+## van-8-1-item-031 – Ngữ văn 8 –  Hịch tướng sĩ (Trần Quốc Tuấn)
+- Câu 4: đáp án đang là **D**, AI thứ hai chọn **B**. Phân tích văn bản 'Hịch tướng sĩ' của Trần Quốc Tuấn:
+- Phương án A: Tự sự kết hợp miêu tả chi tiết phong cảnh. Không chính xác vì đây là văn bản nghị luận chính trị, không nặng về tự sự hay miêu tả phong cảnh.
+- Phương án B: Lập luận sắc bén kết hợp cảm xúc dạt dào. Chính xác, văn bản tiêu biểu cho nghệ thuật nghị luận với hệ thống lập luận chặt chẽ, logic, sắc bén kết hợp với lòng yêu nước nồng 
+
+## van-8-1-item-034 – Ngữ văn 8 –  Thực hành tiếng Việt
+- Câu 3: đáp án đang là **D**, AI thứ hai chọn **X**. Phương án A ('mất'), C ('không còn sống nữa') và D ('qua đời') đều là cách nói giảm nói tránh về cài chết (hay gặp). Tuy nhiên, câu hỏi này thường chỉ có một đáp án duy nhất hoếc đây là một câu hỏi lỗi do có nhiều hơn một phương án đúng (A, C, D đều dùng nói giảm nói tránh). Xét kự cương SGK Ngữ văn THCS, các từ 'mất', 'qua đời' là cách dùng phổ biến nhất. Theo các đề thi chuẩn, các phương án khôn
+
+## van-8-1-item-048 – Ngữ văn 8 –  Lai Tân (Hồ Chí Minh)
+- Câu 3: đáp án đang là **A**, AI thứ hai chọn **C**. Phân tích bài thơ 'Lai Tân' của Hồ Chí Minh: Phương án A không đúng vì bài thơ không dùng phóng đại quy mô kết hợp so sánh trực tiếp. Phương án B không đúng vì đây là thơ trào phúng hiện thực, không phải ẩn dụ tượng trưng lãng mạn. Phương án C đúng vì nghệ thuật trào phúng thâm trầm qua giọng điệu mỉa mai, châm biếm là đặc sắc nghệ thuật nổi bật nhất của bài thơ để vạch trần bộ mặt thật của nhà la
+
+## van-8-1-item-057 – Ngữ văn 8 –  Vịnh cây vông (Nguyễn Công Trứ)
+- Câu 4: đáp án đang là **A**, AI thứ hai chọn **B**. - Xét phương án A: Tiếng cười trào phúng không có chức năng ca ngợi vẻ đẹp thiên nhiên.
+- Xét phương án B: Tiếng cười trào phúng trong thơ ca thường mang ý nghĩa châm biếm, phê phán các thói hư tật xấu trong xã hội và qua đó thức tỉnh con người hoàn thiện bản thân.
+- Xét phương án C: Tiếng cười trào phúng mang ý nghĩa sâu sắc chứ không chỉ đơn thuần để giải trí vui vẻ.
+- Xét phương án D: Phản ánh 
+
+## van-8-1-unit-5 – Ngữ văn 8 – Bài 5 Những câu chuyện hài
+- Câu 4: đáp án đang là **D**, AI thứ hai chọn **B**. Phân tích đặc điểm của thể loại truyện cười dân gian Việt Nam: Truyện cười thường mang tiếng cười châm biếm, đả kích hoặc giải trí, hướng tới việc phê phán những thói hư tật xấu trong xã hội. Xét từng phương án: Phương án A (người nông dân nghèo khổ, chăm chỉ) là đối tượng được ca ngợi, cảm thông trong truyện cổ tích, truyền thuyết hoặc ca dao, không phải là đối tượng châm biếm của truyện cười. Ph
+
+## van-8-2-unit-9 – Ngữ văn 8 – Bài 9 Hôm nay và ngày mai
+- Câu 1: đáp án đang là **B**, AI thứ hai chọn **A**. Xét phương án A: Văn bản 'Miền châu thổ sông Cửu Long cần chuyển đổi từ sống chung sang chào đón lũ' bàn về vấn đề chuyển đổi sinh kế và thích ứng với lũ ở đồng bằng sông Cửu Long, đưa ra các quan điểm, lý lẽ và dẫn chứng nhằm thuyết phục người đọc. Đây là đặc điểm của văn bản nghị luận về một vấn đề đời sống (phù hợp). Xét phương án B: Văn bản không chỉ giải thích hiện tượng tự nhiên mà trọng tâm
+
+## van-8-2-unit-10 – Ngữ văn 8 – Bài 10 Sách – người bạn đồng hành
+- Câu 4: đáp án đang là **D**, AI thứ hai chọn **C**. Phân tích từng phương án:
+- Phương án A: 'Vừa đọc sách vừa xem tivi và nghe nhạc' -> Đây là cách đọc phân tán tư tưởng, không hiệu quả, không thể tiếp thu sâu nội dung sách.
+- Phương án B: 'Đọc qua loa từ đầu đến cuối không suy ngẫm' -> Đây là cách đọc hời hợt, không hiểu rõ giá trị của sách.
+- Phương án C: 'Ghi chép lại những điều hay và ý nghĩa' -> Đây là cách đọc chủ động, giúp ghi nhớ lâu và h
+
+## van-8-2-item-063 – Ngữ văn 8 –  Thách thức đầu tiên
+- Câu 4: đáp án đang là **D**, AI thứ hai chọn **A**. Xét phương án A: Phần 'Thách thức đầu tiên' trong các chương trình đọc sách hoặc giáo dục thường nhằm giúp học sinh làm quen với việc đọc sách có phương pháp, rèn luyện tư duy và tiếp cận sách một cách chủ động -> Phù hợp. Xét phương án B: Việc bắt buộc viết lại toàn bộ nội dung sách không phải là mục đích chính vì mang tính sao chép, áp lực và không phát huy tư duy -> Loại. Xét phương án C: Mục đ
+
+## van-8-2-item-067 – Ngữ văn 8 –  Kết nối cộng đồng người đọc
+- Câu 3: đáp án đang là **D**, AI thứ hai chọn **B**. Phân tích từng phương án khi tham gia câu lạc bộ đọc sách: 
+- Phương án A: Ngồi im lặng và từ chối mọi câu hỏi là thái độ tiêu cực, thiếu hòa đồng và không xây dựng.
+- Phương án B: Lắng nghe tôn trọng ý kiến và chia sẻ cảm nhận của mình là thái độ tích cực, đúng đắn, phù hợp với tinh thần sinh hoạt câu lạc bộ.
+- Phương án C: Cố gắng tranh cãi để ý kiến của mình luôn là đúng nhất là thái độ bảo thủ
+- Câu 4: đáp án đang là **A**, AI thứ hai chọn **B**. - Xét phương án A: Gửi thư tay qua đường bưu điện mất nhiều ngày tốn nhiều thời gian, không kết nối nhanh chóng và đồng loạt được nhiều người ở các vùng miền khác nhau.
+- Xét phương án B: Tham gia các nhóm và diễn đàn sách trên internet giúp những người yêu sách ở mọi vùng miền dễ dàng kết nối, trò chuyện và chia sẻ với nhau nhanh chóng nhất.
+- Xét phương án C: Trực tiếp đi bộ đến từng nhà để hỏi 
+
+## van-9-1-item-023 – Ngữ văn 9 –  Viết bài văn nghị luận phân tích một tác phẩm văn học (thơ song thất lục bát)
+- Câu 1: đáp án đang là **B**, AI thứ hai chọn **A**. Bước 1: Phân tích yêu cầu của đề bài: Đề bài yêu cầu xác định nội dung cần đảm bảo của phần mở bài trong bài văn nghị luận phân tích tác phẩm văn học theo chương trình Ngữ văn THCS Việt Nam.
+Bước 2: Xét từng phương án:
+- Phương án A: Giới thiệu tác giả, tác phẩm và nêu khái quát nội dung, nghệ thuật. Đây là cấu trúc chuẩn và bắt buộc của phần mở bài trong bài văn nghị luận phân tích tác phẩm văn h
+- Câu 2: đáp án đang là **A**, AI thứ hai chọn **B**. Phân tích đặc điểm hình thức của thể thơ song thất lục bát:
+- Phương án A: Các câu đều có sáu chữ hoặc tám chữ xen kẽ. Đây là đặc điểm của thể thơ lục bát, không phải song thất lục bát. (Loại)
+- Phương án B: Gồm các cặp câu bảy chữ (song thất) và cặp câu sáu tám chữ (lục bát) nối tiếp nhau nhịp nhàng. Đây chính là cấu trúc đặc trưng của thể thơ song thất lục bát. (Đúng)
+- Phương án C: Mỗi câu chỉ 
+- Câu 3: đáp án đang là **C**, AI thứ hai chọn **B**. Bước 1: Phân tích yêu cầu của đề bài, đó là xác định trọng tâm cần làm rõ trong phần thân bài của bài văn nghị luận phân tích thơ.
+Bước 2: Xét phương án A, 'Chỉ kể tên các tác phẩm khác...' là không đúng vì thân bài phải tập trung phân tích chính bài thơ được hỏi.
+Bước 3: Xét phương án B, 'Phân tích nội dung tâm trạng và các yếu tố nghệ thuật như từ ngữ, nhịp thơ.' là đúng vì đây là nhiệm vụ trọng
+- Câu 4: đáp án đang là **D**, AI thứ hai chọn **B**. Phân tích nhiệm vụ của phần kết bài trong bài văn nghị luận phân tích một tác phẩm văn học: - Phương án A: Đưa thêm một bài thơ mới vào để so sánh là không phù hợp và không phải là nhiệm vụ chính của kết bài. - Phương án B: Khẳng định lại giá trị của tác phẩm và nêu cảm nhận chung của người viết là nhiệm vụ cốt lõi, chuẩn xác của phần kết bài. - Phương án C: Giải thích nghĩa của các từ khó là việc
+
+## van-9-1-unit-3 – Ngữ văn 9 – Bài 3 Hồn nước nằm trong tiếng mẹ cha
+- Nội dung: Phần 'Kiến thức cần nhớ' đề cập đến 'cốt truyện' khi hướng dẫn đọc thơ ca trung đại là không chính xác, vì thơ (đặc biệt là thơ trữ tình như Đường luật) không có cốt truyện.
+
+## van-9-1-item-050 – Ngữ văn 9 –  Ngày xưa (Vũ Cao)
+- Câu 1: đáp án đang là **A**, AI thứ hai chọn **D**. Phân tích bài thơ 'Ngày xưa' của nhà thơ Vũ Cao: Xét về hình thức cấu trúc, bài thơ được viết theo thể thơ lục bát (các câu thơ đan xen câu 6 chữ và câu 8 chữ theo đúng quy luật của thể thơ truyền thống này). Do đó: Phương án A không chính xác vì bài thơ có niêm luật chặt chẽ của lục bát; Phương án B không chính xác vì không phải toàn bộ là thơ 7 chữ; Phương án C không chính xác vì không phải toàn
+
+## van-9-1-item-060 – Ngữ văn 9 –  Rô-mê-ô và Giu-li-ét (trích, Uy-li-am Sếch-xpia)
+- Câu 4: đáp án đang là **B**, AI thứ hai chọn **D**. Câu hỏi yêu cầu xác định biện pháp nghệ thuật nổi bật trong lời thoại của nhân vật kịch (thường xét trong các đoạn trích kịch trung đại/hiện đại chương trình THCS, ví dụ 'Ông Giuốc-đanh mặc lễ phục' hoặc 'Bắc Sơn'). Xét các phương án: A. Nói quá và chơi chữ - thường dùng trong truyện cười, thơ trào phúng; B. Ẩn dụ và so sánh - dùng phổ biến trong thơ ca; C. Liệt kê và nhân hóa - dùng trong văn miê
+
+## van-9-2-item-051 – Ngữ văn 9 –  Tình sông núi (Trần Mai Ninh)
+- Câu 2: đáp án đang là **A**, AI thứ hai chọn **B**. Phân tích đoạn trích 'Tình sông núi' (thường liên quan đến thơ ca hoặc văn bản trữ tình bàn về tình yêu quê hương đất nước): Xét phương án A: Tự sự kết hợp miêu tả và biểu cảm. (Phương thức chính là biểu cảm, tự sự và miêu tả chỉ là yếu tố phụ). Xét phương án B: Biểu cảm kết hợp miêu tả và tự sự. (Đây là phương thức biểu đạt phổ biến của thơ ca trữ tình, dùng tình cảm, cảm xúc làm chính, kết hợp k
+
+## van-9-2-item-062 – Ngữ văn 9 –  Thách thức đầu tiên
+- Câu 4: đáp án đang là **A**, AI thứ hai chọn **C**. Xét phương án A: Học đọc hiểu văn bản văn học ở THCS nhằm phát triển năng lực chung và đặc thù, không nhằm mục đích đào tạo nhà văn chuyên nghiệp. Loại A. Xét phương án B: Hoàn thành bài kiểm tra chỉ là mục tiêu trước mắt, đánh giá kết quả, không phải mục đích chính và cốt lõi của việc học văn. Loại B. Xét phương án C: Đọc hiểu văn bản văn học giúp học sinh bồi đắp tâm hồn, phát triển nhân cách, n
+
+## van-9-2-item-065 – Ngữ văn 9 –  Thách thức thứ hai
+- Câu 4: đáp án đang là **A**, AI thứ hai chọn **B**. Phân tích từng phương án:
+- Phương án A: 'Văn học ghi lại mọi sự kiện chiến tranh và chính xác từng con số lịch sử.' -> Sai, đây là chức năng của sử học, không phải văn học.
+- Phương án B: 'Văn học lưu giữ những rung động, khát vọng và tư tưởng của con người qua thời gian.' -> Đúng, văn học phản ánh đời sống tinh thần, tình cảm, tâm tư nguyện vọng của con người qua các thời kỳ lịch sử, nên được ví
+
+## van-8-1-item-050 – Ngữ văn 8 –  Một số giọng điệu của tiếng cười trong thơ trào phúng (Trần Thị Hoa Lê)
+- Câu 4: đáp án đang là **D**, AI thứ hai chọn **B**. Phân tích từng phương án:
+- Phương án A: Số lượng câu thơ và số chữ chỉ là yếu tố hình thức (thể thơ), không phải là cơ sở chính để xác định giọng điệu.
+- Phương án B: Từ ngữ, hình ảnh và thái độ của tác giả là những yếu tố nòng cốt giúp bộc lộ giọng điệu trào phú ng (mọa mỏa, châm biếm, mỉa mai,...).
+- Phương án C: Hoàn cảnh sáng tác và năm sinh của nhà thơ có thể giúp hiểu thêm bối cảnh nhưng kh
+
+## van-8-2-item-021 – Ngữ văn 8 –  Thực hành tiếng Việt
+- Câu 3: đáp án đang là **A**, AI thứ hai chọn **B**. Phân tích từng phương án đối với tác dụng của biện pháp nói quá trong văn học:
+- Phương án A: 'Làm cho sự việc trở nên nhẹ nhàng và tế nhị hơn' là tác dụng của biện pháp nói giảm nói tránh, không phải nói quá.
+- Phương án B: 'Nhấn mạnh, gây ấn tượng mạnh và tăng sức gợi cảm' là tác dụng chính của biện pháp nói quá nhằm phóng đại mức độ, quy mô của sự vật, hiện tượng.
+- Phương án C: 'Giúp người đọc
+
+## van-9-1-item-071 – Ngữ văn 9 –  Âm mưu và tình yêu (trích, Giô-han Cơ-rít-xtốp-phơ Phri-đơ-rích Si-lơ)
+- Câu 2: đáp án đang là **A**, AI thứ hai chọn **C**. - Xét phương án A (Thơ trữ tình): 'Âm mưu và tình yêu' là tác phẩm của nhà văn Phri-đrích Si-le-vơ, không phải thơ.
+- Xét phương án B (Truyện ngắn hiện đại): Tác phẩm này được viết theo thể loại kịch, không phải truyện ngắn.
+- Xét phương án C (Kịch bi thảm): 'Âm mưu và tình yêu' là một vở kịch nổi tiếng thuộc thể loại kịch bi thảm (được học trong chương trình Ngữ văn THCS Việt Nam).
+- Xét phương á
