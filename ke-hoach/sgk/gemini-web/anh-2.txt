@@ -1,0 +1,15 @@
+toan-9-2-item-028 | Toán 9 | Giải phương trình, hệ phương trình và vẽ đồ thị hàm số với phần mềm GeoGebra | gợi ý: geogebra software graph; algebra calculator screen
+toan-9-2-item-029 | Toán 9 | Vẽ hình đơn giản với phần mềm GeoGebra | gợi ý: Geogebra geometry. computer screen
+toan-9-2-item-030 | Toán 9 | Xác định tần số, tần số tương đối, vẽ các biểu đồ biểu diễn bảng tần số, tần số tương đối bằng Excel | gợi ý: excel frequency table; data chart computer
+toan-9-2-item-031 | Toán 9 | Gene trội trong các thế hệ lai | gợi ý: science experiment classroom; dna model school
+khtn-7-2-lesson-39 | Khoa học tự nhiên 7 | Sinh sản vô tính ở sinh vật | gợi ý: asexual reproduction plant; hydra budding
+khtn-7-2-lesson-40 | Khoa học tự nhiên 7 | Sinh sản hữu tính ở sinh vật | gợi ý: flowering plant reproduction; animal mating in nature
+khtn-7-2-lesson-41 | Khoa học tự nhiên 7 | Một số yếu tố ảnh hưởng và điều hoà, điều khiển sinh sản ở sinh vật | gợi ý: plant growth factors; greenhouse control
+khtn-7-2-lesson-42 | Khoa học tự nhiên 7 | Cơ thể sinh vật là một thể thống nhất | gợi ý: living organism body. biological unity
+khtn-8-1-lesson-1 | Khoa học tự nhiên 8 | Sử dụng một số hoá chất, thiết bị cơ bản trong phòng thí nghiệm | gợi ý: -
+khtn-8-1-lesson-2 | Khoa học tự nhiên 8 | Phản ứng hoá học | gợi ý: science experiment chemical reaction; beaker chemical bubbles
+khtn-8-1-lesson-3 | Khoa học tự nhiên 8 | Mol và tỉ khối chất khí | gợi ý: mole chemistry concept; gas density comparison
+khtn-8-1-lesson-4 | Khoa học tự nhiên 8 | Dung dịch và nồng độ | gợi ý: glass of water stirring salt; measuring cylinder with liquid
+khtn-8-1-lesson-5 | Khoa học tự nhiên 8 | Định luật bảo toàn khối lượng và phương trình hoá học | gợi ý: chemical balance scale; science laboratory beaker
+khtn-8-1-lesson-7 | Khoa học tự nhiên 8 | Tốc độ phản ứng và chất xúc tác | gợi ý: chemistry laboratory, science experiment
+khtn-8-1-lesson-8 | Khoa học tự nhiên 8 | Acid | gợi ý: chemical laboratory glass, science drop of liquid

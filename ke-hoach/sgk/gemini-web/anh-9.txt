@@ -1,0 +1,15 @@
+sudia-7-1-dia-li-lesson-4 | Lịch sử và Địa lí 7 | Liên minh châu Âu | gợi ý: European Union flag; European Union map
+sudia-7-1-dia-li-lesson-5 | Lịch sử và Địa lí 7 | Vị trí địa lí, đặc điểm tự nhiên châu Á | gợi ý: Asia map; Asian mountains
+sudia-7-1-dia-li-lesson-6 | Lịch sử và Địa lí 7 | Đặc điểm dân cư, xã hội châu Á | gợi ý: Asia population density; Asian cultural diversity
+sudia-7-1-dia-li-lesson-7 | Lịch sử và Địa lí 7 | Bản đồ chính trị châu Á, các khu vực của châu Á | gợi ý: Asia political map; Asia regions map
+sudia-7-1-dia-li-lesson-8 | Lịch sử và Địa lí 7 | Thực hành: Tìm hiểu về các nền kinh tế lớn và kinh tế mới nổi của châu Á | gợi ý: Asia largest economies map; emerging economies Asia infographic
+sudia-7-1-dia-li-lesson-9 | Lịch sử và Địa lí 7 | Vị trí địa lí, đặc điểm tự nhiên châu Phi | gợi ý: Africa physical map; Sahara desert
+sudia-7-2-lich-su-lesson-10 | Lịch sử và Địa lí 7 | Đại Cồ Việt thời Đinh và Tiền Lê (968 – 1009) | gợi ý: Hoa Lu ancient capital; Dinh Tien Hoang temple
+sudia-7-2-lich-su-lesson-11 | Lịch sử và Địa lí 7 | Nhà Lý xây dựng và phát triển đất nước (1009 – 1225) | gợi ý: One Pillar Pagoda Hanoi; Temple of Literature Hanoi
+sudia-7-2-lich-su-lesson-12 | Lịch sử và Địa lí 7 | Cuộc kháng chiến chống quân xâm lược Tống (1075 – 1077) | gợi ý: Ly Thuong Kiet; Cau River Bac Ninh
+sudia-7-2-lich-su-lesson-13 | Lịch sử và Địa lí 7 | Đại Việt thời Trần (1226 – 1400) | gợi ý: Pho Minh tower Nam Dinh; Yen Tu pagoda; Tran Nhan Tong
+sudia-7-2-lich-su-lesson-14 | Lịch sử và Địa lí 7 | Ba lần kháng chiến chống quân xâm lược Mông – Nguyên | gợi ý: Bach Dang river stakes; Tran Hung Dao statue
+sudia-7-2-lich-su-lesson-15 | Lịch sử và Địa lí 7 | Nước Đại Ngu thời Hồ (1400 – 1407) | gợi ý: Citadel of the Ho Dynasty; Ho Dynasty citadel gate
+sudia-7-2-lich-su-lesson-16 | Lịch sử và Địa lí 7 | Khởi nghĩa Lam Sơn (1418 – 1427) | gợi ý: Le Loi statue; Hoan Kiem lake Turtle Tower; Chi Lang Lang Son
+sudia-7-2-lich-su-lesson-17 | Lịch sử và Địa lí 7 | Đại Việt thời Lê sơ (1428 – 1527) | gợi ý: doctoral stelae Temple of Literature; Le Thanh Tong
+sudia-7-2-lich-su-lesson-18 | Lịch sử và Địa lí 7 | Vương quốc Chăm-pa và vùng đất Nam Bộ từ đầu thế kỉ X đến đầu thế kỉ XVI | gợi ý: Champa kingdom map; Nam Bo ancient land

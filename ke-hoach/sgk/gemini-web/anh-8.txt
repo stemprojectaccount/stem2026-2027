@@ -1,0 +1,15 @@
+sudia-6-2-dia-li-lesson-27 | Lịch sử và Địa lí 6 | Dân số và sự phân bố dân cư trên thế giới | gợi ý: world population map; population density map
+sudia-6-2-dia-li-lesson-28 | Lịch sử và Địa lí 6 | Mối quan hệ giữa con người và thiên nhiên | gợi ý: human and nature; environmental impact
+sudia-6-2-dia-li-lesson-29 | Lịch sử và Địa lí 6 | Bảo vệ tự nhiên và khai thác thông minh các tài nguyên thiên nhiên vì sự phát triển bền vững | gợi ý: nature conservation; smart resource use
+sudia-6-2-dia-li-lesson-30 | Lịch sử và Địa lí 6 | Thực hành: Tìm hiểu mối quan hệ giữa con người và thiên nhiên ở địa phương | gợi ý: local geography fieldwork; human and nature relationship
+sudia-7-1-lich-su-lesson-1 | Lịch sử và Địa lí 7 | Quá trình hình thành và phát triển của chế độ phong kiến ở Tây Âu | gợi ý: medieval castle moat; medieval manor plan
+sudia-7-1-lich-su-lesson-2 | Lịch sử và Địa lí 7 | Các cuộc phát kiến địa lí và sự hình thành quan hệ sản xuất tư bản chủ nghĩa ở Tây Âu | gợi ý: caravel ship; Magellan voyage map
+sudia-7-1-lich-su-lesson-3 | Lịch sử và Địa lí 7 | Phong trào Văn hoá Phục hưng và Cải cách tôn giáo | gợi ý: Michelangelo David statue; Martin Luther 95 theses
+sudia-7-1-lich-su-lesson-4 | Lịch sử và Địa lí 7 | Trung Quốc từ thế kỉ III TCN đến giữa thế kỉ XIX | gợi ý: Forbidden City Beijing; Jingdezhen porcelain
+sudia-7-1-lich-su-lesson-5 | Lịch sử và Địa lí 7 | Ấn Độ từ thế kỉ IV đến giữa thế kỉ XIX | gợi ý: Taj Mahal; Ajanta Caves
+sudia-7-1-lich-su-lesson-6 | Lịch sử và Địa lí 7 | Các vương quốc phong kiến Đông Nam Á từ nửa sau thế kỉ X đến nửa đầu thế kỉ XVI | gợi ý: Bagan temples; Angkor Wat
+sudia-7-1-lich-su-lesson-7 | Lịch sử và Địa lí 7 | Vương quốc Lào | gợi ý: Pha That Luang; Plain of Jars Laos
+sudia-7-1-lich-su-lesson-8 | Lịch sử và Địa lí 7 | Vương quốc Cam-pu-chia | gợi ý: Bayon temple faces; Angkor Wat moat
+sudia-7-1-lich-su-lesson-9 | Lịch sử và Địa lí 7 | Đất nước buổi đầu độc lập (939 – 967) | gợi ý: Ngo Quyen victory Bach Dang; Co Loa citadel ancient
+sudia-7-1-dia-li-lesson-2 | Lịch sử và Địa lí 7 | Đặc điểm dân cư, xã hội châu Âu | gợi ý: Europe population map; diverse European cultures
+sudia-7-1-dia-li-lesson-3 | Lịch sử và Địa lí 7 | Khai thác, sử dụng và bảo vệ thiên nhiên ở châu Âu | gợi ý: europe nature; environmental protection

@@ -1,0 +1,15 @@
+van-9-1-unit-1 | Ngữ văn 9 | Thế giới kì ảo | gợi ý: Vietnamese Dong Ho painting; old Han Nom book
+van-9-1-item-003 | Ngữ văn 9 | Chuyện người con gái Nam Xương (Nguyễn Dữ) | gợi ý: shadow on wall; oil lamp night
+van-9-1-item-004 | Ngữ văn 9 | Thực hành tiếng Việt | gợi ý: Achilles statue; Trojan horse
+van-9-1-item-005 | Ngữ văn 9 | Dế chọi (Bồ Tùng Linh) | gợi ý: cricket fighting China; field cricket
+van-9-1-item-006 | Ngữ văn 9 | Thực hành tiếng Việt | gợi ý: -
+van-9-1-item-007 | Ngữ văn 9 | Sơn Tinh – Thuỷ Tinh (trích, Nguyễn Nhược Pháp) | gợi ý: Ba Vi mountain Vietnam; Red River flood
+van-9-1-item-009 | Ngữ văn 9 | Viết bài văn nghị luận về một vấn đề cần giải quyết (con người trong mối quan hệ với tự nhiên) | gợi ý: plastic waste river; students planting trees
+van-9-1-item-011 | Ngữ văn 9 | Trình bày ý kiến về một sự việc có tính thời sự (con người trong mối quan hệ với tự nhiên) | gợi ý: student giving speech; landslide road mountain
+van-9-1-item-014 | Ngữ văn 9 | Ngọc nữ về tay chân chủ (khuyết danh) | gợi ý: Jade Emperor statue; Jade Emperor Pagoda
+van-9-1-unit-2 | Ngữ văn 9 | Những cung bậc tâm trạng | gợi ý: moon lute Vietnam; rain on window
+van-9-1-item-017 | Ngữ văn 9 | Nỗi niềm chinh phụ (trích Chinh phụ ngâm, nguyên tác của Đặng Trần Côn, bản dịch của Đoàn Thị Điểm (?)) | gợi ý: mulberry field; misty mountains
+van-9-1-item-018 | Ngữ văn 9 | Thực hành tiếng Việt | gợi ý: Vietnamese poetry emotional expression; classical Vietnamese literature illustration
+van-9-1-item-019 | Ngữ văn 9 | Tiếng đàn mưa (Bích Khê) | gợi ý: rain on window; Vietnamese poetry book
+van-9-1-item-020 | Ngữ văn 9 | Thực hành tiếng Việt | gợi ý: Vietnamese poetry recitation; emotional expression in literature
+van-9-1-item-021 | Ngữ văn 9 | Một thể thơ độc đáo của người Việt (Dương Lâm An) | gợi ý: vietnamese traditional poetry; reading old book

@@ -1,0 +1,15 @@
+van-8-1-unit-1 | Ngữ văn 8 | Câu chuyện của lịch sử | gợi ý: Bach Dang wooden stakes; Tran Hung Dao statue
+van-8-1-item-003 | Ngữ văn 8 | Lá cờ thêu sáu chữ vàng (trích, Nguyễn Huy Tưởng) | gợi ý: orange fruit; Tran dynasty dragon
+van-8-1-item-004 | Ngữ văn 8 | Thực hành tiếng Việt | gợi ý: -
+van-8-1-item-005 | Ngữ văn 8 | Quang Trung đại phá quân Thanh (trích Hoàng Lê nhất thống chí, Ngô gia văn phái) | gợi ý: Quang Trung monument; Dong Da mound festival
+van-8-1-item-006 | Ngữ văn 8 | Thực hành tiếng Việt | gợi ý: -
+van-8-1-item-007 | Ngữ văn 8 | Ta đi tới (trích, Tố Hữu) | gợi ý: Viet Bac mountains Vietnam; palm forest Phu Tho
+van-8-1-item-009 | Ngữ văn 8 | Viết bài văn kể lại một chuyến đi (tham quan một di tích lịch sử, văn hoá) | gợi ý: Temple of Literature Hanoi; Khue Van Cac
+van-8-1-item-011 | Ngữ văn 8 | Trình bày bài giới thiệu ngắn về một cuốn sách (cuốn truyện lịch sử) | gợi ý: student giving presentation; children reading books library
+van-8-1-item-014 | Ngữ văn 8 | Minh sư (trích, Thái Bá Lợi) | gợi ý: Hai Van Pass; Lord Nguyen Hoang
+van-8-1-unit-2 | Ngữ văn 8 | Vẻ đẹp cổ điển | gợi ý: Vietnamese village pond autumn; Vietnamese calligraphy poem
+van-8-1-item-017 | Ngữ văn 8 | Thu điếu (Nguyễn Khuyến) | gợi ý: fishing pond Vietnam village; bamboo lane Vietnam
+van-8-1-item-018 | Ngữ văn 8 | Thực hành tiếng Việt | gợi ý: vietnamese autumn poetry; traditional literature books
+van-8-1-item-019 | Ngữ văn 8 | Thiên Trường vãn vọng (Trần Nhân Tông) | gợi ý: Tran Nhan Tong Thien Truong van vong; ancient temple sunset Vietnam
+van-8-1-item-020 | Ngữ văn 8 | Thực hành tiếng Việt | gợi ý: classical Chinese poetry; Vietnamese poetry recitation
+van-8-1-item-021 | Ngữ văn 8 | Ca Huế trên sông Hương (Hà Ánh Minh) | gợi ý: Hue city; Vietnamese boat song

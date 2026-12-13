@@ -1,0 +1,15 @@
+gdcd-6-1-lesson-1 | Giáo dục công dân 6 | Tự hào về truyền thống gia đình, dòng họ | gợi ý: Vietnamese ancestral altar; Vietnamese pottery village
+gdcd-6-1-lesson-2 | Giáo dục công dân 6 | Yêu thương con người | gợi ý: blood donation; flood relief volunteers
+gdcd-6-1-lesson-3 | Giáo dục công dân 6 | Siêng năng, kiên trì | gợi ý: student studying desk; rice farmers Vietnam
+gdcd-6-1-lesson-4 | Giáo dục công dân 6 | Tôn trọng sự thật | gợi ý: Pinocchio illustration; fake news newspaper
+gdcd-6-1-lesson-5 | Giáo dục công dân 6 | Tự lập | gợi ý: children doing chores; child washing dishes
+gdcd-6-1-lesson-6 | Giáo dục công dân 6 | Tự nhận thức bản thân | gợi ý: child mirror reflection; self portrait drawing
+gdcd-6-2-lesson-7 | Giáo dục công dân 6 | Ứng phó với tình huống nguy hiểm | gợi ý: fire evacuation drill; lightning storm night
+gdcd-6-2-lesson-8 | Giáo dục công dân 6 | Tiết kiệm | gợi ý: piggy bank coins; dripping water tap
+gdcd-6-2-lesson-9 | Giáo dục công dân 6 | Công dân nước Cộng hoà xã hội chủ nghĩa Việt Nam | gợi ý: Vietnamese passport; Vietnam flag street
+gdcd-6-2-lesson-10 | Giáo dục công dân 6 | Quyền và nghĩa vụ cơ bản của công dân | gợi ý: ballot box voting; National Assembly Vietnam
+gdcd-6-2-lesson-11 | Giáo dục công dân 6 | Quyền cơ bản của trẻ em | gợi ý: child vaccination; children playing football
+gdcd-6-2-lesson-12 | Giáo dục công dân 6 | Thực hiện quyền trẻ em | gợi ý: Vietnamese school children; children's drawing
+gdcd-7-1-lesson-1 | Giáo dục công dân 7 | Tự hào về truyền thống quê hương | gợi ý: Quan ho singers; Bat Trang pottery
+gdcd-7-1-lesson-2 | Giáo dục công dân 7 | Quan tâm, cảm thông và chia sẻ | gợi ý: children hugging; volunteers helping elderly
+gdcd-7-1-lesson-3 | Giáo dục công dân 7 | Học tập tự giác, tích cực | gợi ý: student studying desk; children reading library

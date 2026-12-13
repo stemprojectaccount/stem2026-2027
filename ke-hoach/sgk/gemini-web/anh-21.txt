@@ -1,0 +1,15 @@
+tin-9-2-lesson-8 | Tin học 9 | Thực hành: Sử dụng công cụ trực quan trình bày thông tin trong trao đổi và hợp tác | gợi ý: student group presentation; mind map
+tin-9-2-lesson-9a | Tin học 9 | Sử dụng công cụ xác thực dữ liệu | gợi ý: spreadsheet table; household budget
+tin-9-2-lesson-10a | Tin học 9 | Sử dụng hàm COUNTIF | gợi ý: spreadsheet software; household expenses
+tin-9-2-lesson-11a | Tin học 9 | Sử dụng hàm SUMIF | gợi ý: SUMIF function spreadsheet; conditional sum Excel
+tin-9-2-lesson-12a | Tin học 9 | Sử dụng hàm IF | gợi ý: spreadsheet IF function; Excel IF formula
+tin-9-2-lesson-13a | Tin học 9 | Hoàn thiện bảng tính quản lí tài chính gia đình | gợi ý: spreadsheet family budget; Excel budget table
+tin-9-2-lesson-9b | Tin học 9 | Các chức năng chính của phần mềm làm video | gợi ý: video editing software; film strip frames
+tin-9-2-lesson-10b | Tin học 9 | Chuẩn bị dữ liệu và dựng video | gợi ý: film storyboard; video camera tripod
+tin-9-2-lesson-11b | Tin học 9 | Thực hành: Dựng video theo kịch bản | gợi ý: film subtitles; video editing workstation
+tin-9-2-lesson-12b | Tin học 9 | Hoàn thành việc dựng video | gợi ý: microphone recording; audio waveform editor
+tin-9-2-lesson-13b | Tin học 9 | Biên tập và xuất video | gợi ý: video editing timeline; film clapperboard
+tin-9-2-lesson-14 | Tin học 9 | Giải quyết vấn đề | gợi ý: flowchart symbols; classroom bookshelf
+tin-9-2-lesson-15 | Tin học 9 | Bài toán tin học | gợi ý: algorithm flowchart; source code screen
+tin-9-2-lesson-16 | Tin học 9 | Thực hành: Lập chương trình máy tính | gợi ý: Scratch programming blocks; if else flowchart
+tin-9-2-lesson-17 | Tin học 9 | Tin học và thế giới nghề nghiệp | gợi ý: Margaret Hamilton Apollo; server room technician

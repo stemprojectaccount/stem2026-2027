@@ -1,0 +1,15 @@
+khtn-8-1-lesson-9 | Khoa học tự nhiên 8 | Base. Thang pH | gợi ý: chemistry lab base scale; measuring pH liquid
+khtn-8-1-lesson-10 | Khoa học tự nhiên 8 | Oxide | gợi ý: chemical laboratory bottles; chemistry experiment test tubes
+khtn-8-1-lesson-11 | Khoa học tự nhiên 8 | Muối | gợi ý: salt crystals laboratory; chemistry experiment salt
+khtn-8-1-lesson-12 | Khoa học tự nhiên 8 | Phân bón hoá học | gợi ý: chemical fertilizer in farm; bags of plant fertilizer
+khtn-8-1-lesson-13 | Khoa học tự nhiên 8 | Khối lượng riêng | gợi ý: metal cube, measuring cylinder scale
+khtn-8-1-lesson-14 | Khoa học tự nhiên 8 | Thực hành xác định khối lượng riêng | gợi ý: measuring cylinder balance; student using scale
+khtn-8-1-lesson-15 | Khoa học tự nhiên 8 | Áp suất trên một bề mặt | gợi ý: pressure on surface; footwear on snow
+khtn-8-1-lesson-16 | Khoa học tự nhiên 8 | Áp suất chất lỏng. Áp suất khí quyển | gợi ý: underwater submarine; atmospheric pressure mountain
+khtn-8-1-lesson-17 | Khoa học tự nhiên 8 | Lực đẩy Archimedes | gợi ý: submerged block in water; spring balance measuring weight
+khtn-8-1-lesson-18 | Khoa học tự nhiên 8 | Tác dụng làm quay của lực. Moment lực | gợi ý: opening door, wrench turning nut
+khtn-8-1-lesson-19 | Khoa học tự nhiên 8 | Đòn bẩy và ứng dụng | gợi ý: lever in daily life; simple machines physics
+khtn-8-2-lesson-20 | Khoa học tự nhiên 8 | Hiện tượng nhiễm điện do cọ xát | gợi ý: glass rod rubbed with silk; plastic ruler rubbed with hair
+khtn-8-2-lesson-21 | Khoa học tự nhiên 8 | Dòng điện, nguồn điện | gợi ý: electrical current, battery and wire
+khtn-8-2-lesson-22 | Khoa học tự nhiên 8 | Mạch điện đơn giản | gợi ý: simple electric circuit; science class school
+khtn-8-2-lesson-23 | Khoa học tự nhiên 8 | Tác dụng của dòng điện | gợi ý: electric current effects; circuit working

@@ -1,0 +1,15 @@
+toan-9-1-lesson-17 | Toán 9 | Vị trí tương đối của hai đường tròn | gợi ý: two circles intersecting; geometric shapes math
+toan-9-1-item-030 | Toán 9 | Pha chế dung dịch theo nồng độ yêu cầu | gợi ý: measuring liquid solution; science laboratory class
+toan-9-1-item-031 | Toán 9 | Tính chiều cao và xác định khoảng cách | gợi ý: measuring tree height; distance calculation math
+toan-9-2-lesson-19 | Toán 9 | Phương trình bậc hai một ẩn | gợi ý: quadratic equation math class; student solving equation
+toan-9-2-lesson-22 | Toán 9 | Bảng tần số và biểu đồ tần số | gợi ý: frequency table; bar chart math
+toan-9-2-lesson-23 | Toán 9 | Bảng tần số tương đối và biểu đồ tần số tương đối | gợi ý: relative frequency table; percentage bar chart
+toan-9-2-lesson-24 | Toán 9 | Bảng tần số, tần số tương đối ghép nhóm và biểu đồ | gợi ý: grouped frequency table; statistical chart
+toan-9-2-lesson-25 | Toán 9 | Phép thử ngẫu nhiên và không gian mẫu | gợi ý: rolling dice, tossing coin
+toan-9-2-lesson-26 | Toán 9 | Xác suất của biến cố liên quan tới phép thử | gợi ý: rolling dice; coin toss probability
+toan-9-2-lesson-27 | Toán 9 | Góc nội tiếp | gợi ý: central angle inscribed angle; circle geometry math
+toan-9-2-lesson-28 | Toán 9 | Đường tròn ngoại tiếp và đường tròn nội tiếp của một tam giác | gợi ý: triangle circumcircle; inscribed circle
+toan-9-2-lesson-29 | Toán 9 | Tứ giác nội tiếp | gợi ý: cyclic quadrilateral geometry; math classroom circle
+toan-9-2-lesson-30 | Toán 9 | Đa giác đều | gợi ý: regular polygon geometry; geometric shape angles
+toan-9-2-lesson-31 | Toán 9 | Hình trụ và hình nón | gợi ý: cylinder cone; math 3d shapes
+toan-9-2-lesson-32 | Toán 9 | Hình cầu | gợi ý: sphere ball; globe model math

@@ -1,0 +1,15 @@
+khtn-8-2-lesson-24 | Khoa học tự nhiên 8 | Cường độ dòng điện và hiệu điện thế | gợi ý: electric circuit meter; voltage and current
+khtn-8-2-lesson-25 | Khoa học tự nhiên 8 | Thực hành đo cường độ dòng điện và hiệu điện thế | gợi ý: ammeter voltmeter; electrical circuit measurement
+khtn-8-2-lesson-26 | Khoa học tự nhiên 8 | Năng lượng nhiệt và nội năng | gợi ý: hot water steam; metal spoon in hot tea
+khtn-8-2-lesson-27 | Khoa học tự nhiên 8 | Thực hành đo năng lượng nhiệt bằng joulemeter | gợi ý: science lab joulemeter; measuring thermal energy
+khtn-8-2-lesson-28 | Khoa học tự nhiên 8 | Sự truyền nhiệt | gợi ý: heat transfer examples; hot and cold objects
+khtn-8-2-lesson-29 | Khoa học tự nhiên 8 | Sự nở vì nhiệt | gợi ý: thermal expansion science; metal expansion experiment
+khtn-8-2-lesson-30 | Khoa học tự nhiên 8 | Khái quát về cơ thể người | gợi ý: human body system diagram; anatomy education chart
+khtn-8-2-lesson-31 | Khoa học tự nhiên 8 | Hệ vận động ở người | gợi ý: human skeleton model; muscular system anatomy
+khtn-8-2-lesson-32 | Khoa học tự nhiên 8 | Dinh dưỡng và tiêu hoá ở người | gợi ý: human digestive system; healthy food plate
+khtn-8-2-lesson-33 | Khoa học tự nhiên 8 | Máu và hệ tuần hoàn của cơ thể người | gợi ý: human blood circulation; circulatory system diagram
+khtn-8-2-lesson-34 | Khoa học tự nhiên 8 | Hệ hô hấp ở người | gợi ý: human respiratory system; lungs breathing diagram
+khtn-8-2-lesson-35 | Khoa học tự nhiên 8 | Hệ bài tiết ở người | gợi ý: human urinary system; kidney anatomy diagram
+khtn-8-2-lesson-36 | Khoa học tự nhiên 8 | Điều hoà môi trường trong của cơ thể người | gợi ý: human body balance diagram; internal environment homeostasis biology
+khtn-8-2-lesson-37 | Khoa học tự nhiên 8 | Hệ thần kinh và các giác quan ở người | gợi ý: human nervous system; sensory organs anatomy
+khtn-8-2-lesson-38 | Khoa học tự nhiên 8 | Hệ nội tiết ở người | gợi ý: human endocrine system; endocrine glands anatomy

@@ -1,0 +1,15 @@
+tin-8-2-lesson-9b | Tin học 8 | Thay đổi khung hình, kích thước ảnh | gợi ý: image cropping; aspect ratio comparison
+tin-8-2-lesson-10b | Tin học 8 | Thêm văn bản, tạo hiệu ứng cho ảnh | gợi ý: GIMP screenshot; blurred background photo
+tin-8-2-lesson-11b | Tin học 8 | Thực hành tổng hợp | gợi ý: poster design; book fair poster
+tin-8-2-lesson-12 | Tin học 8 | Từ thuật toán đến chương trình | gợi ý: Scratch programming; algorithm flowchart
+tin-8-2-lesson-13 | Tin học 8 | Biểu diễn dữ liệu | gợi ý: Scratch programming blocks; computer variable
+tin-8-2-lesson-14 | Tin học 8 | Cấu trúc điều khiển | gợi ý: robot vacuum cleaner; loop flowchart
+tin-8-2-lesson-15 | Tin học 8 | Gỡ lỗi | gợi ý: software debugging; first computer bug moth
+tin-8-2-lesson-16 | Tin học 8 | Tin học với nghề nghiệp | gợi ý: women programmers computer; smart farming sensor
+tin-9-1-lesson-1 | Tin học 9 | Thế giới kĩ thuật số | gợi ý: microcontroller chip; barcode scanner supermarket
+tin-9-1-lesson-2 | Tin học 9 | Thông tin trong giải quyết vấn đề | gợi ý: museum opening hours sign; bus timetable
+tin-9-1-lesson-3 | Tin học 9 | Thực hành: Đánh giá chất lượng thông tin | gợi ý: snake plant pot; internet search laptop
+tin-9-1-lesson-4 | Tin học 9 | Một số vấn đề pháp lí về sử dụng dịch vụ Internet | gợi ý: cyberbullying; online privacy protection
+tin-9-1-lesson-5 | Tin học 9 | Tìm hiểu phần mềm mô phỏng | gợi ý: flight simulator cockpit; solar system model
+tin-9-1-lesson-6 | Tin học 9 | Thực hành: Khai thác phần mềm mô phỏng | gợi ý: simple electric circuit; parabola graph
+tin-9-1-lesson-7 | Tin học 9 | Trình bày thông tin trong trao đổi và hợp tác | gợi ý: mind map; line chart example

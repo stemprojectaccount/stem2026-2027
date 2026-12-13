@@ -1,0 +1,15 @@
+sudia-6-1-lich-su-lesson-10 | Lịch sử và Địa lí 6 | Hy Lạp và La Mã cổ đại | gợi ý: Parthenon Athens; Colosseum Rome
+sudia-6-1-dia-li-item-011 | Lịch sử và Địa lí 6 | Bài mở đầu | gợi ý: desk globe; compass on map
+sudia-6-1-dia-li-lesson-1 | Lịch sử và Địa lí 6 | Hệ thống kinh, vĩ tuyến. Toạ độ địa lí | gợi ý: globe grid; map coordinates
+sudia-6-1-dia-li-lesson-2 | Lịch sử và Địa lí 6 | Bản đồ. Một số lưới kinh, vĩ tuyến. Phương hướng trên bản đồ | gợi ý: world map, compass direction
+sudia-6-1-dia-li-lesson-3 | Lịch sử và Địa lí 6 | Tỉ lệ bản đồ. Tính khoảng cách thực tế dựa vào tỉ lệ bản đồ | gợi ý: map scale; calculating distance
+sudia-6-1-dia-li-lesson-5 | Lịch sử và Địa lí 6 | Lược đồ trí nhớ | gợi ý: mental map drawing; sketch map navigation
+sudia-6-1-dia-li-lesson-6 | Lịch sử và Địa lí 6 | Trái Đất trong hệ Mặt Trời | gợi ý: solar system earth; planets in space
+sudia-6-1-dia-li-lesson-7 | Lịch sử và Địa lí 6 | Chuyển động tự quay quanh trục của Trái Đất và hệ quả | gợi ý: Earth rotation axis; day and night globe
+sudia-6-1-dia-li-lesson-9 | Lịch sử và Địa lí 6 | Xác định phương hướng ngoài thực tế | gợi ý: natural landscape compass; hiking map orientation
+sudia-6-2-lich-su-lesson-11 | Lịch sử và Địa lí 6 | Các quốc gia sơ kì ở Đông Nam Á | gợi ý: Oc Eo culture; Southeast Asia map
+sudia-6-2-lich-su-lesson-12 | Lịch sử và Địa lí 6 | Sự hình thành và bước đầu phát triển của các vương quốc phong kiến ở Đông Nam Á (từ thế kỉ VII đến thế kỉ X) | gợi ý: Srivijaya empire map; Strait of Malacca map
+sudia-6-2-lich-su-lesson-13 | Lịch sử và Địa lí 6 | Giao lưu văn hoá ở Đông Nam Á từ đầu Công nguyên đến thế kỉ X | gợi ý: Borobudur temple; My Son Sanctuary
+sudia-6-2-lich-su-lesson-14 | Lịch sử và Địa lí 6 | Nhà nước Văn Lang, Âu Lạc | gợi ý: Dong Son drum; Co Loa citadel
+sudia-6-2-lich-su-lesson-15 | Lịch sử và Địa lí 6 | Chính sách cai trị của các triều đại phong kiến phương Bắc và sự chuyển biến của xã hội Âu Lạc | gợi ý: Luy Lau ancient citadel; Han dynasty map
+sudia-6-2-lich-su-lesson-16 | Lịch sử và Địa lí 6 | Các cuộc khởi nghĩa tiêu biểu giành độc lập trước thế kỉ X | gợi ý: Trung Sisters painting; Lady Trieu statue
