@@ -2,6 +2,8 @@
 id: van-6-1-unit-4
 title: Quê hương yêu dấu
 images:
+  - Paddy field, Vietnam.jpg | Cánh đồng lúa xanh mướt ở Việt Nam
+  - Cây Đa lịch sử Tân Trào.JPG | Cây đa cổ thụ tán rộng ở Việt Nam
 videos:
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-6-tap-mot.4699839775

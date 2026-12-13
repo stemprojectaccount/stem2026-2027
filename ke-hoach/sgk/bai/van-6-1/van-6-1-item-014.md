@@ -4,6 +4,8 @@ title: Những người bạn (trích Tôi là Bê-tô, Nguyễn Nhật Ánh)
 nguon: gemini
 timanh: cute puppy reading book; children reading together
 images:
+  - Cute puppy.jpg | Chú chó con ngồi nhìn thẳng ống kính
+  - Édouard Vuillard - Children Reading - Google Art Project.jpg | Hai em nhỏ cùng ngồi đọc sách
 videos:
   - LMnm0psqjDU | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - P_KKx8Ue5X8 | Bài giảng trên kênh VietJack Tiểu học & THCS.

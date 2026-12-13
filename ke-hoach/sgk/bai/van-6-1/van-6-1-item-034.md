@@ -2,6 +2,7 @@
 id: van-6-1-item-034
 title: Thực hành tiếng Việt
 images:
+  - Vietnamese students of Đông Du movement.jpg | Nhóm học sinh Việt Nam chụp ảnh xưa
 videos:
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-6-tap-mot.4699839775

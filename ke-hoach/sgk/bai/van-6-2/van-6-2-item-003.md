@@ -3,6 +3,13 @@ id: van-6-2-item-003
 title: Thánh Gióng
 timanh: Saint Giong statue; Phu Dong temple
 images:
+  - Thanh Giong statue.jpg | Tượng đài Thánh Gióng cưỡi ngựa giơ gậy tre
+  - Thanh Giong statue 2.jpg | Tượng Thánh Gióng cưỡi ngựa trên bệ cao
+  - Tranh Đông Hồ vẽ Phù Đổng Thiên Vương.jpg | Tranh Đông Hồ vẽ Thánh Gióng cưỡi ngựa sắt
+  - 2023-12-10 Statue of Phù Đổng Thiên Vương, Saigon 01.jpg | Tượng đài Phù Đổng Thiên Vương nhìn góc nghiêng
+  - 2023-12-10 Statue of Phù Đổng Thiên Vương, Saigon 02.jpg | Tượng Thánh Gióng cưỡi ngựa tại ngã sáu
+  - Statuo de Thánh Gióng (Ho-Ĉi-Min-urbo) 01.jpg | Tượng Thánh Gióng nổi bật giữa nền trời xanh
+  - Phù Đổng Roundabout.jpg | Tượng đài Thánh Gióng giữa vòng xoay Phù Đổng
 videos:
   - SqYmodOwKAs | Bài giảng đi theo từng phần của truyện Thánh Gióng, xem để nắm cốt truyện và các chi tiết kì ảo.
   - PUtZgeCVTV4 | Bài giảng trên kênh VietJack Tiểu học & THCS.

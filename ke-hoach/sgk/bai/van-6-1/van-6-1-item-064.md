@@ -4,6 +4,7 @@ title: Thực hành tiếng Việt
 nguon: gemini
 timanh: cave exploration; nature landscape
 images:
+  - Son Doong Cave DB (2)-edited.jpg | Khối măng đá lớn trong hang Sơn Đoòng
 videos:
 ---
 ## Mục tiêu

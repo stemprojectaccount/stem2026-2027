@@ -3,6 +3,8 @@ id: van-6-1-item-003
 title: Bài học đường đời đầu tiên (trích Dế Mèn phiêu lưu kí, Tô Hoài)
 timanh: field cricket insect; cricket burrow grass
 images:
+  - Field Cricket. Gryllus campestris, female (45338248741).jpg | Con dế mèn trên bãi cỏ xanh
+  - Gryllus campestris.jpg | Ảnh chụp cận cảnh một con dế mèn
 videos:
   - Dsg6Rvgn1zI | Nghe giảng kĩ về nhân vật Dế Mèn và bài học cậu rút ra.
   - nlGXRKgD7T8 | Bài giảng trên kênh VietJack Tiểu học & THCS.

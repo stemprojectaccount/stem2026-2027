@@ -2,6 +2,8 @@
 id: van-6-2-item-036
 title: Bài tập làm văn (trích Nhóc Ni-cô-la: Những chuyện chưa kể, Rơ-nê Gô-xi-nhi và Giăng-giắc Xăng-pê)
 images:
+  - Sempé - Expo Petit Nicolas - Mairie du IVe, Paris (14474453683).jpg | Triển lãm tranh minh họa truyện Nhóc Ni-cô-la
+  - Sempé - Expo Petit Nicolas - Mairie du IVe, Paris (14474453683) (cropped).jpg | Họa sĩ Xăng-pê tại triển lãm Nhóc Ni-cô-la
 videos:
   - LQm4bckvnO4 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:

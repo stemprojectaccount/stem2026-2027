@@ -2,6 +2,12 @@
 id: van-6-2-item-006
 title: Thực hành tiếng Việt
 images:
+  - Dong Son Bronze Drum (9980530256).jpg | Hiện vật trống đồng Đông Sơn trưng bày bảo tàng
+  - Hoavantrongdong.jpg | Hình tròn họa tiết khắc trên mặt trống đồng
+  - Trong dong Dong Son.jpg | Chiếc trống đồng Đông Sơn có nhiều hoa văn
+  - Co Loa drums.JPG | Trống đồng cổ tìm thấy tại vùng Cổ Loa
+  - Vietnamese calligraphy in Ecopark 2016 03.jpg | Chữ thư pháp tiếng Việt viết trên nền giấy
+  - Ông đồ bán câu đối tết, thập niên 1920.jpg | Ảnh tư liệu ông đồ ngồi viết câu đối
 videos:
 ---
 ## Mục tiêu

@@ -4,6 +4,7 @@ title: Yêu thương và chia sẻ
 nguon: gemini
 timanh: love and sharing; kind children helping
 images:
+  - Children Sharing Candy.jpg | Hai em nhỏ đang chia sẻ kẹo
 videos:
 ---
 ## Mục tiêu

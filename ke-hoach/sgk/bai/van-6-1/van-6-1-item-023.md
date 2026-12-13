@@ -4,6 +4,8 @@ title: Viết đoạn văn ghi lại cảm xúc về một bài thơ có yếu t
 nguon: gemini
 timanh: writing student; diary open
 images:
+  - Escribe.jpg | Bàn tay viết cảm xúc vào sổ tay
+  - Student writing in field notebook (25630489366).jpg | Học sinh đang ghi chép vào quyển vở
 videos:
   - IrAQGQb0QNw | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---

@@ -4,6 +4,8 @@ title: Trái Đất – ngôi nhà chung
 nguon: gemini
 timanh: planet Earth; nature environment
 images:
+  - The Earth seen from Apollo 17.jpg | Hành tinh Trái Đất xanh chụp từ không gian
+  - The Blue Marble 4463x4163.jpg | Toàn cảnh Trái Đất nhìn từ tàu vũ trụ
 videos:
   - Jn1dDLBavtA | Bài giảng cùng bài trên YouTube.
 ---

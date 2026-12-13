@@ -5,6 +5,7 @@ checked: yes
 nguon: gemini
 timanh: circle arc chord math; geometry student studying
 images:
+  - ArcIllustrateChordDimentions.png | Hình vẽ cung và dây của đường tròn
 videos:
   - HEsth4s9Toc | Bài giảng cùng bài trên YouTube.
   - qxl2KQrAOgc | Bài giảng trên kênh VietJack Tiểu học & THCS.

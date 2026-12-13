@@ -2,6 +2,13 @@
 id: van-6-2-unit-8
 title: Khác biệt và gần gũi
 images:
+  - DGJ 1518 - Kids are the same everywhere. (3482847245).jpg | Hai em nhỏ cười tươi bên nhau rất thân thiết
+  - Enfants K'ho à Lang Dinh An.JPG | Nhóm trẻ em dân tộc Cơ Ho ngồi bên nhau
+  - Hmong Kid.jpg | Em bé người H'Mông mặc trang phục thổ cẩm
+  - Petite fille de la communauté cham (Chau Doc, Vietnam) (6620664351).jpg | Bé gái cộng đồng người Chăm cười rạng rỡ
+  - Tả Van的紅頭瑤.jpg | Các em nhỏ dân tộc Dao Đỏ mặc áo truyền thống
+  - Chơi ô ăn quan (Trường Sa).jpg | Nhóm trẻ em ngồi quây quần chơi ô ăn quan
+  - Peaceful children (4014167635).jpg | Các em nhỏ ngồi cạnh nhau với nụ cười hiền hòa
 videos:
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-6-tap-hai.4699846798

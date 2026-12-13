@@ -3,6 +3,8 @@ id: van-6-1-item-025
 title: Trình bày ý kiến về một vấn đề trong đời sống gia đình
 nguon: gemini
 images:
+  - Family Dinner.jpg | Các thành viên gia đình trò chuyện cùng nhau
+  - Father and son spending time on the beach.jpg | Hai cha con cùng đi dạo trên biển
 videos:
   - kEJZHQYd0e0 | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - WyzSjyPH1Sw | Bài giảng trên kênh VietJack Tiểu học & THCS.

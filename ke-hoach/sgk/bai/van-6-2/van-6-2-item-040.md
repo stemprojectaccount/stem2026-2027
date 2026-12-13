@@ -4,6 +4,8 @@ title: Trình bày ý kiến về một hiện tượng (vấn đề) đời s�
 nguon: gemini
 timanh: student speaking in class; school presentation
 images:
+  - First day of Spring 2018 semester (24717488467).jpg | Học sinh tham gia lớp học thuyết trình trước lớp
+  - HKU campus at a Student public speaking evening Nov-2012.jpg | Sinh viên phát biểu trong buổi thuyết trình
 videos:
   - Q4YsnztquaU | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---

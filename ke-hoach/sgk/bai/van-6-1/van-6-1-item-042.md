@@ -4,6 +4,9 @@ title: Lắc-ki thực sự may mắn (trích Chuyện con mèo dạy hải âu 
 nguon: gemini
 timanh: seagull chick learning to fly; cat and seagull friendship
 images:
+  - Luis Sepúlveda 2014.jpg | Chân dung nhà văn Luis Sepúlveda năm 2014
+  - Seagull flying (4).jpg | Chim hải âu sải cánh bay trên biển
+  - Marguerite au chat noir, par Henri Matisse.jpg | Tranh vẽ cô gái cùng chú mèo đen
 videos:
   - jTMwlxap2aw | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - KXmy0G7x39M | Bài giảng trên kênh VietJack Tiểu học & THCS.

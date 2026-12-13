@@ -4,6 +4,9 @@ title: Mây và sóng (Ra-bin-đơ-ra-nát Ta-go)
 nguon: gemini
 timanh: cloud wave child mother; indian poet poem
 images:
+  - Rabindranath Tagore.jpg | Chân dung nhà thơ Ấn Độ Rabindranath Tagore
+  - Monsoon clouds in Bengal India.jpg | Những đám mây lớn trên bầu trời chiều
+  - Ocean waves.jpg | Những con sóng biển đang cuộn trào
 videos:
   - uEAsSNsjkCI | Bài giảng cùng bài trên YouTube.
   - 3pvAJGg5b9g | Bài giảng trên kênh VietJack Tiểu học & THCS.

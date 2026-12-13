@@ -3,6 +3,9 @@ id: van-6-1-item-007
 title: Bắt nạt (Nguyễn Thế Hoàng Linh)
 timanh: baby rabbit; wasabi paste
 images:
+  - School No Bullying Sign.jpg | Biển báo chống bắt nạt tại trường học
+  - Baby-rabbit.jpg | Chú thỏ con nhỏ ngồi trên bãi cỏ
+  - Wasabi paste.jpg | Phần mù tạt xanh đặt trong đĩa nhỏ
 videos:
   - E5FIpVkalU8 | Nghe giảng về giọng thơ vui và thông điệp chống bắt nạt.
   - R5R6s991HIU | Bài giảng trên kênh VietJack Tiểu học & THCS.

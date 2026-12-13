@@ -5,6 +5,8 @@ checked: yes
 nguon: gemini
 timanh: quadratic graph parabola; math classroom student
 images:
+  - Parabola.svg | Đồ thị hình parabol của hàm bậc hai
+  - Quadratic Bezier parabola equivalence.svg | Đường cong parabol và các tiếp tuyến
 videos:
   - peu5avSB6xA | Bài giảng cùng bài trên YouTube.
   - 9FUaKhvfU50 | Bài giảng trên kênh VietJack Tiểu học & THCS.

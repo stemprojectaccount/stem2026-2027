@@ -4,6 +4,7 @@ title: Thách thức đầu tiên: Mỗi ngày một cuốn sách
 nguon: gemini
 timanh: reading a book; student studying
 images:
+  - Girl reading a book (31986460391).jpg | Cô bé chăm chú đọc cuốn sách trên tay
 videos:
 ---
 ## Mục tiêu

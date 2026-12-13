@@ -5,6 +5,8 @@ checked: yes
 nguon: gemini
 timanh: circle sector; math geometry
 images:
+  - Circle arc.svg | Hình vẽ cung tròn và hình quạt tròn
+  - Pentagonal annulus.svg | Hình vành khuyên đa giác đồng tâm
 videos:
   - QPxl4NVi_5M | Bài giảng cùng bài trên YouTube.
   - Ev7lfL_mvsg | Bài giảng trên kênh VietJack Tiểu học & THCS.

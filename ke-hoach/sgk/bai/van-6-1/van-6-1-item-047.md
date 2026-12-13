@@ -2,6 +2,7 @@
 id: van-6-1-item-047
 title: Thực hành tiếng Việt
 images:
+  - Vietnamese calligraphy.jpg | Nét chữ thư pháp tiếng Việt trên giấy
 videos:
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-6-tap-mot.4699839775

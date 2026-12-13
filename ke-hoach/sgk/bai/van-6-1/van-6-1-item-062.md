@@ -2,6 +2,7 @@
 id: van-6-1-item-062
 title: Thực hành tiếng Việt
 images:
+  - Phong Nha-Ke Bang cave3.jpg | Bên trong hang động Phong Nha Kẻ Bàng
 videos:
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-6-tap-mot.4699839775

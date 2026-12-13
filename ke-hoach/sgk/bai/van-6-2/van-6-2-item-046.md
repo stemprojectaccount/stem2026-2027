@@ -2,6 +2,8 @@
 id: van-6-2-item-046
 title: Trái Đất – cái nôi của sự sống (Hồ Thanh Trang)
 images:
+  - The Earth seen from Apollo 17.jpg | Trái Đất xanh bao quanh bởi mây và đại dương
+  - Ocean coral reef.jpg | Rạn san hô và sinh vật dưới đáy đại dương
 videos:
   - Qfb0ra1S2Jg | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:

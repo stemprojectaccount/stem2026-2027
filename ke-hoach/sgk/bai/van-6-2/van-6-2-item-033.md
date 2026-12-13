@@ -4,6 +4,12 @@ title: Thực hành tiếng Việt
 nguon: gemini
 timanh: vietnamese classroom discussion; students talking together
 images:
+  - Classroom in Vietnam.jpg | Học sinh ngồi ngay ngắn học tập trong lớp học
+  - Lớp học chữ Khmer hè.jpg | Học sinh ngồi viết bài trong lớp học mùa hè
+  - KHAIGIANGLSTS.jpg | Học sinh tập trung tham dự lễ khai giảng năm học
+  - Lernejanoj dum ekskurso en la Palaco de Sendependeco (Ho-Ĉi-Min-urbo).jpg | Nhóm học sinh đi tham quan học tập ngoại khóa
+  - Tặng sách cho trẻ em nghèo hiếu học Kà Dăng (Quảng Nam) - một trong số nhiều hoạt động trách nhiệm cộng đồng của sinh viên Đại học Đông Á.jpg | Các em học sinh vui mừng cầm sách mới trên tay
+  - Kindergarten in VN.jpg | Các bạn nhỏ ngồi học cùng nhau trong phòng lớp
 videos:
 ---
 ## Mục tiêu

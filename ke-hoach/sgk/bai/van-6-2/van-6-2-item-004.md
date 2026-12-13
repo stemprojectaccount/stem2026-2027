@@ -2,6 +2,12 @@
 id: van-6-2-item-004
 title: Thực hành tiếng Việt
 images:
+  - Van Mieu han tu 5412926827 072c42c3a1 t.jpg | Người viết chữ thư pháp tại Văn Miếu
+  - Vietnamese calligraphy in Ecopark 2016 01.jpg | Bức thư pháp chữ Việt treo trên giấy đỏ
+  - Vietnamese calligraphy in Ecopark 2016 02.jpg | Các tác phẩm thư pháp chữ Quốc ngữ trưng bày
+  - Ông đồ viết câu đối tết.jpg | Ông đồ cầm bút lông viết chữ trên giấy
+  - Hùng miếu kỉ niệm bi (雄廟紀念碑).jpg | Tấm bia đá khắc chữ cổ tại Đền Hùng
+  - Hùng Vương từ khảo (雄王祠考).jpg | Trang sách cổ ghi chép về thời Hùng Vương
 videos:
 ---
 ## Mục tiêu

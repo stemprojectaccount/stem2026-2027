@@ -4,6 +4,8 @@ title: Tóm tắt bằng sơ đồ nội dung của một văn bản đơn giả
 nguon: gemini
 timanh: mind map, drawing notes
 images:
+  - Mindmap.svg | Sơ đồ tư duy tóm tắt ý bằng nhánh màu
+  - Icons8 flat mind map.svg | Biểu tượng sơ đồ tư duy kết nối các ý
 videos:
 ---
 ## Mục tiêu

@@ -2,6 +2,7 @@
 id: van-6-1-item-004
 title: Thực hành tiếng Việt
 images:
+  - Student writing in field notebook (25630489366).jpg | Học sinh đang viết bài vào sổ tay
 videos:
   - kd73LpLElAY | Chữa từng bài tập về từ đơn, từ phức, nghĩa của từ và so sánh.
 ---

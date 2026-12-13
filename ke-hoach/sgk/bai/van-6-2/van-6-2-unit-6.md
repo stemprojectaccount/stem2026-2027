@@ -3,6 +3,15 @@ id: van-6-2-unit-6
 title: Chuyện kể về những người anh hùng
 timanh: Giong Festival Vietnam; Hung Kings Temple
 images:
+  - Cổng đền Hùng (Phú Thọ).jpg | Cổng vào khu di tích lịch sử Đền Hùng
+  - Đền Hùng, đền Thượng.jpg | Ngôi đền Thượng trên đỉnh núi khu Đền Hùng
+  - Đền Hùng, đền Trung.jpg | Kiến trúc mái ngói cổ kính tại đền Trung
+  - Đền Hùng, đền Hạ.jpg | Mặt tiền đền Hạ trong khu di tích Đền Hùng
+  - Mausoleum of Hung King.JPG | Lăng vua Hùng bằng đá trên núi Nghĩa Lĩnh
+  - Trống đồng Đông Sơn.svg | Hoa văn mặt trống đồng Đông Sơn cổ đại
+  - Ba trieu cuoi voi.jpg | Tranh Đông Hồ vẽ Bà Triệu cưỡi voi chiến
+  - Hai ba trung Dong Ho painting.jpg | Tranh Đông Hồ vẽ Hai Bà Trưng ra trận
+  - Ngô Quyền đại phá quân Nam Hán trên sông Bạch Đằng.jpg | Tranh dân gian cảnh trận chiến trên sông Bạch Đằng
 videos:
 ---
 ## Mục tiêu

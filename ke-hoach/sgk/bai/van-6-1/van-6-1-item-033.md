@@ -4,6 +4,8 @@ title: Gió lạnh đầu mùa (Thạch Lam)
 nguon: gemini
 timanh: Thạch Lam Gió lạnh đầu mùa; winter cold charity Vietnamese literature
 images:
+  - Portrait of writer Thạch Lam.jpg | Chân dung nhà văn Việt Nam Thạch Lam
+  - Hanoi Train Street (51955804948).jpg | Dãy nhà cổ dọc đường phố Hà Nội
 videos:
   - JR-0eMcOJI0 | Bài giảng cùng bài trên YouTube.
   - p6RuYRp54ZI | Bài giảng trên kênh VietJack Tiểu học & THCS.

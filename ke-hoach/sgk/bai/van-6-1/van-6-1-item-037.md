@@ -4,6 +4,7 @@ title: Viết bài văn kể lại một trải nghiệm của em
 nguon: gemini
 timanh: writing workshop; student journaling
 images:
+  - Student writing in field notebook (25630489366).jpg | Học sinh đang viết vào cuốn sổ tay
 videos:
 ---
 ## Mục tiêu

@@ -4,6 +4,7 @@ title: Thực hành tiếng Việt
 nguon: gemini
 timanh: vietnamese countryside river; traditional bamboo village
 images:
+  - Bamboo Village, Xuan Dieu Street, Hanoi (7069140007).jpg | Bụi tre xanh rợp bóng bên đường phố
 videos:
 ---
 ## Mục tiêu

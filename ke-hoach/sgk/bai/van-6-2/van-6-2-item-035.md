@@ -4,6 +4,8 @@ title: Thực hành tiếng Việt
 nguon: gemini
 timanh: vietnamese classroom lesson. grammar study
 images:
+  - Students taking lesson in a classroom in the Anglo-Vernacular School in Karachi in 1873.jpg | Học sinh ngồi học tập trong lớp học
+  - Students with Special Needs in an Egyptian Classroom.jpg | Giáo viên tương tác với học sinh trong lớp
 videos:
 ---
 ## Mục tiêu

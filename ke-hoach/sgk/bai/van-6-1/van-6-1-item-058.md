@@ -2,6 +2,10 @@
 id: van-6-1-item-058
 title: Hành trình của bầy ong (Nguyễn Đức Mậu)
 images:
+  - Apis mellifera scutellata on a Nymphaea flower in the Jardim Botânico de São Paulo.jpg | Con ong mật đậu trên cánh hoa súng
+  - European honey bee extracts nectar.jpg | Ong mật đang hút mật từ bông hoa
+  - Western honey bee on a honeycomb.jpg | Con ong mật bám trên bánh tổ ong
+  - Apis mellifera Honeybee hive in arboreal termite mound 7th Brigade Park Chermside P1080217.jpg | Đàn ong mật làm tổ trong thân cây
 videos:
   - oLQwLbU7vj4 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:

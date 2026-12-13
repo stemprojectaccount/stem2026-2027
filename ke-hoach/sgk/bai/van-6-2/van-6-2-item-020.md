@@ -2,6 +2,12 @@
 id: van-6-2-item-020
 title: Thực hành tiếng Việt
 images:
+  - Kreado de pentraĵo en vilaĝo Đông Hồ 01.jpg | Nghệ nhân in tranh khắc gỗ tại làng Đông Hồ
+  - Pentraĵoj en vilaĝo Đông Hồ 01.jpg | Nhiều bức tranh dân gian Đông Hồ treo trên tường
+  - Chơi chim.JPG | Tranh dân gian Đông Hồ vẽ cảnh chơi chim
+  - Tranh Đông Hồ - Cá chép.jpg | Tranh Đông Hồ vẽ con cá chép nhìn mặt trăng
+  - Sân gà.JPG | Tranh dân gian vẽ đàn gà kiếm ăn ngoài sân
+  - Mục đồng thả diều.JPG | Tranh Đông Hồ vẽ cậu bé vừa chăn trâu vừa thả diều
 videos:
 ---
 ## Mục tiêu

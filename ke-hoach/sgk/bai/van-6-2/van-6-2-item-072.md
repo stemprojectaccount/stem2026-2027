@@ -4,6 +4,9 @@ title: Về đích: Ngày hội với sách
 nguon: gemini
 timanh: book fair exhibition; students reading books
 images:
+  - Book festival 9050040.jpg | Độc giả đọc sách tại lễ hội sách quốc gia
+  - Tehran International Book Fair 0648.jpg | Không gian triển lãm và gian hàng tại hội sách
+  - Patrick Cockburn - Gothenburg Book Fair 2016.jpg | Tác giả ký tặng sách trong khuôn khổ hội sách
 videos:
 ---
 ## Mục tiêu

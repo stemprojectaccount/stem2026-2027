@@ -4,6 +4,7 @@ title: Trình bày suy nghĩ về tình cảm của con người với quê hư�
 nguon: gemini
 timanh: home village landscape; countryside emotions
 images:
+  - Paddy field, Vietnam.jpg | Khung cảnh đồng quê lúa xanh Việt Nam
 videos:
   - 1vt7nGl8hZM | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - L6-F-u3U7fo | Bài giảng trên kênh VietJack Tiểu học & THCS.

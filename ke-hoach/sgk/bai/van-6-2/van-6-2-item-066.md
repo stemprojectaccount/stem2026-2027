@@ -4,6 +4,8 @@ title: Phiêu lưu cùng trang sách
 nguon: gemini
 timanh: book adventure reading; children reading books
 images:
+  - Child and adult point to pages in an open book during a daytime reading.jpg | Khám phá nội dung qua từng trang sách mở
+  - Reading books in a library with child.jpg | Trẻ nhỏ đọc sách khám phá tri thức tại thư viện
 videos:
 ---
 ## Mục tiêu

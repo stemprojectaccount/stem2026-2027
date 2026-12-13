@@ -4,6 +4,8 @@ title: Con chào mào (Mai Văn Phấn)
 nguon: gemini
 timanh: bird cherry tree; small bird singing
 images:
+  - Red Whiskered Bulbul (7145685829).jpg | Chim chào mào có mào đen má đỏ
+  - Red Whiskered Bulbul Facts 03.jpg | Chú chim chào mào đậu trên cành cây
 videos:
   - 4KJruYnsmCc | Bài giảng cùng bài trên YouTube.
   - _nY1HM7fUM8 | Bài giảng trên kênh VietJack Tiểu học & THCS.

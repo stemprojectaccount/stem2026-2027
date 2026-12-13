@@ -3,6 +3,14 @@ id: van-6-2-item-009
 title: Viết bài văn thuyết minh thuật lại một sự kiện
 timanh: Vietnamese village festival; tug of war festival Vietnam
 images:
+  - Mua lan.JPG | Màn biểu diễn múa lân sôi động trên đường phố
+  - Trung thu in 2014.jpg | Trẻ em vui chơi trong không khí Tết Trung thu
+  - CoTrungThu031020091810.jpg | Mâm cỗ hoa quả bày trong dịp Tết Trung thu
+  - Liền anh nhí - hội Lim, Bắc Ninh.JPG | Bé trai mặc áo dài khăn đóng tại hội Lim
+  - Trung tâm lễ hội đền Hùng 18-09-2015 1.jpg | Quảng trường trung tâm tổ chức lễ hội Đền Hùng
+  - Trung tâm lễ hội đền Hùng 18-09-2015 2.jpg | Không gian rộng lớn tại trung tâm lễ hội
+  - Đấu vật.JPG | Tranh Đông Hồ vẽ cảnh đấu vật ngày hội
+  - Chọi trâu Hải Lựu 2011.JPG | Hai chú trâu thi đấu trong lễ hội dân gian
 videos:
   - cNlpFlCQl0I | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---

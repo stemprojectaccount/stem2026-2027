@@ -4,6 +4,14 @@ title: Vua chích choè
 nguon: gemini
 timanh: King Thrushbeard fairy tale; angry princess story
 images:
+  - Arthur Rackham King Thrushbeard.jpg | Tranh minh họa truyện Vua chích choè của Rackham
+  - King Thrushbeard (Fogel).jpg | Tranh vẽ minh họa nhân vật trong Vua chích choè
+  - King Thrushbeard by Johann-Mithlinger-Siedlung.jpg | Tác phẩm nghệ thuật minh họa truyện Vua chích choè
+  - Otto Ubbelohde - König Drosselbart.jpg | Tranh nét đen trắng minh họa Vua chích choè
+  - Otto Ubbelohde - König Drosselbart 2.jpg | Tranh minh họa cảnh công chúa trong Vua chích choè
+  - Rudolf Schiestl Wanderer und Prinzessin.jpg | Tranh vẽ công chúa và người hát rong đi đường
+  - Hey Märchen 044.jpg | Tranh vẽ công chúa bên những món đồ gốm
+  - Hey Märchen 045.jpg | Tranh minh họa khung cảnh truyện Vua chích choè
 videos:
   - kf4GSxplEVc | Bài giảng cùng bài trên YouTube.
   - WA3cAxAVFaI | Bài giảng trên kênh VietJack Tiểu học & THCS.

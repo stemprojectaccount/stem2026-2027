@@ -2,6 +2,9 @@
 id: van-6-1-item-021
 title: Bức tranh của em gái tôi (Tạ Duy Anh)
 images:
+  - Child painting with watercolors on paper at a wooden table.jpg | Em nhỏ đang vẽ tranh bằng màu nước
+  - Watercolor (31577017-b25e-552c-57b6-6cc52f17870e).jpg | Bức tranh màu nước vẽ ngôi nhà đỏ
+  - 100 water colors by easel artists of the New York City WPA Art Project LCCN98514340.jpg | Áp phích triển lãm tranh vẽ màu nước
 videos:
   - kLh4txWhnRQ | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
   - MWwMLdJbwqc | Bài giảng trên kênh VietJack Tiểu học & THCS.

@@ -4,6 +4,13 @@ title: Xem người ta kìa! (Lạc Thanh)
 nguon: gemini
 timanh: people talking; group of students
 images:
+  - Children Hanoi Vietnam.JPG | Nhóm trẻ em trò chuyện vui vẻ tại Hà Nội
+  - Childrens in Da Lat 1.jpg | Các bạn nhỏ đứng chụp ảnh cùng nhau ở Đà Lạt
+  - Girl and Boy - Khang Ninh Commune - Ba Be - Vietnam (48107571686).jpg | Hai bạn nhỏ đứng cạnh nhau trước hiên nhà gỗ
+  - Kids with Bike - Near Nguom Ngao Cave - Cao Bang Province - Vietnam (48119883697).jpg | Hai bạn nhỏ đẩy xe đạp cùng nhau trên đường làng
+  - Recess.jpg | Học sinh vui chơi trò chuyện trong giờ ra chơi
+  - Vietnamese kids.jpg | Nhóm bạn nhỏ cười nói hồn nhiên ngoài trời
+  - Chụp hình lưu niệm.JPG | Nhóm bạn nhỏ đứng gần nhau chụp ảnh kỷ niệm
 videos:
   - s-1gGRl4_4M | Bài giảng cùng bài trên YouTube.
   - nv8D6hul7Tw | Bài giảng trên kênh VietJack Tiểu học & THCS.

@@ -3,6 +3,12 @@ id: van-6-2-item-007
 title: Ai ơi mồng 9 tháng 4 (Anh Thư)
 timanh: Giong Festival Phu Dong; Phu Dong temple gate
 images:
+  - Hội Gióng1.jpg | Màn múa cờ truyền thống tại Hội Gióng
+  - Hội Gióng2.jpg | Đoàn rước kiệu đông người trong Hội Gióng
+  - Tranh Đông Hồ vẽ Phù Đổng Thiên Vương.jpg | Tranh Đông Hồ vẽ Thánh Gióng cầm bụi tre
+  - 2023-12-10 Statue of Phù Đổng Thiên Vương, Saigon 03.jpg | Tượng Thánh Gióng cưỡi ngựa nhìn từ phía trước
+  - 2023-12-10 Statue of Phù Đổng Thiên Vương, Saigon 04.jpg | Cận cảnh tượng Thánh Gióng và con ngựa chiến
+  - 2023-12-10 Phù Đổng Roundabout (Ngã sáu Phù Đổng) 01.jpg | Tượng đài Thánh Gióng giữa bùng binh đông xe
 videos:
   - rLqM2eThung | Bài giảng đi theo từng phần của văn bản về hội Gióng, xem để nắm các hoạt động chính và cách văn bản trình bày.
   - U4fKJwIikVM | Bài giảng trên kênh VietJack Tiểu học & THCS.

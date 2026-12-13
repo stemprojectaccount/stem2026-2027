@@ -2,6 +2,7 @@
 id: van-6-1-item-053
 title: Viết đoạn văn thể hiện cảm xúc về một bài thơ lục bát
 images:
+  - Student writing in field notebook (25630489366).jpg | Học sinh ghi chép bài trong sổ tay
 videos:
   - uE5k4iv5U5E | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:

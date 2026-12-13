@@ -4,6 +4,7 @@ title: Viết biên bản một cuộc họp, cuộc thảo luận
 nguon: gemini
 timanh: meeting minutes template; group discussion note
 images:
+  - Education Session group discussion 01.jpg | Nhóm người ngồi thảo luận và ghi chép cuộc họp
 videos:
   - vZBNzE7bAB8 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---

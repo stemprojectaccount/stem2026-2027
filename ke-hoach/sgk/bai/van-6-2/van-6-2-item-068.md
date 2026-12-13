@@ -4,6 +4,7 @@ title: Thách thức thứ hai: Sáng tạo cùng tác giả
 nguon: gemini
 timanh: teen reading book; creative book project
 images:
+  - Person writing in a notebook while sitting at a desk.jpg | Người ngồi bàn viết sáng tạo vào cuốn sổ
 videos:
 ---
 ## Mục tiêu

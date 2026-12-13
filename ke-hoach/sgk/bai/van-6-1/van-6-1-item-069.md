@@ -2,6 +2,14 @@
 id: van-6-1-item-069
 title: Chia sẻ một trải nghiệm về nơi em sống hoặc từng đến
 images:
+  - Thành cổ HN.jpg | Cổng thành cổ kính tại Hà Nội
+  - Hội An lantern festival (45536262991).jpg | Đèn lồng thắp sáng buổi tối ở Hội An
+  - 20190926 Ha Long Bay-1.jpg | Núi đá vôi nổi lên trên vịnh Hạ Long
+  - A view of Ha Long Bay from the high point of Sun Sot cave (31520203451).jpg | Toàn cảnh vịnh Hạ Long nhìn từ trên cao
+  - Bai Chay beach, Ha Long, Vietnam, 20240129 0915 3958.jpg | Bờ cát và nước biển tại bãi biển Bãi Cháy
+  - Terraced fields Sa Pa 6.jpg | Ruộng bậc thang xanh mướt vùng núi Sa Pa
+  - Cat Tien National Park.jpg | Cảnh quan thiên nhiên tại vườn quốc gia Cát Tiên
+  - Dong que 2.jpg | Khung cảnh đồng quê yên bình với ruộng lúa
 videos:
   - urmMGazfZpk | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:

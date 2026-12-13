@@ -2,6 +2,10 @@
 id: van-6-2-item-065
 title: Gặp gỡ tác giả
 images:
+  - Author-reading-childrens-books-with-the-students-352027596165.jpg | Tác giả ngồi đọc sách thiếu nhi cùng học sinh
+  - Sid Fleischman reading to kids.jpg | Nhà văn ngồi sàn thư viện đọc sách cho trẻ
+  - Christopher Moore book signing.jpg | Tác giả ký tặng sách cho độc giả tại sự kiện
+  - Stephen Fry Book Signing.jpg | Tác giả giao lưu và ký tặng sách cho người đọc
 videos:
   - c7XdT4QgOn4 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:

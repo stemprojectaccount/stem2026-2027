@@ -2,6 +2,8 @@
 id: van-6-1-item-063
 title: Hang Én (Hà My)
 images:
+  - Hang Én Cave - 201505 - JB.jpg | Cửa hang Én rộng lớn ở Quảng Bình
+  - K50 Waterfall Kon Chu Rang Nature Reserve Gia Lai Vietnam.png | Thác nước trắng xóa chảy giữa rừng xanh
 videos:
   - EDeCE3yUI70 | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
   - 2U6YQ3pN1zg | Bài giảng trên kênh VietJack Tiểu học & THCS.

@@ -4,6 +4,8 @@ title: Thực hành tiếng Việt
 nguon: gemini
 timanh: vietnamese family dinner; children playing toys
 images:
+  - Family Dinner.jpg | Cả gia đình cùng ngồi ăn bữa tối
+  - Children playing at a community learning center where parents are teachers for their children 011.jpg | Trẻ em cùng chơi đồ chơi với nhau
 videos:
 ---
 ## Mục tiêu

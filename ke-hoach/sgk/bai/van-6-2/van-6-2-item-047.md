@@ -4,6 +4,7 @@ title: Thực hành tiếng Việt
 nguon: gemini
 timanh: earth environment; green forest
 images:
+  - Tropical rain forest.jpg | Khu rừng mưa nhiệt đới xanh tươi tự nhiên
 videos:
 ---
 ## Mục tiêu

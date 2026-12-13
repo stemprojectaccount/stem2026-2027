@@ -3,6 +3,15 @@ id: van-6-2-item-014
 title: Bánh chưng, bánh giầy
 timanh: banh chung; banh giay Vietnamese cake
 images:
+  - Banh chung.jpg | Bánh chưng vuông màu xanh đặt trên đĩa trắng
+  - Banh chung 1.JPG | Bánh chưng vuông gói lá dong buộc lạt tre
+  - Banh chung vuong.jpg | Hai chiếc bánh chưng vuông vức gói lá xanh
+  - Goi banh chung.jpg | Bàn tay đang gói bánh chưng bằng lá dong
+  - Goi banh chung (dung khuon).jpg | Chiếc bánh chưng đang gói bằng khuôn gỗ vuông
+  - Nguyen lieu banh chung.jpg | Gạo nếp, đậu xanh và lá dong gói bánh
+  - Nồi bánh chưng.JPG | Những chiếc bánh chưng xếp đầy trong nồi luộc
+  - Bánh giầy ngọt.jpg | Những chiếc bánh giầy tròn màu trắng đặt đĩa
+  - Bánh dày chả, tháng 9 năm 2018 (1).jpg | Bánh giầy tròn trắng kẹp miếng chả lụa
 videos:
   - bR8imjR9co4 | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - Ylf-PJqPfnE | Bài giảng trên kênh VietJack Tiểu học & THCS.

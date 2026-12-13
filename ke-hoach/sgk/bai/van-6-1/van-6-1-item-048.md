@@ -4,6 +4,7 @@ title: Chuyện cổ nước mình (Lâm Thị Mỹ Dạ)
 nguon: gemini
 timanh: vietnamese folk tale book; traditional story bookshelf
 images:
+  - Tranh Đông Hồ vẽ Phù Đổng Thiên Vương.jpg | Tranh Đông Hồ vẽ Phù Đổng Thiên Vương
 videos:
   - okQ10mQSoqI | Bài giảng cùng bài trên YouTube.
   - -V3rO9KjVjM | Bài giảng trên kênh VietJack Tiểu học & THCS.

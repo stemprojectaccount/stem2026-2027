@@ -4,6 +4,7 @@ title: Thực hành tiếng Việt
 nguon: gemini
 timanh: middle school Vietnamese classroom; grammar exercise book
 images:
+  - General Reader (普通讀本 - Phổ thông độc bản) - Phạm Quang Sán (范光璨) Duy Tân 4 (維新四年, 1911) 04.jpg | Trang sách giáo khoa tiếng Việt xưa
 videos:
 ---
 ## Mục tiêu

@@ -3,6 +3,8 @@ id: van-6-1-item-009
 title: Viết bài văn kể lại một trải nghiệm của em
 timanh: student writing notebook; stone bench schoolyard
 images:
+  - Student writing in field notebook (25630489366).jpg | Học sinh cầm bút viết vào quyển sổ
+  - Escribe.jpg | Bàn tay đang ghi chép bằng bút chì
 videos:
   - hUCjYtrcMUo | Hướng dẫn từng bước tìm ý, lập dàn ý và viết bài kể trải nghiệm.
 ---

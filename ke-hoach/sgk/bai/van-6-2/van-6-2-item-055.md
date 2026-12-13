@@ -4,6 +4,10 @@ title: Thảo luận về giải pháp khắc phục nạn ô nhiễm môi trư�
 nguon: gemini
 timanh: environmental pollution solutions; group discussion skills
 images:
+  - Environmental pollution (water pollution).jpg | Mặt nước hồ bị ô nhiễm bởi rác thải
+  - Water Pollution with Trash Disposal of Waste at the Garbage Beach.jpg | Rác thải nhựa chất đống gây ô nhiễm bãi biển
+  - Recycling bins.JPG | Các thùng rác phân loại phục vụ tái chế
+  - A critical review of the current progress of plastic waste recycling technology in structural materials.jpg | Sơ đồ quy trình tái chế rác thải nhựa
 videos:
   - _bGgmvBjciE | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---

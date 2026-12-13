@@ -4,6 +4,7 @@ title: Tiếng cười không muốn nghe (Minh Đăng)
 nguon: gemini
 timanh: reading a funny story; boy laughing at friend
 images:
+  - St. Nicholas (serial) (1873) (14784276385).jpg | Tranh minh họa câu chuyện thiếu nhi có tiếng cười
 videos:
   - Jxqr7Zxvs5Y | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - 5Tj00Maseo0 | Bài giảng trên kênh VietJack Tiểu học & THCS.

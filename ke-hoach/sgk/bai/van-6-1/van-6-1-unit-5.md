@@ -2,6 +2,7 @@
 id: van-6-1-unit-5
 title: Những nẻo đường xứ sở
 images:
+  - Halong Bay in Vietnam.jpg | Vịnh Hạ Long với các đảo đá vôi
 videos:
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-6-tap-mot.4699839775

@@ -5,6 +5,8 @@ checked: yes
 nguon: gemini
 timanh: cubic root math; cube number calculation
 images:
+  - Cube-root function.svg | Đồ thị hàm số căn bậc ba
+  - Cube and doubled cube.svg | Hai hình lập phương có thể tích khác
 videos:
   - oT-TcBCf75I | Bài giảng cùng bài trên YouTube.
   - mmu-3k-Iu3M | Bài giảng trên kênh VietJack Tiểu học & THCS.

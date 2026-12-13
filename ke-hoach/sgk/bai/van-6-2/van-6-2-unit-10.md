@@ -4,6 +4,8 @@ title: Cuốn sách tôi yêu
 nguon: gemini
 timanh: children reading books; library with students
 images:
+  - Reading books in a library with child.jpg | Trẻ em đọc sách cùng người lớn trong thư viện
+  - Bookshelf browsing in a cozy library.jpg | Người chọn sách bên kệ gỗ trong thư viện
 videos:
   - BbhZaWwo4W4 | Bài giảng cùng bài trên YouTube.
 ---

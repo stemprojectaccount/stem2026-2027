@@ -3,6 +3,10 @@ id: van-6-1-item-005
 title: Nếu cậu muốn có một người bạn... (trích Hoàng tử bé, Ăng-toan đơ Xanh-tơ Éc-xu-pe-ri)
 timanh: red fox portrait; golden wheat field
 images:
+  - Antoine de Saint-Exupéry.jpg | Chân dung nhà văn Antoine de Saint-Exupéry
+  - Terre des hommes, de Antoine de Saint Exupéry, aux éditions Gallimard, 1939.JPG | Bìa sách cũ của Antoine de Saint-Exupéry
+  - Vulpes-vulpes.jpg | Ảnh chụp một con cáo đỏ ngoài tự nhiên
+  - Golden Wheat Field.jpg | Cánh đồng lúa mì chín vàng rực
 videos:
   - Ej9sWcSYAL0 | Giảng kĩ cuộc trò chuyện giữa hoàng tử bé và con cáo.
   - Tk2aD35HFbM | Bài giảng trên kênh VietJack Tiểu học & THCS.

@@ -4,6 +4,12 @@ title: Viết bài văn đóng vai nhân vật kể lại một truyện cổ t�
 nguon: gemini
 timanh: storytelling fairy tale; character costume drama
 images:
+  - Das tapfere Schneiderlein - Friedrich König (1908).jpg | Tranh minh họa nhân vật chàng thợ may dũng cảm
+  - Artuš Scheiner - O labuti.jpg | Tranh minh họa nhân vật cổ tích bên thiên nga
+  - Artuš Scheiner - O mluvicím ptáku.jpg | Tranh vẽ nhân vật cổ tích gặp chú chim biết nói
+  - Prezzemolina opens the Scatola del Bel-Giullare - title.jpg | Tranh vẽ cô gái mở chiếc hộp kỳ diệu
+  - Prince Hassan and the Ogre.png | Tranh vẽ hoàng tử đối mặt với người khổng lồ
+  - Stonesoup.png | Tranh minh họa cảnh nấu súp đá truyện dân gian
 videos:
   - r8j_plnu6zE | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---

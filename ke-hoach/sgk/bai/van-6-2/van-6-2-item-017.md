@@ -3,6 +3,13 @@ id: van-6-2-item-017
 title: Thạch Sanh
 timanh: banyan tree Vietnam; dan bau instrument
 images:
+  - Dan nguyet (two-stringed lute) - Vietnam Museum of Ethnology - Hanoi, Vietnam - DSC02533.JPG | Chiếc đàn nguyệt hai dây trưng bày bảo tàng
+  - Dan Nguyet (Vietnamese moon lute).jpg | Đàn nguyệt thùng tròn truyền thống của Việt Nam
+  - Dan bau (monochord) - Vietnam Museum of Ethnology - Hanoi, Vietnam - DSC02538.JPG | Cây đàn bầu một dây bằng gỗ trưng bày
+  - Ðàn Bầu.jpg | Chiếc đàn bầu truyền thống đặt trên giá đỡ
+  - Thiếu nữ chơi đàn bầu.JPG | Người nghệ sĩ đang gảy dây chiếc đàn bầu
+  - Musicians from Hanoi.jpg | Các nhạc công biểu diễn nhạc cụ dân tộc
+  - Chùa Khai Nguyên -Cây đa 3.jpg | Cây đa cổ thụ lớn với rễ phụ buông xuống
 videos:
   - XDx0eoZZBrw | Bài giảng phân tích nhân vật Thạch Sanh, Lý Thông và các vật thần trong truyện.
   - 6C5bsauXdIA | Bài giảng trên kênh VietJack Tiểu học & THCS.

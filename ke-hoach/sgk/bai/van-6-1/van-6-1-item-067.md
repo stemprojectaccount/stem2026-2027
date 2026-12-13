@@ -4,6 +4,14 @@ title: Viết bài văn tả cảnh sinh hoạt
 nguon: gemini
 timanh: rural market morning; busy village scene
 images:
+  - Hoi An Morning Market (33463873).jpeg | Khung cảnh chợ sáng đông đúc tại Hội An
+  - Busy Vietnamese Market (211312783).jpeg | Người mua bán nhộn nhịp ở khu chợ
+  - Chợ nổi Cái Răng.jpg | Ghe thuyền buôn bán trên chợ nổi Cái Răng
+  - Một cảnh chợ nổi Cái Răng.jpg | Một góc sinh hoạt tại chợ nổi Cái Răng
+  - Coc Ly market (1).jpg | Quang cảnh họp chợ vùng cao Cốc Ly
+  - Coc Ly market (4).jpg | Người dân đi chợ phiên tại Cốc Ly
+  - Cua Van Floating Village.jpg | Nhà bè làng chài nổi Cửa Vạn trên biển
+  - Rice Cultivation Vietnam.1024x768.jpg | Nông dân làm ruộng trên cánh đồng lúa
 videos:
   - cbeJsM_JFSc | Bài giảng cùng bài trên YouTube.
   - -yfOVUP1o2I | Bài giảng trên kênh VietJack Tiểu học & THCS.

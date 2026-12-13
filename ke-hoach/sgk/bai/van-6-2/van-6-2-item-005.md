@@ -3,6 +3,14 @@ id: van-6-2-item-005
 title: Sơn Tinh, Thuỷ Tinh
 timanh: Ba Vi mountain; Red River Delta flood
 images:
+  - Ba Vi.JPG | Đỉnh núi cao thuộc dãy núi Ba Vì
+  - Vuon QG Ba Vi.JPG | Ba đỉnh núi cao thuộc dãy núi Ba Vì
+  - Đỉnh Ba Vì.jpg | Đỉnh núi Ba Vì ẩn hiện giữa rừng cây
+  - Mount Bavi in sunset.jpg | Dãy núi Ba Vì chìm trong ánh hoàng hôn
+  - Ba Vì National Park, foggy road.jpg | Con đường rừng sương mù trên núi Ba Vì
+  - Ao Vua Lake, Ba Vi National Park (49357916241).jpg | Mặt hồ nước xanh dưới chân núi Ba Vì
+  - Vietnam, Hanoi, Red River.jpg | Dòng sông Hồng chảy rộng qua thành phố Hà Nội
+  - Along the Red River in Hanoi 18.jpg | Khung cảnh ven bờ sông Hồng nhìn từ cầu
 videos:
   - Enlzxz5KXTc | Bài giảng phân tích cuộc kén rể và cuộc giao tranh giữa hai vị thần trong truyện.
   - WtK_4c_fYjE | Bài giảng trên kênh VietJack Tiểu học & THCS.

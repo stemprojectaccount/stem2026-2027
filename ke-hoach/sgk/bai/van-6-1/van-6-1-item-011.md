@@ -3,6 +3,7 @@ id: van-6-1-item-011
 title: Kể lại một trải nghiệm của em
 timanh: student classroom presentation; public speaking school
 images:
+  - Children playing at a community learning center where parents are teachers for their children 011.jpg | Các bạn nhỏ sinh hoạt tại lớp học
 videos:
   - m5Lec9Pb9BQ | Hướng dẫn chuẩn bị và kể một trải nghiệm trước lớp.
   - hUCjYtrcMUo | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

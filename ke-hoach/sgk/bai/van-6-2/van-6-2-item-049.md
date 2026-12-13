@@ -2,6 +2,7 @@
 id: van-6-2-item-049
 title: Thực hành tiếng Việt
 images:
+  - Tropical rain forest.jpg | Rừng cây xanh trong hệ sinh thái Trái Đất
 videos:
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-6-tap-hai.4699846798

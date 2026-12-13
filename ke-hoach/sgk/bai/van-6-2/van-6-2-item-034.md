@@ -4,6 +4,13 @@ title: Hai loại khác biệt (Giong-mi Mun)
 nguon: gemini
 timanh: multicultural children friends; diverse classroom discussion
 images:
+  - Children playing in rice fields - panoramio.jpg | Các em nhỏ cùng nhau vui chơi ngoài đồng lúa
+  - Trẻ em chơi bóng ở Long Phú, Sóc Trăng.jpg | Nhóm trẻ em vui vẻ đá bóng trên sân đất
+  - Two girls playing in the sand near Cam Ranh, Vietnam (26524943018).jpg | Hai bé gái cùng nhau nghịch cát trên bãi biển
+  - Vietnamese children playing on a beach (26583299808).jpg | Nhóm trẻ em chạy đùa vui vẻ trên bãi biển
+  - VietnameseGameWithStickSkill.jpg | Các bạn nhỏ cùng chơi trò chơi dân gian với que
+  - VietnameseTopspinningGame.JPG | Nhóm bạn nhỏ quây quần chơi đánh quay dân gian
+  - Little Children in Vietnam.jpg | Các em nhỏ đứng cạnh nhau cười tươi thân thiện
 videos:
   - 6-8qaJSVHds | Bài giảng cùng bài trên YouTube.
   - hnpxbew29YM | Bài giảng trên kênh VietJack Tiểu học & THCS.

@@ -4,6 +4,8 @@ title: Sách hay cùng đọc
 nguon: gemini
 timanh: reading book children; library bookshelf open
 images:
+  - Child and adult point to pages in an open book during a daytime reading.jpg | Hai người cùng chỉ tay đọc trang sách mở
+  - Bookshelf browsing in a cozy library.jpg | Kệ sách nhiều đầu sách trong không gian thư viện
 videos:
   - 19vH6RBJwLk | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---

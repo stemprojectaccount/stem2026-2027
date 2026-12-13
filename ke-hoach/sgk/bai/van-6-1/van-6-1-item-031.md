@@ -4,6 +4,8 @@ title: Cô bé bán diêm (Han Cri-xti-an An-đéc-xen)
 nguon: gemini
 timanh: little match girl illustration; Hans Christian Andersen fairy tale
 images:
+  - Little match-girl from Hans Christian Anderson. Wellcome L0007170.jpg | Tranh minh họa cô bé bán diêm
+  - Portrait of Hans Christian Andersen.jpg | Chân dung nhà văn Hans Christian Andersen
 videos:
   - igWfz0M3da4 | Bài giảng cùng bài trên YouTube.
   - WMniteEglhg | Bài giảng trên kênh VietJack Tiểu học & THCS.

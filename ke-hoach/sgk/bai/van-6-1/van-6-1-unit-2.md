@@ -2,6 +2,8 @@
 id: van-6-1-unit-2
 title: Gõ cửa trái tim
 images:
+  - A.Gentileschi - Mother and child.jpg | Tranh sơn dầu người mẹ bế em bé
+  - Family Dinner.jpg | Gia đình quây quần bên bữa cơm tối
 videos:
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-6-tap-mot.4699839775

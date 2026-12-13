@@ -4,6 +4,7 @@ title: Cuốn sách yêu thích
 nguon: gemini
 timanh: book cover; reading a book
 images:
+  - Girl reading a book (31986460391).jpg | Học sinh say mê đọc cuốn sách yêu thích
 videos:
   - PdA2g_H3jcA | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---

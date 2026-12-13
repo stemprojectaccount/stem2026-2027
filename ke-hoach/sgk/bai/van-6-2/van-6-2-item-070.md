@@ -2,6 +2,7 @@
 id: van-6-2-item-070
 title: Viết bài văn trình bày ý kiến về một hiện tượng đời sống được gợi ra từ cuốn sách đã đọc
 images:
+  - Person writing in a notebook while sitting at a desk.jpg | Ngồi viết bài trình bày suy nghĩ vào vở
 videos:
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-6-tap-hai.4699846798

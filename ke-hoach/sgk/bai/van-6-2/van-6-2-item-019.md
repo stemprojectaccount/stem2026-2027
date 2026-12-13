@@ -3,6 +3,14 @@ id: van-6-2-item-019
 title: Cây khế
 timanh: star fruit tree; carambola fruit
 images:
+  - Star fruit (Averrhoa carambola).jpg | Nhiều quả khế chín vàng bày bán ngoài chợ
+  - Averrhoa carambola - Star Fruit (Balimbing) (52334449781).jpg | Quả khế chín vàng năm múi nổi rõ cạnh
+  - Star fruit tree.jpg | Thân và tán lá xanh của một cây khế
+  - Star fruit flower.jpg | Chùm hoa khế nhỏ màu tím hồng trên cành
+  - Ripe Star fruit on tree.jpg | Quả khế chín vàng treo lủng lẳng trên cành
+  - Carambola in tree.jpg | Những quả khế xanh mọc thành chùm trên cây
+  - Carambola cut.jpg | Miếng khế cắt ngang có hình ngôi sao năm cánh
+  - Golden carambola.jpg | Quả khế chín màu vàng ươm căng mọng nước
 videos:
   - P8l1E6UN7mA | Bài giảng phân tích hai người anh em trong truyện và ý nghĩa của con chim thần.
   - ekbMuwEq09Q | Bài giảng trên kênh VietJack Tiểu học & THCS.

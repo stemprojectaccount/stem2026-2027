@@ -4,6 +4,7 @@ title: Thực hành tiếng Việt
 nguon: gemini
 timanh: vietnamese textbook; classroom learning
 images:
+  - Escribe.jpg | Bàn tay viết chữ vào trang giấy trắng
 videos:
 ---
 ## Mục tiêu

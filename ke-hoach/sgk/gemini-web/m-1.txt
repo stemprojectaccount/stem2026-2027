@@ -1,25 +1,15 @@
-toan-9-1-lesson-10 | Toán 9 | Căn bậc ba và căn thức bậc ba | Chương III. Căn bậc hai và căn bậc ba | gợi ý: cubic root math; cube number calculation
-toan-9-1-lesson-14 | Toán 9 | Cung và dây của một đường tròn | Chương V. Đường tròn | gợi ý: circle arc chord math; geometry student studying
-toan-9-1-lesson-15 | Toán 9 | Độ dài của cung tròn. Diện tích hình quạt tròn và hình vành khuyên | Chương V. Đường tròn | gợi ý: circle sector; math geometry
-toan-9-1-lesson-16 | Toán 9 | Vị trí tương đối của đường thẳng và đường tròn | Chương V. Đường tròn | gợi ý: line and circle geometry; math education vector
-toan-9-2-lesson-18 | Toán 9 | Hàm số y = ax² (a ≠ 0) | Chương VI. Hàm số y = ax² (a ≠ 0). Phương trình bậc hai một ẩn | gợi ý: quadratic graph parabola; math classroom student
-toan-9-2-lesson-20 | Toán 9 | Định lí Viète và ứng dụng | Chương VI. Hàm số y = ax² (a ≠ 0). Phương trình bậc hai một ẩn | gợi ý: vietnamese math classroom; students studying quadratic equation
-toan-9-2-lesson-21 | Toán 9 | Giải bài toán bằng cách lập phương trình | Chương VI. Hàm số y = ax² (a ≠ 0). Phương trình bậc hai một ẩn | gợi ý: word problem math. student studying
-van-6-1-unit-1 | Ngữ văn 6 | Tôi và các bạn | Bài 1. Tôi và các bạn | gợi ý: children reading book; field cricket insect
-van-6-1-item-003 | Ngữ văn 6 | Bài học đường đời đầu tiên (trích Dế Mèn phiêu lưu kí, Tô Hoài) | Tôi và các bạn | gợi ý: field cricket insect; cricket burrow grass
-van-6-1-item-004 | Ngữ văn 6 | Thực hành tiếng Việt | Tôi và các bạn
-van-6-1-item-005 | Ngữ văn 6 | Nếu cậu muốn có một người bạn... (trích Hoàng tử bé, Ăng-toan đơ Xanh-tơ Éc-xu-pe-ri) | Tôi và các bạn | gợi ý: red fox portrait; golden wheat field
-van-6-1-item-006 | Ngữ văn 6 | Thực hành tiếng Việt | Tôi và các bạn
-van-6-1-item-007 | Ngữ văn 6 | Bắt nạt (Nguyễn Thế Hoàng Linh) | Tôi và các bạn | gợi ý: baby rabbit; wasabi paste
-van-6-1-item-009 | Ngữ văn 6 | Viết bài văn kể lại một trải nghiệm của em | Tôi và các bạn | gợi ý: student writing notebook; stone bench schoolyard
-van-6-1-item-011 | Ngữ văn 6 | Kể lại một trải nghiệm của em | Tôi và các bạn | gợi ý: student classroom presentation; public speaking school
-van-6-1-item-014 | Ngữ văn 6 | Những người bạn (trích Tôi là Bê-tô, Nguyễn Nhật Ánh) | Tôi và các bạn | gợi ý: cute puppy reading book; children reading together
-van-6-1-unit-2 | Ngữ văn 6 | Gõ cửa trái tim | Bài 2. Gõ cửa trái tim
-van-6-1-item-017 | Ngữ văn 6 | Chuyện cổ tích về loài người (Xuân Quỳnh) | Gõ cửa trái tim | gợi ý: Xuan Quynh poetry; children imagination
-van-6-1-item-018 | Ngữ văn 6 | Thực hành tiếng Việt | Gõ cửa trái tim | gợi ý: vietnamese textbook; classroom learning
-van-6-1-item-019 | Ngữ văn 6 | Mây và sóng (Ra-bin-đơ-ra-nát Ta-go) | Gõ cửa trái tim | gợi ý: cloud wave child mother; indian poet poem
-van-6-1-item-020 | Ngữ văn 6 | Thực hành tiếng Việt | Gõ cửa trái tim | gợi ý: vietnamese family dinner; children playing toys
-van-6-1-item-021 | Ngữ văn 6 | Bức tranh của em gái tôi (Tạ Duy Anh) | Gõ cửa trái tim
-van-6-1-item-023 | Ngữ văn 6 | Viết đoạn văn ghi lại cảm xúc về một bài thơ có yếu tố tự sự và miêu tả | Gõ cửa trái tim | gợi ý: writing student; diary open
-van-6-1-item-025 | Ngữ văn 6 | Trình bày ý kiến về một vấn đề trong đời sống gia đình | Gõ cửa trái tim
-van-6-1-item-028 | Ngữ văn 6 | Những cánh buồm (Hoàng Trung Thông) | Gõ cửa trái tim | gợi ý: white sails on sea; father and son walking
+van-6-2-item-073 | Ngữ văn 6 | Giới thiệu sản phẩm minh hoạ sách | Bài 10. Cuốn sách tôi yêu | gợi ý: book illustration display; student book project
+van-6-2-item-074 | Ngữ văn 6 | Trình bày ý kiến về một vấn đề trong đời sống được gợi ra từ cuốn sách đã đọc | Bài 10. Cuốn sách tôi yêu | gợi ý: book discussion students; classroom presentation speaking
+van-7-1-unit-1 | Ngữ văn 7 | Bầu trời tuổi thơ | Bài 1. Bầu trời tuổi thơ | gợi ý: children flying kites; wagtail bird
+van-7-1-item-003 | Ngữ văn 7 | Bầy chim chìa vôi (Nguyễn Quang Thiều) | Bầu trời tuổi thơ | gợi ý: white wagtail bird; river sandbank
+van-7-1-item-004 | Ngữ văn 7 | Thực hành tiếng Việt | Bầu trời tuổi thơ
+van-7-1-item-005 | Ngữ văn 7 | Đi lấy mật (trích Đất rừng phương Nam, Đoàn Giỏi) | Bầu trời tuổi thơ | gợi ý: Apis dorsata honeycomb; melaleuca forest Vietnam
+van-7-1-item-006 | Ngữ văn 7 | Thực hành tiếng Việt | Bầu trời tuổi thơ
+van-7-1-item-007 | Ngữ văn 7 | Ngàn sao làm việc (Võ Quảng) | Bầu trời tuổi thơ | gợi ý: Milky Way night sky; Big Dipper constellation
+van-7-1-item-009 | Ngữ văn 7 | Tóm tắt văn bản theo những yêu cầu khác nhau về độ dài | Bầu trời tuổi thơ | gợi ý: starfruit tree; student writing notebook
+van-7-1-item-011 | Ngữ văn 7 | Trao đổi về một vấn đề mà em quan tâm | Bầu trời tuổi thơ | gợi ý: classroom discussion students; birds in trees
+van-7-1-item-014 | Ngữ văn 7 | Ngôi nhà trên cây (trích Tốt-tô-chan bên cửa sổ, Cư-rô-ya-na-gi Tê-sư-cô) | Bầu trời tuổi thơ | gợi ý: Tetsuko Kuroyanagi; wooden ladder tree
+van-7-1-unit-2 | Ngữ văn 7 | Khúc nhạc tâm hồn | Bài 2. Khúc nhạc tâm hồn | gợi ý: rice field Vietnam morning; children reading poetry
+van-7-1-item-017 | Ngữ văn 7 | Đồng dao mùa xuân (Nguyễn Khoa Điềm) | Khúc nhạc tâm hồn | gợi ý: Ochna integerrima flowers; Truong Son trail
+van-7-1-item-018 | Ngữ văn 7 | Thực hành tiếng Việt | Khúc nhạc tâm hồn
+van-7-1-item-019 | Ngữ văn 7 | Gặp lá cơm nếp (Thanh Thảo) | Khúc nhạc tâm hồn | gợi ý: sticky rice Vietnam dish; Truong Son mountains

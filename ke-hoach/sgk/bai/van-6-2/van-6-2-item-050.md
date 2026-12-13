@@ -2,6 +2,8 @@
 id: van-6-2-item-050
 title: Trái Đất (Ra-xun Gam-da-tốp)
 images:
+  - Gamzatov Rasul.jpg | Chân dung nhà thơ nổi tiếng Ra-xun Gam-da-tốp
+  - The Earth seen from Apollo 17.jpg | Hình ảnh hành tinh Trái Đất nhìn từ vũ trụ
 videos:
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-6-tap-hai.4699846798

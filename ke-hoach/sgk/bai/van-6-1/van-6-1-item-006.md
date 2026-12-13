@@ -2,6 +2,7 @@
 id: van-6-1-item-006
 title: Thực hành tiếng Việt
 images:
+  - Escribe.jpg | Bàn tay cầm bút chì viết vào sổ
 videos:
   - B8j8OVURLrI | Chữa bài tập về nghĩa của từ và tác dụng của việc lặp lại lời thoại.
 ---

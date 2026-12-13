@@ -3,6 +3,13 @@ id: van-6-2-unit-7
 title: Thế giới cổ tích
 timanh: banyan tree village Vietnam; fairy tale book illustration
 images:
+  - Chùa Khai Nguyên -Cây đa 3.jpg | Cây đa cổ thụ tán rộng xanh mát
+  - Fairy King and Queen 1910.jpg | Tranh minh họa nhà vua và hoàng hậu cổ tích
+  - Fairy tales, Mabel F. Blodgett - 10871801484.jpg | Tranh vẽ minh họa sách truyện cổ tích cổ điển
+  - Ludwig Richter Hausmärchen.jpg | Tranh vẽ cảnh gia đình quây quần nghe cổ tích
+  - Märchen - Friedrich König (1900).jpg | Tranh minh họa thế giới thần tiên trong cổ tích
+  - The fairy tales of the Brothers Grimm (1916) (14780398774).jpg | Tranh minh họa trong tập truyện cổ tích Grimm
+  - Hanoi Water Puppets - Fairy Dance (3695189852).jpg | Các con rối nàng tiên múa trên mặt nước
 videos:
 ---
 ## Mục tiêu

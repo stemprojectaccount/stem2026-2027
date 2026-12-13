@@ -2,6 +2,7 @@
 id: van-6-1-item-046
 title: Chùm ca dao về quê hương đất nước
 images:
+  - Hồ Hoàn Kiếm.jpg | Cảnh hồ Hoàn Kiếm giữa lòng Hà Nội
 videos:
   - Arn6qRlvfkA | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
   - MRTqHWCREtA | Bài giảng trên kênh VietJack Tiểu học & THCS.

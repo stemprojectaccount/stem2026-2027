@@ -4,6 +4,8 @@ title: Sáng tạo sản phẩm nghệ thuật
 nguon: gemini
 timanh: art and craft product; handmade book illustration
 images:
+  - Origami art.jpg | Các sản phẩm nghệ thuật gấp giấy màu thủ công
+  - Origami Workshop (16384263834).jpg | Buổi thực hành sáng tạo sản phẩm gấp giấy thủ công
 videos:
 ---
 ## Mục tiêu

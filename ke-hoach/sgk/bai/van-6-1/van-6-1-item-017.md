@@ -4,6 +4,8 @@ title: Chuyện cổ tích về loài người (Xuân Quỳnh)
 nguon: gemini
 timanh: Xuan Quynh poetry; children imagination
 images:
+  - A.Gentileschi - Mother and child.jpg | Bức tranh vẽ tình cảm mẹ và con
+  - Children playing at a community learning center where parents are teachers for their children 011.jpg | Trẻ em vui chơi cùng nhau trong lớp
 videos:
   - 6CUebm8W-nQ | Bài giảng cùng bài trên YouTube.
   - 5QtRnxDYSg4 | Bài giảng trên kênh VietJack Tiểu học & THCS.

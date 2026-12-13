@@ -5,6 +5,8 @@ checked: yes
 nguon: gemini
 timanh: line and circle geometry; math education vector
 images:
+  - Tangent Secant of circle.jpg | Đường tiếp tuyến và cát tuyến đường tròn
+  - Tangent circles.svg | Các đường tròn tiếp xúc nhau
 videos:
   - -FfhGZt6oN8 | Bài giảng cùng bài trên YouTube.
   - meGBv_bYiFg | Bài giảng trên kênh VietJack Tiểu học & THCS.

@@ -3,6 +3,7 @@ id: van-6-1-unit-1
 title: Tôi và các bạn
 timanh: children reading book; field cricket insect
 images:
+  - Édouard Vuillard - Children Reading - Google Art Project.jpg | Tranh vẽ hai bạn nhỏ đang đọc sách
 videos:
 ---
 ## Mục tiêu

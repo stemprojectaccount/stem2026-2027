@@ -4,6 +4,9 @@ title: Những cánh buồm (Hoàng Trung Thông)
 nguon: gemini
 timanh: white sails on sea; father and son walking
 images:
+  - Sailboat in the ocean.jpg | Chiếc thuyền buồm trắng trên mặt biển rộng
+  - Father and son spending time on the beach.jpg | Hai cha con bước đi trên bãi cát
+  - Ocean waves.jpg | Sóng biển xanh vỗ bờ dưới ánh nắng
 videos:
   - _9X3LzoPV48 | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - ufnqDQcgAj8 | Bài giảng trên kênh VietJack Tiểu học & THCS.

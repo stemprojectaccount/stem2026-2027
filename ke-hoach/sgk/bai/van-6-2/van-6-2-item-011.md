@@ -3,6 +3,11 @@ id: van-6-2-item-011
 title: Kể lại một truyền thuyết
 timanh: storytelling children classroom; Hung Kings festival
 images:
+  - Đền Hùng, Đền Giếng.jpg | Ngôi đền Giếng cổ kính dưới chân núi
+  - Giếng cổ đền Hùng.jpg | Giếng nước cổ nằm trong khu di tích Đền Hùng
+  - Hanoi Water Puppets - Legend of the restored sword King Le Loi on boat (3695189302).jpg | Múa rối nước diễn cảnh truyền thuyết Lê Lợi
+  - A storyteller in act.jpg | Người kể chuyện đang biểu diễn với cử chỉ tay
+  - Exercise in group storytelling.jpeg | Nhóm người ngồi quây quần cùng nhau kể chuyện
 videos:
   - zwqAuX2hcqQ | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---

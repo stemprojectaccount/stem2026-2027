@@ -4,6 +4,14 @@ title: Sọ Dừa
 nguon: gemini
 timanh: poor boy; vietnamese fairy tale
 images:
+  - Coconut shells wall xc.jpg | Nhiều mảnh gáo dừa khô màu nâu xếp cạnh nhau
+  - Artifacts made from coconut shells, Royal Flora Expo 2006.jpg | Các đồ vật thủ công làm từ gáo dừa
+  - Chăn trâu thổi sáo.jpg | Tranh Đông Hồ vẽ cậu bé ngồi lưng trâu thổi sáo
+  - Hái dừa.JPG | Tranh Đông Hồ vẽ cảnh gia đình cùng hái dừa
+  - Un buffle gardé par un enfant (Nord Vietnam).jpg | Em nhỏ đang trông đàn trâu ở vùng nông thôn
+  - Petit garçon sur un bufle, Vietnam.JPG | Cậu bé ngồi trên lưng con trâu ngoài đồng
+  - Nguoi chan trau trong mua roi nuoc.jpg | Con rối cậu bé chăn trâu trong múa rối nước
+  - Buffaloes on rice fields.jpg | Đàn trâu gặm cỏ trên cánh đồng lúa xanh
 videos:
   - nkvZc8SJ0PE | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - oqpaarQf_S0 | Bài giảng trên kênh VietJack Tiểu học & THCS.

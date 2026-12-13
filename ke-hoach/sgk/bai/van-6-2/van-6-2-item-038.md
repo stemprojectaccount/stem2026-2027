@@ -4,6 +4,8 @@ title: Viết bài văn trình bày ý kiến về một hiện tượng (vấn 
 nguon: gemini
 timanh: student writing; classroom discussion
 images:
+  - Person writing in a notebook while sitting at a desk.jpg | Người ngồi bàn viết ghi chú vào sổ tay
+  - Belajar Kelompok.jpg | Nhóm học sinh cùng học và trao đổi bài
 videos:
   - UiK9UYMEQm8 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---

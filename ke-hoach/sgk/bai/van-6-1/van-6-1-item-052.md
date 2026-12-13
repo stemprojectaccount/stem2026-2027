@@ -4,6 +4,7 @@ title: Tập làm một bài thơ lục bát
 nguon: gemini
 timanh: vietnamese girl writing poetry; traditional wooden desk
 images:
+  - Woman writing on a notebook with a pen.jpg | Người viết chữ bằng bút vào trang vở
 videos:
 ---
 ## Mục tiêu

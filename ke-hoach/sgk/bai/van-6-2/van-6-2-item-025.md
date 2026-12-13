@@ -4,6 +4,13 @@ title: Kể lại một truyện cổ tích bằng lời một nhân vật
 nguon: gemini
 timanh: story telling. fairy tale character
 images:
+  - Water puppet show (26399346144).jpg | Các con rối gỗ biểu diễn trên sân khấu nước
+  - Performers-of-Water-Puppet-Show.jpg | Nghệ nhân điều khiển rối nước xuất hiện sau màn diễn
+  - Hanoi Water Puppets - Harvest Festival (3695188604).jpg | Múa rối nước tái hiện cảnh mùa màng làng quê
+  - Water-Puppet-Show.jpg | Sân khấu thủy đình biểu diễn múa rối nước
+  - Water puppeteers Phan Tranh Liem and his wife, Hanoi, 2017.jpg | Nghệ nhân múa rối nước cầm các con rối gỗ
+  - A storyteller.jpg | Người kể chuyện đang say sưa diễn đạt câu chuyện
+  - IDRIES SHAH TELLING A STORY TO HIS CHILDREN, TAHIR, SAFIA, AND SAIRA SHAH.jpg | Người cha ngồi kể chuyện cho các con nghe
 videos:
   - c4OJ8DpEync | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---

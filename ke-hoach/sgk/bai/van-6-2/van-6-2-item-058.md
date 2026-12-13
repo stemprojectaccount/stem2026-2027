@@ -2,6 +2,8 @@
 id: van-6-2-item-058
 title: Sinh vật trên Trái Đất được hình thành như thế nào? (Nguyễn Quang Riệu)
 images:
+  - Stromatolite (Dresser Formation, Paleoarchean, 3.48 Ga; Normay Mine, North Pole Dome, Pilbara Craton, Western Australia) 3 (47011415774).jpg | Hóa thạch sinh vật cổ xưa trên Trái Đất
+  - Trilobite fossil.jpg | Mẫu hóa thạch bọ ba thùy thời tiền sử
 videos:
   - bXtSCe9B60U | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:

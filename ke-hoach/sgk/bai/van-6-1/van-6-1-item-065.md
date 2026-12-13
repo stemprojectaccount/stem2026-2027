@@ -2,6 +2,10 @@
 id: van-6-1-item-065
 title: Cửu Long Giang ta ơi (trích, Nguyên Hồng)
 images:
+  - Tien Giang Tourist Boat on Mekong River, Vietnam (3352701114).jpg | Thuyền gỗ chạy trên dòng sông Mê Kông
+  - Cai Rang Floating Market 4.jpg | Ghe thuyền tấp nập chợ nổi Cái Răng
+  - Can Tho Bridge-9.jpg | Cầu dây văng bắc qua sông Hậu rộng
+  - Phố Nguyên Hồng, Hà Nội 008.JPG | Con phố mang tên nhà văn Nguyên Hồng
 videos:
   - YVqPk4Q2We4 | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
   - JzARsFp-D30 | Bài giảng trên kênh VietJack Tiểu học & THCS.

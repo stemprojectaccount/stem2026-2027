@@ -2,6 +2,12 @@
 id: van-6-2-item-018
 title: Thực hành tiếng Việt
 images:
+  - Đám cưới chuột.JPG | Tranh Đông Hồ vẽ đoàn chuột đi rước dâu
+  - Mice's wedding, Dong Ho picture, paper - Vietnam National Museum of Fine Arts - Hanoi, Vietnam - DSC05290.JPG | Bản tranh Đông Hồ Đám cưới chuột trưng bày
+  - Ếch đi học.JPG | Tranh dân gian vẽ chú ếch ngồi học bài
+  - Dong Ho painting - Muc dong doc sach.jpg | Tranh Đông Hồ vẽ em bé đọc sách trên lưng trâu
+  - Mục đồng học bài.JPG | Tranh vẽ cậu bé chăn trâu cầm sách học bài
+  - Tranh Đông Hồ Ông Táo.jpg | Tranh Đông Hồ vẽ hình ảnh ba vị Táo quân
 videos:
 ---
 ## Mục tiêu

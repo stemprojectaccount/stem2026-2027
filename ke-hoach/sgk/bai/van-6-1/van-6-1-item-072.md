@@ -2,6 +2,12 @@
 id: van-6-1-item-072
 title: Nghìn năm tháp Khương Mỹ (Lam Linh)
 images:
+  - Tháp Khương Mỹ, Quảng Nam.JPG | Cụm tháp Chăm Khương Mỹ xây bằng gạch nung
+  - 9th century sandstone statue of a dancer, Khuong My style, Gandhara, Hoi An Museum of History and Culture.JPG | Tượng vũ nữ đá sa thạch phong cách Khương Mỹ
+  - My Son Sanctuary, Vietnam, 2017 (52416234358).jpg | Khu đền tháp Chăm cổ kính tại Mỹ Sơn
+  - My Son, Champa Temple (25708146454).jpg | Tháp gạch cổ thuộc kiến trúc Chăm Pa
+  - My Son, Champa Temple (25708149394).jpg | Các bức tường gạch đỏ của tháp Chăm cổ
+  - My Son, Champa Temple (26040121110).jpg | Tháp Chăm cổ với hoa văn chạm khắc tinh xảo
 videos:
   - f5ZZH6vgpIU | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:

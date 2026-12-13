@@ -5,6 +5,8 @@ checked: yes
 nguon: gemini
 timanh: vietnamese math classroom; students studying quadratic equation
 images:
+  - Meryon - Portrait of François Viète, 1861, 1938.1666.jpg | Chân dung nhà toán học François Viète
+  - Viète's formula.png | Công thức toán học của François Viète
 videos:
   - GDLqnYhRMZw | Bài giảng cùng bài trên YouTube.
   - jEjGpah-D9M | Bài giảng trên kênh VietJack Tiểu học & THCS.

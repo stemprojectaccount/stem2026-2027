@@ -4,6 +4,7 @@ title: Kể về một trải nghiệm của em
 nguon: gemini
 timanh: kid writing diary; children sharing story
 images:
+  - Woman writing on a notebook with a pen.jpg | Bàn tay cầm bút viết vào vở giấy
 videos:
   - RV0XiIxJ7S4 | Bài giảng cùng bài trên YouTube.
   - COVPcoBpCHU | Bài giảng trên kênh VietJack Tiểu học & THCS.

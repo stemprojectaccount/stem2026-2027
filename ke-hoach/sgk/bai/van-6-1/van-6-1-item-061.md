@@ -4,6 +4,8 @@ title: Cô Tô (trích, Nguyễn Tuân)
 nguon: gemini
 timanh: co to island; vietnamese seascape
 images:
+  - Portrait of Nguyễn Tuân (Nhất Lang).jpg | Chân dung nhà văn Việt Nam Nguyễn Tuân
+  - Co To Island Quang Ninh Viet Nam (160672609).jpeg | Bãi biển xanh trong trên đảo Cô Tô
 videos:
   - YeGeBEretUU | Bài giảng cùng bài trên YouTube.
   - IrAQGQb0QNw | Bài giảng trên kênh VietJack Tiểu học & THCS.

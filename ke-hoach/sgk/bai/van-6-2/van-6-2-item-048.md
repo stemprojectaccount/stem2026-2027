@@ -4,6 +4,8 @@ title: Các loài chung sống với nhau như thế nào? (Ngọc Phú)
 nguon: gemini
 timanh: animals in nature; diverse wildlife ecosystem
 images:
+  - ^45 Lonely wildebeest in the savannah - Savuti - Botswana - panoramio.jpg | Động vật hoang dã trên thảo nguyên tự nhiên
+  - Ocean coral reef.jpg | Hệ sinh thái rạn san hô nhiều loài sinh vật
 videos:
   - djlYYzGlhw0 | Bài giảng cùng bài trên YouTube.
   - YYj_3BmlIHM | Bài giảng trên kênh VietJack Tiểu học & THCS.
