@@ -10,6 +10,9 @@ images:
   - Sovirel volumetric flask, 20 ml.jpg | Bình định mức nhỏ có cổ hẹp, thân bầu và miệng mở.
   - Volumetric flask hg.jpg | Bình thủy tinh định mức 500 mililit với cổ dài và hẹp.
   - Lab glassware.jpg | Nhiều dụng cụ thủy tinh phòng thí nghiệm đựng chất lỏng có màu.
+  - 250 mL Erlenmeyer flask.jpg | Bình tam giác thủy tinh dung tích 250 mililít dùng trong thí nghiệm
+  - 25mL Messpipette.png | Ống hút nhỏ giọt chia vạch thủy tinh dung tích 25 mililít
+  - Glass Pipette 2.jpg | Ống pipet thủy tinh dùng lấy chính xác thể tích lỏng
 videos:
 ---
 ## Mục tiêu

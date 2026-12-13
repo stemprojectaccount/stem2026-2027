@@ -6,6 +6,14 @@ timanh: chemical balance scale; science laboratory beaker
 images:
   - Balancing chemical equation - formation of water.png | Phương trình tạo nước với các mô hình phân tử và hai cân minh họa.
   - Combustion reaction of methane.jpg | Mô hình phân tử và hệ số của phản ứng cháy methane.
+  - Methane-combustion.svg | Sơ đồ bảo toàn nguyên tử khi đốt cháy khí metan
+  - Equivalente químico.jpg | Sơ đồ biểu diễn tỉ lệ khối lượng các chất trong phản ứng
+  - Triple beam balance1.JPG | Cân cơ ba đòn dùng đo khối lượng các chất
+  - Analytical Balance.JPG | Cân phân tích có lồng kính đo khối lượng hóa chất
+  - Školní rovnoramenné váhy.png | Cân đòn hai đĩa thăng bằng dùng so sánh khối lượng
+  - Labmassbalance.JPG | Cân điện tử phòng thí nghiệm dùng đo khối lượng mẫu
+  - Balanza digital.png | Hình vẽ cân điện tử kỹ thuật số dùng cân hóa chất
+  - Analytical balance in biochemical laboratory, Аналитичка вага.jpg | Cân phân tích điện tử đặt trên bàn trong phòng thí nghiệm
 videos:
   - VDPKYEvHkgo | Bài giảng cùng bài trên YouTube.
 ---

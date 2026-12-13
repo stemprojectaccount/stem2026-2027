@@ -10,6 +10,10 @@ images:
   - Geogebra Beispiel Bild.png | Màn hình GeoGebra hiển thị đồ thị parabol trên lưới tọa độ.
   - GeoGebra 4.0.30 en español.JPG | Giao diện GeoGebra với vùng đại số và hai trục tọa độ.
   - Geogebra 14 Intersect Two Objects.png | Menu công cụ giao điểm của hai đối tượng trong GeoGebra.
+  - GeoGebra.jpg | Màn hình làm việc phần mềm GeoGebra với đồ thị và công cụ
+  - Rzutnik szkoła GeoGebra.jpg | Hình ảnh chiếu màn hình phần mềm GeoGebra trên bảng lớp học
+  - Parabola1.svg | Đồ thị đường cong parabol trên trục tọa độ vẽ bằng GeoGebra
+  - Tangent one period.svg | Đồ thị hàm số tang vẽ trên trục tọa độ bằng GeoGebra
 videos:
 ---
 ## Mục tiêu

@@ -6,6 +6,14 @@ timanh: science experiment chemical reaction; beaker chemical bubbles
 images:
   - Metathesis reaction Chemical equation.png | Phương trình tạo kết tủa bạc chloride từ hai chất ban đầu.
   - Rust Bolt.JPG | Bề mặt bu lông kim loại gỉ nâu ở nhiều vị trí.
+  - Chemical precipitation diagram.svg | Sơ đồ phản ứng hóa học tạo kết tủa rắn lắng xuống
+  - Fällungsreaktion.jpg | Ống nghiệm chứa dung dịch đang xuất hiện kết tủa sau phản ứng
+  - Un précipité bleu dans une solution aqueuse incolore.jpg | Chất kết tủa màu xanh xuất hiện trong dung dịch trong
+  - Un précipité dans une solution aqueuse orange.jpg | Phản ứng hóa học tạo kết tủa trong dung dịch màu cam
+  - Halides (I-, Br-, Cl- ) test with AgNO3.jpg | Ba ống nghiệm chứa các kết tủa màu khác nhau sau phản ứng
+  - Benedict precipitate 20211012 093944.jpg | Kết tủa đỏ gạch hình thành trong ống nghiệm thí nghiệm
+  - Cobalt(II)hydroxide precipitate.png | Kết tủa màu xanh lắng dưới đáy cốc dung dịch
+  - Ammonia smoke.JPG | Khói trắng tạo thành khi hai chất khí phản ứng nhau
 videos:
   - wYgS37jBV8k | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---

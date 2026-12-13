@@ -5,6 +5,15 @@ nguon: gemini
 timanh: chemistry laboratory, science experiment
 images:
   - Reaction Rate Increase with Increasing Temperature.png | Đồ thị các điểm biểu diễn tốc độ phản ứng theo nhiệt độ.
+  - Action of a catalyst.png | Đồ thị năng lượng phản ứng khi có chất xúc tác
+  - Catalytic reaction coordinate.jpg | Biểu đồ đường đi phản ứng cho thấy vai trò chất xúc tác
+  - Rate vs Catalyst Loading at Multiple Conversion Points.png | Biểu đồ tốc độ phản ứng thay đổi theo lượng xúc tác
+  - Reaction Coordinate Diagram.svg | Sơ đồ năng lượng hoạt hóa của một phản ứng hóa học
+  - Reaction Progress Kinetics Data Presentation.png | Biểu đồ sự thay đổi nồng độ chất theo thời gian
+  - Ciocniri-moleculare.jpg | Hình minh họa sự va chạm giữa các phân tử khi phản ứng
+  - First order reaction rate function.png | Đường cong biểu diễn tốc độ phản ứng theo thời gian
+  - The energy diagram for a typical one-step reaction.png | Sơ đồ mức năng lượng chất tham gia và sản phẩm phản ứng
+  - Comparação entre reação catalisada e não catalisada por enzima.png | Hình so sánh phản ứng có chất xúc tác và không xúc tác
 videos:
   - TU3cBB3146g | Bài giảng cùng bài trên YouTube.
   - lhEQPvh8REY | Bài giảng trên kênh VietJack Tiểu học & THCS.

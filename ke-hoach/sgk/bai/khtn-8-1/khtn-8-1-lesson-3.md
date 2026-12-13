@@ -7,6 +7,13 @@ images:
   - Water molecule (1).svg | Mô hình một phân tử nước gồm oxygen và hai hydrogen.
   - H2O Molecules as Water Vapor.png | Nhiều mô hình phân tử nước phân bố rời nhau trong không gian.
   - Common Molecules.jpg | Ba mô hình phân tử ammonia, carbon dioxide và nước đặt cạnh nhau.
+  - 1 mol karbono.png | Lượng mẫu chất tương ứng đúng một mol nguyên tử cacbon rắn
+  - Avogadro number cube visualisation.svg | Hình khối minh họa độ lớn của số Avogadro hóa học
+  - Avogadro's number in scientific notation.svg | Cách viết hằng số Avogadro theo dạng kí hiệu khoa học chuẩn
+  - Avogadro's number in e notation.jpg | Biểu diễn số hạt trong một mol bằng kí hiệu số mũ
+  - Mass versus moles of iron vs gold.svg | Biểu đồ so sánh khối lượng theo số mol sắt vàng
+  - Nombre avogadro.png | Hình minh họa giá trị số Avogadro với nhiều chữ số
+  - Scheikunde chemisch rekenen overzicht.png | Sơ đồ liên hệ giữa số mol, khối lượng, thể tích
 videos:
   - m41EdplHe3k | Bài giảng cùng bài trên YouTube.
   - I0xsYeSvYss | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

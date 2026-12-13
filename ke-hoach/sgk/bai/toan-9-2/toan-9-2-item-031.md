@@ -11,6 +11,9 @@ images:
   - Monohybrid Punnett Square (AA x Aa).png | Bốn ô thể hiện kết quả phép lai giữa kiểu gene AA và Aa.
   - Punnett Square Test Cross.PNG | Hai bảng lai kiểm tra có các tổ hợp allele và hình quả đậu.
   - Punnett square (PSF).png | Sơ đồ bảng lai bốn ô với hình hoa và kí hiệu allele.
+  - Punnett square mendel flowers vi.svg | Bảng Punnett tiếng Việt mô tả phép lai hoa tím và trắng
+  - Punnett square mendel flowers.svg | Bảng Punnett biểu diễn sự di truyền màu hoa trội ở đậu
+  - Dominant-recessive inheritance P - F1 - F2.png | Sơ đồ di truyền tính trạng trội lặn qua thế hệ P-F1-F2
 videos:
 ---
 ## Mục tiêu

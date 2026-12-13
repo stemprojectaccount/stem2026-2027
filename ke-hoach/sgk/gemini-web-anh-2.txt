@@ -1,0 +1,276 @@
+toan-9-2-item-028 | GeoGebra.jpg | Màn hình làm việc phần mềm GeoGebra với đồ thị và công cụ
+toan-9-2-item-028 | Rzutnik szkoła GeoGebra.jpg | Hình ảnh chiếu màn hình phần mềm GeoGebra trên bảng lớp học
+toan-9-2-item-028 | Parabola1.svg | Đồ thị đường cong parabol trên trục tọa độ vẽ bằng GeoGebra
+toan-9-2-item-028 | Tangent one period.svg | Đồ thị hàm số tang vẽ trên trục tọa độ bằng GeoGebra
+toan-9-2-item-028 | Arctangent2.svg | Đồ thị hàm số trên hệ trục tọa độ vẽ bằng GeoGebra
+toan-9-2-item-028 | Flächenberechnung Stromverbrauch (Haushalt 1).jpg | Đồ thị hàm số và tính diện tích hiển thị trên GeoGebra
+toan-9-2-item-029 | Geogebra software.png | Giao diện GeoGebra vẽ tam giác cùng ba đường trung trực giao nhau
+toan-9-2-item-029 | Feuerbach circle.svg | Hình vẽ tam giác và đường tròn chín điểm tạo bằng GeoGebra
+toan-9-2-item-029 | Polar circle4.svg | Tam giác tù và bốn đường tròn đồng trục vẽ bằng GeoGebra
+toan-9-2-item-029 | Sine-Triple-Angle Circle.png | Đường tròn cùng các đoạn thẳng hình học vẽ bằng GeoGebra
+toan-9-2-item-029 | ID 1 area cylinder.svg | Hình vẽ không gian minh họa diện tích hình trụ trên GeoGebra
+toan-9-2-item-029 | ID 1 area neighbourhood.svg | Hình vẽ hình học phẳng trên lưới tọa độ bằng GeoGebra
+toan-9-2-item-029 | Kreis orientierte flaeche v4 6.gif | Ảnh động minh họa hình tròn và diện tích vẽ trên GeoGebra
+toan-9-2-item-030 | Excel chart.PNG | Biểu đồ thống kê dữ liệu tạo trực tiếp trong phần mềm Excel
+toan-9-2-item-030 | Excel graph in three series.png | Biểu đồ Excel kết hợp cột và đường cho ba dãy số
+toan-9-2-item-030 | 20230606 Composite of bar chart (Sankey diagram), bubble chart, pie chart - all showing same data.svg | Biểu đồ cột và biểu đồ quạt tròn từ cùng bảng Excel
+toan-9-2-item-030 | Foglio di Lavoro Excel.png | Màn hình trang tính Excel hiển thị các hàng cột nhập dữ liệu
+toan-9-2-item-030 | Our resulting excel file.png | Bảng tính Excel hoàn chỉnh chứa nhiều cột số liệu thống kê
+toan-9-2-item-030 | Excel2013.png | Giao diện bảng tính Excel gồm thanh công cụ và ô lưới
+toan-9-2-item-030 | Excel formula.gif | Ảnh động minh họa cách nhập công thức tính toán trong ô Excel
+toan-9-2-item-030 | Hoja de calculo.jpg | Màn hình bảng tính hiển thị bảng số liệu phân theo hàng cột
+toan-9-2-item-030 | Closeup of Excel Spreadsheet template to track printouts (29911005444).jpg | Ảnh chụp cận cảnh bảng tính Excel theo dõi số liệu thống kê
+toan-9-2-item-030 | Oppdrag brønnbåter i Norge utførte i 2020 kategorisert etter fylke.jpg | Biểu đồ cột vẽ bằng Excel phân loại số liệu theo nhóm
+toan-9-2-item-031 | Punnett square mendel flowers vi.svg | Bảng Punnett tiếng Việt mô tả phép lai hoa tím và trắng
+toan-9-2-item-031 | Punnett square mendel flowers.svg | Bảng Punnett biểu diễn sự di truyền màu hoa trội ở đậu
+toan-9-2-item-031 | Dominant-recessive inheritance P - F1 - F2.png | Sơ đồ di truyền tính trạng trội lặn qua thế hệ P-F1-F2
+toan-9-2-item-031 | Mendelian inheritance 3 1.png | Sơ đồ phép lai cho tỉ lệ kiểu hình ba trội một lặn
+toan-9-2-item-031 | Mendelian inheritance 1 2 1.png | Sơ đồ phân li kiểu gen theo tỉ lệ một hai một
+toan-9-2-item-031 | Mendelian inheritance.svg | Sơ đồ minh họa quy luật di truyền trội lặn của Men-đen
+toan-9-2-item-031 | Monohybrid Punnett Square (Aa x Aa).png | Bảng Punnett phép lai một cặp tính trạng Aa lai Aa
+toan-9-2-item-031 | Monohybrid Punnett Square (AA x Aa).png | Bảng Punnett phép lai giữa kiểu gen AA và kiểu gen Aa
+toan-9-2-item-031 | Punnett Square (Green Dominant).svg | Bảng Punnett minh họa tính trạng màu xanh trội hoàn toàn
+toan-9-2-item-031 | Punnett Square Test Cross.PNG | Bảng Punnett mô tả phép lai phân tích xác định kiểu gen trội
+khtn-7-2-lesson-39 | Hydra with bud.jpg | Thủy tức đang sinh sản vô tính bằng cách mọc chồi bên thân
+khtn-7-2-lesson-39 | Hydra oligactis.jpg | Cơ thể thủy tức nước ngọt minh họa động vật sinh sản chồi
+khtn-7-2-lesson-39 | Bryophyllum.JPG | Cây thuốc bỏng mọc nhiều chồi con dọc theo mép chiếc lá
+khtn-7-2-lesson-39 | Crassulaceae asexual reproduction, propagation from leaf (detail).jpg | Cận cảnh chồi cây con mọc trực tiếp từ chiếc lá mẹ
+khtn-7-2-lesson-39 | Pomelo stem cutting with growth.jpg | Cành bưởi giâm đã nảy chồi xanh phát triển thành cây mới
+khtn-7-2-lesson-39 | Layering of Magnolia.jpg | Cành cây mộc lan đang được chiết để tạo cây mới
+khtn-7-2-lesson-39 | Banana pup.JPG | Chồi chuối con mọc lên ngay từ gốc cây chuối mẹ
+khtn-7-2-lesson-39 | Tuberous roots in dahlia plant.jpg | Chùm rễ củ cây thược dược giúp sinh sản sinh dưỡng
+khtn-7-2-lesson-39 | Budding yeast Lifecycle.png | Sơ đồ sinh sản vô tính bằng nảy chồi ở nấm men
+khtn-7-2-lesson-39 | Asexual Reproduction.png | Sơ đồ minh họa sinh sản vô tính từ một cơ thể
+khtn-7-2-lesson-40 | Plant Fertilization Cycle.svg | Sơ đồ quá trình thụ phấn, thụ tinh và tạo hạt
+khtn-7-2-lesson-40 | Pollination Diagram.svg | Sơ đồ cấu tạo hoa và sự di chuyển của hạt phấn
+khtn-7-2-lesson-40 | Double Fertilization.jpg | Sơ đồ quá trình thụ tinh kép trong noãn thực vật
+khtn-7-2-lesson-40 | Pollinated lemon flowers 01.jpg | Những bông hoa chanh đã thụ phấn bắt đầu hình thành quả non
+khtn-7-2-lesson-40 | Pollination.gif | Ảnh động ghi lại quá trình thụ phấn diễn ra trên bông hoa
+khtn-7-2-lesson-40 | Sexual Reproduction.png | Sơ đồ khái quát quá trình sinh sản hữu tính tạo hợp tử
+khtn-7-2-lesson-40 | Biological life cycle of humans.svg | Sơ đồ vòng đời sinh sản hữu tính kết hợp giao tử
+khtn-7-2-lesson-40 | Structure of male part of flower- Structure of microsporangium.jpg | Hình vẽ cấu tạo nhị hoa mang hạt phấn ở thực vật
+khtn-7-2-lesson-41 | Flowering Titan arum with cut hole for manual pollination.jpg | Bông hoa được mở khoang để thực hiện thụ phấn nhân tạo
+khtn-7-2-lesson-41 | A group of lined tomatoes in a greenhouse.jpg | Hàng cây cà chua trồng trong nhà kính được điều khiển môi trường
+khtn-7-2-lesson-41 | Bean greenhouse (4733273245).jpg | Vườn cây đậu trồng trong nhà kính giúp kiểm soát nhiệt độ
+khtn-7-2-lesson-41 | Grafting techniques in Uzbekistan.JPG | Kĩ thuật ghép cành điều khiển sinh sản ở cây trồng
+khtn-7-2-lesson-41 | Cleft Grafting Technique.jpg | Sơ đồ kĩ thuật ghép nêm nối cành ghép vào gốc ghép
+khtn-7-2-lesson-41 | Tube Grafting Technique.jpg | Hình minh họa kĩ thuật ghép ống trên thân cây trồng
+khtn-7-2-lesson-41 | Approach Grafting Technique.jpg | Sơ đồ phương pháp ghép áp nối hai thân cây
+khtn-7-2-lesson-41 | XBio illustration – Grafting.png | Hình vẽ quá trình ghép cành kết hợp hai giống cây
+khtn-7-2-lesson-41 | Flower setting after Pruning in Custard Apple.jpg | Cây na ra hoa đậu quả sau khi cắt tỉa cành
+khtn-7-2-lesson-41 | Banana plantlets transferred to soil (with vermicompost) from plant media.jpg | Cây chuối con nuôi cấy mô chuyển ra trồng trong đất
+khtn-7-2-lesson-42 | Levels of Organization.svg | Sơ đồ các cấp độ tổ chức từ tế bào đến cơ thể
+khtn-7-2-lesson-42 | Diagram showing how normal cells make up the tissue in our body CRUK 135.svg | Hình vẽ nhiều tế bào liên kết tạo thành mô sống
+khtn-7-2-lesson-42 | Arterial System - complete.svg | Sơ đồ hệ mạch máu phân bố khắp toàn bộ cơ thể người
+khtn-7-2-lesson-42 | Complete GI tract.png | Hình vẽ các cơ quan liên kết trong hệ tiêu hóa
+khtn-7-2-lesson-42 | Heart and lung.png | Hình vẽ tim và phổi nằm kề nhau trong lồng ngực
+khtn-7-2-lesson-42 | Urinary system.gif | Hình vẽ hệ bài tiết gồm thận, niệu quản và bàng quang
+khtn-7-2-lesson-42 | Skeleton for girl template.svg | Hình vẽ bộ xương nâng đỡ toàn bộ cơ thể người
+khtn-7-2-lesson-42 | Leaf structure (labeled).svg | Sơ đồ cấu tạo giải phẫu chiếc lá thực hiện quang hợp
+khtn-7-2-lesson-42 | Apple anatomy, flower and fruit compared.svg | Hình vẽ so sánh cấu tạo cơ quan hoa và quả cây táo
+khtn-7-2-lesson-42 | Wheat stem transverse section.jpg | Ảnh lát cắt ngang thân cây thấy rõ các bó mạch
+khtn-8-1-lesson-1 | 250 mL Erlenmeyer flask.jpg | Bình tam giác thủy tinh dung tích 250 mililít dùng trong thí nghiệm
+khtn-8-1-lesson-1 | 25mL Messpipette.png | Ống hút nhỏ giọt chia vạch thủy tinh dung tích 25 mililít
+khtn-8-1-lesson-1 | Glass Pipette 2.jpg | Ống pipet thủy tinh dùng lấy chính xác thể tích lỏng
+khtn-8-1-lesson-1 | Glass rod.jpg | Đũa thủy tinh dùng để khuấy dung dịch trong thí nghiệm
+khtn-8-1-lesson-1 | Distillation flask (21380108976).jpg | Bình cầu có nhánh bằng thủy tinh đặt trên giá thí nghiệm
+khtn-8-1-lesson-1 | LabEqx–test tube stand.svg | Hình vẽ giá đỡ dùng để đặt các ống nghiệm thí nghiệm
+khtn-8-1-lesson-1 | LabEqx–stand with double socket and universal clamp.svg | Hình vẽ giá đỡ kim loại kèm kẹp giữ dụng cụ
+khtn-8-1-lesson-1 | Laboratorijsko posuđe 1.png | Hình vẽ các loại dụng cụ thủy tinh phòng thí nghiệm
+khtn-8-1-lesson-1 | Laboratorijsko posuđe 2.png | Hình vẽ bộ dụng cụ cơ bản dùng trong hóa học
+khtn-8-1-lesson-1 | Analytical balance scales.jpg | Cân phân tích điện tử đặt trong phòng thí nghiệm hóa học
+khtn-8-1-lesson-2 | Chemical precipitation diagram.svg | Sơ đồ phản ứng hóa học tạo kết tủa rắn lắng xuống
+khtn-8-1-lesson-2 | Fällungsreaktion.jpg | Ống nghiệm chứa dung dịch đang xuất hiện kết tủa sau phản ứng
+khtn-8-1-lesson-2 | Un précipité bleu dans une solution aqueuse incolore.jpg | Chất kết tủa màu xanh xuất hiện trong dung dịch trong
+khtn-8-1-lesson-2 | Un précipité dans une solution aqueuse orange.jpg | Phản ứng hóa học tạo kết tủa trong dung dịch màu cam
+khtn-8-1-lesson-2 | Halides (I-, Br-, Cl- ) test with AgNO3.jpg | Ba ống nghiệm chứa các kết tủa màu khác nhau sau phản ứng
+khtn-8-1-lesson-2 | Benedict precipitate 20211012 093944.jpg | Kết tủa đỏ gạch hình thành trong ống nghiệm thí nghiệm
+khtn-8-1-lesson-2 | Cobalt(II)hydroxide precipitate.png | Kết tủa màu xanh lắng dưới đáy cốc dung dịch
+khtn-8-1-lesson-2 | Ammonia smoke.JPG | Khói trắng tạo thành khi hai chất khí phản ứng nhau
+khtn-8-1-lesson-2 | Precipitado en tubo de ensaio.jpg | Ống nghiệm chứa lớp kết tủa rắn lắng dưới đáy
+khtn-8-1-lesson-2 | Silver chloride by Danny S. - 001.JPG | Chất kết tủa bạc clorua màu trắng tạo thành sau phản ứng
+khtn-8-1-lesson-3 | 1 mol karbono.png | Lượng mẫu chất tương ứng đúng một mol nguyên tử cacbon rắn
+khtn-8-1-lesson-3 | Avogadro number cube visualisation.svg | Hình khối minh họa độ lớn của số Avogadro hóa học
+khtn-8-1-lesson-3 | Avogadro's number in scientific notation.svg | Cách viết hằng số Avogadro theo dạng kí hiệu khoa học chuẩn
+khtn-8-1-lesson-3 | Avogadro's number in e notation.jpg | Biểu diễn số hạt trong một mol bằng kí hiệu số mũ
+khtn-8-1-lesson-3 | Mass versus moles of iron vs gold.svg | Biểu đồ so sánh khối lượng theo số mol sắt vàng
+khtn-8-1-lesson-3 | Nombre avogadro.png | Hình minh họa giá trị số Avogadro với nhiều chữ số
+khtn-8-1-lesson-3 | Scheikunde chemisch rekenen overzicht.png | Sơ đồ liên hệ giữa số mol, khối lượng, thể tích
+khtn-8-1-lesson-4 | NaCl dissolving.png | Sơ đồ tinh thể muối ăn hòa tan vào trong nước
+khtn-8-1-lesson-4 | NaCl 10%.jpg | Chai dung dịch muối ăn ghi nồng độ 10 phần trăm
+khtn-8-1-lesson-4 | Mannitol 20%.jpg | Chai chứa dung dịch có ghi rõ nồng độ 20 phần trăm
+khtn-8-1-lesson-4 | Preparing a standard solution from stock solution.png | Sơ đồ pha loãng dung dịch chuẩn từ dung dịch gốc
+khtn-8-1-lesson-4 | Preparing a standard solution.png | Hình vẽ pha chế dung dịch bằng bình định mức
+khtn-8-1-lesson-4 | Procedure for creating a standard solution.jpg | Quy trình cân chất tan và hòa tan tạo dung dịch chuẩn
+khtn-8-1-lesson-4 | Disolución (a).jpg | Cốc thủy tinh chứa dung dịch pha loãng ở trạng thái ban đầu
+khtn-8-1-lesson-4 | Disolución (b).jpg | Cốc dung dịch có màu đậm hơn khi tăng nồng độ
+khtn-8-1-lesson-4 | Disolución (c).jpg | Cốc dung dịch có màu đậm đặc nhất trong thí nghiệm
+khtn-8-1-lesson-4 | Lahused.jpg | Nhiều bình đựng các dung dịch hóa chất màu khác nhau
+khtn-8-1-lesson-5 | Methane-combustion.svg | Sơ đồ bảo toàn nguyên tử khi đốt cháy khí metan
+khtn-8-1-lesson-5 | Balancing chemical equation - formation of water.png | Minh họa cân bằng phương trình hóa học tạo thành nước
+khtn-8-1-lesson-5 | H3PO4 balancing chemical equation phosphorus pentoxide and water becomes phosphoric acid.gif | Ảnh động từng bước cân bằng hệ số phương trình hóa học
+khtn-8-1-lesson-5 | Equivalente químico.jpg | Sơ đồ biểu diễn tỉ lệ khối lượng các chất trong phản ứng
+khtn-8-1-lesson-5 | Triple beam balance1.JPG | Cân cơ ba đòn dùng đo khối lượng các chất
+khtn-8-1-lesson-5 | Analytical Balance.JPG | Cân phân tích có lồng kính đo khối lượng hóa chất
+khtn-8-1-lesson-5 | Školní rovnoramenné váhy.png | Cân đòn hai đĩa thăng bằng dùng so sánh khối lượng
+khtn-8-1-lesson-5 | Labmassbalance.JPG | Cân điện tử phòng thí nghiệm dùng đo khối lượng mẫu
+khtn-8-1-lesson-5 | Balanza digital.png | Hình vẽ cân điện tử kỹ thuật số dùng cân hóa chất
+khtn-8-1-lesson-5 | Analytical balance in biochemical laboratory, Аналитичка вага.jpg | Cân phân tích điện tử đặt trên bàn trong phòng thí nghiệm
+khtn-8-1-lesson-7 | Reaction Rate Increase with Increasing Temperature.png | Biểu đồ tốc độ phản ứng tăng khi tăng nhiệt độ
+khtn-8-1-lesson-7 | Action of a catalyst.png | Đồ thị năng lượng phản ứng khi có chất xúc tác
+khtn-8-1-lesson-7 | Catalytic reaction coordinate.jpg | Biểu đồ đường đi phản ứng cho thấy vai trò chất xúc tác
+khtn-8-1-lesson-7 | Rate vs Catalyst Loading at Multiple Conversion Points.png | Biểu đồ tốc độ phản ứng thay đổi theo lượng xúc tác
+khtn-8-1-lesson-7 | Reaction Coordinate Diagram.svg | Sơ đồ năng lượng hoạt hóa của một phản ứng hóa học
+khtn-8-1-lesson-7 | Reaction Progress Kinetics Data Presentation.png | Biểu đồ sự thay đổi nồng độ chất theo thời gian
+khtn-8-1-lesson-7 | Ciocniri-moleculare.jpg | Hình minh họa sự va chạm giữa các phân tử khi phản ứng
+khtn-8-1-lesson-7 | First order reaction rate function.png | Đường cong biểu diễn tốc độ phản ứng theo thời gian
+khtn-8-1-lesson-7 | The energy diagram for a typical one-step reaction.png | Sơ đồ mức năng lượng chất tham gia và sản phẩm phản ứng
+khtn-8-1-lesson-7 | Comparação entre reação catalisada e não catalisada por enzima.png | Hình so sánh phản ứng có chất xúc tác và không xúc tác
+khtn-8-1-lesson-8 | HCl & magnesium.jpg | Dung dịch axit clohiđric phản ứng với magie sủi bọt khí
+khtn-8-1-lesson-8 | HCl & calciumcarbonate.JPG | Axit clohiđric tác dụng với đá vôi sủi nhiều bọt khí
+khtn-8-1-lesson-8 | Tin and hydrochloric acid.jpg | Kim loại thiếc phản ứng trong ống nghiệm chứa axit clohiđric
+khtn-8-1-lesson-8 | Hydrochloric acid 30 percent.jpg | Chai thủy tinh đựng dung dịch axit clohiđric 30 phần trăm
+khtn-8-1-lesson-8 | Hydrochloric acid dissociated.svg | Sơ đồ axit clohiđric phân li tạo ion H+ trong nước
+khtn-8-1-lesson-8 | 1-Blue and red litmus paper.jpg | Giấy quỳ đổi màu xanh và đỏ dùng nhận biết axit
+khtn-8-1-lesson-8 | Blue litmus paper.jpg | Mẩu giấy quỳ xanh dùng để thử tính axit của dung dịch
+khtn-8-1-lesson-8 | Red litmus paper.jpg | Mẩu giấy quỳ màu đỏ dùng nhận biết môi trường dung dịch
+khtn-8-1-lesson-8 | Universal indicator.jpg | Bảng màu giấy chỉ thị pH đo độ axit của dung dịch
+khtn-8-1-lesson-8 | Purple cabbage used as pH indicator 04.jpg | Nước bắp cải tím đổi màu khi gặp dung dịch axit
+toan-9-2-item-028 | GeoGebra.jpg | Màn hình làm việc phần mềm GeoGebra với đồ thị và công cụ
+toan-9-2-item-028 | Rzutnik szkoła GeoGebra.jpg | Hình ảnh chiếu màn hình phần mềm GeoGebra trên bảng lớp học
+toan-9-2-item-028 | Parabola1.svg | Đồ thị đường cong parabol trên trục tọa độ vẽ bằng GeoGebra
+toan-9-2-item-028 | Tangent one period.svg | Đồ thị hàm số tang vẽ trên trục tọa độ bằng GeoGebra
+toan-9-2-item-028 | Arctangent2.svg | Đồ thị hàm số trên hệ trục tọa độ vẽ bằng GeoGebra
+toan-9-2-item-028 | Flächenberechnung Stromverbrauch (Haushalt 1).jpg | Đồ thị hàm số và tính diện tích hiển thị trên GeoGebra
+toan-9-2-item-029 | Geogebra software.png | Giao diện GeoGebra vẽ tam giác cùng ba đường trung trực giao nhau
+toan-9-2-item-029 | Feuerbach circle.svg | Hình vẽ tam giác và đường tròn chín điểm tạo bằng GeoGebra
+toan-9-2-item-029 | Polar circle4.svg | Tam giác tù và bốn đường tròn đồng trục vẽ bằng GeoGebra
+toan-9-2-item-029 | Sine-Triple-Angle Circle.png | Đường tròn cùng các đoạn thẳng hình học vẽ bằng GeoGebra
+toan-9-2-item-029 | ID 1 area cylinder.svg | Hình vẽ không gian minh họa diện tích hình trụ trên GeoGebra
+toan-9-2-item-029 | ID 1 area neighbourhood.svg | Hình vẽ hình học phẳng trên lưới tọa độ bằng GeoGebra
+toan-9-2-item-029 | Kreis orientierte flaeche v4 6.gif | Ảnh động minh họa hình tròn và diện tích vẽ trên GeoGebra
+toan-9-2-item-030 | Excel chart.PNG | Biểu đồ thống kê dữ liệu tạo trực tiếp trong phần mềm Excel
+toan-9-2-item-030 | Excel graph in three series.png | Biểu đồ Excel kết hợp cột và đường cho ba dãy số
+toan-9-2-item-030 | 20230606 Composite of bar chart (Sankey diagram), bubble chart, pie chart - all showing same data.svg | Biểu đồ cột và biểu đồ quạt tròn từ cùng bảng Excel
+toan-9-2-item-030 | Foglio di Lavoro Excel.png | Màn hình trang tính Excel hiển thị các hàng cột nhập dữ liệu
+toan-9-2-item-030 | Our resulting excel file.png | Bảng tính Excel hoàn chỉnh chứa nhiều cột số liệu thống kê
+toan-9-2-item-030 | Excel2013.png | Giao diện bảng tính Excel gồm thanh công cụ và ô lưới
+toan-9-2-item-030 | Excel formula.gif | Ảnh động minh họa cách nhập công thức tính toán trong ô Excel
+toan-9-2-item-030 | Hoja de calculo.jpg | Màn hình bảng tính hiển thị bảng số liệu phân theo hàng cột
+toan-9-2-item-030 | Closeup of Excel Spreadsheet template to track printouts (29911005444).jpg | Ảnh chụp cận cảnh bảng tính Excel theo dõi số liệu thống kê
+toan-9-2-item-030 | Oppdrag brønnbåter i Norge utførte i 2020 kategorisert etter fylke.jpg | Biểu đồ cột vẽ bằng Excel phân loại số liệu theo nhóm
+toan-9-2-item-031 | Punnett square mendel flowers vi.svg | Bảng Punnett tiếng Việt mô tả phép lai hoa tím và trắng
+toan-9-2-item-031 | Punnett square mendel flowers.svg | Bảng Punnett biểu diễn sự di truyền màu hoa trội ở đậu
+toan-9-2-item-031 | Dominant-recessive inheritance P - F1 - F2.png | Sơ đồ di truyền tính trạng trội lặn qua thế hệ P-F1-F2
+toan-9-2-item-031 | Mendelian inheritance 3 1.png | Sơ đồ phép lai cho tỉ lệ kiểu hình ba trội một lặn
+toan-9-2-item-031 | Mendelian inheritance 1 2 1.png | Sơ đồ phân li kiểu gen theo tỉ lệ một hai một
+toan-9-2-item-031 | Mendelian inheritance.svg | Sơ đồ minh họa quy luật di truyền trội lặn của Men-đen
+toan-9-2-item-031 | Monohybrid Punnett Square (Aa x Aa).png | Bảng Punnett phép lai một cặp tính trạng Aa lai Aa
+toan-9-2-item-031 | Monohybrid Punnett Square (AA x Aa).png | Bảng Punnett phép lai giữa kiểu gen AA và kiểu gen Aa
+toan-9-2-item-031 | Punnett Square (Green Dominant).svg | Bảng Punnett minh họa tính trạng màu xanh trội hoàn toàn
+toan-9-2-item-031 | Punnett Square Test Cross.PNG | Bảng Punnett mô tả phép lai phân tích xác định kiểu gen trội
+khtn-7-2-lesson-39 | Hydra with bud.jpg | Thủy tức đang sinh sản vô tính bằng cách mọc chồi bên thân
+khtn-7-2-lesson-39 | Hydra oligactis.jpg | Cơ thể thủy tức nước ngọt minh họa động vật sinh sản chồi
+khtn-7-2-lesson-39 | Bryophyllum.JPG | Cây thuốc bỏng mọc nhiều chồi con dọc theo mép chiếc lá
+khtn-7-2-lesson-39 | Crassulaceae asexual reproduction, propagation from leaf (detail).jpg | Cận cảnh chồi cây con mọc trực tiếp từ chiếc lá mẹ
+khtn-7-2-lesson-39 | Pomelo stem cutting with growth.jpg | Cành bưởi giâm đã nảy chồi xanh phát triển thành cây mới
+khtn-7-2-lesson-39 | Layering of Magnolia.jpg | Cành cây mộc lan đang được chiết để tạo cây mới
+khtn-7-2-lesson-39 | Banana pup.JPG | Chồi chuối con mọc lên ngay từ gốc cây chuối mẹ
+khtn-7-2-lesson-39 | Tuberous roots in dahlia plant.jpg | Chùm rễ củ cây thược dược giúp sinh sản sinh dưỡng
+khtn-7-2-lesson-39 | Budding yeast Lifecycle.png | Sơ đồ sinh sản vô tính bằng nảy chồi ở nấm men
+khtn-7-2-lesson-39 | Asexual Reproduction.png | Sơ đồ minh họa sinh sản vô tính từ một cơ thể
+khtn-7-2-lesson-40 | Plant Fertilization Cycle.svg | Sơ đồ quá trình thụ phấn, thụ tinh và tạo hạt
+khtn-7-2-lesson-40 | Pollination Diagram.svg | Sơ đồ cấu tạo hoa và sự di chuyển của hạt phấn
+khtn-7-2-lesson-40 | Double Fertilization.jpg | Sơ đồ quá trình thụ tinh kép trong noãn thực vật
+khtn-7-2-lesson-40 | Pollinated lemon flowers 01.jpg | Những bông hoa chanh đã thụ phấn bắt đầu hình thành quả non
+khtn-7-2-lesson-40 | Pollination.gif | Ảnh động ghi lại quá trình thụ phấn diễn ra trên bông hoa
+khtn-7-2-lesson-40 | Sexual Reproduction.png | Sơ đồ khái quát quá trình sinh sản hữu tính tạo hợp tử
+khtn-7-2-lesson-40 | Biological life cycle of humans.svg | Sơ đồ vòng đời sinh sản hữu tính kết hợp giao tử
+khtn-7-2-lesson-40 | Structure of male part of flower- Structure of microsporangium.jpg | Hình vẽ cấu tạo nhị hoa mang hạt phấn ở thực vật
+khtn-7-2-lesson-41 | Flowering Titan arum with cut hole for manual pollination.jpg | Bông hoa được mở khoang để thực hiện thụ phấn nhân tạo
+khtn-7-2-lesson-41 | A group of lined tomatoes in a greenhouse.jpg | Hàng cây cà chua trồng trong nhà kính được điều khiển môi trường
+khtn-7-2-lesson-41 | Bean greenhouse (4733273245).jpg | Vườn cây đậu trồng trong nhà kính giúp kiểm soát nhiệt độ
+khtn-7-2-lesson-41 | Grafting techniques in Uzbekistan.JPG | Kĩ thuật ghép cành điều khiển sinh sản ở cây trồng
+khtn-7-2-lesson-41 | Cleft Grafting Technique.jpg | Sơ đồ kĩ thuật ghép nêm nối cành ghép vào gốc ghép
+khtn-7-2-lesson-41 | Tube Grafting Technique.jpg | Hình minh họa kĩ thuật ghép ống trên thân cây trồng
+khtn-7-2-lesson-41 | Approach Grafting Technique.jpg | Sơ đồ phương pháp ghép áp nối hai thân cây
+khtn-7-2-lesson-41 | XBio illustration – Grafting.png | Hình vẽ quá trình ghép cành kết hợp hai giống cây
+khtn-7-2-lesson-41 | Flower setting after Pruning in Custard Apple.jpg | Cây na ra hoa đậu quả sau khi cắt tỉa cành
+khtn-7-2-lesson-41 | Banana plantlets transferred to soil (with vermicompost) from plant media.jpg | Cây chuối con nuôi cấy mô chuyển ra trồng trong đất
+khtn-7-2-lesson-42 | Levels of Organization.svg | Sơ đồ các cấp độ tổ chức từ tế bào đến cơ thể
+khtn-7-2-lesson-42 | Diagram showing how normal cells make up the tissue in our body CRUK 135.svg | Hình vẽ nhiều tế bào liên kết tạo thành mô sống
+khtn-7-2-lesson-42 | Arterial System - complete.svg | Sơ đồ hệ mạch máu phân bố khắp toàn bộ cơ thể người
+khtn-7-2-lesson-42 | Complete GI tract.png | Hình vẽ các cơ quan liên kết trong hệ tiêu hóa
+khtn-7-2-lesson-42 | Heart and lung.png | Hình vẽ tim và phổi nằm kề nhau trong lồng ngực
+khtn-7-2-lesson-42 | Urinary system.gif | Hình vẽ hệ bài tiết gồm thận, niệu quản và bàng quang
+khtn-7-2-lesson-42 | Skeleton for girl template.svg | Hình vẽ bộ xương nâng đỡ toàn bộ cơ thể người
+khtn-7-2-lesson-42 | Leaf structure (labeled).svg | Sơ đồ cấu tạo giải phẫu chiếc lá thực hiện quang hợp
+khtn-7-2-lesson-42 | Apple anatomy, flower and fruit compared.svg | Hình vẽ so sánh cấu tạo cơ quan hoa và quả cây táo
+khtn-7-2-lesson-42 | Wheat stem transverse section.jpg | Ảnh lát cắt ngang thân cây thấy rõ các bó mạch
+khtn-8-1-lesson-1 | 250 mL Erlenmeyer flask.jpg | Bình tam giác thủy tinh dung tích 250 mililít dùng trong thí nghiệm
+khtn-8-1-lesson-1 | 25mL Messpipette.png | Ống hút nhỏ giọt chia vạch thủy tinh dung tích 25 mililít
+khtn-8-1-lesson-1 | Glass Pipette 2.jpg | Ống pipet thủy tinh dùng lấy chính xác thể tích lỏng
+khtn-8-1-lesson-1 | Glass rod.jpg | Đũa thủy tinh dùng để khuấy dung dịch trong thí nghiệm
+khtn-8-1-lesson-1 | Distillation flask (21380108976).jpg | Bình cầu có nhánh bằng thủy tinh đặt trên giá thí nghiệm
+khtn-8-1-lesson-1 | LabEqx–test tube stand.svg | Hình vẽ giá đỡ dùng để đặt các ống nghiệm thí nghiệm
+khtn-8-1-lesson-1 | LabEqx–stand with double socket and universal clamp.svg | Hình vẽ giá đỡ kim loại kèm kẹp giữ dụng cụ
+khtn-8-1-lesson-1 | Laboratorijsko posuđe 1.png | Hình vẽ các loại dụng cụ thủy tinh phòng thí nghiệm
+khtn-8-1-lesson-1 | Laboratorijsko posuđe 2.png | Hình vẽ bộ dụng cụ cơ bản dùng trong hóa học
+khtn-8-1-lesson-1 | Analytical balance scales.jpg | Cân phân tích điện tử đặt trong phòng thí nghiệm hóa học
+khtn-8-1-lesson-2 | Chemical precipitation diagram.svg | Sơ đồ phản ứng hóa học tạo kết tủa rắn lắng xuống
+khtn-8-1-lesson-2 | Fällungsreaktion.jpg | Ống nghiệm chứa dung dịch đang xuất hiện kết tủa sau phản ứng
+khtn-8-1-lesson-2 | Un précipité bleu dans une solution aqueuse incolore.jpg | Chất kết tủa màu xanh xuất hiện trong dung dịch trong
+khtn-8-1-lesson-2 | Un précipité dans une solution aqueuse orange.jpg | Phản ứng hóa học tạo kết tủa trong dung dịch màu cam
+khtn-8-1-lesson-2 | Halides (I-, Br-, Cl- ) test with AgNO3.jpg | Ba ống nghiệm chứa các kết tủa màu khác nhau sau phản ứng
+khtn-8-1-lesson-2 | Benedict precipitate 20211012 093944.jpg | Kết tủa đỏ gạch hình thành trong ống nghiệm thí nghiệm
+khtn-8-1-lesson-2 | Cobalt(II)hydroxide precipitate.png | Kết tủa màu xanh lắng dưới đáy cốc dung dịch
+khtn-8-1-lesson-2 | Ammonia smoke.JPG | Khói trắng tạo thành khi hai chất khí phản ứng nhau
+khtn-8-1-lesson-2 | Precipitado en tubo de ensaio.jpg | Ống nghiệm chứa lớp kết tủa rắn lắng dưới đáy
+khtn-8-1-lesson-2 | Silver chloride by Danny S. - 001.JPG | Chất kết tủa bạc clorua màu trắng tạo thành sau phản ứng
+khtn-8-1-lesson-3 | 1 mol karbono.png | Lượng mẫu chất tương ứng đúng một mol nguyên tử cacbon rắn
+khtn-8-1-lesson-3 | Avogadro number cube visualisation.svg | Hình khối minh họa độ lớn của số Avogadro hóa học
+khtn-8-1-lesson-3 | Avogadro's number in scientific notation.svg | Cách viết hằng số Avogadro theo dạng kí hiệu khoa học chuẩn
+khtn-8-1-lesson-3 | Avogadro's number in e notation.jpg | Biểu diễn số hạt trong một mol bằng kí hiệu số mũ
+khtn-8-1-lesson-3 | Mass versus moles of iron vs gold.svg | Biểu đồ so sánh khối lượng theo số mol sắt vàng
+khtn-8-1-lesson-3 | Nombre avogadro.png | Hình minh họa giá trị số Avogadro với nhiều chữ số
+khtn-8-1-lesson-3 | Scheikunde chemisch rekenen overzicht.png | Sơ đồ liên hệ giữa số mol, khối lượng, thể tích
+khtn-8-1-lesson-4 | NaCl dissolving.png | Sơ đồ tinh thể muối ăn hòa tan vào trong nước
+khtn-8-1-lesson-4 | NaCl 10%.jpg | Chai dung dịch muối ăn ghi nồng độ 10 phần trăm
+khtn-8-1-lesson-4 | Mannitol 20%.jpg | Chai chứa dung dịch có ghi rõ nồng độ 20 phần trăm
+khtn-8-1-lesson-4 | Preparing a standard solution from stock solution.png | Sơ đồ pha loãng dung dịch chuẩn từ dung dịch gốc
+khtn-8-1-lesson-4 | Preparing a standard solution.png | Hình vẽ pha chế dung dịch bằng bình định mức
+khtn-8-1-lesson-4 | Procedure for creating a standard solution.jpg | Quy trình cân chất tan và hòa tan tạo dung dịch chuẩn
+khtn-8-1-lesson-4 | Disolución (a).jpg | Cốc thủy tinh chứa dung dịch pha loãng ở trạng thái ban đầu
+khtn-8-1-lesson-4 | Disolución (b).jpg | Cốc dung dịch có màu đậm hơn khi tăng nồng độ
+khtn-8-1-lesson-4 | Disolución (c).jpg | Cốc dung dịch có màu đậm đặc nhất trong thí nghiệm
+khtn-8-1-lesson-4 | Lahused.jpg | Nhiều bình đựng các dung dịch hóa chất màu khác nhau
+khtn-8-1-lesson-5 | Methane-combustion.svg | Sơ đồ bảo toàn nguyên tử khi đốt cháy khí metan
+khtn-8-1-lesson-5 | Balancing chemical equation - formation of water.png | Minh họa cân bằng phương trình hóa học tạo thành nước
+khtn-8-1-lesson-5 | H3PO4 balancing chemical equation phosphorus pentoxide and water becomes phosphoric acid.gif | Ảnh động từng bước cân bằng hệ số phương trình hóa học
+khtn-8-1-lesson-5 | Equivalente químico.jpg | Sơ đồ biểu diễn tỉ lệ khối lượng các chất trong phản ứng
+khtn-8-1-lesson-5 | Triple beam balance1.JPG | Cân cơ ba đòn dùng đo khối lượng các chất
+khtn-8-1-lesson-5 | Analytical Balance.JPG | Cân phân tích có lồng kính đo khối lượng hóa chất
+khtn-8-1-lesson-5 | Školní rovnoramenné váhy.png | Cân đòn hai đĩa thăng bằng dùng so sánh khối lượng
+khtn-8-1-lesson-5 | Labmassbalance.JPG | Cân điện tử phòng thí nghiệm dùng đo khối lượng mẫu
+khtn-8-1-lesson-5 | Balanza digital.png | Hình vẽ cân điện tử kỹ thuật số dùng cân hóa chất
+khtn-8-1-lesson-5 | Analytical balance in biochemical laboratory, Аналитичка вага.jpg | Cân phân tích điện tử đặt trên bàn trong phòng thí nghiệm
+khtn-8-1-lesson-7 | Reaction Rate Increase with Increasing Temperature.png | Biểu đồ tốc độ phản ứng tăng khi tăng nhiệt độ
+khtn-8-1-lesson-7 | Action of a catalyst.png | Đồ thị năng lượng phản ứng khi có chất xúc tác
+khtn-8-1-lesson-7 | Catalytic reaction coordinate.jpg | Biểu đồ đường đi phản ứng cho thấy vai trò chất xúc tác
+khtn-8-1-lesson-7 | Rate vs Catalyst Loading at Multiple Conversion Points.png | Biểu đồ tốc độ phản ứng thay đổi theo lượng xúc tác
+khtn-8-1-lesson-7 | Reaction Coordinate Diagram.svg | Sơ đồ năng lượng hoạt hóa của một phản ứng hóa học
+khtn-8-1-lesson-7 | Reaction Progress Kinetics Data Presentation.png | Biểu đồ sự thay đổi nồng độ chất theo thời gian
+khtn-8-1-lesson-7 | Ciocniri-moleculare.jpg | Hình minh họa sự va chạm giữa các phân tử khi phản ứng
+khtn-8-1-lesson-7 | First order reaction rate function.png | Đường cong biểu diễn tốc độ phản ứng theo thời gian
+khtn-8-1-lesson-7 | The energy diagram for a typical one-step reaction.png | Sơ đồ mức năng lượng chất tham gia và sản phẩm phản ứng
+khtn-8-1-lesson-7 | Comparação entre reação catalisada e não catalisada por enzima.png | Hình so sánh phản ứng có chất xúc tác và không xúc tác
+khtn-8-1-lesson-8 | HCl & magnesium.jpg | Dung dịch axit clohiđric phản ứng với magie sủi bọt khí
+khtn-8-1-lesson-8 | HCl & calciumcarbonate.JPG | Axit clohiđric tác dụng với đá vôi sủi nhiều bọt khí
+khtn-8-1-lesson-8 | Tin and hydrochloric acid.jpg | Kim loại thiếc phản ứng trong ống nghiệm chứa axit clohiđric
+khtn-8-1-lesson-8 | Hydrochloric acid 30 percent.jpg | Chai thủy tinh đựng dung dịch axit clohiđric 30 phần trăm
+khtn-8-1-lesson-8 | Hydrochloric acid dissociated.svg | Sơ đồ axit clohiđric phân li tạo ion H+ trong nước
+khtn-8-1-lesson-8 | 1-Blue and red litmus paper.jpg | Giấy quỳ đổi màu xanh và đỏ dùng nhận biết axit
+khtn-8-1-lesson-8 | Blue litmus paper.jpg | Mẩu giấy quỳ xanh dùng để thử tính axit của dung dịch
+khtn-8-1-lesson-8 | Red litmus paper.jpg | Mẩu giấy quỳ màu đỏ dùng nhận biết môi trường dung dịch
+khtn-8-1-lesson-8 | Universal indicator.jpg | Bảng màu giấy chỉ thị pH đo độ axit của dung dịch
+khtn-8-1-lesson-8 | Purple cabbage used as pH indicator 04.jpg | Nước bắp cải tím đổi màu khi gặp dung dịch axit

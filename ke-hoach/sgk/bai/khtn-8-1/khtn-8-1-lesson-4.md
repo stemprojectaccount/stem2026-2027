@@ -9,6 +9,11 @@ images:
   - Brand volumetric flask 100ml.jpg | Bình định mức một trăm mililit có nút thủy tinh phía trên.
   - Titration aspirin - dilution with deonized water in the volumetric flask.jpg | Người đeo găng đang thêm chất lỏng vào bình định mức.
   - Solution of CuSO4 in a volumetric flask and KMnO4 in his container.jpg | Lọ hóa chất cạnh bình định mức chứa dung dịch màu xanh.
+  - NaCl dissolving.png | Sơ đồ tinh thể muối ăn hòa tan vào trong nước
+  - NaCl 10%.jpg | Chai dung dịch muối ăn ghi nồng độ 10 phần trăm
+  - Mannitol 20%.jpg | Chai chứa dung dịch có ghi rõ nồng độ 20 phần trăm
+  - Preparing a standard solution from stock solution.png | Sơ đồ pha loãng dung dịch chuẩn từ dung dịch gốc
+  - Preparing a standard solution.png | Hình vẽ pha chế dung dịch bằng bình định mức
 videos:
   - kVgJXiEykHM | Bài giảng cùng bài trên YouTube.
   - QeL8uqPndyA | Bài giảng trên kênh VietJack Tiểu học & THCS.

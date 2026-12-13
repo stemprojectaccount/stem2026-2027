@@ -8,6 +8,12 @@ images:
   - Pollinating bee covered with pollen.jpg | Một con ong nhỏ bò trên nhị của bông hoa màu vàng.
   - Honeybee Covered in Pollen in a Cholla Flower.jpg | Ong bám giữa nhụy và nhị của bông hoa xương rồng đỏ.
   - Pollination Diagram.svg | Sơ đồ hai bông hoa với mũi tên biểu diễn sự chuyển hạt phấn.
+  - Plant Fertilization Cycle.svg | Sơ đồ quá trình thụ phấn, thụ tinh và tạo hạt
+  - Double Fertilization.jpg | Sơ đồ quá trình thụ tinh kép trong noãn thực vật
+  - Pollinated lemon flowers 01.jpg | Những bông hoa chanh đã thụ phấn bắt đầu hình thành quả non
+  - Sexual Reproduction.png | Sơ đồ khái quát quá trình sinh sản hữu tính tạo hợp tử
+  - Biological life cycle of humans.svg | Sơ đồ vòng đời sinh sản hữu tính kết hợp giao tử
+  - Structure of male part of flower- Structure of microsporangium.jpg | Hình vẽ cấu tạo nhị hoa mang hạt phấn ở thực vật
 videos:
   - dq6K8WdlBMk | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---

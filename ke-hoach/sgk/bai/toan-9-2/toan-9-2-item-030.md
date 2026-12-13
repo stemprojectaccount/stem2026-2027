@@ -12,6 +12,8 @@ images:
   - Excel barChart 3D.png | Biểu đồ thanh ngang với nhiều màu và chú giải từng nhóm.
   - Firefox-dnl-chart-excel-export1-2006-10-31.png | Hai biểu đồ cột màu cam trình bày những dãy số liệu.
   - Excel chart.PNG | Bảng giá trị x, y cạnh biểu đồ được vẽ trong Excel.
+  - 20230606 Composite of bar chart (Sankey diagram), bubble chart, pie chart - all showing same data.svg | Biểu đồ cột và biểu đồ quạt tròn từ cùng bảng Excel
+  - Foglio di Lavoro Excel.png | Màn hình trang tính Excel hiển thị các hàng cột nhập dữ liệu
 videos:
 ---
 ## Mục tiêu

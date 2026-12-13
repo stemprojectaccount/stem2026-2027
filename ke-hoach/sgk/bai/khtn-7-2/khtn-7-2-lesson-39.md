@@ -13,6 +13,7 @@ images:
   - Root plantlet on Streptocarpus 'Gloria'.JPG | Cây con nhỏ hình thành ở gần phần rễ trên mặt đất.
   - Root plantlet of Streptocarpus 'Dales Polar Lava'.jpg | Một lá giâm phát triển các rễ nhỏ ở phần gốc.
   - New plantlets.jpg | Nhiều cây non xanh mọc trong các lọ nuôi cây trong suốt.
+  - Hydra with bud.jpg | Thủy tức đang sinh sản vô tính bằng cách mọc chồi bên thân
 videos:
   - LBEmBtSc3oI | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---

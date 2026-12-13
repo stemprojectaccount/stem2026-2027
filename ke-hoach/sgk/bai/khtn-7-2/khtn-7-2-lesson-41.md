@@ -8,6 +8,12 @@ images:
   - Small greenhouse with grapevines escaping.jpg | Cây nho mọc bên trong và vươn ra khỏi nhà kính nhỏ.
   - Стаклењак, Ботаничка башта Јевремовац (greenhouse Jevremovac Botanical Garden, Belgrade, Serbia).jpg | Nhà kính có mái và vách trong suốt tại vườn thực vật.
   - DSC07773 Greenhouse 1, Flower Gardens Hirschstetten, 2025-07.jpg | Dãy nhà kính trồng cây có các tấm kính lớn và cửa.
+  - Flowering Titan arum with cut hole for manual pollination.jpg | Bông hoa được mở khoang để thực hiện thụ phấn nhân tạo
+  - A group of lined tomatoes in a greenhouse.jpg | Hàng cây cà chua trồng trong nhà kính được điều khiển môi trường
+  - Bean greenhouse (4733273245).jpg | Vườn cây đậu trồng trong nhà kính giúp kiểm soát nhiệt độ
+  - Grafting techniques in Uzbekistan.JPG | Kĩ thuật ghép cành điều khiển sinh sản ở cây trồng
+  - Cleft Grafting Technique.jpg | Sơ đồ kĩ thuật ghép nêm nối cành ghép vào gốc ghép
+  - Tube Grafting Technique.jpg | Hình minh họa kĩ thuật ghép ống trên thân cây trồng
 videos:
   - -TujF_E9MNs | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---

@@ -7,6 +7,13 @@ images:
   - Photosynthesis en.svg | Sơ đồ cây xanh có rễ hút nước và lá nhận ánh sáng.
   - Photosynthesis equation.svg | Phương trình quang hợp thể hiện nước, carbon dioxide, đường và oxygen.
   - Carbon uptake and photosynthesis in a seagrass meadow.png | Sơ đồ cây cỏ biển với các mũi tên trao đổi chất.
+  - Levels of Organization.svg | Sơ đồ các cấp độ tổ chức từ tế bào đến cơ thể
+  - Diagram showing how normal cells make up the tissue in our body CRUK 135.svg | Hình vẽ nhiều tế bào liên kết tạo thành mô sống
+  - Arterial System - complete.svg | Sơ đồ hệ mạch máu phân bố khắp toàn bộ cơ thể người
+  - Complete GI tract.png | Hình vẽ các cơ quan liên kết trong hệ tiêu hóa
+  - Heart and lung.png | Hình vẽ tim và phổi nằm kề nhau trong lồng ngực
+  - Skeleton for girl template.svg | Hình vẽ bộ xương nâng đỡ toàn bộ cơ thể người
+  - Leaf structure (labeled).svg | Sơ đồ cấu tạo giải phẫu chiếc lá thực hiện quang hợp
 videos:
   - i1iRlttFZmY | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
