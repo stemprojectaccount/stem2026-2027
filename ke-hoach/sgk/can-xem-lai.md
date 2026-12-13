@@ -2,7 +2,7 @@
 
 Đây là chỗ hai AI **không thống nhất**, chưa chắc bài sai. Người soạn giải lại, sai thì sửa file .md, đúng thì để nguyên. Thầy cô bộ môn là người quyết định cuối.
 
-Đã kiểm tra 689 bài, 50 bài có chỗ cần xem.
+Đã kiểm tra 706 bài, 52 bài có chỗ cần xem.
 
 ## toan-6-1-lesson-6 – Toán 6 – Bài 6 Luỹ thừa với số mũ tự nhiên
 - Nội dung: Ví dụ 2 sai: ban đầu có 3 viên, sau mỗi lượt gấp 3 lần. Sau lượt 1: 3·3=9; sau lượt 2: 9·3=27; sau lượt 3: 27·3=81 = 3^4. Bài giảng ghi 'Sau lượt 1 có 3·3=9 viên. Bước 2: Sau lượt 2 có 27 viên. Bước 3: Sau lượt 3 có 3^4=81 viên' — số liệu đúng nhưng lập luận 'Sau lượt 3 có 3^4' là sai vì ban đầu đã có 3 viên (3^1), sau 3 lượt là 3^4 đúng; tuy nhiên câu 'Sau lượt 1 có 3·3=9' đúng. Không có lỗi số liệu rõ ràng. Tuy nhiên, câu 'Sau lượt 3 có 3^4=81' là đúng. Vậy không có lỗi.
@@ -235,3 +235,12 @@ Bước 4: Xét phương án C (Nhận biết thể thơ lục bát và chủ đ
 - Câu 2: đáp án đang là **C**, AI thứ hai chọn **B**. Dựa vào kiến thức Ngữ văn THCS Việt Nam (văn bản 'Hang én' hoặc các bài đọc về khám phá hang động Sơn Đoòng), nhân vật chính được nhắc đến gắn liền với việc phát hiện ra hang động nổi tiếng này là người thợ rừng giàu kinh nghiệm Hồ Khanh. Xét phương án A: Không phải nhà thám hiểm người Anh (Howard Limbert chỉ là người đồng hành khám phá sau đó). Xét phương án B: Hồ Khanh là người thợ rừng giàu kin
 - Câu 3: đáp án đang là **D**, AI thứ hai chọn **C**. Phân tích câu hỏi về hang động có quy mô lớn nhất thế giới được nhắc đến trong chương trình Ngữ văn THCS Việt Nam: - Phương án A: Hang Én là một hang động lớn tại Quảng Bình, nhưng không phải lớn nhất thế giới. - Phương án B: Hang Phong Nha nổi tiếng với nhiều kỷ lục về chiều dài và sông ngầm, nhưng không phải lớn nhất thế giới. - Phương án C: Hang Sơn Đoòng là hang động tự nhiên lớn nhất thế giới
 - Câu 4: đáp án đang là **A**, AI thứ hai chọn **X**. Do đề bài không cung cấp ngữ cảnh cụ thể của văn bản (đây là câu hỏi đọc hiểu dựa trên một văn bản đọc không xuất hiện trong đề), nên không thể xác định chính xác ý nghĩa chính của văn bản trong số các phương án A, B, C, D. Do đó, theo quy tắc 'Không có hoặc có hơn một phương án đúng thì trả X', ta kết luận không đủ cơ sở chọn phương án nào.
+
+## van-7-1-item-050 – Ngữ văn 7 –  Thực hành tiếng Việt
+- Câu 4: đáp án đang là **D**, AI thứ hai chọn **C**. Phân tích phương pháp giải:
+- Phương án A: Tìm số lượng từ ngữ xuất hiện trong câu thơ không phải là yếu tố bản chất để hiểu phép ẩn dụ.
+- Phương bản B: Ẩn dụ là phép so sánh ngầm (lược bỏ từ so sánh), nên không có việc 'xác định từ ngữ dùng để so sánh trực tiếp'.
+- Phương án C: Ẩn dụ dựa trên cơ sở mối quan hệ tương đồng (giống nhau) giữa hai sự vật, hiện tượng. Do đó, tìm ra nét tương đồng là đi
+
+## van-7-1-unit-5 – Ngữ văn 7 – Bài 5 Màu sắc trăm miền
+- Câu 4: đáp án đang là **D**, AI thứ hai chọn **B**. Xét các phương án: A chỉ phù hợp với một lĩnh vực kỹ thuật nông nghiệp hẹp; C không phải mục đích chính của học tập chủ đề; D quá thiên về kiến thức sinh học chuyên sâu; B phù hợp nhất với mục đích giáo dục tổng quát: bồi dưỡng tình yêu thiên nhiên, con người và lòng tự hào về quê hương, đất nước. Vì vậy chọn B.

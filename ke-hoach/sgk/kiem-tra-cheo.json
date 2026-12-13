@@ -3832,5 +3832,104 @@
   "hash": "2658750e6680",
   "wrong": [],
   "notes": []
+ },
+ "anh-7-2-unit-8": {
+  "hash": "9b0d6e111928",
+  "wrong": [],
+  "notes": []
+ },
+ "anh-7-2-unit-9": {
+  "hash": "67377a9d7f26",
+  "wrong": [],
+  "notes": []
+ },
+ "anh-7-2-unit-10": {
+  "hash": "2894916e6b8d",
+  "wrong": [],
+  "notes": []
+ },
+ "anh-7-2-unit-11": {
+  "hash": "d09848ea7a53",
+  "wrong": [],
+  "notes": []
+ },
+ "van-7-1-item-038": {
+  "hash": "3ad24b83c059",
+  "wrong": [],
+  "notes": []
+ },
+ "van-7-1-item-040": {
+  "hash": "678017513fc1",
+  "wrong": [],
+  "notes": []
+ },
+ "van-7-1-item-043": {
+  "hash": "671663793784",
+  "wrong": [],
+  "notes": []
+ },
+ "van-7-1-item-050": {
+  "hash": "84b4116ead9a",
+  "wrong": [
+   {
+    "n": 4,
+    "key": "D",
+    "other": "C",
+    "why": "Phân tích phương pháp giải:\n- Phương án A: Tìm số lượng từ ngữ xuất hiện trong câu thơ không phải là yếu tố bản chất để hiểu phép ẩn dụ.\n- Phương bản B: Ẩn dụ là phép so sánh ngầm (lược bỏ từ so sánh), nên không có việc 'xác định từ ngữ dùng để so sánh trực tiếp'.\n- Phương án C: Ẩn dụ dựa trên cơ sở mối quan hệ tương đồng (giống nhau) giữa hai sự vật, hiện tượng. Do đó, tìm ra nét tương đồng là đi"
+   }
+  ],
+  "notes": []
+ },
+ "van-7-1-unit-5": {
+  "hash": "d3f0dc0f434b",
+  "wrong": [
+   {
+    "n": 4,
+    "key": "D",
+    "other": "B",
+    "why": "Xét các phương án: A chỉ phù hợp với một lĩnh vực kỹ thuật nông nghiệp hẹp; C không phải mục đích chính của học tập chủ đề; D quá thiên về kiến thức sinh học chuyên sâu; B phù hợp nhất với mục đích giáo dục tổng quát: bồi dưỡng tình yêu thiên nhiên, con người và lòng tự hào về quê hương, đất nước. Vì vậy chọn B."
+   }
+  ],
+  "notes": []
+ },
+ "van-7-1-item-061": {
+  "hash": "99c4d8e59647",
+  "wrong": [],
+  "notes": []
+ },
+ "van-7-1-item-062": {
+  "hash": "52fced982756",
+  "wrong": [],
+  "notes": []
+ },
+ "van-7-1-item-063": {
+  "hash": "4f1678af3b0e",
+  "wrong": [],
+  "notes": []
+ },
+ "van-7-1-item-064": {
+  "hash": "8c3ed59d669e",
+  "wrong": [],
+  "notes": []
+ },
+ "van-7-2-item-019": {
+  "hash": "453eee53560f",
+  "wrong": [],
+  "notes": []
+ },
+ "van-7-2-item-030": {
+  "hash": "6b907554557c",
+  "wrong": [],
+  "notes": []
+ },
+ "van-7-2-unit-8": {
+  "hash": "36089271f2c3",
+  "wrong": [],
+  "notes": []
+ },
+ "van-7-2-item-034": {
+  "hash": "b6726b443242",
+  "wrong": [],
+  "notes": []
  }
 }
