@@ -1,0 +1,25 @@
+van-8-1-item-050 | Ngữ văn 8 | Một số giọng điệu của tiếng cười trong thơ trào phúng (Trần Thị Hoa Lê) | Bài 4. Tiếng cười trào phúng trong thơ
+van-8-1-item-052 | Ngữ văn 8 | Viết bài văn phân tích một tác phẩm văn học (thơ trào phúng) | Bài 4. Tiếng cười trào phúng trong thơ
+van-8-1-item-054 | Ngữ văn 8 | Trình bày ý kiến về một vấn đề xã hội (ý nghĩa của tiếng cười trong đời sống) | Bài 4. Tiếng cười trào phúng trong thơ
+van-8-1-item-057 | Ngữ văn 8 | Vịnh cây vông (Nguyễn Công Trứ) | Bài 4. Tiếng cười trào phúng trong thơ
+van-8-1-unit-5 | Ngữ văn 8 | Những câu chuyện hài | Bài 5. Những câu chuyện hài
+van-8-1-item-060 | Ngữ văn 8 | Trưởng giả học làm sang (trích, Mô-li-e) | Bài 5. Những câu chuyện hài
+van-8-1-item-061 | Ngữ văn 8 | Thực hành tiếng Việt | Bài 5. Những câu chuyện hài
+van-8-1-item-062 | Ngữ văn 8 | Chùm truyện cười dân gian Việt Nam | Bài 5. Những câu chuyện hài
+van-8-1-item-063 | Ngữ văn 8 | Chùm ca dao trào phúng | Bài 5. Những câu chuyện hài
+van-8-1-item-064 | Ngữ văn 8 | Thực hành tiếng Việt | Bài 5. Những câu chuyện hài
+van-8-1-item-066 | Ngữ văn 8 | Viết bài văn nghị luận về một vấn đề đời sống (một thói xấu của con người trong xã hội hiện đại) | Bài 5. Những câu chuyện hài
+van-8-1-item-068 | Ngữ văn 8 | Trình bày ý kiến về một vấn đề xã hội (một thói xấu của con người trong xã hội hiện đại) | Bài 5. Những câu chuyện hài
+van-8-1-item-071 | Ngữ văn 8 | Giá không có ruồi! (trích, A-dít Ne-xin) | Bài 5. Những câu chuyện hài
+van-8-2-unit-6 | Ngữ văn 8 | Chân dung cuộc sống | Bài 6. Chân dung cuộc sống
+van-8-2-item-003 | Ngữ văn 8 | Mắt sói (trích, Đa-ni-en Pen-nắc) | Bài 6. Chân dung cuộc sống
+van-8-2-item-004 | Ngữ văn 8 | Thực hành tiếng Việt | Bài 6. Chân dung cuộc sống
+van-8-2-item-005 | Ngữ văn 8 | Lặng lẽ Sa Pa (trích, Nguyễn Thành Long) | Bài 6. Chân dung cuộc sống
+van-8-2-item-006 | Ngữ văn 8 | Thực hành tiếng Việt | Bài 6. Chân dung cuộc sống
+van-8-2-item-007 | Ngữ văn 8 | Bếp lửa (Bằng Việt) | Bài 6. Chân dung cuộc sống
+van-8-2-item-009 | Ngữ văn 8 | Viết bài văn phân tích một tác phẩm (truyện) | Bài 6. Chân dung cuộc sống
+van-8-2-item-011 | Ngữ văn 8 | Giới thiệu về một cuốn sách (truyện) | Bài 6. Chân dung cuộc sống
+van-8-2-item-014 | Ngữ văn 8 | Chiếc lá cuối cùng (O. Hen-ry) | Bài 6. Chân dung cuộc sống
+van-8-2-unit-7 | Ngữ văn 8 | Tin yêu và ước vọng | Bài 7. Tin yêu và ước vọng
+van-8-2-item-017 | Ngữ văn 8 | Đồng chí (Chính Hữu) | Bài 7. Tin yêu và ước vọng
+van-8-2-item-018 | Ngữ văn 8 | Thực hành tiếng Việt | Bài 7. Tin yêu và ước vọng

@@ -1,0 +1,25 @@
+van-9-1-item-068 | Ngữ văn 9 | Thảo luận về một vấn đề đáng quan tâm trong đời sống phù hợp với lứa tuổi (được gợi ra từ tác phẩm văn học) | Bài 5. Đối diện với nỗi đau
+van-9-1-item-071 | Ngữ văn 9 | Âm mưu và tình yêu (trích, Giô-han Cơ-rít-xtốp-phơ Phri-đơ-rích Si-lơ) | Bài 5. Đối diện với nỗi đau
+van-9-1-item-073 | Ngữ văn 9 | Ôn tập học kì I | Bài 5. Đối diện với nỗi đau
+van-9-2-unit-6 | Ngữ văn 9 | Giải mã những bí mật | Bài 6. Giải mã những bí mật
+van-9-2-item-003 | Ngữ văn 9 | Ba chàng sinh viên (A-thơ Cô-nan Đoi-lơ) | Bài 6. Giải mã những bí mật
+van-9-2-item-004 | Ngữ văn 9 | Thực hành tiếng Việt | Bài 6. Giải mã những bí mật
+van-9-2-item-005 | Ngữ văn 9 | Bài hát đồng sáu xu (A-ga-thơ Crít-xti) | Bài 6. Giải mã những bí mật
+van-9-2-item-006 | Ngữ văn 9 | Phạm Xuân Ẩn – tên người như cuộc đời (trích, Nguyễn Thị Ngọc Hải) | Bài 6. Giải mã những bí mật
+van-9-2-item-007 | Ngữ văn 9 | Thực hành tiếng Việt | Bài 6. Giải mã những bí mật
+van-9-2-item-009 | Ngữ văn 9 | Viết truyện kể sáng tạo | Bài 6. Giải mã những bí mật
+van-9-2-item-011 | Ngữ văn 9 | Kể một câu chuyện tưởng tượng | Bài 6. Giải mã những bí mật
+van-9-2-item-014 | Ngữ văn 9 | Ba viên ngọc bích (trích, Phạm Cao Củng) | Bài 6. Giải mã những bí mật
+van-9-2-unit-7 | Ngữ văn 9 | Hồn thơ muôn điệu | Bài 7. Hồn thơ muôn điệu
+van-9-2-item-017 | Ngữ văn 9 | Tiếng Việt (Lưu Quang Vũ) | Bài 7. Hồn thơ muôn điệu
+van-9-2-item-018 | Ngữ văn 9 | Thực hành tiếng Việt | Bài 7. Hồn thơ muôn điệu
+van-9-2-item-019 | Ngữ văn 9 | Mưa xuân (Nguyễn Bính) | Bài 7. Hồn thơ muôn điệu
+van-9-2-item-020 | Ngữ văn 9 | Thực hành tiếng Việt | Bài 7. Hồn thơ muôn điệu
+van-9-2-item-021 | Ngữ văn 9 | Một kiểu phát biểu luận đề độc đáo của Xuân Diệu ở bài thơ “Vội vàng” (Phan Huy Dũng) | Bài 7. Hồn thơ muôn điệu
+van-9-2-item-023 | Ngữ văn 9 | Tập làm một bài thơ tám chữ | Bài 7. Hồn thơ muôn điệu
+van-9-2-item-024 | Ngữ văn 9 | Viết đoạn văn ghi lại cảm nghĩ về một bài thơ tám chữ | Bài 7. Hồn thơ muôn điệu
+van-9-2-item-026 | Ngữ văn 9 | Thảo luận về một vấn đề đáng quan tâm trong đời sống phù hợp với lứa tuổi (được gợi ra từ tác phẩm văn học) | Bài 7. Hồn thơ muôn điệu
+van-9-2-item-029 | Ngữ văn 9 | Miền quê (Nguyễn Khoa Điềm) | Bài 7. Hồn thơ muôn điệu
+van-9-2-unit-8 | Ngữ văn 9 | Tiếng nói của lương tri | Bài 8. Tiếng nói của lương tri
+van-9-2-item-033 | Ngữ văn 9 | Đấu tranh cho một thế giới hoà bình (trích, Ga-bri-en Gác-xi-a Mác-két) | Bài 8. Tiếng nói của lương tri
+van-9-2-item-034 | Ngữ văn 9 | Thực hành tiếng Việt | Bài 8. Tiếng nói của lương tri

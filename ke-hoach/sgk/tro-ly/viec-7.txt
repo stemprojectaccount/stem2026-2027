@@ -1,0 +1,25 @@
+van-7-1-item-035 | Ngữ văn 7 | Thực hành tiếng Việt | Cội nguồn yêu thương
+van-7-1-item-036 | Ngữ văn 7 | Quê hương (Tế Hanh) | Cội nguồn yêu thương
+van-7-1-item-038 | Ngữ văn 7 | Viết bài văn phân tích đặc điểm nhân vật trong một tác phẩm văn học | Cội nguồn yêu thương
+van-7-1-item-040 | Ngữ văn 7 | Trình bày ý kiến về một vấn đề đời sống (được gợi ra từ một nhân vật văn học) | Cội nguồn yêu thương
+van-7-1-item-043 | Ngữ văn 7 | Trong lòng mẹ (trích Những ngày thơ ấu, Nguyên Hồng) | Cội nguồn yêu thương
+van-7-1-unit-4 | Ngữ văn 7 | Giai điệu đất nước | Bài 4. Giai điệu đất nước
+van-7-1-item-047 | Ngữ văn 7 | Mùa xuân nho nhỏ (Thanh Hải) | Giai điệu đất nước
+van-7-1-item-048 | Ngữ văn 7 | Thực hành tiếng Việt | Giai điệu đất nước
+van-7-1-item-049 | Ngữ văn 7 | Gò Me (trích, Hoàng Tố Nguyên) | Giai điệu đất nước
+van-7-1-item-050 | Ngữ văn 7 | Thực hành tiếng Việt | Giai điệu đất nước
+van-7-1-item-051 | Ngữ văn 7 | Bài thơ “Đường núi” của Nguyễn Đình Thi (Vũ Quần Phương) | Giai điệu đất nước
+van-7-1-item-053 | Ngữ văn 7 | Viết bài văn biểu cảm về con người hoặc sự việc | Giai điệu đất nước
+van-7-1-item-055 | Ngữ văn 7 | Trình bày ý kiến về những hoạt động thiện nguyện vì cộng đồng | Giai điệu đất nước
+van-7-1-item-058 | Ngữ văn 7 | Chiều biên giới (Lò Ngân Sủn) | Giai điệu đất nước
+van-7-1-unit-5 | Ngữ văn 7 | Màu sắc trăm miền | Bài 5. Màu sắc trăm miền
+van-7-1-item-061 | Ngữ văn 7 | Tháng Giêng, mơ về trăng non rét ngọt (trích, Vũ Bằng) | Màu sắc trăm miền
+van-7-1-item-062 | Ngữ văn 7 | Thực hành tiếng Việt | Màu sắc trăm miền
+van-7-1-item-063 | Ngữ văn 7 | Chuyện cơm hến (Hoàng Phủ Ngọc Tường) | Màu sắc trăm miền
+van-7-1-item-064 | Ngữ văn 7 | Thực hành tiếng Việt | Màu sắc trăm miền
+van-7-1-item-065 | Ngữ văn 7 | Hội lồng tồng (Trần Quốc Vượng – Lê Văn Hảo – Dương Tất Từ) | Màu sắc trăm miền
+van-7-1-item-067 | Ngữ văn 7 | Viết văn bản tường trình | Màu sắc trăm miền
+van-7-1-item-069 | Ngữ văn 7 | Trình bày ý kiến về vấn đề văn hoá truyền thống trong xã hội hiện đại | Màu sắc trăm miền
+van-7-1-item-072 | Ngữ văn 7 | Những khuôn cửa dấu yêu (Trương Anh Ngọc) | Màu sắc trăm miền
+van-7-2-unit-6 | Ngữ văn 7 | Bài học cuộc sống | Bài 6. Bài học cuộc sống
+van-7-2-item-003 | Ngữ văn 7 | Đẽo cày giữa đường (Ngụ ngôn Việt Nam) | Bài 6. Bài học cuộc sống

@@ -1,0 +1,33 @@
+tin-8-2-lesson-15 | Tin học 8 | Gỡ lỗi | đang có 0
+tin-8-2-lesson-16 | Tin học 8 | Tin học với nghề nghiệp | đang có 0
+tin-9-1-lesson-1 | Tin học 9 | Thế giới kĩ thuật số | đang có 0
+tin-9-1-lesson-2 | Tin học 9 | Thông tin trong giải quyết vấn đề | đang có 0
+tin-9-1-lesson-3 | Tin học 9 | Thực hành: Đánh giá chất lượng thông tin | đang có 0
+tin-9-1-lesson-4 | Tin học 9 | Một số vấn đề pháp lí về sử dụng dịch vụ Internet | đang có 0
+tin-9-1-lesson-5 | Tin học 9 | Tìm hiểu phần mềm mô phỏng | đang có 0
+tin-9-1-lesson-6 | Tin học 9 | Thực hành: Khai thác phần mềm mô phỏng | đang có 0
+tin-9-1-lesson-7 | Tin học 9 | Trình bày thông tin trong trao đổi và hợp tác | đang có 0
+tin-9-2-lesson-8 | Tin học 9 | Thực hành: Sử dụng công cụ trực quan trình bày thông tin trong trao đổi và hợp tác | đang có 0
+tin-9-2-lesson-9a | Tin học 9 | Sử dụng công cụ xác thực dữ liệu | đang có 0
+tin-9-2-lesson-10a | Tin học 9 | Sử dụng hàm COUNTIF | đang có 0
+tin-9-2-lesson-11a | Tin học 9 | Sử dụng hàm SUMIF | đang có 0
+tin-9-2-lesson-12a | Tin học 9 | Sử dụng hàm IF | đang có 0
+tin-9-2-lesson-13a | Tin học 9 | Hoàn thiện bảng tính quản lí tài chính gia đình | đang có 0
+tin-9-2-lesson-9b | Tin học 9 | Các chức năng chính của phần mềm làm video | đang có 0
+tin-9-2-lesson-10b | Tin học 9 | Chuẩn bị dữ liệu và dựng video | đang có 0
+tin-9-2-lesson-11b | Tin học 9 | Thực hành: Dựng video theo kịch bản | đang có 0
+tin-9-2-lesson-12b | Tin học 9 | Hoàn thành việc dựng video | đang có 0
+tin-9-2-lesson-13b | Tin học 9 | Biên tập và xuất video | đang có 0
+tin-9-2-lesson-14 | Tin học 9 | Giải quyết vấn đề | đang có 0
+tin-9-2-lesson-15 | Tin học 9 | Bài toán tin học | đang có 0
+tin-9-2-lesson-16 | Tin học 9 | Thực hành: Lập chương trình máy tính | đang có 0
+tin-9-2-lesson-17 | Tin học 9 | Tin học và thế giới nghề nghiệp | đang có 0
+gdcd-6-1-lesson-1 | Giáo dục công dân 6 | Tự hào về truyền thống gia đình, dòng họ | đang có 0
+gdcd-6-1-lesson-2 | Giáo dục công dân 6 | Yêu thương con người | đang có 0
+gdcd-6-1-lesson-3 | Giáo dục công dân 6 | Siêng năng, kiên trì | đang có 0
+gdcd-6-1-lesson-4 | Giáo dục công dân 6 | Tôn trọng sự thật | đang có 0
+gdcd-6-1-lesson-5 | Giáo dục công dân 6 | Tự lập | đang có 0
+gdcd-6-1-lesson-6 | Giáo dục công dân 6 | Tự nhận thức bản thân | đang có 0
+gdcd-6-2-lesson-7 | Giáo dục công dân 6 | Ứng phó với tình huống nguy hiểm | đang có 0
+gdcd-6-2-lesson-8 | Giáo dục công dân 6 | Tiết kiệm | đang có 0
+gdcd-6-2-lesson-9 | Giáo dục công dân 6 | Công dân nước Cộng hoà xã hội chủ nghĩa Việt Nam | đang có 0

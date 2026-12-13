@@ -1,0 +1,25 @@
+van-8-2-item-059 | Ngữ văn 8 | “Dấu chân sinh thái” của mỗi người và thông điệp từ Trái Đất (Dương Xuân Thảo) | Bài 9. Hôm nay và ngày mai
+van-8-2-unit-10 | Ngữ văn 8 | Sách – người bạn đồng hành | Bài 10. Sách – người bạn đồng hành
+van-8-2-item-063 | Ngữ văn 8 | Thách thức đầu tiên | Bài 10. Sách – người bạn đồng hành
+van-8-2-item-064 | Ngữ văn 8 | Đọc như một hành trình | Bài 10. Sách – người bạn đồng hành
+van-8-2-item-066 | Ngữ văn 8 | Thách thức thứ hai | Bài 10. Sách – người bạn đồng hành
+van-8-2-item-067 | Ngữ văn 8 | Kết nối cộng đồng người đọc | Bài 10. Sách – người bạn đồng hành
+van-8-2-item-069 | Ngữ văn 8 | Về đích: Ngày hội với sách | Bài 10. Sách – người bạn đồng hành
+van-9-1-unit-1 | Ngữ văn 9 | Thế giới kì ảo | Bài 1. Thế giới kì ảo
+van-9-1-item-003 | Ngữ văn 9 | Chuyện người con gái Nam Xương (Nguyễn Dữ) | Bài 1. Thế giới kì ảo
+van-9-1-item-004 | Ngữ văn 9 | Thực hành tiếng Việt | Bài 1. Thế giới kì ảo
+van-9-1-item-005 | Ngữ văn 9 | Dế chọi (Bồ Tùng Linh) | Bài 1. Thế giới kì ảo
+van-9-1-item-006 | Ngữ văn 9 | Thực hành tiếng Việt | Bài 1. Thế giới kì ảo
+van-9-1-item-007 | Ngữ văn 9 | Sơn Tinh – Thuỷ Tinh (trích, Nguyễn Nhược Pháp) | Bài 1. Thế giới kì ảo
+van-9-1-item-009 | Ngữ văn 9 | Viết bài văn nghị luận về một vấn đề cần giải quyết (con người trong mối quan hệ với tự nhiên) | Bài 1. Thế giới kì ảo
+van-9-1-item-011 | Ngữ văn 9 | Trình bày ý kiến về một sự việc có tính thời sự (con người trong mối quan hệ với tự nhiên) | Bài 1. Thế giới kì ảo
+van-9-1-item-014 | Ngữ văn 9 | Ngọc nữ về tay chân chủ (khuyết danh) | Bài 1. Thế giới kì ảo
+van-9-1-unit-2 | Ngữ văn 9 | Những cung bậc tâm trạng | Bài 2. Những cung bậc tâm trạng
+van-9-1-item-017 | Ngữ văn 9 | Nỗi niềm chinh phụ (trích Chinh phụ ngâm, nguyên tác của Đặng Trần Côn, bản dịch của Đoàn Thị Điểm (?)) | Bài 2. Những cung bậc tâm trạng
+van-9-1-item-018 | Ngữ văn 9 | Thực hành tiếng Việt | Bài 2. Những cung bậc tâm trạng
+van-9-1-item-019 | Ngữ văn 9 | Tiếng đàn mưa (Bích Khê) | Bài 2. Những cung bậc tâm trạng
+van-9-1-item-020 | Ngữ văn 9 | Thực hành tiếng Việt | Bài 2. Những cung bậc tâm trạng
+van-9-1-item-021 | Ngữ văn 9 | Một thể thơ độc đáo của người Việt (Dương Lâm An) | Bài 2. Những cung bậc tâm trạng
+van-9-1-item-023 | Ngữ văn 9 | Viết bài văn nghị luận phân tích một tác phẩm văn học (thơ song thất lục bát) | Bài 2. Những cung bậc tâm trạng
+van-9-1-item-025 | Ngữ văn 9 | Thảo luận về một vấn đề đáng quan tâm trong đời sống phù hợp với lứa tuổi (được gợi ra từ tác phẩm văn học) | Bài 2. Những cung bậc tâm trạng
+van-9-1-item-028 | Ngữ văn 9 | Nỗi sầu oán của người cung nữ (trích Cung oán ngâm khúc, Nguyễn Gia Thiều) | Bài 2. Những cung bậc tâm trạng

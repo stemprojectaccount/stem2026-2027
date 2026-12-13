@@ -1,0 +1,25 @@
+van-8-1-item-011 | Ngữ văn 8 | Trình bày bài giới thiệu ngắn về một cuốn sách (cuốn truyện lịch sử) | Bài 1. Câu chuyện của lịch sử
+van-8-1-item-014 | Ngữ văn 8 | Minh sư (trích, Thái Bá Lợi) | Bài 1. Câu chuyện của lịch sử
+van-8-1-unit-2 | Ngữ văn 8 | Vẻ đẹp cổ điển | Bài 2. Vẻ đẹp cổ điển
+van-8-1-item-017 | Ngữ văn 8 | Thu điếu (Nguyễn Khuyến) | Bài 2. Vẻ đẹp cổ điển
+van-8-1-item-018 | Ngữ văn 8 | Thực hành tiếng Việt | Bài 2. Vẻ đẹp cổ điển
+van-8-1-item-019 | Ngữ văn 8 | Thiên Trường vãn vọng (Trần Nhân Tông) | Bài 2. Vẻ đẹp cổ điển
+van-8-1-item-020 | Ngữ văn 8 | Thực hành tiếng Việt | Bài 2. Vẻ đẹp cổ điển
+van-8-1-item-021 | Ngữ văn 8 | Ca Huế trên sông Hương (Hà Ánh Minh) | Bài 2. Vẻ đẹp cổ điển
+van-8-1-item-023 | Ngữ văn 8 | Viết bài văn phân tích một tác phẩm văn học (bài thơ thất ngôn bát cú hoặc tứ tuyệt Đường luật) | Bài 2. Vẻ đẹp cổ điển
+van-8-1-item-025 | Ngữ văn 8 | Trình bày ý kiến về một vấn đề xã hội (một sản phẩm văn hoá truyền thống trong cuộc sống hiện tại) | Bài 2. Vẻ đẹp cổ điển
+van-8-1-item-028 | Ngữ văn 8 | Qua Đèo Ngang (Bà Huyện Thanh Quan) | Bài 2. Vẻ đẹp cổ điển
+van-8-1-unit-3 | Ngữ văn 8 | Lời sông núi | Bài 3. Lời sông núi
+van-8-1-item-031 | Ngữ văn 8 | Hịch tướng sĩ (Trần Quốc Tuấn) | Bài 3. Lời sông núi
+van-8-1-item-032 | Ngữ văn 8 | Thực hành tiếng Việt | Bài 3. Lời sông núi
+van-8-1-item-033 | Ngữ văn 8 | Tinh thần yêu nước của nhân dân ta (Hồ Chí Minh) | Bài 3. Lời sông núi
+van-8-1-item-034 | Ngữ văn 8 | Thực hành tiếng Việt | Bài 3. Lời sông núi
+van-8-1-item-035 | Ngữ văn 8 | Nam quốc sơn hà | Bài 3. Lời sông núi
+van-8-1-item-037 | Ngữ văn 8 | Viết bài văn nghị luận về một vấn đề đời sống (con người trong mối quan hệ với cộng đồng, đất nước) | Bài 3. Lời sông núi
+van-8-1-item-039 | Ngữ văn 8 | Thảo luận về một vấn đề trong đời sống phù hợp với lứa tuổi (ý thức trách nhiệm với cộng đồng của học sinh) | Bài 3. Lời sông núi
+van-8-1-item-042 | Ngữ văn 8 | Chiếu dời đô (Lý Công Uẩn) | Bài 3. Lời sông núi
+van-8-1-unit-4 | Ngữ văn 8 | Tiếng cười trào phúng trong thơ | Bài 4. Tiếng cười trào phúng trong thơ
+van-8-1-item-046 | Ngữ văn 8 | Lễ xướng danh khoa Đinh Dậu (Trần Tế Xương) | Bài 4. Tiếng cười trào phúng trong thơ
+van-8-1-item-047 | Ngữ văn 8 | Thực hành tiếng Việt | Bài 4. Tiếng cười trào phúng trong thơ
+van-8-1-item-048 | Ngữ văn 8 | Lai Tân (Hồ Chí Minh) | Bài 4. Tiếng cười trào phúng trong thơ
+van-8-1-item-049 | Ngữ văn 8 | Thực hành tiếng Việt | Bài 4. Tiếng cười trào phúng trong thơ

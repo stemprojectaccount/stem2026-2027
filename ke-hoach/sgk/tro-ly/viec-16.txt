@@ -1,0 +1,25 @@
+van-9-2-item-035 | Ngữ văn 9 | Biến đổi khí hậu – mối đe doạ sự tồn vong của hành tinh chúng ta (trích Phát biểu của Tổng Thư kí Liên hợp quốc về biến đổi khí hậu, An-tô-ni-ô Gu-tê-rét) | Bài 8. Tiếng nói của lương tri
+van-9-2-item-036 | Ngữ văn 9 | Thực hành tiếng Việt | Bài 8. Tiếng nói của lương tri
+van-9-2-item-037 | Ngữ văn 9 | Bài ca chúc Tết thanh niên (Phan Bội Châu) | Bài 8. Tiếng nói của lương tri
+van-9-2-item-039 | Ngữ văn 9 | Viết bài văn nghị luận về một vấn đề cần giải quyết (trong đời sống xã hội) | Bài 8. Tiếng nói của lương tri
+van-9-2-item-041 | Ngữ văn 9 | Trình bày ý kiến về một sự việc có tính thời sự (trong đời sống của cộng đồng, đất nước, nhân loại) | Bài 8. Tiếng nói của lương tri
+van-9-2-item-044 | Ngữ văn 9 | Chuẩn bị hành trang (Vũ Khoan) | Bài 8. Tiếng nói của lương tri
+van-9-2-unit-9 | Ngữ văn 9 | Đi và suy ngẫm | Bài 9. Đi và suy ngẫm
+van-9-2-item-047 | Ngữ văn 9 | Yên Tử, núi thiêng (Thi Sảnh) | Bài 9. Đi và suy ngẫm
+van-9-2-item-048 | Ngữ văn 9 | Thực hành tiếng Việt | Bài 9. Đi và suy ngẫm
+van-9-2-item-049 | Ngữ văn 9 | Văn hoá hoa – cây cảnh (Trần Quốc Vượng) | Bài 9. Đi và suy ngẫm
+van-9-2-item-050 | Ngữ văn 9 | Thực hành tiếng Việt | Bài 9. Đi và suy ngẫm
+van-9-2-item-051 | Ngữ văn 9 | Tình sông núi (Trần Mai Ninh) | Bài 9. Đi và suy ngẫm
+van-9-2-item-053 | Ngữ văn 9 | Viết bài thuyết minh về một danh lam thắng cảnh hay một di tích lịch sử | Bài 9. Đi và suy ngẫm
+van-9-2-item-055 | Ngữ văn 9 | Thuyết minh về một danh lam thắng cảnh hay một di tích lịch sử | Bài 9. Đi và suy ngẫm
+van-9-2-item-058 | Ngữ văn 9 | Khu Trung tâm Hoàng thành Thăng Long – Hà Nội | Bài 9. Đi và suy ngẫm
+van-9-2-unit-10 | Ngữ văn 9 | Văn học – lịch sử tâm hồn | Bài 10. Văn học – lịch sử tâm hồn
+van-9-2-item-062 | Ngữ văn 9 | Thách thức đầu tiên | Bài 10. Văn học – lịch sử tâm hồn
+van-9-2-item-063 | Ngữ văn 9 | Đọc để trưởng thành | Bài 10. Văn học – lịch sử tâm hồn
+van-9-2-item-065 | Ngữ văn 9 | Thách thức thứ hai | Bài 10. Văn học – lịch sử tâm hồn
+van-9-2-item-066 | Ngữ văn 9 | Quảng bá giá trị của sách | Bài 10. Văn học – lịch sử tâm hồn
+van-9-2-item-068 | Ngữ văn 9 | Về đích: Ngày hội với sách | Bài 10. Văn học – lịch sử tâm hồn
+van-9-2-item-069 | Ngữ văn 9 | Phát triển văn hoá đọc | Bài 10. Văn học – lịch sử tâm hồn
+khtn-8-2-lesson-24 | Khoa học tự nhiên 8 | Cường độ dòng điện và hiệu điện thế | Chương V. Điện
+khtn-8-2-lesson-25 | Khoa học tự nhiên 8 | Thực hành đo cường độ dòng điện và hiệu điện thế | Chương V. Điện
+khtn-8-2-lesson-26 | Khoa học tự nhiên 8 | Năng lượng nhiệt và nội năng | Chương VI. Nhiệt

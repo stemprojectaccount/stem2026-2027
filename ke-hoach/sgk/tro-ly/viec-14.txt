@@ -1,0 +1,25 @@
+van-9-1-unit-3 | Ngữ văn 9 | Hồn nước nằm trong tiếng mẹ cha | Bài 3. Hồn nước nằm trong tiếng mẹ cha
+van-9-1-item-031 | Ngữ văn 9 | Kim – Kiều gặp gỡ (trích Truyện Kiều, Nguyễn Du) | Bài 3. Hồn nước nằm trong tiếng mẹ cha
+van-9-1-item-032 | Ngữ văn 9 | Thực hành tiếng Việt | Bài 3. Hồn nước nằm trong tiếng mẹ cha
+van-9-1-item-033 | Ngữ văn 9 | Lục Vân Tiên đánh cướp, cứu Kiều Nguyệt Nga (trích Truyện Lục Vân Tiên, Nguyễn Đình Chiểu) | Bài 3. Hồn nước nằm trong tiếng mẹ cha
+van-9-1-item-034 | Ngữ văn 9 | Thực hành tiếng Việt | Bài 3. Hồn nước nằm trong tiếng mẹ cha
+van-9-1-item-035 | Ngữ văn 9 | Tự tình (bài 2) (Hồ Xuân Hương) | Bài 3. Hồn nước nằm trong tiếng mẹ cha
+van-9-1-item-037 | Ngữ văn 9 | Viết bài văn nghị luận về một vấn đề cần giải quyết (trong đời sống của học sinh hiện nay) | Bài 3. Hồn nước nằm trong tiếng mẹ cha
+van-9-1-item-039 | Ngữ văn 9 | Trình bày ý kiến về một vấn đề có tính thời sự trong đời sống của lứa tuổi học sinh hiện nay | Bài 3. Hồn nước nằm trong tiếng mẹ cha
+van-9-1-item-042 | Ngữ văn 9 | Kiều ở lầu Ngưng Bích (trích Truyện Kiều, Nguyễn Du) | Bài 3. Hồn nước nằm trong tiếng mẹ cha
+van-9-1-unit-4 | Ngữ văn 9 | Khám phá vẻ đẹp văn chương | Bài 4. Khám phá vẻ đẹp văn chương
+van-9-1-item-046 | Ngữ văn 9 | “Người con gái Nam Xương” – một bi kịch của con người (Nguyễn Đăng Na) | Bài 4. Khám phá vẻ đẹp văn chương
+van-9-1-item-047 | Ngữ văn 9 | Thực hành tiếng Việt | Bài 4. Khám phá vẻ đẹp văn chương
+van-9-1-item-048 | Ngữ văn 9 | Từ “Thằng quỷ nhỏ” của Nguyễn Nhật Ánh nghĩ về những phẩm chất của một tác phẩm viết cho thiếu nhi (Trần Văn Toàn) | Bài 4. Khám phá vẻ đẹp văn chương
+van-9-1-item-049 | Ngữ văn 9 | Thực hành tiếng Việt | Bài 4. Khám phá vẻ đẹp văn chương
+van-9-1-item-050 | Ngữ văn 9 | Ngày xưa (Vũ Cao) | Bài 4. Khám phá vẻ đẹp văn chương
+van-9-1-item-052 | Ngữ văn 9 | Viết bài văn nghị luận phân tích một tác phẩm văn học (truyện) | Bài 4. Khám phá vẻ đẹp văn chương
+van-9-1-item-054 | Ngữ văn 9 | Thảo luận về một vấn đề đáng quan tâm trong đời sống phù hợp với lứa tuổi (Làm thế nào để học tốt môn Ngữ văn?) | Bài 4. Khám phá vẻ đẹp văn chương
+van-9-1-item-057 | Ngữ văn 9 | “Hoàng Hạc lâu tống Mạnh Hạo Nhiên chi Quảng Lăng”, một bài thơ tiễn biệt tiêu biểu trong thơ Đường (Nguyễn Khắc Phi) | Bài 4. Khám phá vẻ đẹp văn chương
+van-9-1-unit-5 | Ngữ văn 9 | Đối diện với nỗi đau | Bài 5. Đối diện với nỗi đau
+van-9-1-item-060 | Ngữ văn 9 | Rô-mê-ô và Giu-li-ét (trích, Uy-li-am Sếch-xpia) | Bài 5. Đối diện với nỗi đau
+van-9-1-item-061 | Ngữ văn 9 | Thực hành tiếng Việt | Bài 5. Đối diện với nỗi đau
+van-9-1-item-062 | Ngữ văn 9 | Lơ Xít (trích, Coóc-nây) | Bài 5. Đối diện với nỗi đau
+van-9-1-item-063 | Ngữ văn 9 | Bí ẩn của làn nước (Bảo Ninh) | Bài 5. Đối diện với nỗi đau
+van-9-1-item-064 | Ngữ văn 9 | Thực hành tiếng Việt | Bài 5. Đối diện với nỗi đau
+van-9-1-item-066 | Ngữ văn 9 | Viết bài văn nghị luận phân tích một tác phẩm văn học (kịch) | Bài 5. Đối diện với nỗi đau

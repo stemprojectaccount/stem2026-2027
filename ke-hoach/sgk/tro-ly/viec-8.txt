@@ -1,0 +1,25 @@
+van-7-2-item-004 | Ngữ văn 7 | Ếch ngồi đáy giếng (Trang Tử) | Bài 6. Bài học cuộc sống
+van-7-2-item-005 | Ngữ văn 7 | Con mối và con kiến (Nam Hương) | Bài 6. Bài học cuộc sống
+van-7-2-item-006 | Ngữ văn 7 | Thực hành tiếng Việt | Bài 6. Bài học cuộc sống
+van-7-2-item-007 | Ngữ văn 7 | Một số câu tục ngữ Việt Nam | Bài 6. Bài học cuộc sống
+van-7-2-item-008 | Ngữ văn 7 | Thực hành tiếng Việt | Bài 6. Bài học cuộc sống
+van-7-2-item-009 | Ngữ văn 7 | Con hổ có nghĩa (Vũ Trinh) | Bài 6. Bài học cuộc sống
+van-7-2-item-011 | Ngữ văn 7 | Viết bài văn nghị luận về một vấn đề trong đời sống (trình bày ý kiến tán thành) | Bài 6. Bài học cuộc sống
+van-7-2-item-013 | Ngữ văn 7 | Kể lại một truyện ngụ ngôn | Bài 6. Bài học cuộc sống
+van-7-2-item-016 | Ngữ văn 7 | Thiên nga, cá măng và tôm hùm (I-van Cru-lốp) | Bài 6. Bài học cuộc sống
+van-7-2-unit-7 | Ngữ văn 7 | Thế giới viễn tưởng | Bài 7. Thế giới viễn tưởng
+van-7-2-item-019 | Ngữ văn 7 | Cuộc chạm trán trên đại dương (trích Hai vạn dặm dưới biển, Giuyn Véc-nơ) | Bài 7. Thế giới viễn tưởng
+van-7-2-item-020 | Ngữ văn 7 | Thực hành tiếng Việt | Bài 7. Thế giới viễn tưởng
+van-7-2-item-021 | Ngữ văn 7 | Đường vào trung tâm vũ trụ (trích Thiên Mã, Hà Thuỷ Nguyên) | Bài 7. Thế giới viễn tưởng
+van-7-2-item-022 | Ngữ văn 7 | Thực hành tiếng Việt | Bài 7. Thế giới viễn tưởng
+van-7-2-item-023 | Ngữ văn 7 | Dấu ấn Hồ Khanh (Nhật Văn) | Bài 7. Thế giới viễn tưởng
+van-7-2-item-025 | Ngữ văn 7 | Viết bài văn kể lại sự việc có thật liên quan đến một nhân vật lịch sử | Bài 7. Thế giới viễn tưởng
+van-7-2-item-027 | Ngữ văn 7 | Thảo luận về vai trò của công nghệ đối với đời sống con người | Bài 7. Thế giới viễn tưởng
+van-7-2-item-030 | Ngữ văn 7 | Chiếc đũa thần (trích Tinh vân Tiên Nữ, I. A. E-phơ-rê-mốp) | Bài 7. Thế giới viễn tưởng
+van-7-2-unit-8 | Ngữ văn 7 | Trải nghiệm để trưởng thành | Bài 8. Trải nghiệm để trưởng thành
+van-7-2-item-034 | Ngữ văn 7 | Bản đồ dẫn đường (Đa-ni-en Gốt-li-ép) | Bài 8. Trải nghiệm để trưởng thành
+van-7-2-item-035 | Ngữ văn 7 | Thực hành tiếng Việt | Bài 8. Trải nghiệm để trưởng thành
+van-7-2-item-036 | Ngữ văn 7 | Hãy cầm lấy và đọc (Huỳnh Như Phương) | Bài 8. Trải nghiệm để trưởng thành
+van-7-2-item-037 | Ngữ văn 7 | Thực hành tiếng Việt | Bài 8. Trải nghiệm để trưởng thành
+van-7-2-item-038 | Ngữ văn 7 | Nói với con (Y Phương) | Bài 8. Trải nghiệm để trưởng thành
+van-7-2-item-040 | Ngữ văn 7 | Viết bài văn nghị luận về một vấn đề trong đời sống (trình bày ý kiến phản đối) | Bài 8. Trải nghiệm để trưởng thành
