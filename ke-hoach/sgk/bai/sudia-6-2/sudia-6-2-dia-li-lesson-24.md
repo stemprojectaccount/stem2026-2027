@@ -4,6 +4,8 @@ title: Rừng nhiệt đới
 nguon: gemini
 timanh: tropical rainforest; green jungle
 images:
+  - Amazon Rainforest.jpg | Tán rừng mưa nhiệt đới xanh dày
+  - Rainforest canopy.jpg | Nhiều tầng tán cây trong rừng rậm
 videos:
   - Bld6JTGbGJA | Bài giảng cùng bài trên YouTube.
   - V7k7czczPxA | Bài giảng trên kênh VietJack Tiểu học & THCS.

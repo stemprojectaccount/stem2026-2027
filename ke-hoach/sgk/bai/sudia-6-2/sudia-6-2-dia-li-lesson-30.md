@@ -4,6 +4,16 @@ title: Thực hành: Tìm hiểu mối quan hệ giữa con người và thiên 
 nguon: gemini
 timanh: local geography fieldwork; human and nature relationship
 images:
+  - Maestra y estudiante sembrando.jpg | Giáo viên và học sinh cùng trồng cây
+  - Maestra Virginia del Socorro Aceves Tarango y estudiante sembrando árbol.jpg | Giáo viên hướng dẫn học sinh trồng cây xanh
+  - Campagne de reboisement d'une association des jeunes.jpg | Thanh niên tham gia chiến dịch trồng rừng
+  - Tree planters in British Columbia, Canada.jpg | Nhóm người mang cây con đi trồng rừng
+  - Tree planter planting trees in British Columbia, Canada.jpg | Người trồng cây con xuống hố đất trống
+  - Corporate group digging out wet woodland at Gunnersbury Triangle.jpg | Nhóm tình nguyện dọn dẹp khu rừng ngập nước
+  - Corporate group extending Gunnersbury Triangle pond.jpg | Nhóm người cải tạo ao nước bảo tồn thiên nhiên
+  - Education officer asks a question.jpg | Cán bộ hướng dẫn hoạt động ngoài trời
+  - Gerhan reforestation activity (10697835254).jpg | Cộng đồng địa phương tham gia trồng rừng
+  - Dipterocarpus seedlings.jpg | Vườn ươm các bầu cây giống trồng rừng
 videos:
   - 1FaquyrlJOY | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---

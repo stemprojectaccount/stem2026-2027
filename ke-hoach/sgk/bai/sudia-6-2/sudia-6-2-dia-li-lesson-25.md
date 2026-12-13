@@ -4,6 +4,7 @@ title: Sự phân bố các đới thiên nhiên trên Trái Đất
 nguon: gemini
 timanh: earth biomes map; natural zones globe
 images:
+  - Sahara desert.jpg | Cồn cát rộng lớn ở đới nóng
 videos:
   - rIZIzEUvKvg | Bài giảng cùng bài trên YouTube.
   - zUDnQn61_MU | Bài giảng trên kênh VietJack Tiểu học & THCS.

@@ -4,6 +4,16 @@ title: Khai thác, sử dụng và bảo vệ thiên nhiên ở châu Âu
 nguon: gemini
 timanh: europe nature; environmental protection
 images:
+  - Eoliennes - Courgains et Thoigné - F72.jpg | Cánh đồng tua bin điện gió tại Pháp
+  - Enercon E-70 WKA im Windpark Petrovice.jpg | Tua bin điện gió trên đồi cỏ châu Âu
+  - Felsőzsolcai szélerőmű.jpg | Cột tua bin điện gió tại Hungary
+  - Husum - Dockkoogstraße 06 ies.jpg | Trạm điện gió ven biển tại Đức
+  - Kd3-20200724-181716-windpark-drackenstein.jpg | Cánh đồng điện gió giữa vùng đồi Đức
+  - AN Bonus 150-30 in Wackenhusen (Wöhrden).jpg | Tua bin gió phát điện tại miền bắc Đức
+  - Schwarzerlenanpflanzung-bei-Schildfeld-18-02-2009-05.jpg | Khu vực trồng rừng tái sinh tại Đức
+  - Planchez(3). Sapinière.JPG | Rừng cây lá kim được trồng tại Pháp
+  - Achedurchbruch beim Klobenstein 01.jpg | Cảnh quan thiên nhiên khu bảo tồn châu Âu
+  - AussichtsturmMoorstationNicklheim.jpg | Đài quan sát bảo tồn đất ngập nước Đức
 videos:
   - QCwi0y2sMik | Bài giảng cùng bài trên YouTube.
   - 3B695eG96bE | Bài giảng trên kênh VietJack Tiểu học & THCS.

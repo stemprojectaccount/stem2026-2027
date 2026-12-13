@@ -3,6 +3,16 @@ id: sudia-7-1-lich-su-lesson-1
 title: Quá trình hình thành và phát triển của chế độ phong kiến ở Tây Âu
 timanh: medieval castle moat; medieval manor plan
 images:
+  - Plan mediaeval manor.jpg | Sơ đồ cấu trúc một lãnh địa phong kiến
+  - Feudal organization.svg | Sơ đồ phân cấp xã hội phong kiến
+  - Feodale Piramide.svg | Hình kim tự tháp đẳng cấp phong kiến
+  - Lehnspyramide.svg | Sơ đồ hệ thống chư hầu thời phong kiến
+  - Cleric, Knight, and Workman representing the Three Classes.jpg | Tranh vẽ giáo sĩ, hiệp sĩ và nông dân
+  - Historically accurate 13th century peasants.jpg | Tranh minh họa nông dân thế kỉ mười ba
+  - 109Bäuerliche Abgaben.jpg | Tranh vẽ nông dân nộp tô thuế thời xưa
+  - Bauer Sensenschaerfen Luyken.png | Tranh khắc nông dân mài lưỡi hái làm ruộng
+  - Drei staende.JPG | Tranh vẽ ba đẳng cấp xã hội trung đại
+  - Trois Ordres Adalbéron de LaonC.jpg | Hình vẽ ba tầng lớp xã hội Tây Âu
 videos:
   - mMEtJTiHYx0 | Giảng lại bài 1 về chế độ phong kiến ở Tây Âu.
 ---

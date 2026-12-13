@@ -4,6 +4,8 @@ title: Lớp đất trên Trái Đất
 nguon: gemini
 timanh: soil layers diagram; soil profile cross section
 images:
+  - Soil profile.svg | Sơ đồ mặt cắt các tầng đất
+  - Clay soil.jpg | Đất sét màu nâu đỏ dẻo mịn
 videos:
   - rIZIzEUvKvg | Bài giảng cùng bài trên YouTube.
   - YMvPmKYvEpA | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

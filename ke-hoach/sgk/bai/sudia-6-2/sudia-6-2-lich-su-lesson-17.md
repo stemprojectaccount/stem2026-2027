@@ -3,6 +3,8 @@ id: sudia-6-2-lich-su-lesson-17
 title: Cuộc đấu tranh bảo tồn và phát triển văn hoá dân tộc của người Việt
 timanh: betel chewing Vietnam; banh chung
 images:
+  - Ngoc Lu.jpg | Trống đồng cổ trong bảo tàng
+  - Trống đồng Đông Sơn.svg | Mặt trống đồng khắc hoa văn cổ
 videos:
   - HiQful_7-do | Giảng cách người Việt giữ tiếng nói, phong tục suốt thời Bắc thuộc.
   - zmchX8v2hUQ | Bài giảng trên kênh VietJack Tiểu học & THCS.

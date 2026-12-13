@@ -4,6 +4,7 @@ title: Sự sống trên Trái Đất
 nguon: gemini
 timanh: planet Earth; green forest
 images:
+  - The Blue Marble.jpg | Trái Đất nhìn từ vũ trụ xanh
 videos:
   - 701OdnwBqsc | Bài giảng cùng bài trên YouTube.
   - 5fNKQIQH7Co | Bài giảng trên kênh VietJack Tiểu học & THCS.

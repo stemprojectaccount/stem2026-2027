@@ -4,6 +4,8 @@ title: Biển và đại dương
 nguon: gemini
 timanh: ocean waves; world ocean map
 images:
+  - Ocean waves.jpg | Sóng biển cuộn bọt trắng xóa mạnh
+  - Coral reef.jpg | Rạn san hô nhiều màu dưới biển
 videos:
   - LBetlLamu1I | Bài giảng cùng bài trên YouTube.
   - da7viFzAjhg | Bài giảng trên kênh VietJack Tiểu học & THCS.

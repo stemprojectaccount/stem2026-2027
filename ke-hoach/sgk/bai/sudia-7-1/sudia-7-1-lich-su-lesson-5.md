@@ -3,6 +3,16 @@ id: sudia-7-1-lich-su-lesson-5
 title: Ấn Độ từ thế kỉ IV đến giữa thế kỉ XIX
 timanh: Taj Mahal; Ajanta Caves
 images:
+  - A corner from Taj Mahal delight to the eyes..jpg | Góc kiến trúc cẩm thạch trắng lăng Taj Mahal
+  - Agra Tajmahal right side part.jpg | Mái vòm và tháp phía phải lăng Taj Mahal
+  - A view of Ajanta Caves,Maharashtra(India).jpg | Toàn cảnh dãy chùa hang đá Ajanta Ấn Độ
+  - Ajanta Buddha mural.jpg | Bức bích họa Phật cổ trong hang Ajanta
+  - Ajanta Cave 1 Padmapani Buddha.jpg | Tranh tường Bồ Tát trong hang số 1 Ajanta
+  - Ajanta Cave 26 Chaitya Griha.jpg | Kiến trúc tạc đá trong hang 26 Ajanta
+  - Ajanta Cave Fresco.jpg | Tranh bích họa cổ vẽ trên vách hang Ajanta
+  - Ajanta Buddha Temptation Cave 26.jpg | Tượng điêu khắc đá trong hang 26 Ajanta
+  - A seen of Ajanta caves from it's stairs.jpg | Lối bậc thang dẫn vào chùa hang Ajanta
+  - Ajanta caves (50752638328).jpg | Mặt tiền vách đá tạc cột chùa hang Ajanta
 videos:
   - AkfRcyR64K8 | Giảng lại bài 5 về Ấn Độ từ thế kỉ IV đến thế kỉ XIX.
   - ofkmmuhrIW8 | Bài giảng trên kênh VietJack Tiểu học & THCS.

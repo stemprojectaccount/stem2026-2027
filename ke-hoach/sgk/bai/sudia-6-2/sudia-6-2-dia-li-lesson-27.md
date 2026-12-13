@@ -4,6 +4,15 @@ title: Dân số và sự phân bố dân cư trên thế giới
 nguon: gemini
 timanh: world population map; population density map
 images:
+  - Population density map of the world.svg | Bản đồ phân bố mật độ dân cư
+  - Countries by Population Density in 2015.svg | Bản đồ mật độ dân số các nước
+  - Earth lights vs population density.png | So sánh ánh đèn đêm và dân số
+  - World human population density map.png | Bản đồ phân bố dân cư toàn cầu
+  - Population density, 2022.png | Bản đồ mật độ dân số năm 2022
+  - World density 2010.png | Bản đồ mật độ dân số năm 2010
+  - Population density equal-area.png | Bản đồ mật độ dân số diện tích đều
+  - Population Density, 2020 Global (27693682214).jpg | Bản đồ mật độ dân cư năm 2020
+  - Illustration of past, present and future population sizes (Our World in Data).png | Biểu đồ quy mô dân số thế giới
 videos:
   - qQdfAFrU1CQ | Bài giảng cùng bài trên YouTube.
   - lZyJmYufyrc | Bài giảng trên kênh VietJack Tiểu học & THCS.

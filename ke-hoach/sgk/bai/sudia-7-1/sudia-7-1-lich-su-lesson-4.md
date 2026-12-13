@@ -4,6 +4,16 @@ title: Trung Quốc từ thế kỉ III TCN đến giữa thế kỉ XIX
 timanh: Forbidden City Beijing; Jingdezhen porcelain
 review: Hàng đợi ghi tên bài là "từ thế kỉ III TCN", nhưng SGK bài 4 dạy từ thế kỉ VII đến giữa thế kỉ XIX. Bài viết theo phạm vi của SGK, cần sửa tên bài.
 images:
+  - China (Beijing, Forbidden City) Outer court and the Hall of Supreme Harmony1 (38940482985).jpg | Sân lớn và Điện Thái Hòa Tử Cấm Thành
+  - China (Beijing, Forbidden City) City walls, Meridian gate and marble pillar (39784004561).jpg | Tường thành và Ngọ Môn tại Tử Cấm Thành
+  - China (Beijing, Forbidden City) View of Meridan gate from courtyard (25928319008).jpg | Ngọ Môn nhìn từ sân trong Tử Cấm Thành
+  - Arch bridge in the Forbidden City.jpg | Cầu đá vòm trắng bên trong Tử Cấm Thành
+  - 20200110 Hall of Military Eminence-1.jpg | Điện Vũ Anh mái ngói vàng Tử Cấm Thành
+  - 2018-10-17-Great Wall of China.jpg | Vạn Lý Trường Thành uốn lượn trên núi
+  - A spectacular view of the Great Wall of China.jpg | Toàn cảnh Vạn Lý Trường Thành qua đồi núi
+  - A view of the Great Wall of China in Winter.jpg | Vạn Lý Trường Thành phủ tuyết mùa đông
+  - A long stretch of the Great Wall.jpg | Đoạn tường thành đá dài trên sống núi
+  - 1974 China Great Wall 01.jpg | Tháp canh đá trên Vạn Lý Trường Thành
 videos:
   - nflX3QHy5uY | Giảng lại bài 4, từ thời Đường đến thời Thanh.
 ---

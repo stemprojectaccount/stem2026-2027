@@ -3,6 +3,14 @@ id: sudia-7-1-lich-su-lesson-7
 title: Vương quốc Lào
 timanh: Pha That Luang; Plain of Jars Laos
 images:
+  - Ebene der Tonkrüge Laos.JPG | Những chiếc chum đá lớn trên Cánh đồng Chum
+  - Phonsavan - Plain of Jars.jpg | Chum đá cổ nằm rải rác trên đồng cỏ
+  - Plain of jars (12847458614).jpg | Khu di tích khảo cổ Cánh đồng Chum Lào
+  - Plaine des Jarres (4345422961) (2).jpg | Hàng chum đá cổ kích thước lớn tại Lào
+  - Plaine des Jarres (4345423217) (2).jpg | Cận cảnh chum đá cổ trên Cánh đồng Chum
+  - Topped jar in the Plain of Jars.jpg | Chiếc chum đá cổ có nắp đậy bằng đá
+  - Plain of Jars-Tourists.JPG | Di tích chum đá cổ giữa đồi cỏ Lào
+  - PlainOfJarsMap.jpg | Bản đồ vị trí các khu Cánh đồng Chum
 videos:
   - eFgcL7gXXhA | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - J01rLbfgQEs | Bài giảng trên kênh VietJack Tiểu học & THCS.

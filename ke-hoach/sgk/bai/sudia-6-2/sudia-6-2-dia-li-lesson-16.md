@@ -4,6 +4,10 @@ title: Nhiệt độ không khí. Mây và mưa
 nguon: gemini
 timanh: air temperature weather; clouds and rain
 images:
+  - Cumulus clouds.jpg | Đám mây tích trắng trên nền xanh
+  - Cumulonimbus cloud.jpg | Đám mây vũ tích lớn trên trời
+  - Water cycle.svg | Sơ đồ vòng tuần hoàn nước mưa
+  - Rainbow after rain.jpg | Cầu vồng nhiều màu xuất hiện sau mưa
 videos:
   - 7Kk7HXZB-Sg | Bài giảng cùng bài trên YouTube.
   - lMznHcyziGY | Bài giảng trên kênh VietJack Tiểu học & THCS.

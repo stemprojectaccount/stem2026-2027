@@ -3,6 +3,11 @@ id: sudia-7-1-lich-su-lesson-3
 title: Phong trào Văn hoá Phục hưng và Cải cách tôn giáo
 timanh: Michelangelo David statue; Martin Luther 95 theses
 images:
+  - Mona Lisa - Google Arts and Culture.jpg | Bức tranh chân dung nàng Mona Lisa
+  - Leonardo da Vinci - Mona Lisa (Louvre, Paris).jpg | Tranh sơn dầu Mona Lisa của Leonardo da Vinci
+  - Mona Lisa, by Leonardo da Vinci, from C2RMF retouched.jpg | Chân dung Mona Lisa thời kì Phục hưng
+  - Mona Lisa in the Louvre.jpg | Bức tranh Mona Lisa trưng bày trong bảo tàng
+  - La Joconde (vue sans cadre).jpg | Toàn cảnh bức họa Mona Lisa không khung
 videos:
   - RQbGa7YbRCE | Giảng cả hai phong trào trong một bài.
   - mkmjVRtBzo8 | Bài giảng trên kênh VietJack Tiểu học & THCS.

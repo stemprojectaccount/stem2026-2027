@@ -4,6 +4,9 @@ title: Thực hành: Tìm hiểu môi trường tự nhiên địa phương
 nguon: gemini
 timanh: local natural environment; field trip observation
 images:
+  - Tree planting.jpg | Mọi người cùng trồng cây xanh mới
+  - River bank.jpg | Bờ sông tự nhiên có cây cỏ
+  - Weather station.jpg | Trạm quan trắc thời tiết ngoài trời
 videos:
   - f67yu7TLA_Q | Bài giảng cùng bài trên YouTube.
   - I-vhv-uOeNo | Bài giảng trên kênh VietJack Tiểu học & THCS.

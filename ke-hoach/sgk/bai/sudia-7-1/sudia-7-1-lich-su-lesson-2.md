@@ -3,6 +3,15 @@ id: sudia-7-1-lich-su-lesson-2
 title: Các cuộc phát kiến địa lí và sự hình thành quan hệ sản xuất tư bản chủ nghĩa ở Tây Âu
 timanh: caravel ship; Magellan voyage map
 images:
+  - Caravel - The Book of Old Ships (1924).jpg | Tranh vẽ tàu buồm Caravel vượt đại dương
+  - A Caravel.jpg | Hình vẽ tàu buồm Caravel thời phát kiến
+  - Caravela portugueza do seculo xv.jpg | Tàu buồm Bồ Đào Nha thế kỉ mười lăm
+  - Caravela redonda portugueza.jpg | Hình vẽ tàu buồm vuông Bồ Đào Nha
+  - Caravelas from 1493.jpg | Tranh cổ vẽ đoàn tàu Caravel năm 1493
+  - São Rafael (ship).jpg | Hình vẽ con tàu thám hiểm São Rafael
+  - THE SUPPOSED ARMADA OF VASCO DA GAMA.jpg | Tranh vẽ hạm đội tàu của Vasco da Gama
+  - America or the New World map by Theodor de Bry 1596.jpg | Bản đồ châu Mỹ cổ vẽ năm 1596
+  - Ferdinand Magellan en Punta Arenas, Chile.jpg | Tượng đài nhà hàng hải Ma-gien-lăng
 videos:
 ---
 ## Mục tiêu

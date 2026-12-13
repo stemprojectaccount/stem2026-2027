@@ -4,6 +4,16 @@ title: Bảo vệ tự nhiên và khai thác thông minh các tài nguyên thiê
 nguon: gemini
 timanh: nature conservation; smart resource use
 images:
+  - Aerogenerador. Parque eólico Naturgy.jpg | Tua bin điện gió trên cánh đồng
+  - Charging station hydropower.jpg | Trạm sạc sử dụng nguồn năng lượng thủy điện
+  - Direct Air Capture.jpg | Hệ thống thu giữ khí thải bảo vệ môi trường
+  - Ecological Bus, A Mobile Demonstration of Sustainable Living.JPG | Xe buýt trình diễn lối sống bền vững
+  - Forest Restoration Diagram.png | Sơ đồ các bước phục hồi rừng tự nhiên
+  - Coral Restoration at Pigeon Key (Florida, US).png | Hoạt động phục hồi rạn san hô biển
+  - Emys orbicularis, bred and released in Silene Nature Park.jpg | Rùa nước ngọt được thả về tự nhiên
+  - Replantation of old mines in Amiantos village in Troodos Republic of Cyprus.jpg | Trồng lại cây xanh trên mỏ cũ
+  - Seedling planting.jpg | Hoạt động trồng cây con phủ xanh đất
+  - 2024-2025 Change in electricity sources and demand.svg | Biểu đồ thay đổi nguồn điện năng tái tạo
 videos:
 ---
 ## Mục tiêu

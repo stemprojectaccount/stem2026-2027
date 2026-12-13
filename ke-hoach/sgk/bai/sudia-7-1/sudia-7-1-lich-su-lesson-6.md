@@ -3,6 +3,16 @@ id: sudia-7-1-lich-su-lesson-6
 title: Các vương quốc phong kiến Đông Nam Á từ nửa sau thế kỉ X đến nửa đầu thế kỉ XVI
 timanh: Bagan temples; Angkor Wat
 images:
+  - Bagan Central Valley (226784699).jpeg | Thung lũng đền tháp gạch cổ tại Bagan
+  - Bagan, Myanmar (49920305168).jpg | Các ngôi đền Phật giáo cổ ở Bagan
+  - Bagan, Myanmar (49924889283).jpg | Cụm tháp gạch đỏ cổ kính tại Bagan
+  - Bagan City Wall.jpg | Tường thành gạch cổ của kinh đô Bagan
+  - The amazing world of Bagan - Flickr - radkuch.13.jpg | Toàn cảnh quần thể đền tháp cổ Bagan
+  - The map of Pagan Kingdom.png | Bản đồ phạm vi vương quốc cổ Pagan
+  - 004 Cloister at Angkor Wat, Cambodia.jpg | Hành lang cột đá cổ tại đền Angkor Wat
+  - 0f-Ankor Wat (NgnL)-06245.jpg | Kiến trúc đá tháp cao đền Angkor Wat
+  - 0f-Ankor Wat (NgnL)-06248.jpg | Toàn cảnh đền Angkor Wat cổ kính
+  - 0f-Ankor Wat (NgnL)-06261.jpg | Các ngọn tháp đá của khu đền Angkor Wat
 videos:
   - hmH8-6b488c | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---

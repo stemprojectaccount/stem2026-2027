@@ -4,6 +4,16 @@ title: Đặc điểm dân cư, xã hội châu Âu
 nguon: gemini
 timanh: Europe population map; diverse European cultures
 images:
+  - Population density Europe.png | Bản đồ mật độ dân số châu Âu
+  - European countries by population density per sq km.jpg | Bản đồ mật độ dân số các nước châu Âu
+  - Population density european union.png | Bản đồ mật độ dân số Liên minh châu Âu
+  - Density of Population in EU 2014.svg | Bản đồ phân bố dân cư Liên minh châu Âu
+  - Population density by NUTS 3 region (2017).svg | Bản đồ mật độ dân cư châu Âu theo vùng
+  - Population Density 2010, Europe (7242992932).jpg | Bản đồ mật độ dân số châu Âu 2010
+  - Population density in Central Europe.png | Bản đồ mật độ dân số khu vực Trung Âu
+  - Europe Population Density (5485513071).jpg | Bản đồ phân bố mật độ dân cư châu Âu
+  - 3 types bevolkingspiramides.png | Hình vẽ ba kiểu tháp dân số cơ bản
+  - DTM Pyramids.svg | Sơ đồ các dạng tháp tuổi dân số
 videos:
   - e5aj0_07uOA | Bài giảng cùng bài trên YouTube.
   - NCUo2_GUtM8 | Bài giảng trên kênh VietJack Tiểu học & THCS.

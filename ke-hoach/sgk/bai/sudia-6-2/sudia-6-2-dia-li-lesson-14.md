@@ -3,6 +3,7 @@ id: sudia-6-2-dia-li-lesson-14
 title: Thực hành: Đọc lược đồ địa hình tỉ lệ lớn và lát cắt địa hình đơn giản
 nguon: gemini
 images:
+  - Topographic map example.png | Lược đồ địa hình có đường đồng mức
 videos:
   - JS4qvRtH6IQ | Bài giảng cùng bài trên YouTube.
   - bupRBpf_CWw | Bài giảng trên kênh VietJack Tiểu học & THCS.

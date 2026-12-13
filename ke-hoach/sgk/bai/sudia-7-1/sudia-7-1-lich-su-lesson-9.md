@@ -4,6 +4,13 @@ title: Đất nước buổi đầu độc lập (939 – 967)
 nguon: gemini
 timanh: Ngo Quyen victory Bach Dang; Co Loa citadel ancient
 images:
+  - Thanh co loa2.jpg | Bức tường thành đất cổ tại kinh đô Cổ Loa
+  - Co loa Citadel.jpg | Sơ đồ các vòng thành đất cổ Cổ Loa
+  - Co Loa drums.JPG | Trống đồng cổ phát hiện tại Cổ Loa
+  - Muiten.jpg | Các mũi tên đồng cổ khai quật ở Cổ Loa
+  - Gieng Trong Thuy.jpg | Giếng nước cổ trong khu di tích Cổ Loa
+  - Am tho cong chua My Chau.jpg | Khu kiến trúc thờ tự cổ tại Cổ Loa
+  - Salle sur l'antiquité vietnamienne (Musée d'histoire, Hanoi).jpg | Phòng trưng bày hiện vật lịch sử cổ đại
 videos:
   - r6XHvUlMAxY | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - d_eaxallM4I | Bài giảng trên kênh VietJack Tiểu học & THCS.

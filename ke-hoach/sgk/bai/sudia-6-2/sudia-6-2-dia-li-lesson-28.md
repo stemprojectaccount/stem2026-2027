@@ -4,6 +4,16 @@ title: Mối quan hệ giữa con người và thiên nhiên
 nguon: gemini
 timanh: human and nature; environmental impact
 images:
+  - Encroachment on the Rivers.jpg | Công trình xây dựng lấn chiếm dòng sông
+  - Marine litter waste disposal, Erdeven, France.jpg | Rác thải nhựa thu gom ven bờ biển
+  - Marine litter waste disposal, Portivy, France.jpg | Rác thải biển tập kết tại bờ biển
+  - Global-forest-loss-since-ice-age 3618.png | Biểu đồ diện tích rừng bị thu hẹp
+  - Global land use for food production, OWID statistic.png | Biểu đồ sử dụng đất sản xuất lương thực
+  - Anthropogenic changes in the global carbon cycle.png | Sơ đồ tác động con người lên cacbon
+  - Cumulative human impacts on marine ecosystems.png | Bản đồ tác động con người lên biển
+  - Human impact factors on river–floodplain systems.jpg | Sơ đồ tác động con người lên sông
+  - Mining implications figure.svg | Sơ đồ ảnh hưởng hoạt động khai thác mỏ
+  - Decline-of-the-worlds-wild-mammals.png | Biểu đồ suy giảm động vật có vú
 videos:
   - 94H4mTTjmnk | Bài giảng cùng bài trên YouTube.
   - L0tDBpAOPcU | Bài giảng trên kênh VietJack Tiểu học & THCS.

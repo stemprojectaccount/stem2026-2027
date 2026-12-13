@@ -4,6 +4,10 @@ title: Sông và hồ. Nước ngầm và băng hà
 nguon: gemini
 timanh: river landscape; melting glacier
 images:
+  - Crater Lake.jpg | Hồ nước xanh trong miệng núi lửa
+  - Perito Moreno Glacier.jpg | Dòng sông băng lớn màu trắng xanh
+  - Waterfall.jpg | Thác nước đổ mạnh từ vách đá
+  - Natural spring.jpg | Dòng suối nước ngầm chảy ra đất
 videos:
   - CXucvQz3Phg | Bài giảng cùng bài trên YouTube.
   - lPJOpaSM4Q4 | Bài giảng trên kênh VietJack Tiểu học & THCS.

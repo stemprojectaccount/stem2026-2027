@@ -3,6 +3,8 @@ id: sudia-6-2-lich-su-lesson-19
 title: Vương quốc Chăm-pa từ thế kỉ II đến thế kỉ X
 timanh: My Son Sanctuary; Cham sculpture Tra Kieu
 images:
+  - Po Nagar.jpg | Tháp Chăm xây bằng gạch nung đỏ
+  - Po Klong Garai.jpg | Cụm tháp Chăm đứng trên đỉnh đồi
 videos:
   - hJAmZc4vHGI | Giảng sự ra đời, kinh tế và đền tháp của vương quốc Chăm-pa.
   - iqEICX7ydK0 | Bài giảng trên kênh VietJack Tiểu học & THCS.

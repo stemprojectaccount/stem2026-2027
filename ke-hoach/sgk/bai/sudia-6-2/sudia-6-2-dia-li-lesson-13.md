@@ -3,6 +3,10 @@ id: sudia-6-2-dia-li-lesson-13
 title: Các dạng địa hình chính trên Trái Đất. Khoáng sản
 timanh: landforms mountain hill plateau plain; iron ore
 images:
+  - Mount Everest as seen from Drukair2 PLW edit.jpg | Đỉnh núi cao phủ tuyết trắng xóa
+  - Coal anthracite.jpg | Khối than đá màu đen bóng cứng
+  - Bauxite.jpg | Mẫu quặng bô-xít màu nâu đỏ thô
+  - Limestone.jpg | Khối đá vôi màu xám nhạt tự nhiên
 videos:
   - n3FCRzfdNC8 | Giảng cách nhận biết núi, đồi, cao nguyên, đồng bằng và các loại khoáng sản.
   - jnY25A6GxRo | Bài giảng trên kênh VietJack Tiểu học & THCS.

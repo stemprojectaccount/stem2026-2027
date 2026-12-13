@@ -3,6 +3,16 @@ id: sudia-7-1-lich-su-lesson-8
 title: Vương quốc Cam-pu-chia
 timanh: Bayon temple faces; Angkor Wat moat
 images:
+  - Angkor - Bayon - 001 Tower Faces (8580718719).jpg | Tháp đá tạc gương mặt cười đền Bayon
+  - 578Bayon Gesichtertürme.jpg | Các tháp tượng mặt người tại đền Bayon
+  - Angkor Thom - Bayon - General.jpg | Toàn cảnh khu đền đá Bayon ở Angkor Thom
+  - Angkor Thom - Bayon - Detall rostre.jpg | Cận cảnh khuôn mặt đá trên tháp Bayon
+  - 20191210 Bayon Temple wall carving-1.jpg | Phù điêu chạm khắc đá trên tường Bayon
+  - 20191210 Bayon Temple-1.jpg | Kiến trúc đá cổ kính của đền Bayon
+  - 02-Bayon (NgnL)-06352.jpg | Cụm tháp đá trung tâm đền Bayon cổ
+  - Angkor Thom Bayon 01.jpg | Hành lang và tháp đá tại đền Bayon
+  - 0f-Ankor Wat (NgnL)-06262.jpg | Kiến trúc tháp búp sen đền Angkor Wat
+  - 0f-Ankor Wat (NgnL)-06264.jpg | Đền Angkor Wat nhìn từ khoảng sân ngoài
 videos:
   - dqZtinxx2XY | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - RTXCCTd0JTA | Bài giảng trên kênh VietJack Tiểu học & THCS.
