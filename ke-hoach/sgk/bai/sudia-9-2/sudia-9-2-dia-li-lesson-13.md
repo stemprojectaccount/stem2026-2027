@@ -3,6 +3,16 @@ id: sudia-9-2-dia-li-lesson-13
 title: Vùng Đồng bằng sông Hồng
 timanh: Red River Delta rice field; Hanoi skyline
 images:
+  - Các tòa nhà cạnh Hồ Hoàn Kiếm.jpg | Các tòa nhà cao tầng bên hồ Hoàn Kiếm
+  - Cầu Thê Húc nhìn từ phía bên kia hồ.jpg | Cầu Thê Húc đỏ bắc qua hồ Hoàn Kiếm
+  - Bảo tàng Mỹ thuật Việt Nam.jpg | Tòa nhà Bảo tàng Mỹ thuật tại Hà Nội
+  - Cong River Phu Loi.jpg | Dòng sông chảy qua vùng đồng bằng Bắc Bộ
+  - Bình minh trên nông trang, 1958.jpg | Cảnh lao động sản xuất trên đồng ruộng xưa
+  - Làng miến Cự Đà.jpg | Phơi miến truyền thống tại làng nghề Cự Đà
+  - Drying incense 08.jpg | Người dân phơi hương thủ công ở làng nghề
+  - Dua chuot Hai Duong 2025.jpg | Nông sản dưa chuột trồng tại tỉnh Hải Dương
+  - Qua vai thieu bac giang.jpg | Chùm vải thiều chín đỏ vùng Bắc Giang
+  - Tam Coc - Ninh Binh.jpg | Dòng sông uốn lượn qua núi đá Ninh Bình
 videos:
   - paScg0iNvYQ | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---

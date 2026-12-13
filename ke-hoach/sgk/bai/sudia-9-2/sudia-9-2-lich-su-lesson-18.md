@@ -3,6 +3,16 @@ id: sudia-9-2-lich-su-lesson-18
 title: Trật tự thế giới mới từ năm 1991 đến nay. Liên bang Nga và nước Mỹ từ năm 1991 đến nay
 timanh: Moscow Kremlin Red Square; White House Washington
 images:
+  - Moskau-Roter Platz-12-Kremlmauer-Basilius-Kathedrale-2012-gje.jpg | Tường thành Kremlin trên Quảng trường Đỏ
+  - Moskau-Roter Platz-18-Erloeserturm-Basilius-Kathedrale-2012-gje.jpg | Tháp đồng hồ Kremlin tại Quảng trường Đỏ
+  - Moskau-Roter Platz-20-Kremlmauer-Historisches Museum-Kaufhaus GUM-2012-gje.jpg | Toàn cảnh Quảng trường Đỏ tại thủ đô Matxcơva
+  - Moskau-Roter Platz-22-Historisches Museum-2012-gje.jpg | Bảo tàng Lịch sử tại Quảng trường Đỏ
+  - Красная площадь (20221104151622).jpg | Không gian rộng lớn của Quảng trường Đỏ
+  - Красная площадь красота России.jpg | Nhà thờ mái vòm nhiều màu tại Matxcơva
+  - Prime Minister Keir Starmer meets US President Biden (53849105196).jpg | Lãnh đạo hai nước gặp gỡ tại Nhà Trắng
+  - 32349-Moscow.jpg | Kiến trúc cung điện Kremlin bên Quảng trường Đỏ
+  - The red square (19240712340).jpg | Quảng trường Đỏ và tường thành gạch đỏ
+  - SPb 255.jpg | Tòa nhà lịch sử tại trung tâm Matxcơva
 videos:
 ---
 ## Mục tiêu

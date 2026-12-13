@@ -3,6 +3,16 @@ id: sudia-9-2-dia-li-lesson-12
 title: Vùng Trung du và miền núi phía Bắc
 timanh: Sa Pa rice terraces; Son La Dam
 images:
+  - Sa Pa Rice Terrace I.jpg | Ruộng bậc thang trên sườn núi Sa Pa
+  - Sa Pa Rice Terrace II.jpg | Cảnh quan ruộng bậc thang vùng núi phía Bắc
+  - Rice terraces in Sapa, Vietnam.jpg | Các thửa ruộng bậc thang xếp tầng trên đồi
+  - Fansipan cable car aerial view terraced rice fields Sa Pa Viet Nam.jpg | Cáp treo phía trên ruộng bậc thang Sa Pa
+  - Fansipan summit pyramid monument sunset sea of clouds Sa Pa Vietnam.jpg | Biển mây bao phủ đỉnh núi Fansipan hùng vĩ
+  - Cát Cát Village 4 - Waterfall.jpg | Thác nước chảy mạnh giữa núi rừng Sa Pa
+  - Đồi chè Ô Quý Hồ.jpg | Đồi chè xanh mướt tại vùng Ô Quý Hồ
+  - Phú xuyên đại từ thái nguyên.jpg | Cánh đồng chè xanh tại tỉnh Thái Nguyên
+  - Qua-man-sapa-viet-nam.jpg | Trái mận chín đặc sản vùng núi Sa Pa
+  - Qua-man-son-la.jpg | Quả mận hậu tươi ngon trồng ở Sơn La
 videos:
   - 8Y8zMimdaDk | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - QDX9Ub4kFBo | Bài giảng trên kênh VietJack Tiểu học & THCS.

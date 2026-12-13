@@ -3,6 +3,16 @@ id: sudia-9-2-lich-su-lesson-19
 title: Châu Á từ năm 1991 đến nay
 timanh: Shanghai Pudong skyline; ASEAN flags
 images:
+  - 2013-08-27 View of Shanghai.jpg | Khu đô thị hiện đại Phố Đông Thượng Hải
+  - Pudong and the Bund.jpg | Các tòa nhà chọc trời bên sông Hoàng Phố
+  - Shanghai 2015 04 23 (16678579314).jpg | Cụm cao ốc tài chính tại Thượng Hải
+  - Shanghai from sky.jpg | Toàn cảnh thành phố Thượng Hải nhìn từ cao
+  - Vista aérea de Shanghai.jpg | Góc nhìn từ trên cao đô thị Thượng Hải
+  - ISS-30 Nighttime view of Shanghai.jpg | Đô thị Thượng Hải rực sáng về đêm
+  - Costa Rhu, Singapore, from Downtown Core.jpg | Khu trung tâm hiện đại của thành phố Singapore
+  - Skyscappers of Singapore.jpg | Những tòa nhà cao tầng hiện đại ở Singapore
+  - Helix Bridge Night (32002463732).jpg | Cầu đi bộ kiến trúc xoắn ốc tại Singapore
+  - Night cityscape (8145086847).jpg | Khung cảnh đô thị Singapore rực rỡ ban đêm
 videos:
 ---
 ## Mục tiêu

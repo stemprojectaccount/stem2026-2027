@@ -3,6 +3,16 @@ id: sudia-9-2-lich-su-lesson-13
 title: Việt Nam trong năm đầu sau Cách mạng tháng Tám năm 1945
 timanh: Ho Chi Minh 1946; Vietnam 1946 banknote
 images:
+  - Viet Minh during August Revolution.jpg | Đoàn người tuần hành Cách mạng tháng Tám
+  - Ho Chi Minh and OSS Deer Team, Bac Bo Palace, 1945 Sep.png | Bác Hồ chụp ảnh tại Bắc Bộ Phủ
+  - 1945 Aug Alison Thomas Vietminh to Hanoi.png | Đoàn quân Việt Minh tiến về Hà Nội
+  - Viet Minh poster 1945.jpg | Tranh cổ động mặt trận Việt Minh 1945
+  - 10chinhsach.jpg | Văn bản mười chính sách của Việt Minh
+  - Chuongtrinhvietminh.jpg | Tài liệu chương trình hành động của Việt Minh
+  - Ho-chi-Minh, Vu-dinh-Huynh et deux filles sur la voiture se rendent en Normandie, 14 juillet 1946.jpg | Hồ Chí Minh thăm nước Pháp năm 1946
+  - Conferentie Franco Vletonamcnic, Bestanddeelnr 901-8468.jpg | Hội nghị đàm phán Việt Pháp năm 1946
+  - Dai hoi Dai bieu Phu nu toan quoc lan thu nhat.jpg | Các đại biểu dự đại hội phụ nữ
+  - Appeal for National Resistance by Ho-chi-Minh on 19 Dec 1946.jpg | Bản viết tay Lời kêu gọi kháng chiến
 videos:
   - csxU5vdGsUQ | Bài giảng đúng bài 13, giải thích rõ khó khăn và biện pháp của chính quyền non trẻ
 ---

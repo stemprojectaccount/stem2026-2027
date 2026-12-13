@@ -3,6 +3,16 @@ id: sudia-9-2-dia-li-lesson-15
 title: Thực hành: Tìm hiểu vấn đề phòng, chống thiên tai và ứng phó với biến đổi khí hậu ở vùng Bắc Trung Bộ
 timanh: Vietnam flood house boat; casuarina trees beach
 images:
+  - Casuarina equisetifolia.Our picnic beach (38154568194).jpg | Hàng cây phi lao chắn gió dọc bãi biển
+  - Carprobrotus glaucascens beneath Casuarina equisettifolia shrubs, low fore dune Nudgee Creek, Nudgee Beach 01.jpg | Rặng phi lao mọc trên cồn cát ven biển
+  - Casuarina equisetifolia - Darwin NT.jpg | Cây phi lao chắn cát vùng ven biển
+  - Beach erosion effects on coast.jpg | Bờ biển bị sóng đánh xói lở nghiêm trọng
+  - Beach erosion old truncks on beach.jpg | Gốc cây trơ rễ do bờ biển sạt lở
+  - Coastal-erosion-inland.jpg | Đất ven bờ biển bị nước cuốn trôi
+  - Prevention of coastal erosion.jpg | Kè đá chắn sóng chống xói lở bờ biển
+  - 2024 floods 011.jpg | Nước lũ dâng cao ngập nhà dân
+  - 2024 Floods 04.jpg | Cảnh ngập lụt trên diện rộng sau mưa bão
+  - A bench lays on the road after flood waters carried it away. (415e154c-3e18-440e-8ac3-50869b1afcc2).jpg | Đồ đạc hư hại trên đường sau trận lũ
 videos:
 ---
 ## Mục tiêu

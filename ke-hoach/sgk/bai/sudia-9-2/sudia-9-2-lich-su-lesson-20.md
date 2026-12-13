@@ -3,6 +3,16 @@ id: sudia-9-2-lich-su-lesson-20
 title: Việt Nam từ năm 1976 đến nay
 timanh: Vietnam ration stamps subsidy period; Ho Chi Minh City skyline
 images:
+  - Tem phiếu thời bao cấp.jpg | Các mẫu tem phiếu phân phối thời bao cấp
+  - Ho Chi Minh City skyline (49399217481).jpg | Đô thị hiện đại Thành phố Hồ Chí Minh
+  - Ho Chi Minh City skyline at night 12-10-2024 1.jpg | Thành phố Hồ Chí Minh rực sáng về đêm
+  - The Bitexco Tower (15296348024).jpg | Tòa tháp cao tầng tại trung tâm thành phố
+  - Thu Duc skyline at night 07-11-2024.jpg | Khu đô thị mới Thủ Đức sáng đèn đêm
+  - City centre, Saigon.jpg | Trung tâm Thành phố Hồ Chí Minh từ cao
+  - Bridge in Ho Chi Minh.jpg | Cây cầu hiện đại bắc qua sông Sài Gòn
+  - Làng bè.jpg | Mô hình nuôi cá lồng bè trên sông nước
+  - VN - ferme perlière.jpg | Cơ sở nuôi cấy ngọc trai trên vùng biển
+  - Floating Market - Can Tho - Vietnam.JPG | Cảnh mua bán nhộn nhịp trên chợ nổi
 videos:
   - i8m-q_PI8-o | Giảng giai đoạn 1976 – 1991, ứng với nửa đầu của bài này
 ---

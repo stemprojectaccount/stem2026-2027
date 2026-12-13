@@ -3,6 +3,16 @@ id: sudia-9-2-lich-su-lesson-16
 title: Việt Nam kháng chiến chống Mỹ, cứu nước, thống nhất đất nước giai đoạn 1954 – 1965
 timanh: Hien Luong Bridge; Ho Chi Minh trail
 images:
+  - 26-11-028-bicycle.jpg | Xe đạp thồ chở hàng đường Trường Sơn
+  - Bike used in the Ho Chi Minh Trail.jpg | Hiện vật xe đạp thồ đường Trường Sơn
+  - HoChiMinhTrail002.jpg | Đoàn vận tải đi trên đường mòn Trường Sơn
+  - HoChiMinhTrail003.jpg | Con đường vận chuyển xuyên rừng Trường Sơn
+  - HoChiMinhTrial001.jpg | Đoàn xe vận tải trên đường Trường Sơn
+  - HoCMT.jpg | Tuyến đường tiếp tế xuyên rừng núi Trường Sơn
+  - HoTrial001.jpg | Bộ đội hành quân trên tuyến đường Trường Sơn
+  - The Ho Chi Minh Trail.jpg | Con đường vận chuyển quân sự giữa rừng rậm
+  - USN 1144307.jpg | Tuyến đường vận tải qua đồi núi Trường Sơn
+  - USN 1144308.jpg | Cảnh quan tuyến đường mòn Hồ Chí Minh
 videos:
   - 1H_jdnofNXE | Bài giảng đúng bài 16, trình bày nhiệm vụ của hai miền sau năm 1954
 ---

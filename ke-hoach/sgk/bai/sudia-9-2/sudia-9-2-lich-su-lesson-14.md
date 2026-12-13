@@ -3,6 +3,16 @@ id: sudia-9-2-lich-su-lesson-14
 title: Việt Nam kháng chiến chống thực dân Pháp xâm lược giai đoạn 1946 – 1950
 timanh: Operation Lea 1947; Route Coloniale 4 Vietnam
 images:
+  - Hanoi guards in 1946.jpg | Chiến sĩ tự vệ thủ đô năm 1946
+  - Partisans Vietminh lors de l'insurrection de Hanoï en décembre 1946.jpg | Lực lượng tự vệ chiến đấu tại Hà Nội
+  - Partisans transférant la mitrailleuse française au carrefour de Hàng-Đậu à Hanoï, décembre 1946.jpg | Chiến sĩ mang súng máy tại Hàng Đậu
+  - Vietnamese soldier holding the Lunge Mine at Hàng Đậu Street on December 1946.jpg | Chiến sĩ cảm tử ôm bom ba càng
+  - Tự-vệ quân phố Hoàng-mai mút xăng trút vào vò sành để dự-trữ, tháng 12 năm 1946.jpg | Tự vệ phố Hoàng Mai dự trữ nhiên liệu
+  - Pháo-đài Láng, nơi bắn phát pháo-lệnh mở-đầu Toàn-quốc Kháng-chiến 1946.jpg | Khẩu pháo tại pháo đài Láng năm 1946
+  - Vệ quốc trong mùa đông 1946.jpg | Chiến sĩ Vệ quốc đoàn mùa đông 1946
+  - Vietnam Ho Chi Minh (seated, r) with Ton Duc Thang (seated, l) and other senior members of the Viet Minh, liberated zone, northern Vietnam, 1948. Standing 4th from left, Vo Nguyen Giap, hero of Dien Bien Phu.jpg | Lãnh đạo kháng chiến ở chiến khu Việt Bắc
+  - Equipement vietminh fabrication artisanale 05739.jpg | Vũ khí tự chế của quân dân kháng chiến
+  - Guerre d'Indochine bataille 6.jpg | Binh lính Pháp hành quân trên chiến trường
 videos:
   - BqQLoK6Jb0E | Bài giảng đúng bài 14, trình bày từ ngày toàn quốc kháng chiến tới chiến dịch Biên giới
 ---

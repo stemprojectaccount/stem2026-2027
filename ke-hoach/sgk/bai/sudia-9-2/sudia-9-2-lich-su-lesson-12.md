@@ -3,6 +3,16 @@ id: sudia-9-2-lich-su-lesson-12
 title: Khu vực Mỹ La-tinh và châu Á từ năm 1945 đến năm 1991
 timanh: Shinkansen 0 series; Fidel Castro 1959
 images:
+  - Fidel Castro's entry into Havana, 1959.jpg | Fidel Castro tiến vào thành phố Havana
+  - FidelCastro.jpg | Chân dung nhà cách mạng Cuba Fidel Castro
+  - 1959-cubacastrosignagrarianreformlaw.jpg | Fidel Castro kí luật cải cách ruộng đất
+  - Fidel Castro firma como Primer Ministro - 1959.jpg | Fidel Castro kí văn bản năm 1959
+  - Barbudos - Fidel Castro and Camilo Cienfuegos.jpg | Fidel Castro và Camilo Cienfuegos năm 1959
+  - Fidel Castro, Eloy Gutiérrez Menoyo and William Alexander Morgan in Havana, Cuba, 1959.jpg | Các chiến sĩ cách mạng Cuba tại Havana
+  - Tokaido 300kｍ-h (4896772860).jpg | Tàu cao tốc Shinkansen chạy trên đường ray
+  - Shinkansen Hassho no Chi.jpg | Bia kỉ niệm tuyến tàu Shinkansen đầu tiên
+  - Shinkansen head illustration side view.png | Hình vẽ đầu tàu cao tốc Shinkansen
+  - Shinkansen Tokyo Sta Information Board 20130104.jpg | Bảng điện tử thông tin tàu Shinkansen
 videos:
   - S0yWeg7VHpg | Phần 2 của bài giảng bài 12, nên xem sau khi đọc bài để hệ thống lại kiến thức
   - SIhZ22cMKnA | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

@@ -3,6 +3,16 @@ id: sudia-9-2-lich-su-lesson-17
 title: Việt Nam kháng chiến chống Mỹ, cứu nước, thống nhất đất nước giai đoạn 1965 – 1975
 timanh: Independence Palace Ho Chi Minh City; B-52 Stratofortress bomber
 images:
+  - Independence Palace (11434509833).jpg | Toàn cảnh mặt trước Dinh Độc Lập
+  - 20190923 Independence Palace-1.jpg | Kiến trúc tòa nhà Dinh Độc Lập
+  - Dinh Độc Lập.jpg | Mặt tiền và khuôn viên Dinh Độc Lập
+  - Ho Chi Minh City - Independence Palace.jpg | Dinh Độc Lập nhìn từ phía cổng chính
+  - INDEPEDENCE PALACE ROOF HELIPAD SAIGON HO CHI MINH CITY VIETNAM JAN 2012 (6895413924).jpg | Sân bay trực thăng trên nóc Dinh
+  - B-52 Stratofortress (6366153).jpg | Máy bay ném bom chiến lược B-52 trên không
+  - 5th AMXS loads bombs for an upcoming inspection 140114-F-RB551-191.jpg | Khoang chứa bom của máy bay B-52
+  - B-52 Andersen AFB Guam 220815 (2).jpg | Máy bay ném bom B-52 đỗ trên đường băng
+  - Avalon Airshow B52 Engines and Wing-1 (8535877554).jpg | Cụm động cơ phản lực dưới cánh B-52
+  - Air Force plane outside Boeing building, circa 1958.jpg | Máy bay ném bom B-52 tại xưởng chế tạo
 videos:
   - ZfnBZtD0ZHM | Phần 1 của bài giảng bài 17, mở đầu cho giai đoạn 1965 – 1975
 ---

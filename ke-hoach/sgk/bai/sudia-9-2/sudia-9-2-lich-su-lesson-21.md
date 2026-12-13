@@ -3,6 +3,16 @@ id: sudia-9-2-lich-su-lesson-21
 title: Cách mạng khoa học – kĩ thuật và xu thế toàn cầu hoá
 timanh: industrial robot car factory; container ship port
 images:
+  - Bras robotisés.jpg | Cánh tay rô-bốt tự động trong nhà máy
+  - Clinchen audi.jpg | Rô-bốt tự động lắp ráp thân xe ô tô
+  - Comau robotics.jpg | Dây chuyền cánh tay rô-bốt sản xuất công nghiệp
+  - Motoman Industrie-Schweissroboter.jpg | Rô-bốt hàn tự động trên dây chuyền sản xuất
+  - UR16e robot arm.png | Cánh tay rô-bốt công nghiệp hiện đại nhiều khớp
+  - Aerial photograph of a cargo ship.jpg | Tàu chở công-ten-nơ cỡ lớn di chuyển trên biển
+  - Container Ship Irenes Warwick (26323645199).jpg | Tàu vận tải chở đầy thùng hàng công-ten-nơ
+  - Container ship transits the Panama Canal.jpg | Tàu hàng công-ten-nơ đi qua kênh đào Panama
+  - Barcelona Dockside Arial sho.jpg | Cảng biển xếp dỡ nhiều thùng hàng công-ten-nơ
+  - Containercrane.jpg | Cần cẩu bốc dỡ công-ten-nơ tại cảng biển
 videos:
 ---
 ## Mục tiêu

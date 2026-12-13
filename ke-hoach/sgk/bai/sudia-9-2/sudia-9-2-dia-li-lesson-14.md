@@ -3,6 +3,16 @@ id: sudia-9-2-dia-li-lesson-14
 title: Vùng Bắc Trung Bộ
 timanh: Phong Nha cave; Imperial City of Hue
 images:
+  - Cueva Phong Nha, Vietnam (38652790530).jpg | Thạch nhũ kì ảo bên trong động Phong Nha
+  - Cueva Paraíso, Phong Nha, Vietnam (36277324796).jpg | Khối thạch nhũ lớn trong hang động Quảng Bình
+  - Sông Son chảy trong hang.jpg | Dòng sông ngầm chảy trong lòng động Phong Nha
+  - Vào động Phong Nha.jpg | Thuyền chở khách tiến vào cửa động Phong Nha
+  - Son River-Quang Binh province.jpg | Dòng sông Son xanh biếc chảy qua núi đá
+  - Aerial view hoang thanh hue.jpg | Toàn cảnh Hoàng thành Huế nhìn từ trên cao
+  - Diên Thọ palace.jpg | Kiến trúc cung Diên Thọ trong Đại Nội Huế
+  - Moat of the Citadel of Huế.jpg | Hào nước bao quanh tường thành kinh đô Huế
+  - Palace in the Imperial City.jpg | Ngôi điện mái ngói vàng tại cố đô Huế
+  - Bánh xe nước① ở Bình Chuẩn, Con Cuông, Nghệ An.jpg | Cọn nước bằng tre tại miền tây Nghệ An
 videos:
   - jj_hw2vKUeQ | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---

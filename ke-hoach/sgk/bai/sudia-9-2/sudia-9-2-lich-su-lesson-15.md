@@ -3,6 +3,16 @@ id: sudia-9-2-lich-su-lesson-15
 title: Việt Nam kháng chiến chống thực dân Pháp xâm lược giai đoạn 1951 – 1954
 timanh: Dien Bien Phu 1954; Dien Bien Phu bicycle transport
 images:
+  - Bộ đội sinh hoạt trong chiến hào.jpg | Bộ đội Việt Nam sinh hoạt trong chiến hào
+  - Contemporary Photo of Vietnminh Storming across Muong Thanh Bridge (1954) - Dien Bien Phu Victory Museum - Dien Bien Phu - Vietnam (48159225792).jpg | Bộ đội vượt cầu Mường Thanh năm 1954
+  - Công binh mở đường vào chiến dịch.jpg | Bộ đội công binh mở đường ra mặt trận
+  - Dan cong tho luong thuc.jpg | Đoàn dân công thồ lương thực ra trận
+  - Dân công dân tộc vận chuyển hàng ra mặt trận.jpg | Dân công vận chuyển hàng ra tiền tuyến
+  - Victory in Battle of Dien Bien Phu.jpg | Bộ đội ăn mừng chiến thắng Điện Biên Phủ
+  - Xung phong.jpg | Bộ đội xung phong tiến công cứ điểm địch
+  - Đảng Ủy và cũng là Ban chỉ huy Mặt trận.jpg | Ban chỉ huy chiến dịch Điện Biên Phủ họp
+  - 105mm Howitzer Used at Dienbienphu, 1954 (9732175909).jpg | Khẩu pháo 105 milimét dùng ở Điện Biên
+  - Dien Bien Phu 1954 French prisoners.jpg | Đoàn tù binh Pháp tại Điện Biên Phủ
 videos:
   - xnbOv5GHf7U | Phần 3 của bài giảng bài 15, nên xem sau khi đọc bài để ôn lại các mốc chính
   - SRYYoSI2NiI | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

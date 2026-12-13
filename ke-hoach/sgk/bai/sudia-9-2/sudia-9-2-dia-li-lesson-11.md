@@ -3,6 +3,16 @@ id: sudia-9-2-dia-li-lesson-11
 title: Thực hành: Tìm hiểu xu hướng phát triển ngành thương mại, du lịch
 timanh: Hoi An tourists lanterns; Ha Long Bay cruise boats
 images:
+  - A line up of cruise boats on the Ha Long Bay (31598856166).jpg | Đoàn tàu du lịch trên vịnh Hạ Long
+  - Cruise Ship-Halong Bay Vietnam-Andres Larin.jpg | Tàu du lịch chở khách tham quan vịnh biển
+  - Boats At Halong Bay (134097941).jpeg | Các thuyền du lịch neo đậu trên vịnh
+  - Cua Van Floating Village.jpg | Làng chài nổi thu hút khách du lịch
+  - 20190926 Ha Long Bay-1.jpg | Cảnh quan đảo đá trên vịnh Hạ Long
+  - Den long Hoi An.jpg | Đèn lồng rực rỡ tại phố cổ Hội An
+  - Hoi An Ancient Town.jpg | Khu phố cổ Hội An thu hút du khách
+  - Crossing the Bridge, Hoi An Ancient Town, Vietnam (6944149870).jpg | Du khách đi bộ qua cầu tại Hội An
+  - Can Tho City - Street Market, vegetable.jpg | Hoạt động mua bán hàng hóa ở chợ
+  - Chuẩn bị giao hàng cho khách (6736181561).jpg | Người bán hàng chuẩn bị giao sản phẩm
 videos:
 ---
 ## Mục tiêu
