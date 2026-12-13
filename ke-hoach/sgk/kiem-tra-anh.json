@@ -1758,5 +1758,21 @@
   "seen": "Hình thang màu xanh dương viền đậm, đáy trên ngắn hơn đáy dưới, hai cạnh bên xiên đối xứng; có một đường nét đứt màu đen thẳng đứng đi qua trung điểm hai đáy và kéo dài lên trên, xuống dưới; nền trắng; không có chữ, số hay ký hiệu.",
   "problem": "Chú thích nói trục đối xứng chưa được vẽ, nhưng trong ảnh đã có đường nét đứt thẳng đứng ở giữa.",
   "fix": "Hình thang cân có hai đáy nằm ngang song song; đường nét đứt màu đen là trục đối xứng thẳng đứng đi qua trung điểm hai đáy."
+ },
+ "8833a540d13b01": {
+  "id": "toan-8-1-lesson-6",
+  "caption": "Cắt hình vuông nhỏ cạnh b khỏi hình vuông cạnh a, rồi ghép phần còn lại thành hình chữ nhật có hai cạnh a − b và a + b; diện tích là (a − b)(a + b).",
+  "ok": true,
+  "seen": "Ảnh gồm 4 hình vẽ minh họa các bước biến đổi hình học qua các mũi tên suy ra màu đen. Hình 1 là hình vuông lớn màu xanh dương nhạt có chữ a^2 ở giữa. Hình 2 là hình vuông xanh bị khuyết một góc vuông nét đứt xám có chữ b^2, phần còn lại có chữ a^2 - b^2, các cạnh ghi b. Hình 3 là hình gồm phần xanh (chữ a^2 - b^2, cạnh a-b) ghép thêm hình chữ nhật màu cam ở trên (cạnh b, b, a-b). Hình 4 là hình chữ nhật lớn màu xanh nhạt ghép từ phần trên với cạnh a-b và a, cộng hình chữ nhật cam cạnh b, bên trong ghi (a - b)·(a + b).",
+  "problem": "",
+  "fix": "Cắt hình vuông nhỏ cạnh b khỏi hình vuông cạnh a, rồi ghép phần còn lại thành hình chữ nhật có diện tích (a − b)(a + b)."
+ },
+ "d2575f23da00bb": {
+  "id": "toan-8-1-lesson-11",
+  "caption": "Hình thang cân có hai đáy nằm ngang song song; đường nét đứt màu đen là trục đối xứng thẳng đứng đi qua trung điểm hai đáy.",
+  "ok": true,
+  "seen": "Ảnh vẽ một hình thang cân màu xanh dương đậm có hai đáy nằm ngang song song. Ở giữa hình có một đường nét đứt màu đen đi thẳng đứng từ trên xuống dưới chia hình thang thành hai nửa đối xứng.",
+  "problem": "",
+  "fix": "Hình thang cân có trục đối xứng thẳng đứng đi qua trung điểm của hai đáy song song."
  }
 }
