@@ -1,0 +1,63 @@
+---
+id: van-7-2-item-034
+title: Bản đồ dẫn đường (Đa-ni-en Gốt-li-ép)
+nguon: gemini
+timanh: road map sign; person reading book
+images:
+videos:
+---
+## Mục tiêu
+- Hiểu được nội dung và ý nghĩa của văn bản Bản đồ dẫn đường.
+- Nắm bắt bài học rút ra từ những trải nghiệm thực tế trong cuộc sống.
+
+## Kiến thức cần nhớ
+Em từng tự hỏi làm thế nào để vượt qua những khó khăn chưa? Văn bản Bản đồ dẫn đường của tác giả Đa-ni-en Gốt-li-ép sẽ giúp em tìm ra câu trả lời qua những bài học sâu sắc. 
+
+Tác giả chia sẻ câu chuyện về một tấm bản đồ đặc biệt không vẽ đường đi trên mặt đất. Tấm bản đồ ấy chính là những trải nghiệm, những bài học rút ra từ biến cố lớn trong cuộc đời ông. Khi một tai nạn bất ngờ xảy ra khiến ông thay đổi hoàn toàn cuộc sống, ông phải học cách thích nghi và tìm lại hướng đi. Trải nghiệm không chỉ đến từ niềm vui mà còn từ những thử thách, vấp ngã và nỗi đau. Qua đó, con người mới trưởng thành, biết sống kiên cường và yêu thương hơn. Văn bản nhắc nhở chúng ta cần trân trọng mỗi bước đi trên hành trình khám phá thế giới rộng lớn này.
+
+## Ví dụ
+**Ví dụ 1.** Xác định bài học lớn nhất mà tác giả nhận được từ trải nghiệm của bản thân.
+Bước 1. Đọc kĩ toàn bộ văn bản để nắm bắt thông tin chính.
+Bước 2. Chú ý các đoạn tác giả nhắc đến biến cố và sự thay đổi trong suy nghĩ.
+Bước 3. Rút ra kết luận rằng trải nghiệm và tình yêu thương giúp con người vượt qua nghịch cảnh để trưởng thành.
+
+## Dễ nhầm
+- Nhầm lẫn giữa việc chỉ kể lại sự việc trong văn bản với việc rút ra bài học nhận thức cho bản thân.
+
+## Tóm tắt
+- Văn bản kể về hành trình trải nghiệm và suy ngẫm của tác giả trước những biến cố lớn.
+- Khẳng định giá trị của những bài học thực tế giúp con người vượt qua khó khăn.
+- Nhấn mạnh sự trưởng thành của mỗi cá nhân qua từng vấp ngã trong cuộc sống.
+
+## Câu hỏi
+1. Tác giả Đa-ni-en Gốt-li-ép đã nhắc đến loại bản đồ nào trong văn bản?
+A. Bản đồ giao thông đường bộ để tìm đường đi đến những thành phố lớn trên cả nước.
+B. Bản đồ dẫn đường cho cuộc sống được hình thành từ những trải nghiệm và bài học.
+C. Bản đồ thời tiết giúp dự báo chính xác các hiện tượng thiên nhiên xảy ra trong năm.
+D. Bản đồ thế giới dùng trong môn Địa lí để xác định vị trí các châu lục trên Trái Đất.
+Đáp án: B
+Giải thích: Tác giả nhắc đến tấm bản đồ tinh thần, đó là những bài học kinh nghiệm rút ra từ cuộc sống để dẫn đường cho con người.
+
+2. Biến cố lớn nào đã xảy ra với tác giả Đa-ni-en Gốt-li-ép trong cuộc đời ông?
+A. Một tai nạn bất ngờ làm thay đổi hoàn toàn hướng đi và cuộc sống của ông.
+B. Ông phải chuyển đến một đất nước xa xôi để bắt đầu công việc nghiên cứu mới.
+C. Gia đình gặp khó khăn về tài chính khi ông còn đang ngồi trên ghế nhà trường.
+D. Công việc viết sách của ông gặp nhiều trắc trở và không được độc giả đón nhận.
+Đáp án: A
+Giải thích: Trong văn bản, tác giả trải qua một tai nạn lớn gây ra sự thay đổi lớn trong đời sống thể chất và tinh thần.
+
+3. Ý nghĩa quan trọng nhất của những trải nghiệm khó khăn được đề cập trong bài là gì?
+A. Mang lại cho con người nhiều tiền tài và danh vọng để bước tới thành công.
+B. Giúp con người trở nên khép kín hơn và tránh xa mọi rắc rối trong xã hội.
+C. Giúp con người trưởng thành, biết kiên cường đối mặt và yêu thương hơn.
+D. Tạo ra cơ hội để đi du lịch khám phá nhiều vùng đất mới trên thế giới.
+Đáp án: C
+Giải thích: Trải nghiệm, dù là vấp ngã hay đau đớn, đều giúp chúng ta mạnh mẽ và trưởng thành hơn trong cuộc sống.
+
+4. Văn bản Bản đồ dẫn đường thuộc thể loại chính nào trong chương trình ngữ văn?
+A. Truyện ngắn trinh thám.
+B. Thơ tự do có vần.
+C. Nghị luận xã hội.
+D. Hồi kí, tản văn.
+Đáp án: D
+Giải thích: Văn bản mang tính chất tự sự kết hợp biểu cảm, chia sẻ trải nghiệm thực tế của chính tác giả.

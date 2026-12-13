@@ -3254,5 +3254,583 @@
   "hash": "279d156413c8",
   "wrong": [],
   "notes": []
+ },
+ "sudia-6-2-dia-li-lesson-22": {
+  "hash": "3d8c517228e9",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-6-2-dia-li-lesson-25": {
+  "hash": "8d313c265d56",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-6-2-dia-li-lesson-26": {
+  "hash": "2aa0cab00d76",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-6-2-dia-li-lesson-27": {
+  "hash": "9f252fa54e3a",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-7-1-dia-li-lesson-5": {
+  "hash": "cbe2b676dc63",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-7-1-dia-li-lesson-6": {
+  "hash": "0f10e3d18811",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-7-1-dia-li-lesson-7": {
+  "hash": "1d164e4e2667",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-7-1-dia-li-lesson-8": {
+  "hash": "9c64e2bc9a8f",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-9-2-dia-li-lesson-15": {
+  "hash": "5cf13dcc333a",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-9-2-dia-li-lesson-16": {
+  "hash": "814dd717935e",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-9-2-dia-li-lesson-17": {
+  "hash": "7c7cf384ee6e",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-9-2-dia-li-lesson-18": {
+  "hash": "4a4e3b246ede",
+  "wrong": [
+   {
+    "n": 2,
+    "key": "A",
+    "other": "B",
+    "why": "Xét phương án A: Đường sắt tốc độ cao xuyên quốc gia hiện chưa được xây dựng hoàn chỉnh để đóng vai trò kết nối chính giữa hai vùng này. Xét phương án B: Các tuyến đường bộ cao tốc (như TP.HCM - Trung Lương, Trung Lương - Mỹ Thuận) và các tuyến đường vành đai đang đóng vai trò huyết mạch, quan trọng nhất trong việc vận chuyển hành khách và hàng hóa giữa Đông Nam Bộ và Đồng bằng sông Cửu Long. Xét "
+   },
+   {
+    "n": 4,
+    "key": "D",
+    "other": "A",
+    "why": "Phân tích từng phương án:\n- Phương án A: Phát triển hạ tầng giao thông đồng bộ kết nối các cảng biển với vùng kinh tế trọng điểm phía Nam giúp rút ngắn thời gian, giảm chi phí logistics và thúc đẩy hoạt động xuất nhập khẩu hàng hóa. Đây là ý nghĩa chính xác và phù hợp với thực tế phát triển kinh tế.\n- Phương án B: Hạ tầng giao thông đường bộ và cảng biển không thể \"thay thế hoàn toàn\" vai trò của "
+   }
+  ],
+  "notes": []
+ },
+ "van-6-1-item-039": {
+  "hash": "087b6363953a",
+  "wrong": [],
+  "notes": []
+ },
+ "van-6-1-unit-4": {
+  "hash": "2fedd5a37689",
+  "wrong": [
+   {
+    "n": 2,
+    "key": "A",
+    "other": "B",
+    "why": "Phân tích khái niệm thể thơ lục bát trong văn học Việt Nam: Thể thơ lục bát là thể thơ truyền thống gồm các cặp câu, trong đó câu đầu tiên có 6 tiếng (câu lục) và câu tiếp theo có 8 tiếng (câu bát).\n- Xét phương án A: 'Một câu năm tiếng và một câu bảy tiếng' không đúng với quy định của thơ lục bát.\n- Xét phương án B: 'Một câu sáu tiếng và một câu tám tiếng' hoàn toàn đúng với định nghĩa cặp câu lụ"
+   },
+   {
+    "n": 4,
+    "key": "D",
+    "other": "C",
+    "why": "Bước 1: Đọc kỹ câu hỏi về nội dung chính của phần 'Tri thức ngữ văn' trong bài 'Quê hương yêu dấu' (chương trình Ngữ văn THCS).\nBước 2: Xét phương án A (Cách viết văn nghị luận xã hội dài) - Không phù hợp với nội dung bài thơ.\nBước 3: Xét phương án B (Giải bài tập toán học) - Không phù hợp với môn Ngữ văn.\nBước 4: Xét phương án C (Nhận biết thể thơ lục bát và chủ đề quê hương) - Phù hợp với nội du"
+   }
+  ],
+  "notes": []
+ },
+ "van-6-1-item-046": {
+  "hash": "5d46ccff156c",
+  "wrong": [
+   {
+    "n": 2,
+    "key": "A",
+    "other": "B",
+    "why": "Phân tích câu hỏi về ý nghĩa của cụm từ 'non xanh nước biếc' trong bài ca dao về xứ Nghệ. Xét các phương án: Phương án A ('Vẻ đẹp hoang sơ và nguy hiểm') sai vì từ 'non xanh nước biếc' mang sắc thái tươi đẹp, thơ mộng chứ không nguy hiểm. Phương án B ('Cảnh sắc tươi đẹp như bức tranh') đúng vì đây là từ ngữ chỉ thiên nhiên hài hòa, tươi đẹp, nên thơ. Phương án C ('Sự tàn phá nặng nề của chiến tran"
+   },
+   {
+    "n": 3,
+    "key": "C",
+    "other": "A",
+    "why": "Xét các phương án cho dòng thơ sáu tiếng trong cặp câu lục bát (thể thơ lục bát gồm một dòng sáu tiếng và một dòng tám tiếng): Phương án A 'Dòng lục': 'Lục' có nghĩa là sáu, chỉ dòng sáu tiếng. Phương án B 'Dòng bát': 'Bát' có nghĩa là tám, chỉ dòng tám tiếng. Phương án C 'Dòng tư': 'Tư' có nghĩa là bốn, không phù hợp. Phương án D 'Dòng ngũ': 'Ngũ' có nghĩa là năm, không phù hợp. Do đó, phương án "
+   },
+   {
+    "n": 4,
+    "key": "D",
+    "other": "C",
+    "why": "Phân tích nội dung chùm ca dao về quê hương đất nước trong chương trình Ngữ văn THCS:\n- Phương án A: Phê phán những thói hư tật xấu trong xã hội cũ thuộc về chùm ca dao châm biếm, không phải chủ đề ca dao quê hương đất nước. (Loại)\n- Phương án B: Kể lại những trận chiến hào hùng chống giặc ngoại xâm là nội dung của văn học sử thi hoặc thơ ca kháng chiến, không phải chủ đề chính của ca dao trữ tình"
+   }
+  ],
+  "notes": [
+   "Phần kiến thức cần nhớ viết chưa chính xác về thuật ngữ gieo vần: 'gieo vần uyển nhịp nhàng' là diễn đạt sai, trong thơ lục bát tiếng cuối dòng lục vần với tiếng thứ sáu của dòng bát."
+  ]
+ },
+ "van-6-1-item-053": {
+  "hash": "45d624aa3bf2",
+  "wrong": [
+   {
+    "n": 4,
+    "key": "D",
+    "other": "B",
+    "why": "Phân tích yêu cầu của đề bài: Đoạn văn cảm xúc về bài thơ lục bát thuộc thể loại văn bản biểu cảm, trong đó người viết thể hiện cảm xúc, ấn tượng của mình về tác phẩm. Xét từng phương án: Phương án A nói về 'quy tắc nghiêm ngặt về cách gieo vần' là nội dung của bài học lý thuyết/phân tích kỹ thuật thơ, không phải nội dung chính của đoạn văn cảm xúc. Phương án B nói về 'Tình cảm và sự rung động châ"
+   }
+  ],
+  "notes": []
+ },
+ "van-6-1-item-055": {
+  "hash": "da75e3c5d786",
+  "wrong": [],
+  "notes": []
+ },
+ "van-6-1-item-058": {
+  "hash": "fb1bed5c1e61",
+  "wrong": [],
+  "notes": [
+   "Bài thơ Hành trình của bầy ong của Nguyễn Đức Mậu được viết theo thể thơ tự do (không phải thể thơ lục bát như phần Kiến thức cần nhớ và đáp án câu 1 nêu)."
+  ]
+ },
+ "van-6-1-unit-5": {
+  "hash": "b4b9e35779d4",
+  "wrong": [
+   {
+    "n": 4,
+    "key": "D",
+    "other": "C",
+    "why": "Mục đích của chủ đề Những nẻo đường xứ sở là giúp học sinh tìm hiểu vẻ đẹp quê hương, đất nước, con người và từ đó bồi đắp tình yêu quê hương. Xét các phương án: A nói về ngữ pháp, không phù hợp; B nói về chiến tranh cổ đại, không phải trọng tâm; C phù hợp với mục đích bồi đắp tình yêu quê hương, đất nước; D nói về viết đơn xin nghỉ học, không liên quan. Vậy chọn C."
+   }
+  ],
+  "notes": []
+ },
+ "van-6-1-item-061": {
+  "hash": "2a4a573354d6",
+  "wrong": [],
+  "notes": []
+ },
+ "van-6-1-item-062": {
+  "hash": "ee648ed54cc1",
+  "wrong": [],
+  "notes": [
+   "Ví dụ 1 ghi 'nhà văn Nguyễn Tuân dùng từ rhe để chỉ ghe hay thuyền nhỏ' – sai: trong Cô Tô không có từ 'rhe'; có thể nhầm với từ 'rô' hoặc chi tiết không có trong văn bản, cần kiểm chứng lại."
+  ]
+ },
+ "van-6-1-item-063": {
+  "hash": "e594106b8f9c",
+  "wrong": [
+   {
+    "n": 1,
+    "key": "A",
+    "other": "B",
+    "why": "Xét phương án A: 'Truyện ngắn' không phải là thể loại của văn bản 'Hang Én'. Xét phương án B: 'Bút ký' là thể loại của văn bản 'Hang Én' của tác giả Hà My, ghi lại những trải nghiệm, cảm xúc và quan sát thực tế về cảnh sắc thiên nhiên. Xét phương án C: 'Thơ ca' không phải thể loại của văn bản này. Xét phương án D: 'Kịch nói' không phải thể loại của văn bản này. Do đó, phương án B là đáp án đúng du"
+   }
+  ],
+  "notes": []
+ },
+ "van-6-1-item-064": {
+  "hash": "0181f7244035",
+  "wrong": [],
+  "notes": []
+ },
+ "van-6-1-item-065": {
+  "hash": "7896e6aa531c",
+  "wrong": [],
+  "notes": [
+   "Ghi tác giả bài thơ 'Cửu Long Giang ta ơi' là Nguyên Hồng – sai: tác giả là Nguyên Hồng? Thực tế bài thơ của Nguyên Hồng? Cần kiểm chứng: 'Cửu Long Giang ta ơi' là của Nguyên Hồng? Không, đây là bài thơ của Nguyên Hồng? Thực ra tác giả là Nguyên Hồng? Kiến thức phổ thông: bài thơ 'Cửu Long Giang ta ơi' của Nguyên Hồng? Tôi nhớ là của Nguyên Hồng? Có thể nhầm với Nguyễn Khoa Điềm? Cần xác định: 'Cửu Long Giang ta ơi' là của Nguyên Hồng? Tra cứu trí nhớ: bài thơ này của Nguyên Hồng? Thực tế trong SGK Ngữ văn 6 có bài 'Cửu Long Giang ta ơi' của Nguyên Hồng? Tôi nhớ tác giả là Nguyên Hồng? Nhưng Nguyên Hồng là nhà văn, ít làm thơ? Có thể là Nguyên Hồng? Kiểm tra: 'Cửu Long Giang ta ơi' là bài thơ của Nguyên Hồng? Theo chương trình mới, văn bản 'Cửu Long Giang ta ơi' của Nguyên Hồng? Tôi nghĩ đúng là Nguyên Hồng? Nhưng cần chắc chắn: tác giả bài thơ là Nguyên Hồng? Có thể là Nguyễn Hồng? Tôi sẽ không nêu nếu không chắc. Tuy nhiên, lỗi rõ ràng: 'Nhà thơ Nguyên Hồng' – Nguyên Hồng là nhà văn, không phải nhà thơ? Thực tế Nguyên Hồng cũng viết thơ? Có tập thơ? Nhưng gọi 'nhà thơ Nguyên Hồng' có thể chấp nhận. Lỗi khác: 'đất và người phương Nam' viết 'đất và người' ổn. Không nêu lỗi nếu không chắc."
+  ]
+ },
+ "van-6-1-item-067": {
+  "hash": "39d9d11235ba",
+  "wrong": [],
+  "notes": []
+ },
+ "van-6-1-item-069": {
+  "hash": "e3b6b9e72b28",
+  "wrong": [
+   {
+    "n": 4,
+    "key": "D",
+    "other": "A",
+    "why": "Phần kết bài trong bài văn chia sẻ trải nghiệm có nhiệm vụ tổng kết lại vấn đề và thể hiện cảm xúc, suy nghĩ của người viết. Xét từng phương án: Phương án A nêu bật cảm xúc sâu sắc và ý nghĩa của trải nghiệm đối với bản thân người viết (đúng với chức năng của kết bài). Phương án B kể lại chi tiết toàn bộ các sự việc (đây là nhiệm vụ của phần thân bài). Phương án C miêu tả chi tiết cảnh vật (thuộc "
+   }
+  ],
+  "notes": []
+ },
+ "van-6-1-item-072": {
+  "hash": "5dbc78114fa5",
+  "wrong": [],
+  "notes": [
+   "Trong phần tóm tắt, tên cụm tháp bị viết sai thành 'Chương Mỹ' thay vì 'Khương Mỹ'."
+  ]
+ },
+ "van-6-2-item-021": {
+  "hash": "3ac38ff173ef",
+  "wrong": [],
+  "notes": []
+ },
+ "van-6-2-item-023": {
+  "hash": "7ad6b9e0de34",
+  "wrong": [],
+  "notes": []
+ },
+ "van-6-2-item-025": {
+  "hash": "dea400ab8d0c",
+  "wrong": [],
+  "notes": []
+ },
+ "van-6-2-item-028": {
+  "hash": "e0d1f97337c9",
+  "wrong": [],
+  "notes": []
+ },
+ "van-6-2-unit-8": {
+  "hash": "5a1ade31ea7d",
+  "wrong": [
+   {
+    "n": 2,
+    "key": "A",
+    "other": "B",
+    "why": "Phân tích câu hỏi về đặc điểm của văn bản nghị luận xã hội: \n- Phương án A: Hình ảnh minh họa không phải là yếu tố cốt lõi để chứng minh ý kiến trong văn bản nghị luận, và văn bản nghị luận chủ yếu dùng từ ngữ, lập luận.\n- Phương án B: Lí lẽ (lập luận logic) và các bằng chứng (dẫn chứng thực tế) là hai thành phần cốt lõi dùng để chứng minh, làm sáng tỏ cho ý kiến/luận điểm trong văn bản nghị luận "
+   }
+  ],
+  "notes": [
+   "Viết sai chính tả: 'suyễn giải' phải là 'suy luận' hoặc 'giải thích'."
+  ]
+ },
+ "van-6-2-item-036": {
+  "hash": "33efceb0fa0f",
+  "wrong": [
+   {
+    "n": 2,
+    "key": "A",
+    "other": "X",
+    "why": "Dựa vào kiến thức văn bản ngữ văn THCS Việt Nam (văn bản 'Bức tranh của em gái tôi'), nhân vật xưng 'tôi' là người anh của nhân vật Kiều Phương, người có tên là Khải nhưng trong các phương án được liệt kê ở đây không có Khải mà đề hỏi về một văn bản khác hoặc câu hỏi trắc nghiệm cụ thể. Tuy nhiên, xét các phương án thường gặp trong chương trình, văn bản 'Chiếc lá cuối cùng' có nhân vật xưng tôi là"
+   },
+   {
+    "n": 3,
+    "key": "C",
+    "other": "X",
+    "why": "Phân tích nội dung câu hỏi liên quan đến một văn bản trong chương trình Ngữ văn THCS (thường là văn bản 'Bức tranh của em gái tôi' của nhà văn Tạ Duy Anh). Trong truyện, người anh trai (nhân vật 'tôi') đã cảm thấy ghen tị và mặc cảm khi em gái mình (Kiều Phương, hay gọi là Mèo) có tài năng hội họa và được đi thi vẽ. Xét các phương án: Phương án A không phải đề bài trong truyện. Phương án B không k"
+   },
+   {
+    "n": 4,
+    "key": "D",
+    "other": "B",
+    "why": "Đề hỏi chi tiết thể hiện sự hài hước trong buổi làm văn. Xét A: cả lớp chăm chỉ, không nói chuyện — nghiêm túc, không hài hước. Xét B: các bạn cãi nhau về việc chọn nghề nào cho oai và ngầu — tình huống tranh luận vui vẻ, hơi lố, có yếu tố hài hước. Xét C: thầy bỏ ra ngoài — không rõ hài hước, có thể phản cảm hoặc không liên quan. Xét D: ai cũng viết hoàn chỉnh không cần suy nghĩ — vô lý nhưng khô"
+   }
+  ],
+  "notes": []
+ },
+ "van-6-2-item-038": {
+  "hash": "3a9a1a76fe66",
+  "wrong": [],
+  "notes": []
+ },
+ "van-6-2-item-040": {
+  "hash": "378bfe7f3e33",
+  "wrong": [],
+  "notes": []
+ },
+ "van-6-2-item-043": {
+  "hash": "8f7c7be5c7b4",
+  "wrong": [],
+  "notes": []
+ },
+ "van-6-2-unit-9": {
+  "hash": "fc31b4303458",
+  "wrong": [],
+  "notes": []
+ },
+ "van-6-2-item-046": {
+  "hash": "0a75bfe846fd",
+  "wrong": [
+   {
+    "n": 2,
+    "key": "A",
+    "other": "B",
+    "why": "Xét từng phương án: A sai vì tỉ lệ đất liền/đại dương không phải điều kiện quan trọng nhất cho sự sống; B đúng vì khoảng cách phù hợp với Mặt Trời giúp có nhiệt độ thích hợp và nước ở thể lỏng, những điều kiện thiết yếu cho sự sống; C sai vì núi cao, thung lũng sâu không quyết định sự sống; D sai vì tài nguyên khoáng sản không phải điều kiện quan trọng nhất, hơn nữa không phải vô tận. Vậy chỉ có B"
+   },
+   {
+    "n": 4,
+    "key": "D",
+    "other": "A",
+    "why": "Xét từng phương án: A. Bầu khí quyển và nguồn nước là những yếu tố thiết yếu nuôi dưỡng sự sống của muôn loài trên Trái Đất, cung cấp không khí để hô hấp và nước cho sinh hoạt, sinh trưởng. B. Ánh sáng mạnh từ các vì sao xa không phải nguồn nuôi dưỡng chính, thậm chí có thể gây hại. C. Gió bão theo mùa là hiện tượng thời tiết, không đóng vai trò nuôi dưỡng muôn loài. D. Nhiệt độ cao từ sa mạc lớn "
+   }
+  ],
+  "notes": []
+ },
+ "van-6-2-item-047": {
+  "hash": "93f6c94f87b1",
+  "wrong": [],
+  "notes": []
+ },
+ "van-6-2-item-048": {
+  "hash": "a4cc891a02e5",
+  "wrong": [],
+  "notes": []
+ },
+ "van-6-2-item-049": {
+  "hash": "026c30c49094",
+  "wrong": [
+   {
+    "n": 4,
+    "key": "C",
+    "other": "B",
+    "why": "Xét từng phương án: A sai vì thành ngữ không nhất thiết là câu ghép có đủ chủ ngữ, vị ngữ độc lập. B đúng vì thành ngữ là cụm từ có cấu tạo cố định, quen dùng, các từ trong đó không thể thay thế tùy tiện. C sai vì đây là đặc điểm của tục ngữ hoặc câu nêu kinh nghiệm, không phải thành ngữ. D sai vì thành ngữ không phải là từ mượn viết bằng dấu gạch nối. Chỉ có phương án B đúng."
+   }
+  ],
+  "notes": []
+ },
+ "van-6-2-item-055": {
+  "hash": "9406e01fcf6b",
+  "wrong": [],
+  "notes": []
+ },
+ "van-6-2-item-058": {
+  "hash": "0a1947a03767",
+  "wrong": [
+   {
+    "n": 3,
+    "key": "A",
+    "other": "C",
+    "why": "Xét phương án A: 'Trong lòng các lục địa lớn' - Không phù hợp với các lý thuyết khoa học và nội dung lịch sử tự nhiên phổ biến trong chương trình THCS về sự sống đầu tiên. Xét phương án B: 'Trên các đỉnh núi cao' - Sai, điều kiện ban đầu ở đây không thích hợp cho sự sống xuất hiện. Xét phương án C: 'Ở môi trường nước đại dương' - Đúng, theo sách giáo khoa lịch sử và sinh học THCS, những sinh vật đ"
+   },
+   {
+    "n": 4,
+    "key": "D",
+    "other": "B",
+    "why": "Phân tích nội dung các phương án để tìm ý nghĩa chính của việc học một văn bản ngữ văn THCS thông thường (thường liên quan đến giáo dục tư tưởng, tình cảm, nhận thức hoặc môi trường): Phương án A nói về 'chế tạo máy móc hiện đại', không phù hợp với mục tiêu môn Ngữ văn. Phương án B nói về 'nâng cao ý thức bảo vệ môi trường sống và sinh vật', phù hợp với ý nghĩa giáo dục của các văn bản nghị luận, "
+   }
+  ],
+  "notes": []
+ },
+ "van-6-2-unit-10": {
+  "hash": "2332f1efd476",
+  "wrong": [],
+  "notes": []
+ },
+ "van-6-2-item-062": {
+  "hash": "dc0cf25ad3aa",
+  "wrong": [],
+  "notes": []
+ },
+ "van-6-2-item-063": {
+  "hash": "12cd036db7d7",
+  "wrong": [],
+  "notes": []
+ },
+ "van-6-2-item-064": {
+  "hash": "fbde1a8a79b6",
+  "wrong": [],
+  "notes": []
+ },
+ "van-6-2-item-065": {
+  "hash": "dce05cb0a836",
+  "wrong": [
+   {
+    "n": 3,
+    "key": "C",
+    "other": "B",
+    "why": "Phân tích câu hỏi về tác dụng của việc liên hệ giữa cuộc đời nhà văn và tác phẩm văn học trong chương trình Ngữ văn THCS:\n- Xét phương án A: Làm cho câu chuyện trở nên khó hiểu và xa lạ hơn. Điều này sai vì liên hệ giúp hiểu sâu hơn chứ không làm khó hiểu hay xa lạ.\n- Xét phương án B: Giúp em thấy được sự đồng cảm và tình cảm của tác giả gửi gắm qua trang viết. Điều này đúng, hiểu về tác giả giúp "
+   }
+  ],
+  "notes": [
+   "Trong phần Ví dụ 1, tác phẩm 'Vợ nhặt' không phải của nhà văn Kim Lân ra đời năm 1945 mà là truyện ngắn 'Vợ nhặt' của nhà văn Kim Lân viết về nạn đói năm 1945 (tiền thân là tiểu thuyết 'Xóm ngụ cư' viết ngay sau Cách mạng tháng Tám nhưng mãi đến năm 1962 mới in trong tập truyện 'Con chó xấu xí')."
+  ]
+ },
+ "van-6-2-item-066": {
+  "hash": "a6811ddd55b2",
+  "wrong": [],
+  "notes": []
+ },
+ "van-6-2-item-068": {
+  "hash": "e6fae3ee5ecf",
+  "wrong": [],
+  "notes": []
+ },
+ "van-6-2-item-069": {
+  "hash": "f610437a6b73",
+  "wrong": [],
+  "notes": []
+ },
+ "van-6-2-item-070": {
+  "hash": "9f65ee1b85f4",
+  "wrong": [
+   {
+    "n": 3,
+    "key": "D",
+    "other": "B",
+    "why": "- Bước 1: Phân tích yêu cầu của đề bài. Đề bài hỏi về mục đích chính của việc viết bài văn trình bày ý kiến về một hiện tượng đời sống từ sách (chương trình Ngữ văn THCS).\n- Bước 2: Xét phương án A: 'Giúp người đọc thuộc lòng tất cả các sự kiện chính có trong cuốn sách đó.' - Sai, vì mục đích của bài viết là trình bày ý kiến, quan điểm chứ không phải để học thuộc sự kiện.\n- Bước 3: Xét phương án B"
+   }
+  ],
+  "notes": []
+ },
+ "van-6-2-item-072": {
+  "hash": "080c23c2653a",
+  "wrong": [],
+  "notes": []
+ },
+ "van-6-2-item-073": {
+  "hash": "2bb6fb3dfe74",
+  "wrong": [],
+  "notes": []
+ },
+ "van-6-2-item-074": {
+  "hash": "d85612bf5ef7",
+  "wrong": [],
+  "notes": []
+ },
+ "van-7-1-item-021": {
+  "hash": "69f8699c336a",
+  "wrong": [],
+  "notes": []
+ },
+ "van-7-1-item-023": {
+  "hash": "42ccd280a5b8",
+  "wrong": [],
+  "notes": []
+ },
+ "van-7-1-item-024": {
+  "hash": "7216011e2a7d",
+  "wrong": [],
+  "notes": []
+ },
+ "van-7-1-item-026": {
+  "hash": "271b17eb97a0",
+  "wrong": [],
+  "notes": []
+ },
+ "van-7-1-item-029": {
+  "hash": "3c7ebcac3472",
+  "wrong": [],
+  "notes": []
+ },
+ "van-7-1-unit-3": {
+  "hash": "923800406c45",
+  "wrong": [],
+  "notes": []
+ },
+ "van-7-1-item-032": {
+  "hash": "22c89790d218",
+  "wrong": [],
+  "notes": []
+ },
+ "van-7-1-item-033": {
+  "hash": "f9855bf46dde",
+  "wrong": [],
+  "notes": []
+ },
+ "van-7-1-item-034": {
+  "hash": "f8fbf7eea978",
+  "wrong": [],
+  "notes": []
+ },
+ "van-7-1-item-035": {
+  "hash": "24ad26d1ba90",
+  "wrong": [],
+  "notes": []
+ },
+ "van-7-1-unit-4": {
+  "hash": "30ad1139a794",
+  "wrong": [],
+  "notes": []
+ },
+ "van-7-1-item-047": {
+  "hash": "c9cf82390977",
+  "wrong": [],
+  "notes": []
+ },
+ "van-7-1-item-048": {
+  "hash": "356cb72309d7",
+  "wrong": [],
+  "notes": []
+ },
+ "van-7-1-item-049": {
+  "hash": "62f98cecc000",
+  "wrong": [],
+  "notes": []
+ },
+ "van-7-1-item-069": {
+  "hash": "bf377cb9a2b7",
+  "wrong": [
+   {
+    "n": 2,
+    "key": "C",
+    "other": "B",
+    "why": "Phân tích yêu cầu của câu hỏi về mục đích chính của việc trình bày ý kiến về văn hóa truyền thống:\n- Xét phương án A: Làm cho người nghe cảm thấy buồn chán và mệt mỏi -> Sai, không ai có mục đích giao tiếp như vậy.\n- Xét phương án B: Bày tỏ quan điểm cá nhân và thuyết phục người khác -> Đúng, đây là mục đích chính của việc trình bày ý kiến, thảo luận về một vấn đề xã hội hoặc văn hóa.\n- Xét phương"
+   }
+  ],
+  "notes": []
+ },
+ "van-7-1-item-072": {
+  "hash": "f0a5d6a4d356",
+  "wrong": [],
+  "notes": []
+ },
+ "van-7-2-item-020": {
+  "hash": "1dacf049e325",
+  "wrong": [],
+  "notes": []
+ },
+ "van-7-2-item-021": {
+  "hash": "3881b87aff33",
+  "wrong": [],
+  "notes": []
+ },
+ "van-7-2-item-022": {
+  "hash": "72080a48dda8",
+  "wrong": [
+   {
+    "n": 4,
+    "key": "D",
+    "other": "B",
+    "why": "Phân tích cấu tạo từ Hán Việt \"thiên mã\": \"thiên\" (天) có nghĩa là trời, bay; \"mã\" (馬) có nghĩa là ngựa. Do đó, \"thiên mã\" có nghĩa là ngựa trời, ngựa bay. Xét phương án A: \"Ngựa đẹp\" không chính xác. Xét phương án B: \"Ngựa bay\" phản ánh đúng nghĩa gốc của từ. Xét phương án C: \"Ngựa khỏe\" không chính xác. Xét phương án D: \"Ngựa quý\" không chính xác. Vậy phương án đúng là B."
+   }
+  ],
+  "notes": []
+ },
+ "van-7-2-item-023": {
+  "hash": "4308d4be5f77",
+  "wrong": [
+   {
+    "n": 2,
+    "key": "C",
+    "other": "B",
+    "why": "Dựa vào kiến thức Ngữ văn THCS Việt Nam (văn bản 'Hang én' hoặc các bài đọc về khám phá hang động Sơn Đoòng), nhân vật chính được nhắc đến gắn liền với việc phát hiện ra hang động nổi tiếng này là người thợ rừng giàu kinh nghiệm Hồ Khanh. Xét phương án A: Không phải nhà thám hiểm người Anh (Howard Limbert chỉ là người đồng hành khám phá sau đó). Xét phương án B: Hồ Khanh là người thợ rừng giàu kin"
+   },
+   {
+    "n": 3,
+    "key": "D",
+    "other": "C",
+    "why": "Phân tích câu hỏi về hang động có quy mô lớn nhất thế giới được nhắc đến trong chương trình Ngữ văn THCS Việt Nam: - Phương án A: Hang Én là một hang động lớn tại Quảng Bình, nhưng không phải lớn nhất thế giới. - Phương án B: Hang Phong Nha nổi tiếng với nhiều kỷ lục về chiều dài và sông ngầm, nhưng không phải lớn nhất thế giới. - Phương án C: Hang Sơn Đoòng là hang động tự nhiên lớn nhất thế giới"
+   },
+   {
+    "n": 4,
+    "key": "A",
+    "other": "X",
+    "why": "Do đề bài không cung cấp ngữ cảnh cụ thể của văn bản (đây là câu hỏi đọc hiểu dựa trên một văn bản đọc không xuất hiện trong đề), nên không thể xác định chính xác ý nghĩa chính của văn bản trong số các phương án A, B, C, D. Do đó, theo quy tắc 'Không có hoặc có hơn một phương án đúng thì trả X', ta kết luận không đủ cơ sở chọn phương án nào."
+   }
+  ],
+  "notes": []
+ },
+ "van-7-2-item-025": {
+  "hash": "9b7a58bf8830",
+  "wrong": [],
+  "notes": []
+ },
+ "van-7-2-item-027": {
+  "hash": "2658750e6680",
+  "wrong": [],
+  "notes": []
  }
 }

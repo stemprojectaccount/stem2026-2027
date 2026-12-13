@@ -149,3 +149,119 @@
 11:53:33 đã viết 215 bài, mới nhất van-7-1-item-051
 11:53:40 đã viết 220 bài, mới nhất van-7-1-unit-5
 11:53:50 đã viết 225 bài, mới nhất van-7-1-item-065
+11:53:58 đã viết 230 bài, mới nhất van-7-2-item-019
+[AI] [Auto-Failover] Gemini (khoá 2) (API_KEY_3) lỗi 429 → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] OmniRoute (máy này) (API_KEY_2) lỗi mạng → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] Gemini (khoá 2) (API_KEY_3) lỗi 429 → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] motapis (API_KEY_1) lỗi 429 → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] OmniRoute (máy này) (API_KEY_2) lỗi mạng → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] Gemini (khoá 2) (API_KEY_3) lỗi 429 → chuyển sang khoá tiếp theo
+[AI] mọi khoá đều lỗi ({"error":{"code":429,"message":"You exceeded your current quota, please check yo), thử FreeLLMAPI (dự phòng)
+11:54:05 lỗi van-7-2-item-030 {"error":{"code":429,"message":"You exceeded your current quota, please check your plan and billing details. F
+11:54:16 đã viết 235 bài, mới nhất van-7-2-item-027
+[AI] [Auto-Failover] motapis (API_KEY_1) lỗi 429 → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] OmniRoute (máy này) (API_KEY_2) lỗi mạng → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] Gemini (khoá 2) (API_KEY_3) lỗi 429 → chuyển sang khoá tiếp theo
+[AI] mọi khoá đều lỗi ({"error":{"code":429,"message":"You exceeded your current quota, please check yo), thử FreeLLMAPI (dự phòng)
+11:54:18 lỗi van-7-2-item-030 {"error":{"code":429,"message":"You exceeded your current quota, please check your plan and billing details. F
+[AI] [Auto-Failover] OmniRoute (máy này) (API_KEY_2) lỗi mạng → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] Gemini (khoá 2) (API_KEY_3) lỗi 429 → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] motapis (API_KEY_1) lỗi 429 → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] OmniRoute (máy này) (API_KEY_2) lỗi mạng → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] motapis (API_KEY_1) lỗi 429 → chuyển sang khoá tiếp theo
+11:54:45 đã viết 240 bài, mới nhất van-7-2-item-036
+11:54:59 đã viết 245 bài, mới nhất van-7-2-item-042
+11:55:08 đã viết 250 bài, mới nhất van-7-2-item-050
+[AI] [Auto-Failover] Gemini (khoá 2) (API_KEY_3) lỗi 429 → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] Gemini (khoá 2) (API_KEY_3) lỗi 429 → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] motapis (API_KEY_1) lỗi 429 → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] OmniRoute (máy này) (API_KEY_2) lỗi mạng → chuyển sang khoá tiếp theo
+[AI] mọi khoá đều lỗi (fetch failed), thử FreeLLMAPI (dự phòng)
+11:55:15 lỗi van-7-2-unit-10 fetch failed
+[AI] [Auto-Failover] Gemini (khoá 2) (API_KEY_3) lỗi 429 → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] OmniRoute (máy này) (API_KEY_2) lỗi mạng → chuyển sang khoá tiếp theo
+11:55:21 đã viết 255 bài, mới nhất van-7-2-item-056
+[AI] [Auto-Failover] motapis (API_KEY_1) lỗi 429 → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] Gemini (khoá 2) (API_KEY_3) lỗi 429 → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] OmniRoute (máy này) (API_KEY_2) lỗi mạng → chuyển sang khoá tiếp theo
+[AI] mọi khoá đều lỗi (fetch failed), thử FreeLLMAPI (dự phòng)
+11:55:23 lỗi van-7-2-item-063 fetch failed
+11:56:00 đã viết 260 bài, mới nhất van-7-2-item-068
+[AI] [Auto-Failover] motapis (API_KEY_1) lỗi 504 → chuyển sang khoá tiếp theo
+11:56:36 đã viết 265 bài, mới nhất van-8-1-item-023
+[AI] [Auto-Failover] motapis (API_KEY_1) lỗi 504 → chuyển sang khoá tiếp theo
+11:56:55 đã viết 270 bài, mới nhất van-8-1-item-031
+[AI] [Auto-Failover] Gemini (khoá 2) (API_KEY_3) lỗi 429 → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] OmniRoute (máy này) (API_KEY_2) lỗi mạng → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] motapis (API_KEY_1) lỗi 429 → chuyển sang khoá tiếp theo
+[AI] mọi khoá đều lỗi (motapis: HTTP 429 Free tier allows up to 2 requests at the same time. Wait for y), thử FreeLLMAPI (dự phòng)
+11:56:57 lỗi van-8-1-item-033 motapis: HTTP 429 Free tier allows up to 2 requests at the same time. Wait for your earlier request to finish,
+[AI] [Auto-Failover] Gemini (khoá 2) (API_KEY_3) lỗi 429 → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] OmniRoute (máy này) (API_KEY_2) lỗi mạng → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] motapis (API_KEY_1) lỗi 504 → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] OmniRoute (máy này) (API_KEY_2) lỗi mạng → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] Gemini (khoá 2) (API_KEY_3) lỗi mạng → chuyển sang khoá tiếp theo
+[AI] mọi khoá đều lỗi (fetch failed), thử FreeLLMAPI (dự phòng)
+11:57:11 lỗi van-8-1-item-020 fetch failed
+11:57:26 đã viết 275 bài, mới nhất van-8-1-item-035
+[AI] [Auto-Failover] motapis (API_KEY_1) lỗi 429 → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] OmniRoute (máy này) (API_KEY_2) lỗi mạng → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] OmniRoute (máy này) (API_KEY_2) lỗi mạng → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] Gemini (khoá 2) (API_KEY_3) lỗi 429 → chuyển sang khoá tiếp theo
+[AI] mọi khoá đều lỗi ({"error":{"code":429,"message":"You exceeded your current quota, please check yo), thử FreeLLMAPI (dự phòng)
+11:57:28 lỗi van-8-1-item-039 {"error":{"code":429,"message":"You exceeded your current quota, please check your plan and billing details. F
+[AI] [Auto-Failover] Gemini (khoá 2) (API_KEY_3) lỗi 429 → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] motapis (API_KEY_1) lỗi 429 → chuyển sang khoá tiếp theo
+[AI] mọi khoá đều lỗi (motapis: HTTP 429 Free tier allows up to 2 requests at the same time. Wait for y), thử FreeLLMAPI (dự phòng)
+11:57:29 lỗi van-8-1-item-042 motapis: HTTP 429 Free tier allows up to 2 requests at the same time. Wait for your earlier request to finish,
+[AI] [Auto-Failover] OmniRoute (máy này) (API_KEY_2) lỗi mạng → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] OmniRoute (máy này) (API_KEY_2) lỗi mạng → chuyển sang khoá tiếp theo
+11:57:55 đã viết 280 bài, mới nhất van-8-1-item-046
+[AI] [Auto-Failover] Gemini (khoá 2) (API_KEY_3) lỗi 429 → chuyển sang khoá tiếp theo
+11:58:05 đã viết 285 bài, mới nhất van-8-1-item-052
+[AI] [Auto-Failover] Gemini (khoá 2) (API_KEY_3) lỗi 429 → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] Gemini (khoá 2) (API_KEY_3) lỗi 429 → chuyển sang khoá tiếp theo
+11:58:18 đã viết 290 bài, mới nhất van-8-1-item-062
+[AI] [Auto-Failover] Gemini (khoá 2) (API_KEY_3) lỗi 429 → chuyển sang khoá tiếp theo
+11:58:52 đã viết 295 bài, mới nhất van-8-2-item-014
+[AI] [Auto-Failover] motapis (API_KEY_1) lỗi 504 → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] OmniRoute (máy này) (API_KEY_2) lỗi mạng → chuyển sang khoá tiếp theo
+[AI] mọi khoá đều lỗi (fetch failed), thử FreeLLMAPI (dự phòng)
+11:59:05 lỗi van-8-1-item-064 fetch failed
+[AI] [Auto-Failover] motapis (API_KEY_1) lỗi 504 → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] OmniRoute (máy này) (API_KEY_2) lỗi mạng → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] Gemini (khoá 2) (API_KEY_3) lỗi 503 → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] motapis (API_KEY_1) lỗi 429 → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] OmniRoute (máy này) (API_KEY_2) lỗi mạng → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] Gemini (khoá 2) (API_KEY_3) lỗi 503 → chuyển sang khoá tiếp theo
+[AI] mọi khoá đều lỗi ({"error":{"code":503,"message":"This model is currently experiencing high demand), thử FreeLLMAPI (dự phòng)
+11:59:31 lỗi van-8-2-item-018 {"error":{"code":503,"message":"This model is currently experiencing high demand. Spikes in demand are usually
+[AI] [Auto-Failover] motapis (API_KEY_1) lỗi 504 → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] OmniRoute (máy này) (API_KEY_2) lỗi mạng → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] Gemini (khoá 2) (API_KEY_3) lỗi 503 → chuyển sang khoá tiếp theo
+11:59:48 đã viết 300 bài, mới nhất van-8-2-item-018
+[AI] [Auto-Failover] Gemini (khoá 2) (API_KEY_3) lỗi 503 → chuyển sang khoá tiếp theo
+12:00:37 đã viết 305 bài, mới nhất van-8-2-item-024
+12:01:12 đã viết 310 bài, mới nhất van-8-2-item-035
+[AI] [Auto-Failover] motapis (API_KEY_1) lỗi 504 → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] OmniRoute (máy này) (API_KEY_2) lỗi mạng → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] Gemini (khoá 2) (API_KEY_3) lỗi mạng → chuyển sang khoá tiếp theo
+[AI] mọi khoá đều lỗi (fetch failed), thử FreeLLMAPI (dự phòng)
+12:01:29 lỗi van-8-2-item-029 fetch failed
+[AI] [Auto-Failover] motapis (API_KEY_1) lỗi 504 → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] OmniRoute (máy này) (API_KEY_2) lỗi mạng → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] Gemini (khoá 2) (API_KEY_3) lỗi 503 → chuyển sang khoá tiếp theo
+[AI] mọi khoá đều lỗi ({"error":{"code":503,"message":"This model is currently experiencing high demand), thử FreeLLMAPI (dự phòng)
+12:01:58 lỗi van-8-2-item-036 {"error":{"code":503,"message":"This model is currently experiencing high demand. Spikes in demand are usually
+[AI] [Auto-Failover] motapis (API_KEY_1) lỗi 504 → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] OmniRoute (máy này) (API_KEY_2) lỗi mạng → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] Gemini (khoá 2) (API_KEY_3) lỗi 503 → chuyển sang khoá tiếp theo
+[AI] mọi khoá đều lỗi ({"error":{"code":503,"message":"This model is currently experiencing high demand), thử FreeLLMAPI (dự phòng)
+12:02:00 lỗi van-8-2-item-037 {"error":{"code":503,"message":"This model is currently experiencing high demand. Spikes in demand are usually
+[AI] [Auto-Failover] motapis (API_KEY_1) lỗi 429 → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] OmniRoute (máy này) (API_KEY_2) lỗi mạng → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] Gemini (khoá 2) (API_KEY_3) lỗi mạng → chuyển sang khoá tiếp theo
+[AI] mọi khoá đều lỗi (fetch failed), thử FreeLLMAPI (dự phòng)
+12:02:27 lỗi van-8-2-item-037 fetch failed
+[AI] [Auto-Failover] motapis (API_KEY_1) lỗi 504 → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] OmniRoute (máy này) (API_KEY_2) lỗi mạng → chuyển sang khoá tiếp theo

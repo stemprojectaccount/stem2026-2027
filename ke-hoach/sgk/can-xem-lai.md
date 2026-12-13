@@ -2,7 +2,7 @@
 
 Đây là chỗ hai AI **không thống nhất**, chưa chắc bài sai. Người soạn giải lại, sai thì sửa file .md, đúng thì để nguyên. Thầy cô bộ môn là người quyết định cuối.
 
-Đã kiểm tra 612 bài, 29 bài có chỗ cần xem.
+Đã kiểm tra 689 bài, 50 bài có chỗ cần xem.
 
 ## toan-6-1-lesson-6 – Toán 6 – Bài 6 Luỹ thừa với số mũ tự nhiên
 - Nội dung: Ví dụ 2 sai: ban đầu có 3 viên, sau mỗi lượt gấp 3 lần. Sau lượt 1: 3·3=9; sau lượt 2: 9·3=27; sau lượt 3: 27·3=81 = 3^4. Bài giảng ghi 'Sau lượt 1 có 3·3=9 viên. Bước 2: Sau lượt 2 có 27 viên. Bước 3: Sau lượt 3 có 3^4=81 viên' — số liệu đúng nhưng lập luận 'Sau lượt 3 có 3^4' là sai vì ban đầu đã có 3 viên (3^1), sau 3 lượt là 3^4 đúng; tuy nhiên câu 'Sau lượt 1 có 3·3=9' đúng. Không có lỗi số liệu rõ ràng. Tuy nhiên, câu 'Sau lượt 3 có 3^4=81' là đúng. Vậy không có lỗi.
@@ -141,3 +141,97 @@ Bước 2: Xét từng phương án:
 
 ## van-6-1-item-049 – Ngữ văn 6 –  Cây tre Việt Nam (Thép Mới)
 - Câu 4: đáp án đang là **D**, AI thứ hai chọn **A**. Xét phương án A: Văn bản 'Cây tre Việt Nam' (Thép Mới) sử dụng rất nhiều biện pháp nhân hóa (tre như người, gắn bó với con người) và so sánh giàu cảm xúc, hình ảnh thơ mộng. Đây là biện pháp nghệ thuật nổi bật nhất. Xét phương án B: Phóng đại sự vật quá mức không phải là đặc điểm nghệ thuật chủ đạo của văn bản trữ tình này. Xét phương án C: Văn bản không dùng số liệu khoa học khô khan mà giàu tính
+
+## sudia-9-2-dia-li-lesson-18 – Lịch sử và Địa lí 9 – Bài 18 Thực hành: Phân tích ý nghĩa của việc tăng cường kết nối liên vùng đối với sự phát triển của vùng Đông Nam Bộ
+- Câu 2: đáp án đang là **A**, AI thứ hai chọn **B**. Xét phương án A: Đường sắt tốc độ cao xuyên quốc gia hiện chưa được xây dựng hoàn chỉnh để đóng vai trò kết nối chính giữa hai vùng này. Xét phương án B: Các tuyến đường bộ cao tốc (như TP.HCM - Trung Lương, Trung Lương - Mỹ Thuận) và các tuyến đường vành đai đang đóng vai trò huyết mạch, quan trọng nhất trong việc vận chuyển hành khách và hàng hóa giữa Đông Nam Bộ và Đồng bằng sông Cửu Long. Xét 
+- Câu 4: đáp án đang là **D**, AI thứ hai chọn **A**. Phân tích từng phương án:
+- Phương án A: Phát triển hạ tầng giao thông đồng bộ kết nối các cảng biển với vùng kinh tế trọng điểm phía Nam giúp rút ngắn thời gian, giảm chi phí logistics và thúc đẩy hoạt động xuất nhập khẩu hàng hóa. Đây là ý nghĩa chính xác và phù hợp với thực tế phát triển kinh tế.
+- Phương án B: Hạ tầng giao thông đường bộ và cảng biển không thể "thay thế hoàn toàn" vai trò của 
+
+## van-6-1-unit-4 – Ngữ văn 6 – Bài 4 Quê hương yêu dấu
+- Câu 2: đáp án đang là **A**, AI thứ hai chọn **B**. Phân tích khái niệm thể thơ lục bát trong văn học Việt Nam: Thể thơ lục bát là thể thơ truyền thống gồm các cặp câu, trong đó câu đầu tiên có 6 tiếng (câu lục) và câu tiếp theo có 8 tiếng (câu bát).
+- Xét phương án A: 'Một câu năm tiếng và một câu bảy tiếng' không đúng với quy định của thơ lục bát.
+- Xét phương án B: 'Một câu sáu tiếng và một câu tám tiếng' hoàn toàn đúng với định nghĩa cặp câu lụ
+- Câu 4: đáp án đang là **D**, AI thứ hai chọn **C**. Bước 1: Đọc kỹ câu hỏi về nội dung chính của phần 'Tri thức ngữ văn' trong bài 'Quê hương yêu dấu' (chương trình Ngữ văn THCS).
+Bước 2: Xét phương án A (Cách viết văn nghị luận xã hội dài) - Không phù hợp với nội dung bài thơ.
+Bước 3: Xét phương án B (Giải bài tập toán học) - Không phù hợp với môn Ngữ văn.
+Bước 4: Xét phương án C (Nhận biết thể thơ lục bát và chủ đề quê hương) - Phù hợp với nội du
+
+## van-6-1-item-046 – Ngữ văn 6 –  Chùm ca dao về quê hương đất nước
+- Câu 2: đáp án đang là **A**, AI thứ hai chọn **B**. Phân tích câu hỏi về ý nghĩa của cụm từ 'non xanh nước biếc' trong bài ca dao về xứ Nghệ. Xét các phương án: Phương án A ('Vẻ đẹp hoang sơ và nguy hiểm') sai vì từ 'non xanh nước biếc' mang sắc thái tươi đẹp, thơ mộng chứ không nguy hiểm. Phương án B ('Cảnh sắc tươi đẹp như bức tranh') đúng vì đây là từ ngữ chỉ thiên nhiên hài hòa, tươi đẹp, nên thơ. Phương án C ('Sự tàn phá nặng nề của chiến tran
+- Câu 3: đáp án đang là **C**, AI thứ hai chọn **A**. Xét các phương án cho dòng thơ sáu tiếng trong cặp câu lục bát (thể thơ lục bát gồm một dòng sáu tiếng và một dòng tám tiếng): Phương án A 'Dòng lục': 'Lục' có nghĩa là sáu, chỉ dòng sáu tiếng. Phương án B 'Dòng bát': 'Bát' có nghĩa là tám, chỉ dòng tám tiếng. Phương án C 'Dòng tư': 'Tư' có nghĩa là bốn, không phù hợp. Phương án D 'Dòng ngũ': 'Ngũ' có nghĩa là năm, không phù hợp. Do đó, phương án 
+- Câu 4: đáp án đang là **D**, AI thứ hai chọn **C**. Phân tích nội dung chùm ca dao về quê hương đất nước trong chương trình Ngữ văn THCS:
+- Phương án A: Phê phán những thói hư tật xấu trong xã hội cũ thuộc về chùm ca dao châm biếm, không phải chủ đề ca dao quê hương đất nước. (Loại)
+- Phương án B: Kể lại những trận chiến hào hùng chống giặc ngoại xâm là nội dung của văn học sử thi hoặc thơ ca kháng chiến, không phải chủ đề chính của ca dao trữ tình
+- Nội dung: Phần kiến thức cần nhớ viết chưa chính xác về thuật ngữ gieo vần: 'gieo vần uyển nhịp nhàng' là diễn đạt sai, trong thơ lục bát tiếng cuối dòng lục vần với tiếng thứ sáu của dòng bát.
+
+## van-6-1-item-053 – Ngữ văn 6 –  Viết đoạn văn thể hiện cảm xúc về một bài thơ lục bát
+- Câu 4: đáp án đang là **D**, AI thứ hai chọn **B**. Phân tích yêu cầu của đề bài: Đoạn văn cảm xúc về bài thơ lục bát thuộc thể loại văn bản biểu cảm, trong đó người viết thể hiện cảm xúc, ấn tượng của mình về tác phẩm. Xét từng phương án: Phương án A nói về 'quy tắc nghiêm ngặt về cách gieo vần' là nội dung của bài học lý thuyết/phân tích kỹ thuật thơ, không phải nội dung chính của đoạn văn cảm xúc. Phương án B nói về 'Tình cảm và sự rung động châ
+
+## van-6-1-item-058 – Ngữ văn 6 –  Hành trình của bầy ong (Nguyễn Đức Mậu)
+- Nội dung: Bài thơ Hành trình của bầy ong của Nguyễn Đức Mậu được viết theo thể thơ tự do (không phải thể thơ lục bát như phần Kiến thức cần nhớ và đáp án câu 1 nêu).
+
+## van-6-1-unit-5 – Ngữ văn 6 – Bài 5 Những nẻo đường xứ sở
+- Câu 4: đáp án đang là **D**, AI thứ hai chọn **C**. Mục đích của chủ đề Những nẻo đường xứ sở là giúp học sinh tìm hiểu vẻ đẹp quê hương, đất nước, con người và từ đó bồi đắp tình yêu quê hương. Xét các phương án: A nói về ngữ pháp, không phù hợp; B nói về chiến tranh cổ đại, không phải trọng tâm; C phù hợp với mục đích bồi đắp tình yêu quê hương, đất nước; D nói về viết đơn xin nghỉ học, không liên quan. Vậy chọn C.
+
+## van-6-1-item-062 – Ngữ văn 6 –  Thực hành tiếng Việt
+- Nội dung: Ví dụ 1 ghi 'nhà văn Nguyễn Tuân dùng từ rhe để chỉ ghe hay thuyền nhỏ' – sai: trong Cô Tô không có từ 'rhe'; có thể nhầm với từ 'rô' hoặc chi tiết không có trong văn bản, cần kiểm chứng lại.
+
+## van-6-1-item-063 – Ngữ văn 6 –  Hang Én (Hà My)
+- Câu 1: đáp án đang là **A**, AI thứ hai chọn **B**. Xét phương án A: 'Truyện ngắn' không phải là thể loại của văn bản 'Hang Én'. Xét phương án B: 'Bút ký' là thể loại của văn bản 'Hang Én' của tác giả Hà My, ghi lại những trải nghiệm, cảm xúc và quan sát thực tế về cảnh sắc thiên nhiên. Xét phương án C: 'Thơ ca' không phải thể loại của văn bản này. Xét phương án D: 'Kịch nói' không phải thể loại của văn bản này. Do đó, phương án B là đáp án đúng du
+
+## van-6-1-item-065 – Ngữ văn 6 –  Cửu Long Giang ta ơi (trích, Nguyên Hồng)
+- Nội dung: Ghi tác giả bài thơ 'Cửu Long Giang ta ơi' là Nguyên Hồng – sai: tác giả là Nguyên Hồng? Thực tế bài thơ của Nguyên Hồng? Cần kiểm chứng: 'Cửu Long Giang ta ơi' là của Nguyên Hồng? Không, đây là bài thơ của Nguyên Hồng? Thực ra tác giả là Nguyên Hồng? Kiến thức phổ thông: bài thơ 'Cửu Long Giang ta ơi' của Nguyên Hồng? Tôi nhớ là của Nguyên Hồng? Có thể nhầm với Nguyễn Khoa Điềm? Cần xác định: 'Cửu Long Giang ta ơi' là của Nguyên Hồng? Tra cứu trí nhớ: bài thơ này của Nguyên Hồng? Thực tế trong SGK Ngữ văn 6 có bài 'Cửu Long Giang ta ơi' của Nguyên Hồng? Tôi nhớ tác giả là Nguyên Hồng? Nhưng Nguyên Hồng là nhà văn, ít làm thơ? Có thể là Nguyên Hồng? Kiểm tra: 'Cửu Long Giang ta ơi' là bài thơ của Nguyên Hồng? Theo chương trình mới, văn bản 'Cửu Long Giang ta ơi' của Nguyên Hồng? Tôi nghĩ đúng là Nguyên Hồng? Nhưng cần chắc chắn: tác giả bài thơ là Nguyên Hồng? Có thể là Nguyễn Hồng? Tôi sẽ không nêu nếu không chắc. Tuy nhiên, lỗi rõ ràng: 'Nhà thơ Nguyên Hồng' – Nguyên Hồng là nhà văn, không phải nhà thơ? Thực tế Nguyên Hồng cũng viết thơ? Có tập thơ? Nhưng gọi 'nhà thơ Nguyên Hồng' có thể chấp nhận. Lỗi khác: 'đất và người phương Nam' viết 'đất và người' ổn. Không nêu lỗi nếu không chắc.
+
+## van-6-1-item-069 – Ngữ văn 6 –  Chia sẻ một trải nghiệm về nơi em sống hoặc từng đến
+- Câu 4: đáp án đang là **D**, AI thứ hai chọn **A**. Phần kết bài trong bài văn chia sẻ trải nghiệm có nhiệm vụ tổng kết lại vấn đề và thể hiện cảm xúc, suy nghĩ của người viết. Xét từng phương án: Phương án A nêu bật cảm xúc sâu sắc và ý nghĩa của trải nghiệm đối với bản thân người viết (đúng với chức năng của kết bài). Phương án B kể lại chi tiết toàn bộ các sự việc (đây là nhiệm vụ của phần thân bài). Phương án C miêu tả chi tiết cảnh vật (thuộc 
+
+## van-6-1-item-072 – Ngữ văn 6 –  Nghìn năm tháp Khương Mỹ (Lam Linh)
+- Nội dung: Trong phần tóm tắt, tên cụm tháp bị viết sai thành 'Chương Mỹ' thay vì 'Khương Mỹ'.
+
+## van-6-2-unit-8 – Ngữ văn 6 – Bài 8 Khác biệt và gần gũi
+- Câu 2: đáp án đang là **A**, AI thứ hai chọn **B**. Phân tích câu hỏi về đặc điểm của văn bản nghị luận xã hội: 
+- Phương án A: Hình ảnh minh họa không phải là yếu tố cốt lõi để chứng minh ý kiến trong văn bản nghị luận, và văn bản nghị luận chủ yếu dùng từ ngữ, lập luận.
+- Phương án B: Lí lẽ (lập luận logic) và các bằng chứng (dẫn chứng thực tế) là hai thành phần cốt lõi dùng để chứng minh, làm sáng tỏ cho ý kiến/luận điểm trong văn bản nghị luận 
+- Nội dung: Viết sai chính tả: 'suyễn giải' phải là 'suy luận' hoặc 'giải thích'.
+
+## van-6-2-item-036 – Ngữ văn 6 –  Bài tập làm văn (trích Nhóc Ni-cô-la: Những chuyện chưa kể, Rơ-nê Gô-xi-nhi và Giăng-giắc Xăng-pê)
+- Câu 2: đáp án đang là **A**, AI thứ hai chọn **X**. Dựa vào kiến thức văn bản ngữ văn THCS Việt Nam (văn bản 'Bức tranh của em gái tôi'), nhân vật xưng 'tôi' là người anh của nhân vật Kiều Phương, người có tên là Khải nhưng trong các phương án được liệt kê ở đây không có Khải mà đề hỏi về một văn bản khác hoặc câu hỏi trắc nghiệm cụ thể. Tuy nhiên, xét các phương án thường gặp trong chương trình, văn bản 'Chiếc lá cuối cùng' có nhân vật xưng tôi là
+- Câu 3: đáp án đang là **C**, AI thứ hai chọn **X**. Phân tích nội dung câu hỏi liên quan đến một văn bản trong chương trình Ngữ văn THCS (thường là văn bản 'Bức tranh của em gái tôi' của nhà văn Tạ Duy Anh). Trong truyện, người anh trai (nhân vật 'tôi') đã cảm thấy ghen tị và mặc cảm khi em gái mình (Kiều Phương, hay gọi là Mèo) có tài năng hội họa và được đi thi vẽ. Xét các phương án: Phương án A không phải đề bài trong truyện. Phương án B không k
+- Câu 4: đáp án đang là **D**, AI thứ hai chọn **B**. Đề hỏi chi tiết thể hiện sự hài hước trong buổi làm văn. Xét A: cả lớp chăm chỉ, không nói chuyện — nghiêm túc, không hài hước. Xét B: các bạn cãi nhau về việc chọn nghề nào cho oai và ngầu — tình huống tranh luận vui vẻ, hơi lố, có yếu tố hài hước. Xét C: thầy bỏ ra ngoài — không rõ hài hước, có thể phản cảm hoặc không liên quan. Xét D: ai cũng viết hoàn chỉnh không cần suy nghĩ — vô lý nhưng khô
+
+## van-6-2-item-046 – Ngữ văn 6 –  Trái Đất – cái nôi của sự sống (Hồ Thanh Trang)
+- Câu 2: đáp án đang là **A**, AI thứ hai chọn **B**. Xét từng phương án: A sai vì tỉ lệ đất liền/đại dương không phải điều kiện quan trọng nhất cho sự sống; B đúng vì khoảng cách phù hợp với Mặt Trời giúp có nhiệt độ thích hợp và nước ở thể lỏng, những điều kiện thiết yếu cho sự sống; C sai vì núi cao, thung lũng sâu không quyết định sự sống; D sai vì tài nguyên khoáng sản không phải điều kiện quan trọng nhất, hơn nữa không phải vô tận. Vậy chỉ có B
+- Câu 4: đáp án đang là **D**, AI thứ hai chọn **A**. Xét từng phương án: A. Bầu khí quyển và nguồn nước là những yếu tố thiết yếu nuôi dưỡng sự sống của muôn loài trên Trái Đất, cung cấp không khí để hô hấp và nước cho sinh hoạt, sinh trưởng. B. Ánh sáng mạnh từ các vì sao xa không phải nguồn nuôi dưỡng chính, thậm chí có thể gây hại. C. Gió bão theo mùa là hiện tượng thời tiết, không đóng vai trò nuôi dưỡng muôn loài. D. Nhiệt độ cao từ sa mạc lớn 
+
+## van-6-2-item-049 – Ngữ văn 6 –  Thực hành tiếng Việt
+- Câu 4: đáp án đang là **C**, AI thứ hai chọn **B**. Xét từng phương án: A sai vì thành ngữ không nhất thiết là câu ghép có đủ chủ ngữ, vị ngữ độc lập. B đúng vì thành ngữ là cụm từ có cấu tạo cố định, quen dùng, các từ trong đó không thể thay thế tùy tiện. C sai vì đây là đặc điểm của tục ngữ hoặc câu nêu kinh nghiệm, không phải thành ngữ. D sai vì thành ngữ không phải là từ mượn viết bằng dấu gạch nối. Chỉ có phương án B đúng.
+
+## van-6-2-item-058 – Ngữ văn 6 –  Sinh vật trên Trái Đất được hình thành như thế nào? (Nguyễn Quang Riệu)
+- Câu 3: đáp án đang là **A**, AI thứ hai chọn **C**. Xét phương án A: 'Trong lòng các lục địa lớn' - Không phù hợp với các lý thuyết khoa học và nội dung lịch sử tự nhiên phổ biến trong chương trình THCS về sự sống đầu tiên. Xét phương án B: 'Trên các đỉnh núi cao' - Sai, điều kiện ban đầu ở đây không thích hợp cho sự sống xuất hiện. Xét phương án C: 'Ở môi trường nước đại dương' - Đúng, theo sách giáo khoa lịch sử và sinh học THCS, những sinh vật đ
+- Câu 4: đáp án đang là **D**, AI thứ hai chọn **B**. Phân tích nội dung các phương án để tìm ý nghĩa chính của việc học một văn bản ngữ văn THCS thông thường (thường liên quan đến giáo dục tư tưởng, tình cảm, nhận thức hoặc môi trường): Phương án A nói về 'chế tạo máy móc hiện đại', không phù hợp với mục tiêu môn Ngữ văn. Phương án B nói về 'nâng cao ý thức bảo vệ môi trường sống và sinh vật', phù hợp với ý nghĩa giáo dục của các văn bản nghị luận, 
+
+## van-6-2-item-065 – Ngữ văn 6 –  Gặp gỡ tác giả
+- Câu 3: đáp án đang là **C**, AI thứ hai chọn **B**. Phân tích câu hỏi về tác dụng của việc liên hệ giữa cuộc đời nhà văn và tác phẩm văn học trong chương trình Ngữ văn THCS:
+- Xét phương án A: Làm cho câu chuyện trở nên khó hiểu và xa lạ hơn. Điều này sai vì liên hệ giúp hiểu sâu hơn chứ không làm khó hiểu hay xa lạ.
+- Xét phương án B: Giúp em thấy được sự đồng cảm và tình cảm của tác giả gửi gắm qua trang viết. Điều này đúng, hiểu về tác giả giúp 
+- Nội dung: Trong phần Ví dụ 1, tác phẩm 'Vợ nhặt' không phải của nhà văn Kim Lân ra đời năm 1945 mà là truyện ngắn 'Vợ nhặt' của nhà văn Kim Lân viết về nạn đói năm 1945 (tiền thân là tiểu thuyết 'Xóm ngụ cư' viết ngay sau Cách mạng tháng Tám nhưng mãi đến năm 1962 mới in trong tập truyện 'Con chó xấu xí').
+
+## van-6-2-item-070 – Ngữ văn 6 –  Viết bài văn trình bày ý kiến về một hiện tượng đời sống được gợi ra từ cuốn sách đã đọc
+- Câu 3: đáp án đang là **D**, AI thứ hai chọn **B**. - Bước 1: Phân tích yêu cầu của đề bài. Đề bài hỏi về mục đích chính của việc viết bài văn trình bày ý kiến về một hiện tượng đời sống từ sách (chương trình Ngữ văn THCS).
+- Bước 2: Xét phương án A: 'Giúp người đọc thuộc lòng tất cả các sự kiện chính có trong cuốn sách đó.' - Sai, vì mục đích của bài viết là trình bày ý kiến, quan điểm chứ không phải để học thuộc sự kiện.
+- Bước 3: Xét phương án B
+
+## van-7-1-item-069 – Ngữ văn 7 –  Trình bày ý kiến về vấn đề văn hoá truyền thống trong xã hội hiện đại
+- Câu 2: đáp án đang là **C**, AI thứ hai chọn **B**. Phân tích yêu cầu của câu hỏi về mục đích chính của việc trình bày ý kiến về văn hóa truyền thống:
+- Xét phương án A: Làm cho người nghe cảm thấy buồn chán và mệt mỏi -> Sai, không ai có mục đích giao tiếp như vậy.
+- Xét phương án B: Bày tỏ quan điểm cá nhân và thuyết phục người khác -> Đúng, đây là mục đích chính của việc trình bày ý kiến, thảo luận về một vấn đề xã hội hoặc văn hóa.
+- Xét phương
+
+## van-7-2-item-022 – Ngữ văn 7 –  Thực hành tiếng Việt
+- Câu 4: đáp án đang là **D**, AI thứ hai chọn **B**. Phân tích cấu tạo từ Hán Việt "thiên mã": "thiên" (天) có nghĩa là trời, bay; "mã" (馬) có nghĩa là ngựa. Do đó, "thiên mã" có nghĩa là ngựa trời, ngựa bay. Xét phương án A: "Ngựa đẹp" không chính xác. Xét phương án B: "Ngựa bay" phản ánh đúng nghĩa gốc của từ. Xét phương án C: "Ngựa khỏe" không chính xác. Xét phương án D: "Ngựa quý" không chính xác. Vậy phương án đúng là B.
+
+## van-7-2-item-023 – Ngữ văn 7 –  Dấu ấn Hồ Khanh (Nhật Văn)
+- Câu 2: đáp án đang là **C**, AI thứ hai chọn **B**. Dựa vào kiến thức Ngữ văn THCS Việt Nam (văn bản 'Hang én' hoặc các bài đọc về khám phá hang động Sơn Đoòng), nhân vật chính được nhắc đến gắn liền với việc phát hiện ra hang động nổi tiếng này là người thợ rừng giàu kinh nghiệm Hồ Khanh. Xét phương án A: Không phải nhà thám hiểm người Anh (Howard Limbert chỉ là người đồng hành khám phá sau đó). Xét phương án B: Hồ Khanh là người thợ rừng giàu kin
+- Câu 3: đáp án đang là **D**, AI thứ hai chọn **C**. Phân tích câu hỏi về hang động có quy mô lớn nhất thế giới được nhắc đến trong chương trình Ngữ văn THCS Việt Nam: - Phương án A: Hang Én là một hang động lớn tại Quảng Bình, nhưng không phải lớn nhất thế giới. - Phương án B: Hang Phong Nha nổi tiếng với nhiều kỷ lục về chiều dài và sông ngầm, nhưng không phải lớn nhất thế giới. - Phương án C: Hang Sơn Đoòng là hang động tự nhiên lớn nhất thế giới
+- Câu 4: đáp án đang là **A**, AI thứ hai chọn **X**. Do đề bài không cung cấp ngữ cảnh cụ thể của văn bản (đây là câu hỏi đọc hiểu dựa trên một văn bản đọc không xuất hiện trong đề), nên không thể xác định chính xác ý nghĩa chính của văn bản trong số các phương án A, B, C, D. Do đó, theo quy tắc 'Không có hoặc có hơn một phương án đúng thì trả X', ta kết luận không đủ cơ sở chọn phương án nào.
