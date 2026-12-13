@@ -6,6 +6,8 @@ images:
   - Woman reading a book indoors.jpg | Người phụ nữ đọc sách bên cửa sổ
   - A man stands by a large window in an abandoned building, deeply focused on reading a book.jpg | Người đàn ông đọc sách bên cửa sổ lớn
 videos:
+  - iLjoZTjjKVI | Trợ từ, Ngữ văn 8 tập 2 bài 6 (Cô Ngọc Hà).
+  - W7OjjnpF8iI | Trợ từ, Ngữ văn 8 tập 2 KNTT (Học Bạn Ơi).
 ---
 ## Mục tiêu
 - Nhận ra trợ từ trong câu và nêu được tác dụng.

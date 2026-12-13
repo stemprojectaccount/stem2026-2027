@@ -8,6 +8,8 @@ images:
   - Le-bourgeois-gentilhomme.jpg | Nhân vật M. Jourdain trong vở kịch của Molière
   - William Powell Frith, A Scene from 'Le Bourgeois Gentilhomme'.jpg | Tranh cảnh trong vở Le Bourgeois Gentilhomme
 videos:
+  - 8TqFDbu9SYY | Biện pháp tu từ chơi chữ (Học văn cô Hiền Lương).
+  - ff9sZ9rN-l4 | Biện pháp tu từ chơi chữ, Ngữ văn 9 KNTT (Audio Văn Học).
 ---
 ## Mục tiêu
 - Nhận biết và hiểu tác dụng của biện pháp tu từ chơi chữ trong văn bản tiếng Việt.

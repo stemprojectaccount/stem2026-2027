@@ -12,6 +12,8 @@ images:
   - Cổng làng Then.jpg | Cổng làng Then, xây gần 100 năm trước
   - Cổng làng Thanh Lương nhìn từ xa.JPG | Cổng làng Thanh Lương nhìn từ xa
 videos:
+  - -rLOVd0xtAo | Nói giảm nói tránh: khái niệm, nhận biết, cách dùng (Học văn cô Hiền Lương).
+  - xMDot_n3YNI | Nói giảm nói tránh, Ngữ văn 8 (Cô Phạm Lan Anh, VietJack Tiểu học & THCS).
 ---
 ## Mục tiêu
 - Nhận biết và phân tích được đặc điểm, tác dụng của biện pháp tu từ nói giảm nói tránh trong câu văn, câu thơ.

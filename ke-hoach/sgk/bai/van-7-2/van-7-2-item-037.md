@@ -10,6 +10,8 @@ images:
   - Hanoi Vietnam Waiting-at-the-red-lights-02.jpg | Bé ngồi xe máy chờ đèn đỏ ở Hà Nội
   - Children in Middle Vietnam.jpg | Trẻ em ở miền Trung Việt Nam
 videos:
+  - c26u4hqhwzI | Số từ, Ngữ văn 7 KNTT (Học Bạn Ơi).
+  - LTXImSQ87UE | Nhận biết số từ, Ngữ văn 7 KNTT (Thầy Liêm).
 ---
 ## Mục tiêu
 - Nhận biết và hiểu đúng tác dụng của số từ trong văn bản.

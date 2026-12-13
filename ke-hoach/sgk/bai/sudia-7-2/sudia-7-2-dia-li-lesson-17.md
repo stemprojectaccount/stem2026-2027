@@ -15,6 +15,8 @@ images:
   - Amazone river local.jpg | Nhà dân và thuyền trên sông A-ma-dôn
   - Amazonas manaus.jpg | Sông và thành phố Manaus giữa rừng A-ma-dôn
 videos:
+  - I6oRa602Kx8 | Đặc điểm dân cư, xã hội Trung và Nam Mỹ, rừng A-ma-dôn, Địa lí 7 KNTT (VietJack Tiểu học & THCS).
+  - GtmWY4oX_Ug | Đặc điểm dân cư, xã hội Trung và Nam Mỹ, khai thác rừng A-ma-dôn (Tech12h).
 ---
 ## Mục tiêu
 - Nêu được đặc điểm dân cư và xã hội của khu vực Trung và Nam Mỹ.

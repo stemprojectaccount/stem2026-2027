@@ -15,6 +15,8 @@ images:
   - Geogebra 11 perpendicular line through point A.png | Đoạn thẳng nằm ngang và đường vuông góc đi qua đầu mút.
   - Geogebra 19 Area of the angle.png | Tam giác trong GeoGebra hiển thị số đo các góc và cạnh.
 videos:
+  - cUhNbe6IPs4 | Vẽ hình đơn giản bằng GeoGebra, trang 115 KNTT (THẦY LIÊM).
+  - 6Iuj6GG7Lso | Vẽ hình đơn giản với GeoGebra (Education).
 ---
 ## Mục tiêu
 - Biết cách sử dụng phần mềm GeoGebra để vẽ các hình học đơn giản như đoạn thẳng, đường tròn và tam giác.

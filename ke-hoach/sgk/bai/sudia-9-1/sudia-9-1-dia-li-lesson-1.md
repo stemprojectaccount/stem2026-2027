@@ -14,6 +14,8 @@ images:
   - Múa sạp.jpg | Mọi người cùng biểu diễn điệu múa sạp
   - Trang phuc Thai trang.jpg | Trang phục truyền thống của người Thái Trắng
 videos:
+  - Sp3c9Ls8ljE | Dân tộc và dân số, Địa lí 9 Bài 1 KNTT (VietJack Tiểu học & THCS).
+  - fNSwVhs6LpQ | Dân tộc và dân số, Địa lí 9 Bài 1 KNTT (VietJack THPT).
 ---
 ## Mục tiêu
 - Trình bày được đặc điểm phân bố các dân tộc Việt Nam.

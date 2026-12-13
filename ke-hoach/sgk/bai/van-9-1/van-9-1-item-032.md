@@ -7,6 +7,8 @@ images:
   - Spring with Flowers.jpg | Hoa nở rộ vào mùa xuân.
   - Spring meadow flowers, Runnymede - geograph.org.uk - 4498578.jpg | Hoa đồng cỏ mùa xuân ở Anh.
 videos:
+  - uYng97tbNlk | Từ Hán Việt, Ngữ văn 9 KNTT (Kim Oanh - Học Văn - Văn Học).
+  - h6EdwaBlgn4 | Yếu tố Hán Việt dễ nhầm lẫn và cách phân biệt, Ngữ văn 9 KNTT (Học Bạn Ơi).
 ---
 ## Mục tiêu
 - Nhận diện và hiểu đúng nghĩa của các từ Hán Việt quen thuộc trong văn bản thơ Nôm.

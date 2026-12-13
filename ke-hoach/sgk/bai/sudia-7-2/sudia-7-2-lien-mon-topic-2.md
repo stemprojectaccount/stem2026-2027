@@ -15,6 +15,7 @@ images:
   - 30th Street Skyscrapers (51422825498).jpg | Các tòa nhà chọc trời đô thị lớn
   - City skyscraper architecture (Unsplash).jpg | Kiến trúc nhà cao tầng thành phố hiện đại
 videos:
+  - JBB24oIt4BY | Đô thị: lịch sử và hiện tại, Chủ đề chung 2 Địa lí 7 KNTT (Giáo án SGK thống nhất).
 ---
 ## Mục tiêu
 - Nêu được khái niệm đô thị và vai trò của đô thị trong lịch sử loài người.

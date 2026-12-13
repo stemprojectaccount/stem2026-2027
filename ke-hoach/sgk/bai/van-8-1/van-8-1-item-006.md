@@ -6,6 +6,8 @@ images:
   - Bánh xe cửa Đoan Môn, Hoàng thành Thăng Long, Hà Nội 001.JPG | Bánh xe cửa Đoan Môn ở Hoàng thành
   - Chữ Hán trên Đoan Môn, Hoàng thành Thăng Long, Hà Nội 001.JPG | Chữ Hán trên cổng Đoan Môn
 videos:
+  - gWBX8hqz7Vk | Từ ngữ địa phương, Ngữ văn 8 KNTT (Cô Nguyễn Loan).
+  - RgpVa7eR_3c | Từ ngữ địa phương, Ngữ văn 8 KNTT (Tuyensinh247).
 ---
 ## Mục tiêu
 - Nhận biết được từ ngữ địa phương và tìm được từ toàn dân tương ứng.

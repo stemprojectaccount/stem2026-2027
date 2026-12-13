@@ -13,6 +13,8 @@ images:
   - Stilt house, Black Thai - Vietnam Museum of Ethnology - Hanoi, Vietnam - DSC02781.JPG | Nhà sàn người Thái Đen, Bảo tàng Dân tộc học Hà Nội
   - Stilt house at Vietnam Museum of Ethnology 2009.jpg | Nhà sàn trong Bảo tàng Dân tộc học Việt Nam
 videos:
+  - c2C7_Fk04-o | Các kiểu câu phân loại theo mục đích nói, Ngữ văn 8 tập 2 bài 9 (Cô Ngọc Hà).
+  - QB_uaM4bYc8 | Các kiểu câu chia theo mục đích nói, Ngữ văn 8 KNTT (Học Bạn Ơi).
 ---
 ## Mục tiêu
 - Nhận biết và hiểu tác dụng của các kiểu câu phân loại theo cấu trúc.

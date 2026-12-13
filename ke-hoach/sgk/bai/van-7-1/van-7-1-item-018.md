@@ -6,6 +6,8 @@ images:
   - Contemporary Filipino Poetry Book Exhibit.jpg | Triển lãm sách thơ đương đại Philippines.
   - Robert Burns Poetry book. 1825.jpg | Trang tiêu đề sách thơ Robert Burns, 1825.
 videos:
+  - 3pcnuEcEk_0 | Nói giảm nói tránh, Ngữ văn 7 KNTT (Học Bạn Ơi).
+  - tdcMhBiSAHk | Điệp ngữ, Ngữ văn 7 (Cô Trương San, VietJack).
 ---
 ## Mục tiêu
 - Nhận ra và nêu được tác dụng của nói giảm nói tránh, điệp ngữ trong câu văn, câu thơ.

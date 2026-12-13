@@ -6,6 +6,8 @@ images:
   - Pompiers ste-anne-de-beaupré 2012.jpg | Lính cứu hỏa đang làm việc ở Château-Richer, Canada.
   - Kansas Firefighters Museum.jpg | Bảo tàng lính cứu hỏa ở Kansas, Mỹ.
 videos:
+  - x3VpL46Twt0 | GDCD 8 bài 9: phòng ngừa tai nạn vũ khí, cháy, nổ, chất độc hại, tiết 1 (Tuyet Phung).
+  - bVbRtuqASwk | GDCD 8 bài 9: phòng ngừa tai nạn vũ khí, cháy, nổ, chất độc hại (Cô Mi, THCS Lê Văn Tám).
 ---
 ## Mục tiêu
 - Nhận ra nguy cơ gây tai nạn vũ khí, cháy, nổ và chất độc hại.

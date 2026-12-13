@@ -8,6 +8,8 @@ images:
   - Cardboard box.jpg | Hộp giấy hình hộp chữ nhật màu nâu
   - Cardboard Boxes and their History.jpg | Hộp các tông mở nắp đặt trên sàn
 videos:
+  - Fm9GuJiGFn8 | Làm hộp quà và chân đế lịch để bàn (Ngọc Quỳnh).
+  - 7BxhCWMxlUg | Hộp quà và chân đế lịch để bàn, HĐTHTN KNTT (Giáo án SGK thống nhất).
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-7-tap-hai.4700015846
 ---

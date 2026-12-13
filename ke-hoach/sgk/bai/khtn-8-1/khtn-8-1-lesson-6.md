@@ -6,6 +6,8 @@ images:
   - Chemical Equations.png | Cách viết và cân bằng phương trình hóa học
   - Methane-combustion.svg | Đốt metan minh họa bảo toàn khối lượng
 videos:
+  - gOmxQSvyZF0 | Tính theo phương trình hóa học, Bài 6 KNTT (Thầy Nguyễn Chí Sơn).
+  - lP_9Zu1K-Q0 | Tính theo phương trình hóa học, Bài 6 KNTT (VietJack Tiểu học & THCS).
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-khoa-hoc-tu-nhien-8.4700112690
 ---

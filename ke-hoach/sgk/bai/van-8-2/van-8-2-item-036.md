@@ -10,6 +10,8 @@ images:
   - LOC Main Reading Room Highsmith.jpg | Phòng đọc chính Thư viện Quốc hội Mỹ
   - Suzzallo Reading Room University of Washington restoration Seattle Washington 2026.jpg | Phòng đọc Suzzallo, Đại học Washington
 videos:
+  - AB9Exym_hAs | Sắc thái nghĩa của từ ngữ và lựa chọn từ ngữ, Ngữ văn 8 KNTT bài 4 (Luyện thi cùng cô Thu).
+  - h0YEjSdE1Wg | Sắc thái nghĩa của từ ngữ, Ngữ văn 8 KNTT trang 86-87 (Thầy Liêm).
 ---
 ## Mục tiêu
 - Nhận biết và hiểu sâu sắc hơn về nghĩa của từ ngữ trong văn bản nghệ thuật.

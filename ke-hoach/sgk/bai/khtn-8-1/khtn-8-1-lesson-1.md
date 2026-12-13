@@ -14,6 +14,8 @@ images:
   - 25mL Messpipette.png | Ống hút nhỏ giọt chia vạch thủy tinh dung tích 25 mililít
   - Glass Pipette 2.jpg | Ống pipet thủy tinh dùng lấy chính xác thể tích lỏng
 videos:
+  - YUc8QjD2wdk | Sử dụng một số hóa chất, thiết bị cơ bản trong phòng thí nghiệm, KNTT (VietJack Tiểu học & THCS).
+  - 9TuSObiQsss | Sử dụng một số hóa chất, thiết bị cơ bản trong phòng thí nghiệm (Khoa học tự nhiên - KNTT).
 ---
 ## Mục tiêu
 - Nhận biết được một số hoá chất và thiết bị cơ bản trong phòng thí nghiệm môn Khoa học tự nhiên.

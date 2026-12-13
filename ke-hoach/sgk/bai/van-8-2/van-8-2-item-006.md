@@ -6,6 +6,8 @@ images:
   - Cursive Writing on Notebook paper.jpg | Chữ viết nối liền trên giấy vở
   - Handwriting style.jpg | Chữ viết tay nằm gọn giữa các dòng kẻ
 videos:
+  - nwGh24gGzvI | Thán từ, Ngữ văn 8 tập 2 bài 6 (Cô Ngọc Hà).
+  - b4aFdTyGxfY | Thán từ, Ngữ văn 8 tập 2 KNTT (Học Bạn Ơi).
 ---
 ## Mục tiêu
 - Nhận ra thán từ trong câu và nói được nó dùng để làm gì.

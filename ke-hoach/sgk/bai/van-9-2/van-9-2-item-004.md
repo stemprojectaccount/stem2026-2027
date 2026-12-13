@@ -5,6 +5,8 @@ images:
   - Sherlock Holmes Statue, Edinburgh.JPG | Tượng Sherlock Holmes ở Edinburgh, Scotland.
   - Sherlock Holmes Baker Street Statue In London (23rd March 2013).jpg | Tượng Sherlock Holmes ở Luân Đôn, Anh.
 videos:
+  - sCyhsg2XCX4 | Lựa chọn câu đơn hoặc câu ghép, Ngữ văn 9 tập 2 KNTT (Cô Ngọc Hà).
+  - N4DrDDRGQds | Các loại câu đơn, câu ghép, Ngữ văn 9 KNTT tập 2 (Học Bạn Ơi).
 ---
 ## Mục tiêu
 - Phân biệt được câu đơn với câu ghép.

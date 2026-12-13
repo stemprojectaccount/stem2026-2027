@@ -6,6 +6,8 @@ images:
   - Coral reef with healthy corals and corals with signs of bleaching.png | San hô khỏe và san hô bị tẩy trắng
   - Coral reef fish swim above the coral slope.jpg | Cá rạn san hô bơi trên sườn rạn
 videos:
+  - a9m2rNjdx5s | Môi trường và các nhân tố sinh thái, Bài 41 KNTT (VietJack THPT).
+  - _bcEjtyowUs | Môi trường và các nhân tố sinh thái, Bài 41 KNTT (THẦY QUANG).
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-khoa-hoc-tu-nhien-8.4700112690
 ---

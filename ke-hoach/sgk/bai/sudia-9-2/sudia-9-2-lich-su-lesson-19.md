@@ -14,6 +14,8 @@ images:
   - Helix Bridge Night (32002463732).jpg | Cầu đi bộ kiến trúc xoắn ốc tại Singapore
   - Night cityscape (8145086847).jpg | Khung cảnh đô thị Singapore rực rỡ ban đêm
 videos:
+  - i4GBDFMDy7E | Châu Á từ năm 1991 đến nay, Bài 20 KNTT (VietJack Tiểu học & THCS).
+  - w5SIX_6wraI | Châu Á từ năm 1991 đến nay, trang 100-104 KNTT (VietJack Tiểu học & THCS).
 ---
 ## Mục tiêu
 - Nêu được nét chính về Trung Quốc, Nhật Bản, Hàn Quốc từ năm 1991 đến nay.

@@ -9,6 +9,8 @@ images:
   - Sân gà.JPG | Tranh dân gian vẽ đàn gà kiếm ăn ngoài sân
   - Mục đồng thả diều.JPG | Tranh Đông Hồ vẽ cậu bé vừa chăn trâu vừa thả diều
 videos:
+  - gHDUUNF8aZs | Cụm động từ, cụm tính từ, Ngữ văn 6 KNTT (Kim Oanh).
+  - 9SUkgV1nSFo | Nhận diện cụm động từ, Ngữ văn 6 (Van hoc 360).
 ---
 ## Mục tiêu
 - Nhận ra các động từ, cụm động từ giúp làm rõ tính cách nhân vật.

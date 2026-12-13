@@ -6,6 +6,8 @@ images:
   - Wheel of Fortune set 2006.jpg | Bánh xe vòng quay may mắn nhiều ô
   - Liseberg gothenburg IMG 6764.JPG | Vòng quay may mắn tại khu vui chơi
 videos:
+  - GL2DGSCkK3w | Chơi trò vòng quay may mắn Toán 7 (GV Đỗ Thị Huệ).
+  - yrH0OA0Y8ls | Vòng quay may mắn Toán 7 (Education).
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-7-tap-hai.4700015846
 ---

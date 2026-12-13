@@ -8,6 +8,8 @@ images:
   - Terraced Coffee Plants in Vietnam.jpg | Ruộng bậc thang trồng cà phê, Việt Nam.
   - Fansipan cable car aerial view terraced rice fields Sa Pa Viet Nam.jpg | Cáp treo Fansipan bay qua ruộng bậc thang.
 videos:
+  - O7bTapgqxvI | Biện pháp tu từ ẩn dụ: nhận biết và phân loại (Dạy Học Ngữ Văn Online).
+  - IVONiM5mnnw | Biện pháp tu từ ẩn dụ: khái niệm, phân loại, tác dụng (Học văn cô Hiền Lương).
 ---
 ## Mục tiêu
 - Nhận biết và hiểu được tác dụng của biện pháp tu từ ẩn dụ trong văn bản thơ.

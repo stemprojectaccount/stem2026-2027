@@ -8,6 +8,8 @@ images:
   - Old Village School Door - geograph.org.uk - 2776282.jpg | Cửa vào ngôi trường làng cũ
   - District School interior, Old Sturbridge Village 2026-09-05.jpg | Bên trong trường học cũ ở Old Sturbridge, Mỹ
 videos:
+  - NDUeQsYkh3g | Phân tích biện pháp tu từ so sánh trong đoạn thơ, Ngữ văn 7 (Kim Oanh).
+  - CAj0dMEh37k | Biện pháp tu từ so sánh, bồi dưỡng Ngữ văn 6-7 (Kim Oanh).
 ---
 ## Mục tiêu
 - Nhận biết và hiểu tác dụng của biện pháp tu từ so sánh trong câu văn, đoạn văn.

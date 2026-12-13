@@ -8,6 +8,7 @@ images:
   - Different flavours of Vietnamese mid-Autumn festival moon cakes (2017).jpg | Các loại bánh trung thu Việt Nam
   - Cỗ trung thu.JPG | Phá cỗ trung thu trong gia đình
 videos:
+  - WVVxzjg-Yg0 | Từ ngữ địa phương, Ngữ văn 7 KNTT (Kim Oanh).
 ---
 ## Mục tiêu
 - Nhận biết và hiểu cách dùng các từ ngữ địa phương trong văn bản Chuyện cơm hến.

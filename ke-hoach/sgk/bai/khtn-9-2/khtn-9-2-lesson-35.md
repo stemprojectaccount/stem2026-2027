@@ -6,6 +6,8 @@ images:
   - Coal mine entrance - geograph.org.uk - 4341762.jpg | Lối vào một mỏ than
   - Couillet - chevalements de la mine du Pêchon - 9.jpg | Giếng khai thác than tại Couillet, Bỉ
 videos:
+  - if0iI-N8VFo | Khai thác nhiên liệu hóa thạch, nguồn carbon, Bài 35 KNTT (VietJack Tiểu học & THCS).
+  - a-DtjABW-Sw | Nguồn carbon, chu trình carbon và sự ấm lên toàn cầu, Bài 35 KNTT (Tech12h).
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/khoa-hoc-tu-nhien-9-939997871.939997871
 ---

@@ -7,6 +7,8 @@ images:
   - Books on shelves (121).jpg | Kệ sách ngành nhân văn ở thư viện.
   - Shelves in Wisdom Library.jpg | Sách xếp ngay ngắn trên kệ thư viện.
 videos:
+  - 6RoA3J5KhnE | Điển tích, điển cố, Ngữ văn 9 KNTT bài 1 (Cô Ngọc Hà).
+  - ru83HShqJHw | Điển tích, điển cố, Ngữ văn 9 KNTT tập 1 (Học Bạn Ơi).
 ---
 ## Mục tiêu
 - Nhận biết và hiểu đúng nghĩa của các điển tích, điển cố thường gặp trong văn học trung đại.

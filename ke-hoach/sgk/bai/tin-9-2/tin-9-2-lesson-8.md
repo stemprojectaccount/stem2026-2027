@@ -7,6 +7,8 @@ images:
   - Disciplines mind map.jpg | Sơ đồ tư duy về các ngành nghề
   - American culture mind map.png | Sơ đồ tư duy về văn hóa Mỹ
 videos:
+  - E36BXzu0sLs | Bài 8 Tin 9: thực hành dùng công cụ trực quan trình bày thông tin (IT-Master).
+  - XvNXnJb8kdo | Bài 8 Tin 9: thực hành dùng công cụ trực quan trình bày thông tin (Thầy Dũng THCS Thạch Khôi).
 ---
 ## Mục tiêu
 - Tạo được sơ đồ tư duy có đính kèm tệp và bài trình chiếu có ảnh, biểu đồ, video.

@@ -8,6 +8,8 @@ images:
   - Mekong Delta Ham Luong River.jpg | Sông Hàm Luông ở đồng bằng sông Cửu Long
   - The Mekong Delta, Vietnam (Copernicus 2025-08-07).png | Ảnh vệ tinh đồng bằng sông Cửu Long năm 2025
 videos:
+  - sZz7Pd3IZHc | Thực hành tìm hiểu tác động của biến đổi khí hậu đối với Đồng bằng sông Cửu Long, Bài 20 KNTT (VietJack THPT).
+  - 4_Z8aF3lENw | Thực hành tìm hiểu tác động của biến đổi khí hậu đối với Đồng bằng sông Cửu Long, Địa lí 9 (VietJack Tiểu học & THCS).
 ---
 ## Mục tiêu
 - Trình bày được tác động của biến đổi khí hậu đến tự nhiên và kinh tế – xã hội vùng Đồng bằng sông Cửu Long.

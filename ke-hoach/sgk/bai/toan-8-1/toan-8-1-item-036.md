@@ -11,6 +11,8 @@ images:
   - A high school classroom in North Carolina 04.jpg | Không gian phòng học máy tính chuẩn bị cho các tiết thực hành toán học.
   - A public school, high school classroom in the United States 01.jpg | Phòng học với bàn ghế và dãy máy tính phục vụ cho việc học tập.
 videos:
+  - SLUTSR7MkTE | Tính toán trên đa thức với GeoGebra (Math's Hieu).
+  - 5KABithlE5U | Khai triển, phân tích, chia đa thức trong GeoGebra CAS (Lớp Học Trực Quan).
 ---
 ## Mục tiêu
 - Biết cách dùng phần mềm GeoGebra để thực hiện các phép tính trên đa thức một cách nhanh chóng và chính xác.

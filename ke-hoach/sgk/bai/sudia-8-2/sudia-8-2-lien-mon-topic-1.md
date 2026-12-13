@@ -15,6 +15,8 @@ images:
   - CanThoFloatingMarket.jpg | Thuyền ghe tấp nập buôn bán trên chợ nổi
   - Dừa nước.jpg | Rặng dừa nước mọc dọc kênh rạch Nam Bộ
 videos:
+  - upbITGe_pqE | Văn minh châu thổ sông Hồng và sông Cửu Long, Chủ đề chung 1 KNTT (Cô Thúy Địa).
+  - 4jf9AFJ0_-Q | Văn minh châu thổ sông Hồng và sông Cửu Long, Chủ đề 1 Địa lí 8 KNTT (Giáo án SGK thống nhất).
 ---
 ## Mục tiêu
 - Trình bày được quá trình hình thành và đặc điểm của hai vùng châu thổ sông Hồng và sông Cửu Long.

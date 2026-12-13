@@ -15,6 +15,8 @@ images:
   - A Biker in Rain.JPG | Người đi xe di chuyển trong mưa bão lớn
   - Hyacinth-clogged Canals.jpg | Kênh rạch vùng đồng bằng bị lục bình phủ kín
 videos:
+  - YmSfkgRusFk | Tác động của biến đổi khí hậu đối với khí hậu và thủy văn Việt Nam, Địa lí 8 KNTT (VietJack Tiểu học & THCS).
+  - MaPfeWvHie8 | Tác động của biến đổi khí hậu đối với khí hậu và thủy văn Việt Nam, Địa lí 8 KNTT (VietJack THPT).
 ---
 ## Mục tiêu
 - Nêu được những biểu hiện chính của biến đổi khí hậu ở nước ta.

@@ -9,6 +9,8 @@ images:
   - Kométa C-2020 F3 (NEOWISE).jpg | Sao chổi NEOWISE chụp năm 2020
   - James Webb Space Telescope Mirror37.jpg | Gương kính viễn vọng James Webb
 videos:
+  - ukv_Hi1xb3g | Dấu chấm lửng, Ngữ văn 7 KNTT tập 2 (Học Bạn Ơi).
+  - 5OlBQATqzYw | Dấu chấm lửng, Ngữ văn 7 trang 41 (Kim Oanh).
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-7-tap-hai.4700000210
 ---

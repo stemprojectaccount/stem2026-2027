@@ -14,6 +14,8 @@ images:
   - Barcelona Dockside Arial sho.jpg | Cảng biển xếp dỡ nhiều thùng hàng công-ten-nơ
   - Containercrane.jpg | Cần cẩu bốc dỡ công-ten-nơ tại cảng biển
 videos:
+  - ZEIDFXHRIXQ | Cách mạng khoa học-kĩ thuật và xu thế toàn cầu hóa, trang 110-114 KNTT (VietJack Tiểu học & THCS).
+  - 1CueKcHT4nM | Cách mạng khoa học-kĩ thuật và xu thế toàn cầu hóa, KNTT (VietJack Tiểu học & THCS).
 ---
 ## Mục tiêu
 - Kể được các thành tựu chính của cách mạng khoa học – kĩ thuật và tác động của nó.

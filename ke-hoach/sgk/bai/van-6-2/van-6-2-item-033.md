@@ -11,6 +11,7 @@ images:
   - Tặng sách cho trẻ em nghèo hiếu học Kà Dăng (Quảng Nam) - một trong số nhiều hoạt động trách nhiệm cộng đồng của sinh viên Đại học Đông Á.jpg | Các em học sinh vui mừng cầm sách mới trên tay
   - Kindergarten in VN.jpg | Các bạn nhỏ ngồi học cùng nhau trong phòng lớp
 videos:
+  - otD5JPrU6vc | Điệp ngữ: khái niệm, phân loại, phân tích tác dụng (Học văn cô Hiền Lương).
 ---
 ## Mục tiêu
 - Nhận biết và hiểu được tác dụng của biện pháp tu từ điệp ngữ và ẩn dụ trong văn bản.

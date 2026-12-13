@@ -7,6 +7,7 @@ images:
   - Thiếu nữ chơi đàn bầu.JPG | Thiếu nữ đang chơi đàn bầu.
   - Vietnamese musical instrument Dan bau 2.jpg | Người chơi đàn bầu, nhạc cụ Việt Nam.
 videos:
+  - dgr53ywpaKI | Các biện pháp tu từ, Ngữ văn 9 SGK mới (Học Là Đỗ).
 ---
 ## Mục tiêu
 - Nhận biết và phân tích được tác dụng của biện pháp tu từ so sánh, ẩn dụ trong văn bản thơ.

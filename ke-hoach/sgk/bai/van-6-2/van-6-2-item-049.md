@@ -4,6 +4,8 @@ title: Thực hành tiếng Việt
 images:
   - Tropical rain forest.jpg | Rừng cây xanh trong hệ sinh thái Trái Đất
 videos:
+  - lhYyV3QlRlg | Từ mượn, Ngữ văn 6 (Kim Oanh).
+  - mYf9WxHpra8 | Từ mượn, Ngữ văn 6 KNTT tập 2 (Học Bạn Ơi).
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-6-tap-hai.4699846798
 ---

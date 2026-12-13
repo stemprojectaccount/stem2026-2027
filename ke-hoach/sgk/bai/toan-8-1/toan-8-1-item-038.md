@@ -13,6 +13,7 @@ images:
   - Headquarters building of the Macao Meteorological and Geophysical Bureau.jpg | Trụ sở cơ quan khí tượng địa phương nơi thu thập và lưu trữ dữ liệu khí hậu.
   - Keningau Sabah Keningau-Meteorological-Station-02.jpg | Trạm khí tượng cung cấp nguồn số liệu chính xác để tính nhiệt độ trung bình năm.
 videos:
+  - H0TAg3jyJhA | Phân tích khí hậu Việt Nam qua chênh lệch nhiệt độ Sơn La và Cà Mau (Lớp Học Trực Quan).
 ---
 ## Mục tiêu
 - Biết cách thu thập và phân tích các số liệu thống kê về nhiệt độ và lượng mưa của một địa phương ở nước ta.

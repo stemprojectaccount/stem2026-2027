@@ -15,6 +15,8 @@ images:
   - Seedling planting.jpg | Hoạt động trồng cây con phủ xanh đất
   - 2024-2025 Change in electricity sources and demand.svg | Biểu đồ thay đổi nguồn điện năng tái tạo
 videos:
+  - XJ7CMsBHw58 | Bảo vệ tự nhiên và khai thác thông minh tài nguyên, Địa lí 6 KNTT (VietJack Tiểu học & THCS).
+  - WD3aYUzqF-w | Bảo vệ tài nguyên và khai thác thông minh vì phát triển bền vững (Tech12h).
 ---
 ## Mục tiêu
 - Hiểu được tầm quan trọng của việc bảo vệ tự nhiên và tài nguyên thiên nhiên.

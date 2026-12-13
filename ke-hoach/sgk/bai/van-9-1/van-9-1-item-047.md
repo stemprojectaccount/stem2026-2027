@@ -6,6 +6,8 @@ images:
   - Marginalia (5095211566).jpg | Ghi chú bên lề trong sách Opticks.
   - Gorgias marginalia 09. Clarke Plato.jpg | Ghi chú bên lề một trang sách Plato.
 videos:
+  - IT_-_Q5YZ_s | Cách dẫn trực tiếp và gián tiếp, Ngữ văn 9 KNTT bài 4 (Luyện thi cùng cô Thu).
+  - FseHOqV6ev0 | Cách dẫn trực tiếp và gián tiếp, Ngữ văn 9 KNTT (Học Bạn Ơi).
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-9-tap-mot.4700220434
 ---

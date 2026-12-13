@@ -8,6 +8,8 @@ images:
   - Japanese Garden Yaupon Holly Bonsai NBG LR.jpg | Cây bonsai Ilex vomitoria ở vườn Nhật Bản.
   - Chinesischer Wacholder Bonsai.png | Bonsai Juniperus chinensis, 25 năm tuổi.
 videos:
+  - qR1Fk38VgBY | Mở rộng cấu trúc câu, Ngữ văn 9 KNTT tập 2 (Học Bạn Ơi).
+  - jLsHSLLq3KM | Mở rộng cấu trúc câu, Ngữ văn 9 (Kim Oanh - Học Văn - Văn Học).
 ---
 ## Mục tiêu
 - Nhận biết câu đã được mở rộng thành phần.

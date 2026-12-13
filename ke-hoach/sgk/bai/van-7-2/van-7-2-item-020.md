@@ -11,6 +11,8 @@ images:
   - Kaliningrad - World Ocean Museum - Underwater vehicle.jpg | Phương tiện dưới nước tại bảo tàng Kaliningrad
   - NOAA autonomous underwater vehicle.png | Robot tự hành dưới nước của NOAA
 videos:
+  - LTXImSQ87UE | Nhận biết số từ, Ngữ văn 7 KNTT (Thầy Liêm).
+  - CmApu1MnXTU | Số từ, Ngữ văn 7 KNTT (OLM.VN).
 ---
 ## Mục tiêu
 - Nắm vững đặc điểm và tác dụng của số từ trong văn bản.

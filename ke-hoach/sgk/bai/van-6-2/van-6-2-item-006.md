@@ -9,6 +9,8 @@ images:
   - Vietnamese calligraphy in Ecopark 2016 03.jpg | Chữ thư pháp tiếng Việt viết trên nền giấy
   - Ông đồ bán câu đối tết, thập niên 1920.jpg | Ảnh tư liệu ông đồ ngồi viết câu đối
 videos:
+  - iLMW9iFsOp0 | Dấu chấm phẩy trong câu, Ngữ văn 6 KNTT (Kim Oanh).
+  - ljrYg2CS6Z8 | Dấu chấm phẩy và dấu ngoặc kép, Ngữ văn 6 (VietJack).
 ---
 ## Mục tiêu
 - Dùng đúng dấu chấm phẩy trong câu có chuỗi liệt kê phức tạp.

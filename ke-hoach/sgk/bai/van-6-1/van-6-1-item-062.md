@@ -4,6 +4,8 @@ title: Thực hành tiếng Việt
 images:
   - Phong Nha-Ke Bang cave3.jpg | Bên trong hang động Phong Nha Kẻ Bàng
 videos:
+  - zZO3qi0X3z4 | So sánh và ẩn dụ, Ngữ văn 6 (Lớp Học Trực Quan).
+  - 9WZQ3bwlVCg | So sánh và ẩn dụ, Ngữ văn 6 KNTT (Học Bạn Ơi).
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-6-tap-mot.4699839775
 ---

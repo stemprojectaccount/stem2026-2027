@@ -8,6 +8,8 @@ images:
   - Seven-story Stone Pagoda at Naksansa 01.jpg | Tháp đá bảy tầng ở chùa Naksansa
   - 2016 Rangun, Pagoda Sule (22).jpg | Tháp Sule ở Yangon, Myanmar
 videos:
+  - wbsoRoOfSQ8 | Biện pháp tu từ đảo ngữ, Ngữ văn 8 chương trình mới (VietJack THPT Official).
+  - YF4uZk0Az34 | Thực hành tiếng Việt: đảo ngữ, Ngữ văn 8 (Tuyensinh247).
 ---
 ## Mục tiêu
 - Nhận biết và phân tích được tác dụng của biện pháp tu từ đảo ngữ trong câu thơ, câu văn.

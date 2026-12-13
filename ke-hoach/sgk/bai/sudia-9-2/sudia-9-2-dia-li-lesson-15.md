@@ -14,6 +14,8 @@ images:
   - 2024 Floods 04.jpg | Cảnh ngập lụt trên diện rộng sau mưa bão
   - A bench lays on the road after flood waters carried it away. (415e154c-3e18-440e-8ac3-50869b1afcc2).jpg | Đồ đạc hư hại trên đường sau trận lũ
 videos:
+  - bNoabYQetuE | Thực hành phòng chống thiên tai và ứng phó BĐKH, trang 185 KNTT (VietJack THPT).
+  - PNLiZE7WsY4 | Thực hành phòng chống thiên tai và ứng phó với biến đổi khí hậu, Địa lí 9 (VietJack Tiểu học & THCS).
 ---
 ## Mục tiêu
 - Nêu được các thiên tai chính ở Bắc Trung Bộ và cách phòng, chống.

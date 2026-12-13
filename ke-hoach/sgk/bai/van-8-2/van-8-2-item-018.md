@@ -7,6 +7,8 @@ images:
   - A banyan tree at a village in Howrah district of West Bengal.jpg | Cây đa bên làng ở Tây Bengal, Ấn Độ.
   - Houses and a banyan tree.jpg | Nhà cửa và cây đa trong làng, Ấn Độ.
 videos:
+  - x1OS-9GFvwk | Biện pháp tu từ đảo ngữ, Ngữ văn 8 tập 1 trang 45-46 (Cô Ngọc Hà).
+  - wbsoRoOfSQ8 | Biện pháp tu từ đảo ngữ, Ngữ văn 8 chương trình mới (VietJack THPT Official).
 ---
 ## Mục tiêu
 - Nhận biết và hiểu tác dụng của biện pháp tu từ đảo ngữ trong văn bản.

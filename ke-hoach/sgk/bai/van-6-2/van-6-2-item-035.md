@@ -7,6 +7,7 @@ images:
   - Students taking lesson in a classroom in the Anglo-Vernacular School in Karachi in 1873.jpg | Học sinh ngồi học tập trong lớp học
   - Students with Special Needs in an Egyptian Classroom.jpg | Giáo viên tương tác với học sinh trong lớp
 videos:
+  - CpkfoNoGlB0 | Thành ngữ tiếng Việt (Cửa sổ Văn học).
 ---
 ## Mục tiêu
 - Nhận biết và hiểu đúng nghĩa của các thành ngữ thường dùng trong văn bản.

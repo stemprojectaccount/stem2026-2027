@@ -6,6 +6,8 @@ images:
   - Simple gravity pendulum-tr.svg | Sơ đồ con lắc đơn lý tưởng
   - Pendulum (Chase Bohannon).jpg | Con lắc ở Berea, Kentucky, Mỹ
 videos:
+  - t5pjnzstZ_o | Động năng và thế năng, Bài 2 KNTT (VietJack Tiểu học & THCS).
+  - xE-oybFHGp0 | Động năng và thế năng, Bài 2 KNTT (Thầy Nguyễn Chí Sơn).
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/khoa-hoc-tu-nhien-9-939997871.939997871
 ---

@@ -15,6 +15,8 @@ images:
   - Triangulation.svg | Sơ đồ tam giác với các góc và cạnh đáy dùng để tính khoảng cách
   - VermessungEbene.svg | Hình vẽ đo đạc khoảng cách trên mặt phẳng bằng các góc và tam giác
 videos:
+  - 0ICyuzJmLzA | Tính chiều cao và xác định khoảng cách, HĐTHTN KNTT (Giáo án SGK thống nhất).
+  - 2WO87Dc7lvA | Đo chiều cao tòa nhà không cần trèo lên (Lớp Học Trực Quan).
 ---
 ## Mục tiêu
 - Biết cách áp dụng tỉ số lượng giác của góc nhọn để tính chiều cao của một vật thể ngoài thực tế.

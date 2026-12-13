@@ -15,6 +15,8 @@ images:
   - 20230606 Composite of bar chart (Sankey diagram), bubble chart, pie chart - all showing same data.svg | Biểu đồ cột và biểu đồ quạt tròn từ cùng bảng Excel
   - Foglio di Lavoro Excel.png | Màn hình trang tính Excel hiển thị các hàng cột nhập dữ liệu
 videos:
+  - LZEMvEXcKyE | Tần số, tần số tương đối và vẽ biểu đồ bằng Excel (Education).
+  - _lfh_SoX8H4 | Bảng tần số và biểu đồ tần số, Bài 22 KNTT (VietJack Tiểu học & THCS).
 ---
 ## Mục tiêu
 - Biết cách dùng phần mềm Excel để lập bảng tần số và tần số tương đối.

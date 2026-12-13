@@ -8,6 +8,8 @@ images:
   - Puente Mong, Ciudad Ho Chi Minh, Vietnam, 2013-08-14, DD 01.JPG | Cầu Mống ở Thành phố Hồ Chí Minh
   - Vista de Ciudad Ho Chi Minh desde Bitexco Financial Tower, Vietnam, 2013-08-14, DD 13.JPG | Nhìn TP. Hồ Chí Minh từ tòa nhà Bitexco
 videos:
+  - MhuVqqv_qlw | Thực hành phân tích ý nghĩa kết nối liên vùng Đông Nam Bộ, Địa lí 9 (VietJack Tiểu học & THCS).
+  - oeX_Rgx5iMY | Thực hành phân tích ý nghĩa kết nối liên vùng Đông Nam Bộ, Bài 18 KNTT (VietJack THPT).
 ---
 ## Mục tiêu
 - Phân tích được ý nghĩa của việc tăng cường kết nối liên vùng đối với sự phát triển kinh tế xã hội của vùng Đông Nam Bộ.

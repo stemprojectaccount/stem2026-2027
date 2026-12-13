@@ -14,6 +14,8 @@ images:
   - The red square (19240712340).jpg | Quảng trường Đỏ và tường thành gạch đỏ
   - SPb 255.jpg | Tòa nhà lịch sử tại trung tâm Matxcơva
 videos:
+  - o-zvb1kdMxE | Trật tự thế giới mới từ năm 1991, Bài 19 KNTT (VietJack Tiểu học & THCS).
+  - ZbR_hT3QmV0 | Trật tự thế giới mới từ năm 1991, Liên bang Nga và nước Mỹ (Trần Thanh Quang - Tuyensinh247).
 ---
 ## Mục tiêu
 - Trình bày được xu hướng hình thành trật tự thế giới mới sau Chiến tranh lạnh.

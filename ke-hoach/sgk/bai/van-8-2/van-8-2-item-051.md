@@ -10,6 +10,8 @@ images:
   - Native American beadwork.jpg | Đồ thủ công kết hạt bày bán trên Route 66, Mỹ
   - Entiat NFH Native American Chinook salmon 23 November 2021.png | Người bản địa cầm cá hồi Chinook ở Entiat
 videos:
+  - gWBX8hqz7Vk | Từ ngữ địa phương, Ngữ văn 8 KNTT (Cô Nguyễn Loan).
+  - RgpVa7eR_3c | Từ ngữ địa phương, Ngữ văn 8 KNTT (Tuyensinh247).
 ---
 ## Mục tiêu
 - Nhận biết và hiểu cách sử dụng các từ ngữ địa phương trong văn bản.

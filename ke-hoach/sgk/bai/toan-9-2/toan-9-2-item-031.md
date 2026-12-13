@@ -15,6 +15,8 @@ images:
   - Punnett square mendel flowers.svg | Bảng Punnett biểu diễn sự di truyền màu hoa trội ở đậu
   - Dominant-recessive inheritance P - F1 - F2.png | Sơ đồ di truyền tính trạng trội lặn qua thế hệ P-F1-F2
 videos:
+  - DsyZPN2yr00 | Gene trội trong các thế hệ lai, trang 125 KNTT (THẦY LIÊM).
+  - iQdWnRDZO1c | Gene trội và định luật Mendel qua trò chơi đồng xu (Education).
 ---
 ## Mục tiêu
 - Hiểu cách ứng dụng toán học vào sinh học để tính toán tỉ lệ gene trội và gene lặn qua các thế hệ lai.

@@ -14,6 +14,8 @@ images:
   - Vasco da Gama Pillar cross Malindi.jpg | Cột đá tưởng niệm Vasco da Gama
   - World of explorers, 16th century.jpg | Bản đồ thế giới thời các nhà thám hiểm
 videos:
+  - uE7YDIjWsZ8 | Các cuộc phát kiến địa lí thế kỷ XV-XVI (HOCMAI THCS).
+  - aWeUlrJGTZk | Các cuộc đại phát kiến địa lí, Chủ đề chung 1 Địa lí 7 KNTT (Giáo án SGK thống nhất).
 ---
 ## Mục tiêu
 - Trình bày được khái niệm, nguyên nhân và một số cuộc đại phát kiến địa lí tiêu biểu.

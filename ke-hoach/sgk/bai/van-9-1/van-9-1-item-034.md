@@ -7,6 +7,8 @@ images:
   - National Museum Vietnamese History 26.jpg | Cán dao hình người, Bảo tàng Lịch sử Việt Nam.
   - Short Sword MET 269676.jpg | Kiếm ngắn cổ của Việt Nam.
 videos:
+  - h6EdwaBlgn4 | Yếu tố Hán Việt dễ nhầm lẫn và cách phân biệt, Ngữ văn 9 KNTT (Học Bạn Ơi).
+  - XxKxbFwgm2E | Một số yếu tố Hán Việt dễ nhầm lẫn, Ngữ văn 9 (Trí Tuệ Siêu Việt).
 ---
 ## Mục tiêu
 - Nhận biết và hiểu được nghĩa của một số từ Hán Việt quen thuộc trong văn bản.

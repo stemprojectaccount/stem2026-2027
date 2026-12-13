@@ -6,6 +6,8 @@ images:
   - Erlenmeyer flask hg.jpg | Bình tam giác trong phòng thí nghiệm
   - Erlenmeyer Flask (Filled) (NIH BioArt 631 - 660919).png | Bình tam giác chứa đầy chất lỏng
 videos:
+  - mTN7ijVi8GQ | Nhận biết một số dụng cụ, hóa chất và thuyết trình vấn đề khoa học, phần 1 (OLM.VN).
+  - 6cMcUsoyaF4 | Nhận biết một số dụng cụ, hóa chất và thuyết trình vấn đề khoa học (Khoa học tự nhiên - KNTT).
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/khoa-hoc-tu-nhien-9-939997871.939997871
 ---

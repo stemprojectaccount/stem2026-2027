@@ -14,6 +14,8 @@ images:
   - Can Tho City - Street Market, vegetable.jpg | Hoạt động mua bán hàng hóa ở chợ
   - Chuẩn bị giao hàng cho khách (6736181561).jpg | Người bán hàng chuẩn bị giao sản phẩm
 videos:
+  - dtV0jtzmyxM | Thực hành tìm hiểu xu hướng phát triển thương mại, du lịch, trang 157 KNTT (VietJack THPT).
+  - MOR0suL1qBE | Thực hành tìm hiểu xu hướng phát triển thương mại, du lịch, Bài 11 KNTT (Kho kiến thức phổ thông).
 ---
 ## Mục tiêu
 - Nêu được một số xu hướng phát triển mới của thương mại và du lịch nước ta.

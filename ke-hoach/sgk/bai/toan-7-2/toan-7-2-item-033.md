@@ -8,6 +8,8 @@ images:
   - Ruler on table.jpg | Thước thẳng có vạch chia xentimét đặt trên mặt bàn phẳng gỗ.
   - Blue tape measure.jpg | Thước dây màu xanh cuộn tròn in các vạch chia đơn vị đo chiều dài.
 videos:
+  - ua7ptvrWRro | Đại lượng tỉ lệ thuận, lý thuyết Bài 22 KNTT (Thầy An).
+  - EnUOGJ94ipk | Đại lượng tỉ lệ thuận, Bài 22 KNTT (VietJack Tiểu học & THCS).
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-7-tap-hai.4700015846
 ---

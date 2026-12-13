@@ -5,6 +5,8 @@ images:
   - Green pond frog (Euphlyctis hexadactylus).jpg | Ếch xanh sống trong ao.
   - 2013-09-05-frog-in-pond-1.jpg | Con ếch đang sống trong ao nước.
 videos:
+  - t_eHM6IBLyU | Thành ngữ, Ngữ văn 7 (VietJack).
+  - AVGvn2dwrIA | Thành ngữ, Ngữ văn 7 (Cô Trương San, VietJack).
 ---
 ## Mục tiêu
 - Nhận ra thành ngữ trong câu và giải thích được nghĩa của nó.

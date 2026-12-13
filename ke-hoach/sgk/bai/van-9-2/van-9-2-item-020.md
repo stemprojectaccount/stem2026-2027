@@ -8,6 +8,7 @@ images:
   - Cat Ba Island, Vietnam, 20240131 1431 4699.jpg | Làng chài ven biển đảo Cát Bà, Việt Nam.
   - Vietnam, Mui Ne harbor, Vietnamese women at work.jpg | Phụ nữ làm việc ở cảng Mũi Né.
 videos:
+  - LWK4sIoP9DU | Nghĩa của từ và biện pháp tu từ, Ngữ văn 9 tập 2 bài 7 (Cô Ngọc Hà).
 ---
 ## Mục tiêu
 - Nhận biết và hiểu đúng cách dùng từ ngữ, biện pháp tu từ trong thơ.

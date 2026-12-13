@@ -8,6 +8,8 @@ images:
   - Cheovietnam.jpg | Cổng vào nhà hát Chèo Việt Nam, Hà Nội
   - NhaHatCheoHN15NDC-120820091532.jpg | Nhà hát chèo ở Hà Nội
 videos:
+  - 9_iNdVVsRk4 | Các giọng điệu của tiếng cười trong thơ trào phúng, Ngữ văn 8 KNTT (VietJack Tiểu học & THCS).
+  - eqgupYstkRQ | Giọng điệu của tiếng cười trong thơ trào phúng, Ngữ văn 8 KNTT bài 4 (Cô Nguyễn Loan).
 ---
 ## Mục tiêu
 - Nhận biết và hiểu được một số giọng điệu của tiếng cười trào phúng trong thơ.

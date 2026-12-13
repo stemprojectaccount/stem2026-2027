@@ -6,6 +6,8 @@ images:
   - Aerial view of melting glacier surface on South Engilchek Glacier, Central Tian Shan, Kyrgyzstan.jpg | Băng tan trên sông băng Nam Engilchek, Kyrgyzstan.
   - Meltwater MOSAiC.jpg | Ao nước tan trên băng, chuyến MOSAiC tháng 7/2020.
 videos:
+  - CPI56YOrkh0 | Lựa chọn câu đơn hoặc câu ghép, các kiểu câu ghép, Ngữ văn 9 bài 8 (Cô Ngọc Hà).
+  - N4DrDDRGQds | Các loại câu đơn, câu ghép, Ngữ văn 9 KNTT tập 2 (Học Bạn Ơi).
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-9-tap-hai.4714685580
 ---

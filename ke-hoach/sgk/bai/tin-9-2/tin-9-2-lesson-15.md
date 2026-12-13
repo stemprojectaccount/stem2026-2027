@@ -6,6 +6,8 @@ images:
   - Euclid algorithm flowchart diagram in Breton.svg | Sơ đồ thuật toán Euclid bằng tiếng Breton
   - Cornacchia algorithm flowchart ru.svg | Sơ đồ thuật toán Cornacchia bằng tiếng Nga
 videos:
+  - W2i_Q0VWKE0 | Bài 15 Tin 9: bài toán tin học, trang 79 và 82 KNTT (VietJack).
+  - bcXEpWTuMxY | Bài 15 Tin 9: bài toán tin học (IT-Master).
 ---
 ## Mục tiêu
 - Giải thích được bài toán trong tin học là gì, chỉ ra được đầu vào và đầu ra.

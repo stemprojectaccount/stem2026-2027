@@ -4,6 +4,8 @@ title: Thực hành tiếng Việt
 images:
   - Vietnamese students of Đông Du movement.jpg | Nhóm học sinh Việt Nam chụp ảnh xưa
 videos:
+  - R3BB1SLDj0w | Cụm động từ, cụm tính từ, trang 74-75 KNTT (Thầy Liêm).
+  - PzQUr1IcIB8 | Cụm động từ và cụm tính từ, SGK trang 74-75 KNTT (Luyện thi cùng cô Thu).
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-6-tap-mot.4699839775
 ---

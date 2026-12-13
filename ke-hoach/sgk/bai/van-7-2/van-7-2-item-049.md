@@ -6,6 +6,8 @@ images:
   - A forest stream..png | Dòng suối nhỏ chảy giữa rừng
   - Forest Stream - geograph.org.uk - 1516516.jpg | Suối nhỏ chảy từ đồng hoang vào rừng
 videos:
+  - vOg72mjo3Uk | Cước chú và tài liệu tham khảo, Ngữ văn 7 KNTT (Học Bạn Ơi).
+  - yuAcApjeTvg | Cước chú, Ngữ văn 7 trang 83 (Kim Oanh).
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-7-tap-hai.4700000210
 ---

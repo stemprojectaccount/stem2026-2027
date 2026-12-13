@@ -6,6 +6,8 @@ images:
   - Cây cảnh, Hoàng thành Thăng Long, Hà Nội 001.JPG | Cây cảnh trong Hoàng thành Thăng Long
   - Đèn chiều sáng, Hoàng thành Thăng Long, Hà Nội 002.JPG | Đèn chiếu sáng ở Hoàng thành Thăng Long
 videos:
+  - QR_EZ5c2JFs | Biệt ngữ xã hội, Ngữ văn 8 KNTT tập 1 (Học Bạn Ơi).
+  - O6vCHEGPHAQ | Biệt ngữ xã hội, Ngữ văn 8 KNTT (Cô Nguyễn Loan).
 ---
 ## Mục tiêu
 - Nhận biết được biệt ngữ xã hội và giải thích được nghĩa của nó trong câu.

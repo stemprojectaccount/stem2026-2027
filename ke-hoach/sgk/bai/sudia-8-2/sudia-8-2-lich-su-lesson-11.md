@@ -14,6 +14,8 @@ images:
   - Barricades at Clichy, 1871.jpg | Tranh vẽ chiến lũy tại Clichy năm 1871
   - Manet. Barricade.jpg | Tranh khắc họa cảnh chiến đấu chiến lũy
 videos:
+  - WqclfdcCzyE | Phong trào công nhân và sự ra đời của chủ nghĩa xã hội khoa học, Lịch sử 8 KNTT (VietJack Tiểu học & THCS).
+  - C1e0z7wuzhI | Phong trào công nhân cuối thế kỉ XVIII đến đầu thế kỉ XX, trang 48-51 KNTT (VietJack Tiểu học & THCS).
 ---
 ## Mục tiêu
 - Nêu được sự ra đời của giai cấp công nhân và các hình thức đấu tranh tiêu biểu.

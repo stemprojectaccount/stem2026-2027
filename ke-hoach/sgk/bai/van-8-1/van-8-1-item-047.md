@@ -8,6 +8,7 @@ images:
   - Water-Puppet-Show5.jpg | Múa rối nước ở Hà Nội
   - Water-Puppet-4.jpg | Rối nước biểu diễn tại Hà Nội
 videos:
+  - 4x8mDYV_jaU | Biện pháp tu từ nói mỉa, nghịch ngữ (Ngữ Văn VN).
 ---
 ## Mục tiêu
 - Nhận biết và hiểu được tác dụng của biện pháp nói mỉa và nói quá trong thơ trào phúng.

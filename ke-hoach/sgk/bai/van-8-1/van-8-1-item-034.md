@@ -6,6 +6,8 @@ images:
   - Huế (2024) - Meridian Gate - Ngọ Môn (Hoàng thành Huế) - img 07.jpg | Cổng Ngọ Môn của Hoàng thành Huế
   - Hue Vietnam Citadel-of-Huế-19.jpg | Bức tường vàng trong Hoàng thành Huế
 videos:
+  - gcJH6DOnfFE | Đoạn văn song song và đoạn văn phối hợp, Ngữ văn 8 bài 3 (Cô Ngọc Hà).
+  - VVEnWt4Ar_o | Đoạn văn song song và đoạn văn phối hợp, Ngữ văn 8 KNTT bài 3 (Luyện thi cùng cô Thu).
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-8-tap-mot.4700073646
 ---

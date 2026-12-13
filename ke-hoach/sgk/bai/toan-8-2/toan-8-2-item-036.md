@@ -7,6 +7,8 @@ images:
   - Hoja de calculo.jpg | Màn hình máy tính hiển thị bảng tính Excel giúp tạo số ngẫu nhiên nhanh chóng cho bài toán xác suất.
   - QWERTY keyboard.jpg | Bàn phím máy tính dùng để nhập các hàm tính toán và mô tả thí nghiệm ngẫu nhiên trong Excel.
 videos:
+  - 2_W9WlVPizs | Mô tả thí nghiệm ngẫu nhiên bằng Excel (Education).
+  - TrVwa0O78LY | Mô tả thí nghiệm ngẫu nhiên bằng Excel, Toán 8 KNTT (Cô giáo vùng cao).
 ---
 ## Mục tiêu
 - Biết cách sử dụng phần mềm Excel để mô tả và thực hiện các thí nghiệm ngẫu nhiên đơn giản.

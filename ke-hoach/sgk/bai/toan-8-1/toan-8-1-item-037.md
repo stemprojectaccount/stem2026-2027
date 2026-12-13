@@ -9,6 +9,8 @@ images:
   - 2023 Mysz komputerowa Logitech G903 Lightspeed.jpg | Con chuột máy tính giúp thao tác chọn đối tượng hình học trên vùng làm việc.
   - NTCS Computer Lab C6.png | Phòng máy tính của trường học là không gian thực hành vẽ hình trực quan.
 videos:
+  - 7JKEsb_F3x0 | Vẽ hình đơn giản với GeoGebra, Toán 8 KNTT (Toán Tin THCS).
+  - IUKrsEL8Ibc | Hoạt động thực hành GeoGebra trang 113-114 KNTT (THẦY LIÊM).
 ---
 ## Mục tiêu
 - Biết cách khởi động và sử dụng các tính năng cơ bản của phần mềm GeoGebra để vẽ hình học.

@@ -8,6 +8,8 @@ images:
   - Open window Harlow Museum & Walled Gardens, Essex 01 lighter.jpg | Cửa sổ mở tại vườn Harlow, nước Anh
   - A Japanese garden scene from a chickee in Keitaku-en.jpg | Khung cảnh vườn Nhật Bản ở Keitaku-en
 videos:
+  - NDUeQsYkh3g | Phân tích biện pháp tu từ so sánh trong đoạn thơ, Ngữ văn 7 (Kim Oanh).
+  - CAj0dMEh37k | Biện pháp tu từ so sánh, bồi dưỡng Ngữ văn 6-7 (Kim Oanh).
 ---
 ## Mục tiêu
 - Nhận biết và hiểu tác dụng của biện pháp tu từ so sánh trong câu văn, câu thơ.

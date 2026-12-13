@@ -13,6 +13,8 @@ images:
   - Grabill - Deadwood Central RR Engineer Corps-2.jpg | Nhóm kỹ sư dùng dụng cụ đo đạc ngoài trời liên quan đến định lý hình học.
   - Grabill - Deadwood Central RR Engineer Corps-1.jpg | Các kỹ sư tiến hành đo đạc với dụng cụ chuyên dụng ngoài thực địa.
 videos:
+  - FzEG52BEK8c | Định lí Pythagore và ứng dụng, Bài 35 KNTT (VietJack Tiểu học & THCS).
+  - 4Eequpqx7zs | Định lí Ta-lét thuận, đảo và hệ quả (Thầy Lê Ngọc Diên).
 ---
 ## Mục tiêu
 - Vận dụng định lí Thalès, định lí Pythagore và tam giác đồng dạng để giải quyết bài toán thực tế.

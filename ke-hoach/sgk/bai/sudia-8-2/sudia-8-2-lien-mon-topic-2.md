@@ -15,6 +15,8 @@ images:
   - Collins Reef building by Vietnam.jpg | Công trình bảo vệ chủ quyền tại đá Cô Lin
   - Đảo Cô Lin 2.jpg | Khu vực đảo Cô Lin thuộc quần đảo Trường Sa
 videos:
+  - 3UjY-QFBPNg | Bảo vệ chủ quyền, quyền lợi hợp pháp của Việt Nam ở Biển Đông, KNTT (Cô Thúy Địa).
+  - LpEcejcV1pM | Bảo vệ chủ quyền, quyền lợi hợp pháp của Việt Nam ở Biển Đông, Địa lí 8 KNTT (Giáo án SGK thống nhất).
 ---
 ## Mục tiêu
 - Trình bày được vị trí, vai trò của Biển Đông đối với Việt Nam về kinh tế, quốc phòng và môi trường.

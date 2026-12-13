@@ -8,6 +8,8 @@ images:
   - Văn Miếu, Đống Đa, Hà Nội, Vietnam - panoramio.jpg | Văn Miếu ở quận Đống Đa, Hà Nội
   - Văn Miếu, Đống Đa, Hà Nội, Vietnam - panoramio (7).jpg | Khung cảnh Văn Miếu ở Đống Đa, Hà Nội
 videos:
+  - 2HZ9BpxWgd0 | Nghĩa của một số từ, thành ngữ Hán Việt, Ngữ văn 8 trang 84 (Cô Ngọc Hà).
+  - uvO4yMFSGzg | Nghĩa của một số từ, thành ngữ Hán Việt, Ngữ văn 8 KNTT bài 4 (Luyện thi cùng cô Thu).
 ---
 ## Mục tiêu
 - Nhận biết và hiểu đúng nghĩa của các từ Hán Việt quen thuộc.

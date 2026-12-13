@@ -6,6 +6,8 @@ timanh: middle school Vietnamese classroom; grammar exercise book
 images:
   - General Reader (普通讀本 - Phổ thông độc bản) - Phạm Quang Sán (范光璨) Duy Tân 4 (維新四年, 1911) 04.jpg | Trang sách giáo khoa tiếng Việt xưa
 videos:
+  - 1QGaYsOYRNQ | Cụm danh từ, Ngữ văn 6 (Cô Trương San, VietJack).
+  - 1goE13b1bPc | Cụm động từ và cụm tính từ, Ngữ văn 6 KNTT (Học Bạn Ơi).
 ---
 ## Mục tiêu
 - Nhận biết và phân biệt được cụm danh từ, cụm động từ, cụm tính từ trong câu.

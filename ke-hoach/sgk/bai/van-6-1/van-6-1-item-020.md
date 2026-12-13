@@ -7,6 +7,8 @@ images:
   - Family Dinner.jpg | Cả gia đình cùng ngồi ăn bữa tối
   - Children playing at a community learning center where parents are teachers for their children 011.jpg | Trẻ em cùng chơi đồ chơi với nhau
 videos:
+  - 1deaC9yqCos | Ẩn dụ, Ngữ văn 6 (Cô Nguyễn Ngọc Anh, VietJack).
+  - LbaWQKosp3c | Nhận biết ẩn dụ, Ngữ văn 6 KNTT trang 47 (Thầy Liêm).
 ---
 ## Mục tiêu
 - Nhận biết và hiểu được tác dụng của biện pháp tu từ ẩn dụ trong văn bản.

@@ -8,6 +8,8 @@ images:
   - Logo of Nghĩa Lộ Town, Yên Bái Province, Việt Nam.svg | Logo thị xã Nghĩa Lộ, tỉnh Yên Bái.
   - Cây đại cổ.jpg | Cây đại cổ trên 700 tuổi gần chùa Hoa Yên.
 videos:
+  - 22w9pp_M_d8 | Biến đổi cấu trúc câu, Ngữ văn 9 KNTT tập 2 (Học Bạn Ơi).
+  - QJNYUKg8gJ8 | Biến đổi cấu trúc câu, Ngữ văn 9 KNTT (Kim Oanh - Học Văn - Văn Học).
 ---
 ## Mục tiêu
 - Biết các cách biến đổi cấu trúc câu.

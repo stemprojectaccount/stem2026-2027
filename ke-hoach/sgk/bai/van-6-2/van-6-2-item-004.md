@@ -9,6 +9,8 @@ images:
   - Hùng miếu kỉ niệm bi (雄廟紀念碑).jpg | Tấm bia đá khắc chữ cổ tại Đền Hùng
   - Hùng Vương từ khảo (雄王祠考).jpg | Trang sách cổ ghi chép về thời Hùng Vương
 videos:
+  - UtlfvW_IvZQ | Từ ghép và từ láy, Ngữ văn 6 KNTT (Học Bạn Ơi).
+  - 3jKlyuet4vk | Từ ghép và từ láy là gì, Ngữ văn 6 (VietJack).
 ---
 ## Mục tiêu
 - Phân biệt được từ ghép và từ láy, hiểu nghĩa của một số từ Hán Việt có yếu tố "giả".

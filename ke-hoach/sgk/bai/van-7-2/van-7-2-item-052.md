@@ -8,6 +8,8 @@ images:
   - Dense lianas in a tropical lowland coastal forest in Mindanao, Philippines 02.jpg | Dây leo dày đặc trong rừng nhiệt đới ở Philippines
   - Tropical evergreen jungle, Khao Lak, Thailand.jpg | Rừng nhiệt đới thường xanh ở Khao Lak, Thái Lan
 videos:
+  - biHbftk3tyQ | Số từ, Ngữ văn 7 (Kim Oanh).
+  - 7LGAUmK1KhQ | Số từ, Ngữ văn 7 bài 3 KNTT (Luyện thi cùng cô Thu).
 ---
 ## Mục tiêu
 - Hiểu rõ cách sử dụng và tác dụng của số từ trong văn bản.

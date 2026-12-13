@@ -6,6 +6,8 @@ timanh: vietnamese textbook; classroom learning
 images:
   - Escribe.jpg | Bàn tay viết chữ vào trang giấy trắng
 videos:
+  - 96166qq_mGM | Nghĩa của từ ngữ và cách giải thích nghĩa của từ, Ngữ văn 6 (VietJack).
+  - YK72_U1mFJ0 | Nghĩa của từ, Ngữ văn 6 (Cô Trương San).
 ---
 ## Mục tiêu
 - Hiểu rõ về nghĩa của từ ngữ và biết cách sử dụng từ loại trong văn bản.

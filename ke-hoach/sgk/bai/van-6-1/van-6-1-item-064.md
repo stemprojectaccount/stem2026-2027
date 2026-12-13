@@ -6,6 +6,8 @@ timanh: cave exploration; nature landscape
 images:
   - Son Doong Cave DB (2)-edited.jpg | Khối măng đá lớn trong hang Sơn Đoòng
 videos:
+  - LbaWQKosp3c | Nhận biết ẩn dụ, Ngữ văn 6 KNTT (Thầy Liêm).
+  - 1deaC9yqCos | Ẩn dụ, Ngữ văn 6 (Cô Nguyễn Ngọc Anh, VietJack).
 ---
 ## Mục tiêu
 - Nhận biết và hiểu được tác dụng của biện pháp tu từ ẩn dụ trong văn bản.

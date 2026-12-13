@@ -5,6 +5,8 @@ images:
   - Olivetti Lettera 82 portable mechanical typewriter.jpg | Máy chữ cơ Olivetti Lettera 82.
   - Typewriter-12 hg.jpg | Máy chữ Franklin của Mỹ.
 videos:
+  - xcYzKnlYByA | Các kiểu câu ghép và phương tiện nối các vế, Ngữ văn 9 tập 2 KNTT (Cô Ngọc Hà).
+  - 6apFL6SAdKg | Các kiểu câu ghép và phương tiện nối các vế, Ngữ văn 9 KNTT (Học Bạn Ơi).
 ---
 ## Mục tiêu
 - Phân biệt được câu ghép đẳng lập và câu ghép chính phụ.

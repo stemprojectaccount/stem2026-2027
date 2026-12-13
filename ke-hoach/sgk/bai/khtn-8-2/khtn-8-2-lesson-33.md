@@ -8,6 +8,8 @@ images:
   - Circulatory System en.svg | Sơ đồ hệ tuần hoàn đơn giản của người
   - Human heart model.jpg | Mô hình tim của người
 videos:
+  - wyi4NCLwpt8 | Máu và hệ tuần hoàn của cơ thể người, Bài 33 KNTT (VietJack THPT).
+  - FwO5gfZ0Ix4 | Máu và hệ tuần hoàn của cơ thể người, Bài 33 KNTT (THẦY LIÊM).
 ---
 ## Mục tiêu
 - Nêu được thành phần cấu tạo của máu và chức năng chính của máu trong cơ thể người.

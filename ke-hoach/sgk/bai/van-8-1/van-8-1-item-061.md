@@ -8,6 +8,8 @@ images:
   - Glynis Johns with baby on stage.png | Nữ diễn viên Glynis Johns trên sân khấu
   - Gordon Nelson, stage actor (SAYRE 7875).jpg | Diễn viên sân khấu Gordon Nelson
 videos:
+  - 7f4kRNcFjQw | Phân biệt nói mỉa và nghịch ngữ (Bờm Học Văn).
+  - 4x8mDYV_jaU | Biện pháp tu từ nói mỉa, nghịch ngữ (Ngữ Văn VN).
 ---
 ## Mục tiêu
 - Nhận biết và hiểu tác dụng của biện pháp tu từ nói mỉa trong văn bản hài.

@@ -14,6 +14,8 @@ images:
   - Workshop at Goodwood Boys Technical School(GN08913).jpg | Nhiều học sinh đang thực hành trong xưởng kỹ thuật, chuẩn bị tay nghề cho thị trường lao động.
   - Royal Air Force Technical Training Command, 1940-1945. CH1028.jpg | Giáo viên đang hướng dẫn kỹ thuật cho các học viên trong giờ học nghề tại xưởng.
 videos:
+  - _NMLEfA4FMo | Lao động và việc làm, Địa lí 9 Bài 3 KNTT (VietJack THPT).
+  - F3GJog34-rM | Lao động, việc làm và chất lượng cuộc sống, Địa lí 9 (OLM.VN).
 ---
 ## Mục tiêu
 - Trình bày được đặc điểm nguồn lao động và sự thay đổi cơ cấu sử dụng lao động ở nước ta.

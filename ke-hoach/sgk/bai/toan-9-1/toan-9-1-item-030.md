@@ -15,6 +15,8 @@ images:
   - Menisco 18mL-2.jpg | Ảnh chụp cận cảnh mặt khum chất lỏng tại vạch 18 mililít trên ống đong
   - 100 ml graduated cylinder.jpg | Ống đong thủy tinh dung tích 100 mililít có vạch chia dọc theo thân
 videos:
+  - e8p2loSxHaA | Pha chế dung dịch theo nồng độ, HĐTHTN KNTT (Giáo án SGK thống nhất).
+  - SEA5Ck-gKDM | Pha chế dung dịch theo nồng độ, tính lượng đường cần dùng (Lớp Học Trực Quan).
 ---
 ## Mục tiêu
 - Biết cách tính toán lượng chất tan và dung môi để pha chế dung dịch theo nồng độ phần trăm hoặc nồng độ mol yêu cầu.

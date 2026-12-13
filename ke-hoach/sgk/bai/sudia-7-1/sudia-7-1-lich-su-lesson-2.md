@@ -13,6 +13,8 @@ images:
   - America or the New World map by Theodor de Bry 1596.jpg | Bản đồ châu Mỹ cổ vẽ năm 1596
   - Ferdinand Magellan en Punta Arenas, Chile.jpg | Tượng đài nhà hàng hải Ma-gien-lăng
 videos:
+  - nEcE5ZgyVFY | Các cuộc phát kiến địa lí và hình thành quan hệ sản xuất TBCN ở Tây Âu, Lịch sử 7 KNTT (VietJack THPT).
+  - fiSsxtZwJco | Các cuộc phát kiến địa lí và hình thành quan hệ sản xuất TBCN, Bài 2 KNTT (VietJack Tiểu học & THCS).
 ---
 ## Mục tiêu
 - Trình bày được nguyên nhân, các chuyến đi chính và hệ quả của các cuộc phát kiến địa lí.

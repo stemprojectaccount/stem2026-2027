@@ -5,6 +5,8 @@ images:
   - Children's playground in the sanatorium park in Shklo.jpg | Sân chơi trẻ em trong công viên ở Shklo, Ukraina.
   - Luang Prabang SOS Children-s village 20110416-07.jpg | Làng trẻ em SOS ở Luang Prabang, Lào.
 videos:
+  - 4my5Z2aUw_E | Mở rộng thành phần chính của câu bằng cụm từ, Ngữ văn 7 KNTT (Luyện thi cùng cô Thu).
+  - uq3IJca4Jy4 | Dùng cụm chủ vị để mở rộng câu, Ngữ văn 7 (THCS Long Hoa).
 ---
 ## Mục tiêu
 - Nhận ra chủ ngữ, vị ngữ được mở rộng bằng cụm từ.

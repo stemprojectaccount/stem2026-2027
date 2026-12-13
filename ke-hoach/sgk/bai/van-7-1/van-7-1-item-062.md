@@ -8,6 +8,8 @@ images:
   - Dochoitrungthu01102017.jpg | Đồ chơi dịp Tết Trung Thu
   - Star-shaped lanterns.jpg | Làm đèn ông sao cho trẻ em dịp Trung Thu
 videos:
+  - hgWv62Yw2KA | Phân biệt ẩn dụ và hoán dụ (Học văn thật dễ).
+  - iAr5H3ztndg | Phân biệt ẩn dụ và hoán dụ, Ngữ văn 6 (HOCMAI THCS).
 ---
 ## Mục tiêu
 - Nhận biết và hiểu được tác dụng của phép ẩn dụ và hoán dụ trong văn bản.

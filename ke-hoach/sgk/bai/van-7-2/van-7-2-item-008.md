@@ -5,6 +5,8 @@ images:
   - Rice Farmer in Hoi An, Vietnam.jpg | Nông dân bên ruộng lúa ở Hội An.
   - Rice Cultivation Vietnam farmers.1024x768.jpg | Nông dân trồng lúa ở Việt Nam.
 videos:
+  - H7qfeBjhlnA | Biện pháp nói quá, Ngữ văn 7 (Kim Oanh).
+  - j1rP2t7MiuU | Nói quá, nói giảm nói tránh, Ngữ văn 7 (VietJack).
 ---
 ## Mục tiêu
 - Nhận ra biện pháp tu từ nói quá và giải thích được ý thật của câu.

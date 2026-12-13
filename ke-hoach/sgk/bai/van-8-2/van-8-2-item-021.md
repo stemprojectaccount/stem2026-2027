@@ -8,6 +8,8 @@ images:
   - Reading book Ada Zangemann school France 2024 06.jpg | Học sinh cùng nghiên cứu một cuốn sách
   - Reading book Ada Zangemann school France 2024 05.jpg | Học sinh đọc sách ở bàn học
 videos:
+  - MJT4cJgOr2c | Ôn tập các biện pháp tu từ, Ngữ văn 8 (VietJack THPT Official).
+  - yRKChAEuQQo | Biện pháp tu từ, Ngữ văn 8 KNTT trang 45-46 (Thầy Liêm).
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-8-tap-hai.4700085484
 ---

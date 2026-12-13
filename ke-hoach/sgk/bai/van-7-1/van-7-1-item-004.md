@@ -6,6 +6,8 @@ images:
   - Village children in Bangladesh.jpg | Trẻ em làng quê ở Bangladesh.
   - Himba children playing in a village in northern Namibia, 2007.jpg | Trẻ em tộc Himba chơi trong làng, Namibia.
 videos:
+  - fGJMvRhKkqY | Mở rộng trạng ngữ của câu bằng cụm từ, Ngữ văn 7 KNTT (Luyện thi cùng cô Thu).
+  - KufwP87Xflw | Mở rộng trạng ngữ của câu bằng cụm từ, Ngữ văn 7 KNTT (Kim Oanh).
 ---
 ## Mục tiêu
 - Mở rộng được trạng ngữ của câu bằng cụm từ và nêu được tác dụng.

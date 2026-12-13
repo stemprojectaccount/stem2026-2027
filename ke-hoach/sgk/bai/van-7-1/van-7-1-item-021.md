@@ -8,6 +8,8 @@ images:
   - Poetry Anthology, a book printed by the Espresso Book Machine.jpg | Sách Poetry Anthology in bằng máy in sách.
   - The Cambridge book of poetry and song (1882) (14779950072).jpg | Sách The Cambridge book of poetry and song, 1882.
 videos:
+  - WkRnOgwDOvc | Điệp ngữ, nhân hóa, so sánh, Ngữ văn 7 KNTT (Học Bạn Ơi).
+  - ZEqL8nEuUG8 | So sánh, nhân hóa, ẩn dụ, hoán dụ, Ngữ văn 6 (VietJack).
 ---
 ## Mục tiêu
 - Nhận biết và phân tích được tác dụng của biện pháp tu từ so sánh, nhân hoá, điệp ngữ trong câu thơ, đoạn văn.
