@@ -1,65 +1,71 @@
 ---
 id: van-7-2-item-023
 title: Dấu ấn Hồ Khanh (Nhật Văn)
-nguon: gemini
-timanh: cave exploration in vietnam; explorer with flashlight
 images:
 videos:
+sources:
+  - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-7-tap-hai.4700000210
 ---
 ## Mục tiêu
-- Hiểu được nội dung và ý nghĩa văn bản Dấu ấn Hồ Khanh của tác giả Nhật Văn.
-- Nhận biết đặc điểm của văn bản thông tin thuật lại sự việc theo trình tự thời gian.
+
+- Xác định thông tin quan trọng về Hồ Khanh và đóng góp của ông.
+- Giải thích cách chi tiết và hình ảnh làm nổi bật một nhân vật có thật.
 
 ## Kiến thức cần nhớ
-Em có bao giờ tự hỏi làm thế nào con người phát hiện ra những hang động kỳ vĩ ẩn sâu trong lòng đất chưa. Văn bản Dấu ấn Hồ Khanh kể về hành trình tình cờ tìm ra hang Sơn Đoòng, hang động lớn nhất thế giới, của một người thợ rừng tên Hồ Khanh tại Quảng Bình. 
 
-- Thể loại: Văn bản thông tin kết hợp yếu tố tự sự.
-- Nhân vật chính: Hồ Khanh, người có tình yêu đặc biệt với rừng và sự nhạy bén kỳ lạ với thiên nhiên.
-- Sự kiện chính: Hồ Khanh tình cờ phát hiện cửa hang lớn khi đi tìm trầm, rồi sau đó dẫn đoàn thám hiểm hang động Hoàng gia Anh vào sâu bên trong để khảo sát, công bố với thế giới.
-- Ý nghĩa: Ca ngợi sự đóng góp thầm lặng của những con người bình dị trong việc khám phá và bảo tồn các giá trị thiên nhiên của đất nước.
+Nhật Văn mở bài bằng việc giới thiệu vùng hang động Phong Nha – Kẻ Bàng. Từ địa danh nổi tiếng, người viết dẫn ta đến một người dân địa phương có công khám phá nhiều hang động. Nhan đề gợi câu hỏi về điều Hồ Khanh để lại trong hành trình ấy.
+
+Khi đi rừng kiếm sống, Hồ Khanh thường dành thời gian quan sát hang đá. Một lần trú mưa, ông để ý luồng khí mát và tiếng gió khác thường ở một cửa hang. Khi ấy, ông chưa biết mình đã gặp cửa hang Sơn Đoòng. Những cảm giác cụ thể khiến lần gặp gỡ tình cờ trở nên đáng nhớ.
+
+Về sau, hiểu biết địa hình và niềm say mê khám phá giúp ông trở thành người dẫn đường cho nhiều đoàn nghiên cứu. Quá trình tìm lại cửa hang cho thấy phát hiện tình cờ chỉ là điểm khởi đầu. Muốn đi xa hơn còn cần trí nhớ, sự kiên trì và hợp tác.
+
+Khi đọc ảnh kèm bài, em hãy xem chú thích để biết bức ảnh ghi lại địa điểm nào và sự kiện nào liên quan.
 
 ## Ví dụ
-**Ví dụ 1.** Xác định cách sắp xếp sự việc trong văn bản.
-Bước 1. Đọc kỹ văn bản và chú ý các mốc thời gian diễn ra sự việc.
-Bước 2. Nhận ra các sự kiện được kể theo trình tự thời gian từ lúc Hồ Khanh đi rừng, phát hiện hang đến khi đưa đoàn thám hiểm vào trong.
+
+**Từ chi tiết đến nhận xét.** Việc ghé vào hang để tránh mưa cho biết hoàn cảnh. Việc nhớ luồng khí và tiếng gió lại giúp ta nhận ra khả năng quan sát của Hồ Khanh. Hai chi tiết có vai trò khác nhau khi giới thiệu nhân vật.
 
 ## Dễ nhầm
-- Nhầm lẫn đây là truyện khoa học viễn tưởng trong khi đây là văn bản thông tin người thật việc thật.
+
+- Phân biệt lần đầu gặp cửa hang với thời điểm đoàn thám hiểm khảo sát hang.
+- Không gán công việc của cả đoàn cho một người.
 
 ## Tóm tắt
-- Hồ Khanh tình cờ phát hiện cửa hang Sơn Đoòng trong một lần đi rừng.
-- Sau nhiều năm, ông đã dẫn đường cho các chuyên gia hang động Anh vào khám phá hang.
-- Phát hiện này làm thay đổi nhận thức thế giới về hệ thống hang động tại Việt Nam.
+
+- Hồ Khanh am hiểu địa hình.
+- Óc quan sát giúp ông phát hiện dấu hiệu lạ.
+- Ông góp sức vào hoạt động nghiên cứu.
 
 ## Câu hỏi
-1. Văn bản Dấu ấn Hồ Khanh thuộc thể loại gì?
-A. Truyện ngắn khoa học viễn tưởng
-B. Văn bản thông tin thuật lại sự việc
-C. Thơ ca trữ tình kết hợp tự sự
-D. Kịch bản phim tài liệu lịch sử
+1. Tác giả tập trung giới thiệu ai?
+A. Một du khách
+B. Hồ Khanh
+C. Một nhà thơ
+D. Người chụp ảnh
 Đáp án: B
-Giải thích: Văn bản Dấu ấn Hồ Khanh cung cấp thông tin về một sự việc có thật, thuật lại quá trình phát hiện hang Sơn Đoòng theo trình tự thời gian, thuộc thể loại văn bản thông tin.
+Giải thích: Nhan đề và chuỗi sự việc đều hướng đến Hồ Khanh.
 
-2. Nhân vật chính trong văn bản là ai?
-A. Nhà thám hiểm nổi tiếng người Anh
-B. Người thợ rừng giàu kinh nghiệm Hồ Khanh
-C. Nhà khoa học nghiên cứu địa chất
-D. Người dẫn đường du lịch chuyên nghiệp
-Đáp án: C
-Giải thích: Nội dung văn bản xoay quanh nhân vật Hồ Khanh, một người thợ rừng có tình yêu và sự gắn bó sâu sắc với núi rừng Quảng Bình, người đã tìm ra cửa hang Sơn Đoòng.
-
-3. Hang động nào được nhắc đến trong văn bản có quy mô lớn nhất thế giới?
-A. Hang Én
-B. Hang Phong Nha
-C. Hang Sơn Đoòng
-D. Động Thiên Đường
+2. Ông dừng ở cửa hang ban đầu để làm gì?
+A. Chụp ảnh
+B. Đón đoàn
+C. Dựng nhà
+D. Trú mưa
 Đáp án: D
-Giải thích: Văn bản viết về hành trình phát hiện ra hang Sơn Đoòng, hang động tự nhiên lớn nhất thế giới nằm trong Vườn Quốc gia Phong Nha - Kẻ Bàng.
+Giải thích: Lần gặp cửa hang diễn ra tình cờ khi đi rừng.
 
-4. Ý nghĩa chính của văn bản là gì?
-A. Giới thiệu kỹ năng sinh tồn trong rừng sâu cho học sinh
-B. Phê phán hành động phá hoại cảnh quan thiên nhiên
-C. Ca ngợi sự đóng góp của con người trong khám phá thiên nhiên
-D. Tuyên truyền về lịch sử hình thành các dãy núi đá vôi
+3. Chi tiết nào cho thấy óc quan sát?
+A. Nhận ra khí mát và tiếng gió lạ
+B. Tên tác giả
+C. Số trang
+D. Tên bài
 Đáp án: A
-Giải thích: Văn bản ca ngợi Hồ Khanh và những người làm công tác khám phá, góp phần đưa kỳ quan thiên nhiên của đất nước ra thế giới.
+Giải thích: Ông chú ý những dấu hiệu đặc biệt của hang.
+
+4. Đọc chú thích ảnh giúp ích gì?
+A. Đếm dòng
+B. Tìm vần
+C. Hiểu ảnh liên quan đến sự kiện nào
+D. Đo tuổi nhân vật
+Đáp án: C
+Giải thích: Chú thích cung cấp bối cảnh của hình ảnh.
+

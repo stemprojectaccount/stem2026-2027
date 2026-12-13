@@ -1,63 +1,70 @@
 ---
 id: van-8-1-item-046
 title: Lễ xướng danh khoa Đinh Dậu (Trần Tế Xương)
-nguon: gemini
-timanh: satirical poetry exam scene; old school graduation Vietnam
 images:
 videos:
+sources:
+  - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-8-tap-mot.4700073646
 ---
 ## Mục tiêu
-- Hiểu được ý nghĩa châm biếm và tiếng cười trào phúng trong bài thơ Lễ xướng danh khoa Đinh Dậu của nhà thơ Trần Tế Xương.
-- Nhận diện được nghệ thuật lập luận, cách dùng từ ngữ sắc sảo và hình ảnh đối lập để phê phán xã hội thực dân phong kiến đương thời.
+
+- Phân tích cách Trần Tế Xương dựng cảnh trường thi bằng đảo ngữ và phép đối.
+- Nhận ra nỗi lo việc nước đằng sau tiếng cười.
 
 ## Kiến thức cần nhớ
-Khi em bước vào một kỳ thi quan trọng mà thấy cảnh trường thi hỗn loạn, giám thị lại là người ngoại quốc thì em sẽ cảm thấy thế nào. Bài thơ Lễ xướng danh khoa Đinh Dậu của Trần Tế Xương vẽ lại bức tranh kỳ thi năm Đinh Dậu khi thực dân Pháp xâm lược nước ta. 
-- Hoàn cảnh thi cử buổi giao thời nhố nhăng, quan lại thực dân phối hợp cùng triều đình phong kiến tổ chức thi cử hình thức.
-- Hình ảnh sĩ tử lôi thôi, nhếch nhác và quan mải miết hô hoán gò bó, thể hiện sự nhục nhã của nền nho học lúc bấy giờ.
-- Giọng điệu mỉa mai, cay đắng nhưng cũng chứa đựng nỗi đau xót lớn trước tình cảnh đất nước mất chủ quyền.
+
+Một buổi lễ xướng danh vốn dành để công bố và tôn vinh những người thi đỗ. Trong bài thơ thất ngôn bát cú của Trần Tế Xương, cảnh hiện ra lại khiến người đọc vừa buồn cười vừa chua xót.
+
+Hai câu đề cho biết khoa thi năm Đinh Dậu 1897 có sự kết hợp giữa trường thi Nam Định và Hà Nội. Cách nói về cảnh thi chung đã gợi cảm giác thiếu trật tự.
+
+Đến hai câu thực, nhà thơ đưa những từ gợi dáng vẻ luộm thuộm và âm thanh ồn ào lên đầu câu. Ta nhìn thấy sĩ tử với đồ đạc lỉnh kỉnh, nghe quan trường cố gọi lớn. Hai vế đối nhau khiến cả người thi lẫn người coi thi đều hiện lên thiếu vẻ trang nghiêm.
+
+Hai câu luận chuyển sang cảnh đón quan chức thực dân và người phụ nữ phương Tây. Sự phô trương ấy càng làm nổi bật tình cảnh của nền khoa cử đương thời. Hai câu cuối hướng tới người có tài, mời họ nhìn lại tình thế đất nước.
 
 ## Ví dụ
-**Ví dụ 1.** Phân tích hai câu thơ đề về cảnh trường thi có sự xuất hiện của người nước ngoài.
-Bước 1. Nhận diện hình ảnh quan cai quản người Pháp và quan sứ người Việt kết hợp lố bịch.
-Bước 2. Thấy rõ sự bất hợp lý khi kỳ thi chữ Hán của nước ta lại do người ngoại quốc giám sát.
+
+**Thử đổi trật tự từ.** Nếu nói sĩ tử xuất hiện rồi mới tả dáng điệu, người đọc chú ý trước hết đến con người. Khi đưa dáng điệu lên trước, nhà thơ khiến vẻ nhếch nhác đập ngay vào mắt. Đó là tác dụng của đảo ngữ.
 
 ## Dễ nhầm
-- Nhầm lẫn giữa tiếng cười chê bai cá nhân thông thường với tiếng cười trào phúng mang ý nghĩa phê phán xã hội mang tầm vóc lớn của Tú Xương.
+
+- Không dừng ở chuyện chê dáng vẻ thí sinh. Lời kết mở rộng mối quan tâm từ trường thi đến vận nước.
 
 ## Tóm tắt
-- Bài thơ là bức tranh châm biếm sâu cay về kỳ thi khoa Đinh Dậu.
-- Phê phán sự suy đồi của nền giáo dục phong kiến dưới ách đô hộ của thực dân Pháp.
-- Thể hiện tâm huyết và lòng yêu nước kín đáo mà sâu nặng của tác giả.
+
+- Cảnh thi thiếu trang nghiêm.
+- Đảo ngữ và phép đối tạo tiếng cười.
+- Lời kết bộc lộ nỗi đau thời thế.
 
 ## Câu hỏi
-1. Bài thơ Lễ xướng danh khoa Đinh Dậu được sáng tác bởi tác giả nào?
-A. Nguyễn Khuyến.
-B. Trần Tế Xương.
-C. Nguyễn Công Trứ.
-D. Hồ Chí Minh.
-Đáp án: B
-Giải thích: Bài thơ Lễ xướng danh khoa Đinh Dậu là tác phẩm nổi tiếng của nhà thơ Trần Tế Xương, người chuyên viết thơ trào phúng châm biếm xã hội.
-
-2. Sự kiện nào được nhà thơ đưa vào tâm điểm châm biếm trong tác phẩm?
-A. Buổi lễ đăng quang của vua triều đình phong kiến.
-B. Kỳ thi chữ Hán dưới sự kiểm soát của thực dân.
-C. Lễ hội mừng xuân diễn ra ở thành phố Nam Định.
-D. Cuộc thi tài năng văn chương giữa các nhà nho.
-Đáp án: A
-Giải thích: Tác phẩm tập trung châm biếm cảnh thi cử nhố nhăng trong buổi lễ xướng danh khoa thi Đinh Dậu khi thực dân Pháp đã đặt ách thống trị.
-
-3. Biện pháp nghệ thuật nào được sử dụng rất thành công trong bài thơ để tạo tiếng cười?
-A. Sử dụng từ Hán Việt cổ kết hợp với từ ngữ dân gian phóng đại.
-B. Dùng hình ảnh so sánh tĩnh tại kết hợp miêu tả thiên nhiên.
-C. Sử dụng nhiều điển tích Trung Hoa phức tạp và khó hiểu.
-D. Tạo sự đối lập trào phúng giữa hình thức nghiêm trang và bản chất lố bịch.
-Đáp án: D
-Giải thích: Tác giả tạo ra sự đối lập sâu sắc giữa một sự kiện trọng đại của triều đình với thực tế nhếch nhác, nhố nhăng để gây tiếng cười châm biếm.
-
-4. Thái độ chủ đạo của Trần Tế Xương qua bài thơ này là gì?
-A. Ngợi ca truyền thống học tập và khoa cử của cha ông.
-B. Tự hào về sự đổi mới trong giáo dục thời kỳ giao thời.
-C. Mỉa mai, cay đắng trước thực trạng buồn của đất nước.
-D. Thờ ơ, bàng quan trước những thay đổi của thời cuộc.
+1. Lễ xướng danh nhằm làm gì?
+A. Phát đề
+B. Chọn chỗ ngồi
+C. Công bố người đỗ
+D. Đăng kí thi
 Đáp án: C
-Giải thích: Đằng sau tiếng cười trào phúng là thái độ mỉa mai, cay đắng và nỗi đau xót của nhà thơ trước cảnh nước mất nhà tan, đạo lý suy đồi.
+Giải thích: Tên người thi đỗ được xướng lên trong lễ.
+
+2. Hai câu thực đặt những ai trong thế đối?
+A. Sĩ tử và quan trường
+B. Hai người bạn
+C. Thầy và cha mẹ
+D. Hai nhà thơ
+Đáp án: A
+Giải thích: Một câu tả người thi, một câu tả người coi thi.
+
+3. Đưa từ gợi dáng vẻ lên trước chủ thể là gì?
+A. Nói giảm
+B. Đảo ngữ
+C. Ẩn dụ
+D. Chơi chữ
+Đáp án: B
+Giải thích: Trật tự thông thường được thay đổi để nhấn mạnh.
+
+4. Lời kết hướng người đọc nghĩ đến điều gì?
+A. Màu áo
+B. Thời tiết
+C. Giá giấy
+D. Tình cảnh đất nước
+Đáp án: D
+Giải thích: Tác giả gọi người có tài nhìn lại vận nước.
+

@@ -1,64 +1,71 @@
 ---
 id: van-7-2-item-049
 title: Thực hành tiếng Việt
-nguon: gemini
-timanh: Vietnamese classroom; student studying grammar
 images:
 videos:
+sources:
+  - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-7-tap-hai.4700000210
 ---
 ## Mục tiêu
-- Hiểu rõ về từ Hán Việt và cách mở rộng vốn từ vựng liên quan đến thiên nhiên.
-- Biết cách sử dụng từ Hán Việt đúng ngữ cảnh trong văn bản viết và nói hàng ngày.
+
+- Nhận biết vị trí và chức năng của cước chú.
+- Phân biệt trích dẫn nguyên văn, thuật lại ý và ghi tài liệu tham khảo.
 
 ## Kiến thức cần nhớ
-Khi em đọc các văn bản viết về thiên nhiên, em sẽ gặp những từ Hán Việt rất trang trọng và súc tích. Chẳng hạn, khi nói về vẻ đẹp của đất nước, ta dùng từ sơn thủy thay cho núi sông. 
 
-- Từ Hán Việt là những từ gốc Hán được người Việt mượn và phát âm theo cách của tiếng Việt.
-- Yếu tố Hán Việt tạo nên từ ghép có tính khái quát cao và sắc thái biểu cảm rõ nét.
-- Biết nghĩa của các yếu tố cấu tạo giúp em hiểu chính xác và nhanh chóng từ Hán Việt mới.
+Khi đọc một bài có nhiều tên riêng và thuật ngữ, ta thường gặp những con số nhỏ đặt ngay sau một từ. Hãy tìm số tương ứng ở chân trang để xem lời giải thích. Phần ghi chú đặt ở chân trang gọi là cước chú.
+
+Cước chú có thể giải thích nghĩa của từ, giới thiệu ngắn gọn một nhân vật hoặc bổ sung thông tin về sự việc. Nhờ đặt ở cuối trang, lời giải thích vẫn dễ tìm mà không làm đứt mạch trình bày chính. Khi viết, đặt kí hiệu sát nội dung cần chú thích và dùng cùng kí hiệu ở phần giải thích.
+
+Khi sử dụng tài liệu của người khác, em cần cho biết nguồn. Nếu giữ nguyên lời, hãy đặt phần trích ngắn trong dấu ngoặc kép và ghi rõ xuất xứ. Nếu diễn đạt lại ý bằng lời mình, vẫn cần chỉ rõ ý đó lấy từ đâu.
+
+Danh mục tài liệu tham khảo thường đặt cuối bài. Với sách, cần ghi các thông tin giúp tìm lại sách như tác giả, tên sách, nhà xuất bản và năm xuất bản.
 
 ## Ví dụ
-**Ví dụ 1.** Em phân tích từ Hán Việt thiên nhiên trong câu văn miêu tả phong cảnh núi rừng.
-Bước 1. Xác định hai yếu tố cấu thành gồm thiên nghĩa là trời và nhiên nghĩa là tự nhiên.
-Bước 2. Ghép nghĩa lại để hiểu từ chỉ toàn bộ thế giới tự nhiên không do con người tạo ra.
+
+**Thực hành với từ “thủy triều”.** Đặt số 1 nhỏ sau từ này. Ở chân trang, ghi cùng số và giải thích ngắn gọn rằng đó là hiện tượng mực nước biển lên xuống theo chu kì. Nếu dùng định nghĩa từ một cuốn từ điển, nhớ ghi thông tin nguồn.
 
 ## Dễ nhầm
-- Nhầm lẫn giữa nghĩa của các yếu tố Hán Việt đồng âm khác nghĩa.
-- Dùng từ Hán Việt sai hoàn cảnh khiến câu văn trở nên quá cứng nhắc.
+
+- Đừng dùng số chú thích không khớp với phần giải thích.
+- Không đặt lời mình diễn đạt lại trong ngoặc kép như lời nguyên văn.
 
 ## Tóm tắt
-- Từ Hán Việt làm phong phú thêm cho kho tàng ngôn ngữ tiếng Việt của chúng ta.
-- Sử dụng đúng từ Hán Việt giúp câu văn thêm trang trọng và giàu sức gợi cảm.
+
+- Cước chú bổ sung thông tin.
+- Kí hiệu nối từ với chú thích.
+- Ghi nguồn giúp người khác tra cứu.
 
 ## Câu hỏi
-1. Từ nào dưới đây là từ Hán Việt chỉ cảnh đẹp của núi non và sông ngòi?
-A. Non nước
-B. Núi sông
-C. Sơn thủy
-D. Đất trời
-Đáp án: C
-Giải thích: Sơn thủy là từ Hán Việt, trong đó sơn là núi và thủy là nước, dùng để chỉ cảnh đẹp thiên nhiên.
-
-2. Yếu tố nào sau đây có nghĩa là cây cối khi kết hợp vào từ Hán Việt?
-A. Lâm
-B. Thủy
-C. Sơn
-D. Hỏa
-Đáp án: A
-Giải thích: Lâm là yếu tố Hán Việt có nghĩa là rừng, thường chỉ cây cối tập trung thành vùng lớn.
-
-3. Trong các từ sau, từ nào không phải là từ Hán Việt?
-A. Thiên nhiên
-B. Môi trường
-C. Cây cỏ
-D. Sinh thái
-Đáp án: D
-Giải thích: Cây cỏ là từ thuần Việt, các từ còn lại đều là từ Hán Việt mượn từ tiếng nước ngoài.
-
-4. Việc sử dụng từ Hán Việt trong văn bản viết về thiên nhiên mang lại tác dụng gì?
-A. Giúp câu văn thêm gần gũi và giản dị
-B. Tạo sắc thái trang trọng và biểu cảm cao
-C. Làm cho người đọc khó hiểu nội dung hơn
-D. Thay thế hoàn toàn cho các từ thuần Việt
+1. Cước chú thường ở đâu?
+A. Bìa sau
+B. Chân trang
+C. Gáy sách
+D. Trang bìa
 Đáp án: B
-Giải thích: Từ Hán Việt mang lại sắc thái trang trọng, giúp văn bản trở nên súc tích và giàu cảm xúc hơn.
+Giải thích: Cước chú nằm dưới phần nội dung chính của trang.
+
+2. Điều gì nối từ khó với lời giải thích?
+A. Cùng kí hiệu
+B. Cùng số chữ
+C. Cùng màu giấy
+D. Cùng độ dài
+Đáp án: A
+Giải thích: Kí hiệu tương ứng giúp tìm đúng chú thích.
+
+3. Nếu diễn đạt ý của người khác bằng lời mình, em cần làm gì?
+A. Giấu tên tác giả
+B. Nhận là ý riêng
+C. Ghi nguồn
+D. Đặt toàn bài trong ngoặc kép
+Đáp án: C
+Giải thích: Cách diễn đạt thay đổi nhưng ý vẫn đến từ tài liệu.
+
+4. Thông tin nào giúp tìm lại sách?
+A. Màu bàn
+B. Giờ đọc
+C. Tên người mượn
+D. Tên sách và tác giả
+Đáp án: D
+Giải thích: Đây là các dữ liệu nhận diện tài liệu.
+

@@ -1,62 +1,69 @@
 ---
 id: van-8-1-item-048
 title: Lai Tân (Hồ Chí Minh)
-nguon: gemini
-timanh: Ho Chi Minh poem; classical Chinese poetry
 images:
 videos:
+sources:
+  - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-8-tap-mot.4700073646
 ---
 ## Mục tiêu
-- Hiểu được giá trị hiện thực và tinh thần châm biếm sâu cay của bài thơ Lai Tân qua ngòi bút Chủ tịch Hồ Chí Minh.
-- Nắm vững nghệ thuật trào phúng đặc sắc như kết cấu đảo ngược và giọng điệu mỉa mai.
+
+- Xác định cách sắp xếp hình ảnh các chức dịch ở Lai Tân.
+- Giải thích ý nghĩa mỉa mai của lời nhận xét cuối bài.
 
 ## Kiến thức cần nhớ
-Khi em đọc một bài thơ trào phúng viết bằng chữ Hán như Lai Tân, em sẽ thấy sự châm biếm nhẹ nhàng nhưng thấm thía về bộ máy cai trị thời phong kiến suy đồi.
 
-- Hoàn cảnh sáng tác: Viết trong thời gian Hồ Chí Minh bị giam giữ tại các nhà tù của Tưởng Giới Thạch ở Quảng Tây, Trung Quốc.
-- Chủ đề: Phơi bày bộ mặt thật nhũng nhiễu, tham nhũng và vô trách nhiệm của bọn quan lại địa phương từ nhà lao đến huyện lỵ.
-- Nghệ thuật: Sử dụng thể thơ thất ngôn chuẩn mực, kết hợp lối viết châm biếm thâm trầm, cấu trúc bài thơ mang tính đả kích trực diện.
+*Lai Tân* là bài thơ trong tập *Nhật kí trong tù* của Hồ Chí Minh. Chỉ với bốn câu, tác giả phác ra một bức tranh về bộ máy cai quản ở một địa phương. Khi đọc, em hãy chú ý người được nhắc đến, công việc đáng lẽ họ phải làm và hành động thực tế của họ.
+
+Ba câu đầu lần lượt giới thiệu ban trưởng nhà giam, cảnh trưởng và huyện trưởng. Người phụ trách nhà giam lại thường xuyên đánh bạc. Người giải tù lợi dụng nhiệm vụ để kiếm chác. Đến huyện trưởng, người đọc chỉ thấy cảnh chong đèn làm việc mà chưa thấy ông xử lí những chuyện sai trái vừa kể.
+
+Câu cuối bất ngờ đưa ra nhận xét rằng địa phương vẫn yên ổn. Nếu tách riêng, lời này nghe như một lời khen. Đặt sau ba câu trước, nó khiến người đọc nhận ra điều bất thường đã trở thành chuyện thường ngày. Giọng kể bình thản tạo nên sức châm biếm.
 
 ## Ví dụ
-**Ví dụ 1.** Em phân tích cách nhà thơ miêu tả cảnh nhà giam ở hai câu đầu để thấy sự bất hợp lý.
-Bước 1. Quan nhà giam không lo quản lý trật tự mà lại đánh bạc, còn nhà thơ là người bị tù lại phải đi đánh mõ báo canh.
+
+**Thử thay lời kết bằng một lời lên án trực tiếp.** Người đọc sẽ biết ngay thái độ của tác giả nhưng không còn phải tự phát hiện mâu thuẫn. Trong bài thơ, khoảng cách giữa vẻ yên ổn được nói đến và sự việc thực tế khiến tiếng cười thêm sâu cay.
 
 ## Dễ nhầm
-- Nhầm lẫn mục đích của bài thơ chỉ là kể chuyện vui trong tù mà không nhận ra đây là tiếng châm biếm sâu sắc tố cáo cả một hệ thống cai trị thối nát.
+
+- Không tự gán cho huyện trưởng một hành vi cụ thể mà câu thơ chưa xác nhận.
+- Đọc lời kết trong quan hệ với ba câu trước.
 
 ## Tóm tắt
-- Bài thơ Lai Tân khắc họa bức tranh châm biếm châm biếm bộ máy cai trị từ trưởng nhà giam đến quan huyện đều bê trễ và nhũng nhiễu.
-- Tác phẩm thể hiện tài năng nghệ thuật trào phúng độc đáo và tinh thần lạc quan, sắc sảo của Chủ tịch Hồ Chí Minh trong hoàn cảnh ngục tù.
+
+- Ba câu đầu kể việc.
+- Câu cuối tạo nghịch lí.
+- Giọng thản nhiên làm nổi bật ý phê phán.
 
 ## Câu hỏi
-1. Bài thơ Lai Tân được viết trong hoàn cảnh nào của tác giả?
-A. Khi Chủ tịch Hồ Chí Minh đang đi khảo sát thực tế tại các vùng nông thôn.
-B. Khi nhà thơ bị chính quyền Tưởng Giới Thạch bắt giam oan ở Trung Quốc.
-C. Lúc Người tham gia giảng dạy lớp huấn luyện cán bộ cách mạng ở biên giới.
-D. Thời điểm Người chuẩn bị trở về nước để trực tiếp lãnh đạo phong trào.
-Đáp án: B
-Giải thích: Bài thơ được sáng tác khi Chủ tịch Hồ Chí Minh bị giam cầm trong các nhà lao của Tưởng Giới Thạch tại tỉnh Quảng Tây.
-
-2. Đối tượng chính bị đưa ra châm biếm, đả kích trong bài thơ là ai?
-A. Những người lính canh gác ngục thất nghèo khổ.
-B. Tầng lớp thương nhân buôn bán nhỏ ở chợ huyện.
-C. Bọn quan lại cai trị từ nhà giam đến huyện lỵ.
-D. Những người bạn tù cùng chung cảnh ngộ với tác giả.
-Đáp án: C
-Giải thích: Tác giả tập trung châm biếm bộ máy công quyền từ trưởng nhà giam đến quan huyện với lối sống bê tha, vô trách nhiệm.
-
-3. Biện pháp nghệ thuật nào nổi bật nhất được sử dụng trong bài thơ Lai Tân?
-A. Phóng đại quy mô sự việc kết hợp so sánh trực tiếp.
-B. Ẩn dụ tượng trưng mang màu sắc lãng mạn cao độ.
-C. Trào phúng thâm trầm qua giọng điệu mỉa mai, châm biếm.
-D. Liệt kê các số liệu cụ thể để tố cáo tội ác của kẻ thù.
+1. Bài thơ thuộc tập nào?
+A. Nhật kí trong tù
+B. Gió đầu mùa
+C. Việt Bắc
+D. Lửa thiêng
 Đáp án: A
-Giải thích: (Dự phòng cho phương án khác, thực tế giải thích C) Tác phẩm sử dụng nghệ thuật trào phúng sắc sảo với giọng điệu mỉa mai để lật tẩy bản chất thối nát của bộ máy cai trị.
+Giải thích: Đây là tác phẩm trong tập thơ viết khi Hồ Chí Minh bị giam ở Trung Quốc.
 
-4. Từ Lai Tân ở nhan đề bài thơ mang ý nghĩa mỉa mai như thế nào?
-A. Chỉ tên một địa danh có thật nhưng lại mang nghĩa là lại tân trang, đổi mới.
-B. Là tên một nhà tù lớn nhưng thực chất lại là nơi tự do tự tại cho quan lại.
-C. Tên một vùng đất mới được khai phá nhưng lại nghèo nàn và lạc hậu nhất.
-D. Chỉ tên một huyện nhỏ nhưng mang ý nghĩa là đến đây rồi mọi thứ đều mới.
+2. Ai được nhắc ở câu thứ ba?
+A. Người tù
+B. Cảnh trưởng
+C. Ban trưởng
+D. Huyện trưởng
 Đáp án: D
-Giải thích: Lai Tân có nghĩa là đến đây thì mọi thứ đều mới, nhưng thực tế qua cái nhìn của nhà thơ thì mọi thói hư tật xấu vẫn y nguyên, thậm chí tệ hơn.
+Giải thích: Ba chức danh xuất hiện theo thứ tự từ nhà giam đến huyện.
+
+3. Vì sao lời cuối mang ý mỉa mai?
+A. Vì có nhiều màu sắc
+B. Vì trái với các sự việc phía trước
+C. Vì chỉ tả cảnh
+D. Vì có lời đối thoại
+Đáp án: B
+Giải thích: Lời nhận xét yên ổn tương phản với sai trái đã kể.
+
+4. Giọng điệu bề mặt của bài nổi bật ở nét nào?
+A. Hoảng hốt
+B. Nức nở
+C. Bình thản
+D. Hô hào
+Đáp án: C
+Giải thích: Tác giả kể việc ngắn gọn, để mâu thuẫn tự bộc lộ.
+
