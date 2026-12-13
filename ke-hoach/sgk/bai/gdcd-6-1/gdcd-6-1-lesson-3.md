@@ -1,0 +1,87 @@
+---
+id: gdcd-6-1-lesson-3
+title: Siêng năng, kiên trì
+timanh: student studying desk; rice farmers Vietnam
+images:
+videos:
+  - XPVK0S__2_k | Giảng lại cả bài, hợp để nghe trước khi em lập kế hoạch rèn luyện.
+---
+## Mục tiêu
+- Phân biệt được siêng năng và kiên trì, nhận ra biểu hiện của hai đức tính này.
+- Lập được một kế hoạch nhỏ để rèn luyện và đánh giá được mình, được bạn.
+
+## Kiến thức cần nhớ
+Thầy Nguyễn Ngọc Ký bị liệt hai tay từ nhỏ. Thầy tập viết bằng chân: chân bị chuột rút, chữ nguệch ngoạc, giấy rách, nhưng thầy vẫn tập mỗi ngày. Sau này thầy trở thành nhà giáo. Câu chuyện có cả hai đức tính của bài: ngày nào cũng làm, và gặp khó vẫn không bỏ.
+
+**Siêng năng** là làm việc tự giác, cần cù, chịu khó và thường xuyên.
+
+**Kiên trì** là quyết tâm làm đến cùng, giữ vững ý chí dù gặp khó khăn, trở ngại.
+
+| Lĩnh vực | Siêng năng | Kiên trì |
+|---|---|---|
+| Học tập | Tự học bài mỗi tối, không đợi nhắc | Bài khó thì thử cách khác, chưa bỏ |
+| Lao động | Làm việc nhà đều đặn | Làm xong việc mới nghỉ |
+| Cuộc sống | Tập thể dục hằng ngày | Tập bơi tới khi bơi được |
+
+Trái với siêng năng, kiên trì là lười biếng, ỷ lại, làm qua loa, chóng chán, bỏ dở giữa chừng.
+
+**Ý nghĩa.** Siêng năng, kiên trì giúp con người thành công trong công việc và cuộc sống. Người siêng năng, kiên trì được mọi người tin tưởng, yêu quý.
+
+**Cách rèn luyện:**
+- Chọn một mục tiêu rõ ràng, vừa sức.
+- Chia nhỏ việc, đặt giờ cố định mỗi ngày.
+- Đánh dấu vào lịch để thấy mình tiến bộ.
+- Khi nản, đổi cách làm hoặc nhờ người giúp, không bỏ mục tiêu.
+
+## Ví dụ
+**Ví dụ 1.** Hùng muốn thuộc thêm 300 từ tiếng Anh trong 10 tuần. Giúp Hùng lập kế hoạch.
+Bước 1. Chia theo tuần: 300 từ chia 10 tuần là 30 từ mỗi tuần.
+Bước 2. Chia theo ngày: mỗi ngày 5 từ, học 6 ngày là đủ 30 từ, ngày thứ bảy ôn lại.
+Bước 3. Theo dõi: học xong ngày nào đánh dấu ngày đó. Hôm nào lỡ thì học bù ngay hôm sau.
+
+**Ví dụ 2.** Mai tập đàn được một tuần, tay đau và bản nhạc vẫn vấp. Mai định bỏ.
+Bước 1. Tìm nguyên nhân: Mai tập cả bản nhạc dài một lúc nên mệt và sai nhiều.
+Bước 2. Đổi cách làm: mỗi ngày tập 20 phút, chỉ tập một đoạn ngắn thật chậm, quen tay mới sang đoạn sau.
+Bước 3. Nhận xét: Mai giữ mục tiêu và đổi cách tập, như vậy là kiên trì.
+
+## Dễ nhầm
+- Nghĩ siêng năng là làm thật nhiều trong một hôm. Học dồn cả đêm trước ngày kiểm tra không phải siêng năng, vì thiếu sự đều đặn.
+- Lẫn kiên trì với cố chấp. Người kiên trì sẵn sàng đổi cách làm khi thấy sai. Người cố chấp biết sai vẫn làm theo cách cũ.
+
+## Tóm tắt
+- Siêng năng là tự giác, chịu khó, làm việc thường xuyên.
+- Kiên trì là quyết tâm làm đến cùng dù gặp khó khăn.
+- Muốn rèn luyện, em chọn mục tiêu vừa sức, chia nhỏ việc và làm đều mỗi ngày.
+
+## Câu hỏi
+1. Bạn nào dưới đây là người siêng năng?
+A. Nga tự giác ôn bài mỗi tối dù không có ai nhắc
+B. Bình chỉ chịu quét nhà khi được mẹ cho tiền
+C. Sơn thức cả đêm học dồn trước ngày kiểm tra
+D. Hà làm bài qua loa cho kịp giờ xem phim
+Đáp án: A
+Giải thích: Siêng năng cần tự giác và thường xuyên. Nga có đủ cả hai, ba bạn còn lại thiếu ít nhất một điều.
+
+2. An tập bơi hai tuần mà người vẫn chưa nổi. Việc làm nào thể hiện sự kiên trì?
+A. Nghỉ tập vì cho rằng mình không có năng khiếu
+B. Nói với bạn là mình biết bơi rồi cho đỡ ngại
+C. Nhờ thầy chỉ lỗi sai rồi tiếp tục tập đều đặn
+D. Chuyển sang môn khác dễ hơn để nhanh giỏi
+Đáp án: C
+Giải thích: An vẫn giữ mục tiêu và tìm cách sửa lỗi để đi đến cùng. Nghỉ tập, nói dối hay đổi môn đều là bỏ dở.
+
+3. Câu tục ngữ nào khuyên con người kiên trì?
+A. Lá lành đùm lá rách
+B. Có công mài sắt, có ngày nên kim
+C. Ăn quả nhớ kẻ trồng cây
+D. Uống nước nhớ nguồn
+Đáp án: B
+Giải thích: Mài sắt thành kim cần rất nhiều thời gian và quyết tâm. Câu A nói về giúp đỡ nhau, câu C và D nói về lòng biết ơn.
+
+4. Nhóm em nhận chăm vườn rau. Sau một tuần, nhiều bạn chán vì rau lớn chậm. Nhóm trưởng nên làm gì?
+A. Một mình làm hết để khỏi phải nhắc các bạn
+B. Xin cô cho nhóm thôi chăm vườn vì mất thời gian
+C. Nhổ hết rau rồi mua cây lớn về trồng cho nhanh
+D. Chia lịch tưới từng ngày và cùng ghi lại rau lớn lên
+Đáp án: D
+Giải thích: Có lịch rõ ràng thì ai cũng làm đều, ghi lại sự thay đổi thì cả nhóm thấy kết quả và bớt nản. Làm thay hay bỏ dở đều không rèn được sự kiên trì cho nhóm.

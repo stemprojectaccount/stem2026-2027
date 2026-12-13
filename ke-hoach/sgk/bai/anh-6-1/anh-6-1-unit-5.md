@@ -1,0 +1,103 @@
+---
+id: anh-6-1-unit-5
+title: Natural wonders of viet nam
+timanh: Ha Long Bay; hiking compass
+images:
+videos:
+---
+## Mục tiêu
+- Gọi tên được cảnh thiên nhiên và đồ dùng cần mang khi đi xa.
+- Dùng đúng từ chỉ số lượng với danh từ đếm được, không đếm được; nêu được quy định bằng must và mustn't.
+
+## Kiến thức cần nhớ
+Cuối tuần lớp em đi thăm một thác nước. Em nhận việc viết danh sách đồ mang theo và vài quy định an toàn. Unit 5 cho em đúng những từ và mẫu câu ấy.
+
+**Từ vựng**
+
+| Từ | Phiên âm | Nghĩa |
+|---|---|---|
+| natural wonder | /ˌnætʃrəl ˈwʌndə/ | kì quan thiên nhiên |
+| island | /ˈaɪlənd/ | hòn đảo |
+| waterfall | /ˈwɔːtəfɔːl/ | thác nước |
+| desert | /ˈdezət/ | sa mạc |
+| valley | /ˈvæli/ | thung lũng |
+| landscape | /ˈlændskeɪp/ | phong cảnh |
+| backpack | /ˈbækpæk/ | ba lô |
+| compass | /ˈkʌmpəs/ | la bàn |
+| suncream | /ˈsʌnkriːm/ | kem chống nắng |
+| plaster | /ˈplɑːstə/ | băng dán vết thương |
+
+**Danh từ đếm được và không đếm được.** Danh từ đếm được có số ít và số nhiều: an island, two islands. Danh từ không đếm được không có số nhiều và không đi với a, an: water, suncream, time.
+
+| Ý muốn nói | Đếm được số nhiều | Không đếm được |
+|---|---|---|
+| Hỏi số lượng | **How many** bottles? | **How much** water? |
+| Nhiều | **many** rocks | **much** time |
+| Một vài, một ít | **a few** plasters | **a little** suncream |
+| Một số | **some** boats | **some** food |
+
+**Must và mustn't**
+- must + động từ gốc: việc bắt buộc hoặc rất cần làm. You **must bring** enough water.
+- mustn't + động từ gốc: việc bị cấm. You **mustn't litter** in the forest.
+
+Hai từ này giữ nguyên với mọi chủ ngữ: I must, she must, they must.
+
+**Phát âm**
+- /t/: đầu lưỡi chạm lợi trên rồi bật hơi, cổ họng không rung: tent, waterfall, time.
+- /d/: vị trí lưỡi như trên nhưng cổ họng rung: desert, guide, island.
+
+**Hẹn gặp**
+- "Let's go to the waterfall this Sunday." "Great! What time can we meet?"
+- "How about 8 a.m. at the school gate?" "That's fine. See you then."
+
+## Ví dụ
+**Ví dụ 1.** Choose many or much: "How ...... bottles do we need? How ...... water is there in each bottle?"
+Bước 1. Bottles đếm được, đang ở số nhiều, dùng **many**.
+Bước 2. Water không đếm được, dùng **much**.
+
+**Ví dụ 2.** Tấm biển ở hang động vẽ hình mẩu rác bị gạch chéo. Viết quy định bằng tiếng Anh.
+Bước 1. Gạch chéo nghĩa là cấm, chọn mustn't.
+Bước 2. Sau mustn't là động từ gốc litter, không có to.
+Bước 3. Viết câu: **You mustn't litter in the cave.**
+
+## Dễ nhầm
+- Mustn't nghĩa là "không được phép", không phải "không cần".
+- Desert /ˈdezət/ là sa mạc. Dessert /dɪˈzɜːt/ là món tráng miệng. Chữ s trong island không đọc.
+
+## Tóm tắt
+- Many, a few đi với danh từ đếm được số nhiều; much, a little đi với danh từ không đếm được.
+- Must + động từ gốc là bắt buộc, mustn't + động từ gốc là cấm.
+- /t/ không rung cổ họng, /d/ có rung.
+
+## Câu hỏi
+1. It's very hot today, so we need ...... suncream.
+A. many
+B. a few
+C. some
+D. an
+Đáp án: C
+Giải thích: Suncream không đếm được nên không đi với many, a few, an. Some dùng được với danh từ không đếm được.
+
+2. A sign in the cave says: "Don't touch the rocks!" What does it mean?
+A. You mustn't touch the rocks.
+B. You must touch the rocks.
+C. You can touch a few rocks.
+D. You must bring some rocks.
+Đáp án: A
+Giải thích: Biển báo cấm chạm vào đá, nên dùng mustn't + touch.
+
+3. Which word has the sound /t/?
+A. island
+B. waterfall
+C. wonder
+D. guide
+Đáp án: B
+Giải thích: Waterfall có chữ t đọc là /t/. Island, wonder, guide đều có âm /d/.
+
+4. "Let's visit the waterfall on Sunday." "Great! What time can we meet?" "......"
+A. I don't have a compass or a backpack.
+B. It's a very beautiful waterfall.
+C. We mustn't swim near the waterfall.
+D. How about 8 a.m. at the school gate?
+Đáp án: D
+Giải thích: Bạn hỏi giờ gặp, nên câu trả lời phải đưa ra giờ và nơi hẹn.
