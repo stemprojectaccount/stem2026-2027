@@ -17,10 +17,16 @@ export function LessonImages({ images }: { images?: LessonImage[] }) {
   }, [big]);
   const shown = (images || []).filter((x) => !broken.has(x.src));
   if (!shown.length) return null;
+  const strip = shown.length > 2; // many pictures: one row to swipe or scroll, so the lesson text stays close
   return (
-    <div data-no-speech className={`not-prose my-6 grid gap-4 ${shown.length > 1 ? "sm:grid-cols-2" : ""}`}>
+    <div data-no-speech className="not-prose my-6">
+      {strip && <p className="mb-2 text-[15px] font-semibold text-[#0f766e]">{shown.length} ảnh minh hoạ, kéo ngang để xem hết</p>}
+      <div
+        {...(strip ? { tabIndex: 0, role: "group", "aria-label": `${shown.length} ảnh minh hoạ` } : {})}
+        className={strip ? "flex snap-x gap-4 overflow-x-auto pb-3 focus-visible:outline-3 focus-visible:outline-[#fbbf24]" : `grid gap-4 ${shown.length > 1 ? "sm:grid-cols-2" : ""}`}
+      >
       {shown.map((img) => (
-        <figure key={img.src} className="m-0 flex flex-col overflow-hidden rounded-xl border border-slate-200 bg-white">
+        <figure key={img.src} className={`m-0 flex flex-col overflow-hidden rounded-xl border border-slate-200 bg-white ${strip ? "w-[84%] shrink-0 snap-start sm:w-[46%]" : ""}`}>
           <button type="button" onClick={() => setBig(img)} aria-label={`Phóng to ảnh: ${img.caption}`} className="flex flex-1 cursor-zoom-in items-center justify-center bg-white p-2">
             <img
               src={img.src}
@@ -38,6 +44,7 @@ export function LessonImages({ images }: { images?: LessonImage[] }) {
           </figcaption>
         </figure>
       ))}
+      </div>
       <dialog
         ref={dialog}
         onClose={() => setBig(null)}

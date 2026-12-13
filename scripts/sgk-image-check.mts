@@ -23,6 +23,8 @@ const names: Record<string, string> = Object.fromEntries(
 );
 const FIX = process.argv.includes("--fix");
 const wanted = process.argv.slice(2).filter((a) => !a.startsWith("--"));
+const seenFile = path.join(ROOT, "ke-hoach", "sgk", "anh-da-xem.json");
+const trusted: Record<string, 1> = fs.existsSync(seenFile) ? JSON.parse(fs.readFileSync(seenFile, "utf8")) : {}; // chosen by eye: "lesson|file|caption"
 const current = new Set<string>();
 const todo: { key: string; id: string; src: string; caption: string }[] = [];
 for (const f of fs.readdirSync(OUT).filter((x) => x.endsWith(".json") && x !== "index.json")) {
@@ -30,6 +32,7 @@ for (const f of fs.readdirSync(OUT).filter((x) => x.endsWith(".json") && x !== "
     for (const im of l.images) {
       const key = crypto.createHash("sha1").update(id + im.src + im.caption).digest("hex").slice(0, 14);
       current.add(key);
+      if (trusted[`${id}|${decodeURIComponent((im.page || "").split("File:")[1] || "").replace(/_/g, " ")}|${im.caption}`]) continue;
       if (!state[key] && (!wanted.length || wanted.includes(f.replace(".json", "")))) todo.push({ key, id, src: im.src, caption: im.caption });
     }
   }

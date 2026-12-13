@@ -23,6 +23,7 @@ const checks = CHECKED_ONLY && fs.existsSync(CHECK_FILE) ? JSON.parse(fs.readFil
 const LOOK_FILE = path.join(ROOT, "ke-hoach", "sgk", "kiem-tra-anh.json");
 const looks = CHECKED_ONLY && fs.existsSync(LOOK_FILE) ? JSON.parse(fs.readFileSync(LOOK_FILE, "utf8")) : {}; // by sgk-image-check.mts
 const hashOf = (l) => crypto.createHash("sha1").update(l.content + JSON.stringify(l.quiz)).digest("hex").slice(0, 12); // same as sgk-check.mts
+const MAX_SHOWN = 10; // pictures per published lesson
 const SECTIONS = ["Mục tiêu", "Kiến thức cần nhớ", "Ví dụ", "Dễ nhầm", "Tóm tắt"];
 
 const cache = fs.existsSync(CACHE_FILE) ? JSON.parse(fs.readFileSync(CACHE_FILE, "utf8")) : { images: {}, videos: {} };
@@ -131,6 +132,23 @@ async function lookUpVideos(ids) {
   saveCache();
 }
 
+/** One lesson file → its parts and everything wrong with it. No network, no writing. */
+function readLesson(text, id) {
+  const errors = [];
+  const p = parseFile(text);
+  if (!p) return { errors: ["thiếu phần đầu --- … ---"] };
+  if (p.meta.id !== id) errors.push(`id "${p.meta.id}" khác tên file`);
+  const [content, ...rest] = p.body.split(/\n(?=## Câu hỏi)/);
+  for (const s of SECTIONS) if (!new RegExp(`^## ${s}`, "m").test(content)) errors.push(`thiếu mục "${s}"`);
+  const words = content.split(/\s+/).length;
+  if (words < 220) errors.push(`bài quá ngắn (${words} chữ)`);
+  const quiz = parseQuestions(rest.join("\n"), errors);
+  if (quiz.length < 4) errors.push(`mới có ${quiz.length} câu hỏi, cần 4`);
+  checkMath(p.body, errors);
+  if (/�|lorem ipsum|TODO|\[cần /i.test(p.body)) errors.push("còn chữ lỗi hoặc chỗ chưa viết");
+  return { errors, meta: p.meta, content: content.trim(), quiz };
+}
+
 const split = (s) => { const i = s.indexOf("|"); return i < 0 ? [s.trim(), ""] : [s.slice(0, i).trim(), s.slice(i + 1).trim()]; };
 const videoId = (s) => /(?:v=|youtu\.be\/|embed\/)([\w-]{11})/.exec(s)?.[1] || s;
 
@@ -144,21 +162,10 @@ async function buildFolder(folder) {
   const parsed = {};
   for (const f of files) {
     const id = f.slice(0, -3);
-    const errors = [];
     if (!known.has(id)) { problems.push(`${f}: không có trong danh-sach-bai.json`); continue; }
-    const p = parseFile(fs.readFileSync(path.join(dir, f), "utf8"));
-    if (!p) { problems.push(`${f}: thiếu phần đầu --- … ---`); continue; }
-    if (p.meta.id !== id) errors.push(`id "${p.meta.id}" khác tên file`);
-    const [content, ...rest] = p.body.split(/\n(?=## Câu hỏi)/);
-    for (const s of SECTIONS) if (!new RegExp(`^## ${s}`, "m").test(content)) errors.push(`thiếu mục "${s}"`);
-    const words = content.split(/\s+/).length;
-    if (words < 220) errors.push(`bài quá ngắn (${words} chữ)`);
-    const quiz = parseQuestions(rest.join("\n"), errors);
-    if (quiz.length < 4) errors.push(`mới có ${quiz.length} câu hỏi, cần 4`);
-    checkMath(p.body, errors);
-    if (/�|lorem ipsum|TODO|\[cần /i.test(p.body)) errors.push("còn chữ lỗi hoặc chỗ chưa viết");
-    if (errors.length) { problems.push(`${f}: ${errors.join("; ")}`); continue; }
-    parsed[id] = { meta: p.meta, content: content.trim(), quiz };
+    const p = readLesson(fs.readFileSync(path.join(dir, f), "utf8"), id);
+    if (p.errors.length) { problems.push(`${f}: ${p.errors.join("; ")}`); continue; }
+    parsed[id] = p;
   }
   await lookUpImages(Object.values(parsed).flatMap((p) => (p.meta.images || []).map((s) => split(s)[0].replace(/^File:/i, ""))));
   await lookUpVideos(Object.values(parsed).flatMap((p) => (p.meta.videos || []).map((s) => videoId(split(s)[0]))));
@@ -172,6 +179,7 @@ async function buildFolder(folder) {
       const c = checks[x.id];
       if (c?.hash !== hashOf(p)) { held++; continue; } // not checked yet
       if (c.wrong.length) { held++; warnings.push(`${x.id}: hai AI ra đáp án khác nhau, giữ lại chờ sửa`); continue; }
+      if (p.meta.nguon === "gemini" && c.notes.length) { held++; warnings.push(`${x.id}: bài Gemini viết có chỗ nghi ngờ, giữ lại chờ xem`); continue; }
     }
     const images = (p.meta.images || []).map((s) => {
       const [name, caption] = split(s);
@@ -187,6 +195,7 @@ async function buildFolder(folder) {
       if (!info) { warnings.push(`${x.id}: video ${id} không mở được`); return null; }
       return { id, title: info.title, channel: info.channel, note };
     }).filter(Boolean);
+    images.splice(MAX_SHOWN);
     lessons[x.id] = { content: p.content, quiz: p.quiz, images, videos, ...(p.meta.review ? { review: p.meta.review } : {}) };
   }
   fs.mkdirSync(OUT, { recursive: true });
@@ -217,7 +226,9 @@ function buildIndex() {
 }
 buildIndex.seen = {};
 
-(async () => {
+module.exports = { readLesson };
+
+if (require.main === module) (async () => {
   const asked = process.argv.slice(2).filter((a) => !a.startsWith("--"));
   const folders = asked.length ? asked : [...new Set(LIST.map((x) => x.thuMuc))].filter((f) => fs.existsSync(path.join(SRC, f)));
   let bad = 0;
