@@ -1,0 +1,74 @@
+---
+id: toan-7-2-lesson-33
+title: Quan hệ giữa ba cạnh của một tam giác
+images:
+  - TriangleInequality.svg | Khi đỉnh giữa tiến gần đường nối hai đầu mút, tổng x + y tiến gần z. Với tam giác thực sự, z luôn nhỏ hơn x + y.
+videos:
+  - bBXXqyvPebw | Kiểm tra ba độ dài có thể tạo thành tam giác và tìm giới hạn của cạnh còn thiếu.
+sources:
+  - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-7-tap-hai.4700015846
+---
+## Mục tiêu
+- Kiểm tra ba độ dài có thể là ba cạnh của một tam giác hay không.
+- Tìm các giá trị có thể của cạnh thứ ba khi biết hai cạnh.
+
+## Kiến thức cần nhớ
+Dùng hai thanh dài 3 cm và 5 cm nối tiếp nhau. Nếu duỗi thẳng hết mức, hai đầu ngoài cách nhau 8 cm. Muốn tạo thành tam giác, phải gập hai thanh tại chỗ nối, nên khoảng cách giữa hai đầu ngoài phải nhỏ hơn 8 cm.
+
+**Bất đẳng thức tam giác** cho biết tổng độ dài hai cạnh bất kì của một tam giác lớn hơn độ dài cạnh còn lại. Với ba độ dài dương đã sắp xếp $a\le b\le c$, ta chỉ cần kiểm tra $a+b>c$. Hai tổng chứa cạnh dài nhất đều tự động lớn hơn cạnh còn lại.
+
+Nếu biết hai cạnh $a,b$ và cần tìm cạnh $x$, ta có $x<a+b$. Từ $a+x>b$ và $b+x>a$, suy ra $x>b-a$ và $x>a-b$. Kết hợp lại được $|a-b|<x<a+b$.
+
+## Ví dụ
+**Ví dụ 1.** Có ba que dài 4 cm, 7 cm và 11 cm. Có ghép thành tam giác không?
+
+- Que dài nhất là 11 cm. Tổng hai que ngắn hơn là $4+7=11$ cm.
+- Tổng này chỉ bằng độ dài que thứ ba nên các que chỉ có thể nằm thẳng hàng khi nối kín. Không tạo được tam giác.
+
+**Ví dụ 2.** Hai cạnh một tam giác dài 5 cm và 9 cm. Cạnh còn lại có số đo là số nguyên chẵn theo xentimét. Tìm tất cả khả năng.
+
+- Gọi số đo đó là $x$. Áp dụng bất đẳng thức được $9-5<x<9+5$, tức $4<x<14$.
+- Các số nguyên chẵn thỏa mãn là 6, 8, 10 và 12. Cả bốn giá trị đều cho tam giác.
+
+## Dễ nhầm
+- Không lấy hai đầu mút của khoảng vì cả hai bất đẳng thức đều nghiêm ngặt.
+- Khi chỉ kiểm tra một tổng, phải chọn tổng của hai độ dài nhỏ nhất.
+
+## Tóm tắt
+- Tổng hai cạnh lớn hơn cạnh còn lại.
+- Cạnh thứ ba lớn hơn hiệu giữa cạnh lớn và cạnh nhỏ đã biết.
+- Lọc thêm các điều kiện về số nguyên, chẵn hoặc lẻ nếu có.
+
+## Câu hỏi
+1. Bộ độ dài nào tạo thành tam giác?
+A. 2, 3, 5
+B. 3, 4, 6
+C. 1, 4, 7
+D. 2, 6, 9
+Đáp án: B
+Giải thích: Chỉ có $3+4>6$ trong các phép so sánh tổng hai số nhỏ nhất với số lớn nhất.
+
+2. Hai cạnh dài 6 cm và 10 cm. Cạnh thứ ba dài $x$ cm thỏa mãn điều kiện nào chính xác nhất?
+A. $4\le x\le16$
+B. $0<x<16$
+C. $6<x<10$
+D. $4<x<16$
+Đáp án: D
+Giải thích: Hiệu là 4, tổng là 16 và phải loại cả hai đầu mút.
+
+3. Hai cạnh có độ dài 3 và 7. Độ dài nguyên nhỏ nhất của cạnh còn lại là bao nhiêu?
+A. 5
+B. 4
+C. 3
+D. 10
+Đáp án: A
+Giải thích: Số nguyên nhỏ nhất lớn hơn 4 và nhỏ hơn 10 là 5.
+
+4. Ba cạnh của tam giác là 5, 5 và $x$. Giá trị nào không thể là $x$?
+A. 1
+B. 6
+C. 10
+D. 9
+Đáp án: C
+Giải thích: Phải có $x<5+5=10$.
+

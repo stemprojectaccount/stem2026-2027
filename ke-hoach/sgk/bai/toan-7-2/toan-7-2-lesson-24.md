@@ -1,0 +1,75 @@
+---
+id: toan-7-2-lesson-24
+title: Biểu thức đại số
+images:
+videos:
+  - hdQKzU9yyK0 | Chuyển mô tả bằng lời thành biểu thức và thay giá trị cho biến.
+sources:
+  - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-7-tap-hai.4700015846
+---
+## Mục tiêu
+- Nhận biết biểu thức số, biểu thức đại số và biến.
+- Viết biểu thức từ tình huống thực tế và tính giá trị của nó.
+
+## Kiến thức cần nhớ
+Một hộp đựng 12 bút chì. Nếu có 3 hộp và 5 bút rời thì tổng số bút là $12\cdot3+5$. Đây là một **biểu thức số**. Nếu chưa biết số hộp, gọi số hộp là $x$. Khi đó $12x+5$ mô tả được tổng số bút cho nhiều trường hợp.
+
+Trong **biểu thức đại số**, ngoài các số và phép toán, ta có thể dùng chữ để đại diện cho số. Chữ có thể nhận những giá trị khác nhau gọi là **biến**. Với ví dụ trên, $x$ chỉ nhận giá trị nguyên không âm vì ta đếm số hộp.
+
+Khi viết tích của số với chữ, thường viết số trước và bỏ dấu nhân. Chẳng hạn $3\cdot a=3a$, $1x=x$, $(-1)x=-x$. Tích của hai chữ $a,b$ viết là $ab$.
+
+Muốn tính giá trị biểu thức, thay mỗi biến bằng giá trị đã cho ở mọi vị trí của nó rồi tính theo thứ tự phép toán. Khi thay số âm, đặt số ấy trong ngoặc.
+
+## Ví dụ
+**Ví dụ 1.** Một tấm bảng hình chữ nhật rộng $x$ cm, dài hơn chiều rộng 8 cm. Viết biểu thức tính diện tích rồi tính khi $x=20$.
+
+- Chiều dài là $x+8$ cm, nên diện tích theo đơn vị cm² là $x(x+8)$.
+- Thay $x=20$ được $20(20+8)=560$. Diện tích là 560 cm².
+
+**Ví dụ 2.** Tính $2a^2-3b$ tại $a=-2$, $b=5$.
+
+- Thay số được $2\cdot(-2)^2-3\cdot5$.
+- Bình phương trước, ta có $2\cdot4-15=8-15=-7$.
+
+## Dễ nhầm
+- “Gấp ba tổng của $x$ và 2” viết là $3(x+2)$. Viết $3x+2$ chỉ gấp ba số $x$.
+- $x^2$ là $x\cdot x$, còn $2x$ là $x+x$.
+
+## Tóm tắt
+- Xác định chữ đại diện cho đại lượng nào.
+- Dùng dấu ngoặc để giữ đúng nhóm phép tính.
+- Thay đủ các biến, tính rồi ghi đơn vị nếu có.
+
+## Câu hỏi
+1. Biểu thức nào biểu thị số lớn hơn $x$ đúng 7 đơn vị?
+A. $7x$
+B. $7-x$
+C. $x+7$
+D. $x-7$
+Đáp án: C
+Giải thích: Thêm 7 vào $x$ được $x+7$.
+
+2. Giá trị của $3x-1$ khi $x=-2$ là bao nhiêu?
+A. $-7$
+B. $-5$
+C. 5
+D. 7
+Đáp án: A
+Giải thích: $3(-2)-1=-6-1=-7$.
+
+3. Hình vuông cạnh $a$ có chu vi bằng biểu thức nào?
+A. $a^2$
+B. $2a$
+C. $a+4$
+D. $4a$
+Đáp án: D
+Giải thích: Tổng bốn cạnh bằng $a+a+a+a=4a$.
+
+4. Khi $x=3$ và $y=4$, tích $xy$ bằng bao nhiêu?
+A. 7
+B. 12
+C. 34
+D. 1
+Đáp án: B
+Giải thích: $xy$ có nghĩa là $x\cdot y=3\cdot4=12$.
+
