@@ -21,6 +21,16 @@ const names: Record<string, string> = Object.fromEntries(
 const hashOf = (l: any) => crypto.createHash("sha1").update(l.content + JSON.stringify(l.quiz)).digest("hex").slice(0, 12);
 const L = "ABCD";
 
+/** The quick pass answers many questions at once and slips now and then: solve a disputed one alone, step by step. */
+async function solveAgain(q: any): Promise<{ answer: string; why: string }> {
+  const prompt = `Giải câu trắc nghiệm THCS Việt Nam sau. Giải từng bước, xét từng phương án rồi mới chọn. Không có hoặc có hơn một phương án đúng thì trả "X".
+${q.question}\n${q.options.map((o: string, k: number) => `${L[k]}. ${o}`).join("\n")}
+Trả về JSON, viết phần giải trước: {"steps":"…","answer":"A"}`;
+  const r = await getAiClient().models.generateContent({ model: MODEL, contents: prompt, config: { responseMimeType: "application/json", temperature: 0 } });
+  const g = JSON.parse(String(r.text || "{}").replace(/^```(?:json)?|```$/g, "").trim());
+  return { answer: String(g.answer || "").trim().toUpperCase(), why: String(g.steps || "") };
+}
+
 async function check(batch: [string, any][]) {
   const prompt = `Bạn là giáo viên THCS Việt Nam soát bài (Chương trình GDPT 2018). Với TỪNG bài dưới đây:
 1. Tự giải từng câu hỏi trắc nghiệm, trả về chữ cái đúng. Nếu không có hoặc có hơn một phương án đúng thì trả "X". Câu nào khác thường thì ghi lý do ngắn.
@@ -33,9 +43,16 @@ ${batch.map(([id, l]) => `### id: ${id}\nBài: ${names[id] || id}\n${l.content}\
   for (const [id, l] of batch) {
     const g = got.find((x: any) => x.id === id);
     if (!g || !Array.isArray(g.answers)) continue; // not answered: stays unchecked and is asked again next run
+    const wrong: Result["wrong"] = [];
+    for (const [i, q] of l.quiz.entries()) {
+      const key = L[q.correctIndex];
+      if (!g.answers[i] || g.answers[i] === key) continue;
+      const again = await solveAgain(q);
+      if (again.answer !== key) wrong.push({ n: i + 1, key, other: again.answer || String(g.answers[i]), why: (again.why || String(g.why?.[i] || "")).slice(0, 400) });
+    }
     state[id] = {
       hash: hashOf(l),
-      wrong: l.quiz.flatMap((q: any, i: number) => (g.answers[i] && g.answers[i] !== L[q.correctIndex] ? [{ n: i + 1, key: L[q.correctIndex], other: String(g.answers[i]), why: String(g.why?.[i] || "") }] : [])),
+      wrong,
       notes: (g.errors || []).map(String).filter(Boolean),
     };
   }

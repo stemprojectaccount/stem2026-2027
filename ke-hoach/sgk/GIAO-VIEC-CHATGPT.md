@@ -10,6 +10,7 @@ ChatGPT soạn nội dung, tìm ảnh, tìm video. Hai bên làm song song, khô
    - **Luồng A** (cuộc trò chuyện "Soạn bài SGK"): Toán → Tiếng Anh → Tin học → Ngữ văn lớp 6, 7.
    - **Luồng B** (cuộc trò chuyện mới): KHTN → Lịch sử và Địa lí → GDCD → Ngữ văn lớp 8, 9.
    - Luồng nào xong trước thì nhận phần chưa có file của luồng kia, bắt đầu từ cuối danh sách.
+   - **Luồng H1, H2, H3** (Haiku 5.5, chỉ chạy khi ChatGPT hết lượt): H1 = Tin học 6–9, H2 = GDCD 6–9, H3 = Tiếng Anh 6–9. ChatGPT có lượt lại thì hai luồng A, B bỏ qua bài đã có file.
 4. Xong mỗi thư mục thì chạy `node scripts/sgk-build.cjs <thuMuc>` và sửa hết lỗi nó báo, xem `ke-hoach/sgk/can-xem-lai.md` (AI thứ hai soát bài) có nêu bài của mình không rồi giải lại, sai thì sửa. Ghi một dòng vào Nhật ký trong `AGENTS-TRAO-DOI.md`, rồi **làm ngay thư mục kế tiếp, không dừng lại hỏi**.
 
 ## Mẫu file (giữ đúng mẫu, script đọc theo mẫu này)
