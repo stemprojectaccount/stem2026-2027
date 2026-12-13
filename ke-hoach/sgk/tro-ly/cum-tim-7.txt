@@ -1,0 +1,198 @@
+toan-7-2-lesson-23 | hyperbola graph | balance scale
+toan-8-1-lesson-7 | cube model | Rubik's cube
+toan-8-2-item-033 | piggy bank | bank coins
+toan-9-1-lesson-14 | circle compass | pizza slice
+toan-9-2-lesson-21 | rectangular garden | algebra blackboard
+van-6-1-unit-1 | schoolchildren friends | children playing
+van-6-1-item-004 | school classroom | textbook
+van-6-1-item-006 | notebook pencil | school desk
+van-6-1-item-011 | children picnic | storytelling children
+van-6-1-item-018 | children hugging | open door
+van-6-1-unit-3 | volunteers helping | charity donation
+van-6-1-item-032 | helping hands | elderly woman helped
+van-6-1-item-034 | kindness gesture | food donation
+van-6-1-item-037 | schoolchildren friends | children playing
+van-6-1-item-039 | classroom Vietnam | school desk
+van-6-1-item-046 | Vietnamese countryside | rice terraces
+van-6-1-item-047 | Vietnam village | Vietnamese countryside
+van-6-1-item-048 | Thánh Gióng | Vietnamese village
+van-6-1-item-049 | bamboo grove | bamboo bridge
+van-6-1-item-050 | Vietnam village | bamboo forest
+van-6-1-item-052 | Vietnamese countryside | rural landscape
+van-6-1-item-053 | Mekong Delta | rice field
+van-6-1-item-055 | Vietnamese countryside | water buffalo
+van-6-1-unit-5 | Sa Pa | Mekong Delta
+van-6-1-item-062 | Hạ Long Bay | Hội An
+van-6-1-item-064 | Ninh Bình | Sa Pa terraces
+van-6-2-item-043 | laughing children | children classroom
+van-6-2-item-047 | planet Earth | rainforest river
+van-6-2-item-049 | coral reef | wetland birds
+van-6-2-item-052 | meeting table | minutes of meeting
+van-6-2-item-062 | library books | bookshelf
+van-6-2-item-064 | book reading | open book
+van-6-2-item-068 | pen writing | bookshop
+van-6-2-item-070 | newspaper | reading room
+van-8-2-item-024 | sunrise horizon | free verse poem
+khtn-6-1-lesson-1 | science laboratory | scientist microscope
+khtn-6-1-lesson-2 | safety goggles | fire extinguisher
+khtn-6-1-lesson-3 | magnifying glass insect | hand lens
+khtn-6-1-lesson-4 | compound microscope | microscope slide
+khtn-6-1-lesson-5 | tape measure | ruler
+khtn-6-1-lesson-6 | kitchen scale | weighing scale
+khtn-6-1-lesson-7 | wall clock | hourglass
+khtn-6-1-lesson-8 | digital thermometer | clinical thermometer
+khtn-6-1-lesson-9 | iron nail | copper wire
+khtn-6-1-lesson-10 | melting ice | boiling water
+khtn-6-1-lesson-11 | air balloon | candle burning
+khtn-6-1-lesson-12 | plastic bottle | rubber tire
+khtn-6-1-lesson-13 | iron ore | sand
+khtn-6-1-lesson-14 | firewood | natural gas
+khtn-6-1-lesson-15 | vegetables market | bread
+khtn-6-1-lesson-16 | salt water | muddy water
+khtn-6-1-lesson-17 | coffee filter | sieve
+khtn-6-1-lesson-18 | onion cells | cheek cells
+khtn-6-1-lesson-19 | animal cell | onion epidermis
+khtn-6-1-lesson-20 | mitosis | bacteria dividing
+khtn-6-1-lesson-21 | onion cells | plant cells microscope
+khtn-6-1-lesson-22 | yeast cells | Volvox
+khtn-6-2-lesson-23 | human organs | plant roots
+khtn-6-2-lesson-24 | pond water microscope | Spirogyra
+khtn-6-2-lesson-25 | Carl Linnaeus | herbarium
+khtn-6-2-lesson-26 | butterfly | ant
+khtn-6-2-lesson-27 | Lactobacillus | Streptococcus
+khtn-6-2-lesson-28 | yogurt making | yogurt jar
+khtn-6-2-lesson-29 | bacteriophage | influenza virus
+khtn-6-2-lesson-30 | Euglena | Vorticella
+khtn-6-2-lesson-31 | Amoeba proteus | pond water
+khtn-6-2-lesson-32 | shiitake mushroom | bread mold
+khtn-6-2-lesson-33 | oyster mushroom | button mushroom
+khtn-6-2-lesson-34 | flowering plant | pine cone
+khtn-6-2-lesson-35 | fern frond | liverwort
+khtn-6-2-lesson-36 | earthworm | goldfish
+khtn-6-2-lesson-37 | ladybug | snail
+khtn-6-2-lesson-38 | coral reef | tropical forest
+khtn-6-2-lesson-39 | binoculars | bird watching
+khtn-6-2-lesson-40 | pushing cart | kicking ball
+khtn-6-2-lesson-41 | force arrow | arrow vector
+khtn-6-2-lesson-42 | coil spring | spring scale
+khtn-6-2-lesson-43 | falling apple | astronaut moon
+khtn-6-2-lesson-44 | bicycle brake | sliding box
+khtn-6-2-lesson-45 | swimmer | rowing boat
+khtn-6-2-lesson-46 | waterfall | wind energy
+khtn-6-2-lesson-47 | roller coaster | moving car
+khtn-6-2-lesson-48 | hydroelectric dam | solar panel
+khtn-6-2-lesson-49 | incandescent bulb | laptop charger
+khtn-6-2-lesson-50 | geothermal power | wind farm
+khtn-6-2-lesson-51 | LED bulb | energy label
+khtn-6-2-lesson-52 | sunset | sundial
+khtn-6-2-lesson-53 | moon phases | crescent moon
+khtn-6-2-lesson-54 | planets size | Saturn
+khtn-6-2-lesson-55 | Milky Way | spiral galaxy
+khtn-7-1-lesson-1 | measuring cylinder | laboratory notebook
+khtn-7-1-lesson-2 | atom model | Rutherford
+khtn-7-1-lesson-3 | gold nugget | sulfur crystal
+khtn-7-1-lesson-4 | Mendeleev | periodic table
+khtn-7-1-lesson-5 | oxygen cylinder | sugar crystals
+khtn-7-1-lesson-6 | sodium chloride | salt crystal
+khtn-7-1-lesson-7 | ammonia | methane
+khtn-7-1-lesson-8 | motorcycle speedometer | running track
+khtn-7-1-lesson-9 | radar speed gun | stopwatch
+khtn-7-1-lesson-10 | line graph | cyclist
+khtn-7-1-lesson-11 | traffic sign | seat belt
+khtn-7-1-lesson-12 | tuning fork | speaker
+khtn-7-1-lesson-13 | guitar strings | piano
+khtn-7-1-lesson-14 | echo canyon | noise barrier
+khtn-7-1-lesson-15 | shadow | flashlight
+khtn-7-1-lesson-16 | mirror reflection | laser beam
+khtn-7-1-lesson-17 | bathroom mirror | periscope
+khtn-7-1-lesson-18 | bar magnet | iron filings
+khtn-7-1-lesson-20 | electromagnet | copper coil
+khtn-7-1-lesson-21 | sprinter | food nutrition
+khtn-7-2-lesson-22 | green leaf | chloroplast
+khtn-7-2-lesson-23 | greenhouse | shade plants
+khtn-7-2-lesson-24 | aquatic plant | oxygen bubbles
+khtn-7-2-lesson-25 | yeast fermentation | mitochondria
+khtn-7-2-lesson-26 | rice storage | fruit refrigerator
+khtn-7-2-lesson-27 | germinating seeds | lime water
+khtn-7-2-lesson-28 | fish gills | stomata
+khtn-7-2-lesson-29 | drinking water | fruit vegetables
+khtn-7-2-lesson-31 | cow ruminant | human stomach
+khtn-7-2-lesson-32 | celery dye | leaf transpiration
+khtn-7-2-lesson-33 | Venus flytrap | sunflower
+khtn-7-2-lesson-34 | climbing plant | plant tendril
+khtn-7-2-lesson-35 | root gravitropism | seedling window
+khtn-7-2-lesson-36 | butterfly metamorphosis | frog life cycle
+khtn-7-2-lesson-37 | chick incubator | hydroponic farm
+khtn-7-2-lesson-38 | bean seedling | tadpole
+khtn-8-1-lesson-6 | balanced equation | Bunsen burner
+khtn-8-2-lesson-41 | coral reef | forest ecosystem
+khtn-8-2-lesson-46 | food web | grassland animals
+khtn-8-2-lesson-47 | recycling bins | tree planting
+khtn-9-1-lesson-1 | Erlenmeyer flask | test tubes
+khtn-9-1-lesson-2 | pendulum | bowling ball
+khtn-9-1-lesson-3 | ski jump | swing
+khtn-9-1-lesson-4 | crane lifting | electric motor
+khtn-9-1-lesson-5 | straw in water | rainbow
+khtn-9-1-lesson-6 | optical fiber | diamond
+khtn-9-1-lesson-7 | rainbow | glass prism
+khtn-9-1-lesson-8 | convex lens | eyeglasses
+khtn-9-1-lesson-9 | optical bench | camera lens
+khtn-9-1-lesson-10 | magnifier | watchmaker
+khtn-9-1-lesson-11 | ammeter | rheostat
+khtn-9-1-lesson-12 | Christmas lights | power strip
+khtn-9-1-lesson-13 | electric kettle | electricity bill
+khtn-9-1-lesson-14 | bicycle dynamo | generator
+khtn-9-1-lesson-15 | transformer | power line
+khtn-9-1-lesson-16 | oil refinery | coal power plant
+khtn-9-1-lesson-17 | solar farm | hydroelectric dam
+khtn-9-1-lesson-18 | aluminium foil | copper pipe
+khtn-9-1-lesson-19 | zinc copper | iron nail
+khtn-9-1-lesson-20 | steel mill | bronze statue
+khtn-9-1-lesson-21 | charcoal | chlorine gas
+khtn-9-1-lesson-22 | natural gas | ethanol
+khtn-9-1-lesson-23 | LPG cylinder | butane lighter
+khtn-9-1-lesson-24 | polyethylene | ripening fruit
+khtn-9-2-lesson-25 | gasoline pump | oil rig
+khtn-9-2-lesson-26 | alcohol lamp | rice wine
+khtn-9-2-lesson-27 | vinegar | acetic acid
+khtn-9-2-lesson-28 | cooking oil | butter
+khtn-9-2-lesson-29 | sugarcane | glucose
+khtn-9-2-lesson-30 | potato starch | cotton
+khtn-9-2-lesson-31 | egg white | tofu
+khtn-9-2-lesson-32 | PVC pipe | polyethylene bag
+khtn-9-2-lesson-33 | granite | open pit mine
+khtn-9-2-lesson-34 | limestone quarry | cement factory
+khtn-9-2-lesson-35 | coal mine | greenhouse effect
+khtn-9-2-lesson-36 | pea plant | Mendel
+khtn-9-2-lesson-37 | pea flowers | pea pods
+khtn-9-2-lesson-38 | DNA model | DNA extraction
+khtn-9-2-lesson-39 | DNA helix | double helix
+khtn-9-2-lesson-40 | ribosome | genetic code
+khtn-9-2-lesson-41 | albino animal | sickle cell
+khtn-9-2-lesson-42 | chromosome | karyotype
+khtn-9-2-lesson-43 | onion root tip | anaphase
+khtn-9-2-lesson-44 | calico cat | Barr body
+khtn-9-2-lesson-45 | fruit fly | Thomas Hunt Morgan
+khtn-9-2-lesson-46 | triploid watermelon | polyploid plant
+khtn-9-2-lesson-47 | family pedigree | identical twins
+khtn-9-2-lesson-48 | GMO corn | cloned sheep
+khtn-9-2-lesson-49 | dog breeds | wild cabbage
+khtn-9-2-lesson-50 | Galapagos finches | peppered moth
+khtn-9-2-lesson-51 | ammonite fossil | trilobite
+sudia-6-2-dia-li-lesson-14 | contour lines | mountain slope
+sudia-6-2-dia-li-lesson-23 | tropical forest | savanna animals
+sudia-6-2-dia-li-lesson-25 | tundra | rainforest
+sudia-7-1-dia-li-lesson-6 | Tokyo crowd | Mumbai street
+tin-6-1-lesson-1 | weather forecast | bar chart
+tin-6-1-lesson-2 | computer motherboard | computer keyboard
+tin-6-1-lesson-4 | network switch | Ethernet cable
+tin-6-1-lesson-5 | undersea cable | data center
+tin-6-1-lesson-7 | Google search | web browser
+tin-6-1-lesson-8 | Gmail | email inbox
+tin-6-1-lesson-9 | padlock | antivirus
+tin-6-2-lesson-10 | mind map | brainstorming
+tin-6-2-lesson-11 | Microsoft Word | font sizes
+tin-6-2-lesson-12 | spreadsheet | table
+tin-6-2-lesson-13 | Microsoft Word | text editor
+tin-6-2-lesson-14 | photo album | slide presentation
+tin-6-2-lesson-15 | flowchart | recipe
