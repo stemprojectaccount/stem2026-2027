@@ -3,6 +3,10 @@ id: tin-7-1-lesson-4
 title: Mạng xã hội và một số kênh trao đổi thông tin trên Internet
 timanh: social media icons; using smartphone social network
 images:
+  - Social Media App Icons On The Screen of A Smartphone.jpg | Nhiều biểu tượng mạng xã hội trên điện thoại
+  - Cartoon Smartphone With Video Streaming And Sharing Features.svg | Điện thoại hoạt hình có ứng dụng chia sẻ video
+  - Daily hours spent with digital media, OWID.svg | Biểu đồ số giờ dùng phương tiện số mỗi ngày
+  - Periscope app streaming a guided tour in Städel museum, Frankfurt-3308.jpg | Phát trực tiếp tham quan bảo tàng qua ứng dụng
 videos:
   - 32dDSGV3JHc | Giảng đúng bài này theo sách Kết nối tri thức, có các kênh trao đổi và mạng xã hội.
   - xAlyJt2JiGw | Bài giảng trên kênh VietJack Tiểu học & THCS.

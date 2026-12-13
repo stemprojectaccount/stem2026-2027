@@ -1,0 +1,237 @@
+van-6-2-item-073 | library bookshelves | book fair
+van-6-2-item-074 | reading book student | library bookshelves
+van-7-1-unit-1 | rice field Vietnam | village children
+van-7-1-item-003 | Nguyễn Quang Thiều | river sandbar
+van-7-1-item-004 | village children | rice field Vietnam
+van-7-1-item-005 | honey bee | mangrove forest
+van-7-1-item-006 | village children | rice field Vietnam
+van-7-1-item-007 | Võ Quảng | starry night
+van-7-1-item-009 | student writing | reading book student
+van-7-1-item-011 | students discussion | classroom Vietnam
+van-7-1-item-014 | tree house | Tokyo train
+van-7-1-unit-2 | poetry book | spring flowers
+van-7-1-item-017 | Nguyễn Khoa Điềm | peach blossom
+van-7-1-item-018 | poetry book | spring flowers
+van-7-1-item-019 | Thanh Thảo | sticky rice
+van-7-1-item-020 | Nguyễn Ngọc Tư | Mekong delta
+van-7-1-item-021 | poetry book | spring flowers
+van-7-1-item-023 | poetry writing | poetry book
+van-7-1-item-024 | poetry writing | poetry book
+van-7-1-item-026 | student writing | poetry book
+van-7-1-item-029 | Hữu Thỉnh | Thương River
+van-7-1-unit-3 | family dinner Vietnam | grandmother grandchild
+van-7-1-item-032 | Nguyễn Ngọc Thuần | window curtains
+van-7-1-item-033 | family dinner Vietnam | grandmother grandchild
+van-7-1-item-034 | Chinghiz Aitmatov | poplar tree
+van-7-1-item-035 | family dinner Vietnam | grandmother grandchild
+van-7-1-item-036 | Tế Hanh | fishing boat Vietnam
+van-7-1-item-038 | student writing | reading book student
+van-7-1-item-040 | students discussion | classroom Vietnam
+van-7-1-item-043 | Nguyên Hồng | mother child
+van-7-1-unit-4 | terraced fields Vietnam | mountain road Vietnam
+van-7-1-item-047 | Thanh Hải | Perfume River
+van-7-1-item-048 | terraced fields Vietnam | mountain road Vietnam
+van-7-1-item-049 | Mekong delta | coconut tree
+van-7-1-item-050 | terraced fields Vietnam | mountain road Vietnam
+van-7-1-item-051 | Nguyễn Đình Thi | mountain road Vietnam
+van-7-1-item-053 | terraced fields Vietnam | student writing
+van-7-1-item-055 | charity volunteers | community cleanup
+van-7-1-item-058 | Lò Ngân Sủn | Hà Giang mountains
+van-7-1-unit-5 | Vietnamese cuisine | traditional festival Vietnam
+van-7-1-item-061 | Vũ Bằng | peach blossom
+van-7-1-item-062 | Vietnamese cuisine | traditional festival Vietnam
+van-7-1-item-063 | cơm hến | Huế
+van-7-1-item-064 | Vietnamese cuisine | traditional festival Vietnam
+van-7-1-item-065 | lồng tồng festival | Tày people
+van-7-1-item-067 | report writing | student writing
+van-7-1-item-069 | traditional festival Vietnam | áo dài
+van-7-1-item-072 | wooden door window | Hội An
+van-7-2-unit-6 | fable illustration | reading book student
+van-7-2-item-003 | carpenter plough | water buffalo plough
+van-7-2-item-042 | students discussion | classroom Vietnam
+van-7-2-item-045 | country road | mountain pass road
+van-7-2-unit-9 | green forest | green leaves
+van-7-2-item-048 | daffodil | narcissus flowers
+van-7-2-item-049 | green forest | green leaves
+van-7-2-item-050 | Lô Lô people | Đồng Văn
+van-7-2-item-051 | cherry blossom | Japan sakura
+van-7-2-item-052 | green forest | green leaves
+van-7-2-item-054 | board game | children playing game
+van-7-2-item-056 | board game | children playing game
+van-7-2-item-059 | recycling bins | plastic waste
+van-7-2-unit-10 | library bookshelves | book fair
+van-7-2-item-063 | reading book student | library bookshelves
+van-7-2-item-064 | book fair | bookstore shelves
+van-7-2-item-066 | reading book student | library bookshelves
+van-7-2-item-067 | poster making | student project
+van-7-2-item-068 | student writing | reading book student
+van-7-2-item-070 | book fair | library bookshelves
+van-8-1-unit-1 | Thăng Long Imperial Citadel | history museum
+van-8-1-item-003 | Nguyễn Huy Tưởng | Trần Quốc Toản
+van-8-1-item-004 | Thăng Long Imperial Citadel | history museum
+van-8-1-item-005 | Quang Trung statue | Đống Đa
+van-8-1-item-006 | Thăng Long Imperial Citadel | history museum
+van-8-1-item-007 | Tố Hữu | Điện Biên Phủ
+van-8-1-item-009 | Temple of Literature | Huế Imperial City
+van-8-1-item-011 | history book | library bookshelves
+van-8-1-item-014 | Thái Bá Lợi | Lam Kinh
+van-8-1-unit-2 | Vietnamese pagoda | lotus pond
+van-8-1-item-017 | Nguyễn Khuyến | lotus pond
+van-8-1-item-018 | Vietnamese pagoda | lotus pond
+van-8-1-item-019 | Trần Nhân Tông | buffalo rice field
+van-8-1-item-020 | Vietnamese pagoda | lotus pond
+van-8-1-item-021 | ca Huế | Perfume River
+van-8-1-item-023 | calligraphy | poetry book
+van-8-1-item-025 | áo dài | traditional crafts Vietnam
+van-8-1-item-028 | Bà Huyện Thanh Quan | Đèo Ngang
+van-8-1-unit-3 | Temple of Literature | Trần Hưng Đạo
+van-8-1-item-031 | Trần Quốc Tuấn | Trần Hưng Đạo statue
+van-8-1-item-032 | Temple of Literature | Lam Kinh
+van-8-1-item-033 | Hồ Chí Minh | Pác Bó
+van-8-1-item-034 | Temple of Literature | Lam Kinh
+van-8-1-item-035 | Lý Thường Kiệt | Red River
+van-8-1-item-037 | students volunteering | tree planting
+van-8-1-item-039 | students discussion | classroom Vietnam
+van-8-1-item-042 | Lý Công Uẩn | Thăng Long Imperial Citadel
+van-8-1-unit-4 | caricature | water puppetry
+van-8-1-item-046 | Trần Tế Xương | imperial examination
+van-8-1-item-047 | caricature | water puppetry
+van-8-1-item-048 | Hồ Chí Minh | caricature
+van-8-1-item-049 | caricature | water puppetry
+van-8-1-item-050 | caricature | satire cartoon
+van-8-1-item-052 | caricature | poetry book
+van-8-1-item-054 | laughing children | clown
+van-8-1-item-057 | Nguyễn Công Trứ | coral tree
+van-8-1-unit-5 | clown | comedy theatre
+van-8-1-item-060 | Molière | Versailles
+van-8-1-item-061 | clown | comedy theatre
+van-8-1-item-062 | Trạng Quỳnh | Đông Hồ painting
+van-8-1-item-063 | Đông Hồ painting | rice field Vietnam
+van-8-1-item-064 | clown | comedy theatre
+van-8-1-item-066 | student writing | classroom Vietnam
+van-8-1-item-068 | students discussion | classroom Vietnam
+van-8-1-item-071 | Aziz Nesin | housefly
+van-8-2-unit-6 | portrait painting | portrait photography
+van-8-2-item-003 | grey wolf | Daniel Pennac
+van-8-2-item-004 | portrait painting | portrait photography
+van-8-2-item-005 | Sa Pa | Fansipan
+van-8-2-item-006 | portrait painting | portrait photography
+van-8-2-item-007 | Bằng Việt | wood stove
+van-8-2-item-009 | student writing | reading book student
+van-8-2-item-011 | reading book student | library bookshelves
+van-8-2-item-014 | O. Henry | ivy leaves
+van-8-2-unit-7 | sunrise horizon | students classroom
+van-8-2-item-017 | Chính Hữu | Việt Bắc
+van-8-2-item-018 | sunrise horizon | students classroom
+anh-6-1-unit-1 | school building | school classroom
+anh-6-1-unit-2 | house interior | living room
+anh-6-1-unit-3 | teenagers laughing | school playground
+anh-6-1-unit-5 | Hạ Long Bay | Phong Nha cave
+anh-6-1-unit-6 | peach blossom | bánh chưng
+anh-6-2-unit-7 | television set | TV studio
+anh-6-2-unit-8 | football match | badminton
+anh-6-2-unit-9 | city skyline | Sydney Opera House
+anh-6-2-unit-10 | smart home | solar panels house
+anh-6-2-unit-11 | tree planting | wind turbine
+anh-6-2-unit-12 | robot | industrial robot
+anh-7-1-unit-1 | stamp collection | playing guitar
+anh-7-1-unit-2 | fruits vegetables | jogging park
+anh-7-1-unit-3 | volunteers cleaning | tree planting
+anh-7-1-unit-4 | orchestra | art gallery
+anh-7-1-unit-5 | pho noodle soup | fruits vegetables
+anh-7-1-unit-6 | school classroom | school playground
+anh-7-2-unit-7 | traffic lights | motorbike Vietnam
+anh-7-2-unit-8 | cinema | movie camera
+anh-7-2-unit-9 | carnival | lantern festival
+anh-7-2-unit-10 | solar panels | wind turbine
+anh-7-2-unit-11 | electric car | high speed train
+anh-7-2-unit-12 | Big Ben | Statue of Liberty
+anh-8-1-unit-1 | kite flying | playing chess
+anh-8-1-unit-2 | rice field Vietnam | water buffalo
+anh-8-1-unit-3 | school students | teenager smartphone
+anh-8-1-unit-4 | Hmong people | stilt house
+anh-8-1-unit-5 | ancestor altar | Tết family
+anh-8-1-unit-6 | jogging | healthy food
+anh-8-2-unit-7 | recycling bins | plastic waste
+anh-8-2-unit-8 | supermarket | shopping mall
+anh-8-2-unit-9 | flood | earthquake damage
+sudia-7-2-dia-li-lesson-10 | Nairobi | Maasai people
+sudia-7-2-dia-li-lesson-12 | Table Mountain | Cape Town
+sudia-7-2-dia-li-lesson-19 | penguins | iceberg Antarctica
+sudia-8-2-dia-li-lesson-10 | Cúc Phương | mangrove forest
+sudia-8-2-dia-li-lesson-12 | coral reef | fishing boat Vietnam
+sudia-9-2-dia-li-lesson-16 | coffee plantation | Nha Trang
+sudia-9-2-dia-li-lesson-17 | Ho Chi Minh City | rubber plantation
+sudia-9-2-dia-li-lesson-18 | Ho Chi Minh City | highway interchange
+sudia-9-2-dia-li-lesson-19 | floating market | Mekong delta
+sudia-9-2-dia-li-lesson-20 | drought | Mekong delta
+sudia-9-2-dia-li-lesson-21 | offshore oil platform | fishing boat Vietnam
+sudia-9-2-lien-mon-topic-1 | Hội An | Hà Nội old quarter
+sudia-9-2-lien-mon-topic-2 | Red River delta | Mekong delta
+sudia-9-2-lien-mon-topic-3 | Lý Sơn island | fishing boat Vietnam
+tin-8-2-lesson-15 | programmer code | computer error screen
+tin-8-2-lesson-16 | software developer | data center
+tin-9-1-lesson-1 | smartphone | laptop
+tin-9-1-lesson-2 | search engine | web browser
+tin-9-1-lesson-3 | web browser | news website
+tin-9-1-lesson-4 | copyright | cyber security
+tin-9-1-lesson-5 | PhET simulation | flight simulator
+tin-9-1-lesson-6 | PhET simulation | flight simulator
+tin-9-1-lesson-7 | PowerPoint | conference presentation
+tin-9-2-lesson-8 | mind map | infographic
+tin-9-2-lesson-9a | Excel spreadsheet | drop-down list
+tin-9-2-lesson-10a | Excel spreadsheet | spreadsheet formula
+tin-9-2-lesson-11a | Excel spreadsheet | spreadsheet formula
+tin-9-2-lesson-12a | Excel spreadsheet | spreadsheet formula
+tin-9-2-lesson-13a | spreadsheet chart | household budget
+tin-9-2-lesson-9b | video editing software | video timeline
+tin-9-2-lesson-10b | video editing software | video timeline
+tin-9-2-lesson-11b | storyboard | video editing software
+tin-9-2-lesson-12b | video editing software | video timeline
+tin-9-2-lesson-13b | video editing software | video timeline
+tin-9-2-lesson-14 | flowchart | problem solving
+tin-9-2-lesson-15 | algorithm flowchart | sorting algorithm
+tin-9-2-lesson-16 | Python programming | source code
+tin-9-2-lesson-17 | programmer | data center
+gdcd-6-1-lesson-1 | family tree | family gathering
+gdcd-6-1-lesson-2 | helping elderly | charity donation
+gdcd-6-1-lesson-3 | student studying | ants working
+gdcd-6-1-lesson-4 | Pinocchio | student raising hand
+gdcd-6-1-lesson-5 | student cooking | washing dishes
+gdcd-6-1-lesson-6 | mirror reflection | student thinking
+gdcd-6-2-lesson-7 | fire extinguisher | emergency exit
+gdcd-6-2-lesson-8 | piggy bank | water faucet
+gdcd-6-2-lesson-9 | citizen identity card | voting
+gdcd-6-2-lesson-10 | voting | National Assembly Vietnam
+gdcd-6-2-lesson-11 | children playing | school children Vietnam
+gdcd-6-2-lesson-12 | school children Vietnam | kindergarten
+gdcd-7-1-lesson-1 | village Vietnam | rice field Vietnam
+gdcd-7-1-lesson-2 | helping elderly | charity donation
+gdcd-7-1-lesson-3 | student studying | group study
+gdcd-7-1-lesson-4 | handshake | promise
+gdcd-7-1-lesson-5 | Hội An | Huế Imperial City
+gdcd-7-2-lesson-6 | yoga | student stress
+gdcd-7-2-lesson-7 | school students | school counselor
+gdcd-7-2-lesson-8 | coins banknotes | piggy bank
+gdcd-7-2-lesson-9 | no smoking sign | cigarette
+gdcd-7-2-lesson-10 | family dinner Vietnam | parents children
+gdcd-8-1-lesson-1 | Hùng Kings Temple | Đền Hùng
+gdcd-8-1-lesson-2 | Hmong people | stilt house
+gdcd-8-1-lesson-3 | farmer harvesting | craft village pottery
+gdcd-8-1-lesson-4 | scales of justice | judge gavel
+gdcd-8-1-lesson-5 | forest | recycling bins
+gdcd-8-2-lesson-6 | mountain climbing | student planner
+gdcd-8-2-lesson-7 | family counseling | sad child
+gdcd-8-2-lesson-8 | household budget | calculator
+gdcd-8-2-lesson-9 | firefighters | fire extinguisher
+gdcd-8-2-lesson-10 | factory workers | labor contract
+gdcd-9-1-lesson-1 | graduation | telescope
+gdcd-9-1-lesson-2 | handshake | diverse people
+gdcd-9-1-lesson-3 | volunteers | blood donation
+gdcd-9-1-lesson-4 | scales of justice | referee
+gdcd-9-1-lesson-5 | peace dove | Hiroshima
+gdcd-9-2-lesson-6 | clock | calendar
+gdcd-9-2-lesson-7 | chameleon | bridge
+gdcd-9-2-lesson-8 | supermarket | shopping cart
+gdcd-9-2-lesson-9 | courtroom | traffic police
+gdcd-9-2-lesson-10 | small shop Vietnam | tax form

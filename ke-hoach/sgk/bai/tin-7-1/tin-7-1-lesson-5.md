@@ -3,6 +3,10 @@ id: tin-7-1-lesson-5
 title: Ứng xử trên mạng
 timanh: cyberbullying poster; child using smartphone
 images:
+  - Attorney General Harris discusses online safety and cyberbullying with 8th graders in Sunnyvale.jpg | Học sinh trao đổi về an toàn khi dùng mạng
+  - Attorney General Kamala Harris visits Peterson Middle School to discuss online safety and cyberbullying 01.jpg | Buổi trao đổi về bắt nạt trên mạng ở trường
+  - Attorney General Kamala Harris visits Peterson Middle School to discuss online safety and cyberbullying 05.jpg | Học sinh tham gia buổi nói chuyện về an toàn mạng
+  - Attorney General Kamala Harris visits Peterson Middle School to discuss online safety and cyberbullying 08.jpg | Học sinh lắng nghe về ứng xử khi lên mạng
 videos:
   - oW-tJDv0EwA | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---

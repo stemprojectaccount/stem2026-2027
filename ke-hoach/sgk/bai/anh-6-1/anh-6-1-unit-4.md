@@ -3,6 +3,12 @@ id: anh-6-1-unit-4
 title: My neighbourhood
 timanh: railway station Vietnam; city square Vietnam
 images:
+  - Cape Town (ZA), Wale Street -- 2024 -- 3544.jpg | Những ngôi nhà nhiều màu sắc trên phố
+  - Houses in Scrub Neighborhood Tampa.jpg | Dãy nhà trong khu dân cư ở Tampa
+  - Potrero Hill Neighborhood House, exterior, San Francisco (January 2025) 01.jpg | Ngôi nhà cộng đồng ở San Francisco
+  - Condesa Mexico City neighborhood main street jacaranda flowering.jpg | Con phố có cây jacaranda đang nở hoa
+  - Cola Street houses, Mount Washington, 2025-02-24.jpg | Dãy nhà trên phố Cola ở Pittsburgh
+  - Mexican neighborhood el floresta veracruz 20260711.jpg | Một khu dân cư ở bang Veracruz, Mexico
 videos:
   - 161-bQglAvs | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - mwoSXFYGax4 | Bài giảng trên kênh VietJack Tiểu học & THCS.

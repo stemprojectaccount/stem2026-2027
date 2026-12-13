@@ -1,0 +1,241 @@
+anh-8-2-unit-10 | Video call | Smartphone
+anh-8-2-unit-11 | Robot | Laboratory
+anh-8-2-unit-12 | Mars | Astronaut
+anh-9-1-unit-1 | Craft village | Community center
+anh-9-1-unit-2 | Skyscraper | Street market
+anh-9-1-unit-3 | Teenagers | Healthy food
+anh-9-1-unit-4 | Old photograph | Museum
+anh-9-1-unit-5 | Hot air balloon | Backpacker
+anh-9-1-unit-6 | Áo dài | Mâm cơm Việt Nam
+anh-9-2-unit-7 | Hạ Long Bay | Grand Canyon
+anh-9-2-unit-8 | Tourist | Hội An
+anh-9-2-unit-9 | Big Ben | Sydney Opera House
+anh-9-2-unit-10 | Earth | Rainforest
+anh-9-2-unit-11 | Laptop | Smartwatch
+anh-9-2-unit-12 | Engineer | Doctor
+tin-6-1-lesson-1 | Newspaper | Digital data
+tin-6-1-lesson-2 | Computer | Calculator
+tin-6-1-lesson-3 | Hard disk | USB flash drive
+tin-6-1-lesson-4 | Network switch | Ethernet cable
+tin-6-1-lesson-5 | Router | Optical fiber
+tin-6-1-lesson-6 | Web browser | Tim Berners-Lee
+tin-6-1-lesson-7 | Google Search | Library
+tin-6-1-lesson-8 | Email | Postbox
+tin-6-1-lesson-9 | Padlock | Computer virus
+tin-6-2-lesson-10 | Mind map | Tony Buzan
+tin-6-2-lesson-11 | Microsoft Word | Keyboard
+tin-6-2-lesson-12 | Table | Spreadsheet
+tin-6-2-lesson-13 | Magnifying glass | Text editor
+tin-6-2-lesson-14 | Scrapbook | Photo album
+tin-6-2-lesson-15 | Flowchart | Recipe
+tin-6-2-lesson-16 | Flowchart | Traffic light
+tin-6-2-lesson-17 | Source code | Scratch
+tin-7-1-lesson-1 | Computer mouse | Printer
+tin-7-1-lesson-2 | Operating system | Application software
+tin-7-1-lesson-3 | File folder | Filing cabinet
+tin-7-1-lesson-4 | Facebook | Social media
+tin-7-1-lesson-5 | Cyberbullying | Netiquette
+tin-7-1-lesson-6 | Microsoft Excel | Spreadsheet
+tin-7-1-lesson-7 | Calculator | Abacus
+tin-7-1-lesson-8 | Calculator | Cash register
+tin-7-2-lesson-9 | Spreadsheet | Bar chart
+tin-7-2-lesson-10 | Spreadsheet | Printing
+tin-7-2-lesson-11 | Microsoft PowerPoint | Projector
+tin-7-2-lesson-12 | Presentation slide | Clip art
+tin-7-2-lesson-13 | Presentation | Lecture hall
+tin-7-2-lesson-14 | Playing cards | Bookshelf
+tin-7-2-lesson-15 | Dictionary | Phone book
+tin-7-2-lesson-16 | Sorting cards | Library books
+tin-8-1-lesson-1 | Abacus | ENIAC
+tin-8-1-lesson-2 | Data center | Binary code
+tin-8-1-lesson-3 | Search engine | Digital library
+tin-8-1-lesson-4 | Copyright | Digital citizenship
+tin-8-1-lesson-5 | Spreadsheet | Supermarket
+tin-8-1-lesson-6 | Spreadsheet | Funnel
+tin-8-1-lesson-7 | Pie chart | Line chart
+tin-8-1-lesson-8a | Bulleted list | Word processor
+tin-8-1-lesson-8b | GIMP | Photo editing
+tin-8-2-lesson-9a | Page header | Document
+tin-8-2-lesson-10a | Presentation slide | Animation
+tin-8-2-lesson-11a | Slide template | Presentation
+tin-8-2-lesson-9b | Image cropping | Photo frame
+tin-8-2-lesson-10b | Photo filter | Instagram
+tin-8-2-lesson-11b | Computer lab | Presentation
+tin-8-2-lesson-12 | Python | Source code
+tin-8-2-lesson-13 | Binary code | Number system
+tin-8-2-lesson-14 | Flowchart | Python
+van-7-2-item-004 | frog pond | village well
+van-7-2-item-005 | termite mound | ant
+van-7-2-item-006 | Aesop fables illustration | wild animals
+van-7-2-item-007 | farmer Vietnam | rice field Vietnam
+van-7-2-item-008 | Vietnam rice farmer | Vietnam village
+van-7-2-item-009 | Bengal tiger | forest path
+van-7-2-item-011 | students classroom Vietnam | beach cleanup volunteers
+van-7-2-item-013 | classroom blackboard | Aesop fables illustration
+van-7-2-item-016 | swan lake | lobster
+van-7-2-unit-7 | submarine Nautilus | spiral galaxy
+van-7-2-item-019 | Jules Verne | submarine Nautilus
+van-7-2-item-020 | giant squid | ocean underwater
+van-7-2-item-021 | spacecraft | Milky Way
+van-7-2-item-022 | astronaut | telescope
+van-7-2-item-023 | Hồ Chí Minh | Con Dao prison
+van-7-2-item-025 | historical statue Vietnam | Vietnam temple
+van-7-2-item-027 | Robot | laptop student
+van-7-2-item-030 | Andromeda Galaxy | fairy tale illustration
+van-7-2-unit-8 | mountain climbing | tourists Vietnam
+van-7-2-item-034 | compass | backpack travel
+van-7-2-item-035 | old book pages | mountain trail hiking
+van-7-2-item-036 | school library | child reading book
+van-7-2-item-037 | children Vietnam | open book
+van-7-2-item-038 | Y Phương | Tay people Vietnam
+van-7-2-item-040 | teenagers friends | telephone
+van-8-2-item-019 | Nguyễn Đình Thi | red leaves
+van-8-2-item-020 | Lê Minh Khuê | Ho Chi Minh trail
+van-8-2-item-021 | Đồng Lộc | cave interior
+van-8-2-item-023 | poetry reading | rice paddy
+van-8-2-item-024 | poetry manuscript | sunset landscape
+van-8-2-item-026 | students writing notebook | students discussion
+van-8-2-item-029 | Phạm Tiến Duật | GAZ-63 truck
+van-8-2-unit-8 | fountain pen writing | ink brush calligraphy
+van-8-2-item-033 | Xuân Diệu | Vietnamese village gate
+van-8-2-item-034 | đình làng | banyan tree Vietnam
+van-8-2-item-035 | Trần Đình Sử | girl reading book
+van-8-2-item-036 | library reading room | typewriter
+van-8-2-item-037 | Konstantin Paustovsky | truck night road
+van-8-2-item-039 | short stories book | magnifying glass
+van-8-2-item-041 | library bookshelves | newspapers magazines
+van-8-2-item-044 | Lê Quang Hưng | morning sunlight
+van-8-2-unit-9 | climate change | recycling bins
+van-8-2-item-047 | Mekong Delta | flood Vietnam
+van-8-2-item-048 | floating market Can Tho | stilt house Vietnam
+van-8-2-item-049 | David Attenborough | planets
+van-8-2-item-050 | Chief Seattle | Seattle
+van-8-2-item-051 | Native American | pine forest
+van-8-2-item-053 | rainbow | lightning storm
+van-8-2-item-054 | air pollution | students group work
+van-8-2-item-056 | planner calendar | school children Vietnam
+van-8-2-item-059 | ecological footprint | Earth from space
+van-8-2-unit-10 | stack of books | school library
+van-8-2-item-063 | bookshelf | library reading room
+van-8-2-item-064 | child reading book | mountain trail hiking
+van-8-2-item-066 | bookshop | student reading library
+van-8-2-item-067 | book club | library bookshelves
+van-8-2-item-069 | book festival | book fair
+van-9-1-unit-1 | Dong Ho painting | paper lantern night
+van-9-1-item-003 | Nguyễn Dữ | Vietnam river boat
+van-9-1-item-004 | altar Vietnam | war memorial Vietnam
+van-9-1-item-005 | cricket fighting | Bồ Tùng Linh
+van-9-1-item-006 | cricket insect | field cricket
+van-9-1-item-007 | Nguyễn Nhược Pháp | Núi Tản Viên
+van-9-1-item-009 | hiking nature | forest path
+van-9-1-item-011 | water pollution | beach cleanup volunteers
+van-9-1-item-014 | sapphire gemstone | fairy tale illustration
+van-9-1-unit-2 | Chinh phụ ngâm | old photographs album
+van-9-1-item-017 | Đặng Trần Côn | Đoàn Thị Điểm
+van-9-1-item-018 | Vietnamese woodblock book | Ochna integerrima
+van-9-1-item-019 | Bích Khê | rain window
+van-9-1-item-020 | Tiếng đàn | Đàn tranh
+van-9-1-item-021 | Hán Nôm | Hán Nôm
+van-9-1-item-023 | Nguyễn Du | old books
+van-9-1-item-025 | students classroom Vietnam | classroom presentation
+van-9-1-item-028 | Nguyễn Gia Thiều | palace
+van-9-1-unit-3 | Truyện Kiều | Lục Vân Tiên
+van-9-1-item-031 | Nguyễn Du | Truyện Kiều
+van-9-1-item-032 | Thúy Kiều | peach blossom Vietnam
+van-9-1-item-033 | Nguyễn Đình Chiểu | Lục Vân Tiên
+van-9-1-item-034 | antique sword | wooden bridge Vietnam
+van-9-1-item-035 | Hồ Xuân Hương | bánh trôi
+van-9-1-item-037 | students writing notebook | student studying
+van-9-1-item-039 | students group work | student debate
+van-9-1-item-042 | Lầu Ngưng Bích | sea waves beach
+van-9-1-unit-4 | writing desk books | school library
+van-9-1-item-046 | Nguyễn Đăng Na | Nam Xương
+van-9-1-item-047 | old books | annotated book
+van-9-1-item-048 | Nguyễn Nhật Ánh | children's books
+van-9-1-item-049 | children book illustration | children reading books
+van-9-1-item-050 | Vũ Cao | Hồ Hoàn Kiếm
+van-9-1-item-052 | storybook illustration | fountain pen writing
+van-9-1-item-054 | school children Vietnam | reading literature
+van-9-1-item-057 | Lý Bạch | Hoàng Hạc lâu
+van-9-1-unit-5 | tragedy theatre mask | Hanoi Opera House
+van-9-1-item-060 | William Shakespeare | Verona
+van-9-1-item-061 | tragedy theatre mask | theatre stage
+van-9-1-item-062 | Pierre Corneille | Le Cid
+van-9-1-item-063 | Bảo Ninh | Mekong Delta boat
+van-9-1-item-064 | river Vietnam | Vietnam countryside
+van-9-1-item-066 | theatre performance | theatre stage
+van-9-1-item-068 | students classroom Vietnam | students discussion
+van-9-1-item-071 | Friedrich Schiller | theatre performance
+van-9-1-item-073 | students writing notebook | student studying desk
+van-9-2-unit-6 | detective | Sherlock Holmes
+van-9-2-item-003 | Arthur Conan Doyle | Sherlock Holmes
+van-9-2-item-004 | magnifying glass | fingerprint
+van-9-2-item-005 | Agatha Christie | sixpence coin
+van-9-2-item-006 | Phạm Xuân Ẩn | Saigon 1960s
+van-9-2-item-007 | newspaper press office Saigon | camera photographer
+van-9-2-item-009 | storybook illustration | typewriter
+van-9-2-item-011 | fantasy illustration | forest path
+van-9-2-item-014 | Phạm Cao Củng | jade stone
+van-9-2-unit-7 | poetry book | spring blossom
+van-9-2-item-017 | Lưu Quang Vũ | Vietnamese calligraphy
+van-9-2-item-018 | Vietnamese calligraphy | Alexandre de Rhodes dictionary
+van-9-2-item-019 | Nguyễn Bính | spring rain
+van-9-2-item-020 | Vietnam village | Melia azedarach
+van-9-2-item-021 | Xuân Diệu | spring garden flowers
+van-9-2-item-023 | poetry notebook | sunset landscape
+van-9-2-item-024 | poetry manuscript | poetry book
+van-9-2-item-026 | students group work | classroom presentation
+van-9-2-item-029 | Nguyễn Khoa Điềm | Vietnam countryside
+van-9-2-unit-8 | peace dove | nature conservation
+van-9-2-item-033 | Gabriel García Márquez | Hiroshima
+van-9-2-item-034 | Hiroshima Peace Memorial | peace dove
+van-9-2-item-035 | António Guterres | climate change
+van-9-2-item-036 | melting glacier | drought cracked soil
+van-9-2-item-037 | Phan Bội Châu | youth volunteers Vietnam
+van-9-2-item-039 | volunteers community | school children Vietnam
+van-9-2-item-041 | newspaper reading | community volunteers
+van-9-2-item-044 | Vũ Khoan | international students
+van-9-2-unit-9 | tourists Vietnam | Trang An Ninh Binh
+van-9-2-item-047 | Yên Tử | Chùa Yên Tử
+van-9-2-item-048 | Núi Yên Tử | cable car Yên Tử
+van-9-2-item-049 | bonsai tree | peach blossom Vietnam
+van-9-2-item-050 | Bonsai | flower garden
+van-9-2-item-051 | Trần Mai Ninh | Vietnam mountains river
+van-9-2-item-053 | Chùa Một Cột | Văn Miếu
+van-9-2-item-055 | Vịnh Hạ Long | Cố đô Huế
+van-9-2-item-058 | Hoàng thành Thăng Long | Đoan Môn
+van-9-2-unit-10 | literature books | library reading room
+van-9-2-item-062 | library bookshelves | open book
+van-9-2-item-063 | girl reading book | students classroom Vietnam
+van-9-2-item-065 | bookshop | bookshelf
+van-9-2-item-066 | stack of books | book fair
+van-9-2-item-068 | book festival | book street
+van-9-2-item-069 | school library | Nguyen Van Binh book street
+khtn-8-2-lesson-24 | Ammeter | Voltmeter
+khtn-8-2-lesson-25 | Multimeter | Electric circuit
+khtn-8-2-lesson-26 | Thermometer | Boiling water
+khtn-8-2-lesson-27 | Joulemeter | Calorimeter
+khtn-8-2-lesson-28 | Heat conduction | Radiator
+khtn-8-2-lesson-29 | Thermal expansion | Bimetallic strip
+khtn-8-2-lesson-30 | Human body | Human skeleton
+khtn-8-2-lesson-31 | Human skeleton | Muscle
+khtn-8-2-lesson-32 | Digestive system | Stomach
+khtn-8-2-lesson-33 | Heart | Blood cell
+khtn-8-2-lesson-34 | Lung | Respiratory system
+khtn-8-2-lesson-35 | Kidney | Urinary system
+khtn-8-2-lesson-36 | Blood sugar | Insulin
+khtn-8-2-lesson-37 | Human brain | Human eye
+khtn-8-2-lesson-38 | Endocrine system | Thyroid
+sudia-6-1-dia-li-lesson-4 | Compass | Legend
+sudia-6-1-dia-li-lesson-8 | Solstice | Seasons
+sudia-6-1-dia-li-lesson-10 | Earth's interior | Tectonic plates
+sudia-6-1-dia-li-lesson-11 | Fold mountain | Erosion
+sudia-6-1-dia-li-lesson-12 | Volcano | Earthquake damage
+sudia-6-2-lich-su-lesson-18 | Khúc Thừa Dụ | Hồ Chí Minh
+sudia-6-2-lich-su-lesson-20 | Óc Eo | Phù Nam
+sudia-6-2-dia-li-lesson-15 | Atmosphere | Wind
+sudia-6-2-dia-li-lesson-17 | Climate change | Weather
+sudia-6-2-dia-li-lesson-18 | Rain gauge | Climate chart
+sudia-6-2-dia-li-lesson-19 | Water cycle | River
+sudia-7-1-dia-li-lesson-1 | Alps | Danube
+sudia-7-1-dia-li-lesson-7 | Himalayas | Mekong

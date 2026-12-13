@@ -3,6 +3,13 @@ id: tin-7-1-lesson-3
 title: Quản lí dữ liệu trong máy tính
 timanh: external hard drive; USB flash drive
 images:
+  - Basic folder structures in Mac and Linux systems.png | Cấu trúc thư mục cơ bản trên máy tính
+  - Example of a UNIX-like (Linux Mint 15) Directory Structure.png | Cấu trúc thư mục kiểu hệ điều hành Linux
+  - Files 11 directory structure.svg | Sơ đồ thư mục chứa ba tệp
+  - Folder-structure.png | Sơ đồ cấu trúc thư mục lưu tệp
+  - 35-Desktop-Hard-Drive.jpg | Ổ cứng máy tính để bàn kích thước 3,5 inch
+  - Laptop-hard-drive-exposed.jpg | Ổ cứng laptop 2,5 inch đã mở
+  - Seagate U4 ST34311A 4.3GB hard disk drive front view.jpg | Mặt trước một ổ cứng máy tính cũ
 videos:
   - HuEz8UY3sn8 | Giảng đúng bài này theo sách Kết nối tri thức, có phần sao lưu và mật khẩu.
   - IRWYkSjMclM | Bài giảng trên kênh VietJack Tiểu học & THCS.

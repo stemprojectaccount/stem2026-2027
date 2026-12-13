@@ -2,6 +2,11 @@
 id: van-8-2-item-021
 title: Thực hành tiếng Việt
 images:
+  - Reading book Ada Zangemann school France 2024 07.jpg | Học sinh đọc sách trong lớp học
+  - Reading book Ada Zangemann school France 2024 14.jpg | Học sinh đọc và học sách trong lớp
+  - Reading book Ada Zangemann school France 2024 13.jpg | Lớp học đọc sách cùng cô giáo
+  - Reading book Ada Zangemann school France 2024 06.jpg | Học sinh cùng nghiên cứu một cuốn sách
+  - Reading book Ada Zangemann school France 2024 05.jpg | Học sinh đọc sách ở bàn học
 videos:
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-8-tap-hai.4700085484

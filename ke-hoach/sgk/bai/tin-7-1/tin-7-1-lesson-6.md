@@ -3,6 +3,10 @@ id: tin-7-1-lesson-6
 title: Làm quen với phần mềm bảng tính
 timanh: spreadsheet screenshot; LibreOffice Calc
 images:
+  - LO Calc 1 viewing a spreadsheet.png | Giao diện bảng tính đang hiển thị dữ liệu
+  - LibreOffice Calc 4.0.1 screenshot.png | Bảng tính trống khi vừa mở phần mềm
+  - SUM formula in LibreOffice Calc.png | Sử dụng hàm SUM để tính tổng trong bảng tính
+  - Libreoffice Calc 4 4 2.png | Cửa sổ phần mềm bảng tính LibreOffice Calc
 videos:
   - PzchlSAQA3g | Giảng đúng bài này theo sách Kết nối tri thức, xem để nhận ra hàng, cột, ô trên màn hình.
   - d17Ey3w0nTY | Bài giảng trên kênh VietJack Tiểu học & THCS.

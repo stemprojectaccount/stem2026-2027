@@ -4,6 +4,7 @@ title: Viết đoạn văn ghi lại cảm nghĩ về một bài thơ tự do
 nguon: gemini
 timanh: free verse poem; student writing paragraph
 images:
+  - Smiling Student Working on Assignments at Desk.jpg | Học sinh vui vẻ làm bài tập
 videos:
   - tgMr99w7kTw | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - CJL1CHYHAT8 | Bài giảng trên kênh VietJack Tiểu học & THCS.

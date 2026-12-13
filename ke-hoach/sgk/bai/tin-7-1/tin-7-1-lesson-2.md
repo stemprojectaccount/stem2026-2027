@@ -3,6 +3,8 @@ id: tin-7-1-lesson-2
 title: Phần mềm máy tính
 timanh: operating system placement; Linux desktop screenshot
 images:
+  - Plasma 5.20 Taskbar.png | Thanh tác vụ giống giao diện Windows
+  - Windows Voice Recorder app icon.svg | Biểu tượng ứng dụng ghi âm trên máy tính
 videos:
   - 6AlJXmiDLJk | Giảng đúng bài này theo sách Kết nối tri thức, có ví dụ hệ điều hành và phần mềm ứng dụng.
   - G70pG0Q_11Q | Bài giảng trên kênh VietJack Tiểu học & THCS.

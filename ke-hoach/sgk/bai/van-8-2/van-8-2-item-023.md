@@ -3,6 +3,10 @@ id: van-8-2-item-023
 title: Tập làm một bài thơ tự do
 checked: yes
 images:
+  - Student writing in field notebook (25564115031).jpg | Học sinh viết vào sổ ghi chép
+  - Student writing in field notebook (25630489366).jpg | Học sinh ghi chép bằng sổ tay
+  - Students writing notes.jpg | Học sinh ghi chép bài học
+  - Journaling (6214039253).jpg | Viết nhật ký để ghi lại suy nghĩ
 videos:
   - Shm27bMNmQo | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:

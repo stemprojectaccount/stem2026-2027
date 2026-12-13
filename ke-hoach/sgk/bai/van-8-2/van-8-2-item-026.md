@@ -4,6 +4,8 @@ title: Thảo luận ý kiến về một vấn đề đời sống phù hợp v
 nguon: gemini
 timanh: discussion teenagers life skills; group discussion classroom
 images:
+  - Reading book Ada Zangemann school France 2024 09.jpg | Học sinh thảo luận sau khi đọc sách
+  - Reading book Ada Zangemann school France 2024 12.jpg | Lớp học đọc và bàn luận cùng nhau
 videos:
   - 5HNvfEibSIg | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - eL8aOB-wb0w | Bài giảng trên kênh VietJack Tiểu học & THCS.

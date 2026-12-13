@@ -3,6 +3,11 @@ id: van-7-2-item-005
 title: Con mối và con kiến (Nam Hương)
 timanh: ants carrying food; termite damaged wood
 images:
+  - Two Ants working together to get food.jpg | Hai con kiến cùng hợp tác tìm thức ăn
+  - Red ants working together to build a nest.jpg | Đàn kiến đỏ cùng nhau xây tổ
+  - WORKER ANTS.jpg | Những con kiến thợ làm việc theo đội nhóm
+  - Semut Rangrang Yang Sedang Gotong Royong.jpg | Kiến rangrang cùng nhau làm việc chung
+  - Florida harvester ant teamwork! (Pogonomyrmex badius) (6502194585).jpg | Kiến thợ cùng mang hạt giống về tổ
 videos:
   - GDSfUa4Icys | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
