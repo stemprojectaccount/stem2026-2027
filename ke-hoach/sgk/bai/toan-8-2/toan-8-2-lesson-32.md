@@ -4,6 +4,14 @@ title: Mối liên hệ giữa xác suất thực nghiệm với xác suất và
 nguon: gemini
 timanh: rolling dice; coin toss statistics
 images:
+  - Natural frequency tree.svg | Sơ đồ cây biểu diễn tần số và xác suất giúp ta ước lượng xác suất của một biến cố trong thực tế.
+  - Freq table pulse rate.png | Bảng tần số thống kê kết quả thu được sau khi thực hiện các phép thử nhiều lần để tính xác suất thực nghiệm.
+  - Frequency distribution for film coater.svg | Biểu đồ tần số phân phối dùng để minh họa mối liên hệ giữa xác suất thực nghiệm và xác suất lý thuyết.
+  - Strike symbol (49778996432).jpg | Các vạch kẻ ghi nhận kết quả kiểm đếm số lần lặp lại của một sự kiện trong thí nghiệm xác suất.
+  - Tally marks counting visitors.jpg | Bảng ghi chép số liệu kiểm đếm thực tế qua nhiều lần quan sát giúp ta tính xác suất thực nghiệm.
+  - Logistic2.png | Đồ thị đường cong phân phối xác suất và tần số giúp minh họa sự hội tụ của xác suất thực nghiệm.
+  - Table of gender by major with percents.png | Bảng thống kê số liệu chi tiết minh họa cách ghi nhận và phân tích dữ liệu trong các thí nghiệm.
+  - Survey results for satisfaction with Vector 2022 skin in initial response survey.png | Biểu đồ cột thể hiện tần số xuất hiện của các giá trị trong một cuộc khảo sát thực tế.
 videos:
   - Yz8ZTJb_oXY | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---

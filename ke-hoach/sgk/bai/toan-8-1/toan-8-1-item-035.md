@@ -4,6 +4,12 @@ title: Công thức lãi kép
 nguon: gemini
 timanh: compound interest calculator; bank saving money
 images:
+  - IPhone Calculator Complete Render With Barrel Distortion (3916732560).jpg | Chiếc máy tính hiển thị các con số giúp học sinh tính toán công thức lãi kép.
+  - Colorful-plastic-chicken-piggy-bank-indonesia.jpg | Những con lợn đất đầy màu sắc là vật dụng quen thuộc để học sinh tiết kiệm tiền.
+  - Piggy-bank-968302.jpg | Lọ thủy tinh đựng tiền tiết kiệm giúp ta tích lũy vốn qua từng kì hạn.
+  - HK 港鐵 中環站 Central MTR Station concourse shop Hang Seng Bank teller counters July 2023 Px3.jpg | Quầy giao dịch ngân hàng là nơi khách hàng gửi tiền và tính tiền lãi.
+  - A plastic container used as a piggy bank.jpg | Hộp nhựa đựng nhiều tiền xu và tiền giấy phục vụ cho việc quản lý tài chính.
+  - 5000 rupiah bill, 2001 series (2009 date), processed, obverse and reverse.jpg | Tờ tiền giấy với các mệnh giá minh họa cho việc giao dịch và tích lũy tiền tệ.
 videos:
   - a-Y4ilXeP90 | Bài giảng cùng bài trên YouTube.
 ---

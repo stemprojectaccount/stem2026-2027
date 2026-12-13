@@ -4,6 +4,16 @@ title: Ba trường hợp đồng dạng của hai tam giác
 nguon: gemini
 timanh: two triangles similar geometric shapes; math classroom blackboard triangles
 images:
+  - Similar-geometric-shapes-all-illustration.svg | Hình minh họa các hình dạng hình học khác nhau giúp học sinh nhận diện sự đồng dạng.
+  - J Vivian Jr and Company Building Laurium Michigan 2021-4567.jpg | Mặt tiền tòa nhà gạch đỏ lớn minh họa cho bài toán tính chiều cao công trình.
+  - Classroom, blackboard, education, tableau, math, girls, man, braid Fortepan 2493.jpg | Lớp học với bảng đen và học sinh đang học toán minh họa không gian học tập.
+  - Brio Scale Train Model and Finger 014.jpg | Mô hình tàu hỏa thu nhỏ so sánh kích thước giúp hiểu về tỉ lệ trong hình học.
+  - Triangle geometrical tablet Ashmolean 1931 91.jpg | Bảng đất sét cổ đại khắc sơ đồ tam giác minh họa lịch sử hình học.
+  - Rookery Building, Chicago, Illinois (11004246306).jpg | Cấu trúc bên trong tòa nhà lớn với các đường nét kiến trúc hình học.
+  - Maths.jpg | Bảng đen trong phòng học Toán đón ánh nắng minh họa không gian lớp học.
+  - Rookery Building, Chicago, Illinois (9181567286).jpg | Tòa nhà cao tầng giữa phố minh họa thực tế ứng dụng tính chiều cao.
+  - Salle de classe avec maths et Kiwix à Thiès - 01.jpg | Phòng học trống với các dãy bàn ghế và bảng đen ghi các công thức toán.
+  - Albatros Scale Model.jpg | Mô hình tàu thuyền thu nhỏ minh họa tỉ lệ đồng dạng trong thực tế.
 videos:
   - VBey9CE7lhQ | Bài giảng cùng bài trên YouTube.
   - Cg2oc7-0UIw | Bài giảng trên kênh VietJack Tiểu học & THCS.

@@ -2,6 +2,10 @@
 id: toan-6-2-item-033
 title: Kế hoạch chi tiêu cá nhân và gia đình
 images:
+  - Cuaderno de notas minería Pachuca 1845-1846 48.jpg | Sổ tay ghi chép số liệu giúp em lập kế hoạch chi tiêu cá nhân và gia đình.
+  - Wallet and money 20170827.jpg | Ví tiền và các đồng tiền minh họa cho việc thực hành tính toán chi tiêu.
+  - Nakupni kosik.JPG | Giỏ đựng hàng trong siêu thị liên quan đến các khoản mua sắm hàng ngày.
+  - Mobile payment 03.JPG | Thiết bị thanh toán điện tử gợi ý các hình thức chi tiêu hiện đại.
 videos:
   - -lNG2beEACA | Theo dõi cách phân loại khoản chi và lập kế hoạch cho một tháng.
 sources:

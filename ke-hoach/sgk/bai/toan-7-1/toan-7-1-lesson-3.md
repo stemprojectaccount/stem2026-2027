@@ -2,6 +2,11 @@
 id: toan-7-1-lesson-3
 title: Luỹ thừa với số mũ tự nhiên của một số hữu tỉ
 images:
+  - Heighway dragon curve and four dragons around a point.png | Sơ đồ gấp giấy nhiều lần giúp học sinh hình thành khái niệm lũy thừa với số mũ tự nhiên.
+  - Step-5.JPG | Thao tác gấp đôi dải giấy liên tiếp minh họa trực quan quy luật nhân các thừa số giống nhau.
+  - Write Your Story Blank Lined Notebook Paper Creative Commons (4812267249).jpg | Trang giấy kẻ ô ly quen thuộc là không gian để học sinh luyện tập tính toán các lũy thừa.
+  - PaperStar.jpg | Mô hình ngôi sao giấy gấp từ các dải băng dài gợi nhớ đến các quy luật tạo hình lặp lại.
+  - 11.CHOCKER -A-BLOCK.MALTA.2017.jpg | Các hình khối đơn giản lặp lại liên tục giúp củng cố tư duy về quy luật và cấu trúc toán học.
 videos:
   - S1VYDj5F3OE | Phân biệt các quy tắc tính tích, thương và lũy thừa của một lũy thừa.
   - p-6Kt-DipzQ | Bài giảng trên kênh VietJack Tiểu học & THCS.

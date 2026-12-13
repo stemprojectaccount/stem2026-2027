@@ -2,6 +2,13 @@
 id: toan-6-2-lesson-29
 title: Tính toán với số thập phân
 images:
+  - Grocery Store Receipt in Vienna.jpg | Hóa đơn mua sắm in các số thập phân thể hiện tiền tệ áp dụng khi tính toán.
+  - Tesco grocery receipt Finchley 1994.jpg | Tờ hóa đơn cửa hàng hiển thị các con số thập phân giúp thực hiện phép tính.
+  - Receipt to W.D. Johnson and Co., Boone, Iowa, from Eddy and Eddy Mfg. Co., Manufacturers of Grocers' Sundries, St. Louis, November 6, 1906 - DPLA - bfa659671f3513c7bfddaea6cc458acf.jpg | Hóa đơn tài chính ghi rõ các con số thập phân trong bài toán tính toán.
+  - Receipt to A. C. Begeman, Herman (Hermann), Mo., from Faust & Sons Oyster and Rt. Co., Dealers in Oysters, Fish, Lobsters, Crabs, Celery, Poultry, Game, Sausage, Canned Goods, Etc., - DPLA - b789cfb63924419cad205a07133c0be0.jpg | Tờ hóa đơn cũ ghi chép các số liệu thập phân phục vụ cho việc tính toán.
+  - Receipt to A. C. Begeman, Herman (Hermann), Mo., from Faust and Sons Oyster and Rt. Co., Dealers in Oysters, Fish, Lobsters, Crabs, Celery, Poultry, Game, Sausage, Canned Goods, Etc., St. Louis, November 6, 1896.jpg | Hóa đơn ghi các con số thập phân minh họa cho nội dung tính toán của bài học.
+  - WIC, Seattle, Washington (20241113-USDA-FNS-UNK-0055).jpg | Khách hàng cầm tờ biên lai in các số thập phân sau khi thanh toán mua sắm.
+  - Old-school weighing scale at Zhaofujie Grocery (20220731084401).jpg | Cái cân cơ học đặt trên thùng giấy hỗ trợ cân đo trong hoạt động mua bán.
 videos:
   - KfdwK2qJXwo | Hướng dẫn bốn phép tính số thập phân, kể cả với số âm.
   - 2dvPCSmqJls | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

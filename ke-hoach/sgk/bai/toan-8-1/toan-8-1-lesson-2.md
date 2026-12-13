@@ -2,6 +2,14 @@
 id: toan-8-1-lesson-2
 title: Đa thức
 images:
+  - Graph-paper-10sqsm-5sqin-4sqin.jpg | Các loại giấy kẻ ô vuông giúp học sinh vẽ hình và tính diện tích các đa thức một cách chính xác.
+  - Squared paper.jpg | Tấm giấy kẻ ô vuông trắng giúp ta dễ dàng biểu diễn diện tích hình vuông và hình chữ nhật.
+  - Graph paper notepad (4562203394).jpg | Cuốn sổ tay với trang giấy kẻ ô vuông vàng cũ giúp học sinh luyện tập tính toán đa thức.
+  - Two styles of graph paper (5843580902).jpg | Hai tờ giấy kẻ ô vuông đặt chồng lên nhau hỗ trợ học sinh thực hành các bài toán hình học.
+  - CopperChlorideCrystals.jpg | Các tinh thể màu xanh đặt trên nền giấy kẻ ô vuông giúp học sinh liên tưởng đến các bài toán thực tế.
+  - Zoropsis spinimana on graph paper 2025-09-21.jpg | Con nhện nằm trên nền giấy kẻ ô vuông minh họa việc đo đạc kích thước trong hình học.
+  - Zoropsis spinimana with one euro coin 2024-08-28.jpg | Đồng xu một euro nằm cạnh con nhện trên nền giấy kẻ ô vuông giúp so sánh kích thước.
+  - 23 0043637 Convair Negative Image - Component on grid paper (53769756630).jpg | Chi tiết cơ khí đặt trên nền giấy kẻ ô vuông phục vụ cho việc đo đạc và tính toán kích thước.
 videos:
   - Dk1KNo88UHU | Xác định các hạng tử đồng dạng rồi tìm bậc của đa thức sau khi thu gọn.
   - xqchmZQBrsU | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

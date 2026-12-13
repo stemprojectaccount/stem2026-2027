@@ -1,0 +1,64 @@
+---
+id: toan-9-1-lesson-2
+title: Giải hệ hai phương trình bậc nhất hai ẩn
+nguon: gemini
+timanh: math lesson, two linear equations
+images:
+videos:
+  - 6mxCtiRxL_U | Bài giảng cùng bài trên YouTube.
+  - NbCcz3Zd5HM | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
+---
+## Mục tiêu
+- Hiểu quy tắc thế và quy tắc cộng đại số để giải hệ hai phương trình bậc nhất hai ẩn.
+- Biết cách tìm nghiệm của hệ phương trình bằng phương pháp thế hoặc cộng đại số.
+
+## Kiến thức cần nhớ
+Em muốn tìm nghiệm của hệ phương trình, em dùng hai cách chính là phương pháp thế hoặc cộng đại số để biến hệ phức tạp thành phương trình một ẩn.
+- Phương pháp thế: em rút một ẩn từ phương trình này rồi thế vào phương trình kia để được phương trình một ẩn.
+- Phương pháp cộng đại số: em nhân các hệ số để hệ số của cùng một ẩn đối nhau hoặc bằng nhau, sau đó cộng hoặc trừ hai phương trình để triệt tiêu bớt một ẩn.
+- Hệ phương trình có thể có một nghiệm duy nhất, vô nghiệm hoặc vô số nghiệm.
+
+## Ví dụ
+**Ví dụ 1.** Giải hệ phương trình $\begin{cases} x - y = 1 \\ 2x + y = 5 \end{cases}$.
+Bước 1. Em cộng hai phương trình vế theo vế để khử ẩn $y$: $(x - y) + (2x + y) = 1 + 5$, suy ra $3x = 6$, vậy $x = 2$.
+Bước 2. Em thay $x = 2$ vào phương trình đầu: $2 - y = 1$, suy ra $y = 1$. Nghiệm của hệ là $(2; 1)$.
+
+## Dễ nhầm
+- Quên đổi dấu khi chuyển vế hoặc khi nhân số âm vào phương trình trong quá trình biến đổi.
+
+## Tóm tắt
+- Giải hệ phương trình là tìm tập hợp tất cả các cặp số nghiệm chung của các phương trình trong hệ.
+- Hai phương pháp cơ bản là thế và cộng đại số.
+
+## Câu hỏi
+1. Cặp số nào sau đây là nghiệm của hệ phương trình $\begin{cases} x + y = 3 \\ 2x - y = 3 \end{cases}$?
+A. Cặp số $(-1; 4)$
+B. Cặp số $(3; 0)$
+C. Cặp số $(2; 1)$
+D. Cặp số $(1; 2)$
+Đáp án: C
+Giải thích: Em thay lần lượt các giá trị của cặp số $(2; 1)$ vào hệ phương trình. Ta có $2 + 1 = 3$ và $2(2) - 1 = 3$, cả hai phương trình đều đúng.
+
+2. Khi dùng phương pháp thế cho hệ $\begin{cases} y = 2x \\ x + y = 6 \end{cases}$, ta được phương trình một ẩn nào sau đây?
+A. $x + 2x = 6$
+B. $2x + 2x = 6$
+C. $x + y = 6$
+D. $x - 2x = 6$
+Đáp án: A
+Giải thích: Em thế biểu thức $y = 2x$ từ phương trình thứ nhất vào vị trí của $y$ ở phương trình thứ hai, ta được phương trình $x + 2x = 6$.
+
+3. Để giải hệ phương trình $\begin{cases} 3x + y = 5 \\ 3x - y = 1 \end{cases}$ bằng phương pháp cộng đại số, bước đầu tiên em nên làm gì?
+A. Nhân phương trình đầu với số hai
+B. Trừ hai phương trình vế với vế
+C. Cộng hai phương trình vế với vế
+D. Chia phương trình đầu cho số ba
+Đáp án: C
+Giải thích: Vì hệ số của ẩn $y$ ở hai phương trình là $1$ và $-1$ đối nhau, em nên cộng vế với vế của hai phương trình để khử ngay ẩn $y$.
+
+4. Hệ phương trình nào sau đây có vô số nghiệm?
+A. $\begin{cases} x + y = 1 \\ x + y = 2 \end{cases}$
+B. $\begin{cases} 2x - y = 3 \\ 4x - 2y = 6 \end{cases}$
+C. $\begin{cases} x - y = 1 \\ x - y = 3 \end{cases}$
+D. $\begin{cases} x + 2y = 4 \\ 2x + 4y = 5 \end{cases}$
+Đáp án: B
+Giải thích: Phương trình thứ hai $4x - 2y = 6$ thực chất là nhân đôi của phương trình thứ nhất $2x - y = 3$, hai phương trình tương đương nhau nên hệ có vô số nghiệm.

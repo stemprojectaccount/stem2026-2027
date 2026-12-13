@@ -4,6 +4,12 @@ title: Hàm số bậc nhất và đồ thị của hàm số bậc nhất
 nguon: gemini
 timanh: linear function graph; math classroom
 images:
+  - Linear Function.png | Đồ thị của hàm số bậc nhất trên mặt phẳng tọa độ là một đường thẳng.
+  - Graph of the function f(x) = 2x + 4.svg | Minh họa đồ thị hàm số bậc nhất với các hệ số cụ thể.
+  - Graph describing a linear function.svg | Sơ đồ tổng quát biểu diễn hàm số bậc nhất cùng các đại lượng.
+  - Noun electricity bill like 884074.svg | Biểu tượng hóa đơn tiền điện gắn liền với bài toán thực tế về hàm số.
+  - Math Workshop Portland 7 (9610679810).jpg | Học sinh chăm chú làm bài tập toán liên quan đến đồ thị.
+  - Classroom, blackboard, education, tableau, math, girls, man, braid Fortepan 2493.jpg | Cô giáo và học sinh trong tiết học toán tại lớp.
 videos:
   - eJH0tbIRiyU | Bài giảng cùng bài trên YouTube.
   - dyczTI2Dy4o | Bài giảng trên kênh VietJack Tiểu học & THCS.

@@ -2,6 +2,14 @@
 id: toan-7-1-lesson-4
 title: Thứ tự thực hiện các phép tính. Quy tắc chuyển vế
 images:
+  - Tableau noir avec maths à Thiès - 01.jpg | Bảng đen ghi các công thức toán học và quy tắc tính giá trị biểu thức.
+  - Salle de classe avec maths et Kiwix à Thiès - 01.jpg | Phòng học với bàn ghế gỗ và bảng đen dùng cho các tiết học toán.
+  - Abacus Traditional Counting Tool.jpg | Chiếc bàn tính truyền thống gắn trên tường hỗ trợ học sinh thực hiện phép tính.
+  - Mechanical-calculator-Brunsviga-15-01.jpg | Máy tính cơ học cổ điển giúp tự động hóa việc tính toán các dãy số.
+  - 2019-08-04 Mechanical calculator 2.jpg | Thiết bị máy tính cơ học đặt trong phòng trưng bày để tính toán.
+  - 2019-08-04 Mechanical calculator 1.jpg | Máy tính cơ học đặt trên bàn phục vụ cho việc thực hành tính toán.
+  - Kingson mechanical pocket calculator reset position.jpg | Dụng cụ tính toán cầm tay hỗ trợ thực hiện các phép cộng và trừ.
+  - Agence Rol, 24.4.21, concours de machines - BnF.jpg | Không gian làm việc với máy móc và tài liệu gợi nhớ bối cảnh tính toán.
 videos:
   - Fd6Xp6l7G5A | Luyện xác định phép tính cần làm trước trong biểu thức có nhiều phép toán.
   - v-nKgg1a5zo | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

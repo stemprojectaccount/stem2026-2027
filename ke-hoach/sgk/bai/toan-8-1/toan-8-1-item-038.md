@@ -4,6 +4,14 @@ title: Phân tích đặc điểm khí hậu Việt Nam
 nguon: gemini
 timanh: climate chart Vietnam; weather statistics data
 images:
+  - Standard rain Guage.JPG | Dụng cụ đo mưa giúp thu thập số liệu lượng mưa các tháng để phân tích khí hậu.
+  - Tipping Bucket Recorder.JPG | Trạm ghi nhận lượng mưa tự động hỗ trợ học sinh thu thập và xử lý số liệu.
+  - Flood Warning System Rain Gauge (70758cdb-c004-426f-b915-2b0742423c07).jpg | Trạm đo mưa ngoài trời cung cấp dữ liệu lượng mưa phục vụ cho việc học tập.
+  - Infrared thermometer (Innovo).jpg | Nhiệt kế hồng ngoại dùng để đo nhiệt độ không khí khi tìm hiểu đặc điểm khí hậu.
+  - An infrared thermometer.JPG | Chiếc nhiệt kế hồng ngoại cầm tay giúp đo đạc nhiệt độ phục vụ môn Địa lí.
+  - Tainan Taiwan Former-Meteorological-Station-02.jpg | Trạm khí tượng là nơi cung cấp các số liệu tin cậy về nhiệt độ và lượng mưa.
+  - Headquarters building of the Macao Meteorological and Geophysical Bureau.jpg | Trụ sở cơ quan khí tượng địa phương nơi thu thập và lưu trữ dữ liệu khí hậu.
+  - Keningau Sabah Keningau-Meteorological-Station-02.jpg | Trạm khí tượng cung cấp nguồn số liệu chính xác để tính nhiệt độ trung bình năm.
 videos:
 ---
 ## Mục tiêu

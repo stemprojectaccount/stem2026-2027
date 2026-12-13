@@ -4,6 +4,14 @@ title: Phân tích số liệu thống kê dựa vào biểu đồ
 nguon: gemini
 timanh: bar chart data analysis; statistical chart study
 images:
+  - Ipcc 2014 bar graph.png | Biểu đồ cột biểu diễn số liệu thống kê giúp các em so sánh đại lượng và tìm giá trị nhanh chóng.
+  - Bar graph - The Noun Project.svg | Hình ảnh biểu đồ cột đơn giản minh họa cho cách phân tích dữ liệu thống kê trong bài học.
+  - Bar graphs.png | Hai biểu đồ cột với các trục số liệu khác nhau giúp em luyện tập kỹ năng đọc biểu đồ thống kê.
+  - Bar Chart Showing South African Internet Usage by Year.png | Biểu đồ cột kết hợp đường biểu diễn thể hiện phần trăm dân số sử dụng internet qua các năm.
+  - Temperature Bar Chart Pacific-Nauru--1909-2020--2021-07-13.png | Biểu đồ cột nhiều màu sắc biểu diễn sự thay đổi nhiệt độ qua các năm giúp phân tích xu hướng.
+  - Smiling Student Working on Assignments at Desk.jpg | Học sinh nam ngồi tại bàn học trong lớp, chuẩn bị tinh thần học tập hăng hái.
+  - Students in a classroom.jpg | Các học sinh ngồi chăm chú trong lớp học, sẵn sàng tiếp thu bài giảng mới.
+  - High school building exterior is pictured in a town or city landscape.jpg | Quang cảnh bên ngoài tòa nhà trường học hiện đại dưới bầu trời trong xanh.
 videos:
   - IOkBxGmY7AU | Bài giảng cùng bài trên YouTube.
   - MXZp4DahD58 | Bài giảng trên kênh VietJack Tiểu học & THCS.

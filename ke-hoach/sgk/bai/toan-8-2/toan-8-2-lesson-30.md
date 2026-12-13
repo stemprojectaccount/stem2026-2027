@@ -4,6 +4,12 @@ title: Kết quả có thể và kết quả thuận lợi
 nguon: gemini
 timanh: rolling dice, spinning wheel
 images:
+  - Coin Toss (3635981474).jpg | Tung đồng xu là phép thử nghiệm giúp học sinh xác định các kết quả có thể xảy ra.
+  - Quaternius - 3D Card Kit - Fantasy - 28 Roll Dice.png | Tung con xúc xắc sáu mặt giúp xác định số kết quả có thể và kết quả thuận lợi.
+  - Project 365 -123 030526 A Roll Of The Dice (55247157854).jpg | Các mặt của con xúc xắc thể hiện các tập hợp kết quả có thể trong mỗi phép thử.
+  - Whot-cards Nigerian playing rules example1.jpg | Bộ bài tây minh họa cho các trường hợp kết quả thuận lợi khi giải bài toán xác suất.
+  - Rolling-dice-cup - Delapouite - game-icons.svg | Biểu tượng chiếc cốc và xúc xắc trực quan hóa các hoạt động quay số và tung xúc xắc.
+  - 239 Monerumado.svg | Hình minh họa hành động tung đồng xu giúp học sinh dễ dàng hình dung biến cố.
 videos:
   - 7CmwGiJgjv4 | Bài giảng cùng bài trên YouTube.
   - LK0A51hTVkY | Bài giảng trên kênh VietJack Tiểu học & THCS.

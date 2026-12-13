@@ -2,6 +2,14 @@
 id: toan-7-2-lesson-24
 title: Biểu thức đại số
 images:
+  - Xbox 360 FF XIII Special Ed. bundle price tag at Target, Tanforan.JPG | Biển giá tiền với các con số biểu thị giá trị tương tự biểu thức số trong toán học.
+  - Vintage SecondHand shop pricetag 01.jpg | Thẻ giá ghi con số và ký hiệu đơn vị tiền tệ minh họa cho biểu thức số.
+  - FF XIII Xbox 360 version price tag with gift card offer at Target, Tanforan.JPG | Tấm bảng ghi giá tiền bằng số giúp học sinh liên hệ với các phép toán.
+  - Wristwatches from Tommy Hilfiger in a German shop, 2023.jpg | Các mặt đồng hồ có gắn nhãn giá tiền gợi nhớ đến biểu thức số trong thực tế.
+  - Price Tag Walmart Hangzhou February 2017.jpg | Khu vực siêu thị với các kệ hàng và bảng giá biểu thị bằng số.
+  - HK TST 尖沙咀 Tsim Sha Tsui 彌敦道 Nathan Road 美麗華商場 MiraPlace Shopping mall shop toys horses December 2020 SS2.jpg | Các kệ trưng bày sản phẩm trong cửa hàng tương tự bài toán tính số lượng.
+  - Electronic Price Tags (1192182535).jpg | Các biển giá điện tử hiển thị con số rõ ràng như một biểu thức số.
+  - Boucherie in São Paulo City.jpg | Quầy hàng thịt với nhiều mức giá khác nhau gắn trên từng sản phẩm.
 videos:
   - hdQKzU9yyK0 | Chuyển mô tả bằng lời thành biểu thức và thay giá trị cho biến.
   - _5tjxWl_1A8 | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

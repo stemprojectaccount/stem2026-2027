@@ -4,6 +4,11 @@ title: Cách tính xác suất của biến cố bằng tỉ số
 nguon: gemini
 timanh: roulette wheel numbers; tossing a coin
 images:
+  - Three fair coin flips tree diagram.svg | Sơ đồ cây biểu diễn các kết quả khi tung đồng xu giúp ta dễ dàng đếm số kết quả.
+  - Probability tree diagram.svg | Sơ đồ cây thể hiện các xác suất của biến cố để tính tỉ số.
+  - 3 4 fraction.svg | Phân số biểu diễn tỉ số giữa số kết quả thuận lợi và tổng số kết quả.
+  - Casio fx-83ES calculator (front) (minor retouch).jpg | Máy tính cầm tay giúp học sinh tính toán các tỉ số xác suất nhanh chóng.
+  - Roulette-wheel.svg | Vòng quay xác suất với các ô màu sắc minh họa cho thí nghiệm chọn ngẫu nhiên.
 videos:
   - W4m3UsAXmnU | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---

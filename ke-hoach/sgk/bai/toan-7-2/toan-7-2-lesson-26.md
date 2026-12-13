@@ -2,6 +2,11 @@
 id: toan-7-2-lesson-26
 title: Phép cộng và phép trừ đa thức một biến
 images:
+  - Playing Cards - number fives.jpg | Bốn lá bài mang số 5 minh họa cho việc cộng các hệ số của các hạng tử đồng dạng.
+  - Skip-Bo - numbered cards - 2000 edition.jpg | Các thẻ bài được sắp xếp theo thứ tự số từ nhỏ đến lớn giống như sắp xếp các hạng tử của đa thức.
+  - Royal Mail Coach sorting boxes, Scottish Railway Exhibition - geograph.org.uk - 2011742.jpg | Các ngăn ô của kệ gỗ gợi liên tưởng đến việc nhóm các hạng tử cùng bậc khi cộng trừ đa thức.
+  - Balance scale IMGP9755.jpg | Cân đĩa cổ với hai chiếc đĩa minh họa cho việc cân đối và so sánh các đại lượng trong toán học.
+  - Credit-cards.jpg | Những chiếc thẻ nhựa đặt chồng lên nhau gợi ý cách đặt tính cộng trừ theo cột dọc.
 videos:
   - uP423JTMK14 | Đặt các hạng tử cùng bậc thẳng cột và xử lí dấu khi trừ.
   - aeONZi953Dk | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

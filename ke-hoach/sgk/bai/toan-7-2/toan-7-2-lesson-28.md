@@ -2,6 +2,14 @@
 id: toan-7-2-lesson-28
 title: Phép chia đa thức một biến
 images:
+  - Long division.JPG | Ví dụ về cách thực hiện phép chia dài tương tự như khi chia đa thức một biến.
+  - Choujohou-to-tanjohou.jpg | Bảng đen ghi các bước đặt tính và tính trong phép chia số học để học sinh dễ liên hệ.
+  - Long division.png | Ký hiệu đặt tính phép chia quen thuộc minh họa cho quá trình chia đa thức.
+  - Long division.svg | Dấu phép chia dài là nền tảng để viết phép chia đa thức một biến.
+  - Stacked boxes at Cronan - geograph.org.uk - 7144833.jpg | Các thùng hàng xếp chồng gợi liên tưởng đến việc sắp xếp các hạng tử theo bậc.
+  - Banana boxes stacked and bound for Malawi.jpg | Hình ảnh các thùng đặt chồng lên nhau hỗ trợ học sinh hình dung cách sắp xếp đa thức.
+  - 202612 Stacks of Junk paper boxes on the flatbed trolley.jpg | Những tấm bìa cat tông xếp chồng gợi nhắc quy tắc sắp xếp đa thức theo bậc giảm dần.
+  - 6th gr isabella sci 10-11.jpg | Học sinh quan sát ống đong gắn liền với việc đo đạc và tính toán chính xác.
 videos:
   - 5r1_CLqnQqU | Theo dõi từng lượt chia hạng tử bậc cao nhất, nhân lại và trừ.
   - 1DIUCfDO2tA | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

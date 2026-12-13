@@ -4,6 +4,10 @@ title: Hệ số góc của đường thẳng
 nguon: gemini
 timanh: linear function graph; slope of line
 images:
+  - Slope picture.svg | Đồ thị đường thẳng trên hệ trục tọa độ minh họa cho hệ số góc trong hàm số bậc nhất
+  - Slope of a line.png | Hai đường thẳng cắt nhau với các hệ số góc khác nhau trên mặt phẳng tọa độ
+  - Slope of line el.svg | Độ dốc của đường thẳng biểu diễn qua tỉ số giữa khoảng cách thẳng đứng và nằm ngang
+  - Suga Shrine stairs high-angle 20161113-071032.jpg | Bậc thang dài dốc đứng ngoài phố gợi liên tưởng đến độ dốc của đồ thị hàm số
 videos:
   - Ny6OA_O3zQ4 | Bài giảng cùng bài trên YouTube.
   - 4nKh_at_ccQ | Bài giảng trên kênh VietJack Tiểu học & THCS.

@@ -4,6 +4,14 @@ title: Phương trình bậc nhất một ẩn
 nguon: gemini
 timanh: linear equation math, student studying algebra
 images:
+  - Linear Equation.svg | Đồ thị đường thẳng biểu diễn tập nghiệm của phương trình bậc nhất một ẩn trong mặt phẳng tọa độ.
+  - Linear Function Graph.svg | Hai đường thẳng biểu diễn các hàm số bậc nhất với ẩn số x trên hệ trục tọa độ vuông góc.
+  - Linear equation for y=3x+1.png | Đồ thị hàm số bậc nhất đi qua các điểm trên lưới ô vuông giúp ta tìm nghiệm x.
+  - Calculating the slope of the linear equation y=-2x+13.png | Đồ thị hàm số với các đoạn thẳng thể hiện độ biến thiên của x và y.
+  - Two linear equation add method.svg | Hệ hai phương trình bậc nhất với hai ẩn số cắt nhau tại một điểm trên mặt phẳng.
+  - Kambari Wikipedia Outreach - Exercise book - front.svg | Quyển vở học sinh với các dòng kẻ là nơi các em trình bày bài toán lập phương trình.
+  - School exercise book 20180225.jpg | Quyển vở xanh với nhãn ghi tên môn học đặt trên mặt bàn đen.
+  - Notebook of a Moroccan student from Imouzzer Marmoucha (Tifinagh).jpg | Trang vở kẻ ô ly ghi đầy chữ viết tay của học sinh trong giờ học.
 videos:
   - VaHbixqzMdU | Bài giảng cùng bài trên YouTube.
   - LWKWymb4bWc | Bài giảng trên kênh VietJack Tiểu học & THCS.

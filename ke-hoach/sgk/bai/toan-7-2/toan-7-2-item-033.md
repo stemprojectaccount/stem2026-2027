@@ -2,6 +2,11 @@
 id: toan-7-2-item-033
 title: Đại lượng tỉ lệ trong đời sống
 images:
+  - B&Q Tape Measure.jpg | Thước cuộn có vạch chia kích thước giúp học sinh thực hành đổi đơn vị đo lường.
+  - 2023 Elektroniczna waga kuchenna.jpg | Cân điện tử hiển thị số đo khối lượng thực tế của quả cà chua trên đĩa cân.
+  - Weighing scale BW 2012-01-14 16-44-55 5-01 5-07.jpg | Cân bàn hiển thị số đo khối lượng của những quả táo trong đĩa.
+  - Ruler on table.jpg | Thước thẳng có vạch chia xentimét đặt trên mặt bàn phẳng gỗ.
+  - Blue tape measure.jpg | Thước dây màu xanh cuộn tròn in các vạch chia đơn vị đo chiều dài.
 videos:
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-7-tap-hai.4700015846

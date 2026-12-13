@@ -4,6 +4,15 @@ title: Biểu diễn dữ liệu bằng bảng, biểu đồ
 nguon: gemini
 timanh: data table; bar chart
 images:
+  - Ipcc 2014 bar graph.png | Biểu đồ cột với các cột có chiều cao tỉ lệ với số liệu để so sánh dữ liệu.
+  - Bar Chart Showing South African Internet Usage by Year.png | Biểu đồ cột biểu diễn tỉ lệ phần trăm trực quan giúp học sinh dễ dàng so sánh.
+  - Temperature Bar Chart Ocean-Indian Ocean--1851-2020--2021-07-13.png | Biểu đồ cột nhiều màu sắc thể hiện sự thay đổi số liệu theo các năm khác nhau.
+  - Wikimedia Foundation's Board elections 2008 statistics from Wikiversity.jpg | Biểu đồ cột trực quan minh họa cho việc biểu diễn và so sánh số liệu thống kê.
+  - Bar chart of the top 20 domains cited by ChatGPT (2025 data from Recover Reputation).jpg | Biểu đồ cột ngang hiển thị các giá trị số liệu được sắp xếp theo thứ tự.
+  - Research Wikipedia and data protection example data set.png | Bảng thống kê sắp xếp dữ liệu theo hàng và cột giúp dễ dàng so sánh số liệu.
+  - Statistics on Swedish Church Organs.jpg | Bảng thống kê dữ liệu dạng số giúp sắp xếp và tra cứu thông tin thuận tiện.
+  - 2taula.png | Bảng số liệu đơn giản với các hàng và cột để biểu diễn thông tin cơ bản.
+  - Empty Numbers Table 0 to 100.png | Bảng thống kê các số liệu theo hàng và cột giúp quan sát thông tin rõ ràng.
 videos:
   - kxs8dgkj_6I | Bài giảng cùng bài trên YouTube.
   - YvqPCZdrs4Q | Bài giảng trên kênh VietJack Tiểu học & THCS.

@@ -2,6 +2,16 @@
 id: toan-6-2-lesson-26
 title: Phép nhân và phép chia phân số
 images:
+  - Frac73.svg | Hình tròn chia thành các phần bằng nhau minh họa cho phân số và phép toán phân số
+  - Frac31.svg | Biểu đồ hình tròn thể hiện giá trị phân số giúp học sinh dễ dàng thực hiện phép nhân chia
+  - Frac29.svg | Hình tròn phân số với các phần tô màu minh họa trực quan cho tử số và mẫu số
+  - Fraction Circles Shaded.png | Các hình tròn chia phần bằng nhau giúp học sinh nhận biết phân số trong bài học toán
+  - FractionCircles Blank.PNG | Các đường chia trên hình tròn minh họa cho khái niệm phân số và các phép tính liên quan
+  - Cauliflower crust pizza slices (16863229570).jpg | Chiếc bánh pizza cắt thành các phần bằng nhau minh họa cho phân số và phép nhân phân số
+  - Pizza quattro stagioni.jpg | Chiếc bánh pizza chia thành nhiều phần giúp học sinh hình dung về các phần của phân số
+  - Pizza con funghi e olive chiang mai.jpg | Bánh pizza được cắt thành các miếng nhỏ minh họa trực quan cho phân số trong thực tế
+  - Aero-Mint-Bar-Split.jpg | Thanh sô cô la bẻ đôi minh họa cho việc chia đều một đại lượng thành các phần bằng nhau
+  - Salle de classe avec maths et Kiwix à Thiès - 01.jpg | Phòng học với bảng đen có các phép tính toán học tạo bối cảnh quen thuộc cho học sinh
 videos:
   - i33VsvktAek | Tổng hợp cách nhân, chia phân số và tìm phân số nghịch đảo.
   - 2Fl1t12JCwY | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

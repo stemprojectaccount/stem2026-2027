@@ -4,6 +4,10 @@ title: Vẽ hình đơn giản với phần mềm GeoGebra
 nguon: gemini
 timanh: geogebra geometry software. draw shapes math
 images:
+  - (Four geometric shapes) - DPLA - 3b29138f4231227dcbbfc9e49c558010.jpg | Bản vẽ hình học trên giấy giúp học sinh hình dung cách vẽ đoạn thẳng và đa giác.
+  - MSI laptop with English Wikipedia screenshot 20100614 (2).jpg | Chiếc máy tính xách tay là thiết bị quan trọng để thực hành phần mềm GeoGebra.
+  - 2023 Mysz komputerowa Logitech G903 Lightspeed.jpg | Con chuột máy tính giúp thao tác chọn đối tượng hình học trên vùng làm việc.
+  - NTCS Computer Lab C6.png | Phòng máy tính của trường học là không gian thực hành vẽ hình trực quan.
 videos:
 ---
 ## Mục tiêu

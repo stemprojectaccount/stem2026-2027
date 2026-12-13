@@ -4,6 +4,12 @@ title: Thực hiện tính toán trên đa thức với phần mềm GeoGebra
 nguon: gemini
 timanh: geogebra software screen; math computer class
 images:
+  - Student at the Campus Ituiutaba do Instituto Federal do Triângulo Mineiro, typing on a keyboard.jpg | Học sinh sử dụng máy tính để thực hành tính toán và kiểm tra kết quả đa thức.
+  - Crisys PACT Nov 2013.png | Phòng máy tính giúp học sinh làm quen với phần mềm toán học GeoGebra.
+  - Child using a computer - Flickr - joncutrer.jpg | Em học sinh đang gõ bàn phím máy tính để nhập các biểu thức đại số.
+  - Microsoft Fluent UI – ic fluent math symbols 24 filled.svg | Các ký hiệu phép tính cộng trừ nhân chia minh họa cho việc tính toán đa thức.
+  - A high school classroom in North Carolina 04.jpg | Không gian phòng học máy tính chuẩn bị cho các tiết thực hành toán học.
+  - A public school, high school classroom in the United States 01.jpg | Phòng học với bàn ghế và dãy máy tính phục vụ cho việc học tập.
 videos:
 ---
 ## Mục tiêu

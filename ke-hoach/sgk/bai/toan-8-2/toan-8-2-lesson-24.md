@@ -4,6 +4,8 @@ title: Phép nhân và phép chia phân thức đại số
 nguon: gemini
 timanh: multiplication of fractions; division of algebraic fractions
 images:
+  - Tutoring Math.jpg | Học sinh đang chăm chú ghi chép các công thức toán học và giải bài tập trên trang giấy.
+  - Area Model (Non-normal shape).jpg | Mô hình hình học minh họa các kích thước cạnh để học sinh tính diện tích và chu vi.
 videos:
   - 1xobCkkJBsg | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---

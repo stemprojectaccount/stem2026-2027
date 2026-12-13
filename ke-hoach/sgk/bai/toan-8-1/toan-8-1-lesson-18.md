@@ -2,6 +2,12 @@
 id: toan-8-1-lesson-18
 title: Thu thập và phân loại dữ liệu
 images:
+  - University of Texas at Arlington's Central Library circulation desk (10009096).jpg | Mọi người đang xếp hàng chờ mượn sách, gợi ý thu thập dữ liệu trực tiếp.
+  - Stoppuhr Analog.jpg | Chiếc đồng hồ bấm giờ dùng để đo thời gian chờ khi thu thập dữ liệu.
+  - Questionnaire-checklist.png | Bảng kiểm tra và ghi chép thông tin minh họa cho phương pháp thu thập dữ liệu.
+  - Library circulation card from Poland.jpg | Thẻ mượn sách lưu trữ thông tin có sẵn, minh họa thu thập dữ liệu gián tiếp.
+  - A field scientist conducting vegetation surveys in Denali (c3deacfc-29b9-4fc0-be28-e947452540ef).jpg | Nhà nghiên cứu đang đo đạc và ghi chép dữ liệu thực tế tại hiện trường.
+  - Dah Hsian Seetoo Library service counter.jpg | Quầy phục vụ trong thư viện là nơi diễn ra các hoạt động mượn sách.
 videos:
   - ruE5rUdCPWU | Phân biệt cách thu thập dữ liệu và nhận dạng số liệu rời rạc, liên tục.
   - jtX4sU2XB7g | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

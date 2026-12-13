@@ -1,0 +1,67 @@
+---
+id: toan-9-2-item-030
+title: Xác định tần số, tần số tương đối, vẽ các biểu đồ biểu diễn bảng tần số, tần số tương đối bằng Excel
+nguon: gemini
+timanh: excel frequency table; data chart computer
+images:
+videos:
+---
+## Mục tiêu
+- Biết cách dùng phần mềm Excel để lập bảng tần số và tần số tương đối.
+- Thành thạo thao tác vẽ biểu đồ cột và biểu đồ hình quạt tròn từ bảng số liệu có sẵn.
+
+## Kiến thức cần nhớ
+Em muốn vẽ biểu đồ cho điểm số của các bạn trong lớp một cách nhanh chóng thì làm thế nào nhỉ.
+
+- Mở phần mềm Excel và nhập bảng số liệu thống kê vào các ô tính.
+- Dùng hàm tính tần số hoặc tự nhập số liệu vào bảng thống kê tần số và tần số tương đối.
+- Bôi đen bảng số liệu, chọn thẻ Insert trên thanh công cụ để bắt đầu vẽ biểu đồ.
+- Chọn dạng biểu đồ cột (Column) hoặc biểu đồ hình quạt tròn (Pie) phù hợp với yêu cầu.
+- Đặt tên cho biểu đồ và chỉnh sửa màu sắc, nhãn tên để người xem dễ dàng đọc hiểu.
+
+## Ví dụ
+**Ví dụ 1.** Em hãy vẽ biểu đồ cột thể hiện bảng tần số số lượng học sinh đạt điểm giỏi của các tổ.
+Bước 1. Nhập bảng tần số gồm hai hàng là điểm số và số lượng học sinh vào trang tính Excel.
+Bước 2. Bôi đen toàn bộ bảng số liệu vừa nhập bằng chuột máy tính.
+Bước 3. Nhấp vào thẻ Insert trên thanh công cụ, chọn mục Insert Column Chart và chọn kiểu biểu đồ cột mong muốn.
+
+## Dễ nhầm
+- Quên bôi đen toàn bộ bảng số liệu trước khi bấm chọn vẽ biểu đồ trong phần mềm.
+- Chọn nhầm dạng biểu đồ khiến cho việc biểu diễn dữ liệu thống kê không chính xác.
+
+## Tóm tắt
+- Excel giúp tính toán và vẽ biểu đồ thống kê nhanh chóng, chính xác.
+- Cần chọn đúng loại biểu đồ cột hoặc hình quạt tròn phù hợp với dữ liệu.
+
+## Câu hỏi
+1. Khi dùng phần mềm Excel để vẽ biểu đồ cho bảng tần số, thao tác đầu tiên với bảng số liệu là gì?
+A. Nhấn phím Enter trên bàn phím máy tính để mở hộp thoại vẽ biểu đồ ngay.
+B. Bôi đen toàn bộ vùng chứa bảng số liệu thống kê cần biểu diễn trên trang tính.
+C. Nhấp chuột vào nút lệnh lưu tệp tin bài làm để không bị mất dữ liệu đã nhập.
+D. Chọn ngay một màu sắc nổi bật cho phần nền của bảng số liệu trong trang tính.
+Đáp án: B
+Giải thích: Trước khi tạo bất kỳ biểu đồ nào trong Excel, em bắt buộc phải bôi đen toàn bộ vùng chứa bảng số liệu để phần mềm nhận diện dữ liệu cần vẽ.
+
+2. Để vẽ biểu đồ cột biểu diễn bảng tần số trong Excel, sau khi bôi đen dữ liệu, em vào thẻ nào trên thanh công cụ?
+A. Thẻ Home để chỉnh sửa định dạng phông chữ và kích thước chữ của bảng số liệu.
+B. Thẻ Insert để chọn các nhóm biểu đồ cột hoặc biểu đồ hình quạt tròn phù hợp.
+C. Thẻ Page Layout để thiết lập lề trang giấy và hướng in ấn tài liệu thống kê.
+D. Thẻ Formulas để kiểm tra các hàm tính toán đã dùng trong bảng tính điện tử.
+Đáp án: B
+Giải thích: Thẻ Insert là nơi chứa các công cụ giúp người dùng chèn hình ảnh, bảng biểu và các loại biểu đồ khác nhau vào trang tính Excel.
+
+3. Dạng biểu đồ nào trong Excel thường được dùng để so sánh số liệu giữa các nhóm trong bảng tần số?
+A. Biểu đồ đoạn thẳng nối các điểm dữ liệu liên tiếp.
+B. Biểu đồ cột biểu diễn trực quan tần số từng nhóm.
+C. Biểu đồ đường thẳng biểu diễn xu hướng thời gian.
+D. Sơ đồ tư duy dạng cây phân nhánh nội dung.
+Đáp án: B
+Giải thích: Biểu đồ cột là dạng biểu đồ thông dụng và phù hợp nhất để so sánh tần số hoặc tần số tương đối giữa các nhóm dữ liệu khác nhau.
+
+4. Biểu đồ hình quạt tròn vẽ bằng phần mềm Excel rất thích hợp để biểu diễn nội dung nào dưới đây?
+A. Tỉ lệ phần trăm hoặc tần số tương đối của từng thành phần so với toàn bộ dữ liệu.
+B. Sự thay đổi tăng giảm liên tục của một đại lượng theo thời gian qua các năm học.
+C. Giá trị trung bình cộng của tất cả các số liệu có trong bảng thống kê ban đầu.
+D. Khoảng cách giữa giá trị lớn nhất và giá trị nhỏ nhất của dãy số liệu thống kê.
+Đáp án: A
+Giải thích: Biểu đồ hình quạt tròn chia một hình tròn thành các phần tương ứng với tỉ lệ phần trăm hoặc tần số tương đối, rất thích hợp để biểu diễn cơ cấu tỉ lệ.

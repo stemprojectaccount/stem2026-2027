@@ -2,6 +2,9 @@
 id: toan-7-2-lesson-27
 title: Phép nhân đa thức một biến
 images:
+  - Graph-paper-10sqsm-5sqin-4sqin.jpg | Giấy kẻ ô vuông giúp học sinh dễ dàng vẽ hình và minh họa diện tích đa thức.
+  - Squared paper.jpg | Mặt giấy kẻ ô vuông trắng dùng để tính toán và biểu diễn phép nhân đa thức.
+  - Paper 3000x3000.png | Tờ giấy có các đường kẻ ô vuông đều đặn phục vụ cho việc học toán hình học.
 videos:
   - qdqO0PBMzGY | Luyện nhân từng hạng tử rồi thu gọn các tích cùng bậc.
   - _MQEuP7O6MI | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

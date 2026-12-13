@@ -2,6 +2,8 @@
 id: toan-8-1-lesson-4
 title: Phép nhân đa thức
 images:
+  - Ts mall 3F and grid with 5 coordinates.png | Bản đồ mặt bằng có chia ô lưới giúp em hình dung việc chia diện tích đa thức thành các phần nhỏ.
+  - Octagon rectangle tiling.svg | Mô hình lát gạch các hình chữ nhật ghép lại gợi nhắc quy tắc nhân từng hạng tử của đa thức.
 videos:
   - N87r6JXHyJA | Theo dõi cách nhân các đơn thức nhiều biến rồi dùng tính chất phân phối.
   - 0VXtmXKo03c | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

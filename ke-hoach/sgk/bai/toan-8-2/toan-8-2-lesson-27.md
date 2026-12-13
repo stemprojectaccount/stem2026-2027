@@ -4,6 +4,9 @@ title: Khái niệm hàm số và đồ thị của hàm số
 nguon: gemini
 timanh: coordinate plane math; graph of a function
 images:
+  - Cartesian-coordinate-system.svg | Mặt phẳng tọa độ gồm hai trục vuông góc giúp biểu diễn các cặp giá trị của hàm số.
+  - Grasp of a Quadratic function.jpg | Đồ thị hàm số trên mặt phẳng tọa độ mô tả sự phụ thuộc giữa hai đại lượng.
+  - Blue red school pencil, Hungarian Stationery Factory, Budapest 1963.jpg | Mua bút chì với giá nhất định giúp minh họa sự phụ thuộc giữa số tiền và số lượng.
 videos:
   - WqkoDpgO2Qk | Bài giảng cùng bài trên YouTube.
   - Po1jmH4dEGc | Bài giảng trên kênh VietJack Tiểu học & THCS.

@@ -2,6 +2,16 @@
 id: toan-7-2-lesson-25
 title: Đa thức một biến
 images:
+  - Algebra tile factoring.jpg | Các khối hình học nhiều màu sắc trực quan minh họa cho đơn thức và đa thức một biến
+  - Algebra tile physical attributes.jpg | Bộ khối lập phượng và hình chữ nhật giúp học sinh hình dung hệ số và bậc của đa thức
+  - Algebra tile x=2.jpg | Thanh màu tím và các ô vuông nhỏ minh họa giá trị đơn thức một biến trong đại số
+  - Algebra tile x-6=2.jpg | Mô hình trực quan bằng khối màu sắc hỗ trợ học sinh giải phương trình và đa thức một biến
+  - Algebra tile x+7=10.jpg | Sự kết hợp giữa thanh biến số và các ô vuông giúp học sinh học về đa thức một biến
+  - Algebra tile solving x-6=2 using addition.jpg | Các khối hình học trực quan minh họa phép cộng các hạng tử trong bài toán đa thức một biến
+  - Graph-paper-10sqsm-5sqin-4sqin.jpg | Các loại giấy kẻ ô vuông giúp học sinh vẽ đồ thị và luyện tập tính toán đa thức một biến
+  - Graph paper notepad (4562203394).jpg | Tờ giấy kẻ ô vuông cũ màu vàng nhạt dùng để viết các công thức và biểu thức đại số
+  - Isometric graph paper YP.png | Giấy kẻ ô vuông xanh nhạt tạo nền tảng để học sinh thực hành vẽ đồ thị hàm số
+  - Diagram on graph paper (3740136939).jpg | Bản vẽ sơ đồ chi tiết trên giấy kẻ ô vuông hỗ trợ quá trình tư duy toán học
 videos:
   - PAOmlvQw8-o | Thực hành thu gọn, xác định bậc và kiểm tra nghiệm của đa thức một biến.
   - 8zDspVX0Pp8 | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

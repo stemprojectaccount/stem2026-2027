@@ -3,6 +3,8 @@ id: toan-7-2-lesson-21
 title: Tính chất của dãy tỉ số bằng nhau
 checked: yes
 images:
+  - Cake-quarters.jpg | Chiếc bánh được chia thành bốn phần bằng nhau minh họa cho các tỉ số bằng nhau trong toán học
+  - Population Pie Chart for 1939.png | Biểu đồ hình tròn chia thành nhiều phần minh họa cho các tỉ lệ phần trăm và dãy tỉ số
 videos:
   - wIEsJK01MT4 | Xem cách chọn tổng hoặc hiệu phù hợp để tìm giá trị chung của dãy tỉ số.
   - 95iXYfJVRj4 | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

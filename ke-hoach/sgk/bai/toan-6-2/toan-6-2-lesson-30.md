@@ -2,6 +2,16 @@
 id: toan-6-2-lesson-30
 title: Làm tròn và ước lượng
 images:
+  - 2023 Elektroniczna waga kuchenna.jpg | Cân điện tử hiển thị khối lượng quả cà chua giúp ta thực hành làm tròn số thập phân
+  - Weighing scale BW 2012-01-14 16-44-55 5-01 5-07.jpg | Cân đồng hồ chỉ số gam của những quả táo hỗ trợ ước lượng khối lượng thực tế
+  - B&Q Tape Measure.jpg | Thước dây cuộn tròn có vạch chia giúp đo đạc và làm tròn số đo độ dài chính xác
+  - Blue tape measure.jpg | Thước dây màu xanh đánh dấu các vạch centimet phục vụ việc đo chiều dài vật thể
+  - 2023 Metr krawiecki.jpg | Dải thước dây cuộn gọn ghi các con số hỗ trợ học sinh thực hành làm tròn số
+  - 2023 Termometr kuchenny.jpg | Nhiệtệt kế điện tử có màn hình hiển thị nhiệt độ giúp ta thực hành đọc số thập phân
+  - Digital Thermometer.jpg | Nhiệt kế điện tử nhỏ gọn hiển thị số đo nhiệt độ thân thể rõ ràng và tiện dụng
+  - Nurse checks child's temperature with digital thermometer in a clinical setting undefined.jpg | Nhân viên y tế cầm nhiệt kế điện tử kiểm tra thân nhiệt cho trẻ em ở phòng khám
+  - CelsiusKelvinThermometer.jpg | Nhiệt kế gắn trên tường hiển thị các vạch chia độ C và độ K rõ ràng
+  - Hotel Baron thermometer.jpg | Nhiệt kế treo tường ngoài trời hiển thị các mức nhiệt độ theo hai thang đo khác nhau
 videos:
   - gGXVtSk9I9c | Luyện làm tròn theo hàng và ước lượng kết quả phép tính.
   - 72l4kHh_n2w | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

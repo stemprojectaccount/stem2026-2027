@@ -4,6 +4,13 @@ title: Các trường hợp đồng dạng của hai tam giác vuông
 nguon: gemini
 timanh: right angle triangles, similar geometric shapes
 images:
+  - Pythagorean theorem (Isosceles Triangle).jpg | Hình vẽ tam giác có góc vuông và các cạnh minh họa cho định lý và sự đồng dạng
+  - Pythagorean theorem rearrangement.svg | Các hình vuông và tam giác vuông ghép lại minh họa các trường hợp đồng dạng
+  - Pythagorean theorem.jpg | Sơ đồ tam giác vuông với các cạnh và góc dùng để xét tính đồng dạng
+  - Ruler, folding (AM 1967.72-3).jpg | Chiếc thước kẻ gấp khúc bằng ngà và đồng dùng để đo độ dài đoạn thẳng
+  - A ruler at 20X.jpg | Cận cảnh vạch chia độ trên thước thép giúp đo đạc chính xác trong hình học
+  - Exit and Entry Gate, Cafe 24 Park, Bhatiari - Hathazari Link Road (01).jpg | Cổng chào hình chữ nhật và vòm cây gợi nhớ đến các hình khối kiến trúc
+  - Central Park Gate 2.JPG | Hai trụ cổng đá vững chắc ở lối vào công viên tạo nên không gian quen thuộc
 videos:
   - VBey9CE7lhQ | Bài giảng cùng bài trên YouTube.
   - iZcvedsBtDA | Bài giảng trên kênh VietJack Tiểu học & THCS.

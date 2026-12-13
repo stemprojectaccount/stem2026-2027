@@ -1,0 +1,74 @@
+---
+id: khtn-8-1-lesson-5
+title: Định luật bảo toàn khối lượng và phương trình hoá học
+nguon: gemini
+timanh: chemical balance scale; science laboratory beaker
+images:
+videos:
+  - VDPKYEvHkgo | Bài giảng cùng bài trên YouTube.
+---
+## Mục tiêu
+- Phát biểu được định luật bảo toàn khối lượng và áp dụng tính khối lượng chất.
+- Viết và lập được phương trình hoá học cho một số phản ứng đơn giản.
+
+## Kiến thức cần nhớ
+Em hãy tưởng tượng khi nướng một chiếc bánh mì, khối lượng của các nguyên liệu ban đầu có bằng khối lượng chiếc bánh sau khi nướng không? Định luật bảo toàn khối lượng giúp em trả lời câu hỏi này.
+- Nội dung định luật: Trong một phản ứng hoá học, tổng khối lượng của các chất sản phẩm bằng đúng tổng khối lượng của các chất tham gia phản ứng.
+- Giải thích: Số lượng nguyên tử của mỗi nguyên tố được bảo toàn trước và sau phản ứng, chỉ có liên kết giữa các nguyên tử thay đổi.
+- Phương trình hoá học: Dùng công thức hoá học để biểu diễn ngắn gọn phản ứng hoá học, gồm công thức chất tham gia ở bên trái và chất sản phẩm ở bên phải.
+- Các bước lập phương trình hoá học:
+  - Viết sơ đồ phản ứng bằng công thức hoá học.
+  - Cân bằng số nguyên tử của từng nguyên tố ở hai vế bằng cách đặt hệ số thích hợp.
+  - Viết thành phương trình hoá học hoàn chỉnh.
+
+## Ví dụ
+**Ví dụ 1.** Đốt cháy hoàn toàn $4\text{ g}$ khí hydrogen trong $32\text{ g}$ khí oxygen, thu được nước. Tính khối lượng nước tạo thành.
+Bước 1. Viết sơ đồ phản ứng: $\text{Hydrogen} + \text{Oxygen} \rightarrow \text{Water}$.
+Bước 2. Áp dụng định luật bảo toàn khối lượng: $m_{\text{water}} = m_{\text{hydrogen}} + m_{\text{oxygen}}$.
+Bước 3. Thay số và tính toán: $m_{\text{water}} = 4 + 32 = 36\text{ g}$.
+
+**Ví dụ 2.** Lập phương trình hoá học của phản ứng tạo nước từ $\text{H}_2$ và $\text{O}_2$.
+Bước 1. Viết sơ đồ: $\text{H}_2 + \text{O}_2 \rightarrow \text{H}_2\text{O}$.
+Bước 2. Đặt hệ số cân bằng nguyên tố oxygen: $\text{H}_2 + \text{O}_2 \rightarrow 2\text{H}_2\text{O}$.
+Bước 3. Đặt hệ số cân bằng nguyên tố hydrogen: $2\text{H}_2 + \text{O}_2 \rightarrow 2\text{H}_2\text{O}$.
+
+## Dễ nhầm
+- Nhầm lẫn giữa tổng số mol chất tham gia và tổng khối lượng chất tham gia. Định luật bảo toàn chỉ đúng với khối lượng.
+- Quên không cân bằng số nguyên tử của từng nguyên tố khi viết phương trình hoá học mà chỉ thay đổi chỉ số của chất.
+
+## Tóm tắt
+- Tổng khối lượng sản phẩm luôn bằng tổng khối lượng chất tham gia phản ứng hoá học.
+- Phương trình hoá học biểu diễn ngắn gọn phản ứng qua công thức và hệ số cân bằng.
+
+## Câu hỏi
+1. Đun nóng $10\text{ g}$ đá vôi $\text{CaCO}_3$ thu được $5,6\text{ g}$ vôi sống $\text{CaO}$ và khí $\text{CO}_2$. Khối lượng khí $\text{CO}_2$ thoát ra là bao nhiêu?
+A. $4,4\text{ g}$
+B. $5,6\text{ g}$
+C. $10\text{ g}$
+D. $3,2\text{ g}$
+Đáp án: A
+Giải thích: Áp dụng định luật bảo toàn khối lượng, tổng khối lượng chất sản phẩm bằng khối lượng chất tham gia, nên khối lượng $\text{CO}_2$ là $10 - 5,6 = 4,4\text{ g}$.
+
+2. Cho sơ đồ phản ứng chưa cân bằng: $\text{Na} + \text{O}_2 \rightarrow \text{Na}_2\text{O}$. Hệ số thích hợp lần lượt của $\text{Na}$, $\text{O}_2$, $\text{Na}_2\text{O}$ là gì?
+A. $2, 1, 2$
+B. $4, 1, 2$
+C. $1, 1, 1$
+D. $2, 2, 1$
+Đáp án: B
+Giải thích: Để cân bằng 2 nguyên tử oxygen ở vế trái, ta đặt hệ số $2$ trước $\text{Na}_2\text{O}$, khi đó vế phải có $4$ nguyên tử $\text{Na}$, ta đặt hệ số $4$ trước $\text{Na}$.
+
+3. Phát biểu nào sau đây đúng về định luật bảo toàn khối lượng trong phản ứng hoá học?
+A. Khối lượng các chất sản phẩm luôn lớn hơn khối lượng chất tham gia.
+B. Tổng khối lượng các chất sản phẩm bằng tổng khối lượng các chất tham gia.
+C. Chỉ áp dụng cho các phản ứng xảy ra trong bình kín hoàn toàn.
+D. Khối lượng chất tham gia giảm dần theo thời gian phản ứng kết thúc.
+Đáp án: B
+Giải thích: Nội dung cốt lõi của định luật bảo toàn khối lượng là tổng khối lượng của các chất sản phẩm luôn bằng tổng khối lượng của các chất tham gia phản ứng.
+
+4. Trong quá trình phản ứng hoá học diễn ra, yếu tố nào sau đây luôn được bảo toàn?
+A. Tổng số phân tử của các chất
+B. Tổng số mol của các chất khí
+C. Tổng số nguyên tử của mỗi nguyên tố
+D. Thể tích tổng cộng của các chất
+Đáp án: C
+Giải thích: Bản chất phản ứng hoá học chỉ làm thay đổi liên kết giữa các nguyên tử, còn tổng số nguyên tử của mỗi nguyên tố được giữ nguyên trước và sau phản ứng.

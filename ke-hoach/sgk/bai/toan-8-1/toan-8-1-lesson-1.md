@@ -2,6 +2,8 @@
 id: toan-8-1-lesson-1
 title: Đơn thức
 images:
+  - Rectangular Aluminum Card Case Embossed World's Fair.jpg | Tấm thẻ hình chữ nhật minh họa cho biểu thức đại số chứa các biến.
+  - Coloured, textured craft card edit.jpg | Những tấm bìa màu sắc khác nhau gợi liên tưởng đến các đơn thức và biểu thức.
 videos:
   - TC0pph9uBe4 | Luyện thu gọn đơn thức nhiều biến, tìm bậc và nhận biết các đơn thức đồng dạng.
   - pfgFGbpxS4s | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

@@ -3937,5 +3937,47 @@
   "hash": "e2b36c9270fa",
   "wrong": [],
   "notes": []
+ },
+ "toan-8-1-item-036": {
+  "hash": "9034dc3cd608",
+  "wrong": [],
+  "notes": []
+ },
+ "toan-8-1-item-038": {
+  "hash": "0aae715db677",
+  "wrong": [],
+  "notes": []
+ },
+ "toan-8-2-lesson-21": {
+  "hash": "9e337978b7e8",
+  "wrong": [],
+  "notes": []
+ },
+ "toan-8-2-lesson-22": {
+  "hash": "380840ef12cf",
+  "wrong": [],
+  "notes": []
+ },
+ "toan-8-2-lesson-23": {
+  "hash": "1e15372220c6",
+  "wrong": [],
+  "notes": []
+ },
+ "toan-8-2-lesson-24": {
+  "hash": "e3289473bd85",
+  "wrong": [],
+  "notes": []
+ },
+ "toan-8-2-lesson-25": {
+  "hash": "a6feaeacb323",
+  "wrong": [],
+  "notes": []
+ },
+ "toan-8-2-lesson-29": {
+  "hash": "02aef81cc6af",
+  "wrong": [],
+  "notes": [
+   "Phần kiến thức cần nhớ nêu \"Hai đường thẳng có tích hai hệ số góc bằng -1 thì vuông góc với nhau\" là kiến thức của chương trình THPT, không thuộc chương trình Toán 8 (GDPT 2018)."
+  ]
  }
 }

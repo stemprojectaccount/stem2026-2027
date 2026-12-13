@@ -4,6 +4,13 @@ title: Phép cộng và phép trừ phân thức đại số
 nguon: gemini
 timanh: adding algebraic fractions; math classroom students
 images:
+  - Algebra1 03 fig024 addi.svg | Sơ đồ minh họa phép cộng phân thức giúp em dễ dàng nắm bắt các bước thực hiện.
+  - Fraction addition example.svg | Hình ảnh minh họa phép cộng phân thức với các mẫu số khác nhau qua sơ đồ trực quan.
+  - Somme fractions un tiers plus un quart.svg | Sơ đồ hình tròn chia phần thể hiện các bước cộng phân thức có mẫu số khác nhau.
+  - Algebra1 03 fig025 addii.svg | Sơ đồ thể hiện quy đồng mẫu số và cộng hai phân thức qua các bước chi tiết.
+  - Decimal Fraction Addition Demonstration.svg | Phép tính cộng các số thập phân được trình bày theo cột dọc rõ ràng.
+  - Math Workshop Portland 7 (9610679810).jpg | Học sinh đang ngồi làm bài tập toán trên giấy với máy tính cầm tay hỗ trợ.
+  - Pacific World School Student on Mathematics Day.jpg | Học sinh đang tập trung làm bài tập toán trên giấy với các số liệu.
 videos:
   - s0EGlmhUQdc | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
