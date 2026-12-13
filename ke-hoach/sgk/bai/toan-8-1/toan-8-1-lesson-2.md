@@ -1,0 +1,75 @@
+---
+id: toan-8-1-lesson-2
+title: Đa thức
+images:
+videos:
+  - Dk1KNo88UHU | Xác định các hạng tử đồng dạng rồi tìm bậc của đa thức sau khi thu gọn.
+sources:
+  - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-8-tap-mot.4700097446
+---
+## Mục tiêu
+- Nhận biết đa thức nhiều biến và chỉ ra các hạng tử.
+- Thu gọn, tìm bậc và tính giá trị của đa thức tại các giá trị cho trước.
+
+## Kiến thức cần nhớ
+Ghép một hình vuông cạnh $x$ với một hình chữ nhật có hai cạnh $x,y$ sao cho chúng không chồng lên nhau. Tổng diện tích là $x^2+xy$. Đây là một **đa thức** gồm hai hạng tử.
+
+Đa thức là tổng các đơn thức. Mỗi đơn thức trong tổng gọi là một hạng tử. Khi gặp dấu trừ, hãy coi đó là phép cộng với số đối. Chẳng hạn $x^2-3xy+2$ có ba hạng tử là $x^2$, $-3xy$ và 2. Mỗi đơn thức cũng là một đa thức.
+
+Đa thức đã thu gọn không còn hai hạng tử nào đồng dạng. Để thu gọn, viết các biến theo thứ tự thống nhất, ghép các hạng tử có cùng phần biến rồi cộng hệ số. Nếu hệ số của một nhóm bằng 0, bỏ nhóm ấy.
+
+**Bậc của đa thức khác 0** là bậc cao nhất trong các hạng tử sau khi thu gọn. Với mỗi hạng tử, phải cộng số mũ của tất cả biến. Đa thức 0 không có bậc.
+
+## Ví dụ
+**Ví dụ 1.** Thu gọn $P=2x^3y+5xy^2-2yx^3+3xy^2-4$ rồi tìm bậc.
+
+- Vì $yx^3=x^3y$, hai hạng tử bậc 4 triệt tiêu. Hai hạng tử có phần biến $xy^2$ cộng lại bằng $8xy^2$.
+- Vậy $P=8xy^2-4$. Bậc của hai hạng tử còn lại là 3 và 0, nên $P$ có bậc 3.
+
+**Ví dụ 2.** Tính $Q=x^2-2xy+y^2$ tại $x=-2$, $y=3$.
+
+- Thay số có ngoặc, $Q=(-2)^2-2(-2)\cdot3+3^2$.
+- Tính từng hạng tử được $4+12+9=25$. Dấu của hạng tử giữa là dương vì có hai thừa số âm.
+
+## Dễ nhầm
+- $x^2$ và $xy$ cùng bậc nhưng không đồng dạng.
+- Bậc của đa thức không phải tổng bậc của các hạng tử. Chỉ lấy bậc lớn nhất sau khi thu gọn.
+
+## Tóm tắt
+- Ghi cả dấu khi tách hạng tử.
+- Thu gọn trước khi tìm bậc.
+- Thay đúng giá trị vào từng biến để tính giá trị đa thức.
+
+## Câu hỏi
+1. $2x^2-3xy+y-1$ có bao nhiêu hạng tử?
+A. 2
+B. 4
+C. 3
+D. 5
+Đáp án: B
+Giải thích: Bốn hạng tử là $2x^2$, $-3xy$, $y$ và $-1$.
+
+2. Bậc của $x^2y^3+x^4-7$ là bao nhiêu?
+A. 2
+B. 3
+C. 4
+D. 5
+Đáp án: D
+Giải thích: Hạng tử $x^2y^3$ có bậc $2+3=5$, lớn nhất.
+
+3. Thu gọn $4ab-3ba+2$ được gì?
+A. $ab+2$
+B. $7ab+2$
+C. $ab$
+D. $3ab$
+Đáp án: A
+Giải thích: Vì $ab=ba$, ta có $(4-3)ab+2=ab+2$.
+
+4. Tại $x=2$, $y=-1$, giá trị $x^2+xy$ là bao nhiêu?
+A. 6
+B. $-2$
+C. 2
+D. 3
+Đáp án: C
+Giải thích: $2^2+2(-1)=4-2=2$.
+

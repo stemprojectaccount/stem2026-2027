@@ -1,6 +1,7 @@
 ---
 id: toan-7-2-lesson-31
 title: Quan hệ giữa góc và cạnh đối diện trong một tam giác
+checked: yes
 images:
   - Basic right triangle.svg | Góc vuông là góc lớn nhất. Cạnh đối diện dấu vuông đỏ là cạnh huyền, cũng là cạnh dài nhất.
 videos:

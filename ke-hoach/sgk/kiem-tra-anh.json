@@ -1,0 +1,34 @@
+{
+ "40d24c254bec89": {
+  "id": "toan-6-2-lesson-23",
+  "caption": "Các phần được tô màu bằng nhau dù số phần chia khác nhau, minh họa phân số tương đương.",
+  "ok": true,
+  "seen": "Năm hình vuông chia ô, tô màu lần lượt 1/2, 2/4, 4/8, 8/16, 16/32, có dấu bằng giữa các hình; chữ tiếng Anh giải thích phân số bằng nhau.",
+  "problem": "",
+  "fix": "Các hình vuông được chia và tô màu khác nhau nhưng đều biểu diễn cùng một phần bằng nhau, minh họa các phân số bằng nhau như 1/2 = 2/4 = 4/8."
+ },
+ "afd58018f331a5": {
+  "id": "toan-6-2-lesson-24",
+  "caption": "Các dải phân số có cùng chiều dài toàn phần, giúp quan sát sự khác nhau giữa các phần như 1/2 và 1/3.",
+  "ok": true,
+  "seen": "Các băng dài bằng nhau chia thành 2, 3, 4, 5, 6, 7, 8 phần, mỗi phần ghi phân số 1/2, 1/3, 1/4, 1/5, 1/6, 1/7, 1/8.",
+  "problem": "",
+  "fix": "Các băng giấy có cùng độ dài được chia thành số phần khác nhau, giúp so sánh các phân số đơn vị như 1/2, 1/3, 1/4."
+ },
+ "c9339885a2a7c8": {
+  "id": "toan-6-2-lesson-25",
+  "caption": "Minh họa cộng hai phân số 1/4 và 1/2 bằng cách quy về các phần tư bằng nhau.",
+  "ok": true,
+  "seen": "Bốn bước minh họa cộng phân số bằng hình chữ nhật tô màu cam và xanh, kèm các phân số 3/4 + 5/6, 18/24 + 20/24, 1 + 14/24, 1 + 7/12.",
+  "problem": "",
+  "fix": "Minh họa phép cộng hai phân số 3/4 và 5/6 bằng cách quy đồng mẫu số rồi cộng các phần đã tô màu."
+ },
+ "2962df0f8d3db0": {
+  "id": "toan-6-2-lesson-27",
+  "caption": "Hình vuông được chia thành bốn phần bằng nhau, ba phần được tô màu tương ứng với 3/4.",
+  "ok": true,
+  "seen": "Một hình chữ nhật chia thành bốn phần dọc bằng nhau, ba phần tô màu xanh, một phần để trắng.",
+  "problem": "",
+  "fix": "Hình chữ nhật được chia thành bốn phần bằng nhau, ba phần được tô màu tương ứng với phân số 3/4."
+ }
+}
