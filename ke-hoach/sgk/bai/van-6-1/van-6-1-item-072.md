@@ -3,6 +3,7 @@ id: van-6-1-item-072
 title: Nghìn năm tháp Khương Mỹ (Lam Linh)
 images:
 videos:
+  - f5ZZH6vgpIU | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-6-tap-mot.4699839775
 ---

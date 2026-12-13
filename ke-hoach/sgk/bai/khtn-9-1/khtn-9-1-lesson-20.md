@@ -4,6 +4,8 @@ title: Tách kim loại và việc sử dụng hợp kim
 images:
   - Alto Horno, Puerto de Sagunto, España, 2015-01-04, DD 91.JPG | Lò cao công nghiệp từng được sử dụng tại khu luyện kim Puerto de Sagunto.
 videos:
+  - YdvvxMT4G2Y | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
+  - sO1V9cB1O9g | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/khoa-hoc-tu-nhien-9-939997871.939997871
 ---

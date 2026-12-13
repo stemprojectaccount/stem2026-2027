@@ -4,6 +4,8 @@ title: Khái niệm tiến hoá và các hình thức chọn lọc
 images:
   - Brassica oleracea0.jpg | Cây cải Brassica oleracea, loài có nhiều dạng giống được con người chọn tạo.
 videos:
+  - PVsOAypM584 | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
+  - kdfPh8Du_L8 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/khoa-hoc-tu-nhien-9-939997871.939997871
 ---

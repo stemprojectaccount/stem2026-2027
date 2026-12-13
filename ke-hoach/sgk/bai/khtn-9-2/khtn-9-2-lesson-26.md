@@ -4,6 +4,8 @@ title: Ethylic alcohol
 images:
   - Ethyl alcohol usp grade.jpg | Chai hóa chất ethylic alcohol có nhãn nhận dạng và cảnh báo sử dụng.
 videos:
+  - htgT71Ryu9k | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
+  - OQRVerxJ6l0 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/khoa-hoc-tu-nhien-9-939997871.939997871
 ---

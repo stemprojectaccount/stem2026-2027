@@ -3,6 +3,7 @@ id: van-6-2-item-036
 title: Bài tập làm văn (trích Nhóc Ni-cô-la: Những chuyện chưa kể, Rơ-nê Gô-xi-nhi và Giăng-giắc Xăng-pê)
 images:
 videos:
+  - LQm4bckvnO4 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-6-tap-hai.4699846798
 ---

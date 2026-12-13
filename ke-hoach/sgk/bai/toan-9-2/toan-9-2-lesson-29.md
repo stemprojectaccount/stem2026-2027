@@ -4,6 +4,16 @@ title: Tứ giác nội tiếp
 nguon: gemini
 timanh: cyclic quadrilateral geometry; math classroom circle
 images:
+  - Cyclic quadrilateral.svg | Hình vẽ bốn ví dụ khác nhau về tứ giác có bốn đỉnh nằm trên đường tròn
+  - Cyclicquadrilateral.png | Sơ đồ một tứ giác nội tiếp đường tròn có độ dài bốn cạnh a, b, c, d
+  - Cyclic quadrilateral 1.svg | Hình vẽ tứ giác nội tiếp đường tròn kèm các kí hiệu góc và đỉnh
+  - Cyclic quadrilateral supplementary angles visual proof.svg | Hình vẽ chứng minh trực quan tổng hai góc đối của tứ giác nội tiếp bằng 180 độ
+  - Cyclic quadrilateral with diagonals and circle.svg | Hình vẽ tứ giác nội tiếp đường tròn có vẽ hai đường chéo cắt nhau bên trong
+  - Cyclic quadrilateral with the angle between diagonals.png | Hình vẽ tứ giác nội tiếp đường tròn đánh dấu góc tạo bởi hai đường chéo
+  - Anglesinacyclicquadrilateral.png | Hình vẽ biểu diễn các cặp góc đối bù nhau trong một tứ giác nội tiếp
+  - Ptolemy's theorem.svg | Sơ đồ tứ giác nội tiếp ABCD với hai đường chéo minh họa định lí Ptoleme
+  - Cyclic quadrilateral - pascal points.png | Hình vẽ tứ giác nội tiếp ABCD cùng giao điểm hai đường chéo và các cạnh kéo dài
+  - Sehnenviereck.svg | Hình vẽ tứ giác nội tiếp đường tròn với bốn cạnh là bốn dây cung
 videos:
   - OmjiTckxunA | Bài giảng cùng bài trên YouTube.
   - hCTC782ZrKY | Bài giảng trên kênh VietJack Tiểu học & THCS.

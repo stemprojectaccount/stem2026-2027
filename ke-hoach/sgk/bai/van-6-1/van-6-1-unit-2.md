@@ -1,59 +1,71 @@
 ---
 id: van-6-1-unit-2
 title: Gõ cửa trái tim
-nguon: gemini
-timanh: reading books together; children in classroom
 images:
 videos:
+sources:
+  - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-6-tap-mot.4699839775
 ---
 ## Mục tiêu
-- Nhận biết các đặc điểm hình thức của thơ sáu chữ trong văn bản đọc hiểu.
-- Hiểu được tình cảm, cảm xúc của nhân vật trữ tình và chủ đề của bài thơ.
+
+- Nhận ra lời kể và chi tiết miêu tả trong thơ về gia đình.
+- Viết được vài câu bày tỏ cảm xúc từ một hình ảnh cụ thể.
 
 ## Kiến thức cần nhớ
-Khi em đọc một bài thơ sáu chữ, em cần chú ý đến nhịp thơ và tình cảm mà tác giả gửi gắm trong từng dòng chữ. Thơ sáu chữ là thể thơ mỗi dòng có sáu tiếng, rất gần gũi với ca dao và dễ thuộc. Bài thơ trong bài học này giúp em mở rộng tâm hồn, biết yêu thương và trân trọng những người thân yêu xung quanh mình. Em cần đọc kỹ văn bản để nhận ra các từ ngữ gợi hình, gợi cảm và các biện pháp tu từ được nhà thơ sử dụng. Qua đó, em hiểu thêm về thế giới tâm hồn phong phú của tuổi thơ với những rung động tinh tế trước thiên nhiên và cuộc sống. Em hãy tập trung vào nhân vật trữ tình và những sự việc, cảm xúc được miêu tả trực tiếp trong bài thơ.
+
+Có khi một người trong gia đình chẳng nói lời yêu thương nào nhưng vẫn khiến em cảm thấy được quan tâm. Đó có thể là người thức dậy sớm chuẩn bị bữa sáng hay người để đèn chờ em về. Khi đọc chủ đề này, hãy tìm những việc làm nhỏ có sức gợi như thế.
+
+Trong *Chuyện cổ tích về loài người*, Xuân Quỳnh hình dung trẻ em xuất hiện trước tiên. Từng sự vật rồi những người thân lần lượt hiện diện để đáp ứng nhu cầu của trẻ. Cách kể giàu tưởng tượng gợi niềm hạnh phúc của trẻ khi được chăm sóc.
+
+Trong *Mây và sóng*, em bé kể cho mẹ nghe những lời rủ đi chơi và những trò chơi mình nghĩ ra. Hình ảnh thiên nhiên rộng lớn đi vào không gian gần gũi của hai mẹ con.
+
+Khi đọc thơ có yếu tố tự sự và miêu tả, hãy tách câu hỏi “Việc gì đã diễn ra?” khỏi câu hỏi “Cảnh vật có đặc điểm gì?”. Sau đó, thử nói xem lời kể và hình ảnh cùng gợi tình cảm nào.
 
 ## Ví dụ
-**Ví dụ 1.** Xác định số tiếng trong mỗi dòng của khổ thơ đầu bài thơ À ơi tay mẹ.
-Bước 1. Em đếm số lượng từ trong một dòng thơ bất kỳ để thấy các dòng đều có sáu tiếng.
+
+**Thử đọc một hình ảnh tự viết.** “Bố về khi phố lên đèn, vai áo còn sẫm nước mưa.” Việc bố trở về là phần kể. Màu áo sẫm là chi tiết tả. Từ đó, người đọc có thể cảm nhận nỗi thương bố vất vả trên đường về.
 
 ## Dễ nhầm
-- Nhầm lẫn giữa thơ sáu chữ và thơ năm chữ do không đếm kỹ số tiếng trong một dòng thơ.
+
+- Không biến đoạn ghi cảm xúc thành bản kể lại mọi sự việc.
+- Phân biệt trí tưởng tượng trong thơ với kiến thức khoa học.
 
 ## Tóm tắt
-- Bài học giới thiệu thể thơ sáu chữ với nhịp điệu đều đặn và gần gũi.
-- Rèn luyện kỹ năng đọc hiểu văn bản thơ, cảm nhận tình cảm gia đình và quê hương.
+
+- Lời kể cho biết sự việc.
+- Miêu tả giúp hình dung.
+- Chi tiết cụ thể gợi tình thân.
 
 ## Câu hỏi
-1. Thể thơ sáu chữ là thể thơ mỗi dòng có bao nhiêu tiếng?
-A. Năm tiếng
-B. Sáu tiếng
-C. Bảy tiếng
-D. Tám tiếng
+1. Ai xuất hiện đầu tiên trong tưởng tượng của Xuân Quỳnh?
+A. Thầy giáo
+B. Trẻ em
+C. Bà
+D. Bố
 Đáp án: B
-Giải thích: Thể thơ sáu chữ được định nghĩa là thể thơ mà mỗi dòng có sáu tiếng, rất phổ biến trong thơ ca truyền thống và hiện đại.
+Giải thích: Từ trẻ em, nhà thơ hình dung thế giới dần hiện ra.
 
-2. Đâu là đặc điểm về nhịp điệu thường gặp của thể thơ sáu chữ?
-A. Nhịp ba ba hoặc hai bốn
-B. Nhịp một năm hoặc năm một
-C. Không có nhịp điệu cố định
-D. Nhịp ngắt hoàn toàn tự do
+2. Em bé trong Mây và sóng trò chuyện với ai?
+A. Mẹ
+B. Bạn cùng lớp
+C. Bà
+D. Anh trai
 Đáp án: A
-Giải thích: Thơ sáu chữ thường được ngắt nhịp cân đối như nhịp ba ba hoặc hai bốn để tạo âm hưởng nhịp nhàng, êm ái.
+Giải thích: Em kể cho mẹ nghe những cuộc gặp tưởng tượng.
 
-3. Nhân vật trữ tình trong các bài thơ sáu chữ thường bộc lộ điều gì?
-A. Những tri thức khoa học khô khan
-B. Các số liệu toán học chính xác
-C. Tình cảm và cảm xúc chân thành
-D. Các quy luật vật lý tự nhiên
+3. Chi tiết nào miêu tả áo bố?
+A. Bố về
+B. Phố lên đèn
+C. Sẫm nước mưa
+D. Khi
 Đáp án: C
-Giải thích: Thơ ca là tiếng nói của tình cảm, nhân vật trữ tình trong thơ sáu chữ luôn bộc lộ trực tiếp tình cảm và cảm xúc chân thành.
+Giải thích: Chi tiết này cho biết trạng thái của áo.
 
-4. Mục đích chính của việc học đọc hiểu thơ sáu chữ là gì?
-A. Ghi nhớ các mốc thời gian lịch sử
-B. Cảm nhận vẻ đẹp và cảm xúc bài thơ
-C. Lập bảng thống kê từ vựng tiếng nước ngoài
-D. Giải các bài toán đố về văn học
+4. Sau khi tìm chi tiết thơ, nên làm gì?
+A. Chỉ đếm chữ
+B. Bỏ qua hình ảnh
+C. Chép cả bài
+D. Giải thích cảm xúc gợi ra
 Đáp án: D
-Giải thích đúng: B
-Giải thích: Mục đích chính khi học đọc hiểu thơ là giúp em cảm nhận được vẻ đẹp nghệ thuật và tình cảm sâu sắc mà tác giả gửi gắm trong bài thơ.
+Giải thích: Mục đích là hiểu tình cảm qua chi tiết.
+

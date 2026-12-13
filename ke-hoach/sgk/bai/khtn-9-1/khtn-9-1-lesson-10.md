@@ -4,6 +4,8 @@ title: Kính lúp. Bài tập thấu kính
 images:
   - Mag glass request.jpg | Kính lúp làm hình cây bút quan sát qua mặt kính trông lớn hơn.
 videos:
+  - 3CGffHh-y7M | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
+  - w0bVYiyMyog | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/khoa-hoc-tu-nhien-9-939997871.939997871
 ---

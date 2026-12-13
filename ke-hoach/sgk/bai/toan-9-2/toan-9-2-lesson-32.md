@@ -4,6 +4,16 @@ title: Hình cầu
 nguon: gemini
 timanh: sphere ball; globe model math
 images:
+  - Sphere and Ball.png | Hình vẽ minh họa hình cầu trong không gian ba chiều có tâm và mặt cầu
+  - Spheresvg.svg | Hình vẽ mặt cầu ba chiều kèm đường tròn lớn, tâm và bán kính của cầu
+  - Plane-Sphere Intersection.svg | Hình vẽ mặt phẳng cắt hình cầu tạo thành tiết diện là một hình tròn
+  - 01 Kugeloberfläche.svg | Sơ đồ chia mặt cầu thành các phần nhỏ để minh họa diện tích mặt cầu
+  - 01-Volumenvergleich Kugel - Zylinder.svg | Sơ đồ so sánh thể tích giữa hình cầu và hình trụ ngoại tiếp nó
+  - Sphere and circumscribed cylinder.svg | Hình vẽ một hình cầu nằm khít bên trong hình trụ ngoại tiếp cùng bán kính
+  - Sphere inside a cylinder - Archimedes' ratio.svg | Hình vẽ hình cầu nội tiếp hình trụ minh họa tỉ lệ thể tích của Ác-si-mét
+  - Archimedes Sphere Volume (Methods).png | Sơ đồ cắt lớp hình cầu, hình nón và hình trụ minh họa công thức thể tích
+  - Earth Model.jpg | Ảnh chụp mô hình quả địa cầu hình cầu tròn đặt trên giá đỡ
+  - Diagram of basketball.jpg | Hình vẽ quả bóng rổ dạng hình cầu với các đường cong trên bề mặt
 videos:
   - d-8j0Jox61g | Bài giảng cùng bài trên YouTube.
   - wALMRTfck5A | Bài giảng trên kênh VietJack Tiểu học & THCS.

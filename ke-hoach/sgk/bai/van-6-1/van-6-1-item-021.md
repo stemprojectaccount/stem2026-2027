@@ -3,6 +3,8 @@ id: van-6-1-item-021
 title: Bức tranh của em gái tôi (Tạ Duy Anh)
 images:
 videos:
+  - kLh4txWhnRQ | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
+  - MWwMLdJbwqc | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/ngu-van-6-tap-mot-939788653.939788653
 ---

@@ -4,6 +4,8 @@ title: Lăng kính
 images:
   - Dispersive prism.png | Chùm ánh sáng trắng qua lăng kính tạo thành dải màu.
 videos:
+  - C7SAxTCIUlI | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
+  - skclTHvalis | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/khoa-hoc-tu-nhien-9-939997871.939997871
 ---

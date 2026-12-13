@@ -4,6 +4,16 @@ title: Hình trụ và hình nón
 nguon: gemini
 timanh: cylinder cone; math 3d shapes
 images:
+  - Cylinder geometry.svg | Hình vẽ hình trụ tròn đứng có đánh dấu chiều cao h và bán kính đáy r
+  - Right Circular Cylinder (parameters r, h, d).svg | Sơ đồ hình trụ tròn đứng ghi chú đầy đủ bán kính r, đường kính d và chiều cao h
+  - Simple cylinder with radii and height.svg | Hình vẽ hình trụ đơn giản thể hiện hai đáy tròn song song, bán kính và chiều cao
+  - Zylinder-Abwicklung-beispiel.svg | Hình khai triển của hình trụ gồm một hình chữ nhật và hai hình tròn đáy
+  - Solid of revolution-Cylinder.svg | Hình vẽ minh họa hình trụ được tạo thành khi quay hình chữ nhật quanh trục
+  - Cone (geometry).svg | Hình vẽ hình nón tròn đứng có ghi chú bán kính đáy và đường cao từ đỉnh
+  - Cone with labeled Radius, Height, Angle and Side.svg | Sơ đồ hình nón đánh dấu bán kính đáy r, chiều cao h và đường sinh c
+  - Cone surface area.svg | Hình vẽ hình nón cùng hình quạt tròn khai triển mặt xung quanh của nó
+  - Solid of revolution-Cone.svg | Hình vẽ minh họa hình nón được tạo thành khi quay tam giác vuông quanh trục
+  - Net of pyramid, cylinder, cone.png | Hình khai triển phẳng đặt cạnh nhau của hình chóp, hình trụ và hình nón
 videos:
   - o8BNtTfN8EQ | Bài giảng cùng bài trên YouTube.
   - JLwoiL9eaVQ | Bài giảng trên kênh VietJack Tiểu học & THCS.

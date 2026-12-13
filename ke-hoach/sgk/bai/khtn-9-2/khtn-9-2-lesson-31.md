@@ -4,6 +4,8 @@ title: Protein
 images:
   - Myoglobin.png | Mô hình cấu trúc không gian của myoglobin, một protein liên quan đến dự trữ oxygen ở cơ.
 videos:
+  - 93h5gdkSS4k | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
+  - oWFU377mZeY | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/khoa-hoc-tu-nhien-9-939997871.939997871
 ---

@@ -4,6 +4,16 @@ title: Tính chiều cao và xác định khoảng cách
 nguon: gemini
 timanh: measuring tree height; distance calculation math
 images:
+  - Tree height measuring-1.png | Sơ đồ đo chiều cao cây xanh bằng giác kế theo góc ngắm và khoảng cách
+  - Mountain height by triangulation.svg | Sơ đồ tính chiều cao ngọn núi bằng phương pháp đo đạc tam giác lượng giác
+  - Mountain height by triangulation.png | Hình vẽ minh họa cách xác định chiều cao đỉnh núi từ hai góc ngắm
+  - Distance by triangulation.svg | Sơ đồ xác định khoảng cách tới một điểm ở xa nhờ hai góc đo
+  - Distance by triangulation AB.svg | Hình vẽ tam giác xác định khoảng cách từ đoạn thẳng AB tới điểm mục tiêu
+  - Distance by triangulation.png | Hình vẽ minh họa phép đo khoảng cách gián tiếp bằng phương pháp tam giác
+  - Triangulation method.png | Sơ đồ đo khoảng cách tới vật thể dựa vào góc nhìn tại hai vị trí
+  - Triangulation scheme.svg | Hình vẽ mạng lưới tam giác đo khoảng cách giữa các mốc trên mặt đất
+  - Triangulation.svg | Sơ đồ tam giác với các góc và cạnh đáy dùng để tính khoảng cách
+  - VermessungEbene.svg | Hình vẽ đo đạc khoảng cách trên mặt phẳng bằng các góc và tam giác
 videos:
 ---
 ## Mục tiêu

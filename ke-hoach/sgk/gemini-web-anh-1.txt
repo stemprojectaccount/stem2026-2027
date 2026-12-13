@@ -1,0 +1,143 @@
+ANHMOT
+toan-9-1-lesson-17 | Intersecting circles common tangents el.svg | Hình vẽ hai đường tròn cắt nhau cùng các tiếp tuyến chung của chúng
+toan-9-1-lesson-17 | Tangent circles.svg | Sơ đồ hình học thể hiện hai đường tròn tiếp xúc nhau tại một điểm
+toan-9-1-lesson-17 | Tangent circles.PNG | Minh họa các cặp đường tròn tiếp xúc ngoài và tiếp xúc trong nhau
+toan-9-1-lesson-17 | Distance between two circles with equal radius r.svg | Hình vẽ biểu diễn khoảng cách giữa hai đường tròn có cùng bán kính r
+toan-9-1-lesson-17 | 01 Tangenten-2 Kreise.svg | Sơ đồ hai đường tròn rời nhau kèm các đường tiếp tuyến chung ngoài
+toan-9-1-lesson-17 | 01 Tangenten-2 Kreise-gekreuzt.svg | Hình vẽ hai đường tròn rời nhau cùng hai tiếp tuyến chung trong cắt nhau
+toan-9-1-lesson-17 | 01 Tangenten-2 Kreise-alternativ.svg | Hình vẽ hai đường tròn khác bán kính với các đường tiếp tuyến chung
+toan-9-1-lesson-17 | Center of intersecting circles.png | Sơ đồ xác định tâm và đường nối tâm của hai đường tròn cắt nhau
+toan-9-1-lesson-17 | Radical axis intersecting circles.svg | Hình vẽ hai đường tròn cắt nhau và đường thẳng đi qua hai giao điểm
+toan-9-1-lesson-17 | Concentric Circles.svg | Hình vẽ các đường tròn đồng tâm nằm lồng vào nhau trên cùng mặt phẳng
+toan-9-1-item-030 | Solution of CuSO4 in a volumetric flask.jpg | Bình định mức thủy tinh chứa dung dịch đồng sunfat màu xanh dương trong phòng thí nghiệm
+toan-9-1-item-030 | Graduated Cylinders and Beaker filled with Chemical Compounds.jpg | Các ống đong chia vạch và cốc thủy tinh chứa dung dịch màu đỏ, xanh
+toan-9-1-item-030 | 60ml volume measured by graduated cylinder.jpg | Ống đong chia vạch đang đo chính xác thể tích 60 mililít chất lỏng
+toan-9-1-item-030 | Cylinder vs Beaker.jpg | Ống đong chia vạch đặt cạnh cốc thủy tinh đo thể tích dung dịch
+toan-9-1-item-030 | Different types of graduated cylinder- 10ml, 25ml, 50ml and 100 ml graduated cylinder.jpg | Bộ bốn ống đong chia vạch các dung tích 10, 25, 50 và 100 mililít
+toan-9-1-item-030 | Glass graduated cylinders-set.jpg | Bộ ống đong thủy tinh nhiều kích thước xếp cạnh nhau có vạch chia rõ
+toan-9-1-item-030 | Laboratory graduated cylinders for volumes measurements (milliliters).jpg | Các ống đong phòng thí nghiệm chia độ theo đơn vị mililít dùng đo dung dịch
+toan-9-1-item-030 | Measuring flask.jpg | Bình định mức thủy tinh có vạch chia dùng để pha chế dung dịch
+toan-9-1-item-030 | Menisco 18mL-2.jpg | Ảnh chụp cận cảnh mặt khum chất lỏng tại vạch 18 mililít trên ống đong
+toan-9-1-item-030 | 100 ml graduated cylinder.jpg | Ống đong thủy tinh dung tích 100 mililít có vạch chia dọc theo thân
+toan-9-1-item-031 | Tree height measuring-1.png | Sơ đồ đo chiều cao cây xanh bằng giác kế theo góc ngắm và khoảng cách
+toan-9-1-item-031 | Mountain height by triangulation.svg | Sơ đồ tính chiều cao ngọn núi bằng phương pháp đo đạc tam giác lượng giác
+toan-9-1-item-031 | Mountain height by triangulation.png | Hình vẽ minh họa cách xác định chiều cao đỉnh núi từ hai góc ngắm
+toan-9-1-item-031 | Distance by triangulation.svg | Sơ đồ xác định khoảng cách tới một điểm ở xa nhờ hai góc đo
+toan-9-1-item-031 | Distance by triangulation AB.svg | Hình vẽ tam giác xác định khoảng cách từ đoạn thẳng AB tới điểm mục tiêu
+toan-9-1-item-031 | Distance by triangulation.png | Hình vẽ minh họa phép đo khoảng cách gián tiếp bằng phương pháp tam giác
+toan-9-1-item-031 | Triangulation method.png | Sơ đồ đo khoảng cách tới vật thể dựa vào góc nhìn tại hai vị trí
+toan-9-1-item-031 | Triangulation scheme.svg | Hình vẽ mạng lưới tam giác đo khoảng cách giữa các mốc trên mặt đất
+toan-9-1-item-031 | Triangulation.svg | Sơ đồ tam giác với các góc và cạnh đáy dùng để tính khoảng cách
+toan-9-1-item-031 | VermessungEbene.svg | Hình vẽ đo đạc khoảng cách trên mặt phẳng bằng các góc và tam giác
+toan-9-2-lesson-19 | Quadratic function graph key values.svg | Đồ thị parabol của hàm số bậc hai đánh dấu nghiệm, đỉnh và trục đối xứng
+toan-9-2-lesson-19 | Quadratic equation discriminant.png | Ba đồ thị parabol ứng với biệt thức dương, bằng không và âm trên trục tọa độ
+toan-9-2-lesson-19 | Quadratic equation coefficients.svg | Các đường cong parabol thay đổi hình dạng khi thay đổi các hệ số a, b, c
+toan-9-2-lesson-19 | Parabolic graph convex 2roots.PNG | Đồ thị parabol bề lõm hướng lên cắt trục hoành tại hai điểm phân biệt
+toan-9-2-lesson-19 | Parabolic graph convex 1root.PNG | Đồ thị parabol bề lõm hướng lên tiếp xúc trục hoành tại một điểm duy nhất
+toan-9-2-lesson-19 | Parabolic graph convex no roots.PNG | Đồ thị parabol bề lõm hướng lên nằm hoàn toàn phía trên và không cắt trục hoành
+toan-9-2-lesson-19 | Parabolic graph concav 2roots.PNG | Đồ thị parabol bề lõm hướng xuống cắt trục hoành tại hai nghiệm phân biệt
+toan-9-2-lesson-19 | Parabolic graph concav 1root.PNG | Đồ thị parabol bề lõm hướng xuống tiếp xúc trục hoành tại đúng một điểm
+toan-9-2-lesson-19 | Graph of quadratic function y=x²-3x-4.png | Đồ thị hàm số bậc hai y bằng x bình trừ 3x trừ 4 trên mặt phẳng tọa độ
+toan-9-2-lesson-19 | Function ax^2.svg | Các đường cong parabol y bằng ax bình với nhiều giá trị hệ số a khác nhau
+toan-9-2-lesson-22 | Bar chart.svg | Biểu đồ cột thẳng đứng biểu diễn phân bố tần số tuyệt đối của các giá trị
+toan-9-2-lesson-22 | Barra diagrama banaketatik 01.svg | Biểu đồ cột mô tả bảng phân bố tần số theo từng nhóm giá trị
+toan-9-2-lesson-22 | Charts SVG Example 1 - Simple Bar Chart.svg | Biểu đồ cột đơn giản so sánh số liệu của hai nhóm theo trục tung
+toan-9-2-lesson-22 | Easter Distribution.png | Biểu đồ cột thể hiện tần số xuất hiện ngày lễ Phục sinh theo từng ngày
+toan-9-2-lesson-22 | Number of humans launched into space bar chart.png | Biểu đồ cột thống kê số người bay vào vũ trụ qua từng năm
+toan-9-2-lesson-22 | 20211109 Frequency of extreme weather for different degrees of global warming - bar chart IPCC AR6 WG1 SPM.svg | Biểu đồ cột biểu diễn tần số hiện tượng thời tiết cực đoan theo mức nhiệt
+toan-9-2-lesson-22 | Dot and line tally marks.jpg | Bảng ghi dấu kiểm đếm bằng chấm và gạch thẳng để lập tần số
+toan-9-2-lesson-23 | Piechart.svg | Biểu đồ hình quạt tròn chia thành các phần màu thể hiện tỉ lệ phần trăm
+toan-9-2-lesson-23 | Percentage pie chart.png | Biểu đồ hình quạt tròn ghi rõ số liệu phần trăm của từng thành phần
+toan-9-2-lesson-23 | World population percentage pie chart.png | Biểu đồ hình quạt tròn biểu diễn tỉ lệ phần trăm dân số các quốc gia
+toan-9-2-lesson-23 | World population pie chart.JPG | Biểu đồ hình quạt tròn phân chia tỉ lệ dân số thế giới theo các khu vực
+toan-9-2-lesson-23 | 20211109 Frequency of extreme weather for different degrees of global warming - bar chart IPCC AR6 WG1 SPM tl.svg | Biểu đồ cột so sánh tần số tương đối các hiện tượng thời tiết theo kịch bản
+toan-9-2-lesson-24 | Histogram example.svg | Biểu đồ cột ghép nhóm biểu diễn mẫu gồm 100 quan sát trên trục số
+toan-9-2-lesson-24 | Base histogram.png | Biểu đồ cột ghép nhóm với các cột chữ nhật liền kề nhau theo từng khoảng
+toan-9-2-lesson-24 | AnalyseItHistogram.png | Biểu đồ tần số ghép nhóm chia dữ liệu liên tục thành các lớp đều nhau
+toan-9-2-lesson-24 | Cumulative vs normal histogram.png | Hai biểu đồ cột ghép nhóm đặt cạnh nhau so sánh tần số và tần số tích lũy
+toan-9-2-lesson-24 | Densityhisto.jpg | Biểu đồ cột ghép nhóm thể hiện mật độ tần số của các khoảng dữ liệu
+toan-9-2-lesson-24 | BimodalAnts.png | Biểu đồ tần số ghép nhóm có hai đỉnh phân bố rõ rệt theo các khoảng đo
+toan-9-2-lesson-24 | Elterngeld.png | Biểu đồ cột ghép nhóm phân bố tần số theo các khoảng thu nhập khác nhau
+toan-9-2-lesson-24 | AELECT candidate questions histogram.svg | Biểu đồ cột ghép nhóm thống kê số lượng câu hỏi theo từng khoảng giá trị
+toan-9-2-lesson-24 | Distances to nearest confirmed exoplanets in light years.png | Biểu đồ tần số ghép nhóm biểu diễn khoảng cách tới các ngoại hành tinh gần nhất
+toan-9-2-lesson-24 | Effect of frequency difference on direction of drug name auditory perception errors.jpg | Biểu đồ cột ghép nhóm mô tả phân bố tần số của các mức chênh lệch
+toan-9-2-lesson-25 | Dice 2.jpeg | Hình ảnh một con xúc xắc sáu mặt khối lập phương với các chấm tròn
+toan-9-2-lesson-25 | Dice (typical role playing game dice).jpg | Sáu viên xúc xắc nhiều màu có số mặt từ 4 đến 20 đặt cạnh nhau
+toan-9-2-lesson-25 | Dice-faces Seiten eines Augenwürfels (51704426326).jpg | Ảnh chụp thể hiện đầy đủ các mặt từ một đến sáu chấm của xúc xắc
+toan-9-2-lesson-25 | Two red dice 01.svg | Hình vẽ hai viên xúc xắc màu đỏ có các chấm trắng trên mỗi mặt
+toan-9-2-lesson-25 | Six sided dice.png | Hình vẽ một viên xúc xắc lập phương sáu mặt với các chấm tròn màu đen
+toan-9-2-lesson-25 | White dice.svg | Hình vẽ một con xúc xắc màu trắng thấy rõ ba mặt chấm tròn
+toan-9-2-lesson-25 | Coin tossing.JPG | Ảnh chụp bàn tay đang tung một đồng xu lên không trung để thử ngẫu nhiên
+toan-9-2-lesson-25 | Coin Toss (3635981474).jpg | Bàn tay đang bật đồng xu kim loại lên cao trong phép thử tung đồng xu
+toan-9-2-lesson-25 | Toss Coin.png | Hình minh họa động tác tung đồng xu với hai khả năng sấp hoặc ngửa
+toan-9-2-lesson-25 | Coin flip outcomes.png | Sơ đồ liệt kê tất cả các kết quả có thể xảy ra khi tung đồng xu
+toan-9-2-lesson-26 | Probas 1d6.svg | Biểu đồ xác suất đồng đều một phần sáu cho mỗi mặt khi gieo một xúc xắc
+toan-9-2-lesson-26 | Probas 2d6.svg | Bảng và biểu đồ xác suất tổng số chấm khi gieo đồng thời hai viên xúc xắc
+toan-9-2-lesson-26 | Dices-probability-def-2.png | Hình minh họa tính xác suất các biến cố khi gieo xúc xắc sáu mặt
+toan-9-2-lesson-26 | Backgammon probability.png | Biểu đồ phân bố xác suất các tổng điểm từ 1 đến 12 khi gieo hai xúc xắc
+toan-9-2-lesson-26 | Urn problem qtl6.svg | Sơ đồ tính xác suất rút ba quả bóng đỏ có hoàn lại và không hoàn lại
+toan-9-2-lesson-26 | 01 Baumdiagramm-2 Münzenwürfe.svg | Sơ đồ hình cây biểu diễn xác suất các kết quả khi tung đồng xu hai lần
+toan-9-2-lesson-26 | 01 Wahrscheinlichkeits-Quadrat 2 Münzenwürfe.svg | Bảng hình vuông chia xác suất cho bốn kết quả khi tung hai đồng xu
+toan-9-2-lesson-26 | HeadsTailsTree.JPG | Sơ đồ hình cây ghi nhánh sấp và ngửa để tính xác suất tung đồng xu
+toan-9-2-lesson-26 | Event Tree Diagram.JPG | Sơ đồ cây sự kiện phân nhánh các khả năng kèm giá trị xác suất tương ứng
+toan-9-2-lesson-26 | HistPropOfHeads.png | Biểu đồ thể hiện tỉ lệ xuất hiện mặt ngửa qua nhiều lần tung đồng xu
+toan-9-2-lesson-27 | Inscribed Angle.png | Hình vẽ góc nội tiếp beta có đỉnh P nằm trên đường tròn chắn cung AB
+toan-9-2-lesson-27 | Inscribed angle theorem.svg | Sơ đồ định lí góc nội tiếp bằng một nửa góc ở tâm cùng chắn một cung
+toan-9-2-lesson-27 | Inscribed angles.svg | Hình vẽ nhiều góc nội tiếp có đỉnh khác nhau nhưng cùng chắn một cung tròn
+toan-9-2-lesson-27 | Insribed and central angle.png | Hình vẽ so sánh trực quan góc nội tiếp và góc ở tâm trên cùng đường tròn
+toan-9-2-lesson-27 | Angle inscribed inside central.svg | Hình vẽ trường hợp tâm đường tròn nằm bên trong góc nội tiếp chắn cung
+toan-9-2-lesson-27 | Angle inscribed outside central.svg | Hình vẽ trường hợp tâm đường tròn nằm bên ngoài góc nội tiếp chắn cung
+toan-9-2-lesson-27 | Angle in circle.svg | Sơ đồ biểu diễn góc nội tiếp và cung bị chắn trên một đường tròn
+toan-9-2-lesson-27 | InscribedAngle 1ChordDiam.svg | Hình vẽ góc nội tiếp có một cạnh là đường kính đi qua tâm đường tròn
+toan-9-2-lesson-27 | Thales theorem animation any angle semicircle right.gif | Hình động cho thấy mọi góc nội tiếp chắn nửa đường tròn đều là góc vuông
+toan-9-2-lesson-27 | Diameter Subtended By Circle Inscribed Angle.gif | Ảnh động minh họa góc nội tiếp chắn đường kính luôn có số đo 90 độ
+toan-9-2-lesson-28 | Triangle.Incircle.svg | Hình vẽ tam giác với ba đường phân giác cắt nhau tại tâm đường tròn nội tiếp
+toan-9-2-lesson-28 | Triangle.Circumcenter.svg | Hình vẽ tam giác có ba đường trung trực giao nhau tại tâm đường tròn ngoại tiếp
+toan-9-2-lesson-28 | Triangle and circumcircle with notations.png | Hình vẽ tam giác ABC nội tiếp đường tròn ngoại tiếp kèm kí hiệu cạnh và bán kính
+toan-9-2-lesson-28 | Circumcircle.svg | Hình vẽ đường tròn ngoại tiếp đi qua cả ba đỉnh của một tam giác
+toan-9-2-lesson-28 | Circumcenter triangle.svg | Sơ đồ xác định tâm đường tròn ngoại tiếp tam giác bằng các đường trung trực
+toan-9-2-lesson-28 | CircumCircleOFTriangleABC.png | Hình vẽ tam giác ABC nằm trong đường tròn ngoại tiếp có đánh dấu tâm và bán kính
+toan-9-2-lesson-28 | Triangle (Acute) Circumscribed.svg | Hình vẽ tam giác nhọn có tâm đường tròn ngoại tiếp nằm bên trong tam giác
+toan-9-2-lesson-28 | Triangle (Obtuse) Circumscribed.svg | Hình vẽ tam giác tù có tâm đường tròn ngoại tiếp nằm bên ngoài tam giác
+toan-9-2-lesson-28 | Cercle circonscrit à un triangle.svg | Ba hình vẽ đường tròn ngoại tiếp của tam giác nhọn, tam giác vuông và tam giác tù
+toan-9-2-lesson-28 | Circulos del triangulo.svg | Hình vẽ tam giác kèm cả đường tròn ngoại tiếp và đường tròn nội tiếp
+toan-9-2-lesson-29 | Cyclic quadrilateral.svg | Hình vẽ bốn ví dụ khác nhau về tứ giác có bốn đỉnh nằm trên đường tròn
+toan-9-2-lesson-29 | Cyclicquadrilateral.png | Sơ đồ một tứ giác nội tiếp đường tròn có độ dài bốn cạnh a, b, c, d
+toan-9-2-lesson-29 | Cyclic quadrilateral 1.svg | Hình vẽ tứ giác nội tiếp đường tròn kèm các kí hiệu góc và đỉnh
+toan-9-2-lesson-29 | Cyclic quadrilateral supplementary angles visual proof.svg | Hình vẽ chứng minh trực quan tổng hai góc đối của tứ giác nội tiếp bằng 180 độ
+toan-9-2-lesson-29 | Cyclic quadrilateral with diagonals and circle.svg | Hình vẽ tứ giác nội tiếp đường tròn có vẽ hai đường chéo cắt nhau bên trong
+toan-9-2-lesson-29 | Cyclic quadrilateral with the angle between diagonals.png | Hình vẽ tứ giác nội tiếp đường tròn đánh dấu góc tạo bởi hai đường chéo
+toan-9-2-lesson-29 | Anglesinacyclicquadrilateral.png | Hình vẽ biểu diễn các cặp góc đối bù nhau trong một tứ giác nội tiếp
+toan-9-2-lesson-29 | Ptolemy's theorem.svg | Sơ đồ tứ giác nội tiếp ABCD với hai đường chéo minh họa định lí Ptoleme
+toan-9-2-lesson-29 | Cyclic quadrilateral - pascal points.png | Hình vẽ tứ giác nội tiếp ABCD cùng giao điểm hai đường chéo và các cạnh kéo dài
+toan-9-2-lesson-29 | Sehnenviereck.svg | Hình vẽ tứ giác nội tiếp đường tròn với bốn cạnh là bốn dây cung
+toan-9-2-lesson-30 | Pentagon 1.svg | Hình vẽ một ngũ giác đều có năm cạnh bằng nhau và năm góc bằng nhau
+toan-9-2-lesson-30 | Octagon 2.svg | Hình vẽ một bát giác đều có tám cạnh và tám góc trong bằng nhau
+toan-9-2-lesson-30 | Regular polygon 10 annotated.svg | Hình vẽ thập giác đều nội tiếp đường tròn có ghi chú góc ở tâm và cạnh
+toan-9-2-lesson-30 | Regular polygon 9 annotated.svg | Hình vẽ cửu giác đều nội tiếp đường tròn kèm các thông số góc và bán kính
+toan-9-2-lesson-30 | Regular polygon (parameters ϕ,θ,r,s).svg | Sơ đồ đa giác đều ghi chú cạnh, bán kính đường tròn ngoại tiếp và các góc
+toan-9-2-lesson-30 | Regular polygons with red diagonals.svg | Dãy các đa giác đều có vẽ toàn bộ các đường chéo màu đỏ bên trong
+toan-9-2-lesson-30 | Regular Polygons Catalog.gif | Ảnh động giới thiệu lần lượt các đa giác đều theo số cạnh tăng dần
+toan-9-2-lesson-30 | Regulaere Polygone alle Symmetrien RK03.svg | Hình vẽ các đa giác đều kèm toàn bộ các trục đối xứng của từng hình
+toan-9-2-lesson-30 | HexagonConstructionCompass.svg | Sơ đồ các bước dựng hình lục giác đều nội tiếp đường tròn bằng compa
+toan-9-2-lesson-30 | PentagonConstructionCompass.svg | Sơ đồ các bước dựng hình ngũ giác đều nội tiếp đường tròn bằng thước và compa
+toan-9-2-lesson-31 | Cylinder geometry.svg | Hình vẽ hình trụ tròn đứng có đánh dấu chiều cao h và bán kính đáy r
+toan-9-2-lesson-31 | Right Circular Cylinder (parameters r, h, d).svg | Sơ đồ hình trụ tròn đứng ghi chú đầy đủ bán kính r, đường kính d và chiều cao h
+toan-9-2-lesson-31 | Simple cylinder with radii and height.svg | Hình vẽ hình trụ đơn giản thể hiện hai đáy tròn song song, bán kính và chiều cao
+toan-9-2-lesson-31 | Zylinder-Abwicklung-beispiel.svg | Hình khai triển của hình trụ gồm một hình chữ nhật và hai hình tròn đáy
+toan-9-2-lesson-31 | Solid of revolution-Cylinder.svg | Hình vẽ minh họa hình trụ được tạo thành khi quay hình chữ nhật quanh trục
+toan-9-2-lesson-31 | Cone (geometry).svg | Hình vẽ hình nón tròn đứng có ghi chú bán kính đáy và đường cao từ đỉnh
+toan-9-2-lesson-31 | Cone with labeled Radius, Height, Angle and Side.svg | Sơ đồ hình nón đánh dấu bán kính đáy r, chiều cao h và đường sinh c
+toan-9-2-lesson-31 | Cone surface area.svg | Hình vẽ hình nón cùng hình quạt tròn khai triển mặt xung quanh của nó
+toan-9-2-lesson-31 | Solid of revolution-Cone.svg | Hình vẽ minh họa hình nón được tạo thành khi quay tam giác vuông quanh trục
+toan-9-2-lesson-31 | Net of pyramid, cylinder, cone.png | Hình khai triển phẳng đặt cạnh nhau của hình chóp, hình trụ và hình nón
+toan-9-2-lesson-32 | Sphere and Ball.png | Hình vẽ minh họa hình cầu trong không gian ba chiều có tâm và mặt cầu
+toan-9-2-lesson-32 | Spheresvg.svg | Hình vẽ mặt cầu ba chiều kèm đường tròn lớn, tâm và bán kính của cầu
+toan-9-2-lesson-32 | Plane-Sphere Intersection.svg | Hình vẽ mặt phẳng cắt hình cầu tạo thành tiết diện là một hình tròn
+toan-9-2-lesson-32 | 01 Kugeloberfläche.svg | Sơ đồ chia mặt cầu thành các phần nhỏ để minh họa diện tích mặt cầu
+toan-9-2-lesson-32 | 01-Volumenvergleich Kugel - Zylinder.svg | Sơ đồ so sánh thể tích giữa hình cầu và hình trụ ngoại tiếp nó
+toan-9-2-lesson-32 | Sphere and circumscribed cylinder.svg | Hình vẽ một hình cầu nằm khít bên trong hình trụ ngoại tiếp cùng bán kính
+toan-9-2-lesson-32 | Sphere inside a cylinder - Archimedes' ratio.svg | Hình vẽ hình cầu nội tiếp hình trụ minh họa tỉ lệ thể tích của Ác-si-mét
+toan-9-2-lesson-32 | Archimedes Sphere Volume (Methods).png | Sơ đồ cắt lớp hình cầu, hình nón và hình trụ minh họa công thức thể tích
+toan-9-2-lesson-32 | Earth Model.jpg | Ảnh chụp mô hình quả địa cầu hình cầu tròn đặt trên giá đỡ
+toan-9-2-lesson-32 | Diagram of basketball.jpg | Hình vẽ quả bóng rổ dạng hình cầu với các đường cong trên bề mặt

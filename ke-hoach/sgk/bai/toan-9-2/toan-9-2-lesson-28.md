@@ -4,6 +4,16 @@ title: Đường tròn ngoại tiếp và đường tròn nội tiếp của m�
 nguon: gemini
 timanh: triangle circumcircle; inscribed circle
 images:
+  - Triangle.Incircle.svg | Hình vẽ tam giác với ba đường phân giác cắt nhau tại tâm đường tròn nội tiếp
+  - Triangle.Circumcenter.svg | Hình vẽ tam giác có ba đường trung trực giao nhau tại tâm đường tròn ngoại tiếp
+  - Triangle and circumcircle with notations.png | Hình vẽ tam giác ABC nội tiếp đường tròn ngoại tiếp kèm kí hiệu cạnh và bán kính
+  - Circumcircle.svg | Hình vẽ đường tròn ngoại tiếp đi qua cả ba đỉnh của một tam giác
+  - Circumcenter triangle.svg | Sơ đồ xác định tâm đường tròn ngoại tiếp tam giác bằng các đường trung trực
+  - CircumCircleOFTriangleABC.png | Hình vẽ tam giác ABC nằm trong đường tròn ngoại tiếp có đánh dấu tâm và bán kính
+  - Triangle (Acute) Circumscribed.svg | Hình vẽ tam giác nhọn có tâm đường tròn ngoại tiếp nằm bên trong tam giác
+  - Triangle (Obtuse) Circumscribed.svg | Hình vẽ tam giác tù có tâm đường tròn ngoại tiếp nằm bên ngoài tam giác
+  - Cercle circonscrit à un triangle.svg | Ba hình vẽ đường tròn ngoại tiếp của tam giác nhọn, tam giác vuông và tam giác tù
+  - Circulos del triangulo.svg | Hình vẽ tam giác kèm cả đường tròn ngoại tiếp và đường tròn nội tiếp
 videos:
   - x2yKyBAwL2s | Bài giảng cùng bài trên YouTube.
   - 6HgCMojJfQQ | Bài giảng trên kênh VietJack Tiểu học & THCS.

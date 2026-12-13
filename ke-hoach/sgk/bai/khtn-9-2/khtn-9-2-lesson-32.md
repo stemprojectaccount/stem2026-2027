@@ -4,6 +4,8 @@ title: Polymer
 images:
   - Plastic household items.jpg | Một số sản phẩm nhựa gia dụng có hình dạng và công dụng khác nhau.
 videos:
+  - eEDxvZ6MaTk | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
+  - 8cb9IbaQWSo | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/khoa-hoc-tu-nhien-9-939997871.939997871
 ---

@@ -4,6 +4,14 @@ title: Góc nội tiếp
 nguon: gemini
 timanh: central angle inscribed angle; circle geometry math
 images:
+  - Inscribed Angle.png | Hình vẽ góc nội tiếp beta có đỉnh P nằm trên đường tròn chắn cung AB
+  - Inscribed angle theorem.svg | Sơ đồ định lí góc nội tiếp bằng một nửa góc ở tâm cùng chắn một cung
+  - Inscribed angles.svg | Hình vẽ nhiều góc nội tiếp có đỉnh khác nhau nhưng cùng chắn một cung tròn
+  - Insribed and central angle.png | Hình vẽ so sánh trực quan góc nội tiếp và góc ở tâm trên cùng đường tròn
+  - Angle inscribed inside central.svg | Hình vẽ trường hợp tâm đường tròn nằm bên trong góc nội tiếp chắn cung
+  - Angle inscribed outside central.svg | Hình vẽ trường hợp tâm đường tròn nằm bên ngoài góc nội tiếp chắn cung
+  - Angle in circle.svg | Sơ đồ biểu diễn góc nội tiếp và cung bị chắn trên một đường tròn
+  - InscribedAngle 1ChordDiam.svg | Hình vẽ góc nội tiếp có một cạnh là đường kính đi qua tâm đường tròn
 videos:
   - RqWQzPJGeyY | Bài giảng cùng bài trên YouTube.
   - ahPd4Iy9hvY | Bài giảng trên kênh VietJack Tiểu học & THCS.

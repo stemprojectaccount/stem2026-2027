@@ -4,6 +4,7 @@ title: Thực hành đo tiêu cự của thấu kính hội tụ
 images:
   - Focal-length.svg | Sơ đồ đầu tiên biểu diễn các tia song song hội tụ tại tiêu điểm của thấu kính hội tụ.
 videos:
+  - xgYu-p6lBmA | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/khoa-hoc-tu-nhien-9-939997871.939997871
 ---

@@ -3,6 +3,8 @@ id: van-6-1-item-049
 title: Cây tre Việt Nam (Thép Mới)
 images:
 videos:
+  - I9pyCDz2lpo | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
+  - 6FG25_bmIMA | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-6-tap-mot.4699839775
 ---

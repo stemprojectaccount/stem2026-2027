@@ -4,6 +4,8 @@ title: Nucleic acid và gene
 images:
   - DNA Structure+Key+Labelled.pn NoBB.png | Mô hình DNA dạng xoắn kép và các thành phần nucleotide trong cấu trúc phân tử.
 videos:
+  - chvj1v2OxbA | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
+  - Nu49TYHfo2g | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/khoa-hoc-tu-nhien-9-939997871.939997871
 ---

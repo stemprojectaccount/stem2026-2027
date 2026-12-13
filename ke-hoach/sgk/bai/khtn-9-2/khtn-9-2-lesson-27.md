@@ -4,6 +4,8 @@ title: Acetic acid
 images:
   - Acetic-acid-2D-skeletal.svg | Công thức khung acetic acid cho thấy cấu trúc có nhóm carboxyl.
 videos:
+  - 3ZLn3K9oK0o | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
+  - bBNUVqXdI90 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/khoa-hoc-tu-nhien-9-939997871.939997871
 ---

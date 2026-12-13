@@ -4,6 +4,7 @@ title: Đột biến gene
 images:
   - Point mutations-en.png | Sơ đồ minh họa các dạng thay thế base và ảnh hưởng có thể có đối với mã di truyền.
 videos:
+  - b7oI1qgkPoY | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/khoa-hoc-tu-nhien-9-939997871.939997871
 ---

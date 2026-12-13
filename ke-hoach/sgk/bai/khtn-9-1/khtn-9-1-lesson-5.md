@@ -4,6 +4,8 @@ title: Khúc xạ ánh sáng
 images:
   - Refraction photo.png | Chùm sáng đổi hướng ở hai mặt của khối trong suốt, minh họa hiện tượng khúc xạ.
 videos:
+  - 2TWiX30UR8Q | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
+  - 8nJ7NKXfzIs | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/khoa-hoc-tu-nhien-9-939997871.939997871
 ---

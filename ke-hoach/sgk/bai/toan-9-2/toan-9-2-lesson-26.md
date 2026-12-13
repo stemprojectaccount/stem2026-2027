@@ -4,6 +4,16 @@ title: Xác suất của biến cố liên quan tới phép thử
 nguon: gemini
 timanh: rolling dice; coin toss probability
 images:
+  - Probas 1d6.svg | Biểu đồ xác suất đồng đều một phần sáu cho mỗi mặt khi gieo một xúc xắc
+  - Probas 2d6.svg | Bảng và biểu đồ xác suất tổng số chấm khi gieo đồng thời hai viên xúc xắc
+  - Dices-probability-def-2.png | Hình minh họa tính xác suất các biến cố khi gieo xúc xắc sáu mặt
+  - Backgammon probability.png | Biểu đồ phân bố xác suất các tổng điểm từ 1 đến 12 khi gieo hai xúc xắc
+  - Urn problem qtl6.svg | Sơ đồ tính xác suất rút ba quả bóng đỏ có hoàn lại và không hoàn lại
+  - 01 Baumdiagramm-2 Münzenwürfe.svg | Sơ đồ hình cây biểu diễn xác suất các kết quả khi tung đồng xu hai lần
+  - 01 Wahrscheinlichkeits-Quadrat 2 Münzenwürfe.svg | Bảng hình vuông chia xác suất cho bốn kết quả khi tung hai đồng xu
+  - HeadsTailsTree.JPG | Sơ đồ hình cây ghi nhánh sấp và ngửa để tính xác suất tung đồng xu
+  - Event Tree Diagram.JPG | Sơ đồ cây sự kiện phân nhánh các khả năng kèm giá trị xác suất tương ứng
+  - HistPropOfHeads.png | Biểu đồ thể hiện tỉ lệ xuất hiện mặt ngửa qua nhiều lần tung đồng xu
 videos:
   - JxXfTsxsyx4 | Bài giảng cùng bài trên YouTube.
   - 7nVZYTKrJTc | Bài giảng trên kênh VietJack Tiểu học & THCS.

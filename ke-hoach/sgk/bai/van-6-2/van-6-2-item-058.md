@@ -3,6 +3,7 @@ id: van-6-2-item-058
 title: Sinh vật trên Trái Đất được hình thành như thế nào? (Nguyễn Quang Riệu)
 images:
 videos:
+  - bXtSCe9B60U | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-6-tap-hai.4699846798
 ---

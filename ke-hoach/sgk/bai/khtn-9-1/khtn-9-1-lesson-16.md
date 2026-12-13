@@ -4,6 +4,7 @@ title: Vòng năng lượng trên Trái Đất. Năng lượng hoá thạch
 images:
   - Bituminous Coal.JPG | Mẫu than đá đen, một nguồn nhiên liệu hóa thạch.
 videos:
+  - dvIXx3sh3X8 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/khoa-hoc-tu-nhien-9-939997871.939997871
 ---

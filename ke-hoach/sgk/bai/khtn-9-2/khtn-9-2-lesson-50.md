@@ -4,6 +4,8 @@ title: Cơ chế tiến hoá
 images:
   - Darwin Tree 1837.png | Bản phác thảo cây phân nhánh của Darwin, thể hiện ý tưởng các dòng sinh vật có quan hệ nguồn gốc.
 videos:
+  - p8mWWdqMNdI | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
+  - PdR4ObSfl8I | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/khoa-hoc-tu-nhien-9-939997871.939997871
 ---
@@ -16,9 +18,9 @@ Lamarck từng giải thích sự thay đổi sinh vật bằng tác động mô
 
 Darwin nêu vai trò của biến dị giữa các cá thể, đấu tranh sinh tồn và **chọn lọc tự nhiên**. Cá thể có đặc điểm di truyền thuận lợi thường để lại nhiều con cháu hơn trong điều kiện nhất định. Dần dần quần thể thay đổi, hình thành sự thích nghi.
 
-Theo hiểu biết hiện đại, đột biến tạo allele mới; tái tổ hợp tạo tổ hợp gene mới. Chọn lọc tự nhiên làm thay đổi tần số allele thông qua khác biệt về sống sót, sinh sản. Dòng gene giữa quần thể và biến động ngẫu nhiên cũng có thể làm thay đổi thành phần di truyền.
+Theo thuyết tiến hóa tổng hợp hiện đại, đột biến tạo allele mới, tái tổ hợp tạo tổ hợp gene mới. Chọn lọc tự nhiên, dòng gene giữa quần thể và biến động di truyền ngẫu nhiên có thể làm thay đổi tần số allele. Giao phối không ngẫu nhiên có thể làm thay đổi thành phần kiểu gene.
 
-Khi các quần thể tích lũy khác biệt di truyền và hình thành cách li sinh sản, loài mới có thể xuất hiện. Không phải mọi biến đổi tiến hóa đều tạo đặc điểm tốt hơn trong mọi môi trường.
+Khi các quần thể tích lũy khác biệt di truyền và hình thành cách li sinh sản, loài mới có thể xuất hiện. Tiến hóa lớn liên quan sự hình thành các nhóm phân loại trên loài qua thời gian dài.
 
 ## Ví dụ
 **Ví dụ 1.** Tại sao quần thể côn trùng có thể dần tăng tỉ lệ dạng ngụy trang tốt? Bước 1. Dạng ngụy trang có sẵn và có tính di truyền. Bước 2. Nếu dạng này sinh sản nhiều hơn, tỉ lệ có thể tăng qua thế hệ.

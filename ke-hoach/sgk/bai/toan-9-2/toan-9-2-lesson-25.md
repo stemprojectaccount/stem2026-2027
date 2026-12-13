@@ -4,6 +4,16 @@ title: Phép thử ngẫu nhiên và không gian mẫu
 nguon: gemini
 timanh: rolling dice, tossing coin
 images:
+  - Dice 2.jpeg | Hình ảnh một con xúc xắc sáu mặt khối lập phương với các chấm tròn
+  - Dice (typical role playing game dice).jpg | Sáu viên xúc xắc nhiều màu có số mặt từ 4 đến 20 đặt cạnh nhau
+  - Dice-faces Seiten eines Augenwürfels (51704426326).jpg | Ảnh chụp thể hiện đầy đủ các mặt từ một đến sáu chấm của xúc xắc
+  - Two red dice 01.svg | Hình vẽ hai viên xúc xắc màu đỏ có các chấm trắng trên mỗi mặt
+  - Six sided dice.png | Hình vẽ một viên xúc xắc lập phương sáu mặt với các chấm tròn màu đen
+  - White dice.svg | Hình vẽ một con xúc xắc màu trắng thấy rõ ba mặt chấm tròn
+  - Coin tossing.JPG | Ảnh chụp bàn tay đang tung một đồng xu lên không trung để thử ngẫu nhiên
+  - Coin Toss (3635981474).jpg | Bàn tay đang bật đồng xu kim loại lên cao trong phép thử tung đồng xu
+  - Toss Coin.png | Hình minh họa động tác tung đồng xu với hai khả năng sấp hoặc ngửa
+  - Coin flip outcomes.png | Sơ đồ liệt kê tất cả các kết quả có thể xảy ra khi tung đồng xu
 videos:
   - ESWOb4VMsLY | Bài giảng cùng bài trên YouTube.
   - B9SdS833xuQ | Bài giảng trên kênh VietJack Tiểu học & THCS.

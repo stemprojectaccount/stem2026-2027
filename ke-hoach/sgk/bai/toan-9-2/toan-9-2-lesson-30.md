@@ -4,6 +4,15 @@ title: Đa giác đều
 nguon: gemini
 timanh: regular polygon geometry; geometric shape angles
 images:
+  - Pentagon 1.svg | Hình vẽ một ngũ giác đều có năm cạnh bằng nhau và năm góc bằng nhau
+  - Octagon 2.svg | Hình vẽ một bát giác đều có tám cạnh và tám góc trong bằng nhau
+  - Regular polygon 10 annotated.svg | Hình vẽ thập giác đều nội tiếp đường tròn có ghi chú góc ở tâm và cạnh
+  - Regular polygon 9 annotated.svg | Hình vẽ cửu giác đều nội tiếp đường tròn kèm các thông số góc và bán kính
+  - Regular polygon (parameters ϕ,θ,r,s).svg | Sơ đồ đa giác đều ghi chú cạnh, bán kính đường tròn ngoại tiếp và các góc
+  - Regular polygons with red diagonals.svg | Dãy các đa giác đều có vẽ toàn bộ các đường chéo màu đỏ bên trong
+  - Regulaere Polygone alle Symmetrien RK03.svg | Hình vẽ các đa giác đều kèm toàn bộ các trục đối xứng của từng hình
+  - HexagonConstructionCompass.svg | Sơ đồ các bước dựng hình lục giác đều nội tiếp đường tròn bằng compa
+  - PentagonConstructionCompass.svg | Sơ đồ các bước dựng hình ngũ giác đều nội tiếp đường tròn bằng thước và compa
 videos:
   - A-1sxUj0Fhc | Bài giảng cùng bài trên YouTube.
   - ofUkrEGmLrQ | Bài giảng trên kênh VietJack Tiểu học & THCS.

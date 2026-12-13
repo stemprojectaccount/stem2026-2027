@@ -1,62 +1,71 @@
 ---
 id: van-7-1-item-050
 title: Thực hành tiếng Việt
-nguon: gemini
-timanh: countryside road vietnam; vietnamese poetry book
 images:
 videos:
+sources:
+  - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-7-tap-mot.4699959987
 ---
 ## Mục tiêu
-- Nhận biết và hiểu tác dụng của biện pháp tu từ ẩn dụ trong văn bản thơ.
-- Biết cách sử dụng và phân tích hiệu quả của ẩn dụ khi đọc và viết.
+
+- Giải thích nghĩa của từ dựa trên ngữ cảnh và nhận xét tác dụng của từ láy.
+- Phân biệt dấu ngoặc đơn với ngoặc kép, nhận diện biện pháp tu từ.
 
 ## Kiến thức cần nhớ
-Khi em đọc một bài thơ hay, các hình ảnh thường mang nhiều tầng ý nghĩa sâu sắc giúp bài thơ thêm sinh động. 
-- Ẩn dụ là gọi tên sự vật hoặc hiện tượng này bằng tên sự vật hoặc hiện tượng khác có nét tương đồng với nó nhằm tăng sức gợi hình và gợi cảm cho sự diễn đạt.
-- Dựa vào mối quan hệ tương đồng giữa các sự vật, tác giả tạo ra sự liên tưởng thú vị để người đọc cảm nhận sâu sắc hơn về con người và thiên nhiên đất nước.
-- Biện pháp này thường xuất hiện trong ca dao, tục ngữ và thơ ca truyền thống cũng như hiện đại để thể hiện tình cảm kín đáo.
+
+Khi đọc *Gò Me*, hãy chú ý những từ quen thuộc mà nhà thơ dùng theo một cách mới. Chẳng hạn, từ “thở” vốn chỉ hoạt động hô hấp. Khi gắn với mái lá và làn khói, từ ấy gợi mái nhà như một cơ thể sống đang nhịp nhàng đưa khói ra ngoài. Phép nhân hóa khiến cảnh quê có hơi ấm của sự sống.
+
+Để nhận xét một từ láy, em có thể thay nó bằng một từ gần nghĩa rồi đọc lại. Hãy xem âm thanh, dáng vẻ hay nhịp chuyển động có thay đổi trong tưởng tượng của em không.
+
+Dấu ngoặc đơn thường đánh dấu phần chú thích hoặc giải thích thêm. Dấu ngoặc kép có thể đánh dấu lời được dẫn trực tiếp. Trong bài thơ, việc tách riêng lời hò giúp người đọc nhận ra tiếng hát vang lên giữa lời hồi tưởng.
+
+Khi tìm biện pháp tu từ, hãy nêu cả đối tượng được miêu tả và đặc điểm được làm nổi bật.
 
 ## Ví dụ
-**Ví dụ. 1.** Em phân tích câu thơ có sử dụng ẩn dụ trong bài Gò Me.
-Bước 1. Xác định hình ảnh so sánh ngầm: Áo mẹ quê chìm lẫn trong màu xanh của đất trời.
-Bước 2. Nêu tác dụng: Gợi lên vẻ đẹp bình dị, gần gũi và gắn bó sâu nặng của người mẹ với quê hương xứ sở.
+
+**Thử thay từ trong câu “Con thuyền nhấp nhô ngoài cửa biển”.** Nếu thay “nhấp nhô” bằng “di chuyển”, ta vẫn biết thuyền đang chuyển động nhưng khó thấy dáng thuyền lúc nhô cao, lúc hạ thấp theo sóng. Từ láy gợi được chuyển động lặp lại ấy.
 
 ## Dễ nhầm
-- Nhầm lẫn giữa ẩn dụ và so sánh vì ẩn dụ thực chất là phép so sánh ngầm nhưng không dùng các từ như là hay như.
+
+- Đừng coi mọi dấu ngoặc kép đều có ý mỉa mai.
+- Giải nghĩa từ trong cả câu trước khi gọi tên phép tu từ.
 
 ## Tóm tắt
-- Ẩn dụ là gọi tên sự vật này bằng tên sự vật khác dựa trên nét tương đồng.
-- Tác dụng chính là tăng sức biểu cảm và gợi hình cho câu văn câu thơ.
+
+- Ngữ cảnh giúp xác định nghĩa.
+- Từ láy gợi hình, gợi âm.
+- Dấu ngoặc phân biệt các phần lời văn.
 
 ## Câu hỏi
-1. Biện pháp tu từ ẩn dụ dựa trên cơ sở nào giữa các sự vật và hiện tượng?
-A. Sự tương phản đối lập hoàn toàn.
-B. Sự gần gũi về không gian thời gian.
-C. Sự tương đồng giống nhau nào đó.
-D. Sự sắp xếp theo thứ tự trước sau.
+1. Mái nhà được tả như đang thở là phép gì?
+A. Nhân hóa
+B. Liệt kê
+C. Nói giảm
+D. Đảo ngữ
+Đáp án: A
+Giải thích: Hoạt động của sinh vật được gán cho mái nhà.
+
+2. Từ nào gợi chuyển động lên xuống liên tiếp?
+A. Trôi
+B. Đậu
+C. Nhấp nhô
+D. Neo
 Đáp án: C
-Giải thích: Ẩn dụ dựa trên mối quan hệ tương đồng giữa các sự vật, hiện tượng để gọi tên thay thế cho nhau.
+Giải thích: Từ láy này gợi dáng vật lên xuống theo sóng.
 
-2. Câu thơ nào sau đây sử dụng biện pháp ẩn dụ?
-A. Anh đi anh nhớ quê nhà, nhớ canh rau muống nhớ cà dầm tương.
-B. Mặt trời của bọc mẹ nằm trên lưng, mặt trời trên rẫy rất mừng.
-C. Thân em như tấm lụa đào, phất phơ giữa chợ biết vào tay ai.
-D. Công cha như núi thái sơn, nghĩa mẹ như nước trong nguồn chảy ra.
+3. Dấu nào thường bao phần giải thích thêm?
+A. Chấm hỏi
+B. Ngoặc đơn
+C. Chấm than
+D. Dấu phẩy cuối dòng
 Đáp án: B
-Giải thích: Từ mặt trời trong câu thứ hai chỉ đứa con, dựa trên sự tương đồng về sự sống và ánh sáng sưởi ấm.
+Giải thích: Ngoặc đơn tách phần chú thích khỏi lời chính.
 
-3. Tác dụng nổi bật nhất của phép ẩn dụ trong thơ ca là gì?
-A. Làm cho câu văn trở nên dài dòng và khó hiểu hơn với người đọc.
-B. Tăng sức gợi hình, gợi cảm và biểu đạt tình cảm sâu sắc.
-C. Giúp người đọc dễ dàng tra cứu thông tin chính xác của sự vật.
-D. Liệt kê đầy đủ các chi tiết của sự việc đang được nhắc tới.
-Đáp án: B
-Giải thích: Ẩn dụ giúp tăng sức gợi hình gợi cảm, làm cho hình ảnh thơ thêm phần hàm súc và giàu cảm xúc.
-
-4. Khi phân tích một câu có ẩn dụ, em cần chú ý điều gì trước tiên?
-A. Tìm số lượng từ ngữ xuất hiện trong câu thơ.
-B. Xác định từ ngữ dùng để so sánh trực tiếp.
-C. Tìm ra nét tương đồng giữa hai sự vật.
-D. Nhớ lại hoàn cảnh sáng tác của nhà thơ.
+4. Dấu ngoặc kép quanh lời hò giúp nhận ra gì?
+A. Tên tác giả
+B. Năm sáng tác
+C. Một phép tính
+D. Lời được dẫn trực tiếp
 Đáp án: D
-Giải thích: Việc đầu tiên là phải tìm ra nét tương đồng giữa sự vật được gọi tên và sự vật được ẩn giấu.
+Giải thích: Lời hát được phân biệt với lời kể.
+

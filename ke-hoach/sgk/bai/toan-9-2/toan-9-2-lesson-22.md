@@ -4,6 +4,13 @@ title: Bảng tần số và biểu đồ tần số
 nguon: gemini
 timanh: frequency table; bar chart math
 images:
+  - Bar chart.svg | Biểu đồ cột thẳng đứng biểu diễn phân bố tần số tuyệt đối của các giá trị
+  - Barra diagrama banaketatik 01.svg | Biểu đồ cột mô tả bảng phân bố tần số theo từng nhóm giá trị
+  - Charts SVG Example 1 - Simple Bar Chart.svg | Biểu đồ cột đơn giản so sánh số liệu của hai nhóm theo trục tung
+  - Easter Distribution.png | Biểu đồ cột thể hiện tần số xuất hiện ngày lễ Phục sinh theo từng ngày
+  - Number of humans launched into space bar chart.png | Biểu đồ cột thống kê số người bay vào vũ trụ qua từng năm
+  - 20211109 Frequency of extreme weather for different degrees of global warming - bar chart IPCC AR6 WG1 SPM.svg | Biểu đồ cột biểu diễn tần số hiện tượng thời tiết cực đoan theo mức nhiệt
+  - Dot and line tally marks.jpg | Bảng ghi dấu kiểm đếm bằng chấm và gạch thẳng để lập tần số
 videos:
   - BY-bUDJlcdU | Bài giảng cùng bài trên YouTube.
   - _lfh_SoX8H4 | Bài giảng trên kênh VietJack Tiểu học & THCS.

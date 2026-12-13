@@ -4,6 +4,8 @@ title: Đoạn mạch nối tiếp, song song
 images:
   - Series circuit.svg | Sơ đồ mạch nối tiếp minh họa các phần tử cùng nằm trên một nhánh kín.
 videos:
+  - aH1wBQuztXQ | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
+  - mQvfrsgQ0jE | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/khoa-hoc-tu-nhien-9-939997871.939997871
 ---

@@ -4,6 +4,8 @@ title: Sơ lược về hoá học vỏ Trái Đất và khai thác tài nguyên
 images:
   - Marsh Butte and Geikie Peak, Grand Canyon.jpg | Các tầng đá lộ ra tại Grand Canyon cho thấy vỏ Trái Đất gồm nhiều loại đá.
 videos:
+  - fny2qb8RB2k | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
+  - GI00IWjtZpQ | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/khoa-hoc-tu-nhien-9-939997871.939997871
 ---

@@ -4,6 +4,8 @@ title: Alkene
 images:
   - Ethylene-3D-vdW.png | Mô hình không gian ethylene gồm hai nguyên tử carbon và bốn nguyên tử hydrogen.
 videos:
+  - wQmxVPSPCBM | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
+  - Tp3V2Jfcux4 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/khoa-hoc-tu-nhien-9-939997871.939997871
 ---

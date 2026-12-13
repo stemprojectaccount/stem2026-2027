@@ -4,6 +4,16 @@ title: Pha chế dung dịch theo nồng độ yêu cầu
 nguon: gemini
 timanh: measuring liquid solution; science laboratory class
 images:
+  - Solution of CuSO4 in a volumetric flask.jpg | Bình định mức thủy tinh chứa dung dịch đồng sunfat màu xanh dương trong phòng thí nghiệm
+  - Graduated Cylinders and Beaker filled with Chemical Compounds.jpg | Các ống đong chia vạch và cốc thủy tinh chứa dung dịch màu đỏ, xanh
+  - 60ml volume measured by graduated cylinder.jpg | Ống đong chia vạch đang đo chính xác thể tích 60 mililít chất lỏng
+  - Cylinder vs Beaker.jpg | Ống đong chia vạch đặt cạnh cốc thủy tinh đo thể tích dung dịch
+  - Different types of graduated cylinder- 10ml, 25ml, 50ml and 100 ml graduated cylinder.jpg | Bộ bốn ống đong chia vạch các dung tích 10, 25, 50 và 100 mililít
+  - Glass graduated cylinders-set.jpg | Bộ ống đong thủy tinh nhiều kích thước xếp cạnh nhau có vạch chia rõ
+  - Laboratory graduated cylinders for volumes measurements (milliliters).jpg | Các ống đong phòng thí nghiệm chia độ theo đơn vị mililít dùng đo dung dịch
+  - Measuring flask.jpg | Bình định mức thủy tinh có vạch chia dùng để pha chế dung dịch
+  - Menisco 18mL-2.jpg | Ảnh chụp cận cảnh mặt khum chất lỏng tại vạch 18 mililít trên ống đong
+  - 100 ml graduated cylinder.jpg | Ống đong thủy tinh dung tích 100 mililít có vạch chia dọc theo thân
 videos:
 ---
 ## Mục tiêu

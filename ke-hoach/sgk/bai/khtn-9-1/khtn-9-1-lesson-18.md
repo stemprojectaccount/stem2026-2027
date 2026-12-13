@@ -4,6 +4,8 @@ title: Tính chất chung của kim loại
 images:
   - Iron electrolytic and 1cm3 cube.jpg | Các mẫu kim loại sắt có bề mặt sáng ánh kim ở những phần được làm sạch.
 videos:
+  - 464yLeAgpBU | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
+  - VX-io9MgFbc | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/khoa-hoc-tu-nhien-9-939997871.939997871
 ---

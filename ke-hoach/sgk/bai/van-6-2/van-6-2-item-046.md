@@ -3,6 +3,7 @@ id: van-6-2-item-046
 title: Trái Đất – cái nôi của sự sống (Hồ Thanh Trang)
 images:
 videos:
+  - Qfb0ra1S2Jg | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-6-tap-hai.4699846798
 ---

@@ -3,6 +3,7 @@ id: van-6-1-item-069
 title: Chia sẻ một trải nghiệm về nơi em sống hoặc từng đến
 images:
 videos:
+  - urmMGazfZpk | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-6-tap-mot.4699839775
 ---

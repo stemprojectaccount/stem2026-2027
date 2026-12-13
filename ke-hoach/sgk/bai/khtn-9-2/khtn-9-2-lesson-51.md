@@ -4,6 +4,8 @@ title: Sự phát sinh và phát triển sự sống trên Trái Đất
 images:
   - Fossil Diversity.png | Nhiều mẫu hóa thạch sinh vật cung cấp bằng chứng về sự sống ở các thời kì địa chất khác nhau.
 videos:
+  - aStmgAe3jKA | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
+  - AA5yw_D793E | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/khoa-hoc-tu-nhien-9-939997871.939997871
 ---
@@ -12,11 +14,11 @@ sources:
 - Mô tả sự phát triển đa dạng của sinh giới qua thời gian địa chất.
 
 ## Kiến thức cần nhớ
-Theo nghiên cứu khoa học hiện nay, sự sống xuất hiện trên Trái Đất từ rất lâu. Những giả thuyết về nguồn gốc sự sống thường đề cập quá trình **tiến hóa hóa học**, trong đó các hợp chất hữu cơ đơn giản có thể hình thành từ các nguồn vật chất ban đầu. Chúng tiếp tục tạo các phân tử phức tạp hơn.
+Theo giả thuyết khoa học về nguồn gốc sự sống, **tiến hóa hóa học** là quá trình hình thành hợp chất hữu cơ đơn giản rồi các phân tử phức tạp hơn từ nguồn vật chất ban đầu.
 
-Tiến hóa tiền sinh học đề cập sự hình thành những hệ có màng ngăn cách môi trường, có khả năng duy trì và sao chép thông tin ở mức sơ khai. Các bước cụ thể từ hóa học đến tế bào đầu tiên vẫn đang được nghiên cứu. Sau khi hệ sống xuất hiện, tiến hóa sinh học diễn ra qua biến dị di truyền và các nhân tố tiến hóa.
+Tiến hóa tiền sinh học đề cập sự hình thành hệ sơ khai có màng, khả năng duy trì và sao chép thông tin. Các bước cụ thể vẫn đang được nghiên cứu. Sau khi hệ sống xuất hiện, tiến hóa sinh học diễn ra qua các thế hệ.
 
-Trong lịch sử Trái Đất, sự sống từng phát triển chủ yếu trong nước, từ sinh vật đơn bào đến đa bào. Sau đó, nhiều nhóm thực vật và động vật thích nghi với môi trường cạn. Qua các thời kì địa chất, loài mới xuất hiện, nhiều loài tuyệt chủng; sinh giới ngày nay là kết quả của lịch sử phân nhánh lâu dài.
+Trong các đại Thái cổ và Nguyên sinh, sinh vật đơn bào xuất hiện, rồi sinh vật đa bào phát triển. Đại Cổ sinh có nhiều nhóm sinh vật biển và sinh vật lên cạn. Đại Trung sinh là thời kì nhiều nhóm bò sát phát triển mạnh, còn đại Tân sinh nổi bật với sự đa dạng của thú, chim và sự xuất hiện của loài người. Lịch sử sinh giới có cả hình thành loài và tuyệt chủng.
 
 Hóa thạch, lớp đá và dữ liệu DNA giúp khoa học tìm hiểu lịch sử sự sống.
 

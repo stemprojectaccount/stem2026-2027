@@ -4,6 +4,7 @@ title: Công và công suất
 images:
   - PulleyShip.JPG | Ròng rọc giúp đổi hướng của lực kéo khi nâng vật nặng.
 videos:
+  - JiVxrDYL5KM | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/khoa-hoc-tu-nhien-9-939997871.939997871
 ---

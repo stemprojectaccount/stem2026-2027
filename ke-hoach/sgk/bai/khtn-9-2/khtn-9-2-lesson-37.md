@@ -4,6 +4,8 @@ title: Các quy luật di truyền của Mendel
 images:
   - Punnett Square (Green Dominant).svg | Bảng tổ hợp giao tử minh họa phép lai Gg với gg, cho hai kiểu gene ở đời con.
 videos:
+  - GJQE50Oxkiw | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
+  - yaeSvElLOMk | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/khoa-hoc-tu-nhien-9-939997871.939997871
 ---

@@ -3,6 +3,8 @@ id: van-6-1-item-065
 title: Cửu Long Giang ta ơi (trích, Nguyên Hồng)
 images:
 videos:
+  - YVqPk4Q2We4 | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
+  - JzARsFp-D30 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-6-tap-mot.4699839775
 ---

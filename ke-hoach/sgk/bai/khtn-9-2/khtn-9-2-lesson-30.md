@@ -4,6 +4,8 @@ title: Tinh bột và cellulose
 images:
   - CottonPlant.JPG | Quả bông nứt để lộ sợi bông trắng giàu cellulose.
 videos:
+  - BGQnHG-jZAY | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
+  - acs2E3z7QIU | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/khoa-hoc-tu-nhien-9-939997871.939997871
 ---

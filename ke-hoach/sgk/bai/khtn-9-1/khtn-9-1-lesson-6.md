@@ -4,6 +4,8 @@ title: Phản xạ toàn phần
 images:
   - Total internal reflection by fluorescence.jpg | Chùm sáng phản xạ nhiều lần bên trong khối trong suốt.
 videos:
+  - nbV4ceBckoU | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
+  - jXbW1Ungx5s | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/khoa-hoc-tu-nhien-9-939997871.939997871
 ---

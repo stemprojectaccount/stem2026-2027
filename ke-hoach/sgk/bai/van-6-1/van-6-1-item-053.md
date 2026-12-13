@@ -3,6 +3,7 @@ id: van-6-1-item-053
 title: Viết đoạn văn thể hiện cảm xúc về một bài thơ lục bát
 images:
 videos:
+  - uE5k4iv5U5E | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-6-tap-mot.4699839775
 ---

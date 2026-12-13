@@ -4,6 +4,8 @@ title: Sự khác nhau cơ bản giữa phi kim và kim loại
 images:
   - Sulfur - El Desierto mine, San Pablo de Napa, Daniel Campos Province, Potosí, Bolivia.jpg | Mẫu tinh thể sulfur màu vàng, một đơn chất phi kim.
 videos:
+  - O4Y8z49U8FE | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
+  - gE4NM5EODII | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/khoa-hoc-tu-nhien-9-939997871.939997871
 ---

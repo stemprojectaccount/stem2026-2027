@@ -1,63 +1,71 @@
 ---
 id: van-7-1-unit-5
 title: Màu sắc trăm miền
-nguon: gemini
-timanh: vietnam landscape; countryside scenery
 images:
 videos:
+sources:
+  - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-7-tap-mot.4699959987
 ---
 ## Mục tiêu
-- Nắm vững tri thức ngữ văn và nội dung chính của bài học mở đầu chủ đề Màu sắc trăm miền trong chương trình Ngữ văn lớp bảy.
-- Hiểu được vẻ đẹp thiên nhiên và đời sống con người qua các văn bản trong chủ đề, từ đó thêm yêu quê hương đất nước.
+
+- Nhận biết cái tôi và chất trữ tình trong tùy bút, tản văn.
+- Giải thích cách từ ngữ địa phương góp phần gợi bản sắc vùng miền.
 
 ## Kiến thức cần nhớ
-Khi em quan sát một bức tranh thiên nhiên hay đọc một bài thơ về phong cảnh, em thấy những chi tiết nào giúp mình hình dung rõ về vùng đất đó? Chủ đề Màu sắc trăm miền đưa em đến với những không gian văn hóa và thiên nhiên đặc trưng của các vùng miền trên đất nước ta.
 
-- Chủ đề tập trung giới thiệu vẻ đẹp phong phú, đa dạng của thiên nhiên và con người Việt Nam từ Bắc vào Nam.
-- Thể loại chính trong bài học là thơ và kí, giúp thể hiện cảm xúc trực tiếp hoặc ghi chép chân thực những trải nghiệm của tác giả.
-- Tri thức ngữ văn yêu cầu em nhận biết các đặc điểm của thể thơ, cách sử dụng từ ngữ miêu tả, biểu cảm và hiểu được tình cảm của người viết dành cho quê hương.
+Một món ăn có thể khiến người xa quê nhớ cả con phố, giọng nói và thói quen của người thân. Trong chủ đề này, em sẽ gặp những cách kể về một vùng đất bắt đầu từ điều rất nhỏ như thế.
+
+**Tùy bút** thường ghi lại người thật, cảnh thật hoặc sự việc mà người viết có dịp quan sát. Mạch viết linh hoạt theo liên tưởng và cảm xúc. **Tản văn** thường ngắn gọn, từ một vài nét đời sống gợi ra suy nghĩ riêng. Cả hai đều có thể bộc lộ rõ cái tôi của người viết.
+
+Muốn nhận ra cái tôi ấy, hãy tìm xem tác giả thích điều gì, nhớ điều gì và dùng những từ nào để đánh giá. Chất trữ tình thể hiện qua cảm xúc thấm vào cảnh vật, giọng văn và nhịp câu.
+
+Khi đọc *Chuyện cơm hến*, em có thể ghi lại từ ngữ gắn với Huế. Khi chuyển sang *Hội lồng tồng*, hãy chú ý cách văn bản thông tin giải thích tên hội và giới thiệu phong tục.
 
 ## Ví dụ
-**Ví dụ 1.** Khi đọc một bài thơ miêu tả cánh đồng lúa chín ở làng quê, em cần tìm các từ ngữ chỉ màu sắc và hương thơm để cảm nhận vẻ đẹp của bức tranh đó.
-Bước 1. Xác định từ ngữ chỉ màu sắc như vàng óng, xanh ngát.
-Bước 2. Cảm nhận tình cảm tự hào, gắn bó của tác giả với làng quê.
+
+**Thử so sánh hai lời kể.** “Chợ họp bên sông” cho biết vị trí. “Mỗi lần nghe tiếng rao bên sông, tôi lại nhớ buổi theo bà đi chợ” cho ta biết thêm một kỉ niệm. Ở câu sau, âm thanh làm hiện lên nỗi nhớ của người viết.
 
 ## Dễ nhầm
-- Nhầm lẫn giữa phương thức miêu tả phong cảnh khách quan với việc bộc lộ tình cảm chủ quan của tác giả trong văn bản.
+
+- Từ địa phương không mặc nhiên là từ sai.
+- Đừng chỉ tìm đại từ “tôi” khi xác định cái tôi tác giả.
 
 ## Tóm tắt
-- Bài học mở đầu chủ đề Màu sắc trăm miền cung cấp tri thức ngữ văn cốt lõi để em khám phá các văn bản thơ và kí viết về phong cảnh, con người Việt Nam.
+
+- Vùng miền có nét văn hóa riêng.
+- Cảm xúc làm nên chất trữ tình.
+- Từ địa phương gợi sắc thái lời ăn tiếng nói.
 
 ## Câu hỏi
-1. Chủ đề Màu sắc trăm miền trong sách Ngữ văn lớp bảy tập trung khai thác nội dung chính nào?
-A. Vẻ đẹp phong phú của thiên nhiên và con người các vùng miền trên đất nước ta.
-B. Cuộc sống sinh hoạt của người dân ở các đô thị lớn trên thế giới hiện nay.
-C. Những câu chuyện truyền thuyết từ thời xa xưa của các dân tộc thiểu số.
-D. Lịch sử hình thành và phát triển của các triều đại phong kiến trong nước.
-Đáp án: A
-Giải thích: Chủ đề Màu sắc trăm miền giới thiệu vẻ đẹp thiên nhiên, đời sống và con người ở các vùng miền khác nhau trên đất nước Việt Nam.
-
-2. Thể loại văn bản nào thường được sử dụng chủ yếu trong bài học này để thể hiện cảm xúc về phong cảnh?
-A. Truyện ngắn trinh thám và kịch nói.
-B. Thơ ca và văn bản kí.
-C. Văn bản nghị luận xã hội.
-D. Truyện ngụ ngôn dân gian.
-Đáp án: B
-Giải thích: Thơ ca và văn bản kí là hai thể loại chính giúp tác giả miêu tả phong cảnh và bộc lộ cảm xúc gắn bó với quê hương.
-
-3. Tri thức ngữ văn của bài học giúp em hiểu thêm điều gì khi đọc các văn bản nghệ thuật?
-A. Cách tính toán các số liệu khoa học chính xác trong tự nhiên.
-B. Các quy tắc khi tham gia giao thông đường bộ ở miền núi.
-C. Đặc điểm thể loại và cách tác giả dùng từ ngữ miêu tả, biểu cảm.
-D. Phương pháp lập trình máy tính cơ bản cho học sinh trung học.
-Đáp án: C
-Giải thích: Tri thức ngữ văn cung cấp hiểu biết về đặc điểm thể loại, từ ngữ miêu tả và biểu cảm để em đọc hiểu văn bản tốt hơn.
-
-4. Mục đích chính của việc học tập chủ đề này đối với học sinh là gì?
-A. Biết cách chế tạo các loại máy móc nông nghiệp hiện đại.
-B. Thêm yêu thiên nhiên, con người và tự hào về quê hương đất nước.
-C. Nắm vững từ vựng tiếng nước ngoài để đi du lịch thế giới.
-D. Hiểu rõ cấu trúc sinh học của các loài cây trồng miền nhiệt đới.
+1. Tác phẩm nào gắn với ẩm thực Huế?
+A. Hội lồng tồng
+B. Đường núi
+C. Chiều biên giới
+D. Chuyện cơm hến
 Đáp án: D
-Giải thích đúng câu 4: B
-Giải thích: Qua các bài học về cảnh sắc quê hương, học sinh bồi dưỡng tình yêu thiên nhiên, con người và lòng tự hào về đất nước.
+Giải thích: Cơm hến gắn với văn hóa ăn uống của Huế.
+
+2. Trong ví dụ, âm thanh nào gợi nhớ bà?
+A. Tiếng mưa
+B. Tiếng rao
+C. Tiếng chuông
+D. Tiếng đàn
+Đáp án: B
+Giải thích: Người kể nghe tiếng rao rồi nhớ buổi đi chợ.
+
+3. Dấu hiệu nào giúp nhận ra cái tôi tác giả?
+A. Cách bộc lộ sở thích riêng
+B. Số trang
+C. Kiểu chữ
+D. Giá sách
+Đáp án: A
+Giải thích: Sở thích cho thấy cách nhìn cá nhân.
+
+4. Từ địa phương có thể giúp lời văn thế nào?
+A. Mất hết nghĩa
+B. Luôn trang trọng
+C. Gợi bản sắc vùng miền
+D. Luôn khó hiểu
+Đáp án: C
+Giải thích: Người đọc cảm nhận cách nói của một vùng.
+

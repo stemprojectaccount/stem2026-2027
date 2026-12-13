@@ -4,6 +4,8 @@ title: Nhiễm sắc thể và bộ nhiễm sắc thể
 images:
   - NHGRI human male karyotype.png | Bộ nhiễm sắc thể người được xếp theo từng cặp để quan sát số lượng và hình thái.
 videos:
+  - vcmlYc7Clbg | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
+  - DRgk1pKoHbY | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/khoa-hoc-tu-nhien-9-939997871.939997871
 ---

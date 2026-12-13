@@ -4,6 +4,7 @@ title: Tác dụng của dòng điện xoay chiều
 images:
   - Types of current.svg | Đồ thị minh họa dòng điện một chiều và dòng xoay chiều có giá trị đổi dấu theo thời gian.
 videos:
+  - W_witOjaG2E | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/khoa-hoc-tu-nhien-9-939997871.939997871
 ---

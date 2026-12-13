@@ -3,6 +3,7 @@ id: van-6-2-item-065
 title: Gặp gỡ tác giả
 images:
 videos:
+  - c7XdT4QgOn4 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-6-tap-hai.4699846798
 ---

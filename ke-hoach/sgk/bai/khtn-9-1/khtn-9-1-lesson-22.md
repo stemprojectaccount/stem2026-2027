@@ -4,6 +4,8 @@ title: Giới thiệu về hợp chất hữu cơ
 images:
   - Methane-2D-stereo.svg | Công thức cấu tạo mô hình methane gồm nguyên tử carbon liên kết với bốn nguyên tử hydrogen.
 videos:
+  - hgdzD8tklOA | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
+  - hEm6Tew46mA | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/khoa-hoc-tu-nhien-9-939997871.939997871
 ---

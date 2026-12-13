@@ -1,61 +1,71 @@
 ---
 id: van-6-2-item-050
 title: Trái Đất (Ra-xun Gam-da-tốp)
-nguon: gemini
-timanh: planet Earth; green nature
 images:
 videos:
-  - Jn1dDLBavtA | Bài giảng cùng bài trên YouTube.
-  - YLyqlTCXMsA | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
+sources:
+  - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-6-tap-hai.4699846798
 ---
 ## Mục tiêu
-- Hiểu được tình yêu và trách nhiệm bảo vệ Trái Đất qua văn bản Trái Đất của nhà thơ Ra-xun Gam-da-tốp.
-- Nhận biết vẻ đẹp và ý nghĩa của các hình ảnh thơ trong văn bản.
+
+- Phân tích sự đối lập giữa hai cách nhìn Trái Đất.
+- Nhận xét sự thay đổi giọng điệu qua hai khổ thơ.
 
 ## Kiến thức cần nhớ
-Khi em ngắm nhìn một bông hoa nhỏ hay một dòng suối trong vườn nhà, em có tự hỏi vì sao thiên nhiên lại gần gũi và đáng yêu đến vậy không? Văn bản Trái Đất của nhà thơ Ra-xun Gam-da-tốp sẽ giúp chúng ta hiểu thêm điều này. Nhà thơ không nhìn Trái Đất như một hành tinh xa xôi lạnh giá. Hành tinh ấy hiện lên thật gần gũi qua những chi tiết rất quen thuộc của đời sống hằng ngày. Trái Đất có hình dáng như một ngôi nhà chung, nơi mỗi người sinh sống và gắn bó từ thủa lọt lòng. Qua những câu hỏi hồn nhiên và sự so sánh tinh tế, tác giả nhắc nhở chúng ta về vẻ đẹp kỳ diệu của tự nhiên. Trái Đất không chỉ nuôi dưỡng con người bằng đất đai, cây cối mà còn ban tặng cho chúng ta tình yêu thương và sự sống. Đọc văn bản, em cảm nhận được tình cảm gắn bó thiêng liêng giữa con người với hành tinh xanh. Từ đó, mỗi học sinh cần biết trân trọng từng ngọn cỏ, dòng nước và giữ gìn môi trường sống quanh mình. Bảo vệ Trái Đất chính là bảo vệ mái nhà chung của tất cả mọi người.
+
+Ra-xun Gam-da-tốp viết bài thơ như một lời trò chuyện trực tiếp với hành tinh của chúng ta. Khi Trái Đất trở thành người được gọi, người đọc có thể hình dung hành tinh cũng biết đau và cần được an ủi.
+
+Ở khổ đầu, có người nhìn Trái Đất như một thứ quả có thể chia nhỏ để hưởng phần. Người khác lại coi hành tinh là quả bóng để tranh giành. Những hình ảnh quen thuộc ấy trở nên đáng lo khi gắn với hành động chiếm đoạt và làm tổn thương nơi sống chung. Câu thơ dồn nhiều động từ, bộc lộ thái độ bất bình.
+
+Sang khổ sau, người nói bày tỏ cách nhìn của riêng mình. Trái Đất hiện lên như gương mặt của một người thân đang bị thương. Người nói muốn lau rửa, vỗ về bằng cử chỉ nhẹ nhàng. Nhịp cảm xúc chuyển từ phê phán sang xót thương.
+
+Hai khổ thơ đặt cạnh nhau khiến ta phải tự hỏi mình đang đối xử ra sao với nơi nuôi sống tất cả mọi người.
 
 ## Ví dụ
-**Ví dụ 1.** Phân tích hình ảnh Trái Đất trong thơ Ra-xun Gam-da-tốp.
-Bước 1. Xác định cách nhà thơ gọi tên Trái Đất qua các hình ảnh so sánh gần gũi.
-Bước 2. Nêu cảm xúc của tác giả dành cho thiên nhiên và cuộc sống trên hành tinh này.
+
+**Vì sao hình ảnh gương mặt có sức lay động?** Một quả bóng bị đá đi thường chỉ khiến ta chú ý đến hướng bóng lăn. Nhưng nhìn một gương mặt đau đớn, ta dễ nghĩ đến cảm giác của người bị thương. Cách thay đổi hình ảnh đã đánh thức sự đồng cảm.
 
 ## Dễ nhầm
-- Nhầm lẫn giữa nghĩa thực của hành tinh trong khoa học với hình ảnh mang tính biểu cảm, gần gũi trong bài thơ.
+
+- Không gán thái độ tranh giành ở khổ đầu cho người xưng tôi.
+- Chú ý đúng tên tác giả và người dịch khi giới thiệu thơ dịch.
 
 ## Tóm tắt
-- Trái Đất hiện lên qua lăng kính thơ ca là ngôi nhà chung ấm áp và thân thiện.
-- Văn bản bộc lộ tình yêu sâu sắc và ý thức trách nhiệm bảo vệ thiên nhiên của nhà thơ.
+
+- Khổ đầu phê phán sự chiếm đoạt.
+- Khổ sau bộc lộ lòng thương.
+- Sự đối lập nhấn mạnh trách nhiệm gìn giữ.
 
 ## Câu hỏi
-1. Văn bản Trái Đất thuộc thể loại nào?
-A. Truyện ngắn
-B. Thơ tự do
-C. Hồi kí
-D. Kịch bản
-Đáp án: A
-Giải thích: Văn bản Trái Đất trong chương trình là một tác phẩm thơ ca của nhà thơ Ra-xun Gam-da-tốp. (Sửa thành: Tác phẩm được viết theo thể thơ, không phải truyện ngắn). *Đính chính đáp án:* B.
-
-2. Nhà thơ Ra-xun Gam-da-tốp là người nước nào?
-A. Nga
-B. Pháp
-C. Đa-ghe-stan
-D. Mỹ
+1. Lời thơ hướng trực tiếp đến ai?
+A. Người bán quả
+B. Cầu thủ
+C. Trái Đất
+D. Một em bé
 Đáp án: C
-Giải thích: Ra-xun Gam-da-tốp là nhà thơ nổi tiếng thuộc nước cộng hòa Đa-ghe-stan trong Liên bang Nga.
+Giải thích: Hành tinh là đối tượng được gọi và trò chuyện.
 
-3. Hình ảnh Trái Đất được nhà thơ cảm nhận như thế nào trong bài thơ?
-A. Một cỗ máy vô cảm
-B. Một ngôi nhà chung
-C. Một vùng đất hoang sơ
-D. Một không gian lạnh lẽo
-Đáp án: B
-Giải thích: Nhà thơ xem Trái Đất như một ngôi nhà chung ấm áp, gắn bó mật thiết với cuộc sống con người.
+2. Hình ảnh quả bóng gắn với hành động nào?
+A. Tranh giành
+B. Chăm sóc
+C. Trồng cây
+D. An ủi
+Đáp án: A
+Giải thích: Người ta đối xử với hành tinh như vật để giành giật.
 
-4. Thông điệp chính mà văn bản muốn gửi gắm đến người đọc là gì?
-A. Phải khám phá thật nhiều hành tinh lạ
-B. Cần biết ơn và bảo vệ Trái Đất
-C. Nên xây dựng nhiều nhà cửa lớn
-D. Phải rời bỏ quê hương để lập nghiệp
+3. Giọng khổ sau nổi bật ở sắc thái nào?
+A. Giễu cợt
+B. Lạnh nhạt
+C. Đắc thắng
+D. Dịu dàng
+Đáp án: D
+Giải thích: Người nói muốn xoa dịu tổn thương.
+
+4. Cách tổ chức nổi bật của bài là gì?
+A. Kể theo mùa
+B. Đặt hai thái độ đối lập cạnh nhau
+C. Liệt kê địa danh
+D. Đối thoại giữa hai đội
 Đáp án: B
-Giải thích: Bài thơ nhắc nhở chúng ta tình yêu và trách nhiệm giữ gìn, bảo vệ mái nhà chung Trái Đất.
+Giải thích: Hai khổ thể hiện cách ứng xử trái ngược.
+

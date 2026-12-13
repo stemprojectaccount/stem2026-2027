@@ -4,6 +4,8 @@ title: Alkane
 images:
   - Methane-2D-stereo.svg | Công thức cấu tạo không gian của methane với bốn liên kết C–H.
 videos:
+  - 1J3NBSUKafM | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
+  - thDcSdqDd38 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/khoa-hoc-tu-nhien-9-939997871.939997871
 ---

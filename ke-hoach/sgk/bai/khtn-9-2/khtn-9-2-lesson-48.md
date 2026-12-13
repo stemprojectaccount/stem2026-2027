@@ -4,6 +4,8 @@ title: Ứng dụng công nghệ di truyền vào đời sống
 images:
   - Insulin struct.png | Mô hình cấu trúc insulin, một protein được sản xuất bằng công nghệ di truyền trong công nghiệp dược phẩm.
 videos:
+  - JH6paChstHc | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
+  - 36bmSFb5fOE | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/khoa-hoc-tu-nhien-9-939997871.939997871
 ---

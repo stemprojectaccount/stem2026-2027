@@ -4,6 +4,8 @@ title: Điện trở. Định luật Ohm
 images:
   - Electronic-Axial-Lead-Resistors-Array.png | Các điện trở có vạch màu giúp nhận biết trị số của linh kiện.
 videos:
+  - 8sJU6X_rlEI | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
+  - uf58k56ThxU | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/khoa-hoc-tu-nhien-9-939997871.939997871
 ---

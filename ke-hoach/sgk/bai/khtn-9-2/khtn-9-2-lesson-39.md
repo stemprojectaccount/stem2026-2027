@@ -4,6 +4,7 @@ title: Tái bản DNA và phiên mã tạo RNA
 images:
   - DNA replication split.svg | Sơ đồ phân tử DNA tách hai mạch và tổng hợp mạch bổ sung tạo hai DNA con.
 videos:
+  - 2y5uo1JdmUU | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/khoa-hoc-tu-nhien-9-939997871.939997871
 ---

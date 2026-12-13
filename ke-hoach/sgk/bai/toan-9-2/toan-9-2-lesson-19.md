@@ -4,6 +4,16 @@ title: Phương trình bậc hai một ẩn
 nguon: gemini
 timanh: quadratic equation math class; student solving equation
 images:
+  - Quadratic function graph key values.svg | Đồ thị parabol của hàm số bậc hai đánh dấu nghiệm, đỉnh và trục đối xứng
+  - Quadratic equation discriminant.png | Ba đồ thị parabol ứng với biệt thức dương, bằng không và âm trên trục tọa độ
+  - Quadratic equation coefficients.svg | Các đường cong parabol thay đổi hình dạng khi thay đổi các hệ số a, b, c
+  - Parabolic graph convex 2roots.PNG | Đồ thị parabol bề lõm hướng lên cắt trục hoành tại hai điểm phân biệt
+  - Parabolic graph convex 1root.PNG | Đồ thị parabol bề lõm hướng lên tiếp xúc trục hoành tại một điểm duy nhất
+  - Parabolic graph convex no roots.PNG | Đồ thị parabol bề lõm hướng lên nằm hoàn toàn phía trên và không cắt trục hoành
+  - Parabolic graph concav 2roots.PNG | Đồ thị parabol bề lõm hướng xuống cắt trục hoành tại hai nghiệm phân biệt
+  - Parabolic graph concav 1root.PNG | Đồ thị parabol bề lõm hướng xuống tiếp xúc trục hoành tại đúng một điểm
+  - Graph of quadratic function y=x²-3x-4.png | Đồ thị hàm số bậc hai y bằng x bình trừ 3x trừ 4 trên mặt phẳng tọa độ
+  - Function ax^2.svg | Các đường cong parabol y bằng ax bình với nhiều giá trị hệ số a khác nhau
 videos:
   - 6mxCtiRxL_U | Bài giảng cùng bài trên YouTube.
   - 53Gr3qizQcQ | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

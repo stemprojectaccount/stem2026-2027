@@ -4,6 +4,8 @@ title: Lipid
 images:
   - Olive oil from Oneglia.jpg | Dầu olive, một nguồn lipid ở dạng lỏng thường gặp.
 videos:
+  - w-If_tm5ieY | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
+  - wEOxXIvjtOc | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/khoa-hoc-tu-nhien-9-939997871.939997871
 ---

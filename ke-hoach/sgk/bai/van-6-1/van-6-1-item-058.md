@@ -3,6 +3,7 @@ id: van-6-1-item-058
 title: Hành trình của bầy ong (Nguyễn Đức Mậu)
 images:
 videos:
+  - oLQwLbU7vj4 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-6-tap-mot.4699839775
 ---

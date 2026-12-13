@@ -4,6 +4,8 @@ title: Dịch mã và mối quan hệ từ gene đến tính trạng
 images:
   - Protein synthesis.svg | Sơ đồ mRNA, ribosome và các tRNA đưa amino acid đến để tạo chuỗi protein.
 videos:
+  - fCsXONefiVE | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
+  - ImcoAkQ3ucY | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/khoa-hoc-tu-nhien-9-939997871.939997871
 ---

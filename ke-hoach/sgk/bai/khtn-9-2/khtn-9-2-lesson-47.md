@@ -4,6 +4,8 @@ title: Di truyền học với con người
 images:
   - Geneticcounseling.jpg | Cuộc trao đổi với chuyên gia tư vấn di truyền để tìm hiểu thông tin và các lựa chọn chăm sóc.
 videos:
+  - xYjeVrZpZz4 | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
+  - Qm3ctTFYhbs | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/khoa-hoc-tu-nhien-9-939997871.939997871
 ---

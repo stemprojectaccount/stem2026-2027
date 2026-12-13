@@ -4,6 +4,7 @@ title: Cảm ứng điện từ. Nguyên tắc tạo ra dòng điện xoay chi�
 images:
   - Electromagnetic induction - solenoid to loop - animation.gif | Hình minh họa cuộn dây, từ trường và dụng cụ đo điện khi từ trường qua vòng dây thay đổi.
 videos:
+  - AHER9q0p1Zo | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/khoa-hoc-tu-nhien-9-939997871.939997871
 ---

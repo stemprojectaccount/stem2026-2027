@@ -3,6 +3,8 @@ id: van-6-1-item-063
 title: Hang Én (Hà My)
 images:
 videos:
+  - EDeCE3yUI70 | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
+  - 2U6YQ3pN1zg | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-6-tap-mot.4699839775
 ---

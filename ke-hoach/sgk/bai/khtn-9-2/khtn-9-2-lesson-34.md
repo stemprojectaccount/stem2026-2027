@@ -4,6 +4,8 @@ title: Khai thác đá vôi. Công nghiệp silicate
 images:
   - ElTorcal0408.jpg | Khối núi đá vôi bị phong hóa thành các dạng địa hình đặc trưng ở El Torcal.
 videos:
+  - TChnf6kYXZ0 | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - eofztsb6q_c | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/khoa-hoc-tu-nhien-9-939997871.939997871
 ---

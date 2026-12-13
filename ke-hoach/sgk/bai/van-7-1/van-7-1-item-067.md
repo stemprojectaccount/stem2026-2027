@@ -1,65 +1,72 @@
 ---
 id: van-7-1-item-067
 title: Viết văn bản tường trình
-nguon: gemini
-timanh: incident report, writing document
 images:
 videos:
+  - kvfsiTJXtgI | Bài giảng trên kênh VietJack Tiểu học & THCS.
+sources:
+  - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-7-tap-mot.4699959987
 ---
 ## Mục tiêu
-- Hiểu rõ mục đích và đặc điểm của văn bản tường trình trong đời sống.
-- Nắm vững các bước cơ bản để viết một bản tường trình đúng quy định.
+
+- Xác định người viết, người nhận và mục đích của bản tường trình.
+- Thuật lại sự việc trung thực, đúng trình tự và thể thức.
 
 ## Kiến thức cần nhớ
-Hôm nay em làm mất cuốn sách mượn ở thư viện và cô giáo yêu cầu viết giấy trình bày sự việc, đó chính là lúc em cần dùng văn bản tường trình. Tường trình là loại văn bản thông tin dùng để trình bày rõ sự việc xảy ra, nguyên nhân và người chịu trách nhiệm khi có sự cố, tai nạn hoặc vi phạm nội quy. Văn bản này có bố cục trang trọng, gồm quốc hiệu, tiêu ngữ, tên văn bản, địa điểm, thời gian, người nhận, nội dung chi tiết sự việc, cam kết và chữ ký của người viết.
 
-- Mục đích: Báo cáo lại sự việc xảy ra để cơ quan hoặc thầy cô có cơ sở giải quyết.
-- Bố cục: Quốc hiệu, tên văn bản, người nhận, diễn biến sự việc, ý kiến đề xuất, chữ ký.
-- Yêu cầu: Trình bày trung thực, khách quan, rõ ràng thời gian và địa điểm.
+Bản tường trình cung cấp thông tin về một sự việc để người có trách nhiệm hiểu và xem xét. Người viết có thể trực tiếp tham gia hoặc chứng kiến sự việc. Trước khi viết, hãy xác định mình biết những gì và biết bằng cách nào.
+
+**Phần đầu** có quốc hiệu và tiêu ngữ ở giữa, địa điểm và ngày tháng năm viết ở bên phải. Tiếp theo là tên văn bản, dòng nêu ngắn gọn sự việc và dòng kính gửi đúng người hoặc cơ quan tiếp nhận.
+
+**Phần nội dung** giới thiệu họ tên, lớp hoặc thông tin cần thiết của người viết. Nêu thời gian, địa điểm xảy ra sự việc, những người liên quan và diễn biến theo thứ tự. Ghi nguyên nhân nếu đã rõ, hậu quả và phần trách nhiệm của mình. Phân biệt điều tận mắt thấy với thông tin được người khác kể lại.
+
+**Phần cuối** có lời cam đoan về tính trung thực, đề nghị hoặc lời hứa nếu phù hợp, chữ kí và họ tên đầy đủ.
 
 ## Ví dụ
-**Ví dụ 1.** Em cần viết tường trình về việc đến lớp muộn do xe hỏng dọc đường.
-Bước 1. Viết quốc hiệu, tiêu ngữ và tên văn bản ở giữa trang giấy.
-Bước 2. Ghi rõ kính gửi thầy cô giáo chủ nhiệm và Ban Giám hiệu nhà trường.
-Bước 3. Trình bày rõ thời gian, địa điểm, nguyên nhân xe hỏng và cam kết không tái phạm.
+
+**Sửa một lời kể thiếu căn cứ.** Thay vì viết “Chắc bạn trực nhật làm vỡ chậu cây”, người chứng kiến có thể ghi “Lúc 7 giờ ngày 12 tháng 9, khi đến cửa lớp 7A, em thấy chậu cây đã vỡ. Em không chứng kiến lúc chậu vỡ”. Cách viết này nêu rõ giới hạn hiểu biết của người viết.
 
 ## Dễ nhầm
-- Nhầm lẫn văn bản tường trình với đơn xin phép vì nghĩ cả hai giống nhau.
-- Viết thiếu thông tin thời gian hoặc không ký tên rõ ràng ở cuối bài.
+
+- Ngày viết có thể khác ngày xảy ra sự việc.
+- Không quy trách nhiệm cho người khác khi chưa có căn cứ.
 
 ## Tóm tắt
-- Tường trình là văn bản thuật lại sự việc vi phạm hoặc sự cố để cấp trên xem xét.
-- Cần đảm bảo tính chính xác, khách quan và tuân thủ đúng thể thức hành chính.
+
+- Gửi đúng người.
+- Thuật việc khách quan.
+- Cam đoan và kí tên.
 
 ## Câu hỏi
-1. Văn bản tường trình được dùng trong trường hợp nào dưới đây?
-A. Trình bày nguyện vọng cá nhân khi muốn tham gia câu lạc bộ.
-B. Báo cáo lại diễn biến một sự việc vi phạm hoặc sự cố xảy ra.
-C. Ghi lại ý kiến nhận xét về một tác phẩm văn học trong giờ học.
-D. Sáng tác một câu chuyện ngắn theo tưởng tượng của người viết.
-Đáp án: B
-Giải thích: Văn bản tường trình dùng để thuật lại sự việc vi phạm nội quy, sự cố hoặc tai nạn nhằm làm rõ trách nhiệm và nguyên nhân.
-
-2. Phần mở đầu của một văn bản tường trình bắt buộc phải có những mục nào?
-A. Lời chào hỏi, quốc hiệu tiêu ngữ và tên người nhận báo cáo.
-B. Quốc hiệu, tiêu ngữ, tên văn bản và địa điểm, thời gian viết.
-C. Tên tác giả, hoàn cảnh sáng tác và nội dung chính của sự việc.
-D. Cam kết đền bù, chữ ký xác nhận của gia đình và nhà trường.
-Đáp án: A
-Giải thích: Phần mở đầu văn bản tường trình luôn tuân thủ thể thức hành chính gồm quốc hiệu, tiêu ngữ, tên văn bản, địa điểm và người nhận.
-
-3. Khi viết nội dung chi tiết của văn bản tường trình, em cần chú ý điều gì nhất?
-A. Sử dụng nhiều từ ngữ biểu cảm để bày tỏ sự hối hận sâu sắc.
-B. Trình bày trung thực, khách quan diễn biến sự việc và nguyên nhân.
-C. Viết thật dài để người đọc cảm nhận được sự thành khẩn của em.
-D. Dùng từ ngữ bóng bẩy, hình ảnh so sánh để bài viết sinh động hơn.
+1. Ai có thể viết bản tường trình?
+A. Chỉ hiệu trưởng
+B. Chỉ người có lỗi
+C. Người tham gia hoặc chứng kiến
+D. Chỉ phụ huynh
 Đáp án: C
-Giải thích: Nội dung tường trình yêu cầu cao nhất là tính trung thực, khách quan, rõ ràng về thời gian, địa điểm và nguyên nhân xảy ra sự việc.
+Giải thích: Người chứng kiến cũng có thể cung cấp thông tin trực tiếp.
 
-4. Điểm khác biệt cơ bản giữa đơn và văn bản tường trình là gì?
-A. Đơn dùng để trình bày nguyện vọng, tường trình dùng để kể sự việc.
-B. Đơn không cần chữ ký còn tường trình phải có chữ ký của phụ huynh.
-C. Đơn viết bằng thơ còn tường trình bắt buộc phải viết bằng văn xuôi.
-D. Đơn chỉ dùng cho học sinh còn tường trình chỉ dùng cho người lớn.
+2. Dòng kính gửi ghi gì?
+A. Người tiếp nhận
+B. Ngày xảy ra việc
+C. Chữ kí
+D. Hậu quả
+Đáp án: A
+Giải thích: Dòng này xác định nơi nhận văn bản.
+
+3. Câu nào ghi nhận điều quan sát được?
+A. Chắc bạn ấy làm vỡ.
+B. Hẳn có người cố ý.
+C. Có lẽ do gió.
+D. Em thấy chậu đã vỡ khi đến lớp.
 Đáp án: D
-Giải thích: Đơn là văn bản bày tỏ nguyện vọng, đề nghị giải quyết một quyền lợi, còn tường trình là thuật lại sự việc đã xảy ra để làm rõ trách nhiệm.
+Giải thích: Người viết chỉ kể điều mình nhìn thấy.
+
+4. Phần cuối cần có gì?
+A. Vần thơ
+B. Chữ kí và họ tên
+C. Mục lục
+D. Lời quảng cáo
+Đáp án: B
+Giải thích: Người viết xác nhận trách nhiệm với lời tường trình.
+

@@ -4,6 +4,8 @@ title: Năng lượng của dòng điện và công suất điện
 images:
   - Yipwm 1b (7691592010).jpg | Công tơ điện ghi lượng điện năng mà thiết bị sử dụng theo thời gian.
 videos:
+  - uuNMB0CxBf0 | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
+  - nuAvQFev5_0 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/khoa-hoc-tu-nhien-9-939997871.939997871
 ---

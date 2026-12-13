@@ -4,6 +4,8 @@ title: Carbohydrate. Glucose và saccharose
 images:
   - Sucre blanc cassonade complet rapadura.jpg | Các loại đường có màu và dạng hạt khác nhau.
 videos:
+  - d9CmbJUSxKM | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
+  - SE-NunBYxhA | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/khoa-hoc-tu-nhien-9-939997871.939997871
 ---

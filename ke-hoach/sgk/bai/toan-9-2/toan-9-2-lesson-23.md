@@ -4,6 +4,11 @@ title: Bảng tần số tương đối và biểu đồ tần số tương đ�
 nguon: gemini
 timanh: relative frequency table; percentage bar chart
 images:
+  - Piechart.svg | Biểu đồ hình quạt tròn chia thành các phần màu thể hiện tỉ lệ phần trăm
+  - Percentage pie chart.png | Biểu đồ hình quạt tròn ghi rõ số liệu phần trăm của từng thành phần
+  - World population percentage pie chart.png | Biểu đồ hình quạt tròn biểu diễn tỉ lệ phần trăm dân số các quốc gia
+  - World population pie chart.JPG | Biểu đồ hình quạt tròn phân chia tỉ lệ dân số thế giới theo các khu vực
+  - 20211109 Frequency of extreme weather for different degrees of global warming - bar chart IPCC AR6 WG1 SPM tl.svg | Biểu đồ cột so sánh tần số tương đối các hiện tượng thời tiết theo kịch bản
 videos:
   - QZzCpl7ArQI | Bài giảng cùng bài trên YouTube.
   - -wyqbvuh35Q | Bài giảng trên kênh VietJack Tiểu học & THCS.

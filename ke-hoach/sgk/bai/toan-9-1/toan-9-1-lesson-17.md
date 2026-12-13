@@ -4,6 +4,16 @@ title: Vị trí tương đối của hai đường tròn
 nguon: gemini
 timanh: two circles intersecting; geometric shapes math
 images:
+  - Intersecting circles common tangents el.svg | Hình vẽ hai đường tròn cắt nhau cùng các tiếp tuyến chung của chúng
+  - Tangent circles.svg | Sơ đồ hình học thể hiện hai đường tròn tiếp xúc nhau tại một điểm
+  - Tangent circles.PNG | Minh họa các cặp đường tròn tiếp xúc ngoài và tiếp xúc trong nhau
+  - Distance between two circles with equal radius r.svg | Hình vẽ biểu diễn khoảng cách giữa hai đường tròn có cùng bán kính r
+  - 01 Tangenten-2 Kreise.svg | Sơ đồ hai đường tròn rời nhau kèm các đường tiếp tuyến chung ngoài
+  - 01 Tangenten-2 Kreise-gekreuzt.svg | Hình vẽ hai đường tròn rời nhau cùng hai tiếp tuyến chung trong cắt nhau
+  - 01 Tangenten-2 Kreise-alternativ.svg | Hình vẽ hai đường tròn khác bán kính với các đường tiếp tuyến chung
+  - Center of intersecting circles.png | Sơ đồ xác định tâm và đường nối tâm của hai đường tròn cắt nhau
+  - Radical axis intersecting circles.svg | Hình vẽ hai đường tròn cắt nhau và đường thẳng đi qua hai giao điểm
+  - Concentric Circles.svg | Hình vẽ các đường tròn đồng tâm nằm lồng vào nhau trên cùng mặt phẳng
 videos:
   - M6REHP6e4cs | Bài giảng cùng bài trên YouTube.
   - DkDPIyL5FdM | Bài giảng trên kênh VietJack Tiểu học & THCS.

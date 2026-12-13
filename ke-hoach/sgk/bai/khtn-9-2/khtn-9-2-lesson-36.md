@@ -4,6 +4,8 @@ title: Khái quát về di truyền học
 images:
   - Gregor Mendel 2.jpg | Gregor Mendel, nhà nghiên cứu đặt nền tảng cho di truyền học qua các thí nghiệm trên cây đậu Hà Lan.
 videos:
+  - 5OIl0yUFG9E | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
+  - 4d0K_PhGAVI | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/khoa-hoc-tu-nhien-9-939997871.939997871
 ---

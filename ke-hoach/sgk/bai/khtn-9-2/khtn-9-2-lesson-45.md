@@ -4,6 +4,8 @@ title: Di truyền liên kết
 images:
   - Drosophila melanogaster Proboscis.jpg | Ruồi giấm, sinh vật được sử dụng phổ biến trong nghiên cứu di truyền liên kết.
 videos:
+  - NPE4XiYU03Q | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
+  - M1ImY5oylGQ | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/khoa-hoc-tu-nhien-9-939997871.939997871
 ---

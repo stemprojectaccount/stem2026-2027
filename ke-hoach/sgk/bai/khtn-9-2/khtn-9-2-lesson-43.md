@@ -4,6 +4,8 @@ title: Nguyên phân và giảm phân
 images:
   - Meiosis Overview new.svg | Sơ đồ giảm phân thể hiện một tế bào trải qua hai lần phân chia tạo bốn tế bào có bộ NST giảm đi.
 videos:
+  - M8vlMQ3X23A | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
+  - QSGGUw8yy1A | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/khoa-hoc-tu-nhien-9-939997871.939997871
 ---

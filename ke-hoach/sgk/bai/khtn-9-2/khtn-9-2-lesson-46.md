@@ -4,6 +4,8 @@ title: Đột biến nhiễm sắc thể
 images:
   - Down Syndrome Karyotype.png | Ảnh bộ nhiễm sắc thể minh họa trường hợp có ba NST số 21.
 videos:
+  - 5tLsOkd9Zjs | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
+  - 9wjGWC8mEqw | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/khoa-hoc-tu-nhien-9-939997871.939997871
 ---

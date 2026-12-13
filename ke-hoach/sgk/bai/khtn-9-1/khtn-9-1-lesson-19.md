@@ -4,6 +4,8 @@ title: Dãy hoạt động hoá học
 images:
   - Rust Bolt.JPG | Bu lông sắt thép bị gỉ ở phần tiếp xúc với môi trường.
 videos:
+  - qE2AY75L83k | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
+  - Trq879pu8Mw | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/khoa-hoc-tu-nhien-9-939997871.939997871
 ---

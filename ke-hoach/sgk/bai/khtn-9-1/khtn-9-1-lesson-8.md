@@ -4,6 +4,8 @@ title: Thấu kính
 images:
   - Focal-length.svg | Hai sơ đồ trên minh họa chùm tia song song qua thấu kính hội tụ và thấu kính phân kì.
 videos:
+  - 4lw_vOTuXr0 | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
+  - T3xqLncL3fo | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/khoa-hoc-tu-nhien-9-939997871.939997871
 ---

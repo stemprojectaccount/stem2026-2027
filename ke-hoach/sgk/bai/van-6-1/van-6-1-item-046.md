@@ -3,6 +3,8 @@ id: van-6-1-item-046
 title: Chùm ca dao về quê hương đất nước
 images:
 videos:
+  - Arn6qRlvfkA | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
+  - MRTqHWCREtA | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-6-tap-mot.4699839775
 ---

@@ -4,6 +4,16 @@ title: Bảng tần số, tần số tương đối ghép nhóm và biểu đồ
 nguon: gemini
 timanh: grouped frequency table; statistical chart
 images:
+  - Histogram example.svg | Biểu đồ cột ghép nhóm biểu diễn mẫu gồm 100 quan sát trên trục số
+  - Base histogram.png | Biểu đồ cột ghép nhóm với các cột chữ nhật liền kề nhau theo từng khoảng
+  - AnalyseItHistogram.png | Biểu đồ tần số ghép nhóm chia dữ liệu liên tục thành các lớp đều nhau
+  - Cumulative vs normal histogram.png | Hai biểu đồ cột ghép nhóm đặt cạnh nhau so sánh tần số và tần số tích lũy
+  - Densityhisto.jpg | Biểu đồ cột ghép nhóm thể hiện mật độ tần số của các khoảng dữ liệu
+  - BimodalAnts.png | Biểu đồ tần số ghép nhóm có hai đỉnh phân bố rõ rệt theo các khoảng đo
+  - Elterngeld.png | Biểu đồ cột ghép nhóm phân bố tần số theo các khoảng thu nhập khác nhau
+  - AELECT candidate questions histogram.svg | Biểu đồ cột ghép nhóm thống kê số lượng câu hỏi theo từng khoảng giá trị
+  - Distances to nearest confirmed exoplanets in light years.png | Biểu đồ tần số ghép nhóm biểu diễn khoảng cách tới các ngoại hành tinh gần nhất
+  - Effect of frequency difference on direction of drug name auditory perception errors.jpg | Biểu đồ cột ghép nhóm mô tả phân bố tần số của các mức chênh lệch
 videos:
   - 27GJ90IjI4E | Bài giảng cùng bài trên YouTube.
   - XMXzfC3Lht0 | Bài giảng trên kênh VietJack Tiểu học & THCS.

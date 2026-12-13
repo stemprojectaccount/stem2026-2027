@@ -4,6 +4,8 @@ title: Nguồn nhiên liệu
 images:
   - Petroleum sample.jpg | Hai mẫu dầu mỏ thô trong lọ và cốc thủy tinh.
 videos:
+  - 0Ea0dV4us5Y | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
+  - ziljRrHcN4s | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/khoa-hoc-tu-nhien-9-939997871.939997871
 ---

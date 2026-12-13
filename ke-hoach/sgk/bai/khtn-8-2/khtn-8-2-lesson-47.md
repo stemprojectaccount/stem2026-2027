@@ -18,7 +18,7 @@ sources:
 
 Qua các thời kì, con người tác động ngày càng rộng tới môi trường: săn bắt ở thời nguyên thủy, mở rộng đất canh tác thời nông nghiệp, khai thác tài nguyên và phát thải nhiều hơn thời công nghiệp. Phá rừng gây mất sinh cảnh, xói mòn và suy giảm đa dạng sinh học.
 
-Bảo vệ môi trường bao gồm sử dụng tiết kiệm tài nguyên, giảm đồ dùng một lần, phân loại rác theo hướng dẫn địa phương, xử lí nước thải và trồng, bảo vệ cây phù hợp. Với nguồn ô nhiễm nguy hiểm, báo người lớn hoặc cơ quan có trách nhiệm. Đánh giá hiệu quả bằng số liệu quan sát được.
+Bảo vệ môi trường cần tiết kiệm tài nguyên, giảm rác, xử lí nước thải và bảo vệ rừng. Không săn bắt, mua bán trái phép động vật hoang dã, nhất là loài nguy cấp. Công ước CITES góp phần kiểm soát buôn bán quốc tế các loài hoang dã thuộc diện bảo vệ.
 
 ## Ví dụ
 **Ví dụ 1.** Lớp học tạo nhiều rác từ chai dùng một lần. Đề xuất giải pháp. Bước 1. Xác định chai dùng một lần là nguồn rác. Bước 2. Dùng bình nước cá nhân, phân loại chai còn lại và theo dõi số chai giảm mỗi tuần.

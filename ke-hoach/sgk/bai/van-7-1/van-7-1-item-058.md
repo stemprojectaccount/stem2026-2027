@@ -1,68 +1,72 @@
 ---
 id: van-7-1-item-058
 title: Chiều biên giới (Lò Ngân Sủn)
-nguon: gemini
-timanh: mountain border Vietnam; poet reading poetry
 images:
 videos:
+  - PeYQih8ONhQ | Bài giảng trên kênh VietJack Tiểu học & THCS.
+sources:
+  - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-7-tap-mot.4699959987
 ---
 ## Mục tiêu
-- Cảm nhận được vẻ đẹp của thiên nhiên và tình yêu quê hương đất nước qua bài thơ Chiều biên giới.
-- Nhận biết và phân tích được nét đặc sắc trong nghệ thuật biểu cảm của tác giả Lò Ngân Sủn.
+
+- Phát hiện cách lặp lời gọi và cách so sánh trong thơ năm chữ.
+- Cảm nhận vẻ đẹp của vùng biên qua âm thanh, màu sắc và con người.
 
 ## Kiến thức cần nhớ
-Em hãy nhớ lại khi đứng trước cảnh đẹp quê hương, lòng mình thường dâng lên cảm xúc tự hào sâu sắc. Bài thơ Chiều biên giới của tác giả Lò Ngân Sủn mở ra không gian vùng cao lúc chiều tà với vẻ đẹp vừa hùng vĩ vừa nên thơ. 
 
-- Không gian nghệ thuật: Vùng biên ải thiêng liêng của Tổ quốc, nơi có núi cao, rừng cây, bản làng và những con đường uốn lượn.
-- Thời điểm: Buổi chiều, thời gian gợi sự lắng đọng, yên bình và suy ngẫm.
-- Hình ảnh thơ: Mang đậm dấu ấn núi rừng Tây Bắc như cây phong ba, tiếng chim gù, mùa hoa nở và nương ngô xanh.
-- Cảm xúc chủ đạo: Tình yêu thiết tha, niềm tự hào và ý thức gìn giữ từng tất đất thiêng liêng của cha ông.
-- Nghệ thuật: Thể thơ năm chữ nhịp nhàng, giọng thơ tha thiết, từ ngữ giản dị nhưng giàu hình ảnh và sức gợi cảm.
+Lò Ngân Sủn viết về buổi chiều biên giới bằng giọng của một người đang say mê ngắm cảnh và muốn chia sẻ niềm vui với người bên cạnh. Lời gọi em trở đi trở lại ở đầu các khổ, tạo nhịp điệu gần với một bài hát.
+
+Ở những khổ đầu, người nói lần lượt ngạc nhiên trước sắc xanh, độ cao và vẻ đẹp của vùng núi. Những câu hỏi cất lên không chờ một đáp số. Mỗi câu lại mở đường cho hàng loạt liên tưởng, khiến lời thơ giống như một lời ngợi ca.
+
+Màu xanh được cảm nhận cả qua tiếng chim. Độ cao của không gian lại được gợi ra bằng những hình ảnh rất gần như đầu ngọn cây. Các giác quan cùng tham gia tạo nên bức tranh sống động.
+
+Giữa cảnh núi rừng còn có người lao động, người lính và tình cảm đôi lứa. Vẻ đẹp của quê hương vì thế gắn với cả những người đang sống và làm việc nơi biên giới.
 
 ## Ví dụ
-**Ví dụ 1.** Phân tích hình ảnh thiên nhiên trong khổ thơ đầu của bài thơ Chiều biên giới.
-Bước 1. Xác định không gian miêu tả là vùng biên giới vào buổi chiều.
-Bước 2. Tìm các từ ngữ chỉ hình ảnh thiên nhiên như đất trời, bản làng, rừng cây.
-Bước 3. Nhận xét về vẻ đẹp thanh bình, khoáng đạt và tình cảm gắn bó của nhà thơ với quê hương.
+
+**Vì sao tiếng chim có thể gợi sắc xanh?** Mắt nhìn thấy màu cây lá, tai nghe tiếng chim. Đặt hai cảm giác bên nhau, nhà thơ khiến ta tưởng như tiếng hót cũng trong trẻo, tươi non như lá rừng. Phép so sánh đã nối điều nhìn thấy với điều nghe thấy.
 
 ## Dễ nhầm
-- Nhầm lẫn thời điểm buổi chiều trong thơ là buồn bã, cô đơn trong khi thực tế đây là chiều biên giới thanh bình, tràn đầy sức sống và tự hào.
-- Quên phân tích ý nghĩa biểu tượng của các hình ảnh thiên nhiên gắn liền với chủ quyền đất nước.
+
+- Không trả lời các câu hỏi trong thơ bằng một bảng xếp hạng cảnh đẹp.
+- Khi đọc thành tiếng, giữ nhịp tự nhiên của lời gọi.
 
 ## Tóm tắt
-- Bài thơ Chiều biên giới khắc họa vẻ đẹp thiên nhiên vùng cao lúc chiều tà.
-- Thể hiện tình yêu quê hương đất nước sâu sắc của nhà thơ Lò Ngân Sủn.
-- Nhắc nhở chúng ta trân trọng và tự hào về từng tấc đất thiêng liêng của Tổ quốc.
+
+- Thơ năm chữ có nhạc điệu.
+- Lời gọi lặp lại nối các khổ.
+- Thiên nhiên và con người hòa hợp.
 
 ## Câu hỏi
-1. Bài thơ Chiều biên giới của tác giả Lò Ngân Sủn được viết theo thể thơ nào?
-A. Thể thơ tự do
-B. Thể thơ năm chữ
-C. Thể thơ bảy chữ
-D. Thể thơ lục bát
+1. Mỗi dòng thơ trong bài thường có mấy tiếng?
+A. Bốn
+B. Năm
+C. Sáu
+D. Tám
 Đáp án: B
-Giải thích: Bài thơ Chiều biên giới được viết theo thể thơ năm chữ, nhịp điệu nhanh, nhẹ nhàng, phù hợp để thể hiện cảm xúc tha thiết về vùng biên ải.
+Giải thích: Đếm các tiếng trong dòng mở đầu được năm tiếng.
 
-2. Không gian chính được miêu tả trong bài thơ là gì?
-A. Vùng biển đảo xa xôi của đất nước
-B. Không gian thành phố đông đúc nhộn nhịp
-C. Vùng biên giới núi cao hùng vĩ và nên thơ
-D. Miền đồng bằng quê hương yên ả thanh bình
-Đáp án: C
-Giải thích: Tác giả miêu tả không gian vùng biên giới với núi cao, rừng cây và bản làng, nơi địa đầu thiêng liêng của Tổ quốc.
-
-3. Biện pháp nghệ thuật nào được sử dụng tiêu biểu trong bài thơ để làm nổi bật vẻ đẹp thiên nhiên?
-A. Nói quá phóng đại sự việc
-B. Nhân hóa sự vật như con người
-C. Liệt kê kết hợp hình ảnh giàu sức gợi
-D. Tương phản đối lập mạnh mẽ
-Đáp án: C
-Giải thích: Nhà thơ sử dụng nghệ thuật liệt kê các hình ảnh thiên nhiên đặc trưng của vùng cao kết hợp từ ngữ giàu sức gợi hình, gợi cảm.
-
-4. Tình cảm nào được nhà thơ gửi gắm qua bài thơ Chiều biên giới?
-A. Nỗi buồn nhớ quê hương khi đi xa
-B. Niềm tự hào và tình yêu thiết tha với Tổ quốc
-C. Sự lo âu trước cảnh thiên nhiên hoang sơ
-D. Ước mơ được bay bổng khắp nơi trên thế giới
+2. Lời gọi lặp lại tạo cảm giác gì?
+A. Ra lệnh
+B. Khiển trách
+C. Đọc báo cáo
+D. Trò chuyện thân tình
 Đáp án: D
-Giải thích: Xuyên suốt bài thơ là tình yêu sâu sắc, niềm tự hào và ý thức giữ gìn chủ quyền đất nước nơi biên cương Tổ quốc.
+Giải thích: Người nói muốn chia sẻ cảm xúc với em.
+
+3. Sắc xanh và tiếng chim nối hai giác quan nào?
+A. Thị giác và thính giác
+B. Vị giác và xúc giác
+C. Khứu giác và thị giác
+D. Vị giác và khứu giác
+Đáp án: A
+Giải thích: Màu được nhìn thấy còn tiếng chim được nghe.
+
+4. Các câu hỏi về vẻ đẹp chủ yếu nhằm làm gì?
+A. Đo núi
+B. Tìm đường
+C. Bộc lộ sự ngợi ca
+D. Hỏi tên làng
+Đáp án: C
+Giải thích: Người nói dùng câu hỏi để bày tỏ niềm say mê.
+

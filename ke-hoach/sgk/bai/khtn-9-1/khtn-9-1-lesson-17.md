@@ -4,6 +4,7 @@ title: Một số dạng năng lượng tái tạo
 images:
   - Windmills D1-D4 (Thornton Bank).jpg | Các turbine gió ngoài biển biến chuyển động của không khí thành chuyển động quay để phát điện.
 videos:
+  - w4pK6406mfQ | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/khoa-hoc-tu-nhien-9-939997871.939997871
 ---
