@@ -13,6 +13,7 @@ import { registerToolRoutes } from "./src/server/tools";
 import { registerFaceLoginRoutes } from "./src/server/faceLogin";
 import { allow } from "./src/server/rateLimit";
 import { registerLessonMediaRoutes } from "./src/server/lessonMedia";
+import { registerSgkContentRoutes } from "./src/server/sgkContent";
 import { IDENTITY_RULE } from "./src/lib/identity";
 
 // api-keys.env is the one place the Gemini key is kept; .env still works as a fallback
@@ -1938,7 +1939,7 @@ Yêu cầu nghiêm ngặt:
   // Update the "cdn" branch and CDN_ASSET_COMMIT after adding or changing files under these folders.
   const CDN_ASSET_COMMIT = "ff3e932cddedac6d9863070aae5190ddfc075645"; // branch "cdn" (web assets only, under jsDelivr's 50 MB package limit)
   const CDN_ASSET_BASE = `https://cdn.jsdelivr.net/gh/stemprojectaccount/stem2026-2027@${CDN_ASSET_COMMIT}/public`;
-  const CDN_ASSET_DIRS = ["models", "mediapipe", "dict", "games", "game-art", "game-covers", "mascots", "sgk"];
+  const CDN_ASSET_DIRS = ["models", "mediapipe", "dict", "games", "game-art", "game-covers", "mascots"];
   app.get(new RegExp(`^/(${CDN_ASSET_DIRS.join("|")})/`), (req, res, next) => {
     const rel = decodeURIComponent(req.path).replace(/^\/+/, "");
     if (rel.includes("..")) return next();
@@ -1946,6 +1947,9 @@ Yêu cầu nghiêm ngặt:
     if (local.some((p) => fs.existsSync(p))) return next();
     res.redirect(302, `${CDN_ASSET_BASE}/${rel.split("/").map(encodeURIComponent).join("/")}`);
   });
+
+  // Textbook lessons missing on this server (web copy) come from the GitHub repo
+  registerSgkContentRoutes(app, [path.join(APP_ROOT, "dist"), STATIC_PUBLIC_DIR]);
 
   // Vite middleware
   // or Static files serving
