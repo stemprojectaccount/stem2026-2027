@@ -6,6 +6,7 @@ timanh: writing an opinion essay; expressing thoughts about life
 images:
 videos:
   - WeEnMXIBsZM | Bài giảng cùng bài trên YouTube.
+  - 0l4nYuc1584 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Biết cách trình bày suy nghĩ về một vấn đề đời sống được gợi ra từ tác phẩm văn học đã đọc.

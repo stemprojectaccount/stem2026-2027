@@ -5,6 +5,7 @@ nguon: gemini
 timanh: Africa land use; Africa nature conservation
 images:
 videos:
+  - MN0ZP0SvOtI | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nêu được cách người dân châu Phi khai thác, sử dụng thiên nhiên.

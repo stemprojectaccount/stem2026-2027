@@ -4,6 +4,8 @@ title: Life in the countryside
 timanh: combine harvester rice field; paddy field Vietnam
 images:
 videos:
+  - HVLTt5_Acos | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - I6va9Fppxw4 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Dùng được từ vựng về cuộc sống ở nông thôn và so sánh cách làm việc bằng trạng từ, ví dụ *more quickly than*.

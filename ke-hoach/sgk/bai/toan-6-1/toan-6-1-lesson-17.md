@@ -2,8 +2,13 @@
 id: toan-6-1-lesson-17
 title: Phép chia hết. Ước và bội của một số nguyên
 images:
+  - Practical number Cuisenaire rods 12.png | Sơ đồ các thanh màu giúp học sinh hình dung khái niệm phép chia hết và ước bội trong số nguyên.
+  - Sharp Scientific Calculator.jpg | Máy tính cầm tay hỗ trợ học sinh tính toán thương của hai số nguyên nhanh chóng và chính xác.
+  - Citizen SLD-100NR calculator.jpg | Chiếc máy tính điện tử bỏ túi giúp thực hiện các phép chia số nguyên dễ dàng.
+  - Calculator – Calc fx-991ms.svg | Mẫu máy tính khoa học hiển thị các biểu thức toán học và phép tính chia.
 videos:
   - 0mOTVCu3VKQ | Hướng dẫn chia hết, tìm ước và bội trong tập hợp số nguyên.
+  - zyaCLzH87-k | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-6-tap-mot.4699854777
 ---

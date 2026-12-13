@@ -5,6 +5,7 @@ images:
   - Electromagnet-with-9V-battery.jpg | Mô hình nam châm điện có dây quấn quanh lõi sắt và các vật nhỏ bị hút ở đầu lõi khi có dòng điện.
 videos:
   - E5zVSaSArIg | Quan sát cấu tạo và cách kiểm tra tác dụng từ của nam châm điện.
+  - jnQqkp6RHCI | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-khoa-hoc-tu-nhien-7.4700027658
 ---

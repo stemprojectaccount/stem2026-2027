@@ -5,6 +5,7 @@ images:
   - Find and Replace Text - Find and Replace Word.png | Một công cụ tìm và thay thế. Ô số 1 chứa văn bản, ô số 2 ghi từ cần tìm, ô số 3 ghi từ thay thế, số 4 là nút thực hiện.
 videos:
   - o06_it_hEP8 | Hướng dẫn từng bước lệnh Find và Replace.
+  - 0ohcpK8pkxk | Bài giảng trên kênh TTK23 channel.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-tin-hoc-6.4699918592
 ---

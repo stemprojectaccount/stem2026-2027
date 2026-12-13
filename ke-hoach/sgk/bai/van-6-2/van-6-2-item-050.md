@@ -6,6 +6,7 @@ timanh: planet Earth; green nature
 images:
 videos:
   - Jn1dDLBavtA | Bài giảng cùng bài trên YouTube.
+  - YLyqlTCXMsA | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 ---
 ## Mục tiêu
 - Hiểu được tình yêu và trách nhiệm bảo vệ Trái Đất qua văn bản Trái Đất của nhà thơ Ra-xun Gam-da-tốp.

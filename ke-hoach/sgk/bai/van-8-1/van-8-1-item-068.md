@@ -6,6 +6,7 @@ timanh: modern social bad habits; people using smartphones
 images:
 videos:
   - 21nSza2xXto | Bài giảng cùng bài trên YouTube.
+  - 51rGWrRA-wE | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nhận diện được một thói xấu phổ biến của con người trong xã hội hiện đại (ví dụ: nghiện điện thoại, nói xấu sau lưng, sống ảo, lười vận động).

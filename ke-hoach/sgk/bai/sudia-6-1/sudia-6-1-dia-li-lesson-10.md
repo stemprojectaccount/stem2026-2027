@@ -6,6 +6,7 @@ timanh: Earth interior structure; tectonic plates map
 images:
 videos:
   - b8FO7405wV0 | Bài giảng cùng bài trên YouTube.
+  - INc2oNGlxvU | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nêu được cấu tạo bên trong của Trái Đất gồm ba lớp chính.

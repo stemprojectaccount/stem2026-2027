@@ -2,8 +2,14 @@
 id: toan-6-1-lesson-5
 title: Phép nhân và phép chia số tự nhiên
 images:
+  - Slide red and purple polka dots.svg | Các chấm màu xếp thành hàng giúp ta minh hoạ phép nhân tự nhiên.
+  - Photographer taking a group photograph of smiling students in front of the Tokyo station, Marunouchi, Japan.jpg | Học sinh xếp hàng thành nhóm đều nhau minh hoạ cho phép chia số tự nhiên.
+  - Georgia Aquarium - Giant Grouper.jpg | Đàn cá nhỏ bơi xung quanh cá lớn minh hoạ cho số lượng trong tự nhiên.
+  - Calidris alba group edit.jpg | Đàn chim trên bãi cát gợi nhớ cách đếm và nhóm các số tự nhiên.
+  - Apple Garden in Kashmir.jpg | Khu vườn cây trồng theo hàng lối giúp học sinh dễ dàng tính số lượng cây.
 videos:
   - WoUHwAqG08E | Minh họa phép nhân, phép chia và bài toán thực tế.
+  - R8FCSEzwewA | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-6-tap-mot.4699854777
 ---

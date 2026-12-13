@@ -5,6 +5,7 @@ timanh: social media icons; using smartphone social network
 images:
 videos:
   - 32dDSGV3JHc | Giảng đúng bài này theo sách Kết nối tri thức, có các kênh trao đổi và mạng xã hội.
+  - xAlyJt2JiGw | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Kể được một số kênh trao đổi thông tin trên Internet và nhận ra đâu là mạng xã hội.

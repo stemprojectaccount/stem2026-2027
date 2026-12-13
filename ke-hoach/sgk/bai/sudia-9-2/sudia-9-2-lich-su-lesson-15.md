@@ -5,6 +5,7 @@ timanh: Dien Bien Phu 1954; Dien Bien Phu bicycle transport
 images:
 videos:
   - xnbOv5GHf7U | Phần 3 của bài giảng bài 15, nên xem sau khi đọc bài để ôn lại các mốc chính
+  - SRYYoSI2NiI | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 ---
 ## Mục tiêu
 - Trình bày được diễn biến chính của chiến dịch Điện Biên Phủ và nội dung cơ bản của Hiệp định Giơ-ne-vơ.

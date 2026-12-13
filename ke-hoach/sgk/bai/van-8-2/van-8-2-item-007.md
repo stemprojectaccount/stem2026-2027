@@ -4,6 +4,8 @@ title: Bếp lửa (Bằng Việt)
 timanh: wood cooking fire; Asian koel
 images:
 videos:
+  - 4wT7nW8ILx8 | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - UpteJsi6Ew0 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nêu được mạch cảm xúc của bài thơ và những kỉ niệm về bà.

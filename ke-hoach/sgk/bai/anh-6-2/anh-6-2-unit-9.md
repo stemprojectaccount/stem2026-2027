@@ -4,6 +4,8 @@ title: Cities of the world
 timanh: Sydney Opera House; floating market boats
 images:
 videos:
+  - 8IG4NgwA1Ak | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - iPh17PU7ON4 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nói được về một thành phố và cảnh đẹp nổi tiếng của nó.

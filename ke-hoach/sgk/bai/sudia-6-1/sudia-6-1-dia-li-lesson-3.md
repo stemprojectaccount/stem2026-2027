@@ -6,6 +6,7 @@ timanh: map scale; calculating distance
 images:
 videos:
   - MST_tugvfIc | Bài giảng cùng bài trên YouTube.
+  - bjl0UAEKPiQ | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Hiểu được ý nghĩa và các dạng thể hiện của tỉ lệ bản đồ.

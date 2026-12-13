@@ -5,6 +5,7 @@ timanh: spreadsheet software window; laser printer paper
 images:
 videos:
   - F7orFxDDtEM | Giảng đúng bài này theo sách Kết nối tri thức, có thao tác với trang tính và in.
+  - C-auD1DunLg | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Thêm, đổi tên, sao chép, di chuyển và xoá được trang tính.

@@ -4,6 +4,8 @@ title: Leisure time
 timanh: origami paper crane; friendship bracelet making
 images:
 videos:
+  - 87w9TQki8l8 | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - T4CDuVgw-wI | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Dùng được từ vựng về hoạt động lúc rảnh và nói mình thích hay không thích làm gì bằng V-ing hoặc to V.

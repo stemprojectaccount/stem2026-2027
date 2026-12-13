@@ -5,6 +5,7 @@ timanh: balance scale; football referee
 images:
 videos:
   - 6HtweN3PtBI | Nghe giảng lại toàn bài về khách quan và công bằng.
+  - 6KwKbDetPEc | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nêu được biểu hiện, ý nghĩa của khách quan, công bằng.

@@ -5,6 +5,7 @@ timanh: field cricket insect; cricket burrow grass
 images:
 videos:
   - Dsg6Rvgn1zI | Nghe giảng kĩ về nhân vật Dế Mèn và bài học cậu rút ra.
+  - nlGXRKgD7T8 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Tóm tắt được đoạn trích và nêu được tính cách của Dế Mèn, Dế Choắt.

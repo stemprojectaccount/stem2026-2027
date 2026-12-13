@@ -5,6 +5,7 @@ images:
   - Power plant Burshtyn TES, Ukraine-6057a.jpg | Khói phía trên hàng cây gợi ý nơi cần theo dõi chất lượng không khí.
 videos:
   - JhfxwUU5qo0 | Tìm hiểu thành phần không khí và vai trò của oxygen trong đời sống.
+  - hIKct2T-jfc | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-khoa-hoc-tu-nhien-6.4699875855
 ---

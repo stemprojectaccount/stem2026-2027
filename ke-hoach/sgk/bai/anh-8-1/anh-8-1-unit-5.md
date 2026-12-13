@@ -4,6 +4,8 @@ title: Our customs and traditions
 timanh: ancestor altar Vietnam; banh chung Tet
 images:
 videos:
+  - Oy6RTostRpw | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - mYwZ9jE-hHM | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Dùng được từ vựng về phong tục, lễ hội và sum họp gia đình.

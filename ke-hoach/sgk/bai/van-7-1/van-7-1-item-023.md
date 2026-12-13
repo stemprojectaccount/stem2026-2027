@@ -6,6 +6,7 @@ timanh: four-line poem writing; five-word poem examples
 images:
 videos:
   - uKlBfEACgnQ | Bài giảng cùng bài trên YouTube.
+  - r8GGkm9CGMs | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nhận biết được đặc điểm của thơ bốn chữ và thơ năm chữ: số tiếng mỗi dòng, cách gieo vần, nhịp thơ.

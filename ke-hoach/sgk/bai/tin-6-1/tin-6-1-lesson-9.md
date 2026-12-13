@@ -5,6 +5,7 @@ images:
   - Locked Laptop Screen Cartoon.svg | Máy tính bị xích và khoá lại. Mật khẩu giống ổ khoá: chắc thì người khác khó vào xem thông tin của em.
 videos:
   - MenYI0Rfxog | Giảng nguy cơ trên Internet và các quy tắc sử dụng an toàn.
+  - NjkNa5iA8LI | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-tin-hoc-6.4699918592
 ---

@@ -4,6 +4,7 @@ title: Cuộc kháng chiến chống thực dân Pháp xâm lược từ năm 18
 timanh: Siege of Tourane; Hanoi Citadel
 images:
 videos:
+  - tWlZK0x2vw0 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nêu được quá trình Pháp xâm lược và cuộc kháng chiến của nhân dân ta từ năm 1858 đến năm 1884.

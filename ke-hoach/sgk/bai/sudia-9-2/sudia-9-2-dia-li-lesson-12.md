@@ -4,6 +4,8 @@ title: Vùng Trung du và miền núi phía Bắc
 timanh: Sa Pa rice terraces; Son La Dam
 images:
 videos:
+  - 8Y8zMimdaDk | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - QDX9Ub4kFBo | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Trình bày được vị trí và sự khác nhau giữa Đông Bắc và Tây Bắc.

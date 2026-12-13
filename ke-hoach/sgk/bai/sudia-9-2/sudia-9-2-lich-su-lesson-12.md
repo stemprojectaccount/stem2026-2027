@@ -5,6 +5,7 @@ timanh: Shinkansen 0 series; Fidel Castro 1959
 images:
 videos:
   - S0yWeg7VHpg | Phần 2 của bài giảng bài 12, nên xem sau khi đọc bài để hệ thống lại kiến thức
+  - SIhZ22cMKnA | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 ---
 ## Mục tiêu
 - Nêu được nét chính về Mỹ La-tinh, Nhật Bản, Trung Quốc, Ấn Độ, Đông Nam Á từ năm 1945 đến năm 1991.

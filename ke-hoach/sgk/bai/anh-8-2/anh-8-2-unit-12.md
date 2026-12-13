@@ -5,6 +5,8 @@ timanh: Mars surface rover; solar system planets
 review: chưa xác nhận được mục phát âm của Unit 12 trong SGK, bài đang dạy ngữ điệu câu hỏi đi kèm phần ngữ pháp
 images:
 videos:
+  - ERAi7jL3C2I | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - ppJa7mVM4Kg | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Dùng được từ vựng về hành tinh, vũ trụ và khả năng có sự sống ngoài Trái Đất.

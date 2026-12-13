@@ -5,6 +5,8 @@ nguon: gemini
 timanh: mekong delta flood; climate change vietnam
 images:
 videos:
+  - OhQrZ1DbWGI | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - kY4Wl6BEqiE | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Hiểu được nội dung và thông điệp của văn bản về vấn đề môi trường ở miền châu thổ sông Cửu Long.

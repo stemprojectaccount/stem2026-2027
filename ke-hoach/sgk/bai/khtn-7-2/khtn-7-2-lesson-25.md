@@ -5,6 +5,7 @@ images:
   - Animal mitochondrion diagram en.svg | Mô hình ti thể trong tế bào động vật. Nhiều giai đoạn của hô hấp tế bào sử dụng oxygen diễn ra tại đây.
 videos:
   - ixn3JLwvfgY | Theo dõi sơ đồ hô hấp tế bào và so sánh quá trình này với quang hợp.
+  - oXa87DeqF_E | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-khoa-hoc-tu-nhien-7.4700027658
 ---

@@ -5,6 +5,7 @@ images:
   - Different types of graduated cylinder- 10ml, 25ml, 50ml and 100 ml graduated cylinder.jpg | Ống đong có nhiều dung tích. Chọn ống có giới hạn đo và độ chia phù hợp trước khi đo thể tích.
 videos:
   - QEAgKoz_Zys | Tìm hiểu các bước nghiên cứu tự nhiên và cách ghi kết quả để kiểm tra dự đoán.
+  - OuJVVILyUCI | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-khoa-hoc-tu-nhien-7.4700027658
 ---

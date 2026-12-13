@@ -4,6 +4,8 @@ title: Trung Quốc và Nhật Bản từ nửa sau thế kỉ XIX đến đầu
 timanh: Sun Yat-sen; Emperor Meiji
 images:
 videos:
+  - 1qZlkcIXTSo | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - cIAEgoNACH0 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Mô tả được quá trình Trung Quốc bị xâm lược và nét chính của Cách mạng Tân Hợi.

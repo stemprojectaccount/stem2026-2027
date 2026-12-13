@@ -6,6 +6,7 @@ timanh: vietnamese traditional poetry; reading old book
 images:
 videos:
   - rKnB4oeG56o | Bài giảng cùng bài trên YouTube.
+  - bWdfwylyNXY | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Hiểu được đặc điểm và giá trị của thể thơ song thất lục bát qua văn bản nghiên cứu.

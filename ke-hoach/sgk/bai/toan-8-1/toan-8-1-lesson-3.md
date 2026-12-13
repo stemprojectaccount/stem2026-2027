@@ -4,6 +4,7 @@ title: Phép cộng và phép trừ đa thức
 images:
 videos:
   - mxjsVdbKDw0 | Thực hành bỏ ngoặc và nhóm các hạng tử đồng dạng trong tổng, hiệu đa thức.
+  - YhY8_8-rcKg | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-8-tap-mot.4700097446
 ---

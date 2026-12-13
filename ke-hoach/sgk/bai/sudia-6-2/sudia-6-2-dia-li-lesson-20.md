@@ -6,6 +6,7 @@ timanh: river landscape; melting glacier
 images:
 videos:
   - CXucvQz3Phg | Bài giảng cùng bài trên YouTube.
+  - lPJOpaSM4Q4 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Kể tên được các bộ phận của một con sông và phân biệt hồ với sông.

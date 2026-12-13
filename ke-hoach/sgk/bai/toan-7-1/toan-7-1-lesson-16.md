@@ -5,6 +5,7 @@ images:
   - Perpendicular Bisector.svg | Đường đỏ đi qua trung điểm và vuông góc với AB. Điểm phía trên đường đáy cách đều A và B.
 videos:
   - wZqzVZn6thc | Tìm mối liên hệ giữa tam giác cân và đường trung trực của đáy.
+  - 50qPLI_k8uo | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-7-tap-mot.4714106181
 ---

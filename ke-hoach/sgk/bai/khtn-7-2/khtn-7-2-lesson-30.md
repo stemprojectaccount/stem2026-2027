@@ -3,8 +3,18 @@ id: khtn-7-2-lesson-30
 title: Trao đổi nước và chất dinh dưỡng ở thực vật
 images:
   - Xylem and phloem diagram.svg | Mạch gỗ dẫn nước và chất khoáng từ rễ lên lá, mạch rây chuyển chất hữu cơ từ nơi tạo ra đến nơi sử dụng hoặc dự trữ.
+  - Transpiration Overview.svg | Sơ đồ minh họa quá trình hấp thụ nước và vận chuyển chất ở thực vật.
+  - Capillary Action in Plants.jpg | Sơ đồ cấu trúc mạch gỗ giúp nước di chuyển từ rễ lên thân và lá.
+  - Kürbis (Cucurbita maxima) Haarwurzeln--Josef Schlaghecken.jpg | Rễ cây mọc dày đặc lông hút giúp tăng diện tích hấp thụ nước từ đất.
+  - Sweet potato roots.jpg | Củ khoai lang tích lũy chất hữu cơ là ví dụ về trao đổi chất ở thực vật.
+  - Herbaceous Dicot Stem Xylem in Cucurbita Groove Bundle (37292936992).jpg | Ảnh hiển vi lát cắt ngang thân thực vật cho thấy rõ cấu tạo mạch gỗ.
+  - Transpiration Humidity Graph.svg | Đồ thị thể hiện mối quan hệ giữa độ ẩm không khí và tốc độ thoát hơi nước.
+  - Root Systems.svg | Sơ đồ các dạng rễ cây giúp thực vật hút nước và khoáng chất từ đất lên nuôi thân lá
+  - Flax stem cross-section showing bast fibers (modified from image by Ryan R. McKenzie).png | Mặt cắt ngang thân cây dưới kính hiển vi cho thấy cấu tạo các mạch dẫn truyền chất
+  - Snake plant root system, balcony garden.jpg | Bụi cây trồng trong chậu với bộ rễ dày đặc đang hấp thụ nước và các chất dinh dưỡng
 videos:
   - BkRlTCwnF7M | Lần theo đường nước từ đất đến lá và tìm hiểu vai trò của thoát hơi nước.
+  - b4XSzki7c3A | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-khoa-hoc-tu-nhien-7.4700027658
 ---

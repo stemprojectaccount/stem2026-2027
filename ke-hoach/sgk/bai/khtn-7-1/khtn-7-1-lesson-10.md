@@ -5,6 +5,7 @@ images:
   - London Marathon 24.04.2016 - DSC04997 (26015726153).jpg | Trong một cuộc chạy, có thể ghi thời gian từng vận động viên đi qua các mốc quãng đường để lập đồ thị.
 videos:
   - t3LxdhZxJFk | Luyện vẽ đồ thị từ bảng số liệu và đọc tốc độ trên từng đoạn.
+  - -yln1gD--S4 | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-khoa-hoc-tu-nhien-7.4700027658
 ---

@@ -5,6 +5,7 @@ images:
   - NumberLineIntegers.svg | Dùng các vạch nguyên làm mốc. Điểm biểu diễn âm một phần hai nằm giữa −1 và 0, cách đều hai vạch.
 videos:
   - Hoq1PPwtnrg | Ôn cách biểu diễn và so sánh hai số hữu tỉ trên trục số.
+  - kmtepTI_8Sc | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-7-tap-mot.4714106181
 ---

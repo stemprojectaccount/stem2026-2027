@@ -5,6 +5,7 @@ images:
   - Fraction addition example.svg | Minh họa cộng hai phân số 1/4 và 1/2 bằng cách quy về các phần tư bằng nhau.
 videos:
   - aCQll-ofz1o | Học quy tắc cộng trừ phân số cùng mẫu, khác mẫu và tính hợp lí.
+  - Xi2YljtKOUk | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-6-tap-hai.4699864675
 ---

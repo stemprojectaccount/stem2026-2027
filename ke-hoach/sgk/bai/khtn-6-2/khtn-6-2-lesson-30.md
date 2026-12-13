@@ -5,6 +5,7 @@ images:
   - Amoeba collage.jpg | Một số dạng amip dưới kính hiển vi. Chú ý các phần tế bào chất nhô ra ở rìa cơ thể.
 videos:
   - ejZoUT1_fqE | So sánh trùng biến hình, trùng giày và trùng roi qua đặc điểm di chuyển.
+  - ugucMY-pxL4 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-khoa-hoc-tu-nhien-6.4699875855
 ---

@@ -5,6 +5,8 @@ nguon: gemini
 timanh: Lolo ethnic festival Vietnam; traditional ritual mountains Vietnam
 images:
 videos:
+  - TgCZhMlsnxo | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - tVrrcDdwptg | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Hiểu được nội dung và ý nghĩa của văn bản Lễ rửa làng của người Lô Lô.

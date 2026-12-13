@@ -5,6 +5,8 @@ nguon: gemini
 timanh: english grammar past simple vs present perfect; english vocabulary travel experiences
 images:
 videos:
+  - HGJWjZLG5aM | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - E-IXX1DWfGI | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nắm được cách dùng thì quá khứ đơn và hiện tại hoàn thành khi nói về trải nghiệm.

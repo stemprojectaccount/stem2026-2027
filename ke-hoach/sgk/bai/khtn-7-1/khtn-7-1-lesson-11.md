@@ -5,6 +5,7 @@ images:
   - Expwy Spdlmt CHN.jpg | Ví dụ biển giới hạn tốc độ theo loại xe ở Trung Quốc. Các số trong ảnh chỉ dùng để luyện đọc biển tại nơi chụp.
 videos:
   - FFI-SVfXvNQ | Theo dõi cách dùng số liệu về tốc độ để thảo luận tình huống giao thông.
+  - 8PEyV7IMgAQ | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-khoa-hoc-tu-nhien-7.4700027658
   - https://cdn.who.int/media/docs/default-source/documents/health-topics/road-traffic-injuries/3146-wbk-speed-mgmt-2nd-edition-131023-electronic.pdf

@@ -4,6 +4,8 @@ title: Our houses in the future
 timanh: solar panels roof; robot vacuum cleaner
 images:
 videos:
+  - u4tOpZbwZmw | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - zqYQsvTUKY4 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Tả được ngôi nhà tương lai và các thiết bị trong nhà.

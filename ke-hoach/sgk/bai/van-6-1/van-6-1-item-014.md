@@ -5,6 +5,8 @@ nguon: gemini
 timanh: cute puppy reading book; children reading together
 images:
 videos:
+  - LMnm0psqjDU | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - P_KKx8Ue5X8 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Kể lại và nêu được ý nghĩa của đoạn trích Những người bạn.

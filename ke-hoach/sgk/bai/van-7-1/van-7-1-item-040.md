@@ -6,6 +6,7 @@ timanh: public speaking opinion; character discussion illustration
 images:
 videos:
   - fEkrPKXa1J8 | Bài giảng cùng bài trên YouTube.
+  - P9xohZROxzs | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Biết cách trình bày ý kiến về một vấn đề đời sống được gợi ra từ một nhân vật văn học.

@@ -6,6 +6,7 @@ timanh: money management for students; pocket money budgeting
 images:
 videos:
   - aCk3FYnnjcQ | Bài giảng cùng bài trên YouTube.
+  - X-XqzYLTd1w | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Hiểu được thế nào là quản lí tiền và vì sao cần quản lí tiền hiệu quả.

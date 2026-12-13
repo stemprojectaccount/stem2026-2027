@@ -5,6 +5,7 @@ images:
   - Digestive system diagram en.svg | Sơ đồ hệ tiêu hoá người. Lần theo ống tiêu hoá từ miệng qua thực quản, dạ dày, ruột non đến ruột già.
 videos:
   - duFP29g18c4 | Phân biệt đường đi của thức ăn với đường vận chuyển chất đã hấp thụ đến tế bào.
+  - KlFOm9nyZSs | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-khoa-hoc-tu-nhien-7.4700027658
 ---

@@ -5,6 +5,7 @@ images:
   - FractionStrips.PNG | Các dải phân số có cùng chiều dài toàn phần, giúp quan sát sự khác nhau giữa các phần như 1/2 và 1/3.
 videos:
   - TSqn9H13UCc | Ôn lý thuyết trọng tâm về quy đồng, so sánh và hỗn số dương.
+  - gkKiyy3pnuY | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-6-tap-hai.4699864675
 ---

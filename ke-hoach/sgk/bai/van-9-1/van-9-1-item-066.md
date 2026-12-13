@@ -5,6 +5,8 @@ nguon: gemini
 timanh: theatre play script; dramatic text analysis
 images:
 videos:
+  - 2FqgP4q3S00 | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - dxrkLiesQnU | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nắm vững các bước viết bài văn nghị luận phân tích một tác phẩm kịch.

@@ -5,6 +5,7 @@ timanh: Quang Trung monument; Dong Da mound festival
 images:
 videos:
   - CmFCf65Gkc4 | Giảng diễn biến trận đánh và hình tượng vua Quang Trung.
+  - 00WX3GIZ2zs | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Tóm tắt được cuộc tiến quân của vua Quang Trung theo trình tự thời gian.

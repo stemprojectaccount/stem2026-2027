@@ -5,6 +5,7 @@ timanh: women programmers computer; smart farming sensor
 images:
 videos:
   - HIy83NtVGC4 | Bài giảng nêu nhiều nghề cần tin học và vấn đề bình đẳng giới khi chọn nghề.
+  - B19dmtVg6G0 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nêu được một số nghề thuộc lĩnh vực tin học và một số nghề dùng tin học để tăng hiệu quả.

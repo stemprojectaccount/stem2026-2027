@@ -6,6 +6,7 @@ timanh: globe grid; map coordinates
 images:
 videos:
   - iCkH1Nzk5tw | Bài giảng cùng bài trên YouTube.
+  - Whp6TXzhBVQ | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nêu được khái niệm kinh tuyến, vĩ tuyến và cách xác định tọa độ địa lí.

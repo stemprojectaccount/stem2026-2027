@@ -5,6 +5,7 @@ images:
   - UGC 1810 and UGC 1813 in Arp 273 (captured by the Hubble Space Telescope).jpg | Hai thiên hà tương tác hấp dẫn. Lực hấp dẫn có tác dụng cả ở khoảng cách rất lớn trong vũ trụ.
 videos:
   - voNLYr2HN2Q | Phân biệt khối lượng và trọng lượng, luyện đổi từ kilôgam sang niutơn gần mặt đất.
+  - VxtaD2gArX4 | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-khoa-hoc-tu-nhien-6.4699875855
 ---

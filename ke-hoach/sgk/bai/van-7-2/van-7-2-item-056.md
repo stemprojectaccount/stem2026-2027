@@ -5,6 +5,8 @@ nguon: gemini
 timanh: board game rules; team game instructions
 images:
 videos:
+  - W9tTu_HsICM | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - dkhC7WJDWsM | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nhận biết được cấu trúc của một bài giải thích quy tắc hoặc luật lệ trong trò chơi hay hoạt động.

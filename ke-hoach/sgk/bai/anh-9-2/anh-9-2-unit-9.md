@@ -5,6 +5,8 @@ nguon: gemini
 timanh: world englishes map; english speaking countries flags
 images:
 videos:
+  - CUBx9iBXKW8 | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - 9kE7qodpg_s | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nhận biết khái niệm World Englishes và các biến thể tiếng Anh trên thế giới.

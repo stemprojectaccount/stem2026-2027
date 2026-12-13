@@ -5,6 +5,8 @@ nguon: gemini
 timanh: Vietnamese satirical folk poetry; chùm ca dao trào phúng
 images:
 videos:
+  - IOAxKvAAEXk | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - twvFbIMTiJM | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nhận biết được đặc điểm của ca dao trào phúng: đối tượng châm biếm, giọng điệu hài hước, cách dùng từ ngữ, hình ảnh gây cười.

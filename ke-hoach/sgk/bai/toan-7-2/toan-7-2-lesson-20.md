@@ -5,6 +5,7 @@ images:
   - FractionStrips.PNG | So hai dải chia đôi và chia tư để kiểm tra tỉ lệ thức 1 : 2 = 2 : 4.
 videos:
   - RTK21bdAqZ8 | Luyện dùng tích chéo để kiểm tra tỉ lệ thức và tìm số chưa biết.
+  - gGOOtqyHU_w | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-7-tap-hai.4700015846
 ---

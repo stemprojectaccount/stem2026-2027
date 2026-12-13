@@ -5,6 +5,7 @@ images:
   - FilterDiagram.svg | Màng lọc giữ lại hạt lớn ở phía trên, còn chất lỏng và các hạt đủ nhỏ đi qua lỗ lọc.
 videos:
   - 9wY8STZcQ4A | Xem cách chọn giữa lọc, cô cạn và chiết khi cần thu riêng một chất.
+  - CgCTuN30jDA | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-khoa-hoc-tu-nhien-6.4699875855
 ---

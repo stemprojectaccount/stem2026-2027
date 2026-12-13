@@ -4,6 +4,7 @@ title: Xác định mục tiêu cá nhân
 timanh: weekly planner notebook; goal checklist
 images:
 videos:
+  - 9rYbiHNX72w | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nêu được mục tiêu cá nhân là gì, có những loại nào, vì sao cần có.

@@ -6,6 +6,7 @@ images:
   - Flowchart-While.svg | Cấu trúc lặp. Chừng nào điều kiện Q còn đúng (T) thì làm A, B rồi quay lại kiểm tra. Q sai (F) thì thoát ra.
 videos:
   - HrgpNpYIthE | Giảng ba cấu trúc tuần tự, rẽ nhánh, lặp kèm ví dụ.
+  - paNuSzQ-A48 | Bài giảng trên kênh TTK23 channel.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-tin-hoc-6.4699918592
 ---

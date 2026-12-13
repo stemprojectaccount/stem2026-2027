@@ -5,6 +5,7 @@ timanh: United Nations peacekeepers Vietnam; peace dove symbol
 images:
 videos:
   - DN8M9eOoXM0 | Nghe giảng lại toàn bài về bảo vệ hoà bình.
+  - vJvnGnlkpR8 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nêu được thế nào là hoà bình, vì sao phải bảo vệ hoà bình.

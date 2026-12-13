@@ -5,6 +5,7 @@ images:
   - Gluehlampe 01 KMJ.png | Dây tóc của bóng đèn nóng lên khi phát sáng. Khi mục tiêu là chiếu sáng, phần nhiệt toả ra ngoài là năng lượng hao phí.
 videos:
   - 2r7b0yBUYTc | Phân biệt năng lượng có ích và hao phí qua các thiết bị trong gia đình.
+  - UeIfQt-y5ss | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-khoa-hoc-tu-nhien-6.4699875855
 ---

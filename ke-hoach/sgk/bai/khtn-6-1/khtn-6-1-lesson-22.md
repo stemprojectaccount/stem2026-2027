@@ -5,6 +5,7 @@ images:
   - Ventricaria ventricosa.JPG | Tảo cầu Ventricaria ventricosa có thể nhìn thấy bằng mắt thường dù cơ thể chỉ gồm một tế bào.
 videos:
   - VW0O3CJlhuU | Phân biệt cơ thể đơn bào và đa bào qua các đại diện quen thuộc.
+  - ALEQxBf8xFQ | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-khoa-hoc-tu-nhien-6.4699875855
 ---

@@ -5,6 +5,7 @@ images:
   - Magnetite sample with neodymium magnet.jpg | Mẫu khoáng vật magnetite bị nam châm hút và treo bên dưới nam châm.
 videos:
   - FMaWRaCtyWA | Quan sát sự tương tác giữa hai cực của nam châm trong các cách đặt khác nhau.
+  - UQDcvex_OMc | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-khoa-hoc-tu-nhien-7.4700027658
 ---

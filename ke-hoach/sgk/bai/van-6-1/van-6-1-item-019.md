@@ -6,6 +6,7 @@ timanh: cloud wave child mother; indian poet poem
 images:
 videos:
   - uEAsSNsjkCI | Bài giảng cùng bài trên YouTube.
+  - 3pvAJGg5b9g | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Hiểu được vẻ đẹp của tình mẫu tử thiêng liêng qua bài thơ Mây và sóng.

@@ -5,6 +5,7 @@ images:
   - Monocot vs dicot crop Pengo.jpg | Hai cây mầm có hình dạng lá khác nhau. Khi theo dõi sinh trưởng, cần đánh dấu để đo đúng cùng một cây qua các ngày.
 videos:
   - Ru21zlx93R0 | Tham khảo cách lập bảng theo dõi cây non và mô tả vòng đời động vật.
+  - 1abUZO6LAr0 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-khoa-hoc-tu-nhien-7.4700027658
 ---

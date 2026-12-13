@@ -5,6 +5,7 @@ nguon: gemini
 timanh: local job opportunities Vietnam; regional income disparity map
 images:
 videos:
+  - VKhycVgXzcA | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Biết cách tìm hiểu vấn đề việc làm ở địa phương: thu thập thông tin, xử lí số liệu, nhận xét.

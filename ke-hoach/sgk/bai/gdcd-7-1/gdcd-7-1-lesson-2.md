@@ -5,6 +5,7 @@ timanh: children hugging; volunteers helping elderly
 images:
 videos:
   - iQlA5OHxpF8 | Giảng lại cả bài, hợp để nghe trước khi em xử lí tình huống.
+  - Z26CafA5VMs | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Phân biệt được quan tâm, cảm thông và chia sẻ, nêu được biểu hiện của từng điều.

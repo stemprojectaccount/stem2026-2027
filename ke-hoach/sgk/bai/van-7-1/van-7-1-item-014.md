@@ -4,6 +4,8 @@ title: Ngôi nhà trên cây (trích Tốt-tô-chan bên cửa sổ, Cư-rô-ya-
 timanh: Tetsuko Kuroyanagi; wooden ladder tree
 images:
 videos:
+  - chP5bQl9Ido | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - M8EvmoQUs2w | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Tóm tắt được đoạn trích và nêu được tính cách của Tốt-tô-chan, Y-a-su-a-ki.

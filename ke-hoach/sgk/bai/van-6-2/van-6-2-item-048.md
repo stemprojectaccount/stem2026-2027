@@ -6,6 +6,7 @@ timanh: animals in nature; diverse wildlife ecosystem
 images:
 videos:
   - djlYYzGlhw0 | Bài giảng cùng bài trên YouTube.
+  - YYj_3BmlIHM | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Hiểu được nội dung và ý nghĩa của văn bản Các loài chung sống với nhau như thế nào.

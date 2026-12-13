@@ -5,6 +5,7 @@ images:
   - The ferns of Great Britain, and their allies the club-mosses, pepperworts, and horsetails (Pl. 2) (8515393495).jpg | Hình minh hoạ cây dương xỉ với lá non cuộn ở đầu và các lá trưởng thành đã xoè rộng.
 videos:
   - DuvkYqlHQDA | So sánh bốn nhóm thực vật qua mạch dẫn, bào tử, hạt và quả.
+  - 3l31WVSX9Mw | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-khoa-hoc-tu-nhien-6.4699875855
 ---

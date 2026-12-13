@@ -5,6 +5,7 @@ nguon: gemini
 images:
 videos:
   - JS4qvRtH6IQ | Bài giảng cùng bài trên YouTube.
+  - bupRBpf_CWw | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Đọc và hiểu được ý nghĩa của các đường đồng mức trên lược đồ địa hình tỉ lệ lớn.

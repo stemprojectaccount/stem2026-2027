@@ -6,6 +6,7 @@ timanh: soil layers diagram; soil profile cross section
 images:
 videos:
   - rIZIzEUvKvg | Bài giảng cùng bài trên YouTube.
+  - YMvPmKYvEpA | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 ---
 ## Mục tiêu
 - Nêu được khái niệm lớp đất và các thành phần chính của đất.

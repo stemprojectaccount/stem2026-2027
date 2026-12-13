@@ -5,6 +5,7 @@ timanh: Giza pyramids; cuneiform clay tablet
 images:
 videos:
   - _20pGDxjycU | Giảng hai nền văn minh bên sông Nin và giữa hai con sông ở Tây Á.
+  - ZTAphd0MH_E | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Giải thích được vì sao nhà nước ra đời sớm bên các dòng sông lớn.

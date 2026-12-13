@@ -6,6 +6,7 @@ timanh: Europe population map; diverse European cultures
 images:
 videos:
   - e5aj0_07uOA | Bài giảng cùng bài trên YouTube.
+  - NCUo2_GUtM8 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nêu được đặc điểm cơ bản về quy mô dân số và cơ cấu dân cư châu Âu.

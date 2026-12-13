@@ -5,6 +5,7 @@ images:
   - Mid-segment of a triangle.svg | Các vạch đánh dấu cho thấy D và E là trung điểm của AB và AC. Hai mũi tên cho biết DE song song với BC.
 videos:
   - gS54fCk9X0c | Nhận biết đường trung bình và dùng tỉ lệ một nửa để tính độ dài.
+  - f7cIx2K6A0U | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-8-tap-mot.4700097446
 ---

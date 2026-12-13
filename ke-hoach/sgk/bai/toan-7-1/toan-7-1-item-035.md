@@ -4,6 +4,7 @@ title: Dân số và cơ cấu dân số Việt Nam
 images:
   - Historical population of Vietnam.svg | Đường biểu diễn dài hạn đến năm 2023 giúp quan sát xu hướng. Khi lập bảng 2011–2020, hãy lấy số cụ thể từ cùng một nguồn thống kê.
 videos:
+  - 6adwTMSGYKk | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-7-tap-mot.4714106181
   - https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2020/12/thong-cao-bao-chi-ve-tinh-hinh-kinh-te-xa-hoi-quy-iv-va-nam-2020/

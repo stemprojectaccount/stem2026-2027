@@ -5,6 +5,8 @@ nguon: gemini
 timanh: historic citadel vietnam; ancient temple architecture
 images:
 videos:
+  - wIm27CvUxMI | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - G3w23y_jLoU | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nắm được cách viết bài thuyết minh về một danh lam thắng cảnh hoặc di tích lịch sử.

@@ -5,6 +5,7 @@ timanh: sixpence coin; Agatha Christie
 images:
 videos:
   - MDv_CxyebC0 | Giảng truyện Bài hát đồng sáu xu và quá trình điều tra của nhân vật chính.
+  - 49s4WYYyGUc | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Hiểu tình huống vụ án, các nhân vật và vai trò của chi tiết đồng sáu xu.

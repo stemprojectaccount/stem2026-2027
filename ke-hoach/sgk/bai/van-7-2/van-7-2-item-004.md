@@ -4,6 +4,8 @@ title: Ếch ngồi đáy giếng (Trang Tử)
 timanh: frog in well; sea turtle swimming
 images:
 videos:
+  - SbeYkel3y_4 | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - 1NxevxyDt78 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Tóm tắt được cuộc trò chuyện giữa ếch và rùa, so sánh được hai cách nhìn.

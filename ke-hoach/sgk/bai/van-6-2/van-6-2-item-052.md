@@ -5,6 +5,7 @@ nguon: gemini
 timanh: meeting minutes template; group discussion note
 images:
 videos:
+  - vZBNzE7bAB8 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Hiểu mục đích, bố cục và yêu cầu của biên bản một cuộc họp, cuộc thảo luận.

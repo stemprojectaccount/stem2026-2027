@@ -4,6 +4,8 @@ title: Đẽo cày giữa đường (Ngụ ngôn Việt Nam)
 timanh: wooden plough; carpenter hand tools wood
 images:
 videos:
+  - SbeYkel3y_4 | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - nxJ-H-K2tVM | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Kể lại được truyện theo các lần góp ý và chỉ ra sai lầm của người thợ mộc.

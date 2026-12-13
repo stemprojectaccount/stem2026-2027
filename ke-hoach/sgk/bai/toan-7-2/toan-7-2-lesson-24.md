@@ -4,6 +4,7 @@ title: Biểu thức đại số
 images:
 videos:
   - hdQKzU9yyK0 | Chuyển mô tả bằng lời thành biểu thức và thay giá trị cho biến.
+  - _5tjxWl_1A8 | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-7-tap-hai.4700015846
 ---

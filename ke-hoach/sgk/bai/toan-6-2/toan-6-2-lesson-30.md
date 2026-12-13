@@ -4,6 +4,7 @@ title: Làm tròn và ước lượng
 images:
 videos:
   - gGXVtSk9I9c | Luyện làm tròn theo hàng và ước lượng kết quả phép tính.
+  - 72l4kHh_n2w | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-6-tap-hai.4699864675
 ---

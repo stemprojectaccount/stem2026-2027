@@ -6,6 +6,7 @@ timanh: multicultural children friends; diverse classroom discussion
 images:
 videos:
   - 6-8qaJSVHds | Bài giảng cùng bài trên YouTube.
+  - hnpxbew29YM | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Hiểu được nội dung và ý nghĩa của văn bản Hai loại khác biệt do Giong-mi Mun sáng tác.

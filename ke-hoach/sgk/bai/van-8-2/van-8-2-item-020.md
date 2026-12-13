@@ -5,6 +5,8 @@ nguon: gemini
 timanh: young Vietnamese volunteers; Truong Son trail
 images:
 videos:
+  - vDZVMZ5vKKM | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - 67dI0qGVRZ8 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Hiểu được hoàn cảnh sống, chiến đấu và vẻ đẹp của ba nữ thanh niên xung phong.

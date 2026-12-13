@@ -5,6 +5,7 @@ timanh: presentation slide; slide show presentation
 images:
 videos:
   - R_FiZonbsFU | Bài giảng làm mẫu cách mở bản mẫu, thay nội dung và chèn đường dẫn vào trang chiếu.
+  - rnt_7TRCF74 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Tạo được bài trình chiếu từ một bản mẫu có sẵn và thay bằng nội dung của mình.

@@ -5,6 +5,8 @@ nguon: gemini
 timanh: natural wonder landscape; Ha Long Bay Vietnam
 images:
 videos:
+  - vccOuUXTPSo | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - eFutOlxWkvs | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nêu được tên và đặc điểm của một số kì quan thiên nhiên nổi tiếng thế giới và Việt Nam.

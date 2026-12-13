@@ -4,6 +4,7 @@ title: Quyền và nghĩa vụ cơ bản của công dân
 timanh: ballot box voting; National Assembly Vietnam
 images:
 videos:
+  - A3ExwbkG6Vc | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Kể được một số quyền và nghĩa vụ cơ bản của công dân theo Hiến pháp năm 2013.

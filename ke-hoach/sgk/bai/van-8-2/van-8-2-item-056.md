@@ -5,6 +5,8 @@ nguon: gemini
 timanh: teenage daily routine; study schedule planning
 images:
 videos:
+  - 5HNvfEibSIg | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - 9k5LdSZlKSE | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nắm vững các bước thảo luận về một vấn đề trong đời sống phù hợp lứa tuổi học sinh.

@@ -5,6 +5,8 @@ nguon: gemini
 timanh: home village landscape; countryside emotions
 images:
 videos:
+  - 1vt7nGl8hZM | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - L6-F-u3U7fo | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Hiểu được ý nghĩa và tình cảm gắn bó sâu nặng của con người với quê hương qua các tác phẩm văn học.

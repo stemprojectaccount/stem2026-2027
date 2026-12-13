@@ -5,6 +5,7 @@ timanh: microcontroller chip; barcode scanner supermarket
 images:
 videos:
   - VfcJPAmpAUY | Bài giảng cho nhiều ví dụ về thiết bị có bộ xử lí và ứng dụng của máy tính.
+  - ndUIdswVNP8 | Bài giảng trên kênh VietJack THPT Official.
 ---
 ## Mục tiêu
 - Nhận ra được các thiết bị có gắn bộ xử lí thông tin trong đời sống và nêu khả năng của máy tính.

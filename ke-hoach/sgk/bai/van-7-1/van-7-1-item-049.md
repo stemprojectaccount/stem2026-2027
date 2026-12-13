@@ -5,6 +5,8 @@ nguon: gemini
 timanh: green rice fields in Vietnam; peaceful countryside river Vietnam
 images:
 videos:
+  - K2jMPKzrCXg | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - S6ADQT9AtNg | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Cảm nhận được vẻ đẹp bình dị, nên thơ của quê hương Gò Me qua nỗi nhớ tha thiết của tác giả Hoàng Tố Nguyên.

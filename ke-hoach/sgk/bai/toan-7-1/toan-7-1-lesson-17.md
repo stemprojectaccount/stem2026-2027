@@ -4,6 +4,7 @@ title: Thu thập và phân loại dữ liệu
 images:
 videos:
   - 7HcqmyQ_15Q | Tìm hiểu cách chọn người trả lời và phân loại dữ liệu thu được.
+  - 3tUTrrgUA1U | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-7-tap-mot.4714106181
 ---

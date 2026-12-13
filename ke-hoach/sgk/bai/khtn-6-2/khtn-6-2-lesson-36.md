@@ -5,6 +5,7 @@ images:
   - Animal diversity b.png | Các đại diện động vật có kiểu cơ thể khác nhau. Hãy tìm con có chân phân đốt và con có vây trong ảnh.
 videos:
   - 53UPJblmwW0 | Ôn dấu hiệu phân biệt động vật không xương sống và động vật có xương sống.
+  - NClRskFIQrE | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-khoa-hoc-tu-nhien-6.4699875855
 ---

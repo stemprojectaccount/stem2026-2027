@@ -5,6 +5,7 @@ images:
   - Wikimedia Commons Search bar.png | Ô tìm kiếm trên một trang web. Em gõ từ khoá vào ô trống rồi bấm biểu tượng kính lúp hoặc phím Enter.
 videos:
   - HOmj8l0dGMg | Giảng máy tìm kiếm, cách chọn từ khoá và thực hành.
+  - xQbqYBGAbg0 | Bài giảng trên kênh TTK23 channel.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-tin-hoc-6.4699918592
 ---

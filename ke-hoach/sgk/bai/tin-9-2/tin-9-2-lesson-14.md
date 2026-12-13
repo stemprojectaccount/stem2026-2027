@@ -4,6 +4,7 @@ title: Giải quyết vấn đề
 timanh: flowchart symbols; classroom bookshelf
 images:
 videos:
+  - NinLNg2s_60 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Trình bày được các bước giải quyết một vấn đề và mô tả giải pháp bằng thuật toán.

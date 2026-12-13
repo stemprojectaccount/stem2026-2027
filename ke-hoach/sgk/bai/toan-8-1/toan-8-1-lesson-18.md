@@ -4,6 +4,7 @@ title: Thu thập và phân loại dữ liệu
 images:
 videos:
   - ruE5rUdCPWU | Phân biệt cách thu thập dữ liệu và nhận dạng số liệu rời rạc, liên tục.
+  - jtX4sU2XB7g | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-8-tap-mot.4700097446
 ---

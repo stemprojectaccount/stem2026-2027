@@ -6,6 +6,7 @@ timanh: children playing blindfold game; boy opening window garden
 images:
 videos:
   - 19RCCyqqfLM | Bài giảng cùng bài trên YouTube.
+  - 5so0UqDd-m8 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Hiểu và cảm nhận được vẻ đẹp của tình cảm gia đình, tình yêu thiên nhiên qua đoạn trích.

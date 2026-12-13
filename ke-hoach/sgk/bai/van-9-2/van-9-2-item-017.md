@@ -4,6 +4,8 @@ title: Tiếng Việt (Lưu Quang Vũ)
 timanh: egret rice field Vietnam; bamboo village Vietnam
 images:
 videos:
+  - IVs-5qlH6rc | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
+  - ZFQlZ0hWC2o | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Hiểu tình yêu tiếng Việt của Lưu Quang Vũ qua các hình ảnh trong bài thơ.

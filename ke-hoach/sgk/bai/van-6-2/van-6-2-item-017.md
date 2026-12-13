@@ -5,6 +5,7 @@ timanh: banyan tree Vietnam; dan bau instrument
 images:
 videos:
   - XDx0eoZZBrw | Bài giảng phân tích nhân vật Thạch Sanh, Lý Thông và các vật thần trong truyện.
+  - 6C5bsauXdIA | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Kể tóm tắt được truyện Thạch Sanh qua các lần thử thách của nhân vật chính.

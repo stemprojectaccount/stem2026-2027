@@ -5,6 +5,7 @@ timanh: cyberbullying; online privacy protection
 images:
 videos:
   - ca20ulK5D2w | Bài giảng phân tích hành vi vi phạm pháp luật, trái đạo đức, thiếu văn hoá trên mạng.
+  - NCa5WQtpxFw | Bài giảng trên kênh VietJack THPT Official.
 ---
 ## Mục tiêu
 - Nêu được một số tác động tiêu cực của công nghệ kĩ thuật số và quy định pháp luật liên quan.

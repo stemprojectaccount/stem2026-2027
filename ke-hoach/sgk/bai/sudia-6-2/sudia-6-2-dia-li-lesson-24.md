@@ -6,6 +6,7 @@ timanh: tropical rainforest; green jungle
 images:
 videos:
   - Bld6JTGbGJA | Bài giảng cùng bài trên YouTube.
+  - V7k7czczPxA | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nêu được đặc điểm phân bố và các đặc điểm chính của môi trường rừng nhiệt đới trên Trái Đất.

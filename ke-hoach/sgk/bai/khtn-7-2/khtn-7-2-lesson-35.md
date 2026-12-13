@@ -5,6 +5,7 @@ images:
   - Phototrophic Response to Stimulus.svg | Chồi cây cong về phía đèn chiếu sáng từ một bên, minh hoạ phản ứng hướng sáng.
 videos:
   - Jck6peR506o | Đối chiếu cách bố trí thí nghiệm hướng nước và hướng sáng với kết quả quan sát.
+  - fkPTCupLlLY | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-khoa-hoc-tu-nhien-7.4700027658
 ---

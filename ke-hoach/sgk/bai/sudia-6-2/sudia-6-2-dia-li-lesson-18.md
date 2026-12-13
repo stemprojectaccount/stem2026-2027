@@ -6,6 +6,7 @@ timanh: climate chart weather graph; temperature precipitation chart
 images:
 videos:
   - H06bHQd5OqU | Bài giảng cùng bài trên YouTube.
+  - v3knwTdnqw0 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Biết cách đọc và phân tích biểu đồ nhiệt độ và lượng mưa của một địa điểm.

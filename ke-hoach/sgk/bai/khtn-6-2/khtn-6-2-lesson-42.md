@@ -5,6 +5,7 @@ images:
   - Weeghaak.JPG | Cân lò xo có móc treo vật ở phía dưới và thang chia độ trên thân cân.
 videos:
   - D4EH-hK-gos | Tìm hiểu cách đo độ dãn và nhận ra quan hệ giữa độ dãn với khối lượng vật treo.
+  - p-yLmglrlak | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-khoa-hoc-tu-nhien-6.4699875855
 ---

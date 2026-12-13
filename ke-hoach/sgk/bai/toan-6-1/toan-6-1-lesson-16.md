@@ -2,8 +2,11 @@
 id: toan-6-1-lesson-16
 title: Phép nhân số nguyên
 images:
+  - Number line.svg | Trục số có các điểm biểu diễn số nguyên dùng trong phép nhân.
+  - February-March 2011 FrontLines Photo Contest Top Entry (5856806294).jpg | Học sinh đang học toán và làm bài tập về phép nhân số nguyên.
 videos:
   - eS3gwJAe_hA | Ôn quy tắc dấu khi nhân số nguyên và tính chất của phép nhân.
+  - jBU7rGyDgHQ | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-6-tap-mot.4699854777
 ---

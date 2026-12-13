@@ -4,6 +4,8 @@ title: Lifestyles
 timanh: dog sled Alaska; igloo snow house
 images:
 videos:
+  - QivW6JfZopc | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - EDcZNyuVvmA | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Dùng được từ vựng về lối sống, thói quen ở các nơi trên thế giới.

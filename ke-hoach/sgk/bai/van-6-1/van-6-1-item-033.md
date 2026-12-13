@@ -6,6 +6,7 @@ timanh: Thạch Lam Gió lạnh đầu mùa; winter cold charity Vietnamese lite
 images:
 videos:
   - JR-0eMcOJI0 | Bài giảng cùng bài trên YouTube.
+  - p6RuYRp54ZI | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Hiểu được nội dung và ý nghĩa câu chuyện Gió lạnh đầu mùa của Thạch Lam.

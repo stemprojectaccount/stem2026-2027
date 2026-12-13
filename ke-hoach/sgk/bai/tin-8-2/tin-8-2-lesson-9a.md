@@ -5,6 +5,7 @@ timanh: page number book; book page header
 images:
 videos:
   - qYYCF6ruAFI | Bài giảng làm từng thao tác thêm đầu trang, chân trang để em làm theo trên máy.
+  - BwPm65YT_4Y | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nêu được đầu trang, chân trang dùng để làm gì và nên ghi thông tin nào ở đó.

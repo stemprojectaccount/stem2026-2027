@@ -5,6 +5,7 @@ images:
   - 25 percent.svg | Một phần tư hình được tô màu, tương ứng 25 phần trăm.
 videos:
   - 8Fw8gTsJPCw | Hướng dẫn cách tính tỉ số phần trăm và tìm đại lượng ban đầu.
+  - y-GaYSSFH54 | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-6-tap-hai.4699864675
 ---

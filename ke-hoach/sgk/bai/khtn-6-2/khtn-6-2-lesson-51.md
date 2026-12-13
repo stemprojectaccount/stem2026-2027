@@ -5,6 +5,7 @@ images:
   - RBG-LED.jpg | Đèn LED phát ánh sáng. Khi chọn đèn học, cần so sánh điện năng tiêu thụ ở cùng mức chiếu sáng phù hợp.
 videos:
   - y6Fy1nkJadg | Tìm cách giảm lãng phí năng lượng tại nhà và ở trường.
+  - mYECI3jO5VM | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-khoa-hoc-tu-nhien-6.4699875855
 ---

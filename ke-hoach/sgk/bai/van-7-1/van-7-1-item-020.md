@@ -5,6 +5,7 @@ timanh: Mekong Delta rice harvest; star apple fruit tree
 images:
 videos:
   - 4emzK8yQypY | Giảng tản văn này, chú ý phần tâm trạng của nhân vật "tôi" khi gió về.
+  - 6QannTr3ncQ | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nêu được tâm trạng của nhân vật "tôi" khi gió chướng về và lí do.

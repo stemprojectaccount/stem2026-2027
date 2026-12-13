@@ -5,6 +5,7 @@ nguon: gemini
 timanh: story telling. fairy tale character
 images:
 videos:
+  - c4OJ8DpEync | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Hiểu cách đóng vai nhân vật để kể lại một truyện cổ tích quen thuộc.

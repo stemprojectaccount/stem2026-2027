@@ -4,6 +4,8 @@ title: Television
 timanh: television studio; remote control television
 images:
 videos:
+  - r2ohXQS_ADc | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - tgh8WFkxMjY | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Hỏi và trả lời được về một chương trình truyền hình: tên, kênh, giờ phát.

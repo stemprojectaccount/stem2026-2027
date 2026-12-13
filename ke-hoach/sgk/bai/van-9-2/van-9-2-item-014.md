@@ -5,6 +5,7 @@ timanh: Hanoi 1930s street; magnifying glass
 review: bài viết tập trung vào tác giả, thám tử Kỳ Phát và cách đọc; chi tiết cốt truyện đoạn trích cần thầy cô bổ sung
 images:
 videos:
+  - L-jXZ7hr_q8 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Biết vài nét về Phạm Cao Củng và thám tử Kỳ Phát.

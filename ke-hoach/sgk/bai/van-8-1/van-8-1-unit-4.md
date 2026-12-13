@@ -5,6 +5,8 @@ nguon: gemini
 timanh: Vietnamese satire poem; school students laughing
 images:
 videos:
+  - 9_iNdVVsRk4 | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - B6Bim1SCMpA | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nhận biết được đặc điểm, nội dung và nghệ thuật của thơ trào phúng trong bài học.

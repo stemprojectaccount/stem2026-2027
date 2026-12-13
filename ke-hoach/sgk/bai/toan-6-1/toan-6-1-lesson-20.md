@@ -5,6 +5,7 @@ images:
   - Parallelogram area.svg | Cắt ghép hình bình hành thành hình chữ nhật có cùng đáy và chiều cao để tính diện tích.
 videos:
   - BqbSUW8Yj8o | Tổng hợp công thức chu vi, diện tích các tứ giác và bài tập vận dụng.
+  - oLizLXVy63M | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-6-tap-mot.4699854777
 ---

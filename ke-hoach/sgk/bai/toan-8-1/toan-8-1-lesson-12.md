@@ -5,6 +5,7 @@ images:
   - Parallelogram and its diagonals.svg | Hai đường chéo AC và BD gặp nhau ở E. So sánh AE với EC và BE với ED.
 videos:
   - P2HFVfL-JXQ | Phân biệt các tính chất và dấu hiệu nhận biết hình bình hành.
+  - T4xgjV2io7g | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-8-tap-mot.4700097446
 ---

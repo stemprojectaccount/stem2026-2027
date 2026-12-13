@@ -5,6 +5,7 @@ timanh: Storming of the Bastille; Third Estate caricature 1789
 images:
 videos:
   - CaytMEeD8nM | Giảng nguyên nhân, diễn biến và ý nghĩa của cách mạng Pháp theo bài trong sách.
+  - 9MOHsrSXEjc | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Giải thích được vì sao cách mạng bùng nổ ở Pháp năm 1789.

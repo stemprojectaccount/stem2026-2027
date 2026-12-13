@@ -5,6 +5,7 @@ timanh: recycling bins sorting; plastic pollution river
 images:
 videos:
   - Tmx8-8Kw7EU | Nghe giảng lại toàn bài về bảo vệ môi trường và tài nguyên.
+  - 4PVQvEIyoVg | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Giải thích được vì sao phải bảo vệ môi trường và tài nguyên thiên nhiên.

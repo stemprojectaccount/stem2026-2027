@@ -5,6 +5,8 @@ nguon: gemini
 timanh: food and drink vocabulary; healthy eating plate
 images:
 videos:
+  - URALwXz7q8k | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - wekeCiNj27A | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nêu được tên một số món ăn, đồ uống và nguyên liệu quen thuộc bằng tiếng Anh.

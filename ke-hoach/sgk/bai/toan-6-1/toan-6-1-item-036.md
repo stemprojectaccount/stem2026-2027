@@ -5,6 +5,7 @@ images:
   - Scrapbooking - cardmaking.jpg | Ví dụ tấm thiệp thủ công trang trí bằng giấy màu.
 videos:
   - GLbsDOsx4U0 | Gợi ý thực hành làm thiệp và tính tỉ lệ diện tích cửa so với nền phòng học.
+  - uABO60PbiPY | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-6-tap-mot.4699854777
 ---

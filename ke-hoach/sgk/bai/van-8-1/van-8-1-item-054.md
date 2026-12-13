@@ -6,6 +6,7 @@ timanh: laughter happiness; people laughing together
 images:
 videos:
   - 21nSza2xXto | Bài giảng cùng bài trên YouTube.
+  - 51rGWrRA-wE | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nhận biết được ý nghĩa của tiếng cười trong đời sống và trong giao tiếp hằng ngày.

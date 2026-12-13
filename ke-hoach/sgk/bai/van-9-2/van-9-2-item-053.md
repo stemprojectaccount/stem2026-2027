@@ -5,6 +5,8 @@ nguon: gemini
 timanh: historic temple Vietnam; scenic landscape travel
 images:
 videos:
+  - wIm27CvUxMI | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - y79N2e9MLxE | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Biết cách viết bài thuyết minh về một danh lam thắng cảnh hoặc di tích lịch sử.

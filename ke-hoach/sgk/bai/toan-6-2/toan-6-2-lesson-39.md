@@ -5,6 +5,7 @@ images:
   - Grafico con pittogrammi.svg | Biểu đồ tranh dùng số lượng hình biểu tượng lặp lại để thể hiện các nhóm dữ liệu.
 videos:
   - vIp0oLDgoRY | Cách lập bảng thống kê và đọc biểu đồ tranh.
+  - j4UA244eN4Y | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-6-tap-hai.4699864675
 ---

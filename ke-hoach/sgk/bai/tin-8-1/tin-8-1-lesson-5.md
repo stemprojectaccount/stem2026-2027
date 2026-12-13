@@ -6,6 +6,7 @@ timanh: spreadsheet data; computer screen finance
 images:
 videos:
   - YJsXsjwXk-E | Bài giảng cùng bài trên YouTube.
+  - zuDFzgvpTVU | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Biết cách dùng phần mềm bảng tính để xử lý dữ liệu và giải quyết bài toán thực tế.

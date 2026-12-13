@@ -5,6 +5,7 @@ timanh: orange fruit; Tran dynasty dragon
 images:
 videos:
   - JYFUiOXtT_Y | Giảng từng phần đoạn trích và nhân vật Trần Quốc Toản.
+  - __DTF2MkoKY | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Kể lại được đoạn trích, nêu được tính cách Trần Quốc Toản qua lời nói và hành động.

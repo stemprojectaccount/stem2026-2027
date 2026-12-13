@@ -5,6 +5,7 @@ timanh: Terracotta Army; Great Wall of China
 images:
 videos:
   - q7EV7L7Knrk | Giảng việc nhà Tần thống nhất đất nước và các thành tựu thời cổ đại.
+  - YP9Lf8OD3QM | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Trình bày được nhà Tần thống nhất Trung Quốc và xã hội phong kiến hình thành thế nào.

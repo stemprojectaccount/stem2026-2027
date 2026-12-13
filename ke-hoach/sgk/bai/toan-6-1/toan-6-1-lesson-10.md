@@ -5,6 +5,7 @@ images:
   - Factor Tree 60.svg | Cây thừa số phân tích số 60 thành tích của các số nguyên tố.
 videos:
   - dsDM45N0UH0 | Hệ thống lý thuyết số nguyên tố, hợp số và phân tích thừa số.
+  - 8Wio7dYpeU4 | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-6-tap-mot.4699854777
 ---

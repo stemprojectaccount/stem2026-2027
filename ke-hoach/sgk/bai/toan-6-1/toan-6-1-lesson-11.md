@@ -5,6 +5,7 @@ images:
   - Greatest common divisor chart.svg | Bảng ƯCLN: chọn hai số ở đầu hàng và đầu cột, ô giao cho biết ước chung lớn nhất.
 videos:
   - mWtYss5u7_s | Ôn cách tìm ƯCLN bằng phân tích thừa số nguyên tố.
+  - Dqmdl1lprdo | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-6-tap-mot.4699854777
 ---

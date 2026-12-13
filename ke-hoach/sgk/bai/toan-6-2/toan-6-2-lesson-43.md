@@ -5,6 +5,7 @@ images:
   - Dice 1-6.svg | Sáu mặt của xúc xắc. Khi theo dõi sự kiện ra số chẵn, hãy đánh dấu các lần xuất hiện 2, 4 hoặc 6.
 videos:
   - Zs-BaHzZ63w | Cùng lập bảng đếm và tính xác suất thực nghiệm từ kết quả quan sát.
+  - EGo1lb23ugc | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-6-tap-hai.4699864675
 ---

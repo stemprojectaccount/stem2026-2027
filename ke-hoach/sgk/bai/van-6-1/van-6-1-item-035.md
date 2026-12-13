@@ -6,6 +6,7 @@ timanh: bird cherry tree; small bird singing
 images:
 videos:
   - 4KJruYnsmCc | Bài giảng cùng bài trên YouTube.
+  - _nY1HM7fUM8 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Đọc hiểu bài thơ "Con chào mào", nhận biết được tình cảm của tác giả với thiên nhiên.

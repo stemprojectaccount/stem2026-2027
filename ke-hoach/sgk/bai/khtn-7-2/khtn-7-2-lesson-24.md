@@ -5,6 +5,7 @@ images:
   - Elodea canadensis.jpeg | Cây rong Elodea có lá chìm trong nước, thuận lợi cho việc quan sát bọt khí thoát ra khi cây được chiếu sáng.
 videos:
   - G8cpQQYc5GY | So sánh bố trí và kết quả của hai thí nghiệm tìm sản phẩm quang hợp.
+  - uraTOBjQFBQ | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-khoa-hoc-tu-nhien-7.4700027658
 ---

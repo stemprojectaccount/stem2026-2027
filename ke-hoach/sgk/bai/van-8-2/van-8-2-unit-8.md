@@ -5,6 +5,7 @@ nguon: gemini
 timanh: Vietnamese writer portrait; open notebook and pen
 images:
 videos:
+  - g5rCXgCbGmQ | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Hiểu được vai trò của nhà văn và trang viết trong đời sống.

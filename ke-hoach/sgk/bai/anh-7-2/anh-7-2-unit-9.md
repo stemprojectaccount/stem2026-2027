@@ -5,6 +5,8 @@ nguon: gemini
 timanh: world festival; international celebration
 images:
 videos:
+  - Eli0NOT-IOM | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - qQK69j8hYsw | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nắm được các từ vựng và cấu trúc câu liên quan đến chủ đề lễ hội trên thế giới.

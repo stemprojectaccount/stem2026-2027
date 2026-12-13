@@ -5,6 +5,7 @@ timanh: spreadsheet table; LibreOffice Calc screenshot
 images:
 videos:
   - 44dciVzs7bY | Giảng đúng bài này theo sách Kết nối tri thức, có định dạng số và gộp ô.
+  - HWxQw7yGcwc | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Định dạng được số, phần trăm, ngày tháng cho dễ đọc.

@@ -5,6 +5,7 @@ timanh: Lung Cu flag tower; Cape Ca Mau
 images:
 videos:
   - Q3Dnb4DEdBc | Giảng vị trí, phạm vi lãnh thổ nước ta theo đúng bài trong sách.
+  - OnbokLcJE7I | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 ---
 ## Mục tiêu
 - Xác định được vị trí địa lí và phạm vi lãnh thổ của Việt Nam trên bản đồ.

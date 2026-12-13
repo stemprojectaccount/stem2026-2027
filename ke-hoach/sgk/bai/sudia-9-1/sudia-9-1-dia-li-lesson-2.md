@@ -4,6 +4,8 @@ title: Phân bố dân cư và các loại hình quần cư
 timanh: Red River Delta village; Ho Chi Minh City skyline
 images:
 videos:
+  - ea9fDG8tbag | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - oaKYNzPzxe0 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Trình bày được đặc điểm phân bố dân cư nước ta và giải thích nguyên nhân chính.

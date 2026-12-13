@@ -6,6 +6,7 @@ images:
   - Rectangular prism.svg | Ba mặt nhìn thấy được tô ba màu. Các nét đứt biểu diễn cạnh khuất.
 videos:
   - KjTq2mOwQNk | Nhận dạng các yếu tố của hình hộp và lựa chọn công thức diện tích, thể tích.
+  - _pK9Drb6XJA | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-7-tap-hai.4700015846
 ---

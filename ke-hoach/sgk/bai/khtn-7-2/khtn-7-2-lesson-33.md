@@ -5,6 +5,7 @@ images:
   - Mimosa pudica in September month.jpg | Cây trinh nữ có các lá nhỏ xếp thành từng cặp. Khi bị chạm nhẹ, các lá nhỏ có thể khép lại.
 videos:
   - 16k6LtpDtsw | Phân tích kích thích và phản ứng trong các ví dụ về cảm ứng và tập tính động vật.
+  - JKYVOsoCLF8 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-khoa-hoc-tu-nhien-7.4700027658
 ---

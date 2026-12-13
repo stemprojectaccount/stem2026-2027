@@ -4,6 +4,8 @@ title: Vương quốc Cam-pu-chia
 timanh: Bayon temple faces; Angkor Wat moat
 images:
 videos:
+  - dqZtinxx2XY | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - RTXCCTd0JTA | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Trình bày được quá trình hình thành và phát triển của Vương quốc Cam-pu-chia, nhất là thời Ăng-co.

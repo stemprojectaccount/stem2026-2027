@@ -5,6 +5,7 @@ timanh: Sherlock Holmes statue; 221B Baker Street
 images:
 videos:
   - 4bPe25u30Wo | Giảng truyện Ba chàng sinh viên và cách thám tử lần theo manh mối.
+  - OrmpoE5frTs | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Tóm tắt được vụ việc, các manh mối và lời giải của truyện.

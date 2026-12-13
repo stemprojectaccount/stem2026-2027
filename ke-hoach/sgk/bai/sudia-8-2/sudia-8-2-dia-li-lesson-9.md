@@ -6,6 +6,7 @@ timanh: soil layers Vietnam; terraced rice fields Vietnam
 images:
 videos:
   - GBMWLqyadPc | Bài giảng cùng bài trên YouTube.
+  - yfXZsmg6SsU | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 ---
 ## Mục tiêu
 - Trình bày được khái niệm thổ nhưỡng, các nhân tố hình thành đất và vai trò của đất với đời sống.

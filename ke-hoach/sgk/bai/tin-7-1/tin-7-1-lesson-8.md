@@ -5,6 +5,7 @@ timanh: spreadsheet sum function; LibreOffice Calc
 images:
 videos:
   - huXI3Xk0Wxs | Giảng đúng bài này theo sách Kết nối tri thức, có cách dùng từng hàm.
+  - Se2rOiXVfLU | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Viết đúng cú pháp của hàm trong bảng tính.

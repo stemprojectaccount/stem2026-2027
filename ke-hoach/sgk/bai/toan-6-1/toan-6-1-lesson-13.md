@@ -5,6 +5,7 @@ images:
   - NumberLineIntegers.svg | Trục số với số 0, các số nguyên âm bên trái và số nguyên dương bên phải.
 videos:
   - 5Ac5DPmQ7rA | Nhận biết số nguyên âm, số nguyên dương và cách so sánh trên trục số.
+  - S9KBelsHp9A | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-6-tap-mot.4699854777
 ---

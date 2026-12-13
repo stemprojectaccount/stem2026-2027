@@ -5,6 +5,7 @@ images:
   - NaF.gif | Sơ đồ sodium nhường một electron cho fluorine, tạo thành hai ion trái dấu.
 videos:
   - M5OQ7Wqia-c | Theo dõi electron lớp ngoài cùng để phân biệt sự tạo thành liên kết ion và liên kết cộng hoá trị.
+  - Y3fmBKmmSB4 | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-khoa-hoc-tu-nhien-7.4700027658
 ---

@@ -5,6 +5,7 @@ timanh: classroom discussion students; birds in trees
 images:
 videos:
   - Qdh1SDSJNR4 | Hướng dẫn cách chọn vấn đề và trao đổi trước lớp, có gợi ý cho người nghe.
+  - hEUT782wCx8 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Chuẩn bị và trình bày được ý kiến về một vấn đề em quan tâm trong khoảng 3–5 phút.

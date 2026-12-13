@@ -5,6 +5,7 @@ timanh: binary search algorithm; dictionary pages
 images:
 videos:
   - qPS1RRoBqDg | Giảng đúng bài này theo sách Kết nối tri thức, có mô phỏng cách chia đôi danh sách.
+  - DVV0VavdEAU | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Mô tả được các bước của thuật toán tìm kiếm nhị phân.

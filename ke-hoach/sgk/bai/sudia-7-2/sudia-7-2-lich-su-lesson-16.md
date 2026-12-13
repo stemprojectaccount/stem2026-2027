@@ -4,6 +4,8 @@ title: Khởi nghĩa Lam Sơn (1418 – 1427)
 timanh: Le Loi statue; Hoan Kiem lake Turtle Tower; Chi Lang Lang Son
 images:
 videos:
+  - IOo3-xho-1E | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - 7GW3_Ab5l0Q | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Kể được các sự kiện chính của khởi nghĩa Lam Sơn theo thứ tự thời gian.

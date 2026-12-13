@@ -4,6 +4,8 @@ title: Our greener world
 timanh: recycling bins; reusable shopping bag
 images:
 videos:
+  - VhnXQOY5vzo | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - -X1ia3b3Va4 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nói được các cách giảm rác, dùng lại và tái chế đồ vật quanh em.

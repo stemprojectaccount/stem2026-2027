@@ -5,6 +5,8 @@ nguon: gemini
 timanh: teenager choosing career; job interview teenagers
 images:
 videos:
+  - Z9kGADL7f5U | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - KvpGsic6Q8k | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nắm được các từ vựng và cấu trúc ngữ pháp liên quan đến chủ đề lựa chọn nghề nghiệp.

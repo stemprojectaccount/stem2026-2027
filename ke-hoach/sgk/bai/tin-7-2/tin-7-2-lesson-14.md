@@ -5,6 +5,7 @@ timanh: linear search algorithm; library card catalog
 images:
 videos:
   - hem9qnz8LBc | Giảng đúng bài này theo sách Kết nối tri thức, có mô phỏng từng bước tìm kiếm.
+  - knZ-vKWR8iQ | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Mô tả được các bước của thuật toán tìm kiếm tuần tự.

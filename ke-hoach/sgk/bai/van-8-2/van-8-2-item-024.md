@@ -5,6 +5,8 @@ nguon: gemini
 timanh: free verse poem; student writing paragraph
 images:
 videos:
+  - tgMr99w7kTw | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - CJL1CHYHAT8 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Hiểu đặc điểm của thơ tự do và yêu cầu của đoạn văn nêu cảm nghĩ.

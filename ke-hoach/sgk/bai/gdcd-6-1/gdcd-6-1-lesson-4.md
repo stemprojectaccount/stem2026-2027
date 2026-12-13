@@ -5,6 +5,7 @@ timanh: Pinocchio illustration; fake news newspaper
 images:
 videos:
   - hWt5BoloSQA | Giảng lại cả bài, hợp để nghe trước khi em xử lí các tình huống.
+  - QtQSZ9E6t4I | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nêu được thế nào là tôn trọng sự thật, biểu hiện và vì sao phải tôn trọng sự thật.

@@ -5,6 +5,7 @@ images:
   - Rectangular prism.svg | Hình hộp chữ nhật minh họa quan hệ thể tích bằng diện tích đáy nhân chiều cao; cần thêm số đo cụ thể để minh họa phép chia đa thức.
 videos:
   - fIRJTTGyCfQ | Kiểm tra số mũ từng biến trước khi chia các hạng tử cho một đơn thức.
+  - beUJH45Kopk | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-8-tap-mot.4700097446
 ---

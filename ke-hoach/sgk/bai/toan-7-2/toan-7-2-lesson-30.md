@@ -5,6 +5,7 @@ images:
   - Dice 1-6.svg | Nếu xúc xắc cân đối và đồng chất thì mỗi mặt có cùng khả năng xuất hiện khi gieo ngẫu nhiên.
 videos:
   - 2Ao7dA5BIzk | Tìm xác suất trong những thí nghiệm có các kết quả đồng khả năng.
+  - UJVoGsyR-KM | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-7-tap-hai.4700015846
 ---

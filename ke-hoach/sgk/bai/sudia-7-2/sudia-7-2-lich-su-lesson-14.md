@@ -4,6 +4,8 @@ title: Ba lần kháng chiến chống quân xâm lược Mông – Nguyên
 timanh: Bach Dang river stakes; Tran Hung Dao statue
 images:
 videos:
+  - 9Qa4gpEkC1o | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - 9Qz4xUrwZKk | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Tóm tắt được ba lần kháng chiến chống quân Mông – Nguyên theo thời gian.

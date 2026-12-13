@@ -6,6 +6,7 @@ images:
   - Net of triangular prism.svg | Hai tam giác màu xanh là hai đáy, ba hình chữ nhật màu vàng gấp thành các mặt bên.
 videos:
   - 50nxyVnHe3Y | Nhận dạng các mặt của lăng trụ đứng và tính diện tích xung quanh, thể tích.
+  - bzBnAvUmKN8 | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-7-tap-hai.4700015846
 ---

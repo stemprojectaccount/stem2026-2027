@@ -6,6 +6,7 @@ timanh: bảo tồn di sản văn hóa; di tích lịch sử Việt Nam
 images:
 videos:
   - jj9eL1pxsYg | Bài giảng cùng bài trên YouTube.
+  - iVMwLRuoG6k | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Hiểu được thế nào là di sản văn hoá và vì sao phải bảo tồn di sản văn hoá.

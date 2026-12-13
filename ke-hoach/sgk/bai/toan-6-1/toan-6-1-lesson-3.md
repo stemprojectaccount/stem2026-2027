@@ -5,6 +5,7 @@ images:
   - Zahlenstrahl natürliche Zahlen 1-7.svg | Một phần tia số từ 0 đến 7 thể hiện thứ tự của các số tự nhiên.
 videos:
   - 2Bd1lFgyddQ | Luyện so sánh, tia số và số liền trước, liền sau.
+  - SoG-nO2s1wU | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-6-tap-mot.4699854777
 ---

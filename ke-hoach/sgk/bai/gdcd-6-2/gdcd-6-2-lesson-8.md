@@ -5,6 +5,7 @@ timanh: piggy bank coins; dripping water tap
 images:
 videos:
   - 65xZC8np6G4 | Giảng lại cả bài, hợp để nghe trước khi em lập kế hoạch chi tiêu.
+  - CEf40WTZgUM | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nêu được thế nào là tiết kiệm, biểu hiện và ý nghĩa của tiết kiệm.

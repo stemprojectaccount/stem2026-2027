@@ -6,6 +6,7 @@ timanh: Africa physical map; Sahara desert
 images:
 videos:
   - cfP0VrvJVEU | Bài giảng cùng bài trên YouTube.
+  - hAw0UGrJ0Qc | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nêu được vị trí địa lí, giới hạn và đặc điểm tự nhiên chính của châu Phi.

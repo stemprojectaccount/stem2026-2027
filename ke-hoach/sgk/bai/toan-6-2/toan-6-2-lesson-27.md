@@ -5,6 +5,7 @@ images:
   - Fracción 3 de 4 modelo 001.svg | Hình chữ nhật được chia thành bốn phần bằng nhau, ba phần được tô màu xanh, tương ứng với 3/4.
 videos:
   - MrRmD_iAf9M | Phân biệt tìm giá trị phân số của một số và tìm số khi biết giá trị phân số.
+  - pzlq9-Eu1V0 | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-6-tap-hai.4699864675
 ---

@@ -4,6 +4,7 @@ title: Luỹ thừa với số mũ tự nhiên của một số hữu tỉ
 images:
 videos:
   - S1VYDj5F3OE | Phân biệt các quy tắc tính tích, thương và lũy thừa của một lũy thừa.
+  - p-6Kt-DipzQ | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-7-tap-mot.4714106181
 ---

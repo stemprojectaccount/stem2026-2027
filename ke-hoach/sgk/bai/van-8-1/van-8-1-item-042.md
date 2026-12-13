@@ -5,6 +5,7 @@ nguon: gemini
 timanh: ancient capital vietnam; imperial citadel hanoi
 images:
 videos:
+  - JT5qfGx_INc | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Hiểu được lòng yêu nước và tầm nhìn sáng suốt của vua Lý Công Uẩn khi quyết định dời đô.

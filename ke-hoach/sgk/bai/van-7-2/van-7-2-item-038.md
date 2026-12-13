@@ -5,6 +5,8 @@ nguon: gemini
 timanh: ethnic minority family; father and son walking
 images:
 videos:
+  - dznAly9L_-g | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - NtitHVyzfAg | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Hiểu được tình cảm cha con sâu sắc và niềm tự hào về truyền thống quê hương qua bài thơ Nói với con.

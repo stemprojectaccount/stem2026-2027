@@ -5,6 +5,7 @@ images:
   - Example of a set.svg | Các hình đa giác được gom trong một tập hợp; mỗi hình là một phần tử.
 videos:
   - QFU-Lw451Fw | Giải thích phần tử và hai cách mô tả tập hợp.
+  - gUtIhlCluwI | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-6-tap-mot.4699854777
 ---

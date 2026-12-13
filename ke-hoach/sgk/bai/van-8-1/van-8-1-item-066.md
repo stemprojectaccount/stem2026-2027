@@ -5,6 +5,8 @@ nguon: gemini
 timanh: bad habit modern society; writing argumentative essay social issue
 images:
 videos:
+  - Cy3bU4DJJLY | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - r7koGiGzM-0 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nhận biết yêu cầu và bố cục của bài văn nghị luận về một thói xấu trong đời sống hiện đại.

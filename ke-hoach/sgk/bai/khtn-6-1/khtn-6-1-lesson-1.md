@@ -5,6 +5,7 @@ images:
   - Monocot vs dicot crop Pengo.jpg | Hai cây mầm có hình dạng khác nhau. Hãy so sánh phần lá vừa nhô lên khỏi đất.
 videos:
   - yCxV-KQNtXE | Phân biệt các lĩnh vực khoa học qua đối tượng nghiên cứu.
+  - ELYsEknaiPI | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-khoa-hoc-tu-nhien-6.4699875855
 ---

@@ -6,6 +6,7 @@ timanh: teen stress illustration; calm breathing student
 images:
 videos:
   - wi_49t1v08s | Bài giảng cùng bài trên YouTube.
+  - Ga5KQ_TN0b8 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nhận biết được các biểu hiện của tâm lí căng thẳng và một số nguyên nhân thường gặp ở lứa tuổi học sinh.

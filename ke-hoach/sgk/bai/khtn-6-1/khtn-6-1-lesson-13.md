@@ -5,6 +5,7 @@ images:
   - ElTorcal0408.jpg | Các lớp đá vôi lộ trên bề mặt. Đá vôi là một nguyên liệu để sản xuất xi măng.
 videos:
   - If10ZgOBa1g | Xem cách nhận ra nguyên liệu đầu vào của một số quá trình sản xuất.
+  - _EsFZ3PQIr4 | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-khoa-hoc-tu-nhien-6.4699875855
 ---

@@ -4,6 +4,8 @@ title: Kể lại một truyện ngụ ngôn
 timanh: storytelling to children; fox and grapes
 images:
 videos:
+  - 7w3k363JxhI | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - zV89-kktCwE | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Kể lại được một truyện ngụ ngôn bằng lời của mình, đủ sự việc chính.

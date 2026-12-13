@@ -6,6 +6,7 @@ timanh: planet Earth; green forest
 images:
 videos:
   - 701OdnwBqsc | Bài giảng cùng bài trên YouTube.
+  - 5fNKQIQH7Co | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nêu được nguồn gốc và biểu hiện của sự sống trên Trái Đất.

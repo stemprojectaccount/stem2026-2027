@@ -5,6 +5,7 @@ images:
   - Colour 18-col PT with labels.svg | Bảng tuần hoàn các nguyên tố hoá học. Hãy dò một hàng ngang và một cột dọc để phân biệt chu kì với nhóm.
 videos:
   - gmHk98Kv0uc | Tập đọc thông tin trong ô nguyên tố và xác định vị trí trên bảng tuần hoàn.
+  - wrch-XbZ5HM | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-khoa-hoc-tu-nhien-7.4700027658
 ---

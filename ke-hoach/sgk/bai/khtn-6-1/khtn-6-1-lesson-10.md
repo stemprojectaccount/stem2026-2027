@@ -5,6 +5,7 @@ images:
   - Melting icecubes.gif | Viên nước đá tan dần trong cốc. Phần rắn và phần lỏng cùng tồn tại khi đá đang tan.
 videos:
   - oy2QIwOaI2M | Theo dõi sự chuyển thể của nước và phân biệt bay hơi với sôi.
+  - Hhk_zK_ILaM | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-khoa-hoc-tu-nhien-6.4699875855
 ---

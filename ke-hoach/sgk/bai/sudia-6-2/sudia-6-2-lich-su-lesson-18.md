@@ -5,6 +5,7 @@ timanh: Bach Dang river stakes; Ngo Quyen
 images:
 videos:
   - ujtmQgpbz44 | Giảng công lao họ Khúc, họ Dương và diễn biến trận Bạch Đằng năm 938.
+  - 5xUOj80URW0 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Trình bày được công lao của họ Khúc, họ Dương trong việc dựng nền tự chủ.

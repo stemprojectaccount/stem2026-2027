@@ -5,6 +5,7 @@ images:
   - Internet map 1024 - transparent, inverted.png | Hình vẽ một phần Internet. Mỗi đường là một kết nối giữa các điểm trên mạng. Các nhánh đan vào nhau, không có một trung tâm duy nhất.
 videos:
   - cT0aw-r3bBQ | Giảng khái niệm, đặc điểm, lợi ích của Internet và chữa bài tập.
+  - UHGNP0Zn_4s | Bài giảng trên kênh TTK23 channel.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-tin-hoc-6.4699918592
 ---

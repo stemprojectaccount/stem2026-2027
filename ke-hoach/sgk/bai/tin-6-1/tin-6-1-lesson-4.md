@@ -5,6 +5,7 @@ images:
   - Home LAN local area network example diagram.png | Mạng trong một gia đình. Nét đỏ là nối bằng dây, nét xanh đứt là nối không dây (Wi-Fi). Tất cả đi qua bộ định tuyến (Router) ở giữa.
 videos:
   - V8djmvC3nwA | Giảng mạng máy tính, lợi ích và các thành phần.
+  - tiPtQF9O5P4 | Bài giảng trên kênh TTK23 channel.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-tin-hoc-6.4699918592
 ---

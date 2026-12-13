@@ -5,6 +5,8 @@ nguon: gemini
 timanh: crying woman; traditional Vietnamese poem
 images:
 videos:
+  - Wc6AsGzqMBM | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - Y_RNTDhoZW0 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Hiểu được tâm trạng buồn tủi, phẫn uất và ý thức vươn lên khẳng định sự sống, khát vọng hạnh phúc của nữ sĩ Hồ Xuân Hương trong bài thơ Tự tình.

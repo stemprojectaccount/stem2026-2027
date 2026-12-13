@@ -5,6 +5,8 @@ nguon: gemini
 timanh: seagull chick learning to fly; cat and seagull friendship
 images:
 videos:
+  - jTMwlxap2aw | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - KXmy0G7x39M | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Hiểu nội dung đoạn trích: Lắc-ki may mắn vì được yêu thương, chăm sóc và dạy dỗ.

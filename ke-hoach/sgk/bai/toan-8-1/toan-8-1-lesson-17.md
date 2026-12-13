@@ -5,6 +5,7 @@ images:
   - Angle bisector theorem. Proof.svg | Trong tam giác ABC, AD chia đôi góc A. Đường qua B song song với AD gặp phần kéo dài của CA tại E.
 videos:
   - RomXaRX1QY8 | Lập tỉ số đúng thứ tự khi đường phân giác chia cạnh đối diện thành hai đoạn.
+  - VaX_OugdO6g | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-8-tap-mot.4700097446
 ---

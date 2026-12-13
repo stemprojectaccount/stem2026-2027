@@ -4,6 +4,8 @@ title: Phong trào chống Pháp trong những năm 1885 – 1896
 timanh: Emperor Ham Nghi; Hoang Hoa Tham
 images:
 videos:
+  - uWz0uQlHsJU | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - EUL1w8X564k | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Trình bày được nét chính của phong trào Cần vương và các cuộc khởi nghĩa tiêu biểu.

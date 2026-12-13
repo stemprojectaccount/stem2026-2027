@@ -5,6 +5,7 @@ images:
   - Keswick forecast.jpg | Bảng dự báo thời tiết năm ngày. Các hình mây, mưa, mặt trời là dữ liệu. Nhìn vào và hiểu "thứ Năm, thứ Sáu trời nắng" thì em đã có thông tin.
 videos:
   - C7bxk-SE7Ss | Giảng đủ thông tin, dữ liệu, vật mang tin và chữa bài luyện tập.
+  - DdtWbg9uLzA | Bài giảng trên kênh TTK23 channel.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-tin-hoc-6.4699918592
 ---

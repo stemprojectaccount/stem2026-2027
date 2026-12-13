@@ -5,6 +5,8 @@ nguon: gemini
 timanh: reading a book; teenager studying
 images:
 videos:
+  - pflHpUhBdpE | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - vVNcMlzo47w | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Hiểu được ý nghĩa của việc đọc sách và cách khám phá những cuốn sách mới trong đời sống hàng ngày.

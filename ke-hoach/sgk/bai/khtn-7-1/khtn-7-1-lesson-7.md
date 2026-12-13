@@ -5,6 +5,7 @@ images:
   - Carbon-dioxide-2D-dimensions.svg | Mô hình carbon dioxide với hai liên kết đôi. Đếm bốn gạch liên kết quanh C và hai gạch quanh mỗi O.
 videos:
   - Vjk0sOlNt-I | Luyện vận dụng quy tắc hoá trị để viết và kiểm tra công thức hoá học.
+  - hDLkvWBBdqQ | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-khoa-hoc-tu-nhien-7.4700027658
 ---

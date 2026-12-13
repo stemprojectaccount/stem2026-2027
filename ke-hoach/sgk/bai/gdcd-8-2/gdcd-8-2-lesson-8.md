@@ -4,6 +4,7 @@ title: Lập kế hoạch chi tiêu
 timanh: Vietnamese banknotes; piggy bank coins
 images:
 videos:
+  - i0293yv_h0A | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Giải thích được vì sao cần lập kế hoạch chi tiêu.

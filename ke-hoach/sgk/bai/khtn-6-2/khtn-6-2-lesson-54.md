@@ -5,6 +5,7 @@ images:
   - Solar System True Color EN.png | Tám hành tinh của hệ Mặt Trời. So sánh kích thước các hành tinh, không dùng khoảng cách giữa hình vẽ để đo quỹ đạo.
 videos:
   - 1XsmSGbTUXY | Nhận diện tám hành tinh theo thứ tự từ gần đến xa Mặt Trời.
+  - 2CBvrH_Jd4A | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-khoa-hoc-tu-nhien-6.4699875855
 ---

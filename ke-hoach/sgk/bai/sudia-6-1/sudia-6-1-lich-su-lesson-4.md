@@ -5,6 +5,7 @@ timanh: human evolution skulls; Homo erectus Java skull
 images:
 videos:
   - TIdOfgzYATs | Giảng quá trình từ Vượn người đến Người tinh khôn bằng sơ đồ và bản đồ.
+  - 1TeOIfxSE6o | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Kể được ba chặng tiến hoá từ Vượn người đến Người tinh khôn.

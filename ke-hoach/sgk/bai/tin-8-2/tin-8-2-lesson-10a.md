@@ -5,6 +5,7 @@ timanh: color wheel; projector presentation classroom
 images:
 videos:
   - fsWkyMreu-o | Bài giảng chỉ cách chọn màu, cỡ chữ và thêm số trang, chân trang cho trang chiếu.
+  - 1rNcnHC7qHM | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Chọn được màu, cỡ chữ, hình ảnh và hiệu ứng hợp lí cho trang chiếu.

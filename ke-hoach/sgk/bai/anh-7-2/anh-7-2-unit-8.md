@@ -5,6 +5,8 @@ nguon: gemini
 timanh: film genres; movie poster
 images:
 videos:
+  - 3ATjpYZWTOI | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - X91BAGvIlio | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nêu được tên một số thể loại phim và tính từ mô tả phim.

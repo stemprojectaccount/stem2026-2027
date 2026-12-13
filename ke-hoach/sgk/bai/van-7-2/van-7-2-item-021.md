@@ -5,6 +5,8 @@ nguon: gemini
 timanh: science fiction book; spaceship interior
 images:
 videos:
+  - n223c1mUSKs | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - 2pgYAgZKZNQ | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Hiểu nội dung và nghệ thuật của đoạn trích Đường vào trung tâm vũ trụ.

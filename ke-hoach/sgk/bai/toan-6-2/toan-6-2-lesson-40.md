@@ -5,6 +5,7 @@ images:
   - Simple bar chart.svg | Biểu đồ cột dùng độ cao các cột để biểu diễn giá trị từng nhóm.
 videos:
   - Gy1coyDF40E | Học cách vẽ, đọc và phân tích biểu đồ cột.
+  - -1uLcrH5tKo | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-6-tap-hai.4699864675
 ---

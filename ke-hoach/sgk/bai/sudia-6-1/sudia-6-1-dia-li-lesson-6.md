@@ -6,6 +6,7 @@ timanh: solar system earth; planets in space
 images:
 videos:
   - Pmb8Qc85tLY | Bài giảng cùng bài trên YouTube.
+  - AuGE-dsxC94 | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 ---
 ## Mục tiêu
 - Nêu được hình dạng và kích thước của Trái Đất.

@@ -5,6 +5,7 @@ timanh: Songkran water festival; kimono traditional dress
 images:
 videos:
   - l7CG0M-A4dw | Nghe giảng lại toàn bài về tôn trọng sự đa dạng của các dân tộc.
+  - AO5mXk4ODfA | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nêu được biểu hiện đa dạng của các dân tộc và nền văn hoá trên thế giới.

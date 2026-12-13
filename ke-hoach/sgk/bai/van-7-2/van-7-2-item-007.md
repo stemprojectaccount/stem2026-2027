@@ -4,6 +4,8 @@ title: Một số câu tục ngữ Việt Nam
 timanh: rice paddy Vietnam; dragonfly on leaf
 images:
 videos:
+  - 78H9iXh8qgE | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - RVnf03A8SOA | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Giải thích được nghĩa của một số câu tục ngữ về thiên nhiên, lao động, con người.

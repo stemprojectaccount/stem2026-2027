@@ -5,6 +5,8 @@ nguon: gemini
 timanh: students discussing study; school book reading
 images:
 videos:
+  - AoxDMCW0Vo4 | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - 35hJgKIGhaI | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Biết cách thảo luận về một vấn đề đời sống phù hợp lứa tuổi.

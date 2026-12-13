@@ -5,6 +5,7 @@ images:
   - Diverse·Maßstäbe,15.365.jpg | Các thước có thang chia khác nhau. Hãy tìm vạch 0 trước khi đo.
 videos:
   - yexxveXTkwo | Xem cách đặt thước và nhìn vuông góc khi đọc độ dài.
+  - iBvwPLEZPBU | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-khoa-hoc-tu-nhien-6.4699875855
 ---

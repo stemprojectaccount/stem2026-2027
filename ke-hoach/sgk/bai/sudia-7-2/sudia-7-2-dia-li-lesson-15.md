@@ -5,6 +5,7 @@ nguon: gemini
 timanh: North America population map; sustainable farming in America
 images:
 videos:
+  - eh3NRIMOkPk | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Trình bày được đặc điểm dân cư và xã hội Bắc Mỹ.

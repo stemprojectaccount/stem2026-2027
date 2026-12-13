@@ -4,6 +4,8 @@ title: Ấn Độ và Đông Nam Á từ nửa sau thế kỉ XIX đến đầu 
 timanh: Indian Rebellion 1857; King Chulalongkorn
 images:
 videos:
+  - csWteLXshm0 | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - C0fWKZeFWwg | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Trình bày được tình hình Ấn Độ dưới ách cai trị của Anh và các cuộc đấu tranh tiêu biểu.

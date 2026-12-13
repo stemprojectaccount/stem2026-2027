@@ -5,6 +5,8 @@ nguon: gemini
 timanh: white sails on sea; father and son walking
 images:
 videos:
+  - _9X3LzoPV48 | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - ufnqDQcgAj8 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Hiểu được vẻ đẹp của tình cha con và những ước mơ tuổi thơ trong bài thơ Những cánh buồm.

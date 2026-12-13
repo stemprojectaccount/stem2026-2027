@@ -5,6 +5,7 @@ images:
   - Mag glass request.jpg | So sánh phần thân bút nhìn qua kính với phần nằm ngoài vành kính.
 videos:
   - _PR2ovCjWYc | Xem cách thay đổi khoảng cách giữa kính và mẫu để tìm ảnh rõ.
+  - G9zqON_7TH8 | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-khoa-hoc-tu-nhien-6.4699875855
 ---

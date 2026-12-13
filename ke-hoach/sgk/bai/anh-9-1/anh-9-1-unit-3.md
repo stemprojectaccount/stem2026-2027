@@ -4,6 +4,8 @@ title: Healthy living for teens
 timanh: balanced diet food plate; teenagers jogging park
 images:
 videos:
+  - yIKbD6XbrZE | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - tyMF1LTBwjU | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Dùng được từ vựng về sức khoẻ thể chất, sức khoẻ tinh thần và quản lí thời gian.

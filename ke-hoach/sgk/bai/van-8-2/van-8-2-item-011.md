@@ -5,6 +5,7 @@ timanh: children reading books; library bookshelf
 images:
 videos:
   - czJdve5odHg | Xem cách sắp xếp ý và trình bày một bài giới thiệu sách ngắn.
+  - C4OYPSVCr2Y | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Chuẩn bị và trình bày được bài giới thiệu một cuốn truyện trong khoảng ba đến năm phút.

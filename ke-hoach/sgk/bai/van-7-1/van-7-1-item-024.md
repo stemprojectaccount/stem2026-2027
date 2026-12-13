@@ -5,6 +5,7 @@ nguon: gemini
 timanh: vietnamese student writing essay; four line poem five line poem
 images:
 videos:
+  - vcxrh8D6Cug | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nhận biết được đặc điểm của bài thơ bốn chữ, năm chữ và cách viết đoạn văn nêu cảm xúc.

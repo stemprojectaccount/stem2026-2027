@@ -5,6 +5,7 @@ images:
   - Photosynthesis en.svg | Cây nhận ánh sáng, lấy nước và carbon dioxide để tạo chất hữu cơ và giải phóng oxygen.
 videos:
   - Hv6pOcDYIDw | Đối chiếu các mũi tên trên sơ đồ quang hợp với cấu tạo của lá cây.
+  - tBGhHeCe0Yc | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-khoa-hoc-tu-nhien-7.4700027658
 ---

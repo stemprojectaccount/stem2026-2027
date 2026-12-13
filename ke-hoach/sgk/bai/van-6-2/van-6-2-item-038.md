@@ -5,6 +5,7 @@ nguon: gemini
 timanh: student writing; classroom discussion
 images:
 videos:
+  - UiK9UYMEQm8 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nắm vững các bước viết bài văn trình bày ý kiến về một hiện tượng hoặc vấn đề đời sống mà em quan tâm.

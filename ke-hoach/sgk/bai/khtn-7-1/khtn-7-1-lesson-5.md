@@ -5,6 +5,7 @@ images:
   - H2O 2D labelled.svg | Mô hình một phân tử nước gồm hai nguyên tử hydrogen liên kết với một nguyên tử oxygen.
 videos:
   - IOQgMoGtWPI | Quan sát mô hình hạt và tập phân biệt đơn chất với hợp chất.
+  - TEVi1C_y_qo | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-khoa-hoc-tu-nhien-7.4700027658
 ---

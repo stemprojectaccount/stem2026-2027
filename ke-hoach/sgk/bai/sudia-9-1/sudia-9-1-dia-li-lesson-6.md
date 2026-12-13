@@ -5,6 +5,8 @@ nguon: gemini
 timanh: Vietnam forestry; Vietnam aquaculture
 images:
 videos:
+  - bildcHY1Xb4 | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - szA63g4oL8Y | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Trình bày vai trò của lâm nghiệp và thuỷ sản.

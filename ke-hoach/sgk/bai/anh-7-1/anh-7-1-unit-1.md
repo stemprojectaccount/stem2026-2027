@@ -4,6 +4,8 @@ title: Hobbies
 timanh: dollhouse; horse riding
 images:
 videos:
+  - yEcCKuEd9pM | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - TGt8KkUW7BI | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Giới thiệu được sở thích của mình: làm gì, bao lâu một lần, vì sao thích.

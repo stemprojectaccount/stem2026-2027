@@ -5,6 +5,7 @@ timanh: Oc Eo culture; Southeast Asia map
 images:
 videos:
   - UPp2xerc5-8 | Giảng vị trí của Đông Nam Á và các quốc gia sơ kì đầu tiên.
+  - ALkM-iY-r-g | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Giải thích được vì sao vị trí của Đông Nam Á thuận lợi cho buôn bán.

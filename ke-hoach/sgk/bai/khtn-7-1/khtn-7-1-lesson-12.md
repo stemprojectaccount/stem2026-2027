@@ -5,6 +5,7 @@ images:
   - Thoth08BigasDrumEvansChalmette.jpg | Khi được gõ, mặt trống dao động và làm lớp không khí sát nó dao động theo.
 videos:
   - sFh328nbB-Y | Tìm hiểu cách dao động của nguồn âm lan truyền trong môi trường.
+  - IQTZR1nvJCc | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-khoa-hoc-tu-nhien-7.4700027658
 ---

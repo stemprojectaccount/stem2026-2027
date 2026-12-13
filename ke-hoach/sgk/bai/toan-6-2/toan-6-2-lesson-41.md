@@ -5,6 +5,7 @@ images:
   - Charts SVG Example 6 - Grouped Bar Chart.svg | Các cột được đặt cạnh nhau theo nhóm và phân biệt bằng màu, giúp đối chiếu các dãy số liệu.
 videos:
   - VzwoZf9KzuM | Vẽ biểu đồ cột kép và đọc số liệu của hai nhóm.
+  - QqxJNhs1Ic0 | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-6-tap-hai.4699864675
 ---

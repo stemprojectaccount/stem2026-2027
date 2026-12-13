@@ -5,6 +5,7 @@ images:
   - The shadow of a musician playing transverse flute.jpg | Bóng người thổi sáo trên tường cho thấy nơi cơ thể và cây sáo chắn ánh sáng trực tiếp.
 videos:
   - 4RYeH4CFTBo | Quan sát sự hình thành vùng tối và vùng tối không hoàn toàn sau vật cản.
+  - 9EBw31-U5ok | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-khoa-hoc-tu-nhien-7.4700027658
 ---

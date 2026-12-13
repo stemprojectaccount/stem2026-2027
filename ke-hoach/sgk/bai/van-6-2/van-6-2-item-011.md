@@ -4,6 +4,7 @@ title: Kể lại một truyền thuyết
 timanh: storytelling children classroom; Hung Kings festival
 images:
 videos:
+  - zwqAuX2hcqQ | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Chuẩn bị và kể lại được một truyền thuyết bằng lời của mình trong khoảng 3 đến 5 phút.

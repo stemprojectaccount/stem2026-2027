@@ -5,6 +5,7 @@ timanh: bubble sort; selection sort
 images:
 videos:
   - SjpJtRKeQyo | Giảng đúng bài này theo sách Kết nối tri thức, có mô phỏng các vòng sắp xếp.
+  - fMgldMkDFDo | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Mô phỏng được sắp xếp nổi bọt và sắp xếp chọn trên một dãy số ngắn.

@@ -6,6 +6,7 @@ timanh: tectonic plates movement; mountain building process
 images:
 videos:
   - 7FKdo6uUHBs | Bài giảng cùng bài trên YouTube.
+  - S0ZMM8YmChA | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Phân biệt được quá trình nội sinh và quá trình ngoại sinh trên bề mặt Trái Đất.

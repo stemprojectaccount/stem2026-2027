@@ -5,6 +5,7 @@ timanh: Dong Son drum; Co Loa citadel
 images:
 videos:
   - 4B1tip9NOds | Giảng tổ chức nhà nước và đời sống của người Việt cổ, có sơ đồ bộ máy.
+  - ksnsGMiIu6g | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Trình bày được sự ra đời và tổ chức nhà nước Văn Lang, Âu Lạc.

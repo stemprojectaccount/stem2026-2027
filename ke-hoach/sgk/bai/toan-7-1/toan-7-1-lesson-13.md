@@ -5,6 +5,7 @@ images:
   - Congruence triangle.svg | Trên lưới ô vuông có ba tam giác ABC, DEF, GHI. Hãy dùng lưới để so sánh độ dài các cạnh và xác định các cặp tam giác bằng nhau theo trường hợp cạnh – cạnh – cạnh; chú ý tam giác GHI bị lật nên cần dò lại các cạnh tương ứng.
 videos:
   - tdCU5ZJidVg | Tìm các đỉnh tương ứng và lập luận theo trường hợp cạnh – cạnh – cạnh.
+  - TsQn6B8IHTs | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-7-tap-mot.4714106181
 ---

@@ -6,6 +6,7 @@ timanh: spreadsheet sort filter; data table sorting
 images:
 videos:
   - yb-EAWEzoCc | Bài giảng cùng bài trên YouTube.
+  - iChpdsJcT0Y | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Hiểu được thế nào là sắp xếp và lọc dữ liệu trong bảng tính.

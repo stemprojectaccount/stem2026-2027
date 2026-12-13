@@ -5,6 +5,8 @@ nguon: gemini
 timanh: future transport; futuristic vehicles
 images:
 videos:
+  - BtLSJOyLqlQ | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - BDahtRA2DJg | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nắm được từ vựng về phương tiện giao thông trong tương lai.

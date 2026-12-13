@@ -4,6 +4,7 @@ title: Phép nhân đa thức một biến
 images:
 videos:
   - qdqO0PBMzGY | Luyện nhân từng hạng tử rồi thu gọn các tích cùng bậc.
+  - _MQEuP7O6MI | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-7-tap-hai.4700015846
 ---

@@ -5,6 +5,7 @@ images:
   - Parallelogram ABCD and diagonal BD.svg | Đường chéo BD chia tứ giác thành hai tam giác ABD và BCD. Cách chia này cũng áp dụng cho tứ giác lồi bất kì.
 videos:
   - ouGQUeExsb0 | Nhận biết các yếu tố của tứ giác và giải thích tổng bốn góc trong.
+  - HVhFi6OO98A | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-8-tap-mot.4700097446
 ---

@@ -5,6 +5,8 @@ nguon: gemini
 timanh: writing essay student desk; analysis literature book
 images:
 videos:
+  - 2FqgP4q3S00 | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - dxrkLiesQnU | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Biết cách viết bài văn nghị luận phân tích một tác phẩm truyện theo yêu cầu của chương trình.

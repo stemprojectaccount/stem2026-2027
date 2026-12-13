@@ -5,6 +5,7 @@ nguon: gemini
 timanh: reading journey books; reading community
 images:
 videos:
+  - SjNUpZ5fO30 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nhận biết và hiểu được ý nghĩa của việc đọc sách như một hành trình khám phá, học hỏi.

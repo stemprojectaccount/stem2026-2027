@@ -4,6 +4,8 @@ title: Kể một câu chuyện tưởng tượng
 timanh: storytelling campfire; microphone stage
 images:
 videos:
+  - EkYHKgbxubA | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - S5QQ6nyuOm8 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Chuẩn bị và kể được một câu chuyện tưởng tượng trước lớp.

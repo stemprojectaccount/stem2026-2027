@@ -5,6 +5,7 @@ images:
   - Dhaniyangal.jpg | Các loại hạt sau thu hoạch cần được làm khô thích hợp để hạn chế tiêu hao chất dự trữ do hô hấp.
 videos:
   - 2uSgNvL85y4 | Ôn các yếu tố làm thay đổi cường độ hô hấp và liên hệ với bảo quản nông sản.
+  - Gh2mV__qVO0 | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-khoa-hoc-tu-nhien-7.4700027658
 ---

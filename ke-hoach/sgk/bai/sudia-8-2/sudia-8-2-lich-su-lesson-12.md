@@ -4,6 +4,7 @@ title: Chiến tranh thế giới thứ nhất (1914 – 1918) và Cách mạng 
 timanh: World War I trench; Winter Palace Petrograd
 images:
 videos:
+  - EFemcNKz2TM | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Trình bày được nguyên nhân, diễn biến chính và hậu quả của Chiến tranh thế giới thứ nhất.

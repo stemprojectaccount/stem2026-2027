@@ -5,6 +5,7 @@ timanh: child vaccination; children playing football
 images:
 videos:
   - Xn-TSjEUEng | Giảng lại cả bài, hợp để nghe trước khi em xếp các quyền vào từng nhóm.
+  - 73dKEr_fH5k | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Kể được bốn nhóm quyền cơ bản của trẻ em và nêu ví dụ cho từng nhóm.

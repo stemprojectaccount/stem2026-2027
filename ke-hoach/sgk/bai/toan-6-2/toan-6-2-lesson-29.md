@@ -4,6 +4,7 @@ title: Tính toán với số thập phân
 images:
 videos:
   - KfdwK2qJXwo | Hướng dẫn bốn phép tính số thập phân, kể cả với số âm.
+  - 2dvPCSmqJls | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-6-tap-hai.4699864675
 ---

@@ -5,6 +5,7 @@ images:
   - Scientists are working in the lab.9.jpg | Kính hiển vi quang học trên bàn thí nghiệm. Hãy tìm thị kính ở phía trên và bàn kính ở phía dưới vật kính.
 videos:
   - 53ssywb6_Tw | Nhận biết các bộ phận và theo dõi trình tự lấy nét trên tiêu bản.
+  - r8FQ_lAKDjk | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-khoa-hoc-tu-nhien-6.4699875855
 ---

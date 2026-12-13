@@ -4,6 +4,8 @@ title: Community service
 timanh: volunteers planting trees; beach cleanup volunteers
 images:
 videos:
+  - nqmW7dH70HQ | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - dlzt8Hu6UME | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Kể lại được một hoạt động tình nguyện đã làm và khen việc tốt của người khác.

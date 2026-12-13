@@ -5,6 +5,7 @@ timanh: Temple of Literature Hanoi; Khue Van Cac
 images:
 videos:
   - 6RO4GI9BzW0 | Hướng dẫn từng bước viết bài văn kể lại một chuyến đi.
+  - AuA1ZoFZwGY | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Lập được dàn ý cho bài văn kể lại chuyến tham quan một di tích lịch sử, văn hoá.

@@ -5,6 +5,8 @@ nguon: gemini
 timanh: Vietnamese soldier comradeship poetry; Chinh Huu Dong Chi poem illustration
 images:
 videos:
+  - qxItGAQmPxg | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - 9R3MA3xQ9NU | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Hiểu và cảm nhận được tình đồng chí cao đẹp của người lính cách mạng thời kháng chiến chống Pháp qua bài thơ Đồng chí.

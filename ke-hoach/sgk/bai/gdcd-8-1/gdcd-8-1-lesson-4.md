@@ -5,6 +5,7 @@ timanh: Lady Justice statue; balance scale
 images:
 videos:
   - dF7EWIP0yTc | Nghe giảng lại toàn bài về bảo vệ lẽ phải.
+  - 5kUnYq3aNPs | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Giải thích được vì sao cần bảo vệ lẽ phải.

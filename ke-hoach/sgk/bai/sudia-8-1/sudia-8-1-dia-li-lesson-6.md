@@ -5,6 +5,7 @@ timanh: Ba Be Lake; Mekong Delta river
 images:
 videos:
   - grSyePU__ec | Bài giảng chỉ từng hệ thống sông trên lược đồ và so sánh mùa lũ của chúng
+  - bcfTn0-4lk4 | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 ---
 ## Mục tiêu
 - Trình bày được đặc điểm chung của sông ngòi nước ta và ba hệ thống sông lớn.

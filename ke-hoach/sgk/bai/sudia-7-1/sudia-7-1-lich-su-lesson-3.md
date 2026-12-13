@@ -5,6 +5,7 @@ timanh: Michelangelo David statue; Martin Luther 95 theses
 images:
 videos:
   - RQbGa7YbRCE | Giảng cả hai phong trào trong một bài.
+  - mkmjVRtBzo8 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nêu được nguyên nhân, thành tựu tiêu biểu và ý nghĩa của phong trào Văn hoá Phục hưng.

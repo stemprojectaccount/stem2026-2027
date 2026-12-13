@@ -5,6 +5,7 @@ images:
   - Force examples.svg | Các mũi tên đỏ biểu diễn lực trong những tình huống khác nhau. Đầu nhọn cho biết chiều của lực.
 videos:
   - weGNiNd4X7U | Học cách đặt gốc mũi tên và chọn chiều dài theo tỉ lệ xích.
+  - PAbrTrn8ixo | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-khoa-hoc-tu-nhien-6.4699875855
 ---

@@ -6,6 +6,7 @@ timanh: digital ethics; online culture
 images:
 videos:
   - HXdDLqJNk2E | Bài giảng cùng bài trên YouTube.
+  - cgGv7FECwMU | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Hiểu đạo đức, văn hoá khi dùng công nghệ kĩ thuật số.

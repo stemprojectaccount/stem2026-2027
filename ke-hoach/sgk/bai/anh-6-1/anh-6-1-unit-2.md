@@ -4,6 +4,8 @@ title: My house
 timanh: stilt house Vietnam; chest of drawers
 images:
 videos:
+  - j1KrlhbxOjM | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - fgmnA8RGbnA | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Gọi tên được kiểu nhà, phòng, đồ đạc và nói được đồ vật nằm ở đâu.

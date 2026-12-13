@@ -5,6 +5,7 @@ images:
   - Rock salt (halitite) (Billianwala Salt Member, Salt Range Formation, Ediacaran to Lower Cambrian; Khewra Salt Mine, Salt Range, Pakistan) 14.jpg | Mẫu muối mỏ có hình dạng riêng. Muối ăn là một chất có trong mẫu đá này.
 videos:
   - NL8sMdi9b44 | Phân biệt vật thể với chất qua các đồ vật quanh em.
+  - fDLSM2_pMp0 | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-khoa-hoc-tu-nhien-6.4699875855
 ---

@@ -5,6 +5,7 @@ images:
   - Luna Park Melbourne scenic railway.jpg | Đoàn tàu đang xuống dốc vừa ở cao so với mặt đất vừa chuyển động nên có cả thế năng hấp dẫn và động năng.
 videos:
   - RkeghTEUd78 | Nhận diện các dạng năng lượng từ chuyển động, vị trí và trạng thái của vật.
+  - bSK7TQwVc78 | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-khoa-hoc-tu-nhien-6.4699875855
 ---

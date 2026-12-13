@@ -5,6 +5,7 @@ timanh: image cropping; aspect ratio comparison
 images:
 videos:
   - dF1htqrABDk | Bài giảng làm mẫu thao tác cắt ảnh, xoay ảnh và đổi kích thước ảnh.
+  - EMKBm6wHBBk | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Cắt, xoay và đổi kích thước được một bức ảnh bằng phần mềm chỉnh sửa ảnh.

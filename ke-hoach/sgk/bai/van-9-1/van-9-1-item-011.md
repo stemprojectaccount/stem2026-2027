@@ -4,6 +4,8 @@ title: Trình bày ý kiến về một sự việc có tính thời sự (con n
 timanh: student giving speech; landslide road mountain
 images:
 videos:
+  - xnJoUjThPjY | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - XMAxJrQFj3o | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Trình bày được ý kiến về một sự việc thời sự liên quan đến con người và tự nhiên, có lí lẽ và bằng chứng.

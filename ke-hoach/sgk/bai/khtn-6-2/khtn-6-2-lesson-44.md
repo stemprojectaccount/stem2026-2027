@@ -5,6 +5,7 @@ images:
   - Tire tread.jpg | Các rãnh trên lốp giúp thoát nước, hạn chế trượt khi đi trên đường ướt.
 videos:
   - dV1YIWn1AEo | Tìm hiểu ma sát nghỉ, ma sát trượt và những tình huống cần tăng hoặc giảm ma sát.
+  - xnpi_gzQlp8 | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-khoa-hoc-tu-nhien-6.4699875855
 ---

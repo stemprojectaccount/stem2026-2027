@@ -5,6 +5,8 @@ nguon: gemini
 timanh: rich man costume; funny theatrical play
 images:
 videos:
+  - Sb7fGtxXqwk | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - opO0BOf4BhI | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Hiểu được nội dung và nghệ thuật của đoạn trích kịch Trưởng giả học làm sang.

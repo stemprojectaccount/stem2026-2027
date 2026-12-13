@@ -5,6 +5,7 @@ images:
   - Sunflower seedlings.jpg | Hạt hướng dương đang nảy mầm. Rễ và chồi non cần năng lượng từ quá trình hô hấp của hạt.
 videos:
   - iJspEeg7l_0 | Quan sát thí nghiệm hô hấp ở thực vật của OLM và nhận xét dấu hiệu khí carbon dioxide.
+  - ZYUcnxMKQEA | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-khoa-hoc-tu-nhien-7.4700027658
 ---

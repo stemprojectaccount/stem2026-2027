@@ -6,6 +6,7 @@ timanh: world population map; population density map
 images:
 videos:
   - qQdfAFrU1CQ | Bài giảng cùng bài trên YouTube.
+  - lZyJmYufyrc | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nêu được khái niệm dân số, mật độ dân số và cách tính mật độ dân số.

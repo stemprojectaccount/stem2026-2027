@@ -6,6 +6,7 @@ timanh: writing essay, analyzing poem
 images:
 videos:
   - NwTjQqM4U38 | Bài giảng cùng bài trên YouTube.
+  - u6oXMJCfdAQ | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nắm vững các bước viết bài văn phân tích một tác phẩm thơ thất ngôn bát cú hoặc tứ tuyệt Đường luật.

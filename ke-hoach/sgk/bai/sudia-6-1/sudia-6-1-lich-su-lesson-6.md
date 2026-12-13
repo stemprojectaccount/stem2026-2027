@@ -5,6 +5,7 @@ timanh: Bronze Age axe; Bronze Age tools
 images:
 videos:
   - mFRmTb-ZF2I | Giảng vì sao kim loại làm xã hội nguyên thuỷ thay đổi và tan rã.
+  - 0EcOuxxYxOs | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Giải thích được kim loại đã làm đời sống con người thay đổi ra sao.

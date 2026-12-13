@@ -4,6 +4,7 @@ title: Làm quen với số thập phân vô hạn tuần hoàn
 images:
 videos:
   - Ypy_qlOM448 | Luyện đọc chu kì và làm bài tập về số thập phân vô hạn tuần hoàn.
+  - _V97YzzY-Fc | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-7-tap-mot.4714106181
 ---

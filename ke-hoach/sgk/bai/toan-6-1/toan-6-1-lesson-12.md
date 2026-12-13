@@ -5,6 +5,7 @@ images:
   - Least common multiple chart.svg | Bảng BCNN của các cặp số từ 1 đến 20; tìm ô giao của hàng và cột.
 videos:
   - DvWTK48e7Hw | Luyện tìm BCNN và quy đồng mẫu số.
+  - iOfV-J1K5rk | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-6-tap-mot.4699854777
 ---

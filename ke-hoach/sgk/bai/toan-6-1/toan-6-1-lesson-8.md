@@ -2,8 +2,13 @@
 id: toan-6-1-lesson-8
 title: Quan hệ chia hết và tính chất
 images:
+  - PrimeDecompositionExample.svg | Sơ đồ phân tích số 864 thành các thừa số, minh họa quan hệ chia hết trong toán học.
+  - Factor Tree 60.svg | Sơ đồ cây phân tích số 60 giúp ta tìm các ước số một cách nhanh chóng.
+  - Cheese Pizza watercolor art.png | Chiếc bánh pizza được chia thành các phần bằng nhau, minh họa khái niệm chia hết.
+  - Spur Gear 12mm, 18t.svg | Mô hình bánh răng cơ khí với các răng cưa đều đặn liên quan đến bội và ước.
 videos:
   - _EmFvYCAhww | Tiết 1 về quan hệ chia hết và cách nhận biết ước, bội.
+  - UMGkiVTUN_Y | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-6-tap-mot.4699854777
 ---

@@ -4,6 +4,7 @@ title: Các vương quốc phong kiến Đông Nam Á từ nửa sau thế kỉ 
 timanh: Bagan temples; Angkor Wat
 images:
 videos:
+  - hmH8-6b488c | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Kể được các vương quốc phong kiến tiêu biểu ở Đông Nam Á từ nửa sau thế kỉ X đến nửa đầu thế kỉ XVI.

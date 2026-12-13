@@ -5,6 +5,7 @@ timanh: blood donation; flood relief volunteers
 images:
 videos:
   - cS6_o0f08t8 | Giảng lại cả bài, hợp để nghe trước khi làm phần câu hỏi.
+  - qzq21j_n0mw | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nêu được thế nào là yêu thương con người, biểu hiện và giá trị của tình yêu thương.

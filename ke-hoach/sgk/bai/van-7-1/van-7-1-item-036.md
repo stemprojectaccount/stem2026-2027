@@ -6,6 +6,7 @@ timanh: fisherman boat at sunrise; Vietnamese fishing village
 images:
 videos:
   - h9k3QuXSOgQ | Bài giảng cùng bài trên YouTube.
+  - Fe1tvyAYRm0 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nhận biết được vẻ đẹp làng chài và tình yêu quê hương trong bài thơ.

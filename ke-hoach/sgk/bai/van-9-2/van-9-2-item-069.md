@@ -5,6 +5,7 @@ nguon: gemini
 timanh: reading books; teenagers reading library
 images:
 videos:
+  - AOTAzGTZbys | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Hiểu được ý nghĩa và tầm quan trọng của việc phát triển văn hoá đọc đối với học sinh trung học cơ sở.

@@ -5,6 +5,7 @@ images:
   - Mirror.jpg | Chiếc bình phía trước gương và ảnh của bình có vẻ nằm ở phía sau mặt gương.
 videos:
   - JjEJlr08kQE | Quan sát cách dựng ảnh của một vật qua gương phẳng.
+  - AM245Kth91s | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-khoa-hoc-tu-nhien-7.4700027658
 ---

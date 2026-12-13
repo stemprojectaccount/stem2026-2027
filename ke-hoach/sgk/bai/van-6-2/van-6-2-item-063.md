@@ -5,6 +5,7 @@ nguon: gemini
 timanh: reading book children; library bookshelf open
 images:
 videos:
+  - 19vH6RBJwLk | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Hiểu được nội dung và ý nghĩa của việc đọc sách đối với đời sống con người.

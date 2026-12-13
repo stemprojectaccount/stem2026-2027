@@ -5,6 +5,7 @@ images:
   - Toyota Corolla 2016 speedometer.jpg | Tốc kế trên bảng điều khiển ô tô cho biết tốc độ của xe tại lúc quan sát.
 videos:
   - nuifEScn8so | Ôn ý nghĩa của tốc độ và cách đổi giữa mét trên giây với kilômét trên giờ.
+  - 8K9g7AubpCU | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-khoa-hoc-tu-nhien-7.4700027658
 ---

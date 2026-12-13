@@ -4,6 +4,7 @@ title: Thứ tự thực hiện các phép tính. Quy tắc chuyển vế
 images:
 videos:
   - Fd6Xp6l7G5A | Luyện xác định phép tính cần làm trước trong biểu thức có nhiều phép toán.
+  - v-nKgg1a5zo | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-7-tap-mot.4714106181
 ---

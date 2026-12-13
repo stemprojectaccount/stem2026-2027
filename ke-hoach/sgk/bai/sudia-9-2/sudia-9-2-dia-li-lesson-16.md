@@ -5,6 +5,8 @@ nguon: gemini
 timanh: coastal landscape vietnam; central highlands nature
 images:
 videos:
+  - yiR0v7ukuOo | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - chWGFarOl7I | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Trình bày được đặc điểm tự nhiên và thế mạnh kinh tế của vùng Duyên hải Nam Trung Bộ và Tây Nguyên.

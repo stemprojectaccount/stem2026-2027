@@ -5,6 +5,8 @@ nguon: gemini
 timanh: patriotic speech; Ho Chi Minh portrait
 images:
 videos:
+  - EcPcA2BTY1A | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - bwBUfqy8mRY | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Hiểu được lòng yêu nước nồng nàn và truyền thống quý báu của dân tộc Việt Nam qua văn bản Tinh thần yêu nước của nhân dân ta.

@@ -5,6 +5,7 @@ timanh: Lascaux cave painting; Neolithic polished axe
 images:
 videos:
   - Y1kuLXls9UM | Giảng các giai đoạn của xã hội nguyên thuỷ và cách người xưa kiếm sống.
+  - mMm4jeb5oT4 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Phân biệt được bầy người nguyên thuỷ, thị tộc và bộ lạc.

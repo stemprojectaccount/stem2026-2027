@@ -5,6 +5,7 @@ timanh: classroom presentation projector; LibreOffice Impress
 images:
 videos:
   - zLuIrs4_DvU | Giảng đúng bài này theo sách Kết nối tri thức, có trang tiêu đề và trang nội dung.
+  - 41-aBRvpY0o | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Tạo được bài trình chiếu có trang tiêu đề và các trang nội dung.

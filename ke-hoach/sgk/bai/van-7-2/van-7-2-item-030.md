@@ -5,6 +5,8 @@ nguon: gemini
 timanh: futuristic city science fiction; magic wand technology
 images:
 videos:
+  - c8Ah00EGLms | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - QkQEX2gTyL4 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nhận biết đặc điểm truyện khoa học viễn tưởng qua đoạn trích Chiếc đũa thần.

@@ -5,6 +5,7 @@ images:
   - Proportionality.svg | Theo đường xanh lam, khi x lần lượt bằng 1, 2, 3 thì y bằng 2, 4, 6. Thương y chia x luôn bằng 2 với x khác 0.
 videos:
   - EnUOGJ94ipk | Luyện xác định hệ số tỉ lệ và lập công thức từ một cặp giá trị.
+  - yrpQp9p6ENE | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-7-tap-hai.4700015846
 ---

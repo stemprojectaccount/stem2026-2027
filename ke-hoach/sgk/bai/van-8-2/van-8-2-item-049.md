@@ -5,6 +5,8 @@ nguon: gemini
 timanh: Earth planet documentary; environmental destruction documentary
 images:
 videos:
+  - 929zIXeAsOE | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - d-eZYQCcRt8 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Hiểu được nội dung và thông điệp bảo vệ môi trường của văn bản.

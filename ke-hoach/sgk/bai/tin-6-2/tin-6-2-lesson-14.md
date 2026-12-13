@@ -5,6 +5,7 @@ images:
   - Scrapbook old Womens Museum.jpg | Một cuốn sổ lưu niệm cũ, hai trang dán nhiều tranh nhỏ. Sổ lưu niệm làm trên máy tính cũng sắp xếp chữ và hình theo từng trang như vậy.
 videos:
   - EA4u8VGp41E | Hướng dẫn ghép các phần đã làm thành sổ lưu niệm hoàn chỉnh.
+  - z2gXvHnXwMc | Bài giảng trên kênh TTK23 channel.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-tin-hoc-6.4699918592
 ---

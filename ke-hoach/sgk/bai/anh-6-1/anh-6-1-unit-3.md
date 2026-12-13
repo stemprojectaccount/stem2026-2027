@@ -4,6 +4,8 @@ title: My friends
 timanh: students picnic park; friends playing chess
 images:
 videos:
+  - fjfXwG5rn9w | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - V0PGeMD1i8g | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Tả được ngoại hình và tính cách của một người bạn.

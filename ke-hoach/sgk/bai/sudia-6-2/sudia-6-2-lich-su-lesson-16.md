@@ -5,6 +5,7 @@ timanh: Trung Sisters painting; Lady Trieu statue
 images:
 videos:
   - wCp7nzg1LLc | Giảng lần lượt từng cuộc khởi nghĩa, có lược đồ để theo dõi.
+  - rA52EKEITBI | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Kể được thời gian, người lãnh đạo của các cuộc khởi nghĩa tiêu biểu thời Bắc thuộc.

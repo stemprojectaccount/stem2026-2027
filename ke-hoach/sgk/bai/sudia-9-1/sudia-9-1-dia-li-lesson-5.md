@@ -5,6 +5,8 @@ nguon: gemini
 timanh: rice terrace Vietnam; agricultural products Vietnam
 images:
 videos:
+  - DP6R1KeQnWM | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - pe42CpZldpg | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Trình bày được vai trò và đặc điểm của ngành nông nghiệp nước ta.

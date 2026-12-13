@@ -5,6 +5,7 @@ images:
   - Stoppuhr digital noBG.jpg | Đồng hồ bấm giây điện tử đã được đưa về 0 trước lượt đo.
 videos:
   - 46EiA_4ARlo | Xem cách dùng đồng hồ bấm giây để đo một khoảng thời gian.
+  - W-4J5zYjxvQ | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-khoa-hoc-tu-nhien-6.4699875855
 ---

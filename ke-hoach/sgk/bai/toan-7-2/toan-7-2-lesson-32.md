@@ -5,6 +5,7 @@ images:
   - Perpendicular Bisector.svg | Từ đỉnh phía trên đến đường thẳng AB, đoạn đỏ vuông góc ngắn hơn mỗi đoạn xiên nét đứt.
 videos:
   - jjWEiFDip4A | Xác định chân đường vuông góc và khoảng cách từ điểm đến đường thẳng.
+  - F8b9Ki6P1BY | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-7-tap-hai.4700015846
 ---

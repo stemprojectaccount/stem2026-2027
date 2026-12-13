@@ -5,6 +5,8 @@ nguon: gemini
 timanh: Hữu Thỉnh Chiều sông Thương; sông Thương Bắc Giang
 images:
 videos:
+  - 8Thf2K9pjzI | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - Qu08pdZS5j8 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Đọc hiểu bài thơ "Chiều sông Thương", nhận biết được thể thơ, nhịp điệu và những hình ảnh đặc sắc.

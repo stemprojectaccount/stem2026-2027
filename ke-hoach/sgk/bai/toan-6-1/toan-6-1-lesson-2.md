@@ -5,6 +5,7 @@ images:
   - Números Romanos.svg | Các kí hiệu số La Mã từ I đến XII.
 videos:
   - iTEXzpoYMic | Ôn hệ thập phân, giá trị chữ số và số La Mã.
+  - 05R04yikd9w | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-6-tap-mot.4699854777
 ---

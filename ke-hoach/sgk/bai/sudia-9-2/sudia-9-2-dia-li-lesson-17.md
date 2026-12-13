@@ -5,6 +5,7 @@ nguon: gemini
 timanh: Dong Nam Bo Vietnam map; Ho Chi Minh City skyline
 images:
 videos:
+  - 3ZZoiRVNpnk | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Trình bày được vị trí địa lí, phạm vi lãnh thổ và các thế mạnh nổi bật của vùng Đông Nam Bộ.

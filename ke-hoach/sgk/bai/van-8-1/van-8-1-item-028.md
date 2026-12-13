@@ -5,6 +5,7 @@ nguon: gemini
 timanh: Ba Huyen Thanh Quan poet; Deo Ngang mountain pass
 images:
 videos:
+  - 7R2yn-R5Kzo | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Hiểu được vẻ đẹp cổ điển và tâm sự của tác giả qua bài thơ Qua Đèo Ngang.

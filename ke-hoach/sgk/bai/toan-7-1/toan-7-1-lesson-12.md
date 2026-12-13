@@ -5,6 +5,7 @@ images:
   - Triangle angle sum.svg | Đường thẳng qua B song song với AC. Góc 1 bằng góc A và góc 2 bằng góc C nên ba góc tại B ghép thành góc bẹt.
 videos:
   - 8XSW1AP6qJU | Theo dõi cách tìm góc chưa biết trong tam giác.
+  - hn06eFWsQqs | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-7-tap-mot.4714106181
 ---

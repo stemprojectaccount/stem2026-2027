@@ -5,6 +5,7 @@ images:
   - Spring Lake, New Jersey Beach at Sunrise.jpg | Mặt Trời ở gần đường chân trời lúc bình minh. Vị trí mọc cụ thể thay đổi trong năm.
 videos:
   - HmZpv3vNEfk | Dùng mô hình Trái Đất tự quay để giải thích chuyển động nhìn thấy của Mặt Trời.
+  - GdANwFkq77s | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-khoa-hoc-tu-nhien-6.4699875855
 ---

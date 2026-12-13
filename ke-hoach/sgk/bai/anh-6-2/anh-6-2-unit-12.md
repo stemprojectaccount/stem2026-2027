@@ -4,6 +4,8 @@ title: Robots
 timanh: humanoid robot; industrial robot arm
 images:
 videos:
+  - VZqOfUYWbUc | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - pSS8B0eV_B4 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nói được robot làm được những việc gì và so sánh các robot với nhau.

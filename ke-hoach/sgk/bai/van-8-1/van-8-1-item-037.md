@@ -5,6 +5,8 @@ nguon: gemini
 timanh: community responsibility essay; students volunteering community
 images:
 videos:
+  - Cy3bU4DJJLY | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - r7koGiGzM-0 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nhận biết kiểu bài nghị luận về một vấn đề đời sống.

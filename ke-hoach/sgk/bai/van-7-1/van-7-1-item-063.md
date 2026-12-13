@@ -5,6 +5,8 @@ nguon: gemini
 timanh: bowl of rice with clams; spicy vietnamese food
 images:
 videos:
+  - kK4m9Mzz2zw | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - 27gUsYi9LCE | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Cảm nhận được nét đẹp văn hóa ẩm thực xứ Huế qua món cơm hến.

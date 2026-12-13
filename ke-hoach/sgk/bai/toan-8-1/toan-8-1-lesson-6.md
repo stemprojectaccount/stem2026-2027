@@ -5,6 +5,7 @@ images:
   - Difference of squares visual proof.svg | Cắt hình vuông nhỏ cạnh b khỏi hình vuông cạnh a, rồi ghép phần còn lại thành hình chữ nhật có hai cạnh a − b và a + b; diện tích là (a − b)(a + b).
 videos:
   - uCRqHWb-1vE | Phân biệt hiệu hai bình phương với bình phương của một hiệu.
+  - 54RUmXZ1Whg | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-8-tap-mot.4700097446
 ---

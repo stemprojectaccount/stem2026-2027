@@ -4,6 +4,8 @@ title: Nhà Lý xây dựng và phát triển đất nước (1009 – 1225)
 timanh: One Pillar Pagoda Hanoi; Temple of Literature Hanoi
 images:
 videos:
+  - yDYgOuCMPqQ | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - bc3P0rn_hsM | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Giải thích được vì sao nhà Lý dời đô về Thăng Long và nêu được cách nhà Lý quản lí đất nước.

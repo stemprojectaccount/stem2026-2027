@@ -5,6 +5,7 @@ timanh: student classroom presentation; public speaking school
 images:
 videos:
   - m5Lec9Pb9BQ | Hướng dẫn chuẩn bị và kể một trải nghiệm trước lớp.
+  - hUCjYtrcMUo | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 ---
 ## Mục tiêu
 - Chuẩn bị và kể được một trải nghiệm trước lớp bằng lời nói tự nhiên, đúng thời gian.

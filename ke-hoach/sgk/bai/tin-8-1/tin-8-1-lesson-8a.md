@@ -5,6 +5,7 @@ nguon: gemini
 timanh: bullet list in text document; insert image into document
 images:
 videos:
+  - nFTHJckgBFA | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Biết cách tạo danh sách dạng liệt kê trong phần mềm soạn thảo văn bản.

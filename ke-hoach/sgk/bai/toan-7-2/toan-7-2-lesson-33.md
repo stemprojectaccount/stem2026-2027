@@ -5,6 +5,7 @@ images:
   - TriangleInequality.svg | Khi đỉnh giữa tiến gần đường nối hai đầu mút, tổng x + y tiến gần z. Với tam giác thực sự, z luôn nhỏ hơn x + y.
 videos:
   - bBXXqyvPebw | Kiểm tra ba độ dài có thể tạo thành tam giác và tìm giới hạn của cạnh còn thiếu.
+  - 5PZPRY7UMFM | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-7-tap-hai.4700015846
 ---

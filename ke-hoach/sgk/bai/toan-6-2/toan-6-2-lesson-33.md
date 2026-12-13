@@ -5,6 +5,7 @@ images:
   - Ray (A, B, C).svg | Tia có một điểm gốc và kéo dài theo một hướng; các điểm trên tia nằm cùng đường thẳng.
 videos:
   - t86tXtdnmhc | Phân biệt điểm nằm giữa, tia trùng nhau và hai tia đối nhau.
+  - sTUHbbYPMqA | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-6-tap-hai.4699864675
 ---

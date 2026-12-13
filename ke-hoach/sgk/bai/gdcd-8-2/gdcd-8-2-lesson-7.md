@@ -4,6 +4,7 @@ title: Phòng, chống bạo lực gia đình
 timanh: domestic violence awareness ribbon; family dinner together
 images:
 videos:
+  - po61USiCKeA | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Kể được các hình thức bạo lực gia đình và tác hại của chúng.

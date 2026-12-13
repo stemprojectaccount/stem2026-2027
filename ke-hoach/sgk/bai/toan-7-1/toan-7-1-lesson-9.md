@@ -5,6 +5,7 @@ images:
   - Parallel transversal.svg | Nhìn hai góc ở phía trên bên phải mỗi giao điểm. Chúng ở vị trí đồng vị và cùng mang kí hiệu θ.
 videos:
   - 87DXF_u9Dqw | Nhận dạng cặp góc đồng vị, so le trong và vận dụng dấu hiệu song song.
+  - Qt-xHUfbAP0 | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-7-tap-mot.4714106181
 ---

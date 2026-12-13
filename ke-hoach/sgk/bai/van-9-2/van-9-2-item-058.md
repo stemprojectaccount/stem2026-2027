@@ -5,6 +5,7 @@ nguon: gemini
 timanh: Imperial Citadel of Hanoi; ancient citadel gate
 images:
 videos:
+  - m_IANFtD40c | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Hiểu được giá trị lịch sử và văn hóa của khu di tích Hoàng thành Thăng Long.

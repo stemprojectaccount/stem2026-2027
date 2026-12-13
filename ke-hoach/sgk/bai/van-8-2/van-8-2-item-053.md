@@ -5,6 +5,7 @@ nguon: gemini
 timanh: natural phenomenon science; volcano eruption classroom
 images:
 videos:
+  - EoluuwA1w5s | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Hiểu cách viết văn bản thuyết minh giải thích một hiện tượng tự nhiên.

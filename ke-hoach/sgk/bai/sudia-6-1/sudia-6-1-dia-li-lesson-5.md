@@ -6,6 +6,7 @@ timanh: mental map drawing; sketch map navigation
 images:
 videos:
   - 8kUhKD7UP00 | Bài giảng cùng bài trên YouTube.
+  - 7WKsQVtIsKI | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Hiểu được khái niệm lược đồ trí nhớ và ý nghĩa của nó trong đời sống hàng ngày.

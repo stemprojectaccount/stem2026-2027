@@ -5,6 +5,8 @@ nguon: gemini
 timanh: discussion teenagers life skills; group discussion classroom
 images:
 videos:
+  - 5HNvfEibSIg | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - eL8aOB-wb0w | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Biết cách thảo luận ý kiến về một vấn đề đời sống gợi ra từ tác phẩm văn học đã học.

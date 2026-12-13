@@ -5,6 +5,7 @@ images:
   - Windmills D1-D4 (Thornton Bank).jpg | Gió tác dụng lực lên các cánh quạt và truyền năng lượng làm rôto của tua-bin quay.
 videos:
   - qN3VZOm5M-0 | Nhận biết sự truyền năng lượng qua tác dụng lực và truyền nhiệt.
+  - ZJL8agOOatA | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-khoa-hoc-tu-nhien-6.4699875855
 ---

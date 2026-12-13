@@ -5,6 +5,7 @@ timanh: student presentation classroom; presentation slides screen
 images:
 videos:
   - typ1_RiCOcM | Giảng đúng bài thực hành này theo sách Kết nối tri thức.
+  - XhS5FdOhhOQ | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Thêm được hiệu ứng chuyển trang và hiệu ứng cho đối tượng một cách hợp lí.

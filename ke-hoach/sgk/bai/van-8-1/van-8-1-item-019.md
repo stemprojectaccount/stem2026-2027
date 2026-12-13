@@ -6,6 +6,7 @@ timanh: Tran Nhan Tong Thien Truong van vong; ancient temple sunset Vietnam
 images:
 videos:
   - 58UBv-vg-GA | Bài giảng cùng bài trên YouTube.
+  - 51MVhF30z-8 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Hiểu được vẻ đẹp thiên nhiên và bức tranh sinh hoạt thanh bình trong bài thơ Thiên Trường vãn vọng của nhà vua kiêm nhà thơ Trần Nhân Tông.

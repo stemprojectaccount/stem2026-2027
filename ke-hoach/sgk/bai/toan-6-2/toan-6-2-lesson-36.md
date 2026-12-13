@@ -5,6 +5,7 @@ images:
   - Two rays and one vertex.svg | Hai tia chung gốc (đỉnh) tạo thành một góc.
 videos:
   - Sxcs3ZVOXDs | Nhận biết góc, đỉnh, cạnh góc, góc bẹt và điểm trong góc.
+  - 4LTG7JmQFlQ | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-6-tap-hai.4699864675
 ---

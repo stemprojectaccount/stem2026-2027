@@ -5,6 +5,7 @@ timanh: Ngoc Lu bronze drum; Temple of Literature stelae
 images:
 videos:
   - FvqLwOoFDpw | Giảng từng loại tư liệu kèm hình ảnh hiện vật để em dễ phân biệt.
+  - 0yY6nrAILik | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Phân biệt được tư liệu hiện vật, chữ viết, truyền miệng và tư liệu gốc.

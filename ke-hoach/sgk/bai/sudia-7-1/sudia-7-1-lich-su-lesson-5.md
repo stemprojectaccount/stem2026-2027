@@ -5,6 +5,7 @@ timanh: Taj Mahal; Ajanta Caves
 images:
 videos:
   - AkfRcyR64K8 | Giảng lại bài 5 về Ấn Độ từ thế kỉ IV đến thế kỉ XIX.
+  - ofkmmuhrIW8 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nêu được nét chính của Ấn Độ dưới ba vương triều Gúp-ta, Đê-li và Mô-gôn.

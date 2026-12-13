@@ -5,6 +5,7 @@ images:
   - Paramecium.jpg | Trùng giày nhìn qua kính hiển vi. Toàn bộ cơ thể có hình thuôn dài này chỉ gồm một tế bào.
 videos:
   - iXl-DfzaZvg | Khám phá sự đa dạng về hình dạng và kích thước tế bào.
+  - 3pMtlHmYuxQ | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-khoa-hoc-tu-nhien-6.4699875855
 ---

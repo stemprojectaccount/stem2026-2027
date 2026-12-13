@@ -5,6 +5,7 @@ timanh: GIMP screenshot; blurred background photo
 images:
 videos:
   - GFAzq720tjQ | Bài giảng làm mẫu cách viết chữ lên ảnh và áp dụng hiệu ứng cho ảnh.
+  - TBqTFwAytkc | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Thêm được văn bản vào ảnh, chọn phông chữ, cỡ chữ, màu chữ dễ đọc.

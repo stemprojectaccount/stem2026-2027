@@ -5,6 +5,7 @@ timanh: Vietnamese school children; children's drawing
 images:
 videos:
   - QTeCxeZ3iZo | Giảng lại cả bài, hợp để nghe trước khi em xử lí tình huống.
+  - BesiQep9elg | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nêu được trách nhiệm của gia đình, nhà trường, xã hội và của chính em trong việc thực hiện quyền trẻ em.

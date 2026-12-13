@@ -5,6 +5,7 @@ images:
   - Intercept theorem.svg | Xét hình bên trái trong tam giác SBD. AC song song với BD nên SA chia SB bằng SC chia SD.
 videos:
   - yf8Sy2Uacr8 | Phân biệt cách dùng định lí Thalès thuận để tính độ dài và định lí đảo để chứng minh song song.
+  - HBVpEql5NK8 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-8-tap-mot.4700097446
 ---

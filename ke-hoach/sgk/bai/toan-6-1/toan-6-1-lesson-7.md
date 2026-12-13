@@ -5,6 +5,7 @@ images:
   - Order of operations.svg | Minh họa một biểu thức được tính từng bước từ ngoặc, lũy thừa đến các phép tính còn lại.
 videos:
   - 2dD3C3soRGg | Ôn thứ tự ưu tiên của phép tính và cách xử lí biểu thức.
+  - _0JoptJ8Acc | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-6-tap-mot.4699854777
 ---

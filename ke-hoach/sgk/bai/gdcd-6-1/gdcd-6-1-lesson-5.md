@@ -5,6 +5,7 @@ timanh: children doing chores; child washing dishes
 images:
 videos:
   - bIbT0kh5VFs | Giảng lại cả bài, hợp để nghe trước khi em chọn việc để tự làm.
+  - CdneunSQOW8 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nêu được thế nào là tự lập, biểu hiện và ý nghĩa của tính tự lập.

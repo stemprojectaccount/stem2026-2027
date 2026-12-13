@@ -5,6 +5,8 @@ nguon: gemini
 timanh: technology discussion classroom; students group discussion
 images:
 videos:
+  - XyeNQUQ0TZ0 | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - E0v4ctg53jE | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Hiểu vai trò của công nghệ đối với đời sống con người và biết cách thảo luận nhóm về một vấn đề.

@@ -5,6 +5,7 @@ timanh: student studying desk; children reading library
 images:
 videos:
   - V3dSv-rN8EM | Giảng lại cả bài, hợp để nghe trước khi em lập thời gian biểu học tập.
+  - fGXpcgcpQfQ | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nêu được biểu hiện và ý nghĩa của học tập tự giác, tích cực.

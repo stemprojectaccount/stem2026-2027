@@ -4,6 +4,8 @@ title: Mắt sói (trích, Đa-ni-en Pen-nắc)
 timanh: gray wolf portrait; wolf eye
 images:
 videos:
+  - yZpmH6RIGpo | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - gDa057jvcZs | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Kể lại được câu chuyện của Sói Lam và cậu bé Phi Châu.

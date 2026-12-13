@@ -6,6 +6,7 @@ timanh: Asia largest economies map; emerging economies Asia infographic
 images:
 videos:
   - nMZEn8Voj1k | Bài giảng cùng bài trên YouTube.
+  - bM4HzQ7dic4 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Trình bày được khái niệm nền kinh tế lớn và nền kinh tế mới nổi ở châu Á.

@@ -5,6 +5,7 @@ timanh: sundial; Chinese lunar calendar
 images:
 videos:
   - keLOQ5vzEdk | Giảng cách tính thập kỉ, thế kỉ và cách đếm năm trước Công nguyên.
+  - fdu3PfAWfTo | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Giải thích được âm lịch, dương lịch, Công lịch dựa vào đâu.

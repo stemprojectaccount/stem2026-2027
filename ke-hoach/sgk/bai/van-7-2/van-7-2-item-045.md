@@ -5,6 +5,8 @@ nguon: gemini
 timanh: road in countryside; walking on path
 images:
 videos:
+  - 7IduiJKbpnY | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - eok9gMJ6MHg | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Hiểu được ý nghĩa sâu sắc của những trải nghiệm trên con đường qua văn bản của tác giả Đoàn Công Lê Huy.

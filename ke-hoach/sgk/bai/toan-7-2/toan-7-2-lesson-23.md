@@ -5,6 +5,7 @@ images:
   - Neprima umernost.svg | Đường màu cam ứng với tích xy bằng 2. Khi x tăng từ 1 lên 2 thì y giảm từ 2 xuống 1.
 videos:
   - 1CIjUjd6w-g | Nhận biết đại lượng tỉ lệ nghịch bằng cách kiểm tra tích của từng cặp giá trị.
+  - sUkcC-AA9s0 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-7-tap-hai.4700015846
 ---

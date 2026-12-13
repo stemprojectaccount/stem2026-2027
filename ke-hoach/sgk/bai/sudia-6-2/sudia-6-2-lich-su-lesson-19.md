@@ -5,6 +5,7 @@ timanh: My Son Sanctuary; Cham sculpture Tra Kieu
 images:
 videos:
   - hJAmZc4vHGI | Giảng sự ra đời, kinh tế và đền tháp của vương quốc Chăm-pa.
+  - iqEICX7ydK0 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Trình bày được sự ra đời và phát triển của Chăm-pa từ thế kỉ II đến thế kỉ X.

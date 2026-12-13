@@ -5,6 +5,7 @@ images:
   - Green email icon.jpg | Phong bì có kí hiệu @ thường dùng làm biểu tượng thư điện tử. Kí hiệu @ luôn có trong mọi địa chỉ thư điện tử.
 videos:
   - EurL0PMn35Q | Giảng địa chỉ thư, ưu nhược điểm và cách gửi nhận thư.
+  - zyQ4e5Qvtis | Bài giảng trên kênh TTK23 channel.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-tin-hoc-6.4699918592
 ---

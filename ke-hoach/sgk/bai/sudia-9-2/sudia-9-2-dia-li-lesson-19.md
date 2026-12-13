@@ -6,6 +6,7 @@ timanh: delta landscape; mekong river vietnam
 images:
 videos:
   - lTHq2XPDaw0 | Bài giảng cùng bài trên YouTube.
+  - tr84AbAqYpQ | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Trình bày được đặc điểm tự nhiên và tài nguyên thiên nhiên của vùng Đồng bằng sông Cửu Long.

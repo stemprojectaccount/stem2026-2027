@@ -5,6 +5,7 @@ timanh: Milky Way night sky; Big Dipper constellation
 images:
 videos:
   - w4obbVJC-Cw | Giảng từng hình ảnh sao trong bài thơ, nên xem sau khi em đã đọc thơ.
+  - BIc_SuDhUys | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nhận ra thể thơ năm chữ và tưởng tượng được cảnh trời đêm trong bài.

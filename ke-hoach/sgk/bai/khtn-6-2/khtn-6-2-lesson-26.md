@@ -5,6 +5,7 @@ images:
   - Fesoj - Papilio machaon (by).jpg | Bướm trưởng thành có hai đôi cánh. Đặc điểm này giúp phân biệt bướm với kiến thợ không cánh trong bộ mẫu đã chọn.
 videos:
   - KMgHB1AGDug | Thử lần theo những câu hỏi có hai lựa chọn để tìm tên con vật.
+  - 5tZl9_SmkI4 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-khoa-hoc-tu-nhien-6.4699875855
 ---

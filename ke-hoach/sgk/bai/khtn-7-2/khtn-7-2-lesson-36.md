@@ -5,6 +5,7 @@ images:
   - Dragonfly metamorphosis.jpg | Chuồn chuồn trưởng thành đang thoát khỏi lớp vỏ cũ của ấu trùng, một biến đổi về hình thái trong vòng đời.
 videos:
   - KErPFNAVBsg | So sánh dấu hiệu sinh trưởng với các thay đổi về hình thái và chức năng trong phát triển.
+  - SBq2ZqEKK6s | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-khoa-hoc-tu-nhien-7.4700027658
 ---

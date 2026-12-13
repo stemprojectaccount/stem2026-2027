@@ -2,8 +2,13 @@
 id: toan-6-1-lesson-4
 title: Phép cộng và phép trừ số tự nhiên
 images:
+  - Number line method.svg | Sơ đồ trục số thể hiện phép cộng hai số tự nhiên qua các mũi tên dịch chuyển
+  - Base ten blocks (transparent).svg | Các khối lập phương minh họa cấu tạo số tự nhiên và cách gộp các nhóm
+  - Abacus (PSF).png | Bàn tính cổ với các hạt tròn giúp học sinh thực hiện phép cộng và trừ
+  - Domino -- 2021 -- 6766.jpg | Những quân cờ domino với các chấm tròn giúp luyện tập đếm và tính toán
 videos:
   - mXahplJ7DDY | Hướng dẫn tính tổng, hiệu và vận dụng vào bài toán thực tế.
+  - MNdMUe-F-6o | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-6-tap-mot.4699854777
 ---

@@ -6,6 +6,7 @@ timanh: ancient vietnamese literature book; traditional hero painting
 images:
 videos:
   - 0X_HKZDjb10 | Bài giảng cùng bài trên YouTube.
+  - Rn3nPqlUZTA | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Hiểu được vẻ đẹp lòng dũng cảm và tinh thần nghĩa hiệp của nhân vật Lục Vân Tiên.

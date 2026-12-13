@@ -5,6 +5,8 @@ nguon: gemini
 timanh: Champa kingdom map; Nam Bo ancient land
 images:
 videos:
+  - dv4DLZ0PxZs | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - VAq5dLSrtfY | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Trình bày được những nét chính về tình hình chính trị, kinh tế, văn hoá của Vương quốc Chăm-pa từ đầu thế kỉ X đến đầu thế kỉ XVI.

@@ -5,6 +5,8 @@ nguon: gemini
 timanh: Vietnam service sector map; Vietnam trade logistics illustration
 images:
 videos:
+  - AdsOIkmxLL8 | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - R4afKVn7Nk8 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Trình bày được vai trò, đặc điểm của ngành dịch vụ và cơ cấu ngành dịch vụ ở nước ta.

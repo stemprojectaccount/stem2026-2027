@@ -4,6 +4,8 @@ title: Sports and games
 timanh: badminton racket; swimming goggles
 images:
 videos:
+  - QNQW2Y1F6Rg | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - I9k1VJPuJL8 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Kể lại được một trận đấu hoặc buổi tập đã qua bằng thì quá khứ đơn.

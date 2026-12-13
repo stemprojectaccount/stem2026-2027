@@ -5,6 +5,7 @@ timanh: vintage typewriter; Saigon 1960s street
 images:
 videos:
   - 41bQmN86Z8U | Giảng văn bản về nhà tình báo Phạm Xuân Ẩn.
+  - sWEpqL4nZAM | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nắm được những nét chính về Phạm Xuân Ẩn và công việc thầm lặng của ông.

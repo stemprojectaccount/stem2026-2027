@@ -5,6 +5,7 @@ images:
   - Parallel transversal.svg | Khi a song song với b, các góc mang cùng kí hiệu có số đo bằng nhau. Hai góc β và θ kề bù tại giao điểm trên.
 videos:
   - VTpRape_Wc0 | Từ giả thiết hai đường song song, suy ra quan hệ giữa các góc.
+  - wTKZ36AajRs | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-7-tap-mot.4714106181
 ---

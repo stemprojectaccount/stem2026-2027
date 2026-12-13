@@ -5,6 +5,7 @@ timanh: museum opening hours sign; bus timetable
 images:
 videos:
   - 1DO2VxHa_b0 | Bài giảng giải thích bốn tính chất của thông tin tốt bằng các tình huống gần gũi.
+  - wkzDcXwRzmg | Bài giảng trên kênh VietJack THPT Official.
 ---
 ## Mục tiêu
 - Giải thích được vì sao cần quan tâm đến chất lượng thông tin khi giải quyết vấn đề.

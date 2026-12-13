@@ -4,6 +4,7 @@ title: Phép chia đa thức một biến
 images:
 videos:
   - 5r1_CLqnQqU | Theo dõi từng lượt chia hạng tử bậc cao nhất, nhân lại và trừ.
+  - 1DIUCfDO2tA | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-7-tap-hai.4700015846
 ---

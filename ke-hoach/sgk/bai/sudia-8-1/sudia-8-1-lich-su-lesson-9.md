@@ -4,6 +4,8 @@ title: Tình hình kinh tế, văn hoá, tôn giáo trong các thế kỉ XVI �
 timanh: Hoi An Japanese bridge; But Thap Guanyin statue
 images:
 videos:
+  - Z8IbyTCq3ds | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - 4oMX3dJLz8o | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nêu được nét chính về nông nghiệp, thủ công nghiệp, thương nghiệp ở Đàng Ngoài và Đàng Trong.

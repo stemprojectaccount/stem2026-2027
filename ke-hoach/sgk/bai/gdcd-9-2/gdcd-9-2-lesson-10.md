@@ -5,6 +5,7 @@ nguon: gemini
 timanh: business tax payment; Vietnamese tax office
 images:
 videos:
+  - ASqfxqzO8pU | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Hiểu được quyền tự do kinh doanh của công dân và những giới hạn của quyền này.

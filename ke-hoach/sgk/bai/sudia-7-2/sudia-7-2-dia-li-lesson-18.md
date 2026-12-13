@@ -6,6 +6,7 @@ timanh: Oceania map; Australian landscape
 images:
 videos:
   - v1bWgV9Iv8M | Bài giảng cùng bài trên YouTube.
+  - O7Jbh8ujDbc | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nêu được vị trí địa lí và phạm vi của châu Đại Dương.

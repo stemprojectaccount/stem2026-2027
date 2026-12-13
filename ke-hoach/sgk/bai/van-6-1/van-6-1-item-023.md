@@ -5,6 +5,7 @@ nguon: gemini
 timanh: writing student; diary open
 images:
 videos:
+  - IrAQGQb0QNw | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nắm vững các bước viết đoạn văn ghi lại cảm xúc về một bài thơ có yếu tố tự sự và miêu tả.

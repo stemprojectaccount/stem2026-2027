@@ -5,6 +5,8 @@ nguon: gemini
 timanh: industrial factory Vietnam; manufacturing plant workers
 images:
 videos:
+  - IV9IdFqChIg | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - NC7NnqzRgnU | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Trình bày được vai trò và đặc điểm phát triển của ngành công nghiệp nước ta.

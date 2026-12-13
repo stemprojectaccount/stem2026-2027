@@ -5,6 +5,7 @@ images:
   - Angle bisector.svg | Tia ở giữa xuất phát từ O và chia góc AOB thành hai góc bằng nhau, được đánh số 1 và 2.
 videos:
   - 5DyoO5eDp1E | Quan sát vị trí các cạnh khi nhận biết góc kề bù, góc đối đỉnh và tia phân giác.
+  - V5ECkW6FVQo | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-7-tap-mot.4714106181
 ---

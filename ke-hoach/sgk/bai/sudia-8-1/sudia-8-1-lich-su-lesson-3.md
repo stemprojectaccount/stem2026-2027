@@ -5,6 +5,7 @@ timanh: spinning jenny; Watt steam engine
 images:
 videos:
   - M1oBupcmtU0 | Giảng các phát minh chính và tác động của cách mạng công nghiệp theo bài trong sách.
+  - Il5ySbmXct8 | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 ---
 ## Mục tiêu
 - Kể được những thành tựu tiêu biểu của cách mạng công nghiệp.

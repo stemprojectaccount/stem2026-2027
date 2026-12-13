@@ -5,6 +5,7 @@ timanh: Scratch programming blocks; computer variable
 images:
 videos:
   - bf0WmKS0z4E | Bài giảng giải thích biến, hằng, kiểu dữ liệu và biểu thức bằng khối lệnh Scratch.
+  - lhuzW3mb0ww | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Phân biệt được hằng và biến, nhận ra kiểu số, kiểu xâu kí tự và kiểu lôgic.

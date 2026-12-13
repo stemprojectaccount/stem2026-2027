@@ -5,6 +5,7 @@ timanh: Gianh River Vietnam; Mac dynasty Cao Bang
 images:
 videos:
   - VB7fMieLqVg | Giảng hai cuộc xung đột và hệ quả theo đúng bài trong sách.
+  - SQsPwRGfzJg | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 ---
 ## Mục tiêu
 - Trình bày được sự ra đời của Vương triều Mạc và nguyên nhân hai cuộc xung đột.

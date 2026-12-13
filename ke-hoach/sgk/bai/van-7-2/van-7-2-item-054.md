@@ -5,6 +5,7 @@ nguon: gemini
 timanh: board game instructions; rules of the game
 images:
 videos:
+  - dkhC7WJDWsM | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Biết cách viết bài văn thuyết minh giải thích quy tắc hoặc luật lệ trong một trò chơi hay hoạt động.

@@ -4,6 +4,7 @@ title: Vùng Bắc Trung Bộ
 timanh: Phong Nha cave; Imperial City of Hue
 images:
 videos:
+  - jj_hw2vKUeQ | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Trình bày được vị trí và sự phân hoá tự nhiên từ tây sang đông của vùng Bắc Trung Bộ.

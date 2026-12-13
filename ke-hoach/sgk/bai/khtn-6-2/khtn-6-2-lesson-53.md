@@ -5,6 +5,7 @@ images:
   - FullMoon2010.jpg | Mặt Trăng ở pha trăng tròn. Những vùng tối trên bề mặt vẫn có thể thấy khi cả đĩa trăng sáng.
 videos:
   - CFFwl-8sg3o | Giải thích vì sao có lúc ta thấy trăng lưỡi liềm, có lúc lại thấy trăng tròn.
+  - v99FJAm50O8 | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-khoa-hoc-tu-nhien-6.4699875855
 ---

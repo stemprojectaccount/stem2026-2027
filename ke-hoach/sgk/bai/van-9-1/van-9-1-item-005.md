@@ -5,6 +5,7 @@ timanh: cricket fighting China; field cricket
 images:
 videos:
   - lPsI1sCt86s | Giảng kĩ các chặng của cốt truyện và chi tiết người hoá dế.
+  - mmMdFysWe2E | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Tóm tắt được truyện và phân tích được nỗi khổ của gia đình Thành.

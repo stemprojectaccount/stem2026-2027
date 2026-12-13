@@ -5,6 +5,8 @@ nguon: gemini
 timanh: giant squid ocean; submarine underwater
 images:
 videos:
+  - YF8B1aPnKiY | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - Bj3i87hwsxw | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Hiểu nội dung chính và đặc điểm thể loại truyện viễn tưởng trong văn bản Cuộc chạm trán trên đại dương.

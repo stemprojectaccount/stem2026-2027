@@ -6,6 +6,7 @@ timanh: ocean waves; world ocean map
 images:
 videos:
   - LBetlLamu1I | Bài giảng cùng bài trên YouTube.
+  - da7viFzAjhg | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Trình bày được khái niệm biển và đại dương, phân biệt được biển với đại dương.

@@ -5,6 +5,7 @@ timanh: fishing pond Vietnam village; bamboo lane Vietnam
 images:
 videos:
   - V8ESzpHUnbE | Giảng bức tranh thu và tâm trạng nhà thơ trong bài Thu điếu.
+  - 6iQJ54DK87Y | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Phân tích được bức tranh mùa thu ở làng quê Bắc Bộ trong bài thơ.

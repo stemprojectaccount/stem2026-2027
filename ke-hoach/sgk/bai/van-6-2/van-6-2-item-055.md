@@ -5,6 +5,7 @@ nguon: gemini
 timanh: environmental pollution solutions; group discussion skills
 images:
 videos:
+  - _bGgmvBjciE | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Biết cách tham gia thảo luận nhóm về giải pháp khắc phục ô nhiễm môi trường.

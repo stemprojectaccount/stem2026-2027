@@ -4,6 +4,8 @@ title: Thiên nga, cá măng và tôm hùm (I-van Cru-lốp)
 timanh: swan pike crayfish; Ivan Krylov portrait
 images:
 videos:
+  - 8JptDhHfmCk | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - MvSHnUpYiGE | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Kể lại được tình huống kéo xe và giải thích vì sao xe không nhúc nhích.

@@ -3,6 +3,16 @@ id: sudia-9-1-dia-li-lesson-3
 title: Lao động và việc làm
 timanh: garment factory Vietnam; rice harvest Vietnam
 images:
+  - Shell-button-factory-vietnam.jpg | Công nhân đang làm việc trong nhà máy minh họa cho thị trường lao động và việc làm.
+  - Man Harvesting Rice - Khang Ninh Commune - Ba Be - Vietnam - 02 (48107675027).jpg | Người nông dân đang thu hoạch lúa trên đồng ruộng minh họa cho kinh nghiệm nông nghiệp.
+  - Duck herding in harvested rice field, Vietnam.jpg | Người chăn vịt trên đồng lúa minh họa cho nguồn lao động khu vực nông thôn nước ta.
+  - Rice harvesting in Can Tho.JPG | Nông dân đang thu hoạch lúa phản ánh đặc điểm nguồn lao động trong lĩnh vực nông nghiệp.
+  - Construction Worker - Flickr - Saad.Akhtar.jpg | Người lao động đội mũ cứng đứng cạnh vật liệu xây dựng, minh họa cho đặc điểm lực lượng lao động dồi dào.
+  - Tea plantation Sri.jpg | Người lao động làm việc trên nương chè, thể hiện truyền thống kinh nghiệm trong sản xuất nông nghiệp.
+  - Everyday Life at a Ministry of Supply Shell Filling Factory, England, UK, 1941 D2839.jpg | Hai người đang trao đổi và làm hồ sơ tuyển dụng tại bàn làm việc liên quan đến vấn đề việc làm.
+  - Taipei Main Station Employment Service Desk, Taipei City Employment Services Office 20180119.jpg | Quầy dịch vụ việc làm với bảng hiệu và nhân viên túc trực hỗ trợ người dân tìm kiếm cơ hội nghề nghiệp.
+  - Workshop at Goodwood Boys Technical School(GN08913).jpg | Nhiều học sinh đang thực hành trong xưởng kỹ thuật, chuẩn bị tay nghề cho thị trường lao động.
+  - Royal Air Force Technical Training Command, 1940-1945. CH1028.jpg | Giáo viên đang hướng dẫn kỹ thuật cho các học viên trong giờ học nghề tại xưởng.
 videos:
 ---
 ## Mục tiêu

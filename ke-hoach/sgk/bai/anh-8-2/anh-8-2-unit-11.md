@@ -4,6 +4,8 @@ title: Science and technology
 timanh: fingerprint scanner device; educational robot classroom
 images:
 videos:
+  - aetdTpJ-DDQ | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - qDjhT1dD6Lg | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Dùng được từ vựng về phát minh và công nghệ trong học tập.

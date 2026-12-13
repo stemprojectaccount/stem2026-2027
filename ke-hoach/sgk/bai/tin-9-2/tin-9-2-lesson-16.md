@@ -4,6 +4,7 @@ title: Thực hành: Lập chương trình máy tính
 timanh: Scratch programming blocks; if else flowchart
 images:
 videos:
+  - PiSxWM6e8v4 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Lập được một chương trình đơn giản theo đủ bốn bước giao bài toán cho máy tính.

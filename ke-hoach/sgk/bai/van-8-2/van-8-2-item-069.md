@@ -5,6 +5,7 @@ nguon: gemini
 timanh: book festival community; reading event students
 images:
 videos:
+  - -S5kXpOFLik | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Hiểu mục đích và ý nghĩa của hoạt động "Ngày hội với sách" trong việc lan tỏa tình yêu đọc sách.

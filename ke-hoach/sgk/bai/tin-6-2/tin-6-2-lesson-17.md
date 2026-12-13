@@ -6,6 +6,7 @@ images:
   - Scratch 3.0 editor.png | Màn hình Scratch: bên trái là các nhóm khối lệnh, ở giữa là nơi ghép lệnh, bên phải là sân khấu có nhân vật.
 videos:
   - zLWn26HUkbw | Giảng chương trình máy tính và cách viết chương trình Scratch.
+  - L0bRkhWKOmQ | Bài giảng trên kênh TTK23 channel.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-tin-hoc-6.4699918592
 ---

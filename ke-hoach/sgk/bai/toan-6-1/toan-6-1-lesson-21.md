@@ -5,6 +5,7 @@ images:
   - Reflection symmetry.svg | Hai chữ F màu xanh lá đối xứng qua trục thẳng đứng ở giữa, giống như ảnh phản chiếu qua gương.
 videos:
   - BoniQ8bEzk4 | Nhận biết trục đối xứng trong các hình phẳng quen thuộc.
+  - H1VIzN44tjg | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-6-tap-mot.4699854777
 ---

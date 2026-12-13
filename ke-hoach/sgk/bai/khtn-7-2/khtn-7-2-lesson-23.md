@@ -5,6 +5,7 @@ images:
   - Tsuga canadensis2.jpg | Tán cây cao che một phần ánh sáng khiến cây ở tầng dưới nhận được lượng ánh sáng khác với cây ngoài khoảng trống.
 videos:
   - 3X7GiS8EwR4 | Đối chiếu tác động của ánh sáng, nước, nhiệt độ và carbon dioxide tới quang hợp.
+  - PmeFI5TDqrg | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-khoa-hoc-tu-nhien-7.4700027658
 ---

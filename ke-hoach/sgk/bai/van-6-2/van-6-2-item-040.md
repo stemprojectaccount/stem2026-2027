@@ -5,6 +5,7 @@ nguon: gemini
 timanh: student speaking in class; school presentation
 images:
 videos:
+  - Q4YsnztquaU | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Biết cách trình bày ý kiến rõ ràng về một hiện tượng đời sống.

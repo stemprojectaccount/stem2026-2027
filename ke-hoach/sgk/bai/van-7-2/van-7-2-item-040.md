@@ -5,6 +5,8 @@ nguon: gemini
 timanh: teenage students discussing; student writing essay
 images:
 videos:
+  - hmHtvoc8GR4 | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - UIFfYqL-DMk | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nắm vững cách viết bài văn nghị luận trình bày ý kiến phản đối về một vấn đề trong đời sống.

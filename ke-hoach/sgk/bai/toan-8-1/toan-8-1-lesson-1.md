@@ -4,6 +4,7 @@ title: Đơn thức
 images:
 videos:
   - TC0pph9uBe4 | Luyện thu gọn đơn thức nhiều biến, tìm bậc và nhận biết các đơn thức đồng dạng.
+  - pfgFGbpxS4s | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-8-tap-mot.4700097446
 ---

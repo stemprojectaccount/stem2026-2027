@@ -4,6 +4,7 @@ title: Phép nhân và phép chia phân số
 images:
 videos:
   - i33VsvktAek | Tổng hợp cách nhân, chia phân số và tìm phân số nghịch đảo.
+  - 2Fl1t12JCwY | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-6-tap-hai.4699864675
 ---

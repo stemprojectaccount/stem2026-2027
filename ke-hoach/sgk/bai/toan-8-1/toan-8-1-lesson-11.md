@@ -5,6 +5,7 @@ images:
   - Isosceles trapezoid.svg | Hình thang cân có hai đáy nằm ngang song song; đường nét đứt màu đen là trục đối xứng thẳng đứng đi qua trung điểm hai đáy.
 videos:
   - zN-xw_-Ihi0 | Nhận biết hình thang cân qua góc ở đáy hoặc hai đường chéo.
+  - osL6P2oXUvc | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-8-tap-mot.4700097446
 ---

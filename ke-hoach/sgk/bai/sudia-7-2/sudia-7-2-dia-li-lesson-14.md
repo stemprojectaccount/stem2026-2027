@@ -6,6 +6,7 @@ timanh: North America physical map; Rocky Mountains landscape
 images:
 videos:
   - vBNZHPU21zs | Bài giảng cùng bài trên YouTube.
+  - XDaD5zRBbwA | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nêu được đặc điểm các khu vực địa hình chính của Bắc Mỹ.

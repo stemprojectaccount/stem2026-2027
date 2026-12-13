@@ -4,6 +4,8 @@ title: Con hổ có nghĩa (Vũ Trinh)
 timanh: Indochinese tiger; tiger in forest
 images:
 videos:
+  - NtitHVyzfAg | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - HjraDjdLlgk | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Kể lại được hai câu chuyện về hổ đền ơn và so sánh mức độ đền ơn.

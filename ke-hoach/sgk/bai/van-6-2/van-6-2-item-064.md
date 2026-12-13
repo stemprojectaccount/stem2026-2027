@@ -5,6 +5,7 @@ nguon: gemini
 timanh: book cover; reading a book
 images:
 videos:
+  - PdA2g_H3jcA | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nắm được cách giới thiệu và nêu cảm nhận về một cuốn sách yêu thích.

@@ -5,6 +5,8 @@ nguon: gemini
 timanh: Native American leader speaking; nature and environment protection
 images:
 videos:
+  - 4Y2ljkTY1Ms | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - IwW3KF0kbkg | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Hiểu được nội dung và ý nghĩa sâu sắc của văn bản Diễn từ ứng khẩu của thủ lĩnh da đỏ Xi-át-tơn.

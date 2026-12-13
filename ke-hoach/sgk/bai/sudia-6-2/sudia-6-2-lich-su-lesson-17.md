@@ -5,6 +5,7 @@ timanh: betel chewing Vietnam; banh chung
 images:
 videos:
   - HiQful_7-do | Giảng cách người Việt giữ tiếng nói, phong tục suốt thời Bắc thuộc.
+  - zmchX8v2hUQ | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nêu được những nét văn hoá người Việt giữ được suốt thời Bắc thuộc.

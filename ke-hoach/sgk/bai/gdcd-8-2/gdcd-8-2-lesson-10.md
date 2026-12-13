@@ -4,6 +4,7 @@ title: Quyền và nghĩa vụ lao động của công dân
 timanh: factory workers Vietnam; signing employment contract
 images:
 videos:
+  - Lco5Q6pbPMQ | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nêu được quyền, nghĩa vụ lao động của công dân.

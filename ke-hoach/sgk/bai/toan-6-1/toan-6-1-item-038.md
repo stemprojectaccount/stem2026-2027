@@ -5,6 +5,7 @@ images:
   - Casio Calculator.jpg | Ví dụ máy tính khoa học Casio với bàn phím số và các phím phép tính; vị trí phím thay đổi tùy mẫu.
 videos:
   - 9GqVHJJHIRA | Hướng dẫn thao tác máy tính cầm tay trong chương trình Toán 6.
+  - UWDtB904tF8 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-6-tap-mot.4699854777
 ---

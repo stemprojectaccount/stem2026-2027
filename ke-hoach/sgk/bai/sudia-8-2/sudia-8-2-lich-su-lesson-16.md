@@ -4,6 +4,8 @@ title: Việt Nam dưới thời Nguyễn (nửa đầu thế kỉ XIX)
 timanh: Imperial City Hue; Nine Tripod Cauldrons Hue
 images:
 videos:
+  - SunxipJUutY | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - vG4C_0WbsN0 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nêu được sự thành lập nhà Nguyễn và nét chính về kinh tế, xã hội, văn hoá nửa đầu thế kỉ XIX.

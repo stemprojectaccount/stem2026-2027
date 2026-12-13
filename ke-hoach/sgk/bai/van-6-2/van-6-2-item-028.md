@@ -5,6 +5,8 @@ nguon: gemini
 timanh: poor boy; vietnamese fairy tale
 images:
 videos:
+  - nkvZc8SJ0PE | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - oqpaarQf_S0 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Hiểu được nội dung và nghệ thuật của truyện cổ tích Sọ Dừa.

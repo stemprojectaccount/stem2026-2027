@@ -5,6 +5,7 @@ timanh: Saint Giong statue; Phu Dong temple
 images:
 videos:
   - SqYmodOwKAs | Bài giảng đi theo từng phần của truyện Thánh Gióng, xem để nắm cốt truyện và các chi tiết kì ảo.
+  - PUtZgeCVTV4 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Kể lại được truyện Thánh Gióng theo bốn chặng chính.

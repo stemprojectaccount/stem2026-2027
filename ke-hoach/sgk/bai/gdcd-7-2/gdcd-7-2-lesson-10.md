@@ -5,6 +5,7 @@ nguon: gemini
 timanh: family responsibilities; Vietnamese family
 images:
 videos:
+  - 8BUOvEJngn0 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nêu được quyền và nghĩa vụ của công dân trong gia đình theo quy định của pháp luật.

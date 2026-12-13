@@ -5,6 +5,7 @@ timanh: student studying desk; rice farmers Vietnam
 images:
 videos:
   - XPVK0S__2_k | Giảng lại cả bài, hợp để nghe trước khi em lập kế hoạch rèn luyện.
+  - sn_gvkb0Sco | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Phân biệt được siêng năng và kiên trì, nhận ra biểu hiện của hai đức tính này.

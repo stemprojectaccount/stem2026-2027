@@ -5,6 +5,7 @@ timanh: student giving presentation; children reading books library
 images:
 videos:
   - czJdve5odHg | Hướng dẫn cách chuẩn bị và trình bày bài giới thiệu sách.
+  - C4OYPSVCr2Y | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Chuẩn bị được bài nói khoảng 3–5 phút giới thiệu một cuốn truyện lịch sử.

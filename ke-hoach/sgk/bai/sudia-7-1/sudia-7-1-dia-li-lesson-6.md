@@ -6,6 +6,7 @@ timanh: Asia population density; Asian cultural diversity
 images:
 videos:
   - 69bEiU_hA_w | Bài giảng cùng bài trên YouTube.
+  - 9AT9QbIG23M | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 ---
 ## Mục tiêu
 - Nêu được đặc điểm quy mô và gia tăng dân số của châu Á.

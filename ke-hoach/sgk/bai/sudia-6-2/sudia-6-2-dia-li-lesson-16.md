@@ -6,6 +6,7 @@ timanh: air temperature weather; clouds and rain
 images:
 videos:
   - 7Kk7HXZB-Sg | Bài giảng cùng bài trên YouTube.
+  - lMznHcyziGY | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nêu được khái niệm nhiệt độ không khí và cách đo nhiệt độ.

@@ -5,6 +5,7 @@ timanh: white wagtail bird; river sandbank
 images:
 videos:
   - C0lqz4e9W3c | Bài giảng riêng về truyện này, giúp em theo dõi sự việc và hai nhân vật.
+  - 1ASTz8n1_Pc | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Tóm tắt được truyện và nêu được tính cách của hai anh em Mên, Mon.

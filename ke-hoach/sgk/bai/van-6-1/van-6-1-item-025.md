@@ -4,6 +4,8 @@ title: Trình bày ý kiến về một vấn đề trong đời sống gia đì
 nguon: gemini
 images:
 videos:
+  - kEJZHQYd0e0 | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - WyzSjyPH1Sw | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Biết cách trình bày ý kiến rõ ràng về một vấn đề trong đời sống gia đình.

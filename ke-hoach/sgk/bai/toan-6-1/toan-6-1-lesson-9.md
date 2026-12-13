@@ -2,8 +2,13 @@
 id: toan-6-1-lesson-9
 title: Dấu hiệu chia hết
 images:
+  - Odd even.png | Bảng số thể hiện các ô màu xanh và đỏ để phân biệt số lẻ và số chẵn.
+  - Street sign at Sonning Common, Oxfordshire - geograph.org.uk - 1048787.jpg | Biển báo chỉ dẫn ghi các số lẻ và số chẵn hướng về hai phía khác nhau.
+  - House numbers odd and even.svg | Sơ đồ minh họa cách phân chia và đánh số nhà chẵn lẻ trên đường phố.
+  - THE STATE OF OREGON WAS THE FIRST TO GO TO A SYSTEM OF ODD AND EVEN NUMBERS DURING THE GASOLINE CRISIS IN THE FALL... - NARA - 555489.jpg | Biển báo trước trạm xăng thông báo chỉ phục vụ các xe có biển số chẵn.
 videos:
   - Mrw1giZyqX8 | Luyện các dấu hiệu chia hết cho 2, 5, 3 và 9.
+  - eswgDz3tmS0 | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-6-tap-mot.4699854777
 ---

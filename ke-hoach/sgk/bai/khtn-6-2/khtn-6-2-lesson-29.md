@@ -5,6 +5,7 @@ images:
   - Coronavirus. SARS-CoV-2.png | Mô hình một virus có lớp vỏ ngoài mang gai. Các virus khác có thể có hình dạng và lớp bao khác.
 videos:
   - SfWFj9FCMP8 | Nhận biết cấu tạo chung của virus và phân biệt virus với vi khuẩn.
+  - qZxCylGryNg | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-khoa-hoc-tu-nhien-6.4699875855
 ---

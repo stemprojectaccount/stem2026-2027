@@ -6,6 +6,7 @@ timanh: europe nature; environmental protection
 images:
 videos:
   - QCwi0y2sMik | Bài giảng cùng bài trên YouTube.
+  - 3B695eG96bE | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Hiểu được việc khai thác và sử dụng tài nguyên thiên nhiên tại châu Âu.

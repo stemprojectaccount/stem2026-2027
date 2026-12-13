@@ -5,6 +5,7 @@ images:
   - Segment AB.svg | Đoạn thẳng AB có hai đầu mút A và B, khác đường thẳng kéo dài vô hạn.
 videos:
   - nfZye5NoXzk | Học cách nhận biết và đo độ dài đoạn thẳng.
+  - rY44jidrooE | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-6-tap-hai.4699864675
 ---

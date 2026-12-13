@@ -6,6 +6,7 @@ timanh: character analysis mind map; literature essay structure
 images:
 videos:
   - YW-g1_sUs3E | Bài giảng cùng bài trên YouTube.
+  - ffrGEgNGLoM | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nhận biết kiểu bài văn phân tích đặc điểm nhân vật trong tác phẩm văn học.

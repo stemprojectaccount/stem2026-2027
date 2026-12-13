@@ -5,6 +5,7 @@ nguon: gemini
 timanh: historical figure memorial; Vietnamese history museum
 images:
 videos:
+  - KYYE5mNHiR0 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Hiểu yêu cầu của bài văn kể lại sự việc có thật liên quan đến một nhân vật lịch sử.

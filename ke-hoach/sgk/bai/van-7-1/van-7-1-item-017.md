@@ -5,6 +5,7 @@ timanh: Ochna integerrima flowers; Truong Son trail
 images:
 videos:
   - BG6_0zrQOpc | Giảng kĩ hình ảnh người lính trong bài thơ và cách gieo vần bốn chữ.
+  - Iq-VaEJcMmg | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nêu được câu chuyện về người lính được kể trong bài thơ.

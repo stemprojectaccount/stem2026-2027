@@ -4,6 +4,8 @@ title: Local community
 timanh: Bat Trang pottery; conical hat making
 images:
 videos:
+  - zJXDCis64a0 | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - 0Qk5eket0t4 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Dùng được từ vựng về người và nghề ở địa phương em.

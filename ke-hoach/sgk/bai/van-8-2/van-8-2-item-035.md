@@ -5,6 +5,8 @@ nguon: gemini
 timanh: reading literature concept; open book imagination
 images:
 videos:
+  - tkjSoYbrl54 | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - 6XoheOgWUVU | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Hiểu được quan niệm của tác giả Trần Đình Sử: đọc văn là một cuộc chơi tìm ý nghĩa, người đọc cùng sáng tạo với nhà văn.

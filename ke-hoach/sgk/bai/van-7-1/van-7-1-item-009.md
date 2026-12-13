@@ -4,6 +4,8 @@ title: Tóm tắt văn bản theo những yêu cầu khác nhau về độ dài
 timanh: starfruit tree; student writing notebook
 images:
 videos:
+  - VC4a9JlgZaE | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - Viqqw1U7YIE | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nêu được yêu cầu của một văn bản tóm tắt và các bước thực hiện.

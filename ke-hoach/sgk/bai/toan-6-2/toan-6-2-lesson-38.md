@@ -5,6 +5,7 @@ images:
   - Daten sammeln.png | Hình minh họa việc thu thập và tập hợp nhiều nguồn thông tin.
 videos:
   - JCawJRSCZqY | Kiến thức nền về kiểu dữ liệu, cách thu thập và kiểm tra tính hợp lí.
+  - pblLELgg8p8 | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-6-tap-hai.4699864675
 ---

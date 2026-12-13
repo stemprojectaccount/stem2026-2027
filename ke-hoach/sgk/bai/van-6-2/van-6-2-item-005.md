@@ -5,6 +5,7 @@ timanh: Ba Vi mountain; Red River Delta flood
 images:
 videos:
   - Enlzxz5KXTc | Bài giảng phân tích cuộc kén rể và cuộc giao tranh giữa hai vị thần trong truyện.
+  - WtK_4c_fYjE | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Kể lại được truyện Sơn Tinh, Thuỷ Tinh theo trình tự các sự việc.

@@ -4,6 +4,7 @@ title: Phong trào yêu nước chống Pháp ở Việt Nam từ đầu thế k
 timanh: Phan Boi Chau; Long Bien Bridge
 images:
 videos:
+  - vkBFLQgLH8c | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nêu được tác động của cuộc khai thác thuộc địa lần thứ nhất đối với xã hội Việt Nam.

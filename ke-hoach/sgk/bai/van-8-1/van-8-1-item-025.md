@@ -6,6 +6,7 @@ timanh: traditional product vietnam; cultural heritage discussion
 images:
 videos:
   - 21nSza2xXto | Bài giảng cùng bài trên YouTube.
+  - 51rGWrRA-wE | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Biết cách trình bày ý kiến rõ ràng về một sản phẩm văn hoá truyền thống.

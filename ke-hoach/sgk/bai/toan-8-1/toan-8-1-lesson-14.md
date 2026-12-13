@@ -6,6 +6,7 @@ images:
   - Quadrilaterals.svg | Đối chiếu hình thoi, hình chữ nhật và hình vuông ở hàng dưới qua màu cạnh và dấu góc vuông.
 videos:
   - 7ausuuIn-UI | Dùng cạnh, góc và đường chéo để nhận biết hình thoi và hình vuông.
+  - 0DAk8fFgMZs | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-8-tap-mot.4700097446
 ---

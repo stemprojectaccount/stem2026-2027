@@ -5,6 +5,7 @@ timanh: simple electric circuit; parabola graph
 images:
 videos:
   - X8cd9ZnL3E0 | Bài giảng thao tác trên phần mềm mô phỏng và rút ra kiến thức sau mỗi lần thử.
+  - 0UfsUj5akwA | Bài giảng trên kênh VietJack THPT Official.
 ---
 ## Mục tiêu
 - Thao tác được với một phần mềm mô phỏng: đổi thông số, chạy thử, ghi kết quả.

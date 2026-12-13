@@ -5,6 +5,7 @@ images:
   - Plant cell structure-en.svg | Mô hình tế bào thực vật. Chú ý thành bao ngoài, không bào lớn màu xanh lam và các lục lạp màu xanh lục.
 videos:
   - TpA_Gy49xWQ | So sánh tế bào nhân sơ với tế bào nhân thực và nhận diện các thành phần chính.
+  - 8hnVKVXncSQ | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-khoa-hoc-tu-nhien-6.4699875855
 ---

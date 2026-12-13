@@ -5,6 +5,7 @@ timanh: Ba Vi mountain Vietnam; Red River flood
 images:
 videos:
   - O6pblOnADEo | Giảng bài thơ và so sánh với truyền thuyết quen thuộc.
+  - 6iecPVSr0_w | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Kể lại được câu chuyện trong bài thơ và nhận xét được cách khắc hoạ hai vị thần.

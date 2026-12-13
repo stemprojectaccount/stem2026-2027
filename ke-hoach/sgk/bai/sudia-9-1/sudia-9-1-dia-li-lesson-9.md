@@ -5,6 +5,7 @@ nguon: gemini
 timanh: industrial zone map; factory cluster Vietnam
 images:
 videos:
+  - zTgGNpgTbXM | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Biết cách đọc và phân tích bản đồ hoặc lược đồ về các hình thức tổ chức lãnh thổ công nghiệp ở nước ta.

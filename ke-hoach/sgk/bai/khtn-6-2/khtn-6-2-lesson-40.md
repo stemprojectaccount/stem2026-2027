@@ -5,6 +5,7 @@ images:
   - Queen Mary's Auxilary Army Corps tug-o-war, 3 August 1918 (cropped).jpg | Hai đội cùng kéo một sợi dây theo hai chiều ngược nhau. Hãy xác định vật nào chịu lực kéo của mỗi đội.
 videos:
   - RnaWWuVg_14 | Tìm hiểu tác dụng đẩy, kéo và những thay đổi lực có thể gây ra cho vật.
+  - OmDshL61fH8 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-khoa-hoc-tu-nhien-6.4699875855
 ---

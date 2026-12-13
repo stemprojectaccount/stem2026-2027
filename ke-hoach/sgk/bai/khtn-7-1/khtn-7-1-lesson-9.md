@@ -5,6 +5,7 @@ images:
   - Stoppuhr digital noBG.jpg | Đồng hồ bấm giây điện tử dùng để đo khoảng thời gian vật đi từ vạch đầu tới vạch cuối.
 videos:
   - vfZduKkwCV8 | Xem cách phối hợp dụng cụ đo quãng đường và thời gian trong một phép đo tốc độ.
+  - U575VS_IO4Q | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-khoa-hoc-tu-nhien-7.4700027658
 ---

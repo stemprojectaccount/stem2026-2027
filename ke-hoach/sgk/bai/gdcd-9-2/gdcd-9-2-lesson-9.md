@@ -6,6 +6,7 @@ timanh: legal violation scales; courtroom gavel law
 images:
 videos:
   - 1gAhNZqut3M | Bài giảng cùng bài trên YouTube.
+  - mD8BC4CaYk0 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Hiểu thế nào là vi phạm pháp luật và các loại vi phạm pháp luật phổ biến.

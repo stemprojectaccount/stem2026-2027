@@ -5,6 +5,7 @@ images:
   - Tomato leaf stomate 1-color.jpg | Khí khổng trên lá cà chua nhìn dưới kính hiển vi. Khe ở giữa hai tế bào là đường khí đi qua.
 videos:
   - wgEpMxem0HM | So sánh đường đi của khí qua lá cây với đường đi của khí trong hệ hô hấp người.
+  - ert-ca0t_aA | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-khoa-hoc-tu-nhien-7.4700027658
 ---

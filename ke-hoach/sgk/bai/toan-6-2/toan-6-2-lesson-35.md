@@ -5,6 +5,7 @@ images:
   - Midpoint.svg | Điểm M nằm giữa A và B và chia đoạn AB thành hai đoạn có độ dài bằng nhau.
 videos:
   - FtVG_MJofKM | Hướng dẫn nhận biết, xác định và tính độ dài liên quan đến trung điểm.
+  - s2E2RGy1Tlo | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-6-tap-hai.4699864675
 ---

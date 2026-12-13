@@ -4,6 +4,8 @@ title: Đại Việt thời Lê sơ (1428 – 1527)
 timanh: doctoral stelae Temple of Literature; Le Thanh Tong
 images:
 videos:
+  - 03MH8u5KeP8 | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - tYM-36kdWco | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Mô tả được cách nhà Lê sơ tổ chức nhà nước, luật pháp và phát triển kinh tế.

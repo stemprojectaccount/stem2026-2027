@@ -6,6 +6,7 @@ images:
   - 2016 Busola.JPG | La bàn có kim nam châm quay tự do trên mặt chia hướng.
 videos:
   - i8P4cPHCFhI | Tìm hiểu cách nhận biết từ trường bằng kim nam châm và mô tả đường sức từ.
+  - r-rhNJBmxN4 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-khoa-hoc-tu-nhien-7.4700027658
 ---

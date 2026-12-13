@@ -4,6 +4,8 @@ title: Healthy living
 timanh: fresh vegetables market; lip balm
 images:
 videos:
+  - v3SFetA6V_k | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - ChbaZtRwsi0 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nói được thói quen tốt, thói quen xấu cho sức khoẻ và đưa ra lời khuyên.

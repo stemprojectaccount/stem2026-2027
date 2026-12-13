@@ -5,6 +5,7 @@ images:
   - E. coli Bacteria (7316101966).jpg | Ảnh hiển vi điện tử cho thấy các tế bào vi khuẩn E. coli có dạng que ngắn.
 videos:
   - GvpHmSmcFCI | Tìm hiểu hình dạng, cấu tạo và vai trò của vi khuẩn quanh ta.
+  - xywBFzZ3Y_Q | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-khoa-hoc-tu-nhien-6.4699875855
 ---

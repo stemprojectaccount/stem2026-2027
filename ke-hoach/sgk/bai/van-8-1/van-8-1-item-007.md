@@ -5,6 +5,7 @@ timanh: Viet Bac mountains Vietnam; palm forest Phu Tho
 images:
 videos:
   - Q6Ds8K8kiwM | Giảng hoàn cảnh ra đời và từng hình ảnh trong bài thơ.
+  - Vpb-6VZhIjk | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nêu được hoàn cảnh ra đời và cảm xúc chính của bài thơ.

@@ -6,6 +6,7 @@ timanh: people talking; group of students
 images:
 videos:
   - s-1gGRl4_4M | Bài giảng cùng bài trên YouTube.
+  - nv8D6hul7Tw | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Hiểu nội dung và ý nghĩa văn bản Xem người ta kìa của tác giả Lạc Thanh.

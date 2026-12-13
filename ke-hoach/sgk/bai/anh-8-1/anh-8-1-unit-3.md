@@ -4,6 +4,8 @@ title: Teenagers
 timanh: teenagers using smartphones; school chess club
 images:
 videos:
+  - E6q81eeaVdg | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - E5-lj0F2XP0 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Dùng được từ vựng về mạng xã hội, câu lạc bộ và áp lực của tuổi teen.

@@ -6,6 +6,7 @@ timanh: earth biomes map; natural zones globe
 images:
 videos:
   - rIZIzEUvKvg | Bài giảng cùng bài trên YouTube.
+  - zUDnQn61_MU | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Kể tên được các đới thiên nhiên chính trên Trái Đất theo vĩ độ.

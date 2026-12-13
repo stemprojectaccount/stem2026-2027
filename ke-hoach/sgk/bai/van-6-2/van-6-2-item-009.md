@@ -4,6 +4,7 @@ title: Viết bài văn thuyết minh thuật lại một sự kiện
 timanh: Vietnamese village festival; tug of war festival Vietnam
 images:
 videos:
+  - cNlpFlCQl0I | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Lập được dàn ý cho bài văn thuyết minh thuật lại một sự kiện (một sinh hoạt văn hoá).

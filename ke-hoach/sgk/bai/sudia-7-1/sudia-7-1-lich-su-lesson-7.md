@@ -4,6 +4,8 @@ title: Vương quốc Lào
 timanh: Pha That Luang; Plain of Jars Laos
 images:
 videos:
+  - eFgcL7gXXhA | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - J01rLbfgQEs | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Trình bày được quá trình hình thành và phát triển của Vương quốc Lào, nhất là thời Lan Xang.

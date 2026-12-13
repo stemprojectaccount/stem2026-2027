@@ -6,6 +6,7 @@ timanh: Asia map; Asian mountains
 images:
 videos:
   - cfP0VrvJVEU | Bài giảng cùng bài trên YouTube.
+  - PsKI9RwGV_8 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nêu được vị trí địa lí và kích thước của châu Á trên bản đồ thế giới.

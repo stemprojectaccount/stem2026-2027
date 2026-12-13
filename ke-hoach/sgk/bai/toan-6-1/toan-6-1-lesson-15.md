@@ -2,8 +2,14 @@
 id: toan-6-1-lesson-15
 title: Quy tắc dấu ngoặc
 images:
+  - Parenthesis under.svg | Hình ảnh ký hiệu dấu ngoặc giúp học sinh nhớ quy tắc nhóm các số hạng với nhau.
+  - Nested set V4; elements in Hasse diagram.svg | Sơ đồ các tập hợp con lồng nhau minh họa cách thức nhóm các phần tử trong ngoặc.
+  - Set of 17th century nested brass weights. Wellcome L0057064.jpg | Bộ cốc đồng cổ đặt lồng vào nhau giống như cấu trúc các phép tính trong ngoặc.
+  - Set of 17th century nested brass weights. Wellcome L0057063.jpg | Các cốc đồng rời nhau sau khi bỏ ra ngoài gợi ý thao tác bỏ dấu ngoặc khi tính toán.
+  - A stack of nested attached lid containers (ALCs) on a platform trolley.jpg | Các thùng nhựa màu xanh xếp chồng lên nhau minh họa các nhóm tính toán lồng ghép.
 videos:
   - vG8StiRSEpc | Luyện bỏ dấu ngoặc khi phía trước là dấu cộng hoặc dấu trừ.
+  - 2n7WFk4lxLo | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-6-tap-mot.4699854777
 ---

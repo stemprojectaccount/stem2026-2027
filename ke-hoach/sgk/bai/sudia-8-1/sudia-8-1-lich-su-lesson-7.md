@@ -4,6 +4,8 @@ title: Khởi nghĩa nông dân ở Đàng Ngoài thế kỉ XVIII
 timanh: Tam Dao mountains; Dien Bien Muong Thanh valley
 images:
 videos:
+  - q_4u9ZLztgY | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - gG9Csmjad80 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Giải thích được vì sao nông dân Đàng Ngoài nổi dậy ở thế kỉ XVIII.

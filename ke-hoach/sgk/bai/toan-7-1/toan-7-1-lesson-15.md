@@ -5,6 +5,7 @@ images:
   - Basic right triangle.svg | Hai cạnh gặp nhau ở ô vuông đỏ là hai cạnh góc vuông. Cạnh nghiêng đối diện góc vuông là cạnh huyền.
 videos:
   - WpPEE7pwOlM | Chọn trường hợp bằng nhau dựa vào cạnh huyền, cạnh góc vuông và góc nhọn.
+  - wJD786YMm8w | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-7-tap-mot.4714106181
 ---

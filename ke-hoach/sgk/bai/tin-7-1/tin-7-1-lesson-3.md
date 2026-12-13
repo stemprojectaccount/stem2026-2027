@@ -5,6 +5,7 @@ timanh: external hard drive; USB flash drive
 images:
 videos:
   - HuEz8UY3sn8 | Giảng đúng bài này theo sách Kết nối tri thức, có phần sao lưu và mật khẩu.
+  - IRWYkSjMclM | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Đặt tên và sắp xếp được tệp, thư mục để tìm lại nhanh.

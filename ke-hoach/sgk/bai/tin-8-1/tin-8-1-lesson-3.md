@@ -6,6 +6,7 @@ timanh: digital information search; online search skills
 images:
 videos:
   - 0wLKpnhX4_o | Bài giảng cùng bài trên YouTube.
+  - 4KEJHyBoAAA | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Biết dùng từ khóa để tìm thông tin số trên Internet.

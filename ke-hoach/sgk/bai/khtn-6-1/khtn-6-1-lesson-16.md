@@ -5,6 +5,7 @@ images:
   - Emulsions (2x2).svg | Hai chất lỏng phân lớp và trạng thái một chất phân tán thành giọt nhỏ trong chất kia.
 videos:
   - ME7wamDMzDc | Phân biệt dung dịch, huyền phù và nhũ tương bằng những dấu hiệu quan sát được.
+  - iFOdibLt6SY | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-khoa-hoc-tu-nhien-6.4699875855
 ---

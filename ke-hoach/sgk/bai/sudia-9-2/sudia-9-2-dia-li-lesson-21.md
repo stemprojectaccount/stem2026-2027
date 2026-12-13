@@ -6,6 +6,7 @@ timanh: ocean shipping cargo; modern fishing boat
 images:
 videos:
   - KpiAcFzvwDg | Bài giảng cùng bài trên YouTube.
+  - XNsaNtG1cSU | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Trình bày được các ngành kinh tế biển trọng điểm và tình hình phát triển của chúng ở nước ta.

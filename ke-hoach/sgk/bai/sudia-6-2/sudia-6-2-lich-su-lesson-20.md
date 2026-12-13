@@ -5,6 +5,7 @@ timanh: Oc Eo culture artifacts; Funan Vishnu statue
 images:
 videos:
   - NxGjathoblE | Giảng lịch sử Phù Nam và các hiện vật tìm thấy ở Óc Eo.
+  - 0vzHHHqyQMc | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Trình bày được sự ra đời, phát triển và suy vong của Phù Nam.

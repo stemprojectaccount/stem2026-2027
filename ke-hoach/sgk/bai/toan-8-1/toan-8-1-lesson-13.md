@@ -5,6 +5,7 @@ images:
   - Quadrilateral diagonal test rectangle.svg | Hai đường chéo AC và BD bằng nhau, cắt nhau tại O. Bốn đoạn OA, OB, OC, OD có cùng độ dài.
 videos:
   - W45iQJwy4Ao | Vận dụng tính chất đường chéo hình chữ nhật và trung tuyến trong tam giác vuông.
+  - QZ-KkZLTibU | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-8-tap-mot.4700097446
 ---

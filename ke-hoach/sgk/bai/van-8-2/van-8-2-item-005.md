@@ -4,6 +4,8 @@ title: Lặng lẽ Sa Pa (trích, Nguyễn Thành Long)
 timanh: Sa Pa mountains clouds; mountain weather station
 images:
 videos:
+  - iKCmcmAuy_E | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - WWtC1nFGSgc | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Tóm tắt được cuộc gặp gỡ trong truyện và nêu được vẻ đẹp của anh thanh niên.

@@ -4,6 +4,8 @@ title: My neighbourhood
 timanh: railway station Vietnam; city square Vietnam
 images:
 videos:
+  - 161-bQglAvs | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - mwoSXFYGax4 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Gọi tên được các nơi trong khu phố, biết hỏi và chỉ đường.

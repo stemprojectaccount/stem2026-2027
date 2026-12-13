@@ -6,6 +6,7 @@ timanh: social evils prevention; anti social evils education
 images:
 videos:
   - arrkY_9SzOQ | Bài giảng cùng bài trên YouTube.
+  - PCz4jBrbCTU | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nêu được khái niệm tệ nạn xã hội và một số tệ nạn phổ biến ở lứa tuổi học sinh.

@@ -5,6 +5,7 @@ images:
   - Binomial expansion visualisation.svg | Nhìn hàng thứ ba của hình. Khối cạnh a + b tách thành hai khối lập phương và hai nhóm, mỗi nhóm ba khối hộp chữ nhật.
 videos:
   - 5h41njOqy78 | Luyện bài tập về lập phương của một tổng và lập phương của một hiệu.
+  - YZGl4Uft5XA | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-8-tap-mot.4700097446
 ---

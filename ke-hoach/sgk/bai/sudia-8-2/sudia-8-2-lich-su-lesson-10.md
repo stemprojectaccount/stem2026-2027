@@ -4,6 +4,8 @@ title: Sự hình thành chủ nghĩa đế quốc ở các nước Âu – Mỹ
 timanh: British Empire map; Standard Oil refinery
 images:
 videos:
+  - WeeBOWClqP8 | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - G3Fcz9tUmNg | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nêu được những nét chính về quá trình hình thành chủ nghĩa đế quốc.

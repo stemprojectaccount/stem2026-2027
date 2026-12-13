@@ -6,6 +6,7 @@ timanh: human and nature; environmental impact
 images:
 videos:
   - 94H4mTTjmnk | Bài giảng cùng bài trên YouTube.
+  - L0tDBpAOPcU | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nêu được mối quan hệ hai chiều giữa con người và thiên nhiên.

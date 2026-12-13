@@ -5,6 +5,7 @@ timanh: Sanchi Stupa; Ashoka pillar
 images:
 videos:
   - wrmSahJSrnA | Giảng chế độ đẳng cấp Vác-na và các thành tựu của Ấn Độ cổ đại.
+  - Rgp9g8-TjNs | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nêu được ảnh hưởng của sông Ấn, sông Hằng và nội dung chế độ đẳng cấp Vác-na.

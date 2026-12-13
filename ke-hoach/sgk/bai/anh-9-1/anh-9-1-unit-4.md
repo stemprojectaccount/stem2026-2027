@@ -5,6 +5,8 @@ nguon: gemini
 timanh: historical artifacts; traditional Vietnamese crafts
 images:
 videos:
+  - YhjqzwAAYzo | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - mOk_P-rBxWM | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nắm được từ vựng về di sản, truyền thống và quá khứ.

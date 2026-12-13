@@ -5,6 +5,7 @@ images:
   - Stundenplan.PNG | Thời khoá biểu tiếng Đức có 6 cột (cột đầu ghi giờ học, năm cột sau ghi các ngày từ thứ Hai đến thứ Sáu) và 6 hàng giờ học. Muốn biết tiết nào, em nhìn ô ở chỗ cột ngày và hàng giờ gặp nhau.
 videos:
   - xkx5QYus--4 | Giảng cách tạo bảng, chỉnh hàng, cột, ô trong phần mềm soạn thảo.
+  - RRyfhZcRGUA | Bài giảng trên kênh TTK23 channel.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-tin-hoc-6.4699918592
 ---

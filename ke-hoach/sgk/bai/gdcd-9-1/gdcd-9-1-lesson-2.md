@@ -5,6 +5,7 @@ timanh: children friendship hug; reconciliation handshake
 images:
 videos:
   - f3wmx7xoGU8 | Nghe giảng lại toàn bài về khoan dung.
+  - VrwI5oQ6KY0 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nêu được biểu hiện và giá trị của khoan dung.

@@ -6,6 +6,7 @@ timanh: local natural environment; field trip observation
 images:
 videos:
   - f67yu7TLA_Q | Bài giảng cùng bài trên YouTube.
+  - I-vhv-uOeNo | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Trình bày được các bước tìm hiểu môi trường tự nhiên tại địa phương: chọn địa điểm, quan sát, ghi chép, chụp ảnh, tổng hợp.

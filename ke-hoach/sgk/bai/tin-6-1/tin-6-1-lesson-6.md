@@ -6,6 +6,7 @@ images:
   - Hyperlink example.svg | Từ "jumps" có màu xanh và gạch chân là một liên kết. Đưa chuột vào, con trỏ đổi thành hình bàn tay.
 videos:
   - 8RFY7SanYr0 | Giảng trang web, website, địa chỉ, trình duyệt và cách mở trang.
+  - hAf2XuJe994 | Bài giảng trên kênh TTK23 channel.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-tin-hoc-6.4699918592
 ---

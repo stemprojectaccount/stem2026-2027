@@ -5,6 +5,7 @@ images:
   - Fraction Equivalents.jpg | Các phần được tô màu bằng nhau dù số phần chia khác nhau, minh họa phân số tương đương.
 videos:
   - NS6bj4vIqqA | Tìm hiểu phân số có tử và mẫu nguyên, tính bằng nhau và cách rút gọn.
+  - 3Uydqzt1O1k | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-6-tap-hai.4699864675
 ---

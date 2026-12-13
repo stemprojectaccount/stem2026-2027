@@ -5,6 +5,8 @@ nguon: gemini
 timanh: renewable energy sources; solar panels wind turbines
 images:
 videos:
+  - VQF5jYp4sxU | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - AWqiTzntYYM | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nêu được tên và đặc điểm của một số nguồn năng lượng trong tiếng Anh.

@@ -5,6 +5,7 @@ timanh: robot vacuum cleaner; loop flowchart
 images:
 videos:
   - 7eQssdDo0_Q | Bài giảng trình bày cấu trúc tuần tự, rẽ nhánh, lặp kèm khối lệnh Scratch.
+  - k2Fao09vFvo | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nhận ra được cấu trúc tuần tự, rẽ nhánh, lặp trong một tình huống và trong chương trình.

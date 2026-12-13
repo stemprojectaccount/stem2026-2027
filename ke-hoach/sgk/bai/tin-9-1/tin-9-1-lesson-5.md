@@ -5,6 +5,7 @@ timanh: flight simulator cockpit; solar system model
 images:
 videos:
   - MPYu2NssYqk | Bài giảng giới thiệu phần mềm mô phỏng qua nhiều ví dụ trong học tập và đời sống.
+  - BQFj-nVnung | Bài giảng trên kênh VietJack THPT Official.
 ---
 ## Mục tiêu
 - Nêu được phần mềm mô phỏng là gì và kể được vài ví dụ.

@@ -5,6 +5,7 @@ nguon: gemini
 timanh: Vietnam high-tech agriculture model; Vietnamese farmer smart farming
 images:
 videos:
+  - wpLo2BP6Yl0 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Trình bày được các bước viết một báo cáo ngắn về mô hình sản xuất nông nghiệp có hiệu quả.

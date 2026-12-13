@@ -5,6 +5,7 @@ timanh: coal mine Quang Ninh; bauxite ore
 images:
 videos:
   - 08FyjgEa0lw | Bài giảng đi lần lượt từ đặc điểm chung đến nơi phân bố từng loại khoáng sản
+  - Za5s72Ohwpk | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 ---
 ## Mục tiêu
 - Trình bày được đặc điểm chung và nơi phân bố của một số khoáng sản chủ yếu ở nước ta.

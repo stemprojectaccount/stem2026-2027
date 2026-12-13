@@ -2,8 +2,14 @@
 id: toan-6-1-lesson-6
 title: Luỹ thừa với số mũ tự nhiên
 images:
+  - Exponential growth no name.svg | Đồ thị đường cong thể hiện sự tăng trưởng nhanh của lũy thừa theo số mũ.
+  - Exponential-Growth.png | Biểu đồ đường thể hiện giá trị tăng rất nhanh khi nhân đôi liên tiếp.
+  - Binary tree simplified.svg | Sơ đồ cây nhị phân minh họa các nhánh số học liên kết với nhau.
+  - Binary tree.svg | Sơ đồ cây với các số nguyên kết nối qua các nhánh phân tầng.
+  - Nested un-whole cube in red oak.jpg | Khối hộp gỗ đục lỗ tinh xảo liên quan đến khái niệm lập phương.
 videos:
   - HhEu0rfVclw | Giải thích lũy thừa và quy tắc nhân, chia lũy thừa cùng cơ số.
+  - 0TeUGF-olzY | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-6-tap-mot.4699854777
 ---

@@ -6,6 +6,7 @@ timanh: rain on window; Vietnamese poetry book
 images:
 videos:
   - xD2hpyP7lS8 | Bài giảng cùng bài trên YouTube.
+  - zcmke_Hn-2g | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nhận biết được thể thơ, bố cục và những nét chính về nội dung, nghệ thuật của bài thơ "Tiếng đàn mưa".

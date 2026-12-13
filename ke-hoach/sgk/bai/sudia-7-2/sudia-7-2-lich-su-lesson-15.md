@@ -4,6 +4,8 @@ title: Nước Đại Ngu thời Hồ (1400 – 1407)
 timanh: Citadel of the Ho Dynasty; Ho Dynasty citadel gate
 images:
 videos:
+  - BHvYjKgRlos | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - 0r5fbG_cl6Q | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Trình bày được sự ra đời của nhà Hồ và nội dung chính trong cải cách của Hồ Quý Ly.

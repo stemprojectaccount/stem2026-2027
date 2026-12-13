@@ -5,6 +5,8 @@ nguon: gemini
 timanh: English speaking countries map; flags of English speaking countries
 images:
 videos:
+  - 1NM4utgCCZU | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - 5hMUo0jlbvo | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nêu được tên và vị trí một số nước nói tiếng Anh trên thế giới.

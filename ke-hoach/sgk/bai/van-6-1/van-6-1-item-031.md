@@ -6,6 +6,7 @@ timanh: little match girl illustration; Hans Christian Andersen fairy tale
 images:
 videos:
   - igWfz0M3da4 | Bài giảng cùng bài trên YouTube.
+  - WMniteEglhg | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Hiểu và kể lại được cốt truyện "Cô bé bán diêm", nhận ra các chi tiết hiện thực và mộng tưởng đan xen.

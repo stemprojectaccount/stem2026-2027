@@ -5,6 +5,7 @@ images:
   - Balance à tabac 1850.JPG | Hai đĩa cân và các quả cân dùng để so sánh khối lượng.
 videos:
   - 6f_m822u-40 | Theo dõi cách chọn cân và đọc kết quả đo khối lượng.
+  - YsPwoFo58ck | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-khoa-hoc-tu-nhien-6.4699875855
 ---

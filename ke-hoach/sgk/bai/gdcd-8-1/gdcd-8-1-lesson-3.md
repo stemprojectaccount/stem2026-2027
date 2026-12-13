@@ -5,6 +5,7 @@ timanh: rice transplanting Vietnam; drip irrigation system
 images:
 videos:
   - gpil3wu6qcY | Nghe giảng lại toàn bài về lao động cần cù, sáng tạo.
+  - F5JeKRgKuZo | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nêu được thế nào là cần cù, sáng tạo trong lao động và ý nghĩa của chúng.

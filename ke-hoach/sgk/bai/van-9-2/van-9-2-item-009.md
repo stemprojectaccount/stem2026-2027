@@ -4,6 +4,8 @@ title: Viết truyện kể sáng tạo
 timanh: notebook and pen; writing desk lamp
 images:
 videos:
+  - yUQlIlC1OHI | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - aWihJMicfM4 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Biết yêu cầu và các bước viết một truyện kể sáng tạo.

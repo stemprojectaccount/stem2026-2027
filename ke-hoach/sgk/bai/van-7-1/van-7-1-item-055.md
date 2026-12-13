@@ -5,6 +5,8 @@ nguon: gemini
 timanh: volunteer work community; students sharing ideas
 images:
 videos:
+  - 4BkIrK_r5X4 | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - r7COkfy5cWw | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Biết cách trình bày ý kiến rõ ràng về các hoạt động thiện nguyện vì cộng đồng.

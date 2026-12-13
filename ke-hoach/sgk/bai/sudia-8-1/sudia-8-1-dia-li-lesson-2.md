@@ -5,6 +5,7 @@ timanh: Hoang Lien Son mountains; Mekong Delta aerial
 images:
 videos:
   - lHJgG1b-YEk | Giảng đặc điểm chung và các khu vực địa hình Việt Nam theo bài trong sách.
+  - 0vtfbqKdbZo | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 ---
 ## Mục tiêu
 - Trình bày được các đặc điểm chung của địa hình Việt Nam.

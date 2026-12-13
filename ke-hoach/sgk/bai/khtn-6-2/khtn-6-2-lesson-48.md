@@ -5,6 +5,7 @@ images:
   - The Dam (2890371280).jpg | Nước từ hồ chứa đi qua tua-bin của nhà máy thuỷ điện. Chênh lệch độ cao là điều kiện để khai thác thế năng của nước.
 videos:
   - amRpgxcRKtQ | Theo dõi sự chuyển hoá giữa các dạng năng lượng và vận dụng định luật bảo toàn năng lượng.
+  - R_JANANOhTo | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-khoa-hoc-tu-nhien-6.4699875855
 ---

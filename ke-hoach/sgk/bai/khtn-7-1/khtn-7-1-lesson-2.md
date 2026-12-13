@@ -5,6 +5,7 @@ images:
   - Helium atom QM.svg | Mô hình nguyên tử helium với vùng electron bao quanh và hạt nhân được phóng to để thấy các hạt bên trong.
 videos:
   - gU1Rp1WmybQ | Luyện cách xác định số hạt trong nguyên tử qua bài tập có hướng dẫn.
+  - x-4Wwew8zlI | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-khoa-hoc-tu-nhien-7.4700027658
 ---

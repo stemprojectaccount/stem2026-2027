@@ -5,6 +5,7 @@ timanh: spreadsheet screenshot; LibreOffice Calc
 images:
 videos:
   - PzchlSAQA3g | Giảng đúng bài này theo sách Kết nối tri thức, xem để nhận ra hàng, cột, ô trên màn hình.
+  - d17Ey3w0nTY | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Chỉ ra được hàng, cột, ô, vùng dữ liệu, trang tính và thanh công thức trên màn hình.

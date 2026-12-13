@@ -5,6 +5,8 @@ nguon: gemini
 timanh: music instruments; art gallery
 images:
 videos:
+  - VMwkAJN5lzs | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - legDhilXG9U | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nắm được từ vựng về âm nhạc và nghệ thuật: nhạc cụ, thể loại nhạc, hoạt động nghệ thuật.

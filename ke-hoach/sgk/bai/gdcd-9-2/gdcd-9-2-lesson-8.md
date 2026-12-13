@@ -6,6 +6,7 @@ timanh: smart consumer choices; smart shopping habits
 images:
 videos:
   - 31UTf5gW1FY | Bài giảng cùng bài trên YouTube.
+  - me0ZOl8FzBI | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Hiểu được thế nào là tiêu dùng thông minh và vì sao cần tiêu dùng thông minh.

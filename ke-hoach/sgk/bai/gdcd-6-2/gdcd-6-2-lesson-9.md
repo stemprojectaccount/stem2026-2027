@@ -5,6 +5,7 @@ timanh: Vietnamese passport; Vietnam flag street
 images:
 videos:
   - oJFrQhf-GdA | Giảng lại cả bài, hợp để nghe trước khi xét các trường hợp có quốc tịch Việt Nam.
+  - XVPCA4_jmX4 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nêu được khái niệm công dân và căn cứ xác định công dân nước Cộng hoà xã hội chủ nghĩa Việt Nam.

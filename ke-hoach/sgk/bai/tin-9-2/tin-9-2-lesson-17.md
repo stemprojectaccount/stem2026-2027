@@ -4,6 +4,7 @@ title: Tin học và thế giới nghề nghiệp
 timanh: Margaret Hamilton Apollo; server room technician
 images:
 videos:
+  - hbU50VmtFFI | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nêu được công việc đặc thù và sản phẩm chính của một số nhóm nghề tin học.

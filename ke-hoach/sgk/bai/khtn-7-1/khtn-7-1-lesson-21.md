@@ -5,6 +5,7 @@ images:
   - London Marathon 24.04.2016 - DSC04997 (26015726153).jpg | Khi chạy, cơ bắp sử dụng năng lượng chuyển hoá từ chất dinh dưỡng để co cơ và cơ thể toả nhiệt.
 videos:
   - VKY0Yw0iOh8 | Tìm mối liên hệ giữa các chất sinh vật lấy vào, thải ra và năng lượng dùng cho hoạt động sống.
+  - 196W-YuB__k | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-khoa-hoc-tu-nhien-7.4700027658
 ---

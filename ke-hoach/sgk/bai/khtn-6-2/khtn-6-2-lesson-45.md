@@ -5,6 +5,7 @@ images:
   - Morris-canoe-600.jpg | Thân thuyền dài, hai đầu thuôn hẹp giúp giảm lực cản khi chuyển động dọc theo thân thuyền.
 videos:
   - kPB_v3Bd52U | Tìm hiểu cách dùng lực kế để so sánh lực cản của nước trong những điều kiện khác nhau.
+  - 68VXViArVbE | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-khoa-hoc-tu-nhien-6.4699875855
 ---

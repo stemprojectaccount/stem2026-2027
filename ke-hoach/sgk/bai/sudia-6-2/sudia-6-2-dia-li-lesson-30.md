@@ -5,6 +5,7 @@ nguon: gemini
 timanh: local geography fieldwork; human and nature relationship
 images:
 videos:
+  - 1FaquyrlJOY | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nắm được cách quan sát và thu thập thông tin về mối quan hệ giữa con người và thiên nhiên tại địa phương.

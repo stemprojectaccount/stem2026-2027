@@ -5,6 +5,7 @@ timanh: volunteers cleaning beach; volunteers planting trees
 images:
 videos:
   - cdiKMDIDBZk | Nghe giảng lại toàn bài về hoạt động cộng đồng.
+  - JDn8gAQ4J7A | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nêu được một số hoạt động cộng đồng và vì sao cần tham gia.

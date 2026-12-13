@@ -5,6 +5,8 @@ nguon: gemini
 timanh: lonely tower sea; sad girl sunset
 images:
 videos:
+  - _V8UlPTtuWs | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - hicA9-mdCRQ | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Hiểu được tình cảnh cô đơn và nỗi buồn thương sâu sắc của Thúy Kiều ở lầu Ngưng Bích.

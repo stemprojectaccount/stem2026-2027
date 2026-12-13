@@ -5,6 +5,7 @@ timanh: sticky rice Vietnam dish; Truong Son mountains
 images:
 videos:
   - h7cHi6uDNk4 | Giảng bài thơ theo từng khổ, giúp em thấy mạch cảm xúc của người lính.
+  - KbPH9YWHobk | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nêu được hoàn cảnh gợi nhớ và tình cảm của người con trong bài thơ.

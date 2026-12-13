@@ -4,6 +4,8 @@ title: Ethnic groups of viet nam
 timanh: Rong house Kon Tum; terraced rice fields Vietnam
 images:
 videos:
+  - QYbb-rAWG0s | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - EkDc7Fz9b9s | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Dùng được từ vựng về nhà ở, trang phục và sinh hoạt của các dân tộc ở Việt Nam.

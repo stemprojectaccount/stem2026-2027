@@ -4,6 +4,7 @@ title: Vùng Đồng bằng sông Hồng
 timanh: Red River Delta rice field; Hanoi skyline
 images:
 videos:
+  - paScg0iNvYQ | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Trình bày được vị trí, điều kiện tự nhiên và đặc điểm dân cư của vùng Đồng bằng sông Hồng.

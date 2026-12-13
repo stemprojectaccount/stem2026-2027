@@ -4,6 +4,8 @@ title: Phong trào Tây Sơn
 timanh: Quang Trung statue; Dong Da mound Hanoi
 images:
 videos:
+  - P3MO9paM09k | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - jIV7dC8Ciuk | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Trình bày được nguyên nhân bùng nổ và các thắng lợi tiêu biểu của phong trào Tây Sơn.

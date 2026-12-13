@@ -5,6 +5,8 @@ nguon: gemini
 timanh: Pauxtopxki Xe đêm; train night reading literature
 images:
 videos:
+  - zAqCo5Re7NA | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - Ea5CYWtnZjk | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Hiểu được nội dung và ý nghĩa của đoạn trích "Xe đêm" qua câu chuyện về một chuyến tàu đêm và những con người trên đó.

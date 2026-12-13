@@ -4,6 +4,8 @@ title: My new school
 timanh: Vietnamese school students; drawing compass
 images:
 videos:
+  - KTSP-_gxlTU | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - xAFqh5Yku-Y | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nói được về đồ dùng, môn học và hoạt động ở trường bằng tiếng Anh.

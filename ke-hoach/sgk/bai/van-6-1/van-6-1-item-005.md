@@ -5,6 +5,7 @@ timanh: red fox portrait; golden wheat field
 images:
 videos:
   - Ej9sWcSYAL0 | Giảng kĩ cuộc trò chuyện giữa hoàng tử bé và con cáo.
+  - Tk2aD35HFbM | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Tóm tắt được cuộc gặp giữa hoàng tử bé và con cáo, hiểu từ "cảm hoá" trong truyện.

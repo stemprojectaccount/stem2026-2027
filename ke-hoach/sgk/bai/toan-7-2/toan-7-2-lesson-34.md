@@ -6,6 +6,7 @@ images:
   - Triangle incenter.svg | Ba đường phân giác chia đôi các góc tại A, B, C và cùng đi qua điểm màu vàng.
 videos:
   - VuygCmu2BrE | So sánh cách dựng và tính chất giao điểm của ba trung tuyến với ba đường phân giác.
+  - 7aVOfcYv6Y0 | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-7-tap-hai.4700015846
 ---

@@ -5,6 +5,7 @@ images:
   - Taxonomic Rank Graph.svg | Các bậc phân loại thu hẹp dần từ nhóm rộng đến nhóm cụ thể qua ví dụ về loài cáo.
 videos:
   - jt8pn8aq308 | Ôn thứ tự các bậc phân loại, cách gọi tên loài và hệ thống năm giới.
+  - CUGnWAufFBk | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-khoa-hoc-tu-nhien-6.4699875855
 ---

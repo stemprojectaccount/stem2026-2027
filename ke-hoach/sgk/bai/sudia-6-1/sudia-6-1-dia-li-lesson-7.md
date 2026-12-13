@@ -6,6 +6,7 @@ timanh: Earth rotation axis; day and night globe
 images:
 videos:
   - 3F3934Q40pg | Bài giảng cùng bài trên YouTube.
+  - 89ApbBrYhQw | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nêu được chiều và thời gian Trái Đất tự quay quanh trục.

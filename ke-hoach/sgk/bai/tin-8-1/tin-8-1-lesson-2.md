@@ -5,6 +5,7 @@ timanh: data center servers; fake news
 images:
 videos:
   - xGF-8cBeTZo | Giảng đúng bài này theo sách Kết nối tri thức, có đặc điểm của thông tin số.
+  - -EOi25Ad0bY | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nêu được các đặc điểm của thông tin số.

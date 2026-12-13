@@ -5,6 +5,7 @@ timanh: Hai Van Pass; Fansipan mountain
 images:
 videos:
   - aAig5CNvKnU | Bài giảng giải thích hai mùa gió và cách khí hậu thay đổi theo từng vùng
+  - O_XOGTgK17g | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 ---
 ## Mục tiêu
 - Trình bày được tính chất nhiệt đới ẩm gió mùa của khí hậu nước ta.

@@ -6,6 +6,7 @@ images:
   - Triangle.Orthocenter.svg | Ba đường cao màu đỏ xuất phát từ các đỉnh và gặp nhau tại trực tâm.
 videos:
   - uP_nd9l0UBE | Nhận biết đường trung trực và đường cao qua điểm xuất phát và dấu vuông góc.
+  - x6U8xK3-M5I | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-7-tap-hai.4700015846
 ---

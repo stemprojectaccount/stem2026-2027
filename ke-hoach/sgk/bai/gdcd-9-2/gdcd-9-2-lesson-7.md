@@ -6,6 +6,7 @@ timanh: student studying room; happy teenager adapting
 images:
 videos:
   - dGyW-bmg6-o | Bài giảng cùng bài trên YouTube.
+  - U0BClLAnNIQ | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Hiểu được ý nghĩa và sự cần thiết của việc thích ứng với thay đổi trong cuộc sống hằng ngày.

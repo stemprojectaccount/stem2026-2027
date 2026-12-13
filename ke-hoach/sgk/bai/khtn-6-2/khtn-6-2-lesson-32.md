@@ -5,6 +5,7 @@ images:
   - Fungi collage.jpg | Các đại diện của giới Nấm có hình dạng khác nhau, từ nấm có mũ đến nấm dạng chén và nấm hiển vi.
 videos:
   - DotXXa0CN68 | So sánh nấm men, nấm mốc và nấm lớn, tìm hiểu vai trò của chúng trong tự nhiên.
+  - _WyL03fSRc4 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-khoa-hoc-tu-nhien-6.4699875855
 ---

@@ -5,6 +5,7 @@ timanh: Scratch programming; algorithm flowchart
 images:
 videos:
   - G22HvXgNx1Q | Bài giảng đi từ lời kể tình huống đến thuật toán rồi đến chương trình Scratch.
+  - f57-AVWDs6w | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Mô tả được một kịch bản đơn giản dưới dạng thuật toán.

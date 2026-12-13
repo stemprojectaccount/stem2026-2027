@@ -4,6 +4,8 @@ title: Đại Việt thời Trần (1226 – 1400)
 timanh: Pho Minh tower Nam Dinh; Yen Tu pagoda; Tran Nhan Tong
 images:
 videos:
+  - DV4-zxJlzeE | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - Alut71_wxow | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Trình bày được sự thành lập và cách tổ chức nhà nước của nhà Trần.

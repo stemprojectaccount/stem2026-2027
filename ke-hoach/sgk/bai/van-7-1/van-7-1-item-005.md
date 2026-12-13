@@ -4,6 +4,8 @@ title: Đi lấy mật (trích Đất rừng phương Nam, Đoàn Giỏi)
 timanh: Apis dorsata honeycomb; melaleuca forest Vietnam
 images:
 videos:
+  - XmWPVsrrjzM | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - 6fpOEzjRrMo | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Kể lại được chuyến đi lấy mật và nêu được nét riêng của An, Cò, tía nuôi.

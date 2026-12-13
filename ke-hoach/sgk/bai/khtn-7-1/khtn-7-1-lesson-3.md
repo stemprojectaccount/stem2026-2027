@@ -5,6 +5,7 @@ images:
   - Graphite-and-diamond-with-scale.jpg | Than chì sẫm màu và kim cương trong suốt đều được cấu tạo từ nguyên tố carbon.
 videos:
   - uz9hsy_Rzs8 | Theo dõi cách nhận biết nguyên tố qua số proton và luyện viết kí hiệu hoá học.
+  - eTIU3kUS6ps | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-khoa-hoc-tu-nhien-7.4700027658
 ---

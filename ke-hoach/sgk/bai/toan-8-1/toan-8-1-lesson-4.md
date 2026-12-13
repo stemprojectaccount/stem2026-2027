@@ -4,6 +4,7 @@ title: Phép nhân đa thức
 images:
 videos:
   - N87r6JXHyJA | Theo dõi cách nhân các đơn thức nhiều biến rồi dùng tính chất phân phối.
+  - 0VXtmXKo03c | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-8-tap-mot.4700097446
 ---

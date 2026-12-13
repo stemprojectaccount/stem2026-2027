@@ -5,6 +5,7 @@ images:
   - Solve-sas.svg | Góc α nằm giữa hai cạnh nét liền. Khi biết hai cạnh ấy và góc xen giữa, ta xác định được cạnh nét đứt.
 videos:
   - mVNSdLNwhBc | Xem cách xác định góc xen giữa hai cạnh trong trường hợp cạnh – góc – cạnh.
+  - wwdd9L43ON0 | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-7-tap-mot.4714106181
 ---

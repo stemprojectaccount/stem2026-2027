@@ -5,6 +5,7 @@ images:
   - Group D8 180.svg | Hình vuông quay nửa vòng quanh tâm; vị trí các đỉnh đối diện hoán đổi.
 videos:
   - hl52yipFOJY | Giải thích cách nhận biết tâm đối xứng và các ví dụ hình học.
+  - SdX9dXN-QcM | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-6-tap-mot.4699854777
 ---

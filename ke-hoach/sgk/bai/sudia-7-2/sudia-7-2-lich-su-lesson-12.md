@@ -4,6 +4,8 @@ title: Cuộc kháng chiến chống quân xâm lược Tống (1075 – 1077)
 timanh: Ly Thuong Kiet; Cau River Bac Ninh
 images:
 videos:
+  - UWuhz93HGuA | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - rLv7o-yBpVQ | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Kể được hai giai đoạn của cuộc kháng chiến chống Tống thời Lý.

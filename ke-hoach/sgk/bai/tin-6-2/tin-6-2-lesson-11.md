@@ -5,6 +5,7 @@ images:
   - Text alignment icons.png | Ba nút căn lề trên thanh công cụ, từ trái sang phải: căn trái (đang được chọn), căn giữa, căn phải.
 videos:
   - Ps-f7eUMcNg | Giảng định dạng đoạn văn bản, định dạng trang và in văn bản.
+  - YeUTTxiWI1E | Bài giảng trên kênh TTK23 channel.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-tin-hoc-6.4699918592
 ---

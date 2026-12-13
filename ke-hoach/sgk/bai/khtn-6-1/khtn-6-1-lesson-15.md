@@ -5,6 +5,7 @@ images:
   - 20201102.Hengnan.Hybrid rice Sanyou-1.6.jpg | Bông lúa mang nhiều hạt thóc. Sau khi bỏ vỏ trấu, ta thu được gạo.
 videos:
   - ypBym7Vf2iQ | Tìm hiểu vai trò của các nhóm chất dinh dưỡng qua thực phẩm quen thuộc.
+  - XDgaEpc-amg | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-khoa-hoc-tu-nhien-6.4699875855
 ---

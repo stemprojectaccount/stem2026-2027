@@ -5,6 +5,8 @@ nguon: gemini
 timanh: traffic safety; road signs
 images:
 videos:
+  - 9whDCfvHTW0 | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - FyLQFV55idk | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nắm được từ vựng về giao thông và phương tiện đi lại.

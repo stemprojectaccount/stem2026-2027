@@ -6,6 +6,7 @@ timanh: South America landscape; Andes mountains nature
 images:
 videos:
   - S41auRZkvxM | Bài giảng cùng bài trên YouTube.
+  - OHla1K3DYN4 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nêu được đặc điểm địa hình và sự phân hóa khí hậu của khu vực Trung và Nam Mỹ.

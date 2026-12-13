@@ -5,6 +5,8 @@ nguon: gemini
 timanh: Vietnamese funny stories; traditional cartoon books
 images:
 videos:
+  - rxKOPRHxQsE | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - zGW4JhO-QFE | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Hiểu được đặc điểm nghệ thuật của truyện cười dân gian Việt Nam qua tiếng cười mua vui và châm biếm sâu sắc.

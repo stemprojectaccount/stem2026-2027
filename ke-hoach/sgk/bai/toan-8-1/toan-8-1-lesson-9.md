@@ -5,6 +5,7 @@ images:
   - Difference of squares visual proof.svg | Hình chữ nhật sau khi ghép có hai kích thước a − b và a + b, gợi cách phân tích hiệu hai bình phương thành tích.
 videos:
   - UuA9GzhWmo4 | Phối hợp đặt nhân tử chung, nhóm hạng tử và dùng hằng đẳng thức.
+  - vkVs3J79cxo | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-8-tap-mot.4700097446
 ---

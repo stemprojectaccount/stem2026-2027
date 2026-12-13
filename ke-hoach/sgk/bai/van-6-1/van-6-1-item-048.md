@@ -6,6 +6,7 @@ timanh: vietnamese folk tale book; traditional story bookshelf
 images:
 videos:
   - okQ10mQSoqI | Bài giảng cùng bài trên YouTube.
+  - -V3rO9KjVjM | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Hiểu được vẻ đẹp và ý nghĩa sâu sắc của bài thơ Chuyện cổ nước mình.

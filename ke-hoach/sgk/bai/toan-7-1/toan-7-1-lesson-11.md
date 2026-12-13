@@ -5,6 +5,7 @@ images:
   - OppositeAngles.svg | Hai góc α và β cùng kề bù với góc γ. Đây là căn cứ để chứng minh hai góc đối đỉnh bằng nhau.
 videos:
   - vWs20szom-0 | Tách giả thiết, kết luận và sắp xếp lí do cho từng bước chứng minh.
+  - SiUpvw7pmyY | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-7-tap-mot.4714106181
 ---

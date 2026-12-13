@@ -4,6 +4,8 @@ title: Công cuộc khai phá vùng đất phía Nam từ thế kỉ XVI đến 
 timanh: Ly Son Island; Ha Tien Vietnam
 images:
 videos:
+  - NckDX2wgBzk | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - Du_6u9dC8-4 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Trình bày được các mốc chính trong quá trình khai phá vùng đất phía Nam.

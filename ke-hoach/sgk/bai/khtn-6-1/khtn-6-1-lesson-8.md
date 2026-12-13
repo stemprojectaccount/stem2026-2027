@@ -5,6 +5,7 @@ images:
   - Mercury Thermometer.jpg | Các vạch trên thang Celsius giúp đọc nhiệt độ theo vị trí đầu cột chất lỏng.
 videos:
   - gdfafc9vRpU | Ôn cách đọc thang nhiệt độ và chọn nhiệt kế phù hợp.
+  - ZNRFpvkTD0A | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-khoa-hoc-tu-nhien-6.4699875855
 ---

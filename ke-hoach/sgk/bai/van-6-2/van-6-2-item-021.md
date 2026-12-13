@@ -6,6 +6,7 @@ timanh: King Thrushbeard fairy tale; angry princess story
 images:
 videos:
   - kf4GSxplEVc | Bài giảng cùng bài trên YouTube.
+  - WA3cAxAVFaI | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Kể lại được diễn biến câu chuyện Vua chích choè.

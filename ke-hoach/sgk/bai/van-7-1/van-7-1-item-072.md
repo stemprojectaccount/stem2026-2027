@@ -5,6 +5,8 @@ nguon: gemini
 timanh: window view; old house architecture
 images:
 videos:
+  - azmmZdzqIuI | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - Tj_oUfJGXeg | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Hiểu được nội dung và ý nghĩa của văn bản Những khuôn cửa dấu yêu.

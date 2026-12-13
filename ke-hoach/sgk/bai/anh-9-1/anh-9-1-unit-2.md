@@ -4,6 +4,8 @@ title: City life
 timanh: Ho Chi Minh City traffic; Hanoi metro train
 images:
 videos:
+  - XDh0PKq-CuQ | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - Szm5IJsBENU | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Dùng được từ vựng về cuộc sống, giao thông và tiện ích ở thành phố.

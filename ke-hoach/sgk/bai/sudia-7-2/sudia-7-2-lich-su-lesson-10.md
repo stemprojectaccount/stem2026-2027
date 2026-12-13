@@ -4,6 +4,8 @@ title: Đại Cồ Việt thời Đinh và Tiền Lê (968 – 1009)
 timanh: Hoa Lu ancient capital; Dinh Tien Hoang temple
 images:
 videos:
+  - nx0kMdxYG3Y | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - BWKdPnti6Co | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Kể được những việc Đinh Bộ Lĩnh và Lê Hoàn đã làm để xây dựng và bảo vệ nền độc lập.

@@ -5,6 +5,7 @@ timanh: spreadsheet formula cell; spreadsheet animation
 images:
 videos:
   - kBGEloWB70w | Giảng đúng bài này theo sách Kết nối tri thức, có thao tác nhập và sao chép công thức.
+  - woRdEcI-LaQ | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Viết được công thức trong ô, dùng địa chỉ ô thay cho số.

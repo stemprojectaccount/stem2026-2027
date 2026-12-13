@@ -6,6 +6,7 @@ timanh: European Union flag; European Union map
 images:
 videos:
   - jCDdGw6sbO0 | Bài giảng cùng bài trên YouTube.
+  - zPVhF-aImA0 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nêu được quá trình hình thành và phát triển của Liên minh châu Âu.

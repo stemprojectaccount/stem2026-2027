@@ -6,6 +6,7 @@ timanh: Nguyen Dang Na; Truyen Nguoi con gai Nam Xuong
 images:
 videos:
   - APqA3PoVCR0 | Bài giảng cùng bài trên YouTube.
+  - Ti-Obk1C3yY | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Hiểu được cách tác giả Nguyễn Đăng Na phân tích "Người con gái Nam Xương" như một bi kịch của con người.

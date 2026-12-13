@@ -6,6 +6,7 @@ timanh: literature and life; books reading community
 images:
 videos:
   - 21nSza2xXto | Bài giảng cùng bài trên YouTube.
+  - 51rGWrRA-wE | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nhận biết yêu cầu và cách trình bày ý kiến về một vấn đề xã hội đặt ra trong đời sống, ở đây là vai trò của văn học với đời sống hiện nay.

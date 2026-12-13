@@ -6,6 +6,7 @@ timanh: Xuan Quynh poetry; children imagination
 images:
 videos:
   - 6CUebm8W-nQ | Bài giảng cùng bài trên YouTube.
+  - 5QtRnxDYSg4 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Hiểu được ý nghĩa nhân văn của bài thơ Chuyện cổ tích về loài người do nhà thơ Xuân Quỳnh sáng tác.

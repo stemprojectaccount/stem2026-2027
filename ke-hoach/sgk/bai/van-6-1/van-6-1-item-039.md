@@ -6,6 +6,7 @@ timanh: kid writing diary; children sharing story
 images:
 videos:
   - RV0XiIxJ7S4 | Bài giảng cùng bài trên YouTube.
+  - COVPcoBpCHU | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Biết cách kể lại một trải nghiệm đáng nhớ của bản thân bằng văn bản tự sự.

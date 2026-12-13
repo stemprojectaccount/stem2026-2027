@@ -5,6 +5,8 @@ nguon: gemini
 timanh: woman in ancient palace; sad traditional poetry
 images:
 videos:
+  - PjQAB50wga8 | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - 3_yJQATLAX4 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Hiểu được tâm trạng sầu muộn và nỗi cô đơn của người cung nữ trong chốn thâm cung.

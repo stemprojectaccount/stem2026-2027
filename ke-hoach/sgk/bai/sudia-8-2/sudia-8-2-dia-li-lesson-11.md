@@ -6,6 +6,7 @@ timanh: south china sea map; vietnamese island beach
 images:
 videos:
   - YV1HQicCcI8 | Bài giảng cùng bài trên YouTube.
+  - EWt39l2-zQs | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 ---
 ## Mục tiêu
 - Trình bày được phạm vi của Biển Đông và xác định trên bản đồ các vùng biển của Việt Nam.

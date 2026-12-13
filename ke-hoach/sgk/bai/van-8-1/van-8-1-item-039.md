@@ -5,6 +5,8 @@ nguon: gemini
 timanh: students discussing; group meeting youth
 images:
 videos:
+  - 5HNvfEibSIg | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - 9k5LdSZlKSE | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Biết cách thảo luận nhóm về ý thức trách nhiệm với cộng đồng của học sinh.

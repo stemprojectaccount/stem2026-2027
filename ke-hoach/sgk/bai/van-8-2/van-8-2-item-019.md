@@ -5,6 +5,8 @@ nguon: gemini
 timanh: Truong Son trail; red leaf poem
 images:
 videos:
+  - lSBWAwSdGpg | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - ffMnJviecms | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nhận biết bối cảnh, nhân vật trữ tình và hình ảnh chính trong bài thơ.

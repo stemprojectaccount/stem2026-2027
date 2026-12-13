@@ -5,6 +5,8 @@ nguon: gemini
 timanh: mother and child reunion; vintage Vietnamese family
 images:
 videos:
+  - SALZsoDrtkM | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - ESFCOOn3sGk | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nhận biết được ngôi kể, tình huống truyện và diễn biến tâm trạng nhân vật trong đoạn trích.

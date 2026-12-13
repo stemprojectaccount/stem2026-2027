@@ -5,6 +5,7 @@ images:
   - Hexagon and 6 equilateral triangles.svg | Chia hình lục giác đều thành sáu tam giác đều có chung một đỉnh ở tâm.
 videos:
   - 9g3WAUockz4 | Nhận dạng và vẽ ba hình đều bằng dụng cụ học tập.
+  - -NSI0IlrjCM | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-6-tap-mot.4699854777
 ---

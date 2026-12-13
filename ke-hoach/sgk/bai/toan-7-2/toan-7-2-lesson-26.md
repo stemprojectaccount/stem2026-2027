@@ -4,6 +4,7 @@ title: Phép cộng và phép trừ đa thức một biến
 images:
 videos:
   - uP423JTMK14 | Đặt các hạng tử cùng bậc thẳng cột và xử lí dấu khi trừ.
+  - aeONZi953Dk | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-7-tap-hai.4700015846
 ---

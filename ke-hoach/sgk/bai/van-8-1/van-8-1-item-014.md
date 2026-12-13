@@ -5,6 +5,7 @@ timanh: Hai Van Pass; Lord Nguyen Hoang
 review: chưa đối chiếu được từng chi tiết của đoạn trích trong SGK, nhờ thầy cô xem lại phần tóm tắt
 images:
 videos:
+  - GEUCUGb2gCA | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Tự đọc được một đoạn truyện lịch sử viết về Nguyễn Hoàng và chỉ ra bối cảnh, nhân vật, ngôn ngữ.

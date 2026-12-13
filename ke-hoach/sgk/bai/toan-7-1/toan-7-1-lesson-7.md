@@ -5,6 +5,7 @@ images:
   - AbsoluteValueDiagram.svg | Khoảng cách từ điểm −3 đến gốc 0 là 3 đơn vị. Dấu ngoặc đỏ đánh dấu khoảng cách ấy.
 videos:
   - UJFrZiG5Pkk | Xác định vị trí số thực và giải thích giá trị tuyệt đối trên trục số.
+  - VyQjQvyJzf4 | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-7-tap-mot.4714106181
 ---

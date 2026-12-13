@@ -6,6 +6,7 @@ timanh: teacher portrait classroom; Kyrgyzstan village landscape
 images:
 videos:
   - iFajIMVVLMo | Bài giảng cùng bài trên YouTube.
+  - Ngsc8MEc0Rc | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Hiểu được nội dung, ý nghĩa của đoạn trích "Người thầy đầu tiên": tình cảm kính trọng, biết ơn của học trò với thầy giáo.

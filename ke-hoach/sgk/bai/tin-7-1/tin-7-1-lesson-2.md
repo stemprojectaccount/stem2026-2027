@@ -5,6 +5,7 @@ timanh: operating system placement; Linux desktop screenshot
 images:
 videos:
   - 6AlJXmiDLJk | Giảng đúng bài này theo sách Kết nối tri thức, có ví dụ hệ điều hành và phần mềm ứng dụng.
+  - G70pG0Q_11Q | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nêu được chức năng của hệ điều hành và của phần mềm ứng dụng.

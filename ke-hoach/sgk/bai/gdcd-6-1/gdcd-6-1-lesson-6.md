@@ -5,6 +5,7 @@ timanh: child mirror reflection; self portrait drawing
 images:
 videos:
   - F3kzXgf2Yjg | Giảng lại cả bài, hợp để nghe trước khi em lập bảng điểm mạnh, điểm yếu của mình.
+  - suB3y-AwTAI | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nêu được thế nào là tự nhận thức bản thân và vì sao cần hiểu mình.

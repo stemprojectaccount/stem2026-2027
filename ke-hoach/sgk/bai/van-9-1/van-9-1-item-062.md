@@ -6,6 +6,7 @@ timanh: classical theatre performance; dramatic stage actors
 images:
 videos:
   - jjCjU7B0FPU | Bài giảng cùng bài trên YouTube.
+  - cGKkEnxOLeU | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Hiểu được nội dung và nghệ thuật của đoạn trích Lơ Xít từ tác giả Coóc-nây.

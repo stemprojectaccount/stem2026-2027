@@ -5,6 +5,7 @@ checked: yes
 images:
 videos:
   - wIEsJK01MT4 | Xem cách chọn tổng hoặc hiệu phù hợp để tìm giá trị chung của dãy tỉ số.
+  - 95iXYfJVRj4 | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-7-tap-hai.4700015846
 ---

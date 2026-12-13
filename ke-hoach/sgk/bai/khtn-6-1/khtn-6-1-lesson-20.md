@@ -5,6 +5,7 @@ images:
   - Cytokinesis eukaryotic mitosis.svg | Ở giai đoạn cuối, tế bào chất được phân chia để hình thành hai tế bào con.
 videos:
   - ylQSyY7ithE | Xem quá trình một tế bào lớn lên rồi phân chia thành hai tế bào con.
+  - wzikalKFgG8 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-khoa-hoc-tu-nhien-6.4699875855
 ---

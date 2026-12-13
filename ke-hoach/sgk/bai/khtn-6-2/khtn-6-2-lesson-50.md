@@ -5,6 +5,7 @@ images:
   - Electrical and Mechanical Services Department Headquarters Photovoltaics.jpg | Các tấm pin quang điện đặt trên mái để nhận ánh sáng mặt trời và tạo điện.
 videos:
   - VlZfoEB6CpQ | So sánh nguồn năng lượng tái tạo và không tái tạo trong sản xuất điện.
+  - 5FT6awEjK7s | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-khoa-hoc-tu-nhien-6.4699875855
 ---

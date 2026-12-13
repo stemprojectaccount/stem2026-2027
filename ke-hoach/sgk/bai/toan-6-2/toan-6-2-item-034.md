@@ -5,6 +5,7 @@ images:
   - Simple bar chart.svg | Mẫu biểu đồ cột đơn. Khi vẽ kết quả khảo sát, mỗi cột ứng với một lựa chọn thể thao.
 videos:
   - 2AyPXB5Dq_A | Xem cách tổ chức khảo sát sở thích thể thao trong hè và trình bày kết quả.
+  - Q8Siby0NMwM | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-6-tap-hai.4699864675
 ---

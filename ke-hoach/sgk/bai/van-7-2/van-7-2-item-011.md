@@ -4,6 +4,8 @@ title: Viết bài văn nghị luận về một vấn đề trong đời sống
 timanh: student writing notebook; students classroom debate
 images:
 videos:
+  - hmHtvoc8GR4 | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - UIFfYqL-DMk | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Biết các phần của bài văn nghị luận tán thành một ý kiến về đời sống.

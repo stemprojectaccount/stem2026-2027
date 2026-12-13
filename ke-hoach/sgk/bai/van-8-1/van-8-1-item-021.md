@@ -6,6 +6,7 @@ timanh: Hue city; Vietnamese boat song
 images:
 videos:
   - MO9tUen4OII | Bài giảng cùng bài trên YouTube.
+  - PVFJ9RkW7Vc | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Hiểu được vẻ đẹp của xứ Huế qua âm nhạc và cảnh sắc trên sông Hương.

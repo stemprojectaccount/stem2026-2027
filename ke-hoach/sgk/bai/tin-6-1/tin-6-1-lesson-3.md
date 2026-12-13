@@ -6,6 +6,7 @@ images:
   - Old memory cards.jpg | Hai thẻ nhớ ghi dung lượng 16 MB và 32 MB. Thẻ 32 MB lưu được gấp đôi thẻ 16 MB.
 videos:
   - PdgZTkt3F7A | Giảng dãy bit và cách đổi đơn vị đo dung lượng.
+  - qg8jrjzM9cI | Bài giảng trên kênh TTK23 channel.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-tin-hoc-6.4699918592
 ---

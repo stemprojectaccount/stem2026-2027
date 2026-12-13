@@ -6,6 +6,7 @@ timanh: keeping promises; trust and honesty
 images:
 videos:
   - RiW9shBpS0k | Bài giảng cùng bài trên YouTube.
+  - -Zoclv2Qw5s | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Hiểu được thế nào là giữ chữ tín và vì sao phải giữ chữ tín.

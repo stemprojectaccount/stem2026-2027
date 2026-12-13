@@ -5,6 +5,8 @@ nguon: gemini
 timanh: reading a funny story; boy laughing at friend
 images:
 videos:
+  - Jxqr7Zxvs5Y | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - 5Tj00Maseo0 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Hiểu nội dung và ý nghĩa của văn bản Tiếng cười không muốn nghe do Minh Đăng sáng tác trong chương trình Ngữ văn lớp sáu.

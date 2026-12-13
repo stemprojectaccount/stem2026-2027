@@ -5,6 +5,7 @@ timanh: Diponegoro painting; Malacca A Famosa fort
 images:
 videos:
   - Wo6PIp7WrwE | Giảng quá trình phương Tây xâm nhập và cuộc đấu tranh của nhân dân Đông Nam Á.
+  - _LZ7C3ACelY | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Trình bày được quá trình tư bản phương Tây xâm nhập Đông Nam Á.

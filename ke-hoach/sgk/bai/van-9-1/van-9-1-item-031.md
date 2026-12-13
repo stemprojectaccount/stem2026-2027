@@ -6,6 +6,7 @@ timanh: traditional Vietnamese couple meeting; old poetic scene in Vietnam
 images:
 videos:
   - ZYNoN26hGvU | Bài giảng cùng bài trên YouTube.
+  - BF5jPrWlb5o | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Hiểu được vẻ đẹp trong đoạn trích Kim - Kiều gặp gỡ của đại thi hào Nguyễn Du.

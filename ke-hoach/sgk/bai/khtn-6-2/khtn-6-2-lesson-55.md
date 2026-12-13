@@ -5,6 +5,7 @@ images:
   - ESO-VLT-Laser-phot-33a-07.jpg | Dải Ngân Hà hiện thành vệt sáng vắt qua bầu trời đêm phía trên đài quan sát.
 videos:
   - ria6HXrNTs4 | Hình dung vị trí của hệ Mặt Trời trong Ngân Hà và giải thích dải sáng nhìn thấy từ Trái Đất.
+  - sbjS_b_SxyQ | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-khoa-hoc-tu-nhien-6.4699875855
 ---

@@ -5,6 +5,8 @@ nguon: gemini
 timanh: road map sign; person reading book
 images:
 videos:
+  - VlucPYbmOkU | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - H7SgZXL6pYw | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Hiểu được nội dung và ý nghĩa của văn bản Bản đồ dẫn đường.

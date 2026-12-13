@@ -5,6 +5,7 @@ timanh: baby rabbit; wasabi paste
 images:
 videos:
   - E5FIpVkalU8 | Nghe giảng về giọng thơ vui và thông điệp chống bắt nạt.
+  - R5R6s991HIU | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nêu được thái độ của người viết với việc bắt nạt và tác dụng của giọng thơ vui, gần gũi.

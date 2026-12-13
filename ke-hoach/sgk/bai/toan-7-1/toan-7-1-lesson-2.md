@@ -5,6 +5,7 @@ images:
   - FractionStrips.PNG | So sánh các dải cùng chiều dài để thấy hai phần tư ghép lại vừa bằng một nửa.
 videos:
   - TP_cp8UarXE | Hệ thống quy tắc thực hiện bốn phép tính với số hữu tỉ.
+  - OhsOV8rAcRk | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-7-tap-mot.4714106181
 ---

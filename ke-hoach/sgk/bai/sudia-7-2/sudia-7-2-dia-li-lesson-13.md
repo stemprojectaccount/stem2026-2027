@@ -6,6 +6,7 @@ timanh: Americas physical map; Columbus voyage 1492 map
 images:
 videos:
   - 2bbr6c1S6nE | Bài giảng cùng bài trên YouTube.
+  - nbYDhL9jcSw | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Trình bày vị trí, phạm vi châu Mỹ.

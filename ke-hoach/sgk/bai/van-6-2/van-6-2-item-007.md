@@ -5,6 +5,7 @@ timanh: Giong Festival Phu Dong; Phu Dong temple gate
 images:
 videos:
   - rLqM2eThung | Bài giảng đi theo từng phần của văn bản về hội Gióng, xem để nắm các hoạt động chính và cách văn bản trình bày.
+  - U4fKJwIikVM | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nêu được các thông tin chính của văn bản: thời gian, địa điểm, hoạt động và ý nghĩa của hội Gióng.

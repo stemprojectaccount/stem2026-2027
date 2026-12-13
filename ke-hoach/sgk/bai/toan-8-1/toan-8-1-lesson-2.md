@@ -4,6 +4,7 @@ title: Đa thức
 images:
 videos:
   - Dk1KNo88UHU | Xác định các hạng tử đồng dạng rồi tìm bậc của đa thức sau khi thu gọn.
+  - xqchmZQBrsU | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-8-tap-mot.4700097446
 ---

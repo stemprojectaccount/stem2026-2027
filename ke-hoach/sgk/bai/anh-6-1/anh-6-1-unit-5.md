@@ -4,6 +4,8 @@ title: Natural wonders of viet nam
 timanh: Ha Long Bay; hiking compass
 images:
 videos:
+  - ECQwk2sH2dY | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - 2mxztUO6ybc | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Gọi tên được cảnh thiên nhiên và đồ dùng cần mang khi đi xa.

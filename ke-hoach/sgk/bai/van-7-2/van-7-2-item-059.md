@@ -5,6 +5,8 @@ nguon: gemini
 timanh: eco friendly activity; green living habits
 images:
 videos:
+  - bh_qF_WPP58 | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - BDA2y7f-GF8 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Hiểu được nội dung và ý nghĩa của văn bản Thân thiện với môi trường.

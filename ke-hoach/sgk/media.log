@@ -1,0 +1,21 @@
+16:26:33 kho video: 4022, theo sách: tin-6 69, toan-6 424, toan-7 221, tin-7 31, toan-8 234, tin-8 39, tin-9 27, gdcd-6 33, gdcd-7 20, gdcd-8 15, gdcd-9 20, sudia-6 146, sudia-7 79, sudia-8 93, sudia-9 61, van-6 310, van-7 253, van-8 210, van-9 263, khtn-7 118, khtn-8 146, khtn-9 149, toan-9 178, khtn-6 253, anh-6 463, anh-9 92, anh-8 92, anh-7 92
+16:31:08 kho video: 4022, theo sách: tin-6 69, toan-6 424, toan-7 221, tin-7 31, toan-8 234, tin-8 39, tin-9 27, gdcd-6 33, gdcd-7 20, gdcd-8 15, gdcd-9 20, sudia-6 146, sudia-7 79, sudia-8 93, sudia-9 61, van-6 310, van-7 253, van-8 210, van-9 263, khtn-7 118, khtn-8 146, khtn-9 149, toan-9 178, khtn-6 253, anh-6 463, anh-9 92, anh-8 92, anh-7 92
+[AI] 3 khoá AI sẵn sàng (tự xoay vòng khi một khoá hết hạn mức)
+[AI] [Auto-Failover] motapis (API_KEY_1) lỗi 429 → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] OmniRoute (máy này) (API_KEY_2) lỗi mạng → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] Gemini (khoá 2) (API_KEY_3) lỗi 503 → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] OmniRoute (máy này) (API_KEY_2) lỗi mạng → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] motapis (API_KEY_1) lỗi 429 → chuyển sang khoá tiếp theo
+[AI] mọi khoá đều lỗi (motapis: HTTP 429 Free quota used up. Add $5 at https://motapis.com to unlock 2M), thử FreeLLMAPI (dự phòng)
+[AI] [Auto-Failover] Gemini (khoá 2) (API_KEY_3) lỗi 503 → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] OmniRoute (máy này) (API_KEY_2) lỗi mạng → chuyển sang khoá tiếp theo
+[AI] [Auto-Failover] motapis (API_KEY_1) lỗi 429 → chuyển sang khoá tiếp theo
+[AI] mọi khoá đều lỗi (motapis: HTTP 429 Free quota used up. Add $5 at https://motapis.com to unlock 2M), thử FreeLLMAPI (dự phòng)
+16:33:17 toan-6-1-lesson-4: 0 → 4 ảnh, 2 video
+16:33:18 toan-6-1-lesson-5: 0 → 5 ảnh, 2 video
+16:33:40 toan-6-1-lesson-6: 0 → 5 ảnh, 2 video
+16:33:42 toan-6-1-lesson-8: 0 → 4 ảnh, 2 video
+16:34:40 toan-6-1-lesson-9: 0 → 4 ảnh, 2 video
+16:34:42 toan-6-1-lesson-15: 0 → 5 ảnh, 2 video
+16:35:18 toan-6-1-lesson-17: 0 → 4 ảnh, 2 video
+16:35:22 toan-6-1-lesson-16: 0 → 2 ảnh, 2 video

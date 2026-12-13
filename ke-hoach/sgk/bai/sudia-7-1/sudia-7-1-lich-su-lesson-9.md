@@ -5,6 +5,8 @@ nguon: gemini
 timanh: Ngo Quyen victory Bach Dang; Co Loa citadel ancient
 images:
 videos:
+  - r6XHvUlMAxY | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - d_eaxallM4I | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Trình bày được sự ra đời của nhà Ngô sau chiến thắng Bạch Đằng năm 938.

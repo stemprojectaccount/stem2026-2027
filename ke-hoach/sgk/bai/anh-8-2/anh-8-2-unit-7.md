@@ -4,6 +4,8 @@ title: Environmental protection
 timanh: beach cleanup volunteers; coral reef fish
 images:
 videos:
+  - AzAR1W7Bjq8 | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - HlEbP1564ZA | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Dùng được từ vựng về môi trường, loài vật và cách bảo vệ chúng.

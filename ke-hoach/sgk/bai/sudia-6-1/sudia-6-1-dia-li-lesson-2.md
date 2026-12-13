@@ -6,6 +6,7 @@ timanh: world map, compass direction
 images:
 videos:
   - sJe0kerv-UQ | Bài giảng cùng bài trên YouTube.
+  - zxbaJMn6SPE | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Hiểu được khái niệm cơ bản về bản đồ và hệ thống lưới kinh, vĩ tuyến trên bản đồ.

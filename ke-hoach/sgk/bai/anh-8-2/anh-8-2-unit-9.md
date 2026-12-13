@@ -4,6 +4,8 @@ title: Natural disasters
 timanh: volcano eruption lava; tornado funnel cloud
 images:
 videos:
+  - P_cJ5NhaugM | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - P-wed3bkH7k | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Dùng được từ vựng về thiên tai, thiệt hại và cách chuẩn bị an toàn.

@@ -5,6 +5,7 @@ images:
   - TuningFork659Hz.jpg | Hai nhánh âm thoa dao động khi phát âm. Tần số đặc trưng quyết định độ cao của âm phát ra.
 videos:
   - pCrFfk8i6h4 | Luyện bài tập phần đầu về dao động và đặc điểm của âm.
+  - Dqbi45g-HM4 | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-khoa-hoc-tu-nhien-7.4700027658
 ---

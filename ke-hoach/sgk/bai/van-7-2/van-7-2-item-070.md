@@ -5,6 +5,7 @@ nguon: gemini
 timanh: book festival; students book display
 images:
 videos:
+  - cSH0572CQsE | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Biết mục đích, cách chuẩn bị và tham gia Ngày hội với sách.

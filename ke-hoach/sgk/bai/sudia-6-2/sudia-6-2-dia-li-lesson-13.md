@@ -5,6 +5,7 @@ timanh: landforms mountain hill plateau plain; iron ore
 images:
 videos:
   - n3FCRzfdNC8 | Giảng cách nhận biết núi, đồi, cao nguyên, đồng bằng và các loại khoáng sản.
+  - jnY25A6GxRo | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Phân biệt được núi, đồi, cao nguyên, đồng bằng.

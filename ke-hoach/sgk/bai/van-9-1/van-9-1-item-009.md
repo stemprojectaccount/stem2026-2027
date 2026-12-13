@@ -4,6 +4,8 @@ title: Viết bài văn nghị luận về một vấn đề cần giải quyế
 timanh: plastic waste river; students planting trees
 images:
 videos:
+  - dm47pL9kNBI | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - 3IabSKOJ1Dk | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Viết được bài văn nghị luận về một vấn đề trong quan hệ giữa con người với tự nhiên, có giải pháp khả thi.

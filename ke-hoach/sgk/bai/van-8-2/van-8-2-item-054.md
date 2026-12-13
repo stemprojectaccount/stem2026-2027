@@ -5,6 +5,8 @@ nguon: gemini
 timanh: student writing; school petition paper
 images:
 videos:
+  - fN_O0RPVXRg | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - rCISnqIKxBw | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Hiểu rõ cách viết văn bản kiến nghị về một vấn đề đời sống.

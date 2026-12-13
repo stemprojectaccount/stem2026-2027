@@ -5,6 +5,7 @@ images:
   - CPT Hardware-InputOutput.svg | Sơ đồ ba bước của máy tính: inputs là dữ liệu vào, process là xử lí, outputs là kết quả ra.
 videos:
   - pbcKI-t4sOM | Giảng bốn hoạt động xử lí thông tin ở người và ở máy tính.
+  - yIDzLB12PZo | Bài giảng trên kênh TTK23 channel.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-tin-hoc-6.4699918592
 ---

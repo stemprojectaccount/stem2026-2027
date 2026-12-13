@@ -5,6 +5,7 @@ images:
   - Dice 1-6.svg | Sáu mặt của một xúc xắc thông thường, minh họa các kết quả có thể của một lần gieo trong thí nghiệm toán học.
 videos:
   - emwqHKMjPEw | Hướng dẫn liệt kê kết quả có thể và xác định sự kiện có xảy ra hay không.
+  - Y2gulIwgRnQ | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-6-tap-hai.4699864675
 ---

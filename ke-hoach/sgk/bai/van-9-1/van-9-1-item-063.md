@@ -6,6 +6,7 @@ timanh: water mystery story; sad wooden boat
 images:
 videos:
   - 6QsljVABlVU | Bài giảng cùng bài trên YouTube.
+  - 0AxNJ2T8KEY | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Hiểu được nội dung và nghệ thuật của đoạn trích Bí ẩn của làn nước do nhà văn Bảo Ninh sáng tác.

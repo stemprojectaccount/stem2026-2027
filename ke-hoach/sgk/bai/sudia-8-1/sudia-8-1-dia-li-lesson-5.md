@@ -5,6 +5,7 @@ timanh: climate diagram Hanoi; climate chart
 images:
 videos:
   - OhshdR17AVU | Bài giảng làm mẫu từng thao tác vẽ và phân tích biểu đồ khí hậu
+  - QlsqLCx04M4 | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 ---
 ## Mục tiêu
 - Vẽ được biểu đồ khí hậu gồm cột lượng mưa và đường nhiệt độ.

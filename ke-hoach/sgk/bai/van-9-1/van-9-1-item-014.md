@@ -5,6 +5,8 @@ timanh: Jade Emperor statue; Jade Emperor Pagoda
 review: Cần thầy cô đối chiếu đoạn cuối truyện (chân chủ là ai) với bản in trong SGK, bài chỉ nêu phần chắc chắn.
 images:
 videos:
+  - OdGxohSE8dI | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - Ev7MKZdx-mE | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Tự đọc được một truyện truyền kì, chỉ ra nhân vật, không gian và chi tiết kì ảo.

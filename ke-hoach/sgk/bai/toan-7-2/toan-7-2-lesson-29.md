@@ -5,6 +5,7 @@ images:
   - Dice 1-6.svg | Quan sát sáu mặt để tìm kết quả làm biến cố “số chấm lớn hơn 4” xảy ra.
 videos:
   - JUUkJ8wGGd8 | Phân biệt biến cố chắc chắn, biến cố không thể và biến cố ngẫu nhiên.
+  - mviskZi2Rqw | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-7-tap-hai.4700015846
 ---

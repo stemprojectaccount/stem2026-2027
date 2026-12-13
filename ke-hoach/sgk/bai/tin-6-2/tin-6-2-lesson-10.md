@@ -5,6 +5,7 @@ images:
   - Mindomo-assistive-body-systems-mind-map.png | Sơ đồ tư duy về cơ thể người. Ô đen ở trên là chủ đề chính, năm ô màu phía dưới là năm nhánh, mỗi nhánh có màu và hình riêng để dễ nhớ.
 videos:
   - pM2OuOgaANk | Giảng cấu tạo sơ đồ tư duy và cách tạo bằng phần mềm.
+  - ZuF_F9c8vcQ | Bài giảng trên kênh TTK23 channel.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-tin-hoc-6.4699918592
 ---

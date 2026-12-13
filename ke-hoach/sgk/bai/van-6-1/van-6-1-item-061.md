@@ -6,6 +6,7 @@ timanh: co to island; vietnamese seascape
 images:
 videos:
   - YeGeBEretUU | Bài giảng cùng bài trên YouTube.
+  - IrAQGQb0QNw | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Cảm nhận được vẻ đẹp trong sáng và tươi sáng của quần đảo Cô Tô sau cơn bão qua ngòi bút tinh tế của nhà văn Nguyễn Tuân.

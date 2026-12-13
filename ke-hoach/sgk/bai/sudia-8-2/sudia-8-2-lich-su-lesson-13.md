@@ -4,6 +4,7 @@ title: Sự phát triển của khoa học, kĩ thuật, văn học, nghệ thu�
 timanh: steam locomotive 19th century; Edison light bulb
 images:
 videos:
+  - 3mmbyDmi3dc | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Kể được một số thành tựu tiêu biểu về khoa học, kĩ thuật, văn học, nghệ thuật thế kỉ XVIII – XIX.

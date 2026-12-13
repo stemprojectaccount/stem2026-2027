@@ -5,6 +5,8 @@ nguon: gemini
 timanh: northern vietnam spring landscape; traditional vietnamese family preparing for tet
 images:
 videos:
+  - 5WjbB1JJd70 | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - tn1JV-dWk4A | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Cảm nhận được nét đẹp độc đáo của mùa xuân Bắc Bộ qua nỗi nhớ da diết của tác giả Vũ Bằng.

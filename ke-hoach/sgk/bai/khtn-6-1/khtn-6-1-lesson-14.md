@@ -5,6 +5,7 @@ images:
   - Bituminous Coal.JPG | Than đá là nhiên liệu rắn có nguồn gốc hoá thạch.
 videos:
   - E_96vVDizV8 | Ôn các nhóm nhiên liệu và cách sử dụng năng lượng tiết kiệm.
+  - eYyXGQRYVAM | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-khoa-hoc-tu-nhien-6.4699875855
 ---

@@ -5,6 +5,7 @@ images:
   - LampFlowchart.svg | Sơ đồ khối xử lí khi đèn không sáng. Hình thoi là câu hỏi: Đã cắm điện chưa? Bóng cháy chưa? Đi theo mũi tên Yes (có) hoặc No (chưa) sẽ biết phải cắm điện, thay bóng hay sửa đèn.
 videos:
   - 7nWOzIuWBjg | Giảng khái niệm thuật toán, đầu vào, đầu ra và hai cách mô tả.
+  - VF__uj6V5hM | Bài giảng trên kênh TTK23 channel.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-tin-hoc-6.4699918592
 ---

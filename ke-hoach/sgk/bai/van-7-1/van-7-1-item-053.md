@@ -5,6 +5,8 @@ nguon: gemini
 timanh: vietnamese children writing; student writing essay
 images:
 videos:
+  - dznAly9L_-g | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - Y67eA71d-IY | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Biết cách viết bài văn biểu cảm về con người hoặc sự việc trong đời sống.

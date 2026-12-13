@@ -5,6 +5,7 @@ images:
   - Fassade Wilhelmstrasse 65, Berlin-Mitte, 160417, ako.jpg | Các tấm kính ở mặt ngoài công trình cho ánh sáng truyền qua và giúp ngăn gió.
 videos:
   - CNojin6YR3Y | Tìm hiểu mối liên hệ giữa tính chất vật liệu và công dụng của đồ vật.
+  - jp-hcqpjYGA | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-khoa-hoc-tu-nhien-6.4699875855
 ---

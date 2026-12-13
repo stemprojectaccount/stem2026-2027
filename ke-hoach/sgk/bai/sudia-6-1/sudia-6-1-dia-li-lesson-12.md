@@ -6,6 +6,7 @@ timanh: active volcano; seismograph station
 images:
 videos:
   - FmtBU8nHrdE | Bài giảng cùng bài trên YouTube.
+  - WR4VwqoGvxE | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nêu được khái niệm và nguyên nhân sinh ra hiện tượng núi lửa và động đất trên Trái Đất.

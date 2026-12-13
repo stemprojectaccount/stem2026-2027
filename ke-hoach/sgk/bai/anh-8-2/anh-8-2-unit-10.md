@@ -4,6 +4,8 @@ title: Communication in the future
 timanh: video conference call; homing pigeon message
 images:
 videos:
+  - aDhw8LDzRnk | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - t1HnceEoOlw | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Dùng được từ vựng về các cách liên lạc hiện nay và trong tương lai.

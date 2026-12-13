@@ -5,6 +5,7 @@ timanh: fire evacuation drill; lightning storm night
 images:
 videos:
   - seyPoIBvCNM | Giảng lại cả bài, hợp để nghe trước khi em tập xử lí tình huống.
+  - 8346xtURXkY | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Nhận ra được tình huống nguy hiểm từ con người và từ thiên nhiên.

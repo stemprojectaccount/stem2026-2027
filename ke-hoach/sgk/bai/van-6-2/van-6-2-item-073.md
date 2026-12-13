@@ -5,6 +5,7 @@ nguon: gemini
 timanh: book illustration display; student book project
 images:
 videos:
+  - i_wrqikH5lk | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Biết cách giới thiệu một sản phẩm minh hoạ sách (tranh vẽ, mô hình, bìa sách tự làm…) trước lớp.

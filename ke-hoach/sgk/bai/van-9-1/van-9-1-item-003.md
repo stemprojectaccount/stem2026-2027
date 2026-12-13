@@ -5,6 +5,7 @@ timanh: shadow on wall; oil lamp night
 images:
 videos:
   - gnGyH8FSgn4 | Giảng lần lượt nhân vật Vũ Nương và các chi tiết kì ảo của truyện.
+  - APqA3PoVCR0 | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 ---
 ## Mục tiêu
 - Kể lại được truyện và phân tích được vẻ đẹp, nỗi oan của Vũ Nương.

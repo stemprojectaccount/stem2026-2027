@@ -4,6 +4,8 @@ title: Bánh chưng, bánh giầy
 timanh: banh chung; banh giay Vietnamese cake
 images:
 videos:
+  - bR8imjR9co4 | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - Ylf-PJqPfnE | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Kể lại được truyện Bánh chưng, bánh giầy và nêu ý nghĩa của hai thứ bánh.

@@ -5,6 +5,7 @@ images:
   - Collinearity at line.svg | Ba điểm A, B, C cùng nằm trên một đường thẳng, minh họa ba điểm thẳng hàng.
 videos:
   - oNCner81vOo | Nhận biết điểm thuộc đường thẳng, ba điểm thẳng hàng và hai đường thẳng song song hoặc cắt nhau.
+  - Kp-1O8LqljE | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-6-tap-hai.4699864675
 ---

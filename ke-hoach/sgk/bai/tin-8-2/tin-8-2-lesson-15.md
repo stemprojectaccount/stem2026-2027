@@ -5,6 +5,7 @@ timanh: software debugging; first computer bug moth
 images:
 videos:
   - PGTrlKYg11k | Bài giảng chạy thử chương trình có lỗi, tìm nguyên nhân rồi sửa từng bước.
+  - Wueh926qAuI | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Phân biệt được lỗi cú pháp với lỗi lôgic.

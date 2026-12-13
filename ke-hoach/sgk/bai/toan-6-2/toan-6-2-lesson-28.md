@@ -5,6 +5,7 @@ images:
   - Decimal-fraction equivalents--v0006.svg | Bảng biểu diễn một số phân số và số thập phân tương đương; dấu chấm trong bảng tương ứng dấu phẩy thập phân tiếng Việt.
 videos:
   - 4ylM53Hp5d4 | Giải thích số thập phân âm, số đối và cách so sánh.
+  - e296aTQqrEY | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-6-tap-hai.4699864675
 ---

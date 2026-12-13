@@ -5,6 +5,7 @@ timanh: star fruit tree; carambola fruit
 images:
 videos:
   - P8l1E6UN7mA | Bài giảng phân tích hai người anh em trong truyện và ý nghĩa của con chim thần.
+  - ekbMuwEq09Q | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Tóm tắt được truyện Cây khế và so sánh cách cư xử của hai anh em.

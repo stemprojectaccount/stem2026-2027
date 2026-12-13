@@ -5,6 +5,8 @@ nguon: gemini
 timanh: Xuân Diệu chân dung; làng quê Việt Nam tranh
 images:
 videos:
+  - AgYYNWS-uzw | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - g5rCXgCbGmQ | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Hiểu được vài nét về tác giả Xuân Diệu và hoàn cảnh ra đời của bài viết.

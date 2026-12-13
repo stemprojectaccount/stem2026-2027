@@ -5,6 +5,7 @@ images:
   - TullamarineFwy.jpg | Công trình chắn tiếng ồn bao quanh một đoạn đường giúp giảm âm từ xe cộ truyền tới khu vực lân cận.
 videos:
   - 6pfpiNqweOs | Phân tích đường truyền của âm phản xạ và cách giảm tiếng ồn trong đời sống.
+  - 3Izlr3FXiT0 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-khoa-hoc-tu-nhien-7.4700027658
 ---

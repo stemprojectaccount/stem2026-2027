@@ -6,6 +6,7 @@ timanh: photo editing software; computer editing tools
 images:
 videos:
   - RW1FSU2trno | Bài giảng cùng bài trên YouTube.
+  - GOI8P4qcHE8 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Biết khái niệm và vai trò của phần mềm chỉnh sửa ảnh trong cuộc sống.

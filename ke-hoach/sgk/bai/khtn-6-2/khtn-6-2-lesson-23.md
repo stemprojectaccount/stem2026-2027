@@ -5,6 +5,7 @@ images:
   - Leaf Varieties (15 sp).png | Lá có nhiều hình dạng khác nhau. Mỗi lá là một cơ quan gồm nhiều loại mô phối hợp hoạt động.
 videos:
   - 2IaFsUBn-kc | Theo dõi các cấp tổ chức từ tế bào tới cơ thể ở thực vật và động vật.
+  - eJV2AGYPTMs | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-khoa-hoc-tu-nhien-6.4699875855
 ---

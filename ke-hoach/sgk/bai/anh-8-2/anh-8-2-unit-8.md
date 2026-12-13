@@ -4,6 +4,8 @@ title: Shopping
 timanh: farmers market stall; supermarket price tags
 images:
 videos:
+  - hOhXRD3zY6s | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - vN638CROe9A | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Dùng được từ vựng về nơi mua bán, giá cả và thói quen mua sắm.

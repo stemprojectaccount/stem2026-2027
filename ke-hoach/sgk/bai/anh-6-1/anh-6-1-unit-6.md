@@ -4,6 +4,8 @@ title: Our tet holiday
 timanh: Tet peach blossom; banh chung
 images:
 videos:
+  - Re49M93oB5I | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - fYLjgPo13lM | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Kể được những việc gia đình em làm trong dịp Tết và nói lời chúc năm mới.

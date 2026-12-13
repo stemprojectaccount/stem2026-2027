@@ -5,6 +5,7 @@ timanh: color contrast text; LibreOffice Impress slide
 images:
 videos:
   - TCsgu7UwpQs | Giảng đúng bài này theo sách Kết nối tri thức, có chỉnh chữ và hình trên trang chiếu.
+  - f0z-rC5bdus | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Định dạng được chữ trên trang chiếu để người ngồi xa vẫn đọc được.

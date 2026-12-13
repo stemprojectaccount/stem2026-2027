@@ -5,6 +5,7 @@ images:
   - Fume-hood.jpg | Người làm việc trong tủ hút đeo găng tay. Tấm chắn ngăn cách vùng thao tác với người thực hiện.
 videos:
   - 4WMwX94wOTU | Nhận diện các kí hiệu cảnh báo và tình huống cần báo giáo viên.
+  - bpYhadZZnOI | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-khoa-hoc-tu-nhien-6.4699875855
 ---

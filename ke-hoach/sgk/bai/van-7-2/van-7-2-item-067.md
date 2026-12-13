@@ -5,6 +5,7 @@ nguon: gemini
 timanh: book fair exhibition; creative product display
 images:
 videos:
+  - kTHqBfoAo88 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Hiểu được quy trình từ ý tưởng đến sản phẩm khi giới thiệu một cuốn sách.

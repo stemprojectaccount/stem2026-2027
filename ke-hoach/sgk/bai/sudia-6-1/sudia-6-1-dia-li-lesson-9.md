@@ -6,6 +6,7 @@ timanh: natural landscape compass; hiking map orientation
 images:
 videos:
   - _MjrY-g3USg | Bài giảng cùng bài trên YouTube.
+  - pW1k6J26cDY | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Biết cách xác định phương hướng ngoài thực tế bằng la bàn.

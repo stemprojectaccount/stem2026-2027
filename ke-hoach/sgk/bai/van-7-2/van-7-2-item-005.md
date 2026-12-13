@@ -4,6 +4,7 @@ title: Con mối và con kiến (Nam Hương)
 timanh: ants carrying food; termite damaged wood
 images:
 videos:
+  - GDSfUa4Icys | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - So sánh được cách sống, cách nghĩ của mối và kiến.

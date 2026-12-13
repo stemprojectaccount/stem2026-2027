@@ -5,6 +5,8 @@ nguon: gemini
 timanh: Vietnamese patriotic poem illustration; ancient Vietnamese temple and river
 images:
 videos:
+  - p7NyDxG2sQk | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - w3gDuJOR2l8 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Hiểu được hoàn cảnh ra đời và ý nghĩa của bài thơ Nam quốc sơn hà trong lịch sử dân tộc.

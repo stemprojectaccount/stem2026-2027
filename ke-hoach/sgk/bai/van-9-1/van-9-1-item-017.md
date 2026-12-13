@@ -5,6 +5,7 @@ timanh: mulberry field; misty mountains
 images:
 videos:
   - yTGJcGhCvFE | Giảng từng đoạn và cách đọc thể song thất lục bát.
+  - we497a1Nb4s | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Phân tích được nỗi lưu luyến, cô đơn của người chinh phụ trong và sau buổi chia tay.

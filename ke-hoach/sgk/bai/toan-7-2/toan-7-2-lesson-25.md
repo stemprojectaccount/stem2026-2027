@@ -4,6 +4,7 @@ title: Đa thức một biến
 images:
 videos:
   - PAOmlvQw8-o | Thực hành thu gọn, xác định bậc và kiểm tra nghiệm của đa thức một biến.
+  - 8zDspVX0Pp8 | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-7-tap-hai.4700015846
 ---

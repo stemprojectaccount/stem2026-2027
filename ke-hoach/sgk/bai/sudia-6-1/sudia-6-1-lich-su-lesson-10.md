@@ -5,6 +5,7 @@ timanh: Parthenon Athens; Colosseum Rome
 images:
 videos:
   - a_0tU7ytdnI | Giảng nền dân chủ A-ten, đế chế La Mã và các thành tựu còn dùng đến nay.
+  - sd52ib_qD6k | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Giải thích được tác động của biển và đất đai đến Hy Lạp, La Mã cổ đại.

@@ -5,6 +5,8 @@ nguon: gemini
 timanh: spring landscape vietnam; vietnamese spring poetry
 images:
 videos:
+  - 4aPQMoiHWQs | Bài giảng trên kênh VietJack Tiểu học & THCS.
+  - KvxrSveiwho | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
 - Cảm nhận được vẻ đẹp của mùa xuân thiên nhiên và mùa xuân đất nước qua bài thơ Mùa xuân nho nhỏ của nhà thơ Thanh Hải.
