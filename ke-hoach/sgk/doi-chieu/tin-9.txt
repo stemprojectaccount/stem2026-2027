@@ -1,0 +1,28 @@
+Nhận biết thiết bị gắn bộ xử lí thông tin có mặt khắp nơi, mọi lĩnh vực, nêu ví dụ | tin-9-1-lesson-1 | DU | -
+Nêu khả năng của máy tính và ứng dụng thực tế trong khoa học kĩ thuật, đời sống | tin-9-1-lesson-1 | DU | -
+Giải thích tác động của công nghệ thông tin lên giáo dục và xã hội qua ví dụ | tin-9-1-lesson-1 | DU | -
+Giải thích sự cần thiết quan tâm chất lượng thông tin khi tìm kiếm, tiếp nhận, trao đổi; nêu ví dụ | tin-9-1-lesson-2 | DU | -
+Giải thích tính mới, chính xác, đầy đủ, sử dụng được của thông tin; nêu ví dụ | tin-9-1-lesson-2, tin-9-1-lesson-3 | DU | -
+Trình bày một số tác động tiêu cực của công nghệ số đối với đời sống và xã hội, nêu ví dụ | tin-9-1-lesson-4 | DU | -
+Nêu nội dung luật Công nghệ thông tin, nghị định sử dụng dịch vụ Internet, khía cạnh pháp lí của sở hữu, sử dụng, trao đổi thông tin | tin-9-1-lesson-4 | MONG | Chưa có nghị định về dịch vụ Internet; luật chỉ nêu một dòng; thêm quy định cụ thể về sở hữu, trao đổi thông tin.
+Nêu hành vi vi phạm pháp luật, trái đạo đức, thiếu văn hoá trong môi trường số qua ví dụ | tin-9-1-lesson-4 | DU | -
+Nêu ví dụ phần mềm mô phỏng | tin-9-1-lesson-5 | DU | -
+Nêu kiến thức thu nhận từ việc khai thác một vài phần mềm mô phỏng | tin-9-1-lesson-6 | DU | -
+Nhận biết mô phỏng thế giới thực giúp khám phá tri thức và giải quyết vấn đề | tin-9-1-lesson-5 | DU | -
+Biết khả năng đính kèm văn bản, ảnh, video, trang tính vào sơ đồ tư duy | tin-9-1-lesson-7 | DU | -
+Sử dụng hình ảnh, biểu đồ, video một cách hợp lí | tin-9-1-lesson-7, tin-9-2-lesson-8 | DU | -
+Sử dụng bài trình chiếu và sơ đồ tư duy trong trao đổi thông tin và hợp tác | tin-9-2-lesson-8 | DU | -
+Thực hiện dự án bảng tính giải quyết bài toán quản lí tài chính, dân số (chi tiêu gia đình, quỹ lớp) | tin-9-2-lesson-13a | DU | -
+Nêu chức năng và thực hiện thao tác cơ bản với phần mềm làm video | tin-9-2-lesson-9b, tin-9-2-lesson-13b | DU | -
+Tạo đoạn video đáp ứng nhu cầu cá nhân, gia đình, trường học, địa phương | tin-9-2-lesson-10b, tin-9-2-lesson-12b | DU | -
+Trình bày quá trình giải quyết vấn đề, mô tả giải pháp dạng thuật toán (liệt kê hoặc sơ đồ khối) | tin-9-2-lesson-14 | MONG | Mới nói bằng chữ và bảng kí hiệu; thêm một ví dụ vẽ sơ đồ khối hoàn chỉnh có rẽ nhánh và lặp.
+Sử dụng cấu trúc tuần tự, rẽ nhánh, lặp trong mô tả thuật toán | tin-9-2-lesson-14, tin-9-2-lesson-16 | DU | -
+Giải thích trong quy trình giải quyết vấn đề có bước chuyển giao cho máy tính, nêu ví dụ | tin-9-2-lesson-14 | DU | -
+Giải thích bài toán trong tin học là nhiệm vụ giao cho máy tính, nêu ví dụ | tin-9-2-lesson-15 | DU | -
+Giải thích chương trình là bản mô tả thuật toán bằng ngôn ngữ máy tính hiểu và thực hiện | tin-9-2-lesson-15 | DU | -
+Nêu quy trình con người giao bài toán cho máy tính giải quyết | tin-9-2-lesson-15 | DU | -
+Trình bày công việc đặc thù và sản phẩm chính của người làm tin học trong ít nhất ba nhóm nghề | tin-9-2-lesson-17 | DU | -
+Nêu và giải thích ý kiến cá nhân (thích hay không) về một nhóm nghề | tin-9-2-lesson-17 | THIEU | Thêm hoạt động chọn một nhóm nghề, nêu thích hay không và giải thích lí do, kèm ví dụ mẫu.
+Nhận biết đặc trưng nhóm nghề hướng Tin học ứng dụng và hướng Khoa học máy tính | tin-9-2-lesson-17 | DU | -
+Tìm hiểu qua Internet công việc ở một số doanh nghiệp, công ty sử dụng nhân lực tin học | tin-9-2-lesson-17 | MONG | Chỉ một ví dụ bệnh viện; thêm hướng dẫn tìm hiểu công ty công nghệ, mẫu phiếu ghi vị trí, kĩ năng.
+Giải thích nam và nữ đều phù hợp ngành tin học, nêu ví dụ | tin-9-2-lesson-17 | DU | -

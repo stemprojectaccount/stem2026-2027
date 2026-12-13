@@ -1,0 +1,24 @@
+### tin-7-1-lesson-1
+ke-hoach/sgk/bai/tin-7-1/tin-7-1-lesson-1.md
+- [MONG] Biết và nhận ra thiết bị vào - ra nhiều loại, hình dạng; chức năng trong thu thập, lưu trữ, xử lí, truyền thông tin → Bảng có thiết bị vào-ra nhưng thiếu thiết bị lưu trữ (ổ đĩa, USB) và vai trò từng thiết bị trong bốn khâu xử lí thông tin.
+- [MONG] Thực hiện đúng thao tác với thiết bị thông dụng; nêu ví dụ thao tác sai gây lỗi cho thiết bị, hệ thống → Có mục dùng an toàn nhưng thiếu ví dụ cụ thể lỗi: rút USB khi đang chép, tắt nguồn đột ngột, làm đổ nước.
+
+### tin-7-1-lesson-4
+ke-hoach/sgk/bai/tin-7-1/tin-7-1-lesson-4.md
+- [MONG] Sử dụng một số chức năng cơ bản của mạng xã hội để giao lưu, chia sẻ thông tin → Chỉ có ví dụ đăng bài; thêm hướng dẫn bình luận, nhắn tin, lập nhóm, cài đặt quyền riêng tư, kèm bài tập.
+
+### tin-7-1-lesson-5
+ke-hoach/sgk/bai/tin-7-1/tin-7-1-lesson-5.md
+- [THIEU] Nêu ví dụ truy cập không hợp lệ vào nguồn thông tin và kênh truyền thông tin → Thêm mục truy cập trái phép: dùng tài khoản người khác, đoán mật khẩu, xem tin nhắn riêng; ví dụ và hậu quả pháp lí.
+
+### tin-7-1-lesson-7
+ke-hoach/sgk/bai/tin-7-1/tin-7-1-lesson-7.md
+- [MONG] Giải thích đưa công thức vào bảng tính là cách điều khiển tính toán tự động trên dữ liệu → Có ví dụ sửa giá, kết quả tự đổi nhưng chưa giải thích rõ ý nghĩa tính toán tự động; thêm đoạn nêu khái niệm.
+
+### tin-7-2-lesson-15
+ke-hoach/sgk/bai/tin-7-2/tin-7-2-lesson-15.md
+- [MONG] Giải thích mối liên quan giữa sắp xếp và tìm kiếm, nêu ví dụ → Chỉ một câu kết ở bảng so sánh; thêm ví dụ danh bạ, từ điển xếp thứ tự giúp tìm nhị phân nhanh.
+
+### tin-7-2-lesson-16
+ke-hoach/sgk/bai/tin-7-2/tin-7-2-lesson-16.md
+- [MONG] Nêu ý nghĩa của việc chia bài toán thành những bài toán nhỏ hơn → Chỉ một đoạn ngắn; thêm ví dụ chia bài toán khác (làm bài trình chiếu, tổ chức sự kiện) và lợi ích.

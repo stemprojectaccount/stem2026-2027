@@ -1,0 +1,43 @@
+### tin-8-1-lesson-1
+ke-hoach/sgk/bai/tin-8-1/tin-8-1-lesson-1.md
+- [MONG] Nêu ví dụ cho thấy sự phát triển máy tính đem lại thay đổi lớn cho xã hội loài người → Chỉ một câu nêu trường học, bệnh viện, nhà máy; thêm ví dụ cụ thể trước và sau khi có máy tính.
+
+### tin-8-1-lesson-3
+ke-hoach/sgk/bai/tin-8-1/tin-8-1-lesson-3.md
+- [MONG] Sử dụng công cụ tìm kiếm, xử lí và trao đổi thông tin trong môi trường số, nêu ví dụ → Có tìm kiếm nhưng chưa dạy xử lí (chuyển đổi định dạng) và trao đổi thông tin; thêm ví dụ và bài tập.
+- [THIEU] Đánh giá lợi ích của thông tin tìm được trong giải quyết vấn đề, nêu ví dụ → Thêm mục đánh giá thông tin tìm được có giúp giải quyết nhiệm vụ không (đủ, đúng, mới) kèm ví dụ giải quyết vấn đề.
+- [MỎNG] bài mới có 1535 kí tự
+
+### tin-8-1-lesson-4
+ke-hoach/sgk/bai/tin-8-1/tin-8-1-lesson-4.md
+- [MONG] Nhận biết, giải thích biểu hiện vi phạm đạo đức, pháp luật, thiếu văn hoá: thu âm, quay phim, chụp ảnh khi không được phép, vi phạm bản quyền → Chỉ liệt kê ngắn; thiếu ví dụ thu âm, quay phim, chụp ảnh trái phép, vi phạm bản quyền cùng quy định pháp luật.
+- [MONG] Bảo đảm sản phẩm số do mình tạo thể hiện đạo đức, văn hoá, không vi phạm pháp luật → Thêm danh sách tự kiểm tra sản phẩm số (nội dung, hình ảnh, nguồn trích dẫn, giấy phép) và ví dụ.
+- [MỎNG] bài mới có 1481 kí tự
+
+### tin-8-1-lesson-5
+ke-hoach/sgk/bai/tin-8-1/tin-8-1-lesson-5.md
+- [THIEU] Giải thích sự khác nhau giữa địa chỉ tương đối và địa chỉ tuyệt đối của ô tính → Thêm bài về địa chỉ tương đối, tuyệt đối, kí hiệu $, F4, ví dụ tính tỉ lệ phần trăm so với ô cố định.
+- [THIEU] Giải thích sự thay đổi địa chỉ tương đối trong công thức khi sao chép công thức → Thêm ví dụ sao chép công thức xuống, sang ngang và bảng theo dõi địa chỉ thay đổi.
+- [THIEU] Sao chép dữ liệu từ tệp văn bản, trang trình chiếu sang trang tính → Thêm hướng dẫn dán dữ liệu từ Word, PowerPoint sang bảng tính, cách tách cột, xử lí lỗi định dạng.
+- [MONG] Sử dụng phần mềm bảng tính trợ giúp giải quyết bài toán thực tế → Chỉ một ví dụ hai bước; thêm ví dụ đầy đủ có bảng số liệu, công thức, lọc, biểu đồ và bài tập.
+- [MỎNG] bài mới có 1163 kí tự
+
+### tin-8-1-lesson-7
+ke-hoach/sgk/bai/tin-8-1/tin-8-1-lesson-7.md
+- [MONG] Thực hiện thao tác tạo biểu đồ trong bảng tính → Chỉ một ví dụ ba bước; thiếu chỉnh tiêu đề, chú thích, đổi loại biểu đồ, cách chọn cột và bài tập cho cột, đường, tròn.
+- [MỎNG] bài mới có 1579 kí tự
+
+### tin-8-1-lesson-8a
+ke-hoach/sgk/bai/tin-8-1/tin-8-1-lesson-8a.md
+- [MONG] Soạn thảo: chèn, xoá bỏ, co dãn hình ảnh, vẽ hình đồ hoạ trong văn bản → Có chèn và chỉnh ảnh nhưng thiếu xoá ảnh và vẽ hình đồ hoạ (Shapes); thêm các bước chi tiết.
+- [MONG] Soạn thảo: tạo danh sách dạng liệt kê → Chỉ có danh sách kí hiệu; thêm danh sách đánh số, danh sách nhiều cấp và đổi kiểu kí hiệu.
+- [THIEU] Tạo sản phẩm là văn bản có tính thẩm mĩ phục vụ nhu cầu thực tế → Thêm bài thực hành tổng hợp làm báo cáo, tờ rơi, áp phích có ảnh, hình vẽ, danh sách, đầu trang.
+- [MỎNG] bài mới có 1465 kí tự
+
+### tin-8-1-lesson-8b
+ke-hoach/sgk/bai/tin-8-1/tin-8-1-lesson-8b.md
+- [MỎNG] bài mới có 1184 kí tự
+
+### tin-8-2-lesson-11a
+ke-hoach/sgk/bai/tin-8-2/tin-8-2-lesson-11a.md
+- [MONG] Tạo sản phẩm số phục vụ học tập, giao lưu và trao đổi thông tin bằng trình chiếu → Chỉ có ví dụ nhỏ; thêm bài thực hành tổng hợp làm bài trình chiếu hoàn chỉnh kèm tiêu chí đánh giá.

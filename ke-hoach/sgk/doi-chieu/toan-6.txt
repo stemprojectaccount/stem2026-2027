@@ -1,0 +1,87 @@
+Sử dụng thuật ngữ tập hợp, phần tử thuộc/không thuộc; cách cho tập hợp | toan-6-1-lesson-1 | DU | -
+Nhận biết tập hợp các số tự nhiên | toan-6-1-lesson-1 | DU | -
+Biểu diễn số tự nhiên trong hệ thập phân | toan-6-1-lesson-2 | DU | -
+Biểu diễn số tự nhiên từ 1 đến 30 bằng chữ số La Mã | toan-6-1-lesson-2 | DU | -
+Nhận biết thứ tự trong tập hợp số tự nhiên; so sánh hai số tự nhiên | toan-6-1-lesson-3 | DU | -
+Thực hiện phép cộng, trừ, nhân, chia trong tập hợp số tự nhiên | toan-6-1-lesson-4,toan-6-1-lesson-5 | DU | -
+Vận dụng tính chất giao hoán, kết hợp, phân phối của phép nhân đối với phép cộng | toan-6-1-lesson-4,toan-6-1-lesson-5 | DU | -
+Thực hiện phép tính luỹ thừa số mũ tự nhiên; nhân, chia hai luỹ thừa cùng cơ số | toan-6-1-lesson-6 | DU | -
+Nhận biết thứ tự thực hiện các phép tính | toan-6-1-lesson-7 | DU | -
+Vận dụng tính chất phép tính (kể cả luỹ thừa) để tính nhẩm, tính nhanh hợp lí | toan-6-1-lesson-6,toan-6-1-lesson-7 | MONG | Thêm ví dụ tính nhanh có luỹ thừa (như 2^5·5^5, 4^3·25^3) và tính nhẩm kết hợp luỹ thừa với phân phối
+Giải quyết vấn đề thực tiễn gắn với phép tính (tính tiền mua sắm, lượng hàng mua được) | toan-6-1-lesson-4,toan-6-1-lesson-5 | DU | -
+Nhận biết quan hệ chia hết, khái niệm ước và bội | toan-6-1-lesson-8 | DU | -
+Vận dụng dấu hiệu chia hết cho 2, 5, 9, 3 | toan-6-1-lesson-9 | DU | -
+Nhận biết khái niệm số nguyên tố, hợp số | toan-6-1-lesson-10 | DU | -
+Phân tích số tự nhiên lớn hơn 1 thành tích các thừa số nguyên tố | toan-6-1-lesson-10 | DU | -
+Xác định ước chung, ước chung lớn nhất của hai hoặc ba số tự nhiên | toan-6-1-lesson-11 | MONG | Chỉ có ví dụ hai số; thêm ví dụ tìm ƯCLN, ƯC của ba số và cách dùng ƯCLN trong bài toán chia nhóm
+Xác định bội chung, bội chung nhỏ nhất của hai hoặc ba số tự nhiên | toan-6-1-lesson-12 | MONG | Chỉ có ví dụ hai số; thêm ví dụ BCNN ba số, liệt kê bội chung bằng BCNN
+Nhận biết phân số tối giản; cộng, trừ phân số dùng ƯCLN, BCNN | toan-6-1-lesson-11,toan-6-1-lesson-12 | DU | -
+Nhận biết phép chia có dư, định lí về phép chia có dư | toan-6-1-lesson-5 | DU | -
+Vận dụng kiến thức số học giải quyết vấn đề thực tiễn (xếp đồ vật theo quy tắc cho trước) | toan-6-1-lesson-12,toan-6-1-lesson-5 | DU | -
+Nhận biết số nguyên âm, tập hợp các số nguyên | toan-6-1-lesson-13 | DU | -
+Biểu diễn số nguyên trên trục số | toan-6-1-lesson-13 | DU | -
+Nhận biết số đối của một số nguyên | toan-6-1-lesson-14 | DU | -
+Nhận biết thứ tự trong tập hợp số nguyên; so sánh hai số nguyên | toan-6-1-lesson-13 | DU | -
+Nhận biết ý nghĩa của số nguyên âm trong bài toán thực tiễn | toan-6-1-lesson-13 | DU | -
+Thực hiện phép cộng, trừ, nhân, chia (chia hết) trong tập hợp số nguyên | toan-6-1-lesson-14,toan-6-1-lesson-16 | DU | -
+Vận dụng tính chất giao hoán, kết hợp, phân phối, quy tắc dấu ngoặc trong số nguyên | toan-6-1-lesson-15,toan-6-1-lesson-16 | DU | -
+Nhận biết quan hệ chia hết, khái niệm ước và bội trong tập hợp số nguyên | toan-6-1-lesson-17 | DU | -
+Giải quyết vấn đề thực tiễn gắn với phép tính số nguyên (tính lỗ lãi khi buôn bán) | toan-6-1-lesson-14,toan-6-1-lesson-16 | MONG | Thêm ví dụ lỗ lãi buôn bán, dư nợ, độ cao âm; hiện chỉ có nhiệt độ
+Nhận biết phân số với tử số hoặc mẫu số là số nguyên âm | toan-6-2-lesson-23 | DU | -
+Nhận biết hai phân số bằng nhau và quy tắc bằng nhau | toan-6-2-lesson-23 | DU | -
+Nêu hai tính chất cơ bản của phân số | toan-6-2-lesson-23 | DU | -
+So sánh hai phân số cho trước | toan-6-2-lesson-24 | DU | -
+Nhận biết số đối của một phân số | toan-6-2-lesson-25 | MONG | Số đối chỉ nhắc trong bài cộng trừ; thêm định nghĩa, kí hiệu, ví dụ tìm số đối ở bài 23 hoặc 24
+Nhận biết hỗn số dương | toan-6-2-lesson-24 | DU | -
+Thực hiện phép tính cộng, trừ, nhân, chia với phân số | toan-6-2-lesson-25,toan-6-2-lesson-26 | DU | -
+Vận dụng tính chất giao hoán, kết hợp, phân phối, quy tắc dấu ngoặc với phân số | toan-6-2-lesson-25,toan-6-2-lesson-26 | DU | -
+Tính giá trị phân số của một số cho trước; tính số biết giá trị phân số của nó | toan-6-2-lesson-27 | DU | -
+Giải quyết vấn đề thực tiễn với phân số (bài toán chuyển động trong Vật lí) | toan-6-2-lesson-27 | MONG | Thêm bài toán chuyển động (quãng đường, thời gian dạng phân số) và phép tính với hỗn số
+Nhận biết số thập phân âm, số đối của một số thập phân | toan-6-2-lesson-28 | DU | -
+So sánh hai số thập phân cho trước | toan-6-2-lesson-28 | DU | -
+Thực hiện phép tính cộng, trừ, nhân, chia với số thập phân | toan-6-2-lesson-29 | DU | -
+Vận dụng tính chất phép tính, quy tắc dấu ngoặc với số thập phân để tính hợp lí | toan-6-2-lesson-29 | MONG | Chỉ nhắc ở một đoạn, chưa có ví dụ tính nhanh; thêm ví dụ nhóm số, đặt thừa số chung, bỏ ngoặc
+Thực hiện ước lượng và làm tròn số thập phân | toan-6-2-lesson-30 | DU | -
+Tính tỉ số và tỉ số phần trăm của hai đại lượng | toan-6-2-lesson-31 | DU | -
+Tính giá trị phần trăm của một số cho trước; tính số biết giá trị phần trăm | toan-6-2-lesson-31 | DU | -
+Giải quyết vấn đề thực tiễn với số thập phân, tỉ số, phần trăm (lãi suất, thành phần chất Hoá học) | toan-6-2-lesson-31 | MONG | Thêm ví dụ lãi suất tín dụng, nồng độ phần trăm dung dịch, tỉ lệ thành phần hỗn hợp
+Nhận dạng tam giác đều, hình vuông, lục giác đều | toan-6-1-lesson-18 | DU | -
+Mô tả yếu tố cơ bản (cạnh, góc, đường chéo) của tam giác đều, hình vuông, lục giác đều | toan-6-1-lesson-18 | DU | -
+Vẽ tam giác đều, hình vuông bằng dụng cụ học tập | toan-6-1-lesson-18 | DU | -
+Tạo lập lục giác đều qua việc lắp ghép các tam giác đều | toan-6-1-lesson-18 | DU | -
+Mô tả yếu tố cơ bản của hình chữ nhật, hình thoi, hình bình hành, hình thang cân | toan-6-1-lesson-19 | DU | -
+Vẽ hình chữ nhật, hình thoi, hình bình hành bằng dụng cụ học tập | toan-6-1-lesson-19 | MONG | Thiếu cách vẽ hình bình hành bằng thước, ê ke (hai cặp cạnh song song); thêm ví dụ có số đo
+Giải quyết vấn đề thực tiễn tính chu vi, diện tích các hình đặc biệt | toan-6-1-lesson-20 | DU | -
+Nhận biết trục đối xứng của một hình phẳng | toan-6-1-lesson-21 | DU | -
+Nhận biết hình phẳng trong tự nhiên có trục đối xứng (hình ảnh 2 chiều) | toan-6-1-lesson-21 | MONG | Thêm ví dụ lá cây, cánh bướm, hoa có trục đối xứng; cách xác định trục trên hình ảnh
+Nhận biết tâm đối xứng của một hình phẳng | toan-6-1-lesson-22 | DU | -
+Nhận biết hình phẳng trong thế giới tự nhiên có tâm đối xứng (hình ảnh 2 chiều) | toan-6-1-lesson-22 | MONG | Thêm ví dụ hoa, bông tuyết, sao biển có tâm đối xứng; cách xác định tâm trên hình ảnh
+Nhận biết tính đối xứng trong Toán học, tự nhiên, nghệ thuật, kiến trúc, công nghệ chế tạo | toan-6-1-lesson-22,toan-6-1-lesson-21 | THIEU | Thêm mục đối xứng trong kiến trúc, hoa văn, logo, chế tạo máy kèm ví dụ nhận biết
+Nhận biết vẻ đẹp tự nhiên biểu hiện qua tính đối xứng (thực vật, động vật) | toan-6-1-lesson-22,toan-6-1-lesson-21 | THIEU | Thêm ví dụ thực vật, động vật có trục hoặc tâm đối xứng, phân loại hình ảnh
+Nhận biết quan hệ điểm thuộc/không thuộc đường thẳng; tiên đề đường thẳng qua hai điểm | toan-6-2-lesson-32 | DU | -
+Nhận biết hai đường thẳng cắt nhau, song song | toan-6-2-lesson-32 | DU | -
+Nhận biết ba điểm thẳng hàng, không thẳng hàng | toan-6-2-lesson-32 | DU | -
+Nhận biết khái niệm điểm nằm giữa hai điểm | toan-6-2-lesson-33 | DU | -
+Nhận biết khái niệm tia | toan-6-2-lesson-33 | DU | -
+Nhận biết đoạn thẳng, trung điểm, độ dài đoạn thẳng | toan-6-2-lesson-34,toan-6-2-lesson-35 | DU | -
+Nhận biết góc, điểm trong của góc (không đề cập góc lõm) | toan-6-2-lesson-36 | DU | -
+Nhận biết các góc đặc biệt (vuông, nhọn, tù, bẹt) | toan-6-2-lesson-37 | DU | -
+Nhận biết khái niệm số đo góc | toan-6-2-lesson-37 | DU | -
+Dùng phần mềm hỗ trợ học hình học; vẽ tam giác đều, hình vuông, hình chữ nhật, thoi, bình hành, thang cân, hình đối xứng | toan-6-1-item-037,toan-6-2-item-035 | MONG | Có tam giác đều, thoi, lục giác, đối xứng; thiếu hướng dẫn dựng hình chữ nhật, hình vuông, bình hành, thang cân
+Thu thập, phân loại dữ liệu theo tiêu chí cho trước từ bảng biểu, môn học khác | toan-6-2-lesson-38 | MONG | Thêm ví dụ thu thập từ bảng biểu và từ môn khác (Địa lí, KHTN), cách phân loại theo tiêu chí
+Nhận biết tính hợp lí của dữ liệu theo tiêu chí đơn giản | toan-6-2-lesson-38 | DU | -
+Đọc và mô tả bảng thống kê, biểu đồ tranh, biểu đồ cột/cột kép | toan-6-2-lesson-39,toan-6-2-lesson-41 | DU | -
+Lựa chọn và biểu diễn dữ liệu vào bảng, biểu đồ tranh, cột/cột kép thích hợp | toan-6-2-lesson-39,toan-6-2-lesson-41 | MONG | Thêm hướng dẫn chọn loại biểu đồ phù hợp với dữ liệu và ví dụ biểu diễn dữ liệu thực tế
+Nhận ra vấn đề hoặc quy luật đơn giản từ bảng thống kê, biểu đồ tranh, cột/cột kép | toan-6-2-lesson-40,toan-6-2-lesson-41 | MONG | Thêm ví dụ nhận xét xu hướng, quy luật tăng giảm từ biểu đồ và nêu vấn đề cần tìm hiểu
+Giải quyết vấn đề đơn giản liên quan đến số liệu bảng, biểu đồ | toan-6-2-lesson-40,toan-6-2-lesson-41 | DU | -
+Nhận biết liên hệ thống kê với các môn học lớp 6 và thực tiễn (khí hậu, giá cả) | toan-6-2-lesson-39,toan-6-2-item-034 | THIEU | Thêm ví dụ đọc bảng nhiệt độ, lượng mưa (Địa lí), số liệu Lịch sử, KHTN và giá cả thị trường
+Làm quen mô hình xác suất trong trò chơi, thí nghiệm đơn giản (tung đồng xu) | toan-6-2-lesson-42 | DU | -
+Làm quen mô tả xác suất thực nghiệm của khả năng xảy ra nhiều lần của một sự kiện | toan-6-2-lesson-43 | DU | -
+Dùng phân số mô tả xác suất thực nghiệm qua kiểm đếm số lần lặp lại | toan-6-2-lesson-43 | DU | -
+Dùng phần mềm vẽ biểu đồ tranh; biểu đồ cột/cột kép | toan-6-2-lesson-39,toan-6-2-lesson-41 | THIEU | Thêm hướng dẫn dùng Excel hoặc phần mềm vẽ biểu đồ tranh, cột, cột kép từ bảng số liệu
+HĐ tài chính: gửi tiết kiệm, vay vốn; tính lỗ, lãi, dư nợ, lãi suất | toan-6-2-item-033,toan-6-2-lesson-31 | THIEU | Thêm hoạt động tính lãi tiền gửi tiết kiệm, vay vốn, dư nợ với số liệu giả định
+HĐ tài chính: trả đúng hoá đơn, tính tiền thừa, ghi chép thu chi, giữ hoá đơn | toan-6-2-item-033 | MONG | Thêm tính tiền thừa khi mua hàng, đọc hoá đơn và mẫu sổ ghi thu nhập chi tiêu
+HĐ liên môn: đọc bảng biểu Lịch sử và Địa lí 6; thu thập nhiệt độ một tuần, nhận xét | toan-6-2-item-034,toan-6-2-lesson-38 | THIEU | Thêm hoạt động thu thập nhiệt độ địa phương một tuần, vẽ biểu đồ, nhận xét thời tiết
+HĐ đối xứng: gấp giấy, sưu tầm hình có trục/tâm đối xứng | toan-6-1-lesson-21,toan-6-1-item-036 | MONG | Có gấp giấy trái tim; thêm hoạt động sưu tầm hình tự nhiên và gấp hình có tâm đối xứng
+HĐ ba điểm thẳng hàng: trồng cây thẳng hàng, xếp đồ vật thẳng hàng | toan-6-2-lesson-32 | MONG | Thêm tình huống thực tế trồng cây, xếp đồ thẳng hàng và cách kiểm tra bằng dây, thước
+HĐ vận dụng công thức diện tích, thể tích: đo đạc đồ vật | toan-6-1-item-036,toan-6-1-lesson-20 | MONG | Có đo diện tích phòng; thiếu thể tích và diện tích bề mặt đồ vật các hình đã học

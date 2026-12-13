@@ -1,0 +1,34 @@
+Trình bày sơ lược lịch sử phát triển máy tính | tin-8-1-lesson-1 | DU | -
+Nêu ví dụ cho thấy sự phát triển máy tính đem lại thay đổi lớn cho xã hội loài người | tin-8-1-lesson-1 | MONG | Chỉ một câu nêu trường học, bệnh viện, nhà máy; thêm ví dụ cụ thể trước và sau khi có máy tính.
+Nêu đặc điểm thông tin số: đa dạng, thu thập nhanh nhiều, lưu trữ khổng lồ, bản quyền, độ tin cậy, công cụ xử lí | tin-8-1-lesson-2 | DU | -
+Trình bày tầm quan trọng của khai thác nguồn thông tin đáng tin cậy, nêu ví dụ | tin-8-1-lesson-2 | DU | -
+Sử dụng công cụ tìm kiếm, xử lí và trao đổi thông tin trong môi trường số, nêu ví dụ | tin-8-1-lesson-3 | MONG | Có tìm kiếm nhưng chưa dạy xử lí (chuyển đổi định dạng) và trao đổi thông tin; thêm ví dụ và bài tập.
+Chủ động tìm kiếm thông tin để thực hiện nhiệm vụ (qua bài tập cụ thể) | tin-8-1-lesson-3 | DU | -
+Đánh giá lợi ích của thông tin tìm được trong giải quyết vấn đề, nêu ví dụ | tin-8-1-lesson-3 | THIEU | Thêm mục đánh giá thông tin tìm được có giúp giải quyết nhiệm vụ không (đủ, đúng, mới) kèm ví dụ giải quyết vấn đề.
+Nhận biết, giải thích biểu hiện vi phạm đạo đức, pháp luật, thiếu văn hoá: thu âm, quay phim, chụp ảnh khi không được phép, vi phạm bản quyền | tin-8-1-lesson-4 | MONG | Chỉ liệt kê ngắn; thiếu ví dụ thu âm, quay phim, chụp ảnh trái phép, vi phạm bản quyền cùng quy định pháp luật.
+Bảo đảm sản phẩm số do mình tạo thể hiện đạo đức, văn hoá, không vi phạm pháp luật | tin-8-1-lesson-4 | MONG | Thêm danh sách tự kiểm tra sản phẩm số (nội dung, hình ảnh, nguồn trích dẫn, giấy phép) và ví dụ.
+Thực hiện thao tác tạo biểu đồ trong bảng tính | tin-8-1-lesson-7 | MONG | Chỉ một ví dụ ba bước; thiếu chỉnh tiêu đề, chú thích, đổi loại biểu đồ, cách chọn cột và bài tập cho cột, đường, tròn.
+Thực hiện thao tác lọc và sắp xếp dữ liệu; nêu tình huống thực tế cần dùng | tin-8-1-lesson-6 | DU | -
+Giải thích sự khác nhau giữa địa chỉ tương đối và địa chỉ tuyệt đối của ô tính | tin-8-1-lesson-5 | THIEU | Thêm bài về địa chỉ tương đối, tuyệt đối, kí hiệu $, F4, ví dụ tính tỉ lệ phần trăm so với ô cố định.
+Giải thích sự thay đổi địa chỉ tương đối trong công thức khi sao chép công thức | tin-8-1-lesson-5 | THIEU | Thêm ví dụ sao chép công thức xuống, sang ngang và bảng theo dõi địa chỉ thay đổi.
+Sao chép dữ liệu từ tệp văn bản, trang trình chiếu sang trang tính | tin-8-1-lesson-5 | THIEU | Thêm hướng dẫn dán dữ liệu từ Word, PowerPoint sang bảng tính, cách tách cột, xử lí lỗi định dạng.
+Sử dụng phần mềm bảng tính trợ giúp giải quyết bài toán thực tế | tin-8-1-lesson-5 | MONG | Chỉ một ví dụ hai bước; thêm ví dụ đầy đủ có bảng số liệu, công thức, lọc, biểu đồ và bài tập.
+Soạn thảo: chèn, xoá bỏ, co dãn hình ảnh, vẽ hình đồ hoạ trong văn bản | tin-8-1-lesson-8a | MONG | Có chèn và chỉnh ảnh nhưng thiếu xoá ảnh và vẽ hình đồ hoạ (Shapes); thêm các bước chi tiết.
+Soạn thảo: tạo danh sách dạng liệt kê | tin-8-1-lesson-8a | MONG | Chỉ có danh sách kí hiệu; thêm danh sách đánh số, danh sách nhiều cấp và đổi kiểu kí hiệu.
+Soạn thảo: đánh số trang, thêm đầu trang và chân trang | tin-8-2-lesson-9a | DU | -
+Tạo sản phẩm là văn bản có tính thẩm mĩ phục vụ nhu cầu thực tế | tin-8-1-lesson-8a | THIEU | Thêm bài thực hành tổng hợp làm báo cáo, tờ rơi, áp phích có ảnh, hình vẽ, danh sách, đầu trang.
+Trình chiếu: chọn màu sắc, cỡ chữ hài hoà và hợp lí với nội dung | tin-8-2-lesson-10a | DU | -
+Trình chiếu: đưa vào trang chiếu đường dẫn đến video hay tài liệu khác | tin-8-2-lesson-11a | DU | -
+Trình chiếu: đánh số trang, thêm đầu trang và chân trang | tin-8-2-lesson-10a | DU | -
+Trình chiếu: sử dụng bản mẫu (template) | tin-8-2-lesson-11a | DU | -
+Tạo sản phẩm số phục vụ học tập, giao lưu và trao đổi thông tin bằng trình chiếu | tin-8-2-lesson-11a | MONG | Chỉ có ví dụ nhỏ; thêm bài thực hành tổng hợp làm bài trình chiếu hoàn chỉnh kèm tiêu chí đánh giá.
+Nêu chức năng chính và thực hiện thao tác cơ bản với phần mềm chỉnh sửa ảnh | tin-8-1-lesson-8b, tin-8-2-lesson-9b | DU | -
+Tạo sản phẩm số đơn giản đáp ứng nhu cầu cá nhân, gia đình, trường học, địa phương | tin-8-2-lesson-10b, tin-8-2-lesson-11b | DU | -
+Mô tả kịch bản đơn giản dưới dạng thuật toán và tạo chương trình đơn giản | tin-8-2-lesson-12 | DU | -
+Hiểu chương trình là dãy lệnh điều khiển máy tính thực hiện một thuật toán | tin-8-2-lesson-12 | DU | -
+Thể hiện cấu trúc tuần tự, rẽ nhánh, lặp trong môi trường lập trình trực quan | tin-8-2-lesson-14 | DU | -
+Nêu khái niệm hằng, biến, kiểu dữ liệu, biểu thức; dùng trong chương trình đơn giản | tin-8-2-lesson-13 | DU | -
+Chạy thử, tìm lỗi và sửa lỗi cho chương trình | tin-8-2-lesson-15 | DU | -
+Nêu một số nghề mà ứng dụng tin học làm tăng hiệu quả công việc | tin-8-2-lesson-16 | DU | -
+Nêu tên một số nghề thuộc lĩnh vực tin học và nghề liên quan ứng dụng tin học | tin-8-2-lesson-16 | DU | -
+Nhận thức, trình bày vấn đề bình đẳng giới trong sử dụng máy tính và ứng dụng tin học, nêu ví dụ | tin-8-2-lesson-16 | DU | -

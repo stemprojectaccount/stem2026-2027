@@ -1,0 +1,78 @@
+LỚP 9
+Yêu cầu cần đạt | Nội dung
+Chủ đề A. Máy tính và cộng đồng
+- Nhận biết được sự có mặt của các thiết bị có gắn bộ xử lí thông tin ở khắp nơi (trong gia đình, ở trường học, cửa hàng, bệnh viện, công sở, nhà máy,...), trong mọi lĩnh vực (y tế, ngân hàng, hàng không, toán học,sinh học,...), nêu được ví dụ minh hoạ.
+- Nêu được khả năng của máy tính và chỉ ra được một số ứng dụng thực tế của nó trong khoa học kĩ thuật và đời sống.
+- Giải thích được tác động của công nghệ thông tin lên giáo dục và xã hội thông qua các ví dụ cụ thể. | Vai trò của máy tính trong đời sống
+Chủ đề C. Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin
+- Giải thích được sự cần thiết phải quan tâm đến chất lượng thông tin khi tìm kiếm, tiếp nhận và trao đổi thông tin.Nêu được ví dụ minh hoạ.
+- Giải thích được tính mới, tính chính xác, tính đầy đủ, tính sử dụng được của thông tin.Nêu được ví dụ minh hoạ. | Đánh giá chất lượng thông tin trong giải quyết vấn đề
+Chủ đề D. Đạo đức, pháp luật và văn hoá trong môi trường số
+- Trình bày được một số tác động tiêu cực của công nghệ kĩ thuật số đối với đời sống con người và xã hội, nêu được ví dụ minh hoạ.
+- Nêu được một số nội dung liên quan đến luật Công nghệ thông tin, nghị định về sử dụng dịch vụ Internet, các khía cạnh pháp lí của việc sở hữu, sử dụng và trao đổi thông tin.
+- Nêu được một số hành vi vi phạm pháp luật, trái đạo đức,thiếu văn hoá khi hoạt động trong môi trường số thông qua một vài ví dụ. | Một số vấn đề pháp lí về sử dụng dịch vụ Internet
+Chủ đề E. Ứng dụng tin học
+- Nêu được ví dụ phần mềm mô phỏng.
+- Nêu được những kiến thức đã thu nhận từ việc khai thác một vài phần mềm mô phỏng.
+- Nhận biết được sự mô phỏng thế giới thực nhờ máy tính có thể giúp con người khám phá tri thức và giải quyết vấn đề. | Phần mềm mô phỏng và khám phá tri thức
+- Biết được khả năng đính kèm văn bản, ảnh, video, trang tính vào sơ đồ tư duy.
+- Sử dụng được hình ảnh, biểu đồ, video một cách hợp lí.
+- Sử dụng được bài trình chiếu và sơ đồ tư duy trong trao đổi thông tin và hợp tác. | Trình bày thông tin trong trao đổi và hợp tác
+- Thực hiện được dự án sử dụng bảng tính điện tử góp phần giải quyết một bài toán liên quan đến quản lí tài chính, dân số,... Ví dụ: quản lí chi tiêu của gia đình, quản lí thu chi quỹ lớp. | Chủ đề con (lựa chọn):
+Sử dụng bảng tính điện tử nâng cao
+- Nêu được một số chức năng và thực hiện được một số thao tác cơ bản trong sử dụng một phần mềm làm video.
+- Tạo được một vài đoạn video đáp ứng nhu cầu cuộc sống của cá nhân, gia đình, trường học, địa phương. | Chủ đề con (lựa chọn):
+Làm quen với phần mềm làm video
+Chủ đề F. Giải quyết vấn đề với sự trợ giúp của máy tính
+Thông qua các ví dụ về lập trình trực quan:
+- Trình bày được quá trình giải quyết vấn đề và mô tả được giải pháp dưới dạng thuật toán (hoặc bằng phương pháp liệt kê các bước hoặc bằng sơ đồ khối).
+- Sử dụng được cấu trúc tuần tự, rẽ nhánh, lặp trong mô tả thuật toán.
+- Giải thích được trong quy trình giải quyết vấn đề có những bước (những vấn đề nhỏ hơn) có thể chuyển giao cho máy tính thực hiện, nêu được ví dụ minh hoạ.
+- Giải thích được khái niệm bài toán trong tin học là một nhiệm vụ có thể giao cho máy tính thực hiện, nêu được ví dụ minh hoạ.
+- Giải thích được chương trình là bản mô tả thuật toán bằng ngôn ngữ mà máy tính có thể “hiểu” và thực hiện.
+- Nêu được quy trình con người giao bài toán cho máy tính giải quyết. | Giải bài toán bằng máy tính
+Chủ đề G. Hướng nghiệp với tin học
+- Trình bày được công việc đặc thù và sản phẩm chính của người làm tin học trong ít nhất ba nhóm nghề.
+- Nêu và giải thích được ý kiến cá nhân (thích hay không thích,...) về một nhóm nghề nào đó.
+- Nhận biết được đặc trưng cơ bản của nhóm nghề thuộc hướng Tin học ứng dụng và nhóm nghề thuộc hướng Khoa học máy tính.
+- Tìm hiểu được (thông qua Internet và những kênh thông tin khác) công việc ở một số doanh nghiệp, công ty có sử dụng nhân lực thuộc các nhóm ngành đã được giới thiệu.
+- Giải thích được cả nam và nữ đều có thể thích hợp với các ngành nghề trong lĩnh vực tin học, nêu được ví dụ minh hoạ. | Tin học và định hướng nghề nghiệp
+c) Nội dung giáo dục và yêu cầu cần đạt ở cấp trung học phổ thông
+NỘI DUNG CỐT LÕI
+Chủ đề | Lớp 10 | Lớp 11 | Lớp 12
+Chủ đề A. Máy tính và xã hội tri thức | Tin học và xử lí thông tin | Hệ điều hành và phần mềm ứng dụng | Giới thiệu Trí tuệ nhân tạo
+| CS
+Biểu diễn thông tin | Thế giới thiết bị số | ICT
+Thực hành kết nối thiết bị số
+Chủ đề B. Mạng máy tính và Internet | Internet hôm nay và ngày mai
+Kết nối mạng
+| CS
+Phác thảo thiết kế mạng máy tính
+Chủ đề C. Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin
+Tìm kiếm và trao đổi thông tin trên mạng
+| Chủ đề D. Đạo đức, pháp luật và văn hoá trong môi trường số | Nghĩa vụ tuân thủ pháp lí trong môi trường số | Ứng xử văn hoá và an toàn trên mạng | Gìn giữ tính nhân văn trong thế giới ảo
+Chủ đề E. Ứng dụng tin học | ICT
+Phần mềm thiết kế đồ hoạ | ICT
+Phần mềm chỉnh sửa ảnh và làm video | ICT
+Thực hành sử dụng phần mềm tạo trang web
+Chủ đề F. Giải quyết vấn đề với sự trợ giúp của máy tính | Lập trình cơ bản | Giới thiệu các hệ Cơ sở dữ liệu | Tạo trang web
+ICT
+| Thực hành tạo và khai thác Cơ sở dữ liệu
+| CS
+Kĩ thuật lập trình | CS
+Giới thiệu Học máy và Khoa học dữ liệu
+| CS
+Mô phỏng trong giải quyết vấn đề
+Chủ đề G. Hướng nghiệp với tin học | Giới thiệu nhóm nghề thiết kế và lập trình | Giới thiệu nghề Quản trị cơ sở dữ liệu | Giới thiệu nhóm nghề dịch vụ và quản trị
+| Giới thiệu một số nghề ứng dụng tin học và một số ngành thuộc lĩnh vực tin học
+CHUYÊN ĐỀ HỌC TẬP
+Chuyên đề | Lớp 10 | Lớp 11 | Lớp 12
+ĐỊNH HƯỚNG TIN HỌC ỨNG DỤNG
+Chuyên đề 1 | Thực hành làm việc với các tệp văn bản | Thực hành sử dụng phần mềm vẽ trang trí | Thực hành sử dụng phần mềm quản lí dự án
+Chuyên đề 2 | Thực hành sử dụng phần mềm trình chiếu | Thực hành sử dụng phần mềm làm phim hoạt hình | Thực hành bảo vệ dữ liệu, cài đặt và gỡ bỏ phần mềm
+Chuyên đề 3 | Thực hành sử dụng phần mềm bảng tính | Thực hành sử dụng phần mềm chỉnh sửa ảnh | Thực hành phân tích dữ liệu với phần mềm bảng tính
+ĐỊNH HƯỚNG KHOA HỌC MÁY TÍNH
+Chuyên đề 1 | Thực hành với các bộ phận của robot giáo dục | Thực hành thiết kế thuật toán theo kĩ thuật Đệ quy | Tìm hiểu một vài kiểu dữ liệu tuyến tính
+Chuyên đề 2 | Kết nối robot giáo dục với máy tính | Thực hành thiết kế thuật toán theo kĩ thuật Chia để trị | Tìm hiểu Cây tìm kiếm nhị phân trong sắp xếp và tìm kiếm
+Chuyên đề 3 | Lập trình điều khiển robot giáo dục | Thực hành thiết kế thuật toán theo kĩ thuật Duyệt | Tìm hiểu kĩ thuật duyệt Đồ thị và ứng dụng
+YÊU CẦU CẦN ĐẠT VÀ NỘI DUNG CỐT LÕI Ở CÁC LỚP

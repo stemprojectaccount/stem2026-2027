@@ -1,0 +1,76 @@
+Nhận biết khái niệm đơn thức, đa thức nhiều biến | toan-8-1-lesson-1,toan-8-1-lesson-2 | DU | -
+Tính giá trị của đa thức khi biết giá trị của các biến | toan-8-1-lesson-2 | DU | -
+Thu gọn đơn thức, đa thức | toan-8-1-lesson-1,toan-8-1-lesson-2 | DU | -
+Nhân đơn thức với đa thức; chia hết một đơn thức cho một đơn thức | toan-8-1-lesson-4,toan-8-1-lesson-5 | DU | -
+Cộng, trừ, nhân các đa thức nhiều biến trong trường hợp đơn giản | toan-8-1-lesson-3,toan-8-1-lesson-4 | DU | -
+Chia hết một đa thức cho một đơn thức trong trường hợp đơn giản | toan-8-1-lesson-5 | DU | -
+Nhận biết khái niệm đồng nhất thức, hằng đẳng thức | toan-8-1-lesson-6 | DU | -
+Mô tả hằng đẳng thức: bình phương tổng, hiệu; hiệu hai bình phương; lập phương tổng, hiệu; tổng, hiệu hai lập phương | toan-8-1-lesson-6,toan-8-1-lesson-8 | DU | -
+Vận dụng hằng đẳng thức phân tích đa thức thành nhân tử (trực tiếp, nhóm hạng tử, đặt nhân tử chung) | toan-8-1-lesson-9 | DU | -
+Nhận biết phân thức đại số: định nghĩa, điều kiện xác định, giá trị, hai phân thức bằng nhau | toan-8-2-lesson-21 | MONG | Thiếu hai phân thức bằng nhau (AD=BC); thêm ví dụ tìm điều kiện xác định mẫu là đa thức bậc hai
+Mô tả tính chất cơ bản của phân thức đại số | toan-8-2-lesson-22 | MONG | Ví dụ quá đơn giản; thêm rút gọn có phân tích thành nhân tử, đổi dấu tử và mẫu, quy đồng mẫu
+Thực hiện phép cộng, trừ, nhân, chia hai phân thức đại số | toan-8-2-lesson-23,toan-8-2-lesson-24 | MONG | Cộng trừ chỉ có cùng mẫu; thêm tìm mẫu thức chung, quy đồng, ví dụ nhiều bước; thêm ví dụ chia
+Vận dụng giao hoán, kết hợp, phân phối, quy tắc dấu ngoặc với phân thức trong tính toán | toan-8-2-lesson-23,toan-8-2-lesson-24 | THIEU | Thêm mục tính chất phép tính phân thức, ví dụ tính hợp lí biểu thức nhiều phân thức có ngoặc
+Nhận biết mô hình thực tế dẫn đến khái niệm hàm số | toan-8-2-lesson-27 | DU | -
+Tính giá trị của hàm số khi cho bởi công thức | toan-8-2-lesson-27 | DU | -
+Xác định toạ độ của điểm trên mặt phẳng toạ độ; xác định điểm khi biết toạ độ | toan-8-2-lesson-27 | MONG | Thêm cách đọc toạ độ điểm từ hình, cách vẽ điểm theo toạ độ, điểm trên trục, bốn góc phần tư
+Nhận biết đồ thị hàm số | toan-8-2-lesson-27 | MONG | Chỉ nêu định nghĩa; thêm ví dụ lập bảng giá trị, biểu diễn điểm và nhận biết điểm thuộc đồ thị
+Thiết lập bảng giá trị của hàm số bậc nhất y = ax + b | toan-8-2-lesson-28 | THIEU | Thêm ví dụ lập bảng giá trị với vài giá trị x và nêu tính đồng biến, nghịch biến qua bảng
+Vẽ đồ thị của hàm số bậc nhất y = ax + b | toan-8-2-lesson-28 | THIEU | Thêm các bước vẽ đường thẳng qua hai điểm (giao hai trục), ví dụ vẽ y = 2x - 1 và y = -x + 3
+Nhận biết khái niệm hệ số góc của đường thẳng y = ax + b | toan-8-2-lesson-29 | DU | -
+Dùng hệ số góc nhận biết và giải thích hai đường thẳng cắt nhau hoặc song song | toan-8-2-lesson-29 | MONG | Chỉ nêu quy tắc; thêm ví dụ xét vị trí hai đường thẳng và tìm tham số m để song song, cắt nhau
+Vận dụng hàm số bậc nhất và đồ thị vào bài toán thực tiễn (chuyển động đều trong Vật lí) | toan-8-2-item-033 | MONG | Có tài chính; thêm bài toán chuyển động đều s = vt + s0, vẽ đồ thị và đọc đồ thị
+Hiểu khái niệm phương trình bậc nhất một ẩn và cách giải | toan-8-2-lesson-25 | MONG | Chỉ có dạng ax+b=0; thêm phương trình có ngoặc, có mẫu số, đưa về dạng ax+b=0, vô nghiệm, vô số nghiệm
+Giải quyết vấn đề thực tiễn với phương trình bậc nhất (chuyển động, Hoá học) | toan-8-2-lesson-26 | MONG | Chỉ một ví dụ số học; thêm bài toán chuyển động, năng suất, nồng độ dung dịch, tuổi
+Mô tả (đỉnh, mặt đáy, mặt bên, cạnh bên) và tạo lập hình chóp tam giác đều, tứ giác đều | toan-8-2-lesson-38,toan-8-2-lesson-39 | MONG | Có mô tả; thiếu tạo lập (gấp, ghép từ hình trải) và bảng đếm đỉnh, cạnh, mặt
+Tính diện tích xung quanh, thể tích hình chóp tam giác đều và tứ giác đều | toan-8-2-lesson-38,toan-8-2-lesson-39 | DU | -
+Giải quyết vấn đề thực tiễn thể tích, diện tích xung quanh chóp tam giác đều, tứ giác đều | toan-8-2-lesson-39,toan-8-2-lesson-38 | MONG | Thêm bài toán đồ vật thực (lều, mái chóp, kim tự tháp) và ví dụ tính trung đoạn từ cạnh bên
+Giải thích định lí Pythagore | toan-8-2-lesson-35 | MONG | Chỉ phát biểu; thêm giải thích bằng diện tích (ghép hình vuông) và ví dụ định lí đảo
+Tính độ dài cạnh trong tam giác vuông bằng định lí Pythagore | toan-8-2-lesson-35 | MONG | Chỉ ví dụ tìm cạnh huyền; thêm tìm cạnh góc vuông, bộ ba Pythagore và kiểm tra tam giác vuông
+Giải quyết vấn đề thực tiễn với định lí Pythagore (tính khoảng cách giữa hai vị trí) | toan-8-2-lesson-35,toan-8-2-item-034 | MONG | Thêm bài toán thang dựa tường, đường chéo màn hình, khoảng cách hai điểm trên bản đồ
+Mô tả tứ giác, tứ giác lồi | toan-8-1-lesson-10 | DU | -
+Giải thích định lí tổng các góc trong tứ giác lồi bằng 360 độ | toan-8-1-lesson-10 | DU | -
+Giải thích tính chất góc kề một đáy, cạnh bên, đường chéo của hình thang cân | toan-8-1-lesson-11 | MONG | Chỉ nêu tính chất; thêm chứng minh cạnh bên và đường chéo bằng nhau bằng tam giác bằng nhau
+Nhận biết dấu hiệu hình thang là hình thang cân (hai đường chéo bằng nhau) | toan-8-1-lesson-11 | DU | -
+Giải thích tính chất cạnh đối, góc đối, đường chéo của hình bình hành | toan-8-1-lesson-12 | DU | -
+Nhận biết dấu hiệu tứ giác là hình bình hành | toan-8-1-lesson-12 | DU | -
+Giải thích tính chất hai đường chéo của hình chữ nhật | toan-8-1-lesson-13 | DU | -
+Nhận biết dấu hiệu hình bình hành là hình chữ nhật | toan-8-1-lesson-13 | DU | -
+Giải thích tính chất đường chéo của hình thoi | toan-8-1-lesson-14 | MONG | Chỉ nêu đường chéo vuông góc và phân giác; thêm giải thích bằng tam giác cân hoặc bằng nhau
+Nhận biết dấu hiệu hình bình hành là hình thoi | toan-8-1-lesson-14 | DU | -
+Giải thích tính chất hai đường chéo của hình vuông | toan-8-1-lesson-14 | DU | -
+Nhận biết dấu hiệu hình chữ nhật là hình vuông (hai đường chéo vuông góc) | toan-8-1-lesson-14 | MONG | Thêm dấu hiệu chữ nhật có hai cạnh kề bằng nhau hoặc hai đường chéo vuông góc và ví dụ chứng minh
+Giải thích định lí Thalès trong tam giác (thuận và đảo) | toan-8-1-lesson-15 | MONG | Chỉ phát biểu; thêm giải thích bằng diện tích hoặc đoạn chắn, thêm ví dụ dùng định lí đảo ở hình có điểm ngoài cạnh
+Mô tả đường trung bình của tam giác và giải thích tính chất | toan-8-1-lesson-16 | DU | -
+Giải thích tính chất đường phân giác trong của tam giác | toan-8-1-lesson-17 | DU | -
+Tính độ dài đoạn thẳng bằng định lí Thalès | toan-8-1-lesson-15,toan-8-1-lesson-17 | DU | -
+Giải quyết vấn đề thực tiễn với định lí Thalès (khoảng cách giữa hai vị trí) | toan-8-1-lesson-16,toan-8-2-item-034 | DU | -
+Mô tả định nghĩa hai tam giác đồng dạng | toan-8-2-lesson-33 | DU | -
+Giải thích các trường hợp đồng dạng của hai tam giác | toan-8-2-lesson-34 | MONG | Chỉ phát biểu và một ví dụ c.c.c; thêm giải thích bằng Thalès, ví dụ c.g.c, g.g và chứng minh
+Giải thích các trường hợp đồng dạng của hai tam giác vuông | toan-8-2-lesson-36 | MONG | Chỉ có một ví dụ; thêm ví dụ trường hợp góc nhọn, cạnh huyền - cạnh góc vuông và chứng minh
+Giải quyết vấn đề thực tiễn đồng dạng: đo gián tiếp chiều cao, khoảng cách vị trí không tới được | toan-8-2-item-034 | DU | -
+Tính đường cao hạ xuống cạnh huyền theo tích hai hình chiếu hai cạnh góc vuông | toan-8-2-lesson-36 | THIEU | Thêm hệ thức h^2 = b'c' và b^2 = a·b' từ tam giác đồng dạng, ví dụ tính đường cao
+Nhận biết hình đồng dạng phối cảnh (hình vị tự), hình đồng dạng qua hình ảnh | toan-8-2-lesson-37 | MONG | Có hình đồng dạng; thiếu hình đồng dạng phối cảnh (tâm vị tự, tỉ số) và cách vẽ phóng, thu
+Nhận biết vẻ đẹp trong tự nhiên, nghệ thuật, kiến trúc, công nghệ qua hình đồng dạng | toan-8-2-lesson-37 | MONG | Chỉ có lá, bản đồ, mô hình; thêm ví dụ kiến trúc, nghệ thuật, vỏ ốc, hoa
+Dùng phần mềm vẽ hình và thiết kế đồ hoạ liên quan hình đồng dạng | toan-8-1-item-037 | THIEU | Thêm hướng dẫn GeoGebra: công cụ Vị tự, dựng tam giác đồng dạng, đo tỉ số
+Thu thập, phân loại dữ liệu từ nhiều nguồn (văn bản, bảng biểu, môn khác, phỏng vấn, Internet, thực tiễn) | toan-8-1-lesson-18,toan-8-1-item-038 | DU | -
+Chứng tỏ tính hợp lí của dữ liệu (số liệu điều tra, quảng cáo) | toan-8-1-lesson-18 | THIEU | Thêm ví dụ kiểm tra tổng phần trăm, so sánh số liệu, đánh giá quảng cáo bằng tiêu chí toán học
+Lựa chọn, biểu diễn dữ liệu vào bảng, biểu đồ tranh, cột/cột kép, quạt tròn, đoạn thẳng | toan-8-1-lesson-19 | MONG | Chỉ bảng, tranh, cột; thiếu cột kép, quạt tròn, đoạn thẳng và cách chọn biểu đồ phù hợp
+Nhận biết mối liên hệ toán học giữa các số liệu; nhận biết số liệu không chính xác | toan-8-1-lesson-19,toan-8-1-lesson-20 | THIEU | Thêm ví dụ tổng thành phần không khớp tổng thể, số liệu mâu thuẫn giữa bảng và biểu đồ
+So sánh các dạng biểu diễn khác nhau cho một tập dữ liệu | toan-8-1-lesson-19 | THIEU | Thêm bài biểu diễn cùng dữ liệu bằng cột, quạt tròn, đoạn thẳng rồi so sánh ưu nhược điểm
+Mô tả cách chuyển dữ liệu từ dạng biểu diễn này sang dạng khác | toan-8-1-lesson-19 | THIEU | Thêm ví dụ chuyển bảng sang biểu đồ cột, cột sang quạt tròn (tính phần trăm, góc ở tâm)
+Phát hiện vấn đề hoặc quy luật đơn giản từ bảng, biểu đồ các loại | toan-8-1-lesson-20 | MONG | Chỉ một ví dụ biểu đồ cột; thêm ví dụ quạt tròn, đoạn thẳng, cột kép và nhận xét xu hướng
+Giải quyết vấn đề đơn giản liên quan đến số liệu trên bảng, biểu đồ các loại | toan-8-1-lesson-20 | MONG | Thêm ví dụ tính tổng, tỉ lệ, chênh lệch, trung bình trên biểu đồ quạt tròn và đoạn thẳng
+Nhận biết liên hệ thống kê với môn học lớp 8 và thực tiễn | toan-8-1-item-038,toan-8-1-lesson-20 | MONG | Có khí hậu (Địa lí); thêm ví dụ KHTN 8, Lịch sử, giá cả, y tế
+Dùng tỉ số mô tả xác suất của biến cố ngẫu nhiên trong ví dụ đơn giản | toan-8-2-lesson-30,toan-8-2-lesson-31 | DU | -
+Nhận biết mối liên hệ giữa xác suất thực nghiệm và xác suất của biến cố | toan-8-2-lesson-32 | DU | -
+Dùng phần mềm vẽ biểu đồ | toan-8-1-lesson-19 | THIEU | Thêm hướng dẫn Excel/Google Sheets vẽ biểu đồ cột, quạt tròn, đoạn thẳng
+Dùng phần mềm xác định tần số | toan-8-2-lesson-32 | THIEU | Thêm hướng dẫn hàm COUNTIF, bảng tần số trong Excel cho dữ liệu thí nghiệm
+Dùng phần mềm mô tả thí nghiệm ngẫu nhiên | toan-8-2-item-036 | DU | -
+HĐ tài chính: lập kế hoạch chi tiêu của bản thân | toan-8-1-item-035 | THIEU | Thêm hoạt động lập bảng thu chi cá nhân, tỉ lệ phần trăm từng khoản, kế hoạch tiết kiệm
+HĐ tài chính: bài toán đầu tư cá nhân (vốn đầu tư để đạt lãi suất mong đợi) | toan-8-1-item-035 | MONG | Có công thức lãi kép; thêm bài tìm vốn P hoặc lãi suất r để đạt số tiền mục tiêu
+HĐ tài chính: hiểu bản sao kê ngân hàng; chọn hình thức thanh toán | toan-8-1-item-035 | THIEU | Thêm hoạt động đọc bản sao kê mẫu, xác định giao dịch, so sánh tiền mặt, thẻ, chuyển khoản
+HĐ liên môn: dùng phương trình bậc nhất tính nồng độ phần trăm (Hoá học, Sinh học) | toan-8-2-lesson-26 | THIEU | Thêm bài toán pha dung dịch lập phương trình, hoạt động quy tắc Hoá học, Sinh học
+HĐ tìm hoặc tạo video về hình chóp, hình đồng dạng phối cảnh trong tự nhiên | toan-8-2-lesson-37,toan-8-2-lesson-38 | THIEU | Thêm hoạt động dự án sưu tầm hình chóp, đồng dạng trong tự nhiên, kiến trúc, làm video
+HĐ vận dụng đồng dạng và Pythagore đo khoảng cách có vật cản | toan-8-2-item-034,toan-8-2-lesson-35 | MONG | Có đồng dạng đo chiều cao; thêm đo khoảng cách qua ao, sông bằng đồng dạng và Pythagore
+HĐ tính diện tích, thể tích hình khối trong thực tế | toan-8-2-lesson-38,toan-8-2-lesson-39 | MONG | Thêm hoạt động đo đồ vật dạng chóp và lăng trụ, tính diện tích, thể tích, đối chiếu

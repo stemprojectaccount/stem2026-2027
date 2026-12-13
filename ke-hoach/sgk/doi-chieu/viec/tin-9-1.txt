@@ -1,0 +1,12 @@
+### tin-9-1-lesson-4
+ke-hoach/sgk/bai/tin-9-1/tin-9-1-lesson-4.md
+- [MONG] Nêu nội dung luật Công nghệ thông tin, nghị định sử dụng dịch vụ Internet, khía cạnh pháp lí của sở hữu, sử dụng, trao đổi thông tin → Chưa có nghị định về dịch vụ Internet; luật chỉ nêu một dòng; thêm quy định cụ thể về sở hữu, trao đổi thông tin.
+
+### tin-9-2-lesson-14
+ke-hoach/sgk/bai/tin-9-2/tin-9-2-lesson-14.md
+- [MONG] Trình bày quá trình giải quyết vấn đề, mô tả giải pháp dạng thuật toán (liệt kê hoặc sơ đồ khối) → Mới nói bằng chữ và bảng kí hiệu; thêm một ví dụ vẽ sơ đồ khối hoàn chỉnh có rẽ nhánh và lặp.
+
+### tin-9-2-lesson-17
+ke-hoach/sgk/bai/tin-9-2/tin-9-2-lesson-17.md
+- [THIEU] Nêu và giải thích ý kiến cá nhân (thích hay không) về một nhóm nghề → Thêm hoạt động chọn một nhóm nghề, nêu thích hay không và giải thích lí do, kèm ví dụ mẫu.
+- [MONG] Tìm hiểu qua Internet công việc ở một số doanh nghiệp, công ty sử dụng nhân lực tin học → Chỉ một ví dụ bệnh viện; thêm hướng dẫn tìm hiểu công ty công nghệ, mẫu phiếu ghi vị trí, kĩ năng.

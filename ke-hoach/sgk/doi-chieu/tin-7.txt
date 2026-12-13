@@ -1,0 +1,29 @@
+Biết và nhận ra thiết bị vào - ra nhiều loại, hình dạng; chức năng trong thu thập, lưu trữ, xử lí, truyền thông tin | tin-7-1-lesson-1 | MONG | Bảng có thiết bị vào-ra nhưng thiếu thiết bị lưu trữ (ổ đĩa, USB) và vai trò từng thiết bị trong bốn khâu xử lí thông tin.
+Thực hiện đúng thao tác với thiết bị thông dụng; nêu ví dụ thao tác sai gây lỗi cho thiết bị, hệ thống | tin-7-1-lesson-1 | MONG | Có mục dùng an toàn nhưng thiếu ví dụ cụ thể lỗi: rút USB khi đang chép, tắt nguồn đột ngột, làm đổ nước.
+Giải thích sơ lược chức năng điều khiển, quản lí của hệ điều hành; phân biệt với phần mềm ứng dụng | tin-7-1-lesson-2 | DU | -
+Nêu tên một số phần mềm ứng dụng đã sử dụng | tin-7-1-lesson-2 | DU | -
+Giải thích phần mở rộng của tên tệp cho biết loại tệp, nêu ví dụ | tin-7-1-lesson-2 | DU | -
+Thao tác thành thạo với tệp, thư mục: tạo, sao chép, di chuyển, đổi tên, xoá | tin-7-1-lesson-3 | DU | -
+Biết tệp chương trình cũng là dữ liệu, được lưu trong máy tính | tin-7-1-lesson-3 | DU | -
+Nêu ví dụ biện pháp bảo vệ dữ liệu như sao lưu, phòng chống virus | tin-7-1-lesson-3 | DU | -
+Nêu một số chức năng cơ bản của mạng xã hội; nhận biết website là mạng xã hội | tin-7-1-lesson-4 | DU | -
+Sử dụng một số chức năng cơ bản của mạng xã hội để giao lưu, chia sẻ thông tin | tin-7-1-lesson-4 | MONG | Chỉ có ví dụ đăng bài; thêm hướng dẫn bình luận, nhắn tin, lập nhóm, cài đặt quyền riêng tư, kèm bài tập.
+Nêu tên một kênh trao đổi thông tin thông dụng trên Internet và loại thông tin trao đổi | tin-7-1-lesson-4 | DU | -
+Nêu ví dụ cụ thể về hậu quả của việc sử dụng thông tin vào mục đích sai trái | tin-7-1-lesson-4 | DU | -
+Nêu ví dụ truy cập không hợp lệ vào nguồn thông tin và kênh truyền thông tin | tin-7-1-lesson-5 | THIEU | Thêm mục truy cập trái phép: dùng tài khoản người khác, đoán mật khẩu, xem tin nhắn riêng; ví dụ và hậu quả pháp lí.
+Giao tiếp qua mạng đúng quy tắc, ngôn ngữ lịch sự, ứng xử có văn hoá | tin-7-1-lesson-5 | DU | -
+Biết tác hại của nghiện Internet, có ý thức phòng tránh | tin-7-1-lesson-5 | DU | -
+Nêu cách ứng xử hợp lí khi gặp thông tin nội dung xấu, không phù hợp lứa tuổi | tin-7-1-lesson-5 | DU | -
+Biết nhờ người lớn giúp đỡ, tư vấn khi cần, chẳng hạn bị bắt nạt trên mạng | tin-7-1-lesson-5 | DU | -
+Nêu một số chức năng cơ bản của phần mềm bảng tính | tin-7-1-lesson-6 | DU | -
+Thực hiện phép toán thông dụng; dùng hàm đơn giản MAX, MIN, SUM, AVERAGE, COUNT | tin-7-1-lesson-7, tin-7-1-lesson-8 | DU | -
+Sử dụng công thức và địa chỉ trong công thức; tạo bảng tính đơn giản có số liệu tính bằng công thức | tin-7-1-lesson-7 | DU | -
+Thao tác đơn giản: chọn phông chữ, căn chỉnh dữ liệu trong ô, đổi độ rộng cột | tin-7-1-lesson-6, tin-7-2-lesson-9 | DU | -
+Sử dụng bảng tính điện tử giải quyết công việc cụ thể đơn giản | tin-7-1-lesson-7, tin-7-2-lesson-10 | DU | -
+Giải thích đưa công thức vào bảng tính là cách điều khiển tính toán tự động trên dữ liệu | tin-7-1-lesson-7 | MONG | Có ví dụ sửa giá, kết quả tự đổi nhưng chưa giải thích rõ ý nghĩa tính toán tự động; thêm đoạn nêu khái niệm.
+Nêu một số chức năng cơ bản của phần mềm trình chiếu | tin-7-2-lesson-11 | DU | -
+Tạo báo cáo có tiêu đề, cấu trúc phân cấp, ảnh minh hoạ, hiệu ứng động; định dạng hợp lí | tin-7-2-lesson-11, tin-7-2-lesson-13 | DU | -
+Sao chép dữ liệu từ tệp văn bản sang trang trình chiếu | tin-7-2-lesson-12 | DU | -
+Giải thích vài thuật toán sắp xếp và tìm kiếm cơ bản, mô phỏng thủ công trên dữ liệu nhỏ | tin-7-2-lesson-14, tin-7-2-lesson-16 | DU | -
+Giải thích mối liên quan giữa sắp xếp và tìm kiếm, nêu ví dụ | tin-7-2-lesson-15 | MONG | Chỉ một câu kết ở bảng so sánh; thêm ví dụ danh bạ, từ điển xếp thứ tự giúp tìm nhị phân nhanh.
+Nêu ý nghĩa của việc chia bài toán thành những bài toán nhỏ hơn | tin-7-2-lesson-16 | MONG | Chỉ một đoạn ngắn; thêm ví dụ chia bài toán khác (làm bài trình chiếu, tổ chức sự kiện) và lợi ích.

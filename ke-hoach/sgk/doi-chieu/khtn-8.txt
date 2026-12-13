@@ -1,0 +1,192 @@
+Nhận biết một số dụng cụ và hoá chất dùng trong KHTN 8 | khtn-8-1-lesson-1 | DU | -
+Nêu quy tắc sử dụng hoá chất an toàn | khtn-8-1-lesson-1 | MONG | Có nhãn, không nếm ngửi; thiếu lấy hoá chất, đun ống nghiệm, xử lí đổ hoá chất, bỏ chất thải và mắt, da dính acid
+Nhận biết thiết bị điện và cách sử dụng điện an toàn | khtn-8-2-lesson-22 | THIEU | Thêm nhận biết thiết bị điện, quy tắc an toàn khi dùng điện (ổ cắm, dây hở, tay ướt), cầu chì; thêm vào bài 22 hoặc 25
+Khái niệm biến đổi vật lí, biến đổi hoá học | khtn-8-1-lesson-2 | DU | -
+Phân biệt biến đổi vật lí, hoá học; ví dụ | khtn-8-1-lesson-2 | DU | -
+Thí nghiệm về biến đổi vật lí và biến đổi hoá học | khtn-8-1-lesson-2 | THIEU | Thêm thí nghiệm hoà tan muối, đun đường, nung CuSO4 hoặc đốt giấy: các bước, hiện tượng, kết luận
+Khái niệm phản ứng hoá học, chất đầu và sản phẩm | khtn-8-1-lesson-2 | DU | -
+Sự sắp xếp khác nhau của nguyên tử trong chất đầu và sản phẩm | khtn-8-1-lesson-5, khtn-8-1-lesson-2 | MONG | Chỉ nhắc liên kết thay đổi; thêm hình mô hình phân tử H2 + O2 thành H2O, nguyên tử không mất đi
+Một số dấu hiệu chứng tỏ có phản ứng hoá học | khtn-8-1-lesson-2 | DU | -
+Khái niệm và ví dụ phản ứng toả nhiệt, thu nhiệt | khtn-8-1-lesson-2 | THIEU | Thêm khái niệm toả nhiệt, thu nhiệt (đốt than, nung vôi), ví dụ, thí nghiệm đơn giản; bổ sung vào bài 2
+Ứng dụng phản ứng toả nhiệt: đốt than, xăng, dầu | khtn-8-1-lesson-2 | THIEU | Thêm ứng dụng phản ứng toả nhiệt trong đời sống, sản xuất: đốt nhiên liệu, hàn, bếp ga
+Thí nghiệm chứng minh khối lượng được bảo toàn | khtn-8-1-lesson-5 | THIEU | Thêm thí nghiệm cân trước sau phản ứng (BaCl2 + Na2SO4 hoặc NaOH + CuSO4): các bước, số liệu
+Phát biểu định luật bảo toàn khối lượng | khtn-8-1-lesson-5 | DU | -
+Khái niệm phương trình hoá học và các bước lập | khtn-8-1-lesson-5 | DU | -
+Ý nghĩa của phương trình hoá học | khtn-8-1-lesson-5, khtn-8-1-lesson-6 | MONG | Có tỉ lệ mol ở bài 6; thiếu ý nghĩa tỉ lệ số phân tử, nguyên tử, và chất đầu, sản phẩm
+Lập sơ đồ phản ứng dạng chữ và phương trình hoá học | khtn-8-1-lesson-5 | MONG | Chỉ có ví dụ H2 + O2; thêm nhiều phản ứng (Mg, Fe, CH4, NaOH) và cách cân bằng phức tạp hơn
+Khái niệm mol (nguyên tử, phân tử) | khtn-8-1-lesson-3 | DU | -
+Tính khối lượng mol M; chuyển đổi n và m | khtn-8-1-lesson-3 | DU | -
+Khái niệm tỉ khối; công thức tính tỉ khối chất khí | khtn-8-1-lesson-3 | DU | -
+So sánh chất khí nặng hay nhẹ hơn khí khác bằng tỉ khối | khtn-8-1-lesson-3 | DU | -
+Khái niệm thể tích mol của chất khí ở 1 bar và 25 độ C | khtn-8-1-lesson-6, khtn-8-1-lesson-3 | MONG | Chỉ có V = 24,79n; thiếu định nghĩa thể tích mol (24,79 L/mol) và khái niệm điều kiện chuẩn ở bài 3
+Dùng n = V/24,79 để chuyển đổi số mol và thể tích khí | khtn-8-1-lesson-6 | DU | -
+Tính lượng chất theo phương trình hoá học (mol, khối lượng, thể tích) | khtn-8-1-lesson-6 | MONG | Có trình tự; thiếu ví dụ giải đầy đủ về khối lượng và thể tích khí, lượng chất dư
+Khái niệm hiệu suất phản ứng; tính hiệu suất | khtn-8-1-lesson-6 | MONG | Có công thức; thiếu ví dụ có số liệu, tính lượng thực tế từ hiệu suất, lượng lí thuyết
+Dung dịch là hỗn hợp lỏng đồng nhất | khtn-8-1-lesson-4 | DU | -
+Định nghĩa độ tan của một chất trong nước | khtn-8-1-lesson-4 | THIEU | Thêm khái niệm độ tan (g chất tan/100 g nước), dung dịch bão hoà, ảnh hưởng nhiệt độ, bảng độ tan
+Định nghĩa nồng độ phần trăm, nồng độ mol | khtn-8-1-lesson-4 | DU | -
+Tính độ tan, nồng độ phần trăm, nồng độ mol | khtn-8-1-lesson-4 | MONG | Có C% và CM; thiếu tính độ tan, đổi qua lại giữa C% và CM với khối lượng riêng
+Thí nghiệm pha dung dịch theo nồng độ cho trước | khtn-8-1-lesson-4 | THIEU | Thêm các bước pha dung dịch NaCl hoặc CuSO4 nồng độ cho trước: cân, đong, hoà tan, định mức
+Khái niệm tốc độ phản ứng | khtn-8-1-lesson-7 | DU | -
+Yếu tố ảnh hưởng đến tốc độ phản ứng và ứng dụng thực tế | khtn-8-1-lesson-7 | MONG | Có bốn yếu tố; thiếu giải thích bằng va chạm hạt và ứng dụng (bảo quản thực phẩm, nghiền nguyên liệu, men)
+Thí nghiệm so sánh tốc độ phản ứng; yếu tố làm thay đổi tốc độ | khtn-8-1-lesson-7 | MONG | Chỉ có một ví dụ bột kẽm và viên kẽm; thêm thí nghiệm nồng độ, nhiệt độ, xúc tác (H2O2 và MnO2)
+Khái niệm chất xúc tác | khtn-8-1-lesson-7 | DU | -
+Khái niệm acid (tạo ion H+) | khtn-8-1-lesson-8 | DU | -
+Thí nghiệm HCl: đổi màu chỉ thị, phản ứng với kim loại; viết phương trình | khtn-8-1-lesson-8 | MONG | Chỉ nêu tính chất; thiếu thí nghiệm, hiện tượng, phương trình hoá học (Zn/Mg + HCl) và nhận xét
+Ứng dụng của acid thông dụng HCl, H2SO4, CH3COOH | khtn-8-1-lesson-8 | MONG | Có ứng dụng chung; thiếu từng acid cụ thể (HCl trong dạ dày, H2SO4 sản xuất, giấm ăn CH3COOH)
+Khái niệm base (tạo ion OH-) | khtn-8-1-lesson-9 | DU | -
+Kiềm là các hydroxide tan tốt trong nước | khtn-8-1-lesson-9 | THIEU | Thêm khái niệm kiềm (NaOH, KOH, Ca(OH)2, Ba(OH)2) và phân biệt với base không tan
+Thí nghiệm base: đổi màu chỉ thị, tác dụng với acid tạo muối | khtn-8-1-lesson-9 | THIEU | Thêm thí nghiệm NaOH với phenolphthalein, quỳ tím và HCl, hiện tượng và phương trình hoá học
+Tra bảng tính tan để biết hydroxide là kiềm hay base không tan | khtn-8-1-lesson-9 | THIEU | Thêm bảng tính tan và bài tập tra: NaOH, Cu(OH)2, Fe(OH)3, Mg(OH)2
+Thang pH; dùng pH đánh giá độ acid, base | khtn-8-1-lesson-9 | DU | -
+Thí nghiệm đo pH bằng giấy chỉ thị với thực phẩm | khtn-8-1-lesson-9 | MONG | Thiếu các bước dùng giấy pH, đối chiếu thang màu, bảng pH đồ uống, nước chanh, sữa; thêm thực hành
+Liên hệ pH trong dạ dày, máu, nước mưa, đất | khtn-8-1-lesson-9 | MONG | Chỉ có chanh và xà phòng; thêm pH dạ dày, máu, nước mưa, đất chua, đất kiềm và ý nghĩa
+Khái niệm oxide là hợp chất của oxygen với nguyên tố khác | khtn-8-1-lesson-10 | DU | -
+Viết phương trình tạo oxide từ kim loại, phi kim với oxygen | khtn-8-1-lesson-10 | THIEU | Thêm phản ứng Mg, Fe, Al, S, C, P với O2 và viết phương trình hoá học
+Phân loại oxide: acid, base, lưỡng tính, trung tính | khtn-8-1-lesson-10 | MONG | Chỉ có oxide acid và base; thiếu oxide lưỡng tính (Al2O3, ZnO) và trung tính (CO, NO)
+Thí nghiệm oxide kim loại với acid; oxide phi kim với base | khtn-8-1-lesson-10 | THIEU | Thêm thí nghiệm CuO + H2SO4, CO2 + Ca(OH)2, hiện tượng, phương trình và nhận xét
+Khái niệm muối | khtn-8-1-lesson-11 | DU | -
+Chỉ ra muối tan và muối không tan từ bảng tính tan | khtn-8-1-lesson-11 | THIEU | Thêm bảng tính tan và bài tập nhận biết muối tan, không tan (BaSO4, AgCl, CaCO3, NaCl)
+Một số phương pháp điều chế muối | khtn-8-1-lesson-11 | THIEU | Thêm các cách điều chế muối: kim loại + acid, base + acid, oxide + acid, muối + muối
+Đọc tên một số muối thông dụng | khtn-8-1-lesson-11 | DU | -
+Thí nghiệm muối với kim loại, acid, base, muối; phương trình | khtn-8-1-lesson-11 | MONG | Có tính chất; thiếu thí nghiệm (Fe + CuSO4, CaCO3 + HCl, CuSO4 + NaOH), hiện tượng và phương trình
+Mối quan hệ acid, base, oxide, muối; kết luận tính chất hoá học | khtn-8-1-lesson-11, khtn-8-1-lesson-10 | THIEU | Thêm sơ đồ mối quan hệ acid, base, oxide, muối và bảng tóm tắt tính chất hoá học
+Vai trò của phân bón: đa lượng, trung lượng, vi lượng; vô cơ, hữu cơ | khtn-8-1-lesson-12 | MONG | Thiếu nhóm trung lượng, phân hữu cơ, vai trò với đất; chưa phân loại đa, trung, vi lượng
+Thành phần và tác dụng phân đạm, lân, kali, N-P-K | khtn-8-1-lesson-12 | MONG | Có phân loại; thiếu công thức (urea, NH4NO3, superphosphate, KCl), tác dụng từng loại và cách đọc N-P-K
+Ảnh hưởng của bón phân không đúng cách đến đất, nước, sức khoẻ | khtn-8-1-lesson-12 | MONG | Chỉ nói đúng liều lượng; thêm chua đất, phú dưỡng nguồn nước, dư lượng nitrate trong rau
+Đề xuất biện pháp giảm thiểu ô nhiễm của phân bón | khtn-8-1-lesson-12 | MONG | Thêm bón cân đối, bón hữu cơ kết hợp, không bón sát mưa; còn thiếu đề xuất cụ thể
+Định nghĩa khối lượng riêng; D = m/V | khtn-8-1-lesson-13 | DU | -
+Liệt kê đơn vị đo khối lượng riêng thường dùng | khtn-8-1-lesson-13 | DU | -
+Thí nghiệm xác định khối lượng riêng khối hộp, vật bất kì, chất lỏng | khtn-8-1-lesson-14 | MONG | Có vật bất kì bằng bình tràn; thiếu khối hộp chữ nhật (thước, cân) và chất lỏng (ống đong, cân)
+Thí nghiệm chất lỏng tác dụng lên vật; vật nổi, vật chìm; định luật Archimedes | khtn-8-1-lesson-17 | MONG | Có công thức F_A; thiếu thí nghiệm, điều kiện nổi chìm (so P và F_A hoặc D) và phát biểu định luật
+Áp suất = áp lực/diện tích bề mặt; thí nghiệm | khtn-8-1-lesson-15 | MONG | Có công thức, định nghĩa áp suất chưa chính xác; thiếu thí nghiệm khối vật trên cát/bọt biển
+Liệt kê một số đơn vị đo áp suất thông dụng | khtn-8-1-lesson-15 | MONG | Chỉ có Pa; thêm N/m2, bar, atm, mmHg và quan hệ đổi
+Thảo luận công dụng tăng, giảm áp suất qua hiện tượng thực tế | khtn-8-1-lesson-15 | MONG | Chỉ có giày cao gót; thêm dao sắc, đinh nhọn, xe tăng bánh xích, móng nhà
+Áp suất tác dụng lên chất lỏng được truyền nguyên vẹn theo mọi hướng | khtn-8-1-lesson-16 | THIEU | Thêm nguyên lí Pascal, máy ép thuỷ lực, phanh thuỷ lực và ví dụ
+Thí nghiệm chứng tỏ tồn tại áp suất khí quyển, tác dụng mọi phương | khtn-8-1-lesson-16 | THIEU | Thêm thí nghiệm cốc nước úp giấy, hút hộp sữa, bán cầu Magdeburg; mô tả và giải thích
+Sự tạo thành tiếng động trong tai khi áp suất thay đổi đột ngột | khtn-8-1-lesson-16 | THIEU | Thêm giải thích ù tai khi đi máy bay, lặn nước, áp suất hai bên màng nhĩ
+Giải thích ứng dụng áp suất không khí: giác mút, bình xịt, tàu đệm khí | khtn-8-1-lesson-16 | THIEU | Thêm giải thích giác mút, bình xịt, tàu đệm khí, hút bằng ống hút
+Thí nghiệm mô tả tác dụng làm quay của lực | khtn-8-1-lesson-18 | MONG | Có ví dụ vặn ốc, cửa; thiếu thí nghiệm đo bằng thước, lực kế với tay đòn khác nhau
+Đòn bẩy làm thay đổi hướng tác dụng của lực | khtn-8-1-lesson-19 | MONG | Có nói đổi hướng, thiếu thí nghiệm và ví dụ minh hoạ cụ thể
+Ví dụ về các loại đòn bẩy trong thực tiễn | khtn-8-1-lesson-19 | MONG | Thiếu phân loại ba loại đòn bẩy (kéo, xe cút kít, nhíp) và ví dụ
+Tác dụng làm quay của lực đặc trưng bằng moment lực | khtn-8-1-lesson-18 | MONG | Có M = F.d; đơn vị ghi sai (ni-mét ki-lô-gam trên giây bình phương), thiếu chiều quay và quy tắc moment
+Dùng đòn bẩy giải quyết vấn đề thực tiễn | khtn-8-1-lesson-19 | MONG | Chỉ có bập bênh; thêm điều kiện cân bằng F1.d1 = F2.d2 và bài toán về kéo, xà beng
+Giải thích nguyên nhân vật cách điện nhiễm điện do cọ xát | khtn-8-2-lesson-20 | DU | -
+Giải thích hiện tượng thực tế liên quan đến nhiễm điện do cọ xát | khtn-8-2-lesson-20 | MONG | Thêm ví dụ sét, bụi bám quạt, tiếng lách tách khi cởi áo, cách phòng tránh
+Định nghĩa dòng điện là dòng chuyển dời có hướng của hạt mang điện | khtn-8-2-lesson-21 | DU | -
+Nguồn điện cung cấp năng lượng điện; liệt kê nguồn thông dụng | khtn-8-2-lesson-21 | DU | -
+Phân loại vật dẫn điện, vật không dẫn điện | khtn-8-2-lesson-21, khtn-8-2-lesson-22 | MONG | Chưa có khái niệm chất dẫn điện, cách điện và danh sách ví dụ (đồng, nhựa, gỗ khô, nước muối)
+Thí nghiệm minh hoạ tác dụng nhiệt, phát sáng, hoá học, sinh lí của dòng điện | khtn-8-2-lesson-23 | MONG | Có nêu tác dụng; thiếu thí nghiệm thực hiện với các bước
+Vẽ sơ đồ mạch điện với kí hiệu điện trở, biến trở, chuông, ampe kế, vôn kế, diode, LED | khtn-8-2-lesson-22 | THIEU | Thêm bảng kí hiệu các thiết bị và cách vẽ sơ đồ mạch
+Mắc mạch điện đơn giản với pin, công tắc, dây nối, bóng đèn | khtn-8-2-lesson-22 | MONG | Có thành phần; thiếu các bước mắc mạch và kiểm tra, mạch nối tiếp
+Công dụng của cầu chì, rơ le, cầu dao tự động, chuông điện | khtn-8-2-lesson-23 | MONG | Chỉ nhắc chuông điện; thiếu cầu chì, rơ le, cầu dao tự động và cách hoạt động
+Thí nghiệm số chỉ ampe kế là cường độ dòng điện | khtn-8-2-lesson-25 | MONG | Có cách mắc ampe kế; thiếu các bước thí nghiệm đọc số chỉ, bảng ghi kết quả
+Thí nghiệm khả năng sinh dòng của pin đo bằng hiệu điện thế | khtn-8-2-lesson-25 | MONG | Có cách mắc vôn kế; thiếu thí nghiệm đo hiệu điện thế hai cực pin, ắc quy và kết luận
+Đơn vị đo cường độ dòng điện và hiệu điện thế | khtn-8-2-lesson-24 | DU | -
+Đo cường độ dòng điện và hiệu điện thế bằng dụng cụ thực hành | khtn-8-2-lesson-25 | DU | -
+Khái niệm năng lượng nhiệt, nội năng | khtn-8-2-lesson-26 | DU | -
+Vật nóng lên, phân tử chuyển động nhanh hơn, nội năng tăng | khtn-8-2-lesson-26 | DU | -
+Đo năng lượng nhiệt vật nhận khi đun nóng bằng joulemeter hoặc oát kế | khtn-8-2-lesson-27 | DU | -
+Ví dụ dẫn nhiệt, đối lưu, bức xạ nhiệt; sự truyền năng lượng | khtn-8-2-lesson-28 | DU | -
+Sự truyền năng lượng trong hiệu ứng nhà kính | khtn-8-2-lesson-28 | THIEU | Thêm hiệu ứng nhà kính: bức xạ Mặt Trời, khí nhà kính giữ nhiệt, biến đổi khí hậu và sơ đồ truyền năng lượng
+Công dụng của vật dẫn nhiệt tốt, vật cách nhiệt tốt | khtn-8-2-lesson-28 | THIEU | Thêm ví dụ vật dẫn nhiệt, cách nhiệt (nồi kim loại, quai nhựa, áo bông, xốp) và phân tích công dụng
+Thí nghiệm chứng tỏ các chất khác nhau nở vì nhiệt khác nhau | khtn-8-2-lesson-29 | MONG | Có kết luận; thiếu thí nghiệm băng kép, quả cầu và vòng, nước và dầu nở vì nhiệt
+Ví dụ công dụng và tác hại của sự nở vì nhiệt | khtn-8-2-lesson-29 | MONG | Chỉ có ống nước; thêm khe hở đường ray, cầu, nhiệt kế, băng kép và rơ le nhiệt
+Giải thích hiện tượng thực tế về truyền nhiệt, nở vì nhiệt | khtn-8-2-lesson-28, khtn-8-2-lesson-29 | MONG | Thêm bài tập vận dụng: gió biển ngày đêm, nhà kính, đổ nước nóng vào cốc thuỷ tinh, quả bóng bàn bẹp
+Tên và vai trò chính của các cơ quan, hệ cơ quan trong cơ thể người | khtn-8-2-lesson-30 | MONG | Chỉ liệt kê tên hệ; thiếu cơ quan chính và vai trò chức năng từng hệ, thêm bảng tóm tắt
+Chức năng của hệ vận động | khtn-8-2-lesson-31 | DU | -
+Mô tả cấu tạo sơ lược hệ vận động; phù hợp cấu tạo chức năng; đòn bẩy | khtn-8-2-lesson-31 | MONG | Thiếu tên xương chính, cấu tạo xương và cơ; thiếu phân tích hợp cấu tạo chức năng và liên hệ đòn bẩy
+Một số bệnh, tật hệ vận động và học đường (cong vẹo cột sống); biện pháp bảo vệ | khtn-8-2-lesson-31 | MONG | Chỉ nêu rèn luyện, tư thế; thiếu bệnh tật cụ thể (cong vẹo cột sống, loãng xương, gãy xương), cách phòng
+Ý nghĩa tập thể dục, thể thao; chọn phương pháp luyện tập, đề xuất chế độ | khtn-8-2-lesson-31 | MONG | Thiếu ý nghĩa thể thao, nguyên tắc luyện tập, cách đề xuất chế độ luyện tập cho bản thân
+Vận dụng hiểu biết hệ vận động để bảo vệ bản thân, tuyên truyền | khtn-8-2-lesson-31 | MONG | Thiếu bài tập tình huống bảo vệ bản thân và cách tuyên truyền sức khoẻ học đường
+Dùng lực và thành phần hoá học xương giải thích co cơ, chịu tải | khtn-8-2-lesson-31 | THIEU | Thêm thành phần hữu cơ và vô cơ của xương, lực cơ co kéo xương, khả năng chịu tải
+Tác hại của bệnh loãng xương | khtn-8-2-lesson-31 | THIEU | Thêm loãng xương: nguyên nhân (thiếu canxi, tuổi), tác hại (dễ gãy), cách phòng
+Thực hành sơ cứu và băng bó khi gãy xương; tìm hiểu bệnh hệ vận động | khtn-8-2-lesson-31 | THIEU | Thêm các bước sơ cứu cố định xương gãy, băng bó; hướng dẫn điều tra bệnh hệ vận động
+Khái niệm dinh dưỡng, chất dinh dưỡng; quan hệ tiêu hoá và dinh dưỡng | khtn-8-2-lesson-32 | DU | -
+Chức năng của hệ tiêu hoá | khtn-8-2-lesson-32 | DU | -
+Kể tên cơ quan hệ tiêu hoá, chức năng và sự phối hợp | khtn-8-2-lesson-32 | MONG | Có tên cơ quan; thiếu chức năng cụ thể từng cơ quan (dạ dày, gan, tụy) và quá trình phối hợp
+Chế độ dinh dưỡng của con người ở các độ tuổi | khtn-8-2-lesson-32 | THIEU | Thêm nhu cầu dinh dưỡng theo tuổi (trẻ em, thanh thiếu niên, người lớn, người già)
+Nguyên tắc lập khẩu phần; xây dựng chế độ dinh dưỡng | khtn-8-2-lesson-32 | THIEU | Thêm nguyên tắc lập khẩu phần cân đối, tháp dinh dưỡng, ví dụ thực đơn
+Một số bệnh đường tiêu hoá và cách phòng chống | khtn-8-2-lesson-32 | THIEU | Thêm bệnh răng miệng, dạ dày, đường ruột (tiêu chảy, giun sán) và cách phòng
+Vận dụng hiểu biết tiêu hoá, dinh dưỡng để phòng bệnh | khtn-8-2-lesson-32 | MONG | Chỉ nhắc ăn điều độ; thêm tình huống vận dụng bảo vệ cho bản thân, gia đình
+Khái niệm an toàn thực phẩm; vệ sinh thực phẩm | khtn-8-2-lesson-32 | THIEU | Thêm khái niệm an toàn thực phẩm và vệ sinh thực phẩm (bài mới hoặc mở rộng bài 32)
+Nguyên nhân ngộ độc thực phẩm; thực phẩm dễ mất an toàn; hoá chất, độc tố | khtn-8-2-lesson-32 | THIEU | Thêm nguyên nhân (vi sinh, hoá chất, độc tố tự nhiên), ví dụ, thực phẩm dễ mất an toàn
+Bảo quản, chế biến thực phẩm an toàn; bệnh do mất vệ sinh an toàn thực phẩm | khtn-8-2-lesson-32 | THIEU | Thêm cách bảo quản, chế biến, bệnh do thực phẩm mất an toàn và cách phòng
+Đề xuất biện pháp chọn, bảo quản, chế biến; đọc nhãn thực phẩm | khtn-8-2-lesson-32 | THIEU | Thêm cách đọc nhãn: hạn dùng, thành phần, giá trị dinh dưỡng, phụ gia, bảo quản
+Dự án điều tra vệ sinh an toàn thực phẩm, bệnh tiêu hoá ở địa phương | khtn-8-2-lesson-32 | THIEU | Thêm hướng dẫn dự án điều tra (phiếu, thu thập, xử lí số liệu, báo cáo)
+Chức năng của máu và hệ tuần hoàn | khtn-8-2-lesson-33 | DU | -
+Thành phần máu và chức năng: hồng cầu, bạch cầu, tiểu cầu, huyết tương | khtn-8-2-lesson-33 | DU | -
+Khái niệm nhóm máu; vai trò hiểu biết nhóm máu, truyền máu, hiến máu | khtn-8-2-lesson-33 | THIEU | Thêm nhóm máu A, B, AB, O, nguyên tắc truyền máu, ý nghĩa hiến máu nhân đạo
+Cơ quan hệ tuần hoàn, chức năng, sự phối hợp | khtn-8-2-lesson-33 | MONG | Có tim và mạch; thiếu chức năng từng loại mạch, chu kì tim, sự phối hợp
+Khái niệm miễn dịch, kháng nguyên, kháng thể | khtn-8-2-lesson-33 | THIEU | Thêm khái niệm miễn dịch, kháng nguyên, kháng thể; bài mới hoặc mở rộng bài 33
+Vai trò của vaccine và tiêm vaccine phòng bệnh | khtn-8-2-lesson-33 | THIEU | Thêm vaccine là gì, vì sao tiêm phòng, các loại vaccine thông dụng
+Cơ chế miễn dịch; vì sao sống khoẻ trong môi trường nhiều vi khuẩn | khtn-8-2-lesson-33 | THIEU | Thêm sơ đồ cơ chế miễn dịch, vai trò bạch cầu, kháng thể; giải thích vì sao vẫn khoẻ mạnh
+Một số bệnh về máu, tim mạch và cách phòng chống | khtn-8-2-lesson-33 | THIEU | Thêm thiếu máu, cao huyết áp, xơ vữa động mạch, nhồi máu cơ tim, cách phòng
+Vận dụng hiểu biết máu, tuần hoàn bảo vệ bản thân và gia đình | khtn-8-2-lesson-33 | THIEU | Thêm tình huống vận dụng: ăn uống, vận động, không thuốc lá, kiểm tra huyết áp
+Thực hành cấp cứu chảy máu, đột quỵ, băng bó; đo huyết áp | khtn-8-2-lesson-33 | THIEU | Thêm các bước cầm máu, băng bó, nhận biết đột quỵ (FAST), cách đo huyết áp
+Dự án điều tra cao huyết áp, tiểu đường; phong trào hiến máu nhân đạo | khtn-8-2-lesson-33 | THIEU | Thêm hướng dẫn dự án điều tra và tìm hiểu hiến máu nhân đạo ở địa phương
+Chức năng của hệ hô hấp | khtn-8-2-lesson-34 | DU | -
+Cơ quan hệ hô hấp, chức năng, sự phối hợp | khtn-8-2-lesson-34 | DU | -
+Một số bệnh về phổi, đường hô hấp và cách phòng chống | khtn-8-2-lesson-34 | MONG | Chỉ nhắc khẩu trang và không hút thuốc; thiếu bệnh cụ thể (viêm phổi, hen, lao phổi) và phòng chống
+Vận dụng hiểu biết hô hấp bảo vệ bản thân và gia đình | khtn-8-2-lesson-34 | MONG | Thêm tình huống vận dụng: tập thở, vệ sinh, môi trường sống
+Vai trò chống ô nhiễm không khí liên quan bệnh hô hấp | khtn-8-2-lesson-34 | THIEU | Thêm liên hệ ô nhiễm không khí (bụi mịn, khói) với bệnh hô hấp và biện pháp chống ô nhiễm
+Điều tra bệnh đường hô hấp ở trường học, địa phương | khtn-8-2-lesson-34 | THIEU | Thêm hướng dẫn điều tra: phiếu, nguyên nhân, cách phòng tránh
+Tranh luận nên hay không nên hút thuốc lá và kinh doanh thuốc lá | khtn-8-2-lesson-34 | THIEU | Thêm tác hại thuốc lá (nicotine, tar), chủ đề tranh luận, luật phòng chống tác hại thuốc lá
+Thực hành hô hấp nhân tạo, cấp cứu đuối nước; thiết kế áp phích không hút thuốc | khtn-8-2-lesson-34 | THIEU | Thêm các bước hô hấp nhân tạo, ép tim, cứu đuối nước; hướng dẫn thiết kế áp phích
+Chức năng của hệ bài tiết | khtn-8-2-lesson-35 | DU | -
+Cơ quan hệ bài tiết nước tiểu | khtn-8-2-lesson-35 | DU | -
+Bộ phận chủ yếu của thận | khtn-8-2-lesson-35 | MONG | Chỉ có thận chứa đơn vị chức năng; thiếu vỏ thận, tủy thận, bể thận, cầu thận, ống thận
+Một số bệnh hệ bài tiết và cách phòng chống | khtn-8-2-lesson-35 | DU | -
+Vận dụng hiểu biết hệ bài tiết bảo vệ sức khoẻ | khtn-8-2-lesson-35 | DU | -
+Dự án điều tra bệnh về thận (sỏi, viêm) | khtn-8-2-lesson-35 | THIEU | Thêm hướng dẫn dự án điều tra bệnh thận ở trường, địa phương
+Tìm hiểu thành tựu ghép thận, chạy thận nhân tạo | khtn-8-2-lesson-35 | THIEU | Thêm giới thiệu ghép thận, chạy thận nhân tạo: nguyên lí, ý nghĩa
+Khái niệm môi trường trong của cơ thể | khtn-8-2-lesson-36 | DU | -
+Khái niệm cân bằng môi trường trong và vai trò (glucose, muối, urea, uric acid, pH) | khtn-8-2-lesson-36 | MONG | Thiếu vai trò từng chỉ số: glucose, muối, urea, uric acid, pH và hậu quả mất cân bằng
+Đọc hiểu kết quả xét nghiệm đường và uric acid trong máu | khtn-8-2-lesson-36 | THIEU | Thêm ví dụ phiếu xét nghiệm, khoảng bình thường và ý nghĩa
+Chức năng của hệ thần kinh và các giác quan | khtn-8-2-lesson-37 | DU | -
+Bộ phận trung ương và ngoại biên của hệ thần kinh | khtn-8-2-lesson-37 | DU | -
+Một số bệnh về hệ thần kinh và cách phòng | khtn-8-2-lesson-37 | THIEU | Thêm bệnh thần kinh (đau đầu, mất ngủ, động kinh, trầm cảm) và cách phòng
+Tác hại của chất gây nghiện đối với hệ thần kinh | khtn-8-2-lesson-37 | MONG | Chỉ nhắc tránh chất kích thích; thêm tác hại ma tuý, rượu, thuốc lá và cách từ chối
+Chức năng của thị giác và thính giác | khtn-8-2-lesson-37 | MONG | Chỉ nói thu nhận ánh sáng, âm thanh; thêm chức năng cụ thể, vai trò đối với đời sống
+Các bộ phận của mắt; thu nhận ánh sáng; liên hệ truyền ánh sáng | khtn-8-2-lesson-37 | THIEU | Thêm cấu tạo mắt (giác mạc, thuỷ tinh thể, võng mạc), sơ đồ tạo ảnh, liên hệ ánh sáng
+Các bộ phận của tai; thu nhận âm thanh; liên hệ truyền âm | khtn-8-2-lesson-37 | THIEU | Thêm cấu tạo tai ngoài, giữa, trong, sơ đồ thu nhận âm thanh, liên hệ truyền âm
+Một số bệnh thị giác, thính giác: đau mắt đỏ, cận thị, viễn thị | khtn-8-2-lesson-37 | THIEU | Thêm bệnh, tật về mắt, tai, nguyên nhân, cách phòng, kính cận, viễn
+Vận dụng hiểu biết giác quan bảo vệ bản thân; tìm hiểu bệnh tật về mắt | khtn-8-2-lesson-37 | MONG | Chỉ nhắc vệ sinh mắt, tai; thêm tình huống vận dụng, hướng dẫn điều tra cận thị trong trường
+Kể tên và chức năng các tuyến nội tiết | khtn-8-2-lesson-38 | MONG | Có tuyến yên, giáp, tụy, trên thận; thiếu tuyến sinh dục, tuyến cận giáp và nêu hormone, chức năng đầy đủ
+Một số bệnh nội tiết (tiểu đường, bướu cổ) và cách phòng | khtn-8-2-lesson-38 | THIEU | Thêm tiểu đường, bướu cổ do thiếu iodine, nguyên nhân, cách phòng
+Vận dụng hiểu biết tuyến nội tiết bảo vệ sức khoẻ; bệnh nội tiết địa phương | khtn-8-2-lesson-38 | THIEU | Thêm tình huống vận dụng và hướng dẫn tìm hiểu bệnh nội tiết ở địa phương
+Cấu tạo sơ lược và chức năng của da | khtn-8-2-lesson-39 | DU | -
+Bệnh về da và chăm sóc, bảo vệ, làm đẹp da an toàn | khtn-8-2-lesson-39 | THIEU | Thêm bệnh da (mụn, nấm, dị ứng), chăm sóc da, chống nắng, mĩ phẩm an toàn
+Khái niệm thân nhiệt; thực hành đo thân nhiệt, ý nghĩa | khtn-8-2-lesson-39 | MONG | Có 37 độ C ở ví dụ; thiếu khái niệm thân nhiệt, cách đo và ý nghĩa của thân nhiệt
+Vai trò và cơ chế duy trì thân nhiệt ổn định | khtn-8-2-lesson-39 | DU | -
+Vai trò của da và hệ thần kinh trong điều hoà thân nhiệt | khtn-8-2-lesson-39 | MONG | Có da; thiếu vai trò của hệ thần kinh (trung khu điều nhiệt) trong điều hoà thân nhiệt
+Phương pháp chống nóng, lạnh; chống cảm lạnh, cảm nóng | khtn-8-2-lesson-39 | THIEU | Thêm biện pháp chống nóng, chống lạnh, phòng cảm nóng, cảm lạnh
+Vận dụng hiểu biết về da chăm sóc, trang điểm an toàn | khtn-8-2-lesson-39 | THIEU | Thêm tình huống chăm sóc da, chọn mĩ phẩm an toàn
+Cấp cứu khi cảm nóng hoặc lạnh; tìm hiểu bệnh da; thành tựu ghép da | khtn-8-2-lesson-39 | THIEU | Thêm sơ cứu cảm nóng, cảm lạnh; hướng dẫn điều tra bệnh da; giới thiệu ghép da
+Chức năng của hệ sinh dục | khtn-8-2-lesson-40 | MONG | Chỉ nói sản xuất tế bào sinh dục; thiếu chức năng khác (tiết hormone, nuôi thai)
+Cơ quan sinh dục nam, nữ và chức năng | khtn-8-2-lesson-40 | MONG | Chỉ tinh trùng, trứng, vòi dẫn trứng, tử cung; thiếu tinh hoàn, buồng trứng, ống dẫn tinh và chức năng đầy đủ
+Khái niệm thụ tinh và thụ thai | khtn-8-2-lesson-40 | DU | -
+Hiện tượng kinh nguyệt và cách phòng tránh thai | khtn-8-2-lesson-40 | THIEU | Thêm chu kì kinh nguyệt, vệ sinh khi hành kinh, các biện pháp tránh thai và ý nghĩa
+Bệnh lây qua đường sinh dục (HIV/AIDS, giang mai, lậu) và cách phòng | khtn-8-2-lesson-40 | THIEU | Thêm các bệnh, con đường lây, cách phòng chống, thái độ không kì thị
+Ý nghĩa, biện pháp bảo vệ sức khoẻ sinh sản vị thành niên | khtn-8-2-lesson-40 | THIEU | Thêm tuổi dậy thì, vệ sinh cá nhân, tình bạn tình yêu, hậu quả mang thai sớm
+Điều tra hiểu biết của học sinh về sức khoẻ sinh sản vị thành niên | khtn-8-2-lesson-40 | THIEU | Thêm hướng dẫn thiết kế phiếu điều tra, thu thập, báo cáo
+Khái niệm môi trường sống; bốn môi trường sống; ví dụ | khtn-8-2-lesson-41 | DU | -
+Khái niệm nhân tố sinh thái; vô sinh, hữu sinh; ảnh hưởng | khtn-8-2-lesson-41 | DU | -
+Sơ lược giới hạn sinh thái; ví dụ | khtn-8-2-lesson-41 | MONG | Có khái niệm; thiếu ví dụ cụ thể (cá rô phi nhiệt độ, thực vật ánh sáng) và đồ thị giới hạn
+Khái niệm quần thể sinh vật; đặc trưng số lượng, giới tính, tuổi, phân bố | khtn-8-2-lesson-42 | MONG | Có mật độ, giới tính, nhóm tuổi; thiếu đặc trưng phân bố (đều, ngẫu nhiên, theo nhóm) và ví dụ
+Một số biện pháp bảo vệ quần thể | khtn-8-2-lesson-42 | THIEU | Thêm biện pháp bảo vệ quần thể: bảo vệ sinh cảnh, hạn chế săn bắt, nhân nuôi, thả về tự nhiên
+Khái niệm quần xã sinh vật; độ đa dạng, loài ưu thế, loài đặc trưng | khtn-8-2-lesson-43 | DU | -
+Một số biện pháp bảo vệ đa dạng sinh học trong quần xã | khtn-8-2-lesson-43 | THIEU | Thêm biện pháp bảo vệ đa dạng sinh học: khu bảo tồn, chống săn bắt, trồng rừng
+Khái niệm hệ sinh thái; các kiểu hệ sinh thái; ví dụ | khtn-8-2-lesson-44 | MONG | Có khái niệm; thiếu các kiểu hệ sinh thái trên cạn, nước mặn, nước ngọt kèm ví dụ
+Khái niệm chuỗi, lưới thức ăn; sinh vật sản xuất, tiêu thụ, phân giải; tháp sinh thái | khtn-8-2-lesson-44 | MONG | Có ba nhóm sinh vật; thiếu chuỗi, lưới thức ăn, tháp sinh thái và ví dụ
+Sơ đồ vòng tuần hoàn chất; trao đổi chất, chuyển hoá năng lượng trong hệ sinh thái | khtn-8-2-lesson-44 | THIEU | Thêm vòng tuần hoàn chất và dòng năng lượng trong hệ sinh thái, hiệu suất giữa các bậc
+Tầm quan trọng bảo vệ hệ sinh thái rừng, biển, ven biển, nông nghiệp ở Việt Nam | khtn-8-2-lesson-44, khtn-8-2-lesson-46 | THIEU | Thêm vai trò và nguy cơ của rừng, biển, ven biển, nông nghiệp ở Việt Nam, biện pháp bảo vệ
+Thực hành điều tra thành phần quần xã trong hệ sinh thái | khtn-8-2-lesson-44 | THIEU | Thêm hướng dẫn điều tra: chọn ô, ghi loài, đếm cá thể, lập bảng
+Khái niệm sinh quyển | khtn-8-2-lesson-45 | DU | -
+Khái niệm cân bằng tự nhiên; nguyên nhân mất cân bằng | khtn-8-2-lesson-46 | DU | -
+Phân tích biện pháp bảo vệ, duy trì cân bằng tự nhiên | khtn-8-2-lesson-46 | MONG | Có biện pháp ngắn; thiếu phân tích và ví dụ thực tế (loài ngoại lai, chuỗi thức ăn)
+Tác động của con người với môi trường qua các thời kì; vai trò bảo vệ, cải tạo | khtn-8-2-lesson-47 | MONG | Có các thời kì; thiếu vai trò con người trong bảo vệ, cải tạo môi trường (trồng rừng, xử lí ô nhiễm)
+Khái niệm ô nhiễm môi trường; nguyên nhân (hoá chất BVTV, phóng xạ, sinh vật gây bệnh); biện pháp | khtn-8-2-lesson-47 | MONG | Thiếu ô nhiễm do hoá chất bảo vệ thực vật, phóng xạ, sinh vật gây bệnh, chất thải công nghiệp
+Sự cần thiết bảo vệ động vật hoang dã; CITES; voi, tê giác, hổ | khtn-8-2-lesson-47 | MONG | Có CITES; thiếu ví dụ loài nguy cấp (voi, tê giác, hổ, sếu đầu đỏ, linh trưởng) và lí do bảo vệ
+Khái niệm biến đổi khí hậu; biện pháp thích ứng | khtn-8-2-lesson-47 | THIEU | Thêm biến đổi khí hậu: khái niệm, nguyên nhân, biểu hiện ở Việt Nam, biện pháp thích ứng
+Điều tra hiện trạng ô nhiễm môi trường ở địa phương | khtn-8-2-lesson-47 | THIEU | Thêm hướng dẫn điều tra: quan sát, phiếu, đo đếm, báo cáo và đề xuất

@@ -1,0 +1,454 @@
+### khtn-7-1-lesson-1 | Bài 1 Phương pháp và kĩ năng học tập môn Khoa học tự nhiên
+Kiến thức cần nhớ
+Hai chiếc khăn cùng được giặt lúc sáng nhưng chiếc trải rộng khô trước chiếc gấp đôi. Từ quan sát này, em có thể đặt câu hỏi diện tích tiếp xúc với không khí ảnh hưởng thế nào đến tốc độ khô của khăn. Một câu hỏi cụ thể sẽ giúp em quyết định cần đo đại lượng nào.
+Phương pháp tìm hiểu tự nhiên gồm năm bước chính. Đầu tiên quan sát và đặt câu hỏi nghiên cứu. Tiếp theo hình thành giả thuyết, tức lời giải thích có thể kiểm tra. Sau đó lập kế hoạch, thực hiện kế hoạch và cuối cùng rút ra kết luận. Nếu số liệu không ủng hộ giả thuyết, cần xem lại cách làm hoặc điều chỉnh giả thuyết.
+Quan sát giúp nhận biết đặc điểm. Phân loại giúp nhóm các đối tượng theo tiêu chí. Liên kết giúp tìm quan hệ giữa các thông tin, còn dự báo cho biết điều có thể xảy ra dựa trên bằng chứng đã có. Kĩ năng đo giúp diễn đạt kết quả bằng số và đơn vị.
+Cần chọn dụng cụ theo đại lượng. Có thể dùng ống đong đo thể tích nước, cân đo khối lượng và đồng hồ đo thời gian. Đồng hồ đo thời gian hiện số kết hợp cổng quang điện giúp xác định những khoảng thời gian ngắn. Báo cáo nên trình bày câu hỏi, dự đoán, dụng cụ, cách làm, kết quả và kết luận.
+Ví dụ
+**Ví dụ 1.** Làm thế nào kiểm tra giả thuyết khăn trải rộng khô nhanh hơn? Bước 1. Dùng hai khăn giống nhau, cho thấm cùng lượng nước rồi đặt cùng nơi, một chiếc trải rộng và một chiếc gấp đôi. Bước 2. Cân từng khăn sau các khoảng thời gian bằng nhau. So sánh lượng nước mỗi khăn đã mất sau cùng thời gian.
+**Ví dụ 2.** Một nhóm đo thời gian xe đi cùng quãng đường ba lần, được 4,1 giây, 3,9 giây và 4,0 giây. Báo cáo thế nào? Bước 1. Ghi đủ ba số đo, không chỉ chọn lần nhanh nhất. Bước 2. Tính trung bình $(4{,}1+3{,}9+4{,}0):3=4{,}0$ giây.
+
+### khtn-7-1-lesson-2 | Bài 2 Nguyên tử
+Kiến thức cần nhớ
+Nếu chia nhỏ một sợi dây đồng, ở mức rất nhỏ ta gặp các nguyên tử đồng. **Nguyên tử** là hạt vô cùng nhỏ, trung hoà về điện. Phần ở tâm gọi là hạt nhân. Vùng xung quanh hạt nhân là vỏ nguyên tử.
+Trong hạt nhân, mỗi proton mang một đơn vị điện tích dương. Neutron không mang điện. Mỗi electron ở vỏ mang một đơn vị điện tích âm. Vì số electron bằng số proton nên tổng điện tích của nguyên tử bằng không.
+Theo mô hình Rutherford – Bohr, electron chuyển động quanh hạt nhân và được sắp xếp thành các lớp. Đếm từ trong ra ngoài, lớp thứ nhất chứa tối đa 2 electron, lớp thứ hai chứa tối đa 8 electron. Khi đọc sơ đồ, hãy cộng số electron trên tất cả các lớp.
+Đơn vị khối lượng nguyên tử viết là amu. Một proton hay một neutron có khối lượng xấp xỉ 1 amu. Electron nhẹ hơn rất nhiều nên có thể bỏ qua khối lượng của chúng khi tính gần đúng. Hầu hết khối lượng nguyên tử tập trung ở hạt nhân.
+Ví dụ
+**Ví dụ 1.** Một nguyên tử có 8 proton và 9 neutron. Vỏ có bao nhiêu electron và nguyên tử nặng khoảng bao nhiêu amu? Bước 1. Cần 8 điện tích âm để cân bằng 8 điện tích dương nên có 8 electron. Bước 2. Cộng số hạt trong hạt nhân, được $8+9=17$. Khối lượng gần đúng là 17 amu.
+**Ví dụ 2.** Một sơ đồ có ba lớp lần lượt chứa 2, 8 và 2 electron. Hạt nhân có bao nhiêu proton? Bước 1. Cộng cả ba lớp được $2+8+2=12$ electron. Bước 2. Dựa vào tính trung hoà điện, suy ra hạt nhân có 12 proton.
+
+### khtn-7-1-lesson-3 | Bài 3 Nguyên tố hoá học
+Kiến thức cần nhớ
+Ruột bút chì chứa than chì mềm, dễ để lại vệt đen trên giấy. Kim cương lại rất cứng. Làm sao hai vật liệu khác nhau như vậy đều chứa cùng một loại nguyên tử? Muốn trả lời, ta xét bên trong hạt nhân.
+**Nguyên tố hoá học** là tập hợp những nguyên tử có cùng số proton trong hạt nhân. Số proton là dấu hiệu đặc trưng của mỗi nguyên tố. Chẳng hạn, mọi nguyên tử có 6 proton đều thuộc nguyên tố carbon, dù số neutron có thể khác nhau. Cách sắp xếp các nguyên tử carbon trong than chì và kim cương khác nhau nên tính chất cũng khác nhau.
+Để viết ngắn gọn, người ta dùng **kí hiệu hoá học** thống nhất trên thế giới. Với các nguyên tố thường gặp, kí hiệu gồm một hoặc hai chữ cái. Chữ đầu luôn viết hoa, chữ tiếp theo nếu có viết thường. Hydrogen viết là H, helium là He, oxygen là O và calcium là Ca.
+Một số kí hiệu bắt nguồn từ tên Latin. Chẳng hạn, sodium có kí hiệu Na, iron có kí hiệu Fe. Khi học, em có thể làm thẻ hai mặt và tự kiểm tra theo cả hai chiều từ tên sang kí hiệu và ngược lại.
+Ví dụ
+**Ví dụ 1.** Ba nguyên tử X, Y, Z lần lượt có số proton và neutron là (8, 8), (8, 10), (9, 9). Có mấy nguyên tố? Bước 1. So sánh số proton, ta thấy X và Y cùng có 8 proton. Bước 2. Z có 9 proton nên thuộc nguyên tố khác. Vậy có hai nguyên tố.
+**Ví dụ 2.** Một bạn ghi kí hiệu của chlorine là CL và của carbon là c. Sửa thế nào? Bước 1. Chlorine có hai chữ cái trong kí hiệu. Giữ C hoa và đổi L thành l thường, được Cl. Bước 2. Carbon chỉ dùng một chữ cái nên viết hoa thành C.
+
+### khtn-7-1-lesson-4 | Bài 4 Sơ lược về bảng tuần hoàn các nguyên tố hoá học
+Kiến thức cần nhớ
+Hãy tìm hai ô mang kí hiệu Li và Na. Chúng nằm cách xa nhau nếu đếm theo số thứ tự, nhưng lại thẳng cột. Cách xếp này giúp ta nhận ra các nguyên tố có tính chất hoá học gần giống nhau.
+**Bảng tuần hoàn** sắp xếp các nguyên tố theo chiều tăng dần của điện tích hạt nhân. Mỗi nguyên tố chiếm một ô. Số thứ tự của ô bằng số hiệu nguyên tử, tức là số proton trong hạt nhân. Trong ô còn có tên, kí hiệu hoá học và khối lượng nguyên tử. Hãy xem ô mẫu để biết vị trí từng thông tin.
+Mỗi hàng ngang là một **chu kì**. Bảng có 7 chu kì. Số thứ tự chu kì cho biết số lớp electron của nguyên tử. Hai dãy thường được tách xuống dưới để thu gọn bảng vẫn thuộc chu kì 6 và 7.
+Các cột dọc tạo thành các **nhóm**. Với các nguyên tố nhóm A thường gặp, số electron lớp ngoài cùng bằng số thứ tự nhóm A, riêng helium có 2 electron. Các nguyên tố cùng nhóm thường có tính chất hoá học tương tự nhau.
+Kim loại tập trung ở bên trái và giữa bảng. Nhiều phi kim nằm phía trên bên phải. Cột ngoài cùng bên phải gồm các khí hiếm. Hydrogen nằm đầu nhóm IA nhưng là phi kim.
+Ví dụ
+**Ví dụ 1.** Ô magnesium ghi Mg, số hiệu 12 và khối lượng xấp xỉ 24,3 amu. Nguyên tử có bao nhiêu electron? Bước 1. Đọc số hiệu 12 để biết có 12 proton. Bước 2. Nguyên tử trung hoà điện nên có 12 electron.
+**Ví dụ 2.** Nguyên tử chlorine có các lớp electron lần lượt là 2, 8, 7. Tìm vị trí của chlorine. Bước 1. Tổng bằng 17 nên tìm ô 17. Bước 2. Ba lớp ứng với chu kì 3. Lớp ngoài cùng có 7 electron nên chlorine nằm ở nhóm VIIA.
+
+### khtn-7-1-lesson-5 | Bài 5 Phân tử – Đơn chất – Hợp chất
+Kiến thức cần nhớ
+Trong một cốc nước tinh khiết có rất nhiều phân tử nước. Dù lấy một giọt nhỏ ở đâu trong cốc, mỗi phân tử nước vẫn có hai nguyên tử hydrogen và một nguyên tử oxygen liên kết với nhau.
+**Phân tử** là hạt đại diện cho chất, gồm một số nguyên tử liên kết với nhau và thể hiện đầy đủ tính chất hoá học của chất đó. Khi đọc mô hình, xem chú giải để biết mỗi màu ứng với nguyên tố nào. Đếm từng màu để tìm số nguyên tử của mỗi nguyên tố trong một hạt.
+**Đơn chất** do một nguyên tố hoá học tạo nên. Khí oxygen là đơn chất vì cả hai nguyên tử trong mỗi phân tử đều là oxygen. Kim loại đồng cũng là đơn chất. Trong khối đồng, các nguyên tử sắp xếp sát nhau và không tạo thành từng phân tử riêng biệt.
+**Hợp chất** do hai hay nhiều nguyên tố hoá học tạo nên. Nước là hợp chất. Nếu khí oxygen và khí nitrogen chỉ trộn lẫn, các phân tử của hai khí vẫn riêng rẽ. Khi đó ta có hỗn hợp hai đơn chất.
+Khối lượng phân tử bằng tổng khối lượng của mọi nguyên tử trong phân tử ấy. Trong các phép tính sau, lấy khối lượng nguyên tử H, C, O lần lượt bằng 1, 12, 16 amu.
+Ví dụ
+**Ví dụ 1.** So sánh hai phân tử $O_2$ và $O_3$. Chất nào là đơn chất? Bước 1. Đếm nguyên tử, một hạt có 2 và một hạt có 3 nguyên tử. Bước 2. Cả hai chỉ chứa nguyên tố oxygen nên đều là phân tử của đơn chất. Hai chất tương ứng là oxygen và ozone.
+**Ví dụ 2.** Một phân tử carbon dioxide có một C và hai O. Tính khối lượng phân tử. Bước 1. Hai nguyên tử O đóng góp $2\times16=32$ amu. Bước 2. Cộng thêm phần của C được $12+32=44$ amu.
+
+### khtn-7-1-lesson-6 | Bài 6 Giới thiệu về liên kết hoá học
+Kiến thức cần nhớ
+Vì sao hai nguyên tử hydrogen có thể gắn với nhau thành một phân tử? Manh mối nằm ở lớp electron ngoài cùng. Nguyên tử khí hiếm có lớp ngoài cùng bền vững với 8 electron, riêng helium có 2. Khi liên kết, nhiều nguyên tử có xu hướng đạt lớp ngoài cùng giống khí hiếm.
+Một nguyên tử nhường electron thì số proton lớn hơn số electron còn lại. Hạt thu được mang điện dương, gọi là **ion dương**. Ngược lại, nguyên tử nhận thêm electron tạo thành **ion âm**. Số proton trong hạt nhân vẫn giữ nguyên.
+**Liên kết ion** hình thành do lực hút tĩnh điện giữa các ion mang điện tích trái dấu. Trong tinh thể muối ăn, các ion sodium và chloride xếp xen kẽ theo một trật tự xác định. Hợp chất ion thường ở thể rắn trong điều kiện thường và có nhiệt độ nóng chảy cao.
+Với **liên kết cộng hoá trị**, các nguyên tử dùng chung một hay nhiều cặp electron. Khi xét lớp ngoài cùng của mỗi nguyên tử, ta tính cả electron trong cặp dùng chung. Nhiều chất cộng hoá trị như nước tinh khiết, đường và khí oxygen dẫn điện rất kém.
+Ví dụ
+**Ví dụ 1.** Sodium có 11 proton, 11 electron. Fluorine có 9 proton, 9 electron. Điều gì xảy ra khi một electron chuyển từ sodium sang fluorine? Bước 1. Sodium còn 10 electron nên thành ion mang điện tích $+1$. Bước 2. Fluorine có 10 electron nên thành ion mang điện tích $-1$. Hai ion hút nhau tạo liên kết ion.
+**Ví dụ 2.** Hai nguyên tử hydrogen, mỗi nguyên tử có một electron, liên kết thế nào? Bước 1. Mỗi nguyên tử góp một electron tạo một cặp chung. Bước 2. Mỗi bên được tính đủ 2 electron như helium. Phân tử $H_2$ có một liên kết cộng hoá trị.
+
+### khtn-7-1-lesson-7 | Bài 7 Hoá trị và công thức hoá học
+Kiến thức cần nhớ
+Một kí hiệu O cho biết nguyên tố oxygen. Trong công thức $CO_2$, số 2 nhỏ ở dưới bên phải O cho biết có hai nguyên tử oxygen trong mỗi phân tử carbon dioxide. Sau C không ghi số, ta hiểu chỉ có một nguyên tử carbon.
+**Công thức hoá học** cho biết chất gồm những nguyên tố nào và số nguyên tử hoặc tỉ lệ số nguyên tử của các nguyên tố. Đơn chất kim loại thường được biểu diễn bằng kí hiệu nguyên tố như Fe. Một số đơn chất phi kim có phân tử gồm hai nguyên tử như $O_2$.
+**Hoá trị** biểu thị khả năng liên kết của nguyên tử nguyên tố này với nguyên tử nguyên tố khác. Trong mô hình liên kết cộng hoá trị, mỗi gạch biểu diễn một cặp electron dùng chung. Đếm tổng số gạch nối với nguyên tử đang xét. Hydrogen có hoá trị I, oxygen thường có hoá trị II.
+Với hợp chất hai nguyên tố $A_xB_y$, gọi hoá trị tương ứng là $a$ và $b$. Quy tắc hoá trị cho ta $x\times a=y\times b$. Khi lập công thức theo hoá trị, tìm tỉ lệ $x:y=b:a$ rồi rút gọn về cặp số nguyên dương nhỏ nhất.
+Muốn tính phần trăm khối lượng của một nguyên tố, lấy tổng khối lượng của các nguyên tử thuộc nguyên tố đó trong một phân tử chia cho khối lượng phân tử rồi nhân với 100%.
+Ví dụ
+**Ví dụ 1.** Lập công thức hợp chất của Al hoá trị III và O hoá trị II. Bước 1. Đặt công thức $Al_xO_y$, suy ra $3x=2y$. Bước 2. Chọn $x=2$, $y=3$. Hai tích đều bằng 6 nên công thức là $Al_2O_3$.
+**Ví dụ 2.** Trong $CO_2$, C có hoá trị nào và chiếm bao nhiêu phần trăm khối lượng? Lấy C bằng 12 amu, O bằng 16 amu. Bước 1. Một C liên kết với hai O hoá trị II nên C có hoá trị IV. Bước 2. Khối lượng phân tử bằng $12+2\times16=44$ amu. Phần của C bằng $12:44\times100\%\approx27{,}3\%$.
+
+### khtn-7-1-lesson-8 | Bài 8 Tốc độ chuyển động
+Kiến thức cần nhớ
+Lan chạy 60 m trong 12 giây, còn Minh chạy 80 m trong 20 giây. Minh đi xa hơn nhưng cũng mất nhiều thời gian hơn. Để so sánh công bằng, ta tìm xem trung bình mỗi giây từng bạn chạy được bao nhiêu mét.
+**Tốc độ** cho biết mức độ nhanh hay chậm của chuyển động. Nếu hai bạn đi cùng một quãng đường, bạn mất ít thời gian hơn có tốc độ lớn hơn. Nếu thời gian bằng nhau, bạn đi xa hơn có tốc độ lớn hơn.
+Gọi quãng đường đi được là $s$ và thời gian đi hết quãng đường ấy là $t$. Tốc độ tính bằng $v=s/t$. Từ đó suy ra $s=vt$ và $t=s/v$ với tốc độ khác không. Khi tốc độ thay đổi, lấy tổng quãng đường chia cho tổng thời gian sẽ cho tốc độ trung bình của cả hành trình.
+Đơn vị tốc độ phụ thuộc vào hai đơn vị đem chia. Quãng đường tính bằng mét, thời gian tính bằng giây thì tốc độ có đơn vị m/s. Vì 1 km bằng 1 000 m và 1 giờ bằng 3 600 giây nên 1 m/s bằng 3,6 km/h. Đổi từ m/s sang km/h bằng cách nhân với 3,6. Đổi ngược lại bằng cách chia cho 3,6.
+Ví dụ
+**Ví dụ 1.** Ai chạy nhanh hơn trong tình huống đầu bài? Bước 1. Lan chạy với tốc độ trung bình $60:12=5$ m/s. Bước 2. Minh chạy với tốc độ trung bình $80:20=4$ m/s. Vậy Lan nhanh hơn dù quãng đường ngắn hơn.
+**Ví dụ 2.** Một xe đạp đi đều với tốc độ 18 km/h. Xe đi được bao xa trong 40 giây? Bước 1. Đổi tốc độ sang m/s, được $18:3{,}6=5$ m/s. Bước 2. Mỗi giây đi 5 m nên sau 40 giây xe đi được $5\times40=200$ m.
+
+### khtn-7-1-lesson-9 | Bài 9 Đo tốc độ
+Kiến thức cần nhớ
+Một chiếc xe đồ chơi chạy hết chiều dài bàn chỉ trong vài giây. Nếu người đo bấm dừng trễ một chút, thời gian ghi được sẽ dài hơn thực tế. Tốc độ tính từ số đo ấy sẽ thay đổi theo hướng nào?
+Muốn **đo tốc độ**, ta cần biết quãng đường và thời gian vật đi đúng quãng đường đó. Dùng thước đo khoảng cách giữa hai vạch A, B trên đoạn đường thẳng. Chọn một mốc trên xe, chẳng hạn mép trước. Bắt đầu tính giờ khi mốc qua A và dừng khi chính mốc ấy qua B.
+Với đồng hồ bấm giây, nên phân công người quan sát và người ghi kết quả. Đưa đồng hồ về số 0 trước mỗi lần đo. Giữ nguyên khoảng cách, vị trí thả xe và điều kiện mặt đường. Đo nhiều lần giúp giảm ảnh hưởng của những sai lệch ngẫu nhiên.
+Khi xe chạy nhanh, có thể dùng **đồng hồ đo thời gian hiện số** nối với hai cổng quang điện. Bố trí hai cổng để tấm chắn trên xe lần lượt cắt chùm sáng ở mỗi cổng. Chọn chế độ đo từ cổng đầu đến cổng sau. Đồng hồ tự bắt đầu và kết thúc phép đo.
+Trong giao thông, thiết bị đo tốc độ có thể dùng hình ảnh ghi lại vị trí của xe ở hai thời điểm. Biết khoảng cách thực tế và thời gian tương ứng, ta tính được tốc độ trên đoạn đường đó.
+Ví dụ
+**Ví dụ 1.** Xe đi 1,2 m trong ba lần đo lần lượt mất 1,9 s, 2,0 s và 2,1 s. Ước tính tốc độ từ thời gian trung bình. Bước 1. Tính $(1{,}9+2{,}0+2{,}1):3=2{,}0$ s. Bước 2. Tốc độ ước tính là $1{,}2:2=0{,}6$ m/s.
+**Ví dụ 2.** Hai cổng cách nhau 60 cm. Đồng hồ chỉ 0,25 s. Tìm tốc độ theo m/s. Bước 1. Đổi 60 cm thành 0,60 m. Bước 2. Chia $0{,}60:0{,}25=2{,}4$ m/s.
+
+### khtn-7-1-lesson-10 | Bài 10 Đồ thị quãng đường – thời gian
+Kiến thức cần nhớ
+Một bạn đi bộ từ cổng trường. Sau 2 phút bạn đi được 120 m, sau 3 phút vẫn ghi nhận 120 m, đến phút thứ 5 bạn đã đi tổng cộng 300 m. Con số 120 m xuất hiện hai lần cho ta biết điều gì?
+Để vẽ **đồ thị quãng đường – thời gian**, kẻ hai trục vuông góc. Trục ngang biểu diễn thời gian $t$ tính bằng phút, trục đứng biểu diễn quãng đường $s$ tính bằng mét. Ghi tên và đơn vị trên từng trục. Trên cùng một trục, những khoảng chia bằng nhau phải ứng với những giá trị tăng thêm bằng nhau.
+Chọn mỗi ô ngang ứng với 1 phút, mỗi ô đứng ứng với 60 m. Đánh dấu các điểm $(0;0)$, $(2;120)$, $(3;120)$ và $(5;300)$. Nếu bạn đi đều hoặc đứng yên trong từng khoảng đã cho, nối các điểm liên tiếp bằng đoạn thẳng.
+Muốn biết quãng đường tại một thời điểm, tìm thời điểm đó trên trục ngang, dóng thẳng đứng tới đồ thị rồi dóng ngang sang trục quãng đường. Làm theo chiều ngược lại để tìm thời điểm ứng với một quãng đường.
+Đoạn nằm ngang cho biết quãng đường không tăng, tức là bạn đang nghỉ. Trên cùng một hệ trục, đoạn thẳng đi lên càng dốc thì tốc độ càng lớn.
+Ví dụ
+**Ví dụ 1.** Bạn nghỉ trong bao lâu và đi được bao xa trong phút đầu? Bước 1. Đoạn ngang từ phút 2 đến phút 3 kéo dài 1 phút. Bước 2. Trong 2 phút đầu bạn đi đều được 120 m nên phút đầu đi được 60 m.
+**Ví dụ 2.** Tìm tốc độ trong hai phút cuối theo m/s. Bước 1. Quãng đường tăng thêm $300-120=180$ m trong $5-3=2$ phút. Bước 2. Đổi 2 phút thành 120 giây rồi tính $180:120=1{,}5$ m/s.
+
+### khtn-7-1-lesson-11 | Bài 11 Thảo luận về ảnh hưởng của tốc độ trong an toàn giao thông
+Kiến thức cần nhớ
+Một quả bóng lăn ra đường. Từ lúc người đi xe trông thấy bóng đến lúc xe dừng hẳn, xe vẫn đi thêm một đoạn. Muốn biết xe có kịp dừng hay không, cần xét hai khoảng liên tiếp.
+Trong **thời gian phản ứng**, người lái nhận ra tình huống và bắt đầu thao tác phanh. Nếu tốc độ gần như không đổi trong khoảng này, quãng đường phản ứng bằng tốc độ nhân thời gian phản ứng. Cùng một khoảng thời gian, xe chạy nhanh hơn đi thêm được nhiều mét hơn.
+Khi phanh bắt đầu có tác dụng, xe còn đi thêm **quãng đường phanh** trước khi dừng. Quãng đường này phụ thuộc vào tốc độ ban đầu, tình trạng mặt đường, lốp và phanh. Trong cùng điều kiện, tốc độ càng cao thì xe càng cần nhiều đường để dừng và va chạm có thể gây hậu quả nghiêm trọng hơn.
+Cộng quãng đường phản ứng với quãng đường phanh ta được quãng đường dừng. Vì vậy cần giữ khoảng cách với xe trước, chú ý quan sát và giảm tốc khi mặt đường trơn, tầm nhìn hạn chế hoặc gần nơi đông người.
+Khi thảo luận, hãy nêu nhận định, dẫn số liệu rồi giải thích điều kiện so sánh. Các số dưới đây là giả định để học cách lập luận, không dùng làm mốc khoảng cách an toàn ngoài đường.
+Ví dụ
+**Ví dụ 1.** Hai xe chạy ở 18 km/h và 36 km/h. Trong 1 giây phản ứng, xe sau đi nhiều hơn bao nhiêu mét nếu xe sau chạy nhanh hơn? Bước 1. Đổi hai tốc độ lần lượt thành 5 m/s và 10 m/s. Bước 2. Trong 1 giây, hai xe đi được 5 m và 10 m. Xe nhanh hơn đi thêm 5 m so với xe kia.
+**Ví dụ 2.** Một xe đi 6 m trước khi phanh có tác dụng, rồi đi thêm 9 m mới dừng. Vật cản cách vị trí ban đầu 13 m. Xe có đủ đường để dừng trước vật cản không? Bước 1. Cần $6+9=15$ m để dừng. Bước 2. Vì 15 m lớn hơn 13 m nên theo giả định xe thiếu 2 m.
+
+### khtn-7-1-lesson-12 | Bài 12 Sóng âm
+Kiến thức cần nhớ
+Khi gảy nhẹ dây đàn, ta thấy dây rung qua lại quanh vị trí ban đầu. Chạm nhẹ để dây ngừng rung, tiếng đàn cũng tắt dần. Chuyển động qua lại quanh một vị trí cân bằng gọi là **dao động**. Vật phát ra âm gọi là nguồn âm. Khi phát âm, nguồn âm dao động.
+Hãy hình dung một hàng người lần lượt đứng lên rồi ngồi xuống tạo thành một làn sóng trên khán đài. Mỗi người vẫn ở chỗ mình, còn vùng nhô lên di chuyển dọc hàng ghế. Tương tự, sự lan truyền dao động trong môi trường tạo thành sóng.
+Khi mặt loa tiến ra, lớp không khí ngay trước nó bị nén lại. Khi mặt loa lùi vào, lớp không khí đó giãn ra. Các lớp không khí này tác động lên những lớp kế bên. Những vùng nén và giãn nối tiếp nhau lan đi, tạo thành **sóng âm**. Khi sóng tới tai, màng nhĩ dao động và ta có thể nghe thấy âm.
+Âm truyền được trong chất rắn, chất lỏng và chất khí. Tốc độ truyền âm phụ thuộc vào môi trường. Trong chân không không có các hạt vật chất để truyền dao động nên sóng âm không truyền được.
+Ví dụ
+**Ví dụ 1.** Một bạn gảy dây đàn rồi giữ chặt dây. Vì sao âm tắt nhanh? Bước 1. Xác định dây đàn là bộ phận đang dao động và làm không khí quanh nó dao động. Bước 2. Khi dây bị giữ lại, dao động giảm rất nhanh. Dây không còn duy trì sóng âm như trước.
+**Ví dụ 2.** Một chuông điện hoạt động trong bình kín. Khi rút dần không khí, tiếng nghe yếu đi dù vẫn thấy búa gõ. Giải thích. Bước 1. Búa vẫn gõ nên chuông vẫn dao động. Bước 2. Không khí trong bình thưa dần khiến âm truyền qua lớp khí tới thành bình kém đi. Một phần âm vẫn có thể truyền qua giá đỡ rắn.
+
+### khtn-7-1-lesson-13 | Bài 13 Độ to và độ cao của âm
+Kiến thức cần nhớ
+Một bạn chơi hai lần cùng một nốt đàn, lần sau gảy mạnh hơn. Ta nghe tiếng thứ hai to hơn nhưng vẫn nhận ra cùng nốt nhạc. Muốn giải thích điều này, cần phân biệt dây rung xa đến đâu với dây rung nhanh đến mức nào.
+**Biên độ dao động** là độ lệch lớn nhất của vật so với vị trí cân bằng. Nếu đầu thước dao động đều về hai phía, khoảng cách giữa hai vị trí xa nhất bằng hai lần biên độ. Với cùng nguồn âm và điều kiện nghe, biên độ dao động của nguồn càng lớn thì âm nghe càng to.
+Đánh dấu một đầu dây đang ở vị trí cao nhất. Dây đi xuống vị trí thấp nhất rồi trở về vị trí cao nhất là hoàn thành một dao động. **Tần số** là số dao động thực hiện trong một giây. Nếu vật thực hiện $N$ dao động trong $t$ giây thì $f=N/t$. Đơn vị là hertz, kí hiệu Hz.
+Tần số càng lớn thì âm phát ra càng cao, còn gọi là âm bổng. Tần số càng nhỏ thì âm càng thấp, còn gọi là âm trầm. Trên màn hình biểu diễn dao động, nếu thang đo giống nhau, hãy so số chu kì trong cùng khoảng thời gian để xét độ cao của âm.
+Ví dụ
+**Ví dụ 1.** Đầu thước đi từ mép trên đến mép dưới cách nhau 8 mm. Vị trí cân bằng nằm chính giữa. Tìm biên độ. Bước 1. Đánh dấu điểm giữa hai mép. Bước 2. Khoảng cách lớn nhất từ điểm giữa đến một mép là $8:2=4$ mm.
+**Ví dụ 2.** Nguồn A thực hiện 600 dao động trong 3 giây. Nguồn B thực hiện 500 dao động trong 2 giây. Âm nào cao hơn? Bước 1. Tính tần số A bằng $600:3=200$ Hz, B bằng $500:2=250$ Hz. Bước 2. Vì 250 lớn hơn 200 nên B phát âm cao hơn dù tổng số dao động đếm được ít hơn.
+
+### khtn-7-1-lesson-14 | Bài 14 Phản xạ âm, chống ô nhiễm tiếng ồn
+Kiến thức cần nhớ
+Khi bước vào căn phòng vừa chuyển hết đồ đạc, em có thể thấy giọng mình vang hơn. Sóng âm truyền đến tường, sàn, trần rồi một phần quay trở lại. Âm truyền ngược trở lại khi gặp mặt chắn gọi là **âm phản xạ**.
+Nếu âm phản xạ đến tai chậm hơn âm trực tiếp ít nhất khoảng $1/15$ giây, ta có thể nghe tiếng lặp lại tách biệt gọi là **tiếng vang**. Trong phòng nhỏ, âm phản xạ thường trở lại quá sớm, hoà vào âm trực tiếp khiến lời nói có thể kém rõ.
+Các bề mặt cứng và nhẵn như kính, đá lát thường phản xạ âm tốt. Vật liệu mềm, xốp như rèm vải dày, thảm có khả năng hấp thụ một phần năng lượng âm nên phản xạ âm kém hơn. Vì vậy, cùng căn phòng đó khi có rèm và đồ đạc bọc vải sẽ bớt vang.
+Tiếng ồn lớn, kéo dài gây ảnh hưởng xấu đến sinh hoạt và sức khoẻ có thể gây **ô nhiễm tiếng ồn**. Muốn giảm ồn, hãy lần theo đường âm đi. Có thể giảm âm ngay tại nguồn, ngăn âm trên đường truyền hoặc bảo vệ người nghe.
+Ví dụ
+**Ví dụ 1.** Một bạn đứng cách vách đá lớn 34 m và vỗ tay. Lấy tốc độ âm trong không khí là 340 m/s. Sau bao lâu âm phản xạ trở lại? Bước 1. Âm đi tới vách rồi quay về nên quãng đường là $2\times34=68$ m. Bước 2. Thời gian bằng $68:340=0{,}2$ s. Khoảng này dài hơn $1/15$ s nên có thể nghe tiếng vang.
+**Ví dụ 2.** Thư viện sát sân tập nhạc. Đề xuất hai cách giảm ồn tác động vào hai vị trí khác nhau. Bước 1. Tại nguồn, điều chỉnh âm lượng loa vừa đủ cho nhóm tập. Bước 2. Trên đường truyền, đóng cửa kính phía sân hoặc bố trí vách chắn thích hợp giữa sân và phòng đọc.
+
+### khtn-7-1-lesson-15 | Bài 15 Năng lượng ánh sáng. Tia sáng, vùng tối
+Kiến thức cần nhớ
+Đặt một máy tính dùng pin mặt trời dưới đèn đủ sáng, các chữ số hiện lên. Che kín tấm pin của máy không có pin dự phòng, màn hình có thể tắt. Tấm pin nhận năng lượng ánh sáng và chuyển một phần thành điện năng để máy hoạt động. Ánh sáng còn có thể làm nóng bề mặt vật hấp thụ nó.
+Trong môi trường trong suốt và đồng tính như một vùng không khí đồng đều, ánh sáng truyền theo đường thẳng. Ta dùng một đường thẳng có mũi tên chỉ chiều truyền để biểu diễn **tia sáng**. Trong thực hành có thể tạo chùm sáng rất hẹp qua khe nhỏ để mô phỏng một tia sáng.
+Một chùm sáng gồm nhiều tia. Nếu các tia không tiến gần hay rời xa nhau, ta có chùm song song. Các tia tiến tới gặp nhau tạo chùm hội tụ. Các tia loe rộng dần theo chiều truyền tạo chùm phân kì.
+Một vật cản sáng đặt giữa đèn và màn làm xuất hiện bóng. Nơi không nhận ánh sáng trực tiếp từ phần nào của nguồn là **vùng tối**. Với nguồn sáng rộng, một số nơi chỉ nhận ánh sáng từ một phần nguồn. Đó là vùng tối không hoàn toàn, thường nằm quanh vùng tối.
+Ví dụ
+**Ví dụ 1.** Làm thế nào dự đoán biên bóng của một miếng bìa khi dùng nguồn sáng điểm? Bước 1. Trên hình nhìn từ bên, vẽ hai tia từ nguồn đi sát hai mép đối diện của miếng bìa rồi kéo dài tới màn. Bước 2. Đoạn màn giữa hai giao điểm bị bìa che, tương ứng với phần bóng tối.
+**Ví dụ 2.** Hai đèn nhỏ chiếu vào một quả bóng. Tại điểm M trên màn, quả bóng chỉ che đèn bên trái. M thuộc vùng nào? Bước 1. Xét từng đèn, M không nhận ánh sáng trực tiếp từ đèn trái nhưng vẫn nhận từ đèn phải. Bước 2. M thuộc vùng tối không hoàn toàn vì chỉ một phần ánh sáng bị chắn.
+
+### khtn-7-1-lesson-16 | Bài 16 Sự phản xạ ánh sáng
+Kiến thức cần nhớ
+Khi mặt hồ lặng gió, ta có thể thấy hình ngọn núi rõ trên mặt nước. Khi gió làm mặt hồ gợn sóng, hình ấy vỡ thành nhiều mảnh sáng. Cả hai trường hợp đều xảy ra **phản xạ ánh sáng**, tức là ánh sáng gặp bề mặt rồi bị hắt trở lại môi trường cũ.
+Trên hình vẽ, gọi tia hướng đến gương là tia tới SI. Điểm I nơi tia chạm gương gọi là điểm tới. Tại I, dựng đường thẳng vuông góc với mặt gương, gọi là pháp tuyến. Tia rời gương là tia phản xạ IR.
+Góc giữa tia tới và pháp tuyến gọi là góc tới $i$. Góc giữa tia phản xạ và pháp tuyến gọi là góc phản xạ $i'$. Theo **định luật phản xạ ánh sáng**, tia phản xạ nằm trong mặt phẳng chứa tia tới và pháp tuyến tại điểm tới. Góc phản xạ bằng góc tới, tức $i'=i$.
+Trên mặt nhẵn phẳng, chùm tia tới song song cho chùm tia phản xạ song song. Trên mặt gồ ghề, pháp tuyến tại mỗi điểm có thể theo hướng khác nhau. Các tia phản xạ đi theo nhiều hướng, tạo ra phản xạ khuếch tán. Mỗi tia riêng lẻ vẫn tuân theo định luật phản xạ.
+Ví dụ
+**Ví dụ 1.** Một tia sáng hợp với mặt gương góc $25^\circ$. Tìm góc phản xạ. Bước 1. Pháp tuyến vuông góc mặt gương nên góc tới là $90^\circ-25^\circ=65^\circ$. Bước 2. Góc phản xạ bằng góc tới nên cũng bằng $65^\circ$.
+**Ví dụ 2.** Tia tới tạo với pháp tuyến góc $35^\circ$. Vẽ tia phản xạ và tìm góc SIR. Bước 1. Đặt tâm thước đo góc tại I, lấy pháp tuyến làm mốc. Đánh dấu góc $35^\circ$ phía đối diện tia tới qua pháp tuyến rồi vẽ tia IR hướng ra. Bước 2. Góc SIR gồm hai góc bằng nhau nên bằng $70^\circ$.
+
+### khtn-7-1-lesson-17 | Bài 17 Ảnh của vật qua gương phẳng
+Kiến thức cần nhớ
+Đặt bút trước gương rồi đưa đầu bút lại gần mặt kính. Ảnh đầu bút cũng tiến lại gần mặt gương từ phía bên kia. Điều gì khiến ta nhìn thấy đầu bút ở một nơi không có chiếc bút thật?
+Ánh sáng từ một điểm S trên bút tới gương rồi phản xạ vào mắt. Nếu kéo dài các tia phản xạ về phía sau gương, các đường kéo dài gặp nhau tại điểm S′. Mắt nhìn theo hướng các tia sáng đi tới nên có cảm giác ánh sáng xuất phát từ S′.
+Vì các tia sáng thật không gặp nhau tại S′ nên đặt màn ở đó không hứng được ảnh. Ta gọi đây là **ảnh ảo**. Ảnh qua gương phẳng lớn bằng vật. Mỗi điểm ảnh và điểm vật tương ứng nằm ở hai phía mặt gương, cách đều mặt gương theo phương vuông góc.
+Có thể khảo sát vị trí ảnh bằng một tấm kính phẳng trong suốt dựng đứng. Đặt một quân cờ phía trước kính. Di chuyển quân cờ giống hệt ở phía sau đến khi nhìn thấy nó trùng với ảnh quân cờ phía trước từ nhiều hướng. Đo khoảng cách từ mỗi quân cờ tới kính để so sánh.
+Để dựng ảnh một đoạn thẳng, dựng riêng ảnh của từng đầu mút rồi nối chúng. Dùng nét đứt cho phần kéo dài của tia sáng sau gương để phân biệt với đường đi thực của ánh sáng.
+Ví dụ
+**Ví dụ 1.** Một bạn đứng cách gương 1,2 m rồi bước thẳng lại gần 0,3 m. Lúc này bạn cách ảnh của mình bao xa? Bước 1. Khoảng cách mới đến gương là $1{,}2-0{,}3=0{,}9$ m. Bước 2. Ảnh cũng cách gương 0,9 m nên khoảng cách giữa bạn và ảnh là 1,8 m.
+**Ví dụ 2.** Đoạn AB có A cách gương 2 cm và B cách gương 5 cm. Dựng ảnh. Bước 1. Kẻ hai đường qua A và B vuông góc với mặt gương. Bước 2. Lấy A′ và B′ phía sau gương cách gương lần lượt 2 cm và 5 cm trên các đường tương ứng. Nối A′ với B′.
+
+### khtn-7-1-lesson-18 | Bài 18 Nam châm
+Kiến thức cần nhớ
+Nếu lẫn vài kẹp giấy bằng thép vào hộp hạt nhựa, em có thể dùng nam châm để nhặt chúng ra. Đưa nam châm lại gần, kẹp giấy có thể chuyển động ngay cả khi chưa chạm nam châm. Đó là biểu hiện của lực từ.
+**Nam châm** hút các vật làm bằng sắt và một số vật liệu từ khác như nickel, cobalt, nhiều loại thép. Những vật liệu quen thuộc như gỗ, nhựa, đồng và nhôm không bị hút rõ rệt khi thử với nam châm thông thường. Để so sánh các mẫu, nên dùng cùng một nam châm và đưa cùng một đầu lại gần từng mẫu.
+Đưa một thanh nam châm tới gần các kẹp giấy nhỏ. Hai đầu thanh thường giữ được nhiều kẹp hơn vùng giữa. Hai miền có tác dụng từ mạnh nhất gọi là hai **cực từ**. Nam châm hình chữ U cũng có hai cực ở hai đầu dù hai đầu nằm khá gần nhau.
+Treo thanh nam châm bằng sợi chỉ mảnh ở giữa thanh để nó quay tự do trong mặt phẳng ngang, tránh xa các nam châm khác và vật sắt lớn. Khi đứng yên, đầu chỉ gần hướng Bắc địa lí gọi là cực Bắc, kí hiệu N. Đầu kia là cực Nam, kí hiệu S.
+Khi đưa hai nam châm lại gần, hai cực cùng tên đẩy nhau, hai cực khác tên hút nhau. Đổi một đầu đang đối diện bằng đầu kia làm thay đổi kiểu tương tác.
+Ví dụ
+**Ví dụ 1.** Một nam châm mất chữ đánh dấu. Đầu A đẩy cực N của nam châm chuẩn. Tìm tên hai đầu. Bước 1. Hai cực đẩy nhau nên cùng tên. A là cực N. Bước 2. Đầu B còn lại là cực S.
+**Ví dụ 2.** Một vật bị cả hai đầu của thanh nam châm hút. Có thể kết luận vật là nam châm không? Bước 1. Xét một kẹp sắt thông thường. Cả hai cực đều hút được nó. Bước 2. Chỉ có dấu hiệu hút thì chưa đủ kết luận. Hãy kiểm tra xem có đầu nào gây lực đẩy với cực đã biết hay không.
+
+### khtn-7-1-lesson-19 | Bài 19 Từ trường
+Kiến thức cần nhớ
+Một kim nam châm nhỏ đang đứng yên bỗng quay khi ta đưa thanh nam châm đến gần. Hai vật chưa chạm nhau. Vậy vùng không gian quanh thanh nam châm có đặc điểm gì?
+Xung quanh nam châm và dây dẫn có dòng điện tồn tại **từ trường**. Từ trường tác dụng lực từ lên vật có tính chất từ đặt trong nó. Ta có thể khảo sát từ trường bằng cách đặt một kim nam châm nhỏ quay tự do tại nhiều vị trí và ghi lại hướng kim khi ổn định.
+Khi các mạt sắt trên tấm nhựa đặt gần nam châm sắp xếp thành những đường cong, hình ảnh thu được gọi là **từ phổ**. Từ phổ cho thấy hình dạng phân bố của từ trường nhưng không có mũi tên chỉ chiều.
+Để biểu diễn từ trường, ta vẽ các **đường sức từ**. Tại một điểm, chiều đường sức là chiều từ cực Nam tới cực Bắc của kim nam châm thử nằm cân bằng ở đó. Ở bên ngoài thanh nam châm, đường sức đi ra từ cực Bắc và đi vào cực Nam của thanh. Nơi đường sức được vẽ dày hơn biểu thị từ trường mạnh hơn.
+Trái Đất có từ trường. Hai cực từ của Trái Đất không trùng hẳn với hai cực địa lí. Đặt la bàn nằm ngang, xa vật sắt và nam châm khác. Đợi kim ổn định rồi xoay mặt chia hướng sao cho chữ N trùng đầu Bắc của kim để ước định các hướng.
+Ví dụ
+**Ví dụ 1.** Trên hình thanh nam châm có cực N bên trái, S bên phải. Đặt mũi tên thế nào trên đường sức vòng phía trên thanh? Bước 1. Xác định đây là phần bên ngoài thanh. Bước 2. Vẽ mũi tên dọc đường cong đi từ đầu trái N sang đầu phải S.
+**Ví dụ 2.** Vì sao la bàn gần loa có thể chỉ sai hướng? Bước 1. Trong nhiều loa có nam châm tạo từ trường riêng. Bước 2. Kim chịu ảnh hưởng cả từ trường này. Đưa la bàn ra xa loa rồi chờ kim ổn định để đọc lại.
+
+### khtn-7-1-lesson-20 | Bài 20 Chế tạo nam châm điện đơn giản
+Kiến thức cần nhớ
+Một cần cẩu có thể nâng phế liệu sắt rồi thả xuống đúng chỗ mà không cần người gỡ từng mảnh. Bí quyết nằm ở khả năng điều khiển tác dụng từ bằng dòng điện.
+Dòng điện chạy trong cuộn dây tạo ra từ trường. Đặt lõi sắt non trong lòng cuộn dây làm tác dụng từ của cuộn dây mạnh hơn. Cuộn dây có dòng điện cùng lõi sắt non tạo thành **nam châm điện**. Khi ngắt dòng điện, lõi sắt non mất phần lớn từ tính nên dễ nhả vật.
+Trong giờ thực hành, dùng dây đồng có vỏ cách điện, lõi sắt non, công tắc và nguồn điện thấp áp thuộc bộ dụng cụ do giáo viên cung cấp. Khi chưa nối nguồn, quấn các vòng dây sát nhau theo cùng một chiều quanh lõi, chừa hai đầu dây để nối mạch. Mắc cuộn dây nối tiếp với công tắc và nguồn theo sơ đồ đã được giáo viên kiểm tra.
+Đưa đầu lõi tới gần các kẹp giấy giống nhau. So sánh khi công tắc mở và khi đóng trong thời gian ngắn. Ghi số kẹp nhấc được rồi ngắt mạch. Không nối trực tiếp hai cực nguồn với nhau. Nếu dây nóng, ngắt mạch và báo giáo viên.
+Với cùng lõi và cách bố trí, tăng số vòng dây khi giữ nguyên cường độ dòng điện có thể làm nam châm điện mạnh hơn. Giữ số vòng dây và tăng cường độ dòng điện trong giới hạn cho phép cũng có thể tăng tác dụng từ.
+Ví dụ
+**Ví dụ 1.** Một cuộn dây hút được 5 kẹp khi đóng mạch. Mở mạch thì các kẹp rơi xuống. Giải thích. Bước 1. Khi đóng mạch, dòng điện chạy qua cuộn dây khiến lõi sắt non trở thành nam châm. Bước 2. Mở mạch làm mất dòng điện. Lực hút giảm nên không giữ được kẹp.
+**Ví dụ 2.** Hai nhóm dùng 30 và 60 vòng dây nhưng dùng cả hai lõi khác nhau. Có thể kết luận riêng về số vòng không? Bước 1. Cả lõi lẫn số vòng đều thay đổi nên chưa tách được ảnh hưởng của từng yếu tố. Bước 2. Dùng lại cùng lõi, giữ dòng điện như nhau và lặp phép thử với cùng loại kẹp.
+
+### khtn-7-1-lesson-21 | Bài 21 Khái quát về trao đổi chất và chuyển hoá năng lượng
+Kiến thức cần nhớ
+Ngay cả khi ngồi yên đọc sách, em vẫn thở, tim vẫn đập và các tế bào vẫn hoạt động. Cơ thể cần vật liệu để xây dựng, sửa chữa tế bào và cần năng lượng để duy trì những hoạt động ấy. Vật liệu và năng lượng đến từ đâu?
+**Trao đổi chất** bao gồm sự trao đổi các chất giữa cơ thể với môi trường và những biến đổi của các chất bên trong tế bào. Chẳng hạn, người lấy thức ăn, nước và oxygen từ môi trường. Thức ăn được tiêu hoá thành các chất đơn giản mà cơ thể có thể hấp thụ. Tế bào sử dụng chúng để tạo chất cần thiết hoặc phân giải để giải phóng năng lượng. Cơ thể thải các sản phẩm như carbon dioxide và urê ra ngoài qua những con đường thích hợp.
+**Chuyển hoá năng lượng** là sự biến đổi năng lượng từ dạng này sang dạng khác. Trong quang hợp, cây xanh chuyển một phần năng lượng ánh sáng thành năng lượng hoá học tích luỹ trong chất hữu cơ. Khi cơ hoạt động, một phần năng lượng hoá học được chuyển thành cơ năng và nhiệt.
+Hai quá trình gắn bó với nhau. Tế bào cần năng lượng để tổng hợp chất mới, vận chuyển chất và phân chia. Ngược lại, sự phân giải chất hữu cơ cung cấp năng lượng cho hoạt động tế bào. Nhờ đó sinh vật duy trì sự sống, lớn lên, phát triển và sinh sản.
+Ví dụ
+**Ví dụ 1.** Một cây non được chiếu sáng và tưới đủ nước, sau vài tuần xuất hiện lá mới. Chỉ ra phần vật chất và phần năng lượng trong quang hợp. Bước 1. Cây dùng nước và carbon dioxide để tạo chất hữu cơ, đồng thời giải phóng oxygen. Bước 2. Ánh sáng cung cấp năng lượng được tích luỹ trong chất hữu cơ để cây sử dụng.
+**Ví dụ 2.** Vì sao chạy lên cầu thang làm cơ thể nóng hơn lúc ngồi? Bước 1. Cơ chân co liên tục để nâng cơ thể lên, cần nhiều năng lượng hơn. Bước 2. Khi cơ thể chuyển hoá năng lượng để vận động, một phần năng lượng toả ra dưới dạng nhiệt.
+
+### khtn-7-2-lesson-22 | Bài 22 Quang hợp ở thực vật
+Kiến thức cần nhớ
+Một cây bí chỉ được tưới nước và bón phân khoáng nhưng vẫn tạo được những quả chứa nhiều chất hữu cơ. Một phần nguyên liệu để tạo nên quả đến từ không khí. Chính lá cây là nơi tiếp nhận nguyên liệu ấy và sử dụng năng lượng ánh sáng.
+**Quang hợp** là quá trình thực vật sử dụng năng lượng ánh sáng đã được diệp lục hấp thụ để tổng hợp chất hữu cơ từ nước và carbon dioxide, đồng thời giải phóng oxygen. Có thể ghi sơ đồ bằng lời như sau.
+**Nước + carbon dioxide → glucose + oxygen**. Trên mũi tên, ghi điều kiện ánh sáng và diệp lục. Glucose là một loại đường. Cây có thể chuyển một phần glucose thành tinh bột dự trữ hoặc dùng để tạo các chất cấu tạo nên cơ thể.
+Quan sát một lá cây điển hình. Phiến lá rộng giúp đón nhiều ánh sáng. Lá mỏng tạo thuận lợi cho khí khuếch tán. Bên trong nhiều tế bào thịt lá có lục lạp chứa diệp lục. Khí khổng cho carbon dioxide đi vào và oxygen thoát ra khi quang hợp. Gân lá có mạch gỗ đưa nước tới lá và mạch rây chuyển sản phẩm hữu cơ tới những bộ phận khác.
+Cùng với sự biến đổi các chất, một phần năng lượng ánh sáng chuyển thành năng lượng hoá học tích luỹ trong chất hữu cơ. Chất hữu cơ cây tạo ra còn là nguồn thức ăn cho nhiều sinh vật.
+Ví dụ
+**Ví dụ 1.** Một bạn xếp nước, ánh sáng, carbon dioxide vào cùng nhóm nguyên liệu. Hãy sửa sơ đồ. Bước 1. Xét những chất được cây sử dụng để tổng hợp đường. Đó là nước và carbon dioxide. Bước 2. Đưa ánh sáng lên phía trên mũi tên cùng với diệp lục vì ánh sáng cung cấp năng lượng.
+**Ví dụ 2.** Vì sao rễ hút nước còn lá lại dùng được nước để quang hợp? Bước 1. Nước từ đất đi vào rễ rồi theo mạch gỗ lên thân. Bước 2. Mạch gỗ trong gân lá đưa nước đến gần các tế bào thịt lá chứa lục lạp.
+
+### khtn-7-2-lesson-23 | Bài 23 Một số yếu tố ảnh hưởng đến quang hợp
+Kiến thức cần nhớ
+Hai chậu cây cùng đặt cạnh cửa sổ, một chậu phát triển tốt còn chậu kia có lá bị cháy sém. Đưa cả hai ra nơi nắng gắt hơn liệu có giúp chúng tạo thêm chất hữu cơ? Để trả lời, cần biết nhu cầu của cây và những điều kiện còn lại.
+**Ánh sáng** cung cấp năng lượng cho quang hợp. Khi cây đang thiếu sáng, tăng ánh sáng thường giúp quang hợp mạnh hơn. Đến một mức nhất định, tăng thêm ánh sáng không làm quang hợp tăng tương ứng. Ánh sáng quá mạnh có thể gây hại. Cây ưa sáng như ngô cần nơi thoáng, còn nhiều loài dương xỉ thích hợp với ánh sáng yếu dưới tán cây.
+**Nước** là nguyên liệu của quang hợp. Khi thiếu nước, nhiều cây khép khí khổng để giảm mất nước. Khi ấy lượng carbon dioxide đi vào lá cũng giảm, làm quang hợp bị hạn chế.
+**Carbon dioxide** cung cấp carbon để tạo chất hữu cơ. Nếu các điều kiện khác thuận lợi và cây đang thiếu khí này, tăng nồng độ trong giới hạn phù hợp có thể làm quang hợp tăng. Khi cây đã thiếu ánh sáng, chỉ tăng carbon dioxide chưa chắc có hiệu quả.
+**Nhiệt độ** ảnh hưởng tới các phản ứng trong tế bào. Mỗi loài có khoảng nhiệt độ thuận lợi riêng. Nhiệt độ quá thấp hoặc quá cao đều có thể làm quang hợp yếu đi.
+Ví dụ
+**Ví dụ 1.** Vì sao không nên gieo ngô quá dày dù đất đủ nước và khoáng? Bước 1. Các lá ở tầng trên che bớt ánh sáng tới lá phía dưới. Bước 2. Lá bị che quang hợp kém. Gieo với khoảng cách phù hợp giúp nhiều lá nhận đủ sáng.
+**Ví dụ 2.** Trong một phép đo giả định, cây tạo 4, 7 và 7 đơn vị chất hữu cơ khi tăng dần độ sáng qua ba mức. Rút ra kết luận. Bước 1. So mức đầu với mức hai, lượng chất tạo thành tăng 3 đơn vị. Bước 2. Hai mức cuối cho kết quả ngang nhau. Trong phạm vi thử, tăng sáng lần cuối không làm lượng chất hữu cơ tăng thêm.
+
+### khtn-7-2-lesson-24 | Bài 24 Thực hành: Chứng minh quang hợp ở cây xanh
+Kiến thức cần nhớ
+Một chiếc lá được chiếu sáng có thể đã chứa tinh bột từ hôm trước. Nếu thử ngay thấy tinh bột, ta chưa biết nó có được tạo trong thời gian quan sát hay không. Vì vậy, thí nghiệm cần có bước chuẩn bị và mẫu để so sánh.
+**Tìm tinh bột trong lá.** Dùng cây khoẻ đã được đặt trong tối khoảng hai ngày để giảm lượng tinh bột dự trữ trong lá. Dùng giấy đen che kín cả hai mặt của một phần lá. Đưa cây ra sáng vài giờ. Gỡ giấy và ghi nhớ vị trí phần bị che trước khi thử.
+Giáo viên xử lí lá bằng nước nóng, sau đó tẩy diệp lục bằng cồn đun cách thuỷ. Không dùng lửa trực tiếp với cồn. Quan sát lá đã được rửa sạch, trải trên đĩa và nhỏ dung dịch iodine. Nơi có tinh bột sẽ hiện màu xanh tím hoặc xanh đen. Ghi màu từng phần vào bảng trước khi giải thích.
+**Tìm khí do rong giải phóng.** Quan sát hai bộ dụng cụ có lượng rong cùng loài tương đương, cùng lượng nước và nhiệt độ. Mỗi bộ có phễu úp trên rong và ống nghiệm đầy nước úp trên cuống phễu để thu khí. Một bộ nhận ánh sáng, một bộ được che tối. So sánh lượng khí thu được sau cùng thời gian.
+Bọt khí cho thấy có khí thoát ra. Muốn nhận biết đó là oxygen, cần thêm kết quả thử khí do giáo viên thực hiện. Que đóm còn tàn đỏ bùng cháy trở lại là dấu hiệu khí thu được giàu oxygen.
+Ví dụ
+**Ví dụ 1.** Phần lá được chiếu sáng chuyển xanh đen, phần bị che vẫn vàng nâu. Giải thích. Bước 1. Màu xanh đen chứng tỏ phần nhận sáng có tinh bột, còn phần bị che không phát hiện tinh bột. Bước 2. So sánh trên cùng lá cho thấy ánh sáng cần cho lá tạo tinh bột trong điều kiện thử.
+**Ví dụ 2.** Một nhóm thấy ống thu khí có sẵn bóng khí trước khi bắt đầu. Có nên dùng ngay không? Bước 1. Không khí có sẵn sẽ lẫn với khí do rong tạo ra. Bước 2. Cần kiểm tra lại để ống đầy nước và ghi nhận thể tích khí ban đầu bằng không trước khi so sánh.
+
+### khtn-7-2-lesson-25 | Bài 25 Hô hấp tế bào
+Kiến thức cần nhớ
+Khi em đạp xe, các tế bào cơ liên tục sử dụng năng lượng. Thức ăn cung cấp chất hữu cơ, còn động tác hít vào đưa oxygen tới phổi. Hai nguồn vật chất này liên quan với nhau thế nào ở bên trong tế bào?
+**Hô hấp tế bào** là quá trình phân giải chất hữu cơ trong tế bào để giải phóng năng lượng. Xét trường hợp tế bào dùng oxygen để phân giải hoàn toàn glucose, có thể biểu diễn bằng sơ đồ chữ sau.
+**Glucose + oxygen → carbon dioxide + nước + năng lượng.** Một phần năng lượng giải phóng được tích luỹ trong các phân tử ATP để tế bào sử dụng. Một phần khác toả ra dưới dạng nhiệt. Trong tế bào thực vật và động vật, nhiều giai đoạn quan trọng của quá trình này diễn ra ở ti thể.
+Năng lượng từ hô hấp giúp tế bào tổng hợp chất, vận chuyển chất qua màng và thực hiện nhiều hoạt động khác. Ở cây, ngay cả những tế bào rễ nằm sâu dưới đất cũng cần hô hấp. Vì vậy cây cần đất có khoảng trống chứa không khí.
+Quang hợp dùng carbon dioxide và nước để tổng hợp chất hữu cơ, giải phóng oxygen và tích luỹ năng lượng. Hô hấp lại dùng chất hữu cơ và oxygen, tạo carbon dioxide và nước, giải phóng năng lượng. Sản phẩm vật chất của quá trình này có thể là nguyên liệu của quá trình kia.
+Ví dụ
+**Ví dụ 1.** Cây để trong tối một đêm có tiếp tục hô hấp không? Bước 1. Khi thiếu ánh sáng, lá không thể quang hợp để tạo thêm đường. Bước 2. Tế bào vẫn có thể phân giải chất hữu cơ dự trữ để lấy năng lượng. Cây hô hấp cả đêm lẫn ngày.
+**Ví dụ 2.** Một bạn cho rằng chỉ cần hít vào là cơ chân đã nhận được năng lượng. Hãy giải thích. Bước 1. Hít vào giúp đưa oxygen đến phổi. Máu chuyển oxygen và chất dinh dưỡng đến cơ. Bước 2. Tế bào cơ phân giải chất hữu cơ, giải phóng năng lượng dùng cho co cơ.
+
+### khtn-7-2-lesson-26 | Bài 26 Một số yếu tố ảnh hưởng đến hô hấp tế bào
+Kiến thức cần nhớ
+Một hạt đậu còn sống có thể nằm trong kho khá lâu mà chưa nảy mầm. Khi hút đủ nước và gặp điều kiện thích hợp, hạt nảy mầm và dùng chất dự trữ nhanh hơn. Sự thay đổi đó gắn với **cường độ hô hấp**, tức mức độ hô hấp diễn ra trong một khoảng thời gian.
+**Nước** là môi trường cho nhiều phản ứng trong tế bào. Hạt khô có ít nước nên thường hô hấp yếu. Khi hạt hút nước, các hoạt động sống tăng lên và cần nhiều năng lượng hơn. Hô hấp mạnh vừa tiêu hao chất hữu cơ vừa toả nhiệt.
+**Nhiệt độ** chi phối hoạt động của các chất xúc tác sinh học trong tế bào. Trong một giới hạn, tăng nhiệt độ có thể làm hô hấp mạnh hơn. Nhiệt độ thấp thường làm quá trình này chậm lại. Nếu nhiệt độ quá cao, tế bào có thể bị tổn thương.
+**Oxygen** cần cho hô hấp hiếu khí. Thiếu oxygen khiến quá trình này bị hạn chế. Nồng độ **carbon dioxide** quá cao cũng có thể ức chế hô hấp. Mỗi loại nông sản chịu được các điều kiện khác nhau.
+Sau thu hoạch, nhiều tế bào của nông sản vẫn sống. Mục tiêu bảo quản là giảm tốc độ tiêu hao chất dự trữ mà vẫn giữ chất lượng cần thiết. Có thể làm khô hạt, làm mát rau quả hoặc điều chỉnh thành phần khí trong kho có thiết bị chuyên dụng.
+Ví dụ
+**Ví dụ 1.** Tại sao cần phơi thóc đến độ khô thích hợp trước khi cất? Bước 1. Thóc còn ẩm có thể hô hấp mạnh, tiêu hao tinh bột và sinh nhiệt. Bước 2. Làm giảm lượng nước trong hạt giúp hô hấp chậm hơn, giữ được nhiều chất dự trữ.
+**Ví dụ 2.** Vì sao không áp dụng cách phơi thóc cho rau cần giữ tươi? Bước 1. Lá mất nhiều nước sẽ héo, không còn giữ được độ mọng. Bước 2. Làm mát ở nhiệt độ phù hợp với loại rau giúp giảm hô hấp mà vẫn hạn chế mất nước.
+
+### khtn-7-2-lesson-27 | Bài 27 Thực hành: Hô hấp ở thực vật
+Kiến thức cần nhớ
+Một hạt vừa nhú rễ chưa có lá xanh để quang hợp. Hoạt động tạo rễ vẫn cần năng lượng. Hạt lấy năng lượng nhờ phân giải chất hữu cơ dự trữ. Ta có thể tìm bằng chứng về hô hấp của hạt bằng cách nào khi khí thải ra không màu?
+**Câu hỏi thực hành.** Hạt đang nảy mầm có thải carbon dioxide không? Khi carbon dioxide tác dụng với nước vôi trong ở lượng thích hợp, chất rắn màu trắng hình thành khiến dung dịch vẩn đục. Ta dùng dấu hiệu này để so sánh hai không gian chứa khí.
+Dùng hạt đang nảy mầm do giáo viên chuẩn bị, hai chuông thuỷ tinh cùng kích thước và hai cốc chứa lượng nước vôi trong bằng nhau. Quan sát và ghi độ trong ban đầu. Đặt đĩa hạt cùng một cốc dưới chuông A. Chuông B chỉ có cốc nước vôi trong. Đặt hai bộ ở cùng điều kiện nhiệt độ và ánh sáng, theo dõi trong cùng khoảng thời gian.
+Sau khoảng một giờ, so sánh hai cốc trên nền tối. Ghi riêng điều mắt thấy và lời giải thích. Tránh để nước vôi tiếp xúc với da, mắt. Không cúi sát hoặc thổi vào cốc vì hơi thở cũng chứa carbon dioxide.
+Chuông B là **đối chứng**. Không khí ban đầu trong cả hai chuông đều có một ít carbon dioxide. Nếu chỉ nhìn cốc A, khó biết phần thay đổi nào do hạt tạo ra.
+Ví dụ
+**Ví dụ 1.** Cốc A có váng trắng rõ, cốc B gần như vẫn trong. Viết kết luận. Bước 1. Ghi hiện tượng trước, nêu rõ cốc A thay đổi nhiều hơn cốc B. Bước 2. Ở A có thêm hạt đang nảy mầm. Kết quả phù hợp với dự đoán rằng hạt hô hấp và thải carbon dioxide.
+**Ví dụ 2.** Một nhóm dùng cốc A đã đục ngay từ đầu. Có so sánh được không? Bước 1. Độ đục ban đầu khác nhau nên khó quy sự khác biệt cuối giờ cho hạt. Bước 2. Đề nghị giáo viên cung cấp hai mẫu nước vôi cùng độ trong và ghi lại trạng thái ban đầu.
+
+### khtn-7-2-lesson-28 | Bài 28 Trao đổi khí ở sinh vật
+Kiến thức cần nhớ
+Một chiếc lá mỏng và một lá phổi trông khác hẳn nhau nhưng đều có bề mặt cho khí đi qua. **Trao đổi khí** là sự trao đổi các chất khí giữa cơ thể với môi trường. Từng loại khí có xu hướng khuếch tán từ nơi có nồng độ cao tới nơi có nồng độ thấp hơn.
+Ở lá, phần lớn khí đi qua **khí khổng** trên biểu bì. Mỗi khí khổng gồm hai tế bào bảo vệ tạo thành một khe ở giữa. Ở nhiều loài, hai tế bào này có dạng hạt đậu với thành phía trong dày hơn phía ngoài. Khi chúng căng nước, khe mở rộng. Khi mất nước, khe hẹp lại. Việc đóng mở còn điều chỉnh lượng hơi nước thoát qua lá.
+Quang hợp cần carbon dioxide và giải phóng oxygen. Hô hấp của cây tiêu thụ oxygen và giải phóng carbon dioxide. Hai quá trình có thể cùng diễn ra khi có ánh sáng. Chiều trao đổi khí tổng cộng của lá phụ thuộc vào quá trình nào mạnh hơn.
+Ở động vật, giun đất trao đổi khí qua bề mặt cơ thể ẩm, cá chép dùng mang, châu chấu dùng hệ thống ống khí. Người trao đổi khí chủ yếu ở các phế nang trong phổi.
+Khi hít vào, không khí đi qua mũi, hầu, thanh quản, khí quản, phế quản và các nhánh nhỏ tới phế nang. Oxygen từ phế nang khuếch tán vào máu. Carbon dioxide đi từ máu vào phế nang rồi theo không khí thở ra ngoài.
+Ví dụ
+**Ví dụ 1.** Một cây ở trong tối, lá vẫn sống. Khí nào đi vào và đi ra do hô hấp? Bước 1. Trong tối không có quang hợp để tiêu thụ carbon dioxide. Bước 2. Lá hô hấp nên nhận oxygen và thải carbon dioxide.
+**Ví dụ 2.** Vì sao thành phế nang mỏng và có nhiều mao mạch bao quanh lại thuận lợi? Bước 1. Thành mỏng làm khoảng cách khuếch tán khí ngắn. Bước 2. Máu lưu thông qua mao mạch mang oxygen đi và đưa carbon dioxide đến để trao đổi.
+
+### khtn-7-2-lesson-29 | Bài 29 Vai trò của nước và chất dinh dưỡng đối với sinh vật
+Kiến thức cần nhớ
+Một cây rau héo nhẹ có thể căng trở lại sau khi được tưới đủ nước. Trong thời gian ngắn ấy cây chưa kịp tạo thêm nhiều chất hữu cơ. Sự thay đổi dễ thấy bắt nguồn từ lượng nước trong các tế bào.
+Một phân tử **nước** gồm một nguyên tử oxygen liên kết với hai nguyên tử hydrogen. Phần gần oxygen mang một phần điện tích âm, phần gần các hydrogen mang một phần điện tích dương. Nhờ tính phân cực, nước có thể hoà tan nhiều chất như muối khoáng và đường, tạo điều kiện cho chúng được vận chuyển trong cơ thể.
+Nước là thành phần chủ yếu của nhiều tế bào. Nước vừa là môi trường cho các phản ứng, vừa trực tiếp tham gia một số phản ứng như quang hợp. Nước trong tế bào thực vật tạo sức căng giúp lá và thân non giữ hình dạng. Khi nước bay hơi, nó lấy nhiệt từ môi trường xung quanh, góp phần làm mát bề mặt lá và da.
+**Chất dinh dưỡng** cung cấp nguyên liệu cho cơ thể xây dựng tế bào, cung cấp năng lượng hoặc tham gia điều hoà các quá trình sống. Thực vật hấp thụ các chất khoáng hoà tan trong nước và tự tổng hợp chất hữu cơ nhờ quang hợp.
+Ở động vật, carbohydrate và lipid là những nguồn cung cấp năng lượng quan trọng. Protein cung cấp vật liệu xây dựng, sửa chữa tế bào. Vitamin và chất khoáng cần cho nhiều hoạt động dù không trực tiếp cung cấp năng lượng.
+Ví dụ
+**Ví dụ 1.** Vì sao tưới nước giúp lá rau đang héo nhẹ trở nên căng hơn? Bước 1. Khi thiếu nước, tế bào lá giảm sức căng khiến lá rũ xuống. Bước 2. Rễ hút nước, nước được vận chuyển đến lá. Tế bào nhận nước và căng trở lại.
+**Ví dụ 2.** Một bạn cho rằng vitamin cung cấp năng lượng giống tinh bột. Em giải thích thế nào? Bước 1. Tinh bột có thể được tiêu hoá thành đường rồi được tế bào sử dụng để giải phóng năng lượng. Bước 2. Vitamin tham gia điều hoà hoạt động của cơ thể nhưng không phải nguồn cung cấp năng lượng như tinh bột.
+
+### khtn-7-2-lesson-30 | Bài 30 Trao đổi nước và chất dinh dưỡng ở thực vật
+Kiến thức cần nhớ
+Một cây khoai lang có thể tích luỹ tinh bột trong rễ củ nằm dưới đất, trong khi phần lớn đường được tạo ở lá. Ngược lại, nước lá dùng để quang hợp lại đến chủ yếu từ đất. Hai dòng vật chất này di chuyển theo những con đường nào?
+Phần lớn thực vật trên cạn hút nước và các ion khoáng hoà tan qua **lông hút** ở rễ. Lông hút là phần kéo dài của tế bào biểu bì rễ, giúp tăng diện tích tiếp xúc với đất. Nước và ion khoáng đi qua các lớp tế bào của rễ tới mạch gỗ.
+**Mạch gỗ** gồm chủ yếu những tế bào chết nối với nhau tạo đường dẫn nước và khoáng từ rễ lên thân, lá. **Mạch rây** gồm các tế bào sống, vận chuyển chủ yếu chất hữu cơ từ cơ quan cung cấp tới cơ quan sử dụng hoặc dự trữ. Từ một lá trưởng thành, đường có thể chuyển xuống rễ hoặc lên chồi non.
+Ở lá, nước bay hơi từ bề mặt tế bào vào các khoảng trống rồi phần lớn thoát ra ngoài qua khí khổng. Sự thoát hơi nước tạo sức hút kéo dòng nước trong mạch gỗ lên, đồng thời giúp làm mát lá. Khí khổng mở cũng giúp carbon dioxide khuếch tán vào để quang hợp.
+Ánh sáng, nhiệt độ, độ ẩm và gió ảnh hưởng tới thoát hơi nước. Khi tưới và bón phân cần xét loại cây, giai đoạn sinh trưởng, thời tiết và độ ẩm đất. Đất quá khô hoặc dung dịch đất quá đậm đặc đều có thể khiến rễ khó hút nước.
+Ví dụ
+**Ví dụ 1.** Một phân tử nước từ đất đến lá đi qua những đâu? Bước 1. Nước vào lông hút rồi qua các lớp tế bào rễ đến mạch gỗ. Bước 2. Nước theo mạch gỗ trong thân tới gân lá rồi vào tế bào lá.
+**Ví dụ 2.** Vì sao chồi non ở phía trên lá trưởng thành vẫn nhận được đường? Bước 1. Lá trưởng thành tạo đường và là nơi cung cấp, chồi đang lớn là nơi sử dụng. Bước 2. Mạch rây vận chuyển đường từ lá lên chồi. Vì vậy dòng mạch rây có thể đi lên.
+
+### khtn-7-2-lesson-31 | Bài 31 Trao đổi nước và chất dinh dưỡng ở động vật
+Kiến thức cần nhớ
+Sau khi em ăn cơm, làm thế nào một phần vật chất trong hạt cơm có thể đến được cơ chân? Hạt cơm không đi nguyên vẹn vào mạch máu. Nó trải qua một loạt biến đổi trước khi tế bào nhận được chất dinh dưỡng.
+Động vật lấy nước từ nước uống và thức ăn. Một phần nước còn được tạo ra trong quá trình chuyển hoá ở tế bào. Ở người, nước đi qua thành ống tiêu hoá vào máu và được vận chuyển đến các cơ quan. Nước rời cơ thể qua nước tiểu, mồ hôi, hơi thở và phân. Lượng nước mất phụ thuộc vào hoạt động và điều kiện môi trường.
+**Tiêu hoá** là quá trình biến đổi thức ăn thành những chất mà cơ thể có thể hấp thụ. Trong miệng, răng nghiền nhỏ thức ăn, nước bọt làm ẩm và bắt đầu biến đổi tinh bột. Thức ăn qua hầu, thực quản xuống dạ dày, được nhào trộn với dịch vị rồi chuyển dần xuống ruột non.
+Ở **ruột non**, dịch tiêu hoá tiếp tục biến đổi thức ăn. Phần lớn chất dinh dưỡng được hấp thụ qua thành ruột non vào máu hoặc bạch huyết. Ruột già hấp thụ thêm nước. Bã thức ăn tạo thành phân, được thải qua hậu môn.
+**Hệ tuần hoàn** nối các cơ quan với nhau. Trong vòng tuần hoàn nhỏ, máu từ tim đến phổi để trao đổi khí rồi trở về tim. Trong vòng tuần hoàn lớn, tim đẩy máu đến các cơ quan, cung cấp oxygen và chất dinh dưỡng, nhận sản phẩm thải rồi đưa máu về tim.
+Ví dụ
+**Ví dụ 1.** Lần theo đường đi của tinh bột trong cơm tới tế bào cơ. Bước 1. Tinh bột được tiêu hoá thành đường đơn như glucose. Glucose được hấp thụ qua thành ruột non vào máu. Bước 2. Máu vận chuyển glucose đến các mao mạch ở cơ, từ đó glucose đi tới tế bào.
+**Ví dụ 2.** Vì sao áo có thể ướt sau buổi chạy dù trời không mưa? Bước 1. Khi chạy, cơ thể sinh nhiều nhiệt và tiết mồ hôi. Bước 2. Một phần nước bay hơi giúp làm mát, phần còn lại thấm vào áo. Cơ thể đã mất nước qua da.
+
+### khtn-7-2-lesson-32 | Bài 32 Thực hành: Chứng minh thân vận chuyển nước và lá thoát hơi nước
+Kiến thức cần nhớ
+Nếu đặt một cành hoa trắng vào nước màu, sau một thời gian cánh hoa có thể đổi màu. Cánh hoa không chạm vào nước trong cốc. Muốn biết màu đã đi qua phần nào của thân, ta cần quan sát thêm mặt cắt ngang của cành.
+**Thí nghiệm về vận chuyển nước.** Chọn hai cành hoa trắng cùng loại, còn tươi và có kích thước gần bằng nhau. Nhờ giáo viên cắt mới gốc cành. Cắm một cành vào cốc nước pha màu thực phẩm, cành còn lại vào cốc nước trong. Giữ cùng lượng nước, thời gian và nơi đặt. Đánh dấu từng cốc và ghi màu ban đầu của cánh hoa.
+Sau thời gian theo dõi, so sánh màu cánh và gân hoa. Quan sát lát cắt ngang thân do giáo viên chuẩn bị. Dùng kính lúp tìm những điểm hay dải bắt màu ở vị trí mạch gỗ. Vẽ lại mặt cắt và đánh dấu phần có màu thay vì tô cả thân.
+**Thí nghiệm về thoát hơi nước.** Chọn hai cây cùng loài tương đương, một cây còn lá và một cây đã được chuẩn bị bỏ lá. Che kín mặt đất trong chậu để hạn chế hơi nước từ đất. Dùng hai túi nhựa trong, khô, bao riêng phần trên mặt đất của từng cây và buộc kín quanh gốc thân.
+Đặt hai cây cạnh nhau trong cùng điều kiện sáng và nhiệt độ. Sau cùng một khoảng thời gian, so sánh số giọt bám ở mặt trong hai túi. Hơi nước thoát ra gặp bề mặt túi mát hơn có thể ngưng tụ thành giọt.
+Ví dụ
+**Ví dụ 1.** Gân cánh hoa và một số điểm trong thân đổi sang màu đỏ. Có thể kết luận gì? Bước 1. Đối chiếu với cành cắm nước trong để loại trừ màu tự nhiên. Bước 2. Các điểm đỏ trùng vị trí mạch gỗ cho thấy nước pha màu đã đi theo mạch gỗ lên hoa.
+**Ví dụ 2.** Túi bao cây có lá đọng nhiều giọt hơn. Vì sao phải che mặt đất ở cả hai chậu? Bước 1. Đất ẩm cũng có thể cung cấp hơi nước làm đọng giọt trong túi. Bước 2. Che đất làm giảm nguồn hơi nước này, giúp so sánh rõ hơn vai trò của lá.
+
+### khtn-7-2-lesson-33 | Bài 33 Cảm ứng ở sinh vật và tập tính ở động vật
+Kiến thức cần nhớ
+Một chiếc lá khô bị gió thổi lật lên, còn lá cây trinh nữ khép lại sau khi được chạm nhẹ. Cả hai đều chuyển động. Điểm khác biệt là lá trinh nữ còn sống đã tiếp nhận tác động và có phản ứng của chính nó.
+**Cảm ứng** là khả năng sinh vật tiếp nhận và phản ứng với các kích thích từ môi trường bên trong hoặc bên ngoài cơ thể. Ánh sáng, độ ẩm, nhiệt độ, âm thanh và sự tiếp xúc đều có thể là kích thích. Cảm ứng giúp sinh vật thích nghi, tìm điều kiện thuận lợi và tránh tác động bất lợi.
+Ở thực vật, nhiều phản ứng diễn ra chậm. Chẳng hạn, chồi non mọc cong về phía cửa sổ sau nhiều ngày. Một số phản ứng lại rất nhanh như lá trinh nữ khép lại khi bị chạm. Khi quan sát, cần chọn khoảng thời gian thích hợp với từng hiện tượng.
+Ở động vật, **tập tính** là một chuỗi phản ứng trả lời các kích thích, giúp con vật thích nghi và tồn tại. Nhện giăng tơ, chim tìm thức ăn và thú chăm sóc con là những ví dụ. Tuỳ chức năng, có thể gặp tập tính kiếm ăn, bảo vệ lãnh thổ, sinh sản hoặc di cư.
+Tập tính bẩm sinh có cơ sở di truyền và biểu hiện mà không cần trải qua luyện tập để hình thành. Tập tính học được xuất hiện trong đời sống cá thể nhờ trải nghiệm hoặc rèn luyện. Một hành vi phức tạp có thể kết hợp cả hai phần.
+Ví dụ
+**Ví dụ 1.** Cây đặt cạnh cửa sổ có chồi cong về phía sáng. Phân tích hiện tượng. Bước 1. Kích thích là ánh sáng đến chủ yếu từ một phía. Phản ứng là chồi sinh trưởng lệch về phía đó. Bước 2. Nhờ vậy lá có thể nhận thêm ánh sáng để quang hợp.
+**Ví dụ 2.** Một chú chó ban đầu không phản ứng với hiệu lệnh ngồi. Sau nhiều lần tập, nó ngồi khi nghe lệnh. Đây là tập tính nào? Bước 1. So sánh hành vi trước và sau luyện tập. Bước 2. Mối liên hệ giữa tiếng lệnh với hành động đã hình thành qua luyện tập nên đây là tập tính học được.
+
+### khtn-7-2-lesson-34 | Bài 34 Vận dụng hiện tượng cảm ứng ở sinh vật vào thực tiễn
+Kiến thức cần nhớ
+Cây mướp không có thân gỗ cứng như cây xoài nhưng có thể phủ kín một giàn cao. Khi tua cuốn chạm thanh giàn, nó cuộn quanh thanh, tạo điểm bám cho cây. Người trồng đã tận dụng phản ứng với tiếp xúc bằng cách đặt vật đỡ đúng nơi tua cuốn có thể chạm tới.
+Để **vận dụng cảm ứng**, trước hết xác định sinh vật có thể nhận kích thích nào. Tiếp theo, dự đoán phản ứng và xem nó có giúp đạt mục đích hay không. Cuối cùng, quan sát kết quả để điều chỉnh cách làm.
+Chồi nhiều loài có xu hướng mọc về phía sáng. Nếu ánh sáng chủ yếu đến qua một cửa sổ, có thể xoay chậu định kì để các phía của tán cây lần lượt được nhận sáng. Rễ cây có xu hướng sinh trưởng về phía có độ ẩm phù hợp. Khi tưới, cần làm ẩm vùng đất có rễ hút và tránh để nước đọng lâu.
+Trong chăm sóc động vật, người nuôi có thể dùng một tín hiệu ổn định ngay trước giờ cho ăn. Sau nhiều lần, khi nhận tín hiệu, vật nuôi có thể tập trung về vị trí quen thuộc. Cần quan sát phản ứng thực tế, dùng tín hiệu nhẹ và tránh làm con vật hoảng sợ.
+Ở người, lặp lại một hành động trong hoàn cảnh quen thuộc giúp hình thành thói quen. Chẳng hạn, sau khi dọn bàn ăn tối, em ngồi vào bàn và tự kiểm tra ba câu của bài đã học. Ghi số ngày thực hiện giúp em biết thói quen có ổn định hay chưa.
+Ví dụ
+**Ví dụ 1.** Tua cuốn cây đậu vươn ra nhưng chưa bám vào giàn cách xa. Cần làm gì? Bước 1. Nhận ra tua cuốn cần tiếp xúc với vật đỡ. Bước 2. Đặt dây đỡ gần vị trí tua cuốn có thể chạm rồi theo dõi xem tua có cuộn quanh dây hay không.
+**Ví dụ 2.** Đàn cá thường tập trung ở góc ao khi nghe tín hiệu quen thuộc trước giờ ăn. Giải thích. Bước 1. Ban đầu thức ăn được cho ở cùng vị trí sau tín hiệu. Bước 2. Qua những lần lặp lại, cá liên hệ tín hiệu với nguồn thức ăn và bơi tới. Đây là tập tính học được.
+
+### khtn-7-2-lesson-35 | Bài 35 Thực hành: Cảm ứng ở sinh vật
+Kiến thức cần nhớ
+Rễ thường mọc xuống dưới, còn chồi thường vươn lên. Nếu chỉ nhìn một cây mọc thẳng, rất khó biết rễ có hướng về nơi ẩm hơn hay chồi có hướng về phía sáng hay không. Ta cần tạo ra sự khác biệt có thể quan sát theo chiều ngang.
+**Hướng nước.** Dùng hai chậu có cây non cùng loài, cùng độ tuổi, đất tương tự và đặt cùng điều kiện sáng. Ở chậu A, duy trì độ ẩm tương đối đều. Ở chậu B, đặt một nguồn nước thấm chậm ở một phía để tạo vùng đất ẩm hơn. Đánh dấu phía đó trên thành chậu. Sau vài ngày, quan sát theo hướng dẫn của giáo viên và vẽ sự phân bố của rễ ở hai chậu.
+**Hướng sáng.** Đặt hai chậu cây tương đương vào hai hộp có lỗ lấy sáng cùng kích thước. Hộp thứ nhất có lỗ trên nắp, hộp thứ hai có lỗ bên hông. Giữ lượng nước và thời gian theo dõi giống nhau. Ghi hướng ban đầu của chồi rồi so sánh sau vài ngày. Không xoay hộp trong quá trình thử.
+**Quan sát ngoài lớp.** Tìm một cây có tua cuốn. So sánh tua đang bám giàn với tua chưa chạm giàn, vẽ vị trí tiếp xúc. Với động vật, có thể quan sát chim kiếm ăn từ xa hoặc xem đoạn phim giáo viên cung cấp. Ghi tên loài, tác động xảy ra trước, hành vi sau đó và lợi ích có thể có.
+Trong báo cáo, tách phần quan sát được khỏi phần suy luận. Nếu các mẫu chưa khác biệt rõ, ghi đúng kết quả và kiểm tra lại cách bố trí.
+Ví dụ
+**Ví dụ 1.** Rễ ở chậu B phát triển nhiều về phía đặt cốc thấm nước. Nhóm cần đối chiếu gì? Bước 1. Xem chậu A có rễ phân bố tương đối đều hay cũng lệch về cùng một phía. Bước 2. Nếu chỉ B lệch rõ về phía ẩm, kết quả ủng hộ nhận định rễ có tính hướng nước.
+**Ví dụ 2.** Một con chim thấy mèo tới gần liền bay lên cành. Ghi vào phiếu thế nào? Bước 1. Ghi kích thích là mèo tới gần, phản ứng là chim bay lên cành. Bước 2. Ghi ý nghĩa dự kiến là giúp chim tránh nguy hiểm.
+
+### khtn-7-2-lesson-36 | Bài 36 Khái quát về sinh trưởng và phát triển ở sinh vật
+Kiến thức cần nhớ
+Hôm qua cây đậu cao 12 cm, hôm nay cao 13 cm. Một thời gian sau, cây xuất hiện nụ hoa đầu tiên. Thước đo cho biết thân đã dài thêm bao nhiêu nhưng làm sao ghi nhận việc cây đã có khả năng tạo hoa?
+**Sinh trưởng** là sự tăng kích thước và khối lượng cơ thể do tế bào tăng về số lượng hoặc kích thước. Có thể theo dõi quá trình này bằng cách đo chiều dài thân, đường kính thân cây hoặc cân khối lượng động vật ở những thời điểm khác nhau.
+**Phát triển** bao gồm sinh trưởng, sự phân hoá tế bào và phát sinh hình thái tạo nên các cơ quan, cơ thể. Chẳng hạn, ở cây đậu, một số tế bào dần có cấu tạo và chức năng chuyên biệt, các cơ quan như rễ, lá và hoa hình thành. Sinh trưởng và phát triển gắn bó với nhau trong suốt đời sống sinh vật.
+Ở thực vật, **mô phân sinh** gồm những tế bào có khả năng phân chia tạo tế bào mới. Mô phân sinh đỉnh ở đỉnh rễ và đỉnh chồi giúp rễ và thân dài ra. Mô phân sinh bên ở nhiều cây thân gỗ giúp thân và rễ tăng đường kính.
+Có thể biểu diễn các giai đoạn sống bằng sơ đồ. Ở cây đậu, hạt nảy mầm thành cây con, cây lớn lên, ra hoa, tạo quả chứa hạt mới. Ở bướm, trứng nở thành sâu non, sâu hoá nhộng rồi bướm trưởng thành ra khỏi nhộng và có thể sinh sản.
+Ví dụ
+**Ví dụ 1.** Cây non cao từ 8 cm lên 14 cm và xuất hiện cặp lá thật đầu tiên. Ghi nhận thế nào? Bước 1. Chiều cao tăng $14-8=6$ cm là số liệu sinh trưởng. Bước 2. Cặp lá mới là dấu hiệu hình thành cơ quan trong quá trình phát triển.
+**Ví dụ 2.** Thân cây gỗ vừa cao vừa to thêm. Hai vùng mô nào tham gia? Bước 1. Chiều dài thân tăng nhờ hoạt động của mô phân sinh đỉnh chồi. Bước 2. Đường kính thân tăng nhờ hoạt động của mô phân sinh bên.
+
+### khtn-7-2-lesson-37 | Bài 37 Ứng dụng sinh trưởng và phát triển ở sinh vật vào thực tiễn
+Kiến thức cần nhớ
+Hai luống rau cùng giống được gieo cùng ngày. Luống sát tường bị che sáng có thân dài, mảnh và lá nhạt hơn luống ngoài sáng. Nếu chỉ so chiều cao, ta có thể tưởng luống sát tường phát triển tốt hơn. Cần xem thêm độ cứng của thân, màu lá và số lá mới.
+**Ánh sáng** giúp cây quang hợp để tạo chất hữu cơ. Thời gian chiếu sáng trong ngày còn có thể ảnh hưởng tới thời điểm ra hoa ở một số loài. Trồng đúng mật độ, tỉa cành hợp lí giúp các lá nhận đủ sáng.
+**Nhiệt độ** ảnh hưởng đến tốc độ của các hoạt động sống. Mỗi loài và mỗi giai đoạn có khoảng nhiệt độ thuận lợi. Trời quá lạnh hoặc quá nóng đều có thể làm chậm sinh trưởng. Nhà kính có thể giữ ấm khi trời lạnh nhưng cũng cần thông gió hoặc che bớt nắng khi bên trong quá nóng.
+**Nước và dinh dưỡng** cung cấp điều kiện, nguyên liệu cho tế bào hoạt động và tạo chất mới. Cần điều chỉnh lượng tưới, phân bón theo đất, loại cây và thời kì phát triển. Trong chăn nuôi, con non và con trưởng thành khác nhau về nhu cầu thức ăn và điều kiện giữ ấm.
+Hiểu vòng đời còn giúp chọn thời điểm bảo vệ cây. Với loài bướm có sâu non ăn lá, theo dõi mặt dưới lá và phát hiện ổ trứng sớm giúp người trồng chủ động xử lí trước khi nhiều sâu non xuất hiện.
+Ví dụ
+**Ví dụ 1.** Cây con trong nhà kính héo vào giữa trưa dù đất còn đủ ẩm. Có nên lập tức tưới thêm thật nhiều? Bước 1. Kiểm tra nhiệt độ bên trong và mức độ chiếu sáng. Nóng quá có thể làm lá mất nước nhanh. Bước 2. Nếu nhiệt độ vượt khoảng phù hợp, điều chỉnh thông gió và che nắng, theo dõi lại cây trước khi quyết định lượng tưới.
+**Ví dụ 2.** Vì sao cần chú ý giữ ấm cho gà con hơn gà trưởng thành khi trời lạnh? Bước 1. Gà mới nở có lớp lông còn mỏng và điều hoà thân nhiệt chưa tốt. Bước 2. Giữ môi trường đủ ấm, thoáng và phù hợp lứa tuổi giúp gà con duy trì hoạt động bình thường.
+
+### khtn-7-2-lesson-38 | Bài 38 Thực hành: Quan sát, mô tả sự sinh trưởng và phát triển ở một số sinh vật
+Kiến thức cần nhớ
+Nếu mỗi ngày chọn cây cao nhất trong chậu để đo, hôm nay em có thể đo cây khác với hôm qua. Khi đó hiệu hai số đo chưa chắc là chiều cao tăng thêm của một cá thể. Hãy bắt đầu bằng cách đánh dấu cây cần theo dõi.
+**Quan sát cây.** Chọn một số cây đậu mới nhú khỏi mặt đất trong chậu của lớp. Đánh dấu A, B, C cạnh từng cây. Đặt chậu nơi đủ sáng, chăm sóc các cây trong điều kiện tương tự nhau. Đo vào cùng một giờ mỗi ngày, từ mặt đất sát gốc đến đỉnh chồi theo phương thẳng đứng. Không kéo thẳng cây hoặc tính đến chóp lá cao nhất.
+Kẻ bảng gồm ngày quan sát, mã cây, chiều cao tính bằng centimét, số lá thật đã mở và đặc điểm mới. Quy ước không tính hai lá mầm vào số lá thật. Vẽ phác hoặc chụp từ cùng một phía, đặt thước bên cạnh để thấy tỉ lệ. Khi tính mức tăng, lấy số đo sau trừ số đo trước của cùng cây.
+**Quan sát động vật.** Dựa trên tranh hoặc phim, xếp các giai đoạn phát triển theo thứ tự. Với bướm, ghi đặc điểm của trứng, sâu non, nhộng và con trưởng thành. Với gà, chú ý phôi trong trứng, gà con mới nở và gà trưởng thành. So sánh hình dạng con non với con trưởng thành của từng loài.
+Khi báo cáo, tách số liệu đo được và mô tả bằng lời. Nếu bỏ lỡ một lần quan sát, đánh dấu thiếu dữ liệu thay vì tự điền số.
+Ví dụ
+**Ví dụ 1.** Ngày 2 cây A cao 3,2 cm, ngày 5 cao 6,8 cm và có thêm hai lá thật. Nhận xét. Bước 1. Trong ba ngày, cây cao thêm $6{,}8-3{,}2=3{,}6$ cm, trung bình 1,2 cm mỗi ngày. Bước 2. Sự xuất hiện lá mới bổ sung thông tin phát triển mà phép đo chiều cao chưa thể hiện.
+**Ví dụ 2.** Gà con và sâu non khác nhau thế nào khi so với con trưởng thành? Bước 1. Gà con đã có mỏ, hai chân và hai cánh, hình dạng cơ bản giống gà lớn. Bước 2. Sâu non khác hẳn bướm có cánh và phải qua giai đoạn nhộng.
+
+### khtn-7-2-lesson-39 | Bài 39 Sinh sản vô tính ở sinh vật
+Kiến thức cần nhớ
+Em quan sát thấy cây khoai tây mọc mầm từ củ hay cây con mọc ra từ lá cây bỏng, đó chính là hiện tượng sinh sản vô tính trong tự nhiên. Sinh sản vô tính là quá trình sinh sản mà không có sự kết hợp của tế bào sinh dục đực và tế bào sinh dục cái. Cơ thể con được tạo ra từ một cơ thể mẹ, mang các đặc điểm di truyền giống hệt cơ thể mẹ. Các hình thức sinh sản vô tính phổ biến ở sinh vật gồm có: sinh sản bằng bào tử ở rêu và dương xỉ, sinh sản sinh dưỡng từ các cơ quan rễ, thân, lá ở thực vật như củ khoai tây và rau má, phân đôi ở vi khuẩn và động vật nguyên sinh, nảy chồi ở thủy tức và men bia, cùng với tái sinh ở giun dẹp và sao biển. Hình thức này giúp sinh vật gia tăng nhanh chóng số lượng cá thể trong điều kiện môi trường thuận lợi.
+Ví dụ
+**Ví dụ 1.** Giải thích vì sao khi trồng khoai tây, người nông dân thường dùng củ thay vì dùng hạt.
+Bước 1. Xác định hình thức sinh sản của khoai tây qua củ là sinh sản vô tính dạng sinh dưỡng.
+Bước 2. Nhận xét ưu điểm là cơ thể con mọc từ củ sẽ giữ nguyên vẹn các đặc tính tốt của cây mẹ và rút ngắn thời gian sinh trưởng.
+
+### khtn-7-2-lesson-40 | Bài 40 Sinh sản hữu tính ở sinh vật
+Kiến thức cần nhớ
+Khi em quan sát một cây táo ra hoa rồi kết hạt để mọc thành cây con, em đang chứng kiến một quá trình sinh sản rất đặc biệt. Đó là sinh sản hữu tính, hình thức sinh sản tạo ra thế hệ mới thông qua sự kết hợp giữa giao tử đực và giao tử cái để tạo thành hợp tử.
+- Khái niệm: Sinh sản hữu tính là quá trình kết hợp giữa giao tử đực và giao tử cái, qua quá trình thụ tinh tạo thành hợp tử, rồi phát triển thành cơ thể mới.
+- Đặc điểm: Luôn có sự dung hợp nhân của tế bào sinh dục đực và tế bào sinh dục cái. Thế hệ mới mang đặc điểm di truyền của cả bố và mẹ nên có sự đa dạng di truyền, giúp sinh vật thích nghi tốt hơn với môi trường thay đổi.
+- Sinh sản hữu tính ở thực vật có hoa: Hoa là cơ quan sinh sản. Quá trình thụ phấn là hạt phấn chuyển đến nhụy. Sau đó xảy ra thụ tinh để hình thành hạt và quả.
+- Sinh sản hữu tính ở động vật: Gồm quá trình đực cái giao phối, thụ tinh tạo hợp tử. Thụ tinh có thể là thụ tinh ngoài hoặc thụ tinh trong cơ thể mẹ.
+Ví dụ
+**Ví dụ 1.** Quá trình thụ phấn ở hoa hồng diễn ra khi hạt phấn bay từ nhị đến đầu nhụy nhờ gió hoặc côn trùng.
+Bước 1. Hạt phấn tiếp xúc với đầu nhụy và nảy mầm thành ống phấn.
+Bước 2. Giao tử đực kết hợp với giao tử cái trong noãn để thực hiện thụ tinh tạo thành hợp tử.
+**Ví dụ 2.** Ở gà, quá trình sinh sản hữu tính diễn ra qua thụ tinh trong.
+Bước 1. Gà trống và gà mái giao phối để truyền tinh trùng vào cơ thể gà mái.
+Bước 2. Trứng được thụ tinh trong cơ thể mẹ trước khi đẻ ra ngoài và ấp thành gà con.
+
+### khtn-7-2-lesson-41 | Bài 41 Một số yếu tố ảnh hưởng và điều hoà, điều khiển sinh sản ở sinh vật
+Kiến thức cần nhớ
+Em thấy cây trồng hay vật nuôi nhà mình lớn lên và sinh sản tốt hơn khi được chăm sóc đầy đủ phải không. Quá trình sinh sản ở sinh vật chịu ảnh hưởng lớn từ các yếu tố môi trường và con người có thể chủ động điều khiển chúng.
+- Các yếu tố môi trường ảnh hưởng đến sinh sản gồm nhiệt độ, ánh sáng, độ ẩm và dinh dưỡng.
+- Nhiệt độ quá cao hoặc quá thấp làm giảm khả năng sinh sản của sinh vật.
+- Thiếu dinh dưỡng khiến động vật chậm dậy thì hoặc giảm số lượng trứng và tinh trùng.
+- Con người ứng dụng hiểu biết này để điều hòa và điều khiển sinh sản nhằm tăng năng suất.
+- Các biện pháp phổ biến gồm chiếu sáng nhân tạo cho cây ra trái vụ, cung cấp thức ăn đầy đủ, dùng hormone nhân tạo hoặc thụ tinh nhân tạo.
+Ví dụ
+**Ví dụ 1.** Giải thích vì sao người trồng thanh long thường thắp đèn vào ban đêm ở các tỉnh miền Nam nước ta.
+Bước 1. Xác định yếu tố ảnh hưởng là ánh sáng và thời gian chiếu sáng.
+Bước 2. Thắp đèn giúp kéo dài thời gian chiếu sáng trong ngày, kích thích cây thanh long ra hoa trái vụ để thu hoạch nhiều quả hơn.
+
+### khtn-7-2-lesson-42 | Bài 42 Cơ thể sinh vật là một thể thống nhất
+Kiến thức cần nhớ
+Em có bao giờ tự hỏi vì sao khi ta chạy nhanh, tim lại đập mạnh hơn và ta thở dốc hơn không. Đó là vì cơ thể chúng ta không phải là những bộ phận rời rạc mà là một khối thống nhất hoạt động nhịp nhàng.
+- Các tế bào cấu tạo nên mô, mô tạo nên cơ quan, cơ quan tạo nên hệ cơ quan và cuối cùng cấu thành cơ thể hoàn chỉnh.
+- Mọi hoạt động sống như trao đổi chất, cảm ứng và sinh sản đều có sự phối hợp nhịp nhàng của nhiều cơ quan.
+- Hệ thần kinh và hệ nội tiết đóng vai trò chủ đạo trong việc điều hòa, phối hợp hoạt động của các cơ quan.
+- Khi một cơ quan bị bệnh, toàn bộ cơ thể sẽ chịu ảnh hưởng và mệt mỏi theo.
+Ví dụ
+**Ví dụ 1.** Giải thích mối liên hệ giữa hệ tiêu hóa và hệ vận động khi em đá bóng.
+Bước 1. Hệ tiêu hóa lấy thức ăn và biến đổi thành chất dinh dưỡng để cung cấp năng lượng cho cơ thể.
+Bước 2. Hệ vận động, cụ thể là các cơ và xương, sử dụng năng lượng đó để co duỗi giúp chân em đá bóng.

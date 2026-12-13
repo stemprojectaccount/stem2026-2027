@@ -1,0 +1,450 @@
+### toan-9-1-lesson-1 | Bài 1 Khái niệm phương trình và hệ hai phương trình bậc nhất hai ẩn
+Kiến thức cần nhớ
+Khi em mua hai loại bút và cần tính tổng số tiền theo các giá khác nhau, em dùng phương trình để biểu diễn mối quan hệ giữa các số lượng. Phương trình bậc nhất hai ẩn có dạng $ax + by = c$, trong đó $a$, $b$, $c$ là các số đã biết và $a$ hoặc $b$ khác không. Cặp số $(x_0; y_0)$ thỏa mãn phương trình được gọi là nghiệm của phương trình đó. Hệ hai phương trình bậc nhất hai ẩn gồm hai phương trình bậc nhất hai ẩn đi kèm với nhau, yêu cầu tìm cặp số chung thỏa mãn cả hai phương trình. Nghiệm chung của cả hai phương trình trong hệ là nghiệm của hệ phương trình. Nếu hai phương trình không có chung cặp số nào thì hệ vô nghiệm.
+Ví dụ
+**Ví dụ 1.** Kiểm tra xem cặp số $(2; 1)$ có là nghiệm của phương trình $3x - 2y = 4$ hay không.
+Bước 1. Thay $x = 2$ và $y = 1$ vào vế trái của phương trình ta được $3 \cdot 2 - 2 \cdot 1 = 6 - 2 = 4$.
+Bước 2. So sánh kết quả với vế phải ta thấy vế trái bằng vế phải nên cặp số đã cho là nghiệm.
+
+### toan-9-1-lesson-2 | Bài 2 Giải hệ hai phương trình bậc nhất hai ẩn
+Kiến thức cần nhớ
+Em muốn tìm nghiệm của hệ phương trình, em dùng hai cách chính là phương pháp thế hoặc cộng đại số để biến hệ phức tạp thành phương trình một ẩn.
+- Phương pháp thế: em rút một ẩn từ phương trình này rồi thế vào phương trình kia để được phương trình một ẩn.
+- Phương pháp cộng đại số: em nhân các hệ số để hệ số của cùng một ẩn đối nhau hoặc bằng nhau, sau đó cộng hoặc trừ hai phương trình để triệt tiêu bớt một ẩn.
+- Hệ phương trình có thể có một nghiệm duy nhất, vô nghiệm hoặc vô số nghiệm.
+Ví dụ
+**Ví dụ 1.** Giải hệ phương trình $\begin{cases} x - y = 1 \\ 2x + y = 5 \end{cases}$.
+Bước 1. Em cộng hai phương trình vế theo vế để khử ẩn $y$: $(x - y) + (2x + y) = 1 + 5$, suy ra $3x = 6$, vậy $x = 2$.
+Bước 2. Em thay $x = 2$ vào phương trình đầu: $2 - y = 1$, suy ra $y = 1$. Nghiệm của hệ là $(2; 1)$.
+
+### toan-9-1-lesson-3 | Bài 3 Giải bài toán bằng cách lập hệ phương trình
+Kiến thức cần nhớ
+Chào em, để giải một bài toán đố phức tạp bằng cách lập hệ phương trình, em hãy tưởng tượng mình đang làm thám tử tìm hai ẩn số chưa biết nhé.
+- Bước 1: Lập hệ phương trình.
+  + Chọn hai ẩn số và đặt điều kiện thích hợp cho chúng.
+  + Biểu diễn các đại lượng chưa biết theo các ẩn và các đại lượng đã biết.
+  + Lập hai phương trình biểu thị mối quan hệ giữa các đại lượng.
+- Bước 2: Giải hệ phương trình vừa lập.
+- Bước 3: Kiểm tra xem nghiệm tìm được có thỏa mãn điều kiện của ẩn không, sau đó kết luận.
+Ví dụ
+**Ví dụ 1.** Tìm hai số tự nhiên biết tổng của chúng bằng $35$ và hiệu của chúng bằng $5$.
+Bước 1. Gọi số lớn là $x$, số bé là $y$ (điều kiện: $x, y \in \mathbb{N}$ và $x > y$).
+Bước 2. Theo đề bài, ta có tổng là $x + y = 35$ và hiệu là $x - y = 5$. Ta lập được hệ phương trình:
+$\left\{ \begin{array}{l} x + y = 35 \\ x - y = 5 \end{array} \right.$
+Bước 3. Cộng từng vế hai phương trình, ta được $2x = 40$, suy ra $x = 20$. Thay vào phương trình đầu, ta tính được $y = 15$. Cả hai giá trị đều thỏa mãn điều kiện. Vậy hai số cần tìm là $20$ và $15$.
+
+### toan-9-1-lesson-4 | Bài 4 Phương trình quy về phương trình bậc nhất một ẩn
+Kiến thức cần nhớ
+Em thấy bài toán thực tế đôi khi cho ra phương trình phức tạp, nhưng ta có thể biến đổi chúng về dạng quen thuộc. Phương trình quy về phương trình bậc nhất một ẩn là phương trình mà sau khi rút gọn hoặc khử mẫu, nó trở thành phương trình bậc nhất $ax + b = 0$. Các bước giải cơ bản gồm: tìm điều kiện xác định nếu có ẩn ở mẫu, quy đồng khử mẫu hoặc phân tích đa thức thành nhân tử để đưa về dạng phương trình tích, giải phương trình nhận được, và cuối cùng là đối chiếu điều kiện để kết luận nghiệm.
+Ví dụ
+**Ví dụ 1.** Giải phương trình $\frac{x}{x-2} = 3 + \frac{2}{x-2}$.
+Bước 1. Điều kiện xác định của phương trình là $x \neq 2$.
+Bước 2. Quy đồng mẫu thức hai vế rồi khử mẫu, ta được phương trình $x = 3(x-2) + 2$.
+Bước 3. Giải phương trình bậc nhất thu gọn thành $x = 3x - 6 + 2$, suy ra $-2x = -4$ nên $x = 2$.
+Bước 4. Đối chiếu điều kiện $x \neq 2$, ta thấy nghiệm này không thỏa mãn. Vậy phương trình vô nghiệm.
+
+### toan-9-1-lesson-5 | Bài 5 Bất đẳng thức và tính chất
+Kiến thức cần nhớ
+Khi em so sánh chi phí mua một món quà với số tiền em đang có, em thường dùng các dấu lớn hơn hoặc nhỏ hơn, đó chính là ý nghĩa thực tế của bất đẳng thức.
+- Bất đẳng thức là hệ thức có dạng $a > b$, $a < b$, $a \ge b$ hoặc $a \le b$.
+- Tính chất bắc cầu: Nếu $a < b$ và $b < c$ thì $a < c$.
+- Tính chất cộng: Khi cộng cùng một số vào cả hai vế của bất đẳng thức, ta được bất đẳng thức mới cùng chiều.
+- Tính chất nhân: Khi nhân cả hai vế của bất đẳng thức với cùng một số dương, ta được bất đẳng thức mới cùng chiều. Khi nhân với số âm, bất đẳng thức đổi chiều.
+Ví dụ
+**Ví dụ 1.** Cho biết $a > b$. Hãy so sánh $2a - 3$ và $2b - 3$.
+Bước 1. Nhân cả hai vế của bất đẳng thức $a > b$ với số dương $2$, ta được $2a > 2b$.
+Bước 2. Cộng cả hai vế của bất đẳng thức mới với số $-3$, ta được $2a - 3 > 2b - 3$.
+
+### toan-9-1-lesson-6 | Bài 6 Bất phương trình bậc nhất một ẩn
+Kiến thức cần nhớ
+Khi em mang theo một số tiền đi mua sách và cần giữ lại một ít tiền xe, việc tính toán số quyển sách tối đa có thể mua chính là lúc em cần dùng đến bất phương trình bậc nhất một ẩn.
+- Bất phương trình bậc nhất một ẩn có dạng $ax + b < 0$ hoặc $ax + b > 0$ hoặc $ax + b \le 0$ hoặc $ax + b \ge 0$, trong đó $x$ là ẩn, $a$ và $b$ là hai số đã cho, với điều kiện $a$ khác $0$.
+- Quy tắc chuyển vế: Khi chuyển một hạng tử từ vế này sang vế kia của bất phương trình, em phải đổi dấu hạng tử đó.
+- Quy tắc nhân với một số: Khi nhân hoặc chia cả hai vế của bất phương trình với cùng một số khác không, em phải giữ nguyên chiều bất phương trình nếu số đó dương và đổi chiều bất phương trình nếu số đó âm.
+Ví dụ
+**Ví dụ 1.** Giải bất phương trình $2x - 4 < 0$.
+Bước 1. Em chuyển số trừ âm bốn sang vế phải và đổi dấu thành số bốn dương, ta được $2x < 4$.
+Bước 2. Em chia cả hai vế cho số hai dương, ta được kết quả cuối cùng là $x < 2$.
+
+### toan-9-1-lesson-7 | Bài 7 Căn bậc hai và căn thức bậc hai
+Kiến thức cần nhớ
+Khi em giải bài toán tìm cạnh hình vuông từ diện tích cho trước, em sẽ làm quen với phép toán ngược của bình phương.
+- Căn bậc hai của một số $a$ không âm là số $x$ sao cho bình phương của $x$ bằng $a$.
+- Mỗi số dương $a$ có đúng hai căn bậc hai là $\sqrt{a}$ và $-\sqrt{a}$. Số $0$ có đúng một căn bậc hai là $0$. Số âm không có căn bậc hai.
+- Căn thức bậc hai có dạng $\sqrt{A}$, trong đó $A$ là một biểu thức đại số.
+- Biểu thức $\sqrt{A}$ có nghĩa khi và chỉ khi biểu thức $A$ nhận giá trị không âm, tức là $A \ge 0$.
+Ví dụ
+**Ví dụ 1.** Tìm điều kiện xác định của căn thức bậc hai $\sqrt{2x - 6}$.
+Bước 1. Xác định biểu thức lấy căn là $2x - 6$.
+Bước 2. Cho biểu thức lấy căn lớn hơn hoặc bằng $0$, ta có $2x - 6 \ge 0$.
+Bước 3. Giải bất phương trình để tìm $x$, ta được $x \ge 3$.
+
+### toan-9-1-lesson-8 | Bài 8 Khai căn bậc hai với phép nhân và phép chia
+Kiến thức cần nhớ
+Khi em đi chợ mua hai món quà có giá trị nhân với nhau rồi tính tiền, việc tách ra tính từng món đôi khi sẽ dễ hơn rất nhiều, và trong toán học cũng có quy tắc tương tự để giúp ta xử lý các căn bậc hai cồng kềnh.
+- Với hai số $a$ và $b$ không âm, ta có công thức khai phương một tích: $\sqrt{a \cdot b} = \sqrt{a} \cdot \sqrt{b}$.
+- Với số $a$ không âm và số $b$ dương, ta có công thức khai phương một thương: $\sqrt{\frac{a}{b}} = \frac{\sqrt{a}}{\sqrt{b}}$.
+- Chiều ngược lại của hai quy tắc này cũng luôn đúng, nghĩa là tích hoặc thương các căn bậc hai có thể gộp lại thành một căn chung.
+Ví dụ
+**Ví dụ 1.** Tính giá trị của biểu thức $\sqrt{16 \cdot 25}$.
+Bước 1. Áp dụng quy tắc khai phương một tích, em tách thành $\sqrt{16} \cdot \sqrt{25}$.
+Bước 2. Tính giá trị từng căn rồi nhân lại: $4 \cdot 5 = 20$.
+**Ví dụ 2.** Tính giá trị của biểu thức $\sqrt{\frac{49}{9}}$.
+Bước 1. Áp dụng quy tắc khai phương một thương, em tách thành $\frac{\sqrt{49}}{\sqrt{9}}$.
+Bước 2. Tính giá trị tử và mẫu rồi chia kết quả: $\frac{7}{3}$.
+
+### toan-9-1-lesson-9 | Bài 9 Biến đổi đơn giản và rút gọn biểu thức chứa căn thức bậc hai
+Kiến thức cần nhớ
+Em muốn tính toán nhanh các biểu thức chứa căn phức tạp thì cần biết cách biến đổi chúng về dạng đơn giản hơn. 
+- Đưa thừa số ra ngoài dấu căn: Với $a \ge 0$ và $b \ge 0$, ta có $\sqrt{a^2b} = a\sqrt{b}$.
+- Đưa thừa số vào trong dấu căn: Với $a \ge 0$ và $b \ge 0$, ta có $a\sqrt{b} = \sqrt{a^2b}$.
+- Khử mẫu của biểu thức lấy căn: Với $a \ge 0$ và $b > 0$, ta có $\sqrt{\frac{a}{b}} = \frac{\sqrt{ab}}{b}$.
+- Trục căn thức ở mẫu: Biểu đổi để mẫu số không còn chứa căn thức, ví dụ $\frac{c}{\sqrt{a}} = \frac{c\sqrt{a}}{a}$ với $a > 0$.
+Ví dụ
+**Ví dụ 1.** Rút gọn biểu thức $A = \sqrt{12} + \sqrt{27}$.
+Bước 1. Phân tích các số dưới dấu căn thành tích của các thừa số có căn bậc hai đúng: $A = \sqrt{4 \cdot 3} + \sqrt{9 \cdot 3}$.
+Bước 2. Đưa thừa số ra ngoài dấu căn và cộng các căn thức đồng dạng: $A = 2\sqrt{3} + 3\sqrt{3} = 5\sqrt{3}$.
+
+### toan-9-1-lesson-10 | Bài 10 Căn bậc ba và căn thức bậc ba
+Kiến thức cần nhớ
+Khi em gấp một khối rubik ba chiều lên, làm sao em tìm được kích thước ban đầu nếu biết tổng thể tích của nó. Khái niệm căn bậc ba giúp em giải quyết những bài toán thực tế như thế. Mỗi số thực $a$ đều có duy nhất một căn bậc ba, là số $x$ sao cho lập phương của $x$ bằng $a$, ký hiệu là $\sqrt[3]{a}$. Căn bậc ba có tính chất đặc biệt là luôn tồn tại với mọi số thực âm hoặc dương, khác với căn bậc hai chỉ áp dụng cho số không âm. Căn thức bậc ba có dạng $\sqrt[3]{A}$, trong đó $A$ là một biểu thức đại số. Biểu thức này xác định với mọi giá trị của biến số làm cho $A$ có nghĩa mà không cần điều kiện $A$ lớn hơn hoặc bằng không. Ngoài ra, ta có các hằng đẳng thức quen thuộc như lập phương của căn bậc ba bằng chính biểu thức đó, và căn bậc ba của lập phương một số bằng chính số đó.
+Ví dụ
+**Ví dụ 1.** Tính giá trị của biểu thức $\sqrt[3]{-125} + \sqrt[3]{64}$.
+Bước 1. Em tìm số có lập phương bằng $-125$ là $-5$, và số có lập phương bằng $64$ là $4$.
+Bước 2. Em cộng hai kết quả lại để được $-5 + 4 = -1$.
+
+### toan-9-1-lesson-11 | Bài 11 Tỉ số lượng giác của góc nhọn
+Kiến thức cần nhớ
+Khi em vẽ một tam giác vuông có một góc nhọn cho trước, các tỉ số giữa độ dài các cạnh luôn không đổi dù tam giác to hay nhỏ. Đây là nền tảng để giải quyết nhiều bài toán thực tế.
+- Sin của góc nhọn là tỉ số giữa cạnh đối và cạnh huyền.
+- Cosin của góc nhọn là tỉ số giữa cạnh kề và cạnh huyền.
+- Tan của góc nhọn là tỉ số giữa cạnh đối và cạnh kề.
+- Cotang của góc nhọn là tỉ số giữa cạnh kề và cạnh đối.
+- Ký hiệu toán học: $\sin \alpha$, $\cos \alpha$, $\tan \alpha$, $\cot \alpha$.
+Ví dụ
+**Ví dụ 1.** Cho tam giác vuông có cạnh huyền bằng $5$, cạnh góc vuông đối diện góc nhọn $\alpha$ bằng $3$, cạnh góc vuông kề bằng $4$. Tính $\sin \alpha$ và $\tan \alpha$.
+Bước 1. Xác định cạnh đối là $3$, cạnh kề là $4$, cạnh huyền là $5$.
+Bước 2. Áp dụng công thức tính $\sin \alpha = \frac{3}{5}$ và $\tan \alpha = \frac{3}{4}$.
+
+### toan-9-1-lesson-12 | Bài 12 Một số hệ thức giữa cạnh, góc trong tam giác vuông và ứng dụng
+Kiến thức cần nhớ
+Khi em muốn tính chiều cao của một ngọn cây lớn mà không thể trèo lên đo trực tiếp, em phải làm thế nào? Ta có thể dùng các hệ thức giữa cạnh và góc trong tam giác vuông để giải quyết nhanh chóng bài toán này. Cho tam giác vuông $ABC$ có góc $A$ bằng $90^\circ$. Độ dài các cạnh đối diện với các đỉnh $A, B, C$ lần lượt là $a, b, c$. Các hệ thức cơ bản gồm có $b = a \cdot \sin B = a \cdot \cos C$ và $b = c \cdot \tan B = c \cdot \cot C$. Từ các công thức này, em chỉ cần biết một cạnh và một góc nhọn là có thể tìm được tất cả các yếu tố còn lại của tam giác vuông. Ứng dụng quan trọng nhất là giải tam giác vuông và tính chiều cao, khoảng cách trong thực tế.
+Ví dụ
+**Ví dụ 1.** Cho tam giác $ABC$ vuông tại $A$, cạnh huyền $a = 10$, góc nhọn $B = 30^\circ$. Tính cạnh góc vuông $b$.
+Bước 1. Áp dụng hệ thức giữa cạnh và góc, ta có $b = a \cdot \sin B$.
+Bước 2. Thay số vào công thức: $b = 10 \cdot \sin 30^\circ = 10 \cdot 0,5 = 5$.
+
+### toan-9-1-lesson-13 | Bài 13 Mở đầu về đường tròn
+Kiến thức cần nhớ
+Em hãy tưởng tượng khi em cắm mũi nhọn của compa xuống giấy và quay một vòng, em sẽ vẽ được hình tròn quen thuộc. Đường tròn tâm $O$ bán kính $R$ là tập hợp các điểm cách điểm $O$ cố định một khoảng cách bằng $R$. 
+- Điểm $M$ thuộc đường tròn tâm $O$ bán kính $R$ khi và chỉ khi đoạn thẳng $OM = R$.
+- Điểm $M$ nằm trong đường tròn khi khoảng cách $OM < R$.
+- Điểm $M$ nằm ngoài đường tròn khi khoảng cách $OM > R$.
+- Đường tròn là hình có tâm đối xứng chính là tâm $O$ của đường tròn.
+- Đường tròn có vô số trục đối xứng là bất kỳ đường thẳng nào đi qua tâm $O$.
+- Qua ba điểm không thẳng hàng, em chỉ vẽ được duy nhất một đường tròn đi qua các điểm đó.
+Ví dụ
+**Ví dụ 1.** Cho đường tròn tâm $O$ bán kính $5$ cm. Xác định vị trí của điểm $A$ biết độ dài đoạn thẳng $OA = 4$ cm.
+Bước 1. So sánh độ dài $OA$ với bán kính $R$. Ta thấy $4 < 5$, suy ra $OA < R$.
+Bước 2. Kết luận điểm $A$ nằm trong đường tròn tâm $O$.
+**Ví dụ 2.** Cho tam giác $ABC$ vuông tại $A$. Xác định tâm đường tròn đi qua ba đỉnh của tam giác này.
+Bước 1. Gọi $M$ là trung điểm của cạnh huyền $BC$.
+Bước 2. Tam giác vuông nhận trung điểm cạnh huyền làm tâm đường tròn ngoại tiếp, vậy đường tròn đi qua ba điểm $A$, $B$, $C$ có tâm $M$.
+
+### toan-9-1-lesson-14 | Bài 14 Cung và dây của một đường tròn
+Kiến thức cần nhớ
+Khi em học về đường tròn, hai điểm phân biệt trên đường tròn chia đường tròn thành hai phần, mỗi phần gọi là một cung tròn. Dây cung là đoạn thẳng nối hai điểm bất kì trên đường tròn. Dây đi qua tâm là đường kính, và đường kính chính là dây cung lớn nhất của đường tròn. 
+Trong một đường tròn, đường kính vuông góc với một dây thì đi qua trung điểm của dây ấy. Ngược lại, đường kính đi qua trung điểm của một dây không đi qua tâm thì vuông góc với dây đó. Hơn nữa, hai dây bằng nhau thì cách đều tâm và ngược lại, hai dây cách đều tâm thì bằng nhau. Các định lí này giúp em tính độ dài đoạn thẳng và số đo góc trong hình học.
+Ví dụ
+**Ví dụ 1.** Cho đường tròn tâm $O$ bán kính $10$ cm có dây cung $AB = 16$ cm. Tính khoảng cách từ tâm $O$ đến dây cung $AB$.
+Bước 1. Vẽ đường kính vuông góc với dây $AB$ tại điểm $H$, ta có $H$ là trung điểm của $AB$ nên $AH = 8$ cm.
+Bước 2. Xét tam giác vuông $OHA$ tại $H$, áp dụng định lí Pythagore có $OH = \sqrt{OA^2 - AH^2} = \sqrt{10^2 - 8^2} = 6$ cm.
+
+### toan-9-1-lesson-15 | Bài 15 Độ dài của cung tròn. Diện tích hình quạt tròn và hình vành khuyên
+Kiến thức cần nhớ
+Khi em muốn tính số đo đường đi quanh một góc cua tròn hoặc phần bánh pizza được cắt ra, em cần dùng đến các công thức hình học quen thuộc. Cả lớp hãy ghi nhớ các đại lượng quan trọng của đường tròn bán kính $R$ và số đo cung tròn là $n^\circ$.
+- Độ dài cung tròn số đo $n^\circ$ được tính bằng công thức $l = \frac{\pi R n}{180}$.
+- Diện tích hình quạt tròn bán kính $R$ ứng với cung $n^\circ$ tính theo công thức $S = \frac{\pi R^2 n}{360}$.
+- Diện tích hình vành khuyên giới hạn bởi hai đường tròn đồng tâm bán kính $R$ và $r$ (với $R > r$) là $S = \pi (R^2 - r^2)$.
+Ví dụ
+**Ví dụ 1.** Tính độ dài cung tròn $60^\circ$ của đường tròn có bán kính $R = 6$ cm.
+Bước 1. Áp dụng công thức tính độ dài cung tròn với $n = 60$ và $R = 6$.
+Bước 2. Thay số vào ta có $l = \frac{\pi \cdot 6 \cdot 60}{180} = 2\pi$ cm.
+**Ví dụ 2.** Tính diện tích hình quạt tròn có bán kính $R = 4$ cm và số đo cung $90^\circ$.
+Bước 1. Sử dụng công thức diện tích hình quạt tròn với $n = 90$ và $R = 4$.
+Bước 2. Tính toán kết quả $S = \frac{\pi \cdot 4^2 \cdot 90}{360} = 4\pi$ cm$^2$.
+
+### toan-9-1-lesson-16 | Bài 16 Vị trí tương đối của đường thẳng và đường tròn
+Kiến thức cần nhớ
+Khi em bơm xe đạp, nếu thanh kim loại chạm vào vành xe tại một điểm, đó chính là hình ảnh vị trí tiếp xúc giữa đường thẳng và đường tròn. Xét đường thẳng $a$ và đường tròn $(O; R)$ với $d$ là khoảng cách từ tâm $O$ đến đường thẳng $a$.
+- Đường thẳng và đường tròn cắt nhau khi $d < R$. Hai đối tượng có hai điểm chung và khoảng cách nhỏ hơn bán kính.
+- Đường thẳng và đường tròn tiếp xúc nhau khi $d = R$. Hai đối tượng có một điểm chung duy nhất, đường thẳng được gọi là tiếp tuyến.
+- Đường thẳng và đường tròn không giao nhau khi $d > R$. Hai đối tượng không có điểm chung nào.
+Ví dụ
+**Ví dụ 1.** Cho đường tròn $(O; 5\text{ cm})$ và đường thẳng $a$. Biết khoảng cách từ $O$ đến đường thẳng $a$ là $d = 3\text{ cm}$. Xác định vị trí tương đối của đường thẳng $a$ và đường tròn $(O)$.
+Bước 1. So sánh khoảng cách $d$ và bán kính $R$, ta có $3 < 5$, suy ra $d < R$.
+Bước 2. Kết luận đường thẳng $a$ và đường tròn $(O)$ cắt nhau.
+**Ví dụ 2.** Cho đường tròn $(O)$ bán kính $R = 4\text{ cm}$ và điểm $H$ nằm trên đường thẳng $b$ sao cho đoạn thẳng $OH = 4\text{ cm}$. Xác định vị trí tương đối.
+Bước 1. Khoảng cách từ tâm $O$ đến đường thẳng $b$ là $d = OH = 4\text{ cm}$.
+Bước 2. Vì $d = R = 4\text{ cm}$, đường thẳng $b$ và đường tròn $(O)$ tiếp xúc nhau.
+
+### toan-9-1-lesson-17 | Bài 17 Vị trí tương đối của hai đường tròn
+Kiến thức cần nhớ
+Khi em vẽ hai đường tròn trên một mặt phẳng, chúng có thể cắt nhau, chạm nhau hoặc rời nhau hoàn toàn phải không nào. Gọi tâm hai đường tròn là $O$ và $O'$, bán kính lần lượt là $R$ và $r$ với $R \ge r$. Khoảng cách giữa hai tâm $OO'$ gọi là $d$.
+- Hai đường tròn cắt nhau khi chúng có hai điểm chung, khi đó $R - r < d < R + r$.
+- Hai đường tròn tiếp xúc nhau khi chúng có một điểm chung duy nhất. Tiếp xúc ngoài khi $d = R + r$ và tiếp xúc trong khi $d = R - r$.
+- Hai đường tròn không giao nhau khi chúng không có điểm chung nào. Ở ngoài nhau khi $d > R + r$ và đựng nhau khi $d < R - r$. Trường hợp đặc biệt khi $d = 0$ thì hai đường tròn đồng tâm.
+Ví dụ
+**Ví dụ 1.** Cho hai đường tròn $(O; 5\text{ cm})$ và $(O'; 3\text{ cm})$ có khoảng cách giữa hai tâm là $OO' = 6\text{ cm}$. Xác định vị trí tương đối của hai đường tròn này.
+Bước 1. Ta tính hiệu và tổng hai bán kính là $R - r = 5 - 3 = 2\text{ cm}$ và $R + r = 5 + 3 = 8\text{ cm}$.
+Bước 2. So sánh khoảng cách tâm $d = 6\text{ cm}$, ta thấy $2 < 6 < 8$, tức là $R - r < d < R + r$. Vậy hai đường tròn cắt nhau.
+
+### toan-9-1-item-030 |  Pha chế dung dịch theo nồng độ yêu cầu
+Kiến thức cần nhớ
+Chào em, khi chúng ta cần pha nước muối súc họng hay pha dung dịch nước đường với độ ngọt vừa phải, việc tính toán chính xác tỉ lệ các chất là rất cần thiết. Để pha chế dung dịch theo nồng độ yêu cầu, em cần nắm vững các công thức cơ bản sau đây.
+- Nồng độ phần trăm của dung dịch kí hiệu là $C\%$, tính bằng thương số giữa khối lượng chất tan kí hiệu là $m_{ct}$ và khối lượng dung dịch kí hiệu là $m_{dd}$ nhân với $100\%$, công thức là $C\% = \frac{m_{ct}}{m_{dd}} \cdot 100\%$.
+- Khối lượng dung dịch bằng tổng khối lượng chất tan cộng với khối lượng dung môi kí hiệu là $m_{dm}$, công thức là $m_{dd} = m_{ct} + m_{dm}$.
+- Nồng độ mol của dung dịch kí hiệu là $C_M$, tính bằng thương số giữa số mol chất tan kí hiệu là $n$ và thể tích dung dịch kí hiệu là $V$ tính bằng lít, công thức là $C_M = \frac{n}{V}$.
+Ví dụ
+**Ví dụ 1.** Em hãy tính khối lượng muối cần dùng để pha chế $200$ gam dung dịch nước muối có nồng độ $0,9\%$.
+Bước 1. Áp dụng công thức tính nồng độ phần trăm, ta có khối lượng chất tan là muối được tính bằng tích của khối lượng dung dịch nhân với nồng độ phần trăm rồi chia cho $100$.
+Bước 2. Thay số vào công thức ta được $m_{ct} = \frac{200 \cdot 0,9}{100} = 1,8$ gam. Vậy em cần dùng $1,8$ gam muối và $198,2$ gam nước để pha chế.
+
+### toan-9-1-item-031 |  Tính chiều cao và xác định khoảng cách
+Kiến thức cần nhớ
+Khi em đứng ở sân trường và muốn biết ngọn cây cao bao nhiêu mà không thể trèo lên tận đỉnh, em có thể dùng kiến thức toán học để giải quyết bài toán này một cách nhanh chóng. 
+- Đo góc nâng: Em dùng giác kế để đo góc tạo bởi tầm nhìn của em hướng lên đỉnh cây và phương nằm ngang.
+- Đo khoảng cách: Em dùng thước dây đo khoảng cách từ chỗ em đứng chân đến gốc cây.
+- Áp dụng hệ thức lượng trong tam giác vuông: Chiều cao cây tính bằng công thức $\text{Chiều cao} = \text{Khoảng cách} \times \tan(\text{góc nâng}) + \text{chiều cao từ mắt đến mặt đất}$.
+- Xác định khoảng cách giữa hai điểm: Ta dùng định lý Pythagore hoặc các hệ thức lượng trong tam giác vuông, tam giác thường để tính toán dựa trên các đoạn thẳng đã đo được trên mặt đất.
+Ví dụ
+**Ví dụ 1.** Em đứng cách gốc cột cờ $10\text{ m}$ và dùng giác kế đo được góc nâng từ mắt em nhìn lên đỉnh cột cờ bằng $40^\circ$. Biết khoảng cách từ mắt đến mặt đất là $1,5\text{ m}$. Tính chiều cao cột cờ.
+Bước 1. Vẽ sơ đồ tam giác vuông mô tả bài toán với cạnh kề bằng $10\text{ m}$ và góc nhọn bằng $40^\circ$.
+Bước 2. Tính độ cao từ mắt lên đỉnh cột cờ bằng công thức $h' = 10 \times \tan(40^\circ) \approx 10 \times 0,839 = 8,39\text{ m}$.
+Bước 3. Cộng thêm chiều cao từ mắt đến mặt đất để có tổng chiều cao cột cờ là $h = 8,39 + 1,5 = 9,89\text{ m}$.
+
+### toan-9-2-lesson-18 | Bài 18 Hàm số y = ax² (a ≠ 0)
+Kiến thức cần nhớ
+Em hãy tưởng tượng khi thả một hòn đá rơi tự do, quãng đường đi được liên hệ với thời gian qua một công thức có dạng hàm số bậc hai. Hàm số $y = ax^2$ với hệ số $a$ khác không là một dạng hàm số rất quen thuộc trong toán học và đời sống.
+- Tập xác định: Hàm số này xác định với mọi số thực $x$.
+- Tính chất biến thiên:
+  + Nếu hệ số $a$ lớn hơn không thì hàm số đồng biến khi $x$ lớn hơn không và nghịch biến khi $x$ nhỏ hơn không. Giá trị nhỏ nhất của hàm số là không khi $x$ bằng không.
+  + Nếu hệ số $a$ nhỏ hơn không thì hàm số đồng biến khi $x$ nhỏ hơn không và nghịch biến khi $x$ lớn hơn không. Giá trị lớn nhất của hàm số là không khi $x$ bằng không.
+- Đồ thị: Là một đường cong gọi là parabol đi qua gốc tọa độ, nhận trục tung làm trục đối xứng.
+Ví dụ
+**Ví dụ 1.** Cho hàm số $y = 2x^2$. Tính giá trị của hàm số khi $x = -3$.
+Bước 1. Thay giá trị $x = -3$ vào biểu thức của hàm số đã cho.
+Bước 2. Ta có $y = 2 \cdot (-3)^2 = 2 \cdot 9 = 18$. Vậy giá trị của hàm số là $18$.
+**Ví dụ 2.** Cho hàm số $y = -0.5x^2$. Điểm nào sau đây thuộc đồ thị hàm số?
+Bước 1. Thay tọa độ các điểm vào công thức hàm số để kiểm tra.
+Bước 2. Với điểm có tọa độ $(2; -2)$, ta có $-0.5 \cdot 2^2 = -0.5 \cdot 4 = -2$, thỏa mãn.
+
+### toan-9-2-lesson-19 | Bài 19 Phương trình bậc hai một ẩn
+Kiến thức cần nhớ
+Khi em tham gia trò chơi bắn pháo hoa, quỹ đạo bay của quả pháo thường được mô tả bằng một hàm số bậc hai, và để tính thời điểm pháo chạm đất, em cần giải phương trình bậc hai một ẩn. 
+Phương trình bậc hai một ẩn là phương trình có dạng $ax^2 + bx + c = 0$, trong đó $x$ là ẩn số, còn các hệ số $a$, $b$, $c$ là số cho trước với điều kiện $a$ khác $0$. 
+Để giải phương trình này, em dùng biệt thức $\Delta = b^2 - 4ac$. 
+Nếu $\Delta > 0$, phương trình có hai nghiệm phân biệt $x_{1,2} = \frac{-b \pm \sqrt{\Delta}}{2a}$. 
+Nếu $\Delta = 0$, phương trình có nghiệm kép $x = \frac{-b}{2a}$. 
+Nếu $\Delta < 0$, phương trình vô nghiệm.
+Ví dụ
+**Ví dụ 1.** Giải phương trình $x^2 - 5x + 6 = 0$.
+Bước 1. Xác định các hệ số $a = 1$, $b = -5$, $c = 6$.
+Bước 2. Tính biệt thức $\Delta = (-5)^2 - 4 \cdot 1 \cdot 6 = 25 - 24 = 1$.
+Bước 3. Vì $\Delta > 0$, phương trình có hai nghiệm phân biệt là $x_1 = \frac{5 + \sqrt{1}}{2} = 3$ và $x_2 = \frac{5 - \sqrt{1}}{2} = 2$.
+
+### toan-9-2-lesson-20 | Bài 20 Định lí Viète và ứng dụng
+Kiến thức cần nhớ
+Khi em giải một bài toán thực tế về chuyển động hay tính toán, em thường gặp phương trình bậc hai và việc dùng định lí Viète sẽ giúp tìm nhanh kết quả mà không cần tính delta. Định lí Viète phát biểu rằng nếu phương trình bậc hai $ax^2 + bx + c = 0$ với $a \neq 0$ có hai nghiệm $x_1$ và $x_2$, thì tổng hai nghiệm bằng $-b/a$ và tích hai nghiệm bằng $c/a$. Ngược lại, nếu em tìm được hai số có tổng bằng $S$ và tích bằng $P$ thì hai số đó là nghiệm của phương trình $X^2 - SX + P = 0$, với điều kiện $S^2 - 4P \geq 0$. Em cũng cần nhớ cách nhẩm nghiệm nhanh khi tổng các hệ số bằng không hoặc khi hệ số $a$ trừ $b$ cộng $c$ bằng không.
+Ví dụ
+**Ví dụ 1.** Cho phương trình $x^2 - 5x + 6 = 0$. Hãy tính tổng và tích các nghiệm của phương trình trên.
+Bước 1. Xác định các hệ số của phương trình là $a = 1$, $b = -5$, $c = 6$.
+Bước 2. Áp dụng định lí Viète ta có tổng hai nghiệm là $x_1 + x_2 = -(-5)/1 = 5$ và tích hai nghiệm là $x_1 x_2 = 6/1 = 6$.
+
+### toan-9-2-lesson-21 | Bài 21 Giải bài toán bằng cách lập phương trình
+Kiến thức cần nhớ
+Em muốn tính tuổi của bạn An, biết rằng bình phương số tuổi của An ba năm sau lớn hơn bình phương số tuổi của An trước đây ba năm là $108$. 
+- Bước 1: Lập phương trình bằng cách chọn ẩn số, đặt điều kiện thích hợp cho ẩn số và biểu diễn các đại lượng chưa biết theo ẩn và các đại lượng đã biết.
+- Bước 2: Giải phương trình vừa tìm được bằng phương pháp phân tích đa thức thành nhân tử hoặc dùng công thức nghiệm.
+- Bước 3: Đối chiếu các nghiệm của phương trình với điều kiện ban đầu, chọn nghiệm thích hợp và kết luận bài toán.
+Ví dụ
+**Ví dụ 1.** Tìm một số tự nhiên biết rằng bình phương của nó trừ đi số đó thì bằng $72$.
+Bước 1. Gọi số tự nhiên cần tìm là $x$ với điều kiện $x \in \mathbb{N}$. Theo đề bài ta có phương trình: $x^2 - x = 72$.
+Bước 2. Biến đổi phương trình về dạng $x^2 - x - 72 = 0$. Ta phân tích thành nhân tử: $(x - 9)(x + 8) = 0$.
+Bước 3. Giải ra ta được hai nghiệm là $x = 9$ và $x = -8$. Đối chiếu điều kiện số tự nhiên, ta chọn $x = 9$. Vậy số cần tìm là $9$.
+
+### toan-9-2-lesson-22 | Bài 22 Bảng tần số và biểu đồ tần số
+Kiến thức cần nhớ
+Em muốn biết lớp mình có bao nhiêu bạn thích môn Toán nhất, em cần hỏi các bạn rồi ghi chép lại thành số liệu. 
+Để thống kê dữ liệu được gọn gàng và dễ nhìn, người ta dùng bảng tần số và biểu đồ tần số. Tần số là số lần một giá trị xuất hiện trong dãy dữ liệu. Bảng tần số gồm hai hàng chính là giá trị và tần số tương ứng của chúng. Tổng tất cả các tần số bằng tổng số lượng dữ liệu thu thập. Biểu đồ tần số thường vẽ dạng cột, trục ngang ghi các giá trị, trục đứng thể hiện tần số của mỗi giá trị đó.
+Ví dụ
+**Ví dụ 1.** Cho dãy số liệu về điểm kiểm tra Toán của một nhóm học sinh: $7, 8, 7, 9, 8, 7$. Lập bảng tần số cho dãy số liệu này.
+Bước 1. Liệt kê các giá trị khác nhau xuất hiện trong dãy theo thứ tự từ bé đến lớn là $7, 8, 9$.
+Bước 2. Đếm số lần xuất hiện của mỗi giá trị. Số $7$ xuất hiện $3$ lần, số $8$ xuất hiện $2$ lần, số $9$ xuất hiện $1$ lần. Lập bảng gồm hàng giá trị và hàng tần số tương ứng.
+
+### toan-9-2-lesson-23 | Bài 23 Bảng tần số tương đối và biểu đồ tần số tương đối
+Kiến thức cần nhớ
+Khi em muốn biết tỉ lệ phần trăm của một giá trị trong toàn bộ dữ liệu, em dùng tần số tương đối. Ví dụ, lớp em có $40$ học sinh, trong đó có $10$ bạn thích môn toán, tỉ lệ đó chính là tần số tương đối của sở thích học toán.
+- Công thức tính tần số tương đối $f$ của một giá trị là $f = \frac{n}{N} \cdot 100\%$, với $n$ là tần số của giá trị và $N$ là tổng số lượng các giá trị trong mẫu.
+- Tổng các tần số tương đối của tất cả các giá trị trong bảng luôn bằng $100\%$.
+- Bảng tần số tương đối gồm hai hàng hoặc hai cột chính, ghi giá trị và tần số tương đối tương ứng của chúng.
+- Biểu đồ tần số tương đối thường được thể hiện bằng biểu đồ cột hoặc biểu đồ hình quạt tròn để so sánh trực quan các số liệu.
+Ví dụ
+**Ví dụ 1.** Lớp 9A có $50$ học sinh. Số bạn chọn môn thể thao yêu thích gồm bóng đá $20$ bạn, bóng rổ $15$ bạn, cầu lông $15$ bạn. Hãy tính tần số tương đối của số bạn thích bóng đá.
+Bước 1. Xác định tần số của bóng đá là $n = 20$ và tổng số học sinh là $N = 50$.
+Bước 2. Áp dụng công thức tính tỉ lệ phần trăm ta có $f = \frac{20}{50} \cdot 100\% = 40\%$.
+
+### toan-9-2-lesson-24 | Bài 24 Bảng tần số, tần số tương đối ghép nhóm và biểu đồ
+Kiến thức cần nhớ
+Em muốn quản lý số liệu chiều cao của cả lớp một cách khoa học để dễ nhìn thấy xu hướng chung. Bảng tần số và tần số tương đối ghép nhóm giúp ta gom các số liệu thành từng khoảng giá trị để phân tích thuận lợi hơn.
+- Khoảng ghép nhóm: Dạng $[a; b)$ gồm các số từ $a$ đến dưới $b$. Độ dài mỗi khoảng là $b - a$.
+- Tần số ghép nhóm: Số lượng giá trị thuộc về một khoảng ghép nhóm.
+- Tần số tương đối ghép nhóm: Tỉ số phần trăm giữa tần số của khoảng đó và tổng số lượng mẫu số liệu $N$, tính bằng công thức $f = \frac{n}{N} \cdot 100\%$.
+- Biểu đồ: Biểu đồ cột hoặc biểu đồ đoạn thẳng biểu diễn tần số và tần số tương đối ghép nhóm.
+Ví dụ
+**Ví dụ 1.** Cho mẫu số liệu về thời gian chạy 100 mét của các bạn trong lớp. Lập bảng tần số ghép nhóm với các khoảng $[12; 14)$, $[14; 16)$, $[16; 18)$. Số lượng học sinh tương ứng là $5$, $12$, và $3$. Tổng số học sinh là $20$. Tính tần số tương đối cho khoảng thứ hai.
+Bước 1. Xác định tần số của khoảng thứ hai là $n = 12$ và tổng số học sinh là $N = 20$.
+Bước 2. Áp dụng công thức tính tỉ lệ phần trăm, ta có $f = \frac{12}{20} \cdot 100\% = 60\%$.
+
+### toan-9-2-lesson-25 | Bài 25 Phép thử ngẫu nhiên và không gian mẫu
+Kiến thức cần nhớ
+Khi em tung một đồng xu, em không thể biết trước mặt nào sẽ xuất hiện.
+- Phép thử ngẫu nhiên là hành động mà kết quả của nó không thể đoán trước được mặc dù biết tập hợp tất cả các kết quả có thể xảy ra.
+- Tập hợp tất cả các kết quả có thể xảy ra của một phép thử ngẫu nhiên được gọi là không gian mẫu, thường kí hiệu là $\Omega$.
+- Số phần tử của không gian mẫu $\Omega$ được kí hiệu là $n(\Omega)$.
+Ví dụ
+**Ví dụ 1.** Gieo một con xúc xắc cân đối và đồng chất một lần. Hãy xác định không gian mẫu của phép thử này.
+Bước 1. Xác định các kết quả có thể xảy ra là số chấm xuất hiện từ $1$ đến $6$.
+Bước 2. Viết tập hợp các kết quả đó để được không gian mẫu $\Omega = \{1; 2; 3; 4; 5; 6\}$ và số phần tử là $n(\Omega) = 6$.
+
+### toan-9-2-lesson-26 | Bài 26 Xác suất của biến cố liên quan tới phép thử
+Kiến thức cần nhớ
+Khi em gieo một con xúc xắc cân đối, em có biết khả năng mặt số sáu xuất hiện là bao nhiêu không. Để tính toán điều này, chúng ta dùng xác suất của biến cố.
+- Cho một phép thử ngẫu nhiên với không gian mẫu là tập hợp $\Omega$ gồm các kết quả có khả năng xuất hiện như nhau.
+- Xác suất của biến cố $A$, ký hiệu là $P(A)$, bằng số kết quả thuận lợi cho biến cố $A$ chia cho tổng số kết quả có thể xảy ra của không gian mẫu.
+- Công thức tính là $P(A) = \frac{n(A)}{n(\Omega)}$.
+- Xác suất của một biến cố luôn nhận giá trị trong đoạn từ không đến một.
+Ví dụ
+**Ví dụ 1.** Tính xác suất của biến cố gieo được mặt số chẵn khi tung một con xúc xắc sáu mặt cân đối một lần.
+Bước 1. Không gian mẫu gồm sáu kết quả là các mặt từ một đến sáu, nên tổng số kết quả là sáu.
+Bước 2. Các kết quả thuận lợi cho mặt số chẵn là hai, bốn, sáu, tổng cộng có ba kết quả.
+Bước 3. Xác suất cần tìm là $P(A) = \frac{3}{6} = \frac{1}{2}$.
+
+### toan-9-2-lesson-27 | Bài 27 Góc nội tiếp
+Kiến thức cần nhớ
+Em hãy tưởng tượng hai bạn đang chơi xích đu tạo thành một góc mở rộng ra và chạm vào vành bánh xe đạp tròn. 
+Góc nội tiếp là góc có đỉnh nằm trên đường tròn và hai cạnh chứa hai dây cung của đường tròn đó. Cung nằm bên trong góc gọi là cung bị chắn. Trong một đường tròn, số đo của góc nội tiếp bằng nửa số đo của cung bị chắn. Các góc nội tiếp bằng nhau thì chắn các cung bằng nhau. Góc nội tiếp chắn nửa đường tròn là góc vuông vì nó có số đo bằng chín mươi độ.
+Ví dụ
+**Ví dụ 1.** Cho đường tròn tâm $O$ có góc nội tiếp $\widehat{BAC}$ chắn cung $BC$ nhỏ. Biết số đo cung $BC$ bằng $80^\circ$. Tính số đo góc $\widehat{BAC}$.
+Bước 1. Áp dụng tính chất, số đo góc nội tiếp bằng nửa số đo cung bị chắn.
+Bước 2. Ta tính được góc $\widehat{BAC} = \frac{80^\circ}{2} = 40^\circ$.
+
+### toan-9-2-lesson-28 | Bài 28 Đường tròn ngoại tiếp và đường tròn nội tiếp của một tam giác
+Kiến thức cần nhớ
+Em hãy tưởng tượng mình đang vẽ khung sắt hình tròn bao quanh hoặc nằm gọn trong một tấm bìa hình tam giác. Để làm điều này chính xác, em cần dùng các đường đặc biệt của tam giác. Đường tròn ngoại tiếp tam giác đi qua ba đỉnh của tam giác, có tâm là giao điểm của ba đường trung trực. Đường tròn nội tiếp tam giác tiếp xúc với ba cạnh của tam giác, có tâm là giao điểm của ba đường phân giác trong. Bán kính đường tròn ngoại tiếp kí hiệu là $R$, còn bán kính đường tròn nội tiếp kí hiệu là $r$. Tâm đường tròn ngoại tiếp có thể nằm trong, nằm ngoài hoặc trên cạnh huyền nếu là tam giác vuông. Tâm đường tròn nội tiếp luôn nằm ở miền trong của tam giác. Khi giải toán, em cần nhớ tính chất của đường trung trực là cách đều ba đỉnh, và tính chất của đường phân giác là cách đều ba cạnh.
+Ví dụ
+**Ví dụ 1.** Cho tam giác $ABC$ có giao điểm ba đường trung trực là điểm $O$. Biết khoảng cách từ $O$ đến đỉnh $A$ là $5$ cm. Tính bán kính đường tròn ngoại tiếp tam giác $ABC$.
+Bước 1. Xác định đường tròn ngoại tiếp tam giác $ABC$ có tâm $O$ đi qua ba đỉnh $A$, $B$, $C$.
+Bước 2. Bán kính đường tròn ngoại tiếp chính là khoảng cách từ tâm $O$ đến các đỉnh, vậy bán kính $R = OA = 5$ cm.
+
+### toan-9-2-lesson-29 | Bài 29 Tứ giác nội tiếp
+Kiến thức cần nhớ
+Em hãy tưởng tượng vẽ một hình tròn và đặt bốn đỉnh của một chiếc diều nằm chính xác trên đường tròn đó. Tứ giác có bốn đỉnh nằm trên một đường tròn được gọi là tứ giác nội tiếp đường tròn. Trong một tứ giác nội tiếp, tổng số đo của hai góc đối diện luôn bằng $180^\circ$. Điều này có nghĩa là nếu em biết số đo của một góc, em dễ dàng tính được số đo góc đối diện với nó bằng cách lấy $180^\circ$ trừ đi số đo góc đó.
+Ví dụ
+**Ví dụ 1.** Cho tứ giác $ABCD$ nội tiếp đường tròn và biết góc $\widehat{A} = 70^\circ$. Tính số đo góc $\widehat{C}$.
+Bước 1. Xác định hai góc đối diện trong tứ giác nội tiếp $ABCD$ là góc $\widehat{A}$ và góc $\widehat{C}$.
+Bước 2. Áp dụng tính chất tổng hai góc đối bằng $180^\circ$, ta có $\widehat{C} = 180^\circ - \widehat{A} = 180^\circ - 70^\circ = 110^\circ$.
+**Ví dụ 2.** Cho tứ giác $MNPQ$ nội tiếp đường tròn có góc $\widehat{N} = 85^\circ$. Tính số đo góc $\widehat{P}$.
+Bước 1. Xác định góc $\widehat{N}$ và góc $\widehat{P}$ là hai góc đối diện nhau của tứ giác nội tiếp.
+Bước 2. Tính số đo góc $\widehat{P}$ bằng phép trừ $180^\circ - 85^\circ = 95^\circ$.
+
+### toan-9-2-lesson-30 | Bài 30 Đa giác đều
+Kiến thức cần nhớ
+Em hãy quan sát chiếc biển báo hình tam giác đều trên đường phố, em có biết các cạnh và các góc của nó có điểm gì đặc biệt không. Đa giác đều là hình có tất cả các cạnh bằng nhau và tất cả các góc bằng nhau. 
+- Đa giác đều có các cạnh dài bằng nhau và các góc trong bằng nhau.
+- Tam giác đều là đa giác đều ba cạnh, hình vuông là đa giác đều bốn cạnh.
+- Công thức tính số đo mỗi góc trong của một đa giác đều $n$ cạnh là $\frac{(n - 2) \cdot 180^{\circ}}{n}$.
+- Tâm của đa giác đều là điểm cách đều tất cả các đỉnh và tất cả các cạnh của đa giác đó.
+Ví dụ
+**Ví dụ 1.** Tính số đo mỗi góc trong của một lục giác đều.
+Bước 1. Xác định số cạnh của lục giác đều là $n = 6$.
+Bước 2. Áp dụng công thức, ta có số đo mỗi góc trong là $\frac{(6 - 2) \cdot 180^{\circ}}{6} = 120^{\circ}$.
+**Ví dụ 2.** Tính số đo mỗi góc trong của một hình vuông.
+Bước 1. Xác định số cạnh của hình vuông là $n = 4$.
+Bước 2. Áp dụng công thức, ta có số đo mỗi góc trong là $\frac{(4 - 2) \cdot 180^{\circ}}{4} = 90^{\circ}$.
+
+### toan-9-2-lesson-31 | Bài 31 Hình trụ và hình nón
+Kiến thức cần nhớ
+Em hãy tưởng tượng khi quay một hình chữ nhật quanh một cạnh cố định, ta sẽ tạo ra một hình khối tròn xoay quen thuộc trong đời sống. 
+- Hình trụ: Được tạo bởi hai đáy là hai hình tròn bằng nhau song song và mặt xung quanh nối liền. Diện tích xung quanh hình trụ tính bằng công thức $S_{xq} = 2 \pi r h$, với $r$ là bán kính đáy và $h$ là chiều cao. Thể tích hình trụ tính bằng công thức $V = \pi r^2 h$.
+- Hình nón: Có một đáy là hình tròn và một mặt xung quanh chóp nhọn ở đỉnh. Diện tích xung quanh hình nón tính bằng công thức $S_{xq} = \pi r l$, với $r$ là bán kính đáy và $l$ là độ dài đường sinh. Thể tích hình nón tính bằng công thức $V = \frac{1}{3} \pi r^2 h$.
+Ví dụ
+**Ví dụ 1.** Tính thể tích hình trụ có bán kính đáy $r = 3\text{ cm}$ và chiều cao $h = 5\text{ cm}$.
+Bước 1. Áp dụng công thức tính thể tích hình trụ $V = \pi r^2 h$.
+Bước 2. Thay số vào ta có $V = \pi \cdot 3^2 \cdot 5 = 45\pi\text{ cm}^3$.
+**Ví dụ 2.** Tính diện tích xung quanh hình nón có bán kính đáy $r = 4\text{ cm}$ và đường sinh $l = 6\text{ cm}$.
+Bước 1. Áp dụng công thức diện tích xung quanh hình nón $S_{xq} = \pi r l$.
+Bước 2. Thay số vào ta được $S_{xq} = \pi \cdot 4 \cdot 6 = 24\pi\text{ cm}^2$.
+
+### toan-9-2-lesson-32 | Bài 32 Hình cầu
+Kiến thức cần nhớ
+Khi em bơm căng một quả bóng đá tròn đều, bề mặt và phần không gian bên trong quả bóng gợi lên hình ảnh của mặt cầu và hình cầu trong toán học.
+- Mặt cầu tâm $O$, bán kính $R$ là tập hợp các điểm trong không gian cách điểm $O$ cố định một khoảng cách bằng $R$.
+- Hình cầu là phần không gian được giới hạn bởi mặt cầu.
+- Khi cắt hình cầu bởi một mặt phẳng, phần cắt được luôn là một hình tròn.
+- Công thức tính diện tích mặt cầu: $S = 4\pi R^2$ với $R$ là bán kính.
+- Công thức tính thể tích hình cầu: $V = \frac{4}{3}\pi R^3$ với $R$ là bán kính.
+Ví dụ
+**Ví dụ 1.** Tính diện tích mặt cầu có bán kính $R = 3\text{ cm}$.
+Bước 1. Áp dụng công thức diện tích mặt cầu $S = 4\pi R^2$.
+Bước 2. Thay số vào ta có $S = 4 \cdot \pi \cdot 3^2 = 36\pi\text{ cm}^2$.
+**Ví dụ 2.** Tính thể tích hình cầu có bán kính $R = 3\text{ cm}$.
+Bước 1. Áp dụng công thức thể tích hình cầu $V = \frac{4}{3}\pi R^3$.
+Bước 2. Thay số vào ta có $V = \frac{4}{3} \cdot \pi \cdot 3^3 = 36\pi\text{ cm}^3$.
+
+### toan-9-2-item-028 |  Giải phương trình, hệ phương trình và vẽ đồ thị hàm số với phần mềm GeoGebra
+Kiến thức cần nhớ
+Em muốn kiểm tra nhanh nghiệm của hệ phương trình hay xem đồ thị hàm số trông như thế nào mà không cần vẽ tay thì làm thế nào nhỉ. Phần mềm GeoGebra sẽ giúp em làm việc đó rất nhanh chóng.
+- Khởi động phần mềm GeoGebra, chọn hiển thị vùng nhìn đại số và vùng nhìn hình học.
+- Để giải phương trình, em gõ trực tiếp phương trình vào thanh nhập lệnh.
+- Để vẽ đồ thị hàm số dạng $y = ax + b$, em gõ biểu thức hàm số vào thanh nhập lệnh, phần mềm sẽ tự động vẽ đường thẳng tương ứng.
+- Để tìm giao điểm của hai đồ thị, em dùng lệnh giao điểm hoặc nhấp chuột vào điểm cắt nhau của hai đường thẳng trên màn hình.
+Ví dụ
+**Ví dụ 1.** Em hãy dùng phần mềm GeoGebra để tìm nghiệm của hệ phương trình $\begin{cases} x + y = 3 \\ 2x - y = 0 \end{cases}$.
+Bước 1. Mở phần mềm GeoGebra, tại thanh nhập lệnh phía dưới, em gõ phương trình thứ nhất là $x + y = 3$ rồi ấn phím enter.
+Bước 2. Tiếp tục gõ phương trình thứ hai là $2x - y = 0$ vào thanh nhập lệnh rồi ấn enter để hiện ra đường thẳng thứ hai.
+Bước 3. Dùng công cụ tìm giao điểm của hai đường thẳng, em nhấn chọn lần lượt hai đồ thị vừa vẽ, màn hình sẽ hiển thị điểm giao nhau có tọa độ là $(1, 2)$, đó chính là nghiệm của hệ phương trình.
+
+### toan-9-2-item-029 |  Vẽ hình đơn giản với phần mềm GeoGebra
+Kiến thức cần nhớ
+Em muốn vẽ hình học nhanh chóng và chính xác mà không cần dùng thước hay compa thì làm thế nào nhỉ. Phần mềm GeoGebra chính là công cụ hỗ trợ rất tốt cho việc này. Khởi động phần mềm, em sẽ thấy màn hình chính gồm vùng làm việc để vẽ hình và thanh công cụ chứa các biểu tượng điểm, đường thẳng, đường tròn. Để vẽ một đoạn thẳng, em chọn công cụ đoạn thẳng trên thanh menu rồi nhấp chuột vào hai điểm bất kỳ trên màn hình. Để vẽ đường tròn, em chọn công cụ đường tròn, nhấp chuột chọn tâm và kéo ra một điểm trên bán kính mong muốn. Em cũng có thể dùng công cụ đa giác để vẽ các hình tam giác hoặc tứ giác bằng cách nối các đỉnh lại với nhau. Các lệnh này giúp em tạo ra các hình vẽ trực quan, phục vụ tốt cho việc học hình học ở cấp Trung học cơ sở.
+Ví dụ
+**Ví dụ 1.** Em hãy nêu các bước cơ bản để vẽ một hình tam giác đơn giản bằng phần mềm GeoGebra.
+Bước 1. Mở phần mềm GeoGebra, chọn công cụ Đoạn thẳng trên thanh công cụ và nhấp chuột vẽ cạnh đáy của tam giác.
+Bước 2. Chọn tiếp công cụ Đoạn thẳng, nối từ hai đầu mút của cạnh đáy đến một điểm mới trên màn hình để tạo thành ba cạnh của tam giác.
+
+### toan-9-2-item-030 |  Xác định tần số, tần số tương đối, vẽ các biểu đồ biểu diễn bảng tần số, tần số tương đối bằng Excel
+Kiến thức cần nhớ
+Em muốn vẽ biểu đồ cho điểm số của các bạn trong lớp một cách nhanh chóng thì làm thế nào nhỉ.
+- Mở phần mềm Excel và nhập bảng số liệu thống kê vào các ô tính.
+- Dùng hàm tính tần số hoặc tự nhập số liệu vào bảng thống kê tần số và tần số tương đối.
+- Bôi đen bảng số liệu, chọn thẻ Insert trên thanh công cụ để bắt đầu vẽ biểu đồ.
+- Chọn dạng biểu đồ cột (Column) hoặc biểu đồ hình quạt tròn (Pie) phù hợp với yêu cầu.
+- Đặt tên cho biểu đồ và chỉnh sửa màu sắc, nhãn tên để người xem dễ dàng đọc hiểu.
+Ví dụ
+**Ví dụ 1.** Em hãy vẽ biểu đồ cột thể hiện bảng tần số số lượng học sinh đạt điểm giỏi của các tổ.
+Bước 1. Nhập bảng tần số gồm hai hàng là điểm số và số lượng học sinh vào trang tính Excel.
+Bước 2. Bôi đen toàn bộ bảng số liệu vừa nhập bằng chuột máy tính.
+Bước 3. Nhấp vào thẻ Insert trên thanh công cụ, chọn mục Insert Column Chart và chọn kiểu biểu đồ cột mong muốn.
+
+### toan-9-2-item-031 |  Gene trội trong các thế hệ lai
+Kiến thức cần nhớ
+Khi em quan sát các thế hệ cây đậu Hà Lan trong thí nghiệm của Men-đen, tỉ lệ các tính trạng xuất hiện thường tuân theo quy luật toán học rất chặt chẽ.
+- Gene trội là gene biểu hiện tính trạng ra bên ngoài ngay cả khi ở trạng thái dị hợp tử.
+- Gene lặn là gene chỉ biểu hiện tính trạng khi ở trạng thái đồng hợp tử.
+- Tỉ lệ phân ly kiểu hình ở thế hệ lai thứ hai thường xấp xỉ $3:1$ đối với một cặp tính trạng tương phản.
+- Xác suất xuất hiện một tính trạng được tính bằng tỉ số giữa số cây mang tính trạng đó và tổng số cây trong quần thể.
+Ví dụ
+**Ví dụ 1.** Trong một phép lai giữa hai cây đậu thuần chủng khác nhau về một cặp tính trạng, thế hệ thứ hai thu được tổng số $400$ cây, trong đó có $300$ cây mang tính trạng trội và $100$ cây mang tính trạng lặn. Hãy tính tần số xuất hiện của cây mang gene trội.
+Bước 1. Xác định tổng số cây thu được là $N = 400$ và số cây mang tính trạng trội là $k = 300$.
+Bước 2. Tính tỉ lệ phần trăm hoặc tần số tương đối bằng cách lấy số cây mang tính trạng trội chia cho tổng số cây, ta có $\frac{300}{400} = 0,75$ hay $75\%$.

@@ -1,0 +1,105 @@
+Phương pháp tìm hiểu tự nhiên | khtn-7-1-lesson-1 | DU | -
+Kĩ năng tiến trình: quan sát, phân loại, liên kết, đo, dự báo | khtn-7-1-lesson-1 | DU | -
+Sử dụng một số dụng cụ đo trong KHTN 7 | khtn-7-1-lesson-1, khtn-7-1-lesson-9 | DU | -
+Làm được báo cáo, thuyết trình | khtn-7-1-lesson-1 | MONG | Có cấu trúc báo cáo; thiếu kĩ năng thuyết trình: bố cục slide, cách nói, trả lời câu hỏi; thêm mẫu báo cáo
+Mô hình nguyên tử Rutherford - Bohr (electron trong các lớp vỏ) | khtn-7-1-lesson-2 | DU | -
+Khối lượng nguyên tử theo đơn vị amu | khtn-7-1-lesson-2 | DU | -
+Khái niệm nguyên tố hoá học và kí hiệu nguyên tố hoá học | khtn-7-1-lesson-3 | DU | -
+Viết công thức hoá học và đọc tên của 20 nguyên tố đầu tiên | khtn-7-1-lesson-3 | MONG | Chỉ có vài nguyên tố; thêm bảng đầy đủ 20 nguyên tố đầu (tên, kí hiệu, khối lượng, cách đọc) và bài tập tra
+Nguyên tắc xây dựng bảng tuần hoàn | khtn-7-1-lesson-4 | DU | -
+Cấu tạo bảng tuần hoàn: ô, nhóm, chu kì | khtn-7-1-lesson-4 | DU | -
+Dùng bảng tuần hoàn chỉ ra kim loại, phi kim, khí hiếm | khtn-7-1-lesson-4 | DU | -
+Khái niệm phân tử, đơn chất, hợp chất; ví dụ | khtn-7-1-lesson-5 | DU | -
+Tính khối lượng phân tử theo amu | khtn-7-1-lesson-5 | DU | -
+Mô hình electron của khí hiếm; liên kết cộng hoá trị: H2, Cl2, NH3, H2O, CO2, N2 | khtn-7-1-lesson-6 | MONG | Chỉ có H2; thêm sơ đồ dùng chung electron của Cl2, N2, H2O, NH3, CO2 và cấu hình khí hiếm (He, Ne, Ar)
+Sự hình thành liên kết ion theo nguyên tắc cho nhận electron: NaCl, MgO | khtn-7-1-lesson-6 | MONG | Chỉ có ví dụ Na-F; thêm sơ đồ hình thành NaCl, MgO và cách viết ion có lớp vỏ khí hiếm
+Khác nhau về tính chất giữa chất ion và chất cộng hoá trị | khtn-7-1-lesson-6 | MONG | Có thể rắn, nóng chảy cao, dẫn điện kém; thiếu độ tan, dẫn điện khi nóng chảy hoặc hoà tan; thêm bảng so sánh
+Khái niệm hoá trị (chất cộng hoá trị) | khtn-7-1-lesson-7 | DU | -
+Cách viết công thức hoá học; công thức chất và hợp chất đơn giản | khtn-7-1-lesson-7 | DU | -
+Mối liên hệ giữa hoá trị của nguyên tố với công thức hoá học | khtn-7-1-lesson-7 | DU | -
+Tính phần trăm nguyên tố trong hợp chất khi biết công thức | khtn-7-1-lesson-7 | DU | -
+Xác định công thức hợp chất từ phần trăm nguyên tố và khối lượng phân tử | khtn-7-1-lesson-7 | THIEU | Thêm cách lập tỉ lệ khối lượng nguyên tử/phần trăm, tìm số nguyên tử mỗi nguyên tố với khối lượng phân tử; ví dụ và bài tập
+Ý nghĩa vật lí của tốc độ; v = s/t | khtn-7-1-lesson-8 | DU | -
+Liệt kê các đơn vị đo tốc độ thường dùng | khtn-7-1-lesson-8 | DU | -
+Cách đo tốc độ bằng đồng hồ bấm giây, cổng quang điện; thiết bị bắn tốc độ | khtn-7-1-lesson-9 | DU | -
+Vẽ đồ thị quãng đường - thời gian cho chuyển động thẳng | khtn-7-1-lesson-10 | DU | -
+Từ đồ thị quãng đường - thời gian tìm quãng đường, tốc độ, thời gian | khtn-7-1-lesson-10 | MONG | Có đọc quãng đường, thời gian; thiếu tính tốc độ từ độ dốc đồ thị và ví dụ nhiều đoạn chuyển động
+Thảo luận ảnh hưởng của tốc độ trong an toàn giao thông | khtn-7-1-lesson-11 | DU | -
+Thí nghiệm tạo sóng âm chứng tỏ truyền được trong chất rắn, lỏng, khí | khtn-7-1-lesson-12 | MONG | Có nêu kết luận nhưng thiếu thí nghiệm (gảy đàn, gõ thanh kim loại, âm trong nước) với các bước
+Giải thích sự truyền sóng âm trong không khí | khtn-7-1-lesson-12 | DU | -
+Từ hình ảnh hoặc đồ thị xác định biên độ và tần số sóng âm | khtn-7-1-lesson-13 | MONG | Thêm cách đọc biên độ, chu kì, tần số từ đồ thị dao động kí và ví dụ số
+Đơn vị của tần số là hertz (Hz) | khtn-7-1-lesson-13 | DU | -
+Độ to của âm liên quan biên độ âm | khtn-7-1-lesson-13 | DU | -
+Độ cao của âm liên hệ với tần số; dùng nhạc cụ, dao động kí | khtn-7-1-lesson-13 | MONG | Thêm thí nghiệm thước thép, đàn, dao động kí; phạm vi tần số nghe được (hạ âm, siêu âm)
+Ví dụ vật phản xạ âm tốt, vật phản xạ âm kém | khtn-7-1-lesson-14 | DU | -
+Giải thích hiện tượng sóng âm; phương án hạn chế tiếng ồn | khtn-7-1-lesson-14 | DU | -
+Thí nghiệm thu năng lượng ánh sáng; ánh sáng là một dạng năng lượng | khtn-7-1-lesson-15 | DU | -
+Thí nghiệm tạo mô hình tia sáng bằng chùm sáng hẹp song song | khtn-7-1-lesson-15 | DU | -
+Vẽ vùng tối do nguồn sáng rộng và do nguồn sáng hẹp | khtn-7-1-lesson-15 | MONG | Chỉ nhắc nguồn rộng; thêm hình vẽ vùng tối và vùng nửa tối với nguồn hẹp, kèm cách vẽ
+Phân biệt phản xạ và phản xạ khuếch tán | khtn-7-1-lesson-16 | DU | -
+Vẽ hình tia tới, tia phản xạ, pháp tuyến, góc tới, góc phản xạ, mặt phẳng tới, ảnh | khtn-7-1-lesson-16, khtn-7-1-lesson-17 | DU | -
+Thí nghiệm rút ra và phát biểu định luật phản xạ ánh sáng | khtn-7-1-lesson-16 | MONG | Có phát biểu định luật; thiếu thí nghiệm đo góc tới, góc phản xạ bằng gương phẳng và bảng số liệu
+Tính chất ảnh qua gương phẳng; dựng ảnh của vật | khtn-7-1-lesson-17 | DU | -
+Vận dụng định luật phản xạ ánh sáng trong trường hợp đơn giản | khtn-7-1-lesson-16, khtn-7-1-lesson-17 | DU | -
+Thí nghiệm tác dụng của nam châm với các vật liệu khác nhau | khtn-7-1-lesson-18 | DU | -
+Thí nghiệm sự định hướng của thanh nam châm, xác định cực Bắc, cực Nam | khtn-7-1-lesson-18 | DU | -
+Từ trường là vùng không gian quanh nam châm hoặc dây dẫn có dòng điện | khtn-7-1-lesson-19 | DU | -
+Khái niệm từ phổ; tạo từ phổ bằng mạt sắt và nam châm | khtn-7-1-lesson-19 | MONG | Thêm các bước rải mạt sắt trên tấm nhựa, gõ nhẹ, quan sát và vẽ từ phổ
+Khái niệm đường sức từ; vẽ đường sức từ quanh thanh nam châm | khtn-7-1-lesson-19 | DU | -
+Trái Đất có từ trường; cực Bắc địa từ khác cực Bắc địa lí | khtn-7-1-lesson-19 | MONG | Chỉ nhắc ngắn; thêm hình từ trường Trái Đất, độ lệch giữa cực địa từ và cực địa lí, lệch từ
+Chế tạo nam châm điện đơn giản; thay đổi từ trường bằng dòng điện | khtn-7-1-lesson-20 | DU | -
+Sử dụng la bàn để tìm hướng địa lí | khtn-7-1-lesson-19 | DU | -
+Khái niệm trao đổi chất và chuyển hoá năng lượng | khtn-7-1-lesson-21 | DU | -
+Vai trò trao đổi chất và chuyển hoá năng lượng trong cơ thể | khtn-7-1-lesson-21 | DU | -
+Quang hợp: lá cây, khái niệm, nguyên liệu, sản phẩm, phương trình chữ, sơ đồ | khtn-7-2-lesson-22 | DU | -
+Giải thích ý nghĩa thực tiễn của trồng và bảo vệ cây xanh | khtn-7-2-lesson-22 | MONG | Thêm điều hoà không khí, giảm CO2, cung cấp thức ăn và O2, chống xói mòn; kết nối với việc trồng cây
+Khái niệm hô hấp tế bào; phương trình chữ hô hấp | khtn-7-2-lesson-25 | DU | -
+Các yếu tố chủ yếu ảnh hưởng đến quang hợp, hô hấp tế bào | khtn-7-2-lesson-23, khtn-7-2-lesson-26 | DU | -
+Vận dụng hô hấp tế bào trong thực tiễn: bảo quản hạt phơi khô | khtn-7-2-lesson-26 | DU | -
+Thí nghiệm chứng minh quang hợp ở cây xanh | khtn-7-2-lesson-24 | DU | -
+Thí nghiệm hô hấp tế bào ở thực vật qua hạt nảy mầm | khtn-7-2-lesson-27 | DU | -
+Trao đổi khí qua khí khổng của lá | khtn-7-2-lesson-28 | DU | -
+Cấu tạo khí khổng và chức năng | khtn-7-2-lesson-28 | DU | -
+Con đường đi của khí qua các cơ quan hệ hô hấp ở người | khtn-7-2-lesson-28 | DU | -
+Vai trò của nước và chất dinh dưỡng đối với cơ thể sinh vật | khtn-7-2-lesson-29 | DU | -
+Thành phần hoá học, cấu trúc, tính chất của nước | khtn-7-2-lesson-29 | DU | -
+Con đường hấp thụ, vận chuyển nước và khoáng của cây | khtn-7-2-lesson-30 | DU | -
+Phân biệt vận chuyển trong mạch gỗ (đi lên) và mạch rây (đi xuống) | khtn-7-2-lesson-30 | DU | -
+Vai trò thoát hơi nước ở lá và đóng mở khí khổng | khtn-7-2-lesson-30, khtn-7-2-lesson-28 | DU | -
+Yếu tố chủ yếu ảnh hưởng đến trao đổi nước và dinh dưỡng ở thực vật | khtn-7-2-lesson-30 | DU | -
+Thí nghiệm chứng minh thân vận chuyển nước và lá thoát hơi nước | khtn-7-2-lesson-32 | DU | -
+Con đường trao đổi nước và nhu cầu sử dụng nước ở động vật (người) | khtn-7-2-lesson-31 | MONG | Có đường vào và ra của nước; thiếu nhu cầu nước theo tuổi, hoạt động (khoảng lít/ngày) và hậu quả thiếu nước
+Con đường thu nhận và tiêu hoá thức ăn trong ống tiêu hoá (người) | khtn-7-2-lesson-31 | DU | -
+Vận chuyển các chất ở động vật; hai vòng tuần hoàn ở người | khtn-7-2-lesson-31 | MONG | Mô tả sơ lược; thêm sơ đồ tim, động mạch, tĩnh mạch, mao mạch, máu đỏ thẫm và đỏ tươi qua hai vòng
+Vận dụng trao đổi chất ở thực vật: tưới nước, bón phân hợp lí | khtn-7-2-lesson-30 | DU | -
+Vận dụng trao đổi chất ở động vật: dinh dưỡng, vệ sinh ăn uống | khtn-7-2-lesson-31, khtn-7-2-lesson-29 | MONG | Thêm khẩu phần cân đối, an toàn thực phẩm, rửa tay, bệnh đường tiêu hoá và cách phòng
+Khái niệm cảm ứng ở sinh vật; ví dụ ở thực vật và động vật | khtn-7-2-lesson-33 | DU | -
+Vai trò cảm ứng đối với sinh vật | khtn-7-2-lesson-33 | DU | -
+Cách làm thí nghiệm chứng minh cảm ứng ở thực vật: hướng sáng, nước, tiếp xúc | khtn-7-2-lesson-35 | DU | -
+Khái niệm tập tính ở động vật; ví dụ | khtn-7-2-lesson-33 | DU | -
+Vai trò của tập tính đối với động vật | khtn-7-2-lesson-33 | DU | -
+Thực hành quan sát, ghi chép, trình bày tập tính động vật | khtn-7-2-lesson-35 | MONG | Chỉ gợi ý quan sát ngoài lớp; thêm mẫu bảng ghi chép tập tính, thời gian quan sát, cách trình bày kết quả
+Vận dụng cảm ứng giải thích hiện tượng thực tiễn: học tập, chăn nuôi, trồng trọt | khtn-7-2-lesson-34 | DU | -
+Khái niệm sinh trưởng và phát triển; quan hệ giữa chúng | khtn-7-2-lesson-36 | DU | -
+Thí nghiệm chứng minh cây có sinh trưởng | khtn-7-2-lesson-38 | DU | -
+Mô phân sinh trên sơ đồ cắt ngang thân cây Hai lá mầm; chức năng | khtn-7-2-lesson-36 | MONG | Có mô phân sinh đỉnh, bên; thiếu sơ đồ cắt ngang thân cây Hai lá mầm để chỉ vị trí mô phân sinh
+Giai đoạn sinh trưởng và phát triển qua vòng đời thực vật và động vật | khtn-7-2-lesson-36 | DU | -
+Các nhân tố ảnh hưởng đến sinh trưởng, phát triển: nhiệt độ, ánh sáng, nước, dinh dưỡng | khtn-7-2-lesson-37 | DU | -
+Ứng dụng sinh trưởng và phát triển: chất kích thích, điều khiển môi trường | khtn-7-2-lesson-37 | MONG | Có điều khiển môi trường; thiếu chất kích thích sinh trưởng (auxin, hormone) và ứng dụng thực tế
+Vận dụng giải thích: tiêu diệt muỗi giai đoạn ấu trùng, phòng trừ sâu bệnh, chăn nuôi | khtn-7-2-lesson-37 | MONG | Có sâu non của bướm; thiếu vòng đời muỗi, diệt lăng quăng, và ví dụ chăn nuôi cụ thể
+Thực hành quan sát, mô tả sinh trưởng, phát triển ở thực vật, động vật | khtn-7-2-lesson-38 | DU | -
+Khái niệm sinh sản ở sinh vật | khtn-7-2-lesson-39, khtn-7-2-lesson-40 | MONG | Chưa có bài hay đoạn nêu khái niệm sinh sản chung và vai trò duy trì nòi giống; thêm vào đầu bài 39
+Khái niệm sinh sản vô tính | khtn-7-2-lesson-39 | DU | -
+Phân biệt các hình thức sinh sản sinh dưỡng ở thực vật | khtn-7-2-lesson-39 | MONG | Mới có củ khoai tây, rau má; thêm thân bò, thân rễ, lá (thuốc bỏng), chiết, giâm, ghép, kèm hình ảnh và ví dụ
+Phân biệt các hình thức sinh sản vô tính ở động vật | khtn-7-2-lesson-39 | DU | -
+Vai trò của sinh sản vô tính trong thực tiễn | khtn-7-2-lesson-39 | MONG | Mới có tăng số lượng và giữ đặc tính; thêm ý nghĩa với trồng trọt, chăn nuôi, hạn chế như thiếu đa dạng di truyền
+Ứng dụng sinh sản vô tính: nhân giống vô tính cây, nuôi cấy mô | khtn-7-2-lesson-39 | THIEU | Thêm giâm, chiết, ghép cành, nuôi cấy mô (các bước, ưu điểm) và ví dụ ứng dụng thực tế
+Khái niệm sinh sản hữu tính; phân biệt vô tính và hữu tính | khtn-7-2-lesson-40 | MONG | Có khái niệm hữu tính; thêm bảng so sánh hai hình thức (giao tử, số cơ thể mẹ, đặc điểm con, ví dụ)
+Bộ phận hoa lưỡng tính; phân biệt hoa đơn tính | khtn-7-2-lesson-40 | THIEU | Thêm cấu tạo hoa (nhị, nhuỵ, cánh, đài), hoa lưỡng tính, hoa đơn tính, hình vẽ và ví dụ bí, ngô
+Thụ phấn; thụ tinh và lớn lên của quả | khtn-7-2-lesson-40 | MONG | Có thụ phấn, thụ tinh sơ lược; thiếu tự thụ, giao phấn, thụ phấn nhờ gió, côn trùng, và hình thành quả, hạt
+Sinh sản hữu tính ở động vật đẻ con và đẻ trứng | khtn-7-2-lesson-40 | MONG | Chỉ có ví dụ gà; thêm động vật đẻ con (thú, người), thụ tinh ngoài ở cá, ếch, và so sánh đẻ trứng với đẻ con
+Vai trò sinh sản hữu tính và ứng dụng trong thực tiễn | khtn-7-2-lesson-40 | MONG | Có đa dạng di truyền; thêm ứng dụng lai giống tạo giống mới cho cây trồng, vật nuôi
+Yếu tố ảnh hưởng đến sinh sản và điều hoà, điều khiển sinh sản | khtn-7-2-lesson-41 | DU | -
+Thụ phấn nhân tạo, điều khiển số con, giới tính trong thực tiễn đời sống và chăn nuôi | khtn-7-2-lesson-41 | MONG | Chỉ có thụ tinh nhân tạo và chiếu sáng; thêm thụ phấn nhân tạo ở cây, điều khiển số con, giới tính
+Giải thích vì sao phải bảo vệ côn trùng thụ phấn cho cây | khtn-7-2-lesson-41 | THIEU | Thêm vai trò ong, bướm thụ phấn, ảnh hưởng thuốc trừ sâu, và biện pháp bảo vệ
+Chứng minh cơ thể sinh vật là một thể thống nhất qua sơ đồ tế bào - cơ thể - môi trường | khtn-7-2-lesson-42 | MONG | Thiếu sơ đồ quan hệ tế bào - cơ thể - môi trường và quan hệ giữa trao đổi chất, sinh trưởng, cảm ứng, sinh sản

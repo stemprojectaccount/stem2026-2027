@@ -1,0 +1,599 @@
+### toan-8-1-lesson-1 | Bài 1 Đơn thức
+Kiến thức cần nhớ
+Một tấm thẻ hình chữ nhật có chiều dài $x$ cm và chiều rộng $y$ cm. Diện tích của ba tấm như thế là $3xy$ cm². Biểu thức $3xy$ chỉ gồm một tích của một số với các biến, đó là một **đơn thức**.
+Một số, một biến hoặc một tích giữa các số và các biến đều là đơn thức. Khi viết lũy thừa của biến, số mũ phải là số nguyên không âm. Vì vậy $\frac12x^2y$ là đơn thức, còn $\frac xy$ có biến ở mẫu nên không phải đơn thức.
+Trong **đơn thức thu gọn**, mỗi biến xuất hiện một lần dưới dạng một lũy thừa. Chẳng hạn $-4x^2y^3$ có hệ số $-4$, phần biến $x^2y^3$. Bậc của đơn thức khác 0 là tổng số mũ các biến sau khi thu gọn, ở đây bằng $2+3=5$. Số khác 0 có bậc 0, còn đơn thức 0 không có bậc.
+Hai đơn thức có hệ số khác 0 và cùng phần biến sau khi thu gọn gọi là **đồng dạng**. Để cộng hay trừ chúng, cộng hay trừ các hệ số rồi giữ nguyên phần biến.
+Ví dụ
+**Ví dụ 1.** Thu gọn $A=(-2xy^2)\cdot3x^2y$ và tìm bậc.
+- Nhân hai hệ số được $(-2)\cdot3=-6$. Ghép các thừa số cùng biến, $x\cdot x^2=x^3$ và $y^2\cdot y=y^3$.
+- Vậy $A=-6x^3y^3$, có bậc $3+3=6$.
+**Ví dụ 2.** Tính $5x^2y-3yx^2+(-4x^2y)$.
+- Đổi thứ tự thừa số để nhận ra $yx^2=x^2y$. Ba đơn thức cùng phần biến.
+- Cộng các hệ số có dấu, $5-3-4=-2$. Kết quả là $-2x^2y$.
+
+### toan-8-1-lesson-2 | Bài 2 Đa thức
+Kiến thức cần nhớ
+Ghép một hình vuông cạnh $x$ với một hình chữ nhật có hai cạnh $x,y$ sao cho chúng không chồng lên nhau. Tổng diện tích là $x^2+xy$. Đây là một **đa thức** gồm hai hạng tử.
+Đa thức là tổng các đơn thức. Mỗi đơn thức trong tổng gọi là một hạng tử. Khi gặp dấu trừ, hãy coi đó là phép cộng với số đối. Chẳng hạn $x^2-3xy+2$ có ba hạng tử là $x^2$, $-3xy$ và 2. Mỗi đơn thức cũng là một đa thức.
+Đa thức đã thu gọn không còn hai hạng tử nào đồng dạng. Để thu gọn, viết các biến theo thứ tự thống nhất, ghép các hạng tử có cùng phần biến rồi cộng hệ số. Nếu hệ số của một nhóm bằng 0, bỏ nhóm ấy.
+**Bậc của đa thức khác 0** là bậc cao nhất trong các hạng tử sau khi thu gọn. Với mỗi hạng tử, phải cộng số mũ của tất cả biến. Đa thức 0 không có bậc.
+Ví dụ
+**Ví dụ 1.** Thu gọn $P=2x^3y+5xy^2-2yx^3+3xy^2-4$ rồi tìm bậc.
+- Vì $yx^3=x^3y$, hai hạng tử bậc 4 triệt tiêu. Hai hạng tử có phần biến $xy^2$ cộng lại bằng $8xy^2$.
+- Vậy $P=8xy^2-4$. Bậc của hai hạng tử còn lại là 3 và 0, nên $P$ có bậc 3.
+**Ví dụ 2.** Tính $Q=x^2-2xy+y^2$ tại $x=-2$, $y=3$.
+- Thay số có ngoặc, $Q=(-2)^2-2(-2)\cdot3+3^2$.
+- Tính từng hạng tử được $4+12+9=25$. Dấu của hạng tử giữa là dương vì có hai thừa số âm.
+
+### toan-8-1-lesson-3 | Bài 3 Phép cộng và phép trừ đa thức
+Kiến thức cần nhớ
+Hai tấm bìa có diện tích lần lượt là $2xy+x^2$ và $3xy+y^2$. Khi ghép hai tấm không chồng lên nhau, phần $2xy$ và $3xy$ gộp được thành $5xy$, còn $x^2$ và $y^2$ phải giữ riêng.
+Để **cộng hai đa thức**, đặt mỗi đa thức trong ngoặc và nối bằng dấu cộng. Bỏ ngoặc, giữ nguyên dấu của các hạng tử rồi thu gọn. Phép cộng có tính giao hoán và kết hợp nên có thể đưa các hạng tử đồng dạng về cạnh nhau.
+Để **trừ hai đa thức**, giữ nguyên đa thức thứ nhất và cộng với đa thức đối của đa thức thứ hai. Khi bỏ ngoặc có dấu trừ phía trước, đổi dấu từng hạng tử bên trong, kể cả hạng tử tự do.
+Nếu $A-B=C$ thì $A=B+C$. Quan hệ này giúp tìm đa thức chưa biết hoặc kiểm tra lại phép trừ.
+Ví dụ
+**Ví dụ 1.** Cho $P=3x^2-2xy+y$ và $Q=5xy-x^2-4y$. Tính $P+Q$.
+- Nhóm theo phần biến, được $(3x^2-x^2)+(-2xy+5xy)+(y-4y)$.
+- Cộng các hệ số tương ứng, ta có $P+Q=2x^2+3xy-3y$.
+**Ví dụ 2.** Tìm $M$ biết $M+(2ab-b^2+4)=5ab+b^2-1$.
+- Trừ cả hai vế cho đa thức trong ngoặc, $M=5ab+b^2-1-(2ab-b^2+4)$.
+- Bỏ ngoặc được $M=5ab+b^2-1-2ab+b^2-4=3ab+2b^2-5$.
+- Cộng lại với đa thức ban đầu, các hệ số lần lượt là $3+2=5$, $2-1=1$ và $-5+4=-1$. Kết quả khớp với vế phải.
+
+### toan-8-1-lesson-4 | Bài 4 Phép nhân đa thức
+Kiến thức cần nhớ
+Một hình chữ nhật có hai cạnh $x+2$ và $y+3$. Nếu chia một chiều thành hai đoạn $x$ và 2, chiều kia thành $y$ và 3, em được bốn hình chữ nhật nhỏ. Diện tích của chúng là $xy$, $3x$, $2y$ và 6. Vì thế $(x+2)(y+3)=xy+3x+2y+6$.
+Cách chia hình gợi ra quy tắc **nhân từng hạng tử của đa thức này với từng hạng tử của đa thức kia**, sau đó cộng các tích và thu gọn.
+Khi nhân hai đơn thức, nhân các hệ số rồi cộng số mũ riêng cho từng biến. Biến chỉ xuất hiện trong một thừa số thì giữ nguyên số mũ. Chẳng hạn $2x^2y\cdot3xz=6x^3yz$.
+Phép nhân có tính giao hoán và kết hợp. Tính chất phân phối $A(B+C)=AB+AC$ vẫn đúng khi $A,B,C$ là những đa thức nhiều biến.
+Ví dụ
+**Ví dụ 1.** Tính $-3xy(2x^2-4y+1)$.
+- Nhân $-3xy$ lần lượt với $2x^2$, $-4y$ và 1, được $-6x^3y$, $12xy^2$ và $-3xy$.
+- Ba phần biến khác nhau nên kết quả là $-6x^3y+12xy^2-3xy$.
+**Ví dụ 2.** Thu gọn $(2x-y)(x+3y)$ rồi tính tại $x=2$, $y=1$.
+- Phân phối được $2x^2+6xy-xy-3y^2=2x^2+5xy-3y^2$.
+- Thay số vào kết quả, ta được $2\cdot4+5\cdot2-3=15$.
+- Thay trực tiếp vào tích ban đầu cũng được $(4-1)(2+3)=15$.
+
+### toan-8-1-lesson-5 | Bài 5 Phép chia đa thức cho đơn thức
+Kiến thức cần nhớ
+Với hai đa thức $A,B$ và $B$ khác đa thức 0, nếu tìm được đa thức $Q$ sao cho $A=BQ$ thì ta nói $A$ chia hết cho $B$ và viết $A:B=Q$.
+**Chia hai đơn thức khác 0.** Thu gọn mỗi đơn thức. Từng biến xuất hiện trong đơn thức chia phải có mặt trong đơn thức bị chia với số mũ lớn hơn hoặc bằng số mũ tương ứng. Khi đó, chia các hệ số và trừ số mũ của từng biến cùng tên. Nếu hai số mũ bằng nhau, biến đó không còn trong thương.
+**Chia đa thức cho đơn thức.** Thu gọn đa thức trước. Nếu từng hạng tử đều chia hết cho đơn thức chia, ta chia từng hạng tử rồi cộng các thương. Đa thức 0 chia cho đơn thức khác 0 có thương bằng 0.
+Ví dụ
+**Ví dụ 1.** Tính $(12x^3y^2-8x^2y+4xy):(4xy)$.
+- Tất cả các hạng tử đều chứa ít nhất một thừa số $x$ và một thừa số $y$.
+- Chia lần lượt được $3x^2y$, $-2x$ và 1. Vậy thương là $3x^2y-2x+1$.
+- Nhân ngược $4xy(3x^2y-2x+1)$ thu được $12x^3y^2-8x^2y+4xy$.
+**Ví dụ 2.** Hình hộp chữ nhật trong hình có $a=3x$ cm, $b=y$ cm, thể tích $6x^2y+9xy^2$ cm³ và diện tích đáy $3xy$ cm², với $x,y>0$. Tìm chiều cao $AE$.
+- Chia thể tích cho diện tích đáy, ta có $(6x^2y+9xy^2):(3xy)$.
+- Hạng tử thứ nhất cho $2x$, hạng tử thứ hai cho $3y$. Chiều cao bằng $2x+3y$ cm.
+
+### toan-8-1-lesson-6 | Bài 6 Hiệu hai bình phương. Bình phương của một tổng hay một hiệu
+Kiến thức cần nhớ
+Đẳng thức $x+2=5$ chỉ đúng khi $x=3$. Trong khi đó, $(x+2)^2=x^2+4x+4$ đúng với mọi $x$. Một đẳng thức đúng với mọi giá trị của biến trong phạm vi xác định gọi là **hằng đẳng thức**.
+Với hai biểu thức $A,B$, ta có ba công thức.
+- Hiệu hai bình phương, $A^2-B^2=(A-B)(A+B)$.
+- Bình phương của một tổng, $(A+B)^2=A^2+2AB+B^2$.
+- Bình phương của một hiệu, $(A-B)^2=A^2-2AB+B^2$.
+Để nhớ nguồn gốc của $2AB$, hãy nhân $(A+B)(A+B)$. Hai tích $AB$ và $BA$ cộng lại thành $2AB$. Trong tích $(A-B)(A+B)$, hai tích chéo lại là $AB$ và $-AB$ nên triệt tiêu.
+Nếu $A,B$ là độ dài dương và $A>B$, hình minh họa cho thấy diện tích còn lại sau khi cắt đi hình vuông nhỏ bằng diện tích hình chữ nhật có hai cạnh $A-B$ và $A+B$.
+Ví dụ
+**Ví dụ 1.** Khai triển $(3x-2y)^2$.
+- Đặt $A=3x$, $B=2y$. Hai bình phương là $9x^2$ và $4y^2$.
+- Tích gấp đôi là $2\cdot3x\cdot2y=12xy$. Vì trong ngoặc có dấu trừ nên kết quả là $9x^2-12xy+4y^2$.
+**Ví dụ 2.** Tính nhẩm $97\cdot103$.
+- Hai số cách 100 cùng 3 đơn vị. Viết tích thành $(100-3)(100+3)$.
+- Dùng hiệu hai bình phương, được $100^2-3^2=10000-9=9991$.
+
+### toan-8-1-lesson-7 | Bài 7 Lập phương của một tổng. Lập phương của một hiệu
+Kiến thức cần nhớ
+Lập phương của $A+B$ là tích của ba thừa số giống nhau. Hãy nhân hai thừa số đầu trước, ta được $(A+B)^3=(A^2+2AB+B^2)(A+B)$.
+Nhân ngoặc đầu với $A$ cho $A^3+2A^2B+AB^2$. Nhân với $B$ cho $A^2B+2AB^2+B^3$. Khi cộng, hệ số của $A^2B$ là $2+1=3$ và hệ số của $AB^2$ là $1+2=3$.
+- **Lập phương của một tổng** là $(A+B)^3=A^3+3A^2B+3AB^2+B^3$.
+- **Lập phương của một hiệu** là $(A-B)^3=A^3-3A^2B+3AB^2-B^3$.
+Công thức thứ hai nhận được bằng cách thay $B$ bằng $-B$ trong công thức thứ nhất. Các hạng tử chứa lũy thừa bậc lẻ của $B$ đổi dấu. Trong mỗi hạng tử, tổng số mũ của $A$ và $B$ luôn bằng 3.
+Ví dụ
+**Ví dụ 1.** Khai triển $(2x-y)^3$.
+- Chọn $A=2x$, $B=y$. Hai lập phương ở đầu và cuối là $8x^3$ và $y^3$.
+- Tính riêng hai tích trong công thức, $3(2x)^2y=12x^2y$ và $3(2x)y^2=6xy^2$.
+- Ghép theo dấu xen kẽ được $8x^3-12x^2y+6xy^2-y^3$.
+**Ví dụ 2.** Tính nhẩm $21^3$.
+- Viết $21=20+1$. Theo công thức lập phương của tổng, $21^3=20^3+3\cdot20^2+3\cdot20+1$.
+- Cộng lại được $8000+1200+60+1=9261$. Kiểm tra bằng $441\cdot21=9261$.
+
+### toan-8-1-lesson-8 | Bài 8 Tổng và hiệu hai lập phương
+Kiến thức cần nhớ
+Có thể viết $x^3+8$ dưới dạng tích chứa $x+2$ hay không? Nếu nhân $(x+2)(x^2-2x+4)$, ta được $x^3-2x^2+4x+2x^2-4x+8$. Hai cặp hạng tử trái dấu triệt tiêu, chỉ còn $x^3+8$.
+Với hai biểu thức $A,B$, cách nhân trên cho hai hằng đẳng thức.
+- **Tổng hai lập phương** có dạng $A^3+B^3=(A+B)(A^2-AB+B^2)$.
+- **Hiệu hai lập phương** có dạng $A^3-B^3=(A-B)(A^2+AB+B^2)$.
+Trong ngoặc thứ nhất, giữ dấu của tổng hoặc hiệu ban đầu. Trong ngoặc thứ hai, hạng tử $AB$ mang dấu ngược lại, còn hai bình phương luôn mang dấu cộng. Hệ số của tích $AB$ ở đây có độ lớn là 1.
+Khi gặp lũy thừa bậc 6, có thể xem đó là lập phương của một bình phương, chẳng hạn $y^6=(y^2)^3$.
+Ví dụ
+**Ví dụ 1.** Viết $8x^3+27y^3$ thành tích.
+- Nhận ra $8x^3=(2x)^3$ và $27y^3=(3y)^3$.
+- Dùng công thức tổng hai lập phương với $A=2x$, $B=3y$, được $(2x+3y)(4x^2-6xy+9y^2)$.
+**Ví dụ 2.** Tính nhanh $\frac{31^3-30^3}{31-30}$.
+- Viết tử số thành $(31-30)(31^2+31\cdot30+30^2)$.
+- Vì $31-30=1\ne0$, rút gọn được $961+930+900=2791$.
+
+### toan-8-1-lesson-9 | Bài 9 Phân tích đa thức thành nhân tử
+Kiến thức cần nhớ
+Khi nhân $x(x+3)$, ta được $x^2+3x$. Đi theo chiều ngược lại, từ một đa thức viết thành một tích các đa thức khác đa thức hằng, ta đang **phân tích đa thức thành nhân tử**.
+Có thể lần lượt đặt ba câu hỏi khi nhìn vào một đa thức.
+- Các hạng tử có chung thừa số nào? Dùng tính chất phân phối theo chiều ngược, $AB+AC=A(B+C)$. Nhân tử chung có thể là cả một biểu thức như $x+1$.
+- Có nhận ra một hằng đẳng thức không? Chẳng hạn $x^2-6x+9=(x-3)^2$ vì $6x=2\cdot x\cdot3$.
+- Có thể nhóm các hạng tử để làm xuất hiện nhân tử chung không? Khi đặt dấu trừ trước một nhóm, nhớ đổi dấu các hạng tử trong nhóm để giữ nguyên giá trị.
+Sau mỗi bước, xét xem từng nhân tử có thể phân tích tiếp hay không. Cuối cùng nhân ngược để kiểm tra.
+Ví dụ
+**Ví dụ 1.** Phân tích $3x^3-12xy^2$ thành nhân tử.
+- Hai hạng tử có nhân tử chung $3x$. Đặt ra ngoài được $3x(x^2-4y^2)$.
+- Trong ngoặc là hiệu hai bình phương $x^2-(2y)^2$. Kết quả là $3x(x-2y)(x+2y)$.
+**Ví dụ 2.** Tìm $x$ biết $x^2+2x-5x-10=0$.
+- Nhóm hai hạng tử đầu và hai hạng tử cuối, được $x(x+2)-5(x+2)=0$.
+- Đặt nhân tử chung $x+2$, suy ra $(x+2)(x-5)=0$.
+- Một tích bằng 0 khi ít nhất một thừa số bằng 0. Vậy $x=-2$ hoặc $x=5$. Thay lại được $4-4+10-10=0$ và $25+10-25-10=0$.
+
+### toan-8-1-lesson-10 | Bài 10 Tứ giác
+Kiến thức cần nhớ
+Nối lần lượt bốn điểm $A,B,C,D$ rồi trở về $A$. Nếu bốn đoạn $AB,BC,CD,DA$ tạo thành một đường gấp khúc khép kín không tự cắt và không có hai đoạn nào cùng thuộc một đường thẳng, ta được một tứ giác.
+**Tứ giác lồi** luôn nằm về một phía của đường thẳng chứa bất kì cạnh nào của nó. Trong bài này ta xét các tứ giác lồi. Đọc tên các đỉnh theo một vòng quanh hình, có thể theo một trong hai chiều.
+- Hai cạnh cùng chung một đỉnh gọi là hai cạnh kề. Hai cạnh không chung đỉnh là hai cạnh đối.
+- Hai đỉnh không kề nhau là hai đỉnh đối. Đoạn nối hai đỉnh đối gọi là đường chéo. Tứ giác $ABCD$ có hai đường chéo $AC$ và $BD$.
+Để tìm tổng bốn góc, kẻ $BD$. Hai tam giác $ABD$ và $BCD$ mỗi tam giác có tổng ba góc bằng $180^\circ$. Các góc tại $B$ và $D$ được chia thành hai phần. Khi cộng lại, ta được $\widehat A+\widehat B+\widehat C+\widehat D=360^\circ$.
+Ví dụ
+**Ví dụ 1.** Tứ giác $ABCD$ có ba góc ở $A,B,C$ lần lượt bằng $82^\circ,103^\circ,94^\circ$. Tìm góc $D$.
+- Tổng ba góc đã biết là $82^\circ+103^\circ+94^\circ=279^\circ$.
+- Góc còn lại bằng $360^\circ-279^\circ=81^\circ$.
+**Ví dụ 2.** Một tứ giác có hai góc vuông. Trong hai góc còn lại, góc lớn gấp đôi góc nhỏ. Tính hai góc ấy.
+- Tổng hai góc còn lại bằng $360^\circ-2\cdot90^\circ=180^\circ$.
+- Gọi số đo góc nhỏ là $x$. Ta có $x+2x=180^\circ$, suy ra $x=60^\circ$. Góc lớn bằng $120^\circ$.
+
+### toan-8-1-lesson-11 | Bài 11 Hình thang cân
+Kiến thức cần nhớ
+Một tứ giác có hai cạnh đối song song gọi là **hình thang**. Với hình thang $ABCD$ có $AB\parallel CD$, hai cạnh $AB,CD$ là hai đáy, còn $AD,BC$ là hai cạnh bên. Đoạn vuông góc từ $A$ xuống đường thẳng $CD$ là một đường cao. Độ dài đường cao chính là khoảng cách giữa hai đường thẳng chứa đáy.
+Hai góc kề cùng một cạnh bên bù nhau vì chúng là hai góc trong cùng phía tạo bởi một đường cắt hai đường song song. Ví dụ $\widehat A+\widehat D=180^\circ$.
+**Hình thang cân** là hình thang có hai góc kề một đáy bằng nhau. Khi đó hai góc kề đáy còn lại cũng bằng nhau. Hình thang cân có hai cạnh bên bằng nhau và hai đường chéo bằng nhau.
+Để nhận biết, sau khi chứng minh tứ giác là hình thang, em có thể chỉ ra hai góc kề một đáy bằng nhau hoặc hai đường chéo bằng nhau.
+Ví dụ
+**Ví dụ 1.** Hình thang cân $ABCD$ có $AB\parallel CD$ và $\widehat C=68^\circ$. Tìm ba góc kia.
+- Hai góc kề đáy $CD$ bằng nhau nên $\widehat D=68^\circ$.
+- Vì $AD$ cắt hai đáy song song, $\widehat A=180^\circ-68^\circ=112^\circ$.
+- Hai góc kề đáy $AB$ bằng nhau nên $\widehat B=112^\circ$.
+**Ví dụ 2.** Một khung hình thang có hai đáy dài 18 cm và 30 cm. Hai đường chéo dài bằng nhau. Chu vi khung bằng 68 cm. Tính mỗi cạnh bên.
+- Hình thang có hai đường chéo bằng nhau nên là hình thang cân.
+- Tổng hai cạnh bên là $68-18-30=20$ cm. Vì chúng bằng nhau nên mỗi cạnh dài $20:2=10$ cm.
+
+### toan-8-1-lesson-12 | Bài 12 Hình bình hành
+Kiến thức cần nhớ
+Nối hai đầu của hai đoạn thẳng cắt nhau tại trung điểm mỗi đoạn theo thứ tự quanh hình. Tứ giác nhận được là một hình bình hành. Vì sao chỉ cần kiểm tra hai trung điểm?
+**Hình bình hành** là tứ giác có hai cặp cạnh đối song song. Nếu $ABCD$ là hình bình hành thì $AB\parallel CD$ và $AD\parallel BC$. Các cạnh đối bằng nhau, các góc đối bằng nhau, hai góc kề nhau bù nhau. Hai đường chéo cắt nhau tại trung điểm của mỗi đường.
+Có thể thấy các cạnh đối bằng nhau bằng cách kẻ đường chéo $AC$. Hai cặp góc so le trong bằng nhau và cạnh $AC$ chung cho $\triangle ABC=\triangle CDA$ theo góc – cạnh – góc.
+Ngoài định nghĩa, mỗi điều kiện sau đều đủ để nhận biết hình bình hành.
+- Hai cặp cạnh đối bằng nhau.
+- Một cặp cạnh đối vừa song song vừa bằng nhau.
+- Hai cặp góc đối bằng nhau.
+- Hai đường chéo cắt nhau tại trung điểm mỗi đường.
+Ví dụ
+**Ví dụ 1.** Trong hình minh họa, $ABCD$ là hình bình hành, $AC=14$ cm và $BE=5$ cm. Tìm $AE$ và $BD$.
+- Vì $E$ là trung điểm của $AC$ nên $AE=14:2=7$ cm.
+- Vì $E$ cũng là trung điểm của $BD$ nên $BD=2\cdot5=10$ cm. Hai đường chéo ở đây có độ dài khác nhau.
+**Ví dụ 2.** Tứ giác $MNPQ$ có $MN\parallel PQ$, $MN=PQ$ và $\widehat M=72^\circ$. Tính $\widehat P$ và $\widehat N$.
+- Hai cạnh đối $MN,PQ$ vừa song song vừa bằng nhau nên $MNPQ$ là hình bình hành.
+- Góc đối $\widehat P=\widehat M=72^\circ$. Góc kề $\widehat N=180^\circ-72^\circ=108^\circ$.
+
+### toan-8-1-lesson-13 | Bài 13 Hình chữ nhật
+Kiến thức cần nhớ
+Nếu hai thanh thẳng dài bằng nhau được nối tại trung điểm mỗi thanh rồi mở ra thành hình chữ X, bốn đầu mút tạo thành hình gì? Khi hai thanh không trùng nhau, nối bốn đầu theo thứ tự quanh hình sẽ được một hình chữ nhật.
+**Hình chữ nhật** là tứ giác có bốn góc vuông. Chỉ cần biết ba góc vuông vì tổng bốn góc là $360^\circ$. Hình chữ nhật là hình bình hành nên các cạnh đối song song và bằng nhau. Hai đường chéo vừa bằng nhau vừa cắt nhau tại trung điểm của mỗi đường.
+Muốn chứng minh một hình bình hành là hình chữ nhật, có thể chứng minh nó có một góc vuông hoặc có hai đường chéo bằng nhau. Trong câu chuyện hai thanh, giao điểm là trung điểm mỗi thanh nên ta có hình bình hành. Hai thanh dài bằng nhau nên hình bình hành đó là hình chữ nhật.
+Nếu cắt hình chữ nhật theo đường chéo, ta thu được hai tam giác vuông. Trong mỗi tam giác vuông, **trung tuyến ứng với cạnh huyền bằng nửa cạnh huyền**. Đảo lại, nếu một tam giác có trung tuyến bằng nửa cạnh tương ứng thì tam giác vuông tại đỉnh xuất phát của trung tuyến đó.
+Ví dụ
+**Ví dụ 1.** Trong hình chữ nhật $ABCD$, hai đường chéo cắt nhau tại $O$ và $AC=18$ cm. Tính $OD$.
+- Hai đường chéo bằng nhau nên $BD=18$ cm.
+- $O$ là trung điểm $BD$ nên $OD=18:2=9$ cm.
+**Ví dụ 2.** Tam giác $MNP$ có $K$ là trung điểm $NP$, $MK=6$ cm và $NP=12$ cm. Chứng minh tam giác vuông.
+- Vì $K$ là trung điểm nên $MK$ là trung tuyến và $MK=\frac12NP$.
+- Theo dấu hiệu nhận biết tam giác vuông, $\widehat{NMP}=90^\circ$. Cạnh huyền là $NP$.
+
+### toan-8-1-lesson-14 | Bài 14 Hình thoi và hình vuông
+Kiến thức cần nhớ
+Hãy tưởng tượng ghép bốn que dài bằng nhau thành khung tứ giác có thể thay đổi góc. Khi đẩy nghiêng khung, độ dài bốn cạnh vẫn bằng nhau, còn các góc có thể không vuông.
+**Hình thoi** là tứ giác có bốn cạnh bằng nhau. Vì hai cặp cạnh đối bằng nhau nên hình thoi là hình bình hành. Ngoài các tính chất của hình bình hành, hình thoi có hai đường chéo vuông góc với nhau và mỗi đường chéo là phân giác của hai góc mà nó đi qua.
+Muốn chứng minh một hình bình hành là hình thoi, chỉ cần thêm một trong các điều kiện sau.
+- Hai cạnh kề bằng nhau.
+- Hai đường chéo vuông góc.
+- Một đường chéo là phân giác của một góc.
+**Hình vuông** là tứ giác có bốn góc vuông và bốn cạnh bằng nhau. Nó vừa là hình chữ nhật vừa là hình thoi. Vì thế, hai đường chéo của hình vuông bằng nhau, vuông góc và cắt nhau tại trung điểm của mỗi đường.
+Ví dụ
+**Ví dụ 1.** Hình thoi $ABCD$ có $\widehat A=76^\circ$. Tính góc $BAC$ và góc $ABC$.
+- Đường chéo $AC$ chia đôi góc $A$ nên $\widehat{BAC}=76^\circ:2=38^\circ$.
+- Hai góc kề của hình bình hành bù nhau nên $\widehat{ABC}=180^\circ-76^\circ=104^\circ$.
+**Ví dụ 2.** Hình bình hành $MNPQ$ có $MP=NQ$ và $MP\perp NQ$. Chứng minh đó là hình vuông.
+- Hai đường chéo bằng nhau nên hình bình hành là hình chữ nhật.
+- Hai đường chéo vuông góc nên hình bình hành cũng là hình thoi.
+- Vậy tứ giác có bốn góc vuông và bốn cạnh bằng nhau, tức là hình vuông.
+
+### toan-8-1-lesson-15 | Bài 15 Định lí Thalès trong tam giác
+Kiến thức cần nhớ
+Tỉ số hai đoạn thẳng là tỉ số độ dài của chúng khi đo theo cùng đơn vị. Chẳng hạn 30 cm so với 1,2 m có tỉ số $\frac{30}{120}=\frac14$. Nếu $\frac{AB}{CD}=\frac{MN}{PQ}$ thì $AB,CD$ tỉ lệ với $MN,PQ$ theo thứ tự đó.
+Xét tam giác $ABC$ với $M$ nằm giữa $A,B$ và $N$ nằm giữa $A,C$.
+**Định lí Thalès.** Nếu $MN\parallel BC$ thì đường thẳng $MN$ tạo ra trên hai cạnh các đoạn thẳng tương ứng tỉ lệ. Ta có $\frac{AM}{AB}=\frac{AN}{AC}$ và $\frac{AM}{MB}=\frac{AN}{NC}$.
+**Định lí đảo.** Nếu $\frac{AM}{MB}=\frac{AN}{NC}$ thì $MN\parallel BC$. Có thể dùng điều kiện tương đương $\frac{AM}{AB}=\frac{AN}{AC}$.
+**Hệ quả.** Khi $MN\parallel BC$, ba cạnh của tam giác nhỏ tỉ lệ với ba cạnh tương ứng của tam giác ban đầu, nên $\frac{AM}{AB}=\frac{AN}{AC}=\frac{MN}{BC}$.
+Ví dụ
+**Ví dụ 1.** Cho $MN\parallel BC$, $AM=4$ cm, $MB=6$ cm, $AC=15$ cm và $BC=12$ cm. Tính $AN,MN$.
+- Tính $AB=4+6=10$ cm. Tỉ số giữa cạnh nhỏ và cạnh lớn là $\frac4{10}=\frac25$.
+- Suy ra $AN=\frac25\cdot15=6$ cm và $MN=\frac25\cdot12=4{,}8$ cm.
+**Ví dụ 2.** Trong một tam giác khác, $AM=3$, $MB=5$, $AN=6$, $NC=10$, cùng đơn vị. Chứng minh $MN\parallel BC$.
+- So sánh hai tỉ số $\frac{AM}{MB}=\frac35$ và $\frac{AN}{NC}=\frac6{10}=\frac35$.
+- Hai tỉ số bằng nhau và các điểm nằm trên hai cạnh như giả thiết. Theo định lí Thalès đảo, $MN\parallel BC$.
+
+### toan-8-1-lesson-16 | Bài 16 Đường trung bình của tam giác
+Kiến thức cần nhớ
+Trên hai cạnh $AB$ và $AC$ của tam giác $ABC$, lấy lần lượt trung điểm $D$ và $E$. Đoạn $DE$ nối hai trung điểm được gọi là **đường trung bình của tam giác**. Mỗi tam giác có ba đường trung bình vì có ba cách chọn hai trong ba cạnh.
+**Định lí.** Đường trung bình song song với cạnh thứ ba và dài bằng nửa cạnh ấy.
+Để giải thích, từ $AD=DB$ và $AE=EC$ ta có $\frac{AD}{DB}=\frac{AE}{EC}=1$. Theo định lí Thalès đảo, $DE\parallel BC$. Áp dụng hệ quả của định lí Thalès, $\frac{DE}{BC}=\frac{AD}{AB}=\frac12$. Vậy $DE=\frac12BC$.
+Còn nếu chỉ biết $D$ là trung điểm $AB$, ta có thể kẻ đường qua $D$ song song với $BC$, cắt $AC$ tại $E$. Khi ấy $\frac{AE}{AC}=\frac{AD}{AB}=\frac12$, nên $E$ là trung điểm $AC$.
+Ví dụ
+**Ví dụ 1.** Hai đầu $B,C$ của một đoạn cần đo bị ngăn cách bởi bồn hoa. Từ điểm $A$ ngoài đường thẳng $BC$, nhóm học sinh xác định được trung điểm $D,E$ của $AB,AC$. Đo được $DE=3{,}6$ m.
+- Vì $D,E$ là hai trung điểm nên $DE$ là đường trung bình.
+- Khoảng cách cần tìm là $BC=2DE=2\cdot3{,}6=7{,}2$ m.
+**Ví dụ 2.** Trong tam giác $MNP$, $Q$ là trung điểm $MN$. Đường qua $Q$ song song với $NP$ cắt $MP$ tại $R$. Biết $MP=14$ cm và $NP=18$ cm.
+- Theo Thalès, $\frac{MR}{MP}=\frac{MQ}{MN}=\frac12$. Do đó $MR=7$ cm và $R$ là trung điểm $MP$.
+- Đường trung bình $QR$ có độ dài $18:2=9$ cm.
+
+### toan-8-1-lesson-17 | Bài 17 Tính chất đường phân giác của tam giác
+Kiến thức cần nhớ
+Trong tam giác $ABC$, tia phân giác của góc $BAC$ cắt $BC$ tại $D$. Ta biết $\widehat{BAD}=\widehat{DAC}$. Liệu hai đoạn $BD$ và $DC$ cũng bằng nhau?
+**Định lí đường phân giác** cho biết $\frac{BD}{DC}=\frac{AB}{AC}$. Hãy ghép đoạn có đầu mút $B$ với cạnh $AB$, đoạn có đầu mút $C$ với cạnh $AC$. Nếu $AB$ ngắn hơn $AC$ thì $BD$ cũng ngắn hơn $DC$. Hai đoạn chỉ bằng nhau khi $AB=AC$.
+Có thể giải thích định lí bằng hình minh họa. Qua $B$ kẻ đường song song với $AD$, cắt đường thẳng $AC$ tại $E$ ở phía ngoài đoạn $AC$ về phía $A$.
+- Từ các góc tạo bởi hai đường song song, $\widehat{ABE}=\widehat{BAD}$ và $\widehat{BEA}=\widehat{DAC}$. Vì $AD$ là phân giác nên tam giác $ABE$ cân, $AE=AB$.
+- Trong tam giác $CBE$, do $AD\parallel BE$, định lí Thalès cho $\frac{BD}{DC}=\frac{AE}{AC}$. Thay $AE$ bằng $AB$ được điều cần chứng minh.
+Ví dụ
+**Ví dụ 1.** Cho $AB=6$ cm, $AC=9$ cm và $BD=4$ cm. Tính $DC$.
+- Theo tính chất phân giác, $\frac4{DC}=\frac69=\frac23$ khi dùng cùng đơn vị xentimét.
+- Nhân chéo được $2DC=12$, suy ra $DC=6$ cm.
+**Ví dụ 2.** Cho $AB=10$ cm, $AC=15$ cm và $BC=20$ cm. Tính $BD,DC$.
+- Ta có $BD:DC=10:15=2:3$. Cả cạnh $BC$ gồm $2+3=5$ phần bằng nhau.
+- Mỗi phần dài $20:5=4$ cm. Vậy $BD=8$ cm và $DC=12$ cm. Tổng đúng bằng 20 cm.
+
+### toan-8-1-lesson-18 | Bài 18 Thu thập và phân loại dữ liệu
+Kiến thức cần nhớ
+Muốn biết thời gian học sinh chờ ở quầy mượn sách, em có thể bấm giờ từng lượt. Muốn biết số lượt mượn của năm trước, em có thể xin xem bảng tổng hợp của thư viện. Cách thứ nhất tạo dữ liệu mới cho khảo sát, còn cách thứ hai dùng dữ liệu có sẵn.
+**Thu thập trực tiếp** gồm quan sát, đo đạc, làm thí nghiệm, phỏng vấn hoặc phát bảng hỏi. **Thu thập gián tiếp** là lấy thông tin từ nguồn có sẵn như báo cáo, sách, trang thống kê. Khi dùng nguồn có sẵn, ghi lại nguồn, thời điểm và đơn vị.
+Xét ý nghĩa của từng mục dữ liệu trước khi phân loại.
+- Dữ liệu dạng tên hoặc mức đánh giá dùng để phân nhóm, chẳng hạn loại sách hoặc mức hài lòng.
+- **Số liệu rời rạc** nhận các giá trị tách biệt, chẳng hạn số sách mỗi bạn mượn. Không thể mượn 2,4 cuốn sách nguyên vẹn.
+- **Số liệu liên tục** có thể nhận mọi giá trị trong một khoảng, chẳng hạn thời gian chờ. Dụng cụ có thể làm tròn kết quả đo nhưng đại lượng vẫn liên tục.
+Ví dụ
+**Ví dụ 1.** Một bảng ghi mã phiếu 032, số sách mượn 2, thời gian chờ 3 phút. Phân loại ba trường.
+- Mã 032 chỉ dùng nhận diện phiếu. Số sách là kết quả đếm nên rời rạc.
+- Thời gian chờ là đại lượng liên tục. Con số 3 phút có thể là kết quả đã làm tròn từ 2 phút 58 giây.
+**Ví dụ 2.** Lớp muốn biết thời gian chờ điển hình của học sinh toàn trường. Một nhóm chỉ đo vào giờ ra chơi sáng thứ Hai. Cách này có hạn chế gì?
+- Lượt đo tập trung ở một thời điểm, có thể bỏ qua lúc quầy ít đông hoặc đông hơn.
+- Chọn nhiều ngày, nhiều khung giờ và các khối lớp, dùng cùng quy ước bắt đầu và kết thúc đo. Cách này giúp dữ liệu có tính đại diện hơn.
+
+### toan-8-1-lesson-19 | Bài 19 Biểu diễn dữ liệu bằng bảng, biểu đồ
+Kiến thức cần nhớ
+Để hiểu rõ các số liệu thu được, em thường dùng bảng thống kê, biểu đồ tranh hoặc biểu đồ cột để biểu diễn dữ liệu một cách trực quan và dễ nhìn.
+- Bảng thống kê: Sắp xếp dữ liệu theo hàng và cột giúp em dễ dàng so sánh các số liệu với nhau.
+- Biểu đồ tranh: Dùng các hình ảnh hoặc biểu tượng để thể hiện số liệu của từng đối tượng.
+- Biểu đồ cột: Dùng các cột có chiều cao tỉ lệ với số liệu để so sánh độ lớn giữa các đối tượng khác nhau.
+Ví dụ
+**Ví dụ 1.** Lớp em có số học sinh giỏi các môn như sau: Toán là $12$ em, Văn là $10$ em, Anh là $15$ em. Hãy biểu diễn số liệu này bằng bảng thống kê.
+Bước 1. Kẻ bảng gồm hai hàng: hàng trên ghi tên môn học, hàng dưới ghi số học sinh giỏi tương ứng.
+Bước 2. Điền các số liệu đã cho vào các ô thích hợp trong bảng để hoàn thành.
+
+### toan-8-1-lesson-20 | Bài 20 Phân tích số liệu thống kê dựa vào biểu đồ
+Kiến thức cần nhớ
+Em cùng quan sát một biểu đồ cột biểu diễn số học sinh giỏi của các lớp khối tám để thấy cách khai thác thông tin nhanh chóng nhé. Khi phân tích biểu đồ thống kê, em cần chú ý đọc tên biểu đồ, tên các trục số liệu, đơn vị tính và các chú thích đi kèm để hiểu đúng ý nghĩa của dữ liệu. Nhờ đó, em dễ dàng so sánh các đại lượng, nhận ra xu hướng tăng giảm hoặc tìm ra giá trị lớn nhất, nhỏ nhất trong bảng. Chẳng hạn, nhìn vào chiều cao của cột, em biết ngay lớp nào có nhiều học sinh giỏi nhất mà không cần đếm từng số liệu trong bảng dữ liệu gốc. Việc đọc biểu đồ đòi hỏi sự cẩn thận để tránh nhầm lẫn giữa các mốc thời gian hoặc các đối tượng được biểu diễn. Em cũng có thể dựa vào số liệu trên biểu đồ để tính toán tổng số, tỉ lệ phần trăm hoặc đưa ra những dự đoán hợp lý cho các trường hợp tương tự trong đời sống hằng ngày.
+Ví dụ
+**Ví dụ 1.** Cho biểu đồ cột biểu diễn số lượng sách bán được trong bốn tháng của một cửa hàng, với tháng Một là $120$ quyển, tháng Hai là $150$ quyển, tháng Ba là $100$ quyển và tháng Tư là $200$ quyển. Hãy tìm tháng bán được nhiều sách nhất.
+Bước 1. Quan sát chiều cao các cột tương ứng với bốn tháng để tìm cột cao nhất.
+Bước 2. Nhận thấy cột tháng Tư có độ cao lớn nhất với giá trị $200$ quyển, vậy tháng Tư bán được nhiều sách nhất.
+
+### toan-8-1-item-035 |  Công thức lãi kép
+Kiến thức cần nhớ
+Em muốn gửi một khoản tiền tiết kiệm vào ngân hàng để mua chiếc xe đạp mới, vậy số tiền nhận được sau nhiều năm sẽ tính thế nào? Lãi kép là hình thức tiền lãi của kỳ hạn trước nếu em không rút ra thì sẽ được gộp vào vốn để tính lãi cho kỳ hạn tiếp theo. Công thức tính tổng số tiền $A$ nhận được sau $n$ kì hạn là $A = P(1 + r)^n$. Trong đó, $P$ là số tiền gửi ban đầu, $r$ là lãi suất một kì hạn tính theo phần trăm, và $n$ là số kì hạn gửi.
+Ví dụ
+**Ví dụ 1.** Em gửi vào ngân hàng $10.000.000$ đồng với lãi suất kép $5\%$ một năm và để trong $2$ năm. Tính tổng số tiền em nhận được.
+Bước 1. Xác định các đại lượng gồm $P = 10.000.000$, $r = 5\% = 0,05$ và $n = 2$.
+Bước 2. Thay số vào công thức $A = 10.000.000(1 + 0,05)^2 = 10.000.000 \times 1,1025 = 11.025.000$ đồng.
+
+### toan-8-1-item-036 |  Thực hiện tính toán trên đa thức với phần mềm GeoGebra
+Kiến thức cần nhớ
+Khi em làm bài tập tính toán trên đa thức mà thấy số mũ lớn hoặc phép nhân phức tạp, em có thể dùng phần mềm GeoGebra để kiểm tra lại kết quả. Em tải ứng dụng hoặc mở trang web GeoGebra, chọn cửa sổ tính toán CAS để làm việc với các biểu thức đại số.
+- Khởi động chế độ CAS trong GeoGebra để nhập các biểu thức chứa chữ.
+- Nhập đa thức thứ nhất vào dòng lệnh, ví dụ gõ $P = 2x^2 + 3x - 1$.
+- Nhập đa thức thứ hai, ví dụ $Q = x - 5$.
+- Thực hiện cộng, trừ, nhân bằng cách gõ trực tiếp phép tính như $P + Q$ hoặc $P * Q$ rồi ấn phím Enter.
+- Phần mềm sẽ tự động thu gọn và đưa ra kết quả đa thức cuối cùng cho em.
+Ví dụ
+**Ví dụ 1.** Em muốn tính tổng của hai đa thức $A = 3x^2 - 4x + 2$ và $B = x^2 + 5x - 3$ bằng phần mềm GeoGebra.
+Bước 1. Em mở phần mềm GeoGebra và chọn chế độ CAS view.
+Bước 2. Ở dòng lệnh thứ nhất, em nhập $A := 3x^2 - 4x + 2$ rồi nhấn Enter.
+Bước 3. Ở dòng lệnh thứ hai, em nhập $B := x^2 + 5x - 3$ rồi nhấn Enter.
+Bước 4. Ở dòng lệnh thứ ba, em gõ $A + B$ và nhấn Enter để nhận kết quả là $4x^2 + x - 1$.
+**Ví dụ 2.** Em muốn nhân đa thức $C = x + 2$ với đa thức $D = x - 3$.
+Bước 1. Mở chế độ CAS trong GeoGebra.
+Bước 2. Nhập $C := x + 2$ và $D := x - 3$.
+Bước 3. Gõ phép nhân $C * D$ vào dòng lệnh tiếp theo.
+Bước 4. Đọc kết quả đa thức thu gọn hiển thị trên màn hình là $x^2 - x - 6$.
+
+### toan-8-1-item-037 |  Vẽ hình đơn giản với phần mềm GeoGebra
+Kiến thức cần nhớ
+Em muốn vẽ hình nhanh và chính xác trên máy tính thì phần mềm GeoGebra là một công cụ rất hữu ích. 
+- Khởi động phần mềm GeoGebra và chọn chế độ hình học phù hợp.
+- Sử dụng thanh công cụ để chọn các đối tượng hình học cần vẽ như điểm, đường thẳng, đoạn thẳng hoặc đa giác.
+- Nháy chuột lên vùng làm việc để xác định vị trí các điểm và tạo hình theo yêu cầu.
+- Sử dụng công cụ di chuyển để điều chỉnh vị trí các điểm hoặc ẩn hiện nhãn tên của hình vẽ.
+Ví dụ
+**Ví dụ 1.** Vẽ đoạn thẳng AB có độ dài bất kỳ bằng phần mềm GeoGebra.
+Bước 1. Mở phần mềm GeoGebra, chọn công cụ Đoạn thẳng trên thanh công cụ.
+Bước 2. Nháy chuột tại vị trí bất kỳ trên vùng làm việc để tạo điểm A, sau đó nháy chuột lần nữa để tạo điểm B và hoàn thành đoạn thẳng.
+
+### toan-8-1-item-038 |  Phân tích đặc điểm khí hậu Việt Nam
+Kiến thức cần nhớ
+Khi em muốn tìm hiểu xem thời tiết nơi mình sống nóng lạnh ra sao trong một năm, em cần thu thập các số liệu về nhiệt độ trung bình và lượng mưa các tháng. 
+- Thu thập số liệu: Lấy dữ liệu khí hậu từ các nguồn tin cậy như Tổng cục Thống kê hoặc trạm khí tượng địa phương.
+- Xử lý số liệu: Tính nhiệt độ trung bình năm bằng cách cộng tổng nhiệt độ các tháng rồi chia cho mười hai. Tính tổng lượng mưa năm bằng cách cộng dồn lượng mưa của tất cả các tháng.
+- Phân tích biểu đồ: Quan sát biểu đồ cột kết hợp đường để thấy rõ mùa mưa và mùa khô, tháng nào nóng nhất và tháng nào lạnh nhất.
+Ví dụ
+**Ví dụ 1.** Cho bảng nhiệt độ trung bình các tháng trong năm của một tỉnh miền Bắc lần lượt là từ mười bảy độ đến ba mươi độ C. Em hãy tính nhiệt độ trung bình năm.
+Bước 1. Lập bảng thống kê nhiệt độ mười hai tháng trong năm.
+Bước 2. Cộng tổng số đo nhiệt độ của cả mười hai tháng lại với nhau.
+Bước 3. Chia tổng đó cho mười hai để tìm ra kết quả nhiệt độ trung bình năm.
+
+### toan-8-2-lesson-21 | Bài 21 Phân thức đại số
+Kiến thức cần nhớ
+Em hãy tưởng tượng khi chia một đa thức cho một đa thức khác mà chưa chia hết, ta sẽ viết chúng dưới dạng một biểu thức có tử và mẫu như phân số. Phân thức đại số là một biểu thức có dạng $\frac{A}{B}$, trong đó $A$ và $B$ là hai đa thức và $B$ khác đa thức không.
+- $A$ được gọi là tử thức, $B$ được gọi là mẫu thức.
+- Mỗi đa thức cũng được coi là một phân thức với mẫu thức bằng $1$.
+- Số thực $a$ cũng là một phân thức đại số.
+- Điều kiện xác định của phân thức là điều kiện của biến để mẫu thức khác $0$.
+- Giá trị của phân thức tại một giá trị của biến là kết quả tính toán sau khi thay giá trị đó vào phân thức, với điều kiện giá trị đó phải thỏa mãn điều kiện xác định.
+Ví dụ
+**Ví dụ 1.** Cho biểu thức $\frac{2x}{x - 3}$. Tìm điều kiện xác định và tính giá trị của phân thức khi $x = 5$.
+Bước 1. Tìm điều kiện xác định bằng cách cho mẫu thức khác không, ta có $x - 3 \neq 0$, suy ra $x \neq 3$.
+Bước 2. Thay $x = 5$ vào phân thức vì thỏa mãn điều kiện, ta có $\frac{2 \cdot 5}{5 - 3} = \frac{10}{2} = 5$.
+
+### toan-8-2-lesson-22 | Bài 22 Tính chất cơ bản của phân thức đại số
+Kiến thức cần nhớ
+Khi em giải bài toán về phân thức, việc nắm rõ các tính chất cơ bản sẽ giúp biến đổi biểu thức trở nên gọn gàng hơn. Tính chất cơ bản của phân thức đại số gồm hai quy tắc quan trọng. Quy tắc thứ nhất cho phép nhân cả tử và mẫu của một phân thức với cùng một đa thức khác không. Quy tắc thứ hai cho phép chia cả tử và mẫu của một phân thức cho một nhân tử chung là nhân tử chung của cả tử và mẫu. Nhờ hai tính chất này, em có thể biến đổi một phân thức thành một phân thức mới bằng nó nhưng có bậc thấp hơn hoặc dễ tính toán hơn.
+- Tính chất 1: $\frac{A}{B} = \frac{A \cdot M}{B \cdot M}$ với $M$ là một đa thức khác không.
+- Tính chất 2: $\frac{A}{B} = \frac{A : N}{B : N}$ với $N$ là nhân tử chung của $A$ và $B$.
+Ví dụ
+**Ví dụ 1.** Rút gọn phân thức $\frac{2x^2}{4x}$ với điều kiện $x \neq 0$.
+Bước 1. Phân tích tử và mẫu thành nhân tử để tìm nhân tử chung. Tử số là $2x^2$, mẫu số là $4x$, nhân tử chung là $2x$.
+Bước 2. Chia cả tử và mẫu cho nhân tử chung $2x$, ta được kết quả là $\frac{x}{2}$.
+
+### toan-8-2-lesson-23 | Bài 23 Phép cộng và phép trừ phân thức đại số
+Kiến thức cần nhớ
+Em muốn tính tổng số tiền mua quà cho các bạn tổ mình, em phải cộng từng phần lại, phân thức đại số cũng làm như vậy. Muốn cộng hoặc trừ hai phân thức, em làm theo các bước sau đây.
+- Phép cộng phân thức cùng mẫu: Cộng các tử thức với nhau và giữ nguyên mẫu thức chung.
+- Phép cộng phân thức khác mẫu: Quy đồng mẫu các phân thức rồi cộng các tử thức của các phân thức có cùng mẫu vừa tìm được.
+- Phép trừ phân thức: Làm tương tự phép cộng nhưng đổi dấu tử thức của phân thức trừ, hoặc cộng với phân thức đối.
+Ví dụ
+**Ví dụ 1.** Tính tổng $\frac{1}{x} + \frac{2}{x}$ với $x \neq 0$.
+Bước 1. Nhận thấy hai phân thức có cùng mẫu là $x$.
+Bước 2. Cộng tử giữ nguyên mẫu, ta được $\frac{1 + 2}{x} = \frac{3}{x}$.
+
+### toan-8-2-lesson-24 | Bài 24 Phép nhân và phép chia phân thức đại số
+Kiến thức cần nhớ
+Khi em giúp mẹ tính diện tích mảnh vườn hình chữ nhật có kích thước biểu thị bằng các đa thức, em cần dùng đến phép nhân phân thức. 
+- Phép nhân hai phân thức: Muốn nhân hai phân thức, em nhân các tử thức với nhau và nhân các mẫu thức với nhau. Công thức là $\frac{A}{B} \cdot \frac{C}{D} = \frac{A \cdot C}{B \cdot D}$.
+- Phép chia hai phân thức: Muốn chia một phân thức cho một phân thức khác khác không, em nhân phân thức bị chia với phân thức nghịch đảo của phân thức chia. Công thức là $\frac{A}{B} : \frac{C}{D} = \frac{A}{B} \cdot \frac{D}{C} = \frac{A \cdot D}{B \cdot C}$.
+- Chú ý rút gọn phân thức kết quả nếu có thể để biểu thức gọn gàng hơn.
+Ví dụ
+**Ví dụ 1.** Thực hiện phép tính nhân hai phân thức sau: $\frac{2x}{y^2} \cdot \frac{3y}{4x^2}$.
+Bước 1. Nhân tử với tử và mẫu với mẫu ta được $\frac{2x \cdot 3y}{y^2 \cdot 4x^2} = \frac{6xy}{4x^2y^2}$.
+Bước 2. Rút gọn phân thức vừa nhận được cho nhân tử chung là $2xy$, kết quả là $\frac{3}{2xy}$.
+
+### toan-8-2-lesson-25 | Bài 25 Phương trình bậc nhất một ẩn
+Kiến thức cần nhớ
+Em gặp một bài toán tính tiền mua sách mà chưa biết giá cụ thể, ta thường gọi ẩn số là x để thiết lập biểu thức. Phương trình bậc nhất một ẩn có dạng tổng quát là $ax + b = 0$, trong đó a và b là hai số đã cho trước, còn điều kiện quan trọng là hệ số $a \ khác \ 0$. Để tìm ra giá trị của ẩn số x, em áp dụng hai quy tắc quen thuộc. Quy tắc thứ nhất là chuyển vế, khi chuyển một hạng tử từ vế này sang vế kia của phương trình thì em phải đổi dấu hạng tử đó. Quy tắc thứ hai là nhân với một số khác không, khi nhân hoặc chia cả hai vế của phương trình với cùng một số khác không thì ta được phương trình mới tương đương. Em thực hiện lần lượt các bước này để đưa phương trình về dạng quen thuộc $ax = -b$ rồi tìm ra nghiệm số x bằng cách lấy $-b$ chia cho a. Quá trình giải toán đòi hỏi sự cẩn thận ở từng bước biến đổi dấu để không bị sai sót kết quả cuối cùng.
+Ví dụ
+**Ví dụ 1.** Giải phương trình $2x - 4 = 0$.
+Bước 1. Em chuyển số $-4$ sang vế phải và đổi dấu thành $4$, ta có $2x = 4$.
+Bước 2. Em chia cả hai vế cho $2$, ta tìm được nghiệm số là $x = 2$.
+**Ví dụ 2.** Giải phương trình $3x + 6 = 0$.
+Bước 1. Em chuyển số $6$ sang vế phải và đổi dấu thành $-6$, ta có $3x = -6$.
+Bước 2. Em chia cả hai vế cho $3$, ta tìm được nghiệm số là $x = -2$.
+
+### toan-8-2-lesson-26 | Bài 26 Giải bài toán bằng cách lập phương trình
+Kiến thức cần nhớ
+Em muốn tính tuổi của mẹ và con hiện nay khi biết tổng số tuổi là $40$ và mẹ hơn con $28$ tuổi, em sẽ làm thế nào? Giải bài toán bằng cách lập phương trình giúp em tìm ra đáp số nhanh chóng qua các bước sau.
+- Bước 1: Lập phương trình. Chọn ẩn số và đặt điều kiện thích hợp cho ẩn. Biểu diễn các đại lượng chưa biết theo ẩn và các đại lượng đã biết. Lập phương trình biểu thị mối quan hệ giữa các đại lượng.
+- Bước 2: Giải phương trình vừa lập.
+- Bước 3: Kiểm tra xem nghiệm có thỏa mãn điều kiện của ẩn hay không rồi kết luận.
+Ví dụ
+**Ví dụ 1.** Tìm một số biết rằng số đó cộng với $5$ rồi nhân với $2$ thì bằng $18$.
+Bước 1. Gọi số cần tìm là $x$ với $x$ là số tự nhiên. Theo đề bài, ta có phương trình: $(x + 5) \cdot 2 = 18$.
+Bước 2. Giải phương trình ta được $x + 5 = 9$, suy ra $x = 4$.
+Bước 3. Giá trị $x = 4$ thỏa mãn điều kiện, vậy số cần tìm là $4$.
+
+### toan-8-2-lesson-27 | Bài 27 Khái niệm hàm số và đồ thị của hàm số
+Kiến thức cần nhớ
+Khi em mua bút chì với giá hai nghìn đồng một chiếc, số tiền em phải trả phụ thuộc vào số lượng bút em mua. Khái niệm hàm số giúp ta mô tả sự phụ thuộc giữa hai đại lượng thay đổi. Nếu với mỗi giá trị của đại lượng $x$ chỉ xác định được một giá trị tương ứng của đại lượng $y$, thì $y$ được gọi là hàm số của $x$, và $x$ là biến số. Đồ thị của hàm số $y = f(x)$ là tập hợp tất cả các điểm biểu diễn các cặp giá trị tương ứng $(x; f(x))$ trên mặt phẳng tọa độ. Mặt phẳng tọa độ gồm hai trục vuông góc là trục hoành $Ox$ và trục tung $Oy$, cắt nhau tại gốc tọa độ $O$. Mỗi điểm trên mặt phẳng được xác định bởi một cặp số gọi là tọa độ $(x; y)$. Để vẽ đồ thị, ta thường lập bảng các giá trị của $x$ và $y$, sau đó biểu diễn các điểm đó lên mặt phẳng tọa độ. Hàm số có thể được cho bằng bảng, bằng công thức hoặc bằng biểu đồ.
+Ví dụ
+**Ví dụ 1.** Cho hàm số $y = 2x + 1$. Tính giá trị của hàm số khi $x = 3$.
+Bước 1. Thay giá trị $x = 3$ vào công thức của hàm số ta có $y = 2 \cdot 3 + 1$.
+Bước 2. Thực hiện phép tính ta được $y = 6 + 1 = 7$.
+**Ví dụ 2.** Cho các điểm $A(1; 2)$. Điểm này nằm trên mặt phẳng tọa độ với hoành độ bằng $1$ và tung độ bằng $2$.
+
+### toan-8-2-lesson-28 | Bài 28 Hàm số bậc nhất và đồ thị của hàm số bậc nhất
+Kiến thức cần nhớ
+Em hãy cùng quan sát hóa đơn tiền điện tháng này của gia đình để thấy sự phụ thuộc giữa tổng số tiền phải trả và lượng điện tiêu thụ nhé. 
+- Hàm số bậc nhất là hàm số được cho bằng công thức $y = ax + b$, trong đó $a$ và $b$ là các số cho trước và $a$ khác $0$.
+- Hàm số bậc nhất xác định với mọi giá trị của $x$ trên tập số thực và đồng biến khi $a > 0$, nghịch biến khi $a < 0$.
+- Đồ thị của hàm số $y = ax + b$ với $a$ khác $0$ là một đường thẳng cắt trục tung tại điểm có tung độ bằng $b$ và song song hoặc cắt trục hoành.
+Ví dụ
+**Ví dụ 1.** Cho hàm số bậc nhất $y = 2x - 4$. Hãy tìm giá trị của hàm số khi $x = 3$.
+Bước 1. Thay giá trị $x = 3$ vào biểu thức của hàm số đã cho.
+Bước 2. Thực hiện phép tính nhân và trừ để tìm ra kết quả cuối cùng là $y = 2$.
+
+### toan-8-2-lesson-29 | Bài 29 Hệ số góc của đường thẳng
+Kiến thức cần nhớ
+Khi em vẽ đồ thị hàm số bậc nhất lên bảng, em có thấy đường thẳng nào cũng nghiêng một góc so với trục ngang không? Độ nghiêng đó được quyết định bởi hệ số $a$. 
+- Cho hàm số bậc nhất $y = ax + b$ với $a \neq 0$. Số $a$ được gọi là hệ số góc của đường thẳng.
+- Khi hệ số $a > 0$, góc tạo bởi đường thẳng và trục $Ox$ là góc nhọn. Giá trị của $a$ càng lớn thì góc càng lớn và đường thẳng càng dốc đứng.
+- Khi hệ số $a < 0$, góc tạo bởi đường thẳng và trục $Ox$ là góc tù.
+- Hai đường thẳng có cùng hệ số $a$ và khác số $b$ thì song song với nhau. Hai đường thẳng có hệ số góc khác nhau thì cắt nhau. Nếu cả hai hệ số $a$ và $b$ tương ứng đều bằng nhau thì hai đường thẳng trùng nhau.
+Ví dụ
+**Ví dụ 1.** Tìm hệ số góc của đường thẳng $y = 3x - 2$.
+Bước 1. Xác định phương trình có dạng $y = ax + b$.
+Bước 2. Ta có $a = 3$ và $b = -2$. Vậy hệ số góc là $3$.
+**Ví dụ 2.** Cho đường thẳng $y = -2x + 1$, hệ số góc là bao nhiêu?
+Bước 1. Nhận diện hệ số đi liền với biến $x$.
+Bước 2. Hệ số góc của đường thẳng là $-2$.
+
+### toan-8-2-lesson-30 | Bài 30 Kết quả có thể và kết quả thuận lợi
+Kiến thức cần nhớ
+Khi em tham gia một trò chơi quay số hoặc tung đồng xu, việc nắm rõ các khả năng xảy ra giúp em dự đoán tốt hơn. Kết quả có thể là tất cả những gì có khả năng xảy ra khi thực hiện một phép thử nghiệm. Kết quả thuận lợi là những kết quả làm cho biến cố mà em đang xét xảy ra. Để tìm kết quả thuận lợi, em cần đọc kỹ yêu cầu của đề bài và chọn ra các trường hợp thỏa mãn điều kiện đó.
+Ví dụ
+**Ví dụ 1.** Tung một con xúc xắc sáu mặt một lần. Tìm số kết quả có thể và số kết quả thuận lợi cho biến cố số chấm xuất hiện là số nguyên tố.
+Bước 1. Xác định tập hợp tất cả các kết quả có thể là $\left\{1, 2, 3, 4, 5, 6\right\}$, tổng cộng có $6$ kết quả.
+Bước 2. Các số nguyên tố trong tập hợp trên là $2, 3, 5$. Vậy số kết quả thuận lợi là $3$.
+
+### toan-8-2-lesson-31 | Bài 31 Cách tính xác suất của biến cố bằng tỉ số
+Kiến thức cần nhớ
+Em chuẩn bị tung một đồng xu cân đối, em có tò mò xác suất xuất hiện mặt ngửa là bao nhiêu không? Để tìm hiểu điều này, chúng ta cùng học cách tính xác suất bằng tỉ số.
+- Xác suất của biến cố $E$, kí hiệu là $P(E)$, bằng tỉ số giữa số kết quả thuận lợi cho biến cố $E$ và tổng số kết quả có thể của hành động hoặc thí nghiệm, với điều kiện các kết quả này có khả năng xuất hiện như nhau.
+- Công thức tổng quát: $P(E) = \frac{n(E)}{n(\Omega)}$. Trong đó $n(E)$ là số kết quả thuận lợi cho biến cố $E$, còn $n(\Omega)$ là tổng số kết quả có thể.
+- Giá trị của xác suất luôn nằm trong đoạn từ $0$ đến $1$. Xác suất bằng $0$ nghĩa là biến cố không bao giờ xảy ra, còn xác suất bằng $1$ nghĩa là biến cố chắc chắn xảy ra.
+Ví dụ
+**Ví dụ 1.** Gieo một con xúc xắc sáu mặt cân đối. Tính xác suất của biến cố G: "Sốấm chấm xuất hiện là số chia hết cho $3$".
+Bước 1. Tổng số kết quả có thể là $6$, tương ứng với các mặt từ $1$ đến $6$. Số kết quả thuận lợi cho biến cố G là $2$ (mặt $3$ và mặt $6$).
+Bước 2. Áp dụng công thức, ta có $P(G) = \frac{2}{6} = \frac{1}{3}$.
+
+### toan-8-2-lesson-32 | Bài 32 Mối liên hệ giữa xác suất thực nghiệm với xác suất và ứng dụng
+Kiến thức cần nhớ
+Em hãy tưởng tượng khi em tung một đồng xu nhiều lần, số lần xuất hiện mặt ngửa sẽ dần chiếm khoảng một nửa tổng số lần tung. 
+- Xác suất thực nghiệm của một biến cố phụ thuộc vào số lần thực hiện phép thử. Số lần thực hiện phép thử càng lớn thì xác suất thực nghiệm của biến cố càng rất gần với xác suất của biến cố đó.
+- Nhờ mối liên hệ này, khi chưa biết xác suất lý thuyết, người ta có thể thực hiện phép thử nhiều lần để ước lượng xác suất của biến cố.
+- Ứng dụng: Dự đoán tỉ lệ sản phẩm đạt chuẩn trong nhà máy, ước lượng số lượng cá thể động vật trong tự nhiên hoặc dự báo thời tiết dựa trên số liệu quan sát nhiều năm.
+Ví dụ
+**Ví dụ 1.** Gieo một con xúc xắc cân đối và đồng chất $600$ lần thì thấy mặt $6$ chấm xuất hiện $102$ lần. Tính xác suất thực nghiệm của biến cố xuất hiện mặt $6$ chấm.
+Bước 1. Xác định số lần thực hiện phép thử là $600$ và số lần biến cố xảy ra là $102$.
+Bước 2. Lấy số lần biến cố xảy ra chia cho tổng số lần thực hiện ta có kết quả là $\frac{102}{600} = 0,17$.
+
+### toan-8-2-lesson-33 | Bài 33 Hai tam giác đồng dạng
+Kiến thức cần nhớ
+Khi em muốn phóng to hoặc thu nhỏ một bức ảnh mà không làm méo hình, em đang dùng tỉ lệ đồng dạng. Trong hình học, hai tam giác đồng dạng là hai tam giác có hình dạng giống nhau nhưng kích thước khác nhau. 
+- Định nghĩa: Hai tam giác gọi là đồng dạng với nhau nếu chúng có ba cặp góc bằng nhau từng đôi một và ba cặp tỉ số cạnh tương ứng bằng nhau.
+- Ký hiệu: $\Delta ABC \sim \Delta A'B'C'$.
+- Nếu $\Delta ABC \sim \Delta A'B'C'$ với tỉ số k, ta có: $\frac{AB}{A'B'} = \frac{BC}{B'C'} = \frac{CA}{C'A'} = k$ và $\widehat{A} = \widehat{A'}$, $\widehat{B} = \widehat{B'}$, $\widehat{C} = \widehat{C'}$.
+Ví dụ
+**Ví dụ 1.** Cho tam giác $ABC$ đồng dạng với tam giác $MNP$ theo tỉ số $\frac{1}{2}$, biết cạnh $AB = 3$ cm. Tính độ dài cạnh $MN$.
+Bước 1. Viết tỉ số đồng dạng: $\frac{AB}{MN} = \frac{1}{2}$.
+Bước 2. Thay số và tính độ dài cạnh $MN$: $\frac{3}{MN} = \frac{1}{2}$, suy ra $MN = 3 \cdot 2 = 6$ cm.
+
+### toan-8-2-lesson-34 | Bài 34 Ba trường hợp đồng dạng của hai tam giác
+Kiến thức cần nhớ
+Em muốn tính chiều cao của một ngôi nhà cao tầng mà không cần trèo lên tận mái, em phải làm sao?
+- Trường hợp thứ nhất (cạnh - cạnh - cạnh): Nếu ba cạnh của tam giác này tỉ lệ với ba cạnh của tam giác kia thì hai tam giác đó đồng dạng với nhau.
+- Trường hợp thứ hai (cạnh - góc - cạnh): Nếu hai cạnh của tam giác này tỉ lệ với hai cạnh của tam giác kia và hai góc tạo bởi các cặp cạnh đó bằng nhau thì hai tam giác đồng dạng.
+- Trường hợp thứ ba (góc - góc): Nếu hai góc của tam giác này lần lượt bằng hai góc của tam giác kia thì hai tam giác đó đồng dạng với nhau.
+Ví dụ
+**Ví dụ 1.** Cho tam giác $ABC$ và tam giác $MNP$ có các cạnh lần lượt là $AB = 2$, $AC = 3$, $BC = 4$ và $MN = 4$, $MP = 6$, $NP = 8$. Hỏi hai tam giác này có đồng dạng không?
+Bước 1. Lập tỉ số các cạnh tương ứng $\frac{AB}{MN} = \frac{AC}{MP} = \frac{BC}{NP} = \frac{1}{2}$.
+Bước 2. Kết luận hai tam giác đồng dạng theo trường hợp cạnh - cạnh - cạnh.
+
+### toan-8-2-lesson-35 | Bài 35 Định lí Pythagore và ứng dụng
+Kiến thức cần nhớ
+Em hãy tưởng tượng mình đang dùng một chiếc thang dài dựa vào bức tường thẳng đứng để leo lên cửa sổ, làm sao em biết chiếc thang có đứng vững và tạo thành góc vuông với mặt đất hay không. Định lí Pythagore sẽ giúp em trả lời câu hỏi đó một cách chính xác nhất. 
+Trong một tam giác vuông, bình phương độ dài cạnh huyền bằng tổng các bình phương độ dài hai cạnh góc vuông. Nếu gọi độ dài cạnh huyền là $c$, hai cạnh góc vuông là $a$ và $b$, ta có hệ thức $a^2 + b^2 = c^2$. Ngược lại, nếu một tam giác có bình phương độ dài một cạnh bằng tổng các bình phương độ dài hai cạnh kia thì tam giác đó là tam giác vuông. Đây gọi là định lí Pythagore đảo. Nhờ định lí này, em có thể tính được khoảng cách giữa hai điểm hoặc chiều cao của một vật thể cao lớn mà không cần đo trực tiếp.
+Ví dụ
+**Ví dụ 1.** Cho tam giác $ABC$ vuông tại $A$ có cạnh $AB = 3$ cm và $AC = 4$ cm. Tính độ dài cạnh huyền $BC$.
+Bước 1. Áp dụng định lí Pythagore vào tam giác vuông $ABC$, ta có hệ thức $BC^2 = AB^2 + AC^2$.
+Bước 2. Thay số vào ta được $BC^2 = 3^2 + 4^2 = 9 + 16 = 25$. Suy ra $BC = \sqrt{25} = 5$ cm.
+
+### toan-8-2-lesson-36 | Bài 36 Các trường hợp đồng dạng của hai tam giác vuông
+Kiến thức cần nhớ
+Khi em đo độ dài các cạnh của hai chiếc cổng hình tam giác vuông ở công viên và thấy chúng có tỉ lệ phù hợp, em có thể khẳng định chúng đồng dạng mà không cần đo tất cả các góc. Hai tam giác vuông đồng dạng với nhau khi thỏa mãn các dấu hiệu nhận biết đặc trưng.
+- Dấu hiệu một góc nhọn: Nếu tam giác vuông này có một góc nhọn bằng góc nhọn của tam giác vuông kia thì hai tam giác vuông đó đồng dạng.
+- Dấu hiệu hai cạnh góc vuông: Nếu hai cạnh góc vuông của tam giác vuông này tỉ lệ với hai cạnh góc vuông của tam giác vuông kia thì hai tam giác vuông đó đồng dạng.
+- Dấu hiệu cạnh huyền và cạnh góc vuông: Nếu cạnh huyền và một cạnh góc vuông của tam giác vuông này tỉ lệ với cạnh huyền và một cạnh góc vuông của tam giác vuông kia thì hai tam giác vuông đó đồng dạng.
+Ví dụ
+**Ví dụ 1.** Cho tam giác $ABC$ vuông tại $A$ có $AB = 3$, $AC = 4$. Cho tam giác $DEF$ vuông tại $D$ có $DE = 6$, $DF = 8$. Hỏi hai tam giác này có đồng dạng không?
+Bước 1. Lập tỉ số giữa các cạnh góc vuông của hai tam giác vuông. Ta có $\frac{AB}{DE} = \frac{3}{6} = \frac{1}{2}$ và $\frac{AC}{DF} = \frac{4}{8} = \frac{1}{2}$.
+Bước 2. So sánh các tỉ số vừa tìm và kết luận dựa trên trường hợp hai cạnh góc vuông. Vì $\frac{AB}{DE} = \frac{AC}{DF}$ và $\angle A = \angle D = 90^\circ$, tam giác $ABC$ đồng dạng với tam giác $DEF$.
+
+### toan-8-2-lesson-37 | Bài 37 Hình đồng dạng
+Kiến thức cần nhớ
+Em thấy hai chiếc lá có hình dáng y hệt nhau nhưng một chiếc to và một chiếc nhỏ hơn phải không. 
+- Hình đồng dạng là những hình có cùng hình dạng nhưng kích thước to nhỏ khác nhau.
+- Phóng to hay thu nhỏ một hình ta sẽ được hình đồng dạng với hình ban đầu.
+- Bản đồ, ảnh phóng to, mô hình thu nhỏ đều là các hình đồng dạng.
+- Nếu một hình bằng hình phóng to hoặc thu nhỏ của hình kia thì hai hình đó đồng dạng với nhau.
+Ví dụ
+**Ví dụ 1.** Cho hai hình chữ nhật có kích thước lần lượt là $2\text{ cm} \times 4\text{ cm}$ và $4\text{ cm} \times 8\text{ cm}$. Hỏi hai hình này có đồng dạng không.
+Bước 1. So sánh tỉ lệ các cạnh tương ứng là $\frac{4}{2} = 2$ và $\frac{8}{4} = 2$. Do các tỉ lệ bằng nhau và hình dạng giống nhau nên hai hình chữ nhật này là hình đồng dạng.
+
+### toan-8-2-lesson-38 | Bài 38 Hình chóp tam giác đều
+Kiến thức cần nhớ
+Em hãy quan sát một khung đèn trang trí hình chóp trên bàn học để thấy các mặt bên đều là hình tam giác. Hình chóp tam giác đều là hình có đáy là một tam giác đều và ba mặt bên là các hình tam giác cân bằng nhau có chung một đỉnh. Đỉnh chung này gọi là đỉnh của hình chóp. Các cạnh đáy bằng nhau và các cạnh bên cũng bằng nhau. Đường cao là đoạn thẳng vuông góc kẻ từ đỉnh xuống tâm của mặt đáy.
+- Đáy: Tam giác đều.
+- Mặt bên: Ba tam giác cân chung đỉnh.
+- Diện tích xung quanh: Bằng tổng diện tích của ba mặt bên.
+- Thể tích: $V = \frac{1}{3} \cdot S \cdot h$ với $S$ là diện tích đáy và $h$ là chiều cao.
+Ví dụ
+**Ví dụ 1.** Tính diện tích xung quanh của hình chóp tam giác đều có độ dài cạnh đáy bằng $5\text{ cm}$ và chiều cao của mặt bên xuất phát từ đỉnh là $6\text{ cm}$.
+Bước 1. Tính chu vi đáy bằng cách lấy độ dài cạnh đáy nhân với ba: $5 \cdot 3 = 15\text{ cm}$.
+Bước 2. Tính diện tích xung quanh bằng nửa tích của chu vi đáy với chiều cao mặt bên: $S_{xq} = \frac{1}{2} \cdot 15 \cdot 6 = 45\text{ cm}^2$.
+
+### toan-8-2-lesson-39 | Bài 39 Hình chóp tứ giác đều
+Kiến thức cần nhớ
+Em hãy quan sát chiếc đèn lồng hình chóp thường thấy trong dịp Trung thu để hiểu về hình chóp tứ giác đều. Hình chóp tứ giác đều có mặt đáy là hình vuông và các mặt bên là những hình tam giác cân có chung một đỉnh. Đỉnh chung này gọi là đỉnh của hình chóp. Các cạnh bên bằng nhau và các cạnh đáy cũng bằng nhau. Đoạn thẳng nối từ đỉnh vuông góc xuống mặt đáy gọi là đường cao của hình chóp. Độ dài đường cao của mặt bên xuất phát từ đỉnh được gọi là trung đoạn. Diện tích xung quanh của hình chóp tứ giác đều bằng nửa tích của chu vi đáy với trung đoạn. Thể tích của hình chóp tứ giác đều bằng một phần ba tích của diện tích đáy nhân với chiều cao. Công thức tính thể tích là $V = \frac{1}{3} \cdot S \cdot h$, trong đó $S$ là diện tích đáy và $h$ là chiều cao. Công thức tính diện tích xung quanh là $S_{xq} = p \cdot d$, trong đó $p$ là nửa chu vi đáy và $d$ là độ dài trung đoạn.
+Ví dụ
+**Ví dụ 1.** Tính thể tích của một hình chóp tứ giác đều có diện tích đáy bằng $16\text{ cm}^2$ và chiều cao bằng $9\text{ cm}$.
+Bước 1. Áp dụng công thức tính thể tích hình chóp tứ giác đều là $V = \frac{1}{3} \cdot S \cdot h$.
+Bước 2. Thay số vào công thức ta được $V = \frac{1}{3} \cdot 16 \cdot 9 = 48\text{ cm}^3$.
+
+### toan-8-2-item-033 |  Một vài ứng dụng của hàm số bậc nhất trong tài chính
+Kiến thức cần nhớ
+Khi em đi mua sắm hoặc tính tiền điện nước, số tiền em phải trả thường thay đổi theo số lượng hàng hóa hay dịch vụ em sử dụng. 
+- Hàm số bậc nhất có dạng $y = ax + b$ với $a$ khác $0$.
+- Trong bài toán tài chính, $x$ thường là số lượng sản phẩm hoặc thời gian, $y$ là tổng số tiền cần thanh toán.
+- Hệ số $a$ là chi phí cho một đơn vị, còn $b$ là chi phí cố định ban đầu.
+Ví dụ
+**Ví dụ 1.** Một cửa hàng bán áo khoác tính giá tiền một chiếc áo là $200$ nghìn đồng và phí vận chuyển là $30$ nghìn đồng cho mỗi đơn hàng. Tính tổng số tiền $y$ (nghìn đồng) phải trả khi mua $x$ chiếc áo trong một đơn hàng.
+Bước 1. Xác định chi phí cố định là $b = 30$ và giá tiền biến đổi theo số lượng áo là $200x$.
+Bước 2. Lập công thức hàm số bậc nhất biểu diễn tổng số tiền là $y = 200x + 30$.
+
+### toan-8-2-item-034 |  Ứng dụng định lí Thalès, định lí Pythagore và tam giác đồng dạng để đo chiều cao, khoảng cách
+Kiến thức cần nhớ
+Em muốn tính chiều cao của một cái cây lớn mà không thể trèo lên đỉnh để đo trực tiếp thì phải làm thế nào? Em có thể áp dụng các kiến thức hình học đã học như định lí Thalès, định lí Pythagore và các trường hợp đồng dạng của tam giác để tính toán gián tiếp thông qua bóng nắng hoặc các dụng cụ đo đạc đơn giản ngoài trời.
+- Đo chiều cao bằng bóng nắng: Dựa vào tỉ số đồng dạng giữa tam giác tạo bởi cây với bóng của nó và tam giác tạo bởi một cái cọc với bóng của cọc ở cùng một thời điểm trong ngày.
+- Đo khoảng cách bằng tam giác đồng dạng: Tạo ra các tam giác đồng dạng có chứa đoạn thẳng cần tính và các đoạn thẳng dễ đo đạc.
+- Đo chiều cao bằng dụng cụ phản chiếu hoặc thước ngắm: Sử dụng tính chất của tam giác đồng dạng để tính chiều cao của vật thể cao lớn.
+Ví dụ
+**Ví dụ 1.** Em muốn đo chiều cao $h$ của một cột đèn. Tại cùng một thời điểm, một cái cọc dài $1,5\text{ m}$ cắm vuông góc với mặt đất có bóng dài $1\text{ m}$, còn bóng của cột đèn dài $4\text{ m}$. Tính chiều cao của cột đèn.
+Bước 1. Xác định tỉ số đồng dạng giữa tam giác tạo bởi cột đèn và tam giác tạo bởi cái cọc dựa vào ánh sáng mặt trời.
+Bước 2. Lập tỉ lệ thức $h / 4 = 1,5 / 1$ rồi tính ra $h = 6\text{ m}$.
+
+### toan-8-2-item-035 |  Thực hành tính toán trên phân thức đại số và vẽ đồ thị hàm số với phần mềm GeoGebra
+Kiến thức cần nhớ
+Em muốn kiểm tra kết quả rút gọn phân thức hoặc xem hình dáng đồ thị hàm số mà tính tay thấy khó thì làm thế nào. Phần mềm GeoGebra sẽ là trợ thủ đắc lực giúp em học tốt môn toán.
+- Phần mềm GeoGebra hỗ trợ tính toán đại số bao gồm cộng, trừ, nhân, chia các phân thức đại số trong cửa sổ CAS hoặc thanh nhập lệnh.
+- Khi làm việc với phân thức, em cần nhập đúng các biểu thức tử và mẫu nằm trong dấu ngoặc để phần mềm hiểu đúng thứ tự ưu tiên của phép toán.
+- Để vẽ đồ thị hàm số, em chỉ cần gõ công thức hàm số vào ô nhập lệnh, ví dụ gõ $y = 2x + 3$, phần mềm sẽ tự động vẽ đường thẳng tương ứng trên mặt phẳng tọa độ.
+- Em có thể thay đổi màu sắc, nhãn tên của đồ thị hoặc ẩn hiện các đối tượng bằng cách nháy chuột phải vào đối tượng đó và chọn thuộc tính.
+Ví dụ
+**Ví dụ 1.** Tính toán giá trị và rút gọn phân thức $\frac{x^2 - 4}{x - 2}$ bằng phần mềm GeoGebra.
+Bước 1. Mở phần mềm GeoGebra, chọn chế độ CAS để làm việc với tính toán đại số.
+Bước 2. Nhập biểu thức $(x^2 - 4) / (x - 2)$ vào dòng lệnh và nhấn phím Enter để nhận kết quả rút gọn là $x + 2$.
+
+### toan-8-2-item-036 |  Mô tả thí nghiệm ngẫu nhiên với phần mềm Excel
+Kiến thức cần nhớ
+Khi em muốn tung một đồng xu hoặc gieo một con xúc xắc trên máy tính để làm bài tập xác suất, em có thể dùng phần mềm Excel rất nhanh chóng.
+- Hàm RAND() trong Excel giúp em tạo ra các số ngẫu nhiên lớn hơn hoặc bằng $0$ và nhỏ hơn $1$.
+- Hàm RANDBETWEEN(bottom, top) giúp em tạo ra các số nguyên ngẫu nhiên nằm trong khoảng từ số dưới đến số trên.
+- Em có thể dùng tính năng Copy và Paste Value để cố định các số ngẫu nhiên vừa tạo ra mà không bị thay đổi mỗi khi tính toán lại.
+Ví dụ
+**Ví dụ 1.** Em hãy mô phỏng việc gieo một con xúc xắc cân đối $6$ mặt bằng hàm trong Excel.
+Bước 1. Em mở bảng tính Excel và chọn một ô bất kỳ để nhập công thức.
+Bước 2. Em gõ vào ô đó công thức =RANDBETWEEN(1, 6) rồi nhấn phím Enter.

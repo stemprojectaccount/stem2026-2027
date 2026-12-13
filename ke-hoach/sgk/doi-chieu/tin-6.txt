@@ -1,0 +1,38 @@
+Phân biệt thông tin với vật mang tin | tin-6-1-lesson-1 | DU | -
+Nhận biết sự khác nhau giữa thông tin và dữ liệu | tin-6-1-lesson-1 | DU | -
+Nêu ví dụ minh hoạ mối quan hệ giữa thông tin và dữ liệu | tin-6-1-lesson-1 | DU | -
+Nêu ví dụ minh hoạ tầm quan trọng của thông tin | tin-6-1-lesson-1 | DU | -
+Giải thích máy tính là công cụ hiệu quả để thu thập, lưu trữ, xử lí, truyền thông tin; nêu ví dụ | tin-6-1-lesson-2 | DU | -
+Nêu các bước cơ bản trong xử lí thông tin | tin-6-1-lesson-2 | DU | -
+Giải thích có thể biểu diễn thông tin chỉ với hai kí hiệu 0 và 1 | tin-6-1-lesson-3 | DU | -
+Biết bit là đơn vị nhỏ nhất trong lưu trữ thông tin | tin-6-1-lesson-3 | DU | -
+Nêu tên và độ lớn (xấp xỉ thập phân) các đơn vị Byte, KB, MB, GB, quy đổi gần đúng | tin-6-1-lesson-3 | MONG | Bài dùng 1024 là chính; thêm bảng quy đổi xấp xỉ 1 KB~1 nghìn byte, 1 MB~1 triệu, 1 GB~1 tỉ và bài tập đổi.
+Nêu sơ lược khả năng lưu trữ của thiết bị nhớ thông dụng: đĩa cứng, USB, CD, thẻ nhớ | tin-6-1-lesson-3 | THIEU | Thêm bảng dung lượng điển hình: đĩa cứng (hàng trăm GB-TB), USB, CD (~700 MB), thẻ nhớ, kèm ví dụ ước lượng.
+Nêu khái niệm và lợi ích của mạng máy tính | tin-6-1-lesson-4 | DU | -
+Nêu ví dụ cụ thể mạng không dây tiện dụng hơn mạng có dây | tin-6-1-lesson-4 | MONG | Mới nêu ưu nhược chung; thêm ví dụ cụ thể (điện thoại, laptop di chuyển trong nhà, quán cà phê).
+Nêu thành phần chủ yếu của mạng máy tính và tên thiết bị mạng cơ bản: Switch, Access Point | tin-6-1-lesson-4 | MONG | Gọi tên tiếng Việt, chưa nêu tên Switch, Access Point, Router; thêm tên tiếng Anh và công dụng từng thiết bị.
+Giới thiệu tóm tắt đặc điểm và ích lợi chính của Internet | tin-6-1-lesson-5 | DU | -
+Trình bày sơ lược WWW, website, địa chỉ website, trình duyệt | tin-6-1-lesson-6 | DU | -
+Xem và nêu thông tin chính trên trang web cho trước | tin-6-1-lesson-6 | MONG | Chỉ có ví dụ trang chủ, liên kết; thêm bài tập đọc một trang web mẫu và nêu tiêu đề, nội dung chính, liên kết.
+Khai thác thông tin trên trang web thông dụng: tra từ điển, xem thời tiết, tin thời sự | tin-6-1-lesson-6, tin-6-1-lesson-7 | THIEU | Thêm hướng dẫn từng bước tra từ điển trực tuyến, xem dự báo thời tiết, đọc báo điện tử, kèm bài tập.
+Nêu công dụng của máy tìm kiếm | tin-6-1-lesson-7 | DU | -
+Xác định từ khoá ứng với một mục đích tìm kiếm cho trước | tin-6-1-lesson-7 | DU | -
+Nêu ưu, nhược điểm cơ bản của thư điện tử so với phương thức liên lạc khác | tin-6-1-lesson-8 | MONG | Có ưu nhược điểm nhưng chưa so sánh với thư giấy, điện thoại, tin nhắn; thêm bảng so sánh.
+Biết đăng kí tài khoản email; đăng nhập, soạn, gửi email, thoát ra | tin-6-1-lesson-8 | MONG | Có soạn, gửi, đăng xuất; thiếu hướng dẫn đăng kí tài khoản và đăng nhập từng bước.
+Giới thiệu sơ lược tác hại, nguy cơ khi tham gia Internet; nêu biện pháp phòng ngừa | tin-6-1-lesson-9 | DU | -
+Trình bày tầm quan trọng của sự an toàn, hợp pháp của thông tin cá nhân và tập thể, nêu ví dụ | tin-6-1-lesson-9 | MONG | Chỉ nhắc giữ kín thông tin; thêm giải thích vì sao và khía cạnh hợp pháp (bản quyền, thông tin tập thể) cùng ví dụ.
+Bảo vệ thông tin và tài khoản cá nhân với sự hỗ trợ của người lớn | tin-6-1-lesson-9 | DU | -
+Nêu một vài cách thông dụng chia sẻ thông tin bản thân, tập thể an toàn và hợp pháp | tin-6-1-lesson-9 | MONG | Chỉ có mục chia sẻ có trách nhiệm ngắn; thêm cách cụ thể: cài đặt quyền riêng tư, xin phép, ghi nguồn.
+Nhận diện thông điệp (email, yêu cầu kết bạn, lời mời CLB) lừa đảo hoặc nội dung xấu | tin-6-1-lesson-9 | MONG | Có một ví dụ trúng thưởng; thêm dấu hiệu nhận biết email giả mạo, lời mời kết bạn, liên kết lạ.
+Trình bày tác dụng của công cụ căn lề, định dạng, tìm kiếm, thay thế trong soạn thảo | tin-6-2-lesson-11, tin-6-2-lesson-13 | DU | -
+Thực hiện định dạng văn bản, trình bày trang văn bản và in | tin-6-2-lesson-11 | DU | -
+Sử dụng công cụ tìm kiếm và thay thế của phần mềm soạn thảo | tin-6-2-lesson-13 | DU | -
+Trình bày thông tin ở dạng bảng | tin-6-2-lesson-12 | DU | -
+Soạn thảo văn bản phục vụ học tập và sinh hoạt hàng ngày | tin-6-2-lesson-11, tin-6-2-lesson-14 | DU | -
+Nêu các chức năng đặc trưng của phần mềm soạn thảo văn bản | tin-6-2-lesson-11 | MONG | Chỉ nói tạo, sửa, định dạng, lưu, in; thêm chèn ảnh, bảng, kiểm tra chính tả, tìm và thay thế vào một mục tổng hợp.
+Sắp xếp logic và trình bày bằng sơ đồ tư duy các ý tưởng, khái niệm | tin-6-2-lesson-10 | DU | -
+Giải thích lợi ích sơ đồ tư duy, nhu cầu dùng phần mềm sơ đồ tư duy | tin-6-2-lesson-10 | DU | -
+Sử dụng phần mềm tạo sơ đồ tư duy đơn giản | tin-6-2-lesson-10 | MONG | Chỉ nêu tên phần mềm và thao tác chung; thêm các bước cụ thể trên một phần mềm (XMind hoặc Coggle) kèm bài tập.
+Diễn tả sơ lược khái niệm thuật toán, nêu ví dụ | tin-6-2-lesson-15 | DU | -
+Mô tả thuật toán đơn giản có cấu trúc tuần tự, rẽ nhánh, lặp dưới dạng liệt kê hoặc sơ đồ khối | tin-6-2-lesson-15, tin-6-2-lesson-16 | MONG | Có bảng kí hiệu sơ đồ khối nhưng không có ví dụ vẽ sơ đồ khối cho rẽ nhánh và lặp; thêm ví dụ.
+Biết chương trình mô tả thuật toán để máy tính hiểu và thực hiện | tin-6-2-lesson-17 | DU | -

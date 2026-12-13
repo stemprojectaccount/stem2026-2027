@@ -1,0 +1,372 @@
+### tin-6-1-lesson-1 | Bài 1 Thông tin và dữ liệu
+Kiến thức cần nhớ
+Sáng nay em nhìn bản tin thấy hình đám mây có mưa, rồi quyết định mang áo mưa. Chỉ trong vài giây em đã dùng cả dữ liệu lẫn thông tin.
+**Thông tin** là những gì giúp con người hiểu biết về thế giới xung quanh và về chính mình. Ví dụ: "hôm nay trời sẽ mưa".
+**Dữ liệu** là những gì được ghi lại để chứa thông tin. Dữ liệu có thể là chữ, số, hình ảnh hoặc âm thanh. Hình đám mây, con số 26 °C, dòng chữ "mưa rào" đều là dữ liệu.
+**Vật mang tin** là phương tiện dùng để lưu trữ và truyền tải thông tin: tờ giấy, tấm biển, thẻ nhớ, đĩa, USB.
+Ba khái niệm nối với nhau như sau: thông tin được ghi lên vật mang tin thì trở thành dữ liệu; người đọc hiểu dữ liệu thì có thông tin. Cùng một dữ liệu có thể đem lại thông tin khác nhau. Số 39 viết trên bảng không nói lên nhiều điều, nhưng hiện trên nhiệt kế y tế thì cho biết người đó đang sốt.
+**Tầm quan trọng.** Thông tin đem lại hiểu biết, từ đó giúp ta lựa chọn. Biết giờ xe buýt chạy, em ra bến đúng lúc. Biết bài kiểm tra gồm phần nào, em ôn đúng phần đó. Thông tin sai thì dễ dẫn tới quyết định sai, nên cần xem thông tin đến từ đâu.
+Ví dụ
+**Ví dụ 1.** Trên cổng trường có tấm biển ghi "Nghỉ học thứ Bảy, 12/12". Đâu là vật mang tin, dữ liệu, thông tin?
+Bước 1. Vật chứa nội dung là tấm biển, đó là vật mang tin.
+Bước 2. Dòng chữ và số viết trên biển là dữ liệu.
+Bước 3. Điều em hiểu được "thứ Bảy này không phải đến trường" là thông tin.
+**Ví dụ 2.** Bạn An nghe tiếng trống trường và biết đã vào lớp. Tiếng trống là dữ liệu dạng âm thanh, điều An biết được là thông tin.
+
+### tin-6-1-lesson-2 | Bài 2 Xử lí thông tin
+Kiến thức cần nhớ
+Khi em đá phạt đền, mắt nhìn vị trí thủ môn, đầu nhớ lần trước đã sút góc nào, não chọn góc sút, rồi chân thực hiện. Chỉ trong chốc lát em đã xử lí thông tin.
+Quá trình xử lí thông tin gồm bốn hoạt động:
+1. **Thu nhận thông tin**: nhìn, nghe, đọc, ngửi, chạm.
+2. **Lưu trữ thông tin**: ghi nhớ trong đầu, ghi vào sổ.
+3. **Xử lí thông tin**: suy nghĩ, tính toán, so sánh để có thông tin mới.
+4. **Truyền thông tin**: nói, viết, vẽ, ra hiệu cho người khác.
+**Máy tính cũng làm đủ bốn việc đó** nhờ bốn thành phần:
+| Hoạt động | Thành phần | Ví dụ |
+|---|---|---|
+| Thu nhận | Thiết bị vào | Bàn phím, chuột, micro, camera |
+| Lưu trữ | Bộ nhớ | Thẻ nhớ, ổ đĩa, RAM |
+| Xử lí | Bộ xử lí | CPU |
+| Truyền | Thiết bị ra | Màn hình, loa, máy in |
+Máy tính giúp con người xử lí thông tin hiệu quả vì nó tính toán rất nhanh và chính xác, lưu được lượng dữ liệu lớn, làm việc liên tục không mệt. Tuy vậy, máy chỉ làm theo chương trình do con người viết. Nếu nhập dữ liệu sai thì kết quả cũng sai.
+Ví dụ
+**Ví dụ 1.** Mẹ đọc công thức nấu ăn trên mạng, nhớ các bước, tính lượng gạo cho sáu người rồi dặn em đong gạo.
+Bước 1. Đọc công thức là thu nhận.
+Bước 2. Nhớ các bước là lưu trữ.
+Bước 3. Tính lượng gạo là xử lí.
+Bước 4. Dặn em là truyền thông tin.
+**Ví dụ 2.** Em gõ 125 + 75 vào máy tính cầm tay, màn hình hiện 200. Phím bấm là thiết bị vào, bộ xử lí làm phép cộng, màn hình là thiết bị ra.
+
+### tin-6-1-lesson-3 | Bài 3 Thông tin trong máy tính
+Kiến thức cần nhớ
+Một bóng đèn chỉ có hai trạng thái: tắt hoặc sáng. Các mạch điện bên trong máy tính cũng vậy, nên máy dùng hai kí hiệu 0 và 1.
+**Bit** là đơn vị nhỏ nhất để lưu trữ thông tin. Mỗi bit nhận một trong hai giá trị 0 hoặc 1. Một bit chỉ phân biệt được 2 trường hợp, hai bit phân biệt được 4 trường hợp (00, 01, 10, 11), ba bit được 8 trường hợp.
+**Mọi dữ liệu trong máy đều là dãy bit:**
+- Số được đổi sang dãy 0 và 1.
+- Văn bản: mỗi kí tự ứng với một dãy bit.
+- Hình ảnh: ảnh chia thành rất nhiều điểm ảnh, màu của mỗi điểm được ghi bằng dãy bit.
+- Âm thanh: độ cao, độ to theo thời gian được ghi thành số rồi thành dãy bit.
+**Đơn vị đo dung lượng.** 8 bit tạo thành 1 byte. Các đơn vị lớn hơn:
+| Đơn vị | Kí hiệu | Giá trị |
+|---|---|---|
+| Kilobyte | KB | 1024 byte |
+| Megabyte | MB | 1024 KB |
+| Gigabyte | GB | 1024 MB |
+| Terabyte | TB | 1024 GB |
+Khi ước lượng nhanh, có thể coi 1024 xấp xỉ 1000.
+Ví dụ
+**Ví dụ 1.** Một bức ảnh khoảng 4 MB. Thẻ nhớ 16 GB chứa được chừng bao nhiêu ảnh như thế?
+Bước 1. Đổi 16 GB $= 16 \times 1024 = 16384$ MB.
+Bước 2. Lấy $16384 : 4 = 4096$ ảnh. Thực tế ít hơn một chút vì thẻ còn chứa dữ liệu khác.
+**Ví dụ 2.** Dùng 2 bit để ghi bốn hướng: 00 là lên, 01 là xuống, 10 là trái, 11 là phải. Dãy 00 10 10 nghĩa là lên, trái, trái.
+
+### tin-6-1-lesson-4 | Bài 4 Mạng máy tính
+Kiến thức cần nhớ
+Phòng tin học có 30 máy nhưng chỉ một máy in. Nhờ các máy được nối với nhau, máy nào cũng in được mà không cần bê máy in đi.
+**Mạng máy tính** là hai hay nhiều máy tính và thiết bị được kết nối để truyền thông tin cho nhau.
+**Lợi ích.** Người dùng trong mạng có thể:
+- Trao đổi thông tin nhanh: gửi tệp, nhắn tin.
+- Chia sẻ dữ liệu, ví dụ một thư mục bài học cho cả lớp.
+- Dùng chung thiết bị như máy in, ổ đĩa.
+**Thành phần chủ yếu:**
+1. **Thiết bị đầu cuối**: máy tính, điện thoại, máy in, ti vi thông minh, camera.
+2. **Thiết bị kết nối**: bộ chia, bộ chuyển mạch, bộ định tuyến, dây cáp, điểm truy cập không dây.
+3. **Phần mềm mạng**: ứng dụng truyền thông và phần mềm điều khiển quá trình truyền dữ liệu.
+**Có dây và không dây.** Kết nối có dây dùng cáp, thường ổn định hơn nhưng vướng dây. Kết nối không dây dùng sóng, ví dụ Wi-Fi, di chuyển dễ dàng nhưng sóng yếu khi ở xa hoặc bị tường chắn.
+Ví dụ
+**Ví dụ 1.** Nhà Minh có một máy tính bàn cắm cáp, hai điện thoại và một ti vi dùng Wi-Fi, cùng nối vào một bộ định tuyến. Hãy phân loại.
+Bước 1. Máy tính bàn, điện thoại, ti vi là thiết bị đầu cuối.
+Bước 2. Bộ định tuyến và dây cáp là thiết bị kết nối.
+Bước 3. Trình duyệt, ứng dụng nhắn tin trên các máy là phần mềm.
+**Ví dụ 2.** Lớp 6A để ảnh tham quan trong thư mục dùng chung. Các bạn mở xem từ máy của mình. Đây là lợi ích chia sẻ dữ liệu.
+
+### tin-6-1-lesson-5 | Bài 5 Internet
+Kiến thức cần nhớ
+Em nhắn tin cho người thân ở nước khác, vài giây sau đã có trả lời. Tin nhắn đã đi qua rất nhiều mạng nối với nhau.
+**Internet** là mạng liên kết các mạng máy tính trên khắp thế giới. Người dùng truy cập Internet để tìm kiếm, chia sẻ, lưu trữ và trao đổi thông tin.
+Muốn vào Internet, em cần đăng kí với một **nhà cung cấp dịch vụ Internet**, rồi kết nối thiết bị qua cáp, Wi-Fi hoặc mạng di động.
+**Đặc điểm chính:**
+- **Tính toàn cầu**: kết nối mọi nơi trên thế giới.
+- **Tính tương tác**: người dùng vừa nhận vừa gửi thông tin cho nhau.
+- **Tính dễ tiếp cận**: có thiết bị và kết nối là dùng được, ở bất cứ đâu, bất cứ lúc nào.
+- **Tính không chủ sở hữu**: không cá nhân hay tổ chức nào là chủ của toàn bộ Internet.
+Ngoài ra thông tin trên Internet được cập nhật liên tục và rất đa dạng.
+**Lợi ích:** học trực tuyến, tra cứu tài liệu, gọi hình ảnh cho người thân, mua bán, xem phim, nghe nhạc, đọc tin tức. Thông tin trên đó không phải lúc nào cũng đúng, vì ai cũng có thể đăng. Em cần chọn nguồn đáng tin.
+Ví dụ
+**Ví dụ 1.** Hoa bình luận về bài viết, tác giả trả lời ngay bên dưới. Việc này thể hiện đặc điểm nào?
+Bước 1. Có hai chiều: Hoa gửi ý kiến, tác giả phản hồi.
+Bước 2. Vậy đây là tính tương tác.
+**Ví dụ 2.** Ở quê, ông dùng điện thoại xem dự báo thời tiết lúc 5 giờ sáng. Chỉ cần thiết bị và sóng di động là xem được, đó là tính dễ tiếp cận.
+
+### tin-6-1-lesson-6 | Bài 6 Mạng thông tin toàn cầu
+Kiến thức cần nhớ
+Đọc sách giấy, em lật từng trang. Đọc trên web, em bấm vào một từ là nhảy ngay sang trang khác. Từ bấm được đó là **liên kết**.
+**Trang web** là một trang thông tin trên mạng, có thể chứa chữ, hình ảnh, âm thanh, video và liên kết. Trang có chứa liên kết như vậy gọi là **siêu văn bản**.
+**Website** là tập hợp các trang web liên quan, có chung một địa chỉ truy cập. Trang mở ra đầu tiên khi vào website gọi là **trang chủ**.
+**Địa chỉ trang web** giống như địa chỉ nhà. Ví dụ `https://vi.wikipedia.org` là địa chỉ của Wikipedia tiếng Việt.
+**Mạng thông tin toàn cầu** (World Wide Web, viết tắt WWW) là hệ thống các website trên Internet. Internet là hệ thống mạng nối các máy, còn WWW là một dịch vụ chạy trên đó.
+**Trình duyệt** là phần mềm giúp em mở và xem trang web. Một số trình duyệt quen thuộc: Google Chrome, Cốc Cốc, Microsoft Edge, Mozilla Firefox, Safari.
+**Cách mở trang web:**
+1. Mở trình duyệt.
+2. Gõ địa chỉ vào thanh địa chỉ.
+3. Nhấn phím Enter.
+Nút mũi tên quay lại giúp về trang vừa xem. Nút dấu cộng mở thêm một thẻ mới.
+Ví dụ
+**Ví dụ 1.** Em vào website của trường, thấy mục "Tin tức", bấm vào thì mở ra trang có nhiều bài viết. Hãy chỉ ra trang chủ và liên kết.
+Bước 1. Trang hiện ra đầu tiên là trang chủ.
+Bước 2. Mục "Tin tức" bấm được nên là liên kết.
+Bước 3. Trang chủ, trang tin tức và các trang khác hợp lại thành website.
+**Ví dụ 2.** Em dùng Cốc Cốc, bạn dùng Chrome, cùng gõ một địa chỉ. Hai bạn xem được cùng trang web vì địa chỉ giống nhau, trình duyệt chỉ là công cụ để xem.
+
+### tin-6-1-lesson-7 | Bài 7 Tìm kiếm thông tin trên Internet
+Kiến thức cần nhớ
+Trên Internet có rất nhiều trang web. Tìm một trang giữa chừng ấy giống tìm một cuốn sách trong thư viện khổng lồ. **Máy tìm kiếm** làm việc đó giúp em.
+**Máy tìm kiếm** là website đặc biệt, giúp tìm thông tin trên Internet theo **từ khoá**. Một số máy tìm kiếm: google.com, bing.com, coccoc.com/search.
+**Từ khoá** là từ hoặc cụm từ liên quan đến nội dung cần tìm. Kết quả là danh sách liên kết, có thể ở dạng trang web, hình ảnh hoặc video.
+**Cách tìm:**
+1. Mở trình duyệt, vào máy tìm kiếm.
+2. Gõ từ khoá vào ô tìm kiếm, nhấn Enter.
+3. Đọc tiêu đề và đoạn giới thiệu, chọn liên kết phù hợp.
+**Mẹo chọn từ khoá:**
+- Dùng từ chính, bỏ từ thừa. Gõ "cách trồng cây đậu" tốt hơn "em muốn biết làm sao để trồng được cây đậu".
+- Thêm chi tiết khi kết quả quá rộng: "sông dài nhất Việt Nam".
+- Đặt cụm từ trong dấu ngoặc kép để tìm đúng cụm đó: "biến đổi khí hậu". Khi đó số kết quả thường ít hơn và sát hơn.
+**Kiểm tra kết quả.** Kết quả đứng đầu chưa chắc đúng nhất, có khi là quảng cáo. Hãy xem ai viết, viết khi nào, và so sánh ít nhất hai nguồn.
+Ví dụ
+**Ví dụ 1.** Tìm chiều cao đỉnh Fansipan.
+Bước 1. Chọn từ khoá: chiều cao đỉnh Fansipan.
+Bước 2. Mở hai kết quả từ trang đáng tin.
+Bước 3. So sánh số liệu. Nếu lệch nhau, xem trang nào nói rõ năm đo và cơ quan đo.
+**Ví dụ 2.** Gõ "chuột" ra cả con chuột lẫn chuột máy tính. Em thêm chi tiết: "chuột máy tính không dây". Kết quả sát hơn.
+
+### tin-6-1-lesson-8 | Bài 8 Thư điện tử
+Kiến thức cần nhớ
+Gửi thư giấy ra tỉnh khác mất vài ngày. Thư điện tử thường đến nơi chỉ sau vài giây.
+**Thư điện tử** (email) là thư được gửi và nhận qua mạng máy tính. **Dịch vụ thư điện tử** cung cấp chức năng soạn, gửi, nhận, chuyển tiếp, lưu trữ và quản lí thư.
+**Địa chỉ thư điện tử** có dạng:
+tên đăng nhập @ địa chỉ máy chủ thư điện tử
+Ví dụ `lop6a.banmai@example.com`: tên đăng nhập là `lop6a.banmai`, máy chủ là `example.com`. Mỗi địa chỉ là duy nhất, không trùng với ai.
+**Ưu điểm:** nhanh, chi phí thấp, gửi được cho nhiều người cùng lúc, đính kèm được tệp, lưu và tìm lại dễ.
+**Hạn chế:** phải có kết nối mạng và thiết bị; có thể nhận thư rác, thư lừa đảo; tệp đính kèm có thể chứa virus.
+**Gửi một bức thư:**
+1. Đăng nhập, chọn Soạn thư.
+2. Điền địa chỉ người nhận.
+3. Viết tiêu đề ngắn, nói đúng nội dung thư.
+4. Viết nội dung, đính kèm tệp nếu cần.
+5. Đọc lại rồi bấm Gửi.
+Dùng xong trên máy chung, em nhớ **đăng xuất**.
+Ví dụ
+**Ví dụ 1.** Địa chỉ nào viết đúng: `minh.example.com`, `minh@example.com`, `minh @ example.com`?
+Bước 1. Địa chỉ phải có đúng một kí hiệu @, nên loại địa chỉ thứ nhất.
+Bước 2. Địa chỉ không chứa dấu cách, nên loại địa chỉ thứ ba.
+Bước 3. Còn lại `minh@example.com` là đúng.
+**Ví dụ 2.** Em nộp bài cho cô. Tiêu đề "Bài tập Tin học 6, Nguyễn An, lớp 6A" tốt hơn "Bài của em", vì cô nhìn là biết ai gửi và gửi gì.
+
+### tin-6-1-lesson-9 | Bài 9 An toàn thông tin trên Internet
+Kiến thức cần nhớ
+Một tài khoản lạ nhắn: "Em trúng thưởng điện thoại, gửi số thẻ của mẹ để nhận quà". Đây là một kiểu lừa rất hay gặp.
+**Những nguy cơ khi dùng Internet:**
+- Lộ thông tin cá nhân, bị mất tài khoản.
+- Bị lừa đảo, dụ dỗ, đe doạ, bắt nạt trên mạng.
+- Máy nhiễm virus hoặc phần mềm độc hại.
+- Gặp thông tin sai, nội dung không phù hợp lứa tuổi.
+- Nghiện mạng, ảnh hưởng sức khoẻ và việc học.
+**Năm quy tắc an toàn:**
+1. **Giữ an toàn**: không cho người lạ biết họ tên đầy đủ, địa chỉ, trường lớp, số điện thoại, mật khẩu.
+2. **Không gặp gỡ** người mới quen trên mạng khi chưa được bố mẹ đồng ý và đi cùng.
+3. **Đừng chấp nhận** thư, tệp, lời mời kết bạn từ người lạ.
+4. **Kiểm tra độ tin cậy** của thông tin trước khi tin và chia sẻ.
+5. **Hãy nói ra** với người em tin cậy khi thấy sợ, khó chịu.
+**Mật khẩu tốt** thường dài từ 8 kí tự trở lên, có chữ hoa, chữ thường, chữ số, kí hiệu, và không chứa tên hay ngày sinh. Mỗi tài khoản nên dùng một mật khẩu riêng. Dùng xong máy chung thì đăng xuất.
+**Chia sẻ có trách nhiệm.** Không đăng ảnh, chuyện riêng của người khác khi họ chưa đồng ý. Không lan truyền tin chưa kiểm chứng.
+Ví dụ
+**Ví dụ 1.** So sánh hai mật khẩu: "minh2014" và "Meo7@anca!".
+Bước 1. "minh2014" có tên và năm sinh, người quen dễ đoán.
+Bước 2. "Meo7@anca!" dài 10 kí tự, có đủ bốn loại kí tự và không chứa thông tin cá nhân, nên khó đoán hơn.
+**Ví dụ 2.** Bạn bị một nhóm nhắn tin chế giễu. Cách xử lí: không trả lời qua lại, chụp lại tin nhắn làm bằng chứng, chặn tài khoản và kể cho bố mẹ hoặc thầy cô.
+
+### tin-6-2-lesson-10 | Bài 10 Sơ đồ tư duy
+Kiến thức cần nhớ
+Một bài Lịch sử dài ba trang rất khó nhớ. Cũng nội dung đó, vẽ thành một hình có nhánh toả ra thì nhìn một lần đã thấy toàn bộ ý chính.
+**Sơ đồ tư duy** là cách trình bày thông tin bằng từ ngữ ngắn gọn, hình ảnh, đường nối và màu sắc.
+**Thành phần:**
+- **Chủ đề chính** đặt ở giữa hoặc ở trên cùng.
+- **Chủ đề nhánh** nối từ chủ đề chính ra.
+- **Chủ đề nhánh nhỏ hơn** nối tiếp từ mỗi nhánh.
+- **Đường nối** cho thấy ý nào thuộc ý nào.
+**Cách vẽ trên giấy:**
+1. Viết chủ đề chính, vẽ khung bao quanh.
+2. Vẽ các nhánh lớn, mỗi nhánh một màu, ghi từ khoá lên nhánh.
+3. Thêm nhánh nhỏ cho chi tiết.
+4. Thêm hình vẽ đơn giản.
+**Tạo bằng phần mềm** như MindMaple, XMind, Coggle: nhập chủ đề chính, thêm nhánh, đổi màu, kéo thả. Vẽ bằng phần mềm thì dễ sửa, dễ sao chép và chia sẻ. Vẽ tay thì làm được ở mọi nơi, tự do sáng tạo, nhưng sửa lại khó.
+Sơ đồ tư duy hợp với việc ghi bài, ôn tập, lên kế hoạch, trình bày ý tưởng theo nhóm.
+Ví dụ
+**Ví dụ 1.** Vẽ sơ đồ tư duy cho "Kế hoạch tổ chức sinh nhật".
+Bước 1. Chủ đề chính: Sinh nhật.
+Bước 2. Nhánh lớn: Khách mời, Đồ ăn, Trò chơi, Trang trí.
+Bước 3. Nhánh nhỏ của Đồ ăn: bánh kem, trái cây, nước cam.
+Bước 4. Tô mỗi nhánh một màu.
+**Ví dụ 2.** Bạn Tú ghi trên nhánh cả câu: "Chúng ta sẽ mời khoảng mười bạn trong tổ đến chơi". Nên rút gọn thành "10 bạn trong tổ" để sơ đồ thoáng và dễ đọc.
+
+### tin-6-2-lesson-11 | Bài 11 Định dạng văn bản
+Kiến thức cần nhớ
+Hai tờ thông báo có nội dung giống hệt nhau. Tờ nào có tiêu đề to ở giữa, các đoạn thẳng hàng thì ai cũng đọc tờ đó trước. Khác nhau là ở **định dạng**.
+**Phần mềm soạn thảo văn bản** giúp tạo, chỉnh sửa, định dạng, lưu và in văn bản. Hai phần mềm hay gặp là Microsoft Word và LibreOffice Writer.
+**Định dạng kí tự:** chọn phông chữ, cỡ chữ, màu chữ, kiểu chữ đậm, nghiêng, gạch chân.
+**Định dạng đoạn văn bản** tác động lên cả đoạn:
+- Căn lề: trái, phải, giữa, đều hai bên.
+- Khoảng cách giữa các dòng, giữa các đoạn.
+- Thụt lề dòng đầu.
+Muốn định dạng một đoạn, chỉ cần đặt con trỏ vào đoạn đó. Muốn định dạng kí tự thì phải chọn (bôi đen) phần chữ cần đổi.
+**Định dạng trang văn bản:** chọn hướng trang đứng hoặc ngang, khổ giấy (thường là A4), lề trên, dưới, trái, phải.
+**In văn bản:** vào File, chọn Print. Xem trước hình trang in, chọn máy in, số bản, các trang cần in rồi bấm Print. Nhớ xem trước để khỏi tốn giấy.
+Ví dụ
+**Ví dụ 1.** Trình bày giấy mời họp lớp.
+Bước 1. Gõ xong toàn bộ nội dung.
+Bước 2. Chọn dòng "GIẤY MỜI", đặt chữ đậm, cỡ 20, căn giữa.
+Bước 3. Đặt các đoạn nội dung căn đều hai bên, thụt dòng đầu.
+Bước 4. Dòng ngày tháng căn phải. Xem trước rồi in.
+**Ví dụ 2.** Bảng có nhiều cột bị tràn khỏi trang đứng. Đổi hướng trang sang ngang là đủ chỗ mà không phải giảm cỡ chữ.
+
+### tin-6-2-lesson-12 | Bài 12 Trình bày thông tin ở dạng bảng
+Kiến thức cần nhớ
+Thử đọc câu này: "Thứ Hai có Toán, Văn, Anh; thứ Ba có Tin, Toán, Nhạc…". Đọc một hồi là rối. Xếp vào thời khoá biểu thì nhìn một cái là thấy.
+**Bảng** trình bày thông tin cô đọng theo **hàng** và **cột**. Chỗ một hàng và một cột gặp nhau là một **ô**. Bảng giúp tra cứu, so sánh, tổng hợp dễ hơn. Thông tin nên để dạng bảng khi có nhiều đối tượng cùng loại, mỗi đối tượng có các đặc điểm giống nhau.
+**Tạo bảng** trong Word: vào thẻ Insert, chọn Table, kéo chuột chọn số cột, số hàng. Nếu bảng lớn, chọn Insert Table rồi gõ số cột, số hàng.
+**Chỉnh bảng:** bấm vào một ô, khi đó xuất hiện thẻ Layout của bảng.
+- Insert Above, Insert Below: chèn hàng phía trên, phía dưới.
+- Insert Left, Insert Right: chèn cột bên trái, bên phải.
+- Delete: xoá ô, hàng, cột hoặc cả bảng.
+- Merge Cells: gộp nhiều ô thành một ô.
+- Split Cells: tách một ô thành nhiều ô.
+**Định dạng bảng:** thay độ rộng cột bằng cách kéo đường kẻ, tô màu hàng tiêu đề, căn giữa nội dung trong ô, đổi kiểu đường viền.
+Ví dụ
+**Ví dụ 1.** Lập bảng theo dõi việc đọc sách của tổ gồm 5 bạn, có số thứ tự, họ tên, số cuốn.
+Bước 1. Có 3 đặc điểm nên cần 3 cột.
+Bước 2. Có 5 bạn và 1 hàng tiêu đề nên cần 6 hàng.
+Bước 3. Chèn bảng 3 cột, 6 hàng, nhập dữ liệu.
+Bước 4. Tô màu và in đậm hàng tiêu đề.
+**Ví dụ 2.** Có thêm bạn thứ sáu. Bấm vào hàng cuối, chọn Insert Below để thêm một hàng, không cần làm lại bảng.
+
+### tin-6-2-lesson-13 | Bài 13 Thực hành: Tìm kiếm và thay thế
+Kiến thức cần nhớ
+Bài viết dài mười trang, em phát hiện mình gõ sai tên "Nguyễn Huệ" thành "Nguyễn Huê" ở rất nhiều chỗ. Dò bằng mắt vừa lâu vừa sót. Máy tính làm việc này trong một giây.
+**Tìm kiếm (Find)** giúp tìm nhanh vị trí của một từ hoặc cụm từ.
+1. Vào thẻ Home, chọn Find, hoặc nhấn Ctrl + F.
+2. Gõ từ cần tìm.
+3. Các vị trí tìm được sẽ được tô sáng, bấm vào từng kết quả để tới chỗ đó.
+**Thay thế (Replace)** giúp đổi từ này thành từ khác.
+1. Vào thẻ Home, chọn Replace, hoặc nhấn Ctrl + H.
+2. Ô **Find what**: gõ từ cần tìm.
+3. Ô **Replace with**: gõ từ thay thế.
+4. Chọn cách thực hiện:
+   - **Find Next**: tới vị trí kế tiếp, chưa thay.
+   - **Replace**: thay ở vị trí đang chọn.
+   - **Replace All**: thay tất cả cùng lúc.
+Replace All rất nhanh nhưng có thể thay nhầm. Từ cần tìm càng ngắn thì càng dễ nhầm. Nếu không chắc, hãy thay từng chỗ. Lỡ tay thì nhấn **Ctrl + Z** để quay lại.
+Ví dụ
+**Ví dụ 1.** Sửa "Nguyễn Huê" thành "Nguyễn Huệ" trong cả bài.
+Bước 1. Nhấn Ctrl + H.
+Bước 2. Find what: Nguyễn Huê. Replace with: Nguyễn Huệ.
+Bước 3. Bấm Replace All vì cụm từ này rõ ràng, khó nhầm.
+Bước 4. Đọc số lần thay máy báo, rồi tìm lại "Nguyễn Huê" để chắc không còn.
+**Ví dụ 2.** Muốn đổi "an" thành "An" (tên bạn) mà bấm Replace All. Chữ "bàn" vẫn giữ nguyên vì có dấu, nhưng "ngan" có thể thành "ngAn". Nên bấm Find Next và thay từng chỗ.
+
+### tin-6-2-lesson-14 | Bài 14 Thực hành tổng hợp: Hoàn thiện sổ lưu niệm
+Kiến thức cần nhớ
+Cuối năm, cả lớp muốn có một cuốn sổ lưu niệm: ảnh tập thể, danh sách lớp, vài dòng cảm nghĩ. Đây là lúc dùng tất cả những gì em đã học ở chủ đề Ứng dụng tin học.
+**Các phần nên có:**
+- **Trang bìa**: tên lớp, năm học, một ảnh đẹp.
+- **Giới thiệu lớp**: một đoạn văn ngắn, căn đều hai bên.
+- **Danh sách thành viên**: trình bày bằng bảng.
+- **Kỉ niệm**: ảnh kèm chú thích.
+- **Sơ đồ tư duy**: hoạt động của lớp trong năm.
+- **Lời nhắn gửi** của các bạn.
+**Làm việc theo nhóm:**
+1. Bàn bạc cấu trúc sổ, vẽ phác ra giấy.
+2. Phân công, hẹn ngày nộp.
+3. Thống nhất phông chữ, cỡ chữ, màu tiêu đề để các phần giống nhau.
+4. Ghép các phần vào một tệp, lưu thường xuyên.
+5. Đọc soát, sửa lỗi, in hoặc chia sẻ.
+**Chèn ảnh** trong Word: thẻ Insert, chọn Pictures. Chọn ảnh rồi kéo góc để đổi kích thước mà không làm méo. Dùng Wrap Text để chữ chạy quanh ảnh.
+**Tôn trọng mọi người.** Hỏi ý kiến trước khi dùng ảnh của bạn. Không ghi số điện thoại, địa chỉ nhà vào sổ nếu định chia sẻ trên mạng.
+Ví dụ
+**Ví dụ 1.** Nhóm 4 bạn chia việc: An làm bìa và giới thiệu, Bình làm bảng danh sách, Chi chọn ảnh và viết chú thích, Dũng vẽ sơ đồ tư duy và ghép tệp. Cả nhóm cùng đọc soát vào ngày cuối.
+**Ví dụ 2.** Ảnh chèn vào bị méo, mặt ai cũng dài ra. Nguyên nhân là kéo cạnh trên. Cách sửa: nhấn Ctrl + Z, rồi kéo ở góc ảnh để giữ đúng tỉ lệ.
+
+### tin-6-2-lesson-15 | Bài 15 Thuật toán
+Kiến thức cần nhớ
+Muốn gấp một chiếc mũ giấy, em làm theo từng bước trong tờ hướng dẫn. Nếu thiếu một bước hoặc làm sai thứ tự thì không ra chiếc mũ. Tờ hướng dẫn ấy chính là một thuật toán.
+**Thuật toán** là dãy các chỉ dẫn rõ ràng, có trình tự, để giải quyết một nhiệm vụ hay một bài toán.
+- **Đầu vào**: những thông tin, vật liệu có trước khi bắt đầu.
+- **Đầu ra**: kết quả nhận được sau khi thực hiện.
+Một thuật toán tốt cần **rõ ràng** (ai đọc cũng làm giống nhau), **đúng thứ tự** và **kết thúc** sau một số bước.
+**Hai cách mô tả thuật toán:**
+**Cách 1. Liệt kê các bước** bằng ngôn ngữ tự nhiên: Bước 1, Bước 2…
+**Cách 2. Sơ đồ khối**, dùng các hình nối bằng mũi tên:
+| Hình | Ý nghĩa |
+|---|---|
+| Hình chữ nhật bo tròn | Bắt đầu hoặc kết thúc |
+| Hình bình hành | Đưa thông tin vào hoặc ra |
+| Hình chữ nhật | Một bước xử lí |
+| Hình thoi | Kiểm tra điều kiện |
+| Mũi tên | Bước tiếp theo |
+Ví dụ
+**Ví dụ 1.** Thuật toán tính trung bình cộng hai số a và b.
+Đầu vào: hai số a, b. Đầu ra: trung bình cộng.
+Bước 1. Nhập a, b.
+Bước 2. Tính tổng: lấy a cộng b.
+Bước 3. Lấy tổng chia cho 2.
+Bước 4. Thông báo kết quả.
+Thử với a = 7, b = 9: tổng là 16, kết quả là 8.
+**Ví dụ 2.** Pha nước chanh. Đầu vào: chanh, đường, nước. Đầu ra: cốc nước chanh. Các bước: vắt chanh, cho đường, rót nước, khuấy tan.
+
+### tin-6-2-lesson-16 | Bài 16 Các cấu trúc điều khiển
+Kiến thức cần nhớ
+Buổi sáng em đánh răng, ăn sáng, đi học. Nếu trời mưa thì mang áo mưa. Trong giờ thể dục em nhảy dây cho tới khi đủ 50 cái. Ba câu đó chứa ba cấu trúc điều khiển.
+**1. Cấu trúc tuần tự.** Làm lần lượt từng bước, từ trên xuống dưới, mỗi bước một lần.
+**2. Cấu trúc rẽ nhánh.** Kiểm tra điều kiện rồi mới quyết định làm gì.
+- **Dạng thiếu**: Nếu điều kiện đúng thì làm việc A. Sai thì bỏ qua.
+- **Dạng đủ**: Nếu điều kiện đúng thì làm việc A, nếu không thì làm việc B.
+**3. Cấu trúc lặp.** Làm đi làm lại một số việc, có thể:
+- biết trước số lần: lặp lại 10 lần;
+- không biết trước số lần: lặp cho tới khi thoả mãn điều kiện.
+Vòng lặp luôn phải có lúc dừng. Nếu điều kiện dừng không bao giờ xảy ra thì các bước sẽ lặp mãi.
+**Từ để nhận biết:**
+| Cấu trúc | Từ hay gặp |
+|---|---|
+| Tuần tự | đầu tiên, sau đó, cuối cùng |
+| Rẽ nhánh | nếu… thì…, nếu không thì |
+| Lặp | lặp lại, trong khi, cho tới khi |
+Ví dụ
+**Ví dụ 1.** Máy kiểm tra điểm: "Nếu điểm từ 5 trở lên thì báo Đạt, nếu không thì báo Cần cố gắng".
+Bước 1. Điều kiện: điểm từ 5 trở lên.
+Bước 2. Đúng thì báo Đạt, sai thì báo Cần cố gắng. Có cả hai nhánh nên là dạng đủ.
+Bước 3. Thử điểm 5: điều kiện đúng, báo Đạt.
+**Ví dụ 2.** "Rửa từng cái bát cho tới khi hết bát bẩn." Việc rửa lặp lại, không biết trước số lần, dừng khi hết bát bẩn. Đây là cấu trúc lặp.
+
+### tin-6-2-lesson-17 | Bài 17 Chương trình máy tính
+Kiến thức cần nhớ
+Em đưa tờ hướng dẫn gấp mũ giấy cho bạn, bạn làm được. Đưa tờ đó cho máy tính thì máy không hiểu, vì máy không đọc được tiếng Việt như người.
+**Chương trình máy tính** là thuật toán được viết bằng **ngôn ngữ lập trình** để máy hiểu và thực hiện.
+Con đường từ ý tưởng tới chương trình:
+1. Xác định nhiệm vụ: đầu vào, đầu ra.
+2. Viết thuật toán.
+3. Chuyển thuật toán thành chương trình.
+4. Chạy thử, tìm lỗi và sửa.
+**Scratch** là ngôn ngữ lập trình trực quan. Em không phải gõ lệnh, chỉ cần kéo các khối và ghép vào nhau. Một số nhóm khối: Chuyển động, Hiển thị, Âm thanh, Sự kiện, Điều khiển, Cảm biến, Các phép toán, Các biến số.
+**Ba cấu trúc điều khiển trong Scratch:**
+| Cấu trúc | Cách làm trong Scratch |
+|---|---|
+| Tuần tự | Xếp các khối nối tiếp từ trên xuống |
+| Rẽ nhánh | Khối "nếu… thì…", "nếu… thì… nếu không thì…" |
+| Lặp | Khối "lặp lại…", "lặp lại cho đến khi…" |
+**Biến** là nơi lưu dữ liệu có thể thay đổi khi chương trình chạy, ví dụ biến Điểm. Khối "hỏi… và đợi" nhận câu trả lời từ người dùng.
+Ví dụ
+**Ví dụ 1.** Vẽ hình vuông cạnh 100 bước.
+Bước 1. Hình vuông có 4 cạnh bằng nhau, 4 góc 90 độ.
+Bước 2. Mỗi cạnh cần hai việc: di chuyển 100 bước, xoay 90 độ.
+Bước 3. Đặt hai khối đó vào khối "lặp lại 4".
+Muốn vẽ tam giác đều thì lặp 3 lần, mỗi lần xoay 120 độ.
+**Ví dụ 2.** Chương trình tính tuổi: hỏi năm sinh, lấy năm nay trừ năm sinh, rồi nói kết quả. Nếu năm nay là 2026 và năm sinh là 2015 thì kết quả là 11.

@@ -1,0 +1,56 @@
+### tin-6-1-lesson-3
+ke-hoach/sgk/bai/tin-6-1/tin-6-1-lesson-3.md
+- [MONG] Nêu tên và độ lớn (xấp xỉ thập phân) các đơn vị Byte, KB, MB, GB, quy đổi gần đúng → Bài dùng 1024 là chính; thêm bảng quy đổi xấp xỉ 1 KB~1 nghìn byte, 1 MB~1 triệu, 1 GB~1 tỉ và bài tập đổi.
+- [THIEU] Nêu sơ lược khả năng lưu trữ của thiết bị nhớ thông dụng: đĩa cứng, USB, CD, thẻ nhớ → Thêm bảng dung lượng điển hình: đĩa cứng (hàng trăm GB-TB), USB, CD (~700 MB), thẻ nhớ, kèm ví dụ ước lượng.
+- [MỎNG] bài mới có 1668 kí tự
+
+### tin-6-1-lesson-4
+ke-hoach/sgk/bai/tin-6-1/tin-6-1-lesson-4.md
+- [MONG] Nêu ví dụ cụ thể mạng không dây tiện dụng hơn mạng có dây → Mới nêu ưu nhược chung; thêm ví dụ cụ thể (điện thoại, laptop di chuyển trong nhà, quán cà phê).
+- [MONG] Nêu thành phần chủ yếu của mạng máy tính và tên thiết bị mạng cơ bản: Switch, Access Point → Gọi tên tiếng Việt, chưa nêu tên Switch, Access Point, Router; thêm tên tiếng Anh và công dụng từng thiết bị.
+
+### tin-6-1-lesson-6
+ke-hoach/sgk/bai/tin-6-1/tin-6-1-lesson-6.md
+- [MONG] Xem và nêu thông tin chính trên trang web cho trước → Chỉ có ví dụ trang chủ, liên kết; thêm bài tập đọc một trang web mẫu và nêu tiêu đề, nội dung chính, liên kết.
+- [THIEU] Khai thác thông tin trên trang web thông dụng: tra từ điển, xem thời tiết, tin thời sự → Thêm hướng dẫn từng bước tra từ điển trực tuyến, xem dự báo thời tiết, đọc báo điện tử, kèm bài tập.
+
+### tin-6-1-lesson-8
+ke-hoach/sgk/bai/tin-6-1/tin-6-1-lesson-8.md
+- [MONG] Nêu ưu, nhược điểm cơ bản của thư điện tử so với phương thức liên lạc khác → Có ưu nhược điểm nhưng chưa so sánh với thư giấy, điện thoại, tin nhắn; thêm bảng so sánh.
+- [MONG] Biết đăng kí tài khoản email; đăng nhập, soạn, gửi email, thoát ra → Có soạn, gửi, đăng xuất; thiếu hướng dẫn đăng kí tài khoản và đăng nhập từng bước.
+
+### tin-6-1-lesson-9
+ke-hoach/sgk/bai/tin-6-1/tin-6-1-lesson-9.md
+- [MONG] Trình bày tầm quan trọng của sự an toàn, hợp pháp của thông tin cá nhân và tập thể, nêu ví dụ → Chỉ nhắc giữ kín thông tin; thêm giải thích vì sao và khía cạnh hợp pháp (bản quyền, thông tin tập thể) cùng ví dụ.
+- [MONG] Nêu một vài cách thông dụng chia sẻ thông tin bản thân, tập thể an toàn và hợp pháp → Chỉ có mục chia sẻ có trách nhiệm ngắn; thêm cách cụ thể: cài đặt quyền riêng tư, xin phép, ghi nguồn.
+- [MONG] Nhận diện thông điệp (email, yêu cầu kết bạn, lời mời CLB) lừa đảo hoặc nội dung xấu → Có một ví dụ trúng thưởng; thêm dấu hiệu nhận biết email giả mạo, lời mời kết bạn, liên kết lạ.
+
+### tin-6-2-lesson-10
+ke-hoach/sgk/bai/tin-6-2/tin-6-2-lesson-10.md
+- [MONG] Sử dụng phần mềm tạo sơ đồ tư duy đơn giản → Chỉ nêu tên phần mềm và thao tác chung; thêm các bước cụ thể trên một phần mềm (XMind hoặc Coggle) kèm bài tập.
+- [MỎNG] bài mới có 1788 kí tự
+
+### tin-6-2-lesson-11
+ke-hoach/sgk/bai/tin-6-2/tin-6-2-lesson-11.md
+- [MONG] Nêu các chức năng đặc trưng của phần mềm soạn thảo văn bản → Chỉ nói tạo, sửa, định dạng, lưu, in; thêm chèn ảnh, bảng, kiểm tra chính tả, tìm và thay thế vào một mục tổng hợp.
+- [MỎNG] bài mới có 1745 kí tự
+
+### tin-6-2-lesson-12
+ke-hoach/sgk/bai/tin-6-2/tin-6-2-lesson-12.md
+- [MỎNG] bài mới có 1771 kí tự
+
+### tin-6-2-lesson-13
+ke-hoach/sgk/bai/tin-6-2/tin-6-2-lesson-13.md
+- [MỎNG] bài mới có 1777 kí tự
+
+### tin-6-2-lesson-14
+ke-hoach/sgk/bai/tin-6-2/tin-6-2-lesson-14.md
+- [MỎNG] bài mới có 1797 kí tự
+
+### tin-6-2-lesson-15
+ke-hoach/sgk/bai/tin-6-2/tin-6-2-lesson-15.md
+- [MONG] Mô tả thuật toán đơn giản có cấu trúc tuần tự, rẽ nhánh, lặp dưới dạng liệt kê hoặc sơ đồ khối → Có bảng kí hiệu sơ đồ khối nhưng không có ví dụ vẽ sơ đồ khối cho rẽ nhánh và lặp; thêm ví dụ.
+
+### tin-6-2-lesson-16
+ke-hoach/sgk/bai/tin-6-2/tin-6-2-lesson-16.md
+- [MỎNG] bài mới có 1746 kí tự

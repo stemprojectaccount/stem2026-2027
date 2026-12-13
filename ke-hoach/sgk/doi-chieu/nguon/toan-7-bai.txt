@@ -1,0 +1,654 @@
+### toan-7-1-lesson-1 | Bài 1 Tập hợp các số hữu tỉ
+Kiến thức cần nhớ
+Bạn An nói đã đi được $0{,}75$ km, còn Bình ghi quãng đường đó là $\frac34$ km. Hai bạn ghi cùng một số vì $0{,}75=\frac{75}{100}=\frac34$.
+**Số hữu tỉ** là số viết được dưới dạng $\frac ab$, trong đó $a,b$ là số nguyên và $b\ne0$. Tập hợp các số hữu tỉ kí hiệu là $\mathbb Q$. Mỗi số nguyên $n$ cũng là số hữu tỉ vì $n=\frac n1$. Ta có $\mathbb N\subset\mathbb Z\subset\mathbb Q$.
+Một số hữu tỉ có thể được viết bằng nhiều phân số bằng nhau. Khi biểu diễn trên trục số, hãy chọn phân số có mẫu dương. Chia mỗi đoạn đơn vị thành số phần bằng nhau theo mẫu số. Từ 0, đi sang phải nếu tử dương, sang trái nếu tử âm, với số phần bằng giá trị tuyệt đối của tử.
+Hai số đối nhau có tổng bằng 0. Trên trục số, hai điểm biểu diễn chúng đối xứng nhau qua gốc. Số 0 là số đối của chính nó và không phải số dương hay số âm.
+Điểm nằm bên trái biểu diễn số nhỏ hơn. Khi tính toán, có thể quy đồng mẫu dương rồi so sánh các tử.
+Ví dụ
+**Ví dụ 1.** Biểu diễn $-1{,}25$ và tìm số đối.
+- Đổi $-1{,}25=-\frac{125}{100}=-\frac54$.
+- Chia mỗi đơn vị thành bốn phần bằng nhau. Đi từ 0 sang trái năm phần, tức là qua mốc $-1$ thêm một phần tư đơn vị.
+- Số đối là $\frac54$, ở bên phải 0 một khoảng bằng như vậy.
+**Ví dụ 2.** So sánh $\frac7{-12}$ và $-0{,}6$.
+- Đưa về cùng mẫu dương, $\frac7{-12}=-\frac{35}{60}$ và $-0{,}6=-\frac35=-\frac{36}{60}$.
+- Vì $-35>-36$ nên $\frac7{-12}>-0{,}6$.
+
+### toan-7-1-lesson-2 | Bài 2 Cộng, trừ, nhân, chia số hữu tỉ
+Kiến thức cần nhớ
+Khi gặp cả số thập phân và phân số, em hãy chọn một cách viết chung thuận tiện. Chẳng hạn, với $\frac13$ và $0{,}5$, đổi $0{,}5$ thành $\frac12$ sẽ giữ được kết quả chính xác.
+- **Cộng và trừ.** Quy đồng rồi cộng hoặc trừ các tử, giữ nguyên mẫu chung. Trừ một số cũng là cộng với số đối của nó.
+- **Nhân.** Nhân tử với tử, mẫu với mẫu. Có thể rút gọn các thừa số chung trước khi nhân.
+- **Chia.** Muốn chia cho một số khác 0, nhân với nghịch đảo của số đó. Với $b,c,d$ khác 0, ta có $\frac ab:\frac cd=\frac ab\cdot\frac dc$.
+Phép cộng và phép nhân có tính giao hoán, kết hợp. Khi nhiều tích có chung thừa số, dùng $ax+ay=a(x+y)$ để giảm số phép tính.
+Bỏ ngoặc có dấu cộng phía trước thì giữ nguyên dấu các số hạng. Bỏ ngoặc có dấu trừ phía trước thì đổi dấu tất cả số hạng trong ngoặc.
+Ví dụ
+**Ví dụ 1.** Tính $0{,}75-(\frac14-\frac23)$.
+- Đổi số thập phân và bỏ ngoặc, được $\frac34-\frac14+\frac23$.
+- Hai phân số đầu cho $\frac12$. Kết quả là $\frac36+\frac46=\frac76$.
+**Ví dụ 2.** Một bình có $2{,}4$ lít nước. Người ta dùng $\frac38$ lượng nước rồi rót phần còn lại vào các cốc, mỗi cốc $0{,}25$ lít. Rót đầy được bao nhiêu cốc?
+- Phần còn lại chiếm $1-\frac38=\frac58$ lượng ban đầu.
+- Lượng nước còn lại là $2{,}4\cdot\frac58=1{,}5$ lít.
+- Số cốc là $1{,}5:0{,}25=\frac32\cdot4=6$.
+
+### toan-7-1-lesson-3 | Bài 3 Luỹ thừa với số mũ tự nhiên của một số hữu tỉ
+Kiến thức cần nhớ
+Mỗi lần gấp đôi một dải giấy theo chiều dài, chiều dài còn lại bằng một nửa trước đó. Sau ba lần, phần chiều dài còn lại so với ban đầu là $\frac12\cdot\frac12\cdot\frac12=(\frac12)^3$.
+Với số hữu tỉ $x$ và số tự nhiên $n>1$, lũy thừa $x^n$ là tích của $n$ thừa số đều bằng $x$. Ta gọi $x$ là cơ số, $n$ là số mũ. Quy ước $x^1=x$ và $x^0=1$ nếu $x\ne0$.
+Khi nâng phân số lên lũy thừa, ta nâng cả tử và mẫu lên cùng số mũ. Chẳng hạn $(\frac23)^2=\frac49$.
+Với các số mũ tự nhiên và các lũy thừa đã xác định, hãy nhìn phép toán nối chúng.
+- Nhân cùng cơ số, $x^m\cdot x^n=x^{m+n}$.
+- Chia cùng cơ số, $x^m:x^n=x^{m-n}$ khi $x\ne0$ và $m\ge n$.
+- Nâng một lũy thừa lên lũy thừa, $(x^m)^n=x^{mn}$.
+Ví dụ
+**Ví dụ 1.** Tính $(-\frac23)^3$ và $(-\frac23)^4$.
+- Ba thừa số âm cho tích âm, nên $(-\frac23)^3=-\frac8{27}$.
+- Nhân thêm một lần với $-\frac23$ được $\frac{16}{81}$. Số mũ chẵn làm các dấu âm triệt tiêu từng cặp.
+**Ví dụ 2.** Một dải giấy dài 96 cm được gấp đôi liên tiếp ba lần như trên. Sau đó mở ra một nếp gấp vừa tạo. Dải giấy đang gấp dài bao nhiêu?
+- Sau ba lần gấp, chiều dài là $96\cdot(\frac12)^3=12$ cm.
+- Mở một nếp làm chiều dài gấp đôi, được $12\cdot2=24$ cm. Có thể kiểm tra bằng $96\cdot(\frac12)^2=24$.
+
+### toan-7-1-lesson-4 | Bài 4 Thứ tự thực hiện các phép tính. Quy tắc chuyển vế
+Kiến thức cần nhớ
+Cùng ba số 2, 3, 4 nhưng $2+3\cdot4=14$ còn $(2+3)\cdot4=20$. Dấu ngoặc cho biết phần nào cần được xem như một số.
+**Tính giá trị biểu thức.** Nếu có nhiều tầng ngoặc, tính từ trong ra ngoài. Trong mỗi tầng, tính lũy thừa trước, tiếp đến nhân và chia, cuối cùng cộng và trừ. Các phép nhân, chia cùng mức ưu tiên nên thực hiện từ trái sang phải. Phép cộng và trừ cũng vậy.
+**Tìm số chưa biết.** Một đẳng thức giống như hai đĩa cân đang thăng bằng. Cộng cùng một số vào cả hai vế thì đẳng thức vẫn đúng. Từ $x+a=b$, trừ $a$ ở cả hai vế được $x=b-a$.
+Đó là cơ sở của quy tắc chuyển vế. Khi chuyển một số hạng sang vế kia, ta đổi dấu số hạng đó. Nếu đang có một tích như $3x=12$, ta chia cả hai vế cho 3 để tìm $x$.
+Ví dụ
+**Ví dụ 1.** Tính $18:[2+(\frac32-1)^2]$.
+- Trong ngoặc tròn, $\frac32-1=\frac12$.
+- Bình phương được $\frac14$, nên trong ngoặc vuông có $2+\frac14=\frac94$.
+- Tính $18:\frac94=18\cdot\frac49=8$.
+**Ví dụ 2.** Tìm $x$ biết $\frac56-x=\frac14$.
+- Chuyển $-x$ sang phải và $\frac14$ sang trái, được $\frac56-\frac14=x$.
+- Quy đồng, $x=\frac{10}{12}-\frac3{12}=\frac7{12}$.
+- Thử lại, $\frac56-\frac7{12}=\frac3{12}=\frac14$.
+
+### toan-7-1-lesson-5 | Bài 5 Làm quen với số thập phân vô hạn tuần hoàn
+Kiến thức cần nhớ
+Khi chia tử cho mẫu, em hãy theo dõi số dư. Nếu số dư bằng 0, phép chia kết thúc. Chẳng hạn $\frac38=0{,}375$ là một số thập phân hữu hạn.
+Nếu một số dư khác 0 xuất hiện lần thứ hai, từ đó các bước chia sẽ lặp lại. Ta được số thập phân vô hạn tuần hoàn. Nhóm chữ số ngắn nhất lặp mãi theo cùng thứ tự gọi là **chu kì**. Ta đặt chu kì trong ngoặc, ví dụ $0{,}12222\ldots=0{,}1(2)$.
+Vì số dư khi chia cho một số nguyên dương chỉ có hữu hạn khả năng nên dạng thập phân của một số hữu tỉ luôn hữu hạn hoặc vô hạn tuần hoàn.
+**Làm tròn.** Chọn hàng làm tròn sao cho nửa đơn vị của hàng ấy không vượt quá độ chính xác yêu cầu. Xem chữ số ngay sau hàng giữ lại. Nếu từ 5 trở lên, tăng chữ số hàng giữ lại thêm 1 và nhớ sang trái nếu cần. Nếu dưới 5, giữ nguyên.
+Ví dụ
+**Ví dụ 1.** Viết $\frac5{12}$ dưới dạng thập phân.
+- Chia 50 cho 12 được 4 dư 2. Hạ tiếp 0, chia 20 cho 12 được 1 dư 8.
+- Chia 80 cho 12 được 6 dư 8. Số dư 8 lặp lại, nên các chữ số tiếp theo đều là 6.
+- Vậy $\frac5{12}=0{,}41(6)$.
+**Ví dụ 2.** Làm tròn $3{,}(27)$ với độ chính xác $0{,}005$.
+- Nửa đơn vị hàng phần trăm là $0{,}005$, nên giữ hai chữ số sau dấu phẩy.
+- Viết $3{,}272727\ldots$. Chữ số thứ ba là 2, do đó $3{,}(27)\approx3{,}27$.
+
+### toan-7-1-lesson-6 | Bài 6 Số vô tỉ. Căn bậc hai số học
+Kiến thức cần nhớ
+Đường chéo của một hình vuông cạnh 1 dài bao nhiêu? Hãy tưởng tượng ghép bốn nửa hình vuông đơn vị, mỗi nửa cắt theo đường chéo, quanh một điểm sao cho bốn góc vuông gặp nhau. Đường bao là hình vuông có diện tích $4\cdot\frac12=2$. Mỗi cạnh của hình mới chính là một đường chéo ban đầu.
+Để tìm độ dài ấy, ta cần số dương có bình phương bằng 2. Số đó kí hiệu là $\sqrt2$. Dạng thập phân của nó kéo dài vô hạn và không tuần hoàn. Những số có dạng thập phân như vậy gọi là **số vô tỉ**, kí hiệu tập hợp là $\mathbb I$. Không thể viết chúng thành phân số có tử và mẫu nguyên, mẫu khác 0.
+Với $a\ge0$, **căn bậc hai số học** của $a$ là số $x$ không âm thỏa mãn $x^2=a$. Ta viết $x=\sqrt a$. Đặc biệt, $\sqrt0=0$. Có dấu căn chưa đủ để kết luận một số là vô tỉ, chẳng hạn $\sqrt{16}=4$.
+Ví dụ
+**Ví dụ 1.** Tìm $\sqrt{0{,}81}$.
+- Ta có $0{,}81=\frac{81}{100}=(\frac9{10})^2$.
+- Vì $\frac9{10}>0$, kết quả là $0{,}9$. Số $-0{,}9$ cũng có bình phương bằng $0{,}81$ nhưng không thỏa mãn điều kiện không âm.
+**Ví dụ 2.** Một tấm bìa hình vuông có diện tích 30 cm². Tính cạnh đến hàng phần trăm của xentimét.
+- Gọi số đo cạnh theo xentimét là $x$. Vì $x^2=30$ và $x>0$, ta có $x=\sqrt{30}$.
+- Nhập $\sqrt{30}$ trên máy tính, được $5{,}477225\ldots$. Cạnh dài khoảng $5{,}48$ cm.
+- Kiểm tra nhanh bằng $25<30<36$, nên cạnh phải nằm giữa 5 cm và 6 cm.
+
+### toan-7-1-lesson-7 | Bài 7 Tập hợp các số thực
+Kiến thức cần nhớ
+Trên trục số, giữa 1 và 2 có điểm biểu diễn $\frac32$ và cả điểm biểu diễn $\sqrt2$. Số thứ nhất là hữu tỉ, số thứ hai là vô tỉ. Cả hai đều là **số thực**.
+Tập hợp số thực kí hiệu là $\mathbb R$, gồm tất cả số hữu tỉ và số vô tỉ. Mỗi số thực ứng với một điểm trên trục số và mỗi điểm trên trục số biểu diễn đúng một số thực.
+Để so sánh hai số thực dương có dạng thập phân, so sánh phần nguyên trước. Nếu bằng nhau, nhìn lần lượt các chữ số sau dấu phẩy đến vị trí đầu tiên khác nhau. Với hai số âm, số có điểm biểu diễn xa gốc hơn thì nhỏ hơn.
+Số đối của $x$ là $-x$. **Giá trị tuyệt đối** của $x$, kí hiệu $|x|$, là khoảng cách từ điểm biểu diễn $x$ đến gốc 0. Vì khoảng cách không âm nên $|x|=x$ nếu $x\ge0$ và $|x|=-x$ nếu $x<0$. Hai số đối nhau có cùng giá trị tuyệt đối.
+Ví dụ
+**Ví dụ 1.** Sắp xếp $-\sqrt2$, $-1{,}42$ và 0 theo thứ tự tăng dần.
+- Ta có $\sqrt2=1{,}4142\ldots<1{,}4200\ldots$ vì ở hàng phần trăm, $1<2$.
+- Đổi sang hai số đối thì thứ tự đảo lại. Vậy $-1{,}42<-\sqrt2<0$.
+**Ví dụ 2.** Hai điểm trên đường thẳng cách mốc 0 đúng $2{,}5$ đơn vị. Tìm các số mà chúng biểu diễn.
+- Gọi số cần tìm là $x$. Điều kiện khoảng cách cho $|x|=2{,}5$.
+- Bên trái mốc 0 có $-2{,}5$, bên phải có $2{,}5$. Cả hai đều thỏa mãn.
+
+### toan-7-1-lesson-8 | Bài 8 Góc ở vị trí đặc biệt. Tia phân giác của một góc
+Kiến thức cần nhớ
+Khi hai đường thẳng cắt nhau, bốn góc xuất hiện quanh giao điểm. Chọn một góc rồi nhìn xem góc nào ở sát cạnh nó và góc nào ở phía đối diện.
+**Hai góc kề bù** có một cạnh chung, hai cạnh còn lại là hai tia đối nhau. Hai góc này ghép lại thành góc bẹt nên tổng số đo bằng $180^\circ$.
+**Hai góc đối đỉnh** có mỗi cạnh của góc này là tia đối của một cạnh góc kia. Chúng bằng nhau vì cùng kề bù với một góc thứ ba.
+**Tia phân giác** có gốc tại đỉnh, nằm giữa hai cạnh của góc và chia góc đó thành hai góc bằng nhau. Để vẽ, đo góc ban đầu rồi chia đôi số đo. Đặt tâm thước đo góc tại đỉnh, cho vạch 0 trùng một cạnh. Đánh dấu vị trí ứng với nửa số đo ở phía trong góc và kẻ tia từ đỉnh qua dấu đó.
+Ví dụ
+**Ví dụ 1.** Hai đường thẳng $xx'$ và $yy'$ cắt nhau tại $O$. Biết $\widehat{xOy}=68^\circ$. Tính ba góc còn lại.
+- Góc đối đỉnh là $\widehat{x'Oy'}=68^\circ$.
+- Góc kề bù $\widehat{yOx'}=180^\circ-68^\circ=112^\circ$.
+- Góc đối đỉnh với góc vừa tính là $\widehat{xOy'}=112^\circ$.
+**Ví dụ 2.** Cho góc $AOB$ bằng $106^\circ$. Tia $OM$ là phân giác của góc ấy. Tia $OC$ đối với $OA$. Tính góc $MOC$.
+- Vì $OM$ là tia phân giác nên $\widehat{AOM}=106^\circ:2=53^\circ$.
+- Hai góc $AOM$ và $MOC$ kề bù nên $\widehat{MOC}=180^\circ-53^\circ=127^\circ$.
+
+### toan-7-1-lesson-9 | Bài 9 Hai đường thẳng song song và dấu hiệu nhận biết
+Kiến thức cần nhớ
+Trong mặt phẳng, hai đường thẳng phân biệt không có điểm chung là hai đường thẳng song song. Ta viết $a\parallel b$. Làm sao biết hai đường có gặp nhau ở xa ngoài trang giấy hay không?
+Giả sử đường thẳng $t$ cắt $a$ tại $A$ và cắt $b$ tại $B$ khác $A$. Ở mỗi giao điểm có bốn góc.
+- **Hai góc so le trong** nằm ở hai giao điểm, phía trong giữa hai đường và ở hai phía khác nhau của $t$. Có hai cặp như vậy.
+- **Hai góc đồng vị** ở vị trí tương ứng tại hai giao điểm. Chẳng hạn, khi hai đường gần nằm ngang và đường cắt gần thẳng đứng, có thể chọn góc phía trên bên phải tại mỗi giao điểm. Có bốn cặp đồng vị.
+Nếu một cặp góc so le trong bằng nhau hoặc một cặp góc đồng vị bằng nhau thì $a\parallel b$.
+Để vẽ đường thẳng qua $M$ nằm ngoài $a$ và song song với $a$, dùng ê ke vẽ $d$ qua $M$ vuông góc với $a$. Tiếp tục vẽ $b$ qua $M$ vuông góc với $d$.
+Ví dụ
+**Ví dụ 1.** Một đường cắt tạo ra hai góc so le trong có số đo $64^\circ$ và $x+12^\circ$. Tìm $x$ để hai góc bằng nhau rồi kết luận.
+- Giải $x+12^\circ=64^\circ$ được $x=52^\circ$.
+- Thay lại, cả hai góc đều bằng $64^\circ$. Theo dấu hiệu so le trong, hai đường thẳng bị cắt song song.
+**Ví dụ 2.** Hai thanh ngang phân biệt cùng vuông góc với một thanh dọc trên mặt phẳng bảng. Giải thích vì sao đường thẳng chứa hai thanh ngang song song.
+- Chọn thanh dọc làm đường cắt. Tại mỗi giao điểm, đánh dấu góc phía trên bên phải.
+- Đây là hai góc đồng vị cùng bằng $90^\circ$. Vậy hai đường thẳng chứa hai thanh ngang song song.
+
+### toan-7-1-lesson-10 | Bài 10 Tiên đề Euclid. Tính chất của hai đường thẳng song song
+Kiến thức cần nhớ
+Qua một điểm $M$ nằm ngoài đường thẳng $a$, có duy nhất một đường thẳng song song với $a$. Đây là **tiên đề Euclid** về đường thẳng song song. Tiên đề là điều được thừa nhận làm cơ sở lập luận.
+Giả sử em dùng ê ke vẽ một đường qua $M$ song song với $a$, còn bạn dùng thước đo góc để làm đúng yêu cầu đó. Theo tiên đề, hai đường vừa vẽ phải trùng nhau.
+Nếu một đường thẳng cắt hai đường thẳng song song thì các cặp góc so le trong bằng nhau, các cặp góc đồng vị bằng nhau. Hai góc trong cùng phía có tổng $180^\circ$, vì một góc bằng góc kề bù với góc kia.
+Hãy đọc chiều suy luận của đề. Nếu đã biết hai đường song song, em dùng tính chất để tính góc. Nếu cần chứng minh song song, em tìm một cặp góc bằng nhau theo dấu hiệu đã học.
+Ví dụ
+**Ví dụ 1.** Trong hình minh họa, $a\parallel b$. Góc phía trên bên phải tại giao điểm của $t$ với $a$ bằng $58^\circ$. Tìm hai góc phía trên tại giao điểm của $t$ với $b$.
+- Góc phía trên bên phải ở giao điểm dưới bằng $58^\circ$ do đồng vị.
+- Góc phía trên bên trái kề bù với góc vừa tìm, nên bằng $180^\circ-58^\circ=122^\circ$.
+**Ví dụ 2.** Cho $a\parallel b$. Đường $c$ cắt $a$ tại $M$. Vì sao $c$ phải cắt $b$?
+- Vì $M$ thuộc $a$ nên $M$ nằm ngoài $b$. Qua $M$ đã có $a$ song song với $b$.
+- Nếu $c$ không cắt $b$ thì $c$ cũng song song với $b$. Theo tiên đề Euclid, $c$ phải trùng $a$, trái với việc chúng cắt nhau tại một điểm. Vậy $c$ cắt $b$.
+
+### toan-7-1-lesson-11 | Bài 11 Định lí và chứng minh định lí
+Kiến thức cần nhớ
+Đo hai góc đối đỉnh trên vở, em có thể thấy chúng cùng bằng $42^\circ$. Nhưng nếu bạn vẽ hai đường cắt nhau theo hướng khác thì sao? Một chứng minh cần giải thích vì sao kết quả đúng trong mọi trường hợp thỏa mãn điều kiện.
+**Định lí** là khẳng định được suy ra từ những khẳng định đúng đã biết. Khi phát biểu theo dạng “Nếu … thì …”, phần điều kiện sau chữ “nếu” là **giả thiết** (GT), phần phải suy ra sau chữ “thì” là **kết luận** (KL).
+Để chứng minh, em có thể thực hiện ba việc.
+- Vẽ hình, đặt tên các điểm và ghi những điều đã cho.
+- Xác định chính xác điều cần chứng minh. Tìm định nghĩa, tính chất hay định lí đã học có thể dẫn đến kết luận đó.
+- Viết các bước theo thứ tự từ giả thiết đến kết luận. Sau mỗi bước, thử trả lời câu hỏi “Vì sao?”.
+Ví dụ
+**Ví dụ 1.** Chứng minh hai góc đối đỉnh bằng nhau.
+- GT là hai góc $\alpha$ và $\beta$ đối đỉnh như hình. KL là $\alpha=\beta$.
+- Gọi góc kề bù với cả hai là $\gamma$. Ta có $\alpha+\gamma=180^\circ$ và $\beta+\gamma=180^\circ$ vì mỗi cặp góc ghép thành góc bẹt.
+- Suy ra $\alpha=180^\circ-\gamma=\beta$. Lập luận không phụ thuộc vào số đo cụ thể.
+**Ví dụ 2.** Chứng minh nếu hai góc kề bù bằng nhau thì mỗi góc là góc vuông.
+- Gọi số đo chung là $x$. Việc dùng cùng một chữ dựa vào giả thiết hai góc bằng nhau.
+- Vì hai góc kề bù nên $x+x=180^\circ$. Do đó $x=90^\circ$.
+- Theo định nghĩa góc vuông, cả hai góc đều vuông.
+
+### toan-7-1-lesson-12 | Bài 12 Tổng các góc trong một tam giác
+Kiến thức cần nhớ
+Cắt ba góc của một tam giác giấy, rồi ghép các đỉnh vào cùng một điểm sao cho các góc nằm sát nhau. Em sẽ thấy hai cạnh ngoài cùng gần như tạo thành một đường thẳng. Có thể giải thích kết quả này bằng tính chất hai đường song song.
+Xét tam giác $ABC$. Qua $B$ vẽ đường thẳng song song với $AC$ như hình minh họa.
+- Khi $AB$ là đường cắt, góc 1 bằng góc $A$ vì chúng so le trong.
+- Khi $BC$ là đường cắt, góc 2 bằng góc $C$ cũng vì chúng so le trong.
+- Góc 1, góc $ABC$ và góc 2 ghép thành góc bẹt. Thay các góc bằng nhau, ta có $\widehat A+\widehat B+\widehat C=180^\circ$.
+Tam giác có ba góc nhọn gọi là tam giác nhọn. Nếu có một góc vuông, đó là tam giác vuông. Nếu có một góc tù, đó là tam giác tù. Trong tam giác vuông, hai góc nhọn có tổng $90^\circ$.
+Ví dụ
+**Ví dụ 1.** Tam giác $MNP$ có $\widehat M=35^\circ$ và $\widehat N=48^\circ$. Tam giác thuộc loại nào?
+- Tổng hai góc đã biết là $35^\circ+48^\circ=83^\circ$.
+- Góc $P$ bằng $180^\circ-83^\circ=97^\circ$. Vì $97^\circ>90^\circ$, đây là tam giác tù.
+**Ví dụ 2.** Trong một tam giác vuông, góc nhọn lớn gấp đôi góc nhọn nhỏ. Tìm hai góc đó.
+- Gọi số đo góc nhỏ là $x$, góc lớn là $2x$.
+- Ta có $x+2x=90^\circ$, suy ra $x=30^\circ$. Góc còn lại bằng $60^\circ$.
+- Kiểm tra, $30^\circ+60^\circ+90^\circ=180^\circ$.
+
+### toan-7-1-lesson-13 | Bài 13 Hai tam giác bằng nhau. Trường hợp bằng nhau thứ nhất của tam giác
+Kiến thức cần nhớ
+Hai mảnh bìa hình tam giác có thể chồng khít lên nhau sau khi dịch chuyển, xoay hoặc lật thì biểu diễn hai tam giác bằng nhau. Chúng có các cạnh tương ứng bằng nhau và các góc tương ứng bằng nhau.
+Trong kí hiệu $\triangle ABC=\triangle DEF$, các chữ cùng vị trí chỉ đỉnh tương ứng. Ta ghép $A$ với $D$, $B$ với $E$, $C$ với $F$. Vì vậy cạnh $AC$ ứng với $DF$, còn góc $ABC$ ứng với góc $DEF$.
+**Trường hợp cạnh – cạnh – cạnh (c.c.c).** Nếu ba cạnh của tam giác này lần lượt bằng ba cạnh của tam giác kia thì hai tam giác đó bằng nhau. Em có thể dùng ngay ba cặp cạnh để suy ra sự bằng nhau của các góc mà không cần đo góc.
+Ví dụ
+**Ví dụ 1.** Cho $AB=4$, $BC=6$, $CA=7$ và $MN=6$, $NP=7$, $PM=4$, cùng đơn vị. Viết đẳng thức hai tam giác.
+- Cạnh $AB$ ứng với $PM$, cạnh $BC$ ứng với $MN$. Đỉnh chung $B$ ứng với đỉnh chung $M$.
+- Do đó $A$ ứng với $P$ và $C$ ứng với $N$. Kiểm tra $CA=NP=7$.
+- Vậy $\triangle ABC=\triangle PMN$ theo c.c.c.
+**Ví dụ 2.** Hai điểm $M,N$ nằm khác phía đối với đường thẳng $AB$, có $AM=AN$ và $BM=BN$. Chứng minh $\widehat{MAB}=\widehat{NAB}$.
+- Xét $\triangle MAB$ và $\triangle NAB$. Ngoài hai cặp cạnh đã cho, hai tam giác có $AB$ chung.
+- Suy ra $\triangle MAB=\triangle NAB$ theo c.c.c. Hai góc tương ứng tại $A$ bằng nhau, đúng như cần chứng minh.
+
+### toan-7-1-lesson-14 | Bài 14 Trường hợp bằng nhau thứ hai và thứ ba của tam giác
+Kiến thức cần nhớ
+Hãy tưởng tượng hai thanh gỗ có độ dài cố định được ghép ở một đầu bằng bản lề. Nếu thay đổi độ mở của bản lề, khoảng cách giữa hai đầu tự do cũng thay đổi. Vì vậy, khi biết hai cạnh, góc ở nơi chúng gặp nhau là dữ kiện quan trọng.
+**Cạnh – góc – cạnh (c.g.c).** Nếu hai cạnh và góc xen giữa của tam giác này lần lượt bằng hai cạnh và góc xen giữa của tam giác kia thì hai tam giác bằng nhau. Với $AB$ và $AC$, góc xen giữa phải có đỉnh $A$.
+**Góc – cạnh – góc (g.c.g).** Nếu một cạnh và hai góc kề cạnh ấy của tam giác này lần lượt bằng một cạnh và hai góc kề cạnh ấy của tam giác kia thì hai tam giác bằng nhau. Với cạnh $BC$, hai góc cần xét là góc $B$ và góc $C$.
+Ví dụ
+**Ví dụ 1.** Cho $AB=DE=5$ cm, $AC=DF=7$ cm và $\widehat{BAC}=\widehat{EDF}=50^\circ$. Chứng minh $BC=EF$.
+- Hai cạnh đã biết gặp nhau ở $A$ và $D$. Hai góc $50^\circ$ chính là hai góc xen giữa.
+- Theo c.g.c, $\triangle ABC=\triangle DEF$. Suy ra $BC=EF$ vì chúng là hai cạnh tương ứng.
+**Ví dụ 2.** Hai điểm $P,Q$ ở hai phía đường thẳng $MN$. Biết $\widehat{PMN}=\widehat{QMN}$ và $\widehat{PNM}=\widehat{QNM}$. So sánh $MP$ và $MQ$.
+- Trong hai tam giác $MPN$ và $MQN$, hai cặp góc bằng nhau nằm ở hai đầu cạnh chung $MN$.
+- Theo g.c.g, $\triangle MPN=\triangle MQN$. Do đó $MP=MQ$.
+
+### toan-7-1-lesson-15 | Bài 15 Các trường hợp bằng nhau của tam giác vuông
+Kiến thức cần nhớ
+Trong tam giác $ABC$ vuông tại $A$, hai cạnh $AB,AC$ tạo thành góc vuông. Cạnh $BC$ nằm đối diện góc vuông gọi là **cạnh huyền**. Dù xoay hình theo hướng nào, em vẫn tìm được cạnh huyền bằng cách nhìn đỉnh góc vuông.
+Khi cả hai tam giác đều vuông, ta đã có sẵn một cặp góc bằng nhau. Để chứng minh chúng bằng nhau, có thể kiểm tra một trong bốn nhóm dữ kiện tương ứng sau.
+- **Hai cạnh góc vuông** lần lượt bằng nhau. Góc xen giữa đều bằng $90^\circ$ nên dùng được c.g.c.
+- **Một cạnh góc vuông và góc nhọn kề cạnh ấy** lần lượt bằng nhau. Cùng với góc vuông, ta đủ dữ kiện g.c.g.
+- **Cạnh huyền và một góc nhọn** lần lượt bằng nhau. Hai góc nhọn còn lại cũng bằng nhau vì cùng phụ với hai góc nhọn đã cho.
+- **Cạnh huyền và một cạnh góc vuông** lần lượt bằng nhau. Đây là trường hợp đặc biệt dành cho hai tam giác vuông.
+Ví dụ
+**Ví dụ 1.** Tam giác $ABC$ vuông tại $A$, tam giác $DEF$ vuông tại $D$. Biết $BC=EF=10$ cm và $AC=DF=6$ cm. So sánh $AB$ và $DE$.
+- Nhận ra $BC,EF$ là cạnh huyền và $AC,DF$ là cạnh góc vuông.
+- Theo trường hợp cạnh huyền – cạnh góc vuông, $\triangle ABC=\triangle DEF$. Suy ra $AB=DE$.
+**Ví dụ 2.** Cho $AH$ vuông góc với $BC$ tại $H$ nằm giữa $B,C$. Biết $\widehat{BAH}=\widehat{CAH}$. Chứng minh $HB=HC$.
+- Hai tam giác $AHB$ và $AHC$ vuông tại $H$, có cạnh góc vuông $AH$ chung.
+- Hai góc nhọn kề cạnh $AH$ tại $A$ bằng nhau. Do đó $\triangle AHB=\triangle AHC$, suy ra $HB=HC$.
+
+### toan-7-1-lesson-16 | Bài 16 Tam giác cân. Đường trung trực của đoạn thẳng
+Kiến thức cần nhớ
+Để dựng mái nhà có hai cạnh nghiêng bằng nhau, em có thể bắt đầu từ hai đầu đáy $A,B$. Đỉnh mái $P$ phải thỏa mãn $PA=PB$. Có những vị trí nào đặt được $P$?
+Tam giác $PAB$ có $PA=PB$ được gọi là **tam giác cân tại $P$**. Hai cạnh bằng nhau là cạnh bên, $AB$ là cạnh đáy. Hai góc ở đáy $A,B$ bằng nhau. Ngược lại, nếu hai góc của một tam giác bằng nhau thì tam giác đó cân, hai cạnh đối diện hai góc ấy bằng nhau.
+**Đường trung trực** của đoạn thẳng là đường thẳng vuông góc với đoạn đó tại trung điểm. Mỗi điểm trên đường trung trực cách đều hai đầu mút. Ngược lại, mọi điểm cách đều hai đầu mút đều thuộc đường trung trực. Vậy đỉnh mái có thể đặt trên phần đường trung trực ở phía trên đáy.
+Để dựng bằng compa, chọn bán kính lớn hơn nửa độ dài $AB$. Giữ nguyên độ mở, vẽ hai đường tròn tâm $A$ và $B$. Nối hai giao điểm của chúng. Mỗi giao điểm cách đều $A,B$ nên đường vừa dựng là trung trực của $AB$.
+Ví dụ
+**Ví dụ 1.** Tam giác $ABC$ cân tại $A$, góc $A$ bằng $44^\circ$. Tính hai góc đáy.
+- Tổng hai góc đáy là $180^\circ-44^\circ=136^\circ$.
+- Vì $AB=AC$ nên $\widehat B=\widehat C=136^\circ:2=68^\circ$.
+**Ví dụ 2.** Hai điểm $P,Q$ phân biệt thỏa mãn $PA=PB=5$ cm và $QA=QB=7$ cm. Biết $AB=8$ cm. Gọi $H$ là giao điểm của $PQ$ với $AB$. Tính $AH$.
+- Cả $P$ và $Q$ đều cách đều $A,B$ nên $PQ$ là đường trung trực của $AB$.
+- Do đó $H$ là trung điểm của $AB$, suy ra $AH=8:2=4$ cm.
+
+### toan-7-1-lesson-17 | Bài 17 Thu thập và phân loại dữ liệu
+Kiến thức cần nhớ
+Thư viện muốn biết học sinh toàn trường thích đọc thể loại nào. Nếu chỉ hỏi những bạn tới mượn truyện tranh vào giờ ra chơi, kết quả có thể nghiêng về truyện tranh. Để có **tính đại diện**, nhóm được hỏi cần phản ánh được các nhóm học sinh khác nhau trong trường.
+Trước khi khảo sát, xác định đối tượng, thông tin cần thu và thời gian khảo sát. Phỏng vấn giúp hỏi thêm khi câu trả lời chưa rõ. Bảng hỏi giúp nhiều người trả lời cùng một bộ câu hỏi, thuận tiện khi tổng hợp.
+Có thể phân loại dữ liệu theo ý nghĩa của câu trả lời.
+- **Dữ liệu số** thể hiện số đếm hoặc số đo, như số cuốn sách đã đọc, thời gian đọc mỗi ngày.
+- **Dữ liệu không phải số có thể sắp thứ tự** gồm các mức như ít thích, thích, rất thích.
+- **Dữ liệu không phải số không có thứ tự tự nhiên** gồm các nhóm như truyện tranh, thơ, truyện ngắn. Việc xếp chúng theo bảng chữ cái không tạo ra mức độ hơn kém.
+Ví dụ
+**Ví dụ 1.** Một phiếu ghi mã người trả lời 015, số sách mượn là 3 và mức hài lòng là “tốt”. Phân loại từng dữ liệu.
+- Số 3 cho biết lượng sách, có thể cộng với số sách của bạn khác để tính tổng.
+- Mã 015 chỉ để phân biệt các phiếu. Mức “tốt” thuộc thang đánh giá có thứ tự. Cả hai đều là dữ liệu phân loại.
+**Ví dụ 2.** Khối 7 có bốn lớp đông bằng nhau. Muốn hỏi 40 bạn về giờ mở cửa thư viện, nên chọn thế nào?
+- Hỏi 40 bạn trong một lớp sẽ bỏ qua ba lớp còn lại.
+- Có thể chọn ngẫu nhiên $40:4=10$ bạn mỗi lớp, dùng cùng câu hỏi. Cách này giúp cả bốn lớp có mặt trong khảo sát.
+
+### toan-7-1-lesson-18 | Bài 18 Biểu đồ hình quạt tròn
+Kiến thức cần nhớ
+Giả sử mỗi học sinh chọn đúng một câu lạc bộ. Toàn bộ học sinh được biểu diễn bằng một hình tròn, mỗi câu lạc bộ ứng với một hình quạt. Nhóm càng đông thì phần hình tròn tương ứng càng lớn.
+**Đọc biểu đồ.** Trước tiên đọc tiêu đề để biết hình tròn đại diện cho tập hợp nào. Ghép màu hoặc kí hiệu của từng phần với chú giải. Đọc tỉ lệ ghi trên hình và kiểm tra tổng. Nếu các nhóm không trùng nhau và đã bao quát toàn bộ dữ liệu, tổng tỉ lệ trước khi làm tròn là $100\%$.
+**Tính số lượng.** Nếu có tất cả $N$ đối tượng, nhóm chiếm $p\%$ có $N\cdot\frac p{100}$ đối tượng. Muốn làm ngược lại, chia số lượng của nhóm cho tổng rồi nhân với $100\%$.
+**Hoàn thiện hình.** Nếu hình tròn chia sẵn thành 20 phần bằng nhau thì mỗi phần ứng với $100\%:20=5\%$. Tô các phần liền nhau cho cùng một nhóm rồi ghi tỉ lệ, chú giải và tiêu đề.
+Ví dụ
+**Ví dụ 1.** Dùng hình minh họa để biểu diễn giả định 200 lượt chọn. Có bao nhiêu lượt thuộc nhóm màu vàng và nhóm màu đỏ?
+- Màu vàng chiếm $44\%$, tương ứng $200\cdot0{,}44=88$ lượt.
+- Màu đỏ chiếm $31\%$, tương ứng $200\cdot0{,}31=62$ lượt.
+- Hai nhóm có $88+62=150$ lượt, đúng bằng $75\%$ tổng số.
+**Ví dụ 2.** Trong 40 chậu cây có 12 chậu hoa, 18 chậu rau, còn lại là cây cảnh. Biểu diễn trên hình tròn chia sẵn 20 phần đều nhau.
+- Số chậu cây cảnh là $40-12-18=10$. Tỉ lệ ba nhóm lần lượt là $30\%,45\%,25\%$.
+- Mỗi phần ứng với hai chậu. Tô lần lượt 6, 9 và 5 phần. Kiểm tra $6+9+5=20$.
+
+### toan-7-1-lesson-19 | Bài 19 Biểu đồ đoạn thẳng
+Kiến thức cần nhớ
+Một cây đậu có thể cao thêm rất nhanh ở tuần đầu rồi chậm lại ở tuần sau. Nếu chỉ biết chiều cao cuối cùng, em khó nhận ra sự khác biệt ấy. **Biểu đồ đoạn thẳng** giúp theo dõi các giá trị qua từng mốc thời gian.
+Trục ngang thường biểu diễn thời gian, trục đứng biểu diễn đại lượng cần theo dõi. Mỗi điểm cho biết một giá trị tại một thời điểm. Để đọc, tìm mốc trên trục ngang, dò lên điểm tương ứng rồi dóng ngang sang trục đứng. Nhớ xem mỗi khoảng chia ứng với bao nhiêu đơn vị.
+Khi vẽ, chọn thang đo bao quát các giá trị. Những khoảng thời gian bằng nhau cần có độ dài bằng nhau trên trục ngang. Đánh dấu các điểm rồi nối hai điểm liên tiếp theo thứ tự thời gian. Ghi tên biểu đồ, đơn vị và chú giải nếu có nhiều đường.
+Đọc từ trái sang phải, đoạn đi lên cho thấy giá trị tăng, đoạn đi xuống cho thấy giá trị giảm. Đoạn nằm ngang cho thấy hai đầu mút có giá trị bằng nhau.
+Ví dụ
+**Ví dụ 1.** Chiều cao cây đậu ở cuối bốn tuần lần lượt là 4, 10, 14, 16 cm. Vẽ biểu đồ và tìm khoảng tăng nhiều nhất.
+- Trục ngang ghi tuần 1 đến 4, trục đứng từ 0 đến 16 cm, mỗi khoảng 2 cm. Chấm các điểm ứng với bốn chiều cao và nối theo thứ tự.
+- Mức tăng lần lượt là $10-4=6$, $14-10=4$ và $16-14=2$ cm. Cây tăng nhiều nhất từ cuối tuần 1 đến cuối tuần 2.
+**Ví dụ 2.** Số sách mượn trong ba ngày liên tiếp là 32, 25 và 29 cuốn. Có thể nói số sách giảm liên tục không?
+- Từ ngày đầu đến ngày thứ hai giảm $32-25=7$ cuốn. Từ ngày thứ hai đến ngày thứ ba tăng $29-25=4$ cuốn.
+- Ngày cuối ít hơn ngày đầu 3 cuốn, nhưng có một khoảng tăng nên không giảm liên tục.
+
+### toan-7-1-item-034 |  Vẽ hình đơn giản với phần mềm GeoGebra
+Kiến thức cần nhớ
+Khi vẽ bằng phần mềm, hãy chọn công cụ thể hiện đúng quan hệ hình học. Hai đường trông có vẻ song song có thể cắt nhau sau khi kéo một điểm nếu em chỉ ước lượng bằng mắt.
+- **Đường song song.** Tạo đường thẳng $AB$ và điểm $P$ ngoài đường. Chọn công cụ Đường song song, chọn $P$ và đường $AB$. Kéo $P$ sang vị trí khác ngoài $AB$ để kiểm tra.
+- **Đường trung trực.** Vẽ đoạn $AB$, chọn công cụ Đường trung trực rồi chọn đoạn vừa vẽ. Dùng Giao điểm để đánh dấu nơi đường trung trực gặp $AB$.
+- **Phân giác.** Với góc $AOB$, chọn công cụ Phân giác rồi chọn lần lượt $A,O,B$. Đỉnh góc đứng thứ hai. Nếu phần mềm hiện cả đường thẳng, lấy điểm $M$ trên phần nằm trong góc rồi dùng công cụ Tia để tạo tia $OM$.
+Ví dụ
+**Ví dụ 1.** Dựng tam giác $ABC$ biết $AB=6$, $AC=4$ và $\widehat{BAC}=60^\circ$.
+- Dùng công cụ Đoạn thẳng với độ dài cho trước để dựng $AB$ dài 6 đơn vị.
+- Chọn Góc với số đo cho trước, nhấn $B$ rồi $A$, nhập $60^\circ$ theo chiều ngược kim đồng hồ. Gọi điểm ảnh của $B$ là $D$. Vẽ tia $AD$.
+- Vẽ đường tròn tâm $A$ bán kính 4. Lấy giao điểm của đường tròn với tia $AD$ làm $C$.
+- Chọn Đa giác, nhấn $A,B,C,A$. Đo hai cạnh và góc tại $A$ để đối chiếu.
+**Ví dụ 2.** Kiểm tra tính chất đường trung trực.
+- Dựng đường trung trực $d$ của $AB$. Chọn Điểm trên đối tượng để tạo $P$ thuộc $d$.
+- Đo $PA$ và $PB$. Kéo $P$ dọc theo $d$. Hai độ dài có thể cùng thay đổi nhưng luôn bằng nhau vì $P$ thuộc đường trung trực.
+
+### toan-7-1-item-035 |  Dân số và cơ cấu dân số Việt Nam
+Kiến thức cần nhớ
+Câu hỏi “Dân số thay đổi ra sao?” cần số liệu của nhiều năm. Câu hỏi “Trong một năm, mỗi nhóm chiếm bao nhiêu phần trăm?” lại cần biết từng phần của một tổng thể.
+**Thu thập.** Tra bảng dân số trung bình cả nước của cơ quan thống kê. Chọn cùng một phiên bản số liệu cho mười năm từ 2011 đến 2020, ghi nguồn và đơn vị. Nếu bảng dùng nghìn người, chia số liệu cho 1 000 để đổi ra triệu người. Tránh trộn dân số tại một ngày điều tra với dân số trung bình năm.
+**Vẽ biểu đồ.** Ghi năm trên trục ngang, dân số trung bình tính bằng triệu người trên trục đứng. Nối các điểm theo thứ tự năm. So sánh hai năm liên tiếp bằng cách lấy số năm sau trừ số năm trước.
+**Xem cơ cấu.** Theo thông cáo thống kê cuối năm 2020, dân số trung bình năm đó ước tính là 97,58 triệu người. Theo nơi cư trú, thành thị chiếm 36,8% và nông thôn chiếm 63,2%. Theo giới tính trong bảng công bố, nữ chiếm 50,2% và nam chiếm 49,8%. Hãy dùng hai hình tròn riêng, vì một người vừa thuộc một nhóm cư trú vừa thuộc một nhóm giới tính.
+Ví dụ
+**Ví dụ 1.** Ước tính số người sống ở thành thị và nông thôn từ các tỉ lệ trên.
+- Thành thị có khoảng $97{,}58\cdot0{,}368=35{,}90944$ triệu người, làm tròn được 35,91 triệu.
+- Nông thôn có khoảng $97{,}58-35{,}90944=61{,}67056$ triệu người, làm tròn được 61,67 triệu.
+- Thông cáo ghi lần lượt 35,93 và 61,65 triệu người. Chênh lệch nhỏ xuất hiện vì tỉ lệ dùng để nhân đã được làm tròn.
+**Ví dụ 2.** So sánh hai nhóm giới tính bằng số liệu công bố năm 2020.
+- Tỉ lệ nữ cao hơn tỉ lệ nam $50{,}2-49{,}8=0{,}4$ điểm phần trăm.
+- Với số dân công bố là 48,99 triệu nữ và 48,59 triệu nam, chênh lệch là $48{,}99-48{,}59=0{,}40$ triệu người, tức khoảng 400 nghìn người.
+
+### toan-7-2-lesson-20 | Bài 20 Tỉ lệ thức
+Kiến thức cần nhớ
+Một ảnh có chiều rộng 8 cm, chiều cao 6 cm. Khi phóng thành ảnh rộng 12 cm và cao 9 cm, tỉ số giữa chiều rộng và chiều cao vẫn là $\frac43$. Đẳng thức $\frac86=\frac{12}9$ là một **tỉ lệ thức**.
+Tỉ lệ thức là đẳng thức của hai tỉ số. Ta có thể viết $\frac ab=\frac cd$ hoặc $a:b=c:d$, với $b,d$ khác 0. Hai số $a,d$ ở ngoài gọi là ngoại tỉ. Hai số $b,c$ ở giữa gọi là trung tỉ.
+Nhân hai vế với $bd$ sẽ cho $ad=bc$. Như vậy tích hai ngoại tỉ bằng tích hai trung tỉ. Ngược lại, nếu $ad=bc$ và $bd\ne0$, chia hai vế cho $bd$ ta được $\frac ab=\frac cd$.
+Khi cả bốn số khác 0, ta còn có thể lập tỉ lệ thức $\frac ac=\frac bd$ từ cùng đẳng thức tích. Hãy kiểm tra bằng cách nhân chéo sau mỗi lần đổi vị trí.
+Ví dụ
+**Ví dụ 1.** Hai tỉ số $(-6):9$ và $8:(-12)$ có lập thành tỉ lệ thức không?
+- Hai số chia 9 và $-12$ đều khác 0.
+- Tích ngoại tỉ là $(-6)\cdot(-12)=72$. Tích trung tỉ là $9\cdot8=72$.
+- Hai tích bằng nhau nên hai tỉ số lập thành tỉ lệ thức.
+**Ví dụ 2.** Ảnh gốc rộng 15 cm, cao 10 cm. Thu nhỏ ảnh còn rộng 9 cm, giữ nguyên tỉ lệ. Tìm chiều cao mới.
+- Gọi chiều cao mới là $x$ cm, $x>0$. Giữ cùng thứ tự rộng chia cao, ta có $\frac{15}{10}=\frac9x$.
+- Nhân chéo được $15x=90$, suy ra $x=6$. Kiểm tra $\frac96=\frac32=\frac{15}{10}$. Ảnh mới cao 6 cm.
+
+### toan-7-2-lesson-21 | Bài 21 Tính chất của dãy tỉ số bằng nhau
+Kiến thức cần nhớ
+Hai lớp nhận số cây theo tỉ lệ $3:5$. Ta có thể hình dung lớp thứ nhất nhận 3 phần, lớp thứ hai nhận 5 phần, các phần đều bằng nhau. Nếu biết tổng số cây thì chia cho 8 phần. Nếu biết lớp thứ hai nhận nhiều hơn bao nhiêu thì chia phần chênh lệch cho $5-3=2$.
+Gọi giá trị chung của $\frac ab=\frac cd$ là $k$. Khi đó $a=bk$ và $c=dk$. Cộng lại được $a+c=(b+d)k$. Vì vậy nếu $b+d\ne0$ thì $\frac{a+c}{b+d}=k$. Tương tự, nếu $b-d\ne0$ thì $\frac{a-c}{b-d}=k$.
+Với ba số $x,y,z$ tỉ lệ với $2,3,4$, ta viết $\frac x2=\frac y3=\frac z4$. Giá trị chung bằng $\frac{x+y+z}{2+3+4}$. Nếu đề cho $x-y+z$, ta dùng mẫu tương ứng là $2-3+4$.
+Ví dụ
+**Ví dụ 1.** Chia 72 nhãn vở cho ba tổ theo tỉ lệ $2:3:4$.
+- Gọi số nhãn của từng tổ là $x,y,z$. Ta có $\frac x2=\frac y3=\frac z4=\frac{72}{9}=8$.
+- Nhân 8 với từng số phần được 16, 24 và 32 nhãn. Kiểm tra $16+24+32=72$.
+**Ví dụ 2.** Hai đoạn dây có độ dài tỉ lệ $5:8$. Đoạn dài hơn đoạn ngắn 21 cm. Tìm mỗi độ dài.
+- Gọi độ dài theo xentimét là $a,b$, với $b>a$. Ta có $\frac a5=\frac b8=\frac{b-a}{8-5}=\frac{21}3=7$.
+- Suy ra $a=35$, $b=56$. Hiệu $56-35=21$ cm đúng với đề bài.
+
+### toan-7-2-lesson-22 | Bài 22 Đại lượng tỉ lệ thuận
+Kiến thức cần nhớ
+Một máy in đều đặn 12 trang mỗi phút. Nếu máy hoạt động liên tục từ lúc bắt đầu tính giờ, sau $x$ phút máy in được $y=12x$ trang. Số 12 cho biết mỗi phút máy in thêm bao nhiêu trang.
+Khi $y=ax$ với $a$ là hằng số khác 0, ta nói $y$ **tỉ lệ thuận** với $x$ theo hệ số $a$. Đổi chiều, $x=\frac1a y$, nên hệ số của $x$ đối với $y$ là $\frac1a$.
+- Với $x\ne0$, thương $\frac yx=a$ không đổi.
+- Nếu $x$ gấp lên một số lần thì giá trị tương ứng của $y$ cũng gấp lên bấy nhiêu lần. Với các giá trị khác 0, $\frac{y_1}{y_2}=\frac{x_1}{x_2}$.
+- Hệ số có thể âm. Chẳng hạn $y=-3x$ vẫn là công thức tỉ lệ thuận.
+Ví dụ
+**Ví dụ 1.** Biết $y$ tỉ lệ thuận với $x$ và khi $x=4$ thì $y=-10$. Tìm $y$ khi $x=6$.
+- Hệ số là $a=\frac{-10}{4}=-2{,}5$. Vậy $y=-2{,}5x$.
+- Thay $x=6$ được $y=-15$. Kiểm tra $-15:6=-2{,}5$.
+**Ví dụ 2.** May 6 túi giống nhau cần 4,5 m vải. Hỏi may 14 túi cần bao nhiêu mét nếu lượng vải mỗi túi không đổi?
+- Một túi cần $4{,}5:6=0{,}75$ m vải. Đây là hệ số tỉ lệ của lượng vải theo số túi.
+- Với 14 túi, cần $0{,}75\cdot14=10{,}5$ m vải.
+
+### toan-7-2-lesson-23 | Bài 23 Đại lượng tỉ lệ nghịch
+Kiến thức cần nhớ
+Chia đều 24 tấm thẻ cho 3 bạn thì mỗi bạn nhận 8 thẻ. Nếu có 6 bạn, mỗi bạn chỉ nhận 4 thẻ. Số bạn tăng gấp đôi, số thẻ mỗi bạn giảm còn một nửa. Tích của hai số luôn bằng 24.
+Nếu $y=\frac ax$ với $a$ là hằng số khác 0 và $x\ne0$, ta nói $y$ **tỉ lệ nghịch** với $x$ theo hệ số $a$. Công thức tương đương là $xy=a$. Do đó $x=\frac ay$, nghĩa là khi đổi vai trò hai đại lượng, hệ số tỉ lệ nghịch vẫn giữ nguyên.
+Với hai cặp giá trị tương ứng, ta có $x_1y_1=x_2y_2$ hay $\frac{x_1}{x_2}=\frac{y_2}{y_1}$. Hãy chú ý thứ tự đảo ngược ở vế phải.
+Ví dụ
+**Ví dụ 1.** Biết $x,y$ tỉ lệ nghịch. Khi $x=5$ thì $y=-6$. Tìm $y$ khi $x=-10$.
+- Tính tích $a=5\cdot(-6)=-30$ nên $y=\frac{-30}{x}$.
+- Thay $x=-10$ được $y=3$. Kiểm tra $(-10)\cdot3=-30$.
+**Ví dụ 2.** Bốn máy giống nhau cùng in xong một lô tài liệu trong 15 phút. Nếu dùng sáu máy thì cần bao lâu? Giả sử các máy làm việc đồng thời, năng suất không đổi, công việc chia đều.
+- Với cùng lô tài liệu, tích số máy và thời gian không đổi. Gọi thời gian mới là $t$ phút.
+- Từ $6t=4\cdot15=60$ suy ra $t=10$. Dùng nhiều máy hơn nên thời gian ngắn hơn, phù hợp với kết quả.
+
+### toan-7-2-lesson-24 | Bài 24 Biểu thức đại số
+Kiến thức cần nhớ
+Một hộp đựng 12 bút chì. Nếu có 3 hộp và 5 bút rời thì tổng số bút là $12\cdot3+5$. Đây là một **biểu thức số**. Nếu chưa biết số hộp, gọi số hộp là $x$. Khi đó $12x+5$ mô tả được tổng số bút cho nhiều trường hợp.
+Trong **biểu thức đại số**, ngoài các số và phép toán, ta có thể dùng chữ để đại diện cho số. Chữ có thể nhận những giá trị khác nhau gọi là **biến**. Với ví dụ trên, $x$ chỉ nhận giá trị nguyên không âm vì ta đếm số hộp.
+Khi viết tích của số với chữ, thường viết số trước và bỏ dấu nhân. Chẳng hạn $3\cdot a=3a$, $1x=x$, $(-1)x=-x$. Tích của hai chữ $a,b$ viết là $ab$.
+Muốn tính giá trị biểu thức, thay mỗi biến bằng giá trị đã cho ở mọi vị trí của nó rồi tính theo thứ tự phép toán. Khi thay số âm, đặt số ấy trong ngoặc.
+Ví dụ
+**Ví dụ 1.** Một tấm bảng hình chữ nhật rộng $x$ cm, dài hơn chiều rộng 8 cm. Viết biểu thức tính diện tích rồi tính khi $x=20$.
+- Chiều dài là $x+8$ cm, nên diện tích theo đơn vị cm² là $x(x+8)$.
+- Thay $x=20$ được $20(20+8)=560$. Diện tích là 560 cm².
+**Ví dụ 2.** Tính $2a^2-3b$ tại $a=-2$, $b=5$.
+- Thay số được $2\cdot(-2)^2-3\cdot5$.
+- Bình phương trước, ta có $2\cdot4-15=8-15=-7$.
+
+### toan-7-2-lesson-25 | Bài 25 Đa thức một biến
+Kiến thức cần nhớ
+Một **đơn thức một biến** có dạng $ax^n$, trong đó $a$ là số thực và $n$ là số tự nhiên. Nếu $a\ne0$, hệ số là $a$ và bậc là $n$. Chẳng hạn $-5x^3$ có hệ số $-5$, bậc 3. Mỗi số khác 0 là đơn thức bậc 0.
+**Đa thức một biến** là tổng các đơn thức của cùng một biến. Một đơn thức cũng được coi là đa thức. Khi thu gọn, ta cộng hệ số của các hạng tử cùng bậc và giữ nguyên phần biến. Nếu hệ số thu được bằng 0 thì bỏ hạng tử đó.
+Sau khi thu gọn và sắp xếp theo số mũ giảm dần, hãy đọc từ bậc lớn nhất xuống bậc 0.
+- Bậc của đa thức khác 0 là bậc lớn nhất trong các hạng tử có hệ số khác 0.
+- Hệ số của hạng tử bậc lớn nhất gọi là hệ số cao nhất. Hệ số tự do bằng giá trị của đa thức tại $x=0$.
+- Đa thức 0 không có bậc.
+Nếu $P(a)=0$ thì $a$ là một **nghiệm** của đa thức $P(x)$.
+Ví dụ
+**Ví dụ 1.** Xét $P(x)=3x^4-2x+5-x^4+2x-7$.
+- Ghép các hạng tử cùng bậc, được $P(x)=(3-1)x^4+(-2+2)x+5-7=2x^4-2$.
+- Đa thức có bậc 4, hệ số cao nhất 2 và hệ số tự do $-2$.
+**Ví dụ 2.** Trong hai số $-1$ và 2, số nào là nghiệm của $Q(x)=x^2+3x+2$?
+- $Q(-1)=(-1)^2+3(-1)+2=1-3+2=0$, nên $-1$ là nghiệm.
+- $Q(2)=4+6+2=12\ne0$, nên 2 không phải nghiệm.
+
+### toan-7-2-lesson-26 | Bài 26 Phép cộng và phép trừ đa thức một biến
+Kiến thức cần nhớ
+Phép cộng $3x^2+5x^2$ giống như ghép ba nhóm và năm nhóm cùng loại. Ta cộng hai hệ số được $8x^2$. Còn $3x^2+5x$ có hai hạng tử khác bậc nên phải giữ riêng.
+**Theo hàng ngang**, viết mỗi đa thức trong ngoặc. Khi cộng, bỏ ngoặc và giữ nguyên dấu. Khi trừ, đổi dấu mọi hạng tử của đa thức bị trừ đi, tức đa thức đứng sau dấu trừ. Sau đó nhóm các hạng tử cùng bậc, cộng hệ số và sắp xếp kết quả.
+**Theo cột dọc**, sắp xếp cả hai đa thức theo cùng thứ tự số mũ. Viết các hạng tử cùng bậc thẳng cột, bậc nào thiếu có thể ghi hệ số 0. Thực hiện phép tính trên từng cột.
+Phép cộng đa thức có tính giao hoán và kết hợp. Vì thế có thể đổi chỗ, nhóm những đa thức có các hạng tử đối nhau để tính nhanh. Phép trừ không có tính giao hoán.
+Ví dụ
+**Ví dụ 1.** Cộng $P=4x^3-2x+5$ với $Q=-4x^3+3x^2+x-8$.
+- Nhóm theo bậc được $(4-4)x^3+3x^2+(-2+1)x+(5-8)$.
+- Thu gọn, $P+Q=3x^2-x-3$. Hai hạng tử bậc ba triệt tiêu nên tổng chỉ còn bậc hai.
+**Ví dụ 2.** Tính $A-B$ với $A=5x^2+4$ và $B=2x^2-3x+7$.
+- Ghi hệ số theo bậc 2, 1, 0. Đa thức $A$ có dãy $5,0,4$, còn $B$ có dãy $2,-3,7$.
+- Trừ từng cột được $5-2=3$, $0-(-3)=3$, $4-7=-3$.
+- Vậy $A-B=3x^2+3x-3$. Cộng lại với $B$ được $5x^2+4$, đúng bằng $A$.
+
+### toan-7-2-lesson-27 | Bài 27 Phép nhân đa thức một biến
+Kiến thức cần nhớ
+Một hình chữ nhật có chiều rộng $x$ và chiều dài $x+3$ có thể tách thành một hình vuông cạnh $x$ và một hình chữ nhật rộng $x$, dài 3. Tổng diện tích là $x^2+3x$. Đây là một cách nhìn thấy đẳng thức $x(x+3)=x^2+3x$ với $x>0$.
+**Nhân đơn thức với đa thức.** Nhân đơn thức với từng hạng tử rồi cộng các tích. Khi nhân hai đơn thức, nhân các hệ số và cộng số mũ của cùng biến. Ví dụ $3x^2\cdot(-2x^3)=-6x^5$.
+**Nhân hai đa thức.** Chọn lần lượt từng hạng tử của đa thức thứ nhất, nhân nó với mọi hạng tử của đa thức thứ hai. Cộng các tích và thu gọn hạng tử cùng bậc. Trước khi thu gọn, nếu mỗi đa thức có hai hạng tử thì cần tính đủ bốn tích.
+Phép nhân đa thức có tính giao hoán, kết hợp và phân phối đối với phép cộng. Em có thể đổi thứ tự hai thừa số để thuận tiện khi viết.
+Ví dụ
+**Ví dụ 1.** Tính $-2x(3x^2-x+4)$.
+- Nhân lần lượt được $-6x^3$, $2x^2$ và $-8x$.
+- Cộng lại được $-6x^3+2x^2-8x$. Hạng tử giữa mang dấu cộng vì có hai thừa số âm.
+**Ví dụ 2.** Một khu vườn hình chữ nhật có hai kích thước $x+4$ và $x+2$ mét, với $x>0$. Viết đa thức diện tích theo mét vuông.
+- Tách tích thành $x(x+2)+4(x+2)$.
+- Khai triển được $x^2+2x+4x+8=x^2+6x+8$.
+- Thử với $x=3$. Tính theo kích thước được $7\cdot5=35$, theo đa thức được $9+18+8=35$.
+
+### toan-7-2-lesson-28 | Bài 28 Phép chia đa thức một biến
+Kiến thức cần nhớ
+Với $17=5\cdot3+2$, số dư 2 nhỏ hơn số chia 5. Khi chia đa thức, ta cũng có thương và dư nhưng điều kiện dừng dựa trên **bậc**.
+Với đa thức bị chia $A$ và đa thức chia $B\ne0$, ta tìm thương $Q$ và dư $R$ sao cho $A=BQ+R$. Nếu $R=0$, phép chia là phép chia hết. Nếu $R\ne0$, bậc của $R$ phải nhỏ hơn bậc của $B$.
+Trước khi chia, thu gọn và sắp xếp các đa thức theo bậc giảm dần. Mỗi lượt làm ba bước.
+- Chia hạng tử bậc cao nhất của phần đang xét cho hạng tử bậc cao nhất của đa thức chia.
+- Nhân kết quả vừa tìm với toàn bộ đa thức chia.
+- Trừ tích ấy khỏi phần đang xét. Lặp lại nếu phần còn lại khác 0 và bậc vẫn đủ lớn.
+Ví dụ
+**Ví dụ 1.** Chia $6x^3-9x^2+3x$ cho $3x$.
+- Mỗi hạng tử đều chia hết cho $3x$. Chia lần lượt được $2x^2$, $-3x$ và 1.
+- Thương là $2x^2-3x+1$. Nhân lại với $3x$ được đúng đa thức ban đầu nên dư bằng 0.
+**Ví dụ 2.** Chia $x^2+4x+5$ cho $x+1$.
+- Lấy $x^2:x=x$. Trừ $x(x+1)=x^2+x$ khỏi đa thức ban đầu, còn $3x+5$.
+- Lấy $3x:x=3$. Trừ $3(x+1)=3x+3$ khỏi $3x+5$, còn 2.
+- Số 2 có bậc 0, nhỏ hơn bậc 1 của $x+1$. Vậy thương là $x+3$, dư 2. Kiểm tra $(x+1)(x+3)+2=x^2+4x+5$.
+
+### toan-7-2-lesson-29 | Bài 29 Làm quen với biến cố
+Kiến thức cần nhớ
+Trong túi có ba thẻ ghi số 2, 4, 7. Em nhắm mắt rút một thẻ. Trước khi rút, em chưa biết thẻ nào sẽ xuất hiện, nhưng có thể biết chắc rằng số trên thẻ nhỏ hơn 10.
+Một sự kiện gắn với kết quả của thí nghiệm được gọi là **biến cố**. Ta có thể đặt tên biến cố bằng chữ cái, chẳng hạn $A$ là biến cố “Số trên thẻ là số chẵn”.
+- **Biến cố chắc chắn** luôn xảy ra với mọi kết quả có thể.
+- **Biến cố không thể** không xảy ra với bất cứ kết quả nào.
+- **Biến cố ngẫu nhiên** có thể xảy ra hoặc không xảy ra. Để nhận ra loại này, hãy chỉ ra một kết quả làm biến cố xảy ra và một kết quả làm nó không xảy ra.
+Với túi thẻ ban đầu, rút thẻ 4 làm $A$ xảy ra, rút thẻ 7 khiến $A$ không xảy ra. Vậy $A$ là biến cố ngẫu nhiên.
+Ví dụ
+**Ví dụ 1.** Gieo một xúc xắc có các mặt ghi từ 1 đến 6. Xét ba phát biểu về số chấm mặt trên.
+- “Số chấm không quá 6” luôn đúng với cả sáu mặt nên là biến cố chắc chắn.
+- “Số chấm bằng 0” không ứng với mặt nào nên là biến cố không thể.
+- “Số chấm lớn hơn 4” đúng khi ra 5 hoặc 6, sai khi ra 1 nên là biến cố ngẫu nhiên.
+**Ví dụ 2.** Một hộp có hai bút xanh và một bút đỏ. Lấy cùng lúc hai bút. Xét biến cố “Có ít nhất một bút xanh”.
+- Muốn biến cố không xảy ra thì phải lấy được hai bút đều đỏ.
+- Hộp chỉ có một bút đỏ nên điều ấy không thể xảy ra. Vì vậy chắc chắn có ít nhất một bút xanh.
+
+### toan-7-2-lesson-30 | Bài 30 Làm quen với xác suất của biến cố
+Kiến thức cần nhớ
+Hai hộp đều có thẻ xanh và thẻ vàng. Hộp thứ nhất có 9 thẻ xanh và 1 thẻ vàng, hộp thứ hai chỉ có 1 thẻ xanh và 9 thẻ vàng. Rút một thẻ ngẫu nhiên từ mỗi hộp, em có thể gặp thẻ xanh ở cả hai, nhưng khả năng này lớn hơn ở hộp thứ nhất.
+**Xác suất** là số từ 0 đến 1 dùng để đo khả năng xảy ra của một biến cố. Biến cố chắc chắn có xác suất 1. Biến cố không thể có xác suất 0. Xác suất càng lớn thì biến cố càng có nhiều khả năng xảy ra.
+Khi có $n$ kết quả đồng khả năng và mỗi lần thử chỉ cho một trong những kết quả đó, xác suất của từng kết quả là $\frac1n$. Nếu có $k$ kết quả làm biến cố xảy ra, xác suất của biến cố bằng $\frac kn$.
+Muốn dùng cách đếm này, hãy kiểm tra các kết quả được đếm có cùng khả năng xuất hiện hay không. Hai màu thẻ không nhất thiết có cùng khả năng được chọn.
+Ví dụ
+**Ví dụ 1.** Có 10 thẻ giống nhau về hình dạng và kích thước, ghi các số từ 1 đến 10. Trộn đều rồi rút ngẫu nhiên một thẻ. Tính xác suất rút được số chia hết cho 3.
+- Mỗi thẻ có cơ hội như nhau. Có 10 kết quả đồng khả năng.
+- Các số thỏa mãn là 3, 6, 9. Xác suất cần tìm bằng $\frac3{10}=0{,}3$.
+**Ví dụ 2.** Gieo ngẫu nhiên một xúc xắc cân đối, đồng chất có sáu mặt ghi từ 1 đến 6. So sánh khả năng ra số 5 với khả năng ra số lớn hơn 4.
+- Chỉ một mặt ghi số 5 nên xác suất ra số 5 là $\frac16$.
+- Có hai mặt ghi số lớn hơn 4 là 5 và 6 nên xác suất tương ứng là $\frac26=\frac13$. Biến cố thứ hai có xác suất gấp đôi biến cố thứ nhất.
+
+### toan-7-2-lesson-31 | Bài 31 Quan hệ giữa góc và cạnh đối diện trong một tam giác
+Kiến thức cần nhớ
+Trong tam giác $ABC$, hãy đặt ngón tay tại đỉnh $A$. Hai cạnh $AB,AC$ gặp nhau ở đỉnh này. Cạnh còn lại là $BC$, ta gọi đó là **cạnh đối diện góc $A$**. Tương tự, góc $B$ đối diện cạnh $AC$, góc $C$ đối diện cạnh $AB$.
+Trong cùng một tam giác, góc lớn hơn đối diện với cạnh dài hơn. Ngược lại, cạnh dài hơn đối diện với góc lớn hơn. Vì thế có thể chuyển một thứ tự về góc thành thứ tự về cạnh và ngược lại.
+Nếu hai cạnh bằng nhau, hai góc đối diện cũng bằng nhau theo tính chất tam giác cân. Trong tam giác vuông, hai góc nhọn đều nhỏ hơn góc vuông nên cạnh huyền là cạnh dài nhất. Trong tam giác tù, cạnh đối diện góc tù dài nhất.
+Ví dụ
+**Ví dụ 1.** Cho tam giác $ABC$ có $\widehat A=48^\circ$, $\widehat B=73^\circ$. Sắp xếp ba cạnh từ ngắn đến dài.
+- Tính $\widehat C=180^\circ-48^\circ-73^\circ=59^\circ$.
+- Ta có $\widehat A<\widehat C<\widehat B$. Viết cạnh đối diện từng góc theo đúng thứ tự, được $BC<AB<AC$.
+**Ví dụ 2.** Một khu đất hình tam giác $MNP$ có $MN=18$ m, $NP=23$ m, $PM=20$ m. Đỉnh nào có góc mở lớn nhất?
+- So sánh $MN<PM<NP$, suy ra $NP$ dài nhất.
+- Đỉnh không thuộc cạnh $NP$ là $M$. Vậy góc $M$ lớn nhất, dù chưa biết số đo cụ thể.
+
+### toan-7-2-lesson-32 | Bài 32 Quan hệ giữa đường vuông góc và đường xiên
+Kiến thức cần nhớ
+Giả sử em đứng tại điểm $A$ ngoài đường thẳng $d$. Kẻ $AH$ vuông góc với $d$ tại $H$. Đoạn $AH$ gọi là **đường vuông góc** kẻ từ $A$ đến $d$, còn $H$ gọi là chân đường vuông góc.
+Với điểm $M$ bất kì trên $d$ và khác $H$, đoạn $AM$ là một **đường xiên** từ $A$ đến $d$. So sánh hai đoạn này bằng cách xét tam giác $AHM$. Tam giác vuông tại $H$ nên cạnh huyền $AM$ dài hơn cạnh góc vuông $AH$.
+Vì lập luận đúng với mọi $M$ khác $H$ trên $d$, đường vuông góc ngắn nhất trong các đoạn nối $A$ với các điểm trên $d$. Độ dài $AH$ được gọi là **khoảng cách** từ $A$ đến $d$. Nếu điểm nằm ngay trên đường thẳng thì khoảng cách bằng 0.
+Ví dụ
+**Ví dụ 1.** Từ $P$ hạ $PH$ vuông góc với đường thẳng $a$, biết $PH=6$ cm. Có thể có điểm $K$ trên $a$ sao cho $PK=5$ cm không?
+- Khoảng cách từ $P$ đến $a$ là 6 cm.
+- Nếu $K=H$ thì $PK=6$ cm. Nếu $K$ khác $H$ thì $PK>6$ cm. Vậy không có điểm nào thỏa mãn.
+**Ví dụ 2.** Một vòi nước ở $S$ cần nối với đường ống thẳng qua đoạn $AB$. Chân đường vuông góc $H$ từ $S$ nằm giữa $A,B$. Biết $SH=8$ m và $SA=10$ m.
+- Nối tại $H$ dùng ít ống nhất vì $SH$ vuông góc với $AB$ và $H$ thuộc đoạn được phép nối.
+- So với nối tại $A$, cách này tiết kiệm $10-8=2$ m ống.
+
+### toan-7-2-lesson-33 | Bài 33 Quan hệ giữa ba cạnh của một tam giác
+Kiến thức cần nhớ
+Dùng hai thanh dài 3 cm và 5 cm nối tiếp nhau. Nếu duỗi thẳng hết mức, hai đầu ngoài cách nhau 8 cm. Muốn tạo thành tam giác, phải gập hai thanh tại chỗ nối, nên khoảng cách giữa hai đầu ngoài phải nhỏ hơn 8 cm.
+**Bất đẳng thức tam giác** cho biết tổng độ dài hai cạnh bất kì của một tam giác lớn hơn độ dài cạnh còn lại. Với ba độ dài dương đã sắp xếp $a\le b\le c$, ta chỉ cần kiểm tra $a+b>c$. Hai tổng chứa cạnh dài nhất đều tự động lớn hơn cạnh còn lại.
+Nếu biết hai cạnh $a,b$ và cần tìm cạnh $x$, ta có $x<a+b$. Từ $a+x>b$ và $b+x>a$, suy ra $x>b-a$ và $x>a-b$. Kết hợp lại được $|a-b|<x<a+b$.
+Ví dụ
+**Ví dụ 1.** Có ba que dài 4 cm, 7 cm và 11 cm. Có ghép thành tam giác không?
+- Que dài nhất là 11 cm. Tổng hai que ngắn hơn là $4+7=11$ cm.
+- Tổng này chỉ bằng độ dài que thứ ba nên các que chỉ có thể nằm thẳng hàng khi nối kín. Không tạo được tam giác.
+**Ví dụ 2.** Hai cạnh một tam giác dài 5 cm và 9 cm. Cạnh còn lại có số đo là số nguyên chẵn theo xentimét. Tìm tất cả khả năng.
+- Gọi số đo đó là $x$. Áp dụng bất đẳng thức được $9-5<x<9+5$, tức $4<x<14$.
+- Các số nguyên chẵn thỏa mãn là 6, 8, 10 và 12. Cả bốn giá trị đều cho tam giác.
+
+### toan-7-2-lesson-34 | Bài 34 Sự đồng quy của ba đường trung tuyến, ba đường phân giác trong một tam giác
+Kiến thức cần nhớ
+Ba đường cùng đi qua một điểm được gọi là ba đường **đồng quy**. Trong tam giác, cách chọn đường quyết định tính chất của điểm chung.
+**Trung tuyến** là đoạn thẳng nối một đỉnh với trung điểm cạnh đối diện. Trong tam giác $ABC$, nếu $M$ là trung điểm của $BC$ thì $AM$ là trung tuyến. Ba trung tuyến đồng quy tại **trọng tâm** $G$. Trên trung tuyến $AM$, điểm $G$ nằm giữa $A,M$ và $AG=\frac23 AM$. Phần còn lại $GM=\frac13 AM$, do đó $AG=2GM$.
+**Đường phân giác** xuất phát từ một đỉnh, chia góc ở đỉnh thành hai góc bằng nhau và gặp cạnh đối diện. Ba đường phân giác trong của tam giác đồng quy tại điểm $I$ cách đều ba cạnh. Khoảng cách ở đây được đo theo đường vuông góc. Vì thế đường tròn tâm $I$ với bán kính bằng khoảng cách chung tiếp xúc với cả ba cạnh.
+Ví dụ
+**Ví dụ 1.** Trung tuyến $BN$ của tam giác $ABC$ đi qua trọng tâm $G$. Biết $GN=4$ cm. Tính $BG$ và $BN$.
+- Đoạn từ đỉnh đến trọng tâm dài gấp đôi đoạn từ trọng tâm đến trung điểm. Vậy $BG=2\cdot4=8$ cm.
+- Cộng hai đoạn được $BN=8+4=12$ cm. Kiểm tra $BG:BN=8:12=2:3$.
+**Ví dụ 2.** Hai đường phân giác trong tại $A,B$ gặp nhau ở $I$. Khoảng cách từ $I$ đến $AB$ là 3 cm. Biết $\widehat C=64^\circ$. Tìm khoảng cách từ $I$ đến $BC$ và số đo góc $ACI$.
+- Điểm $I$ cách đều ba cạnh nên khoảng cách đến $BC$ cũng bằng 3 cm.
+- Đường phân giác tại $C$ cũng đi qua $I$, nên $\widehat{ACI}=64^\circ:2=32^\circ$.
+
+### toan-7-2-lesson-35 | Bài 35 Sự đồng quy của ba đường trung trực, ba đường cao trong một tam giác
+Kiến thức cần nhớ
+Cùng vuông góc với cạnh $BC$, có đường phải qua trung điểm của $BC$, có đường lại phải qua đỉnh $A$. Hai yêu cầu này dẫn đến hai cách dựng khác nhau.
+**Đường trung trực** của $BC$ vuông góc với $BC$ tại trung điểm của nó. Ba đường trung trực của tam giác $ABC$ đồng quy tại điểm $O$ cách đều ba đỉnh, nghĩa là $OA=OB=OC$. Vì vậy đường tròn tâm $O$, bán kính $OA$ đi qua cả ba đỉnh. Đây là đường tròn ngoại tiếp tam giác.
+**Đường cao** từ $A$ là đoạn vuông góc kẻ từ $A$ đến đường thẳng chứa cạnh $BC$. Chân đường cao có thể nằm ngoài đoạn $BC$. Ba đường thẳng chứa các đường cao đồng quy tại **trực tâm** $H$.
+Trong tam giác nhọn, trực tâm nằm bên trong. Trong tam giác vuông, hai cạnh góc vuông chính là hai đường cao nên trực tâm là đỉnh góc vuông. Trong tam giác tù, trực tâm nằm ngoài tam giác.
+Ví dụ
+**Ví dụ 1.** Trên bản vẽ, ba vị trí $A,B,C$ không thẳng hàng cần cách đều một điểm đánh dấu. Hãy dựng điểm đó.
+- Dựng trung trực của $AB$ và $AC$, gọi giao điểm là $O$.
+- Vì $O$ nằm trên trung trực của $AB$ nên $OA=OB$. Tương tự $OA=OC$.
+- Do đó $O$ cách đều cả ba vị trí. Có thể kiểm tra bằng đường tròn tâm $O$ đi qua $A$.
+**Ví dụ 2.** Trong tam giác nhọn $ABC$, hai đường cao $AD$ và $BE$ gặp nhau tại $H$. Xác định góc giữa $CH$ và $AB$.
+- Hai đường cao đã xác định trực tâm $H$.
+- Đường cao thứ ba đi qua $C$ và $H$, do đó $CH$ vuông góc với $AB$. Góc cần tìm bằng $90^\circ$.
+
+### toan-7-2-lesson-36 | Bài 36 Hình hộp chữ nhật và hình lập phương
+Kiến thức cần nhớ
+Hãy quan sát một hộp bút hình hộp chữ nhật. Chọn mặt dưới và mặt trên làm hai đáy. Bốn mặt còn lại là các mặt bên. Sáu mặt đều là hình chữ nhật, các mặt đối diện bằng nhau. Hình có 8 đỉnh, 12 cạnh và 4 đường chéo nối các cặp đỉnh đối diện nhau trong không gian.
+Trong hình minh họa, $AC$ nằm trên mặt đáy, còn $AC_1$ nối hai đỉnh không cùng nằm trên một mặt. Vì thế chỉ $AC_1$ trong hai đoạn này là đường chéo của hình hộp.
+Nếu đáy có chiều dài $a$, chiều rộng $b$ và chiều cao hình hộp là $h$, bốn mặt bên trải ra thành một dải có chiều dài bằng chu vi đáy.
+- Diện tích xung quanh là $S_{xq}=2(a+b)h$.
+- Thể tích bằng diện tích đáy nhân với chiều cao, $V=abh$.
+**Hình lập phương** có sáu mặt là các hình vuông bằng nhau. Khi mọi cạnh đều dài $a$, ta có $S_{xq}=4a^2$ và $V=a^3$.
+Ví dụ
+**Ví dụ 1.** Một hộp dài 24 cm, rộng 15 cm và cao 10 cm. Tính diện tích giấy vừa đủ quấn bốn mặt bên, bỏ qua mép dán.
+- Chu vi đáy là $2(24+15)=78$ cm.
+- Giấy phải phủ chiều cao 10 cm nên diện tích là $78\cdot10=780$ cm². Hai đáy không cần phủ.
+**Ví dụ 2.** Một khối lập phương có cạnh 5 cm. Tính thể tích rồi dự đoán thể tích khi cạnh gấp đôi.
+- Thể tích ban đầu là $5^3=125$ cm³.
+- Cạnh mới dài 10 cm, thể tích là $10^3=1000$ cm³. Tỉ số $1000:125=8$, vì cả ba kích thước đều gấp đôi.
+
+### toan-7-2-item-029 |  Luyện tập
+Kiến thức cần nhớ
+Khi đọc một bài toán về hộp, em hãy gạch dưới việc cần làm. Viền khung dùng độ dài, bọc các mặt dùng diện tích, còn đổ đầy hộp cần tính thể tích phần bên trong.
+Với hình hộp chữ nhật $ABCD.A'B'C'D'$, các cạnh bên là $AA',BB',CC',DD'$. Từ đỉnh $A$, đi theo cạnh bên đến $A'$, đi theo đường chéo đáy đến $C$, còn đỉnh đối diện trong không gian là $C'$.
+Nếu chiều dài, chiều rộng, chiều cao lần lượt là $a,b,h$, có bốn cạnh mỗi loại nên tổng chiều dài khung là $4(a+b+h)$. Diện tích bốn mặt bên bằng $2(a+b)h$. Cộng thêm $ab$ cho mỗi đáy cần bọc.
+Khi tính dung tích, dùng kích thước bên trong. Nhớ rằng 1 dm³ bằng 1 lít và 1 000 cm³ bằng 1 lít.
+Ví dụ
+**Ví dụ 1.** Một khay không nắp dài 30 cm, rộng 20 cm và cao 8 cm. Cần bao nhiêu giấy để dán bên ngoài bốn mặt bên và đáy, bỏ qua mép dán?
+- Diện tích xung quanh là $2(30+20)\cdot8=800$ cm².
+- Đáy có diện tích $30\cdot20=600$ cm². Tổng diện tích cần dán là $800+600=1400$ cm².
+**Ví dụ 2.** Một bể hình lập phương có cạnh trong 4 dm. Bể đang chứa nước đến ba phần tư chiều cao. Tính lượng nước cần thêm để đầy bể.
+- Dung tích bể là $4^3=64$ dm³, tức 64 lít.
+- Các lớp nước có cùng diện tích đáy nên phần còn trống chiếm $\frac14$ dung tích. Cần thêm $64:4=16$ lít.
+
+### toan-7-2-lesson-37 | Bài 37 Hình lăng trụ đứng tam giác và hình lăng trụ đứng tứ giác
+Kiến thức cần nhớ
+Một chiếc hộp có hai đầu là hai tam giác bằng nhau có thể đặt nằm ngang. Hai tam giác ấy vẫn là hai đáy của lăng trụ, dù chúng nằm ở hai bên trái và phải của hộp.
+**Lăng trụ đứng** có hai đáy là hai đa giác bằng nhau nằm trong hai mặt phẳng song song. Các mặt bên là hình chữ nhật. Các cạnh bên song song, bằng nhau và vuông góc với mặt đáy. Độ dài một cạnh bên là chiều cao của lăng trụ.
+- Lăng trụ đứng tam giác có 2 đáy tam giác, 3 mặt bên, 6 đỉnh và 9 cạnh.
+- Lăng trụ đứng tứ giác có 2 đáy tứ giác, 4 mặt bên, 8 đỉnh và 12 cạnh.
+Khi trải các mặt bên thành một dải, chiều dài dải bằng chu vi đáy $C$, chiều rộng bằng chiều cao $h$. Vì thế $S_{xq}=Ch$. Nếu diện tích một đáy là $S$ thì thể tích $V=Sh$.
+Ví dụ
+**Ví dụ 1.** Một lăng trụ đứng có đáy là tam giác vuông với các cạnh 3, 4 và 5 cm. Cạnh bên dài 12 cm. Tính diện tích xung quanh và thể tích.
+- Chu vi đáy là $3+4+5=12$ cm. Diện tích xung quanh bằng $12\cdot12=144$ cm².
+- Hai cạnh góc vuông là 3 và 4 cm, nên diện tích đáy là $3\cdot4:2=6$ cm².
+- Thể tích là $6\cdot12=72$ cm³.
+**Ví dụ 2.** Một lăng trụ đứng cao 9 cm có đáy hình thang với hai cạnh song song dài 6 và 10 cm. Khoảng cách giữa hai cạnh này là 4 cm.
+- Diện tích hình thang là $(6+10)\cdot4:2=32$ cm².
+- Thể tích lăng trụ bằng $32\cdot9=288$ cm³. Ở đây 4 cm dùng để tính diện tích đáy, còn 9 cm là chiều cao khối.
+
+### toan-7-2-item-031 |  Luyện tập
+Kiến thức cần nhớ
+Với lăng trụ đứng $ABC.DEF$, các đỉnh tương ứng là $A,D$ rồi $B,E$ và $C,F$. Hai đáy là $ABC$ và $DEF$. Ba cạnh bên $AD,BE,CF$ có cùng độ dài. Muốn gọi tên mặt bên chứa $AB$, hãy đi quanh đường bao theo thứ tự $A,B,E,D$.
+Trước khi tính, thử hình dung tháo rời mô hình. Mỗi cạnh đáy tạo ra một mặt bên hình chữ nhật, có chiều còn lại bằng chiều cao lăng trụ. Cộng diện tích đúng những mặt thực sự dùng vật liệu.
+Nếu cần tìm sức chứa, tính diện tích lòng đáy rồi nhân chiều cao bên trong. Nếu đã biết thể tích $V$ và diện tích đáy $S$, tìm chiều cao bằng $h=V:S$.
+Ví dụ
+**Ví dụ 1.** Một ống bìa hở hai đầu dài 20 cm, tiết diện vuông góc với chiều dài là tam giác có ba cạnh 5, 5 và 6 cm. Cần bao nhiêu bìa, bỏ qua mép dán?
+- Hai đầu hở nên chỉ cần ba hình chữ nhật có cùng chiều dài 20 cm.
+- Tổng chiều rộng là $5+5+6=16$ cm. Diện tích bìa bằng $16\cdot20=320$ cm².
+- Kiểm tra riêng từng mặt được $100+100+120=320$ cm².
+**Ví dụ 2.** Một khối trưng bày dạng lăng trụ đứng có đáy hình bình hành, cạnh đáy 12 cm và đường cao tương ứng của hình bình hành 5 cm. Thể tích là 900 cm³. Tìm chiều cao khối.
+- Diện tích một đáy là $12\cdot5=60$ cm².
+- Chiều cao khối là $900:60=15$ cm. Thử lại $60\cdot15=900$ cm³.
+
+### toan-7-2-item-033 |  Đại lượng tỉ lệ trong đời sống
+Kiến thức cần nhớ
+Cùng một chiều dài, số đo thay đổi theo đơn vị. Vì 1 inch bằng 2,54 cm nên số đo bằng xentimét luôn gấp 2,54 lần số đo bằng inch. Muốn đổi ngược lại, ta chia cho 2,54.
+Một số mốc dùng trong hoạt động này gồm 1 foot bằng 12 inch, 1 hải lí bằng 1 852 m và 1 pound xấp xỉ 0,4536 kg. Với số đo gồm cả foot và inch, hãy đổi toàn bộ về inch trước. Giữ đủ chữ số khi tính và làm tròn ở cuối.
+Nếu giá ban đầu là $P$, sau khi tăng $r\%$ giá mới bằng $P(1+\frac r{100})$. Khi giảm $r\%$, giá còn $P(1-\frac r{100})$.
+Trong mô hình lãi kép hằng năm, sau mỗi năm tiền lãi được cộng vào vốn để tính cho năm sau. Với lãi suất dương cố định $r\%$ mỗi năm, **quy tắc 72** ước tính thời gian để số vốn tăng gấp đôi là $\frac{72}r$ năm. Đây là cách tính gần đúng, phù hợp để ước lượng nhanh với mức lãi suất vừa phải.
+Ví dụ
+**Ví dụ 1.** Một dải ruy băng dài 2 foot 6 inch, được bán với giá 50 nghìn đồng rồi giảm 12%. Tính chiều dài theo xentimét và giá sau giảm.
+- Tổng số inch bằng $2\cdot12+6=30$. Chiều dài là $30\cdot2{,}54=76{,}2$ cm.
+- Giá còn $100\%-12\%=88\%$ giá ban đầu, tức $50\cdot0{,}88=44$ nghìn đồng.
+**Ví dụ 2.** Trong bài toán giả định, vốn ban đầu là 2 triệu đồng, lãi suất 6% mỗi năm, lãi nhập vốn cuối năm. Không có khoản nộp thêm hay rút ra.
+- Tiền lãi năm đầu là $2\,000\,000\cdot0{,}06=120\,000$ đồng. Cuối năm có 2 120 000 đồng.
+- Năm sau, lãi được tính trên 2 120 000 đồng. Theo quy tắc 72, thời gian tăng gấp đôi vốn ban đầu xấp xỉ $72:6=12$ năm.
+
+### toan-7-2-item-034 |  Vòng quay may mắn
+Kiến thức cần nhớ
+Vẽ một hình tròn trên bìa và dùng thước đo góc chia thành sáu hình quạt bằng nhau. Mỗi góc ở tâm bằng $360^\circ:6=60^\circ$. Đánh số từ 1 đến 6, tô ba ô xanh, hai ô vàng và một ô tím. Dùng kim quay có sẵn của bộ đồ dùng học tập hoặc vòng quay minh họa của lớp.
+Thống nhất trước cách ghi kết quả. Đọc màu tại đầu kim khi kim dừng hẳn. Nếu đầu kim nằm đúng trên vạch chia thì quay lại và chỉ ghi lượt có màu xác định. Mỗi lượt hợp lệ đóng góp một dấu đếm vào đúng một nhóm màu.
+Trong mô hình lí tưởng, sáu ô có cùng khả năng được chỉ tới. Với mỗi màu, lấy số ô mang màu đó chia cho 6 để tìm xác suất. Sau khi thực hành, lấy số lần quan sát được màu đó chia cho tổng số lượt hợp lệ để tính tỉ lệ thực nghiệm.
+Ví dụ
+**Ví dụ 1.** So sánh khả năng kim chỉ màu xanh với khả năng kim chỉ màu vàng hoặc tím.
+- Màu xanh chiếm 3 ô nên xác suất là $\frac36=\frac12$.
+- Màu vàng và màu tím chiếm tổng cộng $2+1=3$ ô. Xác suất kim chỉ một trong hai màu đó là $\frac36=\frac12$.
+- Hai biến cố đồng khả năng dù một bên gồm một màu, bên kia gồm hai màu.
+**Ví dụ 2.** Một nhóm ghi được 11 lượt xanh, 6 lượt vàng, 3 lượt tím. Đây là số liệu minh họa.
+- Tổng số lượt là $11+6+3=20$. Tỉ lệ quan sát màu xanh bằng $\frac{11}{20}=55\%$.
+- Mô hình cho xác suất màu xanh là $50\%$. Chênh lệch 5 điểm phần trăm có thể xuất hiện trong một đợt thử ngắn. Chưa thể dựa vào đó để kết luận vòng quay bị lệch.
+
+### toan-7-2-item-035 |  Hộp quà và chân đế lịch để bàn của em
+Kiến thức cần nhớ
+Chuẩn bị bìa, bút chì, thước, kéo thủ công và keo dán. Trước khi cắt, quy ước nét liền cho đường bao cần cắt và nét đứt cho đường cần gấp. Gấp thử trên giấy nháp để kiểm tra các mặt có chồng lên nhau không.
+**Hộp quà.** Vẽ bốn hình vuông bằng nhau nối thành một dải. Thêm một hình vuông bên phải ô thứ hai và một hình vuông bên trái ô thứ ba như hình minh họa. Bốn ô trong dải tạo thành bốn mặt bên. Chọn một trong hai ô còn lại làm đáy, ô kia làm nắp. Thêm tai dán vào một phía của từng cặp mép cần nối. Giữ nắp mở được bằng cách dùng tai gài.
+**Chân đế lịch.** Vẽ ba hình chữ nhật có cùng chiều dài đặt liền nhau theo cạnh dài. Thêm mép dán dọc theo cạnh dài ngoài cùng. Gấp hai nếp song song, đưa hai mép ngoài lại gần nhau để nhìn từ đầu bên thấy một tam giác. Dán cố định, đặt một mặt lên bàn rồi gắn tờ lịch vào mặt nghiêng.
+Ví dụ
+**Ví dụ 1.** Làm hộp quà lập phương cạnh 6 cm. Tính diện tích sáu mặt và kích thước khung chữ nhật bao quanh mẫu đã mô tả, chưa tính tai dán.
+- Mỗi mặt có diện tích $6^2=36$ cm². Sáu mặt cần $6\cdot36=216$ cm².
+- Dải giữa dài $4\cdot6=24$ cm. Tính cả hai ô nhô sang hai phía, khung rộng $3\cdot6=18$ cm. Cần chừa thêm chỗ cho tai dán khi chọn bìa.
+**Ví dụ 2.** Chân đế dài 18 cm, ba mặt chữ nhật đều rộng 8 cm. Mép dán rộng 1 cm chạy suốt chiều dài.
+- Bề rộng cả tấm là $3\cdot8+1=25$ cm.
+- Diện tích bìa cần dùng là $18\cdot25=450$ cm². Trong đó $18\cdot1=18$ cm² là phần dán chồng.

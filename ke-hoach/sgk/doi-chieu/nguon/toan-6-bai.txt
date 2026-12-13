@@ -1,0 +1,582 @@
+### toan-6-1-lesson-1 | Bài 1 Tập hợp
+Kiến thức cần nhớ
+Hãy hình dung em gom những đồ vật cùng loại vào một chiếc hộp. Nhóm đồ vật đó là một ví dụ về tập hợp, còn từng đồ vật là một phần tử. Trong toán học, các phần tử có thể là số, chữ cái, hình hoặc đối tượng khác. Một tập hợp được xác định rõ khi ta biết một đối tượng có thuộc nó hay không.
+Ta thường đặt tên tập hợp bằng chữ cái in hoa, chẳng hạn $A$, $B$. Khi liệt kê, viết các phần tử bên trong cặp dấu ngoặc nhọn. Với các phần tử là số, dùng dấu chấm phẩy để phân cách. Mỗi phần tử chỉ viết một lần; đổi thứ tự liệt kê không làm thay đổi tập hợp.
+Kí hiệu $x\in A$ nghĩa là $x$ thuộc tập hợp $A$; $x\notin A$ nghĩa là $x$ không thuộc $A$.
+Có hai cách mô tả thường dùng:
+- Liệt kê: $A=\{0;2;4;6\}$.
+- Nêu đặc điểm: $A=\{x\in\mathbb N\mid x\text{ chẵn}, x<8\}$.
+Ở đây $\mathbb N=\{0;1;2;3;\ldots\}$ chỉ tập hợp số tự nhiên, và $\mathbb N^*=\{1;2;3;\ldots\}$ chỉ các số tự nhiên khác 0.
+Ví dụ
+**Ví dụ 1.** Viết tập hợp $B$ gồm chữ cái khác nhau trong từ MAMA.
+Bước 1: Đọc lần lượt M, A, M, A. Bước 2: Bỏ các chữ lặp lại. Bước 3: Viết $B=\{M;A\}$. Vậy $A\in B$ và $N\notin B$ (ở đây A, N là chữ cái).
+**Ví dụ 2.** Liệt kê $C=\{x\in\mathbb N\mid 3<x\le 7\}$.
+Bước 1: Xét số tự nhiên lớn hơn 3. Bước 2: Giữ các số không vượt quá 7. Bước 3: $C=\{4;5;6;7\}$. Số 3 bị loại nhưng số 7 được giữ.
+
+### toan-6-1-lesson-2 | Bài 2 Cách ghi số tự nhiên
+Kiến thức cần nhớ
+Mười chữ số 0, 1, 2, 3, 4, 5, 6, 7, 8, 9 đủ để ghi mọi số tự nhiên trong hệ thập phân. Cùng một chữ số nhưng đặt ở những vị trí khác nhau sẽ có giá trị khác nhau. Ví dụ, trong số 505, chữ số 5 ở hàng trăm mang giá trị 500, còn chữ số 5 ở hàng đơn vị mang giá trị 5.
+Tính từ phải sang trái, các hàng lần lượt là đơn vị, chục, trăm, nghìn, chục nghìn, trăm nghìn, triệu... Mỗi hàng bằng mười lần hàng liền bên phải. Khi ghi số khác 0, chữ số đầu tiên không được là 0. Với số lớn, tách từ phải sang trái thành các nhóm ba chữ số để dễ đọc.
+Nếu $\overline{abc}$ là số có ba chữ số, trong đó $a\ne0$, ta có $\overline{abc}=100a+10b+c$. Dấu gạch trên abc chỉ việc ghép các chữ số, không phải phép nhân.
+Số La Mã dùng các kí hiệu I (1), V (5), X (10) trong phạm vi 30. Khi I đứng trước V hoặc X, ta đọc theo phép trừ: IV là 4, IX là 9. Với VI hay XI, I đứng sau nên được cộng thêm 1. X có thể lặp đến ba lần: XX là 20, XXX là 30. Ghép phần chục với phần đơn vị, chẳng hạn 24 viết XXIV.
+Ví dụ
+**Ví dụ 1.** Phân tích số 73 408 theo giá trị các hàng.
+Bước 1: Xác định từ trái sang phải: 7 chục nghìn, 3 nghìn, 4 trăm, 0 chục và 8 đơn vị. Bước 2: Viết $73408=70000+3000+400+8$. Bước 3: Cộng kiểm tra được 73 408.
+**Ví dụ 2.** Đổi 29 sang số La Mã.
+Bước 1: Tách 29 thành 20 và 9. Bước 2: 20 là XX, 9 là IX. Bước 3: Ghép thành XXIX, vì $10+10+(10-1)=29$.
+
+### toan-6-1-lesson-3 | Bài 3 Thứ tự trong tập hợp các số tự nhiên
+Kiến thức cần nhớ
+Hãy vẽ một tia nằm ngang hướng sang phải, chọn điểm gốc O ứng với số 0. Chia tia thành những đoạn bằng nhau rồi đánh dấu 1, 2, 3,... theo chiều mũi tên. Đây là tia số biểu diễn các số tự nhiên. Một số ở bên phải số khác thì lớn hơn số đó; càng tiến về bên phải, số càng tăng.
+Hai số tự nhiên bất kỳ có đúng một trong ba quan hệ: $a<b$, $a=b$ hoặc $a>b$. Khi $a<b$ hoặc $a=b$, ta viết $a\le b$. Tương tự, $a\ge b$ có nghĩa là a lớn hơn hoặc bằng b. Tính chất bắc cầu giúp nối các so sánh: nếu $a<b$ và $b<c$ thì $a<c$.
+Mỗi số tự nhiên a có số liền sau là $a+1$. Với a khác 0, số liền trước là $a-1$. Số 0 là số tự nhiên nhỏ nhất, không có số tự nhiên liền trước. Không có số tự nhiên lớn nhất vì luôn tìm được số liền sau. Hai số tự nhiên liên tiếp hơn kém nhau một đơn vị.
+Khi so sánh hai số có nhiều chữ số, trước hết xét số chữ số. Nếu số chữ số bằng nhau, so sánh từng cặp chữ số từ trái sang phải và dừng ở vị trí khác nhau đầu tiên.
+Ví dụ
+**Ví dụ 1.** Sắp xếp 305, 350, 299 theo thứ tự tăng dần.
+Bước 1: Cả ba đều có ba chữ số. Bước 2: 299 có hàng trăm là 2 nên nhỏ nhất. Bước 3: 305 và 350 cùng hàng trăm là 3, nhưng hàng chục 0 nhỏ hơn 5. Vậy $299<305<350$.
+**Ví dụ 2.** Tìm các số tự nhiên n thỏa mãn $12\le n<16$.
+Bước 1: Bắt đầu tại 12 vì dấu $\le$ cho phép bằng 12. Bước 2: Đi thêm từng đơn vị cho tới trước 16. Kết quả là 12, 13, 14, 15.
+
+### toan-6-1-lesson-4 | Bài 4 Phép cộng và phép trừ số tự nhiên
+Kiến thức cần nhớ
+Phép cộng dùng để gộp các nhóm hay tìm số lượng sau khi tăng thêm. Trong $a+b=c$, a và b là số hạng, c là tổng. Kết quả của phép cộng hai số tự nhiên luôn là số tự nhiên.
+Phép cộng có tính giao hoán: $a+b=b+a$. Tính kết hợp là $(a+b)+c=a+(b+c)$. Nhờ đó, ta có thể đổi chỗ rồi nhóm những số hạng tạo thành số tròn chục, tròn trăm để dễ tính. Cộng với 0 không đổi giá trị: $a+0=a$.
+Phép trừ tìm phần còn lại hoặc mức chênh lệch. Trong $a-b=c$, a là số bị trừ, b là số trừ, c là hiệu. Trong phạm vi số tự nhiên, phép trừ thực hiện được khi $a\ge b$. Kiểm tra hiệu bằng phép cộng ngược: nếu $a-b=c$ thì $b+c=a$. Phép trừ không có tính giao hoán hoặc kết hợp như phép cộng.
+Nếu tìm một số hạng chưa biết, lấy tổng trừ số hạng đã biết. Nếu tìm số bị trừ, lấy hiệu cộng số trừ. Nếu tìm số trừ, lấy số bị trừ trừ hiệu. Hãy đặt tính thẳng hàng đơn vị, chục, trăm khi cần tính bằng cột dọc.
+Ví dụ
+**Ví dụ 1.** Tính nhanh $47+89+53+11$.
+Bước 1: Đổi chỗ và nhóm các số hạng: $(47+53)+(89+11)$. Bước 2: Hai nhóm đều bằng 100. Bước 3: Tổng bằng $100+100=200$.
+**Ví dụ 2.** Một thư viện có 2 340 cuốn sách, nhận thêm 185 cuốn rồi chuyển 260 cuốn sang lớp học. Hỏi thư viện còn bao nhiêu cuốn?
+Bước 1: Sách sau khi nhận thêm: $2340+185=2525$ cuốn. Bước 2: Sách còn lại: $2525-260=2265$ cuốn. Kiểm tra: $2265+260=2525$.
+
+### toan-6-1-lesson-5 | Bài 5 Phép nhân và phép chia số tự nhiên
+Kiến thức cần nhớ
+Phép nhân có thể biểu thị tổng của nhiều số hạng giống nhau. Trong $a\cdot b=c$, a, b là thừa số, c là tích. Phép nhân số tự nhiên có tính giao hoán $ab=ba$, kết hợp $(ab)c=a(bc)$ và phân phối đối với phép cộng: $a(b+c)=ab+ac$. Nhân với 1 giữ nguyên số; nhân với 0 cho kết quả 0. Khi một thừa số là chữ, có thể viết $4x$ thay cho $4\cdot x$.
+Trong phép chia số tự nhiên, số chia phải khác 0. Khi chia a cho b, ta tìm thương q và số dư r sao cho $a=bq+r$, với $0\le r<b$. Nếu r bằng 0 thì là phép chia hết; nếu r khác 0 thì là phép chia có dư. Từ đây, kiểm tra kết quả bằng cách lấy số chia nhân với thương rồi cộng số dư.
+Khi giải bài toán thực tế, nếu chia số đồ vật thành các nhóm có cùng số lượng, thương thường cho biết số nhóm đủ. Số dư cho biết đồ vật còn lại. Nếu muốn chứa hết tất cả đồ vật trong các hộp, phải thêm một hộp khi có dư. Cần đọc kĩ câu hỏi để chọn kết quả thích hợp.
+Ví dụ
+**Ví dụ 1.** Tính nhẩm $32\cdot25$.
+Bước 1: Tách $32=8\cdot4$. Bước 2: Dùng kết hợp: $8\cdot(4\cdot25)$. Bước 3: $8\cdot100=800$.
+**Ví dụ 2.** Có 97 học sinh, mỗi xe nhỏ chở được 12 học sinh. Cần ít nhất bao nhiêu xe?
+Bước 1: Chia 97 cho 12, được thương 8, dư 1 vì $97=12\cdot8+1$. Bước 2: Tám xe chở 96 học sinh, còn 1 bạn. Bước 3: Cần 9 xe để tất cả đều có chỗ.
+
+### toan-6-1-lesson-6 | Bài 6 Luỹ thừa với số mũ tự nhiên
+Kiến thức cần nhớ
+Khi một số được nhân với chính nó nhiều lần, viết gọn bằng lũy thừa. Chẳng hạn $5\cdot5\cdot5\cdot5=5^4$. Số 5 là cơ số, số 4 là số mũ. Với n là số tự nhiên khác 0, $a^n$ là tích của n thừa số, mỗi thừa số đều bằng a. Ta có $a^1=a$ và quy ước $a^0=1$ nếu $a\ne0$. Số $a^2$ gọi là bình phương của a, $a^3$ gọi là lập phương của a.
+Khi nhân hai lũy thừa cùng cơ số, giữ nguyên cơ số và cộng các số mũ: $a^m\cdot a^n=a^{m+n}$. Điều này tương ứng với việc nối hai nhóm thừa số giống nhau.
+Khi chia hai lũy thừa cùng cơ số khác 0, nếu $m\ge n$, giữ nguyên cơ số và trừ các số mũ: $a^m:a^n=a^{m-n}$. Chẳng hạn chia $3^5$ cho $3^2$ là bỏ hai thừa số 3 ở tích gồm năm thừa số 3.
+Các quy tắc cộng và trừ số mũ chỉ áp dụng khi có phép nhân hoặc phép chia và các cơ số giống nhau. Khi gặp phép cộng hai lũy thừa, hãy tính giá trị từng lũy thừa rồi cộng.
+Ví dụ
+**Ví dụ 1.** Tính $2^3\cdot2^4$.
+Bước 1: Cơ số đều là 2 nên cộng số mũ: $2^{3+4}=2^7$. Bước 2: Tính $2^7=128$. Kiểm tra riêng $8\cdot16=128$.
+**Ví dụ 2.** Một hộp ban đầu có 3 viên bi. Qua mỗi lượt, số bi gấp 3 lần. Sau 3 lượt có bao nhiêu viên?
+Bước 1: Sau lượt 1 có $3\cdot3=9$ viên. Bước 2: Sau lượt 2 có 27 viên. Bước 3: Sau lượt 3 có $3^4=81$ viên.
+
+### toan-6-1-lesson-7 | Bài 7 Thứ tự thực hiện các phép tính
+Kiến thức cần nhớ
+Biểu thức là sự kết hợp của các số, chữ biểu thị số và phép tính, có thể chứa dấu ngoặc. Khi tính giá trị một biểu thức, cần theo đúng quy ước để mọi người thu được cùng một kết quả.
+Khi không có dấu ngoặc, thực hiện lũy thừa trước, tiếp theo là nhân và chia, cuối cùng là cộng và trừ. Nếu có nhiều phép nhân và chia ở cùng một mức ưu tiên, tính từ trái sang phải. Với các phép cộng và trừ ở cùng mức ưu tiên, cũng tính từ trái sang phải. Chẳng hạn $36:3\cdot2=(36:3)\cdot2=24$, không phải $36:(3\cdot2)$.
+Khi có ngoặc, làm phần nằm trong ngoặc trước rồi mới ra ngoài. Với dấu ngoặc lồng nhau thường dùng trong sách, tính trong ngoặc tròn, sau đó ngoặc vuông rồi ngoặc nhọn. Ngay trong mỗi ngoặc, vẫn phải tuân theo thứ tự ưu tiên của phép tính.
+Một cách trình bày dễ kiểm tra là mỗi dòng chỉ thay đổi phần vừa tính, giữ các dấu còn lại. Khi làm bài có chữ, nếu đề cho giá trị của chữ, hãy thay giá trị trước khi tính.
+Ví dụ
+**Ví dụ 1.** Tính $20+3^2\cdot4-6$.
+Bước 1: Tính $3^2=9$, biểu thức thành $20+9\cdot4-6$. Bước 2: Nhân được $20+36-6$. Bước 3: Cộng và trừ từ trái sang phải: $56-6=50$.
+**Ví dụ 2.** Tính $72:[4+(10-8)\cdot2]$.
+Bước 1: Trong ngoặc tròn, $10-8=2$. Bước 2: Trong ngoặc vuông, $4+2\cdot2=4+4=8$. Bước 3: $72:8=9$.
+
+### toan-6-1-lesson-8 | Bài 8 Quan hệ chia hết và tính chất
+Kiến thức cần nhớ
+Với hai số tự nhiên a và b, $b\ne0$, nếu có số tự nhiên q sao cho $a=bq$ thì a chia hết cho b. Khi ấy b là ước của a, còn a là bội của b. Ví dụ $28=7\cdot4$ nên 28 là bội của 7 và 7 là ước của 28. Nếu chia có dư khác 0, a không chia hết cho b.
+Tập hợp các ước dương của a (với a khác 0) kí hiệu là Ư(a). Muốn tìm ước, thử chia a cho các số tự nhiên từ 1 đến a; có thể tìm nhanh hơn bằng các cặp thừa số. Số 1 và chính a luôn là ước của a. Bội của b khác 0 có dạng $b\cdot k$, với k là số tự nhiên, gồm cả 0. Vì vậy b có vô số bội.
+Nếu mọi số hạng của một tổng chia hết cho m khác 0 thì tổng chia hết cho m. Nếu chỉ có một số hạng không chia hết cho m và các số hạng còn lại đều chia hết thì tổng không chia hết cho m. Tính chất tương tự áp dụng cho hiệu khi số bị trừ không nhỏ hơn số trừ. Nếu nhiều số hạng không chia hết, không thể vội kết luận.
+Ví dụ
+**Ví dụ 1.** Tìm Ư(24).
+Bước 1: Tìm các cặp thừa số: $1\cdot24$, $2\cdot12$, $3\cdot8$, $4\cdot6$. Bước 2: Liệt kê theo thứ tự: Ư(24) = {1; 2; 3; 4; 6; 8; 12; 24}.
+**Ví dụ 2.** Tổng $42+63+10$ có chia hết cho 7 không?
+Bước 1: 42 và 63 đều chia hết cho 7. Bước 2: 10 không chia hết cho 7. Bước 3: Tổng không chia hết cho 7. Kiểm tra: $115=7\cdot16+3$.
+
+### toan-6-1-lesson-9 | Bài 9 Dấu hiệu chia hết
+Kiến thức cần nhớ
+Một số tự nhiên chia hết cho 2 khi và chỉ khi chữ số tận cùng thuộc nhóm 0, 2, 4, 6, 8. Những số này gọi là số chẵn. Các số tận cùng bằng 1, 3, 5, 7, 9 là số lẻ.
+Một số chia hết cho 5 khi và chỉ khi chữ số cuối là 0 hoặc 5. Vì vậy, muốn số chia hết đồng thời cho cả 2 và 5, chữ số cuối bắt buộc là 0. Chẳng hạn 140 chia hết cho cả hai số, nhưng 145 chỉ chia hết cho 5 trong hai số đó.
+Để xét chia hết cho 3 và 9, thay vì nhìn chữ số cuối, ta cộng tất cả các chữ số của số đã cho. Nếu tổng đó chia hết cho 3 thì số ban đầu chia hết cho 3, và ngược lại. Nếu tổng chia hết cho 9 thì số ban đầu chia hết cho 9, và ngược lại.
+Mọi số chia hết cho 9 đều chia hết cho 3 vì $9=3\cdot3$. Tuy nhiên, chiều ngược lại không luôn đúng: 12 chia hết cho 3 nhưng không chia hết cho 9. Khi một bài có nhiều điều kiện, xét từng điều kiện rồi lấy những trường hợp đồng thời thỏa mãn.
+Ví dụ
+**Ví dụ 1.** Trong các số 432, 715, 990, số nào chia hết cho cả 2 và 9?
+Bước 1: Dựa vào chữ số cuối, giữ 432 và 990. Bước 2: Tổng chữ số của 432 bằng 9; của 990 bằng 18. Bước 3: Cả 432 và 990 đều thỏa mãn.
+**Ví dụ 2.** Tìm chữ số x để số $\overline{52x}$ chia hết cho 5 và 3.
+Bước 1: x bằng 0 hoặc 5. Bước 2: Tổng chữ số là $7+x$. Nếu x bằng 0 thì tổng 7 không chia hết cho 3. Nếu x bằng 5 thì tổng 12 chia hết cho 3. Vậy x bằng 5.
+
+### toan-6-1-lesson-10 | Bài 10 Số nguyên tố
+Kiến thức cần nhớ
+Số nguyên tố là số tự nhiên lớn hơn 1 có đúng hai ước dương: 1 và chính nó. Các số 2, 3, 5, 7, 11 là những ví dụ. Một số tự nhiên lớn hơn 1 có nhiều hơn hai ước dương được gọi là hợp số. Chẳng hạn 8 có các ước 1, 2, 4, 8 nên là hợp số.
+Số 0 và số 1 không thuộc hai nhóm trên. Số 2 là số nguyên tố chẵn duy nhất, vì mọi số chẵn lớn hơn 2 đều có ước 2 khác 1 và chính nó.
+Để kiểm tra số nhỏ, tìm xem số đó có ước nào khác 1 và chính nó không. Có thể dùng dấu hiệu chia hết cho 2, 3, 5 rồi thử các ước thích hợp khác. Chỉ cần tìm được một ước như vậy là kết luận hợp số.
+Mọi số tự nhiên lớn hơn 1 đều viết được thành tích các thừa số nguyên tố (hoặc chính nó nếu là số nguyên tố). Có thể phân tích bằng sơ đồ cây: tách một hợp số thành hai thừa số rồi tiếp tục tách các thừa số còn là hợp số. Hoặc chia liên tiếp cho các số nguyên tố tới khi thương bằng 1. Sau đó nhóm thừa số giống nhau bằng lũy thừa. Các cách phân tích đúng cho cùng các thừa số nguyên tố, không kể thứ tự.
+Ví dụ
+**Ví dụ 1.** Xét số 29.
+Bước 1: 29 không chia hết cho 2, 3, 5. Bước 2: Nếu 29 là tích hai số lớn hơn 1 thì ít nhất một số không vượt quá 5, vì $6\cdot6=36>29$. Thử thêm 4 cũng không chia hết. Bước 3: 29 là số nguyên tố.
+**Ví dụ 2.** Phân tích 84.
+Bước 1: $84=2\cdot42$. Bước 2: $42=2\cdot21$ và $21=3\cdot7$. Bước 3: $84=2^2\cdot3\cdot7$. Kiểm tra: $4\cdot3\cdot7=84$.
+
+### toan-6-1-lesson-11 | Bài 11 Ước chung. Ước chung lớn nhất
+Kiến thức cần nhớ
+Một số là ước chung của hai hoặc nhiều số nếu nó là ước của từng số đã cho. Viết ƯC(a,b) để chỉ tập hợp ước chung của a và b, còn ƯCLN(a,b) là số lớn nhất trong tập hợp đó. Với các số tự nhiên khác 0, mọi ước chung đều là ước của ƯCLN.
+Để tìm ƯCLN bằng phân tích thừa số nguyên tố, thực hiện ba bước: phân tích từng số; chọn các thừa số nguyên tố xuất hiện ở tất cả các số; lấy mỗi thừa số chung với số mũ nhỏ nhất rồi nhân lại. Nếu không có thừa số nguyên tố chung, ƯCLN bằng 1, và các số được gọi là nguyên tố cùng nhau. Với hai số, nếu số lớn chia hết cho số nhỏ thì ƯCLN là số nhỏ.
+Phân số có tử và mẫu là số tự nhiên (mẫu khác 0) có thể rút gọn bằng cách chia cả tử và mẫu cho cùng một ước chung khác 0. Chia cả hai cho ƯCLN của chúng sẽ thu được phân số tối giản. Hai số nguyên tố cùng nhau không nhất thiết tự chúng là số nguyên tố.
+Ví dụ
+**Ví dụ 1.** Tìm ƯCLN(48, 72).
+Bước 1: $48=2^4\cdot3$, $72=2^3\cdot3^2$. Bước 2: Chọn 2 và 3, số mũ nhỏ lần lượt là 3 và 1. Bước 3: ƯCLN bằng $2^3\cdot3=24$. Các ước chung là 1, 2, 3, 4, 6, 8, 12, 24.
+**Ví dụ 2.** Rút gọn phân số $\frac{45}{75}$.
+Bước 1: $45=3^2\cdot5$, $75=3\cdot5^2$. Bước 2: ƯCLN bằng $3\cdot5=15$. Bước 3: Chia tử và mẫu cho 15, được $\frac35$, không rút gọn thêm.
+
+### toan-6-1-lesson-12 | Bài 12 Bội chung. Bội chung nhỏ nhất
+Kiến thức cần nhớ
+Bội chung của các số tự nhiên khác 0 là một số chia hết cho tất cả các số đã cho. Bội chung nhỏ nhất, viết tắt BCNN, là số dương nhỏ nhất trong tập hợp bội chung. Số 0 tuy là bội chung nhưng không được chọn làm BCNN. Tập hợp bội chung của các số đã cho gồm tất cả các bội của BCNN.
+Để tìm BCNN, phân tích từng số thành thừa số nguyên tố, chọn tất cả các thừa số nguyên tố xuất hiện trong ít nhất một số. Với mỗi thừa số, lấy số mũ lớn nhất rồi nhân lại. Nếu hai số nguyên tố cùng nhau thì BCNN bằng tích của chúng. Nếu số lớn chia hết cho số nhỏ thì chính số lớn là BCNN.
+Khi cộng hoặc trừ phân số khác mẫu, có thể chọn BCNN của hai mẫu làm mẫu chung. Chia mẫu chung cho mẫu của mỗi phân số để tìm thừa số phụ. Nhân cả tử và mẫu với thừa số đó, sau đó cộng hoặc trừ các tử số và giữ nguyên mẫu chung. Nếu cần, rút gọn kết quả.
+Ví dụ
+**Ví dụ 1.** Hai câu lạc bộ gặp nhau mỗi 6 ngày và 8 ngày, hôm nay cả hai cùng sinh hoạt. Sau ít nhất bao nhiêu ngày họ cùng sinh hoạt lại?
+Bước 1: $6=2\cdot3$, $8=2^3$. Bước 2: BCNN bằng $2^3\cdot3=24$. Bước 3: Sau 24 ngày, cả hai cùng sinh hoạt (4 chu kỳ 6 ngày và 3 chu kỳ 8 ngày).
+**Ví dụ 2.** Tính $\frac38+\frac16$.
+Bước 1: BCNN(8,6)=24. Bước 2: $\frac38=\frac9{24}$; $\frac16=\frac4{24}$. Bước 3: Kết quả $\frac{13}{24}$, đã tối giản.
+
+### toan-6-1-lesson-13 | Bài 13 Tập hợp các số nguyên
+Kiến thức cần nhớ
+Trong cuộc sống, số tự nhiên chưa đủ để mô tả mọi đại lượng. Nếu chọn mực nước biển làm mức 0, một vị trí thấp hơn mực nước biển 8 m có thể ghi là $-8$ m, còn vị trí cao hơn 8 m là $+8$ m. Ta cũng dùng số âm để ghi nhiệt độ dưới 0 độ C hoặc sự giảm so với một mốc.
+Các số nguyên dương là $1;2;3;\ldots$, các số nguyên âm là $-1;-2;-3;\ldots$. Tập hợp số nguyên gồm số nguyên âm, số 0 và số nguyên dương, kí hiệu $\mathbb Z=\{\ldots;-2;-1;0;1;2;\ldots\}$. Số 0 không âm cũng không dương. Mỗi số tự nhiên đều là số nguyên.
+Trên trục số nằm ngang, chọn gốc 0 và đánh dấu các vị trí cách đều. Chiều sang phải là chiều dương, chiều sang trái là chiều âm. Số nằm bên trái có giá trị nhỏ hơn số nằm bên phải. Mọi số âm nhỏ hơn 0, mọi số dương lớn hơn 0. Trong hai số âm, số có phần số tự nhiên lớn hơn lại là số nhỏ hơn: $-12<-5$. Không có số nguyên lớn nhất hoặc nhỏ nhất.
+Ví dụ
+**Ví dụ 1.** Một tầng hầm ở dưới tầng trệt 2 tầng; một phòng học ở trên tầng trệt 3 tầng. Biểu diễn vị trí hai phòng bằng số nguyên.
+Bước 1: Chọn tầng trệt là mốc 0. Bước 2: Tầng hầm ghi $-2$, phòng học ghi $+3$. Bước 3: $-2<3$, nên tầng hầm thấp hơn.
+**Ví dụ 2.** Sắp xếp 4, -3, 0, -9, 2.
+Bước 1: Số âm đứng trước 0, số dương đứng sau 0. Bước 2: $-9<-3$, $2<4$. Bước 3: $-9<-3<0<2<4$.
+
+### toan-6-1-lesson-14 | Bài 14 Phép cộng và phép trừ số nguyên
+Kiến thức cần nhớ
+Khi cộng hai số nguyên dương, cộng như số tự nhiên. Với hai số âm, cộng phần số tự nhiên của chúng và đặt dấu âm trước kết quả. Ví dụ $(-6)+(-4)=-10$.
+Với hai số khác dấu, so sánh hai phần số tự nhiên (không kể dấu), lấy số lớn trừ số nhỏ. Kết quả mang dấu của số có phần số tự nhiên lớn hơn. Nếu hai phần bằng nhau thì tổng bằng 0. Cộng số 0 với bất kỳ số nguyên nào không làm thay đổi số đó.
+Hai số gọi là đối nhau khi tổng của chúng bằng 0, chẳng hạn 7 và -7. Số đối của a kí hiệu $-a$; số đối của 0 là 0. Phép trừ số nguyên được chuyển thành phép cộng với số đối: $a-b=a+(-b)$. Khi b là một số âm, trừ b tức là cộng số dương đối của nó.
+Phép cộng số nguyên có tính giao hoán và kết hợp như phép cộng số tự nhiên. Ta có thể đổi chỗ, nhóm các cặp số đối hoặc nhóm các số cho kết quả tròn chục, tròn trăm. Trên trục số, cộng một số dương tương ứng với đi sang phải; cộng số âm tương ứng với đi sang trái.
+Ví dụ
+**Ví dụ 1.** Tính $(-18)+25$.
+Bước 1: Hai số khác dấu. Bước 2: $25-18=7$. Bước 3: 25 có phần số tự nhiên lớn hơn và mang dấu dương, kết quả là 7.
+**Ví dụ 2.** Nhiệt độ trong một phòng lạnh là $-4^\circ\text{C}$, tăng thêm 9 độ rồi giảm 7 độ.
+Bước 1: Sau khi tăng: $-4+9=5$. Bước 2: Sau khi giảm: $5-7=-2$. Vậy nhiệt độ cuối là $-2^\circ\text{C}$.
+
+### toan-6-1-lesson-15 | Bài 15 Quy tắc dấu ngoặc
+Kiến thức cần nhớ
+Dấu ngoặc cho biết một nhóm số hạng cần xử lí cùng nhau. Nếu trước ngoặc là dấu cộng, bỏ ngoặc mà không đổi dấu các số hạng bên trong: $a+(b-c)=a+b-c$. Nếu trước ngoặc là dấu trừ, khi bỏ ngoặc phải đổi dấu tất cả số hạng bên trong: $a-(b-c)=a-b+c$. Có thể hiểu trừ một tổng là cộng với số đối của tổng đó.
+Với số nguyên viết trong ngoặc đơn giản, $a+(-b)=a-b$ và $a-(-b)=a+b$. Hai dấu trừ liên tiếp trong trường hợp này trở thành dấu cộng. Một số đứng ngay đầu ngoặc mà không có dấu viết rõ được hiểu mang dấu cộng.
+Khi có nhiều lớp ngoặc, hãy bỏ từng lớp cẩn thận. Có thể tính phần trong ngoặc trước nếu cách đó đơn giản hơn. Sau khi bỏ hết ngoặc, xem các phép trừ là phép cộng với số đối để đổi chỗ và nhóm các số hạng. Chẳng hạn, có thể ghép một số và số đối của nó để được 0, hoặc ghép các số có tổng tròn chục.
+Quy tắc này dành cho ngoặc có dấu cộng hoặc trừ trước nó, không phải cho mọi trường hợp có phép nhân.
+Ví dụ
+**Ví dụ 1.** Tính $16-(9-12+4)$.
+Bước 1: Ngoặc có dấu trừ phía trước nên đổi dấu cả ba số hạng. Bước 2: $16-9+12-4$. Bước 3: $7+12-4=15$. Kiểm tra trong ngoặc là 1, nên $16-1=15$.
+**Ví dụ 2.** Tính nhanh $125+(17-125)-(17-40)$.
+Bước 1: Ngoặc đầu giữ dấu, ngoặc sau đổi dấu: $125+17-125-17+40$. Bước 2: Nhóm $(125-125)+(17-17)+40$. Bước 3: Kết quả bằng 40.
+
+### toan-6-1-lesson-16 | Bài 16 Phép nhân số nguyên
+Kiến thức cần nhớ
+Muốn nhân hai số nguyên khác dấu, nhân hai phần số tự nhiên rồi đặt dấu âm trước tích. Ví dụ $(-4)\cdot7=-28$. Hai số nguyên âm nhân nhau cho tích dương, chẳng hạn $(-4)\cdot(-7)=28$. Hai số nguyên dương nhân nhau như đã học. Bất kỳ số nguyên nào nhân với 0 đều bằng 0.
+Khi tích có nhiều thừa số và không có thừa số 0, có thể xác định dấu trước khi tính độ lớn. Nếu có số lượng thừa số âm chẵn, tích dương; nếu số lượng thừa số âm lẻ, tích âm. Nếu xuất hiện thừa số 0 thì tích luôn bằng 0.
+Phép nhân số nguyên giữ các tính chất quen thuộc: giao hoán $ab=ba$, kết hợp $(ab)c=a(bc)$, phân phối $a(b+c)=ab+ac$. Tính chất phân phối cũng dùng với phép trừ: $a(b-c)=ab-ac$. Nhân với 1 giữ nguyên số; nhân với -1 cho số đối của số đó. Ta có thể nhóm thừa số để tạo tích dễ tính hoặc đặt thừa số chung ra ngoài ngoặc.
+Một số âm có thể biểu thị thay đổi theo chiều giảm; tích của số âm với số nguyên dương biểu thị nhiều lần giảm giống nhau.
+Ví dụ
+**Ví dụ 1.** Tính $(-8)\cdot(-25)\cdot3$.
+Bước 1: Có hai thừa số âm, tích mang dấu dương. Bước 2: $8\cdot25=200$. Bước 3: $200\cdot3=600$.
+**Ví dụ 2.** Tính nhanh $(-12)\cdot37+(-12)\cdot63$.
+Bước 1: Hai tích có thừa số chung -12. Bước 2: Đặt ra ngoài: $(-12)(37+63)$. Bước 3: $(-12)\cdot100=-1200$.
+
+### toan-6-1-lesson-17 | Bài 17 Phép chia hết. Ước và bội của một số nguyên
+Kiến thức cần nhớ
+Với hai số nguyên a và b, $b\ne0$, nếu tìm được số nguyên q sao cho $a=bq$ thì a chia hết cho b. Ta viết $a:b=q$. Khi hai số khác 0 cùng dấu thì thương dương; khác dấu thì thương âm. Để tính thương, chia phần số tự nhiên rồi đặt dấu thích hợp. Số 0 chia hết cho mọi số nguyên khác 0 và thương bằng 0.
+Nếu a chia hết cho b thì b là một ước của a và a là một bội của b. Khác với khi tìm ước trong số tự nhiên, trong tập hợp số nguyên cần xét cả các ước âm. Nếu b là ước của a thì -b cũng là ước của a. Vì thế, để tìm ước của một số nguyên khác 0, tìm các ước dương của phần số tự nhiên rồi bổ sung số đối của từng ước.
+Bội của một số nguyên b khác 0 có dạng $bk$, với k là số nguyên bất kỳ. Bội có thể âm, dương hoặc bằng 0. Một số nguyên khác 0 có hữu hạn ước nhưng vô số bội. Không được viết phép chia cho 0, do đó 0 không được xét là ước.
+Ví dụ
+**Ví dụ 1.** Tính $(-96):12$.
+Bước 1: $96:12=8$. Bước 2: Hai số khác dấu nên thương âm: $-8$. Bước 3: Kiểm tra $12\cdot(-8)=-96$.
+**Ví dụ 2.** Tìm các ước nguyên của -18.
+Bước 1: Các ước dương của 18 là 1, 2, 3, 6, 9, 18. Bước 2: Lấy thêm các số đối. Kết quả: $\{-18;-9;-6;-3;-2;-1;1;2;3;6;9;18\}$. Số -18 chia hết cho từng số trong tập hợp này.
+
+### toan-6-1-lesson-18 | Bài 18 Hình tam giác đều. Hình vuông. Hình lục giác đều
+Kiến thức cần nhớ
+Tam giác đều có ba cạnh bằng nhau, ba góc đều bằng $60^\circ$. Một tam giác chỉ có hai cạnh bằng nhau chưa chắc là tam giác đều. Khi vẽ tam giác đều cạnh a, có thể vẽ đoạn AB dài a, dùng compa vẽ hai cung tròn tâm A và B cùng bán kính a. Lấy giao điểm C rồi nối AC, BC. Ba đoạn thẳng đều dài a.
+Hình vuông có bốn cạnh bằng nhau, bốn góc vuông, hai cạnh đối song song. Hai đường chéo bằng nhau và cắt nhau tại trung điểm của mỗi đường. Đường chéo là đoạn nối hai đỉnh không kề nhau. Để vẽ hình vuông cạnh a, vẽ một cạnh, dùng ê ke dựng hai đường vuông góc từ hai đầu về cùng phía, lấy trên mỗi đường một đoạn dài a, rồi nối hai đầu còn lại.
+Hình lục giác đều có sáu cạnh bằng nhau, sáu góc bằng nhau; mỗi góc bằng $120^\circ$. Ba đường chéo chính nối các cặp đỉnh đối diện đều bằng nhau và gặp nhau tại tâm. Nối tâm với sáu đỉnh tạo thành sáu tam giác đều bằng nhau. Vì thế, các ô hình lục giác trong tổ ong thường gợi nhớ hình học đều.
+Ví dụ
+**Ví dụ 1.** Vẽ tam giác đều cạnh 5 cm.
+Bước 1: Vẽ AB dài 5 cm. Bước 2: Đặt compa mở 5 cm, vẽ cung tâm A và cung tâm B, chọn giao C. Bước 3: Nối AC, BC. Đo lại thấy AB = BC = CA = 5 cm.
+**Ví dụ 2.** Có sáu tam giác đều cạnh 3 cm, lắp thành lục giác đều.
+Bước 1: Đặt sáu tam giác chung một đỉnh. Bước 2: Mỗi góc tại đỉnh chung bằng $60^\circ$, tổng bằng $360^\circ$, khép kín. Bước 3: Sáu cạnh ngoài đều 3 cm, chu vi lục giác bằng $6\cdot3=18$ cm.
+
+### toan-6-1-lesson-19 | Bài 19 Hình chữ nhật. Hình thoi. Hình bình hành. Hình thang cân
+Kiến thức cần nhớ
+Tứ giác có bốn cạnh và bốn đỉnh. Hai cạnh không có đầu mút chung được gọi là cạnh đối. Đường chéo nối hai đỉnh không kề nhau.
+Hình chữ nhật có bốn góc vuông, hai cặp cạnh đối song song và bằng nhau. Hai đường chéo bằng nhau. Mặt bàn hoặc trang vở thường gợi hình chữ nhật.
+Hình thoi có bốn cạnh bằng nhau, hai cặp cạnh đối song song, hai góc đối bằng nhau. Hai đường chéo vuông góc tại trung điểm mỗi đường. Không nhất thiết hai đường chéo dài bằng nhau.
+Hình bình hành có hai cặp cạnh đối song song và bằng nhau, các góc đối bằng nhau; hai đường chéo cắt nhau ở trung điểm của mỗi đường. Một hình bình hành có thể nghiêng, không nhất thiết có góc vuông.
+Hình thang cân có hai cạnh đáy song song và hai góc ở mỗi đáy bằng nhau. Hai cạnh bên bằng nhau, hai đường chéo bằng nhau. Khi nhận diện, cần xem đúng đường nét và số đo, không chỉ dựa vào dáng hình.
+Ví dụ
+**Ví dụ 1.** Vẽ hình chữ nhật ABCD dài 6 cm, rộng 4 cm.
+Bước 1: Vẽ AB dài 6 cm. Bước 2: Dùng ê ke dựng hai đoạn AD và BC vuông góc AB, cùng phía và dài 4 cm. Bước 3: Nối C với D. Kiểm tra AB = CD, AD = BC và bốn góc vuông.
+**Ví dụ 2.** Vẽ hình thoi có hai đường chéo dài 6 cm và 4 cm.
+Bước 1: Vẽ AC dài 6 cm, đánh dấu trung điểm O. Bước 2: Dựng đường vuông góc AC tại O, lấy B, D ở hai phía sao cho OB = OD = 2 cm. Bước 3: Nối A, B, C, D theo thứ tự. Bốn cạnh thu được bằng nhau.
+
+### toan-6-1-lesson-20 | Bài 20 Chu vi và diện tích của một số tứ giác đã học
+Kiến thức cần nhớ
+Chu vi là độ dài đường bao quanh hình. Diện tích đo phần mặt phẳng được hình chiếm. Nếu cạnh đo bằng cm, chu vi có đơn vị cm, diện tích có đơn vị $\text{cm}^2$.
+- Hình vuông cạnh a: $C=4a$, $S=a^2$.
+- Hình chữ nhật chiều dài a, chiều rộng b: $C=2(a+b)$, $S=ab$.
+- Hình bình hành có hai cạnh kề a, b và chiều cao h ứng với đáy a: $C=2(a+b)$, $S=ah$.
+- Hình thoi cạnh a, hai đường chéo m và n: $C=4a$, $S=\frac{mn}{2}$.
+- Hình thang có hai đáy a, b, hai cạnh bên c, d và chiều cao h: $C=a+b+c+d$, $S=\frac{(a+b)h}{2}$.
+Chiều cao là khoảng cách vuông góc giữa hai đáy song song, không phải chiều dài cạnh bên. Trước khi thay vào công thức, hãy đổi các kích thước về cùng đơn vị.
+Với một hình ghép, có thể chia thành những hình quen thuộc không chồng lấn rồi cộng diện tích từng phần. Nếu có phần bị khoét, lấy diện tích hình lớn trừ diện tích phần bỏ đi. Khi tìm độ dài hàng rào, chỉ cộng các đoạn nằm trên đường bao ngoài.
+Ví dụ
+**Ví dụ 1.** Một tấm thảm hình thoi có hai đường chéo 12 dm và 8 dm. Tính diện tích.
+Bước 1: Chọn $S=\frac{mn}{2}$. Bước 2: Thay số $S=\frac{12\cdot8}{2}=48$. Diện tích bằng $48\text{ dm}^2$.
+**Ví dụ 2.** Mảnh đất hình thang có hai đáy 18 m, 12 m, chiều cao 7 m.
+Bước 1: Tổng hai đáy bằng 30 m. Bước 2: $S=\frac{30\cdot7}{2}=105\text{ m}^2$. Nếu mỗi mét vuông gieo 2 cây thì cần $105\cdot2=210$ cây.
+
+### toan-6-1-lesson-21 | Bài 21 Hình có trục đối xứng
+Kiến thức cần nhớ
+Một hình có trục đối xứng nếu có một đường thẳng chia hình thành hai phần sao cho khi gấp theo đường đó, hai phần chồng khít lên nhau. Đường gấp gọi là trục đối xứng. Có thể hình dung trục là một chiếc gương: điểm ở một bên có điểm tương ứng ở bên kia, cách trục một khoảng bằng nhau theo phương vuông góc. Điểm nằm trên trục không đổi vị trí khi phản chiếu.
+Một hình có thể không có trục, có một trục hoặc có nhiều trục đối xứng. Hình vuông có bốn trục: hai đường chéo và hai đường qua trung điểm các cặp cạnh đối. Hình chữ nhật không phải hình vuông có hai trục qua trung điểm các cặp cạnh đối. Tam giác đều có ba trục qua mỗi đỉnh và trung điểm cạnh đối diện. Hình tròn có vô số trục, mỗi đường thẳng đi qua tâm là một trục đối xứng.
+Để thử một hình trên giấy, chọn đường gấp dự kiến, gấp sao cho các phần tương ứng chồng lên nhau, quan sát đường viền. Chỉ cần một phần không khớp thì đường gấp ấy không phải trục đối xứng. Trong thực tế, lá cây hay công trình có thể chỉ gần đối xứng; hình toán học lý tưởng yêu cầu chồng khít.
+Ví dụ
+**Ví dụ 1.** Tìm trục đối xứng của hình chữ nhật dài 8 cm, rộng 4 cm.
+Bước 1: Đánh dấu trung điểm bốn cạnh. Bước 2: Nối từng cặp trung điểm của hai cạnh đối. Bước 3: Gấp theo hai đường này đều chồng khít; gấp theo đường chéo thì không. Có hai trục.
+**Ví dụ 2.** Tạo một họa tiết đối xứng hình trái tim.
+Bước 1: Gấp đôi tờ giấy. Bước 2: Vẽ nửa trái tim sát đường gấp. Bước 3: Cắt theo đường vẽ bằng kéo thủ công, mở giấy. Hai nửa chồng khít theo nếp gấp.
+
+### toan-6-1-lesson-22 | Bài 22 Hình có tâm đối xứng
+Kiến thức cần nhớ
+Một hình có tâm đối xứng O nếu khi quay hình quanh O đúng nửa vòng (góc $180^\circ$), hình thu được chồng khít với hình ban đầu. Điểm O gọi là tâm đối xứng. Mỗi điểm A của hình có điểm tương ứng A' nằm ở phía đối diện O sao cho O là trung điểm của đoạn AA'. Nếu A trùng O thì A không đổi vị trí.
+Hình vuông, hình chữ nhật, hình thoi và hình bình hành đều có tâm đối xứng là giao điểm hai đường chéo. Hình tròn có tâm đối xứng chính là tâm đường tròn. Hình lục giác đều cũng có tâm đối xứng tại giao điểm các đường chéo chính. Tam giác đều không có tâm đối xứng dù có ba trục đối xứng.
+Không phải cứ có trục đối xứng là có tâm đối xứng. Ngược lại, một hình bình hành không phải hình chữ nhật hay hình thoi thường không có trục đối xứng nhưng vẫn có tâm đối xứng. Khi kiểm tra họa tiết, cần xem toàn bộ hình, không chỉ đường viền; nếu màu sắc thuộc thiết kế thì màu cũng cần khớp sau khi quay.
+Để kiểm tra, đánh dấu một điểm dự đoán là tâm, chép lại hình lên giấy trong hoặc xoay tờ giấy nửa vòng quanh điểm đó rồi đối chiếu.
+Ví dụ
+**Ví dụ 1.** Xác định tâm đối xứng của hình chữ nhật ABCD.
+Bước 1: Vẽ AC và BD, gọi giao điểm là O. Bước 2: Quay hình $180^\circ$ quanh O, A đổi chỗ với C, B đổi chỗ với D. Bước 3: Các cạnh trùng khít với cạnh đối nên O là tâm.
+**Ví dụ 2.** Tam giác đều có tâm đối xứng không?
+Bước 1: Giả sử quay nửa vòng quanh tâm của hình tam giác đều. Bước 2: Một đỉnh hướng lên sẽ được đưa về phía đối diện, nơi không có đỉnh tương ứng. Bước 3: Hình không chồng khít; tam giác đều không có tâm đối xứng.
+
+### toan-6-1-item-036 |  Tấm thiệp và phòng học của em
+Kiến thức cần nhớ
+Hoạt động thứ nhất là biến kiến thức hình học thành đồ thủ công. Chuẩn bị bìa, giấy màu, thước, compa, bút chì, kéo thủ công và hồ dán. Vẽ phác mặt thiệp rồi chọn hình trang trí như tam giác đều, hình vuông, hình chữ nhật. Tính kích thước để các hình không vượt ra khỏi bìa. Có thể gấp đôi bìa hình chữ nhật để tạo thiệp mở, hoặc dùng họa tiết đối xứng để trang trí. Viết lời chúc bên trong. Dùng thước kiểm tra độ dài các cạnh và đặt giấy trên mặt phẳng khi cắt.
+Hoạt động thứ hai là thực hành đo đạc theo nhóm. Đo chiều dài và chiều rộng nền phòng; nếu nền hình chữ nhật, tính diện tích $S_1=ab$. Đo kích thước cửa ra vào, cửa sổ rồi cộng diện tích các cửa để được $S_2$. Đổi về cùng đơn vị trước khi tính. Chỉ số theo bài thực hành là $A=\frac{S_2}{S_1}\cdot100$. So sánh với mốc 20: $A\ge20$ nghĩa là đạt tiêu chí diện tích cửa của bài thực hành, còn $A<20$ là chưa đạt. Đây là mô hình kiểm tra bằng diện tích, không thay thế phép đo độ sáng thực tế hoặc đánh giá chuyên môn. Nhờ thầy cô hỗ trợ nếu cần đo ở vị trí cao.
+Ví dụ
+**Ví dụ 1.** Dùng bìa 18 cm × 24 cm, gấp đôi cạnh 24 cm.
+Bước 1: Mỗi mặt thiệp rộng 12 cm, cao 18 cm. Bước 2: Diện tích mỗi mặt là $12\cdot18=216\text{ cm}^2$. Bước 3: Dán bốn hình vuông cạnh 3 cm; tổng diện tích trang trí là $4\cdot9=36\text{ cm}^2$ nếu không chồng nhau.
+**Ví dụ 2.** Nền phòng dài 8 m, rộng 5 m. Các cửa có tổng diện tích $9\text{ m}^2$.
+Bước 1: $S_1=8\cdot5=40\text{ m}^2$. Bước 2: $A=9:40\cdot100=22{,}5$. Bước 3: $22{,}5\ge20$ nên đạt tiêu chí diện tích cửa trong hoạt động.
+
+### toan-6-1-item-037 |  Vẽ hình đơn giản với phần mềm GeoGebra
+Kiến thức cần nhớ
+GeoGebra là phần mềm hỗ trợ xây dựng và quan sát hình học. Trong vùng vẽ, em có thể đặt điểm và tạo các đối tượng phụ thuộc vào điểm đó. Thanh công cụ thường chia thành các nhóm như điểm, đường thẳng, đường vuông góc, đa giác, đường tròn và góc. Tên và vị trí các nút có thể thay đổi theo phiên bản hoặc ngôn ngữ.
+Để tạo điểm, chọn công cụ Điểm rồi nháy vào vùng trống. Để tạo đoạn thẳng, chọn công cụ Đoạn thẳng và lần lượt chọn hai điểm đầu mút. Đừng nhầm với công cụ Đường thẳng, vì đường thẳng kéo dài về cả hai phía. Để vẽ đa giác, chọn các đỉnh theo thứ tự và nháy lại đỉnh đầu để khép hình. Công cụ Đa giác đều giúp tạo đa giác đều từ hai điểm và số đỉnh mong muốn.
+Có thể dựng đường tròn bằng cách chọn tâm và một điểm nằm trên đường tròn, hoặc dùng công cụ tâm và bán kính. Công cụ Di chuyển giúp kéo điểm tự do để xem hình thay đổi; nếu hình được dựng đúng bằng công cụ phù hợp, các quan hệ hình học đã thiết lập vẫn được giữ. Dùng công cụ độ dài, góc để kiểm tra kết quả. Khi dựng hình đối xứng, chọn đối tượng và đường thẳng đối xứng hoặc điểm đối xứng theo công cụ tương ứng.
+Ví dụ
+**Ví dụ 1.** Dựng tam giác đều ABC.
+Bước 1: Tạo hai điểm A, B khác nhau. Bước 2: Chọn Đa giác đều, nháy A rồi B, nhập số đỉnh là 3. Bước 3: Dùng công cụ đo để kiểm tra ba cạnh bằng nhau; kéo A hoặc B để quan sát.
+**Ví dụ 2.** Dựng đường tròn và một bán kính.
+Bước 1: Tạo điểm O, điểm M khác O. Bước 2: Chọn Đường tròn biết tâm và một điểm, nháy O rồi M. Bước 3: Chọn Đoạn thẳng, nháy O rồi M. Đoạn OM là bán kính.
+
+### toan-6-1-item-038 |  Sử dụng máy tính cầm tay
+Kiến thức cần nhớ
+Máy tính cầm tay giúp xử lí nhanh các phép tính, nhưng em vẫn cần hiểu quy tắc toán học để nhập đúng. Một số phím thường gặp là ON để bật, AC để xóa nội dung đang nhập, DEL để xóa kí tự, các phím mũi tên để di chuyển con trỏ. Trên máy Casio fx-570VN PLUS dùng trong bài, MODE rồi 1 chọn chế độ tính thông thường (COMP), SHIFT rồi AC tắt máy. Mẫu khác có thể dùng menu hoặc tên chế độ khác.
+Nhập phép tính đúng như biểu thức, dùng phím ngoặc cho phần cần nhóm, phím mũ để nhập số mũ, phím bằng để xem kết quả. Với số âm, dùng phím dấu âm khi máy có phím riêng, phân biệt với phím trừ giữa hai số. Khi nhập lũy thừa, nếu cơ số âm thì dùng ngoặc bao quanh cơ số: $(-3)^2=9$.
+Một số máy hỗ trợ chia lấy thương và dư, FACT (phân tích thừa số nguyên tố), GCD hoặc ƯCLN, LCM hoặc BCNN. Tìm chức năng theo nhãn trên phím hoặc sách hướng dẫn của đúng mẫu máy. Trước khi nhận kết quả, kiểm tra lại: $a=bq+r$ cho phép chia có dư; tích các thừa số phải bằng số ban đầu; ƯCLN phải là ước của các số còn BCNN phải chia hết cho các số đó.
+Ví dụ
+**Ví dụ 1.** Tính $4(15-6)+2^5$.
+Bước 1: Nhập 4 × (15 − 6) + 2 mũ 5, rồi bấm bằng. Bước 2: Kết quả hiển thị 68. Bước 3: Kiểm tra tay: $4\cdot9+32=36+32=68$.
+**Ví dụ 2.** Tìm ƯCLN và BCNN của 24 và 36.
+Bước 1: Nếu máy hỗ trợ, chọn GCD, nhập 24 và 36, nhận 12. Bước 2: Chọn LCM, nhập hai số, nhận 72. Bước 3: Kiểm tra 12 là ước của cả hai; 72 chia hết cho cả hai. Phân tích $24=2^3\cdot3$, $36=2^2\cdot3^2$ xác nhận kết quả.
+
+### toan-6-2-lesson-23 | Bài 23 Mở rộng khái niệm phân số. Phân số bằng nhau
+Kiến thức cần nhớ
+Phân số có dạng $\frac ab$, trong đó $a,b\in\mathbb Z$ và $b\ne0$. Số a ở trên là tử số; số b ở dưới là mẫu số. Phân số biểu diễn kết quả của phép chia a cho b. Mọi số nguyên a đều viết được dưới dạng $\frac a1$. Tử số bằng 0 thì phân số bằng 0, miễn là mẫu khác 0.
+Hai phân số $\frac ab$ và $\frac cd$ bằng nhau khi và chỉ khi $ad=bc$ (b và d đều khác 0). Đây là cách kiểm tra bằng tích chéo, không cần chuyển thành số thập phân. Dấu âm có thể đặt trước phân số, ở tử hoặc ở mẫu: $-\frac ab=\frac{-a}{b}=\frac a{-b}$. Đổi dấu cả tử và mẫu giữ nguyên giá trị.
+Tính chất cơ bản: nhân cả tử và mẫu với cùng một số nguyên khác 0 thì được phân số bằng phân số ban đầu. Nếu cả tử và mẫu chia hết cho cùng một số nguyên khác 0, chia cả hai cho số đó cũng giữ nguyên giá trị.
+Rút gọn là chuyển phân số thành phân số bằng nó có tử và mẫu đơn giản hơn. Có thể chia tử và mẫu cho ƯCLN của phần số tự nhiên tương ứng, rồi chuyển mẫu sang dương. Phân số tối giản có tử và mẫu không có ước chung dương lớn hơn 1.
+Ví dụ
+**Ví dụ 1.** Kiểm tra $\frac{-6}{8}$ và $\frac3{-4}$.
+Bước 1: Tính tích chéo $(-6)(-4)=24$. Bước 2: $8\cdot3=24$. Bước 3: Hai tích bằng nhau nên hai phân số bằng nhau.
+**Ví dụ 2.** Rút gọn $\frac{42}{-56}$.
+Bước 1: Đưa dấu âm lên tử: $\frac{-42}{56}$. Bước 2: ƯCLN(42,56)=14. Bước 3: Chia tử và mẫu cho 14, được $\frac{-3}{4}$. Tử và mẫu không còn ước chung dương lớn hơn 1.
+
+### toan-6-2-lesson-24 | Bài 24 So sánh phân số. Hỗn số dương
+Kiến thức cần nhớ
+Trước khi so sánh phân số, nên chuyển mẫu âm thành mẫu dương bằng cách đổi dấu cả tử và mẫu. Hai phân số có cùng mẫu dương thì phân số nào có tử lớn hơn sẽ lớn hơn. Ví dụ $\frac{-2}{7}>\frac{-5}{7}$ vì $-2>-5$.
+Khi mẫu khác nhau, tìm một bội chung dương của các mẫu (thường chọn BCNN). Chia mẫu chung cho mẫu mỗi phân số để được thừa số phụ. Nhân tử và mẫu của từng phân số với thừa số phụ tương ứng. Sau đó so sánh tử số. Phân số âm nhỏ hơn 0; phân số dương lớn hơn 0. Với hai phân số âm, có thể so sánh bằng cách quy đồng như bình thường.
+Một phân số dương có tử lớn hơn mẫu có thể được viết thành hỗn số dương, gồm phần nguyên và phần phân số dương nhỏ hơn 1. Với $a>b>0$, chia a cho b được thương q, dư r. Nếu $0<r<b$ thì $\frac ab=q\frac rb=q+\frac rb$. Nếu r bằng 0 thì kết quả là số nguyên q. Đổi ngược hỗn số thành phân số bằng công thức $q\frac rb=\frac{qb+r}{b}$. Dấu đặt cạnh nhau trong hỗn số là cách viết gọn của phép cộng, không phải phép nhân.
+Ví dụ
+**Ví dụ 1.** So sánh $\frac{-5}{6}$ và $\frac{-7}{9}$.
+Bước 1: BCNN(6,9)=18. Bước 2: $\frac{-5}{6}=\frac{-15}{18}$ và $\frac{-7}{9}=\frac{-14}{18}$. Bước 3: Vì $-15<-14$ nên $\frac{-5}{6}<\frac{-7}{9}$.
+**Ví dụ 2.** Viết $\frac{23}{7}$ dưới dạng hỗn số dương.
+Bước 1: Chia 23 cho 7 được thương 3, dư 2. Bước 2: Viết $3\frac27$. Bước 3: Kiểm tra $3\cdot7+2=23$, đúng với tử số ban đầu.
+
+### toan-6-2-lesson-25 | Bài 25 Phép cộng và phép trừ phân số
+Kiến thức cần nhớ
+Muốn cộng hai phân số có cùng mẫu khác 0, cộng các tử rồi giữ nguyên mẫu: $\frac am+\frac bm=\frac{a+b}{m}$. Nếu các mẫu khác nhau, trước hết đưa về mẫu dương, quy đồng mẫu số rồi mới cộng các tử. Sau khi tính xong, rút gọn kết quả nếu có thể.
+Số đối của $\frac ab$ là $-\frac ab$. Tổng hai phân số đối nhau bằng 0. Phép trừ phân số cũng được chuyển thành cộng số đối: $\frac ab-\frac cd=\frac ab+\frac{-c}{d}$. Vậy với mẫu chung m, $\frac am-\frac bm=\frac{a-b}{m}$.
+Phép cộng phân số có tính giao hoán, kết hợp và cộng với 0 không làm thay đổi phân số. Ta có thể dùng các tính chất này để ghép các phân số cùng mẫu hoặc đối nhau. Khi bỏ ngoặc có dấu cộng đứng trước, giữ nguyên dấu số hạng bên trong; với dấu trừ trước ngoặc, đổi dấu toàn bộ các số hạng bên trong.
+Nếu bài toán thực tế cho các phần của cùng một tổng hoặc cùng một đơn vị, dùng phép cộng để gộp các phần và phép trừ để tìm phần còn lại. Chỉ cộng được các số đo sau khi thống nhất đơn vị.
+Ví dụ
+**Ví dụ 1.** Tính $\frac{-3}{8}+\frac56$.
+Bước 1: Mẫu chung nhỏ nhất là 24. Bước 2: $\frac{-3}{8}=\frac{-9}{24}$, $\frac56=\frac{20}{24}$. Bước 3: Tổng là $\frac{-9+20}{24}=\frac{11}{24}$.
+**Ví dụ 2.** Tính $\frac7{10}-(\frac25+\frac7{10})$.
+Bước 1: Bỏ ngoặc sau dấu trừ: $\frac7{10}-\frac25-\frac7{10}$. Bước 2: Ghép hai phân số đối nhau. Bước 3: Kết quả $-\frac25$.
+
+### toan-6-2-lesson-26 | Bài 26 Phép nhân và phép chia phân số
+Kiến thức cần nhớ
+Nhân hai phân số bằng cách nhân các tử với nhau và nhân các mẫu với nhau: $\frac ab\cdot\frac cd=\frac{ac}{bd}$ (b, d khác 0). Có thể viết số nguyên k thành $\frac k1$ để nhân với phân số. Dấu của tích tuân theo quy tắc dấu đã học với số nguyên. Khi có thừa số chung giữa tử và mẫu của tích, nên rút gọn trước để số nhỏ hơn, dễ tính hơn. Không được rút gọn qua phép cộng hoặc phép trừ.
+Hai phân số khác 0 là nghịch đảo của nhau khi tích bằng 1. Nghịch đảo của $\frac ab$ với a và b đều khác 0 là $\frac ba$. Số 0 không có nghịch đảo vì không có số nào nhân với 0 cho kết quả 1.
+Muốn chia một phân số cho phân số khác 0, nhân phân số bị chia với nghịch đảo của phân số chia: $\frac ab:\frac cd=\frac ab\cdot\frac dc$ với b, c, d khác 0. Khi chia, chỉ đảo phân số làm số chia, không đảo phân số bị chia.
+Phép nhân có tính giao hoán, kết hợp và phân phối đối với phép cộng. Dùng $\frac ab(\frac cd+\frac ef)=\frac ab\cdot\frac cd+\frac ab\cdot\frac ef$ để tính hợp lí.
+Ví dụ
+**Ví dụ 1.** Tính $\frac{-15}{14}\cdot\frac{21}{25}$.
+Bước 1: Tích mang dấu âm. Bước 2: Rút gọn 15 với 25 còn 3 và 5, 21 với 14 còn 3 và 2. Bước 3: Tích bằng $-\frac{3\cdot3}{2\cdot5}=-\frac9{10}$.
+**Ví dụ 2.** Tính $\frac58:\frac{-15}{16}$.
+Bước 1: Nghịch đảo của $-\frac{15}{16}$ là $-\frac{16}{15}$. Bước 2: $\frac58\cdot\frac{-16}{15}$. Bước 3: Rút gọn được $-\frac23$. Kiểm tra: $-\frac23\cdot(-\frac{15}{16})=\frac58$.
+
+### toan-6-2-lesson-27 | Bài 27 Hai bài toán về phân số
+Kiến thức cần nhớ
+Có hai dạng toán dễ nhầm lẫn. Dạng thứ nhất: biết số ban đầu a, cần tìm $\frac mn$ của a, với m, n là số tự nhiên và n khác 0. Khi đó kết quả là $a\cdot\frac mn$. Có thể hiểu là chia a thành n phần bằng nhau rồi lấy m phần. Công thức vẫn áp dụng khi m lớn hơn n.
+Dạng thứ hai: biết giá trị b của $\frac mn$ của một số chưa biết, với m, n khác 0. Gọi số cần tìm là x. Ta có $x\cdot\frac mn=b$, nên $x=b:\frac mn=b\cdot\frac nm$. Phép chia là phép ngược của phép nhân.
+Khi đọc đề, hãy xác định đại lượng nào là toàn bộ, đại lượng nào là phần đã biết. Nếu cho toàn bộ và hỏi một phần, dùng phép nhân. Nếu cho một phần và hỏi toàn bộ, dùng phép chia. Có thể vẽ một đoạn thẳng tượng trưng cho toàn bộ và đánh dấu các phần bằng nhau. Ghi đơn vị ở đáp số và đối chiếu xem kết quả hợp lí không: nếu phân số nằm giữa 0 và 1, một phần của đại lượng dương phải nhỏ hơn toàn bộ.
+Ví dụ
+**Ví dụ 1.** Một nhóm có 32 học sinh, $\frac38$ số học sinh tham gia vẽ tranh. Có bao nhiêu học sinh tham gia?
+Bước 1: Toàn bộ là 32. Bước 2: Tính $32\cdot\frac38=4\cdot3=12$. Bước 3: Có 12 học sinh tham gia, nhỏ hơn 32.
+**Ví dụ 2.** Có 18 quyển sách khoa học, bằng $\frac35$ tổng số sách trong một giá. Hỏi giá có bao nhiêu sách?
+Bước 1: Biết phần, cần tìm toàn bộ. Bước 2: $18:\frac35=18\cdot\frac53=30$. Bước 3: Kiểm tra $30\cdot\frac35=18$ quyển.
+
+### toan-6-2-lesson-28 | Bài 28 Số thập phân
+Kiến thức cần nhớ
+Phân số thập phân là phân số có mẫu số là một lũy thừa của 10 với số mũ tự nhiên, chẳng hạn $\frac7{10}$, $\frac{35}{100}$, $\frac{-9}{1000}$. Các phân số này có thể viết dưới dạng số thập phân. Ví dụ $\frac7{10}=0{,}7$ và $\frac{-35}{100}=-0{,}35$. Trong cách viết tiếng Việt, dấu phẩy phân cách phần nguyên và phần thập phân. Các chữ số bên phải dấu phẩy lần lượt thuộc hàng phần mười, phần trăm, phần nghìn,...
+Một số thập phân âm có dấu trừ phía trước; số thập phân dương có thể viết không cần dấu cộng. Số đối của một số thập phân là số có cùng phần số nhưng dấu ngược lại; số đối của 0 là 0. Thêm hoặc bỏ chữ số 0 ở cuối phần thập phân không đổi giá trị, ví dụ $2{,}30=2{,}3$.
+Để so sánh hai số thập phân dương, xét phần nguyên trước, sau đó so từng chữ số phần thập phân từ trái sang phải. Có thể thêm 0 vào cuối để dễ đối chiếu. Với hai số âm, so sánh phần số dương tương ứng rồi đảo chiều kết luận. Số âm nhỏ hơn 0, số dương lớn hơn 0.
+Ví dụ
+**Ví dụ 1.** Viết $\frac{-127}{100}$ dưới dạng số thập phân.
+Bước 1: Mẫu 100 tương ứng hai chữ số phần thập phân. Bước 2: Viết 1,27 rồi đặt dấu âm. Bước 3: Kết quả là -1,27; số đối là 1,27.
+**Ví dụ 2.** So sánh -3,4 và -3,08.
+Bước 1: Viết $3{,}4=3{,}40$. Bước 2: $3{,}40>3{,}08$. Bước 3: Hai số ban đầu là số âm nên $-3{,}4<-3{,}08$.
+
+### toan-6-2-lesson-29 | Bài 29 Tính toán với số thập phân
+Kiến thức cần nhớ
+Khi cộng hoặc trừ các số thập phân dương, đặt các dấu phẩy thẳng cột, có thể thêm chữ số 0 vào cuối phần thập phân để các hàng tương ứng thẳng nhau. Với hai số âm, cộng phần số dương rồi đặt dấu âm. Với hai số khác dấu, lấy phần số lớn trừ phần số nhỏ và lấy dấu của số có phần số lớn hơn. Trừ một số là cộng với số đối của số đó: $a-b=a+(-b)$.
+Để nhân hai số thập phân dương, nhân như hai số tự nhiên (tạm bỏ dấu phẩy) rồi đếm tổng số chữ số sau dấu phẩy của hai thừa số để đặt dấu phẩy trong tích. Nếu hai thừa số khác dấu thì tích âm; nếu cùng dấu và khác 0 thì tích dương.
+Để chia số thập phân, có thể nhân cả số bị chia và số chia với cùng một lũy thừa của 10 để số chia trở thành số tự nhiên, rồi thực hiện phép chia. Số chia phải khác 0. Với hai số khác 0, thương cùng dấu là dương, khác dấu là âm.
+Các tính chất giao hoán, kết hợp và phân phối được dùng để nhóm những số thuận tiện. Khi tính biểu thức nhiều phép tính, vẫn tuân theo thứ tự ưu tiên đã học.
+Ví dụ
+**Ví dụ 1.** Tính $-8{,}75+3{,}2-(-1{,}55)$.
+Bước 1: Chuyển phép trừ số âm thành phép cộng. Bước 2: $-8{,}75+3{,}2+1{,}55=-8{,}75+4{,}75$. Bước 3: Kết quả là -4.
+**Ví dụ 2.** Tính $(-4{,}8):0{,}16$.
+Bước 1: Nhân cả số bị chia và số chia với 100, được $(-480):16$. Bước 2: $480:16=30$. Bước 3: Khác dấu nên thương là -30. Kiểm tra $-30\cdot0{,}16=-4{,}8$.
+
+### toan-6-2-lesson-30 | Bài 30 Làm tròn và ước lượng
+Kiến thức cần nhớ
+Trong cuộc sống, đôi khi không cần ghi toàn bộ chữ số của một số. Làm tròn giúp ta biểu diễn số gần đúng, dễ đọc và dễ tính hơn. Hàng làm tròn có thể là hàng chục, hàng đơn vị, phần mười, phần trăm hoặc hàng khác.
+Để làm tròn số thập phân dương, xác định chữ số ở hàng cần làm tròn, nhìn chữ số liền bên phải. Nếu chữ số này nhỏ hơn 5 thì giữ chữ số ở hàng làm tròn; nếu từ 5 trở lên thì tăng nó thêm 1, có nhớ sang hàng bên trái khi cần. Các chữ số ở phần thập phân sau hàng làm tròn được bỏ đi; những chữ số ở phần nguyên sau hàng làm tròn được thay bằng 0. Với số âm, có thể làm tròn số đối dương rồi đặt dấu âm trở lại. Dùng kí hiệu $\approx$ để chỉ hai giá trị gần nhau.
+Ước lượng là xác định gần đúng kết quả dựa vào thông tin có sẵn. Có thể làm tròn từng số đến hàng thuận tiện rồi tính nhẩm. Khi chọn mức làm tròn, cần phù hợp với mục đích. Làm tròn quá thô có thể khiến ước lượng kém chính xác. Không nên ghi dấu bằng giữa giá trị thật và kết quả ước lượng.
+Ví dụ
+**Ví dụ 1.** Làm tròn 27,468 đến hàng phần trăm.
+Bước 1: Chữ số phần trăm là 6. Bước 2: Chữ số bên phải là 8 nên tăng 6 thành 7. Bước 3: Bỏ chữ số phía sau, được $27{,}468\approx27{,}47$.
+**Ví dụ 2.** Ước lượng $19{,}8\cdot5{,}1$.
+Bước 1: Làm tròn 19,8 đến 20 và 5,1 đến 5. Bước 2: Tính nhẩm $20\cdot5=100$. Bước 3: Kết quả chính xác là 100,98 nên ước lượng khoảng 100 khá gần.
+
+### toan-6-2-lesson-31 | Bài 31 Một số bài toán về tỉ số và tỉ số phần trăm
+Kiến thức cần nhớ
+Tỉ số của hai số a và b với $b\ne0$ là thương $a:b$, cũng viết $\frac ab$. Tỉ số của hai đại lượng cùng loại chỉ tính sau khi đổi chúng về cùng đơn vị. Thứ tự rất quan trọng: tỉ số của a so với b khác tỉ số của b so với a.
+Tỉ số phần trăm của a và b là $\frac ab\cdot100\%$. Chẳng hạn 6 bạn trong nhóm 24 bạn chiếm $\frac6{24}\cdot100\%=25\%$. Kí hiệu 25% nghĩa là 25 phần trên 100, tức $\frac{25}{100}=\frac14$.
+Muốn tìm p% của a, tính $a\cdot\frac p{100}$. Muốn tìm số x khi biết p% của nó bằng b, tính $x=b:\frac p{100}$ với p khác 0. Nếu giá một món đồ giảm p%, phần tiền giảm bằng p% của giá ban đầu, còn giá mới bằng giá ban đầu trừ phần giảm.
+Khi bài toán hỏi tỉ lệ tăng hay giảm, cần xác định số gốc. Chênh lệch được chia cho số gốc rồi nhân với 100%. Viết rõ đại lượng dùng làm mốc tránh nhầm phần trăm với số lượng.
+Ví dụ
+**Ví dụ 1.** Một lớp có 40 học sinh, 14 bạn chọn tham gia câu lạc bộ ôn tập. Tỉ lệ tham gia là bao nhiêu?
+Bước 1: Số bạn tham gia là 14, tổng là 40. Bước 2: $\frac{14}{40}\cdot100\%=35\%$. Bước 3: Có 35% học sinh tham gia.
+**Ví dụ 2.** Một túi sách giảm 15% so với giá niêm yết 200 000 đồng. Tính giá sau giảm.
+Bước 1: Tiền giảm $200000\cdot\frac{15}{100}=30000$ đồng. Bước 2: Giá sau giảm $200000-30000=170000$ đồng. Bước 3: Kiểm tra giá còn 85% giá gốc.
+
+### toan-6-2-lesson-32 | Bài 32 Điểm và đường thẳng
+Kiến thức cần nhớ
+Điểm được minh họa bằng một dấu chấm nhỏ, thường đặt tên bằng chữ cái in hoa như A, B, C. Đường thẳng có thể hình dung là một nét thẳng kéo dài vô hạn về cả hai phía; đặt tên bằng chữ thường như d, m hoặc bằng hai điểm phân biệt nằm trên nó.
+Nếu điểm A nằm trên d, viết $A\in d$, đọc là A thuộc đường thẳng d. Nếu A không nằm trên d, viết $A\notin d$. Qua hai điểm phân biệt A và B có một và chỉ một đường thẳng, kí hiệu AB hoặc BA. Dùng thước thẳng đặt sát hai điểm rồi kẻ và kéo dài nét theo cả hai hướng để biểu diễn đường thẳng.
+Ba điểm gọi là thẳng hàng nếu có một đường thẳng chứa cả ba. Nếu không có đường thẳng nào đi qua cả ba, chúng không thẳng hàng. Để kiểm tra trên hình, kẻ đường qua hai điểm rồi xem điểm thứ ba có thuộc đường đó không.
+Hai đường thẳng phân biệt có một điểm chung gọi là cắt nhau; điểm chung là giao điểm. Hai đường thẳng phân biệt không có điểm chung gọi là song song. Hai đường thẳng có hai điểm chung phân biệt thì thực chất là cùng một đường thẳng, tức trùng nhau.
+Ví dụ
+**Ví dụ 1.** Chọn ba điểm A, B, C không thẳng hàng. Vẽ các đường thẳng AB, AC và BC.
+Bước 1: Qua A và B kẻ AB. Bước 2: Tương tự kẻ AC và BC. Bước 3: Vì ba điểm không thẳng hàng, ta thu được ba đường thẳng phân biệt.
+**Ví dụ 2.** Hai đường thẳng m, n cùng đi qua P và không trùng nhau.
+Bước 1: P là điểm chung của m và n. Bước 2: Vì hai đường phân biệt, không thể có hai điểm chung. Bước 3: m và n cắt nhau tại P.
+
+### toan-6-2-lesson-33 | Bài 33 Điểm nằm giữa hai điểm. Tia
+Kiến thức cần nhớ
+Ba điểm A, B, C phân biệt cùng nằm trên một đường thẳng. Nếu thứ tự trên đường là A, B, C thì B nằm giữa A và C. Khi đó A và C khác phía đối với B; A và B cùng phía đối với C; B và C cùng phía đối với A. Trong ba điểm phân biệt thẳng hàng, có đúng một điểm nằm giữa hai điểm còn lại. Nếu ba điểm không thẳng hàng thì không có điểm nào nằm giữa hai điểm kia theo nghĩa này.
+Tia là hình gồm một điểm gốc và một phần đường thẳng kéo dài vô hạn về một phía kể từ gốc đó. Tia Ox có gốc O; nếu A khác O nằm trên tia ấy thì có thể gọi tia OA. Khi gọi tên tia bằng hai chữ cái, chữ đầu phải là gốc.
+Hai tia chung gốc, nằm trên cùng đường thẳng và hướng về hai phía khác nhau gọi là hai tia đối nhau. Chúng hợp lại thành một đường thẳng và chỉ có điểm gốc chung. Hai tia chung gốc cùng hướng trên một đường thẳng là hai tia trùng nhau. Hai tia có gốc khác nhau không thể là hai tia đối nhau.
+Để xác định quan hệ, hãy vẽ và đánh dấu thứ tự các điểm trước khi kết luận.
+Ví dụ
+**Ví dụ 1.** Trên một đường thẳng, các điểm lần lượt là P, Q, R.
+Bước 1: Q nằm giữa P và R. Bước 2: P và R khác phía đối với Q. Bước 3: P và Q cùng phía đối với R.
+**Ví dụ 2.** Cho ba điểm A, O, B thẳng hàng theo thứ tự A, O, B.
+Bước 1: Tia OA và OB đều có gốc O. Bước 2: A, B khác phía đối với O. Bước 3: Tia OA và tia OB là hai tia đối nhau.
+
+### toan-6-2-lesson-34 | Bài 34 Đoạn thẳng. Độ dài đoạn thẳng
+Kiến thức cần nhớ
+Đoạn thẳng AB gồm hai điểm A, B và mọi điểm nằm giữa A, B. Hai điểm A và B gọi là hai đầu mút. Đoạn AB và đoạn BA là một hình, khác với tia AB và tia BA. Đoạn thẳng có giới hạn ở hai đầu, còn đường thẳng kéo dài về hai phía.
+Mỗi đoạn thẳng có một độ dài. Nếu A và B phân biệt thì $AB>0$. Độ dài AB cũng là khoảng cách giữa A và B, nên $AB=BA$. Muốn đo đoạn thẳng, đặt thước sao cho vạch 0 trùng với đầu A, mép thước đi qua A, B, rồi đọc vạch tại B. Nếu vạch 0 bị mờ, đặt A tại một vạch khác và lấy số đọc tại B trừ số đọc tại A.
+Có thể so sánh hai đoạn thẳng bằng số đo sau khi đổi về cùng đơn vị. Hai đoạn thẳng bằng nhau về độ dài nếu số đo bằng nhau. Nếu M nằm giữa A và B thì $AM+MB=AB$. Từ đó, biết hai trong ba độ dài có thể tìm được độ dài còn lại. Không tự ý dùng công thức cộng đoạn thẳng nếu chưa biết thứ tự các điểm.
+Ví dụ
+**Ví dụ 1.** Đặt đầu A của một đoạn tại vạch 2 cm, đầu B tại vạch 9,5 cm của thước.
+Bước 1: Đọc số vạch ở hai đầu. Bước 2: Lấy $9{,}5-2=7{,}5$. Bước 3: AB dài 7,5 cm.
+**Ví dụ 2.** M nằm giữa A và B, AB dài 13 cm, AM dài 5 cm.
+Bước 1: Viết $AM+MB=AB$. Bước 2: $MB=AB-AM$. Bước 3: $MB=13-5=8$ cm. Kiểm tra $5+8=13$.
+
+### toan-6-2-lesson-35 | Bài 35 Trung điểm của đoạn thẳng
+Kiến thức cần nhớ
+Trung điểm M của đoạn thẳng AB là điểm nằm giữa A và B, đồng thời $MA=MB$. Hai điều kiện đều cần thiết: điểm cách đều A và B nhưng nằm ngoài đường thẳng AB không phải trung điểm. Vì M nằm giữa A và B, ta có $MA+MB=AB$. Kết hợp với hai độ dài bằng nhau, suy ra $MA=MB=\frac{AB}{2}$.
+Mỗi đoạn thẳng AB có hai đầu mút phân biệt thì có đúng một trung điểm. Muốn vẽ trung điểm, đo AB rồi chia độ dài cho 2; trên đoạn AB, đánh dấu điểm cách A một nửa độ dài vừa đo. Có thể kiểm tra bằng cách đo khoảng cách đến B. Với đoạn thẳng trên giấy, gấp để A và B trùng nhau; vị trí nếp gấp cắt đoạn AB chính là trung điểm.
+Trong thực tế, vị trí chính giữa một thanh thẳng hoặc điểm chia một đoạn đường thành hai phần bằng nhau gợi hình ảnh trung điểm. Khi giải bài, nếu đề cho một điểm nằm giữa và hai đoạn bằng nhau, có thể kết luận ngay đó là trung điểm. Nếu đề cho một điểm là trung điểm, dùng cả tính nằm giữa và bằng nhau để tính toán.
+Ví dụ
+**Ví dụ 1.** M là trung điểm của AB dài 18 cm.
+Bước 1: M nằm giữa A và B. Bước 2: $MA=MB$ và $MA+MB=18$. Bước 3: $MA=MB=18:2=9$ cm.
+**Ví dụ 2.** Trên đoạn CD dài 14 cm, lấy N cách C 7 cm. N có là trung điểm không?
+Bước 1: N thuộc đoạn và khác hai đầu mút nên nằm giữa. Bước 2: $ND=14-7=7$ cm. Bước 3: $CN=ND$ nên N là trung điểm CD.
+
+### toan-6-2-lesson-36 | Bài 36 Góc
+Kiến thức cần nhớ
+Góc là hình gồm hai tia chung gốc. Gốc chung là đỉnh của góc; hai tia là hai cạnh của góc. Với hai tia Ox và Oy, gọi góc xOy, kí hiệu $\widehat{xOy}$ hoặc $\angle xOy$. Chữ O đứng giữa tên góc để chỉ đỉnh. Nếu A nằm trên tia Ox, B nằm trên tia Oy và khác O, có thể gọi góc AOB hoặc BOA.
+Khi hai tia Ox và Oy đối nhau, góc xOy được gọi là góc bẹt. Hai tia vẫn có chung gốc nhưng nằm trên cùng một đường thẳng và ngược hướng. Một hình có nhiều tia chung gốc sẽ tạo ra nhiều góc; mỗi cặp tia tạo thành một góc.
+Với góc tạo bởi hai tia không đối nhau và không trùng nhau, có thể hình dung phần trong góc là miền mở nằm giữa hai cạnh. Nếu tia OM nằm giữa hai cạnh (hướng vào miền đó) thì M khác O trên tia OM là điểm trong của góc. Điểm nằm trên chính một cạnh hoặc trùng đỉnh không được xem là điểm trong. Trên hình vẽ, có thể nối đỉnh với điểm đang xét và quan sát hướng của tia vừa tạo.
+Góc không phụ thuộc độ dài phần nét vẽ của mỗi tia; điều quan trọng là hai hướng tạo nên góc.
+Ví dụ
+**Ví dụ 1.** Hai tia OA, OB chung gốc O và không trùng nhau. Gọi tên góc.
+Bước 1: Tìm gốc chung O, đó là đỉnh. Bước 2: Hai cạnh là OA và OB. Bước 3: Viết $\angle AOB$ hoặc $\angle BOA$.
+**Ví dụ 2.** A, O, B thẳng hàng theo thứ tự A, O, B.
+Bước 1: OA và OB chung gốc O. Bước 2: A, B khác phía đối với O nên hai tia đối nhau. Bước 3: $\angle AOB$ là góc bẹt.
+
+### toan-6-2-lesson-37 | Bài 37 Số đo góc
+Kiến thức cần nhớ
+Mỗi góc có một số đo biểu thị độ mở giữa hai cạnh. Đơn vị thường dùng là độ, kí hiệu $^\circ$. Trong phạm vi bài học này, góc có số đo không vượt quá $180^\circ$. Độ dài phần tia vẽ ra trên giấy không ảnh hưởng số đo.
+Để đo góc xOy, đặt tâm thước đo góc trùng với đỉnh O. Xoay thước cho một cạnh của góc đi qua vạch 0. Đọc số trên cùng dãy vạch bắt đầu từ vạch 0 đó tại vị trí cạnh còn lại cắt cung chia độ. Thước thường có hai dãy vạch đếm ngược chiều nhau, vì vậy cần chọn đúng dãy. Nếu góc mở nhỏ hơn góc vuông mà đọc được hơn 90 độ, có thể đã đọc nhầm dãy.
+Góc nhọn có số đo lớn hơn $0^\circ$ và nhỏ hơn $90^\circ$. Góc vuông có số đo bằng $90^\circ$. Góc tù lớn hơn $90^\circ$ nhưng nhỏ hơn $180^\circ$. Góc bẹt có số đo $180^\circ$. Hai góc bằng nhau nếu số đo bằng nhau; góc có số đo lớn hơn thì lớn hơn.
+Để vẽ góc theo số đo, vẽ một tia có gốc O, đặt thước, đánh dấu điểm tại vạch cần tìm rồi vẽ tia từ O qua điểm ấy.
+Ví dụ
+**Ví dụ 1.** Phân loại các góc $35^\circ$, $90^\circ$, $127^\circ$, $180^\circ$.
+Bước 1: So mỗi số đo với 90 và 180 độ. Bước 2: 35 độ là góc nhọn, 90 độ là góc vuông. Bước 3: 127 độ là góc tù, 180 độ là góc bẹt.
+**Ví dụ 2.** Vẽ góc mOn bằng $65^\circ$.
+Bước 1: Vẽ tia Om rồi đặt tâm thước ở O, tia Om đi qua vạch 0. Bước 2: Đánh dấu N tại vạch 65 độ theo đúng dãy. Bước 3: Vẽ tia On qua N và đo kiểm tra; góc thu được là góc nhọn.
+
+### toan-6-2-lesson-38 | Bài 38 Dữ liệu và thu thập dữ liệu
+Kiến thức cần nhớ
+Dữ liệu là thông tin thu được về sự vật, hiện tượng hoặc đối tượng đang tìm hiểu. Dữ liệu có thể là số liệu như số sách đã đọc, số ngày mưa, nhiệt độ; cũng có thể không phải số, như màu sắc, tên môn học hoặc loại thời tiết. Những dữ liệu không phải số đôi khi có thể phân loại hoặc sắp xếp, tùy đặc điểm.
+Trước khi thu thập, xác định câu hỏi cần trả lời. Sau đó chọn đối tượng, thông tin cần ghi và cách thu thập. Có thể quan sát trực tiếp, đo đạc, làm thí nghiệm, hỏi người tham gia bằng phiếu khảo sát hoặc tra cứu nguồn đáng tin cậy. Cần thống nhất câu hỏi và đơn vị đo để có dữ liệu có thể so sánh. Nếu hỏi nhiều người, tránh câu hỏi dẫn dắt khiến câu trả lời bị lệch.
+Sau khi ghi chép, kiểm tra tính hợp lí. Số học sinh không thể âm, số lần thực hiện phải là số tự nhiên, các tên nhóm phải đúng với lựa chọn được đưa ra. Dữ liệu bất thường có thể do sai khi ghi, nhưng không nên tự sửa hoặc xóa nếu chưa kiểm tra lại. Dữ liệu dùng cho học tập không cần kèm tên, địa chỉ hay thông tin riêng tư nếu không phục vụ mục đích.
+Ví dụ
+**Ví dụ 1.** Khảo sát phương tiện đến trường của năm bạn: xe đạp, đi bộ, xe đạp, xe buýt, đi bộ.
+Bước 1: Đây là dữ liệu không phải số. Bước 2: Nhóm theo loại phương tiện. Bước 3: Xe đạp 2 bạn, đi bộ 2 bạn, xe buýt 1 bạn; tổng đúng 5.
+**Ví dụ 2.** Ghi số cây trồng trong bốn tổ: 8, 12, -3, 10.
+Bước 1: Đây là số liệu. Bước 2: -3 không hợp lí vì không thể có âm ba cây. Bước 3: Kiểm tra ghi chép của tổ đó và sửa theo kết quả thật, không đoán.
+
+### toan-6-2-lesson-39 | Bài 39 Bảng thống kê và biểu đồ tranh
+Kiến thức cần nhớ
+Khi có dãy dữ liệu dài, bảng thống kê giúp trình bày thông tin rõ hơn. Trước hết xác định các loại hoặc giá trị xuất hiện, sau đó đếm số lần xuất hiện của từng loại. Bảng thường có một hàng hoặc cột ghi tên loại, hàng hoặc cột kế bên ghi số lượng. Đặt tên bảng, ghi đơn vị nếu cần và kiểm tra tổng số lượng bằng số dữ liệu đã thu thập.
+Biểu đồ tranh dùng hình biểu tượng thay cho số lượng. Mỗi loại dữ liệu được biểu diễn bằng một hàng biểu tượng giống nhau. Cần có chú giải cho biết mỗi biểu tượng ứng với bao nhiêu đơn vị. Nếu một biểu tượng ứng với 4 quyển sách thì ba biểu tượng ứng với 12 quyển. Có thể dùng nửa biểu tượng để chỉ 2 quyển nếu chú giải phù hợp.
+Để đọc biểu đồ, xem tên, chú giải, loại dữ liệu rồi đếm biểu tượng của từng nhóm. Nhân số biểu tượng với giá trị của một biểu tượng. So sánh kết quả để biết nhóm nhiều nhất, ít nhất hoặc chênh lệch. Khi lập biểu đồ tranh, chọn giá trị biểu tượng sao cho hình không quá dài và phần lẻ dễ thể hiện.
+Ví dụ
+**Ví dụ 1.** Dữ liệu màu bìa của tám quyển vở: đỏ, xanh, xanh, vàng, đỏ, xanh, vàng, xanh.
+Bước 1: Có ba loại màu. Bước 2: Đếm được đỏ 2, xanh 4, vàng 2. Bước 3: Tổng $2+4+2=8$, đúng số vở. Có thể lập bảng hai hàng: màu và số vở.
+**Ví dụ 2.** Biểu đồ tranh có một hình quyển sách ứng với 2 quyển. Tổ A có 5 hình, tổ B có 3 hình và một nửa hình.
+Bước 1: A có $5\cdot2=10$ quyển. Bước 2: B có $3\cdot2+1=7$ quyển. Bước 3: A nhiều hơn B 3 quyển.
+
+### toan-6-2-lesson-40 | Bài 40 Biểu đồ cột
+Kiến thức cần nhớ
+Biểu đồ cột dùng các hình chữ nhật để biểu diễn giá trị theo từng nhóm. Với biểu đồ cột đứng, trục ngang mang tên các nhóm, trục đứng biểu diễn số lượng hoặc số đo. Độ cao của cột tương ứng giá trị. Tất cả các cột nên có cùng chiều rộng và cách đều nhau, dùng chung một thang đo để so sánh.
+Để vẽ, trước hết chọn dữ liệu và đơn vị. Kẻ hai trục, ghi tên trục và chia các vạch trục đứng đều nhau, thường bắt đầu từ 0. Chọn bước chia phù hợp để không quá nhiều vạch mà vẫn đọc được các giá trị. Với mỗi nhóm, vẽ cột cao đúng số liệu. Sau đó ghi tên biểu đồ; có thể ghi số trên đỉnh cột để dễ đọc.
+Đọc biểu đồ bằng cách xem tên, đơn vị, thang đo và tên từng nhóm. Quan sát đỉnh cột và đọc giá trị tương ứng trên trục đứng. Cột cao nhất biểu thị giá trị lớn nhất nếu dùng cùng thang đo. Chênh lệch hai nhóm được tìm bằng phép trừ, tổng bằng phép cộng. Nếu các cột theo thời gian, có thể nhận xét giá trị tăng, giảm hoặc dao động.
+Ví dụ
+**Ví dụ 1.** Ba lớp thu gom giấy được lần lượt 15, 20, 10 kg.
+Bước 1: Ghi tên ba lớp trên trục ngang. Bước 2: Chia trục đứng từ 0 đến 20 kg, mỗi vạch 5 kg. Bước 3: Vẽ ba cột cao 15, 20, 10 kg; ghi tên và đơn vị.
+**Ví dụ 2.** Một biểu đồ ghi số sách mượn thứ Hai đến thứ Năm là 8, 12, 15, 10.
+Bước 1: Giá trị lớn nhất là 15, vào thứ Tư. Bước 2: Nhỏ nhất là 8, thứ Hai. Bước 3: Chênh lệch $15-8=7$ quyển; tổng $8+12+15+10=45$ quyển.
+
+### toan-6-2-lesson-41 | Bài 41 Biểu đồ cột kép
+Kiến thức cần nhớ
+Biểu đồ cột kép gồm các cặp cột đặt cạnh nhau để biểu diễn hai dãy số liệu có chung các nhóm so sánh. Ví dụ, thay vì vẽ hai biểu đồ riêng cho số sách của hai lớp trong từng tháng, có thể đặt hai cột của mỗi tháng cạnh nhau. Nhờ đó dễ thấy lớp nào có giá trị cao hơn ở cùng một thời điểm.
+Để vẽ, chuẩn bị bảng có tên nhóm và hai dãy giá trị. Kẻ trục ngang ghi các nhóm, trục đứng ghi đơn vị và thang đo. Trong mỗi nhóm, vẽ hai cột với chiều rộng bằng nhau theo đúng giá trị. Dùng hai màu hoặc hai kiểu tô khác nhau và ghi chú giải để nhận biết dãy nào ứng với cột nào. Giữ nguyên thứ tự màu ở mọi nhóm và dùng cùng một thang đo. Thêm tiêu đề để người đọc biết nội dung.
+Khi đọc, chọn nhóm cần xét, xác định từng cột theo chú giải rồi đọc giá trị. Có thể tính chênh lệch của hai dãy trong một nhóm hoặc so sánh sự thay đổi của một dãy giữa các nhóm. Không cần cộng hai cột nếu câu hỏi chỉ yêu cầu so sánh riêng từng nhóm.
+Ví dụ
+**Ví dụ 1.** Số cây do lớp A trồng trong hai tuần là 8, 12; lớp B là 10, 9.
+Bước 1: Ghi tuần 1 và tuần 2 trên trục ngang. Bước 2: Ở tuần 1 vẽ cột A cao 8, B cao 10; tuần 2 lần lượt 12, 9. Bước 3: Tô hai màu nhất quán và ghi chú giải.
+**Ví dụ 2.** Dựa vào dữ liệu trên, so sánh hai lớp.
+Bước 1: Tuần 1, B nhiều hơn A $10-8=2$ cây. Bước 2: Tuần 2, A nhiều hơn B $12-9=3$ cây. Bước 3: Tổng A là 20, B là 19 cây, A hơn 1 cây.
+
+### toan-6-2-lesson-42 | Bài 42 Kết quả có thể và sự kiện trong trò chơi, thí nghiệm
+Kiến thức cần nhớ
+Một thí nghiệm ngẫu nhiên là hoạt động mà ta có thể biết trước các kết quả có thể xảy ra, nhưng không chắc lần thực hiện cụ thể sẽ cho kết quả nào. Chẳng hạn, rút ngẫu nhiên một thẻ trong hộp có các thẻ mang số 1, 2, 3; trước khi rút chưa biết thẻ nào được lấy. Nếu mỗi lần chỉ rút một thẻ, kết quả có thể là 1, 2 hoặc 3.
+Khi liệt kê kết quả, cần xác định rõ điều muốn quan sát: số ghi trên thẻ, màu của vật, mặt xuất hiện của một vật hay loại hình được chọn. Không thêm kết quả ngoài điều kiện của đề. Nếu xét màu và nhiều vật có cùng màu, mỗi màu chỉ cần liệt kê một lần.
+Sự kiện là điều có thể xảy ra hoặc không xảy ra sau khi thực hiện thí nghiệm. Ví dụ rút thẻ và xét sự kiện "số trên thẻ lớn hơn 1". Sự kiện xảy ra nếu rút được 2 hoặc 3, không xảy ra nếu rút được 1. Một sự kiện có thể chắc chắn xảy ra, không thể xảy ra hoặc có khả năng xảy ra nhưng không chắc chắn. Trong bài học này, mục tiêu là mô tả các kết quả và nhận biết sự kiện, không cần tính xác suất lý thuyết.
+Ví dụ
+**Ví dụ 1.** Hộp có thẻ màu xanh, đỏ, vàng. Chọn một thẻ và ghi màu.
+Bước 1: Có ba kết quả có thể là xanh, đỏ hoặc vàng. Bước 2: Sự kiện "chọn thẻ màu đỏ" xảy ra khi kết quả đỏ. Bước 3: Nếu lấy được thẻ xanh thì sự kiện không xảy ra.
+**Ví dụ 2.** Gieo một xúc xắc thông thường một lần trong thí nghiệm ở lớp.
+Bước 1: Liệt kê số chấm trên mặt xuất hiện: 1, 2, 3, 4, 5, 6. Bước 2: Nếu mặt 4 xuất hiện, sự kiện "số chấm là số chẵn" xảy ra. Bước 3: Sự kiện "mặt 7 chấm" không thể xảy ra.
+
+### toan-6-2-lesson-43 | Bài 43 Xác suất thực nghiệm
+Kiến thức cần nhớ
+Một chiếc cốc úp có thể đứng thẳng hoặc nằm nghiêng sau khi được thả xuống thảm. Muốn biết trong thí nghiệm của lớp cốc đứng thẳng thường xuyên đến mức nào, em cần ghi cả những lần cốc nằm nghiêng.
+Trước khi làm, hãy thống nhất điều kiện thử và cách nhận biết sự kiện cần theo dõi. Mỗi lần thử xong, ghi một kết quả. Nếu sự kiện xảy ra $k$ lần trong tổng cộng $N$ lần thử, với $N>0$, thì **xác suất thực nghiệm** của sự kiện ấy là $\frac{k}{N}$.
+Vì $0\le k\le N$, kết quả luôn từ 0 đến 1. Nếu không quan sát thấy sự kiện lần nào, kết quả bằng 0. Điều này chưa đủ để kết luận sự kiện không thể xảy ra. Hai nhóm làm cùng một thí nghiệm có thể thu được những tỉ số khác nhau.
+Ví dụ
+**Ví dụ 1.** Một nhóm gieo xúc xắc 20 lần. Số lần xuất hiện các mặt từ 1 đến 6 lần lượt là 3, 5, 2, 4, 4, 2. Tính xác suất thực nghiệm của sự kiện ra số chẵn.
+- Kiểm tra tổng số lượt bằng $3+5+2+4+4+2=20$.
+- Các mặt chẵn là 2, 4, 6. Cộng số lần xuất hiện của ba mặt ấy được $5+4+2=11$.
+- Tỉ số cần tìm là $\frac{11}{20}=0{,}55$.
+**Ví dụ 2.** Mai ném bóng vào rổ, trúng 6 trong 10 lần đầu và 9 trong 20 lần tiếp theo. Tính xác suất thực nghiệm ném trúng trong cả buổi.
+- Số lần trúng là $6+9=15$. Tổng số lần ném là $10+20=30$.
+- Kết quả bằng $\frac{15}{30}=\frac12$. Hai đợt có số lần ném khác nhau nên lấy trung bình cộng hai tỉ số sẽ cho kết quả sai.
+
+### toan-6-2-item-033 |  Kế hoạch chi tiêu cá nhân và gia đình
+Kiến thức cần nhớ
+Giả sử em đã ghi lại mọi khoản chi trong tuần nhưng cuối tuần vẫn chưa biết vì sao mình thiếu tiền mua bút. Hãy nhóm các khoản cùng mục đích. Khi đó em có thể nhìn ngay ra phần nào đã dùng nhiều hơn dự kiến.
+**Bước 1.** Chọn một khoảng thời gian như một tuần hoặc một tháng. Dùng số liệu giả định để thực hành. Kẻ bảng với các cột tên khoản, số tiền dự kiến, số tiền thực chi và chênh lệch. Ghi rõ đơn vị tiền ở đầu bảng.
+**Bước 2.** Cộng các khoản thực chi. Nếu tổng chi dương, chia số tiền từng khoản cho tổng chi rồi nhân với $100\%$ để tìm tỉ lệ. Tổng các tỉ lệ trước khi làm tròn bằng $100\%$.
+**Bước 3.** So sánh số tiền thực chi với dự kiến. Khi lấy thực chi trừ dự kiến, kết quả dương cho biết khoản đó vượt kế hoạch. Khi lập kế hoạch mới, dành tiền cho nhu cầu thiết yếu trước, rồi cân nhắc các khoản có thể thay đổi và phần để dành.
+Ví dụ
+**Ví dụ 1.** Trong tuần, Hà chi 45 nghìn đồng đi lại, 30 nghìn đồng mua đồ dùng học tập và 15 nghìn đồng mua đồ trang trí. Đi lại chiếm bao nhiêu phần trăm tổng chi?
+- Tổng chi là $45+30+15=90$ nghìn đồng.
+- Tỉ lệ cho đi lại là $\frac{45}{90}\cdot100\%=50\%$. Dù đầu tuần Hà có 120 nghìn đồng, mẫu số ở đây vẫn là 90.
+**Ví dụ 2.** Một gia đình giả định có 9 triệu đồng cho tháng này. Các khoản dự kiến gồm 4 triệu tiền ăn, 3 triệu tiền ở, 1 triệu đi lại và 0,8 triệu vui chơi. Gia đình muốn để dành 0,5 triệu đồng.
+- Mức có thể chi là $9-0{,}5=8{,}5$ triệu đồng. Tổng dự kiến là $8{,}8$ triệu đồng.
+- Cần giảm $0{,}3$ triệu đồng. Nếu điều chỉnh tiền vui chơi còn 0,5 triệu đồng thì tổng chi vừa đủ 8,5 triệu đồng.
+
+### toan-6-2-item-034 |  Hoạt động thể thao nào được yêu thích nhất trong hè?
+Kiến thức cần nhớ
+Nếu chỉ hỏi các bạn đang đứng cạnh sân cầu lông, em có thể bỏ sót nhiều bạn thích môn khác. Trước khi phát phiếu, hãy xác định em muốn tìm hiểu sở thích của ai. Muốn tìm hiểu hai lớp, hãy mời học sinh cả hai lớp cùng tham gia.
+**Thiết kế phiếu.** Có thể hỏi “Nếu được chọn một hoạt động thể thao trong hè, bạn thích hoạt động nào nhất?”. Đưa ra một số lựa chọn, thêm ô “Khác” để người trả lời tự ghi và ô “Chưa chọn”. Mỗi bạn tự nguyện trả lời một lần, chỉ đánh dấu một ô. Để so sánh hai lớp, chỉ cần ghi lớp, không cần ghi họ tên.
+**Xử lí phiếu.** Tách riêng phiếu không hợp lệ, chẳng hạn phiếu đánh dấu hai ô. Lập bảng có một hàng cho mỗi lựa chọn, một cột cho mỗi lớp. Gạch một nét vào ô thích hợp sau mỗi phiếu rồi đếm. Tổng số lượt trong mỗi lớp phải bằng số phiếu hợp lệ của lớp đó.
+**Báo cáo.** Dùng biểu đồ cột cho tổng số lượt hoặc biểu đồ cột kép để đối chiếu hai lớp. Ghi đơn vị, chú giải và số người trả lời. Giới hạn kết luận trong nhóm đã khảo sát.
+Ví dụ
+**Ví dụ 1.** Lớp 6A có 12 bạn chọn bơi, 8 chọn cầu lông và 5 chọn bóng đá. Lớp 6B có các số tương ứng là 7, 13 và 5.
+- Mỗi lớp có 25 phiếu hợp lệ. Với mỗi môn, vẽ hai cột sát nhau, dùng màu riêng cho từng lớp.
+- Cộng hai lớp được 19 lượt bơi, 21 lượt cầu lông và 10 lượt bóng đá. Cầu lông đứng đầu dù ở lớp 6A bơi được chọn nhiều nhất.
+**Ví dụ 2.** Nhóm thứ nhất có 9 trong 15 bạn chọn chạy. Nhóm thứ hai có 12 trong 30 bạn chọn chạy. Nhóm nào có tỉ lệ chọn chạy cao hơn?
+- Tính riêng từng tỉ lệ, $\frac9{15}=60\%$ và $\frac{12}{30}=40\%$.
+- Nhóm thứ nhất có tỉ lệ cao hơn dù số bạn chọn chạy ít hơn.
+
+### toan-6-2-item-035 |  Vẽ hình đơn giản với phần mềm GeoGebra
+Kiến thức cần nhớ
+Mở chế độ Hình học. Với công cụ **Đa giác đều**, chọn hai điểm đầu tiên rồi nhập số đỉnh. Nhập 3 để dựng tam giác đều. Hãy đặt tên các điểm sao cho dễ theo dõi, vì phần mềm có thể tự đặt tên khác với hướng dẫn.
+Khi dùng **Đối xứng qua đường thẳng**, chọn điểm cần lấy ảnh trước rồi chọn trục. Hai điểm tương ứng ở hai phía của trục, cách đều trục nếu điểm ban đầu nằm ngoài trục. Khi dùng **Đối xứng qua điểm**, chọn điểm cần lấy ảnh rồi chọn tâm. Tâm là trung điểm đoạn nối điểm ban đầu với ảnh của nó.
+Để hoàn thành hình, dùng **Đa giác**, chọn các đỉnh theo thứ tự quanh đường bao rồi chọn lại đỉnh đầu. Có thể ẩn đường phụ cho dễ quan sát. Nếu xóa điểm dùng để dựng hình, những đối tượng phụ thuộc vào điểm ấy có thể biến mất.
+Ví dụ
+**Ví dụ 1. Dựng hình thoi.**
+- Dựng tam giác đều $ABC$ rồi vẽ đường thẳng $AB$.
+- Lấy ảnh $D$ của $C$ qua đường thẳng $AB$. Hai điểm $A,B$ nằm trên trục nên giữ nguyên vị trí.
+- Nối theo thứ tự $A,C,B,D,A$. Hai tam giác đều chung cạnh $AB$ cho $AC=CB=BD=DA$. Vậy $ACBD$ là hình thoi và $AB$ là một đường chéo.
+**Ví dụ 2. Dựng lục giác đều.**
+- Trong trang mới, dựng tam giác đều $OAB$. Lấy ảnh $C$ của $B$ qua đường thẳng $OA$.
+- Lần lượt lấy ảnh $A',B',C'$ của $A,B,C$ qua tâm $O$.
+- Nối $A,B,C',A',B',C,A$. Sáu đỉnh cách đều $O$. Các tia từ $O$ đến hai đỉnh liên tiếp tạo góc $60^\circ$, nên hình gồm sáu tam giác đều bằng nhau.
+- Kéo điểm $A$ để thay đổi độ dài $OA$, giữ $A$ khác $O$. Đo lại sáu cạnh để kiểm tra cách dựng.

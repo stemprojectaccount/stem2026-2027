@@ -1,0 +1,75 @@
+Nhận biết số hữu tỉ và lấy được ví dụ về số hữu tỉ | toan-7-1-lesson-1 | DU | -
+Nhận biết tập hợp các số hữu tỉ | toan-7-1-lesson-1 | DU | -
+Biểu diễn số hữu tỉ trên trục số | toan-7-1-lesson-1 | DU | -
+Nhận biết số đối của một số hữu tỉ | toan-7-1-lesson-1 | DU | -
+Nhận biết thứ tự trong tập hợp số hữu tỉ; so sánh hai số hữu tỉ | toan-7-1-lesson-1 | DU | -
+Thực hiện phép tính cộng, trừ, nhân, chia trong tập hợp số hữu tỉ | toan-7-1-lesson-2 | DU | -
+Mô tả luỹ thừa số mũ tự nhiên của số hữu tỉ; tích, thương hai luỹ thừa cùng cơ số, luỹ thừa của luỹ thừa | toan-7-1-lesson-3 | DU | -
+Mô tả thứ tự thực hiện phép tính, quy tắc dấu ngoặc, quy tắc chuyển vế | toan-7-1-lesson-4 | DU | -
+Vận dụng giao hoán, kết hợp, phân phối, quy tắc dấu ngoặc với số hữu tỉ để tính nhanh | toan-7-1-lesson-2,toan-7-1-lesson-4 | DU | -
+Giải quyết vấn đề thực tiễn với số hữu tỉ (chuyển động trong Vật lí, đo đạc) | toan-7-1-lesson-2 | MONG | Thêm bài toán chuyển động (vận tốc, quãng đường, thời gian) và đo đạc với số hữu tỉ
+Nhận biết khái niệm căn bậc hai số học của một số không âm | toan-7-1-lesson-6 | DU | -
+Tính căn bậc hai số học của số nguyên dương bằng máy tính cầm tay | toan-7-1-lesson-6 | MONG | Chỉ nói nhập √ trên máy; thêm các phím cụ thể (Casio fx-570VN) và cách đọc kết quả gần đúng
+Nhận biết số thập phân hữu hạn và số thập phân vô hạn tuần hoàn | toan-7-1-lesson-5 | DU | -
+Nhận biết số vô tỉ, số thực, tập hợp các số thực | toan-7-1-lesson-6,toan-7-1-lesson-7 | DU | -
+Nhận biết trục số thực; biểu diễn số thực trên trục số trong trường hợp thuận lợi | toan-7-1-lesson-7 | MONG | Thêm cách dựng √2, √5 trên trục số bằng compa và đường chéo hình vuông
+Nhận biết số đối của một số thực | toan-7-1-lesson-7 | DU | -
+Nhận biết thứ tự trong tập hợp các số thực | toan-7-1-lesson-7 | DU | -
+Nhận biết giá trị tuyệt đối của một số thực | toan-7-1-lesson-7 | DU | -
+Ước lượng và làm tròn số căn cứ vào độ chính xác cho trước | toan-7-1-lesson-5 | DU | -
+Nhận biết tỉ lệ thức và các tính chất của tỉ lệ thức | toan-7-2-lesson-20 | DU | -
+Vận dụng tính chất của tỉ lệ thức trong giải toán | toan-7-2-lesson-20 | DU | -
+Nhận biết dãy tỉ số bằng nhau | toan-7-2-lesson-21 | DU | -
+Vận dụng tính chất dãy tỉ số bằng nhau (chia một số thành các phần tỉ lệ) | toan-7-2-lesson-21 | DU | -
+Giải bài toán đơn giản về đại lượng tỉ lệ thuận (tổng sản phẩm, năng suất) | toan-7-2-lesson-22,toan-7-2-item-033 | DU | -
+Giải bài toán đơn giản về đại lượng tỉ lệ nghịch (thời gian hoàn thành, năng suất) | toan-7-2-lesson-23 | DU | -
+Nhận biết biểu thức số | toan-7-2-lesson-24 | DU | -
+Nhận biết biểu thức đại số | toan-7-2-lesson-24 | DU | -
+Tính giá trị của một biểu thức đại số | toan-7-2-lesson-24 | DU | -
+Nhận biết định nghĩa đa thức một biến | toan-7-2-lesson-25 | DU | -
+Nhận biết cách biểu diễn đa thức một biến; xác định bậc của đa thức | toan-7-2-lesson-25 | DU | -
+Tính giá trị của đa thức khi biết giá trị của biến | toan-7-2-lesson-25,toan-7-2-lesson-24 | MONG | Thêm ví dụ tính P(a) cho đa thức một biến; hiện chỉ có thay vào để kiểm tra nghiệm
+Nhận biết khái niệm nghiệm của đa thức một biến | toan-7-2-lesson-25 | DU | -
+Thực hiện phép cộng, trừ, nhân, chia đa thức một biến; vận dụng tính chất | toan-7-2-lesson-26,toan-7-2-lesson-28 | DU | -
+Mô tả yếu tố cơ bản (đỉnh, cạnh, góc, đường chéo) của hình hộp chữ nhật, hình lập phương | toan-7-2-lesson-36 | DU | -
+Giải quyết vấn đề thực tiễn tính thể tích, diện tích xung quanh hình hộp chữ nhật, lập phương | toan-7-2-lesson-36,toan-7-2-item-029 | DU | -
+Mô tả lăng trụ đứng tam giác, tứ giác và tạo lập được các hình đó | toan-7-2-lesson-37,toan-7-2-item-035 | DU | -
+Tính diện tích xung quanh, thể tích lăng trụ đứng tam giác, tứ giác | toan-7-2-lesson-37 | DU | -
+Giải quyết vấn đề thực tiễn thể tích, diện tích xung quanh lăng trụ đứng | toan-7-2-item-031,toan-7-2-lesson-37 | DU | -
+Nhận biết góc ở vị trí đặc biệt (hai góc kề bù, hai góc đối đỉnh) | toan-7-1-lesson-8 | DU | -
+Nhận biết tia phân giác của một góc | toan-7-1-lesson-8 | DU | -
+Nhận biết cách vẽ tia phân giác của một góc bằng dụng cụ học tập | toan-7-1-lesson-8 | DU | -
+Mô tả một số tính chất của hai đường thẳng song song | toan-7-1-lesson-10 | DU | -
+Mô tả dấu hiệu song song qua cặp góc đồng vị, so le trong | toan-7-1-lesson-9 | DU | -
+Nhận biết tiên đề Euclid về đường thẳng song song | toan-7-1-lesson-10 | DU | -
+Nhận biết định lí, chứng minh một định lí | toan-7-1-lesson-11 | DU | -
+Giải thích định lí tổng các góc trong tam giác bằng 180 độ | toan-7-1-lesson-12 | DU | -
+Nhận biết liên hệ về độ dài ba cạnh trong một tam giác | toan-7-2-lesson-33 | DU | -
+Nhận biết khái niệm hai tam giác bằng nhau | toan-7-1-lesson-13 | DU | -
+Giải thích các trường hợp bằng nhau của hai tam giác, tam giác vuông | toan-7-1-lesson-13,toan-7-1-lesson-15 | MONG | Các trường hợp c.c.c, c.g.c, g.c.g chỉ phát biểu; thêm giải thích bằng dựng hình hoặc ghép chồng, nêu phản ví dụ (góc không xen giữa)
+Mô tả tam giác cân và giải thích tính chất tam giác cân | toan-7-1-lesson-16 | MONG | Chỉ nêu hai góc đáy bằng nhau, chưa giải thích; thêm chứng minh bằng đường phân giác, c.g.c, và dấu hiệu nhận biết
+Nhận biết đường vuông góc, đường xiên, khoảng cách từ điểm đến đường thẳng; quan hệ giữa chúng | toan-7-2-lesson-32,toan-7-2-lesson-31 | DU | -
+Nhận biết đường trung trực của đoạn thẳng và tính chất cơ bản | toan-7-1-lesson-16 | DU | -
+Nhận biết các đường đặc biệt trong tam giác và sự đồng quy của chúng | toan-7-2-lesson-34,toan-7-2-lesson-35 | DU | -
+Diễn đạt lập luận và chứng minh hình học đơn giản (đoạn bằng nhau, góc bằng nhau) | toan-7-1-lesson-13,toan-7-1-lesson-14 | DU | -
+Giải quyết vấn đề thực tiễn ứng dụng hình học: đo, vẽ, tạo dựng các hình đã học | toan-7-1-lesson-13,toan-7-1-lesson-16 | MONG | Thêm bài toán đo khoảng cách có vật cản bằng tam giác bằng nhau, dựng hình theo tình huống thực
+Dùng phần mềm hỗ trợ học hình học; vẽ tia phân giác, đường trung trực, đường đặc biệt trong tam giác | toan-7-1-item-034 | MONG | Có phân giác, trung trực; thiếu hướng dẫn dựng trung tuyến, đường cao, trọng tâm, trực tâm
+Thu thập, phân loại dữ liệu theo tiêu chí từ văn bản, bảng biểu, môn học khác, thực tiễn | toan-7-1-lesson-17,toan-7-1-item-035 | DU | -
+Giải thích tính hợp lí, tính đại diện của dữ liệu (phỏng vấn, quảng cáo) | toan-7-1-lesson-17 | MONG | Có tính đại diện; thiếu ví dụ đánh giá tính hợp lí của quảng cáo và kết luận từ phỏng vấn
+Đọc và mô tả biểu đồ hình quạt tròn, biểu đồ đoạn thẳng | toan-7-1-lesson-18,toan-7-1-lesson-19 | DU | -
+Lựa chọn và biểu diễn dữ liệu vào biểu đồ hình quạt tròn (cho sẵn), biểu đồ đoạn thẳng | toan-7-1-lesson-18,toan-7-1-lesson-19 | DU | -
+Nhận biết các dạng biểu diễn khác nhau cho một tập dữ liệu | toan-7-1-lesson-19,toan-7-1-lesson-18 | MONG | Thêm bài so sánh cùng một dữ liệu trên bảng, cột, quạt tròn, đoạn thẳng và chọn dạng phù hợp
+Nhận ra vấn đề hoặc quy luật đơn giản từ biểu đồ quạt tròn, đoạn thẳng | toan-7-1-lesson-19,toan-7-1-item-035 | DU | -
+Giải quyết vấn đề đơn giản liên quan đến số liệu biểu đồ quạt tròn, đoạn thẳng | toan-7-1-lesson-18,toan-7-1-lesson-19 | DU | -
+Nhận biết liên hệ thống kê với môn học lớp 7 và thực tiễn (môi trường, y học, tài chính) | toan-7-1-item-035 | MONG | Chỉ có dân số (Địa lí); thêm ví dụ KHTN, môi trường, y học, tài chính
+Làm quen khái niệm mở đầu biến cố ngẫu nhiên và xác suất | toan-7-2-lesson-29,toan-7-2-lesson-30 | DU | -
+Nhận biết xác suất của biến cố ngẫu nhiên (lấy bóng trong túi, tung xúc xắc) | toan-7-2-lesson-30 | DU | -
+Dùng phần mềm tổ chức dữ liệu vào biểu đồ hình quạt tròn, biểu đồ đoạn thẳng | toan-7-1-lesson-18,toan-7-1-lesson-19 | THIEU | Thêm hướng dẫn dùng Excel hoặc Google Sheets vẽ biểu đồ quạt tròn, đoạn thẳng từ bảng số liệu
+HĐ tài chính: tăng, giảm theo phần trăm của mặt hàng hoặc kế hoạch sản xuất, kinh doanh | toan-7-2-item-033 | DU | -
+HĐ tài chính: làm quen giao dịch ngân hàng | toan-7-2-item-033 | MONG | Có lãi kép; thêm gửi, rút, chuyển khoản, sao kê và tính số dư
+HĐ tài chính: làm quen thuế và việc tính thuế | toan-7-2-item-033 | THIEU | Thêm hoạt động tính thuế giá trị gia tăng (VAT) trên hoá đơn và thuế theo phần trăm
+HĐ liên môn: đọc bảng biểu Lịch sử và Địa lí 7, Khoa học tự nhiên 7 | toan-7-1-item-035 | MONG | Thêm hoạt động đọc bảng khí hậu, dân số châu lục, số liệu KHTN 7
+HĐ liên môn: thu thập, biểu diễn dữ liệu vào biểu đồ quạt tròn hoặc đoạn thẳng từ tình huống thực | toan-7-1-lesson-18,toan-7-1-lesson-19 | MONG | Thêm hoạt động tự khảo sát trong lớp rồi vẽ biểu đồ quạt tròn, đoạn thẳng
+HĐ tạo dựng hình với tia phân giác, đường song song, lăng trụ đứng | toan-7-1-item-034,toan-7-2-item-035 | DU | -
+HĐ đo khoảng cách giữa hai vị trí có vật cản bằng tam giác bằng nhau | toan-7-1-lesson-14 | THIEU | Thêm hoạt động đo khoảng cách qua ao, hồ bằng dựng tam giác bằng nhau (g.c.g, c.g.c)
+HĐ thu thập vật thể dạng lăng trụ đứng và tính diện tích xung quanh | toan-7-2-item-031,toan-7-2-lesson-37 | MONG | Thêm hoạt động đo vật thật (hộp, mái nhà) và ghi bảng diện tích xung quanh

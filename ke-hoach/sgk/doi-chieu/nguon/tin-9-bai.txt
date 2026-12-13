@@ -1,0 +1,607 @@
+### tin-9-1-lesson-1 | Bài 1 Thế giới kĩ thuật số
+Kiến thức cần nhớ
+Buổi sáng, nồi cơm điện tử nhà em tự nấu xong đúng giờ đã hẹn. Đến trường, em đi qua cổng có camera. Chiều ghé siêu thị, cô thu ngân quét mã vạch là hiện ngay giá tiền. Cả ba thiết bị đều có bộ xử lí thông tin bên trong.
+**Thiết bị có gắn bộ xử lí** nhận dữ liệu vào, xử lí theo chương trình có sẵn, rồi đưa ra kết quả hoặc điều khiển bộ phận khác.
+| Nơi | Ví dụ thiết bị |
+|---|---|
+| Gia đình | Nồi cơm điện tử, máy giặt tự động, tivi thông minh |
+| Cửa hàng | Máy quét mã vạch, máy tính tiền |
+| Bệnh viện | Máy chụp cắt lớp, máy đo huyết áp điện tử |
+| Ngân hàng | Máy rút tiền tự động |
+| Nhà máy | Robot hàn, dây chuyền đóng gói tự động |
+**Khả năng của máy tính**
+- Tính toán nhanh và chính xác.
+- Lưu trữ lượng dữ liệu rất lớn.
+- Làm việc liên tục, tự động theo chương trình.
+- Kết nối với nhau để trao đổi dữ liệu đi khắp nơi.
+Nhờ đó máy tính giúp dự báo thời tiết, thiết kế máy bay, điều khiển tàu vũ trụ, phân tích ảnh chụp trong y học. Tuy vậy, máy tính làm theo chương trình do con người viết. Chương trình sai hoặc dữ liệu sai thì kết quả cũng sai.
+**Tác động của công nghệ thông tin**
+- **Giáo dục**: em học qua mạng, xem thí nghiệm mô phỏng, tra cứu kho tài liệu lớn. Mặt trái là dễ chép bài có sẵn, dễ mất tập trung.
+- **Xã hội**: mua bán, thanh toán, làm giấy tờ, họp từ xa thuận tiện hơn. Mặt trái là nguy cơ lộ thông tin cá nhân, tin giả lan nhanh, một số việc làm bị máy thay thế.
+Ví dụ
+**Ví dụ 1.** Chỉ ra bộ xử lí làm gì trong máy giặt tự động.
+Bước 1. Đầu vào: chế độ giặt em chọn và khối lượng quần áo do cảm biến đo.
+Bước 2. Xử lí: tính lượng nước và thời gian giặt.
+Bước 3. Đầu ra: mở van nước, cho động cơ quay, báo hiệu khi giặt xong.
+**Ví dụ 2.** Ngày có bão, trường cho học trực tuyến. Phân tích tác động.
+- Lợi ích: việc học không bị gián đoạn, em xem lại được bài giảng.
+- Hạn chế: nhà mất mạng hoặc thiếu thiết bị thì không học được, ngồi lâu mỏi mắt.
+- Cách khắc phục: thầy cô gửi thêm tài liệu, em nghỉ mắt giữa các tiết.
+
+### tin-9-1-lesson-2 | Bài 2 Thông tin trong giải quyết vấn đề
+Kiến thức cần nhớ
+Nhóm Bình rủ nhau đi bảo tàng vào thứ Hai. Bình đã xem giờ mở cửa trên một bài viết cũ. Đến nơi, cửa đóng kín vì bảo tàng mới đổi lịch và nghỉ thứ Hai. Cả nhóm mất một buổi sáng chỉ vì một thông tin không còn đúng.
+Khi giải quyết vấn đề, em dựa vào thông tin để quyết định. Thông tin tốt giúp quyết định hợp lí. Thông tin kém chất lượng dễ dẫn tới quyết định sai, mất thời gian, tiền bạc, có khi nguy hiểm.
+**Bốn tính chất để xét chất lượng thông tin**
+| Tính chất | Câu hỏi nên đặt ra | Ví dụ chưa đạt |
+|---|---|---|
+| Tính mới | Thông tin được cập nhật khi nào? | Giờ mở cửa đăng từ ba năm trước |
+| Tính chính xác | Có đúng sự thật không, nguồn nào đưa? | Ghi sai địa chỉ bảo tàng |
+| Tính đầy đủ | Có thiếu điều em cần để quyết định không? | Có giờ mở cửa nhưng không ghi ngày nghỉ |
+| Tính sử dụng được | Có dễ hiểu và giúp được việc của em không? | Bài viết bằng thứ tiếng em không đọc được |
+Bốn tính chất này đi cùng nhau. Một thông tin mới và đầy đủ nhưng sai thì vẫn không dùng được.
+Chất lượng thông tin còn tuỳ vào **mục đích**. Nhiệt độ của tuần trước không giúp em chọn áo cho ngày mai, nhưng lại rất hữu ích khi em làm bài thống kê thời tiết.
+Không chỉ khi tìm kiếm, em cũng cần chú ý chất lượng khi **trao đổi** thông tin. Trước khi gửi cho người khác, hãy kiểm tra xem tin của mình có đúng, đủ và còn mới không.
+Ví dụ
+**Ví dụ 1.** Minh muốn mua một máy tính xách tay để học. Xét bốn nguồn thông tin:
+- Bài đánh giá viết từ bốn năm trước: thiếu tính mới, mẫu máy đó có thể không còn bán.
+- Bài quảng cáo chỉ nói ưu điểm: thiếu tính đầy đủ.
+- Bảng thông số toàn từ chuyên môn mà Minh không hiểu: thiếu tính sử dụng được với Minh.
+- Bảng giá do cửa hàng công bố hôm nay, có ghi rõ bảo hành: đáng dùng để so sánh.
+**Ví dụ 2.** Lớp nhận tin "Ngày mai trời mưa". Tin này đã đủ để quyết định có hoãn buổi cắm trại không?
+Bước 1. Tìm điều còn thiếu: mưa ở đâu, vào lúc nào, mưa to hay nhỏ?
+Bước 2. Tìm thêm ở trang dự báo thời tiết chính thức.
+Bước 3. Tin mới là "Khu vực trường em có mưa to từ 7 đến 11 giờ". Khi đó lớp có đủ căn cứ để dời sang buổi chiều.
+
+### tin-9-1-lesson-3 | Bài 3 Thực hành: Đánh giá chất lượng thông tin
+Kiến thức cần nhớ
+Lớp 9A muốn đặt vài chậu cây trong phòng học ít nắng. Tìm trên mạng, các bạn thấy nhiều bài viết khuyên khác nhau. Nên tin bài nào? Bài thực hành này giúp em trả lời câu hỏi đó theo năm bước.
+**Bước 1. Nêu câu hỏi cần trả lời.** Cây nào sống được nơi ít nắng? Tưới bao lâu một lần? Giá khoảng bao nhiêu?
+**Bước 2. Tìm kiếm.** Dùng từ khoá ngắn, sát ý, ví dụ "cây trong nhà ít nắng". Đặt cụm từ trong ngoặc kép để tìm đúng cụm từ đó. Dùng công cụ lọc theo thời gian của máy tìm kiếm khi cần bài mới.
+**Bước 3. Ghi lại nguồn.** Ghi tên trang, tác giả, ngày đăng, địa chỉ trang.
+**Bước 4. Chấm điểm theo bốn tính chất.**
+| Tính chất | 2 điểm | 1 điểm | 0 điểm |
+|---|---|---|---|
+| Mới | Mới cập nhật | Đã vài năm | Không ghi ngày |
+| Chính xác | Có nguồn, khớp với nguồn khác | Có nguồn, chưa kiểm được | Không nguồn hoặc mâu thuẫn |
+| Đầy đủ | Trả lời hết câu hỏi | Trả lời một phần | Thiếu phần chính |
+| Sử dụng được | Dễ hiểu, làm theo được | Phải tìm hiểu thêm | Không áp dụng được |
+**Bước 5. Đối chiếu và kết luận.** So ít nhất hai nguồn độc lập. Ghi kết luận và lí do chọn.
+Điểm số giúp em so sánh, không thay cho suy nghĩ. Nguồn nào bị 0 điểm về tính chính xác thì không nên dùng, dù tổng điểm cao.
+Ví dụ
+**Ví dụ 1.** Chấm hai nguồn về cây trong nhà.
+- Nguồn 1: bài của trang khuyến nông, có tên tác giả, cập nhật năm nay, hướng dẫn ánh sáng và cách tưới, chưa có giá. Điểm: $2 + 2 + 1 + 2 = 7$.
+- Nguồn 2: bài quảng cáo của một cửa hàng, không ghi ngày, chỉ khen cây, có giá. Điểm: $0 + 1 + 1 + 1 = 3$.
+Kết luận: dùng nguồn 1 để chọn cây và cách chăm. Phần giá thì hỏi trực tiếp cửa hàng.
+**Ví dụ 2.** Nguồn A khuyên tưới cây lưỡi hổ mỗi ngày, nguồn B khuyên chờ đất khô mới tưới.
+Bước 1. Không chọn bừa, tìm thêm nguồn C có giải thích lí do.
+Bước 2. Nguồn C cho biết lá cây lưỡi hổ trữ được nước, tưới nhiều dễ thối rễ.
+Bước 3. Nguồn B và C khớp nhau, có lí do rõ ràng. Lớp chọn cách chờ đất khô mới tưới.
+
+### tin-9-1-lesson-4 | Bài 4 Một số vấn đề pháp lí về sử dụng dịch vụ Internet
+Kiến thức cần nhớ
+Một bạn trong lớp bị ghép mặt vào bức ảnh chế giễu. Ảnh được đăng lên nhóm chat, nhiều bạn chia sẻ tiếp và nói "đùa thôi mà". Việc này không chỉ kém tế nhị. Nó xâm phạm hình ảnh, danh dự của bạn ấy và có thể bị xử lí theo pháp luật.
+**Tác động tiêu cực của công nghệ số**
+- Sức khoẻ: mỏi mắt, mất ngủ, ít vận động, nghiện mạng.
+- Quan hệ: ít trò chuyện trực tiếp, bắt nạt qua mạng.
+- An toàn: lộ dữ liệu cá nhân, bị lừa đảo.
+- Xã hội: tin giả lan nhanh, rác thải điện tử tăng.
+**Một số quy định cần biết**
+- **Luật An ninh mạng**: cấm dùng mạng để lừa đảo, xúc phạm người khác, tung tin sai sự thật gây hoang mang. Bản luật mới có hiệu lực từ ngày 1/7/2026.
+- **Luật Bảo vệ dữ liệu cá nhân**: muốn thu thập, sử dụng, chia sẻ dữ liệu của người khác thì nói chung phải được người đó đồng ý.
+- **Luật Sở hữu trí tuệ**: bảo vệ quyền của tác giả đối với bài viết, ảnh, nhạc, phần mềm.
+- Luật Công nghệ thông tin năm 2006 đã được thay bằng **Luật Chuyển đổi số** từ ngày 1/7/2026.
+**Ba loại hành vi sai trên mạng**
+| Loại | Ví dụ |
+|---|---|
+| Vi phạm pháp luật | Chiếm tài khoản để lừa tiền, bịa tin xúc phạm người khác |
+| Trái đạo đức | Nhờ máy viết bài rồi nói dối thầy cô là tự làm |
+| Thiếu văn hoá | Nói tục trong bình luận, nhắn tin quấy rầy lúc nửa đêm |
+Ranh giới không phải lúc nào cũng tách bạch. Một lời bình luận thô tục là thiếu văn hoá, nếu xúc phạm nặng nề người khác thì còn vi phạm pháp luật.
+Ví dụ
+**Ví dụ 1.** Xử lí tình huống ghép ảnh ở trên.
+Bước 1. Xác định quyền bị xâm phạm: quyền đối với hình ảnh, danh dự.
+Bước 2. Xác định người có lỗi: người ghép, người đăng và cả người chia sẻ tiếp.
+Bước 3. Hành động: chụp lại làm bằng chứng, yêu cầu gỡ ảnh, báo thầy cô và bố mẹ. Người làm sai phải xin lỗi.
+**Ví dụ 2.** Nhóm em muốn chèn một bài hát vào video của lớp rồi đăng công khai.
+Bước 1. Kiểm tra bài hát có được phép dùng không.
+Bước 2. Nếu không rõ, chọn nhạc mà tác giả cho phép dùng miễn phí.
+Bước 3. Ghi tên tác giả, nguồn nhạc ở cuối video.
+
+### tin-9-1-lesson-5 | Bài 5 Tìm hiểu phần mềm mô phỏng
+Kiến thức cần nhớ
+Phi công phải biết xử lí khi một động cơ ngừng chạy. Không ai tắt động cơ thật giữa trời để tập. Họ tập trong buồng lái mô phỏng: mọi thứ diễn ra như thật, nhưng sai thì chỉ cần làm lại.
+**Phần mềm mô phỏng** là phần mềm thể hiện hoạt động của một sự vật, hiện tượng dựa trên một mô hình. Em thay đổi thông số đầu vào rồi quan sát kết quả thay đổi theo. Chính chỗ này làm nó khác với một đoạn video, vì video thì em chỉ xem được.
+**Vì sao nên dùng mô phỏng?**
+- An toàn: thử phản ứng hoá học nguy hiểm mà không sợ cháy nổ.
+- Tiết kiệm: không tốn hoá chất, thiết bị.
+- Thấy được điều khó thấy: nguyên tử quá nhỏ, hệ Mặt Trời quá lớn, cây lớn lên quá chậm.
+- Làm lại nhiều lần với các thông số khác nhau.
+**Một số phần mềm mô phỏng**
+| Phần mềm | Mô phỏng gì |
+|---|---|
+| PhET | Thí nghiệm vật lí, hoá học, sinh học, toán |
+| GeoGebra | Hình học và đồ thị của hàm số |
+| Solar System Scope | Chuyển động của các hành tinh quanh Mặt Trời |
+| Phần mềm tập lái | Lái xe, lái máy bay |
+**Hạn chế.** Mô hình luôn đơn giản hơn thực tế. Một mô phỏng vật rơi có thể bỏ qua sức cản không khí, nên kết quả khác với khi em thả chiếc lá thật. Mô phỏng hỗ trợ chứ không thay thế hoàn toàn việc thực hành thật.
+Ví dụ
+**Ví dụ 1.** Dùng mô phỏng mạch điện để xem bóng đèn sáng thế nào khi đổi số pin.
+Bước 1. Thông số đầu vào: số pin trong mạch.
+Bước 2. Lắp 1 pin, đóng công tắc, quan sát độ sáng.
+Bước 3. Thêm 1 pin nối tiếp, quan sát lại. Bóng sáng hơn.
+Kiến thức thu được: hiệu điện thế tăng thì dòng điện qua bóng tăng. Với mạch thật, dùng quá nhiều pin có thể làm cháy bóng.
+**Ví dụ 2.** Bạn Hà có hai thứ: video quay núi lửa phun và phần mềm cho chọn loại dung nham rồi xem núi lửa phun. Cái nào là mô phỏng?
+Bước 1. Hỏi: em có thay đổi được thông số không?
+Bước 2. Với video thì không. Với phần mềm thì có, và kết quả đổi theo. Vậy phần mềm là mô phỏng.
+
+### tin-9-1-lesson-6 | Bài 6 Thực hành: Khai thác phần mềm mô phỏng
+Kiến thức cần nhớ
+Hai bạn cùng mở một phần mềm mô phỏng mạch điện. Bạn thứ nhất kéo lung tung cho vui rồi tắt. Bạn thứ hai có một câu hỏi, đổi từng thông số và ghi lại. Sau 10 phút, chỉ bạn thứ hai rút ra được điều gì đó. Khác nhau ở cách làm.
+**Năm bước khai thác phần mềm mô phỏng**
+1. **Nêu câu hỏi.** Ví dụ: hiệu điện thế tăng thì dòng điện thay đổi thế nào?
+2. **Tìm hiểu màn hình.** Chỗ nào để đổi thông số, chỗ nào hiện kết quả, nút nào để làm lại từ đầu?
+3. **Thử có kế hoạch.** Mỗi lần chỉ đổi một thông số, giữ nguyên các thông số khác.
+4. **Ghi kết quả vào bảng.** Ghi cả đơn vị.
+5. **Rút ra kết luận.** So với kiến thức đã học. Nếu khác, kiểm tra và thử lại.
+**Hai phần mềm dễ dùng**
+- PhET (trang phet.colorado.edu): có nhiều mô phỏng khoa học và toán, chạy ngay trên trình duyệt, nhiều bài có tiếng Việt.
+- GeoGebra (trang geogebra.org): vẽ hình và đồ thị. Em kéo thanh trượt để đổi giá trị và xem hình đổi theo.
+**Khi báo cáo**, em nêu đủ: câu hỏi ban đầu, thông số đã đổi, bảng kết quả, kết luận và điều còn thắc mắc.
+Ví dụ
+**Ví dụ 1.** Dùng mô phỏng Định luật Ohm trong PhET. Giữ điện trở 500 Ω, lần lượt đổi hiệu điện thế.
+| Hiệu điện thế (V) | Cường độ dòng điện (mA) |
+|---|---|
+| 1,5 | 3 |
+| 3 | 6 |
+| 4,5 | 9 |
+Nhận xét: hiệu điện thế tăng 2 lần thì dòng điện tăng 2 lần, tăng 3 lần thì dòng điện tăng 3 lần.
+Kết luận: khi điện trở không đổi, cường độ dòng điện tỉ lệ thuận với hiệu điện thế.
+**Ví dụ 2.** Dùng GeoGebra xem hệ số $a$ ảnh hưởng thế nào đến đồ thị $y = ax^2$.
+Bước 1. Nhập y = a x^2 vào ô nhập, tạo thanh trượt cho a.
+Bước 2. Kéo a qua các giá trị dương. Đồ thị có bề lõm quay lên trên, a càng lớn thì đồ thị càng hẹp.
+Bước 3. Kéo a sang giá trị âm. Bề lõm quay xuống dưới.
+Kết luận: dấu của a quyết định hướng bề lõm của đồ thị.
+
+### tin-9-1-lesson-7 | Bài 7 Trình bày thông tin trong trao đổi và hợp tác
+Kiến thức cần nhớ
+Nhóm em làm dự án "Rác thải nhựa ở trường". Có bạn gửi ảnh, có bạn gửi bảng số liệu, có bạn gửi một đoạn phỏng vấn. Sau ba ngày, nhóm chat đầy tệp và không ai biết tệp nào thuộc phần nào. Nhóm cần cách trình bày thông tin gọn và dễ theo dõi.
+**Chọn hình thức theo mục đích**
+| Hình thức | Hợp khi nào |
+|---|---|
+| Sơ đồ tư duy | Gom ý tưởng, nhìn toàn cảnh, phân công việc |
+| Bài trình chiếu | Trình bày trước nhiều người theo thứ tự |
+| Biểu đồ | So sánh số liệu, thấy xu hướng tăng giảm |
+| Hình ảnh | Cho thấy hình dạng, hiện trạng |
+| Video | Cho thấy một quá trình, một thao tác |
+**Sơ đồ tư duy có đính kèm.** Nhiều phần mềm sơ đồ tư duy cho phép gắn vào mỗi nhánh một tệp văn bản, ảnh, video, trang tính hoặc đường dẫn. Lợi ích:
+- Sơ đồ vẫn gọn, chỉ hiện từ khoá.
+- Ai cần chi tiết thì mở tệp ở đúng nhánh đó.
+- Tài liệu của cả nhóm nằm ở một chỗ, không bị thất lạc.
+**Hợp tác trên tệp dùng chung.** Khi chia sẻ một sơ đồ hay bài trình chiếu trực tuyến, em chọn quyền cho người nhận:
+- Chỉ xem: dành cho người đọc kết quả.
+- Nhận xét: dành cho người góp ý.
+- Chỉnh sửa: dành cho thành viên cùng làm.
+Nhóm nên ghi rõ tên người phụ trách ở từng nhánh và hẹn thời gian hoàn thành.
+Ví dụ
+**Ví dụ 1.** Lập sơ đồ tư duy cho dự án "Rác thải nhựa ở trường".
+Bước 1. Viết chủ đề "Rác thải nhựa ở trường" ở giữa.
+Bước 2. Tạo bốn nhánh: Thực trạng, Nguyên nhân, Tác hại, Giải pháp.
+Bước 3. Đính kèm: trang tính đếm chai nhựa vào nhánh Thực trạng, bài phỏng vấn vào nhánh Nguyên nhân, ảnh vào nhánh Tác hại, video làm chậu cây từ chai nhựa vào nhánh Giải pháp.
+Bước 4. Chia sẻ cho cả nhóm với quyền chỉnh sửa.
+**Ví dụ 2.** Nhóm có số chai nhựa thu được trong 5 tuần và cách làm chậu cây từ chai. Nên trình bày thế nào?
+- Số liệu 5 tuần: dùng biểu đồ để thấy ngay tăng hay giảm.
+- Cách làm chậu: dùng video ngắn hoặc chuỗi ảnh theo từng bước.
+
+### tin-9-2-lesson-8 | Bài 8 Thực hành: Sử dụng công cụ trực quan trình bày thông tin trong trao đổi và hợp tác
+Kiến thức cần nhớ
+Nhóm em được giao báo cáo chủ đề "Gia đình em tiết kiệm điện". Nhóm có hoá đơn điện bốn tháng, vài tấm ảnh và một đoạn video ngắn. Bài thực hành này giúp nhóm biến những thứ đó thành một báo cáo dễ hiểu.
+**Nhiệm vụ 1. Lập sơ đồ tư duy**
+1. Viết chủ đề ở giữa, tạo các nhánh: Số liệu, Nguyên nhân tốn điện, Cách tiết kiệm, Kết quả.
+2. Đính kèm trang tính ghi số điện vào nhánh Số liệu, ảnh và video vào nhánh Cách tiết kiệm.
+3. Ghi tên người phụ trách ở mỗi nhánh.
+**Nhiệm vụ 2. Vẽ biểu đồ**
+1. Nhập số liệu vào trang tính, chọn vùng dữ liệu.
+2. Vào thẻ Insert, chọn loại biểu đồ. Biểu đồ đường hợp để xem xu hướng theo thời gian, biểu đồ cột hợp để so sánh.
+3. Thêm tiêu đề và đơn vị đo.
+**Nhiệm vụ 3. Làm bài trình chiếu**
+1. Tạo 5 đến 6 trang, theo thứ tự các nhánh của sơ đồ.
+2. Sao chép biểu đồ từ trang tính sang. Chèn ảnh, video bằng các lệnh trong thẻ Insert.
+3. Chia sẻ tệp để cả nhóm nhận xét, sau đó sửa lại.
+**Tự kiểm tra**
+| Câu hỏi | Đạt khi |
+|---|---|
+| Sơ đồ có gọn không? | Mỗi nhánh chỉ vài từ, tệp đính kèm mở được |
+| Biểu đồ có rõ không? | Có tiêu đề, đơn vị, đúng số liệu |
+| Trang chiếu có dễ đọc không? | Ít chữ, chữ to, tương phản với nền |
+| Cả nhóm có tham gia không? | Mỗi bạn có phần việc riêng |
+Ví dụ
+**Ví dụ 1.** Số điện nhà bạn Vy dùng trong bốn tháng:
+| Tháng | 1 | 2 | 3 | 4 |
+|---|---|---|---|---|
+| Số điện (kWh) | 180 | 170 | 150 | 135 |
+Bước 1. Vì cần xem xu hướng theo thời gian, Vy chọn biểu đồ đường.
+Bước 2. Đặt tiêu đề "Số điện gia đình dùng từ tháng 1 đến tháng 4", ghi đơn vị kWh.
+Bước 3. Viết nhận xét: từ tháng 1 đến tháng 4 giảm $180 - 135 = 45$ kWh, tức là giảm $45 : 180 = 25\%$.
+**Ví dụ 2.** Phân công cho nhóm bốn người trên một tệp trình chiếu chung.
+Bước 1. Chia trang: An làm trang 1 và 2, Bình trang 3, Chi trang 4, Dũng trang 5 và 6.
+Bước 2. Mỗi bạn chỉ sửa trang của mình. Muốn góp ý trang khác thì viết nhận xét.
+Bước 3. Cả nhóm họp 10 phút, thống nhất màu, phông chữ, rồi trình bày thử.
+
+### tin-9-2-lesson-9a | Bài 9a Sử dụng công cụ xác thực dữ liệu
+Kiến thức cần nhớ
+Cả nhà em cùng ghi khoản chi vào một bảng tính. Mẹ gõ "Ăn uống", em gõ "an uong", anh gõ "Đồ ăn". Có dòng số tiền bị gõ thành số âm. Đến cuối tháng, máy không thể cộng đúng các khoản ăn uống vì tên mỗi dòng một kiểu.
+**Xác thực dữ liệu** (Data Validation) là công cụ đặt điều kiện cho dữ liệu được nhập vào ô. Dữ liệu không thoả mãn thì máy báo lỗi.
+**Các bước trong Excel**
+1. Chọn vùng ô cần kiểm soát.
+2. Vào thẻ Data, chọn Data Validation.
+3. Ở thẻ Settings, chọn kiểu dữ liệu trong ô Allow.
+4. Nhập điều kiện rồi nháy OK.
+| Chọn trong ô Allow | Ô chỉ nhận |
+|---|---|
+| Whole number | Số nguyên trong phạm vi cho phép |
+| Decimal | Số trong phạm vi cho phép, kể cả số thập phân |
+| List | Một giá trị có trong danh sách |
+| Date | Ngày trong khoảng cho phép |
+| Text length | Văn bản có độ dài cho phép |
+**Lời nhắc và thông báo**
+- Thẻ Input Message: hiện lời nhắc khi người dùng chọn ô.
+- Thẻ Error Alert: hiện thông báo khi nhập sai. Kiểu **Stop** chặn hẳn dữ liệu sai. Kiểu Warning và Information chỉ cảnh báo, người dùng vẫn có thể giữ dữ liệu đó.
+Ví dụ
+**Ví dụ 1.** Tạo danh sách chọn cho cột Khoản chi, vùng B2 đến B50.
+Bước 1. Gõ bốn khoản Ăn uống, Điện nước, Học tập, Đi lại vào các ô F2 đến F5.
+Bước 2. Chọn vùng B2 đến B50, vào Data, chọn Data Validation.
+Bước 3. Ở ô Allow chọn List. Nháy vào ô Source rồi dùng chuột quét vùng F2 đến F5. Nháy OK.
+Kết quả: mỗi ô trong cột có mũi tên để chọn. Ai nhập cũng ra đúng một cách viết.
+**Ví dụ 2.** Cột Số tiền chỉ nhận số nguyên lớn hơn 0.
+Bước 1. Chọn vùng C2 đến C50, mở Data Validation.
+Bước 2. Ở ô Allow chọn Whole number, ở ô Data chọn greater than, nhập 0.
+Bước 3. Thử nhập -5000. Máy báo lỗi và không nhận.
+
+### tin-9-2-lesson-10a | Bài 10a Sử dụng hàm COUNTIF
+Kiến thức cần nhớ
+Bảng chi tiêu của gia đình em có 60 dòng. Mẹ hỏi: "Tháng này nhà mình chi cho ăn uống mấy lần?". Đếm bằng mắt vừa lâu vừa dễ sót. Hàm COUNTIF trả lời trong một giây.
+**Cú pháp:** `=COUNTIF(vùng, điều kiện)`
+- **Vùng**: các ô cần kiểm tra, ví dụ B2:B61.
+- **Điều kiện**: dấu hiệu để một ô được đếm.
+Kết quả là **số ô** trong vùng thoả mãn điều kiện.
+| Muốn đếm ô | Cách viết điều kiện |
+|---|---|
+| Có nội dung là Ăn uống | "Ăn uống" |
+| Bằng 100 | 100 |
+| Lớn hơn 100 | ">100" |
+| Từ 100 trở lên | ">=100" |
+| Khác 0 | "<>0" |
+| Giống nội dung ô E2 | E2 |
+**Lưu ý khi viết**
+- Văn bản và phép so sánh phải đặt trong dấu ngoặc kép.
+- Hàm không phân biệt chữ hoa, chữ thường: "ăn uống" và "Ăn uống" được coi như nhau.
+- Một số máy dùng dấu chấm phẩy thay cho dấu phẩy giữa vùng và điều kiện.
+- Khi sao chép công thức xuống dòng dưới, vùng dữ liệu có thể bị dời theo. Em chọn vùng trong công thức rồi nhấn phím F4 để cố định nó (địa chỉ tuyệt đối).
+Ví dụ
+Dùng bảng sau, số tiền tính bằng nghìn đồng:
+| Dòng | Cột A: Ngày | Cột B: Khoản chi | Cột C: Số tiền |
+|---|---|---|---|
+| 2 | 1/3 | Ăn uống | 120 |
+| 3 | 2/3 | Đi lại | 50 |
+| 4 | 3/3 | Ăn uống | 90 |
+| 5 | 4/3 | Học tập | 200 |
+| 6 | 5/3 | Ăn uống | 150 |
+**Ví dụ 1.** Nhà em chi cho ăn uống mấy lần?
+Bước 1. Vùng cần kiểm tra là cột Khoản chi: B2:B6.
+Bước 2. Viết `=COUNTIF(B2:B6, "Ăn uống")`.
+Kết quả là 3, ứng với các dòng 2, 4, 6.
+**Ví dụ 2.** Có mấy lần chi từ 150 nghìn đồng trở lên?
+Bước 1. Vùng cần kiểm tra là cột Số tiền: C2:C6.
+Bước 2. Viết `=COUNTIF(C2:C6, ">=150")`.
+Kết quả là 2, ứng với 200 và 150.
+
+### tin-9-2-lesson-11a | Bài 11a Sử dụng hàm SUMIF
+Kiến thức cần nhớ
+Em có bảng chi tiêu gia đình, muốn biết tổng tiền đã chi cho "Ăn uống" là bao nhiêu. Thay vì cộng tay từng ô, em dùng hàm SUMIF.
+- Hàm SUMIF dùng để tính tổng các giá trị trong một vùng, chỉ với những ô thỏa mãn điều kiện cho trước.
+- Cú pháp: **=SUMIF(range, criteria, [sum_range])**
+  - **range**: vùng chứa điều kiện cần kiểm tra.
+  - **criteria**: điều kiện (số, chữ, biểu thức so sánh).
+  - **sum_range**: vùng chứa giá trị cần cộng (có thể bỏ qua nếu trùng với range).
+- Điều kiện dạng chữ đặt trong dấu ngoặc kép, ví dụ "Ăn uống".
+- Điều kiện so sánh đặt trong ngoặc kép, ví dụ ">500000".
+- Khi bỏ qua sum_range, hàm cộng chính các ô trong range thỏa điều kiện.
+Ví dụ
+**Ví dụ 1.** Bảng có cột A là Loại chi (từ A2 đến A10), cột B là Số tiền (từ B2 đến B10). Tính tổng tiền loại "Ăn uống".
+Bước 1. Chọn ô cần hiện kết quả, ví dụ E2.
+Bước 2. Gõ =SUMIF(A2:A10,"Ăn uống",B2:B10).
+Bước 3. Nhấn Enter, kết quả là tổng các số tiền ở cột B ứng với ô "Ăn uống" ở cột A.
+**Ví dụ 2.** Tính tổng các khoản chi lớn hơn 500000 trong cột B.
+Bước 1. Chọn ô kết quả.
+Bước 2. Gõ =SUMIF(B2:B10,">500000").
+Bước 3. Nhấn Enter. Vì range và sum_range trùng nhau nên chỉ cần một vùng.
+
+### tin-9-2-lesson-12a | Bài 12a Sử dụng hàm IF
+Kiến thức cần nhớ
+Em hãy tưởng tượng bảng điểm của lớp: bạn nào từ 8 điểm trở lên thì ghi "Tốt", dưới 8 thì ghi "Cần cố gắng". Thay vì ngồi gõ từng ô, em có thể để máy tính tự làm bằng hàm IF.
+- Hàm IF dùng để kiểm tra một điều kiện, rồi trả về một giá trị nếu điều kiện đúng và một giá trị khác nếu điều kiện sai.
+- Cú pháp: =IF(điều_kiện, giá_trị_đúng, giá_trị_sai).
+- Điều kiện thường là phép so sánh: lớn hơn, nhỏ hơn, bằng, khác.
+- Giá trị trả về có thể là số, chữ (đặt trong dấu nháy kép) hoặc công thức khác.
+- Nếu điều kiện đúng, máy tính lấy giá trị thứ hai; nếu sai, lấy giá trị thứ ba.
+- Có thể lồng nhiều hàm IF để xử lí nhiều mức khác nhau, nhưng cần viết cẩn thận để không nhầm.
+Ví dụ
+**Ví dụ 1.** Ô C2 chứa điểm 8.5. Em muốn ghi "Đạt" nếu điểm từ 8 trở lên, ngược lại ghi "Chưa đạt".
+Bước 1. Xác định điều kiện: C2>=8.
+Bước 2. Giá trị khi đúng: "Đạt". Giá trị khi sai: "Chưa đạt".
+Bước 3. Viết công thức: =IF(C2>=8,"Đạt","Chưa đạt"). Kết quả hiện ra là Đạt.
+**Ví dụ 2.** Ô D2 chứa số lượng 3. Em muốn ghi "Có" nếu D2 lớn hơn 0, ghi "Không" nếu bằng 0.
+Bước 1. Điều kiện: D2>0.
+Bước 2. Công thức: =IF(D2>0,"Có","Không"). Kết quả là Có.
+
+### tin-9-2-lesson-13a | Bài 13a Hoàn thiện bảng tính quản lí tài chính gia đình
+Kiến thức cần nhớ
+Tình huống: Em giúp bố mẹ lập bảng tính ghi các khoản thu, chi trong tháng để biết gia đình còn lại bao nhiêu tiền.
+- Bảng tính quản lí tài chính gia đình thường có các cột: Ngày, Nội dung, Loại (Thu/Chi), Số tiền, Ghi chú.
+- Dùng công cụ xác thực dữ liệu (Data Validation) để cột Loại chỉ cho chọn Thu hoặc Chi, tránh nhập sai.
+- Dùng SUMIF để tính tổng thu, tổng chi theo từng loại.
+- Dùng COUNTIF để đếm số lần một loại giao dịch xuất hiện.
+- Dùng IF để tính số tiền còn lại: nếu tổng thu lớn hơn tổng chi thì ghi số dư, ngược lại báo thiếu.
+- Định dạng số tiền, kẻ khung, tô màu tiêu đề để bảng dễ nhìn.
+- Kiểm tra lại công thức và dữ liệu trước khi hoàn thiện.
+Ví dụ
+**Ví dụ 1.** Tính tổng chi trong tháng.
+Bước 1. Chọn ô cần hiện kết quả, ví dụ ô E2.
+Bước 2. Nhập công thức =SUMIF(C2:C20,"Chi",D2:D20).
+Bước 3. Nhấn Enter, kiểm tra kết quả đúng với dữ liệu đã nhập.
+**Ví dụ 2.** Tính số dư cuối tháng.
+Bước 1. Tính tổng thu vào ô E3 bằng =SUMIF(C2:C20,"Thu",D2:D20).
+Bước 2. Ở ô E4 nhập =IF(E3>E2,E3-E2,"Thiếu tiền").
+Bước 3. Định dạng số tiền cho các ô kết quả và lưu tệp.
+
+### tin-9-2-lesson-9b | Bài 9b Các chức năng chính của phần mềm làm video
+Kiến thức cần nhớ
+Sau chuyến tham quan bảo tàng, lớp em có 60 bức ảnh, vài đoạn phim ngắn và một bài thuyết minh đã thu. Xem rời từng tệp thì rất lộn xộn. Phần mềm làm video giúp ghép tất cả thành một video có đầu có cuối.
+**Video** là chuỗi hình ảnh hiện liên tiếp rất nhanh, thường đi kèm âm thanh. Tệp video có nhiều định dạng như mp4, avi, mov. Tệp mp4 dùng được trên hầu hết thiết bị.
+**Chức năng chính**
+| Nhóm chức năng | Làm được gì |
+|---|---|
+| Nhập dữ liệu | Đưa ảnh, đoạn phim, âm thanh vào dự án |
+| Dựng video | Sắp xếp thứ tự cảnh, đặt thời gian hiện từng cảnh |
+| Chỉnh sửa | Cắt phần thừa, chia đoạn, xoay hình, đổi màu |
+| Thêm nội dung | Thêm tiêu đề, phụ đề, âm thanh, hiệu ứng |
+| Xuất video | Tạo tệp video để phát hoặc chia sẻ |
+**Các vùng trên màn hình Video Editor**
+- **Thư viện dự án (Project library):** nơi chứa ảnh, đoạn phim đã nhập.
+- **Khung xem trước (Preview):** phát thử video đang làm.
+- **Bảng phân cảnh (Storyboard):** các cảnh xếp từ trái sang phải theo thứ tự chiếu.
+Cách làm việc: đưa tư liệu vào thư viện, kéo xuống bảng phân cảnh, chỉnh từng cảnh, xem thử rồi xuất. Phần mềm khác có thể dùng dải thời gian (timeline) thay cho bảng phân cảnh.
+**Dự án khác tệp video.** Dự án giữ các cảnh còn rời nhau nên sửa được từng cảnh. Tệp video đã ghép liền, dùng để xem và gửi.
+Ví dụ
+**Ví dụ 1.** Video về chuyến tham quan dài 60 giây, đã có một đoạn phim 20 giây. Mỗi ảnh hiện 4 giây thì cần bao nhiêu ảnh?
+Bước 1. Thời gian dành cho ảnh: $60 - 20 = 40$ giây.
+Bước 2. Số ảnh cần chọn: $40 : 4 = 10$ ảnh.
+Bước 3. Từ 60 ảnh, chọn 10 ảnh rõ nét, kể đủ chuyến đi.
+**Ví dụ 2.** Chọn chức năng cho từng nhu cầu.
+- Đoạn phim quay bị ngược chiều: xoay hình.
+- Người xem không biết cảnh ở đâu: thêm phụ đề ghi tên nơi chốn.
+- Muốn gửi cho ông bà xem trên điện thoại: xuất thành tệp mp4.
+
+### tin-9-2-lesson-10b | Bài 10b Chuẩn bị dữ liệu và dựng video
+Kiến thức cần nhớ
+Câu lạc bộ Sách nhờ em làm video 40 giây mời bạn mới tham gia. Nếu kéo ảnh vào phần mềm ngay, em dễ thiếu cảnh, thừa chữ. Nên bắt đầu từ kịch bản.
+**Các bước làm video:** lên ý tưởng và viết kịch bản, chuẩn bị dữ liệu, nhập dữ liệu rồi dựng, biên tập và xuất video.
+**Kịch bản** ghi rõ mỗi cảnh chiếu gì, có chữ hoặc lời nào, kéo dài bao lâu.
+| Cảnh | Hình ảnh | Chữ hoặc lời | Thời gian |
+|---|---|---|---|
+| 1 | Thẻ tiêu đề | Câu lạc bộ Sách | 4 giây |
+| 2 | Phim các bạn đọc sách | Mỗi tuần một cuốn sách hay | 12 giây |
+| 3 | Bốn ảnh hoạt động | Kể chuyện, vẽ bìa sách | 16 giây |
+| 4 | Ảnh phòng thư viện | Chiều thứ năm, hẹn gặp bạn | 8 giây |
+**Chuẩn bị dữ liệu**
+- Gom ảnh, phim, âm thanh vào một thư mục. Đặt tên theo cảnh, như canh2-docsach.mp4.
+- Chọn ảnh rõ nét, nên chụp ngang máy cho vừa khung hình.
+- Xin phép người có mặt trong ảnh. Ghi nguồn tư liệu lấy của người khác.
+**Dựng video trong Video Editor**
+- Tạo dự án mới và đặt tên.
+- Chọn Add để đưa ảnh, phim vào thư viện dự án.
+- Kéo từng tư liệu xuống bảng phân cảnh theo thứ tự trong kịch bản.
+- Add title card thêm thẻ tiêu đề, Duration đặt thời gian hiện của ảnh, Trim cắt ngắn đoạn phim.
+Ví dụ
+**Ví dụ 1.** Cảnh 3 dài 16 giây, có bốn ảnh. Đặt thời gian cho mỗi ảnh thế nào?
+Bước 1. Mỗi ảnh cần hiện $16 : 4 = 4$ giây.
+Bước 2. Ảnh vừa đưa vào hiện sẵn 3 giây. Bốn ảnh chỉ được 12 giây, còn thiếu 4 giây.
+Bước 3. Chọn từng ảnh, vào Duration, đổi thành 4 giây.
+**Ví dụ 2.** Đoạn phim đọc sách quay được 30 giây nhưng kịch bản chỉ cần 12 giây.
+Bước 1. Xem lại, tìm đoạn hay nhất, chẳng hạn bắt đầu từ giây 9.
+Bước 2. Dùng Trim đặt điểm đầu ở giây 9, điểm cuối ở giây $9 + 12 = 21$.
+Bước 3. Phát thử, xem hành động trong phim có bị cắt ngang không.
+
+### tin-9-2-lesson-11b | Bài 11b Thực hành: Dựng video theo kịch bản
+Kiến thức cần nhớ
+Câu lạc bộ Bóng rổ có kịch bản video 30 giây. Ảnh và phim đã xếp theo thứ tự trên bảng phân cảnh. Giờ em làm cho video dễ hiểu và sinh động hơn.
+**Các lệnh dùng trong bài**
+| Lệnh | Công dụng | Nên dùng khi |
+|---|---|---|
+| Text | Thêm phụ đề, chọn kiểu chữ, vị trí | Cần nêu tên người, nơi chốn, ý chính |
+| Motion | Cho khung hình chuyển động, như phóng to chậm | Ảnh đứng yên trông tẻ nhạt |
+| Filters | Phủ bộ lọc màu lên hình | Muốn tạo cảm giác riêng, như ảnh xưa |
+| 3D effects | Thêm hiệu ứng ba chiều vào cảnh | Có một khoảnh khắc nổi bật |
+| Background music | Thêm nhạc nền có sẵn | Cần không khí chung cho video |
+**Viết phụ đề**
+- Ngắn gọn, mỗi lần một ý, đúng chính tả.
+- Chữ nổi rõ trên nền, không che mặt người.
+- Hiện đủ lâu để người xem đọc kịp.
+**Thứ tự thực hành**
+- So thứ tự cảnh trên bảng phân cảnh với kịch bản.
+- Thêm phụ đề cho từng cảnh cần giải thích.
+- Thêm chuyển động, bộ lọc, hiệu ứng ở cảnh thật cần.
+- Thêm nhạc nền, phát thử cả video, ghi lại chỗ phải sửa.
+Ví dụ
+**Ví dụ 1.** Cảnh 2 là đoạn phim tập ném bóng dài 10 giây. Kịch bản yêu cầu phụ đề "Tập ba buổi mỗi tuần" hiện từ giây 2 tới giây 7 của cảnh.
+Bước 1. Chọn cảnh 2 trên bảng phân cảnh, chọn Text.
+Bước 2. Gõ phụ đề, chọn kiểu chữ dễ đọc, đặt ở phía dưới khung hình.
+Bước 3. Kéo hai đầu dải thời gian của chữ tới giây 2 và giây 7. Chữ hiện $7 - 2 = 5$ giây.
+Bước 4. Phát thử. Nếu chữ lẫn vào nền thì đổi kiểu chữ hoặc vị trí.
+**Ví dụ 2.** Một bản dựng có bốn cảnh, mỗi cảnh một bộ lọc và một hiệu ứng khác nhau. Người xem thấy rối mắt. Sửa thế nào?
+Bước 1. Tìm cảnh quan trọng nhất trong kịch bản, ở đây là cảnh đội nhận cúp.
+Bước 2. Giữ hiệu ứng ở cảnh đó, bỏ ở các cảnh còn lại.
+Bước 3. Dùng chung một bộ lọc cho cả video hoặc bỏ hẳn bộ lọc, để màu sắc thống nhất.
+
+### tin-9-2-lesson-12b | Bài 12b Hoàn thành việc dựng video
+Kiến thức cần nhớ
+Nhóm em đã ghép ảnh, đoạn phim và phụ đề cho video về vườn rau của trường. Xem thử thì video im lặng, chữ mỗi cảnh một kiểu. Còn thiếu âm thanh và một phong cách chung.
+**Hai loại âm thanh hay dùng**
+- **Nhạc nền** tạo không khí, thường chạy suốt video và để nhỏ.
+- **Lời thuyết minh** giải thích nội dung, phải khớp với cảnh đang hiện.
+**Các lệnh trong phần mềm Video Editor**
+| Lệnh | Công dụng |
+|---|---|
+| Background music | Chọn bản nhạc có sẵn trong phần mềm làm nhạc nền |
+| Custom audio | Thêm tệp âm thanh của em, như lời thuyết minh đã thu |
+| Themes | Chọn mẫu định dạng có sẵn cho cả video |
+| Duplicate project | Tạo bản sao dự án để thử cách khác |
+| Back up project | Tạo bản dự phòng, lưu ra nơi khác |
+Phần mềm khác có tên lệnh khác nhưng công dụng tương tự.
+**Thêm lời thuyết minh**
+- Thu lời, lưu thành tệp âm thanh.
+- Chọn Custom audio, thêm tệp vào dự án.
+- Kéo dải âm thanh tới lúc cảnh cần thuyết minh bắt đầu, bỏ phần thừa ở hai đầu.
+- Phát lại để nghe. Nếu nhạc át lời thì giảm âm lượng nhạc.
+**Bản quyền.** Chỉ dùng nhạc em được phép dùng: nhạc có sẵn trong phần mềm, nhạc tự làm hoặc nhạc có giấy phép cho dùng. Ghi nguồn ở cuối video.
+Ví dụ
+**Ví dụ 1.** Video có ba cảnh dài 8 giây, 12 giây, 10 giây. Lời thuyết minh của cảnh 2 dài 15 giây. Xử lí thế nào?
+Bước 1. Cảnh 2 chiếu từ giây 8 tới giây 20, nên đặt lời bắt đầu ở giây 8.
+Bước 2. Lời kéo tới giây $8 + 15 = 23$, lấn sang cảnh 3 mất 3 giây.
+Bước 3. Cho cảnh 2 hiện lâu thêm 3 giây nếu đó là ảnh, hoặc rút lời còn 12 giây.
+**Ví dụ 2.** Nhóm em muốn thử mẫu định dạng mới nhưng sợ hỏng bản đang có.
+Bước 1. Tạo bản sao dự án rồi áp dụng Themes trên bản sao.
+Bước 2. Cả nhóm so hai bản. Không thích thì xoá bản sao, bản gốc vẫn nguyên.
+Bước 3. Chọn xong thì tạo bản dự phòng, lưu vào USB để phòng khi máy hỏng.
+
+### tin-9-2-lesson-13b | Bài 13b Biên tập và xuất video
+Kiến thức cần nhớ
+Nhóm em dựng xong video về câu lạc bộ Tin học. Trước khi nộp, cả nhóm xem lại thì thấy một phụ đề sai chính tả và một cảnh chiếu quá lâu. Rà soát và sửa như vậy gọi là biên tập.
+**Biên tập video** là xem lại toàn bộ, đối chiếu với kịch bản rồi chỉnh sửa trước khi xuất.
+| Cần kiểm tra | Câu hỏi tự đặt ra |
+|---|---|
+| Nội dung | Đủ ý, đúng thứ tự cảnh trong kịch bản chưa? |
+| Hình ảnh | Có cảnh mờ, rung, thừa không? |
+| Chữ | Đúng chính tả, hiện đủ lâu để đọc kịp chưa? |
+| Âm thanh | Lời có rõ, có khớp với cảnh không? |
+| Nguồn | Ảnh, nhạc có được phép dùng, đã ghi nguồn chưa? |
+**Lệnh sửa hay dùng trong Video Editor**
+- **Trim:** bỏ phần thừa ở đầu hoặc cuối một đoạn phim.
+- **Split:** chia một đoạn phim thành hai đoạn.
+- **Duration:** đổi thời gian hiện của ảnh.
+**Xuất video** là tạo ra một tệp video hoàn chỉnh từ dự án. Dự án chỉ mở được bằng phần mềm làm video. Tệp mp4 thì mở được trên hầu hết điện thoại và máy tính.
+Cách làm: chọn Finish video ở góc trên bên phải, chọn chất lượng, chọn Export rồi đặt tên tệp. Chất lượng càng cao thì hình càng nét, nhưng tệp càng nặng và xuất càng lâu.
+Xuất xong, em mở tệp xem lại từ đầu tới cuối. Còn lỗi thì quay về dự án sửa rồi xuất lại.
+Ví dụ
+**Ví dụ 1.** Một đoạn phim dài 40 giây. Năm giây đầu bị rung. Từ giây 20 tới giây 25 có người đi ngang che máy. Bỏ hai chỗ đó thế nào?
+Bước 1. Chỗ rung nằm ở đầu nên dùng Trim, bỏ 5 giây.
+Bước 2. Chỗ bị che nằm ở giữa nên dùng Split hai lần, ở đầu và ở cuối chỗ bị che. Xoá mảnh giữa.
+Bước 3. Thời lượng còn lại: $40 - 5 - 5 = 30$ giây. Xem lại chỗ nối có bị giật không.
+**Ví dụ 2.** Video cần chiếu ở hội trường và gửi qua tin nhắn cho phụ huynh.
+Bước 1. Bản chiếu màn hình lớn: chọn chất lượng cao để hình không bị vỡ.
+Bước 2. Bản gửi tin nhắn: chọn chất lượng thấp hơn để tệp nhẹ, gửi nhanh.
+Bước 3. Đặt hai tên khác nhau, như CLBTin-cao.mp4 và CLBTin-nhe.mp4, để khỏi gửi nhầm.
+
+### tin-9-2-lesson-14 | Bài 14 Giải quyết vấn đề
+Kiến thức cần nhớ
+Tủ sách lớp em hay thất lạc sách. Sổ mượn ghi tay khó tra, không ai biết cuốn nào đã quá hạn. Cả lớp cần một cách giải quyết.
+**Quá trình giải quyết vấn đề**
+| Bước | Việc cần làm | Với tủ sách lớp |
+|---|---|---|
+| 1. Tìm hiểu vấn đề | Nêu rõ điều đã biết, điều cần đạt | Cần biết sách nào quá hạn, ai đang giữ |
+| 2. Phân tích vấn đề | Chia thành các việc nhỏ | Ghi lượt mượn, tìm sách quá hạn, nhắc bạn trả |
+| 3. Chọn giải pháp | So sánh các cách làm | Dùng bảng tính thay sổ giấy |
+| 4. Thực hiện | Làm theo các bước đã định | Nhập dữ liệu mỗi ngày |
+| 5. Đánh giá | Xem đã đạt mục tiêu chưa | Sau một tháng, đếm lại sách |
+**Mô tả giải pháp dưới dạng thuật toán** theo hai cách: liệt kê các bước bằng lời hoặc vẽ sơ đồ khối. Thuật toán dùng ba cấu trúc: tuần tự, rẽ nhánh, lặp.
+Trong sơ đồ khối, hình bầu dục chỉ chỗ bắt đầu và kết thúc, hình bình hành chỉ dữ liệu vào và ra, hình chữ nhật chỉ việc xử lí, hình thoi chỉ điều kiện cần kiểm tra.
+**Bước nào giao cho máy tính?** Những bước có dữ liệu rõ, quy tắc rõ và lặp lại nhiều lần: tính toán, sắp xếp, lọc, đếm. Con người đặt mục tiêu, chọn giải pháp và đánh giá kết quả.
+Ví dụ
+**Ví dụ 1.** Thuật toán tìm sách quá hạn, biết mỗi lượt được mượn 14 ngày.
+Bước 1. Nhập ngày hôm nay và danh sách các lượt mượn chưa trả.
+Bước 2. Lấy một lượt mượn, tính số ngày đã mượn.
+Bước 3. Nếu số ngày lớn hơn 14 thì ghi tên bạn mượn vào danh sách nhắc.
+Bước 4. Còn lượt mượn thì quay lại bước 2, hết thì in danh sách nhắc.
+Ở đây bước 3 là rẽ nhánh, còn bước 2 tới bước 4 tạo thành vòng lặp.
+**Ví dụ 2.** Lớp có 43 bạn đi tham quan, mỗi xe chở nhiều nhất 15 bạn. Việc nào giao cho máy?
+Bước 1. Chia việc: đếm số bạn đi, tính số xe, chọn nhà xe.
+Bước 2. Tính số xe có quy tắc rõ nên giao cho máy được: 43 chia 15 được 2 dư 13, cần 3 xe.
+Bước 3. Chọn nhà xe phải cân nhắc an toàn, giá cả, nên thầy cô và phụ huynh quyết định.
+
+### tin-9-2-lesson-15 | Bài 15 Bài toán tin học
+Kiến thức cần nhớ
+Lớp em bán bánh gây quỹ. Cuối ngày, thủ quỹ có số lượng và giá từng loại bánh, cần biết tổng tiền. Việc này giao cho máy tính được vì dữ liệu cho trước đã rõ, kết quả cần có cũng rõ và có cách tính từng bước.
+**Bài toán trong tin học** là một nhiệm vụ có thể giao cho máy tính thực hiện. Sắp xếp danh sách lớp theo tên hay tìm một số trong danh bạ cũng là bài toán tin học.
+**Xác định bài toán** là trả lời hai câu hỏi:
+- Đầu vào (input): cho trước dữ liệu gì?
+- Đầu ra (output): cần nhận được kết quả gì?
+"Chọn món ngon nhất" chưa giao cho máy được vì ngon là cảm nhận riêng. "Tìm món có nhiều phiếu bầu nhất" thì giao được.
+**Quy trình giao bài toán cho máy tính**
+| Bước | Việc làm |
+|---|---|
+| 1. Xác định bài toán | Chỉ rõ đầu vào, đầu ra |
+| 2. Xây dựng thuật toán | Nêu các bước đi từ đầu vào tới đầu ra, bằng lời hoặc sơ đồ khối |
+| 3. Viết chương trình | Diễn tả thuật toán bằng ngôn ngữ lập trình |
+| 4. Chạy thử, gỡ lỗi | Chạy với nhiều bộ dữ liệu, sửa chỗ sai |
+**Chương trình** là bản mô tả thuật toán bằng ngôn ngữ mà máy tính hiểu và thực hiện được. Con người nghĩ ra cách giải, máy tính làm theo từng lệnh.
+Ví dụ
+**Ví dụ 1.** Tìm chiều cao lớn nhất trong đội bóng rổ.
+Bước 1. Đầu vào: chiều cao của từng bạn. Đầu ra: chiều cao lớn nhất.
+Bước 2. Thuật toán: ghi chiều cao bạn đầu tiên vào Max. Lần lượt so từng bạn còn lại với Max, ai cao hơn thì thay Max bằng chiều cao của bạn đó.
+Bước 3. Viết chương trình với biến Max và một vòng lặp chứa lệnh rẽ nhánh.
+Bước 4. Chạy thử với 150, 162, 158, máy phải báo 162. Thử thêm khi bạn cao nhất đứng đầu hoặc đứng cuối danh sách.
+**Ví dụ 2.** Kiểm tra chương trình tính tiền bán bánh.
+Bước 1. Chọn dữ liệu dễ tính tay: 12 bánh mì giá 8 nghìn đồng, 20 bánh quy giá 3 nghìn đồng.
+Bước 2. Tính tay: $12 \times 8 + 20 \times 3 = 156$ nghìn đồng.
+Bước 3. So với kết quả máy in ra. Nếu khác 156 thì chương trình còn lỗi.
+
+### tin-9-2-lesson-16 | Bài 16 Thực hành: Lập chương trình máy tính
+Kiến thức cần nhớ
+Câu lạc bộ đặt in áo. Mỗi áo giá 90 nghìn đồng, đặt từ 20 áo trở lên thì mỗi áo chỉ còn 80 nghìn đồng. Em viết chương trình để nhập số áo là biết ngay số tiền.
+Bài này dùng Scratch. Tên khối có thể khác đôi chút tuỳ phiên bản.
+**Ba cấu trúc điều khiển**
+| Cấu trúc | Khi nào dùng | Khối trong Scratch |
+|---|---|---|
+| Tuần tự | Các việc làm lần lượt | Các khối ghép nối từ trên xuống |
+| Rẽ nhánh | Phải chọn theo điều kiện | nếu… thì… nếu không thì… |
+| Lặp | Một việc làm nhiều lần | lặp lại, lặp lại cho đến khi |
+**Biến** lưu dữ liệu trong lúc chương trình chạy. Đặt tên biến theo ý nghĩa, như **số áo**, **tiền**, **tổng**.
+**Thứ tự làm**
+- Viết ra giấy đầu vào, đầu ra và thuật toán trước khi kéo khối.
+- Ghép từng phần nhỏ rồi chạy thử ngay, đừng đợi xong hết.
+- Chuẩn bị vài bộ dữ liệu đã tính tay. Nhớ thử cả giá trị nằm sát mốc của điều kiện.
+Ví dụ
+**Ví dụ 1.** Chương trình tính tiền in áo.
+Bước 1. Đầu vào: số áo. Đầu ra: số tiền, tính theo nghìn đồng.
+Bước 2. Thuật toán: nhập số áo. Nếu số áo nhỏ hơn 20 thì tiền bằng số áo nhân 90, nếu không thì tiền bằng số áo nhân 80. Báo số tiền.
+Bước 3. Ghép khối theo thứ tự: khi bấm vào cờ xanh; hỏi "Đặt bao nhiêu áo?" và đợi; đặt **số áo** thành trả lời; một khối rẽ nhánh để tính **tiền**; nói **tiền**.
+Bước 4. Chạy thử: 10 áo phải ra 900, 19 áo ra 1710, 20 áo ra 1600.
+**Ví dụ 2.** Tính trung bình số bước chân mỗi ngày trong 7 ngày.
+Bước 1. Đặt **tổng** thành 0. Lệnh này đứng trước vòng lặp.
+Bước 2. Lặp lại 7 lần: hỏi số bước của một ngày rồi cộng câu trả lời vào **tổng**.
+Bước 3. Sau vòng lặp, báo kết quả **tổng** chia cho 7.
+Bước 4. Thử với 1, 2, 3, 4, 5, 6, 7. Tổng là 28, trung bình phải là 4.
+
+### tin-9-2-lesson-17 | Bài 17 Tin học và thế giới nghề nghiệp
+Kiến thức cần nhớ
+Một siêu thị gần nhà em có máy tính tiền, trang bán hàng trên mạng và áp phích quảng cáo. Phía sau những thứ đó là nhiều người làm nghề tin học.
+**Một số nhóm nghề**
+| Nhóm nghề | Công việc đặc thù | Sản phẩm chính |
+|---|---|---|
+| Phát triển phần mềm | Tìm hiểu yêu cầu, viết và kiểm thử chương trình | Ứng dụng, trang web, trò chơi |
+| Quản trị mạng, bảo mật | Lắp đặt, theo dõi mạng, ngăn tấn công | Hệ thống mạng ổn định, an toàn |
+| Phân tích dữ liệu | Thu thập, xử lí dữ liệu, tìm quy luật | Báo cáo, biểu đồ, dự báo |
+| Thiết kế đồ hoạ | Dùng phần mềm tạo hình ảnh | Áp phích, biểu trưng, giao diện |
+**Hai hướng chính**
+- **Tin học ứng dụng:** dùng thành thạo phần mềm, thiết bị có sẵn để làm tốt công việc trong một lĩnh vực. Ví dụ: thiết kế đồ hoạ, dựng video.
+- **Khoa học máy tính:** tìm hiểu nguyên lí hoạt động của máy tính, thiết kế thuật toán, tạo ra phần mềm và hệ thống mới. Ví dụ: kĩ sư phần mềm, kĩ sư trí tuệ nhân tạo.
+**Nam và nữ đều phù hợp.** Nghề tin học cần tư duy logic, kiên trì và ham học, không phụ thuộc giới tính. Bà Margaret Hamilton từng dẫn dắt nhóm viết phần mềm bay cho tàu Apollo lên Mặt Trăng.
+Ví dụ
+**Ví dụ 1.** Hà hay làm áp phích cho lớp bằng phần mềm vẽ. Tú thích tự viết trò chơi và tìm cách cho nó chạy nhanh hơn. Mỗi bạn hợp hướng nào?
+Bước 1. Xem bạn dùng công cụ có sẵn hay tạo ra công cụ mới.
+Bước 2. Hà dùng phần mềm có sẵn để tạo hình ảnh, gần với Tin học ứng dụng. Tú viết chương trình và cải tiến thuật toán, gần với Khoa học máy tính.
+**Ví dụ 2.** Tìm hiểu công việc tin học ở một bệnh viện.
+Bước 1. Đọc mục tuyển dụng trên trang web chính thức của bệnh viện.
+Bước 2. Ghi lại vị trí, việc phải làm, kĩ năng cần có.
+Bước 3. Xếp vào nhóm nghề. Người giữ cho máy tính các khoa luôn kết nối được thuộc nhóm quản trị mạng. Người thống kê số ca bệnh theo tháng thuộc nhóm phân tích dữ liệu.

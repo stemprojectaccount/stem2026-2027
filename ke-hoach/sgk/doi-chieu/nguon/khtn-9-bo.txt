@@ -1,0 +1,420 @@
+LỚP 9
+Nội dung | Yêu cầu cần đạt
+Mở đầu | - Nhận biết được một số dụng cụ và hoá chất sử dụng trong dạy học môn Khoa học tự nhiên 9.
+- Trình bày được các bước viết và trình bày báo cáo; làm được bài thuyết trình một vấn đề khoa học.
+Năng lượng cơ học
+| - Động năng và thế năng
+- Cơ năng
+- Công và công suất | - Viết được biểu thức tính động năng của vật.
+- Viết được biểu thức tính thế năng của vật ở gần mặt đất.
+- Nêu được cơ năng là tổng động năng và thế năng của vật.
+- Vận dụng khái niệm cơ năng phân tích được sự chuyển hoá năng lượng trong một số trường hợp đơn giản.
+- Phân tích ví dụ cụ thể để rút ra được: công có giá trị bằng lực nhân với quãng đường dịch chuyển theo hướng của lực, công suất là tốc độ thực hiện công.
+- Liệt kê được một số đơn vị thường dùng đo công và công suất.
+- Tính được công và công suất trong một số trường hợp đơn giản.
+Ánh sáng
+| - Sự khúc xạ
+- Sự tán sắc
+- Màu sắc
+- Lăng kính
+- Sự phản xạ toàn phần
+- Thấu kính
+- Kính lúp | - Thực hiện thí nghiệm chứng tỏ được khi truyền từ môi trường này sang môi trường khác, tia sáng có thể bị khúc xạ (bị lệch khỏi phương truyền ban đầu).
+- Nêu được chiết suất có giá trị bằng tỉ số tốc độ ánh sáng trong không khí (hoặc chân không) với tốc độ ánh sáng trong môi trường.
+- Thực hiện được thí nghiệm để rút ra và phát biểu được định luật khúc xạ ánh sáng.
+- Vận dụng được biểu thức n = sini / sinr trong một số trường hợp đơn giản.
+- Vẽ được sơ đồ đường truyền của tia sáng qua lăng kính.
+- Thực hiện thí nghiệm với lăng kính tạo được quang phổ của ánh sáng trắng qua lăng kính.
+- Giải thích được một cách định tính sự tán sắc ánh sáng Mặt Trời qua lăng kính.
+- Từ kết quả thí nghiệm truyền ánh sáng qua lăng kính, nêu được khái niệm về ánh sáng màu.
+- Nêu được màu sắc của một vật được nhìn thấy phụ thuộc vào màu sắc của ánh sáng bị vật đó hấp thụ và phản xạ.
+- Thực hiện thí nghiệm để rút ra được điều kiện xảy ra phản xạ toàn phần và xác định được góc tới hạn.
+- Giải thích được nguyên lí hoạt động của thấu kính bằng việc sử dụng sự khúc xạ của một số các lăng kính nhỏ.
+- Nêu được các khái niệm: quang tâm, trục chính, tiêu điểm chính và tiêu cự của thấu kính.
+- Tiến hành thí nghiệm rút ra được đường đi một số tia sáng qua thấu kính (tia qua quang tâm, tia song song quang trục chính).
+- Vẽ được ảnh qua thấu kính.
+- Thực hiện thí nghiệm khẳng định được: Ảnh thật là ảnh hứng được trên màn; ảnh ảo là ảnh không hứng được trên màn.
+- Vẽ được sơ đồ tỉ lệ để giải các bài tập đơn giản về thấu kính hội tụ.
+- Mô tả được cấu tạo và sử dụng được kính lúp.
+- Đo được tiêu cự của thấu kính hội tụ bằng dụng cụ thực hành.
+- Vận dụng kiến thức về sự truyền ánh sáng, màu sắc ánh sáng, giải thích được một số hiện tượng đơn giản thường gặp trong thực tế.
+Điện
+| - Điện trở
+- Định luật Ohm
+- Đoạn mạch một chiều mắc nối tiếp, mắc song song
+- Năng lượng của dòng điện và công suất điện | - Thực hiện thí nghiệm đơn giản để nêu được điện trở có tác dụng cản trở dòng điện trong mạch.
+- Nêu được (không yêu cầu thành lập): Công thức tính điện trở của một đoạn dây dẫn (theo độ dài, tiết diện, điện trở suất); công thức tính điện trở tương đương của đoạn mạch một chiều nối tiếp, song song.
+- Sử dụng công thức đã cho để tính được điện trở của một đoạn dây dẫn, điện trở tương đương của đoạn mạch một chiều nối tiếp, song song trong một số trường hợp đơn giản.
+- Thực hiện thí nghiệm để xây dựng được định luật Ohm: cường độ dòng điện đi qua một đoạn dây dẫn tỉ lệ thuận với hiệu điện thế giữa hai đầu đoạn dây và tỉ lệ nghịch với điện trở của nó.
+- Thực hiện thí nghiệm để rút ra được: Trong đoạn mạch điện mắc nối tiếp, cường độ dòng điện là như nhau cho mọi điểm; trong đoạn mạch điện mắc song song, tổng cường độ dòng điện trong các nhánh bằng cường độ dòng điện chạy trong mạch chính.
+- Tính được cường độ dòng điện trong đoạn mạch một chiều mắc nối tiếp, mắc song song, trong một số trường hợp đơn giản.
+- Nêu được công suất điện định mức của dụng cụ điện (công suất mà dụng cụ tiêu thụ khi hoạt động bình thường).
+- Lấy ví dụ để chứng tỏ được dòng điện có năng lượng.
+- Tính được năng lượng của dòng điện và công suất điện trong trường hợp đơn giản.
+- Lắp được mạch điện và đo được giá trị cường độ dòng điện trong một đoạn mạch điện mắc nối tiếp.
+- Lắp được mạch điện và đo được giá trị cường độ dòng điện trong một đoạn mạch điện mắc song song.
+Điện từ
+| - Cảm ứng điện từ
+- Nguyên tắc tạo ra dòng điện xoay chiều
+- Tác dụng của dòng điện xoay chiều | - Thực hiện thí nghiệm để rút ra được: Khi số đường sức từ xuyên qua tiết diện của cuộn dây dẫn kín biến thiên thì trong cuộn dây đó xuất hiện dòng điện cảm ứng.
+- Thực hiện thí nghiệm để nêu được nguyên tắc tạo ra dòng điện xoay chiều (dòng điện luân phiên đổi chiều).
+- Lấy được ví dụ chứng tỏ dòng điện xoay chiều có tác dụng nhiệt, phát sáng, tác dụng từ, tác dụng sinh lí.
+Năng lượng với cuộc sống
+| - Vòng năng lượng trên Trái Đất
+- Năng lượng hoá thạch
+- Năng lượng tái tạo | - Dựa vào ảnh (hoặc hình vẽ) mô tả vòng năng lượng trên Trái Đất để rút ra được: năng lượng của Trái Đất đến từ Mặt Trời.
+- Nêu được sơ lược ưu điểm và nhược điểm của năng lượng hoá thạch.
+- Lấy được ví dụ chứng tỏ việc đốt cháy các nhiên liệu hoá thạch có thể gây ô nhiễm môi trường.
+- Thảo luận để chỉ ra được giá nhiên liệu phụ thuộc vào chi phí khai thác nó.
+- Nêu được sơ lược ưu điểm và nhược điểm của một số dạng năng lượng tái tạo (năng lượng Mặt Trời, năng lượng từ gió, năng lượng từ sóng biển, năng lượng từ dòng sông).
+- Thảo luận để nêu được một số biện pháp sử dụng hiệu quả năng lượng và bảo vệ môi trường.
+Kim loại
+| - Tính chất chung của kim loại | - Nêu được tính chất vật lí của kim loại.
+- Trình bày được tính chất hoá học cơ bản của kim loại: Tác dụng với phi kim (oxygen, lưu huỳnh, chlorine), nước hoặc hơi nước, dung dịch hydrochloric acid (axit clohiđric), dung dịch muối.
+- Mô tả được một số khác biệt về tính chất giữa các kim loại thông dụng (nhôm, sắt, vàng...).
+- Dãy hoạt động hoá học | - Tiến hành được một số thí nghiệm hoặc mô tả được thí nghiệm (qua hình vẽ hoặc học liệu điện tử thí nghiệm) khi cho kim loại tiếp xúc với nước, hydrochloric acid...
+- Nêu được dãy hoạt động hoá học (K, Na, Ca, Mg, Al, Zn, Fe, Pb, H, Cu, Ag, Au).
+- Trình bày được ý nghĩa của dãy hoạt động hoá học.
+- Tách kim loại và việc sử dụng hợp kim | - Nêu được phương pháp tách kim loại theo mức độ hoạt động hoá học của chúng.
+- Trình bày được quá trình tách một số kim loại có nhiều ứng dụng, như:
++ Tách sắt ra khỏi iron(III) oxide (sắt(III) oxit) bởi carbon oxide (oxit cacbon);
++ Tách nhôm ra khỏi aluminium oxide (nhôm oxit) bởi phản ứng điện phân;
++ Tách kẽm khỏi zinc sulfide (kẽm sunfua) bởi oxygen và carbon (than)
+- Nêu được khái niệm hợp kim.
+- Giải thích vì sao trong một số trường hợp thực tiễn, kim loại được sử dụng dưới dạng hợp kim;
+- Nêu được thành phần, tính chất đặc trưng của một số hợp kim phổ biến, quan trọng, hiện đại.
+- Trình bày được các giai đoạn cơ bản sản xuất gang và thép trong lò cao từ nguồn quặng chứa iron (III) oxide.
+Sự khác nhau cơ bản giữa phi kim và kim loại | - Nêu được ứng dụng của một số đơn chất phi kim thiết thực trong cuộc sống (than, lưu huỳnh, khí chlorine...).
+- Chỉ ra được sự khác nhau cơ bản về một số tính chất giữa phi kim và kim loại: Khả năng dẫn điện, nhiệt độ nóng chảy, nhiệt độ sôi, khối lượng riêng; khả năng tạo ion dương, ion âm; phản ứng với oxygen tạo oxide acid, oxide base.
+Khai thác tài nguyên từ vỏ Trái đất
+- Sơ lược về hoá học vỏ Trái Đất và khai thác tài nguyên từ vỏ Trái Đất | - Nêu được hàm lượng các nguyên tố hoá học chủ yếu trong vỏ Trái Đất.
+- Phân loại được các dạng chất chủ yếu trong vỏ Trái Đất (oxide, muối, ...).
+- Trình bày được những lợi ích cơ bản về kinh tế, xã hội từ việc khai thác vỏ Trái Đất (nhiên liệu, vật liệu, nguyên liệu); lợi ích của sự tiết kiệm và bảo vệ nguồn tài nguyên, sử dụng vật liệu tái chế, ... phục vụ cho sự phát triển bền vững.
+- Khai thác đá vôi | - Trình bày được nguồn đá vôi, thành phần chính của đá vôi trong tự nhiên; các ứng dụng từ đá vôi: sản phẩm đá vôi nghiền, calcium oxide, calcium hydroxide, nguyên liệu sản xuất xi măng.
+- Công nghiệp silicate | - Nêu được một số ứng dụng quan trọng của silicon (silic) và hợp chất của silicon.
+- Trình bày được sơ lược ngành công nghiệp silicate.
+- Mô tả được các công đoạn chính sản xuất đồ gốm, thuỷ tinh, xi măng.
+- Khai thác nhiên liệu hoá thạch | - Nêu được khái niệm nhiên liệu hoá thạch.
+- Trình bày được lợi ích của việc sử dụng nhiên liệu hoá thạch và thực trạng của việc khai thác nhiên liệu hoá thạch hiện nay.
+- Nêu được một số giải pháp hạn chế việc sử dụng nhiên liệu hoá thạch
+- Nguồn carbon. Chu trình carbon và sự ấm lên toàn cầu | - Nêu được một số dạng tồn tại phổ biến của nguyên tố carbon trong tự nhiên (than, kim cương, carbon dioxide, các muối carbonate, các hợp chất hữu cơ).
+- Trình bày được sản phẩm và sự phát năng lượng từ quá trình đốt cháy than, các hợp chất hữu cơ; chu trình carbon trong tự nhiên và vai trò của carbon dioxide trong chu trình đó.
+- Trình bày được nguồn gốc tự nhiên và nguồn gốc nhân tạo của methane (metan).
+- Nêu được khí carbon dioxide và methane là nguyên nhân chính gây hiệu ứng nhà kính, sự ấm lên toàn cầu
+- Trình bày được những bằng chứng của biến đổi khí hậu, thời tiết do tác động của sự ấm lên toàn cầu trong thời gian gần đây; những dự đoán về các tác động tiêu cực trước mắt và lâu dài.
+- Nêu được được một số biện pháp giảm lượng khí thải carbon dioxide ở trong nước và ở phạm vi toàn cầu.
+Giới thiệu về chất hữu cơ | - Nêu được khái niệm hợp chất hữu cơ, hoá học hữu cơ.
+- Nêu được khái niệm công thức phân tử, công thức cấu tạo và ý nghĩa của nó; đặc điểm cấu tạo hợp chất hữu cơ.
+- Phân biệt được chất vô cơ hay hữu cơ theo công thức phân tử.
+- Trình bày được sự phân loại sơ bộ hợp chất hữu cơ gồm hydrocarbon (hiđrocacbon) và dẫn xuất của hydrocarbon.
+Hydrocarbon (hiđrocacbon) và nguồn nhiên liệu
+| - Hydrocarbon
++ Alkane (ankan) | - Nêu được khái niệm hydrocarbon, alkane.
+- Viết được công thức cấu tạo và gọi tên được một số alkane (ankan) đơn giản và thông dụng (C1 - C4).
+- Viết được phương trình hoá học phản ứng đốt cháy của butane.
+- Tiến hành được (hoặc quan sát qua học liệu điện tử) thí nghiệm đốt cháy butane từ đó rút ra được tính chất hoá học cơ bản của alkane.
+- Trình bày được ứng dụng làm nhiên liệu của alkane trong thực tiễn.
++ Alkene (Anken) | - Nêu được khái niệm về alkene.
+- Viết được công thức cấu tạo và nêu được tính chất vật lí của ethylene.
+- Trình bày được tính chất hoá học của ethylene (phản ứng cháy, phản ứng làm mất màu nước bromine (nước brom), phản ứng trùng hợp. Viết được các phương trình hoá học xảy ra.
+- Tiến hành được thí nghiệm (hoặc quan sát thí nghiệm) của ethylene: phản ứng đốt cháy, phản ứng làm mất màu nước bromine, quan sát và giải thích được tính chất hoá học cơ bản của alkene.
+- Trình bày được một số ứng dụng của ethylene: tổng hợp ethylic alcohol, tổng hợp nhựa polyethylene (PE).
+- Nguồn nhiên liệu | - Nêu được khái niệm, thành phần, trạng thái tự nhiên của dầu mỏ, khí thiên nhiên và khí mỏ dầu.
+- Trình bày được phương pháp khai thác dầu mỏ, khí thiên nhiên và khí mỏ dầu; một số sản phẩm chế biến từ dầu mỏ; ứng dụng của dầu mỏ và khí thiên nhiên (là nguồn nhiên liệu và nguyên liệu quý trong công nghiệp).
+- Nêu được khái niệm về nhiên liệu, các dạng nhiên liệu phổ biến (rắn, lỏng, khí).
+- Trình bày được cách sử dụng nhiên liệu (gas, dầu hỏa, than...), từ đó có cách ứng xử thích hợp đối với việc sử dụng nhiên liệu (gas, xăng, dầu hỏa, than...) trong cuộc sống.
+Ethylic alcohol (ancol etylic) và acetic acid (axit axetic)
+| - Ethylic alcohol | - Viết được công thức phân tử, công thức cấu tạo và nêu được đặc điểm cấu tạo của ethylic alcohol.
+- Quan sát mẫu vật hoặc hình ảnh, trình bày được một số tính chất vật lí của ethylic alcohol: trạng thái, màu sắc, mùi vị, tính tan, khối lượng riêng, nhiệt độ sôi.
+- Nêu được khái niệm và ý nghĩa của độ cồn.
+- Trình bày được tính chất hoá học của ethylic alcohol: phản ứng cháy, phản ứng với natri.
+Viết được các phương trình hoá học xảy ra.
+- Tiến hành được (hoặc quan sát qua video) thí nghiệm phản ứng cháy, phản ứng với natri của ethylic alcohol, nêu và giải thích hiện tượng thí nghiệm, nhận xét và rút ra kết luận về tính chất hoá học cơ bản của ethylic alcohol.
+- Trình bày được phương pháp điều chế ethylic alcohol từ tinh bột và từ ethylene.
+- Nêu được ứng dụng của ethylic alcohol (dung môi, nhiên liệu,...).
+- Trình bày được tác hại của việc lạm dụng rượu bia.
+- Acetic acid | - Quan sát mô hình hoặc hình vẽ, viết được công thức phân tử, công thức cấu tạo; nêu được đặc điểm cấu tạo của acid acetic.
+- Quan sát mẫu vật hoặc hình ảnh, trình bày được một số tính chất vật lí của acetic acid: trạng thái, màu sắc, mùi vị, tính tan, khối lượng riêng, nhiệt độ sôi.
+- Trình bày được phương pháp điều chế acetic acid bằng cách lên men ethylic alcohol.
+- Trình bày được tính chất hoá học của acetic acid: phản ứng với quỳ tím, đá vôi, kim loại, oxide kim loại, base, phản ứng cháy, phản ứng ester hoá. Viết được các phương trình hoá học xảy ra.
+- Tiến hành được (hoặc quan sát qua video) thí nghiệm của acid acetic (phản ứng với quỳ tím, đá vôi, kim loại, oxide kim loại, base, phản ứng cháy, phản ứng ester hoá), nhận xét, rút ra được tính chất hoá học cơ bản của acetic acid.
+- Nêu được khái niệm ester và phản ứng ester hoá.
+- Trình bày được ứng dụng của acetic acid (làm nguyên liệu, làm giấm).
+Lipid (Lipit) -Carbohydrate (cacbohiđrat) - Protein
+| - Lipid (lipid) và chất béo | - Nêu được khái niệm lipid, khái niệm chất béo, trạng thái thiên nhiên, công thức tổng quát của chất béo đơn giản là (R-COO)3C3H5, đặc điểm cấu tạo.
+- Trình bày được tính chất vật lí của chất béo (trạng thái, tính tan) và tính chất hoá học (phản ứng xà phòng hoá). Viết được phương trình hoá học xảy ra.
+- Nêu được vai trò của lipid tham gia vào cấu tạo tế bào và tích lũy năng lượng trong cơ thể.
+- Trình bày được ứng dụng của chất béo và đề xuất biện pháp sử dụng chất béo cho phù hợp trong việc ăn uống hàng ngày để có cơ thể khoẻ mạnh, tránh được bệnh béo phì.
+- Carbohydrate (cacbohiđrat)
++ Glucose (glucozơ) và saccharose (saccarozơ) | - Nêu được thành phần nguyên tố, công thức chung của carbohydrate.
+- Nêu được công thức phân tử, trạng thái tự nhiên, tính chất vật lí (trạng thái, màu sắc, mùi, vị, tính tan, khối lượng riêng) của glucose và saccharose.
+- Trình bày được tính chất hoá học của glucose (phản ứng tráng bạc, phản ứng lên men rượu), của saccharose (phản ứng thuỷ phân có xúc tác axit hoặc enzyme). Viết được các phương trình hoá học xảy ra dưới dạng công thức phân tử.
+- Tiến hành được thí nghiệm (hoặc quan sát thí nghiệm) phản ứng tráng bạc của glucose.
+- Trình bày được vai trò và ứng dụng của glucose (chất dinh dưỡng quan trọng của nguời và động vật) và của saccharose (nguyên liệu quan trọng trong công nghiệp thực phẩm). Ý thức được tầm quan trọng của việc sử dụng hợp lí saccharose. Nhận biết được các loại thực phẩm giàu saccharose và hoa quả giàu glucose.
++ Tinh bột và cellulose (xenlulozơ) | - Nêu được trạng thái tự nhiên, tính chất vật lí của tinh bột và cellulose.
+- Trình bày được tính chất hoá học của tinh bột và cellulose (xenlulozơ): phản ứng thuỷ phân; hồ tinh bột có phản ứng màu với iodine (iot). Viết được các phương trình hoá học của phản ứng thuỷ phân dưới dạng công thức phân tử.
+- Tiến hành được (hoặc quan sát qua video) thí nghiệm phản ứng thuỷ phân; phản ứng màu với iodine; nêu được hiện tượng thí nghiệm, nhận xét và rút ra kết luận về tính chất hoá học của tinh bột và cellulose (xenlulozơ).
+- Trình bày được ứng dụng của tinh bột và cellulose trong đời sống và sản xuất, sự tạo thành tinh bột, cellulose và vai trò của chúng trong cây xanh.
+- Nêu được tầm quan trọng của sự tạo thành tinh bột, cellulose trong cây xanh.
+- Nhận biết được các loại lương thực, thực phẩm giàu tinh bột và biết cách sử dụng hợp lí tinh bột.
+- Protein | - Nêu được khái niệm, đặc điểm cấu tạo phân tử (do nhiều amino acid tạo nên, liên kết peptit) và khối lượng phân tử của protein.
+- Trình bày được tính chất hoá học của protein: Phản ứng thuỷ phân có xúc tác acid, base hoặc enzyme, bị đông tụ khi có tác dụng của acid, base hoặc nhiệt độ; dễ bị phân huỷ khi đun nóng mạnh.
+- Tiến hành được (hoặc quan sát qua video) thí nghiệm của protein: bị đông tụ khi có tác dụng của HCl, nhiệt độ, dễ bị phân huỷ khi đun nóng mạnh.
+- Phân biệt được protein (len lông cừu, tơ tằm) với chất khác (tơ nylon).
+- Trình bày được vai trò của protein đối với cơ thể con người.
+Polymer (polime) | - Nêu được khái niệm polymer, monomer, mắt xích..., cấu tạo, phân loại polymer (polymer thiên nhiên và polymer tổng hợp).
+- Trình bày được tính chất vật lí chung của polymer (trạng thái, khả năng tan).
+- Viết được các phương trình hoá học của phản ứng điều chế PE, PP từ các monomer.
+- Nêu được khái niệm chất dẻo, tơ, cao su, vật liệu composite và cách sử dụng, bảo quản một số vật dụng làm bằng chất dẻo, tơ, cao su trong gia đình an toàn, hiệu quả.
+- Trình bày được ứng dụng của polyethylene; vấn đề ô nhiễm môi trường khi sử dụng polymer không phân huỷ sinh học (polyethylene) và các cách hạn chế gây ô nhiễm môi trường khi sử dụng vật liệu polymer trong đời sống.
+Hiện tượng di truyền
+| - Khái niệm di truyền, khái niệm biến dị
+- Gene | - Nêu được khái niệm di truyền, khái niệm biến dị.
+- Nêu được gene quy định di truyền và biến dị ở sinh vật, qua đó gene được xem là trung tâm của di truyền học.
+Mendel và khái niệm nhân tố di truyền (gene)
+| - Phương pháp nghiên cứu di truyền của Mendel
+- Thuật ngữ, kí hiệu
+- Lai 1 cặp tính trạng
+- Lai 2 cặp tính trạng | - Nêu được ý tưởng của Mendel là cơ sở cho những nghiên cứu về nhân tố di truyền (gene).
+- Dựa vào thí nghiệm lai một cặp tính trạng, nêu được các thuật ngữ trong nghiên cứu các quy luật di truyền: tính trạng, nhân tố di truyền, cơ thể thuần chủng, cặp tính trạng tương phản, tính trạng trội, tính trạng lặn, kiểu hình, kiểu gene, allele (alen), dòng thuần.
+- Phân biệt, sử dụng được một số kí hiệu trong nghiên cứu di truyền học (P, F1, F2, ...).
+- Dựa vào công thức lai 1 cặp tính trạng và kết quả lai trong thí nghiệm của Mendel, phát biểu được quy luật phân li; giải thích được kết quả thí nghiệm theo Mendel.
+- Trình bày được thí nghiệm lai phân tích. Nêu được vai trò của phép lai phân tích.
+- Dựa vào công thức lai 2 cặp tính trạng và kết quả lai trong thí nghiệm của Mendel, phát biểu được quy luật phân li độc lập và tổ hợp tự do. Giải thích được kết quả thí nghiệm theo Mendel.
+Từ gene đến protein
+| - Bản chất hoá học của gene
+- Đột biến gen | - Nêu được khái niệm nucleic acid. Kể tên được các loại nucleic acid: DNA (Deoxyribonucleic acid) và RNA (Ribonucleic acid).
+- Thông qua hình ảnh, mô tả được DNA có cấu trúc xoắn kép, gồm các đơn phân là 4 loại nucleotide, các nucleotide liên kết giữa 2 mạch theo nguyên tắc bổ sung.
+- Nêu được chức năng của DNA trong việc lưu giữ, bảo quản, truyền đạt thông tin di truyền.
+- Giải thích được vì sao chỉ từ 4 loại nucleotide nhưng tạo ra được sự đa dạng của phân tử DNA.
+- Trình bày được RNA có cấu trúc 1 mạch, chứa 4 loại ribonucleotide.
+- Phân biệt được các loại RNA dựa vào chức năng.
+- Nêu được khái niệm gene.
+- Phát biểu được khái niệm đột biến gene. Lấy được ví dụ minh hoạ. Trình bày được ý nghĩa và tác hại của đột biến gene.
+- Nêu được sơ lược về tính đặc trưng cá thể của hệ gene và một số ứng dụng của phân tích DNA trong xác định huyết thống, truy tìm tội phạm,...
+- Quá trình tái bản DNA | - Quan sát hình ảnh (hoặc sơ đồ), mô tả sơ lược quá trình tái bản của DNA gồm các giai đoạn: tháo xoắn tách hai mạch đơn, các nucleotide tự do trong môi trường tế bào kết hợp 2 mạch đơn theo nguyên tắc bổ sung. Kết quả tạo 2 DNA con giống DNA mẹ, từ đó nêu được ý nghĩa di truyền của tái bản DNA.
+- Quá trình phiên mã | - Dựa vào sơ đồ, hình ảnh quá trình phiên mã, nêu được khái niệm phiên mã.
+- Quá trình dịch mã | - Nêu được khái niệm mã di truyền, giải thích được từ 4 loại nucleotide tạo ra được sự đa dạng của mã di truyền; nêu được ý nghĩa của đa dạng mã di truyền, mã di truyền quy định thành phần hoá học và cấu trúc của protein.
+- Dựa vào sơ đồ hoặc hình ảnh quá trình dịch mã, nêu được khái niệm dịch mã.
+- Từ gene đến tính trạng | - Dựa vào sơ đồ, nêu được mối quan hệ giữa DNA - RNA - protein - tính trạng thông qua phiên mã, dịch mã và ý nghĩa di truyền của mối quan hệ này.
+- Vận dụng kiến thức “từ gene đến tính trạng”, nêu được cơ sở của sự đa dạng về tính trạng của các loài.
+Nhiễm sắc thể
+| - Khái niệm nhiễm sắc thể
+- Cấu trúc nhiễm sắc thể
+- Đặc trưng bộ nhiễm sắc thể
+- Bộ nhiễm sắc thể: lưỡng bội, đơn bội
+- Đột biến nhiễm sắc thể | - Nêu được khái niệm nhiễm sắc thể. Lấy được ví dụ chứng minh mỗi loài có bộ nhiễm sắc thể đặc trưng.
+- Mô tả được hình dạng nhiễm sắc thể thông qua hình vẽ nhiễm sắc thể ở kì giữa với tâm động, các cánh.
+- Dựa vào hình ảnh (hoặc mô hình, học liệu điện tử) mô tả được cấu trúc nhiễm sắc thể có lõi là DNA và cách sắp xếp của gene trên nhiễm sắc thể.
+- Phân biệt được bộ nhiễm sắc thể lưỡng bội, đơn bội. Lấy được ví dụ minh hoạ.
+- Nêu được khái niệm đột biến nhiễm sắc thể. Lấy được ví dụ minh hoạ. Trình bày được ý nghĩa và tác hại của đột biến nhiễm sắc thể.
+- Quan sát được tiêu bản nhiễm sắc thể dưới kính hiển vi.
+Di truyền nhiễm sắc thể
+| - Nguyên phân
+- Giảm phân
+- Cơ chế xác định giới tính
+- Di truyền liên kết | - Dựa vào hình vẽ (hoặc sơ đồ, học liệu điện tử) về quá trình nguyên phân nêu được khái niệm nguyên phân.
+- Dựa vào hình vẽ (hoặc sơ đồ, học liệu điện tử) về quá trình giảm phân nêu được khái niệm giảm phân.
+- Phân biệt được nguyên phân và giảm phân; nêu được ý nghĩa của nguyên phân, giảm phân trong di truyền và mối quan hệ giữa hai quá trình này trong sinh sản hữu tính.
+- Nêu được nhiễm sắc thể vừa là vật chất mang thông tin di truyền vừa là đơn vị truyền đạt vật chất di truyền qua các thế hệ tế bào và cơ thể.
+- Trình bày được cơ chế biến dị tổ hợp thông qua sơ đồ đơn giản về quá trình giảm phân và thụ tinh (minh hoạ bằng sơ đồ lai 2 cặp gene).
+- Trình bày được các ứng dụng và lấy được ví dụ của nguyên phân và giảm phân trong thực tiễn.
+- Nêu khái niệm nhiễm sắc thể giới tính và nhiễm sắc thể thường.
+- Trình bày được cơ chế xác định giới tính. Nêu được một số yếu tố ảnh hưởng đến sự phân hoá giới tính.
+- Dựa vào sơ đồ phép lai trình bày được khái niệm di truyền liên kết và phân biệt với quy luật phân li độc lập. Nêu được một số ứng dụng về di truyền liên kết trong thực tiễn.
+Di truyền học với con người
+| - Tính trạng ở người
+- Bệnh và tật di truyền ở người | - Nêu được một số ví dụ về tính trạng ở người.
+- Nêu được khái niệm về bệnh và tật di truyền ở người.
+- Trình bày được một số tác nhân gây bệnh di truyền như: các chất phóng xạ từ các vụ nổ, thử vũ khí hạt nhân, hoá chất do công nghiệp, thuốc trừ sâu, diệt cỏ.
+- Kể tên được một số hội chứng và bệnh di truyền ở người (Down (Đao), Turner (Tơcnơ), bệnh câm điếc bẩm sinh, bạch tạng).
+- Dựa vào ảnh (hoặc học liệu điện tử) kể tên được một số tật di truyền ở người (hở khe môi, hàm; dính ngón tay).
+- Tìm hiểu được một số bệnh di truyền ở địa phương.
+- Di truyền học với hôn nhân | - Nêu được vai trò của di truyền học với hôn nhân và trình bày được quan điểm về lựa chọn giới tính trong sinh sản ở người. Nêu được ý nghĩa của việc cấm kết hôn gần huyết thống.
+- Tìm hiểu được tuổi kết hôn ở địa phương.
+Ứng dụng công nghệ di truyền vào đời sống | - Nêu được một số ứng dụng công nghệ di truyền trong y học, pháp y, làm sạch môi trường, nông nghiệp, an toàn sinh học.
+- Nêu được một số vấn đề về đạo đức sinh học trong nghiên cứu và ứng dụng công nghệ di truyền.
+- Tìm hiểu được một số sản phẩm ứng dụng công nghệ di truyền tại địa phương.
+Tiến hoá
+| - Khái niệm tiến hoá | - Phát biểu được khái niệm tiến hoá.
+- Chọn lọc nhân tạo | - Phát biểu được khái niệm chọn lọc nhân tạo.
+- Trình bày được một số bằng chứng của quá trình chọn lọc do con người tiến hành đưa đến sự đa dạng và thích nghi của các loài vật nuôi và cây trồng từ vài dạng hoang dại ban đầu.
+- Chọn lọc tự nhiên | - Phát biểu được khái niệm chọn lọc tự nhiên. Dựa vào các hình ảnh hoặc sơ đồ, mô tả được quá trình chọn lọc tự nhiên.
+- Thông qua phân tích các ví dụ về tiến hoá thích nghi, chứng minh được vai trò của chọn lọc tự nhiên đối với sự hình thành đặc điểm thích nghi và đa dạng của sinh vật.
+- Cơ chế tiến hoá | - Nêu được quan điểm của Lamark về cơ chế tiến hoá.
+- Trình bày được quan điểm của Darwin về cơ chế tiến hoá.
+- Trình bày được một số luận điểm về tiến hoá theo quan niệm của thuyết tiến hoá tổng hợp hiện đại (cụ thể: nguồn biến dị di truyền của quần thể, các nhân tố tiến hoá, cơ chế tiến hoá lớn).
+- Sự phát sinh và phát triển sự sống trên Trái Đất | - Dựa vào sơ đồ, trình bày được khái quát sự phát triển của thế giới sinh vật trên Trái Đất; nguồn gốc xuất hiện của sinh vật nhân thực từ sinh vật nhân sơ; sự xuất hiện và sự đa dạng hoá của sinh vật đa bào.
+- Dựa vào sơ đồ, trình bày được khái quát sự hình thành loài người.
+VI. PHƯƠNG PHÁP GIÁO DỤC
+1. Định hướng chung
+Phương pháp giáo dục môn Khoa học tự nhiên được thực hiện theo các định hướng chung sau đây:
+a) Phát huy tính tích cực, chủ động, sáng tạo của học sinh; tránh áp đặt một chiều, ghi nhớ máy móc; bồi dưỡng năng lực tự chủ và tự học để học sinh có thể tiếp tục tìm hiểu, mở rộng vốn tri thức, tiếp tục phát triển sau khi tốt nghiệp trung học cơ sở.
+b) Rèn luyện kĩ năng vận dụng kiến thức khoa học tự nhiên để phát hiện và giải quyết các vấn đề trong thực tiễn; khuyến khích và tạo điều kiện cho học sinh được trải nghiệm, sáng tạo trên cơ sở tổ chức cho học sinh tham gia các hoạt động học tập, tìm tòi, khám phá, vận dụng kiến thức, kĩ năng.
+c) Vận dụng các phương pháp giáo dục một cách linh hoạt, sáng tạo, phù hợp với mục tiêu, nội dung giáo dục, đối tượng học sinh và điều kiện cụ thể. Tùy theo yêu cầu cần đạt, giáo viên có thể sử dụng phối hợp nhiều phương pháp dạy học trong một chủ đề. Các phương pháp dạy học truyền thống (thuyết trình, đàm thoại,...) được sử dụng theo hướng phát huy tính tích cực, chủ động của học sinh. Tăng cường sử dụng các phương pháp dạy học hiện đại đề cao vai trò chủ thể học tập của học sinh (dạy học thực hành, dạy học dựa trên giải quyết vấn đề, dạy học dựa trên dự án, dạy học dựa trên trải nghiệm, khám phá; dạy học phân hoá,... cùng những kĩ thuật dạy học phù hợp).
+d) Các hình thức tổ chức dạy học được thực hiện đa dạng và linh hoạt; kết hợp các hình thức học cá nhân, học nhóm, học ở lớp, học theo dự án học tập, tự học,... Đẩy mạnh ứng dụng công nghệ thông tin và truyền thông trong dạy học khoa học tự nhiên. Coi trọng sử dụng các nguồn tư liệu ngoài sách giáo khoa và hệ thống các thiết bị dạy học được trang bị; khai thác triệt để những lợi thế của công nghệ thông tin và truyền thông trong dạy học, tăng cường sử dụng các học liệu điện tử (như video về các thí nghiệm, thí nghiệm ảo, thí nghiệm mô phỏng, ...).
+2. Định hướng về phương pháp hình thành, phát triển các phẩm chất chủ yếu và năng lực chung
+2.1. Phương pháp hình thành và phát triển các phẩm chất chủ yếu
+Thông qua việc tổ chức các hoạt động học tập, giáo viên giúp học sinh hình thành và phát triển thế giới quan khoa học, rèn luyện tính trung thực, tình yêu lao động và tinh thần trách nhiệm; dựa vào các hoạt động thực nghiệm, thực hành, đặc biệt là tham quan, thực hành ở phòng thực hành, cơ sở sản xuất và các địa bàn khác nhau để góp phần nâng cao nhận thức của học sinh về việc bảo vệ và sử dụng hợp lí các nguồn tài nguyên thiên nhiên, tinh thần trách nhiệm của người lao động và nguyên tắc bảo đảm an toàn trong lao động sản xuất. Giáo viên cũng cần vận dụng các hình thức học tập đa dạng để bồi dưỡng hứng thú và sự tự tin trong học tập, yêu thích tìm tòi khám phá khoa học, biết trân trọng những thành quả, công lao của các nhà khoa học, biết vận dụng kiến thức khoa học cho học sinh.
+2.2. Phương pháp hình thành, phát triển các năng lực chung a) Năng lực tự chủ và tự học
+Thông qua phương pháp tổ chức dạy học, môn Khoa học tự nhiên rèn luyện cho học sinh phương pháp tự học, tự khám phá để chiếm lĩnh kiến thức khoa học. Năng lực tự chủ và tự học được hình thành và phát triển thông qua các hoạt động thực hành, làm dự án, thiết kế các hoạt động thực nghiệm trong phòng thực hành, ngoài thực địa, đặc biệt trong tổ chức tìm hiểu tự nhiên.
+b) Năng lực giao tiếp và hợp tác
+Năng lực giao tiếp và hợp tác được hình thành và phát triển thông qua các hoạt động như quan sát, xây dựng giả thuyết khoa học, lập và thực hiện kế hoạch kiểm chứng giả thuyết, thu thập và xử lí dữ kiện, tổng hợp kết quả và trình bày báo cáo kết quả nghiên cứu,…. Đó là những kĩ năng thường xuyên được rèn luyện trong dạy học các chủ đề của môn học.
+Môn Khoa học tự nhiên góp phần hình thành và phát triển năng lực hợp tác khi học sinh thường xuyên thực hiện các dự án học tập, các bài thực hành, thực tập theo nhóm, các hoạt động trải nghiệm. Khi thực hiện các hoạt động đó, học sinh cần làm việc theo nhóm, trong đó mỗi thành viên thực hiện các phần khác nhau của cùng một nhiệm vụ, học sinh được trao đổi, trình bày, chia sẻ ý tưởng, nội dung học tập.
+c) Năng lực giải quyết vấn đề và sáng tạo
+Giải quyết vấn đề và sáng tạo là hoạt động đặc thù trong quá trình tìm hiểu và khám phá thế giới tự nhiên. Năng lực giải quyết vấn đề và sáng tạo được hình thành và phát triển bằng biện pháp tổ chức cho học sinh đề xuất vấn đề, nêu giả thuyết, lập kế hoạch, thực hiện kế hoạch tìm hiểu các hiện tượng đa dạng của thế giới tự nhiên, gần gũi với cuộc sống hàng ngày.
+3. Định hướng về phương pháp hình thành, phát triển năng lực khoa học tự nhiên
+- Để phát triển thành phần năng lực nhận thức khoa học tự nhiên, giáo viên tạo cho học sinh cơ hội huy động những hiểu biết, kinh nghiệm sẵn có để tham gia hình thành kiến thức mới. Chú ý tổ chức các hoạt động, trong đó học sinh có thể diễn đạt hiểu biết bằng cách riêng; thực hiện so sánh, phân loại, hệ thống hoá kiến thức, vận dụng kiến thức đã học để giải thích các sự vật, hiện tượng hay giải quyết vấn đề đơn giản, qua đó, kết nối được kiến thức mới với hệ thống kiến thức.
+- Để phát triển thành phần năng lực tìm hiểu tự nhiên, giáo viên tạo điều kiện để học sinh đưa ra câu hỏi, vấn đề cần tìm hiểu; tạo cho học sinh cơ hội tham gia quá trình hình thành kiến thức mới, đề xuất và kiểm tra dự đoán, giả thuyết; thu thập bằng chứng, phân tích, xử lí để rút ra kết luận, đánh giá kết quả thu được.
+Giáo viên cần vận dụng một số phương pháp có ưu thế phát triển năng lực thành phần này như: thực nghiệm, điều tra, dạy học giải quyết vấn đề, dạy học dự án,... Học sinh có thể tự tìm các bằng chứng để kiểm tra các dự đoán, các giả thuyết qua việc thực hiện thí nghiệm, hoặc tìm kiếm, thu thập thông tin qua sách, internet, điều tra,...; phân tích, xử lí thông tin để kiểm tra dự đoán. Việc phát triển năng lực thành phần này cũng gắn với việc tạo cơ hội cho học sinh hình thành và phát triển kĩ năng lập kế hoạch, hợp tác trong hoạt động nhóm và kĩ năng giao tiếp qua các hoạt động trình bày, báo cáo hoặc thảo luận. Ngoài ra, xử lí dữ liệu khi làm các bài tập lí thuyết và thực hành để rút ra kết luận cũng giúp học sinh phát triển năng lực tìm hiểu tự nhiên.
+- Để phát triển thành phần năng lực vận dụng kiến thức, kĩ năng đã học, giáo viên tạo cơ hội cho học sinh đề xuất hoặc tiếp cận với các tình huống thực tiễn. Học sinh được đọc, giải thích, trình bày thông tin về vấn đề thực tiễn cần giải quyết, trong đó kiến thức khoa học tự nhiên có thể được sử dụng để giải thích và đưa ra giải pháp. Cần quan tâm rèn luyện các kĩ năng góp phần hình thành và phát triển năng lực giải quyết vấn đề cho học sinh: phát hiện vấn đề; chuyển vấn đề thành dạng có thể giải quyết bằng vận dụng kiến thức khoa học tự nhiên; giải quyết vấn đề (thu thập, trình bày thông tin, xử lí thông tin để rút ra kết luận); nêu giải pháp khắc phục hoặc cải tiến.
+Giáo viên cần vận dụng một số phương pháp có ưu thế phát triển thành phần năng lực vận dụng kiến thức, kĩ năng đã học như: dạy học giải quyết vấn đề, thực nghiệm, dạy học dự án,... Cần tạo cho học sinh những cơ hội để liên hệ, vận dụng phối hợp kiến thức, kĩ năng từ các lĩnh vực khác nhau trong môn học cũng như với các môn học khác vào giải quyết những vấn đề thực tế. Cần quan tâm sử dụng các bài tập đòi hỏi tư duy phản biện, sáng tạo (câu hỏi mở, có nhiều cách giải, gắn kết với sự phản hồi trong quá trình học,...). Cần kết hợp giáo dục STEM trong dạy học nhằm phát triển cho học sinh khả năng tích hợp các kiến thức, kĩ năng của các lĩnh vực khoa học tự nhiên, công nghệ, kĩ thuật, toán vào giải quyết một số tình huống thực tiễn.
+VII. ĐÁNH GIÁ KẾT QUẢ GIÁO DỤC
+1. Định hướng chung
+Mục tiêu đánh giá kết quả giáo dục là cung cấp thông tin chính xác, kịp thời, có giá trị về mức độ đạt chuẩn (yêu cầu cần đạt) của chương trình và sự tiến bộ của học sinh để hướng dẫn hoạt động học tập, điều chỉnh các hoạt động dạy học, quản lí và phát triể̉n chương trình, bảo đảm sự tiến bộ của từng học sinh và nâng cao chất lượng giáo dục.
+Căn cứ đánh giá là các yêu cầu cần đạt về phẩm chất và năng lực được quy định trong Chương trình tổng thể và chương trình môn học. Phạm vi đánh giá là toàn bộ nội dung và yêu cầu cần đạt của chương trình môn Khoa học tự nhiên. Đánh giá dựa trên các minh chứng là quá trình rèn luyện, học tập và các sản phẩm trong quá trình học tập của học sinh.
+Kết quả giáo dục được đánh giá bằng các hình thức định tính và định lượng thông qua đánh giá quá trình, đánh giá tổng kết ở cơ sở giáo dục, các kì đánh giá trên diện rộng ở cấp quốc gia, cấp địa phương và các kì đánh giá quốc tế.
+Việc đánh giá quá trình do giáo viên phụ trách môn học tổ chức, dựa trên kết quả đánh giá của giáo viên, của phụ huynh học sinh, của bản thân học sinh được đánh giá và của các học sinh khác trong tổ, trong lớp.
+Việc đánh giá tổng kết do cơ sở giáo dục tổ chức. Việc đánh giá trên diện rộng ở cấp quốc gia, cấp địa phương do tổ chức kiểm định chất lượng cấp quốc gia hoặc cấp tỉnh, thành phố trực thuộc trung ương tổ chức để phục vụ công tác quản lí các hoạt động dạy học, phát triển chương trình và nâng cao chất lượng giáo dục.
+Phương thức đánh giá bảo đảm độ tin cậy, khách quan, phù hợp với từng lứa tuổi, từng cấp học, không gây áp lực lên học sinh, hạn chế tốn kém cho ngân sách nhà nước, gia đình học sinh và xã hội. Kiểm tra, đánh giá phải thực hiện được các chức năng và yêu cầu chính sau:
+- Đánh giá mức độ đạt được yêu cầu cần đạt và phương pháp dạy học.
+- Cung cấp thông tin phản hồi đầy đủ, chính xác kịp thời về kết quả học tập có giá trị cho học sinh tự điều chỉnh quá trình học; cho giáo viên điều chỉnh hoạt động dạy học; cho cán bộ quản lí nhà trường để có giải pháp cải thiện chất lượng giáo dục; cho gia đình để giám sát, giúp đỡ học sinh.
+- Tự đánh giá và đánh giá đồng đẳng của học sinh được chú ý và xem đó là biện pháp rèn luyện năng lực như tự học, tư duy phê phán; hình thành phẩm chất chăm học, vượt khó, tự chủ, tự tin,….
+- Kết hợp kiểm tra, đánh giá quá trình với đánh giá tổng kết; đánh giá định tính với đánh giá định lượng, trong đó đánh giá định lượng phải dựa trên đánh giá định tính được phản hồi kịp thời, chính xác.
+- Kiểm tra, đánh giá được phối hợp nhiều hình thức khác nhau bảo đảm đánh giá toàn diện nội dung, năng lực chung, năng lực đặc thù, phẩm chất.
+- Đánh giá yêu cầu tích hợp nội dung, kĩ năng để giải quyết vấn đề nhận thức và thực tiễn. Đây là phương thức hiệu quả đặc trưng cho đánh giá năng lực học sinh.
+- Chú trọng đánh giá kĩ năng thực hành khoa học tự nhiên.
+2. Một số hình thức kiểm tra, đánh giá
+Môn Khoa học tự nhiên sử dụng các hình thức đánh giá sau:
+- Đánh giá thông qua bài viết: bài tự luận, bài trắc nghiệm khách quan, bài tiểu luận, báo cáo, ...
+- Đánh giá thông qua vấn đáp: câu hỏi vấn đáp, phỏng vấn, thuyết trình,...
+- Đánh giá thông qua quan sát: quan sát thái độ, hoạt động của học sinh qua bài thực hành thí nghiệm, thảo luận nhóm, học ngoài thực địa, tham quan các cơ sở khoa học, cơ sở sản xuất, thực hiện dự án vận dụng kiến thức vào thực tiễn,.. bằng một số công cụ như sử dụng bảng quan sát, bảng kiểm, hồ sơ học tập,...
+VIII. GIẢI THÍCH VÀ HƯỚNG DẪN THỰC HIỆN CHƯƠNG TRÌNH
+1. Giải thích thuật ngữ
+Trong Chương trình môn Khoa học tự nhiên, thuật ngữ hoá học được sử dụng theo khuyến nghị của Liên minh Quốc tế về Hoá học thuần tuý và Hoá học ứng dụng (IUPAC - International Union of Pure and Applied Chemistry) và Tiêu chuẩn Việt Nam (Tiêu chuẩn 5529:2010 và 5530:2010 của Tổng cục Tiêu chuẩn Đo lường Chất lượng; Quyết định số 2950- QĐ/BKHCN của Bộ Khoa học và Công nghệ; và Công văn 1041/BGDĐT-GDTrH của Bộ Giáo dục và Đào tạo, kí ngày 18 tháng 3 năm 2016). Trong trường hợp tiếng Việt đã có thuật ngữ dễ hiểu thì dùng tiếng Việt, cụ thể sử dụng tên tiếng Việt của 13 nguyên tố ở dạng đơn chất: vàng, bạc, đồng, chì, sắt, nhôm, kẽm, lưu huỳnh, thiếc, nitơ, natri, kali và thuỷ ngân; đồng thời ghi chú thuật ngữ tiếng Anh trong ngoặc đơn để tiện tra cứu. Một số thuật ngữ có nguồn gốc tiếng nước ngoài được chuyển ngữ thống nhất, ví dụ: “gravitional field”: trường hấp dẫn; “electric field”: trường điện hoặc theo thói quen dùng là điện trường; “magnettic field”: trường từ hoặc theo thói quen dùng là từ trường. Khi dùng các thuật ngữ này, người thực hiện chương trình sử dụng cách chuyển ngữ đồng nhất cho các thuật ngữ đó.
+a) Một số thuật ngữ chuyên môn
+Trong chương trình môn Khoa học tự nhiên, các thuật ngữ dưới đây được hiểu như sau:
+- Khoá lưỡng phân: là khoá phân loại một nhóm đối tượng thành hai nhóm dựa vào những nét đối lập.
+- Kĩ năng: là khả năng của học sinh nhận biết một vấn đề, đề xuất và thực hiện phương án để kiểm chứng giả thuyết và rút ra kết luận; mức độ khéo léo khi thực hiện các thao tác thực hành, thí nghiệm hoặc các thao tác khác theo yêu cầu của quá trình học tập.
+- Kĩ năng tiến trình: là khả năng của học sinh thực hiện các bước khảo sát, điều tra, nghiên cứu theo tiến trình nghiên cứu khoa học. Ví dụ, học sinh thực hiện liên hoàn các bước từ đặt câu hỏi nghiên cứu, đề xuất giả thuyết, đề xuất thứ tự giải quyết vấn đề đến thực hiện giải quyết vấn đề và rút ra kết luận.
+- Sự đa dạng: là sự phong phú, với số lượng nhiều và sự khác nhau của các đối tượng nghiên cứu trong tự nhiên.
+- Sự tương tác: là sự tác động qua lại lẫn nhau giữa các thành phần trong tự nhiên.
+- Sự vận động và biến đổi: Mọi sự vật, hiện tượng trong thế giới tự nhiên đều luôn vận động và biến đổi, làm thay đổi những đặc điểm của sự vật và hiện tượng so với sự vật và hiện tượng khác và so với ban đầu.
+- Thế giới quan khoa học: là toàn bộ những quan điểm, quan niệm có cơ sở khoa học của cá nhân hay xã hội về thế giới tự nhiên, về bản thân con người, về cuộc sống và vị trí của con người trong thế giới tự nhiên ấy.
+- Tính cấu trúc: là cấu tạo của sự vật, thể hiện ở sự sắp xếp các thành tố phù hợp với mối quan hệ giữa các thành tố và chức năng của sự vật, có tác dụng phân biệt sự vật đó với những sự vật cùng loại và khác loại. Tính cấu trúc là đặc điểm có cấu tạo riêng của sự vật.
+- Tính hệ thống: là sự tập hợp nhiều phần tử, nhiều yếu tố, đơn vị cùng loại hoặc cùng chức năng, có quan hệ hoặc liên hệ với nhau chặt chẽ trong tự nhiên.
+- Vật sống: là vật có các biểu hiện sống, như trao đổi chất và chuyển hoá năng lượng, sinh trưởng, phát triển, vận động, cảm ứng, sinh sản. Các dạng vật sống gồm: virus, vi khuẩn, nấm, nguyên sinh vật, thực vật, động vật,….
+b) Từ ngữ thể hiện mức độ các yêu cầu cần đạt
+Chương trình môn Khoa học tự nhiên sử dụng một số động từ để thể hiện mức độ đáp ứng yêu cầu cần đạt về năng lực của người học. Các động từ được sử dụng ở các mức độ khác nhau nhưng trong mỗi trường hợp thể hiện một hành động có đối tượng và yêu cầu cụ thể. Trong bảng tổng hợp dưới đây, đối tượng, yêu cầu cụ thể của mỗi hành động được chỉ dẫn bằng các từ ngữ khác nhau đặt trong ngoặc đơn.
+Trong quá trình dạy học, đặc biệt là khi đặt câu hỏi thảo luận, ra đề kiểm tra đánh giá, giáo viên có thể dùng những động từ nêu trong bảng tổng hợp hoặc thay thế bằng các động từ có nghĩa tương đương cho phù hợp với tình huống sư phạm và nhiệm vụ cụ thể giao cho học sinh.
+Mức độ | Động từ mô tả mức độ
+Biết | - nhận biết được sự vật và hiện tượng của tự nhiên; ví dụ: nhận biết được (một số khí cũng có thể hoà tan trong nước);
+- kể tên được sự vật và hiện tượng của tự nhiên; ví dụ: kể tên, liệt kê được (một số cơ quan tham gia điều hoà cân bằng nội môi và hằng số nội môi cơ thể);
+- phát biểu được sự vật và hiện tượng của tự nhiên; ví dụ: phát biểu được (nhiệt độ là số đo độ “nóng”, “lạnh” của vật);
+- nêu được sự vật và hiện tượng của tự nhiên; ví dụ: nêu được (khái niệm khối lượng).
+| - trình bày được các sự kiện, đặc điểm, vai trò của các đối tượng và các quá trình của tự nhiên bằng các hình thức biểu đạt như ngôn ngữ nói, viết, công thức, sơ đồ, biểu đồ,...; ví dụ: trình bày được, lấy đựơc ví dụ (mô hình nguyên tử của Rutherford - Bohr).
+Hiểu | - phân loại được các vật, sự vật theo các tiêu chí khác nhau; ví dụ: phân loại được (oxide (oxide acid, oxide base, oxide lưỡng tính, oxide trung tính)).
+| - phân tích được các đặc điểm của một đối tượng, sự vật, quá trình theo một logic nhất định; ví dụ: phân tích được (sự phù hợp giữa cấu tạo với chức năng của hệ vận động).
+| - so sánh, lựa chọn được các đối tượng, khái niệm hoặc quá trình dựa theo các tiêu chí; ví dụ: so sánh được (chất khí này nặng hay nhẹ hơn chất khí khác dựa vào công thức tính tỉ khối).
+| - giải thích được mối quan hệ giữa các sự vật và hiện tượng; ví dụ: giải thích được (cơ chế học tập ở người).
+Vận dụng | - nhận ra được điểm sai và chỉnh sửa được điểm sai đó; ví dụ: nhận ra được (một số thao tác sai khi sử dụng dụng cụ đo (thước đo chiều dài, cân đo khối lượng, đồng hồ đo thời gian) và khắc phục các thao tác sai đó).
+| - chứng minh được các vấn đề trong thực tiễn bằng các dẫn chứng khoa học; ví dụ: chứng minh được (vai trò của chọn lọc tự nhiên đối với sự hình thành đặc điểm thích nghi và đa dạng của sinh vật).
+| - đề xuất được vấn đề, đặt được câu hỏi cho vấn đề tìm hiểu; ví dụ: đề xuất được (biện pháp tưới nước và bón phân hợp lí cho cây trồng).
+| - lập được dàn ý, tìm được từ khoá; sử dụng được ngôn ngữ khoa học khi viết báo cáo và trình bày các văn bản khoa học, kết nối thông tin theo logic có ý nghĩa; ví dụ: lập được dàn ý, viết được báo cáo (về kết quả tìm hiểu sinh vật ngoài thiên nhiên).
+| - lập được kế hoạch và thực hiện được (tiến hành được) kế hoạch tìm hiểu tự nhiên; ví dụ: lập được kế hoạch (cho buổi thực hành tìm hiểu tự nhiên và thực hiện được một số kĩ năng thực hành như quan sát bằng mắt thường, kính lúp, ống nhòm; ghi chép, đo đếm, nhận xét và rút ra kết luận,…).
+| - ra quyết định, đề xuất được ý kiến cho vấn đề đã tìm hiểu; ví dụ: đề xuất được (các biện pháp hạn chế việc sử dụng nhiên liệu hoá thạch); ví dụ: đưa ra được quan điểm (về sử dụng sinh vật biến đổi gene).
+2. Thời lượng thực hiện chương trình
+Thời lượng dành cho mỗi lớp học là 140 tiết/năm học, dạy trong 35 tuần. Dự kiến tỷ lệ % số tiết dành cho mỗi chủ đề được trình bày trong bảng sau:
+Nội dung | Lớp
+| 6 | 7 | 8 | 9
+Mở đầu | 5% | 4% | 2% | 2%
+Chất và sự biến đổi của chất | 15% | 20% | 29% | 31%
+Các thể (trạng thái) của chất | 3%
+| Oxygen và không khí | 2%
+| Một số vật liệu, nhiên liệu, nguyên liệu, lương thực, thực phẩm thông dụng | 6%
+| Dung dịch; Tách chất ra khỏi hỗn hợp | 4%
+| Nguyên tử. Nguyên tố hoá học
+6%
+Phân tử
+9%
+Sơ lược về bảng tuần hoàn các nguyên tố hoá học
+5%
+Phản ứng hoá học
+| 12%
+| Tốc độ phản ứng và chất xúc tác
+| 3%
+| Acid - Base - pH - Oxide - Muối; Phân bón hoá học
+| 14%
+| Kim loại
+8%
+Sự khác nhau cơ bản giữa phi kim và kim loại
+4%
+Giới thiệu về chất hữu cơ
+Hydrocarbon và nguồn nhiên liệu
+7%
+Ethylic alcohol, acetic acid; Lipid (lipit) - Carbohydrate (Cacbohiđrat) - Protein Polymer (Polime)
+12%
+Vật sống | 38% | 38% | 29% | 25%
+Tế bào - đơn vị cơ sở của sự sống | 11%
+| Đa dạng thế giới sống | 27%
+| Trao đổi chất và chuyển hoá năng lượng ở sinh vật
+23%
+Cảm ứng ở sinh vật
+3%
+Sinh trưởng và phát triển ở sinh vật
+5%
+Sinh sản ở sinh vật; Cơ thể sinh vật là một thể thống nhất
+7%
+Sinh học cơ thể người
+| 20%
+| Môi trường; hệ sinh thái
+| 9%
+| Hiện tượng di truyền
+19%
+Tiến hoá
+6%
+Năng lượng và sự biến đổi | 25% | 28% | 28% | 28%
+Các phép đo | 7%
+| Lực | 11% | 8% | 6%
+| Khối lượng riêng và áp suất
+| 8%
+| Năng lượng và cuộc sống | 7%
+6% | 7%
+Âm thanh
+7%
+Ánh sáng
+6%
+9%
+Điện
+| 8% | 7%
+Từ
+7%
+5%
+Trái Đất và bầu trời | 7% | 0% | 2% | 4%
+Chuyển động nhìn thấy của Mặt Trời, Mặt Trăng; hệ Mặt Trời; Ngân Hà | 7%
+| Sinh quyển và các khu sinh học trên Trái Đất
+| 2%
+| Khai thác tài nguyên từ vỏ Trái đất; Sơ lược “Hoá học về vỏ Trái Đất”
+4%
+Đánh giá định kì | 10% | 10% | 10% | 10%
+3. Thiết bị dạy học
+Thiết bị và phương tiện dạy học có thể được các công ty thiết bị sản xuất, cung cấp hoặc do giáo viên tự chế tạo bằng các nguyên liệu dễ kiếm ở địa phương. Thiết bị dạy học cần kế thừa những gì đã trang bị cho chương trình hiện hành.
+Bộ thiết bị dạy học môn Khoa học tự nhiên gồm có:
+a) Các thiết bị dùng để trình diễn, chứng minh
+- Bộ tranh, ảnh, hình vẽ về: tác dụng của lực, hiện tượng “mất trọng lượng”, một số dụng cụ, thiết bị tiêu thụ điện trong gia đình, chuyển động của Trái Đất, hình dạng nhìn thấy của Mặt Trăng trong tuần trăng, mô phỏng trật tự, kích thước tương đối của Mặt Trời và các hành tinh trong hệ Mặt Trời, “súng bắn tốc độ”, tốc kế, đại lượng mô tả sóng, từ trường của Trái Đất, cấu trúc của chất rắn, lỏng, khí, thiết bị truyền áp suất chất lỏng, tụ điện, điện trở, biến trở, điện trở quang, đi ốt, đi ốt phát quang, pin và ăc quy, cấu trúc phân tử của chất khí, khoảng cách phanh xe với các tốc độ khác nhau, một số biển báo khoảng cách trên đường, cấu trúc sợi quang và quá trình dẫn sáng bên trong sợi quang, mô hình vòng năng lượng trên Trái Đất.
+- Bảng quy định, các quy tắc an toàn phòng thực hành, bảng tuần hoàn các nguyên tố hoá học, bảng tính tan (độ tan của muối và hydroxide), tranh về vòng tuần hoàn của nước, tranh về sơ đồ chưng cất chế hoá và ứng dụng của dầu mỏ, về ứng dụng vai trò của glucose và tinh bột trong cuộc sống.
+- Bộ tranh, học liệu điện tử về: trao đổi chất và chuyển hoá năng lượng, cảm ứng ở sinh vật, sinh trưởng và phát triển ở sinh vật, sinh sản ở sinh vật.
+- Bộ tranh, học liệu điện tử về cơ thể người: hệ vận động của người, dinh dưỡng và tiêu hoá, máu và hệ tuần hoàn, hệ hô hấp, hệ bài tiết, hệ thần kinh, hệ nội tiết, da và điều hòa thân nhiệt, sinh sản ở người.
+- Tranh về sinh vật và môi trường, chu trình carbon, chu trình nitơ, chu trình nước trong tự nhiên.
+- Bộ tranh, slide, mô hình, học liệu điện tử về các dạng biến dị, phương pháp nghiên cứu di truyền của Mendel; tranh mô tả từ gene đến tính trạng; bộ nhiễm sắc thể và gene định vị trên nhiễm sắc thể; nguyên phân, giảm phân, phát sinh giao tử, thụ tinh; cơ sở tế bào học của liên kết gen; các dạng đột biến nhiễm sắc thể và hình ảnh về cá thể mang gene đột biến; tiêu bản hiển vi về nhiễm sắc thể thường, nhiễm sắc thể giới tính; quan hệ kiểu gene - môi trường - kiểu hình; di truyền học với con người; chọn lọc tự nhiên, chọn lọc nhân tạo, nguồn gốc các loài, sự phát sinh và phát triển sự sống trên Trái Đất.
+- Các học liệu điện tử về tác dụng của lực, hiện tượng “mất trọng lượng”, chuyển động của Trái Đất, hình dạng nhìn thấy của Mặt Trăng trong tuần Trăng, mô phỏng trật tự, kích thước tương đối của Mặt Trời và các hành tinh trong hệ Mặt Trời, “súng bắn tốc độ”, tốc kế, đại lượng mô tả sóng, từ trường của Trái Đất, cấu trúc của chất rắn, lỏng, khí, thiết bị truyền áp suất chất lỏng, cấu trúc phân tử của chất khí, khoảng cách phanh xe với các tốc độ khác nhau, cấu trúc sợi quang và quá trình dẫn sáng bên trong sợi quang, vòng năng lượng trên Trái Đất, hiệu ứng nhà kính.
+- Học liệu điện tử: phần mềm mô hình phân tử, phần mềm mô phỏng thí nghiệm hoá học, thí nghiệm ảo; thí nghiệm độc hại, nguy hiểm, gây nổ... ví dụ như các thí nghiệm với chlorine, bromine,...
+b) Các thiết bị, mẫu vật, hoá chất dùng để thực hành
+- Dụng cụ đo chiều dài, diện tích, thể tích, khối lượng, nhiệt độ, thời gian; xe đo có tích hợp cảm biến vị trí, cảm biến lực để khảo sát chuyển động, khảo sát lực ma sát; lực kế, thước đo độ dài, thanh nam châm vĩnh cửu, cân lò xo; máy phát âm tần, âm thoa, dao động kí; dụng cụ tạo và hiển thị được tia sáng, tạo vùng sáng, vùng tối, trộn màu ánh sáng; gương phẳng, lăng kính; dụng cụ tạo từ phổ, la bàn học sinh; nam châm vĩnh cửu, nam châm điện; thiết bị khảo sát được khối lượng riêng của một vật và áp suất tác dụng lên một bề mặt; dụng cụ đơn giản tạo đòn bẩy; dụng cụ tạo, phân bố lại điện tích (van de Graaff generator, miếng lụa mềm, lược nhựa...); bộ dụng cụ đo năng lượng điện (joulemeter); bộ dụng cụ khảo sát sự phản xạ ánh sáng; bộ dụng cụ khảo sát sự khúc xạ ánh sáng; cân hiện số; pH mét cầm tay; dụng cụ thuỷ tinh như: ống nghiệm, bình cầu, lọ, cốc, phễu, chậu, ống hút...; hoá chất: các loại hoá chất tối thiểu cần thiết cho thí nghiệm biểu diễn và thực hành.
+- Mẫu vật về phân bón; mô hình, bộ lắp ráp phân tử dạng rỗng, dạng đặc của alkane, alcohol ethylic, acetic acid.
+- Bộ tiêu bản hiển vi về tế bào và các bào quan tế bào; bộ dụng cụ làm tiêu bản ép khô thực vật, làm tiêu bản ngâm động vật; bộ dụng cụ tìm hiểu sinh vật ngoài thiên nhiên.
+- Dụng cụ dạy thực hành băng bó cho người bị gãy xương, máy đo huyết áp, dụng cụ băng bó vết thương khi bị chảy máu. c) Phòng bộ môn
+- Diện tích phòng đủ để sắp xếp thiết bị, mẫu vật và bàn ghế đủ cho học sinh tiến hành các bài thực hành, vòi nước và bồn rửa, thiết bị phòng cháy và chữa cháy,...
+- Thiết bị cố định: bảng viết, tủ đựng mẫu vật, vật liệu tiêu hao (hoá chất, dụng cụ thuỷ tinh, khay làm thí nghiệm), giá để hoá chất và dụng cụ thí nghiệm, giá treo tranh, bàn thực hành lát đá, tủ lạnh, tủ sấy, máy hút ẩm, quạt thông gió, thiết bị bảo hộ, các dụng cụ sử dụng theo bài thực hành,...,
+- Các thiết bị điện tử và quang học, nghe nhìn: kính hiển vi, kính lúp, ống nhòm, máy tính, máy chiếu projector, màn hình, tivi,...
+4. Sự kết hợp ba trục cơ bản trong chương trình

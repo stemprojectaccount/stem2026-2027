@@ -1,0 +1,461 @@
+### tin-8-1-lesson-1 | Bài 1 Lược sử công cụ tính toán
+Kiến thức cần nhớ
+Cha của Blaise Pascal làm nghề thu thuế và phải cộng sổ sách suốt ngày. Thấy vậy, năm 1642, chàng trai Pascal bắt đầu làm một chiếc máy cộng trừ bằng bánh răng. Ngày nay, chiếc điện thoại trong túi em làm được hàng tỉ phép tính mỗi giây. Giữa hai thiết bị là gần 400 năm cải tiến.
+**Máy tính cơ học** dùng bánh răng, quay bằng tay:
+- Máy của Pascal làm được phép cộng và phép trừ.
+- Leibniz cải tiến để máy làm được cả nhân và chia.
+- Thế kỉ 19, Charles Babbage thiết kế Máy phân tích. Máy có bộ phận tính toán, bộ phận nhớ và nhận lệnh từ thẻ đục lỗ. Ý tưởng này rất gần với máy tính ngày nay.
+**Máy tính điện cơ** dùng điện kết hợp bộ phận cơ khí. Ví dụ là máy Mark I hoàn thành năm 1944 tại Mĩ.
+**Máy tính điện tử** phát triển qua các thế hệ:
+| Thế hệ | Linh kiện chính | Đặc điểm |
+|---|---|---|
+| 1 | Đèn điện tử chân không | Rất lớn, nóng, tốn điện. Ví dụ ENIAC |
+| 2 | Bóng bán dẫn | Nhỏ hơn, bền hơn |
+| 3 | Mạch tích hợp | Nhiều linh kiện nằm trên một tấm chip |
+| 4 | Bộ vi xử lí | Khối xử lí nằm gọn trong một chip, máy tính cá nhân ra đời |
+| 5 | Vi xử lí mật độ rất cao | Thiết bị di động, trí tuệ nhân tạo |
+**Xu hướng chung:** máy ngày càng nhỏ, nhanh, rẻ, ít tốn điện và làm được nhiều việc hơn. Nhờ đó máy tính có mặt trong trường học, bệnh viện, nhà máy và trong từng gia đình.
+Ví dụ
+**Ví dụ 1.** Xếp theo thời gian ra đời: ENIAC, máy của Pascal, điện thoại thông minh, Mark I.
+Bước 1. Tìm máy cơ học: máy của Pascal, thế kỉ 17.
+Bước 2. Tìm máy điện cơ: Mark I, năm 1944.
+Bước 3. Tìm máy điện tử đời đầu: ENIAC, giới thiệu năm 1946.
+Bước 4. Điện thoại thông minh ra đời sau cùng.
+**Ví dụ 2.** ENIAC làm khoảng 5000 phép cộng mỗi giây. Một máy ngày nay làm 5 tỉ phép mỗi giây thì nhanh gấp bao nhiêu lần?
+Bước 1. Lấy $5\,000\,000\,000 : 5000 = 1\,000\,000$.
+Bước 2. Máy ngày nay nhanh gấp một triệu lần. Việc máy làm trong 1 giây thì ENIAC phải chạy một triệu giây, tức là hơn 11 ngày.
+
+### tin-8-1-lesson-2 | Bài 2 Thông tin trong môi trường số
+Kiến thức cần nhớ
+Sắp có bão. Một bài đăng nói bão sẽ vào đúng xã em tối nay. Một bài khác nói bão đã đổi hướng. Cả hai đều có hàng nghìn lượt chia sẻ. Muốn chuẩn bị đúng, em phải biết bài nào đáng tin.
+**Thông tin số** là thông tin được mã hoá thành dãy bit để máy tính lưu trữ và xử lí. Đặc điểm:
+- Đa dạng: chữ, hình ảnh, âm thanh, video.
+- Được tạo ra nhanh và nhiều, do rất nhiều tổ chức và cá nhân lưu trữ với dung lượng khổng lồ.
+- Dễ sao chép, lan truyền nhanh, khó xoá bỏ hoàn toàn.
+- Có công cụ để tìm kiếm, chuyển đổi, truyền và xử lí hiệu quả.
+- Có tính bản quyền. Dùng lại phải được phép và ghi nguồn.
+- Độ tin cậy rất khác nhau.
+**Vì sao cần nguồn đáng tin cậy?** Thông tin đúng giúp em quyết định đúng. Thông tin sai có thể gây hại cho sức khoẻ, tiền bạc và sự an toàn.
+**Năm câu hỏi để kiểm tra:**
+| Câu hỏi | Dấu hiệu đáng tin |
+|---|---|
+| Ai đăng? | Cơ quan nhà nước, báo chính thống, tổ chức chuyên môn |
+| Dựa vào đâu? | Có nguồn, số liệu, bằng chứng rõ |
+| Đăng khi nào? | Có ngày đăng, còn phù hợp với hiện tại |
+| Để làm gì? | Để cung cấp thông tin, không phải để bán hàng hay gây sốc |
+| Nguồn khác nói gì? | Nhiều nguồn độc lập nói giống nhau |
+Trang web của cơ quan nhà nước Việt Nam thường có tên miền kết thúc bằng .gov.vn.
+Ví dụ
+**Ví dụ 1.** Kiểm tra tin về bão.
+Bước 1. Xem người đăng: tài khoản cá nhân, không ghi nguồn. Chưa thể tin.
+Bước 2. Tìm bản tin của cơ quan khí tượng thuỷ văn và báo chính thống.
+Bước 3. So sánh giờ đăng, chọn bản tin mới nhất của cơ quan khí tượng.
+Bước 4. Không chia sẻ bài chưa kiểm chứng.
+**Ví dụ 2.** Tìm số liệu về rác thải nhựa cho bài thuyết trình.
+Bước 1. Gõ từ khoá "rác thải nhựa đại dương". Thêm site:gov.vn nếu chỉ muốn tìm trong trang của cơ quan nhà nước.
+Bước 2. Mở vài kết quả, ghi lại tên trang và ngày đăng.
+Bước 3. Dùng số liệu mà ít nhất hai nguồn nói giống nhau, rồi ghi nguồn ở cuối bài.
+
+### tin-8-1-lesson-3 | Bài 3 Thực hành: Khai thác thông tin số
+Kiến thức cần nhớ
+Em cần tư liệu cho bài trình chiếu về bảo vệ môi trường. Các bước cơ bản:
+- Xác định rõ mình cần thông tin gì, rồi chọn từ khóa ngắn, có nghĩa.
+- Mở trình duyệt, nhập từ khóa. Có thể dùng dấu ngoặc kép để tìm đúng cụm từ, dấu trừ để loại từ, site: để giới hạn website, filetype: để tìm một kiểu tệp.
+- Kiểm tra nguồn tin: tác giả, cơ quan đăng, ngày cập nhật, mục đích, dẫn chứng. So sánh vài nguồn trước khi dùng.
+- Ghi lại ý chính, địa chỉ trang, tác giả và ngày truy cập. Không sao chép nguyên văn; diễn đạt lại bằng lời của em và ghi nguồn.
+- Tôn trọng bản quyền: chỉ dùng ảnh, bài viết khi được phép hoặc đúng quy định.
+Ví dụ
+**Ví dụ 1.** Tìm thông tin về ô nhiễm không khí ở địa phương.
+Bước 1. Xác định cần số liệu và giải pháp.
+Bước 2. Nhập từ khóa “ô nhiễm không khí” kèm tên địa phương; thêm site:gov.vn để ưu tiên trang nhà nước.
+Bước 3. Mở hai hoặc ba kết quả, kiểm tra tác giả, cơ quan, ngày đăng.
+Bước 4. Ghi ý chính, nguồn vào phiếu học tập và diễn đạt lại trước khi đưa vào bài.
+
+### tin-8-1-lesson-4 | Bài 4 Đạo đức và văn hoá trong sử dụng công nghệ kĩ thuật số
+Kiến thức cần nhớ
+Khi nhận tin nhắn chưa rõ đúng sai, em kiểm tra nguồn trước khi chuyển tiếp.
+- Đạo đức số: làm điều đúng, không gây hại, trung thực, tôn trọng người khác, có trách nhiệm với nội dung mình tạo và chia sẻ.
+- Văn hoá số: lịch sự, tôn trọng riêng tư, không xúc phạm, không bắt nạt trực tuyến, không phát tán tin sai.
+- Tôn trọng bản quyền: không dùng phần mềm lậu, không sao chép bài của người khác như của mình; tham khảo tài liệu phải ghi nguồn.
+- Đăng ảnh, thông tin cá nhân của người khác cần được đồng ý.
+- Gặp nội dung xấu hoặc bị bắt nạt: không đáp trả, lưu bằng chứng, báo cáo, nhờ người lớn tin cậy.
+Ví dụ
+**Ví dụ 1.** Một bài đăng chê ngoại hình bạn cùng lớp.
+Bước 1. Em nhận ra đây là hành vi thiếu văn hoá, gây tổn thương.
+Bước 2. Em không thích, không bình luận, không chuyển tiếp.
+Bước 3. Em báo cáo bài đăng, động viên bạn và báo thầy cô nếu việc bắt nạt tiếp diễn.
+
+### tin-8-1-lesson-5 | Bài 5 Sử dụng bảng tính giải quyết bài toán thực tế
+Kiến thức cần nhớ
+Em muốn tính tổng chi tiêu trong tháng của gia đình nhưng không biết bắt đầu từ đâu. Sử dụng bảng tính điện tử là giải pháp tối ưu giúp em giải quyết bài toán này một cách chính xác và nhanh gọn.
+- Xác định bài toán thực tế cần giải quyết bằng bảng tính.
+- Xây dựng cấu trúc bảng dữ liệu hợp lý, khoa học và dễ đọc.
+- Sử dụng hàm tính toán như SUM, AVERAGE, MAX, MIN để xử lý số liệu.
+- Định dạng bảng tính và kiểm tra lại kết quả sau khi tính toán.
+Ví dụ
+**Ví dụ 1.** Tính tổng tiền điện các tháng trong năm của gia đình.
+Bước 1. Nhập dữ liệu các tháng vào cột A và số tiền tương ứng vào cột B.
+Bước 2. Gõ hàm SUM vào ô cần hiển thị kết quả tổng cộng.
+
+### tin-8-1-lesson-6 | Bài 6 Sắp xếp và lọc dữ liệu
+Kiến thức cần nhớ
+Em có một bảng điểm gồm nhiều bạn, em muốn tìm những bạn điểm cao nhất hoặc sắp xếp theo tên. Sắp xếp và lọc dữ liệu giúp em làm việc đó nhanh chóng.
+- **Sắp xếp dữ liệu** là sắp xếp các hàng theo thứ tự tăng dần hoặc giảm dần dựa trên giá trị của một cột.
+- Có thể sắp xếp theo số (điểm, tuổi) hoặc theo chữ (tên, lớp).
+- **Lọc dữ liệu** là chỉ hiển thị những hàng thỏa mãn điều kiện nào đó, các hàng khác bị ẩn đi.
+- Ví dụ điều kiện lọc: điểm lớn hơn 8, lớp bằng "8A", tên bắt đầu bằng chữ "N".
+- Trong phần mềm bảng tính, lệnh sắp xếp và lọc thường nằm ở dải lệnh **Data**.
+- Trước khi sắp xếp hoặc lọc, em cần chọn vùng dữ liệu (thường chọn cả bảng).
+- Sắp xếp không làm mất dữ liệu, chỉ thay đổi thứ tự các hàng.
+- Lọc không xóa dữ liệu, chỉ ẩn tạm thời. Bỏ lọc thì dữ liệu hiện lại đầy đủ.
+Ví dụ
+**Ví dụ 1.** Bảng điểm có các cột: Tên, Toán, Văn, Anh. Em muốn sắp xếp theo cột Toán giảm dần.
+Bước 1. Chọn toàn bộ vùng dữ liệu gồm cả hàng tiêu đề.
+Bước 2. Mở dải lệnh Data, chọn lệnh sắp xếp.
+Bước 3. Chọn cột Toán và chọn thứ tự giảm dần.
+Bước 4. Nhấn OK để hoàn tất. Các hàng được sắp xếp lại theo điểm Toán từ cao xuống thấp.
+**Ví dụ 2.** Em muốn lọc ra các bạn có điểm Toán từ 8 trở lên.
+Bước 1. Chọn vùng dữ liệu.
+Bước 2. Mở lệnh lọc trong dải lệnh Data.
+Bước 3. Chọn điều kiện: cột Toán, lớn hơn hoặc bằng 8.
+Bước 4. Bảng chỉ hiện các hàng thỏa mãn. Muốn xem lại tất cả, em bỏ lọc.
+
+### tin-8-1-lesson-7 | Bài 7 Trình bày dữ liệu bằng biểu đồ
+Kiến thức cần nhớ
+Em muốn trực quan hóa kết quả học tập của lớp để thầy cô và các bạn dễ theo dõi hơn.
+- Biểu đồ giúp trình bày dữ liệu dạng bảng một cách trực quan, giúp dễ dàng nhận biết xu hướng, so sánh các số liệu và đưa ra kết luận nhanh chóng.
+- Các dạng biểu đồ phổ biến gồm biểu đồ cột thích hợp để so sánh dữ liệu, biểu đồ đường phù hợp để theo dõi sự thay đổi theo thời gian, và biểu đồ hình tròn dùng để so sánh tỉ lệ các phần trong tổng thể.
+- Phần mềm bảng tính cung cấp sẵn công cụ tạo biểu đồ nằm trong dải lệnh Insert.
+- Người dùng cần chọn vùng dữ liệu cần vẽ, chọn nhóm biểu đồ phù hợp, sau đó chỉnh sửa tiêu đề và chú thích cho biểu đồ.
+Ví dụ
+**Ví dụ 1.** Em muốn tạo biểu đồ cột để so sánh điểm trung bình các môn học của em trong học kỳ một.
+Bước 1. Em chọn toàn bộ bảng dữ liệu điểm số các môn.
+Bước 2. Em nháy chọn thẻ Insert trên dải lệnh.
+Bước 3. Em chọn nhóm biểu đồ cột Column và chọn kiểu biểu đồ em thích để hiển thị kết quả lên trang tính.
+
+### tin-8-1-lesson-8a | Bài 8a Làm việc với danh sách dạng liệt kê và hình ảnh trong văn bản
+Kiến thức cần nhớ
+Khi em làm báo cáo hay bài tập trên máy tính, trang văn bản sẽ rõ ràng và đẹp hơn nếu em biết cách trình bày hợp lý.
+- Danh sách dạng liệt kê giúp em sắp xếp các ý chính, các bước thực hiện hoặc các mục một cách ngắn gọn. Em chọn phần văn bản cần làm danh sách, sau đó dùng các lệnh ký hiệu hoặc số thứ tự trên thanh công cụ.
+- Hình ảnh minh họa làm cho trang viết sinh động và dễ hiểu hơn. Em chọn lệnh chèn hình ảnh từ tệp tin lưu trên máy tính, sau đó chỉnh sửa kích thước hoặc vị trí để ảnh nằm hài hòa với chữ.
+- Em có thể thay đổi cách hiển thị của ảnh so với văn bản xung quanh như để ảnh nằm trên một dòng riêng hoặc nằm ngay giữa các dòng chữ.
+Ví dụ
+**Ví dụ 1.** Em muốn tạo danh sách ba món đồ dùng học tập gồm bút, thước và tẩy trong văn bản.
+Bước 1. Em gõ ba từ đó thành ba dòng riêng biệt.
+Bước 2. Em bôi đen ba dòng vừa gõ.
+Bước 3. Em nhấn chuột vào biểu tượng danh sách ký hiệu trên thanh công cụ để tạo dấu chấm tròn trước mỗi dòng.
+
+### tin-8-1-lesson-8b | Bài 8b Phần mềm chỉnh sửa ảnh
+Kiến thức cần nhớ
+Khi em muốn làm cho bức ảnh của mình đẹp hơn hoặc loại bỏ những chi tiết thừa, em cần dùng đến công cụ gì trên máy tính? 
+- Phần mềm chỉnh sửa ảnh là công cụ giúp em thay đổi nội dung, màu sắc, ánh sáng và kích thước của một bức ảnh kỹ thuật số.
+- Các tính năng chính bao gồm cắt, ghép, thay đổi độ sáng, độ tương phản và thêm văn bản vào ảnh.
+- Phần mềm này giúp em tạo ra các sản phẩm truyền thông, bài trình bày hoặc lưu giữ kỷ niệm đẹp hơn.
+Ví dụ
+**Ví dụ 1.** Em chụp một bức ảnh phong cảnh nhưng có một người đi ngang qua làm mất đi vẻ đẹp tự nhiên.
+Bước 1. Mở bức ảnh đó bằng phần mềm chỉnh sửa ảnh.
+Bước 2. Sử dụng công cụ cắt ảnh hoặc công cụ tẩy xóa để loại bỏ người đi ngang qua.
+Bước 3. Lưu lại tệp ảnh mới sau khi đã hoàn thành.
+
+### tin-8-2-lesson-9a | Bài 9a Tạo đầu trang, chân trang cho văn bản
+Kiến thức cần nhớ
+Nhóm em in một bản báo cáo 12 trang rồi làm rơi cả tập. Các tờ giấy lẫn vào nhau mà không tờ nào ghi số trang. Nếu mỗi trang có sẵn số trang và tên báo cáo, em xếp lại rất nhanh.
+**Đầu trang** (header) là vùng nằm trong lề trên của trang. **Chân trang** (footer) là vùng nằm trong lề dưới. Em chỉ nhập một lần, phần mềm tự hiện nội dung đó trên các trang.
+**Nên ghi gì ở đó?**
+- Đầu trang: tên tài liệu, tên trường hoặc tên chương.
+- Chân trang: số trang, tên nhóm hoặc ngày hoàn thành.
+- Viết ngắn, chữ nhỏ hơn phần nội dung để người đọc không bị rối mắt.
+**Thao tác trong Microsoft Word.** Các lệnh nằm ở thẻ Insert, nhóm Header & Footer.
+| Việc cần làm | Cách làm |
+|---|---|
+| Thêm đầu trang | Chọn Header, chọn một mẫu rồi gõ nội dung |
+| Thêm chân trang | Chọn Footer, chọn một mẫu rồi gõ nội dung |
+| Đánh số trang | Chọn Page Number, chọn vị trí rồi chọn kiểu số |
+| Sửa nội dung đã có | Nháy đúp chuột vào vùng đầu trang hoặc chân trang |
+| Quay lại soạn thảo | Chọn Close Header and Footer |
+Số trang chèn bằng lệnh là số tự động. Khi em thêm hoặc xoá một trang, các số phía sau tự thay đổi theo.
+Trang bìa thường không hiện số trang. Khi đang ở vùng đầu trang hoặc chân trang, em đánh dấu mục **Different First Page** để trang đầu tiên khác các trang còn lại.
+Ví dụ
+**Ví dụ 1.** Báo cáo 8 trang cần số trang ở giữa, phía dưới.
+Bước 1. Mở thẻ Insert, chọn Page Number.
+Bước 2. Chọn Bottom of Page, rồi chọn mẫu có số nằm giữa.
+Bước 3. Chọn Close Header and Footer. Lướt qua các trang để kiểm tra.
+**Ví dụ 2.** Báo cáo đã có số trang, nay em muốn trang bìa không hiện số.
+Bước 1. Nháy đúp vào chân trang của trang bìa.
+Bước 2. Đánh dấu mục Different First Page. Số trên trang bìa biến mất, các trang sau vẫn còn số.
+
+### tin-8-2-lesson-10a | Bài 10a Định dạng nâng cao cho trang chiếu
+Kiến thức cần nhớ
+Mai trình chiếu bài giới thiệu sách bằng chữ vàng nhạt, cỡ nhỏ, trên nền trắng. Các bạn ngồi cuối lớp không đọc được dòng nào. Nội dung hay nhưng định dạng chưa hợp lí thì người xem vẫn bỏ qua.
+**Màu sắc**
+- Chữ và nền phải tương phản: chữ đậm trên nền nhạt hoặc chữ nhạt trên nền đậm.
+- Màu nóng như đỏ, cam, vàng gây chú ý, hợp để nhấn mạnh. Màu lạnh như xanh dương, xanh lá dịu mắt, hợp làm nền.
+- Cả bài chỉ nên dùng vài màu và giữ thống nhất giữa các trang.
+**Cỡ chữ và phông chữ**
+- Tiêu đề to hơn nội dung. Các ý cùng cấp dùng cùng một cỡ chữ.
+- Chữ phải đủ to để người ngồi xa đọc được. Mỗi trang chỉ ghi vài ý ngắn.
+- Dùng một hoặc hai phông chữ dễ đọc cho cả bài.
+**Hình ảnh và hiệu ứng**
+- Ảnh phải rõ nét và đúng nội dung đang nói.
+- Hiệu ứng dùng vừa phải, giúp người xem theo dõi từng ý, không để trang trí.
+**Số trang và chân trang trong PowerPoint.** Chọn thẻ Insert, chọn Header & Footer. Ở thẻ Slide của hộp thoại có các mục:
+| Mục | Tác dụng |
+|---|---|
+| Date and time | Hiện ngày, giờ |
+| Slide number | Hiện số trang |
+| Footer | Hiện dòng chữ ở chân trang |
+| Don't show on title slide | Không hiện trên trang tiêu đề |
+Nháy **Apply** thì chỉ trang đang chọn thay đổi. Nháy **Apply to All** thì cả bài thay đổi.
+Ví dụ
+**Ví dụ 1.** Thêm số trang và tên lớp 8A cho cả bài, trừ trang tiêu đề.
+Bước 1. Chọn thẻ Insert, chọn Header & Footer.
+Bước 2. Đánh dấu Slide number. Đánh dấu Footer rồi gõ "Lớp 8A".
+Bước 3. Đánh dấu Don't show on title slide, sau đó nháy Apply to All.
+**Ví dụ 2.** Sửa trang chiếu của Mai cho dễ đọc.
+Bước 1. Giữ nền trắng, đổi chữ sang màu xanh đậm để tăng tương phản.
+Bước 2. Rút đoạn văn dài thành ba ý ngắn rồi tăng cỡ chữ.
+Bước 3. Đứng ở cuối lớp nhìn lên màn chiếu. Nếu đọc được mọi chữ là đạt.
+
+### tin-8-2-lesson-11a | Bài 11a Sử dụng bản mẫu tạo bài trình chiếu
+Kiến thức cần nhớ
+Lan có một buổi tối để làm bài giới thiệu câu lạc bộ của lớp. Nếu bắt đầu từ trang trắng, Lan phải tự chọn màu, phông chữ, bố cục cho từng trang. Dùng bản mẫu, Lan có sẵn phần thiết kế và chỉ lo phần nội dung.
+**Bản mẫu** (template) là bài trình chiếu được thiết kế sẵn. Trong đó có màu sắc, phông chữ, hình nền, bố cục các trang và thường có cả nội dung gợi ý. Em thay nội dung gợi ý bằng nội dung của mình.
+**Tạo bài từ bản mẫu trong PowerPoint**
+1. Chọn File, chọn New.
+2. Chọn một mẫu đang hiện, hoặc gõ từ khoá vào ô tìm kiếm khi máy có mạng.
+3. Nháy vào mẫu phù hợp, chọn Create.
+4. Thay chữ, thay ảnh, xoá trang thừa rồi lưu tệp với tên mới.
+**Chọn mẫu thế nào?** Mẫu phải hợp với chủ đề và người xem. Bài về môi trường hợp với mẫu màu xanh, đơn giản. Mẫu quá nhiều hình trang trí sẽ lấn át nội dung.
+**Đưa dữ liệu từ văn bản sang trang chiếu.** Chọn phần cần lấy trong Word, nhấn Ctrl+C. Sang trang chiếu, đặt con trỏ vào khung chữ rồi nhấn Ctrl+V. Sau đó rút gọn thành các ý ngắn.
+**Chèn đường dẫn.** Chọn cụm từ hoặc hình ảnh, vào thẻ Insert, chọn Link. Dán địa chỉ trang web vào ô Address hoặc chọn một tệp trong máy, rồi nháy OK. Khi trình chiếu, em nháy vào đó để mở video hay tài liệu.
+Ví dụ
+**Ví dụ 1.** Lan làm bài giới thiệu câu lạc bộ đọc sách từ bản mẫu.
+Bước 1. Vào File, New, chọn một mẫu đơn giản rồi chọn Create.
+Bước 2. Gõ tên câu lạc bộ vào trang tiêu đề.
+Bước 3. Sao chép phần kế hoạch từ tệp Word, rút lại còn bốn ý.
+Bước 4. Thay ảnh minh hoạ bằng ảnh của lớp, xoá hai trang không dùng.
+**Ví dụ 2.** Lan muốn mở một video giới thiệu sách khi trình bày.
+Bước 1. Gõ dòng "Xem video" trên trang chiếu rồi chọn dòng đó.
+Bước 2. Chọn Insert, Link, dán địa chỉ video vào ô Address, nháy OK.
+Bước 3. Chạy thử bài trình chiếu và nháy vào dòng chữ để kiểm tra.
+
+### tin-8-2-lesson-9b | Bài 9b Thay đổi khung hình, kích thước ảnh
+Kiến thức cần nhớ
+Em chụp ảnh cả lớp để đăng trang web của trường. Ảnh hơi nghiêng, mép trái lọt vào một thùng rác, còn tệp ảnh thì quá lớn. Ba lỗi này sửa được bằng ba thao tác: xoay, cắt và đổi kích thước.
+**Cắt ảnh (crop)** là giữ lại một vùng và bỏ phần bên ngoài. Cắt ảnh giúp bỏ chi tiết thừa, làm nổi bật nhân vật hoặc đổi khung hình từ ngang sang vuông. Phần giữ lại không bị méo.
+**Đổi kích thước (resize, scale)** là thay đổi số điểm ảnh theo chiều rộng và chiều cao. Nội dung ảnh vẫn còn đủ. Khi đổi, em giữ tỉ lệ giữa chiều rộng và chiều cao để hình không bị méo. Phóng to quá nhiều làm ảnh mờ, vì phần mềm phải tự thêm các điểm ảnh mới.
+**Xoay và lật ảnh (rotate, flip).** Xoay 90° dùng khi ảnh bị nằm ngang. Xoay một góc nhỏ dùng khi ảnh hơi nghiêng. Sau khi xoay góc nhỏ, các góc ảnh có khoảng trống nên em cần cắt lại.
+Tên lệnh ở mỗi phần mềm khác nhau một chút:
+| Việc cần làm | Paint.NET | GIMP |
+|---|---|---|
+| Cắt ảnh | Chọn vùng, vào Image, Crop to Selection | Công cụ Crop, kéo vùng rồi nhấn Enter |
+| Đổi kích thước | Image, Resize | Image, Scale Image |
+| Xoay, lật | Các lệnh Rotate, Flip trong Image | Image, Transform |
+Luôn giữ lại ảnh gốc. Sau khi sửa, em dùng Save As hoặc Export As để lưu thành tệp mới.
+Ví dụ
+**Ví dụ 1.** Ảnh gốc rộng 4000, cao 3000 điểm ảnh. Trang web cần ảnh rộng 800 điểm ảnh. Chiều cao mới là bao nhiêu để ảnh không méo?
+Bước 1. Chiều rộng giảm $4000 : 800 = 5$ lần.
+Bước 2. Chiều cao cũng giảm 5 lần: $3000 : 5 = 600$.
+Kích thước mới là 800 × 600 điểm ảnh. Nếu bật chế độ giữ tỉ lệ, em chỉ cần nhập 800, phần mềm tự điền 600.
+**Ví dụ 2.** Sửa tấm ảnh lớp ở phần mở đầu.
+Bước 1. Xoay ảnh một góc nhỏ cho mép bảng nằm ngang.
+Bước 2. Cắt bỏ các góc trống và phần có thùng rác.
+Bước 3. Đổi kích thước cho vừa trang web.
+Bước 4. Lưu thành tệp mới.
+
+### tin-8-2-lesson-10b | Bài 10b Thêm văn bản, tạo hiệu ứng cho ảnh
+Kiến thức cần nhớ
+Lớp 8B muốn làm thiệp tặng thầy cô nhân ngày 20/11 từ một tấm ảnh sân trường. Các bạn cần viết lời chúc lên ảnh và làm nền dịu bớt để chữ nổi rõ.
+**Lớp ảnh (layer).** Hãy hình dung nhiều tấm kính trong xếp chồng lên nhau. Ảnh sân trường nằm ở tấm dưới, dòng chữ nằm ở tấm trên. Em dời tấm chữ đi đâu thì ảnh bên dưới vẫn nguyên. Vì vậy nên đặt chữ ở một lớp riêng.
+**Thêm văn bản**
+1. Tạo lớp mới nằm trên lớp ảnh.
+2. Chọn công cụ Text, chọn phông chữ, cỡ chữ, màu chữ.
+3. Nháy vào vị trí cần viết rồi gõ nội dung.
+Chữ nên tương phản với nền, đặt ở chỗ nền ít chi tiết và không che mặt người.
+**Hiệu ứng** làm thay đổi cách ảnh hiện ra. Một số hiệu ứng hay gặp: làm mờ, làm sắc nét, chuyển sang đen trắng, giả tranh vẽ.
+| Việc cần làm | Paint.NET | GIMP |
+|---|---|---|
+| Thêm lớp mới | Layers, Add New Layer | Layer, New Layer |
+| Thêm chữ | Công cụ Text | Công cụ Text, tự tạo lớp chữ |
+| Làm mờ | Effects, Blurs | Filters, Blur |
+| Giả tranh vẽ | Effects, Artistic | Filters, Artistic |
+| Chỉnh độ sáng, màu sắc | Adjustments | Colors |
+Hiệu ứng chỉ tác động lên **lớp đang chọn**. Nếu em chọn một vùng trước, hiệu ứng chỉ tác động bên trong vùng đó.
+**Lưu ảnh.** Tệp riêng của phần mềm (.pdn của Paint.NET, .xcf của GIMP) giữ được các lớp để sửa tiếp. Tệp .jpg hoặc .png dùng để gửi và in.
+Ví dụ
+**Ví dụ 1.** Làm thiệp 20/11 từ ảnh sân trường.
+Bước 1. Mở ảnh, chọn lớp ảnh và áp dụng hiệu ứng làm mờ nhẹ.
+Bước 2. Tạo lớp mới, chọn công cụ Text, chọn chữ trắng, cỡ lớn.
+Bước 3. Gõ "Chúc mừng thầy cô" lên phần bầu trời vì chỗ đó ít chi tiết.
+Bước 4. Lưu tệp có lớp, rồi xuất thêm một tệp .jpg để in.
+**Ví dụ 2.** Làm nổi bật một bông hoa trong ảnh.
+Bước 1. Dùng công cụ chọn để khoanh vùng bông hoa.
+Bước 2. Dùng lệnh đảo vùng chọn (Invert) để chọn phần nền xung quanh.
+Bước 3. Áp dụng hiệu ứng làm mờ. Nền mờ đi, bông hoa vẫn rõ.
+
+### tin-8-2-lesson-11b | Bài 11b Thực hành tổng hợp
+Kiến thức cần nhớ
+Trường em tổ chức ngày hội đọc sách. Nhóm em nhận làm một tấm ảnh giới thiệu để đăng trang web và in dán bảng tin. Nếu mở phần mềm lên rồi làm theo cảm hứng, nhóm dễ phải làm lại nhiều lần. Nên đi theo năm bước.
+**Bước 1. Xác định yêu cầu.** Ảnh dành cho ai xem, dùng ở đâu, kích thước bao nhiêu? Viết sẵn nội dung chữ: tên sự kiện, thời gian, địa điểm.
+**Bước 2. Chuẩn bị ảnh.** Ưu tiên ảnh tự chụp. Nếu lấy ảnh trên mạng, em phải kiểm tra quyền sử dụng và ghi nguồn. Ảnh có người thì hỏi ý kiến người đó trước khi đăng.
+**Bước 3. Chỉnh khung hình.** Xoay cho thẳng, cắt phần thừa, đổi kích thước và giữ tỉ lệ.
+**Bước 4. Thêm chữ và hiệu ứng.** Mỗi dòng chữ, mỗi hình ghép nằm ở một lớp riêng. Làm mờ hoặc làm sáng phần nền nếu chữ khó đọc.
+**Bước 5. Kiểm tra và lưu.**
+| Loại tệp | Dùng khi nào |
+|---|---|
+| Tệp của phần mềm (.pdn, .xcf) | Giữ các lớp để còn sửa |
+| .jpg | Ảnh chụp, cần tệp nhỏ để gửi, đăng web |
+| .png | Hình có nền trong suốt hoặc nhiều chữ |
+**Tự kiểm tra trước khi nộp**
+- Đứng cách màn hình hai mét, em còn đọc được tên sự kiện không?
+- Ngày giờ, địa điểm, chính tả đã đúng chưa?
+- Hình có bị méo hoặc mờ không?
+Ví dụ
+**Ví dụ 1.** Làm ảnh giới thiệu ngày hội đọc sách.
+Bước 1. Mở ảnh chụp góc thư viện, xoay cho kệ sách thẳng đứng.
+Bước 2. Cắt ảnh theo khung đứng, bỏ phần cửa sổ bị chói.
+Bước 3. Làm mờ nhẹ lớp ảnh nền.
+Bước 4. Tạo lớp mới, gõ tên sự kiện cỡ lớn. Thêm một lớp nữa cho ngày giờ, địa điểm với cỡ nhỏ hơn.
+Bước 5. Lưu tệp có lớp, sau đó xuất tệp .jpg để đăng.
+**Ví dụ 2.** Ghép biểu tượng của lớp vào góc ảnh.
+Bước 1. Mở tệp biểu tượng .png có nền trong suốt, chọn tất cả rồi sao chép.
+Bước 2. Sang ảnh chính, dán vào một lớp mới.
+Bước 3. Thu nhỏ biểu tượng, giữ tỉ lệ, rồi kéo về góc dưới bên phải.
+
+### tin-8-2-lesson-12 | Bài 12 Từ thuật toán đến chương trình
+Kiến thức cần nhớ
+Em muốn làm chương trình Scratch có chú mèo bán vở. Mèo hỏi em mua mấy quyển rồi nói số tiền phải trả. Nếu kéo khối lệnh ngay, em dễ rối vì chưa rõ việc nào làm trước, việc nào làm sau. Nên đi qua ba bước.
+**Bước 1. Viết kịch bản.** Kể bằng lời những gì sẽ xảy ra: ai hỏi, em nhập gì, nhân vật làm gì.
+**Bước 2. Viết thuật toán.** Thuật toán là dãy các chỉ dẫn rõ ràng, có thứ tự, cho biết cách đi từ đầu vào đến đầu ra. Em có thể liệt kê từng bước hoặc vẽ sơ đồ khối.
+**Bước 3. Viết chương trình.** Chương trình là dãy các lệnh điều khiển máy tính thực hiện thuật toán. Các lệnh phải viết bằng một ngôn ngữ lập trình.
+| | Thuật toán | Chương trình |
+|---|---|---|
+| Dành cho ai | Con người đọc để hiểu cách làm | Máy tính thực hiện |
+| Viết bằng gì | Lời nói hằng ngày, sơ đồ khối | Ngôn ngữ lập trình như Scratch, Python |
+| Yêu cầu | Rõ ràng, đúng thứ tự | Đúng quy tắc của ngôn ngữ lập trình |
+Cùng một thuật toán có thể viết thành chương trình ở nhiều ngôn ngữ lập trình khác nhau.
+Viết xong, em chạy thử với vài giá trị đã biết kết quả. Nếu máy cho kết quả khác, em xem lại thuật toán trước, rồi xem lại từng lệnh.
+Ví dụ
+**Ví dụ 1.** Mèo bán vở, mỗi quyển giá 8000 đồng.
+Thuật toán:
+1. Nhập số quyển vở.
+2. Tính số tiền bằng số quyển nhân với 8000.
+3. Thông báo số tiền.
+Chương trình Scratch:
+1. Khối bắt đầu khi bấm vào lá cờ xanh.
+2. Khối hỏi "Bạn mua mấy quyển vở?" và đợi.
+3. Khối đặt biến Tiền thành trả lời nhân 8000.
+4. Khối nói Tiền.
+Chạy thử với 5 quyển, mèo phải nói 40000.
+**Ví dụ 2.** Mèo vẽ hình vuông có cạnh 100 bước.
+Thuật toán: đặt bút, sau đó làm 4 lần việc "đi 100 bước rồi quay phải 90 độ", cuối cùng nhấc bút.
+Chương trình Scratch: dùng nhóm lệnh Bút vẽ, khối lặp lại 4, bên trong có khối di chuyển 100 bước và khối xoay phải 90 độ.
+
+### tin-8-2-lesson-13 | Bài 13 Biểu diễn dữ liệu
+Kiến thức cần nhớ
+Trong trò chơi hứng táo, điểm bắt đầu từ 0. Mỗi quả táo hứng được thêm 10 điểm. Số điểm thay đổi liên tục, còn mức thưởng 10 điểm thì không đổi. Máy tính phải nhớ cả hai loại giá trị này.
+**Biến** là vùng nhớ được đặt tên, giá trị của nó có thể thay đổi khi chương trình chạy. Ví dụ biến Điểm. Nên đặt tên biến gợi nghĩa, như Điểm, Tuổi, thay vì a, b.
+**Hằng** là giá trị không thay đổi trong suốt quá trình chạy, ví dụ số 10 ở trên.
+**Kiểu dữ liệu** cho biết giá trị thuộc loại nào và làm được phép toán gì.
+| Kiểu | Ví dụ | Phép toán hay dùng |
+|---|---|---|
+| Số | 8; 2.5; -3 | Cộng, trừ, nhân, chia, so sánh |
+| Xâu kí tự | Lan, lớp 8A | Ghép hai xâu, đếm số kí tự |
+| Lôgic | đúng, sai | và, hoặc, không phải |
+Khi gõ số thập phân trong Scratch, em dùng dấu chấm, ví dụ 2.5.
+**Biểu thức** là sự kết hợp của hằng, biến và phép toán. Biểu thức (Toán + Văn) / 2 cho kết quả là số. Biểu thức Điểm > 50 cho kết quả là đúng hoặc sai. Trong Scratch, dấu * là nhân, dấu / là chia. Khi các khối lồng nhau, khối bên trong được tính trước.
+**Hai lệnh hay dùng với biến**
+- "Đặt Điểm thành 10": biến nhận giá trị mới là 10, giá trị cũ mất đi.
+- "Thay đổi Điểm một lượng 10": cộng thêm 10 vào giá trị đang có.
+Ví dụ
+**Ví dụ 1.** Tính điểm trung bình ba bài kiểm tra 8, 7 và 9.
+Bước 1. Tạo bốn biến: Bài1, Bài2, Bài3, TrungBình.
+Bước 2. Đặt Bài1 thành 8, Bài2 thành 7, Bài3 thành 9.
+Bước 3. Đặt TrungBình thành (Bài1 + Bài2 + Bài3) / 3.
+Kết quả: $(8 + 7 + 9) : 3 = 8$.
+**Ví dụ 2.** Theo dõi giá trị của biến Điểm qua từng lệnh.
+| Lệnh | Điểm sau lệnh |
+|---|---|
+| Đặt Điểm thành 0 | 0 |
+| Thay đổi Điểm một lượng 10 | 10 |
+| Thay đổi Điểm một lượng 10 | 20 |
+| Đặt Điểm thành Điểm * 2 | 40 |
+
+### tin-8-2-lesson-14 | Bài 14 Cấu trúc điều khiển
+Kiến thức cần nhớ
+Một robot lau nhà bật máy, hạ chổi rồi chạy. Nếu gặp tường, nó quay sang hướng khác. Nó làm như vậy cho đến khi pin yếu. Trong vài câu đó đã có đủ ba cấu trúc điều khiển.
+**Cấu trúc tuần tự.** Các lệnh được thực hiện lần lượt từ trên xuống dưới: bật máy, hạ chổi, chạy.
+**Cấu trúc rẽ nhánh.** Máy kiểm tra một điều kiện rồi chọn việc làm.
+- Dạng thiếu: nếu điều kiện đúng thì làm, sai thì bỏ qua.
+- Dạng đủ: nếu điều kiện đúng thì làm việc 1, nếu không thì làm việc 2.
+**Cấu trúc lặp.** Một nhóm lệnh được thực hiện nhiều lần.
+| Tình huống | Khối lệnh Scratch |
+|---|---|
+| Chỉ làm thêm khi điều kiện đúng | nếu … thì |
+| Chọn một trong hai việc | nếu … thì … nếu không thì … |
+| Biết trước số lần lặp | lặp lại 10 |
+| Chưa biết số lần, dừng khi có điều kiện | lặp lại cho đến khi … |
+| Lặp mãi suốt chương trình | liên tục |
+Các cấu trúc có thể **lồng vào nhau**. Với robot, khối "nếu chạm tường thì quay" nằm bên trong khối "lặp lại cho đến khi pin yếu".
+Cách chọn nhanh: tự hỏi "Việc này có phải làm nhiều lần không?". Nếu có thì dùng lặp. Rồi hỏi "Có lúc làm, có lúc không?". Nếu có thì dùng rẽ nhánh.
+Ví dụ
+**Ví dụ 1.** Nhập điểm, thông báo "Đạt" nếu điểm từ 5 trở lên, ngược lại thông báo "Chưa đạt".
+Scratch không có sẵn khối "lớn hơn hoặc bằng", nên em viết theo điều kiện ngược:
+Bước 1. Hỏi điểm và đợi.
+Bước 2. Nếu trả lời < 5 thì nói "Chưa đạt", nếu không thì nói "Đạt".
+Thử với 5: điều kiện 5 < 5 sai nên máy nói "Đạt". Kết quả đúng.
+**Ví dụ 2.** Tính tổng $1 + 2 + 3 + 4 + 5$.
+Bước 1. Đặt Tổng thành 0, đặt i thành 1.
+Bước 2. Lặp lại 5 lần: thay đổi Tổng một lượng i, rồi thay đổi i một lượng 1.
+| Lần lặp | 1 | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|---|
+| Tổng | 1 | 3 | 6 | 10 | 15 |
+
+### tin-8-2-lesson-15 | Bài 15 Gỡ lỗi
+Kiến thức cần nhớ
+Em làm chương trình tính điểm trung bình hai bài kiểm tra. Nhập 8 và 6, máy nói 11. Chương trình vẫn chạy trơn tru, không báo gì cả, nhưng trung bình của 8 và 6 không thể lớn hơn 8. Chương trình này có lỗi.
+**Hai loại lỗi thường gặp**
+- **Lỗi cú pháp**: lệnh viết sai quy tắc của ngôn ngữ lập trình, nên chương trình không chạy được. Trong Scratch lỗi này rất hiếm vì các khối chỉ ghép được khi khớp nhau.
+- **Lỗi lôgic**: chương trình vẫn chạy nhưng cho kết quả sai. Nguyên nhân là dùng nhầm phép toán, sai điều kiện hoặc sai thứ tự lệnh.
+**Gỡ lỗi** là tìm ra chỗ sai và sửa. Các bước nên làm:
+1. Chạy thử với dữ liệu em đã biết kết quả đúng. Chọn cả giá trị bình thường và giá trị ở ranh giới của điều kiện.
+2. So sánh kết quả của máy với kết quả đúng.
+3. Khoanh vùng chỗ sai: chạy từng phần, cho hiện giá trị của biến trên sân khấu, thêm khối "nói" hoặc "đợi" để kịp quan sát.
+4. Sửa một chỗ rồi chạy thử lại.
+| Biểu hiện | Nguyên nhân hay gặp |
+|---|---|
+| Chơi lại mà điểm không về 0 | Quên đặt Điểm thành 0 lúc bắt đầu |
+| Nhân vật chạy mãi không dừng | Điều kiện dừng không bao giờ đúng |
+| Kết quả tính sai | Các phép toán lồng nhau sai thứ tự |
+| Tổng thiếu một số cuối | Vòng lặp dừng sớm một lần |
+Ví dụ
+**Ví dụ 1.** Sửa chương trình tính điểm trung bình ở trên.
+Bước 1. Xem biểu thức đang dùng: 8 + (6 / 2). Máy chia trước được 3, cộng 8 được 11.
+Bước 2. Sửa lại để cộng trước: (8 + 6) / 2 = 7.
+Bước 3. Thử thêm với 10 và 0, máy nói 5. Kết quả đúng.
+**Ví dụ 2.** Chương trình tính tổng từ 1 đến 5 lại cho 10 thay vì 15. Đoạn lệnh: đặt i thành 1, lặp lại cho đến khi i = 5, mỗi lần cộng i vào Tổng rồi tăng i thêm 1.
+Bước 1. Theo dõi: máy cộng 1, 2, 3, 4. Khi i bằng 5 thì vòng lặp dừng ngay, số 5 chưa được cộng.
+Bước 2. Sửa điều kiện thành "cho đến khi i > 5".
+Bước 3. Chạy lại, Tổng bằng 15.
+
+### tin-8-2-lesson-16 | Bài 16 Tin học với nghề nghiệp
+Kiến thức cần nhớ
+Trong nhà Nam, chị họ làm kế toán, chú làm bác sĩ, cô bán hàng qua mạng. Không ai là lập trình viên, nhưng ngày nào họ cũng làm việc với máy tính. Tin học có mặt ở rất nhiều nghề, theo hai cách khác nhau.
+**Nhóm 1. Nghề thuộc lĩnh vực tin học.** Người làm nghề trực tiếp tạo ra, quản lí hoặc bảo vệ phần mềm, mạng và dữ liệu. Ví dụ: lập trình viên, quản trị mạng, thiết kế trang web, chuyên viên an toàn thông tin, phân tích dữ liệu.
+**Nhóm 2. Nghề ứng dụng tin học.** Người làm nghề dùng tin học làm công cụ để làm nhanh hơn, chính xác hơn.
+| Nghề | Tin học giúp gì |
+|---|---|
+| Bác sĩ | Xem ảnh chụp trên màn hình, tra cứu hồ sơ bệnh án điện tử |
+| Kế toán | Lập bảng lương, tính toán bằng phần mềm bảng tính |
+| Kiến trúc sư | Vẽ bản thiết kế, xem mô hình ngôi nhà trước khi xây |
+| Nông dân | Theo dõi độ ẩm đất, hẹn giờ tưới, bán nông sản qua mạng |
+| Nhà báo | Soạn bài, xử lí ảnh, đăng tin nhanh |
+**Bình đẳng giới trong tin học.** Khả năng học tin học không phụ thuộc là nam hay nữ. Vào thế kỉ 19, bà Ada Lovelace đã viết một thuật toán cho một chiếc máy tính còn nằm trên bản thiết kế. Bà thường được coi là lập trình viên đầu tiên. Bà Grace Hopper là người đi đầu trong việc tạo ra chương trình dịch cho máy tính. Ngày nay cả nam và nữ đều làm lập trình, thiết kế, quản lí dự án.
+Khi chọn nghề, em nên dựa vào sở thích, năng lực và nhu cầu của xã hội. Từ lớp 8, em có thể chuẩn bị bằng cách học tốt Toán, Tin học, Tiếng Anh và thử làm một sản phẩm nhỏ.
+Ví dụ
+**Ví dụ 1.** Xếp các nghề sau vào hai nhóm: quản trị mạng, hướng dẫn viên du lịch, lập trình viên, giáo viên.
+Bước 1. Hỏi: công việc chính có phải là tạo ra hoặc quản lí phần mềm, mạng, dữ liệu không?
+Bước 2. Quản trị mạng và lập trình viên: có, nên thuộc nhóm 1.
+Bước 3. Hướng dẫn viên và giáo viên dùng máy tính để tra cứu, soạn bài nên thuộc nhóm 2.
+**Ví dụ 2.** Nhóm em làm trò chơi Scratch. Một bạn nói: "Con trai lập trình, con gái trang trí". Nên phân công lại thế nào?
+Cách làm: hỏi từng bạn thích gì, làm tốt việc gì. Mai thạo Scratch nên nhận phần lập trình. Hùng vẽ đẹp nên nhận phần nhân vật. Mỗi việc giao cho người phù hợp, không xét nam hay nữ.
