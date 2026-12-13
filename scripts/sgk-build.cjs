@@ -1,11 +1,14 @@
 // Textbook lessons: ke-hoach/sgk/bai/<folder>/<id>.md  →  public/sgk/<folder>.json + public/sgk/index.json
 //   node scripts/sgk-build.cjs            all folders
 //   node scripts/sgk-build.cjs toan-6-1   one folder (index.json is always rebuilt from every folder)
+//   node scripts/sgk-build.cjs --checked  only lessons whose answers the second AI (sgk-check.mts) agreed with: what gets published.
+//                                         "checked: yes" in a lesson's front matter means a person settled the disagreement.
 // Lessons with an error are reported and left out, so a half-written lesson never reaches students.
 // Pictures are Wikimedia Commons file names and videos are YouTube ids: both are looked up here, and one that
 // does not exist is dropped (writers, human or AI, do get these wrong). Results are kept in link-cache.json.
 const fs = require("fs");
 const path = require("path");
+const crypto = require("crypto");
 const katex = require("katex");
 
 const ROOT = path.resolve(__dirname, "..");
@@ -14,6 +17,10 @@ const OUT = path.join(ROOT, "public", "sgk");
 const CACHE_FILE = path.join(ROOT, "ke-hoach", "sgk", "link-cache.json");
 const LIST = JSON.parse(fs.readFileSync(path.join(ROOT, "ke-hoach", "sgk", "danh-sach-bai.json"), "utf8"));
 const SUBJECT = { toan: "math", van: "literature", anh: "english", khtn: "science", sudia: "social", tin: "informatics", gdcd: "civic" };
+const CHECKED_ONLY = process.argv.includes("--checked");
+const CHECK_FILE = path.join(ROOT, "ke-hoach", "sgk", "kiem-tra-cheo.json");
+const checks = CHECKED_ONLY && fs.existsSync(CHECK_FILE) ? JSON.parse(fs.readFileSync(CHECK_FILE, "utf8")) : {};
+const hashOf = (l) => crypto.createHash("sha1").update(l.content + JSON.stringify(l.quiz)).digest("hex").slice(0, 12); // same as sgk-check.mts
 const SECTIONS = ["Mục tiêu", "Kiến thức cần nhớ", "Ví dụ", "Dễ nhầm", "Tóm tắt"];
 
 const cache = fs.existsSync(CACHE_FILE) ? JSON.parse(fs.readFileSync(CACHE_FILE, "utf8")) : { images: {}, videos: {} };
@@ -50,7 +57,7 @@ function parseQuestions(text, errors) {
     const ans = /Đáp án(?: đúng)?\s*:?\s*(?:\*\*)?\s*([ABCD])\b/.exec(b)?.[1];
     const why = /Giải thích\s*:?\s*(?:\*\*)?\s*([\s\S]+)$/.exec(b)?.[1].trim();
     if (!q || opts.some((o) => !o) || !ans || !why) return errors.push(`câu ${i + 1} sai mẫu (cần A–D, Đáp án, Giải thích)`);
-    if (new Set(opts.map((o) => o.toLowerCase())).size < 4) errors.push(`câu ${i + 1} có phương án trùng nhau`);
+    if (new Set(opts).size < 4) errors.push(`câu ${i + 1} có phương án trùng nhau`);
     out.push({ question: q[1].trim(), options: opts, correctIndex: "ABCD".indexOf(ans), explanation: why });
   });
   return out;
@@ -155,9 +162,15 @@ async function buildFolder(folder) {
   await lookUpVideos(Object.values(parsed).flatMap((p) => (p.meta.videos || []).map((s) => videoId(split(s)[0]))));
 
   const lessons = {};
+  let held = 0;
   for (const x of want) {
     const p = parsed[x.id];
     if (!p) continue;
+    if (CHECKED_ONLY && !/^(yes|có)$/i.test(p.meta.checked || "")) {
+      const c = checks[x.id];
+      if (c?.hash !== hashOf(p)) { held++; continue; } // not checked yet
+      if (c.wrong.length) { held++; warnings.push(`${x.id}: hai AI ra đáp án khác nhau, giữ lại chờ sửa`); continue; }
+    }
     const images = (p.meta.images || []).map((s) => {
       const [name, caption] = split(s);
       const info = cache.images[name.replace(/^File:/i, "")];
@@ -174,9 +187,9 @@ async function buildFolder(folder) {
     lessons[x.id] = { content: p.content, quiz: p.quiz, images, videos, ...(p.meta.review ? { review: p.meta.review } : {}) };
   }
   fs.mkdirSync(OUT, { recursive: true });
-  if (Object.keys(lessons).length) fs.writeFileSync(path.join(OUT, `${folder}.json`), JSON.stringify({ lessons }));
+  if (files.length) fs.writeFileSync(path.join(OUT, `${folder}.json`), JSON.stringify({ lessons }));
   const n = Object.keys(lessons).length;
-  console.log(`${problems.length ? "✗" : "✓"} ${folder}: ${n}/${want.length} bài đạt, ${Object.values(lessons).reduce((a, l) => a + l.images.length, 0)} ảnh, ${Object.values(lessons).reduce((a, l) => a + l.videos.length, 0)} video`);
+  console.log(`${problems.length ? "✗" : "✓"} ${folder}: ${n}/${want.length} bài đạt, ${Object.values(lessons).reduce((a, l) => a + l.images.length, 0)} ảnh, ${Object.values(lessons).reduce((a, l) => a + l.videos.length, 0)} video${held ? `, giữ lại ${held} bài chưa soát xong` : ""}`);
   problems.forEach((p) => console.log("   LỖI  ", p));
   warnings.forEach((w) => console.log("   BỎ   ", w));
   return problems.length;
@@ -202,7 +215,8 @@ function buildIndex() {
 buildIndex.seen = {};
 
 (async () => {
-  const folders = process.argv.slice(2).length ? process.argv.slice(2) : [...new Set(LIST.map((x) => x.thuMuc))].filter((f) => fs.existsSync(path.join(SRC, f)));
+  const asked = process.argv.slice(2).filter((a) => !a.startsWith("--"));
+  const folders = asked.length ? asked : [...new Set(LIST.map((x) => x.thuMuc))].filter((f) => fs.existsSync(path.join(SRC, f)));
   let bad = 0;
   for (const f of folders) bad += await buildFolder(f);
   buildIndex();
