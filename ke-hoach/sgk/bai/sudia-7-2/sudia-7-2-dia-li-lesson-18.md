@@ -4,6 +4,16 @@ title: Châu Đại Dương
 nguon: gemini
 timanh: Oceania map; Australian landscape
 images:
+  - Aerial view of Uluru.jpg | Khối đá khổng lồ Uluru nhìn từ cao
+  - 14. Uluru at dawn.jpg | Khối đá đỏ Uluru lúc bình minh
+  - Golden Uluru Sunset.jpg | Đá Uluru ánh vàng rực khi hoàng hôn
+  - Desert Flowers and Uluru.jpg | Hoa hoang mạc nở trước khối đá Uluru
+  - Desert Vegetation - 2013.04 - panoramio.jpg | Thực vật hoang mạc khô hạn tại Ô-xtrây-li-a
+  - Great Barrier Reef (GBR) 1.jpg | Rạn san hô Great Barrier nhìn từ cao
+  - Great Barrier Reef (GBR) 2.jpg | Rạn san hô Great Barrier giữa biển xanh
+  - Giant clam at Great Barrier Reef.jpg | Trai khổng lồ sống tại rạn san hô
+  - Bridled Tern - Great Barrier Reef.jpg | Chim biển sống ở rạn san hô Úc
+  - AUS greatbarr 1.jpg | Rạn san hô kéo dài ven biển Úc
 videos:
   - v1bWgV9Iv8M | Bài giảng cùng bài trên YouTube.
   - O7Jbh8ujDbc | Bài giảng trên kênh VietJack Tiểu học & THCS.

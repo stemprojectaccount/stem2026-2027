@@ -3,6 +3,16 @@ id: sudia-8-1-lich-su-lesson-6
 title: Công cuộc khai phá vùng đất phía Nam từ thế kỉ XVI đến thế kỉ XVIII
 timanh: Ly Son Island; Ha Tien Vietnam
 images:
+  - Hoi An the ky 17 (2).jpg | Tranh cuộn mô tả thương cảng Hội An xưa
+  - Red Seal Ship departs Nagasaki to Annam (Vietnam).jpg | Thuyền buôn Nhật Bản đến Đàng Trong
+  - Hoi An Ancient Town.jpg | Khu phố cổ thương cảng Hội An
+  - Crossing the Bridge, Hoi An Ancient Town, Vietnam (6944149870).jpg | Cây cầu cổ kính tại phố cổ Hội An
+  - Dức An Ancient House (40481939392).jpg | Nhà cổ truyền thống tại Hội An
+  - Canal in Mekong Delta - My Tho - Vietnam (15726848817).jpg | Kênh rạch xanh vùng Đồng bằng Nam Bộ
+  - Mekong Delta Ham Luong River.jpg | Dòng sông rộng lớn miền Tây Nam Bộ
+  - Les rives du Mékong (Sa Dec, Vietnam) (6662962845).jpg | Cảnh quan bờ sông vùng Sa Đéc
+  - CanThoFloatingMarket.jpg | Chợ nổi trên sông vùng Cần Thơ
+  - Dừa nước.jpg | Rặng dừa nước đặc trưng vùng Nam Bộ
 videos:
   - NckDX2wgBzk | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - Du_6u9dC8-4 | Bài giảng trên kênh VietJack Tiểu học & THCS.

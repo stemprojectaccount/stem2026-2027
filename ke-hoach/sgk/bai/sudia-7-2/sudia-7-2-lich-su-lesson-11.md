@@ -3,6 +3,16 @@ id: sudia-7-2-lich-su-lesson-11
 title: Nhà Lý xây dựng và phát triển đất nước (1009 – 1225)
 timanh: One Pillar Pagoda Hanoi; Temple of Literature Hanoi
 images:
+  - One Pillar Pagoda.jpg | Chùa Một Cột dựng trên trụ đá giữa hồ
+  - Chùa Diên Hựu.jpg | Mái ngói cong của ngôi chùa Một Cột
+  - Cổng chùa Diên Hựu.jpg | Cổng vào khu di tích chùa Diên Hựu
+  - Chua Mot Cot.jpg | Ngôi chùa gỗ nhỏ đứng trên một cột
+  - Chùa Một Cột 1.JPG | Chùa Một Cột và bậc thang dẫn lên
+  - Chùa Một Cột 2.JPG | Toàn cảnh chùa Một Cột giữa mặt hồ
+  - One Pillar Pagoda Hanoi.jpg | Chùa Một Cột nhìn từ góc sân gạch
+  - One Pillar Pagoda, Hanoi (April 1896) Firmin-André Salles.jpg | Ảnh tư liệu xưa chụp chùa Một Cột
+  - La pagode au pilier unique (Hanoi).jpg | Chùa Một Cột soi bóng xuống mặt nước
+  - The One Pillar Pagoda, Hanoi, Vietnam (32927988983).jpg | Chùa Một Cột giữa hàng cây xanh mát
 videos:
   - yDYgOuCMPqQ | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - bc3P0rn_hsM | Bài giảng trên kênh VietJack Tiểu học & THCS.

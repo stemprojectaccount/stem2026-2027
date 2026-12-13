@@ -3,6 +3,16 @@ id: sudia-7-2-lich-su-lesson-15
 title: Nước Đại Ngu thời Hồ (1400 – 1407)
 timanh: Citadel of the Ho Dynasty; Ho Dynasty citadel gate
 images:
+  - Ho dynasty's citadel, Vietnam.jpg | Cổng thành nhà Hồ xây bằng đá khối
+  - Cổng Nam.jpg | Cổng Nam thành nhà Hồ gồm ba vòm đá
+  - Cổng Bắc thành nhà Hồ .jpg | Cổng Bắc bằng đá xanh của thành nhà Hồ
+  - Tay Do castle South gate.JPG | Cổng thành đá đồ sộ phía Nam Tây Đô
+  - Tay Do castle North gate.JPG | Vòm cổng đá phía Bắc thành Tây Đô
+  - Tay Do castle East gate.JPG | Cổng Đông bằng đá khối của thành nhà Hồ
+  - 20-Ngói đầu đao.jpg | Hiện vật ngói đầu đao cổ thời nhà Hồ
+  - Ky-bi-doi-rong-da-mat-dau-o-thanh-nha-ho.jpg | Đôi rồng đá chạm khắc tại thành nhà Hồ
+  - 12-gieng vua-dan te nam giao.JPG | Giếng đá cổ tại khu đàn tế Nam Giao
+  - La thanh 2.jpg | Đoạn bờ đất cổ thuộc di tích thành nhà Hồ
 videos:
   - BHvYjKgRlos | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - 0r5fbG_cl6Q | Bài giảng trên kênh VietJack Tiểu học & THCS.

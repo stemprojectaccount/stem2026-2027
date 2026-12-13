@@ -4,6 +4,7 @@ title: Đặc điểm dân cư, xã hội châu Á
 nguon: gemini
 timanh: Asia population density; Asian cultural diversity
 images:
+  - Population density map of the world.svg | Bản đồ mật độ dân số thế giới
 videos:
   - 69bEiU_hA_w | Bài giảng cùng bài trên YouTube.
   - 9AT9QbIG23M | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

@@ -4,6 +4,16 @@ title: Vị trí địa lí, phạm vi châu Mỹ. Sự phát kiến ra châu M�
 nguon: gemini
 timanh: Americas physical map; Columbus voyage 1492 map
 images:
+  - Viajes de colon en.svg | Bản đồ bốn chuyến hải trình Cô-lôm-bô
+  - Columbus first voyage.jpg | Bản đồ hành trình đầu tiên Cô-lôm-bô
+  - Columbus second voyage.jpg | Bản đồ hải trình thứ hai Cô-lôm-bô
+  - Columbus third voyage.jpg | Bản đồ chuyến đi thứ ba Cô-lôm-bô
+  - Columbus fourth voyage.jpg | Bản đồ chuyến đi thứ tư Cô-lôm-bô
+  - The Four Voyages of Columbus, 1492–1503.jpg | Bản đồ hải trình Cô-lôm-bô vượt biển
+  - Columbus routes.png | Tuyến đường biển Cô-lôm-bô đến châu Mỹ
+  - Christopher Columbus by Carl von Piloty.png | Tranh chân dung nhà hàng hải Cô-lôm-bô
+  - Un nuevo continente, América.jpg | Bản đồ cổ phác họa lục địa châu Mỹ
+  - Discovery of America.jpg | Bản đồ lịch sử hành trình tìm châu Mỹ
 videos:
   - 2bbr6c1S6nE | Bài giảng cùng bài trên YouTube.
   - nbYDhL9jcSw | Bài giảng trên kênh VietJack Tiểu học & THCS.

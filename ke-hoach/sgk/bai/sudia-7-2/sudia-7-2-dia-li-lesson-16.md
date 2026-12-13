@@ -4,6 +4,16 @@ title: Đặc điểm tự nhiên Trung và Nam Mỹ
 nguon: gemini
 timanh: South America landscape; Andes mountains nature
 images:
+  - Aconcagua2016.jpg | Đỉnh núi Aconcagua cao nhất dãy An-đét
+  - Andean volcanoes - Vulkanen der Anden.jpg | Các ngọn núi lửa thuộc dãy núi An-đét
+  - Andes Cordillera, Chile.jpg | Dãy núi An-đét hùng vĩ tại Chi-lê
+  - Andes mountain range in Winter, Chile June 2025.jpg | Dãy núi An-đét phủ tuyết trắng mùa đông
+  - Andean Landscape.jpg | Cảnh quan thiên nhiên vùng núi cao An-đét
+  - Chachacomani from Lago Titicaca.jpg | Hồ Titicaca nhìn về phía dãy núi An-đét
+  - Centralandes altiplano.jpg | Cao nguyên rộng lớn giữa dãy núi An-đét
+  - Amazon river, Brazil.jpg | Dòng sông A-ma-dôn rộng lớn tại Bra-xin
+  - Amazon River - 2018.jpg | Sông A-ma-dôn chảy qua rừng rậm nhiệt đới
+  - Beagle channel Argentina.jpg | Kênh biển và núi tuyết ở Nam Mỹ
 videos:
   - S41auRZkvxM | Bài giảng cùng bài trên YouTube.
   - OHla1K3DYN4 | Bài giảng trên kênh VietJack Tiểu học & THCS.

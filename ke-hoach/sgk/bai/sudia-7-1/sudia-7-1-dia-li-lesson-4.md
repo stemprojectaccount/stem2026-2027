@@ -4,6 +4,15 @@ title: Liên minh châu Âu
 nguon: gemini
 timanh: European Union flag; European Union map
 images:
+  - EURObanknotes.JPG | Nhiều tờ tiền giấy euro xếp cạnh nhau
+  - Pile of Euro Notes (5856649637).jpg | Chồng tiền giấy euro nhiều mệnh giá
+  - EU 2020.png | Bản đồ các nước Liên minh châu Âu
+  - EU and candidate countries map.svg | Bản đồ thành viên và ứng viên EU
+  - European Union Map.svg | Bản đồ lãnh thổ Liên minh châu Âu
+  - European Union Members.png | Bản đồ các quốc gia thành viên EU
+  - European Union Map (printable).png | Bản đồ nét đen trắng Liên minh châu Âu
+  - Map of EU Member States..png | Bản đồ tô màu các nước thuộc EU
+  - Simple map of the European Union 2026 (English).jpg | Bản đồ đơn giản Liên minh châu Âu
 videos:
   - jCDdGw6sbO0 | Bài giảng cùng bài trên YouTube.
   - zPVhF-aImA0 | Bài giảng trên kênh VietJack Tiểu học & THCS.

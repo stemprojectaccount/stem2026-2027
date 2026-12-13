@@ -4,6 +4,16 @@ title: Đô thị: Lịch sử và hiện tại
 nguon: gemini
 timanh: ancient city landscape; modern urban skyline
 images:
+  - Ancient Pompeii (LHS), Modern Pompeii (RHS) and Vesuvius (Centre) (52786653083).jpg | Thành phố cổ Pompeii và đô thị hiện đại
+  - Pompéi les places et les rues.jpg | Quảng trường và đường phố cổ đại Pompeii
+  - Pompei (5630496689).jpg | Phế tích đô thị cổ Pompeii nhìn rộng
+  - Pompei (28458234563).jpg | Khu dân cư đá cổ tại Pompeii
+  - Nunceria gate 1000661.jpg | Cổng thành đá cổ của đô thị Pompeii
+  - A Hong Kong Night from Above.jpg | Đô thị hiện đại Hồng Kông về đêm
+  - Frankfurt Skyline-.jpg | Đường chân trời tòa nhà cao tầng Frankfurt
+  - Aerial view of Mumbai Central skyline.jpg | Đô thị hiện đại Mumbai nhìn từ cao
+  - 30th Street Skyscrapers (51422825498).jpg | Các tòa nhà chọc trời đô thị lớn
+  - City skyscraper architecture (Unsplash).jpg | Kiến trúc nhà cao tầng thành phố hiện đại
 videos:
 ---
 ## Mục tiêu

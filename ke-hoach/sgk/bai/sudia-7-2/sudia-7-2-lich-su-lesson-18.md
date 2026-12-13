@@ -4,6 +4,10 @@ title: Vương quốc Chăm-pa và vùng đất Nam Bộ từ đầu thế kỉ 
 nguon: gemini
 timanh: Champa kingdom map; Nam Bo ancient land
 images:
+  - Poklongarai contemporary stela.jpg | Bia đá cổ khắc chữ liên quan Po Klong Garai
+  - Angkor Thom Bayon 52.jpg | Phù điêu đá khắc cảnh thuyền chiến xưa
+  - Angkor Thom Bayon 53.jpg | Phù điêu đá mô tả binh sĩ chiến đấu
+  - Bas relief in Bayon, Angkor (2).JPG | Tác phẩm phù điêu chạm nổi trên tường đá
 videos:
   - dv4DLZ0PxZs | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - VAq5dLSrtfY | Bài giảng trên kênh VietJack Tiểu học & THCS.

@@ -3,6 +3,16 @@ id: sudia-8-1-lich-su-lesson-2
 title: Cách mạng tư sản Pháp cuối thế kỉ XVIII
 timanh: Storming of the Bastille; Third Estate caricature 1789
 images:
+  - Le Tiers-État soutient le poids du Royaume.jpg | Tranh biếm họa Đẳng cấp thứ ba gánh thuế
+  - 11-french revolution 1789.jpg | Tranh vẽ bối cảnh Cách mạng Pháp 1789
+  - Gravure-arrivée sous le règne de Louis XVI le 14 juillet 1789-AE-II-3614-Archives-nationales-France.jpg | Tranh khắc sự kiện ngày 14 tháng 7
+  - Jacques François Joseph Swebach, Louis XVI Entering Paris, October 6, 1789.jpg | Tranh vẽ vua Louis XVI tiến vào Paris
+  - Arrestation de Louis XVI à Varennes, 21-22 juin 1791. D.9095(2).jpg | Tranh vẽ cảnh bắt giữ vua Louis XVI
+  - Clément Belle - La Convention Nationale décrète l'abolition de la monarchie 1.jpg | Tranh minh họa Quốc hội xóa bỏ quân chủ
+  - Cinq militants révolutionnaires, D.15871.jpg | Tranh vẽ năm nhà hoạt động cách mạng Pháp
+  - Lesueur - Club Patriotique de Femmes.jpg | Tranh vẽ câu lạc bộ phụ nữ yêu nước
+  - Cartoon of active versus passive french revolution citizens.jpg | Tranh biếm họa quyền công dân thời cách mạng
+  - Le génie de Rousseau éclairant l'assemblée nationale.jpg | Tranh minh họa tư tưởng Rousseau tại Quốc hội
 videos:
   - CaytMEeD8nM | Giảng nguyên nhân, diễn biến và ý nghĩa của cách mạng Pháp theo bài trong sách.
   - 9MOHsrSXEjc | Bài giảng trên kênh VietJack Tiểu học & THCS.

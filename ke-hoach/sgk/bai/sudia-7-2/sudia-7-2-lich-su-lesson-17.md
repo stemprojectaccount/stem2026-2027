@@ -3,6 +3,16 @@ id: sudia-7-2-lich-su-lesson-17
 title: Đại Việt thời Lê sơ (1428 – 1527)
 timanh: doctoral stelae Temple of Literature; Le Thanh Tong
 images:
+  - Doctors' Stelae (4856350688).jpg | Hàng bia đá tiến sĩ đặt trên lưng rùa
+  - Doctors' Stelae (4856353228).jpg | Cận cảnh bia đá khắc chữ Hán cổ
+  - Hiền tài là nguyên khí của quốc gia.jpg | Câu chữ khắc nổi trên tấm bia đá cổ
+  - Nhà bia tiến sĩ.jpg | Mái nhà che hàng bia tiến sĩ Văn Miếu
+  - Stelae of Doctors - Temple of Literature, Hanoi - DSC04561.JPG | Dãy bia tiến sĩ xếp thẳng hàng dưới mái
+  - Stelae of Doctors - Temple of Literature, Hanoi - DSC04563.JPG | Tượng rùa đá đội bia khắc chữ Hán
+  - Stelae of Doctors - Temple of Literature, Hanoi - DSC04566.JPG | Bề mặt bia đá tiến sĩ chạm hoa văn
+  - Temple of Literature - tortoise stelae (3694368807).jpg | Tấm bia tiến sĩ đặt trên lưng rùa đá
+  - Turtle stelae (26431873708).jpg | Hàng tượng rùa đá đội bia trong Văn Miếu
+  - Văn miếu, Nhà bia..jpg | Toàn cảnh khu nhà bia tiến sĩ Văn Miếu
 videos:
   - 03MH8u5KeP8 | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - tYM-36kdWco | Bài giảng trên kênh VietJack Tiểu học & THCS.

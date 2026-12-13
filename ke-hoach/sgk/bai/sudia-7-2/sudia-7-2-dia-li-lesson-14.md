@@ -4,6 +4,16 @@ title: Đặc điểm tự nhiên Bắc Mỹ
 nguon: gemini
 timanh: North America physical map; Rocky Mountains landscape
 images:
+  - 2009-0603-10-Air-RockyMountainFront.jpg | Dãy núi Rocky nhìn từ trên cao
+  - 6 Glaciers Plain.jpg | Đồng bằng băng hà giữa dãy núi Rocky
+  - A part of Jasper National Park, Alberta, Canada.jpg | Núi rừng tại công viên quốc gia Jasper
+  - Abraham Lake, Alberta, Canada.jpg | Hồ nước xanh giữa dãy núi Rocky
+  - Agassiz Glacier, Cirque Glacier Remnant, August 7, 1961 (GLACIERS 1626).jpg | Sông băng cổ trên đỉnh núi cao
+  - 2003-08-16 Rocks on US Route 16 in Wyoming.jpg | Vách đá tự nhiên tại vùng núi Wyoming
+  - 2003-08-16 View from scenic overlook on US Route 16 in Wyoming.jpg | Cảnh quan thung lũng và dãy núi Rocky
+  - A Reflection to Remember.jpg | Núi cao soi bóng xuống mặt hồ
+  - 20190329-FS-FlatheadNF-YFYF-082 (46609246585).jpg | Rừng lá kim trên dãy núi Bắc Mỹ
+  - 20190329-FS-FlatheadNF-YFYF-105 (46609141605).jpg | Cảnh quan rừng núi mùa đông Bắc Mỹ
 videos:
   - vBNZHPU21zs | Bài giảng cùng bài trên YouTube.
   - XDaD5zRBbwA | Bài giảng trên kênh VietJack Tiểu học & THCS.

@@ -4,6 +4,16 @@ title: Đặc điểm dân cư, xã hội, phương thức khai thác tự nhiê
 nguon: gemini
 timanh: North America population map; sustainable farming in America
 images:
+  - North America Population Density (5485513863).jpg | Bản đồ mật độ dân số Bắc Mỹ
+  - Population Density 2010, North America (7242993428).jpg | Bản đồ mật độ dân cư Bắc Mỹ 2010
+  - Population Density 2000, North America (7242991714).jpg | Bản đồ phân bố dân cư Bắc Mỹ 2000
+  - Cities in North America East.png | Bản đồ các đô thị miền đông Bắc Mỹ
+  - Cities in North America West.png | Bản đồ các đô thị miền tây Bắc Mỹ
+  - Population density of Canada provinces and territories.png | Bản đồ mật độ dân số nước Ca-na-đa
+  - 2013 California Agriculture in the United States.jpg | Cánh đồng sản xuất nông nghiệp tại Mỹ
+  - 20090914-USDA-OC-PSD-0001 Agriculture in the United States.jpg | Trang trại nông nghiệp hiện đại Bắc Mỹ
+  - 20110505-USDA-OC-PSD-0004 Agriculture in the United States.jpg | Cánh đồng canh tác quy mô lớn
+  - 20120720-USDA-OC-PSD-0219 Agriculture in the United States.jpg | Hoạt động sản xuất nông nghiệp Hoa Kỳ
 videos:
   - eh3NRIMOkPk | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---

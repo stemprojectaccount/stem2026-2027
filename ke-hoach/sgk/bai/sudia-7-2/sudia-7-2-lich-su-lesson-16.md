@@ -3,6 +3,16 @@ id: sudia-7-2-lich-su-lesson-16
 title: Khởi nghĩa Lam Sơn (1418 – 1427)
 timanh: Le Loi statue; Hoan Kiem lake Turtle Tower; Chi Lang Lang Son
 images:
+  - Le Loi statue.JPG | Tượng vua Lê Lợi đứng trang nghiêm
+  - Statue of Lê Lợi.jpg | Tượng đài Lê Lợi đặt trên bệ cao
+  - A painting depicting Lê Lợi's victory over Liễu Thăng.jpg | Tranh minh họa chiến thắng của nghĩa quân Lam Sơn
+  - Lê Lợi's victory over 100,000 Ming invaders from China in 1427 AD - Chi Lang Pass (Ải Chi Lăng) - Museum of Vietnamese History - Ho Chi Minh City - DSC06005.JPG | Mô hình sa bàn trận đánh ải Chi Lăng
+  - Tuong dai chien thang Chi Lang.JPG | Tượng đài kỉ niệm chiến thắng Chi Lăng
+  - Turtle Tower.jpg | Tháp Rùa cổ kính giữa mặt hồ Hoàn Kiếm
+  - Tháp Rùa.jpg | Ngọn tháp nhỏ nằm trên gò đất giữa hồ
+  - Hanoi - Turtle Tower (Tháp Rùa), Hoàn Kiếm Lake.jpg | Tháp Rùa soi bóng xuống mặt nước xanh
+  - Hoan Kiem Lake.jpg | Mặt hồ Hoàn Kiếm rộng với Tháp Rùa ở giữa
+  - Information on the rock carved by Lê Lợi.jpg | Bảng giới thiệu bia đá khắc chữ của Lê Lợi
 videos:
   - IOo3-xho-1E | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - 7GW3_Ab5l0Q | Bài giảng trên kênh VietJack Tiểu học & THCS.

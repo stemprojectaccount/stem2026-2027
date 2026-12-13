@@ -3,6 +3,16 @@ id: sudia-8-1-lich-su-lesson-4
 title: Đông Nam Á từ nửa sau thế kỉ XVI đến giữa thế kỉ XIX
 timanh: Diponegoro painting; Malacca A Famosa fort
 images:
+  - A Famosa Fort Melaka.jpg | Cổng pháo đài cổ A Famosa tại Malacca
+  - A Famosa Malacca 16th Century Portugese fortress.jpg | Pháo đài Bồ Đào Nha thế kỉ 16
+  - A Famosa Malacca 16th Century Portuguese fortress with cannon view.jpg | Pháo đài A Famosa cùng khẩu đại bác
+  - Old Gateway Malacca 1670 (7886254584).jpg | Tranh khắc cổ cổng thành Malacca năm 1670
+  - A Famosa floorplan.png | Sơ đồ mặt bằng pháo đài cổ A Famosa
+  - Portret van Diponegoro, Adrianus Johannes Bik, 1830.jpg | Chân dung hoàng tử Diponegoro năm 1830
+  - Diponegoro by Pieneman.jpg | Tranh chân dung nhà lãnh đạo Diponegoro
+  - Aankomst van Dipo Negoro te Magelang.jpg | Tranh vẽ Diponegoro tiến vào vùng Magelang
+  - Aanval van de colonne Le Bron de Vexela op Dipo Negoro nabij Gawok.jpg | Tranh vẽ trận chiến của nghĩa quân Diponegoro
+  - Edelmoedigheid van den Luitenant Gouverneur Generaal de Kock, jegens Dipo Negoro, H. J. Backer, 1844.jpg | Tranh lịch sử cuộc đàm phán với Diponegoro
 videos:
   - Wo6PIp7WrwE | Giảng quá trình phương Tây xâm nhập và cuộc đấu tranh của nhân dân Đông Nam Á.
   - _LZ7C3ACelY | Bài giảng trên kênh VietJack Tiểu học & THCS.

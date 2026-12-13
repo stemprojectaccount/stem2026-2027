@@ -4,6 +4,16 @@ title: Đặc điểm dân cư, xã hội Trung và Nam Mỹ, khai thác, sử d
 nguon: gemini
 timanh: South America population; Amazon rainforest aerial
 images:
+  - Population Density 2010, South America (7242993706).jpg | Bản đồ mật độ dân số Nam Mỹ 2010
+  - South America Population Density (5486110550).jpg | Bản đồ phân bố dân cư Nam Mỹ
+  - Cities in South America East.png | Bản đồ đô thị miền đông Nam Mỹ
+  - Cities in South America West.png | Bản đồ đô thị miền tây Nam Mỹ
+  - Cities in Central America South.png | Bản đồ các đô thị khu vực Trung Mỹ
+  - Aerial view of the Amazon Rainforest.jpg | Rừng mưa nhiệt đới A-ma-dôn nhìn từ cao
+  - Amazon rainforest boat - panoramio (1).jpg | Thuyền di chuyển trên sông giữa rừng A-ma-dôn
+  - Amazon River life.jpg | Cuộc sống người dân ven sông A-ma-dôn
+  - Amazone river local.jpg | Nhà dân và thuyền trên sông A-ma-dôn
+  - Amazonas manaus.jpg | Sông và thành phố Manaus giữa rừng A-ma-dôn
 videos:
 ---
 ## Mục tiêu

@@ -3,6 +3,16 @@ id: sudia-8-1-lich-su-lesson-1
 title: Cách mạng tư sản Anh và Chiến tranh giành độc lập của 13 thuộc địa Anh ở Bắc Mỹ
 timanh: Boston Tea Party; Charles I execution
 images:
+  - Cornet Joyce arresting Charles I.jpg | Tranh vẽ cảnh bắt giữ vua Charles I
+  - King Charles I seized by Cornet Joyce at Holmby House on the Wellcome V0041875.jpg | Tranh khắc sự kiện bắt vua Charles I
+  - PridesPurge.jpg | Tranh minh họa sự kiện thanh trừng Nghị viện
+  - English Civil War parliamentary pamphlet, 1642.jpg | Văn bản tuyên ngôn Nghị viện Anh 1642
+  - New Model Army - Soldier's catechism.jpg | Tài liệu quân đội kiểu mới của Anh
+  - William Greatbach (1802-1885), Szene aus dem englischen Bürgerkrieg, Stahlstich nach L. Pott, D2087-8.jpg | Tranh khắc cảnh nội chiến tư sản Anh
+  - Boston Tea Party Plaque - Independence Wharf 2009.jpg | Bia kỷ niệm sự kiện Tiệc trà Boston
+  - Broadside of Revolutionary War period- Tea Destroyed by Indians LCCN2005696229.jpg | Tờ truyền đơn cổ về Tiệc trà Boston
+  - Projection detail, from- The tea-tax-tempest, or the Anglo-American revolution LCCN97515166 (cropped) (cropped).jpg | Tranh biếm họa cuộc cách mạng Mỹ
+  - Tea - Old State House Museum, Boston, MA - IMG 6667.JPG | Mẫu lá trà từ sự kiện Tiệc trà Boston
 videos:
   - D51qKjNIrhY | Giảng lần lượt hai cuộc cách mạng theo đúng trình tự của bài.
 ---

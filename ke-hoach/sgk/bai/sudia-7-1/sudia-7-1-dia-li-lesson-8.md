@@ -4,6 +4,15 @@ title: Thực hành: Tìm hiểu về các nền kinh tế lớn và kinh tế m
 nguon: gemini
 timanh: Asia largest economies map; emerging economies Asia infographic
 images:
+  - 2008 Shanghai Pudong skyline 03.jpg | Khu nhà cao tầng Phố Đông Thượng Hải
+  - A night at the Bund - Shanghai.jpg | Thành phố Thượng Hải sáng đèn ban đêm
+  - Pudong CBD viewed from the North Bund in Shanghai.jpg | Cụm cao ốc trung tâm tài chính Thượng Hải
+  - Shanghai Night Skyline.jpg | Đường chân trời nhà cao tầng ven sông
+  - Shanghai Skyline 2009.jpg | Toàn cảnh tòa nhà chọc trời Thượng Hải
+  - Shanghai skyline from the bund.jpg | Hàng cao ốc nhìn từ bờ sông
+  - Waitan, Shanghai (8983982977).jpg | Khu đô thị hiện đại ven sông Hoàng Phố
+  - Asian countries with the highest GDP per capita, 2020 (HY).svg | Biểu đồ GDP bình quân đầu người châu Á
+  - 2018 RCEP-15 BoP - Net trade in goods and services, in billions of U.S. dollars.svg | Biểu đồ thương mại các nước khu vực RCEP
 videos:
   - nMZEn8Voj1k | Bài giảng cùng bài trên YouTube.
   - bM4HzQ7dic4 | Bài giảng trên kênh VietJack Tiểu học & THCS.

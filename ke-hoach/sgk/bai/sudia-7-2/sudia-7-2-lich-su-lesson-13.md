@@ -3,6 +3,8 @@ id: sudia-7-2-lich-su-lesson-13
 title: Đại Việt thời Trần (1226 – 1400)
 timanh: Pho Minh tower Nam Dinh; Yen Tu pagoda; Tran Nhan Tong
 images:
+  - Tượng Giác Hoàng Trần Nhân Tông.jpg | Tượng đá Trần Nhân Tông trong tháp cổ
+  - Chùa Phổ Minh (trong chánh điện) (2).jpg | Không gian bên trong chánh điện chùa Phổ Minh
 videos:
   - DV4-zxJlzeE | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - Alut71_wxow | Bài giảng trên kênh VietJack Tiểu học & THCS.

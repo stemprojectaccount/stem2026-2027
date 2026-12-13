@@ -4,6 +4,16 @@ title: Vị trí địa lí, đặc điểm tự nhiên châu Á
 nguon: gemini
 timanh: Asia map; Asian mountains
 images:
+  - High Asia Mountain Ranges.jpg | Bản đồ các dãy núi cao châu Á
+  - Himalaya Map.jpg | Bản đồ khu vực dãy núi Himalaya
+  - Himalayan ranges map.jpg | Bản đồ phân bố các nhánh núi Himalaya
+  - Himalayan river catchments.jpg | Bản đồ lưu vực các sông vùng Himalaya
+  - GobiTaklamakanMap.jpg | Bản đồ vị trí hoang mạc Gobi Taklamakan
+  - The High Asia fluvial network.png | Bản đồ mạng lưới sông vùng núi cao
+  - DEMTibet.png | Bản đồ độ cao địa hình sơn nguyên Tây Tạng
+  - Karakoram map.jpg | Bản đồ địa hình dãy núi Karakoram
+  - Tarim bassin.png | Bản đồ địa hình bồn địa Tarim
+  - Zentralasien topo.png | Bản đồ địa hình khu vực Trung Á
 videos:
   - cfP0VrvJVEU | Bài giảng cùng bài trên YouTube.
   - PsKI9RwGV_8 | Bài giảng trên kênh VietJack Tiểu học & THCS.

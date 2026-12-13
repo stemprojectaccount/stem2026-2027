@@ -3,6 +3,15 @@ id: sudia-8-1-lich-su-lesson-5
 title: Cuộc xung đột Nam – Bắc triều và Trịnh – Nguyễn
 timanh: Gianh River Vietnam; Mac dynasty Cao Bang
 images:
+  - Thăng Long tứ trấn (Thời Hậu Lê và Mạc).png | Hình minh họa Thăng Long thời Lê Mạc
+  - Tranh vẽ thời Lê-Trịnh (4).jpg | Tranh vẽ lịch sử thời kỳ Lê Trịnh
+  - Lũy Thầy.png | Hình minh họa hệ thống phòng thủ Lũy Thầy
+  - Congthanhphuxuan.jpg | Hình ảnh cổng thành cổ thời Phú Xuân
+  - Chaya Shinroku Kochi toko zukan áo đối khâm chẽn tay võ sĩ đàng trong.jpg | Tranh cổ vẽ võ sĩ xứ Đàng Trong
+  - Trang phục người Đàng Trong 1675 - Clothing of people of Đàng Trong, 1675.jpg | Tranh vẽ trang phục người Đàng Trong 1675
+  - Nguyen hoang.jpg | Tranh chân dung chúa Tiên Nguyễn Hoàng
+  - Quang Nam governor House.jpg | Tranh cổ vẽ dinh trấn thủ Quảng Nam
+  - Một góc Đồng Hới, Quảng Bình.JPG | Cảnh quan sông nước vùng Đồng Hới
 videos:
   - VB7fMieLqVg | Giảng hai cuộc xung đột và hệ quả theo đúng bài trong sách.
   - SQsPwRGfzJg | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

@@ -4,6 +4,12 @@ title: Vị trí địa lí, đặc điểm tự nhiên châu Phi
 nguon: gemini
 timanh: Africa physical map; Sahara desert
 images:
+  - Kilimanjaro Glaciers.jpg | Sơ đồ băng hà trên đỉnh núi Kilimanjaro
+  - Mount Kilimanjaro Summit photomap-en.svg | Bản đồ ảnh vệ tinh đỉnh núi Kilimanjaro
+  - ReliefKilimanjaro.png | Bản đồ địa hình khối núi Kilimanjaro
+  - Kilimanjaro climbing routes map-en.svg | Bản đồ các tuyến đường lên núi Kilimanjaro
+  - Kilimanjaro and Arusha National Parks map-fr.jpg | Bản đồ vườn quốc gia vùng Kilimanjaro
+  - Mount Kilimanjaro and Mount Meru map-fr.jpg | Bản đồ địa hình núi Kilimanjaro và Meru
 videos:
   - cfP0VrvJVEU | Bài giảng cùng bài trên YouTube.
   - hAw0UGrJ0Qc | Bài giảng trên kênh VietJack Tiểu học & THCS.

@@ -3,6 +3,12 @@ id: sudia-7-2-lich-su-lesson-14
 title: Ba lần kháng chiến chống quân xâm lược Mông – Nguyên
 timanh: Bach Dang river stakes; Tran Hung Dao statue
 images:
+  - Painting of Trần Hưng Đạo (1228 - 1300), Nguyễn dynasty, Vietnam.jpg | Tranh vẽ chân dung danh tướng Trần Hưng Đạo
+  - Hưng Đạo Vương.jpg | Tượng thờ Hưng Đạo Vương trong đền cổ
+  - Statue of Trần Hưng Đạo, Westminster, CA.jpg | Tượng đài Trần Hưng Đạo đứng chỉ tay
+  - TranHungDao altar.jpg | Bàn thờ trang nghiêm trong đền Trần Hưng Đạo
+  - Den tho Duc thanh tran, duong Halong,tp Vungtau, Bariavungtau, vn - panoramio.jpg | Mặt tiền đền thờ Đức Thánh Trần
+  - Đền thờ Đức Thánh Trần, Quận 1, tháng 12 năm 2021 (Lư hương Trần Hưng Đạo) (1).jpg | Lư hương đá đặt trước đền thờ Trần Hưng Đạo
 videos:
   - 9Qa4gpEkC1o | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - 9Qz4xUrwZKk | Bài giảng trên kênh VietJack Tiểu học & THCS.

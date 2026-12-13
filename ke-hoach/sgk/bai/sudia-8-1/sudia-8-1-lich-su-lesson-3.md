@@ -3,6 +3,16 @@ id: sudia-8-1-lich-su-lesson-3
 title: Cách mạng công nghiệp (nửa sau thế kỉ XVIII – giữa thế kỉ XIX)
 timanh: spinning jenny; Watt steam engine
 images:
+  - Spinning jenny.jpg | Hình vẽ máy kéo sợi Gien-ni nhiều cọc
+  - Havgreaves' Spinning Jenny.jpg | Máy kéo sợi Gien-ni do Hargreaves sáng chế
+  - Early spinning Jenny Helmshore 6153.JPG | Máy kéo sợi Gien-ni trong bảo tàng
+  - Spinning jenny blackburn.JPG | Hiện vật máy kéo sợi Gien-ni cổ điển
+  - Penny Magazine 1836 269 Hargreaves' Spinning Jenny.jpg | Tranh khắc minh họa máy kéo sợi Gien-ni
+  - 1805 Evans Engine.png | Hình vẽ động cơ hơi nước năm 1805
+  - Baldwin-FirstSteamEngine-1828.jpg | Động cơ hơi nước đầu tiên năm 1828
+  - Conceptual drawing for a simple steam engine.svg | Sơ đồ nguyên lí động cơ hơi nước
+  - Double-acting-stationary-engine.svg | Sơ đồ cấu tạo máy hơi nước tĩnh
+  - Deutsches Technikmuseum Berlin-Dampfmaschine-5739.jpg | Động cơ hơi nước trưng bày tại bảo tàng
 videos:
   - M1oBupcmtU0 | Giảng các phát minh chính và tác động của cách mạng công nghiệp theo bài trong sách.
   - Il5ySbmXct8 | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

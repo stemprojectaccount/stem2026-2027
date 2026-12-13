@@ -4,6 +4,15 @@ title: Các cuộc đại phát kiến địa lí
 nguon: gemini
 timanh: Age of Discovery map; European explorers routes
 images:
+  - Age of Discovery explorations in English.png | Bản đồ các cuộc đại phát kiến địa lí
+  - Age of Discovery map.png | Bản đồ hải trình thời đại khám phá
+  - 16th century Portuguese Spanish trade routes.png | Bản đồ tuyến hàng hải thế kỉ 16
+  - Route of Vasco da Gama.jpg | Bản đồ hải trình của Vasco da Gama
+  - Vasco de Gama map-fr.svg | Bản đồ đường biển sang Ấn Độ
+  - European discoveries in the 15th, 16th and 17th centuries.jpg | Bản đồ phát kiến địa lí châu Âu
+  - Portuguese discoveries and explorationsV2en.png | Bản đồ khám phá của Bồ Đào Nha
+  - Vasco da Gama Pillar cross Malindi.jpg | Cột đá tưởng niệm Vasco da Gama
+  - World of explorers, 16th century.jpg | Bản đồ thế giới thời các nhà thám hiểm
 videos:
 ---
 ## Mục tiêu

@@ -3,6 +3,10 @@ id: sudia-7-2-lich-su-lesson-10
 title: Đại Cồ Việt thời Đinh và Tiền Lê (968 – 1009)
 timanh: Hoa Lu ancient capital; Dinh Tien Hoang temple
 images:
+  - Codohoalu2010k1.jpg | Cảnh lễ hội tại khu di tích Hoa Lư
+  - Le roi Dinh Tien Hoang (Hoa Lu) (4365680475).jpg | Tượng thờ vua Đinh Tiên Hoàng ở Hoa Lư
+  - Temple commémoratif au roi Dinh Tien Hoang (Hoa Lu).jpg | Đền thờ vua Đinh Tiên Hoàng mái ngói cổ
+  - Temple commémoratif au roi Dinh Tien Hoang (Hoa Lu) 2.jpg | Không gian sân đền thờ vua Đinh ở Hoa Lư
 videos:
   - nx0kMdxYG3Y | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - BWKdPnti6Co | Bài giảng trên kênh VietJack Tiểu học & THCS.

@@ -4,6 +4,15 @@ title: Phương thức con người khai thác, sử dụng và bảo vệ thiê
 nguon: gemini
 timanh: Africa land use; Africa nature conservation
 images:
+  - Serengeti - plains.jpg | Cảnh quan đồng cỏ savan ở Serengeti
+  - Acacia-tree.jpg | Cây keo mọc đơn độc trên thảo nguyên
+  - Grumeti river, Serengeti.jpg | Dòng sông Grumeti chảy qua đồng cỏ
+  - Maasai Enkang and Hut.JPG | Nhà ở truyền thống người Maasai châu Phi
+  - Ngorongoro, Tanzania - Maasai people.jpg | Người Maasai trên thảo nguyên châu Phi
+  - Serengeti, Western Corridor.jpg | Cảnh quan tự nhiên khu bảo tồn Serengeti
+  - Baloon over Serengeti.jpg | Khinh khí cầu bay trên thảo nguyên Serengeti
+  - Foto Safari.jpg | Du lịch tham quan động vật hoang dã
+  - Serengeti Landscape with dust and tees.jpg | Đồng cỏ khô và cây cối châu Phi
 videos:
   - MN0ZP0SvOtI | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---

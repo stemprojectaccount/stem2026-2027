@@ -3,6 +3,10 @@ id: sudia-7-2-lich-su-lesson-12
 title: Cuộc kháng chiến chống quân xâm lược Tống (1075 – 1077)
 timanh: Ly Thuong Kiet; Cau River Bac Ninh
 images:
+  - Tượng Lý Thường Kiệt tại Bảo tàng lịch sử quân sự Việt Nam, Hà Nội năm 2017 (2).jpg | Tượng bán thân Lý Thường Kiệt trong bảo tàng
+  - Sông Cầu, đoạn qua Bắc Giang.JPG | Dòng sông Cầu chảy qua vùng đồng bằng
+  - Sông Cầu Ván.jpg | Mặt nước sông Cầu và bờ cây xanh
+  - ThoHa BenDo.JPG | Bến đò ven bờ sông Cầu nhìn ra nước
 videos:
   - UWuhz93HGuA | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - rLv7o-yBpVQ | Bài giảng trên kênh VietJack Tiểu học & THCS.
