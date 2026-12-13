@@ -3979,5 +3979,725 @@
   "notes": [
    "Phần kiến thức cần nhớ nêu \"Hai đường thẳng có tích hai hệ số góc bằng -1 thì vuông góc với nhau\" là kiến thức của chương trình THPT, không thuộc chương trình Toán 8 (GDPT 2018)."
   ]
+ },
+ "toan-8-2-lesson-31": {
+  "hash": "1f75f721c255",
+  "wrong": [],
+  "notes": []
+ },
+ "toan-8-2-lesson-32": {
+  "hash": "09bab873c1c1",
+  "wrong": [],
+  "notes": []
+ },
+ "toan-8-2-lesson-33": {
+  "hash": "d10843d588e8",
+  "wrong": [],
+  "notes": []
+ },
+ "toan-8-2-lesson-34": {
+  "hash": "ff2fc6447e02",
+  "wrong": [],
+  "notes": []
+ },
+ "toan-8-2-lesson-35": {
+  "hash": "549be8ffc8b2",
+  "wrong": [],
+  "notes": []
+ },
+ "toan-8-2-lesson-37": {
+  "hash": "c4451d816d99",
+  "wrong": [],
+  "notes": []
+ },
+ "toan-8-2-lesson-38": {
+  "hash": "9674dc2e4391",
+  "wrong": [],
+  "notes": []
+ },
+ "toan-8-2-lesson-39": {
+  "hash": "dd8205fd565c",
+  "wrong": [],
+  "notes": []
+ },
+ "toan-8-2-item-033": {
+  "hash": "f2d422001d34",
+  "wrong": [],
+  "notes": []
+ },
+ "toan-8-2-item-035": {
+  "hash": "ed3a201816c5",
+  "wrong": [],
+  "notes": []
+ },
+ "toan-8-2-item-036": {
+  "hash": "0e65f917a9cd",
+  "wrong": [],
+  "notes": []
+ },
+ "toan-9-1-lesson-1": {
+  "hash": "42f599c728fb",
+  "wrong": [],
+  "notes": []
+ },
+ "toan-9-1-lesson-3": {
+  "hash": "f8b7ea3e42e4",
+  "wrong": [],
+  "notes": []
+ },
+ "toan-9-1-lesson-4": {
+  "hash": "e22a3cee098e",
+  "wrong": [],
+  "notes": []
+ },
+ "toan-9-1-lesson-5": {
+  "hash": "cc3dffa5b405",
+  "wrong": [],
+  "notes": []
+ },
+ "toan-9-1-lesson-6": {
+  "hash": "f98854c970a3",
+  "wrong": [],
+  "notes": []
+ },
+ "toan-9-1-lesson-7": {
+  "hash": "032ae033a9a4",
+  "wrong": [],
+  "notes": []
+ },
+ "toan-9-1-lesson-8": {
+  "hash": "9f1e45bff129",
+  "wrong": [],
+  "notes": []
+ },
+ "toan-9-1-lesson-9": {
+  "hash": "cbd1ef484edb",
+  "wrong": [],
+  "notes": []
+ },
+ "toan-9-1-lesson-11": {
+  "hash": "ff5c89bd3b07",
+  "wrong": [],
+  "notes": []
+ },
+ "toan-9-1-lesson-13": {
+  "hash": "c627cf51e656",
+  "wrong": [],
+  "notes": []
+ },
+ "toan-9-1-lesson-17": {
+  "hash": "f9030bdbd9ac",
+  "wrong": [],
+  "notes": []
+ },
+ "toan-9-1-item-030": {
+  "hash": "98bc3885048a",
+  "wrong": [],
+  "notes": []
+ },
+ "toan-9-1-item-031": {
+  "hash": "6f5ee26860a4",
+  "wrong": [],
+  "notes": []
+ },
+ "toan-9-2-lesson-19": {
+  "hash": "6b0e30dd5bcf",
+  "wrong": [],
+  "notes": []
+ },
+ "toan-9-2-lesson-22": {
+  "hash": "455afb231116",
+  "wrong": [],
+  "notes": []
+ },
+ "toan-9-2-lesson-23": {
+  "hash": "dbd6107ffecd",
+  "wrong": [],
+  "notes": []
+ },
+ "toan-9-2-lesson-24": {
+  "hash": "547344af8e40",
+  "wrong": [],
+  "notes": []
+ },
+ "toan-9-2-lesson-25": {
+  "hash": "2712080890b6",
+  "wrong": [],
+  "notes": []
+ },
+ "toan-9-2-lesson-26": {
+  "hash": "550c7ca170cf",
+  "wrong": [],
+  "notes": []
+ },
+ "toan-9-2-lesson-27": {
+  "hash": "8f57a5a84c4f",
+  "wrong": [],
+  "notes": []
+ },
+ "toan-9-2-lesson-28": {
+  "hash": "eef0d429247a",
+  "wrong": [],
+  "notes": []
+ },
+ "toan-9-2-lesson-29": {
+  "hash": "48262863f604",
+  "wrong": [],
+  "notes": []
+ },
+ "toan-9-2-lesson-30": {
+  "hash": "3e89455d065c",
+  "wrong": [],
+  "notes": []
+ },
+ "toan-9-2-lesson-31": {
+  "hash": "3ce8f59a82a3",
+  "wrong": [],
+  "notes": []
+ },
+ "toan-9-2-lesson-32": {
+  "hash": "984856848937",
+  "wrong": [],
+  "notes": []
+ },
+ "toan-9-2-item-028": {
+  "hash": "daaab48f2ee0",
+  "wrong": [],
+  "notes": []
+ },
+ "toan-9-2-item-029": {
+  "hash": "6f62a20be85c",
+  "wrong": [],
+  "notes": []
+ },
+ "toan-9-2-item-030": {
+  "hash": "7c3e439668ee",
+  "wrong": [],
+  "notes": []
+ },
+ "toan-9-2-item-031": {
+  "hash": "895998563060",
+  "wrong": [],
+  "notes": []
+ },
+ "van-6-1-item-014": {
+  "hash": "18afd46666ef",
+  "wrong": [],
+  "notes": []
+ },
+ "van-6-1-item-017": {
+  "hash": "51c3c69c1e8c",
+  "wrong": [],
+  "notes": []
+ },
+ "van-6-1-item-021": {
+  "hash": "859b6cae9c2d",
+  "wrong": [],
+  "notes": []
+ },
+ "van-6-1-item-034": {
+  "hash": "79114ab66313",
+  "wrong": [],
+  "notes": []
+ },
+ "van-6-1-unit-4": {
+  "hash": "2b396100c7c9",
+  "wrong": [],
+  "notes": []
+ },
+ "van-6-1-item-046": {
+  "hash": "c9cd211cdd66",
+  "wrong": [],
+  "notes": []
+ },
+ "van-6-1-item-047": {
+  "hash": "f74e2fa14eed",
+  "wrong": [],
+  "notes": []
+ },
+ "van-6-1-item-049": {
+  "hash": "44502fae8bdd",
+  "wrong": [],
+  "notes": []
+ },
+ "van-6-1-item-053": {
+  "hash": "cdcb436beef1",
+  "wrong": [],
+  "notes": []
+ },
+ "van-6-1-item-058": {
+  "hash": "6f4509db82d7",
+  "wrong": [],
+  "notes": []
+ },
+ "van-6-1-unit-5": {
+  "hash": "3d3bb362fc48",
+  "wrong": [],
+  "notes": []
+ },
+ "van-6-1-item-062": {
+  "hash": "b4afb3a0ef1a",
+  "wrong": [],
+  "notes": []
+ },
+ "van-9-1-unit-4": {
+  "hash": "760d38f09792",
+  "wrong": [],
+  "notes": []
+ },
+ "van-9-1-item-046": {
+  "hash": "d4efeafb702f",
+  "wrong": [],
+  "notes": []
+ },
+ "khtn-7-2-lesson-39": {
+  "hash": "7ef6d637211b",
+  "wrong": [],
+  "notes": []
+ },
+ "khtn-7-2-lesson-40": {
+  "hash": "48a522c6b182",
+  "wrong": [],
+  "notes": []
+ },
+ "khtn-7-2-lesson-41": {
+  "hash": "98e541dd66e6",
+  "wrong": [],
+  "notes": []
+ },
+ "khtn-7-2-lesson-42": {
+  "hash": "2b6bcf2d7c6d",
+  "wrong": [],
+  "notes": []
+ },
+ "khtn-8-1-lesson-1": {
+  "hash": "d0c1e52345c7",
+  "wrong": [],
+  "notes": []
+ },
+ "khtn-8-1-lesson-2": {
+  "hash": "6bcdca80e29a",
+  "wrong": [],
+  "notes": []
+ },
+ "khtn-8-1-lesson-3": {
+  "hash": "d0c93303b247",
+  "wrong": [],
+  "notes": []
+ },
+ "khtn-8-1-lesson-4": {
+  "hash": "87fea1e5af25",
+  "wrong": [],
+  "notes": []
+ },
+ "khtn-8-1-lesson-5": {
+  "hash": "ee26f5d4b503",
+  "wrong": [],
+  "notes": []
+ },
+ "khtn-8-1-lesson-7": {
+  "hash": "e31b6d3ff4bc",
+  "wrong": [],
+  "notes": []
+ },
+ "khtn-8-1-lesson-8": {
+  "hash": "1a101006cbc5",
+  "wrong": [],
+  "notes": []
+ },
+ "khtn-8-1-lesson-9": {
+  "hash": "544359af95ba",
+  "wrong": [],
+  "notes": []
+ },
+ "khtn-8-1-lesson-10": {
+  "hash": "30a84a04512c",
+  "wrong": [],
+  "notes": []
+ },
+ "khtn-8-1-lesson-11": {
+  "hash": "13780ad27962",
+  "wrong": [],
+  "notes": []
+ },
+ "khtn-8-1-lesson-12": {
+  "hash": "93a255cd9518",
+  "wrong": [],
+  "notes": []
+ },
+ "khtn-8-1-lesson-13": {
+  "hash": "f6a5f775e226",
+  "wrong": [],
+  "notes": []
+ },
+ "khtn-8-1-lesson-14": {
+  "hash": "c7893b955af2",
+  "wrong": [],
+  "notes": []
+ },
+ "khtn-8-1-lesson-15": {
+  "hash": "498d592a34e9",
+  "wrong": [],
+  "notes": []
+ },
+ "khtn-8-1-lesson-16": {
+  "hash": "b2dfaced837a",
+  "wrong": [],
+  "notes": []
+ },
+ "khtn-8-1-lesson-17": {
+  "hash": "782ee0bc1a14",
+  "wrong": [],
+  "notes": []
+ },
+ "khtn-8-1-lesson-18": {
+  "hash": "00ab4f1457ea",
+  "wrong": [],
+  "notes": []
+ },
+ "khtn-8-1-lesson-19": {
+  "hash": "f0e84e85ba89",
+  "wrong": [],
+  "notes": []
+ },
+ "khtn-8-2-lesson-20": {
+  "hash": "90d98d02334d",
+  "wrong": [],
+  "notes": []
+ },
+ "khtn-8-2-lesson-21": {
+  "hash": "e477e09b5252",
+  "wrong": [],
+  "notes": []
+ },
+ "khtn-8-2-lesson-22": {
+  "hash": "6e11d5599ffd",
+  "wrong": [],
+  "notes": []
+ },
+ "khtn-8-2-lesson-23": {
+  "hash": "53276f54b29f",
+  "wrong": [],
+  "notes": []
+ },
+ "khtn-8-2-lesson-24": {
+  "hash": "decc2f9c5a12",
+  "wrong": [],
+  "notes": []
+ },
+ "khtn-8-2-lesson-25": {
+  "hash": "3345d7d58c5c",
+  "wrong": [],
+  "notes": []
+ },
+ "khtn-8-2-lesson-26": {
+  "hash": "078f6792b910",
+  "wrong": [],
+  "notes": []
+ },
+ "khtn-8-2-lesson-27": {
+  "hash": "ce9633ce2e16",
+  "wrong": [],
+  "notes": []
+ },
+ "khtn-8-2-lesson-28": {
+  "hash": "955672bff106",
+  "wrong": [],
+  "notes": []
+ },
+ "khtn-8-2-lesson-29": {
+  "hash": "e5fa0eb17e88",
+  "wrong": [],
+  "notes": []
+ },
+ "khtn-8-2-lesson-30": {
+  "hash": "5258e9428b54",
+  "wrong": [],
+  "notes": []
+ },
+ "khtn-8-2-lesson-31": {
+  "hash": "92d857287b3e",
+  "wrong": [],
+  "notes": []
+ },
+ "khtn-8-2-lesson-32": {
+  "hash": "d4afe3a2740b",
+  "wrong": [],
+  "notes": []
+ },
+ "khtn-8-2-lesson-33": {
+  "hash": "59e5f7feefc7",
+  "wrong": [],
+  "notes": []
+ },
+ "khtn-8-2-lesson-34": {
+  "hash": "e48e47470792",
+  "wrong": [],
+  "notes": []
+ },
+ "khtn-8-2-lesson-35": {
+  "hash": "03b0d0cced9d",
+  "wrong": [],
+  "notes": []
+ },
+ "khtn-8-2-lesson-36": {
+  "hash": "ca64dfc4bd05",
+  "wrong": [],
+  "notes": []
+ },
+ "khtn-8-2-lesson-37": {
+  "hash": "782fe3083e29",
+  "wrong": [],
+  "notes": []
+ },
+ "khtn-8-2-lesson-38": {
+  "hash": "5ce2f6f94dd5",
+  "wrong": [],
+  "notes": []
+ },
+ "khtn-8-2-lesson-39": {
+  "hash": "c637a7187c5a",
+  "wrong": [],
+  "notes": []
+ },
+ "khtn-8-2-lesson-40": {
+  "hash": "68cb38de3eb6",
+  "wrong": [],
+  "notes": []
+ },
+ "khtn-8-2-lesson-42": {
+  "hash": "6e8bd1608902",
+  "wrong": [],
+  "notes": []
+ },
+ "khtn-8-2-lesson-43": {
+  "hash": "2abfce5a8f50",
+  "wrong": [],
+  "notes": []
+ },
+ "khtn-8-2-lesson-44": {
+  "hash": "cc6568c514f8",
+  "wrong": [],
+  "notes": []
+ },
+ "khtn-8-2-lesson-45": {
+  "hash": "a2739ac5b285",
+  "wrong": [],
+  "notes": []
+ },
+ "khtn-8-2-lesson-46": {
+  "hash": "4d40a46c4c10",
+  "wrong": [],
+  "notes": []
+ },
+ "khtn-8-2-lesson-47": {
+  "hash": "086651b19b84",
+  "wrong": [],
+  "notes": []
+ },
+ "khtn-9-1-lesson-1": {
+  "hash": "7dac7ef5e232",
+  "wrong": [],
+  "notes": []
+ },
+ "khtn-9-1-lesson-2": {
+  "hash": "3dc963a20ea3",
+  "wrong": [],
+  "notes": []
+ },
+ "khtn-9-1-lesson-3": {
+  "hash": "396344b75684",
+  "wrong": [],
+  "notes": []
+ },
+ "khtn-9-1-lesson-4": {
+  "hash": "45c81d4a8723",
+  "wrong": [],
+  "notes": []
+ },
+ "khtn-9-1-lesson-5": {
+  "hash": "0cab8010b7c2",
+  "wrong": [],
+  "notes": []
+ },
+ "khtn-9-1-lesson-6": {
+  "hash": "4f37674386d7",
+  "wrong": [],
+  "notes": []
+ },
+ "khtn-9-1-lesson-7": {
+  "hash": "e0e0452abfca",
+  "wrong": [],
+  "notes": []
+ },
+ "khtn-9-1-lesson-8": {
+  "hash": "c2827d403b10",
+  "wrong": [],
+  "notes": []
+ },
+ "khtn-9-1-lesson-9": {
+  "hash": "d6b080e9865e",
+  "wrong": [],
+  "notes": []
+ },
+ "khtn-9-1-lesson-10": {
+  "hash": "712f9e3742e9",
+  "wrong": [],
+  "notes": []
+ },
+ "khtn-9-1-lesson-11": {
+  "hash": "aab05a779d55",
+  "wrong": [],
+  "notes": []
+ },
+ "khtn-9-1-lesson-12": {
+  "hash": "3632c5e0fb16",
+  "wrong": [],
+  "notes": []
+ },
+ "khtn-9-1-lesson-13": {
+  "hash": "14770416370e",
+  "wrong": [],
+  "notes": []
+ },
+ "khtn-9-1-lesson-14": {
+  "hash": "3784f77d4b03",
+  "wrong": [],
+  "notes": []
+ },
+ "khtn-9-1-lesson-15": {
+  "hash": "643c7d0b10ff",
+  "wrong": [],
+  "notes": []
+ },
+ "khtn-9-1-lesson-16": {
+  "hash": "625f23d70531",
+  "wrong": [],
+  "notes": []
+ },
+ "khtn-9-1-lesson-17": {
+  "hash": "2a618305438c",
+  "wrong": [],
+  "notes": []
+ },
+ "khtn-9-1-lesson-18": {
+  "hash": "b896896c65e5",
+  "wrong": [],
+  "notes": []
+ },
+ "khtn-9-1-lesson-19": {
+  "hash": "94df898ec227",
+  "wrong": [],
+  "notes": []
+ },
+ "khtn-9-1-lesson-20": {
+  "hash": "0176a963bbec",
+  "wrong": [],
+  "notes": []
+ },
+ "khtn-9-1-lesson-21": {
+  "hash": "ca37f677ac84",
+  "wrong": [],
+  "notes": []
+ },
+ "khtn-9-1-lesson-22": {
+  "hash": "cad5c3dd7ada",
+  "wrong": [],
+  "notes": []
+ },
+ "khtn-9-1-lesson-23": {
+  "hash": "a77afceac351",
+  "wrong": [],
+  "notes": []
+ },
+ "khtn-9-1-lesson-24": {
+  "hash": "100e2fc471bf",
+  "wrong": [],
+  "notes": []
+ },
+ "khtn-9-2-lesson-25": {
+  "hash": "0ec94a5b66a8",
+  "wrong": [],
+  "notes": []
+ },
+ "khtn-9-2-lesson-26": {
+  "hash": "50a77e29f7d0",
+  "wrong": [],
+  "notes": []
+ },
+ "khtn-9-2-lesson-27": {
+  "hash": "206298df83d8",
+  "wrong": [],
+  "notes": []
+ },
+ "khtn-9-2-lesson-28": {
+  "hash": "37df3351a1fb",
+  "wrong": [],
+  "notes": []
+ },
+ "khtn-9-2-lesson-29": {
+  "hash": "f9baef77425f",
+  "wrong": [],
+  "notes": []
+ },
+ "khtn-9-2-lesson-30": {
+  "hash": "10f108a430ef",
+  "wrong": [],
+  "notes": []
+ },
+ "khtn-9-2-lesson-31": {
+  "hash": "6ad845d454d8",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-6-1-dia-li-lesson-9": {
+  "hash": "ae4de6d867e5",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-6-2-dia-li-lesson-28": {
+  "hash": "a348b0d1c480",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-6-2-dia-li-lesson-29": {
+  "hash": "91d326a8fbd5",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-6-2-dia-li-lesson-30": {
+  "hash": "6c84c0e9e474",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-7-1-lich-su-lesson-9": {
+  "hash": "516b7ab87188",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-7-1-dia-li-lesson-2": {
+  "hash": "be23638dee7a",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-7-1-dia-li-lesson-3": {
+  "hash": "deef1fc2184d",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-7-1-dia-li-lesson-4": {
+  "hash": "3e1c2f302012",
+  "wrong": [],
+  "notes": []
+ },
+ "tin-9-1-lesson-5": {
+  "hash": "6c82397060e2",
+  "wrong": [],
+  "notes": []
+ },
+ "tin-9-1-lesson-6": {
+  "hash": "c9f14fc04f6d",
+  "wrong": [],
+  "notes": []
  }
 }

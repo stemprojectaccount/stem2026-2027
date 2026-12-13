@@ -1,59 +1,71 @@
 ---
 id: van-6-2-item-070
 title: Viết bài văn trình bày ý kiến về một hiện tượng đời sống được gợi ra từ cuốn sách đã đọc
-nguon: gemini
-timanh: student reading book; teenager writing essay
 images:
 videos:
+sources:
+  - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-6-tap-hai.4699846798
 ---
 ## Mục tiêu
-- Biết cách viết bài văn trình bày ý kiến về một hiện tượng đời sống từ cuốn sách đã đọc.
-- Rèn luyện kỹ năng lập luận và bày tỏ quan điểm cá nhân rõ ràng.
+
+- Từ một chi tiết trong sách, xác định hiện tượng đời sống đáng bàn.
+- Viết bài có ý kiến rõ ràng, lí lẽ và bằng chứng phù hợp.
 
 ## Kiến thức cần nhớ
-Khi em đọc xong một cuốn sách hay, những câu chuyện và nhân vật thường gợi cho em nhiều suy nghĩ về cuộc sống xung quanh mình. Để viết bài văn trình bày ý kiến về một hiện tượng đời sống được gợi ra từ cuốn sách đó, em cần nắm vững các phần chính của bài viết. Mở bài, em giới thiệu tên cuốn sách và nêu khái quát hiện tượng đời sống cần bàn luận. Thân bài, em tóm tắt ngắn gọn vấn đề từ sách, sau đó bày tỏ suy nghĩ, đánh giá của mình về hiện tượng đó bằng những lí lẽ và bằng chứng cụ thể. Em có thể nêu nguyên nhân và tác động của hiện tượng đối với con người. Kết bài, em khẳng định lại ý nghĩa của vấn đề và rút ra bài học cho bản thân. Lời văn cần chân thành, rõ ràng và có sức thuyết phục.
+
+Khi gấp sách lại, có việc nào của nhân vật khiến em nghĩ đến một chuyện ở trường hoặc ở nhà? Hãy ghi sự việc ấy vào một bên trang giấy. Bên còn lại, ghi hiện tượng ngoài đời và điều em muốn mọi người suy nghĩ hoặc thay đổi.
+
+**Mở bài** giới thiệu tên sách, tác giả và chi tiết gợi ra vấn đề. Dẫn người đọc đến ý kiến của em bằng một câu ngắn, rõ lập trường.
+
+**Thân bài** giải thích vì sao em có ý kiến ấy. Mỗi lí lẽ cần được làm sáng tỏ bằng sự việc trong sách hoặc bằng chứng đáng tin cậy ngoài đời. Sau khi nêu bằng chứng, hãy giải thích nó liên quan đến ý kiến như thế nào.
+
+**Kết bài** khẳng định điều em thấy quan trọng nhất và đề xuất một việc có thể thực hiện. Khi đọc lại, thử gạch dưới câu nêu ý kiến. Nếu chỉ tìm thấy lời kể về nhân vật, em cần bổ sung phần bàn luận.
 
 ## Ví dụ
-**Ví dụ 1.** Viết bài văn nêu ý kiến về hiện tượng bảo vệ môi trường từ cuốn sách Dế Mèn phiêu lưu ký.
-Bước 1. Xác định vấn đề hiện tượng đời sống là ý thức giữ gìn thiên nhiên của con người qua cách các loài vật trong truyện sống hòa hợp với nhau.
-Bước 2. Lập dàn ý với phần mở bài giới thiệu sách và vấn đề môi trường, thân bài đưa ra các dẫn chứng từ cuốn sách cùng lí lẽ thực tế, kết bài nêu bài học bảo vệ thiên nhiên.
+
+**Tìm ý từ Dế Mèn phiêu lưu kí của Tô Hoài.** Việc Dế Mèn trêu chị Cốc khiến Dế Choắt chịu hậu quả gợi vấn đề đùa nghịch thiếu trách nhiệm. Em có thể lập luận rằng trước khi bày trò, mỗi người cần nghĩ đến người xung quanh. Một trò vui với người khởi xướng có thể khiến người khác gặp nguy hiểm.
 
 ## Dễ nhầm
-- Chỉ kể lại câu chuyện trong sách mà quên mất nhiệm vụ chính là bàn về hiện tượng đời sống.
+
+- Không kể lại toàn bộ cuốn sách.
+- Nếu dùng tình huống giả định, hãy nói rõ đó là điều em hình dung.
 
 ## Tóm tắt
-- Bài văn trình bày ý kiến cần có mở bài, thân bài và kết bài rõ ràng.
-- Phải kết hợp giữa chi tiết trong sách và thực tế đời sống để lập luận.
+
+- Tìm vấn đề từ sách.
+- Nêu ý kiến và giải thích.
+- Dùng bằng chứng để thuyết phục.
 
 ## Câu hỏi
-1. Phần mở bài của bài văn trình bày ý kiến về một hiện tượng đời sống cần đảm bảo nội dung gì?
-A. Kể lại chi tiết toàn bộ cốt truyện của cuốn sách đã đọc từ đầu đến cuối.
-B. Giới thiệu tên cuốn sách và nêu khái quát hiện tượng đời sống cần bàn luận.
-C. Đưa ra tất cả các bài học kinh nghiệm và lời khuyên dành cho người đọc.
-D. Phân tích hoàn cảnh sáng tác cũng như cuộc đời của tác giả viết cuốn sách.
-Đáp án: B
-Giải thích: Phần mở bài có nhiệm vụ giới thiệu cuốn sách và nêu vấn đề, hiện tượng đời sống mà em muốn bàn luận trong bài viết.
-
-2. Trong phần thân bài, để làm rõ ý kiến của mình về hiện tượng đời sống, em cần dùng yếu tố nào?
-A. Những lời ca dao tục ngữ không liên quan đến nội dung cuốn sách.
-B. Các từ ngữ chỉ thời gian và không gian xảy ra cốt truyện trong sách.
-C. Lí lẽ và bằng chứng kết hợp từ cuốn sách và thực tế đời sống.
-D. Những câu thơ miêu tả cảnh đẹp thiên nhiên do em tự sáng tác ra.
-Đáp án: C
-Giải thích: Thân bài cần có lí lẽ và bằng chứng xác thực, lấy từ cuốn sách đã đọc kết hợp với thực tế đời sống để bài viết có sức thuyết phục cao.
-
-3. Mục đích chính của việc viết bài văn trình bày ý kiến về một hiện tượng đời sống từ sách là gì?
-A. Giúp người đọc thuộc lòng tất cả các sự kiện chính có trong cuốn sách đó.
-B. Trình bày góc nhìn và quan điểm cá nhân về một vấn đề thực tế từ sách.
-C. Chứng minh rằng cuốn sách đó là tác phẩm hay nhất mọi thời đại.
-D. Tóm tắt lại nội dung câu chuyện để thay thế cho việc đọc sách trực tiếp.
+1. Đề bài yêu cầu bàn về điều gì?
+A. Bìa sách
+B. Cách đóng sách
+C. Số trang
+D. Hiện tượng đời sống gợi từ sách
 Đáp án: D
-Giải thích: Mục đích chính là bày tỏ suy nghĩ, quan điểm và thái độ của người viết về một hiện tượng thực tế được gợi ra từ trang sách.
+Giải thích: Sách là điểm xuất phát cho vấn đề cần bàn.
 
-4. Phần kết bài của bài văn này thường bao gồm nội dung quan trọng nào sau đây?
-A. Giới thiệu thêm nhiều cuốn sách nổi tiếng khác cùng chủ đề với sách cũ.
-B. Đặt ra các câu hỏi khó để thử thách sự hiểu biết của người đọc bài viết.
-C. Khẳng định lại ý nghĩa của vấn đề và rút ra bài học cho bản thân.
-D. Tóm tắt lại toàn bộ phần thân bài bằng một bảng số liệu chi tiết.
+2. Ai viết Dế Mèn phiêu lưu kí?
+A. Tô Hoài
+B. Nguyên Hồng
+C. Thạch Lam
+D. Tạ Duy Anh
+Đáp án: A
+Giải thích: Tô Hoài là tác giả tác phẩm trong ví dụ.
+
+3. Chi tiết trêu chị Cốc gợi vấn đề nào?
+A. Cách vẽ tranh
+B. Đùa nghịch thiếu trách nhiệm
+C. Thời tiết
+D. Thói quen đọc
+Đáp án: B
+Giải thích: Trò đùa khiến người khác chịu hậu quả.
+
+4. Sau khi nêu bằng chứng nên làm gì?
+A. Đổi đề tài
+B. Chép thêm truyện
+C. Giải thích liên hệ với ý kiến
+D. Bỏ lí lẽ
 Đáp án: C
-Giải thích: Kết bài dùng để khẳng định lại ý nghĩa của vấn đề bàn luận và rút ra bài học nhận thức, hành động cho bản thân người viết.
+Giải thích: Bước này làm rõ sức thuyết phục của bằng chứng.
+

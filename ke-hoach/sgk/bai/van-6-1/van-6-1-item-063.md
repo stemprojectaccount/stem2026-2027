@@ -1,63 +1,70 @@
 ---
 id: van-6-1-item-063
 title: Hang Én (Hà My)
-nguon: gemini
-timanh: Hang En cave Vietnam; Son Doong Phong Nha
 images:
 videos:
-  - EDeCE3yUI70 | Bài giảng cùng bài trên YouTube.
+sources:
+  - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-6-tap-mot.4699839775
 ---
 ## Mục tiêu
-- Hiểu được vẻ đẹp hoang sơ, hùng vĩ của hang Én qua văn bản.
-- Nắm được cách miêu tả cảnh vật sinh động và chân thực của tác giả.
+
+- Sắp xếp các chặng trong hành trình khám phá Hang Én.
+- Chỉ ra tình cảm của người kể qua cách quan sát loài én.
 
 ## Kiến thức cần nhớ
-Khi em được đi tham quan một hang động lớn, em sẽ thấy choáng ngợp trước vẻ đẹp kỳ vĩ của thiên nhiên phải không nào. Văn bản Hang Én của tác giả Hà My đưa chúng ta đến với một trong những hang động kỳ vĩ nhất thế giới tại Quảng Bình. Bài văn là hành trình khám phá đầy thú vị của nhân vật "tôi" cùng các bạn. Thiên nhiên hiện lên thật sống động với vòm hang cao rộng, ánh sáng tự nhiên chiếu rọi qua các lỗ thông gió và dòng suối mát lạnh chảy qua. Tác giả sử dụng từ ngữ gợi hình và gợi cảm cao, kết hợp tài tình giữa quan sát tinh tế và cảm xúc chân thành. Qua đó, bài văn khơi gợi trong em tình yêu quê hương đất nước và ý thức bảo vệ cảnh quan thiên nhiên.
+
+Hà My kể lại chuyến đi từ đường rừng đến lúc đón buổi sáng trong hang. Để đến nơi, đoàn người phải xuống dốc, đi qua thung lũng Rào Thương và nhiều lần lội suối. Chính bước chân của người tham gia giúp người đọc cảm nhận đường đi dài và địa hình thay đổi ra sao.
+
+Khi đến hang, điểm nhìn cũng thay đổi. Từ ngoài nhìn vào, cửa hang nổi bật giữa vách núi. Vào trong rồi ngước lên, người kể thấy trần đá cao, ánh sáng lọt xuống từ phía trên. Nhìn xuống thấp lại thấy nước trong, bãi cát và những chú én nhỏ.
+
+Đêm xuống, mắt khó phân biệt cảnh vật nhưng tai vẫn nghe tiếng chim, tiếng nước. Buổi sáng, ánh nắng làm không gian bừng lên. Những thay đổi ấy cho thấy người kể đã ở lại đủ lâu để cảm nhận nhịp sống của hang.
+
+Cách kể ở ngôi thứ nhất kết hợp thông tin về hang động với trải nghiệm trực tiếp. Người đọc vừa hiểu thêm về thiên nhiên vừa chia sẻ niềm thích thú của người đi.
 
 ## Ví dụ
-**Ví dụ 1.** Em hãy tìm chi tiết miêu tả ánh sáng trong hang Én.
-Bước 1. Đọc kỹ phần miêu tả không gian bên trong hang.
-Bước 2. Xác định các từ ngữ chỉ ánh sáng như luồng sáng, giếng trời, nắng chiếu.
-Bước 3. Rút ra nhận xét về vẻ đẹp huyền ảo của ánh sáng tự nhiên trong hang.
+
+**Chi tiết con én bị thương cho thấy điều gì?** Người kể thấy một cánh én rủ xuống, cho chim ăn và sáng hôm sau vẫn để ý đến nó. Sự quan tâm tới một sinh vật bé nhỏ cho thấy thái độ gần gũi, nâng niu sự sống.
 
 ## Dễ nhầm
-- Nhầm lẫn giữa đặc điểm địa hình của hang Én và các hang động khác ở địa phương khác.
-- Quên không chú ý đến cảm xúc của nhân vật trải nghiệm trong bài.
+
+- Phân biệt điều tác giả tận mắt thấy với thông tin được nghe kể về quá khứ.
 
 ## Tóm tắt
-- Hang Én là một thắng cảnh thiên nhiên kỳ vĩ tại Quảng Bình.
-- Văn bản miêu tả sinh động vẻ đẹp hoang sơ của hang động.
-- Bài học thể hiện tình yêu thiên nhiên và niềm tự hào về đất nước.
+
+- Hành trình đi từ rừng vào hang.
+- Cảnh thay đổi theo điểm nhìn và thời gian.
+- Người kể yêu quý sự sống trong hang.
 
 ## Câu hỏi
-1. Văn bản Hang Én của tác giả Hà My thuộc thể loại nào?
-A. Truyện ngắn
-B. Bút ký
-C. Thơ ca
-D. Kịch nói
-Đáp án: A
-Giải thích: Văn bản Hang Én thuộc thể loại truyện ngắn, ghi lại câu chuyện và trải nghiệm của nhân vật trong chuyến đi.
-
-2. Hang Én nằm ở tỉnh nào của nước ta?
-A. Quảng Ninh
-B. Quảng Nam
-C. Quảng Bình
-D. Quảng Trị
+1. Đoàn đi qua thung lũng nào?
+A. Mai Châu
+B. Mường Hoa
+C. Rào Thương
+D. Bắc Sơn
 Đáp án: C
-Giải thích: Hang Én là thắng cảnh nổi tiếng nằm trong Vườn Quốc gia Phong Nha - Kẻ Bàng thuộc tỉnh Quảng Bình.
+Giải thích: Con đường men theo suối trong thung lũng Rào Thương.
 
-3. Chi tiết nào thể hiện rõ nhất vẻ đẹp kỳ ảo của hang Én?
-A. Dòng suối cạn nước
-B. Vòm hang cao rộng và ánh nắng rọi xuống
-C. Những con dốc cao dựng đứng
-D. Bãi cát mịn bên trong hang
-Đáp án: B
-Giải thích: Ánh nắng rọi từ các giếng trời xuống vòm hang cao rộng tạo nên vẻ đẹp huyền ảo và kỳ vĩ cho hang Én.
+2. Giác quan nào giúp nhận ra tiếng nước ban đêm?
+A. Thính giác
+B. Khứu giác
+C. Thị giác
+D. Vị giác
+Đáp án: A
+Giải thích: Người kể lắng nghe âm thanh.
 
-4. Qua bài văn, tác giả muốn gửi gắm thông điệp gì đến người đọc?
-A. Cần phải cố gắng học tập thật tốt mỗi ngày
-B. Phải biết yêu quý và bảo vệ thiên nhiên đất nước
-C. Nên thường xuyên đi du lịch xa nhà nhiều hơn
-D. Phải rèn luyện kỹ năng sinh tồn trong rừng sâu
+3. Chi tiết nào thể hiện sự chăm chút đối với én?
+A. Lội suối
+B. Dựng lều
+C. Đo vách đá
+D. Cho én bị thương ăn
+Đáp án: D
+Giải thích: Người kể chú ý đến nhu cầu của con chim nhỏ.
+
+4. Văn bản khép lại vào lúc nào?
+A. Giữa trưa
+B. Sáng hôm sau
+C. Chiều muộn
+D. Nửa đêm
 Đáp án: B
-Giải thích: Bài văn ca ngợi vẻ đẹp thiên nhiên và qua đó khơi gợi tình yêu quê hương, ý thức bảo vệ môi trường.
+Giải thích: Nắng chiếu vào hang khi đoàn thức dậy.
+

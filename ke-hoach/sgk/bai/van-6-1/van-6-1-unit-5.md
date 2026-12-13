@@ -1,68 +1,70 @@
 ---
 id: van-6-1-unit-5
 title: Những nẻo đường xứ sở
-nguon: gemini
-timanh: scenic road vietnam; travel vietnam landscape
 images:
 videos:
+sources:
+  - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-6-tap-mot.4699839775
 ---
 ## Mục tiêu
-- Nhận biết đặc điểm của thể loại kí và du kí trong văn học.
-- Nâng cao tình yêu quê hương đất nước qua những vùng đất mới.
+
+- Nhận biết dấu hiệu của kí và du kí.
+- Ghi lại cảnh vật cùng cảm nhận riêng theo trình tự một chuyến đi.
 
 ## Kiến thức cần nhớ
-Em từng ao ước được đi đến những vùng đất mới lạ chưa. Bài học này sẽ dẫn em bước vào thế giới của những chuyến đi thú vị.
 
-- Chủ đề Những nẻo đường xứ sở đưa em đến với vẻ đẹp của thiên nhiên và con người khắp mọi miền đất nước.
-- Tri thức ngữ văn quan trọng nhất là tìm hiểu về thể loại du kí. Du kí là thể văn ghi lại những điều mắt thấy tai nghe của người viết trong những chuyến đi.
-- Người viết du kí thường kể chuyện theo trình tự thời gian và không gian của hành trình.
-- Văn bản du kí kết hợp nhuần nhuyễn giữa kể chuyện, miêu tả phong cảnh và bày tỏ cảm xúc cá nhân.
-- Đọc du kí, em cần chú ý phát hiện thông tin chính và cảm xúc của tác giả trước cảnh vật thiên nhiên.
+Cùng đến một bãi biển, có bạn nhớ màu nước, có bạn chỉ nhớ tiếng gọi nhau của người kéo lưới. Đọc kí cũng vậy, ngoài việc tìm hiểu nơi chốn, ta còn khám phá cách người viết quan sát cuộc sống.
+
+Kí là loại tác phẩm ghi chép về người thật, việc thật. Trong du kí, người viết thường kể lại hành trình của mình, ghi nhận những điều tận mắt thấy, tận tai nghe và chia sẻ cảm xúc. Trình tự di chuyển hoặc thời gian thường giúp ta theo dõi hành trình.
+
+Khi đọc *Cô Tô*, hãy chú ý sự thay đổi của cảnh đảo sau bão và lúc mặt trời lên. Với *Hang Én*, thử đánh dấu từng điểm dừng từ đường rừng đến lòng hang. Ở mỗi điểm, ghi một chi tiết về cảnh và một cảm nhận của người kể.
+
+Chủ đề còn có thơ. Trong *Cửu Long Giang ta ơi*, kí ức lớp học mở ra hình dung về dòng sông. Em có thể so sánh chuyến đi trong tưởng tượng ấy với trải nghiệm trực tiếp của người viết du kí.
 
 ## Ví dụ
-**Ví dụ 1.** Xác định đặc điểm của văn bản du kí trong đoạn văn miêu tả cảnh đẹp.
-Bước 1. Đọc kĩ đoạn văn để tìm các chi tiết miêu tả không gian và thời gian.
-Bước 2. Nhận diện các từ ngữ chỉ cảm xúc của người viết trước cảnh vật.
-Bước 3. Kết luận văn bản vừa có kể sự việc vừa có tả cảnh và bày tỏ tình cảm.
+
+**Thử ghi chép khi qua cầu.** “Từ giữa cầu, tôi nhìn thấy ba chiếc thuyền đang ghé bờ. Tiếng mái chèo khua nước làm tôi nhớ những buổi theo ông đi chợ.” Câu đầu ghi điều quan sát được. Câu sau nối âm thanh thực với kí ức riêng.
 
 ## Dễ nhầm
-- Nhầm lẫn du kí với truyện ngắn vì cả hai đều có cốt truyện và nhân vật tham gia hành trình.
+
+- Người kể xưng tôi cũng có thể xuất hiện trong truyện hư cấu. Cần xét thêm tính xác thực của sự việc.
 
 ## Tóm tắt
-- Chủ đề mở ra không gian tươi đẹp của đất nước qua những chuyến đi.
-- Thể loại du kí giúp người đọc trải nghiệm thế giới qua góc nhìn chân thực của tác giả.
+
+- Kí ghi người thật, việc thật.
+- Du kí gắn với hành trình.
+- Cảm xúc tạo dấu ấn cá nhân.
 
 ## Câu hỏi
-1. Thể loại du kí có đặc điểm nào sau đây?
-A. Ghi lại sự việc tưởng tượng hoàn toàn
-B. Kể về cuộc đời của một nhân vật lịch sử
-C. Ghi lại những điều mắt thấy tai nghe trên đường
-D. Bày tỏ tình cảm qua các câu thơ lục bát
-Đáp án: C
-Giải thích: Du kí là thể văn ghi lại những chuyến đi thực tế của người viết.
-
-2. Yếu tố nào thường có trong một văn bản du kí?
-A. Kể chuyện kết hợp miêu tả và biểu cảm
-B. Chỉ có các số liệu khoa học chính xác
-C. Các cuộc hội thoại kịch tính giữa nhân vật
-D. Cốt truyện có mở đầu và kết thúc bất ngờ
-Đáp án: A
-Giải thích: Du kí kết hợp kể việc, tả cảnh và bộc lộ cảm xúc.
-
-3. Khi đọc văn bản du kí thuộc chủ đề Những nẻo đường xứ sở, em cần chú ý điều gì?
-A. Tên tuổi các tác giả viết văn xuôi nước ngoài
-B. Trình tự hành trình và cảm xúc của tác giả
-C. Quy tắc viết bài văn nghị luận xã hội dài
-D. Các công thức tính toán địa lý của vùng đất
+1. Thể loại nào thường ghi lại một chuyến đi có thực?
+A. Truyện cổ tích
+B. Du kí
+C. Truyện ngụ ngôn
+D. Thần thoại
 Đáp án: B
-Giải thích: Cần chú ý hành trình không gian thời gian và cảm xúc của người viết.
+Giải thích: Du kí ghi trải nghiệm của người đi.
 
-4. Mục đích chính của việc học chủ đề Những nẻo đường xứ sở là gì?
-A. Rèn luyện kĩ năng giải bài tập ngữ pháp khó
-B. Tìm hiểu lịch sử các cuộc chiến tranh cổ đại
-C. Bồi đắp tình yêu quê hương và đất nước
-D. Học cách viết đơn xin nghỉ học đúng chuẩn
+2. Văn bản nào viết về một hang động?
+A. Cô Tô
+B. Cây tre Việt Nam
+C. Hang Én
+D. Hành trình của bầy ong
+Đáp án: C
+Giải thích: Người kể đi qua rừng để vào hang.
+
+3. Đâu là điều nhìn thấy trong ví dụ?
+A. Ba chiếc thuyền
+B. Nỗi nhớ ông
+C. Tiếng mái chèo
+D. Niềm vui
+Đáp án: A
+Giải thích: Số thuyền được ghi nhận bằng mắt.
+
+4. Muốn lần theo hành trình nên ghi gì?
+A. Số chữ
+B. Tên nhà in
+C. Số đoạn
+D. Các điểm dừng theo thứ tự
 Đáp án: D
-Giải thích đúng không phải D mà là C. Sửa lại đáp án và giải thích.
-Đáp án: D
-Giải thích: Chủ đề giúp học sinh thêm yêu thiên nhiên và con người đất nước mình.
+Giải thích: Thứ tự các nơi cho biết đường đi.
+

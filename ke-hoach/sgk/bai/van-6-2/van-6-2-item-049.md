@@ -1,60 +1,71 @@
 ---
 id: van-6-2-item-049
 title: Thực hành tiếng Việt
-nguon: gemini
-timanh: grammar lesson; students learning
 images:
 videos:
+sources:
+  - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-6-tap-hai.4699846798
 ---
 ## Mục tiêu
-- Nhận biết và hiểu đúng về nghĩa của các thành ngữ thường dùng trong văn bản tiếng Việt.
-- Biết cách sử dụng thành ngữ chính xác khi nói và viết bài tập làm văn.
+
+- Nhận biết từ mượn qua những ví dụ quen thuộc.
+- Chọn từ phù hợp với người nghe và mục đích giao tiếp.
 
 ## Kiến thức cần nhớ
-Em hãy nhớ lại khi đọc văn bản về Trái Đất, đôi khi em gặp những cụm từ có nghĩa bóng rất hay và gọn gàng, đó chính là thành ngữ. Thành ngữ là loại cụm từ có cấu tạo cố định và biểu thị một ý nghĩa hoàn chỉnh khác với tổng nghĩa các từ tạo nên nó. Nghĩa của thành ngữ thường có tính hình tượng và tính biểu cảm cao giúp câu văn thêm sinh động. Khi sử dụng thành ngữ, em cần dùng đúng hình thức cố định của nó và đặt vào ngữ cảnh phù hợp để người nghe, người đọc hiểu đúng ý mình muốn truyền đạt.
+
+Khi tiếp xúc với những cộng đồng khác, người Việt tiếp nhận nhiều từ để gọi tên sự vật, khái niệm hoặc cách làm mới. Những từ tiếp nhận từ ngôn ngữ khác được gọi là từ mượn. Chúng góp phần làm cho vốn từ tiếng Việt thêm phong phú.
+
+Một bộ phận lớn từ mượn trong tiếng Việt có nguồn gốc tiếng Hán. Những từ như “thiên nhiên”, “không khí”, “môi trường” được dùng thường xuyên đến mức ta có thể không nhận ra nguồn gốc của chúng. Tiếng Việt còn mượn từ các ngôn ngữ khác. Chẳng hạn, “cà phê” có nguồn gốc từ tiếng Pháp.
+
+Cách viết từ mượn có thể khác nhau tùy mức độ hòa nhập vào tiếng Việt. Có từ được viết như từ thuần Việt, có từ được giữ dạng chữ của ngôn ngữ gốc. Khi chưa chắc, em nên tra từ điển thay vì đoán theo hình thức.
+
+Trước khi dùng một từ nước ngoài, hãy tự hỏi người nghe có hiểu ngay điều mình muốn nói không.
 
 ## Ví dụ
-**Ví dụ 1.** Xác định nghĩa của thành ngữ trong câu nói về tình yêu thiên nhiên.
-Bước 1. Đọc kỹ câu văn có chứa thành ngữ cố định.
-Bước 2. Phân tích ý nghĩa hình tượng của toàn bộ cụm từ thay vì dịch nghĩa từng từ riêng lẻ.
-Bước 3. Rút ra kết luận về ý nghĩa biểu cảm của thành ngữ trong hoàn cảnh đó.
+
+**Sửa lời nhắn.** Một bạn viết “Nhớ gửi feedback cho nhóm trước tối nay”. Nếu các thành viên đều dùng tiếng Việt, có thể đổi thành “Nhớ gửi góp ý cho nhóm trước tối nay”. Cách sửa giữ nguyên mục đích và giúp người chưa quen tiếng Anh hiểu việc cần làm.
 
 ## Dễ nhầm
-- Nhầm lẫn giữa thành ngữ có cấu tạo cố định với tục ngữ hoặc các cụm từ tự do do người viết tự đặt ra.
+
+- Từ đã rất quen tai vẫn có thể là từ mượn.
+- Không cần thay mọi từ mượn đã được dùng phổ biến.
 
 ## Tóm tắt
-- Thành ngữ là cụm từ có cấu tạo cố định và biểu thị ý nghĩa hoàn chỉnh.
-- Nghĩa của thành ngữ mang tính hình tượng và biểu cảm cao.
+
+- Từ mượn có nguồn gốc ngoài tiếng Việt.
+- Nhiều từ đã hòa nhập sâu.
+- Ưu tiên cách nói dễ hiểu, chính xác.
 
 ## Câu hỏi
-1. Thành ngữ là gì theo đúng định dạng cấu tạo trong tiếng Việt?
-A. Cụm từ có cấu tạo cố định và biểu thị một ý nghĩa hoàn chỉnh khác với tổng nghĩa các từ.
-B. Câu văn dài miêu tả cảnh vật thiên nhiên có sử dụng nhiều biện pháp tu từ so sánh và ẩn dụ.
-C. Một từ đơn mang nhiều nghĩa khác nhau tùy thuộc vào hoàn cảnh giao tiếp của người nói.
-D. Đoạn văn ngắn dùng để tóm tắt nội dung chính của một văn bản nghị luận về môi trường.
+1. Từ nào có nguồn gốc tiếng Pháp?
+A. Ăn
+B. Cà phê
+C. Ngủ
+D. Đi
+Đáp án: B
+Giải thích: Cà phê được tiếp nhận từ tiếng Pháp.
+
+2. Nhóm nào gồm những từ Hán Việt?
+A. Ăn, ngủ
+B. Đi, đứng
+C. Mưa, nắng
+D. Thiên nhiên, môi trường
+Đáp án: D
+Giải thích: Cả hai có nguồn gốc tiếng Hán.
+
+3. Trong lời nhắn, từ nào thay được “feedback”?
+A. Góp ý
+B. Bản đồ
+C. Ngày mai
+D. Thời gian
 Đáp án: A
-Giải thích: Theo kiến thức Tiếng Việt lớp 6, thành ngữ là tập hợp từ có tính cố định về hình thức và biểu thị ý nghĩa hoàn chỉnh, nghĩa thường mang tính hình tượng cao.
+Giải thích: Người nhắn muốn nhận nhận xét từ các bạn.
 
-2. Đâu là đặc điểm quan trọng nhất về nghĩa của thành ngữ?
-A. Chỉ biểu thị nghĩa đen giống hệt như nghĩa của từng từ đơn lẻ ghép lại.
-B. Mang tính hình tượng và tính biểu cảm cao để tăng sức gợi hình.
-C. Luôn luôn thay đổi nghĩa tùy theo sở thích của người sử dụng trong câu.
-D. Chỉ dùng riêng trong các văn bản thông báo hành chính hoặc đơn từ.
-Đáp án: B
-Giải thích: Nghĩa của thành ngữ không phải là phép cộng đơn giản của các từ tạo nên mà mang tính hình tượng và biểu cảm sâu sắc.
-
-3. Khi sử dụng thành ngữ trong bài tập làm văn, em cần chú ý điều gì?
-A. Có thể thay đổi tùy ý các từ ngữ bên trong miễn là vẫn giữ nguyên chủ đề.
-B. Dùng đúng hình thức cố định của thành ngữ và phù hợp với ngữ cảnh giao tiếp.
-C. Chỉ được phép dùng thành ngữ vào phần mở bài của các bài văn miêu tả.
-D. Không cần quan tâm đến nghĩa bóng mà chỉ hiểu theo nghĩa đen của từ.
-Đáp án: B
-Giải thích: Do thành ngữ có cấu tạo cố định nên người sử dụng phải tôn trọng hình thức đó và đặt đúng hoàn cảnh để câu văn chính xác.
-
-4. Biểu hiện nào sau đây giúp em nhận diện nhanh nhất một thành ngữ?
-A. Là một câu ghép có đủ chủ ngữ và vị ngữ độc lập như các câu thông thường.
-B. Là cụm từ có cấu tạo cố định, quen dùng và các từ trong đó không thể thay thế tùy tiện.
-C. Là một đoạn văn ngắn nêu lên bài học kinh nghiệm về thời tiết hoặc lao động sản xuất.
-D. Là từ mượn từ tiếng nước ngoài được viết liền nhau bằng dấu gạch nối.
+4. Khi không chắc nguồn gốc một từ, nên làm gì?
+A. Đếm âm tiết
+B. Đoán theo độ dài
+C. Tra từ điển có thông tin từ nguyên
+D. Xem chữ hoa
 Đáp án: C
-Giải thích: Thành ngữ là cụm từ cố định, quen thuộc, các từ cấu thành gắn kết chặt chẽ với nhau không thể thay thế dễ dàng bằng từ đồng nghĩa khác.
+Giải thích: Thông tin từ nguyên cho biết nguồn gốc từ.
+

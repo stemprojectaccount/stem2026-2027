@@ -1,64 +1,69 @@
 ---
 id: van-6-1-item-072
 title: Nghìn năm tháp Khương Mỹ (Lam Linh)
-nguon: gemini
-timanh: ancient Champa tower architecture; old Vietnamese temple ruins
 images:
 videos:
+sources:
+  - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-6-tap-mot.4699839775
 ---
 ## Mục tiêu
-- Kể lại nội dung chính và vẻ đẹp của văn bản Nghìn năm tháp Khương Mỹ.
-- Cảm nhận được giá trị lịch sử và nghệ thuật của cụm tháp Champa.
+
+- Nhận biết cách Lam Linh ghi lại chuyến thăm một di tích Chăm.
+- Phân biệt thông tin kiến trúc và cảm xúc cá nhân trong bài kí.
 
 ## Kiến thức cần nhớ
-Em đã bao giờ đứng trước một công trình cổ kính và tự hỏi về những câu chuyện mà nó lưu giữ qua hàng thế kỷ chưa.
-- Tác phẩm Nghìn năm tháp Khương Mỹ của tác giả Lam Linh giới thiệu về cụm tháp Chăm cổ tại tỉnh Quảng Nam.
-- Bài viết miêu tả kiến trúc độc đáo, nghệ thuật điêu khắc tinh xảo trên gạch và đá của người Chăm xưa.
-- Tác giả thể hiện lòng tự hào, thái độ trân trọng và ý thức bảo tồn di sản văn hóa dân tộc.
-- Văn bản kết hợp hài hòa giữa phương thức miêu tả, biểu cảm và cung cấp thông tin lịch sử.
+
+Từng đi qua nhiều cụm tháp, người viết vẫn đặc biệt nhớ Khương Mỹ. Điều khiến tác giả lưu luyến là dáng vẻ cổ kính còn được gìn giữ qua thời gian. Cảm nhận ấy được nêu từ đầu rồi dần được làm rõ bằng những gì người viết quan sát tại chỗ.
+
+Hãy theo dõi bước chân của tác giả từ đường vào đến sát chân tháp. Lúc đứng xa, người viết nhìn thấy sắc gạch nổi lên giữa cây cỏ. Nắng và mưa đem lại những ấn tượng khác nhau về cùng một công trình. Đến gần, tác giả chú ý cách bố trí ba ngọn tháp, hướng cửa và những hình chạm trên gạch.
+
+Thông tin về kiến trúc giúp ta hình dung công trình cụ thể. Lời nhận xét về đường nét hoa văn cho thấy sự thán phục đối với những người thợ Chăm xưa. Qua cách đan xen hai loại chi tiết, chuyến đi trở thành dịp tìm hiểu văn hóa.
 
 ## Ví dụ
-**Ví dụ 1.** Xác định nội dung chính của văn bản Nghìn năm tháp Khương Mỹ.
-Bước 1. Đọc kỹ văn bản để nắm bắt các thông tin về địa điểm và đặc điểm kiến trúc.
-Bước 2. Nhận ra văn bản ca ngợi vẻ đẹp và giá trị lịch sử của cụm tháp Khương Mỹ.
+
+**Thử tách điều quan sát và điều cảm nhận.** Ba tháp nằm theo trục bắc – nam, cửa chính hướng đông. Ta có thể kiểm tra thông tin này tại di tích. Còn cảm giác tháp trở nên trầm mặc trong mưa lại thuộc về người ngắm. Một du khách khác có thể cảm nhận khác dù đứng ở cùng vị trí.
 
 ## Dễ nhầm
-- Nhầm lẫn tháp Khương Mỹ với các di tích tháp Chăm ở các tỉnh thành khác như Mỹ Sơn hay Nha Trang.
+
+- Đừng nhầm hướng sắp xếp ba tháp với hướng cửa.
+- Không coi phỏng đoán về cách xây tháp là kết luận đã được chứng minh.
 
 ## Tóm tắt
-- Giới thiệu cụm tháp Chương Mỹ cổ kính tại Quảng Nam.
-- Mô tả chi tiết vẻ đẹp kiến trúc và nghệ thuật điêu khắc.
-- Bày tỏ niềm tự hào và ý thức giữ gìn di sản.
+
+- Bài kí ghi một chuyến thăm.
+- Điểm nhìn chuyển từ xa đến gần.
+- Hoa văn gợi tài nghệ người xưa.
 
 ## Câu hỏi
-1. Văn bản Nghìn năm tháp Khương Mỹ thuộc thể loại chính nào?
-A. Truyện ngắn lịch sử kể về các vị vua Champa cổ đại
-B. Bài thơ ca ngợi vẻ đẹp thiên nhiên của xứ Quảng
-C. Văn bản thông tin kết hợp miêu tả và biểu cảm
-D. Truyện cổ tích dân gian về nguồn gốc các ngọn tháp
+1. Khương Mỹ có mấy ngọn tháp trong cụm được tả?
+A. Hai
+B. Bốn
+C. Ba
+D. Năm
 Đáp án: C
-Giải thích: Văn bản cung cấp thông tin về di tích, kết hợp miêu tả kiến trúc và thể hiện cảm xúc của tác giả.
+Giải thích: Cụm gồm tháp Bắc, tháp Giữa và tháp Nam.
 
-2. Cụm tháp Khương Mỹ được nhắc đến trong văn bản nằm ở tỉnh nào của nước ta?
-A. Tỉnh Quảng Nam
-B. Tỉnh Khánh Hòa
-C. Tỉnh Ninh Thuận
-D. Tỉnh Bình Định
-Đáp án: A
-Giải thích: Tháp Khương Mỹ là cụm di tích kiến trúc Champa nằm trên địa bàn tỉnh Quảng Nam.
-
-3. Điểm đặc sắc nhất trong nghệ thuật kiến trúc của tháp Khương Mỹ là gì?
-A. Xây dựng hoàn toàn bằng gỗ quý hiếm không thấm nước
-B. Nghệ thuật chạm khắc tinh xảo trực tiếp trên gạch và đá
-C. Lối kiến trúc phỏng theo các cung điện hoàng gia phương Tây
-D. Sử dụng hệ thống ròng rọc hiện đại để nâng các khối đá lớn
+2. Cửa chính hướng nào?
+A. Tây
+B. Đông
+C. Nam
+D. Bắc
 Đáp án: B
-Giải thích: Văn bản nhấn mạnh nghệ thuật điêu khắc tinh tế và kỹ thuật xếp gạch liền khít độc đáo của người xưa.
+Giải thích: Hướng đông là hướng cửa, khác với trục bố trí tháp.
 
-4. Thái độ của tác giả Lam Linh thể hiện qua bài viết đối với cụm tháp Khương Mỹ là gì?
-A. Chê bai sự xuống cấp trầm trọng của các công trình cổ
-B. Thờ ơ trước những giá trị văn hóa lâu đời của cha ông
-C. Lo lắng về việc di tích sẽ bị biến mất trong tương lai gần
-D. Trân trọng, tự hào và ý thức bảo tồn di sản văn hóa
+3. Chi tiết nào thể hiện cảm nhận riêng?
+A. Vẻ trầm mặc trong mưa
+B. Số tháp
+C. Hướng cửa
+D. Trục bắc – nam
+Đáp án: A
+Giải thích: Trầm mặc là ấn tượng của người quan sát.
+
+4. Điều gì giúp thấy tài nghệ người thợ?
+A. Đường đến tháp
+B. Thời tiết
+C. Cây cỏ
+D. Hoa văn trên gạch
 Đáp án: D
-Giải thích: Tác giả thể hiện tình cảm trân quý, niềm tự hào và ý thức gìn giữ những giá trị văn hóa lịch sử của dân tộc.
+Giải thích: Đường chạm tinh tế cho thấy sự khéo léo.
+

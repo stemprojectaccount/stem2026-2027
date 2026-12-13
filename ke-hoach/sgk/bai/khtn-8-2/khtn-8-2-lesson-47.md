@@ -16,7 +16,7 @@ sources:
 ## Kiến thức cần nhớ
 **Ô nhiễm môi trường** xảy ra khi các yếu tố của môi trường biến đổi theo hướng gây hại cho sinh vật và con người. Khói bụi từ giao thông, sản xuất và đốt rác làm ô nhiễm không khí. Nước thải chưa xử lí có thể làm ô nhiễm sông hồ. Rác nhựa, hóa chất tồn lưu có thể làm ô nhiễm đất và nước.
 
-Hoạt động khai thác quá mức, phá rừng còn gây suy giảm đa dạng sinh học, xói mòn đất và mất nơi sống của sinh vật. Các tác động có liên hệ với nhau nên cần hạn chế từ nguồn phát sinh.
+Qua các thời kì, con người tác động ngày càng rộng tới môi trường: săn bắt ở thời nguyên thủy, mở rộng đất canh tác thời nông nghiệp, khai thác tài nguyên và phát thải nhiều hơn thời công nghiệp. Phá rừng gây mất sinh cảnh, xói mòn và suy giảm đa dạng sinh học.
 
 Bảo vệ môi trường bao gồm sử dụng tiết kiệm tài nguyên, giảm đồ dùng một lần, phân loại rác theo hướng dẫn địa phương, xử lí nước thải và trồng, bảo vệ cây phù hợp. Với nguồn ô nhiễm nguy hiểm, báo người lớn hoặc cơ quan có trách nhiệm. Đánh giá hiệu quả bằng số liệu quan sát được.
 

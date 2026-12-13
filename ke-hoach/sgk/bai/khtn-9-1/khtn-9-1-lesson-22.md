@@ -1,0 +1,65 @@
+---
+id: khtn-9-1-lesson-22
+title: Giới thiệu về hợp chất hữu cơ
+images:
+  - Methane-2D-stereo.svg | Công thức cấu tạo mô hình methane gồm nguyên tử carbon liên kết với bốn nguyên tử hydrogen.
+videos:
+sources:
+  - https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/khoa-hoc-tu-nhien-9-939997871.939997871
+---
+## Mục tiêu
+- Phân biệt hợp chất hữu cơ và vô cơ ở mức cơ bản.
+- Nhận biết công thức phân tử và công thức cấu tạo.
+
+## Kiến thức cần nhớ
+**Hợp chất hữu cơ** là các hợp chất của carbon, trừ một số hợp chất như CO, CO2, muối carbonate và một số chất khác. Các chất hữu cơ rất đa dạng, có trong thức ăn, vật liệu và sinh vật. Hydrocarbon là hợp chất hữu cơ chỉ chứa carbon và hydrogen. Dẫn xuất hydrocarbon còn chứa nguyên tố khác như oxygen hoặc nitrogen.
+
+Trong hợp chất hữu cơ, carbon thường có hóa trị IV, hydrogen hóa trị I. Các nguyên tử carbon có thể liên kết với nhau tạo mạch thẳng, mạch nhánh hoặc mạch vòng. Công thức phân tử cho biết thành phần và số nguyên tử mỗi nguyên tố; công thức cấu tạo còn thể hiện thứ tự, cách liên kết của các nguyên tử.
+
+Một công thức phân tử có thể ứng với nhiều cách sắp xếp nguyên tử. Vì vậy công thức cấu tạo cần thiết để phân biệt chất. Ví dụ methane có công thức $CH_4$, ethane có công thức $C_2H_6$.
+
+## Ví dụ
+**Ví dụ 1.** Phân loại methane CH4 và carbon dioxide CO2. Bước 1. CH4 thuộc nhóm hydrocarbon vì chỉ có C, H. Bước 2. CO2 là một ngoại lệ thuộc hợp chất vô cơ.
+
+**Ví dụ 2.** Phân loại C2H6O. Bước 1. Công thức chứa C, H và O. Bước 2. Chất là hợp chất hữu cơ thuộc nhóm dẫn xuất hydrocarbon, với cấu tạo thích hợp.
+
+## Dễ nhầm
+- Không kết luận mọi chất chứa carbon đều hữu cơ.
+
+## Tóm tắt
+- Hợp chất hữu cơ là một nhóm lớn hợp chất carbon.
+- Hydrocarbon chỉ chứa C và H.
+- Công thức cấu tạo cho biết cách liên kết.
+
+## Câu hỏi
+1. Chất nào là hydrocarbon?
+A. CO2
+B. CH4
+C. Na2CO3
+D. H2O
+Đáp án: B
+Giải thích: Methane chỉ chứa C và H.
+
+2. Carbon trong hợp chất hữu cơ thường có hóa trị nào?
+A. I
+B. II
+C. IV
+D. VI
+Đáp án: C
+Giải thích: Carbon thường tạo bốn liên kết tính theo bậc liên kết.
+
+3. Công thức nào chứa cả carbon, hydrogen và oxygen?
+A. C2H6O
+B. C2H4
+C. O2
+D. NaCl
+Đáp án: A
+Giải thích: C2H6O có đủ ba kí hiệu C, H, O.
+
+4. Chất nào là ngoại lệ vô cơ chứa carbon?
+A. Methane
+B. Ethane
+C. Propane
+D. CO2
+Đáp án: D
+Giải thích: Carbon dioxide được xếp vào hợp chất vô cơ.

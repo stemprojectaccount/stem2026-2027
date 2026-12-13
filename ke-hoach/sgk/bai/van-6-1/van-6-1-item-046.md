@@ -1,63 +1,69 @@
 ---
 id: van-6-1-item-046
 title: Chùm ca dao về quê hương đất nước
-nguon: gemini
-timanh: vietnamese folk songs; rural landscape vietnam
 images:
 videos:
-  - Arn6qRlvfkA | Bài giảng cùng bài trên YouTube.
+sources:
+  - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-6-tap-mot.4699839775
 ---
 ## Mục tiêu
-- Hiểu được vẻ đẹp của thiên nhiên và tình cảm yêu mến quê hương qua chùm ca dao.
-- Nhận biết và phân tích được đặc điểm của thể thơ lục bát trong các bài ca dao.
+
+- Nhận ra cảnh sắc riêng của ba miền đất qua ca dao.
+- Phân biệt lục bát thông thường với lục bát biến thể bằng cách đếm tiếng.
 
 ## Kiến thức cần nhớ
-Khi em đứng trên cánh đồng quê hương ngắm nhìn lúa chín vàng, lòng em sẽ cảm thấy tự hào và gắn bó sâu sắc với nơi chốn sinh thành. Chùm ca dao về quê hương đất nước trong chương trình Ngữ văn lớp sáu mở ra trước mắt chúng ta những bức tranh tươi đẹp và giàu cảm xúc. 
 
-- Thể thơ lục bát: Dòng sáu tiếng gọi là dòng lục, dòng tám tiếng gọi là dòng bát, gieo vần uyển nhịp nhàng ở tiếng cuối dòng lục với tiếng thứ sáu của dòng bát.
-- Nội dung: Ca ngợi vẻ đẹp của làng quê, non sông, đồng ruộng và bày tỏ tình yêu tha thiết, niềm tự hào về truyền thống văn hóa của dân tộc ta.
-- Biện pháp nghệ thuật: Sử dụng nhiều từ ngữ miêu tả sinh động, câu hỏi tu từ và các hình ảnh so sánh gần gũi với đời sống người nông dân.
+Ba bài ca dao giống như ba lời mời đi thăm đất nước. Bài đầu đưa người nghe đến vùng Hồ Tây khi trời còn mờ sương. Cành trúc chuyển động nhẹ, tiếng chuông và tiếng gà vọng từ xa. Giữa làn sương, mặt hồ phẳng và sáng như một tấm gương. Cảnh có âm thanh mà vẫn yên tĩnh.
+
+Bài thứ hai dẫn ta lên xứ Lạng. Người cất lời vừa nhắc quãng đường qua núi và đồng, vừa gọi người qua đường dừng chân. Từ ngữ chỉ trỏ được lặp lại khiến ta hình dung một người đang hào hứng giới thiệu từng thắng cảnh.
+
+Bài thứ ba theo con đò qua những địa danh của Huế. Không gian mở ra dưới ánh trăng, có tiếng hò từ xa vọng lại. Hai dòng đầu dài hơn khuôn sáu tiếng và tám tiếng quen thuộc. Đây là một biểu hiện của lục bát biến thể.
 
 ## Ví dụ
-**Ví dụ 1.** Đọc hai câu thơ: Đường vô xứ Nghệ quanh quanh / Non xanh nước biếc như tranh họa đồ.
-Bước 1. Xác định số tiếng trong mỗi dòng để nhận diện thể thơ lục bát với dòng trên sáu tiếng và dòng dưới tám tiếng.
+
+**Vì sao mặt hồ có thể gợi hình ảnh chiếc gương?** Cả hai đều có bề mặt phẳng, có thể in bóng cảnh vật. Khi gọi mặt hồ bằng hình ảnh chiếc gương, người dân dùng ẩn dụ để làm nổi bật vẻ trong trẻo, tĩnh lặng của nước hồ buổi sớm.
 
 ## Dễ nhầm
-- Nhầm lẫn giữa tiếng cuối dòng lục vần với tiếng thứ sáu của dòng bát thành vần lưng trong thơ đường luật.
+
+- Đừng gán tiếng hò trên sông cho bài tả Hồ Tây.
+- Gặp dòng dài hơn sáu tiếng, hãy đọc cả cặp và xem cách gieo vần trước khi kết luận.
 
 ## Tóm tắt
-- Chùm ca dao thể hiện tình yêu quê hương đất nước sâu sắc.
-- Sử dụng thành công thể thơ lục bát truyền thống của dân tộc.
+
+- Hồ Tây hiện lên trong sương.
+- Xứ Lạng hấp dẫn qua lời mời.
+- Huế có trăng, đò và tiếng hò.
 
 ## Câu hỏi
-1. Chùm ca dao về quê hương đất nước thường được viết bằng thể thơ nào phổ biến nhất?
-A. Thể thơ tự do không giới hạn số tiếng và không cần gieo vần.
-B. Thể thơ lục bát với nhịp điệu uyển chuyển và tình cảm sâu lắng.
-C. Thể thơ bảy chữ có cấu trúc trang nghiêm và niêm luật chặt chẽ.
-D. Thể thơ năm chữ thường dùng trong các bài hát ru con hằng ngày.
+1. Địa danh nào thuộc bài đầu?
+A. Đông Ba
+B. Hồ Tây
+C. Vĩ Dạ
+D. Tam Cờ
 Đáp án: B
-Giải thích: Chùm ca dao về quê hương đất nước chủ yếu sử dụng thể thơ lục bát truyền thống của dân tộc Việt Nam.
+Giải thích: Bài đầu gợi cảnh vùng Hồ Tây.
 
-2. Cụm từ non xanh nước biếc trong bài ca dao gợi lên điều gì về cảnh sắc thiên nhiên xứ Nghệ?
-A. Vẻ đẹp hoang sơ và nguy hiểm.
-B. Cảnh sắc tươi đẹp như bức tranh.
-C. Sự tàn phá nặng nề của chiến tranh.
-D. Không gian lạnh lẽo và buồn bã.
+2. Lời gọi người đi đường ở bài hai có tác dụng gì?
+A. Mời ngắm cảnh
+B. Báo nguy
+C. Hỏi giờ
+D. Chỉ cách chèo đò
 Đáp án: A
-Giải thích: Cụm từ này miêu tả thiên nhiên vừa hùng vĩ vừa nên thơ, giống như một bức tranh vẽ tuyệt đẹp.
+Giải thích: Người nói muốn người qua đường dừng lại thưởng ngoạn.
 
-3. Dòng thơ sáu tiếng trong cặp câu lục bát còn được gọi với tên nào sau đây?
-A. Dòng lục.
-B. Dòng bát.
-C. Dòng tư.
-D. Dòng ngũ.
+3. Bài nào có hai dòng mở đầu dài hơn khuôn lục bát thường?
+A. Bài đầu
+B. Bài hai
+C. Bài ba
+D. Cả ba
 Đáp án: C
-Giải thích: Trong cặp câu lục bát, dòng sáu tiếng gọi là dòng lục, dòng tám tiếng gọi là dòng bát.
+Giải thích: Hai dòng kể hành trình con đò ở Huế có thêm tiếng.
 
-4. Nội dung chính của chùm ca dao về quê hương đất nước là gì?
-A. Phê phán những thói hư tật xấu trong xã hội cũ.
-B. Kể lại những trận chiến hào hùng chống giặc ngoại xâm.
-C. Ca ngợi cảnh đẹp và tình yêu sâu nặng với quê hương.
-D. Hướng dẫn cách làm nông nghiệp và chăn nuôi gia súc.
+4. Hình ảnh gương nước làm nổi bật điều gì?
+A. Sóng dữ
+B. Nước đục
+C. Hồ sâu
+D. Mặt hồ phẳng sáng
 Đáp án: D
-Giải thích: Các bài ca dao trong chùm này tập trung ca ngợi vẻ đẹp của non sông đất nước và tình yêu quê hương.
+Giải thích: Mặt nước giống gương ở khả năng phản chiếu cảnh vật.
+

@@ -1,132 +1,22 @@
-### toan-8-2-item-035 (Toán 8: Thực hành tính toán trên phân thức đại số và vẽ đồ thị hàm số với phần mềm GeoGebra)
-1. Khi em muốn vẽ đồ thị hàm số bậc nhất $y = -3x + 1$ bằng phần mềm GeoGebra, em cần thực hiện thao tác nào là đúng nhất?
-A. Nháy chuột chọn biểu tượng hình tròn rồi dùng chuột vẽ một đường cong bất kì trên màn hình.
-B. Nhập trực tiếp biểu thức $y = -3x + 1$ vào ô nhập lệnh ở phía dưới hoặc phía trên giao diện.
-C. Mở bảng tính toán xác suất rồi gõ công thức hàm số vào các ô tính toán theo dạng bảng.
-D. Vào mục cài đặt hệ thống rồi chọn lệnh tạo đường thẳng qua hai điểm cho trước trên trục số.
-2. Để phần mềm GeoGebra hiểu đúng biểu thức phân thức đại số dạng $\frac{x + 1}{x - 2}$ khi em nhập vào máy tính, em cần chú ý điều gì về cách viết?
-A. Phải viết tử thức và mẫu thức liền nhau mà không cần dùng bất kì dấu ngoặc nào để phân cách.
-B. Phải đặt cả tử thức và mẫu thức trong dấu ngoặc tròn, ngăn cách bởi dấu gạch chéo cho phép chia.
-C. Phải viết mẫu thức trước rồi mới đặt dấu chia và viết tử thức ở phía sau cùng của dòng lệnh.
-D. Phải dùng dấu cộng ở giữa tử và mẫu để phần mềm tự động nhận diện đó là một phân thức.
-3. Trong phần mềm GeoGebra, chế độ nào sau đây chuyên dùng để thực hiện các phép tính toán đại số như rút gọn phân thức hay giải phương trình?
-A. Chế độ hình học không gian 3D.
-B. Chế độ tính toán đại số CAS.
-C. Chế độ bảng tính xác suất thống kê.
-D. Chế độ vẽ đồ thị hàm số lượng giác.
-4. Sau khi em đã nhập công thức hàm số vào ô nhập lệnh của GeoGebra và nhấn phím Enter, điều gì sẽ xuất hiện trên màn hình chính?
-A. Một bảng số liệu thống kê chi tiết gồm hàng trăm giá trị của biến số x và y.
-B. Đồ thị của hàm số được vẽ tự động và chính xác trên mặt phẳng tọa độ.
-C. Một đoạn văn bản mô tả bằng lời về tính đồng biến và nghịch biến của hàm số.
-D. Danh sách các nghiệm nguyên của phương trình gắn liền với hàm số đó.
-
-### toan-8-2-item-036 (Toán 8: Mô tả thí nghiệm ngẫu nhiên với phần mềm Excel)
-1. Khi em muốn tạo ra một số nguyên ngẫu nhiên từ $1$ đến $6$ để mô phỏng việc gieo xúc xắc trong Excel, em sẽ dùng hàm nào sau đây?
-A. Hàm RANDBETWEEN(1, 6)
-B. Hàm RAND()nhân với sáu
-C. Hàm AVERAGE từ một đến sáu
-D. Hàm SUM của các số từ một đến sáu
-2. Công thức nào sau đây trong Excel tạo ra một số thập phân ngẫu nhiên lớn hơn hoặc bằng $0$ và nhỏ hơn $1$?
-A. Hàm RANDBETWEEN(0, 1)
-B. Hàm RAND()không có đối số
-C. Hàm MIN từ số không đến một
-D. Hàm MAX của khoảng không một
-3. Để đếm số lần xuất hiện của một kết quả cụ thể sau khi đã tạo bảng số liệu mô phỏng thí nghiệm ngẫu nhiên bằng Excel, em dùng hàm nào?
-A. Hàm tính tổng giá trị SUM
-B. Hàm đếm theo điều kiện COUNTIF
-C. Hàm sắp xếp dữ liệu là SORT
-D. Hàm tìm giá trị lớn nhất MAX
-4. Sau khi dùng hàm tạo số ngẫu nhiên trong Excel, nếu em bấm phím F9 thì điều gì sẽ xảy ra với các số ngẫu nhiên đó?
-A. Các số ngẫu nhiên đó sẽ tự động xóa sạch
-B. Các số ngẫu nhiên đó sẽ được tính toán và đổi mới
-C. Máy tính sẽ tắt nguồn và khởi động lại ngay lập tức
-D. Bảng tính sẽ tự động in ra máy in của phòng học
-
-### toan-9-1-lesson-1 (Toán 9: Khái niệm phương trình và hệ hai phương trình bậc nhất hai ẩn)
-1. Cặp số nào sau đây là nghiệm của phương trình $2x + y = 5$?
-A. Cặp số $x = 1$ và $y = 3$ thay vào thỏa mãn.
-B. Cặp số $x = 2$ và $y = 2$ thay vào thỏa mãn.
-C. Cặp số $x = 3$ và $y = 0$ thay vào thỏa mãn.
-D. Cặp số $x = 0$ và $y = 4$ thay vào thỏa mãn.
-2. Hệ phương trình nào sau đây là hệ hai phương trình bậc nhất hai ẩn?
-A. Hệ gồm hai phương trình chứa ẩn ở mẫu số.
-B. Hệ gồm hai phương trình bậc nhất hai ẩn.
-C. Hệ gồm phương trình bậc hai và bậc nhất.
-D. Hệ gồm hai phương trình bậc ba hai ẩn.
-3. Cho hệ phương trình gồm hai phương trình $x + y = 3$ và $x - y = 1$. Cặp số nào là nghiệm của hệ này?
-A. Cặp số $x = 2$ và $y = 1$ thỏa mãn cả hai.
-B. Cặp số $x = 3$ và $y = 0$ thỏa mãn cả hai.
-C. Cặp số $x = 1$ và $y = 2$ thỏa mãn cả hai.
-D. Cặp số $x = 0$ và $y = 3$ thỏa mãn cả hai.
-4. Phương trình nào sau đây là phương trình bậc nhất hai ẩn?
-A. Phương trình có dạng $x^2 + y = 1$.
-B. Phương trình có dạng $2x + 3y = 5$.
-C. Phương trình chỉ có một ẩn duy nhất.
-D. Phương trình có chứa tích của hai ẩn.
-
-### toan-9-1-lesson-2 (Toán 9: Giải hệ hai phương trình bậc nhất hai ẩn)
-1. Cặp số nào sau đây là nghiệm của hệ phương trình $\begin{cases} x + y = 3 \\ 2x - y = 3 \end{cases}$?
-A. Cặp số $(-1; 4)$
-B. Cặp số $(3; 0)$
-C. Cặp số $(2; 1)$
-D. Cặp số $(1; 2)$
-2. Khi dùng phương pháp thế cho hệ $\begin{cases} y = 2x \\ x + y = 6 \end{cases}$, ta được phương trình một ẩn nào sau đây?
-A. $x + 2x = 6$
-B. $2x + 2x = 6$
-C. $x + y = 6$
-D. $x - 2x = 6$
-3. Để giải hệ phương trình $\begin{cases} 3x + y = 5 \\ 3x - y = 1 \end{cases}$ bằng phương pháp cộng đại số, bước đầu tiên em nên làm gì?
-A. Nhân phương trình đầu với số hai
-B. Trừ hai phương trình vế với vế
-C. Cộng hai phương trình vế với vế
-D. Chia phương trình đầu cho số ba
-4. Hệ phương trình nào sau đây có vô số nghiệm?
-A. $\begin{cases} x + y = 1 \\ x + y = 2 \end{cases}$
-B. $\begin{cases} 2x - y = 3 \\ 4x - 2y = 6 \end{cases}$
-C. $\begin{cases} x - y = 1 \\ x - y = 3 \end{cases}$
-D. $\begin{cases} x + 2y = 4 \\ 2x + 4y = 5 \end{cases}$
-
-### toan-9-1-lesson-3 (Toán 9: Giải bài toán bằng cách lập hệ phương trình)
-1. Khi giải bài toán bằng cách lập hệ phương trình, bước đầu tiên em cần làm là gì?
-A. Giải hệ phương trình vừa tìm được bằng phương pháp cộng hoặc thế.
-B. Chọn ẩn số, đặt điều kiện cho ẩn và lập hệ phương trình biểu diễn bài toán.
-C. Kết luận nghiệm của bài toán dựa trên các giá trị vừa tính toán được.
-D. Thay đổi các số liệu trong đề bài cho phù hợp với định dạng toán học.
-2. Nếu gọi tuổi của bố là $x$ và tuổi của con là $y$ ($x > y > 0$), câu "Bố gấp 3 tuổi con" được biểu diễn thành phương trình nào?
-A. $x + y = 3$
-B. $x - y = 3$
-C. $x = 3y$
-D. $3x = y$
-3. Một khu vườn hình chữ nhật có chu vi bằng $70$ mét và chiều dài lớn hơn chiều rộng $5$ mét. Hệ phương trình nào sau đây dùng để tìm chiều dài $x$ và chiều rộng $y$ của khu vườn?
-A. $\left\{ \begin{array}{l} x + y = 70 \\ x - y = 5 \end{array} \right.$
-B. $\left\{ \begin{array}{l} 2(x + y) = 70 \\ x - y = 5 \end{array} \right.$
-C. $\left\{ \begin{array}{l} x + y = 35 \\ x + y = 5 \end{array} \right.$
-D. $\left\{ \begin{array}{l} 2(x + y) = 70 \\ x + y = 5 \end{array} \right.$
-4. Cho hệ phương trình $\left\{ \begin{array}{l} x + y = 10 \\ x - y = 4 \end{array} \right.$. Giá trị của $x$ và $y$ lần lượt là bao nhiêu?
-A. $x = 7, y = 3$
-B. $x = 6, y = 4$
-C. $x = 8, y = 2$
-D. $x = 9, y = 1$
-
-### toan-9-1-lesson-4 (Toán 9: Phương trình quy về phương trình bậc nhất một ẩn)
-1. Điều kiện xác định của phương trình $\frac{1}{x} + \frac{2}{x-3} = 1$ là gì?
-A. $x \neq 0$ và $x \neq 3$.
-B. $x \neq 0$ và $x \neq -3$.
-C. Chỉ có điều kiện $x \neq 3$.
-D. Không cần điều kiện gì.
-2. Phương trình nào sau đây là phương trình quy về phương trình bậc nhất một ẩn?
-A. $x^2 - 4 = 0$
-B. $\frac{x+1}{x} = 2$
-C. $x^3 + 1 = 0$
-D. $\sqrt{x} = 3$
-3. Tập nghiệm của phương trình $(x-1)(2x+4) = 0$ là gì?
-A. Chỉ có một nghiệm $x = 1$.
-B. Chỉ có một nghiệm $x = -2$.
-C. Có hai nghiệm là $x = 1$ và $x = -2$.
-D. Phương trình này vô nghiệm.
-4. Khi giải phương trình chứa ẩn ở mẫu, nếu tìm được giá trị của ẩn thỏa mãn phương trình rút gọn nhưng lại làm cho mẫu thức của phương trình ban đầu bằng không thì ta phải làm gì?
-A. Vẫn nhận giá trị đó làm nghiệm.
-B. Loại bỏ giá trị đó vì không thỏa mãn điều kiện xác định.
-C. Đổi dấu giá trị đó thành số đối.
-D. Thay đổi mẫu số của phương trình ban đầu.
+### khtn-9-2-lesson-51 (Khoa học tự nhiên 9: Sự phát sinh và phát triển sự sống trên Trái Đất)
+1. Giai đoạn nào đề cập hình thành hợp chất hữu cơ ban đầu?
+A. Tiến hóa hóa học
+B. Giảm phân II
+C. Quang hợp ở cây hiện đại
+D. Chọn giống gia súc
+2. Bằng chứng trực tiếp về nhiều sinh vật cổ là gì?
+A. Ổ cắm
+B. Hóa thạch
+C. Đồng hồ
+D. Mạch điện
+3. Tiến hóa sinh học xảy ra từ khi nào?
+A. Khi chưa có vật chất
+B. Trước khi có Trái Đất
+C. Khi đã xuất hiện hệ sống
+D. Chỉ vài thế kỉ gần đây
+4. Một hiện tượng xảy ra trong lịch sử sinh giới là gì?
+A. Mọi loài luôn tồn tại
+B. Không có loài mới
+C. Mọi loài đồng thời xuất hiện
+D. Xuất hiện loài mới và tuyệt chủng
 

@@ -1,74 +1,69 @@
 ---
 id: van-6-2-item-065
 title: Gặp gỡ tác giả
-nguon: gemini
-timanh: author writing books; meeting a writer
 images:
 videos:
+sources:
+  - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-6-tap-hai.4699846798
 ---
 ## Mục tiêu
-- Hiểu được tầm quan trọng của việc tìm hiểu về tác giả khi đọc và yêu mến một cuốn sách.
-- Biết cách liên hệ giữa cuộc đời, con người của nhà văn với những tác phẩm mà em đã đọc.
+
+- Phân biệt tác giả bài giới thiệu với nhà thơ được giới thiệu.
+- Dùng một chi tiết tiểu sử và một hình ảnh thơ để giải thích nhận xét về tác giả.
 
 ## Kiến thức cần nhớ
-Khi em đọc một cuốn sách hay, em có bao giờ tò mò muốn biết người viết ra câu chuyện đó là ai, sống như thế nào không.
 
-- Gặp gỡ tác giả là hoạt động giúp em tìm hiểu về cuộc đời, hoàn cảnh sáng tác và tình cảm của người viết gửi gắm trong tác phẩm.
-- Việc này giúp em hiểu sâu sắc hơn ý nghĩa của những trang sách và thêm yêu mến tác giả.
-- Em có thể tìm hiểu qua lời tựa, thông tin trên bìa sách hoặc các bài giới thiệu văn học.
-- Sự đồng điệu giữa người đọc và tác giả làm cho việc đọc sách trở nên thú vị và gần gũi hơn rất nhiều.
+Ta có thể gặp một nhà văn qua những trang viết về cuộc đời và sáng tác của họ. Trong bài giới thiệu của Minh Khoa, người mà độc giả gặp là Lò Ngân Sủn. Câu hỏi dẫn dắt bài viết là vì sao cảnh núi rừng lại hiện lên đậm nét trong thơ ông.
+
+Để trả lời, người viết trở về tuổi thơ của nhà thơ ở Bản Qua, Lào Cai. Từ nhỏ, ông đã quen với cây rừng, tiếng suối và những sườn núi. Những gì cậu bé từng nghe, từng thấy trở thành một phần kí ức đi theo ông khi lớn lên.
+
+Minh Khoa còn chọn những đoạn thơ có hình ảnh đỉnh núi, rừng cây, mây trời. Đây là bằng chứng từ chính sáng tác. Đặt bên cạnh thông tin về tuổi thơ, các hình ảnh ấy giúp người đọc hiểu vì sao núi rừng vừa là cảnh vật vừa gắn với tâm hồn nhà thơ.
 
 ## Ví dụ
-**Ví dụ 1.** Khi em đọc truyện ngắn Vợ nhặt của nhà văn Kim Lân, việc tìm hiểu về hoàn cảnh sống đói kém năm một chín bốn mươi lăm giúp em thấu hiểu vì sao nhân vật lại trân trọng bữa cơm ngày đói đến vậy.
-Bước 1. Xác định tên tác giả và tác phẩm cần tìm hiểu.
-Bước 2. Thu thập thông tin về cuộc đời và phong cách sáng tác của nhà văn đó.
-Bước 3. Liên hệ những thông tin vừa tìm được với nội dung cuốn sách em đang đọc.
+
+**Thử làm người phỏng vấn.** Em muốn hỏi nhà thơ cảnh nào ở quê hiện về đầu tiên khi ông đi xa. Trước khi đặt câu hỏi, hãy đọc *Chiều biên giới*, đánh dấu một hình ảnh khiến em tò mò. Như vậy câu hỏi sẽ xuất phát từ trải nghiệm đọc của chính em.
 
 ## Dễ nhầm
-- Chỉ nhớ cốt truyện mà quên mất vai trò của người đã sáng tạo ra tác phẩm đó.
-- Nhầm lẫn giữa hoàn cảnh ra đời của tác phẩm với cuộc sống hiện tại của người đọc.
+
+- Không gán lời nhận xét của Minh Khoa cho Lò Ngân Sủn.
+- Đừng tự đặt lời trả lời rồi coi đó là phát ngôn thật của nhà thơ.
 
 ## Tóm tắt
-- Tìm hiểu về tác giả giúp nâng cao vốn hiểu biết văn học.
-- Kết nối người đọc với người viết qua từng trang sách.
+
+- Xác định người viết và người được viết về.
+- Đối chiếu cuộc đời với sáng tác.
+- Đặt câu hỏi từ chi tiết đã đọc.
 
 ## Câu hỏi
-1. Hoạt động gặp gỡ tác giả trong phần đọc hiểu mang lại ý nghĩa gì cho người học?
-A. Giúp người đọc hiểu sâu hơn về nội dung và hoàn cảnh sáng tác của cuốn sách.
-B. Buộc học sinh phải nhớ chính xác năm sinh và năm mất của tất cả nhà văn.
-C. Cung cấp cho em các công thức toán học và khoa học tự nhiên phức tạp.
-D. Thay thế hoàn toàn việc đọc tác phẩm văn học gốc trong chương trình học.
+1. Ai viết bài giới thiệu?
+A. Lò Ngân Sủn
+B. Minh Khoa
+C. Hà My
+D. Thép Mới
+Đáp án: B
+Giải thích: Minh Khoa là người phân tích thơ và cuộc đời nhà thơ.
+
+2. Tuổi thơ nhà thơ gắn với nơi nào?
+A. Hồ Tây
+B. Cô Tô
+C. Bản Qua
+D. Khương Mỹ
+Đáp án: C
+Giải thích: Nhà thơ lớn lên ở Bản Qua, Lào Cai.
+
+3. Đâu là bằng chứng từ sáng tác?
+A. Hình ảnh mây núi trong thơ
+B. Nơi sinh
+C. Quê quán
+D. Thông tin gia đình
 Đáp án: A
-Giải thích: Gặp gỡ tác giả giúp em hiểu sâu hơn về hoàn cảnh ra đời và ý nghĩa của tác phẩm, từ đó cảm nhận cuốn sách tốt hơn.
+Giải thích: Hình ảnh này được tìm trong tác phẩm.
 
-2. Khi muốn tìm hiểu thông tin về tác giả của một cuốn sách yêu thích, em nên chú ý đến phần nào đầu tiên?
-A. Bảng mục lục ở cuối sách
-B. Phần giới thiệu tác giả trên bìa sách hoặc lời tựa
-C. Danh sách các bài tập thực hành
-D. Phần hướng dẫn giải bài kiểm tra
-Đáp án: B
-Giải thích: Bìa sách hoặc lời tựa thường chứa thông tin ngắn gọn, chính xác về tác giả để người đọc dễ dàng nắm bắt.
+4. Vì sao bài giới thiệu nhắc tuổi thơ?
+A. Để kể hết tiểu sử
+B. Để dạy địa lí
+C. Để tính tuổi
+D. Để giải thích sự gắn bó với núi rừng
+Đáp án: D
+Giải thích: Cảnh quen thuộc từ nhỏ trở thành chất liệu thơ.
 
-3. Việc liên hệ giữa cuộc đời nhà văn và tác phẩm văn học có tác dụng gì?
-A. Làm cho câu chuyện trở nên khó hiểu và xa lạ hơn với học sinh.
-B. Giúp em thấy được sự đồng cảm và tình cảm của tác giả gửi gắm qua trang viết.
-C. Chứng minh rằng mọi câu chuyện trong sách đều là sự thật ngoài đời thực.
-D. Bắt buộc người đọc phải viết lại toàn bộ nội dung theo ý thích cá nhân.
-Đáp án: C
-Giải thích: Tác phẩm văn học là sự sáng tạo nghệ thuật, việc tìm hiểu tác giả giúp ta hiểu dụng ý nghệ thuật chứ không phải mọi chi tiết đều là đời thực. (Sai, sửa lại đáp án đúng là B). 
-*Chỉnh lại câu 3:*
-3. Việc liên hệ giữa cuộc đời nhà văn và tác phẩm văn học có tác dụng gì?
-A. Làm cho câu chuyện trở nên khó hiểu và xa lạ hơn với học sinh.
-B. Giúp em thấy được sự đồng cảm và tình cảm của tác giả gửi gắm qua trang viết.
-C. Chứng minh rằng mọi câu chuyện trong sách đều là sự thật ngoài đời thực.
-D. Bắt buộc người đọc phải viết lại toàn bộ nội dung theo ý thích cá nhân.
-Đáp án: B
-Giải thích: Hiểu về cuộc đời tác giả giúp người đọc cảm nhận được tình cảm, thông điệp mà nhà văn muốn gửi gắm qua trang sách.
-
-4. Phát biểu nào sau đây là chưa chính xác khi nói về việc tìm hiểu tác giả sách?
-A. Giúp em thêm yêu quý và gắn bó hơn với những cuốn sách mình đã đọc.
-B. Mở rộng hiểu biết về cuộc sống và con người ở các vùng miền khác nhau.
-C. Chỉ cần học thuộc lòng thông tin mà không cần đọc kỹ nội dung tác phẩm.
-D. Hỗ trợ đắc lực cho quá trình phân tích và cảm nhận văn học của học sinh.
-Đáp án: C
-Giải thích: Việc tìm hiểu tác giả chỉ là bổ trợ, điều quan trọng nhất vẫn là đọc kỹ và cảm nhận trực tiếp nội dung tác phẩm văn học.

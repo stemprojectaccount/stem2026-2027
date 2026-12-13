@@ -1,63 +1,72 @@
 ---
 id: van-6-1-item-047
 title: Thực hành tiếng Việt
-nguon: gemini
-timanh: vietnamese countryside landscape; traditional poetry book
 images:
 videos:
+sources:
+  - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-6-tap-mot.4699839775
 ---
 ## Mục tiêu
-- Nhận biết và hiểu được tác dụng của biện pháp tu từ ẩn dụ trong văn bản thơ.
-- Biết cách sử dụng và phân tích hiệu quả của ẩn dụ trong viết và đọc hiểu.
+
+- Giải thích nghĩa của một từ khi đặt trong câu.
+- Phân biệt từ đồng âm và từ đa nghĩa dựa vào quan hệ giữa các nghĩa.
 
 ## Kiến thức cần nhớ
-Khi em đọc những câu thơ về quê hương, em thường bắt gặp cách gọi tên sự vật này bằng tên sự vật khác có nét tương đồng. Đó chính là biện pháp tu từ ẩn dụ. 
-- Ẩn dụ là gọi tên sự vật hiện tượng này bằng tên sự vật hiện tượng khác dựa trên nét tương đồng giữa chúng nhằm tăng sức gợi hình và gợi cảm cho sự diễn đạt.
-- Có bốn kiểu ẩn dụ thường gặp trong tiếng Việt gồm ẩn dụ hình thức, ẩn dụ cách thức, ẩn dụ chuyển đổi cảm giác và ẩn dụ phẩm chất.
-- Tác dụng của ẩn dụ là làm cho câu văn câu thơ thêm sinh động, biểu cảm và sâu sắc hơn trong cảm nhận của người đọc.
+
+Khi nghe một tiếng đứng riêng như “đường”, em có thể nghĩ đến lối đi hoặc một thứ gia vị. Đặt tiếng ấy bên cạnh “qua làng” hoặc “pha nước chanh”, em sẽ chọn được nghĩa phù hợp. Những từ ngữ xung quanh cung cấp manh mối để hiểu đúng lời nói.
+
+**Từ đồng âm** là những từ có âm đọc giống nhau nhưng nghĩa khác nhau, không có mối liên hệ về nghĩa. Con đường và đường dùng để pha nước là một cặp như vậy.
+
+**Từ đa nghĩa** là một từ có hai hay nhiều nghĩa liên quan với nhau. Từ một nghĩa ban đầu, người nói có thể phát triển nghĩa mới dựa trên nét giống nhau về hình dáng, vị trí hoặc chức năng.
+
+Muốn phân biệt, trước hết hãy diễn đạt lại từng nghĩa bằng lời của mình. Sau đó thử chỉ ra nét chung cụ thể giữa các nghĩa ấy.
 
 ## Ví dụ
-**Ví dụ 1.** Em hãy tìm và nêu tác dụng của ẩn dụ trong câu thơ Người cha mái tóc bạc đốt lửa cho anh nằm.
-Bước 1. Xác định từ ngữ dùng ẩn dụ là cụm từ Người cha để chỉ vị lãnh tụ kính yêu.
-Bước 2. Chỉ ra điểm tương đồng giữa người cha và vị lãnh tụ là sự quan tâm, chăm sóc và tình yêu thương bao la.
-Bước 3. Nêu tác dụng làm tăng tính biểu cảm, thể hiện sự kính trọng và gần gũi.
+
+**Xét “chân em bé” và “chân bàn”.** Chân em bé là bộ phận cơ thể giúp nâng đỡ cơ thể và đi lại. Chân bàn là bộ phận phía dưới đỡ mặt bàn. Hai nghĩa cùng gợi vị trí bên dưới và chức năng nâng đỡ. Đây là hai nghĩa của một từ.
+
+**Xét “con bò” và “em bé bò”.** Một từ gọi tên con vật, từ kia chỉ cách di chuyển. Chúng là hai từ đồng âm.
 
 ## Dễ nhầm
-- Nhầm lẫn giữa ẩn dụ và hoán dụ do cả hai đều gọi tên sự vật này bằng tên sự vật khác. Ẩn dụ dựa trên quan hệ tương đồng còn hoán dụ dựa trên quan hệ tương cận.
+
+- Đừng dựa riêng vào cách viết giống nhau để kết luận. Hãy kiểm tra quan hệ về nghĩa.
 
 ## Tóm tắt
-- Ẩn dụ là gọi tên sự vật hiện tượng này bằng tên sự vật hiện tượng khác có nét tương đồng.
-- Ẩn dụ giúp tăng sức gợi hình, gợi cảm và giá trị biểu đạt cho ngôn ngữ.
+
+- Đọc trọn câu.
+- Giải thích từng nghĩa.
+- Tìm mối liên hệ để phân loại.
 
 ## Câu hỏi
-1. Biện pháp ẩn dụ dựa trên cơ sở nào giữa các sự vật hiện tượng được so sánh ngầm với nhau?
-A. Sự tương cận gần gũi về không gian hoặc thời gian trong thực tế.
-B. Sự tương đồng về hình thức, cách thức hoặc phẩm chất bên trong.
-C. Mối quan hệ giữa bộ phận nhỏ với tổng thể toàn bộ sự vật.
-D. Mối quan hệ giữa vật chứa đựng với vật được chứa đựng bên trong.
-Đáp án: B
-Giải thích: Ẩn dụ dựa trên mối quan hệ tương đồng (giống nhau) giữa các sự vật hiện tượng để gọi tên thay thế.
-
-2. Trong câu thơ Thùng thòng trống ngũ liên châm, từ đốm lửa nào dưới đây là ẩn dụ chuyển đổi cảm giác?
-A. Tiếng trống vang lên dồn dập vào lúc nửa đêm khuya khoắt.
-B. Người chiến sĩ đang sưởi ấm bên ngọn lửa hồng rực rỡ.
-C. Ánh sáng của ngọn lửa soi sáng cả căn nhà nhỏ.
-D. Tiếng trống thùng thòng vang vọng trong không gian.
-Đáp án: A
-Giải thích: Câu hỏi minh họa cho việc nhận biết từ ngữ, đáp án B đúng về mặt lý thuyết nhận diện hình ảnh thơ ca trong chương trình. (Xin lỗi, câu hỏi này cần chuẩn hóa theo phương án đúng là A cho dạng bài tập nhận biết).
-
-3. Tác dụng chính của biện pháp tu từ ẩn dụ trong thơ ca là gì?
-A. Giúp người đọc dễ dàng tra cứu thông tin chính xác về sự vật hiện tượng.
-B. Làm cho câu thơ thêm sinh động, giàu hình ảnh và tăng sức gợi cảm.
-C. Trình bày các sự việc theo trình tự thời gian trước sau rõ ràng mạch lạc.
-D. Khắc họa chính xác các số liệu thống kê khoa học về đời sống xã hội.
+1. Cặp nào gồm hai từ đồng âm?
+A. Chân ghế và chân người
+B. Mũi thuyền và mũi người
+C. Đường đi và đường ăn
+D. Miệng túi và miệng người
 Đáp án: C
-Giải thích: Ẩn dụ làm tăng sức gợi hình, gợi cảm, giúp câu thơ thêm sinh động và giàu biểu cảm chứ không dùng để cung cấp số liệu hay tra cứu thông tin.
+Giải thích: Lối đi và chất tạo vị ngọt không có quan hệ về nghĩa.
 
-4. Trường hợp nào dưới đây sử dụng biện pháp ẩn dụ hình thức?
-A. Ngày ngày mặt trời đi qua trên lăng thấy một mặt trời trong lăng rất đỏ.
-B. Ăn quả nhớ kẻ trồng cây ơn người có công ơn lao động vất vả.
-C. Tay tôi nắm chặt tay anh trong buổi chia tay đầy lưu luyến.
-D. Ngôi nhà này đã che chở cho gia đình qua bao năm tháng.
+2. Trong “mẹ thêm đường vào chè”, đường là gì?
+A. Chất tạo vị ngọt
+B. Lối đi
+C. Nét vẽ
+D. Lộ trình
+Đáp án: A
+Giải thích: Thêm vào chè là dấu hiệu về nguyên liệu.
+
+3. Chân bàn và chân người giống nhau ở chức năng nào?
+A. Cầm nắm
+B. Nâng đỡ
+C. Nghe
+D. Nhìn
+Đáp án: B
+Giải thích: Cả hai đều đỡ phần phía trên.
+
+4. Dấu hiệu cần có của từ đa nghĩa là gì?
+A. Chỉ có một nghĩa
+B. Luôn chỉ vật
+C. Chỉ dùng trong thơ
+D. Các nghĩa có liên hệ
 Đáp án: D
-Giải thích: Từ mặt trời thứ hai trong câu thơ chỉ Bác Hồ, dựa trên nét tương đồng về hình thức tỏa sáng và đem lại sự sống, là ẩn dụ hình thức.
+Giải thích: Quan hệ giữa các nghĩa giúp phân biệt với đồng âm.
+

@@ -1,62 +1,70 @@
 ---
 id: van-6-2-item-036
 title: Bài tập làm văn (trích Nhóc Ni-cô-la: Những chuyện chưa kể, Rơ-nê Gô-xi-nhi và Giăng-giắc Xăng-pê)
-nguon: gemini
-timanh: school boy; writing notebook
 images:
 videos:
+sources:
+  - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-6-tap-hai.4699846798
 ---
 ## Mục tiêu
-- Hiểu nội dung và nghệ thuật kể chuyện hài hước của văn bản Bài tập làm văn trích Nhóc Ni-cô-la.
-- Rèn luyện kỹ năng đọc hiểu văn bản truyện và nhận biết đặc điểm nhân vật.
+
+- Kể lại tình huống gây cười trong câu chuyện của Ni-cô-la.
+- Phân biệt nhờ người khác góp ý với để người khác làm bài thay.
 
 ## Kiến thức cần nhớ
-Em từng gặp tình huống thầy cô giao bài viết về một chủ đề quen thuộc nhưng bản thân lại thấy khó hiểu chưa. Văn bản kể chuyện cậu bé Ni-cô-la nhận đề bài viết về lớn lên muốn làm nghề gì, từ đó tạo ra nhiều tình huống dở khóc dở cười.
-- Tác giả: Rơ-nê Gô-xi-nhi và Giăng-giắc Xăng-pê.
-- Thể loại: Truyện dài thiếu nhi.
-- Nội dung: Kể về buổi học làm văn của Ni-cô-la và các bạn cùng lớp, thể hiện góc nhìn ngây thơ, hài hước của trẻ thơ.
-- Nghệ thuật: Ngôi kể thứ nhất chân thực, ngôn ngữ sinh động, giọng điệu dí dỏm.
+
+Ni-cô-la cần viết về người bạn thân nhất của mình. Cậu tìm đến bố vì tin rằng bố có thể giúp mình làm văn. Bố hào hứng hỏi chuyện để tìm ý. Nhưng với một cậu bé có nhiều bạn, ngay việc chọn một người thân nhất cũng chẳng dễ dàng.
+
+Ông hàng xóm Blê-đúc ghé qua và cũng muốn góp ý. Thay vì lắng nghe cậu bé kể chuyện bạn bè, hai người lớn ngày càng bận tranh luận xem ai có khả năng giúp cậu hơn. Ni-cô-la thậm chí có lúc muốn trả lời mà không kịp nói.
+
+Cuối cùng cậu tự làm bài, viết về An-xe-xtơ và được cô giáo đánh giá cao. Trớ trêu thay, sau bài tập nói về tình bạn, bố và ông hàng xóm lại giận nhau.
+
+Ngôi kể thứ nhất đưa ta vào cách nhìn hồn nhiên của Ni-cô-la. Cậu kể lại những việc mình thấy, còn người đọc tự nhận ra sự vô lí trong cách ứng xử của người lớn.
 
 ## Ví dụ
-**Ví dụ 1.** Phân tích tình huống làm văn của nhân vật Ni-cô-la.
-Bước 1. Xác định yêu cầu đề bài làm văn của thầy giáo là viết về ước mơ tương lai.
-Bước 2. Nhận ra sự lúng túng của Ni-cô-la khi không biết chọn nghề nào cho ngầu.
+
+**Vì sao Ni-cô-la có thể tự viết tốt?** Chính cậu biết bạn mình thích gì và hai đứa thường làm gì cùng nhau. Khi chọn được người muốn kể, cậu có chất liệu của riêng mình. Người khác có thể gợi câu hỏi, nhưng kỉ niệm phải do cậu lựa chọn.
 
 ## Dễ nhầm
-- Nhầm lẫn giữa suy nghĩ ngây thơ của trẻ em với cách nhìn nhận vấn đề của người lớn.
+
+- Không kết luận rằng học sinh phải từ chối mọi lời góp ý. Điều cần giữ là suy nghĩ và lời văn của mình.
 
 ## Tóm tắt
-- Văn bản kể chuyện Ni-cô-la và các bạn lúng túng khi viết bài tập làm văn về nghề nghiệp tương lai, qua đó mang lại tiếng cười sảng khoái và bài học nhẹ nhàng về tuổi thơ.
+
+- Đề văn yêu cầu tả bạn.
+- Người lớn tranh cãi khi giúp bài.
+- Ni-cô-la tự viết và thành công.
 
 ## Câu hỏi
-1. Văn bản Bài tập làm văn trích từ tác phẩm nào?
-A. Những tấm lòng cao cả
-B. Nhóc Ni-cô-la những chuyện chưa kể
-C. Không gia đình
-D. Hoàng tử bé
-Đáp án: B
-Giải thích: Văn bản được trích từ tập truyện Nhóc Ni-cô-la: Những chuyện chưa kể của hai tác giả Rơ-nê Gô-xi-nhi và Giăng-giắc Xăng-pê.
-
-2. Nhân vật xưng tôi trong văn bản là ai?
-A. Thầy giáo
-B. Á-xít
-C. Ni-cô-la
-D. Clê-caire
-Đáp án: A
-Giải thích: Truyện được kể bằng ngôi thứ nhất qua lời kể của nhân vật chính là cậu bé Ni-cô-la.
-
-3. Đề bài tập làm văn mà thầy giáo giao cho cả lớp là gì?
-A. Viết về ước mơ lớn lên muốn làm nghề gì
-B. Kể về một chuyến đi chơi với gia đình
-C. Tả lại người bạn thân nhất trong lớp học
-D. Viết về một kỷ niệm đáng nhớ mùa hè
-Đáp án: C
-Giải thích: Thầy giáo yêu cầu học sinh viết bài văn về việc lớn lên các em muốn làm nghề gì.
-
-4. Chi tiết nào thể hiện sự hài hước trong buổi làm văn của lớp học?
-A. Cả lớp ngồi làm bài rất chăm chỉ và không ai nói chuyện
-B. Các bạn cãi nhau về việc chọn nghề nào cho oai và ngầu
-C. Thầy giáo bỏ ra ngoài để học sinh tự do làm bài kiểm tra
-D. Ai cũng viết một bài văn hoàn chỉnh mà không cần suy nghĩ
+1. Ai kể lại sự việc?
+A. Bố
+B. Ông hàng xóm
+C. Cô giáo
+D. Ni-cô-la
 Đáp án: D
-Giải thích: Sự hài hước nằm ở chỗ các bạn nhỏ tranh cãi, lúng túng và so bì xem ai chọn nghề oai hơn khiến lớp học trở nên lộn xộn.
+Giải thích: Cậu bé xưng tôi và thuật chuyện của mình.
+
+2. Đề văn yêu cầu tả ai?
+A. Bố
+B. Bạn thân nhất
+C. Hàng xóm
+D. Cô giáo
+Đáp án: B
+Giải thích: Tình bạn là chủ đề của bài tập.
+
+3. Kết thúc nào tạo nghịch lí?
+A. Hai người lớn giận nhau vì bài về tình bạn
+B. Cậu có bạn
+C. Bố ở nhà
+D. Cô giao bài
+Đáp án: A
+Giải thích: Cách hành xử của người lớn trái với chủ đề bài văn.
+
+4. Cách giúp nào phù hợp nhất?
+A. Viết hộ
+B. Chọn bạn thay cậu
+C. Gợi cậu nhớ một kỉ niệm
+D. Bắt chép bài mẫu
+Đáp án: C
+Giải thích: Câu hỏi gợi ý giúp cậu tự tìm chất liệu.
+

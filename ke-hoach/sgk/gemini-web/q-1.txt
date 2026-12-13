@@ -1,132 +1,330 @@
-### toan-8-2-lesson-31 (Toán 8: Cách tính xác suất của biến cố bằng tỉ số)
-1. Gieo ngẫu nhiên một con xúc xắc sáu mặt cân đối. Xác suất của biến cố số chấm xuất hiện là một số nguyên tố là bao nhiêu?
-A. $\frac{2}{3}$
-B. $\frac{1}{2}$
-C. $\frac{1}{3}$
-D. $\frac{5}{6}$
-2. Một hộp có $5$ thẻ cùng loại ghi số $1, 2, 3, 4, 5$. Rút ngẫu nhiên một thẻ. Xác suất để thẻ rút được ghi số chẵn là gì?
-A. $\frac{3}{5}$
-B. $\frac{1}{5}$
-C. $\frac{4}{5}$
-D. $\frac{2}{5}$
-3. Tung một đồng xu cân đối một lần. Xác suất để xuất hiện mặt sấp là bao nhiêu?
-A. $\frac{1}{2}$
-B. $1$
-C. $0$
-D. $\frac{1}{4}$
-4. Lớp học có $40$ học sinh gồm $24$ nam và $16$ nữ. Chọn ngẫu nhiên một học sinh lên bảng. Xác suất chọn được học sinh nữ là bao nhiêu?
-A. $\frac{3}{5}$
-B. $\frac{2}{5}$
-C. $\frac{1}{2}$
-D. $\frac{3}{8}$
+### van-6-1-item-063 (Ngữ văn 6: Hang Én (Hà My))
+1. Đoàn đi qua thung lũng nào?
+A. Mai Châu
+B. Mường Hoa
+C. Rào Thương
+D. Bắc Sơn
+2. Giác quan nào giúp nhận ra tiếng nước ban đêm?
+A. Thính giác
+B. Khứu giác
+C. Thị giác
+D. Vị giác
+3. Chi tiết nào thể hiện sự chăm chút đối với én?
+A. Lội suối
+B. Dựng lều
+C. Đo vách đá
+D. Cho én bị thương ăn
+4. Văn bản khép lại vào lúc nào?
+A. Giữa trưa
+B. Sáng hôm sau
+C. Chiều muộn
+D. Nửa đêm
 
-### toan-8-2-lesson-32 (Toán 8: Mối liên hệ giữa xác suất thực nghiệm với xác suất và ứng dụng)
-1. Khi tung một cái nắp chai nước ngọt $1000$ lần và thấy có $420$ lần ngửa, số nào biểu diễn xác suất thực nghiệm của biến cố ngửa?
-A. Tỉ số $\frac{420}{1000}$ sau khi rút gọn là $0,42$.
-B. Tổng số lần ngửa chia đôi là $500$.
-C. Thương của $1000$ chia cho $420$ là khoảng $2,38$.
-D. Hiệu giữa số lần ngửa và số lần úp là $160$.
-2. Trong một trò chơi, bạn An quay vòng quay cân đối $200$ lần và thấy kim chỉ vào ô màu đỏ $50$ lần. Xác suất thực nghiệm của biến cố kim chỉ vào ô màu đỏ là bao nhiêu?
-A. Số lần quay được ô đỏ cộng tổng số lần quay là $250$.
-B. Tỉ số giữa số lần quay ô đỏ và tổng số lần là $\frac{50}{200}$.
-C. Hiệu số giữa tổng số lần và số lần ô đỏ là $150$.
-D. Tích của số lần ô đỏ với tổng số lần là $10000$.
-3. Phát biểu nào sau đây là đúng khi nói về mối liên hệ giữa xác suất thực nghiệm và xác suất của biến cố?
-A. Số lần thực hiện phép thử càng nhỏ thì xác suất thực nghiệm càng chính xác.
-B. Xác suất thực nghiệm không bao giờ thay đổi dù số lần thử có tăng lên.
-C. Khi số lần thực hiện phép thử càng lớn thì xác suất thực nghiệm càng rất gần xác suất của biến cố.
-D. Xác suất thực nghiệm luôn luôn bằng đúng xác suất lý thuyết trong mọi trường hợp thử.
-4. Một cửa hàng kiểm tra ngẫu nhiên $500$ bóng đèn do nhà máy sản xuất và thấy có $5$ bóng bị hỏng. Ước lượng xác suất để một bóng đèn được chọn ngẫu nhiên từ nhà máy đó bị hỏng là bao nhiêu?
-A. Thương của $500$ chia cho $5$ là $100$.
-B. Tỉ số giữa số bóng hỏng và tổng số bóng kiểm tra là $\frac{5}{500}$.
-C. Tổng của số bóng hỏng và số bóng tốt là $505$.
-D. Hiệu giữa tổng số bóng và số bóng hỏng là $495$.
+### van-6-1-item-065 (Ngữ văn 6: Cửu Long Giang ta ơi (trích, Nguyên Hồng))
+1. Vật nào mở ra hành trình tưởng tượng?
+A. Chiếc thuyền
+B. Quyển nhật kí
+C. Bức ảnh
+D. Tấm bản đồ
+2. Ai góp công tạo nên ruộng lúa trù phú?
+A. Người nông dân
+B. Khách du lịch
+C. Người bán sách
+D. Học trò trong lớp
+3. Tiếng gọi trong nhan đề gợi sắc thái gì?
+A. Lạnh nhạt
+B. Trách móc
+C. Thân thiết
+D. Chế giễu
+4. Cuối đoạn trích, điều gì đã thay đổi?
+A. Sông biến mất
+B. Học trò trưởng thành
+C. Thầy mới đến lớp
+D. Cậu bé bắt đầu học
 
-### toan-8-2-lesson-33 (Toán 8: Hai tam giác đồng dạng)
-1. Nếu tam giác $DEF$ đồng dạng với tam giác $XYZ$ theo tỉ số $3$, phát biểu nào sau đây đúng?
-A. $\frac{DE}{XY} = \frac{EF}{YZ} = \frac{FD}{ZX} = \frac{1}{3}$
-B. $\frac{DE}{XY} = \frac{EF}{YZ} = \frac{FD}{ZX} = 3$
-C. $\frac{DE}{XY} = \frac{EF}{YZ} = \frac{FD}{ZX} = \frac{2}{3}$
-D. $\frac{DE}{XY} = \frac{EF}{YZ} = \frac{FD}{ZX} = 2$
-2. Cho $\Delta MNP \sim \Delta RST$, biết $\widehat{M} = 60^\circ$ và $\widehat{N} = 70^\circ$. Số đo của góc $S$ là bao nhiêu?
-A. $60^\circ$
-B. $70^\circ$
-C. $50^\circ$
-D. $80^\circ$
-3. Phát biểu nào sau đây là đúng nhất khi nói về hai tam giác đồng dạng?
-A. Chỉ cần ba cặp cạnh bằng nhau thì hai tam giác đồng dạng.
-B. Có ba cặp góc bằng nhau và các cặp cạnh tương ứng tỉ lệ.
-C. Chỉ cần ba cặp góc bằng nhau thì diện tích hai tam giác bằng nhau.
-D. Có ba cặp cạnh bằng nhau và ba cặp góc bù nhau.
-4. Cho $\Delta ABC \sim \Delta A'B'C'$ với tỉ số đồng dạng là $k = \frac{2}{5}$. Tỉ số chu vi của hai tam giác $\Delta A'B'C'$ và $\Delta ABC$ là bao nhiêu?
-A. $\frac{2}{5}$
-B. $\frac{4}{25}$
-C. $\frac{5}{2}$
-D. $\frac{25}{4}$
+### van-6-1-item-069 (Ngữ văn 6: Chia sẻ một trải nghiệm về nơi em sống hoặc từng đến)
+1. Nên ưu tiên đề tài nào?
+A. Một lần em chăm vườn cùng bà
+B. Danh sách tỉnh
+C. Lịch sử mọi khu chợ
+D. Một chuyến đi em bịa ra
+2. Chiếc túi nhỏ cho thấy điều gì?
+A. Bạn đã nhặt xong
+B. Bạn quên đường
+C. Bạn dự đoán có ít rác
+D. Bạn không tham gia
+3. Khi bạn đang kể, em nên làm gì?
+A. Chen ngang
+B. Ghi điều muốn hỏi
+C. Nói chuyện riêng
+D. Đọc bài khác
+4. Kết bài nên tập trung vào đâu?
+A. Số ảnh
+B. Tên mọi người
+C. Giá đồ dùng
+D. Điều đọng lại
 
-### toan-8-2-lesson-34 (Toán 8: Ba trường hợp đồng dạng của hai tam giác)
-1. Cho tam giác $ABC$ và tam giác $DEF$ có $\frac{AB}{DE} = \frac{BC}{EF} = \frac{AC}{DF}$. Hai tam giác này đồng dạng theo trường hợp nào?
-A. Cạnh - cạnh - cạnh.
-B. Cạnh - góc - cạnh.
-C. Góc - góc - cạnh.
-D. Góc - góc - góc.
-2. Cho tam giác $MNP$ và tam giác $IJK$ có $\widehat{M} = \widehat{I}$ và $\widehat{N} = \widehat{J}$. Phát biểu nào sau đây đúng?
-A. Tam giác $MNP$ đồng dạng tam giác $IKJ$.
-B. Tam giác $MNP$ đồng dạng tam giác $IJK$.
-C. Tam giác $MNP$ đồng dạng tam giác $JIK$.
-D. Tam giác $MNP$ đồng dạng tam giác $KJI$.
-3. Tam giác $ABC$ có $AB = 3$, $AC = 6$ và góc $A$ bằng $60^\circ$. Tam giác $DEF$ có $DE = 2$, $DF = 4$ và góc $D$ bằng $60^\circ$. Tỉ số đồng dạng của hai tam giác này bằng bao nhiêu?
-A. $\frac{2}{3}$.
-B. $2$.
-C. $\frac{3}{2}$.
-D. $3$.
-4. Hai tam giác nào dưới đây chắc chắn đồng dạng với nhau nếu chỉ biết các thông tin về góc?
-A. Hai tam giác nhọn bất kì.
-B. Hai tam giác cân bất kì.
-C. Hai tam giác vuông có một góc nhọn bằng nhau.
-D. Hai tam giác tù bất kì có một góc bằng nhau.
-
-### toan-8-2-lesson-35 (Toán 8: Định lí Pythagore và ứng dụng)
-1. Cho tam giác vuông có hai cạnh góc vuông lần lượt bằng $6$ cm và $8$ cm. Độ dài cạnh huyền của tam giác đó là bao nhiêu?
-A. $10$ cm
-B. $14$ cm
-C. $100$ cm
-D. $7$ cm
-2. Tam giác nào dưới đây là tam giác vuông nếu có độ dài ba cạnh lần lượt là?
-A. $3$ cm, $4$ cm, $6$ cm
-B. $5$ cm, $12$ cm, $13$ cm
-C. $2$ cm, $3$ cm, $4$ cm
-D. $1$ cm, $2$ cm, $3$ cm
-3. Một chiếc thang dài $5$ m đặt dựa vào tường, chân thang cách tường $3$ m. Chiều cao của bức thang đạt tới so với mặt đất là bao nhiêu?
-A. $8$ m
-B. $4$ m
-C. $\sqrt{34}$ m
-D. $2$ m
-4. Cho tam giác $MNP$ vuông tại $M$ có $MP = 9$ cm và $NP = 15$ cm. Độ dài cạnh góc vuông $MN$ bằng bao nhiêu?
-A. $12$ cm
-B. $24$ cm
-C. $\sqrt{108}$ cm
-D. $6$ cm
-
-### toan-8-2-lesson-36 (Toán 8: Các trường hợp đồng dạng của hai tam giác vuông)
-1. Cho tam giác $ABC$ vuông tại $A$ và tam giác $MNP$ vuông tại $M$ có $\angle B = \angle N$. Phát biểu nào sau đây đúng?
-A. Tam giác $ABC$ đồng dạng với tam giác $PMN$
-B. Tam giác $ABC$ đồng dạng với tam giác $NMP$
-C. Tam giác $ABC$ đồng dạng với tam giác $NPM$
-D. Tam giác $ABC$ đồng dạng với tam giác $MNP$
-2. Cho tam giác $XYZ$ vuông tại $Y$ có $XY = 6$, $YZ = 8$. Tam giác $STV$ vuông tại $T$ có $ST = 3$, $TV = 4$. Tỉ số đồng dạng của tam giác $XYZ$ và tam giác $STV$ là bao nhiêu?
+### van-6-1-item-072 (Ngữ văn 6: Nghìn năm tháp Khương Mỹ (Lam Linh))
+1. Khương Mỹ có mấy ngọn tháp trong cụm được tả?
 A. Hai
-B. Một nửa
-C. Bốn phần ba
-D. Ba phần tư
-3. Tam giác $EFG$ vuông tại $E$ có $EF = 9$, cạnh huyền $FG = 15$. Tam giác $HIJ$ vuông tại $H$ có $HI = 3$, cạnh huyền $HJ = 5$. Kết luận nào sau đây chính xác?
-A. Hai tam giác đồng dạng theo trường hợp cạnh huyền và cạnh góc vuông
-B. Hai tam giác đồng dạng theo trường hợp hai cạnh góc vuông
-C. Hai tam giác không đồng dạng vì thiếu số đo góc nhọn
-D. Hai tam giác không đồng dạng vì các tỉ số cạnh huyền không bằng nhau
-4. Cho tam giác $ABC$ có chiều cao $AH$. Khẳng định nào sau đây sai khi nói về các tam giác vuông trong hình vẽ?
-A. Tam giác $AHB$ đồng dạng với tam giác $CHA$
-B. Tam giác $AHB$ đồng dạng với tam giác $CAB$
-C. Tam giác $AHC$ đồng dạng với tam giác $BAC$
-D. Tam giác $AHB$ đồng dạng với tam giác $AHC$
+B. Bốn
+C. Ba
+D. Năm
+2. Cửa chính hướng nào?
+A. Tây
+B. Đông
+C. Nam
+D. Bắc
+3. Chi tiết nào thể hiện cảm nhận riêng?
+A. Vẻ trầm mặc trong mưa
+B. Số tháp
+C. Hướng cửa
+D. Trục bắc – nam
+4. Điều gì giúp thấy tài nghệ người thợ?
+A. Đường đến tháp
+B. Thời tiết
+C. Cây cỏ
+D. Hoa văn trên gạch
+
+### van-6-2-unit-8 (Ngữ văn 6: Khác biệt và gần gũi)
+1. Mục đích chính của nghị luận là gì?
+A. Kể một giấc mơ
+B. Liệt kê từ
+C. Thuyết phục người đọc
+D. Tả thời tiết
+2. Đề nghị trong ví dụ là gì?
+A. Chọn việc theo sở trường
+B. Bỏ làm nhóm
+C. Chỉ vẽ tranh
+D. Chỉ kể chuyện
+3. Câu hỏi nào giúp tìm lí lẽ?
+A. Ai in sách?
+B. Có mấy trang?
+C. Bìa màu gì?
+D. Vì sao nên làm vậy?
+4. Ứng xử nào tôn trọng khác biệt?
+A. Ép bạn nói giống mình
+B. Lắng nghe cách làm khác
+C. Cười giọng đọc của bạn
+D. Bỏ qua ý kiến thiểu số
+
+### van-6-2-item-036 (Ngữ văn 6: Bài tập làm văn (trích Nhóc Ni-cô-la: Những chuyện chưa kể, Rơ-nê Gô-xi-nhi và Giăng-giắc Xăng-pê))
+1. Ai kể lại sự việc?
+A. Bố
+B. Ông hàng xóm
+C. Cô giáo
+D. Ni-cô-la
+2. Đề văn yêu cầu tả ai?
+A. Bố
+B. Bạn thân nhất
+C. Hàng xóm
+D. Cô giáo
+3. Kết thúc nào tạo nghịch lí?
+A. Hai người lớn giận nhau vì bài về tình bạn
+B. Cậu có bạn
+C. Bố ở nhà
+D. Cô giao bài
+4. Cách giúp nào phù hợp nhất?
+A. Viết hộ
+B. Chọn bạn thay cậu
+C. Gợi cậu nhớ một kỉ niệm
+D. Bắt chép bài mẫu
+
+### van-6-2-item-046 (Ngữ văn 6: Trái Đất – cái nôi của sự sống (Hồ Thanh Trang))
+1. Văn bản thuộc loại nào?
+A. Thông tin
+B. Truyện cổ tích
+C. Kịch
+D. Truyền thuyết
+2. Hình ảnh chiếc nôi nhấn mạnh điều gì?
+A. Tuổi của đá
+B. Hình dạng quỹ đạo
+C. Khả năng nâng đỡ sự sống
+D. Kích thước Mặt Trời
+3. Muốn tìm nhanh phần viết về nước nên xem gì?
+A. Tên tác giả
+B. Đề mục
+C. Tên nhà in
+D. Số chữ
+4. Việc nào góp phần bảo vệ dòng suối?
+A. Đổ dầu xuống nước
+B. Vứt túi nhựa
+C. Xả nước bẩn
+D. Thu gom rác đúng nơi
+
+### van-6-2-item-049 (Ngữ văn 6: Thực hành tiếng Việt)
+1. Từ nào có nguồn gốc tiếng Pháp?
+A. Ăn
+B. Cà phê
+C. Ngủ
+D. Đi
+2. Nhóm nào gồm những từ Hán Việt?
+A. Ăn, ngủ
+B. Đi, đứng
+C. Mưa, nắng
+D. Thiên nhiên, môi trường
+3. Trong lời nhắn, từ nào thay được “feedback”?
+A. Góp ý
+B. Bản đồ
+C. Ngày mai
+D. Thời gian
+4. Khi không chắc nguồn gốc một từ, nên làm gì?
+A. Đếm âm tiết
+B. Đoán theo độ dài
+C. Tra từ điển có thông tin từ nguyên
+D. Xem chữ hoa
+
+### van-6-2-item-058 (Ngữ văn 6: Sinh vật trên Trái Đất được hình thành như thế nào? (Nguyễn Quang Riệu))
+1. Nhan đề có hình thức nào?
+A. Lời chào
+B. Câu kể
+C. Câu hỏi
+D. Mệnh lệnh
+2. Chú thích hỗ trợ người đọc việc gì?
+A. Hiểu thuật ngữ
+B. Đếm đoạn
+C. Tìm vần
+D. Xác định nhân vật chính
+3. Đâu là một quan sát được nêu trong bài?
+A. Mọi giả thuyết đều đúng
+B. Có sinh vật ở biển sâu
+C. Mọi loài đều cần nắng trực tiếp
+D. Biển sâu không có sự sống
+4. Cụm từ nào thể hiện sự dè dặt?
+A. Chắc chắn
+B. Nhất định
+C. Hoàn toàn đúng
+D. Có thể
+
+### van-6-2-item-065 (Ngữ văn 6: Gặp gỡ tác giả)
+1. Ai viết bài giới thiệu?
+A. Lò Ngân Sủn
+B. Minh Khoa
+C. Hà My
+D. Thép Mới
+2. Tuổi thơ nhà thơ gắn với nơi nào?
+A. Hồ Tây
+B. Cô Tô
+C. Bản Qua
+D. Khương Mỹ
+3. Đâu là bằng chứng từ sáng tác?
+A. Hình ảnh mây núi trong thơ
+B. Nơi sinh
+C. Quê quán
+D. Thông tin gia đình
+4. Vì sao bài giới thiệu nhắc tuổi thơ?
+A. Để kể hết tiểu sử
+B. Để dạy địa lí
+C. Để tính tuổi
+D. Để giải thích sự gắn bó với núi rừng
+
+### van-6-2-item-070 (Ngữ văn 6: Viết bài văn trình bày ý kiến về một hiện tượng đời sống được gợi ra từ cuốn sách đã đọc)
+1. Đề bài yêu cầu bàn về điều gì?
+A. Bìa sách
+B. Cách đóng sách
+C. Số trang
+D. Hiện tượng đời sống gợi từ sách
+2. Ai viết Dế Mèn phiêu lưu kí?
+A. Tô Hoài
+B. Nguyên Hồng
+C. Thạch Lam
+D. Tạ Duy Anh
+3. Chi tiết trêu chị Cốc gợi vấn đề nào?
+A. Cách vẽ tranh
+B. Đùa nghịch thiếu trách nhiệm
+C. Thời tiết
+D. Thói quen đọc
+4. Sau khi nêu bằng chứng nên làm gì?
+A. Đổi đề tài
+B. Chép thêm truyện
+C. Giải thích liên hệ với ý kiến
+D. Bỏ lí lẽ
+
+### khtn-8-1-lesson-6 (Khoa học tự nhiên 8: Tính theo phương trình hoá học)
+1. Theo phương trình $2H_2+O_2\rightarrow2H_2O$, 3 mol O2 phản ứng hết với đủ H2 tạo bao nhiêu mol nước?
+A. 1,5
+B. 3
+C. 6
+D. 2
+2. Có 0,5 mol CaCO3, lấy M bằng 100 g/mol. Khối lượng là bao nhiêu?
+A. 50 g
+B. 200 g
+C. 100 g
+D. 0,5 g
+3. Lí thuyết thu 20 g, thực tế thu 15 g sản phẩm tinh khiết. Hiệu suất bằng bao nhiêu?
+A. 25%
+B. 133%
+C. 50%
+D. 75%
+4. Ở 25 độ C, 1 bar, 2 mol khí chiếm bao nhiêu lít?
+A. 24,79
+B. 49,58
+C. 44,8
+D. 12,395
+
+### khtn-9-2-lesson-32 (Khoa học tự nhiên 9: Polymer)
+1. Chất nào là polymer tự nhiên?
+A. NaCl
+B. Cellulose
+C. O2
+D. CO2
+2. Monomer tạo PE là gì?
+A. Methane
+B. Acetic acid
+C. Ethylene
+D. Nước
+3. Tính chất nổi bật của cao su là gì?
+A. Đàn hồi
+B. Dẫn điện tốt như đồng
+C. Tan trong nước
+D. Luôn giòn
+4. Cách nào giúp giảm rác nhựa?
+A. Đốt ngoài trời
+B. Vứt xuống sông
+C. Dùng một lần nhiều hơn
+D. Phân loại, giảm đồ dùng một lần
+
+### khtn-9-2-lesson-33 (Khoa học tự nhiên 9: Sơ lược về hoá học vỏ Trái Đất và khai thác tài nguyên từ vỏ Trái Đất)
+1. Hai nguyên tố phổ biến nhất trong vỏ xét theo khối lượng là gì?
+A. O và Si
+B. H và He
+C. Au và Ag
+D. N và H
+2. Đá vôi chủ yếu chứa chất nào?
+A. NaCl
+B. CaCO3
+C. CH4
+D. H2O
+3. Cách nào giảm khai thác quặng mới?
+A. Bỏ kim loại dùng được
+B. Tăng lãng phí
+C. Tái chế kim loại
+D. Đổ chất thải mỏ
+4. Sau khai thác nên làm gì?
+A. Bỏ hố mỏ không quản lí
+B. Đổ rác xuống suối
+C. Phá thêm rừng
+D. Phục hồi môi trường phù hợp
+
+### khtn-9-2-lesson-34 (Khoa học tự nhiên 9: Khai thác đá vôi. Công nghiệp silicate)
+1. Thành phần chính của đá vôi là gì?
+A. CaO
+B. CaCO3
+C. NaCl
+D. Si nguyên chất
+2. Khi nung CaCO3, khí nào thoát ra?
+A. O2
+B. H2
+C. CO2
+D. N2
+3. Nguyên liệu chứa silica thường dùng sản xuất gì?
+A. Thủy tinh
+B. Vải bông
+C. Protein
+D. Dầu ăn
+4. Vôi sống có công thức nào?
+A. CaCO3
+B. CaCl2
+C. Ca(OH)2
+D. CaO
 

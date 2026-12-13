@@ -1,64 +1,70 @@
 ---
 id: van-6-1-item-062
 title: Thực hành tiếng Việt
-nguon: gemini
-timanh: Vietnamese countryside river; geography lesson student
 images:
 videos:
+sources:
+  - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-6-tap-mot.4699839775
 ---
 ## Mục tiêu
-- Nhận biết và hiểu cách dùng từ ngữ địa phương trong văn bản.
-- Biết cách sử dụng đúng từ ngữ địa phương phù hợp với hoàn cảnh giao tiếp.
+
+- Phân biệt so sánh với ẩn dụ trong câu miêu tả.
+- Giải thích tác dụng của hình ảnh tu từ bằng một nét giống nhau cụ thể.
 
 ## Kiến thức cần nhớ
-Hôm nay em sẽ cùng tìm hiểu về từ ngữ địa phương, những từ chỉ được dùng ở một hoặc một số vùng miền nhất định trên đất nước ta. 
 
-- Khái niệm: Từ ngữ địa phương là những từ ngữ chỉ xuất hiện và được sử dụng quen thuộc bởi người dân ở một địa phương nào đó, khác với từ ngữ toàn dân.
-- Tác dụng: Sử dụng từ ngữ địa phương giúp cho văn bản miêu tả thêm sinh động, đậm đà bản sắc vùng miền và thể hiện chân thực đời sống nhân vật.
-- Lưu ý khi dùng: Cần chú ý hoàn cảnh giao tiếp để tránh làm người nghe ở vùng miền khác không hiểu, đôi khi cần kết hợp chú thích hoặc giải nghĩa.
+Hãy hình dung mặt trời vừa nhô lên khỏi mặt biển. Em có thể kể màu sắc và hình dáng của nó. Em cũng có thể mượn hình ảnh một vật quen thuộc để người chưa từng ngắm bình minh trên biển vẫn tưởng tượng được cảnh ấy.
+
+**So sánh** đặt hai đối tượng có nét tương đồng bên cạnh nhau để làm nổi bật một đặc điểm. Trong câu “Mặt trời như chiếc đĩa đồng mới đánh bóng”, cả mặt trời lẫn chiếc đĩa đều được gọi tên. Từ “như” nối hai hình ảnh.
+
+**Ẩn dụ** gọi sự vật này bằng tên sự vật khác dựa trên nét tương đồng. Khi đã xác định cảnh bình minh, người viết có thể gọi mặt trời là chiếc đĩa đồng. Người đọc dựa vào ngữ cảnh để nhận ra vật được nói tới.
+
+Muốn phân tích tác dụng, hãy chỉ rõ điều gì trở nên dễ hình dung hơn. Đó có thể là màu sắc, hình khối, âm thanh hoặc cảm giác về chuyển động.
 
 ## Ví dụ
-**Ví dụ 1.** Trong bài Cô Tô, nhà văn Nguyễn Tuân dùng từ rhe để chỉ ghe hay thuyền nhỏ.
-Bước 1. Xác định từ địa phương trong câu văn miêu tả cảnh biển đảo.
-Bước 2. Hiểu nghĩa của từ đó dựa vào ngữ cảnh xung quanh hoặc từ điển tiếng Việt.
-Bước 3. Thay thế bằng từ toàn dân tương ứng nếu cần thiết cho người đọc dễ hiểu.
+
+**Đọc câu “Trên nền trời đêm, những hạt bạc lấp lánh quanh vầng trăng”.** Trước hết, tìm sự vật có thể tỏa sáng trên trời đêm. Đó là những ngôi sao. Sao và hạt bạc đều nhỏ, sáng, nổi bật trên nền tối. Cách gọi ẩn dụ khiến cả bầu trời giống một tấm vải được đính hạt.
 
 ## Dễ nhầm
-- Nhầm lẫn từ địa phương với từ mượn nước ngoài hoặc từ lóng mới xuất hiện trong giới trẻ.
+
+- Không phải câu nào thiếu từ “như” cũng có ẩn dụ. Cần tìm được sự chuyển tên gọi.
 
 ## Tóm tắt
-- Từ địa phương là từ chỉ dùng ở một vùng miền nhất định.
-- Cần hiểu đúng nghĩa để cảm nhận trọn vẹn vẻ đẹp của văn bản nghệ thuật.
+
+- So sánh đối chiếu hai đối tượng.
+- Ẩn dụ dùng tên gọi thay thế.
+- Nêu nét giống nhau và hiệu quả gợi hình.
 
 ## Câu hỏi
-1. Từ ngữ địa phương là gì?
-A. Những từ ngữ chỉ dùng ở một hoặc một số vùng miền nhất định trên đất nước.
-B. Những từ ngữ được toàn thể nhân dân Việt Nam sử dụng trong mọi hoàn cảnh.
-C. Những từ ngữ chỉ xuất hiện trong các văn bản khoa học và văn bản hành chính.
-D. Những từ ngữ nước ngoài được du nhập và sử dụng phổ biến ở nước ta hiện nay.
-Đáp án: A
-Giải thích: Khái niệm chuẩn xác của từ ngữ địa phương là từ chỉ dùng ở một hoặc một số vùng miền nhất định.
-
-2. Tác dụng chính của việc sử dụng từ ngữ địa phương trong tác phẩm văn học là gì?
-A. Giúp người đọc dễ dàng tiếp thu kiến thức khoa học và công nghệ mới.
-B. Làm cho câu văn thêm sinh động, đậm đà bản sắc và gần gũi với đời sống.
-C. Giúp văn bản trở nên trang trọng và phù hợp với các quy tắc hành chính.
-D. Giúp rút ngắn độ dài của đoạn văn mà vẫn đảm bảo đầy đủ ý nghĩa.
+1. Trong ví dụ đêm trăng, hạt bạc chỉ gì?
+A. Hạt mưa
+B. Ngôi sao
+C. Đám mây
+D. Mặt trăng
 Đáp án: B
-Giải thích: Từ ngữ địa phương giúp tăng giá trị biểu cảm, làm nổi bật màu sắc vùng miền.
+Giải thích: Những chấm sáng nhỏ quanh trăng là sao.
 
-3. Khi giao tiếp với những người ở vùng miền khác, em nên làm gì với từ ngữ địa phương?
-A. Dùng thật nhiều từ địa phương khó hiểu để thể hiện sự độc đáo của bản thân.
-B. Hạn chế sử dụng hoặc giải thích rõ ràng để người nghe dễ dàng tiếp thu.
-C. Bắt buộc người nghe phải tra từ điển trước khi bắt đầu cuộc trò chuyện.
-D. Chỉ sử dụng từ toàn dân và tuyệt đối không bao giờ dùng từ địa phương.
-Đáp án: B
-Giải thích: Để tránh hiểu lầm trong giao tiếp rộng, ta nên hạn chế hoặc giải thích rõ từ địa phương.
-
-4. Trường hợp nào dưới đây sử dụng từ ngữ địa phương của vùng miền Trung nước ta?
-A. Hôm nay trời mưa to quá nên em đi học bằng xe buýt thay vì đi bộ.
-B. Chiều nay mấy đứa nhỏ rủ nhau ra đồng thả diều và bắt cào cào.
-C. Bậu đi đâu mà để tui ngóng chờ từ sáng sớm đến tận bây giờ thế này.
-D. Mẹ mua cho em một chiếc cặp sách mới để chuẩn bị vào năm học.
+2. Câu nào dùng so sánh?
+A. Biển xanh.
+B. Gió thổi.
+C. Mây trắng như bông.
+D. Trời sáng.
 Đáp án: C
-Giải thích: Các từ bậu và tui là từ ngữ địa phương thường dùng ở miền Nam và miền Trung để xưng hô.
+Giải thích: Mây được đối chiếu với bông qua màu trắng.
+
+3. Nét chung của đĩa đồng và mặt trời trong bài là gì?
+A. Tròn và sáng
+B. Làm bằng kim loại
+C. Dùng đựng thức ăn
+D. Có tay cầm
+Đáp án: A
+Giải thích: Phép so sánh dựa vào hình dáng và ánh sáng.
+
+4. Để hiểu một ẩn dụ cần dựa vào đâu?
+A. Số từ
+B. Kiểu chữ
+C. Dấu chấm
+D. Ngữ cảnh và nét tương đồng
+Đáp án: D
+Giải thích: Hai căn cứ này giúp tìm ra sự vật được gọi gián tiếp.
+

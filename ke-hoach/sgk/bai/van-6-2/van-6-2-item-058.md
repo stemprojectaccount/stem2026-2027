@@ -1,62 +1,70 @@
 ---
 id: van-6-2-item-058
 title: Sinh vật trên Trái Đất được hình thành như thế nào? (Nguyễn Quang Riệu)
-nguon: gemini
-timanh: earth formation science; ancient earth evolution
 images:
 videos:
+sources:
+  - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-6-tap-hai.4699846798
 ---
 ## Mục tiêu
-- Hiểu được nội dung văn bản Sinh vật trên Trái Đất được hình thành như thế nào của tác giả Nguyễn Quang Riệu.
-- Nắm vững cách đọc hiểu văn bản thông tin qua số liệu và sự kiện lịch sử tự nhiên.
+
+- Xác định câu hỏi chính và cách tác giả lựa chọn thông tin để trả lời.
+- Phân biệt điều đã quan sát được với giả thuyết khoa học.
 
 ## Kiến thức cần nhớ
-Em từng tự hỏi những sinh vật đầu tiên trên hành tinh chúng ta xuất hiện từ bao giờ và bằng cách nào chưa. Văn bản Sinh vật trên Trái Đất được hình thành như thế nào giúp em giải đáp thắc mắc ấy qua các ý chính sau.
-- Tác giả Nguyễn Quang Riệu trình bày quá trình tiến hóa từ những dạng sống đơn giản nhất trong đại dương đến các loài động thực vật phong phú trên cạn.
-- Văn bản sử dụng nhiều số liệu khoa học chính xác và lập luận logic để chứng minh sự sống phát triển phù hợp với điều kiện thay đổi của môi trường tự nhiên.
-- Người đọc nhận thức rõ vai trò quan trọng của việc bảo vệ môi trường sống để gìn giữ sự đa dạng sinh học của Trái Đất.
+
+Nguyễn Quang Riệu đặt một câu hỏi lớn ngay ở nhan đề. Để theo dõi lời giải thích, hãy chia trang đọc thành những cụm ý nhỏ. Mỗi cụm làm rõ một khía cạnh của sự sống trên hành tinh chúng ta.
+
+Phần đầu đưa người đọc trở về thời kì Trái Đất mới hình thành. Tác giả giới thiệu một số cách giải thích về nguồn gốc sự sống và cho biết vấn đề này vẫn được nghiên cứu. Khi đọc, cần chú ý những cách nói thể hiện mức độ chắc chắn của thông tin.
+
+Tiếp đó, văn bản giúp người đọc hiểu vì sao nước và ánh sáng có vai trò quan trọng với nhiều sinh vật. Phần cuối lại nhắc đến những sinh vật sống ở vùng biển sâu có điều kiện rất khác môi trường quen thuộc trên mặt đất. Phát hiện ấy mở thêm hướng suy nghĩ về nơi sự sống có thể bắt đầu.
+
+Các chú thích giúp giải nghĩa thuật ngữ. Em có thể đọc lại cả câu sau khi xem chú thích để hiểu thuật ngữ ấy đóng vai trò gì trong lời giải thích.
 
 ## Ví dụ
-**Ví dụ 1.** Xác định cách triển khai thông tin trong văn bản thông tin.
-Bước 1. Đọc kỹ văn bản để tìm mốc thời gian và sự kiện chính.
-Bước 2. Nhận ra tác giả sắp xếp các sự kiện theo trình tự thời gian từ quá khứ đến hiện tại.
+
+**Hai nhận định có chắc chắn như nhau không?** Việc tìm thấy sinh vật ở biển sâu là một kết quả quan sát. Từ đó, một số nhà khoa học đặt giả thuyết về nơi xuất hiện sự sống đầu tiên. Kết quả quan sát gợi ra câu hỏi mới nhưng chưa tự nó chứng minh giả thuyết.
 
 ## Dễ nhầm
-- Nhầm lẫn giữa văn bản thông tin khoa học với văn bản truyện kể khi tìm hiểu về nguồn gốc sự sống.
+
+- Tránh đổi cách nói “có thể” thành “chắc chắn” khi tóm tắt thông tin khoa học.
 
 ## Tóm tắt
-- Văn bản của Nguyễn Quang Riệu giải thích sự hình thành sinh vật trên Trái Đất.
-- Bài học nhấn mạnh tầm quan trọng của thiên nhiên và ý thức bảo vệ môi trường.
+
+- Nhan đề nêu câu hỏi.
+- Dẫn chứng hỗ trợ giải thích.
+- Giả thuyết cần được kiểm chứng.
 
 ## Câu hỏi
-1. Văn bản Sinh vật trên Trái Đất được hình thành như thế nào thuộc thể loại nào?
-A. Truyện ngắn khoa học viễn tưởng
-B. Văn bản thông tin khoa học
-C. Thơ ca trữ tình lãng mạn
-D. Kịch bản sân khấu lịch sử
-Đáp án: B
-Giải thích: Văn bản cung cấp kiến thức khoa học về sự sống nên thuộc thể loại văn bản thông tin.
-
-2. Tác giả Nguyễn Quang Riệu đã trình bày quá trình phát triển sự sống dựa vào yếu tố nào?
-A. Trí tưởng tượng phong phú của người viết
-B. Các câu chuyện truyền thuyết dân gian
-C. Số liệu và bằng chứng khoa học khách quan
-D. Cảm xúc cá nhân về thiên nhiên tươi đẹp
+1. Nhan đề có hình thức nào?
+A. Lời chào
+B. Câu kể
+C. Câu hỏi
+D. Mệnh lệnh
 Đáp án: C
-Giải thích: Văn bản thông tin khoa học luôn dựa trên số liệu và bằng chứng thực tế.
+Giải thích: Nhan đề hỏi về quá trình hình thành sinh vật.
 
-3. Những sinh vật đầu tiên trên Trái Đất xuất hiện ở đâu theo nội dung văn bản?
-A. Trong lòng các lục địa lớn
-B. Trên các đỉnh núi cao
-C. Ở môi trường nước đại dương
-D. Không gian vũ trụ bao la
+2. Chú thích hỗ trợ người đọc việc gì?
+A. Hiểu thuật ngữ
+B. Đếm đoạn
+C. Tìm vần
+D. Xác định nhân vật chính
 Đáp án: A
-Giải thích: Theo tiến hóa sinh học, sự sống khởi nguồn từ môi trường nước dưới đại dương sâu thẳm.
+Giải thích: Các từ chuyên môn được giải nghĩa ở cuối trang.
 
-4. Ý nghĩa chính của việc học văn bản này là gì?
-A. Giúp em biết cách chế tạo ra các loại máy móc hiện đại
-B. Nâng cao ý thức bảo vệ môi trường sống và sinh vật
-C. Rèn luyện kỹ năng làm thơ ca ngợi vẻ đẹp thiên nhiên
-D. Cung cấp bí quyết để du hành vào không gian vũ trụ
+3. Đâu là một quan sát được nêu trong bài?
+A. Mọi giả thuyết đều đúng
+B. Có sinh vật ở biển sâu
+C. Mọi loài đều cần nắng trực tiếp
+D. Biển sâu không có sự sống
+Đáp án: B
+Giải thích: Tác giả nêu việc phát hiện sinh vật ở môi trường này.
+
+4. Cụm từ nào thể hiện sự dè dặt?
+A. Chắc chắn
+B. Nhất định
+C. Hoàn toàn đúng
+D. Có thể
 Đáp án: D
-Giải thích: Bài học giúp học sinh hiểu về nguồn gốc sự sống để thêm yêu quý và bảo vệ môi trường.
+Giải thích: Cụm từ này để ngỏ khả năng khác.
+

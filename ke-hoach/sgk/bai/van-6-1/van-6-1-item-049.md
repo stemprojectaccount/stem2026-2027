@@ -1,62 +1,70 @@
 ---
 id: van-6-1-item-049
 title: Cây tre Việt Nam (Thép Mới)
-nguon: gemini
-timanh: Vietnamese bamboo tree; green bamboo forest
 images:
 videos:
-  - I9pyCDz2lpo | Bài giảng cùng bài trên YouTube.
+sources:
+  - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-6-tap-mot.4699839775
 ---
 ## Mục tiêu
-- Hiểu được vẻ đẹp và ý nghĩa biểu tượng của cây tre đối với con người Việt Nam.
-- Nắm vững nghệ thuật biểu cảm kết hợp miêu tả trong tùy bút.
+
+- Theo dõi những hoàn cảnh cây tre xuất hiện trong đời sống.
+- Phân tích một chi tiết nhân hóa để hiểu tình cảm của Thép Mới.
 
 ## Kiến thức cần nhớ
-Em có thấy cây tre quen thuộc xuất hiện ở mọi làng quê Việt Nam không. Bài tùy bút Cây tre Việt Nam của Thép Mới ca ngợi vẻ đẹp bền bỉ và sức sống mãnh liệt của loài cây này, đồng thời gắn liền tre với phẩm chất cao quý của con người Việt Nam.
-- Cây tre gần gũi với đời sống, đồng hành cùng người nông dân trong lao động và chiến đấu.
-- Tre mang nhiều phẩm chất tốt đẹp như cần cù, đoàn kết, ngay thẳng và thủy chung.
-- Nghệ thuật viết tùy bút đặc sắc với nhiều hình ảnh giàu cảm xúc, từ ngữ chọn lọc và giọng văn nhịp nhàng.
+
+Hãy thử nhìn quanh một căn nhà ở làng quê xưa. Từ chiếc nôi của em bé đến vật dụng của người già, tre có mặt trong nhiều chặng đời. Thép Mới chọn những hình ảnh gần gũi ấy để giải thích vì sao người Việt coi tre như bạn.
+
+Bài viết vốn là lời bình cho một bộ phim tài liệu. Qua giọng kể của tác giả, người đọc như thấy cảnh này chuyển sang cảnh khác. Từ những lũy tre bao quanh làng, ta đến gần người nông dân đang làm việc rồi gặp tre trong những năm tháng cả làng cùng bảo vệ quê hương.
+
+Tác giả nhiều lần đặt tre vào vai người cùng chia sẻ khó nhọc với con người. Phép nhân hóa gợi dáng vẻ cần cù, bền bỉ và đoàn kết của người Việt. Nhịp câu lúc khoan thai, lúc dồn dập theo những việc tre tham gia.
+
+Khi nghĩ tới tương lai có nhiều máy móc, tác giả vẫn dành chỗ cho tre trong đời sống tinh thần. Tiếng sáo diều gợi những buổi chiều tự do dưới bầu trời làng.
 
 ## Ví dụ
-**Ví dụ 1.** Phân tích hình ảnh cây tre trong lao động sản xuất.
-Bước 1. Xác định vị trí của tre từ ngàn đời nay gắn bó cùng con người làm ăn sinh sống.
-Bước 2. Chỉ ra các chi tiết tre là người bạn thân của nông dân, giúp việc nhà việc đồng.
+
+**Nếu chỉ viết tre là vật liệu làm nông cụ, ý nghĩa thay đổi thế nào?** Ta vẫn biết công dụng của tre nhưng khó cảm nhận sự gắn bó. Hình dung tre cùng người nông dân làm lụng giúp ta hiểu tình bạn qua những công việc hằng ngày.
 
 ## Dễ nhầm
-- Nhầm lẫn thể loại tùy bút với văn bản thuyết minh thông thường.
+
+- Phân biệt đặc điểm thật của cây với phẩm chất con người mà tác giả gửi gắm qua cây.
 
 ## Tóm tắt
-- Cây tre là biểu tượng cho sức sống và tâm hồn của dân tộc Việt Nam qua nhiều thế hệ.
+
+- Tre theo người Việt suốt đời.
+- Nhân hóa khiến tre thành người bạn.
+- Tre gợi phẩm chất và kí ức quê hương.
 
 ## Câu hỏi
-1. Bài tùy bút Cây tre Việt Nam do ai sáng tác?
-A. Thép Mới.
-B. Nguyễn Đức Mậu.
-C. Lâm Thị Mỹ Dạ.
-D. Phạm Hổ.
+1. Văn bản ban đầu được viết làm gì?
+A. Lời bình phim
+B. Bản tin
+C. Đơn đề nghị
+D. Biên bản
 Đáp án: A
-Giải thích: Bài tùy bút Cây tre Việt Nam là tác phẩm nổi tiếng của nhà văn Thép Mới.
+Giải thích: Bài viết gắn với một bộ phim tài liệu.
 
-2. Cây tre gắn bó với người dân Việt Nam trong lĩnh vực nào?
-A. Chỉ trong các dịp lễ hội truyền thống.
-B. Trong lao động sản xuất và chiến đấu.
-C. Chỉ khi làm nhà cửa ở vùng cao.
-D. Trong việc nghiên cứu khoa học.
+2. Xem tre như người bạn là cách dùng gì?
+A. Nói giảm
+B. Nhân hóa
+C. Chơi chữ
+D. Đảo ngữ
 Đáp án: B
-Giải thích: Tre gắn bó mật thiết với người Việt trong cả lao động sản xuất hằng ngày và trong công cuộc bảo vệ đất nước.
+Giải thích: Tre được đặt vào quan hệ bạn bè của con người.
 
-3. Phẩm chất nào của con người Việt Nam được gửi gắm qua hình ảnh cây tre?
-A. Sự ích kỷ và thực dụng.
-B. Tính tự cao và xa cách.
-C. Sự ngay thẳng và thủy chung.
-D. Tính cả thèm chóng chán.
+3. Chi tiết nào gợi đời sống tinh thần?
+A. Đo chiều cao cây
+B. Tính tuổi cây
+C. Tiếng sáo diều
+D. Đếm đốt tre
 Đáp án: C
-Giải thích: Tre tượng trưng cho sự ngay thẳng, thủy chung, đoàn kết và lòng kiên cường của con người Việt Nam.
+Giải thích: Tiếng sáo gợi niềm vui và kí ức.
 
-4. Biện pháp nghệ thuật nào nổi bật nhất trong văn bản Cây tre Việt Nam?
-A. Nhân hóa và so sánh giàu cảm xúc.
-B. Phóng đại sự vật quá mức.
-C. Liệt kê các số liệu khoa học khô khan.
-D. Lập luận logic theo hình thức toán học.
+4. Theo tác giả, khi máy móc phổ biến, tre sẽ ra sao?
+A. Mất hết ý nghĩa
+B. Chỉ còn trong sách
+C. Biến khỏi làng
+D. Vẫn gắn với con người
 Đáp án: D
-Giải thích: Tác giả sử dụng nhiều biện pháp nghệ thuật như nhân hóa, so sánh cùng từ ngữ giàu hình ảnh để biểu cảm.
+Giải thích: Kỉ niệm và giá trị văn hóa vẫn còn.
+

@@ -1,59 +1,71 @@
 ---
 id: van-6-1-item-069
 title: Chia sẻ một trải nghiệm về nơi em sống hoặc từng đến
-nguon: gemini
-timanh: student writing journal; teenagers writing stories
 images:
 videos:
+sources:
+  - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-6-tap-mot.4699839775
 ---
 ## Mục tiêu
-- Biết cách chia sẻ một trải nghiệm đáng nhớ về nơi em sống hoặc từng đến.
-- Rèn luyện kỹ năng viết bài văn biểu cảm kết hợp miêu tả chân thực, sinh động.
+
+- Lập dàn ý cho bài nói về một trải nghiệm có thật ở nơi em sống hoặc từng đến.
+- Lắng nghe và đặt câu hỏi để hiểu thêm trải nghiệm của bạn.
 
 ## Kiến thức cần nhớ
-Hôm nay em sẽ học cách viết bài chia sẻ về một trải nghiệm đáng nhớ của bản thân tại một vùng đất quen thuộc hoặc mới mẻ. Trải nghiệm đó có thể là một chuyến đi chơi, một buổi lao động hay khoảnh khắc gắn bó sâu sắc với quê hương. Em cần chọn lọc sự việc tiêu biểu, kết hợp giữa việc kể lại câu chuyện và miêu tả cảnh vật, con người. Bài viết cần có bố cục ba phần rõ ràng gồm mở bài, thân bài và kết bài. Mở bài giới thiệu địa điểm và thời điểm diễn ra trải nghiệm. Thân bài kể lại diễn biến sự việc theo trình tự hợp lý, làm nổi bật cảm xúc của người viết. Kết bài khẳng định ý nghĩa của trải nghiệm đối với bản thân. Em hãy dùng ngôi kể thứ nhất để bài viết chân thực và giàu cảm xúc hơn.
+
+Một địa điểm quen thuộc vẫn có thể tạo nên câu chuyện hấp dẫn nếu ở đó em từng trải qua một việc đáng nhớ. Hãy chọn một lần cụ thể, chẳng hạn lần đầu tự tìm đường trong chợ hoặc lần cùng cả lớp dọn bờ suối.
+
+Trước khi nói, ghi vài từ khóa cho ba phần. Mở đầu cho biết em đến đâu, khi nào và cùng ai. Phần chính kể các sự việc theo trình tự, dừng lâu hơn ở khoảnh khắc khiến em thay đổi suy nghĩ. Kết thúc bằng điều em còn nhớ hoặc muốn làm sau trải nghiệm.
+
+Khi tập nói, hãy nhìn người nghe, điều chỉnh âm lượng và ngắt giọng trước chi tiết quan trọng. Nếu dùng ảnh, chỉ ra chi tiết liên quan đến câu chuyện rồi quay lại giao tiếp với các bạn.
+
+Khi nghe, ghi lại một chi tiết thú vị và một điều chưa rõ. Đợi bạn kể xong rồi hỏi. Người nói có thể giải thích thêm hoặc thừa nhận mình không nhớ chính xác.
 
 ## Ví dụ
-**Ví dụ 1.** Viết đoạn văn mở bài giới thiệu chuyến đi thăm làng nghề làm gốm.
-Bước 1. Xác định địa điểm là làng gốm Bát Tràng và thời gian là dịp hè năm ngoái.
-Bước 2. Viết câu giới thiệu trực tiếp, thể hiện sự háo hức khi được tận mắt chứng kiến người thợ làm gốm.
+
+**Thử kể về buổi dọn bờ suối.** “Sáng chủ nhật, mình cùng các bạn nhặt rác bên con suối sau trường. Lúc đầu, mình tưởng chỉ cần một chiếc túi nhỏ. Vậy mà dưới đám cỏ còn rất nhiều vỏ bánh. Từ hôm ấy, mỗi lần đi chơi mình đều mang túi đựng rác về.” Chiếc túi nhỏ cho thấy dự đoán ban đầu khác xa thực tế.
 
 ## Dễ nhầm
-- Chỉ kể lể sự việc mà quên miêu tả cảnh vật hoặc bộc lộ cảm xúc cá nhân.
+
+- Tránh biến bài nói thành danh sách địa điểm.
+- Chỉ dùng lời kể mẫu để học cách sắp xếp ý.
 
 ## Tóm tắt
-- Chia sẻ trải nghiệm cần có bố cục ba phần với ngôi kể thứ nhất.
-- Kết hợp hài hòa giữa kể chuyện, miêu tả cảnh sắc và bộc lộ tình cảm.
+
+- Chọn một việc có thật.
+- Kể rõ khoảnh khắc đáng nhớ.
+- Trao đổi lịch sự sau bài nói.
 
 ## Câu hỏi
-1. Khi viết bài văn chia sẻ một trải nghiệm về nơi em sống hoặc từng đến, em nên dùng ngôi kể nào?
-A. Ngôi kể thứ nhất xưng tôi hoặc em
-B. Ngôi kể thứ ba để tạo sự khách quan
-C. Ngôi kể linh hoạt thay đổi liên tục
-D. Ngôi kể thứ hai để trực tiếp gọi bạn
+1. Nên ưu tiên đề tài nào?
+A. Một lần em chăm vườn cùng bà
+B. Danh sách tỉnh
+C. Lịch sử mọi khu chợ
+D. Một chuyến đi em bịa ra
 Đáp án: A
-Giải thích: Sử dụng ngôi kể thứ nhất giúp người viết bộc lộ cảm xúc chân thực và kể lại trải nghiệm của chính mình một cách sinh động nhất.
+Giải thích: Đây là trải nghiệm cá nhân cụ thể.
 
-2. Phần thân bài của bài văn chia sẻ trải nghiệm cần đảm bảo nội dung chính nào?
-A. Nêu cảm nhận chung về chuyến đi và bài học rút ra cho tương lai
-B. Giới thiệu tên địa điểm và lý do em có cơ hội đặt chân đến đó
-C. Kể lại diễn biến sự việc, miêu tả cảnh vật và cảm xúc qua từng thời điểm
-D. Khẳng định lại tình yêu sâu sắc đối với vùng đất nơi mình sinh ra
+2. Chiếc túi nhỏ cho thấy điều gì?
+A. Bạn đã nhặt xong
+B. Bạn quên đường
+C. Bạn dự đoán có ít rác
+D. Bạn không tham gia
 Đáp án: C
-Giải thích: Thân bài là phần trọng tâm dùng để kể lại diễn biến các sự việc chính, kết hợp miêu tả cảnh sắc và cảm xúc của người viết theo trình tự hợp lý.
+Giải thích: Bạn nghĩ một túi nhỏ đã đủ.
 
-3. Đâu là yêu cầu quan trọng về nội dung của bài văn chia sẻ một trải nghiệm?
-A. Chỉ tập trung miêu tả chi tiết các số liệu thống kê về diện tích của vùng đất đó
-B. Kết hợp hài hòa giữa kể lại sự việc, miêu tả cảnh vật và bộc lộ cảm xúc
-C. Sử dụng nhiều từ ngữ chuyên môn khoa học để tăng độ tin cậy cho bài viết
-D. Chỉ tập trung kể tên các món ăn đặc sản mà không cần nhắc đến phong cảnh
+3. Khi bạn đang kể, em nên làm gì?
+A. Chen ngang
+B. Ghi điều muốn hỏi
+C. Nói chuyện riêng
+D. Đọc bài khác
 Đáp án: B
-Giải thích: Bài văn chia sẻ trải nghiệm đòi hỏi sự kết hợp giữa kể chuyện, tả cảnh và biểu cảm để làm nổi bật ý nghĩa của chuyến đi đối với người viết.
+Giải thích: Ghi chú giúp em theo dõi mà không ngắt lời.
 
-4. Mục đích chính của phần kết bài trong bài văn chia sẻ trải nghiệm là gì?
-A. Nêu bật cảm xúc sâu sắc và ý nghĩa của trải nghiệm đối với bản thân người viết
-B. Kể lại chi tiết toàn bộ các sự việc đã diễn ra từ đầu đến cuối chuyến đi
-C. Miêu tả thật chi tiết cảnh vật thiên nhiên xung quanh địa điểm em vừa đến
-D. Đưa ra danh sách các địa điểm tiếp theo em dự định sẽ ghé thăm trong năm sau
+4. Kết bài nên tập trung vào đâu?
+A. Số ảnh
+B. Tên mọi người
+C. Giá đồ dùng
+D. Điều đọng lại
 Đáp án: D
-Giải thích: Kết bài dùng để khái quát lại vấn đề, nêu lên cảm nghĩ chung và ý nghĩa sâu sắc mà trải nghiệm mang lại cho bản thân người viết.
+Giải thích: Phần kết nêu ý nghĩa của trải nghiệm.
+
