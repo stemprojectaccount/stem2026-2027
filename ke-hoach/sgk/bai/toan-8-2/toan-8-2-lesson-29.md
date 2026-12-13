@@ -24,6 +24,12 @@ Khi em vẽ đồ thị hàm số bậc nhất lên bảng, em có thấy đư�
 - Khi hệ số $a > 0$, góc tạo bởi đường thẳng và trục $Ox$ là góc nhọn. Giá trị của $a$ càng lớn thì góc càng lớn và đường thẳng càng dốc đứng.
 - Khi hệ số $a < 0$, góc tạo bởi đường thẳng và trục $Ox$ là góc tù.
 - Hai đường thẳng có cùng hệ số $a$ và khác số $b$ thì song song với nhau. Hai đường thẳng có hệ số góc khác nhau thì cắt nhau. Nếu cả hai hệ số $a$ và $b$ tương ứng đều bằng nhau thì hai đường thẳng trùng nhau.
+**Cách xét vị trí của hai đường thẳng.** Cho $d:y=ax+b$ và $d':y=a'x+b'$ với $a,a'\ne0$.
+- Nếu $a\ne a'$ thì $d$ và $d'$ cắt nhau tại một điểm.
+- Nếu $a=a'$ và $b\ne b'$ thì $d\parallel d'$.
+- Nếu $a=a'$ và $b=b'$ thì hai đường thẳng trùng nhau.
+
+**Bài toán có tham số $m$.** Hệ số góc có thể chứa $m$, chẳng hạn $y=(m-1)x+2$. Trước hết phải có điều kiện để hàm số là bậc nhất, tức $m-1\ne0$. Sau đó so sánh hệ số góc với đường thẳng kia. Với điều kiện song song, cần kiểm tra thêm $b\ne b'$ để loại trường hợp trùng nhau.
 
 ## Ví dụ
 **Ví dụ 1.** Tìm hệ số góc của đường thẳng $y = 3x - 2$.
@@ -33,6 +39,14 @@ Bước 2. Ta có $a = 3$ và $b = -2$. Vậy hệ số góc là $3$.
 **Ví dụ 2.** Cho đường thẳng $y = -2x + 1$, hệ số góc là bao nhiêu?
 Bước 1. Nhận diện hệ số đi liền với biến $x$.
 Bước 2. Hệ số góc của đường thẳng là $-2$.
+**Ví dụ 3.** Xét vị trí của từng cặp đường thẳng.
+- $y=2x+3$ và $y=2x-1$: cùng hệ số góc $2$ và $3\ne-1$ nên song song.
+- $y=-x+2$ và $y=x+2$: hệ số góc $-1\ne1$ nên cắt nhau. Cả hai cùng cắt trục tung tại $(0;2)$, đó là giao điểm.
+- $y=3x+1$ và $y=3x+1$: hệ số bằng nhau nên trùng nhau.
+**Ví dụ 4.** Tìm $m$ để $y=(m-1)x+2$ song song với $y=3x-5$.
+- Điều kiện hàm số bậc nhất: $m\ne1$.
+- Song song khi $m-1=3$ nên $m=4$. Kiểm tra: $m=4$ thoả mãn $m\ne1$ và $2\ne-5$.
+- Với $m\ne4$ và $m\ne1$ thì hai đường thẳng cắt nhau.
 
 ## Dễ nhầm
 - Nhầm lẫn giữa hệ số góc $a$ và tung độ gốc $b$.
@@ -76,3 +90,17 @@ C. $m = 2$
 D. $m = -2$
 Đáp án: C
 Giải thích: Hai đường thẳng $y = a_1x + b_1$ và $y = a_2x + b_2$ song song với nhau khi và chỉ khi hệ số góc bằng nhau ($a_1 = a_2$) và tung độ gốc khác nhau ($b_1 \neq b_2$). Do đó, để đường thẳng $y = mx + 3$ song song với $y = 2x - 1$, ta cần $m = 2$ (vì $3 \neq -1$).
+5. Hai đường thẳng $y=2x+3$ và $y=2x-1$ có vị trí nào?
+A. Trùng nhau
+B. Cắt nhau tại một điểm
+C. Vuông góc
+D. Song song
+Đáp án: D
+Giải thích: Hệ số góc bằng nhau ($2$) và tung độ gốc khác nhau ($3\ne-1$).
+6. Tìm $m$ để $y=(m-1)x+2$ song song với $y=3x-5$.
+A. $m=4$
+B. $m=2$
+C. $m=3$
+D. $m=-4$
+Đáp án: A
+Giải thích: Song song khi $m-1=3$, suy ra $m=4$, và $2\ne-5$.

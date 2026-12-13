@@ -21,11 +21,21 @@ Em hãy quan sát một khu rừng xanh mát quanh nhà, em có biết toàn b�
 - Khái niệm: Sinh quyển là thể tổng thể toàn bộ các sinh vật sống trên Trái Đất, bao gồm phần dưới của khí quyển, toàn bộ thủy quyển và phần trên của thạch quyển.
 - Giới hạn: Sinh quyển kéo dài từ đáy vực thẳm đại dương sâu nhất đến lớp đất đá trên cạn và tầng thấp của không gian.
 - Các khu sinh học: Là những vùng sinh thái lớn trên cạn phân hóa theo khí hậu, bao gồm khu sinh học trên cạn như rừng mưa nhiệt đới, hoang mạc, đồng rêu và khu sinh học dưới nước như nước ngọt và nước mặn.
+**Các khu sinh học tiêu biểu**
+- Rừng mưa nhiệt đới: nóng ẩm, mưa nhiều, đa dạng sinh học rất cao. Savan và đồng cỏ: mưa vừa, cỏ phát triển, nhiều thú ăn cỏ. Hoang mạc: rất ít mưa, thực vật chịu hạn như xương rồng, nhiều động vật hoạt động ban đêm. Đồng rêu: rất lạnh, thực vật thấp như rêu, địa y.
+- Khu sinh học dưới nước: nước ngọt (ao, hồ, sông, suối) và nước mặn (biển, đại dương, rạn san hô, rừng ngập mặn ven biển).
+- Ở Việt Nam có một số khu dự trữ sinh quyển thế giới được công nhận, như Cần Giờ, Cát Tiên, Cù Lao Chàm - Hội An.
+
+**Vai trò của sinh quyển**
+- Cung cấp oxygen, thức ăn, nước, nguyên liệu; điều hoà khí hậu; tham gia vòng tuần hoàn carbon, nước và các chất. Hoạt động của con người như phá rừng, ô nhiễm có thể làm sinh quyển suy giảm, nên cần bảo vệ.
 
 ## Ví dụ
 **Ví dụ 1.** Xác định thành phần cấu tạo chính của sinh quyển.
 Bước 1. Em nhớ lại các tầng bao quanh Trái Đất gồm không khí, nước và đất đá.
 Bước 2. Sinh vật phân bố ở cả ba tầng này nên sinh quyển bao gồm phần dưới khí quyển, toàn bộ thủy quyển và phần trên thạch quyển.
+**Ví dụ 2.** Phân loại: rừng mưa nhiệt đới, hồ nước ngọt, hoang mạc, biển. Khu nào thuộc khu sinh học dưới nước?
+Bước 1. Rừng mưa nhiệt đới và hoang mạc là khu sinh học trên cạn.
+Bước 2. Hồ nước ngọt và biển là khu sinh học dưới nước.
 
 ## Dễ nhầm
 - Nhầm lẫn giữa sinh quyển và các hệ sinh thái nhỏ bé. Sinh quyển là hệ thống lớn nhất bao trùm tất cả các hệ sinh thái trên Trái Đất.
@@ -67,3 +77,19 @@ C. Làm thay đổi hoàn toàn cấu trúc địa chất bên trong sâu của 
 D. Tạo ra lớp khí quyển dày đặc để ngăn chặn hoàn toàn các tia vũ trụ.
 Đáp án: B
 Giải thích: Sinh quyển là ngôi nhà chung chứa đựng và duy trì sự sống, nơi diễn ra các chu trình sinh địa hóa kết nối sinh vật với môi trường. Do đó phương án B là đáp án chính xác.
+
+5. Khu sinh học nào có thực vật chịu hạn như xương rồng và rất ít mưa?
+A. Rừng mưa nhiệt đới
+B. Hoang mạc
+C. Rạn san hô
+D. Hồ nước ngọt
+Đáp án: B
+Giải thích: Hoang mạc rất ít mưa nên thực vật có đặc điểm chịu hạn như xương rồng.
+
+6. Vai trò nào sau đây KHÔNG phải của sinh quyển?
+A. Cung cấp thức ăn, oxygen cho sinh vật
+B. Tham gia vòng tuần hoàn carbon và nước
+C. Điều hoà khí hậu
+D. Làm tăng ô nhiễm môi trường
+Đáp án: D
+Giải thích: Sinh quyển có vai trò duy trì sự sống và điều hoà khí hậu; làm tăng ô nhiễm không phải vai trò của nó.

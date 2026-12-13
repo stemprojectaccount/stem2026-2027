@@ -30,6 +30,13 @@ Khi em bơm căng một quả bóng đá tròn đều, bề mặt và phần kh�
 - Công thức tính diện tích mặt cầu: $S = 4\pi R^2$ với $R$ là bán kính.
 - Công thức tính thể tích hình cầu: $V = \frac{4}{3}\pi R^3$ với $R$ là bán kính.
 
+**Tạo lập hình cầu.** Quay một nửa hình tròn tâm $O$ bán kính $R$ một vòng quanh đường kính của nó thì được hình cầu tâm $O$ bán kính $R$; nửa đường tròn tạo nên mặt cầu.
+
+**Mặt phẳng cắt hình cầu.** Gọi $d$ là khoảng cách từ tâm $O$ đến mặt phẳng.
+- Nếu $d < R$: giao là một hình tròn có bán kính $r = \sqrt{R^2 - d^2}$. Khi $d = 0$ (mặt phẳng đi qua tâm) thì $r = R$, gọi là hình tròn lớn.
+- Nếu $d = R$: mặt phẳng chỉ có một điểm chung với hình cầu (tiếp xúc).
+- Nếu $d > R$: không có điểm chung.
+
 ## Ví dụ
 **Ví dụ 1.** Tính diện tích mặt cầu có bán kính $R = 3\text{ cm}$.
 Bước 1. Áp dụng công thức diện tích mặt cầu $S = 4\pi R^2$.
@@ -38,6 +45,10 @@ Bước 2. Thay số vào ta có $S = 4 \cdot \pi \cdot 3^2 = 36\pi\text{ cm}^2$
 **Ví dụ 2.** Tính thể tích hình cầu có bán kính $R = 3\text{ cm}$.
 Bước 1. Áp dụng công thức thể tích hình cầu $V = \frac{4}{3}\pi R^3$.
 Bước 2. Thay số vào ta có $V = \frac{4}{3} \cdot \pi \cdot 3^3 = 36\pi\text{ cm}^3$.
+
+**Ví dụ 3.** Hình cầu bán kính $5$ cm bị cắt bởi mặt phẳng cách tâm $3$ cm. Hình tròn giao có bán kính $r = \sqrt{5^2 - 3^2} = 4$ cm.
+
+**Ví dụ 4.** Hình cầu bán kính $13$ cm, mặt phẳng cách tâm $5$ cm. Bán kính hình tròn giao là $\sqrt{169 - 25} = 12$ cm, diện tích hình tròn là $144\pi$ cm$^2$.
 
 ## Dễ nhầm
 - Nhầm lẫn giữa công thức diện tích mặt cầu là $4\pi R^2$ với thể tích hình cầu là $\frac{4}{3}\pi R^3$.
@@ -80,3 +91,19 @@ C. Tăng lên gấp tám
 D. Không thay đổi
 Đáp án: C
 Giải thích: Thể tích hình cầu tỉ lệ thuận với lập phương của bán kính theo công thức $V = \frac{4}{3}\pi R^3$. Khi bán kính tăng lên gấp đôi, thể tích sẽ tăng lên $2^3 = 8$ lần. Do đó phương án C đúng.
+
+5. Hình cầu bán kính $10$ cm bị cắt bởi mặt phẳng cách tâm $6$ cm. Bán kính hình tròn giao là
+A. $4$ cm
+B. $6$ cm
+C. $8$ cm
+D. $16$ cm
+Đáp án: C
+Giải thích: $r = \sqrt{10^2 - 6^2} = \sqrt{64} = 8$ cm.
+
+6. Mặt phẳng cách tâm hình cầu một khoảng đúng bằng bán kính hình cầu thì có bao nhiêu điểm chung với hình cầu?
+A. Một điểm
+B. Vô số điểm tạo thành hình tròn lớn
+C. Vô số điểm tạo thành hình tròn nhỏ
+D. Không có điểm chung
+Đáp án: A
+Giải thích: Khi $d = R$, mặt phẳng tiếp xúc với hình cầu và chỉ có một điểm chung.

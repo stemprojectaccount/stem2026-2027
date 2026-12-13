@@ -22,10 +22,39 @@ Khi em đi đường và vượt đèn đỏ, em đã làm một việc sai quy 
 - Mục đích của việc xử lý là trừng phạt người vi phạm, răn đe người khác và giáo dục ý thức tôn trọng pháp luật.
 - Mọi công dân đều bình đẳng trước pháp luật, ai vi phạm cũng phải chịu trách nhiệm tương xứng.
 
+**Phân loại trách nhiệm pháp lí tương ứng với vi phạm:**
+
+| Loại vi phạm | Trách nhiệm pháp lí | Ví dụ |
+|---|---|---|
+| Hình sự | Trách nhiệm hình sự: hình phạt theo Bộ luật Hình sự | Trộm cắp, cố ý gây thương tích |
+| Hành chính | Xử phạt hành chính: cảnh cáo, phạt tiền... | Vượt đèn đỏ, xả rác nơi cấm |
+| Dân sự | Trách nhiệm dân sự: bồi thường thiệt hại | Làm vỡ cửa kính nhà hàng xóm |
+| Kỉ luật | Trách nhiệm kỉ luật: khiển trách, cảnh cáo | Học sinh gian lận trong thi |
+
+**Độ tuổi chịu trách nhiệm:**
+- Hình sự: từ đủ 16 tuổi chịu trách nhiệm về mọi tội; từ đủ 14 đến dưới 16 tuổi chỉ chịu trách nhiệm về tội rất nghiêm trọng do cố ý hoặc tội đặc biệt nghiêm trọng.
+- Hành chính: từ đủ 14 đến dưới 16 tuổi bị xử phạt hành chính về vi phạm do cố ý.
+- Dân sự: người chưa đủ 15 tuổi gây thiệt hại thì cha mẹ bồi thường.
+
+**Chấp hành pháp luật và đấu tranh:**
+- Việc học sinh làm: đội mũ bảo hiểm, đi đúng làn, không gian lận, không tham gia đánh nhau, giữ vệ sinh chung.
+- Ngăn ngừa: nhắc bạn bè, người thân, tìm hiểu pháp luật.
+- Tố giác: báo thầy cô, công an về hành vi nghiêm trọng, không tự đối đầu.
+
 ## Ví dụ
 **Ví dụ 1.** Anh Nam lái xe máy vượt quá tốc độ cho phép và gây tai nạn giao thông nhẹ cho người đi đường.
 Bước 1. Xác định hành vi vượt quá tốc độ và gây tai nạn là trái quy định giao thông.
 Bước 2. Kết luận anh Nam đã có hành vi vi phạm hành chính trong lĩnh vực giao thông đường bộ.
+
+**Ví dụ 2.** Hùng (15 tuổi) cố ý lấy trộm xe đạp của bạn. Xác định vi phạm và trách nhiệm.
+Bước 1. Hành vi: lấy trộm tài sản, là vi phạm.
+Bước 2. Tuỳ giá trị tài sản và tính chất, có thể bị xử phạt hành chính hoặc, nếu rất nghiêm trọng, chịu trách nhiệm hình sự theo quy định cho độ tuổi 14 đến dưới 16.
+Bước 3. Ngoài ra Hùng và cha mẹ phải bồi thường hoặc trả lại xe, và nhà trường có thể kỉ luật.
+
+**Ví dụ 3.** Lan (13 tuổi) lỡ ném đá làm vỡ kính nhà bên. Trách nhiệm?
+Bước 1. Vi phạm dân sự: gây thiệt hại tài sản.
+Bước 2. Lan chưa đủ 15 tuổi, cha mẹ bồi thường.
+Bước 3. Lan xin lỗi và sửa sai, không ném đá nữa.
 
 ## Dễ nhầm
 - Nhầm lẫn giữa vi phạm kỷ luật trong nhà trường hoặc cơ quan với vi phạm hình sự, vì mức độ nguy hiểm của chúng hoàn toàn khác nhau.
@@ -66,3 +95,19 @@ C. Buộc người vi phạm phải rời khỏi nơi cư trú ngay lập tức.
 D. Thể hiện quyền lực tuyệt đối của cơ quan công an địa phương.
 Đáp án: B
 Giải thích: Xử lý vi phạm pháp luật nhằm trừng phạt người vi phạm, đồng thời giáo dục họ trở thành người tuân thủ pháp luật và răn đe người khác phòng ngừa vi phạm.
+
+5. Làm vỡ cửa kính nhà hàng xóm và phải bồi thường thuộc loại trách nhiệm nào?
+A. Hình sự
+B. Kỉ luật
+C. Dân sự
+D. Không phải chịu trách nhiệm
+Đáp án: C
+Giải thích: Bồi thường thiệt hại là trách nhiệm dân sự.
+
+6. Học sinh nào làm đúng để chấp hành pháp luật?
+A. Đi xe máy khi chưa đủ tuổi
+B. Xả rác nơi cấm vì không ai thấy
+C. Cổ vũ bạn đánh nhau
+D. Nhắc bạn đội mũ bảo hiểm khi đi xe đạp điện
+Đáp án: D
+Giải thích: Đội mũ bảo hiểm và nhắc bạn là chấp hành quy định giao thông, ngăn ngừa vi phạm.

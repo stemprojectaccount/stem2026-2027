@@ -22,11 +22,21 @@ videos:
 
 ## Kiến thức cần nhớ
 Em hãy quan sát chiếc đèn pin sáng khi bật công tắc để thấy vai trò của nguồn điện trong việc tạo ra dòng các hạt mang điện. Dòng điện là dòng các điện tích dịch chuyển có hướng. Nguồn điện là thiết bị có khả năng cung cấp dòng điện để duy trì các thiết bị điện hoạt động ổn định. Mỗi nguồn điện đều có hai cực là cực dương và cực âm. Pin và ắc quy là hai loại nguồn điện quen thuộc. Cực dương của nguồn điện thường được kí hiệu bằng dấu cộng và cực âm kí hiệu bằng dấu trừ. Dòng điện chỉ chạy qua mạch điện kín bao gồm các thiết bị điện nối liền với hai cực của nguồn điện bằng dây dẫn.
+**Chất dẫn điện và chất cách điện**
+- Chất dẫn điện (vật dẫn điện) là chất cho dòng điện đi qua, như kim loại (đồng, nhôm, sắt), than chì, dung dịch muối, nước muối. Cơ thể người cũng dẫn điện nên chạm vào dây điện trần rất nguy hiểm.
+- Chất cách điện (vật không dẫn điện) là chất không cho dòng điện đi qua, như nhựa, cao su, sứ, thuỷ tinh, gỗ khô, giấy khô. Nước tinh khiết dẫn điện rất kém, còn nước tự nhiên có lẫn muối khoáng nên dẫn điện.
+- Ứng dụng: dây điện có lõi đồng (dẫn điện) bọc nhựa hoặc cao su (cách điện); tay cầm của tua vít điện, phích cắm làm bằng nhựa.
+
+**Thí nghiệm kiểm tra vật dẫn điện**
+- Lắp mạch gồm pin, bóng đèn nhỏ và hai đầu hở của dây. Lần lượt nối vật cần thử (thìa kim loại, thước nhựa, thanh gỗ khô, mẩu than chì, cốc nước muối) vào chỗ hở. Vật nào làm đèn sáng là vật dẫn điện; đèn không sáng là vật cách điện. Lưu ý: chỉ dùng pin, không thử với điện lưới trong nhà.
 
 ## Ví dụ
 **Ví dụ 1.** Xác định thiết bị nào sau đây là nguồn điện trong các dụng cụ dùng pin.
 Bước 1. Quan sát cấu tạo của các dụng cụ như đèn pin, máy tính bỏ túi hay đồng hồ treo tường.
 Bước 2. Nhận biết bộ phận cung cấp điện năng cho dụng cụ hoạt động chính là viên pin.
+**Ví dụ 2.** Vì sao dây điện trong nhà có lõi bằng đồng và lớp vỏ bằng nhựa?
+Bước 1. Đồng là chất dẫn điện tốt nên truyền dòng điện dễ dàng.
+Bước 2. Lớp vỏ nhựa là chất cách điện, ngăn dòng điện truyền ra ngoài và giúp người dùng không bị điện giật.
 
 ## Dễ nhầm
 - Nhầm lẫn giữa dòng điện và điện tích tự do. Dòng điện yêu cầu các điện tích phải dịch chuyển có hướng, không phải đứng yên hay chuyển động hỗn loạn.
@@ -67,3 +77,19 @@ C. Bóng đèn sợi đốt
 D. Pin tiểu của đồng hồ
 Đáp án: C
 Giải thích: Bóng đèn sợi đốt là thiết bị tiêu thụ điện năng để phát sáng, không phải là nguồn điện. Ắc quy, pin mặt trời và pin tiểu đều là các nguồn điện cung cấp năng lượng.
+
+5. Chất nào sau đây thường dùng làm vỏ bọc dây điện vì cách điện tốt?
+A. Đồng
+B. Nhôm
+C. Sắt
+D. Nhựa
+Đáp án: D
+Giải thích: Đồng, nhôm, sắt đều là kim loại dẫn điện; nhựa là chất cách điện nên dùng làm vỏ dây.
+
+6. Trong mạch thử gồm pin, bóng đèn và hai đầu hở, vật nào sau đây làm đèn sáng khi nối vào chỗ hở?
+A. Thước nhựa
+B. Mẩu than chì
+C. Thanh gỗ khô
+D. Mẩu cao su
+Đáp án: B
+Giải thích: Than chì là chất dẫn điện nên cho dòng điện chạy qua và làm đèn sáng; các vật còn lại cách điện.

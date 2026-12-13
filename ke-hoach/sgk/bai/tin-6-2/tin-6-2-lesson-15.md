@@ -37,6 +37,30 @@ Một thuật toán tốt cần **rõ ràng** (ai đọc cũng làm giống nhau
 | Hình thoi | Kiểm tra điều kiện |
 | Mũi tên | Bước tiếp theo |
 
+**Sơ đồ khối cho rẽ nhánh.** Bài toán: kiểm tra một số n là chẵn hay lẻ.
+
+```
+[Bắt đầu]
+   ↓
+/ Nhập n /
+   ↓
+< n chia hết cho 2? >
+  Đúng ↓           Sai ↓
+[Thông báo: chẵn] [Thông báo: lẻ]
+   ↓                  ↓
+      [Kết thúc]
+```
+
+**Sơ đồ khối cho lặp.** Bài toán: đếm từ 1 đến 3.
+
+```
+[Bắt đầu] → [d ← 1] → < d ≤ 3? >
+                       Đúng → [Báo d] → [d ← d + 1] → quay lại kiểm tra
+                       Sai  → [Kết thúc]
+```
+
+Liệt kê cho bài toán lặp: Bước 1. Đặt d = 1. Bước 2. Nếu d ≤ 3 thì báo d, tăng d lên 1 rồi quay lại Bước 2. Bước 3. Nếu d > 3 thì kết thúc.
+
 ## Ví dụ
 **Ví dụ 1.** Thuật toán tính trung bình cộng hai số a và b.
 Đầu vào: hai số a, b. Đầu ra: trung bình cộng.
@@ -47,6 +71,12 @@ Bước 4. Thông báo kết quả.
 Thử với a = 7, b = 9: tổng là 16, kết quả là 8.
 
 **Ví dụ 2.** Pha nước chanh. Đầu vào: chanh, đường, nước. Đầu ra: cốc nước chanh. Các bước: vắt chanh, cho đường, rót nước, khuấy tan.
+
+**Ví dụ 3.** Thuật toán: nhập điểm, nếu điểm từ 5 trở lên thì báo "Đạt", nếu không thì báo "Chưa đạt". Mô tả bằng liệt kê.
+Bước 1. Nhập điểm.
+Bước 2. Nếu điểm $\ge 5$ thì báo "Đạt".
+Bước 3. Nếu không thì báo "Chưa đạt".
+Thử điểm 4: điều kiện sai, báo "Chưa đạt".
 
 ## Dễ nhầm
 - Viết chỉ dẫn mơ hồ như "cho một ít đường". Nên viết "cho 2 thìa đường".
@@ -89,3 +119,19 @@ C. Đun vừa đủ
 D. Đun cho tới khi thấy được
 Đáp án: B
 Giải thích: "5 phút" là con số cụ thể, ai làm cũng giống nhau.
+
+5. Trong sơ đồ khối của bài toán chẵn lẻ, hình thoi dùng để làm gì?
+A. Bắt đầu thuật toán
+B. Hiển thị kết quả
+C. Kiểm tra điều kiện "n chia hết cho 2"
+D. Kết thúc thuật toán
+Đáp án: C
+Giải thích: Hình thoi dùng để kiểm tra điều kiện và rẽ sang nhánh đúng hoặc sai.
+
+6. Trong sơ đồ khối đếm từ 1 đến 3, bước "d ← d + 1" và quay lại kiểm tra thể hiện cấu trúc nào?
+A. Tuần tự
+B. Rẽ nhánh
+C. Không cấu trúc nào
+D. Lặp
+Đáp án: D
+Giải thích: Quay lại kiểm tra và làm lại các bước là cấu trúc lặp.

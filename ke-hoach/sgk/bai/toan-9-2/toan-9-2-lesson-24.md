@@ -29,10 +29,25 @@ Em muốn quản lý số liệu chiều cao của cả lớp một cách khoa h
 - Tần số tương đối ghép nhóm: Tỉ số phần trăm giữa tần số của khoảng đó và tổng số lượng mẫu số liệu $N$, tính bằng công thức $f = \frac{n}{N} \cdot 100\%$.
 - Biểu đồ: Biểu đồ cột hoặc biểu đồ đoạn thẳng biểu diễn tần số và tần số tương đối ghép nhóm.
 
+**Cách ghép nhóm từ dữ liệu thô.**
+- Bước 1: tìm giá trị nhỏ nhất và lớn nhất của mẫu.
+- Bước 2: chia thành các nhóm có độ dài bằng nhau (thường $5$ đến $7$ nhóm), bao phủ cả khoảng từ giá trị nhỏ nhất đến lớn nhất.
+- Bước 3: quy ước đầu mút: nhóm $[a; b)$ chứa $a$ nhưng không chứa $b$; giá trị đúng bằng $b$ thuộc nhóm tiếp theo. Nhóm cuối có thể viết $[a; b)$ với $b$ đủ lớn để chứa giá trị lớn nhất.
+- Bước 4: đếm số giá trị rơi vào mỗi nhóm, tổng tần số phải bằng $N$.
+
+**Vẽ biểu đồ.** Biểu đồ cột (histogram): các cột sát nhau, đáy cột là khoảng ghép nhóm, chiều cao là tần số hoặc tần số tương đối. Đa giác tần số (biểu đồ đoạn thẳng): lấy điểm giữa của mỗi khoảng, vẽ điểm $(\text{điểm giữa}; \text{tần số})$ rồi nối các điểm bằng các đoạn thẳng.
+
 ## Ví dụ
 **Ví dụ 1.** Cho mẫu số liệu về thời gian chạy 100 mét của các bạn trong lớp. Lập bảng tần số ghép nhóm với các khoảng $[12; 14)$, $[14; 16)$, $[16; 18)$. Số lượng học sinh tương ứng là $5$, $12$, và $3$. Tổng số học sinh là $20$. Tính tần số tương đối cho khoảng thứ hai.
 Bước 1. Xác định tần số của khoảng thứ hai là $n = 12$ và tổng số học sinh là $N = 20$.
 Bước 2. Áp dụng công thức tính tỉ lệ phần trăm, ta có $f = \frac{12}{20} \cdot 100\% = 60\%$.
+
+**Ví dụ 2.** Chiều cao (cm) của $12$ bạn: $148, 152, 155, 150, 160, 158, 162, 149, 153, 157, 151, 165$.
+Bước 1. Nhỏ nhất $148$, lớn nhất $165$. Chọn các nhóm $[145; 150)$, $[150; 155)$, $[155; 160)$, $[160; 165)$, $[165; 170)$.
+Bước 2. Đếm: $[145; 150)$ gồm $148, 149$ nên có $2$; $[150; 155)$ gồm $150, 151, 152, 153$ nên có $4$; $[155; 160)$ gồm $155, 157, 158$ nên có $3$; $[160; 165)$ gồm $160, 162$ nên có $2$; $[165; 170)$ gồm $165$ nên có $1$. Tổng $2 + 4 + 3 + 2 + 1 = 12$.
+Bước 3. Tần số tương đối: $\frac{2}{12} \approx 16,7\%$, $\frac{4}{12} \approx 33,3\%$, $25\%$, $\approx 16,7\%$, $\approx 8,3\%$, tổng gần bằng $100\%$.
+
+**Ví dụ 3.** Vẽ histogram: dựng $5$ cột sát nhau trên các khoảng trên, cao lần lượt $2, 4, 3, 2, 1$. Đa giác tần số: các điểm $(147,5; 2)$, $(152,5; 4)$, $(157,5; 3)$, $(162,5; 2)$, $(167,5; 1)$ nối với nhau.
 
 ## Dễ nhầm
 - Quên không kiểm tra tổng tần số tương đối phải bằng $100\%$ hoặc tổng các tần số phải bằng tổng số lượng mẫu.
@@ -75,3 +90,19 @@ C. Tổng số lượng mẫu số liệu của bảng này bằng mười hai.
 D. Tổng số lượng mẫu số liệu của bảng này bằng mười lăm.
 Đáp án: B
 Giải thích: Tổng số lượng mẫu số liệu bằng tổng tất cả các tần số ghép nhóm, tức là $N = 4 + 6 = 10$. Do đó, phương án B chính xác.
+
+5. Với quy ước nhóm $[a; b)$, giá trị $160$ thuộc nhóm nào?
+A. $[160; 165)$
+B. $[155; 160)$
+C. Cả hai nhóm trên
+D. Không thuộc nhóm nào
+Đáp án: A
+Giải thích: Nhóm $[a; b)$ chứa $a$ nhưng không chứa $b$ nên $160$ thuộc $[160; 165)$ chứ không thuộc $[155; 160)$.
+
+6. Điểm giữa của khoảng ghép nhóm $[150; 155)$ là
+A. $150$
+B. $155$
+C. $153$
+D. $152,5$
+Đáp án: D
+Giải thích: Điểm giữa bằng $\frac{150 + 155}{2} = 152,5$.

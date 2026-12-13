@@ -22,11 +22,35 @@ Khi em thấy ngày nào cũng bận rộn nhưng lại chẳng làm được vi
 - Biểu hiện: Biết phân loại việc quan trọng và việc gấp, lập thời gian biểu hằng ngày, thực hiện đúng kế hoạch đã đề ra.
 - Cách rèn luyện: Xác định mục tiêu rõ ràng, tập trung cao độ, hạn chế các yếu tố làm xao lãng như điện thoại, mạng xã hội.
 
+**Quản lí thời gian hiệu quả là gì?** Là biết sắp xếp, phân bổ thời gian hợp lí cho từng việc để hoàn thành mục tiêu, vẫn có thời gian nghỉ ngơi. Dấu hiệu nhận biết: có thời gian biểu, làm xong việc đúng hạn, ít bị dồn việc, ít căng thẳng.
+
+**Ma trận việc quan trọng và khẩn cấp:**
+
+| | Khẩn cấp | Không khẩn cấp |
+|---|---|---|
+| **Quan trọng** | Làm ngay: bài kiểm tra ngày mai | Lên lịch: ôn bài, đọc sách, tập thể thao |
+| **Không quan trọng** | Nhờ hoặc làm nhanh: tin nhắn bạn hỏi | Hạn chế: lướt mạng xã hội |
+
+**Lập thời gian biểu từng bước:**
+1. Liệt kê toàn bộ việc cần làm trong ngày.
+2. Xếp theo ma trận, chọn việc làm trước.
+3. Ước tính thời gian cho từng việc, cộng thêm 10 phút dự phòng.
+4. Điền vào khung giờ cố định, có giờ nghỉ và ăn, ngủ.
+5. Cuối ngày xem lại, điều chỉnh ngày sau.
+Công cụ nhắc việc: lịch dán bàn học, ứng dụng nhắc việc, báo thức; bật chế độ không làm phiền khi học.
+
 ## Ví dụ
 **Ví dụ 1.** Em có rất nhiều bài tập về nhà và chuẩn bị có bài kiểm tra vào ngày mai.
 Bước 1. Em liệt kê tất cả các môn cần học.
 Bước 2. Em ưu tiên làm bài kiểm tra trước, sau đó làm các bài tập khác.
 Bước 3. Em phân chia thời gian cụ thể cho từng môn và nghỉ ngơi hợp lý.
+
+**Ví dụ 2.** Lập thời gian biểu buổi tối từ 18 giờ đến 21 giờ 30. Việc: ăn tối 30 phút, Toán 50 phút, Ngữ văn 40 phút, tiếng Anh 30 phút, giúp mẹ 20 phút, nghỉ 10 phút giữa các môn học (hai lần).
+Bước 1. Tổng thời gian có: từ 18 giờ đến 21 giờ 30 là 210 phút.
+Bước 2. Tổng việc: $30 + 50 + 40 + 30 + 20 + 10 + 10 = 190$ phút.
+Bước 3. Còn dư: $210 - 190 = 20$ phút, dùng làm dự phòng hoặc đọc sách.
+Bước 4. Thứ tự: 18 giờ ăn tối; 18 giờ 30 giúp mẹ; 18 giờ 50 Toán; 19 giờ 40 nghỉ; 19 giờ 50 Ngữ văn; 20 giờ 30 nghỉ; 20 giờ 40 tiếng Anh; 21 giờ 10 dự phòng.
+Tự đánh giá: cuối ngày tô xanh việc xong, vàng việc dở, đỏ việc chưa làm, tìm nguyên nhân.
 
 ## Dễ nhầm
 - Lập thời gian biểu quá dày đặc, không có thời gian nghỉ ngơi dẫn đến việc nhanh nản lòng và bỏ cuộc.
@@ -46,10 +70,10 @@ Giải thích: Sắp xếp công việc theo thứ tự ưu tiên và làm theo 
 
 2. Ý nghĩa lớn nhất của việc quản lí thời gian hiệu quả đối với học sinh là gì?
 A. Có nhiều thời gian rảnh để đi chơi điện tử cả ngày.
-B. Hoàn thành tốt nhiệm vụ học tập và giảm bớt căng thẳng.
+B. Không bao giờ phải thức khuya để học bài hay làm việc.
 C. Tránh được sự nhắc nhở thường xuyên từ thầy cô giáo.
-D. Không bao giờ phải thức khuya để học bài hay làm việc.
-Đáp án: B
+D. Hoàn thành tốt nhiệm vụ học tập và giảm bớt căng thẳng.
+Đáp án: D
 Giải thích: Quản lí thời gian giúp học sinh cân bằng giữa học tập và nghỉ ngơi, hoàn thành mục tiêu đề ra và giảm áp lực tâm lý.
 
 3. Việc làm nào sau đây cản trở em quản lí thời gian hiệu quả?
@@ -67,3 +91,19 @@ C. Cân đối hài hòa giữa thời gian học tập, giúp đỡ gia đình 
 D. Dành toàn bộ thời gian trong ngày cho việc tham gia các câu lạc bộ.
 Đáp án: C
 Giải thích: Một thời gian biểu khoa học cần đảm bảo sự cân đối giữa học tập, lao động giúp gia đình, hoạt động ngoại khóa và nghỉ ngơi.
+
+5. Theo ma trận việc quan trọng và khẩn cấp, bài kiểm tra ngày mai thuộc nhóm nào?
+A. Quan trọng và khẩn cấp, nên làm ngay
+B. Không quan trọng, không khẩn cấp
+C. Khẩn cấp nhưng không quan trọng
+D. Quan trọng nhưng có thể để lâu
+Đáp án: A
+Giải thích: Ngày mai kiểm tra nên vừa khẩn cấp vừa quan trọng, cần ưu tiên.
+
+6. Một thời gian biểu tốt cần có điều gì?
+A. Kín mít từng phút, không có giờ nghỉ
+B. Chỉ ghi việc học, không có ăn ngủ
+C. Có việc cụ thể, giờ nghỉ và thời gian dự phòng
+D. Chỉ ghi mục tiêu chung chung
+Đáp án: C
+Giải thích: Có giờ nghỉ và dự phòng giúp thời gian biểu thực hiện được, tránh nản.

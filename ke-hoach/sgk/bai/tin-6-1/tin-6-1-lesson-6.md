@@ -34,6 +34,23 @@ sources:
 
 Nút mũi tên quay lại giúp về trang vừa xem. Nút dấu cộng mở thêm một thẻ mới.
 
+**Bài tập đọc một trang web mẫu.** Khi mở một trang web, em ghi:
+- Tiêu đề: dòng chữ lớn hoặc ghi trên thẻ trình duyệt.
+- Nội dung chính: mục trên trang, ý chính của bài.
+- Liên kết: các từ, ảnh, nút bấm được để mở trang khác (con trỏ chuột đổi thành hình bàn tay).
+
+**Tra từ điển trực tuyến:**
+1. Mở trình duyệt, gõ địa chỉ trang từ điển, ví dụ trang tra cứu của nhà trường hoặc trang từ điển quen thuộc.
+2. Gõ từ cần tra vào ô tìm kiếm.
+3. Nhấn Enter hoặc nút Tra cứu.
+4. Đọc nghĩa, ví dụ, cách phát âm.
+
+**Xem dự báo thời tiết:** vào trang dự báo của cơ quan khí tượng hoặc báo uy tín; chọn tỉnh, thành; xem nhiệt độ, khả năng mưa, gió theo giờ và theo ngày.
+
+**Đọc báo điện tử:** vào trang báo, chọn chuyên mục (thời sự, giáo dục...), bấm vào tiêu đề bài; chú ý tên báo, ngày đăng, tác giả.
+
+Bài tập: tìm nghĩa của từ "kiên trì", xem thời tiết ngày mai ở nơi em ở, đọc một bài thời sự và ghi tiêu đề, nội dung chính.
+
 ## Ví dụ
 **Ví dụ 1.** Em vào website của trường, thấy mục "Tin tức", bấm vào thì mở ra trang có nhiều bài viết. Hãy chỉ ra trang chủ và liên kết.
 Bước 1. Trang hiện ra đầu tiên là trang chủ.
@@ -41,6 +58,11 @@ Bước 2. Mục "Tin tức" bấm được nên là liên kết.
 Bước 3. Trang chủ, trang tin tức và các trang khác hợp lại thành website.
 
 **Ví dụ 2.** Em dùng Cốc Cốc, bạn dùng Chrome, cùng gõ một địa chỉ. Hai bạn xem được cùng trang web vì địa chỉ giống nhau, trình duyệt chỉ là công cụ để xem.
+
+**Ví dụ 3.** Em đọc một trang báo và ghi lại.
+Bước 1. Tiêu đề: ghi nguyên dòng chữ lớn của bài.
+Bước 2. Nội dung chính: tóm tắt trong 2 câu.
+Bước 3. Liên kết: ghi hai liên kết đến bài liên quan.
 
 ## Dễ nhầm
 - Gọi Chrome là trang web. Chrome là trình duyệt.
@@ -83,3 +105,19 @@ C. Internet là một trang web rất lớn
 D. WWW là dịch vụ hoạt động trên Internet
 Đáp án: D
 Giải thích: Internet là hệ thống mạng, WWW là hệ thống website chạy trên mạng đó.
+
+5. Muốn tra nghĩa một từ bằng từ điển trực tuyến, việc đầu tiên là gì?
+A. Tắt trình duyệt
+B. Mở trình duyệt và vào trang từ điển
+C. Gửi thư điện tử cho thầy cô
+D. Tải trò chơi
+Đáp án: B
+Giải thích: Phải mở trình duyệt và truy cập trang từ điển rồi mới nhập từ cần tra.
+
+6. Khi đọc một bài báo điện tử, thông tin nào em nên chú ý để biết bài có đáng tin?
+A. Chỉ màu nền
+B. Chỉ quảng cáo
+C. Tên báo, ngày đăng, tác giả
+D. Chỉ ảnh lớn
+Đáp án: C
+Giải thích: Tên báo, ngày đăng và tác giả giúp em kiểm tra nguồn và độ mới của tin.

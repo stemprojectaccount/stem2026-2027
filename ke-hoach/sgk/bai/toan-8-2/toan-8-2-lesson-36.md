@@ -25,11 +25,23 @@ Khi em đo độ dài các cạnh của hai chiếc cổng hình tam giác vuôn
 - Dấu hiệu một góc nhọn: Nếu tam giác vuông này có một góc nhọn bằng góc nhọn của tam giác vuông kia thì hai tam giác vuông đó đồng dạng.
 - Dấu hiệu hai cạnh góc vuông: Nếu hai cạnh góc vuông của tam giác vuông này tỉ lệ với hai cạnh góc vuông của tam giác vuông kia thì hai tam giác vuông đó đồng dạng.
 - Dấu hiệu cạnh huyền và cạnh góc vuông: Nếu cạnh huyền và một cạnh góc vuông của tam giác vuông này tỉ lệ với cạnh huyền và một cạnh góc vuông của tam giác vuông kia thì hai tam giác vuông đó đồng dạng.
+**Vì sao dấu hiệu cạnh huyền và cạnh góc vuông đúng.** Giả sử $\frac{BC}{EF}=\frac{AB}{DE}=k$ với hai tam giác vuông tại $A$ và $D$. Theo định lí Pythagore, $AC^2=BC^2-AB^2=k^2(EF^2-DE^2)=k^2DF^2$, nên $AC=k\cdot DF$. Ba cạnh tỉ lệ, suy ra hai tam giác đồng dạng (c.c.c).
+
+**Hệ thức về đường cao hạ xuống cạnh huyền.** Cho $\triangle ABC$ vuông tại $A$, đường cao $AH$. Đặt $BH=c'$, $CH=b'$, $BC=a$, $AH=h$.
+- $\triangle HBA\backsim\triangle ABC$ (góc $B$ chung, cùng có góc vuông) nên $\frac{BA}{BC}=\frac{BH}{BA}$, suy ra $AB^2=BH\cdot BC$. Tương tự $AC^2=CH\cdot BC$.
+- $\triangle HBA\backsim\triangle HAC$ nên $\frac{HA}{HC}=\frac{HB}{HA}$, suy ra $h^2=b'c'$.
 
 ## Ví dụ
 **Ví dụ 1.** Cho tam giác $ABC$ vuông tại $A$ có $AB = 3$, $AC = 4$. Cho tam giác $DEF$ vuông tại $D$ có $DE = 6$, $DF = 8$. Hỏi hai tam giác này có đồng dạng không?
 Bước 1. Lập tỉ số giữa các cạnh góc vuông của hai tam giác vuông. Ta có $\frac{AB}{DE} = \frac{3}{6} = \frac{1}{2}$ và $\frac{AC}{DF} = \frac{4}{8} = \frac{1}{2}$.
 Bước 2. So sánh các tỉ số vừa tìm và kết luận dựa trên trường hợp hai cạnh góc vuông. Vì $\frac{AB}{DE} = \frac{AC}{DF}$ và $\angle A = \angle D = 90^\circ$, tam giác $ABC$ đồng dạng với tam giác $DEF$.
+**Ví dụ 2 (góc nhọn).** $\triangle ABC$ vuông tại $A$ có $\widehat B=60^\circ$ và $\triangle DEF$ vuông tại $D$ có $\widehat E=60^\circ$. Chúng đồng dạng vì có một góc nhọn bằng nhau, theo tỉ số của hai cạnh tương ứng.
+**Ví dụ 3 (cạnh huyền - cạnh góc vuông).** $\triangle ABC$ vuông tại $A$ có $BC=10$, $AB=6$. $\triangle DEF$ vuông tại $D$ có $EF=5$, $DE=3$. Chứng minh đồng dạng.
+- $\frac{BC}{EF}=\frac{10}5=2$ và $\frac{AB}{DE}=\frac63=2$.
+- Hai tam giác vuông có tỉ lệ cạnh huyền và một cạnh góc vuông nên đồng dạng.
+**Ví dụ 4 (đường cao).** $\triangle ABC$ vuông tại $A$, $AB=6$, $AC=8$, $BC=10$, đường cao $AH$. Tính $BH$, $CH$, $AH$.
+- $AB^2=BH\cdot BC$ nên $BH=\frac{36}{10}=3,6$. $AC^2=CH\cdot BC$ nên $CH=\frac{64}{10}=6,4$.
+- $AH^2=BH\cdot CH=3,6\cdot6,4=23,04$ nên $AH=4,8$. Kiểm tra: $\frac{6\cdot8}{10}=4,8$.
 
 ## Dễ nhầm
 - Chỉ nhầm lẫn giữa cạnh huyền và cạnh góc vuông khi áp dụng tỉ số đồng dạng.
@@ -71,3 +83,17 @@ C. Tam giác $AHC$ đồng dạng với tam giác $BAC$
 D. Tam giác $AHB$ đồng dạng với tam giác $AHC$
 Đáp án: D
 Giải thích: Góc $BAH$ bằng góc $C$ nên đỉnh $A$ của tam giác $AHB$ ứng với đỉnh $C$, viết đúng là tam giác $AHB$ đồng dạng với tam giác $CHA$. Cách viết ở phương án D đặt sai thứ tự đỉnh.
+5. Tam giác vuông có hai hình chiếu của hai cạnh góc vuông lên cạnh huyền dài $4$ cm và $9$ cm. Đường cao ứng với cạnh huyền dài bao nhiêu?
+A. $13$ cm
+B. $6$ cm
+C. $36$ cm
+D. $6,5$ cm
+Đáp án: B
+Giải thích: $h^2=4\cdot9=36$ nên $h=6$ cm.
+6. $\triangle ABC$ vuông tại $A$, $AB=6$, $BC=10$, $AH$ là đường cao. Độ dài $BH$ là bao nhiêu?
+A. $4,8$
+B. $6,4$
+C. $3,6$
+D. $8$
+Đáp án: C
+Giải thích: $AB^2=BH\cdot BC$ nên $BH=\frac{36}{10}=3,6$.

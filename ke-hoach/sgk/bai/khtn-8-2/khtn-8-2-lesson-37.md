@@ -21,12 +21,45 @@ Em có bao giờ tự hỏi vì sao tay ta rụt lại ngay khi chạm vào vậ
 - Các giác quan như thị giác ở mắt và thính giác ở tai giúp ta thu nhận kích thích từ ánh sáng và âm thanh để truyền về não xử lý.
 - Phản xạ là phản ứng của cơ thể trả lời các kích thích từ môi trường thông qua hệ thần kinh, thực hiện qua cung phản xạ gồm bộ phận tiếp nhận, đường truyền vào, trung ương thần kinh, đường truyền ra và bộ phận phản ứng.
 - Để bảo vệ hệ thần kinh và các giác quan, em cần ngủ đủ giấc, tránh xa chất kích thích, giữ vệ sinh mắt và tai, không nghe nhạc quá lớn.
+**Bệnh thần kinh và cách phòng**
+- Đau đầu thường gặp do căng thẳng, thiếu ngủ, ít uống nước; nếu đau dữ dội, kéo dài hoặc kèm dấu hiệu bất thường cần đi khám. Mất ngủ: khó ngủ, ngủ không sâu; giữ giờ giấc, hạn chế điện thoại trước khi ngủ.
+- Động kinh: cơn co giật do hoạt động điện bất thường của não. Khi gặp người lên cơn: giữ bình tĩnh, dọn vật nguy hiểm xung quanh, đặt nằm nghiêng nếu được, không nhét vật vào miệng, gọi người lớn và cấp cứu.
+- Trầm cảm: buồn chán kéo dài, mất hứng thú; cần chia sẻ với người thân, thầy cô và gặp chuyên gia y tế.
+- Phòng chung: ngủ đủ, ăn uống điều độ, vận động, học tập nghỉ ngơi hợp lí, tránh chất kích thích.
+
+**Tác hại của chất gây nghiện**
+- Ma tuý, rượu, thuốc lá (nicotine) tác động lên não, gây nghiện, giảm tập trung và trí nhớ, rối loạn hành vi, tổn hại sức khoẻ.
+- Cách từ chối: nói "không" dứt khoát, giải thích ngắn gọn, rời khỏi nơi đó, tìm người lớn tin cậy để chia sẻ, tránh tụ tập nơi có nguy cơ.
+
+**Chức năng của thị giác và thính giác**
+- Thị giác giúp nhận biết hình, màu, khoảng cách, đọc và học. Thính giác giúp nghe âm thanh, giao tiếp, cảnh báo nguy hiểm; tai trong còn tham gia giữ thăng bằng.
+
+**Cấu tạo mắt và sự tạo ảnh**
+- Giác mạc (trong suốt ở phía trước), đồng tử (lỗ ở giữa lòng đen điều chỉnh lượng ánh sáng), thuỷ tinh thể (như thấu kính hội tụ, đổi độ cong), võng mạc (có tế bào thụ cảm ánh sáng, gồm tế bào nón nhận màu và tế bào que nhận ánh sáng yếu) và dây thần kinh thị giác.
+- Ánh sáng từ vật truyền qua giác mạc, thuỷ tinh thể hội tụ cho ảnh thật, nhỏ, ngược chiều trên võng mạc; xung thần kinh theo dây thị giác về não, não xử lí để ta thấy vật đúng chiều.
+
+**Cấu tạo tai và sự thu nhận âm thanh**
+- Tai ngoài (vành tai, ống tai, màng nhĩ), tai giữa (chuỗi xương nhỏ), tai trong (ốc tai có tế bào thụ cảm thính giác, tiền đình giữ thăng bằng).
+- Âm thanh là sóng âm truyền qua không khí, vào ống tai làm màng nhĩ rung; chuỗi xương truyền rung động tới ốc tai; tế bào thụ cảm tạo xung thần kinh theo dây thính giác về não. Âm truyền được trong chất khí, lỏng, rắn nhưng không truyền trong chân không.
+
+**Bệnh của mắt, tai và cách phòng**
+- Đau mắt đỏ (viêm kết mạc): mắt đỏ, ngứa, có dử, dễ lây; không dùng chung khăn, rửa tay, đi khám.
+- Cận thị: nhìn gần rõ, nhìn xa mờ, ảnh rơi trước võng mạc; đeo kính phân kì (kính cận) để điều chỉnh. Viễn thị: nhìn xa tốt hơn gần, ảnh rơi sau võng mạc; đeo kính hội tụ.
+- Tai: viêm tai giữa, nghe kém do tiếng ồn lớn; không ngoáy tai mạnh, không dùng tai nghe quá to, khám khi đau tai.
+- Vận dụng: học nơi đủ sáng, nghỉ mắt định kì, giữ khoảng cách đọc, hạn chế màn hình; điều tra cận thị: lập phiếu hỏi và khám thị lực định kì, tính tỉ lệ cận thị của lớp rồi đề xuất biện pháp.
 
 ## Ví dụ
 **Ví dụ 1.** Em hãy xác định các thành phần của một cung phản xạ khi chân bước phải vật nhọn và rụt lại.
 Bước 1. Xác định bộ phận tiếp nhận kích thích là các thụ thể cảm giác ở da bàn chân.
 Bước 2. Xung thần kinh theo đường truyền vào đến tủy sống là trung ương thần kinh xử lý thông tin.
 Bước 3. Tủy sống phát tín hiệu theo đường truyền ra đến cơ chân là bộ phận phản ứng để co cơ lại.
+**Ví dụ 2.** Một bạn nhìn bảng ở xa bị mờ nhưng đọc sách rõ. Bạn có thể bị tật gì và đeo kính gì?
+Bước 1. Nhìn gần rõ, nhìn xa mờ là biểu hiện của cận thị.
+Bước 2. Cần đi khám mắt và đeo kính phân kì theo chỉ định.
+
+**Ví dụ 3.** Mô tả đường đi của âm thanh vào tai.
+Bước 1. Âm qua vành tai, ống tai làm màng nhĩ rung.
+Bước 2. Rung động qua chuỗi xương nhỏ ở tai giữa tới ốc tai, rồi xung thần kinh theo dây thính giác về não.
 
 ## Dễ nhầm
 - Nhầm lẫn giữa não bộ là trung ương thần kinh với dây thần kinh chỉ làm nhiệm vụ dẫn truyền tín hiệu.
@@ -69,3 +102,19 @@ C. Sử dụng nhiều đồ uống chứa chất kích thích mạnh.
 D. Tiếp xúc với âm thanh cường độ cao trong thời gian dài.
 Đáp án: B
 Giải thích: Để hệ thần kinh khỏe mạnh, em cần ngủ đủ giấc, nghỉ ngơi hợp lý, giữ tinh thần thoải mái, tránh xa các chất kích thích và môi trường có tiếng ồn lớn gây hại.
+
+5. Bộ phận nào của mắt có tế bào thụ cảm ánh sáng?
+A. Giác mạc
+B. Đồng tử
+C. Thuỷ tinh thể
+D. Võng mạc
+Đáp án: D
+Giải thích: Võng mạc chứa tế bào nón và tế bào que thu nhận ánh sáng.
+
+6. Người bị cận thị cần đeo loại kính nào để nhìn xa rõ hơn?
+A. Kính hội tụ
+B. Kính râm
+C. Kính phân kì
+D. Kính lúp
+Đáp án: C
+Giải thích: Cận thị có ảnh rơi trước võng mạc, kính phân kì giúp ảnh rơi đúng trên võng mạc.

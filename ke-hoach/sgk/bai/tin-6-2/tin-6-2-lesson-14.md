@@ -35,10 +35,25 @@ Cuối năm, cả lớp muốn có một cuốn sổ lưu niệm: ảnh tập th
 
 **Tôn trọng mọi người.** Hỏi ý kiến trước khi dùng ảnh của bạn. Không ghi số điện thoại, địa chỉ nhà vào sổ nếu định chia sẻ trên mạng.
 
+**Bảng tiêu chí tự đánh giá sổ lưu niệm:**
+
+| Tiêu chí | Đạt khi |
+|---|---|
+| Đủ phần | Có bìa, giới thiệu, danh sách, kỉ niệm, sơ đồ, lời nhắn |
+| Nhất quán | Cùng phông chữ, màu tiêu đề |
+| Hình ảnh | Không méo, có chú thích |
+| Chính tả | Đã kiểm tra, không còn lỗi |
+| Tôn trọng | Đã xin phép khi dùng ảnh, không đưa thông tin riêng tư |
+
 ## Ví dụ
 **Ví dụ 1.** Nhóm 4 bạn chia việc: An làm bìa và giới thiệu, Bình làm bảng danh sách, Chi chọn ảnh và viết chú thích, Dũng vẽ sơ đồ tư duy và ghép tệp. Cả nhóm cùng đọc soát vào ngày cuối.
 
 **Ví dụ 2.** Ảnh chèn vào bị méo, mặt ai cũng dài ra. Nguyên nhân là kéo cạnh trên. Cách sửa: nhấn Ctrl + Z, rồi kéo ở góc ảnh để giữ đúng tỉ lệ.
+
+**Ví dụ 3.** Nhóm kiểm tra sổ và thấy: danh sách lớp dùng phông khác, ảnh chưa có chú thích, còn ba lỗi chính tả. Nhóm làm gì?
+Bước 1. Thống nhất phông chữ, áp dụng cho toàn tệp.
+Bước 2. Thêm chú thích cho từng ảnh.
+Bước 3. Chạy kiểm tra chính tả, sửa lỗi rồi lưu tệp.
 
 ## Dễ nhầm
 - Mỗi người dùng một phông chữ, ghép lại trông rời rạc.
@@ -81,3 +96,19 @@ C. Ghi mật khẩu tài khoản lớp
 D. Bỏ hết tên trường
 Đáp án: B
 Giải thích: Cần được đồng ý trước khi đăng ảnh người khác.
+
+5. Khi dùng ảnh của bạn trong sổ lưu niệm sẽ chia sẻ trên mạng, nhóm cần làm gì?
+A. Dùng ngay không cần hỏi
+B. Gắn kèm địa chỉ nhà của bạn
+C. Hỏi ý kiến bạn trước khi dùng
+D. Sửa ảnh cho khác đi
+Đáp án: C
+Giải thích: Cần xin phép và tôn trọng quyền riêng tư của bạn.
+
+6. Khâu nào cuối cùng trước khi in hoặc chia sẻ sổ lưu niệm?
+A. Đọc soát, sửa lỗi
+B. Vẽ phác cấu trúc
+C. Chia việc
+D. Chọn ảnh bìa
+Đáp án: A
+Giải thích: Đọc soát và sửa lỗi là bước cuối, giúp sản phẩm hoàn chỉnh.

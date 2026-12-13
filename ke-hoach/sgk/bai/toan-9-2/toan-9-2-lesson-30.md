@@ -29,6 +29,14 @@ Em hãy quan sát chiếc biển báo hình tam giác đều trên đường ph�
 - Công thức tính số đo mỗi góc trong của một đa giác đều $n$ cạnh là $\frac{(n - 2) \cdot 180^{\circ}}{n}$.
 - Tâm của đa giác đều là điểm cách đều tất cả các đỉnh và tất cả các cạnh của đa giác đó.
 
+**Phép quay.** Cho điểm $O$, góc $\alpha$ và chiều quay (cùng hoặc ngược chiều kim đồng hồ). Phép quay tâm $O$ góc $\alpha$ biến điểm $M$ thành điểm $M'$ sao cho $OM' = OM$ và $\widehat{MOM'} = \alpha$ theo chiều đã chọn. Phép quay giữ nguyên khoảng cách, nên ảnh của một hình là hình bằng nó. Để vẽ ảnh, em dùng thước đo góc dựng tia $OM'$, rồi lấy $M'$ trên tia sao cho $OM' = OM$; quay các đỉnh của hình rồi nối lại.
+
+**Phép quay giữ nguyên đa giác đều.** Đa giác đều $n$ cạnh tâm $O$ được giữ nguyên bởi các phép quay tâm $O$ với góc $k \cdot \frac{360^\circ}{n}$ ($k = 1, 2, \ldots$). Tam giác đều: $120^\circ$, $240^\circ$. Hình vuông: $90^\circ$, $180^\circ$, $270^\circ$. Lục giác đều: $60^\circ$, $120^\circ$, ..., $300^\circ$.
+
+**Tính đều trong tự nhiên, nghệ thuật, công nghệ.** Tổ ong là các lục giác đều; bông tuyết có sáu cánh giống nhau; hoa năm cánh và sao biển năm nhánh được giữ nguyên khi quay $72^\circ$; gạch lát hình vuông hoặc lục giác đều; bánh răng có các răng đặt đều quanh tâm. Sự lặp lại đều đặn tạo cảm giác cân đối, hài hoà nên được dùng nhiều trong hoa văn, kiến trúc. Hãy quan sát một bông hoa hoặc sao biển, đếm số cánh $n$ và kiểm tra góc quay $\frac{360^\circ}{n}$.
+
+**Hoạt động dự án (video).** Làm video ngắn $1$ đến $2$ phút: (1) giới thiệu đường tròn, tam giác vuông, đa giác đều; (2) quay hoặc chụp ví dụ trong tự nhiên và kiến trúc; (3) dùng GeoGebra mô phỏng phép quay một đa giác đều; (4) ghép, thêm lời thuyết minh. Mỗi nhóm viết kịch bản trước khi quay.
+
 ## Ví dụ
 **Ví dụ 1.** Tính số đo mỗi góc trong của một lục giác đều.
 Bước 1. Xác định số cạnh của lục giác đều là $n = 6$.
@@ -37,6 +45,12 @@ Bước 2. Áp dụng công thức, ta có số đo mỗi góc trong là $\frac{
 **Ví dụ 2.** Tính số đo mỗi góc trong của một hình vuông.
 Bước 1. Xác định số cạnh của hình vuông là $n = 4$.
 Bước 2. Áp dụng công thức, ta có số đo mỗi góc trong là $\frac{(4 - 2) \cdot 180^{\circ}}{4} = 90^{\circ}$.
+
+**Ví dụ 3.** Quay điểm $A$ cách tâm $O$ một khoảng $2$ cm, góc $90^\circ$ ngược chiều kim đồng hồ. Điểm ảnh $A'$ vẫn cách $O$ một khoảng $2$ cm và $\widehat{AOA'} = 90^\circ$.
+
+**Ví dụ 4.** Hình vuông có $n = 4$ nên góc quay nhỏ nhất giữ nguyên hình là $\frac{360^\circ}{4} = 90^\circ$.
+
+**Ví dụ 5.** Ngũ giác đều: $\frac{360^\circ}{5} = 72^\circ$, các phép quay giữ nguyên là $72^\circ$, $144^\circ$, $216^\circ$, $288^\circ$. Bánh răng có $12$ răng đặt đều có góc quay nhỏ nhất $\frac{360^\circ}{12} = 30^\circ$.
 
 ## Dễ nhầm
 - Nhầm lẫn giữa đa giác có các cạnh bằng nhau nhưng các góc không bằng nhau với đa giác đều.
@@ -77,3 +91,19 @@ C. 7
 D. 8
 Đáp án: B
 Giải thích: Gọi số cạnh là $n$, tổng số đo các góc trong là $(n - 2) \cdot 180^{\circ} = 720^{\circ}$, suy ra $n - 2 = 4$, vậy $n = 6$.
+
+5. Góc quay dương nhỏ nhất làm ngũ giác đều trùng với chính nó (quay quanh tâm) là
+A. $36^\circ$
+B. $60^\circ$
+C. $108^\circ$
+D. $72^\circ$
+Đáp án: D
+Giải thích: $\frac{360^\circ}{5} = 72^\circ$.
+
+6. Bánh răng có $12$ răng đặt đều quanh tâm. Góc quay nhỏ nhất làm bánh răng trùng với chính nó là
+A. $12^\circ$
+B. $24^\circ$
+C. $30^\circ$
+D. $36^\circ$
+Đáp án: C
+Giải thích: $\frac{360^\circ}{12} = 30^\circ$.

@@ -21,7 +21,17 @@ videos:
 - Áp dụng quy tắc chuyển vế và nhân để tìm nghiệm của phương trình.
 
 ## Kiến thức cần nhớ
-Em gặp một bài toán tính tiền mua sách mà chưa biết giá cụ thể, ta thường gọi ẩn số là x để thiết lập biểu thức. Phương trình bậc nhất một ẩn có dạng tổng quát là $ax + b = 0$, trong đó a và b là hai số đã cho trước, còn điều kiện quan trọng là hệ số $a \ khác \ 0$. Để tìm ra giá trị của ẩn số x, em áp dụng hai quy tắc quen thuộc. Quy tắc thứ nhất là chuyển vế, khi chuyển một hạng tử từ vế này sang vế kia của phương trình thì em phải đổi dấu hạng tử đó. Quy tắc thứ hai là nhân với một số khác không, khi nhân hoặc chia cả hai vế của phương trình với cùng một số khác không thì ta được phương trình mới tương đương. Em thực hiện lần lượt các bước này để đưa phương trình về dạng quen thuộc $ax = -b$ rồi tìm ra nghiệm số x bằng cách lấy $-b$ chia cho a. Quá trình giải toán đòi hỏi sự cẩn thận ở từng bước biến đổi dấu để không bị sai sót kết quả cuối cùng.
+Em gặp một bài toán tính tiền mua sách mà chưa biết giá cụ thể, ta thường gọi ẩn số là x để thiết lập biểu thức. Phương trình bậc nhất một ẩn có dạng tổng quát là $ax + b = 0$, trong đó a và b là hai số đã cho trước, còn điều kiện quan trọng là hệ số $a\ne0$. Để tìm ra giá trị của ẩn số x, em áp dụng hai quy tắc quen thuộc. Quy tắc thứ nhất là chuyển vế, khi chuyển một hạng tử từ vế này sang vế kia của phương trình thì em phải đổi dấu hạng tử đó. Quy tắc thứ hai là nhân với một số khác không, khi nhân hoặc chia cả hai vế của phương trình với cùng một số khác không thì ta được phương trình mới tương đương. Em thực hiện lần lượt các bước này để đưa phương trình về dạng quen thuộc $ax = -b$ rồi tìm ra nghiệm số x bằng cách lấy $-b$ chia cho a. Quá trình giải toán đòi hỏi sự cẩn thận ở từng bước biến đổi dấu để không bị sai sót kết quả cuối cùng.
+**Phương trình có ngoặc.** Bỏ ngoặc bằng tính chất phân phối, chú ý dấu. Sau đó chuyển các hạng tử chứa $x$ về một vế, các số về vế còn lại, thu gọn rồi giải.
+
+**Phương trình có mẫu số (mẫu là số).** Quy đồng rồi nhân hai vế với mẫu chung để khử mẫu. Nhớ nhân cả những hạng tử không có mẫu.
+
+**Đưa về dạng $ax+b=0$.** Sau khi biến đổi, ta được ba trường hợp.
+- $a\ne0$: có đúng một nghiệm $x=-\frac ba$.
+- $a=0$ và $b\ne0$: phương trình $0x+b=0$ vô nghiệm.
+- $a=0$ và $b=0$: phương trình $0x=0$ nghiệm đúng với mọi $x$, tức vô số nghiệm.
+
+**Kiểm tra.** Thay nghiệm vào phương trình ban đầu để chắc chắn đúng.
 
 ## Ví dụ
 **Ví dụ 1.** Giải phương trình $2x - 4 = 0$.
@@ -31,6 +41,15 @@ Bước 2. Em chia cả hai vế cho $2$, ta tìm được nghiệm số là $x 
 **Ví dụ 2.** Giải phương trình $3x + 6 = 0$.
 Bước 1. Em chuyển số $6$ sang vế phải và đổi dấu thành $-6$, ta có $3x = -6$.
 Bước 2. Em chia cả hai vế cho $3$, ta tìm được nghiệm số là $x = -2$.
+**Ví dụ 3.** Giải $2(x-1)+3=x+4$.
+- Bỏ ngoặc: $2x-2+3=x+4$, thu gọn $2x+1=x+4$.
+- Chuyển vế: $2x-x=4-1$, nên $x=3$. Thử: vế trái $2\cdot2+3=7$, vế phải $3+4=7$.
+**Ví dụ 4.** Giải $\dfrac{x+1}2-\dfrac{x-1}3=1$.
+- Nhân hai vế với $6$: $3(x+1)-2(x-1)=6$.
+- Bỏ ngoặc: $3x+3-2x+2=6$, thu gọn $x+5=6$, nên $x=1$.
+**Ví dụ 5.** Giải $2(x+1)=2x+5$ và $3(x-1)=3x-3$.
+- Phương trình thứ nhất: $2x+2=2x+5$ suy ra $0x=3$, vô nghiệm.
+- Phương trình thứ hai: $3x-3=3x-3$ luôn đúng, nên có vô số nghiệm.
 
 ## Dễ nhầm
 - Quên đổi dấu của số hạng khi chuyển vế từ bên này sang bên kia.
@@ -72,3 +91,17 @@ C. $a$ phải là một số khác không
 D. $a$ phải luôn luôn bằng một
 Đáp án: C
 Giải thích: Theo định nghĩa của phương trình bậc nhất một ẩn, dạng tổng quát là $ax + b = 0$ thì hệ số của ẩn số là $a$ bắt buộc phải khác không. Nếu $a = 0$ thì phương trình trở thành phương trình bậc không hoặc không còn chứa ẩn x theo dạng ban đầu.
+5. Nghiệm của phương trình $2(x-1)+3=x+4$ là gì?
+A. $x=1$
+B. $x=2$
+C. $x=5$
+D. $x=3$
+Đáp án: D
+Giải thích: $2x+1=x+4$ suy ra $x=3$.
+6. Phương trình $2(x+1)=2x+5$ có bao nhiêu nghiệm?
+A. Vô nghiệm
+B. Một nghiệm
+C. Hai nghiệm
+D. Vô số nghiệm
+Đáp án: A
+Giải thích: Rút gọn được $2x+2=2x+5$, tức $0x=3$, không có $x$ nào thoả mãn.

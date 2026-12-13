@@ -30,6 +30,19 @@ Một siêu thị gần nhà em có máy tính tiền, trang bán hàng trên m�
 
 **Nam và nữ đều phù hợp.** Nghề tin học cần tư duy logic, kiên trì và ham học, không phụ thuộc giới tính. Bà Margaret Hamilton từng dẫn dắt nhóm viết phần mềm bay cho tàu Apollo lên Mặt Trăng.
 
+**Nêu ý kiến cá nhân (thích hay không) về một nhóm nghề.** Cách làm: chọn một nhóm nghề; nêu rõ thích hoặc chưa thích; giải thích bằng ít nhất hai lí do (sở thích, năng lực, giá trị, điều kiện).
+
+Mẫu: "Em thích nhóm nghề phân tích dữ liệu vì em thích Toán, thích tìm quy luật trong số liệu và kiên nhẫn làm việc với bảng tính."
+Mẫu: "Em chưa thích nhóm nghề quản trị mạng vì em ngại làm việc với thiết bị phần cứng, nhưng em hiểu nghề này rất cần cho trường học."
+
+**Tìm hiểu công việc ở công ty công nghệ qua Internet:**
+1. Vào trang web chính thức của công ty, tìm mục Tuyển dụng hoặc Giới thiệu.
+2. Đọc mô tả vị trí: tên, việc phải làm, kĩ năng yêu cầu.
+3. Ghi vào phiếu và so với bản thân.
+4. Kiểm tra thông tin từ hai nguồn; thận trọng với tin tuyển dụng lừa đảo, đòi tiền đặt cọc.
+
+**Phiếu mẫu:** Tên công ty | Vị trí | Công việc chính | Kĩ năng cần có | Em đã có | Em cần học thêm.
+
 ## Ví dụ
 **Ví dụ 1.** Hà hay làm áp phích cho lớp bằng phần mềm vẽ. Tú thích tự viết trò chơi và tìm cách cho nó chạy nhanh hơn. Mỗi bạn hợp hướng nào?
 Bước 1. Xem bạn dùng công cụ có sẵn hay tạo ra công cụ mới.
@@ -39,6 +52,11 @@ Bước 2. Hà dùng phần mềm có sẵn để tạo hình ảnh, gần với
 Bước 1. Đọc mục tuyển dụng trên trang web chính thức của bệnh viện.
 Bước 2. Ghi lại vị trí, việc phải làm, kĩ năng cần có.
 Bước 3. Xếp vào nhóm nghề. Người giữ cho máy tính các khoa luôn kết nối được thuộc nhóm quản trị mạng. Người thống kê số ca bệnh theo tháng thuộc nhóm phân tích dữ liệu.
+
+**Ví dụ 3.** Em tìm hiểu một công ty phát triển phần mềm và điền phiếu.
+Bước 1. Công ty: một công ty phần mềm trong nước (ghi tên theo trang chính thức em xem).
+Bước 2. Vị trí: lập trình viên; công việc: viết và kiểm thử chương trình.
+Bước 3. Kĩ năng: tư duy logic, một ngôn ngữ lập trình, làm việc nhóm. Em đã có: logic; cần học thêm: lập trình.
 
 ## Dễ nhầm
 - Nghĩ chỉ công ti phần mềm mới cần người làm tin học. Ngân hàng, bệnh viện, trường học, nhà máy đều cần.
@@ -81,3 +99,19 @@ C. Đúng, vì chưa có phụ nữ nào thành công trong ngành phần mềm
 D. Không đúng, vì lập trình viên nữ không cần học thuật toán
 Đáp án: A
 Giải thích: Năng lực làm nghề tin học đến từ rèn luyện, không phụ thuộc giới tính. Margaret Hamilton là một ví dụ. Phương án D sai vì ai làm lập trình cũng cần hiểu thuật toán.
+
+5. Khi tìm hiểu công việc ở công ty công nghệ, nguồn nào đáng tin hơn?
+A. Trang web chính thức của công ty
+B. Tin nhắn người lạ hứa lương cao
+C. Tin đồn không rõ nguồn
+D. Quảng cáo đòi đặt cọc tiền
+Đáp án: A
+Giải thích: Thông tin chính thức đáng tin hơn tin đồn hoặc tin có dấu hiệu lừa đảo.
+
+6. Khi nêu ý kiến thích hay không thích một nhóm nghề, điều quan trọng là gì?
+A. Chỉ nói thích hay không
+B. Nêu rõ ý kiến và giải thích lí do
+C. Nghe theo mọi người
+D. Không cần lí do
+Đáp án: B
+Giải thích: Ý kiến có lí do cho thấy em hiểu bản thân và nghề.

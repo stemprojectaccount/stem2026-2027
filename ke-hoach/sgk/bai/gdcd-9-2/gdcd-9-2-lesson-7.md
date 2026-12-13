@@ -23,12 +23,36 @@ Khi em phải chuyển đến một ngôi trường mới hoặc đối mặt v�
 - Người biết thích ứng thường chủ động học hỏi kỹ năng mới, không nản lòng trước thất bại và luôn nhìn nhận vấn đề theo hướng tích cực.
 - Rèn luyện tính linh hoạt giúp em nhanh chóng hòa nhập với môi trường sống, học tập và tạo dựng được nhiều mối quan hệ tốt đẹp.
 
+**Những thay đổi có thể xảy ra trong cuộc sống:**
+
+| Thay đổi | Ví dụ |
+|---|---|
+| Cơ thể, tâm sinh lí | Tuổi dậy thì: thay đổi chiều cao, giọng nói, cảm xúc dễ dao động |
+| Học tập | Lên cấp 3, học môn mới, thi vào lớp 10 |
+| Nơi ở | Chuyển nhà, chuyển trường |
+| Gia đình | Gia đình khó khăn, bố mẹ đi làm xa, có thêm em bé |
+| Thiên tai, dịch bệnh | Bão, lũ, phải đi sơ tán, học trực tuyến |
+
+**Cách thích ứng:** nhận ra thay đổi và cảm xúc của mình; tìm hiểu thông tin; đặt mục tiêu nhỏ; xin giúp đỡ; chăm sóc sức khoẻ.
+**Tự đánh giá:** em chấm từ 1 đến 5 xem mình có giữ bình tĩnh, tìm hiểu, nhờ giúp đỡ, đặt mục tiêu mới, giữ nếp sinh hoạt không. Điểm thấp ở mục nào thì tập mục đó.
+
 ## Ví dụ
 **Ví dụ 1.** Nam phải chuyển về sống ở một tỉnh thành khác và thay đổi trường học vào giữa năm học. Ban đầu, Nam buồn bã và không muốn giao tiếp với ai trong lớp mới. Sau đó, Nam tự nhủ phải mạnh mẽ hơn, chủ động chào hỏi các bạn và tham gia câu lạc bộ bóng đá của trường. Nhờ vậy, Nam đã nhanh chóng có thêm nhiều bạn mới và kết quả học tập dần tiến bộ.
 Bước 1. Xác định sự thay đổi trong cuộc sống.
 Bước 2. Chấp nhận thực tế và giữ tinh thần lạc quan.
 Bước 3. Tìm kiếm sự hỗ trợ từ thầy cô, gia đình và bạn bè.
 Bước 4. Hành động thiết thực để hòa nhập với môi trường mới.
+
+**Ví dụ 2.** Hà sắp lên lớp 10, lo vì trường mới, bạn mới, học khó hơn. Hà thích ứng thế nào?
+Bước 1. Gọi tên cảm xúc: lo lắng là bình thường.
+Bước 2. Tìm hiểu: xem chương trình, nội quy, đường đi, kết bạn với một vài bạn trước khi vào học.
+Bước 3. Đặt mục tiêu 1 tháng đầu: làm quen thời khoá biểu, hỏi thầy cô khi chưa hiểu bài.
+Bước 4. Tự đánh giá cuối tháng và điều chỉnh.
+
+**Ví dụ 3.** Lan thấy mình dễ cáu và hay xấu hổ vì thay đổi tuổi dậy thì. Lan nên làm gì?
+Bước 1. Hiểu đây là thay đổi bình thường của cơ thể.
+Bước 2. Tìm hiểu qua thầy cô, mẹ hoặc sách đáng tin; giữ vệ sinh, ngủ đủ.
+Bước 3. Chia sẻ với người tin cậy, không tự trách.
 
 ## Dễ nhầm
 - Nhầm lẫn giữa việc thích ứng linh hoạt với việc buông xuôi, phó mặc cho hoàn cảnh.
@@ -70,3 +94,19 @@ C. Cố chấp làm theo cách cũ dù hoàn cảnh đã thay đổi.
 D. Đổ lỗi cho người khác khi gặp sự việc không như ý.
 Đáp án: B
 Giải thích: Giữ thái độ lạc quan và chủ động tìm giải pháp mới là hành động tích cực giúp em rèn luyện khả năng thích ứng hiệu quả.
+
+5. Thay đổi nào là thay đổi do thiên tai?
+A. Em lớn lên và cao thêm
+B. Em lên cấp 3
+C. Em phải đi sơ tán vì bão lớn
+D. Em được thêm em bé
+Đáp án: C
+Giải thích: Sơ tán vì bão là thay đổi do thiên tai gây ra.
+
+6. Khi sắp lên cấp 3, việc làm nào giúp em thích ứng tốt?
+A. Tìm hiểu trường mới, nội quy, đặt mục tiêu nhỏ và kết bạn
+B. Không quan tâm vì chưa tới
+C. Lo lắng và không chuẩn bị gì
+D. Chỉ chơi để quên lo
+Đáp án: A
+Giải thích: Tìm hiểu và chuẩn bị giúp em bớt lo và hoà nhập nhanh.

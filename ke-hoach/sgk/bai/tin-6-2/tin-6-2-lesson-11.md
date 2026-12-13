@@ -31,6 +31,18 @@ Muốn định dạng một đoạn, chỉ cần đặt con trỏ vào đoạn �
 
 **In văn bản:** vào File, chọn Print. Xem trước hình trang in, chọn máy in, số bản, các trang cần in rồi bấm Print. Nhớ xem trước để khỏi tốn giấy.
 
+**Tổng hợp các chức năng đặc trưng của phần mềm soạn thảo văn bản:**
+
+| Chức năng | Công dụng | Cách làm |
+|---|---|---|
+| Soạn thảo, sửa | Gõ, xoá, chép, di chuyển nội dung | Gõ phím, Ctrl + C, Ctrl + V |
+| Định dạng | Phông, cỡ, căn lề | Thẻ Home |
+| Chèn ảnh | Minh hoạ cho văn bản | Insert, Pictures |
+| Chèn bảng | Trình bày dữ liệu theo hàng, cột | Insert, Table |
+| Kiểm tra chính tả | Gạch chân đỏ, gợi ý sửa lỗi | Thẻ Review, Spelling |
+| Tìm và thay thế | Tìm từ, sửa hàng loạt | Ctrl + F, Ctrl + H |
+| Lưu, in | Lưu tệp, in giấy | File, Save/Print |
+
 ## Ví dụ
 **Ví dụ 1.** Trình bày giấy mời họp lớp.
 Bước 1. Gõ xong toàn bộ nội dung.
@@ -39,6 +51,12 @@ Bước 3. Đặt các đoạn nội dung căn đều hai bên, thụt dòng đ�
 Bước 4. Dòng ngày tháng căn phải. Xem trước rồi in.
 
 **Ví dụ 2.** Bảng có nhiều cột bị tràn khỏi trang đứng. Đổi hướng trang sang ngang là đủ chỗ mà không phải giảm cỡ chữ.
+
+**Ví dụ 3.** Em làm bài báo cáo ngắn về Trái Đất. Chức năng nào cần dùng?
+Bước 1. Gõ nội dung và định dạng tiêu đề.
+Bước 2. Chèn ảnh Trái Đất, chèn bảng thông tin.
+Bước 3. Kiểm tra chính tả, tìm và sửa các từ sai hàng loạt.
+Bước 4. Lưu tệp rồi in.
 
 ## Dễ nhầm
 - Nhấn phím cách nhiều lần để đưa tiêu đề vào giữa. Hãy dùng nút căn giữa.
@@ -81,3 +99,19 @@ C. Để văn bản được lưu hai lần
 D. Để phát hiện lỗi trình bày và đỡ tốn giấy
 Đáp án: D
 Giải thích: Hình xem trước cho thấy trang giấy sẽ ra sao, có lỗi thì sửa ngay.
+
+5. Muốn sửa cùng một từ sai ở nhiều chỗ trong bài, em dùng chức năng nào?
+A. Chèn bảng
+B. Kiểm tra chính tả
+C. Tìm và thay thế
+D. In văn bản
+Đáp án: C
+Giải thích: Tìm và thay thế (Replace) đổi từ này thành từ khác ở nhiều vị trí.
+
+6. Chức năng nào giúp phát hiện từ gõ sai và gợi ý sửa?
+A. Chèn ảnh
+B. Kiểm tra chính tả
+C. Căn lề
+D. Đổi khổ giấy
+Đáp án: B
+Giải thích: Kiểm tra chính tả đánh dấu lỗi và gợi ý cách sửa.

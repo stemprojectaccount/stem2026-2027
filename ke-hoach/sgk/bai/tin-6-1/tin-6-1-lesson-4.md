@@ -30,6 +30,20 @@ Phòng tin học có 30 máy nhưng chỉ một máy in. Nhờ các máy đượ
 
 **Có dây và không dây.** Kết nối có dây dùng cáp, thường ổn định hơn nhưng vướng dây. Kết nối không dây dùng sóng, ví dụ Wi-Fi, di chuyển dễ dàng nhưng sóng yếu khi ở xa hoặc bị tường chắn.
 
+**Ví dụ cụ thể mạng không dây tiện hơn mạng có dây:**
+- Điện thoại, máy tính xách tay di chuyển trong nhà mà vẫn vào mạng được.
+- Quán cà phê, thư viện: nhiều người cùng dùng Wi-Fi, không cần kéo dây tới từng bàn.
+- Nhà thuê, văn phòng tạm: không phải khoan tường đi dây.
+Mạng có dây ổn định hơn khi cần truyền nhiều dữ liệu, ví dụ máy tính cố định trong phòng máy.
+
+**Tên các thiết bị mạng cơ bản:**
+
+| Thiết bị | Tên tiếng Anh | Công dụng |
+|---|---|---|
+| Bộ chuyển mạch | Switch | Nối nhiều máy trong một mạng cục bộ bằng dây, chuyển dữ liệu đến đúng máy |
+| Điểm truy cập không dây | Access Point | Phát sóng Wi-Fi cho thiết bị không dây kết nối vào mạng |
+| Bộ định tuyến | Router | Nối mạng trong nhà, trường với Internet, chọn đường đi cho dữ liệu |
+
 ## Ví dụ
 **Ví dụ 1.** Nhà Minh có một máy tính bàn cắm cáp, hai điện thoại và một ti vi dùng Wi-Fi, cùng nối vào một bộ định tuyến. Hãy phân loại.
 Bước 1. Máy tính bàn, điện thoại, ti vi là thiết bị đầu cuối.
@@ -37,6 +51,11 @@ Bước 2. Bộ định tuyến và dây cáp là thiết bị kết nối.
 Bước 3. Trình duyệt, ứng dụng nhắn tin trên các máy là phần mềm.
 
 **Ví dụ 2.** Lớp 6A để ảnh tham quan trong thư mục dùng chung. Các bạn mở xem từ máy của mình. Đây là lợi ích chia sẻ dữ liệu.
+
+**Ví dụ 3.** Trường em có một phòng máy 30 máy nối dây, một sân trường có Wi-Fi. Cần thiết bị nào?
+Bước 1. Nối 30 máy trong phòng bằng dây: cần Switch.
+Bước 2. Phát Wi-Fi ra sân: cần Access Point.
+Bước 3. Nối cả mạng trường ra Internet: cần Router.
 
 ## Dễ nhầm
 - Nghĩ phải có Internet mới là mạng máy tính. Các máy trong phòng tin học nối với nhau đã là một mạng.
@@ -79,3 +98,19 @@ C. Vì phần mềm mạng bị xoá
 D. Vì sóng yếu đi khi ở xa và bị vật cản
 Đáp án: D
 Giải thích: Wi-Fi truyền bằng sóng, khoảng cách và tường làm sóng yếu.
+
+5. Thiết bị nào phát sóng Wi-Fi cho điện thoại kết nối vào mạng?
+A. Switch
+B. Access Point
+C. Dây cáp
+D. Máy in
+Đáp án: B
+Giải thích: Access Point (điểm truy cập không dây) phát sóng để thiết bị không dây vào mạng.
+
+6. Tình huống nào cho thấy mạng không dây tiện hơn mạng có dây?
+A. Máy tính bàn cố định trong phòng
+B. Máy in đặt cạnh máy tính
+C. Em vừa đi trong nhà vừa dùng điện thoại xem bài giảng
+D. Hai máy đặt sát nhau nối bằng dây ngắn
+Đáp án: C
+Giải thích: Di chuyển trong nhà mà vẫn vào mạng là ưu thế của mạng không dây.

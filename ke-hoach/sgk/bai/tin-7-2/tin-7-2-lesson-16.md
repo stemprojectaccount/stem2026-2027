@@ -33,6 +33,16 @@ Dãy có $n$ số thì cần nhiều nhất $n - 1$ vòng, vì khi các số kh�
 
 **Chia bài toán thành việc nhỏ hơn.** Việc sắp xếp cả dãy được chia thành nhiều vòng. Mỗi vòng chỉ lo đưa một số về đúng chỗ. Việc nhỏ thì dễ hiểu, dễ làm và dễ tìm lỗi.
 
+**Ý nghĩa của việc chia bài toán thành bài toán nhỏ hơn:**
+- Việc nhỏ dễ hiểu, dễ làm, dễ kiểm tra hơn.
+- Nhiều người cùng làm các phần khác nhau.
+- Dễ tìm và sửa lỗi ở phần nhỏ.
+- Dùng lại được lời giải của phần nhỏ cho bài khác.
+
+**Ví dụ chia bài toán:**
+- Làm bài trình chiếu: chọn chủ đề, tìm tài liệu, viết nội dung, chọn hình ảnh, thiết kế trang, kiểm tra.
+- Tổ chức sự kiện lớp: lập danh sách việc, phân công, chuẩn bị đồ, tập văn nghệ, tổng duyệt.
+
 ## Ví dụ
 **Ví dụ 1.** Xếp dãy 5, 3, 8, 2 tăng dần bằng sắp xếp nổi bọt.
 
@@ -46,6 +56,11 @@ Dãy có $n$ số thì cần nhiều nhất $n - 1$ vòng, vì khi các số kh�
 Bước 1. Số nhỏ nhất là 2, đổi chỗ với 5, được 2, 3, 8, 5.
 Bước 2. Trong 3, 8, 5, số nhỏ nhất là 3, đã đúng chỗ.
 Bước 3. Trong 8, 5, số nhỏ nhất là 5, đổi chỗ với 8, được 2, 3, 5, 8.
+
+**Ví dụ 3.** Chia bài toán "Tổ chức buổi liên hoan lớp" thành việc nhỏ.
+Bước 1. Chọn thời gian, địa điểm.
+Bước 2. Chia nhóm: nhóm đồ ăn, nhóm trang trí, nhóm văn nghệ.
+Bước 3. Mỗi nhóm lập danh sách việc cụ thể và hạn hoàn thành; ngày cuối tổng duyệt.
 
 ## Dễ nhầm
 - Nghĩ duyệt một vòng là xong. Mỗi vòng chỉ chắc chắn đưa một số về đúng chỗ.
@@ -88,3 +103,19 @@ C. Vì danh sách chưa xếp thì không thể tìm được
 D. Vì khi đó dùng được tìm kiếm nhị phân rất nhanh
 Đáp án: D
 Giải thích: Danh sách chưa xếp vẫn tìm tuần tự được, nhưng chậm hơn tìm kiếm nhị phân.
+
+5. Lợi ích nào của việc chia bài toán lớn thành các bài toán nhỏ?
+A. Làm việc phức tạp hơn
+B. Dễ làm, dễ kiểm tra và dễ chia việc cho nhiều người
+C. Không cần kiểm tra kết quả
+D. Chỉ một người làm được
+Đáp án: B
+Giải thích: Việc nhỏ dễ hiểu, dễ kiểm tra và có thể chia cho nhiều người.
+
+6. Khi làm bài trình chiếu, việc nào nên làm trước?
+A. Chọn hiệu ứng
+B. Chọn chủ đề và tìm tài liệu
+C. In bài
+D. Nộp bài
+Đáp án: B
+Giải thích: Phải có chủ đề và tài liệu rồi mới thiết kế và trình bày được.

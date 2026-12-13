@@ -39,6 +39,20 @@ Một bạn trong lớp bị ghép mặt vào bức ảnh chế giễu. Ảnh đ
 
 Ranh giới không phải lúc nào cũng tách bạch. Một lời bình luận thô tục là thiếu văn hoá, nếu xúc phạm nặng nề người khác thì còn vi phạm pháp luật.
 
+**Nội dung chính của Luật Công nghệ thông tin (bản năm 2006, nay được thay bằng Luật Chuyển đổi số) và nghị định về dịch vụ Internet:**
+- Luật Công nghệ thông tin bảo vệ quyền sở hữu trí tuệ với sản phẩm, phần mềm, nội dung số; cấm sao chép, phát tán trái phép.
+- Cấm tạo, đăng, truyền thông tin sai sự thật, xúc phạm danh dự, nhân phẩm, kích động bạo lực hoặc đồi truỵ.
+- Cấm xâm nhập trái phép, phá hoại hệ thống thông tin, phát tán virus.
+- Nghị định của Chính phủ về quản lí, cung cấp, sử dụng dịch vụ Internet và thông tin trên mạng quy định người dùng và doanh nghiệp phải chấp hành pháp luật khi đăng, chia sẻ nội dung, bảo vệ thông tin cá nhân người dùng, không lợi dụng mạng để vi phạm pháp luật.
+
+**Khía cạnh pháp lí của sở hữu, sử dụng, trao đổi thông tin:**
+
+| Khía cạnh | Quy tắc cần nhớ |
+|---|---|
+| Sở hữu | Người tạo ra nội dung (bài viết, ảnh, video) có quyền tác giả; thông tin cá nhân thuộc về người đó |
+| Sử dụng | Chỉ dùng khi được phép hoặc theo giấy phép; ghi nguồn khi trích |
+| Trao đổi | Không phát tán thông tin sai, xúc phạm; không chia sẻ dữ liệu cá nhân của người khác khi chưa được đồng ý |
+
 ## Ví dụ
 **Ví dụ 1.** Xử lí tình huống ghép ảnh ở trên.
 Bước 1. Xác định quyền bị xâm phạm: quyền đối với hình ảnh, danh dự.
@@ -49,6 +63,11 @@ Bước 3. Hành động: chụp lại làm bằng chứng, yêu cầu gỡ ản
 Bước 1. Kiểm tra bài hát có được phép dùng không.
 Bước 2. Nếu không rõ, chọn nhạc mà tác giả cho phép dùng miễn phí.
 Bước 3. Ghi tên tác giả, nguồn nhạc ở cuối video.
+
+**Ví dụ 3.** Em đăng lại ảnh của một nhiếp ảnh gia lên trang cá nhân kèm dòng chữ "ảnh của em". Đúng hay sai về pháp lí?
+Bước 1. Ảnh có quyền tác giả thuộc về người chụp.
+Bước 2. Nhận ảnh của người khác là của mình là vi phạm quyền tác giả và không trung thực.
+Bước 3. Cách đúng: xin phép hoặc chọn ảnh cho phép dùng tự do, ghi rõ tên tác giả, nguồn.
 
 ## Dễ nhầm
 - Nghĩ rằng dùng tài khoản ẩn danh thì không ai tìm ra. Cơ quan chức năng vẫn có thể truy tìm người vi phạm.
@@ -91,3 +110,19 @@ C. Đó chỉ là chuyện đùa nên không ai bị ảnh hưởng
 D. Đó là lỗi của trang mạng, không phải của Nam
 Đáp án: A
 Giải thích: Ẩn danh không xoá bỏ trách nhiệm. Lời lẽ xúc phạm người khác trên mạng có thể bị xử phạt theo quy định.
+
+5. Điều nào là khía cạnh pháp lí khi trao đổi thông tin trên mạng?
+A. Không được phát tán thông tin sai sự thật, xúc phạm người khác
+B. Có thể đăng mọi thứ miễn thích
+C. Chỉ quan tâm số lượt xem
+D. Chia sẻ thông tin cá nhân người khác cho mọi người
+Đáp án: A
+Giải thích: Pháp luật cấm phát tán thông tin sai, xúc phạm và lộ dữ liệu cá nhân.
+
+6. Em muốn dùng ảnh của người khác trong sản phẩm số công khai. Cách làm đúng?
+A. Cắt tên tác giả đi
+B. Nhận là ảnh của mình
+C. Dùng luôn không cần hỏi
+D. Xin phép hoặc dùng ảnh cho phép dùng tự do và ghi nguồn
+Đáp án: D
+Giải thích: Tôn trọng quyền tác giả là nghĩa vụ pháp lí.

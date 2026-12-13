@@ -28,11 +28,32 @@ Khi nhận tin nhắn chưa rõ đúng sai, em kiểm tra nguồn trước khi c
 - Đăng ảnh, thông tin cá nhân của người khác cần được đồng ý.
 - Gặp nội dung xấu hoặc bị bắt nạt: không đáp trả, lưu bằng chứng, báo cáo, nhờ người lớn tin cậy.
 
+**Biểu hiện vi phạm đạo đức, pháp luật, thiếu văn hoá khi dùng thiết bị số:**
+- Thu âm, quay phim, chụp ảnh khi không được phép: ghi âm cuộc trò chuyện riêng, quay lén bạn trong lớp, chụp ảnh ở nơi cấm (bảo tàng, phòng thi). Pháp luật bảo vệ quyền riêng tư và quyền đối với hình ảnh của mỗi người; dùng hình ảnh người khác phải được đồng ý.
+- Vi phạm bản quyền: tải phim, nhạc, phần mềm lậu; chép bài của người khác mà không ghi nguồn; dùng ảnh có bản quyền vào sản phẩm đăng công khai. Luật Sở hữu trí tuệ bảo hộ quyền tác giả.
+- Phát tán tin giả, lời lẽ xúc phạm trên mạng: vi phạm Luật An ninh mạng và nội quy nhà trường.
+
+**Danh sách tự kiểm tra sản phẩm số em tạo ra:**
+- Nội dung: đúng sự thật, không xúc phạm ai, không có nội dung bạo lực, phản cảm.
+- Hình ảnh, âm thanh: có sự đồng ý của người trong ảnh; không dùng ảnh bản quyền khi chưa được phép.
+- Nguồn trích dẫn: ghi tên tác giả, tên nguồn, ngày truy cập.
+- Giấy phép: ưu tiên ảnh, nhạc cho phép dùng tự do và ghi rõ nguồn.
+
 ## Ví dụ
 **Ví dụ 1.** Một bài đăng chê ngoại hình bạn cùng lớp.
 Bước 1. Em nhận ra đây là hành vi thiếu văn hoá, gây tổn thương.
 Bước 2. Em không thích, không bình luận, không chuyển tiếp.
 Bước 3. Em báo cáo bài đăng, động viên bạn và báo thầy cô nếu việc bắt nạt tiếp diễn.
+
+**Ví dụ 2.** Em làm video giới thiệu trường và muốn dùng một bài hát nổi tiếng làm nhạc nền, đăng lên mạng. Kiểm tra thế nào?
+Bước 1. Bài hát có bản quyền: dùng công khai cần được phép.
+Bước 2. Chọn nhạc được cho phép dùng tự do hoặc xin phép chủ sở hữu.
+Bước 3. Ghi nguồn nhạc trong phần mô tả video.
+
+**Ví dụ 3.** Bạn quay lén một bạn khác nói chuyện riêng rồi gửi vào nhóm lớp. Giải thích.
+Bước 1. Quay lén là xâm phạm quyền riêng tư.
+Bước 2. Gửi vào nhóm lan truyền làm bạn bị tổn thương.
+Bước 3. Cách đúng: xoá video, xin lỗi bạn, hỏi ý kiến trước khi quay.
 
 ## Dễ nhầm
 - Chỉ không nói tục là đủ văn hoá số. Còn cần tôn trọng riêng tư, bản quyền, kiểm chứng thông tin.
@@ -75,3 +96,19 @@ C. Hỏi ý kiến bạn trước khi đăng ảnh chung.
 D. Dùng phần mềm lậu để tránh trả phí.
 Đáp án: D
 Giải thích: Dùng phần mềm lậu là vi phạm bản quyền, trái đạo đức và pháp luật.
+
+5. Hành vi nào vi phạm quyền riêng tư và đạo đức?
+A. Quay lén bạn nói chuyện riêng rồi gửi vào nhóm
+B. Xin phép bạn rồi chụp ảnh chung
+C. Ghi nguồn khi trích dẫn
+D. Dùng nhạc được phép dùng tự do
+Đáp án: A
+Giải thích: Quay lén và lan truyền xâm phạm quyền riêng tư của bạn.
+
+6. Trước khi đăng sản phẩm số của em lên mạng, mục nào cần kiểm tra?
+A. Chỉ màu nền
+B. Chỉ tên tệp
+C. Chỉ số lượng hình ảnh
+D. Nội dung đúng sự thật, có xin phép, có ghi nguồn
+Đáp án: D
+Giải thích: Cần kiểm tra nội dung, sự đồng ý và nguồn trích dẫn.

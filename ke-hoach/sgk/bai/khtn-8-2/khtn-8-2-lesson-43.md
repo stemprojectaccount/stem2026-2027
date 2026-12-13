@@ -24,11 +24,20 @@ Quần xã sinh vật là tập hợp các quần thể sinh vật thuộc nhi�
 - Loài ưu thế là loài đóng vai trò quan trọng trong quần xã do số lượng nhiều hoặc sinh khối lớn.
 - Loài đặc trưng là loài chỉ có ở một quần xã nào đó hoặc có số lượng nhiều hơn hẳn các loài khác.
 - Mối quan hệ giữa các loài gồm hỗ trợ như cộng sinh, hợp tác và đối kháng như cạnh tranh, ký sinh, sinh vật ăn sinh vật khác.
+**Biện pháp bảo vệ đa dạng sinh học**
+- Thành lập và quản lí khu bảo tồn (vườn quốc gia, khu bảo tồn thiên nhiên) để giữ nguyên nơi sống của nhiều loài.
+- Chống săn bắt, buôn bán trái phép động vật hoang dã và khai thác quá mức tài nguyên.
+- Trồng rừng, phục hồi rừng, bảo vệ rừng đầu nguồn, rừng ngập mặn.
+- Kiểm soát loài ngoại lai xâm hại, hạn chế ô nhiễm môi trường.
+- Tuyên truyền, giáo dục để mọi người cùng tham gia bảo vệ thiên nhiên. Học sinh có thể tham gia trồng cây, không mua bán, săn bắt động vật hoang dã, nhặt rác.
 
 ## Ví dụ
 **Ví dụ 1.** Xác định loài ưu thế trong một khu rừng thông.
 Bước 1. Quan sát không gian sống và thống kê các loài sinh vật chủ yếu có trong khu rừng đó.
 Bước 2. Nhận thấy cây thông chiếm sinh khối lớn nhất và tạo ra điều kiện sống cho các loài khác, vậy cây thông là loài ưu thế.
+**Ví dụ 2.** Vì sao lập vườn quốc gia giúp bảo vệ đa dạng sinh học?
+Bước 1. Vườn quốc gia giữ nguyên rừng và nơi sống của nhiều loài.
+Bước 2. Việc săn bắt, khai thác được kiểm soát nên nhiều loài, trong đó có loài quý hiếm, được bảo vệ.
 
 ## Dễ nhầm
 - Nhầm lẫn giữa quần thể sinh vật chỉ gồm các cá thể cùng một loài với quần xã sinh vật bao gồm nhiều loài khác nhau.
@@ -70,3 +79,19 @@ C. Sự có mặt của loài ưu thế trong sinh cảnh.
 D. Sự xuất hiện của loài đặc trưng cho khu vực.
 Đáp án: B
 Giải thích: Tỷ lệ đực cái là đặc trưng cấu trúc của quần thể sinh vật, không phải là đặc trưng cấu trúc của toàn bộ quần xã sinh vật.
+
+5. Biện pháp nào sau đây giúp bảo vệ đa dạng sinh học?
+A. Thành lập khu bảo tồn và trồng rừng
+B. Mở rộng chặt phá rừng lấy gỗ
+C. Săn bắt động vật hoang dã làm thực phẩm
+D. Thả nhiều loài ngoại lai vào hồ tự nhiên
+Đáp án: A
+Giải thích: Khu bảo tồn và trồng rừng giữ nơi sống, bảo vệ nhiều loài.
+
+6. Học sinh THCS có thể làm gì để bảo vệ đa dạng sinh học?
+A. Mua bán động vật hoang dã làm thú cưng
+B. Xả rác xuống sông
+C. Không săn bắt, mua bán động vật hoang dã và tham gia trồng cây
+D. Bẻ cành, hái hoa ở vườn quốc gia
+Đáp án: C
+Giải thích: Không tham gia mua bán, săn bắt và tham gia trồng cây là những việc làm phù hợp, góp phần bảo vệ thiên nhiên.

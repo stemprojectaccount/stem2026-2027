@@ -21,6 +21,19 @@ Em có thấy cơ thể mình giống như một nhà máy luôn cần lọc s�
 - Thận là cơ quan quan trọng nhất, giữ lại các chất dinh dưỡng và nước cần thiết, đồng thời thải bỏ ure, axit uric và các chất thừa.
 - Một số bệnh thường gặp là sỏi thận, viêm đường tiết đường tiểu và suy thận.
 - Cách bảo vệ hệ bài tiết là uống đủ nước mỗi ngày, không nhịn tiểu, ăn uống lành mạnh và giữ vệ sinh sạch sẽ.
+**Cấu tạo của thận**
+- Thận có ba vùng: vỏ thận (có cầu thận và phần đầu ống thận), tuỷ thận (các ống góp, ống thận) và bể thận (thu nước tiểu rồi chuyển xuống ống dẫn nước tiểu).
+- Đơn vị chức năng của thận gồm cầu thận (búi mao mạch), nang cầu thận và ống thận. Mỗi quả thận có khoảng một triệu đơn vị chức năng.
+- Quá trình tạo nước tiểu: lọc máu ở cầu thận (tạo nước tiểu đầu); tái hấp thu ở ống thận (giữ lại nước, glucose, muối cần thiết); bài tiết thêm một số chất ở ống thận, tạo nước tiểu chính thức. Nước tiểu theo bể thận, ống dẫn nước tiểu, bóng đái rồi ra ngoài qua ống đái.
+
+**Bệnh thận**
+- Sỏi thận: muối khoáng kết tinh thành sỏi, do uống ít nước, ăn mặn, nhịn tiểu lâu. Viêm thận, viêm đường tiết niệu: do vi khuẩn; giữ vệ sinh cơ thể, không nhịn tiểu, uống đủ nước.
+- Dự án điều tra bệnh thận ở trường và địa phương: lập phiếu hỏi thói quen uống nước, nhịn tiểu, tiền sử sỏi hoặc viêm; thu thập, tính tỉ lệ, rút ra nguyên nhân và đề xuất cách phòng; không hỏi chi tiết riêng tư.
+
+**Thành tựu ghép thận và chạy thận nhân tạo**
+- Ghép thận: lấy một quả thận khoẻ của người cho (người sống hoặc người đã mất theo quy định) ghép cho người suy thận; người nhận phải dùng thuốc để cơ thể không thải ghép.
+- Chạy thận nhân tạo: máu của bệnh nhân được dẫn qua máy lọc có màng lọc để loại bớt chất thải như urea và nước dư, rồi trả máu đã lọc về cơ thể. Thực hiện định kì nhiều lần mỗi tuần.
+- Ý nghĩa: giúp kéo dài sự sống và cải thiện chất lượng sống cho người suy thận nặng.
 
 ## Ví dụ
 **Ví dụ 1.** Tính lượng nước tiểu trung bình một người lớn bài tiết ra trong một ngày biết mỗi phút thận lọc tạo ra khoảng $1\text{ ml}$ nước tiểu và tốc độ tạo nước tiểu ban đêm giảm một nửa, giả sử ban ngày có $16$ giờ và ban đêm có $8$ giờ.
@@ -31,6 +44,13 @@ Bước 3. Tổng lượng nước tiểu trong ngày là $960 + 240 = 1200\text
 **Ví dụ 2.** Xác định cơ quan giữ chức năng lọc máu để tạo nước tiểu trong hệ bài tiết.
 Bước 1. Quan sát sơ đồ cấu tạo hệ bài tiết nước tiểu gồm thận, ống dẫn, bóng đái và ống đái.
 Bước 2. Xác định cơ quan có nhiệm vụ lọc máu và hình thành nước tiểu là thận.
+**Ví dụ 3.** Cầu thận nằm ở vùng nào của thận và có vai trò gì?
+Bước 1. Cầu thận nằm ở vùng vỏ thận.
+Bước 2. Cầu thận lọc máu, tạo nước tiểu đầu.
+
+**Ví dụ 4.** Vì sao chạy thận nhân tạo giúp người suy thận?
+Bước 1. Thận suy không lọc được chất thải nên urea và nước ứ lại trong máu.
+Bước 2. Máy lọc đảm nhận một phần việc của thận, loại chất thải và nước dư khỏi máu.
 
 ## Dễ nhầm
 - Nhầm lẫn giữa ống dẫn nước tiểu và ống đái.
@@ -73,3 +93,19 @@ C. Bệnh huyết áp cao.
 D. Bệnh loãng xương.
 Đáp án: B
 Giải thích: Sỏi thận là một bệnh lý phổ biến của hệ bài tiết, xảy ra khi các chất khoáng trong nước tiểu kết tinh lại thành sỏi trong thận hoặc đường tiết niệu.
+
+5. Quá trình lọc máu để tạo nước tiểu đầu diễn ra ở đâu?
+A. Bóng đái
+B. Ống đái
+C. Ống dẫn nước tiểu
+D. Cầu thận
+Đáp án: D
+Giải thích: Cầu thận là búi mao mạch lọc máu, tạo nước tiểu đầu.
+
+6. Thành tựu y học nào sau đây có thể thay thế một phần chức năng lọc máu của thận khi bị suy thận nặng?
+A. Chạy thận nhân tạo
+B. Đo huyết áp
+C. Tiêm vaccine
+D. Chụp X-quang xương
+Đáp án: A
+Giải thích: Máy chạy thận nhân tạo lọc bớt chất thải và nước dư khỏi máu của người suy thận.

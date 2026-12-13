@@ -40,6 +40,14 @@ Lớp Minh sắp đi tham quan. Trường đăng thông báo trên website. Cô 
 
 **Dùng thông tin sai mục đích thì có hậu quả thật.** Tin bịa làm nhiều người hoang mang. Ảnh chế giễu làm bạn bè tổn thương. Người đăng có thể bị xử lí theo nội quy trường và pháp luật.
 
+**Một số chức năng cơ bản và cách dùng:**
+- **Bình luận:** dưới bài viết có ô gõ nội dung, bấm gửi. Chỉ bình luận lịch sự, đúng chủ đề.
+- **Nhắn tin:** mở cuộc trò chuyện với bạn, gõ tin, gửi ảnh nếu cần; không gửi mật khẩu, thông tin riêng tư.
+- **Lập nhóm:** chọn tạo nhóm, đặt tên, mời thành viên, đặt quy tắc (chỉ bàn chuyện học, không đăng ảnh chưa xin phép).
+- **Cài đặt quyền riêng tư:** vào mục cài đặt, chọn ai xem được bài (chỉ bạn bè), ai nhắn tin được cho em, bật chế độ duyệt thẻ tên.
+
+**Bài tập:** (1) Tạo nhóm "Học nhóm Tin 7" với 3 bạn, đặt quy tắc; (2) viết một bình luận lịch sự dưới bài thông báo của lớp; (3) kiểm tra quyền riêng tư: bài đăng của em có để "công khai" không, nếu có thì đổi sang "bạn bè".
+
 ## Ví dụ
 **Ví dụ 1.** Đăng bài vào nhóm của lớp.
 Bước 1. Đăng nhập bằng tài khoản cha mẹ đã đăng kí cho em.
@@ -51,6 +59,11 @@ Bước 4. Bấm Đăng. Nếu dùng máy chung thì đăng xuất khi xong.
 Bước 1. Gửi cô tệp báo cáo 10 trang: chọn thư điện tử vì gửi kèm được tệp.
 Bước 2. Hỏi bạn giờ họp nhóm: chọn nhắn tin vì cần trả lời nhanh.
 Bước 3. Cho nhiều người xem video thí nghiệm: chọn YouTube vì kênh này dành cho video.
+
+**Ví dụ 3.** Em được thêm vào nhóm lớp, thấy một bạn đăng ảnh bạn khác ngủ gật để trêu. Em làm gì?
+Bước 1. Không bình luận cười hay chia sẻ.
+Bước 2. Nhắn riêng bạn: "Cậu gỡ ảnh giúp, bạn ấy sẽ buồn."
+Bước 3. Nếu bạn không gỡ, báo thầy cô hoặc quản trị nhóm.
 
 ## Dễ nhầm
 - Coi website nào cũng là mạng xã hội. Trên website nhà trường, người đọc không kết bạn và không tự đăng bài.
@@ -93,3 +106,19 @@ C. Tài khoản của cả lớp tự bị xoá
 D. Không sao vì đó chỉ là câu đùa
 Đáp án: B
 Giải thích: Tin giả lan nhanh khiến người đọc làm theo. Người đăng phải chịu trách nhiệm về tin mình đăng.
+
+5. Muốn chỉ bạn bè mới xem được bài đăng, em làm gì?
+A. Xoá tài khoản
+B. Đổi quyền riêng tư của bài đăng sang "bạn bè"
+C. Đăng bằng tên khác
+D. Tắt máy tính
+Đáp án: B
+Giải thích: Cài đặt quyền riêng tư cho phép chọn người xem bài đăng.
+
+6. Quy tắc nào phù hợp cho một nhóm học tập trên mạng xã hội?
+A. Chỉ bàn chuyện học, không đăng ảnh người khác khi chưa xin phép
+B. Ai muốn đăng gì cũng được
+C. Thoải mái chia sẻ mật khẩu
+D. Đăng ảnh bạn khác mà không cần hỏi
+Đáp án: A
+Giải thích: Đặt quy tắc giúp nhóm lành mạnh và tôn trọng quyền riêng tư.

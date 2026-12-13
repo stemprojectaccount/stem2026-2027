@@ -41,6 +41,17 @@ Trong nhóm nhắn tin của lớp, Tuấn gửi một tấm ảnh xấu của Q
 - Tác hại: mỏi mắt, thiếu ngủ, học sút, ít trò chuyện với gia đình và bạn bè.
 - Phòng tránh: đặt giờ dùng mạng mỗi ngày, tắt bớt thông báo, không mang điện thoại vào giường, chơi thể thao, nhờ người thân nhắc.
 
+**Truy cập trái phép vào nguồn thông tin và kênh truyền thông tin.** Truy cập không hợp lệ là vào hệ thống, tài khoản, tệp hay kênh liên lạc mà mình không được phép.
+
+**Ví dụ:**
+- Dùng tài khoản hoặc mật khẩu của người khác khi họ chưa đồng ý.
+- Đoán hoặc dò mật khẩu để vào tài khoản người khác.
+- Xem tin nhắn riêng, thư điện tử của người khác.
+- Dùng phần mềm lấy cắp thông tin, vào máy tính người khác khi họ không biết.
+
+**Hậu quả:** người bị hại mất thông tin, bị mạo danh, tổn thương; người vi phạm bị nhà trường kỉ luật và có thể bị xử lí theo pháp luật, ví dụ theo Luật An ninh mạng; nặng thì bị truy cứu trách nhiệm hình sự.
+**Phòng tránh:** đặt mật khẩu mạnh, không chia sẻ mật khẩu, đăng xuất khi dùng máy chung, không bấm liên kết lạ.
+
 ## Ví dụ
 **Ví dụ 1.** Bạn cùng nhóm nộp bài muộn. Em định nhắn: "LÀM ĂN KIỂU GÌ VẬY, LƯỜI THẾ!!!"
 Bước 1. Bỏ chữ in hoa và lời chê bai.
@@ -51,6 +62,11 @@ Bước 3. Viết lại: "Nhóm mình còn thiếu phần 2. Cậu gửi trướ
 Bước 1. Tìm dấu hiệu lừa đảo: quà bất ngờ, đòi thông tin, giục bấm liên kết.
 Bước 2. Không bấm, không trả lời. Chặn và báo cáo tài khoản đó.
 Bước 3. Đưa cha mẹ xem tin nhắn.
+
+**Ví dụ 3.** Bạn Dũng thấy bạn mình quên đăng xuất tài khoản trên máy trường, bèn đọc tin nhắn rồi gửi tin lung tung. Phân tích.
+Bước 1. Dũng đã truy cập trái phép vào tài khoản người khác.
+Bước 2. Hậu quả: bạn bị lộ tin nhắn và bị hiểu lầm; Dũng có thể bị kỉ luật, xử lí theo quy định.
+Bước 3. Cách đúng: đăng xuất giúp bạn và nhắc bạn lần sau nhớ đăng xuất.
 
 ## Dễ nhầm
 - Nghĩ xoá bài là hết chuyện. Người khác có thể đã chụp màn hình hoặc chia sẻ đi rồi.
@@ -93,3 +109,19 @@ C. Lần nào cũng chậm, chán cậu thật đấy.
 D. Không nộp thì khỏi ở trong nhóm nữa.
 Đáp án: A
 Giải thích: Tin này nói rõ việc, thời hạn và giữ lời lịch sự. Ba tin kia trách móc hoặc doạ bạn.
+
+5. Hành vi nào là truy cập không hợp lệ?
+A. Đăng nhập tài khoản của chính mình
+B. Đoán mật khẩu để vào tài khoản của bạn
+C. Đổi mật khẩu của mình định kì
+D. Báo cho thầy khi quên mật khẩu
+Đáp án: B
+Giải thích: Đoán mật khẩu để vào tài khoản người khác khi chưa được phép là vi phạm.
+
+6. Khi dùng máy tính chung ở thư viện, em nên làm gì sau khi xong việc?
+A. Để nguyên tài khoản đang mở
+B. Chia sẻ mật khẩu cho bạn kế tiếp
+C. Đăng xuất tài khoản
+D. Ghi mật khẩu lên bàn
+Đáp án: C
+Giải thích: Đăng xuất để người khác không vào được tài khoản của em.

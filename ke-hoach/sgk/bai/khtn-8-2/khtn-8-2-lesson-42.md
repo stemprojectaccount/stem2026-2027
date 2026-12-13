@@ -23,11 +23,26 @@ Em hãy quan sát một rừng cây thông đang cùng sinh sống trên một n
 - Tỉ lệ giới tính là tỉ lệ giữa số lượng cá thể đực và cái, ảnh hưởng lớn tới khả năng sinh sản của loài.
 - Nhóm tuổi của quần thể gồm tuổi trước sinh sản, tuổi sinh sản và tuổi sau sinh sản, quyết định mức độ sinh sản của quần thể.
 - Sự tăng trưởng của quần thể là mức độ tăng số lượng cá thể theo thời gian tùy thuộc vào nguồn sống và điều kiện môi trường.
+**Các kiểu phân bố cá thể trong quần thể**
+- Phân bố đều: các cá thể cách nhau gần đều, như cây trồng thẳng hàng trong rừng trồng; thường do cạnh tranh gay gắt hoặc con người bố trí.
+- Phân bố ngẫu nhiên: cá thể rải rác không theo quy luật, như một số loài sâu trên ruộng, cỏ dại ngoài bãi, khi môi trường đồng đều.
+- Phân bố theo nhóm: cá thể tụ họp thành nhóm, như đàn cá, đàn voi, bụi tre mọc thành cụm; giúp tìm thức ăn, tự vệ nhưng có thể cạnh tranh trong nhóm. Đây là kiểu phổ biến.
+- Mật độ cá thể = số cá thể : diện tích (hoặc thể tích). Tỉ lệ giới tính thường gần $1:1$ nhưng thay đổi theo loài và điều kiện sống.
+
+**Biện pháp bảo vệ quần thể**
+- Bảo vệ sinh cảnh (rừng, đất ngập nước), hạn chế săn bắt, đánh bắt quá mức, nhân nuôi các loài quý hiếm rồi thả về tự nhiên, lập khu bảo tồn, tuyên truyền người dân bảo vệ loài nguy cấp.
 
 ## Ví dụ
 **Ví dụ 1.** Xác định đâu là một quần thể sinh vật trong tự nhiên.
 Bước 1. Xét các tập hợp sinh vật gồm: đàn ong mật làm tổ trong một khu vườn, tập hợp các loài cá ở một khúc sông, các con chim trên một cái cây.
 Bước 2. Chỉ có đàn ong mật là tập hợp các cá thể cùng loài, cùng sống ở một khu vườn và giao phối với nhau, nên đó là quần thể sinh vật.
+**Ví dụ 2.** Khu rừng $4\text{ ha}$ có $120$ con chim cùng loài. Tính mật độ.
+Bước 1. Mật độ = số cá thể : diện tích.
+Bước 2. $120 : 4 = 30$ con/ha.
+
+**Ví dụ 3.** Hàng cây bạch đàn trồng thẳng hàng cách đều nhau thuộc kiểu phân bố nào?
+Bước 1. Các cá thể cách nhau gần đều.
+Bước 2. Đó là kiểu phân bố đều.
 
 ## Dễ nhầm
 - Nhầm lẫn giữa quần thể sinh vật với quần xã sinh vật vì quần thể chỉ gồm một loài còn quần xã gồm nhiều loài khác nhau.
@@ -68,3 +83,19 @@ C. Nhóm tuổi sau sinh sản.
 D. Nhóm tuổi già và yếu.
 Đáp án: B
 Giải thích: Nhóm tuổi đang sinh sản là những cá thể trực tiếp tham gia vào quá trình sinh sản, tạo ra thế hệ mới nên quyết định trực tiếp đến mức độ tăng trưởng của quần thể.
+
+5. Tập hợp nào sau đây là kiểu phân bố theo nhóm?
+A. Cây trồng thẳng hàng trong vườn
+B. Mẫu sâu xuất hiện rải rác ngẫu nhiên
+C. Cá thể nằm cách đều nhau
+D. Đàn voi sống tụ họp theo bầy
+Đáp án: D
+Giải thích: Cá thể tụ họp thành bầy, nhóm là kiểu phân bố theo nhóm.
+
+6. Biện pháp nào góp phần bảo vệ quần thể loài nguy cấp?
+A. Mở rộng khai thác rừng
+B. Bảo vệ sinh cảnh, hạn chế săn bắt và nhân nuôi rồi thả về tự nhiên
+C. Đánh bắt quá mức
+D. Đốt rừng làm nương
+Đáp án: B
+Giải thích: Giữ nơi sống, hạn chế săn bắt và nhân nuôi thả về tự nhiên giúp quần thể phục hồi.

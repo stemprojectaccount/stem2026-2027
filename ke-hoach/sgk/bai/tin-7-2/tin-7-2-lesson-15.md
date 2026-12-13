@@ -42,6 +42,13 @@ Bạn em nghĩ một số từ 1 đến 100 và chỉ trả lời "đúng", "l�
 
 Vì vậy, sắp xếp trước giúp việc tìm kiếm sau đó nhanh hơn nhiều.
 
+**Mối liên quan giữa sắp xếp và tìm kiếm.** Tìm kiếm nhị phân chỉ làm được khi danh sách đã sắp xếp. Sắp xếp một lần thì sau đó tìm nhiều lần đều nhanh.
+
+**Ví dụ thực tế:**
+- Danh bạ điện thoại xếp theo tên: tìm tên "Nam" bằng cách mở giữa, so sánh rồi chia đôi.
+- Từ điển xếp theo bảng chữ cái: em mở khoảng giữa, thấy chữ "M" thì biết từ "T" ở nửa sau, từ "B" ở nửa trước.
+Nếu danh sách không xếp thứ tự, em phải xem từng phần tử, rất lâu.
+
 ## Ví dụ
 **Ví dụ 1.** Tìm 23 trong dãy 5, 8, 12, 16, 23, 31, 40.
 Bước 1. Vùng từ vị trí 1 đến 7, giữa là vị trí 4, có số 16. Vì 23 > 16 nên giữ vị trí 5 đến 7.
@@ -52,6 +59,11 @@ Bước 3. Vị trí 5 có số 23. Tìm thấy, sau 3 lần so sánh.
 Bước 1. So sánh với 16. Vì 10 < 16 nên giữ vị trí 1 đến 3.
 Bước 2. Giữa là vị trí 2, có số 8. Vì 10 > 8 nên giữ vị trí 3.
 Bước 3. Vị trí 3 có số 12. Vì 10 < 12 và không còn phần tử nào nên kết luận không tìm thấy.
+
+**Ví dụ 3.** Danh sách 1000 tên đã xếp theo vần A, B, C. Tìm một tên nhiều lần. Có nên sắp xếp trước không?
+Bước 1. Nếu chưa sắp xếp, mỗi lần tìm có thể phải xem tới 1000 tên.
+Bước 2. Sau khi sắp xếp, mỗi lần tìm nhị phân chỉ cần nhiều nhất khoảng 10 lần so sánh.
+Bước 3. Kết luận: sắp xếp một lần rồi tìm nhiều lần tiết kiệm thời gian.
 
 ## Dễ nhầm
 - Dùng cho danh sách chưa sắp xếp. Khi loại một nửa, em có thể loại luôn cả phần tử cần tìm.
@@ -94,3 +106,19 @@ C. Tìm trong nửa sau của dãy
 D. Tìm trong nửa trước của dãy
 Đáp án: C
 Giải thích: Dãy tăng dần nên các số lớn hơn số ở giữa đều nằm ở nửa sau.
+
+5. Vì sao từ điển được xếp theo thứ tự chữ cái?
+A. Để đẹp mắt
+B. Để dễ tìm từ nhanh bằng cách chia đôi
+C. Để tăng số trang
+D. Để khó tìm hơn
+Đáp án: B
+Giải thích: Thứ tự giúp tìm nhanh bằng cách mở giữa rồi loại một nửa.
+
+6. Muốn dùng tìm kiếm nhị phân cho danh sách tên chưa xếp, em cần làm gì trước?
+A. Xoá bớt tên
+B. Đổi tên các bạn
+C. Sắp xếp danh sách theo thứ tự
+D. Không cần làm gì
+Đáp án: C
+Giải thích: Tìm nhị phân đòi hỏi danh sách đã được sắp xếp.

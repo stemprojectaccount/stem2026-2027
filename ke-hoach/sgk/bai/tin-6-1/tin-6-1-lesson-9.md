@@ -34,12 +34,36 @@ Một tài khoản lạ nhắn: "Em trúng thưởng điện thoại, gửi số
 
 **Chia sẻ có trách nhiệm.** Không đăng ảnh, chuyện riêng của người khác khi họ chưa đồng ý. Không lan truyền tin chưa kiểm chứng.
 
+**Vì sao thông tin cá nhân và tập thể cần an toàn, hợp pháp?**
+- Thông tin cá nhân (họ tên, địa chỉ, số điện thoại, ảnh) bị lộ có thể bị lừa đảo, quấy rối.
+- Thông tin tập thể (danh sách lớp, kế hoạch nhóm, dữ liệu trường) bị lộ có thể gây hại cho cả tập thể.
+- Hợp pháp: dùng, chia sẻ thông tin phải xin phép, tôn trọng bản quyền; không sao chép sản phẩm của người khác rồi nhận là của mình.
+Ví dụ: đăng ảnh bạn lên mạng khi chưa xin phép là không hợp pháp, không tôn trọng bạn.
+
+**Cách chia sẻ an toàn và hợp pháp:**
+- Cài đặt quyền riêng tư: chỉ bạn bè xem được bài đăng.
+- Xin phép trước khi đăng ảnh, thông tin của người khác.
+- Ghi rõ nguồn khi dùng ảnh, bài viết của người khác.
+- Không gửi mật khẩu, số thẻ qua tin nhắn.
+
+**Nhận diện thông điệp lừa đảo hoặc xấu:**
+- Email giả mạo: địa chỉ người gửi lạ, lỗi chính tả, thúc giục "nhanh kẻo mất", đòi mật khẩu hoặc số tài khoản.
+- Lời mời kết bạn: tài khoản mới, ít bạn chung, ảnh đại diện lạ, nhắn tin xin tiền hoặc thông tin.
+- Liên kết lạ: địa chỉ khác thường, rút gọn khó hiểu, yêu cầu đăng nhập gấp.
+- Lời mời câu lạc bộ: đòi nộp tiền trước, hứa quà lớn, không rõ ai tổ chức.
+Gặp các dấu hiệu này, em không bấm, không trả lời, báo bố mẹ, thầy cô.
+
 ## Ví dụ
 **Ví dụ 1.** So sánh hai mật khẩu: "minh2014" và "Meo7@anca!".
 Bước 1. "minh2014" có tên và năm sinh, người quen dễ đoán.
 Bước 2. "Meo7@anca!" dài 10 kí tự, có đủ bốn loại kí tự và không chứa thông tin cá nhân, nên khó đoán hơn.
 
 **Ví dụ 2.** Bạn bị một nhóm nhắn tin chế giễu. Cách xử lí: không trả lời qua lại, chụp lại tin nhắn làm bằng chứng, chặn tài khoản và kể cho bố mẹ hoặc thầy cô.
+
+**Ví dụ 3.** Em nhận email: "Tài khoản của bạn sắp bị khoá, bấm vào đây đăng nhập ngay". Em làm gì?
+Bước 1. Nhận ra dấu hiệu: thúc giục, liên kết lạ, đòi đăng nhập.
+Bước 2. Không bấm, không nhập mật khẩu.
+Bước 3. Báo bố mẹ hoặc thầy cô và xoá thư.
 
 ## Dễ nhầm
 - Nghĩ rằng cho bạn thân biết mật khẩu thì không sao. Mật khẩu chỉ nên chia sẻ với bố mẹ.
@@ -82,3 +106,19 @@ C. Kiểm tra trên kênh chính thức của trường hoặc hỏi thầy cô
 D. Bình luận mắng người đăng
 Đáp án: C
 Giải thích: Cần kiểm tra ở nguồn chính thức trước khi tin và chia sẻ.
+
+5. Muốn đăng ảnh nhóm lên mạng, em cần làm gì để hợp pháp và an toàn?
+A. Đăng ngay vì ảnh đẹp
+B. Xin phép các bạn trong ảnh rồi mới đăng
+C. Gắn tên đầy đủ, địa chỉ từng bạn
+D. Nhờ người lạ đăng hộ
+Đáp án: B
+Giải thích: Cần xin phép người trong ảnh, tôn trọng quyền riêng tư của họ.
+
+6. Dấu hiệu nào cho thấy một email có thể là giả mạo?
+A. Thúc giục và yêu cầu nhập mật khẩu qua liên kết lạ
+B. Nội dung ngắn, đúng người gửi quen
+C. Có tên và lớp của em, từ cô giáo đã biết
+D. Gửi từ địa chỉ thư của trường
+Đáp án: A
+Giải thích: Thúc giục, liên kết lạ, đòi mật khẩu là dấu hiệu lừa đảo.

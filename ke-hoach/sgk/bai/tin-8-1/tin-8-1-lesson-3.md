@@ -28,12 +28,38 @@ Em cần tư liệu cho bài trình chiếu về bảo vệ môi trường. Các
 - Ghi lại ý chính, địa chỉ trang, tác giả và ngày truy cập. Không sao chép nguyên văn; diễn đạt lại bằng lời của em và ghi nguồn.
 - Tôn trọng bản quyền: chỉ dùng ảnh, bài viết khi được phép hoặc đúng quy định.
 
+**Xử lí thông tin tìm được: chuyển đổi định dạng.** Sau khi tìm được tài liệu, em có thể:
+- Chuyển tệp Word sang PDF để giữ nguyên bố cục khi gửi.
+- Đổi ảnh từ PNG sang JPG để giảm dung lượng.
+- Cắt, sắp xếp lại các ý, tóm tắt bằng lời mình.
+
+**Trao đổi thông tin trong môi trường số:**
+- Gửi tệp qua thư điện tử hoặc ứng dụng nhắn tin.
+- Dùng thư mục dùng chung trên mạng (lưu trữ đám mây) và chia sẻ liên kết với đúng người xem.
+- Thảo luận trong nhóm lớp, ghi rõ nguồn khi trích.
+
+**Đánh giá lợi ích của thông tin tìm được.** Em tự hỏi:
+- Đủ: thông tin có trả lời đủ câu hỏi nhiệm vụ không?
+- Đúng: có từ nguồn đáng tin, có dẫn chứng không?
+- Mới: ngày cập nhật còn phù hợp không?
+- Phù hợp: dễ hiểu và đúng yêu cầu của bài không?
+
 ## Ví dụ
 **Ví dụ 1.** Tìm thông tin về ô nhiễm không khí ở địa phương.
 Bước 1. Xác định cần số liệu và giải pháp.
 Bước 2. Nhập từ khóa “ô nhiễm không khí” kèm tên địa phương; thêm site:gov.vn để ưu tiên trang nhà nước.
 Bước 3. Mở hai hoặc ba kết quả, kiểm tra tác giả, cơ quan, ngày đăng.
 Bước 4. Ghi ý chính, nguồn vào phiếu học tập và diễn đạt lại trước khi đưa vào bài.
+
+**Ví dụ 2.** Nhiệm vụ: nêu 3 nguyên nhân gây ô nhiễm nước ở địa phương. Em tìm được hai bài viết: (1) báo của cơ quan môi trường, cập nhật năm ngoái, nêu 4 nguyên nhân; (2) một bài trên mạng xã hội không ghi nguồn, nêu 1 nguyên nhân. Chọn bài nào?
+Bước 1. Đủ: bài (1) nêu 4 nguyên nhân, đủ 3 yêu cầu; bài (2) chỉ 1.
+Bước 2. Đúng và mới: bài (1) từ cơ quan có thẩm quyền, mới; bài (2) không rõ nguồn.
+Bước 3. Kết luận: chọn bài (1), chọn 3 nguyên nhân và diễn đạt bằng lời mình, ghi nguồn.
+
+**Ví dụ 3.** Em cần gửi bài tìm hiểu cho cả nhóm 5 bạn.
+Bước 1. Chuyển tệp sang PDF để mọi máy mở giống nhau.
+Bước 2. Tải lên thư mục dùng chung, đặt quyền cho nhóm xem.
+Bước 3. Gửi liên kết cho các bạn và nhắn rõ hạn góp ý.
 
 ## Dễ nhầm
 - Chọn ngay kết quả đầu tiên mà không kiểm tra nguồn.
@@ -77,3 +103,19 @@ C. Dấu sao đặt giữa các từ khóa.
 D. Dấu ngoặc kép đặt quanh cụm từ.
 Đáp án: D
 Giải thích: Dấu ngoặc kép giúp máy tìm kiếm hiểu rằng em muốn tìm chính xác cả cụm từ đó.
+
+5. Khi đánh giá thông tin tìm được để giải quyết nhiệm vụ, tiêu chí nào đúng?
+A. Chỉ nhìn số hình ảnh
+B. Chỉ chọn bài dài nhất
+C. Đủ, đúng, mới và phù hợp với yêu cầu
+D. Chọn bài đầu tiên của kết quả tìm kiếm
+Đáp án: C
+Giải thích: Cần đánh giá nguồn, độ đầy đủ, độ mới và sự phù hợp.
+
+6. Muốn gửi một bài viết có bố cục đẹp cho nhiều máy khác nhau mở giống nhau, em nên làm gì?
+A. Chuyển sang PDF
+B. Xoá hình ảnh
+C. Đổi tên tệp
+D. Gửi từng chữ qua tin nhắn
+Đáp án: A
+Giải thích: PDF giữ nguyên bố cục trên các thiết bị khác nhau.

@@ -29,6 +29,14 @@ Thử đọc câu này: "Thứ Hai có Toán, Văn, Anh; thứ Ba có Tin, Toán
 
 **Định dạng bảng:** thay độ rộng cột bằng cách kéo đường kẻ, tô màu hàng tiêu đề, căn giữa nội dung trong ô, đổi kiểu đường viền.
 
+**Bảng dữ liệu có hàng tổng hợp:** khi lập bảng điểm hoặc bảng chi tiêu, em thêm một hàng cuối ghi "Tổng" hoặc "Trung bình". Ví dụ bảng chi tiêu tuần có 4 hàng dữ liệu (15, 8, 12, 20 nghìn đồng) và hàng tổng: $15 + 8 + 12 + 20 = 55$ nghìn đồng.
+
+**Mẹo thao tác:**
+- Chọn cả hàng hoặc cột trước khi tô màu, căn lề.
+- Kéo đường kẻ dọc để chỉnh độ rộng cột.
+- Căn giữa nội dung trong ô cho đẹp mắt.
+- Đặt tiêu đề rõ ràng cho từng cột.
+
 ## Ví dụ
 **Ví dụ 1.** Lập bảng theo dõi việc đọc sách của tổ gồm 5 bạn, có số thứ tự, họ tên, số cuốn.
 Bước 1. Có 3 đặc điểm nên cần 3 cột.
@@ -37,6 +45,11 @@ Bước 3. Chèn bảng 3 cột, 6 hàng, nhập dữ liệu.
 Bước 4. Tô màu và in đậm hàng tiêu đề.
 
 **Ví dụ 2.** Có thêm bạn thứ sáu. Bấm vào hàng cuối, chọn Insert Below để thêm một hàng, không cần làm lại bảng.
+
+**Ví dụ 3.** Lập bảng 4 cột: STT, Môn, Điểm, Nhận xét cho 3 môn học.
+Bước 1. Cần 4 cột, 3 môn và 1 hàng tiêu đề nên 4 hàng.
+Bước 2. Chèn bảng 4 cột, 4 hàng; nhập dữ liệu.
+Bước 3. Thêm hàng cuối "Trung bình": nếu điểm 8, 9, 7 thì trung bình $= (8 + 9 + 7) : 3 = 8$.
 
 ## Dễ nhầm
 - Lẫn hàng với cột. Hàng nằm ngang, cột đứng dọc.
@@ -79,3 +92,19 @@ C. Insert Above
 D. Delete Table
 Đáp án: B
 Giải thích: Merge Cells gộp các ô đã chọn thành một ô.
+
+5. Muốn bảng có thêm hàng "Tổng" phía dưới hàng cuối, em dùng lệnh nào?
+A. Insert Above
+B. Delete
+C. Insert Below
+D. Merge Cells
+Đáp án: C
+Giải thích: Insert Below thêm hàng bên dưới hàng đang chọn.
+
+6. Bảng có 5 bạn, mỗi bạn ghi 4 thông tin và có hàng tiêu đề. Cần bao nhiêu hàng, bao nhiêu cột?
+A. 5 hàng, 4 cột
+B. 6 hàng, 4 cột
+C. 4 hàng, 6 cột
+D. 6 hàng, 5 cột
+Đáp án: B
+Giải thích: 5 bạn cộng 1 hàng tiêu đề là 6 hàng; 4 thông tin là 4 cột.

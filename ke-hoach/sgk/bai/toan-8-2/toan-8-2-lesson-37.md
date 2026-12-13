@@ -23,10 +23,27 @@ Em thấy hai chiếc lá có hình dáng y hệt nhau nhưng một chiếc to v
 - Phóng to hay thu nhỏ một hình ta sẽ được hình đồng dạng với hình ban đầu.
 - Bản đồ, ảnh phóng to, mô hình thu nhỏ đều là các hình đồng dạng.
 - Nếu một hình bằng hình phóng to hoặc thu nhỏ của hình kia thì hai hình đó đồng dạng với nhau.
+**Hình đồng dạng phối cảnh (hình vị tự).** Cho điểm $O$ và số $k>0$. Với mỗi điểm $A$, lấy $A'$ trên tia $OA$ sao cho $OA'=k\cdot OA$. Hình tạo bởi các điểm $A'$ đồng dạng với hình ban đầu theo tỉ số $k$. Điểm $O$ gọi là tâm, $k$ là tỉ số. Khi $k>1$ ta được hình phóng to, khi $0<k<1$ ta được hình thu nhỏ.
+
+**Cách vẽ phóng, thu một tam giác.**
+- Chọn tâm $O$, nối $O$ với các đỉnh $A,B,C$.
+- Trên các tia $OA,OB,OC$ lấy $A',B',C'$ sao cho $OA'=k\cdot OA$, $OB'=k\cdot OB$, $OC'=k\cdot OC$.
+- Nối $A',B',C'$. Khi đó $A'B'\parallel AB$ và $A'B'=k\cdot AB$.
+
+**Hình đồng dạng trong đời sống.** Bóng của một vật dưới một bóng đèn nhỏ, hình ảnh máy chiếu hắt lên màn là các hình phối cảnh. Thiên nhiên có hoa, lá, vỏ ốc với các phần giống hình dạng nhưng to nhỏ khác nhau. Trong kiến trúc, các cửa sổ, vòm cuốn lặp lại cùng hình dạng. Trong nghệ thuật có hoa văn lặp, bộ búp bê lồng nhau. Công nghệ dùng mô hình thu nhỏ, bản vẽ kĩ thuật theo tỉ lệ.
+
+**Hoạt động dự án.** Sưu tầm hoặc tự quay video 1 đến 2 phút về hình chóp (mái chóp, lều, kim tự tháp mô hình) và các hình đồng dạng phối cảnh trong tự nhiên, kiến trúc. Với mỗi hình, ghi tên, tỉ số ước lượng và giải thích vì sao đồng dạng.
 
 ## Ví dụ
 **Ví dụ 1.** Cho hai hình chữ nhật có kích thước lần lượt là $2\text{ cm} \times 4\text{ cm}$ và $4\text{ cm} \times 8\text{ cm}$. Hỏi hai hình này có đồng dạng không.
 Bước 1. So sánh tỉ lệ các cạnh tương ứng là $\frac{4}{2} = 2$ và $\frac{8}{4} = 2$. Do các tỉ lệ bằng nhau và hình dạng giống nhau nên hai hình chữ nhật này là hình đồng dạng.
+**Ví dụ 2.** Vẽ ảnh của $\triangle ABC$ theo tâm $O$, tỉ số $k=2$ với $OA=3$ cm, $AB=4$ cm.
+- Trên tia $OA$ lấy $A'$ sao cho $OA'=2\cdot3=6$ cm; làm tương tự cho $B'$ và $C'$.
+- $A'B'=2\cdot4=8$ cm và $A'B'\parallel AB$. Các góc không đổi, nên $\triangle A'B'C'$ đồng dạng với $\triangle ABC$ theo tỉ số $2$.
+**Ví dụ 3.** Hai hình chữ nhật $2\times4$ cm và $3\times5$ cm có đồng dạng không?
+- $\frac32=1,5$ còn $\frac54=1,25$. Hai tỉ số khác nhau nên không đồng dạng, dù cùng là hình chữ nhật.
+**Ví dụ 4.** Một mô hình toà nhà có tỉ lệ $1:50$. Toà nhà thật cao $30$ m. Mô hình cao bao nhiêu?
+- $30:50=0,6$ m $=60$ cm.
 
 ## Dễ nhầm
 - Nhầm lẫn giữa hình bằng nhau và hình đồng dạng. Hình bằng nhau vừa giống hình dạng vừa bằng kích thước, còn hình đồng dạng chỉ cần giống hình dạng.
@@ -67,3 +84,17 @@ C. Hai hình tròn bất kỳ luôn là hai hình đồng dạng với nhau.
 D. Hai hình chữ nhật bất kỳ luôn là hai hình đồng dạng với nhau.
 Đáp án: D
 Giải thích: Hai hình chữ nhật bất kỳ chưa chắc đã đồng dạng vì tỉ lệ giữa chiều dài và chiều rộng của chúng có thể khác nhau, ví dụ hình $2\times 3$ và hình $2\times 5$ không đồng dạng.
+5. Vị tự tâm $O$ tỉ số $k=3$ biến điểm $A$ với $OA=2$ cm thành $A'$. Độ dài $OA'$ là bao nhiêu?
+A. $\dfrac23$ cm
+B. $6$ cm
+C. $5$ cm
+D. $1$ cm
+Đáp án: B
+Giải thích: $OA'=3\cdot2=6$ cm.
+6. Mô hình toà nhà tỉ lệ $1:50$, toà nhà thật cao $30$ m. Chiều cao mô hình là bao nhiêu?
+A. $15$ cm
+B. $600$ cm
+C. $60$ cm
+D. $6$ cm
+Đáp án: C
+Giải thích: $30\text{ m}:50=0,6\text{ m}=60$ cm.

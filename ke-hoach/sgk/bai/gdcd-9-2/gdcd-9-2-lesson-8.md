@@ -25,6 +25,23 @@ Em hãy nghĩ đến việc mẹ cho tiền đi mua đồ dùng học tập, em 
 - Họ có trách nhiệm với cộng đồng: chọn sản phẩm an toàn, thân thiện với môi trường, không tiếp tay cho hàng giả, hàng kém chất lượng.
 - Tiêu dùng thông minh giúp em tiết kiệm tiền, bảo vệ sức khoẻ và góp phần bảo vệ môi trường.
 
+**Đánh giá hành vi tiêu dùng:**
+
+| Thông minh | Kém thông minh |
+|---|---|
+| Lập danh sách, so sánh giá, chọn đồ bền | Mua theo quảng cáo, thấy bạn có là mua |
+| Đọc nhãn, kiểm tra hạn dùng | Mua đồ không rõ nguồn gốc vì rẻ |
+| Mua đúng lượng cần dùng | Mua dồn vì khuyến mại rồi bỏ thừa |
+| Dùng tiền hợp lí | Đua đòi, mua hàng hiệu vượt khả năng |
+
+**Nhận biết quảng cáo:** quảng cáo trên truyền hình, mạng xã hội, người nổi tiếng giới thiệu, tin nhắn khuyến mại. Quảng cáo nhằm bán hàng nên thường chỉ nêu ưu điểm; em cần kiểm tra thông tin ở nguồn khác.
+
+**Đọc nhãn mác:** tên sản phẩm, thành phần, ngày sản xuất và hạn sử dụng, xuất xứ, nhà sản xuất, hướng dẫn sử dụng, cảnh báo an toàn.
+
+**Phương thức thanh toán:** tiền mặt (dễ nhìn thấy, dễ tiêu quá tay), chuyển khoản ngân hàng, ví điện tử (tiện nhưng cần bảo mật, không đưa mã OTP cho ai).
+
+**Khích lệ người thân, bạn bè:** nói nhẹ nhàng, nêu lợi ích; ví dụ: "Cậu thử đọc hạn sử dụng trước khi mua nhé, nhỡ hết hạn thì phí tiền."
+
 ## Ví dụ
 **Ví dụ 1.** Bạn Lan được mẹ cho 200 nghìn đồng để mua đồ dùng học tập. Lan liệt kê những thứ cần mua, xem giá ở vài cửa hàng, chọn loại vừa túi tiền và bền. Lan không mua thêm đồ trang trí vì không cần thiết.
 
@@ -32,6 +49,11 @@ Bước 1. Xác định nhu cầu thật sự: bút, vở, thước kẻ.
 Bước 2. Tìm hiểu giá cả và chất lượng ở nhiều nơi.
 Bước 3. So sánh, chọn sản phẩm phù hợp với số tiền.
 Bước 4. Không mua những thứ không cần, giữ lại tiền tiết kiệm.
+
+**Ví dụ 2.** Bạn Nam thấy quảng cáo nói đôi giày "giảm 70%, chỉ hôm nay" và định mua dù đã có hai đôi. Đánh giá.
+Bước 1. Nhận biết quảng cáo thúc giục mua nhanh.
+Bước 2. Tự hỏi: mình có cần không? Giá thật so với giá thường thế nào?
+Bước 3. Kết luận: Nam đã có giày, mua thêm là kém thông minh; nên bỏ qua hoặc để dành.
 
 ## Dễ nhầm
 - Nhầm tiêu dùng thông minh với mua hàng đắt tiền. Thực ra tiêu dùng thông minh là mua đúng nhu cầu, hợp khả năng, không phải cứ đắt là tốt.
@@ -75,3 +97,19 @@ C. Mua hàng kém chất lượng vì giá rẻ bất thường.
 D. Cân đối số tiền mình đang có để chi tiêu.
 Đáp án: C
 Giải thích: Mua hàng kém chất lượng vì giá rẻ bất thường là hành vi chưa thông minh, có thể gây hại cho sức khoẻ và tiếp tay cho hàng giả, hàng nhái.
+
+5. Trên nhãn bánh, thông tin nào em cần kiểm tra để an toàn?
+A. Chỉ màu sắc bao bì
+B. Hạn sử dụng, thành phần và nơi sản xuất
+C. Chỉ tên người nổi tiếng quảng cáo
+D. Chỉ giá giảm bao nhiêu phần trăm
+Đáp án: B
+Giải thích: Hạn dùng, thành phần, nơi sản xuất giúp biết sản phẩm có an toàn không.
+
+6. Bạn em hay mua đồ theo quảng cáo. Lời góp ý nào phù hợp?
+A. Cậu nghe quảng cáo ngu quá
+B. Mua giúp cậu luôn để khỏi cãi
+C. Thôi, kệ bạn
+D. Mình cùng kiểm tra xem có thật cần không và so giá trước khi mua nhé
+Đáp án: D
+Giải thích: Góp ý nhẹ nhàng và cùng bạn kiểm tra giúp bạn rút kinh nghiệm.

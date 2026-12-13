@@ -23,11 +23,19 @@ Sinh vật ăn thịt điều chỉnh số lượng con mồi. Nguồn thức ă
 Cháy rừng, hạn hán, lũ lụt hoặc hoạt động của con người như khai thác quá mức, phá rừng và đưa loài ngoại lai xâm hại vào môi trường có thể làm mất cân bằng. Hệ sinh thái suy giảm đa dạng sinh học và khả năng phục hồi.
 
 Cần bảo vệ sinh cảnh, khai thác tài nguyên hợp lí, bảo tồn loài bản địa và theo dõi các biến động.
+**Phân tích biện pháp bảo vệ và duy trì cân bằng tự nhiên**
+- Loài ngoại lai xâm hại: loài được đưa vào nơi mới, sinh sản mạnh, thiếu thiên địch nên cạnh tranh và lấn át loài bản địa. Ví dụ ốc bươu vàng gây hại cho lúa, bèo lục bình lấn chiếm mặt nước, cây mai dương lấn đất ngập nước. Biện pháp: không thả bừa động vật, thực vật lạ ra tự nhiên, kiểm soát khi nhập loài, xử lí đúng khi đã xâm hại.
+- Chuỗi thức ăn: nếu mất một mắt xích, cả lưới thức ăn bị ảnh hưởng. Ví dụ diệt hết rắn thì chuột tăng nhanh, phá hoại mùa màng. Vì vậy cần bảo vệ động vật săn mồi.
+- Đấu tranh sinh học: dùng thiên địch (ong, bọ rùa, chim ăn sâu) thay hoá chất để hạn chế sâu hại, giảm ô nhiễm và giữ cân bằng.
+- Khai thác hợp lí: tôn trọng mùa cấm đánh bắt, không bắt cá con, chặt cây theo kế hoạch; bảo vệ rừng đầu nguồn giúp giữ nước và đất.
 
 ## Ví dụ
 **Ví dụ 1.** Nếu số lượng chim ăn sâu giảm mạnh, điều gì có thể xảy ra? Bước 1. Chim giảm làm áp lực săn mồi đối với sâu giảm. Bước 2. Sâu có thể tăng và làm nhiều lá cây bị hại.
 
 **Ví dụ 2.** Ao bị mất nhiều cây thủy sinh do ô nhiễm. Hãy nêu biện pháp. Bước 1. Tìm và ngăn nguồn gây ô nhiễm. Bước 2. Khôi phục nơi sống thích hợp để các loài phục hồi.
+**Ví dụ 3.** Người dân thả nhiều ốc bươu vàng vào ruộng lúa. Hậu quả và cách xử lí?
+Bước 1. Ốc bươu vàng sinh sản nhanh, ăn lúa non, gây giảm năng suất và mất cân bằng.
+Bước 2. Thu gom, diệt trứng ốc, không phát tán; dùng biện pháp sinh học (nuôi vịt) khi phù hợp.
 
 ## Dễ nhầm
 - Cân bằng tự nhiên vẫn cho phép các quần thể biến động trong giới hạn nhất định.
@@ -69,3 +77,19 @@ C. Khai thác vượt mức phục hồi
 D. Săn bắt mọi loài ăn thịt
 Đáp án: A
 Giải thích: Bảo vệ sinh cảnh giúp duy trì các quần thể và mối quan hệ của chúng.
+
+5. Vì sao không nên tuỳ tiện thả động vật lạ hoặc loài ngoại lai ra tự nhiên?
+A. Vì chúng làm đẹp phong cảnh
+B. Vì chúng luôn chết ngay
+C. Vì chúng có thể sinh sản mạnh, cạnh tranh và làm mất cân bằng quần xã
+D. Vì chúng làm tăng đa dạng loài bản địa
+Đáp án: C
+Giải thích: Loài ngoại lai thiếu thiên địch có thể phát triển mạnh, lấn át loài bản địa.
+
+6. Biện pháp nào giúp hạn chế sâu hại mà ít gây ô nhiễm?
+A. Phun thật nhiều thuốc hoá học
+B. Dùng thiên địch như ong, chim ăn sâu, bọ rùa
+C. Đốt đồng ruộng
+D. Phá bỏ bờ cỏ
+Đáp án: B
+Giải thích: Thiên địch tiêu diệt sâu hại tự nhiên, giảm dùng hoá chất, giữ cân bằng hệ sinh thái.

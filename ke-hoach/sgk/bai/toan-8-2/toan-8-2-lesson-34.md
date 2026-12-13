@@ -27,11 +27,28 @@ Em muốn tính chiều cao của một ngôi nhà cao tầng mà không cần t
 - Trường hợp thứ nhất (cạnh - cạnh - cạnh): Nếu ba cạnh của tam giác này tỉ lệ với ba cạnh của tam giác kia thì hai tam giác đó đồng dạng với nhau.
 - Trường hợp thứ hai (cạnh - góc - cạnh): Nếu hai cạnh của tam giác này tỉ lệ với hai cạnh của tam giác kia và hai góc tạo bởi các cặp cạnh đó bằng nhau thì hai tam giác đồng dạng.
 - Trường hợp thứ ba (góc - góc): Nếu hai góc của tam giác này lần lượt bằng hai góc của tam giác kia thì hai tam giác đó đồng dạng với nhau.
+**Vì sao trường hợp c.c.c đúng (dùng định lí Thalès).** Cho $\frac{A'B'}{AB}=\frac{B'C'}{BC}=\frac{A'C'}{AC}$ với $A'B'<AB$. Trên tia $AB$ lấy $M$ sao cho $AM=A'B'$, kẻ $MN\parallel BC$ ($N\in AC$). Theo hệ quả của định lí Thalès, $\triangle AMN\backsim\triangle ABC$ nên $\frac{AM}{AB}=\frac{AN}{AC}=\frac{MN}{BC}$. So với giả thiết suy ra $MN=B'C'$ và $AN=A'C'$. Vậy $\triangle AMN=\triangle A'B'C'$ (c.c.c), do đó $\triangle A'B'C'\backsim\triangle ABC$. Hai trường hợp c.g.c và g.g giải thích bằng cách làm tương tự.
+
+**Chọn trường hợp nào.**
+- Biết độ dài cả ba cạnh: thử c.c.c, lập tỉ số từ cạnh nhỏ nhất với cạnh nhỏ nhất, lớn với lớn.
+- Biết hai cạnh và góc xen giữa: dùng c.g.c.
+- Biết hai góc: dùng g.g, vì góc thứ ba tự bằng nhau.
+
+**Lưu ý.** Luôn viết các đỉnh tương ứng cùng thứ tự để suy ra đúng các cạnh tỉ lệ.
 
 ## Ví dụ
 **Ví dụ 1.** Cho tam giác $ABC$ và tam giác $MNP$ có các cạnh lần lượt là $AB = 2$, $AC = 3$, $BC = 4$ và $MN = 4$, $MP = 6$, $NP = 8$. Hỏi hai tam giác này có đồng dạng không?
 Bước 1. Lập tỉ số các cạnh tương ứng $\frac{AB}{MN} = \frac{AC}{MP} = \frac{BC}{NP} = \frac{1}{2}$.
 Bước 2. Kết luận hai tam giác đồng dạng theo trường hợp cạnh - cạnh - cạnh.
+**Ví dụ 2 (c.g.c).** $\triangle ABC$ có $AB=6$, $AC=9$, $\widehat A=40^\circ$. $\triangle DEF$ có $DE=4$, $DF=6$, $\widehat D=40^\circ$. Chúng có đồng dạng không?
+- $\frac{AB}{DE}=\frac64=\frac32$ và $\frac{AC}{DF}=\frac96=\frac32$. Hai tỉ số bằng nhau, góc xen giữa bằng nhau.
+- Vậy $\triangle ABC\backsim\triangle DEF$ (c.g.c) theo tỉ số $\frac32$.
+**Ví dụ 3 (g.g).** $\triangle ABC$ có $\widehat A=50^\circ$, $\widehat B=60^\circ$. $\triangle MNP$ có $\widehat M=50^\circ$, $\widehat P=70^\circ$. Chúng có đồng dạng không?
+- $\widehat N=180^\circ-50^\circ-70^\circ=60^\circ$ nên $\widehat B=\widehat N$ và $\widehat A=\widehat M$.
+- Vậy $\triangle ABC\backsim\triangle MNP$ (g.g).
+**Ví dụ 4 (chứng minh).** $D\in AB$, $E\in AC$ sao cho $\widehat{ADE}=\widehat{ACB}$. Chứng minh $AD\cdot AB=AE\cdot AC$.
+- Hai tam giác $ADE$ và $ACB$ có góc $A$ chung và $\widehat{ADE}=\widehat{ACB}$ nên $\triangle ADE\backsim\triangle ACB$ (g.g).
+- Suy ra $\frac{AD}{AC}=\frac{AE}{AB}$, tức $AD\cdot AB=AE\cdot AC$. Nếu $AD=3$, $AE=4$, $AC=6$ thì $AB=\frac{4\cdot6}3=8$.
 
 ## Dễ nhầm
 - Nhầm lẫn thứ tự các đỉnh tương ứng khi lập tỉ số các cạnh của hai tam giác.
@@ -72,3 +89,17 @@ C. Hai tam giác vuông có một góc nhọn bằng nhau.
 D. Hai tam giác tù bất kì có một góc bằng nhau.
 Đáp án: C
 Giải thích: Hai tam giác vuông đã có một góc vuông bằng nhau, nếu có thêm một góc nhọn bằng nhau nữa thì đủ điều kiện góc - góc để kết luận hai tam giác vuông đồng dạng.
+5. $\triangle ABC$ có $AB=6$, $AC=9$, $\widehat A=40^\circ$ và $\triangle DEF$ có $DE=4$, $DF=6$, $\widehat D=40^\circ$. Kết luận nào đúng?
+A. Không đồng dạng
+B. Đồng dạng theo trường hợp g.g
+C. Đồng dạng theo trường hợp c.c.c
+D. Đồng dạng theo trường hợp c.g.c
+Đáp án: D
+Giải thích: Hai cạnh tỉ lệ ($\frac32$) và góc xen giữa bằng nhau.
+6. Biết $D\in AB$, $E\in AC$, $\widehat{ADE}=\widehat{ACB}$, $AD=3$, $AE=4$, $AC=6$. Độ dài $AB$ là bao nhiêu?
+A. $8$
+B. $4,5$
+C. $2$
+D. $12$
+Đáp án: A
+Giải thích: $AD\cdot AB=AE\cdot AC$ nên $AB=\frac{4\cdot6}3=8$.

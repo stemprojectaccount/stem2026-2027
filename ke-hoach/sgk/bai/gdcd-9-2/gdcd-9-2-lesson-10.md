@@ -23,12 +23,33 @@ Gia đình em mở một cửa hàng nhỏ bán đồ dùng học tập. Bố m�
 - **Nghĩa vụ nộp thuế:** nộp đúng, đủ, đúng hạn; không trốn thuế, không gian lận thuế.
 - **Trách nhiệm của học sinh:** học tốt, tuyên truyền cho gia đình, không tiếp tay cho hành vi trốn thuế.
 
+**Hành vi vi phạm pháp luật về tự do kinh doanh và thuế:**
+- Buôn bán hàng giả, hàng cấm, hàng kém chất lượng; kinh doanh không đăng kí khi pháp luật yêu cầu.
+- Trốn thuế: không kê khai, kê khai thấp hơn thực tế, không nộp thuế đủ và đúng hạn.
+- Hậu quả: bị truy thu thuế, xử phạt hành chính, nghiêm trọng thì bị truy cứu trách nhiệm hình sự; mất uy tín, gây hại người tiêu dùng, thất thu ngân sách.
+Mức xử lí cụ thể do pháp luật quy định tuỳ hành vi và số tiền, em không ghi nhớ số mà hiểu nguyên tắc: càng nghiêm trọng, xử lí càng nặng.
+
+**Vận động gia đình, người thân:**
+- Hỏi ý: "Nhà mình đã đăng kí kinh doanh chưa ạ?"
+- Giải thích lợi ích: được pháp luật bảo vệ, uy tín, tiếp cận vay vốn; thuế dùng xây trường, bệnh viện.
+- Cùng bố mẹ tìm hiểu cách kê khai, xin hướng dẫn từ cơ quan thuế.
+
 ## Ví dụ
 **Ví dụ 1.** Chị Hoa mở quán ăn nhỏ. Chị đăng kí giấy phép kinh doanh, ghi nhãn thực phẩm rõ ràng và nộp thuế môn bài, thuế giá trị gia tăng đúng hạn. Việc làm của chị thể hiện quyền tự do kinh doanh gắn với nghĩa vụ nộp thuế.
 
 Bước 1. Xác định chị Hoa được tự do chọn nghề kinh doanh ăn uống.
 Bước 2. Chị thực hiện đúng nghĩa vụ: đăng kí kinh doanh, nộp thuế đầy đủ.
 Bước 3. Kết luận: tự do kinh doanh phải đi cùng tuân thủ pháp luật và nghĩa vụ thuế.
+
+**Ví dụ 2.** Cô Lan bán đồ chơi trên mạng, không xuất hóa đơn và không kê khai thu nhập để khỏi nộp thuế. Phân tích.
+Bước 1. Hành vi: không kê khai, không nộp thuế đúng quy định là trốn thuế.
+Bước 2. Hậu quả: có thể bị truy thu thuế, xử phạt; nặng hơn có thể bị truy cứu trách nhiệm hình sự.
+Bước 3. Cách đúng: tìm hiểu quy định, đăng kí kinh doanh và kê khai, nộp thuế đầy đủ.
+
+**Ví dụ 3.** Em thuyết phục bố mẹ kinh doanh đúng luật. Em nói thế nào?
+Bước 1. Hỏi bố mẹ về thủ tục đăng kí kinh doanh.
+Bước 2. Giải thích: nộp thuế đúng giúp nhà mình yên tâm và đóng góp cho xã hội.
+Bước 3. Cùng bố mẹ hỏi cơ quan thuế hoặc xem hướng dẫn chính thức.
 
 ## Dễ nhầm
 - Nhầm "tự do kinh doanh" là muốn bán gì cũng được. Thực tế phải theo pháp luật, không kinh doanh mặt hàng bị cấm.
@@ -72,3 +93,19 @@ C. Chia đều cho mọi người dân.
 D. Kinh doanh sinh lời.
 Đáp án: B
 Giải thích: Thuế góp phần xây dựng cơ sở vật chất, phục vụ đời sống và an sinh xã hội của nhân dân.
+
+5. Bán hàng giả để lấy lợi nhuận gây hậu quả gì?
+A. Chỉ có lợi cho người bán
+B. Gây hại người tiêu dùng và người bán có thể bị xử lí theo pháp luật
+C. Không ảnh hưởng ai
+D. Chỉ hại người bán
+Đáp án: B
+Giải thích: Hàng giả làm hại sức khoẻ, tiền bạc người mua; người bán vi phạm pháp luật.
+
+6. Cách vận động gia đình thực hiện nghĩa vụ thuế nào phù hợp?
+A. Doạ bố mẹ sẽ báo công an
+B. Bỏ mặc vì việc của người lớn
+C. Hỏi nhẹ nhàng, giải thích lợi ích và cùng tìm hiểu hướng dẫn chính thức
+D. Giấu việc không nộp thuế
+Đáp án: C
+Giải thích: Hỏi nhẹ nhàng và cùng tìm hiểu giúp gia đình làm đúng.

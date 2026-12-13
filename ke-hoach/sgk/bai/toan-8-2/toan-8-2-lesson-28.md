@@ -22,12 +22,29 @@ videos:
 Em hãy cùng quan sát hóa đơn tiền điện tháng này của gia đình để thấy sự phụ thuộc giữa tổng số tiền phải trả và lượng điện tiêu thụ nhé. 
 - Hàm số bậc nhất là hàm số được cho bằng công thức $y = ax + b$, trong đó $a$ và $b$ là các số cho trước và $a$ khác $0$.
 - Hàm số bậc nhất xác định với mọi giá trị của $x$ trên tập số thực và đồng biến khi $a > 0$, nghịch biến khi $a < 0$.
-- Đồ thị của hàm số $y = ax + b$ với $a$ khác $0$ là một đường thẳng cắt trục tung tại điểm có tung độ bằng $b$ và song song hoặc cắt trục hoành.
+- Đồ thị của hàm số $y = ax + b$ với $a$ khác $0$ là một đường thẳng cắt trục tung tại điểm có tung độ bằng $b$ và cắt trục hoành tại điểm có hoành độ $-\frac ba$.
+**Lập bảng giá trị.** Chọn vài giá trị của $x$ (nên có số âm, 0 và số dương), tính $y=ax+b$ rồi ghi vào bảng. Qua bảng, nếu $x$ tăng mà $y$ tăng thì hàm số đồng biến ($a>0$), nếu $x$ tăng mà $y$ giảm thì nghịch biến ($a<0$).
+
+**Các bước vẽ đồ thị $y=ax+b$.**
+- Bước 1: chọn hai điểm. Thuận tiện nhất là giao với hai trục: cho $x=0$ được $(0;b)$, cho $y=0$ được $\left(-\frac ba;0\right)$.
+- Bước 2: biểu diễn hai điểm trên mặt phẳng toạ độ.
+- Bước 3: vẽ đường thẳng đi qua hai điểm. Có thể lấy thêm điểm thứ ba để kiểm tra.
+
+**Nhận xét.** Hệ số $a$ cho biết độ dốc: $a>0$ đường thẳng đi lên (từ trái sang phải), $a<0$ đi xuống.
 
 ## Ví dụ
 **Ví dụ 1.** Cho hàm số bậc nhất $y = 2x - 4$. Hãy tìm giá trị của hàm số khi $x = 3$.
 Bước 1. Thay giá trị $x = 3$ vào biểu thức của hàm số đã cho.
 Bước 2. Thực hiện phép tính nhân và trừ để tìm ra kết quả cuối cùng là $y = 2$.
+**Ví dụ 2.** Lập bảng giá trị của $y=-2x+1$ với $x=-2;-1;0;1;2$.
+- Ta có $y=5;3;1;-1;-3$ tương ứng.
+- Khi $x$ tăng thì $y$ giảm, phù hợp với $a=-2<0$ nên hàm số nghịch biến.
+**Ví dụ 3.** Vẽ đồ thị $y=2x-1$.
+- Cho $x=0$ thì $y=-1$, được $(0;-1)$. Cho $y=0$ thì $x=\frac12$, được $\left(\frac12;0\right)$.
+- Biểu diễn hai điểm rồi vẽ đường thẳng qua chúng. Kiểm tra: $x=1$ cho $y=1$, điểm $(1;1)$ nằm trên đường thẳng.
+**Ví dụ 4.** Vẽ đồ thị $y=-x+3$.
+- Cho $x=0$ thì $y=3$; cho $y=0$ thì $x=3$. Hai điểm là $(0;3)$ và $(3;0)$.
+- Đường thẳng đi xuống từ trái sang phải vì $a=-1<0$.
 
 ## Dễ nhầm
 - Quên điều kiện $a$ khác $0$ dẫn đến nhận diện sai hàm số bậc nhất.
@@ -69,3 +86,17 @@ C. $m = 2$
 D. $m > 2$
 Đáp án: D
 Giải thích: Hàm số bậc nhất $y = ax + b$ đồng biến khi và chỉ khi hệ số $a > 0$. Đối với hàm số $y = (m - 2)x + 3$, ta cần điều kiện $m - 2 > 0$, suy ra $m > 2$.
+5. Đồ thị hàm số $y=-x+3$ cắt trục hoành tại điểm nào?
+A. $(0;3)$
+B. $(-3;0)$
+C. $(3;0)$
+D. $(1;2)$
+Đáp án: C
+Giải thích: Cho $y=0$ thì $-x+3=0$ suy ra $x=3$.
+6. Giá trị của hàm số $y=-2x+1$ tại $x=2$ là bao nhiêu?
+A. $-3$
+B. $5$
+C. $3$
+D. $-5$
+Đáp án: A
+Giải thích: $y=-2\cdot2+1=-3$.

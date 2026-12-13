@@ -30,6 +30,25 @@ Lan có một buổi tối để làm bài giới thiệu câu lạc bộ của 
 
 **Chèn đường dẫn.** Chọn cụm từ hoặc hình ảnh, vào thẻ Insert, chọn Link. Dán địa chỉ trang web vào ô Address hoặc chọn một tệp trong máy, rồi nháy OK. Khi trình chiếu, em nháy vào đó để mở video hay tài liệu.
 
+**Bài thực hành tổng hợp: làm bài trình chiếu hoàn chỉnh.** Chủ đề ví dụ: "Giữ gìn môi trường học đường".
+1. Lập dàn ý: Mở đầu, Thực trạng, Nguyên nhân, Giải pháp, Kết luận (5 đến 7 trang).
+2. Chọn bản mẫu hợp chủ đề, đặt phông chữ thống nhất.
+3. Mỗi trang một ý chính, 3 đến 5 dòng ngắn, kèm ảnh hoặc biểu đồ.
+4. Sao chép số liệu từ bảng tính, dán dạng biểu đồ.
+5. Chèn đường dẫn đến video hoặc tài liệu nếu cần.
+6. Thêm hiệu ứng chuyển trang vừa phải.
+7. Chạy thử, tập nói, chỉnh thời gian.
+
+**Tiêu chí đánh giá bài trình chiếu:**
+
+| Tiêu chí | Đạt khi |
+|---|---|
+| Nội dung | Đúng chủ đề, có nguồn, không sao chép nguyên văn |
+| Bố cục | Mỗi trang một ý, chữ đủ lớn, hình rõ |
+| Thẩm mĩ | Màu và phông thống nhất, không quá nhiều hiệu ứng |
+| Trình bày | Nói rõ, đúng thời gian |
+| Đạo đức | Ghi nguồn ảnh, xin phép khi dùng ảnh người khác |
+
 ## Ví dụ
 **Ví dụ 1.** Lan làm bài giới thiệu câu lạc bộ đọc sách từ bản mẫu.
 Bước 1. Vào File, New, chọn một mẫu đơn giản rồi chọn Create.
@@ -41,6 +60,11 @@ Bước 4. Thay ảnh minh hoạ bằng ảnh của lớp, xoá hai trang không
 Bước 1. Gõ dòng "Xem video" trên trang chiếu rồi chọn dòng đó.
 Bước 2. Chọn Insert, Link, dán địa chỉ video vào ô Address, nháy OK.
 Bước 3. Chạy thử bài trình chiếu và nháy vào dòng chữ để kiểm tra.
+
+**Ví dụ 3.** Một trang trong bài có 12 dòng chữ nhỏ. Cải tiến thế nào?
+Bước 1. Giữ ba ý chính, rút gọn mỗi ý thành một dòng.
+Bước 2. Chuyển số liệu thành biểu đồ hoặc hình.
+Bước 3. Phần giải thích chi tiết để nói miệng, không ghi hết trên trang.
 
 ## Dễ nhầm
 - Dán nguyên cả đoạn văn dài vào trang chiếu. Trang chiếu chỉ nên ghi ý chính, phần còn lại em nói.
@@ -83,3 +107,19 @@ C. Mẫu nền đen có rất nhiều hình tia chớp
 D. Mẫu nền sáng màu xanh, bố cục đơn giản, dễ đọc
 Đáp án: D
 Giải thích: Mẫu cần hợp chủ đề và không lấn át nội dung. Màu xanh và bố cục đơn giản hợp với bài về nước.
+
+5. Cách nào làm trang trình chiếu dễ đọc hơn?
+A. Viết cả đoạn văn dài
+B. Dùng thật nhiều màu và hiệu ứng
+C. Mỗi trang một ý chính, vài dòng ngắn kèm hình
+D. Chữ rất nhỏ để nhiều chữ
+Đáp án: C
+Giải thích: Ít chữ, ý rõ, có hình giúp người xem tập trung.
+
+6. Trước khi nộp bài trình chiếu, việc nào quan trọng?
+A. Chạy thử, kiểm tra nội dung, nguồn ảnh và thời gian
+B. Xoá toàn bộ nguồn trích dẫn
+C. Thêm thật nhiều hiệu ứng
+D. Đổi tên tệp thành tên bạn
+Đáp án: A
+Giải thích: Chạy thử và kiểm tra giúp bài hoàn chỉnh, đúng yêu cầu.

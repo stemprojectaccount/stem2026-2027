@@ -27,11 +27,27 @@ Khi em dùng cây gậy để bẩy một hòn đá to lên, em đang sử dụn
 - Cấu tạo của đòn bẩy gồm có điểm tựa gọi là ký hiệu là $O$, điểm tác dụng của lực cần nâng gọi là điểm tác dụng của lực $F_1$, và điểm tác dụng của lực của tay người tác dụng vào gọi là điểm tác dụng của lực $F_2$.
 - Đòn bẩy giúp con người làm việc nhẹ nhàng hơn bằng cách thay đổi hướng của lực hoặc làm thay đổi độ lớn của lực tác dụng.
 - Khi khoảng cách từ điểm tựa đến điểm đặt lực của tay lớn hơn khoảng cách từ điểm tựa đến điểm đặt lực của vật, ta dùng lực nhỏ hơn để nâng vật.
+**Ba loại đòn bẩy**
+- Cấu tạo: điểm tựa $O$, điểm đặt lực $F_1$ (thường là lực cản của vật), điểm đặt lực $F_2$ (lực tác dụng của tay), với các tay đòn $d_1$, $d_2$ tính từ điểm tựa.
+- Loại 1: điểm tựa nằm giữa hai lực. Ví dụ: bập bênh, kéo cắt giấy, kìm. Loại này có thể đổi hướng của lực (đè xuống để nâng lên).
+- Loại 2: lực cản của vật nằm giữa điểm tựa và lực tác dụng. Ví dụ: xe cút kít, cái mở nắp chai. Loại này luôn có lợi về lực vì tay đòn của lực tay lớn hơn.
+- Loại 3: lực tác dụng của tay nằm giữa điểm tựa và lực cản. Ví dụ: nhíp, cần câu. Loại này không có lợi về lực nhưng lợi về quãng đường và thao tác chính xác.
+
+**Điều kiện cân bằng của đòn bẩy**
+- Đòn bẩy cân bằng khi $F_1 \cdot d_1 = F_2 \cdot d_2$. Suy ra $\frac{F_1}{F_2} = \frac{d_2}{d_1}$: tay đòn của lực nào dài hơn thì lực đó nhỏ hơn.
+- Đổi hướng lực: dùng bập bênh hoặc xà beng, ta tác dụng lực xuống để vật bị nâng lên.
 
 ## Ví dụ
 **Ví dụ 1.** Một cái bập bênh ở công viên có điểm tựa nằm ở chính giữa thanh gỗ. Bạn An ngồi ở một đầu, hỏi bạn Bình muốn bập bênh thăng bằng thì phải ngồi thế nào.
 Bước 1. Xác định điểm tựa là trục chính giữa của bập bênh, khoảng cách từ điểm tựa đến hai đầu ghế là bằng nhau.
 Bước 2. Để bập bênh thăng bằng, trọng lượng của hai bạn nhân với khoảng cách từ vị trí ngồi đến điểm tựa phải bằng nhau, nghĩa là bạn Bình phải ngồi ở đầu bên kia và có cân nặng tương đương bạn An.
+**Ví dụ 2.** Dùng xà beng để nâng tảng đá nặng $1200\ N$. Khoảng cách từ điểm tựa đến tảng đá là $0,2\ m$, từ điểm tựa đến tay là $1,2\ m$. Tính lực tay tối thiểu.
+Bước 1. Điều kiện cân bằng: $F_1 \cdot d_1 = F_2 \cdot d_2$ với $F_1 = 1200\ N$, $d_1 = 0,2\ m$, $d_2 = 1,2\ m$.
+Bước 2. $F_2 = \frac{1200 \cdot 0,2}{1,2} = 200\ N$.
+
+**Ví dụ 3.** Phân loại: (a) kéo; (b) xe cút kít; (c) nhíp.
+Bước 1. Kéo: trục xoay ở giữa hai lực nên là loại $1$.
+Bước 2. Xe cút kít: bánh xe là điểm tựa, vật ở giữa nên loại $2$; nhíp: tay ở giữa điểm tựa và đầu gắp nên loại $3$.
 
 ## Dễ nhầm
 - Nhầm lẫn giữa vị trí của điểm tựa và vị trí tay người cầm khi phân tích các loại đòn bẩy trong thực tế.
@@ -72,3 +88,19 @@ C. Cái bấm móng tay nhỏ gọn.
 D. Cái xe cút kít chở vật liệu.
 Đáp án: B
 Giải thích: Cái cày đất hoạt động dựa trên sự kéo của trâu hoặc máy kết hợp với hình dạng lưỡi cày tạo mặt phẳng nghiêng và lực cắt, không phải là cơ cấu đòn bẩy.
+
+5. Dụng cụ nào sau đây là đòn bẩy loại $3$ (lực tay nằm giữa điểm tựa và lực cản)?
+A. Cái kéo
+B. Xe cút kít
+C. Bập bênh
+D. Cái nhíp
+Đáp án: D
+Giải thích: Khi gắp, tay bóp ở giữa điểm tựa (đầu nối hai nhánh) và đầu gắp, nên nhíp là đòn bẩy loại $3$.
+
+6. Một đòn bẩy cân bằng với $F_1 = 100\ N$, $d_1 = 0,5\ m$, $d_2 = 2\ m$. Lực $F_2$ bằng bao nhiêu?
+A. $400\ N$
+B. $50\ N$
+C. $25\ N$
+D. $200\ N$
+Đáp án: C
+Giải thích: $F_2 = \frac{F_1 d_1}{d_2} = \frac{100 \cdot 0,5}{2} = 25\ N$.

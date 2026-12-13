@@ -51,6 +51,22 @@ Lan học trực tuyến ở nhà. Bạn nói vào micro thì cô giáo nghe đ�
 - Lưu bài, đóng các phần mềm rồi tắt máy bằng lệnh Shut down.
 - Tắt máy và ngắt điện trước khi lau chùi.
 
+**Thiết bị lưu trữ và vai trò trong bốn khâu xử lí thông tin:**
+
+| Khâu | Việc làm | Thiết bị tiêu biểu |
+|---|---|---|
+| Thu thập | Đưa thông tin vào máy | Bàn phím, chuột, micro, webcam, máy quét |
+| Lưu trữ | Giữ thông tin lâu dài | Ổ đĩa cứng, ổ SSD, thẻ nhớ USB, thẻ nhớ |
+| Xử lí | Tính toán, biến đổi thông tin | Bộ xử lí trung tâm (CPU) |
+| Truyền | Gửi thông tin đi nơi khác | Card mạng, bộ phát Wi-Fi, cáp mạng |
+| Đưa ra | Cho con người nhận biết | Màn hình, loa, máy in |
+
+**Ví dụ thao tác sai gây lỗi:**
+- Rút USB khi máy đang chép tệp: tệp hỏng hoặc mất, USB có thể lỗi. Em phải đợi chép xong rồi chọn tháo thiết bị an toàn (Eject) mới rút.
+- Tắt nguồn đột ngột khi chưa lưu bài: mất phần chưa lưu và có thể làm lỗi hệ thống. Nên dùng lệnh Shut down.
+- Làm đổ nước lên bàn phím: có thể chập điện, hỏng máy. Tắt máy, rút điện, lau khô, báo người lớn.
+- Giật mạnh dây cắm hay ấn đầu cắm sai chiều: gãy chân cắm, hỏng cổng.
+
 ## Ví dụ
 **Ví dụ 1.** Em gọi video cho bà. Thiết bị nào là vào, thiết bị nào là ra?
 Bước 1. Tìm thông tin đi vào máy: micro nhận giọng của em, webcam nhận hình của em. Đây là hai thiết bị vào.
@@ -60,6 +76,11 @@ Bước 2. Tìm thông tin đi ra khỏi máy: màn hình hiện hình bà, loa 
 Bước 1. Xem máy chiếu đã có điện và đã bật chưa.
 Bước 2. Xem dây HDMI đã cắm chặt, đúng cổng ở cả hai đầu chưa.
 Bước 3. Trên Windows, nhấn phím Windows + P rồi chọn Duplicate để máy chiếu hiện giống màn hình máy tính.
+
+**Ví dụ 3.** Em chép bài từ máy tính vào USB và thấy thanh tiến trình chưa hết. Bạn bảo: "Rút luôn đi, nhanh thôi." Em làm gì?
+Bước 1. Nhận ra nguy cơ: rút khi đang chép làm hỏng tệp.
+Bước 2. Chờ chép xong, bấm biểu tượng tháo thiết bị an toàn, chọn USB.
+Bước 3. Khi máy báo "an toàn để tháo" mới rút USB.
 
 ## Dễ nhầm
 - Xét vào, ra theo phía con người. Phải xét theo phía máy tính: đưa thông tin vào máy là thiết bị vào.
@@ -102,3 +123,19 @@ C. Vì máy sẽ tốn nhiều điện hơn
 D. Vì có thể mất dữ liệu và gây lỗi máy
 Đáp án: D
 Giải thích: Mất điện đột ngột làm bài chưa lưu bị mất và có thể làm hỏng tệp của hệ điều hành. Nên dùng lệnh Shut down.
+
+5. Thiết bị nào thuộc nhóm thiết bị lưu trữ?
+A. Ổ đĩa cứng
+B. Micro
+C. Loa
+D. Máy in
+Đáp án: A
+Giải thích: Ổ đĩa cứng giữ thông tin lâu dài. Micro là thiết bị vào, loa và máy in là thiết bị ra.
+
+6. Việc nào gây lỗi cho tệp khi dùng USB?
+A. Chép xong rồi tháo an toàn
+B. Rút USB ngay khi máy đang chép tệp
+C. Cắm USB đúng cổng
+D. Kiểm tra USB bằng phần mềm diệt virus
+Đáp án: B
+Giải thích: Rút USB khi đang chép làm tệp hỏng hoặc mất.

@@ -111,8 +111,8 @@ D. Cố đi dù đang sốt rất nặng
 Giải thích: Báo sớm và xin lỗi giúp bạn không phải chờ và vẫn tin em. Im lặng là thất hứa, cố đi khi ốm thì hại sức khoẻ.
 
 6. Hành vi nào dưới đây không giữ chữ tín?
-A. Hứa trả sách thứ sáu và trả đúng hẹn
-B. Báo trước khi không thể đến buổi họp nhóm
+A. Báo trước khi không thể đến buổi họp nhóm
+B. Hứa trả sách thứ sáu và trả đúng hẹn
 C. Hứa giúp bạn nhưng không làm, sau đó nói là quên
 D. Từ chối lời hứa mình không làm được ngay từ đầu
 Đáp án: C

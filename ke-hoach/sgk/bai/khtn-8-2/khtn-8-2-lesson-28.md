@@ -21,11 +21,31 @@ Khi em chạm tay vào một chiếc thìa kim loại cắm trong cốc nước 
 - Dẫn nhiệt là hình thức truyền nhiệt chủ yếu ở chất rắn, trong đó nhiệt năng được truyền từ phần này sang phần khác của vật hoặc giữa các vật tiếp xúc nhau.
 - Đối lưu là hình thức truyền nhiệt bằng các dòng chất lỏng hoặc chất khí chuyển động thành dòng, phổ biến ở chất lỏng và chất khí.
 - Bức xạ nhiệt là hình thức truyền nhiệt bằng các tia nhiệt truyền thẳng qua không gian, có thể diễn ra ngay cả trong chân không.
+**Hiệu ứng nhà kính (sự truyền năng lượng)**
+- Mặt Trời bức xạ năng lượng xuống Trái Đất. Phần lớn xuyên qua khí quyển, mặt đất hấp thụ và nóng lên, rồi mặt đất lại bức xạ nhiệt (tia hồng ngoại) lên trời. Các khí nhà kính như $\text{CO}_2$, $\text{CH}_4$, hơi nước giữ lại một phần nhiệt này nên Trái Đất ấm hơn so với khi không có chúng. Đó là hiệu ứng nhà kính tự nhiên, cần thiết cho sự sống.
+- Khi con người đốt nhiều nhiên liệu hoá thạch (than, dầu, khí) và phá rừng, lượng khí nhà kính tăng, giữ thêm nhiều nhiệt làm Trái Đất nóng lên và góp phần gây biến đổi khí hậu. Sơ đồ truyền năng lượng: Mặt Trời $\rightarrow$ (bức xạ) $\rightarrow$ mặt đất $\rightarrow$ (bức xạ nhiệt) $\rightarrow$ khí nhà kính giữ lại $\rightarrow$ khí quyển ấm lên.
+
+**Vật dẫn nhiệt tốt và vật cách nhiệt tốt**
+- Dẫn nhiệt tốt: kim loại như đồng, nhôm, sắt. Nồi, chảo làm bằng kim loại để nhiệt truyền nhanh từ bếp vào thức ăn.
+- Cách nhiệt tốt: nhựa, gỗ, xốp, len, bông, không khí khô đứng yên. Quai nồi bằng nhựa hoặc gỗ không bị nóng tay; áo bông, chăn giữ ấm vì ngăn nhiệt từ cơ thể truyền ra; hộp xốp giữ đá lạnh hoặc thức ăn nóng.
+
+**Vận dụng giải thích**
+- Gió biển: ban ngày đất nóng nhanh hơn biển nên không khí trên đất nóng lên, bay lên, không khí mát từ biển tràn vào đất (gió từ biển vào). Ban đêm đất nguội nhanh hơn biển nên chiều ngược lại.
+- Nhà kính trồng cây: kính cho ánh sáng đi vào nhưng ngăn không khí ấm bay ra ngoài nên nhà giữ được nhiệt.
+- Đổ nước sôi vào cốc thuỷ tinh dày dễ nứt: lớp thuỷ tinh bên trong nóng và nở trước, lớp ngoài chưa kịp nở nên cốc nứt (thuỷ tinh dẫn nhiệt kém).
+- Quả bóng bàn bị bẹp, nhúng nước nóng sẽ phồng lại vì không khí bên trong nở ra.
 
 ## Ví dụ
 **Ví dụ 1.** Giải thích vì sao khi bật quạt sưởi ở trong phòng, em đứng ở xa vẫn cảm thấy ấm.
 Bước 1. Xác định hiện tượng tia nhiệt từ bóng đèn của quạt sưởi truyền qua không khí đến cơ thể người mà không cần chất trung gian môi trường truyền nhiệt trực tiếp.
 Bước 2. Kết luận đây là hình thức bức xạ nhiệt.
+**Ví dụ 2.** Vì sao tay cầm của chảo thường làm bằng nhựa hoặc gỗ?
+Bước 1. Đáy chảo bằng kim loại để dẫn nhiệt tốt từ bếp vào thức ăn.
+Bước 2. Tay cầm bằng nhựa hoặc gỗ là vật cách nhiệt tốt nên không truyền nhiệt nhanh vào tay, tránh bỏng.
+
+**Ví dụ 3.** Vì sao nhà kính trồng rau hoa giữ ấm tốt vào mùa lạnh?
+Bước 1. Ánh sáng Mặt Trời xuyên qua kính, làm đất và cây ấm lên.
+Bước 2. Kính ngăn không khí ấm trong nhà đối lưu ra ngoài nên nhiệt được giữ lại.
 
 ## Dễ nhầm
 - Nhầm lẫn giữa dẫn nhiệt và đối lưu khi giải thích các hiện tượng truyền nhiệt trong chất lỏng và chất khí.
@@ -66,3 +86,19 @@ C. Hai vật có cùng nhiệt độ thì vẫn có sự truyền nhiệt qua l�
 D. Chiều truyền nhiệt phụ thuộc vào khối lượng của hai vật tiếp xúc.
 Đáp án: B
 Giải thích: Nhiệt năng luôn tự động truyền từ vật có nhiệt độ cao sang vật có nhiệt độ thấp hơn cho đến khi hai vật có cùng nhiệt độ thì dừng lại.
+
+5. Khí nào sau đây là khí nhà kính chủ yếu do đốt nhiên liệu hoá thạch thải ra?
+A. $\text{CO}_2$
+B. $\text{O}_2$
+C. $\text{N}_2$
+D. $\text{H}_2$
+Đáp án: A
+Giải thích: Đốt than, dầu, khí thải ra $\text{CO}_2$, một khí nhà kính làm tăng hiệu ứng nhà kính.
+
+6. Vật liệu nào sau đây phù hợp làm áo giữ ấm vì cách nhiệt tốt?
+A. Đồng
+B. Nhôm
+C. Sắt
+D. Bông, len
+Đáp án: D
+Giải thích: Bông, len giữ không khí đứng yên giữa các sợi nên dẫn nhiệt kém, giữ ấm tốt.

@@ -21,10 +21,18 @@ Em hãy tưởng tượng mình đang làm nhà khoa học nhỏ để đo xem c
 - Bước hai, em nối joulemeter với nguồn điện và bộ phận nung nóng nước đặt trong bình.
 - Bước ba, em đọc nhiệt độ ban đầu của nước trên cảm biến nhiệt độ trước khi bật nguồn.
 - Bước bốn, em bật nguồn điện, theo dõi thời gian và số đo năng lượng nhiệt trên joulemeter cùng nhiệt độ cuối cùng của nước khi kết thúc.
+**Thu thập và xử lí số liệu**
+- Bảng ghi số liệu: khối lượng nước $m$, nhiệt độ đầu $t_1$, nhiệt độ cuối $t_2$, số chỉ joulemeter $E$ (năng lượng cung cấp). Tính $\Delta t = t_2 - t_1$.
+- Nhiệt lượng nước thu vào: $Q = m \cdot c \cdot \Delta t$ với $c = 4200\text{ J/(kg.K)}$. So sánh $Q$ với $E$: thường $Q$ nhỏ hơn $E$ vì một phần năng lượng toả ra bình và môi trường.
+- Hiệu suất sử dụng năng lượng: $H = \frac{Q}{E} \cdot 100\%$.
+- Lưu ý an toàn: cẩn thận với nước nóng và điện; kiểm tra dây điện trước khi bật nguồn; không để dây điện gần nước đổ; khuấy nhẹ để nhiệt độ đều.
 
 ## Ví dụ
 **Ví dụ 1.** Tính năng lượng nhiệt cung cấp cho nước khi joulemeter chỉ số liệu $E = 1200\text{ J}$ trong quá trình nung nóng.
 Bước 1. Xác định trực tiếp giá trị năng lượng nhiệt từ màn hình joulemeter là $1200\text{ J}$.
+**Ví dụ 2.** Thí nghiệm: $m = 0,2\text{ kg}$ nước tăng nhiệt độ $10\ ^\circ\text{C}$; joulemeter chỉ $9600\text{ J}$. Tính $Q$ và hiệu suất.
+Bước 1. $Q = 0,2 \cdot 4200 \cdot 10 = 8400\text{ J}$.
+Bước 2. $H = \frac{8400}{9600} \cdot 100\% = 87,5\%$; phần còn lại là năng lượng hao phí ra môi trường.
 
 ## Dễ nhầm
 - Quên không ghi lại nhiệt độ ban đầu của nước trước khi bật nguồn điện làm sai lệch kết quả tính toán.
@@ -64,3 +72,19 @@ C. Thước kẻ dài dùng đo mực nước.
 D. Đèn cồn cung cấp ngọn lửa nhỏ.
 Đáp án: B
 Giải thích: Cảm biến nhiệt độ được sử dụng kết hợp nhằm theo dõi sát sao sự thay đổi nhiệt độ của nước trong suốt quá trình đo.
+
+5. Trong thí nghiệm đun nước, nhiệt lượng nước thu vào thường nhỏ hơn số chỉ joulemeter. Nguyên nhân chính là gì?
+A. Joulemeter đo sai hoàn toàn
+B. Nước tự sinh ra năng lượng
+C. Một phần năng lượng toả ra bình và môi trường
+D. Khối lượng nước tăng lên
+Đáp án: C
+Giải thích: Năng lượng cung cấp không được nước thu vào hết mà hao phí một phần ra môi trường.
+
+6. Nước $0,1\text{ kg}$ tăng thêm $5\ ^\circ\text{C}$. Nhiệt lượng nước thu vào là bao nhiêu ($c = 4200\text{ J/(kg.K)}$)?
+A. $420\text{ J}$
+B. $2100\text{ J}$
+C. $4200\text{ J}$
+D. $21000\text{ J}$
+Đáp án: B
+Giải thích: $Q = 0,1 \cdot 4200 \cdot 5 = 2100\text{ J}$.

@@ -32,6 +32,11 @@ Bài viết dài mười trang, em phát hiện mình gõ sai tên "Nguyễn Hu�
 
 Replace All rất nhanh nhưng có thể thay nhầm. Từ cần tìm càng ngắn thì càng dễ nhầm. Nếu không chắc, hãy thay từng chỗ. Lỡ tay thì nhấn **Ctrl + Z** để quay lại.
 
+**Tuỳ chọn tìm kiếm:**
+- **Match case**: phân biệt chữ hoa, chữ thường. Hữu ích khi chỉ muốn sửa "An" mà không sửa "an".
+- **Find whole words only**: chỉ tìm cả từ nguyên vẹn, không tìm từ chứa trong từ khác. Ví dụ tìm "an" không thấy "ngan".
+Chọn các tuỳ chọn này giúp Replace All an toàn hơn.
+
 ## Ví dụ
 **Ví dụ 1.** Sửa "Nguyễn Huê" thành "Nguyễn Huệ" trong cả bài.
 Bước 1. Nhấn Ctrl + H.
@@ -40,6 +45,11 @@ Bước 3. Bấm Replace All vì cụm từ này rõ ràng, khó nhầm.
 Bước 4. Đọc số lần thay máy báo, rồi tìm lại "Nguyễn Huê" để chắc không còn.
 
 **Ví dụ 2.** Muốn đổi "an" thành "An" (tên bạn) mà bấm Replace All. Chữ "bàn" vẫn giữ nguyên vì có dấu, nhưng "ngan" có thể thành "ngAn". Nên bấm Find Next và thay từng chỗ.
+
+**Ví dụ 3.** Văn bản có chữ "tin" lặp lại nhiều, em chỉ muốn đổi từ "tin" (thông tin) thành "dữ liệu" mà không đổi "tính" hay "tinh".
+Bước 1. Mở Replace (Ctrl + H), điền "tin" và "dữ liệu".
+Bước 2. Chọn "Find whole words only" để chỉ thay từ nguyên vẹn "tin".
+Bước 3. Bấm Find Next xem từng chỗ, thay hợp lí; không chắc thì không thay.
 
 ## Dễ nhầm
 - Dùng Find khi cần sửa hàng loạt. Find chỉ tìm, không sửa.
@@ -82,3 +92,19 @@ C. Nhấn Ctrl + Z để quay lại
 D. In ra giấy
 Đáp án: C
 Giải thích: Ctrl + Z hoàn tác thao tác vừa làm, văn bản trở về như trước.
+
+5. Tuỳ chọn nào giúp chỉ tìm từ nguyên vẹn, không tìm từ nằm trong từ khác?
+A. Match case
+B. Find whole words only
+C. Replace All
+D. Find Next
+Đáp án: B
+Giải thích: Find whole words only chỉ tìm cả từ, tránh sửa nhầm từ chứa nó.
+
+6. Em muốn sửa "Hà" thành "Hoà" nhưng không sửa chữ "hà" viết thường. Em nên bật tuỳ chọn nào?
+A. Match case
+B. Find Next
+C. Close
+D. Print
+Đáp án: A
+Giải thích: Match case phân biệt hoa thường nên chỉ chọn "Hà" viết hoa.

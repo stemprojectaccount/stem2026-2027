@@ -17,11 +17,21 @@ videos:
 
 ## Kiến thức cần nhớ
 Em muốn biết các thiết bị trong nhà hoạt động tốt không thì phải đo đạc dòng điện đúng cách. Để đo cường độ dòng điện đi qua một thiết bị, em dùng ampe kế mắc nối tiếp với thiết bị đó trong mạch. Chốt dương của ampe kế phải nối về phía cực dương của nguồn điện. Để đo hiệu điện thế giữa hai đầu thiết bị, em dùng vôn kế mắc song song vào hai đầu thiết bị đó. Chốt dương của vôn kế cũng phải nối với phía cực dương của nguồn. Em cần chọn dụng cụ có giới hạn đo phù hợp với giá trị cần đo để bảo vệ thiết bị. Khi làm thí nghiệm, em phải kiểm tra kĩ các mối nối dây dẫn trước khi đóng công tắc nguồn.
+**Thí nghiệm đo cường độ dòng điện bằng ampe kế**
+- Dụng cụ: pin, công tắc, bóng đèn, ampe kế, dây nối. Cách làm: mắc mạch nối tiếp pin, công tắc, bóng đèn, ampe kế (chốt dương ampe kế về phía cực dương nguồn). Chọn thang đo lớn trước. Đóng công tắc, đọc số chỉ khi mắt nhìn vuông góc mặt đồng hồ, đọc xong mở công tắc. Làm lại với số pin tăng dần.
+- Bảng ghi kết quả (số liệu minh hoạ): $1$ pin, $I = 0,10\text{ A}$; $2$ pin, $I = 0,18\text{ A}$. Kết luận: số chỉ ampe kế là cường độ dòng điện chạy qua đèn; nguồn có hiệu điện thế lớn hơn thì cường độ dòng điện lớn hơn, đèn sáng hơn.
+
+**Thí nghiệm đo hiệu điện thế hai cực của pin**
+- Dụng cụ: vôn kế, pin tiểu, ắc quy nhỏ (nếu có), dây nối. Cách làm: nối chốt dương vôn kế với cực dương pin, chốt âm với cực âm, đọc số chỉ khi chưa nối đèn. Pin tiểu mới cho khoảng $1,5\text{ V}$; hai pin nối tiếp cho khoảng $3\text{ V}$; ắc quy xe máy thường có hiệu điện thế định mức $6\text{ V}$ hoặc $12\text{ V}$.
+- Kết luận: số chỉ vôn kế giữa hai cực cho biết khả năng sinh dòng của nguồn; pin cũ, yếu cho số chỉ nhỏ hơn. Lưu ý: không nối trực tiếp hai cực ắc quy bằng dây dẫn, không chạm vào dung dịch bên trong ắc quy.
 
 ## Ví dụ
 **Ví dụ 1.** Em cần đo cường độ dòng điện chạy qua một bóng đèn với giá trị dự tính là $0,3\text{ A}$. Em nên chọn ampe kế có giới hạn đo và độ chia nhỏ nhất là bao nhiêu để đo chính xác nhất?
 Bước 1. Xác định giá trị cần đo là $0,3\text{ A}$ nhỏ hơn giới hạn đo của dụng cụ.
 Bước 2. Chọn ampe kế có giới hạn đo $0,5\text{ A}$ hoặc $1\text{ A}$ và độ chia nhỏ nhất phù hợp.
+**Ví dụ 2.** Ampe kế trong mạch có thang đo $0$ đến $0,6\text{ A}$ với $5$ vạch chia giữa các vạch $0$ và $0,1\text{ A}$; kim chỉ vào vạch thứ $9$ sau vạch $0,2\text{ A}$. Đọc giá trị.
+Bước 1. Độ chia nhỏ nhất: $0,1 : 5 = 0,02\text{ A}$.
+Bước 2. Giá trị: $0,2 + 9 \cdot 0,02 = 0,38\text{ A}$.
 
 ## Dễ nhầm
 - Mắc nhầm vôn kế nối tiếp hoặc ampe kế song song làm hỏng thiết bị đo.
@@ -63,3 +73,19 @@ C. Đèn trong mạch điện sẽ lập tức bị cháy sáng do quá tải đ
 D. Nguồn điện sẽ bị ngắn mạch và làm đứt cầu chì của mạch.
 Đáp án: A
 Giải thích: Vôn kế có chiều dòng điện quy ước, nếu mắc ngược cực thì kim bị đẩy quay ngược về phía trái, dễ làm cong kim hoặc hỏng vôn kế.
+
+5. Khi đọc số chỉ của ampe kế, em cần để mắt như thế nào?
+A. Nhìn chếch từ bên trái
+B. Nhìn chếch từ phía trên
+C. Nhìn vuông góc với mặt đồng hồ
+D. Nhắm mắt lại để tránh sai số
+Đáp án: C
+Giải thích: Nhìn vuông góc với mặt đồng hồ giúp đọc đúng vạch kim chỉ, tránh sai số do góc nhìn.
+
+6. Pin tiểu mới khi đo bằng vôn kế giữa hai cực (chưa nối thiết bị) cho số chỉ gần nhất là bao nhiêu?
+A. $0\text{ V}$
+B. $12\text{ V}$
+C. $220\text{ V}$
+D. $1,5\text{ V}$
+Đáp án: D
+Giải thích: Pin tiểu có hiệu điện thế khoảng $1,5\text{ V}$.

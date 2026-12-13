@@ -28,11 +28,35 @@ Em muốn trực quan hóa kết quả học tập của lớp để thầy cô 
 - Phần mềm bảng tính cung cấp sẵn công cụ tạo biểu đồ nằm trong dải lệnh Insert.
 - Người dùng cần chọn vùng dữ liệu cần vẽ, chọn nhóm biểu đồ phù hợp, sau đó chỉnh sửa tiêu đề và chú thích cho biểu đồ.
 
+**Chọn vùng dữ liệu cho từng loại biểu đồ:**
+- Biểu đồ cột: chọn cột tên (nhãn) và cột số, ví dụ danh sách môn và điểm.
+- Biểu đồ đường: chọn dữ liệu có thứ tự thời gian, như điểm theo từng tháng.
+- Biểu đồ tròn: chọn một cột số tạo thành các phần của một tổng, như tỉ lệ chi tiêu.
+Nếu cột tên và cột số không liền nhau, giữ phím Ctrl để chọn thêm.
+
+**Chỉnh biểu đồ sau khi tạo:**
+- Tiêu đề: nháy vào Chart Title, gõ tiêu đề rõ ràng ("Điểm các môn học kì I").
+- Chú thích (Legend): bật, tắt hoặc đổi vị trí; hữu ích khi có nhiều dãy số liệu.
+- Đổi loại biểu đồ: chọn biểu đồ, vào thẻ Chart Design, chọn Change Chart Type.
+- Nhãn dữ liệu, tên trục: thêm trong Chart Elements để người xem đọc dễ.
+
 ## Ví dụ
 **Ví dụ 1.** Em muốn tạo biểu đồ cột để so sánh điểm trung bình các môn học của em trong học kỳ một.
 Bước 1. Em chọn toàn bộ bảng dữ liệu điểm số các môn.
 Bước 2. Em nháy chọn thẻ Insert trên dải lệnh.
 Bước 3. Em chọn nhóm biểu đồ cột Column và chọn kiểu biểu đồ em thích để hiển thị kết quả lên trang tính.
+
+**Ví dụ 2.** Điểm trung bình các môn: Toán 8, Văn 7, Anh 9, Tin 10. Vẽ biểu đồ cột và nhận xét.
+Bước 1. Nhập tên môn ở A2:A5, điểm ở B2:B5.
+Bước 2. Chọn A1:B5, vào Insert, chọn Column.
+Bước 3. Đặt tiêu đề "Điểm các môn học kì I", bật nhãn dữ liệu.
+Bước 4. Nhận xét: Tin cao nhất (10), Văn thấp nhất (7); chênh lệch $10 - 7 = 3$ điểm.
+
+**Ví dụ 3.** Chi tiêu tháng (nghìn đồng): Ăn 2400, Học 600, Khác 1000. Dùng biểu đồ nào?
+Bước 1. Tổng $= 2400 + 600 + 1000 = 4000$; tỉ lệ ăn $= 2400 : 4000 = 60\%$.
+Bước 2. Muốn xem tỉ lệ các phần trong tổng, dùng biểu đồ tròn.
+Bước 3. Chọn dữ liệu, Insert, Pie; bật nhãn phần trăm.
+Bài tập: vẽ biểu đồ đường cho điểm Toán theo tháng và đổi sang biểu đồ cột bằng Change Chart Type.
 
 ## Dễ nhầm
 - Quên không chọn đúng vùng dữ liệu cần vẽ trước khi nhấn lệnh tạo biểu đồ khiến biểu đồ hiển thị trống hoặc sai thông tin.
@@ -75,3 +99,19 @@ C. Giúp người xem dễ dàng so sánh và nắm bắt xu hướng số liệ
 D. Tự động tính toán các hàm toán học phức tạp thay cho ô tính
 Đáp án: C
 Giải thích: Biểu đồ trực quan hóa số liệu giúp người xem dễ dàng phân tích xu hướng, so sánh và đưa ra nhận xét nhanh hơn bảng số.
+
+5. Muốn xem sự thay đổi điểm Toán qua các tháng, em chọn loại biểu đồ nào?
+A. Biểu đồ đường
+B. Biểu đồ tròn
+C. Không cần biểu đồ
+D. Biểu đồ cột bắt buộc
+Đáp án: A
+Giải thích: Biểu đồ đường thích hợp cho theo dõi thay đổi theo thời gian.
+
+6. Muốn đổi biểu đồ cột sang biểu đồ tròn sau khi đã tạo, em làm thế nào?
+A. Xoá biểu đồ vẽ lại từ đầu
+B. Dùng lệnh Change Chart Type
+C. Đổi tên tệp
+D. Không đổi được
+Đáp án: B
+Giải thích: Change Chart Type cho phép đổi loại biểu đồ mà không phải làm lại.

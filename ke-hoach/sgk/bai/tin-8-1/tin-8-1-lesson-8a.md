@@ -27,11 +27,35 @@ Khi em làm báo cáo hay bài tập trên máy tính, trang văn bản sẽ rõ
 - Hình ảnh minh họa làm cho trang viết sinh động và dễ hiểu hơn. Em chọn lệnh chèn hình ảnh từ tệp tin lưu trên máy tính, sau đó chỉnh sửa kích thước hoặc vị trí để ảnh nằm hài hòa với chữ.
 - Em có thể thay đổi cách hiển thị của ảnh so với văn bản xung quanh như để ảnh nằm trên một dòng riêng hoặc nằm ngay giữa các dòng chữ.
 
+**Chèn, xoá, co dãn ảnh và vẽ hình đồ hoạ:**
+- Chèn ảnh: thẻ Insert, chọn Pictures, chọn tệp ảnh.
+- Co dãn: kéo ở góc ảnh để giữ tỉ lệ, kéo ở cạnh sẽ làm méo.
+- Xoá ảnh: nháy chọn ảnh rồi nhấn Delete.
+- Vẽ hình đồ hoạ: Insert, Shapes, chọn hình (chữ nhật, mũi tên, ngôi sao), kéo chuột trên trang để vẽ; có thể đổi màu và đường viền.
+
+**Các loại danh sách:**
+- Kí hiệu (Bullets): dấu chấm tròn trước mỗi ý, đổi kiểu kí hiệu trong mũi tên của nút Bullets.
+- Đánh số (Numbering): 1, 2, 3 hoặc a, b, c cho các bước có thứ tự.
+- Nhiều cấp (Multilevel): ý chính và ý con; nhấn Tab để hạ cấp, Shift + Tab để nâng cấp.
+
+**Sản phẩm tổng hợp (tờ rơi, báo cáo, áp phích):** có tiêu đề to, ảnh minh hoạ, hình đồ hoạ, danh sách ngắn, đầu trang ghi tên lớp và ngày.
+
 ## Ví dụ
 **Ví dụ 1.** Em muốn tạo danh sách ba món đồ dùng học tập gồm bút, thước và tẩy trong văn bản.
 Bước 1. Em gõ ba từ đó thành ba dòng riêng biệt.
 Bước 2. Em bôi đen ba dòng vừa gõ.
 Bước 3. Em nhấn chuột vào biểu tượng danh sách ký hiệu trên thanh công cụ để tạo dấu chấm tròn trước mỗi dòng.
+
+**Ví dụ 2.** Làm tờ rơi "Giữ gìn vệ sinh lớp học".
+Bước 1. Gõ tiêu đề, căn giữa, chữ lớn, màu nổi bật.
+Bước 2. Chèn ảnh dọn lớp, kéo góc thu nhỏ vừa trang.
+Bước 3. Vẽ mũi tên chỉ vào ảnh, ghi chú; tạo danh sách đánh số ba việc cần làm.
+Bước 4. Thêm đầu trang "Lớp 8A - Năm học", xem lại rồi lưu và in.
+
+**Ví dụ 3.** Em chèn ảnh bị méo mặt người. Nguyên nhân và cách sửa.
+Bước 1. Nguyên nhân: kéo ở cạnh nên tỉ lệ thay đổi.
+Bước 2. Nhấn Ctrl + Z hoàn tác.
+Bước 3. Kéo ở góc ảnh để giữ tỉ lệ.
 
 ## Dễ nhầm
 - Nhầm lẫn giữa việc tạo danh sách thủ công bằng cách tự gõ dấu chấm với việc dùng lệnh tự động của phần mềm, dẫn đến khi xuống dòng hoặc thêm ý mới thì số thứ tự không tự động cập nhật.
@@ -72,3 +96,19 @@ C. Giúp máy tính in trang giấy nhanh hơn
 D. Biến toàn bộ chữ viết thành hình ảnh
 Đáp án: B
 Giải thích: Danh sách dạng liệt kê giúp các ý, các mục được tách bạch rõ ràng, giúp người đọc nắm bắt thông tin nhanh chóng và dễ dàng hơn.
+
+5. Muốn tạo danh sách các bước làm có thứ tự 1, 2, 3, em dùng lệnh nào?
+A. Bullets
+B. Numbering
+C. Shapes
+D. Pictures
+Đáp án: B
+Giải thích: Numbering đánh số thứ tự tự động cho các bước.
+
+6. Cách nào đúng để thu nhỏ ảnh mà không bị méo?
+A. Kéo ở cạnh trên
+B. Kéo ở cạnh bên
+C. Kéo ở góc ảnh
+D. Xoá ảnh rồi chèn lại nhỏ
+Đáp án: C
+Giải thích: Kéo ở góc giữ nguyên tỉ lệ rộng và cao của ảnh.

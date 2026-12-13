@@ -20,11 +20,26 @@ Khi em đun nóng một thanh đồng, em có thấy nó dài ra một chút kh�
 - Chất rắn nở vì nhiệt ít nhất, chất khí nở vì nhiệt nhiều nhất.
 - Các chất khí khác nhau nở vì nhiệt giống nhau.
 - Chất rắn và chất lỏng khác nhau thì nở vì nhiệt khác nhau.
+**Thí nghiệm về sự nở vì nhiệt**
+- Quả cầu và vòng: quả cầu kim loại vừa lọt qua vòng kim loại. Nung nóng quả cầu thì không lọt qua vòng; để nguội hoặc nhúng nước lạnh thì lại lọt. Kết luận: chất rắn nở khi nóng, co khi lạnh. Lưu ý: dùng kẹp, tránh bỏng.
+- Băng kép: ghép chặt hai thanh kim loại khác nhau (đồng và sắt) cùng kích thước. Khi nung nóng, băng kép cong về phía thanh nở ít hơn (sắt) vì đồng nở vì nhiệt nhiều hơn sắt. Kết luận: các chất rắn khác nhau nở vì nhiệt khác nhau.
+- Nước và dầu: hai bình giống nhau, một đựng nước, một đựng dầu ăn, cùng thể tích, mỗi bình có ống thuỷ tinh nhỏ cắm xuyên nút. Đặt cả hai vào chậu nước nóng: mực chất lỏng trong ống dâng lên; ống ở bình dầu dâng cao hơn. Kết luận: chất lỏng khác nhau nở vì nhiệt khác nhau.
+
+**Công dụng và tác hại của sự nở vì nhiệt**
+- Có ích: nhiệt kế dùng chất lỏng nở khi nóng; băng kép dùng trong rơ le nhiệt (bàn là, ấm điện tự ngắt) vì khi nóng nó cong và ngắt mạch.
+- Tác hại và cách phòng: đường ray tàu hoả phải để khe hở ở chỗ nối, cầu có khe giãn nở để mùa nóng không bị cong vênh; dây điện treo ngoài trời mùa nóng bị võng xuống vì nở dài; ống nước, ống dẫn dài phải có đoạn uốn cong.
 
 ## Ví dụ
 **Ví dụ 1.** Giải thích vì sao các ống dẫn nước bằng kim loại dài thường được đặt có các đoạn uốn cong hình vòng cung ở một số chỗ.
 Bước 1. Nhận biết khi trời nắng nóng, nhiệt độ tăng làm cho ống dẫn nước bằng kim loại nở dài ra.
 Bước 2. Các đoạn uốn cong giúp ống có không gian co giãn an toàn, tránh làm gãy hỏng đường ống.
+**Ví dụ 2.** Vì sao đường ray tàu hoả phải để khe hở giữa hai thanh ray?
+Bước 1. Vào ngày nắng nóng, thanh ray nở dài ra.
+Bước 2. Nếu không có khe hở, các thanh ray ép vào nhau, bị cong vênh, nguy hiểm khi tàu chạy; khe hở cho phép ray nở ra an toàn.
+
+**Ví dụ 3.** Vì sao băng kép đồng và sắt cong khi nung nóng?
+Bước 1. Hai thanh có cùng nhiệt độ nhưng đồng nở nhiều hơn sắt.
+Bước 2. Thanh nở nhiều dài hơn nên nằm ở phía ngoài chỗ cong, băng kép cong về phía thanh sắt.
 
 ## Dễ nhầm
 - Nhầm lẫn mức độ nở vì nhiệt giữa các chất. Chất khí nở nhiều nhất, rồi đến chất lỏng, cuối cùng là chất rắn nở ít nhất.
@@ -65,3 +80,19 @@ C. Nước nóng lên sẽ nở ra và tràn qua miệng ấm gây mất an toà
 D. Ấm đun nước bằng kim loại sẽ bị co lại khi gặp nhiệt độ cao từ ngọn lửa.
 Đáp án: C
 Giải thích: Khi đun, nước trong ấm nóng lên và nở ra về thể tích, nếu đổ quá đầy thì nước sẽ tràn ra ngoài, có thể làm tắt bếp hoặc gây nguy hiểm.
+
+5. Hiện tượng nào cho thấy các chất rắn khác nhau nở vì nhiệt khác nhau?
+A. Quả bóng bàn bẹp phồng lại trong nước nóng
+B. Băng kép đồng sắt cong khi nung nóng
+C. Nước đá tan chảy
+D. Nước bay hơi
+Đáp án: B
+Giải thích: Hai thanh kim loại khác nhau nở khác nhau nên băng kép cong khi bị nung nóng.
+
+6. Ứng dụng nào sau đây dựa trên sự nở vì nhiệt của chất lỏng?
+A. Rơ le nhiệt dùng băng kép
+B. Nhiệt kế thuỷ ngân hoặc nhiệt kế rượu
+C. Khe hở đường ray
+D. Chốt thanh cầu
+Đáp án: B
+Giải thích: Chất lỏng trong nhiệt kế nở ra khi nóng nên mực chất lỏng dâng lên theo nhiệt độ.

@@ -45,6 +45,10 @@ Thứ tự tính giống như trong Toán: trong ngoặc trước, rồi luỹ t
 - `#DIV/0!`: chia cho 0 hoặc cho ô trống.
 - `#####`: cột quá hẹp, hãy kéo cột rộng ra.
 
+**Vì sao đưa công thức vào bảng tính là cách điều khiển tính toán tự động?** Khi viết công thức dùng địa chỉ ô, em chỉ nói cho máy biết "cần tính gì từ những ô nào". Sau đó, hễ dữ liệu ở các ô đó thay đổi, bảng tính tự tính lại kết quả mà em không phải bấm máy hay tính lại. Em điều khiển quá trình tính bằng cách đặt công thức một lần.
+
+**Ví dụ minh hoạ:** ô D2 có `=B2*C2`. Đổi B2 từ 10000 sang 12000, D2 tự đổi, các ô tổng cộng dùng D2 cũng tự đổi theo.
+
 ## Ví dụ
 **Ví dụ 1.** Tính tiền bán nước.
 
@@ -62,6 +66,11 @@ Bước 3. Sửa giá trà chanh ở B2 thành 12000. Ô D2 tự đổi thành 3
 Bước 1. Chu vi bằng tổng chiều dài và chiều rộng rồi nhân 2.
 Bước 2. Gõ `=(B2+C2)*2`, được 26.
 Bước 3. Nếu quên ngoặc, `=B2+C2*2` cho 18 vì máy nhân trước rồi mới cộng.
+
+**Ví dụ 3.** Bảng điểm: B2 = 7, C2 = 8, D2 = `=(B2+C2)/2`. Khi sửa C2 thành 9, D2 thay đổi thế nào?
+Bước 1. Ban đầu $(7 + 8) : 2 = 7{,}5$.
+Bước 2. Sửa C2 thành 9: $(7 + 9) : 2 = 8$.
+Bước 3. Ô D2 tự cập nhật thành 8, không cần gõ lại công thức.
 
 ## Dễ nhầm
 - Quên dấu `=` ở đầu. Máy coi nội dung là văn bản và chỉ hiện lại đúng dòng em gõ.
@@ -104,3 +113,19 @@ C. Kéo cho cột C rộng ra
 D. Sửa các số thành chữ
 Đáp án: C
 Giải thích: Dãy dấu thăng báo rằng cột quá hẹp để hiện hết con số. Công thức vẫn đúng.
+
+5. Công thức trong bảng tính giúp tính toán tự động vì sao?
+A. Vì kết quả tự thay đổi khi dữ liệu ở các ô liên quan thay đổi
+B. Vì không cần nhập dữ liệu
+C. Vì máy tự đoán số
+D. Vì chỉ dùng được một lần
+Đáp án: A
+Giải thích: Công thức dùng địa chỉ ô nên tự cập nhật khi dữ liệu đổi.
+
+6. Ô B1 = 6, B2 = 4, B3 = `=B1*B2`. Sửa B1 thành 5 thì B3 bằng bao nhiêu?
+A. 24
+B. 10
+C. 20
+D. 9
+Đáp án: C
+Giải thích: $5 \times 4 = 20$.

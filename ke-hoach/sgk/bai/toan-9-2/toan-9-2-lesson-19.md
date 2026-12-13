@@ -30,11 +30,27 @@ Nếu $\Delta > 0$, phương trình có hai nghiệm phân biệt $x_{1,2} = \fr
 Nếu $\Delta = 0$, phương trình có nghiệm kép $x = \frac{-b}{2a}$. 
 Nếu $\Delta < 0$, phương trình vô nghiệm.
 
+**Phương trình khuyết.**
+- Khuyết $c$ ($c = 0$): $ax^2 + bx = 0$, đặt nhân tử chung $x(ax + b) = 0$ nên $x = 0$ hoặc $x = -\frac{b}{a}$.
+- Khuyết $b$ ($b = 0$): $ax^2 + c = 0$, tức $x^2 = -\frac{c}{a}$. Có hai nghiệm đối nhau nếu $-\frac{c}{a} > 0$; vô nghiệm nếu $-\frac{c}{a} < 0$.
+
+**Công thức nghiệm thu gọn.** Khi $b = 2b'$, đặt $\Delta' = b'^2 - ac$. Nếu $\Delta' > 0$ thì $x_{1,2} = \frac{-b' \pm \sqrt{\Delta'}}{a}$; nếu $\Delta' = 0$ thì nghiệm kép $x = \frac{-b'}{a}$; nếu $\Delta' < 0$ thì vô nghiệm. Dấu của $\Delta'$ và $\Delta$ luôn giống nhau.
+
+**Giải bằng máy tính Casio.** Bấm MODE, chọn EQN, chọn dạng phương trình bậc hai ($a x^2 + bx + c = 0$). Nhập $a$, $b$, $c$, mỗi số kết thúc bằng =, rồi bấm = để đọc lần lượt $x_1$, $x_2$. Ví dụ $x^2 - 5x + 6 = 0$ nhập $1, -5, 6$ cho $x_1 = 3$, $x_2 = 2$. Nếu máy hiện nghiệm có chữ $i$ hoặc báo lỗi thì phương trình không có nghiệm thực, khớp với $\Delta < 0$.
+
 ## Ví dụ
 **Ví dụ 1.** Giải phương trình $x^2 - 5x + 6 = 0$.
 Bước 1. Xác định các hệ số $a = 1$, $b = -5$, $c = 6$.
 Bước 2. Tính biệt thức $\Delta = (-5)^2 - 4 \cdot 1 \cdot 6 = 25 - 24 = 1$.
 Bước 3. Vì $\Delta > 0$, phương trình có hai nghiệm phân biệt là $x_1 = \frac{5 + \sqrt{1}}{2} = 3$ và $x_2 = \frac{5 - \sqrt{1}}{2} = 2$.
+
+**Ví dụ 2 (khuyết).** Giải $2x^2 - 6x = 0$: $2x(x - 3) = 0$ nên $x = 0$ hoặc $x = 3$. Giải $2x^2 - 8 = 0$: $x^2 = 4$ nên $x = 2$ hoặc $x = -2$.
+
+**Ví dụ 3 (nghiệm kép).** Giải $x^2 - 6x + 9 = 0$. Ta có $b' = -3$, $\Delta' = 9 - 9 = 0$ nên phương trình có nghiệm kép $x = \frac{3}{1} = 3$.
+
+**Ví dụ 4 (vô nghiệm).** Phương trình $2x^2 - 2x + 1 = 0$ có $\Delta = (-2)^2 - 4 \cdot 2 \cdot 1 = 4 - 8 = -4 < 0$ nên vô nghiệm.
+
+**Ví dụ 5.** Giải $x^2 - 2x - 3 = 0$ bằng $\Delta'$: $b' = -1$, $\Delta' = 1 + 3 = 4$, $\sqrt{\Delta'} = 2$. Nghiệm $x = 1 + 2 = 3$ và $x = 1 - 2 = -1$.
 
 ## Dễ nhầm
 - Quên điều kiện hệ số $a$ phải khác $0$ khi nhận diện phương trình bậc hai.
@@ -76,3 +92,19 @@ C. Hai nghiệm phân biệt
 D. Vô số nghiệm
 Đáp án: A
 Giải thích: Ta tính biệt thức $\Delta = 1^2 - 4 \cdot 1 \cdot 5 = 1 - 20 = -19$. Vì $\Delta < 0$ nên phương trình vô nghiệm.
+
+5. Tập nghiệm của phương trình $3x^2 - 12 = 0$ là
+A. $\{2\}$
+B. $\{-2; 2\}$
+C. $\{4\}$
+D. Vô nghiệm
+Đáp án: B
+Giải thích: $3x^2 = 12$ nên $x^2 = 4$, suy ra $x = 2$ hoặc $x = -2$.
+
+6. Tập nghiệm của phương trình $x^2 - 2x - 3 = 0$ là
+A. $\{1; -3\}$
+B. $\{3; 1\}$
+C. $\{-3; -1\}$
+D. $\{3; -1\}$
+Đáp án: D
+Giải thích: $b' = -1$, $\Delta' = 1 + 3 = 4$ nên $x = 1 \pm 2$, tức $x = 3$ hoặc $x = -1$.

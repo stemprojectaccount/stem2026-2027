@@ -38,6 +38,15 @@ Cha của Blaise Pascal làm nghề thu thuế và phải cộng sổ sách su�
 
 **Xu hướng chung:** máy ngày càng nhỏ, nhanh, rẻ, ít tốn điện và làm được nhiều việc hơn. Nhờ đó máy tính có mặt trong trường học, bệnh viện, nhà máy và trong từng gia đình.
 
+**Máy tính đem lại thay đổi lớn cho xã hội, trước và sau khi có máy tính:**
+
+| Lĩnh vực | Trước khi có máy tính | Sau khi có máy tính |
+|---|---|---|
+| Trường học | Học trên sách giấy, tra cứu ở thư viện, chấm bài thủ công | Học trực tuyến, tra cứu nhanh, sổ điểm điện tử |
+| Bệnh viện | Hồ sơ giấy dày, chẩn đoán dựa nhiều vào quan sát | Hồ sơ bệnh án điện tử, máy chụp chiếu, hỗ trợ chẩn đoán |
+| Nhà máy | Nhiều công đoạn làm bằng tay | Máy điều khiển tự động, rô-bốt, quản lí sản xuất bằng phần mềm |
+| Liên lạc | Thư tay, vài ngày mới tới | Thư điện tử, gọi video trong vài giây |
+
 ## Ví dụ
 **Ví dụ 1.** Xếp theo thời gian ra đời: ENIAC, máy của Pascal, điện thoại thông minh, Mark I.
 Bước 1. Tìm máy cơ học: máy của Pascal, thế kỉ 17.
@@ -48,6 +57,11 @@ Bước 4. Điện thoại thông minh ra đời sau cùng.
 **Ví dụ 2.** ENIAC làm khoảng 5000 phép cộng mỗi giây. Một máy ngày nay làm 5 tỉ phép mỗi giây thì nhanh gấp bao nhiêu lần?
 Bước 1. Lấy $5\,000\,000\,000 : 5000 = 1\,000\,000$.
 Bước 2. Máy ngày nay nhanh gấp một triệu lần. Việc máy làm trong 1 giây thì ENIAC phải chạy một triệu giây, tức là hơn 11 ngày.
+
+**Ví dụ 3.** Em hãy nêu một thay đổi lớn nhờ máy tính trong việc mua vé tàu.
+Bước 1. Trước đây: người dân phải đến ga xếp hàng mua vé, dễ hết vé.
+Bước 2. Hiện nay: đặt vé trên mạng bằng máy tính hay điện thoại, thanh toán và nhận vé điện tử.
+Bước 3. Lợi ích: tiết kiệm thời gian, giảm đi lại, quản lí vé chính xác hơn.
 
 ## Dễ nhầm
 - Nghĩ phải có điện mới có máy tính toán. Máy của Pascal chạy hoàn toàn bằng bánh răng.
@@ -90,3 +104,19 @@ C. Vì nó gói khối xử lí vào một chip nhỏ
 D. Vì nó giúp máy chạy không cần điện
 Đáp án: C
 Giải thích: Khối xử lí nằm trong một chip nhỏ nên máy đủ gọn và rẻ để đặt trên bàn làm việc.
+
+5. Nhờ máy tính, việc gửi thông điệp thay đổi thế nào so với thư tay?
+A. Chậm hơn nhiều
+B. Nhanh hơn: thư điện tử đến nơi sau vài giây
+C. Hoàn toàn không đổi
+D. Chỉ gửi được trong cùng một nhà
+Đáp án: B
+Giải thích: Thư điện tử và gọi video giúp liên lạc gần như tức thì.
+
+6. Điều nào là thay đổi nhờ máy tính trong bệnh viện?
+A. Hồ sơ bệnh án chỉ ghi trên giấy
+B. Hồ sơ bệnh án điện tử, dễ lưu và tra cứu
+C. Không dùng máy móc
+D. Không ghi hồ sơ
+Đáp án: B
+Giải thích: Hồ sơ điện tử giúp lưu trữ và tra cứu nhanh hơn.
