@@ -4,6 +4,16 @@ title: Bản đồ. Một số lưới kinh, vĩ tuyến. Phương hướng trê
 nguon: gemini
 timanh: world map, compass direction
 images:
+  - Comparison of cartography surface development.svg | Sơ đồ các phép chiếu bản đồ lên mặt phẳng
+  - Comparison of Equal Earth and Robinson projections.svg | So sánh lưới kinh vĩ tuyến hai phép chiếu
+  - Comparison of Mercator projections.svg | Hình vẽ so sánh các phép chiếu hình trụ
+  - Conformal map projection from globe to octahedron.png | Hình minh họa chiếu quả cầu lên mặt phẳng
+  - Compass Card.svg | Hoa gió chỉ tám hướng chính và phụ
+  - Compass Rose for Nautical Charts.svg | Hình hoa gió chia độ dùng trên bản đồ
+  - Modern nautical compass rose.svg | Biểu tượng hoa gió chỉ phương hướng bản đồ
+  - Rose des Vents simple.svg | Hình ngôi sao bốn hướng chính Đông Tây Nam Bắc
+  - Brosen windrose basic tagless.svg | Sơ đồ ngôi sao tám cánh chỉ phương hướng
+  - Compass Rose 32 Points.png | Hoa gió chi tiết chia ba mươi hai hướng
 videos:
   - sJe0kerv-UQ | Bài giảng cùng bài trên YouTube.
   - zxbaJMn6SPE | Bài giảng trên kênh VietJack Tiểu học & THCS.

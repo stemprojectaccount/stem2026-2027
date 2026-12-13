@@ -3,6 +3,16 @@ id: sudia-6-2-lich-su-lesson-12
 title: Sự hình thành và bước đầu phát triển của các vương quốc phong kiến ở Đông Nam Á (từ thế kỉ VII đến thế kỉ X)
 timanh: Srivijaya empire map; Strait of Malacca map
 images:
+  - Srivijaya Empire.svg | Bản đồ phạm vi ảnh hưởng của vương quốc Srivijaya
+  - Srivijaya Map.png | Bản đồ vùng biển và lãnh thổ Srivijaya cổ
+  - Mainland Southeast Asia around 700 CE.png | Bản đồ các vương quốc Đông Nam Á khoảng năm 700
+  - Southeast Asia trade route map XIIcentury.jpg | Bản đồ tuyến đường thương mại biển Đông Nam Á
+  - Talang Tuo Inscription.jpg | Bia đá khắc chữ cổ thời vương quốc Srivijaya
+  - Prasasti Kota Kapur.jpg | Trụ đá khắc văn bia cổ của vương quốc Srivijaya
+  - Bumiayu Temple.jpg | Phế tích đền gạch cổ thời kì Srivijaya
+  - Komplek Candi Prambanan.jpg | Quần thể đền tháp đá Prambanan xây dựng thế kỉ chín
+  - A Good Morning in Prambanan Temple.jpg | Các ngọn tháp cao vút của khu đền Prambanan
+  - IMGPrambananRelief.jpg | Phù điêu chạm khắc tinh xảo trên tường đền Prambanan
 videos:
   - G7aVUGx0Aw8 | Giảng sự ra đời của các vương quốc phong kiến và hoạt động buôn bán.
 ---

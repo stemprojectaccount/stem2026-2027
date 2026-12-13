@@ -3,6 +3,16 @@ id: sudia-6-2-lich-su-lesson-11
 title: Các quốc gia sơ kì ở Đông Nam Á
 timanh: Oc Eo culture; Southeast Asia map
 images:
+  - Bia Tháp Mười.jpg | Bia đá khắc chữ cổ thời vương quốc Phù Nam
+  - Di tích Gò Cây Thị A.jpg | Khu di tích khảo cổ Gò Cây Thị văn hóa Óc Eo
+  - Ruins of Go Thap Muoi, Go Thap archaeological site.jpg | Phế tích nền gạch cổ tại di chỉ Gò Tháp
+  - Tượng Phật thời Phù Nam.jpg | Tượng Phật cổ có niên đại thời Phù Nam
+  - Wood sculpture of fasting Buddha from Funan, 3rd-6th century, HAA.JPG | Tượng Phật bằng gỗ thế kỉ ba đến sáu
+  - Durga Goddess statue - Museum of Vietnamese History - Ho Chi Minh City - DDSC06078.jpg | Tượng đá nữ thần Durga trưng bày trong bảo tàng
+  - Unidentified coins, silver - Museum of Vietnamese History - Ho Chi Minh City - DSC06106.JPG | Tiền bạc cổ tìm thấy thuộc văn hóa Óc Eo
+  - Vật dụng sinh hoạt của Phù Nam.jpg | Đồ gốm sinh hoạt của cư dân Phù Nam xưa
+  - Đồ trang sức Phù Nam.jpg | Hiện vật trang sức cổ của vương quốc Phù Nam
+  - Bộ chân gỗ nhà sàn.jpg | Các cột chân gỗ nhà sàn cổ của người Phù Nam
 videos:
   - UPp2xerc5-8 | Giảng vị trí của Đông Nam Á và các quốc gia sơ kì đầu tiên.
   - ALkM-iY-r-g | Bài giảng trên kênh VietJack Tiểu học & THCS.

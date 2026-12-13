@@ -3,6 +3,16 @@ id: sudia-6-2-lich-su-lesson-13
 title: Giao lưu văn hoá ở Đông Nam Á từ đầu Công nguyên đến thế kỉ X
 timanh: Borobudur temple; My Son Sanctuary
 images:
+  - Borobudur from outside.jpg | Toàn cảnh ngôi đền Phật giáo Borobudur nhiều tầng
+  - Borobudur - The many stupas.jpg | Hàng bảo tháp chuông đá trên đỉnh đền Borobudur
+  - Borobudur - Buddha statue inside an enclosed stupa.jpg | Tượng Phật đá ngồi bên trong tháp chuông Borobudur
+  - Borobudur in the Afternoon.jpg | Kiến trúc đá bậc thang của khu đền Borobudur
+  - Borobudur Buddha statues 2008-05-09.jpg | Các bức tượng Phật đặt dọc hành lang Borobudur
+  - My Son, Champa Temple (25708146454).jpg | Khu đền tháp gạch đỏ cổ kính tại Mỹ Sơn
+  - Mỹ Sơn Cham Temple Ruins, Vietnam (54151057499).jpg | Các ngọn tháp Chăm cổ nằm giữa thung lũng xanh
+  - Chu viet Cham tren phe tich My Son.jpg | Văn bia chữ Chăm cổ khắc trên đá Mỹ Sơn
+  - Stone inscription My Son.jpg | Tấm bia đá khắc chữ Phạn tại thánh địa Mỹ Sơn
+  - Mỹ Sơn, apsara dance (6224375894).jpg | Phù điêu vũ nữ Apsara chạm khắc tại Mỹ Sơn
 videos:
   - -p469mwkaXA | Giảng tôn giáo, chữ viết và kiến trúc Đông Nam Á, có hình các công trình.
 ---

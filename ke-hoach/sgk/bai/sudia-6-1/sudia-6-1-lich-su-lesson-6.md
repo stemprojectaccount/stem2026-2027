@@ -3,6 +3,10 @@ id: sudia-6-1-lich-su-lesson-6
 title: Sự chuyển biến và phân hoá của xã hội nguyên thuỷ
 timanh: Bronze Age axe; Bronze Age tools
 images:
+  - Bronze Age socketed axe fragment (FindID 1011719-1117630).jpg | Mảnh rìu đồng cổ có họng tra cán
+  - Bronze Age, Spearhead (FindID 531185-475323).jpg | Đầu mũi giáo bằng đồng thời cổ đại
+  - Bronze Age dagger, Dagger or knife (FindID 608583).jpg | Lưỡi dao găm bằng đồng hình chiếc lá
+  - Late Bronze Age Sword (illustration by Jason Gibbons) (FindID 525569).jpg | Hình vẽ mảnh kiếm đồng thời đại đồ đồng
 videos:
   - mFRmTb-ZF2I | Giảng vì sao kim loại làm xã hội nguyên thuỷ thay đổi và tan rã.
   - 0EcOuxxYxOs | Bài giảng trên kênh VietJack Tiểu học & THCS.

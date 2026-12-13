@@ -3,6 +3,16 @@ id: sudia-6-1-lich-su-lesson-10
 title: Hy Lạp và La Mã cổ đại
 timanh: Parthenon Athens; Colosseum Rome
 images:
+  - 1010 Parthenon of the Acropolis of Athens Photo by Giles Laurent.jpg | Đền Parthenon cổ đại trên đồi Acropolis Athens
+  - Athens Parthenon 2.jpg | Mặt trước đền Parthenon với hàng cột đá
+  - East pediment of the Parthenon.jpg | Phần trán tường phía đông đền Parthenon cổ
+  - East steps of the Parthenon.jpg | Bậc thềm đá lớn phía đông đền Parthenon
+  - Acropolis of Athens under clouds.jpg | Quần thể đồi Acropolis và đền Parthenon cổ
+  - A daytime view of Colosseum, Rome 1.jpg | Toàn cảnh đấu trường Colosseum ban ngày ở Rome
+  - Arches of the Colosseum lit at dusk, Rome.jpg | Các tầng mái vòm đá của đấu trường Colosseum
+  - Coliseo Romano por Dentro.jpg | Khán đài và sàn đấu bên trong Colosseum
+  - Colosseum (32174514577).jpg | Góc nhìn rộng mặt ngoài đấu trường La Mã
+  - Anfiteatro Flavio.jpg | Bức tường đá nhiều tầng của đấu trường Colosseum
 videos:
   - a_0tU7ytdnI | Giảng nền dân chủ A-ten, đế chế La Mã và các thành tựu còn dùng đến nay.
   - sd52ib_qD6k | Bài giảng trên kênh VietJack Tiểu học & THCS.

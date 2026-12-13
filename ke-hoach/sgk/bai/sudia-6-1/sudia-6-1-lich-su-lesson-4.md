@@ -3,6 +3,11 @@ id: sudia-6-1-lich-su-lesson-4
 title: Nguồn gốc loài người
 timanh: human evolution skulls; Homo erectus Java skull
 images:
+  - Australopithecus Skull.png | Hóa thạch hộp sọ loài vượn người cổ
+  - Homo habilis skull.jpg | Mẫu hộp sọ người khéo léo trong bảo tàng
+  - Homo erectus Java man skull.jpg | Mẫu hộp sọ người đứng thẳng hóa thạch
+  - Neanderthal skull from Forbes' Quarry.jpg | Hóa thạch hộp sọ người cổ Neanderthal
+  - Skull Homo sapiens.jpg | Hình vẽ hộp sọ người hiện đại
 videos:
   - TIdOfgzYATs | Giảng quá trình từ Vượn người đến Người tinh khôn bằng sơ đồ và bản đồ.
   - 1TeOIfxSE6o | Bài giảng trên kênh VietJack Tiểu học & THCS.

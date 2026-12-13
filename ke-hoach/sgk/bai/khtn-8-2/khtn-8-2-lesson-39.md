@@ -4,6 +4,9 @@ title: Da và điều hoà thân nhiệt ở người
 nguon: gemini
 timanh: human skin structure; body temperature regulation
 images:
+  - Human skin structure.svg | Hình vẽ cắt ngang cấu trúc da người
+  - Skin cross section model.jpg | Mô hình cắt ngang các lớp da người
+  - Clinical thermometer, Europe, 1851-1900 Wellcome L0058018.jpg | Nhiệt kế thủy tinh y tế đo thân nhiệt
 videos:
   - Q7Woa_5QOsc | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 ---

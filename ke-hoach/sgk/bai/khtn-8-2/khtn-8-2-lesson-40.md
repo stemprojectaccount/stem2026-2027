@@ -4,6 +4,11 @@ title: Sinh sản ở người
 nguon: gemini
 timanh: human reproductive system; pregnant mother and baby
 images:
+  - Human Fertilization.png | Sơ đồ quá trình thụ tinh ở người
+  - HumanEmbryogenesis.svg | Sơ đồ các giai đoạn phát triển phôi người
+  - Human male reproductive anatomy.png | Sơ đồ giải phẫu cơ quan sinh sản nam
+  - Diagram showing the parts of the female reproductive system CRUK 327.svg | Sơ đồ các bộ phận hệ sinh sản nữ
+  - Male and female anatomy.svg | Sơ đồ cắt dọc hệ sinh sản nam nữ
 videos:
   - 2dnzSmtM7yg | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 ---

@@ -3,6 +3,16 @@ id: sudia-6-2-lich-su-lesson-15
 title: Chính sách cai trị của các triều đại phong kiến phương Bắc và sự chuyển biến của xã hội Âu Lạc
 timanh: Luy Lau ancient citadel; Han dynasty map
 images:
+  - Chinese hemp paper western han.jpg | Mảnh giấy làm từ sợi gai thời Tây Hán
+  - Eastern Han Iron Shears.jpg | Chiếc kéo bằng sắt có niên đại thời Đông Hán
+  - Eastern Han Bronze Cavalry & Chariots.jpg | Mô hình xe ngựa và kị binh đồng thời Hán
+  - Eastern Han Stone Tomb Brick 1.jpg | Gạch đá chạm khắc hoa văn từ mộ thời Hán
+  - Bronze ruler. Han Dynasty 206 BCE to CE 220. Excavated in Zichang County. Shaanxi History Museum, Xi'an.jpg | Thước đo bằng đồng có vạch chia thời Hán
+  - Eastern Han Coiling Dragon Ink Stone.jpg | Nghiên mài mực bằng đá chạm rồng thời Đông Hán
+  - Eastern Han Bronze Ladle.jpg | Chiếc muôi múc bằng đồng thời nhà Đông Hán
+  - Gate-Pillars, or Que, at the Wu Family Shrine.jpg | Trụ cổng đá chạm khắc kiến trúc thời nhà Hán
+  - China.Terracotta statues033.jpg | Tượng gốm hình người có niên đại thời nhà Hán
+  - -0202 0220 Brick Relief with Acrobatic Performance Han Dynasty National Museum of China anagoria.jpg | Phù điêu gạch mô tả sinh hoạt thời nhà Hán
 videos:
   - kGu1iU1XMqs | Giảng các chính sách cai trị thời Bắc thuộc và thay đổi trong xã hội.
 ---

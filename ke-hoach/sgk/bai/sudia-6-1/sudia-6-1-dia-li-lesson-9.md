@@ -4,6 +4,16 @@ title: Xác định phương hướng ngoài thực tế
 nguon: gemini
 timanh: natural landscape compass; hiking map orientation
 images:
+  - Female takes a compass bearing.jpg | Người phụ nữ cầm la bàn xác định phương hướng
+  - Hand holding Compass against clouds.jpg | Bàn tay cầm la bàn từ hướng lên bầu trời
+  - Kartenkompass.JPG | La bàn địa hình đặt trên mặt bản đồ giấy
+  - Einnorden.jpg | Đặt la bàn căn chỉnh hướng bắc trên bản đồ
+  - Compass needle.jpg | Cận cảnh kim từ tính trên mặt chiếc la bàn
+  - FPM compass with annotation en.svg | Sơ đồ chú thích các bộ phận của la bàn
+  - Plastic-compass.jpg | La bàn nhựa trong suốt có vạch chia độ
+  - Azimut na kompase 01.jpg | Mặt số la bàn hiển thị góc phương vị
+  - Antique gold compass (Unsplash).jpg | Chiếc la bàn kim loại có nắp mở cổ điển
+  - Magnetic liquid compass.jpg | La bàn từ chứa dung dịch giúp kim ổn định
 videos:
   - _MjrY-g3USg | Bài giảng cùng bài trên YouTube.
   - pW1k6J26cDY | Bài giảng trên kênh VietJack Tiểu học & THCS.

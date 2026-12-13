@@ -4,6 +4,10 @@ title: Sinh quyển
 nguon: gemini
 timanh: planet earth, green forest
 images:
+  - The Blue Marble.jpg | Ảnh chụp Trái Đất với mây và đại dương
+  - Biome map 13.svg | Bản đồ thế giới thể hiện vùng hoang mạc
+  - Sand dunes in the desert, Sahara Desert, Dakhla Oasis, Egypt.jpg | Những cồn cát rộng lớn ở hoang mạc Sahara
+  - Arctic tundra ESA521389.jpg | Cảnh quan đài nguyên băng giá vùng Bắc Cực
 videos:
   - LSs8Phd8sKw | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
   - mpZKVCTUbp8 | Bài giảng trên kênh VietJack Tiểu học & THCS.

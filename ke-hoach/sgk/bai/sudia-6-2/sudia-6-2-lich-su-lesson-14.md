@@ -3,6 +3,16 @@ id: sudia-6-2-lich-su-lesson-14
 title: Nhà nước Văn Lang, Âu Lạc
 timanh: Dong Son drum; Co Loa citadel
 images:
+  - Trống Đồng Đông Sơn (alt).svg | Hình vẽ hoa văn mặt trống đồng Đông Sơn cổ
+  - Co Loa drums.JPG | Trống đồng cổ phát hiện tại khu di tích Cổ Loa
+  - Thanh co loa2.jpg | Bức tường thành đất cổ kính tại thành Cổ Loa
+  - Muiten.jpg | Các mũi tên đồng cổ khai quật ở Cổ Loa
+  - Bronze ploughshares and axe heads - Cổ Loa Citadel.jpg | Lưỡi cày đồng và rìu đồng tìm thấy ở Cổ Loa
+  - Bronze plough- Dong Son Culture.JPG | Lưỡi cày bằng đồng thuộc nền văn hóa Đông Sơn
+  - Bronze dagger Dong Son Culture.JPG | Dao găm bằng đồng của cư dân Đông Sơn xưa
+  - Dong Son axe.JPG | Lưỡi rìu đồng có hoa văn văn hóa Đông Sơn
+  - Urn(Bronze, Thanh Hóa Province), Dong Son culture, Room2 Hùng King Period, Collections of the Museum of Vietnamese History01.JPG | Thạp đồng cổ thời Hùng Vương trong bảo tàng
+  - Salle sur l'antiquité vietnamienne (Musée d'histoire, Hanoi).jpg | Phòng trưng bày hiện vật thời Văn Lang Âu Lạc
 videos:
   - 4B1tip9NOds | Giảng tổ chức nhà nước và đời sống của người Việt cổ, có sơ đồ bộ máy.
   - ksnsGMiIu6g | Bài giảng trên kênh VietJack Tiểu học & THCS.

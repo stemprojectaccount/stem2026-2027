@@ -3,6 +3,12 @@ id: sudia-6-1-lich-su-lesson-7
 title: Ai Cập và Lưỡng Hà cổ đại
 timanh: Giza pyramids; cuneiform clay tablet
 images:
+  - The Great Pyramid of Giza (Pyramid of Cheops or Khufu) (14823042753).jpg | Kim tự tháp lớn xây bằng đá ở Giza
+  - The Great Sphinx of Giza (14802854902).jpg | Tượng Nhân sư đá khổng lồ giữa sa mạc
+  - Egypt Hieroglyphe4.jpg | Chữ tượng hình Ai Cập khắc nổi trên đá
+  - Cuneiform tablet BM62788.jpg | Bảng đất sét khắc chữ hình nêm cổ đại
+  - Code of Hammurabi (Louvre Sb 8)-31434550325.jpg | Bia đá đen khắc bộ luật Hammurabi cổ
+  - Ishtar Gate, Babylon, ca. 575 BCE, built by Nebuchadnezzar II; Pergamon Museum, Berlin (24) (26369097558).jpg | Cổng thành gạch men xanh có hình động vật
 videos:
   - _20pGDxjycU | Giảng hai nền văn minh bên sông Nin và giữa hai con sông ở Tây Á.
   - ZTAphd0MH_E | Bài giảng trên kênh VietJack Tiểu học & THCS.

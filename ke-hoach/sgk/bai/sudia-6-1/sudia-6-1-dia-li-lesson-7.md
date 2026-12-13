@@ -4,6 +4,14 @@ title: Chuyển động tự quay quanh trục của Trái Đất và hệ quả
 nguon: gemini
 timanh: Earth rotation axis; day and night globe
 images:
+  - Earth Rotation.svg | Sơ đồ trục nghiêng và chiều tự quay Trái Đất
+  - Earth Rotation.jpg | Trái Đất tự quay quanh trục từ tây sang đông
+  - Rotação da Terra - Dia e Noite (Astronomia mirim).svg | Hình minh họa ngày và đêm trên bề mặt Trái Đất
+  - Asse di inclinazione della Terra.jpg | Hình vẽ góc nghiêng trục tự quay của Trái Đất
+  - Earth obliquity range.svg | Sơ đồ độ nghiêng trục Trái Đất so với mặt phẳng
+  - Earth rotation tangential speed.svg | Hình vẽ vận tốc tự quay theo các vĩ độ
+  - Cyclonic and anticyclonic rotation seen from above the poles.svg | Sơ đồ chiều lệch hướng chuyển động ở hai bán cầu
+  - Young Visitor Studying Earths Rotation - Earth Exploration Hall - Science City - Kolkata 2010-06-25 6272.JPG | Học sinh quan sát mô hình Trái Đất tự quay
 videos:
   - 3F3934Q40pg | Bài giảng cùng bài trên YouTube.
   - 89ApbBrYhQw | Bài giảng trên kênh VietJack Tiểu học & THCS.

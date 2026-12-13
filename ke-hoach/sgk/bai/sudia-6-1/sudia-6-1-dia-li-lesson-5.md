@@ -4,6 +4,10 @@ title: Lược đồ trí nhớ
 nguon: gemini
 timanh: mental map drawing; sketch map navigation
 images:
+  - Geografische versie van mental map.PNG | Hình vẽ lược đồ trí nhớ mô tả khu vực
+  - Gouldovska mentalni mapa.png | Lược đồ trí nhớ biểu diễn nhận thức không gian
+  - FULLER-Quarantine-Survival-Map-Low-Res-section.jpg | Lược đồ vẽ tay mô tả các địa điểm quen thuộc
+  - Mind map of portuguese.jpg | Sơ đồ tư duy kết nối các địa danh bằng nét vẽ
 videos:
   - 8kUhKD7UP00 | Bài giảng cùng bài trên YouTube.
   - 7WKsQVtIsKI | Bài giảng trên kênh VietJack Tiểu học & THCS.

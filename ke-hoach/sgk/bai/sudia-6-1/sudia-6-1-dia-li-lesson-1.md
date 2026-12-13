@@ -4,6 +4,13 @@ title: Hệ thống kinh, vĩ tuyến. Toạ độ địa lí
 nguon: gemini
 timanh: globe grid; map coordinates
 images:
+  - Geography. Projections of the sphere, and common terrestrial globe (13407299923).jpg | Hình vẽ quả địa cầu có lưới kinh vĩ tuyến
+  - Cross sections of earth show radius of the circles of latitude.svg | Sơ đồ mặt cắt Trái Đất và vòng vĩ tuyến
+  - Cross sections of earth show radius of the circles of latitude.png | Hình minh họa bán kính các vòng vĩ tuyến
+  - A new projection of the Eastern Hemisphere of the earth on a plane, shewing the proportions of its several parts nearly as on a globe (4578789979).jpg | Bản đồ bán cầu Đông có lưới kinh vĩ tuyến
+  - A new projection of the Western Hemisphere of the Earth on a plane, shewing the proportions of its several parts nearly as on a globe (4579416884).jpg | Bản đồ bán cầu Tây có lưới kinh vĩ tuyến
+  - Triangle on globe.jpg | Hình tam giác cầu vẽ trên quả địa cầu
+  - Angle between North pole and the center of projection from each point.png | Sơ đồ góc hướng cực Bắc trên lưới tọa độ
 videos:
   - iCkH1Nzk5tw | Bài giảng cùng bài trên YouTube.
   - Whp6TXzhBVQ | Bài giảng trên kênh VietJack Tiểu học & THCS.

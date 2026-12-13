@@ -3,6 +3,9 @@ id: sudia-6-1-lich-su-lesson-1
 title: Lịch sử và cuộc sống
 timanh: Temple of Literature Hanoi; Vietnam history museum
 images:
+  - Bảo tàng lịch sử Việt Nam.JPG | Mặt tiền tòa nhà Bảo tàng Lịch sử
+  - Văn Miếu - Quốc Tử Giám - Khuê Văn Các.png | Công trình Khuê Văn Các nhìn từ sân gạch
+  - Central Sector of the Imperial Citadel of Thang Long - Hanoi (26246667851).jpg | Cổng cổ của khu di tích Hoàng thành
 videos:
   - nJdRHwtX3dA | Nghe giảng lại lịch sử là gì và vì sao cần học lịch sử.
 ---

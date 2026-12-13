@@ -4,6 +4,10 @@ title: Hệ sinh thái
 nguon: gemini
 timanh: forest ecosystem; school aquarium
 images:
+  - FoodChain.svg | Sơ đồ minh họa hai chuỗi thức ăn
+  - Food web of the Venice lagoon.png | Sơ đồ lưới thức ăn của đầm phá
+  - Home aqua 240 litres.png | Bể cá thủy sinh gồm cá và cây nước
+  - Sunbeams Filtering Through the Forest Canopy at National Botanical Garden, Bangladesh.jpg | Ánh nắng chiếu xuyên qua tán cây rừng xanh
 videos:
   - C7iLgsdwSd0 | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
   - 6IbuexLFYYk | Bài giảng trên kênh VietJack Tiểu học & THCS.

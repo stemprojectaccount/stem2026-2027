@@ -4,6 +4,10 @@ title: Quần xã sinh vật
 nguon: gemini
 timanh: forest ecosystem; diverse animal groups
 images:
+  - Coral reef fish swim above the coral slope.jpg | Nhiều loài cá bơi quanh rạn san hô
+  - Sea Turtle over Coral Reef in the Abacos, Bahamas.jpg | Rùa biển bơi phía trên rạn san hô
+  - THE AFRICAN SAVANA.jpg | Cảnh đồng cỏ khô và cây thưa xavan
+  - Can Gio mangrove forest.jpg | Cảnh rừng ngập mặn xanh tốt ven sông
 videos:
   - jjzlBFKaU-s | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 ---

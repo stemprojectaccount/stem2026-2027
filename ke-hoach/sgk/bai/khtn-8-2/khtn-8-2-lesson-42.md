@@ -4,6 +4,10 @@ title: Quần thể sinh vật
 nguon: gemini
 timanh: school of fish in coral reef; forest with many pine trees
 images:
+  - Antarctica penguin colony (53183624008).jpg | Đàn chim cánh cụt tập trung ở Nam Cực
+  - Large flock of birds flying across an open sky at dawn.Pahumara wetland,North Lakhimpur.Assam.jpg | Đàn chim lớn đang bay trên bầu trời sáng
+  - A herd of elephants found at Bwabwata National park in Namibia.jpg | Đàn voi di chuyển cùng nhau trên đồng cỏ
+  - Makalali Game Reserve (ZA), Zebras -- 2024 -- 1078.jpg | Đàn ngựa vằn đứng cạnh nhau giữa xavan
 videos:
   - LH9fN2oiwJ8 | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
 ---

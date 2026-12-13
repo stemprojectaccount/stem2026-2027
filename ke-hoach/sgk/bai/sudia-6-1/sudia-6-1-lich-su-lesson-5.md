@@ -3,6 +3,10 @@ id: sudia-6-1-lich-su-lesson-5
 title: Xã hội nguyên thuỷ
 timanh: Lascaux cave painting; Neolithic polished axe
 images:
+  - Lascaux painting.jpg | Tranh vẽ bò và ngựa trên vách hang đá
+  - Reproductions of cave paintings in the Altamira Cave, Spain - ILN 1912.jpg | Bản chép tranh vẽ thú cổ trên vách hang
+  - Acheulean handaxe.png | Hình vẽ rìu tay bằng đá ba góc nhìn
+  - Neolithic, Polished Stone Axe (FindID 468960).jpg | Chiếc rìu đá mài nhẵn màu xám sẫm
 videos:
   - Y1kuLXls9UM | Giảng các giai đoạn của xã hội nguyên thuỷ và cách người xưa kiếm sống.
   - mMm4jeb5oT4 | Bài giảng trên kênh VietJack Tiểu học & THCS.

@@ -3,6 +3,16 @@ id: sudia-6-1-dia-li-item-011
 title: Bài mở đầu
 timanh: desk globe; compass on map
 images:
+  - Globe (8162093146).jpg | Quả địa cầu đặt trên giá đỡ học tập
+  - A hand holds a magnifying tool above a globe.jpg | Bàn tay cầm kính lúp quan sát quả địa cầu
+  - Globe map next to a laptop.jpg | Quả địa cầu đặt cạnh máy tính xách tay
+  - Hand holding pen pointing at a globe closeup.jpg | Bàn tay cầm bút chỉ vị trí trên địa cầu
+  - Globus mit Erdachse 01.jpg | Quả địa cầu nghiêng trục gắn trên khung đỡ
+  - Child's hand touches globe in room closeup.jpg | Tay trẻ em chạm vào bề mặt quả địa cầu
+  - Diacau.jpg | Mô hình quả địa cầu mô phỏng Trái Đất
+  - Stillleben Jacques-Lemans-Uhr Kompass Landkarte 2021.jpg | La bàn và đồng hồ đặt trên bản đồ
+  - Magnetic compass - school laboratory.jpg | Chiếc la bàn từ dùng trong phòng học
+  - Tools of civilization - maps.jpg | Bản đồ và dụng cụ đo đạc địa lí
 videos:
   - qXtEcUmJl4Q | Giới thiệu môn Địa lí học gì và giúp ích gì trong đời sống.
 ---

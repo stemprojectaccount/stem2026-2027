@@ -3,6 +3,8 @@ id: sudia-6-1-lich-su-lesson-3
 title: Thời gian trong lịch sử
 timanh: sundial; Chinese lunar calendar
 images:
+  - Hourglass with sand.jpg | Đồng hồ cát thủy tinh đang chảy cát
+  - Oracle bone from the Couling-Chalfant collection.jpg | Mảnh xương cổ khắc chữ ghi nhận nguyệt thực
 videos:
   - keLOQ5vzEdk | Giảng cách tính thập kỉ, thế kỉ và cách đếm năm trước Công nguyên.
   - fdu3PfAWfTo | Bài giảng trên kênh VietJack Tiểu học & THCS.

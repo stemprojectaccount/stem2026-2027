@@ -3,6 +3,11 @@ id: sudia-6-1-lich-su-lesson-9
 title: Trung Quốc cổ đại
 timanh: Terracotta Army; Great Wall of China
 images:
+  - Great Wall of China, Mutianyu Section.jpg | Đoạn tường thành đá kéo dài trên sườn núi
+  - Shang Bronze Ding (10197570386).jpg | Chiếc đỉnh đồng ba chân có hoa văn cổ
+  - Bamboo Slips of State of Chu, Replica (10114251015).jpg | Các thẻ tre viết chữ nối liền với nhau
+  - Confucius' statue in China (1).jpg | Tượng đá Khổng Tử đứng chắp tay trước ngực
+  - Chinese Mariner's Compass c. 1760 (NAV0240), National Maritime Museum.JPG | La bàn gỗ cổ khắc chữ Hán quanh mặt
 videos:
   - q7EV7L7Knrk | Giảng việc nhà Tần thống nhất đất nước và các thành tựu thời cổ đại.
   - YP9Lf8OD3QM | Bài giảng trên kênh VietJack Tiểu học & THCS.

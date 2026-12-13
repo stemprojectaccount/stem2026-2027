@@ -3,6 +3,13 @@ id: sudia-6-2-lich-su-lesson-16
 title: Các cuộc khởi nghĩa tiêu biểu giành độc lập trước thế kỉ X
 timanh: Trung Sisters painting; Lady Trieu statue
 images:
+  - Hai ba trung Dong Ho painting.jpg | Tranh Đông Hồ vẽ Hai Bà Trưng cưỡi voi ra trận
+  - Hai Bà Trưng (tranh Đông Hồ).jpeg | Tranh dân gian Đông Hồ về khởi nghĩa Hai Bà Trưng
+  - Hai Ba Trung đánh đuổi giặc Hán.jpg | Tranh minh họa Hai Bà Trưng cưỡi voi đánh giặc
+  - Hai Ba Trung statue in HCMC.JPG | Tượng đài Hai Bà Trưng giơ cao tay chỉ huy
+  - Tượng Hai Bà Trưng ở Suối Tiên.JPG | Tượng Hai Bà Trưng ngồi trên lưng voi chiến
+  - Queen Trưng.jpg | Tượng thờ nữ vương Trưng Trắc mặc trang phục cổ
+  - HaiBaTrung.JPG | Hình ảnh tôn vinh cuộc khởi nghĩa Hai Bà Trưng
 videos:
   - wCp7nzg1LLc | Giảng lần lượt từng cuộc khởi nghĩa, có lược đồ để theo dõi.
   - rA52EKEITBI | Bài giảng trên kênh VietJack Tiểu học & THCS.

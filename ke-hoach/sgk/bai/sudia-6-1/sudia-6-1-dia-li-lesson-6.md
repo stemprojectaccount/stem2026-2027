@@ -4,6 +4,16 @@ title: Trái Đất trong hệ Mặt Trời
 nguon: gemini
 timanh: solar system earth; planets in space
 images:
+  - 01 The Solar System PIA10231, mod02 (2818891443).jpg | Hình ảnh Mặt Trời và tám hành tinh xếp hàng
+  - Solar System graphic by NASA.png | Sơ đồ Mặt Trời và các hành tinh trong hệ
+  - Solar-System-White-Sun.svg | Hình vẽ hệ Mặt Trời với quỹ đạo tám hành tinh
+  - Planets line.svg | Tám hành tinh xếp theo thứ tự xa dần Mặt Trời
+  - Sizes of Solar System objects to scale.png | So sánh kích thước tương đối các hành tinh
+  - Solar System objects summary.png | Bảng hình ảnh tóm tắt các thiên thể hệ Mặt Trời
+  - Mercury-mars-venus-earth.jpg | Bốn hành tinh đất đá gồm Thủy, Kim, Trái Đất, Hỏa
+  - Montage of Our Solar System.jpg | Ảnh ghép Mặt Trời và các hành tinh trong hệ
+  - Planetenbahnen.svg | Sơ đồ đường quỹ đạo chuyển động của các hành tinh
+  - Solar system bodies rotation animation.svg | Hình minh họa sự quay của các hành tinh
 videos:
   - Pmb8Qc85tLY | Bài giảng cùng bài trên YouTube.
   - AuGE-dsxC94 | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

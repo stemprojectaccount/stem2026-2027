@@ -4,6 +4,12 @@ title: Tỉ lệ bản đồ. Tính khoảng cách thực tế dựa vào tỉ l
 nguon: gemini
 timanh: map scale; calculating distance
 images:
+  - Map Cartographic examples I 1992 - Touring Club Italiano CART-TEM-122.jpg | Mẫu bản đồ địa hình có kí hiệu và tỉ lệ
+  - Calculations (4129869670).jpg | Thước đo và bản đồ dùng tính khoảng cách
+  - Instruments de cartographie, exposition Perds pas le Nord, Muséum Henri-Lecoq, 2022.jpg | Các dụng cụ đo vẽ bản đồ truyền thống
+  - Plano Parcelario de Madrid.jpg | Bản đồ quy hoạch đô thị có tỉ lệ lớn
+  - Zion NP shaded relief.png | Bản đồ địa hình tỉ lệ lớn có đổ bóng
+  - Image taken from page 143 of 'A Manual of Topographical Drawing ... Enlarged by C. McMillan' (11176385306).jpg | Hình vẽ hướng dẫn đo vẽ bản đồ địa hình
 videos:
   - MST_tugvfIc | Bài giảng cùng bài trên YouTube.
   - bjl0UAEKPiQ | Bài giảng trên kênh VietJack Tiểu học & THCS.

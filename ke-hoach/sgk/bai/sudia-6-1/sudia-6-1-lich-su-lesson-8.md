@@ -3,6 +3,11 @@ id: sudia-6-1-lich-su-lesson-8
 title: Ấn Độ cổ đại
 timanh: Sanchi Stupa; Ashoka pillar
 images:
+  - Great bath view Mohenjodaro.JPG | Phế tích bể tắm lớn xây bằng gạch cổ
+  - IndusValleySeals.JPG | Các con dấu đá khắc hình thời sông Ấn
+  - Ashoka’s Pillar at Sanchi Stupa.jpg | Cột đá cổ dựng gần bảo tháp Sanchi
+  - Lion capital of Ashoka, Sarnath.jpg | Đầu cột đá chạm khắc hình sư tử cổ
+  - Ajanta Caves, India, The front courtyard of ancient Buddhist monastery.jpg | Tu viện Phật giáo cổ tạc vào vách đá
 videos:
   - wrmSahJSrnA | Giảng chế độ đẳng cấp Vác-na và các thành tựu của Ấn Độ cổ đại.
   - Rgp9g8-TjNs | Bài giảng trên kênh VietJack Tiểu học & THCS.

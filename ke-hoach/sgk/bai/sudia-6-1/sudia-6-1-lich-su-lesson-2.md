@@ -3,6 +3,10 @@ id: sudia-6-1-lich-su-lesson-2
 title: Dựa vào đâu để biết và phục dựng lại lịch sử?
 timanh: Ngoc Lu bronze drum; Temple of Literature stelae
 images:
+  - Ngoc Lu.jpg | Trống đồng cổ trưng bày trong bảo tàng
+  - Trống đồng Đông Sơn.svg | Hình vẽ mặt trống đồng với hoa văn cổ
+  - Stelae of Doctors - Temple of Literature, Hanoi - DSC04571.JPG | Hàng bia đá khắc chữ đặt trên lưng rùa
+  - Moghalmari archaeological excavation site at Dantan in Paschim Medinipur district 02.jpg | Khu hố khai quật khảo cổ lộ tường gạch
 videos:
   - FvqLwOoFDpw | Giảng từng loại tư liệu kèm hình ảnh hiện vật để em dễ phân biệt.
   - 0yY6nrAILik | Bài giảng trên kênh VietJack Tiểu học & THCS.
