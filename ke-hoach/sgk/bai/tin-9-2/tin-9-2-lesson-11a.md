@@ -4,6 +4,9 @@ title: Sử dụng hàm SUMIF
 nguon: gemini
 timanh: SUMIF function spreadsheet; conditional sum Excel
 images:
+  - Excel errors.PNG | Bảng liệt kê lỗi trong Excel
+  - Excel chart.PNG | Biểu đồ hàm y = x² làm trong Excel
+  - Office Excel 2007 logo.svg | Logo Microsoft Office Excel 2007
 videos:
   - qmLxP6r52_w | Bài giảng cùng bài trên YouTube.
 ---

@@ -3,6 +3,9 @@ id: van-9-1-item-017
 title: Nỗi niềm chinh phụ (trích Chinh phụ ngâm, nguyên tác của Đặng Trần Côn, bản dịch của Đoàn Thị Điểm (?))
 timanh: mulberry field; misty mountains
 images:
+  - Đường Đoàn Thị Điểm (Huế).jpg | Đường Đoàn Thị Điểm ở Huế.
+  - Doan Thi Diem Street, Da Lat.JPG | Đường Đoàn Thị Điểm ở Đà Lạt.
+  - Trường Phổ Thông Đoàn Thị Điểm Ecopark (2017).jpg | Trường Phổ thông Đoàn Thị Điểm, Ecopark.
 videos:
   - yTGJcGhCvFE | Giảng từng đoạn và cách đọc thể song thất lục bát.
   - we497a1Nb4s | Bài giảng trên kênh VietJack Tiểu học & THCS.

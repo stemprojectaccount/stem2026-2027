@@ -4,6 +4,8 @@ title: Ứng phó với tâm lí căng thẳng
 nguon: gemini
 timanh: teen stress illustration; calm breathing student
 images:
+  - State Yoga Championship 05.jpg | Giải vô địch yoga bang ở Howrah
+  - Eight Limbs of Yoga diagram.svg | Sơ đồ tám bậc yoga Ashtanga
 videos:
   - wi_49t1v08s | Bài giảng cùng bài trên YouTube.
   - Ga5KQ_TN0b8 | Bài giảng trên kênh VietJack Tiểu học & THCS.

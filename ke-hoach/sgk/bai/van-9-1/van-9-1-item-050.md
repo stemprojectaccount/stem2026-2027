@@ -2,6 +2,9 @@
 id: van-9-1-item-050
 title: Ngày xưa (Vũ Cao)
 images:
+  - Hồ Hoàn Kiếm.jpg | Hồ Hoàn Kiếm, còn gọi là Hồ Gươm
+  - Hồ Hoàn Kiếm, Hà Nội 002.JPG | Hồ Hoàn Kiếm, Hà Nội, Việt Nam
+  - Hanoi Vietnam Shrine-at-Hoàn-Kiếm-Lake-01.jpg | Người phụ nữ dâng lễ ở Hồ Hoàn Kiếm, Hà Nội
 videos:
   - AFvtfMC7VAU | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
   - SHXK-4Cxiyw | Bài giảng trên kênh VietJack Tiểu học & THCS.

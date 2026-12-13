@@ -2,6 +2,8 @@
 id: van-9-1-item-073
 title: Ôn tập học kì I
 images:
+  - Journaling (6214039253).jpg | Viết nhật ký, phương pháp tìm hiểu quan trọng
+  - Students writing notes.jpg | Học sinh đang ghi chép bài học
 videos:
   - J7OkkW8zNUA | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
   - XWmeGv3oUMA | Bài giảng trên kênh VietJack Tiểu học & THCS.

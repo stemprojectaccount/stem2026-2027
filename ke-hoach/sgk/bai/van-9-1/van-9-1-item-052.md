@@ -4,6 +4,9 @@ title: Viết bài văn nghị luận phân tích một tác phẩm văn học (
 nguon: gemini
 timanh: writing essay student desk; analysis literature book
 images:
+  - Children looking through doorway for Christmas tree - George Varian - 1899.jpg | Tranh minh họa George Varian về cây thông Noel
+  - Dulcibella-the-bubble-fairy-crop.jpg | Minh họa truyện Dulcibella, tiên bong bóng
+  - WalterCraneTheYellowDwarf.jpg | Minh họa truyện Người lùn vàng của Walter Crane
 videos:
   - 2FqgP4q3S00 | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - dxrkLiesQnU | Bài giảng trên kênh VietJack Tiểu học & THCS.

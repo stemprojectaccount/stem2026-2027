@@ -3,6 +3,8 @@ id: van-9-1-item-009
 title: Viết bài văn nghị luận về một vấn đề cần giải quyết (con người trong mối quan hệ với tự nhiên)
 timanh: plastic waste river; students planting trees
 images:
+  - Hiking trail to Biskupská kupa, Czechia.jpg | Đường mòn leo núi Biskupská kupa, Séc.
+  - Educational trail and parkland Ahinkoski waterwalls (23).jpg | Đường mòn giáo dục bên thác nước Ahinkoski.
 videos:
   - dm47pL9kNBI | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - 3IabSKOJ1Dk | Bài giảng trên kênh VietJack Tiểu học & THCS.

@@ -3,6 +3,9 @@ id: tin-9-2-lesson-11b
 title: Thực hành: Dựng video theo kịch bản
 timanh: film subtitles; video editing workstation
 images:
+  - Storyboard - Iván López Fuente.jpg | Storyboard vẽ tay để học tập
+  - The Storyboard tool in Celtx.png | Công cụ storyboard trong phần mềm Celtx
+  - Ryzom storyboard 1.jpg | Storyboard minh họa từ trò chơi Ryzom
 videos:
   - ah-tj2dZfA8 | Giảng đúng bài thực hành này, xem trước khi tự làm trên máy.
 ---

@@ -4,6 +4,9 @@ title: Nỗi sầu oán của người cung nữ (trích Cung oán ngâm khúc, 
 nguon: gemini
 timanh: woman in ancient palace; sad traditional poetry
 images:
+  - Royal Palace in Brussels.JPG | Cung điện Hoàng gia ở Brussels, Bỉ
+  - Catherine Palace in Tsarskoe Selo, Golden Gates.jpg | Cổng Vàng cung điện Catherine, Saint Petersburg, Nga
+  - Schoenbrunn Palace as seen from Neptune Fountain, September 2016.jpg | Cung điện Schönbrunn ở Vienna, Áo
 videos:
   - PjQAB50wga8 | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - 3_yJQATLAX4 | Bài giảng trên kênh VietJack Tiểu học & THCS.

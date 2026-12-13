@@ -3,6 +3,9 @@ id: van-9-1-item-007
 title: Sơn Tinh – Thuỷ Tinh (trích, Nguyễn Nhược Pháp)
 timanh: Ba Vi mountain Vietnam; Red River flood
 images:
+  - Núi ba vì.JPG | Núi Ba Vì chụp từ trường tiểu học Phú Phương.
+  - Ba Vi.JPG | Đỉnh núi Vua, dãy núi Ba Vì.
+  - Mount Bavi in sunset.jpg | Đỉnh Ba Vì lúc hoàng hôn.
 videos:
   - O6pblOnADEo | Giảng bài thơ và so sánh với truyền thuyết quen thuộc.
   - 6iecPVSr0_w | Bài giảng trên kênh VietJack Tiểu học & THCS.

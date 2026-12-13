@@ -3,6 +3,9 @@ id: gdcd-9-1-lesson-5
 title: Bảo vệ hoà bình
 timanh: United Nations peacekeepers Vietnam; peace dove symbol
 images:
+  - Peace dove noredblobs.svg | Chim bồ câu ngậm cành ô liu.
+  - Dove of Peace sculpture at Brookvale Park (49278937766).jpg | Tượng chim bồ câu hòa bình ở Brookvale Park.
+  - Peace Dove in sunshine.jpg | Tượng chim bồ câu hòa bình dưới nắng.
 videos:
   - DN8M9eOoXM0 | Nghe giảng lại toàn bài về bảo vệ hoà bình.
   - vJvnGnlkpR8 | Bài giảng trên kênh VietJack Tiểu học & THCS.

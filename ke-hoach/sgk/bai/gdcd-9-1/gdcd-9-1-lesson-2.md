@@ -3,6 +3,9 @@ id: gdcd-9-1-lesson-2
 title: Khoan dung
 timanh: children friendship hug; reconciliation handshake
 images:
+  - Diverse people using phones.jpeg | Nhiều người khác nhau dùng điện thoại.
+  - Racially diverse unity.jpg | Bàn tay nhiều chủng tộc đan vào nhau.
+  - Indian tightrope girl performing folk art Baunsa Rani (Crop 2).jpg | Nghệ thuật dân gian Baunsa Rani của Ấn Độ.
 videos:
   - f3wmx7xoGU8 | Nghe giảng lại toàn bài về khoan dung.
   - VrwI5oQ6KY0 | Bài giảng trên kênh VietJack Tiểu học & THCS.

@@ -3,6 +3,9 @@ id: gdcd-9-1-lesson-3
 title: Tích cực tham gia các hoạt động cộng đồng
 timanh: volunteers cleaning beach; volunteers planting trees
 images:
+  - HandsOnMiamiVolunteersZooMiami.jpg | Tình nguyện viên làm việc ở sở thú Miami.
+  - The volunteers of the Republic of the Congo 02.jpg | Tình nguyện viên tại Cộng hòa Congo.
+  - GT Replacing a post in anthill meadow fence.jpg | Tình nguyện viên thay cột hàng rào đồng cỏ.
 videos:
   - cdiKMDIDBZk | Nghe giảng lại toàn bài về hoạt động cộng đồng.
   - JDn8gAQ4J7A | Bài giảng trên kênh VietJack Tiểu học & THCS.

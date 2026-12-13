@@ -3,6 +3,9 @@ id: tin-9-2-lesson-16
 title: Thực hành: Lập chương trình máy tính
 timanh: Scratch programming blocks; if else flowchart
 images:
+  - Python Code.png | Ảnh minh họa đoạn mã Python
+  - Python Turtle Graphics example.png | Ví dụ đồ họa Turtle bằng Python
+  - CPT-TheoryOfComp-Binary-Search-Python.png | Mã Python thuật toán tìm kiếm nhị phân
 videos:
   - PiSxWM6e8v4 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---

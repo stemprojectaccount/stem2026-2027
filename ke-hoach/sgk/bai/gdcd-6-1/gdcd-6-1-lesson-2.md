@@ -3,6 +3,9 @@ id: gdcd-6-1-lesson-2
 title: Yêu thương con người
 timanh: blood donation; flood relief volunteers
 images:
+  - Helping elderly community.jpg | Giúp đỡ người cao tuổi trong cộng đồng
+  - Boy scout helping an elderly man with directions (4419510496).jpg | Cậu bé hướng đạo giúp cụ già chỉ đường
+  - Authenticity helping an elderly person use their cell phone.jpg | Giúp người già dùng điện thoại
 videos:
   - cS6_o0f08t8 | Giảng lại cả bài, hợp để nghe trước khi làm phần câu hỏi.
   - qzq21j_n0mw | Bài giảng trên kênh VietJack Tiểu học & THCS.

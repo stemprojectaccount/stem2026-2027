@@ -3,6 +3,9 @@ id: van-9-2-item-005
 title: Bài hát đồng sáu xu (A-ga-thơ Crít-xti)
 timanh: sixpence coin; Agatha Christie
 images:
+  - Agatha Christie as a young woman.jpg | Agatha Christie khi còn trẻ
+  - Agatha Christie and Max Mallowan in 1950.png | Agatha Christie và Max Mallowan năm 1950
+  - Agatha Christie visits the Acropolis, 1958. (7893554162).jpg | Agatha Christie thăm Acropolis, Hy Lạp, 1958
 videos:
   - MDv_CxyebC0 | Giảng truyện Bài hát đồng sáu xu và quá trình điều tra của nhân vật chính.
   - 49s4WYYyGUc | Bài giảng trên kênh VietJack Tiểu học & THCS.

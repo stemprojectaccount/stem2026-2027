@@ -3,6 +3,9 @@ id: tin-9-2-lesson-9a
 title: Sử dụng công cụ xác thực dữ liệu
 timanh: spreadsheet table; household budget
 images:
+  - Microsoft Office Excel (2025–present).svg | Biểu tượng Microsoft Excel phiên bản mới
+  - Office Excel 2007 logo.svg | Logo Microsoft Office Excel 2007
+  - Microsoft Office Excel (2013–2019).svg | Logo Microsoft Excel 2013-2019
 videos:
   - S5o0PD3q29Y | Bài giảng làm mẫu cách đặt điều kiện nhập dữ liệu cho từng cột trong bảng tính.
 ---

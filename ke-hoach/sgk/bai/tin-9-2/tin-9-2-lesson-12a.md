@@ -4,6 +4,9 @@ title: Sử dụng hàm IF
 nguon: gemini
 timanh: spreadsheet IF function; Excel IF formula
 images:
+  - Microsoft Office Excel (2013–2019).svg | Logo Microsoft Excel 2013-2019
+  - Closeup of Excel Spreadsheet template to track printouts (29911005444).jpg | Mẫu bảng tính Excel theo dõi bản in
+  - Microsoft Excel Shortcut Keys.jpg | Các phím tắt trong Microsoft Excel
 videos:
   - Zzvac6JaYbQ | Bài giảng cùng bài trên YouTube.
 ---

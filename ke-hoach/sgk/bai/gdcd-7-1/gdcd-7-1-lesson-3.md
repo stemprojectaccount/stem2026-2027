@@ -3,6 +3,9 @@ id: gdcd-7-1-lesson-3
 title: Học tập tự giác, tích cực
 timanh: student studying desk; children reading library
 images:
+  - Disabled student studying.jpg | Học sinh khuyết tật đang học tập
+  - Female student writing and studying at dorm room desk.jpg | Nữ sinh học bài tại bàn học
+  - Student Listening During Study Session.jpg | Học sinh chăm chú nghe giảng
 videos:
   - V3dSv-rN8EM | Giảng lại cả bài, hợp để nghe trước khi em lập thời gian biểu học tập.
   - fGXpcgcpQfQ | Bài giảng trên kênh VietJack Tiểu học & THCS.

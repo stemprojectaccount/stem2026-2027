@@ -4,6 +4,9 @@ title: Đối diện với nỗi đau
 nguon: gemini
 timanh: sad drama theater actors; dramatic poetry books
 images:
+  - Comedy and tragedy masks from the Princess Theatre, Decatur, AL image by Marjorie Kaufman.jpg | Mặt nạ hài kịch và bi kịch ở nhà hát
+  - Comedy mask and tragedy mask Pinhead icon.svg | Biểu tượng mặt nạ hài kịch và bi kịch
+  - Tragedy Mask at the Majestic Theatre (Boston, MA).jpg | Mặt nạ bi kịch tại nhà hát ở Boston, Mỹ
 videos:
 ---
 ## Mục tiêu

@@ -3,6 +3,9 @@ id: van-9-2-item-003
 title: Ba chàng sinh viên (A-thơ Cô-nan Đoi-lơ)
 timanh: Sherlock Holmes statue; 221B Baker Street
 images:
+  - Arthur Conan Doyle by Walter Benington, 1914.png | Chân dung nhà văn Arthur Conan Doyle, 1914
+  - Arthur Conan Doyle (1859–1930) with bicycle.png | Arthur Conan Doyle cùng chiếc xe đạp
+  - Sir Arthur Conan Doyle 1890.jpg | Arthur Conan Doyle ngồi nghiêng trên ghế
 videos:
   - 4bPe25u30Wo | Giảng truyện Ba chàng sinh viên và cách thám tử lần theo manh mối.
   - OrmpoE5frTs | Bài giảng trên kênh VietJack Tiểu học & THCS.

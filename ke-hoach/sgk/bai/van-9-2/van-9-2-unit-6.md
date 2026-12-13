@@ -3,6 +3,9 @@ id: van-9-2-unit-6
 title: Giải mã những bí mật
 timanh: magnifying glass; detective footprint
 images:
+  - Münchner Detective.jpg | Thám tử người Munich, nước Đức
+  - Detective Lee Kiley 1930's.jpg | Thám tử Lee Kiley, khoảng năm 1935
+  - Il Detective Visco Gilardi.jpg | Thám tử Giuseppe Visco Gilardi trong ảnh cũ
 videos:
 ---
 ## Mục tiêu

@@ -3,6 +3,9 @@ id: gdcd-8-2-lesson-10
 title: Quyền và nghĩa vụ lao động của công dân
 timanh: factory workers Vietnam; signing employment contract
 images:
+  - Continental AG tire factory Mittellandkanal Stoecken Hannover Germany 02.jpg | Nhà máy lốp Continental ở Hannover, Đức.
+  - Sandakan Sabah Plywood-Factory-23.jpg | Công nhân nhà máy ván ép ở Sandakan, Malaysia.
+  - Garment Factory Workers in Thailand.jpg | Công nhân nhà máy may ở Thái Lan.
 videos:
   - Lco5Q6pbPMQ | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---

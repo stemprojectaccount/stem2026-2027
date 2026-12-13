@@ -3,6 +3,9 @@ id: tin-9-1-lesson-5
 title: Tìm hiểu phần mềm mô phỏng
 timanh: flight simulator cockpit; solar system model
 images:
+  - PhET sample simulation.png | Ảnh chụp phần mềm mô phỏng PhET
+  - PhET Colorado Diffusion Simulation.png | Mô phỏng sự khuếch tán trên PhET
+  - PhET Circuit Construction Kit screenshot.jpg | Ảnh chụp bộ mô phỏng mạch điện PhET
 videos:
   - MPYu2NssYqk | Bài giảng giới thiệu phần mềm mô phỏng qua nhiều ví dụ trong học tập và đời sống.
   - BQFj-nVnung | Bài giảng trên kênh VietJack THPT Official.

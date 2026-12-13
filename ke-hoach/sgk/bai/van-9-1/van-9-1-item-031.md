@@ -4,6 +4,8 @@ title: Kim – Kiều gặp gỡ (trích Truyện Kiều, Nguyễn Du)
 nguon: gemini
 timanh: traditional Vietnamese couple meeting; old poetic scene in Vietnam
 images:
+  - Đường Nguyễn Du thành phố Thái Nguyên.jpg | Đường Nguyễn Du, thành phố Thái Nguyên
+  - Phố Nguyễn Du, Hà Nội 002.JPG | Phố Nguyễn Du ở Hà Nội, Việt Nam
 videos:
   - ZYNoN26hGvU | Bài giảng cùng bài trên YouTube.
   - BF5jPrWlb5o | Bài giảng trên kênh VietJack Tiểu học & THCS.

@@ -3,6 +3,9 @@ id: gdcd-8-1-lesson-5
 title: Bảo vệ môi trường và tài nguyên thiên nhiên
 timanh: recycling bins sorting; plastic pollution river
 images:
+  - Beech Forest (AU), Great Otway National Park, Beauchamp Falls -- 2019 -- 1271.jpg | Thác Beauchamp, Vườn quốc gia Great Otway, Úc.
+  - Wooden staircase steps in the forest of Hallasan Park Eorimok Trail at dusk on Jeju Island in South Korea.jpg | Đường gỗ trong rừng Hallasan, đảo Jeju, Hàn Quốc.
+  - Fanal (Madeira, Portugal), Lorbeerwald -- 2025 -- 1532.jpg | Rừng nguyệt quế Fanal, Madeira, Bồ Đào Nha.
 videos:
   - Tmx8-8Kw7EU | Nghe giảng lại toàn bài về bảo vệ môi trường và tài nguyên.
   - 4PVQvEIyoVg | Bài giảng trên kênh VietJack Tiểu học & THCS.

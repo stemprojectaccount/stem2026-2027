@@ -3,6 +3,9 @@ id: gdcd-6-1-lesson-5
 title: Tự lập
 timanh: children doing chores; child washing dishes
 images:
+  - Student in Cooking, Hampton Institute.jpg | Học sinh học nấu ăn tại Hampton
+  - Dutch Oven Cooking Basics (5740098391).jpg | Học sinh học nấu ăn kiểu Dutch Oven
+  - Cooking over an open fire.jpg | Học sinh nấu ăn trên lửa củi
 videos:
   - bIbT0kh5VFs | Giảng lại cả bài, hợp để nghe trước khi em chọn việc để tự làm.
   - CdneunSQOW8 | Bài giảng trên kênh VietJack Tiểu học & THCS.

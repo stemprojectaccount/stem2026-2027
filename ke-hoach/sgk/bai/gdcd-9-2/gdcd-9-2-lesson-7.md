@@ -4,6 +4,9 @@ title: Thích ứng với thay đổi
 nguon: gemini
 timanh: student studying room; happy teenager adapting
 images:
+  - Nice chameleon portrait.jpg | Con tắc kè hoa đi trên đường nhựa.
+  - Colorful chameleon in Palmarium Reserve, Manambato, Madagascar.jpg | Tắc kè hoa nhiều màu ở Madagascar.
+  - Panther chameleon (Furcifer pardalis) male Nosy Be.jpg | Tắc kè hoa Panther đực, Madagascar.
 videos:
   - dGyW-bmg6-o | Bài giảng cùng bài trên YouTube.
   - U0BClLAnNIQ | Bài giảng trên kênh VietJack Tiểu học & THCS.

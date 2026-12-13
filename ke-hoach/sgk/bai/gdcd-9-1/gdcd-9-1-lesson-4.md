@@ -3,6 +3,9 @@ id: gdcd-9-1-lesson-4
 title: Khách quan và công bằng
 timanh: balance scale; football referee
 images:
+  - Scales of Justice - geograph.org.uk - 974940.jpg | Cán cân công lí trên mái tòa án cũ.
+  - Close-up of Lady Justice statue holding scales, symbolizing justice and fairness.jpg | Tượng Nữ thần Công lí cầm cân, Melbourne, Úc.
+  - Scales of Justice statue, Middlesbrough, Oct 2019.png | Tượng Cán cân công lí ở Middlesbrough, Anh.
 videos:
   - 6HtweN3PtBI | Nghe giảng lại toàn bài về khách quan và công bằng.
   - 6KwKbDetPEc | Bài giảng trên kênh VietJack Tiểu học & THCS.

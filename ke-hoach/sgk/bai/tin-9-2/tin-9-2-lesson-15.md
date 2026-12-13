@@ -3,6 +3,8 @@ id: tin-9-2-lesson-15
 title: Bài toán tin học
 timanh: algorithm flowchart; source code screen
 images:
+  - Euclid algorithm flowchart diagram in Breton.svg | Sơ đồ thuật toán Euclid bằng tiếng Breton
+  - Cornacchia algorithm flowchart ru.svg | Sơ đồ thuật toán Cornacchia bằng tiếng Nga
 videos:
 ---
 ## Mục tiêu

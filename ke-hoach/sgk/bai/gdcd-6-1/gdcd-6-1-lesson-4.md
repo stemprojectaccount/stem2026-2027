@@ -3,6 +3,8 @@ id: gdcd-6-1-lesson-4
 title: Tôn trọng sự thật
 timanh: Pinocchio illustration; fake news newspaper
 images:
+  - Pinocchio.jpg | Pinocchio minh họa bởi Enrico Mazzanti
+  - Le avventure di Pinocchio-pag121.jpg | Minh họa truyện Pinocchio của Ý
 videos:
   - hWt5BoloSQA | Giảng lại cả bài, hợp để nghe trước khi em xử lí các tình huống.
   - QtQSZ9E6t4I | Bài giảng trên kênh VietJack Tiểu học & THCS.

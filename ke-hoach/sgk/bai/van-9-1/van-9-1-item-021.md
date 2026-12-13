@@ -4,6 +4,9 @@ title: Một thể thơ độc đáo của người Việt (Dương Lâm An)
 nguon: gemini
 timanh: vietnamese traditional poetry; reading old book
 images:
+  - Chữ Hán chữ Nho.svg | Chữ Hán và chữ Nho
+  - Van Mieu han tu 5412916981 273dedbe99.jpg | Thư pháp chữ Hán tại Văn Miếu, Hà Nội
+  - 2023-12-18 Viện Nghiên cứu Hán Nôm 04.jpg | Hình ảnh Viện Nghiên cứu Hán Nôm
 videos:
   - rKnB4oeG56o | Bài giảng cùng bài trên YouTube.
   - bWdfwylyNXY | Bài giảng trên kênh VietJack Tiểu học & THCS.

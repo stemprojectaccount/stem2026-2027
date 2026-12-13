@@ -4,6 +4,9 @@ title: Ngọc nữ về tay chân chủ (khuyết danh)
 timanh: Jade Emperor statue; Jade Emperor Pagoda
 review: Cần thầy cô đối chiếu đoạn cuối truyện (chân chủ là ai) với bản in trong SGK, bài chỉ nêu phần chắc chắn.
 images:
+  - Four man-made faceted blue sapphires 1.jpg | Bốn viên sapphire xanh nhân tạo.
+  - Sapphire01.jpg | Đá sapphire (corundum).
+  - Eye of God Star Sapphire 13,214 carats the worlds largest Sapphire with asterism.jpg | Sapphire sao Mắt Thần, 13.214 carat.
 videos:
   - OdGxohSE8dI | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - Ev7MKZdx-mE | Bài giảng trên kênh VietJack Tiểu học & THCS.

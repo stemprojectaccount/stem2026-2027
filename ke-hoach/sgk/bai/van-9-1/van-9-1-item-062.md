@@ -4,6 +4,9 @@ title: Lơ Xít (trích, Coóc-nây)
 nguon: gemini
 timanh: classical theatre performance; dramatic stage actors
 images:
+  - Pierre Corneille 2.jpg | Chân dung nhà viết kịch Pierre Corneille
+  - Pierre corneille 1504519.jpg | Tượng bán thân Pierre Corneille ở sảnh vào
+  - Médée pour le Théâtre de Corneille (1).jpg | Bản vẽ Médée cho nhà hát Corneille
 videos:
   - jjCjU7B0FPU | Bài giảng cùng bài trên YouTube.
   - cGKkEnxOLeU | Bài giảng trên kênh VietJack Tiểu học & THCS.

@@ -4,6 +4,9 @@ title: Từ “Thằng quỷ nhỏ” của Nguyễn Nhật Ánh nghĩ về nh�
 nguon: gemini
 timanh: children book review; smiling young reader
 images:
+  - Children Books Tunisia.jpg | Sách thiếu nhi bằng tiếng Ả Rập ở Tunisia
+  - Children's books, Orkney Library, Kirkwall.jpg | Kệ sách thiếu nhi tại thư viện Kirkwall
+  - Anupama author.jpg | Tác giả, người sáng lập nhà xuất bản sách thiếu nhi
 videos:
 ---
 ## Mục tiêu

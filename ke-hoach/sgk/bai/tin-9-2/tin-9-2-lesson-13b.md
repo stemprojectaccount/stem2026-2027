@@ -3,6 +3,8 @@ id: tin-9-2-lesson-13b
 title: Biên tập và xuất video
 timanh: video editing timeline; film clapperboard
 images:
+  - Olive video editor Alpha 0.1.0 2019-10 1e3cf533-fr.png | Giao diện Olive bản 0.1.0 tháng 10/2019
+  - Olive video editor Alpha 0.1.0 2019-04 1e3cf533.png | Giao diện Olive bản 0.1.0 tháng 4/2019
 videos:
   - Xk_ifKbaZZM | Giảng đúng bài này, xem để nắm thứ tự từ rà soát tới xuất video.
 ---

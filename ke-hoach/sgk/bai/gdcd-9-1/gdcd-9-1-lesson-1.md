@@ -3,6 +3,9 @@ id: gdcd-9-1-lesson-1
 title: Sống có lí tưởng
 timanh: youth volunteers Vietnam; doctor examining child
 images:
+  - Terra Nova High School graduation.jpg | Lễ tốt nghiệp trường trung học Terra Nova.
+  - Sunnyside High School Graduation Commencement Ceremony in 2015.jpg | Lễ tốt nghiệp trường Sunnyside năm 2015.
+  - Gombe High School 2020 Graduation 22.jpg | Lễ tốt nghiệp trường Gombe, Nigeria, 2020.
 videos:
   - 7OCVKgg3-Ns | Nghe giảng lại toàn bài về sống có lí tưởng.
 ---

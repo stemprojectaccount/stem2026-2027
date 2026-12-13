@@ -3,6 +3,8 @@ id: tin-9-1-lesson-3
 title: Thực hành: Đánh giá chất lượng thông tin
 timanh: snake plant pot; internet search laptop
 images:
+  - Navigateur web nintendo 3ds.png | Trình duyệt web trên máy Nintendo 3DS
+  - StatCounter-browser-ww-monthly-map.svg | Bản đồ thị phần trình duyệt web toàn cầu
 videos:
   - LI5sLv-ayGg | Bài giảng làm mẫu cách tìm thông tin rồi đánh giá từng nguồn.
 ---

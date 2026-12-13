@@ -3,6 +3,9 @@ id: tin-9-2-lesson-9b
 title: Các chức năng chính của phần mềm làm video
 timanh: video editing software; film strip frames
 images:
+  - Olive Video Editor Logo.png | Logo phần mềm dựng video Olive
+  - Blender 28 Editing Workspace.png | Giao diện dựng video trong Blender 2.8
+  - Tela principal na Visualizacao Simples.png | Màn hình chính của OpenShot Video Editor
 videos:
   - LUcb3GF_jTk | Giảng đúng bài này, xem để biết từng chức năng dùng vào việc gì.
 ---

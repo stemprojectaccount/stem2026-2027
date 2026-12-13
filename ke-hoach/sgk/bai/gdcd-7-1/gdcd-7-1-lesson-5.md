@@ -4,6 +4,9 @@ title: Bảo tồn di sản văn hoá
 nguon: gemini
 timanh: bảo tồn di sản văn hóa; di tích lịch sử Việt Nam
 images:
+  - Hoi An Ancient town (21195).jpg | Khu phố cổ Hội An, Việt Nam
+  - Hoi An - Roofline, Cantonese Assembly Hall.jpg | Mái ngói hội quán Quảng Đông, Hội An
+  - Văn chỉ Minh Hương (Hội An) 2024 - img 02.jpg | Văn chỉ Minh Hương ở Hội An
 videos:
   - jj9eL1pxsYg | Bài giảng cùng bài trên YouTube.
   - iVMwLRuoG6k | Bài giảng trên kênh VietJack Tiểu học & THCS.

@@ -3,6 +3,9 @@ id: tin-9-1-lesson-2
 title: Thông tin trong giải quyết vấn đề
 timanh: museum opening hours sign; bus timetable
 images:
+  - Search Engine Results Page (SERP) Graphic Illustration.png | Minh họa trang kết quả tìm kiếm
+  - Search-engine-diagram-en.svg | Sơ đồ khái niệm công cụ tìm kiếm
+  - Homepage of Go! (Search Engine).png | Trang chủ công cụ tìm kiếm Go!
 videos:
   - 1DO2VxHa_b0 | Bài giảng giải thích bốn tính chất của thông tin tốt bằng các tình huống gần gũi.
   - wkzDcXwRzmg | Bài giảng trên kênh VietJack THPT Official.

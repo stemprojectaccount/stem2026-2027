@@ -3,6 +3,9 @@ id: gdcd-6-1-lesson-1
 title: Tự hào về truyền thống gia đình, dòng họ
 timanh: Vietnamese ancestral altar; Vietnamese pottery village
 images:
+  - Family tree lineage.jpg | Sơ đồ phả hệ dòng họ al-Daraj
+  - Ajilesoro Family Tree.jpg | Sơ đồ gia phả gia đình Ajilesoro
+  - Family tree of abro.jpg | Sơ đồ gia phả dòng họ Abro
 videos:
   - DMAiFS3NJrk | Giảng lại cả bài, hợp để nghe trước khi em kể về truyền thống nhà mình.
 ---

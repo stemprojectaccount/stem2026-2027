@@ -4,6 +4,8 @@ title: Quyền tự do kinh doanh và nghĩa vụ nộp thuế
 nguon: gemini
 timanh: business tax payment; Vietnamese tax office
 images:
+  - Pots are stacked in front of a small Chinese shop in Phuoc Du Hong Street, Cholon.jpg | Cửa hàng nhỏ trên đường Phước Dư Hồng, Chợ Lớn.
+  - 1 Đồng - North Vietnam (1946) MA-Shops.jpg | Tiền 1 đồng Bắc Việt Nam năm 1946.
 videos:
   - ASqfxqzO8pU | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---

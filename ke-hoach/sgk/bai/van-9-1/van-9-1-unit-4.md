@@ -4,6 +4,9 @@ title: Khám phá vẻ đẹp văn chương
 nguon: gemini
 timanh: Nguyen Du Truyen Kieu; Vietnamese literature beauty
 images:
+  - Hemingway's writing desk in Key West.jpg | Bàn viết của Hemingway tại Key West, Mỹ
+  - Writing desk.jpg | Bàn viết nắp cuộn và không gian xung quanh
+  - Jordan Shapiro - Rad Dad - At his desk in 2020.jpg | Tác giả Jordan Shapiro bên bàn làm việc năm 2020
 videos:
 ---
 ## Mục tiêu

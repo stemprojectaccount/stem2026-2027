@@ -4,6 +4,8 @@ title: Bí ẩn của làn nước (Bảo Ninh)
 nguon: gemini
 timanh: water mystery story; sad wooden boat
 images:
+  - Bao Ninh Beach.jpg | Bãi biển Bảo Ninh, thành phố Đồng Hới, Việt Nam
+  - Tây Ninh 2022 (tuyên truyền bảo vệ môi trường) (1).jpg | Tuyên truyền bảo vệ môi trường ở Tây Ninh
 videos:
   - 6QsljVABlVU | Bài giảng cùng bài trên YouTube.
   - 0AxNJ2T8KEY | Bài giảng trên kênh VietJack Tiểu học & THCS.

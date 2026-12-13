@@ -4,6 +4,9 @@ title: Hoàn thiện bảng tính quản lí tài chính gia đình
 nguon: gemini
 timanh: spreadsheet family budget; Excel budget table
 images:
+  - 20250425 Radar chart example.svg | Ví dụ về biểu đồ radar
+  - 20260531 WAFFLE CHART SVG example.svg | Ví dụ biểu đồ waffle 10x10
+  - 20230606 Composite of bar chart (Sankey diagram), bubble chart, pie chart - all showing same data.svg | Biểu đồ cột, bong bóng và tròn cùng dữ liệu
 videos:
   - eGaCk0FrbPo | Bài giảng cùng bài trên YouTube.
 ---

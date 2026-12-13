@@ -3,6 +3,9 @@ id: gdcd-6-1-lesson-6
 title: Tự nhận thức bản thân
 timanh: child mirror reflection; self portrait drawing
 images:
+  - Mount Hood reflected in Mirror Lake, Oregon.jpg | Núi Hood phản chiếu trên hồ, Oregon
+  - Bicycle reflections.jpg | Phản chiếu trên xe đạp ngày mưa
+  - Walking reflection.jpg | Phản chiếu trên cát và mặt nước
 videos:
   - F3kzXgf2Yjg | Giảng lại cả bài, hợp để nghe trước khi em lập bảng điểm mạnh, điểm yếu của mình.
   - suB3y-AwTAI | Bài giảng trên kênh VietJack Tiểu học & THCS.

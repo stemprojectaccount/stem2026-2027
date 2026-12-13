@@ -4,6 +4,8 @@ title: Thảo luận về một vấn đề đáng quan tâm trong đời sống
 nguon: gemini
 timanh: students discussing; teenagers talking
 images:
+  - Reading Wikipedia in the Classroom presentation during School-based InSeT 03.webp | Trình bày về Wikipedia trong lớp học
+  - Sustainable Portable Classroom - The Learning Kit.jpg | Lớp học di động bền vững, bộ học tập
 videos:
 ---
 ## Mục tiêu

@@ -3,6 +3,9 @@ id: tin-9-2-lesson-10b
 title: Chuẩn bị dữ liệu và dựng video
 timanh: film storyboard; video camera tripod
 images:
+  - Olive video editor Alpha 0.2.0 2020-09 3103359.png | Giao diện phần mềm Olive phiên bản 0.2.0
+  - Tela de exportação avançada- Windows.png | Màn hình xuất video nâng cao OpenShot
+  - Seleção de modelos de títulos- Windows.png | Màn hình chọn mẫu tiêu đề OpenShot
 videos:
   - RHImUHXA35k | Giảng đúng bài này, xem để theo dõi các việc từ chuẩn bị tới lúc dựng.
 ---

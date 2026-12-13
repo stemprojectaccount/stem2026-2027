@@ -3,6 +3,8 @@ id: gdcd-8-2-lesson-7
 title: Phòng, chống bạo lực gia đình
 timanh: domestic violence awareness ribbon; family dinner together
 images:
+  - Sad feeling of a child.jpg | Cậu bé sắp khóc, rất buồn.
+  - Child depressed alone poverty.jpg | Bé gái ngồi một mình trên bậc thang, buồn bã.
 videos:
   - po61USiCKeA | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---

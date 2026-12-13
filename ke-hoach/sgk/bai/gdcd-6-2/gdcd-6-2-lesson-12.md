@@ -3,6 +3,9 @@ id: gdcd-6-2-lesson-12
 title: Thực hiện quyền trẻ em
 timanh: Vietnamese school children; children's drawing
 images:
+  - Vietnam 1999.Hanoi (13).jpg | Trẻ em Hà Nội năm 1999
+  - Chu Văn An High School, School Year opening ceremony.JPG | Lễ khai giảng trường Chu Văn An
+  - Vietnam phusical therapy school orphanage.jpg | Cô giáo kèm học sinh tại mái ấm miền Trung
 videos:
   - QTeCxeZ3iZo | Giảng lại cả bài, hợp để nghe trước khi em xử lí tình huống.
   - BesiQep9elg | Bài giảng trên kênh VietJack Tiểu học & THCS.

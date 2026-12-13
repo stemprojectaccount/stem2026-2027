@@ -4,6 +4,8 @@ title: Thảo luận về một vấn đề đáng quan tâm trong đời sống
 nguon: gemini
 timanh: students discussing study; school book reading
 images:
+  - Children in Kon Tum, Vietnam, enjoy their new pre-schools refurbished with USAID funding (5847900471).jpg | Trẻ em Kon Tum vui học ở trường mầm non mới
+  - Children in Kon Tum, Vietnam, enjoy their new pre-schools refurbished with USAID funding (5848459840).jpg | Lớp học mầm non ở Kon Tum, Việt Nam
 videos:
   - AoxDMCW0Vo4 | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - 35hJgKIGhaI | Bài giảng trên kênh VietJack Tiểu học & THCS.

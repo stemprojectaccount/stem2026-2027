@@ -3,6 +3,9 @@ id: tin-9-2-lesson-14
 title: Giải quyết vấn đề
 timanh: flowchart symbols; classroom bookshelf
 images:
+  - Flowchart Program.png | Các ký hiệu sơ đồ khối chương trình
+  - Flowchart Sistem.png | Các ký hiệu sơ đồ khối hệ thống
+  - Flowchart icon.svg | Biểu tượng minh họa sơ đồ khối
 videos:
   - NinLNg2s_60 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---

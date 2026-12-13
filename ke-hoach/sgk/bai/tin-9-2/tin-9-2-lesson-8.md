@@ -3,6 +3,9 @@ id: tin-9-2-lesson-8
 title: Thực hành: Sử dụng công cụ trực quan trình bày thông tin trong trao đổi và hợp tác
 timanh: student group presentation; mind map
 images:
+  - Water mind mapping.png | Sơ đồ tư duy về nước
+  - Disciplines mind map.jpg | Sơ đồ tư duy về các ngành nghề
+  - American culture mind map.png | Sơ đồ tư duy về văn hóa Mỹ
 videos:
 ---
 ## Mục tiêu

@@ -3,6 +3,8 @@ id: van-7-2-item-016
 title: Thiên nga, cá măng và tôm hùm (I-van Cru-lốp)
 timanh: swan pike crayfish; Ivan Krylov portrait
 images:
+  - 092 Wild Mute swan in flight at Lake Geneva during golden hour of sunset Photo by Giles Laurent.jpg | Thiên nga câm đang bay trên hồ Geneva.
+  - 093 Wild Mute swan at Lake Geneva during sunset Photo by Giles Laurent.jpg | Thiên nga câm ở hồ Geneva lúc hoàng hôn.
 videos:
   - 8JptDhHfmCk | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - MvSHnUpYiGE | Bài giảng trên kênh VietJack Tiểu học & THCS.

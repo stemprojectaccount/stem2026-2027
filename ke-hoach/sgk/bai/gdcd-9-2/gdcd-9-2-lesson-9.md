@@ -4,6 +4,9 @@ title: Vi phạm pháp luật và trách nhiệm pháp lí
 nguon: gemini
 timanh: legal violation scales; courtroom gavel law
 images:
+  - Courtroom of the Supreme Court, Singapore - 02.jpg | Phòng xử án Tòa án Tối cao Singapore.
+  - Courtroom European Court of Human Rights 02.JPG | Phòng xử án Tòa Nhân quyền châu Âu, Strasbourg, Pháp.
+  - Courtroom of Cleburne County Courthouse in Heber Springs, Arkansas.jpg | Phòng xử án hạt Cleburne, Arkansas, Mỹ.
 videos:
   - 1gAhNZqut3M | Bài giảng cùng bài trên YouTube.
   - mD8BC4CaYk0 | Bài giảng trên kênh VietJack Tiểu học & THCS.

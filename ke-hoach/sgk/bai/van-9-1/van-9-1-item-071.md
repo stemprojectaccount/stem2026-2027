@@ -2,6 +2,9 @@
 id: van-9-1-item-071
 title: Âm mưu và tình yêu (trích, Giô-han Cơ-rít-xtốp-phơ Phri-đơ-rích Si-lơ)
 images:
+  - Bust of Friedrich Schiller and flagpole in Central Park, New York City.jpg | Tượng bán thân Schiller ở New York, Mỹ
+  - Friedrich Schiller by Ludovike Simanowiz.jpg | Chân dung nhà thơ người Đức Friedrich Schiller
+  - Johann Christoph Friedrich Schiller - Tischbein.jpg | Tranh Schiller do Tischbein vẽ năm 1805
 videos:
   - FFBSkMGctes | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:

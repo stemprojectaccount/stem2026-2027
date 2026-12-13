@@ -4,6 +4,9 @@ title: Viết bài văn nghị luận phân tích một tác phẩm văn học (
 nguon: gemini
 timanh: theatre play script; dramatic text analysis
 images:
+  - Performance in the Theatre of Epidaurus, 091068.jpg | Biểu diễn tại nhà hát cổ Epidaurus, Hy Lạp
+  - Performance in the Theatre of Epidaurus, 091075.jpg | Buổi diễn ở nhà hát cổ Epidaurus, Hy Lạp
+  - Under the Golden Eagle - Zankovetska Theatre Performance (1982).jpg | Vở diễn Dưới đại bàng vàng, năm 1982
 videos:
   - 2FqgP4q3S00 | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - dxrkLiesQnU | Bài giảng trên kênh VietJack Tiểu học & THCS.

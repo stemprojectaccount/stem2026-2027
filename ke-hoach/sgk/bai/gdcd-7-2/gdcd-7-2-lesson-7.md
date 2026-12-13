@@ -4,6 +4,8 @@ title: Phòng, chống bạo lực học đường
 nguon: gemini
 timanh: school bullying prevention; anti-bullying classroom poster
 images:
+  - Students in Class at Central High School - DPLA - 01bcbd3ba7b2a3db3a3d85d9cfbfe6fa.jpg | Học sinh và giáo viên trong lớp học
+  - Licking Heights High School 1.jpg | Trường Licking Heights ở Ohio, Mỹ
 videos:
   - KEpbL3tsEaQ | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---

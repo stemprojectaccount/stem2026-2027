@@ -3,6 +3,9 @@ id: gdcd-6-2-lesson-7
 title: Ứng phó với tình huống nguy hiểm
 timanh: fire evacuation drill; lightning storm night
 images:
+  - Fire extinguisher guide.jpg | Hướng dẫn sử dụng bình chữa cháy
+  - Fire extinguisher tool.jpg | Dụng cụ dùng để dập lửa
+  - Portable fire extinguisher station.jpg | Trạm đặt bình chữa cháy di động
 videos:
   - seyPoIBvCNM | Giảng lại cả bài, hợp để nghe trước khi em tập xử lí tình huống.
   - 8346xtURXkY | Bài giảng trên kênh VietJack Tiểu học & THCS.

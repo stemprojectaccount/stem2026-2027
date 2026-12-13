@@ -5,6 +5,9 @@ checked: yes
 nguon: gemini
 timanh: student studying; clock planning
 images:
+  - London Big Ben Inner Clock Face 1070925-PSD.jpg | Mặt đồng hồ Big Ben ở London, Anh.
+  - Cape Town (ZA), Waterfront, Clock Tower, Detail -- 2024 -- 2911.jpg | Tháp đồng hồ ở Cape Town, Nam Phi.
+  - Pendulum clock by Jacob Kock, antique furniture photography, IMG 0931 edit.jpg | Đồng hồ quả lắc mạ vàng ở Stockholm, Thụy Điển.
 videos:
   - Ju7plYbhKxI | Bài giảng cùng bài trên YouTube.
   - E1G3NSZMyPE | Bài giảng trên kênh VietJack Tiểu học & THCS.

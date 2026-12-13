@@ -3,6 +3,9 @@ id: tin-9-2-lesson-10a
 title: Sử dụng hàm COUNTIF
 timanh: spreadsheet software; household expenses
 images:
+  - Microsoft Excel Shortcut Keys.jpg | Các phím tắt trong Microsoft Excel
+  - Microsoft Excel Bezug.jpg | Lỗi tham chiếu trong Microsoft Excel
+  - Microsoft Excel 2013-2019 logo.svg | Logo Microsoft Excel 2013-2019
 videos:
   - 9C3Q2sJdtBQ | Bài giảng giải thích cú pháp hàm COUNTIF và làm mẫu trên bảng thu chi.
 ---

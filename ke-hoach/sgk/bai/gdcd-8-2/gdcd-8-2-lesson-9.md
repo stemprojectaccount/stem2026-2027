@@ -3,6 +3,8 @@ id: gdcd-8-2-lesson-9
 title: Phòng ngừa tai nạn vũ khí, cháy, nổ và các chất độc hại
 timanh: unexploded ordnance Vietnam; fire extinguisher
 images:
+  - Pompiers ste-anne-de-beaupré 2012.jpg | Lính cứu hỏa đang làm việc ở Château-Richer, Canada.
+  - Kansas Firefighters Museum.jpg | Bảo tàng lính cứu hỏa ở Kansas, Mỹ.
 videos:
 ---
 ## Mục tiêu

@@ -4,6 +4,8 @@ title: Phòng, chống tệ nạn xã hội
 nguon: gemini
 timanh: social evils prevention; anti social evils education
 images:
+  - Malaysia Prohibition-signs-No-smoking-sign-01.jpg | Biển cấm hút thuốc lá ở Malaysia.
+  - Smoking prohibition sign, The queen Victoria, Llandudno 2023.jpg | Biển cấm hút thuốc tại Llandudno, xứ Wales (Anh).
 videos:
   - arrkY_9SzOQ | Bài giảng cùng bài trên YouTube.
   - PCz4jBrbCTU | Bài giảng trên kênh VietJack Tiểu học & THCS.

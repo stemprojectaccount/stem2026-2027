@@ -4,6 +4,9 @@ title: Tiêu dùng thông minh
 nguon: gemini
 timanh: smart consumer choices; smart shopping habits
 images:
+  - Supermarket in recife, pernambuco, Brazil.jpg | Siêu thị ở Recife, Pernambuco, Brazil.
+  - Supermarket, Ferney-Voltaire (EB190326).jpg | Siêu thị Grand Frais ở Ferney-Voltaire, Pháp.
+  - Plus Supermarket in Bulgaria.png | Siêu thị Plus ở Bulgaria.
 videos:
   - 31UTf5gW1FY | Bài giảng cùng bài trên YouTube.
   - me0ZOl8FzBI | Bài giảng trên kênh VietJack Tiểu học & THCS.

@@ -3,6 +3,9 @@ id: tin-9-1-lesson-7
 title: Trình bày thông tin trong trao đổi và hợp tác
 timanh: mind map; line chart example
 images:
+  - Microsoft Office PowerPoint (2025–present).svg | Logo Microsoft PowerPoint phiên bản mới
+  - Death by powerpoint.jpg | Cảnh báo lạm dụng PowerPoint trong trình bày
+  - Microsoft PowerPoint 2013-2019 logo.svg | Logo Microsoft PowerPoint 2013-2019
 videos:
   - ctPVHqUCM7M | Bài giảng cho thấy sơ đồ tư duy có đính kèm tệp và cách chọn hình thức trình bày.
 ---

@@ -2,6 +2,9 @@
 id: van-9-1-unit-3
 title: Hồn nước nằm trong tiếng mẹ cha
 images:
+  - Van Tien co tich tan truyen.jpg | Bản in khắc gỗ truyện Vân Tiên
+  - Lục Tỉnh Tân Văn số 223, số 243, số 320, số 665 - Nghiên Cứu Lịch Sử.jpg | Báo Lục Tỉnh Tân Văn thời Pháp thuộc
+  - Hình ảnh bìa sách Đại Nam thực lục chính biên đệ nhị kỉ (bằng chữ Hán).jpg | Bìa sách Đại Nam thực lục bằng chữ Hán
 videos:
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-9-tap-mot.4700220434

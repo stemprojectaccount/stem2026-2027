@@ -3,6 +3,9 @@ id: gdcd-7-1-lesson-1
 title: Tự hào về truyền thống quê hương
 timanh: Quan ho singers; Bat Trang pottery
 images:
+  - Water wheels in Cat Cat village, Sa Pa, Vietnam, 20240126 1220 3606.jpg | Guồng nước ở bản Cát Cát, Sa Pa
+  - Vietnam - Tho Ha Ancient Village.jpg | Làng cổ Thổ Hà, Bắc Giang
+  - Incense in Vietnam.jpg | Hương trầm trong đời sống Việt Nam
 videos:
   - z-HwnncrNGE | Giảng lại cả bài, hợp để nghe trước khi em chuẩn bị giới thiệu quê mình.
 ---

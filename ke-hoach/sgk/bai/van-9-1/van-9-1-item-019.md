@@ -4,6 +4,9 @@ title: Tiếng đàn mưa (Bích Khê)
 nguon: gemini
 timanh: rain on window; Vietnamese poetry book
 images:
+  - Rain on a window.jpg | Mưa lớn xối trên cửa kính.
+  - Rain on a window pane.jpg | Mưa rơi trên ô kính cửa sổ.
+  - Rain on glass from below.jpg | Mưa trên mặt kính, nhìn từ dưới.
 videos:
   - xD2hpyP7lS8 | Bài giảng cùng bài trên YouTube.
   - zcmke_Hn-2g | Bài giảng trên kênh VietJack Tiểu học & THCS.

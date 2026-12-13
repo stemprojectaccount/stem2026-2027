@@ -3,6 +3,9 @@ id: gdcd-8-1-lesson-2
 title: Tôn trọng sự đa dạng của các dân tộc
 timanh: Songkran water festival; kimono traditional dress
 images:
+  - Hmong people at a marketplace in the Ha Giang Province in 2014.jpg | Người H'Mông tại chợ tỉnh Hà Giang, 2014.
+  - Fabrication d'argenterie Hmong-Miao, Hainan.jpg | Thủ công bạc của người Mông, Trung Quốc.
+  - Hmong Black and clothing.jpg | Trang phục người H'Mông Đen.
 videos:
   - l7CG0M-A4dw | Nghe giảng lại toàn bài về tôn trọng sự đa dạng của các dân tộc.
   - AO5mXk4ODfA | Bài giảng trên kênh VietJack Tiểu học & THCS.

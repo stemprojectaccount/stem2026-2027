@@ -4,6 +4,9 @@ title: Đọc văn – cuộc chơi tìm ý nghĩa (Trần Đình Sử)
 nguon: gemini
 timanh: reading literature concept; open book imagination
 images:
+  - Az girl reading a book. e-citizen.jpg | Cô gái Azerbaijan đang đọc sách.
+  - A girl is reading a book for school.jpg | Cô gái người Mỹ đọc sách để học.
+  - Girl reading Books in book fair.jpg | Cô bé đọc sách tại hội sách.
 videos:
   - tkjSoYbrl54 | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - 6XoheOgWUVU | Bài giảng trên kênh VietJack Tiểu học & THCS.

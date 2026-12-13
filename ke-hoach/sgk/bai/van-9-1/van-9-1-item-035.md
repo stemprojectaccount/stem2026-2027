@@ -4,6 +4,9 @@ title: Tự tình (bài 2) (Hồ Xuân Hương)
 nguon: gemini
 timanh: crying woman; traditional Vietnamese poem
 images:
+  - Ho Xuan Huong 2.jpg | Chân dung Hồ Xuân Hương trong sách cổ
+  - Ho Xuan Huong statue.jpg | Tượng nhà thơ Hồ Xuân Hương ở Đà Nẵng
+  - Hồ Xuân Hương, Đà Lạt.jpg | Hồ Xuân Hương ở Đà Lạt, Việt Nam
 videos:
   - Wc6AsGzqMBM | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - Y_RNTDhoZW0 | Bài giảng trên kênh VietJack Tiểu học & THCS.

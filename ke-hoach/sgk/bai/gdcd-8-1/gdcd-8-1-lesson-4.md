@@ -3,6 +3,9 @@ id: gdcd-8-1-lesson-4
 title: Bảo vệ lẽ phải
 timanh: Lady Justice statue; balance scale
 images:
+  - Scales of Justice statue, Middlesbrough (geograph 4031236).jpg | Tượng Cán cân công lí ở Middlesbrough, Anh.
+  - Scales of Justice (3285348799).jpg | Biểu tượng cán cân công lí.
+  - Balance - Scales of Justice (PSF).png | Cán cân công lí, biểu tượng công bằng.
 videos:
   - dF7EWIP0yTc | Nghe giảng lại toàn bài về bảo vệ lẽ phải.
   - 5kUnYq3aNPs | Bài giảng trên kênh VietJack Tiểu học & THCS.

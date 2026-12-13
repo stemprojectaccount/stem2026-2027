@@ -2,6 +2,9 @@
 id: van-9-1-item-060
 title: Rô-mê-ô và Giu-li-ét (trích, Uy-li-am Sếch-xpia)
 images:
+  - Shakespeare.jpg | Chân dung nhà văn William Shakespeare
+  - Shakespeare Droeshout 1623.jpg | Chân dung Shakespeare do Droeshout vẽ, 1623
+  - Frontispiece to "The Works of William Shakespeare" publication.jpg | Trang đầu tác phẩm của William Shakespeare
 videos:
   - NaLnS897bTI | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
   - qi-iV99GKgI | Bài giảng trên kênh VietJack Tiểu học & THCS.

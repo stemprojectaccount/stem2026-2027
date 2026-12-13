@@ -2,6 +2,9 @@
 id: van-9-1-item-023
 title: Viết bài văn nghị luận phân tích một tác phẩm văn học (thơ song thất lục bát)
 images:
+  - Tượng Đại thi hào Nguyễn Du.jpg | Tượng Đại thi hào Nguyễn Du
+  - Nhà thờ cụ Nguyễn Du.jpg | Nhà thờ cụ Nguyễn Du
+  - Map of Mr. Nguyễn Du's native place.jpg | Bản đồ quê hương cụ Nguyễn Du
 videos:
   - 2FqgP4q3S00 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:

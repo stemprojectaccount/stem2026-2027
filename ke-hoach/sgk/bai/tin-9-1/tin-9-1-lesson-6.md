@@ -3,6 +3,8 @@ id: tin-9-1-lesson-6
 title: Thực hành: Khai thác phần mềm mô phỏng
 timanh: simple electric circuit; parabola graph
 images:
+  - Muller Van de Graaff generator demonstration.jpg | Thử nghiệm máy phát Van de Graaff trong lớp
+  - Round Hill van de Graaff generator 1.png | Tia điện phát ra từ máy Van de Graaff
 videos:
   - X8cd9ZnL3E0 | Bài giảng thao tác trên phần mềm mô phỏng và rút ra kiến thức sau mỗi lần thử.
   - 0UfsUj5akwA | Bài giảng trên kênh VietJack THPT Official.

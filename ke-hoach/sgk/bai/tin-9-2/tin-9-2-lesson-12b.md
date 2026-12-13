@@ -3,6 +3,9 @@ id: tin-9-2-lesson-12b
 title: Hoàn thành việc dựng video
 timanh: microphone recording; audio waveform editor
 images:
+  - Tela de exportação simples- Windows.png | Màn hình xuất video đơn giản OpenShot
+  - CorelVideoStudioX7Logo.svg | Logo phần mềm Corel VideoStudio X7
+  - VSDC quick video styles.jpg | Bộ hiệu ứng nhanh của phần mềm VSDC
 videos:
   - 44isiWrsZU0 | Giảng đúng bài này, xem để theo dõi thứ tự các việc hoàn thành video.
 ---

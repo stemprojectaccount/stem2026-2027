@@ -3,6 +3,9 @@ id: gdcd-6-2-lesson-11
 title: Quyền cơ bản của trẻ em
 timanh: child vaccination; children playing football
 images:
+  - Children playing at sunset on a Mekong bank in Si Phan Don.jpg | Trẻ em chơi bên bờ sông Mê Kông
+  - Children playing in the rice mill (edited).jpg | Trẻ em chơi đùa trong xưởng xay lúa
+  - Mother and Children Playing sculpture.jpg | Tượng điêu khắc mẹ và con đang chơi
 videos:
   - Xn-TSjEUEng | Giảng lại cả bài, hợp để nghe trước khi em xếp các quyền vào từng nhóm.
   - 73dKEr_fH5k | Bài giảng trên kênh VietJack Tiểu học & THCS.

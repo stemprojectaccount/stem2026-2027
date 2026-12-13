@@ -3,6 +3,9 @@ id: gdcd-8-1-lesson-3
 title: Lao động cần cù, sáng tạo
 timanh: rice transplanting Vietnam; drip irrigation system
 images:
+  - Farmer harvesting rice, Kampung Rawa 2014-06-20.jpg | Nông dân gặt lúa ở Kampung Rawa.
+  - Farmer manually harvesting rice in Raichur, Karnataka.jpg | Nữ nông dân gặt lúa bằng liềm, Ấn Độ.
+  - A Farmer harvesting pumpkins.jpg | Nông dân thu hoạch bí ngô.
 videos:
   - gpil3wu6qcY | Nghe giảng lại toàn bài về lao động cần cù, sáng tạo.
   - F5JeKRgKuZo | Bài giảng trên kênh VietJack Tiểu học & THCS.

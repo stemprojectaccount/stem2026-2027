@@ -4,6 +4,9 @@ title: Trình bày ý kiến về một vấn đề có tính thời sự trong 
 nguon: gemini
 timanh: students group discussion; teenager using smartphone
 images:
+  - A group of Chinese students at Oxford. UK.jpg | Nhóm du học sinh Trung Quốc tại Oxford, Anh
+  - Group photo of RWC students at GHS Adeta.jpg | Ảnh nhóm học sinh RWC tại GHS Adeta
+  - Training for Wikimedia for Illiterate Igbo Persons - Small group work 1.jpg | Nhóm tình nguyện viên làm việc nhóm nhỏ
 videos:
 ---
 ## Mục tiêu

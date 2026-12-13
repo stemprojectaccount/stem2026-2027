@@ -4,6 +4,8 @@ title: Viết bài văn nghị luận về một vấn đề trong đời sống
 nguon: gemini
 timanh: teenage students discussing; student writing essay
 images:
+  - Young Teenagers Playing Guitar Band of Youth.jpg | Thiếu niên chơi ghi-ta trong ban nhạc.
+  - Three teenagers eating fruits by the roadside.jpg | Ba thiếu niên ăn trái cây bên đường.
 videos:
   - hmHtvoc8GR4 | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - UIFfYqL-DMk | Bài giảng trên kênh VietJack Tiểu học & THCS.

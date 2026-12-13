@@ -3,6 +3,9 @@ id: gdcd-6-2-lesson-9
 title: Công dân nước Cộng hoà xã hội chủ nghĩa Việt Nam
 timanh: Vietnamese passport; Vietnam flag street
 images:
+  - Stylized Vietnamese Citizen Identity Card sample.jpg | Mẫu minh họa thẻ căn cước Việt Nam
+  - Mongolian Citizen Identity Card.png | Thẻ căn cước công dân Mông Cổ
+  - Cartão de Cidadão Português.jpg | Thẻ công dân của Bồ Đào Nha
 videos:
   - oJFrQhf-GdA | Giảng lại cả bài, hợp để nghe trước khi xét các trường hợp có quốc tịch Việt Nam.
   - XVPCA4_jmX4 | Bài giảng trên kênh VietJack Tiểu học & THCS.

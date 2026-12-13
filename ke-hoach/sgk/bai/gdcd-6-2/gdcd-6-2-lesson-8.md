@@ -3,6 +3,8 @@ id: gdcd-6-2-lesson-8
 title: Tiết kiệm
 timanh: piggy bank coins; dripping water tap
 images:
+  - Model 1925 Kenworth Collectible piggy bank sitting on a shelf.jpg | Heo đất xe tải Kenworth năm 1925
+  - Model 1925 Kenworth Truck Piggy Bank.jpg | Heo đất hình xe tải Kenworth 1925
 videos:
   - 65xZC8np6G4 | Giảng lại cả bài, hợp để nghe trước khi em lập kế hoạch chi tiêu.
   - CEf40WTZgUM | Bài giảng trên kênh VietJack Tiểu học & THCS.

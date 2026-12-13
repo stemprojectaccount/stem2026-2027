@@ -3,6 +3,9 @@ id: gdcd-8-2-lesson-6
 title: Xác định mục tiêu cá nhân
 timanh: weekly planner notebook; goal checklist
 images:
+  - Mountains in snow, Mountain lake, Chola Valley, Nepal, Himalayas.jpg | Núi tuyết ở thung lũng Chola, Nepal.
+  - Mount Fuji from Mount Aino.jpg | Núi Phú Sĩ nhìn từ núi Aino, Nhật Bản.
+  - Mountaineering training in a snowy mountain landscape.jpg | Huấn luyện leo núi trên núi tuyết.
 videos:
   - 9rYbiHNX72w | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---

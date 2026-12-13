@@ -3,6 +3,9 @@ id: van-9-2-item-006
 title: Phạm Xuân Ẩn – tên người như cuộc đời (trích, Nguyễn Thị Ngọc Hải)
 timanh: vintage typewriter; Saigon 1960s street
 images:
+  - Diên-Hồng Palace, Saigon.jpg | Cung Diên Hồng ở Sài Gòn
+  - Áo dài Saigon 1960.jpg | Áo dài Sài Gòn năm 1960
+  - American Community School Saigon circa 1960.jpg | Trường American Community School ở Sài Gòn
 videos:
   - 41bQmN86Z8U | Giảng văn bản về nhà tình báo Phạm Xuân Ẩn.
   - sWEpqL4nZAM | Bài giảng trên kênh VietJack Tiểu học & THCS.

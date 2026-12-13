@@ -3,6 +3,8 @@ id: gdcd-8-2-lesson-8
 title: Lập kế hoạch chi tiêu
 timanh: Vietnamese banknotes; piggy bank coins
 images:
+  - Federal Finances compared to household finances.png | So sánh tài chính quốc gia và gia đình.
+  - RCS Supermarket 2026-09-14 budget super store 03.jpg | Siêu thị RCS ở Baliuag, Philippines.
 videos:
   - i0293yv_h0A | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---

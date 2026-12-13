@@ -4,6 +4,9 @@ title: Quản lí tiền
 nguon: gemini
 timanh: money management for students; pocket money budgeting
 images:
+  - Colorful-plastic-chicken-piggy-bank-indonesia.jpg | Heo đất nhựa hình gà, Indonesia
+  - 20250828 ceramic piggy banks.jpg | Heo đất gốm bày bán tại Ba Lan
+  - South Beach Piggy Bank.jpg | Heo đất chủ đề South Beach, Florida
 videos:
   - aCk3FYnnjcQ | Bài giảng cùng bài trên YouTube.
   - X-XqzYLTd1w | Bài giảng trên kênh VietJack Tiểu học & THCS.

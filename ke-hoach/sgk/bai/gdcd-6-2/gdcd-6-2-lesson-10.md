@@ -3,6 +3,9 @@ id: gdcd-6-2-lesson-10
 title: Quyền và nghĩa vụ cơ bản của công dân
 timanh: ballot box voting; National Assembly Vietnam
 images:
+  - Voting 1.jpg | Hoạt động bỏ phiếu bầu cử
+  - Voting age in Europe.jpg | Độ tuổi bỏ phiếu ở châu Âu
+  - A senior citizen above 80 is casting her vote from home in Bhopal-01.jpg | Cụ bà trên 80 tuổi bỏ phiếu tại nhà
 videos:
   - A3ExwbkG6Vc | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---

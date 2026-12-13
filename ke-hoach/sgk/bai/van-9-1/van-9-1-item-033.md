@@ -4,6 +4,8 @@ title: Lục Vân Tiên đánh cướp, cứu Kiều Nguyệt Nga (trích Truy�
 nguon: gemini
 timanh: ancient vietnamese literature book; traditional hero painting
 images:
+  - Chân dung Nguyễn Đình Chiểu.jpg | Chân dung nhà thơ Nguyễn Đình Chiểu
+  - Nguyễn Đình Chiểu Street, Hanoi, Vietnam 34.jpg | Phố Nguyễn Đình Chiểu ở Hà Nội, Việt Nam
 videos:
   - 0X_HKZDjb10 | Bài giảng cùng bài trên YouTube.
   - Rn3nPqlUZTA | Bài giảng trên kênh VietJack Tiểu học & THCS.

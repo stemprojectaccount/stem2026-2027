@@ -4,6 +4,9 @@ title: Viết bài văn nghị luận về một vấn đề cần giải quyế
 nguon: gemini
 timanh: student writing essay; teen studying together
 images:
+  - Smiling Student Working on Assignments at Desk.jpg | Học sinh mỉm cười làm bài tập
+  - Students writing notes.jpg | Học sinh đang ghi chép bài học
+  - Student writing in field notebook (25564115031).jpg | Học sinh viết trong sổ tay thực địa
 videos:
   - dm47pL9kNBI | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - 3IabSKOJ1Dk | Bài giảng trên kênh VietJack Tiểu học & THCS.

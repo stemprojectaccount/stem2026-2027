@@ -3,6 +3,9 @@ id: gdcd-8-1-lesson-1
 title: Tự hào về truyền thống dân tộc Việt Nam
 timanh: water puppetry Vietnam; Quan ho singing
 images:
+  - Mausoleum of Hung King.JPG | Lăng vua Hùng ở đền Hùng, Phú Thọ.
+  - Đền Hùng, đền Hạ.jpg | Đền Hạ trong khu đền Hùng.
+  - Đường tới đền Hùng 18-09-2015.jpg | Đường lên đền thờ các vua Hùng.
 videos:
   - hmV6cRzrqrk | Nghe giảng lại toàn bài về truyền thống dân tộc để nhớ lâu hơn.
 ---

@@ -4,6 +4,8 @@ title: “Hoàng Hạc lâu tống Mạnh Hạo Nhiên chi Quảng Lăng”, m�
 nguon: gemini
 timanh: yellow crane tower poetry; classical chinese poem landscape
 images:
+  - Xia Yong - Huang He Lou.jpg | Tranh Hoàng Hạc lâu vẽ thời nhà Nguyên
+  - Yellow Crane Tower Park 黄鹤楼公园 - panoramio.jpg | Công viên Hoàng Hạc lâu ở Vũ Hán, Trung Quốc
 videos:
 ---
 ## Mục tiêu

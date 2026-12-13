@@ -2,6 +2,9 @@
 id: van-9-1-item-068
 title: Thảo luận về một vấn đề đáng quan tâm trong đời sống phù hợp với lứa tuổi (được gợi ra từ tác phẩm văn học)
 images:
+  - Japanese students girls discussion group.jpg | Nhóm nữ sinh Nhật Bản thảo luận nghề nghiệp
+  - Teacher and Students of Baozhong Junior High School 20191213.jpg | Giáo viên và học sinh trường THCS Baozhong
+  - Discusing students CTU.jpg | Sinh viên Đại học Kỹ thuật Séc tại Prague
 videos:
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-9-tap-mot.4700220434

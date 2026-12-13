@@ -1,0 +1,106 @@
+tin-9-1-lesson-2 | Search Engine Results Page (SERP) Graphic Illustration.png | Minh họa trang kết quả tìm kiếm
+tin-9-1-lesson-2 | Search-engine-diagram-en.svg | Sơ đồ khái niệm công cụ tìm kiếm
+tin-9-1-lesson-2 | Homepage of Go! (Search Engine).png | Trang chủ công cụ tìm kiếm Go!
+tin-9-1-lesson-3 | Navigateur web nintendo 3ds.png | Trình duyệt web trên máy Nintendo 3DS
+tin-9-1-lesson-3 | StatCounter-browser-ww-monthly-map.svg | Bản đồ thị phần trình duyệt web toàn cầu
+tin-9-1-lesson-4 | Copyright-tan.png | Nhân vật minh họa bản quyền
+tin-9-1-lesson-4 | Copyright consent -- the 2-stage process.png | Quy trình xin đồng ý bản quyền hai giai đoạn
+tin-9-1-lesson-4 | Copyright infringement diagram.svg | Sơ đồ so sánh trộm cắp và vi phạm bản quyền
+tin-9-1-lesson-5 | PhET sample simulation.png | Ảnh chụp phần mềm mô phỏng PhET
+tin-9-1-lesson-5 | PhET Colorado Diffusion Simulation.png | Mô phỏng sự khuếch tán trên PhET
+tin-9-1-lesson-5 | PhET Circuit Construction Kit screenshot.jpg | Ảnh chụp bộ mô phỏng mạch điện PhET
+tin-9-1-lesson-6 | Muller Van de Graaff generator demonstration.jpg | Thử nghiệm máy phát Van de Graaff trong lớp
+tin-9-1-lesson-6 | Round Hill van de Graaff generator 1.png | Tia điện phát ra từ máy Van de Graaff
+tin-9-1-lesson-7 | Microsoft Office PowerPoint (2025–present).svg | Logo Microsoft PowerPoint phiên bản mới
+tin-9-1-lesson-7 | Death by powerpoint.jpg | Cảnh báo lạm dụng PowerPoint trong trình bày
+tin-9-1-lesson-7 | Microsoft PowerPoint 2013-2019 logo.svg | Logo Microsoft PowerPoint 2013-2019
+tin-9-2-lesson-8 | Water mind mapping.png | Sơ đồ tư duy về nước
+tin-9-2-lesson-8 | Disciplines mind map.jpg | Sơ đồ tư duy về các ngành nghề
+tin-9-2-lesson-8 | American culture mind map.png | Sơ đồ tư duy về văn hóa Mỹ
+tin-9-2-lesson-9a | Microsoft Office Excel (2025–present).svg | Biểu tượng Microsoft Excel phiên bản mới
+tin-9-2-lesson-9a | Office Excel 2007 logo.svg | Logo Microsoft Office Excel 2007
+tin-9-2-lesson-9a | Microsoft Office Excel (2013–2019).svg | Logo Microsoft Excel 2013-2019
+tin-9-2-lesson-10a | Microsoft Excel Shortcut Keys.jpg | Các phím tắt trong Microsoft Excel
+tin-9-2-lesson-10a | Microsoft Excel Bezug.jpg | Lỗi tham chiếu trong Microsoft Excel
+tin-9-2-lesson-10a | Microsoft Excel 2013-2019 logo.svg | Logo Microsoft Excel 2013-2019
+tin-9-2-lesson-11a | Excel errors.PNG | Bảng liệt kê lỗi trong Excel
+tin-9-2-lesson-11a | Excel chart.PNG | Biểu đồ hàm y = x² làm trong Excel
+tin-9-2-lesson-11a | Office Excel 2007 logo.svg | Logo Microsoft Office Excel 2007
+tin-9-2-lesson-12a | Microsoft Office Excel (2013–2019).svg | Logo Microsoft Excel 2013-2019
+tin-9-2-lesson-12a | Closeup of Excel Spreadsheet template to track printouts (29911005444).jpg | Mẫu bảng tính Excel theo dõi bản in
+tin-9-2-lesson-12a | Microsoft Excel Shortcut Keys.jpg | Các phím tắt trong Microsoft Excel
+tin-9-2-lesson-13a | 20250425 Radar chart example.svg | Ví dụ về biểu đồ radar
+tin-9-2-lesson-13a | 20260531 WAFFLE CHART SVG example.svg | Ví dụ biểu đồ waffle 10x10
+tin-9-2-lesson-13a | 20230606 Composite of bar chart (Sankey diagram), bubble chart, pie chart - all showing same data.svg | Biểu đồ cột, bong bóng và tròn cùng dữ liệu
+tin-9-2-lesson-9b | Olive Video Editor Logo.png | Logo phần mềm dựng video Olive
+tin-9-2-lesson-9b | Blender 28 Editing Workspace.png | Giao diện dựng video trong Blender 2.8
+tin-9-2-lesson-9b | Tela principal na Visualizacao Simples.png | Màn hình chính của OpenShot Video Editor
+tin-9-2-lesson-10b | Olive video editor Alpha 0.2.0 2020-09 3103359.png | Giao diện phần mềm Olive phiên bản 0.2.0
+tin-9-2-lesson-10b | Tela de exportação avançada- Windows.png | Màn hình xuất video nâng cao OpenShot
+tin-9-2-lesson-10b | Seleção de modelos de títulos- Windows.png | Màn hình chọn mẫu tiêu đề OpenShot
+tin-9-2-lesson-11b | Storyboard - Iván López Fuente.jpg | Storyboard vẽ tay để học tập
+tin-9-2-lesson-11b | The Storyboard tool in Celtx.png | Công cụ storyboard trong phần mềm Celtx
+tin-9-2-lesson-11b | Ryzom storyboard 1.jpg | Storyboard minh họa từ trò chơi Ryzom
+tin-9-2-lesson-12b | Tela de exportação simples- Windows.png | Màn hình xuất video đơn giản OpenShot
+tin-9-2-lesson-12b | CorelVideoStudioX7Logo.svg | Logo phần mềm Corel VideoStudio X7
+tin-9-2-lesson-12b | VSDC quick video styles.jpg | Bộ hiệu ứng nhanh của phần mềm VSDC
+tin-9-2-lesson-13b | Olive video editor Alpha 0.1.0 2019-10 1e3cf533-fr.png | Giao diện Olive bản 0.1.0 tháng 10/2019
+tin-9-2-lesson-13b | Olive video editor Alpha 0.1.0 2019-04 1e3cf533.png | Giao diện Olive bản 0.1.0 tháng 4/2019
+tin-9-2-lesson-14 | Flowchart Program.png | Các ký hiệu sơ đồ khối chương trình
+tin-9-2-lesson-14 | Flowchart Sistem.png | Các ký hiệu sơ đồ khối hệ thống
+tin-9-2-lesson-14 | Flowchart icon.svg | Biểu tượng minh họa sơ đồ khối
+tin-9-2-lesson-15 | Euclid algorithm flowchart diagram in Breton.svg | Sơ đồ thuật toán Euclid bằng tiếng Breton
+tin-9-2-lesson-15 | Cornacchia algorithm flowchart ru.svg | Sơ đồ thuật toán Cornacchia bằng tiếng Nga
+tin-9-2-lesson-16 | Python Code.png | Ảnh minh họa đoạn mã Python
+tin-9-2-lesson-16 | Python Turtle Graphics example.png | Ví dụ đồ họa Turtle bằng Python
+tin-9-2-lesson-16 | CPT-TheoryOfComp-Binary-Search-Python.png | Mã Python thuật toán tìm kiếm nhị phân
+gdcd-6-1-lesson-1 | Family tree lineage.jpg | Sơ đồ phả hệ dòng họ al-Daraj
+gdcd-6-1-lesson-1 | Ajilesoro Family Tree.jpg | Sơ đồ gia phả gia đình Ajilesoro
+gdcd-6-1-lesson-1 | Family tree of abro.jpg | Sơ đồ gia phả dòng họ Abro
+gdcd-6-1-lesson-2 | Helping elderly community.jpg | Giúp đỡ người cao tuổi trong cộng đồng
+gdcd-6-1-lesson-2 | Boy scout helping an elderly man with directions (4419510496).jpg | Cậu bé hướng đạo giúp cụ già chỉ đường
+gdcd-6-1-lesson-2 | Authenticity helping an elderly person use their cell phone.jpg | Giúp người già dùng điện thoại
+gdcd-6-1-lesson-3 | Student studying Honduras.jpg | Học sinh Honduras học trực tuyến
+gdcd-6-1-lesson-3 | Students studying in Reading visit london.jpg | Các học sinh cùng học bài
+gdcd-6-1-lesson-3 | Students studying media.jpg | Hai học sinh nam trong lớp học
+gdcd-6-1-lesson-4 | Pinocchio.jpg | Pinocchio minh họa bởi Enrico Mazzanti
+gdcd-6-1-lesson-4 | Le avventure di Pinocchio-pag121.jpg | Minh họa truyện Pinocchio của Ý
+gdcd-6-1-lesson-5 | Student in Cooking, Hampton Institute.jpg | Học sinh học nấu ăn tại Hampton
+gdcd-6-1-lesson-5 | Dutch Oven Cooking Basics (5740098391).jpg | Học sinh học nấu ăn kiểu Dutch Oven
+gdcd-6-1-lesson-5 | Cooking over an open fire.jpg | Học sinh nấu ăn trên lửa củi
+gdcd-6-1-lesson-6 | Mount Hood reflected in Mirror Lake, Oregon.jpg | Núi Hood phản chiếu trên hồ, Oregon
+gdcd-6-1-lesson-6 | Bicycle reflections.jpg | Phản chiếu trên xe đạp ngày mưa
+gdcd-6-1-lesson-6 | Walking reflection.jpg | Phản chiếu trên cát và mặt nước
+gdcd-6-2-lesson-7 | Fire extinguisher guide.jpg | Hướng dẫn sử dụng bình chữa cháy
+gdcd-6-2-lesson-7 | Fire extinguisher tool.jpg | Dụng cụ dùng để dập lửa
+gdcd-6-2-lesson-7 | Portable fire extinguisher station.jpg | Trạm đặt bình chữa cháy di động
+gdcd-6-2-lesson-8 | Model 1925 Kenworth Collectible piggy bank sitting on a shelf.jpg | Heo đất xe tải Kenworth năm 1925
+gdcd-6-2-lesson-8 | Model 1925 Kenworth Truck Piggy Bank.jpg | Heo đất hình xe tải Kenworth 1925
+gdcd-6-2-lesson-9 | Stylized Vietnamese Citizen Identity Card sample.jpg | Mẫu minh họa thẻ căn cước Việt Nam
+gdcd-6-2-lesson-9 | Mongolian Citizen Identity Card.png | Thẻ căn cước công dân Mông Cổ
+gdcd-6-2-lesson-9 | Cartão de Cidadão Português.jpg | Thẻ công dân của Bồ Đào Nha
+gdcd-6-2-lesson-10 | Voting 1.jpg | Hoạt động bỏ phiếu bầu cử
+gdcd-6-2-lesson-10 | Voting age in Europe.jpg | Độ tuổi bỏ phiếu ở châu Âu
+gdcd-6-2-lesson-10 | A senior citizen above 80 is casting her vote from home in Bhopal-01.jpg | Cụ bà trên 80 tuổi bỏ phiếu tại nhà
+gdcd-6-2-lesson-11 | Children playing at sunset on a Mekong bank in Si Phan Don.jpg | Trẻ em chơi bên bờ sông Mê Kông
+gdcd-6-2-lesson-11 | Children playing in the rice mill (edited).jpg | Trẻ em chơi đùa trong xưởng xay lúa
+gdcd-6-2-lesson-11 | Mother and Children Playing sculpture.jpg | Tượng điêu khắc mẹ và con đang chơi
+gdcd-6-2-lesson-12 | Vietnam 1999.Hanoi (13).jpg | Trẻ em Hà Nội năm 1999
+gdcd-6-2-lesson-12 | Chu Văn An High School, School Year opening ceremony.JPG | Lễ khai giảng trường Chu Văn An
+gdcd-6-2-lesson-12 | Vietnam phusical therapy school orphanage.jpg | Cô giáo kèm học sinh tại mái ấm miền Trung
+gdcd-7-1-lesson-1 | Water wheels in Cat Cat village, Sa Pa, Vietnam, 20240126 1220 3606.jpg | Guồng nước ở bản Cát Cát, Sa Pa
+gdcd-7-1-lesson-1 | Vietnam - Tho Ha Ancient Village.jpg | Làng cổ Thổ Hà, Bắc Giang
+gdcd-7-1-lesson-1 | Incense in Vietnam.jpg | Hương trầm trong đời sống Việt Nam
+gdcd-7-1-lesson-3 | Disabled student studying.jpg | Học sinh khuyết tật đang học tập
+gdcd-7-1-lesson-3 | Female student writing and studying at dorm room desk.jpg | Nữ sinh học bài tại bàn học
+gdcd-7-1-lesson-3 | Student Listening During Study Session.jpg | Học sinh chăm chú nghe giảng
+gdcd-7-1-lesson-5 | Hoi An Ancient town (21195).jpg | Khu phố cổ Hội An, Việt Nam
+gdcd-7-1-lesson-5 | Hoi An - Roofline, Cantonese Assembly Hall.jpg | Mái ngói hội quán Quảng Đông, Hội An
+gdcd-7-1-lesson-5 | Văn chỉ Minh Hương (Hội An) 2024 - img 02.jpg | Văn chỉ Minh Hương ở Hội An
+gdcd-7-2-lesson-6 | State Yoga Championship 05.jpg | Giải vô địch yoga bang ở Howrah
+gdcd-7-2-lesson-6 | Eight Limbs of Yoga diagram.svg | Sơ đồ tám bậc yoga Ashtanga
+gdcd-7-2-lesson-7 | Students in Class at Central High School - DPLA - 01bcbd3ba7b2a3db3a3d85d9cfbfe6fa.jpg | Học sinh và giáo viên trong lớp học
+gdcd-7-2-lesson-7 | Licking Heights High School 1.jpg | Trường Licking Heights ở Ohio, Mỹ
+gdcd-7-2-lesson-8 | Colorful-plastic-chicken-piggy-bank-indonesia.jpg | Heo đất nhựa hình gà, Indonesia
+gdcd-7-2-lesson-8 | 20250828 ceramic piggy banks.jpg | Heo đất gốm bày bán tại Ba Lan
+gdcd-7-2-lesson-8 | South Beach Piggy Bank.jpg | Heo đất chủ đề South Beach, Florida

@@ -3,6 +3,8 @@ id: van-9-2-item-009
 title: Viết truyện kể sáng tạo
 timanh: notebook and pen; writing desk lamp
 images:
+  - Dulcibella-the-fairy-herald-crop.jpg | Minh họa truyện Dulcibella, tiên sứ giả
+  - Dulcibella-the-enchanted-bubbles-crop.jpg | Minh họa truyện Dulcibella, bong bóng mê hoặc
 videos:
   - yUQlIlC1OHI | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - aWihJMicfM4 | Bài giảng trên kênh VietJack Tiểu học & THCS.

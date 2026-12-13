@@ -3,6 +3,9 @@ id: van-7-2-item-009
 title: Con hổ có nghĩa (Vũ Trinh)
 timanh: Indochinese tiger; tiger in forest
 images:
+  - Forest path through a deciduous forest in spring, Finland.jpg | Đường mòn trong rừng rụng lá, Phần Lan.
+  - Bamboo-Lined Forest Trail in Tadoba Andhari National Park.jpg | Đường rừng tre, Tadoba Andhari, Ấn Độ.
+  - Forest path.jpg | Đường mòn trong rừng, tranh sơn dầu.
 videos:
   - NtitHVyzfAg | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - HjraDjdLlgk | Bài giảng trên kênh VietJack Tiểu học & THCS.

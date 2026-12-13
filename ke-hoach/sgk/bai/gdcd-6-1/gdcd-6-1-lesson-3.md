@@ -3,6 +3,9 @@ id: gdcd-6-1-lesson-3
 title: Siêng năng, kiên trì
 timanh: student studying desk; rice farmers Vietnam
 images:
+  - Student studying Honduras.jpg | Học sinh Honduras học trực tuyến
+  - Students studying in Reading visit london.jpg | Các học sinh cùng học bài
+  - Students studying media.jpg | Hai học sinh nam trong lớp học
 videos:
   - XPVK0S__2_k | Giảng lại cả bài, hợp để nghe trước khi em lập kế hoạch rèn luyện.
   - sn_gvkb0Sco | Bài giảng trên kênh VietJack Tiểu học & THCS.

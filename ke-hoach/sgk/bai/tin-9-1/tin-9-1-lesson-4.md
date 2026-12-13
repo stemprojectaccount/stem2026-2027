@@ -3,6 +3,9 @@ id: tin-9-1-lesson-4
 title: Một số vấn đề pháp lí về sử dụng dịch vụ Internet
 timanh: cyberbullying; online privacy protection
 images:
+  - Copyright-tan.png | Nhân vật minh họa bản quyền
+  - Copyright consent -- the 2-stage process.png | Quy trình xin đồng ý bản quyền hai giai đoạn
+  - Copyright infringement diagram.svg | Sơ đồ so sánh trộm cắp và vi phạm bản quyền
 videos:
   - ca20ulK5D2w | Bài giảng phân tích hành vi vi phạm pháp luật, trái đạo đức, thiếu văn hoá trên mạng.
   - NCa5WQtpxFw | Bài giảng trên kênh VietJack THPT Official.

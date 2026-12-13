@@ -3,6 +3,9 @@ id: van-9-1-item-011
 title: Trình bày ý kiến về một sự việc có tính thời sự (con người trong mối quan hệ với tự nhiên)
 timanh: student giving speech; landslide road mountain
 images:
+  - Water pollution fish kill.jpg | Cá chết do ô nhiễm nguồn nước.
+  - Water pollution in Nairobi.jpg | Hệ thống thoát nước ô nhiễm ở Nairobi, Kenya.
+  - Water pollution at Sea of Marmara (Tekirdağ, Yeniçiftlik) 05.jpg | Nước thải xả ra biển Marmara, Thổ Nhĩ Kỳ.
 videos:
   - xnJoUjThPjY | Bài giảng trên kênh VietJack Tiểu học & THCS.
   - XMAxJrQFj3o | Bài giảng trên kênh VietJack Tiểu học & THCS.
