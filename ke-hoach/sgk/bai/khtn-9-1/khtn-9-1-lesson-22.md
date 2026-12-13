@@ -21,11 +21,14 @@ sources:
 Trong hợp chất hữu cơ, carbon thường có hóa trị IV, hydrogen hóa trị I. Các nguyên tử carbon có thể liên kết với nhau tạo mạch thẳng, mạch nhánh hoặc mạch vòng. Công thức phân tử cho biết thành phần và số nguyên tử mỗi nguyên tố; công thức cấu tạo còn thể hiện thứ tự, cách liên kết của các nguyên tử.
 
 Một công thức phân tử có thể ứng với nhiều cách sắp xếp nguyên tử. Vì vậy công thức cấu tạo cần thiết để phân biệt chất. Ví dụ methane có công thức $CH_4$, ethane có công thức $C_2H_6$.
+**Quy tắc nhận biết nhanh theo công thức phân tử.** (1) Nếu hợp chất không chứa carbon thì là vô cơ (NaCl, $H_2O$, $H_2SO_4$). (2) Nếu chứa carbon, kiểm tra xem có thuộc nhóm ngoại lệ vô cơ: oxide của carbon (CO, $CO_2$), muối carbonate (như $Na_2CO_3$, $CaCO_3$), acid carbonic và một số chất đơn giản khác. (3) Còn lại, hợp chất của carbon (thường kèm H, O, N) là hữu cơ. Nếu chỉ có C và H thì là hydrocarbon.
+**Đồng phân**: $C_2H_6O$ có hai cấu tạo khác nhau: $CH_3-CH_2-OH$ (ethylic alcohol) và $CH_3-O-CH_3$ (dimethyl ether). Hai chất có tính chất khác nhau dù cùng công thức phân tử.
 
 ## Ví dụ
 **Ví dụ 1.** Phân loại methane CH4 và carbon dioxide CO2. Bước 1. CH4 thuộc nhóm hydrocarbon vì chỉ có C, H. Bước 2. CO2 là một ngoại lệ thuộc hợp chất vô cơ.
 
 **Ví dụ 2.** Phân loại C2H6O. Bước 1. Công thức chứa C, H và O. Bước 2. Chất là hợp chất hữu cơ thuộc nhóm dẫn xuất hydrocarbon, với cấu tạo thích hợp.
+**Ví dụ 3.** Phân loại các chất $CH_4$, $CO_2$, $C_2H_6O$, $Na_2CO_3$. Bước 1. $CH_4$ có C và H nên là hydrocarbon (hữu cơ). Bước 2. $CO_2$ và $Na_2CO_3$ chứa carbon nhưng thuộc nhóm ngoại lệ nên là vô cơ. Bước 3. $C_2H_6O$ chứa C, H, O không thuộc ngoại lệ nên là hợp chất hữu cơ (dẫn xuất hydrocarbon).
 
 ## Dễ nhầm
 - Không kết luận mọi chất chứa carbon đều hữu cơ.
@@ -67,3 +70,19 @@ C. Propane
 D. CO2
 Đáp án: D
 Giải thích: Carbon dioxide được xếp vào hợp chất vô cơ.
+
+5. Chất nào sau đây là hợp chất vô cơ?
+A. CH4
+B. C2H6O
+C. Na2CO3
+D. C6H12O6
+Đáp án: C
+Giải thích: Na2CO3 là muối carbonate, thuộc nhóm ngoại lệ nên là hợp chất vô cơ.
+
+6. Vì sao cần công thức cấu tạo để phân biệt C2H6O với một số chất cùng công thức phân tử?
+A. Vì chúng có số nguyên tử khác nhau
+B. Vì cách liên kết giữa các nguyên tử có thể khác nhau
+C. Vì chúng khác nhau về số proton
+D. Vì chúng không chứa carbon
+Đáp án: B
+Giải thích: Cùng công thức phân tử nhưng sắp xếp khác nhau (ethylic alcohol và dimethyl ether) nên tính chất khác nhau.

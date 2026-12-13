@@ -45,6 +45,13 @@ Ngày 19-8 hằng năm, em có thể thấy cờ đỏ treo dọc nhiều con ph
 
 **Ý nghĩa.** Cách mạng lật đổ ách thống trị của Pháp, Nhật và chế độ quân chủ, lập nước Việt Nam Dân chủ Cộng hoà. Thắng lợi này cổ vũ phong trào giải phóng dân tộc trên thế giới.
 
+**Vai trò của Đảng Cộng sản Đông Dương**
+- Đường lối: Hội nghị Trung ương tháng 5-1941 xác định nhiệm vụ trước mắt là giải phóng dân tộc, tập hợp mọi lực lượng yêu nước.
+- Tổ chức: lập Mặt trận Việt Minh, xây dựng các đoàn thể cứu quốc, căn cứ địa Cao – Bắc – Lạng và Việt Bắc.
+- Lực lượng vũ trang: xây dựng các đội du kích, Đội Việt Nam Tuyên truyền Giải phóng quân (12-1944), sau đó hợp nhất thành Việt Nam Giải phóng quân (5-1945).
+- Nắm thời cơ: giữa tháng 8-1945, Hội nghị toàn quốc của Đảng ở Tân Trào quyết định Tổng khởi nghĩa, lập Uỷ ban Khởi nghĩa toàn quốc.
+- Như vậy Đảng lãnh đạo chuẩn bị lâu dài và quyết định đúng lúc, nên cuộc khởi nghĩa thắng lợi nhanh, ít đổ máu.
+
 ## Ví dụ
 **Ví dụ 1.** Vì sao nói thời cơ tháng 8-1945 là "ngàn năm có một"?
 Bước 1. Kẻ thù là quân Nhật đã mất tinh thần sau khi đầu hàng.
@@ -53,6 +60,12 @@ Bước 3. Quân Đồng minh chưa vào nước ta. Ba điều kiện này ch�
 
 **Ví dụ 2.** Nếu không chuẩn bị từ trước, thời cơ có đủ để thắng lợi không?
 Trả lời: Không. Nhiều nước châu Á cũng bị Nhật chiếm, nhưng không phải nước nào cũng giành được độc lập ngay. Ta thắng vì đã có mặt trận, lực lượng vũ trang và căn cứ.
+
+**Ví dụ 3.** Nêu những việc Đảng làm trước và trong Tổng khởi nghĩa.
+Bước 1. Đề ra đường lối giải phóng dân tộc (5-1941).
+Bước 2. Lập Việt Minh, xây dựng lực lượng vũ trang và căn cứ địa.
+Bước 3. Giữa tháng 8-1945, quyết định Tổng khởi nghĩa kịp thời.
+Kết luận: nhờ có sự lãnh đạo ấy, nhân dân giành chính quyền trong thời gian ngắn.
 
 ## Dễ nhầm
 - Ngày 19-8 là ngày Hà Nội giành chính quyền, ngày 2-9 là ngày nước ta tuyên bố độc lập.
@@ -95,3 +108,19 @@ C. Ta có thời cơ và đã chuẩn bị lực lượng nhiều năm
 D. Các nước Đồng minh đã giành chính quyền giúp ta
 Đáp án: C
 Giải thích: Thời cơ thuận lợi chỉ phát huy tác dụng khi có Đảng lãnh đạo, có mặt trận và lực lượng chuẩn bị từ trước.
+
+5. Việc làm nào của Đảng thể hiện sự chuẩn bị lực lượng vũ trang cho Cách mạng tháng Tám?
+A. Giải tán Việt Minh
+B. Kí hiệp ước với Pháp
+C. Tổ chức hội chợ
+D. Thành lập Đội Việt Nam Tuyên truyền Giải phóng quân
+Đáp án: D
+Giải thích: Đội ra đời tháng 12-1944, sau hợp nhất thành Việt Nam Giải phóng quân.
+
+6. Vai trò quyết định của Đảng trong thắng lợi Cách mạng tháng Tám là gì?
+A. Chờ Đồng minh vào giải phóng
+B. Thương lượng với Nhật để nhận độc lập
+C. Có đường lối đúng, tổ chức Việt Minh, nắm thời cơ để khởi nghĩa
+D. Dựa vào chế độ cũ để giành chính quyền
+Đáp án: C
+Giải thích: Đảng đề ra đường lối đúng, xây dựng lực lượng và quyết định kịp thời khi thời cơ đến.

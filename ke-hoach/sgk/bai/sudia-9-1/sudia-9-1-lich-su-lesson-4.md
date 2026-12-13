@@ -45,6 +45,18 @@ videos:
 
 **Ý nghĩa.** Chủ nghĩa phát xít bị tiêu diệt. Liên Xô, Mỹ, Anh là lực lượng trụ cột, cùng sự đóng góp của nhân dân nhiều nước. Thắng lợi này tạo điều kiện cho phong trào giải phóng dân tộc lên cao, trong đó có Cách mạng tháng Tám ở Việt Nam.
 
+**Nguyên nhân thắng lợi của phe Đồng minh**
+- Chính nghĩa: chống phát xít xâm lược, được nhân dân nhiều nước ủng hộ.
+- Liên minh: Liên Xô, Mỹ, Anh phối hợp hành động dù khác chế độ.
+- Sức mạnh kinh tế, quân sự và tinh thần chiến đấu của các nước Đồng minh.
+- Phong trào kháng chiến của nhân dân các nước bị chiếm đóng.
+
+**Vai trò của các lực lượng**
+- Liên Xô: chiến thắng Xta-lin-grát (1942 – 1943) tạo bước ngoặt; Hồng quân tiến vào Đức và đánh chiếm Beclin đầu tháng 5-1945; sau đó tham gia đánh Nhật. Liên Xô chịu tổn thất lớn nhất, khoảng 27 triệu người chết.
+- Mỹ: viện trợ vũ khí, lương thực cho Liên Xô, Anh; đánh Nhật ở Thái Bình Dương; cùng Anh đổ bộ Noóc-măng-đi.
+- Anh: giữ vững nước Anh trước các cuộc không kích của Đức, đánh Đức ở Bắc Phi, cùng Mỹ mở mặt trận thứ hai.
+- Phong trào kháng chiến ở Pháp, Nam Tư, Ba Lan, Trung Quốc… làm hậu phương kẻ thù suy yếu.
+
 ## Ví dụ
 **Ví dụ 1.** Vì sao trận Xta-lin-grát được coi là bước ngoặt?
 Bước 1. Trước trận này, quân Đức chủ động tiến công, chiếm nhiều vùng của Liên Xô.
@@ -53,6 +65,11 @@ Bước 3. Từ đó Liên Xô và Đồng minh chuyển sang phản công, Đ�
 
 **Ví dụ 2.** Nhượng bộ ở Muy-ních có giữ được hoà bình không?
 Trả lời: Không. Được một vùng của Tiệp Khắc, Đức tiếp tục chiếm nước này rồi đánh Ba Lan. Nhượng bộ kẻ xâm lược chỉ làm nó mạnh và táo bạo hơn.
+
+**Ví dụ 3.** Đánh giá vai trò của Liên Xô trong việc tiêu diệt phát xít Đức.
+Bước 1. Trận Xta-lin-grát: Liên Xô chặn đứng và tiêu diệt đạo quân lớn của Đức, tạo bước ngoặt.
+Bước 2. Hồng quân phản công, giải phóng nhiều nước và tiến đánh Beclin (tháng 5-1945).
+Bước 3. Kết luận: Liên Xô giữ vai trò quyết định ở mặt trận châu Âu, nhưng chiến thắng chung còn nhờ Mỹ, Anh và phong trào kháng chiến.
 
 ## Dễ nhầm
 - Tháng 5-1945 chiến tranh mới kết thúc ở châu Âu. Tháng 8-1945, khi Nhật đầu hàng, chiến tranh mới kết thúc hoàn toàn.
@@ -95,3 +112,19 @@ C. Khiến Pháp trao trả độc lập ngay lập tức
 D. Không liên quan đến tình hình nước ta
 Đáp án: B
 Giải thích: Nhật đầu hàng Đồng minh, quân Nhật ở Đông Dương hoang mang, tạo thời cơ cho Cách mạng tháng Tám.
+
+5. Ngày 6-6-1944, quân Đồng minh làm gì?
+A. Tập kích Trân Châu Cảng
+B. Đổ bộ Noóc-măng-đi, mở mặt trận thứ hai
+C. Tấn công Ba Lan
+D. Ném bom nguyên tử xuống Nhật
+Đáp án: B
+Giải thích: Đây là cuộc đổ bộ lớn của Mỹ, Anh lên Noóc-măng-đi, mở mặt trận thứ hai ở Tây Âu.
+
+6. Nhận định nào đúng về nguyên nhân thắng lợi của phe Đồng minh?
+A. Đồng minh liên minh chống phát xít và có phong trào kháng chiến
+B. Phát xít không bị ai chống lại
+C. Chỉ do Nhật đầu hàng sớm
+D. Chỉ nhờ vũ khí nguyên tử
+Đáp án: A
+Giải thích: Thắng lợi nhờ chính nghĩa, liên minh Liên Xô – Mỹ – Anh và phong trào kháng chiến của nhân dân nhiều nước.

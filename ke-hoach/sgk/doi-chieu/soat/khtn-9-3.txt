@@ -1,0 +1,764 @@
+### khtn-9-2-lesson-25 (Khoa học tự nhiên 9: Nguồn nhiên liệu)
+## Mục tiêu
+- Phân biệt dầu mỏ, khí thiên nhiên, khí mỏ dầu và các loại nhiên liệu.
+- Giải thích nguyên tắc sử dụng nhiên liệu hiệu quả và giảm ô nhiễm.
+
+## Kiến thức cần nhớ
+Dầu mỏ là hỗn hợp tự nhiên của nhiều hydrocarbon, thường tồn tại dạng lỏng trong các mỏ dưới lòng đất. Khi khai thác, dầu được đưa đến nhà máy chế biến. Dựa vào sự khác nhau về khoảng nhiệt độ sôi, quá trình chưng cất phân đoạn tách dầu thô thành các phân đoạn phục vụ công nghiệp, như khí, xăng, dầu hỏa, dầu diesel và cặn nặng.
+
+Khí thiên nhiên chứa chủ yếu methane, còn khí mỏ dầu thường đi kèm quá trình khai thác dầu mỏ. **Nhiên liệu** là chất khi sử dụng có thể giải phóng năng lượng phục vụ nhu cầu đời sống. Có nhiên liệu rắn như than, lỏng như xăng và khí như khí thiên nhiên.
+
+Khi nhiên liệu cháy hoàn toàn, năng lượng được giải phóng hiệu quả hơn. Cháy không hoàn toàn có thể tạo carbon monoxide và muội than nguy hại. Cần sử dụng thiết bị đạt chuẩn, bảo dưỡng theo hướng dẫn, tiết kiệm năng lượng và không tự thử đốt nhiên liệu.
+**Khai thác dầu mỏ và khí.** Dầu và khí nằm trong các tầng đá xốp dưới lòng đất hay dưới đáy biển. Người ta khoan giếng (trên đất liền hoặc từ giàn khoan nổi, giàn khoan cố định ngoài khơi); nhờ áp suất trong mỏ, dầu có thể tự phun lên, về sau dùng bơm để hút dầu. Dầu thô chuyển bằng tàu, đường ống đến nhà máy lọc dầu.
+**Sản phẩm chế biến và ứng dụng.** Khí đốt và khí hóa lỏng (LPG): nhiên liệu đun nấu; xăng: nhiên liệu xe máy, ô tô; dầu hỏa, nhiên liệu máy bay; dầu diesel: xe tải, tàu thuyền; dầu nhờn: bôi trơn máy; nhựa đường (bitum): rải mặt đường. Nhiều sản phẩm dầu mỏ là nguyên liệu cho công nghiệp hóa chất để làm chất dẻo, sợi tổng hợp.
+**Sử dụng nhiên liệu an toàn.** Gas: kiểm tra ống dẫn và van; nếu thấy mùi gas thì khóa van, mở cửa cho thoáng, không bật lửa hay công tắc điện, báo người lớn. Xăng và dầu hỏa: dễ bay hơi, dễ cháy nên cất trong can chuyên dụng, xa nguồn lửa, không đun nấu khi chưa tắt máy. Than tổ ong, than củi: cháy không hoàn toàn trong phòng kín sinh CO rất độc, gây đau đầu, buồn nôn, ngất; không đốt trong phòng kín. Khi nghi ngộ độc CO: đưa nạn nhân ra nơi thoáng và gọi cấp cứu. Phòng cháy nổ: trang bị bình chữa cháy, biết lối thoát hiểm.
+
+## Ví dụ
+**Ví dụ 1.** Xăng và than đá thuộc loại nhiên liệu nào? Bước 1. Xét trạng thái ở điều kiện thường. Bước 2. Xăng là nhiên liệu lỏng, than đá là nhiên liệu rắn.
+
+**Ví dụ 2.** Vì sao nhà máy dùng chưng cất phân đoạn để xử lí dầu thô? Bước 1. Dầu thô là hỗn hợp chứa nhiều chất. Bước 2. Các thành phần có khoảng nhiệt độ sôi khác nhau nên có thể tách theo phân đoạn.
+**Ví dụ 3.** Một gia đình đốt than tổ ong trong phòng kín khi trời lạnh. Nêu nguy cơ và cách xử lí. Bước 1. Than cháy không hoàn toàn thiếu oxygen nên sinh khí CO độc. Bước 2. Cần để lò ở nơi thoáng, mở cửa; nếu có người ngất thì đưa ra nơi thoáng và gọi cấp cứu.
+
+## Dễ nhầm
+- Dầu mỏ là hỗn hợp, không có một công thức phân tử duy nhất.
+
+## Tóm tắt
+- Dầu thô gồm nhiều hydrocarbon.
+- Khí thiên nhiên giàu methane.
+- Sử dụng nhiên liệu cần tiết kiệm và an toàn.
+
+CÂU HỎI
+1. Thành phần chính của khí thiên nhiên là gì?
+A. NaCl
+B. CH4
+C. CO2
+D. O2
+2. Dầu thô được phân đoạn dựa trên khác biệt nào?
+A. Màu chai
+B. Khả năng nhiễm điện
+C. Nhiệt độ sôi
+D. Số vạch trên thước
+3. Nhiên liệu nào ở thể rắn?
+A. Than đá
+B. Xăng
+C. Dầu diesel
+D. Khí methane
+4. Khí độc có thể sinh ra khi nhiên liệu cháy không hoàn toàn là gì?
+A. Argon
+B. Helium
+C. Nitrogen
+D. Carbon monoxide
+5. Nghe thấy mùi gas trong bếp, việc nên làm đầu tiên là gì?
+A. Bật công tắc điện để nhìn rõ
+B. Châm lửa kiểm tra chỗ rò
+C. Khóa van gas và mở cửa cho thoáng
+D. Đóng kín cửa để gas không thoát ra
+6. Nguyên nhân chính gây ngộ độc khi đốt than tổ ong trong phòng kín là gì?
+A. Khí oxygen
+B. Khí carbon monoxide
+C. Khí nitrogen
+D. Hơi nước
+
+### khtn-9-2-lesson-26 (Khoa học tự nhiên 9: Ethylic alcohol)
+## Mục tiêu
+- Nêu công thức, cấu tạo và tính chất cơ bản của ethylic alcohol.
+- Nhận biết ý nghĩa độ cồn, ứng dụng công nghiệp và tác hại của đồ uống có cồn.
+
+## Kiến thức cần nhớ
+Ethylic alcohol còn gọi là ethanol, có công thức phân tử $C_2H_6O$ và công thức cấu tạo thu gọn $CH_3CH_2OH$. Nhóm –OH đặc trưng của phân tử có liên quan đến một số tính chất hóa học. Ethanol là chất lỏng không màu, hòa tan tốt trong nước, dễ bay hơi và dễ cháy.
+
+Hàm lượng ethanol trong hỗn hợp ethanol–nước có thể được biểu diễn bằng phần trăm thể tích, thường gọi là độ cồn trong SGK. Đây là thông tin mô tả thành phần của một mẫu, cần đọc nhãn để nhận biết hóa chất.
+
+Ethanol cháy hoàn toàn tạo carbon dioxide và nước. Phương trình $C_2H_5OH+3O_2\rightarrow2CO_2+3H_2O$. Nó còn có thể phản ứng với sodium trong điều kiện phù hợp. Những phản ứng này chỉ được quan sát qua tài liệu hoặc thí nghiệm do giáo viên biểu diễn.
+
+Ethanol được dùng làm dung môi, nguyên liệu hóa học và trong sản phẩm sát khuẩn phù hợp. Đồ uống chứa cồn có thể gây hại cho sức khỏe, đặc biệt với người chưa trưởng thành. Không uống hóa chất ethanol hoặc dung dịch sát khuẩn.
+**Tính chất vật lí**: chất lỏng, không màu, mùi thơm đặc trưng, vị cay; khối lượng riêng khoảng 0,79 g/mL (nhẹ hơn nước); sôi ở khoảng $78^\circ C$ (thấp hơn nước nên dễ bay hơi); hòa tan vô hạn trong nước.
+**Độ cồn** là số mL ethanol nguyên chất có trong 100 mL dung dịch. Rượu $40^\circ$ nghĩa là 100 mL rượu chứa 40 mL ethanol. Công thức $\text{Độ rượu}=\frac{V_{\text{ethanol}}}{V_{\text{dung dịch}}}\times100$. Cồn sát khuẩn thường dùng khoảng $70^\circ$ (đủ nước để thấm vào vi khuẩn); còn đồ uống có cồn cần ghi độ cồn trên nhãn.
+**Phương trình**: cháy $C_2H_5OH+3O_2\rightarrow2CO_2+3H_2O$; với sodium $2C_2H_5OH+2Na\rightarrow2C_2H_5ONa+H_2$.
+**Thí nghiệm** (giáo viên làm). (1) Ethanol cháy: đốt một lượng nhỏ trong chén sứ, ngọn lửa xanh nhạt, tỏa nhiều nhiệt; giải thích: cháy tạo $CO_2$ và $H_2O$. (2) Ethanol với Na: cho mẩu sodium nhỏ vào ống nghiệm chứa ethanol khan, thấy sủi bọt khí chậm, mẩu Na tan dần; khí thoát ra là $H_2$. Kết luận: ethanol có H trong nhóm –OH bị Na thay thế. An toàn: không để lửa gần ethanol, dùng lượng nhỏ, Na để xa nước.
+**Điều chế**: lên men glucose $C_6H_{12}O_6\rightarrow2C_2H_5OH+2CO_2$ (men rượu, $30$–$35^\circ C$); tinh bột thủy phân thành glucose rồi lên men; trong công nghiệp cộng nước vào ethylene $CH_2=CH_2+H_2O\rightarrow C_2H_5OH$.
+**Tác hại của lạm dụng rượu bia**: ảnh hưởng thần kinh (giảm tập trung, chậm phản xạ), hại gan (viêm gan, xơ gan), hại tim mạch, dễ gây tai nạn giao thông, bạo lực, nghiện. Luật Phòng, chống tác hại của rượu, bia quy định không bán, cung cấp rượu bia cho người dưới 18 tuổi; lái xe sau khi uống rượu bia là vi phạm pháp luật.
+
+## Ví dụ
+**Ví dụ 1.** Xác định nhóm đặc trưng trong CH3CH2OH. Bước 1. Tách phần mạch carbon CH3CH2 và phần cuối. Bước 2. Nhóm –OH là nhóm hydroxyl.
+
+**Ví dụ 2.** Kiểm tra phương trình cháy ở trên. Bước 1. Vế trái có 2 C, 6 H và 7 O. Bước 2. Vế phải có 2 C, 6 H và 7 O nên phương trình cân bằng.
+**Ví dụ 3.** Có 250 mL rượu $40^\circ$. Tính thể tích ethanol nguyên chất. Bước 1. Độ rượu 40 nghĩa là 40 mL ethanol trong 100 mL. Bước 2. $V=250\times\frac{40}{100}=100$ mL.
+
+## Dễ nhầm
+- Ethanol là một hóa chất dễ cháy; không đánh đồng dung dịch công nghiệp với sản phẩm dùng cho người.
+
+## Tóm tắt
+- Ethanol có nhóm –OH.
+- Ethanol tan trong nước và dễ cháy.
+- Cần tuân thủ nhãn cảnh báo.
+
+CÂU HỎI
+1. Công thức cấu tạo thu gọn của ethanol là gì?
+A. CH3COOH
+B. CH3CH2OH
+C. CH4
+D. C2H4
+2. Nhóm nào đặc trưng trong ethanol?
+A. –COOH
+B. –NH2
+C. –OH
+D. –Cl
+3. Ethanol cháy hoàn toàn tạo gì?
+A. CO2 và H2O
+B. NaCl
+C. HCl
+D. O2 và H2
+4. Lọ hóa chất ethanol dùng trong phòng thí nghiệm nên được xử lí thế nào?
+A. Uống thử
+B. Để cạnh lửa
+C. Ngửi sát miệng lọ
+D. Tuân thủ nhãn cảnh báo và hướng dẫn giáo viên
+5. Rượu $40^\circ$ có 250 mL thì chứa bao nhiêu mL ethanol nguyên chất?
+A. 40 mL
+B. 100 mL
+C. 10 mL
+D. 160 mL
+6. Khí nào thoát ra khi cho sodium vào ethanol khan?
+A. CO2
+B. O2
+C. H2
+D. Cl2
+
+### khtn-9-2-lesson-27 (Khoa học tự nhiên 9: Acetic acid)
+## Mục tiêu
+- Nhận biết công thức và tính acid của acetic acid.
+- Viết phương trình một số phản ứng đặc trưng.
+
+## Kiến thức cần nhớ
+Acetic acid có công thức phân tử $C_2H_4O_2$, cấu tạo thu gọn $CH_3COOH$. Nhóm –COOH gọi là nhóm carboxyl, liên quan tới tính acid. Acetic acid tan trong nước. Giấm ăn chứa acetic acid ở nồng độ thấp; acid đậm đặc có khả năng gây bỏng và chỉ được xử lí đúng quy định.
+
+Dung dịch acetic acid làm quỳ tím hóa đỏ. Acid này phản ứng với base tạo muối acetate và nước, ví dụ $CH_3COOH+NaOH\rightarrow CH_3COONa+H_2O$. Nó còn phản ứng với một số kim loại thích hợp hoặc muối carbonate. Phản ứng với carbonate có thể tạo khí CO2.
+
+Acetic acid có thể phản ứng với ethylic alcohol tạo ethyl acetate và nước trong điều kiện thích hợp. Đây là phản ứng ester hóa. Hợp chất acetic acid được sử dụng trong công nghiệp hóa học, thực phẩm và sản xuất các dẫn xuất. Không tự ý trộn các hóa chất hoặc chất tẩy rửa.
+
+Khi viết phương trình, xác định nhóm chất tham gia, dự đoán sản phẩm rồi cân bằng số nguyên tử.
+**Tính chất vật lí**: chất lỏng không màu, vị chua, mùi giấm đặc trưng, tan vô hạn trong nước, khối lượng riêng khoảng 1,05 g/mL, sôi ở khoảng $118^\circ C$. Acid đậm đặc ăn mòn da, cần đeo găng, kính.
+**Điều chế bằng lên men giấm**: ethylic alcohol loãng được men giấm (vi khuẩn) oxi hóa bằng oxygen không khí ở $25$–$30^\circ C$: $C_2H_5OH+O_2\rightarrow CH_3COOH+H_2O$. Giấm ăn thường chứa khoảng vài phần trăm acetic acid.
+**Tính chất hóa học và phương trình**: với kim loại $2CH_3COOH+Mg\rightarrow(CH_3COO)_2Mg+H_2$; với oxide base $2CH_3COOH+CuO\rightarrow(CH_3COO)_2Cu+H_2O$; với base $CH_3COOH+NaOH\rightarrow CH_3COONa+H_2O$; với muối carbonate $2CH_3COOH+CaCO_3\rightarrow(CH_3COO)_2Ca+H_2O+CO_2$; cháy $CH_3COOH+2O_2\rightarrow2CO_2+2H_2O$.
+**Thí nghiệm** (giáo viên làm). (1) Nhỏ acid vào quỳ tím: quỳ hóa đỏ. (2) Cho acid vào đá vôi: sủi bọt khí $CO_2$. (3) Cho acid vào ống nghiệm có Mg: sủi bọt khí $H_2$. (4) Đun nhẹ CuO với acid: chất rắn đen tan dần tạo dung dịch xanh. (5) Cho acid vào NaOH có phenolphthalein: màu hồng mất đi. (6) Đốt acid: cháy với ngọn lửa xanh nhạt. Nhận xét: acetic acid thể hiện tính acid yếu của nhóm –COOH.
+**Ester và ester hóa.** Ester là sản phẩm thay nguyên tử H trong nhóm –COOH của acid bằng gốc hydrocarbon. Phản ứng: $CH_3COOH+C_2H_5OH\rightleftharpoons CH_3COOC_2H_5+H_2O$ (xúc tác $H_2SO_4$ đặc, đun nóng). Ethyl acetate có mùi thơm giống trái cây, dùng làm dung môi, hương liệu.
+
+## Ví dụ
+**Ví dụ 1.** Acetic acid phản ứng với NaOH tạo những chất nào? Bước 1. Đây là phản ứng acid với base. Bước 2. Sản phẩm là sodium acetate và nước.
+
+**Ví dụ 2.** Dung dịch acetic acid làm quỳ tím đổi màu thế nào? Bước 1. Nhóm carboxyl tạo tính acid. Bước 2. Quỳ tím chuyển đỏ.
+**Ví dụ 3.** Cho 6 g acetic acid ($M=60$) phản ứng hết với $CaCO_3$ dư. Tính thể tích $CO_2$ ở điều kiện chuẩn (24,79 L/mol). Bước 1. $n_{acid}=6:60=0{,}1$ mol; theo phương trình 2 mol acid tạo 1 mol $CO_2$ nên $n_{CO_2}=0{,}05$ mol. Bước 2. $V=0{,}05\times24{,}79\approx1{,}24$ L.
+
+## Dễ nhầm
+- Nhóm –COOH khác nhóm –OH trong ethanol.
+
+## Tóm tắt
+- Acetic acid chứa –COOH.
+- Có tính chất chung của acid.
+- Có phản ứng ester hóa.
+
+CÂU HỎI
+1. Công thức thu gọn của acetic acid là gì?
+A. C2H5OH
+B. CH3COOH
+C. CH4
+D. C2H4
+2. Quỳ tím gặp dung dịch acetic acid chuyển màu gì?
+A. Xanh
+B. Vàng
+C. Đỏ
+D. Không màu
+3. Muối tạo ra khi acetic acid phản ứng với NaOH là gì?
+A. CH3COONa
+B. NaCl
+C. Na2SO4
+D. Na2CO3
+4. Phản ứng giữa acetic acid và ethanol trong điều kiện thích hợp thuộc loại nào?
+A. Trùng hợp
+B. Quang hợp
+C. Phản xạ
+D. Ester hóa
+5. Khi cho acetic acid vào đá vôi (CaCO3) thì hiện tượng quan sát được là gì?
+A. Xuất hiện kết tủa xanh
+B. Không có hiện tượng
+C. Dung dịch chuyển màu hồng
+D. Sủi bọt khí
+6. Điều kiện của phản ứng ester hóa giữa acetic acid và ethylic alcohol là gì?
+A. H2SO4 đặc và đun nóng
+B. Nước lạnh
+C. Điện phân
+D. Ánh sáng và chất xúc tác bạc
+
+### khtn-9-2-lesson-28 (Khoa học tự nhiên 9: Lipid)
+## Mục tiêu
+- Nêu khái niệm lipid, thành phần chất béo và tính chất cơ bản.
+- Giải thích vai trò và ứng dụng của chất béo.
+
+## Kiến thức cần nhớ
+Lipid là nhóm chất hữu cơ đa dạng, thường không tan trong nước nhưng tan được trong nhiều dung môi hữu cơ. Chất béo là một nhóm lipid, gồm các ester của glycerol với acid béo, có thể biểu diễn dạng tổng quát $(RCOO)_3C_3H_5$ khi ba gốc acid béo giống nhau.
+
+Dầu thực vật thường ở thể lỏng, nhiều mỡ động vật ở thể rắn hoặc bán rắn ở nhiệt độ phòng. Chất béo nhẹ hơn nước, nên khi dầu và nước để yên thường tách thành hai lớp.
+
+Khi đun trong điều kiện thích hợp với dung dịch kiềm, chất béo bị thủy phân tạo glycerol và muối của acid béo. Đây là phản ứng xà phòng hóa được ứng dụng trong sản xuất xà phòng. Học sinh tìm hiểu phản ứng ở mức sơ đồ, các thực nghiệm dùng kiềm do giáo viên phụ trách.
+
+Trong cơ thể, lipid là nguồn dự trữ năng lượng, tham gia cấu tạo màng tế bào và giúp hấp thụ một số vitamin. Nhu cầu chất béo cần được đáp ứng bằng chế độ ăn đa dạng, phù hợp.
+**Tính chất vật lí**: chất béo không tan trong nước, nhẹ hơn nước (khối lượng riêng khoảng 0,9 g/cm³), tan trong dung môi hữu cơ như xăng. Dầu thực vật thường lỏng, mỡ động vật thường rắn.
+**Phản ứng xà phòng hóa** (đun với dung dịch kiềm): $(RCOO)_3C_3H_5+3NaOH\rightarrow3RCOONa+C_3H_5(OH)_3$. Ví dụ với tristearin: $(C_{17}H_{35}COO)_3C_3H_5+3NaOH\rightarrow3C_{17}H_{35}COONa+C_3H_5(OH)_3$. Hiện tượng: đun hỗn hợp dầu, NaOH, ethanol thấy hỗn hợp trở nên đồng nhất; thêm dung dịch NaCl bão hòa thì xà phòng nổi lên thành lớp.
+**Ứng dụng**: sản xuất xà phòng, glycerol; dầu ăn và mỡ trong chế biến thực phẩm; mỹ phẩm; nhiên liệu sinh học (biodiesel) từ dầu thực vật hoặc mỡ động vật.
+**Sử dụng hợp lí, tránh béo phì**: không ăn quá nhiều đồ chiên rán, thức ăn nhanh; ưu tiên dầu thực vật, cá, hạt; ăn nhiều rau quả; vận động thể thao đều đặn; không dùng dầu ăn đã chiên đi chiên lại nhiều lần.
+
+## Ví dụ
+**Ví dụ 1.** Dầu ăn nổi trên nước sau khi để yên. Giải thích. Bước 1. Dầu không tan đáng kể trong nước. Bước 2. Dầu nhẹ hơn nước nên tạo lớp phía trên.
+
+**Ví dụ 2.** Chất béo thủy phân trong kiềm cho sản phẩm gì? Bước 1. Xác định đây là phản ứng xà phòng hóa. Bước 2. Sản phẩm gồm glycerol và muối của acid béo.
+**Ví dụ 3.** Xà phòng hóa 89 g tristearin ($M=890$). Tính khối lượng NaOH cần và muối thu được. Bước 1. $n=89:890=0{,}1$ mol; $n_{NaOH}=3\times0{,}1=0{,}3$ mol nên $m_{NaOH}=0{,}3\times40=12$ g. Bước 2. Muối $C_{17}H_{35}COONa$ ($M=306$) là $0{,}3$ mol nên $m=0{,}3\times306=91{,}8$ g.
+
+## Dễ nhầm
+- Lipid gồm nhiều loại; chất béo chỉ là một nhóm lipid.
+
+## Tóm tắt
+- Chất béo là ester của glycerol và acid béo.
+- Chất béo ít tan trong nước.
+- Xà phòng hóa tạo muối acid béo.
+
+CÂU HỎI
+1. Chất béo thường có tính chất nào?
+A. Tan tốt trong nước
+B. Không tan đáng kể trong nước
+C. Luôn là chất khí
+D. Luôn là kim loại
+2. Dầu ăn thường nằm ở đâu so với lớp nước?
+A. Dưới đáy
+B. Trong tinh thể
+C. Trên mặt
+D. Lan đều thành dung dịch
+3. Sản phẩm nào có trong phản ứng xà phòng hóa?
+A. Glycerol
+B. Oxygen
+C. Sắt
+D. Carbon nguyên chất
+4. Lipid có vai trò nào?
+A. Chỉ tạo màu
+B. Không có ích cho tế bào
+C. Chỉ có ở đá
+D. Dự trữ năng lượng và tham gia cấu tạo màng
+5. Xà phòng hóa 1 mol chất béo (RCOO)3C3H5 cần bao nhiêu mol NaOH?
+A. 1 mol
+B. 2 mol
+C. 4 mol
+D. 3 mol
+6. Biện pháp nào giúp hạn chế nguy cơ béo phì?
+A. Ăn nhiều đồ chiên rán mỗi ngày
+B. Hạn chế đồ chiên rán, ăn nhiều rau quả và vận động đều
+C. Uống nhiều nước ngọt có đường thay nước lọc
+D. Bỏ hoàn toàn mọi loại thực phẩm
+
+### khtn-9-2-lesson-29 (Khoa học tự nhiên 9: Carbohydrate. Glucose và saccharose)
+## Mục tiêu
+- Nhận biết glucose, saccharose và vai trò của carbohydrate.
+- So sánh tính chất và ứng dụng cơ bản của hai loại đường.
+
+## Kiến thức cần nhớ
+Carbohydrate là nhóm hợp chất hữu cơ thường chứa carbon, hydrogen và oxygen. Các đại diện quen thuộc gồm glucose, saccharose, tinh bột và cellulose. Glucose có công thức $C_6H_{12}O_6$, là chất rắn kết tinh, vị ngọt, tan tốt trong nước. Nó có trong nhiều quả chín và là nguồn chất hữu cơ quan trọng của quá trình hô hấp tế bào.
+
+Saccharose có công thức $C_{12}H_{22}O_{11}$, là thành phần chính của đường mía, đường củ cải. Chất rắn này tan tốt trong nước và có vị ngọt. Khi thủy phân trong điều kiện thích hợp, saccharose tạo glucose và fructose.
+
+Glucose có phản ứng tráng bạc trong điều kiện thí nghiệm thích hợp, còn saccharose không có phản ứng đó khi chưa thủy phân. Các phản ứng với hóa chất do giáo viên hướng dẫn hoặc biểu diễn.
+
+Carbohydrate cung cấp năng lượng và tham gia cấu tạo cơ thể sinh vật. Nên tìm hiểu vai trò của chúng trong chế độ ăn đa dạng, không đồng nhất toàn bộ carbohydrate với đường tinh luyện.
+**Tính chất vật lí**: glucose là tinh thể không màu, không mùi, vị ngọt, tan tốt trong nước, khối lượng riêng khoảng 1,54 g/cm³; saccharose là tinh thể trắng, không mùi, vị ngọt, tan tốt trong nước, khối lượng riêng khoảng 1,59 g/cm³ (nóng chảy ở nhiệt độ cao thì bị phân hủy, chuyển nâu, caramen).
+**Phương trình**: tráng bạc $C_6H_{12}O_6+Ag_2O\rightarrow C_6H_{12}O_7+2Ag$ (xúc tác $NH_3$, đun nóng nhẹ); lên men rượu $C_6H_{12}O_6\rightarrow2C_2H_5OH+2CO_2$ (men rượu); thủy phân saccharose $C_{12}H_{22}O_{11}+H_2O\rightarrow C_6H_{12}O_6+C_6H_{12}O_6$ (glucose và fructose; có acid, đun nóng).
+**Thí nghiệm tráng bạc** (giáo viên làm). Dụng cụ: ống nghiệm sạch, dung dịch $AgNO_3$, dung dịch $NH_3$, dung dịch glucose, cốc nước nóng khoảng $60$–$70^\circ C$. Các bước: nhỏ $NH_3$ vào $AgNO_3$ đến khi kết tủa vừa tan; thêm dung dịch glucose; ngâm ống trong nước nóng, không lắc. Hiện tượng: một lớp bạc sáng bóng như gương bám thành ống. Giải thích: glucose khử ion bạc thành Ag kim loại. Saccharose chưa thủy phân thì không cho phản ứng này.
+**Vai trò, ứng dụng**: glucose là nguồn năng lượng nhanh, dùng làm dung dịch truyền cho bệnh nhân, thuốc, thực phẩm; saccharose là đường ăn, dùng làm bánh kẹo. **Dùng hợp lí**: ăn quá nhiều đường dễ gây sâu răng, thừa cân, tăng nguy cơ bệnh tiểu đường nên cần hạn chế nước ngọt, bánh kẹo; bệnh tiểu đường làm đường huyết cao, người bệnh cần theo hướng dẫn của bác sĩ.
+
+## Ví dụ
+**Ví dụ 1.** Tính khối lượng mol glucose, lấy C bằng 12, H bằng 1, O bằng 16. Bước 1. Tính phần C, H, O lần lượt là 72, 12, 96. Bước 2. Cộng được 180 g/mol.
+
+**Ví dụ 2.** Saccharose thủy phân tạo những đường nào? Bước 1. Đây là đường đôi. Bước 2. Sản phẩm gồm glucose và fructose.
+**Ví dụ 3.** Lên men 18 g glucose hoàn toàn. Tính khối lượng ethanol. Bước 1. $n_{glucose}=18:180=0{,}1$ mol, tạo $0{,}2$ mol ethanol. Bước 2. $m=0{,}2\times46=9{,}2$ g.
+
+## Dễ nhầm
+- Glucose và saccharose đều ngọt nhưng khác công thức và phản ứng hóa học.
+
+## Tóm tắt
+- Glucose có công thức C6H12O6.
+- Saccharose có công thức C12H22O11.
+- Carbohydrate có vai trò dinh dưỡng và cấu tạo.
+
+CÂU HỎI
+1. Đường mía chủ yếu chứa chất nào?
+A. Tinh bột
+B. Saccharose
+C. Cellulose
+D. Protein
+2. Glucose có công thức nào?
+A. C2H6O
+B. CH4
+C. C6H12O6
+D. C12H22O11
+3. Thủy phân saccharose tạo glucose và chất nào?
+A. Fructose
+B. Ethanol
+C. Oxygen
+D. NaCl
+4. Khối lượng mol glucose bằng bao nhiêu với nguyên tử khối thông thường?
+A. 90
+B. 342
+C. 120
+D. 180 g/mol
+5. Sản phẩm kim loại tạo ra trong phản ứng tráng bạc của glucose là gì?
+A. Cu
+B. Ag
+C. Fe
+D. Zn
+6. Lên men glucose bằng men rượu tạo những chất nào?
+A. Acetic acid và nước
+B. Saccharose và oxygen
+C. Ethylic alcohol và carbon dioxide
+D. Tinh bột và nước
+
+### khtn-9-2-lesson-30 (Khoa học tự nhiên 9: Tinh bột và cellulose)
+## Mục tiêu
+- So sánh cấu tạo, tính chất và vai trò của tinh bột và cellulose.
+- Nhận biết tinh bột qua hiện tượng thử với iodine.
+
+## Kiến thức cần nhớ
+Tinh bột và cellulose đều là carbohydrate có phân tử lớn, được tạo từ nhiều đơn vị glucose liên kết với nhau. Công thức biểu diễn tổng quát là $(C_6H_{10}O_5)_n$. Cách liên kết giữa các đơn vị khác nhau nên tính chất cũng khác nhau.
+
+Tinh bột có nhiều trong hạt, củ như gạo, ngô, khoai. Trong nước lạnh, tinh bột ít tan; khi đun với nước có thể tạo hồ. Dung dịch iodine làm tinh bột hiện màu xanh tím hoặc xanh đen. Thủy phân hoàn toàn tinh bột tạo glucose.
+
+Cellulose là thành phần quan trọng của thành tế bào thực vật; bông và gỗ chứa nhiều cellulose. Nó không tan trong nước và không cho màu xanh tím đặc trưng với iodine. Cellulose có thể thủy phân tạo glucose trong điều kiện thích hợp, nhưng hệ tiêu hóa của người không tiêu hóa cellulose giống tinh bột.
+
+Tinh bột là chất dự trữ của cây, còn cellulose giúp cấu tạo và nâng đỡ. Cellulose được dùng làm giấy, sợi và nhiều vật liệu.
+**Phương trình thủy phân**: $(C_6H_{10}O_5)_n+nH_2O\rightarrow nC_6H_{12}O_6$ (có acid loãng làm xúc tác, đun nóng; hoặc nhờ enzyme trong tiêu hóa). Cellulose thủy phân khó hơn tinh bột, cần acid đậm hơn và đun lâu.
+**Thí nghiệm** (giáo viên làm). (1) Phản ứng màu: nhỏ dung dịch iodine lên lát khoai hoặc hồ tinh bột, xuất hiện màu xanh tím; đun nóng thì màu mất, để nguội màu trở lại. (2) Thủy phân: đun hồ tinh bột với dung dịch $H_2SO_4$ loãng vài phút, để nguội, trung hòa acid rồi thử với dung dịch iodine (không còn xanh tím) và thử tráng bạc (có lớp bạc), chứng tỏ đã tạo glucose. Nhận xét: tinh bột thủy phân thành glucose.
+**Sự tạo thành trong cây xanh**: quang hợp $6CO_2+6H_2O\rightarrow C_6H_{12}O_6+6O_2$ (ánh sáng, diệp lục); glucose được nối thành tinh bột (dự trữ ở hạt, củ) và cellulose (thành tế bào, nâng đỡ). Cây xanh là sinh vật sản xuất, cung cấp chất hữu cơ cho chuỗi thức ăn và thải $O_2$.
+**Ứng dụng**: tinh bột làm lương thực, hồ dán, nguyên liệu lên men sản xuất rượu, bia, ethanol; cellulose làm giấy, vải bông, vật liệu xây dựng (gỗ), chất xơ giúp tiêu hóa. **Thực phẩm giàu tinh bột**: gạo, ngô, khoai lang, khoai tây, sắn, bánh mì, mì, bún. Sử dụng hợp lí: ăn kèm rau, đạm, không ăn quá nhiều, ưu tiên ngũ cốc nguyên hạt.
+
+## Ví dụ
+**Ví dụ 1.** Nhỏ dung dịch iodine vào mẫu cơm đã nguội. Dự đoán hiện tượng. Bước 1. Cơm chứa tinh bột. Bước 2. Xuất hiện màu xanh tím hoặc xanh đen tại vị trí thử.
+
+**Ví dụ 2.** Vì sao bông dùng làm sợi vải? Bước 1. Bông chứa nhiều cellulose dạng sợi. Bước 2. Các sợi có thể được xử lí và dệt thành vải.
+**Ví dụ 3.** Thủy phân hoàn toàn 162 g tinh bột. Tính khối lượng glucose thu được. Bước 1. Mỗi mắt xích $C_6H_{10}O_5$ có $M=162$ nên $n=162:162=1$ mol mắt xích. Bước 2. Tạo 1 mol glucose, $m=180$ g.
+
+## Dễ nhầm
+- Tinh bột và cellulose cùng công thức tổng quát nhưng cấu trúc khác nhau.
+
+## Tóm tắt
+- Tinh bột dự trữ năng lượng ở cây.
+- Cellulose cấu tạo thành tế bào.
+- Iodine giúp nhận biết tinh bột.
+
+CÂU HỎI
+1. Chất nào có nhiều trong sợi bông?
+A. Glucose tự do
+B. Cellulose
+C. Ethanol
+D. NaCl
+2. Tinh bột cho màu nào với iodine?
+A. Trắng
+B. Đỏ
+C. Xanh tím
+D. Vàng kim
+3. Thủy phân hoàn toàn các carbohydrate trên tạo đường nào?
+A. Glucose
+B. Saccharose
+C. Ethanol
+D. Fructose duy nhất
+4. Vai trò chính của cellulose ở thực vật là gì?
+A. Tạo âm
+B. Dẫn điện
+C. Tạo khí hydrogen
+D. Cấu tạo thành tế bào
+5. Sản phẩm cuối cùng của sự thủy phân hoàn toàn tinh bột là gì?
+A. Glucose
+B. Saccharose
+C. Ethanol
+D. Cellulose
+6. Quá trình nào ở cây xanh tạo ra glucose từ CO2 và nước?
+A. Hô hấp
+B. Quang hợp
+C. Thoát hơi nước
+D. Lên men
+
+### khtn-9-2-lesson-31 (Khoa học tự nhiên 9: Protein)
+## Mục tiêu
+- Nêu thành phần, cấu tạo chung và tính chất của protein.
+- Giải thích vai trò của protein với cơ thể và hiện tượng biến tính.
+
+## Kiến thức cần nhớ
+Protein là hợp chất hữu cơ có phân tử lớn, chứa chủ yếu C, H, O, N, nhiều protein còn chứa S. Protein được tạo bởi các đơn vị amino acid nối với nhau thành chuỗi. Chuỗi có thể gấp cuộn thành cấu trúc không gian đặc trưng; cấu trúc này liên quan chặt chẽ đến chức năng.
+
+Khi bị thủy phân hoàn toàn trong điều kiện thích hợp, protein cho các amino acid. Nhiệt độ cao hoặc tác động hóa học có thể làm thay đổi cấu trúc không gian và tính chất của protein, gọi là biến tính. Khi luộc trứng, lòng trắng chuyển từ dạng trong, lỏng sang trắng đục và đông lại do protein biến tính và kết tụ.
+
+Protein có nhiều chức năng: cấu tạo mô, tham gia vận chuyển, xúc tác phản ứng dưới dạng enzyme, bảo vệ cơ thể và tham gia điều hòa hoạt động sống. Protein có trong thực phẩm như trứng, cá, đậu và sữa.
+
+Cần cung cấp đa dạng các chất dinh dưỡng. Các phép thử protein bằng hóa chất chỉ thực hiện theo hướng dẫn an toàn của giáo viên.
+**Liên kết peptit và khối lượng phân tử.** Các amino acid nối với nhau bằng liên kết peptit $-CO-NH-$ tạo chuỗi dài (polypeptide). Phân tử protein rất lớn, khối lượng phân tử từ hàng chục nghìn đến hàng triệu amu.
+**Tính chất hóa học**: thủy phân (với acid, base hoặc enzyme) tạo amino acid; **đông tụ** (kết tủa) khi gặp nhiệt, acid, base, muối kim loại nặng, ethanol; **phân hủy** khi đun mạnh, cháy và có mùi khét như lông, tóc cháy.
+**Thí nghiệm** (giáo viên làm). (1) Đông tụ bởi nhiệt: đun lòng trắng trứng, thấy kết tụ trắng đục. (2) Đông tụ bởi acid: nhỏ vài giọt dung dịch HCl vào lòng trắng trứng loãng, thấy đục và kết tủa trắng. (3) Phân hủy: đốt sợi len hoặc tơ tằm, thấy cháy chậm, có mùi khét, tro đen xốp dễ vỡ. Kết luận: protein bị biến tính, đông tụ và phân hủy ở nhiệt độ cao.
+**Phân biệt len, tơ tằm với tơ nylon bằng cách đốt**: len, tơ tằm (protein) cháy có mùi khét như tóc cháy, tro dễ nghiền thành bột; tơ nylon nóng chảy, co lại, mùi nhựa cháy khét, tạo cục cứng khó nghiền. An toàn: làm nơi thoáng, chỉ đốt vật nhỏ, tránh xa vật dễ cháy.
+
+## Ví dụ
+**Ví dụ 1.** Vì sao lòng trắng trứng đông lại khi đun nóng? Bước 1. Nhiệt làm thay đổi cấu trúc của protein. Bước 2. Protein biến tính và kết tụ, tạo phần trắng đục.
+
+**Ví dụ 2.** Thủy phân hoàn toàn một protein cho nhóm chất nào? Bước 1. Protein gồm các đơn vị amino acid nối nhau. Bước 2. Khi các liên kết bị thủy phân hoàn toàn, thu được amino acid.
+**Ví dụ 3.** Hai sợi vải: một sợi cháy có mùi khét như tóc cháy và tro dễ vỡ, sợi kia nóng chảy thành giọt cứng. Hãy phân loại. Bước 1. Mùi tóc cháy và tro xốp là dấu hiệu của protein (len hoặc tơ tằm). Bước 2. Nóng chảy thành cục cứng là đặc điểm của tơ nylon.
+
+## Dễ nhầm
+- Protein biến tính không nhất thiết bị phân giải hoàn toàn thành amino acid.
+
+## Tóm tắt
+- Protein được tạo từ amino acid.
+- Cấu trúc quyết định nhiều chức năng.
+- Nhiệt có thể làm protein biến tính.
+
+CÂU HỎI
+1. Đơn vị cấu tạo cơ bản của protein là gì?
+A. Glucose
+B. Amino acid
+C. Nucleotide
+D. Ethylene
+2. Hiện tượng lòng trắng trứng đông khi nóng liên quan đến gì?
+A. Tán sắc
+B. Khúc xạ
+C. Biến tính protein
+D. Nhiễm điện
+3. Protein nào có vai trò xúc tác sinh học?
+A. Enzyme
+B. Cellulose
+C. Tinh bột
+D. Lipid dự trữ
+4. Nguyên tố nào thường có trong protein bên cạnh C, H, O?
+A. Helium
+B. Neon
+C. Argon
+D. Nitrogen
+5. Khi đốt sợi len thấy hiện tượng nào?
+A. Cháy có mùi khét như tóc cháy
+B. Không cháy
+C. Có mùi giấm
+D. Tạo ra kim loại sáng bóng
+6. Liên kết nối các amino acid trong protein được gọi là gì?
+A. Liên kết ion
+B. Liên kết kim loại
+C. Liên kết peptit
+D. Liên kết hydrogen duy nhất
+
+### khtn-9-2-lesson-32 (Khoa học tự nhiên 9: Polymer)
+## Mục tiêu
+- Nêu khái niệm polymer, monomer và mắt xích.
+- Nhận biết một số vật liệu polymer và cách giảm rác thải.
+
+## Kiến thức cần nhớ
+**Polymer** là hợp chất có phân tử khối lớn, gồm nhiều đơn vị nhỏ liên kết tạo mạch. Đơn vị lặp lại gọi là mắt xích. Phân tử nhỏ tham gia tạo polymer được gọi là monomer. Ví dụ ethylene là monomer, polyethylene (PE) có mắt xích –CH2–CH2–.
+
+Phản ứng nối nhiều monomer thành polymer gọi là phản ứng trùng hợp trong trường hợp thích hợp. Polymer có thể có nguồn gốc tự nhiên như tinh bột, cellulose, protein và cao su thiên nhiên; hoặc tổng hợp như PE, PP, PVC.
+
+Tính chất polymer đa dạng. Nhiều loại nhẹ, bền, cách điện và khó tan trong nước. Chất dẻo dễ tạo hình; cao su có tính đàn hồi; tơ dùng làm vật liệu dạng sợi. Mỗi loại vật liệu có giới hạn về nhiệt độ, khả năng chịu lực và độ bền.
+
+Một số sản phẩm nhựa tồn tại lâu trong môi trường. Cần sử dụng phù hợp, giảm đồ dùng không cần thiết, tái sử dụng an toàn, phân loại theo quy định và không tự đốt nhựa.
+**Phương trình trùng hợp.** PE: $nCH_2=CH_2\rightarrow(-CH_2-CH_2-)_n$. PP (polypropylene) từ propylene: $nCH_2=CH-CH_3\rightarrow(-CH_2-CH(CH_3)-)_n$. Điều kiện chung là nhiệt độ, áp suất, xúc tác thích hợp. Số mắt xích $n$ rất lớn; phân tử khối polymer bằng $n$ nhân phân tử khối mắt xích.
+**Composite** là vật liệu tổ hợp từ hai hay nhiều vật liệu khác nhau, giữ ưu điểm của từng thành phần. Ví dụ nhựa gia cố sợi thủy tinh dùng làm thuyền, bồn chứa; bê tông cốt thép trong xây dựng.
+**Chất dẻo, tơ, cao su**: chất dẻo (PE, PP, PVC) làm ống nước, can, vỏ thiết bị; tơ (tơ tằm, bông là tự nhiên; nylon là tổng hợp) dệt vải; cao su làm lốp xe, găng tay nhờ đàn hồi.
+**Sử dụng, bảo quản an toàn**: chỉ dùng nhựa có ghi dùng được cho thực phẩm; không đựng thức ăn nóng trong túi mỏng không chịu nhiệt; không đốt nhựa vì sinh khí độc; để đồ nhựa, cao su nơi mát, tránh nắng và dung môi; thay khi đồ nứt, mòn; phân loại để tái chế.
+
+## Ví dụ
+**Ví dụ 1.** Xác định monomer của polyethylene. Bước 1. Quan sát mắt xích –CH2–CH2–. Bước 2. Monomer tương ứng là ethylene CH2=CH2.
+
+**Ví dụ 2.** Vì sao vỏ dây điện thường dùng polymer? Bước 1. Nhiều polymer cách điện và dễ tạo hình. Bước 2. Lớp vỏ giúp cách li phần lõi dẫn điện khi dùng đúng chuẩn.
+**Ví dụ 3.** Một mẫu PE có 1000 mắt xích $-CH_2-CH_2-$. Tính phân tử khối. Bước 1. Mắt xích có $M=12\times2+4=28$. Bước 2. $M=1000\times28=28\,000$.
+
+## Dễ nhầm
+- Mắt xích và monomer có liên hệ nhưng cấu trúc liên kết có thể thay đổi khi tạo polymer.
+
+## Tóm tắt
+- Polymer có nhiều mắt xích.
+- Có polymer tự nhiên và tổng hợp.
+- Dùng polymer hợp lí để giảm ô nhiễm.
+
+CÂU HỎI
+1. Chất nào là polymer tự nhiên?
+A. NaCl
+B. Cellulose
+C. O2
+D. CO2
+2. Monomer tạo PE là gì?
+A. Methane
+B. Acetic acid
+C. Ethylene
+D. Nước
+3. Tính chất nổi bật của cao su là gì?
+A. Đàn hồi
+B. Dẫn điện tốt như đồng
+C. Tan trong nước
+D. Luôn giòn
+4. Cách nào giúp giảm rác nhựa?
+A. Đốt ngoài trời
+B. Vứt xuống sông
+C. Dùng một lần nhiều hơn
+D. Phân loại, giảm đồ dùng một lần
+5. Monomer của polypropylene (PP) là chất nào?
+A. Ethylene CH2=CH2
+B. Propylene CH2=CH-CH3
+C. Methane CH4
+D. Acetic acid CH3COOH
+6. Vật liệu composite là gì?
+A. Vật liệu chỉ gồm một nguyên tố
+B. Chất lỏng tan trong nước
+C. Hợp chất khí ở điều kiện thường
+D. Vật liệu tổ hợp từ hai hay nhiều vật liệu khác nhau
+
+### khtn-9-2-lesson-33 (Khoa học tự nhiên 9: Sơ lược về hoá học vỏ Trái Đất và khai thác tài nguyên từ vỏ Trái Đất)
+## Mục tiêu
+- Nêu thành phần hóa học phổ biến của vỏ Trái Đất.
+- Phân biệt tài nguyên khoáng sản và nguyên tắc khai thác hợp lí.
+
+## Kiến thức cần nhớ
+Vỏ Trái Đất là lớp ngoài rắn của hành tinh, gồm nhiều loại đá và khoáng vật. Xét theo khối lượng trung bình, oxygen và silicon là hai nguyên tố phổ biến nhất trong vỏ; tiếp theo có aluminium, iron, calcium, sodium, potassium, magnesium và các nguyên tố khác.
+
+Các nguyên tố thường tồn tại trong hợp chất như oxide, silicate, carbonate và sulfide. **Khoáng vật** có thành phần và cấu trúc đặc trưng, còn đá thường gồm một hoặc nhiều khoáng vật. Quặng là nguồn nguyên liệu chứa thành phần có giá trị có thể khai thác trong điều kiện phù hợp.
+
+Tài nguyên từ vỏ Trái Đất được sử dụng làm nguyên liệu sản xuất kim loại, vật liệu xây dựng, gốm và nhiều chất khác. Khai thác có thể làm thay đổi địa hình, sinh cảnh và chất lượng nước, không khí.
+
+Khoáng sản hình thành trong thời gian địa chất dài. Cần đánh giá trữ lượng, sử dụng tiết kiệm, tuyển chọn và chế biến hiệu quả, xử lí chất thải, phục hồi môi trường và tăng tái chế.
+**Hàm lượng các nguyên tố trong vỏ Trái Đất (phần trăm khối lượng, khoảng)**: oxygen 46%, silicon 28%, aluminium 8%, iron 5%, calcium 4%, sodium 2,8%, potassium 2,6%, magnesium 2,1%; các nguyên tố còn lại chiếm rất ít. Hai nguyên tố O và Si chiếm khoảng ba phần tư khối lượng vỏ.
+**Lợi ích kinh tế, xã hội của khai thác vỏ Trái Đất**: cung cấp nhiên liệu (than, dầu, khí); nguyên liệu kim loại; vật liệu xây dựng (đá, cát, xi măng); phân bón (apatit) cho nông nghiệp; tạo việc làm, xuất khẩu, thu ngân sách, phát triển hạ tầng. Nhưng phải cân bằng với bảo vệ môi trường.
+**Tiết kiệm và tái chế**: tái chế kim loại, thủy tinh, giấy giúp giảm khai thác tài nguyên, giảm rác, tiết kiệm năng lượng (tái chế nhôm cần ít năng lượng hơn rất nhiều so với luyện từ quặng).
+
+## Ví dụ
+**Ví dụ 1.** Vì sao silicon phổ biến trong vỏ nhưng ít gặp ở dạng đơn chất? Bước 1. Silicon dễ có mặt trong hợp chất với oxygen. Bước 2. Nhiều đá chứa silicate và silica.
+
+**Ví dụ 2.** Tái chế thép có lợi gì với tài nguyên? Bước 1. Thu hồi sắt đã được sản xuất. Bước 2. Giảm nhu cầu khai thác quặng mới và giảm chất thải.
+**Ví dụ 3.** Một khối đá nặng 500 kg có oxygen chiếm khoảng 46% khối lượng. Tính khối lượng oxygen. Bước 1. $500\times\frac{46}{100}$. Bước 2. Kết quả khoảng 230 kg.
+
+## Dễ nhầm
+- Đá có thể gồm nhiều khoáng vật; khoáng vật không đồng nghĩa mọi loại quặng đều có giá trị khai thác.
+
+## Tóm tắt
+- Oxygen và silicon phổ biến trong vỏ Trái Đất.
+- Khoáng sản cung cấp nguyên liệu.
+- Khai thác cần đi cùng bảo vệ môi trường.
+
+CÂU HỎI
+1. Hai nguyên tố phổ biến nhất trong vỏ xét theo khối lượng là gì?
+A. O và Si
+B. H và He
+C. Au và Ag
+D. N và H
+2. Đá vôi chủ yếu chứa chất nào?
+A. NaCl
+B. CaCO3
+C. CH4
+D. H2O
+3. Cách nào giảm khai thác quặng mới?
+A. Bỏ kim loại dùng được
+B. Tăng lãng phí
+C. Tái chế kim loại
+D. Đổ chất thải mỏ
+4. Sau khai thác nên làm gì?
+A. Bỏ hố mỏ không quản lí
+B. Đổ rác xuống suối
+C. Phá thêm rừng
+D. Phục hồi môi trường phù hợp
+5. Nguyên tố nào chiếm khoảng 28% khối lượng vỏ Trái Đất?
+A. Silicon
+B. Oxygen
+C. Iron
+D. Calcium
+6. Lợi ích nào của việc tái chế kim loại là đúng?
+A. Làm tăng nhu cầu khai thác quặng
+B. Giảm khai thác quặng và giảm rác thải
+C. Làm mất hết kim loại trong tự nhiên
+D. Chỉ tốn thêm năng lượng
+
+### khtn-9-2-lesson-34 (Khoa học tự nhiên 9: Khai thác đá vôi. Công nghiệp silicate)
+## Mục tiêu
+- Nêu thành phần và ứng dụng của đá vôi.
+- Mô tả một số ngành công nghiệp silicate và lưu ý bảo vệ môi trường.
+
+## Kiến thức cần nhớ
+Đá vôi chứa chủ yếu calcium carbonate, công thức CaCO3. Đá vôi được khai thác làm đá xây dựng, nguyên liệu sản xuất vôi và xi măng. Trong công nghiệp, nung đá vôi ở nhiệt độ thích hợp xảy ra phản ứng $CaCO_3\rightarrow CaO+CO_2$. Calcium oxide phản ứng với nước tạo calcium hydroxide: $CaO+H_2O\rightarrow Ca(OH)_2$. Các quá trình này tỏa nhiệt hoặc cần nhiệt cao, không tự thực hiện tại nhà.
+
+**Công nghiệp silicate** sản xuất vật liệu từ nguyên liệu chứa silica và silicate như cát, đất sét và đá. Thủy tinh thường được chế tạo từ cát chứa silica cùng nguyên liệu khác. Gốm, sứ được tạo hình từ nguyên liệu phù hợp rồi nung. Xi măng được sản xuất từ đá vôi, đất sét và một số thành phần qua quy trình công nghiệp.
+
+Xi măng trộn với nước có thể đông cứng, được ứng dụng làm chất kết dính xây dựng. Khai thác đá và sản xuất vật liệu cần kiểm soát bụi, tiếng ồn, chất thải và phục hồi cảnh quan.
+**Ứng dụng của silicon và hợp chất.** Silicon tinh thể có tính bán dẫn nên dùng làm chip điện tử, vi mạch, pin mặt trời. Silica $SiO_2$ (cát thạch anh, thạch anh) dùng sản xuất thủy tinh, chất mài, khuôn đúc, sợi quang. Silicate là thành phần của đất sét, gốm, xi măng.
+**Các công đoạn chính.** Gốm, sứ: (1) khai thác và nghiền đất sét; (2) trộn nước, nhào kĩ; (3) tạo hình; (4) sấy khô; (5) tráng men; (6) nung ở nhiệt độ cao; (7) làm nguội. Thủy tinh: (1) nghiền, trộn cát, soda $Na_2CO_3$, đá vôi $CaCO_3$; (2) nấu chảy ở nhiệt độ rất cao, $Na_2CO_3+SiO_2\rightarrow Na_2SiO_3+CO_2$ và $CaCO_3+SiO_2\rightarrow CaSiO_3+CO_2$; (3) tạo hình (thổi, ép, kéo); (4) ủ và làm nguội dần để khỏi nứt. Xi măng: (1) nghiền đá vôi và đất sét; (2) trộn đều; (3) nung ở lò quay thành clinker; (4) làm nguội clinker; (5) nghiền clinker cùng một ít thạch cao thành bột xi măng.
+
+## Ví dụ
+**Ví dụ 1.** Nung calcium carbonate tạo những chất nào? Bước 1. Đọc phương trình phân hủy. Bước 2. Sản phẩm CaO và CO2.
+
+**Ví dụ 2.** Vì sao cần giảm bụi tại khu nghiền đá? Bước 1. Bụi phát tán ảnh hưởng không khí và sức khỏe. Bước 2. Cơ sở sản xuất cần thu gom, kiểm soát bụi bằng thiết bị phù hợp.
+**Ví dụ 3.** Vì sao cần ủ làm nguội dần sản phẩm thủy tinh? Bước 1. Làm nguội quá nhanh khiến bên ngoài co lại trước bên trong. Bước 2. Sinh ứng suất làm thủy tinh dễ nứt, vỡ nên phải làm nguội từ từ.
+
+## Dễ nhầm
+- Đá vôi là CaCO3 chủ yếu, vôi sống là CaO và vôi tôi là Ca(OH)2.
+
+## Tóm tắt
+- Đá vôi là nguyên liệu quan trọng.
+- Công nghiệp silicate tạo thủy tinh, gốm và xi măng.
+- Cần hạn chế ô nhiễm.
+
+CÂU HỎI
+1. Thành phần chính của đá vôi là gì?
+A. CaO
+B. CaCO3
+C. NaCl
+D. Si nguyên chất
+2. Khi nung CaCO3, khí nào thoát ra?
+A. O2
+B. H2
+C. CO2
+D. N2
+3. Nguyên liệu chứa silica thường dùng sản xuất gì?
+A. Thủy tinh
+B. Vải bông
+C. Protein
+D. Dầu ăn
+4. Vôi sống có công thức nào?
+A. CaCO3
+B. CaCl2
+C. Ca(OH)2
+D. CaO
+5. Silicon tinh thể thường được dùng làm gì?
+A. Làm dây điện đường dài
+B. Làm chip điện tử và pin mặt trời
+C. Làm thuốc nổ
+D. Làm đá vôi
+6. Trong sản xuất xi măng, sản phẩm nung gọi là gì, được nghiền cùng thạch cao?
+A. Clinker
+B. Thủy tinh lỏng
+C. Men sứ
+D. Vôi sống
+
+### khtn-9-2-lesson-35 (Khoa học tự nhiên 9: Khai thác nhiên liệu hoá thạch. Nguồn carbon. Chu trình carbon và sự ấm lên toàn cầu)
+## Mục tiêu
+- Mô tả các nguồn carbon và chu trình carbon.
+- Giải thích quan hệ giữa nhiên liệu hóa thạch và sự ấm lên toàn cầu.
+
+## Kiến thức cần nhớ
+Than đá, dầu mỏ và khí tự nhiên là nhiên liệu hóa thạch chứa carbon. Chúng được khai thác để sản xuất năng lượng và nguyên liệu. Nguồn carbon khác gồm CO2 trong khí quyển, carbonate trong đá, carbon hòa tan trong nước, chất hữu cơ trong đất và sinh vật.
+
+Trong **chu trình carbon**, thực vật hấp thụ CO2 khi quang hợp, chuyển carbon vào chất hữu cơ. Động vật lấy carbon qua thức ăn. Hô hấp, phân giải và cháy trả một phần carbon về môi trường. Đại dương cũng hấp thụ và giải phóng CO2. Một phần carbon được lưu giữ lâu trong đá, trầm tích hoặc nhiên liệu hóa thạch.
+
+Khi đốt nhiên liệu hóa thạch, carbon tích lũy lâu ngày được đưa nhanh vào khí quyển dưới dạng CO2. CO2 và các khí nhà kính khác hấp thụ một phần bức xạ nhiệt do Trái Đất phát ra. Nồng độ khí nhà kính tăng làm hiệu ứng nhà kính mạnh hơn, góp phần gây ấm lên toàn cầu.
+
+Giảm lãng phí điện, tăng hiệu quả năng lượng, bảo vệ rừng và sử dụng nguồn năng lượng ít phát thải giúp hạn chế lượng khí nhà kính.
+**Lợi ích và thực trạng của nhiên liệu hóa thạch.** Than, dầu, khí cung cấp phần lớn năng lượng cho điện, giao thông, công nghiệp và là nguyên liệu hóa chất; giá thường thấp, dễ dùng. Nhưng chúng hình thành qua hàng triệu năm trong khi con người khai thác rất nhanh, nên trữ lượng dễ khai thác giảm dần và có thể cạn kiệt.
+**Các dạng tồn tại của carbon**: đơn chất (kim cương, than chì, than), $CO_2$ trong khí quyển, muối carbonate trong đá vôi, hợp chất hữu cơ trong sinh vật và nhiên liệu hóa thạch.
+**Cháy than và hợp chất hữu cơ** tỏa nhiệt: $C+O_2\rightarrow CO_2$; $CH_4+2O_2\rightarrow CO_2+2H_2O$; hô hấp tế bào $C_6H_{12}O_6+6O_2\rightarrow6CO_2+6H_2O$ giải phóng năng lượng. Các phản ứng đó trả carbon về khí quyển, khép kín chu trình carbon.
+**Methane $CH_4$**: nguồn tự nhiên gồm đầm lầy, tiêu hóa của động vật nhai lại; nguồn nhân tạo gồm ruộng lúa nước, chăn nuôi gia súc, bãi rác chôn lấp, rò rỉ khi khai thác khí. Methane là khí nhà kính; trên cùng khối lượng giữ nhiệt mạnh hơn $CO_2$ nhiều lần nhưng tồn tại trong khí quyển ngắn hơn.
+**Mô hình hiệu ứng nhà kính**: đặt hai chai nhựa trong có nhiệt kế, một chai chứa không khí, chai kia chứa thêm $CO_2$ (tạo từ giấm và baking soda); chiếu đèn cùng khoảng cách. Kết quả thường là chai nhiều $CO_2$ nóng lên nhanh hơn một chút.
+**Bằng chứng và tác động**: nhiệt độ trung bình toàn cầu tăng; băng ở hai cực và núi tan; mực nước biển dâng; thiên tai (bão, hạn, nắng nóng) nhiều hơn. Trước mắt: mất mùa, xâm nhập mặn (như ở Đồng bằng sông Cửu Long). Lâu dài: ngập vùng ven biển, mất đa dạng sinh học.
+**Giảm khí thải $CO_2$**: ở Việt Nam, phát triển điện gió, điện mặt trời, trồng và bảo vệ rừng, dùng xe điện, tiết kiệm điện; Việt Nam đã cam kết đạt phát thải ròng bằng 0 vào năm 2050. Toàn cầu có Thỏa thuận Paris. **Trung hòa carbon** là cân bằng lượng phát thải với lượng hấp thụ hoặc bù trừ.
+
+## Ví dụ
+**Ví dụ 1.** Cây lấy carbon để tạo lá từ nguồn nào? Bước 1. Trong quang hợp, lá lấy CO2 từ không khí. Bước 2. Carbon trong CO2 được đưa vào chất hữu cơ.
+
+**Ví dụ 2.** Đốt than ảnh hưởng gì đến carbon khí quyển? Bước 1. Carbon trong than kết hợp oxygen. Bước 2. CO2 được phát thải, chuyển carbon từ kho địa chất sang khí quyển.
+**Ví dụ 3.** Đốt hoàn toàn 12 g than (coi là C nguyên chất). Tính khối lượng $CO_2$. Bước 1. $n_C=12:12=1$ mol nên $n_{CO_2}=1$ mol. Bước 2. $m=44$ g.
+
+## Dễ nhầm
+- Hiệu ứng nhà kính tự nhiên giúp Trái Đất giữ nhiệt; mức tăng quá mạnh gây ấm lên.
+
+## Tóm tắt
+- Carbon luân chuyển giữa nhiều kho chứa.
+- Cháy nhiên liệu hóa thạch giải phóng CO2.
+- Hạn chế phát thải để giảm tác động khí hậu.
+
+CÂU HỎI
+1. Quá trình nào hấp thụ CO2 để tạo chất hữu cơ?
+A. Hô hấp
+B. Quang hợp
+C. Cháy than
+D. Phân hủy
+2. Kho carbon địa chất nào bị khai thác làm nhiên liệu?
+A. Mây
+B. Nước mưa
+C. Than đá
+D. Khí oxygen
+3. Khí nhà kính phát thải khi đốt carbon hoàn toàn là gì?
+A. CO2
+B. H2
+C. He
+D. Ne
+4. Hành động nào có thể giảm phát thải?
+A. Đốt rác tùy ý
+B. Tăng lãng phí điện
+C. Chặt rừng bừa bãi
+D. Tiết kiệm điện và bảo vệ rừng
+5. Nguồn nào sau đây thải khí methane?
+A. Ruộng lúa nước và bãi rác
+B. Pin mặt trời
+C. Turbine gió
+D. Kính lúp
+6. Dạng đơn chất nào của carbon là rất cứng, được dùng làm trang sức và mũi khoan?
+A. Than chì
+B. Kim cương
+C. Than gỗ
+D. Muội than
+
+### khtn-9-2-lesson-36 (Khoa học tự nhiên 9: Khái quát về di truyền học)
+## Mục tiêu
+- Phân biệt di truyền và biến dị qua ví dụ.
+- Nhận biết khái niệm gene, allele, kiểu gene và kiểu hình.
+
+## Kiến thức cần nhớ
+Trong một gia đình hoặc một đàn vật nuôi, thế hệ con thường có nhiều đặc điểm giống bố mẹ nhưng vẫn có nét khác nhau. **Di truyền** là hiện tượng truyền đạt các đặc điểm của bố mẹ, tổ tiên cho thế hệ sau. **Biến dị** là hiện tượng các cá thể có sự khác nhau và con có thể khác bố mẹ.
+
+Gene là một đoạn DNA mang thông tin tạo sản phẩm có chức năng. Các dạng khác nhau của cùng một gene gọi là allele. Ở cơ thể lưỡng bội, nhiều gene có hai allele tương ứng. Kí hiệu A và a thường dùng minh họa hai allele.
+
+Kiểu gene là tổ hợp allele đang xét, ví dụ AA, Aa hoặc aa. Kiểu hình là đặc điểm quan sát được và chịu ảnh hưởng của kiểu gene, môi trường. Một cơ thể mang hai allele giống nhau được gọi là đồng hợp về gene đó; hai allele khác nhau là dị hợp.
+
+Di truyền học nghiên cứu các quy luật truyền đạt và biến đổi đặc điểm. Gregor Mendel đặt nền tảng qua nghiên cứu đậu Hà Lan, sử dụng phép lai có kiểm soát và thống kê số liệu.
+**Gene quy định di truyền và biến dị.** Gene mang thông tin quy định protein, từ đó quy định tính trạng. Con giống bố mẹ do nhận các gene từ bố mẹ; con khác bố mẹ do tổ hợp gene mới hoặc do đột biến. Gene là trung tâm của di truyền học vì liên quan trực tiếp tới việc lưu giữ, truyền đạt thông tin và biểu hiện tính trạng.
+**Các thuật ngữ**: **tính trạng** là đặc điểm hình thái, sinh lí của cơ thể (màu hoa, hình dạng hạt). **Cặp tính trạng tương phản** là hai trạng thái khác nhau của cùng một tính trạng (hạt vàng và hạt xanh). **Thuần chủng** là dòng có đặc điểm di truyền ổn định, thế hệ sau giống thế hệ trước khi tự thụ hoặc giao phối trong dòng. **Tính trạng trội** biểu hiện ở cơ thể dị hợp (F1), **tính trạng lặn** chỉ biểu hiện khi có hai allele lặn.
+**Ví dụ ở đậu Hà Lan**: hoa tím trội so với hoa trắng; hạt vàng trội so với hạt xanh; hạt trơn trội so với hạt nhăn; thân cao trội so với thân thấp.
+
+## Ví dụ
+**Ví dụ 1.** Cặp allele Bb thuộc loại nào? Bước 1. So sánh B và b. Bước 2. Hai allele khác nhau nên cơ thể dị hợp về gene xét.
+
+**Ví dụ 2.** Hai cây cùng giống nhưng được chăm sóc trong điều kiện khác nhau nên cao thấp khác nhau. Đây là gì? Bước 1. Chiều cao biểu hiện khác nhau. Bước 2. Đây là biến dị kiểu hình, có thể do môi trường.
+**Ví dụ 3.** Cây hoa tím và cây hoa trắng là cặp tính trạng nào? Bước 1. Cùng nói về màu hoa nhưng khác trạng thái. Bước 2. Đó là cặp tính trạng tương phản; hoa tím trội, hoa trắng lặn.
+
+## Dễ nhầm
+- Kiểu hình chịu ảnh hưởng của cả kiểu gene và điều kiện môi trường.
+
+## Tóm tắt
+- Di truyền truyền đạt đặc điểm qua thế hệ.
+- Biến dị tạo khác biệt giữa cá thể.
+- Gene và allele là các khái niệm quan trọng.
+
+CÂU HỎI
+1. Hai allele giống nhau ở một gene tạo kiểu gene nào?
+A. Dị hợp
+B. Đồng hợp
+C. Luôn mang đột biến
+D. Không có allele
+2. Đặc điểm quan sát được của sinh vật gọi là gì?
+A. Nucleotide
+B. Gene
+C. Kiểu hình
+D. Nhiễm sắc thể
+3. Người đặt nền tảng cho quy luật di truyền bằng nghiên cứu đậu Hà Lan là ai?
+A. Mendel
+B. Newton
+C. Ohm
+D. Archimedes
+4. Kiểu gene nào dị hợp?
+A. AA
+B. aa
+C. BB
+D. Aa
+5. Hai trạng thái khác nhau của cùng một tính trạng như hạt vàng và hạt xanh gọi là gì?
+A. Cặp tính trạng tương phản
+B. Hai gene khác nhau
+C. Hai nhiễm sắc thể
+D. Một cặp allele đồng hợp
+6. Dòng thuần chủng là dòng có đặc điểm nào?
+A. Luôn có nhiều allele khác nhau
+B. Thế hệ sau thường khác bố mẹ
+C. Chỉ có kiểu hình lặn
+D. Đặc điểm di truyền ổn định qua các thế hệ

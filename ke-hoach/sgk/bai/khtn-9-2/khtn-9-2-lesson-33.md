@@ -23,11 +23,15 @@ Các nguyên tố thường tồn tại trong hợp chất như oxide, silicate,
 Tài nguyên từ vỏ Trái Đất được sử dụng làm nguyên liệu sản xuất kim loại, vật liệu xây dựng, gốm và nhiều chất khác. Khai thác có thể làm thay đổi địa hình, sinh cảnh và chất lượng nước, không khí.
 
 Khoáng sản hình thành trong thời gian địa chất dài. Cần đánh giá trữ lượng, sử dụng tiết kiệm, tuyển chọn và chế biến hiệu quả, xử lí chất thải, phục hồi môi trường và tăng tái chế.
+**Hàm lượng các nguyên tố trong vỏ Trái Đất (phần trăm khối lượng, khoảng)**: oxygen 46%, silicon 28%, aluminium 8%, iron 5%, calcium 4%, sodium 2,8%, potassium 2,6%, magnesium 2,1%; các nguyên tố còn lại chiếm rất ít. Hai nguyên tố O và Si chiếm khoảng ba phần tư khối lượng vỏ.
+**Lợi ích kinh tế, xã hội của khai thác vỏ Trái Đất**: cung cấp nhiên liệu (than, dầu, khí); nguyên liệu kim loại; vật liệu xây dựng (đá, cát, xi măng); phân bón (apatit) cho nông nghiệp; tạo việc làm, xuất khẩu, thu ngân sách, phát triển hạ tầng. Nhưng phải cân bằng với bảo vệ môi trường.
+**Tiết kiệm và tái chế**: tái chế kim loại, thủy tinh, giấy giúp giảm khai thác tài nguyên, giảm rác, tiết kiệm năng lượng (tái chế nhôm cần ít năng lượng hơn rất nhiều so với luyện từ quặng).
 
 ## Ví dụ
 **Ví dụ 1.** Vì sao silicon phổ biến trong vỏ nhưng ít gặp ở dạng đơn chất? Bước 1. Silicon dễ có mặt trong hợp chất với oxygen. Bước 2. Nhiều đá chứa silicate và silica.
 
 **Ví dụ 2.** Tái chế thép có lợi gì với tài nguyên? Bước 1. Thu hồi sắt đã được sản xuất. Bước 2. Giảm nhu cầu khai thác quặng mới và giảm chất thải.
+**Ví dụ 3.** Một khối đá nặng 500 kg có oxygen chiếm khoảng 46% khối lượng. Tính khối lượng oxygen. Bước 1. $500\times\frac{46}{100}$. Bước 2. Kết quả khoảng 230 kg.
 
 ## Dễ nhầm
 - Đá có thể gồm nhiều khoáng vật; khoáng vật không đồng nghĩa mọi loại quặng đều có giá trị khai thác.
@@ -69,3 +73,19 @@ C. Phá thêm rừng
 D. Phục hồi môi trường phù hợp
 Đáp án: D
 Giải thích: Phục hồi giúp hạn chế tác động kéo dài.
+
+5. Nguyên tố nào chiếm khoảng 28% khối lượng vỏ Trái Đất?
+A. Silicon
+B. Oxygen
+C. Iron
+D. Calcium
+Đáp án: A
+Giải thích: Oxygen khoảng 46%, silicon khoảng 28%.
+
+6. Lợi ích nào của việc tái chế kim loại là đúng?
+A. Làm tăng nhu cầu khai thác quặng
+B. Giảm khai thác quặng và giảm rác thải
+C. Làm mất hết kim loại trong tự nhiên
+D. Chỉ tốn thêm năng lượng
+Đáp án: B
+Giải thích: Tái chế tận dụng kim loại đã có nên giảm nhu cầu khai thác mới.

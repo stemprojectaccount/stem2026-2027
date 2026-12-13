@@ -31,6 +31,23 @@ Em hãy thử nghĩ: vì sao cùng một công việc nhưng thu nhập ở nơi
 - Các bước thực hành: chọn địa phương, thu thập số liệu (tỉ lệ lao động, cơ cấu ngành, thu nhập), xử lí, nhận xét, viết báo cáo.
 - Khi trình bày cần nêu rõ nguồn số liệu và thời điểm thu thập.
 
+**Bảng số liệu minh hoạ về thu nhập theo vùng**
+Bảng dưới đây là số liệu minh hoạ đã làm tròn, dùng để luyện kĩ năng đọc và nhận xét, không phải số liệu thống kê chính thức. Đơn vị: triệu đồng/người/tháng.
+
+| Vùng | Thu nhập bình quân |
+|---|---|
+| Đông Nam Bộ | 6,0 |
+| Đồng bằng sông Hồng | 5,0 |
+| Đồng bằng sông Cửu Long | 4,2 |
+| Tây Nguyên | 3,5 |
+| Trung du và miền núi phía Bắc | 3,0 |
+
+**Cách đọc, so sánh, nhận xét có tính toán**
+- Đọc: nêu vùng cao nhất, vùng thấp nhất và số liệu của chúng.
+- So sánh: tính chênh lệch (phép trừ) hoặc tính gấp mấy lần (phép chia).
+- Tính trung bình: cộng các số rồi chia cho số vùng.
+- Nhận xét: nêu quy luật chung, rồi giải thích bằng nguyên nhân (công nghiệp, dịch vụ, hạ tầng, trình độ lao động).
+
 ## Ví dụ
 **Ví dụ 1.** Tìm hiểu việc làm ở một xã nông nghiệp.
 Bước 1. Xác định địa phương và thu thập số liệu về số người trong độ tuổi lao động, số hộ làm nông nghiệp, số hộ làm nghề khác.
@@ -42,6 +59,13 @@ Bước 4. Đề xuất: học nghề, phát triển nghề phụ, chuyển dị
 Bước 1. Chọn hai vùng có số liệu thu nhập bình quân đầu người.
 Bước 2. Lập bảng so sánh.
 Bước 3. Nêu nguyên nhân chênh lệch và nhận xét.
+
+**Ví dụ 3.** Dùng bảng minh hoạ, so sánh vùng cao nhất và thấp nhất.
+Bước 1. Vùng cao nhất là Đông Nam Bộ (6,0), vùng thấp nhất là Trung du và miền núi phía Bắc (3,0).
+Bước 2. Chênh lệch: 6,0 − 3,0 = 3,0 triệu đồng/người/tháng.
+Bước 3. Gấp: 6,0 : 3,0 = 2 lần.
+Bước 4. Trung bình 5 vùng: (6,0 + 5,0 + 4,2 + 3,5 + 3,0) : 5 = 21,7 : 5 = 4,34 triệu đồng.
+Nhận xét: thu nhập phân hoá rõ; vùng có công nghiệp, dịch vụ phát triển cao hơn vùng núi.
 
 ## Dễ nhầm
 - Nhầm thu nhập bình quân đầu người với tiền lương của một người lao động.
@@ -86,3 +110,19 @@ C. Bỏ qua phần nhận xét
 D. Chỉ dùng số liệu ước đoán
 Đáp án: B
 Giải thích: Số liệu phải có nguồn và thời điểm để báo cáo đáng tin cậy.
+
+5. Theo bảng minh hoạ, thu nhập của Đồng bằng sông Hồng hơn Tây Nguyên bao nhiêu?
+A. 0,8 triệu đồng
+B. 2,0 triệu đồng
+C. 1,5 triệu đồng
+D. 8,5 triệu đồng
+Đáp án: C
+Giải thích: 5,0 − 3,5 = 1,5 triệu đồng/người/tháng.
+
+6. Thu nhập ở Đông Nam Bộ cao hơn ở miền núi phía Bắc chủ yếu vì lí do nào?
+A. Không có mùa đông lạnh
+B. Diện tích rộng hơn mọi vùng khác
+C. Không có người dân tộc thiểu số
+D. Có nhiều công nghiệp, dịch vụ và đô thị lớn
+Đáp án: D
+Giải thích: Công nghiệp, dịch vụ phát triển tạo nhiều việc làm có thu nhập cao hơn.

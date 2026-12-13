@@ -1411,7 +1411,7 @@
   "notes": []
  },
  "sudia-9-1-lich-su-lesson-4": {
-  "hash": "d893b39ad223",
+  "hash": "ede0769a3b8e",
   "wrong": [],
   "notes": []
  },
@@ -1431,17 +1431,17 @@
   "notes": []
  },
  "sudia-9-1-lich-su-lesson-8": {
-  "hash": "4190f068f8c2",
+  "hash": "374d39bfca5c",
   "wrong": [],
   "notes": []
  },
  "sudia-9-1-dia-li-lesson-1": {
-  "hash": "cd3e8fc0adc3",
+  "hash": "0673e3ad8190",
   "wrong": [],
   "notes": []
  },
  "sudia-9-1-dia-li-lesson-2": {
-  "hash": "217b585d2286",
+  "hash": "5df633ce16c6",
   "wrong": [],
   "notes": []
  },
@@ -1985,7 +1985,7 @@
   "notes": []
  },
  "sudia-9-2-lich-su-lesson-10": {
-  "hash": "d329ff9ea5eb",
+  "hash": "d10c93b43e5b",
   "wrong": [],
   "notes": []
  },
@@ -1995,12 +1995,12 @@
   "notes": []
  },
  "sudia-9-2-lich-su-lesson-12": {
-  "hash": "7032a7177bba",
+  "hash": "2955fde23cff",
   "wrong": [],
   "notes": []
  },
  "sudia-9-2-lich-su-lesson-13": {
-  "hash": "b55aeee4722e",
+  "hash": "d32db011f97f",
   "wrong": [],
   "notes": []
  },
@@ -2247,11 +2247,9 @@
   "notes": []
  },
  "sudia-9-2-lich-su-lesson-20": {
-  "hash": "573c8044a9dc",
+  "hash": "ef40d6818919",
   "wrong": [],
-  "notes": [
-   "Từ ngày 1/7/2025, cả nước có 34 tỉnh, thành phố, không còn cấp huyện"
-  ]
+  "notes": []
  },
  "tin-7-1-lesson-4": {
   "hash": "b0d2c1c3d7ef",
@@ -2643,17 +2641,17 @@
   "notes": []
  },
  "sudia-9-2-dia-li-lesson-12": {
-  "hash": "6025134d91c4",
+  "hash": "e70bb89ee35a",
   "wrong": [],
   "notes": []
  },
  "sudia-9-2-dia-li-lesson-13": {
-  "hash": "48d1ad73eaba",
+  "hash": "ec755b81bee5",
   "wrong": [],
   "notes": []
  },
  "sudia-9-2-dia-li-lesson-14": {
-  "hash": "604a5d0b531a",
+  "hash": "107459f3b88b",
   "wrong": [],
   "notes": []
  },
@@ -2813,17 +2811,17 @@
   "notes": []
  },
  "sudia-9-1-dia-li-lesson-4": {
-  "hash": "786ae197e0ce",
+  "hash": "2f4274f714d4",
   "wrong": [],
   "notes": []
  },
  "sudia-9-1-dia-li-lesson-5": {
-  "hash": "ab0f07a8ba5a",
+  "hash": "47240fec895f",
   "wrong": [],
   "notes": []
  },
  "sudia-9-1-dia-li-lesson-6": {
-  "hash": "86989ac43144",
+  "hash": "2550cbe81b1d",
   "wrong": [],
   "notes": []
  },
@@ -2833,7 +2831,7 @@
   "notes": []
  },
  "sudia-9-1-dia-li-lesson-8": {
-  "hash": "880d512da40e",
+  "hash": "c00a27b3b58e",
   "wrong": [],
   "notes": []
  },
@@ -2843,12 +2841,12 @@
   "notes": []
  },
  "sudia-9-1-dia-li-lesson-10": {
-  "hash": "2e9177ccced3",
+  "hash": "b2cb211b8ac6",
   "wrong": [],
   "notes": []
  },
  "sudia-9-2-dia-li-lesson-19": {
-  "hash": "26820392664d",
+  "hash": "10dc8c7a68b2",
   "wrong": [],
   "notes": []
  },
@@ -2858,19 +2856,21 @@
   "notes": []
  },
  "sudia-9-2-dia-li-lesson-21": {
-  "hash": "07a533c6dc03",
+  "hash": "b11a6ced53fb",
   "wrong": [],
   "notes": []
  },
  "sudia-9-2-lien-mon-topic-1": {
-  "hash": "ec67001a19e6",
+  "hash": "4f688781a387",
   "wrong": [],
   "notes": []
  },
  "sudia-9-2-lien-mon-topic-3": {
-  "hash": "c1e80f976883",
+  "hash": "a0ead704b018",
   "wrong": [],
-  "notes": []
+  "notes": [
+   "Câu 2 phương án B có ký tự lạ \"Hiệpوة ước\" → sửa thành \"Hiệp ước\" (lỗi gõ, không đổi đáp án)"
+  ]
  },
  "tin-7-2-lesson-13": {
   "hash": "2ca0993c7ef4",
@@ -3028,13 +3028,20 @@
   "notes": []
  },
  "sudia-9-2-dia-li-lesson-16": {
-  "hash": "814dd717935e",
+  "hash": "ff2e82482f4c",
   "wrong": [],
   "notes": []
  },
  "sudia-9-2-dia-li-lesson-17": {
-  "hash": "7c7cf384ee6e",
-  "wrong": [],
+  "hash": "32bc1d90d32a",
+  "wrong": [
+   {
+    "n": 1,
+    "key": "B",
+    "other": "X",
+    "why": "Câu 1 \"Vùng Đông Nam Bộ gồm bao nhiêu tỉnh, thành phố?\" các đáp án 5/6/7/8 không có 3, mà bài nói từ 1-7-2025 vùng gồm 3 tỉnh, thành (6 là số trước sắp xếp) → sửa đề thành \"Trước khi sắp xếp ... gồm bao nhiêu\" (đáp án B) hoặc thêm phương án 3"
+   }
+  ],
   "notes": []
  },
  "van-6-1-item-039": {
@@ -4569,157 +4576,164 @@
   "notes": []
  },
  "khtn-9-1-lesson-1": {
-  "hash": "7dac7ef5e232",
+  "hash": "c2be8c4c1230",
   "wrong": [],
   "notes": []
  },
  "khtn-9-1-lesson-2": {
-  "hash": "3dc963a20ea3",
-  "wrong": [],
+  "hash": "eb7d9cb17bc9",
+  "wrong": [
+   {
+    "n": 3,
+    "key": "D",
+    "other": "B",
+    "why": ""
+   }
+  ],
   "notes": []
  },
  "khtn-9-1-lesson-3": {
-  "hash": "396344b75684",
+  "hash": "cb33778f0b4d",
   "wrong": [],
   "notes": []
  },
  "khtn-9-1-lesson-4": {
-  "hash": "45c81d4a8723",
+  "hash": "ff7b2822c789",
   "wrong": [],
   "notes": []
  },
  "khtn-9-1-lesson-5": {
-  "hash": "0cab8010b7c2",
+  "hash": "ad21fa7ecebc",
   "wrong": [],
   "notes": []
  },
  "khtn-9-1-lesson-6": {
-  "hash": "4f37674386d7",
+  "hash": "20ca7d8e8849",
   "wrong": [],
   "notes": []
  },
  "khtn-9-1-lesson-7": {
-  "hash": "e0e0452abfca",
+  "hash": "73ce4e272787",
   "wrong": [],
   "notes": []
  },
  "khtn-9-1-lesson-8": {
-  "hash": "c2827d403b10",
+  "hash": "6173620cf174",
   "wrong": [],
   "notes": []
  },
  "khtn-9-1-lesson-9": {
-  "hash": "d6b080e9865e",
+  "hash": "e21e4bc2d75c",
   "wrong": [],
   "notes": []
  },
  "khtn-9-1-lesson-10": {
-  "hash": "712f9e3742e9",
+  "hash": "502105a8831c",
   "wrong": [],
   "notes": []
  },
  "khtn-9-1-lesson-11": {
-  "hash": "aab05a779d55",
+  "hash": "d2f5887ea09d",
   "wrong": [],
   "notes": []
  },
  "khtn-9-1-lesson-12": {
-  "hash": "3632c5e0fb16",
+  "hash": "fc6a96ce0d73",
   "wrong": [],
   "notes": []
  },
  "khtn-9-1-lesson-13": {
-  "hash": "14770416370e",
+  "hash": "ffb744056083",
   "wrong": [],
   "notes": []
  },
  "khtn-9-1-lesson-14": {
-  "hash": "3784f77d4b03",
+  "hash": "587585f8e86e",
   "wrong": [],
   "notes": []
  },
  "khtn-9-1-lesson-15": {
-  "hash": "643c7d0b10ff",
+  "hash": "e994979154ec",
   "wrong": [],
   "notes": []
  },
  "khtn-9-1-lesson-16": {
-  "hash": "625f23d70531",
+  "hash": "cfc85ea2a306",
   "wrong": [],
   "notes": []
  },
  "khtn-9-1-lesson-17": {
-  "hash": "2a618305438c",
+  "hash": "d76d011df93d",
   "wrong": [],
   "notes": []
  },
  "khtn-9-1-lesson-18": {
-  "hash": "b896896c65e5",
+  "hash": "d45b4d63d063",
   "wrong": [],
   "notes": []
  },
  "khtn-9-1-lesson-19": {
-  "hash": "94df898ec227",
+  "hash": "b80e45dc8ca2",
   "wrong": [],
   "notes": []
  },
  "khtn-9-1-lesson-20": {
-  "hash": "0176a963bbec",
+  "hash": "0828cc978936",
   "wrong": [],
   "notes": []
  },
  "khtn-9-1-lesson-21": {
-  "hash": "ca37f677ac84",
+  "hash": "856b4729db65",
   "wrong": [],
   "notes": []
  },
  "khtn-9-1-lesson-22": {
-  "hash": "cad5c3dd7ada",
+  "hash": "0a9a95d07b6c",
   "wrong": [],
   "notes": []
  },
  "khtn-9-1-lesson-23": {
-  "hash": "a77afceac351",
+  "hash": "d87397660bad",
   "wrong": [],
   "notes": []
  },
  "khtn-9-1-lesson-24": {
-  "hash": "100e2fc471bf",
+  "hash": "58198e380dd3",
   "wrong": [],
   "notes": []
  },
  "khtn-9-2-lesson-25": {
-  "hash": "0ec94a5b66a8",
+  "hash": "6d55d92857db",
   "wrong": [],
   "notes": []
  },
  "khtn-9-2-lesson-26": {
-  "hash": "50a77e29f7d0",
+  "hash": "df15c9c9e38a",
   "wrong": [],
   "notes": []
  },
  "khtn-9-2-lesson-27": {
-  "hash": "206298df83d8",
+  "hash": "f68abd0b57d0",
   "wrong": [],
   "notes": []
  },
  "khtn-9-2-lesson-28": {
-  "hash": "37df3351a1fb",
+  "hash": "96c045665387",
   "wrong": [],
   "notes": []
  },
  "khtn-9-2-lesson-29": {
-  "hash": "f9baef77425f",
+  "hash": "da6aa565d469",
   "wrong": [],
   "notes": []
  },
  "khtn-9-2-lesson-30": {
-  "hash": "10f108a430ef",
+  "hash": "ce7192ced213",
   "wrong": [],
   "notes": []
  },
  "khtn-9-2-lesson-31": {
-  "hash": "6ad845d454d8",
+  "hash": "1bd033337a0b",
   "wrong": [],
   "notes": []
  },
@@ -4834,102 +4848,102 @@
   "notes": []
  },
  "khtn-9-2-lesson-32": {
-  "hash": "c2c9fe367056",
+  "hash": "f57f781f3eba",
   "wrong": [],
   "notes": []
  },
  "khtn-9-2-lesson-33": {
-  "hash": "92116cb1df0e",
+  "hash": "45ce4dbb30df",
   "wrong": [],
   "notes": []
  },
  "khtn-9-2-lesson-34": {
-  "hash": "d1482b4d311a",
+  "hash": "f3d76a0f657e",
   "wrong": [],
   "notes": []
  },
  "khtn-9-2-lesson-35": {
-  "hash": "ede8d1e670ef",
+  "hash": "f8bdd0dff92e",
   "wrong": [],
   "notes": []
  },
  "khtn-9-2-lesson-36": {
-  "hash": "3da8739057a0",
+  "hash": "4aba201556d0",
   "wrong": [],
   "notes": []
  },
  "khtn-9-2-lesson-37": {
-  "hash": "250893318f40",
+  "hash": "f5bdc4110be3",
   "wrong": [],
   "notes": []
  },
  "khtn-9-2-lesson-38": {
-  "hash": "dbe25eddfe9b",
+  "hash": "1372e9d32d8e",
   "wrong": [],
   "notes": []
  },
  "khtn-9-2-lesson-39": {
-  "hash": "fa9b0b33cd6c",
+  "hash": "327a442b8ddb",
   "wrong": [],
   "notes": []
  },
  "khtn-9-2-lesson-40": {
-  "hash": "f6ecd5a70c15",
+  "hash": "56995981a137",
   "wrong": [],
   "notes": []
  },
  "khtn-9-2-lesson-41": {
-  "hash": "6b2c42ff561c",
+  "hash": "c9aad6e8a88b",
   "wrong": [],
   "notes": []
  },
  "khtn-9-2-lesson-42": {
-  "hash": "7209d5a27df7",
+  "hash": "c19c474863a7",
   "wrong": [],
   "notes": []
  },
  "khtn-9-2-lesson-43": {
-  "hash": "e1d2f2faa1e3",
+  "hash": "6436c9c5fdb4",
   "wrong": [],
   "notes": []
  },
  "khtn-9-2-lesson-44": {
-  "hash": "64877bb78820",
+  "hash": "b73e6f7bcb3b",
   "wrong": [],
   "notes": []
  },
  "khtn-9-2-lesson-45": {
-  "hash": "f65602494da7",
+  "hash": "1d101dae627b",
   "wrong": [],
   "notes": []
  },
  "khtn-9-2-lesson-46": {
-  "hash": "4e4baaecffef",
+  "hash": "1e3648cee752",
   "wrong": [],
   "notes": []
  },
  "khtn-9-2-lesson-47": {
-  "hash": "c94e097f35aa",
+  "hash": "42cb9d759b15",
   "wrong": [],
   "notes": []
  },
  "khtn-9-2-lesson-48": {
-  "hash": "836b52542001",
+  "hash": "bc1eb5fc5e7a",
   "wrong": [],
   "notes": []
  },
  "khtn-9-2-lesson-49": {
-  "hash": "99047f33b9bb",
+  "hash": "7fec471ba446",
   "wrong": [],
   "notes": []
  },
  "khtn-9-2-lesson-50": {
-  "hash": "9e6de4dfb517",
+  "hash": "c346fc35a33c",
   "wrong": [],
   "notes": []
  },
  "khtn-9-2-lesson-51": {
-  "hash": "a876dc31ac6a",
+  "hash": "0f1c8721174d",
   "wrong": [],
   "notes": []
  },
@@ -5339,6 +5353,18 @@
  "toan-9-2-lesson-21": {
   "hash": "cf623a898b65",
   "wrong": [],
+  "notes": []
+ },
+ "sudia-9-2-lien-mon-topic-2": {
+  "hash": "ede6dac47a16",
+  "wrong": [
+   {
+    "n": 3,
+    "key": "C",
+    "other": "B",
+    "why": ""
+   }
+  ],
   "notes": []
  }
 }

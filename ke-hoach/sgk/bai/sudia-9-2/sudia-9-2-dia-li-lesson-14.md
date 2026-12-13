@@ -42,6 +42,24 @@ Tháng 6, nhiều bạn ở Nghệ An, Hà Tĩnh tan học dưới cơn gió nó
 
 **Dân cư.** Đồng bằng ven biển phía đông đông dân, chủ yếu là người Kinh. Miền núi phía tây thưa dân, có các dân tộc như Thái, Mường, Bru – Vân Kiều, Tà Ôi.
 
+**Giải thích phân bố dân cư**
+- Đồng bằng ven biển đông dân vì đất phù sa, đủ nước, trồng lúa tốt, có nhiều việc làm, giao thông thuận lợi.
+- Miền núi phía tây thưa dân vì địa hình dốc, đất xấu, đi lại khó, ít việc làm.
+- Ví dụ số liệu năm 2019 (làm tròn, theo tỉnh cũ): Thanh Hoá khoảng 330 người/km²; Nghệ An khoảng 200 người/km², vì có nhiều huyện miền núi rất thưa dân.
+
+**Phát triển và phân bố kinh tế**
+| Ngành | Phân bố chính | Ghi chú |
+|---|---|---|
+| Nông nghiệp | Lúa, lạc ở đồng bằng ven biển; chè, cà phê ở vùng gò đồi, miền núi | Bị bão, lũ, hạn hán ảnh hưởng |
+| Lâm nghiệp | Trồng rừng ở miền núi phía tây | Giữ nước, giữ đất |
+| Công nghiệp | Lọc hoá dầu và xi măng ở Nghi Sơn, thép ở Vũng Áng, thuỷ điện ở Nghệ An | Tập trung ven biển |
+
+**Kinh tế biển**
+- Thuỷ sản: đánh bắt gần bờ và xa bờ; nuôi tôm, cá ở đầm phá (như Tam Giang – Cầu Hai ở Huế) và ven biển.
+- Cảng biển: Nghi Sơn, Cửa Lò, Vũng Áng, Chân Mây (Lăng Cô).
+- Du lịch biển: Sầm Sơn, Cửa Lò, Lăng Cô.
+- Khó khăn: bão, lũ; thiếu tàu lớn đánh bắt xa bờ; ô nhiễm môi trường biển (như sự cố môi trường biển năm 2016 ở một số tỉnh miền Trung).
+
 ## Ví dụ
 **Ví dụ 1.** Giải thích vì sao có gió Tây khô nóng ở Bắc Trung Bộ.
 Bước 1. Đầu mùa hạ, gió từ phía tây nam mang hơi ẩm thổi tới dãy Trường Sơn.
@@ -50,6 +68,16 @@ Bước 3. Khi vượt núi xuống sườn phía đông, không khí đã mất
 
 **Ví dụ 2.** Vì sao người ta gọi cách phát triển của vùng là kết hợp nông, lâm, ngư nghiệp?
 Trả lời: Một địa phương có thể có cả núi, đồng bằng và biển. Trồng rừng ở phía tây giữ nước cho ruộng ở giữa, rừng ven biển chắn cát cho làng và ao tôm. Các hoạt động hỗ trợ nhau.
+
+**Ví dụ 3.** Một huyện miền núi rộng 1 000 km² có 25 000 người; một huyện đồng bằng rộng 200 km² có 150 000 người. So sánh mật độ.
+Bước 1. Huyện núi: 25 000 : 1 000 = 25 người/km².
+Bước 2. Huyện đồng bằng: 150 000 : 200 = 750 người/km².
+Bước 3. 750 : 25 = 30 lần. Đồng bằng đông dân vì đất tốt, nhiều việc làm; miền núi thưa vì địa hình khó.
+
+**Ví dụ 4.** Phân tích ngành công nghiệp ven biển của vùng.
+Bước 1. Xác định ngành: lọc hoá dầu, thép, xi măng ở các khu kinh tế ven biển.
+Bước 2. Nguyên nhân: có cảng nước sâu để nhập nguyên liệu và xuất hàng.
+Bước 3. Kết luận: công nghiệp gắn với cảng biển, giúp vùng thu hút vốn.
 
 ## Dễ nhầm
 - Gió Tây khô nóng xuất hiện vào mùa hạ, không phải mùa đông.
@@ -92,3 +120,27 @@ C. Để chắn gió, chắn cát, bảo vệ làng và đồng ruộng
 D. Để ngăn không cho tàu thuyền đi vào cảng biển
 Đáp án: C
 Giải thích: Ven biển có nhiều cồn cát, gió mạnh làm cát bay vào nhà và ruộng. Rừng phi lao giữ cát lại.
+
+5. Vì sao đồng bằng ven biển Bắc Trung Bộ đông dân hơn miền núi phía tây?
+A. Vì có đất phù sa, đủ nước và nhiều việc làm
+B. Vì có nhiều núi cao
+C. Vì không có bão
+D. Vì không có biển
+Đáp án: A
+Giải thích: Đồng bằng thuận lợi trồng lúa, giao thông và việc làm.
+
+6. Khu kinh tế nào dưới đây có cảng nước sâu ở vùng Bắc Trung Bộ?
+A. Cần Giờ
+B. Phú Quốc
+C. Cam Ranh
+D. Nghi Sơn
+Đáp án: D
+Giải thích: Nghi Sơn (Thanh Hoá) có cảng nước sâu và các ngành công nghiệp lớn.
+
+7. Khó khăn nào ảnh hưởng đến kinh tế biển Bắc Trung Bộ?
+A. Không có bờ biển
+B. Bão và ô nhiễm môi trường biển
+C. Thiếu ánh nắng
+D. Không có cảng
+Đáp án: B
+Giải thích: Bão và ô nhiễm làm giảm hiệu quả khai thác, nuôi trồng và du lịch.

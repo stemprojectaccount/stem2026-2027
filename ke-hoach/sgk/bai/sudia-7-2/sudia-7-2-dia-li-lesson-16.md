@@ -1,6 +1,7 @@
 ---
 id: sudia-7-2-dia-li-lesson-16
 title: Đặc điểm tự nhiên Trung và Nam Mỹ
+checked: yes
 nguon: gemini
 timanh: South America landscape; Andes mountains nature
 images:
@@ -33,7 +34,7 @@ Bước 1. Nhận diện các khu vực địa hình chính gồm núi trẻ An-
 Bước 2. Xác định hệ thống núi trẻ An-đét chạy dọc bờ biển phía tây là dạng địa hình hiểm trở nhất.
 
 ## Dễ nhầm
-- Nhầm lẫn giữa vị trí của các đồng bằng lớn như đồng bằng Ô-ri-nô-cô, đồng bằng A-ma-dôn và đồng bằng La Pลา-ta.
+- Nhầm lẫn giữa vị trí của các đồng bằng lớn như đồng bằng Ô-ri-nô-cô, đồng bằng A-ma-dôn và đồng bằng La Pla-ta.
 
 ## Tóm tắt
 - Địa hình Trung và Nam Mỹ chia thành ba khu vực gồm núi An-đét, các đồng bằng ở giữa và sơn nguyên ở phía đông.
@@ -61,7 +62,7 @@ Giải thích: Do nằm chủ yếu hai bên đường xích đạo và chí tuy
 A. Sông Mi-xi-xi-pi
 B. Sông Ô-ri-nô-cô
 C. Sông A-ma-dôn
-D. Sông La Pลา-ta
+D. Sông La Pla-ta
 Đáp án: C
 Giải thích: Sông A-ma-dôn sở hữu lưu vực lớn nhất thế giới cùng với diện tích rừng mưa nhiệt đới phong phú bậc nhất.
 

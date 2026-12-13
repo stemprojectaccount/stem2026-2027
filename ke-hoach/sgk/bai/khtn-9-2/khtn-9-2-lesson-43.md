@@ -23,11 +23,17 @@ sources:
 Khi thụ tinh, hai giao tử n kết hợp tạo hợp tử 2n. Nhờ giảm phân và thụ tinh, bộ NST của loài sinh sản hữu tính được duy trì qua các thế hệ.
 
 Ở động vật, bốn sản phẩm giảm phân có thể có số phận khác nhau tùy loại tế bào tạo giao tử.
+**Các kì của nguyên phân** (tế bào 2n): kì đầu (NST kép co xoắn, màng nhân tiêu biến), kì giữa (NST kép xếp thành một hàng ở mặt phẳng xích đạo), kì sau (hai chromatid tách, di chuyển về hai cực), kì cuối (hình thành hai nhân, tế bào chất chia đôi). Sơ đồ: $2n$ (đã nhân đôi) → kì giữa (một hàng) → kì sau (hai nhóm) → 2 tế bào $2n$.
+**Các kì của giảm phân.** Lần I: kì đầu I (các NST tương đồng tiếp hợp, có thể trao đổi chéo), kì giữa I (các cặp tương đồng xếp hai hàng), kì sau I (từng NST kép trong cặp phân li về hai cực), kì cuối I tạo hai tế bào $n$ (NST kép). Lần II giống nguyên phân: kì giữa II xếp một hàng, kì sau II chromatid tách. Sơ đồ: $2n\rightarrow2$ tế bào $n$ kép $\rightarrow4$ tế bào $n$ đơn.
+**Bảng so sánh**: nguyên phân – một lần phân chia, 2 tế bào con, bộ NST $2n$, di truyền ổn định, giúp sinh trưởng, thay thế tế bào, sinh sản vô tính. Giảm phân – hai lần phân chia, 4 tế bào con, bộ NST $n$, tạo biến dị tổ hợp, tạo giao tử cho sinh sản hữu tính.
+**Biến dị tổ hợp qua giảm phân và thụ tinh (lai hai cặp gene)**: cơ thể AaBb giảm phân cho 4 loại giao tử AB, Ab, aB, ab; mỗi loại 25%. Khi AaBb $\times$ AaBb, thụ tinh tạo $4\times4=16$ tổ hợp, xuất hiện kiểu hình mới như vàng nhăn, xanh trơn khác bố mẹ AABB và aabb.
+**Ứng dụng**: nguyên phân – giâm cành, chiết cành, ghép cành, nuôi cấy mô để nhân giống nhanh; giảm phân và thụ tinh – lai tạo giống mới có tổ hợp tính trạng mong muốn.
 
 ## Ví dụ
 **Ví dụ 1.** Một tế bào 2n bằng 10 nguyên phân một lần. Kết quả? Bước 1. Nguyên phân tạo hai tế bào con. Bước 2. Mỗi tế bào con có 10 NST.
 
 **Ví dụ 2.** Tế bào 2n bằng 10 hoàn thành giảm phân bình thường. Mỗi sản phẩm có bao nhiêu NST? Bước 1. Giảm phân làm giảm một nửa bộ NST. Bước 2. Mỗi sản phẩm có 5 NST.
+**Ví dụ 3.** Một tế bào nguyên phân liên tiếp 3 lần. Tính số tế bào con. Bước 1. Sau mỗi lần số tế bào gấp đôi. Bước 2. $2^3=8$ tế bào.
 
 ## Dễ nhầm
 - Giảm phân có hai lần phân chia nhưng NST chỉ nhân đôi một lần trước đó.
@@ -69,3 +75,19 @@ C. 4n
 D. 2n
 Đáp án: D
 Giải thích: Hợp tử nhận n từ mỗi giao tử.
+
+5. Hình thức nào dựa trên nguyên phân để nhân nhanh giống cây?
+A. Lai hữu tính giữa hai giống
+B. Nuôi cấy mô và giâm cành
+C. Tạo giao tử bằng giảm phân
+D. Thụ tinh nhân tạo
+Đáp án: B
+Giải thích: Nuôi cấy mô, giâm cành tạo cây con từ tế bào cơ thể bằng nguyên phân.
+
+6. Cơ thể AaBb giảm phân bình thường (phân li độc lập) tạo bao nhiêu loại giao tử?
+A. 2
+B. 3
+C. 6
+D. 4
+Đáp án: D
+Giải thích: Có bốn loại giao tử AB, Ab, aB và ab.

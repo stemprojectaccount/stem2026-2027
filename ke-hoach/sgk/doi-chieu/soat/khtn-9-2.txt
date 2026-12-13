@@ -1,0 +1,769 @@
+### khtn-9-1-lesson-13 (Khoa học tự nhiên 9: Năng lượng của dòng điện và công suất điện)
+## Mục tiêu
+- Tính năng lượng dòng điện và công suất điện.
+- Đổi đơn vị Wh, kWh và J trong tình huống sử dụng điện.
+
+## Kiến thức cần nhớ
+Dòng điện có năng lượng và có thể làm đèn sáng, động cơ quay hoặc vật nóng lên. Với thiết bị có hiệu điện thế U và cường độ I không đổi, **công suất điện** là $P=UI$. Điện năng tiêu thụ trong thời gian t tính bằng $A=Pt=UIt$. Dùng V, A, s thì P tính bằng W, A tính bằng J.
+
+Với điện trở thuần, áp dụng định luật Ohm được $P=I^2R=U^2/R$. Tùy dữ kiện, chọn công thức thích hợp và dùng đúng đơn vị.
+
+Công tơ đo điện năng thường dùng kWh. Một Wh bằng 3600 J, một kWh bằng $3{,}6\times10^6$ J. Thiết bị 1000 W hoạt động trong 1 giờ tiêu thụ 1 kWh. Công suất ghi trên thiết bị cho biết công suất định mức khi hoạt động đúng điều kiện quy định. Có thể giảm tiêu thụ điện bằng cách tắt thiết bị không cần thiết.
+**Định mức thiết bị.** Nhãn "220 V – 75 W" cho biết khi dùng đúng 220 V, công suất là 75 W. Điện trở của đèn $R=U^2/P=220^2:75\approx645$ ohm. Nếu chỉ cấp 110 V, công suất giảm còn một phần tư: $P=110^2:645\approx18{,}8$ W nên đèn tối đi. Dùng thiết bị với hiệu điện thế cao hơn định mức có thể làm cháy hỏng.
+**Nhiệt lượng toả ra trên điện trở** (định luật Joule): $Q=I^2Rt$, với Q tính bằng J khi I tính bằng A, R bằng ohm, t bằng s. Đây là cơ sở của ấm điện, bàn là; cũng là lí do dây dẫn quá mảnh bị nóng khi dòng lớn.
+**Tính tiền điện**: điện năng tiêu thụ (kWh) nhân giá điện của từng bậc theo bảng giá hiện hành; bài này chỉ cần tính kWh.
+
+## Ví dụ
+**Ví dụ 1.** Thiết bị được cung cấp 12 V và dòng 0,5 A. Tính công suất. Bước 1. Dùng $P=UI$. Bước 2. $P=12\times0{,}5=6$ W.
+
+**Ví dụ 2.** Đèn 20 W bật trong 5 giờ. Tính điện năng theo kWh. Bước 1. Đổi 20 W thành 0,02 kW. Bước 2. $A=0{,}02\times5=0{,}1$ kWh.
+**Ví dụ 3.** Bếp điện 220 V – 1000 W dùng 3 giờ mỗi ngày trong 30 ngày. Tính điện năng. Bước 1. Mỗi ngày $1\times3=3$ kWh. Bước 2. 30 ngày được $3\times30=90$ kWh.
+**Ví dụ 4.** Dòng 2 A chạy qua điện trở 50 ohm trong 10 phút. Tính nhiệt lượng. Bước 1. Đổi $t=600$ s. Bước 2. $Q=2^2\times50\times600=120\,000$ J, tức 120 kJ.
+
+## Dễ nhầm
+- kWh đo năng lượng; kW đo công suất.
+
+## Tóm tắt
+- Công suất bằng tích U và I.
+- Điện năng bằng công suất nhân thời gian.
+- Đổi thời gian tương ứng với đơn vị năng lượng.
+
+CÂU HỎI
+1. Thiết bị 24 V có dòng 2 A, công suất bằng bao nhiêu?
+A. 12 W
+B. 26 W
+C. 48 W
+D. 22 W
+2. Máy 500 W chạy 2 giờ tiêu thụ bao nhiêu?
+A. 1 kWh
+B. 1000 kWh
+C. 0,25 kWh
+D. 2,5 kWh
+3. 1 kWh bằng bao nhiêu J?
+A. 3600
+B. 1000
+C. 60
+D. 3600000
+4. Điện trở 8 ohm có dòng 0,5 A. Công suất bằng bao nhiêu?
+A. 4 W
+B. 2 W
+C. 8 W
+D. 16 W
+5. Bếp điện 220 V – 1000 W hoạt động liên tục 3 giờ. Điện năng tiêu thụ là bao nhiêu?
+A. 0,33 kWh
+B. 1000 kWh
+C. 30 kWh
+D. 3 kWh
+6. Dòng 2 A chạy qua điện trở 50 ohm trong 10 phút. Nhiệt lượng toả ra là bao nhiêu?
+A. 200 J
+B. 12 000 J
+C. 120 000 J
+D. 1 200 000 J
+
+### khtn-9-1-lesson-14 (Khoa học tự nhiên 9: Cảm ứng điện từ. Nguyên tắc tạo ra dòng điện xoay chiều)
+## Mục tiêu
+- Nhận biết điều kiện xuất hiện dòng điện cảm ứng.
+- Giải thích nguyên tắc tạo dòng điện xoay chiều.
+
+## Kiến thức cần nhớ
+Đưa một cực của nam châm lại gần cuộn dây dẫn kín nối với đồng hồ đo điện. Kim có thể lệch, cho thấy trong cuộn dây xuất hiện dòng điện. Khi nam châm đứng yên so với cuộn dây và từ trường không đổi, kim trở về vạch 0. Rút nam châm ra, kim lệch theo chiều ngược lại.
+
+**Hiện tượng cảm ứng điện từ** xảy ra khi số đường sức từ xuyên qua tiết diện cuộn dây kín biến thiên, làm xuất hiện dòng điện cảm ứng. Có thể làm thay đổi số đường sức bằng cách di chuyển nam châm hoặc quay cuộn dây trong từ trường.
+
+Dòng điện xoay chiều có chiều luân phiên thay đổi. Nếu cuộn dây hoặc nam châm quay liên tục với cách bố trí thích hợp, số đường sức từ qua cuộn dây luân phiên tăng và giảm. Dòng điện cảm ứng cũng đổi chiều tuần hoàn. Máy phát điện xoay chiều dựa trên nguyên tắc này.
+
+Mô hình thực hành chỉ dùng thiết bị giáo viên cung cấp, không thao tác trên nguồn điện lưới.
+**Thí nghiệm cảm ứng điện từ.** Dụng cụ: cuộn dây nhiều vòng, nam châm thẳng, điện kế (hoặc LED nối cuộn dây), dây nối. Các bước: (1) nối hai đầu cuộn dây vào điện kế thành mạch kín; (2) đưa nhanh cực bắc nam châm vào cuộn dây rồi quan sát kim; (3) giữ nam châm đứng yên trong cuộn; (4) rút nam châm ra; (5) lặp lại với tốc độ chậm hơn. Hiện tượng: kim lệch khi nam châm chuyển động, trở về 0 khi đứng yên, lệch ngược chiều khi rút ra; chuyển động nhanh làm kim lệch nhiều hơn. Kết luận: dòng điện cảm ứng xuất hiện khi số đường sức từ qua cuộn dây kín biến thiên.
+**Các cách làm số đường sức biến thiên**: đưa nam châm lại gần hoặc ra xa cuộn dây; đưa cuộn dây lại gần hoặc ra xa nam châm; quay nam châm gần cuộn dây; quay cuộn dây trong từ trường; đóng, ngắt dòng điện của nam châm điện đặt trong cuộn dây.
+**Mô hình máy phát điện xoay chiều.** Khung dây quay giữa hai cực N và S của nam châm. Mỗi nửa vòng quay, số đường sức qua khung đổi từ tăng sang giảm, dòng đổi chiều; một vòng quay đổi chiều hai lần. Đồ thị cường độ dòng điện theo thời gian có dạng đường hình sin, giá trị lúc dương lúc âm, cắt trục thời gian đều đặn. Điện lưới ở Việt Nam có tần số 50 Hz, tức 50 chu kì mỗi giây (dòng đổi chiều 100 lần mỗi giây).
+
+## Ví dụ
+**Ví dụ 1.** Giữ nam châm cố định rồi đưa cuộn dây lại gần. Kim đồng hồ có lệch không? Bước 1. Sự chuyển động tương đối làm thay đổi số đường sức qua cuộn. Bước 2. Có thể xuất hiện dòng cảm ứng khi mạch kín.
+
+**Ví dụ 2.** Vì sao kim lệch ngược chiều lúc rút nam châm? Bước 1. So với lúc đưa vào, số đường sức qua cuộn dây biến thiên theo chiều ngược. Bước 2. Dòng điện cảm ứng đổi chiều.
+**Ví dụ 3.** Dòng điện xoay chiều tần số 50 Hz. Tính chu kì và số lần đổi chiều trong 1 s. Bước 1. $T=1:50=0{,}02$ s. Bước 2. Mỗi chu kì đổi chiều 2 lần nên một giây đổi chiều $50\times2=100$ lần.
+
+## Dễ nhầm
+- Có nam châm gần cuộn chưa đủ. Số đường sức xuyên qua tiết diện cuộn phải biến thiên.
+
+## Tóm tắt
+- Biến thiên từ trường qua cuộn kín tạo dòng cảm ứng.
+- Đổi chiều biến thiên làm dòng đổi chiều.
+- Máy phát xoay chiều sử dụng cảm ứng điện từ.
+
+CÂU HỎI
+1. Khi nam châm đứng yên cạnh cuộn kín, từ trường không đổi, dòng cảm ứng ổn định bằng bao nhiêu?
+A. 0
+B. Luôn 1 A
+C. Tăng mãi
+D. Không xác định do điện trở
+2. Khi nào có thể tạo dòng cảm ứng?
+A. Giữ nguyên mọi vật
+B. Dịch nam châm vào cuộn dây kín
+C. Tháo đồng hồ khỏi mạch và ngắt mạch
+D. Để xa cuộn mọi nam châm
+3. Dòng xoay chiều có đặc điểm nào?
+A. Luôn chiều dương
+B. Luôn chiều âm
+C. Đổi chiều luân phiên
+D. Chỉ tồn tại trong nước
+4. Máy phát điện sử dụng hiện tượng nào?
+A. Bay hơi
+B. Khúc xạ
+C. Nở vì nhiệt
+D. Cảm ứng điện từ
+5. Dòng điện xoay chiều tần số 50 Hz đổi chiều bao nhiêu lần trong 1 giây?
+A. 25 lần
+B. 50 lần
+C. 100 lần
+D. 200 lần
+6. Cách nào sau đây KHÔNG tạo ra dòng điện cảm ứng trong cuộn dây kín?
+A. Đưa nam châm vào cuộn dây
+B. Quay cuộn dây trong từ trường
+C. Rút nam châm ra khỏi cuộn dây
+D. Đặt nam châm đứng yên cạnh cuộn dây
+
+### khtn-9-1-lesson-15 (Khoa học tự nhiên 9: Tác dụng của dòng điện xoay chiều)
+## Mục tiêu
+- Nêu tác dụng nhiệt, phát sáng, từ và sinh lí của dòng xoay chiều.
+- Liên hệ với thiết bị điện và nguyên tắc an toàn.
+
+## Kiến thức cần nhớ
+Dòng điện **xoay chiều** có chiều thay đổi luân phiên theo thời gian. Dù đổi chiều, nó vẫn có thể truyền năng lượng và gây nhiều tác dụng.
+
+Tác dụng nhiệt thể hiện ở dây đốt nóng của bàn là, nồi cơm điện hoặc ấm điện. Tác dụng phát sáng thể hiện ở đèn sử dụng nguồn xoay chiều. Tác dụng từ xuất hiện khi dòng chạy qua cuộn dây, tạo ra từ trường biến đổi; nhiều động cơ điện hoạt động nhờ tác dụng từ.
+
+Dòng điện qua cơ thể có tác dụng sinh lí, có thể gây tổn thương nghiêm trọng. Không chạm dây trần, ổ cắm hoặc thiết bị điện khi tay ướt. Nếu phát hiện thiết bị hư hỏng, ngắt sử dụng và báo người lớn. Trong phòng thực hành, dùng nguồn thấp áp phù hợp dưới sự hướng dẫn của giáo viên.
+
+Một thiết bị có thể đồng thời biểu hiện nhiều tác dụng. Đèn dây tóc nóng lên và phát sáng; động cơ vừa có tác dụng từ vừa có thể nóng trong khi chạy.
+**So sánh với dòng một chiều**: pin, ắc quy cho dòng một chiều (chiều không đổi); ổ cắm điện gia đình cho dòng xoay chiều, ở Việt Nam là 220 V, 50 Hz. Dòng xoay chiều dễ biến đổi hiệu điện thế bằng máy biến áp nên thuận lợi cho truyền tải điện.
+**Một số thiết bị an toàn**: cầu chì hoặc aptomat tự ngắt khi dòng quá lớn; dây nối đất đưa điện rò xuống đất; vỏ nhựa và dây có lớp cách điện. Quy tắc: ngắt điện trước khi sửa chữa; không dùng thiết bị có dây hở; không chơi gần cột điện, trạm biến áp; không thả diều gần đường dây.
+**Khi có người bị điện giật**: không chạm trực tiếp vào người đó; ngắt nguồn điện (rút phích, gạt cầu dao) hoặc dùng vật khô, cách điện như gậy gỗ để gạt dây ra; gọi người lớn và số cấp cứu.
+
+## Ví dụ
+**Ví dụ 1.** Ấm điện làm nước nóng lên. Tác dụng nào được khai thác? Bước 1. Dòng qua phần tử đốt nóng làm nhiệt độ tăng. Bước 2. Đó là tác dụng nhiệt.
+
+**Ví dụ 2.** Vì sao động cơ quạt có thể quay khi được cấp điện? Bước 1. Dòng điện tạo từ trường trong động cơ. Bước 2. Tương tác từ tạo tác dụng làm quay; điện năng chuyển thành cơ năng.
+**Ví dụ 3.** Bóng đèn dây tóc khi sáng vừa nóng lên vừa phát sáng. Nêu các tác dụng. Bước 1. Dây tóc nóng lên nên có tác dụng nhiệt. Bước 2. Dây tóc nóng sáng nên có tác dụng phát sáng.
+
+## Dễ nhầm
+- Dòng xoay chiều vẫn sinh nhiệt dù đổi chiều liên tục.
+
+## Tóm tắt
+- Dòng xoay chiều đổi chiều tuần hoàn.
+- Có tác dụng nhiệt, sáng, từ và sinh lí.
+- Cần tránh tiếp xúc với điện lưới.
+
+CÂU HỎI
+1. Thiết bị nào chủ yếu khai thác tác dụng nhiệt?
+A. Bàn là
+B. La bàn
+C. Thước đo
+D. Kính lúp
+2. Động cơ quạt chủ yếu dựa vào tác dụng nào?
+A. Khúc xạ
+B. Từ
+C. Hấp thụ nước
+D. Thoát hơi nước
+3. Tác dụng liên quan trực tiếp tới tổn thương khi dòng qua người là gì?
+A. Quang học
+B. Hóa học của đất
+C. Sinh lí
+D. Hướng sáng
+4. Nếu dây điện thiết bị bị hở, nên làm gì?
+A. Chạm thử
+B. Dùng nước làm mát
+C. Tiếp tục cắm điện
+D. Tránh xa và báo người lớn
+5. Điện lưới gia đình ở Việt Nam có tần số bao nhiêu?
+A. 5 Hz
+B. 220 Hz
+C. 60 Hz
+D. 50 Hz
+6. Thấy người bị điện giật, việc cần làm đầu tiên là gì?
+A. Ngắt nguồn điện hoặc dùng vật khô, cách điện gạt dây ra
+B. Kéo người đó bằng tay trần
+C. Tạt nước vào người đó
+D. Chạy đi và không báo ai
+
+### khtn-9-1-lesson-16 (Khoa học tự nhiên 9: Vòng năng lượng trên Trái Đất. Năng lượng hoá thạch)
+## Mục tiêu
+- Mô tả vai trò của năng lượng Mặt Trời đối với các quá trình trên Trái Đất.
+- Nêu nguồn gốc và hạn chế của nhiên liệu hóa thạch.
+
+## Kiến thức cần nhớ
+Mặt Trời cung cấp phần lớn năng lượng cho nhiều quá trình trên bề mặt Trái Đất. Năng lượng ánh sáng được cây xanh chuyển thành năng lượng hóa học qua quang hợp. Động vật nhận năng lượng khi sử dụng thức ăn. Năng lượng Mặt Trời cũng làm nước bốc hơi và góp phần tạo gió, mưa, dòng chảy.
+
+Năng lượng truyền qua nhiều dạng và cuối cùng một phần lớn tỏa ra môi trường dưới dạng nhiệt. Vật chất có thể tham gia các chu trình, còn năng lượng liên tục được tiếp nhận và chuyển hóa.
+
+**Nhiên liệu hóa thạch** như than đá, dầu mỏ và khí tự nhiên hình thành từ vật chất hữu cơ cổ qua thời gian địa chất dài. Khi cháy, chúng giải phóng năng lượng hóa học. Chúng có trữ lượng hữu hạn và sự sử dụng phát thải carbon dioxide cùng các chất ô nhiễm tùy loại nhiên liệu và cách đốt.
+
+Tiết kiệm năng lượng, sử dụng hiệu quả và chuyển sang nguồn tái tạo phù hợp giúp giảm tác động môi trường.
+**Ưu điểm của nhiên liệu hóa thạch**: giải phóng nhiều năng lượng trên một đơn vị khối lượng; đã có hạ tầng khai thác, vận chuyển, sử dụng; dễ vận chuyển và dự trữ (xăng, dầu, than, khí); giá thường thấp so với nhiều nguồn khác; hoạt động ổn định, không phụ thuộc thời tiết. **Nhược điểm**: trữ lượng hữu hạn, không tái tạo; đốt thải $CO_2$ làm tăng hiệu ứng nhà kính; gây ô nhiễm không khí; khai thác có thể tổn hại môi trường.
+**Ví dụ ô nhiễm cụ thể**: than và dầu chứa lưu huỳnh khi cháy sinh $SO_2$, hòa tan trong nước mưa gây mưa acid làm hại cây và ăn mòn công trình; nhà máy nhiệt điện than và xe cộ thải bụi mịn gây bệnh hô hấp; cháy không hoàn toàn tạo khí CO độc; sự cố tràn dầu làm chết sinh vật biển.
+**Thảo luận: giá nhiên liệu phụ thuộc vào đâu?** Chi phí khai thác (mỏ sâu, ngoài khơi tốn kém hơn), chi phí vận chuyển và chế biến (lọc dầu), thuế và phí, quan hệ cung cầu trên thị trường, tình hình kinh tế, chính trị. Khi trữ lượng dễ khai thác giảm thì chi phí khai thác có xu hướng tăng.
+**Hoạt động thảo luận: sử dụng hiệu quả năng lượng.** Ở gia đình: tắt đèn, quạt khi không dùng; dùng đèn LED; đặt điều hòa ở nhiệt độ hợp lí; đi bộ, đi xe đạp hoặc xe buýt thay cho xe máy ở quãng ngắn. Ở trường: tận dụng ánh sáng tự nhiên; tắt thiết bị cuối giờ; trồng cây tạo bóng mát; phân loại và tái chế giấy.
+
+## Ví dụ
+**Ví dụ 1.** Nước hồ được nắng làm bay hơi rồi mưa rơi về đất. Nguồn năng lượng ban đầu là gì? Bước 1. Ánh sáng Mặt Trời cung cấp nhiệt cho quá trình bay hơi. Bước 2. Sự chuyển hóa tiếp tục góp phần duy trì vòng tuần hoàn nước.
+
+**Ví dụ 2.** Tại sao than đá được xem là nguồn không tái tạo trong thời gian ngắn? Bước 1. Than cần thời gian địa chất rất dài để hình thành. Bước 2. Tốc độ khai thác nhanh hơn nhiều tốc độ hình thành tự nhiên.
+**Ví dụ 3.** Một nhà máy nhiệt điện đốt than có lưu huỳnh. Nêu chuỗi tác động. Bước 1. Than cháy sinh $SO_2$ cùng bụi mịn. Bước 2. $SO_2$ gặp hơi nước tạo mưa acid; bụi mịn gây bệnh hô hấp. Bước 3. Biện pháp: lọc khí thải, dùng than ít lưu huỳnh, tiết kiệm điện.
+
+## Dễ nhầm
+- Vật chất tuần hoàn nhưng năng lượng cần nguồn cung cấp liên tục.
+
+## Tóm tắt
+- Mặt Trời thúc đẩy nhiều quá trình trên Trái Đất.
+- Nhiên liệu hóa thạch tích trữ năng lượng hóa học.
+- Khai thác và sử dụng cần tiết kiệm.
+
+CÂU HỎI
+1. Nguồn nào là nhiên liệu hóa thạch?
+A. Gió
+B. Nắng
+C. Than đá
+D. Thủy năng
+2. Cây tích lũy năng lượng ánh sáng thông qua quá trình nào?
+A. Quang hợp
+B. Thoát hơi nước
+C. Chuyển động cơ học
+D. Ngưng tụ
+3. Khí nào sinh ra nhiều khi đốt nhiên liệu chứa carbon hoàn toàn?
+A. Helium
+B. Nitrogen
+C. Hydrogen
+D. Carbon dioxide
+4. Tại sao cần tiết kiệm nhiên liệu hóa thạch?
+A. Chúng hình thành ngay sau khi dùng
+B. Trữ lượng hữu hạn và phát thải
+C. Chúng không có năng lượng
+D. Chúng chỉ tồn tại dưới dạng khí
+5. Khí nào chủ yếu gây ra hiện tượng mưa acid khi đốt than và dầu chứa lưu huỳnh?
+A. N2
+B. SO2
+C. O2
+D. H2
+6. Yếu tố nào sau đây làm ảnh hưởng đến giá nhiên liệu?
+A. Màu sắc của thùng chứa
+B. Tên của người vận chuyển
+C. Chi phí khai thác, vận chuyển, thuế và cung cầu
+D. Số chữ trên nhãn
+
+### khtn-9-1-lesson-17 (Khoa học tự nhiên 9: Một số dạng năng lượng tái tạo)
+## Mục tiêu
+- Phân biệt một số nguồn năng lượng tái tạo.
+- So sánh ưu điểm, giới hạn và cách sử dụng hợp lí.
+
+## Kiến thức cần nhớ
+Nguồn **năng lượng tái tạo** được bổ sung tự nhiên trong thời gian phù hợp với đời sống con người. Các ví dụ thường gặp gồm năng lượng Mặt Trời, gió, nước chảy, sinh khối và địa nhiệt.
+
+Pin mặt trời chuyển năng lượng ánh sáng thành điện năng. Thiết bị thu nhiệt mặt trời dùng bức xạ để làm nóng nước. Turbine gió biến một phần động năng của gió thành cơ năng quay, sau đó máy phát chuyển thành điện năng. Thủy điện sử dụng năng lượng của dòng nước để quay turbine.
+
+Nguồn tái tạo có thể giảm phụ thuộc vào nhiên liệu hóa thạch và giảm phát thải trong quá trình vận hành. Tuy nhiên, ánh sáng và gió thay đổi theo thời tiết. Thủy điện có thể ảnh hưởng dòng chảy và nơi sống của sinh vật. Sinh khối cần được khai thác bền vững.
+
+Cần chọn nguồn theo điều kiện địa phương, sử dụng tiết kiệm và xem xét tác động môi trường trong toàn bộ quá trình xây dựng, vận hành.
+**Năng lượng sóng biển**: chuyển động lên xuống của sóng làm quay máy phát hoặc đẩy khí qua turbine để phát điện. Ưu điểm: không đốt nhiên liệu, ít phát thải khi vận hành, sóng có quanh năm ở vùng biển. Nhược điểm: chi phí xây dựng và bảo dưỡng cao, thiết bị chịu ăn mòn nước mặn và bão, có thể ảnh hưởng đến sinh vật biển; công nghệ còn ít phổ biến.
+**So sánh ưu, nhược từng nguồn**:
+- Mặt Trời: sạch khi vận hành, lắp được ở mái nhà; nhưng chỉ phát điện khi có nắng, cần diện tích và bộ lưu điện.
+- Gió: không phát thải, chi phí vận hành thấp; nhưng phụ thuộc gió, gây tiếng ồn, ảnh hưởng chim.
+- Dòng sông (thủy điện): ổn định, điều tiết được nước; nhưng xây đập làm ngập đất, đổi dòng chảy, ảnh hưởng nơi sống của cá.
+- Sóng biển: nguồn dồi dào ven biển; nhưng chi phí cao, chưa phổ biến.
+
+## Ví dụ
+**Ví dụ 1.** Khu vực nhiều nắng có mái nhà thoáng. Có thể tận dụng nguồn nào? Bước 1. Kiểm tra điều kiện chiếu sáng và diện tích. Bước 2. Pin mặt trời có thể cung cấp điện nếu lắp đặt phù hợp.
+
+**Ví dụ 2.** Vì sao turbine gió không luôn phát cùng công suất? Bước 1. Tốc độ gió thay đổi theo thời gian. Bước 2. Năng lượng gió tiếp nhận thay đổi nên công suất có thể biến động.
+**Ví dụ 3.** Hệ thống pin mặt trời 300 W, mỗi ngày nhận nắng tương đương 5 giờ phát công suất đó. Tính điện năng mỗi ngày. Bước 1. Đổi 300 W bằng 0,3 kW. Bước 2. $A=0{,}3\times5=1{,}5$ kWh.
+
+## Dễ nhầm
+- Tái tạo vẫn có thể gây tác động môi trường, cần đánh giá từng dự án.
+
+## Tóm tắt
+- Nắng, gió, nước là nguồn tái tạo.
+- Thiết bị chuyển năng lượng thành dạng hữu ích.
+- Cần kết hợp nguồn phù hợp và tiết kiệm.
+
+CÂU HỎI
+1. Nguồn nào tái tạo?
+A. Than đá
+B. Dầu mỏ
+C. Gió
+D. Khí tự nhiên hóa thạch
+2. Pin quang điện chuyển ánh sáng thành gì?
+A. Điện năng
+B. Hóa năng của than
+C. Năng lượng âm
+D. Thế năng trọng trường
+3. Điểm hạn chế của điện mặt trời là gì?
+A. Luôn cần đốt than trực tiếp
+B. Không phụ thuộc thời tiết
+C. Không thể tạo điện
+D. Sản lượng thay đổi theo ánh sáng
+4. Biện pháp sử dụng năng lượng hợp lí là gì?
+A. Bật mọi đèn cả ngày
+B. Tận dụng ánh sáng tự nhiên phù hợp
+C. Đốt rác tùy ý
+D. Thay thiết bị còn tốt mỗi ngày
+5. Hệ thống pin mặt trời 300 W phát đủ công suất trong 5 giờ mỗi ngày. Điện năng mỗi ngày là bao nhiêu?
+A. 1,5 kWh
+B. 15 kWh
+C. 0,06 kWh
+D. 150 kWh
+6. Nguồn năng lượng nào khai thác chuyển động lên xuống của mặt nước biển?
+A. Năng lượng địa nhiệt
+B. Năng lượng gió
+C. Năng lượng sóng biển
+D. Năng lượng hạt nhân
+
+### khtn-9-1-lesson-18 (Khoa học tự nhiên 9: Tính chất chung của kim loại)
+## Mục tiêu
+- Nêu tính chất vật lí và hóa học chung của kim loại.
+- Viết phương trình phản ứng đơn giản của kim loại.
+
+## Kiến thức cần nhớ
+Phần lớn kim loại có ánh kim, dẫn điện, dẫn nhiệt và có tính dẻo. Nhờ đó, đồng được dùng làm dây dẫn, nhôm được cán thành tấm, sắt và hợp kim của sắt dùng làm kết cấu. Tính chất của từng kim loại khác nhau về mức độ.
+
+Về hóa học, nhiều kim loại tác dụng với oxygen tạo oxide, chẳng hạn $2Mg+O_2\rightarrow2MgO$. Một số kim loại còn tác dụng với phi kim khác tạo muối. Ví dụ $Fe+S\rightarrow FeS$ trong điều kiện thích hợp.
+
+Nhiều kim loại đứng trước hydrogen trong dãy hoạt động tác dụng với dung dịch acid thích hợp tạo muối và hydrogen. Một số kim loại có thể đẩy kim loại hoạt động yếu hơn ra khỏi dung dịch muối, ví dụ $Fe+CuSO_4\rightarrow FeSO_4+Cu$.
+
+Không phải mọi kim loại đều phản ứng giống nhau. Khi làm bài, xét loại kim loại, chất phản ứng và điều kiện. Thí nghiệm hóa học do giáo viên hướng dẫn.
+**Tác dụng với chlorine** (đun nóng): $2Na+Cl_2\rightarrow2NaCl$; $2Fe+3Cl_2\rightarrow2FeCl_3$; $Cu+Cl_2\rightarrow CuCl_2$; $2Al+3Cl_2\rightarrow2AlCl_3$. Sắt phản ứng với chlorine cho muối iron(III) chloride.
+**Tác dụng với nước** (chỉ kim loại mạnh K, Na, Ca ở điều kiện thường): $2Na+2H_2O\rightarrow2NaOH+H_2$; $2K+2H_2O\rightarrow2KOH+H_2$; $Ca+2H_2O\rightarrow Ca(OH)_2+H_2$. Các phản ứng toả nhiều nhiệt, sinh khí hydrogen dễ cháy nên phải làm với lượng rất nhỏ dưới sự hướng dẫn của giáo viên.
+**Bảng so sánh một số kim loại**:
+- Nhôm Al: nhẹ, dẫn điện tốt, bền trong không khí nhờ lớp oxide mỏng; dùng làm vỏ máy bay, khung cửa, dây điện đường dài.
+- Sắt Fe: cứng, rẻ, bị gỉ khi tiếp xúc nước và oxygen; dùng làm thép, kết cấu.
+- Đồng Cu: dẫn điện rất tốt, dẻo, ít bị ăn mòn; dùng làm dây điện.
+- Vàng Au: rất dẻo, gần như không bị ăn mòn nên bền màu; dùng làm trang sức, linh kiện điện tử.
+
+## Ví dụ
+**Ví dụ 1.** Vì sao đồng phù hợp làm lõi dây điện? Bước 1. Đồng dẫn điện tốt. Bước 2. Đồng có tính dẻo, có thể kéo thành dây.
+
+**Ví dụ 2.** Cân bằng phản ứng magnesium với oxygen. Bước 1. Đặt 2 trước MgO để đủ hai nguyên tử O. Bước 2. Đặt 2 trước Mg, được $2Mg+O_2\rightarrow2MgO$.
+**Ví dụ 3.** Cân bằng phản ứng sắt với chlorine. Bước 1. Sản phẩm $FeCl_3$ có 3 Cl nên cần 3 phân tử $Cl_2$ cho 2 $FeCl_3$ (6 Cl). Bước 2. Đặt 2 trước Fe: $2Fe+3Cl_2\rightarrow2FeCl_3$. Kiểm tra: mỗi vế có 2 Fe và 6 Cl.
+
+## Dễ nhầm
+- Không phải kim loại nào cũng phản ứng với nước hoặc acid loãng.
+
+## Tóm tắt
+- Kim loại thường dẫn điện, dẫn nhiệt và có tính dẻo.
+- Nhiều kim loại phản ứng với oxygen.
+- Mức hoạt động hóa học khác nhau.
+
+CÂU HỎI
+1. Tính chất nào phù hợp để làm dây dẫn đồng?
+A. Dẫn điện
+B. Tan trong nước
+C. Dễ bay hơi
+D. Trong suốt
+2. Sản phẩm magnesium tác dụng với oxygen là gì?
+A. MgCl2
+B. MgO
+C. MgS
+D. MgCO3
+3. Trong phản ứng Fe với CuSO4 tạo kim loại nào?
+A. Na
+B. Al
+C. Cu
+D. Mg
+4. Tính dẻo cho phép kim loại làm gì?
+A. Tự sinh ánh sáng
+B. Tan trong mọi dung môi
+C. Chuyển thành phi kim
+D. Cán thành tấm
+5. Sodium tác dụng với nước tạo sản phẩm nào?
+A. NaOH và H2
+B. NaCl và H2
+C. Na2O và O2
+D. NaOH và O2
+6. Sản phẩm của phản ứng giữa sắt và khí chlorine khi đun nóng là gì?
+A. FeCl2
+B. FeCl3
+C. FeO
+D. Fe2O3
+
+### khtn-9-1-lesson-19 (Khoa học tự nhiên 9: Dãy hoạt động hoá học)
+## Mục tiêu
+- Sử dụng dãy hoạt động hóa học để dự đoán phản ứng.
+- Giải thích cách lựa chọn kim loại dựa vào mức độ hoạt động.
+
+## Kiến thức cần nhớ
+Dãy hoạt động hóa học sắp xếp một số kim loại theo mức hoạt động giảm dần. Dãy thường dùng ở THCS gồm K, Na, Ca, Mg, Al, Zn, Fe, Pb, H, Cu, Ag, Au. Hydrogen được đặt vào làm mốc dù là phi kim.
+
+Các kim loại ở đầu dãy hoạt động mạnh. Một số như potassium, sodium, calcium phản ứng với nước ở điều kiện thường. Nhiều kim loại đứng trước H có thể phản ứng với acid loãng thích hợp giải phóng hydrogen. Cu, Ag và Au đứng sau H nên không đẩy hydrogen khỏi dung dịch hydrochloric acid loãng.
+
+Kim loại hoạt động mạnh hơn có thể đẩy kim loại yếu hơn ra khỏi dung dịch muối của nó, với điều kiện phù hợp và không có phản ứng cạnh tranh đáng kể với nước. Chẳng hạn $Zn+CuSO_4\rightarrow ZnSO_4+Cu$.
+
+Dãy là công cụ dự đoán, cần xét thêm lớp oxide bảo vệ và điều kiện cụ thể. Không thử phản ứng kim loại mạnh tại nhà.
+**Thí nghiệm kim loại với nước** (giáo viên biểu diễn). Dụng cụ: cốc thủy tinh, nước cất, phenolphthalein, mẩu sodium nhỏ bằng hạt gạo, kẹp, kính bảo hộ. Cách làm: nhỏ vài giọt phenolphthalein vào cốc nước, thả mẩu Na. Hiện tượng: mẩu Na chạy trên mặt nước, nóng chảy thành giọt, sủi bọt khí, dung dịch chuyển hồng. Giải thích: $2Na+2H_2O\rightarrow2NaOH+H_2$, NaOH là base làm phenolphthalein hóa hồng. An toàn: chỉ dùng lượng nhỏ, đứng xa, không dùng tay cầm Na, đeo kính.
+**Thí nghiệm kim loại với dung dịch HCl loãng.** Cho vào bốn ống nghiệm lần lượt Mg, Zn, Fe, Cu rồi thêm HCl loãng. Hiện tượng: Mg sủi bọt khí rất mạnh, ống nghiệm nóng lên; Zn sủi bọt đều; Fe sủi bọt chậm, dung dịch dần có màu lục nhạt; Cu không có hiện tượng. Phương trình: $Mg+2HCl\rightarrow MgCl_2+H_2$; $Zn+2HCl\rightarrow ZnCl_2+H_2$; $Fe+2HCl\rightarrow FeCl_2+H_2$. Thử khí: đưa que lửa nhỏ gần miệng ống thấy tiếng nổ nhẹ, đó là $H_2$ (giáo viên làm). Kết luận: mức độ phản ứng giảm dần Mg, Zn, Fe; Cu đứng sau H nên không phản ứng. An toàn: đeo kính, găng; acid dính tay thì rửa nhiều nước.
+
+## Ví dụ
+**Ví dụ 1.** Kẽm và đồng, kim loại nào hoạt động mạnh hơn? Bước 1. Tìm Zn và Cu trên dãy. Bước 2. Zn đứng trước Cu nên hoạt động mạnh hơn.
+
+**Ví dụ 2.** Có xảy ra phản ứng giữa Cu và dung dịch ZnSO4 không? Bước 1. Cu đứng sau Zn. Bước 2. Cu không đẩy Zn ra khỏi dung dịch muối zinc sulfate trong điều kiện thường.
+**Ví dụ 3.** Cho 6,5 g Zn vào dung dịch HCl dư. Tính thể tích $H_2$ ở điều kiện chuẩn (24,79 L/mol). Bước 1. $n_{Zn}=6{,}5:65=0{,}1$ mol; theo phương trình $n_{H_2}=0{,}1$ mol. Bước 2. $V=0{,}1\times24{,}79\approx2{,}48$ L.
+
+## Dễ nhầm
+- Hydrogen là mốc so sánh, không phải kim loại trong dãy.
+
+## Tóm tắt
+- Kim loại đầu dãy hoạt động mạnh.
+- Vị trí so với H giúp dự đoán phản ứng acid thích hợp.
+- Kim loại mạnh hơn có thể đẩy kim loại yếu hơn khỏi dung dịch muối phù hợp.
+
+CÂU HỎI
+1. Kim loại nào hoạt động mạnh hơn Fe?
+A. Ag
+B. Cu
+C. Zn
+D. Au
+2. Kim loại nào trong các lựa chọn đứng sau H?
+A. Cu
+B. Mg
+C. Al
+D. Zn
+3. Kim loại nào có thể đẩy Cu khỏi dung dịch CuSO4?
+A. Ag
+B. Au
+C. Pt
+D. Fe
+4. Hydrogen trong dãy có vai trò gì?
+A. Kim loại hoạt động mạnh nhất
+B. Mốc so sánh khả năng giải phóng H2 từ acid
+C. Chất xúc tác luôn dùng
+D. Kim loại quý
+5. Kim loại nào sau đây KHÔNG phản ứng với dung dịch HCl loãng?
+A. Mg
+B. Zn
+C. Fe
+D. Cu
+6. Phản ứng của sắt với dung dịch HCl loãng tạo sản phẩm nào?
+A. FeCl3 và H2
+B. FeCl2 và H2
+C. FeO và H2O
+D. FeCl3 và H2O
+
+### khtn-9-1-lesson-20 (Khoa học tự nhiên 9: Tách kim loại và việc sử dụng hợp kim)
+## Mục tiêu
+- Mô tả nguyên tắc tách kim loại khỏi hợp chất.
+- Nêu lợi ích của hợp kim và lựa chọn vật liệu phù hợp.
+
+## Kiến thức cần nhớ
+Trong tự nhiên, nhiều kim loại tồn tại dưới dạng hợp chất trong quặng. **Tách kim loại** là quá trình chuyển ion kim loại trong hợp chất thành kim loại tự do. Cách thực hiện phụ thuộc mức độ hoạt động hóa học.
+
+Kim loại hoạt động mạnh như aluminium thường được sản xuất bằng điện phân nóng chảy hợp chất phù hợp. Nhiều kim loại hoạt động trung bình như sắt có thể tách từ oxide nhờ chất khử ở nhiệt độ cao trong công nghiệp. Chẳng hạn $Fe_2O_3+3CO\rightarrow2Fe+3CO_2$. Một số kim loại hoạt động yếu có thể tách bằng cách phù hợp với hợp chất của chúng.
+
+**Hợp kim** là vật liệu kim loại gồm kim loại nền kết hợp với một hoặc nhiều nguyên tố khác. Thép là hợp kim của sắt với carbon và có thể chứa thêm nguyên tố khác. Hợp kim thường được thiết kế để có độ bền, độ cứng hoặc khả năng chống ăn mòn phù hợp với mục đích.
+
+Các quá trình khai khoáng và luyện kim cần sử dụng năng lượng, xử lí chất thải và tăng tái chế kim loại.
+**Điện phân nóng chảy $Al_2O_3$.** Oxide được hòa tan trong criolit nóng chảy để hạ nhiệt độ nóng chảy, điện phân trong thùng có điện cực than chì: cực âm thu aluminium nóng chảy chìm xuống đáy, cực dương thoát khí $O_2$ (đốt dần điện cực than). Phương trình: $2Al_2O_3\rightarrow4Al+3O_2$.
+**Tách kẽm từ quặng ZnS**: (1) nung trong không khí: $2ZnS+3O_2\rightarrow2ZnO+2SO_2$ (cần xử lí khí $SO_2$); (2) khử bằng than: $ZnO+C\rightarrow Zn+CO$ ở nhiệt độ cao.
+**Vì sao dùng hợp kim**: hợp kim thường cứng và bền hơn kim loại nguyên chất (sắt nguyên chất mềm, còn thép cứng hơn nhiều); chống ăn mòn tốt hơn (inox không gỉ); dễ gia công, đúc hơn; điều chỉnh được tính chất theo nhu cầu.
+**Một số hợp kim**: gang là hợp kim của sắt với 2 đến 5% carbon, cứng, giòn, dùng đúc nắp cống, chi tiết máy; thép chứa dưới 2% carbon, dùng làm kết cấu, dụng cụ; đồng thau là hợp kim của đồng và kẽm, dùng làm khóa, ốc; duralumin là hợp kim nhôm có đồng, magnesium, manganese, nhẹ và bền, dùng trong hàng không; inox là thép chứa chromium và nickel, không gỉ, dùng làm dụng cụ nhà bếp.
+**Sản xuất gang trong lò cao**: nạp từ trên xuống quặng sắt, than cốc, đá vôi; thổi không khí nóng từ dưới lên. $C+O_2\rightarrow CO_2$; $CO_2+C\rightarrow2CO$; $Fe_2O_3+3CO\rightarrow2Fe+3CO_2$; đá vôi $CaCO_3\rightarrow CaO+CO_2$ rồi $CaO+SiO_2\rightarrow CaSiO_3$ (xỉ nổi lên trên gang lỏng). **Luyện thép**: thổi oxygen vào gang lỏng để đốt bớt carbon và tạp chất, $C+O_2\rightarrow CO_2$, thép có hàm lượng carbon thấp hơn gang.
+
+## Ví dụ
+**Ví dụ 1.** Vì sao dùng thép cho kết cấu xây dựng? Bước 1. So sánh yêu cầu chịu lực và độ bền. Bước 2. Thép phù hợp vì nhiều loại có độ bền cơ học cao.
+
+**Ví dụ 2.** Trong phản ứng khử iron(III) oxide bằng CO, sản phẩm kim loại là gì? Bước 1. Đọc phương trình được cho. Bước 2. Sắt Fe được tạo ra.
+**Ví dụ 3.** Trong lò cao, 160 tấn $Fe_2O_3$ tinh khiết khử hoàn toàn thì thu được bao nhiêu tấn Fe? Bước 1. $M(Fe_2O_3)=160$, theo phương trình 160 g tạo 112 g Fe (2 nhân 56). Bước 2. Vậy thu được 112 tấn Fe.
+
+## Dễ nhầm
+- Hợp kim vẫn có tính chất kim loại nhưng có thể khác kim loại nguyên chất.
+
+## Tóm tắt
+- Kim loại trong quặng cần được tách.
+- Chọn phương pháp tách theo mức hoạt động.
+- Hợp kim đáp ứng yêu cầu sử dụng.
+
+CÂU HỎI
+1. Phương pháp phổ biến để sản xuất aluminium từ hợp chất nóng chảy là gì?
+A. Lọc giấy
+B. Điện phân
+C. Chưng cất nước
+D. Lắng cặn đơn thuần
+2. Thép có thành phần nền là gì?
+A. Đồng
+B. Bạc
+C. Sắt
+D. Vàng
+3. Tại sao tái chế kim loại có ích?
+A. Giảm nhu cầu khai thác quặng
+B. Tăng lượng rác thải
+C. Làm mất mọi kim loại
+D. Luôn cần khai thác thêm quặng
+4. Vật liệu nào là hợp kim?
+A. Oxygen
+B. Nước
+C. Đồng tinh khiết
+D. Thép
+5. Gang là hợp kim của sắt với nguyên tố nào, hàm lượng khoảng bao nhiêu?
+A. Carbon, khoảng 2 đến 5%
+B. Carbon, dưới 2%
+C. Kẽm, khoảng 30%
+D. Nhôm, khoảng 10%
+6. Phản ứng tạo kẽm từ kẽm oxide bằng than là phản ứng nào?
+A. Zn + C tạo ZnO
+B. ZnO + C tạo Zn + CO
+C. ZnS + H2O tạo ZnO
+D. Zn + O2 tạo ZnO
+
+### khtn-9-1-lesson-21 (Khoa học tự nhiên 9: Sự khác nhau cơ bản giữa phi kim và kim loại)
+## Mục tiêu
+- So sánh một số tính chất vật lí của kim loại và phi kim.
+- Nhận biết điểm khác nhau cơ bản về tính chất hóa học.
+
+## Kiến thức cần nhớ
+Kim loại thường dẫn điện, dẫn nhiệt tốt, có ánh kim và tính dẻo. Phi kim có tính chất đa dạng: oxygen và nitrogen là chất khí, bromine là chất lỏng, sulfur và carbon là chất rắn ở điều kiện thường. Nhiều phi kim dẫn điện và dẫn nhiệt kém, rắn phi kim thường giòn. Than chì là trường hợp đáng chú ý vì dẫn điện.
+
+Về hóa học, kim loại thường có xu hướng nhường electron tạo ion dương khi phản ứng. Nhiều phi kim nhận electron hoặc dùng chung electron. Kim loại tác dụng với oxygen thường tạo oxide base hoặc oxide lưỡng tính; nhiều phi kim tác dụng với oxygen tạo oxide acid, chẳng hạn $C+O_2\rightarrow CO_2$. Vẫn có những ngoại lệ.
+
+Kim loại và phi kim có thể tác dụng với nhau tạo hợp chất. Ví dụ $2Na+Cl_2\rightarrow2NaCl$. Ứng dụng của mỗi chất phụ thuộc tính chất cụ thể chứ không thể chỉ dựa vào tên nhóm.
+
+Khi nhận biết, kết hợp trạng thái, khả năng dẫn điện và phản ứng đã biết. Các thí nghiệm có hóa chất nguy hiểm chỉ do giáo viên thực hiện.
+**Ứng dụng của một số đơn chất phi kim.** Carbon: than gỗ, than đá làm nhiên liệu; than chì làm ruột bút chì, điện cực; kim cương làm đồ trang sức, mũi khoan; than hoạt tính hấp phụ mùi và chất độc trong máy lọc. Sulfur: sản xuất sulfuric acid, lưu hóa cao su, làm thuốc trừ nấm, sản xuất diêm. Chlorine: khử trùng nước sinh hoạt, tẩy trắng, sản xuất hydrochloric acid và nhựa PVC; vì độc nên cần dùng đúng quy trình.
+**So sánh số liệu gần đúng (điều kiện áp suất thường)**:
+- Nhiệt độ nóng chảy: Fe khoảng $1538^\circ C$, Cu khoảng $1085^\circ C$, Al khoảng $660^\circ C$; S khoảng $115^\circ C$; $Cl_2$ khoảng $-101^\circ C$; $O_2$ khoảng $-218^\circ C$.
+- Nhiệt độ sôi: Fe khoảng $2860^\circ C$; Al khoảng $2470^\circ C$; S khoảng $445^\circ C$; $Cl_2$ khoảng $-34^\circ C$; $O_2$ khoảng $-183^\circ C$.
+- Khối lượng riêng (g/cm³): Fe 7,87; Cu 8,96; Al 2,70; S khoảng 2,07; than chì khoảng 2,2.
+Nhìn chung kim loại có nhiệt độ nóng chảy, sôi cao hơn và khối lượng riêng lớn hơn phi kim, nhưng natri (nóng chảy khoảng $98^\circ C$) và kim cương (rất cứng) là các ngoại lệ.
+**Oxide**: kim loại thường tạo oxide base như $Na_2O$; phi kim tạo oxide acid như $SO_2$, $CO_2$.
+
+## Ví dụ
+**Ví dụ 1.** Chọn đồng hay sulfur để làm dây dẫn điện. Bước 1. Đồng dẫn điện tốt và có tính dẻo. Bước 2. Chọn đồng.
+
+**Ví dụ 2.** Carbon cháy hoàn toàn trong oxygen tạo chất gì? Bước 1. Carbon là phi kim, sản phẩm oxide là carbon dioxide. Bước 2. Phương trình $C+O_2\rightarrow CO_2$.
+**Ví dụ 3.** Đốt sulfur trong không khí. Viết phương trình và nhận xét. Bước 1. S là phi kim nên tạo oxide acid: $S+O_2\rightarrow SO_2$. Bước 2. $SO_2$ là khí độc, mùi hắc, gây mưa acid nên thí nghiệm phải thực hiện trong tủ hút.
+
+## Dễ nhầm
+- Than chì dẫn điện dù carbon thuộc nhóm phi kim.
+
+## Tóm tắt
+- Kim loại thường dẫn điện tốt hơn nhiều phi kim.
+- Kim loại thường tạo ion dương.
+- Tính chất từng nguyên tố có ngoại lệ.
+
+CÂU HỎI
+1. Chất nào là phi kim?
+A. Fe
+B. Al
+C. S
+D. Cu
+2. Phi kim nào dẫn điện đáng kể ở dạng than chì?
+A. Carbon
+B. Oxygen
+C. Nitrogen
+D. Sulfur
+3. Sản phẩm khi carbon cháy hoàn toàn là gì?
+A. CO
+B. NaCl
+C. FeO
+D. CO2
+4. Kim loại thường tạo ion mang điện tích nào?
+A. Âm
+B. Dương
+C. Luôn bằng 0
+D. Luân phiên âm dương
+5. Chất nào sau đây có nhiệt độ nóng chảy thấp nhất ở điều kiện thường?
+A. Iron (Fe)
+B. Copper (Cu)
+C. Oxygen (O2)
+D. Aluminium (Al)
+6. Oxide của sulfur là SO2 thuộc loại nào?
+A. Oxide acid
+B. Oxide base
+C. Hợp kim
+D. Đơn chất
+
+### khtn-9-1-lesson-22 (Khoa học tự nhiên 9: Giới thiệu về hợp chất hữu cơ)
+## Mục tiêu
+- Phân biệt hợp chất hữu cơ và vô cơ ở mức cơ bản.
+- Nhận biết công thức phân tử và công thức cấu tạo.
+
+## Kiến thức cần nhớ
+**Hợp chất hữu cơ** là các hợp chất của carbon, trừ một số hợp chất như CO, CO2, muối carbonate và một số chất khác. Các chất hữu cơ rất đa dạng, có trong thức ăn, vật liệu và sinh vật. Hydrocarbon là hợp chất hữu cơ chỉ chứa carbon và hydrogen. Dẫn xuất hydrocarbon còn chứa nguyên tố khác như oxygen hoặc nitrogen.
+
+Trong hợp chất hữu cơ, carbon thường có hóa trị IV, hydrogen hóa trị I. Các nguyên tử carbon có thể liên kết với nhau tạo mạch thẳng, mạch nhánh hoặc mạch vòng. Công thức phân tử cho biết thành phần và số nguyên tử mỗi nguyên tố; công thức cấu tạo còn thể hiện thứ tự, cách liên kết của các nguyên tử.
+
+Một công thức phân tử có thể ứng với nhiều cách sắp xếp nguyên tử. Vì vậy công thức cấu tạo cần thiết để phân biệt chất. Ví dụ methane có công thức $CH_4$, ethane có công thức $C_2H_6$.
+**Quy tắc nhận biết nhanh theo công thức phân tử.** (1) Nếu hợp chất không chứa carbon thì là vô cơ (NaCl, $H_2O$, $H_2SO_4$). (2) Nếu chứa carbon, kiểm tra xem có thuộc nhóm ngoại lệ vô cơ: oxide của carbon (CO, $CO_2$), muối carbonate (như $Na_2CO_3$, $CaCO_3$), acid carbonic và một số chất đơn giản khác. (3) Còn lại, hợp chất của carbon (thường kèm H, O, N) là hữu cơ. Nếu chỉ có C và H thì là hydrocarbon.
+**Đồng phân**: $C_2H_6O$ có hai cấu tạo khác nhau: $CH_3-CH_2-OH$ (ethylic alcohol) và $CH_3-O-CH_3$ (dimethyl ether). Hai chất có tính chất khác nhau dù cùng công thức phân tử.
+
+## Ví dụ
+**Ví dụ 1.** Phân loại methane CH4 và carbon dioxide CO2. Bước 1. CH4 thuộc nhóm hydrocarbon vì chỉ có C, H. Bước 2. CO2 là một ngoại lệ thuộc hợp chất vô cơ.
+
+**Ví dụ 2.** Phân loại C2H6O. Bước 1. Công thức chứa C, H và O. Bước 2. Chất là hợp chất hữu cơ thuộc nhóm dẫn xuất hydrocarbon, với cấu tạo thích hợp.
+**Ví dụ 3.** Phân loại các chất $CH_4$, $CO_2$, $C_2H_6O$, $Na_2CO_3$. Bước 1. $CH_4$ có C và H nên là hydrocarbon (hữu cơ). Bước 2. $CO_2$ và $Na_2CO_3$ chứa carbon nhưng thuộc nhóm ngoại lệ nên là vô cơ. Bước 3. $C_2H_6O$ chứa C, H, O không thuộc ngoại lệ nên là hợp chất hữu cơ (dẫn xuất hydrocarbon).
+
+## Dễ nhầm
+- Không kết luận mọi chất chứa carbon đều hữu cơ.
+
+## Tóm tắt
+- Hợp chất hữu cơ là một nhóm lớn hợp chất carbon.
+- Hydrocarbon chỉ chứa C và H.
+- Công thức cấu tạo cho biết cách liên kết.
+
+CÂU HỎI
+1. Chất nào là hydrocarbon?
+A. CO2
+B. CH4
+C. Na2CO3
+D. H2O
+2. Carbon trong hợp chất hữu cơ thường có hóa trị nào?
+A. I
+B. II
+C. IV
+D. VI
+3. Công thức nào chứa cả carbon, hydrogen và oxygen?
+A. C2H6O
+B. C2H4
+C. O2
+D. NaCl
+4. Chất nào là ngoại lệ vô cơ chứa carbon?
+A. Methane
+B. Ethane
+C. Propane
+D. CO2
+5. Chất nào sau đây là hợp chất vô cơ?
+A. CH4
+B. C2H6O
+C. Na2CO3
+D. C6H12O6
+6. Vì sao cần công thức cấu tạo để phân biệt C2H6O với một số chất cùng công thức phân tử?
+A. Vì chúng có số nguyên tử khác nhau
+B. Vì cách liên kết giữa các nguyên tử có thể khác nhau
+C. Vì chúng khác nhau về số proton
+D. Vì chúng không chứa carbon
+
+### khtn-9-1-lesson-23 (Khoa học tự nhiên 9: Alkane)
+## Mục tiêu
+- Nhận biết công thức chung và đặc điểm cấu tạo alkane.
+- Viết phản ứng cháy hoàn toàn của alkane đơn giản.
+
+## Kiến thức cần nhớ
+**Alkane** là hydrocarbon no, mạch hở, trong phân tử chỉ có các liên kết đơn. Công thức chung $C_nH_{2n+2}$ với n là số nguyên dương. Ví dụ methane CH4, ethane C2H6, propane C3H8 và butane C4H10.
+
+Các alkane đầu dãy là chất khí ở điều kiện thường; những alkane nặng hơn có thể là chất lỏng hoặc rắn. Alkane thường ít tan trong nước.
+
+Khi cháy hoàn toàn trong oxygen, alkane tạo carbon dioxide và nước, đồng thời giải phóng năng lượng. Phương trình cháy của methane là $CH_4+2O_2\rightarrow CO_2+2H_2O$. Nếu thiếu oxygen, quá trình cháy không hoàn toàn có thể sinh carbon monoxide độc và muội than.
+
+Alkane có mặt trong khí tự nhiên, dầu mỏ và được sử dụng trong nhiều lĩnh vực công nghiệp. Chất dễ cháy cần được bảo quản và sử dụng theo quy định an toàn.
+**Công thức cấu tạo và tên gọi.** Tên alkane gồm tiền tố chỉ số carbon cộng đuôi -ane: meth- (1C), eth- (2C), prop- (3C), but- (4C). Công thức cấu tạo:
+- Methane: $CH_4$ (C nối 4 H).
+- Ethane: $CH_3-CH_3$.
+- Propane: $CH_3-CH_2-CH_3$.
+- Butane $C_4H_{10}$ có hai đồng phân: butane mạch thẳng $CH_3-CH_2-CH_2-CH_3$ và isobutane (2-methylpropane) mạch nhánh $CH_3-CH(CH_3)-CH_3$.
+**Phản ứng cháy của butane**: $2C_4H_{10}+13O_2\rightarrow8CO_2+10H_2O$ (tỏa nhiều nhiệt).
+**Thí nghiệm đốt butane** (giáo viên làm, dùng bật lửa gas hoặc bình gas mini). Dụng cụ: bình gas mini, ống nghiệm khô, ống nghiệm chứa nước vôi trong. Các bước: (1) đốt khí butane thoát ra; (2) úp ống nghiệm khô lên ngọn lửa; (3) rót nước vôi trong vào ống nghiệm chứa sản phẩm cháy rồi lắc. Hiện tượng: ngọn lửa xanh nhạt, thành ống nghiệm khô có hơi nước ngưng tụ; nước vôi trong hóa đục do $CO_2+Ca(OH)_2\rightarrow CaCO_3+H_2O$. Nhận xét: butane cháy tạo $CO_2$ và $H_2O$, tỏa nhiệt; alkane khá trơ, chủ yếu tham gia phản ứng cháy (và phản ứng thế khi có ánh sáng). An toàn: làm nơi thoáng, không để khí gas tụ lại, tránh xa vật dễ cháy.
+
+## Ví dụ
+**Ví dụ 1.** Alkane có 5 nguyên tử carbon. Xác định công thức phân tử. Bước 1. Áp dụng $2n+2$ với n bằng 5. Bước 2. Số H bằng 12, công thức $C_5H_{12}$.
+
+**Ví dụ 2.** Viết phản ứng cháy hoàn toàn ethane. Bước 1. Sản phẩm là CO2 và H2O. Bước 2. Cân bằng được $2C_2H_6+7O_2\rightarrow4CO_2+6H_2O$.
+**Ví dụ 3.** Đốt 5 lít khí butane, cần bao nhiêu lít $O_2$ (cùng điều kiện)? Bước 1. Theo phương trình 2 thể tích butane cần 13 thể tích $O_2$. Bước 2. $V_{O_2}=5\times13:2=32{,}5$ lít.
+
+## Dễ nhầm
+- Công thức chung trên chỉ áp dụng cho alkane mạch hở no.
+
+## Tóm tắt
+- Alkane có toàn liên kết đơn.
+- Công thức chung là $C_nH_{2n+2}$.
+- Cháy hoàn toàn tạo CO2 và H2O.
+
+CÂU HỎI
+1. Công thức nào là alkane?
+A. C2H4
+B. C3H6
+C. C3H8
+D. C2H2
+2. Alkane có 4 C có bao nhiêu H?
+A. 10
+B. 8
+C. 6
+D. 12
+3. Trong phân tử alkane có loại liên kết carbon-carbon nào?
+A. Luôn đôi
+B. Luôn ba
+C. Vừa đôi vừa ba
+D. Đơn
+4. Methane cháy hoàn toàn tạo sản phẩm nào?
+A. C và H2
+B. CO2 và H2O
+C. CO và O2
+D. H2 và O2
+5. Hệ số của $O_2$ trong phương trình cháy hoàn toàn $2C_4H_{10}+?O_2\rightarrow8CO_2+10H_2O$ là bao nhiêu?
+A. 6
+B. 9
+C. 11
+D. 13
+6. Công thức phân tử C4H10 ứng với mấy chất alkane có cấu tạo khác nhau?
+A. 1
+B. 2
+C. 3
+D. 4
+
+### khtn-9-1-lesson-24 (Khoa học tự nhiên 9: Alkene)
+## Mục tiêu
+- Nhận biết ethylene và đặc điểm liên kết đôi.
+- Mô tả phản ứng cháy, cộng và trùng hợp ở mức cơ bản.
+
+## Kiến thức cần nhớ
+**Alkene** là hydrocarbon mạch hở có một liên kết đôi carbon-carbon trong phạm vi đang học. Công thức chung $C_nH_{2n}$ với n ít nhất bằng 2. Ethylene (ethene) có công thức C2H4, cấu tạo $CH_2=CH_2$, là chất khí ở điều kiện thường.
+
+Liên kết đôi giúp ethylene dễ tham gia phản ứng cộng. Chẳng hạn ethylene phản ứng cộng bromine tạo hợp chất chứa hai nguyên tử bromine, làm dung dịch bromine mất màu trong thí nghiệm do giáo viên biểu diễn. Ethylene cháy hoàn toàn tạo CO2 và H2O: $C_2H_4+3O_2\rightarrow2CO_2+2H_2O$.
+
+Nhiều phân tử ethylene có thể liên kết với nhau nhờ phản ứng trùng hợp tạo polyethylene (PE). Chất dẻo PE dùng trong bao bì và nhiều sản phẩm, cần thu gom và tái chế để hạn chế rác nhựa.
+
+So với alkane có cùng số C, alkene mạch hở có một liên kết đôi chứa ít hơn hai nguyên tử H.
+**Tính chất vật lí của ethylene**: chất khí, không màu, không mùi, ít tan trong nước, nhẹ hơn không khí một chút (phân tử khối 28 so với 29 của không khí).
+**Phương trình hóa học**: cộng bromine $CH_2=CH_2+Br_2\rightarrow CH_2Br-CH_2Br$ (dung dịch bromine màu da cam mất màu); trùng hợp $nCH_2=CH_2\rightarrow(-CH_2-CH_2-)_n$ (điều kiện nhiệt độ, áp suất, xúc tác); cháy $C_2H_4+3O_2\rightarrow2CO_2+2H_2O$.
+**Thí nghiệm** (giáo viên làm). (1) Đốt ethylene tại đầu ống dẫn khí: hiện tượng ngọn lửa sáng; giải thích: cháy tạo $CO_2$, $H_2O$ và tỏa nhiệt. (2) Dẫn ethylene qua ống nghiệm chứa nước bromine: hiện tượng màu da cam nhạt dần rồi mất màu; giải thích: ethylene cộng với $Br_2$ qua liên kết đôi nên mất màu. Nhận xét: ethylene hoạt động hơn alkane nhờ liên kết đôi; alkane (như methane) không làm mất màu nước bromine. An toàn: làm nơi thoáng, bromine độc nên đeo găng và kính.
+**Ứng dụng**: tổng hợp polyethylene (PE) làm túi, màng bọc; tổng hợp ethylic alcohol bằng phản ứng cộng nước $CH_2=CH_2+H_2O\rightarrow CH_3-CH_2-OH$ (có acid làm xúc tác, đun nóng); thúc quả chín.
+
+## Ví dụ
+**Ví dụ 1.** Alkene có 4 nguyên tử C. Tìm công thức phân tử. Bước 1. Dùng số H bằng $2n$. Bước 2. Với n bằng 4, công thức là $C_4H_8$.
+
+**Ví dụ 2.** So sánh ethane và ethylene theo số H. Bước 1. Ethane có C2H6, ethylene có C2H4. Bước 2. Ethylene ít hơn hai H và có liên kết đôi.
+**Ví dụ 3.** Viết phương trình cộng nước vào ethylene. Bước 1. Một H gắn vào một C, nhóm OH gắn vào C còn lại. Bước 2. $CH_2=CH_2+H_2O\rightarrow CH_3-CH_2-OH$ (xúc tác acid, đun nóng), sản phẩm là ethylic alcohol.
+
+## Dễ nhầm
+- Công thức CnH2n chưa tự khẳng định cấu tạo alkene nếu chưa biết chất mạch hở.
+
+## Tóm tắt
+- Alkene có một liên kết đôi trong phạm vi bài.
+- Ethylene tham gia phản ứng cộng.
+- Trùng hợp ethylene tạo PE.
+
+CÂU HỎI
+1. Công thức ethylene là gì?
+A. CH4
+B. C2H4
+C. C2H6
+D. C3H8
+2. Đặc trưng cấu tạo alkene đang học là gì?
+A. Liên kết ba
+B. Không có carbon
+C. Một liên kết đôi C=C
+D. Nhiều liên kết ion
+3. Trùng hợp ethylene tạo vật liệu nào?
+A. Polyethylene
+B. Sắt
+C. Thủy tinh
+D. Muối ăn
+4. Alkene mạch hở có 5 C và một liên kết đôi có bao nhiêu H?
+A. 12
+B. 8
+C. 6
+D. 10
+5. Sản phẩm của phản ứng ethylene cộng với bromine có công thức nào?
+A. CH3-CH2Br
+B. C2H6
+C. CH2Br-CH2Br
+D. CHBr=CHBr
+6. Hiện tượng khi dẫn khí ethylene qua dung dịch nước bromine là gì?
+A. Dung dịch nhạt màu dần rồi mất màu
+B. Dung dịch hóa đỏ
+C. Xuất hiện kết tủa trắng
+D. Không có hiện tượng gì

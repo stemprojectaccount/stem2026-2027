@@ -42,6 +42,22 @@ Nhà em có thể có chiếc nồi cơm điện hay xe máy mang nhãn hiệu N
 - Ngày 8/8/1967, Hiệp hội các quốc gia Đông Nam Á (ASEAN) thành lập tại Băng Cốc, gồm In-đô-nê-xi-a, Ma-lai-xi-a, Phi-líp-pin, Xin-ga-po, Thái Lan. Mục đích là hợp tác kinh tế, văn hoá, giữ hoà bình và ổn định.
 - Năm 1976, Hiệp ước Ba-li nêu các nguyên tắc như tôn trọng chủ quyền, giải quyết tranh chấp bằng hoà bình.
 
+**Cách mạng Cu-ba và xây dựng chủ nghĩa xã hội**
+- Diễn biến: ngày 26/7/1953, Ca-xtơ-rô cùng nhiều thanh niên tấn công trại lính Môn-ca-đa. Cuộc tấn công thất bại nhưng thức tỉnh nhân dân. Năm 1956, lực lượng cách mạng từ Mê-hi-cô trở về, lập căn cứ ở vùng núi và đánh du kích. Ngày 1/1/1959, chế độ Ba-ti-xta sụp đổ.
+- Xây dựng CNXH: chính phủ cách mạng cải cách ruộng đất, quốc hữu hoá nhiều cơ sở; năm 1961 tuyên bố đi lên chủ nghĩa xã hội. Mỹ cấm vận Cu-ba từ đầu những năm 1960.
+- Thành tựu: xoá mù chữ (1961), y tế và giáo dục miễn phí, tuổi thọ cao. Khó khăn: kinh tế phụ thuộc đường và viện trợ Liên Xô; sau khi Liên Xô tan rã, Cu-ba khó khăn lớn.
+- Đánh giá: thành tựu xã hội lớn, ý chí độc lập mạnh mẽ, nhưng cấm vận và phụ thuộc bên ngoài kìm hãm kinh tế.
+
+**Nhật Bản, Trung Quốc, Ấn Độ**
+- Nhật Bản: sau 1945 bị Mỹ chiếm đóng; cải cách ruộng đất, giải tán tài phiệt, ban hành Hiến pháp mới (1946 – 1947). Tăng trưởng khoảng 10%/năm trong thời "thần kì"; chú trọng khoa học – kĩ thuật, giáo dục.
+- Trung Quốc: 1949 thành lập nước; giai đoạn 1953 – 1957 thực hiện kế hoạch 5 năm; sau đó "Đại nhảy vọt" (1958) và "Đại cách mạng văn hoá" (1966 – 1976) gây hậu quả nặng nề. Tháng 12/1978, cải cách, mở cửa với trọng tâm xây dựng kinh tế; lập các đặc khu kinh tế như Thâm Quyến; kinh tế tăng trưởng nhanh.
+- Ấn Độ: giành độc lập năm 1947; Nê-ru là Thủ tướng đầu tiên; tiến hành công nghiệp hoá, "cách mạng xanh" những năm 1960; theo đường lối không liên kết.
+
+**Đông Nam Á**
+- Giành độc lập: In-đô-nê-xi-a tuyên bố độc lập năm 1945; Phi-líp-pin năm 1946; Miến Điện năm 1948; Ma-lai-xi-a năm 1957; Cam-pu-chia năm 1953; Xin-ga-po tách khỏi Ma-lai-xi-a năm 1965.
+- Phát triển: Thái Lan, Ma-lai-xi-a, Xin-ga-po theo chiến lược công nghiệp hoá hướng ra xuất khẩu từ những năm 1960; Xin-ga-po trở thành nước công nghiệp mới.
+- Mục tiêu ASEAN: phát triển kinh tế, văn hoá, tiến bộ xã hội; giữ hoà bình, ổn định khu vực.
+
 ## Ví dụ
 **Ví dụ 1.** Nhật Bản nghèo tài nguyên. Vì sao kinh tế vẫn phát triển "thần kì"?
 Bước 1. Yếu tố con người: người lao động có kỉ luật, tay nghề cao, biết tiết kiệm.
@@ -51,6 +67,16 @@ Kết luận: yếu tố con người là quan trọng nhất.
 
 **Ví dụ 2.** Bru-nây vào ASEAN năm 1984. Đến năm 1991 ASEAN có mấy nước? Đã có Việt Nam chưa?
 Trả lời: Có 5 + 1 = 6 nước. Chưa có Việt Nam, vì nước ta gia nhập năm 1995.
+
+**Ví dụ 3.** Đánh giá kết quả xây dựng CNXH ở Cu-ba.
+Bước 1. Thành tựu: xoá mù chữ, y tế, giáo dục miễn phí.
+Bước 2. Khó khăn: bị Mỹ cấm vận, kinh tế phụ thuộc bên ngoài, khủng hoảng sau khi Liên Xô tan rã.
+Bước 3. Kết luận: Cu-ba đạt thành tựu về xã hội nhưng gặp nhiều khó khăn kinh tế.
+
+**Ví dụ 4.** Trung Quốc cải cách, mở cửa từ năm 1978 có khác gì trước đó?
+Bước 1. Trước đó chủ yếu nóng vội, đề cao đấu tranh chính trị.
+Bước 2. Từ tháng 12/1978 lấy xây dựng kinh tế làm trọng tâm, mở cửa với bên ngoài.
+Bước 3. Nhờ vậy kinh tế tăng trưởng nhanh, đời sống cải thiện.
 
 ## Dễ nhầm
 - Mỹ La-tinh không chỉ là Nam Mỹ mà còn gồm Mê-hi-cô, Trung Mỹ và nhiều đảo ở vùng Ca-ri-bê.
@@ -93,3 +119,27 @@ C. Hợp tác cùng phát triển, giữ hoà bình và ổn định khu vực
 D. Xoá bỏ biên giới để các nước gộp lại thành một quốc gia
 Đáp án: C
 Giải thích: ASEAN là tổ chức hợp tác khu vực, các nước vẫn giữ chủ quyền và đồng tiền riêng.
+
+5. Sự kiện nào mở đầu cho cách mạng Cu-ba?
+A. Lập ASEAN năm 1967
+B. Vụ Bãi biển Hi-rôn năm 1961
+C. Tấn công trại lính Môn-ca-đa năm 1953
+D. Thành lập SEV năm 1949
+Đáp án: C
+Giải thích: Cuộc tấn công trại Môn-ca-đa (26/7/1953) mở đầu cuộc đấu tranh cách mạng do Ca-xtơ-rô lãnh đạo.
+
+6. Tháng 12/1978, Trung Quốc có quyết định quan trọng nào?
+A. Cải cách, mở cửa
+B. Thành lập nước Cộng hoà Nhân dân Trung Hoa
+C. Đại cách mạng văn hoá
+D. Gia nhập ASEAN
+Đáp án: A
+Giải thích: Từ tháng 12/1978 Trung Quốc bắt đầu cải cách, mở cửa.
+
+7. Mục tiêu của ASEAN khi thành lập là gì?
+A. Lập liên minh quân sự chống Việt Nam
+B. Hợp tác kinh tế, văn hoá, giữ hoà bình ổn định khu vực
+C. Chia lại thuộc địa
+D. Chống phong trào giải phóng dân tộc
+Đáp án: B
+Giải thích: ASEAN thành lập để hợp tác, phát triển và giữ hoà bình, ổn định.

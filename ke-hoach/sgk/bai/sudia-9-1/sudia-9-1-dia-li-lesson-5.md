@@ -31,11 +31,35 @@ Em hãy nghĩ đến bữa cơm hằng ngày của gia đình: bát gạo, rau, 
 - Chăn nuôi: trâu, bò nhiều ở vùng núi phía Bắc và Tây Nguyên; lợn và gia cầm tập trung ở đồng bằng, gần đô thị.
 - Xu hướng: hình thành vùng chuyên canh, phát triển nông nghiệp xanh, ứng dụng công nghệ cao.
 
+**Các nhóm nhân tố ảnh hưởng đến nông nghiệp**
+- Tự nhiên: đất, nước, khí hậu, sinh vật quyết định loại cây, con. Ví dụ: đất phù sa và nước dồi dào ở hai đồng bằng lớn thuận lợi trồng lúa.
+- Dân cư và lao động: đông dân có kinh nghiệm sản xuất cho nhiều lao động. Ví dụ: người dân đồng bằng thâm canh lúa nhiều vụ.
+- Thị trường: nhu cầu trong nước, xuất khẩu quyết định sản xuất cái gì. Ví dụ: nhu cầu xuất khẩu giúp mở rộng cà phê, hồ tiêu, thuỷ sản.
+- Chính sách: giao đất, hỗ trợ vốn, khuyến nông. Ví dụ: chính sách khuyến khích vùng chuyên canh.
+- Khoa học kĩ thuật: giống mới, máy móc, công nghệ cao tăng năng suất, chất lượng.
+
+**Số liệu và phân bố** (làm tròn, những năm gần đây)
+- Lúa: sản lượng khoảng 43 triệu tấn/năm, đồng bằng sông Cửu Long cao nhất cả nước; nước ta xuất khẩu gạo hơn 7 triệu tấn/năm.
+- Thuỷ sản: sản lượng khoảng 9 triệu tấn, gồm đánh bắt và nuôi trồng; đồng bằng sông Cửu Long chiếm hơn một nửa.
+- Lâm nghiệp: khai thác gỗ rừng trồng khoảng 20 triệu m³/năm.
+- Vùng chuyên canh: cà phê ở Tây Nguyên; cao su ở Đông Nam Bộ và Tây Nguyên; chè ở trung du và miền núi phía Bắc; lúa, cây ăn quả ở đồng bằng sông Cửu Long.
+
+**Nông nghiệp xanh** là nền nông nghiệp sản xuất có hiệu quả, ít gây hại môi trường. Biện pháp: canh tác hữu cơ, tưới tiết kiệm nước, giảm phân bón hoá học và thuốc bảo vệ thực vật, tận dụng phụ phẩm. Ý nghĩa: nông sản sạch, dễ xuất khẩu, tăng thu nhập; bảo vệ đất, nước, không khí.
+
 ## Ví dụ
 **Ví dụ 1.** Tại sao cà phê lại trồng nhiều ở Tây Nguyên?
 Bước 1. Xác định yêu cầu về đất đai: cà phê cần đất badan màu mỡ, thoát nước tốt.
 Bước 2. Xác định yêu cầu về khí hậu: cà phê cần khí hậu phân mùa rõ, có mùa khô để thu hoạch và phơi sấy.
 Bước 3. Đối chiếu với Tây Nguyên: nơi đây có đất badan rộng lớn, khí hậu phù hợp, người dân có kinh nghiệm. Vì vậy cà phê được trồng nhiều và trở thành cây xuất khẩu chủ lực.
+
+**Ví dụ 2.** Phân tích nhân tố tự nhiên đối với việc trồng lúa ở đồng bằng sông Cửu Long.
+Bước 1. Đất: phù sa màu mỡ, bằng phẳng.
+Bước 2. Nước và khí hậu: nhiều nước từ sông, nóng ẩm quanh năm nên trồng nhiều vụ.
+Bước 3. Kết luận: nhờ tự nhiên thuận lợi, vùng này là vùng sản xuất lúa lớn nhất cả nước.
+
+**Ví dụ 3.** Một hộ trồng rau chuyển sang dùng phân hữu cơ và tưới nhỏ giọt. Đó là biện pháp gì và có lợi gì?
+Bước 1. Dùng phân hữu cơ giảm phân hoá học; tưới nhỏ giọt tiết kiệm nước. Đây là biện pháp của nông nghiệp xanh.
+Bước 2. Lợi ích: rau sạch hơn, giảm chi phí nước, đất ít bị chai cứng. Ý nghĩa: vừa có lợi kinh tế vừa bảo vệ môi trường.
 
 ## Dễ nhầm
 - Nhầm lúa là cây công nghiệp. Lúa là cây lương thực chính.
@@ -81,3 +105,19 @@ C. Gia cầm
 D. Bò sữa
 Đáp án: A
 Giải thích: Trâu khoẻ, chịu rét tốt, phù hợp vùng núi phía Bắc. Lợn và gia cầm tập trung nhiều ở đồng bằng, gần đô thị.
+
+5. Nhân tố nào sau đây thuộc nhóm nhân tố chính sách ảnh hưởng đến nông nghiệp?
+A. Đất phù sa màu mỡ
+B. Khí hậu nóng ẩm
+C. Hỗ trợ vốn, khuyến nông cho nông dân
+D. Nhu cầu của thị trường nước ngoài
+Đáp án: C
+Giải thích: Hỗ trợ vốn, khuyến nông là chính sách của Nhà nước; các phương án khác là tự nhiên hoặc thị trường.
+
+6. Biện pháp nào thể hiện nông nghiệp xanh?
+A. Tăng thật nhiều phân hoá học để thu hoạch nhanh
+B. Canh tác hữu cơ, tưới tiết kiệm nước
+C. Đốt rơm rạ ngay trên đồng sau vụ
+D. Phá rừng lấy đất trồng cây công nghiệp
+Đáp án: B
+Giải thích: Canh tác hữu cơ và tưới tiết kiệm nước giúp giảm tác hại với môi trường; các phương án còn lại gây hại cho đất, nước, không khí.

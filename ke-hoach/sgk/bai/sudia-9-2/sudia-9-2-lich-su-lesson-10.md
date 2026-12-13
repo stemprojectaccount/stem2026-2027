@@ -46,6 +46,17 @@ Em mở tấm bản đồ thế giới cũ của ông, in năm 1985, và thấy 
 - Cải tổ sai lầm, làm mất ổn định.
 - Các thế lực bên ngoài chống phá.
 
+**Xã hội, giáo dục, văn hoá, khoa học ở Liên Xô**
+- Xã hội: nhà nước bảo đảm việc làm, nhà ở, y tế và học tập miễn phí; đời sống nhân dân được cải thiện nhiều so với trước chiến tranh nhưng hàng tiêu dùng vẫn thiếu.
+- Giáo dục: xoá mù chữ, phổ cập giáo dục, đào tạo nhiều kĩ sư, nhà khoa học.
+- Văn hoá: văn học, âm nhạc, điện ảnh, múa ba-lê, thể thao phát triển, có nhiều tác phẩm nổi tiếng thế giới.
+- Khoa học: năm 1954 xây nhà máy điện nguyên tử đầu tiên; năm 1957 phóng vệ tinh; năm 1961 đưa Ga-ga-rin bay vào vũ trụ.
+
+**Đông Âu: chính trị và hợp tác**
+- Chính trị: sau 1944 – 1949 là các nhà nước dân chủ nhân dân; về sau Đảng Cộng sản (hoặc Đảng Công nhân) giữ vai trò lãnh đạo.
+- Hợp tác: năm 1949 lập Hội đồng Tương trợ Kinh tế (SEV) để hợp tác kinh tế; năm 1955 lập Tổ chức Hiệp ước Vác-sa-va về quân sự.
+- Cuối những năm 1980: nhiều nước Đông Âu khủng hoảng, chế độ cũ sụp đổ. Bức tường Béc-lin bị phá năm 1989, nước Đức thống nhất năm 1990. Năm 1991, SEV và Hiệp ước Vác-sa-va chấm dứt hoạt động.
+
 ## Ví dụ
 **Ví dụ 1.** Từ năm 1949 đến năm 1961, Liên Xô đạt những thành tựu khoa học nào? Chúng nói lên điều gì?
 Bước 1. Kể theo năm: bom nguyên tử (1949), vệ tinh nhân tạo (1957), con người bay vào vũ trụ (1961).
@@ -53,6 +64,11 @@ Bước 2. Nhận xét: chỉ 12 năm, Liên Xô đi từ phá thế độc quy�
 
 **Ví dụ 2.** Liên Xô sản xuất rất nhiều thép, nhưng người dân vẫn phải xếp hàng mua hàng tiêu dùng. Điều này cho thấy điểm yếu gì?
 Trả lời: Cơ cấu kinh tế mất cân đối. Nhà nước chú trọng công nghiệp nặng, kế hoạch đặt từ trên xuống nên không theo kịp nhu cầu hằng ngày của người dân.
+
+**Ví dụ 3.** Vì sao SEV ra đời năm 1949 và vì sao nó chấm dứt?
+Bước 1. Mục đích: giúp các nước xã hội chủ nghĩa hợp tác, hỗ trợ nhau về kinh tế.
+Bước 2. Khi chế độ xã hội chủ nghĩa ở Đông Âu sụp đổ, cơ sở hợp tác không còn.
+Bước 3. Năm 1991, SEV chấm dứt hoạt động.
 
 ## Dễ nhầm
 - Liên Xô không phải là nước Nga. Nga chỉ là một trong 15 nước cộng hoà của Liên Xô.
@@ -95,3 +111,27 @@ C. Đổi mới kịp thời, đúng cách và giữ đất nước ổn định
 D. Dồn sức cho công nghiệp nặng, chưa cần hàng tiêu dùng
 Đáp án: C
 Giải thích: Trì trệ kéo dài và cải tổ vội vàng đều gây hại, nên cần đổi mới sớm, có bước đi phù hợp.
+
+5. Liên Xô đạt thành tựu nào về khoa học - kĩ thuật?
+A. Đưa người lên Sao Hoả năm 1961
+B. Phát minh ra máy tính cá nhân năm 1990
+C. Chế tạo bom nguyên tử năm 1991
+D. Phóng vệ tinh nhân tạo đầu tiên của loài người năm 1957
+Đáp án: D
+Giải thích: Năm 1957 Liên Xô phóng vệ tinh nhân tạo đầu tiên; bom nguyên tử năm 1949; Ga-ga-rin bay năm 1961.
+
+6. Hội đồng Tương trợ Kinh tế (SEV) được lập ra để làm gì?
+A. Hợp tác kinh tế giữa các nước xã hội chủ nghĩa
+B. Hợp tác quân sự chống Liên Xô
+C. Hỗ trợ các nước Mỹ La-tinh
+D. Thay Liên hợp quốc
+Đáp án: A
+Giải thích: SEV thành lập năm 1949 để các nước xã hội chủ nghĩa hợp tác kinh tế.
+
+7. Sự kiện nào xảy ra ở Đức năm 1990?
+A. Liên Xô tan rã
+B. Chiến tranh thế giới bùng nổ
+C. Nước Đức thống nhất
+D. SEV thành lập
+Đáp án: C
+Giải thích: Năm 1989 bức tường Béc-lin bị phá, năm 1990 nước Đức thống nhất.

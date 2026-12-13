@@ -5,8 +5,7 @@ nguon: gemini
 timanh: delta landscape; mekong river vietnam
 images:
   - Can Tho, Vietnam, Floating Market, Sale.jpg | Chợ nổi Cái Răng ở Cần Thơ
-  - Banjarmasin floating market, 2018.jpg | Chợ nổi trên sông ở Banjarmasin, Indonesia
-  - Floating market in khlong in Bangkok 1963 15.jpg | Chợ nổi trên kênh ở Bangkok, năm 1963
+  - Cai Rang Floating Market 1.jpg | Ghe thuyền buôn bán nông sản trên chợ nổi Cái Răng, Cần Thơ
 videos:
   - lTHq2XPDaw0 | Bài giảng cùng bài trên YouTube.
   - tr84AbAqYpQ | Bài giảng trên kênh VietJack Tiểu học & THCS.
@@ -24,10 +23,34 @@ Em hãy tưởng tượng về một vùng đất trù phú với những vườ
 - Kinh tế: Dẫn đầu cả nước về sản xuất lúa gạo, nuôi trồng và xuất khẩu thủy sản, cây ăn quả. Công nghiệp đang phát triển gắn liền với chế biến nông thủy sản.
 - Vấn đề môi trường: Chịu ảnh hưởng nặng nề của biến đổi khí hậu, hiện tượng xâm nhập mặn, thiếu nước ngọt vào mùa khô và ngập lụt mùa mưa.
 
+**Dân cư, dân tộc và vấn đề xã hội**
+- Dân số khoảng 17 triệu người, mật độ hơn 400 người/km², cao hơn mức trung bình cả nước.
+- Dân tộc: Kinh là đông nhất; còn Khơ-me (hơn 1 triệu người), Hoa, Chăm sống đan xen. Người Khơ-me có Tết Chol Chnam Thmay, lễ Ok Om Bok.
+- Vấn đề xã hội: tỉ lệ lao động qua đào tạo còn thấp hơn mức trung bình cả nước; phần lớn lao động làm nông nghiệp, thu nhập chưa ổn định; nhiều người trẻ đi làm ở khu công nghiệp, đô thị lớn (di cư); thiếu việc làm tại chỗ, giáo dục còn hạn chế.
+- Giải pháp: đào tạo nghề, phát triển chế biến, tạo việc làm, nâng cao thu nhập, chăm lo giáo dục.
+
+**Số liệu và phân bố ngành kinh tế thế mạnh**
+- Lúa: hơn một nửa sản lượng lúa cả nước; xuất khẩu gạo phần lớn từ vùng này; trồng nhiều ở các vùng đất phù sa dọc sông Tiền, sông Hậu.
+- Thuỷ sản: hơn một nửa sản lượng thuỷ sản cả nước, cá tra gần như toàn bộ; tôm nuôi nhiều ở ven biển Cà Mau và các tỉnh ven biển.
+- Cây ăn quả: xoài, bưởi, sầu riêng, nhãn, chôm chôm, dừa; vùng sản xuất tập trung ở các cù lao, vùng phù sa ngọt dọc sông.
+- Công nghiệp chế biến: xay xát, chế biến thuỷ sản, rau quả.
+
+**Vùng kinh tế trọng điểm ĐBSCL** gồm Cần Thơ, An Giang, Kiên Giang, Cà Mau (theo quy hoạch trước sắp xếp; nay là Cần Thơ, An Giang gồm cả Kiên Giang cũ, và Cà Mau). Thế mạnh: sản xuất lúa gạo, thuỷ sản, trái cây; giao thông thuỷ. Vai trò: trung tâm sản xuất, chế biến và xuất khẩu nông sản, thuỷ sản của cả vùng.
+
 ## Ví dụ
 **Ví dụ 1.** Xác định thế mạnh lớn nhất về tài nguyên thiên nhiên để phát triển nông nghiệp ở vùng Đồng bằng sông Cửu Long.
 Bước 1. Dựa vào đặc điểm đất đai và nguồn nước của vùng, ta thấy đất phù sa màu mỡ và nguồn nước ngọt dồi dào là nền tảng quan trọng nhất.
 Bước 2. Kết luận đất phù sa và khí hậu thuận lợi giúp vùng trở thành vựa lúa lớn nhất cả nước.
+
+**Ví dụ 2.** Một vùng có sản lượng lúa 24 triệu tấn, cả nước 43 triệu tấn. Tính tỉ lệ của vùng.
+Bước 1. 24 : 43 ≈ 0,558.
+Bước 2. Nhân 100: khoảng 55,8%, tức là hơn một nửa.
+Nhận xét: vùng này là vựa lúa lớn nhất cả nước. (Số liệu làm tròn để tập tính.)
+
+**Ví dụ 3.** Phân tích vì sao lao động trẻ ĐBSCL di cư ra khu công nghiệp.
+Bước 1. Nông nghiệp thu nhập thấp, việc làm mang tính mùa vụ.
+Bước 2. Khu công nghiệp, đô thị lớn có việc làm, lương ổn định hơn.
+Bước 3. Giải pháp: phát triển công nghiệp chế biến tại chỗ, đào tạo nghề cho lao động.
 
 ## Dễ nhầm
 - Nhầm lẫn giữa thế mạnh trồng lúa nước của Đồng bằng sông Cửu Long với thế mạnh trồng cây công nghiệp lâu năm của vùng Đông Nam Bộ.
@@ -70,3 +93,35 @@ C. Hiện tượng sạt lở bờ biển miền Trung
 D. Mùa đông lạnh giá làm chết cây trồng
 Đáp án: B
 Giải thích: Vào mùa khô, lượng mưa ít kết hợp triều cường làm nước mặn xâm nhập sâu vào nội đồng, gây thiếu nước ngọt cho sinh hoạt và sản xuất.
+
+5. Dân tộc nào là đông nhất ở Đồng bằng sông Cửu Long?
+A. Khơ-me
+B. Hoa
+C. Chăm
+D. Kinh
+Đáp án: D
+Giải thích: Người Kinh đông nhất; Khơ-me, Hoa, Chăm sống đan xen.
+
+6. Vấn đề xã hội nào của ĐBSCL liên quan đến lao động?
+A. Không có người nông dân
+B. Thiếu hẳn nhà ở
+C. Không có trường học
+D. Lao động qua đào tạo còn thấp hơn mức trung bình
+Đáp án: D
+Giải thích: Tỉ lệ lao động qua đào tạo thấp, nhiều người đi làm xa.
+
+7. Sản phẩm nào gần như được nuôi toàn bộ ở ĐBSCL?
+A. Cá tra
+B. Cá hồi
+C. Cá mú xứ lạnh
+D. Tôm hùm Bắc Âu
+Đáp án: A
+Giải thích: Cá tra tập trung dọc sông Tiền, sông Hậu.
+
+8. Vùng kinh tế trọng điểm ĐBSCL có vai trò gì?
+A. Trung tâm điện hạt nhân
+B. Trung tâm khai thác than
+C. Trung tâm sản xuất, chế biến, xuất khẩu nông sản và thuỷ sản
+D. Trung tâm luyện thép
+Đáp án: C
+Giải thích: Vùng này gắn với lúa gạo, thuỷ sản, trái cây.

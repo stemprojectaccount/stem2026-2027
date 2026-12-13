@@ -22,11 +22,15 @@ Khi trình tự gene thay đổi, mRNA được tạo ra có thể thay đổi. 
 Thêm hoặc mất một cặp nucleotide trong vùng mã hóa có thể làm lệch khung đọc từ vị trí đột biến. Mức ảnh hưởng phụ thuộc vị trí, loại đột biến và chức năng gene, môi trường. Có đột biến gây hại, có đột biến trung tính và có đột biến có lợi trong điều kiện nhất định.
 
 Đột biến tạo nguồn allele mới cho biến dị di truyền và tiến hóa. Đột biến trong tế bào sinh dục hoặc dòng tế bào tạo giao tử có thể truyền cho đời sau.
+**Ví dụ cụ thể.** Bệnh hồng cầu hình liềm: đột biến thay một cặp nucleotide ở gene mã hóa chuỗi beta của hemoglobin làm một amino acid (glutamic acid) bị thay bằng valine, hemoglobin kết tụ, hồng cầu biến dạng hình liềm, người bệnh thiếu máu. Bạch tạng: đột biến gene làm mất hoạt động của enzyme tạo sắc tố melanin, da, tóc trắng, mắt nhạy cảm với ánh sáng.
+**Đột biến có lợi, có hại**: có hại như hai bệnh trên; có lợi như đột biến làm cây lúa thân thấp, chống đổ, hoặc đột biến tạo vi khuẩn không bị thuốc kháng sinh tiêu diệt (có lợi cho vi khuẩn nhưng gây khó khăn cho con người). Nhiều đột biến trung tính, không thay đổi tính trạng.
+**Ý nghĩa**: đột biến là nguyên liệu cho chọn lọc tự nhiên, chọn giống; nhưng đa số đột biến gene có hại hoặc trung tính, nên cần giảm tiếp xúc với tia phóng xạ, hóa chất độc.
 
 ## Ví dụ
 **Ví dụ 1.** Một đoạn DNA mất một cặp nucleotide. Đây là dạng gì? Bước 1. Xác định thay đổi là giảm số cặp đi một. Bước 2. Đột biến mất một cặp nucleotide.
 
 **Ví dụ 2.** Một thay thế nucleotide vẫn mã hóa cùng amino acid. Protein có chắc đổi trình tự không? Bước 1. Codon mới vẫn mã hóa amino acid cũ. Bước 2. Tại vị trí đó, trình tự amino acid không đổi.
+**Ví dụ 3.** Codon GAG (glutamic acid) đột biến thành GUG (valine). Dạng đột biến nào? Bước 1. Chỉ một nucleotide A bị thay bằng U ở mRNA (tương ứng thay một cặp nucleotide ở DNA). Bước 2. Đây là đột biến thay thế một cặp nucleotide, làm đổi amino acid.
 
 ## Dễ nhầm
 - Đột biến gene không luôn gây hại hay biểu hiện ngay.
@@ -68,3 +72,19 @@ C. Nước
 D. Allele mới
 Đáp án: D
 Giải thích: Trình tự gene thay đổi có thể tạo allele mới.
+
+5. Bệnh hồng cầu hình liềm liên quan đến dạng đột biến nào?
+A. Thay thế một cặp nucleotide
+B. Mất toàn bộ nhiễm sắc thể
+C. Tăng gấp đôi bộ NST
+D. Thêm một nhiễm sắc thể giới tính
+Đáp án: A
+Giải thích: Thay một cặp nucleotide làm đổi một amino acid trong hemoglobin.
+
+6. Bệnh bạch tạng ở người có nguyên nhân chủ yếu nào?
+A. Thiếu vitamin C
+B. Nhiễm khuẩn qua da
+C. Đột biến gene làm mất enzyme tạo melanin
+D. Tiếp xúc ánh sáng quá ít
+Đáp án: C
+Giải thích: Thiếu melanin do gene đột biến nên da, tóc, mắt thiếu sắc tố.

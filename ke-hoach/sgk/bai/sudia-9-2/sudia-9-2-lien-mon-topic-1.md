@@ -17,11 +17,33 @@ videos:
 ## Kiến thức cần nhớ
 Khi em quan sát một thành phố đông đúc ngày nay, em có tự hỏi quá trình hình thành và phát triển của các đô thị diễn ra như thế nào không. Đô thị nước ta trải qua nhiều giai đoạn lịch sử gắn liền với công cuộc dựng nước và giữ nước. Thời phong kiến, các trung tâm đô thị thường ra đời ở vị trí thuận lợi về giao thông và quân sự để làm kinh đô hoặc trung tâm buôn bán như Thăng Long hay Phố Hiến. Bước sang thời kỳ Pháp thuộc, nhiều đô thị mới xuất hiện mang phong cách quy hoạch phương Tây nhằm phục vụ mục đích khai thác thuộc tính kinh tế. Ngày nay, hệ thống đô thị nước ta phát triển mạnh mẽ với các đô thị đặc biệt và đô thị trực thuộc trung ương. Các thành phố lớn đóng vai trò là động lực tăng trưởng kinh tế, trung tâm khoa học công nghệ, giáo dục và dịch vụ tài chính hàng đầu. Đô thị hóa góp phần chuyển dịch cơ cấu kinh tế theo hướng công nghiệp hóa, hiện đại hóa nhưng cũng đặt ra thách thức về ùn tắc giao thông, ô nhiễm môi trường và nhà ở. Giải quyết tốt các vấn đề này giúp đô thị phát triển bền vững.
 
+**Vai trò của đô thị với vùng, quốc gia, khu vực**
+- Với vùng: đô thị là trung tâm kinh tế, thị trường, dịch vụ, giáo dục, y tế; lan toả phát triển cho vùng xung quanh.
+- Với quốc gia: tập trung cơ quan nhà nước, ngân hàng, doanh nghiệp lớn, đóng góp phần lớn GDP; "trung tâm quyền lực và kinh tế".
+- Với khu vực, thế giới: đô thị lớn là đầu mối giao thông, tài chính, văn hoá.
+- Ví dụ thế giới: Luân Đôn là trung tâm tài chính và chính trị của Vương quốc Anh; Tô-ky-ô là thủ đô và trung tâm kinh tế của Nhật Bản, vùng đô thị lớn nhất thế giới với hơn 30 triệu dân.
+- Ví dụ Việt Nam: Hà Nội là trung tâm chính trị, văn hoá; Thành phố Hồ Chí Minh là trung tâm kinh tế, tài chính; Đà Nẵng, Hải Phòng, Cần Thơ là trung tâm của vùng.
+
+**Đô thị hoá thời công nghiệp và hậu công nghiệp**
+- Xã hội công nghiệp (từ thế kỉ XVIII – XIX): máy móc, nhà máy tập trung ở thành phố, dân nông thôn đến làm công nhân nên đô thị mở rộng nhanh.
+- Xã hội hậu công nghiệp: dịch vụ, tri thức, công nghệ giữ vai trò chính; đô thị phát triển theo chiều sâu, hình thành siêu đô thị (từ khoảng 10 triệu dân trở lên) và đô thị thông minh dùng dữ liệu, cảm biến, giao thông thông minh.
+- Từ năm 2007, hơn một nửa dân số thế giới sống ở đô thị.
+
+**Tác động của đô thị hoá ở Việt Nam**
+- Tỉ lệ đô thị hoá: khoảng 20% (1989), khoảng 34% (2019), gần 40% những năm gần đây.
+- Tích cực: tăng trưởng kinh tế, chuyển dịch cơ cấu lao động, thu nhập tăng.
+- Tiêu cực: ùn tắc, ô nhiễm, thiếu nhà ở, áp lực dịch vụ công; đô thị lớn cần được quy hoạch để hỗ trợ phát triển vùng.
+
 ## Ví dụ
 **Ví dụ 1.** Em hãy xác định vai trò của các đô thị lớn ở nước ta hiện nay trong nền kinh tế.
 Bước 1. Nhận diện các đô thị lớn như Hà Nội, Thành phố Hồ Chí Minh, Đà Nẵng, Cần Thơ.
 Bước 2. Phân tích các đóng góp của những thành phố này đối với GDP, thu hút đầu tư nước ngoài và tạo việc làm.
 Bước 3. Kết luận đô thị lớn là trung tâm kinh tế trọng điểm, thúc đẩy sự phát triển của các vùng xung quanh.
+
+**Ví dụ 2.** Một tỉnh có 1 triệu dân, năm 2019 có 300 nghìn người ở đô thị; năm sau 400 nghìn. Tính tỉ lệ đô thị hoá mỗi năm.
+Bước 1. Năm đầu: 300 nghìn : 1 triệu = 0,3, tức là 30%.
+Bước 2. Năm sau (giữ dân số 1 triệu): 400 nghìn : 1 triệu = 40%.
+Nhận xét: tỉ lệ đô thị hoá tăng 10 điểm phần trăm.
 
 ## Dễ nhầm
 - Nhầm lẫn giữa các trung tâm đô thị thời phong kiến chỉ thuần túy làm kinh đô với các đô thị mang tính chất cả thị trường buôn bán sầm uất.
@@ -64,3 +86,27 @@ C. Bảo tồn các giá trị kiến trúc cổ xưa của triều đình phong
 D. Chuyển dịch toàn bộ dân cư thành thị về các vùng nông thôn sinh sống.
 Đáp án: A
 Giải thích: Dưới thời Pháp thuộc, người Pháp cho xây dựng và mở rộng nhiều đô thị mới nhằm phục vụ cho mục đích khai thác thuộc địa và giao thương.
+
+5. Vai trò nào sau đây là của đô thị với quốc gia?
+A. Không ảnh hưởng gì
+B. Chỉ trồng lúa
+C. Chỉ khai thác rừng
+D. Tập trung cơ quan nhà nước, doanh nghiệp lớn, đóng góp nhiều GDP
+Đáp án: D
+Giải thích: Đô thị lớn là trung tâm kinh tế, chính trị của quốc gia.
+
+6. Đặc điểm nào đúng với đô thị hoá thời hậu công nghiệp?
+A. Không có thành phố
+B. Chỉ có nhà máy dệt
+C. Dịch vụ, tri thức, công nghệ giữ vai trò chính
+D. Dân cư giảm mạnh
+Đáp án: C
+Giải thích: Hậu công nghiệp dựa vào dịch vụ, tri thức, công nghệ.
+
+7. Đô thị hoá nhanh gây ra vấn đề nào?
+A. Ùn tắc giao thông, ô nhiễm, thiếu nhà ở
+B. Thừa đất xây
+C. Hết dịch vụ
+D. Dân số tăng chậm
+Đáp án: A
+Giải thích: Dân tăng nhanh gây áp lực lên hạ tầng và môi trường.

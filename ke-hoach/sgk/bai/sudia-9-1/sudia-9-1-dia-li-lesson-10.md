@@ -1,6 +1,7 @@
 ---
 id: sudia-9-1-dia-li-lesson-10
 title: Dịch vụ
+checked: yes
 nguon: gemini
 timanh: Vietnam service sector map; Vietnam trade logistics illustration
 images:
@@ -34,6 +35,27 @@ Em hãy nghĩ đến chuyến đi chơi xa: em đi xe khách, gửi tin nhắn c
 - Thương mại: nội thương phát triển mạnh, ngoại thương mở rộng với nhiều đối tác. Hà Nội và Thành phố Hồ Chí Minh là trung tâm thương mại lớn nhất.
 - Du lịch: giàu tài nguyên tự nhiên và nhân văn, phát triển cả du lịch biển, núi, văn hoá, sinh thái.
 
+**Các nhân tố ảnh hưởng đến dịch vụ**
+- Dân cư: đông dân, thu nhập cao thì nhu cầu dịch vụ lớn.
+- Kinh tế: sản xuất phát triển cần nhiều dịch vụ vận tải, tài chính.
+- Hạ tầng: đường, cảng, mạng viễn thông tốt thì dịch vụ phát triển.
+- Vị trí: nơi nằm trên tuyến giao thông quan trọng thuận lợi cho thương mại, du lịch.
+- Chính sách: ưu đãi, đầu tư và chuyển đổi số.
+Ví dụ: thành phố đông dân và nhiều khách du lịch có nhiều siêu thị, khách sạn, nhà hàng vì nhu cầu lớn.
+
+**Xác định các tuyến giao thông trên bản đồ**
+- Đọc bảng chú giải để biết kí hiệu đường bộ, đường sắt, cảng biển, sân bay.
+- Quốc lộ 1 nối Lạng Sơn đến Cà Mau, dài khoảng 2 300 km, chạy dọc đất nước. Đường Hồ Chí Minh đi phía tây, qua miền núi, nối Cao Bằng đến Cà Mau.
+- Đường sắt Bắc – Nam nối Hà Nội với Thành phố Hồ Chí Minh, dài hơn 1 700 km.
+- Cảng biển lớn: Hải Phòng, Đà Nẵng, Thành phố Hồ Chí Minh và cụm Cái Mép – Thị Vải.
+- Sân bay quốc tế: Nội Bài (Hà Nội), Tân Sơn Nhất (Thành phố Hồ Chí Minh), Đà Nẵng, Cam Ranh, Phú Quốc. Sân bay Long Thành (Đồng Nai) là sân bay quốc tế lớn mới của vùng Đông Nam Bộ.
+
+**Bưu chính viễn thông và chuyển đổi số**
+- Internet vào Việt Nam chính thức năm 1997; vệ tinh VINASAT-1 được phóng năm 2008; mạng 4G phát triển từ những năm 2016 – 2017 và 5G triển khai gần đây.
+- Số thuê bao điện thoại di động lớn hơn số dân; hơn 70 triệu người dùng Internet, chiếm hơn 70% dân số.
+- Bưu chính chuyển phát phát triển cùng thương mại điện tử.
+- Vai trò: thúc đẩy chuyển đổi số, dịch vụ công trực tuyến, thanh toán không dùng tiền mặt.
+
 ## Ví dụ
 **Ví dụ 1.** Xác định loại hình dịch vụ trong tình huống.
 Bước 1. Đọc tình huống: gia đình em đặt vé máy bay, gửi hàng qua bưu điện, mua sắm ở siêu thị.
@@ -45,6 +67,16 @@ Bước 4. Kết luận: một chuyến đi của gia đình có thể dùng nhi
 Bước 1. Đọc tên biểu đồ, đơn vị và các năm.
 Bước 2. So sánh tỉ trọng dịch vụ qua các năm để thấy xu hướng tăng hay giảm.
 Bước 3. Nêu nhận xét ngắn gọn, dựa đúng số liệu trên biểu đồ.
+
+**Ví dụ 3.** Phân tích nhân tố hạ tầng đối với dịch vụ du lịch.
+Bước 1. Nơi có sân bay, đường tốt thì khách dễ đến.
+Bước 2. Khách đông kéo theo khách sạn, nhà hàng, vận tải phát triển.
+Bước 3. Kết luận: hạ tầng giao thông là điều kiện để du lịch phát triển.
+
+**Ví dụ 4.** Cách xác định tuyến đường sắt Bắc – Nam trên bản đồ.
+Bước 1. Tìm kí hiệu đường sắt trong chú giải.
+Bước 2. Lần theo tuyến từ Hà Nội, qua các thành phố dọc duyên hải, tới Thành phố Hồ Chí Minh.
+Bước 3. Ghi tên các điểm đầu, điểm cuối và một vài ga lớn dọc đường.
 
 ## Dễ nhầm
 - Dịch vụ không tạo ra sản phẩm vật chất, nhưng vẫn là ngành kinh tế quan trọng, không phải ngành phụ.
@@ -91,3 +123,27 @@ C. Gửi hàng qua bưu điện.
 D. Xem phim ở rạp.
 Đáp án: C
 Giải thích: Bưu chính viễn thông phục vụ sản xuất và kinh doanh nên thuộc dịch vụ sản xuất. Mua sắm, du lịch, xem phim thuộc dịch vụ tiêu dùng.
+
+5. Quốc lộ 1 nối hai điểm đầu - cuối nào?
+A. Hà Nội - Hải Phòng
+B. Huế - Cần Thơ
+C. Cao Bằng - Đà Nẵng
+D. Lạng Sơn - Cà Mau
+Đáp án: D
+Giải thích: Quốc lộ 1 chạy dọc đất nước từ cửa khẩu Lạng Sơn đến Cà Mau.
+
+6. Sân bay nào sau đây là sân bay quốc tế của nước ta?
+A. Nội Bài
+B. Một sân bay nhỏ chỉ phục vụ nội địa
+C. Một bến xe khách lớn
+D. Một ga đường sắt
+Đáp án: A
+Giải thích: Nội Bài là sân bay quốc tế ở Hà Nội.
+
+7. Nhân tố nào dưới đây thuộc nhóm hạ tầng ảnh hưởng đến dịch vụ?
+A. Số ngày mưa trong năm
+B. Mạng lưới đường, cảng và viễn thông
+C. Khoáng sản trong lòng đất
+D. Hướng chảy của sông
+Đáp án: B
+Giải thích: Đường, cảng, viễn thông là cơ sở vật chất để dịch vụ phát triển.

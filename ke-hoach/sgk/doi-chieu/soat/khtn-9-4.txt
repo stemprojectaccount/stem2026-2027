@@ -1,0 +1,762 @@
+### khtn-9-2-lesson-37 (Khoa học tự nhiên 9: Các quy luật di truyền của Mendel)
+## Mục tiêu
+- Phát biểu quy luật phân li và phân li độc lập ở mức cơ bản.
+- Lập sơ đồ lai và tính tỉ lệ kiểu gene, kiểu hình.
+
+## Kiến thức cần nhớ
+Mendel nghiên cứu các cặp tính trạng tương phản của đậu Hà Lan. Trong trường hợp trội hoàn toàn, allele trội A biểu hiện ở cả AA và Aa, allele lặn a biểu hiện ở aa.
+
+**Quy luật phân li**: khi hình thành giao tử, hai allele của một gene phân li về các giao tử, mỗi giao tử nhận một allele. Cơ thể Aa tạo hai loại giao tử A và a với tỉ lệ xấp xỉ bằng nhau. Khi thụ tinh, các allele tổ hợp trở lại.
+
+Với hai gene nằm trên các cặp nhiễm sắc thể khác nhau, nếu xét sự phân li độc lập, cơ thể AaBb tạo bốn loại giao tử AB, Ab, aB, ab có tỉ lệ bằng nhau. Phép lai AaBb với AaBb trong trường hợp trội hoàn toàn từng cặp cho tỉ lệ kiểu hình 9:3:3:1.
+
+Khi giải, quy ước gene, xác định kiểu gene bố mẹ, liệt kê giao tử rồi lập bảng tổ hợp và đếm từng loại đời con.
+**Kí hiệu**: P là thế hệ bố mẹ xuất phát; $F_1$ là thế hệ con thứ nhất; $F_2$ là thế hệ con thứ hai (do $F_1$ giao phối hoặc tự thụ phấn); dấu $\times$ chỉ phép lai; G (giao tử) ghi các giao tử tạo ra. Sơ đồ lai gồm: quy ước gene, kiểu gene và kiểu hình của P, giao tử, kiểu gene và kiểu hình $F_1$, $F_2$.
+**Thí nghiệm lai một cặp tính trạng.** Mendel lai đậu hoa tím thuần chủng với hoa trắng. Quy ước A: hoa tím, a: hoa trắng.
+P: AA (tím) $\times$ aa (trắng). G: A; a. $F_1$: Aa, 100% hoa tím. $F_1\times F_1$: Aa $\times$ Aa, G: A, a và A, a. $F_2$: 1AA : 2Aa : 1aa, tức 3 tím : 1 trắng (kết quả thực nghiệm gần 3:1, như 705 tím : 224 trắng). Giải thích: allele phân li về giao tử rồi tổ hợp ngẫu nhiên khi thụ tinh.
+**Lai phân tích** là phép lai giữa cơ thể mang tính trạng trội (chưa biết kiểu gene) với cơ thể lặn aa. Nếu con đồng loạt trội thì cơ thể trội là AA ($AA\times aa\rightarrow$ 100% Aa). Nếu con phân li 1 trội : 1 lặn thì cơ thể trội là Aa ($Aa\times aa\rightarrow$ 1Aa : 1aa). Vai trò: xác định kiểu gene của cá thể trội, chọn giống thuần chủng.
+**Lai hai cặp tính trạng.** Hạt vàng (A), hạt trơn (B) trội so với hạt xanh (a), hạt nhăn (b). P: AABB (vàng, trơn) $\times$ aabb (xanh, nhăn); $F_1$: AaBb, 100% vàng trơn. $F_1\times F_1$: giao tử AB, Ab, aB, ab ở mỗi bên, $F_2$ có 16 tổ hợp: 9 vàng trơn : 3 vàng nhăn : 3 xanh trơn : 1 xanh nhăn (Mendel thu 315 : 101 : 108 : 32). **Quy luật phân li độc lập**: các cặp allele phân li độc lập trong giảm phân, các giao tử tổ hợp tự do khi thụ tinh.
+
+## Ví dụ
+**Ví dụ 1.** Lai Aa với Aa, A trội hoàn toàn. Tìm tỉ lệ. Bước 1. Mỗi bên tạo A và a. Bước 2. Con có AA:Aa:aa = 1:2:1; kiểu hình trội:lặn = 3:1.
+
+**Ví dụ 2.** Lai Aa với aa. Tỉ lệ con biểu hiện lặn? Bước 1. Aa cho A và a, aa chỉ cho a. Bước 2. Con gồm 1/2 Aa và 1/2 aa, nên lặn chiếm 50%.
+**Ví dụ 3.** Cây hoa tím chưa rõ kiểu gene được lai với cây hoa trắng, đời con có 52 tím và 49 trắng. Xác định kiểu gene. Bước 1. Tỉ lệ gần 1:1. Bước 2. Cây hoa tím là Aa, vì Aa $\times$ aa cho 1Aa : 1aa.
+
+## Dễ nhầm
+- Tỉ lệ 3:1 là kiểu hình ở điều kiện trội hoàn toàn, kiểu gene là 1:2:1.
+
+## Tóm tắt
+- Mỗi giao tử nhận một allele của gene.
+- Allele tổ hợp khi thụ tinh.
+- Các gene ở cặp nhiễm sắc thể khác nhau có thể phân li độc lập.
+
+CÂU HỎI
+1. Aa tạo giao tử nào?
+A. Chỉ Aa
+B. A và a
+C. Chỉ AA
+D. Chỉ aa
+2. Aa lai Aa, xác suất aa bằng bao nhiêu?
+A. 1/2
+B. 3/4
+C. 1/4
+D. 1
+3. AaBb phân li độc lập cho bao nhiêu loại giao tử?
+A. 4
+B. 1
+C. 2
+D. 8
+4. Trong phép lai AA với aa, con có kiểu gene nào?
+A. AA
+B. aa
+C. 1/2 AA
+D. Aa
+5. Trong phép lai hai cặp tính trạng AaBb $\times$ AaBb (trội hoàn toàn), tỉ lệ cá thể kiểu hình lặn cả hai tính trạng là bao nhiêu?
+A. 1/4
+B. 3/16
+C. 9/16
+D. 1/16
+6. Lai phân tích một cây hoa tím cho đời con 1 tím : 1 trắng. Kiểu gene của cây hoa tím là gì?
+A. AA
+B. aa
+C. Aa
+D. AaBb
+
+### khtn-9-2-lesson-38 (Khoa học tự nhiên 9: Nucleic acid và gene)
+## Mục tiêu
+- Phân biệt DNA, RNA và đơn vị cấu tạo nucleotide.
+- Giải thích mối quan hệ giữa DNA và gene.
+
+## Kiến thức cần nhớ
+**Nucleic acid** gồm DNA và RNA, là các đại phân tử được cấu tạo từ nhiều nucleotide. Mỗi nucleotide gồm một nhóm phosphate, một đường năm carbon và một nitrogenous base.
+
+DNA thường có hai mạch xoắn quanh nhau. Bốn loại nucleotide của DNA được kí hiệu A, T, G, C. Các base giữa hai mạch liên kết theo nguyên tắc bổ sung: A với T, G với C. Trình tự nucleotide lưu giữ thông tin di truyền.
+
+RNA thường có một mạch, đường ribose và bốn loại base A, U, G, C. Các loại RNA tham gia những chức năng khác nhau. mRNA mang thông tin dùng tổng hợp protein; tRNA vận chuyển amino acid; rRNA tham gia cấu tạo ribosome.
+
+Gene là một đoạn DNA mang thông tin tạo sản phẩm có chức năng. Trình tự nucleotide của gene có thể quyết định trình tự amino acid của protein thông qua RNA. Sự đa dạng của DNA liên quan đến số lượng, thành phần và trình tự nucleotide.
+**Chức năng của DNA.** **Lưu giữ** thông tin di truyền: thông tin nằm ở trình tự các nucleotide. **Bảo quản**: cấu trúc xoắn kép, hai mạch bổ sung và các liên kết bền giúp thông tin ít bị hỏng; tế bào còn có hệ thống sửa chữa sai sót. **Truyền đạt**: DNA được tái bản trước phân bào, sau đó phân chia đều cho các tế bào con; qua giảm phân và thụ tinh, thông tin truyền từ bố mẹ sang con.
+**Quan hệ số lượng**: trong DNA kép $A=T$ và $G=C$, nên $A+G=T+C$ và tổng số nucleotide bằng $2(A+G)$.
+
+## Ví dụ
+**Ví dụ 1.** Một mạch DNA có trình tự A–G–T–C. Viết mạch bổ sung theo chiều đối diện tương ứng. Bước 1. Ghép A với T, G với C. Bước 2. Mạch còn lại theo thứ tự tương ứng là T–C–A–G.
+
+**Ví dụ 2.** Nếu DNA mạch kép có 120 A, có bao nhiêu T? Bước 1. Mỗi A trên một mạch ghép với một T trên mạch kia. Bước 2. Có 120 T trong toàn phân tử.
+**Ví dụ 3.** Một đoạn DNA kép có 20% nucleotide loại A. Tính tỉ lệ G. Bước 1. $A=T=20\%$ nên $A+T=40\%$. Bước 2. $G+C=60\%$, mà $G=C$ nên $G=30\%$.
+
+## Dễ nhầm
+- RNA dùng U thay cho T; DNA thường có hai mạch bổ sung.
+- Đơn vị cấu tạo của DNA là nucleotide, không phải gene; gene chỉ là một đoạn rất nhỏ của DNA. Một phân tử DNA có thể chứa rất nhiều gene.
+
+## Tóm tắt
+- Nucleotide là đơn vị của nucleic acid.
+- DNA mang thông tin di truyền.
+- RNA tham gia biểu hiện thông tin.
+
+CÂU HỎI
+1. Base nào có trong RNA nhưng không thuộc bốn base thông thường của DNA?
+A. T
+B. U
+C. G
+D. C
+2. A ghép bổ sung với base nào trong DNA?
+A. G
+B. C
+C. T
+D. A
+3. Đơn vị cấu tạo DNA là gì?
+A. Nucleotide
+B. Amino acid
+C. Glucose
+D. Acid béo
+4. Gene thường là đoạn của phân tử nào?
+A. Tinh bột
+B. Lipid
+C. Cellulose
+D. DNA
+5. Một đoạn DNA kép có 20% nucleotide loại A. Tỉ lệ nucleotide loại G là bao nhiêu?
+A. 20%
+B. 30%
+C. 40%
+D. 60%
+6. Quá trình nào giúp DNA được truyền cho tế bào con khi phân bào?
+A. Tái bản DNA
+B. Quang hợp
+C. Thoát hơi nước
+D. Hô hấp
+
+### khtn-9-2-lesson-39 (Khoa học tự nhiên 9: Tái bản DNA và phiên mã tạo RNA)
+## Mục tiêu
+- Mô tả nguyên tắc tái bản DNA.
+- Phân biệt tái bản với phiên mã tạo RNA.
+
+## Kiến thức cần nhớ
+Trước nhiều lần phân chia tế bào, DNA thực hiện **tái bản** để truyền thông tin di truyền cho tế bào con. Hai mạch DNA ban đầu tách nhau tại vùng đang sao chép. Mỗi mạch cũ làm khuôn để tổng hợp mạch mới theo nguyên tắc bổ sung A–T, G–C.
+
+Kết quả, một DNA ban đầu tạo hai DNA con. Mỗi phân tử con có một mạch cũ và một mạch mới, gọi là nguyên tắc bán bảo toàn. Nếu không có sai sót, trình tự DNA con giống DNA ban đầu.
+
+**Phiên mã** là quá trình tổng hợp RNA dựa trên một mạch khuôn của DNA. Khi tạo RNA, nucleotide RNA A bắt cặp với T trên khuôn DNA, U với A, G với C và C với G. Quá trình này diễn ra ở vùng gene được phiên mã. RNA có thể thực hiện chức năng hoặc tham gia tổng hợp protein.
+
+Tái bản tạo DNA mới với mục đích sao chép thông tin; phiên mã tạo RNA để thông tin được sử dụng trong tế bào.
+**Enzyme tham gia**: enzyme tháo xoắn tách hai mạch DNA, enzyme DNA polymerase gắn nucleotide vào mạch mới. Quá trình tái bản diễn ra trong nhân tế bào ở kì trung gian, trước khi tế bào phân chia.
+**Tính số lượng**: một DNA sau $k$ lần tái bản tạo ra $2^k$ phân tử DNA con; trong đó luôn có 2 phân tử chứa mạch cũ của DNA ban đầu, còn các phân tử còn lại chỉ gồm mạch mới. Số nucleotide tự do cần cung cấp cho $k$ lần tái bản là $N(2^k-1)$ với $N$ là số nucleotide của DNA ban đầu.
+
+## Ví dụ
+**Ví dụ 1.** Mạch khuôn DNA là A–T–G–C. Viết mạch DNA mới theo thứ tự bắt cặp. Bước 1. Dùng nguyên tắc A–T và G–C. Bước 2. Mạch bổ sung T–A–C–G.
+
+**Ví dụ 2.** Phiên mã cùng đoạn khuôn trên, RNA có thứ tự bắt cặp nào? Bước 1. RNA có U thay T. Bước 2. Trình tự tương ứng U–A–C–G.
+**Ví dụ 3.** Một DNA có 3000 nucleotide tái bản 3 lần. Tìm số DNA con và số nucleotide tự do cần. Bước 1. Số DNA con là $2^3=8$, trong đó 2 DNA chứa mạch cũ. Bước 2. Số nucleotide tự do là $3000\times(8-1)=21\,000$.
+
+## Dễ nhầm
+- Khi viết trình tự, phân biệt RNA chứa U và DNA chứa T.
+- Tái bản diễn ra trước phân bào ở kì trung gian, còn phiên mã có thể xảy ra bất kì lúc nào tế bào cần sản phẩm của gene. Hai quá trình đều dựa vào nguyên tắc bổ sung nhưng sản phẩm khác nhau (DNA và RNA).
+
+## Tóm tắt
+- Tái bản tạo hai DNA.
+- Mỗi DNA con có một mạch cũ, một mạch mới.
+- Phiên mã tạo RNA từ mạch khuôn DNA.
+
+CÂU HỎI
+1. Sản phẩm trực tiếp của tái bản là gì?
+A. Protein
+B. DNA
+C. Tinh bột
+D. Lipid
+2. Nguyên tắc bán bảo toàn nghĩa là gì?
+A. Hai mạch đều mới
+B. Hai phân tử đều mất mạch
+C. Mỗi DNA con có một mạch cũ và một mạch mới
+D. Chỉ có một DNA con
+3. Trong phiên mã, A trên DNA khuôn ghép với gì?
+A. U
+B. T
+C. G
+D. C
+4. Sản phẩm trực tiếp của phiên mã là gì?
+A. DNA kép
+B. Protein hoàn chỉnh
+C. Glucose
+D. RNA
+5. Một DNA tái bản 3 lần liên tiếp tạo ra bao nhiêu DNA con?
+A. 3
+B. 6
+C. 8
+D. 16
+6. Trong phiên mã, mạch khuôn DNA có trình tự A-T-G-C thì RNA tạo ra có trình tự nào?
+A. T-A-C-G
+B. U-A-C-G
+C. A-T-G-C
+D. U-T-C-G
+
+### khtn-9-2-lesson-40 (Khoa học tự nhiên 9: Dịch mã và mối quan hệ từ gene đến tính trạng)
+## Mục tiêu
+- Nêu vai trò của mRNA, tRNA và ribosome trong dịch mã.
+- Giải thích mối liên hệ giữa gene, RNA, protein và tính trạng.
+
+## Kiến thức cần nhớ
+Sau phiên mã, mRNA mang thông tin của gene dùng làm khuôn để tổng hợp chuỗi polypeptide. **Dịch mã** diễn ra tại ribosome. Trên mRNA, một nhóm ba nucleotide liên tiếp theo khung đọc gọi là bộ ba mã hóa (codon). Hầu hết codon quy định một amino acid; một số là tín hiệu kết thúc.
+
+tRNA mang amino acid đến ribosome. Bộ ba đối mã trên tRNA bắt cặp bổ sung với codon tương ứng trên mRNA. Ribosome di chuyển dọc mRNA, liên kết các amino acid theo trình tự được quy định. Khi gặp codon kết thúc, chuỗi polypeptide được giải phóng. Chuỗi có thể tiếp tục gấp cuộn hoặc biến đổi thành protein hoạt động.
+
+Mối liên hệ thường được biểu diễn theo hướng: gene (DNA) → mRNA → protein → tính trạng. Trình tự nucleotide trong gene ảnh hưởng đến trình tự amino acid, cấu trúc và chức năng protein. Tính trạng còn chịu ảnh hưởng của môi trường và nhiều gene khác.
+
+Ví dụ một enzyme tham gia tổng hợp sắc tố; gene ảnh hưởng đến enzyme có thể làm thay đổi màu sắc của sinh vật.
+**Khái niệm mã di truyền.** Mã di truyền là quy ước về mối liên hệ giữa trình tự các nucleotide trên mRNA với trình tự amino acid trong protein; cứ ba nucleotide liên tiếp (codon) quy định một amino acid. Có $4^3=64$ bộ ba, trong đó 61 bộ ba mã hóa amino acid, 3 bộ ba (UAA, UAG, UGA) là tín hiệu kết thúc; AUG vừa mã hóa methionine vừa là bộ ba mở đầu.
+**Tính chất**: tính thoái hóa (nhiều codon cùng mã hóa một amino acid); tính đặc hiệu (một codon chỉ mã hóa một loại amino acid); tính phổ biến (hầu hết sinh vật dùng chung một bộ mã). **Ý nghĩa**: nhờ mã chung, có thể chuyển gene từ loài này sang loài khác để tạo protein (công nghệ di truyền); thoái hóa giúp giảm tác hại của một số đột biến.
+**Cơ sở sự đa dạng**: các loài khác nhau có gene khác nhau về số lượng, thành phần và trình tự nucleotide; từ đó mRNA, trình tự amino acid và cấu trúc, chức năng protein khác nhau, dẫn đến đa dạng tính trạng giữa các loài.
+
+## Ví dụ
+**Ví dụ 1.** mRNA có 12 nucleotide thuộc bốn codon mã hóa amino acid. Chuỗi có thêm bao nhiêu amino acid tương ứng? Bước 1. Chia số nucleotide cho 3. Bước 2. Có bốn codon mã hóa bốn amino acid.
+
+**Ví dụ 2.** Một codon mRNA là AUG. Bộ ba đối mã theo thứ tự bắt cặp tương ứng là gì? Bước 1. Áp dụng A–U, G–C. Bước 2. Tương ứng UAC.
+**Ví dụ 3.** Đoạn mRNA 5′-AUG-GCU-UAA-3′ được dịch mã. Viết chuỗi amino acid. Bước 1. AUG mã hóa methionine, GCU mã hóa alanine. Bước 2. UAA là codon kết thúc nên chuỗi là Met–Ala, gồm 2 amino acid.
+
+## Dễ nhầm
+- Codon kết thúc không mã hóa amino acid.
+
+## Tóm tắt
+- Dịch mã dùng mRNA làm khuôn.
+- Ribosome nối amino acid do tRNA mang đến.
+- Protein góp phần biểu hiện tính trạng.
+
+CÂU HỎI
+1. Dịch mã xảy ra tại đâu?
+A. Lục lạp duy nhất
+B. Ribosome
+C. Màng tế bào
+D. Thành tế bào
+2. Một codon gồm bao nhiêu nucleotide?
+A. 1
+B. 2
+C. 3
+D. 4
+3. tRNA có vai trò nào?
+A. Mang amino acid tới ribosome
+B. Tạo tinh bột dự trữ
+C. Thay thế DNA hoàn toàn
+D. Tổng hợp lipid trực tiếp
+4. Mối liên hệ nào đúng?
+A. Protein → DNA → tinh bột
+B. RNA → lipid → DNA
+C. Tính trạng → RNA trước gene
+D. DNA → mRNA → protein → tính trạng
+5. Có bao nhiêu bộ ba (codon) khác nhau trong mã di truyền?
+A. 16
+B. 32
+C. 64
+D. 128
+6. Bộ ba nào sau đây là codon kết thúc?
+A. AUG
+B. GCU
+C. UUU
+D. UAA
+
+### khtn-9-2-lesson-41 (Khoa học tự nhiên 9: Đột biến gene)
+## Mục tiêu
+- Nhận biết đột biến gene và các dạng đơn giản.
+- Nêu nguyên nhân, hậu quả và vai trò của đột biến gene.
+
+## Kiến thức cần nhớ
+**Đột biến gene** là biến đổi trong trình tự nucleotide của gene. Đột biến điểm thường liên quan tới một cặp nucleotide, chẳng hạn thay thế, thêm hoặc mất một cặp. Đột biến có thể xuất hiện do sai sót trong tái bản DNA hoặc do tác nhân vật lí, hóa học, sinh học tác động lên DNA.
+
+Khi trình tự gene thay đổi, mRNA được tạo ra có thể thay đổi. Điều này có thể làm đổi amino acid, đổi vị trí kết thúc dịch mã hoặc thay đổi lượng protein được tạo ra. Do mã di truyền có tính thoái hóa, một số thay thế nucleotide không làm đổi amino acid.
+
+Thêm hoặc mất một cặp nucleotide trong vùng mã hóa có thể làm lệch khung đọc từ vị trí đột biến. Mức ảnh hưởng phụ thuộc vị trí, loại đột biến và chức năng gene, môi trường. Có đột biến gây hại, có đột biến trung tính và có đột biến có lợi trong điều kiện nhất định.
+
+Đột biến tạo nguồn allele mới cho biến dị di truyền và tiến hóa. Đột biến trong tế bào sinh dục hoặc dòng tế bào tạo giao tử có thể truyền cho đời sau.
+**Ví dụ cụ thể.** Bệnh hồng cầu hình liềm: đột biến thay một cặp nucleotide ở gene mã hóa chuỗi beta của hemoglobin làm một amino acid (glutamic acid) bị thay bằng valine, hemoglobin kết tụ, hồng cầu biến dạng hình liềm, người bệnh thiếu máu. Bạch tạng: đột biến gene làm mất hoạt động của enzyme tạo sắc tố melanin, da, tóc trắng, mắt nhạy cảm với ánh sáng.
+**Đột biến có lợi, có hại**: có hại như hai bệnh trên; có lợi như đột biến làm cây lúa thân thấp, chống đổ, hoặc đột biến tạo vi khuẩn không bị thuốc kháng sinh tiêu diệt (có lợi cho vi khuẩn nhưng gây khó khăn cho con người). Nhiều đột biến trung tính, không thay đổi tính trạng.
+**Ý nghĩa**: đột biến là nguyên liệu cho chọn lọc tự nhiên, chọn giống; nhưng đa số đột biến gene có hại hoặc trung tính, nên cần giảm tiếp xúc với tia phóng xạ, hóa chất độc.
+
+## Ví dụ
+**Ví dụ 1.** Một đoạn DNA mất một cặp nucleotide. Đây là dạng gì? Bước 1. Xác định thay đổi là giảm số cặp đi một. Bước 2. Đột biến mất một cặp nucleotide.
+
+**Ví dụ 2.** Một thay thế nucleotide vẫn mã hóa cùng amino acid. Protein có chắc đổi trình tự không? Bước 1. Codon mới vẫn mã hóa amino acid cũ. Bước 2. Tại vị trí đó, trình tự amino acid không đổi.
+**Ví dụ 3.** Codon GAG (glutamic acid) đột biến thành GUG (valine). Dạng đột biến nào? Bước 1. Chỉ một nucleotide A bị thay bằng U ở mRNA (tương ứng thay một cặp nucleotide ở DNA). Bước 2. Đây là đột biến thay thế một cặp nucleotide, làm đổi amino acid.
+
+## Dễ nhầm
+- Đột biến gene không luôn gây hại hay biểu hiện ngay.
+
+## Tóm tắt
+- Đột biến làm biến đổi trình tự nucleotide.
+- Có dạng thêm, mất, thay thế.
+- Đột biến có thể tạo biến dị di truyền mới.
+
+CÂU HỎI
+1. Dạng nào là đột biến gene?
+A. Mất một cặp nucleotide
+B. Tăng nhiệt nước
+C. Tăng số tế bào do lớn lên
+D. Thoát hơi nước
+2. Đột biến có thể gây ảnh hưởng thế nào?
+A. Luôn có lợi
+B. Có hại, trung tính hoặc có lợi
+C. Luôn gây chết
+D. Luôn mất toàn bộ DNA
+3. Thay thế nucleotide luôn làm đổi amino acid không?
+A. Có, mọi lúc
+B. Chỉ khi ở mọi codon
+C. Không nhất thiết
+D. Chỉ khi DNA có hai mạch
+4. Đột biến cung cấp gì cho tiến hóa?
+A. Ánh sáng
+B. Từ trường
+C. Nước
+D. Allele mới
+5. Bệnh hồng cầu hình liềm liên quan đến dạng đột biến nào?
+A. Thay thế một cặp nucleotide
+B. Mất toàn bộ nhiễm sắc thể
+C. Tăng gấp đôi bộ NST
+D. Thêm một nhiễm sắc thể giới tính
+6. Bệnh bạch tạng ở người có nguyên nhân chủ yếu nào?
+A. Thiếu vitamin C
+B. Nhiễm khuẩn qua da
+C. Đột biến gene làm mất enzyme tạo melanin
+D. Tiếp xúc ánh sáng quá ít
+
+### khtn-9-2-lesson-42 (Khoa học tự nhiên 9: Nhiễm sắc thể và bộ nhiễm sắc thể)
+## Mục tiêu
+- Mô tả cấu trúc cơ bản và chức năng của nhiễm sắc thể.
+- Phân biệt bộ nhiễm sắc thể lưỡng bội và đơn bội.
+
+## Kiến thức cần nhớ
+**Nhiễm sắc thể** (NST) là cấu trúc chứa DNA liên kết với protein, mang gene. Ở tế bào nhân thực, NST chủ yếu nằm trong nhân. DNA được đóng gói giúp lưu giữ và phân phối thông tin di truyền trong quá trình phân chia.
+
+Sau khi DNA tái bản, một NST kép gồm hai chromatid chị em gắn nhau tại vùng tâm động. Khi phân chia tế bào, các chromatid có thể tách ra thành NST đơn. Số NST thường được đếm theo số tâm động.
+
+Ở cơ thể lưỡng bội, bộ NST gồm các cặp NST tương đồng, một chiếc thường có nguồn gốc từ bố và một chiếc từ mẹ. Kí hiệu là 2n. Bộ đơn bội n chứa một NST của mỗi cặp. Tế bào sinh dưỡng người thường có 46 NST, còn giao tử bình thường có 23 NST.
+
+Mỗi loài có bộ NST đặc trưng về số lượng và hình dạng. Số lượng NST không thể dùng riêng để đánh giá mức độ phức tạp của sinh vật.
+**Hình dạng NST ở kì giữa.** NST kì giữa co xoắn cực đại, thấy rõ nhất. Mỗi NST kép gồm hai chromatid gắn nhau ở tâm động; tâm động chia NST thành hai cánh. Tùy vị trí tâm động mà NST có dạng hình que (tâm động ở đầu), hình chữ V (tâm động ở giữa) hoặc hình hạt.
+**Cấu trúc**: DNA xoắn quanh các phân tử protein histone tạo nucleosome (như chuỗi hạt), rồi xoắn lại nhiều bậc thành NST. Các gene sắp xếp thành hàng dọc theo chiều dài DNA, mỗi gene ở một vị trí xác định trên NST.
+**Vai trò**: NST vừa mang thông tin di truyền (chứa gene) vừa là đơn vị truyền đạt thông tin qua thế hệ: nhân đôi và phân chia đều khi nguyên phân, giảm phân, rồi tổ hợp khi thụ tinh.
+**Thực hành quan sát tiêu bản NST.** Dụng cụ: kính hiển vi, tiêu bản NST (ví dụ rễ hành). Các bước: (1) đặt tiêu bản lên bàn kính, lắp vật kính nhỏ ($10\times$); (2) dùng ốc to rồi ốc nhỏ để thấy rõ tế bào; (3) tìm vùng có nhiều tế bào đang phân chia; (4) chuyển vật kính lớn ($40\times$), chỉnh nét; (5) quan sát, đếm NST của tế bào kì giữa và vẽ hình. NST bắt màu đậm, xếp ở mặt phẳng giữa tế bào. Xong thì hạ bàn kính, lau kính, cất đúng chỗ.
+
+## Ví dụ
+**Ví dụ 1.** Một loài có 2n bằng 16. Giao tử bình thường có bao nhiêu NST? Bước 1. Bộ đơn bội có một nửa bộ lưỡng bội. Bước 2. $n=16:2=8$.
+
+**Ví dụ 2.** Tế bào có 6 NST kép. Có bao nhiêu chromatid? Bước 1. Mỗi NST kép có hai chromatid. Bước 2. Có 12 chromatid, vẫn đếm là 6 NST kép.
+**Ví dụ 3.** Tế bào rễ hành tây quan sát được 16 NST kép ở kì giữa. Bộ NST lưỡng bội 2n là bao nhiêu? Bước 1. Kì giữa chưa tách chromatid nên đếm theo tâm động. Bước 2. $2n=16$ và giao tử có $n=8$.
+
+## Dễ nhầm
+- NST kép không đồng nghĩa số NST tăng gấp đôi; cần đếm tâm động.
+
+## Tóm tắt
+- NST chứa DNA và protein.
+- Bộ 2n gồm các cặp tương đồng.
+- Giao tử bình thường mang bộ n.
+
+CÂU HỎI
+1. Thành phần chính của NST là gì?
+A. DNA và protein
+B. Nước và muối
+C. Glucose tự do
+D. Lipid thuần túy
+2. Người có bộ NST lưỡng bội bình thường là bao nhiêu?
+A. 23
+B. 46
+C. 44
+D. 92
+3. Loài 2n bằng 12 có n bằng bao nhiêu?
+A. 24
+B. 12
+C. 6
+D. 3
+4. Một NST kép có bao nhiêu chromatid chị em?
+A. 1
+B. 3
+C. 4
+D. 2
+5. Ở kì giữa, một NST kép gồm hai chromatid gắn với nhau ở đâu?
+A. Màng nhân
+B. Tâm động
+C. Ribosome
+D. Thoi vô sắc
+6. Khi dùng kính hiển vi quan sát tiêu bản, nên bắt đầu với vật kính nào?
+A. Vật kính có độ phóng đại lớn nhất
+B. Vật kính nhỏ để tìm vùng quan sát
+C. Không cần vật kính
+D. Chỉ dùng thị kính
+
+### khtn-9-2-lesson-43 (Khoa học tự nhiên 9: Nguyên phân và giảm phân)
+## Mục tiêu
+- Phân biệt nguyên phân và giảm phân về số lần phân chia và kết quả.
+- Giải thích vai trò của hai quá trình đối với sinh vật.
+
+## Kiến thức cần nhớ
+**Nguyên phân** gồm một lần phân chia sau khi NST đã nhân đôi. NST kép co xoắn, xếp trên mặt phẳng xích đạo rồi hai chromatid chị em tách nhau về hai cực. Kết quả từ một tế bào mẹ lưỡng bội tạo hai tế bào con thường có bộ NST 2n giống tế bào mẹ. Nguyên phân giúp cơ thể sinh trưởng, thay thế tế bào và sinh sản vô tính ở nhiều loài.
+
+**Giảm phân** gồm hai lần phân chia liên tiếp sau một lần nhân đôi NST. Giảm phân I tách các NST tương đồng; giảm phân II tách các chromatid chị em. Một tế bào mẹ 2n thường tạo bốn tế bào n. Giảm phân có thể tạo biến dị tổ hợp thông qua phân li độc lập và trao đổi chéo.
+
+Khi thụ tinh, hai giao tử n kết hợp tạo hợp tử 2n. Nhờ giảm phân và thụ tinh, bộ NST của loài sinh sản hữu tính được duy trì qua các thế hệ.
+
+Ở động vật, bốn sản phẩm giảm phân có thể có số phận khác nhau tùy loại tế bào tạo giao tử.
+**Các kì của nguyên phân** (tế bào 2n): kì đầu (NST kép co xoắn, màng nhân tiêu biến), kì giữa (NST kép xếp thành một hàng ở mặt phẳng xích đạo), kì sau (hai chromatid tách, di chuyển về hai cực), kì cuối (hình thành hai nhân, tế bào chất chia đôi). Sơ đồ: $2n$ (đã nhân đôi) → kì giữa (một hàng) → kì sau (hai nhóm) → 2 tế bào $2n$.
+**Các kì của giảm phân.** Lần I: kì đầu I (các NST tương đồng tiếp hợp, có thể trao đổi chéo), kì giữa I (các cặp tương đồng xếp hai hàng), kì sau I (từng NST kép trong cặp phân li về hai cực), kì cuối I tạo hai tế bào $n$ (NST kép). Lần II giống nguyên phân: kì giữa II xếp một hàng, kì sau II chromatid tách. Sơ đồ: $2n\rightarrow2$ tế bào $n$ kép $\rightarrow4$ tế bào $n$ đơn.
+**Bảng so sánh**: nguyên phân – một lần phân chia, 2 tế bào con, bộ NST $2n$, di truyền ổn định, giúp sinh trưởng, thay thế tế bào, sinh sản vô tính. Giảm phân – hai lần phân chia, 4 tế bào con, bộ NST $n$, tạo biến dị tổ hợp, tạo giao tử cho sinh sản hữu tính.
+**Biến dị tổ hợp qua giảm phân và thụ tinh (lai hai cặp gene)**: cơ thể AaBb giảm phân cho 4 loại giao tử AB, Ab, aB, ab; mỗi loại 25%. Khi AaBb $\times$ AaBb, thụ tinh tạo $4\times4=16$ tổ hợp, xuất hiện kiểu hình mới như vàng nhăn, xanh trơn khác bố mẹ AABB và aabb.
+**Ứng dụng**: nguyên phân – giâm cành, chiết cành, ghép cành, nuôi cấy mô để nhân giống nhanh; giảm phân và thụ tinh – lai tạo giống mới có tổ hợp tính trạng mong muốn.
+
+## Ví dụ
+**Ví dụ 1.** Một tế bào 2n bằng 10 nguyên phân một lần. Kết quả? Bước 1. Nguyên phân tạo hai tế bào con. Bước 2. Mỗi tế bào con có 10 NST.
+
+**Ví dụ 2.** Tế bào 2n bằng 10 hoàn thành giảm phân bình thường. Mỗi sản phẩm có bao nhiêu NST? Bước 1. Giảm phân làm giảm một nửa bộ NST. Bước 2. Mỗi sản phẩm có 5 NST.
+**Ví dụ 3.** Một tế bào nguyên phân liên tiếp 3 lần. Tính số tế bào con. Bước 1. Sau mỗi lần số tế bào gấp đôi. Bước 2. $2^3=8$ tế bào.
+
+## Dễ nhầm
+- Giảm phân có hai lần phân chia nhưng NST chỉ nhân đôi một lần trước đó.
+
+## Tóm tắt
+- Nguyên phân giữ nguyên số NST.
+- Giảm phân tạo bộ đơn bội.
+- Thụ tinh khôi phục bộ lưỡng bội.
+
+CÂU HỎI
+1. Một tế bào nguyên phân một lần tạo bao nhiêu tế bào con?
+A. 1
+B. 2
+C. 4
+D. 8
+2. Giảm phân bình thường làm số NST thế nào?
+A. Gấp đôi
+B. Không đổi
+C. Giảm một nửa
+D. Bằng 0
+3. NST tương đồng phân li chủ yếu trong lần nào?
+A. Giảm phân I
+B. Giảm phân II
+C. Nguyên phân
+D. Phiên mã
+4. Hai giao tử n kết hợp tạo hợp tử có bộ nào?
+A. n
+B. 3n
+C. 4n
+D. 2n
+5. Hình thức nào dựa trên nguyên phân để nhân nhanh giống cây?
+A. Lai hữu tính giữa hai giống
+B. Nuôi cấy mô và giâm cành
+C. Tạo giao tử bằng giảm phân
+D. Thụ tinh nhân tạo
+6. Cơ thể AaBb giảm phân bình thường (phân li độc lập) tạo bao nhiêu loại giao tử?
+A. 2
+B. 3
+C. 6
+D. 4
+
+### khtn-9-2-lesson-44 (Khoa học tự nhiên 9: Nhiễm sắc thể giới tính và cơ chế xác định giới tính)
+## Mục tiêu
+- Phân biệt nhiễm sắc thể thường và nhiễm sắc thể giới tính.
+- Mô tả cơ chế xác định giới tính theo hệ XX–XY.
+
+## Kiến thức cần nhớ
+Trong bộ nhiễm sắc thể của nhiều loài, **NST thường** mang nhiều gene quy định các đặc điểm chung, còn NST giới tính mang các gene liên quan đến xác định giới tính và những tính trạng khác. Ở người, tế bào sinh dưỡng thường có 22 cặp NST thường và một cặp NST giới tính.
+
+Theo mô hình XX–XY thông thường, người có bộ XX thường phát triển giới tính nữ, bộ XY thường phát triển giới tính nam. Khi hình thành giao tử, trứng bình thường mang NST X, còn tinh trùng bình thường mang X hoặc Y. Thụ tinh giữa trứng X và tinh trùng X tạo hợp tử XX; giữa trứng X và tinh trùng Y tạo hợp tử XY.
+
+Nếu hai loại tinh trùng có xác suất thụ tinh như nhau, mô hình cho tỉ lệ XX:XY xấp xỉ 1:1. Tỉ lệ này là xác suất cho từng lần, không quy định chắc chắn số con trai hoặc con gái của một gia đình.
+
+Ở các loài khác có cơ chế khác, chẳng hạn chim thường có hệ ZZ–ZW. Sự phát triển giới tính có các biến thể sinh học; mọi người đều đáng được tôn trọng.
+**Yếu tố môi trường và hormone.** Ngoài NST giới tính, giới tính còn chịu ảnh hưởng của môi trường và hormone. Ở một số loài bò sát (rùa, cá sấu), nhiệt độ ấp trứng ảnh hưởng đến tỉ lệ đực, cái. Hormone sinh dục (như testosterone ở nam, estrogen ở nữ) tác động đến sự phát triển các đặc điểm giới tính. Trong chăn nuôi, có thể dùng hormone đúng quy định để điều chỉnh giới tính vật nuôi (ví dụ cá) nhằm tăng năng suất, nhưng phải kiểm soát an toàn thực phẩm.
+
+## Ví dụ
+**Ví dụ 1.** Tế bào người XY bình thường có bao nhiêu NST thường? Bước 1. Có 22 cặp NST thường. Bước 2. Tổng là 44 NST thường.
+
+**Ví dụ 2.** Theo mô hình XX–XY, tinh trùng Y kết hợp trứng X tạo hợp tử nào? Bước 1. Ghép NST từ hai giao tử. Bước 2. Hợp tử XY.
+**Ví dụ 3.** Tế bào sinh dưỡng của gà mái có cặp NST giới tính là ZW. Giao tử trứng mang NST giới tính nào? Bước 1. Giảm phân tách Z và W. Bước 2. Trứng mang Z hoặc W, tinh trùng của gà trống (ZZ) chỉ mang Z.
+
+## Dễ nhầm
+- Xác suất 1:1 không bảo đảm hai lần sinh liên tiếp sẽ khác giới tính.
+
+## Tóm tắt
+- NST giới tính tham gia xác định giới tính.
+- Trứng thường mang X, tinh trùng mang X hoặc Y.
+- Tỉ lệ 1:1 là xác suất mô hình.
+
+CÂU HỎI
+1. Người có 46 NST bình thường có bao nhiêu NST thường?
+A. 22
+B. 44
+C. 45
+D. 23
+2. Trứng người bình thường mang NST giới tính nào?
+A. Y
+B. XY
+C. X
+D. XX
+3. Trứng X kết hợp tinh trùng Y tạo hợp tử nào?
+A. XY
+B. XX
+C. YY
+D. XO
+4. Xác suất tạo XX trong mô hình hai loại tinh trùng ngang nhau là bao nhiêu?
+A. 0%
+B. 25%
+C. 100%
+D. 50%
+5. Ở một số loài bò sát, yếu tố nào ảnh hưởng đến tỉ lệ đực cái?
+A. Màu vỏ trứng
+B. Nhiệt độ ấp trứng
+C. Tuổi của con đực
+D. Số lượng lông
+6. Hormone sinh dục có vai trò nào?
+A. Thay đổi số lượng NST thường
+B. Tạo ra nhóm máu
+C. Ảnh hưởng sự phát triển các đặc điểm giới tính
+D. Làm mất khả năng thụ tinh
+
+### khtn-9-2-lesson-45 (Khoa học tự nhiên 9: Di truyền liên kết)
+## Mục tiêu
+- Nêu hiện tượng di truyền liên kết và phân biệt với phân li độc lập.
+- Xác định các loại giao tử trong trường hợp liên kết hoàn toàn.
+
+## Kiến thức cần nhớ
+Mỗi nhiễm sắc thể chứa nhiều gene. Các gene nằm trên cùng một NST có xu hướng được di truyền cùng nhau và tạo thành **nhóm gene liên kết**. Thomas Hunt Morgan nghiên cứu sự di truyền các tính trạng ở ruồi giấm, qua đó phát hiện hiện tượng liên kết gene.
+
+Giả sử hai gene A, a và B, b nằm trên cùng cặp NST tương đồng, với AB nằm trên một chiếc, ab nằm trên chiếc kia. Kiểu gene được viết AB/ab. Khi giảm phân trong trường hợp liên kết hoàn toàn, không có trao đổi chéo giữa các gene đang xét, cơ thể tạo hai loại giao tử AB và ab.
+
+Nếu hai gene nằm trên các cặp NST khác nhau và phân li độc lập, cơ thể AaBb có thể tạo bốn loại giao tử AB, Ab, aB, ab với tỉ lệ ngang nhau. Như vậy liên kết hoàn toàn làm giảm số tổ hợp giao tử so với phân li độc lập.
+
+Trao đổi chéo giữa các chromatid không chị em ở cặp NST tương đồng có thể tạo tổ hợp allele mới. Liên kết giúp giải thích sự di truyền ổn định của các nhóm tính trạng, đồng thời không loại bỏ hoàn toàn biến dị tổ hợp.
+**Sơ đồ lai ruồi giấm của Morgan.** Quy ước B: thân xám, b: thân đen; V: cánh dài, v: cánh cụt. P thuần chủng: BV/BV (xám, dài) $\times$ bv/bv (đen, cụt); G: BV; bv. $F_1$: BV/bv, 100% xám, dài. Lai phân tích ruồi đực $F_1$ với ruồi cái đen, cụt: Pa: BV/bv $\times$ bv/bv; G: BV, bv; bv. $F_a$: 1 BV/bv (xám, dài) : 1 bv/bv (đen, cụt). Nếu hai gene phân li độc lập thì phải thu được 4 loại kiểu hình tỉ lệ 1:1:1:1; kết quả chỉ có 2 loại chứng tỏ các gene liên kết.
+**So sánh**: phân li độc lập – các gene ở các cặp NST khác nhau, tạo nhiều loại giao tử, nhiều biến dị tổ hợp. Liên kết gene – các gene cùng một NST, tạo ít loại giao tử, các tính trạng đi cùng nhau.
+**Ứng dụng**: khi các gene quý nằm cùng NST, chọn giống giữ được cả nhóm tính trạng tốt cùng nhau (ví dụ cây vừa năng suất cao vừa kháng bệnh); biết nhóm gene liên kết giúp lập bản đồ gene và dự đoán sự di truyền các tính trạng.
+
+## Ví dụ
+**Ví dụ 1.** Cơ thể AB/ab liên kết hoàn toàn tạo giao tử nào? Bước 1. Hai nhóm allele giữ nguyên cùng NST. Bước 2. Tạo AB và ab.
+
+**Ví dụ 2.** Lai AB/ab với ab/ab trong điều kiện liên kết hoàn toàn. Tỉ lệ con? Bước 1. Bên đầu tạo AB và ab ngang nhau, bên sau chỉ tạo ab. Bước 2. Con gồm một nửa AB/ab và một nửa ab/ab.
+**Ví dụ 3.** Lai phân tích ruồi đực BV/bv liên kết hoàn toàn. Dự đoán tỉ lệ kiểu hình ở đời con. Bước 1. Ruồi đực cho hai giao tử BV và bv ngang nhau; ruồi cái bv/bv cho bv. Bước 2. Đời con 1 xám dài : 1 đen cụt.
+
+## Dễ nhầm
+- Gene cùng NST có xu hướng liên kết, nhưng trao đổi chéo có thể tạo tổ hợp mới.
+
+## Tóm tắt
+- Gene cùng NST tạo nhóm liên kết.
+- Liên kết hoàn toàn giảm số loại giao tử.
+- Trao đổi chéo có thể tạo biến dị tổ hợp.
+
+CÂU HỎI
+1. Nhóm gene liên kết thường nằm ở đâu?
+A. Hai loài khác nhau
+B. Cùng NST
+C. Ngoài tế bào
+D. Trong không khí
+2. AB/ab liên kết hoàn toàn tạo bao nhiêu loại giao tử?
+A. 1
+B. 4
+C. 2
+D. 8
+3. Ai nghiên cứu liên kết gene qua ruồi giấm?
+A. Morgan
+B. Newton
+C. Archimedes
+D. Ohm
+4. Hiện tượng nào có thể tạo tổ hợp allele mới giữa gene liên kết?
+A. Bay hơi
+B. Khúc xạ
+C. Hô hấp
+D. Trao đổi chéo
+5. Lai phân tích ruồi đực BV/bv (liên kết hoàn toàn) với ruồi cái bv/bv, tỉ lệ kiểu hình ở đời con là bao nhiêu?
+A. 1 : 1 : 1 : 1
+B. 3 : 1
+C. 1 : 1
+D. 9 : 3 : 3 : 1
+6. Ý nghĩa thực tiễn của di truyền liên kết trong chọn giống là gì?
+A. Làm các tính trạng tốt luôn bị tách rời
+B. Giữ được nhóm tính trạng tốt đi cùng nhau
+C. Làm mất hết biến dị
+D. Làm tăng nhiệt độ môi trường
+
+### khtn-9-2-lesson-46 (Khoa học tự nhiên 9: Đột biến nhiễm sắc thể)
+## Mục tiêu
+- Phân biệt biến đổi cấu trúc và số lượng nhiễm sắc thể.
+- Nêu nguyên nhân và hậu quả có thể có của đột biến NST.
+
+## Kiến thức cần nhớ
+**Đột biến nhiễm sắc thể** là sự thay đổi cấu trúc hoặc số lượng NST. Đột biến cấu trúc có thể gồm mất đoạn, lặp đoạn, đảo đoạn và chuyển đoạn. Những biến đổi này làm thay đổi số lượng, thứ tự hoặc vị trí gene trên NST.
+
+Đột biến số lượng gồm lệch bội và đa bội. Lệch bội là thay đổi số NST ở một hoặc vài cặp, ví dụ thể một $2n-1$ hay thể ba $2n+1$. Đa bội là tăng số bộ NST đơn bội nguyên vẹn, như 3n hoặc 4n.
+
+Một nguyên nhân là NST không phân li bình thường khi tế bào phân chia. Giao tử mang số NST bất thường có thể tạo hợp tử lệch bội khi thụ tinh. Ví dụ thể ba NST 21 là cơ sở thường gặp của hội chứng Down. Đa bội phổ biến hơn ở thực vật và có thể liên quan tới đặc điểm kích thước cơ quan.
+
+Hậu quả phụ thuộc loại biến đổi và NST liên quan. Cần tôn trọng người có khác biệt nhiễm sắc thể; việc xác định tình trạng di truyền cần chuyên môn y tế.
+**Ví dụ và ý nghĩa.** Ở người: hội chứng Down do thể ba NST số 21; hội chứng Turner do nữ chỉ có một NST X (XO, 45 NST); hội chứng mèo kêu do mất đoạn NST số 5. Ở thực vật: dưa hấu tam bội (3n = 33) không hạt; củ cải đường, lúa đa bội có cơ quan lớn, sinh trưởng mạnh. Người ta xử lí colchicine để gây đa bội ở cây trồng.
+**Ý nghĩa**: đột biến NST là nguyên liệu cho chọn lọc và tiến hóa, dùng tạo giống mới (đa bội ở cây trồng). **Tác hại**: ở động vật và người thường làm giảm sức sống, mất cân bằng gene, gây dị tật, bệnh (như Down, Turner).
+
+## Ví dụ
+**Ví dụ 1.** Loài có 2n bằng 18. Thể ba có bao nhiêu NST? Bước 1. Thể ba thừa một NST tại một cặp. Bước 2. $18+1=19$ NST.
+
+**Ví dụ 2.** Loài có n bằng 7. Thể tứ bội có bao nhiêu NST? Bước 1. Thể tứ bội gồm bốn bộ đơn bội. Bước 2. $4\times7=28$ NST.
+**Ví dụ 3.** Dưa hấu có $2n=22$. Cây tam bội có bao nhiêu NST? Bước 1. $n=11$. Bước 2. Tam bội $3n=3\times11=33$ NST; do số NST lẻ nên giảm phân bất thường, quả không hạt.
+
+## Dễ nhầm
+- Thể ba 2n+1 khác thể tam bội 3n.
+- Đột biến NST khác đột biến gene: đột biến NST thay đổi cả đoạn hoặc số lượng NST (thấy được dưới kính hiển vi), còn đột biến gene thay đổi trình tự nucleotide trong một gene. Đa bội ở thực vật có thể có lợi trong chọn giống, còn lệch bội ở người thường gây hội chứng bệnh.
+
+## Tóm tắt
+- Đột biến cấu trúc làm thay đổi đoạn NST.
+- Lệch bội thay đổi một số NST.
+- Đa bội thay đổi số bộ đơn bội.
+
+CÂU HỎI
+1. Thể một được kí hiệu thế nào?
+A. 3n
+B. 2n-1
+C. 2n+1
+D. 4n
+2. Loài 2n bằng 20, thể ba có bao nhiêu NST?
+A. 19
+B. 20
+C. 21
+D. 30
+3. Đảo đoạn thuộc loại đột biến nào?
+A. Cấu trúc NST
+B. Đa bội
+C. Lệch bội
+D. Chỉ thay một nucleotide
+4. Loài n bằng 6, thể tam bội có bao nhiêu NST?
+A. 6
+B. 12
+C. 24
+D. 18
+5. Dưa hấu không hạt thường thuộc dạng đột biến nào?
+A. Mất đoạn NST
+B. Thể không
+C. Tam bội (3n)
+D. Đảo đoạn NST
+6. Hội chứng mèo kêu ở người do dạng đột biến nào?
+A. Thể ba NST giới tính
+B. Mất đoạn NST số 5
+C. Đa bội 4n
+D. Thay thế một cặp nucleotide
+
+### khtn-9-2-lesson-47 (Khoa học tự nhiên 9: Di truyền học với con người)
+## Mục tiêu
+- Nhận biết vai trò của di truyền học đối với việc tìm hiểu sức khỏe con người.
+- Nêu ý nghĩa của tư vấn di truyền, phòng tránh tác nhân có hại và tôn trọng sự khác biệt.
+
+## Kiến thức cần nhớ
+Di truyền học giúp tìm hiểu cách đặc điểm và một số tình trạng di truyền được truyền qua các thế hệ. Có tình trạng liên quan đến biến đổi gene, chẳng hạn một số dạng mù màu đỏ–lục; có tình trạng liên quan đến số lượng NST, như hội chứng Down thường do thừa NST 21. Nhiều đặc điểm sức khỏe chịu ảnh hưởng kết hợp của nhiều gene và môi trường.
+
+Sơ đồ phả hệ biểu diễn quan hệ giữa các thành viên và sự xuất hiện tính trạng qua nhiều thế hệ. Sơ đồ giúp chuyên gia xây dựng giả thuyết về kiểu di truyền, nhưng không tự khẳng định chẩn đoán.
+
+Tư vấn di truyền cung cấp thông tin dựa trên tiền sử, xét nghiệm phù hợp và đánh giá chuyên môn, hỗ trợ người dân hiểu các khả năng và lựa chọn chăm sóc. Việc giảm tiếp xúc với tác nhân gây hại như khói thuốc, hóa chất độc và bức xạ không cần thiết góp phần bảo vệ sức khỏe.
+
+Không đổ lỗi hay phân biệt đối xử với người có tình trạng di truyền. Thông tin di truyền là thông tin riêng tư cần được bảo vệ.
+**Tính trạng ở người.** Nhóm máu ABO do gene $I^A$, $I^B$, $i$ quy định; $I^A$ và $I^B$ trội so với $i$. Màu mắt nâu, tóc quăn thường là trội, mắt xanh, tóc thẳng là lặn.
+**Khái niệm.** **Bệnh di truyền** là bệnh do biến đổi vật chất di truyền (gene hoặc NST) gây ra, có thể truyền cho đời sau. **Tật di truyền** là biến đổi bất thường về hình thái cơ thể có liên quan tới yếu tố di truyền, như hở khe môi, hàm; dính ngón tay.
+**Hội chứng, bệnh thường gặp**: Down (thể ba NST 21), Turner (nữ, 45 NST XO), mù màu, câm điếc bẩm sinh, bạch tạng.
+**Tác nhân gây bệnh di truyền**: tia phóng xạ (từ thử vũ khí hạt nhân, sự cố hạt nhân), hóa chất công nghiệp, thuốc trừ sâu, thuốc diệt cỏ, chất độc hóa học dùng trong chiến tranh, khói thuốc lá.
+**Tìm hiểu bệnh di truyền ở địa phương**: lập phiếu ghi tên bệnh, số trường hợp, độ tuổi, nguồn thông tin từ trạm y tế; không ghi tên bệnh nhân, giữ kín thông tin cá nhân; trình bày kết quả tập thể.
+**Di truyền học với hôn nhân.** Kết hôn gần huyết thống làm tăng khả năng hai allele lặn có hại gặp nhau ở con, gây bệnh, tật; vì vậy pháp luật cấm kết hôn giữa người cùng dòng máu về trực hệ hoặc có họ trong phạm vi ba đời. Khám sức khỏe, tư vấn di truyền trước hôn nhân giúp phòng tránh bệnh. Chọn giới tính thai nhi bị pháp luật Việt Nam cấm vì làm mất cân bằng giới tính và vi phạm bình đẳng giới. Tuổi kết hôn theo Luật Hôn nhân và gia đình: nam từ đủ 20 tuổi, nữ từ đủ 18 tuổi trở lên; tìm hiểu tại địa phương qua bản tin, cán bộ tư pháp xã, phường.
+
+## Ví dụ
+**Ví dụ 1.** Một phả hệ có tính trạng xuất hiện ở cả ba thế hệ. Có đủ để kết luận gene trội không? Bước 1. Quan sát mới cho thấy tính trạng lặp lại. Bước 2. Cần thêm thông tin, không thể khẳng định kiểu di truyền chỉ từ dấu hiệu này.
+
+**Ví dụ 2.** Vì sao không chia sẻ kết quả xét nghiệm di truyền của người khác tùy ý? Bước 1. Kết quả chứa thông tin sức khỏe riêng tư. Bước 2. Cần tôn trọng sự đồng ý và bảo mật của người đó.
+**Ví dụ 3.** Bố nhóm máu AB ($I^AI^B$), mẹ nhóm O ($ii$). Con có thể có những nhóm máu nào? Bước 1. Bố cho $I^A$ hoặc $I^B$, mẹ cho $i$. Bước 2. Con là $I^Ai$ (nhóm A) hoặc $I^Bi$ (nhóm B), không thể nhóm O hay AB.
+
+## Dễ nhầm
+- Di truyền không đồng nghĩa mọi đặc điểm được quyết định hoàn toàn từ khi sinh.
+
+## Tóm tắt
+- Di truyền học hỗ trợ tìm hiểu sức khỏe.
+- Phả hệ là một nguồn thông tin.
+- Tư vấn chuyên môn và tôn trọng riêng tư rất quan trọng.
+
+CÂU HỎI
+1. Phả hệ giúp nghiên cứu điều gì?
+A. Nhiệt độ môi trường
+B. Sự xuất hiện tính trạng qua thế hệ
+C. Tốc độ xe
+D. Cấu tạo thấu kính
+2. Hội chứng Down thường liên quan NST nào?
+A. 1
+B. 10
+C. 21
+D. 23
+3. Thông tin xét nghiệm di truyền riêng tư nên được xử lí thế nào?
+A. Bảo mật và tôn trọng sự đồng ý
+B. Đăng công khai tùy ý
+C. Dùng để trêu chọc
+D. Chia sẻ cho cả trường
+4. Vai trò phù hợp của tư vấn di truyền là gì?
+A. Khẳng định từ ngoại hình
+B. Thay mọi xét nghiệm
+C. Đổ lỗi cho gia đình
+D. Cung cấp thông tin và hỗ trợ lựa chọn chăm sóc
+5. Theo Luật Hôn nhân và gia đình, tuổi kết hôn tối thiểu là bao nhiêu?
+A. Nam từ đủ 18, nữ từ đủ 16
+B. Nam và nữ đều từ đủ 22
+C. Nam từ đủ 20, nữ từ đủ 18
+D. Không có quy định tuổi
+6. Vì sao pháp luật cấm kết hôn gần huyết thống?
+A. Vì dễ làm đổi màu da
+B. Vì làm tăng khả năng con mắc bệnh, tật di truyền
+C. Vì làm mất nhiễm sắc thể
+D. Vì làm đổi nhóm máu của bố mẹ
+
+### khtn-9-2-lesson-48 (Khoa học tự nhiên 9: Ứng dụng công nghệ di truyền vào đời sống)
+## Mục tiêu
+- Nêu một số ứng dụng công nghệ di truyền trong nông nghiệp, y học và đời sống.
+- Nhận xét lợi ích, rủi ro và yêu cầu an toàn.
+
+## Kiến thức cần nhớ
+**Công nghệ di truyền** sử dụng hiểu biết về DNA và gene để tạo, phân tích hoặc thay đổi thông tin di truyền nhằm phục vụ mục đích cụ thể. Nhờ công nghệ này, có thể nghiên cứu chức năng của gene và sản xuất một số sản phẩm sinh học.
+
+Trong nông nghiệp, cây trồng có thể được tạo giống mang đặc điểm mong muốn, chẳng hạn khả năng chống chịu một số điều kiện môi trường hoặc sâu hại. Trong y học, công nghệ di truyền giúp sản xuất protein có ích như insulin, hỗ trợ xét nghiệm và nghiên cứu bệnh. Phân tích DNA còn được sử dụng trong nhận dạng cá thể, tìm hiểu quan hệ huyết thống và bảo tồn sinh vật.
+
+Các ứng dụng phải được đánh giá về an toàn, hiệu quả, tác động tới môi trường, đạo đức và quyền riêng tư. Không thể kết luận một sản phẩm an toàn chỉ vì được tạo bằng công nghệ hiện đại; cần dựa trên bằng chứng và kiểm định phù hợp.
+
+Việc can thiệp gene được thực hiện bởi cơ sở chuyên môn theo quy định, không tự thử nghiệm trên sinh vật ngoài phòng thí nghiệm.
+**Tính đặc trưng cá thể của hệ gene và phân tích DNA.** Trình tự DNA của mỗi người khác nhau (trừ cặp sinh đôi cùng trứng), đặc biệt ở các đoạn lặp ngắn, nên có thể coi là "dấu vân tay DNA". Cách làm: lấy mẫu (máu, tóc, tế bào niêm mạc miệng), tách DNA, nhân bản các đoạn cần so sánh, so sánh kiểu hình DNA giữa các mẫu. Trong xác định huyết thống, DNA của con gồm một nửa từ bố và một nửa từ mẹ. Trong pháp y, DNA ở hiện trường được so với DNA nghi phạm.
+**Các lĩnh vực khác**: làm sạch môi trường – dùng vi sinh vật phân hủy dầu loang, xử lí nước thải; nông nghiệp – giống cây kháng sâu bệnh; y học – sản xuất insulin, vaccine, xét nghiệm gene.
+**An toàn sinh học và đạo đức.** Sinh vật biến đổi gene (GMO) phải được thử nghiệm trong điều kiện kiểm soát, đánh giá an toàn thực phẩm và môi trường, ghi nhãn rõ. Nhân bản vô tính người bị cấm; chỉnh sửa gene ở phôi người còn gây nhiều tranh luận về đạo đức, an toàn; dữ liệu DNA cá nhân phải được bảo mật.
+**Tìm hiểu sản phẩm ở địa phương**: giống cây trồng mới, cây nuôi cấy mô, vaccine, chế phẩm vi sinh. Các bước: chọn sản phẩm, hỏi cán bộ nông nghiệp hoặc trạm y tế, ghi tên, nguồn gốc, lợi ích, lưu ý an toàn, nơi cấp phép; trình bày lại.
+
+## Ví dụ
+**Ví dụ 1.** Insulin là sản phẩm của ứng dụng nào? Bước 1. Insulin là protein được dùng trong y học. Bước 2. Công nghệ di truyền giúp sản xuất insulin ở quy mô phù hợp.
+
+**Ví dụ 2.** Vì sao cần đánh giá cây biến đổi gene trước khi đưa vào sản xuất? Bước 1. Đặc điểm mới có thể ảnh hưởng đến cây và môi trường. Bước 2. Cần kiểm tra hiệu quả, an toàn và khả năng tác động đến sinh vật khác.
+**Ví dụ 3.** Xét nghiệm DNA một đứa trẻ cho thấy các đoạn đặc trưng khớp một nửa với mẹ và một nửa với người đàn ông nghi là bố. Kết luận? Bước 1. Con nhận một nửa DNA từ mỗi bên. Bước 2. Khả năng người này là bố rất cao; cần cơ sở xét nghiệm chuyên môn kết luận.
+
+## Dễ nhầm
+- Không đồng nhất mọi ứng dụng công nghệ di truyền với việc tạo sinh vật biến đổi gene.
+
+## Tóm tắt
+- Công nghệ di truyền dựa trên thông tin DNA.
+- Ứng dụng trong nhiều lĩnh vực.
+- Cần đánh giá an toàn và đạo đức.
+
+CÂU HỎI
+1. Sản phẩm nào được sản xuất nhờ ứng dụng công nghệ di truyền?
+A. Thủy tinh
+B. Insulin
+C. Xi măng
+D. Than đá
+2. Ứng dụng trong nông nghiệp có thể hướng tới gì?
+A. Làm mất mọi gene
+B. Tạo đá vôi
+C. Giống cây có đặc điểm mong muốn
+D. Thay nước bằng khí
+3. Dữ liệu DNA cá nhân cần được bảo vệ vì sao?
+A. Có thể chứa thông tin riêng tư
+B. Không liên quan con người
+C. Luôn vô nghĩa
+D. Chỉ là màu sắc
+4. Trước khi triển khai ứng dụng mới cần làm gì?
+A. Bỏ kiểm định
+B. Dùng tùy ý
+C. Công khai mọi dữ liệu
+D. Đánh giá hiệu quả, an toàn và tác động
+5. Vì sao phân tích DNA được dùng để xác định danh tính cá thể?
+A. Vì DNA của mỗi người có các đoạn đặc trưng riêng
+B. Vì mọi người có DNA giống hệt nhau
+C. Vì DNA chỉ có ở con trai
+D. Vì DNA không thay đổi giữa các loài
+6. Việc chỉnh sửa gene ở phôi người đặt ra vấn đề nào?
+A. Chỉ liên quan đến màu sắc phòng thí nghiệm
+B. Không có vấn đề đạo đức
+C. Chỉ ảnh hưởng nhiệt độ
+D. An toàn và đạo đức, vì thay đổi có thể di truyền cho đời sau

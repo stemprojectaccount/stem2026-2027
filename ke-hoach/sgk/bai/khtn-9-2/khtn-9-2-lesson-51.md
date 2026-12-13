@@ -23,11 +23,15 @@ Tiến hóa tiền sinh học đề cập sự hình thành hệ sơ khai có m�
 Trong các đại Thái cổ và Nguyên sinh, sinh vật đơn bào xuất hiện, rồi sinh vật đa bào phát triển. Đại Cổ sinh có nhiều nhóm sinh vật biển và sinh vật lên cạn. Đại Trung sinh là thời kì nhiều nhóm bò sát phát triển mạnh, còn đại Tân sinh nổi bật với sự đa dạng của thú, chim và sự xuất hiện của loài người. Lịch sử sinh giới có cả hình thành loài và tuyệt chủng.
 
 Hóa thạch, lớp đá và dữ liệu DNA giúp khoa học tìm hiểu lịch sử sự sống.
+**Sinh vật nhân thực từ nhân sơ (thuyết nội cộng sinh).** Tế bào nhân thực đầu tiên có thể là tế bào lớn nuốt các vi khuẩn nhỏ mà không tiêu hóa, hai bên cùng có lợi và sống chung. Vi khuẩn hiếu khí trở thành ti thể; vi khuẩn quang hợp trở thành lục lạp. Bằng chứng: ti thể và lục lạp có màng kép, có DNA vòng riêng, có ribosome giống ribosome vi khuẩn và tự nhân đôi.
+**Sơ đồ sự phát triển của sinh giới (từ xưa đến nay)**: tiến hóa hóa học $\rightarrow$ sinh vật nhân sơ đơn bào $\rightarrow$ sinh vật nhân thực đơn bào $\rightarrow$ sinh vật đa bào ở biển $\rightarrow$ sinh vật lên cạn (đại Cổ sinh) $\rightarrow$ bò sát cổ thống trị (đại Trung sinh) $\rightarrow$ thú, chim phát triển và loài người xuất hiện (đại Tân sinh).
+**Khái quát sự hình thành loài người** (các thời điểm gần đúng): vượn người cổ như Australopithecus (cách đây vài triệu năm, đi thẳng bằng hai chân); Homo habilis (người khéo léo, biết chế tạo công cụ đá đơn giản); Homo erectus (người đứng thẳng, biết dùng lửa); Homo sapiens (người hiện đại, xuất hiện cách đây khoảng 300 nghìn năm).
 
 ## Ví dụ
 **Ví dụ 1.** Tìm thấy hóa thạch vỏ sinh vật biển trong tầng đá trên cạn. Có thể suy luận gì? Bước 1. Xác định hóa thạch liên quan môi trường biển. Bước 2. Khu vực đó có thể từng có môi trường biển hoặc lớp đá đã dịch chuyển địa chất.
 
 **Ví dụ 2.** Vì sao hóa thạch ở các tầng đá khác nhau hữu ích? Bước 1. Các tầng đá ghi lại những thời kì hình thành khác nhau. Bước 2. So sánh hóa thạch giúp tìm hiểu sự thay đổi sinh giới.
+**Ví dụ 3.** Vì sao nói ti thể có thể có nguồn gốc từ vi khuẩn? Bước 1. Ti thể có DNA vòng và ribosome giống vi khuẩn. Bước 2. Ti thể có màng kép và tự nhân đôi, phù hợp với việc tế bào lớn nuốt vi khuẩn rồi cộng sinh.
 
 ## Dễ nhầm
 - Tiến hóa là quá trình phân nhánh, không phải mọi loài đều biến thành một loài hiện đại duy nhất.
@@ -69,3 +73,19 @@ C. Mọi loài đồng thời xuất hiện
 D. Xuất hiện loài mới và tuyệt chủng
 Đáp án: D
 Giải thích: Sinh giới thay đổi qua các thời kì.
+
+5. Theo thuyết nội cộng sinh, lục lạp có nguồn gốc từ đâu?
+A. Vi khuẩn quang hợp
+B. Virus cúm
+C. Nấm men
+D. Động vật nguyên sinh
+Đáp án: A
+Giải thích: Lục lạp có thể bắt nguồn từ vi khuẩn quang hợp sống cộng sinh trong tế bào lớn hơn.
+
+6. Loài người cổ nào thường được nhắc đến là biết sử dụng lửa?
+A. Australopithecus
+B. Homo erectus
+C. Vượn cổ chưa đi thẳng
+D. Sinh vật nhân sơ
+Đáp án: B
+Giải thích: Homo erectus (người đứng thẳng) được cho là đã biết dùng lửa.

@@ -23,11 +23,16 @@ Khi bị thủy phân hoàn toàn trong điều kiện thích hợp, protein cho
 Protein có nhiều chức năng: cấu tạo mô, tham gia vận chuyển, xúc tác phản ứng dưới dạng enzyme, bảo vệ cơ thể và tham gia điều hòa hoạt động sống. Protein có trong thực phẩm như trứng, cá, đậu và sữa.
 
 Cần cung cấp đa dạng các chất dinh dưỡng. Các phép thử protein bằng hóa chất chỉ thực hiện theo hướng dẫn an toàn của giáo viên.
+**Liên kết peptit và khối lượng phân tử.** Các amino acid nối với nhau bằng liên kết peptit $-CO-NH-$ tạo chuỗi dài (polypeptide). Phân tử protein rất lớn, khối lượng phân tử từ hàng chục nghìn đến hàng triệu amu.
+**Tính chất hóa học**: thủy phân (với acid, base hoặc enzyme) tạo amino acid; **đông tụ** (kết tủa) khi gặp nhiệt, acid, base, muối kim loại nặng, ethanol; **phân hủy** khi đun mạnh, cháy và có mùi khét như lông, tóc cháy.
+**Thí nghiệm** (giáo viên làm). (1) Đông tụ bởi nhiệt: đun lòng trắng trứng, thấy kết tụ trắng đục. (2) Đông tụ bởi acid: nhỏ vài giọt dung dịch HCl vào lòng trắng trứng loãng, thấy đục và kết tủa trắng. (3) Phân hủy: đốt sợi len hoặc tơ tằm, thấy cháy chậm, có mùi khét, tro đen xốp dễ vỡ. Kết luận: protein bị biến tính, đông tụ và phân hủy ở nhiệt độ cao.
+**Phân biệt len, tơ tằm với tơ nylon bằng cách đốt**: len, tơ tằm (protein) cháy có mùi khét như tóc cháy, tro dễ nghiền thành bột; tơ nylon nóng chảy, co lại, mùi nhựa cháy khét, tạo cục cứng khó nghiền. An toàn: làm nơi thoáng, chỉ đốt vật nhỏ, tránh xa vật dễ cháy.
 
 ## Ví dụ
 **Ví dụ 1.** Vì sao lòng trắng trứng đông lại khi đun nóng? Bước 1. Nhiệt làm thay đổi cấu trúc của protein. Bước 2. Protein biến tính và kết tụ, tạo phần trắng đục.
 
 **Ví dụ 2.** Thủy phân hoàn toàn một protein cho nhóm chất nào? Bước 1. Protein gồm các đơn vị amino acid nối nhau. Bước 2. Khi các liên kết bị thủy phân hoàn toàn, thu được amino acid.
+**Ví dụ 3.** Hai sợi vải: một sợi cháy có mùi khét như tóc cháy và tro dễ vỡ, sợi kia nóng chảy thành giọt cứng. Hãy phân loại. Bước 1. Mùi tóc cháy và tro xốp là dấu hiệu của protein (len hoặc tơ tằm). Bước 2. Nóng chảy thành cục cứng là đặc điểm của tơ nylon.
 
 ## Dễ nhầm
 - Protein biến tính không nhất thiết bị phân giải hoàn toàn thành amino acid.
@@ -69,3 +74,19 @@ C. Argon
 D. Nitrogen
 Đáp án: D
 Giải thích: Amino acid chứa nitrogen.
+
+5. Khi đốt sợi len thấy hiện tượng nào?
+A. Cháy có mùi khét như tóc cháy
+B. Không cháy
+C. Có mùi giấm
+D. Tạo ra kim loại sáng bóng
+Đáp án: A
+Giải thích: Protein bị phân hủy khi đun nóng mạnh, sinh mùi khét.
+
+6. Liên kết nối các amino acid trong protein được gọi là gì?
+A. Liên kết ion
+B. Liên kết kim loại
+C. Liên kết peptit
+D. Liên kết hydrogen duy nhất
+Đáp án: C
+Giải thích: Nhóm –CO–NH– nối các amino acid gọi là liên kết peptit.

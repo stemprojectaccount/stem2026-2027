@@ -23,14 +23,18 @@ sources:
 Một nguyên nhân là NST không phân li bình thường khi tế bào phân chia. Giao tử mang số NST bất thường có thể tạo hợp tử lệch bội khi thụ tinh. Ví dụ thể ba NST 21 là cơ sở thường gặp của hội chứng Down. Đa bội phổ biến hơn ở thực vật và có thể liên quan tới đặc điểm kích thước cơ quan.
 
 Hậu quả phụ thuộc loại biến đổi và NST liên quan. Cần tôn trọng người có khác biệt nhiễm sắc thể; việc xác định tình trạng di truyền cần chuyên môn y tế.
+**Ví dụ và ý nghĩa.** Ở người: hội chứng Down do thể ba NST số 21; hội chứng Turner do nữ chỉ có một NST X (XO, 45 NST); hội chứng mèo kêu do mất đoạn NST số 5. Ở thực vật: dưa hấu tam bội (3n = 33) không hạt; củ cải đường, lúa đa bội có cơ quan lớn, sinh trưởng mạnh. Người ta xử lí colchicine để gây đa bội ở cây trồng.
+**Ý nghĩa**: đột biến NST là nguyên liệu cho chọn lọc và tiến hóa, dùng tạo giống mới (đa bội ở cây trồng). **Tác hại**: ở động vật và người thường làm giảm sức sống, mất cân bằng gene, gây dị tật, bệnh (như Down, Turner).
 
 ## Ví dụ
 **Ví dụ 1.** Loài có 2n bằng 18. Thể ba có bao nhiêu NST? Bước 1. Thể ba thừa một NST tại một cặp. Bước 2. $18+1=19$ NST.
 
 **Ví dụ 2.** Loài có n bằng 7. Thể tứ bội có bao nhiêu NST? Bước 1. Thể tứ bội gồm bốn bộ đơn bội. Bước 2. $4\times7=28$ NST.
+**Ví dụ 3.** Dưa hấu có $2n=22$. Cây tam bội có bao nhiêu NST? Bước 1. $n=11$. Bước 2. Tam bội $3n=3\times11=33$ NST; do số NST lẻ nên giảm phân bất thường, quả không hạt.
 
 ## Dễ nhầm
 - Thể ba 2n+1 khác thể tam bội 3n.
+- Đột biến NST khác đột biến gene: đột biến NST thay đổi cả đoạn hoặc số lượng NST (thấy được dưới kính hiển vi), còn đột biến gene thay đổi trình tự nucleotide trong một gene. Đa bội ở thực vật có thể có lợi trong chọn giống, còn lệch bội ở người thường gây hội chứng bệnh.
 
 ## Tóm tắt
 - Đột biến cấu trúc làm thay đổi đoạn NST.
@@ -69,3 +73,19 @@ C. 24
 D. 18
 Đáp án: D
 Giải thích: 3n bằng 18 NST.
+
+5. Dưa hấu không hạt thường thuộc dạng đột biến nào?
+A. Mất đoạn NST
+B. Thể không
+C. Tam bội (3n)
+D. Đảo đoạn NST
+Đáp án: C
+Giải thích: Thể tam bội có số NST lẻ nên giảm phân không bình thường, không tạo hạt.
+
+6. Hội chứng mèo kêu ở người do dạng đột biến nào?
+A. Thể ba NST giới tính
+B. Mất đoạn NST số 5
+C. Đa bội 4n
+D. Thay thế một cặp nucleotide
+Đáp án: B
+Giải thích: Mất đoạn nhỏ ở NST số 5 gây hội chứng mèo kêu.

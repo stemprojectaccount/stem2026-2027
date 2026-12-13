@@ -23,11 +23,15 @@ Gene là một đoạn DNA mang thông tin tạo sản phẩm có chức năng. 
 Kiểu gene là tổ hợp allele đang xét, ví dụ AA, Aa hoặc aa. Kiểu hình là đặc điểm quan sát được và chịu ảnh hưởng của kiểu gene, môi trường. Một cơ thể mang hai allele giống nhau được gọi là đồng hợp về gene đó; hai allele khác nhau là dị hợp.
 
 Di truyền học nghiên cứu các quy luật truyền đạt và biến đổi đặc điểm. Gregor Mendel đặt nền tảng qua nghiên cứu đậu Hà Lan, sử dụng phép lai có kiểm soát và thống kê số liệu.
+**Gene quy định di truyền và biến dị.** Gene mang thông tin quy định protein, từ đó quy định tính trạng. Con giống bố mẹ do nhận các gene từ bố mẹ; con khác bố mẹ do tổ hợp gene mới hoặc do đột biến. Gene là trung tâm của di truyền học vì liên quan trực tiếp tới việc lưu giữ, truyền đạt thông tin và biểu hiện tính trạng.
+**Các thuật ngữ**: **tính trạng** là đặc điểm hình thái, sinh lí của cơ thể (màu hoa, hình dạng hạt). **Cặp tính trạng tương phản** là hai trạng thái khác nhau của cùng một tính trạng (hạt vàng và hạt xanh). **Thuần chủng** là dòng có đặc điểm di truyền ổn định, thế hệ sau giống thế hệ trước khi tự thụ hoặc giao phối trong dòng. **Tính trạng trội** biểu hiện ở cơ thể dị hợp (F1), **tính trạng lặn** chỉ biểu hiện khi có hai allele lặn.
+**Ví dụ ở đậu Hà Lan**: hoa tím trội so với hoa trắng; hạt vàng trội so với hạt xanh; hạt trơn trội so với hạt nhăn; thân cao trội so với thân thấp.
 
 ## Ví dụ
 **Ví dụ 1.** Cặp allele Bb thuộc loại nào? Bước 1. So sánh B và b. Bước 2. Hai allele khác nhau nên cơ thể dị hợp về gene xét.
 
 **Ví dụ 2.** Hai cây cùng giống nhưng được chăm sóc trong điều kiện khác nhau nên cao thấp khác nhau. Đây là gì? Bước 1. Chiều cao biểu hiện khác nhau. Bước 2. Đây là biến dị kiểu hình, có thể do môi trường.
+**Ví dụ 3.** Cây hoa tím và cây hoa trắng là cặp tính trạng nào? Bước 1. Cùng nói về màu hoa nhưng khác trạng thái. Bước 2. Đó là cặp tính trạng tương phản; hoa tím trội, hoa trắng lặn.
 
 ## Dễ nhầm
 - Kiểu hình chịu ảnh hưởng của cả kiểu gene và điều kiện môi trường.
@@ -69,3 +73,19 @@ C. BB
 D. Aa
 Đáp án: D
 Giải thích: Hai allele A và a khác nhau.
+
+5. Hai trạng thái khác nhau của cùng một tính trạng như hạt vàng và hạt xanh gọi là gì?
+A. Cặp tính trạng tương phản
+B. Hai gene khác nhau
+C. Hai nhiễm sắc thể
+D. Một cặp allele đồng hợp
+Đáp án: A
+Giải thích: Đó là các biểu hiện tương phản của cùng một tính trạng.
+
+6. Dòng thuần chủng là dòng có đặc điểm nào?
+A. Luôn có nhiều allele khác nhau
+B. Thế hệ sau thường khác bố mẹ
+C. Chỉ có kiểu hình lặn
+D. Đặc điểm di truyền ổn định qua các thế hệ
+Đáp án: D
+Giải thích: Thuần chủng nghĩa là con cháu giữ ổn định đặc điểm của bố mẹ.

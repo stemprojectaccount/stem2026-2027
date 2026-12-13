@@ -23,11 +23,16 @@ Trong nông nghiệp, cây trồng có thể được tạo giống mang đặc 
 Các ứng dụng phải được đánh giá về an toàn, hiệu quả, tác động tới môi trường, đạo đức và quyền riêng tư. Không thể kết luận một sản phẩm an toàn chỉ vì được tạo bằng công nghệ hiện đại; cần dựa trên bằng chứng và kiểm định phù hợp.
 
 Việc can thiệp gene được thực hiện bởi cơ sở chuyên môn theo quy định, không tự thử nghiệm trên sinh vật ngoài phòng thí nghiệm.
+**Tính đặc trưng cá thể của hệ gene và phân tích DNA.** Trình tự DNA của mỗi người khác nhau (trừ cặp sinh đôi cùng trứng), đặc biệt ở các đoạn lặp ngắn, nên có thể coi là "dấu vân tay DNA". Cách làm: lấy mẫu (máu, tóc, tế bào niêm mạc miệng), tách DNA, nhân bản các đoạn cần so sánh, so sánh kiểu hình DNA giữa các mẫu. Trong xác định huyết thống, DNA của con gồm một nửa từ bố và một nửa từ mẹ. Trong pháp y, DNA ở hiện trường được so với DNA nghi phạm.
+**Các lĩnh vực khác**: làm sạch môi trường – dùng vi sinh vật phân hủy dầu loang, xử lí nước thải; nông nghiệp – giống cây kháng sâu bệnh; y học – sản xuất insulin, vaccine, xét nghiệm gene.
+**An toàn sinh học và đạo đức.** Sinh vật biến đổi gene (GMO) phải được thử nghiệm trong điều kiện kiểm soát, đánh giá an toàn thực phẩm và môi trường, ghi nhãn rõ. Nhân bản vô tính người bị cấm; chỉnh sửa gene ở phôi người còn gây nhiều tranh luận về đạo đức, an toàn; dữ liệu DNA cá nhân phải được bảo mật.
+**Tìm hiểu sản phẩm ở địa phương**: giống cây trồng mới, cây nuôi cấy mô, vaccine, chế phẩm vi sinh. Các bước: chọn sản phẩm, hỏi cán bộ nông nghiệp hoặc trạm y tế, ghi tên, nguồn gốc, lợi ích, lưu ý an toàn, nơi cấp phép; trình bày lại.
 
 ## Ví dụ
 **Ví dụ 1.** Insulin là sản phẩm của ứng dụng nào? Bước 1. Insulin là protein được dùng trong y học. Bước 2. Công nghệ di truyền giúp sản xuất insulin ở quy mô phù hợp.
 
 **Ví dụ 2.** Vì sao cần đánh giá cây biến đổi gene trước khi đưa vào sản xuất? Bước 1. Đặc điểm mới có thể ảnh hưởng đến cây và môi trường. Bước 2. Cần kiểm tra hiệu quả, an toàn và khả năng tác động đến sinh vật khác.
+**Ví dụ 3.** Xét nghiệm DNA một đứa trẻ cho thấy các đoạn đặc trưng khớp một nửa với mẹ và một nửa với người đàn ông nghi là bố. Kết luận? Bước 1. Con nhận một nửa DNA từ mỗi bên. Bước 2. Khả năng người này là bố rất cao; cần cơ sở xét nghiệm chuyên môn kết luận.
 
 ## Dễ nhầm
 - Không đồng nhất mọi ứng dụng công nghệ di truyền với việc tạo sinh vật biến đổi gene.
@@ -69,3 +74,19 @@ C. Công khai mọi dữ liệu
 D. Đánh giá hiệu quả, an toàn và tác động
 Đáp án: D
 Giải thích: Đánh giá giúp kiểm soát rủi ro.
+
+5. Vì sao phân tích DNA được dùng để xác định danh tính cá thể?
+A. Vì DNA của mỗi người có các đoạn đặc trưng riêng
+B. Vì mọi người có DNA giống hệt nhau
+C. Vì DNA chỉ có ở con trai
+D. Vì DNA không thay đổi giữa các loài
+Đáp án: A
+Giải thích: Trình tự DNA đặc trưng cho từng cá thể nên so sánh được danh tính.
+
+6. Việc chỉnh sửa gene ở phôi người đặt ra vấn đề nào?
+A. Chỉ liên quan đến màu sắc phòng thí nghiệm
+B. Không có vấn đề đạo đức
+C. Chỉ ảnh hưởng nhiệt độ
+D. An toàn và đạo đức, vì thay đổi có thể di truyền cho đời sau
+Đáp án: D
+Giải thích: Thay đổi gene của phôi có thể truyền cho các thế hệ sau nên cần cân nhắc kĩ về đạo đức và an toàn.

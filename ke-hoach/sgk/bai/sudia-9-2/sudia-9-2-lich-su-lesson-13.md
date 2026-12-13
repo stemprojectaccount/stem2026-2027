@@ -40,6 +40,14 @@ Hãy hình dung một lớp học buổi tối cuối năm 1945. Trong đình l�
 - Trước ngày 6/3/1946: tạm hoà hoãn với quân Trung Hoa Dân quốc ở miền Bắc, tập trung chống Pháp ở miền Nam.
 - Từ ngày 6/3/1946: kí với Pháp Hiệp định Sơ bộ, sau đó là bản Tạm ước ngày 14/9/1946. Nhờ vậy, quân Trung Hoa Dân quốc phải rút về nước, ta có thêm thời gian chuẩn bị lực lượng.
 
+**Diễn biến cuộc kháng chiến của nhân dân Nam Bộ năm 1945**
+- Tháng 9/1945, quân Anh vào Sài Gòn giải giáp quân Nhật và để Pháp trở lại. Pháp muốn nhanh chóng chiếm lại Nam Bộ.
+- Đêm 22 rạng ngày 23/9/1945, quân Pháp đánh chiếm trụ sở Uỷ ban Nhân dân Nam Bộ và nhiều nơi ở Sài Gòn. Nhân dân Sài Gòn – Chợ Lớn chiến đấu: đình công, bao vây, phá kho tàng, chặn đường tiến của địch.
+- Uỷ ban Nhân dân Nam Bộ kêu gọi kháng chiến, lập các đội dân quân, tự vệ.
+- Từ khắp nơi, các đoàn quân "Nam tiến" lên đường chi viện. Cuối năm 1945, Pháp mở rộng chiếm đóng nhiều thành phố, thị xã ở Nam Bộ nhưng không thể "đánh nhanh thắng nhanh".
+
+**Ý nghĩa.** Kháng chiến Nam Bộ làm chậm kế hoạch của Pháp, bảo vệ chính quyền cách mạng ở miền Bắc và Trung Bộ, tạo thời gian chuẩn bị cho kháng chiến toàn quốc.
+
 ## Ví dụ
 **Ví dụ 1.** Vì sao cuộc Tổng tuyển cử ngày 6/1/1946 rất quan trọng?
 Bước 1. Ai được bầu cử: công dân từ 18 tuổi trở lên, không phân biệt nam nữ, giàu nghèo, dân tộc, tôn giáo.
@@ -48,6 +56,11 @@ Bước 3. Ý nghĩa: chính quyền do dân bầu ra, có danh nghĩa hợp ph�
 
 **Ví dụ 2.** Nếu đầu năm 1946 ta đánh cùng lúc cả quân Trung Hoa Dân quốc và quân Pháp thì có nguy cơ gì?
 Trả lời: Lực lượng của ta còn yếu, phải chống hai kẻ thù một lúc nên dễ thất bại. Vì vậy Chính phủ tạm nhân nhượng với một bên để đối phó bên còn lại, nhưng luôn giữ vững độc lập và chính quyền.
+
+**Ví dụ 3.** Vì sao nói Nam Bộ kháng chiến là "mở đầu" cuộc kháng chiến chống Pháp?
+Bước 1. Ngày 23/9/1945 Pháp nổ súng gây chiến ở Sài Gòn.
+Bước 2. Nhân dân Nam Bộ đứng lên chống lại ngay và không đầu hàng.
+Bước 3. Nhờ vậy ta có thêm thời gian chuẩn bị cho cả nước kháng chiến.
 
 ## Dễ nhầm
 - Trong Hiệp định Sơ bộ, Pháp công nhận nước ta là quốc gia tự do, chưa phải quốc gia độc lập.
@@ -90,3 +103,27 @@ C. Quân Pháp rút hết về nước ngay sau khi hiệp định được kí
 D. Các nước lớn cùng gửi quân sang giúp ta chống thực dân
 Đáp án: B
 Giải thích: Ta loại bớt được một kẻ thù và có thêm thời gian xây dựng lực lượng cho cuộc kháng chiến lâu dài.
+
+5. Pháp nổ súng gây chiến ở Sài Gòn vào ngày nào?
+A. 2/9/1945
+B. 23/9/1945
+C. 6/3/1946
+D. 19/12/1946
+Đáp án: B
+Giải thích: Ngày 23/9/1945 Pháp nổ súng; 6/3/1946 là Hiệp định Sơ bộ; 19/12/1946 là toàn quốc kháng chiến.
+
+6. Các đoàn quân Nam tiến có nhiệm vụ gì?
+A. Chi viện cho kháng chiến ở Nam Bộ
+B. Đàm phán với Pháp
+C. Giải giáp quân Nhật
+D. Rút về Việt Bắc
+Đáp án: A
+Giải thích: Các đoàn quân từ nhiều nơi lên đường vào Nam chi viện.
+
+7. Ý nghĩa của cuộc kháng chiến của nhân dân Nam Bộ là gì?
+A. Buộc Pháp rút khỏi Đông Dương
+B. Kết thúc chiến tranh
+C. Giành lại toàn bộ đất nước
+D. Làm chậm kế hoạch đánh nhanh thắng nhanh của Pháp
+Đáp án: D
+Giải thích: Cuộc kháng chiến làm thất bại kế hoạch chiếm nhanh của Pháp.

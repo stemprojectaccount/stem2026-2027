@@ -23,11 +23,18 @@ Sơ đồ phả hệ biểu diễn quan hệ giữa các thành viên và sự x
 Tư vấn di truyền cung cấp thông tin dựa trên tiền sử, xét nghiệm phù hợp và đánh giá chuyên môn, hỗ trợ người dân hiểu các khả năng và lựa chọn chăm sóc. Việc giảm tiếp xúc với tác nhân gây hại như khói thuốc, hóa chất độc và bức xạ không cần thiết góp phần bảo vệ sức khỏe.
 
 Không đổ lỗi hay phân biệt đối xử với người có tình trạng di truyền. Thông tin di truyền là thông tin riêng tư cần được bảo vệ.
+**Tính trạng ở người.** Nhóm máu ABO do gene $I^A$, $I^B$, $i$ quy định; $I^A$ và $I^B$ trội so với $i$. Màu mắt nâu, tóc quăn thường là trội, mắt xanh, tóc thẳng là lặn.
+**Khái niệm.** **Bệnh di truyền** là bệnh do biến đổi vật chất di truyền (gene hoặc NST) gây ra, có thể truyền cho đời sau. **Tật di truyền** là biến đổi bất thường về hình thái cơ thể có liên quan tới yếu tố di truyền, như hở khe môi, hàm; dính ngón tay.
+**Hội chứng, bệnh thường gặp**: Down (thể ba NST 21), Turner (nữ, 45 NST XO), mù màu, câm điếc bẩm sinh, bạch tạng.
+**Tác nhân gây bệnh di truyền**: tia phóng xạ (từ thử vũ khí hạt nhân, sự cố hạt nhân), hóa chất công nghiệp, thuốc trừ sâu, thuốc diệt cỏ, chất độc hóa học dùng trong chiến tranh, khói thuốc lá.
+**Tìm hiểu bệnh di truyền ở địa phương**: lập phiếu ghi tên bệnh, số trường hợp, độ tuổi, nguồn thông tin từ trạm y tế; không ghi tên bệnh nhân, giữ kín thông tin cá nhân; trình bày kết quả tập thể.
+**Di truyền học với hôn nhân.** Kết hôn gần huyết thống làm tăng khả năng hai allele lặn có hại gặp nhau ở con, gây bệnh, tật; vì vậy pháp luật cấm kết hôn giữa người cùng dòng máu về trực hệ hoặc có họ trong phạm vi ba đời. Khám sức khỏe, tư vấn di truyền trước hôn nhân giúp phòng tránh bệnh. Chọn giới tính thai nhi bị pháp luật Việt Nam cấm vì làm mất cân bằng giới tính và vi phạm bình đẳng giới. Tuổi kết hôn theo Luật Hôn nhân và gia đình: nam từ đủ 20 tuổi, nữ từ đủ 18 tuổi trở lên; tìm hiểu tại địa phương qua bản tin, cán bộ tư pháp xã, phường.
 
 ## Ví dụ
 **Ví dụ 1.** Một phả hệ có tính trạng xuất hiện ở cả ba thế hệ. Có đủ để kết luận gene trội không? Bước 1. Quan sát mới cho thấy tính trạng lặp lại. Bước 2. Cần thêm thông tin, không thể khẳng định kiểu di truyền chỉ từ dấu hiệu này.
 
 **Ví dụ 2.** Vì sao không chia sẻ kết quả xét nghiệm di truyền của người khác tùy ý? Bước 1. Kết quả chứa thông tin sức khỏe riêng tư. Bước 2. Cần tôn trọng sự đồng ý và bảo mật của người đó.
+**Ví dụ 3.** Bố nhóm máu AB ($I^AI^B$), mẹ nhóm O ($ii$). Con có thể có những nhóm máu nào? Bước 1. Bố cho $I^A$ hoặc $I^B$, mẹ cho $i$. Bước 2. Con là $I^Ai$ (nhóm A) hoặc $I^Bi$ (nhóm B), không thể nhóm O hay AB.
 
 ## Dễ nhầm
 - Di truyền không đồng nghĩa mọi đặc điểm được quyết định hoàn toàn từ khi sinh.
@@ -69,3 +76,19 @@ C. Đổ lỗi cho gia đình
 D. Cung cấp thông tin và hỗ trợ lựa chọn chăm sóc
 Đáp án: D
 Giải thích: Tư vấn giúp hiểu thông tin và lựa chọn với chuyên môn.
+
+5. Theo Luật Hôn nhân và gia đình, tuổi kết hôn tối thiểu là bao nhiêu?
+A. Nam từ đủ 18, nữ từ đủ 16
+B. Nam và nữ đều từ đủ 22
+C. Nam từ đủ 20, nữ từ đủ 18
+D. Không có quy định tuổi
+Đáp án: C
+Giải thích: Nam từ đủ 20 tuổi, nữ từ đủ 18 tuổi trở lên được kết hôn.
+
+6. Vì sao pháp luật cấm kết hôn gần huyết thống?
+A. Vì dễ làm đổi màu da
+B. Vì làm tăng khả năng con mắc bệnh, tật di truyền
+C. Vì làm mất nhiễm sắc thể
+D. Vì làm đổi nhóm máu của bố mẹ
+Đáp án: B
+Giải thích: Người có quan hệ gần dễ mang allele lặn có hại giống nhau, con dễ biểu hiện bệnh.

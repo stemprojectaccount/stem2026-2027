@@ -22,11 +22,18 @@ Pin mặt trời chuyển năng lượng ánh sáng thành điện năng. Thiế
 Nguồn tái tạo có thể giảm phụ thuộc vào nhiên liệu hóa thạch và giảm phát thải trong quá trình vận hành. Tuy nhiên, ánh sáng và gió thay đổi theo thời tiết. Thủy điện có thể ảnh hưởng dòng chảy và nơi sống của sinh vật. Sinh khối cần được khai thác bền vững.
 
 Cần chọn nguồn theo điều kiện địa phương, sử dụng tiết kiệm và xem xét tác động môi trường trong toàn bộ quá trình xây dựng, vận hành.
+**Năng lượng sóng biển**: chuyển động lên xuống của sóng làm quay máy phát hoặc đẩy khí qua turbine để phát điện. Ưu điểm: không đốt nhiên liệu, ít phát thải khi vận hành, sóng có quanh năm ở vùng biển. Nhược điểm: chi phí xây dựng và bảo dưỡng cao, thiết bị chịu ăn mòn nước mặn và bão, có thể ảnh hưởng đến sinh vật biển; công nghệ còn ít phổ biến.
+**So sánh ưu, nhược từng nguồn**:
+- Mặt Trời: sạch khi vận hành, lắp được ở mái nhà; nhưng chỉ phát điện khi có nắng, cần diện tích và bộ lưu điện.
+- Gió: không phát thải, chi phí vận hành thấp; nhưng phụ thuộc gió, gây tiếng ồn, ảnh hưởng chim.
+- Dòng sông (thủy điện): ổn định, điều tiết được nước; nhưng xây đập làm ngập đất, đổi dòng chảy, ảnh hưởng nơi sống của cá.
+- Sóng biển: nguồn dồi dào ven biển; nhưng chi phí cao, chưa phổ biến.
 
 ## Ví dụ
 **Ví dụ 1.** Khu vực nhiều nắng có mái nhà thoáng. Có thể tận dụng nguồn nào? Bước 1. Kiểm tra điều kiện chiếu sáng và diện tích. Bước 2. Pin mặt trời có thể cung cấp điện nếu lắp đặt phù hợp.
 
 **Ví dụ 2.** Vì sao turbine gió không luôn phát cùng công suất? Bước 1. Tốc độ gió thay đổi theo thời gian. Bước 2. Năng lượng gió tiếp nhận thay đổi nên công suất có thể biến động.
+**Ví dụ 3.** Hệ thống pin mặt trời 300 W, mỗi ngày nhận nắng tương đương 5 giờ phát công suất đó. Tính điện năng mỗi ngày. Bước 1. Đổi 300 W bằng 0,3 kW. Bước 2. $A=0{,}3\times5=1{,}5$ kWh.
 
 ## Dễ nhầm
 - Tái tạo vẫn có thể gây tác động môi trường, cần đánh giá từng dự án.
@@ -68,3 +75,19 @@ C. Đốt rác tùy ý
 D. Thay thiết bị còn tốt mỗi ngày
 Đáp án: B
 Giải thích: Ánh sáng tự nhiên giúp giảm điện chiếu sáng.
+
+5. Hệ thống pin mặt trời 300 W phát đủ công suất trong 5 giờ mỗi ngày. Điện năng mỗi ngày là bao nhiêu?
+A. 1,5 kWh
+B. 15 kWh
+C. 0,06 kWh
+D. 150 kWh
+Đáp án: A
+Giải thích: 0,3 kW nhân 5 giờ bằng 1,5 kWh.
+
+6. Nguồn năng lượng nào khai thác chuyển động lên xuống của mặt nước biển?
+A. Năng lượng địa nhiệt
+B. Năng lượng gió
+C. Năng lượng sóng biển
+D. Năng lượng hạt nhân
+Đáp án: C
+Giải thích: Sóng biển làm quay máy phát để tạo điện.

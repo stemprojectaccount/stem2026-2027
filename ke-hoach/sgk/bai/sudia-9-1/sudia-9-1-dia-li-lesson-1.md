@@ -50,6 +50,15 @@ Tỉ lệ trẻ em giảm, người cao tuổi tăng: dân số đang **già ho�
 
 **Cơ cấu theo giới tính.** Số nam và số nữ khá cân bằng. Nhưng khi sinh, bé trai nhiều hơn bé gái rõ rệt. Đây là tình trạng mất cân bằng giới tính khi sinh, về lâu dài gây nhiều khó khăn cho xã hội.
 
+**Cách vẽ biểu đồ gia tăng dân số từ bảng số liệu**
+Số liệu dân số theo các cuộc Tổng điều tra (đơn vị: triệu người, làm tròn): năm 1999 là 76,3; năm 2009 là 85,8; năm 2019 là 96,2.
+- Bước 1. Chọn loại biểu đồ: so sánh quy mô qua vài mốc năm thì dùng **biểu đồ cột**; thể hiện sự thay đổi liên tục qua nhiều năm thì dùng **biểu đồ đường**.
+- Bước 2. Kẻ hai trục. Trục ngang ghi năm, trục đứng ghi số dân (triệu người), chia khoảng đều nhau và bắt đầu từ 0.
+- Bước 3. Vẽ từng cột (hoặc chấm điểm rồi nối lại), ghi số liệu trên đầu cột.
+- Bước 4. Ghi tên biểu đồ, đơn vị và chú thích.
+
+**Mẫu nhận xét.** Nêu xu hướng chung (tăng hay giảm), nêu số liệu đầu và cuối, tính mức tăng, rồi kết luận. Ví dụ: "Dân số nước ta tăng liên tục từ 1999 đến 2019, từ 76,3 triệu lên 96,2 triệu người, tăng khoảng 19,9 triệu người."
+
 ## Ví dụ
 **Ví dụ 1.** Trong một năm, một địa phương có 560 bé trai và 500 bé gái ra đời. Tính tỉ số giới tính khi sinh.
 Bước 1. Lấy số bé trai chia số bé gái: 560 : 500 = 1,12.
@@ -58,6 +67,12 @@ Vậy cứ 100 bé gái thì có 112 bé trai. Mức bình thường khoảng 10
 
 **Ví dụ 2.** Nhận xét bảng cơ cấu theo tuổi từ 1999 đến 2019.
 Nhóm 0 – 14 tuổi giảm 33,1 − 24,3 = 8,8 điểm phần trăm. Nhóm từ 65 tuổi tăng 7,7 − 5,8 = 1,9 điểm phần trăm. Kết luận: dân số nước ta đang già đi.
+
+**Ví dụ 3.** Từ số liệu trên, tính mức tăng dân số của từng giai đoạn và nhận xét.
+Bước 1. Giai đoạn 1999 – 2009: 85,8 − 76,3 = 9,5 triệu người.
+Bước 2. Giai đoạn 2009 – 2019: 96,2 − 85,8 = 10,4 triệu người.
+Bước 3. Số người tăng thêm ở giai đoạn sau nhiều hơn 10,4 − 9,5 = 0,9 triệu người, vì quy mô dân số đã lớn hơn.
+Nhận xét: dân số tăng liên tục. Số người tăng mỗi giai đoạn vẫn lớn dù tốc độ tăng (%) giảm dần.
 
 ## Dễ nhầm
 - Tốc độ tăng dân số giảm không có nghĩa là số dân giảm. Số dân vẫn tăng, chỉ tăng chậm hơn.
@@ -100,3 +115,19 @@ C. 130 bé trai trên 100 bé gái
 D. 103 bé trai trên 100 bé gái
 Đáp án: B
 Giải thích: 230 : 200 × 100 = 115, cao hơn mức bình thường 104 đến 106.
+
+5. Khi vẽ biểu đồ cột thể hiện số dân qua các năm 1999, 2009, 2019, trục đứng dùng để ghi gì?
+A. Số dân (triệu người)
+B. Các năm 1999, 2009, 2019
+C. Tên các tỉnh, thành phố
+D. Tỉ lệ nam và nữ
+Đáp án: A
+Giải thích: Trục ngang ghi năm, trục đứng ghi số dân với đơn vị là triệu người.
+
+6. Dân số năm 2009 là 85,8 triệu người, năm 2019 là 96,2 triệu người. Dân số tăng thêm trong giai đoạn đó là bao nhiêu?
+A. 9,5 triệu người
+B. 11,4 triệu người
+C. 10,4 triệu người
+D. 182,0 triệu người
+Đáp án: C
+Giải thích: 96,2 − 85,8 = 10,4 triệu người. Phép trừ cho mức tăng, không phải phép cộng.

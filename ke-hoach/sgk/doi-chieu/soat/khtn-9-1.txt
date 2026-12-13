@@ -1,0 +1,760 @@
+### khtn-9-1-lesson-1 (Khoa học tự nhiên 9: Nhận biết một số dụng cụ, hoá chất. Thuyết trình một vấn đề khoa học)
+## Mục tiêu
+- Nhận biết công dụng một số dụng cụ, hóa chất và chú ý an toàn.
+- Chuẩn bị bài thuyết trình khoa học có câu hỏi, bằng chứng và kết luận.
+
+## Kiến thức cần nhớ
+Trong phòng thí nghiệm KHTN 9, dụng cụ đo gồm thước, cân, nhiệt kế, đồng hồ, ampe kế và vôn kế. Dụng cụ quang học có thấu kính, lăng kính, giá quang học và màn hứng ảnh. Cốc thủy tinh dùng chứa chất lỏng; ống đong đo thể tích; ống nghiệm chứa lượng nhỏ hóa chất khi quan sát.
+
+Hóa chất cần được nhận biết bằng nhãn, tên, công thức và biểu tượng cảnh báo. Đọc hướng dẫn trước khi làm việc. Không nếm, ngửi trực tiếp hoặc tự trộn hóa chất. Chỉ sử dụng điện áp thấp của bộ dụng cụ dưới sự giám sát của giáo viên.
+
+**Thuyết trình khoa học** cần xác định vấn đề rõ ràng, tìm tài liệu đáng tin, thu thập bằng chứng, sắp xếp nội dung theo trình tự và nêu kết luận phù hợp. Dùng hình ảnh, bảng số liệu có nguồn và lắng nghe câu hỏi. Khi kết quả chưa đủ, cần nói rõ giới hạn.
+**Các bước viết báo cáo thí nghiệm** (theo thứ tự):
+- **Mục tiêu**: nêu câu hỏi cần trả lời, ví dụ "Quãng đường đi được phụ thuộc thời gian thế nào?".
+- **Phương pháp**: liệt kê dụng cụ, hóa chất, các bước làm và lưu ý an toàn để người khác làm lại được.
+- **Kết quả**: ghi số liệu vào bảng (kèm đơn vị), có thể vẽ đồ thị; chỉ ghi điều đã quan sát hoặc đo được.
+- **Kết luận**: trả lời đúng câu hỏi ở mục tiêu, dựa trên kết quả; nêu sai số hoặc hạn chế nếu có.
+**Mẫu báo cáo ngắn**: Tên bài – Họ tên, lớp – Mục tiêu – Dụng cụ – Các bước – Bảng kết quả – Kết luận – Đề xuất cải tiến.
+**An toàn**: đeo kính bảo hộ, găng tay khi dùng hóa chất; buộc tóc gọn; không ăn uống trong phòng thí nghiệm; biểu tượng ngọn lửa cảnh báo chất dễ cháy, biểu tượng giọt ăn mòn cảnh báo acid, base mạnh; rửa tay và dọn dụng cụ sau khi làm.
+**Bài thuyết trình khoa học** thường có mở đầu (vấn đề), thân bài (phương pháp, bằng chứng), kết luận và phần trả lời câu hỏi; mỗi slide chỉ nên có một ý chính.
+
+## Ví dụ
+**Ví dụ 1.** Cần đo thể tích 35 mL nước. Chọn dụng cụ nào? Bước 1. Chọn ống đong có giới hạn đo phù hợp. Bước 2. Đặt thẳng đứng, đọc vạch ngang tầm mắt.
+
+**Ví dụ 2.** Thuyết trình về tiết kiệm điện trong lớp. Chuẩn bị thế nào? Bước 1. Nêu câu hỏi thiết bị nào thường bị bỏ quên khi hết tiết. Bước 2. Thu thập quan sát, trình bày số liệu và đề xuất biện pháp.
+**Ví dụ 3.** Viết phần kết quả và kết luận cho thí nghiệm đo thời gian rơi. Bước 1. Ghi bảng: độ cao 0,5 m có thời gian 0,32 s; độ cao 1,0 m có 0,45 s; độ cao 2,0 m có 0,64 s. Bước 2. Nhận xét: độ cao tăng thì thời gian rơi tăng, nhưng không tăng gấp đôi khi độ cao gấp đôi. Bước 3. Kết luận: thời gian rơi phụ thuộc độ cao; số liệu mới có ba lần đo nên cần đo lặp để giảm sai số.
+
+## Dễ nhầm
+- Cốc có vạch chia thường chỉ dùng ước lượng, muốn đo thể tích chính xác hơn hãy chọn dụng cụ đo phù hợp.
+
+## Tóm tắt
+- Chọn dụng cụ theo đại lượng cần đo.
+- Đọc nhãn hóa chất và tuân thủ an toàn.
+- Kết luận khoa học cần có bằng chứng.
+
+CÂU HỎI
+1. Dụng cụ nào đo cường độ dòng điện?
+A. Vôn kế
+B. Ampe kế
+C. Cân
+D. Lăng kính
+2. Khi nhãn một lọ hóa chất bị mất, nên làm gì?
+A. Nếm thử
+B. Ngửi trực tiếp
+C. Báo giáo viên
+D. Trộn thử với nước
+3. Dụng cụ nào thích hợp đo thể tích nước?
+A. Ống đong
+B. Thước thẳng
+C. Nhiệt kế
+D. Ampe kế
+4. Kết luận của bài thuyết trình nên dựa vào gì?
+A. Độ dài tiêu đề
+B. Màu chữ
+C. Số slide
+D. Bằng chứng đã thu thập
+5. Phần nào của báo cáo thí nghiệm ghi bảng số liệu đo được?
+A. Kết quả
+B. Mục tiêu
+C. Kết luận
+D. Phương pháp
+6. Biểu tượng cảnh báo hình ngọn lửa trên nhãn hóa chất có nghĩa là gì?
+A. Chất ăn mòn da
+B. Chất dễ cháy, tránh xa lửa
+C. Chất an toàn khi ngửi
+D. Chất có thể nếm thử
+
+### khtn-9-1-lesson-2 (Khoa học tự nhiên 9: Động năng. Thế năng)
+## Mục tiêu
+- Tính động năng của vật đang chuyển động.
+- Tính thế năng trọng trường của vật theo mốc đã chọn.
+
+## Kiến thức cần nhớ
+Vật đang chuyển động có **động năng**. Nếu khối lượng là $m$ (kg) và tốc độ là $v$ (m/s), động năng tính theo công thức $W_đ=\frac12mv^2$. Đơn vị là joule, kí hiệu J. Với cùng khối lượng, tốc độ gấp đôi làm động năng gấp bốn.
+
+**Thế năng trọng trường** phụ thuộc vào vị trí của vật so với mốc thế năng. Chọn mặt đất làm mốc, vật khối lượng $m$ ở độ cao $h$ có thế năng $W_t=mgh$. Trong bài tập gần mặt đất thường lấy $g\approx10$ N/kg. Vật cao hơn hoặc nặng hơn có thế năng lớn hơn nếu cùng mốc.
+
+Khi tính, đổi khối lượng về kg, độ cao về m và tốc độ về m/s. Thế năng ở đúng mốc bằng không. Động năng bằng không khi vật đứng yên so với vật mốc.
+**Động năng và vận tốc**: vì $W_đ$ tỉ lệ với $v^2$ nên tốc độ tăng gấp 3 thì động năng gấp 9; giảm tốc độ một nửa thì động năng còn một phần tư. Muốn đổi km/h sang m/s thì chia cho 3,6 (ví dụ 72 km/h là 20 m/s).
+**Chọn mốc thế năng**: mốc là vị trí ta quy ước thế năng bằng 0. Vật ở dưới mốc có độ cao âm nên thế năng âm. Thế năng thay đổi theo mốc, nhưng độ chênh lệch thế năng giữa hai vị trí không phụ thuộc mốc.
+**Cách giải bài tập**: (1) đổi đơn vị về kg, m, m/s; (2) chọn mốc; (3) thay số vào công thức; (4) ghi kết quả kèm đơn vị J.
+
+## Ví dụ
+**Ví dụ 1.** Một quả bóng 0,5 kg lăn với tốc độ 4 m/s. Tính động năng. Bước 1. Bình phương tốc độ, được $4^2=16$. Bước 2. Thay vào công thức được $W_đ=0{,}5\times0{,}5\times16=4$ J.
+
+**Ví dụ 2.** Hộp 2 kg nằm trên kệ cao 1,5 m. Tính thế năng so với sàn. Bước 1. Lấy $g=10$ N/kg và $h=1{,}5$ m. Bước 2. Tính $W_t=2\times10\times1{,}5=30$ J.
+**Ví dụ 3.** Ô tô 1000 kg chạy 72 km/h. Tính động năng. Bước 1. Đổi 72 km/h bằng $72:3{,}6=20$ m/s. Bước 2. $W_đ=\frac12\times1000\times20^2=200\,000$ J, tức 200 kJ.
+**Ví dụ 4.** Vật 2 kg đặt trên bàn cao 0,8 m so với sàn. Tính thế năng khi chọn mốc ở sàn và mốc ở mặt bàn. Bước 1. Mốc sàn: $W_t=2\times10\times0{,}8=16$ J. Bước 2. Mốc mặt bàn: vật ở ngay mốc nên $W_t=0$. Kết luận: giá trị thế năng phụ thuộc mốc đã chọn.
+
+## Dễ nhầm
+- Động năng phụ thuộc bình phương tốc độ. Thế năng phụ thuộc độ cao so với mốc.
+
+## Tóm tắt
+- Động năng xuất hiện khi vật chuyển động.
+- Thế năng trọng trường phụ thuộc mốc.
+- Đơn vị của hai đại lượng đều là J.
+
+CÂU HỎI
+1. Vật 2 kg chạy với tốc độ 3 m/s có động năng bao nhiêu?
+A. 3 J
+B. 6 J
+C. 9 J
+D. 18 J
+2. Tăng tốc độ gấp ba, giữ nguyên khối lượng, động năng thế nào?
+A. Gấp chín
+B. Gấp ba
+C. Gấp sáu
+D. Không đổi
+3. Vật 4 kg ở cao 2 m có thế năng bao nhiêu so với đất, lấy g bằng 10 N/kg?
+A. 8 J
+B. 40 J
+C. 20 J
+D. 80 J
+4. Đơn vị động năng là gì?
+A. W
+B. J
+C. N
+D. Pa
+5. Ô tô 1000 kg chạy với tốc độ 72 km/h có động năng bao nhiêu?
+A. 20 000 J
+B. 72 000 J
+C. 100 000 J
+D. 200 000 J
+6. Vật 5 kg ở độ cao 2 m so với sàn. Chọn mốc là mặt bàn cao 0,5 m so với sàn, g bằng 10 N/kg. Thế năng là bao nhiêu?
+A. 100 J
+B. 75 J
+C. 25 J
+D. 150 J
+
+### khtn-9-1-lesson-3 (Khoa học tự nhiên 9: Cơ năng)
+## Mục tiêu
+- Nêu được khái niệm cơ năng và sự chuyển hóa giữa hai dạng năng lượng.
+- Vận dụng bảo toàn cơ năng trong trường hợp bỏ qua ma sát.
+
+## Kiến thức cần nhớ
+**Cơ năng** của vật bằng tổng động năng và thế năng: $W=W_đ+W_t$. Với trọng trường gần mặt đất và mốc đã chọn, $W=\frac12mv^2+mgh$.
+
+Khi vật rơi, độ cao giảm còn tốc độ tăng. Thế năng giảm, động năng tăng. Khi ném vật thẳng đứng lên, tốc độ giảm và độ cao tăng nên động năng chuyển dần thành thế năng. Nếu bỏ qua sức cản và ma sát, cơ năng được bảo toàn trong những chuyển động dưới tác dụng của trọng lực.
+
+Trong thực tế, ma sát và sức cản có thể chuyển một phần cơ năng thành nội năng. Tổng năng lượng vẫn được bảo toàn. Khi so sánh thế năng giữa các vị trí, phải dùng chung một mốc thế năng. Khi chọn mốc ở dưới cùng, tại đó thế năng bằng không.
+**Điều kiện bảo toàn**: cơ năng được bảo toàn khi chỉ có trọng lực (hoặc lực đàn hồi) sinh công. Khi đó $W_{đ1}+W_{t1}=W_{đ2}+W_{t2}$ với hai vị trí bất kì.
+**Hệ quả hay dùng**: thả vật từ độ cao $h$ không vận tốc đầu, tốc độ khi chạm đất $v=\sqrt{2gh}$, không phụ thuộc khối lượng. Ném vật thẳng đứng lên với tốc độ $v_0$, độ cao cực đại $h=\frac{v_0^2}{2g}$ vì tại điểm cao nhất động năng bằng 0.
+**Con lắc đơn**: ở hai biên vật dừng lại, thế năng lớn nhất, động năng bằng 0; ở vị trí thấp nhất thế năng nhỏ nhất, động năng lớn nhất. Nếu có ma sát, biên độ giảm dần rồi dừng.
+
+## Ví dụ
+**Ví dụ 1.** Vật có động năng 12 J và thế năng 28 J. Tính cơ năng. Bước 1. Xác định hai thành phần cơ năng đã biết. Bước 2. Cộng $12+28=40$ J.
+
+**Ví dụ 2.** Thả vật 2 kg từ độ cao 5 m, bỏ qua cản không khí, lấy g bằng 10 N/kg. Tính động năng ngay trước khi chạm đất. Bước 1. Ban đầu vật đứng yên, cơ năng bằng $2\times10\times5=100$ J. Bước 2. Sát đất thế năng bằng 0, nên động năng bằng 100 J.
+**Ví dụ 3.** Thả hòn đá từ độ cao 20 m, bỏ qua sức cản, g bằng 10 m/s². Tính tốc độ khi chạm đất. Bước 1. Cơ năng ban đầu chỉ có thế năng $mgh$, sát đất chỉ có động năng $\frac12mv^2$. Bước 2. $v=\sqrt{2\times10\times20}=\sqrt{400}=20$ m/s.
+**Ví dụ 4.** Ném quả bóng 0,2 kg thẳng đứng lên với tốc độ 10 m/s. Tìm độ cao cực đại. Bước 1. Động năng ban đầu $\frac12\times0{,}2\times10^2=10$ J. Bước 2. Ở điểm cao nhất toàn bộ thành thế năng: $0{,}2\times10\times h=10$, suy ra $h=5$ m.
+
+## Dễ nhầm
+- Cơ năng giảm do ma sát nhưng tổng năng lượng không mất đi.
+
+## Tóm tắt
+- Cơ năng bằng tổng động năng và thế năng.
+- Hai dạng có thể chuyển hóa lẫn nhau.
+- Bỏ qua ma sát, cơ năng được bảo toàn khi chỉ có trọng lực tác dụng.
+
+CÂU HỎI
+1. Cơ năng là tổng của gì?
+A. Động năng và nhiệt lượng
+B. Thế năng và công suất
+C. Động năng và thế năng
+D. Khối lượng và tốc độ
+2. Vật rơi tự do có thế năng giảm, động năng thế nào?
+A. Tăng
+B. Giảm
+C. Không đổi
+D. Luôn bằng 0
+3. Cơ năng 60 J, thế năng 24 J. Động năng bằng bao nhiêu?
+A. 84 J
+B. 24 J
+C. 60 J
+D. 36 J
+4. Khi ma sát làm cơ năng giảm, năng lượng có thể chuyển thành gì?
+A. Khối lượng
+B. Nội năng
+C. Thời gian
+D. Độ cao
+5. Ném vật thẳng đứng lên với tốc độ 10 m/s, bỏ qua sức cản, lấy g bằng 10 m/s². Độ cao cực đại là bao nhiêu?
+A. 10 m
+B. 20 m
+C. 2 m
+D. 5 m
+6. Thả vật từ độ cao 20 m, bỏ qua sức cản, g bằng 10 m/s². Tốc độ khi chạm đất là bao nhiêu?
+A. 10 m/s
+B. 20 m/s
+C. 40 m/s
+D. 400 m/s
+
+### khtn-9-1-lesson-4 (Khoa học tự nhiên 9: Công và công suất)
+## Mục tiêu
+- Tính công của lực cùng hướng chuyển động.
+- Tính công suất và phân biệt công với công suất.
+
+## Kiến thức cần nhớ
+Khi một lực làm vật dịch chuyển theo hướng của lực, lực thực hiện **công cơ học**. Với lực không đổi cùng hướng dịch chuyển, công tính bằng $A=Fs$, trong đó F đo bằng N, s đo bằng m, A đo bằng J. Giữ một vật đứng yên trên tay thì lực nâng không sinh công cơ học lên vật trong thời gian vật không dịch chuyển.
+
+**Công suất** cho biết công được thực hiện nhanh đến mức nào. Công suất trung bình tính theo $P=A/t$. Nếu A tính bằng J và t tính bằng s thì P có đơn vị watt (W). Một kilowatt bằng 1000 W.
+
+Hai máy có thể thực hiện công như nhau nhưng mất thời gian khác nhau. Máy hoàn thành sớm hơn có công suất lớn hơn. Khi tính công nâng một vật đều theo phương đứng, có thể lấy lực nâng bằng trọng lượng của vật.
+**Các đơn vị thường dùng**: công đo bằng joule (J); 1 kJ bằng 1000 J. Công suất đo bằng watt (W); 1 kW bằng 1000 W. Trong đời sống, điện năng tiêu thụ hay tính bằng **kilowatt giờ** (kWh, người ta quen gọi là "số điện"): $1\ \text{kWh}=1000\ \text{W}\times3600\ \text{s}=3\,600\,000$ J. **Mã lực** (HP) là đơn vị công suất cũ của động cơ, 1 mã lực xấp xỉ 0,75 kW.
+**Công suất theo lực và vận tốc**: khi vật chuyển động đều với tốc độ $v$ dưới lực $F$ cùng hướng, $P=Fv$.
+**Khi nào lực không sinh công**: lực vuông góc với hướng dịch chuyển (ví dụ lực nâng khi xách vật đi ngang) hoặc vật không dịch chuyển thì công của lực đó bằng 0.
+
+## Ví dụ
+**Ví dụ 1.** Một lực 40 N kéo vật đi 5 m cùng hướng lực. Tính công. Bước 1. Xác định lực và quãng đường đúng đơn vị. Bước 2. Tính $A=40\times5=200$ J.
+
+**Ví dụ 2.** Máy nâng thực hiện công 1800 J trong 6 s. Tính công suất. Bước 1. Dùng $P=A/t$. Bước 2. Thay số được $1800:6=300$ W.
+**Ví dụ 3.** Bóng đèn 60 W sáng 5 giờ. Tính điện năng tiêu thụ theo kWh. Bước 1. Đổi 60 W bằng 0,06 kW. Bước 2. $A=0{,}06\times5=0{,}3$ kWh, tức 0,3 số điện.
+**Ví dụ 4.** Nâng vật 20 kg lên cao 3 m trong 5 s (g bằng 10 N/kg). Tính công và công suất. Bước 1. Lực nâng bằng trọng lượng 200 N nên $A=200\times3=600$ J. Bước 2. $P=600:5=120$ W.
+
+## Dễ nhầm
+- Cùng công suất nhưng thời gian hoạt động khác nhau thì công có thể khác nhau.
+
+## Tóm tắt
+- Công phụ thuộc lực và độ dịch chuyển theo hướng lực.
+- Công suất bằng công chia thời gian.
+- J đo công; W đo công suất.
+
+CÂU HỎI
+1. Lực 20 N kéo vật đi 3 m cùng hướng. Công bằng bao nhiêu?
+A. 60 J
+B. 23 J
+C. 17 J
+D. 6 J
+2. Thực hiện công 400 J trong 10 s, công suất là bao nhiêu?
+A. 4000 W
+B. 410 W
+C. 40 W
+D. 4 W
+3. Đơn vị nào đo công suất?
+A. N
+B. Pa
+C. J
+D. W
+4. Hai máy cùng thực hiện công 600 J, máy A mất 3 s còn B mất 6 s. Máy nào công suất lớn hơn?
+A. B
+B. A
+C. Bằng nhau
+D. Không xác định được
+5. Một kilowatt giờ (1 kWh) bằng bao nhiêu joule?
+A. 1000 J
+B. 3600 J
+C. 3 600 000 J
+D. 36 000 J
+6. Nâng vật 20 kg lên cao 3 m trong 5 s, lấy g bằng 10 N/kg. Công suất của lực nâng là bao nhiêu?
+A. 120 W
+B. 600 W
+C. 300 W
+D. 12 W
+
+### khtn-9-1-lesson-5 (Khoa học tự nhiên 9: Khúc xạ ánh sáng)
+## Mục tiêu
+- Nhận biết sự khúc xạ và xác định góc tới, góc khúc xạ.
+- Vận dụng chiết suất và định luật khúc xạ trong bài tập đơn giản.
+
+## Kiến thức cần nhớ
+Khi ánh sáng truyền xiên từ môi trường trong suốt này sang môi trường trong suốt khác, nó thường đổi hướng tại mặt phân cách. Hiện tượng đó gọi là **khúc xạ ánh sáng**. Pháp tuyến là đường vuông góc với mặt phân cách tại điểm tới. Góc tới $i$ và góc khúc xạ $r$ đều đo từ pháp tuyến.
+
+Chiết suất tuyệt đối $n=c/v$, trong đó c là tốc độ ánh sáng trong chân không, v là tốc độ trong môi trường. Định luật khúc xạ có dạng $n_1\sin i=n_2\sin r$; tia khúc xạ nằm trong mặt phẳng tới và ở phía bên kia pháp tuyến so với tia tới.
+
+Khi đi từ không khí vào thủy tinh theo phương xiên, tia khúc xạ lệch về phía pháp tuyến vì chiết suất thủy tinh lớn hơn. Theo chiều ngược lại, tia khúc xạ có thể lệch xa pháp tuyến hoặc xảy ra phản xạ toàn phần.
+**Thí nghiệm khúc xạ với bình nước và tia laser** (làm dưới sự hướng dẫn của giáo viên). Dụng cụ: bình nhựa trong hình hộp chứa nước có pha vài giọt sữa, bút laser (hoặc đèn có khe hẹp), thước đo góc, giấy trắng. Cách làm: đặt bình trên giấy, chiếu tia sáng xiên từ không khí vào mặt nước; ghi lại hướng tia tới, tia khúc xạ trong nước. Hiện tượng: tia sáng gãy khúc tại mặt nước và lệch về phía pháp tuyến. Kết luận: ánh sáng đổi hướng khi đi xiên qua mặt phân cách hai môi trường. An toàn: không chiếu tia laser vào mắt người, không nhìn trực tiếp vào chùm laser.
+**Đo góc i, r**: thay đổi góc tới rồi đo góc khúc xạ. Với nước $n\approx1{,}33$ ta thu được bảng gần đúng:
+- $i=30^\circ$: $\sin i=0{,}50$, $r\approx22^\circ$.
+- $i=45^\circ$: $\sin i=0{,}71$, $r\approx32^\circ$.
+- $i=60^\circ$: $\sin i=0{,}87$, $r\approx41^\circ$.
+Tỉ số $\sin i/\sin r$ luôn gần 1,33 (là chiết suất của nước), còn $i/r$ không phải hằng số.
+**Hiện tượng thực tế**: (1) Cá dưới nước trông nông hơn thật vì tia sáng từ cá khi ra khỏi nước bị khúc xạ, mắt thấy ảnh ở vị trí cao hơn. (2) Cầu vồng do ánh sáng Mặt Trời bị khúc xạ, tán sắc trong giọt nước mưa. (3) Ảo ảnh (vũng nước trên mặt đường nóng) do các lớp không khí có nhiệt độ khác nhau nên chiết suất khác nhau, tia sáng bị bẻ cong. (4) Màu vật dưới đèn màu: vật chỉ hiện màu của ánh sáng mà nó phản xạ; vật đỏ chiếu đèn xanh lá trông gần như đen.
+
+## Ví dụ
+**Ví dụ 1.** Ánh sáng từ không khí có n xấp xỉ 1 đi vào môi trường có n bằng 1,5 với góc tới 30 độ. Tìm sin r. Bước 1. Áp dụng định luật khúc xạ. Bước 2. $\sin r=0{,}5:1{,}5=1/3$.
+
+**Ví dụ 2.** Ánh sáng truyền với tốc độ $2\times10^8$ m/s trong một môi trường. Tính n. Bước 1. Lấy c bằng $3\times10^8$ m/s. Bước 2. $n=3:2=1{,}5$.
+**Ví dụ 3.** Tia sáng từ không khí vào chất lỏng, đo được $\sin i=0{,}6$ và $\sin r=0{,}4$. Tính chiết suất. Bước 1. Vì $n_1\approx1$ nên $n=\sin i/\sin r$. Bước 2. $n=0{,}6:0{,}4=1{,}5$.
+**Ví dụ 4.** Tia sáng từ không khí vào nước ($n=4/3$) với góc tới $60^\circ$. Tìm góc khúc xạ. Bước 1. $\sin r=\sin60^\circ:\frac43=0{,}866\times0{,}75\approx0{,}65$. Bước 2. $r\approx40{,}5^\circ$, nhỏ hơn $60^\circ$ nên tia lệch về phía pháp tuyến.
+
+## Dễ nhầm
+- Góc tới và góc khúc xạ đo từ pháp tuyến, không đo từ mặt phân cách.
+
+## Tóm tắt
+- Khúc xạ là sự đổi hướng khi truyền qua mặt phân cách.
+- Chiết suất liên hệ với tốc độ ánh sáng.
+- Định luật liên hệ sin của hai góc.
+
+CÂU HỎI
+1. Chiết suất n bằng gì?
+A. $v/c$
+B. $c/v$
+C. $cv$
+D. $c+v$
+2. Góc tới đo giữa tia tới và đường nào?
+A. Mặt phân cách
+B. Tia phản xạ
+C. Pháp tuyến
+D. Tia khúc xạ
+3. Từ không khí vào thủy tinh theo phương xiên, tia khúc xạ lệch về đâu?
+A. Phía pháp tuyến
+B. Ra xa pháp tuyến
+C. Luôn song song mặt phân cách
+D. Ngược chiều tia tới
+4. Nếu i bằng 0 độ và có tia truyền qua, r bằng bao nhiêu?
+A. 90 độ
+B. 45 độ
+C. 30 độ
+D. 0 độ
+5. Tia sáng từ không khí vào chất lỏng, đo được sin i bằng 0,6 và sin r bằng 0,4. Chiết suất chất lỏng là bao nhiêu?
+A. 0,67
+B. 1,5
+C. 1,2
+D. 2,4
+6. Vì sao nhìn xuống bể bơi thấy đáy bể nông hơn thực tế?
+A. Nước phản xạ toàn phần ánh sáng từ đáy
+B. Nước hấp thụ hết ánh sáng đáy bể
+C. Tia sáng từ đáy bị khúc xạ khi ra khỏi nước
+D. Đáy bể nâng lên khi có nước
+
+### khtn-9-1-lesson-6 (Khoa học tự nhiên 9: Phản xạ toàn phần)
+## Mục tiêu
+- Nêu điều kiện để xảy ra phản xạ toàn phần.
+- Giải thích ứng dụng của hiện tượng trong sợi quang.
+
+## Kiến thức cần nhớ
+Khi ánh sáng đi từ môi trường có chiết suất lớn sang môi trường có chiết suất nhỏ hơn, tăng góc tới sẽ làm góc khúc xạ tăng. Đến lúc góc khúc xạ bằng 90 độ, góc tới khi đó được gọi là **góc tới hạn** $i_{gh}$.
+
+Định luật khúc xạ cho $\sin i_{gh}=n_2/n_1$, với $n_1>n_2$. Khi góc tới lớn hơn góc tới hạn, toàn bộ tia sáng phản xạ trở lại môi trường thứ nhất. Đó là **phản xạ toàn phần**.
+
+Hiện tượng có hai điều kiện đồng thời: ánh sáng đi từ môi trường chiết suất lớn sang nhỏ và góc tới vượt góc tới hạn. Ví dụ, ánh sáng được giữ trong lõi sợi quang nhờ phản xạ toàn phần ở ranh giới giữa lõi và lớp vỏ. Tín hiệu ánh sáng có thể truyền trên quãng đường dài bên trong sợi.
+**Thí nghiệm xác định góc tới hạn** (làm dưới sự hướng dẫn của giáo viên). Dụng cụ: khối thủy tinh (hoặc nhựa trong) hình bán trụ, đĩa chia độ, đèn khe hoặc bút laser. Cách làm: (1) đặt bán trụ sao cho mặt phẳng ở đường kính; (2) chiếu tia hướng vào tâm từ phía mặt cong nên tia đi vào không bị lệch; (3) tăng dần góc tới trong thủy tinh và quan sát tia ra không khí. Hiện tượng: góc tới nhỏ thì có cả tia khúc xạ và tia phản xạ yếu; tăng góc tới thì tia khúc xạ nghiêng dần ra xa pháp tuyến, đến khi sát mặt phân cách thì ghi góc tới hạn; vượt góc đó chỉ còn tia phản xạ rất sáng. Kết luận: phản xạ toàn phần xảy ra khi ánh sáng đi từ môi trường chiết suất lớn sang nhỏ với góc tới lớn hơn góc tới hạn. An toàn: không để tia laser chiếu vào mắt.
+**Số liệu minh hoạ**: thủy tinh $n=1{,}5$ ra không khí, $\sin i_{gh}=\frac1{1{,}5}$ nên $i_{gh}\approx41{,}8^\circ$. Nước $n=\frac43$ ra không khí, $\sin i_{gh}=0{,}75$ nên $i_{gh}\approx48{,}6^\circ$. Chiết suất càng lớn thì góc tới hạn càng nhỏ.
+
+## Ví dụ
+**Ví dụ 1.** Tia đi từ thủy tinh n bằng 1,5 ra không khí n bằng 1. Tính sin góc tới hạn. Bước 1. Kiểm tra $1{,}5>1$. Bước 2. $\sin i_{gh}=1:1{,}5=2/3$, tương ứng khoảng 41,8 độ.
+
+**Ví dụ 2.** Nếu góc tới trong tình huống trên bằng 50 độ, hiện tượng nào xảy ra? Bước 1. So sánh 50 độ với 41,8 độ. Bước 2. Góc tới lớn hơn góc tới hạn nên xảy ra phản xạ toàn phần.
+**Ví dụ 3.** Tia sáng đi từ nước ($n=4/3$) ra không khí. Tìm sin góc tới hạn. Bước 1. Kiểm tra $4/3>1$ nên có phản xạ toàn phần. Bước 2. $\sin i_{gh}=1:\frac43=\frac34=0{,}75$, tức khoảng $48{,}6^\circ$.
+
+## Dễ nhầm
+- Chỉ có chiết suất giảm chưa đủ; còn phải thỏa điều kiện về góc tới.
+
+## Tóm tắt
+- Góc tới hạn ứng với góc khúc xạ 90 độ.
+- Phản xạ toàn phần xảy ra khi góc tới lớn hơn góc tới hạn và chiết suất giảm.
+- Sợi quang ứng dụng hiện tượng này.
+
+CÂU HỎI
+1. Phản xạ toàn phần có thể xảy ra khi ánh sáng đi theo hướng nào?
+A. Không khí vào thủy tinh
+B. Môi trường chiết suất lớn sang nhỏ
+C. Từ chân không vào nước
+D. Hai môi trường có chiết suất bằng nhau
+2. Góc tới hạn là 42 độ. Góc nào đủ để phản xạ toàn phần?
+A. 20 độ
+B. 35 độ
+C. 55 độ
+D. 40 độ
+3. Khi góc tới bằng góc tới hạn, góc khúc xạ bằng bao nhiêu?
+A. 90 độ
+B. 0 độ
+C. 45 độ
+D. 30 độ
+4. Ứng dụng nào dùng phản xạ toàn phần?
+A. Nhiệt kế
+B. Cân lò xo
+C. Đồng hồ cơ
+D. Sợi quang
+5. Tia sáng đi từ nước (n bằng 4/3) ra không khí. Sin góc tới hạn bằng bao nhiêu?
+A. 4/3
+B. 1/2
+C. 3/4
+D. 2/3
+6. Tia sáng đi từ không khí vào thủy tinh với góc tới 80 độ. Phản xạ toàn phần có xảy ra không?
+A. Có, vì góc tới rất lớn
+B. Có, vì thủy tinh có chiết suất lớn
+C. Có, vì tia đi vào môi trường đặc hơn
+D. Không, vì tia đi từ môi trường chiết suất nhỏ sang lớn
+
+### khtn-9-1-lesson-7 (Khoa học tự nhiên 9: Lăng kính)
+## Mục tiêu
+- Mô tả đường truyền ánh sáng qua lăng kính.
+- Giải thích tán sắc ánh sáng trắng và màu sắc vật.
+
+## Kiến thức cần nhớ
+**Lăng kính** là khối trong suốt thường có tiết diện chính hình tam giác. Tia sáng đi qua hai mặt bên sẽ khúc xạ hai lần. Trong bố trí thường gặp khi lăng kính đặt trong không khí, tia ló lệch về phía đáy so với hướng ban đầu.
+
+Khi chiếu chùm ánh sáng trắng qua lăng kính, các thành phần màu bị lệch khác nhau tạo thành dải màu liên tục từ đỏ đến tím, gọi là **quang phổ**. Hiện tượng này là sự tán sắc ánh sáng. Ánh sáng trắng gồm nhiều ánh sáng màu. Một chùm đơn sắc qua lăng kính không tách thành dải nhiều màu.
+
+Màu của vật nhìn thấy phụ thuộc ánh sáng chiếu tới và ánh sáng vật phản xạ, truyền qua đến mắt. Vật đỏ dưới ánh sáng trắng phản xạ mạnh thành phần đỏ; nếu chỉ chiếu ánh sáng xanh thì vật có thể trông tối. Vật trắng phản xạ tốt nhiều thành phần màu.
+**Sơ đồ tia sáng qua lăng kính** (tiết diện tam giác ABC, đáy BC): tia tới SI gặp mặt bên AB, khúc xạ vào lăng kính lệch về phía pháp tuyến; tới mặt bên AC lại khúc xạ ra không khí, lệch xa pháp tuyến. Tia ló lệch về phía đáy. **Góc lệch D** là góc giữa phương tia tới và phương tia ló.
+```
+        A
+       / \
+  S --I/   \J-- tia ló (lệch về đáy)
+      /     \
+     B-------C   (đáy)
+```
+**Thí nghiệm tạo quang phổ ánh sáng trắng.** Dụng cụ: đèn có khe sáng hẹp, lăng kính thủy tinh, màn chắn trắng. Các bước: (1) đặt đèn, khe, lăng kính, màn thẳng hàng trong phòng tối; (2) cho chùm sáng hẹp đi vào một mặt bên của lăng kính; (3) xoay nhẹ lăng kính đến khi trên màn xuất hiện dải màu. Hiện tượng: dải màu liên tục đỏ, cam, vàng, lục, lam, chàm, tím; đỏ lệch ít nhất, tím lệch nhiều nhất. Kết luận: ánh sáng trắng là hỗn hợp của nhiều ánh sáng màu; lăng kính làm chúng lệch khác nhau. An toàn: không nhìn trực tiếp vào đèn sáng mạnh.
+**Ánh sáng đơn sắc, ánh sáng màu.** Ánh sáng đơn sắc là ánh sáng có một màu nhất định và không bị tách thêm khi qua lăng kính (ví dụ chùm laser đỏ, chỉ bị lệch hướng). **Trộn ánh sáng màu**: chiếu chồng ba chùm đỏ, lục, lam lên màn trắng, chỗ đỏ chồng lục cho màu vàng, đỏ chồng lam cho màu tím hồng, lục chồng lam cho màu xanh lơ, cả ba chồng nhau cho màu trắng.
+
+## Ví dụ
+**Ví dụ 1.** Chiếu ánh sáng trắng qua lăng kính lên màn. Mong đợi điều gì? Bước 1. Mỗi thành phần màu khúc xạ khác mức. Bước 2. Trên màn xuất hiện dải màu từ đỏ đến tím.
+
+**Ví dụ 2.** Một tờ giấy đỏ được chiếu ánh sáng xanh đơn sắc. Dự đoán màu nhìn thấy. Bước 1. Giấy đỏ phản xạ mạnh ánh sáng đỏ nhưng hấp thụ phần lớn ánh sáng xanh. Bước 2. Giấy có thể nhìn rất tối do ít ánh sáng tới mắt.
+**Ví dụ 3.** Chiếu chùm laser đỏ qua lăng kính. Màn hiện gì? Bước 1. Laser là ánh sáng đơn sắc. Bước 2. Trên màn vẫn chỉ một vệt đỏ, chỉ lệch về phía đáy, không có dải màu.
+**Ví dụ 4.** Chiếu đèn đỏ và đèn lục chồng lên nhau trên màn trắng. Bước 1. Hai ánh sáng cùng đến mắt từ cùng một vùng. Bước 2. Mắt thấy màu vàng.
+
+## Dễ nhầm
+- Lăng kính tách các thành phần màu có sẵn trong ánh sáng trắng, không tự phát ra các màu.
+
+## Tóm tắt
+- Tia sáng thường khúc xạ tại hai mặt lăng kính.
+- Tán sắc tạo dải màu từ ánh sáng trắng.
+- Màu vật phụ thuộc ánh sáng chiếu và ánh sáng tới mắt.
+
+CÂU HỎI
+1. Tiết diện chính thường gặp của lăng kính là hình gì?
+A. Tròn
+B. Tam giác
+C. Ngũ giác đều
+D. Elip
+2. Hiện tượng ánh sáng trắng bị tách thành dải màu gọi là gì?
+A. Tán sắc
+B. Nhiễm điện
+C. Hóa hơi
+D. Phản ứng hóa học
+3. Trong điều kiện thông thường, lăng kính đặt trong không khí làm tia ló lệch về phía nào?
+A. Phía đỉnh
+B. Song song mọi lúc
+C. Phía đáy
+D. Luôn vuông góc đáy
+4. Tờ giấy trắng phản xạ tốt ánh sáng nào khi được chiếu ánh sáng trắng?
+A. Chỉ đỏ
+B. Chỉ tím
+C. Chỉ xanh
+D. Nhiều thành phần màu
+5. Chiếu ánh sáng đỏ, lục và lam chồng lên nhau trên màn trắng với cường độ phù hợp, vùng chồng cả ba có màu gì?
+A. Đen
+B. Vàng
+C. Trắng
+D. Tím
+6. Chiếu chùm laser đỏ qua lăng kính thì trên màn thu được gì?
+A. Dải bảy màu
+B. Một vệt đỏ bị lệch hướng
+C. Một vệt trắng
+D. Dải màu từ lục đến tím
+
+### khtn-9-1-lesson-8 (Khoa học tự nhiên 9: Thấu kính)
+## Mục tiêu
+- Nhận biết thấu kính hội tụ và phân kì.
+- Dùng các tia đặc biệt để dựng ảnh của vật sáng.
+
+## Kiến thức cần nhớ
+Thấu kính là khối trong suốt giới hạn bởi hai mặt cong hoặc một mặt cong và một mặt phẳng. Trong không khí, thấu kính thủy tinh hội tụ thường dày ở giữa và mỏng ở rìa; thấu kính phân kì thường mỏng ở giữa.
+
+**Trục chính** đi qua quang tâm O. Tia sáng qua O truyền thẳng theo mô hình thấu kính mỏng. Tia tới song song trục chính qua thấu kính hội tụ cho tia ló đi qua tiêu điểm ảnh F′; qua thấu kính phân kì cho tia ló có đường kéo dài đi qua tiêu điểm ở phía tia tới. Khoảng cách từ quang tâm đến tiêu điểm là tiêu cự f.
+
+Để dựng ảnh của đầu một vật, dùng hai tia đặc biệt từ điểm đó. Giao của các tia ló là ảnh thật; giao của đường kéo dài của các tia ló là ảnh ảo. Với thấu kính hội tụ, vật ngoài tiêu cự cho ảnh thật ngược chiều, vật trong tiêu cự cho ảnh ảo cùng chiều và lớn hơn. Thấu kính phân kì cho ảnh ảo cùng chiều, nhỏ hơn vật thật.
+**Thấu kính như nhiều lăng kính nhỏ.** Chia thấu kính thành các dải lăng kính mỏng. Ở thấu kính hội tụ, các lăng kính có đáy hướng vào giữa (phần giữa dày), mỗi lăng kính bẻ tia về phía đáy nên các tia sau kính cùng hướng về trục chính, hội tụ. Ở thấu kính phân kì, phần rìa dày hơn nên đáy các lăng kính hướng ra rìa, các tia bị bẻ ra xa trục chính, phân kì.
+**Thí nghiệm với đèn khe sáng hoặc laser.** Dụng cụ: đèn có nhiều khe song song (hoặc bút laser), thấu kính hội tụ, tờ giấy trắng. Cách làm: chiếu các tia song song với trục chính qua thấu kính; quan sát tia ló và tia qua quang tâm. Hiện tượng: các tia ló cắt nhau tại một điểm (tiêu điểm), tia qua quang tâm đi thẳng. Với thấu kính phân kì các tia ló xòe ra, đường kéo dài ngược đi qua một điểm. An toàn: không chiếu laser vào mắt.
+**Ảnh qua thấu kính hội tụ (vật thật, tiêu cự f, khoảng cách vật d):**
+- $d>2f$: ảnh thật, ngược chiều, nhỏ hơn vật.
+- $d=2f$: ảnh thật, ngược chiều, bằng vật.
+- $f<d<2f$: ảnh thật, ngược chiều, lớn hơn vật.
+- $d=f$: các tia ló song song, không tạo ảnh.
+- $d<f$: ảnh ảo, cùng chiều, lớn hơn vật.
+Thấu kính phân kì luôn cho ảnh ảo, cùng chiều, nhỏ hơn vật và nằm trong khoảng từ kính đến tiêu điểm.
+
+## Ví dụ
+**Ví dụ 1.** Đặt vật trước thấu kính hội tụ ở khoảng cách gấp ba tiêu cự. Dự đoán ảnh. Bước 1. Vật ở ngoài tiêu cự. Bước 2. Thu được ảnh thật, ngược chiều và nhỏ hơn vật.
+
+**Ví dụ 2.** Vẽ tia tới song song trục chính qua kính phân kì. Bước 1. Vẽ tiêu điểm cùng phía với tia tới. Bước 2. Vẽ tia ló sao cho đường kéo dài về sau đi qua tiêu điểm ấy.
+**Ví dụ 3.** Vật cao 2 cm đặt trước thấu kính hội tụ f bằng 10 cm, cách kính 15 cm. Mô tả ảnh. Bước 1. $f<d<2f$ vì $10<15<20$. Bước 2. Ảnh thật, ngược chiều, lớn hơn vật.
+
+## Dễ nhầm
+- Ảnh ảo không hứng được trên màn.
+
+## Tóm tắt
+- Qua O tia truyền thẳng.
+- Tia song song có quy tắc qua tiêu điểm.
+- Vị trí vật quyết định ảnh của thấu kính hội tụ.
+
+CÂU HỎI
+1. Kính hội tụ trong không khí thường có đặc điểm nào?
+A. Giữa dày hơn rìa
+B. Giữa mỏng hơn rìa
+C. Toàn bộ bằng nhau
+D. Luôn có mặt nhám
+2. Tia qua quang tâm thấu kính mỏng truyền thế nào?
+A. Quay ngược
+B. Thẳng
+C. Luôn song song trục
+D. Dừng lại
+3. Vật trong tiêu cự kính hội tụ cho ảnh gì?
+A. Thật, nhỏ hơn
+B. Thật, cùng chiều
+C. Ảo, lớn hơn
+D. Ảo, ngược chiều
+4. Ảnh vật thật qua kính phân kì có tính chất nào?
+A. Thật, ngược chiều
+B. Thật, lớn hơn
+C. Ảo, lớn hơn
+D. Ảo, cùng chiều, nhỏ hơn
+5. Vật đặt cách thấu kính hội tụ tiêu cự 10 cm một khoảng 15 cm. Ảnh có tính chất nào?
+A. Ảo, cùng chiều, nhỏ hơn
+B. Thật, cùng chiều, nhỏ hơn
+C. Ảo, ngược chiều, lớn hơn
+D. Thật, ngược chiều, lớn hơn
+6. Các lăng kính nhỏ trong thấu kính phân kì có đáy hướng về đâu?
+A. Về phía rìa kính
+B. Về phía trục chính
+C. Về phía màn
+D. Về phía vật
+
+### khtn-9-1-lesson-9 (Khoa học tự nhiên 9: Thực hành đo tiêu cự của thấu kính hội tụ)
+## Mục tiêu
+- Đo tiêu cự bằng phương pháp ảnh thật bằng vật.
+- Tính trung bình từ nhiều lần đo.
+
+## Kiến thức cần nhớ
+Với thấu kính hội tụ mỏng, khi đặt vật ở vị trí cách kính hai lần tiêu cự, ảnh thật thu được cũng cách kính hai lần tiêu cự, ngược chiều và cao bằng vật. Khoảng cách từ vật đến màn là $L=4f$. Vì vậy $f=L/4$.
+
+Chuẩn bị giá quang học, vật sáng có chiều cao đã biết, thấu kính hội tụ, màn hứng ảnh và thước. Đặt các bộ phận thẳng hàng, tâm kính ngang với vật và màn. Ban đầu đặt vật, màn gần kính. Dịch chúng ra xa về hai phía sao cho khoảng cách tới kính bằng nhau. Điều chỉnh cho ảnh trên màn rõ và có chiều cao bằng vật.
+
+Ghi L, tính f rồi thực hiện vài lần. Tính trung bình cộng các giá trị f. Khi đọc thước, đặt mắt vuông góc vạch chia. Không chiếu nguồn sáng mạnh trực tiếp vào mắt và không dùng Mặt Trời làm vật sáng để thử tùy ý.
+**Thí nghiệm so sánh ảnh thật và ảnh ảo.** Dụng cụ: giá quang học, đèn và vật sáng hình mũi tên, thấu kính hội tụ f bằng 10 cm, màn hứng ảnh, thước. Bước 1. Đặt vật cách kính 30 cm, dịch màn đến khi ảnh rõ nét: màn cách kính khoảng 15 cm, ảnh ngược chiều, nhỏ hơn. Bước 2. Đặt vật cách kính 5 cm (trong tiêu cự), dịch màn khắp nơi sau kính: không hứng được ảnh. Bước 3. Bỏ màn, nhìn qua kính về phía vật: thấy ảnh cùng chiều, lớn hơn vật. Kết luận: ảnh thật là giao của các tia ló thật nên hứng được trên màn; ảnh ảo là giao của đường kéo dài các tia ló nên chỉ nhìn thấy bằng mắt, không hứng được.
+
+## Ví dụ
+**Ví dụ 1.** Vật cách kính 18 cm, màn cách kính 18 cm, ảnh rõ và bằng vật. Tính f. Bước 1. Tính khoảng cách vật đến màn $L=36$ cm. Bước 2. $f=36:4=9$ cm.
+
+**Ví dụ 2.** Ba lần đo L được 39,6 cm, 40 cm và 40,4 cm. Tính f trung bình. Bước 1. L trung bình bằng 40 cm. Bước 2. Tiêu cự trung bình là 10 cm.
+**Ví dụ 3.** Vật cách thấu kính f bằng 10 cm một khoảng 30 cm. Tính vị trí ảnh. Bước 1. Dùng $\frac1f=\frac1d+\frac1{d'}$ nên $\frac1{d'}=\frac1{10}-\frac1{30}=\frac2{30}$. Bước 2. $d'=15$ cm, ảnh thật, hứng được trên màn đặt cách kính 15 cm.
+
+## Dễ nhầm
+- Chỉ dùng L chia 4 khi ảnh thật rõ và bằng vật.
+- Ảnh ảo vẫn nhìn thấy được bằng mắt (qua kính), nhưng đặt màn vào vị trí đó không hứng được ảnh. Muốn chắc chắn, hãy thử dịch màn dọc theo trục chính và quan sát.
+
+## Tóm tắt
+- Vật ở vị trí 2f cho ảnh bằng vật.
+- L bằng 4f trong bố trí này.
+- Lặp lại và lấy trung bình.
+
+CÂU HỎI
+1. Ảnh thật bằng vật nằm cách kính bao xa?
+A. f
+B. 2f
+C. 3f
+D. 4f
+2. Nếu L bằng 48 cm khi ảnh rõ và bằng vật, f bằng bao nhiêu?
+A. 24 cm
+B. 48 cm
+C. 12 cm
+D. 6 cm
+3. Dụng cụ nào để thấy ảnh thật?
+A. Màn hứng ảnh
+B. Ampe kế
+C. Cân
+D. Nhiệt kế
+4. Muốn giảm sai lệch ngẫu nhiên nên làm gì?
+A. Chỉ đo một lần
+B. Đổi đơn vị tùy ý
+C. Bỏ số đo thực
+D. Đo lặp và tính trung bình
+5. Vật cách thấu kính hội tụ f bằng 10 cm một khoảng 5 cm. Dịch màn sau kính thì thấy gì?
+A. Hứng được ảnh thật nhỏ hơn
+B. Hứng được ảnh thật lớn hơn
+C. Không hứng được ảnh trên màn
+D. Hứng được ảnh bằng vật
+6. Điểm khác biệt chính giữa ảnh thật và ảnh ảo qua thấu kính là gì?
+A. Ảnh thật hứng được trên màn, ảnh ảo thì không
+B. Ảnh ảo hứng được trên màn, ảnh thật thì không
+C. Ảnh thật luôn cùng chiều với vật
+D. Ảnh ảo luôn ngược chiều với vật
+
+### khtn-9-1-lesson-10 (Khoa học tự nhiên 9: Kính lúp. Bài tập thấu kính)
+## Mục tiêu
+- Giải thích cách dùng kính lúp để thấy vật nhỏ.
+- Dựng ảnh và tính đại lượng đơn giản liên quan đến kính lúp.
+
+## Kiến thức cần nhớ
+**Kính lúp** là thấu kính hội tụ có tiêu cự ngắn, dùng quan sát vật nhỏ. Khi vật đặt trong khoảng từ quang tâm đến tiêu điểm của kính, ảnh là ảnh ảo cùng chiều và lớn hơn vật. Điều chỉnh khoảng cách giữa vật và kính đến khi nhìn rõ.
+
+Số bội giác ghi trên kính như 2x, 5x đặc trưng cho khả năng làm tăng góc nhìn trong điều kiện quy ước. Với tiêu cự f đo bằng cm, có thể dùng $G=25/f$ cho trường hợp ngắm chừng ở vô cực. Kính tiêu cự càng ngắn có số bội giác càng lớn.
+
+Muốn dựng ảnh, vẽ một tia tới qua quang tâm và một tia tới song song trục chính, rồi kéo dài các tia ló về phía vật nếu chúng phân kì. Khi vật cách kính đúng 2f, ảnh thật bằng vật và ở cách kính 2f.
+**Dựng ảnh có tỉ lệ xích.** Chọn tỉ lệ, ví dụ 1 cm trên giấy ứng với 5 cm thật. Vẽ trục chính, quang tâm O, tiêu điểm F, F′ đúng khoảng cách theo tỉ lệ; vẽ vật AB vuông góc trục. Vẽ hai tia: tia qua O thẳng và tia song song trục chính rồi qua F′. Giao điểm hai tia ló là B′. Đo $OA'$ và $A'B'$ trên giấy rồi nhân lại với tỉ lệ.
+**Tính bằng công thức.** Từ tam giác đồng dạng: $\frac{1}{f}=\frac{1}{d}+\frac{1}{d'}$ và $\frac{h'}{h}=\frac{d'}{d}$ (ảnh thật). Với ảnh ảo, thay $d'$ bằng khoảng cách tuyệt đối từ ảnh đến kính.
+
+## Ví dụ
+**Ví dụ 1.** Kính có tiêu cự 5 cm. Tính G theo công thức trên. Bước 1. Thay f bằng 5 cm. Bước 2. $G=25:5=5$, tức 5x.
+
+**Ví dụ 2.** Thấu kính hội tụ tiêu cự 8 cm, đặt vật cách kính 16 cm. Mô tả ảnh. Bước 1. Khoảng cách vật bằng 2f. Bước 2. Ảnh thật ngược chiều, bằng vật, cách kính 16 cm.
+**Ví dụ 3.** Vật cao 2 cm cách thấu kính hội tụ f bằng 10 cm một khoảng 30 cm. Tìm vị trí và chiều cao ảnh. Bước 1. $\frac1{d'}=\frac1{10}-\frac1{30}=\frac1{15}$ nên $d'=15$ cm. Bước 2. $h'=2\times\frac{15}{30}=1$ cm. Bước 3. Vẽ tỉ lệ 1 cm ứng 5 cm: vật cách kính 6 cm, ảnh cách 3 cm, cao 0,2 cm.
+**Ví dụ 4.** Dùng kính lúp f bằng 10 cm đặt vật cao 1 cm cách kính 6 cm. Tìm ảnh. Bước 1. $\frac1{d'}=\frac1{10}-\frac1{6}=-\frac{2}{30}$, nên $d'=-15$ cm, dấu âm cho biết ảnh ảo. Bước 2. Độ phóng đại $15:6=2{,}5$ nên ảnh cao 2,5 cm.
+
+## Dễ nhầm
+- Kính lúp tạo ảnh ảo khi dùng quan sát vật trong tiêu cự. Số bội giác là đại lượng không có đơn vị.
+
+## Tóm tắt
+- Kính lúp là thấu kính hội tụ.
+- Vật đặt trong tiêu cự cho ảnh phóng đại.
+- Số bội giác tăng khi tiêu cự giảm.
+
+CÂU HỎI
+1. Kính lúp thuộc loại nào?
+A. Hội tụ
+B. Phân kì
+C. Gương phẳng
+D. Lăng kính
+2. Vật dùng kính lúp nằm ở đâu?
+A. Luôn ngoài 2f
+B. Trong tiêu cự
+C. Ngay 2f
+D. Cách kính vô hạn
+3. Kính có f bằng 2,5 cm. G bằng bao nhiêu?
+A. 2,5
+B. 5
+C. 10
+D. 25
+4. Khi vật ở đúng 2f trước kính hội tụ, ảnh cao thế nào so với vật?
+A. Gấp đôi
+B. Một nửa
+C. Gấp bốn
+D. Bằng vật
+5. Vật cao 2 cm cách thấu kính hội tụ f bằng 10 cm một khoảng 30 cm. Ảnh cách kính bao xa và cao bao nhiêu?
+A. 15 cm; 4 cm
+B. 20 cm; 1 cm
+C. 15 cm; 1 cm
+D. 30 cm; 2 cm
+6. Khi vẽ ảnh theo tỉ lệ xích 1 cm ứng với 5 cm thật, khoảng cách vật đến kính 30 cm vẽ thành bao nhiêu?
+A. 6 cm
+B. 30 cm
+C. 5 cm
+D. 150 cm
+
+### khtn-9-1-lesson-11 (Khoa học tự nhiên 9: Điện trở. Định luật Ohm)
+## Mục tiêu
+- Nêu định luật Ohm và ý nghĩa của điện trở.
+- Tính cường độ dòng điện, hiệu điện thế và điện trở dây dẫn.
+
+## Kiến thức cần nhớ
+Điện trở biểu thị mức độ cản trở dòng điện. Với dây dẫn kim loại ở nhiệt độ không đổi, cường độ I tỉ lệ thuận với hiệu điện thế U. **Định luật Ohm** viết $I=U/R$, suy ra $U=IR$ và $R=U/I$. Đơn vị tương ứng là A, V và ohm ($\Omega$).
+
+Khi giữ U không đổi, điện trở càng lớn thì dòng điện càng nhỏ. Đồ thị I theo U của điện trở không đổi là đường thẳng đi qua gốc tọa độ.
+
+Điện trở dây dẫn đồng chất, tiết diện đều phụ thuộc chiều dài l, tiết diện S và vật liệu: $R=\rho l/S$. Điện trở suất $\rho$ đặc trưng cho vật liệu ở nhiệt độ xét, có đơn vị ohm mét. Dây dài hơn có điện trở lớn hơn, dây có tiết diện lớn hơn có điện trở nhỏ hơn khi các yếu tố khác như nhau.
+
+Khi làm bài, đổi mA thành A bằng cách chia 1000.
+**Thí nghiệm điện trở cản trở dòng điện.** Dụng cụ: nguồn điện một chiều 3 V (pin hoặc nguồn học sinh), bóng đèn nhỏ hoặc ampe kế, các điện trở 5, 10, 20 ohm, dây nối, công tắc. Cách làm: mắc mạch nối tiếp nguồn, công tắc, điện trở, ampe kế; lần lượt thay điện trở và đọc I. Hiện tượng: R bằng 5 ohm cho I bằng 0,6 A, R bằng 10 ohm cho 0,3 A, R bằng 20 ohm cho 0,15 A. Kết luận: điện trở càng lớn dòng điện càng nhỏ.
+**Thí nghiệm xây dựng định luật Ohm.** Mắc điện trở 10 ohm với ampe kế nối tiếp, vôn kế mắc song song điện trở. Tăng dần U bằng cách thay số pin. Bảng minh hoạ: U = 1 V thì I = 0,1 A; 2 V thì 0,2 A; 3 V thì 0,3 A; 4 V thì 0,4 A. Tỉ số $U/I$ luôn bằng 10 ohm. Đồ thị I theo U là đường thẳng đi qua gốc. An toàn: dùng điện áp thấp, không để dây nóng, cắt mạch khi đổi dụng cụ.
+**Điện trở tương đương**: nối tiếp $R_{td}=R_1+R_2$; song song $\frac1{R_{td}}=\frac1{R_1}+\frac1{R_2}$.
+**Điện trở suất ở khoảng 20°C (đơn vị ohm mét)**: bạc $1{,}6\times10^{-8}$; đồng $1{,}7\times10^{-8}$; nhôm $2{,}8\times10^{-8}$; sắt khoảng $10^{-7}$; nichrome khoảng $1{,}1\times10^{-6}$. Vì vậy dây đồng được dùng làm dây dẫn điện, còn nichrome dùng làm dây đun nóng.
+
+## Ví dụ
+**Ví dụ 1.** Điện trở 30 ohm mắc vào hiệu điện thế 6 V. Tính I. Bước 1. Dùng $I=U/R$. Bước 2. $I=6:30=0{,}2$ A, tức 200 mA.
+
+**Ví dụ 2.** Hai dây cùng chất liệu, tiết diện giống nhau, dây A dài gấp ba dây B. So sánh điện trở. Bước 1. Giữ nguyên điện trở suất và tiết diện. Bước 2. R tỉ lệ thuận chiều dài nên điện trở A gấp ba B.
+**Ví dụ 3.** Dây đồng dài 100 m, tiết diện 1 mm² (bằng $10^{-6}$ m²). Tính điện trở. Bước 1. $R=\rho l/S=1{,}7\times10^{-8}\times100:10^{-6}$. Bước 2. $R=1{,}7$ ohm.
+**Ví dụ 4.** Hai điện trở 30 ohm và 60 ohm. Tính điện trở tương đương khi nối tiếp và song song. Bước 1. Nối tiếp: $30+60=90$ ohm. Bước 2. Song song: $\frac1{R}=\frac1{30}+\frac1{60}=\frac3{60}$ nên $R=20$ ohm.
+
+## Dễ nhầm
+- Không được coi R luôn thay đổi theo U. Với điện trở Ohm ở nhiệt độ không đổi, R không đổi.
+
+## Tóm tắt
+- Ohm liên hệ I, U, R.
+- Dây dài làm tăng R.
+- Dây có tiết diện lớn làm giảm R.
+
+CÂU HỎI
+1. Dòng qua điện trở 10 ohm với U bằng 5 V bằng bao nhiêu?
+A. 50 A
+B. 0,5 A
+C. 2 A
+D. 5 A
+2. Nếu I bằng 0,25 A và U bằng 3 V thì R bằng bao nhiêu?
+A. 0,75 ohm
+B. 3 ohm
+C. 12 ohm
+D. 8 ohm
+3. Giữ chiều dài và vật liệu, tăng tiết diện gấp đôi thì R thế nào?
+A. Giảm một nửa
+B. Gấp đôi
+C. Gấp bốn
+D. Không đổi
+4. Đại lượng nào đo bằng ohm mét?
+A. Hiệu điện thế
+B. Công suất
+C. Cường độ
+D. Điện trở suất
+5. Hai điện trở 30 ohm và 60 ohm mắc song song. Điện trở tương đương bằng bao nhiêu?
+A. 90 ohm
+B. 45 ohm
+C. 10 ohm
+D. 20 ohm
+6. Dây đồng ($\rho=1{,}7\times10^{-8}$ ohm mét) dài 100 m, tiết diện 1 mm² có điện trở bao nhiêu?
+A. 1,7 ohm
+B. 17 ohm
+C. 0,17 ohm
+D. 170 ohm
+
+### khtn-9-1-lesson-12 (Khoa học tự nhiên 9: Đoạn mạch nối tiếp, song song)
+## Mục tiêu
+- Phân biệt đoạn mạch nối tiếp và song song.
+- Tính điện trở tương đương, cường độ và hiệu điện thế.
+
+## Kiến thức cần nhớ
+Trong đoạn mạch **nối tiếp**, dòng điện qua các điện trở có cùng cường độ: $I=I_1=I_2$. Hiệu điện thế toàn đoạn bằng tổng hiệu điện thế từng phần: $U=U_1+U_2$. Điện trở tương đương $R=R_1+R_2$. Nếu một phần tử bị ngắt, dòng điện qua cả nhánh dừng.
+
+Trong đoạn mạch **song song**, hai đầu của mỗi điện trở nối vào cùng hai điểm. Hai nhánh có cùng hiệu điện thế: $U=U_1=U_2$. Cường độ toàn mạch bằng tổng dòng nhánh $I=I_1+I_2$. Điện trở tương đương thỏa $1/R=1/R_1+1/R_2$, hay $R=R_1R_2/(R_1+R_2)$.
+
+Với hai điện trở dương, điện trở tương đương nối tiếp lớn hơn mỗi điện trở thành phần; điện trở tương đương song song nhỏ hơn mỗi điện trở thành phần. Nhận dạng mạch dựa trên các nút và nhánh dây dẫn.
+**Thực hành lắp mạch nối tiếp.** Dụng cụ: nguồn 3 V (2 pin), hai bóng đèn hoặc hai điện trở, ampe kế, công tắc, dây nối. Cách làm: nối nguồn, công tắc, đèn 1, đèn 2 và ampe kế thành một vòng kín; **ampe kế mắc nối tiếp**, dòng đi vào chốt dương (+) và ra chốt âm (−), chọn thang đo lớn nhất rồi hạ dần. Đọc I tại ba vị trí (trước đèn 1, giữa hai đèn, sau đèn 2). Bảng minh hoạ: 0,30 A; 0,30 A; 0,30 A. Kết luận: trong mạch nối tiếp cường độ dòng điện tại mọi điểm bằng nhau.
+**Thực hành lắp mạch song song.** Nối hai bóng đèn song song vào cùng hai điểm của nguồn. Lần lượt mắc ampe kế ở nhánh 1, nhánh 2 và mạch chính. Bảng minh hoạ: $I_1=0{,}20$ A, $I_2=0{,}30$ A, $I=0{,}50$ A. Kết luận: $I=I_1+I_2$. Tháo một đèn thì đèn còn lại vẫn sáng. An toàn: chỉ dùng nguồn pin, không mắc ampe kế trực tiếp vào hai cực nguồn vì dòng rất lớn làm hỏng dụng cụ.
+**Mạch hỗn hợp đơn giản**: tính điện trở của phần song song trước, rồi cộng nối tiếp với phần còn lại.
+
+## Ví dụ
+**Ví dụ 1.** Điện trở 4 ohm và 8 ohm mắc nối tiếp vào nguồn 6 V. Tính I. Bước 1. $R=4+8=12$ ohm. Bước 2. $I=6:12=0{,}5$ A.
+
+**Ví dụ 2.** Hai điện trở 6 ohm và 3 ohm mắc song song vào hiệu điện thế 6 V. Tính dòng tổng. Bước 1. Dòng hai nhánh lần lượt là 1 A và 2 A. Bước 2. Dòng tổng là 3 A; điện trở tương đương là 2 ohm.
+**Ví dụ 3.** Điện trở $R_1=6$ ohm mắc nối tiếp với hai điện trở 12 ohm mắc song song, nguồn 12 V. Tính dòng qua mỗi điện trở. Bước 1. Phần song song: $\frac1{R_{23}}=\frac1{12}+\frac1{12}=\frac16$ nên $R_{23}=6$ ohm; $R=6+6=12$ ohm. Bước 2. $I=12:12=1$ A qua $R_1$. Bước 3. Hiệu điện thế phần song song bằng $1\times6=6$ V nên mỗi điện trở 12 ohm có dòng $6:12=0{,}5$ A.
+
+## Dễ nhầm
+- Chỉ cộng trực tiếp các điện trở khi chúng mắc nối tiếp.
+
+## Tóm tắt
+- Nối tiếp có cùng I.
+- Song song có cùng U.
+- Dùng công thức tương đương đúng kiểu mạch.
+
+CÂU HỎI
+1. Hai điện trở 2 ohm và 3 ohm nối tiếp có R bao nhiêu?
+A. 1 ohm
+B. 6 ohm
+C. 5 ohm
+D. 1,2 ohm
+2. Hai điện trở 4 ohm song song có R bao nhiêu?
+A. 2 ohm
+B. 8 ohm
+C. 4 ohm
+D. 16 ohm
+3. Hai nhánh song song có đại lượng nào bằng nhau?
+A. Công suất luôn bằng nhau
+B. Cường độ luôn bằng nhau
+C. Điện trở luôn bằng nhau
+D. Hiệu điện thế
+4. Dòng tổng 3 A, nhánh thứ nhất 1,2 A. Nhánh thứ hai bằng bao nhiêu?
+A. 4,2 A
+B. 1,8 A
+C. 2,5 A
+D. 3,6 A
+5. Điện trở 6 ohm nối tiếp với hai điện trở 12 ohm song song, nguồn 12 V. Dòng qua mạch chính là bao nhiêu?
+A. 0,5 A
+B. 1 A
+C. 2 A
+D. 1,5 A
+6. Ampe kế phải được mắc như thế nào để đo dòng qua một đèn?
+A. Song song với đèn
+B. Song song với nguồn
+C. Nối tiếp với đèn
+D. Nối trực tiếp hai cực của nguồn

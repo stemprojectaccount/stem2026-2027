@@ -44,6 +44,33 @@ videos:
 
 **Khó khăn.** Địa hình dốc làm giao thông trắc trở. Vùng hay có lũ quét, sạt lở đất, rét đậm, sương muối.
 
+**Phạm vi lãnh thổ và cách xác định trên bản đồ**
+- Theo 34 tỉnh, thành (từ 1-7-2025), vùng gồm các tỉnh Cao Bằng, Lạng Sơn, Tuyên Quang, Lào Cai, Thái Nguyên, Phú Thọ, Lai Châu, Điện Biên, Sơn La. Một số tỉnh này đã hợp nhất với tỉnh cũ, nên khi đọc tài liệu cũ cần đối chiếu tên.
+- Ranh giới: phía bắc giáp Trung Quốc; phía tây giáp Lào; phía nam giáp Đồng bằng sông Hồng và Bắc Trung Bộ.
+- Cách xác định: tìm đường biên giới phía bắc và phía tây trên bản đồ hành chính; tìm sông Hồng, sông Đà, sông Lô, dãy Hoàng Liên Sơn; rồi đọc tên các tỉnh nằm giữa các ranh giới đó.
+
+**Sơ đồ tư duy thế mạnh tự nhiên của vùng**
+- Bước 1. Viết chủ đề ở giữa: "Thế mạnh tự nhiên vùng Trung du và miền núi phía Bắc".
+- Bước 2. Vẽ các nhánh chính: địa hình; khí hậu; sông ngòi; khoáng sản; đất và rừng.
+- Bước 3. Ghi ý ngắn trên từng nhánh và nối với ngành kinh tế.
+
+Mẫu:
+- Địa hình núi, cao nguyên → du lịch, chăn nuôi bò.
+- Khí hậu có mùa đông lạnh → cây cận nhiệt, ôn đới, rau, quả.
+- Sông Đà, sông Lô dốc, nhiều nước → thuỷ điện.
+- Khoáng sản: than, sắt, a-pa-tit, thiếc → công nghiệp khai khoáng.
+- Đất đồi, rừng → chè, trồng rừng, dược liệu.
+
+**Bảng số liệu mật độ, thu nhập, nghèo**
+Mật độ dân số năm 2019 (làm tròn): Trung du và miền núi phía Bắc khoảng 130 người/km²; Đồng bằng sông Hồng 1 060 người/km². Thu nhập và tỉ lệ hộ nghèo dưới đây là số liệu minh hoạ để luyện kĩ năng, không phải thống kê chính thức.
+
+| Vùng | Thu nhập (triệu đồng/người/tháng) | Tỉ lệ hộ nghèo (%) |
+|---|---|---|
+| Trung du và miền núi phía Bắc | 3,0 | 15 |
+| Đồng bằng sông Hồng | 5,0 | 2 |
+
+Dân tộc cư trú theo độ cao: người Tày, Nùng, Thái, Mường ở thung lũng, chân núi; người Dao ở sườn núi; người Mông ở vùng cao.
+
 ## Ví dụ
 **Ví dụ 1.** Ba nhà máy trên sông Đà có công suất thiết kế ban đầu: Sơn La 2 400 MW, Hoà Bình 1 920 MW, Lai Châu 1 200 MW. Tính tổng và nhận xét.
 Bước 1. 2 400 + 1 920 + 1 200 = 5 520 MW.
@@ -51,6 +78,12 @@ Bước 2. Nhận xét: chỉ một con sông đã cho nguồn điện rất l�
 
 **Ví dụ 2.** Vì sao vùng này trồng được đào, lê, mận và nhiều loại rau ưa lạnh?
 Trả lời: Vùng có mùa đông lạnh, nhiều nơi lại ở trên cao nên mát. Đó là điều kiện hợp với cây cận nhiệt và ôn đới. Vùng Đông Nam Bộ nóng quanh năm nên khó trồng các cây này.
+
+**Ví dụ 3.** Từ bảng minh hoạ, so sánh hai vùng và nhận xét.
+Bước 1. Mật độ: 1 060 : 130 ≈ 8,2 lần, nên Đồng bằng sông Hồng đông gấp hơn 8 lần.
+Bước 2. Thu nhập: 5,0 − 3,0 = 2,0 triệu đồng; vùng núi chỉ bằng 3,0 : 5,0 = 60%.
+Bước 3. Tỉ lệ nghèo của vùng núi cao hơn 15 − 2 = 13 điểm phần trăm.
+Nhận xét: vùng núi thưa dân, thu nhập thấp, nghèo cao hơn vì địa hình khó đi lại và ít việc làm.
 
 ## Dễ nhầm
 - Tây Bắc có núi cao hơn, nhưng mùa đông ở vùng thấp lại bớt lạnh hơn Đông Bắc, vì dãy Hoàng Liên Sơn chắn bớt gió mùa Đông Bắc.
@@ -93,3 +126,27 @@ C. Đào quặng ở nhiều nơi mà không trồng cây lại
 D. Trồng dược liệu dưới tán rừng, làm du lịch cộng đồng
 Đáp án: D
 Giải thích: Cách này tạo thu nhập từ chính khu rừng còn nguyên, nên người dân có lí do để bảo vệ rừng.
+
+5. Trong sơ đồ tư duy thế mạnh tự nhiên, nhánh nào nối đúng với ngành thuỷ điện?
+A. Đất phù sa ven biển
+B. Sông ngòi dốc, nhiều nước
+C. Đồng bằng rộng
+D. Thềm lục địa
+Đáp án: B
+Giải thích: Thuỷ điện cần sông có lượng nước lớn và độ dốc cao như sông Đà.
+
+6. Người Mông thường cư trú ở đâu theo độ cao?
+A. Thung lũng thấp ven sông
+B. Đồng bằng ven biển
+C. Vùng cao trên núi
+D. Đô thị lớn
+Đáp án: C
+Giải thích: Người Mông sống chủ yếu ở vùng núi cao; người Tày, Thái ở thung lũng.
+
+7. Vùng Trung du và miền núi phía Bắc giáp với nước nào?
+A. Cam-pu-chia
+B. Thái Lan
+C. Ma-lai-xi-a
+D. Trung Quốc
+Đáp án: D
+Giải thích: Phía bắc vùng giáp Trung Quốc, phía tây giáp Lào.

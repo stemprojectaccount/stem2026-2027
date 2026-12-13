@@ -1,6 +1,7 @@
 ---
 id: van-7-1-item-061
 title: Tháng Giêng, mơ về trăng non rét ngọt (trích, Vũ Bằng)
+checked: yes
 nguon: gemini
 timanh: northern vietnam spring landscape; traditional vietnamese family preparing for tet
 images:
@@ -25,7 +26,7 @@ Em có bao giờ tự hỏi vì sao mùa xuân ở miền Bắc lại khiến nh
 
 ## Ví dụ
 **Ví dụ 1.** Phân tích vẻ đẹp của bức tranh thiên nhiên mùa xuân trong bài tùy bút.
-Bước 1. Xác định những chi tiết miêu tả thời tiết và không khí đặc trưng như mưa bụi, rét ngọt và tiếng kêu của vằn xد.
+Bước 1. Xác định những chi tiết miêu tả thời tiết và không khí đặc trưng như mưa bụi, rét ngọt và tiếng nhạn kêu trong đêm.
 Bước 2. Nhận xét nghệ thuật sử dụng từ ngữ gợi hình, gợi cảm và giọng điệu tâm tình tha thiết của nhà văn Vũ Bằng.
 
 ## Dễ nhầm

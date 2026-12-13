@@ -1,6 +1,7 @@
 ---
 id: van-9-1-item-021
 title: Một thể thơ độc đáo của người Việt (Dương Lâm An)
+checked: yes
 nguon: gemini
 timanh: vietnamese traditional poetry; reading old book
 images:
@@ -40,7 +41,7 @@ Giải thích: Tên bài học và nội dung văn bản tập trung nghiên c�
 
 2. Cặp câu bảy chữ trong thể song thất lục bát thường ngắt nhịp theo hướng nào?
 A. Ngắt nhịp hoàn toàn theo tỉ lệ chẵn như hai bốn sáu.
-B. Ngات nhịp linh hoạt chủ yếu là nhịp ba bốn hoặc ba hai hai.
+B. Ngắt nhịp linh hoạt chủ yếu là nhịp ba bốn hoặc ba hai hai.
 C. Chỉ ngắt nhịp ở từ thứ tư để chia đôi câu thơ dài.
 D. Không có quy tắc ngắt nhịp rõ ràng trong từng câu thơ.
 Đáp án: B

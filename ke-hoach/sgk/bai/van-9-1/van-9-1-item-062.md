@@ -1,6 +1,7 @@
 ---
 id: van-9-1-item-062
 title: Lơ Xít (trích, Coóc-nây)
+checked: yes
 nguon: gemini
 timanh: classical theatre performance; dramatic stage actors
 images:
@@ -17,13 +18,13 @@ videos:
 
 ## Kiến thức cần nhớ
 Khi em đứng trước một lựa chọn khó khăn giữa tình yêu cá nhân và danh dự gia đình, em sẽ quyết định thế nào? 
-- Đoạn trích Lơ Xít thuộc thể loại kịch cổ điển Pháp, xoay quanh nhân vật Rô-đริ-gơ và Xim-lơ.
+- Đoạn trích Lơ Xít thuộc thể loại kịch cổ điển Pháp, xoay quanh nhân vật Rô-đri-gơ và Si-men.
 - Xung đột kịch xoay quanh mâu thuẫn gay gắt giữa tình yêu sâu nặng và danh dự, trách nhiệm trả thù cho cha.
 - Nhân vật hiện lên với phẩm chất cao đẹp, tôn trọng đạo lý và ý thức về danh dự dòng họ.
 - Ngôn ngữ kịch trang trọng, giàu tính triết lý, thể hiện rõ nội tâm giằng xé của con người.
 
 ## Ví dụ
-**Ví dụ 1.** Phân tích tâm trạng của nhân vật Xim-lơ khi phải đối mặt với kẻ thù đồng thời là người mình yêu.
+**Ví dụ 1.** Phân tích tâm trạng của nhân vật Si-men khi phải đối mặt với kẻ thù đồng thời là người mình yêu.
 Bước 1. Xác định hoàn cảnh éo le của nhân vật.
 Bước 2. Chỉ ra sự giằng xé giữa tình yêu và lòng hiếu thảo.
 Bước 3. Nhận xét về bản lĩnh và nhân cách cao thượng của nhân vật.

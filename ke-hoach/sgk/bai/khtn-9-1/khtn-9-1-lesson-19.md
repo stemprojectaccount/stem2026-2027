@@ -23,11 +23,14 @@ Các kim loại ở đầu dãy hoạt động mạnh. Một số như potassium
 Kim loại hoạt động mạnh hơn có thể đẩy kim loại yếu hơn ra khỏi dung dịch muối của nó, với điều kiện phù hợp và không có phản ứng cạnh tranh đáng kể với nước. Chẳng hạn $Zn+CuSO_4\rightarrow ZnSO_4+Cu$.
 
 Dãy là công cụ dự đoán, cần xét thêm lớp oxide bảo vệ và điều kiện cụ thể. Không thử phản ứng kim loại mạnh tại nhà.
+**Thí nghiệm kim loại với nước** (giáo viên biểu diễn). Dụng cụ: cốc thủy tinh, nước cất, phenolphthalein, mẩu sodium nhỏ bằng hạt gạo, kẹp, kính bảo hộ. Cách làm: nhỏ vài giọt phenolphthalein vào cốc nước, thả mẩu Na. Hiện tượng: mẩu Na chạy trên mặt nước, nóng chảy thành giọt, sủi bọt khí, dung dịch chuyển hồng. Giải thích: $2Na+2H_2O\rightarrow2NaOH+H_2$, NaOH là base làm phenolphthalein hóa hồng. An toàn: chỉ dùng lượng nhỏ, đứng xa, không dùng tay cầm Na, đeo kính.
+**Thí nghiệm kim loại với dung dịch HCl loãng.** Cho vào bốn ống nghiệm lần lượt Mg, Zn, Fe, Cu rồi thêm HCl loãng. Hiện tượng: Mg sủi bọt khí rất mạnh, ống nghiệm nóng lên; Zn sủi bọt đều; Fe sủi bọt chậm, dung dịch dần có màu lục nhạt; Cu không có hiện tượng. Phương trình: $Mg+2HCl\rightarrow MgCl_2+H_2$; $Zn+2HCl\rightarrow ZnCl_2+H_2$; $Fe+2HCl\rightarrow FeCl_2+H_2$. Thử khí: đưa que lửa nhỏ gần miệng ống thấy tiếng nổ nhẹ, đó là $H_2$ (giáo viên làm). Kết luận: mức độ phản ứng giảm dần Mg, Zn, Fe; Cu đứng sau H nên không phản ứng. An toàn: đeo kính, găng; acid dính tay thì rửa nhiều nước.
 
 ## Ví dụ
 **Ví dụ 1.** Kẽm và đồng, kim loại nào hoạt động mạnh hơn? Bước 1. Tìm Zn và Cu trên dãy. Bước 2. Zn đứng trước Cu nên hoạt động mạnh hơn.
 
 **Ví dụ 2.** Có xảy ra phản ứng giữa Cu và dung dịch ZnSO4 không? Bước 1. Cu đứng sau Zn. Bước 2. Cu không đẩy Zn ra khỏi dung dịch muối zinc sulfate trong điều kiện thường.
+**Ví dụ 3.** Cho 6,5 g Zn vào dung dịch HCl dư. Tính thể tích $H_2$ ở điều kiện chuẩn (24,79 L/mol). Bước 1. $n_{Zn}=6{,}5:65=0{,}1$ mol; theo phương trình $n_{H_2}=0{,}1$ mol. Bước 2. $V=0{,}1\times24{,}79\approx2{,}48$ L.
 
 ## Dễ nhầm
 - Hydrogen là mốc so sánh, không phải kim loại trong dãy.
@@ -69,3 +72,19 @@ C. Chất xúc tác luôn dùng
 D. Kim loại quý
 Đáp án: B
 Giải thích: H làm mốc dự đoán nhiều phản ứng với acid.
+
+5. Kim loại nào sau đây KHÔNG phản ứng với dung dịch HCl loãng?
+A. Mg
+B. Zn
+C. Fe
+D. Cu
+Đáp án: D
+Giải thích: Cu đứng sau hydrogen trong dãy hoạt động nên không đẩy được hydrogen khỏi acid.
+
+6. Phản ứng của sắt với dung dịch HCl loãng tạo sản phẩm nào?
+A. FeCl3 và H2
+B. FeCl2 và H2
+C. FeO và H2O
+D. FeCl3 và H2O
+Đáp án: B
+Giải thích: Phương trình là Fe cộng 2HCl tạo FeCl2 và H2.

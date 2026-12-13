@@ -1,6 +1,7 @@
 ---
 id: van-8-1-item-062
 title: Chùm truyện cười dân gian Việt Nam
+checked: yes
 nguon: gemini
 timanh: Vietnamese funny stories; traditional cartoon books
 images:
@@ -52,7 +53,7 @@ B. Thường có hành động hoặc suy nghĩ ngốc nghếch.
 C. Đại diện cho những anh hùng cứu nước vĩ đại.
 D. Bị đặt vào tình huống trái tự nhiên để lộ bản chất.
 Đáp án: C
-Giải thích: Nhân vật trong truyện cười thường mang thói xấu, sự ngốc nghếch hoặc thói khoác lác, không phải là anh hùng cứu nước vốn thuộc về thể loại truyền thuyết hay sử诗.
+Giải thích: Nhân vật trong truyện cười thường mang thói xấu, sự ngốc nghếch hoặc thói khoác lác, không phải là anh hùng cứu nước vốn thuộc về thể loại truyền thuyết hay sử thi.
 
 3. Yếu tố nào đóng vai trò quan trọng nhất trong việc tạo nên tiếng cười bất ngờ ở cuối truyện cười?
 A. Tình huống mâu thuẫn trái tự nhiên và cách giải quyết bất ngờ.

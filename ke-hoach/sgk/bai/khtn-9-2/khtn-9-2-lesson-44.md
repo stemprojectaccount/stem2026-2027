@@ -23,11 +23,13 @@ Theo mô hình XX–XY thông thường, người có bộ XX thường phát tr
 Nếu hai loại tinh trùng có xác suất thụ tinh như nhau, mô hình cho tỉ lệ XX:XY xấp xỉ 1:1. Tỉ lệ này là xác suất cho từng lần, không quy định chắc chắn số con trai hoặc con gái của một gia đình.
 
 Ở các loài khác có cơ chế khác, chẳng hạn chim thường có hệ ZZ–ZW. Sự phát triển giới tính có các biến thể sinh học; mọi người đều đáng được tôn trọng.
+**Yếu tố môi trường và hormone.** Ngoài NST giới tính, giới tính còn chịu ảnh hưởng của môi trường và hormone. Ở một số loài bò sát (rùa, cá sấu), nhiệt độ ấp trứng ảnh hưởng đến tỉ lệ đực, cái. Hormone sinh dục (như testosterone ở nam, estrogen ở nữ) tác động đến sự phát triển các đặc điểm giới tính. Trong chăn nuôi, có thể dùng hormone đúng quy định để điều chỉnh giới tính vật nuôi (ví dụ cá) nhằm tăng năng suất, nhưng phải kiểm soát an toàn thực phẩm.
 
 ## Ví dụ
 **Ví dụ 1.** Tế bào người XY bình thường có bao nhiêu NST thường? Bước 1. Có 22 cặp NST thường. Bước 2. Tổng là 44 NST thường.
 
 **Ví dụ 2.** Theo mô hình XX–XY, tinh trùng Y kết hợp trứng X tạo hợp tử nào? Bước 1. Ghép NST từ hai giao tử. Bước 2. Hợp tử XY.
+**Ví dụ 3.** Tế bào sinh dưỡng của gà mái có cặp NST giới tính là ZW. Giao tử trứng mang NST giới tính nào? Bước 1. Giảm phân tách Z và W. Bước 2. Trứng mang Z hoặc W, tinh trùng của gà trống (ZZ) chỉ mang Z.
 
 ## Dễ nhầm
 - Xác suất 1:1 không bảo đảm hai lần sinh liên tiếp sẽ khác giới tính.
@@ -69,3 +71,19 @@ C. 100%
 D. 50%
 Đáp án: D
 Giải thích: Một nửa các tổ hợp là XX.
+
+5. Ở một số loài bò sát, yếu tố nào ảnh hưởng đến tỉ lệ đực cái?
+A. Màu vỏ trứng
+B. Nhiệt độ ấp trứng
+C. Tuổi của con đực
+D. Số lượng lông
+Đáp án: B
+Giải thích: Nhiệt độ ấp trứng có thể quyết định giới tính ở một số loài như rùa, cá sấu.
+
+6. Hormone sinh dục có vai trò nào?
+A. Thay đổi số lượng NST thường
+B. Tạo ra nhóm máu
+C. Ảnh hưởng sự phát triển các đặc điểm giới tính
+D. Làm mất khả năng thụ tinh
+Đáp án: C
+Giải thích: Hormone sinh dục điều hòa sự hình thành và biểu hiện các đặc điểm giới tính.

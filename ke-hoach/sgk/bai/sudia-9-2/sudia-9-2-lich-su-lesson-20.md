@@ -39,6 +39,24 @@ videos:
 
 **Thách thức:** nguy cơ tụt hậu, chênh lệch giàu nghèo, ô nhiễm môi trường, bảo vệ chủ quyền biển, đảo.
 
+**Đại hội VI (12/1986) và giai đoạn 1986 – 1991**
+- Đại hội VI nhìn thẳng vào sự thật, chỉ ra sai lầm, khuyết điểm và đề ra đường lối Đổi mới.
+- Ba chương trình kinh tế: lương thực – thực phẩm, hàng tiêu dùng, hàng xuất khẩu.
+- Nghị quyết 10 (1988) giao ruộng ổn định cho hộ nông dân; Luật Đầu tư nước ngoài (1987) mở cửa thu hút vốn.
+- Kết quả: sản xuất lương thực tăng, nước ta từ thiếu ăn chuyển sang xuất khẩu gạo (khoảng 1,4 triệu tấn năm 1989); lạm phát dần được kiềm chế.
+- Ý nghĩa: đưa đất nước thoát khỏi khủng hoảng kinh tế – xã hội, mở ra con đường phát triển mới.
+
+**Đánh giá thành tựu và hạn chế**
+- Thành tựu: kinh tế tăng trưởng liên tục; từ nước nghèo trở thành nước thu nhập trung bình; tỉ lệ nghèo giảm mạnh; nước ta hội nhập sâu.
+- Hạn chế: tham nhũng, lãng phí; chênh lệch giàu nghèo giữa vùng và các nhóm dân cư; ô nhiễm môi trường; chất lượng nguồn nhân lực chưa cao.
+
+**Thành tựu tiêu biểu từ 1991 đến nay**
+- Mốc Đại hội: VII (1991) thông qua Cương lĩnh; VIII (1996) đẩy mạnh công nghiệp hoá, hiện đại hoá; các Đại hội IX, X, XI, XII, XIII (2021) tiếp tục hoàn thiện đường lối.
+- Chính trị: ổn định, xây dựng Nhà nước pháp quyền xã hội chủ nghĩa; Hiến pháp 1992, 2013.
+- Văn hoá: nhiều di sản được UNESCO ghi danh; giáo dục, y tế mở rộng.
+- Quốc phòng – an ninh: giữ vững độc lập, chủ quyền, ổn định xã hội.
+- Kinh tế: quy mô dân số khoảng 100 triệu; kim ngạch xuất khẩu hàng hoá hơn 350 tỉ USD (những năm gần đây).
+
 ## Ví dụ
 **Ví dụ 1.** Giả sử lương tháng của một công nhân mua được 50 kg gạo. Giá gạo tăng gấp 5 lần mà lương giữ nguyên thì mua được bao nhiêu?
 Bước 1. Số tiền không đổi, giá gấp 5 lần nên lượng gạo mua được giảm 5 lần.
@@ -47,6 +65,16 @@ Nhận xét: Giá tăng vọt làm đời sống rất chật vật. Đó là m�
 
 **Ví dụ 2.** Vì sao chỉ vài năm sau Đổi mới, nước ta đã dư gạo để bán ra nước ngoài?
 Trả lời: Trước đây nông dân làm chung trong hợp tác xã, chia theo công điểm nên ít động lực. Từ năm 1988, ruộng được giao ổn định cho từng hộ. Làm tốt thì được hưởng nhiều hơn, nên sản lượng tăng nhanh.
+
+**Ví dụ 3.** Một năm trước Đổi mới, nước ta phải nhập 2 triệu tấn lương thực. Vài năm sau xuất khẩu 1,4 triệu tấn gạo. Chênh lệch bao nhiêu so với mức nhập?
+Bước 1. Coi nhập là −2 triệu tấn, xuất là +1,4 triệu tấn.
+Bước 2. Chênh lệch: 1,4 − (−2) = 3,4 triệu tấn.
+Nhận xét: sản xuất lương thực tăng vọt nhờ giao ruộng cho hộ và đổi mới cơ chế. (Số liệu nhập là giả định để tập tính.)
+
+**Ví dụ 4.** Đánh giá công cuộc Đổi mới em cần trình bày những điều gì?
+Bước 1. Nêu thành tựu có số liệu hoặc ví dụ.
+Bước 2. Nêu hạn chế: tham nhũng, chênh lệch giàu nghèo, môi trường.
+Bước 3. Kết luận: Đổi mới đúng đắn, cần khắc phục hạn chế để phát triển bền vững.
 
 ## Dễ nhầm
 - Giải phóng miền Nam là năm 1975, thống nhất về mặt nhà nước là năm 1976.
@@ -89,3 +117,35 @@ C. Chiến đấu bảo vệ biên giới phía Bắc từ năm 1979
 D. Phân phối hàng hoá theo tem phiếu thời kì bao cấp
 Đáp án: A
 Giải thích: Vào WTO, hàng Việt Nam được buôn bán theo luật chung với rất nhiều nước.
+
+5. Đại hội nào của Đảng khởi xướng đường lối Đổi mới?
+A. Đại hội VI (1986)
+B. Đại hội VII (1991)
+C. Đại hội VIII (1996)
+D. Đại hội XIII (2021)
+Đáp án: A
+Giải thích: Đại hội VI tháng 12/1986 đề ra đường lối Đổi mới.
+
+6. Nghị quyết 10 (1988) có nội dung chính nào?
+A. Thành lập ASEAN
+B. Giao ruộng ổn định cho hộ nông dân
+C. Quốc hữu hoá nhà máy
+D. Bầu Quốc hội
+Đáp án: B
+Giải thích: Nghị quyết 10 giao đất ổn định cho hộ nông dân, tạo động lực sản xuất.
+
+7. Hạn chế nào gắn với Đổi mới?
+A. Không có hội nhập quốc tế
+B. Thiếu hoàn toàn trường học
+C. Tham nhũng, chênh lệch giàu nghèo
+D. Dân số giảm mạnh
+Đáp án: C
+Giải thích: Đây là những hạn chế cần khắc phục.
+
+8. Việt Nam gia nhập WTO vào năm nào?
+A. 1995
+B. 2000
+C. 2015
+D. 2007
+Đáp án: D
+Giải thích: Năm 2007 Việt Nam trở thành thành viên WTO; 1995 vào ASEAN.

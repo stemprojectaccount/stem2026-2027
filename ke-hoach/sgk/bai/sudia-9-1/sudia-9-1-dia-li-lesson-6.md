@@ -31,11 +31,33 @@ Gần nhà em có rừng phòng hộ và vùng nuôi cá, hai ngành này vừa 
 - Nước ta có đường bờ biển dài, vùng biển rộng, nhiều sông, hồ, đầm phá nên thuận lợi phát triển thuỷ sản. Nuôi trồng ngày càng quan trọng.
 - Cần bảo vệ nguồn lợi, giảm khai thác quá mức, chống khai thác bất hợp pháp, phát triển nuôi trồng hợp lí và tăng chế biến.
 
+**Phân bố tài nguyên rừng**
+- Diện tích rừng nước ta khoảng 14,7 triệu ha, độ che phủ khoảng 42% (số liệu làm tròn, những năm gần đây).
+- Rừng đầu nguồn (rừng phòng hộ) nằm ở vùng núi như Tây Bắc, Trường Sơn, Tây Nguyên. Rừng giữ nước, giảm lũ quét, chống xói mòn cho các lưu vực sông.
+- Rừng ven biển, nhất là rừng ngập mặn, tập trung ở ven biển đồng bằng sông Cửu Long và ven biển Bắc Bộ. Rừng chắn sóng, chắn gió bão, là nơi sinh sống của nhiều loài thuỷ sản.
+- Rừng đặc dụng gồm các vườn quốc gia như Cúc Phương, Cát Tiên, Phong Nha - Kẻ Bàng.
+- Rừng sản xuất (nhiều rừng trồng) phân bố rộng ở trung du, miền núi và Bắc Trung Bộ.
+
+**Phân bố nguồn lợi thuỷ sản**
+- Bốn ngư trường trọng điểm: Cà Mau – Kiên Giang (vịnh Thái Lan); Ninh Thuận – Bình Thuận – Bà Rịa - Vũng Tàu; Hải Phòng – Quảng Ninh; quần đảo Hoàng Sa – Trường Sa. Đây là tên gọi các ngư trường theo vùng biển.
+- Nuôi trồng: tôm, cá tra ở đồng bằng sông Cửu Long; nuôi biển (cá lồng, tôm hùm) ở ven biển Nam Trung Bộ, Bắc Bộ.
+- Vì sao có những nơi đó: biển nông, nhiều cá, cửa sông giàu phù sa; mặt nước rộng, nhiều sông ngòi, đầm phá.
+
 ## Ví dụ
 **Ví dụ 1.** Một địa phương muốn phát triển rừng bền vững.
 Bước 1. Xác định loại rừng và vai trò của rừng.
 Bước 2. Khoanh vùng bảo vệ, trồng bổ sung và phục hồi.
 Bước 3. Khai thác theo quy hoạch, chế biến tại chỗ, tạo việc làm cho dân.
+
+**Ví dụ 2.** Tính độ che phủ rừng của một địa phương có diện tích 2 000 km², trong đó có 800 km² đất có rừng.
+Bước 1. Lấy diện tích rừng chia cho diện tích tự nhiên: 800 : 2 000 = 0,4.
+Bước 2. Nhân với 100: 0,4 × 100 = 40%.
+Vậy độ che phủ rừng là 40%.
+
+**Ví dụ 3.** Giải thích vì sao tôm, cá tra được nuôi nhiều ở đồng bằng sông Cửu Long.
+Bước 1. Vùng có hệ thống sông, kênh rạch dày, nước ngọt và nước lợ dồi dào.
+Bước 2. Địa hình thấp, bằng phẳng, dễ đào ao, làm đầm nuôi.
+Bước 3. Nhiều lao động có kinh nghiệm, gần nhà máy chế biến và cảng xuất khẩu. Vì vậy vùng này dẫn đầu cả nước về nuôi trồng thuỷ sản.
 
 ## Dễ nhầm
 - Không đồng nhất "diện tích rừng tăng" với "chất lượng rừng tự nhiên đã tốt".
@@ -76,3 +98,27 @@ C. Chỉ xuất khẩu thuỷ sản tươi sống.
 D. Giảm chế biến để bán nguyên liệu thô.
 Đáp án: B
 Giải thích: Bảo vệ nguồn lợi, nuôi trồng hợp lí và chống khai thác bất hợp pháp giúp ngành thuỷ sản phát triển lâu dài. Các phương án còn lại không bền vững.
+
+5. Rừng phòng hộ đầu nguồn có vai trò chủ yếu nào?
+A. Giữ nước, giảm lũ quét, chống xói mòn
+B. Cung cấp gỗ để xuất khẩu
+C. Làm nơi nuôi tôm nước mặn
+D. Mở rộng đất ở cho đô thị
+Đáp án: A
+Giải thích: Rừng đầu nguồn ở miền núi giữ nước và đất cho các con sông, giảm thiên tai.
+
+6. Rừng ngập mặn tập trung nhiều nhất ở khu vực nào?
+A. Vùng núi cao phía Bắc
+B. Ven biển đồng bằng sông Cửu Long
+C. Cao nguyên Tây Nguyên
+D. Thượng nguồn các con sông lớn
+Đáp án: B
+Giải thích: Rừng ngập mặn mọc ở vùng ven biển, cửa sông có nước mặn, lợ; nhiều nhất ở ven biển đồng bằng sông Cửu Long.
+
+7. Một địa phương có diện tích 500 km², trong đó 150 km² có rừng. Độ che phủ rừng là bao nhiêu?
+A. 15%
+B. 20%
+C. 30%
+D. 33%
+Đáp án: C
+Giải thích: 150 : 500 = 0,3, tức là 30%.

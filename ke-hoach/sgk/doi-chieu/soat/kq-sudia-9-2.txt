@@ -1,0 +1,11 @@
+sudia-9-2-lich-su-lesson-20 | BCDAABCD |
+sudia-9-2-dia-li-lesson-12 | CABDBCD |
+sudia-9-2-dia-li-lesson-13 | BDCAACBD |
+sudia-9-2-dia-li-lesson-14 | ADBCADB |
+sudia-9-2-dia-li-lesson-16 | CABBDDCADACB |
+sudia-9-2-dia-li-lesson-17 | XABBDCDA | Câu 1 "Vùng Đông Nam Bộ gồm bao nhiêu tỉnh, thành phố?" các đáp án 5/6/7/8 không có 3, mà bài nói từ 1-7-2025 vùng gồm 3 tỉnh, thành (6 là số trước sắp xếp) → sửa đề thành "Trước khi sắp xếp ... gồm bao nhiêu" (đáp án B) hoặc thêm phương án 3
+sudia-9-2-dia-li-lesson-19 | ABCBDDAC |
+sudia-9-2-dia-li-lesson-21 | CBCDADBA |
+sudia-9-2-lien-mon-topic-1 | BCBADCA |
+sudia-9-2-lien-mon-topic-2 | AABBDCD |
+sudia-9-2-lien-mon-topic-3 | CABADCBD | Câu 2 phương án B có ký tự lạ "Hiệpوة ước" → sửa thành "Hiệp ước" (lỗi gõ, không đổi đáp án)

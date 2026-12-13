@@ -23,14 +23,18 @@ DNA thường có hai mạch xoắn quanh nhau. Bốn loại nucleotide của DN
 RNA thường có một mạch, đường ribose và bốn loại base A, U, G, C. Các loại RNA tham gia những chức năng khác nhau. mRNA mang thông tin dùng tổng hợp protein; tRNA vận chuyển amino acid; rRNA tham gia cấu tạo ribosome.
 
 Gene là một đoạn DNA mang thông tin tạo sản phẩm có chức năng. Trình tự nucleotide của gene có thể quyết định trình tự amino acid của protein thông qua RNA. Sự đa dạng của DNA liên quan đến số lượng, thành phần và trình tự nucleotide.
+**Chức năng của DNA.** **Lưu giữ** thông tin di truyền: thông tin nằm ở trình tự các nucleotide. **Bảo quản**: cấu trúc xoắn kép, hai mạch bổ sung và các liên kết bền giúp thông tin ít bị hỏng; tế bào còn có hệ thống sửa chữa sai sót. **Truyền đạt**: DNA được tái bản trước phân bào, sau đó phân chia đều cho các tế bào con; qua giảm phân và thụ tinh, thông tin truyền từ bố mẹ sang con.
+**Quan hệ số lượng**: trong DNA kép $A=T$ và $G=C$, nên $A+G=T+C$ và tổng số nucleotide bằng $2(A+G)$.
 
 ## Ví dụ
 **Ví dụ 1.** Một mạch DNA có trình tự A–G–T–C. Viết mạch bổ sung theo chiều đối diện tương ứng. Bước 1. Ghép A với T, G với C. Bước 2. Mạch còn lại theo thứ tự tương ứng là T–C–A–G.
 
 **Ví dụ 2.** Nếu DNA mạch kép có 120 A, có bao nhiêu T? Bước 1. Mỗi A trên một mạch ghép với một T trên mạch kia. Bước 2. Có 120 T trong toàn phân tử.
+**Ví dụ 3.** Một đoạn DNA kép có 20% nucleotide loại A. Tính tỉ lệ G. Bước 1. $A=T=20\%$ nên $A+T=40\%$. Bước 2. $G+C=60\%$, mà $G=C$ nên $G=30\%$.
 
 ## Dễ nhầm
 - RNA dùng U thay cho T; DNA thường có hai mạch bổ sung.
+- Đơn vị cấu tạo của DNA là nucleotide, không phải gene; gene chỉ là một đoạn rất nhỏ của DNA. Một phân tử DNA có thể chứa rất nhiều gene.
 
 ## Tóm tắt
 - Nucleotide là đơn vị của nucleic acid.
@@ -69,3 +73,19 @@ C. Cellulose
 D. DNA
 Đáp án: D
 Giải thích: Gene là đoạn DNA mang thông tin chức năng.
+
+5. Một đoạn DNA kép có 20% nucleotide loại A. Tỉ lệ nucleotide loại G là bao nhiêu?
+A. 20%
+B. 30%
+C. 40%
+D. 60%
+Đáp án: B
+Giải thích: A bằng T bằng 20% nên G cộng C bằng 60%, mỗi loại 30%.
+
+6. Quá trình nào giúp DNA được truyền cho tế bào con khi phân bào?
+A. Tái bản DNA
+B. Quang hợp
+C. Thoát hơi nước
+D. Hô hấp
+Đáp án: A
+Giải thích: Tái bản tạo hai DNA giống nhau để chia cho hai tế bào con.
