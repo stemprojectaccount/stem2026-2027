@@ -2843,5 +2843,416 @@
   "hash": "ae0faf82c561",
   "wrong": [],
   "notes": []
+ },
+ "sudia-7-1-dia-li-lesson-9": {
+  "hash": "3ab0167b8fd4",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-7-2-lich-su-lesson-18": {
+  "hash": "2bf322f8fac9",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-7-2-dia-li-lesson-10": {
+  "hash": "e2dafcf21cd4",
+  "wrong": [
+   {
+    "n": 4,
+    "key": "D",
+    "other": "B",
+    "why": "Bước 1: Phân tích câu hỏi. Câu hỏi yêu cầu tìm hậu quả do tỉ lệ gia tăng dân số tự nhiên cao ở châu Phi gây ra.\nBước 2: Xét từng phương án:\n- Phương án A: Tỉ lệ gia tăng dân số tự nhiên cao nghĩa là dân số trẻ rất đông, dẫn đến dư thừa chứ không thể là \"thiếu hụt nghiêm trọng nguồn lao động trẻ\". Do đó, A sai.\n- Phương án B: Dân số tăng nhanh, tỉ lệ gia tăng cao gây sức ép rất lớn lên các vấn đề x"
+   }
+  ],
+  "notes": []
+ },
+ "sudia-7-2-dia-li-lesson-11": {
+  "hash": "ab33104ca8ab",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-7-2-dia-li-lesson-12": {
+  "hash": "bc10d518d209",
+  "wrong": [
+   {
+    "n": 4,
+    "key": "D",
+    "other": "A",
+    "why": "Xét các phương án kinh tế của Cộng hoà Nam Phi theo chương trình Địa lí THCS: - Phương án A: Khai thác khoáng sản là ngành kinh tế đóng vai trò rất quan trọng, đem lại nguồn thu ngoại tệ lớn và thúc đẩy các ngành khác phát triển (Nam Phi nổi tiếng thế giới về trữ lượng và khai thác vàng, kim cương,...). - Phương án B: Trồng lúa nước nhiệt đới không phải là thế mạnh hàng đầu hay ngành đóng vai trò "
+   }
+  ],
+  "notes": []
+ },
+ "sudia-7-2-dia-li-lesson-13": {
+  "hash": "a1b4737a0d5a",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-7-2-dia-li-lesson-14": {
+  "hash": "784bfb417cc2",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-7-2-dia-li-lesson-15": {
+  "hash": "f1a76328218c",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-7-2-dia-li-lesson-16": {
+  "hash": "7655057b7c2e",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-7-2-dia-li-lesson-17": {
+  "hash": "205642f4c543",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-7-2-dia-li-lesson-18": {
+  "hash": "549b4e60a763",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-7-2-dia-li-lesson-19": {
+  "hash": "7713c2a2e47f",
+  "wrong": [
+   {
+    "n": 4,
+    "key": "A",
+    "other": "C",
+    "why": "Phân tích từng phương án:\n- Phương án A: Gấu Bắc Cực và tuần lộc sinh sống ở vùng cực Bắc (Bắc Cực), không phải Nam Cực.\n- Phương án B: Hổ và báo tuyết sinh sống ở các khu vực rừng và vùng núi cao châu Á, không phải Nam Cực.\n- Phương án C: Chim cánh cụt và hải cẩu là những loài động vật tiêu biểu sinh sống ở vùng ven biển châu Nam Cực.\n- Phương án D: Voi rừng và khỉ đột nhiệt đới sinh sống ở các k"
+   }
+  ],
+  "notes": []
+ },
+ "sudia-7-2-lien-mon-topic-1": {
+  "hash": "98c9ed742820",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-7-2-lien-mon-topic-2": {
+  "hash": "0857a00adac0",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-8-2-lich-su-lesson-10": {
+  "hash": "ed49bc66d337",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-8-2-lich-su-lesson-14": {
+  "hash": "4b705e5ff1f2",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-8-2-lich-su-lesson-15": {
+  "hash": "be4279bbe826",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-8-2-lich-su-lesson-16": {
+  "hash": "e591b613c01a",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-8-2-dia-li-lesson-8": {
+  "hash": "a511909d12df",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-8-2-dia-li-lesson-9": {
+  "hash": "41ea2164f673",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-8-2-dia-li-lesson-10": {
+  "hash": "242669469c2f",
+  "wrong": [
+   {
+    "n": 2,
+    "key": "A",
+    "other": "B",
+    "why": "Xét từng phương án: A sai vì địa hình nước ta không phải chủ yếu là đồng bằng rộng lớn, ít đồi núi cao; thực tế đồi núi chiếm phần lớn diện tích. B đúng vì khí hậu nhiệt đới gió mùa ẩm tạo điều kiện cho nhiều loài sinh vật phát triển, còn địa hình đa dạng (núi cao, đồi, đồng bằng, ven biển) tạo nhiều sinh cảnh khác nhau, là yếu tố quan trọng nhất góp phần tạo nên sự đa dạng sinh vật. C sai vì công"
+   }
+  ],
+  "notes": []
+ },
+ "sudia-8-2-dia-li-lesson-11": {
+  "hash": "e69a7a8a1a5b",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-8-2-dia-li-lesson-12": {
+  "hash": "dacbbcb11979",
+  "wrong": [
+   {
+    "n": 2,
+    "key": "B",
+    "other": "A",
+    "why": "Xét từng phương án: A. Rừng ngập mặn là hệ sinh thái ven biển có rễ cây giữ đất, giảm sóng, bảo vệ bờ biển và là nơi sinh sản, nuôi dưỡng nhiều loài thủy sản. B. Sa mạc ven bờ không có chức năng này. C. Đất trống đồi trọc dễ xói mòn, không bảo vệ bờ biển. D. Thung lũng núi cao không phải hệ sinh thái ven biển. Vậy chỉ A đúng."
+   }
+  ],
+  "notes": [
+   "'các mỏ cát thủy văn' sai thuật ngữ: phải là 'cát thủy tinh' (cát trắng) – cát thủy văn không phải tài nguyên khoáng sản."
+  ]
+ },
+ "sudia-8-2-lien-mon-topic-1": {
+  "hash": "4ced8b11540a",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-8-2-lien-mon-topic-2": {
+  "hash": "6e509450ca57",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-9-1-dia-li-lesson-4": {
+  "hash": "786ae197e0ce",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-9-1-dia-li-lesson-5": {
+  "hash": "ab0f07a8ba5a",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-9-1-dia-li-lesson-6": {
+  "hash": "86989ac43144",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-9-1-dia-li-lesson-7": {
+  "hash": "dd6912300ce0",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-9-1-dia-li-lesson-8": {
+  "hash": "880d512da40e",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-9-1-dia-li-lesson-9": {
+  "hash": "398aaf256dbd",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-9-1-dia-li-lesson-10": {
+  "hash": "2e9177ccced3",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-9-2-dia-li-lesson-19": {
+  "hash": "26820392664d",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-9-2-dia-li-lesson-20": {
+  "hash": "4c1694214474",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-9-2-dia-li-lesson-21": {
+  "hash": "07a533c6dc03",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-9-2-lien-mon-topic-1": {
+  "hash": "ec67001a19e6",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-9-2-lien-mon-topic-2": {
+  "hash": "d0c055429e00",
+  "wrong": [
+   {
+    "n": 2,
+    "key": "B",
+    "other": "A",
+    "why": "Phân tích đặc điểm tự nhiên và lịch sử phát triển nông nghiệp ở châu thổ sông Hồng (Đồng bằng sông Hồng): - Xét phương án A: Sông Hồng có lưu lượng nước lớn, mùa lũ thường gây ngập lụt nghiêm trọng đe dọa sản xuất nông nghiệp và đời sống. Do đó, việc xây dựng và củng cố hệ thống đê điều chống lũ lụt đóng vai trò quyết định, xuyên suốt từ xưa đến nay để bảo vệ và phát triển sản xuất nông nghiệp. - "
+   },
+   {
+    "n": 3,
+    "key": "C",
+    "other": "B",
+    "why": "Phân tích điểm chung về kinh tế của hai châu thổ sông Hồng và sông Cửu Long trong lịch sử: \n- Phương án A: Hai châu thổ này có thế mạnh về nông nghiệp (trồng lúa), không nổi bật về khai thác khoáng sản (khoáng sản tập trung chủ yếu ở vùng đồi núi, trung du). Do đó, A sai.\n- Phương án B: Cả đồng bằng sông Hồng và đồng bằng sông Cửu Long đều là hai vựa lúa lớn nhất cả nước, đóng vai trò quan trọng t"
+   },
+   {
+    "n": 4,
+    "key": "D",
+    "other": "B",
+    "why": "Phân tích câu hỏi về nguyên nhân quá trình khai hoang ở đồng bằng sông Cửu Long gắn liền với việc đào kênh rạch. Xét từng phương án: Phương án A sai vì thời kỳ khai hoang chủ yếu chưa phát triển giao thông ô tô hiện đại và mục đích chính không phải là cho ô tô. Phương án B đúng vì hệ thống kênh rạch giúp tháo chua, rửa mặn, cải tạo đất nông nghiệp và tạo mạng lưới giao thông đường thủy thuận lợi c"
+   }
+  ],
+  "notes": []
+ },
+ "sudia-9-2-lien-mon-topic-3": {
+  "hash": "c1e80f976883",
+  "wrong": [],
+  "notes": []
+ },
+ "tin-7-2-lesson-13": {
+  "hash": "2ca0993c7ef4",
+  "wrong": [],
+  "notes": []
+ },
+ "tin-7-2-lesson-14": {
+  "hash": "78c9de052a06",
+  "wrong": [],
+  "notes": []
+ },
+ "tin-7-2-lesson-15": {
+  "hash": "462c49b370e1",
+  "wrong": [],
+  "notes": []
+ },
+ "tin-7-2-lesson-16": {
+  "hash": "2c3984dcbecd",
+  "wrong": [],
+  "notes": []
+ },
+ "tin-8-1-lesson-1": {
+  "hash": "a0c88378b96b",
+  "wrong": [],
+  "notes": []
+ },
+ "tin-8-1-lesson-2": {
+  "hash": "1be84283d87b",
+  "wrong": [],
+  "notes": []
+ },
+ "van-6-1-item-018": {
+  "hash": "276d59adefb0",
+  "wrong": [],
+  "notes": []
+ },
+ "van-6-1-item-019": {
+  "hash": "45a972f4c593",
+  "wrong": [],
+  "notes": []
+ },
+ "van-6-1-item-020": {
+  "hash": "1e72817431cf",
+  "wrong": [],
+  "notes": []
+ },
+ "van-6-1-item-021": {
+  "hash": "4c8734c8648c",
+  "wrong": [],
+  "notes": [
+   "Nhân vật người anh trong truyện có tên là Kiều Phương? -> Sai. Kiều Phương là tên của người em gái, nhân vật người anh không được nhắc rõ tên trong truyện."
+  ]
+ },
+ "van-6-1-item-023": {
+  "hash": "1c9217a10847",
+  "wrong": [],
+  "notes": []
+ },
+ "van-6-1-item-025": {
+  "hash": "ef09e452b03e",
+  "wrong": [],
+  "notes": []
+ },
+ "van-6-1-item-028": {
+  "hash": "be279118c3c0",
+  "wrong": [],
+  "notes": []
+ },
+ "van-6-1-unit-3": {
+  "hash": "c617ea8bba20",
+  "wrong": [],
+  "notes": []
+ },
+ "van-6-1-item-031": {
+  "hash": "7cefdab9f5b5",
+  "wrong": [],
+  "notes": []
+ },
+ "van-6-1-item-032": {
+  "hash": "a161f86bbf7d",
+  "wrong": [],
+  "notes": []
+ },
+ "van-6-1-item-033": {
+  "hash": "c5584910c591",
+  "wrong": [],
+  "notes": []
+ },
+ "van-6-1-item-034": {
+  "hash": "1b5ce5243619",
+  "wrong": [
+   {
+    "n": 4,
+    "key": "D",
+    "other": "C",
+    "why": "Phân tích từng phương án trong câu hỏi về việc sử dụng từ ngữ:\n- Xét phương án A: 'Cô bé bán diêm ngồi thu mình trong góc tối.' - Cụm từ 'thu mình trong góc tối' diễn tả đúng tư thế, hành động co ro, nép mình của nhân vật trong hoàn cảnh đó, rất hợp lí.\n- Xét phương án B: 'Gió lạnh thổi rất mạnh ngoài đường.' - Cụm từ 'thổi rất mạnh' mô tả đúng hiện tượng thời tiết gió bão, rét buốt, hoàn toàn hợp"
+   }
+  ],
+  "notes": []
+ },
+ "van-6-1-item-035": {
+  "hash": "88530465f273",
+  "wrong": [],
+  "notes": []
+ },
+ "van-6-1-item-037": {
+  "hash": "dc92e996be9d",
+  "wrong": [],
+  "notes": []
+ },
+ "van-6-1-item-042": {
+  "hash": "de8732fab581",
+  "wrong": [],
+  "notes": []
+ },
+ "van-6-1-item-047": {
+  "hash": "f0110335e01e",
+  "wrong": [
+   {
+    "n": 2,
+    "key": "A",
+    "other": "X",
+    "why": "Phân tích câu hỏi: Câu hỏi yêu cầu tìm từ 'đốm lửa' mang ý nghĩa ẩn dụ chuyển đổi cảm giác trong câu thơ 'Thùng thòng trống ngũ liên châm' (tuy nhiên, nội dung các phương án lại giải thích hoặc đưa ra các ngữ cảnh khác nhau). Cụ thể, xét từng phương án:\n- Phương án A: Giải thích nghĩa của tiếng trống.\n- Phương án B: Nói về ngọn lửa thực tế.\n- Phương án C: Nói về ánh sáng ngọn lửa thực tế.\n- Phương"
+   },
+   {
+    "n": 3,
+    "key": "C",
+    "other": "B",
+    "why": "Phân tích câu hỏi về tác dụng của biện pháp tu từ ẩn dụ trong thơ ca.\n- Phương án A: Giúp người đọc dễ dàng tra cứu thông tin chính xác... (Đây là tác dụng của văn bản thông tin/khoa học, không phải ẩn dụ).\n- Phương án B: Làm cho câu thơ thêm sinh động, giàu hình ảnh và tăng sức gợi cảm (Đây là tác dụng chung của các biện pháp tu từ như ẩn dụ, so sánh, nhân hóa trong thơ ca).\n- Phương án C: Trình "
+   },
+   {
+    "n": 4,
+    "key": "D",
+    "other": "A",
+    "why": "Phân tích các phương án dựa trên kiến thức về biện pháp tu từ ẩn dụ (cụ thể là ẩn dụ hình thức):\n- Phương án A: Từ 'mặt trời' thứ hai chỉ Bác Hồ, dựa trên sự giống nhau về hình ảnh trực quan (Bác Hồ cũng đem lại ánh sáng, sự sống, sự ấm áp như mặt trời tự nhiên) -> Đây là ẩn dụ hình thức.\n- Phương án B: 'Ăn quả nhớ kẻ trồng cây' sử dụng ẩn dụ cách thức (dựa trên mối quan hệ tương đồng về hành động"
+   }
+  ],
+  "notes": []
+ },
+ "van-6-1-item-048": {
+  "hash": "18a292b93ec6",
+  "wrong": [],
+  "notes": []
+ },
+ "van-6-1-item-049": {
+  "hash": "c9fb33e6536d",
+  "wrong": [
+   {
+    "n": 4,
+    "key": "D",
+    "other": "A",
+    "why": "Xét phương án A: Văn bản 'Cây tre Việt Nam' (Thép Mới) sử dụng rất nhiều biện pháp nhân hóa (tre như người, gắn bó với con người) và so sánh giàu cảm xúc, hình ảnh thơ mộng. Đây là biện pháp nghệ thuật nổi bật nhất. Xét phương án B: Phóng đại sự vật quá mức không phải là đặc điểm nghệ thuật chủ đạo của văn bản trữ tình này. Xét phương án C: Văn bản không dùng số liệu khoa học khô khan mà giàu tính"
+   }
+  ],
+  "notes": []
+ },
+ "van-6-1-item-050": {
+  "hash": "49279a68cb6c",
+  "wrong": [],
+  "notes": []
+ },
+ "van-6-1-item-052": {
+  "hash": "279d156413c8",
+  "wrong": [],
+  "notes": []
  }
 }

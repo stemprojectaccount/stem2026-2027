@@ -2,7 +2,7 @@
 
 Đây là chỗ hai AI **không thống nhất**, chưa chắc bài sai. Người soạn giải lại, sai thì sửa file .md, đúng thì để nguyên. Thầy cô bộ môn là người quyết định cuối.
 
-Đã kiểm tra 548 bài, 19 bài có chỗ cần xem.
+Đã kiểm tra 612 bài, 29 bài có chỗ cần xem.
 
 ## toan-6-1-lesson-6 – Toán 6 – Bài 6 Luỹ thừa với số mũ tự nhiên
 - Nội dung: Ví dụ 2 sai: ban đầu có 3 viên, sau mỗi lượt gấp 3 lần. Sau lượt 1: 3·3=9; sau lượt 2: 9·3=27; sau lượt 3: 27·3=81 = 3^4. Bài giảng ghi 'Sau lượt 1 có 3·3=9 viên. Bước 2: Sau lượt 2 có 27 viên. Bước 3: Sau lượt 3 có 3^4=81 viên' — số liệu đúng nhưng lập luận 'Sau lượt 3 có 3^4' là sai vì ban đầu đã có 3 viên (3^1), sau 3 lượt là 3^4 đúng; tuy nhiên câu 'Sau lượt 1 có 3·3=9' đúng. Không có lỗi số liệu rõ ràng. Tuy nhiên, câu 'Sau lượt 3 có 3^4=81' là đúng. Vậy không có lỗi.
@@ -86,3 +86,58 @@ Bước 3: Xét phương án B (Kí hiệu đường): Dùng để thể hiện 
 Bước 2: Xét từng phương án:
 - Phương án A: Giúp lưu trữ tệp dữ liệu với dung lượng nhẹ hơn (Sai, biểu đồ không làm giảm dung lượng tệp dữ liệu).
 - Phương án B: Làm cho bảng tính có nhiều màu sắc và trang trí đẹp (Sai, dù biểu đồ làm tăng tính trực quan nhưng mục đích chính là để phân tích dữ liệu chứ không chỉ để tr
+
+## sudia-7-2-dia-li-lesson-10 – Lịch sử và Địa lí 7 – Bài 10 Đặc điểm dân cư, xã hội châu Phi
+- Câu 4: đáp án đang là **D**, AI thứ hai chọn **B**. Bước 1: Phân tích câu hỏi. Câu hỏi yêu cầu tìm hậu quả do tỉ lệ gia tăng dân số tự nhiên cao ở châu Phi gây ra.
+Bước 2: Xét từng phương án:
+- Phương án A: Tỉ lệ gia tăng dân số tự nhiên cao nghĩa là dân số trẻ rất đông, dẫn đến dư thừa chứ không thể là "thiếu hụt nghiêm trọng nguồn lao động trẻ". Do đó, A sai.
+- Phương án B: Dân số tăng nhanh, tỉ lệ gia tăng cao gây sức ép rất lớn lên các vấn đề x
+
+## sudia-7-2-dia-li-lesson-12 – Lịch sử và Địa lí 7 – Bài 12 Thực hành: Tìm hiểu khái quát Cộng hoà Nam Phi
+- Câu 4: đáp án đang là **D**, AI thứ hai chọn **A**. Xét các phương án kinh tế của Cộng hoà Nam Phi theo chương trình Địa lí THCS: - Phương án A: Khai thác khoáng sản là ngành kinh tế đóng vai trò rất quan trọng, đem lại nguồn thu ngoại tệ lớn và thúc đẩy các ngành khác phát triển (Nam Phi nổi tiếng thế giới về trữ lượng và khai thác vàng, kim cương,...). - Phương án B: Trồng lúa nước nhiệt đới không phải là thế mạnh hàng đầu hay ngành đóng vai trò 
+
+## sudia-7-2-dia-li-lesson-19 – Lịch sử và Địa lí 7 – Bài 19 Châu Nam Cực
+- Câu 4: đáp án đang là **A**, AI thứ hai chọn **C**. Phân tích từng phương án:
+- Phương án A: Gấu Bắc Cực và tuần lộc sinh sống ở vùng cực Bắc (Bắc Cực), không phải Nam Cực.
+- Phương án B: Hổ và báo tuyết sinh sống ở các khu vực rừng và vùng núi cao châu Á, không phải Nam Cực.
+- Phương án C: Chim cánh cụt và hải cẩu là những loài động vật tiêu biểu sinh sống ở vùng ven biển châu Nam Cực.
+- Phương án D: Voi rừng và khỉ đột nhiệt đới sinh sống ở các k
+
+## sudia-8-2-dia-li-lesson-10 – Lịch sử và Địa lí 8 – Bài 10 Sinh vật Việt Nam
+- Câu 2: đáp án đang là **A**, AI thứ hai chọn **B**. Xét từng phương án: A sai vì địa hình nước ta không phải chủ yếu là đồng bằng rộng lớn, ít đồi núi cao; thực tế đồi núi chiếm phần lớn diện tích. B đúng vì khí hậu nhiệt đới gió mùa ẩm tạo điều kiện cho nhiều loài sinh vật phát triển, còn địa hình đa dạng (núi cao, đồi, đồng bằng, ven biển) tạo nhiều sinh cảnh khác nhau, là yếu tố quan trọng nhất góp phần tạo nên sự đa dạng sinh vật. C sai vì công
+
+## sudia-8-2-dia-li-lesson-12 – Lịch sử và Địa lí 8 – Bài 12 Môi trường và tài nguyên biển đảo Việt Nam
+- Câu 2: đáp án đang là **B**, AI thứ hai chọn **A**. Xét từng phương án: A. Rừng ngập mặn là hệ sinh thái ven biển có rễ cây giữ đất, giảm sóng, bảo vệ bờ biển và là nơi sinh sản, nuôi dưỡng nhiều loài thủy sản. B. Sa mạc ven bờ không có chức năng này. C. Đất trống đồi trọc dễ xói mòn, không bảo vệ bờ biển. D. Thung lũng núi cao không phải hệ sinh thái ven biển. Vậy chỉ A đúng.
+- Nội dung: 'các mỏ cát thủy văn' sai thuật ngữ: phải là 'cát thủy tinh' (cát trắng) – cát thủy văn không phải tài nguyên khoáng sản.
+
+## sudia-9-2-lien-mon-topic-2 – Lịch sử và Địa lí 9 – Chủ đề 2 Văn minh châu thổ sông Hồng và sông Cửu Long (2)
+- Câu 2: đáp án đang là **B**, AI thứ hai chọn **A**. Phân tích đặc điểm tự nhiên và lịch sử phát triển nông nghiệp ở châu thổ sông Hồng (Đồng bằng sông Hồng): - Xét phương án A: Sông Hồng có lưu lượng nước lớn, mùa lũ thường gây ngập lụt nghiêm trọng đe dọa sản xuất nông nghiệp và đời sống. Do đó, việc xây dựng và củng cố hệ thống đê điều chống lũ lụt đóng vai trò quyết định, xuyên suốt từ xưa đến nay để bảo vệ và phát triển sản xuất nông nghiệp. - 
+- Câu 3: đáp án đang là **C**, AI thứ hai chọn **B**. Phân tích điểm chung về kinh tế của hai châu thổ sông Hồng và sông Cửu Long trong lịch sử: 
+- Phương án A: Hai châu thổ này có thế mạnh về nông nghiệp (trồng lúa), không nổi bật về khai thác khoáng sản (khoáng sản tập trung chủ yếu ở vùng đồi núi, trung du). Do đó, A sai.
+- Phương án B: Cả đồng bằng sông Hồng và đồng bằng sông Cửu Long đều là hai vựa lúa lớn nhất cả nước, đóng vai trò quan trọng t
+- Câu 4: đáp án đang là **D**, AI thứ hai chọn **B**. Phân tích câu hỏi về nguyên nhân quá trình khai hoang ở đồng bằng sông Cửu Long gắn liền với việc đào kênh rạch. Xét từng phương án: Phương án A sai vì thời kỳ khai hoang chủ yếu chưa phát triển giao thông ô tô hiện đại và mục đích chính không phải là cho ô tô. Phương án B đúng vì hệ thống kênh rạch giúp tháo chua, rửa mặn, cải tạo đất nông nghiệp và tạo mạng lưới giao thông đường thủy thuận lợi c
+
+## van-6-1-item-021 – Ngữ văn 6 –  Bức tranh của em gái tôi (Tạ Duy Anh)
+- Nội dung: Nhân vật người anh trong truyện có tên là Kiều Phương? -> Sai. Kiều Phương là tên của người em gái, nhân vật người anh không được nhắc rõ tên trong truyện.
+
+## van-6-1-item-034 – Ngữ văn 6 –  Thực hành tiếng Việt
+- Câu 4: đáp án đang là **D**, AI thứ hai chọn **C**. Phân tích từng phương án trong câu hỏi về việc sử dụng từ ngữ:
+- Xét phương án A: 'Cô bé bán diêm ngồi thu mình trong góc tối.' - Cụm từ 'thu mình trong góc tối' diễn tả đúng tư thế, hành động co ro, nép mình của nhân vật trong hoàn cảnh đó, rất hợp lí.
+- Xét phương án B: 'Gió lạnh thổi rất mạnh ngoài đường.' - Cụm từ 'thổi rất mạnh' mô tả đúng hiện tượng thời tiết gió bão, rét buốt, hoàn toàn hợp
+
+## van-6-1-item-047 – Ngữ văn 6 –  Thực hành tiếng Việt
+- Câu 2: đáp án đang là **A**, AI thứ hai chọn **X**. Phân tích câu hỏi: Câu hỏi yêu cầu tìm từ 'đốm lửa' mang ý nghĩa ẩn dụ chuyển đổi cảm giác trong câu thơ 'Thùng thòng trống ngũ liên châm' (tuy nhiên, nội dung các phương án lại giải thích hoặc đưa ra các ngữ cảnh khác nhau). Cụ thể, xét từng phương án:
+- Phương án A: Giải thích nghĩa của tiếng trống.
+- Phương án B: Nói về ngọn lửa thực tế.
+- Phương án C: Nói về ánh sáng ngọn lửa thực tế.
+- Phương
+- Câu 3: đáp án đang là **C**, AI thứ hai chọn **B**. Phân tích câu hỏi về tác dụng của biện pháp tu từ ẩn dụ trong thơ ca.
+- Phương án A: Giúp người đọc dễ dàng tra cứu thông tin chính xác... (Đây là tác dụng của văn bản thông tin/khoa học, không phải ẩn dụ).
+- Phương án B: Làm cho câu thơ thêm sinh động, giàu hình ảnh và tăng sức gợi cảm (Đây là tác dụng chung của các biện pháp tu từ như ẩn dụ, so sánh, nhân hóa trong thơ ca).
+- Phương án C: Trình 
+- Câu 4: đáp án đang là **D**, AI thứ hai chọn **A**. Phân tích các phương án dựa trên kiến thức về biện pháp tu từ ẩn dụ (cụ thể là ẩn dụ hình thức):
+- Phương án A: Từ 'mặt trời' thứ hai chỉ Bác Hồ, dựa trên sự giống nhau về hình ảnh trực quan (Bác Hồ cũng đem lại ánh sáng, sự sống, sự ấm áp như mặt trời tự nhiên) -> Đây là ẩn dụ hình thức.
+- Phương án B: 'Ăn quả nhớ kẻ trồng cây' sử dụng ẩn dụ cách thức (dựa trên mối quan hệ tương đồng về hành động
+
+## van-6-1-item-049 – Ngữ văn 6 –  Cây tre Việt Nam (Thép Mới)
+- Câu 4: đáp án đang là **D**, AI thứ hai chọn **A**. Xét phương án A: Văn bản 'Cây tre Việt Nam' (Thép Mới) sử dụng rất nhiều biện pháp nhân hóa (tre như người, gắn bó với con người) và so sánh giàu cảm xúc, hình ảnh thơ mộng. Đây là biện pháp nghệ thuật nổi bật nhất. Xét phương án B: Phóng đại sự vật quá mức không phải là đặc điểm nghệ thuật chủ đạo của văn bản trữ tình này. Xét phương án C: Văn bản không dùng số liệu khoa học khô khan mà giàu tính
