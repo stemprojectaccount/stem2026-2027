@@ -1,0 +1,160 @@
+### toan-8-2-lesson-37 (Toán 8: Hình đồng dạng)
+1. Trong các khẳng định sau về hình đồng dạng, khẳng định nào đúng nhất?
+A. Hai hình đồng dạng là hai hình có diện tích luôn luôn bằng nhau.
+B. Hai hình đồng dạng là hai hình có chu vi luôn bằng nhau.
+C. Hai hình đồng dạng là hai hình có cùng hình dạng nhưng kích thước khác nhau.
+D. Hai hình đồng dạng là hai hình có kích thước bằng nhau nhưng khác hình dạng.
+2. Cặp hình nào sau đây thường là hình đồng dạng phối cảnh trong thực tế?
+A. Một chiếc lá bàng thật và một chiếc lá bàng vẽ phóng to trên giấy.
+B. Một hình vuông cạnh $3\text{ cm}$ và một hình chữ nhật kích thước $3\text{ cm} \times 4\text{ cm}$.
+C. Một hình tròn bán kính $2\text{ cm}$ và một hình vuông cạnh $2\text{ cm}$.
+D. Một tam giác đều cạnh $5\text{ cm}$ và một hình tròn bán kính $5\text{ cm}$.
+3. Nếu thu nhỏ một tấm ảnh hình chữ nhật kích thước $6\text{ cm} \times 9\text{ cm}$ theo tỉ lệ $\frac{1}{3}$, ta được tấm ảnh mới có kích thước là bao nhiêu?
+A. $3\text{ cm} \times 4.5\text{ cm}$
+B. $2\text{ cm} \times 3\text{ cm}$
+C. $18\text{ cm} \times 27\text{ cm}$
+D. $3\text{ cm} \times 6\text{ cm}$
+4. Phát biểu nào sau đây là sai khi nói về các hình đồng dạng?
+A. Bản đồ địa lý tỉ lệ khác nhau của một tỉnh là các hình đồng dạng.
+B. Hai hình vuông bất kỳ luôn là hai hình đồng dạng với nhau.
+C. Hai hình tròn bất kỳ luôn là hai hình đồng dạng với nhau.
+D. Hai hình chữ nhật bất kỳ luôn là hai hình đồng dạng với nhau.
+5. Vị tự tâm $O$ tỉ số $k=3$ biến điểm $A$ với $OA=2$ cm thành $A'$. Độ dài $OA'$ là bao nhiêu?
+A. $\dfrac23$ cm
+B. $6$ cm
+C. $5$ cm
+D. $1$ cm
+6. Mô hình toà nhà tỉ lệ $1:50$, toà nhà thật cao $30$ m. Chiều cao mô hình là bao nhiêu?
+A. $15$ cm
+B. $600$ cm
+C. $60$ cm
+D. $6$ cm
+
+### toan-8-2-lesson-38 (Toán 8: Hình chóp tam giác đều)
+1. Một hình chóp tam giác đều có diện tích đáy là $12\text{ cm}^2$ và chiều cao là $9\text{ cm}$. Thể tích của hình chóp đó là bao nhiêu?
+A. Thể tích bằng $36\text{ cm}^3$ vì lấy một phần ba tích của diện tích đáy và chiều cao.
+B. Thể tích bằng $108\text{ cm}^3$ vì lấy diện tích đáy nhân trực tiếp với chiều cao.
+C. Thể tích bằng $54\text{ cm}^3$ vì lấy diện tích đáy nhân với chiều cao rồi chia đôi.
+D. Thể tích bằng $18\text{ cm}^3$ vì lấy tích của diện tích đáy và chiều cao chia bốn.
+2. Đáy của hình chóp tam giác đều là hình gì?
+A. Tam giác đều có ba cạnh bằng nhau và ba góc bằng nhau.
+B. Tam giác cân có hai cạnh bên bằng nhau và hai góc ở đáy bằng nhau.
+C. Tam giác vuông có một góc bằng chín mươi độ.
+D. Tam giác nhọn có ba góc đều nhỏ hơn chín mươi độ.
+3. Số mặt bên của một hình chóp tam giác đều là bao nhiêu?
+A. Có năm mặt bên vì hình chóp có nhiều mặt xung quanh.
+B. Có bốn mặt bên vì đáy là tam giác nên có bốn mặt tất cả.
+C. Có ba mặt bên là ba hình tam giác cân chung một đỉnh.
+D. Có hai mặt bên đối diện nhau qua cạnh đáy của hình chóp.
+4. Công thức tính diện tích xung quanh của hình chóp tam giác đều là gì?
+A. Bằng tích của chu vi đáy với chiều cao mặt bên rồi nhân đôi.
+B. Bằng nửa tích của chu vi đáy với chiều cao của mặt bên.
+C. Bằng tổng diện tích của ba mặt đáy và một mặt bên.
+D. Bằng tích của diện tích đáy với chiều cao của hình chóp.
+5. Hình chóp tứ giác đều có bao nhiêu cạnh?
+A. $4$
+B. $5$
+C. $6$
+D. $8$
+6. Hình lăng trụ đứng có đáy là tam giác vuông với hai cạnh góc vuông $3$ cm và $4$ cm, chiều cao $10$ cm. Thể tích là bao nhiêu?
+A. $30$ cm$^3$
+B. $60$ cm$^3$
+C. $120$ cm$^3$
+D. $12$ cm$^3$
+
+### toan-8-2-lesson-39 (Toán 8: Hình chóp tứ giác đều)
+1. Hình chóp tứ giác đều có mặt đáy là hình gì?
+A. Tam giác đều.
+B. Hình vuông.
+C. Hình chữ nhật.
+D. Hình thoi.
+2. Công thức tính thể tích của hình chóp tứ giác đều là gì với $S$ là diện tích đáy và $h$ là chiều cao?
+A. $V = S \cdot h$
+B. $V = \frac{1}{2} \cdot S \cdot h$
+C. $V = \frac{1}{3} \cdot S \cdot h$
+D. $V = \frac{1}{6} \cdot S \cdot h$
+3. Một hình chóp tứ giác đều có chu vi đáy bằng $20\text{ cm}$ và trung đoạn bằng $6\text{ cm}$. Diện tích xung quanh của hình chóp đó là bao nhiêu?
+A. $120\text{ cm}^2$
+B. $60\text{ cm}^2$
+C. $240\text{ cm}^2$
+D. $30\text{ cm}^2$
+4. Phát biểu nào sau đây đúng khi nói về các mặt bên của hình chóp tứ giác đều?
+A. Các mặt bên là hình chữ nhật bằng nhau.
+B. Các mặt bên là tam giác đều bằng nhau.
+C. Các mặt bên là tam giác vuông bằng nhau.
+D. Các mặt bên là tam giác cân bằng nhau.
+5. Chóp tứ giác đều có cạnh đáy $6$ m và cạnh bên $5$ m. Trung đoạn bằng bao nhiêu?
+A. $4$ m
+B. $3$ m
+C. $5$ m
+D. $\sqrt{34}$ m
+6. Mô hình kim tự tháp có đáy vuông cạnh $10$ cm, chiều cao $12$ cm. Diện tích xung quanh bằng bao nhiêu?
+A. $130$ cm$^2$
+B. $200$ cm$^2$
+C. $260$ cm$^2$
+D. $400$ cm$^2$
+
+### toan-8-2-item-033 (Toán 8: Một vài ứng dụng của hàm số bậc nhất trong tài chính)
+1. Một gói cước internet tính phí thuê bao hàng tháng là $150$ nghìn đồng và cước sử dụng thêm là $5$ nghìn đồng cho mỗi giờ vượt định mức. Gọi $x$ là số giờ vượt định mức và $y$ là tổng số tiền cước trong tháng. Công thức biểu diễn $y$ theo $x$ là gì?
+A. $y = 5x + 150$
+B. $y = 150x + 5$
+C. $y = 155x$
+D. $y = 150 - 5x$
+2. Cửa hàng cho thuê xe đạp tính phí dịch vụ gồm $40$ nghìn đồng tiền đặt cọc và $30$ nghìn đồng cho mỗi giờ thuê. Nếu em thuê xe trong $x$ giờ, tổng số tiền $y$ (nghìn đồng) cần trả được tính bằng công thức nào?
+A. $y = 40x + 30$
+B. $y = 70x$
+C. $y = 30x + 40$
+D. $y = 40 - 30x$
+3. Một người thợ mộc nhận làm bàn với giá $500$ nghìn đồng một cái và chi phí mua dụng cụ ban đầu là $200$ nghìn đồng. Tổng chi phí $y$ khi làm $x$ cái bàn được tính theo hàm số nào?
+A. $y = 200x + 500$
+B. $y = 500x + 200$
+C. $y = 700x$
+D. $y = 500x - 200$
+4. Một công ty taxi thu phí mở cửa là $20$ nghìn đồng cho kilômét đầu tiên và $12$ nghìn đồng cho mỗi kilômét tiếp theo. Tổng số tiền cước $y$ cho quãng đường $x$ kilômét (với $x$ lớn hơn hoặc bằng một) được tính bằng biểu thức nào?
+A. $y = 12x + 20$
+B. $y = 32x$
+C. $y = 12x + 8$
+D. $y = 20x + 12$
+5. Một xe có $s=40t+10$ ($s$ tính bằng km, $t$ tính bằng giờ). Sau $2$ giờ, xe ở vị trí nào?
+A. $50$ km
+B. $80$ km
+C. $100$ km
+D. $90$ km
+6. An có $s=15t$ và Bình có $s=9t+6$ (km, giờ). Hai bạn gặp nhau sau bao lâu?
+A. $2$ giờ
+B. $1$ giờ
+C. $6$ giờ
+D. $0,5$ giờ
+
+### toan-8-2-item-034 (Toán 8: Ứng dụng định lí Thalès, định lí Pythagore và tam giác đồng dạng để đo chiều cao, khoảng cách)
+1. Em dùng một cái cọc cao $2\text{ m}$ cắm vuông góc xuống đất, bóng của cọc dài $1,5\text{ m}$. Cùng lúc đó, bóng của tòa nhà dài $12\text{ m}$. Chiều cao của tòa nhà là bao nhiêu?
+A. $16\text{ m}$
+B. $15\text{ m}$
+C. $18\text{ m}$
+D. $14\text{ m}$
+2. Để đo khoảng cách giữa hai điểm $A$ và $B$ ở hai bên một hồ nước, em dựng các mốc phụ và tạo ra tam giác $ABC$ đồng dạng với tam giác nhỏ $ADE$ mà em đo được. Nếu tỉ số đồng dạng là $3$, cạnh $AD$ đo được $5\text{ m}$ thì khoảng cách $AB$ là bao nhiêu?
+A. $15\text{ m}$
+B. $20\text{ m}$
+C. $10\text{ m}$
+D. $25\text{ m}$
+3. Em dùng định lí Pythagore để tính khoảng cách từ chân thang đến tường. Biết chiều dài chiếc thang là $5\text{ m}$ và chân thang đặt cách tường $3\text{ m}$. Chiều cao bức tường mà thang chạm tới là bao nhiêu?
+A. $4\text{ m}$
+B. $3\text{ m}$
+C. $2\text{ m}$
+D. $5\text{ m}$
+4. Khi ứng dụng định lí Thalès để đo chiều cao một cái cây, em cần đo những yếu tố nào trước tiên trên thực tế?
+A. Đo chiều cao cây và chiều rộng gốc cây
+B. Đo chiều dài bóng của cây và bóng của cọc
+C. Đo khoảng cách từ em đứng đến gốc cây
+D. Đo góc nghiêng của thân cây so với mặt đất
+5. Hai điểm $A$, $B$ nằm hai phía ao. $D$, $E$ là trung điểm của $CA$, $CB$ và $DE=18$ m. Khoảng cách $AB$ là bao nhiêu?
+A. $9$ m
+B. $36$ m
+C. $54$ m
+D. $18$ m
+6. Từ $A$ đi $60$ m về phía đông tới $C$, rồi đi $80$ m về phía bắc tới $B$ (đường đi vuông góc). Khoảng cách thẳng $AB$ là bao nhiêu?
+A. $140$ m
+B. $20$ m
+C. $100$ m
+D. $70$ m
+

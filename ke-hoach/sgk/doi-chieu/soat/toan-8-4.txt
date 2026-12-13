@@ -1,0 +1,426 @@
+### toan-8-2-lesson-38 (Toán 8: Hình chóp tam giác đều)
+## Mục tiêu
+- Nhận biết được hình chóp tam giác đều và các yếu tố cơ bản của nó.
+- Tính được diện tích xung quanh và thể tích của hình chóp tam giác đều.
+
+## Kiến thức cần nhớ
+Em hãy quan sát một khung đèn trang trí hình chóp trên bàn học để thấy các mặt bên đều là hình tam giác. Hình chóp tam giác đều là hình có đáy là một tam giác đều và ba mặt bên là các hình tam giác cân bằng nhau có chung một đỉnh. Đỉnh chung này gọi là đỉnh của hình chóp. Các cạnh đáy bằng nhau và các cạnh bên cũng bằng nhau. Đường cao là đoạn thẳng vuông góc kẻ từ đỉnh xuống tâm của mặt đáy.
+
+- Đáy: Tam giác đều.
+- Mặt bên: Ba tam giác cân chung đỉnh.
+- Diện tích xung quanh: Bằng tổng diện tích của ba mặt bên.
+- Thể tích: $V = \frac{1}{3} \cdot S \cdot h$ với $S$ là diện tích đáy và $h$ là chiều cao.
+**Tạo lập hình chóp từ hình trải.** Vẽ trên giấy cứng một tam giác đều làm đáy, rồi vẽ ba tam giác cân bằng nhau, mỗi tam giác có một cạnh trùng với một cạnh đáy. Cắt theo đường viền ngoài, gấp theo các cạnh của đáy rồi ghép ba cạnh bên với nhau, dán lại. Với hình chóp tứ giác đều, hình trải gồm một hình vuông và bốn tam giác cân.
+
+**Bảng đếm các yếu tố.**
+- Chóp tam giác đều: 4 đỉnh, 6 cạnh, 4 mặt (1 đáy, 3 mặt bên).
+- Chóp tứ giác đều: 5 đỉnh, 8 cạnh, 5 mặt (1 đáy, 4 mặt bên).
+- Với hai hình này, $\text{đỉnh}-\text{cạnh}+\text{mặt}=2$: $4-6+4=2$ và $5-8+5=2$.
+
+**Trung đoạn.** Đường cao của mỗi mặt bên kẻ từ đỉnh chóp gọi là trung đoạn. Diện tích xung quanh bằng nửa chu vi đáy nhân trung đoạn.
+
+**Hoạt động đo đồ vật.** Chọn một đồ vật dạng chóp (mô hình, mái nhà) và một đồ vật dạng lăng trụ đứng (hộp quà). Đo các kích thước cần thiết, tính diện tích xung quanh và thể tích bằng công thức, rồi đối chiếu bằng cách đổ cát hoặc nước. Một hình chóp có cùng đáy và cùng chiều cao với một lăng trụ có thể tích bằng $\frac13$ thể tích lăng trụ đó, vì vậy đổ đầy chóp ba lần thì vừa đầy lăng trụ.
+
+## Ví dụ
+**Ví dụ 1.** Tính diện tích xung quanh của hình chóp tam giác đều có độ dài cạnh đáy bằng $5\text{ cm}$ và chiều cao của mặt bên xuất phát từ đỉnh là $6\text{ cm}$.
+Bước 1. Tính chu vi đáy bằng cách lấy độ dài cạnh đáy nhân với ba: $5 \cdot 3 = 15\text{ cm}$.
+Bước 2. Tính diện tích xung quanh bằng nửa tích của chu vi đáy với chiều cao mặt bên: $S_{xq} = \frac{1}{2} \cdot 15 \cdot 6 = 45\text{ cm}^2$.
+**Ví dụ 2.** Hình chóp tam giác đều có đáy là tam giác đều cạnh $6$ cm, chiều cao $9$ cm. Tính thể tích.
+- Diện tích đáy: $S=\frac{6^2\sqrt3}4=9\sqrt3\approx15,6$ cm$^2$.
+- Thể tích: $V=\frac13\cdot9\sqrt3\cdot9=27\sqrt3\approx46,8$ cm$^3$.
+**Ví dụ 3 (đo lăng trụ).** Hộp hình lăng trụ đứng, đáy là tam giác vuông có hai cạnh góc vuông $3$ cm và $4$ cm (cạnh huyền $5$ cm), chiều cao hộp $10$ cm.
+- Diện tích đáy: $\frac12\cdot3\cdot4=6$ cm$^2$. Thể tích: $6\cdot10=60$ cm$^3$.
+- Diện tích xung quanh: chu vi đáy nhân chiều cao $=(3+4+5)\cdot10=120$ cm$^2$.
+
+## Dễ nhầm
+- Nhầm lẫn giữa chiều cao của hình chóp và chiều cao của mặt bên khi tính diện tích xung quanh.
+
+## Tóm tắt
+- Hình chóp tam giác đều có đáy là tam giác đều và ba mặt bên là tam giác cân.
+- Diện tích xung quanh tính bằng nửa tích chu vi đáy và chiều cao mặt bên.
+
+CÂU HỎI
+1. Một hình chóp tam giác đều có diện tích đáy là $12\text{ cm}^2$ và chiều cao là $9\text{ cm}$. Thể tích của hình chóp đó là bao nhiêu?
+A. Thể tích bằng $36\text{ cm}^3$ vì lấy một phần ba tích của diện tích đáy và chiều cao.
+B. Thể tích bằng $108\text{ cm}^3$ vì lấy diện tích đáy nhân trực tiếp với chiều cao.
+C. Thể tích bằng $54\text{ cm}^3$ vì lấy diện tích đáy nhân với chiều cao rồi chia đôi.
+D. Thể tích bằng $18\text{ cm}^3$ vì lấy tích của diện tích đáy và chiều cao chia bốn.
+2. Đáy của hình chóp tam giác đều là hình gì?
+A. Tam giác đều có ba cạnh bằng nhau và ba góc bằng nhau.
+B. Tam giác cân có hai cạnh bên bằng nhau và hai góc ở đáy bằng nhau.
+C. Tam giác vuông có một góc bằng chín mươi độ.
+D. Tam giác nhọn có ba góc đều nhỏ hơn chín mươi độ.
+3. Số mặt bên của một hình chóp tam giác đều là bao nhiêu?
+A. Có năm mặt bên vì hình chóp có nhiều mặt xung quanh.
+B. Có bốn mặt bên vì đáy là tam giác nên có bốn mặt tất cả.
+C. Có ba mặt bên là ba hình tam giác cân chung một đỉnh.
+D. Có hai mặt bên đối diện nhau qua cạnh đáy của hình chóp.
+4. Công thức tính diện tích xung quanh của hình chóp tam giác đều là gì?
+A. Bằng tích của chu vi đáy với chiều cao mặt bên rồi nhân đôi.
+B. Bằng nửa tích của chu vi đáy với chiều cao của mặt bên.
+C. Bằng tổng diện tích của ba mặt đáy và một mặt bên.
+D. Bằng tích của diện tích đáy với chiều cao của hình chóp.
+5. Hình chóp tứ giác đều có bao nhiêu cạnh?
+A. $4$
+B. $5$
+C. $6$
+D. $8$
+6. Hình lăng trụ đứng có đáy là tam giác vuông với hai cạnh góc vuông $3$ cm và $4$ cm, chiều cao $10$ cm. Thể tích là bao nhiêu?
+A. $30$ cm$^3$
+B. $60$ cm$^3$
+C. $120$ cm$^3$
+D. $12$ cm$^3$
+
+### toan-8-2-lesson-39 (Toán 8: Hình chóp tứ giác đều)
+## Mục tiêu
+- Nhận biết được hình chóp tứ giác đều và các yếu tố cơ bản của nó.
+- Tính được diện tích xung quanh và thể tích của hình chóp tứ giác đều.
+
+## Kiến thức cần nhớ
+Em hãy quan sát chiếc đèn lồng hình chóp thường thấy trong dịp Trung thu để hiểu về hình chóp tứ giác đều. Hình chóp tứ giác đều có mặt đáy là hình vuông và các mặt bên là những hình tam giác cân có chung một đỉnh. Đỉnh chung này gọi là đỉnh của hình chóp. Các cạnh bên bằng nhau và các cạnh đáy cũng bằng nhau. Đoạn thẳng nối từ đỉnh vuông góc xuống mặt đáy gọi là đường cao của hình chóp. Độ dài đường cao của mặt bên xuất phát từ đỉnh được gọi là trung đoạn. Diện tích xung quanh của hình chóp tứ giác đều bằng nửa tích của chu vi đáy với trung đoạn. Thể tích của hình chóp tứ giác đều bằng một phần ba tích của diện tích đáy nhân với chiều cao. Công thức tính thể tích là $V = \frac{1}{3} \cdot S \cdot h$, trong đó $S$ là diện tích đáy và $h$ là chiều cao. Công thức tính diện tích xung quanh là $S_{xq} = p \cdot d$, trong đó $p$ là nửa chu vi đáy và $d$ là độ dài trung đoạn.
+**Tính trung đoạn.** Gọi $a$ là cạnh đáy, $h$ là chiều cao chóp, $l$ là cạnh bên và $d$ là trung đoạn. Trung đoạn là đường cao của mặt bên cân, hạ xuống cạnh đáy tại trung điểm của cạnh đó.
+- Từ cạnh bên: $d^2=l^2-\left(\frac a2\right)^2$.
+- Từ chiều cao: $d^2=h^2+\left(\frac a2\right)^2$.
+Cả hai đều dùng định lí Pythagore trong tam giác vuông.
+
+**Quy trình giải bài thực tế.** Xác định hình, tìm đại lượng còn thiếu (thường là trung đoạn), rồi áp dụng $S_{xq}=p\cdot d$ và $V=\frac13Sh$. Chú ý đơn vị. Bài toán vải bạt, mái nhà thường chỉ tính các mặt bên, không tính đáy.
+
+## Ví dụ
+**Ví dụ 1.** Tính thể tích của một hình chóp tứ giác đều có diện tích đáy bằng $16\text{ cm}^2$ và chiều cao bằng $9\text{ cm}$.
+Bước 1. Áp dụng công thức tính thể tích hình chóp tứ giác đều là $V = \frac{1}{3} \cdot S \cdot h$.
+Bước 2. Thay số vào công thức ta được $V = \frac{1}{3} \cdot 16 \cdot 9 = 48\text{ cm}^3$.
+**Ví dụ 2.** Lều bạt hình chóp tứ giác đều, đáy vuông cạnh $6$ m, cạnh bên $5$ m. Tính diện tích bạt phủ bốn mặt bên.
+- Trung đoạn: $d=\sqrt{5^2-3^2}=\sqrt{16}=4$ m.
+- Nửa chu vi đáy $p=\frac{4\cdot6}2=12$ m. Diện tích: $S_{xq}=12\cdot4=48$ m$^2$.
+**Ví dụ 3.** Mô hình kim tự tháp có đáy vuông cạnh $10$ cm, chiều cao $12$ cm. Tính thể tích và diện tích xung quanh.
+- Thể tích: $V=\frac13\cdot10^2\cdot12=400$ cm$^3$.
+- Trung đoạn: $d=\sqrt{12^2+5^2}=\sqrt{169}=13$ cm.
+- Nửa chu vi đáy $p=20$ cm. Diện tích xung quanh: $S_{xq}=20\cdot13=260$ cm$^2$.
+
+## Dễ nhầm
+- Nhầm lẫn giữa chiều cao của hình chóp và trung đoạn của mặt bên.
+- Quên nhân với hệ số một phần ba khi tính thể tích khối chóp.
+
+## Tóm tắt
+- Hình chóp tứ giác đều có đáy là hình vuông và các mặt bên là tam giác cân.
+- Diện tích xung quanh bằng nửa chu vi đáy nhân trung đoạn.
+- Thể tích bằng một phần ba diện tích đáy nhân chiều cao.
+
+CÂU HỎI
+1. Hình chóp tứ giác đều có mặt đáy là hình gì?
+A. Tam giác đều.
+B. Hình vuông.
+C. Hình chữ nhật.
+D. Hình thoi.
+2. Công thức tính thể tích của hình chóp tứ giác đều là gì với $S$ là diện tích đáy và $h$ là chiều cao?
+A. $V = S \cdot h$
+B. $V = \frac{1}{2} \cdot S \cdot h$
+C. $V = \frac{1}{3} \cdot S \cdot h$
+D. $V = \frac{1}{6} \cdot S \cdot h$
+3. Một hình chóp tứ giác đều có chu vi đáy bằng $20\text{ cm}$ và trung đoạn bằng $6\text{ cm}$. Diện tích xung quanh của hình chóp đó là bao nhiêu?
+A. $120\text{ cm}^2$
+B. $60\text{ cm}^2$
+C. $240\text{ cm}^2$
+D. $30\text{ cm}^2$
+4. Phát biểu nào sau đây đúng khi nói về các mặt bên của hình chóp tứ giác đều?
+A. Các mặt bên là hình chữ nhật bằng nhau.
+B. Các mặt bên là tam giác đều bằng nhau.
+C. Các mặt bên là tam giác vuông bằng nhau.
+D. Các mặt bên là tam giác cân bằng nhau.
+5. Chóp tứ giác đều có cạnh đáy $6$ m và cạnh bên $5$ m. Trung đoạn bằng bao nhiêu?
+A. $4$ m
+B. $3$ m
+C. $5$ m
+D. $\sqrt{34}$ m
+6. Mô hình kim tự tháp có đáy vuông cạnh $10$ cm, chiều cao $12$ cm. Diện tích xung quanh bằng bao nhiêu?
+A. $130$ cm$^2$
+B. $200$ cm$^2$
+C. $260$ cm$^2$
+D. $400$ cm$^2$
+
+### toan-8-2-item-033 (Toán 8: Một vài ứng dụng của hàm số bậc nhất trong tài chính)
+## Mục tiêu
+- Hiểu cách dùng hàm số bậc nhất để giải quyết các bài toán tài chính thực tế.
+- Biết cách tính toán chi phí và lợi nhuận đơn giản dựa vào công thức hàm số.
+
+## Kiến thức cần nhớ
+Khi em đi mua sắm hoặc tính tiền điện nước, số tiền em phải trả thường thay đổi theo số lượng hàng hóa hay dịch vụ em sử dụng. 
+
+- Hàm số bậc nhất có dạng $y = ax + b$ với $a$ khác $0$.
+- Trong bài toán tài chính, $x$ thường là số lượng sản phẩm hoặc thời gian, $y$ là tổng số tiền cần thanh toán.
+- Hệ số $a$ là chi phí cho một đơn vị, còn $b$ là chi phí cố định ban đầu.
+**Chuyển động đều.** Một vật chuyển động đều với vận tốc $v$ (km/h). Nếu lúc bắt đầu tính giờ vật đã ở cách gốc $s_0$ km thì quãng đường tính từ gốc sau $t$ giờ là $s=vt+s_0$. Đây là hàm số bậc nhất của $t$, với $a=v$ và $b=s_0$.
+
+**Vẽ và đọc đồ thị.** Lập bảng giá trị, chẳng hạn $t=0$ và $t=1$, vẽ hai điểm rồi nối thành đường thẳng. Điểm cắt trục tung cho biết vị trí lúc bắt đầu. Đường thẳng càng dốc thì vận tốc càng lớn. Hai đường cắt nhau tại điểm có hoành độ là thời điểm hai vật cùng ở một vị trí.
+
+**Điều kiện.** Thời gian $t\ge0$, nên đồ thị chỉ là một tia hoặc một phần đường thẳng.
+
+## Ví dụ
+**Ví dụ 1.** Một cửa hàng bán áo khoác tính giá tiền một chiếc áo là $200$ nghìn đồng và phí vận chuyển là $30$ nghìn đồng cho mỗi đơn hàng. Tính tổng số tiền $y$ (nghìn đồng) phải trả khi mua $x$ chiếc áo trong một đơn hàng.
+Bước 1. Xác định chi phí cố định là $b = 30$ và giá tiền biến đổi theo số lượng áo là $200x$.
+Bước 2. Lập công thức hàm số bậc nhất biểu diễn tổng số tiền là $y = 200x + 30$.
+**Ví dụ 2.** Một xe máy ở vị trí cách điểm gốc $10$ km, chạy với vận tốc $40$ km/h. Lập công thức $s$ theo $t$, vẽ đồ thị và đọc kết quả.
+- Công thức: $s=40t+10$. Bảng giá trị: $t=0$ cho $s=10$; $t=1$ cho $s=50$.
+- Nối hai điểm $(0;10)$ và $(1;50)$ thành tia. Tại $t=2$ thì $s=40\cdot2+10=90$ km.
+- Khi $s=130$: $40t+10=130$ suy ra $t=3$ giờ.
+**Ví dụ 3.** An đi xe đạp từ gốc với vận tốc $15$ km/h. Bình đã ở cách gốc $6$ km và đi cùng chiều với vận tốc $9$ km/h, cùng lúc xuất phát. Khi nào An đuổi kịp Bình?
+- An: $s=15t$. Bình: $s=9t+6$.
+- Gặp nhau khi $15t=9t+6$, suy ra $6t=6$, $t=1$ giờ. Vị trí gặp là $s=15$ km.
+- Trên đồ thị, hai đường thẳng cắt nhau tại điểm $(1;15)$.
+
+## Dễ nhầm
+- Nhầm lẫn giữa chi phí cố định ban đầu với chi phí tính trên từng đơn vị sản phẩm.
+- Quên điều kiện hệ số $a$ phải khác $0$ khi xác định hàm số bậc nhất.
+
+## Tóm tắt
+- Hàm số bậc nhất trong tài chính giúp biểu diễn mối quan hệ giữa tổng chi phí và số lượng tiêu dùng.
+- Công thức tổng quát có dạng $y = ax + b$.
+
+CÂU HỎI
+1. Một gói cước internet tính phí thuê bao hàng tháng là $150$ nghìn đồng và cước sử dụng thêm là $5$ nghìn đồng cho mỗi giờ vượt định mức. Gọi $x$ là số giờ vượt định mức và $y$ là tổng số tiền cước trong tháng. Công thức biểu diễn $y$ theo $x$ là gì?
+A. $y = 5x + 150$
+B. $y = 150x + 5$
+C. $y = 155x$
+D. $y = 150 - 5x$
+2. Cửa hàng cho thuê xe đạp tính phí dịch vụ gồm $40$ nghìn đồng tiền đặt cọc và $30$ nghìn đồng cho mỗi giờ thuê. Nếu em thuê xe trong $x$ giờ, tổng số tiền $y$ (nghìn đồng) cần trả được tính bằng công thức nào?
+A. $y = 40x + 30$
+B. $y = 70x$
+C. $y = 30x + 40$
+D. $y = 40 - 30x$
+3. Một người thợ mộc nhận làm bàn với giá $500$ nghìn đồng một cái và chi phí mua dụng cụ ban đầu là $200$ nghìn đồng. Tổng chi phí $y$ khi làm $x$ cái bàn được tính theo hàm số nào?
+A. $y = 200x + 500$
+B. $y = 500x + 200$
+C. $y = 700x$
+D. $y = 500x - 200$
+4. Một công ty taxi thu phí mở cửa là $20$ nghìn đồng cho kilômét đầu tiên và $12$ nghìn đồng cho mỗi kilômét tiếp theo. Tổng số tiền cước $y$ cho quãng đường $x$ kilômét (với $x$ lớn hơn hoặc bằng một) được tính bằng biểu thức nào?
+A. $y = 12x + 20$
+B. $y = 32x$
+C. $y = 12x + 8$
+D. $y = 20x + 12$
+5. Một xe có $s=40t+10$ ($s$ tính bằng km, $t$ tính bằng giờ). Sau $2$ giờ, xe ở vị trí nào?
+A. $50$ km
+B. $80$ km
+C. $100$ km
+D. $90$ km
+6. An có $s=15t$ và Bình có $s=9t+6$ (km, giờ). Hai bạn gặp nhau sau bao lâu?
+A. $2$ giờ
+B. $1$ giờ
+C. $6$ giờ
+D. $0,5$ giờ
+
+### toan-8-2-item-034 (Toán 8: Ứng dụng định lí Thalès, định lí Pythagore và tam giác đồng dạng để đo chiều cao, khoảng cách)
+## Mục tiêu
+- Vận dụng định lí Thalès, định lí Pythagore và tam giác đồng dạng để giải quyết bài toán thực tế.
+- Rèn luyện kỹ năng đo đạc và tính toán khoảng cách không thể đo trực tiếp.
+
+## Kiến thức cần nhớ
+Em muốn tính chiều cao của một cái cây lớn mà không thể trèo lên đỉnh để đo trực tiếp thì phải làm thế nào? Em có thể áp dụng các kiến thức hình học đã học như định lí Thalès, định lí Pythagore và các trường hợp đồng dạng của tam giác để tính toán gián tiếp thông qua bóng nắng hoặc các dụng cụ đo đạc đơn giản ngoài trời.
+
+- Đo chiều cao bằng bóng nắng: Dựa vào tỉ số đồng dạng giữa tam giác tạo bởi cây với bóng của nó và tam giác tạo bởi một cái cọc với bóng của cọc ở cùng một thời điểm trong ngày.
+- Đo khoảng cách bằng tam giác đồng dạng: Tạo ra các tam giác đồng dạng có chứa đoạn thẳng cần tính và các đoạn thẳng dễ đo đạc.
+- Đo chiều cao bằng dụng cụ phản chiếu hoặc thước ngắm: Sử dụng tính chất của tam giác đồng dạng để tính chiều cao của vật thể cao lớn.
+**Đo khoảng cách qua ao, qua hồ.** Muốn tìm $AB$ khi giữa $A$ và $B$ là ao. Chọn điểm $C$ trên đất liền để đo được $CA$ và $CB$. Lấy $D$ trên $CA$ và $E$ trên $CB$ sao cho $\frac{CD}{CA}=\frac{CE}{CB}=\frac1k$ (ví dụ lấy trung điểm). Hai tam giác $CDE$ và $CAB$ đồng dạng theo tỉ số $\frac1k$, nên $AB=k\cdot DE$. Đoạn $DE$ nằm trên đất liền nên đo được.
+
+**Đo bề rộng sông.** Gọi $B$ là một cây ở bờ bên kia, $A$ là điểm đối diện bên này. Kẻ $AC$ dọc bờ vuông góc với $AB$. Chọn $D$ trên $AC$, đóng cọc $E$ sao cho $CE\perp AC$ và $B,D,E$ thẳng hàng. Hai tam giác vuông $ABD$ và $CED$ đồng dạng (hai góc nhọn đối đỉnh bằng nhau), suy ra $\frac{AB}{CE}=\frac{AD}{CD}$.
+
+**Dùng định lí Pythagore.** Khi có thể đi theo hai hướng vuông góc, khoảng cách thẳng giữa hai điểm là cạnh huyền của tam giác vuông.
+
+## Ví dụ
+**Ví dụ 1.** Em muốn đo chiều cao $h$ của một cột đèn. Tại cùng một thời điểm, một cái cọc dài $1,5\text{ m}$ cắm vuông góc với mặt đất có bóng dài $1\text{ m}$, còn bóng của cột đèn dài $4\text{ m}$. Tính chiều cao của cột đèn.
+Bước 1. Xác định tỉ số đồng dạng giữa tam giác tạo bởi cột đèn và tam giác tạo bởi cái cọc dựa vào ánh sáng mặt trời.
+Bước 2. Lập tỉ lệ thức $h / 4 = 1,5 / 1$ rồi tính ra $h = 6\text{ m}$.
+**Ví dụ 2.** Hai điểm $A$ và $B$ nằm hai phía một ao. Chọn $C$ ngoài ao, $D$ là trung điểm $CA$, $E$ là trung điểm $CB$. Đo được $DE=22$ m. Tính $AB$.
+- $\frac{CD}{CA}=\frac{CE}{CB}=\frac12$ và góc $C$ chung nên $\triangle CDE\backsim\triangle CAB$ theo tỉ số $\frac12$.
+- Vậy $AB=2\cdot DE=2\cdot22=44$ m.
+**Ví dụ 3.** Đo bề rộng sông theo cách trên. Biết $AD=20$ m, $DC=10$ m, $CE=15$ m. Tính $AB$.
+- $\triangle ABD\backsim\triangle CED$ nên $\frac{AB}{CE}=\frac{AD}{CD}$, tức $\frac{AB}{15}=\frac{20}{10}=2$.
+- Suy ra $AB=30$ m.
+**Ví dụ 4.** Từ $A$ đi thẳng về phía đông $60$ m tới $C$, rẽ vuông góc về phía bắc $80$ m tới $B$. Khoảng cách $AB$ qua ao bằng bao nhiêu?
+- Tam giác $ACB$ vuông tại $C$: $AB^2=60^2+80^2=3600+6400=10000$.
+- Vậy $AB=100$ m.
+
+## Dễ nhầm
+- Quên đổi các đại lượng về cùng một đơn vị đo trước khi tính toán.
+- Nhầm lẫn các cạnh tương ứng của hai tam giác đồng dạng.
+
+## Tóm tắt
+- Sử dụng tam giác đồng dạng để đo chiều cao và khoảng cách thực tế.
+- Cần đo đạc chính xác các đoạn thẳng phụ trợ để áp dụng vào công thức tính.
+
+CÂU HỎI
+1. Em dùng một cái cọc cao $2\text{ m}$ cắm vuông góc xuống đất, bóng của cọc dài $1,5\text{ m}$. Cùng lúc đó, bóng của tòa nhà dài $12\text{ m}$. Chiều cao của tòa nhà là bao nhiêu?
+A. $16\text{ m}$
+B. $15\text{ m}$
+C. $18\text{ m}$
+D. $14\text{ m}$
+2. Để đo khoảng cách giữa hai điểm $A$ và $B$ ở hai bên một hồ nước, em dựng các mốc phụ và tạo ra tam giác $ABC$ đồng dạng với tam giác nhỏ $ADE$ mà em đo được. Nếu tỉ số đồng dạng là $3$, cạnh $AD$ đo được $5\text{ m}$ thì khoảng cách $AB$ là bao nhiêu?
+A. $15\text{ m}$
+B. $20\text{ m}$
+C. $10\text{ m}$
+D. $25\text{ m}$
+3. Em dùng định lí Pythagore để tính khoảng cách từ chân thang đến tường. Biết chiều dài chiếc thang là $5\text{ m}$ và chân thang đặt cách tường $3\text{ m}$. Chiều cao bức tường mà thang chạm tới là bao nhiêu?
+A. $4\text{ m}$
+B. $3\text{ m}$
+C. $2\text{ m}$
+D. $5\text{ m}$
+4. Khi ứng dụng định lí Thalès để đo chiều cao một cái cây, em cần đo những yếu tố nào trước tiên trên thực tế?
+A. Đo chiều cao cây và chiều rộng gốc cây
+B. Đo chiều dài bóng của cây và bóng của cọc
+C. Đo khoảng cách từ em đứng đến gốc cây
+D. Đo góc nghiêng của thân cây so với mặt đất
+5. Hai điểm $A$, $B$ nằm hai phía ao. $D$, $E$ là trung điểm của $CA$, $CB$ và $DE=18$ m. Khoảng cách $AB$ là bao nhiêu?
+A. $9$ m
+B. $36$ m
+C. $54$ m
+D. $18$ m
+6. Từ $A$ đi $60$ m về phía đông tới $C$, rồi đi $80$ m về phía bắc tới $B$ (đường đi vuông góc). Khoảng cách thẳng $AB$ là bao nhiêu?
+A. $140$ m
+B. $20$ m
+C. $100$ m
+D. $70$ m
+
+### toan-8-2-item-035 (Toán 8: Thực hành tính toán trên phân thức đại số và vẽ đồ thị hàm số với phần mềm GeoGebra)
+## Mục tiêu
+- Biết cách sử dụng phần mềm GeoGebra để tính toán trên phân thức đại số nhanh chóng và chính xác.
+- Thành thạo các bước vẽ đồ thị hàm số trên mặt phẳng tọa độ bằng phần mềm GeoGebra.
+
+## Kiến thức cần nhớ
+Em muốn kiểm tra kết quả rút gọn phân thức hoặc xem hình dáng đồ thị hàm số mà tính tay thấy khó thì làm thế nào. Phần mềm GeoGebra sẽ là trợ thủ đắc lực giúp em học tốt môn toán.
+
+- Phần mềm GeoGebra hỗ trợ tính toán đại số bao gồm cộng, trừ, nhân, chia các phân thức đại số trong cửa sổ CAS hoặc thanh nhập lệnh.
+- Khi làm việc với phân thức, em cần nhập đúng các biểu thức tử và mẫu nằm trong dấu ngoặc để phần mềm hiểu đúng thứ tự ưu tiên của phép toán.
+- Để vẽ đồ thị hàm số, em chỉ cần gõ công thức hàm số vào ô nhập lệnh, ví dụ gõ $y = 2x + 3$, phần mềm sẽ tự động vẽ đường thẳng tương ứng trên mặt phẳng tọa độ.
+- Em có thể thay đổi màu sắc, nhãn tên của đồ thị hoặc ẩn hiện các đối tượng bằng cách nháy chuột phải vào đối tượng đó và chọn thuộc tính.
+**Lệnh thường dùng.**
+- Trong cửa sổ CAS, gõ phân thức có ngoặc, chẳng hạn $(x^2-4)/(x-2)$, rồi dùng lệnh Simplify để rút gọn, Factor để phân tích thành nhân tử, Solve để giải phương trình.
+- Với tổng hai phân thức, gõ $1/x+1/(x+1)$ rồi chọn Simplify để nhận dạng một phân thức gọn.
+- Vẽ đồ thị: gõ trực tiếp $y=2x-1$ vào ô nhập lệnh.
+
+**Quan sát nhiều đồ thị.** Có thể vẽ hai hàm số cùng lúc, mỗi hàm một màu, rồi dùng công cụ Giao điểm hoặc lệnh Intersect để tìm giao điểm.
+
+**Thanh trượt.** Tạo hai thanh trượt $a$ và $b$, rồi vẽ $y=ax+b$. Kéo thanh trượt để thấy $a$ làm đường thẳng dốc lên hay xuống, còn $b$ làm đường thẳng cắt trục tung ở đâu.
+
+**Chú ý.** Phần mềm không thay cho việc hiểu bài. Luôn kiểm tra điều kiện xác định, chẳng hạn $x\ne2$ khi mẫu là $x-2$.
+
+## Ví dụ
+**Ví dụ 1.** Tính toán giá trị và rút gọn phân thức $\frac{x^2 - 4}{x - 2}$ bằng phần mềm GeoGebra.
+Bước 1. Mở phần mềm GeoGebra, chọn chế độ CAS để làm việc với tính toán đại số.
+Bước 2. Nhập biểu thức $(x^2 - 4) / (x - 2)$ vào dòng lệnh và nhấn phím Enter để nhận kết quả rút gọn là $x + 2$.
+**Ví dụ 2.** Vẽ đồ thị $y=2x-1$ và $y=-x+3$ rồi tìm giao điểm.
+- Gõ lần lượt hai công thức vào ô nhập lệnh; phần mềm vẽ hai đường thẳng.
+- Dùng công cụ Giao điểm nháy lên hai đường. Kiểm tra bằng tay: $2x-1=-x+3$ suy ra $3x=4$, $x=\frac43$, rồi $y=2\cdot\frac43-1=\frac53$. Giao điểm là $\left(\frac43;\frac53\right)$.
+**Ví dụ 3.** Cộng hai phân thức $\frac1x+\frac1{x+1}$ bằng CAS.
+- Nhập $1/x+1/(x+1)$ và chọn Simplify, được dạng gọn tương đương $\frac{2x+1}{x(x+1)}$.
+- Kiểm tra tay: quy đồng được $\frac{(x+1)+x}{x(x+1)}=\frac{2x+1}{x(x+1)}$. Điều kiện $x\ne0$ và $x\ne-1$.
+
+## Dễ nhầm
+- Quên đặt dấu ngoặc cho tử thức hoặc mẫu thức khiến phần mềm hiểu sai đề bài.
+- Nhầm lẫn giữa chế độ tính toán đại số CAS và chế độ hình học cơ bản.
+
+## Tóm tắt
+- Phần mềm GeoGebra giúp tính toán phân thức đại số và vẽ đồ thị hàm số trực quan.
+- Nhập đúng công thức vào thanh nhập lệnh để nhận kết quả chính xác.
+
+CÂU HỎI
+1. Khi em muốn vẽ đồ thị hàm số bậc nhất $y = -3x + 1$ bằng phần mềm GeoGebra, em cần thực hiện thao tác nào là đúng nhất?
+A. Nháy chuột chọn biểu tượng hình tròn rồi dùng chuột vẽ một đường cong bất kì trên màn hình.
+B. Nhập trực tiếp biểu thức $y = -3x + 1$ vào ô nhập lệnh ở phía dưới hoặc phía trên giao diện.
+C. Mở bảng tính toán xác suất rồi gõ công thức hàm số vào các ô tính toán theo dạng bảng.
+D. Vào mục cài đặt hệ thống rồi chọn lệnh tạo đường thẳng qua hai điểm cho trước trên trục số.
+2. Để phần mềm GeoGebra hiểu đúng biểu thức phân thức đại số dạng $\frac{x + 1}{x - 2}$ khi em nhập vào máy tính, em cần chú ý điều gì về cách viết?
+A. Phải viết tử thức và mẫu thức liền nhau mà không cần dùng bất kì dấu ngoặc nào để phân cách.
+B. Phải đặt cả tử thức và mẫu thức trong dấu ngoặc tròn, ngăn cách bởi dấu gạch chéo cho phép chia.
+C. Phải viết mẫu thức trước rồi mới đặt dấu chia và viết tử thức ở phía sau cùng của dòng lệnh.
+D. Phải dùng dấu cộng ở giữa tử và mẫu để phần mềm tự động nhận diện đó là một phân thức.
+3. Trong phần mềm GeoGebra, chế độ nào sau đây chuyên dùng để thực hiện các phép tính toán đại số như rút gọn phân thức hay giải phương trình?
+A. Chế độ hình học không gian 3D.
+B. Chế độ tính toán đại số CAS.
+C. Chế độ bảng tính xác suất thống kê.
+D. Chế độ vẽ đồ thị hàm số lượng giác.
+4. Sau khi em đã nhập công thức hàm số vào ô nhập lệnh của GeoGebra và nhấn phím Enter, điều gì sẽ xuất hiện trên màn hình chính?
+A. Một bảng số liệu thống kê chi tiết gồm hàng trăm giá trị của biến số x và y.
+B. Đồ thị của hàm số được vẽ tự động và chính xác trên mặt phẳng tọa độ.
+C. Một đoạn văn bản mô tả bằng lời về tính đồng biến và nghịch biến của hàm số.
+D. Danh sách các nghiệm nguyên của phương trình gắn liền với hàm số đó.
+5. Đồ thị của $y=2x-1$ và $y=-x+3$ cắt nhau tại điểm nào?
+A. $\left(\frac43;\frac53\right)$
+B. $(1;1)$
+C. $(2;1)$
+D. $(4;3)$
+6. Khi dùng GeoGebra vẽ $y=ax+b$ bằng thanh trượt, thay đổi $b$ sẽ làm đường thẳng thay đổi thế nào?
+A. Đổi độ dốc của đường thẳng
+B. Biến đường thẳng thành parabol
+C. Dịch đường thẳng lên hoặc xuống, đổi điểm cắt trục tung
+D. Xoá đường thẳng
+
+### toan-8-2-item-036 (Toán 8: Mô tả thí nghiệm ngẫu nhiên với phần mềm Excel)
+## Mục tiêu
+- Biết cách sử dụng phần mềm Excel để mô tả và thực hiện các thí nghiệm ngẫu nhiên đơn giản.
+- Hiểu cách tạo số ngẫu nhiên trong Excel để giải quyết các bài toán xác suất thực tế.
+
+## Kiến thức cần nhớ
+Khi em muốn tung một đồng xu hoặc gieo một con xúc xắc trên máy tính để làm bài tập xác suất, em có thể dùng phần mềm Excel rất nhanh chóng.
+
+- Hàm RAND() trong Excel giúp em tạo ra các số ngẫu nhiên lớn hơn hoặc bằng $0$ và nhỏ hơn $1$.
+- Hàm RANDBETWEEN(bottom, top) giúp em tạo ra các số nguyên ngẫu nhiên nằm trong khoảng từ số dưới đến số trên.
+- Em có thể dùng tính năng Copy và Paste Value để cố định các số ngẫu nhiên vừa tạo ra mà không bị thay đổi mỗi khi tính toán lại.
+**Mô phỏng tung đồng xu.** Gõ =RANDBETWEEN(0,1) với quy ước 0 là sấp, 1 là ngửa. Kéo ô xuống 100 hàng để mô phỏng 100 lần tung.
+
+**Mô phỏng gieo xúc xắc.** Gõ =RANDBETWEEN(1,6). Với hai xúc xắc, tổng hai mặt là =RANDBETWEEN(1,6)+RANDBETWEEN(1,6).
+
+**Đếm và tính xác suất thực nghiệm.**
+- Đếm số lần xuất hiện một kết quả bằng hàm COUNTIF, ví dụ =COUNTIF(A1:A100,6).
+- Xác suất thực nghiệm bằng số lần kết quả xuất hiện chia cho tổng số lần thực hiện.
+- Số lần làm càng lớn thì xác suất thực nghiệm thường càng gần xác suất lí thuyết.
+
+**Lưu ý.** Mỗi lần bảng tính tính lại (bấm F9 hoặc sửa một ô) các số ngẫu nhiên đổi theo. Muốn giữ kết quả, copy rồi dán dưới dạng Paste Values.
+
+## Ví dụ
+**Ví dụ 1.** Em hãy mô phỏng việc gieo một con xúc xắc cân đối $6$ mặt bằng hàm trong Excel.
+Bước 1. Em mở bảng tính Excel và chọn một ô bất kỳ để nhập công thức.
+Bước 2. Em gõ vào ô đó công thức =RANDBETWEEN(1, 6) rồi nhấn phím Enter.
+**Ví dụ 2.** Gieo $100$ lần một xúc xắc, kết quả nằm ở cột A. Dùng =COUNTIF(A1:A100,6) được $15$. Tính xác suất thực nghiệm của biến cố "gieo được mặt 6".
+- Xác suất thực nghiệm là $\frac{15}{100}=0,15$.
+- Xác suất lí thuyết là $\frac16\approx0,167$. Hai số gần nhau; nếu gieo nhiều lần hơn thì thường gần hơn.
+**Ví dụ 3.** Mô phỏng tung hai đồng xu $50$ lần để tính xác suất hai đồng cùng ngửa.
+- Ở hai cột A và B gõ =RANDBETWEEN(0,1), kéo xuống 50 hàng.
+- Ở cột C gõ =A1*B1 và kéo xuống: kết quả 1 khi cả hai đều ngửa. Dùng =COUNTIF(C1:C50,1), chia cho $50$ để được xác suất thực nghiệm. Xác suất lí thuyết là $\frac14=0,25$.
+
+## Dễ nhầm
+- Nhầm lẫn giữa hàm RAND() tạo số thập phân từ $0$ đến dưới $1$ và hàm RANDBETWEEN tạo số nguyên trong khoảng cho trước.
+
+## Tóm tắt
+- Phần mềm Excel hỗ trợ tạo số ngẫu nhiên rất tiện lợi cho các thí nghiệm.
+- Dùng hàm RANDBETWEEN để mô phỏng các trò chơi như gieo xúc xắc hoặc tung đồng xu.
+
+CÂU HỎI
+1. Khi em muốn tạo ra một số nguyên ngẫu nhiên từ $1$ đến $6$ để mô phỏng việc gieo xúc xắc trong Excel, em sẽ dùng hàm nào sau đây?
+A. Hàm RANDBETWEEN(1, 6)
+B. Hàm RAND()nhân với sáu
+C. Hàm AVERAGE từ một đến sáu
+D. Hàm SUM của các số từ một đến sáu
+2. Công thức nào sau đây trong Excel tạo ra một số thập phân ngẫu nhiên lớn hơn hoặc bằng $0$ và nhỏ hơn $1$?
+A. Hàm RANDBETWEEN(0, 1)
+B. Hàm RAND()không có đối số
+C. Hàm MIN từ số không đến một
+D. Hàm MAX của khoảng không một
+3. Để đếm số lần xuất hiện của một kết quả cụ thể sau khi đã tạo bảng số liệu mô phỏng thí nghiệm ngẫu nhiên bằng Excel, em dùng hàm nào?
+A. Hàm tính tổng giá trị SUM
+B. Hàm đếm theo điều kiện COUNTIF
+C. Hàm sắp xếp dữ liệu là SORT
+D. Hàm tìm giá trị lớn nhất MAX
+4. Sau khi dùng hàm tạo số ngẫu nhiên trong Excel, nếu em bấm phím F9 thì điều gì sẽ xảy ra với các số ngẫu nhiên đó?
+A. Các số ngẫu nhiên đó sẽ tự động xóa sạch
+B. Các số ngẫu nhiên đó sẽ được tính toán và đổi mới
+C. Máy tính sẽ tắt nguồn và khởi động lại ngay lập tức
+D. Bảng tính sẽ tự động in ra máy in của phòng học
+5. Cột A chứa kết quả gieo xúc xắc ở các ô A1 đến A100. Công thức nào đếm số lần xuất hiện mặt 6?
+A. =RAND()
+B. =SUM(A1:A100)
+C. =COUNTIF(A1:A100,6)
+D. =RANDBETWEEN(1,6)
+6. Gieo $200$ lần, mặt 6 xuất hiện $30$ lần. Xác suất thực nghiệm của mặt 6 là bao nhiêu?
+A. $0,3$
+B. $6$
+C. $0,015$
+D. $0,15$

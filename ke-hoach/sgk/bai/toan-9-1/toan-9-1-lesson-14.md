@@ -1,7 +1,6 @@
 ---
 id: toan-9-1-lesson-14
 title: Cung và dây của một đường tròn
-checked: yes
 nguon: gemini
 timanh: circle arc chord math; geometry student studying
 images:

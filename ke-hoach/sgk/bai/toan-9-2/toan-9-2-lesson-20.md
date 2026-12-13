@@ -75,7 +75,7 @@ D. Số bảy
 Giải thích: Theo định lí Viète, tích hai nghiệm của phương trình là $c/a$. Với phương trình đã cho ta có $a = 1$ và $c = 10$, vậy tích hai nghiệm bằng $10/1 = 10$. Do đó phương án A đúng.
 
 4. Phương trình nào dưới đây có tổng các hệ số $a + b + c = 0$ nên có một nghiệm bằng một?
-A. $2x^2 - 5x + 3 = 0$
+A. $2x^2 - 5x + 4 = 0$
 B. $x^2 + 4x + 3 = 0$
 C. $3x^2 + 2x - 5 = 0$
 D. $x^2 - 6x + 8 = 0$

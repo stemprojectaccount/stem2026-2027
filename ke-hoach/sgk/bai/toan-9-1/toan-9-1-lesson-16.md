@@ -1,7 +1,6 @@
 ---
 id: toan-9-1-lesson-16
 title: Vị trí tương đối của đường thẳng và đường tròn
-checked: yes
 nguon: gemini
 timanh: line and circle geometry; math education vector
 images:

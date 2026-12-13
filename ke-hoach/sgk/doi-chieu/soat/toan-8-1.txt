@@ -1,0 +1,948 @@
+### toan-8-1-lesson-1 (Toán 8: Đơn thức)
+## Mục tiêu
+- Nhận biết đơn thức, thu gọn và xác định hệ số, phần biến, bậc.
+- Cộng và trừ các đơn thức đồng dạng.
+
+## Kiến thức cần nhớ
+Một tấm thẻ hình chữ nhật có chiều dài $x$ cm và chiều rộng $y$ cm. Diện tích của ba tấm như thế là $3xy$ cm². Biểu thức $3xy$ chỉ gồm một tích của một số với các biến, đó là một **đơn thức**.
+
+Một số, một biến hoặc một tích giữa các số và các biến đều là đơn thức. Khi viết lũy thừa của biến, số mũ phải là số nguyên không âm. Vì vậy $\frac12x^2y$ là đơn thức, còn $\frac xy$ có biến ở mẫu nên không phải đơn thức.
+
+Trong **đơn thức thu gọn**, mỗi biến xuất hiện một lần dưới dạng một lũy thừa. Chẳng hạn $-4x^2y^3$ có hệ số $-4$, phần biến $x^2y^3$. Bậc của đơn thức khác 0 là tổng số mũ các biến sau khi thu gọn, ở đây bằng $2+3=5$. Số khác 0 có bậc 0, còn đơn thức 0 không có bậc.
+
+Hai đơn thức có hệ số khác 0 và cùng phần biến sau khi thu gọn gọi là **đồng dạng**. Để cộng hay trừ chúng, cộng hay trừ các hệ số rồi giữ nguyên phần biến.
+**Cách làm từng bước khi gặp một biểu thức.**
+- Bước 1: kiểm tra xem biểu thức chỉ gồm số và biến nhân với nhau (có thể có lũy thừa số mũ nguyên không âm). Có phép cộng, trừ giữa các nhóm hoặc biến nằm ở mẫu thì chưa phải đơn thức.
+- Bước 2: thu gọn bằng cách nhân các số với nhau, rồi gộp các lũy thừa cùng biến theo quy tắc $x^m\cdot x^n=x^{m+n}$.
+- Bước 3: đọc hệ số, phần biến và bậc.
+
+**Lưu ý về hệ số.**
+- $xy^2$ có hệ số 1 và $-xy^2$ có hệ số $-1$, dù không viết ra.
+- Số $5$ là đơn thức bậc 0. Biến $z$ viết là $z^1$ nên có bậc 1.
+
+**Đơn thức đồng dạng.** Hệ số không cần giống nhau, chỉ cần phần biến giống nhau. Chẳng hạn $3x^2y$ và $-\frac12x^2y$ là đồng dạng. Nếu hai đơn thức không đồng dạng thì không gộp được thành một đơn thức; khi cộng chúng ta chỉ viết thành một đa thức.
+
+## Ví dụ
+**Ví dụ 1.** Thu gọn $A=(-2xy^2)\cdot3x^2y$ và tìm bậc.
+
+- Nhân hai hệ số được $(-2)\cdot3=-6$. Ghép các thừa số cùng biến, $x\cdot x^2=x^3$ và $y^2\cdot y=y^3$.
+- Vậy $A=-6x^3y^3$, có bậc $3+3=6$.
+
+**Ví dụ 2.** Tính $5x^2y-3yx^2+(-4x^2y)$.
+
+- Đổi thứ tự thừa số để nhận ra $yx^2=x^2y$. Ba đơn thức cùng phần biến.
+- Cộng các hệ số có dấu, $5-3-4=-2$. Kết quả là $-2x^2y$.
+**Ví dụ 3.** Thu gọn $B=\frac12x^2y\cdot(-4xy^3)$, tìm bậc rồi tính giá trị tại $x=-1$, $y=1$.
+- Hệ số: $\frac12\cdot(-4)=-2$. Biến $x$: $x^2\cdot x=x^3$. Biến $y$: $y\cdot y^3=y^4$. Vậy $B=-2x^3y^4$.
+- Bậc của $B$ là $3+4=7$.
+- Thay $x=-1$, $y=1$: $B=-2\cdot(-1)^3\cdot1^4=-2\cdot(-1)\cdot1=2$.
+
+## Dễ nhầm
+- $x^2y$ và $xy^2$ có cùng bậc nhưng khác phần biến nên không đồng dạng.
+- Khi tính bậc, không cộng hệ số vào tổng số mũ.
+
+## Tóm tắt
+- Thu gọn bằng cách nhóm số và nhóm từng biến.
+- Cộng số mũ của các biến để tìm bậc.
+- Chỉ gộp thành một đơn thức khi các phần biến giống nhau.
+
+CÂU HỎI
+1. Biểu thức nào là đơn thức?
+A. $x+y$
+B. $\frac1x$
+C. $-3xy^2$
+D. $x-2$
+2. Bậc của $7x^2y^4z$ là bao nhiêu?
+A. 7
+B. 6
+C. 4
+D. 14
+3. Đơn thức nào đồng dạng với $-2xy^3$?
+A. $2x^3y$
+B. $-2xy$
+C. $xy^2$
+D. $5y^3x$
+4. $3ab-8ab$ bằng gì?
+A. $5ab$
+B. $-5ab$
+C. $-5a^2b^2$
+D. $11ab$
+5. Hệ số của đơn thức $-xy^2$ là bao nhiêu?
+A. $-1$
+B. $1$
+C. $2$
+D. $-2$
+6. Giá trị của đơn thức $-2x^3y^4$ tại $x=-1$, $y=1$ là bao nhiêu?
+A. $-2$
+B. $0$
+C. $2$
+D. $4$
+
+### toan-8-1-lesson-2 (Toán 8: Đa thức)
+## Mục tiêu
+- Nhận biết đa thức nhiều biến và chỉ ra các hạng tử.
+- Thu gọn, tìm bậc và tính giá trị của đa thức tại các giá trị cho trước.
+
+## Kiến thức cần nhớ
+Ghép một hình vuông cạnh $x$ với một hình chữ nhật có hai cạnh $x,y$ sao cho chúng không chồng lên nhau. Tổng diện tích là $x^2+xy$. Đây là một **đa thức** gồm hai hạng tử.
+
+Đa thức là tổng các đơn thức. Mỗi đơn thức trong tổng gọi là một hạng tử. Khi gặp dấu trừ, hãy coi đó là phép cộng với số đối. Chẳng hạn $x^2-3xy+2$ có ba hạng tử là $x^2$, $-3xy$ và 2. Mỗi đơn thức cũng là một đa thức.
+
+Đa thức đã thu gọn không còn hai hạng tử nào đồng dạng. Để thu gọn, viết các biến theo thứ tự thống nhất, ghép các hạng tử có cùng phần biến rồi cộng hệ số. Nếu hệ số của một nhóm bằng 0, bỏ nhóm ấy.
+
+**Bậc của đa thức khác 0** là bậc cao nhất trong các hạng tử sau khi thu gọn. Với mỗi hạng tử, phải cộng số mũ của tất cả biến. Đa thức 0 không có bậc.
+**Hạng tử tự do.** Hạng tử không chứa biến gọi là hạng tử tự do. Trong $x^2-3xy+2$, hạng tử tự do là 2.
+
+**Cách tìm bậc không nhầm lẫn.**
+- Thu gọn đa thức trước, vì các hạng tử bậc cao có thể triệt tiêu nhau.
+- Với mỗi hạng tử còn lại, cộng số mũ của mọi biến.
+- Lấy số lớn nhất trong các bậc đó.
+
+**Tính giá trị.** Thay mỗi biến bằng số đã cho, đặt số âm trong ngoặc, tính lũy thừa rồi mới nhân, cuối cùng cộng trừ. Nên thu gọn trước khi thay để ít phép tính hơn.
+
+## Ví dụ
+**Ví dụ 1.** Thu gọn $P=2x^3y+5xy^2-2yx^3+3xy^2-4$ rồi tìm bậc.
+
+- Vì $yx^3=x^3y$, hai hạng tử bậc 4 triệt tiêu. Hai hạng tử có phần biến $xy^2$ cộng lại bằng $8xy^2$.
+- Vậy $P=8xy^2-4$. Bậc của hai hạng tử còn lại là 3 và 0, nên $P$ có bậc 3.
+
+**Ví dụ 2.** Tính $Q=x^2-2xy+y^2$ tại $x=-2$, $y=3$.
+
+- Thay số có ngoặc, $Q=(-2)^2-2(-2)\cdot3+3^2$.
+- Tính từng hạng tử được $4+12+9=25$. Dấu của hạng tử giữa là dương vì có hai thừa số âm.
+**Ví dụ 3.** Thu gọn $R=3x^2y-5xy^3+x^2y+2xy^3-7$, tìm bậc và tính giá trị tại $x=1$, $y=-1$.
+- Gộp các hạng tử cùng phần biến: $x^2y$ có hệ số $3+1=4$, $xy^3$ có hệ số $-5+2=-3$. Vậy $R=4x^2y-3xy^3-7$.
+- Bậc của $4x^2y$ là 3, bậc của $-3xy^3$ là 4, hạng tử $-7$ có bậc 0. Bậc của $R$ là 4.
+- Thay số: $R=4\cdot1\cdot(-1)-3\cdot1\cdot(-1)^3-7=-4+3-7=-8$.
+
+## Dễ nhầm
+- $x^2$ và $xy$ cùng bậc nhưng không đồng dạng.
+- Bậc của đa thức không phải tổng bậc của các hạng tử. Chỉ lấy bậc lớn nhất sau khi thu gọn.
+
+## Tóm tắt
+- Ghi cả dấu khi tách hạng tử.
+- Thu gọn trước khi tìm bậc.
+- Thay đúng giá trị vào từng biến để tính giá trị đa thức.
+
+CÂU HỎI
+1. $2x^2-3xy+y-1$ có bao nhiêu hạng tử?
+A. 2
+B. 4
+C. 3
+D. 5
+2. Bậc của $x^2y^3+x^4-7$ là bao nhiêu?
+A. 2
+B. 3
+C. 4
+D. 5
+3. Thu gọn $4ab-3ba+2$ được gì?
+A. $ab+2$
+B. $7ab+2$
+C. $ab$
+D. $3ab$
+4. Tại $x=2$, $y=-1$, giá trị $x^2+xy$ là bao nhiêu?
+A. 6
+B. $-2$
+C. 2
+D. 3
+5. Hạng tử tự do của đa thức $3x^2-xy+5$ là gì?
+A. $3x^2$
+B. $-xy$
+C. $5$
+D. $0$
+6. Đa thức $R=4x^2y-3xy^3-7$ có giá trị bao nhiêu tại $x=1$, $y=-1$?
+A. $-8$
+B. $-6$
+C. $8$
+D. $-14$
+
+### toan-8-1-lesson-3 (Toán 8: Phép cộng và phép trừ đa thức)
+## Mục tiêu
+- Thực hiện phép cộng, phép trừ hai đa thức nhiều biến.
+- Tìm đa thức chưa biết dựa vào quan hệ giữa tổng và hiệu.
+
+## Kiến thức cần nhớ
+Hai tấm bìa có diện tích lần lượt là $2xy+x^2$ và $3xy+y^2$. Khi ghép hai tấm không chồng lên nhau, phần $2xy$ và $3xy$ gộp được thành $5xy$, còn $x^2$ và $y^2$ phải giữ riêng.
+
+Để **cộng hai đa thức**, đặt mỗi đa thức trong ngoặc và nối bằng dấu cộng. Bỏ ngoặc, giữ nguyên dấu của các hạng tử rồi thu gọn. Phép cộng có tính giao hoán và kết hợp nên có thể đưa các hạng tử đồng dạng về cạnh nhau.
+
+Để **trừ hai đa thức**, giữ nguyên đa thức thứ nhất và cộng với đa thức đối của đa thức thứ hai. Khi bỏ ngoặc có dấu trừ phía trước, đổi dấu từng hạng tử bên trong, kể cả hạng tử tự do.
+
+Nếu $A-B=C$ thì $A=B+C$. Quan hệ này giúp tìm đa thức chưa biết hoặc kiểm tra lại phép trừ.
+**Cộng, trừ theo cột.** Có thể viết hai đa thức thẳng hàng sao cho các hạng tử đồng dạng nằm cùng một cột, rồi cộng (hoặc trừ) từng cột. Cách này hữu ích khi đa thức có nhiều hạng tử.
+
+**Các bước làm một phép tính.**
+- Bước 1: viết phép tính, đặt mỗi đa thức trong ngoặc.
+- Bước 2: bỏ ngoặc. Ngoặc có dấu $+$ đứng trước thì giữ dấu, có dấu $-$ đứng trước thì đổi dấu mọi hạng tử.
+- Bước 3: nhóm hạng tử đồng dạng và cộng các hệ số.
+- Bước 4: kiểm tra bằng cách thay một giá trị nhỏ của biến vào cả hai vế.
+
+## Ví dụ
+**Ví dụ 1.** Cho $P=3x^2-2xy+y$ và $Q=5xy-x^2-4y$. Tính $P+Q$.
+
+- Nhóm theo phần biến, được $(3x^2-x^2)+(-2xy+5xy)+(y-4y)$.
+- Cộng các hệ số tương ứng, ta có $P+Q=2x^2+3xy-3y$.
+
+**Ví dụ 2.** Tìm $M$ biết $M+(2ab-b^2+4)=5ab+b^2-1$.
+
+- Trừ cả hai vế cho đa thức trong ngoặc, $M=5ab+b^2-1-(2ab-b^2+4)$.
+- Bỏ ngoặc được $M=5ab+b^2-1-2ab+b^2-4=3ab+2b^2-5$.
+- Cộng lại với đa thức ban đầu, các hệ số lần lượt là $3+2=5$, $2-1=1$ và $-5+4=-1$. Kết quả khớp với vế phải.
+**Ví dụ 3.** Cho $A=x^2-2xy+3y^2$ và $B=2x^2+xy-y^2$. Tính $A-B$.
+- Bỏ ngoặc: $A-B=x^2-2xy+3y^2-2x^2-xy+y^2$.
+- Nhóm: $(x^2-2x^2)+(-2xy-xy)+(3y^2+y^2)$.
+- Kết quả: $A-B=-x^2-3xy+4y^2$.
+- Kiểm tra với $x=1$, $y=1$: $A=2$, $B=2$, nên $A-B=0$; còn $-1-3+4=0$. Khớp.
+
+## Dễ nhầm
+- $-(x-y+2)=-x+y-2$. Dấu của số 2 cũng thay đổi.
+- $xy^2$ và $x^2y$ cùng bậc 3 nhưng số mũ từng biến khác nhau.
+
+## Tóm tắt
+- Xác định phép toán trước ngoặc.
+- Nhóm theo phần biến, giữ dấu theo từng hạng tử.
+- Dùng phép cộng để kiểm tra hiệu.
+
+CÂU HỎI
+1. $4xy+3yx$ bằng gì?
+A. $7x^2y^2$
+B. $12xy$
+C. $7xy$
+D. $xy$
+2. Bỏ ngoặc trong $a-(b-c+1)$ được gì?
+A. $a-b+c-1$
+B. $a-b-c-1$
+C. $a-b+c+1$
+D. $a+b-c+1$
+3. $(x^2+y^2)-(x^2-y^2)$ bằng gì?
+A. 0
+B. $2x^2$
+C. $x^2-y^2$
+D. $2y^2$
+4. Nếu $M+P=Q$ thì $M$ luôn bằng biểu thức nào?
+A. $P-Q$
+B. $Q-P$
+C. $P+Q$
+D. $-P-Q$
+5. $(2x+y)+(x-3y)$ bằng gì?
+A. $3x-2y$
+B. $3x+4y$
+C. $x-2y$
+D. $3x-4y$
+6. $(x^2-3xy)-(2x^2-xy)$ bằng gì?
+A. $-x^2-4xy$
+B. $3x^2-4xy$
+C. $-x^2-2xy$
+D. $x^2-2xy$
+
+### toan-8-1-lesson-4 (Toán 8: Phép nhân đa thức)
+## Mục tiêu
+- Nhân đơn thức với đơn thức, đơn thức với đa thức và hai đa thức.
+- Thu gọn kết quả và dùng phép nhân để tính giá trị biểu thức.
+
+## Kiến thức cần nhớ
+Một hình chữ nhật có hai cạnh $x+2$ và $y+3$. Nếu chia một chiều thành hai đoạn $x$ và 2, chiều kia thành $y$ và 3, em được bốn hình chữ nhật nhỏ. Diện tích của chúng là $xy$, $3x$, $2y$ và 6. Vì thế $(x+2)(y+3)=xy+3x+2y+6$.
+
+Cách chia hình gợi ra quy tắc **nhân từng hạng tử của đa thức này với từng hạng tử của đa thức kia**, sau đó cộng các tích và thu gọn.
+
+Khi nhân hai đơn thức, nhân các hệ số rồi cộng số mũ riêng cho từng biến. Biến chỉ xuất hiện trong một thừa số thì giữ nguyên số mũ. Chẳng hạn $2x^2y\cdot3xz=6x^3yz$.
+
+Phép nhân có tính giao hoán và kết hợp. Tính chất phân phối $A(B+C)=AB+AC$ vẫn đúng khi $A,B,C$ là những đa thức nhiều biến.
+**Các bước nhân hai đa thức.**
+- Bước 1: lấy từng hạng tử của đa thức thứ nhất nhân với từng hạng tử của đa thức thứ hai. Nhớ mang theo dấu.
+- Bước 2: viết các tích thành một tổng.
+- Bước 3: thu gọn các hạng tử đồng dạng.
+
+**Đếm để khỏi sót.** Đa thức có $m$ hạng tử nhân đa thức có $n$ hạng tử thì có $m\cdot n$ tích trước khi thu gọn.
+
+**Kiểm tra kết quả.** Chọn một giá trị đơn giản của biến, chẳng hạn $x=1$, $y=1$. Giá trị của tích ban đầu phải bằng giá trị của kết quả đã thu gọn.
+
+## Ví dụ
+**Ví dụ 1.** Tính $-3xy(2x^2-4y+1)$.
+
+- Nhân $-3xy$ lần lượt với $2x^2$, $-4y$ và 1, được $-6x^3y$, $12xy^2$ và $-3xy$.
+- Ba phần biến khác nhau nên kết quả là $-6x^3y+12xy^2-3xy$.
+
+**Ví dụ 2.** Thu gọn $(2x-y)(x+3y)$ rồi tính tại $x=2$, $y=1$.
+
+- Phân phối được $2x^2+6xy-xy-3y^2=2x^2+5xy-3y^2$.
+- Thay số vào kết quả, ta được $2\cdot4+5\cdot2-3=15$.
+- Thay trực tiếp vào tích ban đầu cũng được $(4-1)(2+3)=15$.
+**Ví dụ 3.** Tính $(x-2y)(x^2+2xy+4y^2)$.
+- Nhân $x$ với ba hạng tử: $x^3+2x^2y+4xy^2$.
+- Nhân $-2y$ với ba hạng tử: $-2x^2y-4xy^2-8y^3$.
+- Cộng lại, $2x^2y$ và $-2x^2y$ triệt tiêu, $4xy^2$ và $-4xy^2$ triệt tiêu. Kết quả là $x^3-8y^3$.
+
+## Dễ nhầm
+- Khi nhân với $-y$, mang theo dấu âm đến từng tích.
+- $x^2y\cdot xy^3=x^3y^4$. Không gộp số mũ của $x$ vào số mũ của $y$.
+
+## Tóm tắt
+- Nhân hệ số và xử lí từng biến riêng.
+- Dùng tính phân phối để nhân đủ các cặp hạng tử.
+- Cộng các tích đồng dạng sau khi khai triển.
+
+CÂU HỎI
+1. $(-2xy)(3x^2)$ bằng gì?
+A. $-6x^3y$
+B. $6x^3y$
+C. $-6x^2y$
+D. $-5x^3y$
+2. $a(a-2b)$ bằng gì?
+A. $a^2-2b$
+B. $a^2+2ab$
+C. $a^2-2ab$
+D. $a-2ab$
+3. Hệ số của $xy$ trong tích đã thu gọn $(x+y)(x+4y)$ là bao nhiêu?
+A. 4
+B. 5
+C. 1
+D. 8
+4. Khi nhân một đa thức có ba hạng tử với một đa thức có hai hạng tử, cần lập bao nhiêu tích trước khi thu gọn?
+A. 2
+B. 3
+C. 5
+D. 6
+5. $(x-3)(x+2)$ bằng gì?
+A. $x^2-x+6$
+B. $x^2+x-6$
+C. $x^2-x-6$
+D. $x^2-6$
+6. $(x-2y)(x^2+2xy+4y^2)$ bằng gì?
+A. $x^3+8y^3$
+B. $x^3-8y^3$
+C. $x^3-4x^2y+8y^3$
+D. $x^3-2y^3$
+
+### toan-8-1-lesson-5 (Toán 8: Phép chia đa thức cho đơn thức)
+## Mục tiêu
+- Kiểm tra điều kiện chia hết một đơn thức cho một đơn thức khác 0.
+- Chia đa thức cho đơn thức trong trường hợp chia hết và kiểm tra bằng phép nhân.
+
+## Kiến thức cần nhớ
+Với hai đa thức $A,B$ và $B$ khác đa thức 0, nếu tìm được đa thức $Q$ sao cho $A=BQ$ thì ta nói $A$ chia hết cho $B$ và viết $A:B=Q$.
+
+**Chia hai đơn thức khác 0.** Thu gọn mỗi đơn thức. Từng biến xuất hiện trong đơn thức chia phải có mặt trong đơn thức bị chia với số mũ lớn hơn hoặc bằng số mũ tương ứng. Khi đó, chia các hệ số và trừ số mũ của từng biến cùng tên. Nếu hai số mũ bằng nhau, biến đó không còn trong thương.
+
+**Chia đa thức cho đơn thức.** Thu gọn đa thức trước. Nếu từng hạng tử đều chia hết cho đơn thức chia, ta chia từng hạng tử rồi cộng các thương. Đa thức 0 chia cho đơn thức khác 0 có thương bằng 0.
+**Điều kiện chia hết, nói gọn.** Đơn thức $A$ chia hết cho đơn thức $B$ khác 0 khi mọi biến của $B$ đều có trong $A$ và số mũ trong $A$ không nhỏ hơn số mũ trong $B$. Hệ số có thể là số bất kì, kể cả phân số.
+
+**Các bước chia đa thức cho đơn thức.**
+- Bước 1: thu gọn đa thức bị chia.
+- Bước 2: chia từng hạng tử cho đơn thức chia theo quy tắc ở trên.
+- Bước 3: cộng các thương, rồi nhân ngược để kiểm tra.
+
+**Khi không chia hết.** Nếu có một hạng tử không chia hết cho đơn thức chia thì ở lớp 8 ta nói đa thức không chia hết cho đơn thức ấy.
+
+## Ví dụ
+**Ví dụ 1.** Tính $(12x^3y^2-8x^2y+4xy):(4xy)$.
+
+- Tất cả các hạng tử đều chứa ít nhất một thừa số $x$ và một thừa số $y$.
+- Chia lần lượt được $3x^2y$, $-2x$ và 1. Vậy thương là $3x^2y-2x+1$.
+- Nhân ngược $4xy(3x^2y-2x+1)$ thu được $12x^3y^2-8x^2y+4xy$.
+
+**Ví dụ 2.** Hình hộp chữ nhật trong hình có $a=3x$ cm, $b=y$ cm, thể tích $6x^2y+9xy^2$ cm³ và diện tích đáy $3xy$ cm², với $x,y>0$. Tìm chiều cao $AE$.
+
+- Chia thể tích cho diện tích đáy, ta có $(6x^2y+9xy^2):(3xy)$.
+- Hạng tử thứ nhất cho $2x$, hạng tử thứ hai cho $3y$. Chiều cao bằng $2x+3y$ cm.
+**Ví dụ 3.** Tính $(9x^4y^3-6x^3y^2+3x^2y):(3x^2y)$.
+- Hạng tử thứ nhất: $9:3=3$, $x^4:x^2=x^2$, $y^3:y=y^2$, được $3x^2y^2$.
+- Hạng tử thứ hai: $-6:3=-2$, $x^3:x^2=x$, $y^2:y=y$, được $-2xy$.
+- Hạng tử thứ ba: $3x^2y:3x^2y=1$.
+- Thương là $3x^2y^2-2xy+1$.
+
+## Dễ nhầm
+- $x^4y$ không chia hết cho $xy^2$ vì số mũ của $y$ chỉ là 1. Tổng bậc lớn hơn chưa đủ.
+- Hệ số thương có thể là phân số. Chẳng hạn $3x^2:2x=\frac32x$.
+
+## Tóm tắt
+- Thu gọn trước khi xét chia hết.
+- Chia hệ số, trừ số mũ từng biến tương ứng.
+- Nhân thương với đơn thức chia để kiểm tra.
+
+CÂU HỎI
+1. Đơn thức nào chia hết cho $x^2y$?
+A. $xy^3$
+B. $x^4$
+C. $3x^2y^2$
+D. $y^5$
+2. $(-15x^3y^2):(5xy)$ bằng gì?
+A. $-3x^2y$
+B. $3x^2y$
+C. $-3xy^2$
+D. $-10x^2y$
+3. $(8a^2b+4ab):(4ab)$ bằng gì?
+A. $2a$
+B. $2a+4$
+C. $2a+b$
+D. $2a+1$
+4. Đa thức nào chia hết cho $2x$?
+A. $x^2+y$
+B. $x^2+xy$
+C. $x+1$
+D. $y^2+2$
+5. $(-6x^3y^2):(2x^2y)$ bằng gì?
+A. $3xy$
+B. $-3xy^2$
+C. $-3x^2y$
+D. $-3xy$
+6. Đơn thức $A$ thoả mãn $A\cdot2xy=6x^3y^2$ là đơn thức nào?
+A. $3x^2y$
+B. $4x^2y$
+C. $3x^3y$
+D. $12x^4y^3$
+
+### toan-8-1-lesson-6 (Toán 8: Hiệu hai bình phương. Bình phương của một tổng hay một hiệu)
+## Mục tiêu
+- Nhận biết hằng đẳng thức và giải thích ba công thức về bình phương.
+- Dùng công thức theo cả hai chiều để khai triển, rút gọn và tính nhẩm.
+
+## Kiến thức cần nhớ
+Đẳng thức $x+2=5$ chỉ đúng khi $x=3$. Trong khi đó, $(x+2)^2=x^2+4x+4$ đúng với mọi $x$. Một đẳng thức đúng với mọi giá trị của biến trong phạm vi xác định gọi là **hằng đẳng thức**.
+
+Với hai biểu thức $A,B$, ta có ba công thức.
+
+- Hiệu hai bình phương, $A^2-B^2=(A-B)(A+B)$.
+- Bình phương của một tổng, $(A+B)^2=A^2+2AB+B^2$.
+- Bình phương của một hiệu, $(A-B)^2=A^2-2AB+B^2$.
+
+Để nhớ nguồn gốc của $2AB$, hãy nhân $(A+B)(A+B)$. Hai tích $AB$ và $BA$ cộng lại thành $2AB$. Trong tích $(A-B)(A+B)$, hai tích chéo lại là $AB$ và $-AB$ nên triệt tiêu.
+
+Nếu $A,B$ là độ dài dương và $A>B$, hình minh họa cho thấy diện tích còn lại sau khi cắt đi hình vuông nhỏ bằng diện tích hình chữ nhật có hai cạnh $A-B$ và $A+B$.
+**Vì sao công thức đúng (cách nhìn bằng diện tích).** Hình vuông cạnh $A+B$ chia được thành bốn phần: hình vuông cạnh $A$, hình vuông cạnh $B$ và hai hình chữ nhật $A\times B$. Diện tích toàn bộ là $A^2+B^2+2AB$, chính là $(A+B)^2$.
+
+**Dùng công thức theo chiều ngược.** Nếu thấy dạng $A^2+2AB+B^2$ hoặc $A^2-2AB+B^2$, ta viết lại thành bình phương. Ví dụ $x^2+6x+9=x^2+2\cdot x\cdot3+3^2=(x+3)^2$. Hạng tử giữa phải đúng bằng hai lần tích của hai căn.
+
+**Hai điều cần nhớ.**
+- $(A-B)^2=(B-A)^2$ vì hai biểu thức trong ngoặc là số đối nhau.
+- $(A+B)^2$ khác $A^2+B^2$: luôn có thêm hạng tử $2AB$.
+
+## Ví dụ
+**Ví dụ 1.** Khai triển $(3x-2y)^2$.
+
+- Đặt $A=3x$, $B=2y$. Hai bình phương là $9x^2$ và $4y^2$.
+- Tích gấp đôi là $2\cdot3x\cdot2y=12xy$. Vì trong ngoặc có dấu trừ nên kết quả là $9x^2-12xy+4y^2$.
+
+**Ví dụ 2.** Tính nhẩm $97\cdot103$.
+
+- Hai số cách 100 cùng 3 đơn vị. Viết tích thành $(100-3)(100+3)$.
+- Dùng hiệu hai bình phương, được $100^2-3^2=10000-9=9991$.
+**Ví dụ 3.** Rút gọn $(x+3)^2-(x-3)^2$ rồi tính nhẩm $51^2$.
+- Khai triển: $(x^2+6x+9)-(x^2-6x+9)$. Bỏ ngoặc ta có $x^2+6x+9-x^2+6x-9=12x$.
+- Tính nhẩm: $51^2=(50+1)^2=50^2+2\cdot50\cdot1+1^2=2500+100+1=2601$.
+
+## Dễ nhầm
+- $(A-B)^2$ có hạng tử cuối là $+B^2$ vì $(-B)^2=B^2$.
+- Nếu $A=3x$, phải bình phương cả hệ số 3 và biến $x$.
+
+## Tóm tắt
+- Hằng đẳng thức cho phép thay đổi cách viết mà giữ nguyên giá trị.
+- Hai thừa số dạng tổng và hiệu cho hiệu hai bình phương.
+- Bình phương một tổng hoặc hiệu có thêm hạng tử $\pm2AB$.
+
+CÂU HỎI
+1. $(x+5)^2$ bằng gì?
+A. $x^2+25$
+B. $x^2+10x+25$
+C. $x^2+5x+25$
+D. $x^2-10x+25$
+2. Tích nào bằng $4a^2-9$?
+A. $(2a-3)^2$
+B. $(4a-3)(4a+3)$
+C. $(2a+3)^2$
+D. $(2a-3)(2a+3)$
+3. $49^2$ bằng bao nhiêu?
+A. 2401
+B. 2499
+C. 2400
+D. 2501
+4. Hệ số của $xy$ trong $(x-4y)^2$ là bao nhiêu?
+A. 8
+B. 16
+C. $-8$
+D. $-4$
+5. $x^2-10x+25$ bằng biểu thức nào?
+A. $(x+5)^2$
+B. $(x-25)^2$
+C. $(x-5)(x+5)$
+D. $(x-5)^2$
+6. $(x+3)^2-(x-3)^2$ bằng gì?
+A. $12x$
+B. $18$
+C. $2x^2+18$
+D. $0$
+
+### toan-8-1-lesson-7 (Toán 8: Lập phương của một tổng. Lập phương của một hiệu)
+## Mục tiêu
+- Giải thích các hệ số trong khai triển lập phương của một tổng.
+- Khai triển lập phương của một hiệu và tính nhanh giá trị số.
+
+## Kiến thức cần nhớ
+Lập phương của $A+B$ là tích của ba thừa số giống nhau. Hãy nhân hai thừa số đầu trước, ta được $(A+B)^3=(A^2+2AB+B^2)(A+B)$.
+
+Nhân ngoặc đầu với $A$ cho $A^3+2A^2B+AB^2$. Nhân với $B$ cho $A^2B+2AB^2+B^3$. Khi cộng, hệ số của $A^2B$ là $2+1=3$ và hệ số của $AB^2$ là $1+2=3$.
+
+- **Lập phương của một tổng** là $(A+B)^3=A^3+3A^2B+3AB^2+B^3$.
+- **Lập phương của một hiệu** là $(A-B)^3=A^3-3A^2B+3AB^2-B^3$.
+
+Công thức thứ hai nhận được bằng cách thay $B$ bằng $-B$ trong công thức thứ nhất. Các hạng tử chứa lũy thừa bậc lẻ của $B$ đổi dấu. Trong mỗi hạng tử, tổng số mũ của $A$ và $B$ luôn bằng 3.
+**Nhớ nhanh các hệ số.** Các hệ số của khai triển lập phương lần lượt là $1,3,3,1$. Số mũ của $A$ giảm dần từ 3 xuống 0, còn số mũ của $B$ tăng dần từ 0 lên 3.
+
+**Dấu.** Với $(A+B)^3$, mọi hạng tử đều dương. Với $(A-B)^3$, dấu xen kẽ $+,-,+,-$ vì $B$ mang dấu trừ.
+
+**Dùng ngược chiều.** Nếu một đa thức có bốn hạng tử dạng $A^3\pm3A^2B+3AB^2\pm B^3$ thì viết gọn thành $(A\pm B)^3$. Cách kiểm tra: tìm $A$ và $B$ từ hạng tử đầu và cuối, rồi tính thử hai hạng tử giữa.
+
+## Ví dụ
+**Ví dụ 1.** Khai triển $(2x-y)^3$.
+
+- Chọn $A=2x$, $B=y$. Hai lập phương ở đầu và cuối là $8x^3$ và $y^3$.
+- Tính riêng hai tích trong công thức, $3(2x)^2y=12x^2y$ và $3(2x)y^2=6xy^2$.
+- Ghép theo dấu xen kẽ được $8x^3-12x^2y+6xy^2-y^3$.
+
+**Ví dụ 2.** Tính nhẩm $21^3$.
+
+- Viết $21=20+1$. Theo công thức lập phương của tổng, $21^3=20^3+3\cdot20^2+3\cdot20+1$.
+- Cộng lại được $8000+1200+60+1=9261$. Kiểm tra bằng $441\cdot21=9261$.
+**Ví dụ 3.** Viết $8x^3-12x^2+6x-1$ thành lập phương của một hiệu rồi tính nhẩm $19^3$.
+- Hạng tử đầu $8x^3=(2x)^3$ và hạng tử cuối $1=1^3$, nên thử $A=2x$, $B=1$.
+- Kiểm tra: $3A^2B=3\cdot4x^2\cdot1=12x^2$ và $3AB^2=3\cdot2x\cdot1=6x$. Đúng nên đa thức bằng $(2x-1)^3$.
+- Tính nhẩm: $19^3=(20-1)^3=8000-3\cdot400+3\cdot20-1=8000-1200+60-1=6859$.
+
+## Dễ nhầm
+- $(A+B)^3$ có thêm hai tích ở giữa so với $A^3+B^3$.
+- Trong $(2x)^3$, hệ số phải là $2^3=8$.
+
+## Tóm tắt
+- Hệ số trong khai triển tổng là 1, 3, 3, 1.
+- Số mũ của $A$ giảm dần, số mũ của $B$ tăng dần.
+- Lập phương của hiệu có dấu cộng, trừ, cộng, trừ theo thứ tự.
+
+CÂU HỎI
+1. Hệ số của $x^2$ trong $(x+2)^3$ là bao nhiêu?
+A. 2
+B. 3
+C. 6
+D. 12
+2. Hạng tử tự do trong $(x-3)^3$ là gì?
+A. $-27$
+B. 27
+C. $-9$
+D. 9
+3. Trong $(a-b)^3$, hạng tử chứa $ab^2$ là gì?
+A. $-3ab^2$
+B. $-ab^2$
+C. $ab^2$
+D. $3ab^2$
+4. Biểu thức nào bằng $x^3+3x^2+3x+1$?
+A. $(x-1)^3$
+B. $(x+1)^3$
+C. $x^3+1$
+D. $(x+3)^3$
+5. $19^3$ bằng bao nhiêu?
+A. $6841$
+B. $6859$
+C. $6879$
+D. $7019$
+6. Hệ số của $x^2$ trong khai triển $(2x-1)^3$ là bao nhiêu?
+A. $12$
+B. $-6$
+C. $6$
+D. $-12$
+
+### toan-8-1-lesson-8 (Toán 8: Tổng và hiệu hai lập phương)
+## Mục tiêu
+- Viết tổng hoặc hiệu hai lập phương thành tích và làm ngược lại.
+- Nhận biết dấu của hạng tử giữa để tránh nhầm với lập phương của tổng hoặc hiệu.
+
+## Kiến thức cần nhớ
+Có thể viết $x^3+8$ dưới dạng tích chứa $x+2$ hay không? Nếu nhân $(x+2)(x^2-2x+4)$, ta được $x^3-2x^2+4x+2x^2-4x+8$. Hai cặp hạng tử trái dấu triệt tiêu, chỉ còn $x^3+8$.
+
+Với hai biểu thức $A,B$, cách nhân trên cho hai hằng đẳng thức.
+
+- **Tổng hai lập phương** có dạng $A^3+B^3=(A+B)(A^2-AB+B^2)$.
+- **Hiệu hai lập phương** có dạng $A^3-B^3=(A-B)(A^2+AB+B^2)$.
+
+Trong ngoặc thứ nhất, giữ dấu của tổng hoặc hiệu ban đầu. Trong ngoặc thứ hai, hạng tử $AB$ mang dấu ngược lại, còn hai bình phương luôn mang dấu cộng. Hệ số của tích $AB$ ở đây có độ lớn là 1.
+
+Khi gặp lũy thừa bậc 6, có thể xem đó là lập phương của một bình phương, chẳng hạn $y^6=(y^2)^3$.
+**Cách nhận biết.** Hai hạng tử cuối đều là lập phương của một biểu thức. Để tìm $A$ và $B$, lấy "căn bậc ba" của từng hạng tử, chẳng hạn $27y^3=(3y)^3$ và $64=4^3$.
+
+**Phân biệt với lập phương của tổng.** $(A+B)^3$ có các hệ số $3$ ở hai hạng tử giữa, còn $A^3+B^3$ chỉ có hai hạng tử. Ngoặc thứ hai $A^2-AB+B^2$ không phải là $(A-B)^2$ vì hệ số của $AB$ là 1, không phải 2.
+
+**Ứng dụng.** Hai hằng đẳng thức này dùng để phân tích đa thức thành nhân tử và rút gọn phân thức. Khi rút gọn, nhớ điều kiện nhân tử bị chia khác 0.
+
+## Ví dụ
+**Ví dụ 1.** Viết $8x^3+27y^3$ thành tích.
+
+- Nhận ra $8x^3=(2x)^3$ và $27y^3=(3y)^3$.
+- Dùng công thức tổng hai lập phương với $A=2x$, $B=3y$, được $(2x+3y)(4x^2-6xy+9y^2)$.
+
+**Ví dụ 2.** Tính nhanh $\frac{31^3-30^3}{31-30}$.
+
+- Viết tử số thành $(31-30)(31^2+31\cdot30+30^2)$.
+- Vì $31-30=1\ne0$, rút gọn được $961+930+900=2791$.
+**Ví dụ 3.** Rút gọn $\dfrac{x^3-27}{x-3}$ với $x\ne3$.
+- Viết $27=3^3$, dùng hiệu hai lập phương: $x^3-27=(x-3)(x^2+3x+9)$.
+- Vì $x\ne3$ nên chia cả tử và mẫu cho $x-3$. Kết quả là $x^2+3x+9$.
+- Thử với $x=4$: vế trái $=\frac{64-27}{1}=37$; vế phải $=16+12+9=37$. Khớp.
+
+## Dễ nhầm
+- $(A+B)^3$ có thêm $3A^2B+3AB^2$ so với $A^3+B^3$.
+- Ngoặc thứ hai của công thức hiệu là $A^2+AB+B^2$, không có hệ số 2 trước $AB$.
+
+## Tóm tắt
+- Xác định đúng hai biểu thức được nâng lên lũy thừa ba.
+- Giữ dấu ở ngoặc đầu, đổi dấu của tích ở ngoặc sau.
+- Nhân lại để kiểm tra các hạng tử giữa có triệt tiêu không.
+
+CÂU HỎI
+1. $x^3-8$ bằng tích nào?
+A. $(x-2)(x^2+2x+4)$
+B. $(x-2)(x^2-2x+4)$
+C. $(x+2)(x^2-2x+4)$
+D. $(x-2)^3$
+2. Trong $a^3+1=(a+1)(a^2+ka+1)$, hệ số $k$ bằng bao nhiêu để đẳng thức đúng với mọi $a$?
+A. 2
+B. 1
+C. $-1$
+D. $-2$
+3. $(m-n)(m^2+mn+n^2)$ bằng gì?
+A. $(m-n)^3$
+B. $m^3-n^3$
+C. $m^3+n^3$
+D. $m^2-n^2$
+4. Biểu thức nào có lập phương bằng $64x^6$ với mọi $x$?
+A. $8x^2$
+B. $4x^3$
+C. $2x^2$
+D. $4x^2$
+5. Với $x\ne-2$, biểu thức $\dfrac{x^3+8}{x+2}$ bằng gì?
+A. $x^2+2x+4$
+B. $x^2-2x+4$
+C. $x^2-4x+4$
+D. $x^2+4$
+6. $a^3+27$ bằng biểu thức nào?
+A. $(a+3)^3$
+B. $(a+3)(a^2+3a+9)$
+C. $(a+3)(a^2-3a+9)$
+D. $(a-3)(a^2+3a+9)$
+
+### toan-8-1-lesson-9 (Toán 8: Phân tích đa thức thành nhân tử)
+## Mục tiêu
+- Phân tích đa thức thành nhân tử bằng ba phương pháp cơ bản.
+- Dùng dạng tích để tính nhanh hoặc tìm giá trị của biến.
+
+## Kiến thức cần nhớ
+Khi nhân $x(x+3)$, ta được $x^2+3x$. Đi theo chiều ngược lại, từ một đa thức viết thành một tích các đa thức khác đa thức hằng, ta đang **phân tích đa thức thành nhân tử**.
+
+Có thể lần lượt đặt ba câu hỏi khi nhìn vào một đa thức.
+
+- Các hạng tử có chung thừa số nào? Dùng tính chất phân phối theo chiều ngược, $AB+AC=A(B+C)$. Nhân tử chung có thể là cả một biểu thức như $x+1$.
+- Có nhận ra một hằng đẳng thức không? Chẳng hạn $x^2-6x+9=(x-3)^2$ vì $6x=2\cdot x\cdot3$.
+- Có thể nhóm các hạng tử để làm xuất hiện nhân tử chung không? Khi đặt dấu trừ trước một nhóm, nhớ đổi dấu các hạng tử trong nhóm để giữ nguyên giá trị.
+
+Sau mỗi bước, xét xem từng nhân tử có thể phân tích tiếp hay không. Cuối cùng nhân ngược để kiểm tra.
+**Thứ tự nên thử.** Luôn tìm nhân tử chung trước, rồi mới nghĩ đến hằng đẳng thức, cuối cùng mới nhóm hạng tử.
+
+**Đặt nhân tử chung.** Lấy hệ số là ước chung lớn nhất của các hệ số, lấy biến chung với số mũ nhỏ nhất. Nếu hạng tử đầu mang dấu trừ, có thể đặt cả dấu trừ làm nhân tử chung: $-x^2+2x=-x(x-2)$.
+
+**Tách hạng tử để nhóm.** Với đa thức dạng $x^2+px+q$, ta tìm hai số có tổng $p$ và tích $q$ rồi tách hạng tử giữa. Ví dụ $x^2-5x+6$ có hai số $-2$ và $-3$ (tổng $-5$, tích $6$).
+
+**Tích bằng 0.** $AB=0$ khi $A=0$ hoặc $B=0$. Nhờ đó phân tích thành nhân tử giúp giải phương trình.
+
+## Ví dụ
+**Ví dụ 1.** Phân tích $3x^3-12xy^2$ thành nhân tử.
+
+- Hai hạng tử có nhân tử chung $3x$. Đặt ra ngoài được $3x(x^2-4y^2)$.
+- Trong ngoặc là hiệu hai bình phương $x^2-(2y)^2$. Kết quả là $3x(x-2y)(x+2y)$.
+
+**Ví dụ 2.** Tìm $x$ biết $x^2+2x-5x-10=0$.
+
+- Nhóm hai hạng tử đầu và hai hạng tử cuối, được $x(x+2)-5(x+2)=0$.
+- Đặt nhân tử chung $x+2$, suy ra $(x+2)(x-5)=0$.
+- Một tích bằng 0 khi ít nhất một thừa số bằng 0. Vậy $x=-2$ hoặc $x=5$. Thay lại được $4-4+10-10=0$ và $25+10-25-10=0$.
+**Ví dụ 3.** Phân tích $x^2-5x+6$ thành nhân tử rồi tính nhanh $85^2-15^2$.
+- Tách $-5x=-2x-3x$, được $x^2-2x-3x+6=x(x-2)-3(x-2)=(x-2)(x-3)$. Nhân ngược: $x^2-3x-2x+6$ khớp.
+- Tính nhanh: $85^2-15^2=(85-15)(85+15)=70\cdot100=7000$.
+
+## Dễ nhầm
+- Khi đặt $x$ ra ngoài $x^2+x$, phải viết $x(x+1)$ vì $x:x=1$ trong phép chia đơn thức.
+- Không chia ngay hai vế của $x(x-3)=0$ cho $x$, vì sẽ bỏ mất nghiệm 0.
+
+## Tóm tắt
+- Tìm nhân tử chung trước.
+- Dùng hằng đẳng thức hoặc nhóm hạng tử khi cần.
+- Nhân lại để kiểm tra và xét từng nhân tử nếu tích bằng 0.
+
+CÂU HỎI
+1. Dạng tích nào bằng $6x^2+9x$?
+A. $3x(2x+9)$
+B. $3x(2x+3)$
+C. $3(2x+3)$
+D. $x(6x+3)$
+2. $a^2-25$ bằng gì?
+A. $(a-5)^2$
+B. $(a+5)^2$
+C. $(a-25)(a+25)$
+D. $(a-5)(a+5)$
+3. Phân tích $ax+ay+bx+by$ được gì?
+A. $(a+b)(x+y)$
+B. $(a+x)(b+y)$
+C. $(a-b)(x-y)$
+D. $(a+b)xy$
+4. Tất cả giá trị của $x$ để $x^2-4x=0$ là gì?
+A. Chỉ 4
+B. Chỉ 0
+C. 0 và 4
+D. 0 và $-4$
+5. Giá trị của $85^2-15^2$ là bao nhiêu?
+A. $70$
+B. $700$
+C. $7225$
+D. $7000$
+6. $x^2-5x+6$ bằng tích nào?
+A. $(x+2)(x+3)$
+B. $(x-1)(x-6)$
+C. $(x-2)(x-3)$
+D. $(x+1)(x-6)$
+
+### toan-8-1-lesson-11 (Toán 8: Hình thang cân)
+## Mục tiêu
+- Chỉ ra hai đáy, cạnh bên và đường cao của hình thang.
+- Dùng góc, cạnh bên và đường chéo để giải bài toán hình thang cân.
+
+## Kiến thức cần nhớ
+Một tứ giác có hai cạnh đối song song gọi là **hình thang**. Với hình thang $ABCD$ có $AB\parallel CD$, hai cạnh $AB,CD$ là hai đáy, còn $AD,BC$ là hai cạnh bên. Đoạn vuông góc từ $A$ xuống đường thẳng $CD$ là một đường cao. Độ dài đường cao chính là khoảng cách giữa hai đường thẳng chứa đáy.
+
+Hai góc kề cùng một cạnh bên bù nhau vì chúng là hai góc trong cùng phía tạo bởi một đường cắt hai đường song song. Ví dụ $\widehat A+\widehat D=180^\circ$.
+
+**Hình thang cân** là hình thang có hai góc kề một đáy bằng nhau. Khi đó hai góc kề đáy còn lại cũng bằng nhau. Hình thang cân có hai cạnh bên bằng nhau và hai đường chéo bằng nhau.
+
+Để nhận biết, sau khi chứng minh tứ giác là hình thang, em có thể chỉ ra hai góc kề một đáy bằng nhau hoặc hai đường chéo bằng nhau.
+**Giải thích cạnh bên bằng nhau.** Cho hình thang cân $ABCD$ với $AB\parallel CD$ và $\widehat C=\widehat D$. Kẻ hai đường cao $AH$ và $BK$ xuống $CD$. Hai đường thẳng $AB$ và $CD$ song song nên $AH=BK$. Hai tam giác vuông $AHD$ và $BKC$ có $AH=BK$ và $\widehat D=\widehat C$ nên bằng nhau (cạnh góc vuông và góc nhọn kề). Suy ra $AD=BC$.
+
+**Giải thích hai đường chéo bằng nhau.** Xét hai tam giác $ADC$ và $BCD$.
+- $DC$ là cạnh chung.
+- $\widehat{ADC}=\widehat{BCD}$ vì hình thang cân.
+- $AD=BC$ vừa chứng minh.
+Vậy $\triangle ADC=\triangle BCD$ (c.g.c), suy ra $AC=BD$.
+
+**Hệ quả hữu ích.** Hai đường cao hạ từ hai đỉnh của đáy nhỏ cắt đáy lớn tạo ra hai đoạn bằng nhau ở hai đầu, mỗi đoạn dài $\frac{CD-AB}2$.
+
+## Ví dụ
+**Ví dụ 1.** Hình thang cân $ABCD$ có $AB\parallel CD$ và $\widehat C=68^\circ$. Tìm ba góc kia.
+
+- Hai góc kề đáy $CD$ bằng nhau nên $\widehat D=68^\circ$.
+- Vì $AD$ cắt hai đáy song song, $\widehat A=180^\circ-68^\circ=112^\circ$.
+- Hai góc kề đáy $AB$ bằng nhau nên $\widehat B=112^\circ$.
+
+**Ví dụ 2.** Một khung hình thang có hai đáy dài 18 cm và 30 cm. Hai đường chéo dài bằng nhau. Chu vi khung bằng 68 cm. Tính mỗi cạnh bên.
+
+- Hình thang có hai đường chéo bằng nhau nên là hình thang cân.
+- Tổng hai cạnh bên là $68-18-30=20$ cm. Vì chúng bằng nhau nên mỗi cạnh dài $20:2=10$ cm.
+**Ví dụ 3.** Hình thang cân $ABCD$ ($AB\parallel CD$) có $AB=6$ cm, $CD=14$ cm, cạnh bên $AD=5$ cm. Tính đường cao $AH$.
+- Kẻ $AH$ và $BK$ vuông góc với $CD$. Vì $ABKH$ là hình chữ nhật nên $HK=AB=6$ cm.
+- Hai đoạn ở hai đầu bằng nhau: $DH=KC=\frac{14-6}2=4$ cm.
+- Tam giác $AHD$ vuông tại $H$: $AH^2=AD^2-DH^2=25-16=9$, nên $AH=3$ cm.
+
+## Dễ nhầm
+- Góc kề cùng một đáy khác với góc kề cùng một cạnh bên.
+- Chỉ biết hai đường chéo bằng nhau mà chưa biết tứ giác là hình thang thì chưa đủ để kết luận hình thang cân.
+
+## Tóm tắt
+- Hai đáy của hình thang song song.
+- Hình thang cân có hai góc kề mỗi đáy bằng nhau.
+- Hai cạnh bên bằng nhau và hai đường chéo bằng nhau là các tính chất của hình thang cân.
+
+CÂU HỎI
+1. Hình thang $ABCD$ có $AB\parallel CD$. Cặp nào là hai cạnh bên theo cách chọn đáy này?
+A. $AB,CD$
+B. $AD,BC$
+C. $AC,BD$
+D. $AB,BC$
+2. Trong hình thang cân, hai góc kề cùng một đáy luôn thế nào?
+A. Có tổng $90^\circ$
+B. Có tổng $180^\circ$
+C. Đều nhọn
+D. Bằng nhau
+3. Hình thang cân có một góc $115^\circ$. Góc kề nó trên cùng cạnh bên bằng bao nhiêu?
+A. $65^\circ$
+B. $75^\circ$
+C. $115^\circ$
+D. $55^\circ$
+4. Hình thang có tính chất nào sau đây chắc chắn là hình thang cân?
+A. Hai đáy khác nhau
+B. Có một góc tù
+C. Hai đường chéo bằng nhau
+D. Có một cạnh bên dài 6 cm
+5. Hình thang cân $ABCD$ ($AB\parallel CD$) có $AD=7$ cm. Độ dài $BC$ bằng bao nhiêu?
+A. $14$ cm
+B. $3{,}5$ cm
+C. $7$ cm
+D. Không xác định được
+6. Hình thang cân có hai đáy $6$ cm và $14$ cm, cạnh bên $5$ cm. Đường cao bằng bao nhiêu?
+A. $4$ cm
+B. $3$ cm
+C. $5$ cm
+D. $8$ cm
+
+### toan-8-1-lesson-14 (Toán 8: Hình thoi và hình vuông)
+## Mục tiêu
+- Mô tả tính chất của hình thoi và hình vuông.
+- Chọn dấu hiệu nhận biết dựa trên thông tin về cạnh, góc hoặc đường chéo.
+
+## Kiến thức cần nhớ
+Hãy tưởng tượng ghép bốn que dài bằng nhau thành khung tứ giác có thể thay đổi góc. Khi đẩy nghiêng khung, độ dài bốn cạnh vẫn bằng nhau, còn các góc có thể không vuông.
+
+**Hình thoi** là tứ giác có bốn cạnh bằng nhau. Vì hai cặp cạnh đối bằng nhau nên hình thoi là hình bình hành. Ngoài các tính chất của hình bình hành, hình thoi có hai đường chéo vuông góc với nhau và mỗi đường chéo là phân giác của hai góc mà nó đi qua.
+
+Muốn chứng minh một hình bình hành là hình thoi, chỉ cần thêm một trong các điều kiện sau.
+
+- Hai cạnh kề bằng nhau.
+- Hai đường chéo vuông góc.
+- Một đường chéo là phân giác của một góc.
+
+**Hình vuông** là tứ giác có bốn góc vuông và bốn cạnh bằng nhau. Nó vừa là hình chữ nhật vừa là hình thoi. Vì thế, hai đường chéo của hình vuông bằng nhau, vuông góc và cắt nhau tại trung điểm của mỗi đường.
+**Giải thích tính chất đường chéo của hình thoi.** Cho hình thoi $ABCD$, hai đường chéo cắt nhau tại $O$. Vì hình thoi là hình bình hành nên $O$ là trung điểm của $BD$. Tam giác $ABD$ có $AB=AD$ nên cân tại $A$. Trong tam giác cân, đường trung tuyến $AO$ đồng thời là đường cao và đường phân giác. Vậy $AC\perp BD$ và $AC$ là phân giác của góc $A$. Tương tự, $BD$ là phân giác của góc $B$.
+
+**Dấu hiệu nhận biết hình vuông từ hình chữ nhật.** Hình chữ nhật là hình vuông nếu có một trong hai điều kiện:
+- Hai cạnh kề bằng nhau. Vì hai cạnh đối của hình chữ nhật bằng nhau nên cả bốn cạnh bằng nhau.
+- Hai đường chéo vuông góc. Khi đó nó vừa là hình chữ nhật vừa là hình thoi.
+Tương tự, hình thoi có một góc vuông, hoặc hai đường chéo bằng nhau, thì là hình vuông.
+
+## Ví dụ
+**Ví dụ 1.** Hình thoi $ABCD$ có $\widehat A=76^\circ$. Tính góc $BAC$ và góc $ABC$.
+
+- Đường chéo $AC$ chia đôi góc $A$ nên $\widehat{BAC}=76^\circ:2=38^\circ$.
+- Hai góc kề của hình bình hành bù nhau nên $\widehat{ABC}=180^\circ-76^\circ=104^\circ$.
+
+**Ví dụ 2.** Hình bình hành $MNPQ$ có $MP=NQ$ và $MP\perp NQ$. Chứng minh đó là hình vuông.
+
+- Hai đường chéo bằng nhau nên hình bình hành là hình chữ nhật.
+- Hai đường chéo vuông góc nên hình bình hành cũng là hình thoi.
+- Vậy tứ giác có bốn góc vuông và bốn cạnh bằng nhau, tức là hình vuông.
+**Ví dụ 3.** Hình thoi có hai đường chéo dài $6$ cm và $8$ cm. Tính cạnh của hình thoi.
+- Hai đường chéo vuông góc và cắt nhau tại trung điểm của mỗi đường nên $OA=3$ cm và $OB=4$ cm.
+- Tam giác $OAB$ vuông tại $O$: $AB^2=3^2+4^2=25$, nên $AB=5$ cm.
+- Chu vi hình thoi là $4\cdot5=20$ cm.
+**Ví dụ 4.** Hình chữ nhật $ABCD$ có hai đường chéo $AC\perp BD$. Chứng minh $ABCD$ là hình vuông.
+- Hình chữ nhật là hình bình hành. Hình bình hành có hai đường chéo vuông góc là hình thoi, nên $AB=BC$.
+- Hình chữ nhật có bốn góc vuông và có hai cạnh kề bằng nhau, nên cả bốn cạnh bằng nhau. Vậy $ABCD$ là hình vuông.
+
+## Dễ nhầm
+- Một tứ giác bất kì có hai đường chéo vuông góc chưa chắc là hình thoi. Hãy kiểm tra thêm tính chất hình bình hành.
+- Hình thoi không nhất thiết có hai đường chéo bằng nhau.
+
+## Tóm tắt
+- Bốn cạnh bằng nhau tạo thành hình thoi.
+- Đường chéo hình thoi vuông góc và chia đôi các góc ở hai đầu.
+- Hình vuông có đủ tính chất của hình chữ nhật và hình thoi.
+
+CÂU HỎI
+1. Hình bình hành có hai cạnh kề bằng nhau chắc chắn là hình gì?
+A. Hình thoi
+B. Hình vuông
+C. Hình chữ nhật
+D. Hình có đúng một góc vuông
+2. Hai đường chéo hình thoi tạo góc bao nhiêu độ?
+A. $30^\circ$
+B. $45^\circ$
+C. $90^\circ$
+D. $60^\circ$
+3. Hình chữ nhật có thêm điều kiện nào sau đây chắc chắn là hình vuông?
+A. Hai đường chéo bằng nhau
+B. Hai cạnh kề bằng nhau
+C. Hai cạnh đối song song
+D. Bốn góc bằng nhau
+4. Trong hình vuông $ABCD$, góc $BAC$ bằng bao nhiêu?
+A. $30^\circ$
+B. $60^\circ$
+C. $90^\circ$
+D. $45^\circ$
+5. Hình thoi có hai đường chéo dài $6$ cm và $8$ cm. Cạnh của hình thoi dài bao nhiêu?
+A. $7$ cm
+B. $10$ cm
+C. $5$ cm
+D. $14$ cm
+6. Hình chữ nhật có hai đường chéo vuông góc với nhau là hình gì?
+A. Hình thang cân
+B. Hình bình hành bất kì
+C. Hình thoi nhưng không có góc vuông
+D. Hình vuông
+
+### toan-8-1-lesson-15 (Toán 8: Định lí Thalès trong tam giác)
+## Mục tiêu
+- Lập tỉ số hai đoạn thẳng và nhận biết các đoạn thẳng tỉ lệ.
+- Dùng định lí Thalès thuận, đảo và hệ quả trong tam giác.
+
+## Kiến thức cần nhớ
+Tỉ số hai đoạn thẳng là tỉ số độ dài của chúng khi đo theo cùng đơn vị. Chẳng hạn 30 cm so với 1,2 m có tỉ số $\frac{30}{120}=\frac14$. Nếu $\frac{AB}{CD}=\frac{MN}{PQ}$ thì $AB,CD$ tỉ lệ với $MN,PQ$ theo thứ tự đó.
+
+Xét tam giác $ABC$ với $M$ nằm giữa $A,B$ và $N$ nằm giữa $A,C$.
+
+**Định lí Thalès.** Nếu $MN\parallel BC$ thì đường thẳng $MN$ tạo ra trên hai cạnh các đoạn thẳng tương ứng tỉ lệ. Ta có $\frac{AM}{AB}=\frac{AN}{AC}$ và $\frac{AM}{MB}=\frac{AN}{NC}$.
+
+**Định lí đảo.** Nếu $\frac{AM}{MB}=\frac{AN}{NC}$ thì $MN\parallel BC$. Có thể dùng điều kiện tương đương $\frac{AM}{AB}=\frac{AN}{AC}$.
+
+**Hệ quả.** Khi $MN\parallel BC$, ba cạnh của tam giác nhỏ tỉ lệ với ba cạnh tương ứng của tam giác ban đầu, nên $\frac{AM}{AB}=\frac{AN}{AC}=\frac{MN}{BC}$.
+**Giải thích định lí Thalès bằng diện tích.** Cho $MN\parallel BC$. Hai tam giác $AMN$ và $BMN$ có chung chiều cao hạ từ $N$ xuống $AB$, nên $\frac{S_{AMN}}{S_{BMN}}=\frac{AM}{MB}$. Tương tự, hai tam giác $AMN$ và $CMN$ có chung chiều cao hạ từ $M$ xuống $AC$, nên $\frac{S_{AMN}}{S_{CMN}}=\frac{AN}{NC}$. Vì $MN\parallel BC$ nên hai tam giác $BMN$ và $CMN$ có chung đáy $MN$ và chiều cao bằng nhau, do đó $S_{BMN}=S_{CMN}$. Suy ra $\frac{AM}{MB}=\frac{AN}{NC}$.
+
+**Khi nào dùng định lí đảo.** Định lí đảo cho phép kết luận hai đường thẳng song song từ hai tỉ số bằng nhau. Cần hai điều kiện: hai điểm nằm trên hai cạnh (hoặc hai tia chứa cạnh) của cùng một tam giác, và các tỉ số được lập theo cùng thứ tự đỉnh.
+
+**Điểm nằm ngoài cạnh.** Định lí vẫn đúng khi hai điểm nằm trên phần kéo dài của hai cạnh về cùng một phía. Khi đó ta xét tam giác lớn hơn có hai điểm này nằm trên hai cạnh.
+
+## Ví dụ
+**Ví dụ 1.** Cho $MN\parallel BC$, $AM=4$ cm, $MB=6$ cm, $AC=15$ cm và $BC=12$ cm. Tính $AN,MN$.
+
+- Tính $AB=4+6=10$ cm. Tỉ số giữa cạnh nhỏ và cạnh lớn là $\frac4{10}=\frac25$.
+- Suy ra $AN=\frac25\cdot15=6$ cm và $MN=\frac25\cdot12=4{,}8$ cm.
+
+**Ví dụ 2.** Trong một tam giác khác, $AM=3$, $MB=5$, $AN=6$, $NC=10$, cùng đơn vị. Chứng minh $MN\parallel BC$.
+
+- So sánh hai tỉ số $\frac{AM}{MB}=\frac35$ và $\frac{AN}{NC}=\frac6{10}=\frac35$.
+- Hai tỉ số bằng nhau và các điểm nằm trên hai cạnh như giả thiết. Theo định lí Thalès đảo, $MN\parallel BC$.
+**Ví dụ 3.** Cho tam giác $ABC$. Điểm $M$ nằm trên tia $AB$ sao cho $B$ nằm giữa $A$ và $M$, điểm $N$ nằm trên tia $AC$ sao cho $C$ nằm giữa $A$ và $N$. Biết $AB=4$, $BM=2$, $AC=6$, $CN=3$. Chứng minh $BC\parallel MN$.
+- Tính $AM=4+2=6$ và $AN=6+3=9$.
+- Xét tam giác $AMN$ có $B\in AM$ và $C\in AN$. Ta có $\frac{AB}{AM}=\frac46=\frac23$ và $\frac{AC}{AN}=\frac69=\frac23$.
+- Hai tỉ số bằng nhau, theo định lí Thalès đảo thì $BC\parallel MN$.
+
+## Dễ nhầm
+- Nếu vế trái là phần đầu chia toàn cạnh thì vế phải cũng phải theo thứ tự ấy.
+- Không lấy hình vẽ trông có vẻ song song làm giả thiết.
+
+## Tóm tắt
+- Đổi về cùng đơn vị trước khi lập tỉ số.
+- Từ song song suy ra các tỉ số bằng nhau.
+- Từ các đoạn tương ứng tỉ lệ có thể suy ra song song.
+
+CÂU HỎI
+1. Tỉ số của 45 cm và 1,5 m bằng bao nhiêu?
+A. 3
+B. $\frac3{10}$
+C. 30
+D. $\frac{10}3$
+2. Với vị trí $M,N$ như trên và $MN\parallel BC$, tỉ số nào bằng $\frac{AM}{MB}$?
+A. $\frac{AC}{AN}$
+B. $\frac{NC}{AN}$
+C. $\frac{AN}{AC}$
+D. $\frac{AN}{NC}$
+3. Nếu $MN\parallel BC$, $AM:AB=1:3$, $BC=18$ cm thì $MN$ dài bao nhiêu?
+A. 6 cm
+B. 9 cm
+C. 12 cm
+D. 54 cm
+4. Từ $\frac{AM}{MB}=\frac{AN}{NC}$ suy ra $MN\parallel BC$ nhờ kết quả nào?
+A. Định lí tổng ba góc
+B. Tính chất trung tuyến
+C. Định lí Thalès đảo
+D. Tính chất phân giác
+5. Tam giác $ABC$ có $M\in AB$, $N\in AC$ và $MN\parallel BC$. Biết $AM=3$, $MB=2$, $AN=4{,}5$. Độ dài $NC$ bằng bao nhiêu?
+A. $3$
+B. $2{,}7$
+C. $6{,}75$
+D. $3{,}5$
+6. Điểm $B$ nằm giữa $A$ và $M$, điểm $C$ nằm giữa $A$ và $N$, với $AB=4$, $AM=6$, $AC=6$, $AN=9$. Kết luận nào đúng?
+A. $BC$ cắt $MN$
+B. $BC\perp MN$
+C. Không kết luận được
+D. $BC\parallel MN$

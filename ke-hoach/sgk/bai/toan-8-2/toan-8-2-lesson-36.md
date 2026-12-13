@@ -1,7 +1,6 @@
 ---
 id: toan-8-2-lesson-36
 title: Các trường hợp đồng dạng của hai tam giác vuông
-checked: yes
 nguon: gemini
 timanh: right angle triangles, similar geometric shapes
 images:

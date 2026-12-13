@@ -1,0 +1,192 @@
+### toan-9-2-item-031 (Toán 9: Gene trội trong các thế hệ lai)
+1. Trong một thí nghiệm lai giống, nếu thu được tổng số $200$ cây đời con thì số cây mang tính trạng trội theo tỉ lệ lý thuyết cơ bản là bao nhiêu?
+A. Khoảng $150$ cây
+B. Khoảng $100$ cây
+C. Khoảng $50$ cây
+D. Khoảng $120$ cây
+2. Khi đếm số lượng cây ở thế hệ lai, người ta ghi nhận có $240$ cây trội và $80$ cây lặn. Tỉ lệ giữa cây trội và cây lặn là bao nhiêu?
+A. Tỉ lệ $1:3$
+B. Tỉ lệ $2:1$
+C. Tỉ lệ $3:1$
+D. Tỉ lệ $1:1$
+3. Nếu xác suất xuất hiện cây mang gene lặn trong một phép lai là $0,25$, hãy tính số lượng cây mang gene lặn khi tổng số cây là $600$.
+A. $150$ cây
+B. $300$ cây
+C. $450$ cây
+D. $200$ cây
+4. Đại lượng nào sau đây cho biết mức độ phổ biến của tính trạng trội so với tổng số cá thể trong quần thể nghiên cứu?
+A. Tần số tuyệt đối
+B. Tần số tương đối
+C. Giá trị trung bình
+D. Phương sai thống kê
+5. Trong phép lai $Aa \times Aa$, xác suất đời con có kiểu gene $Aa$ là
+A. $\frac{1}{4}$
+B. $\frac{3}{4}$
+C. $\frac{1}{2}$
+D. $1$
+6. Phép lai $Aa \times Aa$ cho $800$ cây ở đời con. Số cây có kiểu gene $AA$ dự kiến là
+A. $100$ cây
+B. $200$ cây
+C. $400$ cây
+D. $600$ cây
+
+### khtn-8-1-lesson-1 (Khoa học tự nhiên 8: Sử dụng một số hoá chất, thiết bị cơ bản trong phòng thí nghiệm)
+1. Thiết bị nào sau đây dùng để đo nhiệt độ của chất lỏng trong quá trình làm thí nghiệm?
+A. Cốc thuỷ tinh
+B. Ống nghiệm
+C. Nhiệt kế
+D. Bình tam giác
+2. Khi em cần đong một lượng thể tích chất lỏng chính xác nhất trong phòng thí nghiệm, em nên chọn dụng cụ nào sau đây?
+A. Ống đong
+B. Ống nghiệm
+C. Đèn cồn
+D. Kẹp gỗ
+3. Nhãn dán trên lọ hoá chất trong phòng thí nghiệm KHÔNG cung cấp thông tin nào sau đây?
+A. Tên của hoá chất
+B. Nồng độ hoá chất
+C. Giá tiền hoá chất
+D. Ký hiệu cảnh báo
+4. Hành động nào sau đây là VI PHẠM quy tắc an toàn khi em làm việc với hoá chất?
+A. Đọc kỹ nhãn dán trước khi dùng
+B. Nếm thử vị hoá chất để nhận biết
+C. Đeo kính bảo mắt và găng tay
+D. Rửa tay sạch sau khi kết thúc
+5. Khi làm việc với hoá chất, chẳng may acid dính vào da, việc làm đầu tiên đúng là gì?
+A. Bôi kem hoặc dầu ăn lên chỗ bị dính
+B. Rửa ngay bằng thật nhiều nước sạch rồi báo giáo viên
+C. Dùng khăn khô lau mạnh cho sạch
+D. Chờ xem da có đau không rồi mới xử lí
+6. Khi đun chất lỏng trong ống nghiệm trên đèn cồn, cách làm nào sau đây là đúng?
+A. Đổ đầy chất lỏng vào ống và đậy kín nút
+B. Hướng miệng ống nghiệm về phía bạn bên cạnh
+C. Đun tập trung ở đáy ống ngay từ đầu, không lắc
+D. Kẹp ống bằng kẹp gỗ, nghiêng ống, hơ đều rồi đun và lắc nhẹ
+
+### khtn-8-1-lesson-2 (Khoa học tự nhiên 8: Phản ứng hoá học)
+1. Quá trình nào sau đây là hiện tượng hóa học?
+A. Cốc thủy tinh bị rơi xuống nền nhà vỡ thành nhiều mảnh nhỏ.
+B. Cây nến cháy trong không khí tạo thành khí carbon dioxide và hơi nước.
+C. Hòa tan muối ăn vào nước để tạo thành nước muối loãng.
+D. Dầu ăn bị hòa tan khi khuấy đều trong một cốc nước ấm.
+2. Dấu hiệu nào dưới đây chứng tỏ có phản ứng hóa học xảy ra?
+A. Nước đá bị tan chảy thành nước ở nhiệt độ phòng.
+B. Dây tóc bóng đèn điện phát sáng khi bật công tắc.
+C. Đốt cháy mẩu giấy xuất hiện than đen và khói.
+D. Đường kính trắng được nghiền nhỏ thành bột mịn.
+3. Trong phản ứng hóa học, chất ban đầu bị biến đổi gọi là gì?
+A. Chất sản phẩm
+B. Chất xúc tác
+C. Chất tham gia
+D. Dung môi hòa tan
+4. Hiện tượng nào sau đây thể hiện sự thay đổi về mặt vật lí?
+A. Đinh sắt để lâu ngoài trời bị phủ một lớp gỉ màu nâu.
+B. Cơm để lâu ngày trong điều kiện thường bị ôi thiu.
+C. Sữa tươi để ở nhiệt độ phòng lâu ngày bị chua và vón cục.
+D. Hòa tan đường phèn vào nước nóng để thu được nước đường.
+5. Phản ứng nào sau đây là phản ứng thu nhiệt?
+A. Nung đá vôi tạo vôi sống và khí carbon dioxide
+B. Đốt cháy than trong không khí
+C. Đốt cháy khí gas trong bếp
+D. Đốt cháy xăng trong động cơ
+6. Khi đun nóng tinh thể $\text{CuSO}_4\cdot 5\text{H}_2\text{O}$ màu xanh trong ống nghiệm khô thì hiện tượng nào xảy ra?
+A. Tinh thể tan chảy thành nước màu xanh
+B. Tinh thể chuyển sang màu trắng và có giọt nước ở thành ống
+C. Tinh thể phát sáng màu đỏ
+D. Tinh thể không thay đổi
+
+### khtn-8-1-lesson-4 (Khoa học tự nhiên 8: Dung dịch và nồng độ)
+1. Đại lượng nào cho biết số mol chất tan có trong một lít dung dịch?
+A. Nồng độ mol của dung dịch.
+B. Khối lượng riêng của chất.
+C. Nồng độ phần trăm dung dịch.
+D. Độ tan của chất trong nước.
+2. Khi hoà tan $10\ g$ đường vào $90\ g$ nước, khối lượng dung dịch thu được bằng bao nhiêu?
+A. Một trăm mười gam.
+B. Chín mươi gam.
+C. Một trăm gam.
+D. Tám mươi gam.
+3. Công thức nào dùng để tính nồng độ phần trăm của dung dịch?
+A. Chia thể tích dung dịch cho số mol chất tan.
+B. Nhân khối lượng chất tan với thể tích nước.
+C. Chia khối lượng chất tan cho dung dịch rồi nhân với một trăm phần trăm.
+D. Chia khối lượng dung môi cho khối lượng dung dịch.
+4. Tính nồng độ mol của $0,2\ mol$ chất tan trong $0,5\ lít$ dung dịch.
+A. Bốn mươi phần trăm.
+B. Không phẩy bốn mol trên lít.
+C. Không phẩy một mol trên lít.
+D. Hai phẩy năm mol trên lít.
+5. Ở một nhiệt độ xác định, $12\ g$ nước hoà tan tối đa $4,2\ g$ một chất rắn. Độ tan của chất đó là bao nhiêu?
+A. $28\ g$
+B. $50,4\ g$
+C. $8,4\ g$
+D. $35\ g$
+6. Cần pha $200\ g$ dung dịch NaCl $5\%$. Khối lượng NaCl và nước cần lấy lần lượt là bao nhiêu?
+A. $10\ g$ NaCl và $190\ g$ nước
+B. $5\ g$ NaCl và $195\ g$ nước
+C. $20\ g$ NaCl và $180\ g$ nước
+D. $10\ g$ NaCl và $200\ g$ nước
+
+### khtn-8-1-lesson-5 (Khoa học tự nhiên 8: Định luật bảo toàn khối lượng và phương trình hoá học)
+1. Đun nóng $10\text{ g}$ đá vôi $\text{CaCO}_3$ thu được $5,6\text{ g}$ vôi sống $\text{CaO}$ và khí $\text{CO}_2$. Khối lượng khí $\text{CO}_2$ thoát ra là bao nhiêu?
+A. $4,4\text{ g}$
+B. $5,6\text{ g}$
+C. $10\text{ g}$
+D. $3,2\text{ g}$
+2. Cho sơ đồ phản ứng chưa cân bằng: $\text{Na} + \text{O}_2 \rightarrow \text{Na}_2\text{O}$. Hệ số thích hợp lần lượt của $\text{Na}$, $\text{O}_2$, $\text{Na}_2\text{O}$ là gì?
+A. $2, 1, 2$
+B. $4, 1, 2$
+C. $1, 1, 1$
+D. $2, 2, 1$
+3. Phát biểu nào sau đây đúng về định luật bảo toàn khối lượng trong phản ứng hoá học?
+A. Khối lượng các chất sản phẩm luôn lớn hơn khối lượng chất tham gia.
+B. Tổng khối lượng các chất sản phẩm bằng tổng khối lượng các chất tham gia.
+C. Chỉ áp dụng cho các phản ứng xảy ra trong bình kín hoàn toàn.
+D. Khối lượng chất tham gia giảm dần theo thời gian phản ứng kết thúc.
+4. Trong quá trình phản ứng hoá học diễn ra, yếu tố nào sau đây luôn được bảo toàn?
+A. Tổng số phân tử của các chất
+B. Tổng số mol của các chất khí
+C. Tổng số nguyên tử của mỗi nguyên tố
+D. Thể tích tổng cộng của các chất
+5. Phương trình $2\text{Mg} + \text{O}_2 \rightarrow 2\text{MgO}$ cho biết tỉ lệ số nguyên tử Mg : phân tử $\text{O}_2$ : phân tử MgO là bao nhiêu?
+A. $1:1:1$
+B. $1:2:1$
+C. $2:2:1$
+D. $2:1:2$
+6. Hệ số của $\text{O}_2$ trong phương trình $\text{CH}_4 + ?\text{O}_2 \rightarrow \text{CO}_2 + 2\text{H}_2\text{O}$ là bao nhiêu?
+A. $2$
+B. $1$
+C. $3$
+D. $4$
+
+### khtn-8-1-lesson-6 (Khoa học tự nhiên 8: Tính theo phương trình hoá học)
+1. Theo phương trình $2H_2+O_2\rightarrow2H_2O$, 3 mol O2 phản ứng hết với đủ H2 tạo bao nhiêu mol nước?
+A. 1,5
+B. 3
+C. 6
+D. 2
+2. Có 0,5 mol CaCO3, lấy M bằng 100 g/mol. Khối lượng là bao nhiêu?
+A. 50 g
+B. 200 g
+C. 100 g
+D. 0,5 g
+3. Lí thuyết thu 20 g, thực tế thu 15 g sản phẩm tinh khiết. Hiệu suất bằng bao nhiêu?
+A. 25%
+B. 133%
+C. 50%
+D. 75%
+4. Ở 25 độ C, 1 bar, 2 mol khí chiếm bao nhiêu lít?
+A. 24,79
+B. 49,58
+C. 44,8
+D. 12,395
+5. Ở $25\ ^\circ\text{C}$, $1$ bar, $0,2\ mol$ khí $\text{CO}_2$ có thể tích gần bằng bao nhiêu?
+A. $4,48\ L$
+B. $4,96\ L$
+C. $2,479\ L$
+D. $49,58\ L$
+6. Theo lí thuyết thu được $5,6\ g$ sản phẩm; hiệu suất $75\%$ thì khối lượng sản phẩm thực tế là bao nhiêu?
+A. $4,2\ g$
+B. $7,47\ g$
+C. $3,36\ g$
+D. $5,6\ g$
+

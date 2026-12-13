@@ -1,7 +1,6 @@
 ---
 id: toan-9-2-lesson-21
 title: Giải bài toán bằng cách lập phương trình
-checked: yes
 nguon: gemini
 timanh: word problem math. student studying
 images:

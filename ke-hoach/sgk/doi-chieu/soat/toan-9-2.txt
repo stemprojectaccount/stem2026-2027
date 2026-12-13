@@ -1,0 +1,869 @@
+### toan-9-1-lesson-13 (Toán 9: Mở đầu về đường tròn)
+## Mục tiêu
+- Nhận biết các khái niệm cơ bản về đường tròn, tâm và bán kính.
+- Hiểu tính chất đối xứng tâm và đối xứng trục của đường tròn.
+
+## Kiến thức cần nhớ
+Em hãy tưởng tượng khi em cắm mũi nhọn của compa xuống giấy và quay một vòng, em sẽ vẽ được hình tròn quen thuộc. Đường tròn tâm $O$ bán kính $R$ là tập hợp các điểm cách điểm $O$ cố định một khoảng cách bằng $R$. 
+- Điểm $M$ thuộc đường tròn tâm $O$ bán kính $R$ khi và chỉ khi đoạn thẳng $OM = R$.
+- Điểm $M$ nằm trong đường tròn khi khoảng cách $OM < R$.
+- Điểm $M$ nằm ngoài đường tròn khi khoảng cách $OM > R$.
+- Đường tròn là hình có tâm đối xứng chính là tâm $O$ của đường tròn.
+- Đường tròn có vô số trục đối xứng là bất kỳ đường thẳng nào đi qua tâm $O$.
+- Qua ba điểm không thẳng hàng, em chỉ vẽ được duy nhất một đường tròn đi qua các điểm đó.
+
+**Đường kính và bán kính.** Đường kính là đoạn thẳng đi qua tâm nối hai điểm của đường tròn, có độ dài bằng $2R$. Em cần phân biệt đường tròn $(O; R)$ (chỉ gồm các điểm cách $O$ một khoảng $R$) với hình tròn (gồm cả các điểm bên trong).
+
+**Đường tròn ngoại tiếp tam giác.** Tâm đường tròn đi qua ba đỉnh của tam giác là giao điểm ba đường trung trực của tam giác. Với tam giác vuông, tâm là trung điểm cạnh huyền và bán kính bằng nửa cạnh huyền.
+
+## Ví dụ
+**Ví dụ 1.** Cho đường tròn tâm $O$ bán kính $5$ cm. Xác định vị trí của điểm $A$ biết độ dài đoạn thẳng $OA = 4$ cm.
+Bước 1. So sánh độ dài $OA$ với bán kính $R$. Ta thấy $4 < 5$, suy ra $OA < R$.
+Bước 2. Kết luận điểm $A$ nằm trong đường tròn tâm $O$.
+
+**Ví dụ 2.** Cho tam giác $ABC$ vuông tại $A$. Xác định tâm đường tròn đi qua ba đỉnh của tam giác này.
+Bước 1. Gọi $M$ là trung điểm của cạnh huyền $BC$.
+Bước 2. Tam giác vuông nhận trung điểm cạnh huyền làm tâm đường tròn ngoại tiếp, vậy đường tròn đi qua ba điểm $A$, $B$, $C$ có tâm $M$.
+
+**Ví dụ 3.** Cho tam giác $ABC$ vuông tại $A$ có $AB = 6$ cm, $AC = 8$ cm. Tính bán kính đường tròn đi qua ba đỉnh.
+Bước 1. Theo định lí Pythagore, $BC = \sqrt{6^2 + 8^2} = \sqrt{100} = 10$ cm.
+Bước 2. Bán kính bằng nửa cạnh huyền nên $R = 10 : 2 = 5$ cm.
+
+**Ví dụ 4.** Cho đường tròn $(O; 5\text{ cm})$ và ba điểm $A$, $B$, $C$ có $OA = 3$ cm, $OB = 5$ cm, $OC = 7$ cm. Vì $OA < 5$ nên $A$ nằm trong đường tròn; $OB = 5$ nên $B$ nằm trên đường tròn; $OC > 5$ nên $C$ nằm ngoài đường tròn.
+
+## Dễ nhầm
+- Nhầm lẫn giữa hình tròn và đường tròn, trong đó đường tròn chỉ là đường viền bao quanh còn hình tròn gồm cả phần bên trong.
+- Quên điều kiện ba điểm phải không thẳng hàng mới xác định được duy nhất một đường tròn.
+
+## Tóm tắt
+- Đường tròn tâm $O$ bán kính $R$ gồm các điểm cách $O$ một khoảng bằng $R$.
+- Đường tròn có tâm đối xứng và vô số trục đối xứng qua tâm.
+
+CÂU HỎI
+1. Cho đường tròn tâm $O$ bán kính $6$ cm. Điểm $N$ nằm cách tâm $O$ một khoảng $7$ cm thì điểm $N$ nằm ở vị trí nào?
+A. Nằm trong đường tròn tâm $O$
+B. Nằm trên đường tròn tâm $O$
+C. Nằm ngoài đường trùng tâm $O$
+D. Trùng với tâm của đường tròn
+2. Đường tròn tâm $O$ nhận đường thẳng nào sau đây làm trục đối xứng?
+A. Đường thẳng bất kỳ đi qua tâm $O$
+B. Đường thẳng cách tâm $O$ một khoảng
+C. Bất kỳ đường tiếp tuyến của đường tròn
+D. Đường thẳng nằm hoàn toàn ngoài hình
+3. Cho điểm $P$ nằm trong đường tròn tâm $O$ bán kính $R$. Khẳng định nào sau đây là đúng về khoảng cách $OP$?
+A. $OP$ lớn hơn bán kính $R$
+B. $OP$ nhỏ hơn bán kính $R$
+C. $OP$ bằng với bán kính $R$
+D. $OP$ bằng hai lần bán kính $R$
+4. Cho ba điểm $E$, $F$, $G$ không thẳng hàng. Có thể vẽ được bao nhiêu đường tròn đi qua cả ba điểm này?
+A. Không vẽ được đường tròn nào
+B. Vẽ được đúng hai đường tròn
+C. Vẽ được đúng một đường tròn
+D. Vẽ được vô số đường tròn khác
+5. Tam giác vuông có hai cạnh góc vuông là $6$ cm và $8$ cm. Bán kính đường tròn đi qua ba đỉnh của tam giác là
+A. $5$ cm
+B. $4$ cm
+C. $10$ cm
+D. $7$ cm
+6. Cho đường tròn $(O; 4\text{ cm})$ và điểm $M$ có $OM = 4$ cm. Vị trí của $M$ so với đường tròn là
+A. Nằm trong đường tròn
+B. Nằm ngoài đường tròn
+C. Trùng với tâm $O$
+D. Nằm trên đường tròn
+
+### toan-9-1-lesson-14 (Toán 9: Cung và dây của một đường tròn)
+## Mục tiêu
+- Nhận biết khái niệm cung và dây của một đường tròn.
+- Vận dụng quan hệ giữa đường kính và dây cung để giải toán.
+
+## Kiến thức cần nhớ
+Khi em học về đường tròn, hai điểm phân biệt trên đường tròn chia đường tròn thành hai phần, mỗi phần gọi là một cung tròn. Dây cung là đoạn thẳng nối hai điểm bất kì trên đường tròn. Dây đi qua tâm là đường kính, và đường kính chính là dây cung lớn nhất của đường tròn. 
+
+Trong một đường tròn, đường kính vuông góc với một dây thì đi qua trung điểm của dây ấy. Ngược lại, đường kính đi qua trung điểm của một dây không đi qua tâm thì vuông góc với dây đó. Hơn nữa, hai dây bằng nhau thì cách đều tâm và ngược lại, hai dây cách đều tâm thì bằng nhau. Các định lí này giúp em tính độ dài đoạn thẳng và số đo góc trong hình học.
+
+**Độ dài dây theo khoảng cách đến tâm.** Gọi $R$ là bán kính, $d$ là khoảng cách từ tâm $O$ đến dây $AB$. Hạ $OH \perp AB$ thì $H$ là trung điểm của $AB$. Theo định lí Pythagore, $AH = \sqrt{R^2 - d^2}$ nên $AB = 2\sqrt{R^2 - d^2}$.
+
+**So sánh hai dây.** Dây nào gần tâm hơn (khoảng cách $d$ nhỏ hơn) thì dài hơn. Dây dài nhất là đường kính, có độ dài $2R$ (khi $d = 0$). Mọi dây đều có độ dài không vượt quá $2R$.
+
+## Ví dụ
+**Ví dụ 1.** Cho đường tròn tâm $O$ bán kính $10$ cm có dây cung $AB = 16$ cm. Tính khoảng cách từ tâm $O$ đến dây cung $AB$.
+Bước 1. Vẽ đường kính vuông góc với dây $AB$ tại điểm $H$, ta có $H$ là trung điểm của $AB$ nên $AH = 8$ cm.
+Bước 2. Xét tam giác vuông $OHA$ tại $H$, áp dụng định lí Pythagore có $OH = \sqrt{OA^2 - AH^2} = \sqrt{10^2 - 8^2} = 6$ cm.
+
+**Ví dụ 2.** Đường tròn $(O; 5\text{ cm})$ có dây $AB$ cách tâm $3$ cm. Tính $AB$.
+Ta có $AH = \sqrt{5^2 - 3^2} = \sqrt{16} = 4$ cm nên $AB = 2 \cdot 4 = 8$ cm.
+
+**Ví dụ 3.** Trong đường tròn $(O; 10\text{ cm})$, dây $AB$ cách tâm $6$ cm, dây $CD$ cách tâm $8$ cm. Ta có $AB = 2\sqrt{100 - 36} = 16$ cm và $CD = 2\sqrt{100 - 64} = 12$ cm. Dây $AB$ gần tâm hơn nên dài hơn, đúng với $16 > 12$.
+
+## Dễ nhầm
+- Nhầm lẫn giữa dây cung và cung tròn, trong đó dây là đoạn thẳng còn cung là phần đường tròn.
+
+## Tóm tắt
+- Dây cung nối hai điểm trên đường tròn, đường kính là dây lớn nhất qua tâm.
+- Đường kính vuông góc dây cung thì đi qua trung điểm dây đó.
+
+CÂU HỎI
+1. Cho đường tròn tâm $O$ có dây cung $AB$ bằng $12$ cm và khoảng cách từ tâm $O$ đến dây cung này bằng $8$ cm. Bán kính của đường tròn tâm $O$ bằng bao nhiêu?
+A. $10$ cm
+B. $14$ cm
+C. $12$ cm
+D. $16$ cm
+2. Cho đường tròn tâm $O$ có hai dây cung $AB$ và $CD$. Biết khoảng cách từ tâm $O$ đến dây $AB$ lớn hơn khoảng cách từ tâm $O$ đến dây $CD$. Khẳng định nào sau đây đúng về độ dài của hai dây cung này?
+A. Độ dài hai dây cung này luôn luôn bằng nhau
+B. Dây cung $AB$ có độ dài lớn hơn dây cung $CD$
+C. Dây cung $AB$ có độ dài nhỏ hơn dây cung $CD$
+D. Không đủ dữ kiện để so sánh hai dây cung
+3. Cho đường tròn tâm $O$ có dây cung $AB$ không đi qua tâm. Gọi $I$ là trung điểm của dây $AB$. Góc giữa đường thẳng $OI$ và đường thẳng $AB$ bằng bao nhiêu độ?
+A. $90^\circ$
+B. $45^\circ$
+C. $60^\circ$
+D. $30^\circ$
+4. Cho đường tròn tâm $O$ có bán kính bằng $13$ cm. Một dây cung của đường tròn này có độ dài bằng $24$ cm. Khoảng cách từ tâm $O$ đến dây cung đó bằng bao nhiêu?
+A. $6$ cm
+B. $7$ cm
+C. $5$ cm
+D. $8$ cm
+5. Đường tròn bán kính $10$ cm có một dây cách tâm $6$ cm. Độ dài dây đó là
+A. $8$ cm
+B. $12$ cm
+C. $16$ cm
+D. $20$ cm
+6. Trong các dây của đường tròn bán kính $7$ cm, dây dài nhất có độ dài là
+A. $7$ cm
+B. $14$ cm
+C. $21$ cm
+D. $28$ cm
+
+### toan-9-1-lesson-15 (Toán 9: Độ dài của cung tròn. Diện tích hình quạt tròn và hình vành khuyên)
+## Mục tiêu
+- Nắm vững công thức tính độ dài cung tròn, diện tích hình quạt tròn và hình vành khuyên.
+- Vận dụng linh hoạt các công thức này vào việc giải các bài toán thực tế cơ bản.
+
+## Kiến thức cần nhớ
+Khi em muốn tính số đo đường đi quanh một góc cua tròn hoặc phần bánh pizza được cắt ra, em cần dùng đến các công thức hình học quen thuộc. Cả lớp hãy ghi nhớ các đại lượng quan trọng của đường tròn bán kính $R$ và số đo cung tròn là $n^\circ$.
+- Độ dài cung tròn số đo $n^\circ$ được tính bằng công thức $l = \frac{\pi R n}{180}$.
+- Diện tích hình quạt tròn bán kính $R$ ứng với cung $n^\circ$ tính theo công thức $S = \frac{\pi R^2 n}{360}$.
+- Diện tích hình vành khuyên giới hạn bởi hai đường tròn đồng tâm bán kính $R$ và $r$ (với $R > r$) là $S = \pi (R^2 - r^2)$.
+
+**Chu vi và quãng đường lăn.** Chu vi đường tròn bán kính $R$ là $C = 2\pi R$. Bánh xe lăn không trượt một vòng thì đi được quãng đường đúng bằng chu vi bánh xe; lăn $k$ vòng thì đi được $2\pi R k$.
+
+**Chuyển động của kim đồng hồ.** Kim phút quay một vòng ($360^\circ$) trong $60$ phút, tức $6^\circ$ mỗi phút. Kim giờ quay $360^\circ$ trong $12$ giờ, tức $30^\circ$ mỗi giờ. Đầu kim vạch nên một cung tròn có bán kính bằng chiều dài kim.
+
+**Hình viên phân.** Hình viên phân là phần hình tròn giới hạn bởi một cung và dây căng cung đó. Với cung nhỏ hơn nửa đường tròn, diện tích viên phân bằng diện tích hình quạt trừ diện tích tam giác tạo bởi hai bán kính và dây.
+
+## Ví dụ
+**Ví dụ 1.** Tính độ dài cung tròn $60^\circ$ của đường tròn có bán kính $R = 6$ cm.
+Bước 1. Áp dụng công thức tính độ dài cung tròn với $n = 60$ và $R = 6$.
+Bước 2. Thay số vào ta có $l = \frac{\pi \cdot 6 \cdot 60}{180} = 2\pi$ cm.
+
+**Ví dụ 2.** Tính diện tích hình quạt tròn có bán kính $R = 4$ cm và số đo cung $90^\circ$.
+Bước 1. Sử dụng công thức diện tích hình quạt tròn với $n = 90$ và $R = 4$.
+Bước 2. Tính toán kết quả $S = \frac{\pi \cdot 4^2 \cdot 90}{360} = 4\pi$ cm$^2$.
+
+**Ví dụ 3 (bánh xe).** Bánh xe bán kính $0,3$ m lăn $10$ vòng. Quãng đường đi được là $10 \cdot 2\pi \cdot 0,3 = 6\pi \approx 18,85$ m.
+
+**Ví dụ 4 (kim đồng hồ).** Kim phút dài $12$ cm. Sau $20$ phút kim quay $20 \cdot 6^\circ = 120^\circ$. Đầu kim đi được $l = \frac{\pi \cdot 12 \cdot 120}{180} = 8\pi \approx 25,13$ cm.
+
+**Ví dụ 5 (viên phân).** Tính diện tích hình viên phân giới hạn bởi cung $60^\circ$ của đường tròn bán kính $6$ cm và dây căng cung.
+Bước 1. Diện tích quạt: $\frac{\pi \cdot 6^2 \cdot 60}{360} = 6\pi$ cm$^2$.
+Bước 2. Tam giác $OAB$ có $OA = OB = 6$ và góc ở tâm $60^\circ$ nên là tam giác đều cạnh $6$, diện tích $\frac{\sqrt{3}}{4} \cdot 6^2 = 9\sqrt{3}$ cm$^2$.
+Bước 3. Diện tích viên phân: $6\pi - 9\sqrt{3} \approx 18,85 - 15,59 = 3,26$ cm$^2$.
+
+## Dễ nhầm
+- Nhầm lẫn giữa công thức chia cho $180$ khi tính độ dài cung và chia cho $360$ khi tính diện tích hình quạt tròn.
+
+## Tóm tắt
+- Độ dài cung tròn phụ thuộc vào bán kính và số đo góc ở tâm tạo ra cung đó.
+- Diện tích hình quạt tròn và hình vành khuyên giúp giải quyết các bài toán về phần diện tích giới hạn bởi cung và đường tròn.
+
+CÂU HỎI
+1. Một đường tròn có bán kính $R = 10$ cm, độ dài cung tròn $36^\circ$ trên đường tròn đó bằng bao nhiêu?
+A. $\pi$ cm
+B. $2\pi$ cm
+C. $4\pi$ cm
+D. $5\pi$ cm
+2. Hình quạt tròn bán kính $R = 6$ cm ứng với cung $60^\circ$ có diện tích bằng bao nhiêu?
+A. $6\pi$ cm$^2$
+B. $4\pi$ cm$^2$
+C. $3\pi$ cm$^2$
+D. $2\pi$ cm$^2$
+3. Hình vành khuyên tạo bởi hai đường tròn đồng tâm có bán kính lớn $R = 7$ cm và bán kính nhỏ $r = 4$ cm có diện tích là bao nhiêu?
+A. $33\pi$ cm$^2$
+B. $49\pi$ cm$^2$
+C. $16\pi$ cm$^2$
+D. $65\pi$ cm$^2$
+4. Cho cung tròn có độ dài $l = 5\pi$ cm và bán kính $R = 10$ cm, số đo của cung tròn đó là bao nhiêu?
+A. $45^\circ$
+B. $90^\circ$
+C. $60^\circ$
+D. $120^\circ$
+5. Bánh xe bán kính $0,5$ m lăn $4$ vòng. Quãng đường đi được là
+A. $2\pi$ m
+B. $\pi$ m
+C. $8\pi$ m
+D. $4\pi$ m
+6. Hình viên phân giới hạn bởi cung $90^\circ$ của đường tròn bán kính $4$ cm và dây căng cung có diện tích là
+A. $(4\pi + 8)$ cm$^2$
+B. $(8\pi - 4)$ cm$^2$
+C. $(4\pi - 8)$ cm$^2$
+D. $(16\pi - 8)$ cm$^2$
+
+### toan-9-1-lesson-16 (Toán 9: Vị trí tương đối của đường thẳng và đường tròn)
+## Mục tiêu
+- Nhận biết các vị trí tương đối của đường thẳng và đường tròn dựa vào số điểm chung.
+- Tính khoảng cách từ tâm đường tròn đến đường thẳng để xác định vị trí tương đối.
+
+## Kiến thức cần nhớ
+Khi em bơm xe đạp, nếu thanh kim loại chạm vào vành xe tại một điểm, đó chính là hình ảnh vị trí tiếp xúc giữa đường thẳng và đường tròn. Xét đường thẳng $a$ và đường tròn $(O; R)$ với $d$ là khoảng cách từ tâm $O$ đến đường thẳng $a$.
+- Đường thẳng và đường tròn cắt nhau khi $d < R$. Hai đối tượng có hai điểm chung và khoảng cách nhỏ hơn bán kính.
+- Đường thẳng và đường tròn tiếp xúc nhau khi $d = R$. Hai đối tượng có một điểm chung duy nhất, đường thẳng được gọi là tiếp tuyến.
+- Đường thẳng và đường tròn không giao nhau khi $d > R$. Hai đối tượng không có điểm chung nào.
+
+**Dấu hiệu nhận biết tiếp tuyến.** Nếu một đường thẳng đi qua một điểm của đường tròn và vuông góc với bán kính tại điểm đó thì đường thẳng ấy là tiếp tuyến của đường tròn. Ngược lại, tiếp tuyến vuông góc với bán kính đi qua tiếp điểm.
+
+**Hai tiếp tuyến cắt nhau.** Từ điểm $M$ nằm ngoài đường tròn $(O)$ kẻ hai tiếp tuyến $MA$, $MB$ ($A$, $B$ là tiếp điểm). Khi đó:
+- $MA = MB$.
+- $MO$ là tia phân giác của góc $AMB$.
+- $OM$ là tia phân giác của góc $AOB$.
+Lí do: hai tam giác vuông $OAM$ và $OBM$ có $OA = OB$ (bán kính) và chung cạnh huyền $OM$ nên bằng nhau.
+
+## Ví dụ
+**Ví dụ 1.** Cho đường tròn $(O; 5\text{ cm})$ và đường thẳng $a$. Biết khoảng cách từ $O$ đến đường thẳng $a$ là $d = 3\text{ cm}$. Xác định vị trí tương đối của đường thẳng $a$ và đường tròn $(O)$.
+Bước 1. So sánh khoảng cách $d$ và bán kính $R$, ta có $3 < 5$, suy ra $d < R$.
+Bước 2. Kết luận đường thẳng $a$ và đường tròn $(O)$ cắt nhau.
+
+**Ví dụ 2.** Cho đường tròn $(O)$ bán kính $R = 4\text{ cm}$ và điểm $H$ nằm trên đường thẳng $b$ sao cho đoạn thẳng $OH = 4\text{ cm}$. Xác định vị trí tương đối.
+Bước 1. Khoảng cách từ tâm $O$ đến đường thẳng $b$ là $d = OH = 4\text{ cm}$.
+Bước 2. Vì $d = R = 4\text{ cm}$, đường thẳng $b$ và đường tròn $(O)$ tiếp xúc nhau.
+
+**Ví dụ 3.** Cho tam giác $ABC$ có $AB = 3$, $AC = 4$, $BC = 5$. Chứng minh $AC$ là tiếp tuyến của đường tròn $(B; 3)$.
+Ta có $AB^2 + AC^2 = 9 + 16 = 25 = BC^2$ nên tam giác vuông tại $A$, tức $AC \perp AB$. Điểm $A$ thuộc đường tròn $(B; 3)$ vì $BA = 3$, và $AC$ vuông góc với bán kính $BA$ tại $A$. Vậy $AC$ là tiếp tuyến.
+
+**Ví dụ 4.** Đường tròn $(O; 3\text{ cm})$, điểm $M$ có $OM = 5$ cm, $MA$ là tiếp tuyến tại $A$. Tam giác $OAM$ vuông tại $A$ nên $MA = \sqrt{5^2 - 3^2} = 4$ cm.
+
+## Dễ nhầm
+- Nhầm lẫn giữa số điểm chung và độ dài đoạn thẳng $d$ so với bán kính $R$.
+- Quên không tính khoảng cách vuông góc từ tâm đến đường thẳng mà lấy độ dài đoạn thẳng bất kỳ.
+
+## Tóm tắt
+- Vị trí tương đối phụ thuộc vào số điểm chung và khoảng cách $d$ so với bán kính $R$.
+- Cắt nhau khi $d < R$, tiếp xúc khi $d = R$, không giao nhau khi $d > R$.
+
+CÂU HỎI
+1. Cho đường tròn $(O; 6\text{ cm})$ và đường thẳng $xy$. Biết khoảng cách từ tâm $O$ đến đường thẳng $xy$ bằng $8\text{ cm}$. Vị trí tương đối của đường thẳng $xy$ và đường tròn $(O)$ là gì?
+A. Đường thẳng và đường tròn không giao nhau vì khoảng cách lớn hơn bán kính.
+B. Đường thẳng và đường tròn tiếp xúc nhau vì khoảng cách bằng bán kính.
+C. Đường thẳng cắt đường tròn tại hai điểm phân biệt vì khoảng cách nhỏ hơn bán kính.
+D. Đường thẳng đi qua tâm của đường tròn cho trước.
+2. Cho đường tròn $(O)$ có bán kính $R = 5\text{ cm}$. Gọi $d$ là khoảng cách từ tâm $O$ đến đường thẳng $c$. Điều kiện của $d$ để đường thẳng $c$ và đường tròn $(O)$ tiếp xúc nhau là gì?
+A. Khoảng cách $d$ lớn hơn $5\text{ cm}$.
+B. Khoảng cách $d$ nhỏ hơn $5\text{ cm}$.
+C. Khoảng cách $d$ bằng $5\text{ cm}$.
+D. Khoảng cách $d$ bằng $0\text{ cm}$.
+3. Khi đường thẳng và đường tròn cắt nhau, số điểm chung giữa chúng là bao nhiêu?
+A. Không có điểm chung nào.
+B. Đúng một điểm chung duy nhất.
+C. Có vô số điểm chung tạo thành đoạn thẳng.
+D. Đúng hai điểm chung phân biệt.
+4. Cho điểm $I$ nằm ngoài đường tròn $(O; R)$. Vẽ đường thẳng đi qua $I$ sao cho khoảng cách từ $O$ đến đường thẳng đó bằng $R$. Đường thẳng này có vị trí thế nào với đường tròn?
+A. Là tiếp tuyến của đường tròn.
+B. Là một cát tuyến của đường tròn.
+C. Không có điểm chung với đường tròn.
+D. Đi qua tâm của đường tròn.
+5. Từ điểm $M$ ngoài đường tròn $(O; 6\text{ cm})$ kẻ tiếp tuyến $MA$. Biết $OM = 10$ cm. Độ dài $MA$ là
+A. $4$ cm
+B. $8$ cm
+C. $12$ cm
+D. $16$ cm
+6. Từ điểm $M$ kẻ hai tiếp tuyến $MA$, $MB$ tới đường tròn $(O)$, biết $\widehat{AMB} = 60^\circ$. Số đo góc $\widehat{AMO}$ là
+A. $60^\circ$
+B. $120^\circ$
+C. $30^\circ$
+D. $90^\circ$
+
+### toan-9-1-lesson-17 (Toán 9: Vị trí tương đối của hai đường tròn)
+## Mục tiêu
+- Nhận biết các vị trí tương đối của hai đường tròn là cắt nhau, tiếp xúc nhau và không giao nhau.
+- Hiểu hệ thức giữa khoảng cách tâm và tổng hiệu bán kính trong từng vị trí tương đối.
+
+## Kiến thức cần nhớ
+Khi em vẽ hai đường tròn trên một mặt phẳng, chúng có thể cắt nhau, chạm nhau hoặc rời nhau hoàn toàn phải không nào. Gọi tâm hai đường tròn là $O$ và $O'$, bán kính lần lượt là $R$ và $r$ với $R \ge r$. Khoảng cách giữa hai tâm $OO'$ gọi là $d$.
+- Hai đường tròn cắt nhau khi chúng có hai điểm chung, khi đó $R - r < d < R + r$.
+- Hai đường tròn tiếp xúc nhau khi chúng có một điểm chung duy nhất. Tiếp xúc ngoài khi $d = R + r$ và tiếp xúc trong khi $d = R - r$.
+- Hai đường tròn không giao nhau khi chúng không có điểm chung nào. Ở ngoài nhau khi $d > R + r$ và đựng nhau khi $d < R - r$. Trường hợp đặc biệt khi $d = 0$ thì hai đường tròn đồng tâm.
+
+**Số tiếp tuyến chung.** Số đường thẳng tiếp xúc cả hai đường tròn phụ thuộc vị trí tương đối: ở ngoài nhau có $4$, tiếp xúc ngoài có $3$, cắt nhau có $2$, tiếp xúc trong có $1$, đựng nhau không có.
+
+**Tìm khoảng cách tâm.** Hai đường tròn bán kính $R$ và $r$ tiếp xúc nhau thì $d = R + r$ (tiếp xúc ngoài) hoặc $d = R - r$ (tiếp xúc trong). Khi bài toán chưa nói rõ kiểu tiếp xúc, em xét cả hai trường hợp.
+
+## Ví dụ
+**Ví dụ 1.** Cho hai đường tròn $(O; 5\text{ cm})$ và $(O'; 3\text{ cm})$ có khoảng cách giữa hai tâm là $OO' = 6\text{ cm}$. Xác định vị trí tương đối của hai đường tròn này.
+Bước 1. Ta tính hiệu và tổng hai bán kính là $R - r = 5 - 3 = 2\text{ cm}$ và $R + r = 5 + 3 = 8\text{ cm}$.
+Bước 2. So sánh khoảng cách tâm $d = 6\text{ cm}$, ta thấy $2 < 6 < 8$, tức là $R - r < d < R + r$. Vậy hai đường tròn cắt nhau.
+
+**Ví dụ 2.** Hai đường tròn bán kính $6$ cm và $4$ cm tiếp xúc nhau. Tính khoảng cách giữa hai tâm.
+Nếu tiếp xúc ngoài thì $d = 6 + 4 = 10$ cm. Nếu tiếp xúc trong thì $d = 6 - 4 = 2$ cm.
+
+**Ví dụ 3.** Hai đường tròn $(O; 5\text{ cm})$ và $(O'; 3\text{ cm})$ có $OO' = 8$ cm. Vì $d = 8 = 5 + 3$ nên chúng tiếp xúc ngoài và có $3$ tiếp tuyến chung.
+
+**Ví dụ 4.** Hai đường tròn cùng tâm có bán kính $5$ cm và $3$ cm. Khi đó $d = 0 < R - r = 2$ nên đường tròn nhỏ nằm trong đường tròn lớn, hai đường tròn đựng nhau và không có tiếp tuyến chung.
+
+## Dễ nhầm
+- Nhầm lẫn giữa điều kiện tiếp xúc ngoài $d = R + r$ và tiếp xúc trong $d = R - r$.
+
+## Tóm tắt
+- Hai đường tròn cắt nhau khi $R - r < d < R + r$.
+- Hai đường tròn tiếp xúc nhau khi $d = R + r$ hoặc $d = R - r$.
+- Hai đường tròn không giao nhau khi $d > R + r$ hoặc $d < R - r$.
+
+CÂU HỎI
+1. Cho hai đường tròn $(O; 7\text{ cm})$ và $(O'; 2\text{ cm})$ có khoảng cách giữa hai tâm là $9\text{ cm}$. Vị trí tương đối của hai đường tròn này là gì?
+A. Tiếp xúc trong.
+B. Tiếp xúc ngoài.
+C. Cắt nhau.
+D. Ở ngoài nhau.
+2. Cho hai đường tròn có bán kính lần lượt là $8\text{ cm}$ và $3\text{ cm}$, khoảng cách giữa hai tâm là $4\text{ cm}$. Vị trí tương đối của hai đường tròn là gì?
+A. Đựng nhau.
+B. Cắt nhau.
+C. Tiếp xúc trong.
+D. Ở ngoài nhau.
+3. Hai đường tròn $(O; R)$ và $(O'; r)$ với $R > r$ được gọi là cắt nhau khi khoảng cách $d$ giữa hai tâm thỏa mãn điều kiện nào sau đây?
+A. $d = R - r$
+B. $R - r < d < R + r$
+C. $d > R + r$
+D. $d = R + r$
+4. Cho hai đường tròn $(O; 10\text{ cm})$ và $(O'; 4\text{ cm})$ có khoảng cách giữa hai tâm $OO' = 15\text{ cm}$. Hai đường tròn này có vị trí tương đối như thế nào?
+A. Ở ngoài nhau.
+B. Cắt nhau.
+C. Tiếp xúc ngoài.
+D. Đựng nhau.
+5. Hai đường tròn có bán kính $9$ cm và $4$ cm, khoảng cách giữa hai tâm là $5$ cm. Vị trí tương đối của chúng là
+A. Ở ngoài nhau
+B. Cắt nhau
+C. Tiếp xúc trong
+D. Tiếp xúc ngoài
+6. Hai đường tròn cắt nhau có bao nhiêu tiếp tuyến chung?
+A. $1$
+B. $2$
+C. $3$
+D. $4$
+
+### toan-9-2-lesson-18 (Toán 9: Hàm số y = ax² (a ≠ 0))
+## Mục tiêu
+- Hiểu được định nghĩa và tính chất của hàm số $y = ax^2$ với $a \neq 0$.
+- Biết cách tính giá trị của hàm số và vẽ đồ thị của hàm số này.
+
+## Kiến thức cần nhớ
+Em hãy tưởng tượng khi thả một hòn đá rơi tự do, quãng đường đi được liên hệ với thời gian qua một công thức có dạng hàm số bậc hai. Hàm số $y = ax^2$ với hệ số $a$ khác không là một dạng hàm số rất quen thuộc trong toán học và đời sống.
+- Tập xác định: Hàm số này xác định với mọi số thực $x$.
+- Tính chất biến thiên:
+  + Nếu hệ số $a$ lớn hơn không thì hàm số đồng biến khi $x$ lớn hơn không và nghịch biến khi $x$ nhỏ hơn không. Giá trị nhỏ nhất của hàm số là không khi $x$ bằng không.
+  + Nếu hệ số $a$ nhỏ hơn không thì hàm số đồng biến khi $x$ nhỏ hơn không và nghịch biến khi $x$ lớn hơn không. Giá trị lớn nhất của hàm số là không khi $x$ bằng không.
+- Đồ thị: Là một đường cong gọi là parabol đi qua gốc tọa độ, nhận trục tung làm trục đối xứng.
+
+**Lập bảng giá trị.** Chọn một số giá trị $x$ (nên chọn các số đối nhau như $-2, -1, 0, 1, 2$), tính $y = ax^2$ rồi ghi vào bảng. Vì $(-x)^2 = x^2$ nên hai giá trị $x$ đối nhau cho cùng một giá trị $y$. Đó là lí do đồ thị đối xứng qua trục tung.
+
+**Các bước vẽ parabol.**
+- Bước 1: lập bảng giá trị với vài giá trị $x$ đối nhau.
+- Bước 2: vẽ các điểm $(x; y)$ trên mặt phẳng toạ độ.
+- Bước 3: nối các điểm bằng đường cong trơn, đi qua gốc $O$. Nếu $a > 0$ parabol quay bề lõm lên trên (đỉnh $O$ là điểm thấp nhất), nếu $a < 0$ quay bề lõm xuống dưới (đỉnh $O$ là điểm cao nhất).
+- Điểm $M(x_0; y_0)$ thuộc đồ thị khi $y_0 = a x_0^2$.
+
+**Ứng dụng trong Vật lí.** Vật rơi tự do (bỏ qua sức cản) đi được quãng đường $s = \frac{1}{2} g t^2$, trong đó $g \approx 10$ m/s$^2$ (lấy gần đúng). Khi đó $s = 5t^2$, là hàm số dạng $y = ax^2$ với $a = 5$. Quỹ đạo của vật ném ngang cũng là một phần của parabol.
+
+## Ví dụ
+**Ví dụ 1.** Cho hàm số $y = 2x^2$. Tính giá trị của hàm số khi $x = -3$.
+Bước 1. Thay giá trị $x = -3$ vào biểu thức của hàm số đã cho.
+Bước 2. Ta có $y = 2 \cdot (-3)^2 = 2 \cdot 9 = 18$. Vậy giá trị của hàm số là $18$.
+
+**Ví dụ 2.** Cho hàm số $y = -0.5x^2$. Điểm nào sau đây thuộc đồ thị hàm số?
+Bước 1. Thay tọa độ các điểm vào công thức hàm số để kiểm tra.
+Bước 2. Với điểm có tọa độ $(2; -2)$, ta có $-0.5 \cdot 2^2 = -0.5 \cdot 4 = -2$, thỏa mãn.
+
+**Ví dụ 3.** Lập bảng và vẽ đồ thị $y = 2x^2$.
+| $x$ | $-2$ | $-1$ | $0$ | $1$ | $2$ |
+|---|---|---|---|---|---|
+| $y$ | $8$ | $2$ | $0$ | $2$ | $8$ |
+
+Nhận xét: $x = -2$ và $x = 2$ cho cùng $y = 8$. Vẽ các điểm $(-2; 8), (-1; 2), (0; 0), (1; 2), (2; 8)$ rồi nối lại, ta được parabol quay lên.
+
+**Ví dụ 4.** Đồ thị $y = -\frac{1}{2}x^2$: với $x = -4, -2, 0, 2, 4$ ta có $y = -8, -2, 0, -2, -8$. Parabol đi qua $O$ và quay bề lõm xuống dưới vì $a < 0$.
+
+**Ví dụ 5 (vật lí).** Một vật rơi tự do, quãng đường $s = 5t^2$ (m) với $t$ là số giây. Sau $3$ giây, $s = 5 \cdot 9 = 45$ m. Để vật rơi được $80$ m thì $5t^2 = 80$, suy ra $t^2 = 16$, $t = 4$ giây (chọn $t > 0$).
+
+## Dễ nhầm
+- Nhầm lẫn tính đồng biến và nghịch biến khi hệ số $a$ âm hoặc dương.
+- Quên điều kiện $a \neq 0$ của hàm số.
+
+## Tóm tắt
+- Hàm số $y = ax^2$ ($a \neq 0$) xác định trên tập số thực.
+- Đồ thị là một parabol có đỉnh là gốc tọa độ.
+
+CÂU HỎI
+1. Cho hàm số $y = -3x^2$. Phát biểu nào sau đây là đúng về tính chất của hàm số này?
+A. Hàm số nghịch biến khi $x$ lớn hơn không và đồng biến khi $x$ nhỏ hơn không.
+B. Hàm số đồng biến khi $x$ lớn hơn không và nghịch biến khi $x$ nhỏ hơn không.
+C. Hàm số đồng biến trên toàn bộ tập số thực.
+D. Hàm số nghịch biến trên toàn bộ tập số thực.
+2. Điểm nào sau đây thuộc đồ thị của hàm số $y = 0.5x^2$?
+A. Điểm có tọa độ $(2; 2)$.
+B. Điểm có tọa độ $(-2; -2)$.
+C. Điểm có tọa độ $(4; 4)$.
+D. Điểm có tọa độ $(2; -2)$.
+3. Giá trị của hàm số $y = -2x^2$ tại $x = -3$ là bao nhiêu?
+A. Số âm mười tám.
+B. Số mười tám.
+C. Số sáu.
+D. Số âm sáu.
+4. Đồ thị của hàm số $y = ax^2$ với $a \neq 0$ có đặc điểm gì?
+A. Là một đường thẳng đi qua gốc tọa độ.
+B. Là một đoạn thẳng nối hai điểm trên mặt phẳng.
+C. Là một đường cong parabol nhận trục tung làm trục đối xứng.
+D. Là hai nhánh của một đường hypebol.
+5. Điểm nào sau đây thuộc đồ thị hàm số $y = -\frac{1}{2}x^2$?
+A. $(2; 2)$
+B. $(2; -2)$
+C. $(-2; 2)$
+D. $(4; 8)$
+6. Vật rơi tự do với quãng đường $s = 5t^2$ (m, $t$ tính bằng giây). Sau $4$ giây vật rơi được
+A. $20$ m
+B. $40$ m
+C. $80$ m
+D. $160$ m
+
+### toan-9-2-lesson-19 (Toán 9: Phương trình bậc hai một ẩn)
+## Mục tiêu
+- Nhận biết và giải được phương trình bậc hai một ẩn theo định nghĩa chuẩn.
+- Áp dụng thành thạo công thức nghiệm để giải quyết các bài toán liên quan.
+
+## Kiến thức cần nhớ
+Khi em tham gia trò chơi bắn pháo hoa, quỹ đạo bay của quả pháo thường được mô tả bằng một hàm số bậc hai, và để tính thời điểm pháo chạm đất, em cần giải phương trình bậc hai một ẩn. 
+Phương trình bậc hai một ẩn là phương trình có dạng $ax^2 + bx + c = 0$, trong đó $x$ là ẩn số, còn các hệ số $a$, $b$, $c$ là số cho trước với điều kiện $a$ khác $0$. 
+Để giải phương trình này, em dùng biệt thức $\Delta = b^2 - 4ac$. 
+Nếu $\Delta > 0$, phương trình có hai nghiệm phân biệt $x_{1,2} = \frac{-b \pm \sqrt{\Delta}}{2a}$. 
+Nếu $\Delta = 0$, phương trình có nghiệm kép $x = \frac{-b}{2a}$. 
+Nếu $\Delta < 0$, phương trình vô nghiệm.
+
+**Phương trình khuyết.**
+- Khuyết $c$ ($c = 0$): $ax^2 + bx = 0$, đặt nhân tử chung $x(ax + b) = 0$ nên $x = 0$ hoặc $x = -\frac{b}{a}$.
+- Khuyết $b$ ($b = 0$): $ax^2 + c = 0$, tức $x^2 = -\frac{c}{a}$. Có hai nghiệm đối nhau nếu $-\frac{c}{a} > 0$; vô nghiệm nếu $-\frac{c}{a} < 0$.
+
+**Công thức nghiệm thu gọn.** Khi $b = 2b'$, đặt $\Delta' = b'^2 - ac$. Nếu $\Delta' > 0$ thì $x_{1,2} = \frac{-b' \pm \sqrt{\Delta'}}{a}$; nếu $\Delta' = 0$ thì nghiệm kép $x = \frac{-b'}{a}$; nếu $\Delta' < 0$ thì vô nghiệm. Dấu của $\Delta'$ và $\Delta$ luôn giống nhau.
+
+**Giải bằng máy tính Casio.** Bấm MODE, chọn EQN, chọn dạng phương trình bậc hai ($a x^2 + bx + c = 0$). Nhập $a$, $b$, $c$, mỗi số kết thúc bằng =, rồi bấm = để đọc lần lượt $x_1$, $x_2$. Ví dụ $x^2 - 5x + 6 = 0$ nhập $1, -5, 6$ cho $x_1 = 3$, $x_2 = 2$. Nếu máy hiện nghiệm có chữ $i$ hoặc báo lỗi thì phương trình không có nghiệm thực, khớp với $\Delta < 0$.
+
+## Ví dụ
+**Ví dụ 1.** Giải phương trình $x^2 - 5x + 6 = 0$.
+Bước 1. Xác định các hệ số $a = 1$, $b = -5$, $c = 6$.
+Bước 2. Tính biệt thức $\Delta = (-5)^2 - 4 \cdot 1 \cdot 6 = 25 - 24 = 1$.
+Bước 3. Vì $\Delta > 0$, phương trình có hai nghiệm phân biệt là $x_1 = \frac{5 + \sqrt{1}}{2} = 3$ và $x_2 = \frac{5 - \sqrt{1}}{2} = 2$.
+
+**Ví dụ 2 (khuyết).** Giải $2x^2 - 6x = 0$: $2x(x - 3) = 0$ nên $x = 0$ hoặc $x = 3$. Giải $2x^2 - 8 = 0$: $x^2 = 4$ nên $x = 2$ hoặc $x = -2$.
+
+**Ví dụ 3 (nghiệm kép).** Giải $x^2 - 6x + 9 = 0$. Ta có $b' = -3$, $\Delta' = 9 - 9 = 0$ nên phương trình có nghiệm kép $x = \frac{3}{1} = 3$.
+
+**Ví dụ 4 (vô nghiệm).** Phương trình $2x^2 - 2x + 1 = 0$ có $\Delta = (-2)^2 - 4 \cdot 2 \cdot 1 = 4 - 8 = -4 < 0$ nên vô nghiệm.
+
+**Ví dụ 5.** Giải $x^2 - 2x - 3 = 0$ bằng $\Delta'$: $b' = -1$, $\Delta' = 1 + 3 = 4$, $\sqrt{\Delta'} = 2$. Nghiệm $x = 1 + 2 = 3$ và $x = 1 - 2 = -1$.
+
+## Dễ nhầm
+- Quên điều kiện hệ số $a$ phải khác $0$ khi nhận diện phương trình bậc hai.
+- Nhầm lẫn dấu trừ khi tính giá trị của biệt thức $\Delta$.
+
+## Tóm tắt
+- Phương trình bậc hai có dạng $ax^2 + bx + c = 0$ với $a \neq 0$.
+- Số nghiệm phụ thuộc vào dấu của biệt thức $\Delta$.
+
+CÂU HỎI
+1. Phương trình nào sau đây là phương trình bậc hai một ẩn?
+A. $2x + 3 = 0$
+B. $x^3 - x = 0$
+C. $x^2 - 4x + 4 = 0$
+D. $\frac{1}{x} + 2 = 0$
+2. Biệt thức $\Delta$ của phương trình $2x^2 - 4x + 1 = 0$ có giá trị bằng bao nhiêu?
+A. $\Delta = 8$
+B. $\Delta = 16$
+C. $\Delta = 24$
+D. $\Delta = 12$
+3. Phương trình $3x^2 - 6x = 0$ có tập nghiệm là gì?
+A. S = {0}
+B. S = {0; 2}
+C. S = {2}
+D. S = {-2; 2}
+4. Phương trình $x^2 + x + 5 = 0$ có bao nhiêu nghiệm?
+A. Vô nghiệm
+B. Một nghiệm kép
+C. Hai nghiệm phân biệt
+D. Vô số nghiệm
+5. Tập nghiệm của phương trình $3x^2 - 12 = 0$ là
+A. $\{2\}$
+B. $\{-2; 2\}$
+C. $\{4\}$
+D. Vô nghiệm
+6. Tập nghiệm của phương trình $x^2 - 2x - 3 = 0$ là
+A. $\{1; -3\}$
+B. $\{3; 1\}$
+C. $\{-3; -1\}$
+D. $\{3; -1\}$
+
+### toan-9-2-lesson-20 (Toán 9: Định lí Viète và ứng dụng)
+## Mục tiêu
+- Nắm vững nội dung và vận dụng được định lí Viète để tính nhẩm nghiệm hoặc tìm hai số khi biết tổng và tích.
+- Giải quyết thành thạo các bài toán liên quan đến phương trình bậc hai một ẩn theo chương trình mới.
+
+## Kiến thức cần nhớ
+Khi em giải một bài toán thực tế về chuyển động hay tính toán, em thường gặp phương trình bậc hai và việc dùng định lí Viète sẽ giúp tìm nhanh kết quả mà không cần tính delta. Định lí Viète phát biểu rằng nếu phương trình bậc hai $ax^2 + bx + c = 0$ với $a \neq 0$ có hai nghiệm $x_1$ và $x_2$, thì tổng hai nghiệm bằng $-b/a$ và tích hai nghiệm bằng $c/a$. Ngược lại, nếu em tìm được hai số có tổng bằng $S$ và tích bằng $P$ thì hai số đó là nghiệm của phương trình $X^2 - SX + P = 0$, với điều kiện $S^2 - 4P \geq 0$. Em cũng cần nhớ cách nhẩm nghiệm nhanh khi tổng các hệ số bằng không hoặc khi hệ số $a$ trừ $b$ cộng $c$ bằng không.
+
+**Giải thích định lí Viète.** Khi $\Delta \ge 0$, hai nghiệm là $x_1 = \frac{-b + \sqrt{\Delta}}{2a}$ và $x_2 = \frac{-b - \sqrt{\Delta}}{2a}$.
+- Cộng hai nghiệm, hai căn triệt tiêu: $x_1 + x_2 = \frac{-2b}{2a} = -\frac{b}{a}$.
+- Nhân hai nghiệm: $x_1 x_2 = \frac{b^2 - \Delta}{4a^2} = \frac{4ac}{4a^2} = \frac{c}{a}$.
+
+**Nhẩm nghiệm.**
+- Nếu $a + b + c = 0$ thì $x_1 = 1$ và $x_2 = \frac{c}{a}$.
+- Nếu $a - b + c = 0$ thì $x_1 = -1$ và $x_2 = -\frac{c}{a}$.
+
+**Tìm hai số biết tổng và tích.** Hai số có tổng $S$ và tích $P$ là hai nghiệm của phương trình $X^2 - SX + P = 0$. Điều kiện để hai số tồn tại là $S^2 - 4P \ge 0$.
+
+## Ví dụ
+**Ví dụ 1.** Cho phương trình $x^2 - 5x + 6 = 0$. Hãy tính tổng và tích các nghiệm của phương trình trên.
+Bước 1. Xác định các hệ số của phương trình là $a = 1$, $b = -5$, $c = 6$.
+Bước 2. Áp dụng định lí Viète ta có tổng hai nghiệm là $x_1 + x_2 = -(-5)/1 = 5$ và tích hai nghiệm là $x_1 x_2 = 6/1 = 6$.
+
+**Ví dụ 2 (nhẩm nghiệm).** Phương trình $2x^2 - 5x + 3 = 0$ có $a + b + c = 2 - 5 + 3 = 0$ nên $x_1 = 1$, $x_2 = \frac{3}{2}$. Kiểm tra tổng: $1 + \frac{3}{2} = \frac{5}{2} = -\frac{b}{a}$, đúng.
+
+**Ví dụ 3.** Phương trình $x^2 + 4x + 3 = 0$ có $a - b + c = 1 - 4 + 3 = 0$ nên $x_1 = -1$, $x_2 = -3$. Kiểm tra: tổng $-4$, tích $3$, đúng.
+
+**Ví dụ 4 (tìm hai số).** Tìm hai số có tổng $9$ và tích $20$. Hai số là nghiệm của $X^2 - 9X + 20 = 0$. Ta có $\Delta = 81 - 80 = 1$ nên $X = \frac{9 \pm 1}{2}$, tức $5$ và $4$.
+
+**Ví dụ 5.** Hai số có tổng $2$ và tích $5$ không tồn tại vì $S^2 - 4P = 4 - 20 = -16 < 0$.
+
+## Dễ nhầm
+- Quên đổi dấu của tổng nghiệm trong công thức hoặc nhầm lẫn giữa hệ số của ẩn.
+- Quên kiểm tra điều kiện tồn tại của hai số khi áp dụng định lí Viète đảo.
+
+## Tóm tắt
+- Định lí Viète liên hệ giữa các nghiệm và hệ số của phương trình bậc hai.
+- Tổng nghiệm là $-b/a$ và tích nghiệm là $c/a$.
+
+CÂU HỎI
+1. Cho phương trình bậc hai $2x^2 - 4x - 6 = 0$. Tổng hai nghiệm của phương trình này là bao nhiêu?
+A. Số âm hai
+B. Số sáu
+C. Số hai
+D. Số ba
+2. Nếu hai số có tổng bằng bảy và tích bằng mười hai thì hai số đó là nghiệm của phương trình nào dưới đây?
+A. $X^2 - 12X + 7 = 0$
+B. $X^2 - 7X + 12 = 0$
+C. $X^2 + 7X + 12 = 0$
+D. $X^2 + 12X - 7 = 0$
+3. Cho phương trình $x^2 + 7x + 10 = 0$. Tích hai nghiệm của phương trình này bằng giá trị nào?
+A. Số mười
+B. Số âm bảy
+C. Số âm mười
+D. Số bảy
+4. Phương trình nào dưới đây có tổng các hệ số $a + b + c = 0$ nên có một nghiệm bằng một?
+A. $2x^2 - 5x + 3 = 0$
+B. $x^2 + 4x + 3 = 0$
+C. $3x^2 + 2x - 5 = 0$
+D. $x^2 - 6x + 8 = 0$
+5. Hai nghiệm của phương trình $x^2 - 3x - 4 = 0$ là
+A. $1$ và $-4$
+B. $1$ và $4$
+C. $-1$ và $-4$
+D. $-1$ và $4$
+6. Hai số có tổng bằng $11$ và tích bằng $30$ là
+A. $5$ và $7$
+B. $4$ và $7$
+C. $5$ và $6$
+D. $3$ và $8$
+
+### toan-9-2-lesson-21 (Toán 9: Giải bài toán bằng cách lập phương trình)
+## Mục tiêu
+- Nắm vững các bước giải bài toán bằng cách lập phương trình bậc hai.
+- Vận dụng thành thạo để giải các bài toán thực tế về số học, hình học và chuyển động.
+
+## Kiến thức cần nhớ
+Em muốn tính tuổi của bạn An, biết rằng bình phương số tuổi của An ba năm sau lớn hơn bình phương số tuổi của An trước đây ba năm là $108$. 
+- Bước 1: Lập phương trình bằng cách chọn ẩn số, đặt điều kiện thích hợp cho ẩn số và biểu diễn các đại lượng chưa biết theo ẩn và các đại lượng đã biết.
+- Bước 2: Giải phương trình vừa tìm được bằng phương pháp phân tích đa thức thành nhân tử hoặc dùng công thức nghiệm.
+- Bước 3: Đối chiếu các nghiệm của phương trình với điều kiện ban đầu, chọn nghiệm thích hợp và kết luận bài toán.
+
+**Dạng toán thường gặp.**
+- Diện tích: chiều dài, chiều rộng cho bởi tổng hoặc hiệu, diện tích cho trước nên có tích hai ẩn.
+- Chuyển động: dùng $t = \frac{s}{v}$, thời gian đi hơn kém nhau dẫn đến phương trình chứa ẩn ở mẫu rồi quy về bậc hai.
+- Năng suất: thời gian làm xong công việc bằng khối lượng chia năng suất.
+
+**Hoạt động tài chính (số liệu giả định).** Khi gửi vốn $P$ với lãi suất $r$ mỗi kì và lãi được nhập vào vốn, sau $2$ kì số tiền là $P(1 + r)^2$. Muốn lập kế hoạch đầu tư cá nhân, em ghi rõ: mục tiêu (số tiền cần có), kì hạn, số vốn, lãi suất dự kiến và rủi ro. Lãi suất cao thường đi kèm rủi ro cao; không nên dùng tiền vay hoặc tiền cần chi tiêu gấp để đầu tư, và nên chia nhỏ vốn thay vì dồn hết vào một nơi. Bài toán tăng trưởng: biết vốn đầu và vốn sau hai kì, giải phương trình bậc hai để tìm tỉ lệ tăng trưởng mỗi kì (chọn nghiệm dương).
+
+## Ví dụ
+**Ví dụ 1.** Tìm một số tự nhiên biết rằng bình phương của nó trừ đi số đó thì bằng $72$.
+Bước 1. Gọi số tự nhiên cần tìm là $x$ với điều kiện $x \in \mathbb{N}$. Theo đề bài ta có phương trình: $x^2 - x = 72$.
+Bước 2. Biến đổi phương trình về dạng $x^2 - x - 72 = 0$. Ta phân tích thành nhân tử: $(x - 9)(x + 8) = 0$.
+Bước 3. Giải ra ta được hai nghiệm là $x = 9$ và $x = -8$. Đối chiếu điều kiện số tự nhiên, ta chọn $x = 9$. Vậy số cần tìm là $9$.
+
+**Ví dụ 2 (diện tích).** Mảnh vườn hình chữ nhật có chiều dài hơn chiều rộng $3$ m và diện tích $54$ m$^2$. Gọi chiều rộng là $x$ (m), $x > 0$. Ta có $x(x + 3) = 54$, tức $x^2 + 3x - 54 = 0$. Có $\Delta = 9 + 216 = 225$ nên $x = \frac{-3 \pm 15}{2}$, tức $x = 6$ hoặc $x = -9$ (loại). Vậy rộng $6$ m, dài $9$ m (kiểm tra $6 \cdot 9 = 54$).
+
+**Ví dụ 3 (chuyển động).** Một xe đi quãng đường $60$ km. Nếu tăng vận tốc thêm $10$ km/h thì đến sớm hơn $1$ giờ. Gọi vận tốc ban đầu là $v$ (km/h), $v > 0$. Ta có $\frac{60}{v} - \frac{60}{v + 10} = 1$, quy đồng được $600 = v(v + 10)$, tức $v^2 + 10v - 600 = 0$. Có $\Delta = 100 + 2400 = 2500$ nên $v = \frac{-10 \pm 50}{2}$, tức $v = 20$ hoặc $v = -30$ (loại). Vận tốc ban đầu $20$ km/h (kiểm tra: $3$ giờ so với $2$ giờ).
+
+**Ví dụ 4 (tài chính, tăng trưởng).** Gửi $200$ triệu đồng, sau $2$ kì được $288$ triệu đồng, lãi nhập vốn. Gọi $x$ là lãi suất mỗi kì. Ta có $200(1 + x)^2 = 288$, suy ra $(1 + x)^2 = 1,44$, $1 + x = 1,2$ (chọn dương), $x = 0,2 = 20\%$ mỗi kì.
+
+## Dễ nhầm
+- Quên đặt điều kiện hợp lý cho ẩn số như số dương hoặc số tự nhiên.
+- Không đối chiếu nghiệm tìm được với điều kiện ban đầu của bài toán.
+
+## Tóm tắt
+- Giải bài toán bằng cách lập phương trình gồm ba bước chính là lập phương trình, giải phương trình và chọn nghiệm thích hợp để kết luận.
+
+CÂU HỎI
+1. Một hình chữ nhật có chiều dài hơn chiều rộng $5$ cm. Gọi chiều rộng là $x$ (cm) với điều kiện $x > 0$. Phương trình nào biểu thị diện tích hình chữ nhật bằng $60$ cm vuông?
+A. $x(x + 5) = 60$
+B. $x(x - 5) = 60$
+C. $x(2x + 5) = 60$
+D. $x(x + 2,5) = 60$
+2. Tìm hai số tự nhiên liên tiếp có tích bằng $156$. Gọi số nhỏ là $x$ với điều kiện $x \in \mathbb{N}$. Phương trình của bài toán này là gì?
+A. $x(x - 1) = 156$
+B. $x(x + 2) = 156$
+C. $x(x + 1) = 156$
+D. $2x + 1 = 156$
+3. Tổng của một số tự nhiên và bình phương của nó bằng $90$. Gọi số đó là $x$ với điều kiện $x \in \mathbb{N}$. Phương trình lập được là gì?
+A. $x^2 + 2x = 90$
+B. $x^2 + x = 90$
+C. $x + 2x = 90$
+D. $2x^2 = 90$
+4. Một mảnh vườn hình chữ nhật có diện tích $100$ m vuông, chiều dài lớn hơn chiều rộng $15$ m. Gọi chiều rộng là $x$ (m) với $x > 0$. Phương trình của bài toán là gì?
+A. $x(x - 15) = 100$
+B. $x(x + 15) = 100$
+C. $2x + 15 = 100$
+D. $x^2 + 15 = 100$
+5. Mảnh vườn hình chữ nhật có chu vi $28$ m và diện tích $48$ m$^2$. Chiều dài (lớn hơn) của mảnh vườn là
+A. $6$ m
+B. $7$ m
+C. $8$ m
+D. $12$ m
+6. Gửi $200$ triệu đồng, lãi nhập vốn, sau hai năm được $288$ triệu đồng. Gọi $x$ là lãi suất mỗi năm. Phương trình lập được là
+A. $200(1 + x) = 288$
+B. $200(1 + x)^2 = 288$
+C. $200 + x^2 = 288$
+D. $200x^2 = 288$
+
+### toan-9-2-lesson-22 (Toán 9: Bảng tần số và biểu đồ tần số)
+## Mục tiêu
+- Biết cách lập bảng tần số từ dãy dữ liệu thống kê ban đầu.
+- Vẽ được biểu đồ tần số dạng cột để biểu diễn dữ liệu đã cho.
+
+## Kiến thức cần nhớ
+Em muốn biết lớp mình có bao nhiêu bạn thích môn Toán nhất, em cần hỏi các bạn rồi ghi chép lại thành số liệu. 
+
+Để thống kê dữ liệu được gọn gàng và dễ nhìn, người ta dùng bảng tần số và biểu đồ tần số. Tần số là số lần một giá trị xuất hiện trong dãy dữ liệu. Bảng tần số gồm hai hàng chính là giá trị và tần số tương ứng của chúng. Tổng tất cả các tần số bằng tổng số lượng dữ liệu thu thập. Biểu đồ tần số thường vẽ dạng cột, trục ngang ghi các giá trị, trục đứng thể hiện tần số của mỗi giá trị đó.
+
+**Chọn dạng biểu đồ phù hợp.**
+- Bảng thống kê: ghi chính xác các số liệu.
+- Biểu đồ tranh: mỗi hình nhỏ ứng với một số đơn vị cố định (ví dụ mỗi hình là $5$ bạn), dễ đọc, dùng cho số liệu nhỏ.
+- Biểu đồ cột: so sánh số liệu giữa các nhóm. Biểu đồ cột kép: so sánh hai nhóm cạnh nhau (nam và nữ, hai năm).
+- Biểu đồ đoạn thẳng: theo dõi sự thay đổi của số liệu theo thời gian.
+- Biểu đồ quạt tròn: thể hiện tỉ lệ từng phần so với toàn thể.
+
+**Vẽ biểu đồ từ bảng tần số.** Biểu đồ cột: trục ngang ghi các giá trị, mỗi giá trị có một cột cao bằng tần số. Biểu đồ đoạn thẳng: ở mỗi giá trị vẽ một đoạn thẳng đứng cao bằng tần số.
+
+**Ý nghĩa của tần số.** Giá trị có tần số lớn nhất gọi là mốt, cho biết giá trị phổ biến nhất. Cửa hàng giày dựa vào cỡ giày có tần số cao để quyết định nhập nhiều cỡ đó.
+
+## Ví dụ
+**Ví dụ 1.** Cho dãy số liệu về điểm kiểm tra Toán của một nhóm học sinh: $7, 8, 7, 9, 8, 7$. Lập bảng tần số cho dãy số liệu này.
+Bước 1. Liệt kê các giá trị khác nhau xuất hiện trong dãy theo thứ tự từ bé đến lớn là $7, 8, 9$.
+Bước 2. Đếm số lần xuất hiện của mỗi giá trị. Số $7$ xuất hiện $3$ lần, số $8$ xuất hiện $2$ lần, số $9$ xuất hiện $1$ lần. Lập bảng gồm hàng giá trị và hàng tần số tương ứng.
+
+**Ví dụ 2.** Điểm của $10$ bạn: $5, 6, 7, 7, 8, 7, 6, 8, 9, 7$.
+Bước 1. Bảng tần số: điểm $5$ có $1$, điểm $6$ có $2$, điểm $7$ có $4$, điểm $8$ có $2$, điểm $9$ có $1$. Tổng $1 + 2 + 4 + 2 + 1 = 10$, khớp số bạn.
+Bước 2. Vẽ biểu đồ cột (hoặc đoạn thẳng) với chiều cao $1, 2, 4, 2, 1$.
+Bước 3. Giá trị có tần số lớn nhất là $7$ (xuất hiện $4$ lần), nên mốt là $7$.
+
+**Ví dụ 3 (biểu đồ tranh).** Mỗi hình tròn ứng với $5$ bạn. Có $15$ bạn thích bóng đá thì vẽ $3$ hình tròn; có $10$ bạn thích cầu lông thì vẽ $2$ hình tròn.
+
+## Dễ nhầm
+- Nhầm lẫn giữa giá trị của dữ liệu và tần số là số lần xuất hiện của giá trị đó.
+- Quên không kiểm tra tổng các tần số có bằng tổng số lượng dữ liệu ban đầu hay không.
+
+## Tóm tắt
+- Bảng tần số giúp tóm tắt dãy dữ liệu ban đầu theo giá trị và số lần xuất hiện.
+- Biểu đồ tần số trực quan hóa bảng tần số bằng các cột có chiều cao tương ứng với tần số.
+
+CÂU HỎI
+1. Thống kê số lượng huy chương vàng của một đội thể thao trong $5$ giải đấu là $2, 3, 2, 4, 3$. Tần số của giá trị $2$ là bao nhiêu?
+A. Ba lần xuất hiện trong bảng.
+B. Hai lần xuất hiện trong dãy.
+C. Bốn đơn vị tính theo giá trị.
+D. Một lần thống kê tổng cộng.
+2. Điểm số của một nhóm học sinh gồm các giá trị $5, 6, 5, 7, 6, 5$. Tổng tất cả các tần số trong bảng tần số của dãy số liệu này bằng bao nhiêu?
+A. Tổng số lượng dữ liệu là sáu.
+B. Kết quả tính tổng bằng bảy.
+C. Tổng các tần số bằng tám.
+D. Tổng số liệu thống kê là năm.
+3. Khi vẽ biểu đồ tần số dạng cột cho một bảng thống kê, trục đứng của biểu đồ thường dùng để biểu diễn đại lượng nào sau đây?
+A. Biểu diễn các giá trị khác nhau của dữ liệu.
+B. Biểu diễn tần số hoặc số lần xuất hiện.
+C. Biểu diễn tên của các đối tượng thống kê.
+D. Biểu diễn thứ tự các bước làm bài toán.
+4. Bảng tần số của một dãy dữ liệu có các giá trị $10, 20, 30$ với các tần số lần lượt là $4, 5, 6$. Tổng số dữ liệu đã được thống kê trong bảng này là bao nhiêu?
+A. Tổng số dữ liệu thống kê là mười.
+B. Tổng số dữ liệu thống kê là mười lăm.
+C. Tổng số dữ liệu thống kê là mười bảy.
+D. Tổng số dữ liệu thống kê là mười chín.
+5. Cỡ giày của $8$ bạn là $36, 37, 37, 38, 37, 36, 39, 37$. Cửa hàng nên nhập nhiều nhất cỡ nào?
+A. Cỡ $36$
+B. Cỡ $38$
+C. Cỡ $39$
+D. Cỡ $37$
+6. Muốn so sánh số học sinh nam và nữ của từng khối lớp trong cùng một biểu đồ, em nên dùng
+A. Biểu đồ quạt tròn
+B. Biểu đồ tranh
+C. Biểu đồ cột kép
+D. Bảng một hàng
+
+### toan-9-2-lesson-23 (Toán 9: Bảng tần số tương đối và biểu đồ tần số tương đối)
+## Mục tiêu
+- Hiểu cách lập bảng tần số tương đối và vẽ biểu đồ tần số tương đối.
+- Biết đọc và xử lý dữ liệu thống kê từ bảng và biểu đồ đã cho.
+
+## Kiến thức cần nhớ
+Khi em muốn biết tỉ lệ phần trăm của một giá trị trong toàn bộ dữ liệu, em dùng tần số tương đối. Ví dụ, lớp em có $40$ học sinh, trong đó có $10$ bạn thích môn toán, tỉ lệ đó chính là tần số tương đối của sở thích học toán.
+- Công thức tính tần số tương đối $f$ của một giá trị là $f = \frac{n}{N} \cdot 100\%$, với $n$ là tần số của giá trị và $N$ là tổng số lượng các giá trị trong mẫu.
+- Tổng các tần số tương đối của tất cả các giá trị trong bảng luôn bằng $100\%$.
+- Bảng tần số tương đối gồm hai hàng hoặc hai cột chính, ghi giá trị và tần số tương đối tương ứng của chúng.
+- Biểu đồ tần số tương đối thường được thể hiện bằng biểu đồ cột hoặc biểu đồ hình quạt tròn để so sánh trực quan các số liệu.
+
+**Phát hiện số liệu không chính xác.** Dựa vào các mối liên hệ toán học đơn giản:
+- Tổng các tần số bằng tổng số dữ liệu $N$; tổng các tần số tương đối bằng $100\%$.
+- Mỗi tần số không vượt quá $N$; mỗi tần số tương đối không vượt quá $100\%$.
+- Số liệu ở bảng và ở biểu đồ phải khớp nhau.
+Nếu vi phạm các điều trên thì có chỗ ghi sai.
+
+**Chuyển dạng biểu diễn.** Từ bảng tần số sang biểu đồ quạt tròn: tính tần số tương đối $f$ rồi góc ở tâm $= f \cdot 360^\circ$. Tổng các góc ở tâm bằng $360^\circ$.
+
+**Vai trò của tần số tương đối.** Khi hai mẫu có cỡ khác nhau, em so sánh bằng tần số tương đối (tỉ lệ phần trăm) chứ không so sánh trực tiếp tần số.
+
+**Hoạt động tài chính: làm quen với bảo hiểm (số liệu giả định).** Người mua bảo hiểm nộp phí đều đặn; khi rủi ro xảy ra, công ty bồi thường. Phí được tính dựa trên xác suất xảy ra rủi ro. Nếu trong $1\,000$ người có xác suất rủi ro $2\%$ mỗi năm và mỗi lần bồi thường $50$ triệu đồng thì số người dự kiến gặp rủi ro là $1\,000 \cdot 2\% = 20$, tổng tiền bồi thường $20 \cdot 50 = 1\,000$ triệu đồng, tức mỗi người cần đóng ít nhất $1$ triệu đồng một năm để cân bằng. Thực tế phí còn cao hơn vì có chi phí quản lí.
+
+## Ví dụ
+**Ví dụ 1.** Lớp 9A có $50$ học sinh. Số bạn chọn môn thể thao yêu thích gồm bóng đá $20$ bạn, bóng rổ $15$ bạn, cầu lông $15$ bạn. Hãy tính tần số tương đối của số bạn thích bóng đá.
+Bước 1. Xác định tần số của bóng đá là $n = 20$ và tổng số học sinh là $N = 50$.
+Bước 2. Áp dụng công thức tính tỉ lệ phần trăm ta có $f = \frac{20}{50} \cdot 100\% = 40\%$.
+
+**Ví dụ 2 (phát hiện sai).** Một bảng ghi tần số tương đối của ba lựa chọn là $30\%$, $45\%$, $20\%$. Tổng là $95\%$, khác $100\%$ nên bảng có sai sót.
+
+**Ví dụ 3 (lập bảng, quạt tròn).** Lớp $40$ học sinh có $12$ giỏi, $20$ khá, $8$ trung bình. Tổng $12 + 20 + 8 = 40$, khớp. Tần số tương đối: $\frac{12}{40} = 30\%$, $\frac{20}{40} = 50\%$, $\frac{8}{40} = 20\%$. Góc ở tâm: $0,3 \cdot 360^\circ = 108^\circ$, $0,5 \cdot 360^\circ = 180^\circ$, $0,2 \cdot 360^\circ = 72^\circ$. Tổng $108 + 180 + 72 = 360$, đúng. Biểu đồ cột có chiều cao $30, 50, 20$ (đơn vị $\%$).
+
+**Ví dụ 4 (so sánh hai mẫu).** Lớp $9A$ có $40$ học sinh với $12$ học sinh giỏi, lớp $9B$ có $25$ học sinh với $10$ học sinh giỏi. Tỉ lệ giỏi của $9A$ là $30\%$, của $9B$ là $\frac{10}{25} = 40\%$. Dù số học sinh giỏi của $9B$ ít hơn nhưng tỉ lệ cao hơn.
+
+## Dễ nhầm
+- Quên nhân với $100\%$ khi tính tần số tương đối dẫn đến kết quả sai bản chất.
+- Nhầm lẫn giữa tần số và tần số tương đối khi đọc số liệu trên bảng thống kê.
+
+## Tóm tắt
+- Tần số tương đối biểu thị tỉ lệ phần trăm của một giá trị so với tổng thể.
+- Công thức tính dựa trên tỉ số giữa tần số của giá trị và tổng số quan sát.
+- Biểu đồ tần số tương đối giúp quan sát nhanh tỉ lệ các thành phần trong dữ liệu.
+
+CÂU HỎI
+1. Công thức tính tần số tương đối $f$ của một giá trị với tần số $n$ và tổng số dữ liệu $N$ là gì?
+A. $f = \frac{n}{N}$
+B. $f = \frac{N}{n} \cdot 100\%$
+C. $f = \frac{n}{N} \cdot 100\%$
+D. $f = n \cdot N \cdot 100\%$
+2. Trong một cuộc khảo sát $200$ người về màu áo yêu thích, có $50$ người thích màu đỏ. Tần số tương đối của người thích màu đỏ là bao nhiêu?
+A. $25\%$
+B. $50\%$
+C. $20\%$
+D. $10\%$
+3. Tổng các tần số tương đối của tất cả các giá trị trong một bảng thống kê luôn bằng bao nhiêu?
+A. $50\%$
+B. $100\%$
+C. $200\%$
+D. $10\%$
+4. Biểu đồ nào dưới đây thường dùng để biểu diễn bảng tần số tương đối dạng tỉ lệ phần trăm trực quan nhất?
+A. Biểu đồ đoạn thẳng
+B. Biểu đồ tranh
+C. Biểu đồ cột
+D. Biểu đồ hình quạt tròn
+5. Một bảng có các tần số tương đối $25\%$, $35\%$, $30\%$, $20\%$. Nhận xét nào đúng?
+A. Bảng đúng vì mỗi giá trị đều nhỏ hơn $100\%$
+B. Bảng sai vì tổng bằng $110\%$, lớn hơn $100\%$
+C. Bảng sai vì có giá trị nhỏ hơn $30\%$
+D. Bảng đúng vì có bốn giá trị
+6. Trên biểu đồ quạt tròn, phần ứng với tần số tương đối $25\%$ có góc ở tâm là
+A. $25^\circ$
+B. $45^\circ$
+C. $180^\circ$
+D. $90^\circ$
+
+### toan-9-2-lesson-24 (Toán 9: Bảng tần số, tần số tương đối ghép nhóm và biểu đồ)
+## Mục tiêu
+- Lập và đọc được bảng tần số, tần số tương đối ghép nhóm.
+- Vẽ và phân tích được biểu đồ tần số, tần số tương đối ghép nhóm.
+
+## Kiến thức cần nhớ
+Em muốn quản lý số liệu chiều cao của cả lớp một cách khoa học để dễ nhìn thấy xu hướng chung. Bảng tần số và tần số tương đối ghép nhóm giúp ta gom các số liệu thành từng khoảng giá trị để phân tích thuận lợi hơn.
+- Khoảng ghép nhóm: Dạng $[a; b)$ gồm các số từ $a$ đến dưới $b$. Độ dài mỗi khoảng là $b - a$.
+- Tần số ghép nhóm: Số lượng giá trị thuộc về một khoảng ghép nhóm.
+- Tần số tương đối ghép nhóm: Tỉ số phần trăm giữa tần số của khoảng đó và tổng số lượng mẫu số liệu $N$, tính bằng công thức $f = \frac{n}{N} \cdot 100\%$.
+- Biểu đồ: Biểu đồ cột hoặc biểu đồ đoạn thẳng biểu diễn tần số và tần số tương đối ghép nhóm.
+
+**Cách ghép nhóm từ dữ liệu thô.**
+- Bước 1: tìm giá trị nhỏ nhất và lớn nhất của mẫu.
+- Bước 2: chia thành các nhóm có độ dài bằng nhau (thường $5$ đến $7$ nhóm), bao phủ cả khoảng từ giá trị nhỏ nhất đến lớn nhất.
+- Bước 3: quy ước đầu mút: nhóm $[a; b)$ chứa $a$ nhưng không chứa $b$; giá trị đúng bằng $b$ thuộc nhóm tiếp theo. Nhóm cuối có thể viết $[a; b)$ với $b$ đủ lớn để chứa giá trị lớn nhất.
+- Bước 4: đếm số giá trị rơi vào mỗi nhóm, tổng tần số phải bằng $N$.
+
+**Vẽ biểu đồ.** Biểu đồ cột (histogram): các cột sát nhau, đáy cột là khoảng ghép nhóm, chiều cao là tần số hoặc tần số tương đối. Đa giác tần số (biểu đồ đoạn thẳng): lấy điểm giữa của mỗi khoảng, vẽ điểm $(\text{điểm giữa}; \text{tần số})$ rồi nối các điểm bằng các đoạn thẳng.
+
+## Ví dụ
+**Ví dụ 1.** Cho mẫu số liệu về thời gian chạy 100 mét của các bạn trong lớp. Lập bảng tần số ghép nhóm với các khoảng $[12; 14)$, $[14; 16)$, $[16; 18)$. Số lượng học sinh tương ứng là $5$, $12$, và $3$. Tổng số học sinh là $20$. Tính tần số tương đối cho khoảng thứ hai.
+Bước 1. Xác định tần số của khoảng thứ hai là $n = 12$ và tổng số học sinh là $N = 20$.
+Bước 2. Áp dụng công thức tính tỉ lệ phần trăm, ta có $f = \frac{12}{20} \cdot 100\% = 60\%$.
+
+**Ví dụ 2.** Chiều cao (cm) của $12$ bạn: $148, 152, 155, 150, 160, 158, 162, 149, 153, 157, 151, 165$.
+Bước 1. Nhỏ nhất $148$, lớn nhất $165$. Chọn các nhóm $[145; 150)$, $[150; 155)$, $[155; 160)$, $[160; 165)$, $[165; 170)$.
+Bước 2. Đếm: $[145; 150)$ gồm $148, 149$ nên có $2$; $[150; 155)$ gồm $150, 151, 152, 153$ nên có $4$; $[155; 160)$ gồm $155, 157, 158$ nên có $3$; $[160; 165)$ gồm $160, 162$ nên có $2$; $[165; 170)$ gồm $165$ nên có $1$. Tổng $2 + 4 + 3 + 2 + 1 = 12$.
+Bước 3. Tần số tương đối: $\frac{2}{12} \approx 16,7\%$, $\frac{4}{12} \approx 33,3\%$, $25\%$, $\approx 16,7\%$, $\approx 8,3\%$, tổng gần bằng $100\%$.
+
+**Ví dụ 3.** Vẽ histogram: dựng $5$ cột sát nhau trên các khoảng trên, cao lần lượt $2, 4, 3, 2, 1$. Đa giác tần số: các điểm $(147,5; 2)$, $(152,5; 4)$, $(157,5; 3)$, $(162,5; 2)$, $(167,5; 1)$ nối với nhau.
+
+## Dễ nhầm
+- Quên không kiểm tra tổng tần số tương đối phải bằng $100\%$ hoặc tổng các tần số phải bằng tổng số lượng mẫu.
+- Viết sai dấu ngoặc của khoảng ghép nhóm, ví dụ nhầm lẫn giữa dấu ngoặc vuông và ngoặc tròn.
+
+## Tóm tắt
+- Ghép nhóm số liệu khi khoảng giá trị quá lớn để dễ xử lý.
+- Tần số ghép nhóm cho biết số lượng phần tử trong khoảng.
+- Tần số tương đối ghép nhóm cho biết tỉ lệ phần trăm phần tử trong khoảng.
+
+CÂU HỎI
+1. Trong một bảng thống kê, nếu một khoảng ghép nhóm có dạng $[10; 20)$ thì độ dài của khoảng này bằng bao nhiêu?
+A. Khoảng cách này có giá trị đúng bằng mười đơn vị.
+B. Giá trị của khoảng cách này bằng mười lăm đơn vị.
+C. Khoảng cách này được tính ra kết quả là năm.
+D. Độ dài của khoảng này bằng hai mươi đơn vị.
+2. Cho tổng số lượng mẫu số liệu là $N = 50$, tần số của khoảng ghép nhóm $[20; 30)$ là $10$. Tần số tương đối ghép nhóm của khoảng này là bao nhiêu phần trăm?
+A. Tỉ lệ phần trăm được tính ra kết quả là mười phần trăm.
+B. Giá trị của tần số tương đối bằng hai mươi phần trăm.
+C. Kết quả tính toán cho ra con số ba mươi phần trăm.
+D. Tần số tương đối của khoảng này bằng năm mươi phần trăm.
+3. Khi vẽ biểu đồ tần số ghép nhóm dạng cột, trục hoành của biểu đồ biểu diễn đại lượng nào sau đây?
+A. Đại lượng thể hiện các khoảng ghép nhóm của mẫu số liệu.
+B. Trục hoành dùng để biểu diễn tần số tương đối của nhóm.
+C. Trục này biểu diễn tổng số lượng của toàn bộ mẫu số liệu.
+D. Đại lượng thể hiện giá trị trung bình cộng của các nhóm.
+4. Cho bảng tần số ghép nhóm có các khoảng $[0; 5)$ với tần số là $4$, $[5; 10)$ với tần số là $6$. Tổng số lượng mẫu số liệu của bảng thống kê này bằng bao nhiêu?
+A. Tổng số lượng mẫu số liệu của bảng này bằng tám.
+B. Tổng số lượng mẫu số liệu của bảng này bằng mười.
+C. Tổng số lượng mẫu số liệu của bảng này bằng mười hai.
+D. Tổng số lượng mẫu số liệu của bảng này bằng mười lăm.
+5. Với quy ước nhóm $[a; b)$, giá trị $160$ thuộc nhóm nào?
+A. $[160; 165)$
+B. $[155; 160)$
+C. Cả hai nhóm trên
+D. Không thuộc nhóm nào
+6. Điểm giữa của khoảng ghép nhóm $[150; 155)$ là
+A. $150$
+B. $155$
+C. $153$
+D. $152,5$

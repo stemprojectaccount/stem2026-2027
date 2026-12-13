@@ -1,0 +1,128 @@
+### toan-9-2-lesson-32 (Toán 9: Hình cầu)
+1. Một mặt cầu có bán kính bằng $5\text{ cm}$, diện tích của mặt cầu đó là bao nhiêu?
+A. $20\pi\text{ cm}^2$
+B. $100\pi\text{ cm}^2$
+C. $25\pi\text{ cm}^2$
+D. $\frac{500}{3}\pi\text{ cm}^2$
+2. Thể tích của một hình cầu có bán kính $R = 3\text{ dm}$ tính theo đơn vị đề-xi-mét khối là bao nhiêu?
+A. $36\pi$
+B. $12\pi$
+C. $108\pi$
+D. $27\pi$
+3. Khi cắt một hình cầu bởi một mặt phẳng đi qua tâm của nó, hình nhận được là gì?
+A. Một hình tròn có bán kính nhỏ hơn bán kính hình cầu
+B. Một hình tròn lớn có bán kính bằng bán kính hình cầu
+C. Một đường tròn có chu vi nhỏ hơn đường tròn lớn
+D. Một mặt phẳng vuông góc với đường kính hình cầu
+4. Nếu bán kính của một hình cầu tăng lên gấp đôi thì thể tích của hình cầu đó thay đổi thế nào?
+A. Tăng lên gấp đôi
+B. Tăng lên gấp bốn
+C. Tăng lên gấp tám
+D. Không thay đổi
+5. Hình cầu bán kính $10$ cm bị cắt bởi mặt phẳng cách tâm $6$ cm. Bán kính hình tròn giao là
+A. $4$ cm
+B. $6$ cm
+C. $8$ cm
+D. $16$ cm
+6. Mặt phẳng cách tâm hình cầu một khoảng đúng bằng bán kính hình cầu thì có bao nhiêu điểm chung với hình cầu?
+A. Một điểm
+B. Vô số điểm tạo thành hình tròn lớn
+C. Vô số điểm tạo thành hình tròn nhỏ
+D. Không có điểm chung
+
+### toan-9-2-item-028 (Toán 9: Giải phương trình, hệ phương trình và vẽ đồ thị hàm số với phần mềm GeoGebra)
+1. Khi sử dụng phần mềm GeoGebra để vẽ đồ thị hàm số $y = 2x - 4$, em cần làm gì ở thanh nhập lệnh?
+A. Gõ trực tiếp biểu thức $y = 2x - 4$ rồi nhấn phím enter để máy tự vẽ đồ thị.
+B. Vẽ thủ công trên giấy rồi dùng camera điện thoại quét để đưa vào phần mềm.
+C. Nhập riêng lẻ từng giá trị của biến số rồi dùng công cụ nối điểm lại với nhau.
+D. Chọn chế độ hình học không gian rồi mới gõ biểu thức hàm số vào ô trống.
+2. Để tìm nghiệm của hệ phương trình bậc nhất hai ẩn bằng phần mềm GeoGebra, em thực hiện thao tác nào sau đây?
+A. Đo chiều dài các đoạn thẳng biểu diễn trên hệ trục tọa độ bằng thước kẻ ảo.
+B. Gõ lần lượt từng phương trình vào thanh nhập lệnh rồi tìm tọa độ giao điểm.
+C. Sử dụng bảng tính Excel tích hợp sẵn để cộng trừ các hệ số của phương trình.
+D. Tính tổng các hệ số tự do rồi chia cho số ẩn có mặt trong hệ phương trình đó.
+3. Phần mềm GeoGebra hiển thị kết quả tọa độ giao điểm của hai đường thẳng nằm ở khu vực nào?
+A. Thanh công cụ nằm ở phía trên cùng của giao diện màn hình chính.
+B. Vùng nhìn đại số hoặc hiển thị trực tiếp ngay trên vùng nhìn hình học.
+C. Hộp thoại cài đặt hệ thống dùng để thay đổi ngôn ngữ của phần mềm.
+D. Thanh trạng thái báo hiệu tình trạng kết nối mạng của thiết bị học tập.
+4. Lợi ích chính khi sử dụng phần mềm GeoGebra trong việc học tập môn Toán là gì?
+A. Thay thế hoàn toàn tư duy logic và các bước trình bày bài giải tự luận của học sinh.
+B. Giúp kiểm tra nhanh kết quả giải phương trình và trực quan hóa đồ thị hàm số.
+C. Chỉ dùng để vẽ các hình học không gian phức tạp mà không tính được đại số.
+D. Bắt buộc phải kết nối mạng internet tốc độ cao mới có thể mở được phần mềm.
+5. Dùng GeoGebra giải hệ $\begin{cases} x - y = 1 \\ 2x + y = 5 \end{cases}$, giao điểm của hai đường thẳng cho nghiệm
+A. $(1; 2)$
+B. $(3; 1)$
+C. $(2; 1)$
+D. $(1; 0)$
+6. Khi hai đường thẳng biểu diễn hai phương trình của một hệ song song với nhau trên GeoGebra thì hệ phương trình đó
+A. Có đúng một nghiệm
+B. Có đúng hai nghiệm
+C. Có vô số nghiệm
+D. Vô nghiệm
+
+### toan-9-2-item-029 (Toán 9: Vẽ hình đơn giản với phần mềm GeoGebra)
+1. Khi muốn vẽ một đoạn thẳng nối hai điểm trên màn hình GeoGebra, em cần chọn công cụ nào trên thanh menu?
+A. Công cụ tạo góc vuông.
+B. Công cụ vẽ đoạn thẳng.
+C. Công cụ vẽ đường tròn.
+D. Công cụ tạo đường thẳng.
+2. Để vẽ một hình tam giác bằng phần mềm GeoGebra, thao tác nào sau đây là chính xác nhất?
+A. Dùng công cụ đa giác nối ba điểm không thẳng hàng lại với nhau.
+B. Sử dụng duy nhất công cụ đường tròn tâm O đi qua điểm bất kỳ.
+C. Chọn công cụ đường thẳng rồi vẽ ba đường song song với nhau.
+D. Nhập trực tiếp tọa độ của bốn đỉnh vào ô nhập lệnh algebraic.
+3. Phần mềm GeoGebra hỗ trợ người học môn Toán thực hiện công việc chính nào dưới đây?
+A. Soạn thảo văn bản và làm trang tính.
+B. Vẽ hình học và biểu đồ hàm số.
+C. Lập trình trò chơi điện tử 3D.
+D. Chỉnh sửa video và hình ảnh.
+4. Để tạo ra một hình tròn có tâm và bán kính cho trước trên GeoGebra, em nên chọn công cụ gì?
+A. Công cụ vẽ đoạn thẳng vuông góc.
+B. Công cụ đường tròn qua một điểm.
+C. Công cụ vẽ tam giác đều tự động.
+D. Công cụ vẽ tia số nằm ngang.
+5. Để vẽ nhanh một hình lục giác đều trong GeoGebra, em nên dùng công cụ nào?
+A. Công cụ Đoạn thẳng nối sáu điểm bất kì
+B. Công cụ Đường tròn rồi nhập sáu bán kính
+C. Công cụ Đa giác đều rồi nhập số đỉnh là $6$
+D. Công cụ Đường thẳng song song
+6. Để xoay một tam giác quanh điểm $O$ góc $60^\circ$ trong GeoGebra, em dùng công cụ nào?
+A. Đối xứng qua một đường thẳng
+B. Tịnh tiến theo vectơ
+C. Phóng to theo tâm
+D. Quay quanh một điểm
+
+### toan-9-2-item-030 (Toán 9: Xác định tần số, tần số tương đối, vẽ các biểu đồ biểu diễn bảng tần số, tần số tương đối bằng Excel)
+1. Khi dùng phần mềm Excel để vẽ biểu đồ cho bảng tần số, thao tác đầu tiên với bảng số liệu là gì?
+A. Nhấn phím Enter trên bàn phím máy tính để mở hộp thoại vẽ biểu đồ ngay.
+B. Bôi đen toàn bộ vùng chứa bảng số liệu thống kê cần biểu diễn trên trang tính.
+C. Nhấp chuột vào nút lệnh lưu tệp tin bài làm để không bị mất dữ liệu đã nhập.
+D. Chọn ngay một màu sắc nổi bật cho phần nền của bảng số liệu trong trang tính.
+2. Để vẽ biểu đồ cột biểu diễn bảng tần số trong Excel, sau khi bôi đen dữ liệu, em vào thẻ nào trên thanh công cụ?
+A. Thẻ Home để chỉnh sửa định dạng phông chữ và kích thước chữ của bảng số liệu.
+B. Thẻ Insert để chọn các nhóm biểu đồ cột hoặc biểu đồ hình quạt tròn phù hợp.
+C. Thẻ Page Layout để thiết lập lề trang giấy và hướng in ấn tài liệu thống kê.
+D. Thẻ Formulas để kiểm tra các hàm tính toán đã dùng trong bảng tính điện tử.
+3. Dạng biểu đồ nào trong Excel thường được dùng để so sánh số liệu giữa các nhóm trong bảng tần số?
+A. Biểu đồ đoạn thẳng nối các điểm dữ liệu liên tiếp.
+B. Biểu đồ cột biểu diễn trực quan tần số từng nhóm.
+C. Biểu đồ đường thẳng biểu diễn xu hướng thời gian.
+D. Sơ đồ tư duy dạng cây phân nhánh nội dung.
+4. Biểu đồ hình quạt tròn vẽ bằng phần mềm Excel rất thích hợp để biểu diễn nội dung nào dưới đây?
+A. Tỉ lệ phần trăm hoặc tần số tương đối của từng thành phần so với toàn bộ dữ liệu.
+B. Sự thay đổi tăng giảm liên tục của một đại lượng theo thời gian qua các năm học.
+C. Giá trị trung bình cộng của tất cả các số liệu có trong bảng thống kê ban đầu.
+D. Khoảng cách giữa giá trị lớn nhất và giá trị nhỏ nhất của dãy số liệu thống kê.
+5. Trong Excel, hàm nào dùng để đếm số ô trong một vùng có giá trị bằng một số cho trước?
+A. SUM
+B. AVERAGE
+C. MAX
+D. COUNTIF
+6. Một bảng tần số có điểm $8$ xuất hiện $4$ lần trong tổng số $10$ bạn. Tần số tương đối của điểm $8$ là
+A. $4\%$
+B. $25\%$
+C. $40\%$
+D. $80\%$
+

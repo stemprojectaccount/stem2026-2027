@@ -1,0 +1,165 @@
+### tin-7-2-lesson-16 (Tin học 7: Thuật toán sắp xếp)
+1. Dùng sắp xếp chọn để xếp dãy 6, 4, 9, 1 tăng dần: mỗi vòng đổi chỗ số nhỏ nhất với số đứng đầu phần chưa xếp. Sau vòng thứ nhất, dãy là gì?
+A. 1, 4, 9, 6
+B. 4, 6, 9, 1
+C. 1, 6, 4, 9
+D. 4, 6, 1, 9
+2. Khi xếp tăng dần bằng sắp xếp nổi bọt, lúc nào hai số liền kề được đổi chỗ?
+A. Khi hai số bằng nhau
+B. Khi số đứng trước nhỏ hơn số đứng sau
+C. Khi số đứng trước lớn hơn số đứng sau
+D. Khi hai số đều nằm ở đầu dãy
+3. Dãy có 6 số. Sắp xếp chọn cần nhiều nhất bao nhiêu vòng?
+A. 6
+B. 5
+C. 12
+D. 3
+4. Vì sao nên sắp xếp danh sách nếu sau đó phải tìm kiếm nhiều lần?
+A. Vì sắp xếp xoá bớt các phần tử trùng nhau
+B. Vì sắp xếp làm cho danh sách ngắn lại
+C. Vì danh sách chưa xếp thì không thể tìm được
+D. Vì khi đó dùng được tìm kiếm nhị phân rất nhanh
+5. Lợi ích nào của việc chia bài toán lớn thành các bài toán nhỏ?
+A. Làm việc phức tạp hơn
+B. Dễ làm, dễ kiểm tra và dễ chia việc cho nhiều người
+C. Không cần kiểm tra kết quả
+D. Chỉ một người làm được
+6. Khi làm bài trình chiếu, việc nào nên làm trước?
+A. Chọn hiệu ứng
+B. Chọn chủ đề và tìm tài liệu
+C. In bài
+D. Nộp bài
+
+### tin-8-1-lesson-1 (Tin học 8: Lược sử công cụ tính toán)
+1. Chiếc máy Pascal bắt đầu làm từ năm 1642 giúp con người làm việc gì?
+A. Soạn và in văn bản
+B. Cộng và trừ các số
+C. Gửi thư đi nơi xa
+D. Lưu trữ hình ảnh
+2. Linh kiện chính của máy tính điện tử thế hệ thứ nhất là gì?
+A. Bóng bán dẫn
+B. Mạch tích hợp
+C. Bộ vi xử lí
+D. Đèn điện tử chân không
+3. Qua các thế hệ, máy tính điện tử thay đổi theo hướng nào?
+A. Nhỏ hơn, nhanh hơn, ít tốn điện hơn
+B. Lớn hơn, nhanh hơn, nặng hơn
+C. Nhỏ hơn, chậm hơn, đắt hơn
+D. Lớn hơn, chậm hơn, rẻ hơn
+4. Vì sao bộ vi xử lí giúp máy tính cá nhân ra đời?
+A. Vì nó phát sáng tốt hơn bóng đèn
+B. Vì nó dùng bánh răng thay mạch điện
+C. Vì nó gói khối xử lí vào một chip nhỏ
+D. Vì nó giúp máy chạy không cần điện
+5. Nhờ máy tính, việc gửi thông điệp thay đổi thế nào so với thư tay?
+A. Chậm hơn nhiều
+B. Nhanh hơn: thư điện tử đến nơi sau vài giây
+C. Hoàn toàn không đổi
+D. Chỉ gửi được trong cùng một nhà
+6. Điều nào là thay đổi nhờ máy tính trong bệnh viện?
+A. Hồ sơ bệnh án chỉ ghi trên giấy
+B. Hồ sơ bệnh án điện tử, dễ lưu và tra cứu
+C. Không dùng máy móc
+D. Không ghi hồ sơ
+
+### tin-8-1-lesson-3 (Tin học 8: Thực hành: Khai thác thông tin số)
+1. Khi tìm thông tin cho bài học trên Internet, cách làm nào phù hợp nhất?
+A. Nhập một câu hỏi thật dài và chỉ xem kết quả đầu tiên.
+B. Chọn từ khóa ngắn, rõ rồi kiểm tra nhiều nguồn khác nhau.
+C. Sao chép toàn bộ bài viết của người khác mà không ghi nguồn.
+D. Chỉ dùng trang có thật nhiều hình ảnh màu sắc bắt mắt.
+2. Thông tin nào giúp em đánh giá một trang web đáng tin cậy hơn?
+A. Trang có nhiều quảng cáo và màu sắc nổi bật.
+B. Trang đứng đầu danh sách kết quả tìm kiếm.
+C. Trang nêu rõ tác giả, cơ quan đăng và ngày cập nhật.
+D. Trang có đoạn văn ngắn, dễ đọc và dễ chép lại.
+3. Khi dùng ý của một bài viết trên web vào sản phẩm học tập, em nên làm gì?
+A. Ghi nguồn và diễn đạt lại các ý bằng lời của mình.
+B. Chép nguyên đoạn văn và không cần ghi nguồn.
+C. Xóa tên tác giả rồi đăng lại như bài của mình.
+D. Dùng toàn bộ nội dung mà không xin phép ai.
+4. Dấu nào thường được dùng trong từ khóa để tìm đúng một cụm từ?
+A. Dấu cộng đặt trước từ cần tìm.
+B. Dấu trừ đặt trước từ cần loại.
+C. Dấu sao đặt giữa các từ khóa.
+D. Dấu ngoặc kép đặt quanh cụm từ.
+5. Khi đánh giá thông tin tìm được để giải quyết nhiệm vụ, tiêu chí nào đúng?
+A. Chỉ nhìn số hình ảnh
+B. Chỉ chọn bài dài nhất
+C. Đủ, đúng, mới và phù hợp với yêu cầu
+D. Chọn bài đầu tiên của kết quả tìm kiếm
+6. Muốn gửi một bài viết có bố cục đẹp cho nhiều máy khác nhau mở giống nhau, em nên làm gì?
+A. Chuyển sang PDF
+B. Xoá hình ảnh
+C. Đổi tên tệp
+D. Gửi từng chữ qua tin nhắn
+
+### tin-8-1-lesson-4 (Tin học 8: Đạo đức và văn hoá trong sử dụng công nghệ kĩ thuật số)
+1. Hành vi nào thể hiện văn hoá khi dùng mạng xã hội?
+A. Bình luận lịch sự và tôn trọng ý kiến khác.
+B. Đăng ảnh của bạn bè khi chưa xin phép.
+C. Chuyển tiếp tin chưa được kiểm chứng.
+D. Dùng lời lẽ xúc phạm người khác.
+2. Khi tham khảo một bài viết trên Internet để làm bài tập, em nên làm gì?
+A. Chép nguyên văn và không ghi nguồn.
+B. Ghi nguồn và viết lại bằng hiểu biết.
+C. Nhận là bài viết của mình hoàn toàn.
+D. Xoá tên tác giả để dễ sử dụng.
+3. Gặp lời lẽ bắt nạt trên mạng, em nên xử lí thế nào?
+A. Đáp trả bằng lời lẽ mạnh hơn.
+B. Chia sẻ cho nhiều bạn cùng xem.
+C. Lưu bằng chứng, báo cáo và nhờ người lớn.
+D. Im lặng và xoá dấu vết mọi việc.
+4. Hành vi nào dưới đây là vi phạm đạo đức và cả pháp luật khi dùng công nghệ số?
+A. Cài đặt phần mềm diệt virus miễn phí.
+B. Ghi nguồn khi sử dụng tài liệu tham khảo.
+C. Hỏi ý kiến bạn trước khi đăng ảnh chung.
+D. Dùng phần mềm lậu để tránh trả phí.
+5. Hành vi nào vi phạm quyền riêng tư và đạo đức?
+A. Quay lén bạn nói chuyện riêng rồi gửi vào nhóm
+B. Xin phép bạn rồi chụp ảnh chung
+C. Ghi nguồn khi trích dẫn
+D. Dùng nhạc được phép dùng tự do
+6. Trước khi đăng sản phẩm số của em lên mạng, mục nào cần kiểm tra?
+A. Chỉ màu nền
+B. Chỉ tên tệp
+C. Chỉ số lượng hình ảnh
+D. Nội dung đúng sự thật, có xin phép, có ghi nguồn
+
+### tin-8-1-lesson-5 (Tin học 8: Sử dụng bảng tính giải quyết bài toán thực tế)
+1. Bước đầu tiên khi em muốn giải quyết một bài toán thực tế bằng bảng tính là gì?
+A. Nhập dữ liệu vào các ô tính trên trang tính
+B. Xác định rõ yêu cầu bài toán và dữ liệu cần có
+C. Viết công thức tính toán cho toàn bộ bảng dữ liệu
+D. Định dạng màu sắc và kẻ khung cho bảng tính
+2. Hàm nào sau đây thường được dùng để tính giá trị trung bình trong bảng tính?
+A. Hàm SUM dùng để tính tổng các số
+B. Hàm MAX dùng để tìm số lớn nhất
+C. Hàm AVERAGE dùng để tính trung bình
+D. Hàm MIN dùng để tìm số nhỏ nhất
+3. Khi nhập công thức hoặc hàm vào ô tính, ký tự bắt buộc phải gõ ở đầu tiên là gì?
+A. Dấu bằng
+B. Dấu cộng
+C. Dấu hai chấm
+D. Dấu ngoặc đơn
+4. Việc xây dựng cấu trúc bảng dữ liệu khoa học trước khi tính toán mang lại lợi ích gì?
+A. Giúp trang tính có nhiều màu sắc đẹp hơn
+B. Giúp em dễ dàng nhập và xử lý dữ liệu
+C. Làm cho dung lượng tệp tin tính toán nhẹ đi
+D. Giúp máy tính chạy nhanh hơn khi tính toán
+5. Công thức `=B2*C2` ở D2 được sao chép sang D3. Công thức mới là gì?
+A. `=B2*C2`
+B. `=C3*D3`
+C. `=B3*C3`
+D. `=B2*C3`
+6. Để địa chỉ ô tổng B7 không đổi khi sao chép xuống, em viết thế nào?
+A. B7
+B. $B$7
+C. (B7)
+D. 7B
+7. Dữ liệu dán từ Word vào bảng tính nằm hết trong một cột, em cần tách thành nhiều cột bằng lệnh nào?
+A. Text to Columns
+B. Print
+C. Save As
+D. Close
+

@@ -1,0 +1,837 @@
+### toan-9-2-lesson-25 (Toán 9: Phép thử ngẫu nhiên và không gian mẫu)
+## Mục tiêu
+- Nhận biết được thế nào là phép thử ngẫu nhiên và không gian mẫu.
+- Mô tả được không gian mẫu trong một số trò chơi quen thuộc.
+
+## Kiến thức cần nhớ
+Khi em tung một đồng xu, em không thể biết trước mặt nào sẽ xuất hiện.
+
+- Phép thử ngẫu nhiên là hành động mà kết quả của nó không thể đoán trước được mặc dù biết tập hợp tất cả các kết quả có thể xảy ra.
+- Tập hợp tất cả các kết quả có thể xảy ra của một phép thử ngẫu nhiên được gọi là không gian mẫu, thường kí hiệu là $\Omega$.
+- Số phần tử của không gian mẫu $\Omega$ được kí hiệu là $n(\Omega)$.
+
+**Biến cố.** Biến cố là một tập con của không gian mẫu $\Omega$, gồm các kết quả mà em quan tâm; mỗi kết quả trong đó gọi là kết quả thuận lợi cho biến cố. Biến cố chắc chắn là biến cố luôn xảy ra (bằng $\Omega$), biến cố không thể là biến cố không bao giờ xảy ra (tập rỗng).
+
+**Liệt kê không gian mẫu có hệ thống.** Khi phép thử có nhiều bước, em dùng bảng hoặc sơ đồ cây để không bỏ sót. Ví dụ gieo hai con xúc xắc, em lập bảng $6 \times 6$ nên có $36$ kết quả $(a; b)$ với $a$ là số chấm con thứ nhất và $b$ là số chấm con thứ hai. Các kết quả được xem là có khả năng xảy ra như nhau khi đồng xu, xúc xắc cân đối và đồng chất.
+
+## Ví dụ
+**Ví dụ 1.** Gieo một con xúc xắc cân đối và đồng chất một lần. Hãy xác định không gian mẫu của phép thử này.
+Bước 1. Xác định các kết quả có thể xảy ra là số chấm xuất hiện từ $1$ đến $6$.
+Bước 2. Viết tập hợp các kết quả đó để được không gian mẫu $\Omega = \{1; 2; 3; 4; 5; 6\}$ và số phần tử là $n(\Omega) = 6$.
+
+**Ví dụ 2.** Tung một đồng xu cân đối hai lần. Kí hiệu $N$ là mặt ngửa, $S$ là mặt sấp. Không gian mẫu là $\Omega = \{NN; NS; SN; SS\}$ nên $n(\Omega) = 4$. Biến cố "có đúng một mặt ngửa" gồm $NS$ và $SN$.
+
+**Ví dụ 3.** Hộp có $3$ bi đỏ và $2$ bi xanh được đánh số khác nhau. Lấy ngẫu nhiên một bi thì không gian mẫu có $5$ kết quả. Biến cố "lấy được bi đỏ" có $3$ kết quả thuận lợi.
+
+**Ví dụ 4.** Gieo hai con xúc xắc, biến cố $A$: "tổng số chấm bằng $7$". Các kết quả thuận lợi là $(1; 6)$, $(2; 5)$, $(3; 4)$, $(4; 3)$, $(5; 2)$, $(6; 1)$, có $6$ kết quả.
+
+## Dễ nhầm
+- Nhầm lẫn giữa các kết quả có thể xảy ra và không gian mẫu, quên không đặt các kết quả trong dấu ngoặc nhọn.
+
+## Tóm tắt
+- Phép thử ngẫu nhiên là hành động không đoán trước được kết quả.
+- Không gian mẫu là tập hợp tất cả các kết quả có thể xảy ra của phép thử ngẫu nhiên.
+
+CÂU HỎI
+1. Khi tung một đồng xu cân đối và đồng chất hai lần liên tiếp, không gian mẫu của phép thử có bao nhiêu phần tử?
+A. $2$
+B. $4$
+C. $6$
+D. $8$
+2. Gieo một con xúc xắc sáu mặt một lần. Không gian mẫu của phép thử này là gì?
+A. $\Omega = \{1; 2; 3; 4; 5; 6\}$
+B. $\Omega = \{0; 1; 2; 3; 4; 5\}$
+C. $\Omega = \{2; 4; 6\}$
+D. $\Omega = \{1; 3; 5\}$
+3. Bạn An chọn ngẫu nhiên một ngày trong tuần để đi chơi. Không gian mẫu của phép thử này có số phần tử là bao nhiêu?
+A. $5$
+B. $6$
+C. $7$
+D. $30$
+4. Trong một hộp có ba chiếc thẻ được đánh số $1$, $2$, $3$. Rút ngẫu nhiên một thẻ từ hộp đó. Không gian mẫu của phép thử là tập hợp nào?
+A. $\Omega = \{1; 2\}$
+B. $\Omega = \{1; 3\}$
+C. $\Omega = \{2; 3\}$
+D. $\Omega = \{1; 2; 3\}$
+5. Gieo hai con xúc xắc cân đối. Không gian mẫu có bao nhiêu phần tử?
+A. $12$
+B. $24$
+C. $36$
+D. $6$
+6. Khi gieo hai con xúc xắc, biến cố "tổng số chấm bằng $7$" có bao nhiêu kết quả thuận lợi?
+A. $5$
+B. $6$
+C. $7$
+D. $8$
+
+### toan-9-2-lesson-26 (Toán 9: Xác suất của biến cố liên quan tới phép thử)
+## Mục tiêu
+- Hiểu cách tính xác suất của biến cố trong phép thử ngẫu nhiên.
+- Vận dụng được công thức xác suất cổ điển vào các bài toán thực tế.
+
+## Kiến thức cần nhớ
+Khi em gieo một con xúc xắc cân đối, em có biết khả năng mặt số sáu xuất hiện là bao nhiêu không. Để tính toán điều này, chúng ta dùng xác suất của biến cố.
+- Cho một phép thử ngẫu nhiên với không gian mẫu là tập hợp $\Omega$ gồm các kết quả có khả năng xuất hiện như nhau.
+- Xác suất của biến cố $A$, ký hiệu là $P(A)$, bằng số kết quả thuận lợi cho biến cố $A$ chia cho tổng số kết quả có thể xảy ra của không gian mẫu.
+- Công thức tính là $P(A) = \frac{n(A)}{n(\Omega)}$.
+- Xác suất của một biến cố luôn nhận giá trị trong đoạn từ không đến một.
+
+**Biến cố đối.** Biến cố đối của $A$ (kí hiệu $\overline{A}$) xảy ra khi $A$ không xảy ra. Ta có $P(\overline{A}) = 1 - P(A)$. Khi đếm trực tiếp $A$ phức tạp, em tính xác suất biến cố đối rồi lấy $1$ trừ đi.
+
+**Mô phỏng bằng Excel.** Gõ công thức RANDBETWEEN(1; 6) (hoặc RANDBETWEEN(1, 6) tuỳ máy) vào một ô để mô phỏng gieo một con xúc xắc; RANDBETWEEN(0; 1) mô phỏng tung đồng xu ($0$ là sấp, $1$ là ngửa). Kéo công thức xuống nhiều dòng (ví dụ $600$ dòng), dùng hàm COUNTIF đếm số lần xuất hiện của từng kết quả, rồi tính tần số thực nghiệm bằng số lần chia tổng số lần. Số lần thử càng lớn thì tần số thực nghiệm càng gần xác suất lí thuyết (với mặt $6$ là $\frac{1}{6} \approx 0,167$). Bấm F9 để Excel tạo lại các số ngẫu nhiên.
+
+## Ví dụ
+**Ví dụ 1.** Tính xác suất của biến cố gieo được mặt số chẵn khi tung một con xúc xắc sáu mặt cân đối một lần.
+Bước 1. Không gian mẫu gồm sáu kết quả là các mặt từ một đến sáu, nên tổng số kết quả là sáu.
+Bước 2. Các kết quả thuận lợi cho mặt số chẵn là hai, bốn, sáu, tổng cộng có ba kết quả.
+Bước 3. Xác suất cần tìm là $P(A) = \frac{3}{6} = \frac{1}{2}$.
+
+**Ví dụ 2 (hai đồng xu).** Tung đồng xu hai lần. Không gian mẫu $\{NN; NS; SN; SS\}$ có $4$ kết quả. Biến cố "hai mặt giống nhau" gồm $NN$ và $SS$ nên xác suất là $\frac{2}{4} = \frac{1}{2}$.
+
+**Ví dụ 3 (lấy bi, biến cố đối).** Hộp có $3$ bi đỏ và $5$ bi xanh. Lấy ngẫu nhiên một bi. Xác suất lấy được bi xanh là $\frac{5}{8}$. Biến cố đối "không lấy được bi xanh" (tức bi đỏ) có xác suất $1 - \frac{5}{8} = \frac{3}{8}$, trùng với $\frac{3}{8}$ tính trực tiếp.
+
+**Ví dụ 4 (hai xúc xắc).** Gieo hai con xúc xắc, $n(\Omega) = 36$. Tổng bằng $7$ có $6$ kết quả nên xác suất là $\frac{6}{36} = \frac{1}{6}$. Tổng lớn hơn hoặc bằng $10$ gồm $(4; 6), (5; 5), (6; 4), (5; 6), (6; 5), (6; 6)$, có $6$ kết quả nên xác suất cũng là $\frac{1}{6}$.
+
+**Ví dụ 5 (mô phỏng).** Mô phỏng $600$ lần gieo xúc xắc, mặt $6$ dự kiến xuất hiện khoảng $600 \cdot \frac{1}{6} = 100$ lần; kết quả thực tế dao động quanh số này.
+
+## Dễ nhầm
+- Quên đếm tổng số phần tử của không gian mẫu hoặc nhầm lẫn giữa kết quả thuận lợi và tổng số kết quả.
+
+## Tóm tắt
+- Xác suất đo lường khả năng xảy ra của một biến cố.
+- Công thức tính là số kết quả thuận lợi chia cho số kết quả của không gian mẫu.
+
+CÂU HỎI
+1. Gieo một con xúc xắc sáu mặt cân đối một lần. Xác suất để xuất hiện mặt có số chấm lớn hơn bốn là gì?
+A. Một phần ba
+B. Một phần hai
+C. Hai phần ba
+D. Một phần sáu
+2. Chọn ngẫu nhiên một số tự nhiên từ một đến mười. Xác suất để chọn được số chia hết cho ba là gì?
+A. Ba phần mười
+B. Một phần hai
+C. Hai phần năm
+D. Một phần năm
+3. Một hộp chứa bốn thẻ đánh số từ một đến bốn. Rút ngẫu nhiên một thẻ. Xác suất để rút được thẻ ghi số lẻ là gì?
+A. Một phần hai
+B. Ba phần tư
+C. Một phần tư
+D. Một phần ba
+4. Tung một đồng xu cân đối hai lần liên tiếp. Xác suất để có đúng một lần xuất hiện mặt ngửa là gì?
+A. Một phần hai
+B. Một phần tư
+C. Ba phần tư
+D. Một phần ba
+Giải thích: Không gian mẫu gồm bốn kết quả là ngửa ngửa, ngửa sấp, sấp ngửa, sấp sấp. Các kết quả có đúng một lần mặt ngửa là ngửa sấp và sấp ngửa, gồm hai kết quả. Xác suất là $2/4 = 1/2$.
+5. Hộp có $4$ bi đỏ và $6$ bi xanh. Lấy ngẫu nhiên một bi. Xác suất để lấy được bi không phải màu đỏ là
+A. $\frac{2}{5}$
+B. $\frac{1}{2}$
+C. $\frac{3}{5}$
+D. $\frac{3}{10}$
+6. Gieo hai con xúc xắc cân đối. Xác suất để tổng số chấm bằng $4$ là
+A. $\frac{1}{9}$
+B. $\frac{1}{12}$
+C. $\frac{1}{6}$
+D. $\frac{1}{4}$
+
+### toan-9-2-lesson-27 (Toán 9: Góc nội tiếp)
+## Mục tiêu
+- Nhận biết góc nội tiếp và số đo của nó trong đường tròn.
+- Vận dụng tính chất góc nội tiếp để giải các bài tập tính góc.
+
+## Kiến thức cần nhớ
+Em hãy tưởng tượng hai bạn đang chơi xích đu tạo thành một góc mở rộng ra và chạm vào vành bánh xe đạp tròn. 
+
+Góc nội tiếp là góc có đỉnh nằm trên đường tròn và hai cạnh chứa hai dây cung của đường tròn đó. Cung nằm bên trong góc gọi là cung bị chắn. Trong một đường tròn, số đo của góc nội tiếp bằng nửa số đo của cung bị chắn. Các góc nội tiếp bằng nhau thì chắn các cung bằng nhau. Góc nội tiếp chắn nửa đường tròn là góc vuông vì nó có số đo bằng chín mươi độ.
+
+**Góc ở tâm và cung bị chắn.** Góc ở tâm là góc có đỉnh trùng với tâm $O$ của đường tròn. Hai cạnh của góc cắt đường tròn tại hai điểm $A$, $B$ và chia đường tròn thành hai cung: cung nhỏ và cung lớn. Cung nằm bên trong góc là cung bị chắn.
+
+**Số đo cung.** Số đo cung nhỏ bằng số đo góc ở tâm chắn cung đó. Số đo cung lớn bằng $360^\circ$ trừ số đo cung nhỏ. Số đo nửa đường tròn là $180^\circ$.
+
+**Góc nội tiếp bằng nửa góc ở tâm cùng chắn một cung.** Giải thích khi tâm $O$ nằm trên một cạnh của góc nội tiếp $\widehat{BAC}$ (cạnh $AC$ là đường kính): tam giác $OAB$ cân tại $O$ nên $\widehat{OAB} = \widehat{OBA}$. Góc ở tâm $\widehat{BOC}$ là góc ngoài của tam giác $OAB$ nên $\widehat{BOC} = \widehat{OAB} + \widehat{OBA} = 2\widehat{BAC}$. Khi tâm $O$ nằm trong hoặc ngoài góc, em kẻ đường kính qua $A$ rồi cộng hoặc trừ hai trường hợp trên; kết luận vẫn là $\widehat{BAC} = \frac{1}{2}\widehat{BOC}$.
+
+## Ví dụ
+**Ví dụ 1.** Cho đường tròn tâm $O$ có góc nội tiếp $\widehat{BAC}$ chắn cung $BC$ nhỏ. Biết số đo cung $BC$ bằng $80^\circ$. Tính số đo góc $\widehat{BAC}$.
+Bước 1. Áp dụng tính chất, số đo góc nội tiếp bằng nửa số đo cung bị chắn.
+Bước 2. Ta tính được góc $\widehat{BAC} = \frac{80^\circ}{2} = 40^\circ$.
+
+**Ví dụ 2.** Đường tròn $(O)$ có góc ở tâm $\widehat{AOB} = 100^\circ$. Khi đó cung nhỏ $AB$ có số đo $100^\circ$ và cung lớn $AB$ có số đo $360^\circ - 100^\circ = 260^\circ$. Góc nội tiếp chắn cung nhỏ $AB$ bằng $\frac{100^\circ}{2} = 50^\circ$; góc nội tiếp chắn cung lớn $AB$ bằng $\frac{260^\circ}{2} = 130^\circ$.
+
+**Ví dụ 3 (nhận biết).** Trên hình, góc có đỉnh $O$ (tâm) là góc ở tâm. Góc có đỉnh $M$ nằm trên đường tròn và hai cạnh cắt đường tròn là góc nội tiếp.
+
+**Ví dụ 4.** Góc ở tâm $\widehat{BOC} = 80^\circ$ thì góc nội tiếp $\widehat{BAC}$ cùng chắn cung $BC$ bằng $40^\circ$.
+
+## Dễ nhầm
+- Nhầm lẫn giữa góc ở tâm và góc nội tiếp khi tính số đo cung bị chắn.
+
+## Tóm tắt
+- Góc nội tiếp có đỉnh trên đường tròn và hai cạnh là hai dây cung.
+- Số đo góc nội tiếp bằng nửa số đo cung bị chắn.
+
+CÂU HỎI
+1. Cho góc nội tiếp $\widehat{MAN}$ chắn cung $MN$ của đường tròn tâm $O$. Biết số đo cung $MN$ là $120^\circ$, số đo của góc $\widehat{MAN}$ là bao nhiêu?
+A. Góc này bằng $60^\circ$ vì số đo góc nội tiếp bằng nửa số đo cung bị chắn.
+B. Góc này bằng $120^\circ$ vì góc nội tiếp bằng số đo cung bị chắn.
+C. Góc này bằng $240^\circ$ vì số đo góc nội tiếp gấp đôi số đo cung.
+D. Góc này bằng $90^\circ$ vì đây là góc nội tiếp chắn nửa đường tròn.
+2. Phát biểu nào sau đây là đúng về tính chất của góc nội tiếp trong một đường tròn?
+A. Các góc nội tiếp cùng chắn một cung hoặc chắn các cung bằng nhau thì bằng nhau.
+B. Các góc nội tiếp khác nhau trong một đường tròn luôn luôn có số đo bằng nhau.
+C. Góc nội tiếp có số đo luôn luôn bằng số đo của cung bị chắn bởi góc đó.
+D. Góc nội tiếp có đỉnh nằm ở tâm đường tròn và hai cạnh chứa hai dây cung.
+3. Cho một đường tròn tâm $O$ và một dây cung $AB$ là đường kính của đường tròn đó. Lấy điểm $C$ bất kỳ thuộc đường tròn. Số đo của góc $\widehat{ACB}$ là bao nhiêu?
+A. Góc $\widehat{ACB}$ bằng $180^\circ$ vì tạo thành một góc bẹt.
+B. Góc $\widehat{ACB}$ bằng $90^\circ$ vì là góc nội tiếp chắn nửa đường tròn.
+C. Góc $\widehat{ACB}$ bằng $45^\circ$ vì bằng nửa góc vuông.
+D. Góc $\widehat{ACB}$ bằng $60^\circ$ vì tam giác tạo thành là tam giác đều.
+4. Cho góc nội tiếp $\widehat{DEF}$ có số đo bằng $35^\circ$. Số đo của cung bị chắn $DF$ trong đường tròn là bao nhiêu?
+A. Cung bị chắn có số đo bằng $17,5^\circ$ vì lấy số đo góc chia đôi.
+B. Cung bị chắn có số đo bằng $35^\circ$ vì bằng số đo góc nội tiếp.
+C. Cung bị chắn có số đo bằng $70^\circ$ vì gấp đôi số đo góc nội tiếp.
+D. Cung bị chắn có số đo bằng $140^\circ$ vì nhân bốn lần số đo góc.
+5. Góc ở tâm $\widehat{AOB} = 100^\circ$. Góc nội tiếp cùng chắn cung nhỏ $AB$ có số đo là
+A. $200^\circ$
+B. $100^\circ$
+C. $50^\circ$
+D. $25^\circ$
+6. Cung nhỏ $AB$ có số đo $70^\circ$. Số đo cung lớn $AB$ là
+A. $110^\circ$
+B. $290^\circ$
+C. $70^\circ$
+D. $250^\circ$
+
+### toan-9-2-lesson-28 (Toán 9: Đường tròn ngoại tiếp và đường tròn nội tiếp của một tam giác)
+## Mục tiêu
+- Nhận biết được tâm và bán kính của đường tròn ngoại tiếp và đường tròn nội tiếp tam giác.
+- Biết cách xác định tâm đường tròn ngoại tiếp bằng giao điểm ba đường trung trực và tâm đường tròn nội tiếp bằng giao điểm ba đường phân giác.
+
+## Kiến thức cần nhớ
+Em hãy tưởng tượng mình đang vẽ khung sắt hình tròn bao quanh hoặc nằm gọn trong một tấm bìa hình tam giác. Để làm điều này chính xác, em cần dùng các đường đặc biệt của tam giác. Đường tròn ngoại tiếp tam giác đi qua ba đỉnh của tam giác, có tâm là giao điểm của ba đường trung trực. Đường tròn nội tiếp tam giác tiếp xúc với ba cạnh của tam giác, có tâm là giao điểm của ba đường phân giác trong. Bán kính đường tròn ngoại tiếp kí hiệu là $R$, còn bán kính đường tròn nội tiếp kí hiệu là $r$. Tâm đường tròn ngoại tiếp có thể nằm trong, nằm ngoài hoặc trên cạnh huyền nếu là tam giác vuông. Tâm đường tròn nội tiếp luôn nằm ở miền trong của tam giác. Khi giải toán, em cần nhớ tính chất của đường trung trực là cách đều ba đỉnh, và tính chất của đường phân giác là cách đều ba cạnh.
+
+**Tam giác đều cạnh $a$.** Tâm đường tròn ngoại tiếp và nội tiếp trùng nhau (là trọng tâm). Đường cao $h = \frac{a\sqrt{3}}{2}$. Bán kính ngoại tiếp $R = \frac{2}{3}h = \frac{a\sqrt{3}}{3}$, bán kính nội tiếp $r = \frac{1}{3}h = \frac{a\sqrt{3}}{6}$.
+
+**Tam giác vuông.** Tâm đường tròn ngoại tiếp là trung điểm cạnh huyền, $R$ bằng nửa cạnh huyền. Với hai cạnh góc vuông $b$, $c$ và cạnh huyền $a$ thì $r = \frac{b + c - a}{2}$.
+
+**Công thức diện tích.** Với tam giác có nửa chu vi $p$ và bán kính đường tròn nội tiếp $r$ thì $S = p \cdot r$, suy ra $r = \frac{S}{p}$.
+
+## Ví dụ
+**Ví dụ 1.** Cho tam giác $ABC$ có giao điểm ba đường trung trực là điểm $O$. Biết khoảng cách từ $O$ đến đỉnh $A$ là $5$ cm. Tính bán kính đường tròn ngoại tiếp tam giác $ABC$.
+Bước 1. Xác định đường tròn ngoại tiếp tam giác $ABC$ có tâm $O$ đi qua ba đỉnh $A$, $B$, $C$.
+Bước 2. Bán kính đường tròn ngoại tiếp chính là khoảng cách từ tâm $O$ đến các đỉnh, vậy bán kính $R = OA = 5$ cm.
+
+**Ví dụ 2.** Tam giác đều cạnh $6$ cm. Bán kính ngoại tiếp $R = \frac{6\sqrt{3}}{3} = 2\sqrt{3}$ cm, bán kính nội tiếp $r = \frac{6\sqrt{3}}{6} = \sqrt{3}$ cm. Ta thấy $R = 2r$.
+
+**Ví dụ 3.** Tam giác vuông có hai cạnh góc vuông $6$ cm và $8$ cm. Cạnh huyền $\sqrt{36 + 64} = 10$ cm nên $R = 5$ cm. Diện tích $S = \frac{1}{2} \cdot 6 \cdot 8 = 24$ cm$^2$, nửa chu vi $p = \frac{6 + 8 + 10}{2} = 12$ cm nên $r = \frac{S}{p} = \frac{24}{12} = 2$ cm. Kiểm tra bằng $\frac{6 + 8 - 10}{2} = 2$, đúng.
+
+## Dễ nhầm
+- Nhầm lẫn giao điểm ba đường trung trực là tâm đường tròn nội tiếp thay vì ngoại tiếp tam giác.
+- Quên rằng đường tròn ngoại tiếp đi qua các đỉnh còn đường tròn nội tiếp tiếp xúc với các cạnh.
+
+## Tóm tắt
+- Đường tròn ngoại tiếp tam giác có tâm là giao điểm ba đường trung trực, đi qua ba đỉnh.
+- Đường tròn nội tiếp tam giác có tâm là giao điểm ba đường phân giác, tiếp xúc ba cạnh.
+
+CÂU HỎI
+1. Tâm đường tròn ngoại tiếp của một tam giác là giao điểm của những đường nào trong tam giác đó?
+A. Ba đường trung tuyến của tam giác.
+B. Ba đường trung trực của tam giác.
+C. Ba đường phân giác của tam giác.
+D. Ba đường cao hạ từ ba đỉnh.
+2. Cho tam giác $DEF$ có giao điểm ba đường phân giác là điểm $I$. Biết khoảng cách từ $I$ đến cạnh $DE$ là $3$ cm, hỏi bán kính đường tròn nội tiếp tam giác $DEF$ bằng bao nhiêu?
+A. Khoảng cách đó bằng $6$ cm.
+B. Khoảng cách đó bằng $1,5$ cm.
+C. Khoảng cách đó bằng $3$ cm.
+D. Khoảng cách đó bằng $9$ cm.
+3. Phát biểu nào sau đây đúng khi nói về vị trí tâm đường tròn nội tiếp của bất kỳ tam giác nào?
+A. Tâm nằm ở bên ngoài tam giác.
+B. Tâm trùng với một đỉnh tam giác.
+C. Tâm nằm trên cạnh lớn nhất.
+D. Tâm nằm ở phía bên trong tam giác.
+4. Cho đường tròn tâm $O$ ngoại tiếp tam giác vuông $MNC$ có cạnh huyền $MC = 10$ cm. Bán kính đường tròn ngoại tiếp tam giác $MNC$ tính được là bao nhiêu?
+A. Bán kính đường tròn ngoại tiếp bằng $5$ cm.
+B. Bán kính đường tròn ngoại tiếp bằng $10$ cm.
+C. Bán kính đường tròn ngoại tiếp bằng $20$ cm.
+D. Bán kính đường tròn ngoại tiếp bằng $2,5$ cm.
+5. Tam giác đều cạnh $9$ cm có bán kính đường tròn ngoại tiếp là
+A. $3\sqrt{3}$ cm
+B. $9\sqrt{3}$ cm
+C. $\frac{3\sqrt{3}}{2}$ cm
+D. $\frac{9}{2}$ cm
+6. Tam giác vuông có các cạnh $3$ cm, $4$ cm, $5$ cm. Bán kính đường tròn nội tiếp là
+A. $2$ cm
+B. $1,5$ cm
+C. $2,5$ cm
+D. $1$ cm
+
+### toan-9-2-lesson-29 (Toán 9: Tứ giác nội tiếp)
+## Mục tiêu
+- Nhận biết được khái niệm tứ giác nội tiếp đường tròn.
+- Vận dụng được tính chất tổng hai góc đối của tứ giác nội tiếp để giải toán.
+
+## Kiến thức cần nhớ
+Em hãy tưởng tượng vẽ một hình tròn và đặt bốn đỉnh của một chiếc diều nằm chính xác trên đường tròn đó. Tứ giác có bốn đỉnh nằm trên một đường tròn được gọi là tứ giác nội tiếp đường tròn. Trong một tứ giác nội tiếp, tổng số đo của hai góc đối diện luôn bằng $180^\circ$. Điều này có nghĩa là nếu em biết số đo của một góc, em dễ dàng tính được số đo góc đối diện với nó bằng cách lấy $180^\circ$ trừ đi số đo góc đó.
+
+**Vì sao hai góc đối bù nhau?** Trong tứ giác nội tiếp $ABCD$, góc $\widehat{A}$ là góc nội tiếp chắn cung $BCD$ và góc $\widehat{C}$ là góc nội tiếp chắn cung $BAD$. Hai cung này ghép lại thành cả đường tròn ($360^\circ$). Mỗi góc bằng nửa số đo cung chắn nên $\widehat{A} + \widehat{C} = \frac{360^\circ}{2} = 180^\circ$.
+
+**Dấu hiệu nhận biết tứ giác nội tiếp.**
+- Tứ giác có tổng hai góc đối bằng $180^\circ$ thì nội tiếp được đường tròn.
+- Tứ giác có góc ngoài tại một đỉnh bằng góc trong của đỉnh đối diện thì nội tiếp.
+- Hình chữ nhật, hình vuông, hình thang cân đều nội tiếp được. Hình bình hành và hình thoi không phải hình chữ nhật thì không nội tiếp.
+
+**Hình chữ nhật, hình vuông.** Tâm đường tròn ngoại tiếp là giao điểm hai đường chéo, bán kính bằng nửa đường chéo (vì hai đường chéo bằng nhau và cắt nhau tại trung điểm).
+
+## Ví dụ
+**Ví dụ 1.** Cho tứ giác $ABCD$ nội tiếp đường tròn và biết góc $\widehat{A} = 70^\circ$. Tính số đo góc $\widehat{C}$.
+Bước 1. Xác định hai góc đối diện trong tứ giác nội tiếp $ABCD$ là góc $\widehat{A}$ và góc $\widehat{C}$.
+Bước 2. Áp dụng tính chất tổng hai góc đối bằng $180^\circ$, ta có $\widehat{C} = 180^\circ - \widehat{A} = 180^\circ - 70^\circ = 110^\circ$.
+
+**Ví dụ 2.** Cho tứ giác $MNPQ$ nội tiếp đường tròn có góc $\widehat{N} = 85^\circ$. Tính số đo góc $\widehat{P}$.
+Bước 1. Xác định góc $\widehat{N}$ và góc $\widehat{P}$ là hai góc đối diện nhau của tứ giác nội tiếp.
+Bước 2. Tính số đo góc $\widehat{P}$ bằng phép trừ $180^\circ - 85^\circ = 95^\circ$.
+
+**Ví dụ 3.** Tứ giác $ABCD$ có $\widehat{A} = 80^\circ$ và $\widehat{C} = 100^\circ$. Vì $80^\circ + 100^\circ = 180^\circ$ nên $ABCD$ là tứ giác nội tiếp.
+
+**Ví dụ 4.** Hình chữ nhật có hai cạnh $6$ cm và $8$ cm. Đường chéo $\sqrt{36 + 64} = 10$ cm nên đường tròn ngoại tiếp có tâm là giao điểm hai đường chéo và bán kính $R = 10 : 2 = 5$ cm.
+
+**Ví dụ 5.** Hình vuông cạnh $4$ cm có đường chéo $4\sqrt{2}$ cm, do đó bán kính đường tròn ngoại tiếp là $\frac{4\sqrt{2}}{2} = 2\sqrt{2}$ cm.
+
+## Dễ nhầm
+- Nhầm lẫn tứ giác nội tiếp với tứ giác ngoại tiếp, trong khi tứ giác nội tiếp có các đỉnh nằm trên đường tròn còn tứ giác ngoại tiếp có các cạnh tiếp xúc với đường tròn.
+- Nhầm tính chất hai góc kề bù với tính chất hai góc đối của tứ giác nội tiếp.
+
+## Tóm tắt
+- Tứ giác nội tiếp là tứ giác có bốn đỉnh nằm trên một đường tròn.
+- Tổng số đo hai góc đối diện của tứ giác nội tiếp luôn bằng $180^\circ$.
+
+CÂU HỎI
+1. Tứ giác nội tiếp là tứ giác có đặc điểm nào sau đây về vị trí các đỉnh?
+A. Các đỉnh cùng nằm trên một đường thẳng duy nhất.
+B. Các đỉnh cùng nằm trên một đường tròn cho trước.
+C. Các đỉnh nằm bên trong và cách đều một điểm.
+D. Các đỉnh nằm bên ngoài và tiếp xúc đường tròn.
+2. Nếu tứ giác $EFGH$ nội tiếp đường tròn và có góc $\widehat{E} = 65^\circ$, số đo của góc $\widehat{G}$ đối diện là bao nhiêu?
+A. $65^\circ$
+B. $90^\circ$
+C. $115^\circ$
+D. $180^\circ$
+3. Trong một tứ giác nội tiếp, tổng số đo của hai góc đối diện bất kỳ bằng bao nhiêu độ?
+A. $360^\circ$
+B. $90^\circ$
+C. $270^\circ$
+D. $180^\circ$
+4. Cho tứ giác $ABCD$ nội tiếp đường tròn có góc $\widehat{B} = 100^\circ$. Góc đối diện với góc $\widehat{B}$ là góc nào và có số đo là bao nhiêu?
+A. Góc $\widehat{D}$ và số đo bằng $80^\circ$.
+B. Góc $\widehat{A}$ và số đo bằng $80^\circ$.
+C. Góc $\widehat{C}$ và số đo bằng $100^\circ$.
+D. Góc $\widehat{D}$ và số đo bằng $100^\circ$.
+5. Hình vuông cạnh $6$ cm có bán kính đường tròn ngoại tiếp là
+A. $6\sqrt{2}$ cm
+B. $3$ cm
+C. $3\sqrt{2}$ cm
+D. $6$ cm
+6. Tứ giác nào sau đây luôn nội tiếp được đường tròn?
+A. Hình bình hành bất kì
+B. Hình thoi không phải hình vuông
+C. Hình thang vuông không phải hình chữ nhật
+D. Hình chữ nhật
+
+### toan-9-2-lesson-30 (Toán 9: Đa giác đều)
+## Mục tiêu
+- Nhận biết được khái niệm đa giác đều và các yếu tố cơ bản của chúng.
+- Tính được số đo góc và áp dụng vào các bài toán thực tế liên quan.
+
+## Kiến thức cần nhớ
+Em hãy quan sát chiếc biển báo hình tam giác đều trên đường phố, em có biết các cạnh và các góc của nó có điểm gì đặc biệt không. Đa giác đều là hình có tất cả các cạnh bằng nhau và tất cả các góc bằng nhau. 
+
+- Đa giác đều có các cạnh dài bằng nhau và các góc trong bằng nhau.
+- Tam giác đều là đa giác đều ba cạnh, hình vuông là đa giác đều bốn cạnh.
+- Công thức tính số đo mỗi góc trong của một đa giác đều $n$ cạnh là $\frac{(n - 2) \cdot 180^{\circ}}{n}$.
+- Tâm của đa giác đều là điểm cách đều tất cả các đỉnh và tất cả các cạnh của đa giác đó.
+
+**Phép quay.** Cho điểm $O$, góc $\alpha$ và chiều quay (cùng hoặc ngược chiều kim đồng hồ). Phép quay tâm $O$ góc $\alpha$ biến điểm $M$ thành điểm $M'$ sao cho $OM' = OM$ và $\widehat{MOM'} = \alpha$ theo chiều đã chọn. Phép quay giữ nguyên khoảng cách, nên ảnh của một hình là hình bằng nó. Để vẽ ảnh, em dùng thước đo góc dựng tia $OM'$, rồi lấy $M'$ trên tia sao cho $OM' = OM$; quay các đỉnh của hình rồi nối lại.
+
+**Phép quay giữ nguyên đa giác đều.** Đa giác đều $n$ cạnh tâm $O$ được giữ nguyên bởi các phép quay tâm $O$ với góc $k \cdot \frac{360^\circ}{n}$ ($k = 1, 2, \ldots$). Tam giác đều: $120^\circ$, $240^\circ$. Hình vuông: $90^\circ$, $180^\circ$, $270^\circ$. Lục giác đều: $60^\circ$, $120^\circ$, ..., $300^\circ$.
+
+**Tính đều trong tự nhiên, nghệ thuật, công nghệ.** Tổ ong là các lục giác đều; bông tuyết có sáu cánh giống nhau; hoa năm cánh và sao biển năm nhánh được giữ nguyên khi quay $72^\circ$; gạch lát hình vuông hoặc lục giác đều; bánh răng có các răng đặt đều quanh tâm. Sự lặp lại đều đặn tạo cảm giác cân đối, hài hoà nên được dùng nhiều trong hoa văn, kiến trúc. Hãy quan sát một bông hoa hoặc sao biển, đếm số cánh $n$ và kiểm tra góc quay $\frac{360^\circ}{n}$.
+
+**Hoạt động dự án (video).** Làm video ngắn $1$ đến $2$ phút: (1) giới thiệu đường tròn, tam giác vuông, đa giác đều; (2) quay hoặc chụp ví dụ trong tự nhiên và kiến trúc; (3) dùng GeoGebra mô phỏng phép quay một đa giác đều; (4) ghép, thêm lời thuyết minh. Mỗi nhóm viết kịch bản trước khi quay.
+
+## Ví dụ
+**Ví dụ 1.** Tính số đo mỗi góc trong của một lục giác đều.
+Bước 1. Xác định số cạnh của lục giác đều là $n = 6$.
+Bước 2. Áp dụng công thức, ta có số đo mỗi góc trong là $\frac{(6 - 2) \cdot 180^{\circ}}{6} = 120^{\circ}$.
+
+**Ví dụ 2.** Tính số đo mỗi góc trong của một hình vuông.
+Bước 1. Xác định số cạnh của hình vuông là $n = 4$.
+Bước 2. Áp dụng công thức, ta có số đo mỗi góc trong là $\frac{(4 - 2) \cdot 180^{\circ}}{4} = 90^{\circ}$.
+
+**Ví dụ 3.** Quay điểm $A$ cách tâm $O$ một khoảng $2$ cm, góc $90^\circ$ ngược chiều kim đồng hồ. Điểm ảnh $A'$ vẫn cách $O$ một khoảng $2$ cm và $\widehat{AOA'} = 90^\circ$.
+
+**Ví dụ 4.** Hình vuông có $n = 4$ nên góc quay nhỏ nhất giữ nguyên hình là $\frac{360^\circ}{4} = 90^\circ$.
+
+**Ví dụ 5.** Ngũ giác đều: $\frac{360^\circ}{5} = 72^\circ$, các phép quay giữ nguyên là $72^\circ$, $144^\circ$, $216^\circ$, $288^\circ$. Bánh răng có $12$ răng đặt đều có góc quay nhỏ nhất $\frac{360^\circ}{12} = 30^\circ$.
+
+## Dễ nhầm
+- Nhầm lẫn giữa đa giác có các cạnh bằng nhau nhưng các góc không bằng nhau với đa giác đều.
+
+## Tóm tắt
+- Đa giác đều có tất cả các cạnh và góc bằng nhau.
+- Số đo góc trong phụ thuộc vào số cạnh $n$.
+
+CÂU HỎI
+1. Hình nào sau đây là đa giác đều có bốn cạnh?
+A. Hình bình hành
+B. Hình thoi
+C. Hình chữ nhật
+D. Hình vuông
+2. Số đo mỗi góc trong của một ngũ giác đều là bao nhiêu độ?
+A. $108^{\circ}$
+B. $120^{\circ}$
+C. $90^{\circ}$
+D. $135^{\circ}$
+3. Tổng số đo các góc trong của một tam giác đều bằng bao nhiêu độ?
+A. $360^{\circ}$
+B. $180^{\circ}$
+C. $540^{\circ}$
+D. $720^{\circ}$
+4. Một đa giác đều có tổng số đo các góc trong bằng $720^{\circ}$ thì có số cạnh là bao nhiêu?
+A. 5
+B. 6
+C. 7
+D. 8
+5. Góc quay dương nhỏ nhất làm ngũ giác đều trùng với chính nó (quay quanh tâm) là
+A. $36^\circ$
+B. $60^\circ$
+C. $108^\circ$
+D. $72^\circ$
+6. Bánh răng có $12$ răng đặt đều quanh tâm. Góc quay nhỏ nhất làm bánh răng trùng với chính nó là
+A. $12^\circ$
+B. $24^\circ$
+C. $30^\circ$
+D. $36^\circ$
+
+### toan-9-2-lesson-31 (Toán 9: Hình trụ và hình nón)
+## Mục tiêu
+- Nhận biết được các yếu tố cơ bản của hình trụ và hình nón.
+- Tính được diện tích xung quanh và thể tích của hình trụ, hình nón.
+
+## Kiến thức cần nhớ
+Em hãy tưởng tượng khi quay một hình chữ nhật quanh một cạnh cố định, ta sẽ tạo ra một hình khối tròn xoay quen thuộc trong đời sống. 
+
+- Hình trụ: Được tạo bởi hai đáy là hai hình tròn bằng nhau song song và mặt xung quanh nối liền. Diện tích xung quanh hình trụ tính bằng công thức $S_{xq} = 2 \pi r h$, với $r$ là bán kính đáy và $h$ là chiều cao. Thể tích hình trụ tính bằng công thức $V = \pi r^2 h$.
+- Hình nón: Có một đáy là hình tròn và một mặt xung quanh chóp nhọn ở đỉnh. Diện tích xung quanh hình nón tính bằng công thức $S_{xq} = \pi r l$, với $r$ là bán kính đáy và $l$ là độ dài đường sinh. Thể tích hình nón tính bằng công thức $V = \frac{1}{3} \pi r^2 h$.
+
+**Hình trụ.** Quay hình chữ nhật $ABCD$ một vòng quanh cạnh $AB$ cố định thì được hình trụ. Cạnh $AB$ nằm trên trục, độ dài $AB$ là chiều cao $h$. Cạnh $BC$ vẽ nên đáy, độ dài $BC$ là bán kính đáy $r$. Cạnh $CD$ vẽ nên mặt xung quanh, mỗi vị trí của $CD$ là một đường sinh; đường sinh của hình trụ bằng chiều cao. Khai triển mặt xung quanh được hình chữ nhật có chiều dài $2\pi r$, chiều rộng $h$ nên $S_{xq} = 2\pi r h$.
+
+**Hình nón.** Quay tam giác vuông $SOA$ (vuông tại $O$) một vòng quanh cạnh góc vuông $SO$ thì được hình nón. $S$ là đỉnh, $SO$ là chiều cao $h$, $OA$ là bán kính đáy $r$, cạnh huyền $SA$ là đường sinh $l$. Theo Pythagore, $l^2 = r^2 + h^2$. Khai triển mặt xung quanh được hình quạt bán kính $l$.
+
+**Giải quyết bài toán thực tiễn.** Xác định vật là hình gì, đọc các số đo (đổi về cùng đơn vị), chọn công thức. Lon, xô là hình trụ; phễu, mái nón là hình nón; quả bóng là hình cầu; $1$ m$^3$ bằng $1\,000$ lít.
+
+**Hoạt động đo đạc trong khuôn viên trường.** Đo chu vi và chiều cao cột cờ hoặc bồn nước (chu vi chia $2\pi$ được bán kính), đo đường kính và độ cao của mái nón, đo chu vi quả bóng. Ghi bảng số đo rồi tính diện tích xung quanh và thể tích.
+
+## Ví dụ
+**Ví dụ 1.** Tính thể tích hình trụ có bán kính đáy $r = 3\text{ cm}$ và chiều cao $h = 5\text{ cm}$.
+Bước 1. Áp dụng công thức tính thể tích hình trụ $V = \pi r^2 h$.
+Bước 2. Thay số vào ta có $V = \pi \cdot 3^2 \cdot 5 = 45\pi\text{ cm}^3$.
+
+**Ví dụ 2.** Tính diện tích xung quanh hình nón có bán kính đáy $r = 4\text{ cm}$ và đường sinh $l = 6\text{ cm}$.
+Bước 1. Áp dụng công thức diện tích xung quanh hình nón $S_{xq} = \pi r l$.
+Bước 2. Thay số vào ta được $S_{xq} = \pi \cdot 4 \cdot 6 = 24\pi\text{ cm}^2$.
+
+**Ví dụ 3 (lon).** Lon hình trụ có $r = 3$ cm, $h = 10$ cm. Thể tích $V = \pi \cdot 3^2 \cdot 10 = 90\pi \approx 282,7$ cm$^3$. Diện tích nhãn dán xung quanh $S_{xq} = 2\pi \cdot 3 \cdot 10 = 60\pi \approx 188,5$ cm$^2$.
+
+**Ví dụ 4 (phễu).** Hình nón có $r = 3$ cm, $h = 4$ cm nên $l = \sqrt{9 + 16} = 5$ cm. Thể tích $V = \frac{1}{3}\pi \cdot 9 \cdot 4 = 12\pi \approx 37,7$ cm$^3$. Diện tích xung quanh $S_{xq} = \pi \cdot 3 \cdot 5 = 15\pi \approx 47,1$ cm$^2$.
+
+**Ví dụ 5 (bể nước).** Bể hình trụ có $r = 1$ m, $h = 2$ m chứa được $V = \pi \cdot 1^2 \cdot 2 = 2\pi \approx 6,28$ m$^3$, tức khoảng $6\,283$ lít.
+
+**Ví dụ 6 (quả bóng).** Quả bóng bán kính $10$ cm có diện tích mặt $4\pi \cdot 100 = 400\pi$ cm$^2$ và thể tích $\frac{4}{3}\pi \cdot 1000 \approx 4\,188,8$ cm$^3$.
+
+## Dễ nhầm
+- Nhầm lẫn giữa chiều cao $h$ và đường sinh $l$ của hình nón khi tính toán.
+- Quên nhân hệ số $\frac{1}{3}$ khi tính thể tích hình nón.
+
+## Tóm tắt
+- Hình trụ có hai đáy hình tròn, diện tích xung quanh là $2\pi rh$, thể tích là $\pi r^2 h$.
+- Hình nón có một đáy hình tròn và một đỉnh, diện tích xung quanh là $\pi rl$, thể tích là $\frac{1}{3}\pi r^2 h$.
+
+CÂU HỎI
+1. Một hình trụ có bán kính đáy $r = 2\text{ cm}$ và chiều cao $h = 4\text{ cm}$ thì thể tích của nó bằng bao nhiêu?
+A. $16\pi\text{ cm}^3$
+B. $8\pi\text{ cm}^3$
+C. $12\pi\text{ cm}^3$
+D. $32\pi\text{ cm}^3$
+2. Công thức nào dùng để tính diện tích xung quanh của hình nón có bán kính đáy $r$ và độ dài đường sinh $l$?
+A. $S_{xq} = 2\pi rl$
+B. $S_{xq} = \pi r^2 l$
+C. $S_{xq} = \pi rl$
+D. $S_{xq} = \frac{1}{3}\pi rl$
+3. Cho một hình nón có bán kính đáy bằng $3\text{ cm}$ và chiều cao bằng $4\text{ cm}$. Độ dài đường sinh của hình nón đó là bao nhiêu?
+A. $5\text{ cm}$
+B. $7\text{ cm}$
+C. $6\text{ cm}$
+D. $25\text{ cm}$
+4. Nếu tăng chiều cao của một hình trụ lên ba lần và giữ nguyên bán kính đáy thì thể tích của hình trụ sẽ thay đổi như thế nào?
+A. Thể tích tăng lên ba lần
+B. Thể tích tăng lên chín lần
+C. Thể tích không thay đổi
+D. Thể tích giảm đi ba lần
+5. Phễu hình nón có bán kính đáy $6$ cm và chiều cao $8$ cm. Diện tích xung quanh là
+A. $48\pi$ cm$^2$
+B. $80\pi$ cm$^2$
+C. $120\pi$ cm$^2$
+D. $60\pi$ cm$^2$
+6. Bể nước hình trụ có bán kính đáy $1$ m và chiều cao $2$ m có thể tích là
+A. $\pi$ m$^3$
+B. $2\pi$ m$^3$
+C. $4\pi$ m$^3$
+D. $8\pi$ m$^3$
+
+### toan-9-2-lesson-32 (Toán 9: Hình cầu)
+## Mục tiêu
+- Nhận biết được mặt cầu, hình cầu và bán kính, đường kính của hình cầu trong thực tiễn.
+- Tính được diện tích mặt cầu và thể tích hình cầu theo công thức đã học.
+
+## Kiến thức cần nhớ
+Khi em bơm căng một quả bóng đá tròn đều, bề mặt và phần không gian bên trong quả bóng gợi lên hình ảnh của mặt cầu và hình cầu trong toán học.
+- Mặt cầu tâm $O$, bán kính $R$ là tập hợp các điểm trong không gian cách điểm $O$ cố định một khoảng cách bằng $R$.
+- Hình cầu là phần không gian được giới hạn bởi mặt cầu.
+- Khi cắt hình cầu bởi một mặt phẳng, phần cắt được luôn là một hình tròn.
+- Công thức tính diện tích mặt cầu: $S = 4\pi R^2$ với $R$ là bán kính.
+- Công thức tính thể tích hình cầu: $V = \frac{4}{3}\pi R^3$ với $R$ là bán kính.
+
+**Tạo lập hình cầu.** Quay một nửa hình tròn tâm $O$ bán kính $R$ một vòng quanh đường kính của nó thì được hình cầu tâm $O$ bán kính $R$; nửa đường tròn tạo nên mặt cầu.
+
+**Mặt phẳng cắt hình cầu.** Gọi $d$ là khoảng cách từ tâm $O$ đến mặt phẳng.
+- Nếu $d < R$: giao là một hình tròn có bán kính $r = \sqrt{R^2 - d^2}$. Khi $d = 0$ (mặt phẳng đi qua tâm) thì $r = R$, gọi là hình tròn lớn.
+- Nếu $d = R$: mặt phẳng chỉ có một điểm chung với hình cầu (tiếp xúc).
+- Nếu $d > R$: không có điểm chung.
+
+## Ví dụ
+**Ví dụ 1.** Tính diện tích mặt cầu có bán kính $R = 3\text{ cm}$.
+Bước 1. Áp dụng công thức diện tích mặt cầu $S = 4\pi R^2$.
+Bước 2. Thay số vào ta có $S = 4 \cdot \pi \cdot 3^2 = 36\pi\text{ cm}^2$.
+
+**Ví dụ 2.** Tính thể tích hình cầu có bán kính $R = 3\text{ cm}$.
+Bước 1. Áp dụng công thức thể tích hình cầu $V = \frac{4}{3}\pi R^3$.
+Bước 2. Thay số vào ta có $V = \frac{4}{3} \cdot \pi \cdot 3^3 = 36\pi\text{ cm}^3$.
+
+**Ví dụ 3.** Hình cầu bán kính $5$ cm bị cắt bởi mặt phẳng cách tâm $3$ cm. Hình tròn giao có bán kính $r = \sqrt{5^2 - 3^2} = 4$ cm.
+
+**Ví dụ 4.** Hình cầu bán kính $13$ cm, mặt phẳng cách tâm $5$ cm. Bán kính hình tròn giao là $\sqrt{169 - 25} = 12$ cm, diện tích hình tròn là $144\pi$ cm$^2$.
+
+## Dễ nhầm
+- Nhầm lẫn giữa công thức diện tích mặt cầu là $4\pi R^2$ với thể tích hình cầu là $\frac{4}{3}\pi R^3$.
+- Quên bình phương hoặc lập phương bán kính $R$ khi tính toán.
+
+## Tóm tắt
+- Hình cầu được tạo ra khi quay nửa hình tròn quanh đường kính của nó.
+- Diện tích mặt cầu tính bằng bốn lần diện tích hình tròn lớn.
+- Thể tích hình cầu phụ thuộc vào lập phương của bán kính.
+
+CÂU HỎI
+1. Một mặt cầu có bán kính bằng $5\text{ cm}$, diện tích của mặt cầu đó là bao nhiêu?
+A. $20\pi\text{ cm}^2$
+B. $100\pi\text{ cm}^2$
+C. $25\pi\text{ cm}^2$
+D. $\frac{500}{3}\pi\text{ cm}^2$
+2. Thể tích của một hình cầu có bán kính $R = 3\text{ dm}$ tính theo đơn vị đề-xi-mét khối là bao nhiêu?
+A. $36\pi$
+B. $12\pi$
+C. $108\pi$
+D. $27\pi$
+3. Khi cắt một hình cầu bởi một mặt phẳng đi qua tâm của nó, hình nhận được là gì?
+A. Một hình tròn có bán kính nhỏ hơn bán kính hình cầu
+B. Một hình tròn lớn có bán kính bằng bán kính hình cầu
+C. Một đường tròn có chu vi nhỏ hơn đường tròn lớn
+D. Một mặt phẳng vuông góc với đường kính hình cầu
+4. Nếu bán kính của một hình cầu tăng lên gấp đôi thì thể tích của hình cầu đó thay đổi thế nào?
+A. Tăng lên gấp đôi
+B. Tăng lên gấp bốn
+C. Tăng lên gấp tám
+D. Không thay đổi
+5. Hình cầu bán kính $10$ cm bị cắt bởi mặt phẳng cách tâm $6$ cm. Bán kính hình tròn giao là
+A. $4$ cm
+B. $6$ cm
+C. $8$ cm
+D. $16$ cm
+6. Mặt phẳng cách tâm hình cầu một khoảng đúng bằng bán kính hình cầu thì có bao nhiêu điểm chung với hình cầu?
+A. Một điểm
+B. Vô số điểm tạo thành hình tròn lớn
+C. Vô số điểm tạo thành hình tròn nhỏ
+D. Không có điểm chung
+
+### toan-9-2-item-028 (Toán 9: Giải phương trình, hệ phương trình và vẽ đồ thị hàm số với phần mềm GeoGebra)
+## Mục tiêu
+- Biết dùng phần mềm GeoGebra để giải phương trình và hệ phương trình bậc nhất hai ẩn.
+- Biết cách vẽ đồ thị hàm số và đọc tọa độ giao điểm trên màn hình máy tính.
+
+## Kiến thức cần nhớ
+Em muốn kiểm tra nhanh nghiệm của hệ phương trình hay xem đồ thị hàm số trông như thế nào mà không cần vẽ tay thì làm thế nào nhỉ. Phần mềm GeoGebra sẽ giúp em làm việc đó rất nhanh chóng.
+
+- Khởi động phần mềm GeoGebra, chọn hiển thị vùng nhìn đại số và vùng nhìn hình học.
+- Để giải phương trình, em gõ trực tiếp phương trình vào thanh nhập lệnh.
+- Để vẽ đồ thị hàm số dạng $y = ax + b$, em gõ biểu thức hàm số vào thanh nhập lệnh, phần mềm sẽ tự động vẽ đường thẳng tương ứng.
+- Để tìm giao điểm của hai đồ thị, em dùng lệnh giao điểm hoặc nhấp chuột vào điểm cắt nhau của hai đường thẳng trên màn hình.
+
+**Các lệnh thường dùng trong GeoGebra.**
+- Gõ phương trình đường thẳng, ví dụ $x + y = 3$, vào thanh nhập lệnh để vẽ đường thẳng đó.
+- Gõ lệnh Intersect(a, b) (giao điểm) để tạo giao điểm của hai đường $a$ và $b$; toạ độ hiện ở vùng nhìn đại số.
+- Ở cửa sổ CAS, gõ Solve để giải phương trình hoặc hệ phương trình.
+
+**Đọc kết quả.** Nghiệm của hệ hai phương trình bậc nhất hai ẩn chính là toạ độ giao điểm của hai đường thẳng. Hai đường thẳng cắt nhau thì hệ có một nghiệm, song song thì hệ vô nghiệm, trùng nhau thì hệ có vô số nghiệm.
+
+## Ví dụ
+**Ví dụ 1.** Em hãy dùng phần mềm GeoGebra để tìm nghiệm của hệ phương trình $\begin{cases} x + y = 3 \\ 2x - y = 0 \end{cases}$.
+Bước 1. Mở phần mềm GeoGebra, tại thanh nhập lệnh phía dưới, em gõ phương trình thứ nhất là $x + y = 3$ rồi ấn phím enter.
+Bước 2. Tiếp tục gõ phương trình thứ hai là $2x - y = 0$ vào thanh nhập lệnh rồi ấn enter để hiện ra đường thẳng thứ hai.
+Bước 3. Dùng công cụ tìm giao điểm của hai đường thẳng, em nhấn chọn lần lượt hai đồ thị vừa vẽ, màn hình sẽ hiển thị điểm giao nhau có tọa độ là $(1, 2)$, đó chính là nghiệm của hệ phương trình.
+
+**Ví dụ 2.** Giải hệ $\begin{cases} x - y = 1 \\ 2x + y = 5 \end{cases}$ bằng GeoGebra. Gõ lần lượt hai phương trình rồi tạo giao điểm, máy cho điểm $(2; 1)$. Kiểm tra: $2 - 1 = 1$ và $2 \cdot 2 + 1 = 5$, đúng.
+
+**Ví dụ 3.** Vẽ hai đường thẳng $x + y = 2$ và $2x + 2y = 5$. Trên màn hình hai đường song song nên không có giao điểm, hệ vô nghiệm. Em cũng giải thích được bằng tính toán: nhân phương trình thứ nhất với $2$ được $2x + 2y = 4$, mâu thuẫn với $5$.
+
+## Dễ nhầm
+- Gõ sai cú pháp lệnh hoặc thiếu dấu ngoặc nhọn khi nhập hệ phương trình khiến phần mềm không nhận diện được.
+- Nhầm lẫn giữa vùng nhìn đại số và vùng nhìn hình học khi đọc kết quả tọa độ giao điểm.
+
+## Tóm tắt
+- GeoGebra là công cụ hỗ trợ đắc lực để giải phương trình, hệ phương trình và vẽ đồ thị hàm số nhanh chóng.
+- Nhập lệnh chính xác giúp hiển thị đúng đồ thị và tìm ra nghiệm của bài toán.
+
+CÂU HỎI
+1. Khi sử dụng phần mềm GeoGebra để vẽ đồ thị hàm số $y = 2x - 4$, em cần làm gì ở thanh nhập lệnh?
+A. Gõ trực tiếp biểu thức $y = 2x - 4$ rồi nhấn phím enter để máy tự vẽ đồ thị.
+B. Vẽ thủ công trên giấy rồi dùng camera điện thoại quét để đưa vào phần mềm.
+C. Nhập riêng lẻ từng giá trị của biến số rồi dùng công cụ nối điểm lại với nhau.
+D. Chọn chế độ hình học không gian rồi mới gõ biểu thức hàm số vào ô trống.
+2. Để tìm nghiệm của hệ phương trình bậc nhất hai ẩn bằng phần mềm GeoGebra, em thực hiện thao tác nào sau đây?
+A. Đo chiều dài các đoạn thẳng biểu diễn trên hệ trục tọa độ bằng thước kẻ ảo.
+B. Gõ lần lượt từng phương trình vào thanh nhập lệnh rồi tìm tọa độ giao điểm.
+C. Sử dụng bảng tính Excel tích hợp sẵn để cộng trừ các hệ số của phương trình.
+D. Tính tổng các hệ số tự do rồi chia cho số ẩn có mặt trong hệ phương trình đó.
+3. Phần mềm GeoGebra hiển thị kết quả tọa độ giao điểm của hai đường thẳng nằm ở khu vực nào?
+A. Thanh công cụ nằm ở phía trên cùng của giao diện màn hình chính.
+B. Vùng nhìn đại số hoặc hiển thị trực tiếp ngay trên vùng nhìn hình học.
+C. Hộp thoại cài đặt hệ thống dùng để thay đổi ngôn ngữ của phần mềm.
+D. Thanh trạng thái báo hiệu tình trạng kết nối mạng của thiết bị học tập.
+4. Lợi ích chính khi sử dụng phần mềm GeoGebra trong việc học tập môn Toán là gì?
+A. Thay thế hoàn toàn tư duy logic và các bước trình bày bài giải tự luận của học sinh.
+B. Giúp kiểm tra nhanh kết quả giải phương trình và trực quan hóa đồ thị hàm số.
+C. Chỉ dùng để vẽ các hình học không gian phức tạp mà không tính được đại số.
+D. Bắt buộc phải kết nối mạng internet tốc độ cao mới có thể mở được phần mềm.
+5. Dùng GeoGebra giải hệ $\begin{cases} x - y = 1 \\ 2x + y = 5 \end{cases}$, giao điểm của hai đường thẳng cho nghiệm
+A. $(1; 2)$
+B. $(3; 1)$
+C. $(2; 1)$
+D. $(1; 0)$
+6. Khi hai đường thẳng biểu diễn hai phương trình của một hệ song song với nhau trên GeoGebra thì hệ phương trình đó
+A. Có đúng một nghiệm
+B. Có đúng hai nghiệm
+C. Có vô số nghiệm
+D. Vô nghiệm
+
+### toan-9-2-item-029 (Toán 9: Vẽ hình đơn giản với phần mềm GeoGebra)
+## Mục tiêu
+- Biết cách sử dụng phần mềm GeoGebra để vẽ các hình học đơn giản như đoạn thẳng, đường tròn và tam giác.
+- Rèn luyện kỹ năng ứng dụng công nghệ thông tin vào môn Toán học.
+
+## Kiến thức cần nhớ
+Em muốn vẽ hình học nhanh chóng và chính xác mà không cần dùng thước hay compa thì làm thế nào nhỉ. Phần mềm GeoGebra chính là công cụ hỗ trợ rất tốt cho việc này. Khởi động phần mềm, em sẽ thấy màn hình chính gồm vùng làm việc để vẽ hình và thanh công cụ chứa các biểu tượng điểm, đường thẳng, đường tròn. Để vẽ một đoạn thẳng, em chọn công cụ đoạn thẳng trên thanh menu rồi nhấp chuột vào hai điểm bất kỳ trên màn hình. Để vẽ đường tròn, em chọn công cụ đường tròn, nhấp chuột chọn tâm và kéo ra một điểm trên bán kính mong muốn. Em cũng có thể dùng công cụ đa giác để vẽ các hình tam giác hoặc tứ giác bằng cách nối các đỉnh lại với nhau. Các lệnh này giúp em tạo ra các hình vẽ trực quan, phục vụ tốt cho việc học hình học ở cấp Trung học cơ sở.
+
+**Công cụ vẽ hình thường dùng.**
+- Đa giác đều: chọn công cụ Đa giác đều, nhấp hai điểm làm một cạnh, rồi nhập số đỉnh. Có thể gõ lệnh Polygon(A, B, 6) để vẽ lục giác đều có cạnh $AB$.
+- Tam giác vuông: vẽ đoạn $AB$, dựng đường thẳng vuông góc với $AB$ tại $A$, lấy điểm $C$ trên đường vuông góc rồi nối thành tam giác.
+- Đường tròn ngoại tiếp: dùng công cụ Đường tròn đi qua ba điểm hoặc lệnh Circle(A, B, C).
+- Góc: dùng công cụ Góc để đo số đo góc, hoặc lệnh Angle(A, B, C).
+- Phép quay: chọn công cụ Quay quanh một điểm, nhấp hình cần quay, nhấp tâm quay rồi nhập số đo góc, hoặc gõ lệnh Rotate(hình, góc, tâm).
+
+## Ví dụ
+**Ví dụ 1.** Em hãy nêu các bước cơ bản để vẽ một hình tam giác đơn giản bằng phần mềm GeoGebra.
+Bước 1. Mở phần mềm GeoGebra, chọn công cụ Đoạn thẳng trên thanh công cụ và nhấp chuột vẽ cạnh đáy của tam giác.
+Bước 2. Chọn tiếp công cụ Đoạn thẳng, nối từ hai đầu mút của cạnh đáy đến một điểm mới trên màn hình để tạo thành ba cạnh của tam giác.
+
+**Ví dụ 2.** Vẽ lục giác đều và đường tròn ngoại tiếp. Dùng công cụ Đa giác đều nối hai điểm $A$, $B$ rồi nhập $6$. Dùng công cụ Đường tròn đi qua ba điểm để chọn ba đỉnh liên tiếp. Em thấy tâm đường tròn trùng tâm lục giác và mọi đỉnh nằm trên đường tròn.
+
+**Ví dụ 3.** Quay tam giác $ABC$ quanh điểm $O$ một góc $60^\circ$. Chọn công cụ Quay quanh một điểm, nhấp vào tam giác, nhấp điểm $O$, nhập $60^\circ$ rồi xác nhận. Ảnh $A'B'C'$ xuất hiện; em đo thấy $A'B' = AB$, tức phép quay giữ nguyên độ dài.
+
+**Ví dụ 4.** Vẽ tam giác vuông $ABC$ vuông tại $A$, dựng đường tròn qua $A$, $B$, $C$. Em thấy tâm đường tròn là trung điểm của cạnh huyền $BC$.
+
+## Dễ nhầm
+- Nhầm lẫn giữa công cụ đường thẳng kéo dài vô hạn và công cụ đoạn thẳng có độ dài giới hạn.
+- Quên không nhấp đúng vào điểm mốc khi muốn nối các đoạn thẳng lại với nhau trong một hình vẽ đa giác.
+
+## Tóm tắt
+- Phần mềm GeoGebra hỗ trợ vẽ hình học trực quan và chính xác.
+- Sử dụng các công cụ cơ bản trên thanh menu để vẽ điểm, đoạn thẳng, đường tròn và tam giác.
+
+CÂU HỎI
+1. Khi muốn vẽ một đoạn thẳng nối hai điểm trên màn hình GeoGebra, em cần chọn công cụ nào trên thanh menu?
+A. Công cụ tạo góc vuông.
+B. Công cụ vẽ đoạn thẳng.
+C. Công cụ vẽ đường tròn.
+D. Công cụ tạo đường thẳng.
+2. Để vẽ một hình tam giác bằng phần mềm GeoGebra, thao tác nào sau đây là chính xác nhất?
+A. Dùng công cụ đa giác nối ba điểm không thẳng hàng lại với nhau.
+B. Sử dụng duy nhất công cụ đường tròn tâm O đi qua điểm bất kỳ.
+C. Chọn công cụ đường thẳng rồi vẽ ba đường song song với nhau.
+D. Nhập trực tiếp tọa độ của bốn đỉnh vào ô nhập lệnh algebraic.
+3. Phần mềm GeoGebra hỗ trợ người học môn Toán thực hiện công việc chính nào dưới đây?
+A. Soạn thảo văn bản và làm trang tính.
+B. Vẽ hình học và biểu đồ hàm số.
+C. Lập trình trò chơi điện tử 3D.
+D. Chỉnh sửa video và hình ảnh.
+4. Để tạo ra một hình tròn có tâm và bán kính cho trước trên GeoGebra, em nên chọn công cụ gì?
+A. Công cụ vẽ đoạn thẳng vuông góc.
+B. Công cụ đường tròn qua một điểm.
+C. Công cụ vẽ tam giác đều tự động.
+D. Công cụ vẽ tia số nằm ngang.
+5. Để vẽ nhanh một hình lục giác đều trong GeoGebra, em nên dùng công cụ nào?
+A. Công cụ Đoạn thẳng nối sáu điểm bất kì
+B. Công cụ Đường tròn rồi nhập sáu bán kính
+C. Công cụ Đa giác đều rồi nhập số đỉnh là $6$
+D. Công cụ Đường thẳng song song
+6. Để xoay một tam giác quanh điểm $O$ góc $60^\circ$ trong GeoGebra, em dùng công cụ nào?
+A. Đối xứng qua một đường thẳng
+B. Tịnh tiến theo vectơ
+C. Phóng to theo tâm
+D. Quay quanh một điểm
+
+### toan-9-2-item-030 (Toán 9: Xác định tần số, tần số tương đối, vẽ các biểu đồ biểu diễn bảng tần số, tần số tương đối bằng Excel)
+## Mục tiêu
+- Biết cách dùng phần mềm Excel để lập bảng tần số và tần số tương đối.
+- Thành thạo thao tác vẽ biểu đồ cột và biểu đồ hình quạt tròn từ bảng số liệu có sẵn.
+
+## Kiến thức cần nhớ
+Em muốn vẽ biểu đồ cho điểm số của các bạn trong lớp một cách nhanh chóng thì làm thế nào nhỉ.
+
+- Mở phần mềm Excel và nhập bảng số liệu thống kê vào các ô tính.
+- Dùng hàm tính tần số hoặc tự nhập số liệu vào bảng thống kê tần số và tần số tương đối.
+- Bôi đen bảng số liệu, chọn thẻ Insert trên thanh công cụ để bắt đầu vẽ biểu đồ.
+- Chọn dạng biểu đồ cột (Column) hoặc biểu đồ hình quạt tròn (Pie) phù hợp với yêu cầu.
+- Đặt tên cho biểu đồ và chỉnh sửa màu sắc, nhãn tên để người xem dễ dàng đọc hiểu.
+
+**Lập bảng tần số bằng Excel.** Nhập dữ liệu thô vào một cột (ví dụ ô A1 đến A10). Ở bảng tần số, dùng hàm COUNTIF(vùng dữ liệu; giá trị) để đếm số lần xuất hiện của từng giá trị, ví dụ COUNTIF(A1:A10; 7). Hàm SUM cộng tổng các tần số.
+
+**Tần số tương đối.** Bằng tần số của từng giá trị chia cho tổng số dữ liệu. Trong Excel, nhập công thức chia ô tần số cho ô tổng, rồi định dạng ô theo kiểu phần trăm. Biểu đồ cột dùng để so sánh các tần số, biểu đồ quạt tròn dùng để thể hiện tỉ lệ phần trăm của từng phần.
+
+## Ví dụ
+**Ví dụ 1.** Em hãy vẽ biểu đồ cột thể hiện bảng tần số số lượng học sinh đạt điểm giỏi của các tổ.
+Bước 1. Nhập bảng tần số gồm hai hàng là điểm số và số lượng học sinh vào trang tính Excel.
+Bước 2. Bôi đen toàn bộ bảng số liệu vừa nhập bằng chuột máy tính.
+Bước 3. Nhấp vào thẻ Insert trên thanh công cụ, chọn mục Insert Column Chart và chọn kiểu biểu đồ cột mong muốn.
+
+**Ví dụ 2.** Điểm kiểm tra của $10$ bạn là $7; 8; 8; 9; 7; 10; 8; 9; 7; 8$.
+Bước 1. Đếm tần số: điểm $7$ có $3$ lần, điểm $8$ có $4$ lần, điểm $9$ có $2$ lần, điểm $10$ có $1$ lần. Tổng là $3 + 4 + 2 + 1 = 10$.
+Bước 2. Tần số tương đối: $\frac{3}{10} = 30\%$, $\frac{4}{10} = 40\%$, $\frac{2}{10} = 20\%$, $\frac{1}{10} = 10\%$. Tổng bằng $100\%$.
+Bước 3. Bôi đen cột giá trị và cột tần số, vào thẻ Insert chọn biểu đồ cột; bôi đen cột giá trị và cột tần số tương đối, chọn biểu đồ quạt tròn.
+
+## Dễ nhầm
+- Quên bôi đen toàn bộ bảng số liệu trước khi bấm chọn vẽ biểu đồ trong phần mềm.
+- Chọn nhầm dạng biểu đồ khiến cho việc biểu diễn dữ liệu thống kê không chính xác.
+
+## Tóm tắt
+- Excel giúp tính toán và vẽ biểu đồ thống kê nhanh chóng, chính xác.
+- Cần chọn đúng loại biểu đồ cột hoặc hình quạt tròn phù hợp với dữ liệu.
+
+CÂU HỎI
+1. Khi dùng phần mềm Excel để vẽ biểu đồ cho bảng tần số, thao tác đầu tiên với bảng số liệu là gì?
+A. Nhấn phím Enter trên bàn phím máy tính để mở hộp thoại vẽ biểu đồ ngay.
+B. Bôi đen toàn bộ vùng chứa bảng số liệu thống kê cần biểu diễn trên trang tính.
+C. Nhấp chuột vào nút lệnh lưu tệp tin bài làm để không bị mất dữ liệu đã nhập.
+D. Chọn ngay một màu sắc nổi bật cho phần nền của bảng số liệu trong trang tính.
+2. Để vẽ biểu đồ cột biểu diễn bảng tần số trong Excel, sau khi bôi đen dữ liệu, em vào thẻ nào trên thanh công cụ?
+A. Thẻ Home để chỉnh sửa định dạng phông chữ và kích thước chữ của bảng số liệu.
+B. Thẻ Insert để chọn các nhóm biểu đồ cột hoặc biểu đồ hình quạt tròn phù hợp.
+C. Thẻ Page Layout để thiết lập lề trang giấy và hướng in ấn tài liệu thống kê.
+D. Thẻ Formulas để kiểm tra các hàm tính toán đã dùng trong bảng tính điện tử.
+3. Dạng biểu đồ nào trong Excel thường được dùng để so sánh số liệu giữa các nhóm trong bảng tần số?
+A. Biểu đồ đoạn thẳng nối các điểm dữ liệu liên tiếp.
+B. Biểu đồ cột biểu diễn trực quan tần số từng nhóm.
+C. Biểu đồ đường thẳng biểu diễn xu hướng thời gian.
+D. Sơ đồ tư duy dạng cây phân nhánh nội dung.
+4. Biểu đồ hình quạt tròn vẽ bằng phần mềm Excel rất thích hợp để biểu diễn nội dung nào dưới đây?
+A. Tỉ lệ phần trăm hoặc tần số tương đối của từng thành phần so với toàn bộ dữ liệu.
+B. Sự thay đổi tăng giảm liên tục của một đại lượng theo thời gian qua các năm học.
+C. Giá trị trung bình cộng của tất cả các số liệu có trong bảng thống kê ban đầu.
+D. Khoảng cách giữa giá trị lớn nhất và giá trị nhỏ nhất của dãy số liệu thống kê.
+5. Trong Excel, hàm nào dùng để đếm số ô trong một vùng có giá trị bằng một số cho trước?
+A. SUM
+B. AVERAGE
+C. MAX
+D. COUNTIF
+6. Một bảng tần số có điểm $8$ xuất hiện $4$ lần trong tổng số $10$ bạn. Tần số tương đối của điểm $8$ là
+A. $4\%$
+B. $25\%$
+C. $40\%$
+D. $80\%$
+
+### toan-9-2-item-031 (Toán 9: Gene trội trong các thế hệ lai)
+## Mục tiêu
+- Hiểu cách ứng dụng toán học vào sinh học để tính toán tỉ lệ gene trội và gene lặn qua các thế hệ lai.
+- Rèn luyện kỹ năng lập bảng số liệu và tính xác suất thực nghiệm trong các bài toán thực tế.
+
+## Kiến thức cần nhớ
+Khi em quan sát các thế hệ cây đậu Hà Lan trong thí nghiệm của Men-đen, tỉ lệ các tính trạng xuất hiện thường tuân theo quy luật toán học rất chặt chẽ.
+
+- Gene trội là gene biểu hiện tính trạng ra bên ngoài ngay cả khi ở trạng thái dị hợp tử.
+- Gene lặn là gene chỉ biểu hiện tính trạng khi ở trạng thái đồng hợp tử.
+- Tỉ lệ phân ly kiểu hình ở thế hệ lai thứ hai thường xấp xỉ $3:1$ đối với một cặp tính trạng tương phản.
+- Xác suất xuất hiện một tính trạng được tính bằng tỉ số giữa số cây mang tính trạng đó và tổng số cây trong quần thể.
+
+**Quy ước kí hiệu.** Gọi $A$ là gene trội, $a$ là gene lặn. Cơ thể $AA$ và $aa$ là đồng hợp, cơ thể $Aa$ là dị hợp. Kiểu hình trội xuất hiện ở $AA$ và $Aa$, kiểu hình lặn chỉ xuất hiện ở $aa$.
+
+**Bảng Punnett.** Mỗi cơ thể cho các giao tử với xác suất bằng nhau. Em ghi các giao tử của bố ở hàng, của mẹ ở cột; mỗi ô là một kiểu gene của đời con. Mỗi ô có xác suất như nhau, nên xác suất một kiểu gene bằng số ô có kiểu gene đó chia cho tổng số ô.
+
+Phép lai $Aa \times Aa$: giao tử $A$, $a$ ở mỗi bên, bốn ô là $AA$, $Aa$, $Aa$, $aa$. Vậy tỉ lệ kiểu gene là $1 AA : 2 Aa : 1 aa$ và tỉ lệ kiểu hình là $3$ trội $: 1$ lặn.
+
+## Ví dụ
+**Ví dụ 1.** Trong một phép lai giữa hai cây đậu thuần chủng khác nhau về một cặp tính trạng, thế hệ thứ hai thu được tổng số $400$ cây, trong đó có $300$ cây mang tính trạng trội và $100$ cây mang tính trạng lặn. Hãy tính tần số xuất hiện của cây mang gene trội.
+Bước 1. Xác định tổng số cây thu được là $N = 400$ và số cây mang tính trạng trội là $k = 300$.
+Bước 2. Tính tỉ lệ phần trăm hoặc tần số tương đối bằng cách lấy số cây mang tính trạng trội chia cho tổng số cây, ta có $\frac{300}{400} = 0,75$ hay $75\%$.
+
+**Ví dụ 2.** Tính xác suất các kiểu gene ở đời con của phép lai $Aa \times Aa$.
+Bảng Punnett có $4$ ô: $AA$, $Aa$, $Aa$, $aa$. Do đó $P(AA) = \frac{1}{4}$, $P(Aa) = \frac{2}{4} = \frac{1}{2}$, $P(aa) = \frac{1}{4}$. Xác suất con có kiểu hình trội là $\frac{1}{4} + \frac{2}{4} = \frac{3}{4}$.
+
+**Ví dụ 3 (lai phân tích).** Với phép lai $Aa \times aa$, giao tử của bố là $A$, $a$ và giao tử của mẹ là $a$, $a$, bốn ô gồm $Aa$, $Aa$, $aa$, $aa$. Xác suất con có kiểu hình lặn là $\frac{2}{4} = \frac{1}{2}$.
+
+**Ví dụ 4.** Ở đời $F_2$ của phép lai $Aa \times Aa$ có $800$ cây. Số cây trội dự kiến là $\frac{3}{4} \cdot 800 = 600$; số cây $AA$ dự kiến $\frac{1}{4} \cdot 800 = 200$, số cây $Aa$ dự kiến $\frac{1}{2} \cdot 800 = 400$, số cây $aa$ dự kiến $200$.
+
+## Dễ nhầm
+- Nhầm lẫn giữa tỉ lệ lý thuyết $3:1$ với số liệu thực tế thu được trong các thí nghiệm mẫu.
+- Quên cộng tổng số cá thể của tất cả các nhóm khi tính tần số tương đối của tính trạng trội.
+
+## Tóm tắt
+- Toán học hỗ trợ đắc lực trong việc giải thích các quy luật di truyền qua xác suất thống kê.
+- Tỉ lệ gene trội và gene lặn phản ánh quy luật phân ly trong giảm phân và thụ tinh.
+
+CÂU HỎI
+1. Trong một thí nghiệm lai giống, nếu thu được tổng số $200$ cây đời con thì số cây mang tính trạng trội theo tỉ lệ lý thuyết cơ bản là bao nhiêu?
+A. Khoảng $150$ cây
+B. Khoảng $100$ cây
+C. Khoảng $50$ cây
+D. Khoảng $120$ cây
+2. Khi đếm số lượng cây ở thế hệ lai, người ta ghi nhận có $240$ cây trội và $80$ cây lặn. Tỉ lệ giữa cây trội và cây lặn là bao nhiêu?
+A. Tỉ lệ $1:3$
+B. Tỉ lệ $2:1$
+C. Tỉ lệ $3:1$
+D. Tỉ lệ $1:1$
+3. Nếu xác suất xuất hiện cây mang gene lặn trong một phép lai là $0,25$, hãy tính số lượng cây mang gene lặn khi tổng số cây là $600$.
+A. $150$ cây
+B. $300$ cây
+C. $450$ cây
+D. $200$ cây
+4. Đại lượng nào sau đây cho biết mức độ phổ biến của tính trạng trội so với tổng số cá thể trong quần thể nghiên cứu?
+A. Tần số tuyệt đối
+B. Tần số tương đối
+C. Giá trị trung bình
+D. Phương sai thống kê
+5. Trong phép lai $Aa \times Aa$, xác suất đời con có kiểu gene $Aa$ là
+A. $\frac{1}{4}$
+B. $\frac{3}{4}$
+C. $\frac{1}{2}$
+D. $1$
+6. Phép lai $Aa \times Aa$ cho $800$ cây ở đời con. Số cây có kiểu gene $AA$ dự kiến là
+A. $100$ cây
+B. $200$ cây
+C. $400$ cây
+D. $600$ cây

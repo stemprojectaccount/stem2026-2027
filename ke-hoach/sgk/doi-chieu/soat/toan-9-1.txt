@@ -1,0 +1,871 @@
+### toan-9-1-lesson-1 (Toán 9: Khái niệm phương trình và hệ hai phương trình bậc nhất hai ẩn)
+## Mục tiêu
+- Nhận biết được phương trình và hệ hai phương trình bậc nhất hai ẩn.
+- Kiểm tra được một cặp số cho trước có là nghiệm của phương trình hoặc hệ phương trình hay không.
+
+## Kiến thức cần nhớ
+Khi em mua hai loại bút và cần tính tổng số tiền theo các giá khác nhau, em dùng phương trình để biểu diễn mối quan hệ giữa các số lượng. Phương trình bậc nhất hai ẩn có dạng $ax + by = c$, trong đó $a$, $b$, $c$ là các số đã biết và $a$ hoặc $b$ khác không. Cặp số $(x_0; y_0)$ thỏa mãn phương trình được gọi là nghiệm của phương trình đó. Hệ hai phương trình bậc nhất hai ẩn gồm hai phương trình bậc nhất hai ẩn đi kèm với nhau, yêu cầu tìm cặp số chung thỏa mãn cả hai phương trình. Nghiệm chung của cả hai phương trình trong hệ là nghiệm của hệ phương trình. Nếu hai phương trình không có chung cặp số nào thì hệ vô nghiệm.
+
+**Nghiệm của một phương trình bậc nhất hai ẩn.**
+- Một phương trình bậc nhất hai ẩn có vô số nghiệm. Ví dụ phương trình $x + y = 3$ có các nghiệm $(0; 3)$, $(1; 2)$, $(2; 1)$, $(3; 0)$, ...
+- Muốn tìm thêm nghiệm, em cho $x$ một giá trị tuỳ ý rồi tính $y$ từ phương trình.
+- Trong mặt phẳng toạ độ, các điểm biểu diễn nghiệm của phương trình cùng nằm trên một đường thẳng.
+
+**Cách kiểm tra nghiệm của hệ.** Hệ được viết với dấu ngoặc nhọn, ví dụ $\begin{cases} x + y = 3 \\ x - y = 1 \end{cases}$. Em thay cặp số vào cả hai phương trình. Chỉ khi cả hai phương trình đều đúng thì cặp số mới là nghiệm của hệ. Nếu một phương trình sai thì cặp số không là nghiệm của hệ.
+
+## Ví dụ
+**Ví dụ 1.** Kiểm tra xem cặp số $(2; 1)$ có là nghiệm của phương trình $3x - 2y = 4$ hay không.
+Bước 1. Thay $x = 2$ và $y = 1$ vào vế trái của phương trình ta được $3 \cdot 2 - 2 \cdot 1 = 6 - 2 = 4$.
+Bước 2. So sánh kết quả với vế phải ta thấy vế trái bằng vế phải nên cặp số đã cho là nghiệm.
+
+**Ví dụ 2.** Cặp số $(1; 2)$ có là nghiệm của hệ $\begin{cases} x + y = 3 \\ 2x - y = 1 \end{cases}$ không?
+Bước 1. Thay vào phương trình thứ nhất: $1 + 2 = 3$, đúng.
+Bước 2. Thay vào phương trình thứ hai: $2 \cdot 1 - 2 = 0$, khác vế phải $1$, nên sai.
+Bước 3. Vì phương trình thứ hai không thoả mãn nên $(1; 2)$ không là nghiệm của hệ.
+
+**Ví dụ 3.** Tìm một nghiệm của phương trình $2x + y = 5$ biết $x = 3$.
+Bước 1. Thay $x = 3$ vào phương trình: $2 \cdot 3 + y = 5$.
+Bước 2. Suy ra $6 + y = 5$ nên $y = -1$. Vậy $(3; -1)$ là một nghiệm.
+
+## Dễ nhầm
+- Nhầm lẫn giữa thứ tự của ẩn $x$ và ẩn $y$ trong cặp số.
+
+## Tóm tắt
+- Phương trình bậc nhất hai ẩn có dạng tổng quát $ax + by = c$.
+- Hệ hai phương trình bậc nhất hai ẩn là sự kết hợp của hai phương trình bậc nhất hai ẩn.
+
+CÂU HỎI
+1. Cặp số nào sau đây là nghiệm của phương trình $2x + y = 5$?
+A. Cặp số $x = 1$ và $y = 3$ thay vào thỏa mãn.
+B. Cặp số $x = 2$ và $y = 2$ thay vào thỏa mãn.
+C. Cặp số $x = 3$ và $y = 0$ thay vào thỏa mãn.
+D. Cặp số $x = 0$ và $y = 4$ thay vào thỏa mãn.
+2. Hệ phương trình nào sau đây là hệ hai phương trình bậc nhất hai ẩn?
+A. Hệ gồm hai phương trình chứa ẩn ở mẫu số.
+B. Hệ gồm hai phương trình bậc nhất hai ẩn.
+C. Hệ gồm phương trình bậc hai và bậc nhất.
+D. Hệ gồm hai phương trình bậc ba hai ẩn.
+3. Cho hệ phương trình gồm hai phương trình $x + y = 3$ và $x - y = 1$. Cặp số nào là nghiệm của hệ này?
+A. Cặp số $x = 2$ và $y = 1$ thỏa mãn cả hai.
+B. Cặp số $x = 3$ và $y = 0$ thỏa mãn cả hai.
+C. Cặp số $x = 1$ và $y = 2$ thỏa mãn cả hai.
+D. Cặp số $x = 0$ và $y = 3$ thỏa mãn cả hai.
+4. Phương trình nào sau đây là phương trình bậc nhất hai ẩn?
+A. Phương trình có dạng $x^2 + y = 1$.
+B. Phương trình có dạng $2x + 3y = 5$.
+C. Phương trình chỉ có một ẩn duy nhất.
+D. Phương trình có chứa tích của hai ẩn.
+5. Phương trình $x - 2y = 4$ có nghiệm dạng $(6; y)$. Giá trị của $y$ là bao nhiêu?
+A. $y = 0$
+B. $y = 1$
+C. $y = 2$
+D. $y = -1$
+6. Cặp số $(2; -1)$ là nghiệm của hệ phương trình nào sau đây?
+A. $\begin{cases} x + y = 3 \\ x - y = 1 \end{cases}$
+B. $\begin{cases} x + y = 1 \\ x - y = 1 \end{cases}$
+C. $\begin{cases} 2x + y = 5 \\ x + y = 1 \end{cases}$
+D. $\begin{cases} x + y = 1 \\ x - y = 3 \end{cases}$
+
+### toan-9-1-lesson-2 (Toán 9: Giải hệ hai phương trình bậc nhất hai ẩn)
+## Mục tiêu
+- Hiểu quy tắc thế và quy tắc cộng đại số để giải hệ hai phương trình bậc nhất hai ẩn.
+- Biết cách tìm nghiệm của hệ phương trình bằng phương pháp thế hoặc cộng đại số.
+
+## Kiến thức cần nhớ
+Em muốn tìm nghiệm của hệ phương trình, em dùng hai cách chính là phương pháp thế hoặc cộng đại số để biến hệ phức tạp thành phương trình một ẩn.
+- Phương pháp thế: em rút một ẩn từ phương trình này rồi thế vào phương trình kia để được phương trình một ẩn.
+- Phương pháp cộng đại số: em nhân các hệ số để hệ số của cùng một ẩn đối nhau hoặc bằng nhau, sau đó cộng hoặc trừ hai phương trình để triệt tiêu bớt một ẩn.
+- Hệ phương trình có thể có một nghiệm duy nhất, vô nghiệm hoặc vô số nghiệm.
+
+**Các bước giải bằng phương pháp thế.**
+- Bước 1: rút một ẩn theo ẩn kia từ một phương trình (chọn phương trình dễ rút nhất).
+- Bước 2: thế vào phương trình còn lại để được phương trình một ẩn, giải phương trình đó.
+- Bước 3: thay giá trị tìm được vào biểu thức rút ở bước 1 để tìm ẩn còn lại.
+
+**Phương pháp cộng đại số khi cần nhân hệ số.** Nếu hệ số của cùng một ẩn chưa bằng nhau hoặc đối nhau, em nhân hai vế của mỗi phương trình với một số thích hợp cho hệ số đó bằng nhau (trừ vế) hoặc đối nhau (cộng vế).
+
+**Hệ vô nghiệm và hệ vô số nghiệm.** Khi biến đổi mà ẩn mất hết:
+- Nếu còn lại một đẳng thức sai (ví dụ $0 = 3$) thì hệ vô nghiệm.
+- Nếu còn lại một đẳng thức đúng (ví dụ $0 = 0$) thì hệ có vô số nghiệm.
+
+**Giải hệ bằng máy tính cầm tay Casio fx-570VN.** Bấm MODE, chọn EQN (giải phương trình), chọn dạng hệ hai ẩn $a_1x + b_1y = c_1$ và $a_2x + b_2y = c_2$. Nhập lần lượt $a_1, b_1, c_1, a_2, b_2, c_2$, mỗi số kết thúc bằng phím =. Sau đó bấm = để đọc $x$, bấm = tiếp để đọc $y$. Ví dụ hệ $x + y = 3$, $2x - y = 3$ nhập $1, 1, 3, 2, -1, 3$ và máy cho $x = 2$, $y = 1$.
+
+## Ví dụ
+**Ví dụ 1.** Giải hệ phương trình $\begin{cases} x - y = 1 \\ 2x + y = 5 \end{cases}$.
+Bước 1. Em cộng hai phương trình vế theo vế để khử ẩn $y$: $(x - y) + (2x + y) = 1 + 5$, suy ra $3x = 6$, vậy $x = 2$.
+Bước 2. Em thay $x = 2$ vào phương trình đầu: $2 - y = 1$, suy ra $y = 1$. Nghiệm của hệ là $(2; 1)$.
+
+**Ví dụ 2 (phương pháp thế).** Giải hệ $\begin{cases} x + 2y = 5 \\ 3x - y = 1 \end{cases}$.
+Bước 1. Từ phương trình thứ hai rút $y = 3x - 1$.
+Bước 2. Thế vào phương trình thứ nhất: $x + 2(3x - 1) = 5$, tức $7x - 2 = 5$, suy ra $x = 1$.
+Bước 3. Suy ra $y = 3 \cdot 1 - 1 = 2$. Nghiệm là $(1; 2)$. Thử lại: $1 + 4 = 5$ và $3 - 2 = 1$, đúng.
+
+**Ví dụ 3 (cần nhân hệ số).** Giải hệ $\begin{cases} 2x + 3y = 7 \\ 3x - 2y = 4 \end{cases}$.
+Bước 1. Nhân phương trình thứ nhất với $2$, phương trình thứ hai với $3$: $4x + 6y = 14$ và $9x - 6y = 12$.
+Bước 2. Cộng vế theo vế: $13x = 26$, suy ra $x = 2$.
+Bước 3. Thay vào phương trình thứ nhất: $4 + 3y = 7$, suy ra $y = 1$. Nghiệm là $(2; 1)$.
+
+**Ví dụ 4.** Giải hệ $\begin{cases} x + y = 2 \\ 2x + 2y = 5 \end{cases}$.
+Nhân phương trình thứ nhất với $2$ được $2x + 2y = 4$. Trừ cho phương trình thứ hai ta được $0 = -1$, vô lí. Vậy hệ vô nghiệm.
+
+## Dễ nhầm
+- Quên đổi dấu khi chuyển vế hoặc khi nhân số âm vào phương trình trong quá trình biến đổi.
+
+## Tóm tắt
+- Giải hệ phương trình là tìm tập hợp tất cả các cặp số nghiệm chung của các phương trình trong hệ.
+- Hai phương pháp cơ bản là thế và cộng đại số.
+
+CÂU HỎI
+1. Cặp số nào sau đây là nghiệm của hệ phương trình $\begin{cases} x + y = 3 \\ 2x - y = 3 \end{cases}$?
+A. Cặp số $(-1; 4)$
+B. Cặp số $(3; 0)$
+C. Cặp số $(2; 1)$
+D. Cặp số $(1; 2)$
+2. Khi dùng phương pháp thế cho hệ $\begin{cases} y = 2x \\ x + y = 6 \end{cases}$, ta được phương trình một ẩn nào sau đây?
+A. $x + 2x = 6$
+B. $2x + 2x = 6$
+C. $x + y = 6$
+D. $x - 2x = 6$
+3. Để giải hệ phương trình $\begin{cases} 3x + y = 5 \\ 3x - y = 1 \end{cases}$ bằng phương pháp cộng đại số, bước đầu tiên em nên làm gì?
+A. Nhân phương trình đầu với số hai
+B. Trừ hai phương trình vế với vế
+C. Cộng hai phương trình vế với vế
+D. Chia phương trình đầu cho số ba
+4. Hệ phương trình nào sau đây có vô số nghiệm?
+A. $\begin{cases} x + y = 1 \\ x + y = 2 \end{cases}$
+B. $\begin{cases} 2x - y = 3 \\ 4x - 2y = 6 \end{cases}$
+C. $\begin{cases} x - y = 1 \\ x - y = 3 \end{cases}$
+D. $\begin{cases} x + 2y = 4 \\ 2x + 4y = 5 \end{cases}$
+5. Nghiệm của hệ phương trình $\begin{cases} 2x + y = 7 \\ x - y = 2 \end{cases}$ là cặp số nào?
+A. $(2; 3)$
+B. $(3; 1)$
+C. $(1; 3)$
+D. $(4; -1)$
+6. Hệ phương trình $\begin{cases} x + y = 2 \\ 2x + 2y = 5 \end{cases}$ có bao nhiêu nghiệm?
+A. Vô số nghiệm
+B. Đúng một nghiệm
+C. Đúng hai nghiệm
+D. Vô nghiệm
+
+### toan-9-1-lesson-3 (Toán 9: Giải bài toán bằng cách lập hệ phương trình)
+## Mục tiêu
+- Nắm vững các bước giải bài toán bằng cách lập hệ phương trình bậc nhất hai ẩn.
+- Vận dụng linh hoạt để giải quyết các bài toán thực tế về số học, chuyển động hoặc toán có nội dung hình học.
+
+## Kiến thức cần nhớ
+Chào em, để giải một bài toán đố phức tạp bằng cách lập hệ phương trình, em hãy tưởng tượng mình đang làm thám tử tìm hai ẩn số chưa biết nhé.
+
+- Bước 1: Lập hệ phương trình.
+  + Chọn hai ẩn số và đặt điều kiện thích hợp cho chúng.
+  + Biểu diễn các đại lượng chưa biết theo các ẩn và các đại lượng đã biết.
+  + Lập hai phương trình biểu thị mối quan hệ giữa các đại lượng.
+- Bước 2: Giải hệ phương trình vừa lập.
+- Bước 3: Kiểm tra xem nghiệm tìm được có thỏa mãn điều kiện của ẩn không, sau đó kết luận.
+
+**Dạng toán chuyển động.** Dùng công thức quãng đường $s = v \cdot t$. Hai vật đi ngược chiều gặp nhau thì tổng quãng đường hai vật đi được bằng khoảng cách ban đầu.
+
+**Dạng toán năng suất.** Khối lượng công việc bằng năng suất nhân với thời gian. Em gọi ẩn là năng suất của từng người hoặc từng máy.
+
+**Hoạt động liên môn: cân bằng phương trình hoá học bằng hệ phương trình.** Trong một phản ứng, số nguyên tử của mỗi nguyên tố ở hai vế phải bằng nhau. Em gọi hệ số cần tìm là $a$, $b$, $c$, ... rồi lập phương trình cho từng nguyên tố. Hệ có nhiều nghiệm tỉ lệ với nhau nên em chọn một ẩn bằng $1$ (hoặc số nhỏ nhất) rồi tìm các ẩn còn lại, cuối cùng nhân để các hệ số là số nguyên.
+
+## Ví dụ
+**Ví dụ 1.** Tìm hai số tự nhiên biết tổng của chúng bằng $35$ và hiệu của chúng bằng $5$.
+Bước 1. Gọi số lớn là $x$, số bé là $y$ (điều kiện: $x, y \in \mathbb{N}$ và $x > y$).
+Bước 2. Theo đề bài, ta có tổng là $x + y = 35$ và hiệu là $x - y = 5$. Ta lập được hệ phương trình:
+$\left\{ \begin{array}{l} x + y = 35 \\ x - y = 5 \end{array} \right.$
+Bước 3. Cộng từng vế hai phương trình, ta được $2x = 40$, suy ra $x = 20$. Thay vào phương trình đầu, ta tính được $y = 15$. Cả hai giá trị đều thỏa mãn điều kiện. Vậy hai số cần tìm là $20$ và $15$.
+
+**Ví dụ 2 (chuyển động).** Hai ô tô khởi hành cùng lúc từ $A$ và $B$ cách nhau $180$ km, đi ngược chiều và gặp nhau sau $2$ giờ. Xe đi từ $A$ nhanh hơn xe kia $10$ km/h. Tính vận tốc mỗi xe.
+Bước 1. Gọi vận tốc xe từ $A$ là $x$ (km/h), xe từ $B$ là $y$ (km/h), $x > y > 0$.
+Bước 2. Sau $2$ giờ hai xe đi tổng cộng $180$ km nên $2x + 2y = 180$, tức $x + y = 90$. Mặt khác $x - y = 10$.
+Bước 3. Cộng hai phương trình: $2x = 100$ nên $x = 50$, suy ra $y = 40$. Thoả mãn điều kiện. Vậy vận tốc hai xe là $50$ km/h và $40$ km/h.
+
+**Ví dụ 3 (năng suất).** Máy I chạy $3$ giờ và máy II chạy $2$ giờ thì làm được $230$ sản phẩm. Máy I chạy $1$ giờ và máy II chạy $4$ giờ thì làm được $190$ sản phẩm. Tính số sản phẩm mỗi giờ của mỗi máy.
+Gọi $x$, $y$ lần lượt là số sản phẩm mỗi giờ của máy I và máy II. Ta có hệ $\begin{cases} 3x + 2y = 230 \\ x + 4y = 190 \end{cases}$. Từ phương trình thứ hai $x = 190 - 4y$. Thế vào phương trình thứ nhất: $570 - 12y + 2y = 230$, suy ra $y = 34$ và $x = 54$. Vậy máy I làm $54$ sản phẩm mỗi giờ, máy II làm $34$ sản phẩm mỗi giờ.
+
+**Ví dụ 4 (cân bằng phương trình hoá học).** Cân bằng $a\,\mathrm{CH_4} + b\,\mathrm{O_2} \to c\,\mathrm{CO_2} + d\,\mathrm{H_2O}$.
+Nguyên tố C: $a = c$. Nguyên tố H: $4a = 2d$. Nguyên tố O: $2b = 2c + d$. Chọn $a = 1$ thì $c = 1$, $d = 2$ và $2b = 2 + 2 = 4$ nên $b = 2$. Phương trình đã cân bằng là $\mathrm{CH_4} + 2\mathrm{O_2} \to \mathrm{CO_2} + 2\mathrm{H_2O}$.
+
+## Dễ nhầm
+- Quên đặt điều kiện cho ẩn số hoặc không kiểm tra lại điều kiện của ẩn sau khi giải xong hệ phương trình.
+- Đặt sai ẩn hoặc viết ngược biểu thức toán học trong quá trình dịch đề bài văn thành phương trình.
+
+## Tóm tắt
+- Giải bài toán bằng cách lập hệ phương trình gồm ba bước chính là lập hệ, giải hệ và kết luận.
+- Cần đọc kỹ đề để chọn ẩn phù hợp và đặt điều kiện chính xác.
+
+CÂU HỎI
+1. Khi giải bài toán bằng cách lập hệ phương trình, bước đầu tiên em cần làm là gì?
+A. Giải hệ phương trình vừa tìm được bằng phương pháp cộng hoặc thế.
+B. Chọn ẩn số, đặt điều kiện cho ẩn và lập hệ phương trình biểu diễn bài toán.
+C. Kết luận nghiệm của bài toán dựa trên các giá trị vừa tính toán được.
+D. Thay đổi các số liệu trong đề bài cho phù hợp với định dạng toán học.
+2. Nếu gọi tuổi của bố là $x$ và tuổi của con là $y$ ($x > y > 0$), câu "Bố gấp 3 tuổi con" được biểu diễn thành phương trình nào?
+A. $x + y = 3$
+B. $x - y = 3$
+C. $x = 3y$
+D. $3x = y$
+3. Một khu vườn hình chữ nhật có chu vi bằng $70$ mét và chiều dài lớn hơn chiều rộng $5$ mét. Hệ phương trình nào sau đây dùng để tìm chiều dài $x$ và chiều rộng $y$ của khu vườn?
+A. $\left\{ \begin{array}{l} x + y = 70 \\ x - y = 5 \end{array} \right.$
+B. $\left\{ \begin{array}{l} 2(x + y) = 70 \\ x - y = 5 \end{array} \right.$
+C. $\left\{ \begin{array}{l} x + y = 35 \\ x + y = 5 \end{array} \right.$
+D. $\left\{ \begin{array}{l} 2(x + y) = 70 \\ x + y = 5 \end{array} \right.$
+4. Cho hệ phương trình $\left\{ \begin{array}{l} x + y = 10 \\ x - y = 4 \end{array} \right.$. Giá trị của $x$ và $y$ lần lượt là bao nhiêu?
+A. $x = 7, y = 3$
+B. $x = 6, y = 4$
+C. $x = 8, y = 2$
+D. $x = 9, y = 1$
+5. Hai xe khởi hành cùng lúc từ hai tỉnh cách nhau $120$ km, đi ngược chiều và gặp nhau sau $2$ giờ. Xe thứ nhất nhanh hơn xe thứ hai $20$ km/h. Vận tốc của xe thứ nhất là bao nhiêu?
+A. $30$ km/h
+B. $35$ km/h
+C. $40$ km/h
+D. $45$ km/h
+6. Khi cân bằng $a\,\mathrm{Mg} + b\,\mathrm{O_2} \to c\,\mathrm{MgO}$ với hệ số nguyên nhỏ nhất, các hệ số $a$, $b$, $c$ lần lượt là
+A. $1, 1, 1$
+B. $2, 1, 2$
+C. $2, 2, 1$
+D. $1, 2, 2$
+
+### toan-9-1-lesson-4 (Toán 9: Phương trình quy về phương trình bậc nhất một ẩn)
+## Mục tiêu
+- Hiểu cách giải phương trình quy về phương trình bậc nhất một ẩn bằng cách biến đổi tương đương.
+- Thành thạo việc giải các phương trình chứa ẩn ở mẫu hoặc phương trình tích.
+
+## Kiến thức cần nhớ
+Em thấy bài toán thực tế đôi khi cho ra phương trình phức tạp, nhưng ta có thể biến đổi chúng về dạng quen thuộc. Phương trình quy về phương trình bậc nhất một ẩn là phương trình mà sau khi rút gọn hoặc khử mẫu, nó trở thành phương trình bậc nhất $ax + b = 0$. Các bước giải cơ bản gồm: tìm điều kiện xác định nếu có ẩn ở mẫu, quy đồng khử mẫu hoặc phân tích đa thức thành nhân tử để đưa về dạng phương trình tích, giải phương trình nhận được, và cuối cùng là đối chiếu điều kiện để kết luận nghiệm.
+
+**Phương trình tích.** Phương trình có dạng $A(x) \cdot B(x) = 0$, đặc biệt $(a_1x + b_1)(a_2x + b_2) = 0$. Một tích bằng $0$ khi và chỉ khi có ít nhất một thừa số bằng $0$. Vì vậy:
+- $A(x) \cdot B(x) = 0$ khi $A(x) = 0$ hoặc $B(x) = 0$.
+- Em giải từng phương trình bậc nhất $A(x) = 0$ và $B(x) = 0$, rồi gộp các nghiệm lại.
+
+**Phân tích thành nhân tử.** Nếu phương trình chưa có dạng tích, em chuyển hết các hạng tử về một vế (vế kia bằng $0$), rồi đặt nhân tử chung hoặc dùng hằng đẳng thức để biến vế trái thành tích. Sau đó giải như phương trình tích.
+
+## Ví dụ
+**Ví dụ 1.** Giải phương trình $\frac{x}{x-2} = 3 + \frac{2}{x-2}$.
+Bước 1. Điều kiện xác định của phương trình là $x \neq 2$.
+Bước 2. Quy đồng mẫu thức hai vế rồi khử mẫu, ta được phương trình $x = 3(x-2) + 2$.
+Bước 3. Giải phương trình bậc nhất thu gọn thành $x = 3x - 6 + 2$, suy ra $-2x = -4$ nên $x = 2$.
+Bước 4. Đối chiếu điều kiện $x \neq 2$, ta thấy nghiệm này không thỏa mãn. Vậy phương trình vô nghiệm.
+
+**Ví dụ 2.** Giải phương trình $(2x - 3)(x + 5) = 0$.
+Bước 1. Một tích bằng $0$ nên $2x - 3 = 0$ hoặc $x + 5 = 0$.
+Bước 2. Từ $2x - 3 = 0$ ta có $x = \frac{3}{2}$. Từ $x + 5 = 0$ ta có $x = -5$.
+Bước 3. Tập nghiệm là $\left\{\frac{3}{2}; -5\right\}$.
+
+**Ví dụ 3.** Giải phương trình $x^2 - 5x = 0$.
+Bước 1. Đặt nhân tử chung: $x(x - 5) = 0$.
+Bước 2. Suy ra $x = 0$ hoặc $x - 5 = 0$, tức $x = 5$. Tập nghiệm là $\{0; 5\}$.
+
+**Ví dụ 4.** Giải phương trình $(x - 1)(x + 2) - (x - 1)(2x - 3) = 0$.
+Bước 1. Đặt nhân tử chung $(x - 1)$: $(x - 1)[(x + 2) - (2x - 3)] = 0$, tức $(x - 1)(5 - x) = 0$.
+Bước 2. Suy ra $x = 1$ hoặc $x = 5$. Thử lại với $x = 5$: $4 \cdot 7 - 4 \cdot 7 = 0$, đúng.
+
+## Dễ nhầm
+- Quên đặt điều kiện xác định khi phương trình có chứa ẩn ở mẫu số.
+- Nhận định nhầm nghiệm ngoại lai là nghiệm chính thức của phương trình ban đầu.
+
+## Tóm tắt
+- Cần tìm điều kiện xác định cho phương trình chứa ẩn ở mẫu.
+- Biến đổi linh hoạt để đưa về dạng phương trình bậc nhất một ẩn hoặc phương trình tích.
+
+CÂU HỎI
+1. Điều kiện xác định của phương trình $\frac{1}{x} + \frac{2}{x-3} = 1$ là gì?
+A. $x \neq 0$ và $x \neq 3$.
+B. $x \neq 0$ và $x \neq -3$.
+C. Chỉ có điều kiện $x \neq 3$.
+D. Không cần điều kiện gì.
+2. Phương trình nào sau đây là phương trình quy về phương trình bậc nhất một ẩn?
+A. $x^2 - 4 = 0$
+B. $\frac{x+1}{x} = 2$
+C. $x^3 + 1 = 0$
+D. $\sqrt{x} = 3$
+3. Tập nghiệm của phương trình $(x-1)(2x+4) = 0$ là gì?
+A. Chỉ có một nghiệm $x = 1$.
+B. Chỉ có một nghiệm $x = -2$.
+C. Có hai nghiệm là $x = 1$ và $x = -2$.
+D. Phương trình này vô nghiệm.
+4. Khi giải phương trình chứa ẩn ở mẫu, nếu tìm được giá trị của ẩn thỏa mãn phương trình rút gọn nhưng lại làm cho mẫu thức của phương trình ban đầu bằng không thì ta phải làm gì?
+A. Vẫn nhận giá trị đó làm nghiệm.
+B. Loại bỏ giá trị đó vì không thỏa mãn điều kiện xác định.
+C. Đổi dấu giá trị đó thành số đối.
+D. Thay đổi mẫu số của phương trình ban đầu.
+5. Tập nghiệm của phương trình $(3x - 6)(x + 4) = 0$ là
+A. $\{2; -4\}$
+B. $\{-2; 4\}$
+C. $\{2; 4\}$
+D. $\{-2; -4\}$
+6. Phương trình $x^2 - 7x = 0$ có tập nghiệm là
+A. $\{7\}$
+B. $\{0; -7\}$
+C. $\{0; 7\}$
+D. $\{0\}$
+
+### toan-9-1-lesson-5 (Toán 9: Bất đẳng thức và tính chất)
+## Mục tiêu
+- Nhận biết được bất đẳng thức và các tính chất cơ bản của bất đẳng thức.
+- Vận dụng được tính chất của bất đẳng thức vào việc so sánh các số.
+
+## Kiến thức cần nhớ
+Khi em so sánh chi phí mua một món quà với số tiền em đang có, em thường dùng các dấu lớn hơn hoặc nhỏ hơn, đó chính là ý nghĩa thực tế của bất đẳng thức.
+- Bất đẳng thức là hệ thức có dạng $a > b$, $a < b$, $a \ge b$ hoặc $a \le b$.
+- Tính chất bắc cầu: Nếu $a < b$ và $b < c$ thì $a < c$.
+- Tính chất cộng: Khi cộng cùng một số vào cả hai vế của bất đẳng thức, ta được bất đẳng thức mới cùng chiều.
+- Tính chất nhân: Khi nhân cả hai vế của bất đẳng thức với cùng một số dương, ta được bất đẳng thức mới cùng chiều. Khi nhân với số âm, bất đẳng thức đổi chiều.
+
+**Thứ tự trên tập hợp các số thực.** Hai số thực bất kì luôn so sánh được: hoặc $a < b$, hoặc $a = b$, hoặc $a > b$. Trên trục số nằm ngang, số nhỏ hơn nằm bên trái, số lớn hơn nằm bên phải. Mỗi điểm trên trục số biểu diễn đúng một số thực.
+
+**Cách so sánh các số thực.**
+- Đưa về cùng dạng số thập phân rồi so sánh từng hàng, ví dụ $\frac{3}{4} = 0,75$ nhỏ hơn $0,8$.
+- Với hai số dương, số nào có bình phương lớn hơn thì số đó lớn hơn. Ví dụ so sánh $\sqrt{7}$ với $2,5$: vì $2,5^2 = 6,25 < 7$ nên $\sqrt{7} > 2,5$.
+- Với hai số âm, số có giá trị tuyệt đối lớn hơn thì nhỏ hơn.
+- Có thể xét hiệu $a - b$: hiệu dương thì $a > b$, hiệu âm thì $a < b$.
+
+## Ví dụ
+**Ví dụ 1.** Cho biết $a > b$. Hãy so sánh $2a - 3$ và $2b - 3$.
+Bước 1. Nhân cả hai vế của bất đẳng thức $a > b$ với số dương $2$, ta được $2a > 2b$.
+Bước 2. Cộng cả hai vế của bất đẳng thức mới với số $-3$, ta được $2a - 3 > 2b - 3$.
+
+**Ví dụ 2.** So sánh $-\sqrt{2}$ và $-1,5$.
+Bước 1. So sánh hai số dương $\sqrt{2}$ và $1,5$: vì $2 < 2,25 = 1,5^2$ nên $\sqrt{2} < 1,5$.
+Bước 2. Nhân hai vế với $-1$ thì đổi chiều: $-\sqrt{2} > -1,5$.
+
+**Ví dụ 3.** Sắp xếp theo thứ tự tăng dần và biểu diễn trên trục số các số $\sqrt{2}$, $\frac{1}{2}$, $-\sqrt{3}$, $0$.
+Bước 1. Ước lượng: $\sqrt{2} \approx 1,41$; $\frac{1}{2} = 0,5$; $-\sqrt{3} \approx -1,73$.
+Bước 2. Thứ tự tăng dần: $-\sqrt{3} < 0 < \frac{1}{2} < \sqrt{2}$. Trên trục số, các điểm lần lượt từ trái sang phải theo đúng thứ tự này.
+
+## Dễ nhầm
+- Quên đổi chiều bất đẳng thức khi nhân hoặc chia cả hai vế với một số âm.
+
+## Tóm tắt
+- Bất đẳng thức dùng các dấu lớn hơn, nhỏ hơn, lớn hơn hoặc bằng, nhỏ hơn hoặc bằng để so sánh hai số.
+- Các tính chất gồm bắc cầu, cộng vào hai vế và nhân với số.
+
+CÂU HỎI
+1. Cho $m < n$, khẳng định nào sau đây là đúng khi xét biểu thức $-2m$ và $-2n$?
+A. $-2m \le -2n$
+B. $-2m > -2n$
+C. $-2m < -2n$
+D. $-2m \ge -2n$
+2. Cho bất đẳng thức $a + 2 > b + 2$. Khẳng định nào sau đây là kết quả đúng khi áp dụng tính chất cộng?
+A. $a < b$
+B. $a \le b$
+C. $a > b$
+D. $a = b$
+3. Nếu $x \le y$ và $y < 5$, thì kết quả theo tính chất bắc cầu là gì?
+A. $x > 5$
+B. $x \le 5$
+C. $x \ge 5$
+D. $x < 5$
+4. Cho $x > 3$, khi nhân cả hai vế với $4$, ta thu được bất đẳng thức mới nào dưới đây?
+A. $4x < 12$
+B. $4x \ge 12$
+C. $4x > 12$
+D. $4x \le 12$
+5. Khẳng định nào sau đây đúng?
+A. $\sqrt{5} < 2,3$
+B. $\sqrt{5} > 2,3$
+C. $\sqrt{5} = 2,3$
+D. $\sqrt{5} \ge 2,5$
+6. Sắp xếp các số $-\sqrt{2}$, $-\frac{3}{2}$, $1$ theo thứ tự tăng dần ta được
+A. $-\sqrt{2} < -\frac{3}{2} < 1$
+B. $-\frac{3}{2} < -\sqrt{2} < 1$
+C. $1 < -\sqrt{2} < -\frac{3}{2}$
+D. $-\frac{3}{2} < 1 < -\sqrt{2}$
+
+### toan-9-1-lesson-6 (Toán 9: Bất phương trình bậc nhất một ẩn)
+## Mục tiêu
+- Nhận biết bất phương trình bậc nhất một ẩn và cách giải quyết bài toán thực tế liên quan.
+- Hiểu và áp dụng thành thạo quy tắc chuyển vế và quy tắc nhân để giải bất phương trình.
+
+## Kiến thức cần nhớ
+Khi em mang theo một số tiền đi mua sách và cần giữ lại một ít tiền xe, việc tính toán số quyển sách tối đa có thể mua chính là lúc em cần dùng đến bất phương trình bậc nhất một ẩn.
+- Bất phương trình bậc nhất một ẩn có dạng $ax + b < 0$ hoặc $ax + b > 0$ hoặc $ax + b \le 0$ hoặc $ax + b \ge 0$, trong đó $x$ là ẩn, $a$ và $b$ là hai số đã cho, với điều kiện $a$ khác $0$.
+- Quy tắc chuyển vế: Khi chuyển một hạng tử từ vế này sang vế kia của bất phương trình, em phải đổi dấu hạng tử đó.
+- Quy tắc nhân với một số: Khi nhân hoặc chia cả hai vế của bất phương trình với cùng một số khác không, em phải giữ nguyên chiều bất phương trình nếu số đó dương và đổi chiều bất phương trình nếu số đó âm.
+
+**Nghiệm của bất phương trình.** Số $x_0$ là nghiệm của bất phương trình khi thay $x = x_0$ vào thì được một bất đẳng thức đúng. Ví dụ $x = 3$ là nghiệm của $2x - 4 < 4$ vì $2 \cdot 3 - 4 = 2 < 4$. Tập hợp tất cả các nghiệm gọi là tập nghiệm.
+
+**Biểu diễn tập nghiệm trên trục số.** Với nghiệm $x < 2$, em tô phần bên trái điểm $2$ và để điểm $2$ ở dạng không tô (ngoặc tròn) vì $2$ không là nghiệm. Với $x \ge 1$, em tô phần bên phải điểm $1$ và điểm $1$ tô đặc (ngoặc vuông) vì $1$ là nghiệm.
+
+**Các bước giải.**
+- Bước 1: bỏ ngoặc, quy đồng khử mẫu nếu có (nhân cả hai vế với số dương nên không đổi chiều).
+- Bước 2: chuyển các hạng tử chứa ẩn sang một vế, hằng số sang vế kia.
+- Bước 3: thu gọn rồi chia hai vế cho hệ số của $x$, nhớ đổi chiều nếu hệ số âm.
+
+## Ví dụ
+**Ví dụ 1.** Giải bất phương trình $2x - 4 < 0$.
+Bước 1. Em chuyển số trừ âm bốn sang vế phải và đổi dấu thành số bốn dương, ta được $2x < 4$.
+Bước 2. Em chia cả hai vế cho số hai dương, ta được kết quả cuối cùng là $x < 2$.
+
+**Ví dụ 2 (hệ số âm).** Giải $-2x + 6 \ge 0$. Chuyển vế: $-2x \ge -6$. Chia hai vế cho $-2$ (số âm) nên đổi chiều: $x \le 3$.
+
+**Ví dụ 3 (có ngoặc).** Giải $2(x - 1) - 3 < x + 4$. Bỏ ngoặc: $2x - 2 - 3 < x + 4$, tức $2x - 5 < x + 4$. Chuyển vế: $2x - x < 4 + 5$, suy ra $x < 9$.
+
+**Ví dụ 4 (có mẫu).** Giải $\frac{x - 1}{2} \ge \frac{x + 2}{3} - 1$. Nhân hai vế với $6$: $3(x - 1) \ge 2(x + 2) - 6$, tức $3x - 3 \ge 2x - 2$. Suy ra $x \ge 1$.
+
+**Ví dụ 5 (thực tế).** Em có $100\,000$ đồng, cần giữ lại $10\,000$ đồng tiền xe, mỗi quyển vở giá $12\,000$ đồng. Gọi $x$ là số quyển vở mua được, ta có $12\,000x \le 90\,000$, suy ra $x \le 7,5$. Vì $x$ là số nguyên nên em mua được tối đa $7$ quyển (thử: $7 \cdot 12\,000 = 84\,000 \le 90\,000$, còn $8 \cdot 12\,000 = 96\,000 > 90\,000$).
+
+## Dễ nhầm
+- Quên đổi chiều của bất phương trình khi nhân hoặc chia cả hai vế với một số âm.
+
+## Tóm tắt
+- Bất phương trình bậc nhất một ẩn chứa ẩn số có số mũ là một và hệ số của ẩn khác không.
+- Sử dụng quy tắc chuyển vế và quy tắc nhân để đưa bất phương trình về dạng đơn giản tìm nghiệm.
+
+CÂU HỎI
+1. Bất phương trình nào sau đây là bất phương trình bậc nhất một ẩn?
+A. $x^2 + 1 > 0$
+B. $0x - 5 \le 0$
+C. $2x - 3 < 0$
+D. $xy + 1 \ge 0$
+2. Nghiệm của bất phương trình $-3x > 9$ là gì?
+A. $x > -3$
+B. $x < -3$
+C. $x < 3$
+D. $x > 3$
+3. Khi giải bất phương trình bằng cách chuyển vế hạng tử $-5$ từ vế trái sang vế phải, em cần làm gì?
+A. Giữ nguyên dấu của hạng tử đó thành âm năm
+B. Đổi dấu của hạng tử đó thành năm dương
+C. Bình phương hạng tử đó lên để triệt tiêu
+D. Đổi chiều bất phương trình ngay lập tức
+4. Giá trị nào của $x$ sau đây là nghiệm của bất phương trình $x - 2 \le 3$?
+A. $x = 6$
+B. $x = 5$
+C. $x = 7$
+D. $x = 8$
+5. Nghiệm của bất phương trình $-4x < 12$ là
+A. $x > -3$
+B. $x < -3$
+C. $x > 3$
+D. $x < 3$
+6. Số nào sau đây là nghiệm của bất phương trình $3x - 1 > 8$?
+A. $x = 1$
+B. $x = 2$
+C. $x = 3$
+D. $x = 4$
+
+### toan-9-1-lesson-7 (Toán 9: Căn bậc hai và căn thức bậc hai)
+## Mục tiêu
+- Hiểu khái niệm căn bậc hai của một số không âm và kí hiệu của nó.
+- Biết cách tìm điều kiện xác định và tính giá trị của căn thức bậc hai.
+
+## Kiến thức cần nhớ
+Khi em giải bài toán tìm cạnh hình vuông từ diện tích cho trước, em sẽ làm quen với phép toán ngược của bình phương.
+
+- Căn bậc hai của một số $a$ không âm là số $x$ sao cho bình phương của $x$ bằng $a$.
+- Mỗi số dương $a$ có đúng hai căn bậc hai là $\sqrt{a}$ và $-\sqrt{a}$. Số $0$ có đúng một căn bậc hai là $0$. Số âm không có căn bậc hai.
+- Căn thức bậc hai có dạng $\sqrt{A}$, trong đó $A$ là một biểu thức đại số.
+- Biểu thức $\sqrt{A}$ có nghĩa khi và chỉ khi biểu thức $A$ nhận giá trị không âm, tức là $A \ge 0$.
+
+**Tính căn bằng máy tính cầm tay (Casio).**
+- Căn bậc hai: bấm phím $\sqrt{\ }$, nhập số (ví dụ $\frac{9}{16}$ nhập bằng phím phân số), đóng ngoặc nếu cần rồi bấm =.
+- Căn bậc ba: bấm phím $\sqrt[3]{\ }$ (ký hiệu in phía trên phím, bấm SHIFT trước), nhập số rồi bấm =. Căn bậc ba nhận cả số âm.
+- Nhấn phím S$\Leftrightarrow$D để đổi qua lại giữa dạng phân số (hoặc dạng căn) và dạng số thập phân.
+
+**Đọc kết quả.** Nếu số là chính phương hữu tỉ thì máy cho kết quả đúng, ví dụ $\sqrt{\frac{9}{16}} = \frac{3}{4}$. Nếu không, máy chỉ cho giá trị gần đúng (số thập phân vô hạn không tuần hoàn), em làm tròn theo yêu cầu: làm tròn đến hàng phần trăm là giữ hai chữ số sau dấu phẩy, nhìn chữ số tiếp theo, từ $5$ trở lên thì cộng thêm $1$.
+
+## Ví dụ
+**Ví dụ 1.** Tìm điều kiện xác định của căn thức bậc hai $\sqrt{2x - 6}$.
+Bước 1. Xác định biểu thức lấy căn là $2x - 6$.
+Bước 2. Cho biểu thức lấy căn lớn hơn hoặc bằng $0$, ta có $2x - 6 \ge 0$.
+Bước 3. Giải bất phương trình để tìm $x$, ta được $x \ge 3$.
+
+**Ví dụ 2.** Tính $\sqrt{\frac{9}{16}}$ và $\sqrt[3]{-\frac{27}{64}}$.
+Bước 1. $\sqrt{\frac{9}{16}} = \frac{3}{4}$ vì $\left(\frac{3}{4}\right)^2 = \frac{9}{16}$.
+Bước 2. $\sqrt[3]{-\frac{27}{64}} = -\frac{3}{4}$ vì $\left(-\frac{3}{4}\right)^3 = -\frac{27}{64}$. Máy tính cho cùng kết quả $0,75$ và $-0,75$.
+
+**Ví dụ 3.** Tính $\sqrt{2}$ và $\sqrt[3]{5}$, làm tròn đến hàng phần trăm.
+Bước 1. Bấm $\sqrt{\ }$ $2$ = được $1,414213\ldots$ Chữ số thứ ba sau dấu phẩy là $4$ nên làm tròn xuống: $\sqrt{2} \approx 1,41$.
+Bước 2. Bấm $\sqrt[3]{\ }$ $5$ = được $1,70997\ldots$ Chữ số thứ ba là $9$ nên làm tròn lên: $\sqrt[3]{5} \approx 1,71$.
+
+## Dễ nhầm
+- Nhầm lẫn giữa căn bậc hai số học và hai căn bậc hai đối nhau của một số dương.
+- Quên điều kiện biểu thức trong căn phải lớn hơn hoặc bằng $0$.
+
+## Tóm tắt
+- Căn bậc hai của số không âm $a$ là số có bình phương bằng $a$.
+- Căn thức bậc hai $\sqrt{A}$ xác định khi $A \ge 0$.
+
+CÂU HỎI
+1. Số nào dưới đây là căn bậc hai số học của số $16$?
+A. $-4$
+B. $4$
+C. $-8$
+D. $8$
+2. Căn thức $\sqrt{5 - x}$ xác định khi nào?
+A. $x \le 5$
+B. $x < 5$
+C. $x \ge 5$
+D. $x > 5$
+3. Giá trị của biểu thức $\sqrt{(-9)^2}$ bằng bao nhiêu?
+A. $-9$
+B. $81$
+C. $9$
+D. $-81$
+4. Khẳng định nào sau đây là đúng về căn bậc hai của số $-25$?
+A. Số $-25$ có hai căn bậc hai là $5$ và $-5$.
+B. Số $-25$ có căn bậc hai số học là $5$.
+C. Số $-25$ có căn bậc hai là $-5$.
+D. Số $-25$ không có căn bậc hai.
+5. Giá trị của $\sqrt{3}$ làm tròn đến hàng phần trăm là
+A. $1,72$
+B. $1,73$
+C. $1,74$
+D. $1,70$
+6. Giá trị của $\sqrt[3]{-\frac{8}{125}}$ là
+A. $\frac{2}{5}$
+B. $\frac{4}{25}$
+C. $-\frac{4}{25}$
+D. $-\frac{2}{5}$
+
+### toan-9-1-lesson-8 (Toán 9: Khai căn bậc hai với phép nhân và phép chia)
+## Mục tiêu
+- Nắm vững tính chất khai phương một tích và một thương.
+- Vận dụng linh hoạt các quy tắc này để tính toán và rút gọn biểu thức chứa căn.
+
+## Kiến thức cần nhớ
+Khi em đi chợ mua hai món quà có giá trị nhân với nhau rồi tính tiền, việc tách ra tính từng món đôi khi sẽ dễ hơn rất nhiều, và trong toán học cũng có quy tắc tương tự để giúp ta xử lý các căn bậc hai cồng kềnh.
+
+- Với hai số $a$ và $b$ không âm, ta có công thức khai phương một tích: $\sqrt{a \cdot b} = \sqrt{a} \cdot \sqrt{b}$.
+- Với số $a$ không âm và số $b$ dương, ta có công thức khai phương một thương: $\sqrt{\frac{a}{b}} = \frac{\sqrt{a}}{\sqrt{b}}$.
+- Chiều ngược lại của hai quy tắc này cũng luôn đúng, nghĩa là tích hoặc thương các căn bậc hai có thể gộp lại thành một căn chung.
+
+**Căn của bình phương.** Với mọi số $a$, $\sqrt{a^2} = |a|$. Nghĩa là $\sqrt{a^2} = a$ nếu $a \ge 0$ và $\sqrt{a^2} = -a$ nếu $a < 0$. Ví dụ $\sqrt{(-5)^2} = 5$. Kết quả của căn bậc hai số học luôn không âm.
+
+**Đưa thừa số ra ngoài và vào trong dấu căn.**
+- Với $b \ge 0$: $\sqrt{a^2 b} = |a|\sqrt{b}$.
+- Với $a \ge 0$ và $b \ge 0$: $a\sqrt{b} = \sqrt{a^2 b}$ (đưa thừa số dương vào trong căn bằng cách bình phương nó).
+
+## Ví dụ
+**Ví dụ 1.** Tính giá trị của biểu thức $\sqrt{16 \cdot 25}$.
+Bước 1. Áp dụng quy tắc khai phương một tích, em tách thành $\sqrt{16} \cdot \sqrt{25}$.
+Bước 2. Tính giá trị từng căn rồi nhân lại: $4 \cdot 5 = 20$.
+
+**Ví dụ 2.** Tính giá trị của biểu thức $\sqrt{\frac{49}{9}}$.
+Bước 1. Áp dụng quy tắc khai phương một thương, em tách thành $\frac{\sqrt{49}}{\sqrt{9}}$.
+Bước 2. Tính giá trị tử và mẫu rồi chia kết quả: $\frac{7}{3}$.
+
+**Ví dụ 3.** Tính $\sqrt{(-7)^2}$ và $\sqrt{(3 - \sqrt{10})^2}$.
+Bước 1. $\sqrt{(-7)^2} = |-7| = 7$.
+Bước 2. $\sqrt{(3 - \sqrt{10})^2} = |3 - \sqrt{10}|$. Vì $\sqrt{10} > 3$ (do $10 > 9$) nên $3 - \sqrt{10} < 0$, suy ra kết quả là $\sqrt{10} - 3$.
+
+**Ví dụ 4.** Đưa thừa số ra ngoài dấu căn: $\sqrt{18} = \sqrt{9 \cdot 2} = 3\sqrt{2}$. Đưa thừa số vào trong dấu căn: $5\sqrt{2} = \sqrt{5^2 \cdot 2} = \sqrt{50}$.
+
+## Dễ nhầm
+- Áp dụng sai công thức khi gặp phép cộng hoặc phép trừ bên trong căn.
+- Quên điều kiện số bị chia phải lớn hơn không.
+
+## Tóm tắt
+- Căn của một tích bằng tích các căn.
+- Căn của một thương bằng thương các căn.
+
+CÂU HỎI
+1. Giá trị của biểu thức $\sqrt{9 \cdot 36}$ là bao nhiêu?
+A. 12
+B. 18
+C. 24
+D. 30
+2. Kết quả của phép tính $\sqrt{\frac{64}{25}}$ là gì?
+A. $\frac{8}{5}$
+B. $\frac{5}{8}$
+C. $\frac{16}{5}$
+D. $\frac{8}{25}$
+3. Biểu thức nào sau đây bằng với $\sqrt{2} \cdot \sqrt{8}$?
+A. $\sqrt{5}$
+B. $\sqrt{10}$
+C. $\sqrt{12}$
+D. $\sqrt{16}$
+4. Rút gọn biểu thức $\frac{\sqrt{75}}{\sqrt{3}}$ ta được kết quả là bao nhiêu?
+A. 5
+B. 25
+C. $\sqrt{25}$
+D. 15
+5. Giá trị của $\sqrt{(1 - \sqrt{3})^2}$ là
+A. $1 - \sqrt{3}$
+B. $1 + \sqrt{3}$
+C. $-1 - \sqrt{3}$
+D. $\sqrt{3} - 1$
+6. Khi đưa thừa số vào trong dấu căn, $3\sqrt{5}$ bằng
+A. $\sqrt{15}$
+B. $\sqrt{35}$
+C. $\sqrt{45}$
+D. $\sqrt{60}$
+
+### toan-9-1-lesson-9 (Toán 9: Biến đổi đơn giản và rút gọn biểu thức chứa căn thức bậc hai)
+## Mục tiêu
+- Nắm vững các phép biến đổi đơn giản đưa thừa số ra ngoài hoặc vào trong dấu căn.
+- Biết cách khử mẫu của biểu thức lấy căn và trục căn thức ở mẫu để rút gọn biểu thức.
+
+## Kiến thức cần nhớ
+Em muốn tính toán nhanh các biểu thức chứa căn phức tạp thì cần biết cách biến đổi chúng về dạng đơn giản hơn. 
+
+- Đưa thừa số ra ngoài dấu căn: Với $a \ge 0$ và $b \ge 0$, ta có $\sqrt{a^2b} = a\sqrt{b}$.
+- Đưa thừa số vào trong dấu căn: Với $a \ge 0$ và $b \ge 0$, ta có $a\sqrt{b} = \sqrt{a^2b}$.
+- Khử mẫu của biểu thức lấy căn: Với $a \ge 0$ và $b > 0$, ta có $\sqrt{\frac{a}{b}} = \frac{\sqrt{ab}}{b}$.
+- Trục căn thức ở mẫu: Biểu đổi để mẫu số không còn chứa căn thức, ví dụ $\frac{c}{\sqrt{a}} = \frac{c\sqrt{a}}{a}$ với $a > 0$.
+
+**Căn của bình phương trong biến đổi.** Luôn nhớ $\sqrt{A^2} = |A|$. Khi biểu thức trong dấu giá trị tuyệt đối âm thì phải đổi dấu. Em thường gặp dạng $\sqrt{7 - 4\sqrt{3}} = \sqrt{(2 - \sqrt{3})^2} = 2 - \sqrt{3}$.
+
+**Trục căn thức ở mẫu có hai số hạng.** Với mẫu dạng $\sqrt{a} - \sqrt{b}$ hoặc $\sqrt{a} + \sqrt{b}$, em nhân cả tử và mẫu với biểu thức liên hợp ($\sqrt{a} + \sqrt{b}$ hoặc $\sqrt{a} - \sqrt{b}$) để dùng hằng đẳng thức $(\sqrt{a} - \sqrt{b})(\sqrt{a} + \sqrt{b}) = a - b$, mẫu không còn căn.
+
+## Ví dụ
+**Ví dụ 1.** Rút gọn biểu thức $A = \sqrt{12} + \sqrt{27}$.
+Bước 1. Phân tích các số dưới dấu căn thành tích của các thừa số có căn bậc hai đúng: $A = \sqrt{4 \cdot 3} + \sqrt{9 \cdot 3}$.
+Bước 2. Đưa thừa số ra ngoài dấu căn và cộng các căn thức đồng dạng: $A = 2\sqrt{3} + 3\sqrt{3} = 5\sqrt{3}$.
+
+**Ví dụ 2.** Trục căn thức ở mẫu: $\frac{4}{\sqrt{5} - 1}$.
+Bước 1. Nhân cả tử và mẫu với $\sqrt{5} + 1$: $\frac{4(\sqrt{5} + 1)}{(\sqrt{5} - 1)(\sqrt{5} + 1)}$.
+Bước 2. Mẫu bằng $5 - 1 = 4$ nên kết quả là $\frac{4(\sqrt{5} + 1)}{4} = \sqrt{5} + 1$.
+
+**Ví dụ 3.** Rút gọn $\sqrt{7 - 4\sqrt{3}}$. Vì $(2 - \sqrt{3})^2 = 4 - 4\sqrt{3} + 3 = 7 - 4\sqrt{3}$ nên biểu thức bằng $|2 - \sqrt{3}|$. Do $2 > \sqrt{3}$ nên kết quả là $2 - \sqrt{3}$.
+
+**Ví dụ 4.** Khử mẫu của biểu thức lấy căn: $\sqrt{\frac{3}{5}} = \sqrt{\frac{3 \cdot 5}{5 \cdot 5}} = \frac{\sqrt{15}}{5}$.
+
+## Dễ nhầm
+- Quên điều kiện của biến số khi đưa biểu thức có chứa chữ ra ngoài dấu căn.
+- Nhầm lẫn giữa dấu cộng và dấu trừ khi thực hiện trục căn thức ở mẫu số.
+
+## Tóm tắt
+- Sử dụng thành thạo các phép biến đổi đưa thừa số ra ngoài hoặc vào trong dấu căn.
+- Nắm chắc quy tắc khử mẫu và trục căn thức để rút gọn biểu thức chứa căn bậc hai.
+
+CÂU HỎI
+1. Biểu thức nào sau đây bằng với $\sqrt{75}$ khi đã đưa thừa số ra ngoài dấu căn?
+A. $5\sqrt{3}$
+B. $3\sqrt{5}$
+C. $25\sqrt{3}$
+D. $3\sqrt{25}$
+2. Kết quả của phép biến đổi khử mẫu của biểu thức lấy căn $\sqrt{\frac{5}{2}}$ là gì?
+A. $\frac{5}{\sqrt{2}}$
+B. $\frac{\sqrt{10}}{2}$
+C. $\frac{\sqrt{5}}{2}$
+D. $\frac{10}{2}$
+3. Giá trị của biểu thức $\frac{6}{\sqrt{3}}$ sau khi trục căn thức ở mẫu là bao nhiêu?
+A. $3\sqrt{3}$
+B. $6\sqrt{3}$
+C. $2\sqrt{3}$
+D. $\sqrt{3}$
+4. Biểu thức $2\sqrt{3}$ khi đưa thừa số vào trong dấu căn sẽ có kết quả nào?
+A. $\sqrt{6}$
+B. $\sqrt{12}$
+C. $\sqrt{18}$
+D. $\sqrt{24}$
+5. Kết quả trục căn thức ở mẫu của $\frac{6}{\sqrt{7} + 1}$ là
+A. $\sqrt{7} + 1$
+B. $6(\sqrt{7} - 1)$
+C. $\frac{\sqrt{7} - 1}{6}$
+D. $\sqrt{7} - 1$
+6. Giá trị của $\sqrt{(\sqrt{2} - 3)^2}$ là
+A. $3 - \sqrt{2}$
+B. $\sqrt{2} - 3$
+C. $3 + \sqrt{2}$
+D. $-3 - \sqrt{2}$
+
+### toan-9-1-lesson-10 (Toán 9: Căn bậc ba và căn thức bậc ba)
+## Mục tiêu
+- Em hiểu khái niệm căn bậc ba của một số thực và biết cách tìm căn bậc ba.
+- Em nắm vững định nghĩa, điều kiện xác định và tính chất của căn thức bậc ba.
+
+## Kiến thức cần nhớ
+Khi em gấp một khối rubik ba chiều lên, làm sao em tìm được kích thước ban đầu nếu biết tổng thể tích của nó. Khái niệm căn bậc ba giúp em giải quyết những bài toán thực tế như thế. Mỗi số thực $a$ đều có duy nhất một căn bậc ba, là số $x$ sao cho lập phương của $x$ bằng $a$, ký hiệu là $\sqrt[3]{a}$. Căn bậc ba có tính chất đặc biệt là luôn tồn tại với mọi số thực âm hoặc dương, khác với căn bậc hai chỉ áp dụng cho số không âm. Căn thức bậc ba có dạng $\sqrt[3]{A}$, trong đó $A$ là một biểu thức đại số. Biểu thức này xác định với mọi giá trị của biến số làm cho $A$ có nghĩa mà không cần điều kiện $A$ lớn hơn hoặc bằng không. Ngoài ra, ta có các hằng đẳng thức quen thuộc như lập phương của căn bậc ba bằng chính biểu thức đó, và căn bậc ba của lập phương một số bằng chính số đó.
+
+**Tính chất của căn bậc ba.**
+- $\sqrt[3]{a^3} = a$ và $\left(\sqrt[3]{a}\right)^3 = a$ với mọi số thực $a$.
+- $a < b$ khi và chỉ khi $\sqrt[3]{a} < \sqrt[3]{b}$ (căn bậc ba giữ nguyên thứ tự).
+- $\sqrt[3]{ab} = \sqrt[3]{a} \cdot \sqrt[3]{b}$ với mọi $a$, $b$.
+- $\sqrt[3]{\frac{a}{b}} = \frac{\sqrt[3]{a}}{\sqrt[3]{b}}$ với $b \ne 0$.
+
+**Đưa thừa số ra ngoài dấu căn bậc ba.** Phân tích số trong căn thành tích của một lập phương và một số khác, ví dụ $\sqrt[3]{54} = \sqrt[3]{27 \cdot 2} = 3\sqrt[3]{2}$. Em cũng dùng được máy tính cầm tay bằng phím $\sqrt[3]{\ }$ để kiểm tra kết quả.
+
+## Ví dụ
+**Ví dụ 1.** Tính giá trị của biểu thức $\sqrt[3]{-125} + \sqrt[3]{64}$.
+Bước 1. Em tìm số có lập phương bằng $-125$ là $-5$, và số có lập phương bằng $64$ là $4$.
+Bước 2. Em cộng hai kết quả lại để được $-5 + 4 = -1$.
+
+**Ví dụ 2.** Rút gọn $\sqrt[3]{54}$. Ta có $54 = 27 \cdot 2 = 3^3 \cdot 2$, nên $\sqrt[3]{54} = 3\sqrt[3]{2}$.
+
+**Ví dụ 3.** Tính $\sqrt[3]{-\frac{8}{27}}$. Vì $\left(-\frac{2}{3}\right)^3 = -\frac{8}{27}$ nên kết quả là $-\frac{2}{3}$.
+
+**Ví dụ 4.** So sánh $2$ và $\sqrt[3]{7}$. Ta có $2 = \sqrt[3]{8}$ và $8 > 7$ nên $\sqrt[3]{8} > \sqrt[3]{7}$, tức $2 > \sqrt[3]{7}$.
+
+**Ví dụ 5 (thực tế).** Một khối lập phương có thể tích $125$ cm$^3$. Cạnh của khối là $\sqrt[3]{125} = 5$ cm vì $5^3 = 125$.
+
+## Dễ nhầm
+- Em hay quên rằng căn bậc ba của số âm vẫn có nghĩa, dẫn đến việc kết luận sai khi gặp biểu thức chứa số âm.
+
+## Tóm tắt
+- Căn bậc ba của số $a$ là số $x$ sao cho $x^3 = a$.
+- Căn thức bậc ba $\sqrt[3]{A}$ xác định với mọi số thực $A$.
+
+CÂU HỎI
+1. Giá trị của biểu thức $\sqrt[3]{216} - \sqrt[3]{-8}$ bằng bao nhiêu?
+A. Số tám.
+B. Số bốn.
+C. Số sáu.
+D. Số mười.
+2. Điều kiện xác định của căn thức bậc ba $\sqrt[3]{5x - 10}$ là gì?
+A. Biểu thức $x$ lớn hơn hoặc bằng hai.
+B. Biểu thức $x$ là mọi số thực tùy ý.
+C. Biểu thức $x$ nhỏ hơn hoặc bằng hai.
+D. Biểu thức $x$ khác số hai.
+3. Rút gọn biểu thức $\sqrt[3]{(x - 1)^3}$ với mọi số thực $x$, em thu được kết quả nào?
+A. Biểu thức hiệu $x$ trừ một trong dấu giá trị tuyệt đối.
+B. Biểu thức hiệu $x$ trừ một giữ nguyên không đổi.
+C. Biểu thức một trừ $x$ đổi dấu hoàn toàn.
+D. Bình phương của hiệu $x$ trừ một.
+4. Khẳng định nào sau đây về tính chất của căn bậc ba là đúng nhất?
+A. Căn bậc ba chỉ áp dụng được cho các số thực lớn hơn hoặc bằng không.
+B. Bình phương của căn bậc ba một số luôn bằng chính số đó.
+C. Căn bậc ba của một tích bằng tích các căn bậc ba của các thừa số đó.
+D. Căn bậc ba của một tổng bằng tổng các căn bậc ba của các số hạng.
+5. Giá trị của $\sqrt[3]{8 \cdot 27}$ là
+A. $5$
+B. $11$
+C. $36$
+D. $6$
+6. Một khối lập phương có thể tích $343$ cm$^3$. Độ dài cạnh của khối là
+A. $7$ cm
+B. $49$ cm
+C. $21$ cm
+D. $14$ cm
+
+### toan-9-1-lesson-11 (Toán 9: Tỉ số lượng giác của góc nhọn)
+## Mục tiêu
+- Hiểu khái niệm tỉ số lượng giác của góc nhọn gồm sin, cosin, tan và cotang.
+- Biết cách tính tỉ số lượng giác của góc nhọn trong tam giác vuông cho trước.
+
+## Kiến thức cần nhớ
+Khi em vẽ một tam giác vuông có một góc nhọn cho trước, các tỉ số giữa độ dài các cạnh luôn không đổi dù tam giác to hay nhỏ. Đây là nền tảng để giải quyết nhiều bài toán thực tế.
+- Sin của góc nhọn là tỉ số giữa cạnh đối và cạnh huyền.
+- Cosin của góc nhọn là tỉ số giữa cạnh kề và cạnh huyền.
+- Tan của góc nhọn là tỉ số giữa cạnh đối và cạnh kề.
+- Cotang của góc nhọn là tỉ số giữa cạnh kề và cạnh đối.
+- Ký hiệu toán học: $\sin \alpha$, $\cos \alpha$, $\tan \alpha$, $\cot \alpha$.
+
+**Tỉ số lượng giác của góc đặc biệt.** Xét tam giác vuông cân có hai cạnh góc vuông bằng $1$, cạnh huyền là $\sqrt{2}$, ta tính được tỉ số của góc $45^\circ$. Xét nửa tam giác đều cạnh $2$ (cạnh ngắn $1$, đường cao $\sqrt{3}$), ta tính được tỉ số của góc $30^\circ$ và $60^\circ$.
+
+| Góc | $\sin$ | $\cos$ | $\tan$ | $\cot$ |
+|---|---|---|---|---|
+| $30^\circ$ | $\frac{1}{2}$ | $\frac{\sqrt{3}}{2}$ | $\frac{\sqrt{3}}{3}$ | $\sqrt{3}$ |
+| $45^\circ$ | $\frac{\sqrt{2}}{2}$ | $\frac{\sqrt{2}}{2}$ | $1$ | $1$ |
+| $60^\circ$ | $\frac{\sqrt{3}}{2}$ | $\frac{1}{2}$ | $\sqrt{3}$ | $\frac{\sqrt{3}}{3}$ |
+
+**Hai góc phụ nhau.** Nếu $\alpha + \beta = 90^\circ$ thì $\sin \alpha = \cos \beta$ và $\tan \alpha = \cot \beta$. Ngoài ra $\tan \alpha \cdot \cot \alpha = 1$.
+
+**Dùng máy tính cầm tay.** Đưa máy về chế độ độ (DEG) bằng SHIFT, SETUP rồi chọn Degree. Bấm $\sin$, nhập số đo góc rồi =. Để tìm góc khi biết tỉ số, bấm SHIFT rồi $\sin$ (hoặc $\cos$, $\tan$) để được $\sin^{-1}$, nhập tỉ số rồi =.
+
+## Ví dụ
+**Ví dụ 1.** Cho tam giác vuông có cạnh huyền bằng $5$, cạnh góc vuông đối diện góc nhọn $\alpha$ bằng $3$, cạnh góc vuông kề bằng $4$. Tính $\sin \alpha$ và $\tan \alpha$.
+Bước 1. Xác định cạnh đối là $3$, cạnh kề là $4$, cạnh huyền là $5$.
+Bước 2. Áp dụng công thức tính $\sin \alpha = \frac{3}{5}$ và $\tan \alpha = \frac{3}{4}$.
+
+**Ví dụ 2.** Tính $\sin 60^\circ + \cos 30^\circ$. Theo bảng, $\sin 60^\circ = \frac{\sqrt{3}}{2}$ và $\cos 30^\circ = \frac{\sqrt{3}}{2}$, nên tổng bằng $\sqrt{3}$.
+
+**Ví dụ 3.** Dùng máy tính: $\sin 25^\circ \approx 0,4226$. Nếu $\sin \alpha = 0,6$ thì bấm SHIFT $\sin$ $0,6$ = được $\alpha \approx 36,87^\circ$, tức khoảng $36^\circ 52'$.
+
+**Ví dụ 4.** Không dùng máy, so sánh các giá trị: $\cos 70^\circ = \sin 20^\circ$ vì hai góc $70^\circ$ và $20^\circ$ phụ nhau, và $\tan 35^\circ \cdot \cot 35^\circ = 1$.
+
+## Dễ nhầm
+- Nhầm lẫn giữa cạnh đối và cạnh kề của góc nhọn đang xét trong tam giác vuông.
+
+## Tóm tắt
+- Tỉ số lượng giác gồm sin, cos, tan, cot biểu diễn mối quan hệ giữa các cạnh trong tam giác vuông.
+- Giá trị này chỉ phụ thuộc vào độ lớn của góc nhọn.
+
+CÂU HỎI
+1. Trong một tam giác vuông, sin của một góc nhọn bằng tỉ số nào dưới đây?
+A. Cạnh kề chia cho cạnh huyền
+B. Cạnh đối chia cho cạnh huyền
+C. Cạnh đối chia cho cạnh kề
+D. Cạnh huyền chia cho cạnh đối
+2. Cho tam giác vuông có các cạnh góc vuông là $6$ và $8$, cạnh huyền là $10$. Giá trị của cosin góc nhọn tạo bởi cạnh góc vuông $6$ và cạnh huyền là bao nhiêu?
+A. $\frac{6}{10}$
+B. $\frac{8}{10}$
+C. $\frac{6}{8}$
+D. $\frac{8}{6}$
+3. Biểu thức nào sau đây dùng để tính tan của góc nhọn trong tam giác vuông?
+A. Cạnh kề chia cho cạnh đối
+B. Cạnh huyền chia cho cạnh kề
+C. Cạnh đối chia cho cạnh kề
+D. Cạnh huyền chia cho cạnh đối
+4. Nếu góc nhọn có sin bằng $\frac{4}{5}$ thì giá trị của cosin góc phụ với nó là bao nhiêu?
+A. $\frac{3}{5}$
+B. $\frac{4}{5}$
+C. $\frac{5}{4}$
+D. $\frac{5}{3}$
+5. Biết $\alpha = 40^\circ$. Tỉ số $\sin 40^\circ$ bằng tỉ số nào sau đây?
+A. $\cos 40^\circ$
+B. $\cos 50^\circ$
+C. $\cos 60^\circ$
+D. $\cos 140^\circ$
+6. Giá trị của $\sin 60^\circ \cdot \cot 60^\circ$ là
+A. $\frac{1}{2}$
+B. $1$
+C. $\frac{\sqrt{3}}{2}$
+D. $\frac{\sqrt{3}}{3}$
+
+### toan-9-1-lesson-12 (Toán 9: Một số hệ thức giữa cạnh, góc trong tam giác vuông và ứng dụng)
+## Mục tiêu
+- Nắm vững các hệ thức liên hệ giữa cạnh và góc trong tam giác vuông.
+- Vận dụng được kiến thức để tính toán độ dài đoạn thẳng và giải bài toán thực tế.
+
+## Kiến thức cần nhớ
+Khi em muốn tính chiều cao của một ngọn cây lớn mà không thể trèo lên đo trực tiếp, em phải làm thế nào? Ta có thể dùng các hệ thức giữa cạnh và góc trong tam giác vuông để giải quyết nhanh chóng bài toán này. Cho tam giác vuông $ABC$ có góc $A$ bằng $90^\circ$. Độ dài các cạnh đối diện với các đỉnh $A, B, C$ lần lượt là $a, b, c$. Các hệ thức cơ bản gồm có $b = a \cdot \sin B = a \cdot \cos C$ và $b = c \cdot \tan B = c \cdot \cot C$. Từ các công thức này, em chỉ cần biết một cạnh và một góc nhọn là có thể tìm được tất cả các yếu tố còn lại của tam giác vuông. Ứng dụng quan trọng nhất là giải tam giác vuông và tính chiều cao, khoảng cách trong thực tế.
+
+**Vì sao có các hệ thức?** Trong tam giác $ABC$ vuông tại $A$, cạnh huyền $a = BC$, hai cạnh góc vuông $b = AC$ và $c = AB$.
+- Theo định nghĩa $\sin B = \frac{b}{a}$ nên $b = a \sin B$. Tương tự $\cos C = \frac{b}{a}$ nên $b = a \cos C$.
+- Theo định nghĩa $\tan B = \frac{b}{c}$ (đối chia kề) nên $b = c \tan B$. Còn $\cot C = \frac{b}{c}$ (kề chia đối) nên $b = c \cot C$.
+- Tương tự cho cạnh $c$: $c = a \sin C = a \cos B = b \tan C = b \cot B$.
+
+**Cách dùng.** Gọi tên cạnh đối, cạnh kề, cạnh huyền của góc đang xét, chọn tỉ số có chứa cạnh cần tìm và cạnh đã biết, rồi biến đổi để tìm cạnh còn lại.
+
+## Ví dụ
+**Ví dụ 1.** Cho tam giác $ABC$ vuông tại $A$, cạnh huyền $a = 10$, góc nhọn $B = 30^\circ$. Tính cạnh góc vuông $b$.
+Bước 1. Áp dụng hệ thức giữa cạnh và góc, ta có $b = a \cdot \sin B$.
+Bước 2. Thay số vào công thức: $b = 10 \cdot \sin 30^\circ = 10 \cdot 0,5 = 5$.
+
+**Ví dụ 2 (tang).** Một người đứng cách gốc cây $12$ m, mắt cao $1,6$ m, nhìn thấy ngọn cây dưới góc $35^\circ$ so với phương ngang. Phần cây cao hơn mắt là $12 \cdot \tan 35^\circ \approx 12 \cdot 0,7002 \approx 8,40$ m. Chiều cao cây khoảng $8,40 + 1,6 = 10,0$ m.
+
+**Ví dụ 3 (côtang).** Tam giác $ABC$ vuông tại $A$, $AC = 9$, $\widehat{B} = 60^\circ$. Tính $AB$. Vì $c = b \cot B$ nên $AB = 9 \cdot \cot 60^\circ = 9 \cdot \frac{\sqrt{3}}{3} = 3\sqrt{3}$.
+
+**Ví dụ 4 (cạnh huyền).** Tam giác $ABC$ vuông tại $A$, $AB = 5$, $\widehat{B} = 60^\circ$. Vì $c = a \cos B$ nên $a = \frac{5}{\cos 60^\circ} = \frac{5}{0,5} = 10$.
+
+## Dễ nhầm
+- Nhầm lẫn giữa tỉ số sin và cos khi đổi góc đối và góc kề.
+- Quên đổi đơn vị hoặc dùng sai chế độ độ trên máy tính cầm tay.
+
+## Tóm tắt
+- Cạnh góc vuông bằng cạnh huyền nhân với sin góc đối hoặc cos góc kề.
+- Cạnh góc vuông này bằng cạnh góc vuông kia nhân với tan góc đối hoặc cot góc kề.
+
+CÂU HỎI
+1. Cho tam giác $ABC$ vuông tại $A$ có cạnh huyền $12$ và góc $B = 60^\circ$. Độ dài cạnh góc vuông $b$ là bao nhiêu?
+A. $6\sqrt{3}$
+B. $6$
+C. $12\sqrt{3}$
+D. $4\sqrt{3}$
+2. Tam giác $MNP$ vuông tại $M$ có cạnh $mp = 5$ và góc $N = 45^\circ$. Cạnh góc vuông $mn$ tính theo hệ thức nào?
+A. $mn = mp \cdot \cot N$
+B. $mn = mp \cdot \tan N$
+C. $mn = mp \cdot \sin N$
+D. $mn = mp \cdot \cos N$
+3. Trong tam giác vuông, một cạnh góc vuông bằng cạnh huyền nhân với tỉ số lượng giác nào của góc đối?
+A. Tang
+B. Cotang
+C. Cosin
+D. Sin
+4. Cho tam giác $ABC$ vuông tại $A$, biết $b = 6$ và góc $C = 30^\circ$. Cạnh góc vuông $c$ được tính bằng kết quả nào?
+A. $6\sqrt{3}$
+B. $2\sqrt{3}$
+C. $3\sqrt{3}$
+D. $12$
+5. Tam giác $ABC$ vuông tại $A$ có $AB = 8$ và $\widehat{B} = 45^\circ$. Độ dài $AC$ là
+A. $4$
+B. $8\sqrt{2}$
+C. $8$
+D. $16$
+6. Tam giác $ABC$ vuông tại $A$ có $AC = 9$ và $\widehat{B} = 60^\circ$. Độ dài $AB$ là
+A. $9\sqrt{3}$
+B. $3\sqrt{3}$
+C. $18$
+D. $3$

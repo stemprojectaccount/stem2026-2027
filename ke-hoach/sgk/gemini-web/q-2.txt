@@ -1,308 +1,160 @@
-### van-7-2-item-048 (Ngữ văn 7: Thuỷ tiên tháng Một (Thô-mát L. Phrít-man))
-1. Vì sao thời điểm hoa nở gây chú ý?
-A. Hoa đổi màu
-B. Hoa biến mất
-C. Hoa nở sớm hơn thường lệ
-D. Hoa không có lá
-2. Để hiểu mức kỉ lục mới nên so với gì?
-A. Kỉ lục trước của cùng đại lượng
-B. Tên địa phương
-C. Số đoạn văn
-D. Tên loài hoa
-3. Dẫn nguồn tin giúp người đọc làm gì?
-A. Tìm vần
-B. Vẽ hoa
-C. Đếm câu
-D. Kiểm tra căn cứ
-4. Chi tiết hoa nở sớm chủ yếu có vai trò gì?
-A. Chỉ cách trồng hoa
-B. Gợi vấn đề từ hiện tượng gần gũi
-C. Dự báo chính xác từng ngày
-D. Thay mọi số liệu
+### toan-8-1-lesson-17 (Toán 8: Tính chất đường phân giác của tam giác)
+1. Với $AD$ là phân giác trong của tam giác $ABC$, tỉ số $\frac{BD}{DC}$ bằng gì?
+A. $\frac{AC}{AB}$
+B. $\frac{AB}{AC}$
+C. $\frac{AB}{BC}$
+D. $\frac{AD}{AC}$
+2. Nếu $AB=AC$ và $BC=14$ cm thì $BD$ bằng bao nhiêu?
+A. 14 cm
+B. 28 cm
+C. 3,5 cm
+D. 7 cm
+3. Nếu $AB:AC=3:4$ và $BC=21$ cm thì $DC$ bằng bao nhiêu?
+A. 12 cm
+B. 9 cm
+C. 7 cm
+D. 15 cm
+4. Nếu $BD>DC$ thì kết luận nào đúng?
+A. $AB=AC$
+B. $AB<AC$
+C. $AB>AC$
+D. $AD=BC$
+5. Tam giác $ABC$ vuông tại $A$ có $AB=6$ cm, $AC=8$ cm, $AD$ là phân giác. Độ dài $BD$ bằng bao nhiêu?
+A. $5$ cm
+B. $\frac{30}7$ cm
+C. $4$ cm
+D. $6$ cm
+6. Tam giác $ABC$ có $AB=5$, $AC=7$, $AD$ là phân giác. Tỉ số diện tích $\frac{S_{ABD}}{S_{ACD}}$ bằng bao nhiêu?
+A. $\frac75$
+B. $\frac{25}{49}$
+C. $\frac57$
+D. $1$
 
-### van-7-2-item-049 (Ngữ văn 7: Thực hành tiếng Việt)
-1. Cước chú thường ở đâu?
-A. Bìa sau
-B. Chân trang
-C. Gáy sách
-D. Trang bìa
-2. Điều gì nối từ khó với lời giải thích?
-A. Cùng kí hiệu
-B. Cùng số chữ
-C. Cùng màu giấy
-D. Cùng độ dài
-3. Nếu diễn đạt ý của người khác bằng lời mình, em cần làm gì?
-A. Giấu tên tác giả
-B. Nhận là ý riêng
-C. Ghi nguồn
-D. Đặt toàn bài trong ngoặc kép
-4. Thông tin nào giúp tìm lại sách?
-A. Màu bàn
-B. Giờ đọc
-C. Tên người mượn
-D. Tên sách và tác giả
+### toan-8-1-lesson-18 (Toán 8: Thu thập và phân loại dữ liệu)
+1. Dữ liệu nào rời rạc?
+A. Chiều dài bàn
+B. Thời gian đọc
+C. Số bàn trong lớp
+D. Nhiệt độ phòng
+2. Trường hợp nào là thu thập gián tiếp?
+A. Tra báo cáo đã công bố của thư viện
+B. Tự đo thời gian
+C. Phỏng vấn bạn đọc
+D. Tự đếm lượt vào cửa
+3. Đại lượng nào liên tục dù được ghi tròn đến đơn vị?
+A. Số lớp
+B. Số ghế
+C. Số phiếu
+D. Chiều dài sân theo mét
+4. Mã tủ 108 cho biết điều gì?
+A. Khối lượng tủ
+B. Tủ được nhận diện bằng nhãn 108
+C. Số đồ vật trong tủ
+D. Chiều cao tủ
+5. Một khảo sát mà mỗi bạn chỉ chọn một môn yêu thích cho kết quả: Toán $40\%$, Văn $35\%$, Anh $30\%$. Nhận xét nào đúng?
+A. Số liệu hợp lí vì có ba môn
+B. Số liệu không hợp lí vì tổng là $105\%$ lớn hơn $100\%$
+C. Số liệu hợp lí vì Toán lớn nhất
+D. Số liệu không hợp lí vì Anh nhỏ nhất
+6. Quảng cáo ghi "$95\%$ khách hài lòng" nhưng chỉ khảo sát $20$ khách quen của cửa hàng. Vì sao kết luận chưa đáng tin?
+A. Vì $95\%$ là số quá lớn
+B. Vì khảo sát phải đúng 100 người
+C. Vì mẫu nhỏ và chưa đại diện cho mọi khách hàng
+D. Vì quảng cáo luôn sai
 
-### van-7-2-item-051 (Ngữ văn 7: Bản tin về hoa anh đào (Nguyễn Vĩnh Nguyên))
-1. Ai viết bản tin hoa hằng năm?
-A. Người bạn làm báo
-B. Một du khách
-C. Người bán hoa
-D. Một học sinh
-2. Vì sao cần quan sát lại mỗi năm?
-A. Tên thành phố đổi
-B. Hoa luôn giống nhau
-C. Tình hình hoa nở thay đổi
-D. Chỉ có hoa giả
-3. Thái độ của người kể với bạn là gì?
-A. Ghen tị
-B. Trân trọng
-C. Thờ ơ
-D. Trách cứ
-4. Văn bản khuyến khích người đọc điều gì?
-A. Chỉ đọc tin giật gân
-B. Bỏ mọi tin xã hội
-C. Hái hoa trên phố
-D. Quan tâm tới thiên nhiên quanh mình
+### toan-8-1-lesson-19 (Toán 8: Biểu diễn dữ liệu bằng bảng, biểu đồ)
+1. Khi em muốn so sánh nhanh số lượng học sinh tham gia các câu lạc bộ khác nhau của trường, em nên dùng loại biểu đồ nào?
+A. Biểu đồ đoạn thẳng
+B. Biểu đồ hình quạt
+C. Biểu đồ cột
+D. Biểu đồ tranh vẽ
+2. Bảng thống kê số lượng cây xanh trồng được của các lớp gồm các thông tin gì?
+A. Tên lớp và số lượng cây xanh tương ứng
+B. Chiều cao của cây và tên học sinh trồng
+C. Thời gian trong ngày và địa điểm trồng
+D. Tên dụng cụ và số lượng phân bón
+3. Trong một biểu đồ tranh, nếu một biểu tượng ngôi sao đại diện cho $5$ học sinh, thì $4$ ngôi sao biểu diễn số học sinh là bao nhiêu?
+A. $10$ học sinh
+B. $15$ học sinh
+C. $25$ học sinh
+D. $20$ học sinh
+4. Dữ liệu về số lượng sách trong thư viện được sắp xếp theo từng tháng trong năm thì phù hợp để biểu diễn bằng cách nào nhất?
+A. Chỉ dùng văn bản mô tả dài
+B. Dùng bảng thống kê hoặc biểu đồ
+C. Chỉ dùng các con số viết rời rạc
+D. Chỉ vẽ hình ảnh minh họa tự do
+5. Trong biểu đồ quạt tròn, nhóm chiếm $15\%$ có góc ở tâm là bao nhiêu độ?
+A. $15^\circ$
+B. $54^\circ$
+C. $90^\circ$
+D. $150^\circ$
+6. Khảo sát 50 học sinh, mỗi em đi đến trường bằng một cách: đi bộ 18, xe đạp 22, xe buýt 14. Nhận xét nào đúng?
+A. Số liệu đúng vì có ba cách đi
+B. Số liệu đúng vì $22$ lớn nhất
+C. Số liệu không hợp lí vì tổng $54$ khác $50$
+D. Số liệu không hợp lí vì xe buýt ít nhất
 
-### van-8-1-item-031 (Ngữ văn 8: Hịch tướng sĩ (Trần Quốc Tuấn))
-1. Lời hịch trực tiếp hướng đến ai?
-A. Khách du lịch
-B. Sứ giả
-C. Người chép sử
-D. Tướng sĩ dưới quyền
-2. Phần mở đầu chủ yếu dùng cách nào?
-A. Nêu gương lịch sử
-B. Miêu tả phong cảnh
-C. Kể tuổi thơ
-D. Giới thiệu lễ hội
-3. Tác giả phê phán thái độ nào?
-A. Biết ơn
-B. Thờ ơ trước nguy cơ chung
-C. Đoàn kết
-D. Chăm học
-4. Hai viễn cảnh đối lập giúp người nghe làm gì?
-A. Học địa danh
-B. Đếm sự việc
-C. Cân nhắc hệ quả của lựa chọn
-D. Tìm vần
+### toan-8-1-lesson-20 (Toán 8: Phân tích số liệu thống kê dựa vào biểu đồ)
+1. Nhìn vào biểu đồ cột biểu diễn số điểm mười của bốn bạn An, Bình, Châu, Dung lần lượt là $10$, $15$, $8$, $12$. Ai là người đạt số điểm mười ít nhất?
+A. Bạn An đạt được tổng số mười điểm.
+B. Bạn Châu đạt được tổng số tám điểm.
+C. Bạn Dung đạt được tổng số mười hai điểm.
+D. Bạn Bình đạt được tổng số mười lăm điểm.
+2. Cho biểu đồ đoạn thẳng biểu diễn nhiệt độ lúc trưa của bốn ngày trong tuần là $30^\circ\text{C}$, $32^\circ\text{C}$, $28^\circ\text{C}$, $35^\circ\text{C}$. Ngày có nhiệt độ cao nhất là ngày nào?
+A. Ngày thứ nhất có nhiệt độ thấp nhất.
+B. Ngày thứ tư có nhiệt độ cao nhất.
+C. Ngày thứ ba có nhiệt độ bằng ngày hai.
+D. Ngày thứ hai có nhiệt độ bằng ba lươi độ.
+3. Một biểu đồ hình quạt tròn cho biết tỉ lệ các môn thể thao yêu thích của học sinh gồm bóng đá $50\%$, bóng rổ $25\%$, cầu lông $15\%$, bơi lội $10\%$. Môn nào được yêu thích thứ hai?
+A. Môn bóng đá chiếm tỉ lệ lớn nhất.
+B. Môn bóng rổ được yêu thích thứ hai.
+C. Môn bơi lội có tỉ lệ thấp nhất.
+D. Môn cầu lông nhiều hơn bơi lội.
+4. Biểu đồ tranh vẽ số cây trồng được của bốn lớp với quy ước mỗi hình cây ứng với $10$ cây. Lớp 8A có $5$ hình cây, lớp 8B có $3$ hình cây. Tổng số cây hai lớp trồng được là bao nhiêu?
+A. Lớp 8A trồng được tổng cộng năm mươi cây.
+B. Lớp 8B trồng được tổng cộng ba mươi cây.
+C. Tổng số cây hai lớp là tám mươi cây.
+D. Tổng số cây hai lớp là hai mươi cây.
+5. Biểu đồ quạt tròn cho biết $15\%$ trong tổng số $40$ học sinh thích cầu lông. Có bao nhiêu học sinh thích cầu lông?
+A. $15$
+B. $8$
+C. $60$
+D. $6$
+6. Số khách của một quán trong năm tháng là 200, 240, 220, 300, 360. Số khách trung bình mỗi tháng là bao nhiêu?
+A. $264$
+B. $250$
+C. $300$
+D. $1320$
 
-### van-8-1-item-034 (Ngữ văn 8: Thực hành tiếng Việt)
-1. Đoạn song song có đặc điểm nào?
-A. Chỉ có một câu
-B. Không có chủ đề chung
-C. Không có câu chủ đề
-D. Luôn có câu kết khái quát
-2. Ba câu về ba tổ có quan hệ gì?
-A. Ngang hàng
-B. Phủ định nhau
-C. Hỏi đáp
-D. Nguyên nhân duy nhất
-3. Đoạn phối hợp có câu chủ đề ở đâu?
-A. Chỉ đầu
-B. Đầu và cuối
-C. Chỉ giữa
-D. Chỉ cuối
-4. Câu cuối của đoạn chuyển đổi nêu gì?
-A. Tên lớp
-B. Một việc mới của tổ Ba
-C. Ngày trực nhật
-D. Kết quả chung
-
-### van-8-1-item-039 (Ngữ văn 8: Thảo luận về một vấn đề trong đời sống phù hợp với lứa tuổi (ý thức trách nhiệm với cộng đồng của học sinh))
-1. Câu hỏi nào phù hợp nhất để nhóm tìm giải pháp?
-A. Cổng trường màu gì?
-B. Làm sao giữ lối ra thông thoáng?
-C. Ai cao nhất lớp?
-D. Có mấy bàn?
-2. Ai phân phối lượt phát biểu?
-A. Người đi đường
-B. Người quan sát
-C. Người điều hành
-D. Người vắng mặt
-3. Vì sao nên đổi điểm hẹn?
-A. Tránh cản lối ra
-B. Để kéo dài cuộc họp
-C. Để bỏ bạn lại
-D. Vì không cần gặp nhau
-4. Cuối buổi nên làm gì?
-A. Xóa ghi chép
-B. Chỉ nhắc ý đầu
-C. Chuyển đề tài ngay
-D. Tóm tắt kết quả
-
-### van-8-1-item-046 (Ngữ văn 8: Lễ xướng danh khoa Đinh Dậu (Trần Tế Xương))
-1. Lễ xướng danh nhằm làm gì?
-A. Phát đề
-B. Chọn chỗ ngồi
-C. Công bố người đỗ
-D. Đăng kí thi
-2. Hai câu thực đặt những ai trong thế đối?
-A. Sĩ tử và quan trường
-B. Hai người bạn
-C. Thầy và cha mẹ
-D. Hai nhà thơ
-3. Đưa từ gợi dáng vẻ lên trước chủ thể là gì?
-A. Nói giảm
-B. Đảo ngữ
-C. Ẩn dụ
-D. Chơi chữ
-4. Lời kết hướng người đọc nghĩ đến điều gì?
-A. Màu áo
-B. Thời tiết
-C. Giá giấy
-D. Tình cảnh đất nước
-
-### van-8-1-item-048 (Ngữ văn 8: Lai Tân (Hồ Chí Minh))
-1. Bài thơ thuộc tập nào?
-A. Nhật kí trong tù
-B. Gió đầu mùa
-C. Việt Bắc
-D. Lửa thiêng
-2. Ai được nhắc ở câu thứ ba?
-A. Người tù
-B. Cảnh trưởng
-C. Ban trưởng
-D. Huyện trưởng
-3. Vì sao lời cuối mang ý mỉa mai?
-A. Vì có nhiều màu sắc
-B. Vì trái với các sự việc phía trước
-C. Vì chỉ tả cảnh
-D. Vì có lời đối thoại
-4. Giọng điệu bề mặt của bài nổi bật ở nét nào?
-A. Hoảng hốt
-B. Nức nở
-C. Bình thản
-D. Hô hào
-
-### van-8-1-item-050 (Ngữ văn 8: Một số giọng điệu của tiếng cười trong thơ trào phúng (Trần Thị Hoa Lê))
-1. Giọng nào thiên về đùa vui nhẹ nhàng?
-A. Đả kích
-B. Hài hước
-C. Bi thương
-D. Trang nghiêm
-2. Lời khen trái hẳn sự việc có thể tạo giọng gì?
-A. Mỉa mai
-B. Tha thiết
-C. Thành kính
-D. Hoài niệm
-3. Giọng nào biểu thị sự lên án quyết liệt?
-A. Tâm tình
-B. Ngợi ca
-C. Đả kích
-D. Lưu luyến
-4. Nêu ví dụ thơ trong bài nghị luận nhằm làm gì?
-A. Tăng số dòng
-B. Thay toàn bộ lí lẽ
-C. Trang trí
-D. Minh chứng nhận định
-
-### van-8-1-item-057 (Ngữ văn 8: Vịnh cây vông (Nguyễn Công Trứ))
-1. Bài thơ có bao nhiêu câu?
-A. Bốn
-B. Sáu
-C. Tám
-D. Mười
-2. Đặc điểm nào trái với dáng cao lớn?
-A. Gỗ xốp, thiếu chắc chắn
-B. Có cành
-C. Có lá
-D. Có rễ
-3. Đối tượng bị phê phán là ai?
-A. Người trồng cây
-B. Người thích hoa
-C. Người thợ giỏi
-D. Người phô trương nhưng thiếu thực tài
-4. Lời khen kết bài mang giọng gì?
-A. Ngưỡng mộ
-B. Mỉa mai
-C. Thương nhớ
-D. Sợ hãi
-
-### van-8-1-unit-5 (Ngữ văn 8: Những câu chuyện hài)
-1. Điều gì đặc biệt cần chú ý khi đọc kịch?
-A. Mục lục
-B. Chỉ dẫn sân khấu
-C. Giá sách
-D. Số trang
-2. Lời khoe trong ví dụ trái với điều nào?
-A. Bạn ngồi cùng bàn
-B. Trường có trống
-C. Bạn vào lớp muộn
-D. Lớp có cửa
-3. Câu hỏi của bạn cùng bàn nhằm làm gì?
-A. Nhắc khéo
-B. Hỏi đường
-C. Xin phép
-D. Hỏi giờ thật
-4. Muốn hiểu nghĩa hàm ẩn cần dựa vào đâu?
-A. Cỡ chữ
-B. Số tiếng
-C. Độ dài câu
-D. Lời nói và hoàn cảnh
-
-### van-8-2-item-021 (Ngữ văn 8: Thực hành tiếng Việt)
-1. “Vội vã” nhấn mạnh điều gì?
-A. Màu sắc
-B. Sự gấp gáp
-C. Kích thước
-D. Vị trí
-2. Cách viết mở đầu bằng “Dưới mái hiên” giới thiệu gì trước?
-A. Nơi chốn
-B. Thời gian
-C. Nguyên nhân
-D. Mục đích
-3. Câu tả mưa dùng từ nào để nối hai đối tượng so sánh?
-A. Gõ
-B. Mái
-C. Tay
-D. Như
-4. Khi tìm phép điệp, cần chú ý gì?
-A. Tên tác giả
-B. Số trang
-C. Yếu tố lặp lại có dụng ý
-D. Dấu chấm cuối bài
-
-### van-8-2-item-023 (Ngữ văn 8: Tập làm một bài thơ tự do)
-1. Điểm nào có thể thay đổi trong thơ tự do?
-A. Số tiếng mỗi dòng
-B. Tên tác giả sau mỗi dòng
-C. Nghĩa mọi từ theo ý thích
-D. Bảng chữ cái
-2. Hình ảnh nào được nhân hóa trong khổ mẫu?
-A. Sân
-B. Kì nghỉ
-C. Gió
-D. Dòng thơ
-3. Tách “Một mình” thành dòng riêng gợi điều gì?
-A. Không khí đông đúc
-B. Khoảng lặng vắng bạn
-C. Cuộc đua
-D. Tiếng reo hò
-4. Muốn kiểm tra nhịp nên làm gì?
-A. Chỉ đếm khổ
-B. Bỏ hết dấu câu
-C. Thêm nhiều từ khó
-D. Đọc thành tiếng
-
-### van-8-2-unit-9 (Ngữ văn 8: Hôm nay và ngày mai)
-1. Câu nào có thể kiểm tra trực tiếp bằng cách đếm?
-A. Sân đẹp nhất vùng.
-B. Sân có ba vũng nước.
-C. Sân thật buồn.
-D. Nên sửa sân.
-2. Từ nào trong ví dụ báo hiệu đề xuất?
-A. Ba
-B. Mưa
-C. Sáng
-D. Nên
-3. Muốn kiến nghị xử lí nước đọng, cần tìm gì?
-A. Nguyên nhân đọng nước
-B. Tên tác giả phim
-C. Số trang sách
-D. Vần thơ
-4. Một ảnh chụp riêng lẻ cho biết rõ nhất điều gì?
-A. Mọi thay đổi tương lai
-B. Toàn bộ lịch sử
-C. Cảnh tại thời điểm chụp
-D. Ý kiến của mọi người
+### toan-8-1-item-035 (Toán 8: Công thức lãi kép)
+1. Bạn An gửi $5.000.000$ đồng với lãi suất kép $6\%$ mỗi năm trong $2$ năm thì nhận được số tiền cả gốc lẫn lãi là bao nhiêu?
+A. $5.600.000$ đồng
+B. $5.618.000$ đồng
+C. $5.300.000$ đồng
+D. $5.500.000$ đồng
+2. Trong công thức tính lãi kép $A = P(1 + r)^n$, đại lượng $P$ biểu thị cho điều gì?
+A. Số kì hạn gửi tiền tiết kiệm
+B. Lãi suất của mỗi kì hạn gửi
+C. Số tiền gửi ban đầu
+D. Tổng số tiền nhận được sau $n$ kì hạn
+3. Nếu em gửi tiết kiệm $2.000.000$ đồng với lãi suất kép $10\%$ một năm trong $1$ năm thì số tiền thu được là bao nhiêu?
+A. $2.200.000$ đồng
+B. $2.020.000$ đồng
+C. $2.400.000$ đồng
+D. $2.100.000$ đồng
+4. Đại lượng $n$ trong công thức lãi kép $A = P(1 + r)^n$ có ý nghĩa là gì?
+A. Lãi suất tính theo phần trăm trên năm
+B. Số kì hạn gửi tiền tích lũy
+C. Tiền lãi phát sinh sau một năm
+D. Số tiền lãi thực tế nhận được
+5. Muốn có $12.100.000$ đồng sau $2$ năm với lãi kép $10\%$ một năm, số tiền gửi ban đầu là bao nhiêu?
+A. $10.000.000$ đồng
+B. $9.680.000$ đồng
+C. $10.500.000$ đồng
+D. $11.000.000$ đồng
+6. Số dư đầu kì $500.000$ đồng, sau đó nhận $300.000$, chi $45.000$, chi $120.000$, nhận $100.000$. Số dư cuối kì là bao nhiêu?
+A. $1.065.000$ đồng
+B. $635.000$ đồng
+C. $835.000$ đồng
+D. $735.000$ đồng
 

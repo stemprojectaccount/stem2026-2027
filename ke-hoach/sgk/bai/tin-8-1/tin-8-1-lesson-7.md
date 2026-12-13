@@ -81,7 +81,7 @@ A. Nháy chọn thẻ File và lưu lại tệp
 B. Chọn toàn bộ vùng dữ liệu cần vẽ
 C. Nhấn phím Delete để xóa bảng tính
 D. Mở bảng chọn định dạng văn bản
-Đáp án: A
+Đáp án: B
 Giải thích: Em phải bôi đen hoặc chọn đúng vùng dữ liệu cần minh họa thì phần mềm mới nhận diện và vẽ được biểu đồ chính xác.
 
 3. Thẻ lệnh nào chứa các công cụ để tạo biểu đồ trong phần mềm bảng tính?

@@ -1,0 +1,224 @@
+### tin-6-2-lesson-15 (Tin học 6: Thuật toán)
+1. Thuật toán là gì?
+A. Một loại máy tính
+B. Một phép cộng
+C. Dãy chỉ dẫn rõ ràng, có trình tự để giải quyết nhiệm vụ
+D. Một ngôn ngữ lập trình
+2. Thuật toán tính diện tích hình chữ nhật có đầu vào là gì?
+A. Chiều dài và chiều rộng
+B. Diện tích
+C. Phép nhân
+D. Chu vi
+3. Trong sơ đồ khối, hình thoi dùng để làm gì?
+A. Bắt đầu
+B. Nhập dữ liệu
+C. Kết thúc
+D. Kiểm tra điều kiện
+4. Chỉ dẫn nào rõ ràng nhất?
+A. Đun một lúc
+B. Đun nước trong 5 phút
+C. Đun vừa đủ
+D. Đun cho tới khi thấy được
+5. Trong sơ đồ khối của bài toán chẵn lẻ, hình thoi dùng để làm gì?
+A. Bắt đầu thuật toán
+B. Hiển thị kết quả
+C. Kiểm tra điều kiện "n chia hết cho 2"
+D. Kết thúc thuật toán
+6. Trong sơ đồ khối đếm từ 1 đến 3, bước "d ← d + 1" và quay lại kiểm tra thể hiện cấu trúc nào?
+A. Tuần tự
+B. Rẽ nhánh
+C. Không cấu trúc nào
+D. Lặp
+
+### tin-6-2-lesson-16 (Tin học 6: Các cấu trúc điều khiển)
+1. "Nếu trời mưa thì em mang áo mưa." Đây là cấu trúc nào?
+A. Tuần tự
+B. Rẽ nhánh dạng thiếu
+C. Rẽ nhánh dạng đủ
+D. Lặp
+2. "Quét lớp cho tới khi sạch rác." Đây là cấu trúc nào?
+A. Lặp
+B. Tuần tự
+C. Rẽ nhánh dạng thiếu
+D. Rẽ nhánh dạng đủ
+3. Thuật toán: "Nếu số dư khi chia n cho 2 bằng 0 thì báo số chẵn, nếu không thì báo số lẻ". Với n = 7, kết quả là gì?
+A. Báo số chẵn
+B. Không báo gì
+C. Báo cả hai
+D. Báo số lẻ
+4. Đặt 1 viên bi vào hộp, lặp lại 4 lần, mỗi lần thêm 2 viên. Trong hộp có mấy viên?
+A. 6
+B. 8
+C. 9
+D. 10
+5. Câu "Nếu trời lạnh thì mặc thêm áo ấm" là cấu trúc nào?
+A. Tuần tự
+B. Rẽ nhánh
+C. Lặp biết trước số lần
+D. Lặp không biết trước số lần
+6. Vòng lặp "Cho tới khi nước sôi" có điều gì quan trọng?
+A. Không cần điều kiện dừng
+B. Phải có điều kiện dừng là "nước sôi"
+C. Lặp đúng 10 lần
+D. Không bao giờ dừng
+
+### tin-7-1-lesson-1 (Tin học 7: Thiết bị vào – ra)
+1. Nhóm nào gồm toàn thiết bị vào?
+A. Bàn phím, loa, máy quét
+B. Micro, máy chiếu, chuột
+C. Chuột, micro, máy quét
+D. Máy in, bàn phím, webcam
+2. Em chạm ngón tay lên màn hình điện thoại để mở một bức ảnh, rồi ảnh hiện lên. Màn hình đó là thiết bị gì?
+A. Vừa là thiết bị vào vừa là thiết bị ra
+B. Chỉ là thiết bị ra vì nó hiện ảnh
+C. Chỉ là thiết bị vào vì nó nhận cú chạm
+D. Là thiết bị dùng để lưu trữ ảnh
+3. Đầu cắm của chuột không lọt vào cổng em đang thử. Em nên làm gì?
+A. Ấn mạnh hơn cho tới khi cắm được
+B. Xem lại hình dạng đầu cắm để tìm cổng khớp
+C. Lắc đầu cắm sang hai bên cho lỏng cổng
+D. Rút dây nguồn của máy rồi ấn mạnh lại
+4. Vì sao không nên tắt máy tính bằng cách rút dây nguồn khi máy đang chạy?
+A. Vì lần sau màn hình sẽ tối hơn
+B. Vì bàn phím sẽ mất dấu tiếng Việt
+C. Vì máy sẽ tốn nhiều điện hơn
+D. Vì có thể mất dữ liệu và gây lỗi máy
+5. Thiết bị nào thuộc nhóm thiết bị lưu trữ?
+A. Ổ đĩa cứng
+B. Micro
+C. Loa
+D. Máy in
+6. Việc nào gây lỗi cho tệp khi dùng USB?
+A. Chép xong rồi tháo an toàn
+B. Rút USB ngay khi máy đang chép tệp
+C. Cắm USB đúng cổng
+D. Kiểm tra USB bằng phần mềm diệt virus
+
+### tin-7-1-lesson-4 (Tin học 7: Mạng xã hội và một số kênh trao đổi thông tin trên Internet)
+1. Website nào là mạng xã hội?
+A. Trang giới thiệu hiện vật của bảo tàng
+B. Trang báo do toà soạn viết và đăng bài
+C. Trang tra nghĩa của từ tiếng Anh
+D. Trang để người dùng đăng bài và kết bạn
+2. Nhóm em cần gửi cô một tệp báo cáo dài để cô lưu lại và đọc sau. Kênh nào hợp nhất?
+A. Thư điện tử có tệp gửi kèm
+B. Bình luận dưới một video
+C. Bài đăng công khai trên trang cá nhân
+D. Một cuộc gọi video ngắn
+3. Trước khi đăng ảnh chụp chung với bạn lên mạng xã hội, em nên làm gì?
+A. Ghi rõ địa chỉ nhà của bạn
+B. Chỉnh ảnh cho bạn trông buồn cười
+C. Hỏi bạn có đồng ý cho đăng không
+D. Gắn họ tên thật và lớp của bạn
+4. Một bạn bịa tin "Ngày mai cả trường nghỉ học" rồi đăng lên nhóm. Hậu quả dễ xảy ra nhất là gì?
+A. Mạng của trường chạy chậm hơn
+B. Nhiều bạn tin nhầm và bỏ buổi học
+C. Tài khoản của cả lớp tự bị xoá
+D. Không sao vì đó chỉ là câu đùa
+5. Muốn chỉ bạn bè mới xem được bài đăng, em làm gì?
+A. Xoá tài khoản
+B. Đổi quyền riêng tư của bài đăng sang "bạn bè"
+C. Đăng bằng tên khác
+D. Tắt máy tính
+6. Quy tắc nào phù hợp cho một nhóm học tập trên mạng xã hội?
+A. Chỉ bàn chuyện học, không đăng ảnh người khác khi chưa xin phép
+B. Ai muốn đăng gì cũng được
+C. Thoải mái chia sẻ mật khẩu
+D. Đăng ảnh bạn khác mà không cần hỏi
+
+### tin-7-1-lesson-5 (Tin học 7: Ứng xử trên mạng)
+1. Em nhận được video học sinh trường khác đánh nhau. Cách xử lí nào đúng?
+A. Gửi vào nhóm lớp để mọi người cùng biết
+B. Không chia sẻ, báo cho thầy cô hoặc cha mẹ
+C. Bình luận đoán xem bạn nào có lỗi
+D. Tải về máy để dành xem lại
+2. Một tài khoản lạ nhắn tin đe doạ em. Em nên làm gì?
+A. Nhắn lại lời đe doạ nặng hơn
+B. Xoá hết tin nhắn rồi giấu chuyện đó
+C. Chụp màn hình và kể ngay với người lớn
+D. Hẹn gặp người đó để nói cho rõ
+3. Biểu hiện nào cho thấy một bạn có thể đang nghiện Internet?
+A. Mỗi tối dùng mạng 30 phút để tra bài
+B. Gọi video cho ông bà vào cuối tuần
+C. Tự tắt máy khi đến giờ đi ngủ
+D. Cáu gắt khi mất mạng, hay thức khuya lên mạng
+4. Tin nhắn nào phù hợp nhất để nhắc bạn nộp phần bài của nhóm?
+A. Cậu gửi phần 2 trước 8 giờ tối giúp nhóm nhé.
+B. SAO GIỜ NÀY VẪN CHƯA NỘP HẢ???
+C. Lần nào cũng chậm, chán cậu thật đấy.
+D. Không nộp thì khỏi ở trong nhóm nữa.
+5. Hành vi nào là truy cập không hợp lệ?
+A. Đăng nhập tài khoản của chính mình
+B. Đoán mật khẩu để vào tài khoản của bạn
+C. Đổi mật khẩu của mình định kì
+D. Báo cho thầy khi quên mật khẩu
+6. Khi dùng máy tính chung ở thư viện, em nên làm gì sau khi xong việc?
+A. Để nguyên tài khoản đang mở
+B. Chia sẻ mật khẩu cho bạn kế tiếp
+C. Đăng xuất tài khoản
+D. Ghi mật khẩu lên bàn
+
+### tin-7-1-lesson-7 (Tin học 7: Tính toán tự động trên bảng tính)
+1. Ô A1 chứa 12, ô B1 chứa 4. Nội dung nào gõ vào ô C1 cho kết quả 8?
+A. =A1-B1
+B. A1-B1
+C. =A1/B1
+D. =B1-A1
+2. Ô D2 có công thức =B2*C2. Chép ô D2 sang ô D5 thì D5 có công thức nào?
+A. =B2*C2
+B. =B5*C5
+C. =D5*C5
+D. =B3*C3
+3. Công thức nào tính đúng trung bình cộng của hai số ở ô A2 và B2?
+A. =A2+B2/2
+B. (A2+B2)/2
+C. =A2/2+B2
+D. =(A2+B2)/2
+4. Công thức trong ô C2 đúng nhưng ô lại hiện một dãy dấu thăng (#####). Em nên làm gì?
+A. Xoá công thức rồi nhập lại
+B. Thêm một dấu bằng vào đầu công thức
+C. Kéo cho cột C rộng ra
+D. Sửa các số thành chữ
+5. Công thức trong bảng tính giúp tính toán tự động vì sao?
+A. Vì kết quả tự thay đổi khi dữ liệu ở các ô liên quan thay đổi
+B. Vì không cần nhập dữ liệu
+C. Vì máy tự đoán số
+D. Vì chỉ dùng được một lần
+6. Ô B1 = 6, B2 = 4, B3 = `=B1*B2`. Sửa B1 thành 5 thì B3 bằng bao nhiêu?
+A. 24
+B. 10
+C. 20
+D. 9
+
+### tin-7-2-lesson-15 (Tin học 7: Thuật toán tìm kiếm nhị phân)
+1. Dãy nào dùng được ngay tìm kiếm nhị phân?
+A. 9, 3, 7, 1, 5
+B. 2, 4, 3, 8, 9
+C. 8, 1, 6, 2, 4
+D. 1, 4, 6, 9, 12
+2. Cần tìm số 9 trong dãy 2, 5, 9, 14, 20, 27, 35 bằng tìm kiếm nhị phân. Lần so sánh đầu tiên là với số nào?
+A. 2
+B. 14
+C. 9
+D. 20
+3. Tìm số 27 trong dãy 2, 5, 9, 14, 20, 27, 35 bằng tìm kiếm nhị phân. Cần bao nhiêu lần so sánh?
+A. 2
+B. 6
+C. 3
+D. 7
+4. Dãy xếp tăng dần, số cần tìm lớn hơn số ở giữa. Bước tiếp theo là gì?
+A. Kết luận không tìm thấy
+B. Tìm lại từ đầu dãy
+C. Tìm trong nửa sau của dãy
+D. Tìm trong nửa trước của dãy
+5. Vì sao từ điển được xếp theo thứ tự chữ cái?
+A. Để đẹp mắt
+B. Để dễ tìm từ nhanh bằng cách chia đôi
+C. Để tăng số trang
+D. Để khó tìm hơn
+6. Muốn dùng tìm kiếm nhị phân cho danh sách tên chưa xếp, em cần làm gì trước?
+A. Xoá bớt tên
+B. Đổi tên các bạn
+C. Sắp xếp danh sách theo thứ tự
+D. Không cần làm gì
+

@@ -1,0 +1,192 @@
+### toan-9-1-lesson-16 (Toán 9: Vị trí tương đối của đường thẳng và đường tròn)
+1. Cho đường tròn $(O; 6\text{ cm})$ và đường thẳng $xy$. Biết khoảng cách từ tâm $O$ đến đường thẳng $xy$ bằng $8\text{ cm}$. Vị trí tương đối của đường thẳng $xy$ và đường tròn $(O)$ là gì?
+A. Đường thẳng và đường tròn không giao nhau vì khoảng cách lớn hơn bán kính.
+B. Đường thẳng và đường tròn tiếp xúc nhau vì khoảng cách bằng bán kính.
+C. Đường thẳng cắt đường tròn tại hai điểm phân biệt vì khoảng cách nhỏ hơn bán kính.
+D. Đường thẳng đi qua tâm của đường tròn cho trước.
+2. Cho đường tròn $(O)$ có bán kính $R = 5\text{ cm}$. Gọi $d$ là khoảng cách từ tâm $O$ đến đường thẳng $c$. Điều kiện của $d$ để đường thẳng $c$ và đường tròn $(O)$ tiếp xúc nhau là gì?
+A. Khoảng cách $d$ lớn hơn $5\text{ cm}$.
+B. Khoảng cách $d$ nhỏ hơn $5\text{ cm}$.
+C. Khoảng cách $d$ bằng $5\text{ cm}$.
+D. Khoảng cách $d$ bằng $0\text{ cm}$.
+3. Khi đường thẳng và đường tròn cắt nhau, số điểm chung giữa chúng là bao nhiêu?
+A. Không có điểm chung nào.
+B. Đúng một điểm chung duy nhất.
+C. Có vô số điểm chung tạo thành đoạn thẳng.
+D. Đúng hai điểm chung phân biệt.
+4. Cho điểm $I$ nằm ngoài đường tròn $(O; R)$. Vẽ đường thẳng đi qua $I$ sao cho khoảng cách từ $O$ đến đường thẳng đó bằng $R$. Đường thẳng này có vị trí thế nào với đường tròn?
+A. Là tiếp tuyến của đường tròn.
+B. Là một cát tuyến của đường tròn.
+C. Không có điểm chung với đường tròn.
+D. Đi qua tâm của đường tròn.
+5. Từ điểm $M$ ngoài đường tròn $(O; 6\text{ cm})$ kẻ tiếp tuyến $MA$. Biết $OM = 10$ cm. Độ dài $MA$ là
+A. $4$ cm
+B. $8$ cm
+C. $12$ cm
+D. $16$ cm
+6. Từ điểm $M$ kẻ hai tiếp tuyến $MA$, $MB$ tới đường tròn $(O)$, biết $\widehat{AMB} = 60^\circ$. Số đo góc $\widehat{AMO}$ là
+A. $60^\circ$
+B. $120^\circ$
+C. $30^\circ$
+D. $90^\circ$
+
+### toan-9-1-lesson-17 (Toán 9: Vị trí tương đối của hai đường tròn)
+1. Cho hai đường tròn $(O; 7\text{ cm})$ và $(O'; 2\text{ cm})$ có khoảng cách giữa hai tâm là $9\text{ cm}$. Vị trí tương đối của hai đường tròn này là gì?
+A. Tiếp xúc trong.
+B. Tiếp xúc ngoài.
+C. Cắt nhau.
+D. Ở ngoài nhau.
+2. Cho hai đường tròn có bán kính lần lượt là $8\text{ cm}$ và $3\text{ cm}$, khoảng cách giữa hai tâm là $4\text{ cm}$. Vị trí tương đối của hai đường tròn là gì?
+A. Đựng nhau.
+B. Cắt nhau.
+C. Tiếp xúc trong.
+D. Ở ngoài nhau.
+3. Hai đường tròn $(O; R)$ và $(O'; r)$ với $R > r$ được gọi là cắt nhau khi khoảng cách $d$ giữa hai tâm thỏa mãn điều kiện nào sau đây?
+A. $d = R - r$
+B. $R - r < d < R + r$
+C. $d > R + r$
+D. $d = R + r$
+4. Cho hai đường tròn $(O; 10\text{ cm})$ và $(O'; 4\text{ cm})$ có khoảng cách giữa hai tâm $OO' = 15\text{ cm}$. Hai đường tròn này có vị trí tương đối như thế nào?
+A. Ở ngoài nhau.
+B. Cắt nhau.
+C. Tiếp xúc ngoài.
+D. Đựng nhau.
+5. Hai đường tròn có bán kính $9$ cm và $4$ cm, khoảng cách giữa hai tâm là $5$ cm. Vị trí tương đối của chúng là
+A. Ở ngoài nhau
+B. Cắt nhau
+C. Tiếp xúc trong
+D. Tiếp xúc ngoài
+6. Hai đường tròn cắt nhau có bao nhiêu tiếp tuyến chung?
+A. $1$
+B. $2$
+C. $3$
+D. $4$
+
+### toan-9-2-lesson-18 (Toán 9: Hàm số y = ax² (a ≠ 0))
+1. Cho hàm số $y = -3x^2$. Phát biểu nào sau đây là đúng về tính chất của hàm số này?
+A. Hàm số nghịch biến khi $x$ lớn hơn không và đồng biến khi $x$ nhỏ hơn không.
+B. Hàm số đồng biến khi $x$ lớn hơn không và nghịch biến khi $x$ nhỏ hơn không.
+C. Hàm số đồng biến trên toàn bộ tập số thực.
+D. Hàm số nghịch biến trên toàn bộ tập số thực.
+2. Điểm nào sau đây thuộc đồ thị của hàm số $y = 0.5x^2$?
+A. Điểm có tọa độ $(2; 2)$.
+B. Điểm có tọa độ $(-2; -2)$.
+C. Điểm có tọa độ $(4; 4)$.
+D. Điểm có tọa độ $(2; -2)$.
+3. Giá trị của hàm số $y = -2x^2$ tại $x = -3$ là bao nhiêu?
+A. Số âm mười tám.
+B. Số mười tám.
+C. Số sáu.
+D. Số âm sáu.
+4. Đồ thị của hàm số $y = ax^2$ với $a \neq 0$ có đặc điểm gì?
+A. Là một đường thẳng đi qua gốc tọa độ.
+B. Là một đoạn thẳng nối hai điểm trên mặt phẳng.
+C. Là một đường cong parabol nhận trục tung làm trục đối xứng.
+D. Là hai nhánh của một đường hypebol.
+5. Điểm nào sau đây thuộc đồ thị hàm số $y = -\frac{1}{2}x^2$?
+A. $(2; 2)$
+B. $(2; -2)$
+C. $(-2; 2)$
+D. $(4; 8)$
+6. Vật rơi tự do với quãng đường $s = 5t^2$ (m, $t$ tính bằng giây). Sau $4$ giây vật rơi được
+A. $20$ m
+B. $40$ m
+C. $80$ m
+D. $160$ m
+
+### toan-9-2-lesson-19 (Toán 9: Phương trình bậc hai một ẩn)
+1. Phương trình nào sau đây là phương trình bậc hai một ẩn?
+A. $2x + 3 = 0$
+B. $x^3 - x = 0$
+C. $x^2 - 4x + 4 = 0$
+D. $\frac{1}{x} + 2 = 0$
+2. Biệt thức $\Delta$ của phương trình $2x^2 - 4x + 1 = 0$ có giá trị bằng bao nhiêu?
+A. $\Delta = 8$
+B. $\Delta = 16$
+C. $\Delta = 24$
+D. $\Delta = 12$
+3. Phương trình $3x^2 - 6x = 0$ có tập nghiệm là gì?
+A. S = {0}
+B. S = {0; 2}
+C. S = {2}
+D. S = {-2; 2}
+4. Phương trình $x^2 + x + 5 = 0$ có bao nhiêu nghiệm?
+A. Vô nghiệm
+B. Một nghiệm kép
+C. Hai nghiệm phân biệt
+D. Vô số nghiệm
+5. Tập nghiệm của phương trình $3x^2 - 12 = 0$ là
+A. $\{2\}$
+B. $\{-2; 2\}$
+C. $\{4\}$
+D. Vô nghiệm
+6. Tập nghiệm của phương trình $x^2 - 2x - 3 = 0$ là
+A. $\{1; -3\}$
+B. $\{3; 1\}$
+C. $\{-3; -1\}$
+D. $\{3; -1\}$
+
+### toan-9-2-lesson-20 (Toán 9: Định lí Viète và ứng dụng)
+1. Cho phương trình bậc hai $2x^2 - 4x - 6 = 0$. Tổng hai nghiệm của phương trình này là bao nhiêu?
+A. Số âm hai
+B. Số sáu
+C. Số hai
+D. Số ba
+2. Nếu hai số có tổng bằng bảy và tích bằng mười hai thì hai số đó là nghiệm của phương trình nào dưới đây?
+A. $X^2 - 12X + 7 = 0$
+B. $X^2 - 7X + 12 = 0$
+C. $X^2 + 7X + 12 = 0$
+D. $X^2 + 12X - 7 = 0$
+3. Cho phương trình $x^2 + 7x + 10 = 0$. Tích hai nghiệm của phương trình này bằng giá trị nào?
+A. Số mười
+B. Số âm bảy
+C. Số âm mười
+D. Số bảy
+4. Phương trình nào dưới đây có tổng các hệ số $a + b + c = 0$ nên có một nghiệm bằng một?
+A. $2x^2 - 5x + 3 = 0$
+B. $x^2 + 4x + 3 = 0$
+C. $3x^2 + 2x - 5 = 0$
+D. $x^2 - 6x + 8 = 0$
+5. Hai nghiệm của phương trình $x^2 - 3x - 4 = 0$ là
+A. $1$ và $-4$
+B. $1$ và $4$
+C. $-1$ và $-4$
+D. $-1$ và $4$
+6. Hai số có tổng bằng $11$ và tích bằng $30$ là
+A. $5$ và $7$
+B. $4$ và $7$
+C. $5$ và $6$
+D. $3$ và $8$
+
+### toan-9-2-lesson-21 (Toán 9: Giải bài toán bằng cách lập phương trình)
+1. Một hình chữ nhật có chiều dài hơn chiều rộng $5$ cm. Gọi chiều rộng là $x$ (cm) với điều kiện $x > 0$. Phương trình nào biểu thị diện tích hình chữ nhật bằng $60$ cm vuông?
+A. $x(x + 5) = 60$
+B. $x(x - 5) = 60$
+C. $x(2x + 5) = 60$
+D. $x(x + 2,5) = 60$
+2. Tìm hai số tự nhiên liên tiếp có tích bằng $156$. Gọi số nhỏ là $x$ với điều kiện $x \in \mathbb{N}$. Phương trình của bài toán này là gì?
+A. $x(x - 1) = 156$
+B. $x(x + 2) = 156$
+C. $x(x + 1) = 156$
+D. $2x + 1 = 156$
+3. Tổng của một số tự nhiên và bình phương của nó bằng $90$. Gọi số đó là $x$ với điều kiện $x \in \mathbb{N}$. Phương trình lập được là gì?
+A. $x^2 + 2x = 90$
+B. $x^2 + x = 90$
+C. $x + 2x = 90$
+D. $2x^2 = 90$
+4. Một mảnh vườn hình chữ nhật có diện tích $100$ m vuông, chiều dài lớn hơn chiều rộng $15$ m. Gọi chiều rộng là $x$ (m) với $x > 0$. Phương trình của bài toán là gì?
+A. $x(x - 15) = 100$
+B. $x(x + 15) = 100$
+C. $2x + 15 = 100$
+D. $x^2 + 15 = 100$
+5. Mảnh vườn hình chữ nhật có chu vi $28$ m và diện tích $48$ m$^2$. Chiều dài (lớn hơn) của mảnh vườn là
+A. $6$ m
+B. $7$ m
+C. $8$ m
+D. $12$ m
+6. Gửi $200$ triệu đồng, lãi nhập vốn, sau hai năm được $288$ triệu đồng. Gọi $x$ là lãi suất mỗi năm. Phương trình lập được là
+A. $200(1 + x) = 288$
+B. $200(1 + x)^2 = 288$
+C. $200 + x^2 = 288$
+D. $200x^2 = 288$
+

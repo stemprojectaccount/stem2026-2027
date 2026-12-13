@@ -1,7 +1,6 @@
 ---
 id: toan-9-1-lesson-15
 title: Độ dài của cung tròn. Diện tích hình quạt tròn và hình vành khuyên
-checked: yes
 nguon: gemini
 timanh: circle sector; math geometry
 images:

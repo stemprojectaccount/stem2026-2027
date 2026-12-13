@@ -1,6 +1,7 @@
 ---
 id: khtn-8-1-lesson-4
 title: Dung dịch và nồng độ
+checked: yes
 nguon: gemini
 timanh: glass of water stirring salt; measuring cylinder with liquid
 images:

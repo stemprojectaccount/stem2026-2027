@@ -1,0 +1,965 @@
+### khtn-8-2-lesson-26 (Khoa học tự nhiên 8: Năng lượng nhiệt và nội năng)
+## Mục tiêu
+- Hiểu được năng lượng nhiệt là gì và mối liên hệ của nó với nhiệt độ.
+- Nắm vững khái niệm nội năng của một vật và các cách làm thay đổi nội năng.
+
+## Kiến thức cần nhớ
+Khi em chạm tay vào một cốc nước nóng, em cảm nhận được sự ấm áp truyền từ cốc vào tay mình. Để hiểu rõ hiện tượng này, chúng ta cần tìm hiểu về năng lượng nhiệt và nội năng.
+
+- Năng lượng nhiệt: Mọi vật đều được cấu tạo từ các hạt nhỏ bé chuyển động không ngừng. Động năng của các hạt này tạo ra năng lượng nhiệt của vật. 
+- Nhiệt độ và năng lượng nhiệt: Nhiệt độ của vật càng cao thì các hạt cấu tạo nên vật chuyển động càng nhanh và năng lượng nhiệt của vật càng lớn.
+- Nội năng: Tổng động năng và thế năng của tất cả các hạt cấu tạo nên vật gọi là nội năng của vật đó.
+- Cách thay đổi nội năng: Có hai cách chính để làm thay đổi nội năng của một vật là thực hiện công và truyền nhiệt.
+**Nhiệt dung riêng và công thức tính nhiệt lượng**
+- Nhiệt lượng là phần năng lượng nhiệt mà vật nhận thêm hoặc mất đi trong quá trình truyền nhiệt, đơn vị là jun (J); $1\text{ kJ} = 1000\text{ J}$.
+- Nhiệt dung riêng $c$ của một chất cho biết nhiệt lượng cần để $1\text{ kg}$ chất đó tăng thêm $1\ ^\circ\text{C}$, đơn vị J/(kg.K). Nước có $c = 4200\text{ J/(kg.K)}$, nghĩa là cần $4200\text{ J}$ để $1\text{ kg}$ nước nóng thêm $1\ ^\circ\text{C}$.
+- Công thức: $Q = m \cdot c \cdot \Delta t$, với $\Delta t = t_2 - t_1$ (độ tăng nhiệt độ). Cùng nhiệt lượng, vật có nhiệt dung riêng lớn sẽ nóng lên chậm hơn.
+- Nhiệt lượng truyền từ vật nóng sang vật lạnh hơn cho đến khi nhiệt độ hai vật bằng nhau. Các cách truyền nhiệt là dẫn nhiệt, đối lưu và bức xạ.
+
+## Ví dụ
+**Ví dụ 1.** Tính nhiệt lượng cần thiết để làm nóng một vật.
+Bước 1. Xác định khối lượng $m$ của vật và độ biến thiên nhiệt độ $\Delta t$.
+Bước 2. Áp dụng công thức tính nhiệt lượng $Q = m \cdot c \cdot \Delta t$ để tìm kết quả.
+**Ví dụ 2.** Tính nhiệt lượng để đun $2\text{ kg}$ nước từ $20\ ^\circ\text{C}$ lên $50\ ^\circ\text{C}$ ($c = 4200\text{ J/(kg.K)}$).
+Bước 1. $\Delta t = 50 - 20 = 30\ ^\circ\text{C}$.
+Bước 2. $Q = 2 \cdot 4200 \cdot 30 = 252000\text{ J}$.
+
+**Ví dụ 3.** Chà hai tay vào nhau, tay ấm lên. Nội năng thay đổi bằng cách nào?
+Bước 1. Hai tay tác dụng lực và dịch chuyển, nghĩa là có thực hiện công.
+Bước 2. Công làm tăng chuyển động của các hạt nên nội năng và nhiệt độ của tay tăng.
+
+## Dễ nhầm
+- Nhầm lẫn giữa nhiệt độ và năng lượng nhiệt vì vật có nhiệt độ cao hơn chưa chắc đã có năng lượng nhiệt lớn hơn nếu khối lượng nhỏ hơn nhiều.
+
+## Tóm tắt
+- Năng lượng nhiệt liên quan trực tiếp đến chuyển động nhiệt của các hạt.
+- Nội năng là tổng năng lượng của các hạt trong vật.
+- Thực hiện công và truyền nhiệt là hai cách làm thay đổi nội năng.
+
+CÂU HỎI
+1. Đại lượng nào sau đây cho biết mức độ chuyển động nhiệt của các hạt cấu tạo nên vật?
+A. Nội năng
+B. Nhiệt độ
+C. Khối lượng
+D. Thể tích
+2. Tổng động năng và thế năng của tất cả các hạt cấu tạo nên vật được gọi là gì?
+A. Năng lượng toàn phần
+B. Cơ năng của vật
+C. Nhiệt lượng truyền đi
+D. Nội năng của vật
+3. Có mấy cách chính để làm thay đổi nội năng của một vật trong quá trình cơ học và nhiệt học?
+A. Một cách
+B. Hai cách
+C. Ba cách
+D. Bốn cách
+4. Khi em chà xát hai bàn tay vào nhau thì tay ấm lên, hiện tượng này thể hiện sự thay đổi nội năng bằng cách nào?
+A. Truyền nhiệt
+B. Tỏa nhiệt
+C. Thực hiện công
+D. Bay hơi nước
+5. Nhiệt lượng cần để $0,5\text{ kg}$ nước tăng từ $25\ ^\circ\text{C}$ lên $45\ ^\circ\text{C}$ là bao nhiêu ($c = 4200\text{ J/(kg.K)}$)?
+A. $42000\text{ J}$
+B. $210000\text{ J}$
+C. $4200\text{ J}$
+D. $84000\text{ J}$
+6. Nhiệt dung riêng của nước là $4200\text{ J/(kg.K)}$ cho biết điều gì?
+A. Nước sôi ở $4200\ ^\circ\text{C}$
+B. $1\text{ kg}$ nước toả ra $4200\text{ J}$ khi đông đặc
+C. $4200\text{ kg}$ nước chứa $1\text{ J}$
+D. Cần $4200\text{ J}$ để $1\text{ kg}$ nước nóng thêm $1\ ^\circ\text{C}$
+
+### khtn-8-2-lesson-27 (Khoa học tự nhiên 8: Thực hành đo năng lượng nhiệt bằng joulemeter)
+## Mục tiêu
+- Biết cách sử dụng joulemeter và cảm biến nhiệt độ để đo năng lượng nhiệt trong thí nghiệm.
+- Tính toán chính xác năng lượng nhiệt truyền cho nước dựa trên các số liệu thực tế thu được.
+
+## Kiến thức cần nhớ
+Em hãy tưởng tượng mình đang làm nhà khoa học nhỏ để đo xem cần bao nhiêu nhiệt lượng làm ấm nước. Để thực hiện thí nghiệm này, em cần chuẩn bị bộ dụng cụ gồm bình nhiệt lượng kế, joulemeter, cảm biến nhiệt độ, nguồn điện và cân điện tử để cân khối lượng nước.
+
+- Bước một, em cân khối lượng nước cho vào bình nhiệt lượng kế và ghi lại con số này.
+- Bước hai, em nối joulemeter với nguồn điện và bộ phận nung nóng nước đặt trong bình.
+- Bước ba, em đọc nhiệt độ ban đầu của nước trên cảm biến nhiệt độ trước khi bật nguồn.
+- Bước bốn, em bật nguồn điện, theo dõi thời gian và số đo năng lượng nhiệt trên joulemeter cùng nhiệt độ cuối cùng của nước khi kết thúc.
+**Thu thập và xử lí số liệu**
+- Bảng ghi số liệu: khối lượng nước $m$, nhiệt độ đầu $t_1$, nhiệt độ cuối $t_2$, số chỉ joulemeter $E$ (năng lượng cung cấp). Tính $\Delta t = t_2 - t_1$.
+- Nhiệt lượng nước thu vào: $Q = m \cdot c \cdot \Delta t$ với $c = 4200\text{ J/(kg.K)}$. So sánh $Q$ với $E$: thường $Q$ nhỏ hơn $E$ vì một phần năng lượng toả ra bình và môi trường.
+- Hiệu suất sử dụng năng lượng: $H = \frac{Q}{E} \cdot 100\%$.
+- Lưu ý an toàn: cẩn thận với nước nóng và điện; kiểm tra dây điện trước khi bật nguồn; không để dây điện gần nước đổ; khuấy nhẹ để nhiệt độ đều.
+
+## Ví dụ
+**Ví dụ 1.** Tính năng lượng nhiệt cung cấp cho nước khi joulemeter chỉ số liệu $E = 1200\text{ J}$ trong quá trình nung nóng.
+Bước 1. Xác định trực tiếp giá trị năng lượng nhiệt từ màn hình joulemeter là $1200\text{ J}$.
+**Ví dụ 2.** Thí nghiệm: $m = 0,2\text{ kg}$ nước tăng nhiệt độ $10\ ^\circ\text{C}$; joulemeter chỉ $9600\text{ J}$. Tính $Q$ và hiệu suất.
+Bước 1. $Q = 0,2 \cdot 4200 \cdot 10 = 8400\text{ J}$.
+Bước 2. $H = \frac{8400}{9600} \cdot 100\% = 87,5\%$; phần còn lại là năng lượng hao phí ra môi trường.
+
+## Dễ nhầm
+- Quên không ghi lại nhiệt độ ban đầu của nước trước khi bật nguồn điện làm sai lệch kết quả tính toán.
+
+## Tóm tắt
+- Đo năng lượng nhiệt bằng joulemeter giúp em hiểu rõ hơn về sự truyền nhiệt và định luật bảo toàn năng lượng.
+
+CÂU HỎI
+1. Dụng cụ nào dùng để đo trực tiếp năng lượng nhiệt trong bài thực hành này?
+A. Cân điện tử dùng để xác định chính xác khối lượng của nước.
+B. Joulemeter hiển thị số đo năng lượng nhiệt cung cấp cho hệ thống.
+C. Nhiệt kế y tế dùng để đo thân nhiệt của người làm thí nghiệm.
+D. Bình nhiệt lượng kế giữ cho nhiệt độ nước không bị thoát ra ngoài.
+2. Trước khi bật nguồn điện để nung nóng nước, em cần làm gì với cảm biến nhiệt độ?
+A. Đọc và ghi lại giá trị nhiệt độ ban đầu của nước trong bình.
+B. Rút cảm biến ra ngoài để tránh làm hỏng thiết bị đo số liệu.
+C. Đặt cảm biến ở ngoài không khí để đo nhiệt độ phòng học.
+D. Chỉnh lại thông số kỹ thuật của cảm biến về mức số không.
+3. Đại lượng nào sau đây cần được đo bằng cân điện tử trước khi tiến hành thí nghiệm?
+A. Thể tích của không gian phòng thí nghiệm.
+B. Khối lượng của lượng nước cho vào bình.
+C. Thời gian dòng điện chạy qua điện trở.
+D. Nhiệt độ cao nhất mà nước có thể đạt.
+4. Thiết bị nào kết hợp với joulemeter để theo dõi sự thay đổi nhiệt độ của nước trong bình?
+A. Đồng hồ bấm giây đo thời gian.
+B. Cảm biến nhiệt độ gắn với màn hình.
+C. Thước kẻ dài dùng đo mực nước.
+D. Đèn cồn cung cấp ngọn lửa nhỏ.
+5. Trong thí nghiệm đun nước, nhiệt lượng nước thu vào thường nhỏ hơn số chỉ joulemeter. Nguyên nhân chính là gì?
+A. Joulemeter đo sai hoàn toàn
+B. Nước tự sinh ra năng lượng
+C. Một phần năng lượng toả ra bình và môi trường
+D. Khối lượng nước tăng lên
+6. Nước $0,1\text{ kg}$ tăng thêm $5\ ^\circ\text{C}$. Nhiệt lượng nước thu vào là bao nhiêu ($c = 4200\text{ J/(kg.K)}$)?
+A. $420\text{ J}$
+B. $2100\text{ J}$
+C. $4200\text{ J}$
+D. $21000\text{ J}$
+
+### khtn-8-2-lesson-28 (Khoa học tự nhiên 8: Sự truyền nhiệt)
+## Mục tiêu
+- Nêu được ba hình thức truyền nhiệt là dẫn nhiệt, đối lưu và bức xạ nhiệt.
+- Lấy được ví dụ thực tế về sự truyền nhiệt trong đời sống.
+
+## Kiến thức cần nhớ
+Khi em chạm tay vào một chiếc thìa kim loại cắm trong cốc nước nóng, em thấy tay mình nóng lên, đó là hiện tượng truyền nhiệt từ vật này sang vật khác.
+
+- Sự truyền nhiệt là quá trình dịch chuyển năng lượng nhiệt từ vật có nhiệt độ cao hơn sang vật có nhiệt độ thấp hơn.
+- Dẫn nhiệt là hình thức truyền nhiệt chủ yếu ở chất rắn, trong đó nhiệt năng được truyền từ phần này sang phần khác của vật hoặc giữa các vật tiếp xúc nhau.
+- Đối lưu là hình thức truyền nhiệt bằng các dòng chất lỏng hoặc chất khí chuyển động thành dòng, phổ biến ở chất lỏng và chất khí.
+- Bức xạ nhiệt là hình thức truyền nhiệt bằng các tia nhiệt truyền thẳng qua không gian, có thể diễn ra ngay cả trong chân không.
+**Hiệu ứng nhà kính (sự truyền năng lượng)**
+- Mặt Trời bức xạ năng lượng xuống Trái Đất. Phần lớn xuyên qua khí quyển, mặt đất hấp thụ và nóng lên, rồi mặt đất lại bức xạ nhiệt (tia hồng ngoại) lên trời. Các khí nhà kính như $\text{CO}_2$, $\text{CH}_4$, hơi nước giữ lại một phần nhiệt này nên Trái Đất ấm hơn so với khi không có chúng. Đó là hiệu ứng nhà kính tự nhiên, cần thiết cho sự sống.
+- Khi con người đốt nhiều nhiên liệu hoá thạch (than, dầu, khí) và phá rừng, lượng khí nhà kính tăng, giữ thêm nhiều nhiệt làm Trái Đất nóng lên và góp phần gây biến đổi khí hậu. Sơ đồ truyền năng lượng: Mặt Trời $\rightarrow$ (bức xạ) $\rightarrow$ mặt đất $\rightarrow$ (bức xạ nhiệt) $\rightarrow$ khí nhà kính giữ lại $\rightarrow$ khí quyển ấm lên.
+
+**Vật dẫn nhiệt tốt và vật cách nhiệt tốt**
+- Dẫn nhiệt tốt: kim loại như đồng, nhôm, sắt. Nồi, chảo làm bằng kim loại để nhiệt truyền nhanh từ bếp vào thức ăn.
+- Cách nhiệt tốt: nhựa, gỗ, xốp, len, bông, không khí khô đứng yên. Quai nồi bằng nhựa hoặc gỗ không bị nóng tay; áo bông, chăn giữ ấm vì ngăn nhiệt từ cơ thể truyền ra; hộp xốp giữ đá lạnh hoặc thức ăn nóng.
+
+**Vận dụng giải thích**
+- Gió biển: ban ngày đất nóng nhanh hơn biển nên không khí trên đất nóng lên, bay lên, không khí mát từ biển tràn vào đất (gió từ biển vào). Ban đêm đất nguội nhanh hơn biển nên chiều ngược lại.
+- Nhà kính trồng cây: kính cho ánh sáng đi vào nhưng ngăn không khí ấm bay ra ngoài nên nhà giữ được nhiệt.
+- Đổ nước sôi vào cốc thuỷ tinh dày dễ nứt: lớp thuỷ tinh bên trong nóng và nở trước, lớp ngoài chưa kịp nở nên cốc nứt (thuỷ tinh dẫn nhiệt kém).
+- Quả bóng bàn bị bẹp, nhúng nước nóng sẽ phồng lại vì không khí bên trong nở ra.
+
+## Ví dụ
+**Ví dụ 1.** Giải thích vì sao khi bật quạt sưởi ở trong phòng, em đứng ở xa vẫn cảm thấy ấm.
+Bước 1. Xác định hiện tượng tia nhiệt từ bóng đèn của quạt sưởi truyền qua không khí đến cơ thể người mà không cần chất trung gian môi trường truyền nhiệt trực tiếp.
+Bước 2. Kết luận đây là hình thức bức xạ nhiệt.
+**Ví dụ 2.** Vì sao tay cầm của chảo thường làm bằng nhựa hoặc gỗ?
+Bước 1. Đáy chảo bằng kim loại để dẫn nhiệt tốt từ bếp vào thức ăn.
+Bước 2. Tay cầm bằng nhựa hoặc gỗ là vật cách nhiệt tốt nên không truyền nhiệt nhanh vào tay, tránh bỏng.
+
+**Ví dụ 3.** Vì sao nhà kính trồng rau hoa giữ ấm tốt vào mùa lạnh?
+Bước 1. Ánh sáng Mặt Trời xuyên qua kính, làm đất và cây ấm lên.
+Bước 2. Kính ngăn không khí ấm trong nhà đối lưu ra ngoài nên nhiệt được giữ lại.
+
+## Dễ nhầm
+- Nhầm lẫn giữa dẫn nhiệt và đối lưu khi giải thích các hiện tượng truyền nhiệt trong chất lỏng và chất khí.
+
+## Tóm tắt
+- Nhiệt luôn tự truyền từ vật có nhiệt độ cao sang vật có nhiệt độ thấp.
+- Ba hình thức truyền nhiệt chính gồm dẫn nhiệt, đối lưu và bức xạ nhiệt.
+
+CÂU HỎI
+1. Hình thức truyền nhiệt chủ yếu diễn ra ở chất rắn là gì?
+A. Đối lưu bằng cách chuyển động thành dòng của các lớp chất lỏng.
+B. Bức xạ nhiệt bằng cách phát ra các tia nhiệt đi qua không gian.
+C. Dẫn nhiệt từ phần này sang phần khác hoặc qua tiếp xúc trực tiếp.
+D. Truyền nhiệt qua không gian chân không mà không cần vật chất.
+2. Quá trình truyền nhiệt năng từ Mặt Trời tới Trái Đất diễn ra qua hình thức nào?
+A. Dẫn nhiệt qua lớp không khí mỏng bao quanh Trái Đất.
+B. Bức xạ nhiệt truyền thẳng qua khoảng không gian vũ trụ.
+C. Đối lưu tạo thành các dòng không khí nóng đi lên cao.
+D. Truyền nhiệt trực tiếp bằng sự tiếp xúc giữa các vật.
+3. Đun nước trong một cái ấm bằng kim loại đặt trên bếp lửa, hiện tượng nào sau đây không xảy ra?
+A. Dẫn nhiệt từ ngọn lửa qua đáy ấm kim loại làm nước nóng lên.
+B. Đối lưu tạo ra các dòng nước chuyển động đối lưu trong ấm.
+C. Bức xạ nhiệt từ dây tóc bóng đèn truyền thẳng vào trong nước.
+D. Truyền nhiệt làm cho lớp nước ở đáy ấm nóng lên trước tiên.
+4. Phát biểu nào sau đây là đúng khi nói về chiều truyền nhiệt giữa hai vật?
+A. Nhiệt luôn tự truyền từ vật có nhiệt độ thấp sang vật có nhiệt độ cao hơn.
+B. Nhiệt chỉ truyền từ vật có nhiệt độ cao sang vật có nhiệt độ thấp hơn.
+C. Hai vật có cùng nhiệt độ thì vẫn có sự truyền nhiệt qua lại lẫn nhau.
+D. Chiều truyền nhiệt phụ thuộc vào khối lượng của hai vật tiếp xúc.
+5. Khí nào sau đây là khí nhà kính chủ yếu do đốt nhiên liệu hoá thạch thải ra?
+A. $\text{CO}_2$
+B. $\text{O}_2$
+C. $\text{N}_2$
+D. $\text{H}_2$
+6. Vật liệu nào sau đây phù hợp làm áo giữ ấm vì cách nhiệt tốt?
+A. Đồng
+B. Nhôm
+C. Sắt
+D. Bông, len
+
+### khtn-8-2-lesson-29 (Khoa học tự nhiên 8: Sự nở vì nhiệt)
+## Mục tiêu
+- Nêu được hiện tượng nở vì nhiệt của chất rắn, chất lỏng và chất khí.
+- Giải thích được một số hiện tượng thực tế đơn giản về sự nở vì nhiệt.
+
+## Kiến thức cần nhớ
+Khi em đun nóng một thanh đồng, em có thấy nó dài ra một chút không? Sự tăng thể tích của vật khi nóng lên gọi là sự nở vì nhiệt. Chất rắn, chất lỏng và chất khí đều nở ra khi nóng lên và co lại khi lạnh đi.
+
+- Chất rắn nở vì nhiệt ít nhất, chất khí nở vì nhiệt nhiều nhất.
+- Các chất khí khác nhau nở vì nhiệt giống nhau.
+- Chất rắn và chất lỏng khác nhau thì nở vì nhiệt khác nhau.
+**Thí nghiệm về sự nở vì nhiệt**
+- Quả cầu và vòng: quả cầu kim loại vừa lọt qua vòng kim loại. Nung nóng quả cầu thì không lọt qua vòng; để nguội hoặc nhúng nước lạnh thì lại lọt. Kết luận: chất rắn nở khi nóng, co khi lạnh. Lưu ý: dùng kẹp, tránh bỏng.
+- Băng kép: ghép chặt hai thanh kim loại khác nhau (đồng và sắt) cùng kích thước. Khi nung nóng, băng kép cong về phía thanh nở ít hơn (sắt) vì đồng nở vì nhiệt nhiều hơn sắt. Kết luận: các chất rắn khác nhau nở vì nhiệt khác nhau.
+- Nước và dầu: hai bình giống nhau, một đựng nước, một đựng dầu ăn, cùng thể tích, mỗi bình có ống thuỷ tinh nhỏ cắm xuyên nút. Đặt cả hai vào chậu nước nóng: mực chất lỏng trong ống dâng lên; ống ở bình dầu dâng cao hơn. Kết luận: chất lỏng khác nhau nở vì nhiệt khác nhau.
+
+**Công dụng và tác hại của sự nở vì nhiệt**
+- Có ích: nhiệt kế dùng chất lỏng nở khi nóng; băng kép dùng trong rơ le nhiệt (bàn là, ấm điện tự ngắt) vì khi nóng nó cong và ngắt mạch.
+- Tác hại và cách phòng: đường ray tàu hoả phải để khe hở ở chỗ nối, cầu có khe giãn nở để mùa nóng không bị cong vênh; dây điện treo ngoài trời mùa nóng bị võng xuống vì nở dài; ống nước, ống dẫn dài phải có đoạn uốn cong.
+
+## Ví dụ
+**Ví dụ 1.** Giải thích vì sao các ống dẫn nước bằng kim loại dài thường được đặt có các đoạn uốn cong hình vòng cung ở một số chỗ.
+Bước 1. Nhận biết khi trời nắng nóng, nhiệt độ tăng làm cho ống dẫn nước bằng kim loại nở dài ra.
+Bước 2. Các đoạn uốn cong giúp ống có không gian co giãn an toàn, tránh làm gãy hỏng đường ống.
+**Ví dụ 2.** Vì sao đường ray tàu hoả phải để khe hở giữa hai thanh ray?
+Bước 1. Vào ngày nắng nóng, thanh ray nở dài ra.
+Bước 2. Nếu không có khe hở, các thanh ray ép vào nhau, bị cong vênh, nguy hiểm khi tàu chạy; khe hở cho phép ray nở ra an toàn.
+
+**Ví dụ 3.** Vì sao băng kép đồng và sắt cong khi nung nóng?
+Bước 1. Hai thanh có cùng nhiệt độ nhưng đồng nở nhiều hơn sắt.
+Bước 2. Thanh nở nhiều dài hơn nên nằm ở phía ngoài chỗ cong, băng kép cong về phía thanh sắt.
+
+## Dễ nhầm
+- Nhầm lẫn mức độ nở vì nhiệt giữa các chất. Chất khí nở nhiều nhất, rồi đến chất lỏng, cuối cùng là chất rắn nở ít nhất.
+
+## Tóm tắt
+- Chất rắn, lỏng, khí đều nở ra khi nóng và co lại khi lạnh.
+- Chất khí nở vì nhiệt nhiều hơn chất lỏng và chất rắn.
+
+CÂU HỎI
+1. Khi nung nóng một khối chất lỏng thì thể tích của khối chất lỏng đó sẽ thay đổi như thế nào?
+A. Thể tích của khối chất lỏng đó sẽ tăng lên do hiện tượng nở vì nhiệt.
+B. Thể tích của khối chất lỏng đó sẽ giảm đi vì các phân tử co lại gần nhau.
+C. Thể tích của khối chất lỏng đó hoàn toàn không thay đổi trong mọi trường hợp.
+D. Thể tích của khối chất lỏng đó lúc đầu tăng nhưng sau đó sẽ giảm mạnh mẽ.
+2. Phát biểu nào sau đây là đúng khi so sánh sự nở vì nhiệt của các chất khác nhau?
+A. Chất rắn nở vì nhiệt nhiều hơn chất lỏng và chất khí trong cùng điều kiện.
+B. Chất khí nở vì nhiệt nhiều hơn chất lỏng và chất rắn khi tăng cùng nhiệt độ.
+C. Chất lỏng nở vì nhiệt nhiều nhất so với chất rắn và cả chất khí xung quanh.
+D. Các chất rắn, lỏng, khí khác nhau đều nở vì nhiệt hoàn toàn giống nhau.
+3. Hiện tượng nào sau đây ứng dụng sự nở vì nhiệt của chất khí trong đời sống hằng ngày?
+A. Quả bóng bàn bị móp thả vào nước nóng có thể phồng tròn trở lại như cũ.
+B. Thanh ray tàu hỏa phải để một khoảng hở nhỏ ở các mối nối giữa hai thanh.
+C. Đổ nước sôi vào cốc thủy tinh dày dễ làm cho cốc thủy tinh bị nứt vỡ.
+D. Nhiệt kế y tế dùng để đo nhiệt độ cơ thể người nở ra khi gặp nhiệt độ cao.
+4. Vì sao người ta không nên đổ nước thật đầy vào ấm khi đun nước trên bếp lửa?
+A. Nước sẽ bay hơi nhanh hơn làm cho lượng nước trong ấm cạn đi rất nhanh.
+B. Nước trong ấm sẽ không thể sôi lên được vì nhiệt lượng bị truyền ra ngoài.
+C. Nước nóng lên sẽ nở ra và tràn qua miệng ấm gây mất an toàn điện nước.
+D. Ấm đun nước bằng kim loại sẽ bị co lại khi gặp nhiệt độ cao từ ngọn lửa.
+5. Hiện tượng nào cho thấy các chất rắn khác nhau nở vì nhiệt khác nhau?
+A. Quả bóng bàn bẹp phồng lại trong nước nóng
+B. Băng kép đồng sắt cong khi nung nóng
+C. Nước đá tan chảy
+D. Nước bay hơi
+6. Ứng dụng nào sau đây dựa trên sự nở vì nhiệt của chất lỏng?
+A. Rơ le nhiệt dùng băng kép
+B. Nhiệt kế thuỷ ngân hoặc nhiệt kế rượu
+C. Khe hở đường ray
+D. Chốt thanh cầu
+
+### khtn-8-2-lesson-30 (Khoa học tự nhiên 8: Khái quát về cơ thể người)
+## Mục tiêu
+- Nêu được cấu trúc bao quát và các cơ quan chính trong cơ thể người.
+- Kể tên được các hệ cơ quan chính và chức năng khái quát của chúng.
+
+## Kiến thức cần nhớ
+Em thấy cơ thể mình thật kỳ diệu phải không nào, hãy cùng khám phá cấu trúc bên trong nhé. Cơ thể người được cấu tạo từ hàng nghìn tỉ tế bào, tập hợp thành mô, cơ quan, hệ cơ quan và cơ thể hoàn chỉnh. 
+- Cấu trúc cơ thể: Gồm bốn phần chính là đầu, cổ, thân và hai đôi chi. Khoang ngực và khoang bụng ngăn cách nhau bởi cơ hoành.
+- Các hệ cơ quan: Gồm hệ vận động, hệ tiêu hóa, hệ tuần hoàn, hệ hô hấp, hệ bài tiết, hệ thần kinh, hệ nội tiết, hệ sinh dục và da. Mỗi hệ có cơ quan chủ đạo đảm nhận chức năng riêng nhưng phối hợp nhịp nhàng nhờ hệ thần kinh và thể dịch.
+- Chức năng chung: Duy trì sự sống, trao đổi chất với môi trường và thích nghi với điều kiện sống thay đổi.
+**Cơ quan chính và vai trò của từng hệ cơ quan**
+- Hệ vận động (xương, cơ): nâng đỡ, bảo vệ nội quan và giúp cơ thể vận động.
+- Hệ tiêu hoá (miệng, thực quản, dạ dày, ruột, gan, tuỵ): biến đổi thức ăn thành chất dinh dưỡng, hấp thụ và thải bã.
+- Hệ tuần hoàn (tim, mạch máu): vận chuyển máu mang oxygen và chất dinh dưỡng tới tế bào, mang chất thải đi.
+- Hệ hô hấp (mũi, khí quản, phế quản, phổi): lấy $\text{O}_2$ vào, thải $\text{CO}_2$ ra.
+- Hệ bài tiết (thận, ống dẫn nước tiểu, bàng quang, ống đái): lọc máu, tạo và thải nước tiểu; da và phổi cũng tham gia thải một số chất.
+- Hệ thần kinh (não, tuỷ sống, dây thần kinh): tiếp nhận, xử lí thông tin, điều khiển hoạt động của cơ thể.
+- Hệ nội tiết (các tuyến như tuyến yên, tuyến giáp, tuyến tuỵ...): tiết hormone điều hoà hoạt động của cơ thể.
+- Hệ sinh dục: sinh sản duy trì nòi giống.
+- Da: bảo vệ cơ thể, cảm giác, điều hoà thân nhiệt, bài tiết mồ hôi.
+- Sự phối hợp: ví dụ khi chạy, hệ thần kinh ra lệnh cho cơ co, hệ hô hấp và tuần hoàn tăng cung cấp $\text{O}_2$, hệ tiêu hoá cung cấp năng lượng, da toả mồ hôi để giảm nhiệt.
+
+## Ví dụ
+**Ví dụ 1.** Xác định vị trí của dạ dày trong các khoang cơ thể người.
+Bước 1. Nhớ lại cấu trúc các khoang cơ thể gồm khoang ngực và khoang bụng.
+Bước 2. Xác định dạ dày nằm ở phần trên của khoang bụng, ngay dưới cơ hoành.
+
+**Ví dụ 2.** Kể tên hai hệ cơ quan tham gia trực tiếp vào quá trình trao đổi chất của cơ thể.
+Bước 1. Xác định hệ cơ quan lấy chất dinh dưỡng và khí oxy là hệ tiêu hóa và hệ hô hấp.
+Bước 2. Xác định hệ cơ quan thải chất cặn bã là hệ bài tiết và hệ tuần hoàn.
+**Ví dụ 3.** Cho các cơ quan: phổi, thận, dạ dày, tim. Xếp vào từng hệ cơ quan.
+Bước 1. Phổi thuộc hệ hô hấp; thận thuộc hệ bài tiết.
+Bước 2. Dạ dày thuộc hệ tiêu hoá; tim thuộc hệ tuần hoàn.
+
+## Dễ nhầm
+- Nhầm lẫn giữa cơ quan và hệ cơ quan; hệ cơ quan là tập hợp nhiều cơ quan cùng phối hợp thực hiện một chức năng sống.
+
+## Tóm tắt
+- Cơ thể người gồm bốn phần chính: đầu, cổ, thân, chi và chứa các hệ cơ quan.
+- Có nhiều hệ cơ quan phối hợp hoạt động giúp cơ thể tồn tại và phát triển.
+
+CÂU HỎI
+1. Khoang ngực và khoang bụng của cơ thể người được ngăn cách trực tiếp bởi bộ phận nào?
+A. Xương ức
+B. Cơ hoành
+C. Xương sườn
+D. Cột sống
+2. Hệ cơ quan nào dưới đây chịu trách nhiệm chính trong việc vận chuyển chất dinh dưỡng đến các tế bào?
+A. Hệ hô hấp
+B. Hệ bài tiết
+C. Hệ tuần hoàn
+D. Hệ tiêu hóa
+3. Tập hợp nhiều cơ quan cùng phối hợp hoạt động để thực hiện một chức năng nhất định trong cơ thể được gọi là gì?
+A. Hệ cơ quan
+B. Tế bào
+C. Mô
+D. Cơ thể
+4. Phần nào sau đây không thuộc các phần chính của cơ thể người theo cấu trúc giải phẫu học cơ bản?
+A. Đầu
+B. Cổ
+C. Thân
+D. Cánh
+5. Cơ quan nào sau đây thuộc hệ bài tiết?
+A. Dạ dày
+B. Phổi
+C. Tim
+D. Thận
+6. Hệ cơ quan nào tiếp nhận, xử lí thông tin và điều khiển, phối hợp hoạt động của cơ thể?
+A. Hệ tiêu hoá
+B. Hệ thần kinh
+C. Hệ vận động
+D. Hệ hô hấp
+
+### khtn-8-2-lesson-31 (Khoa học tự nhiên 8: Hệ vận động ở người)
+## Mục tiêu
+- Nêu được cấu tạo và chức năng của hệ vận động ở người.
+- Trình bày được một số bệnh, tật về hệ vận động và cách phòng tránh.
+
+## Kiến thức cần nhớ
+Hôm nay em tham gia môn thể thao ở trường và tự hỏi vì sao cơ thể mình lại có thể chạy nhảy linh hoạt như vậy. Hệ vận động ở người chính là khung đỡ và là bộ phận giúp cơ thể di chuyển dễ dàng.
+- Hệ vận động bao gồm bộ xương và hệ cơ, phối hợp nhịp nhàng với nhau để thực hiện mọi cử động.
+- Bộ xương được chia thành ba phần chính là xương đầu, xương thân và xương chi, có chức năng tạo khung nâng đỡ, bảo vệ nội quan và là nơi bám của cơ.
+- Khớp xương là điểm nối giữa các xương, gồm khớp động giúp cử động linh hoạt, khớp bán động cử động hạn chế và khớp bất động không cử động được.
+- Hệ cơ gồm cơ vân, cơ trơn và cơ tim, trong đó cơ vân bám vào xương tham gia vào hoạt động co duỗi.
+- Khi cơ co hoặc duỗi, cơ sẽ kéo xương chuyển động tạo nên các động tác của cơ thể.
+- Để hệ vận động khỏe mạnh, em cần rèn luyện thể thao đều đặn, ngồi đúng tư thế và ăn uống đủ chất dinh dưỡng, đặc biệt là bổ sung canxi và vitamin D.
+**Cấu tạo xương và cơ, liên hệ chức năng**
+- Xương chính: xương sọ, xương cột sống, xương sườn, xương ức, xương đòn, xương vai, xương cánh tay, xương cẳng tay, xương bàn tay, xương chậu, xương đùi, xương cẳng chân, xương bàn chân.
+- Xương dài có đầu xương (mô xương xốp, bọc sụn giúp giảm ma sát ở khớp) và thân xương (có màng xương, mô xương cứng, bên trong là khoang xương chứa tuỷ). Cấu trúc ống và các ô xốp giúp xương vừa nhẹ vừa chịu lực tốt.
+- Cơ vân: bắp cơ gồm nhiều bó cơ, mỗi bó có nhiều sợi cơ; hai đầu bắp cơ có gân bám vào xương.
+- Thành phần hoá học của xương: chất hữu cơ làm xương mềm dẻo, chất vô cơ (chủ yếu muối calcium) làm xương cứng rắn, chịu lực. Trẻ em nhiều chất hữu cơ nên xương mềm dẻo nhưng dễ cong vẹo; người già mất dần chất, xương giòn dễ gãy.
+- Cơ co tạo lực kéo xương quanh khớp. Cơ chỉ co rồi trở lại chứ không tự đẩy xương, nên các cơ làm việc theo cặp đối kháng (cơ nhị đầu co thì cơ tam đầu giãn và ngược lại). Khi gập khuỷu tay, xương cẳng tay hoạt động như một đòn bẩy: điểm tựa là khớp khuỷu, lực cơ tác dụng ở gần khớp, vật cầm ở bàn tay.
+
+**Bệnh, tật của hệ vận động**
+- Cong vẹo cột sống: do ngồi học sai tư thế, mang cặp quá nặng một bên. Phòng: ngồi thẳng lưng, bàn ghế phù hợp, đeo cặp hai quai, vận động đều.
+- Còi xương ở trẻ do thiếu vitamin D, canxi: xương yếu, dễ biến dạng.
+- Gãy xương: do chấn thương, va đập mạnh. Phòng: đội mũ bảo hiểm, tuân thủ an toàn khi chơi thể thao, giao thông.
+- Loãng xương: mật độ xương giảm, xương xốp giòn dễ gãy. Nguyên nhân: thiếu canxi và vitamin D, tuổi cao, ít vận động. Phòng: ăn đủ canxi (sữa, cá nhỏ ăn cả xương, tôm, rau xanh), tắm nắng sáng sớm vừa phải, tập thể dục đều, hạn chế rượu và thuốc lá.
+
+**Luyện tập thể dục thể thao**
+- Ý nghĩa: giúp xương, cơ phát triển, tim phổi khoẻ, tinh thần tốt, phòng bệnh. Khuyến nghị của Tổ chức Y tế Thế giới: trẻ em, thanh thiếu niên nên vận động thể chất ít nhất khoảng $60$ phút mỗi ngày.
+- Nguyên tắc: thường xuyên, vừa sức, tăng dần cường độ, khởi động trước và thả lỏng sau tập, chọn môn phù hợp lứa tuổi và sức khoẻ, uống đủ nước, ăn uống đủ chất.
+- Đề xuất chế độ cho bản thân: nêu mục tiêu, chọn môn (chạy, bơi, cầu lông...), lịch tập theo tuần, thời gian mỗi buổi, theo dõi cảm giác cơ thể và điều chỉnh.
+
+**Sơ cứu khi gãy xương và tuyên truyền**
+- Gọi người lớn, gọi cấp cứu; không di chuyển nạn nhân nếu nghi gãy cột sống hoặc đau nhiều. Nếu chảy máu, cầm máu trước.
+- Cố định chỗ gãy: dùng nẹp (thanh gỗ, tre, bìa cứng) đặt dọc hai bên, dài hơn hai khớp gần chỗ gãy, lót vải mềm, buộc cố định không quá chặt. Không cố nắn lại xương. Rồi đưa nạn nhân đến cơ sở y tế.
+- Băng bó: dùng băng cuộn quấn đều, từ dưới lên, vừa chặt để không tuột nhưng không làm tím tái đầu chi.
+- Tuyên truyền sức khoẻ học đường: làm áp phích, thuyết trình về tư thế ngồi học, cặp sách, thể dục giữa giờ; điều tra bệnh tật vận động bằng phiếu hỏi và quan sát tư thế các bạn.
+
+## Ví dụ
+**Ví dụ 1.** Khi em gập cẳng tay lại phía sát bả vai, hiện tượng gì xảy ra với cơ bắp ở cánh tay.
+Bước 1. Cơ nhị đầu ở mặt trước cánh tay co lại ngắn và to ra.
+Bước 2. Cơ tam đầu ở mặt sau cánh tay duỗi ra, kéo theo xương cẳng tay chuyển động về phía trước.
+
+**Ví dụ 2.** Phân loại các khớp xương dựa theo biên độ cử động của chúng trong cơ thể người.
+Bước 1. Xác định vị trí và tính chất của khớp hộp sọ là khớp bất động.
+Bước 2. Xác định các khớp ở chi như khớp gối, khớp khuỷu tay là khớp động, còn khớp giữa các đốt sống là khớp bán động.
+**Ví dụ 3.** Một bạn học hay ngồi nghiêng người, đeo cặp một bên vai. Bạn có thể gặp nguy cơ gì và cần làm gì?
+Bước 1. Nguy cơ cong vẹo cột sống do cột sống chịu lực lệch kéo dài khi còn đang phát triển.
+Bước 2. Cần ngồi thẳng lưng, bàn ghế vừa tầm, đeo cặp hai quai, giảm bớt sách vở nặng và tập thể dục đều đặn.
+
+## Dễ nhầm
+- Nhầm lẫn giữa chức năng của khớp động và khớp bán động trong việc tạo ra biên độ cử động của cơ thể.
+- Quên mất vai trò phối hợp giữa xương và cơ khi thực hiện một động tác cử động đơn giản hàng ngày.
+
+## Tóm tắt
+- Hệ vận động gồm bộ xương và hệ cơ giúp cơ thể nâng đỡ và di chuyển.
+- Xương kết nối với nhau qua các khớp tạo thành khung vững chắc.
+- Cơ co duỗi làm xương chuyển động theo ý muốn.
+- Cần chăm sóc hệ vận động bằng dinh dưỡng và vận động hợp lý.
+
+CÂU HỎI
+1. Bộ phận nào sau đây thuộc về phần xương thân của cơ thể người?
+A. Xương sọ và xương mặt
+B. Xương cột sống và lồng ngực
+C. Xương đùi và xương cẳng chân
+D. Xương cánh tay và xương bàn tay
+2. Loại khớp nào dưới đây cho phép các xương cử động linh hoạt nhất ở người?
+A. Khớp động
+B. Khớp bán động
+C. Khớp bất động
+D. Khớp cố định
+3. Khi một cơ ở cánh tay co lại thì hiện tượng trực tiếp xảy ra đối với xương mà nó bám vào là gì?
+A. Xương sẽ dài ra thêm
+B. Xương sẽ bị gãy hoặc nứt
+C. Xương sẽ di chuyển theo cơ
+D. Xương sẽ đứng yên bất động
+4. Biện pháp nào sau đây giúp phòng tránh các bệnh và tật về hệ vận động hiệu quả nhất?
+A. Ngồi học một tư thế lâu ngày
+B. Mang vác vật nặng quá sức mình
+C. Rèn luyện thể lực và ăn uống đủ chất
+D. Hạn chế tối đa việc đi lại hàng ngày
+5. Nguyên nhân nào sau đây dễ dẫn đến loãng xương?
+A. Ăn nhiều rau xanh
+B. Vận động đều đặn
+C. Uống đủ nước
+D. Thiếu canxi, vitamin D và ít vận động
+6. Khi sơ cứu người bị gãy xương cẳng tay, việc làm nào sau đây là đúng?
+A. Cố nắn thẳng xương ngay tại chỗ
+B. Dùng nẹp cố định chỗ gãy rồi đưa đến cơ sở y tế
+C. Bắt nạn nhân cử động mạnh để kiểm tra
+D. Xoa dầu nóng thật mạnh vào chỗ gãy
+
+### khtn-8-2-lesson-32 (Khoa học tự nhiên 8: Dinh dưỡng và tiêu hoá ở người)
+## Mục tiêu
+- Nêu được vai trò của chất dinh dưỡng và quá trình tiêu hoá ở người.
+- Mô tả sơ lược cấu trúc và chức năng của các cơ quan trong ống tiêu hoá.
+
+## Kiến thức cần nhớ
+Em hãy nhớ lại cảm giác đói bụng sau giờ thể dục, lúc đó cơ thể em đang cần năng lượng từ thức ăn đấy. Bài học hôm nay giúp em hiểu thức ăn đi vào cơ thể và được xử lý thế nào để nuôi sống chúng ta.
+
+- Dinh dưỡng là quá trình thu nhận, biến đổi và sử dụng chất dinh dưỡng để duy trì sự sống. Các chất cần thiết gồm carbohydrate, lipid, protein, vitamin, khoáng chất và nước.
+- Tiêu hoá là quá trình biến đổi thức ăn thành các chất dinh dưỡng đơn giản mà cơ thể hấp thụ được qua thành ruột.
+- Ống tiêu hoá ở người đi từ miệng qua thực quản, dạ dày, ruột non, ruột già đến hậu môn, kết hợp với các tuyến tiêu hoá như tuyến nước bọt, gan, tụy.
+- Ruột non là nơi diễn ra phần lớn quá trình tiêu hóa và hấp thụ chất dinh dưỡng vào máu.
+- Để hệ tiêu hoá khoẻ mạnh, em cần ăn uống điều độ, nhai kĩ, không chạy nhảy ngay sau khi ăn và uống đủ nước mỗi ngày.
+**Chức năng cụ thể của các cơ quan**
+- Miệng: răng nghiền thức ăn, nước bọt chứa enzyme biến đổi một phần tinh bột chín thành đường. Thực quản: đẩy thức ăn xuống dạ dày bằng co bóp.
+- Dạ dày: co bóp trộn thức ăn, dịch vị (có HCl và enzyme) biến đổi protein. Gan: tiết dịch mật hỗ trợ tiêu hoá lipid, còn có vai trò khử độc. Tuỵ: tiết dịch tuỵ chứa enzyme tiêu hoá tinh bột, protein và lipid, đồng thời tiết hormone insulin.
+- Ruột non: nhận dịch mật, dịch tuỵ, dịch ruột để hoàn tất tiêu hoá và hấp thụ chất dinh dưỡng vào máu. Ruột già: hấp thụ nước, tạo và thải phân.
+- Sự phối hợp: tiêu hoá cơ học (nhai, co bóp) và tiêu hoá hoá học (enzyme) diễn ra nối tiếp từ miệng đến ruột non.
+
+**Dinh dưỡng theo độ tuổi**
+- Trẻ em: cần nhiều protein, canxi để lớn và phát triển xương. Thanh thiếu niên: tăng trưởng nhanh nên cần nhiều năng lượng, protein, sắt, canxi. Người lớn: ăn cân đối theo mức lao động. Người già: giảm bớt năng lượng, ít mỡ và muối, đủ canxi, thức ăn mềm dễ tiêu, nhiều rau.
+- Nguyên tắc lập khẩu phần: đủ năng lượng; đủ các nhóm chất (carbohydrate, protein, lipid, vitamin, khoáng, nước, chất xơ); cân đối; đa dạng thực phẩm; phù hợp tuổi và hoạt động.
+- Tháp dinh dưỡng: tầng đáy ăn nhiều nhất (cơm, bánh mì, ngũ cốc, rau củ quả); tầng giữa vừa phải (thịt, cá, trứng, sữa, đậu); tầng đỉnh ăn ít (dầu mỡ, đường, muối). Ví dụ thực đơn một ngày: sáng bánh mì trứng và sữa; trưa cơm, cá kho, rau muống luộc, canh bí, chuối; tối cơm, thịt gà, đậu phụ, canh rau, cam.
+
+**Bệnh đường tiêu hoá và cách phòng**
+- Sâu răng, viêm lợi (do vi khuẩn, ăn nhiều đường, ít vệ sinh răng miệng): đánh răng sau ăn và trước ngủ, hạn chế đồ ngọt.
+- Viêm loét dạ dày: thường do vi khuẩn H. pylori, ăn uống không điều độ, căng thẳng kéo dài. Ăn đúng giờ, hạn chế rượu, đồ quá cay, đi khám khi đau thượng vị dai dẳng.
+- Tiêu chảy, giun sán: do nước, thức ăn bẩn, tay bẩn. Ăn chín uống sôi, rửa tay trước khi ăn và sau khi đi vệ sinh, rửa rau kĩ.
+
+**An toàn thực phẩm**
+- An toàn thực phẩm: thực phẩm không chứa tác nhân gây hại cho sức khoẻ. Vệ sinh thực phẩm: các điều kiện, biện pháp giữ thực phẩm sạch từ khâu sản xuất đến khi ăn.
+- Nguyên nhân ngộ độc: vi sinh vật (vi khuẩn như Salmonella), hoá chất (dư lượng thuốc bảo vệ thực vật, chất cấm), độc tố tự nhiên (nấm độc, cá nóc, khoai tây mọc mầm). Thực phẩm dễ mất an toàn: thịt cá sống để ngoài lâu, thức ăn thừa, đồ hộp phồng, rau không rõ nguồn gốc.
+- Bảo quản, chế biến: rửa tay, tách thực phẩm sống và chín, nấu chín kĩ, bảo quản lạnh đúng cách, dùng nước sạch. Thực phẩm mất an toàn gây ngộ độc, tiêu chảy, thương hàn, giun sán. Khi nghi ngộ độc (đau bụng, nôn, tiêu chảy) cần ngừng ăn, báo người lớn và đến cơ sở y tế.
+- Đọc nhãn: tên sản phẩm, thành phần (xếp từ nhiều đến ít), giá trị dinh dưỡng, phụ gia, ngày sản xuất và hạn dùng, hướng dẫn bảo quản, nơi sản xuất. Chọn sản phẩm bao bì nguyên vẹn, còn hạn.
+
+**Dự án điều tra vệ sinh an toàn thực phẩm**
+- Các bước: xác định mục tiêu; lập phiếu hỏi (ví dụ thói quen rửa tay, ăn quà vặt, số lần bị tiêu chảy); chọn mẫu (một lớp hoặc khối); thu thập; xử lí số liệu (đếm, tính phần trăm, lập bảng, biểu đồ); báo cáo và đề xuất biện pháp.
+
+## Ví dụ
+**Ví dụ 1.** Tính khối lượng protein cần thiết cho một học sinh nặng $40\text{ kg}$, giả sử nhu cầu là $1,2\text{ g}$ protein cho mỗi kg khối lượng cơ thể trong một ngày.
+Bước 1. Lấy khối lượng cơ thể nhân với định mức protein theo quy đổi $40 \times 1,2 = 48\text{ g}$.
+Bước 2. Kết luận học sinh đó cần khoảng $48\text{ g}$ protein mỗi ngày.
+
+**Ví dụ 2.** Xác định cơ quan chính hấp thụ chất dinh dưỡng trong ống tiêu hoá.
+Bước 1. Nhớ lại chức năng các đoạn ruột và dạ dày trong cơ thể.
+Bước 2. Xác định ruột non có bề mặt hấp thụ rất lớn nhờ các lông ruột nên là nơi hấp thụ chính.
+**Ví dụ 3.** Khảo sát $45$ bạn, có $36$ bạn rửa tay trước khi ăn. Tính tỉ lệ.
+Bước 1. Tỉ lệ $= \frac{36}{45}$.
+Bước 2. $\frac{36}{45} \cdot 100\% = 80\%$, vậy $80\%$ số bạn có thói quen rửa tay trước khi ăn.
+
+**Ví dụ 4.** Nhãn bánh ghi hạn dùng đã qua một tuần, gói còn nguyên. Có nên ăn?
+Bước 1. Hạn dùng là mốc nhà sản xuất bảo đảm chất lượng, an toàn.
+Bước 2. Quá hạn nên không dùng dù bao bì còn nguyên.
+
+## Dễ nhầm
+- Nhầm lẫn giữa ruột non là nơi hấp thụ chất dinh dưỡng chính với dạ dày chỉ là nơi tiêu hoá một phần protein.
+- Quên mất vai trò hỗ trợ tiêu hoá dịch mật của gan và dịch tụy của tuyến tụy dù chúng không nằm trực tiếp trong ống tiêu hoá.
+
+## Tóm tắt
+- Thức ăn cung cấp chất dinh dưỡng và năng lượng cho cơ thể qua quá trình tiêu hoá.
+- Ống tiêu hoá gồm miệng, thực quản, dạ dày, ruột non, ruột già và hậu môn.
+- Ruột non là cơ quan quan trọng nhất trong việc tiêu hoá và hấp thụ chất dinh dưỡng.
+
+CÂU HỎI
+1. Cơ quan nào sau đây thuộc ống tiêu hoá ở người?
+A. Gan
+B. Tuyến tụy
+C. Dạ dày
+D. Tuyến nước bọt
+2. Quá trình biến đổi thức ăn thành các chất dinh dưỡng mà cơ thể hấp thụ được gọi là gì?
+A. Tiêu hoá
+B. Hô hấp
+C. Tuần hoàn
+D. Bài tiết
+3. Chất dinh dưỡng chủ yếu được hấp thụ ở cơ quan nào?
+A. Thực quản
+B. Dạ dày
+C. Ruột non
+D. Ruột già
+4. Tuyến tiêu hoá nào sau đây không nằm trong ống tiêu hoá nhưng tiết dịch đổ vào ruột non?
+A. Tuyến vị
+B. Tuyến ruột
+C. Tuyến nước bọt
+D. Tuyến tụy
+5. Cơ quan nào tiết dịch mật hỗ trợ tiêu hoá lipid?
+A. Dạ dày
+B. Gan
+C. Ruột già
+D. Thực quản
+6. Để phòng tiêu chảy và giun sán, việc làm nào sau đây là đúng?
+A. Ăn chín, uống nước đun sôi và rửa tay sạch
+B. Ăn rau sống không rửa
+C. Uống nước lã
+D. Dùng chung dao thớt cho thịt sống và thức ăn chín
+
+### khtn-8-2-lesson-33 (Khoa học tự nhiên 8: Máu và hệ tuần hoàn của cơ thể người)
+## Mục tiêu
+- Nêu được thành phần cấu tạo của máu và chức năng chính của máu trong cơ thể người.
+- Trình bày được cấu tạo và chức năng của hệ tuần hoàn, đường đi của máu qua các vòng tuần hoàn.
+
+## Kiến thức cần nhớ
+Hôm nay em sẽ tìm hiểu về dòng chảy nuôi dưỡng cơ thể, giống như hệ thống giao thông vận chuyển hàng hóa đến mọi nơi. Máu và hệ tuần hoàn đóng vai trò quan trọng trong việc vận chuyển chất dinh dưỡng, khí và chất thải.
+
+- Máu gồm huyết tương (lỏng, chở chất dinh dưỡng và chất thải) và các tế bào máu (hồng cầu vận chuyển khí $O_2$ và $CO_2$, bạch cầu bảo vệ cơ thể, tiểu cầu giúp đông máu).
+- Hệ tuần hoàn gồm tim và hệ thống mạch máu gồm động mạch, mao mạch và tĩnh mạch.
+- Tim có cấu tạo 4 ngăn gồm tâm nhĩ phải, tâm nhĩ trái, tâm thất phải và tâm thất trái.
+- Vòng tuần hoàn nhỏ đưa máu qua phổi để trao đổi khí, còn vòng tuần hoàn lớn đưa máu đi nuôi toàn bộ cơ thể.
+**Chức năng ba loại mạch và chu kì tim**
+- Động mạch: thành dày, đàn hồi, dẫn máu từ tim đi đến cơ quan, áp lực cao. Tĩnh mạch: thành mỏng hơn, dẫn máu từ cơ quan về tim; tĩnh mạch ở chi có van một chiều chống máu chảy ngược. Mao mạch: thành rất mỏng (một lớp tế bào), nối động mạch và tĩnh mạch, là nơi trao đổi khí và chất dinh dưỡng với tế bào.
+- Chu kì tim ở người lớn khi nghỉ khoảng $0,8\text{ s}$: tâm nhĩ co khoảng $0,1\text{ s}$, tâm thất co khoảng $0,3\text{ s}$, giãn chung khoảng $0,4\text{ s}$. Các phần phối hợp nhịp nhàng giúp máu chảy theo một chiều.
+
+**Nhóm máu và truyền máu**
+- Hệ nhóm máu ABO có bốn nhóm: A, B, AB, O, xác định dựa vào kháng nguyên trên hồng cầu (A có kháng nguyên A; B có kháng nguyên B; AB có cả hai; O không có). Trong huyết tương có kháng thể tương ứng: nhóm A có kháng thể chống B, nhóm B có kháng thể chống A, nhóm O có cả hai, nhóm AB không có.
+- Nếu truyền nhầm nhóm, kháng thể của người nhận làm hồng cầu bị dính lại, nguy hiểm đến tính mạng. Nguyên tắc: xét nghiệm nhóm máu trước khi truyền, ưu tiên truyền cùng nhóm, chỉ truyền khác nhóm khi bác sĩ chỉ định và đã thử hoà hợp.
+- Hiến máu nhân đạo: người khoẻ mạnh, đủ tuổi theo quy định hiến một lượng máu nhất định để cứu người bệnh cần máu; cơ thể sẽ tự tạo lại máu. Học sinh có thể tham gia tuyên truyền.
+
+**Miễn dịch, kháng nguyên, kháng thể, vaccine**
+- Miễn dịch là khả năng cơ thể nhận biết và chống lại tác nhân gây bệnh. Kháng nguyên là chất lạ (vi khuẩn, virus, độc tố...) kích thích cơ thể tạo ra kháng thể. Kháng thể là protein do bạch cầu (tế bào lympho B) tiết ra, kết hợp đặc hiệu với kháng nguyên để vô hiệu hoá.
+- Cơ chế: bạch cầu thực bào (bắt và tiêu hoá vi khuẩn); lympho B tiết kháng thể; lympho T nhận diện và tiêu diệt tế bào bị nhiễm. Sau lần đầu, cơ thể giữ tế bào nhớ nên lần sau đáp ứng nhanh hơn.
+- Vaccine là chế phẩm chứa kháng nguyên (mầm bệnh đã làm yếu, bất hoạt hoặc một phần mầm bệnh, hoặc mRNA mã hoá kháng nguyên), giúp cơ thể tạo kháng thể và tế bào nhớ mà không bị bệnh nặng. Các vaccine thông dụng trong tiêm chủng mở rộng gồm lao, bạch hầu, ho gà, uốn ván, sởi, viêm gan B, bại liệt.
+- Vì sao ta vẫn khoẻ giữa môi trường nhiều vi khuẩn: da và niêm mạc là hàng rào, dịch tiết diệt khuẩn, vi khuẩn có lợi cạnh tranh, bạch cầu và kháng thể tiêu diệt mầm bệnh.
+
+**Bệnh tim mạch, máu và vận dụng**
+- Thiếu máu (thường do thiếu sắt): da xanh, mệt; bổ sung thịt, gan, rau xanh đậm. Cao huyết áp: huyết áp thường xuyên cao hơn bình thường (từ $140/90\text{ mmHg}$ trở lên). Xơ vữa động mạch: mảng chất béo làm hẹp thành mạch. Nhồi máu cơ tim: do mạch nuôi tim bị tắc.
+- Phòng: ăn ít muối và mỡ, nhiều rau quả; vận động đều; không hút thuốc; giữ cân nặng hợp lí; đo huyết áp và khám định kì; tiêm vaccine đúng lịch.
+
+**Thực hành cấp cứu và đo huyết áp**
+- Cầm máu: dùng gạc sạch ép trực tiếp vào vết thương, băng ép, nâng cao chi (nếu không gãy xương); máu phun thành tia thì ép chặt hơn và gọi cấp cứu ngay.
+- Đột quỵ (nhận biết FAST): F (Face) mặt méo, A (Arm) yếu tay, S (Speech) nói khó, T (Time) nhanh chóng gọi cấp cứu. Không cho ăn uống, ghi nhớ giờ xuất hiện.
+- Đo huyết áp: ngồi nghỉ vài phút, tay đặt ngang tim, quấn băng đo vừa ở cánh tay, không nói chuyện khi đo, ghi huyết áp tâm thu/tâm trương. Người lớn bình thường khoảng $120/80\text{ mmHg}$.
+- Dự án: lập phiếu hỏi về cao huyết áp, tiểu đường ở người thân (tuổi, thói quen, tiền sử), tính tỉ lệ; tìm hiểu ngày hội hiến máu nhân đạo ở trường, địa phương.
+
+## Ví dụ
+**Ví dụ 1.** Xác định vai trò của hồng cầu trong máu người.
+Bước 1. Quan sát chức năng vận chuyển chất khí của các tế bào máu.
+Bước 2. Hồng cầu chứa hemoglobin có khả năng kết hợp với $O_2$ để đưa đến tế bào và nhận $CO_2$ thải ra.
+
+**Ví dụ 2.** Mô tả đường đi của máu trong vòng tuần hoàn lớn.
+Bước 1. Xác định vị trí xuất phát từ tâm thất trái theo động mạch chủ.
+Bước 2. Máu đi nuôi cơ thể, trao đổi chất rồi theo tĩnh mạch chủ trở về tâm nhĩ phải.
+**Ví dụ 3.** Một người có nhóm máu O. Trong huyết tương người đó có kháng thể gì?
+Bước 1. Nhóm O không có kháng nguyên A và B trên hồng cầu.
+Bước 2. Huyết tương có cả kháng thể chống A và chống B.
+
+**Ví dụ 4.** Vì sao tiêm vaccine sởi giúp phòng bệnh sởi?
+Bước 1. Vaccine đưa kháng nguyên đã làm yếu vào cơ thể nên không gây bệnh nặng.
+Bước 2. Cơ thể tạo kháng thể và tế bào nhớ; khi gặp virus thật, đáp ứng nhanh và mạnh nên phòng được bệnh.
+
+## Dễ nhầm
+- Nhầm lẫn giữa chức năng của động mạch và tĩnh mạch về chiều vận chuyển máu so với tim.
+- Quên rằng vòng tuần hoàn nhỏ đi qua phổi để trao đổi khí, còn vòng lớn đi qua các cơ quan.
+
+## Tóm tắt
+- Máu gồm huyết tương và các tế bào máu thực hiện chức năng vận chuyển và bảo vệ.
+- Hệ tuần hoàn gồm tim và mạch máu, vận chuyển máu qua hai vòng tuần hoàn lớn và nhỏ.
+
+CÂU HỎI
+1. Thành phần nào sau đây thuộc về các tế bào máu?
+A. Huyết tương lỏng
+B. Khí oxygen
+C. Tế bào hồng cầu
+D. Chất dinh dưỡng
+2. Tim người có cấu tạo mấy ngăn để phân chia máu giàu oxygen và nghèo oxygen?
+A. Hai ngăn
+B. Ba ngăn
+C. Bốn ngăn
+D. Năm ngăn
+3. Vòng tuần hoàn lớn trong cơ thể người có chức năng chính là gì?
+A. Đưa máu qua phổi để thực hiện quá trình trao đổi khí
+B. Vận chuyển máu đi nuôi dưỡng toàn bộ các cơ quan
+C. Chỉ bơm máu đi nuôi riêng phần đầu và hai chi trên
+D. Lọc sạch chất thải có trong huyết tương qua thận
+4. Loại mạch máu nào thực hiện chức năng đưa máu từ tim đi đến các cơ quan?
+A. Mao mạch
+B. Tĩnh mạch
+C. Động mạch
+D. Tiểu tĩnh mạch
+5. Vaccine có tác dụng chính nào sau đây?
+A. Giúp cơ thể tạo kháng thể và tế bào nhớ để phòng bệnh
+B. Tiêu diệt mầm bệnh trong máu ngay lập tức
+C. Cung cấp trực tiếp năng lượng cho cơ thể
+D. Làm tăng huyết áp
+6. Dấu hiệu nào sau đây gợi ý đột quỵ cần gọi cấp cứu ngay?
+A. Hắt hơi và chảy nước mũi
+B. Đau họng nhẹ
+C. Ngứa da
+D. Méo mặt, yếu một bên tay, nói khó
+
+### khtn-8-2-lesson-34 (Khoa học tự nhiên 8: Hệ hô hấp ở người)
+## Mục tiêu
+- Nêu được cấu tạo và chức năng của hệ hô hấp ở người.
+- Giải thích được cơ chế thông khí ở phổi và quá trình trao đổi khí.
+
+## Kiến thức cần nhớ
+Em hãy tưởng tượng cơ thể chúng ta giống như một cỗ máy cần cung cấp nhiên liệu liên tục để hoạt động. Hệ hô hấp chính là bộ máy giúp cơ thể lấy không khí từ môi trường để duy trì sự sống.
+
+- Hệ hô hấp gồm hai phần chính là đường dẫn khí và các cơ quan trao đổi khí.
+- Đường dẫn khí gồm mũi, hầu, thanh quản, khí quản và phế quản, có nhiệm vụ dẫn, làm ấm, làm ẩm và lọc sạch không khí trước khi đưa vào phổi.
+- Phổi là cơ quan trao đổi khí chính, bên trong chứa hàng triệu phế nang có màng rất mỏng và hệ thống mao mạch dày đặc.
+- Quá trình trao đổi khí diễn ra theo cơ chế khuếch tán: $O_2$ từ phế nang khuếch tán vào máu, còn $CO_2$ từ máu khuếch tán vào phế nang.
+- Để bảo vệ hệ hô hấp, em cần đeo khẩu trang nơi bụi bẩn, không hút thuốc lá và tập thể dục đều đặn.
+**Một số bệnh hô hấp và cách phòng**
+- Viêm phổi: do vi khuẩn hoặc virus gây viêm ở phổi, biểu hiện ho, sốt, khó thở. Cần đi khám, không tự ý dùng thuốc.
+- Hen: đường thở bị viêm, dễ co thắt khi gặp bụi, phấn hoa, lông thú, khói; biểu hiện khò khè, khó thở theo cơn. Tránh tác nhân gây cơn, theo hướng dẫn của bác sĩ.
+- Lao phổi: do vi khuẩn lao, lây qua giọt bắn khi người bệnh ho, hắt hơi. Phòng: tiêm vaccine lao (BCG) cho trẻ, đeo khẩu trang khi ho, thông thoáng nhà ở; người bệnh cần điều trị đủ và đúng theo chỉ định.
+- Phòng chung: đeo khẩu trang nơi bụi, rửa tay, tiêm vaccine theo lịch, giữ ấm, tập thở sâu và vận động đều, giữ môi trường sống sạch, thông thoáng.
+
+**Ô nhiễm không khí và bệnh hô hấp**
+- Bụi mịn PM2.5 (hạt có đường kính không quá $2,5$ micromet) xuyên sâu vào phổi; khói thuốc, khói đốt rơm rạ, khí thải xe cộ, nhà máy làm viêm đường hô hấp, ho, nặng thêm bệnh hen.
+- Biện pháp: trồng cây xanh, dùng phương tiện công cộng, xử lí khí thải, không đốt rác và rơm rạ, đóng cửa khi ô nhiễm nặng, đeo khẩu trang phù hợp.
+
+**Tác hại của thuốc lá và chủ đề tranh luận**
+- Khói thuốc chứa nicotine (gây nghiện), tar (hắc ín), khí CO và nhiều chất độc, gây ung thư phổi, bệnh phổi tắc nghẽn mạn tính, bệnh tim mạch; người hít khói thụ động cũng bị hại.
+- Luật Phòng, chống tác hại của thuốc lá quy định cấm hút thuốc ở nhiều nơi công cộng, trong đó có trường học, và cấm bán thuốc lá cho người dưới $18$ tuổi.
+- Chủ đề tranh luận: "Có nên cấm kinh doanh thuốc lá?". Có thể nêu lợi ích kinh tế, việc làm của một số người; so với chi phí y tế, bệnh tật và tác hại cho người xung quanh. Học sinh cần dựa vào căn cứ khoa học khi tranh luận.
+
+**Thực hành cấp cứu và điều tra**
+- Hô hấp nhân tạo và ép tim (người lớn, chỉ thực hành trên mô hình dưới hướng dẫn): kiểm tra an toàn, gọi cấp cứu; đặt nạn nhân nằm ngửa trên mặt phẳng cứng; ngửa đầu, nâng cằm để thông đường thở; nếu không thở, ép tim ở giữa ngực, hai bàn tay chồng lên nhau, ép khoảng $5$ đến $6\text{ cm}$ với nhịp khoảng $100$ đến $120$ lần mỗi phút; ép $30$ lần rồi thổi ngạt $2$ lần, lặp lại.
+- Đuối nước: không nhảy xuống cứu nếu không biết cách; ném phao, dây, gọi người lớn và cấp cứu; đưa nạn nhân lên bờ, kiểm tra thở, hô hấp nhân tạo nếu ngừng thở. Không dốc ngược hoặc ép bụng để nước ra.
+- Điều tra bệnh hô hấp ở trường: lập phiếu hỏi (ho kéo dài, hen, viêm họng), tìm nguyên nhân (bụi, khói, phấn), tính tỉ lệ, đề xuất cách phòng.
+- Thiết kế áp phích không hút thuốc: chọn thông điệp ngắn, hình ảnh rõ, màu tương phản, số liệu có nguồn đúng, khẩu hiệu dễ nhớ.
+
+## Ví dụ
+**Ví dụ 1.** Xác định cơ quan nằm ở phần trên của đường dẫn khí có chức năng làm ấm và lọc sạch không khí khi em hít vào.
+Bước 1. Nhớ lại cấu tạo đường dẫn khí gồm mũi, hầu, thanh quản, khí quản và phế quản.
+Bước 2. Xác định cơ quan tiếp xúc đầu tiên với không khí bên ngoài là mũi.
+
+**Ví dụ 2.** Khi cơ hoành co và lồng ngực mở rộng, hiện tượng gì sẽ xảy ra ở phổi?
+Bước 1. Xác định đây là thì hít vào trong cơ chế thông khí.
+Bước 2. Khi lồng ngực nở rộng, áp suất trong phổi giảm xuống thấp hơn áp suất không khí bên ngoài, khiến không khí tràn vào phổi.
+**Ví dụ 3.** Một bạn bị ho kéo dài và gia đình có người bị lao phổi. Bạn nên làm gì?
+Bước 1. Không tự điều trị mà báo người lớn và đi khám ở cơ sở y tế.
+Bước 2. Đeo khẩu trang, giữ phòng thoáng, rửa tay; tuân thủ hướng dẫn của bác sĩ.
+
+**Ví dụ 4.** Vì sao nên đeo khẩu trang khi đi đường nhiều khói bụi?
+Bước 1. Khói bụi, bụi mịn đi vào đường hô hấp gây viêm, ho.
+Bước 2. Khẩu trang phù hợp cản được phần lớn bụi nên giảm nguy cơ bệnh hô hấp.
+
+## Dễ nhầm
+- Nhầm lẫn giữa cơ chế trao đổi khí ở phổi và ở tế bào. Ở phổi diễn ra sự trao đổi khí giữa phế nang và máu, còn ở tế bào diễn ra sự trao đổi khí giữa máu và tế bào cơ quan.
+- Quên vai trò của cơ hoành và các cơ liên sườn trong hoạt động thở ra và hít vào.
+
+## Tóm tắt
+- Hệ hô hấp gồm đường dẫn khí và phổi.
+- Chức năng chính là lấy $O_2$ cung cấp cho tế bào và thải $CO_2$ ra ngoài.
+- Bảo vệ hệ hô hấp giúp cơ thể khỏe mạnh và phòng tránh bệnh tật.
+
+CÂU HỎI
+1. Bộ phận nào sau đây thuộc đường dẫn khí của hệ hô hấp ở người?
+A. Phế nang
+B. Tâm thất
+C. Phế quản
+D. Dạ dày
+2. Quá trình trao đổi khí ở phổi diễn ra theo cơ chế nào?
+A. Vận chuyển chủ động cần tiêu tốn năng lượng của tế bào
+B. Khuếch tán từ nơi có nồng độ cao đến nơi có nồng độ thấp
+C. Lọc dưới áp suất cao qua màng sinh chất của phế nang
+D. Thẩm thấu qua màng tế bào của các cơ quan hô hấp
+3. Khi thực hiện động tác hít vào bình thường, trạng thái của các cơ hô hấp và lồng ngực như thế nào?
+A. Cơ hoành và cơ liên sườn dãn, lồng ngực thu hẹp lại
+B. Cơ hoành và cơ liên sườn co, lồng ngực mở rộng ra
+C. Cơ hoành co nhưng cơ liên sườn dãn, lồng ngực không đổi
+D. Cơ hoành dãn nhưng cơ liên sườn co, lồng ngực thu nhỏ
+4. Biện pháp nào sau đây giúp bảo vệ hệ hô hấp tránh khỏi các tác nhân gây hại?
+A. Thường xuyên hút thuốc lá điện tử để giảm căng thẳng
+B. Đeo khẩu trang khi đi đến những nơi có nhiều bụi bẩn
+C. Đóng kín cửa phòng ngủ để tránh gió lùa vào ban đêm
+D. Tập thể dục gắng sức trong không gian hẹp và bí gió
+5. Chất nào trong khói thuốc lá gây nghiện?
+A. Oxygen
+B. Nitrogen
+C. Nước
+D. Nicotine
+6. Khi cứu người đuối nước, việc làm nào sau đây an toàn và đúng?
+A. Ném phao hoặc dây và gọi người lớn, cấp cứu
+B. Nhảy xuống cứu dù không biết bơi
+C. Dốc ngược nạn nhân cho nước chảy ra
+D. Ép mạnh vào bụng nạn nhân
+
+### khtn-8-2-lesson-35 (Khoa học tự nhiên 8: Hệ bài tiết ở người)
+## Mục tiêu
+- Nêu được cấu tạo sơ lược và chức năng của hệ bài tiết nước tiểu.
+- Trình bày được một số bệnh về hệ bài tiết và cách phòng bệnh.
+
+## Kiến thức cần nhớ
+Em có thấy cơ thể mình giống như một nhà máy luôn cần lọc sạch chất cặn bã để khỏe mạnh không. 
+- Chức năng chính của hệ bài tiết nước tiểu là lọc máu, loại bỏ các chất thải độc hại ra khỏi cơ thể qua nước tiểu để duy trì cân bằng môi trường bên trong.
+- Cấu tạo gồm hai quả thận chứa các đơn vị chức năng để lọc máu, hai ống dẫn nước tiểu, bóng đái để chứa nước tiểu và ống đái đưa nước tiểu ra ngoài.
+- Thận là cơ quan quan trọng nhất, giữ lại các chất dinh dưỡng và nước cần thiết, đồng thời thải bỏ ure, axit uric và các chất thừa.
+- Một số bệnh thường gặp là sỏi thận, viêm đường tiết đường tiểu và suy thận.
+- Cách bảo vệ hệ bài tiết là uống đủ nước mỗi ngày, không nhịn tiểu, ăn uống lành mạnh và giữ vệ sinh sạch sẽ.
+**Cấu tạo của thận**
+- Thận có ba vùng: vỏ thận (có cầu thận và phần đầu ống thận), tuỷ thận (các ống góp, ống thận) và bể thận (thu nước tiểu rồi chuyển xuống ống dẫn nước tiểu).
+- Đơn vị chức năng của thận gồm cầu thận (búi mao mạch), nang cầu thận và ống thận. Mỗi quả thận có khoảng một triệu đơn vị chức năng.
+- Quá trình tạo nước tiểu: lọc máu ở cầu thận (tạo nước tiểu đầu); tái hấp thu ở ống thận (giữ lại nước, glucose, muối cần thiết); bài tiết thêm một số chất ở ống thận, tạo nước tiểu chính thức. Nước tiểu theo bể thận, ống dẫn nước tiểu, bóng đái rồi ra ngoài qua ống đái.
+
+**Bệnh thận**
+- Sỏi thận: muối khoáng kết tinh thành sỏi, do uống ít nước, ăn mặn, nhịn tiểu lâu. Viêm thận, viêm đường tiết niệu: do vi khuẩn; giữ vệ sinh cơ thể, không nhịn tiểu, uống đủ nước.
+- Dự án điều tra bệnh thận ở trường và địa phương: lập phiếu hỏi thói quen uống nước, nhịn tiểu, tiền sử sỏi hoặc viêm; thu thập, tính tỉ lệ, rút ra nguyên nhân và đề xuất cách phòng; không hỏi chi tiết riêng tư.
+
+**Thành tựu ghép thận và chạy thận nhân tạo**
+- Ghép thận: lấy một quả thận khoẻ của người cho (người sống hoặc người đã mất theo quy định) ghép cho người suy thận; người nhận phải dùng thuốc để cơ thể không thải ghép.
+- Chạy thận nhân tạo: máu của bệnh nhân được dẫn qua máy lọc có màng lọc để loại bớt chất thải như urea và nước dư, rồi trả máu đã lọc về cơ thể. Thực hiện định kì nhiều lần mỗi tuần.
+- Ý nghĩa: giúp kéo dài sự sống và cải thiện chất lượng sống cho người suy thận nặng.
+
+## Ví dụ
+**Ví dụ 1.** Tính lượng nước tiểu trung bình một người lớn bài tiết ra trong một ngày biết mỗi phút thận lọc tạo ra khoảng $1\text{ ml}$ nước tiểu và tốc độ tạo nước tiểu ban đêm giảm một nửa, giả sử ban ngày có $16$ giờ và ban đêm có $8$ giờ.
+Bước 1. Tính lượng nước tiểu ban ngày: $16 \times 60 \text{ phút} \times 1\text{ ml/phút} = 960\text{ ml}$.
+Bước 2. Tính lượng nước tiểu ban đêm: $8 \times 60 \text{ phút} \times 0,5\text{ ml/phút} = 240\text{ ml}$.
+Bước 3. Tổng lượng nước tiểu trong ngày là $960 + 240 = 1200\text{ ml}$.
+
+**Ví dụ 2.** Xác định cơ quan giữ chức năng lọc máu để tạo nước tiểu trong hệ bài tiết.
+Bước 1. Quan sát sơ đồ cấu tạo hệ bài tiết nước tiểu gồm thận, ống dẫn, bóng đái và ống đái.
+Bước 2. Xác định cơ quan có nhiệm vụ lọc máu và hình thành nước tiểu là thận.
+**Ví dụ 3.** Cầu thận nằm ở vùng nào của thận và có vai trò gì?
+Bước 1. Cầu thận nằm ở vùng vỏ thận.
+Bước 2. Cầu thận lọc máu, tạo nước tiểu đầu.
+
+**Ví dụ 4.** Vì sao chạy thận nhân tạo giúp người suy thận?
+Bước 1. Thận suy không lọc được chất thải nên urea và nước ứ lại trong máu.
+Bước 2. Máy lọc đảm nhận một phần việc của thận, loại chất thải và nước dư khỏi máu.
+
+## Dễ nhầm
+- Nhầm lẫn giữa ống dẫn nước tiểu và ống đái.
+- Quên uống đủ nước khiến thận dễ bị sỏi.
+
+## Tóm tắt
+- Hệ bài tiết nước tiểu giúp lọc máu và thải chất độc.
+- Thận là cơ quan quan trọng nhất của hệ bài tiết.
+- Cần uống đủ nước và không nhịn tiểu để bảo vệ thận.
+
+CÂU HỎI
+1. Cơ quan nào đóng vai trò chính trong việc lọc máu và tạo ra nước tiểu của cơ thể người?
+A. Bóng đái.
+B. Ống đái.
+C. Thận.
+D. Gan.
+2. Bộ phận nào trong hệ bài tiết có chức năng chứa nước tiểu trước khi thải ra ngoài môi trường?
+A. Ống dẫn nước tiểu.
+B. Bóng đái.
+C. Thận.
+D. Ống đái.
+3. Việc làm nào sau đây có hại cho sức khỏe của hệ bài tiết nước tiểu ở người?
+A. Uống đủ nước mỗi ngày.
+B. Không nhịn đi tiểu quá lâu.
+C. Ăn mặn và nhịn tiểu thường xuyên.
+D. Giữ gìn vệ sinh cơ thể sạch sẽ.
+4. Đâu là tên một bệnh lý phổ biến liên quan đến hệ bài tiết nước tiểu ở người?
+A. Bệnh tiểu đường.
+B. Bệnh sỏi thận.
+C. Bệnh huyết áp cao.
+D. Bệnh loãng xương.
+5. Quá trình lọc máu để tạo nước tiểu đầu diễn ra ở đâu?
+A. Bóng đái
+B. Ống đái
+C. Ống dẫn nước tiểu
+D. Cầu thận
+6. Thành tựu y học nào sau đây có thể thay thế một phần chức năng lọc máu của thận khi bị suy thận nặng?
+A. Chạy thận nhân tạo
+B. Đo huyết áp
+C. Tiêm vaccine
+D. Chụp X-quang xương
+
+### khtn-8-2-lesson-36 (Khoa học tự nhiên 8: Điều hoà môi trường trong của cơ thể người)
+## Mục tiêu
+- Nêu được khái niệm môi trường trong của cơ thể người.
+- Hiểu được vai trò của thận và các cơ quan trong việc duy trì ổn định môi trường trong.
+
+## Kiến thức cần nhớ
+Em thấy khi trời nóng cơ thể tiết mồ hôi, còn khi uống nhiều nước thì đi tiểu nhiều, đó là cách cơ thể tự cân bằng. Môi trường trong của cơ thể gồm máu, nước mô và bạch huyết. Sự ổn định của môi trường trong gọi là cân bằng nội môi. Thận đóng vai trò quan trọng nhất trong việc duy trì cân bằng áp suất thẩm thấu và nồng độ các chất trong máu. Khi lượng nước hoặc muối kho chất trong máu thay đổi, hệ thần kinh và hệ nội tiết sẽ gửi tín hiệu để thận điều chỉnh lượng nước tiểu bài tiết ra ngoài. Qua đó, cơ thể duy trì được pH, nhiệt độ và các chỉ số sinh lý luôn ở mức ổn định để các tế bào hoạt động bình thường.
+**Vai trò của các chỉ số trong môi trường trong**
+- Glucose: nguồn năng lượng chính cho tế bào. Khi đói, glucose máu thường khoảng $3,9$ đến dưới $5,6\text{ mmol/L}$. Quá thấp gây mệt, run, chóng mặt; cao kéo dài là nguy cơ của bệnh tiểu đường.
+- Muối (ion như sodium, potassium): giữ áp suất thẩm thấu, cân bằng nước, cần cho hoạt động thần kinh và cơ. Mất cân bằng muối gây mệt, chuột rút, phù hoặc rối loạn nhịp tim.
+- Urea: chất thải từ sự phân giải protein, thải qua thận. Urea trong máu tăng cao cho thấy thận lọc kém.
+- Uric acid: chất thải từ sự phân giải một số chất trong thức ăn (purine), thải qua thận. Uric acid trong máu cao có thể kết tinh ở khớp gây bệnh gút (đau sưng khớp), hoặc tạo sỏi.
+- pH máu: gần như ổn định khoảng $7,35$ đến $7,45$; lệch nhiều làm enzyme và tế bào hoạt động kém. Hệ đệm của máu, phổi (thải $\text{CO}_2$) và thận giúp giữ pH ổn định.
+- Hậu quả mất cân bằng: nhiều chỉ số vượt khỏi khoảng bình thường làm cơ quan rối loạn, gây bệnh.
+
+**Đọc hiểu phiếu xét nghiệm**
+- Mỗi chỉ số có "kết quả" và "khoảng tham chiếu" (có thể khác nhau tuỳ phòng xét nghiệm). So sánh kết quả với khoảng này. Ví dụ minh hoạ: glucose lúc đói $4,8\text{ mmol/L}$ (tham chiếu $3,9$ đến $5,5$): bình thường; uric acid $480\ \mu\text{mol/L}$ (tham chiếu $200$ đến $420$): cao hơn bình thường, cần hỏi bác sĩ. Học sinh không tự chẩn đoán hay tự điều trị.
+
+## Ví dụ
+**Ví dụ 1.** Khi cơ thể mất nhiều mồ hôi do vận động mạnh, thận sẽ làm gì để duy trì cân bằng nước?
+Bước 1. Nhận tín hiệu từ hệ thần kinh về việc lượng nước trong máu giảm và áp suất thẩm thấu tăng.
+Bước 2. Thận tăng cường tái hấp thu nước trả về máu và làm giảm lượng nước tiểu tạo ra, giúp cơ thể giữ nước.
+**Ví dụ 2.** Kết quả xét nghiệm minh hoạ: glucose lúc đói $6,5\text{ mmol/L}$, khoảng tham chiếu $3,9$ đến $5,5\text{ mmol/L}$. Đánh giá.
+Bước 1. So sánh: $6,5 > 5,5$ nên cao hơn khoảng tham chiếu.
+Bước 2. Cần đi khám để bác sĩ đánh giá; không tự kết luận hay tự điều trị.
+
+## Dễ nhầm
+- Nhầm lẫn giữa môi trường trong là bên trong các tế bào với môi trường trong là không gian bao quanh tế bào gồm máu, nước mô và bạch huyết.
+
+## Tóm tắt
+- Môi trường trong gồm máu, nước mô và bạch huyết.
+- Thận giữ vai trò chủ chốt trong việc điều hoà môi trường trong.
+
+CÂU HỎI
+1. Môi trường trong của cơ thể người bao gồm những thành phần nào?
+A. Máu, nước mô và bạch huyết.
+B. Tế bào, dịch tế bào và huyết tương.
+C. Nước tiểu, mồ hôi và dịch tiêu hoá.
+D. Hồng cầu, tiểu cầu và dịch não tủy.
+2. Bộ phận nào đóng vai trò quan trọng hàng đầu trong việc duy trì ổn định môi trường trong của cơ thể?
+A. Gan.
+B. Thận.
+C. Phổi.
+D. Dạ dày.
+3. Hiện tượng nào sau đây thể hiện cơ chế điều hoà môi trường trong khi trời lạnh?
+A. Tuyến mồ hôi hoạt động tối đa để làm mát.
+B. Mạch máu dưới da dãn rộng để thoát nhiệt.
+C. Cơ co rút liên tục tạo ra phản ứng run để sinh nhiệt.
+D. Tim đập chậm lại để giảm lượng máu tuần hoàn.
+4. Yếu tố nào sau đây không thuộc về việc duy trì cân bằng nội môi của cơ thể người?
+A. Duy trì ổn định nồng độ đường glucose trong máu.
+B. Giữ cho độ pH của máu luôn ở mức ổn định khoảng $7,35$ đến $7,45$.
+C. Duy trì thân nhiệt ổn định ở mức khoảng $37^\circ\text{C}$.
+D. Thay đổi liên tục nồng độ các chất theo môi trường bên ngoài.
+5. Chất nào là sản phẩm thải của sự phân giải protein, được thải chủ yếu qua thận?
+A. Glucose
+B. Urea
+C. Muối khoáng
+D. Oxygen
+6. Uric acid trong máu tăng cao kéo dài có thể gây hậu quả nào?
+A. Bệnh gút do kết tinh ở khớp
+B. Thiếu máu do thiếu sắt
+C. Còi xương do thiếu vitamin D
+D. Viêm kết mạc
+
+### khtn-8-2-lesson-37 (Khoa học tự nhiên 8: Hệ thần kinh và các giác quan ở người)
+## Mục tiêu
+- Nêu được cấu tạo và chức năng cơ bản của hệ thần kinh cùng các giác quan ở người.
+- Giải thích được vai trò điều khiển, điều hòa hoạt động của hệ thần kinh và cách bảo vệ sức khỏe hệ thần kinh, các giác quan.
+
+## Kiến thức cần nhớ
+Em có bao giờ tự hỏi vì sao tay ta rụt lại ngay khi chạm vào vật nóng không. Đó là nhờ hệ thần kinh và các giác quan giúp cơ thể nhận biết và phản ứng rất nhanh với thế giới xung quanh.
+- Hệ thần kinh gồm trung ương thần kinh là não bộ và tủy sống, cùng với các dây thần kinh và hạch thần kinh dẫn truyền tín hiệu.
+- Cấu trúc cơ bản của hệ thần kinh là tế bào thần kinh, hay còn gọi là nơron, có chức năng tiếp nhận và truyền xung thần kinh.
+- Các giác quan như thị giác ở mắt và thính giác ở tai giúp ta thu nhận kích thích từ ánh sáng và âm thanh để truyền về não xử lý.
+- Phản xạ là phản ứng của cơ thể trả lời các kích thích từ môi trường thông qua hệ thần kinh, thực hiện qua cung phản xạ gồm bộ phận tiếp nhận, đường truyền vào, trung ương thần kinh, đường truyền ra và bộ phận phản ứng.
+- Để bảo vệ hệ thần kinh và các giác quan, em cần ngủ đủ giấc, tránh xa chất kích thích, giữ vệ sinh mắt và tai, không nghe nhạc quá lớn.
+**Bệnh thần kinh và cách phòng**
+- Đau đầu thường gặp do căng thẳng, thiếu ngủ, ít uống nước; nếu đau dữ dội, kéo dài hoặc kèm dấu hiệu bất thường cần đi khám. Mất ngủ: khó ngủ, ngủ không sâu; giữ giờ giấc, hạn chế điện thoại trước khi ngủ.
+- Động kinh: cơn co giật do hoạt động điện bất thường của não. Khi gặp người lên cơn: giữ bình tĩnh, dọn vật nguy hiểm xung quanh, đặt nằm nghiêng nếu được, không nhét vật vào miệng, gọi người lớn và cấp cứu.
+- Trầm cảm: buồn chán kéo dài, mất hứng thú; cần chia sẻ với người thân, thầy cô và gặp chuyên gia y tế.
+- Phòng chung: ngủ đủ, ăn uống điều độ, vận động, học tập nghỉ ngơi hợp lí, tránh chất kích thích.
+
+**Tác hại của chất gây nghiện**
+- Ma tuý, rượu, thuốc lá (nicotine) tác động lên não, gây nghiện, giảm tập trung và trí nhớ, rối loạn hành vi, tổn hại sức khoẻ.
+- Cách từ chối: nói "không" dứt khoát, giải thích ngắn gọn, rời khỏi nơi đó, tìm người lớn tin cậy để chia sẻ, tránh tụ tập nơi có nguy cơ.
+
+**Chức năng của thị giác và thính giác**
+- Thị giác giúp nhận biết hình, màu, khoảng cách, đọc và học. Thính giác giúp nghe âm thanh, giao tiếp, cảnh báo nguy hiểm; tai trong còn tham gia giữ thăng bằng.
+
+**Cấu tạo mắt và sự tạo ảnh**
+- Giác mạc (trong suốt ở phía trước), đồng tử (lỗ ở giữa lòng đen điều chỉnh lượng ánh sáng), thuỷ tinh thể (như thấu kính hội tụ, đổi độ cong), võng mạc (có tế bào thụ cảm ánh sáng, gồm tế bào nón nhận màu và tế bào que nhận ánh sáng yếu) và dây thần kinh thị giác.
+- Ánh sáng từ vật truyền qua giác mạc, thuỷ tinh thể hội tụ cho ảnh thật, nhỏ, ngược chiều trên võng mạc; xung thần kinh theo dây thị giác về não, não xử lí để ta thấy vật đúng chiều.
+
+**Cấu tạo tai và sự thu nhận âm thanh**
+- Tai ngoài (vành tai, ống tai, màng nhĩ), tai giữa (chuỗi xương nhỏ), tai trong (ốc tai có tế bào thụ cảm thính giác, tiền đình giữ thăng bằng).
+- Âm thanh là sóng âm truyền qua không khí, vào ống tai làm màng nhĩ rung; chuỗi xương truyền rung động tới ốc tai; tế bào thụ cảm tạo xung thần kinh theo dây thính giác về não. Âm truyền được trong chất khí, lỏng, rắn nhưng không truyền trong chân không.
+
+**Bệnh của mắt, tai và cách phòng**
+- Đau mắt đỏ (viêm kết mạc): mắt đỏ, ngứa, có dử, dễ lây; không dùng chung khăn, rửa tay, đi khám.
+- Cận thị: nhìn gần rõ, nhìn xa mờ, ảnh rơi trước võng mạc; đeo kính phân kì (kính cận) để điều chỉnh. Viễn thị: nhìn xa tốt hơn gần, ảnh rơi sau võng mạc; đeo kính hội tụ.
+- Tai: viêm tai giữa, nghe kém do tiếng ồn lớn; không ngoáy tai mạnh, không dùng tai nghe quá to, khám khi đau tai.
+- Vận dụng: học nơi đủ sáng, nghỉ mắt định kì, giữ khoảng cách đọc, hạn chế màn hình; điều tra cận thị: lập phiếu hỏi và khám thị lực định kì, tính tỉ lệ cận thị của lớp rồi đề xuất biện pháp.
+
+## Ví dụ
+**Ví dụ 1.** Em hãy xác định các thành phần của một cung phản xạ khi chân bước phải vật nhọn và rụt lại.
+Bước 1. Xác định bộ phận tiếp nhận kích thích là các thụ thể cảm giác ở da bàn chân.
+Bước 2. Xung thần kinh theo đường truyền vào đến tủy sống là trung ương thần kinh xử lý thông tin.
+Bước 3. Tủy sống phát tín hiệu theo đường truyền ra đến cơ chân là bộ phận phản ứng để co cơ lại.
+**Ví dụ 2.** Một bạn nhìn bảng ở xa bị mờ nhưng đọc sách rõ. Bạn có thể bị tật gì và đeo kính gì?
+Bước 1. Nhìn gần rõ, nhìn xa mờ là biểu hiện của cận thị.
+Bước 2. Cần đi khám mắt và đeo kính phân kì theo chỉ định.
+
+**Ví dụ 3.** Mô tả đường đi của âm thanh vào tai.
+Bước 1. Âm qua vành tai, ống tai làm màng nhĩ rung.
+Bước 2. Rung động qua chuỗi xương nhỏ ở tai giữa tới ốc tai, rồi xung thần kinh theo dây thính giác về não.
+
+## Dễ nhầm
+- Nhầm lẫn giữa não bộ là trung ương thần kinh với dây thần kinh chỉ làm nhiệm vụ dẫn truyền tín hiệu.
+- Quên rằng cung phản xạ bắt buộc phải có đủ năm thành phần mới thực hiện được một phản ứng hoàn chỉnh.
+
+## Tóm tắt
+- Hệ thần kinh cấu tạo từ nơron, gồm trung ương thần kinh và các dây thần kinh giúp điều khiển mọi hoạt động của cơ thể.
+- Các giác quan giúp con người cảm nhận môi trường thông qua mắt, tai và các cơ quan thụ cảm khác.
+- Cung phản xạ là con đường truyền tín hiệu từ kích thích đến khi cơ thể đưa ra phản ứng đáp trả.
+
+CÂU HỎI
+1. Đâu là các cơ quan thuộc trung ương thần kinh trong cơ thể người?
+A. Não bộ và tủy sống.
+B. Não bộ và dây thần kinh.
+C. Tủy sống và hạch thần kinh.
+D. Dây thần kinh và hạch thần kinh.
+2. Đâu là thành phần không nằm trong một cung phản xạ cơ bản?
+A. Đường truyền vào.
+B. Cơ quan thụ cảm.
+C. Hạch bạch huyết.
+D. Bộ phận phản ứng.
+3. Tế bào nào là đơn vị cấu tạo và chức năng cơ bản của hệ thần kinh?
+A. Tế bào cơ.
+B. Tế bào thần kinh.
+C. Tế bào biểu bì.
+D. Tế bào hồng cầu.
+4. Biện pháp nào dưới đây giúp bảo vệ hệ thần kinh và nâng cao hiệu quả học tập?
+A. Thức khuya để học tập liên tục không nghỉ ngơi.
+B. Ngủ đủ giấc và giữ tinh thần thoải mái, vui vẻ.
+C. Sử dụng nhiều đồ uống chứa chất kích thích mạnh.
+D. Tiếp xúc với âm thanh cường độ cao trong thời gian dài.
+5. Bộ phận nào của mắt có tế bào thụ cảm ánh sáng?
+A. Giác mạc
+B. Đồng tử
+C. Thuỷ tinh thể
+D. Võng mạc
+6. Người bị cận thị cần đeo loại kính nào để nhìn xa rõ hơn?
+A. Kính hội tụ
+B. Kính râm
+C. Kính phân kì
+D. Kính lúp

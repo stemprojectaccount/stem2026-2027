@@ -1,0 +1,868 @@
+### khtn-8-1-lesson-14 (Khoa học tự nhiên 8: Thực hành xác định khối lượng riêng)
+## Mục tiêu
+- Biết cách dùng cân và bình tràn để đo khối lượng riêng của một vật rắn không thấm nước.
+- Tính được khối lượng riêng theo công thức $D = \frac{m}{V}$ và rèn luyện kỹ năng thực hành thí nghiệm an toàn.
+
+## Kiến thức cần nhớ
+Em muốn biết một hòn đá nặng nhẹ ra sao so với thể tích của nó thì phải làm thí nghiệm thế nào?
+- Dụng cụ cần có gồm cân điện tử để đo khối lượng và bình tràn kết hợp bình chứa để đo thể tích nước dâng lên bằng thể tích vật.
+- Bước một là đo khối lượng $m$ của vật bằng cân.
+- Bước hai là thả vật chìm hoàn toàn trong bình đầy nước, lượng nước tràn ra chính là thể tích $V$ của vật.
+- Bước ba là tính khối lượng riêng bằng cách lấy khối lượng chia cho thể tích.
+- Đơn vị đo khối lượng là kilôgam, đơn vị đo thể tích là mét khối và đơn vị khối lượng riêng là kilôgam trên mét khối.
+- Cần chú ý đọc đúng vạch chia của bình đo thể tích và lau khô vật trước khi cân để kết quả chính xác.
+**Đo khối lượng riêng của khối hộp chữ nhật**
+- Dụng cụ: một khối hộp chữ nhật đặc, thước, cân. Cách làm: dùng thước đo chiều dài $a$, chiều rộng $b$, chiều cao $c$ (đo vài lần, lấy trung bình); tính $V = a \cdot b \cdot c$. Đặt khối lên cân để đo $m$. Tính $D = \frac{m}{V}$.
+
+**Đo khối lượng riêng của chất lỏng**
+- Dụng cụ: ống đong, cân, chất lỏng cần đo. Cách làm: cân ống đong rỗng, khô được $m_1$. Rót chất lỏng vào ống đong, đọc thể tích $V$ ở vạch (mắt ngang mặt khum). Cân lại cả ống đong và chất lỏng được $m_2$. Khối lượng chất lỏng $m = m_2 - m_1$; $D = \frac{m}{V}$.
+- Lưu ý: đặt cân trên mặt phẳng, chỉnh cân về số không; lau khô vật; làm lại $3$ lần rồi lấy giá trị trung bình để giảm sai số. Thao tác nhẹ nhàng với dụng cụ thuỷ tinh, lau sạch nước đổ ra bàn.
+
+## Ví dụ
+**Ví dụ 1.** Một hòn sỏi có khối lượng $0,1\text{ kg}$ được thả vào bình tràn chứa đầy nước, lượng nước tràn ra có thể tích là $0,00004\text{ m}^3$. Tính khối lượng riêng của hòn sỏi đó.
+Bước 1. Tóm tắt đề bài cho khối lượng $m = 0,1\text{ kg}$ và thể tích $V = 0,00004\text{ m}^3$.
+Bước 2. Áp dụng công thức tính khối lượng riêng $D = \frac{m}{V}$.
+Bước 3. Thay số vào ta có $D = \frac{0,1}{0,00004} = 2500\text{ kg/m}^3$.
+**Ví dụ 2.** Khối hộp có kích thước $4\ cm \times 5\ cm \times 2\ cm$, cân được $108\ g$. Tính khối lượng riêng.
+Bước 1. $V = 4 \cdot 5 \cdot 2 = 40\ cm^3$.
+Bước 2. $D = \frac{108}{40} = 2,7\ g/cm^3 = 2700\ kg/m^3$.
+
+**Ví dụ 3.** Ống đong rỗng nặng $85\ g$. Rót $50\ mL$ chất lỏng vào, cân cả ống được $125\ g$. Tính $D$ của chất lỏng.
+Bước 1. $m = 125 - 85 = 40\ g$; $V = 50\ mL = 50\ cm^3$.
+Bước 2. $D = \frac{40}{50} = 0,8\ g/cm^3 = 800\ kg/m^3$.
+
+## Dễ nhầm
+- Nhầm lẫn giữa thể tích của nước tràn ra và tổng thể tích nước có trong bình chứa ban đầu.
+
+## Tóm tắt
+- Xác định khối lượng riêng của vật rắn cần đo khối lượng và thể tích của vật đó.
+- Công thức tính là $D = \frac{m}{V}$ với các dụng cụ quen thuộc như cân và bình tràn.
+
+CÂU HỎI
+1. Để đo thể tích của một hòn đá không thấm nước và chìm hoàn toàn trong nước, em nên dùng dụng cụ nào sau đây?
+A. Bình tràn và bình chứa nước.
+B. Thước kẻ có vạch chia milimét.
+C. Nhiệt kế y tế để đo nhiệt độ.
+D. Cân điện tử để đo trọng lượng.
+2. Công thức nào sau đây được dùng để tính khối lượng riêng của một chất?
+A. $D = m \cdot V$
+B. $D = \frac{m}{V}$
+C. $D = \frac{V}{m}$
+D. $D = m - V$
+3. Khi em dùng cân điện tử để đo khối lượng của một vật rắn, thao tác nào sau đây là đúng trước khi đặt vật lên cân?
+A. Rửa sạch vật bằng nước nóng.
+B. Đun nóng vật để vật nở ra.
+C. Chỉnh cân về số không.
+D. Ngâm vật vào trong chậu nước.
+4. Một khối kim loại có khối lượng $7,8\text{ kg}$ và thể tích $0,001\text{ m}^3$. Khối lượng riêng của khối kim loại đó là bao nhiêu?
+A. $780\text{ kg/m}^3$
+B. $78\text{ kg/m}^3$
+C. $78000\text{ kg/m}^3$
+D. $7800\text{ kg/m}^3$
+5. Khi đo khối lượng riêng của chất lỏng bằng ống đong và cân, khối lượng chất lỏng được tính như thế nào?
+A. Lấy số chỉ cân khi chưa rót chất lỏng
+B. Cân cả ống đong và chất lỏng, trừ đi khối lượng ống đong rỗng
+C. Lấy thể tích chia cho khối lượng ống
+D. Chỉ cần đọc thể tích trên ống đong
+6. Một khối hộp chữ nhật có $V = 40\ cm^3$ và khối lượng $108\ g$. Khối lượng riêng của chất làm hộp là bao nhiêu?
+A. $0,37\ g/cm^3$
+B. $4320\ g/cm^3$
+C. $2,7\ g/cm^3$
+D. $148\ g/cm^3$
+
+### khtn-8-1-lesson-15 (Khoa học tự nhiên 8: Áp suất trên một bề mặt)
+## Mục tiêu
+- Nêu được khái niệm áp suất và viết đúng công thức tính áp suất trên một bề mặt.
+- Vận dụng được công thức để giải thích các hiện tượng thực tế liên quan.
+
+## Kiến thức cần nhớ
+Em đi giày cao gót thường dễ lún sâu xuống nền đất ẩm hơn so với khi em đi giày đế bẹt, dù trọng lượng của em trong hai trường hợp là như nhau.
+
+- Áp lực là lực ép có phương vuông góc với mặt bị ép.
+- Áp suất là độ lớn của áp lực tác dụng lên một đơn vị diện tích bị ép.
+- Công thức tính áp suất là $p = \frac{F}{S}$.
+- Trong đó $p$ là áp suất, $F$ là áp lực và $S$ là diện tích mặt bị ép.
+- Đơn vị của áp suất là Pascal, kí hiệu là Pa, với $1\text{ Pa} = 1\text{ N/m}^2$.
+**Thí nghiệm: áp suất phụ thuộc diện tích bị ép**
+- Dụng cụ: một khối hộp chữ nhật (hoặc cục gạch), khay cát mịn hoặc miếng bọt biển. Cách làm: đặt khối hộp lên cát lần lượt theo mặt có diện tích nhỏ rồi mặt có diện tích lớn (trọng lượng như nhau), quan sát độ lún. Hiện tượng: mặt có diện tích nhỏ làm cát lún sâu hơn. Kết luận: cùng áp lực, diện tích bị ép càng nhỏ thì áp suất càng lớn. Có thể đặt thêm vật nặng lên khối để thấy: cùng diện tích, áp lực càng lớn thì lún càng sâu.
+
+**Các đơn vị đo áp suất thông dụng**
+- $1\ Pa = 1\ N/m^2$; $1\ bar = 100000\ Pa = 10^5\ Pa$; $1\ atm \approx 101325\ Pa$; $1\ mmHg \approx 133,3\ Pa$ và $1\ atm = 760\ mmHg$.
+
+**Tăng, giảm áp suất trong đời sống**
+- Tăng áp suất bằng cách giảm diện tích bị ép: dao sắc có lưỡi mỏng, đinh có đầu nhọn dễ đâm vào vật.
+- Giảm áp suất bằng cách tăng diện tích: xe tăng dùng bánh xích bản rộng nên không lún trên đất mềm; móng nhà xây rộng hơn tường để nhà không bị lún.
+- Giày cao gót làm diện tích tiếp xúc nhỏ nên áp suất lớn, dễ lún trên nền mềm.
+
+## Ví dụ
+**Ví dụ 1.** Tính áp suất của một lực có độ lớn $200\text{ N}$ tác dụng lên mặt bị ép có diện tích $0{,}5\text{ m}^2$.
+Bước 1. Xác định các đại lượng đã cho gồm áp lực $F = 200\text{ N}$ và diện tích $S = 0{,}5\text{ m}^2$.
+Bước 2. Áp dụng công thức tính áp suất $p = \frac{F}{S}$.
+Bước 3. Thay số ta có $p = \frac{200}{0{,}5} = 400\text{ Pa}$.
+**Ví dụ 2.** Hộp nặng $60\ N$ đặt trên bàn. Mặt đáy lớn $0,06\ m^2$, mặt đáy nhỏ $0,02\ m^2$. So sánh áp suất khi đặt hai mặt.
+Bước 1. Mặt nhỏ: $p = \frac{60}{0,02} = 3000\ Pa$.
+Bước 2. Mặt lớn: $p = \frac{60}{0,06} = 1000\ Pa$. Mặt nhỏ gây áp suất lớn gấp $3$ lần.
+
+**Ví dụ 3.** Người nặng $50\ kg$ ($P = 500\ N$) đứng hai chân, tổng diện tích tiếp xúc $0,04\ m^2$. Tính áp suất lên mặt đất.
+Bước 1. Áp lực bằng trọng lượng: $F = 500\ N$.
+Bước 2. $p = \frac{500}{0,04} = 12500\ Pa$.
+
+## Dễ nhầm
+- Nhầm lẫn giữa diện tích mặt bị ép và tổng diện tích của vật.
+- Quên đổi đơn vị diện tích sang mét vuông trước khi tính toán.
+
+## Tóm tắt
+- Áp lực là lực ép vuông góc với mặt bị ép.
+- Áp suất đặc trưng cho tác dụng của áp lực và được tính bằng công thức $p = \frac{F}{S}$.
+- Tăng diện tích hoặc giảm áp lực giúp giảm áp suất và ngược lại.
+
+CÂU HỎI
+1. Đại lượng nào sau đây đặc trưng cho tác dụng của lực ép vuông góc lên một đơn vị diện tích bị ép?
+A. Khối lượng riêng của vật rắn
+B. Áp suất tác dụng lên bề mặt
+C. Trọng lượng của vật nặng
+D. Công suất của lực tác dụng
+2. Công thức nào sau đây dùng để tính áp suất khi biết áp lực $F$ và diện tích mặt bị ép $S$?
+A. $p = F \cdot S$
+B. $p = \frac{S}{F}$
+C. $p = \frac{F}{S}$
+D. $p = \frac{F}{m}$
+3. Đơn vị nào sau đây là đơn vị của áp suất trong hệ đo lường chính thức?
+A. Newton, kí hiệu là N
+B. Pascal, kí hiệu là Pa
+C. Met vuông, kí hiệu là m$^2$
+D. Kilogam, kí hiệu là kg
+4. Một lực có độ lớn $100\text{ N}$ tác dụng vuông góc lên mặt bị ép có diện tích $2\text{ m}^2$. Giá trị của áp suất là bao nhiêu?
+A. $200\text{ Pa}$
+B. $50\text{ Pa}$
+C. $100\text{ Pa}$
+D. $2\text{ Pa}$
+5. Đổi $2\ bar$ sang Pa, kết quả là bao nhiêu?
+A. $200000\ Pa$
+B. $2000\ Pa$
+C. $20000\ Pa$
+D. $2\ Pa$
+6. Vì sao xe tăng dùng bánh xích bản rộng?
+A. Để tăng áp lực lên mặt đất
+B. Để xe nhẹ hơn
+C. Để tăng áp suất lên mặt đất
+D. Để tăng diện tích tiếp xúc, giảm áp suất nên không bị lún
+
+### khtn-8-1-lesson-16 (Khoa học tự nhiên 8: Áp suất chất lỏng. Áp suất khí quyển)
+## Mục tiêu
+- Hiểu được chất lỏng gây ra áp suất theo mọi hướng và áp suất đó tăng theo độ sâu.
+- Nhận biết sự tồn tại của áp suất khí quyển và ảnh hưởng của nó trong đời sống.
+
+## Kiến thức cần nhớ
+Em hãy tưởng tượng khi em lặn sâu xuống hồ nước, tai em sẽ bị ù và cảm giác tức ngực tăng dần. Đó là vì chất lỏng và không khí quanh ta đều gây ra áp suất lên các vật thể.
+- Áp suất chất lỏng: Tác dụng lên các vật ở trong lòng chất lỏng theo mọi phương. Công thức tính áp suất chất lỏng là $p = d \cdot h$, trong đó $d$ là trọng lượng riêng của chất lỏng, $h$ là độ sâu tính từ thoáng chất lỏng đến điểm tính áp suất. Càng xuống sâu, áp suất chất lỏng càng lớn.
+- Áp suất khí quyển: Trái Đất được bao bọc bởi một lớp không khí dày, gây ra áp suất khí quyển lên mọi vật trên mặt đất. Áp suất này giảm dần theo độ cao so với mặt nước biển.
+**Nguyên lí Pascal và máy ép thuỷ lực**
+- Áp suất tác dụng lên chất lỏng đựng trong bình kín được chất lỏng truyền nguyên vẹn theo mọi hướng.
+- Máy ép thuỷ lực có hai pit-tông kín, diện tích nhỏ $S_1$ và lớn $S_2$, nối thông với nhau bằng chất lỏng. Lực $F_1$ tác dụng lên pit-tông nhỏ tạo áp suất $p = \frac{F_1}{S_1}$, truyền nguyên vẹn sang pit-tông lớn nên $\frac{F_1}{S_1} = \frac{F_2}{S_2}$, suy ra $F_2 = F_1 \cdot \frac{S_2}{S_1}$. Lực nâng lớn hơn lực tác dụng nhiều lần. Phanh thuỷ lực của ô tô, xe máy cũng dựa trên nguyên lí này.
+
+**Thí nghiệm chứng tỏ áp suất khí quyển**
+- Cốc nước úp giấy: đổ đầy nước vào cốc, đậy kín miệng cốc bằng tờ bìa mỏng, giữ bìa rồi lật úp cốc. Hiện tượng: bìa không rơi, nước không chảy ra. Giải thích: áp suất khí quyển tác dụng lên bìa từ dưới lên, giữ bìa và cột nước, chứng tỏ áp suất khí quyển tác dụng theo mọi hướng.
+- Hộp sữa bị bẹp: hút bớt không khí trong hộp qua ống hút, hộp bẹp lại vì áp suất bên ngoài lớn hơn bên trong.
+- Bán cầu Magdeburg: hai bán cầu rỗng úp khít vào nhau, hút hết không khí bên trong thì rất khó kéo rời; vì áp suất khí quyển bên ngoài ép chặt hai bán cầu.
+
+**Ù tai khi áp suất thay đổi**
+- Màng nhĩ chịu áp suất không khí hai bên. Khi áp suất bên ngoài thay đổi đột ngột (máy bay lên xuống, lặn sâu), áp suất hai bên màng nhĩ chênh nhau làm màng nhĩ bị căng, gây ù tai. Nuốt nước bọt, ngáp giúp cân bằng lại áp suất qua ống nối tai giữa với họng.
+
+**Ứng dụng áp suất không khí**
+- Ống hút: hút làm áp suất trong ống nhỏ đi, áp suất khí quyển đẩy nước vào ống.
+- Giác mút: ấn mạnh đẩy không khí ra, áp suất bên trong nhỏ hơn bên ngoài nên giác bị ép chặt vào bề mặt.
+- Bình xịt: ấn pit-tông làm áp suất trong ống nhỏ hơn bên ngoài, chất lỏng được đẩy lên rồi phun ra; bình xịt khí dung dùng khí nén bên trong đẩy chất lỏng ra.
+- Tàu đệm khí: quạt thổi không khí xuống tạo lớp đệm khí nâng thân tàu lên, giảm ma sát với mặt nước hoặc mặt đất.
+
+## Ví dụ
+**Ví dụ 1.** Tính áp suất của nước tác dụng lên một điểm ở độ sâu $2\text{ m}$ dưới mặt nước. Biết trọng lượng riêng của nước là $10000\text{ N/m}^3$.
+Bước 1. Xác định các đại lượng đã cho: độ sâu $h = 2\text{ m}$, trọng lượng riêng $d = 10000\text{ N/m}^3$.
+Bước 2. Áp dụng công thức tính áp suất chất lỏng $p = d \cdot h$. Thay số vào ta có $p = 10000 \cdot 2 = 20000\text{ Pa}$.
+**Ví dụ 2.** Máy ép thuỷ lực có $S_1 = 2\ cm^2$, $S_2 = 100\ cm^2$. Tác dụng $F_1 = 50\ N$ lên pit-tông nhỏ. Tính $F_2$.
+Bước 1. Áp dụng $F_2 = F_1 \cdot \frac{S_2}{S_1}$.
+Bước 2. $F_2 = 50 \cdot \frac{100}{2} = 2500\ N$.
+
+**Ví dụ 3.** Vì sao khi ngồi máy bay lúc hạ cánh ta dễ bị ù tai?
+Bước 1. Máy bay hạ cánh, áp suất không khí bên ngoài tăng dần.
+Bước 2. Áp suất hai bên màng nhĩ chênh lệch nên màng nhĩ bị căng, gây ù tai; nuốt nước bọt giúp cân bằng áp suất.
+
+## Dễ nhầm
+- Nhầm lẫn cho rằng áp suất chất lỏng chỉ tác dụng theo phương thẳng đứng hướng xuống dưới, trong khi thực tế chất lỏng tác dụng áp suất theo mọi phương lên các vật ở trong lòng nó.
+
+## Tóm tắt
+- Chất lỏng gây ra áp suất theo mọi hướng và tăng dần theo độ sâu.
+- Không khí gây ra áp suất khí quyển tác dụng lên mọi vật xung quanh ta.
+
+CÂU HỎI
+1. Công thức nào sau đây dùng để tính áp suất chất lỏng trong một cột chất lỏng đồng chất đứng yên?
+A. Áp suất bằng trọng lượng riêng nhân với chiều cao cột chất lỏng.
+B. Áp suất bằng lực ép chia cho diện tích mặt bị ép.
+C. Áp suất bằng khối lượng nhân với gia tốc trọng trường.
+D. Áp suất bằng công suất nhân với thời gian tác dụng.
+2. Đại lượng nào sau đây quyết định giá trị của áp suất chất lỏng tại một điểm ở trong lòng chất lỏng?
+A. Thể tích toàn bộ của khối chất lỏng chứa trong bình đựng.
+B. Trọng lượng riêng của chất lỏng và độ sâu của điểm đó.
+C. Diện tích đáy của bình chứa chất lỏng đang xét.
+D. Khối lượng riêng của vật đặt chìm trong chất lỏng.
+3. Hiện tượng nào sau đây là minh chứng rõ ràng nhất cho sự tồn tại của áp suất khí quyển?
+A. Nước chảy từ trên cao xuống các con suối và sông ngòi.
+B. Chiếc lá vàng rụng từ trên cây cao rơi xuống mặt đất.
+C. Lấy nước vào ống hút bằng cách hút bớt không khí trong ống.
+D. Quả bóng đá nằm yên trên sân cỏ không bị di chuyển.
+4. Càng lên cao so với mặt nước biển thì giá trị của áp suất khí quyển sẽ thay đổi như thế nào?
+A. Áp suất khí quyển tăng dần đều theo độ cao.
+B. Áp suất khí quyển giảm dần khi độ cao tăng.
+C. Áp suất khí quyển giữ nguyên không thay đổi.
+D. Áp suất khí quyển tăng rồi giảm đột ngột.
+5. Một máy ép thuỷ lực có $S_2 = 50\ S_1$. Lực tác dụng lên pit-tông nhỏ là $20\ N$ thì lực ở pit-tông lớn là bao nhiêu?
+A. $0,4\ N$
+B. $70\ N$
+C. $100\ N$
+D. $1000\ N$
+6. Khi úp cốc đầy nước có đậy kín bìa mỏng, bìa không rơi vì lí do nào?
+A. Áp suất khí quyển tác dụng lên bìa từ phía dưới
+B. Nước dính chặt vào thành cốc
+C. Bìa nhẹ hơn nước
+D. Không khí trong cốc đẩy bìa xuống
+
+### khtn-8-1-lesson-17 (Khoa học tự nhiên 8: Lực đẩy Archimedes)
+## Mục tiêu
+- Nêu được lực đẩy Archimedes tác dụng lên vật nhúng trong chất lỏng.
+- Tính được độ lớn của lực đẩy Archimedes theo công thức chuẩn.
+
+## Kiến thức cần nhớ
+Em có bao giờ tự hỏi vì sao khi thả một quả bóng bàn vào chậu nước, em lại cảm thấy có một lực đẩy nó nổi lên không? Đó chính là lực đẩy Archimedes, một lực đặc biệt mà chất lỏng tác dụng lên mọi vật ở bên trong nó. Khi một vật được nhúng hoàn toàn hay một phần vào chất lỏng, chất lỏng sẽ đẩy vật đó hướng thẳng đứng lên trên từ dưới lên. 
+
+Độ lớn của lực đẩy Archimedes phụ thuộc vào trọng lượng phần chất lỏng bị vật chiếm chỗ. Công thức tính lực đẩy này là $F_A = d \cdot V$ hoặc $F_A = D \cdot g \cdot V$, trong đó $F_A$ là lực đẩy Archimedes tính bằng Newton, $d$ là trọng lượng riêng của chất lỏng, $D$ là khối lượng riêng của chất lỏng, $V$ là thể tích phần chất lỏng bị vật chiếm chỗ, và $g$ là gia tốc trọng trường. Nhờ lực này mà các con tàu nặng hàng nghìn tấn vẫn có thể nổi trên mặt nước biển rộng lớn.
+**Định luật Archimedes (nội dung)**
+- Một vật nhúng vào chất lỏng bị chất lỏng đẩy thẳng đứng từ dưới lên với lực có độ lớn bằng trọng lượng phần chất lỏng bị vật chiếm chỗ.
+
+**Thí nghiệm kiểm tra bằng lực kế**
+- Dụng cụ: lực kế, vật nặng (quả nặng), cốc nước. Cách làm: treo vật vào lực kế, đọc số chỉ $P$ ngoài không khí. Nhúng vật vào nước (chìm hoàn toàn), đọc số chỉ $P'$. Hiện tượng: $P' < P$. Kết luận: nước đẩy vật lên với lực $F_A = P - P'$.
+
+**Điều kiện vật nổi, vật chìm**
+- Gọi $P$ là trọng lượng vật, $F_A$ là lực đẩy khi vật chìm hoàn toàn. Nếu $F_A > P$ vật nổi lên; $F_A < P$ vật chìm xuống; $F_A = P$ vật lơ lửng trong chất lỏng.
+- Với vật đặc: $D_{vật} < D_{chất\ lỏng}$ thì vật nổi; $D_{vật} > D_{chất\ lỏng}$ thì vật chìm; bằng nhau thì lơ lửng. Khi vật nổi yên trên mặt chất lỏng, $F_A = P$ (lực đẩy cân bằng với trọng lượng).
+
+## Ví dụ
+**Ví dụ 1.** Tính lực đẩy Archimedes tác dụng lên một khối sắt có thể tích $0,02 \text{ m}^3$ được nhúng chìm hoàn toàn trong nước. Biết trọng lượng riêng của nước là $10000 \text{ N/m}^3$.
+Bước 1. Xác định các đại lượng đã cho gồm thể tích phần chìm $V = 0,02 \text{ m}^3$ và trọng lượng riêng của nước $d = 10000 \text{ N/m}^3$.
+Bước 2. Áp dụng công thức tính lực đẩy Archimedes $F_A = d \cdot V$ để tìm kết quả.
+Bước 3. Thay số vào ta có $F_A = 10000 \cdot 0,02 = 200 \text{ N}$.
+
+**Ví dụ 2.** Một quả cầu nhôm có thể tích $0,005 \text{ m}^3$ chìm hoàn toàn trong một bình dầu có trọng lượng riêng $8000 \text{ N/m}^3$. Tính độ lớn lực đẩy Archimedes của dầu tác dụng lên quả cầu.
+Bước 1. Tóm tắt đề bài với $V = 0,005 \text{ m}^3$ và $d = 8000 \text{ N/m}^3$.
+Bước 2. Sử dụng công thức $F_A = d \cdot V$.
+Bước 3. Tính toán ra kết quả $F_A = 8000 \cdot 0,005 = 40 \text{ N}$.
+**Ví dụ 3.** Vật treo vào lực kế chỉ $5\ N$ trong không khí; nhúng chìm vào nước lực kế chỉ $3\ N$. Tính $F_A$ và cho biết vật nổi hay chìm.
+Bước 1. $F_A = P - P' = 5 - 3 = 2\ N$.
+Bước 2. Khi chìm hoàn toàn, $F_A = 2\ N < P = 5\ N$ nên thả ra vật sẽ chìm.
+
+**Ví dụ 4.** Khối gỗ $D = 600\ kg/m^3$ thả vào nước ($D = 1000\ kg/m^3$) nổi hay chìm?
+Bước 1. So sánh $600 < 1000$.
+Bước 2. Vậy khối gỗ nổi trên mặt nước.
+
+## Dễ nhầm
+- Nhầm lẫn giữa thể tích toàn bộ của vật và thể tích phần vật thực sự chìm trong chất lỏng khi tính lực đẩy.
+- Quên đổi đơn vị thể tích từ đề bài sang mét khối trước khi tiến hành tính toán.
+
+## Tóm tắt
+- Lực đẩy Archimedes là lực hướng lên do chất lỏng tác dụng lên vật nhúng trong đó.
+- Công thức tính là $F_A = d \cdot V$ với $d$ là trọng lượng riêng chất lỏng và $V$ là thể tích phần chìm.
+
+CÂU HỎI
+1. Đại lượng nào sau đây không tham gia vào công thức tính lực đẩy Archimedes?
+A. Gia tốc trọng trường tại nơi đặt bình thí nghiệm.
+B. Thể tích phần chất lỏng bị vật chiếm chỗ.
+C. Khối lượng riêng của chất liệu làm vật.
+D. Trọng lượng riêng của chất lỏng.
+2. Một vật có thể tích $0,01 \text{ m}^3$ chìm hoàn toàn trong nước có trọng lượng riêng $10000 \text{ N/m}^3$. Lực đẩy Archimedes tác dụng lên vật là bao nhiêu?
+A. $100 \text{ N}$
+B. $10 \text{ N}$
+C. $1000 \text{ N}$
+D. $1 \text{ N}$
+3. Phát biểu nào sau đây là đúng khi nói về chiều của lực đẩy Archimedes?
+A. Có phương ngang và chiều từ trái sang phải.
+B. Có phương thẳng đứng và chiều hướng từ dưới lên trên.
+C. Có phương ngang và chiều từ phải sang trái.
+D. Có phương thẳng đứng và chiều hướng từ trên xuống dưới.
+4. Khi một vật được thả chìm sâu hơn trong cùng một loại chất lỏng, độ lớn lực đẩy Archimedes tác dụng lên vật sẽ thay đổi thế nào nếu thể tích phần chìm không đổi?
+A. Giảm đi vì áp suất chất lỏng tăng theo độ sâu.
+B. Tăng lên do vật nằm ở vị trí sâu hơn trong bình.
+C. Không thay đổi vì thể tích phần chìm giữ nguyên.
+D. Bằng không vì lực đã bị triệt tiêu ở dưới sâu.
+5. Vật được treo vào lực kế, ngoài không khí chỉ $8\ N$, khi nhúng chìm trong nước chỉ $5\ N$. Lực đẩy Archimedes tác dụng lên vật là bao nhiêu?
+A. $13\ N$
+B. $3\ N$
+C. $5\ N$
+D. $8\ N$
+6. Vật đặc có khối lượng riêng $2700\ kg/m^3$ thả vào nước thì hiện tượng nào xảy ra?
+A. Lơ lửng
+B. Nổi một nửa
+C. Nổi hoàn toàn
+D. Chìm xuống
+
+### khtn-8-1-lesson-18 (Khoa học tự nhiên 8: Tác dụng làm quay của lực. Moment lực)
+## Mục tiêu
+- Hiểu được tác dụng làm quay của lực và khái niệm moment lực.
+- Vận dụng được kiến thức về moment lực để giải thích một số hiện tượng quen thuộc trong đời sống.
+
+## Kiến thức cần nhớ
+Khi em dùng tay vặn bản lề để mở cửa hay dùng cờ lê siết chặt ốc vít, lực tác dụng không chỉ làm vật chuyển động thẳng mà còn làm vật quay quanh một điểm hoặc một trục cố định. Tác dụng làm quay của lực này mạnh hay yếu phụ thuộc vào độ lớn của lực và khoảng cách từ trục quay đến giá của lực. 
+
+Đại lượng đặc trưng cho tác dụng làm quay của lực gọi là moment lực. 
+- Trục quay là đường thẳng mà vật quay quanh đó.
+- Khoảng cách từ trục quay đến giá của lực gọi là tay đòn.
+- Công thức tính moment lực là $M = F \cdot d$, trong đó $M$ là moment lực đơn vị là ni-tô nhân mét (kí hiệu $N \cdot m$), $F$ là lực tác dụng đơn vị là ni-tô, $d$ là tay đòn đơn vị là mét.
+**Thí nghiệm về tác dụng làm quay của lực**
+- Dụng cụ: một thước thẳng có lỗ ở chính giữa lắp vào giá làm trục quay, lực kế, thước đo. Cách làm: treo một quả nặng ở vị trí cách trục $10\ cm$; móc lực kế vào các vị trí cách trục lần lượt $10\ cm$, $20\ cm$, $30\ cm$ rồi kéo vuông góc thanh sao cho thanh nằm ngang. Đọc số chỉ lực kế mỗi lần.
+- Hiện tượng: tay đòn càng lớn thì lực cần để giữ thanh cân bằng càng nhỏ. Kết luận: tác dụng làm quay phụ thuộc vào cả độ lớn lực $F$ và tay đòn $d$. Đó là lí do cờ lê dài vặn ốc dễ hơn cờ lê ngắn.
+
+**Chiều quay và quy tắc moment**
+- Lực có thể làm vật quay cùng chiều kim đồng hồ hoặc ngược chiều kim đồng hồ.
+- Quy tắc moment: vật có trục quay cố định ở trạng thái cân bằng khi tổng các moment lực làm vật quay theo chiều kim đồng hồ bằng tổng các moment lực làm vật quay ngược chiều kim đồng hồ.
+- Lực có giá đi qua trục quay có tay đòn bằng $0$ nên moment của nó bằng $0$.
+
+## Ví dụ
+**Ví dụ 1.** Tính moment lực tác dụng lên một cánh cửa khi em dùng lực $10\text{ N}$ tác dụng vuông góc ở khoảng cách $0,5\text{ m}$ từ bản lề.
+Bước 1. Xác định các đại lượng đã cho gồm lực $F = 10\text{ N}$ và tay đòn $d = 0,5\text{ m}$.
+Bước 2. Áp dụng công thức tính moment lực ta có $M = 10 \cdot 0,5 = 5\text{ N}\cdot\text{m}$.
+**Ví dụ 2.** Dùng cờ lê dài $0,2\ m$, tác dụng lực $30\ N$ vuông góc vào đầu cờ lê. Tính moment lực.
+Bước 1. Tay đòn $d = 0,2\ m$, lực $F = 30\ N$.
+Bước 2. $M = F \cdot d = 30 \cdot 0,2 = 6\ N \cdot m$.
+
+**Ví dụ 3.** Thanh có trục quay ở giữa. Bên trái, lực $F_1 = 20\ N$ cách trục $0,3\ m$. Bên phải đặt lực $F_2$ cách trục $0,2\ m$. Tính $F_2$ để thanh cân bằng.
+Bước 1. $M_1 = 20 \cdot 0,3 = 6\ N \cdot m$.
+Bước 2. Cân bằng thì $M_2 = M_1$ nên $F_2 \cdot 0,2 = 6$, suy ra $F_2 = 30\ N$.
+
+## Dễ nhầm
+- Nhầm lẫn giữa khoảng cách từ điểm đặt lực đến trục quay và tay đòn. Tay đòn bắt buộc phải là khoảng cách vuông góc từ trục quay đến giá của lực.
+
+## Tóm tắt
+- Lực có thể làm vật quay quanh một trục.
+- Moment lực đặc trưng cho tác dụng làm quay và được tính bằng tích của lực với tay đòn.
+
+CÂU HỎI
+1. Đại lượng nào sau đây đặc trưng cho tác dụng làm quay của lực lên một vật quanh trục?
+A. Trọng lực của vật.
+B. Công suất của lực.
+C. Moment của lực.
+D. Áp lực của mặt sàn.
+2. Đơn vị của moment lực trong hệ đơn vị đo lường hợp pháp là gì?
+A. Ni-tô trên mét vuông.
+B. Ni-tô nhân mét.
+C. Jun trên giây.
+D. Ki-lô-gam trên mét khối.
+3. Khi em mở một cánh cửa, trục quay của cửa nằm ở vị trí nào?
+A. Tay nắm cửa ở phía đối diện.
+B. Đường thẳng đi qua các bản lề cửa.
+C. Tâm chính giữa của cánh cửa.
+D. Cạnh dưới sát mặt nền nhà.
+4. Nếu tăng gấp đôi lực tác dụng vuông góc vào cánh cửa và giữ nguyên khoảng cách từ trục quay đến điểm đặt lực thì điều gì xảy ra với moment lực?
+A. Giảm đi một nửa so với ban đầu.
+B. Tăng lên gấp bốn lần ban đầu.
+C. Không thay đổi so với ban đầu.
+D. Tăng lên gấp đôi ban đầu.
+5. Khi dùng cờ lê dài hơn để vặn một con ốc (cùng lực vuông góc), moment lực thay đổi như thế nào?
+A. Tăng lên vì tay đòn lớn hơn
+B. Giảm đi vì tay đòn lớn hơn
+C. Không đổi
+D. Bằng $0$
+6. Thanh quay quanh trục O. Lực $F_1 = 10\ N$ ở cách O là $0,4\ m$ làm thanh quay thuận chiều kim đồng hồ. Lực $F_2$ ở cách O là $0,2\ m$ làm thanh quay ngược chiều. Để thanh cân bằng thì $F_2$ bằng bao nhiêu?
+A. $5\ N$
+B. $10\ N$
+C. $20\ N$
+D. $2\ N$
+
+### khtn-8-1-lesson-19 (Khoa học tự nhiên 8: Đòn bẩy và ứng dụng)
+## Mục tiêu
+- Nêu được cấu tạo chung của đòn bẩy và lấy được ví dụ về đòn bẩy trong thực tế cuộc sống.
+- Giải thích được cách đòn bẩy giúp con người làm việc dễ dàng hơn và áp dụng được vào các bài tập cơ bản.
+
+## Kiến thức cần nhớ
+Khi em dùng cây gậy để bẩy một hòn đá to lên, em đang sử dụng một máy cơ đơn giản gọi là đòn bẩy.
+- Cấu tạo của đòn bẩy gồm có điểm tựa gọi là ký hiệu là $O$, điểm tác dụng của lực cần nâng gọi là điểm tác dụng của lực $F_1$, và điểm tác dụng của lực của tay người tác dụng vào gọi là điểm tác dụng của lực $F_2$.
+- Đòn bẩy giúp con người làm việc nhẹ nhàng hơn bằng cách thay đổi hướng của lực hoặc làm thay đổi độ lớn của lực tác dụng.
+- Khi khoảng cách từ điểm tựa đến điểm đặt lực của tay lớn hơn khoảng cách từ điểm tựa đến điểm đặt lực của vật, ta dùng lực nhỏ hơn để nâng vật.
+**Ba loại đòn bẩy**
+- Cấu tạo: điểm tựa $O$, điểm đặt lực $F_1$ (thường là lực cản của vật), điểm đặt lực $F_2$ (lực tác dụng của tay), với các tay đòn $d_1$, $d_2$ tính từ điểm tựa.
+- Loại 1: điểm tựa nằm giữa hai lực. Ví dụ: bập bênh, kéo cắt giấy, kìm. Loại này có thể đổi hướng của lực (đè xuống để nâng lên).
+- Loại 2: lực cản của vật nằm giữa điểm tựa và lực tác dụng. Ví dụ: xe cút kít, cái mở nắp chai. Loại này luôn có lợi về lực vì tay đòn của lực tay lớn hơn.
+- Loại 3: lực tác dụng của tay nằm giữa điểm tựa và lực cản. Ví dụ: nhíp, cần câu. Loại này không có lợi về lực nhưng lợi về quãng đường và thao tác chính xác.
+
+**Điều kiện cân bằng của đòn bẩy**
+- Đòn bẩy cân bằng khi $F_1 \cdot d_1 = F_2 \cdot d_2$. Suy ra $\frac{F_1}{F_2} = \frac{d_2}{d_1}$: tay đòn của lực nào dài hơn thì lực đó nhỏ hơn.
+- Đổi hướng lực: dùng bập bênh hoặc xà beng, ta tác dụng lực xuống để vật bị nâng lên.
+
+## Ví dụ
+**Ví dụ 1.** Một cái bập bênh ở công viên có điểm tựa nằm ở chính giữa thanh gỗ. Bạn An ngồi ở một đầu, hỏi bạn Bình muốn bập bênh thăng bằng thì phải ngồi thế nào.
+Bước 1. Xác định điểm tựa là trục chính giữa của bập bênh, khoảng cách từ điểm tựa đến hai đầu ghế là bằng nhau.
+Bước 2. Để bập bênh thăng bằng, trọng lượng của hai bạn nhân với khoảng cách từ vị trí ngồi đến điểm tựa phải bằng nhau, nghĩa là bạn Bình phải ngồi ở đầu bên kia và có cân nặng tương đương bạn An.
+**Ví dụ 2.** Dùng xà beng để nâng tảng đá nặng $1200\ N$. Khoảng cách từ điểm tựa đến tảng đá là $0,2\ m$, từ điểm tựa đến tay là $1,2\ m$. Tính lực tay tối thiểu.
+Bước 1. Điều kiện cân bằng: $F_1 \cdot d_1 = F_2 \cdot d_2$ với $F_1 = 1200\ N$, $d_1 = 0,2\ m$, $d_2 = 1,2\ m$.
+Bước 2. $F_2 = \frac{1200 \cdot 0,2}{1,2} = 200\ N$.
+
+**Ví dụ 3.** Phân loại: (a) kéo; (b) xe cút kít; (c) nhíp.
+Bước 1. Kéo: trục xoay ở giữa hai lực nên là loại $1$.
+Bước 2. Xe cút kít: bánh xe là điểm tựa, vật ở giữa nên loại $2$; nhíp: tay ở giữa điểm tựa và đầu gắp nên loại $3$.
+
+## Dễ nhầm
+- Nhầm lẫn giữa vị trí của điểm tựa và vị trí tay người cầm khi phân tích các loại đòn bẩy trong thực tế.
+
+## Tóm tắt
+- Đòn bẩy là máy cơ đơn giản giúp biến đổi lực để làm việc dễ hơn.
+- Cấu tạo đòn bẩy luôn có điểm tựa, điểm tác dụng lực của vật và điểm tác dụng lực của tay.
+
+CÂU HỎI
+1. Bộ phận nào sau đây luôn có trên mọi loại đòn bẩy khi chúng ta sử dụng trong thực tế đời sống hàng ngày?
+A. Ròng rọc cố định giúp thay đổi chiều của lực kéo dây.
+B. Điểm tựa để thanh cứng có thể quay quanh đó.
+C. Mặt phẳng nghiêng giúp kéo vật lên cao nhẹ nhàng.
+D. Bánh xe có rãnh để luồn sợi dây cáp qua.
+2. Đâu là dụng cụ hoạt động theo nguyên tắc của đòn bẩy khi chúng ta dùng để cắt các vật liệu mỏng?
+A. Cái kéo cắt giấy.
+B. Cái thước kẻ bằng nhựa.
+C. Cái com pa vẽ hình tròn.
+D. Cuốn sách giáo khoa.
+3. Khi sử dụng đòn bẩy để nâng một vật nặng lên cao, điều kiện nào giúp chúng ta dùng lực kéo nhỏ hơn trọng lượng của vật?
+A. Khoảng cách từ điểm tựa đến điểm đặt lực của tay nhỏ hơn khoảng cách từ điểm tựa đến vật.
+B. Khoảng cách từ điểm tựa đến điểm đặt lực của tay lớn hơn khoảng cách từ điểm tựa đến vật.
+C. Đặt điểm tựa dịch chuyển đến sát vị trí của vật nặng cần nâng lên.
+D. Tác dụng lực trực tiếp vào vật nặng mà không thông qua thanh đòn bẩy.
+4. Trong các dụng cụ sau đây, dụng cụ nào không phải là ứng dụng của đòn bẩy trong đời sống?
+A. Cái búa dùng để nhổ đinh ra khỏi gỗ.
+B. Cái cày dùng để lật đất trên ruộng.
+C. Cái bấm móng tay nhỏ gọn.
+D. Cái xe cút kít chở vật liệu.
+5. Dụng cụ nào sau đây là đòn bẩy loại $3$ (lực tay nằm giữa điểm tựa và lực cản)?
+A. Cái kéo
+B. Xe cút kít
+C. Bập bênh
+D. Cái nhíp
+6. Một đòn bẩy cân bằng với $F_1 = 100\ N$, $d_1 = 0,5\ m$, $d_2 = 2\ m$. Lực $F_2$ bằng bao nhiêu?
+A. $400\ N$
+B. $50\ N$
+C. $25\ N$
+D. $200\ N$
+
+### khtn-8-2-lesson-20 (Khoa học tự nhiên 8: Hiện tượng nhiễm điện do cọ xát)
+## Mục tiêu
+- Nêu được hiện tượng nhiễm điện do cọ xát và giải thích vì sao các vật có thể nhiễm điện.
+- Thực hiện được thí nghiệm tạo ra vật nhiễm điện bằng cách cọ xát để quan sát các biểu hiện của chúng.
+
+## Kiến thức cần nhớ
+Em hãy quan sát chiếc thước nhựa sau khi cọ xát vào tóc khô lại có thể hút các mẩu giấy vụn nhỏ. Đó chính là hiện tượng nhiễm điện do cọ xát, một hiện tượng rất thú vị trong chương trình Khoa học tự nhiên lớp tám.
+- Khi cọ xát các vật khác nhau như thước nhựa, thanh thủy tinh vào vải khô hay tóc, vật có khả năng hút các vật nhẹ khác hoặc làm sáng bóng đèn bút thử điện.
+- Vật bị nhiễm điện còn gọi là vật mang điện tích. Điện tích gồm hai loại là điện tích dương và điện tích âm.
+- Các vật nhiễm điện cùng loại thì đẩy nhau, khác loại thì hút nhau. Nguyên nhân là do sự dịch chuyển của các hạt electron từ vật này sang vật khác khi có cọ xát.
+**Thí nghiệm nhiễm điện do cọ xát**
+- Dụng cụ: thước nhựa, khăn len hoặc tóc khô, vụn giấy nhỏ, bóng bay. Cách làm: cọ xát thước nhựa vào khăn khô khoảng $20$ lần rồi đưa lại gần vụn giấy; cọ bóng bay vào tóc khô rồi áp vào tường. Hiện tượng: giấy bị hút lên, bóng bay dính vào tường. Kết luận: cọ xát làm vật nhiễm điện, vật nhiễm điện hút được vật nhẹ. Thí nghiệm thành công nhất khi trời khô; không khí ẩm làm điện tích mất đi nhanh.
+
+**Giải thích một số hiện tượng thực tế**
+- Sét: trong mây giông, các hạt nước, đá cọ xát vào nhau làm mây nhiễm điện; khi chênh lệch điện tích đủ lớn, xảy ra phóng điện giữa mây và đất. Phòng tránh: khi có giông không trú dưới cây cao, đứng giữa trời trống; nên vào nhà kín; công trình cao có cột thu lôi.
+- Bụi bám cánh quạt: cánh quạt quay cọ xát với không khí nên nhiễm điện và hút bụi nhẹ.
+- Tiếng lách tách khi cởi áo len: các sợi vải cọ xát bị nhiễm điện, khi tách ra có phóng điện nhỏ gây tiếng lách tách, đôi khi thấy tia sáng trong bóng tối.
+- Tóc dựng lên khi chải bằng lược nhựa: tóc nhiễm điện cùng loại nên đẩy nhau.
+
+## Ví dụ
+**Ví dụ 1.** Dùng khăn vải khô cọ xát mạnh vào một thanh thước nhựa rồi đưa lại gần các mẩu giấy vụn. Hiện tượng gì sẽ xảy ra với các mẩu giấy vụn.
+Bước 1. Xác định hiện tượng cọ xát làm thước nhựa nhiễm điện.
+Bước 2. Vật nhiễm điện có khả năng hút các vật nhẹ như mẩu giấy vụn.
+**Ví dụ 2.** Vì sao quạt trần dùng lâu thường có lớp bụi bám ở cánh quạt?
+Bước 1. Cánh quạt quay cọ xát với không khí nên bị nhiễm điện.
+Bước 2. Cánh quạt nhiễm điện hút các hạt bụi nhẹ trong không khí nên bụi bám vào.
+
+## Dễ nhầm
+- Nhầm lẫn cho rằng mọi vật cọ xát đều nhiễm điện mạnh như nhau, thực tế mức độ phụ thuộc vào bản chất chất liệu của vật.
+
+## Tóm tắt
+- Cọ xát làm cho nhiều vật bị nhiễm điện.
+- Vật nhiễm điện có khả năng hút các vật nhẹ.
+
+CÂU HỎI
+1. Hiện tượng nào xảy ra khi chải đầu bằng lược nhựa khô vào những ngày thời tiết khô ráo?
+A. Tóc bị đẩy ra xa và không dính vào lược nhựa nữa.
+B. Tóc bị lược nhựa hút lại gần do đã bị nhiễm điện.
+C. Tóc và lược nhựa đều không có sự thay đổi nào.
+D. Tóc tự động rụng xuống do tác dụng của trọng lực.
+2. Phát biểu nào sau đây là đúng khi nói về hai vật mang điện tích?
+A. Hai vật mang điện tích cùng loại thì đẩy nhau.
+B. Hai vật mang điện tích khác loại thì đẩy nhau.
+C. Hai vật mang điện tích cùng loại thì hút nhau.
+D. Hai vật mang điện tích trái dấu thì đứng yên.
+3. Nguyên nhân chính khiến thước nhựa bị nhiễm điện sau khi cọ xát với vải khô là gì?
+A. Do sự truyền nhiệt độ từ vải sang thước nhựa.
+B. Do sự dịch chuyển của các electron qua lại.
+C. Do sự bay hơi của nước có trên bề mặt thước.
+D. Do áp suất tác dụng lên bề mặt thước nhựa.
+4. Để nhận biết một vật có bị nhiễm điện hay không, em có thể làm cách nào sau đây?
+A. Đưa vật lại gần nguồn điện xoay chiều trong nhà.
+B. Đưa vật lại gần các mẩu giấy vụn nhỏ và nhẹ.
+C. Cho vật tiếp xúc trực tiếp với một chậu nước sạch.
+D. Chiếu đèn pin sáng vào bề mặt của vật nhiễm điện.
+5. Hiện tượng sét xảy ra là do nguyên nhân nào?
+A. Mây giông nhiễm điện, phóng điện giữa mây và đất
+B. Mây bị nhiễm nhiệt
+C. Gió thổi mạnh làm mây va vào núi
+D. Nước mưa nóng lên
+6. Khi có giông sét, việc nào dưới đây là an toàn?
+A. Trú dưới gốc cây cao ở giữa cánh đồng
+B. Giơ cao dù kim loại
+C. Vào nhà hoặc nơi kín có che chắn
+D. Đứng ở bờ hồ trống trải
+
+### khtn-8-2-lesson-21 (Khoa học tự nhiên 8: Dòng điện, nguồn điện)
+## Mục tiêu
+- Nêu được khái niệm dòng điện và kể tên được các nguồn điện thường gặp trong thực tế.
+- Lắp ráp được một mạch điện đơn giản để bóng đèn sáng nhờ nguồn điện.
+
+## Kiến thức cần nhớ
+Em hãy quan sát chiếc đèn pin sáng khi bật công tắc để thấy vai trò của nguồn điện trong việc tạo ra dòng các hạt mang điện. Dòng điện là dòng các điện tích dịch chuyển có hướng. Nguồn điện là thiết bị có khả năng cung cấp dòng điện để duy trì các thiết bị điện hoạt động ổn định. Mỗi nguồn điện đều có hai cực là cực dương và cực âm. Pin và ắc quy là hai loại nguồn điện quen thuộc. Cực dương của nguồn điện thường được kí hiệu bằng dấu cộng và cực âm kí hiệu bằng dấu trừ. Dòng điện chỉ chạy qua mạch điện kín bao gồm các thiết bị điện nối liền với hai cực của nguồn điện bằng dây dẫn.
+**Chất dẫn điện và chất cách điện**
+- Chất dẫn điện (vật dẫn điện) là chất cho dòng điện đi qua, như kim loại (đồng, nhôm, sắt), than chì, dung dịch muối, nước muối. Cơ thể người cũng dẫn điện nên chạm vào dây điện trần rất nguy hiểm.
+- Chất cách điện (vật không dẫn điện) là chất không cho dòng điện đi qua, như nhựa, cao su, sứ, thuỷ tinh, gỗ khô, giấy khô. Nước tinh khiết dẫn điện rất kém, còn nước tự nhiên có lẫn muối khoáng nên dẫn điện.
+- Ứng dụng: dây điện có lõi đồng (dẫn điện) bọc nhựa hoặc cao su (cách điện); tay cầm của tua vít điện, phích cắm làm bằng nhựa.
+
+**Thí nghiệm kiểm tra vật dẫn điện**
+- Lắp mạch gồm pin, bóng đèn nhỏ và hai đầu hở của dây. Lần lượt nối vật cần thử (thìa kim loại, thước nhựa, thanh gỗ khô, mẩu than chì, cốc nước muối) vào chỗ hở. Vật nào làm đèn sáng là vật dẫn điện; đèn không sáng là vật cách điện. Lưu ý: chỉ dùng pin, không thử với điện lưới trong nhà.
+
+## Ví dụ
+**Ví dụ 1.** Xác định thiết bị nào sau đây là nguồn điện trong các dụng cụ dùng pin.
+Bước 1. Quan sát cấu tạo của các dụng cụ như đèn pin, máy tính bỏ túi hay đồng hồ treo tường.
+Bước 2. Nhận biết bộ phận cung cấp điện năng cho dụng cụ hoạt động chính là viên pin.
+**Ví dụ 2.** Vì sao dây điện trong nhà có lõi bằng đồng và lớp vỏ bằng nhựa?
+Bước 1. Đồng là chất dẫn điện tốt nên truyền dòng điện dễ dàng.
+Bước 2. Lớp vỏ nhựa là chất cách điện, ngăn dòng điện truyền ra ngoài và giúp người dùng không bị điện giật.
+
+## Dễ nhầm
+- Nhầm lẫn giữa dòng điện và điện tích tự do. Dòng điện yêu cầu các điện tích phải dịch chuyển có hướng, không phải đứng yên hay chuyển động hỗn loạn.
+
+## Tóm tắt
+- Dòng điện là dòng các điện tích dịch chuyển có hướng.
+- Nguồn điện cung cấp dòng điện và có hai cực dương, cực âm.
+
+CÂU HỎI
+1. Bộ phận nào dưới đây đóng vai trò là nguồn điện trong mạch điện của một chiếc đèn pin thông thường?
+A. Công tắc bật tắt
+B. Viên pin gắn bên trong
+C. Bóng đèn nhỏ phát sáng
+D. Dây dẫn nối các bộ phận
+2. Dòng điện được định nghĩa là gì?
+A. Dòng các nguyên tử chuyển động hỗn loạn không ngừng trong vật dẫn
+B. Dòng các điện tích dịch chuyển có hướng qua các thiết bị tiêu thụ
+C. Dòng không khí chuyển động từ nơi áp suất cao đến nơi áp suất thấp
+D. Dòng nước chảy từ trên cao xuống thấp qua các ống dẫn nước
+3. Kí hiệu nào sau đây dùng để chỉ cực âm của một nguồn điện?
+A. Kí hiệu dấu trừ
+B. Kí hiệu chữ N
+C. Kí hiệu dấu cộng
+D. Kí hiệu chữ S
+4. Thiết bị nào sau đây không phải là nguồn điện thường dùng trong đời sống?
+A. Ắc quy xe máy
+B. Pin mặt trời
+C. Bóng đèn sợi đốt
+D. Pin tiểu của đồng hồ
+5. Chất nào sau đây thường dùng làm vỏ bọc dây điện vì cách điện tốt?
+A. Đồng
+B. Nhôm
+C. Sắt
+D. Nhựa
+6. Trong mạch thử gồm pin, bóng đèn và hai đầu hở, vật nào sau đây làm đèn sáng khi nối vào chỗ hở?
+A. Thước nhựa
+B. Mẩu than chì
+C. Thanh gỗ khô
+D. Mẩu cao su
+
+### khtn-8-2-lesson-22 (Khoa học tự nhiên 8: Mạch điện đơn giản)
+## Mục tiêu
+- Nêu được các bộ phận chính của một mạch điện đơn giản gồm nguồn điện, dây dẫn, công tắc và thiết bị tiêu thụ điện.
+- Lắp ráp được một mạch điện đơn giản để bóng đèn sáng bình thường.
+
+## Kiến thức cần nhớ
+Em hãy quan sát một chiếc đèn pin khi bật sáng để thấy các bộ phận kết nối với nhau như thế nào nhé. Mạch điện đơn giản là tập hợp các thiết bị được nối với nhau để dòng điện chạy qua. 
+
+- Nguồn điện: cung cấp dòng điện để duy trì hoạt động, ví dụ như pin.
+- Dây dẫn điện: làm bằng kim loại để truyền điện từ nguồn tới các thiết bị.
+- Công tắc (khóa điện): dùng để đóng hoặc mở mạch điện, giúp bật hoặc tắt thiết bị.
+- Thiết bị tiêu thụ điện: nhận năng lượng điện để hoạt động, ví dụ như bóng đèn $6\text{ V}$.
+- Chiều dòng điện quy ước trong mạch là chiều đi từ cực dương qua dây dẫn và các thiết bị điện tới cực âm của nguồn điện.
+**Kí hiệu các thiết bị trong sơ đồ mạch điện**
+- Pin, nguồn điện: hai vạch song song, vạch dài là cực dương, vạch ngắn là cực âm. Bóng đèn: vòng tròn có dấu chéo bên trong. Công tắc: một đoạn thẳng có thể đóng hoặc hở.
+- Điện trở: hình chữ nhật nhỏ nằm trên dây. Biến trở: hình chữ nhật có thêm mũi tên chỉ con chạy. Chuông điện: kí hiệu hình chuông.
+- Ampe kế: vòng tròn có chữ A. Vôn kế: vòng tròn có chữ V.
+- Diode: hình tam giác có một vạch chắn, dòng điện đi theo chiều mũi tam giác. LED: kí hiệu diode kèm hai mũi tên hướng ra, thể hiện phát ra ánh sáng.
+- Cách vẽ sơ đồ: vẽ nguồn điện, dây dẫn thẳng ngang dọc, nối tiếp công tắc và thiết bị thành vòng kín; đánh dấu cực nguồn.
+
+**Các bước mắc mạch điện đơn giản (nối tiếp)**
+- Bước 1: vẽ sơ đồ mạch gồm pin, công tắc, bóng đèn, dây nối. Bước 2: để công tắc mở. Bước 3: nối cực dương của pin với công tắc, công tắc với bóng đèn, bóng đèn với cực âm của pin. Bước 4: kiểm tra các mối nối chắc chắn rồi đóng công tắc, đèn sáng.
+- Mạch nối tiếp: các thiết bị nối liên tiếp nhau trên một đường; dòng điện qua mỗi thiết bị như nhau; nếu một thiết bị hỏng hoặc tháo ra thì cả mạch bị hở và các thiết bị còn lại cũng ngừng hoạt động.
+
+**Nhận biết thiết bị điện và sử dụng điện an toàn**
+- Thiết bị điện gồm: nguồn điện (pin, ổ điện), thiết bị tiêu thụ (đèn, quạt, ấm điện), thiết bị đóng ngắt (công tắc), thiết bị bảo vệ (cầu chì, cầu dao). Cầu chì có dây mảnh, khi dòng điện quá lớn sẽ nóng chảy và ngắt mạch để bảo vệ thiết bị.
+- Quy tắc an toàn: điện lưới trong nhà ở nước ta là $220\ V$ rất nguy hiểm đến tính mạng; không chạm vào ổ cắm hở, dây điện trần hoặc dây bị hở vỏ; không chạm vào thiết bị điện khi tay ướt hoặc đứng chỗ ẩm; không cắm quá nhiều thiết bị vào một ổ cắm; ngắt điện (rút phích, tắt cầu dao) trước khi sửa chữa; không tự ý sửa chữa mạng điện.
+
+## Ví dụ
+**Ví dụ 1.** Em hãy cho biết bộ phận nào dùng để bật hoặc tắt bóng đèn trong mạch điện đơn giản?
+Bước 1. Xác định chức năng của các linh kiện trong mạch điện.
+Bước 2. Chọn linh kiện có nhiệm vụ đóng mở mạch là công tắc.
+
+**Ví dụ 2.** Chiều quy ước của dòng điện trong mạch đi qua bóng đèn là gì?
+Bước 1. Nhớ lại quy ước chiều dòng điện trong mạch điện kín.
+Bước 2. Xác định dòng điện đi ra từ cực dương và đi vào cực âm của nguồn điện.
+**Ví dụ 3.** Vẽ sơ đồ mạch điện gồm pin, công tắc, bóng đèn nối tiếp.
+Bước 1. Vẽ kí hiệu pin, công tắc, bóng đèn.
+Bước 2. Nối chúng bằng dây dẫn thành vòng kín: cực dương pin $\rightarrow$ công tắc $\rightarrow$ bóng đèn $\rightarrow$ cực âm pin.
+
+**Ví dụ 4.** Một đoạn dây điện bị hở vỏ đồng trần trong phòng ẩm. Em nên làm gì?
+Bước 1. Không chạm vào dây; ngắt nguồn điện nếu an toàn.
+Bước 2. Báo cho người lớn để thợ điện sửa chữa; không tự quấn băng dính khi chưa ngắt điện.
+
+## Dễ nhầm
+- Nhầm lẫn giữa chiều dòng điện quy ước với chiều dịch chuyển thực tế của các electron tự do bên trong dây dẫn kim loại.
+
+## Tóm tắt
+- Mạch điện đơn giản gồm nguồn điện, dây dẫn, công tắc và thiết bị tiêu thụ điện.
+- Dòng điện chỉ chạy trong mạch điện kín.
+- Chiều dòng điện quy ước đi từ cực dương qua thiết bị điện đến cực âm.
+
+CÂU HỎI
+1. Bộ phận nào dưới đây đóng vai trò cung cấp năng lượng điện cho mạch điện hoạt động?
+A. Dây dẫn điện bằng đồng
+B. Bóng đèn sợi đốt nhỏ
+C. Cục pin tiểu $1,5\text{ V}$
+D. Công tắc bằng nhựa
+2. Để dòng điện có thể chạy qua một bóng đèn và làm đèn sáng thì điều kiện cần là gì?
+A. Mạch điện phải là một mạch kín hoàn toàn
+B. Chỉ cần nối bóng đèn trực tiếp với công tắc
+C. Phải dùng dây dẫn bằng nhựa hoặc bằng sứ
+D. Chỉ cần nguồn điện và dây dẫn không cần bóng đèn
+3. Chiều quy ước của dòng điện trong một mạch điện kín được xác định như thế nào?
+A. Đi từ cực âm của nguồn điện qua dây dẫn tới cực dương
+B. Đi từ cực dương qua thiết bị điện và dây dẫn tới cực âm
+C. Chạy vòng tròn ngược chiều kim loại bên trong dây dẫn
+D. Chạy từ công tắc qua bóng đèn rồi quay về công tắc
+4. Trong một sơ đồ mạch điện đơn giản, ký hiệu của công tắc mở biểu thị điều gì?
+A. Dòng điện đang chạy mạnh qua bóng đèn
+B. Mạch điện đang hở và không có dòng điện
+C. Bóng đèn đang sáng với độ sáng tối đa
+D. Nguồn điện đang được sạc thêm năng lượng
+5. Kí hiệu vòng tròn có chữ V trong sơ đồ mạch điện là kí hiệu của thiết bị nào?
+A. Ampe kế
+B. Bóng đèn
+C. Công tắc
+D. Vôn kế
+6. Hành động nào sau đây là an toàn khi dùng điện?
+A. Chạm vào ổ điện khi tay còn ướt
+B. Rút phích cắm hoặc ngắt cầu dao trước khi sửa thiết bị
+C. Cắm nhiều thiết bị công suất lớn vào một ổ cắm
+D. Dùng tay không chạm dây điện trần
+
+### khtn-8-2-lesson-23 (Khoa học tự nhiên 8: Tác dụng của dòng điện)
+## Mục tiêu
+- Nêu được các tác dụng chính của dòng điện gồm tác dụng nhiệt, phát sáng, từ, hóa học và sinh lý.
+- Lấy được ví dụ thực tế cho mỗi tác dụng của dòng điện trong đời sống và học tập.
+
+## Kiến thức cần nhớ
+Khi em cắm bàn là vào ổ điện thấy nó nóng lên, đó chính là nhờ tác dụng của dòng điện. Dòng điện khi chạy qua các thiết bị khác nhau sẽ gây ra các tác dụng đặc trưng phục vụ đời sống con người.
+- Tác dụng nhiệt: Dòng điện chạy qua vật dẫn làm vật dẫn nóng lên. Ví dụ: bếp điện, nồi cơm điện.
+- Tác dụng phát sáng: Dòng điện có thể làm sáng các loại đèn như đèn LED, đèn huỳnh quang hoặc đèn bút thử điện.
+- Tác dụng từ: Dòng điện chạy qua cuộn dây dẫn quấn quanh lõi sắt làm lõi sắt trở thành nam châm điện. Ví dụ: chuông cửa điện.
+- Tác dụng hóa học: Dòng điện khi chạy qua dung dịch muối hoặc dung dịch axit có thể tách kim loại ra khỏi dung dịch. Ví dụ: mạ vàng, mạ bạc cho trang sức.
+- Tác dụng sinh lý: Dòng điện đi qua cơ thể người hoặc động vật gây ra hiện tượng co cơ hoặc giật điện. Ví dụ: châm cứu bằng điện trong y học.
+**Thí nghiệm minh hoạ các tác dụng của dòng điện**
+- Tác dụng nhiệt: mắc pin, công tắc và bóng đèn dây tóc. Đóng công tắc một lúc rồi chạm nhẹ vào vỏ bóng, thấy bóng nóng lên; dây dẫn nhỏ có thể nóng khi dòng điện lớn. Kết luận: dòng điện làm vật dẫn nóng lên.
+- Tác dụng phát sáng: nối đèn LED vào nguồn pin đúng cực (cực dương của nguồn nối với chân dài của LED) thì đèn sáng; nếu mắc ngược cực thì không sáng.
+- Tác dụng từ: quấn dây đồng có vỏ cách điện quanh một chiếc đinh sắt nhiều vòng, nối hai đầu dây với pin qua công tắc. Đóng công tắc, đưa đầu đinh lại gần các ghim giấy: ghim bị hút; ngắt công tắc, ghim rơi ra. Kết luận: cuộn dây có dòng điện làm lõi sắt thành nam châm điện.
+- Tác dụng hoá học: dùng hai điện cực than chì nhúng vào dung dịch $\text{CuSO}_4$ rồi nối với nguồn điện một chiều; sau một lúc, cực âm có lớp đồng màu đỏ bám vào. Kết luận: dòng điện làm xuất hiện chất mới ở điện cực. Lưu ý: muối đồng độc, không nếm và rửa tay sau khi làm.
+- Tác dụng sinh lí: không làm thí nghiệm trên cơ thể người; chỉ cần nhớ dòng điện lưới nhà rất nguy hiểm và có thể gây giật điện.
+
+**Cầu chì, rơ le, cầu dao tự động và chuông điện**
+- Cầu chì: có dây chì mảnh mắc nối tiếp trong mạch; khi dòng điện quá lớn, dây nóng chảy (tác dụng nhiệt) làm mạch hở để bảo vệ thiết bị.
+- Rơ le: công tắc điện từ. Dòng điện nhỏ chạy qua cuộn dây làm lõi sắt thành nam châm điện, hút lẫy để đóng hoặc ngắt mạch dòng lớn.
+- Cầu dao tự động (aptomat): tự ngắt mạch khi dòng điện quá lớn (quá tải, chập điện), dùng lại bằng cách gạt cần đóng sau khi đã khắc phục sự cố.
+- Chuông điện: khi đóng công tắc, nam châm điện hút búa gõ vào chuông; búa làm hở mạch nên nam châm mất lực, búa trở về, mạch lại kín và quá trình lặp lại nên chuông reo liên tục.
+
+## Ví dụ
+**Ví dụ 1.** Xác định tác dụng chính khi sử dụng bàn ủi điện để là quần áo.
+Bước 1. Quan sát hoạt động của bàn ủi điện khi cắm điện và thấy bộ phận dây nung nóng lên để là thẳng quần áo.
+Bước 2. Kết luận tác dụng nhiệt là tác dụng chủ yếu của bàn ủi điện.
+
+**Ví dụ 2.** Xác định tác dụng của dòng điện khi dòng điện chạy qua dung dịch đồng sulfate để mạ đồng cho chiếc chìa khóa.
+Bước 1. Theo dõi hiện tượng lớp đồng bám dần vào bề mặt chiếc chìa khóa khi có dòng điện chạy qua dung dịch.
+Bước 2. Kết luận đây là tác dụng hóa học của dòng điện.
+**Ví dụ 3.** Vì sao khi dòng điện quá lớn chạy qua, dây chì trong cầu chì bị đứt?
+Bước 1. Dòng điện lớn làm dây chì nóng lên rất nhanh (tác dụng nhiệt).
+Bước 2. Dây chì mảnh có nhiệt độ nóng chảy thấp nên nóng chảy, mạch bị hở và các thiết bị sau cầu chì được bảo vệ.
+
+## Dễ nhầm
+- Nhầm lẫn giữa tác dụng nhiệt và tác dụng phát sáng của bóng đèn dây tóc vì đèn vừa sáng vừa tỏa nhiệt rất nhiều.
+- Quên mất tác dụng sinh lý của dòng điện có thể gây nguy hiểm chết người nếu không cẩn thận khi sử dụng điện.
+
+## Tóm tắt
+- Dòng điện có năm tác dụng chính gồm nhiệt, phát sáng, từ, hóa học và sinh lý.
+- Mỗi tác dụng đều có nhiều ứng dụng thiết thực trong đời sống, kỹ thuật và y học.
+
+CÂU HỎI
+1. Dòng điện chạy qua dây dẫn của bóng đèn dây tóc làm bóng đèn vừa phát sáng vừa nóng lên. Tác dụng nào là chủ yếu của bóng đèn dây tóc khi hoạt động bình thường?
+A. Tác dụng sinh lý
+B. Tác dụng phát sáng
+C. Tác dụng hóa học
+D. Tác dụng từ
+2. Thiết bị nào sau đây hoạt động dựa trên tác dụng từ của dòng điện?
+A. Nồi cơm điện
+B. Bút thử điện
+C. Chuông cửa điện
+D. Đèn LED
+3. Hiện tượng lớp kim loại bám vào vật khi có dòng điện chạy qua dung dịch muối kim loại chứng tỏ dòng điện có tác dụng gì?
+A. Tác dụng nhiệt
+B. Tác dụng từ
+C. Tác dụng sinh lý
+D. Tác dụng hóa học
+4. Khi dòng điện đi qua cơ thể người gây co cơ, hiện tượng này thể hiện tác dụng nào của dòng điện?
+A. Tác dụng sinh lý
+B. Tác dụng phát sáng
+C. Tác dụng nhiệt
+D. Tác dụng hóa học
+5. Thiết bị nào sau đây có công dụng ngắt mạch khi dòng điện quá lớn nhờ dây mảnh nóng chảy?
+A. Chuông điện
+B. Công tắc thường
+C. Cầu chì
+D. Pin tiểu
+6. Khi quấn dây quanh đinh sắt và nối với pin, đinh hút được ghim giấy. Đó là biểu hiện của tác dụng nào?
+A. Tác dụng nhiệt
+B. Tác dụng từ
+C. Tác dụng hoá học
+D. Tác dụng sinh lí
+
+### khtn-8-2-lesson-24 (Khoa học tự nhiên 8: Cường độ dòng điện và hiệu điện thế)
+## Mục tiêu
+- Nêu được định nghĩa và đơn vị đo của cường độ dòng điện trong mạch điện.
+- Hiểu được hiệu điện thế là gì, đơn vị đo và cách dùng dụng cụ để đo.
+
+## Kiến thức cần nhớ
+Em hãy tưởng tượng dòng điện chạy qua dây dẫn giống như nước chảy trong ống nước. Cường độ dòng điện cho biết mức độ mạnh hay yếu của dòng điện, được đo bằng ampe kế với đơn vị là ampe, kí hiệu là $A$. Số chỉ của ampe kế càng lớn thì dòng điện chạy qua mạch càng mạnh. Trong khi đó, hiệu điện thế là đại lượng đặc trưng cho khả năng thực hiện công để di chuyển các hạt mang điện, được đo bằng vôn kế với đơn vị là vôn, kí hiệu là $V$. Hiệu điện thế tạo ra dòng điện giống như sự chênh lệch độ cao tạo ra dòng chảy của nước. Cả hai đại lượng này đóng vai trò rất quan trọng trong việc khảo sát và sử dụng các thiết bị điện an toàn trong gia đình.
+**Đổi đơn vị và giá trị thường gặp**
+- $1\text{ A} = 1000\text{ mA}$ nên $250\text{ mA} = 0,25\text{ A}$. $1\text{ kV} = 1000\text{ V}$; $1\text{ V} = 1000\text{ mV}$.
+- Pin tiểu thường có hiệu điện thế $1,5\text{ V}$; điện lưới trong nhà ở nước ta là $220\text{ V}$.
+- Hiệu điện thế giữa hai cực nguồn điện cho biết khả năng của nguồn tạo ra dòng điện. Khi các pin nối tiếp thì hiệu điện thế cộng lại: hai pin $1,5\text{ V}$ nối tiếp được $3\text{ V}$.
+- Mỗi thiết bị điện có hiệu điện thế định mức ghi trên vỏ (ví dụ bóng đèn $6\text{ V}$); phải dùng đúng hoặc không vượt quá giá trị này. Hiệu điện thế càng lớn thì dòng điện qua cùng một thiết bị thường càng mạnh.
+
+## Ví dụ
+**Ví dụ 1.** Số chỉ của ampe kế trong một mạch điện là $0,5\text{ A}$. Em hãy cho biết ý nghĩa của con số này.
+Bước 1. Xác định đơn vị và dụng cụ đo là ampe kế đo cường độ dòng điện.
+Bước 2. Kết luận cường độ dòng điện chạy qua mạch có độ lớn là $0,5\text{ A}$.
+
+**Ví dụ 2.** Hai đầu bóng đèn có hiệu điện thế là $12\text{ V}$. Con số này cho biết điều gì?
+Bước 1. Nhận diện đơn vị vôn đo hiệu điện thế.
+Bước 2. Khẳng định hiệu điện thế giữa hai đầu bóng đèn là $12\text{ V}$.
+**Ví dụ 3.** Đổi $300\text{ mA}$ sang ampe.
+Bước 1. $1\text{ mA} = 0,001\text{ A}$.
+Bước 2. $300\text{ mA} = 300 \cdot 0,001 = 0,3\text{ A}$.
+
+**Ví dụ 4.** Ba pin $1,5\text{ V}$ mắc nối tiếp tạo hiệu điện thế bao nhiêu?
+Bước 1. Hiệu điện thế nối tiếp là tổng các hiệu điện thế.
+Bước 2. $1,5 + 1,5 + 1,5 = 4,5\text{ V}$.
+
+## Dễ nhầm
+- Nhầm lẫn giữa đơn vị đo của cường độ dòng điện là ampe và hiệu điện thế là vôn.
+- Quên đổi đơn vị khi làm bài tập tính toán.
+
+## Tóm tắt
+- Cường độ dòng điện đo mức độ mạnh yếu của dòng điện, đơn vị là ampe ($A$).
+- Hiệu điện thế tạo ra dòng điện, đơn vị là vôn ($V$).
+
+CÂU HỎI
+1. Dụng cụ nào dưới đây được dùng để đo trực tiếp cường độ dòng điện trong mạch?
+A. Vôn kế
+B. Nhiệt kế
+C. Ampe kế
+D. Thước kẻ
+2. Đại lượng nào sau đây đặc trưng cho khả năng thực hiện công của dòng điện và có đơn vị là vôn?
+A. Điện trở suất
+B. Hiệu điện thế
+C. Công suất định mức
+D. Cường độ dòng điện
+3. Khi số chỉ trên mặt ampe kế tăng lên, điều này thể hiện hiện tượng gì trong mạch điện?
+A. Dòng điện trở nên yếu hơn lúc trước
+B. Dòng điện đi qua mạch mạnh hơn
+C. Nguồn điện đã hoàn toàn cạn kiệt pin
+D. Hiệu điện thế trong mạch bằng không
+4. Trong các biểu thức và kí hiệu vật lí thông thường, chữ cái nào được dùng để kí hiệu cho đơn vị của hiệu điện thế?
+A. V
+B. A
+C. W
+D. J
+5. Đổi $0,25\text{ A}$ sang miliampe, kết quả là bao nhiêu?
+A. $25\text{ mA}$
+B. $2,5\text{ mA}$
+C. $2500\text{ mA}$
+D. $250\text{ mA}$
+6. Hai pin tiểu $1,5\text{ V}$ mắc nối tiếp cho hiệu điện thế khoảng bao nhiêu?
+A. $0,75\text{ V}$
+B. $1,5\text{ V}$
+C. $3\text{ V}$
+D. $6\text{ V}$
+
+### khtn-8-2-lesson-25 (Khoa học tự nhiên 8: Thực hành đo cường độ dòng điện và hiệu điện thế)
+## Mục tiêu
+- Biết cách sử dụng ampe kế để đo cường độ dòng điện và vôn kế để đo hiệu điện thế trong mạch điện.
+- Rèn luyện kĩ năng lắp ráp mạch điện thực tế an toàn và ghi chép số liệu chính xác.
+
+## Kiến thức cần nhớ
+Em muốn biết các thiết bị trong nhà hoạt động tốt không thì phải đo đạc dòng điện đúng cách. Để đo cường độ dòng điện đi qua một thiết bị, em dùng ampe kế mắc nối tiếp với thiết bị đó trong mạch. Chốt dương của ampe kế phải nối về phía cực dương của nguồn điện. Để đo hiệu điện thế giữa hai đầu thiết bị, em dùng vôn kế mắc song song vào hai đầu thiết bị đó. Chốt dương của vôn kế cũng phải nối với phía cực dương của nguồn. Em cần chọn dụng cụ có giới hạn đo phù hợp với giá trị cần đo để bảo vệ thiết bị. Khi làm thí nghiệm, em phải kiểm tra kĩ các mối nối dây dẫn trước khi đóng công tắc nguồn.
+**Thí nghiệm đo cường độ dòng điện bằng ampe kế**
+- Dụng cụ: pin, công tắc, bóng đèn, ampe kế, dây nối. Cách làm: mắc mạch nối tiếp pin, công tắc, bóng đèn, ampe kế (chốt dương ampe kế về phía cực dương nguồn). Chọn thang đo lớn trước. Đóng công tắc, đọc số chỉ khi mắt nhìn vuông góc mặt đồng hồ, đọc xong mở công tắc. Làm lại với số pin tăng dần.
+- Bảng ghi kết quả (số liệu minh hoạ): $1$ pin, $I = 0,10\text{ A}$; $2$ pin, $I = 0,18\text{ A}$. Kết luận: số chỉ ampe kế là cường độ dòng điện chạy qua đèn; nguồn có hiệu điện thế lớn hơn thì cường độ dòng điện lớn hơn, đèn sáng hơn.
+
+**Thí nghiệm đo hiệu điện thế hai cực của pin**
+- Dụng cụ: vôn kế, pin tiểu, ắc quy nhỏ (nếu có), dây nối. Cách làm: nối chốt dương vôn kế với cực dương pin, chốt âm với cực âm, đọc số chỉ khi chưa nối đèn. Pin tiểu mới cho khoảng $1,5\text{ V}$; hai pin nối tiếp cho khoảng $3\text{ V}$; ắc quy xe máy thường có hiệu điện thế định mức $6\text{ V}$ hoặc $12\text{ V}$.
+- Kết luận: số chỉ vôn kế giữa hai cực cho biết khả năng sinh dòng của nguồn; pin cũ, yếu cho số chỉ nhỏ hơn. Lưu ý: không nối trực tiếp hai cực ắc quy bằng dây dẫn, không chạm vào dung dịch bên trong ắc quy.
+
+## Ví dụ
+**Ví dụ 1.** Em cần đo cường độ dòng điện chạy qua một bóng đèn với giá trị dự tính là $0,3\text{ A}$. Em nên chọn ampe kế có giới hạn đo và độ chia nhỏ nhất là bao nhiêu để đo chính xác nhất?
+Bước 1. Xác định giá trị cần đo là $0,3\text{ A}$ nhỏ hơn giới hạn đo của dụng cụ.
+Bước 2. Chọn ampe kế có giới hạn đo $0,5\text{ A}$ hoặc $1\text{ A}$ và độ chia nhỏ nhất phù hợp.
+**Ví dụ 2.** Ampe kế trong mạch có thang đo $0$ đến $0,6\text{ A}$ với $5$ vạch chia giữa các vạch $0$ và $0,1\text{ A}$; kim chỉ vào vạch thứ $9$ sau vạch $0,2\text{ A}$. Đọc giá trị.
+Bước 1. Độ chia nhỏ nhất: $0,1 : 5 = 0,02\text{ A}$.
+Bước 2. Giá trị: $0,2 + 9 \cdot 0,02 = 0,38\text{ A}$.
+
+## Dễ nhầm
+- Mắc nhầm vôn kế nối tiếp hoặc ampe kế song song làm hỏng thiết bị đo.
+- Đọc sai kết quả do không nhìn vuông góc với vạch chia trên mặt thước của dụng cụ.
+
+## Tóm tắt
+- Ampe kế đo cường độ dòng điện, mắc nối tiếp.
+- Vôn kế đo hiệu điện thế, mắc song song.
+
+CÂU HỎI
+1. Khi sử dụng ampe kế để đo cường độ dòng điện trong mạch điện một chiều, em phải mắc dụng cụ này như thế nào?
+A. Mắc song song với đoạn mạch cần đo cường độ dòng điện.
+B. Mắc nối tiếp với thiết bị cần đo cường độ dòng điện.
+C. Mắc trực tiếp vào hai cực của nguồn điện không cần tải.
+D. Mắc chéo vào hai đầu dây dẫn chính của mạch điện kín.
+2. Để đo hiệu điện thế giữa hai đầu một bóng đèn bằng vôn kế, cách mắc nào sau đây là đúng quy tắc an toàn?
+A. Mắc nối tiếp vôn kế vào cùng một nhánh với bóng đèn trong mạch.
+B. Mắc song song vôn kế vào hai đầu của bóng đèn cần đo điện thế.
+C. Mắc vôn kế nối tiếp trực tiếp giữa hai cực của nguồn điện một chiều.
+D. Mắc vôn kế song song với nguồn điện và bỏ qua bóng đèn của mạch.
+3. Trước khi tiến hành cắm dây và đóng công tắc để đo cường độ dòng điện bằng ampe kế, em cần chú ý điều gì nhất?
+A. Đảm bảo giới hạn đo của ampe kế nhỏ hơn dòng điện mạch.
+B. Chọn ampe kế có giới hạn đo lớn hơn giá trị dự tính đo.
+C. Đặt ngược cực dương và cực âm của ampe kế so với nguồn.
+D. Tháo bỏ nguồn điện ra khỏi mạch rồi mới cắm ampe kế vào.
+4. Trong một mạch điện kín, nếu em cắm nhầm cực dương của vôn kế vào phía cực âm của nguồn điện thì hiện tượng gì xảy ra?
+A. Kim của vôn kế sẽ quay ngược chiều kim đồng hồ và có thể bị hỏng.
+B. Vôn kế vẫn chỉ đúng giá trị hiệu điện thế mà không thay đổi gì.
+C. Đèn trong mạch điện sẽ lập tức bị cháy sáng do quá tải điện.
+D. Nguồn điện sẽ bị ngắn mạch và làm đứt cầu chì của mạch.
+5. Khi đọc số chỉ của ampe kế, em cần để mắt như thế nào?
+A. Nhìn chếch từ bên trái
+B. Nhìn chếch từ phía trên
+C. Nhìn vuông góc với mặt đồng hồ
+D. Nhắm mắt lại để tránh sai số
+6. Pin tiểu mới khi đo bằng vôn kế giữa hai cực (chưa nối thiết bị) cho số chỉ gần nhất là bao nhiêu?
+A. $0\text{ V}$
+B. $12\text{ V}$
+C. $220\text{ V}$
+D. $1,5\text{ V}$

@@ -1,7 +1,6 @@
 ---
 id: toan-9-1-lesson-10
 title: Căn bậc ba và căn thức bậc ba
-checked: yes
 nguon: gemini
 timanh: cubic root math; cube number calculation
 images:

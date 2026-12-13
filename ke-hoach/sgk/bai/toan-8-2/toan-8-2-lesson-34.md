@@ -1,6 +1,7 @@
 ---
 id: toan-8-2-lesson-34
 title: Ba trường hợp đồng dạng của hai tam giác
+checked: yes
 nguon: gemini
 timanh: two triangles similar geometric shapes; math classroom blackboard triangles
 images:
@@ -74,7 +75,7 @@ D. Tam giác $MNP$ đồng dạng tam giác $KJI$.
 Đáp án: B
 Giải thích: Dựa vào trường hợp góc - góc, góc $M$ tương ứng với góc $I$ và góc $N$ tương ứng với góc $J$ nên thứ tự đỉnh đúng là tam giác $MNP$ đồng dạng tam giác $IJK$.
 
-3. Tam giác $ABC$ có $AB = 3$, $AC = 6$ và góc $A$ bằng $60^\circ$. Tam giác $DEF$ có $DE = 2$, $DF = 4$ và góc $D$ bằng $60^\circ$. Tỉ số đồng dạng của hai tam giác này bằng bao nhiêu?
+3. Tam giác $ABC$ có $AB = 3$, $AC = 6$ và góc $A$ bằng $60^\circ$. Tam giác $DEF$ có $DE = 2$, $DF = 4$ và góc $D$ bằng $60^\circ$. Tam giác $ABC$ đồng dạng với tam giác $DEF$ theo tỉ số bằng bao nhiêu?
 A. $\frac{2}{3}$.
 B. $2$.
 C. $\frac{3}{2}$.

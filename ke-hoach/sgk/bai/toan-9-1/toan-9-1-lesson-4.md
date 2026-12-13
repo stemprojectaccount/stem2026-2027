@@ -1,6 +1,7 @@
 ---
 id: toan-9-1-lesson-4
 title: Phương trình quy về phương trình bậc nhất một ẩn
+checked: yes
 nguon: gemini
 timanh: solving equation online. algebra student math class
 images:
@@ -62,13 +63,13 @@ D. Không cần điều kiện gì.
 Đáp án: A
 Giải thích: Phương trình có mẫu số chứa ẩn là $x$ và $x-3$. Để các mẫu số này khác không thì ta cần đồng thời có $x \neq 0$ và $x - 3 \neq 0$, tức là $x \neq 3$. Vậy phương án A là chính xác.
 
-2. Phương trình nào sau đây là phương trình quy về phương trình bậc nhất một ẩn?
+2. Phương trình nào sau đây chứa ẩn ở mẫu và quy được về phương trình bậc nhất một ẩn?
 A. $x^2 - 4 = 0$
 B. $\frac{x+1}{x} = 2$
 C. $x^3 + 1 = 0$
 D. $\sqrt{x} = 3$
 Đáp án: B
-Giải thích: Phương trình $\frac{x+1}{x} = 2$ chứa ẩn ở mẫu số, khi khử mẫu với điều kiện $x \neq 0$ ta được phương trình $x + 1 = 2x$, đây là phương trình bậc nhất một ẩn. Các phương trình còn lại là phương trình bậc hai, phương trình bậc ba hoặc phương trình vô tỷ.
+Giải thích: Phương trình $\frac{x+1}{x} = 2$ chứa ẩn ở mẫu số, khi khử mẫu với điều kiện $x \neq 0$ ta được phương trình $x + 1 = 2x$, đây là phương trình bậc nhất một ẩn. Ba phương trình còn lại không chứa ẩn ở mẫu.
 
 3. Tập nghiệm của phương trình $(x-1)(2x+4) = 0$ là gì?
 A. Chỉ có một nghiệm $x = 1$.

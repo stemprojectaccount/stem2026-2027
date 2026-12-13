@@ -1,0 +1,5 @@
+gdcd-8-1-lesson-5 | ADBCBB |
+gdcd-8-2-lesson-7 | CADBCC |
+gdcd-8-2-lesson-8 | DACBCD |
+gdcd-8-2-lesson-9 | BCADBD |
+gdcd-8-2-lesson-10 | ADBCCD |

@@ -1,0 +1,10 @@
+gdcd-9-1-lesson-1 | BDACDB |
+gdcd-9-1-lesson-2 | CADBCD |
+gdcd-9-1-lesson-3 | ACBDBC |
+gdcd-9-1-lesson-4 | DACBBB |
+gdcd-9-1-lesson-5 | BDACDB |
+gdcd-9-2-lesson-6 | BDBCAC |
+gdcd-9-2-lesson-7 | BCABCA |
+gdcd-9-2-lesson-8 | BCACBD |
+gdcd-9-2-lesson-9 | BBABCD |
+gdcd-9-2-lesson-10 | BACBBC | Ví dụ 1: "nộp thuế môn bài, thuế giá trị gia tăng đúng hạn" → môn bài là lệ phí (không phải thuế) và đã chấm dứt thu từ 1/1/2026 (Nghị quyết 198/2025/QH15); sửa thành "nộp thuế giá trị gia tăng, thuế thu nhập theo quy định" (hộ doanh thu dưới ngưỡng quy định được miễn)

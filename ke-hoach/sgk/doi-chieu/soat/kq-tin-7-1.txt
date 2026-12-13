@@ -1,0 +1,6 @@
+tin-7-1-lesson-1 | CABDAB | Tiêu đề bảng "bốn khâu xử lí thông tin" nhưng bảng liệt kê 5 hàng (thu thập, lưu trữ, xử lí, truyền, đưa ra) → sửa "bốn khâu" thành "năm khâu" hoặc bỏ bớt cho khớp
+tin-7-1-lesson-4 | DACBBA |
+tin-7-1-lesson-5 | BCDABC |
+tin-7-1-lesson-7 | ABDCAC |
+tin-7-2-lesson-15 | DBACBC |
+tin-7-2-lesson-16 | ACBDBB |

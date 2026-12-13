@@ -1,0 +1,224 @@
+### toan-9-1-lesson-3 (Toán 9: Giải bài toán bằng cách lập hệ phương trình)
+1. Khi giải bài toán bằng cách lập hệ phương trình, bước đầu tiên em cần làm là gì?
+A. Giải hệ phương trình vừa tìm được bằng phương pháp cộng hoặc thế.
+B. Chọn ẩn số, đặt điều kiện cho ẩn và lập hệ phương trình biểu diễn bài toán.
+C. Kết luận nghiệm của bài toán dựa trên các giá trị vừa tính toán được.
+D. Thay đổi các số liệu trong đề bài cho phù hợp với định dạng toán học.
+2. Nếu gọi tuổi của bố là $x$ và tuổi của con là $y$ ($x > y > 0$), câu "Bố gấp 3 tuổi con" được biểu diễn thành phương trình nào?
+A. $x + y = 3$
+B. $x - y = 3$
+C. $x = 3y$
+D. $3x = y$
+3. Một khu vườn hình chữ nhật có chu vi bằng $70$ mét và chiều dài lớn hơn chiều rộng $5$ mét. Hệ phương trình nào sau đây dùng để tìm chiều dài $x$ và chiều rộng $y$ của khu vườn?
+A. $\left\{ \begin{array}{l} x + y = 70 \\ x - y = 5 \end{array} \right.$
+B. $\left\{ \begin{array}{l} 2(x + y) = 70 \\ x - y = 5 \end{array} \right.$
+C. $\left\{ \begin{array}{l} x + y = 35 \\ x + y = 5 \end{array} \right.$
+D. $\left\{ \begin{array}{l} 2(x + y) = 70 \\ x + y = 5 \end{array} \right.$
+4. Cho hệ phương trình $\left\{ \begin{array}{l} x + y = 10 \\ x - y = 4 \end{array} \right.$. Giá trị của $x$ và $y$ lần lượt là bao nhiêu?
+A. $x = 7, y = 3$
+B. $x = 6, y = 4$
+C. $x = 8, y = 2$
+D. $x = 9, y = 1$
+5. Hai xe khởi hành cùng lúc từ hai tỉnh cách nhau $120$ km, đi ngược chiều và gặp nhau sau $2$ giờ. Xe thứ nhất nhanh hơn xe thứ hai $20$ km/h. Vận tốc của xe thứ nhất là bao nhiêu?
+A. $30$ km/h
+B. $35$ km/h
+C. $40$ km/h
+D. $45$ km/h
+6. Khi cân bằng $a\,\mathrm{Mg} + b\,\mathrm{O_2} \to c\,\mathrm{MgO}$ với hệ số nguyên nhỏ nhất, các hệ số $a$, $b$, $c$ lần lượt là
+A. $1, 1, 1$
+B. $2, 1, 2$
+C. $2, 2, 1$
+D. $1, 2, 2$
+
+### toan-9-1-lesson-4 (Toán 9: Phương trình quy về phương trình bậc nhất một ẩn)
+1. Điều kiện xác định của phương trình $\frac{1}{x} + \frac{2}{x-3} = 1$ là gì?
+A. $x \neq 0$ và $x \neq 3$.
+B. $x \neq 0$ và $x \neq -3$.
+C. Chỉ có điều kiện $x \neq 3$.
+D. Không cần điều kiện gì.
+2. Phương trình nào sau đây là phương trình quy về phương trình bậc nhất một ẩn?
+A. $x^2 - 4 = 0$
+B. $\frac{x+1}{x} = 2$
+C. $x^3 + 1 = 0$
+D. $\sqrt{x} = 3$
+3. Tập nghiệm của phương trình $(x-1)(2x+4) = 0$ là gì?
+A. Chỉ có một nghiệm $x = 1$.
+B. Chỉ có một nghiệm $x = -2$.
+C. Có hai nghiệm là $x = 1$ và $x = -2$.
+D. Phương trình này vô nghiệm.
+4. Khi giải phương trình chứa ẩn ở mẫu, nếu tìm được giá trị của ẩn thỏa mãn phương trình rút gọn nhưng lại làm cho mẫu thức của phương trình ban đầu bằng không thì ta phải làm gì?
+A. Vẫn nhận giá trị đó làm nghiệm.
+B. Loại bỏ giá trị đó vì không thỏa mãn điều kiện xác định.
+C. Đổi dấu giá trị đó thành số đối.
+D. Thay đổi mẫu số của phương trình ban đầu.
+5. Tập nghiệm của phương trình $(3x - 6)(x + 4) = 0$ là
+A. $\{2; -4\}$
+B. $\{-2; 4\}$
+C. $\{2; 4\}$
+D. $\{-2; -4\}$
+6. Phương trình $x^2 - 7x = 0$ có tập nghiệm là
+A. $\{7\}$
+B. $\{0; -7\}$
+C. $\{0; 7\}$
+D. $\{0\}$
+
+### toan-9-1-lesson-5 (Toán 9: Bất đẳng thức và tính chất)
+1. Cho $m < n$, khẳng định nào sau đây là đúng khi xét biểu thức $-2m$ và $-2n$?
+A. $-2m \le -2n$
+B. $-2m > -2n$
+C. $-2m < -2n$
+D. $-2m \ge -2n$
+2. Cho bất đẳng thức $a + 2 > b + 2$. Khẳng định nào sau đây là kết quả đúng khi áp dụng tính chất cộng?
+A. $a < b$
+B. $a \le b$
+C. $a > b$
+D. $a = b$
+3. Nếu $x \le y$ và $y < 5$, thì kết quả theo tính chất bắc cầu là gì?
+A. $x > 5$
+B. $x \le 5$
+C. $x \ge 5$
+D. $x < 5$
+4. Cho $x > 3$, khi nhân cả hai vế với $4$, ta thu được bất đẳng thức mới nào dưới đây?
+A. $4x < 12$
+B. $4x \ge 12$
+C. $4x > 12$
+D. $4x \le 12$
+5. Khẳng định nào sau đây đúng?
+A. $\sqrt{5} < 2,3$
+B. $\sqrt{5} > 2,3$
+C. $\sqrt{5} = 2,3$
+D. $\sqrt{5} \ge 2,5$
+6. Sắp xếp các số $-\sqrt{2}$, $-\frac{3}{2}$, $1$ theo thứ tự tăng dần ta được
+A. $-\sqrt{2} < -\frac{3}{2} < 1$
+B. $-\frac{3}{2} < -\sqrt{2} < 1$
+C. $1 < -\sqrt{2} < -\frac{3}{2}$
+D. $-\frac{3}{2} < 1 < -\sqrt{2}$
+
+### toan-9-1-lesson-6 (Toán 9: Bất phương trình bậc nhất một ẩn)
+1. Bất phương trình nào sau đây là bất phương trình bậc nhất một ẩn?
+A. $x^2 + 1 > 0$
+B. $0x - 5 \le 0$
+C. $2x - 3 < 0$
+D. $xy + 1 \ge 0$
+2. Nghiệm của bất phương trình $-3x > 9$ là gì?
+A. $x > -3$
+B. $x < -3$
+C. $x < 3$
+D. $x > 3$
+3. Khi giải bất phương trình bằng cách chuyển vế hạng tử $-5$ từ vế trái sang vế phải, em cần làm gì?
+A. Giữ nguyên dấu của hạng tử đó thành âm năm
+B. Đổi dấu của hạng tử đó thành năm dương
+C. Bình phương hạng tử đó lên để triệt tiêu
+D. Đổi chiều bất phương trình ngay lập tức
+4. Giá trị nào của $x$ sau đây là nghiệm của bất phương trình $x - 2 \le 3$?
+A. $x = 6$
+B. $x = 5$
+C. $x = 7$
+D. $x = 8$
+5. Nghiệm của bất phương trình $-4x < 12$ là
+A. $x > -3$
+B. $x < -3$
+C. $x > 3$
+D. $x < 3$
+6. Số nào sau đây là nghiệm của bất phương trình $3x - 1 > 8$?
+A. $x = 1$
+B. $x = 2$
+C. $x = 3$
+D. $x = 4$
+
+### toan-9-1-lesson-7 (Toán 9: Căn bậc hai và căn thức bậc hai)
+1. Số nào dưới đây là căn bậc hai số học của số $16$?
+A. $-4$
+B. $4$
+C. $-8$
+D. $8$
+2. Căn thức $\sqrt{5 - x}$ xác định khi nào?
+A. $x \le 5$
+B. $x < 5$
+C. $x \ge 5$
+D. $x > 5$
+3. Giá trị của biểu thức $\sqrt{(-9)^2}$ bằng bao nhiêu?
+A. $-9$
+B. $81$
+C. $9$
+D. $-81$
+4. Khẳng định nào sau đây là đúng về căn bậc hai của số $-25$?
+A. Số $-25$ có hai căn bậc hai là $5$ và $-5$.
+B. Số $-25$ có căn bậc hai số học là $5$.
+C. Số $-25$ có căn bậc hai là $-5$.
+D. Số $-25$ không có căn bậc hai.
+5. Giá trị của $\sqrt{3}$ làm tròn đến hàng phần trăm là
+A. $1,72$
+B. $1,73$
+C. $1,74$
+D. $1,70$
+6. Giá trị của $\sqrt[3]{-\frac{8}{125}}$ là
+A. $\frac{2}{5}$
+B. $\frac{4}{25}$
+C. $-\frac{4}{25}$
+D. $-\frac{2}{5}$
+
+### toan-9-1-lesson-8 (Toán 9: Khai căn bậc hai với phép nhân và phép chia)
+1. Giá trị của biểu thức $\sqrt{9 \cdot 36}$ là bao nhiêu?
+A. 12
+B. 18
+C. 24
+D. 30
+2. Kết quả của phép tính $\sqrt{\frac{64}{25}}$ là gì?
+A. $\frac{8}{5}$
+B. $\frac{5}{8}$
+C. $\frac{16}{5}$
+D. $\frac{8}{25}$
+3. Biểu thức nào sau đây bằng với $\sqrt{2} \cdot \sqrt{8}$?
+A. $\sqrt{5}$
+B. $\sqrt{10}$
+C. $\sqrt{12}$
+D. $\sqrt{16}$
+4. Rút gọn biểu thức $\frac{\sqrt{75}}{\sqrt{3}}$ ta được kết quả là bao nhiêu?
+A. 5
+B. 25
+C. $\sqrt{25}$
+D. 15
+5. Giá trị của $\sqrt{(1 - \sqrt{3})^2}$ là
+A. $1 - \sqrt{3}$
+B. $1 + \sqrt{3}$
+C. $-1 - \sqrt{3}$
+D. $\sqrt{3} - 1$
+6. Khi đưa thừa số vào trong dấu căn, $3\sqrt{5}$ bằng
+A. $\sqrt{15}$
+B. $\sqrt{35}$
+C. $\sqrt{45}$
+D. $\sqrt{60}$
+
+### toan-9-1-lesson-9 (Toán 9: Biến đổi đơn giản và rút gọn biểu thức chứa căn thức bậc hai)
+1. Biểu thức nào sau đây bằng với $\sqrt{75}$ khi đã đưa thừa số ra ngoài dấu căn?
+A. $5\sqrt{3}$
+B. $3\sqrt{5}$
+C. $25\sqrt{3}$
+D. $3\sqrt{25}$
+2. Kết quả của phép biến đổi khử mẫu của biểu thức lấy căn $\sqrt{\frac{5}{2}}$ là gì?
+A. $\frac{5}{\sqrt{2}}$
+B. $\frac{\sqrt{10}}{2}$
+C. $\frac{\sqrt{5}}{2}$
+D. $\frac{10}{2}$
+3. Giá trị của biểu thức $\frac{6}{\sqrt{3}}$ sau khi trục căn thức ở mẫu là bao nhiêu?
+A. $3\sqrt{3}$
+B. $6\sqrt{3}$
+C. $2\sqrt{3}$
+D. $\sqrt{3}$
+4. Biểu thức $2\sqrt{3}$ khi đưa thừa số vào trong dấu căn sẽ có kết quả nào?
+A. $\sqrt{6}$
+B. $\sqrt{12}$
+C. $\sqrt{18}$
+D. $\sqrt{24}$
+5. Kết quả trục căn thức ở mẫu của $\frac{6}{\sqrt{7} + 1}$ là
+A. $\sqrt{7} + 1$
+B. $6(\sqrt{7} - 1)$
+C. $\frac{\sqrt{7} - 1}{6}$
+D. $\sqrt{7} - 1$
+6. Giá trị của $\sqrt{(\sqrt{2} - 3)^2}$ là
+A. $3 - \sqrt{2}$
+B. $\sqrt{2} - 3$
+C. $3 + \sqrt{2}$
+D. $-3 - \sqrt{2}$
+

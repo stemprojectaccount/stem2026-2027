@@ -1,7 +1,6 @@
 ---
 id: toan-8-2-item-034
 title: Ứng dụng định lí Thalès, định lí Pythagore và tam giác đồng dạng để đo chiều cao, khoảng cách
-checked: yes
 nguon: gemini
 timanh: measuring tree height using shadow; using triangle similarity outdoors
 images:

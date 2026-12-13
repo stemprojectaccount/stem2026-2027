@@ -1,0 +1,160 @@
+### tin-8-1-lesson-7 (Tin học 8: Trình bày dữ liệu bằng biểu đồ)
+1. Dạng biểu đồ nào sau đây thích hợp nhất để so sánh dữ liệu giữa các mục?
+A. Biểu đồ đường
+B. Biểu đồ cột
+C. Biểu đồ hình tròn
+D. Biểu đồ dạng vùng
+2. Để bắt đầu tạo biểu đồ từ bảng dữ liệu trong phần mềm bảng tính, trước tiên em cần làm gì?
+A. Nháy chọn thẻ File và lưu lại tệp
+B. Chọn toàn bộ vùng dữ liệu cần vẽ
+C. Nhấn phím Delete để xóa bảng tính
+D. Mở bảng chọn định dạng văn bản
+3. Thẻ lệnh nào chứa các công cụ để tạo biểu đồ trong phần mềm bảng tính?
+A. Home
+B. Insert
+C. Formulas
+D. View
+4. Mục đích chính của việc sử dụng biểu đồ trong bảng tính là gì?
+A. Giúp lưu trữ tệp dữ liệu với dung lượng nhẹ hơn
+B. Làm cho bảng tính có nhiều màu sắc và trang trí đẹp
+C. Giúp người xem dễ dàng so sánh và nắm bắt xu hướng số liệu
+D. Tự động tính toán các hàm toán học phức tạp thay cho ô tính
+5. Muốn xem sự thay đổi điểm Toán qua các tháng, em chọn loại biểu đồ nào?
+A. Biểu đồ đường
+B. Biểu đồ tròn
+C. Không cần biểu đồ
+D. Biểu đồ cột bắt buộc
+6. Muốn đổi biểu đồ cột sang biểu đồ tròn sau khi đã tạo, em làm thế nào?
+A. Xoá biểu đồ vẽ lại từ đầu
+B. Dùng lệnh Change Chart Type
+C. Đổi tên tệp
+D. Không đổi được
+
+### tin-8-1-lesson-8a (Tin học 8: Làm việc với danh sách dạng liệt kê và hình ảnh trong văn bản)
+1. Lệnh nào sau đây dùng để tạo danh sách dạng liệt kê bằng ký hiệu chấm tròn?
+A. Numbering
+B. Bullets
+C. Picture
+D. Align Left
+2. Để đưa một bức ảnh từ máy tính vào trang soạn thảo văn bản, em chọn nhóm lệnh nào?
+A. Insert hình ảnh
+B. Home định dạng
+C. View xem trang
+D. Page Layout khổ giấy
+3. Sau khi chèn ảnh vào văn bản, nếu thấy ảnh quá lớn so với trang giấy, em cần làm gì để thu nhỏ ảnh?
+A. Xóa ảnh đi rồi gõ lại từ đầu
+B. Nháy đúp chuột vào chữ xung quanh
+C. Kéo thả các nút tròn ở góc bức ảnh
+D. Nhấn phím Enter để đẩy ảnh xuống dưới
+4. Việc sử dụng danh sách dạng liệt kê trong văn bản có tác dụng chính là gì?
+A. Làm cho văn bản dài hơn mức bình thường
+B. Giúp người đọc dễ theo dõi các ý chính
+C. Giúp máy tính in trang giấy nhanh hơn
+D. Biến toàn bộ chữ viết thành hình ảnh
+5. Muốn tạo danh sách các bước làm có thứ tự 1, 2, 3, em dùng lệnh nào?
+A. Bullets
+B. Numbering
+C. Shapes
+D. Pictures
+6. Cách nào đúng để thu nhỏ ảnh mà không bị méo?
+A. Kéo ở cạnh trên
+B. Kéo ở cạnh bên
+C. Kéo ở góc ảnh
+D. Xoá ảnh rồi chèn lại nhỏ
+
+### tin-8-1-lesson-8b (Tin học 8: Phần mềm chỉnh sửa ảnh)
+1. Phần mềm chỉnh sửa ảnh có vai trò chính là gì?
+A. Soạn thảo văn bản và tính toán số liệu trên trang tính.
+B. Thay đổi nội dung, màu sắc và làm đẹp cho bức ảnh.
+C. Kết nối máy tính với mạng internet để tìm kiếm tài liệu.
+D. Lưu trữ dữ liệu an toàn trên các thiết bị nhớ ngoài.
+2. Tính năng nào sau đây thường có trong phần mềm chỉnh sửa ảnh?
+A. Lập công thức tính toán.
+B. Cắt bỏ chi tiết thừa.
+C. Kiểm tra lỗi chính tả.
+D. Tạo danh sách liệt kê.
+3. Khi muốn loại bỏ một phần rìa không cần thiết của bức ảnh, em dùng tính năng gì?
+A. Tính năng vẽ đường thẳng.
+B. Tính năng cắt ảnh.
+C. Tính năng lọc dữ liệu.
+D. Tính năng tô màu nền.
+4. Đâu là một ứng dụng thực tế của phần mềm chỉnh sửa ảnh?
+A. Làm cho bức ảnh kỷ yếu của lớp trở nên sáng và đẹp hơn.
+B. Tính toán điểm số trung bình của các bạn trong lớp.
+C. Soạn thảo một bài báo cáo môn văn bằng chữ viết.
+D. Sắp xếp danh sách học sinh theo thứ tự bảng chữ cái.
+5. Vì sao nên lưu bản sao trước khi chỉnh sửa ảnh?
+A. Để ảnh đổi màu
+B. Để ảnh to hơn
+C. Để giữ lại ảnh gốc
+D. Không có lí do
+6. Ảnh $1600 \times 1200$ điểm ảnh được thu nhỏ còn một nửa mỗi chiều và giữ tỉ lệ. Kích thước mới là bao nhiêu?
+A. 800 x 1200
+B. 400 x 300
+C. 1600 x 600
+D. 800 x 600
+
+### tin-8-2-lesson-11a (Tin học 8: Sử dụng bản mẫu tạo bài trình chiếu)
+1. Lợi ích chính của việc dùng bản mẫu khi làm bài trình chiếu là gì?
+A. Tiết kiệm thời gian thiết kế màu sắc và bố cục
+B. Không cần chuẩn bị nội dung cho bài trình bày
+C. Bảo đảm mọi thông tin trong bài đều chính xác
+D. Có người khác thuyết trình thay cho mình
+2. Em sao chép một đoạn văn 15 dòng từ Word sang trang chiếu. Việc nên làm tiếp theo là gì?
+A. Giảm cỡ chữ để cả 15 dòng nằm gọn trong trang
+B. Chia 15 dòng thành 15 trang, mỗi trang một dòng
+C. Rút gọn đoạn văn thành vài ý chính ngắn gọn
+D. Thêm hiệu ứng cho từng chữ để đỡ nhàm chán
+3. Muốn nháy vào chữ "Xem video" để mở một trang web khi trình chiếu, em dùng lệnh nào?
+A. File rồi chọn New
+B. Insert rồi chọn Link
+C. File rồi chọn Create
+D. Insert rồi chọn Header & Footer
+4. Minh cần trình bày về tiết kiệm nước cho cả lớp. Bản mẫu nào hợp nhất?
+A. Mẫu thiệp sinh nhật có bóng bay phủ kín trang
+B. Mẫu quảng cáo giảm giá có chữ đỏ nhấp nháy
+C. Mẫu nền đen có rất nhiều hình tia chớp
+D. Mẫu nền sáng màu xanh, bố cục đơn giản, dễ đọc
+5. Cách nào làm trang trình chiếu dễ đọc hơn?
+A. Viết cả đoạn văn dài
+B. Dùng thật nhiều màu và hiệu ứng
+C. Mỗi trang một ý chính, vài dòng ngắn kèm hình
+D. Chữ rất nhỏ để nhiều chữ
+6. Trước khi nộp bài trình chiếu, việc nào quan trọng?
+A. Chạy thử, kiểm tra nội dung, nguồn ảnh và thời gian
+B. Xoá toàn bộ nguồn trích dẫn
+C. Thêm thật nhiều hiệu ứng
+D. Đổi tên tệp thành tên bạn
+
+### tin-9-1-lesson-4 (Tin học 9: Một số vấn đề pháp lí về sử dụng dịch vụ Internet)
+1. Hành vi nào sau đây vi phạm pháp luật?
+A. Quên trả lời tin nhắn của bạn trong nhóm học tập
+B. Viết bình luận góp ý lịch sự về một bài viết
+C. Lấy mật khẩu của người khác rồi nhắn tin lừa bạn bè họ chuyển tiền
+D. Đăng ảnh phong cảnh do chính mình chụp
+2. Lớp trưởng định đăng công khai danh sách lớp kèm số điện thoại và địa chỉ nhà cho tiện liên lạc. Nhận xét nào đúng?
+A. Nên đăng vì cả lớp đều quen biết nhau
+B. Nên đăng nhưng chỉ để trong một ngày
+C. Không sao vì số điện thoại không phải dữ liệu cá nhân
+D. Không nên đăng vì đó là dữ liệu cá nhân, cần được đồng ý
+3. Em nhận được tin "Ngày mai cả tỉnh nghỉ học" không rõ nguồn. Cách xử lí nào đúng?
+A. Chia sẻ ngay để các bạn khác biết sớm
+B. Xem thông báo chính thức của trường trước, chưa chia sẻ
+C. Sửa lại câu chữ cho hấp dẫn rồi gửi vào nhóm
+D. Chia sẻ kèm câu "không chắc có đúng không"
+4. Nam dùng tài khoản ẩn danh để chửi bới một người dưới video của họ. Nhận xét nào đúng?
+A. Đó là hành vi thiếu văn hoá và có thể bị xử phạt
+B. Đó là quyền tự do vì Nam không dùng tên thật
+C. Đó chỉ là chuyện đùa nên không ai bị ảnh hưởng
+D. Đó là lỗi của trang mạng, không phải của Nam
+5. Điều nào là khía cạnh pháp lí khi trao đổi thông tin trên mạng?
+A. Không được phát tán thông tin sai sự thật, xúc phạm người khác
+B. Có thể đăng mọi thứ miễn thích
+C. Chỉ quan tâm số lượt xem
+D. Chia sẻ thông tin cá nhân người khác cho mọi người
+6. Em muốn dùng ảnh của người khác trong sản phẩm số công khai. Cách làm đúng?
+A. Cắt tên tác giả đi
+B. Nhận là ảnh của mình
+C. Dùng luôn không cần hỏi
+D. Xin phép hoặc dùng ảnh cho phép dùng tự do và ghi nguồn
+

@@ -1,308 +1,384 @@
-### van-6-1-unit-2 (Ngữ văn 6: Gõ cửa trái tim)
-1. Ai xuất hiện đầu tiên trong tưởng tượng của Xuân Quỳnh?
-A. Thầy giáo
-B. Trẻ em
-C. Bà
-D. Bố
-2. Em bé trong Mây và sóng trò chuyện với ai?
-A. Mẹ
-B. Bạn cùng lớp
-C. Bà
-D. Anh trai
-3. Chi tiết nào miêu tả áo bố?
-A. Bố về
-B. Phố lên đèn
-C. Sẫm nước mưa
-D. Khi
-4. Sau khi tìm chi tiết thơ, nên làm gì?
-A. Chỉ đếm chữ
-B. Bỏ qua hình ảnh
-C. Chép cả bài
-D. Giải thích cảm xúc gợi ra
+### toan-8-1-lesson-1 (Toán 8: Đơn thức)
+1. Biểu thức nào là đơn thức?
+A. $x+y$
+B. $\frac1x$
+C. $-3xy^2$
+D. $x-2$
+2. Bậc của $7x^2y^4z$ là bao nhiêu?
+A. 7
+B. 6
+C. 4
+D. 14
+3. Đơn thức nào đồng dạng với $-2xy^3$?
+A. $2x^3y$
+B. $-2xy$
+C. $xy^2$
+D. $5y^3x$
+4. $3ab-8ab$ bằng gì?
+A. $5ab$
+B. $-5ab$
+C. $-5a^2b^2$
+D. $11ab$
+5. Hệ số của đơn thức $-xy^2$ là bao nhiêu?
+A. $-1$
+B. $1$
+C. $2$
+D. $-2$
+6. Giá trị của đơn thức $-2x^3y^4$ tại $x=-1$, $y=1$ là bao nhiêu?
+A. $-2$
+B. $0$
+C. $2$
+D. $4$
 
-### van-6-2-item-050 (Ngữ văn 6: Trái Đất (Ra-xun Gam-da-tốp))
-1. Lời thơ hướng trực tiếp đến ai?
-A. Người bán quả
-B. Cầu thủ
-C. Trái Đất
-D. Một em bé
-2. Hình ảnh quả bóng gắn với hành động nào?
-A. Tranh giành
-B. Chăm sóc
-C. Trồng cây
-D. An ủi
-3. Giọng khổ sau nổi bật ở sắc thái nào?
-A. Giễu cợt
-B. Lạnh nhạt
-C. Đắc thắng
-D. Dịu dàng
-4. Cách tổ chức nổi bật của bài là gì?
-A. Kể theo mùa
-B. Đặt hai thái độ đối lập cạnh nhau
-C. Liệt kê địa danh
-D. Đối thoại giữa hai đội
+### toan-8-1-lesson-2 (Toán 8: Đa thức)
+1. $2x^2-3xy+y-1$ có bao nhiêu hạng tử?
+A. 2
+B. 4
+C. 3
+D. 5
+2. Bậc của $x^2y^3+x^4-7$ là bao nhiêu?
+A. 2
+B. 3
+C. 4
+D. 5
+3. Thu gọn $4ab-3ba+2$ được gì?
+A. $ab+2$
+B. $7ab+2$
+C. $ab$
+D. $3ab$
+4. Tại $x=2$, $y=-1$, giá trị $x^2+xy$ là bao nhiêu?
+A. 6
+B. $-2$
+C. 2
+D. 3
+5. Hạng tử tự do của đa thức $3x^2-xy+5$ là gì?
+A. $3x^2$
+B. $-xy$
+C. $5$
+D. $0$
+6. Đa thức $R=4x^2y-3xy^3-7$ có giá trị bao nhiêu tại $x=1$, $y=-1$?
+A. $-8$
+B. $-6$
+C. $8$
+D. $-14$
 
-### van-7-1-item-050 (Ngữ văn 7: Thực hành tiếng Việt)
-1. Mái nhà được tả như đang thở là phép gì?
-A. Nhân hóa
-B. Liệt kê
-C. Nói giảm
-D. Đảo ngữ
-2. Từ nào gợi chuyển động lên xuống liên tiếp?
-A. Trôi
-B. Đậu
-C. Nhấp nhô
-D. Neo
-3. Dấu nào thường bao phần giải thích thêm?
-A. Chấm hỏi
-B. Ngoặc đơn
-C. Chấm than
-D. Dấu phẩy cuối dòng
-4. Dấu ngoặc kép quanh lời hò giúp nhận ra gì?
-A. Tên tác giả
-B. Năm sáng tác
-C. Một phép tính
-D. Lời được dẫn trực tiếp
+### toan-8-1-lesson-3 (Toán 8: Phép cộng và phép trừ đa thức)
+1. $4xy+3yx$ bằng gì?
+A. $7x^2y^2$
+B. $12xy$
+C. $7xy$
+D. $xy$
+2. Bỏ ngoặc trong $a-(b-c+1)$ được gì?
+A. $a-b+c-1$
+B. $a-b-c-1$
+C. $a-b+c+1$
+D. $a+b-c+1$
+3. $(x^2+y^2)-(x^2-y^2)$ bằng gì?
+A. 0
+B. $2x^2$
+C. $x^2-y^2$
+D. $2y^2$
+4. Nếu $M+P=Q$ thì $M$ luôn bằng biểu thức nào?
+A. $P-Q$
+B. $Q-P$
+C. $P+Q$
+D. $-P-Q$
+5. $(2x+y)+(x-3y)$ bằng gì?
+A. $3x-2y$
+B. $3x+4y$
+C. $x-2y$
+D. $3x-4y$
+6. $(x^2-3xy)-(2x^2-xy)$ bằng gì?
+A. $-x^2-4xy$
+B. $3x^2-4xy$
+C. $-x^2-2xy$
+D. $x^2-2xy$
 
-### van-7-1-item-051 (Ngữ văn 7: Bài thơ “Đường núi” của Nguyễn Đình Thi (Vũ Quần Phương))
-1. Ai sáng tác bài thơ Đường núi?
-A. Vũ Quần Phương
-B. Hoàng Tố Nguyên
-C. Nguyễn Đình Thi
-D. Lò Ngân Sủn
-2. Hình ảnh nào gợi hơi ấm gia đình?
-A. Đường xa
-B. Khói bếp nhà sàn
-C. Mỏm đá
-D. Mây cao
-3. Theo lời bình, độ dài dòng thơ thay đổi theo gì?
-A. Mạch cảm xúc
-B. Số trang
-C. Số địa danh
-D. Thứ tự chữ cái
-4. Đâu là nhận xét của người bình?
-A. Có ruộng lúa
-B. Có cánh chim
-C. Có mái nhà sàn
-D. Cảnh vật thấm đượm tình quê
+### toan-8-1-lesson-4 (Toán 8: Phép nhân đa thức)
+1. $(-2xy)(3x^2)$ bằng gì?
+A. $-6x^3y$
+B. $6x^3y$
+C. $-6x^2y$
+D. $-5x^3y$
+2. $a(a-2b)$ bằng gì?
+A. $a^2-2b$
+B. $a^2+2ab$
+C. $a^2-2ab$
+D. $a-2ab$
+3. Hệ số của $xy$ trong tích đã thu gọn $(x+y)(x+4y)$ là bao nhiêu?
+A. 4
+B. 5
+C. 1
+D. 8
+4. Khi nhân một đa thức có ba hạng tử với một đa thức có hai hạng tử, cần lập bao nhiêu tích trước khi thu gọn?
+A. 2
+B. 3
+C. 5
+D. 6
+5. $(x-3)(x+2)$ bằng gì?
+A. $x^2-x+6$
+B. $x^2+x-6$
+C. $x^2-x-6$
+D. $x^2-6$
+6. $(x-2y)(x^2+2xy+4y^2)$ bằng gì?
+A. $x^3+8y^3$
+B. $x^3-8y^3$
+C. $x^3-4x^2y+8y^3$
+D. $x^3-2y^3$
 
-### van-7-1-item-058 (Ngữ văn 7: Chiều biên giới (Lò Ngân Sủn))
-1. Mỗi dòng thơ trong bài thường có mấy tiếng?
-A. Bốn
-B. Năm
-C. Sáu
-D. Tám
-2. Lời gọi lặp lại tạo cảm giác gì?
-A. Ra lệnh
-B. Khiển trách
-C. Đọc báo cáo
-D. Trò chuyện thân tình
-3. Sắc xanh và tiếng chim nối hai giác quan nào?
-A. Thị giác và thính giác
-B. Vị giác và xúc giác
-C. Khứu giác và thị giác
-D. Vị giác và khứu giác
-4. Các câu hỏi về vẻ đẹp chủ yếu nhằm làm gì?
-A. Đo núi
-B. Tìm đường
-C. Bộc lộ sự ngợi ca
-D. Hỏi tên làng
+### toan-8-1-lesson-5 (Toán 8: Phép chia đa thức cho đơn thức)
+1. Đơn thức nào chia hết cho $x^2y$?
+A. $xy^3$
+B. $x^4$
+C. $3x^2y^2$
+D. $y^5$
+2. $(-15x^3y^2):(5xy)$ bằng gì?
+A. $-3x^2y$
+B. $3x^2y$
+C. $-3xy^2$
+D. $-10x^2y$
+3. $(8a^2b+4ab):(4ab)$ bằng gì?
+A. $2a$
+B. $2a+4$
+C. $2a+b$
+D. $2a+1$
+4. Đa thức nào chia hết cho $2x$?
+A. $x^2+y$
+B. $x^2+xy$
+C. $x+1$
+D. $y^2+2$
+5. $(-6x^3y^2):(2x^2y)$ bằng gì?
+A. $3xy$
+B. $-3xy^2$
+C. $-3x^2y$
+D. $-3xy$
+6. Đơn thức $A$ thoả mãn $A\cdot2xy=6x^3y^2$ là đơn thức nào?
+A. $3x^2y$
+B. $4x^2y$
+C. $3x^3y$
+D. $12x^4y^3$
 
-### van-7-1-unit-5 (Ngữ văn 7: Màu sắc trăm miền)
-1. Tác phẩm nào gắn với ẩm thực Huế?
-A. Hội lồng tồng
-B. Đường núi
-C. Chiều biên giới
-D. Chuyện cơm hến
-2. Trong ví dụ, âm thanh nào gợi nhớ bà?
-A. Tiếng mưa
-B. Tiếng rao
-C. Tiếng chuông
-D. Tiếng đàn
-3. Dấu hiệu nào giúp nhận ra cái tôi tác giả?
-A. Cách bộc lộ sở thích riêng
-B. Số trang
-C. Kiểu chữ
-D. Giá sách
-4. Từ địa phương có thể giúp lời văn thế nào?
-A. Mất hết nghĩa
-B. Luôn trang trọng
-C. Gợi bản sắc vùng miền
-D. Luôn khó hiểu
+### toan-8-1-lesson-6 (Toán 8: Hiệu hai bình phương. Bình phương của một tổng hay một hiệu)
+1. $(x+5)^2$ bằng gì?
+A. $x^2+25$
+B. $x^2+10x+25$
+C. $x^2+5x+25$
+D. $x^2-10x+25$
+2. Tích nào bằng $4a^2-9$?
+A. $(2a-3)^2$
+B. $(4a-3)(4a+3)$
+C. $(2a+3)^2$
+D. $(2a-3)(2a+3)$
+3. $49^2$ bằng bao nhiêu?
+A. 2401
+B. 2499
+C. 2400
+D. 2501
+4. Hệ số của $xy$ trong $(x-4y)^2$ là bao nhiêu?
+A. 8
+B. 16
+C. $-8$
+D. $-4$
+5. $x^2-10x+25$ bằng biểu thức nào?
+A. $(x+5)^2$
+B. $(x-25)^2$
+C. $(x-5)(x+5)$
+D. $(x-5)^2$
+6. $(x+3)^2-(x-3)^2$ bằng gì?
+A. $12x$
+B. $18$
+C. $2x^2+18$
+D. $0$
 
-### van-7-1-item-065 (Ngữ văn 7: Hội lồng tồng (Trần Quốc Vượng – Lê Văn Hảo – Dương Tất Từ))
-1. Lồng tồng nghĩa là gì?
-A. Lên núi
-B. Xuống đồng
-C. Vào rừng
-D. Qua sông
-2. Hoạt động nào thuộc phần lễ?
-A. Hát đối
-B. Ném còn
-C. Múa sư tử
-D. Dâng sản vật
-3. Khi ném còn, người chơi nhắm tới đâu?
-A. Vòng trên cao
-B. Vạch trên đất
-C. Cửa đình
-D. Mặt nước
-4. Lượn sương đòi hỏi khả năng nào?
-A. Vẽ tranh
-B. Dệt vải
-C. Ứng tác lời hát
-D. Đan giỏ
+### toan-8-1-lesson-7 (Toán 8: Lập phương của một tổng. Lập phương của một hiệu)
+1. Hệ số của $x^2$ trong $(x+2)^3$ là bao nhiêu?
+A. 2
+B. 3
+C. 6
+D. 12
+2. Hạng tử tự do trong $(x-3)^3$ là gì?
+A. $-27$
+B. 27
+C. $-9$
+D. 9
+3. Trong $(a-b)^3$, hạng tử chứa $ab^2$ là gì?
+A. $-3ab^2$
+B. $-ab^2$
+C. $ab^2$
+D. $3ab^2$
+4. Biểu thức nào bằng $x^3+3x^2+3x+1$?
+A. $(x-1)^3$
+B. $(x+1)^3$
+C. $x^3+1$
+D. $(x+3)^3$
+5. $19^3$ bằng bao nhiêu?
+A. $6841$
+B. $6859$
+C. $6879$
+D. $7019$
+6. Hệ số của $x^2$ trong khai triển $(2x-1)^3$ là bao nhiêu?
+A. $12$
+B. $-6$
+C. $6$
+D. $-12$
 
-### van-7-1-item-067 (Ngữ văn 7: Viết văn bản tường trình)
-1. Ai có thể viết bản tường trình?
-A. Chỉ hiệu trưởng
-B. Chỉ người có lỗi
-C. Người tham gia hoặc chứng kiến
-D. Chỉ phụ huynh
-2. Dòng kính gửi ghi gì?
-A. Người tiếp nhận
-B. Ngày xảy ra việc
-C. Chữ kí
-D. Hậu quả
-3. Câu nào ghi nhận điều quan sát được?
-A. Chắc bạn ấy làm vỡ.
-B. Hẳn có người cố ý.
-C. Có lẽ do gió.
-D. Em thấy chậu đã vỡ khi đến lớp.
-4. Phần cuối cần có gì?
-A. Vần thơ
-B. Chữ kí và họ tên
-C. Mục lục
-D. Lời quảng cáo
+### toan-8-1-lesson-8 (Toán 8: Tổng và hiệu hai lập phương)
+1. $x^3-8$ bằng tích nào?
+A. $(x-2)(x^2+2x+4)$
+B. $(x-2)(x^2-2x+4)$
+C. $(x+2)(x^2-2x+4)$
+D. $(x-2)^3$
+2. Trong $a^3+1=(a+1)(a^2+ka+1)$, hệ số $k$ bằng bao nhiêu để đẳng thức đúng với mọi $a$?
+A. 2
+B. 1
+C. $-1$
+D. $-2$
+3. $(m-n)(m^2+mn+n^2)$ bằng gì?
+A. $(m-n)^3$
+B. $m^3-n^3$
+C. $m^3+n^3$
+D. $m^2-n^2$
+4. Biểu thức nào có lập phương bằng $64x^6$ với mọi $x$?
+A. $8x^2$
+B. $4x^3$
+C. $2x^2$
+D. $4x^2$
+5. Với $x\ne-2$, biểu thức $\dfrac{x^3+8}{x+2}$ bằng gì?
+A. $x^2+2x+4$
+B. $x^2-2x+4$
+C. $x^2-4x+4$
+D. $x^2+4$
+6. $a^3+27$ bằng biểu thức nào?
+A. $(a+3)^3$
+B. $(a+3)(a^2+3a+9)$
+C. $(a+3)(a^2-3a+9)$
+D. $(a-3)(a^2+3a+9)$
 
-### van-7-1-item-069 (Ngữ văn 7: Trình bày ý kiến về vấn đề văn hoá truyền thống trong xã hội hiện đại)
-1. Đề tài nào đủ cụ thể cho bài nói ngắn?
-A. Mọi nền văn hóa
-B. Toàn bộ lịch sử
-C. Tất cả lễ hội
-D. Có nên mở góc ô ăn quan ở lớp?
-2. Lí do ủng hộ trong ví dụ là gì?
-A. Tốn diện tích
-B. Rèn tính nhẩm
-C. Cần nhiều thiết bị
-D. Phải mua vé
-3. Bạn nghe lo điều gì?
-A. Sân hẹp
-B. Bìa quá dày
-C. Thiếu điện
-D. Không có loa
-4. Cách phản hồi nào phù hợp?
-A. Ngắt lời
-B. Bỏ qua
-C. Đề xuất bàn chơi nhỏ
-D. Chê người góp ý
+### toan-8-1-lesson-9 (Toán 8: Phân tích đa thức thành nhân tử)
+1. Dạng tích nào bằng $6x^2+9x$?
+A. $3x(2x+9)$
+B. $3x(2x+3)$
+C. $3(2x+3)$
+D. $x(6x+3)$
+2. $a^2-25$ bằng gì?
+A. $(a-5)^2$
+B. $(a+5)^2$
+C. $(a-25)(a+25)$
+D. $(a-5)(a+5)$
+3. Phân tích $ax+ay+bx+by$ được gì?
+A. $(a+b)(x+y)$
+B. $(a+x)(b+y)$
+C. $(a-b)(x-y)$
+D. $(a+b)xy$
+4. Tất cả giá trị của $x$ để $x^2-4x=0$ là gì?
+A. Chỉ 4
+B. Chỉ 0
+C. 0 và 4
+D. 0 và $-4$
+5. Giá trị của $85^2-15^2$ là bao nhiêu?
+A. $70$
+B. $700$
+C. $7225$
+D. $7000$
+6. $x^2-5x+6$ bằng tích nào?
+A. $(x+2)(x+3)$
+B. $(x-1)(x-6)$
+C. $(x-2)(x-3)$
+D. $(x+1)(x-6)$
 
-### van-7-2-unit-7 (Ngữ văn 7: Thế giới viễn tưởng)
-1. Chi tiết nào có thể mở đầu truyện khoa học viễn tưởng?
-A. Một chiếc máy đưa người đến tương lai
-B. Một bài kiểm tra thường ngày
-C. Một bảng điểm
-D. Một danh sách lớp
-2. Trong ví dụ, bạn nhỏ nghe thấy gì?
-A. Tiếng trống
-B. Tiếng chim
-C. Tiếng gió
-D. Tiếng nước
-3. Văn bản nào ghi người thật và việc thật?
-A. Câu chuyện máy thời gian
-B. Dấu ấn Hồ Khanh
-C. Truyện về thành phố trên sao Hỏa tưởng tượng
-D. Chuyện chiếc máy nghe dưới đất tự viết
-4. Khi gặp phát minh trong truyện, nên hỏi gì?
-A. Sách có mấy trang?
-B. Ai in bìa?
-C. Phát minh làm thay đổi câu chuyện thế nào?
-D. Giấy màu gì?
+### toan-8-1-lesson-11 (Toán 8: Hình thang cân)
+1. Hình thang $ABCD$ có $AB\parallel CD$. Cặp nào là hai cạnh bên theo cách chọn đáy này?
+A. $AB,CD$
+B. $AD,BC$
+C. $AC,BD$
+D. $AB,BC$
+2. Trong hình thang cân, hai góc kề cùng một đáy luôn thế nào?
+A. Có tổng $90^\circ$
+B. Có tổng $180^\circ$
+C. Đều nhọn
+D. Bằng nhau
+3. Hình thang cân có một góc $115^\circ$. Góc kề nó trên cùng cạnh bên bằng bao nhiêu?
+A. $65^\circ$
+B. $75^\circ$
+C. $115^\circ$
+D. $55^\circ$
+4. Hình thang có tính chất nào sau đây chắc chắn là hình thang cân?
+A. Hai đáy khác nhau
+B. Có một góc tù
+C. Hai đường chéo bằng nhau
+D. Có một cạnh bên dài 6 cm
+5. Hình thang cân $ABCD$ ($AB\parallel CD$) có $AD=7$ cm. Độ dài $BC$ bằng bao nhiêu?
+A. $14$ cm
+B. $3{,}5$ cm
+C. $7$ cm
+D. Không xác định được
+6. Hình thang cân có hai đáy $6$ cm và $14$ cm, cạnh bên $5$ cm. Đường cao bằng bao nhiêu?
+A. $4$ cm
+B. $3$ cm
+C. $5$ cm
+D. $8$ cm
 
-### van-7-2-item-022 (Ngữ văn 7: Thực hành tiếng Việt)
-1. Dấu chấm lửng gồm mấy chấm?
-A. Một
-B. Hai
-C. Ba
-D. Bốn
-2. Dấu sau “hoa giấy” cho biết gì?
-A. Còn loài khác
-B. Chỉ có ba loài
-C. Người kể sợ hãi
-D. Câu hỏi kết thúc
-3. Trong “Mình… mình để quên vở rồi”, người nói thế nào?
-A. Dứt khoát
-B. Ngập ngừng
-C. Đang liệt kê
-D. Đang ra lệnh
-4. Khoảng dừng trước “một củ khoai” có tác dụng gì?
-A. Giải nghĩa từ
-B. Dẫn lời nói
-C. Báo còn nhiều kho báu
-D. Chuẩn bị cho kết quả bất ngờ
+### toan-8-1-lesson-14 (Toán 8: Hình thoi và hình vuông)
+1. Hình bình hành có hai cạnh kề bằng nhau chắc chắn là hình gì?
+A. Hình thoi
+B. Hình vuông
+C. Hình chữ nhật
+D. Hình có đúng một góc vuông
+2. Hai đường chéo hình thoi tạo góc bao nhiêu độ?
+A. $30^\circ$
+B. $45^\circ$
+C. $90^\circ$
+D. $60^\circ$
+3. Hình chữ nhật có thêm điều kiện nào sau đây chắc chắn là hình vuông?
+A. Hai đường chéo bằng nhau
+B. Hai cạnh kề bằng nhau
+C. Hai cạnh đối song song
+D. Bốn góc bằng nhau
+4. Trong hình vuông $ABCD$, góc $BAC$ bằng bao nhiêu?
+A. $30^\circ$
+B. $60^\circ$
+C. $90^\circ$
+D. $45^\circ$
+5. Hình thoi có hai đường chéo dài $6$ cm và $8$ cm. Cạnh của hình thoi dài bao nhiêu?
+A. $7$ cm
+B. $10$ cm
+C. $5$ cm
+D. $14$ cm
+6. Hình chữ nhật có hai đường chéo vuông góc với nhau là hình gì?
+A. Hình thang cân
+B. Hình bình hành bất kì
+C. Hình thoi nhưng không có góc vuông
+D. Hình vuông
 
-### van-7-2-item-023 (Ngữ văn 7: Dấu ấn Hồ Khanh (Nhật Văn))
-1. Tác giả tập trung giới thiệu ai?
-A. Một du khách
-B. Hồ Khanh
-C. Một nhà thơ
-D. Người chụp ảnh
-2. Ông dừng ở cửa hang ban đầu để làm gì?
-A. Chụp ảnh
-B. Đón đoàn
-C. Dựng nhà
-D. Trú mưa
-3. Chi tiết nào cho thấy óc quan sát?
-A. Nhận ra khí mát và tiếng gió lạ
-B. Tên tác giả
-C. Số trang
-D. Tên bài
-4. Đọc chú thích ảnh giúp ích gì?
-A. Đếm dòng
-B. Tìm vần
-C. Hiểu ảnh liên quan đến sự kiện nào
-D. Đo tuổi nhân vật
-
-### van-7-2-item-036 (Ngữ văn 7: Hãy cầm lấy và đọc (Huỳnh Như Phương))
-1. Ai viết văn bản?
-A. Vũ Quần Phương
-B. Nhật Văn
-C. Huỳnh Như Phương
-D. Nguyễn Đình Thi
-2. Câu chuyện mở đầu dùng để làm gì?
-A. Dẫn vào vấn đề đọc sách
-B. Dạy đóng sách
-C. Kể lịch sử giấy
-D. Giới thiệu máy tính
-3. Điều gì vẫn cần khi chuyển sang sách điện tử?
-A. Giá sách lớn
-B. Bìa cứng
-C. Mực in
-D. Chủ động hiểu chữ nghĩa
-4. Giải pháp nào chú ý cả sách và người đọc?
-A. Khóa tủ sách
-B. Chọn sách tốt và tổ chức đọc thử
-C. Chỉ đếm sách
-D. Chỉ trang trí bìa
-
-### van-7-2-item-042 (Ngữ văn 7: Trình bày ý kiến về một vấn đề đời sống)
-1. Bạn trong ví dụ phản đối ý nào?
-A. Nên hỏi người thợ
-B. Tham quan chỉ để chơi
-C. Cần quan sát
-D. Nên chuẩn bị
-2. Ví dụ về làng gốm làm rõ điều gì?
-A. Chi phí
-B. Thời gian đi
-C. Đường đi
-D. Cơ hội học cách tạo hình
-3. Khi chưa rõ câu hỏi nên làm gì?
-A. Đề nghị bạn giải thích thêm
-B. Đổi đề tài
-C. Đoán rồi kết luận
-D. Chê bạn
-4. Cách nào giúp người nghe nhận ra lập trường?
-A. Chỉ nêu địa điểm
-B. Đọc tên lớp
-C. Nói rõ đồng tình hay phản đối
-D. Chỉ kể chuyện vui
+### toan-8-1-lesson-15 (Toán 8: Định lí Thalès trong tam giác)
+1. Tỉ số của 45 cm và 1,5 m bằng bao nhiêu?
+A. 3
+B. $\frac3{10}$
+C. 30
+D. $\frac{10}3$
+2. Với vị trí $M,N$ như trên và $MN\parallel BC$, tỉ số nào bằng $\frac{AM}{MB}$?
+A. $\frac{AC}{AN}$
+B. $\frac{NC}{AN}$
+C. $\frac{AN}{AC}$
+D. $\frac{AN}{NC}$
+3. Nếu $MN\parallel BC$, $AM:AB=1:3$, $BC=18$ cm thì $MN$ dài bao nhiêu?
+A. 6 cm
+B. 9 cm
+C. 12 cm
+D. 54 cm
+4. Từ $\frac{AM}{MB}=\frac{AN}{NC}$ suy ra $MN\parallel BC$ nhờ kết quả nào?
+A. Định lí tổng ba góc
+B. Tính chất trung tuyến
+C. Định lí Thalès đảo
+D. Tính chất phân giác
+5. Tam giác $ABC$ có $M\in AB$, $N\in AC$ và $MN\parallel BC$. Biết $AM=3$, $MB=2$, $AN=4{,}5$. Độ dài $NC$ bằng bao nhiêu?
+A. $3$
+B. $2{,}7$
+C. $6{,}75$
+D. $3{,}5$
+6. Điểm $B$ nằm giữa $A$ và $M$, điểm $C$ nằm giữa $A$ và $N$, với $AB=4$, $AM=6$, $AC=6$, $AN=9$. Kết luận nào đúng?
+A. $BC$ cắt $MN$
+B. $BC\perp MN$
+C. Không kết luận được
+D. $BC\parallel MN$
 

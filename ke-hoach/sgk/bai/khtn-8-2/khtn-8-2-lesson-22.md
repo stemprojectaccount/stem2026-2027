@@ -1,6 +1,7 @@
 ---
 id: khtn-8-2-lesson-22
 title: Mạch điện đơn giản
+checked: yes
 nguon: gemini
 timanh: simple electric circuit; science class school
 images:
@@ -110,6 +111,6 @@ Giải thích: Vôn kế kí hiệu bằng vòng tròn chứa chữ V; ampe kế
 A. Chạm vào ổ điện khi tay còn ướt
 B. Rút phích cắm hoặc ngắt cầu dao trước khi sửa thiết bị
 C. Cắm nhiều thiết bị công suất lớn vào một ổ cắm
-D. Dùng tay không chạm dây điện trần
+D. Chạm tay trần vào dây điện không có vỏ
 Đáp án: B
 Giải thích: Ngắt điện trước khi sửa chữa tránh bị điện giật; các hành động còn lại đều nguy hiểm.

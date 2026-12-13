@@ -1,6 +1,7 @@
 ---
 id: gdcd-6-1-lesson-3
 title: Siêng năng, kiên trì
+checked: yes
 timanh: student studying desk; rice farmers Vietnam
 images:
   - Student studying Honduras.jpg | Học sinh Honduras học trực tuyến
@@ -45,7 +46,7 @@ Trái với siêng năng, kiên trì là lười biếng, ỷ lại, làm qua lo
 | Làm một việc nhà | | | | | | | |
 | Gặp bài khó, thử thêm cách khác (kiên trì) | | | | | | | |
 
-Cuối tuần đếm số ô đã tô: 6 đến 7 ô là tốt, 3 đến 5 ô là tạm được, dưới 3 ô thì cần cố gắng hơn. Điều quan trọng là tuần sau nhiều ô hơn tuần trước.
+Cuối tuần đếm số ô đã tô ở từng hàng (mỗi hàng có 7 ô): 6 đến 7 ô là tốt, 3 đến 5 ô là tạm được, dưới 3 ô thì cần cố gắng hơn. Điều quan trọng là tuần sau nhiều ô hơn tuần trước.
 
 **Góp ý bạn lười biếng, hay nản lòng:**
 - Nói riêng, giọng nhẹ nhàng, nêu việc cụ thể, không chê bạn lười.

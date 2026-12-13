@@ -1,0 +1,957 @@
+### khtn-8-1-lesson-1 (Khoa học tự nhiên 8: Sử dụng một số hoá chất, thiết bị cơ bản trong phòng thí nghiệm)
+## Mục tiêu
+- Nhận biết được một số hoá chất và thiết bị cơ bản trong phòng thí nghiệm môn Khoa học tự nhiên.
+- Sử dụng được dụng cụ đo thể tích, nhiệt độ và đo pH đúng cách, an toàn.
+
+## Kiến thức cần nhớ
+Khi em đun nước bằng ống nghiệm trên ngọn lửa đèn cồn, em phải làm sao để vừa an toàn vừa không làm vỡ dụng cụ? Phòng thí nghiệm môn Khoa học tự nhiên có nhiều dụng cụ và hoá chất đòi hỏi học sinh phải tuân thủ nghiêm ngặt quy tắc an toàn.
+- Dụng cụ đo thể tích gồm có ống đong, cốc thuỷ tinh và bình tam giác dùng để chứa hoặc đong lượng chất lỏng chính xác ở mức độ cơ bản.
+- Thiết bị đo nhiệt độ là nhiệt kế dùng để đo nhiệt độ của chất lỏng hoặc dung dịch trong các thí nghiệm đun nóng hoặc làm lạnh.
+- Thiết bị đo pH gồm giấy đo pH hoặc máy đo pH giúp xác định độ acid hoặc độ bazơ của dung dịch cần khảo sát.
+- Hoá chất thí nghiệm thường đựng trong lọ kín, có dán nhãn ghi rõ tên, nồng độ và các ký hiệu cảnh báo nguy hiểm như chất độc, chất dễ cháy hoặc chất ăn mòn. Em tuyệt đối không được nếm hoặc ngửi trực tiếp hoá chất.
+**Quy tắc an toàn khi dùng hoá chất**
+- Chỉ dùng hoá chất có nhãn rõ ràng. Đọc tên, nồng độ và kí hiệu cảnh báo (độc, ăn mòn, dễ cháy, dễ nổ) trước khi lấy. Không nếm, không đưa hoá chất lên mũi ngửi trực tiếp; nếu cần nhận biết mùi, dùng tay phẩy nhẹ hơi về phía mũi theo hướng dẫn của giáo viên.
+- Đeo kính bảo vệ mắt, găng tay, mặc áo choàng. Buộc gọn tóc. Không ăn uống, không đùa nghịch trong phòng thí nghiệm.
+- **Lấy hoá chất:** chất rắn dạng bột lấy bằng thìa hoặc muỗng sạch; chất lỏng rót sao cho mặt nhãn hướng lên trên để giọt chảy không làm hỏng nhãn. Chỉ lấy đúng lượng cần dùng, thường rất ít. Nếu lỡ lấy dư, không đổ trở lại lọ gốc (tránh làm bẩn hoá chất) mà bỏ vào chỗ thu gom theo hướng dẫn của giáo viên. Nếu thiếu thì lấy thêm, không dùng chung thìa hoặc ống hút cho hai hoá chất.
+- **Đun ống nghiệm:** lượng chất lỏng không quá khoảng một phần ba ống. Dùng kẹp gỗ kẹp ở khoảng một phần ba ống tính từ miệng, nghiêng ống một góc nhỏ, hơ nóng đều cả ống rồi mới đun ở phần có chất lỏng, lắc nhẹ. Miệng ống nghiệm không được hướng vào mình hoặc người bên cạnh. Không đun chất lỏng khi ống đã đậy kín.
+- **Khi làm đổ hoá chất:** giữ bình tĩnh, báo ngay cho giáo viên; không tự dùng tay không để lau. Giáo viên sẽ hướng dẫn cách xử lí phù hợp với từng chất.
+- **Chất thải sau thí nghiệm:** không đổ bừa xuống bồn rửa hay vứt vào thùng rác thường. Hoá chất thừa và dung dịch sau phản ứng cần cho vào bình hoặc thùng thu gom riêng theo chỉ dẫn của giáo viên.
+- **Khi acid hoặc hoá chất dính vào mắt hoặc da:** rửa ngay bằng thật nhiều nước sạch chảy liên tục, rồi báo ngay cho giáo viên để được hỗ trợ y tế. Không tự bôi thuốc hoặc hoá chất khác lên chỗ bị dính.
+
+## Ví dụ
+**Ví dụ 1.** Em cần đong chính xác $15\text{ mL}$ nước cất để làm thí nghiệm thì nên dùng dụng cụ nào trong phòng thực hành?
+Bước 1. Xác định giới hạn đo và độ chia nhỏ nhất của dụng cụ cần dùng cho phù hợp với thể tích $15\text{ mL}$.
+Bước 2. Chọn ống đong có dung tích thích hợp, rót nước vào đến vạch $15\text{ mL}$ rồi đặt mắt nhìn ngang với mực chất lỏng.
+**Ví dụ 2.** Em cần đun nóng khoảng $3\text{ mL}$ nước trong ống nghiệm. Hãy nêu các bước thực hiện an toàn.
+Bước 1. Dùng ống đong lấy $3\text{ mL}$ nước rồi rót vào ống nghiệm; lượng này nhỏ hơn một phần ba ống nên đạt yêu cầu.
+Bước 2. Dùng kẹp gỗ kẹp ống ở khoảng một phần ba ống tính từ miệng, nghiêng ống, hơ đều trên ngọn lửa đèn cồn rồi đun phần có nước, vừa đun vừa lắc nhẹ.
+Bước 3. Giữ miệng ống nghiệm hướng ra phía không có người. Đun xong, tắt đèn cồn bằng nắp đậy, để ống nguội rồi mới rửa.
+
+## Dễ nhầm
+- Nhầm lẫn giữa thể tích thực tế và cách nhìn vạch chia, em phải đặt mắt ngang với mặt khum của chất lỏng trong ống đong.
+
+## Tóm tắt
+- Sử dụng đúng dụng cụ đo thể tích, nhiệt độ và pH giúp kết quả thí nghiệm chính xác.
+- Tuân thủ quy tắc an toàn khi tiếp xúc với hoá chất trong phòng thực hành.
+
+CÂU HỎI
+1. Thiết bị nào sau đây dùng để đo nhiệt độ của chất lỏng trong quá trình làm thí nghiệm?
+A. Cốc thuỷ tinh
+B. Ống nghiệm
+C. Nhiệt kế
+D. Bình tam giác
+2. Khi em cần đong một lượng thể tích chất lỏng chính xác nhất trong phòng thí nghiệm, em nên chọn dụng cụ nào sau đây?
+A. Ống đong
+B. Ống nghiệm
+C. Đèn cồn
+D. Kẹp gỗ
+3. Nhãn dán trên lọ hoá chất trong phòng thí nghiệm KHÔNG cung cấp thông tin nào sau đây?
+A. Tên của hoá chất
+B. Nồng độ hoá chất
+C. Giá tiền hoá chất
+D. Ký hiệu cảnh báo
+4. Hành động nào sau đây là VI PHẠM quy tắc an toàn khi em làm việc với hoá chất?
+A. Đọc kỹ nhãn dán trước khi dùng
+B. Nếm thử vị hoá chất để nhận biết
+C. Đeo kính bảo mắt và găng tay
+D. Rửa tay sạch sau khi kết thúc
+5. Khi làm việc với hoá chất, chẳng may acid dính vào da, việc làm đầu tiên đúng là gì?
+A. Bôi kem hoặc dầu ăn lên chỗ bị dính
+B. Rửa ngay bằng thật nhiều nước sạch rồi báo giáo viên
+C. Dùng khăn khô lau mạnh cho sạch
+D. Chờ xem da có đau không rồi mới xử lí
+6. Khi đun chất lỏng trong ống nghiệm trên đèn cồn, cách làm nào sau đây là đúng?
+A. Đổ đầy chất lỏng vào ống và đậy kín nút
+B. Hướng miệng ống nghiệm về phía bạn bên cạnh
+C. Đun tập trung ở đáy ống ngay từ đầu, không lắc
+D. Kẹp ống bằng kẹp gỗ, nghiêng ống, hơ đều rồi đun và lắc nhẹ
+
+### khtn-8-1-lesson-2 (Khoa học tự nhiên 8: Phản ứng hoá học)
+## Mục tiêu
+- Phân biệt được hiện tượng vật lí và hiện tượng hoá học.
+- Nêu được khái niệm phản ứng hoá học và dấu hiệu nhận biết.
+
+## Kiến thức cần nhớ
+Hôm nay em nướng bánh mì và thấy đường trên chảo chuyển màu nâu đen, em tự hỏi đây là biến đổi gì nhỉ? Các chất quanh ta luôn thay đổi, chia thành hai loại chính.
+
+- Hiện tượng vật lí: Chất biến đổi nhưng vẫn giữ nguyên là chất ban đầu, không tạo ra chất mới, ví dụ nước đá tan thành nước lỏng.
+- Hiện tượng hoá học: Chất biến đổi có tạo ra chất mới với tính chất hoàn toàn khác, ví dụ sắt để ngoài trời bị gỉ sét thành màu nâu đỏ.
+- Khái niệm phản ứng hoá học: Quá trình biến đổi từ chất này thành chất khác, gọi là chất tham gia chuyển thành chất sản phẩm.
+- Dấu hiệu nhận biết: Có sự thay đổi về màu sắc, xuất hiện chất kết tủa, có khí thoát ra, hoặc có sự tỏa nhiệt và phát sáng.
+- Điều kiện xảy ra: Các chất cần được tiếp xúc với nhau, có trường hợp cần đun nóng hoặc dùng chất xúc tác mồi.
+**Ba thí nghiệm phân biệt biến đổi vật lí và hoá học**
+- **Hoà tan muối ăn (vật lí).** Dụng cụ: cốc, thìa, muối ăn, nước, đĩa sứ, đèn cồn. Cách làm: cho một thìa muối vào cốc nước, khuấy cho tan; sau đó rót vài giọt dung dịch lên đĩa và đun cho nước bay hơi. Hiện tượng: muối biến mất trong nước nhưng khi nước bay hơi thì muối kết tinh trở lại. Kết luận: muối không bị biến đổi thành chất khác, đây là biến đổi vật lí.
+- **Đun đường (hoá học).** Cho một ít đường vào thìa kim loại hoặc ống nghiệm khô, đun trên ngọn lửa đèn cồn. Hiện tượng: đường chảy lỏng, chuyển vàng rồi nâu đen, có mùi khét và có hơi nước. Kết luận: có chất mới (than và hơi nước) nên là biến đổi hoá học. Lưu ý: dùng kẹp gỗ, tránh để đường nóng chảy bắn vào da.
+- **Nung tinh thể CuSO$_4\cdot 5$H$_2$O.** Đun nhẹ tinh thể màu xanh trong ống nghiệm khô, miệng ống hơi chúc xuống. Hiện tượng: tinh thể chuyển từ xanh sang trắng, thành ống có giọt nước. Phương trình: $\text{CuSO}_4\cdot 5\text{H}_2\text{O} \xrightarrow{t^\circ} \text{CuSO}_4 + 5\text{H}_2\text{O}$. Nhỏ nước vào chất bột trắng thì lại chuyển xanh. Lưu ý: muối đồng độc, không để dính vào miệng.
+
+**Phản ứng toả nhiệt và thu nhiệt**
+- Phản ứng toả nhiệt là phản ứng giải phóng năng lượng dưới dạng nhiệt ra môi trường, ví dụ đốt than: $\text{C} + \text{O}_2 \xrightarrow{t^\circ} \text{CO}_2$. Khi đã cháy, than tự nóng đỏ và toả nhiệt.
+- Phản ứng thu nhiệt là phản ứng cần hấp thụ nhiệt từ môi trường, phải đun liên tục mới tiếp diễn, ví dụ nung vôi: $\text{CaCO}_3 \xrightarrow{t^\circ} \text{CaO} + \text{CO}_2$. Ngừng đun thì phản ứng ngừng.
+- Một số phản ứng toả nhiệt vẫn cần đun hoặc châm lửa lúc đầu để bắt đầu; sau đó tự toả nhiệt. Đừng nhầm điều này với phản ứng thu nhiệt.
+
+**Ứng dụng phản ứng toả nhiệt**
+- Đốt nhiên liệu: than, xăng, dầu, khí gas cháy toả nhiệt dùng để đun nấu, chạy động cơ, phát điện. Khí gas chứa butane: $2\text{C}_4\text{H}_{10} + 13\text{O}_2 \rightarrow 8\text{CO}_2 + 10\text{H}_2\text{O}$.
+- Hàn cắt kim loại: khí acetylene cháy trong oxygen cho ngọn lửa nhiệt độ rất cao.
+
+## Ví dụ
+**Ví dụ 1.** Cho biết hiện tượng thanh sắt để ngoài không khí lâu ngày bị gỉ là gì.
+Bước 1. Quan sát thấy lớp bề mặt thanh sắt chuyển sang màu nâu đỏ và giòn hơn.
+Bước 2. Xác định đây là hiện tượng hoá học vì đã tạo ra chất mới là gỉ sắt có tính chất khác với sắt ban đầu.
+
+**Ví dụ 2.** Nhận biết dấu hiệu khi cho viên đá vôi vào dung dịch acid hydrochloric ($HCl$).
+Bước 1. Thả viên đá vôi vào dung dịch axit và quan sát.
+Bước 2. Thấy bọt khí sủi lên mặt chất lỏng, đó là dấu hiệu có chất khí mới sinh ra trong phản ứng hoá học.
+**Ví dụ 3.** Em đun đường trong thìa kim loại, thấy đường chuyển nâu đen và có mùi khét. Đây là biến đổi gì?
+Bước 1. Quan sát dấu hiệu: đổi màu, có mùi khét, có hơi nước thoát ra.
+Bước 2. Các dấu hiệu này cho thấy đã tạo chất mới (than, hơi nước) nên là biến đổi hoá học; còn nếu chỉ đun chảy đường mà chưa đổi màu, đó mới là biến đổi vật lí.
+
+**Ví dụ 4.** Phân loại toả nhiệt hay thu nhiệt: (a) đốt cháy khí gas trong bếp; (b) nung đá vôi trong lò.
+Bước 1. Bếp gas cháy làm nóng nồi, giải phóng nhiệt ra ngoài nên là toả nhiệt.
+Bước 2. Nung vôi phải cấp nhiệt liên tục từ lò mới xảy ra nên là thu nhiệt.
+
+## Dễ nhầm
+- Nhầm lẫn giữa hiện tượng vật lí và hoá học ở điểm có sinh ra chất mới hay không.
+- Nghĩ rằng đun nóng nước sôi sủi bọt là phản ứng hoá học trong khi đó chỉ là hiện tượng vật lí chuyển thể.
+
+## Tóm tắt
+- Hiện tượng vật lí không tạo chất mới còn hiện tượng hoá học tạo ra chất mới.
+- Phản ứng hoá học là quá trình chuyển hóa chất tham gia thành sản phẩm.
+- Dấu hiệu nhận biết gồm đổi màu, sinh ra khí, có kết tủa hoặc thay đổi nhiệt độ.
+
+CÂU HỎI
+1. Quá trình nào sau đây là hiện tượng hóa học?
+A. Cốc thủy tinh bị rơi xuống nền nhà vỡ thành nhiều mảnh nhỏ.
+B. Cây nến cháy trong không khí tạo thành khí carbon dioxide và hơi nước.
+C. Hòa tan muối ăn vào nước để tạo thành nước muối loãng.
+D. Dầu ăn bị hòa tan khi khuấy đều trong một cốc nước ấm.
+2. Dấu hiệu nào dưới đây chứng tỏ có phản ứng hóa học xảy ra?
+A. Nước đá bị tan chảy thành nước ở nhiệt độ phòng.
+B. Dây tóc bóng đèn điện phát sáng khi bật công tắc.
+C. Đốt cháy mẩu giấy xuất hiện than đen và khói.
+D. Đường kính trắng được nghiền nhỏ thành bột mịn.
+3. Trong phản ứng hóa học, chất ban đầu bị biến đổi gọi là gì?
+A. Chất sản phẩm
+B. Chất xúc tác
+C. Chất tham gia
+D. Dung môi hòa tan
+4. Hiện tượng nào sau đây thể hiện sự thay đổi về mặt vật lí?
+A. Đinh sắt để lâu ngoài trời bị phủ một lớp gỉ màu nâu.
+B. Cơm để lâu ngày trong điều kiện thường bị ôi thiu.
+C. Sữa tươi để ở nhiệt độ phòng lâu ngày bị chua và vón cục.
+D. Hòa tan đường phèn vào nước nóng để thu được nước đường.
+5. Phản ứng nào sau đây là phản ứng thu nhiệt?
+A. Nung đá vôi tạo vôi sống và khí carbon dioxide
+B. Đốt cháy than trong không khí
+C. Đốt cháy khí gas trong bếp
+D. Đốt cháy xăng trong động cơ
+6. Khi đun nóng tinh thể $\text{CuSO}_4\cdot 5\text{H}_2\text{O}$ màu xanh trong ống nghiệm khô thì hiện tượng nào xảy ra?
+A. Tinh thể tan chảy thành nước màu xanh
+B. Tinh thể chuyển sang màu trắng và có giọt nước ở thành ống
+C. Tinh thể phát sáng màu đỏ
+D. Tinh thể không thay đổi
+
+### khtn-8-1-lesson-4 (Khoa học tự nhiên 8: Dung dịch và nồng độ)
+## Mục tiêu
+- Nêu được khái niệm dung dịch, chất tan và dung môi.
+- Tính được nồng độ phần trăm và nồng độ mol của dung dịch.
+
+## Kiến thức cần nhớ
+Em hãy tưởng tượng khi em pha một thìa đường vào cốc nước lọc, khuấy đều lên thì đường tan biến mất và nước ngọt đều ở mọi chỗ. 
+- Dung dịch là hỗn hợp đồng đều của chất tan và dung môi.
+- Chất tan là chất bị hoà tan trong dung môi.
+- Dung môi là chất hoà tan chất tan. Nước là dung môi phổ biến.
+- Nồng độ phần trăm ($C\%$) cho biết số gam chất tan có trong $100\ g$ dung dịch. Công thức là $C\% = \frac{m_{ct}}{m_{dd}} \cdot 100\%$.
+- Nồng độ mol ($C_M$) cho biết số mol chất tan có trong $1\ lít$ dung dịch. Công thức là $C_M = \frac{n}{V}$.
+**Độ tan của một chất trong nước**
+- Độ tan (kí hiệu $S$) của một chất trong nước là số gam chất đó hoà tan tối đa trong $100\ g$ nước để tạo thành dung dịch bão hoà ở một nhiệt độ xác định: $S = \frac{m_{ct}}{m_{nước}} \cdot 100$ (g/100 g nước).
+- Dung dịch bão hoà là dung dịch không thể hoà tan thêm chất tan ở nhiệt độ đó. Dung dịch chưa bão hoà còn hoà tan thêm được.
+- Ảnh hưởng của nhiệt độ: với đa số chất rắn, nhiệt độ tăng thì độ tan tăng. Với chất khí, nhiệt độ tăng thì độ tan giảm (vì vậy nước sôi mất khí hoà tan), còn áp suất tăng thì độ tan chất khí tăng.
+- Bảng tính độ tan cho biết độ tan của các chất ở từng nhiệt độ. Muốn đọc, tìm chất và nhiệt độ rồi lấy giá trị tương ứng. Ví dụ ở khoảng $20\ ^\circ\text{C}$, độ tan của muối ăn vào cỡ $36\ g$ trong $100\ g$ nước.
+
+**Đổi giữa độ tan, C% và $C_M$**
+- Từ độ tan: dung dịch bão hoà có $m_{dd} = 100 + S$ nên $C\% = \frac{S}{100+S}\cdot 100\%$.
+- Từ $C\%$ sang $C_M$: $C_M = \frac{10 \cdot D \cdot C\%}{M}$, trong đó $D$ là khối lượng riêng ($g/mL$), $M$ là khối lượng mol chất tan. Ngược lại $C\% = \frac{C_M \cdot M}{10 \cdot D}$.
+
+**Thực hành pha dung dịch theo nồng độ cho trước**
+- Pha $50\ g$ dung dịch NaCl $10\%$: dụng cụ gồm cân, cốc, ống đong, đũa thuỷ tinh. Tính $m_{NaCl} = 50 \cdot 10\% = 5\ g$, $m_{nước} = 45\ g$. Cân $5\ g$ NaCl cho vào cốc, đong khoảng $45\ mL$ nước rót vào, khuấy đến tan hết.
+- Pha $100\ mL$ dung dịch $CuSO_4$ $0,1\ M$: $n = 0,1 \cdot 0,1 = 0,01\ mol$; $M = 160$ nên $m = 1,6\ g$. Cân $1,6\ g$ $CuSO_4$ cho vào bình định mức $100\ mL$, thêm khoảng hai phần ba nước, lắc cho tan, thêm nước đến đúng vạch (mắt nhìn ngang vạch), đậy nút, lắc đều. Lưu ý: muối đồng có hại, không nếm, rửa tay sau khi làm.
+
+## Ví dụ
+**Ví dụ 1.** Hoà tan $20\ g$ muối ăn vào $80\ g$ nước để thu được dung dịch muối. Tính nồng độ phần trăm của dung dịch này.
+Bước 1. Tính khối lượng dung dịch bằng tổng khối lượng chất tan và dung môi: $m_{dd} = 20 + 80 = 100\ (g)$.
+Bước 2. Áp dụng công thức tính nồng độ phần trăm: $C\% = \frac{20}{100} \cdot 100\% = 20\%$.
+
+**Ví dụ 2.** Hoà tan $0,5\ mol$ đường vào nước để thu được $2\ lít$ dung dịch. Tính nồng độ mol của dung dịch đường.
+Bước 1. Xác định số mol chất tan $n = 0,5\ mol$ và thể tích dung dịch $V = 2\ lít$.
+Bước 2. Áp dụng công thức tính nồng độ mol: $C_M = \frac{0,5}{2} = 0,25\ (M)$.
+**Ví dụ 3.** Ở một nhiệt độ xác định, $25\ g$ nước hoà tan tối đa $9\ g$ chất X. Tính độ tan và nồng độ phần trăm của dung dịch bão hoà.
+Bước 1. $S = \frac{9}{25}\cdot 100 = 36\ (g/100\ g\ nước)$.
+Bước 2. $C\% = \frac{36}{100+36}\cdot 100\% = \frac{36}{136}\cdot 100\% \approx 26,5\%$.
+
+**Ví dụ 4.** Dung dịch NaOH $20\%$ có $D = 1,22\ g/mL$, $M = 40$. Tính nồng độ mol.
+Bước 1. Áp dụng $C_M = \frac{10 \cdot D \cdot C\%}{M}$ với $C\% = 20$.
+Bước 2. $C_M = \frac{10 \cdot 1,22 \cdot 20}{40} = 6,1\ (M)$.
+
+## Dễ nhầm
+- Nhầm khối lượng dung dịch bằng khối lượng dung môi thay vì cộng cả khối lượng chất tan.
+- Nhầm đơn vị thể tích dung dịch ở mẫu số trong công thức tính nồng độ mol phải là lít chứ không phải mililít.
+
+## Tóm tắt
+- Dung dịch gồm dung môi hoà tan chất tan tạo thành hỗn hợp đồng đều.
+- Nồng độ phần trăm tính theo khối lượng, còn nồng độ mol tính theo số mol và thể tích lít.
+
+CÂU HỎI
+1. Đại lượng nào cho biết số mol chất tan có trong một lít dung dịch?
+A. Nồng độ mol của dung dịch.
+B. Khối lượng riêng của chất.
+C. Nồng độ phần trăm dung dịch.
+D. Độ tan của chất trong nước.
+2. Khi hoà tan $10\ g$ đường vào $90\ g$ nước, khối lượng dung dịch thu được bằng bao nhiêu?
+A. Một trăm mười gam.
+B. Chín mươi gam.
+C. Một trăm gam.
+D. Tám mươi gam.
+3. Công thức nào dùng để tính nồng độ phần trăm của dung dịch?
+A. Chia thể tích dung dịch cho số mol chất tan.
+B. Nhân khối lượng chất tan với thể tích nước.
+C. Chia khối lượng chất tan cho dung dịch rồi nhân với một trăm phần trăm.
+D. Chia khối lượng dung môi cho khối lượng dung dịch.
+4. Tính nồng độ mol của $0,2\ mol$ chất tan trong $0,5\ lít$ dung dịch.
+A. Bốn mươi phần trăm.
+B. Không phẩy bốn mol trên lít.
+C. Không phẩy một mol trên lít.
+D. Hai phẩy năm mol trên lít.
+5. Ở một nhiệt độ xác định, $12\ g$ nước hoà tan tối đa $4,2\ g$ một chất rắn. Độ tan của chất đó là bao nhiêu?
+A. $28\ g$
+B. $50,4\ g$
+C. $8,4\ g$
+D. $35\ g$
+6. Cần pha $200\ g$ dung dịch NaCl $5\%$. Khối lượng NaCl và nước cần lấy lần lượt là bao nhiêu?
+A. $10\ g$ NaCl và $190\ g$ nước
+B. $5\ g$ NaCl và $195\ g$ nước
+C. $20\ g$ NaCl và $180\ g$ nước
+D. $10\ g$ NaCl và $200\ g$ nước
+
+### khtn-8-1-lesson-5 (Khoa học tự nhiên 8: Định luật bảo toàn khối lượng và phương trình hoá học)
+## Mục tiêu
+- Phát biểu được định luật bảo toàn khối lượng và áp dụng tính khối lượng chất.
+- Viết và lập được phương trình hoá học cho một số phản ứng đơn giản.
+
+## Kiến thức cần nhớ
+Em hãy tưởng tượng khi nướng một chiếc bánh mì, khối lượng của các nguyên liệu ban đầu có bằng khối lượng chiếc bánh sau khi nướng không? Định luật bảo toàn khối lượng giúp em trả lời câu hỏi này.
+- Nội dung định luật: Trong một phản ứng hoá học, tổng khối lượng của các chất sản phẩm bằng đúng tổng khối lượng của các chất tham gia phản ứng.
+- Giải thích: Số lượng nguyên tử của mỗi nguyên tố được bảo toàn trước và sau phản ứng, chỉ có liên kết giữa các nguyên tử thay đổi.
+- Phương trình hoá học: Dùng công thức hoá học để biểu diễn ngắn gọn phản ứng hoá học, gồm công thức chất tham gia ở bên trái và chất sản phẩm ở bên phải.
+- Các bước lập phương trình hoá học:
+  - Viết sơ đồ phản ứng bằng công thức hoá học.
+  - Cân bằng số nguyên tử của từng nguyên tố ở hai vế bằng cách đặt hệ số thích hợp.
+  - Viết thành phương trình hoá học hoàn chỉnh.
+**Sự sắp xếp lại nguyên tử trong phản ứng**
+- Ví dụ $2\text{H}_2 + \text{O}_2 \rightarrow 2\text{H}_2\text{O}$: trước phản ứng có $2$ phân tử $\text{H}_2$ (tổng $4$ nguyên tử H) và $1$ phân tử $\text{O}_2$ ($2$ nguyên tử O). Liên kết H-H và O=O bị đứt, các nguyên tử sắp xếp lại tạo $2$ phân tử $\text{H}_2\text{O}$, trong đó có $4$ nguyên tử H và $2$ nguyên tử O. Nguyên tử không tự mất đi hay sinh ra, chỉ thay đổi liên kết, nên khối lượng được bảo toàn.
+
+**Thí nghiệm kiểm chứng định luật bảo toàn khối lượng**
+- Dụng cụ: cân, một cốc đựng dung dịch $\text{BaCl}_2$ và một ống nghiệm nhỏ đựng dung dịch $\text{Na}_2\text{SO}_4$ (đặt cả ống trong cốc, không để hai dung dịch trộn).
+- Cách làm: cân cả hệ trước phản ứng, ghi số liệu $m_1$. Nghiêng cốc cho hai dung dịch trộn nhau, quan sát kết tủa trắng. Đặt hệ lại lên cân, ghi $m_2$.
+- Hiện tượng: xuất hiện kết tủa trắng $\text{BaSO}_4$. Số liệu minh hoạ: $m_1 = 85,40\ g$ và $m_2 = 85,40\ g$ (đúng bằng nhau trong sai số cân). Kết luận: khối lượng không đổi. $\text{BaCl}_2 + \text{Na}_2\text{SO}_4 \rightarrow \text{BaSO}_4\downarrow + 2\text{NaCl}$.
+- Có thể thay bằng $2\text{NaOH} + \text{CuSO}_4 \rightarrow \text{Cu(OH)}_2\downarrow + \text{Na}_2\text{SO}_4$ (kết tủa xanh). Lưu ý: muối barium và đồng độc, không để dính vào da, mắt, miệng; làm việc dưới hướng dẫn của giáo viên.
+
+**Ý nghĩa của phương trình hoá học**
+- Cho biết chất tham gia, sản phẩm và tỉ lệ số nguyên tử, phân tử giữa các chất. Ví dụ $2\text{Mg} + \text{O}_2 \rightarrow 2\text{MgO}$: cứ $2$ nguyên tử Mg phản ứng với $1$ phân tử $\text{O}_2$ tạo $2$ phân tử MgO (cũng là tỉ lệ mol $2:1:2$).
+
+**Cân bằng phương trình phức tạp hơn**
+- Sơ đồ chữ: magnesium + oxygen $\rightarrow$ magnesium oxide. Khi đã quen thì viết bằng công thức rồi đặt hệ số.
+- Mẹo: cân bằng nguyên tố xuất hiện ở ít chất trước, để nguyên tố ở đơn chất (như $\text{O}_2$) sau cùng. Nếu hệ số lẻ thì nhân đôi cả phương trình.
+- $3\text{Fe} + 2\text{O}_2 \xrightarrow{t^\circ} \text{Fe}_3\text{O}_4$; $\text{CH}_4 + 2\text{O}_2 \xrightarrow{t^\circ} \text{CO}_2 + 2\text{H}_2\text{O}$; $2\text{NaOH} + \text{H}_2\text{SO}_4 \rightarrow \text{Na}_2\text{SO}_4 + 2\text{H}_2\text{O}$.
+
+## Ví dụ
+**Ví dụ 1.** Đốt cháy hoàn toàn $4\text{ g}$ khí hydrogen trong $32\text{ g}$ khí oxygen, thu được nước. Tính khối lượng nước tạo thành.
+Bước 1. Viết sơ đồ phản ứng: $\text{Hydrogen} + \text{Oxygen} \rightarrow \text{Water}$.
+Bước 2. Áp dụng định luật bảo toàn khối lượng: $m_{\text{water}} = m_{\text{hydrogen}} + m_{\text{oxygen}}$.
+Bước 3. Thay số và tính toán: $m_{\text{water}} = 4 + 32 = 36\text{ g}$.
+
+**Ví dụ 2.** Lập phương trình hoá học của phản ứng tạo nước từ $\text{H}_2$ và $\text{O}_2$.
+Bước 1. Viết sơ đồ: $\text{H}_2 + \text{O}_2 \rightarrow \text{H}_2\text{O}$.
+Bước 2. Đặt hệ số cân bằng nguyên tố oxygen: $\text{H}_2 + \text{O}_2 \rightarrow 2\text{H}_2\text{O}$.
+Bước 3. Đặt hệ số cân bằng nguyên tố hydrogen: $2\text{H}_2 + \text{O}_2 \rightarrow 2\text{H}_2\text{O}$.
+**Ví dụ 3.** Lập phương trình: $\text{Fe} + \text{O}_2 \rightarrow \text{Fe}_3\text{O}_4$.
+Bước 1. Vế phải có $3$ Fe và $4$ O. Đặt $2$ trước $\text{O}_2$ để có $4$ O.
+Bước 2. Đặt $3$ trước Fe để có $3$ Fe: $3\text{Fe} + 2\text{O}_2 \rightarrow \text{Fe}_3\text{O}_4$. Đếm lại: mỗi vế $3$ Fe, $4$ O.
+
+**Ví dụ 4.** Lập phương trình đốt cháy methane: $\text{CH}_4 + \text{O}_2 \rightarrow \text{CO}_2 + \text{H}_2\text{O}$.
+Bước 1. C đã cân bằng ($1$ ở mỗi vế). Có $4$ H bên trái nên đặt $2$ trước $\text{H}_2\text{O}$.
+Bước 2. Vế phải có $2 + 2 = 4$ nguyên tử O nên đặt $2$ trước $\text{O}_2$: $\text{CH}_4 + 2\text{O}_2 \rightarrow \text{CO}_2 + 2\text{H}_2\text{O}$.
+
+## Dễ nhầm
+- Nhầm lẫn giữa tổng số mol chất tham gia và tổng khối lượng chất tham gia. Định luật bảo toàn chỉ đúng với khối lượng.
+- Quên không cân bằng số nguyên tử của từng nguyên tố khi viết phương trình hoá học mà chỉ thay đổi chỉ số của chất.
+
+## Tóm tắt
+- Tổng khối lượng sản phẩm luôn bằng tổng khối lượng chất tham gia phản ứng hoá học.
+- Phương trình hoá học biểu diễn ngắn gọn phản ứng qua công thức và hệ số cân bằng.
+
+CÂU HỎI
+1. Đun nóng $10\text{ g}$ đá vôi $\text{CaCO}_3$ thu được $5,6\text{ g}$ vôi sống $\text{CaO}$ và khí $\text{CO}_2$. Khối lượng khí $\text{CO}_2$ thoát ra là bao nhiêu?
+A. $4,4\text{ g}$
+B. $5,6\text{ g}$
+C. $10\text{ g}$
+D. $3,2\text{ g}$
+2. Cho sơ đồ phản ứng chưa cân bằng: $\text{Na} + \text{O}_2 \rightarrow \text{Na}_2\text{O}$. Hệ số thích hợp lần lượt của $\text{Na}$, $\text{O}_2$, $\text{Na}_2\text{O}$ là gì?
+A. $2, 1, 2$
+B. $4, 1, 2$
+C. $1, 1, 1$
+D. $2, 2, 1$
+3. Phát biểu nào sau đây đúng về định luật bảo toàn khối lượng trong phản ứng hoá học?
+A. Khối lượng các chất sản phẩm luôn lớn hơn khối lượng chất tham gia.
+B. Tổng khối lượng các chất sản phẩm bằng tổng khối lượng các chất tham gia.
+C. Chỉ áp dụng cho các phản ứng xảy ra trong bình kín hoàn toàn.
+D. Khối lượng chất tham gia giảm dần theo thời gian phản ứng kết thúc.
+4. Trong quá trình phản ứng hoá học diễn ra, yếu tố nào sau đây luôn được bảo toàn?
+A. Tổng số phân tử của các chất
+B. Tổng số mol của các chất khí
+C. Tổng số nguyên tử của mỗi nguyên tố
+D. Thể tích tổng cộng của các chất
+5. Phương trình $2\text{Mg} + \text{O}_2 \rightarrow 2\text{MgO}$ cho biết tỉ lệ số nguyên tử Mg : phân tử $\text{O}_2$ : phân tử MgO là bao nhiêu?
+A. $1:1:1$
+B. $1:2:1$
+C. $2:2:1$
+D. $2:1:2$
+6. Hệ số của $\text{O}_2$ trong phương trình $\text{CH}_4 + ?\text{O}_2 \rightarrow \text{CO}_2 + 2\text{H}_2\text{O}$ là bao nhiêu?
+A. $2$
+B. $1$
+C. $3$
+D. $4$
+
+### khtn-8-1-lesson-6 (Khoa học tự nhiên 8: Tính theo phương trình hoá học)
+## Mục tiêu
+- Tính lượng chất tham gia và sản phẩm theo phương trình hóa học.
+- Tính hiệu suất phản ứng khi biết lượng sản phẩm thực tế.
+
+## Kiến thức cần nhớ
+Phương trình hóa học đã cân bằng cho biết tỉ lệ số mol giữa các chất. Chẳng hạn $2Mg+O_2\rightarrow2MgO$ cho tỉ lệ mol Mg, O2 và MgO là 2:1:2. Khi lượng một chất đã biết và các chất khác đủ phản ứng, có thể tính lượng chất còn lại dựa trên tỉ lệ đó.
+
+Trình tự giải gồm viết và cân bằng phương trình, đổi dữ kiện thành số mol, dùng hệ số để tính số mol chất cần tìm, rồi đổi sang khối lượng hoặc thể tích. Dùng $n=m/M$ và $m=nM$. Với chất khí ở 25 độ C, 1 bar, dùng $V=24{,}79n$ (lít).
+
+Trong thực tế, sản phẩm thu được có thể ít hơn lượng tính theo lí thuyết. Hiệu suất phản ứng $H=\frac{m_{tt}}{m_{lt}}\times100\%$ khi so khối lượng cùng sản phẩm tinh khiết; cũng có thể so số mol tương ứng.
+**Thể tích mol của chất khí**
+- Thể tích mol của chất khí là thể tích chiếm bởi $1$ mol chất khí ở điều kiện xác định. Ở điều kiện chuẩn (nhiệt độ $25\ ^\circ\text{C}$, áp suất $1$ bar), thể tích mol của mọi chất khí đều bằng $24,79\ L/mol$. Vì vậy $V = 24,79 \cdot n$ dùng cho bất kì chất khí nào ở điều kiện đó.
+
+**Lượng chất dư**
+- Khi đề cho lượng của hai chất tham gia, tính số mol mỗi chất rồi chia cho hệ số trong phương trình. Chất nào cho thương nhỏ hơn thì hết trước và quyết định lượng sản phẩm; chất còn lại dư. Lượng dư = số mol ban đầu trừ số mol đã phản ứng.
+
+**Hiệu suất**
+- Lượng sản phẩm thực tế = lượng lí thuyết $\times H$ . Lượng chất cần dùng khi hiệu suất thấp = lượng tính theo lí thuyết $\times \frac{100}{H}$.
+
+## Ví dụ
+**Ví dụ 1.** Cho 4,8 g Mg phản ứng hoàn toàn với đủ oxygen, lấy Mg bằng 24 và O bằng 16. Tính khối lượng MgO. Bước 1. $n_{Mg}=4{,}8:24=0{,}2$ mol. Phương trình có tỉ lệ Mg:MgO là 1:1. Bước 2. MgO tạo ra 0,2 mol. Khối lượng $0{,}2\times40=8$ g.
+
+**Ví dụ 2.** Nếu lí thuyết tạo 10 g sản phẩm nhưng thu được 8 g sản phẩm tinh khiết, hiệu suất là bao nhiêu? Bước 1. Lấy lượng thực tế chia lượng lí thuyết. Bước 2. $H=8:10\times100\%=80\%$.
+**Ví dụ 3.** Cho $6,5\ g$ Zn ($M = 65$) tác dụng với $HCl$ dư: $\text{Zn} + 2\text{HCl} \rightarrow \text{ZnCl}_2 + \text{H}_2$. Tính thể tích $\text{H}_2$ ở $25\ ^\circ\text{C}$, $1$ bar.
+Bước 1. $n_{Zn} = \frac{6,5}{65} = 0,1\ mol$.
+Bước 2. Tỉ lệ $\text{Zn}:\text{H}_2 = 1:1$ nên $n_{H_2} = 0,1\ mol$; $V = 0,1 \cdot 24,79 = 2,479\ L$.
+
+**Ví dụ 4.** Cho $5,4\ g$ Al ($M = 27$) và $0,9\ mol$ HCl: $2\text{Al} + 6\text{HCl} \rightarrow 2\text{AlCl}_3 + 3\text{H}_2$. Chất nào dư? Tính $V_{H_2}$.
+Bước 1. $n_{Al} = 0,2\ mol$. So sánh: $\frac{0,2}{2} = 0,1$ và $\frac{0,9}{6} = 0,15$. Al hết, HCl dư ($0,9 - 0,6 = 0,3\ mol$).
+Bước 2. Theo Al: $n_{H_2} = 0,2 \cdot \frac{3}{2} = 0,3\ mol$; $V = 0,3 \cdot 24,79 = 7,437\ L$.
+
+**Ví dụ 5.** Nung $10\ g$ $\text{CaCO}_3$ ($M = 100$) với hiệu suất $80\%$: $\text{CaCO}_3 \rightarrow \text{CaO} + \text{CO}_2$. Tính khối lượng CaO thu được.
+Bước 1. $n_{CaCO_3} = 0,1\ mol$, lí thuyết $n_{CaO} = 0,1\ mol$, $m_{lt} = 0,1 \cdot 56 = 5,6\ g$.
+Bước 2. $m_{tt} = 5,6 \cdot 80\% = 4,48\ g$.
+
+## Dễ nhầm
+- Không lấy tỉ lệ trực tiếp giữa các khối lượng bằng hệ số phương trình; hệ số cho tỉ lệ mol.
+
+## Tóm tắt
+- Cân bằng phương trình trước khi tính.
+- Đổi dữ kiện về mol rồi dùng hệ số.
+- Hiệu suất so lượng thực tế với lí thuyết.
+
+CÂU HỎI
+1. Theo phương trình $2H_2+O_2\rightarrow2H_2O$, 3 mol O2 phản ứng hết với đủ H2 tạo bao nhiêu mol nước?
+A. 1,5
+B. 3
+C. 6
+D. 2
+2. Có 0,5 mol CaCO3, lấy M bằng 100 g/mol. Khối lượng là bao nhiêu?
+A. 50 g
+B. 200 g
+C. 100 g
+D. 0,5 g
+3. Lí thuyết thu 20 g, thực tế thu 15 g sản phẩm tinh khiết. Hiệu suất bằng bao nhiêu?
+A. 25%
+B. 133%
+C. 50%
+D. 75%
+4. Ở 25 độ C, 1 bar, 2 mol khí chiếm bao nhiêu lít?
+A. 24,79
+B. 49,58
+C. 44,8
+D. 12,395
+5. Ở $25\ ^\circ\text{C}$, $1$ bar, $0,2\ mol$ khí $\text{CO}_2$ có thể tích gần bằng bao nhiêu?
+A. $4,48\ L$
+B. $4,96\ L$
+C. $2,479\ L$
+D. $49,58\ L$
+6. Theo lí thuyết thu được $5,6\ g$ sản phẩm; hiệu suất $75\%$ thì khối lượng sản phẩm thực tế là bao nhiêu?
+A. $4,2\ g$
+B. $7,47\ g$
+C. $3,36\ g$
+D. $5,6\ g$
+
+### khtn-8-1-lesson-7 (Khoa học tự nhiên 8: Tốc độ phản ứng và chất xúc tác)
+## Mục tiêu
+- Nêu được khái niệm tốc độ phản ứng và các yếu tố ảnh hưởng.
+- Hiểu vai trò của chất xúc tác trong phản ứng hóa học.
+
+## Kiến thức cần nhớ
+Hôm nay em làm thí nghiệm đinh sắt rỉ sét nhanh hơn ở ngoài trời ẩm so với trong hộp kín khô ráo, em thấy tốc độ phản ứng hóa học ở mỗi trường hợp là khác nhau phải không.
+
+- Tốc độ phản ứng hóa học là đại lượng đặc trưng cho sự nhanh hay chậm của phản ứng hóa học đó.
+- Các yếu tố ảnh hưởng đến tốc độ phản ứng gồm diện tích bề mặt, nồng độ chất phản ứng, nhiệt độ và chất xúc tác.
+- Chất xúc tác là chất làm tăng tốc độ phản ứng nhưng không bị mất đi hay thay đổi sau khi phản ứng kết thúc.
+- Tăng nhiệt độ hoặc tăng nồng độ chất phản ứng thường làm cho tốc độ phản ứng tăng lên.
+**Giải thích bằng sự va chạm của các hạt**
+- Phản ứng xảy ra khi các hạt (phân tử, nguyên tử, ion) va chạm hiệu quả với nhau. Càng nhiều va chạm hiệu quả trong một đơn vị thời gian thì phản ứng càng nhanh.
+- Tăng nồng độ: trong cùng thể tích có nhiều hạt hơn nên va chạm nhiều hơn.
+- Tăng nhiệt độ: hạt chuyển động nhanh hơn, va chạm nhiều và mạnh hơn.
+- Tăng diện tích bề mặt (nghiền nhỏ chất rắn): nhiều hạt ở bề mặt tiếp xúc với chất kia hơn.
+- Chất xúc tác tạo điều kiện để phản ứng xảy ra dễ hơn, làm phản ứng nhanh hơn rồi được tạo lại, không bị tiêu hao.
+
+**Ứng dụng trong thực tế**
+- Bảo quản thực phẩm trong tủ lạnh: nhiệt độ thấp làm giảm tốc độ hư hỏng.
+- Nghiền nhỏ nguyên liệu (than, đá vôi) trước khi dùng để phản ứng nhanh hơn; chẻ nhỏ củi cho dễ cháy.
+- Nồi áp suất: nhiệt độ cao hơn nên thực phẩm nhanh chín.
+- Men (enzyme) là chất xúc tác sinh học, dùng làm bánh mì, sữa chua, rượu.
+
+**Thí nghiệm so sánh tốc độ phản ứng**
+- Nồng độ: hai ống nghiệm, mỗi ống một viên kẽm giống nhau; ống 1 thêm dung dịch HCl nồng độ lớn hơn, ống 2 thêm HCl loãng hơn cùng thể tích. Hiện tượng: ống 1 sủi bọt khí $\text{H}_2$ nhanh hơn. Kết luận: nồng độ lớn thì phản ứng nhanh hơn. Lưu ý: dùng acid loãng, đeo kính, găng tay.
+- Nhiệt độ: thả hai viên sủi giống nhau vào hai cốc nước, một cốc nước nóng, một cốc nước lạnh; cốc nước nóng sủi nhanh hơn.
+- Xúc tác: hai ống nghiệm đựng dung dịch $\text{H}_2\text{O}_2$ loãng; ống 2 thêm một ít bột $\text{MnO}_2$. Ống 2 sủi bọt khí oxygen mạnh hơn nhiều: $2\text{H}_2\text{O}_2 \xrightarrow{\text{MnO}_2} 2\text{H}_2\text{O} + \text{O}_2$. Que đóm còn tàn đỏ cháy bùng lên khi đưa vào miệng ống. Sau phản ứng, $\text{MnO}_2$ còn nguyên.
+
+## Ví dụ
+**Ví dụ 1.** Tính toán lượng chất và xét tốc độ phản ứng trong quá trình hòa tan kẽm.
+Bước 1. Lấy một lượng bột kẽm và một viên kẽm có cùng khối lượng cho vào hai ống nghiệm chứa dung dịch axit hydrochloric $HCl$ ở cùng nồng độ.
+Bước 2. Quan sát hiện tượng và thấy ống nghiệm chứa bột kẽm thoát ra khí hydrogen $H_2$ nhanh hơn ống nghiệm chứa viên kẽm, do diện tích bề mặt của bột lớn hơn làm tăng tốc độ phản ứng $v = \frac{\Delta C}{\Delta t}$.
+**Ví dụ 2.** Vì sao thức ăn để trong tủ lạnh lâu hỏng hơn để ngoài trời nóng?
+Bước 1. Sự hỏng thức ăn là các phản ứng hoá học do vi sinh vật và enzyme gây ra.
+Bước 2. Nhiệt độ thấp trong tủ lạnh làm các hạt chuyển động chậm, va chạm ít nên tốc độ phản ứng giảm, thức ăn lâu hỏng hơn.
+
+**Ví dụ 3.** Hai cốc đựng cùng thể tích giấm, thả vào cốc A một thìa muối nở nguyên khối nhỏ, cốc B một thìa bột muối nở mịn có cùng khối lượng. Cốc nào sủi nhanh hơn?
+Bước 1. Hai cốc khác nhau về diện tích bề mặt chất rắn.
+Bước 2. Bột mịn có diện tích tiếp xúc lớn hơn nên cốc B sủi nhanh hơn.
+
+## Dễ nhầm
+- Nhầm lẫn chất xúc tác là chất tham gia phản ứng bị tiêu hao hoàn toàn.
+
+## Tóm tắt
+- Tốc độ phản ứng đo mức độ diễn ra nhanh hay chậm của phản ứng.
+- Chất xúc tác làm tăng tốc độ phản ứng nhưng được bảo toàn lượng chất.
+
+CÂU HỎI
+1. Đại lượng nào đặc trưng cho sự nhanh hay chậm của một phản ứng hóa học đang xảy ra?
+A. Nồng độ mol của các chất tham gia
+B. Tốc độ phản ứng hóa học
+C. Khối lượng sản phẩm tạo thành
+D. Nhiệt độ của hệ phản ứng
+2. Yếu tố nào sau đây không làm thay đổi tốc độ của một phản ứng hóa học thông thường?
+A. Thời gian phản ứng kết thúc
+B. Diện tích bề mặt chất tiếp xúc
+C. Nhiệt độ của môi trường phản ứng
+D. Nồng độ của các chất phản ứng
+3. Chất xúc tác có vai trò gì trong quá trình diễn ra một phản ứng hóa học?
+A. Làm giảm hoàn toàn nhiệt lượng tỏa ra
+B. Làm biến đổi thành chất sản phẩm mới
+C. Làm tăng tốc độ phản ứng nhưng không mất đi
+D. Làm chậm lại quá trình tạo ra chất khí
+4. Khi tăng nhiệt độ của hệ phản ứng, hiện tượng thường xảy ra đối với tốc độ phản ứng là gì?
+A. Tốc độ phản ứng tăng lên
+B. Tốc độ phản ứng giảm xuống
+C. Tốc độ phản ứng không đổi
+D. Phản ứng lập tức dừng lại
+5. Trong thí nghiệm phân huỷ $\text{H}_2\text{O}_2$, thêm bột $\text{MnO}_2$ vào làm phản ứng nhanh hơn. $\text{MnO}_2$ đóng vai trò gì?
+A. Chất tham gia bị tiêu hao hết
+B. Chất sản phẩm
+C. Dung môi
+D. Chất xúc tác
+6. Biện pháp nào sau đây KHÔNG nhằm làm tăng tốc độ phản ứng?
+A. Nghiền nhỏ đá vôi trước khi cho vào lò
+B. Cất thực phẩm vào tủ lạnh
+C. Dùng nồi áp suất để hầm xương
+D. Thêm men vào bột làm bánh mì
+
+### khtn-8-1-lesson-8 (Khoa học tự nhiên 8: Acid)
+## Mục tiêu
+- Nêu được khái niệm acid và tính chất hóa học cơ bản của acid.
+- Nhận biết được một số acid thông dụng qua công thức hóa học và ứng dụng.
+
+## Kiến thức cần nhớ
+Em hãy nhớ lại vị chua của chanh hay giấm ăn, đó chính là tính chất quen thuộc của acid trong đời sống. Acid là những hợp chất mà phân tử gồm có nguyên tử liên kết với gốc acid. Khi tan trong nước, acid tạo ra ion $H^+$. Công thức hóa học của acid thường bắt đầu bằng nguyên tử $H$. Ví dụ như hydrochloric acid có công thức $HCl$ hay sulfuric acid có công thức $H_2SO_4$. Tính chất hóa học quan trọng của dung dịch acid là làm quỳ tím chuyển sang màu đỏ. Acid tác dụng với kim loại tạo ra muối và giải phóng khí $hydrogen$. Acid còn tác dụng với oxide kim loại và base để tạo ra muối và nước. Trong công nghiệp và đời sống, acid được dùng để sản xuất phân bón, chất dẻo, acquy và nhiều sản phẩm thiết yếu khác.
+**Thí nghiệm với dung dịch HCl**
+- Đổi màu chất chỉ thị. Dụng cụ: ống nghiệm, giấy quỳ tím, dung dịch HCl loãng. Cách làm: nhỏ một giọt dung dịch HCl lên mẩu giấy quỳ tím. Hiện tượng: quỳ tím chuyển sang màu đỏ. Kết luận: dung dịch acid làm quỳ tím hoá đỏ.
+- Phản ứng với kim loại. Dụng cụ: hai ống nghiệm, kẹp gỗ, mẩu kẽm (Zn), dây magnesium (Mg), dung dịch HCl loãng. Cách làm: cho kim loại vào từng ống rồi rót khoảng $2\text{ mL}$ dung dịch HCl loãng. Hiện tượng: kim loại tan dần, có bọt khí không màu thoát ra; ống chứa Mg sủi mạnh hơn và hơi nóng lên. Phương trình: $\text{Zn} + 2\text{HCl} \rightarrow \text{ZnCl}_2 + \text{H}_2\uparrow$ và $\text{Mg} + 2\text{HCl} \rightarrow \text{MgCl}_2 + \text{H}_2\uparrow$. Nhận xét: acid phản ứng với kim loại đứng trước hydrogen trong dãy hoạt động, tạo muối và khí hydrogen; đồng (Cu) không phản ứng với HCl loãng. Lưu ý: đeo kính và găng tay; khí $\text{H}_2$ dễ cháy nổ nên không đưa lửa lại gần nếu giáo viên chưa hướng dẫn.
+
+**Ứng dụng của một số acid thông dụng**
+- HCl: có trong dịch vị dạ dày, giúp tiêu hoá thức ăn; dùng tẩy gỉ kim loại, sản xuất muối chloride.
+- $\text{H}_2\text{SO}_4$: dùng sản xuất phân bón, chất tẩy rửa, dung dịch trong ắc quy chì, luyện kim, hoá chất khác. $\text{H}_2\text{SO}_4$ đặc ăn mòn mạnh, hút nước mạnh; khi pha loãng phải rót từ từ acid vào nước, không làm ngược lại.
+- $\text{CH}_3\text{COOH}$ (acetic acid): thành phần chính tạo vị chua của giấm ăn, dùng làm gia vị và chế biến thực phẩm; là acid yếu hơn nhiều so với HCl hay $\text{H}_2\text{SO}_4$.
+
+## Ví dụ
+**Ví dụ 1.** Nhúng giấy quỳ tím vào ống nghiệm chứa dung dịch $HCl$ loãng, hiện tượng quan sát được là gì và vì sao?
+Bước 1. Xác định dung dịch $HCl$ thuộc loại hợp chất acid và có tính chất đổi màu chất chỉ thị.
+Bước 2. Kết luận giấy quỳ tím chuyển sang màu đỏ do sự có mặt của ion $H^+$ trong dung dịch acid.
+**Ví dụ 2.** Cho $2,4\text{ g}$ Mg tác dụng với dung dịch HCl dư. Tính thể tích khí $\text{H}_2$ ở $25\ ^\circ\text{C}$, $1$ bar ($M_{Mg} = 24$).
+Bước 1. Viết phương trình: $\text{Mg} + 2\text{HCl} \rightarrow \text{MgCl}_2 + \text{H}_2$; $n_{Mg} = \frac{2,4}{24} = 0,1\text{ mol}$.
+Bước 2. Tỉ lệ $\text{Mg}:\text{H}_2 = 1:1$ nên $n_{H_2} = 0,1\text{ mol}$, $V = 0,1 \cdot 24,79 = 2,479\text{ L}$.
+
+**Ví dụ 3.** Vì sao không dùng đồng để điều chế khí $\text{H}_2$ từ dung dịch HCl loãng?
+Bước 1. Đồng đứng sau hydrogen trong dãy hoạt động hoá học của kim loại.
+Bước 2. Vì vậy Cu không phản ứng với HCl loãng nên không có khí thoát ra.
+
+## Dễ nhầm
+- Nhầm lẫn công thức hóa học của acid với base do chưa thuộc hóa trị của gốc acid.
+- Quên rằng khí thoát ra khi acid tác dụng với kim loại đứng trước $H$ chính là khí $hydrogen$.
+
+## Tóm tắt
+- Acid là hợp chất tạo ra ion $H^+$ trong nước.
+- Dung dịch acid làm quỳ tím hóa đỏ.
+- Acid tác dụng với kim loại tạo muối và khí $hydrogen$.
+
+CÂU HỎI
+1. Khi cho dung dịch hydrochloric acid tác dụng với kim loại zinc, khí thu được là chất nào sau đây?
+A. Khí carbon dioxide.
+B. Khí oxygen.
+C. Khí hydrogen.
+D. Khí nitrogen.
+2. Công thức hóa học của sulfuric acid là gì?
+A. $H_2SO_4$
+B. $HCl$
+C. $HNO_3$
+D. $H_3PO_4$
+3. Hiện tượng xảy ra khi cho mẫu giấy quỳ tím vào ống nghiệm chứa dung dịch acid là gì?
+A. Quỳ tím chuyển sang màu xanh.
+B. Quỳ tím chuyển sang màu đỏ.
+C. Quỳ tím không đổi màu.
+D. Quỳ tím bị mất màu hoàn toàn.
+4. Ứng dụng nào sau đây không phải của sulfuric acid?
+A. Sản xuất phân bón hóa học.
+B. Chế tạo chất dẻo và phẩm nhuộm.
+C. Pha chế chất điện phân cho acquy.
+D. Làm chất phụ gia tạo vị chua cho nước ngọt.
+5. Hiện tượng nào xảy ra khi cho mẩu kẽm vào dung dịch HCl loãng?
+A. Dung dịch chuyển sang màu đỏ, không có khí
+B. Xuất hiện kết tủa màu xanh
+C. Không có hiện tượng gì
+D. Kẽm tan dần và có bọt khí không màu thoát ra
+6. Acid nào là thành phần chính tạo vị chua của giấm ăn?
+A. $\text{CH}_3\text{COOH}$
+B. $\text{H}_2\text{SO}_4$
+C. HCl
+D. $\text{HNO}_3$
+
+### khtn-8-1-lesson-9 (Khoa học tự nhiên 8: Base. Thang pH)
+## Mục tiêu
+- Nêu được khái niệm base, thang pH và biết cách sử dụng pH để đánh giá độ acid, độ base của dung dịch.
+- Thực hiện được thí nghiệm kiểm tra tính chất của base và đo pH.
+
+## Kiến thức cần nhớ
+Em pha xà phòng vào nước rồi nhúng giấy quỳ tím vào, thấy giấy quỳ đổi sang màu xanh phải không nào.
+- Base là những hợp chất mà phân tử có một nguyên tử kim loại liên kết với một hay nhiều nhóm hydroxide. Khi tan trong nước, base tạo ra ion hydroxide.
+- Thang pH dùng để biểu thị độ acid hoặc độ base của dung dịch, có giá trị từ $0$ đến $14$.
+- Dung dịch có pH $< 7$ là dung dịch acid, pH $= 7$ là dung dịch trung tính, còn pH $> 7$ là dung dịch base.
+- Chất chỉ thị acid - base như quỳ tím hoặc giấy pH giúp em nhận biết nhanh chóng môi trường của dung dịch.
+**Kiềm và base không tan**
+- Kiềm là các hydroxide tan được trong nước, như NaOH, KOH, $\text{Ca(OH)}_2$ (tan ít nhưng vẫn là kiềm), $\text{Ba(OH)}_2$. Dung dịch kiềm làm quỳ tím hoá xanh và làm phenolphthalein không màu hoá hồng.
+- Base không tan như $\text{Cu(OH)}_2$ (xanh lam), $\text{Fe(OH)}_3$ (nâu đỏ), $\text{Mg(OH)}_2$ (trắng) không tan trong nước nên không làm đổi màu chất chỉ thị.
+- Tra bảng tính tan: tìm hydroxide trong bảng, kí hiệu "t" là tan (kiềm), "k" là không tan. Ví dụ: NaOH tan nên là kiềm; $\text{Cu(OH)}_2$, $\text{Fe(OH)}_3$, $\text{Mg(OH)}_2$ đều không tan.
+
+**Thí nghiệm với NaOH**
+- Dụng cụ: ống nghiệm, giấy quỳ tím, phenolphthalein, dung dịch NaOH loãng, dung dịch HCl loãng. Cách làm: nhỏ NaOH lên giấy quỳ; nhỏ vài giọt phenolphthalein vào ống chứa NaOH; sau đó nhỏ từ từ HCl vào ống đó, vừa nhỏ vừa lắc. Hiện tượng: quỳ tím hoá xanh; dung dịch chuyển hồng; khi thêm đủ HCl, màu hồng mất. Phương trình: $\text{NaOH} + \text{HCl} \rightarrow \text{NaCl} + \text{H}_2\text{O}$. Kết luận: base làm đổi màu chất chỉ thị và tác dụng với acid tạo muối và nước. Lưu ý: NaOH ăn da, đeo kính và găng tay; nếu dính vào da, rửa ngay nhiều nước và báo giáo viên.
+- Điều chế base không tan: $\text{CuSO}_4 + 2\text{NaOH} \rightarrow \text{Cu(OH)}_2\downarrow + \text{Na}_2\text{SO}_4$ (kết tủa xanh lam).
+
+**Thực hành đo pH bằng giấy chỉ thị**
+- Dùng đũa thuỷ tinh sạch nhúng vào dung dịch, chấm lên mẩu giấy pH (hoặc nhúng giấy rồi lấy ra ngay), chờ vài giây rồi đối chiếu màu với thang màu trên hộp. Rửa đũa trước khi đo mẫu khác.
+- Giá trị pH tham khảo: nước chanh khoảng $2$ đến $3$, giấm ăn khoảng $2,5$ đến $3$, cà phê khoảng $5$, sữa khoảng $6,5$, nước cất $7$, nước xà phòng khoảng $9$ đến $10$.
+
+**Liên hệ pH trong tự nhiên và cơ thể**
+- Dịch vị dạ dày có tính acid mạnh (pH khoảng $1,5$ đến $3,5$), chứa HCl giúp tiêu hoá. Máu người gần trung tính, pH khoảng $7,35$ đến $7,45$ và được cơ thể giữ ổn định.
+- Nước mưa bình thường hơi acid (khoảng $5,6$) vì hoà tan $\text{CO}_2$; mưa acid có pH thấp hơn do khí thải, gây hại cây cối, công trình.
+- Đất chua (pH thấp) bất lợi cho nhiều loại cây, thường khử chua bằng vôi; đất kiềm (pH cao) cũng cần cải tạo cho hợp loại cây trồng.
+
+## Ví dụ
+**Ví dụ 1.** Xác định tính chất dung dịch nước chanh khi biết giá trị pH của nó là $2$.
+Bước 1. So sánh giá trị pH của dung dịch với số $7$. Ta có $2 < 7$.
+Bước 2. Kết luận dung dịch nước chanh có tính acid.
+
+**Ví dụ 2.** Xác định môi trường của dung dịch xà phòng có pH là $10$.
+Bước 1. So sánh giá trị pH với số $7$. Ta thấy $10 > 7$.
+Bước 2. Kết luận dung dịch xà phòng có tính base.
+**Ví dụ 3.** Dùng bảng tính tan, cho biết hydroxide nào là kiềm: NaOH, $\text{Cu(OH)}_2$, $\text{Fe(OH)}_3$, $\text{Mg(OH)}_2$.
+Bước 1. Tra bảng: NaOH tan; ba hydroxide còn lại không tan.
+Bước 2. Vậy chỉ NaOH là kiềm; $\text{Cu(OH)}_2$, $\text{Fe(OH)}_3$, $\text{Mg(OH)}_2$ là base không tan.
+
+**Ví dụ 4.** Thử nước chanh, sữa, nước xà phòng bằng giấy pH được các giá trị $2$, $6,5$, $10$. Sắp xếp theo độ acid giảm dần.
+Bước 1. pH càng nhỏ thì acid càng mạnh; $10$ lớn hơn $7$ nên là nước xà phòng (base).
+Bước 2. Thứ tự: nước chanh ($2$), sữa ($6,5$), nước xà phòng ($10$).
+
+## Dễ nhầm
+- Nhầm lẫn giữa chiều tăng pH và chiều tăng độ acid. Thang pH càng nhỏ thì độ acid càng lớn.
+
+## Tóm tắt
+- Base tạo ra ion hydroxide trong nước và làm quỳ tím hóa xanh.
+- Thang pH từ $0$ đến $14$ dùng để đo độ acid và độ base của dung dịch.
+
+CÂU HỎI
+1. Dung dịch nào sau đây có giá trị pH lớn hơn $7$?
+A. Dung dịch nước cam
+B. Dung dịch nước chanh
+C. Dung dịch nước vôi trong
+D. Dung dịch giấm ăn chua
+2. Khi nhúng giấy quỳ tím vào dung dịch sodium hydroxide, hiện tượng quan sát được là gì?
+A. Giấy quỳ tím chuyển sang màu xanh
+B. Giấy quỳ tím không đổi màu ban đầu
+C. Giấy quỳ tím chuyển sang màu đỏ
+D. Giấy quỳ tím bị mất màu hoàn toàn
+3. Giá trị nào trên thang pH biểu thị dung dịch có môi trường trung tính?
+A. Giá trị pH bằng $0$
+B. Giá trị pH bằng $7$
+C. Giá trị pH bằng $14$
+D. Giá trị pH nhỏ hơn $7$
+4. Dãy chất nào sau đây gồm toàn các base?
+A. $NaOH, KOH, Cu(OH)_2$
+B. $HCl, H_2SO_4, NaOH$
+C. $NaCl, K_2SO_4, KOH$
+D. $CaO, Na_2O, Ca(OH)_2$
+5. Khi nhỏ phenolphthalein vào dung dịch NaOH loãng thì dung dịch có màu gì?
+A. Màu hồng
+B. Màu đỏ cam
+C. Không màu
+D. Màu xanh lam
+6. Hydroxide nào sau đây là base không tan trong nước?
+A. NaOH
+B. KOH
+C. $\text{Ba(OH)}_2$
+D. $\text{Cu(OH)}_2$
+
+### khtn-8-1-lesson-10 (Khoa học tự nhiên 8: Oxide)
+## Mục tiêu
+- Nêu được khái niệm oxide và phân loại được oxide thành oxide acid và oxide base.
+- Viết được công thức hóa học và gọi tên một số oxide thông dụng.
+
+## Kiến thức cần nhớ
+Em hãy tưởng tượng khi em để một thanh sắt ngoài trời ẩm, trên bề mặt sắt sẽ xuất hiện lớp gỉ màu nâu đỏ, đó chính là hợp chất của sắt và oxygen mà chúng ta gọi là oxide. 
+- Oxide là hợp chất gồm hai nguyên tố, trong đó có một nguyên tố là oxygen. Công thức chung của oxide thường được viết là $M_xO_y$, với $M$ là nguyên tố hóa học khác.
+- Cách gọi tên oxide: Tên nguyên tố kèm theo từ oxide. Nếu kim loại có nhiều hóa trị hoặc phi kim có nhiều số oxi hóa, ta thêm hóa trị hoặc tiền tố chỉ số nguyên tử.
+- Phân loại oxide: Oxide được chia thành hai nhóm chính là oxide base và oxide acid. Oxide base thường là oxide của kim loại tác dụng với acid tạo thành muối và nước. Oxide acid thường là oxide của phi kim tác dụng với base tạo thành muối và nước.
+**Tạo oxide từ kim loại và phi kim với oxygen**
+- $2\text{Mg} + \text{O}_2 \xrightarrow{t^\circ} 2\text{MgO}$; $3\text{Fe} + 2\text{O}_2 \xrightarrow{t^\circ} \text{Fe}_3\text{O}_4$; $4\text{Al} + 3\text{O}_2 \xrightarrow{t^\circ} 2\text{Al}_2\text{O}_3$.
+- $\text{S} + \text{O}_2 \xrightarrow{t^\circ} \text{SO}_2$; $\text{C} + \text{O}_2 \xrightarrow{t^\circ} \text{CO}_2$; $4\text{P} + 5\text{O}_2 \xrightarrow{t^\circ} 2\text{P}_2\text{O}_5$.
+
+**Phân loại đầy đủ oxide**
+- Oxide base (thường của kim loại): tác dụng với acid tạo muối và nước, như CuO, $\text{Na}_2\text{O}$, MgO.
+- Oxide acid (thường của phi kim): tác dụng với base tạo muối và nước, như $\text{CO}_2$, $\text{SO}_2$, $\text{P}_2\text{O}_5$.
+- Oxide lưỡng tính: tác dụng được với cả acid và base, như $\text{Al}_2\text{O}_3$, ZnO.
+- Oxide trung tính: không tác dụng với acid, base, không tạo muối, như CO, NO.
+
+**Thí nghiệm**
+- CuO với acid. Dụng cụ: ống nghiệm, kẹp gỗ, đèn cồn, bột CuO đen, dung dịch $\text{H}_2\text{SO}_4$ loãng. Cách làm: cho một ít CuO vào ống, thêm acid, đun nhẹ. Hiện tượng: bột đen tan dần, dung dịch chuyển xanh lam. Phương trình: $\text{CuO} + \text{H}_2\text{SO}_4 \rightarrow \text{CuSO}_4 + \text{H}_2\text{O}$. Nhận xét: oxide base tác dụng với acid tạo muối và nước.
+- $\text{CO}_2$ với dung dịch base. Dẫn khí $\text{CO}_2$ vào nước vôi trong ($\text{Ca(OH)}_2$). Hiện tượng: nước vôi trong vẩn đục. Phương trình: $\text{CO}_2 + \text{Ca(OH)}_2 \rightarrow \text{CaCO}_3\downarrow + \text{H}_2\text{O}$. Nhận xét: oxide acid tác dụng với base tạo muối và nước. Lưu ý: acid loãng cũng có thể gây bỏng, đeo kính và găng tay.
+
+## Ví dụ
+**Ví dụ 1.** Em hãy phân loại oxide $SO_2$ và $Na_2O$.
+Bước 1. Xác định nguyên tố kết hợp với oxygen trong từng công thức.
+Bước 2. $SO_2$ là oxide của phi kim nên thuộc nhóm oxide acid. $Na_2O$ là oxide của kim loại nên thuộc nhóm oxide base.
+**Ví dụ 2.** Viết phương trình đốt cháy phosphorus trong oxygen, sản phẩm $\text{P}_2\text{O}_5$.
+Bước 1. Sơ đồ: $\text{P} + \text{O}_2 \rightarrow \text{P}_2\text{O}_5$. Vế phải có $5$ nguyên tử O, vế trái $2$ nên bội chung là $10$: đặt $5$ trước $\text{O}_2$, $2$ trước $\text{P}_2\text{O}_5$.
+Bước 2. Vế phải có $4$ nguyên tử P nên đặt $4$ trước P: $4\text{P} + 5\text{O}_2 \rightarrow 2\text{P}_2\text{O}_5$.
+
+**Ví dụ 3.** Phân loại: $\text{Al}_2\text{O}_3$, CO, $\text{SO}_2$, CuO.
+Bước 1. $\text{SO}_2$ là oxide acid; CuO là oxide base.
+Bước 2. $\text{Al}_2\text{O}_3$ là oxide lưỡng tính; CO là oxide trung tính.
+
+## Dễ nhầm
+- Nhầm lẫn giữa oxide và các hợp chất khác như acid hoặc base vì chỉ nhìn thấy có nguyên tố oxygen mà quên mất định nghĩa oxide chỉ gồm đúng hai nguyên tố.
+
+## Tóm tắt
+- Oxide là hợp chất của hai nguyên tố, trong đó có một nguyên tố là oxygen.
+- Oxide phân thành hai loại chính là oxide base và oxide acid.
+
+CÂU HỎI
+1. Hợp chất nào sau đây thuộc loại oxide base?
+A. Khí carbon dioxide kí hiệu là $CO_2$.
+B. Khí sulfur dioxide kí hiệu là $SO_2$.
+C. Kim loại đồng hóa trị II kí hiệu là $CuO$.
+D. Khí dinitrogen pentoxide kí hiệu là $N_2O_5$.
+2. Công thức hóa học của hợp chất sắt(III) oxide là gì?
+A. Sắp xếp công thức hóa học là $Fe_2O_3$.
+B. Sắp xếp công thức hóa học là $FeO$.
+C. Sắp xếp công thức hóa học là $Fe_3O_4$.
+D. Sắp xếp công thức hóa học là $Fe(OH)_3$.
+3. Phát biểu nào sau đây đúng khi nói về định nghĩa của oxide?
+A. Oxide là hợp chất gồm có ba nguyên tố hóa học khác nhau.
+B. Oxide là hợp chất gồm hai nguyên tố trong đó có oxygen.
+C. Oxide là đơn chất kim loại tác dụng trực tiếp với phi kim.
+D. Oxide là dung dịch làm đổi màu giấy quỳ tím thành đỏ.
+4. Oxide nào sau đây được xếp vào nhóm oxide acid?
+A. Sắp xếp công thức oxide là $Na_2O$.
+B. Sắp xếp công thức oxide là $CaO$.
+C. Sắp xếp công thức oxide là $CO_2$.
+D. Sắp xếp công thức oxide là $MgO$.
+5. Oxide nào sau đây là oxide lưỡng tính?
+A. CO
+B. $\text{Al}_2\text{O}_3$
+C. $\text{CO}_2$
+D. $\text{Na}_2\text{O}$
+6. Khi cho bột CuO màu đen vào dung dịch $\text{H}_2\text{SO}_4$ loãng rồi đun nhẹ thì hiện tượng nào xảy ra?
+A. Xuất hiện kết tủa trắng
+B. Có khí không màu thoát ra
+C. Bột đen tan dần, dung dịch có màu xanh lam
+D. Dung dịch chuyển màu đỏ
+
+### khtn-8-1-lesson-11 (Khoa học tự nhiên 8: Muối)
+## Mục tiêu
+- Nêu được khái niệm muối và biết cách gọi tên một số muối thông thường.
+- Trình bày được một số tính chất hóa học cơ bản và ứng dụng của muối trong đời sống.
+
+## Kiến thức cần nhớ
+Em hãy tưởng tượng mình đang nêm gia vị bột canh vào món canh chua hằng ngày, chất rắn màu trắng ta dùng chính là muối ăn. 
+
+- Khái niệm: Muối là hợp chất được tạo thành khi thay thế ion hydrogen trong acid bằng ion kim loại hoặc ion ammonium. Công thức hóa học gồm phần kim loại và phần gốc acid.
+- Tên gọi: Tên muối bằng tên kim loại kèm hóa trị (nếu có) cộng với tên gốc acid. Ví dụ: $NaCl$ là sodium chloride, $CuSO_4$ là copper(II) sulfate.
+- Tính chất hóa học: Muối có thể tác dụng với kim loại tạo muối mới và kim loại mới, tác dụng với dung dịch acid tạo muối mới và acid mới, tác dụng với dung dịch base tạo muối mới và base mới, hoặc tác dụng với dung dịch muối khác tạo ra hai muối mới. Phản ứng trao đổi trong dung dịch xảy ra khi sản phẩm có chất kết tủa, chất khí hoặc nước.
+- Ứng dụng: Muối ăn là gia vị quan trọng, chất bảo quản thực phẩm. Nhiều loại muối khác dùng làm nguyên liệu sản xuất hóa chất, phân bón, vật liệu xây dựng.
+**Bảng tính tan của muối (nhận biết muối tan và không tan)**
+- Hầu hết muối nitrate ($\text{NO}_3^-$) và muối của sodium, potassium đều tan.
+- Muối chloride tan, trừ AgCl (kết tủa trắng). Muối sulfate tan, trừ $\text{BaSO}_4$ (kết tủa trắng); $\text{CaSO}_4$ ít tan.
+- Muối carbonate không tan, trừ muối của sodium, potassium (và ammonium). Ví dụ: NaCl tan; $\text{CaCO}_3$, AgCl, $\text{BaSO}_4$ không tan.
+
+**Một số cách điều chế muối**
+- Kim loại + acid: $\text{Mg} + \text{H}_2\text{SO}_4 \rightarrow \text{MgSO}_4 + \text{H}_2$.
+- Base + acid: $\text{NaOH} + \text{HCl} \rightarrow \text{NaCl} + \text{H}_2\text{O}$.
+- Oxide base + acid: $\text{CuO} + 2\text{HCl} \rightarrow \text{CuCl}_2 + \text{H}_2\text{O}$.
+- Muối + muối: $\text{BaCl}_2 + \text{Na}_2\text{SO}_4 \rightarrow \text{BaSO}_4\downarrow + 2\text{NaCl}$. Ngoài ra, kim loại + phi kim, như $2\text{Na} + \text{Cl}_2 \rightarrow 2\text{NaCl}$.
+
+**Thí nghiệm về tính chất hoá học của muối**
+- Muối + kim loại: nhúng đinh sắt sạch vào dung dịch $\text{CuSO}_4$. Hiện tượng: trên đinh có lớp đỏ (đồng) bám vào, dung dịch nhạt màu xanh dần. $\text{Fe} + \text{CuSO}_4 \rightarrow \text{FeSO}_4 + \text{Cu}$.
+- Muối + acid: cho mẩu $\text{CaCO}_3$ vào dung dịch HCl. Hiện tượng: sủi bọt khí không màu, mẩu đá tan dần. $\text{CaCO}_3 + 2\text{HCl} \rightarrow \text{CaCl}_2 + \text{H}_2\text{O} + \text{CO}_2\uparrow$.
+- Muối + base: nhỏ NaOH vào dung dịch $\text{CuSO}_4$. Hiện tượng: xuất hiện kết tủa xanh lam. $\text{CuSO}_4 + 2\text{NaOH} \rightarrow \text{Cu(OH)}_2\downarrow + \text{Na}_2\text{SO}_4$.
+- Muối + muối: xem ví dụ $\text{BaCl}_2$ và $\text{Na}_2\text{SO}_4$ ở trên.
+
+**Mối quan hệ giữa các loại hợp chất**
+- Kim loại + oxygen $\rightarrow$ oxide base; oxide base + acid $\rightarrow$ muối + nước; oxide base + nước (với oxide tan) $\rightarrow$ base.
+- Phi kim + oxygen $\rightarrow$ oxide acid; oxide acid + base $\rightarrow$ muối + nước; oxide acid + nước $\rightarrow$ acid.
+- Acid + base $\rightarrow$ muối + nước; acid + kim loại $\rightarrow$ muối + hydrogen; muối là sản phẩm chung ở nhiều phản ứng.
+- Tóm tắt: acid làm quỳ tím đỏ; base (kiềm) làm quỳ tím xanh; oxide base và oxide acid phản ứng với acid, base tương ứng; muối phản ứng với kim loại, acid, base, muối khi thoả điều kiện.
+
+## Ví dụ
+**Ví dụ 1.** Viết phương trình hóa học khi cho dung dịch $BaCl_2$ tác dụng với dung dịch $Na_2SO_4$.
+Bước 1. Xác định hiện tượng xảy ra là xuất hiện kết tủa trắng $BaSO_4$ không tan trong acid.
+Bước 2. Lập phương trình hóa học: $BaCl_2 + Na_2SO_4 \rightarrow BaSO_4\downarrow + 2NaCl$.
+
+**Ví dụ 2.** Gọi tên muối có công thức hóa học là $CaCO_3$.
+Bước 1. Nhận diện phần kim loại là calcium và gốc acid là carbonate.
+Bước 2. Viết tên gọi đầy đủ là calcium carbonate.
+**Ví dụ 3.** Cho biết chất nào là kết tủa khi trộn dung dịch NaCl với dung dịch $\text{AgNO}_3$.
+Bước 1. Phản ứng trao đổi: $\text{NaCl} + \text{AgNO}_3 \rightarrow \text{AgCl} + \text{NaNO}_3$.
+Bước 2. Tra bảng tính tan: AgCl không tan, kết tủa trắng; $\text{NaNO}_3$ tan.
+
+**Ví dụ 4.** Chọn cách điều chế $\text{MgCl}_2$ từ MgO.
+Bước 1. MgO là oxide base nên tác dụng với acid.
+Bước 2. $\text{MgO} + 2\text{HCl} \rightarrow \text{MgCl}_2 + \text{H}_2\text{O}$.
+
+## Dễ nhầm
+- Nhầm lẫn giữa hóa trị của kim loại khi gọi tên các muối của kim loại có nhiều hóa trị như sắt hoặc đồng.
+- Quên điều kiện phản ứng trao đổi trong dung dịch muối phải thỏa mãn điều kiện sinh ra chất kết tủa, chất khí hoặc chất điện ly yếu như nước.
+
+## Tóm tắt
+- Muối là hợp chất gồm ion kim loại liên kết với gốc acid.
+- Tên muối gồm tên kim loại và tên gốc acid.
+- Muối tham gia nhiều phản ứng hóa học quan trọng như phản ứng trao đổi và phản ứng với kim loại.
+
+CÂU HỎI
+1. Hợp chất nào sau đây thuộc loại muối theo định nghĩa hóa học?
+A. $H_2SO_4$
+B. $NaOH$
+C. $NaCl$
+D. $CaO$
+2. Tên gọi chính xác theo danh pháp hóa học của muối $CuSO_4$ là gì?
+A. Copper(I) sulfate
+B. Copper(II) sulfate
+C. Copper chloride
+D. Copper sulfide
+3. Khi cho dung dịch $HCl$ tác dụng với đá vôi $CaCO_3$, hiện tượng quan sát được và chất khí sinh ra là gì?
+A. Xuất hiện kết tủa màu xanh và khí hydrogen
+B. Sủi bọt khí không màu carbon dioxide và đá vôi tan dần
+C. Dung dịch chuyển sang màu đỏ và có khí oxygen bay lên
+D. Không có hiện tượng gì xảy ra ở điều kiện thường
+4. Phản ứng nào sau đây giữa hai dung dịch muối có thể xảy ra để tạo ra chất kết tủa?
+A. $NaCl + KNO_3$
+B. $BaCl_2 + Na_2SO_4$
+C. $NaNO_3 + KCl$
+D. $K_2SO_4 + NaCl$
+5. Muối nào sau đây KHÔNG tan trong nước?
+A. $\text{BaSO}_4$
+B. NaCl
+C. $\text{NaNO}_3$
+D. $\text{K}_2\text{CO}_3$
+6. Nhúng đinh sắt vào dung dịch $\text{CuSO}_4$, hiện tượng nào xảy ra?
+A. Đinh sắt tan hết, không có chất mới
+B. Dung dịch chuyển sang màu đỏ
+C. Có khí thoát ra
+D. Có lớp màu đỏ bám trên đinh, dung dịch nhạt dần màu xanh
+
+### khtn-8-1-lesson-12 (Khoa học tự nhiên 8: Phân bón hoá học)
+## Mục tiêu
+- Nêu được khái niệm và tầm quan trọng của phân bón hoá học đối với cây trồng.
+- Kể tên các loại phân bón hoá học chính và hiểu cách sử dụng hợp lý.
+
+## Kiến thức cần nhớ
+Khi nhà em bón phân cho cây rau xanh tốt nhanh hơn, em đang dùng phân bón hoá học để cung cấp dinh dưỡng cho đất. 
+
+- Phân bón hoá học là những hoá chất chứa các nguyên tố dinh dưỡng, được bón cho cây nhằm nâng cao năng suất mùa màng.
+- Các loại phân bón chính gồm phân đạm cung cấp nitơ, phân lân cung cấp phốt pho, và phân kali cung cấp kali.
+- Phân kép là loại phân chứa hai hoặc ba nguyên tố dinh dưỡng cơ bản như nitơ, phốt pho và kali.
+- Phân vi lượng chứa một lượng rất nhỏ các nguyên tố như bo, kẽm, đồng cần thiết cho sự phát triển của cây.
+- Sử dụng phân bón hoá học cần đúng liều lượng, đúng cách và đúng thời điểm để bảo vệ môi trường đất và nguồn nước.
+**Phân loại theo nguyên tố dinh dưỡng**
+- Đa lượng: cây cần nhiều, gồm nitrogen (N, nitơ), phosphorus (P, phốt pho), potassium (K, kali). Trung lượng: cây cần lượng vừa, gồm calcium (Ca), magnesium (Mg), sulfur (S). Vi lượng: cây cần rất ít nhưng không thể thiếu, như Fe, Zn, Cu, B, Mn.
+- Theo nguồn gốc: phân vô cơ (phân hoá học) là hợp chất vô cơ sản xuất trong nhà máy; phân hữu cơ gồm phân chuồng, phân xanh, rơm rạ ủ... làm tăng mùn, giúp đất tơi xốp, giữ nước và giữ chất dinh dưỡng, nhưng thành phần thường không cố định.
+
+**Thành phần và tác dụng**
+- Phân đạm: ure $\text{CO(NH}_2)_2$, ammonium nitrate $\text{NH}_4\text{NO}_3$. Tác dụng: kích thích cây phát triển thân, lá xanh tốt.
+- Phân lân: superphosphate $\text{Ca(H}_2\text{PO}_4)_2$ (và loại phân lân khác). Tác dụng: thúc đẩy rễ phát triển, ra hoa, kết quả.
+- Phân kali: KCl, $\text{K}_2\text{SO}_4$. Tác dụng: cây cứng cáp, tăng sức chống chịu, tăng chất lượng quả, hạt.
+- Phân N-P-K trộn đủ ba loại. Đọc nhãn "16-16-8": cứ $100\text{ kg}$ phân có $16\text{ kg}$ N, $16\text{ kg}$ $\text{P}_2\text{O}_5$ và $8\text{ kg}$ $\text{K}_2\text{O}$ (độ dinh dưỡng quy ước).
+
+**Bón phân không đúng cách và biện pháp giảm thiểu**
+- Hậu quả: bón quá nhiều đạm lâu dài làm đất chua dần, chai cứng; phân trôi theo nước mưa xuống ao, hồ gây phú dưỡng (tảo phát triển quá mức, thiếu oxygen, cá chết); rau bón quá nhiều đạm có thể tồn dư nitrate, không tốt cho sức khoẻ nếu thu hoạch quá sớm.
+- Biện pháp: bón cân đối N-P-K theo nhu cầu cây; kết hợp phân hữu cơ; không bón ngay trước hoặc trong mưa to; bón đúng thời kì sinh trưởng; để đủ thời gian cách li trước khi thu hoạch rau; đọc kĩ nhãn và hướng dẫn.
+
+## Ví dụ
+**Ví dụ 1.** Tính thành phần phần trăm theo khối lượng của nguyên tố dinh dưỡng nitơ có trong phân đạm ammonium nitrate ($NH_4NO_3$).
+Bước 1. Tính khối lượng mol của $NH_4NO_3$: $14 \times 2 + 1 \times 4 + 16 \times 3 = 80$ gam trên mol.
+Bước 2. Tính phần trăm khối lượng của nguyên tố nitơ: $(28 : 80) \times 100\% = 35\%$.
+
+**Ví dụ 2.** Xác định loại phân bón hoá học thích hợp để cung cấp nguyên tố kali cho cây trồng.
+Bước 1. Nhận biết nhu cầu dinh dưỡng của cây cần nguyên tố kali.
+Bước 2. Chọn loại phân kali như potassium chloride ($KCl$) hoặc potassium sulfate ($K_2SO_4$).
+**Ví dụ 3.** Tính phần trăm khối lượng N trong ure $\text{CO(NH}_2)_2$ ($C = 12$, $O = 16$, $N = 14$, $H = 1$).
+Bước 1. $M = 12 + 16 + 2 \cdot (14 + 2) = 60\text{ g/mol}$, có $2$ nguyên tử N ($28\text{ g}$).
+Bước 2. $\%N = \frac{28}{60} \cdot 100\% \approx 46,7\%$.
+
+**Ví dụ 4.** Bao phân NPK ghi 20-10-10 nặng $50\text{ kg}$. Có bao nhiêu kg N?
+Bước 1. Số đầu tiên $20$ nghĩa là $20\%$ khối lượng là N (theo độ dinh dưỡng).
+Bước 2. $50 \cdot 20\% = 10\text{ kg}$ N.
+
+## Dễ nhầm
+- Nhầm lẫn giữa phân đơn chỉ chứa một nguyên tố dinh dưỡng chính và phân kép chứa từ hai nguyên tố dinh dưỡng trở lên.
+- Lạm dụng phân bón hoá học gây ô nhiễm môi trường đất thay vì bón đúng liều lượng.
+
+## Tóm tắt
+- Phân bón hoá học cung cấp các chất dinh dưỡng thiết yếu cho cây trồng.
+- Các loại chính gồm phân đạm, phân lân, phân kali và phân kép.
+- Cần sử dụng phân bón hợp lý để bảo vệ môi trường và cây trồng.
+
+CÂU HỎI
+1. Loại phân bón hóa học nào sau đây cung cấp nguyên tố dinh dưỡng nitơ cho cây trồng?
+A. Phân kali.
+B. Phân đạm.
+C. Phân lân.
+D. Phân vi lượng.
+2. Phân kép là loại phân bón hóa học chứa những thành phần nào?
+A. Chỉ chứa duy nhất một nguyên tố dinh dưỡng nitơ, phốt pho hoặc kali.
+B. Chỉ chứa các nguyên tố vi lượng rất nhỏ cần thiết cho cây trồng.
+C. Chứa từ hai đến ba nguyên tố dinh dưỡng cơ bản cho cây trồng.
+D. Chỉ chứa các hợp chất hữu cơ tự nhiên từ động thực vật.
+3. Hợp chất nào sau đây thường được sử dụng làm phân đạm?
+A. $NaCl$
+B. $CaSO_4$
+C. $NH_4NO_3$
+D. $K_2SO_4$
+4. Việc lạm dụng phân bón hóa học trong nông nghiệp có thể dẫn đến hiện tượng gì?
+A. Làm cho đất đai trở nên màu mỡ hơn và giữ nước tốt hơn.
+B. Gây ô nhiễm môi trường đất và nguồn nước ngầm xung quanh.
+C. Giúp cây trồng phát triển mạnh mà không cần tưới nước.
+D. Tiêu diệt hoàn toàn tất cả các loại cỏ dại có hại cho ruộng.
+5. Nhãn phân bón ghi N-P-K là 16-16-8. Trong $100\text{ kg}$ phân có bao nhiêu kg nitrogen (theo độ dinh dưỡng quy ước)?
+A. $8\text{ kg}$
+B. $16\text{ kg}$
+C. $32\text{ kg}$
+D. $40\text{ kg}$
+6. Việc làm nào giúp giảm ô nhiễm do phân bón?
+A. Bón thật nhiều đạm cho cây xanh nhanh
+B. Bón phân ngay trước mưa lớn
+C. Kết hợp phân hữu cơ, bón cân đối và đúng liều lượng
+D. Rải phân trực tiếp xuống ao nuôi cá
+
+### khtn-8-1-lesson-13 (Khoa học tự nhiên 8: Khối lượng riêng)
+## Mục tiêu
+- Hiểu được khối lượng riêng là gì và biết cách tính khối lượng riêng của một chất.
+- Nắm vững công thức và đơn vị đo khối lượng riêng trong thực tế.
+
+## Kiến thức cần nhớ
+Em thấy một viên gạch và một miếng xốp có cùng kích thước nhưng viên gạch nặng hơn rất nhiều. Để hiểu vì sao, chúng ta dùng khái niệm khối lượng riêng.
+
+- Khối lượng riêng của một chất cho biết khối lượng của một đơn vị thể tích chất đó.
+- Công thức tính khối lượng riêng là $D = \frac{m}{V}$, trong đó $m$ là khối lượng, $V$ là thể tích.
+- Đơn vị chuẩn của khối lượng riêng là kilogam trên mét khối, kí hiệu là $kg/m^3$. Ngoài ra, người ta còn dùng đơn vị gam trên xăng-ti-mét khối, kí hiệu là $g/cm^3$.
+- Ý nghĩa: Khối lượng riêng đặc trưng cho mức độ nặng nhẹ của các chất khác nhau khi xét trên cùng một thể tích nhất định.
+**Khối lượng riêng của một số chất và cách đổi đơn vị**
+- Nước: $1000\ kg/m^3$ (tức $1\ g/cm^3$); nhôm khoảng $2700\ kg/m^3$; sắt khoảng $7800\ kg/m^3$; đồng khoảng $8900\ kg/m^3$; không khí ở điều kiện thường khoảng $1,29\ kg/m^3$. Cùng thể tích, chất có khối lượng riêng lớn hơn thì nặng hơn.
+- Đổi đơn vị: $1\ g/cm^3 = 1000\ kg/m^3$. Khi đề cho số liệu khác đơn vị, phải đổi cho đồng bộ rồi mới thay vào công thức.
+- Từ công thức $D = \frac{m}{V}$ suy ra $m = D \cdot V$ và $V = \frac{m}{D}$. Biết hai đại lượng thì tính được đại lượng còn lại.
+- Khối lượng riêng là tính chất của chất, không phải của hình dạng vật: hai vật cùng chất (cùng nhiệt độ) có cùng khối lượng riêng dù to nhỏ khác nhau. Khối lượng riêng của chất có thể thay đổi nhẹ theo nhiệt độ.
+- Để so sánh vật nổi hay chìm trong nước: nếu $D_{vật} < D_{nước}$ thì vật nổi; nếu lớn hơn thì chìm (với vật đặc).
+
+## Ví dụ
+**Ví dụ 1.** Tính khối lượng riêng của một khối sắt có thể tích $0,02\ m^3$ và khối lượng $156\ kg$.
+Bước 1. Xác định các đại lượng đã cho gồm thể tích $V = 0,02\ m^3$ và khối lượng $m = 156\ kg$.
+Bước 2. Áp dụng công thức $D = \frac{m}{V}$ để tính toán: $D = \frac{156}{0,02} = 7800\ kg/m^3$.
+
+**Ví dụ 2.** Một khối gỗ có thể tích $50\ cm^3$ và khối lượng $30\ g$. Tính khối lượng riêng của gỗ theo đơn vị $g/cm^3$.
+Bước 1. Lấy khối lượng chia cho thể tích vì các đại lượng đã đúng đơn vị yêu cầu.
+Bước 2. Thực hiện phép tính $D = \frac{30}{50} = 0,6\ g/cm^3$.
+**Ví dụ 3.** Một thanh nhôm đặc có khối lượng $2\ kg$, khối lượng riêng $2700\ kg/m^3$. Tính thể tích thanh nhôm.
+Bước 1. Từ $D = \frac{m}{V}$ suy ra $V = \frac{m}{D}$.
+Bước 2. $V = \frac{2}{2700} \approx 0,00074\ m^3 = 740\ cm^3$.
+
+**Ví dụ 4.** Cục đá có thể tích $200\ cm^3$ và $D = 2,5\ g/cm^3$. Tính khối lượng.
+Bước 1. Đơn vị đã đồng bộ ($g/cm^3$ và $cm^3$) nên dùng $m = D \cdot V$.
+Bước 2. $m = 2,5 \cdot 200 = 500\ g$.
+
+## Dễ nhầm
+- Nhầm lẫn giữa đơn vị $kg/m^3$ và $g/cm^3$ khi thay số vào công thức mà chưa đổi đơn vị cho đồng bộ.
+
+## Tóm tắt
+- Khối lượng riêng tính bằng thương số giữa khối lượng và thể tích của vật.
+- Công thức tính là $D = \frac{m}{V}$.
+
+CÂU HỎI
+1. Đại lượng nào sau đây đặc trưng cho tính chất nặng nhẹ của các chất cấu tạo nên vật?
+A. Trọng lượng riêng của vật.
+B. Khối lượng riêng của chất.
+C. Thể tích của khối chất đó.
+D. Trọng lực tác dụng lên vật.
+2. Công thức nào dùng để tính khối lượng riêng của một chất?
+A. $D = m \cdot V$
+B. $D = \frac{V}{m}$
+C. $D = \frac{m}{V}$
+D. $D = \frac{P}{V}$
+3. Đơn vị đo nào sau đây là đơn vị của khối lượng riêng?
+A. $kg/m^3$
+B. $N/m^3$
+C. $m^3/kg$
+D. $kg \cdot m^3$
+4. Một khối đá có thể tích $0,5\ m^3$ và khối lượng $1300\ kg$ thì có khối lượng riêng bằng bao nhiêu?
+A. $650\ kg/m^3$
+B. $2600\ kg/m^3$
+C. $1300\ kg/m^3$
+D. $5200\ kg/m^3$
+5. Đổi $0,8\ g/cm^3$ sang $kg/m^3$ ta được kết quả nào?
+A. $8\ kg/m^3$
+B. $80\ kg/m^3$
+C. $8000\ kg/m^3$
+D. $800\ kg/m^3$
+6. Một vật đặc có $V = 0,004\ m^3$, làm bằng chất có $D = 2700\ kg/m^3$. Khối lượng của vật là bao nhiêu?
+A. $10,8\ kg$
+B. $0,675\ kg$
+C. $1080\ kg$
+D. $6,75\ kg$

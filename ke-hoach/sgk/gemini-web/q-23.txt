@@ -1,0 +1,224 @@
+### tin-6-1-lesson-8 (Tin học 6: Thư điện tử)
+1. Địa chỉ thư điện tử nào đúng cấu trúc?
+A. lan.example.com
+B. www.lan.com
+C. lan@@example
+D. lan6a@example.com
+2. Hạn chế nào là của thư điện tử?
+A. Không gửi được cho nhiều người
+B. Có thể nhận thư rác và thư lừa đảo
+C. Luôn mất vài ngày mới đến
+D. Không gửi kèm được ảnh
+3. Em nhận thư của người lạ, có tệp "qua-tang.exe". Em nên làm gì?
+A. Không mở, báo cho người lớn hoặc xoá thư
+B. Mở ngay để nhận quà
+C. Chuyển tiếp cho cả lớp
+D. Trả lời và gửi số điện thoại
+4. Vì sao mỗi địa chỉ thư điện tử phải là duy nhất?
+A. Để dễ viết hoa
+B. Để thư dài hơn
+C. Để thư đến đúng người nhận
+D. Để không cần mật khẩu
+5. Cách liên lạc nào cho phép gửi nhiều tệp đến nhiều người cùng lúc, chi phí thấp?
+A. Thư giấy
+B. Cuộc gọi điện thoại
+C. Thư điện tử
+D. Nhắn qua loa
+6. Khi tạo tài khoản thư điện tử, mật khẩu nên như thế nào?
+A. Chỉ gồm ngày sinh
+B. Mạnh, dài, không dùng tên và ngày sinh
+C. Giống mật khẩu của bạn
+D. Chỉ gồm một chữ cái
+
+### tin-6-1-lesson-9 (Tin học 6: An toàn thông tin trên Internet)
+1. Việc nào giúp bảo vệ thông tin cá nhân?
+A. Đăng ảnh thẻ học sinh lên mạng
+B. Đăng xuất sau khi dùng máy ở thư viện
+C. Dùng ngày sinh làm mật khẩu
+D. Cho bạn cùng bàn biết mật khẩu
+2. Mật khẩu nào mạnh nhất?
+A. 12345678
+B. lananh2014
+C. matkhau
+D. Ca9!tim#Bo
+3. Người quen trên mạng rủ em đi gặp và dặn đừng kể với ai. Em nên làm gì?
+A. Không đi và kể ngay với bố mẹ
+B. Đi một mình cho nhanh
+C. Đi nhưng giấu bố mẹ
+D. Gửi địa chỉ nhà để họ đến
+4. Em đọc được tin "mai cả nước nghỉ học" trên một trang lạ. Cách làm đúng là gì?
+A. Chia sẻ ngay cho cả lớp
+B. Nghỉ học luôn
+C. Kiểm tra trên kênh chính thức của trường hoặc hỏi thầy cô
+D. Bình luận mắng người đăng
+5. Muốn đăng ảnh nhóm lên mạng, em cần làm gì để hợp pháp và an toàn?
+A. Đăng ngay vì ảnh đẹp
+B. Xin phép các bạn trong ảnh rồi mới đăng
+C. Gắn tên đầy đủ, địa chỉ từng bạn
+D. Nhờ người lạ đăng hộ
+6. Dấu hiệu nào cho thấy một email có thể là giả mạo?
+A. Thúc giục và yêu cầu nhập mật khẩu qua liên kết lạ
+B. Nội dung ngắn, đúng người gửi quen
+C. Có tên và lớp của em, từ cô giáo đã biết
+D. Gửi từ địa chỉ thư của trường
+
+### tin-6-2-lesson-10 (Tin học 6: Sơ đồ tư duy)
+1. Trong sơ đồ tư duy, nên ghi gì trên các nhánh?
+A. Cả đoạn văn đầy đủ
+B. Từ khoá ngắn gọn
+C. Chỉ các con số
+D. Không ghi gì
+2. Với chủ đề chính "Cây xanh", ý nào phù hợp làm nhánh lớn?
+A. Trò chơi điện tử
+B. Giá vé xem phim
+C. Tên các bạn trong tổ
+D. Lợi ích của cây
+3. Vẽ sơ đồ tư duy bằng phần mềm có lợi gì so với vẽ tay?
+A. Dễ sửa và chia sẻ cho người khác
+B. Không cần có ý tưởng
+C. Không cần máy tính
+D. Tự nhớ bài thay em
+4. "Bánh kem" nên nối vào đâu trong sơ đồ "Sinh nhật"?
+A. Nhánh Khách mời
+B. Nhánh Trang trí
+C. Nhánh Đồ ăn
+D. Nhánh Trò chơi
+5. Trong phần mềm tạo sơ đồ tư duy, thao tác nào thêm chủ đề con cho một nhánh?
+A. Xoá nhánh đó
+B. Chọn nhánh rồi thêm chủ đề nhánh con (như nhấn Tab)
+C. Tắt phần mềm
+D. Đổi tên tệp
+6. Sơ đồ tư duy trên phần mềm có lợi thế nào so với vẽ tay?
+A. Dễ sửa, dễ sao chép và chia sẻ
+B. Không cần ý tưởng
+C. Không thể đổi màu
+D. Phải in ra mới xem được
+
+### tin-6-2-lesson-11 (Tin học 6: Định dạng văn bản)
+1. Căn giữa tiêu đề là loại định dạng nào?
+A. Định dạng đoạn văn bản
+B. Định dạng kí tự
+C. Định dạng trang
+D. Định dạng máy in
+2. Muốn in đậm một từ trong câu, trước tiên cần làm gì?
+A. Bấm nút in văn bản
+B. Đổi hướng trang
+C. Chọn (bôi đen) từ đó
+D. Nhấn phím cách
+3. Bảng rất rộng, bị tràn khỏi trang giấy đứng. Cách nào hợp lí nhất?
+A. Xoá bớt tiêu đề
+B. Đổi hướng trang sang ngang
+C. Đổi màu chữ
+D. Căn phải cả bảng
+4. Vì sao nên xem trước khi in?
+A. Để máy in chạy nhanh hơn
+B. Để chữ tự động đúng chính tả
+C. Để văn bản được lưu hai lần
+D. Để phát hiện lỗi trình bày và đỡ tốn giấy
+5. Muốn sửa cùng một từ sai ở nhiều chỗ trong bài, em dùng chức năng nào?
+A. Chèn bảng
+B. Kiểm tra chính tả
+C. Tìm và thay thế
+D. In văn bản
+6. Chức năng nào giúp phát hiện từ gõ sai và gợi ý sửa?
+A. Chèn ảnh
+B. Kiểm tra chính tả
+C. Căn lề
+D. Đổi khổ giấy
+
+### tin-6-2-lesson-12 (Tin học 6: Trình bày thông tin ở dạng bảng)
+1. Nội dung nào nên trình bày ở dạng bảng?
+A. Một bài thơ
+B. Lá thư gửi bà
+C. Điểm ba môn của 10 bạn
+D. Cảm nghĩ về mùa hè
+2. Cần bảng cho 8 bạn, mỗi bạn ghi họ tên và ngày sinh, có hàng tiêu đề. Bảng có mấy hàng, mấy cột?
+A. 9 hàng, 2 cột
+B. 8 hàng, 2 cột
+C. 2 hàng, 8 cột
+D. 9 hàng, 3 cột
+3. Lệnh nào thêm một hàng ngay dưới hàng đang chọn?
+A. Insert Left
+B. Merge Cells
+C. Delete Rows
+D. Insert Below
+4. Muốn biến ba ô liền nhau thành một ô để ghi tên bảng, em dùng lệnh nào?
+A. Split Cells
+B. Merge Cells
+C. Insert Above
+D. Delete Table
+5. Muốn bảng có thêm hàng "Tổng" phía dưới hàng cuối, em dùng lệnh nào?
+A. Insert Above
+B. Delete
+C. Insert Below
+D. Merge Cells
+6. Bảng có 5 bạn, mỗi bạn ghi 4 thông tin và có hàng tiêu đề. Cần bao nhiêu hàng, bao nhiêu cột?
+A. 5 hàng, 4 cột
+B. 6 hàng, 4 cột
+C. 4 hàng, 6 cột
+D. 6 hàng, 5 cột
+
+### tin-6-2-lesson-13 (Tin học 6: Thực hành: Tìm kiếm và thay thế)
+1. Em chỉ muốn biết từ "môi trường" xuất hiện ở đâu. Em dùng lệnh nào?
+A. Replace All
+B. Find
+C. Print
+D. Delete
+2. Trong hộp thoại thay thế, từ mới được gõ vào ô nào?
+A. Find what
+B. Find Next
+C. Tên tệp
+D. Replace with
+3. Khi nào nên thay từng chỗ thay vì Replace All?
+A. Khi từ cần tìm ngắn, dễ nằm trong từ khác
+B. Khi văn bản có ảnh
+C. Khi văn bản chỉ có một trang
+D. Khi muốn làm nhanh nhất
+4. Lỡ bấm Replace All và văn bản bị sai nhiều chỗ. Làm gì trước tiên?
+A. Tắt máy
+B. Gõ lại cả bài
+C. Nhấn Ctrl + Z để quay lại
+D. In ra giấy
+5. Tuỳ chọn nào giúp chỉ tìm từ nguyên vẹn, không tìm từ nằm trong từ khác?
+A. Match case
+B. Find whole words only
+C. Replace All
+D. Find Next
+6. Em muốn sửa "Hà" thành "Hoà" nhưng không sửa chữ "hà" viết thường. Em nên bật tuỳ chọn nào?
+A. Match case
+B. Find Next
+C. Close
+D. Print
+
+### tin-6-2-lesson-14 (Tin học 6: Thực hành tổng hợp: Hoàn thiện sổ lưu niệm)
+1. Phần nào của sổ lưu niệm hợp nhất với dạng bảng?
+A. Danh sách thành viên kèm ngày sinh
+B. Lời cảm ơn thầy cô
+C. Ảnh chụp tập thể
+D. Bài thơ tặng lớp
+2. Muốn phóng to ảnh mà không bị méo, em kéo ở đâu?
+A. Cạnh trên
+B. Cạnh trái
+C. Góc ảnh
+D. Giữa ảnh
+3. Vì sao nhóm nên thống nhất phông chữ và màu tiêu đề từ đầu?
+A. Để tệp nhẹ hơn
+B. Để máy in chạy nhanh
+C. Để không phải đọc soát
+D. Để các phần ghép lại trông đồng bộ
+4. Nhóm định đưa sổ lên trang mạng xã hội của lớp. Việc nào cần làm?
+A. Ghi thêm địa chỉ nhà từng bạn
+B. Xin phép các bạn có trong ảnh
+C. Ghi mật khẩu tài khoản lớp
+D. Bỏ hết tên trường
+5. Khi dùng ảnh của bạn trong sổ lưu niệm sẽ chia sẻ trên mạng, nhóm cần làm gì?
+A. Dùng ngay không cần hỏi
+B. Gắn kèm địa chỉ nhà của bạn
+C. Hỏi ý kiến bạn trước khi dùng
+D. Sửa ảnh cho khác đi
+6. Khâu nào cuối cùng trước khi in hoặc chia sẻ sổ lưu niệm?
+A. Đọc soát, sửa lỗi
+B. Vẽ phác cấu trúc
+C. Chia việc
+D. Chọn ảnh bìa
+

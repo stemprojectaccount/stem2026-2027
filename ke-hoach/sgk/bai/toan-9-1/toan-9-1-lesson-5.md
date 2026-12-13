@@ -1,6 +1,7 @@
 ---
 id: toan-9-1-lesson-5
 title: Bất đẳng thức và tính chất
+checked: yes
 nguon: gemini
 timanh: inequality scale; math number line
 images:
@@ -54,7 +55,7 @@ Bước 2. Thứ tự tăng dần: $-\sqrt{3} < 0 < \frac{1}{2} < \sqrt{2}$. Tr�
 A. $-2m \le -2n$
 B. $-2m > -2n$
 C. $-2m < -2n$
-D. $-2m \ge -2n$
+D. $-2m = -2n$
 Đáp án: B
 Giải thích: Ta có bất đẳng thức ban đầu là $m < n$. Khi nhân cả hai vế với số âm là $-2$, ta phải đổi chiều bất đẳng thức từ bé hơn thành lớn hơn, do đó ta được $-2m > -2n$.
 
@@ -68,7 +69,7 @@ Giải thích: Từ bất đẳng thức $a + 2 > b + 2$, ta trừ cả hai vế
 
 3. Nếu $x \le y$ và $y < 5$, thì kết quả theo tính chất bắc cầu là gì?
 A. $x > 5$
-B. $x \le 5$
+B. $x = 5$
 C. $x \ge 5$
 D. $x < 5$
 Đáp án: D
@@ -76,7 +77,7 @@ Giải thích: Theo tính chất bắc cầu, từ $x \le y$ và $y < 5$, ta suy
 
 4. Cho $x > 3$, khi nhân cả hai vế với $4$, ta thu được bất đẳng thức mới nào dưới đây?
 A. $4x < 12$
-B. $4x \ge 12$
+B. $4x = 12$
 C. $4x > 12$
 D. $4x \le 12$
 Đáp án: C

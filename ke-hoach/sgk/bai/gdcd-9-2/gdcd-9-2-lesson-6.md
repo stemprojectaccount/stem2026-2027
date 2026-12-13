@@ -1,7 +1,6 @@
 ---
 id: gdcd-9-2-lesson-6
 title: Quản lí thời gian hiệu quả
-checked: yes
 nguon: gemini
 timanh: student studying; clock planning
 images:

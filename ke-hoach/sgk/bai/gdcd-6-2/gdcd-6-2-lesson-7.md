@@ -1,6 +1,7 @@
 ---
 id: gdcd-6-2-lesson-7
 title: Ứng phó với tình huống nguy hiểm
+checked: yes
 timanh: fire evacuation drill; lightning storm night
 images:
   - Fire extinguisher guide.jpg | Hướng dẫn sử dụng bình chữa cháy
@@ -31,7 +32,7 @@ Tan học, một người lạ dừng xe cạnh Vân và nói: "Mẹ cháu bận
 | Dông sét | Vào nhà chắc chắn, tránh xa đồ điện | Đứng dưới cây to |
 | Lũ quét, sạt lở | Lên chỗ cao, làm theo hướng dẫn | Lội qua suối chảy xiết |
 
-**Số điện thoại cần nhớ:** 111 (bảo vệ trẻ em), 112 (tìm kiếm cứu nạn), 113 (công an). Số 113 đang dần thành số khẩn cấp chung cho cả nước. Số 114 (chữa cháy, cứu nạn) và 115 (cấp cứu y tế) vẫn gọi được trong thời gian chuyển đổi.
+**Số điện thoại cần nhớ:** 111 (bảo vệ trẻ em), 112 (tìm kiếm cứu nạn), 113 (công an), 114 (chữa cháy, cứu nạn), 115 (cấp cứu y tế).
 
 **Hậu quả của tình huống nguy hiểm đối với trẻ em:**
 

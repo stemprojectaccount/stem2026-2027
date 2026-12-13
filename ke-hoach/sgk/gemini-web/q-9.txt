@@ -1,0 +1,192 @@
+### toan-9-1-lesson-10 (Toán 9: Căn bậc ba và căn thức bậc ba)
+1. Giá trị của biểu thức $\sqrt[3]{216} - \sqrt[3]{-8}$ bằng bao nhiêu?
+A. Số tám.
+B. Số bốn.
+C. Số sáu.
+D. Số mười.
+2. Điều kiện xác định của căn thức bậc ba $\sqrt[3]{5x - 10}$ là gì?
+A. Biểu thức $x$ lớn hơn hoặc bằng hai.
+B. Biểu thức $x$ là mọi số thực tùy ý.
+C. Biểu thức $x$ nhỏ hơn hoặc bằng hai.
+D. Biểu thức $x$ khác số hai.
+3. Rút gọn biểu thức $\sqrt[3]{(x - 1)^3}$ với mọi số thực $x$, em thu được kết quả nào?
+A. Biểu thức hiệu $x$ trừ một trong dấu giá trị tuyệt đối.
+B. Biểu thức hiệu $x$ trừ một giữ nguyên không đổi.
+C. Biểu thức một trừ $x$ đổi dấu hoàn toàn.
+D. Bình phương của hiệu $x$ trừ một.
+4. Khẳng định nào sau đây về tính chất của căn bậc ba là đúng nhất?
+A. Căn bậc ba chỉ áp dụng được cho các số thực lớn hơn hoặc bằng không.
+B. Bình phương của căn bậc ba một số luôn bằng chính số đó.
+C. Căn bậc ba của một tích bằng tích các căn bậc ba của các thừa số đó.
+D. Căn bậc ba của một tổng bằng tổng các căn bậc ba của các số hạng.
+5. Giá trị của $\sqrt[3]{8 \cdot 27}$ là
+A. $5$
+B. $11$
+C. $36$
+D. $6$
+6. Một khối lập phương có thể tích $343$ cm$^3$. Độ dài cạnh của khối là
+A. $7$ cm
+B. $49$ cm
+C. $21$ cm
+D. $14$ cm
+
+### toan-9-1-lesson-11 (Toán 9: Tỉ số lượng giác của góc nhọn)
+1. Trong một tam giác vuông, sin của một góc nhọn bằng tỉ số nào dưới đây?
+A. Cạnh kề chia cho cạnh huyền
+B. Cạnh đối chia cho cạnh huyền
+C. Cạnh đối chia cho cạnh kề
+D. Cạnh huyền chia cho cạnh đối
+2. Cho tam giác vuông có các cạnh góc vuông là $6$ và $8$, cạnh huyền là $10$. Giá trị của cosin góc nhọn tạo bởi cạnh góc vuông $6$ và cạnh huyền là bao nhiêu?
+A. $\frac{6}{10}$
+B. $\frac{8}{10}$
+C. $\frac{6}{8}$
+D. $\frac{8}{6}$
+3. Biểu thức nào sau đây dùng để tính tan của góc nhọn trong tam giác vuông?
+A. Cạnh kề chia cho cạnh đối
+B. Cạnh huyền chia cho cạnh kề
+C. Cạnh đối chia cho cạnh kề
+D. Cạnh huyền chia cho cạnh đối
+4. Nếu góc nhọn có sin bằng $\frac{4}{5}$ thì giá trị của cosin góc phụ với nó là bao nhiêu?
+A. $\frac{3}{5}$
+B. $\frac{4}{5}$
+C. $\frac{5}{4}$
+D. $\frac{5}{3}$
+5. Biết $\alpha = 40^\circ$. Tỉ số $\sin 40^\circ$ bằng tỉ số nào sau đây?
+A. $\cos 40^\circ$
+B. $\cos 50^\circ$
+C. $\cos 60^\circ$
+D. $\cos 140^\circ$
+6. Giá trị của $\sin 60^\circ \cdot \cot 60^\circ$ là
+A. $\frac{1}{2}$
+B. $1$
+C. $\frac{\sqrt{3}}{2}$
+D. $\frac{\sqrt{3}}{3}$
+
+### toan-9-1-lesson-12 (Toán 9: Một số hệ thức giữa cạnh, góc trong tam giác vuông và ứng dụng)
+1. Cho tam giác $ABC$ vuông tại $A$ có cạnh huyền $12$ và góc $B = 60^\circ$. Độ dài cạnh góc vuông $b$ là bao nhiêu?
+A. $6\sqrt{3}$
+B. $6$
+C. $12\sqrt{3}$
+D. $4\sqrt{3}$
+2. Tam giác $MNP$ vuông tại $M$ có cạnh $mp = 5$ và góc $N = 45^\circ$. Cạnh góc vuông $mn$ tính theo hệ thức nào?
+A. $mn = mp \cdot \cot N$
+B. $mn = mp \cdot \tan N$
+C. $mn = mp \cdot \sin N$
+D. $mn = mp \cdot \cos N$
+3. Trong tam giác vuông, một cạnh góc vuông bằng cạnh huyền nhân với tỉ số lượng giác nào của góc đối?
+A. Tang
+B. Cotang
+C. Cosin
+D. Sin
+4. Cho tam giác $ABC$ vuông tại $A$, biết $b = 6$ và góc $C = 30^\circ$. Cạnh góc vuông $c$ được tính bằng kết quả nào?
+A. $6\sqrt{3}$
+B. $2\sqrt{3}$
+C. $3\sqrt{3}$
+D. $12$
+5. Tam giác $ABC$ vuông tại $A$ có $AB = 8$ và $\widehat{B} = 45^\circ$. Độ dài $AC$ là
+A. $4$
+B. $8\sqrt{2}$
+C. $8$
+D. $16$
+6. Tam giác $ABC$ vuông tại $A$ có $AC = 9$ và $\widehat{B} = 60^\circ$. Độ dài $AB$ là
+A. $9\sqrt{3}$
+B. $3\sqrt{3}$
+C. $18$
+D. $3$
+
+### toan-9-1-lesson-13 (Toán 9: Mở đầu về đường tròn)
+1. Cho đường tròn tâm $O$ bán kính $6$ cm. Điểm $N$ nằm cách tâm $O$ một khoảng $7$ cm thì điểm $N$ nằm ở vị trí nào?
+A. Nằm trong đường tròn tâm $O$
+B. Nằm trên đường tròn tâm $O$
+C. Nằm ngoài đường trùng tâm $O$
+D. Trùng với tâm của đường tròn
+2. Đường tròn tâm $O$ nhận đường thẳng nào sau đây làm trục đối xứng?
+A. Đường thẳng bất kỳ đi qua tâm $O$
+B. Đường thẳng cách tâm $O$ một khoảng
+C. Bất kỳ đường tiếp tuyến của đường tròn
+D. Đường thẳng nằm hoàn toàn ngoài hình
+3. Cho điểm $P$ nằm trong đường tròn tâm $O$ bán kính $R$. Khẳng định nào sau đây là đúng về khoảng cách $OP$?
+A. $OP$ lớn hơn bán kính $R$
+B. $OP$ nhỏ hơn bán kính $R$
+C. $OP$ bằng với bán kính $R$
+D. $OP$ bằng hai lần bán kính $R$
+4. Cho ba điểm $E$, $F$, $G$ không thẳng hàng. Có thể vẽ được bao nhiêu đường tròn đi qua cả ba điểm này?
+A. Không vẽ được đường tròn nào
+B. Vẽ được đúng hai đường tròn
+C. Vẽ được đúng một đường tròn
+D. Vẽ được vô số đường tròn khác
+5. Tam giác vuông có hai cạnh góc vuông là $6$ cm và $8$ cm. Bán kính đường tròn đi qua ba đỉnh của tam giác là
+A. $5$ cm
+B. $4$ cm
+C. $10$ cm
+D. $7$ cm
+6. Cho đường tròn $(O; 4\text{ cm})$ và điểm $M$ có $OM = 4$ cm. Vị trí của $M$ so với đường tròn là
+A. Nằm trong đường tròn
+B. Nằm ngoài đường tròn
+C. Trùng với tâm $O$
+D. Nằm trên đường tròn
+
+### toan-9-1-lesson-14 (Toán 9: Cung và dây của một đường tròn)
+1. Cho đường tròn tâm $O$ có dây cung $AB$ bằng $12$ cm và khoảng cách từ tâm $O$ đến dây cung này bằng $8$ cm. Bán kính của đường tròn tâm $O$ bằng bao nhiêu?
+A. $10$ cm
+B. $14$ cm
+C. $12$ cm
+D. $16$ cm
+2. Cho đường tròn tâm $O$ có hai dây cung $AB$ và $CD$. Biết khoảng cách từ tâm $O$ đến dây $AB$ lớn hơn khoảng cách từ tâm $O$ đến dây $CD$. Khẳng định nào sau đây đúng về độ dài của hai dây cung này?
+A. Độ dài hai dây cung này luôn luôn bằng nhau
+B. Dây cung $AB$ có độ dài lớn hơn dây cung $CD$
+C. Dây cung $AB$ có độ dài nhỏ hơn dây cung $CD$
+D. Không đủ dữ kiện để so sánh hai dây cung
+3. Cho đường tròn tâm $O$ có dây cung $AB$ không đi qua tâm. Gọi $I$ là trung điểm của dây $AB$. Góc giữa đường thẳng $OI$ và đường thẳng $AB$ bằng bao nhiêu độ?
+A. $90^\circ$
+B. $45^\circ$
+C. $60^\circ$
+D. $30^\circ$
+4. Cho đường tròn tâm $O$ có bán kính bằng $13$ cm. Một dây cung của đường tròn này có độ dài bằng $24$ cm. Khoảng cách từ tâm $O$ đến dây cung đó bằng bao nhiêu?
+A. $6$ cm
+B. $7$ cm
+C. $5$ cm
+D. $8$ cm
+5. Đường tròn bán kính $10$ cm có một dây cách tâm $6$ cm. Độ dài dây đó là
+A. $8$ cm
+B. $12$ cm
+C. $16$ cm
+D. $20$ cm
+6. Trong các dây của đường tròn bán kính $7$ cm, dây dài nhất có độ dài là
+A. $7$ cm
+B. $14$ cm
+C. $21$ cm
+D. $28$ cm
+
+### toan-9-1-lesson-15 (Toán 9: Độ dài của cung tròn. Diện tích hình quạt tròn và hình vành khuyên)
+1. Một đường tròn có bán kính $R = 10$ cm, độ dài cung tròn $36^\circ$ trên đường tròn đó bằng bao nhiêu?
+A. $\pi$ cm
+B. $2\pi$ cm
+C. $4\pi$ cm
+D. $5\pi$ cm
+2. Hình quạt tròn bán kính $R = 6$ cm ứng với cung $60^\circ$ có diện tích bằng bao nhiêu?
+A. $6\pi$ cm$^2$
+B. $4\pi$ cm$^2$
+C. $3\pi$ cm$^2$
+D. $2\pi$ cm$^2$
+3. Hình vành khuyên tạo bởi hai đường tròn đồng tâm có bán kính lớn $R = 7$ cm và bán kính nhỏ $r = 4$ cm có diện tích là bao nhiêu?
+A. $33\pi$ cm$^2$
+B. $49\pi$ cm$^2$
+C. $16\pi$ cm$^2$
+D. $65\pi$ cm$^2$
+4. Cho cung tròn có độ dài $l = 5\pi$ cm và bán kính $R = 10$ cm, số đo của cung tròn đó là bao nhiêu?
+A. $45^\circ$
+B. $90^\circ$
+C. $60^\circ$
+D. $120^\circ$
+5. Bánh xe bán kính $0,5$ m lăn $4$ vòng. Quãng đường đi được là
+A. $2\pi$ m
+B. $\pi$ m
+C. $8\pi$ m
+D. $4\pi$ m
+6. Hình viên phân giới hạn bởi cung $90^\circ$ của đường tròn bán kính $4$ cm và dây căng cung có diện tích là
+A. $(4\pi + 8)$ cm$^2$
+B. $(8\pi - 4)$ cm$^2$
+C. $(4\pi - 8)$ cm$^2$
+D. $(16\pi - 8)$ cm$^2$
+

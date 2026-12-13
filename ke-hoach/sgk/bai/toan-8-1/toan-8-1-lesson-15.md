@@ -1,7 +1,6 @@
 ---
 id: toan-8-1-lesson-15
 title: Định lí Thalès trong tam giác
-checked: yes
 images:
   - Mid-segment of a triangle.svg | Trong tam giác ABC, DE song song với BC. Các dấu gạch cho biết AD bằng DB và AE bằng EC.
   - Intercept theorem proof3a.svg | Tam giác có đường thẳng song song một cạnh

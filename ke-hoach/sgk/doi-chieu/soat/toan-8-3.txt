@@ -1,0 +1,863 @@
+### toan-8-2-lesson-26 (Toán 8: Giải bài toán bằng cách lập phương trình)
+## Mục tiêu
+- Biết cách chuyển bài toán thực tế thành phương trình bậc nhất một ẩn.
+- Thành thạo bốn bước giải bài toán bằng cách lập phương trình.
+
+## Kiến thức cần nhớ
+Em muốn tính tuổi của mẹ và con hiện nay khi biết tổng số tuổi là $40$ và mẹ hơn con $28$ tuổi, em sẽ làm thế nào? Giải bài toán bằng cách lập phương trình giúp em tìm ra đáp số nhanh chóng qua các bước sau.
+
+- Bước 1: Lập phương trình. Chọn ẩn số và đặt điều kiện thích hợp cho ẩn. Biểu diễn các đại lượng chưa biết theo ẩn và các đại lượng đã biết. Lập phương trình biểu thị mối quan hệ giữa các đại lượng.
+- Bước 2: Giải phương trình vừa lập.
+- Bước 3: Kiểm tra xem nghiệm có thỏa mãn điều kiện của ẩn hay không rồi kết luận.
+**Các dạng hay gặp.**
+- Chuyển động: quãng đường $=$ vận tốc $\times$ thời gian. Thời gian $=$ quãng đường $:$ vận tốc. Chú ý đổi cùng đơn vị, ví dụ 30 phút $=\frac12$ giờ.
+- Năng suất: khối lượng công việc $=$ năng suất $\times$ thời gian.
+- Tuổi: hiệu số tuổi hai người không đổi theo thời gian.
+- Nồng độ dung dịch: nồng độ phần trăm $C\%=\frac{\text{khối lượng chất tan}}{\text{khối lượng dung dịch}}\cdot100\%$. Thêm nước thì chất tan giữ nguyên, khối lượng dung dịch tăng.
+
+**Hoạt động liên môn (Hoá học, Sinh học).** Dung dịch nước muối sinh lí dùng trong y tế có nồng độ khoảng $0,9\%$. Muốn pha dung dịch đúng nồng độ, tính khối lượng muối cần dùng từ $C\%$, rồi dùng phương trình để tính lượng nước hoặc dung dịch cần thêm.
+
+## Ví dụ
+**Ví dụ 1.** Tìm một số biết rằng số đó cộng với $5$ rồi nhân với $2$ thì bằng $18$.
+Bước 1. Gọi số cần tìm là $x$ với $x$ là số tự nhiên. Theo đề bài, ta có phương trình: $(x + 5) \cdot 2 = 18$.
+Bước 2. Giải phương trình ta được $x + 5 = 9$, suy ra $x = 4$.
+Bước 3. Giá trị $x = 4$ thỏa mãn điều kiện, vậy số cần tìm là $4$.
+**Ví dụ 2 (chuyển động).** Ô tô đi từ $A$ đến $B$ với vận tốc $50$ km/h, lúc về đi với vận tốc $40$ km/h nên thời gian về nhiều hơn thời gian đi $30$ phút. Tính quãng đường $AB$.
+- Gọi $x$ (km) là độ dài $AB$, $x>0$. Thời gian đi $\frac x{50}$ giờ, thời gian về $\frac x{40}$ giờ.
+- Phương trình: $\frac x{40}-\frac x{50}=\frac12$, tức $\frac{5x-4x}{200}=\frac12$, nên $x=100$.
+- Thử: $100:40=2,5$ giờ và $100:50=2$ giờ, hiệu $0,5$ giờ. Đúng. Quãng đường dài $100$ km.
+**Ví dụ 3 (năng suất).** Một tổ may dự định mỗi ngày may $30$ áo, thực tế mỗi ngày may $35$ áo nên xong sớm $2$ ngày. Tính số áo phải may.
+- Gọi số áo là $x$. Thời gian dự định $\frac x{30}$, thực tế $\frac x{35}$. Phương trình $\frac x{30}-\frac x{35}=2$.
+- Quy đồng: $\frac{7x-6x}{210}=2$ suy ra $x=420$. Thử: $420:30=14$ ngày, $420:35=12$ ngày, hơn kém $2$ ngày.
+**Ví dụ 4 (nồng độ).** Có $200$ g dung dịch muối $10\%$. Cần thêm bao nhiêu gam nước để được dung dịch $8\%$?
+- Lượng muối là $200\cdot10\%=20$ g, không đổi. Gọi lượng nước thêm là $x$ g.
+- Phương trình $\frac{20}{200+x}=0,08$ suy ra $200+x=250$, $x=50$ g. Thử: $20:250=0,08$.
+**Ví dụ 5 (Hoá học).** Trộn $100$ g dung dịch $10\%$ với $x$ g dung dịch $20\%$ để được dung dịch $15\%$.
+- Chất tan: $10+0,2x=0,15(100+x)$, tức $10+0,2x=15+0,15x$.
+- Suy ra $0,05x=5$, $x=100$ g.
+
+## Dễ nhầm
+- Quên đặt điều kiện cho ẩn ở bước đầu tiên hoặc quên kiểm tra điều kiện của ẩn ở bước cuối cùng.
+
+## Tóm tắt
+- Giải bài toán bằng cách lập phương trình gồm ba bước chính là lập phương trình, giải phương trình và đối chiếu kết quả với điều kiện để kết luận.
+
+CÂU HỎI
+1. Một hình chữ nhật có chu vi $50$ cm và chiều dài hơn chiều rộng $5$ cm. Nếu gọi chiều rộng là $x$ cm thì phương trình nào sau đây đúng?
+A. $x + (x + 5) = 50$
+B. $2(x + x + 5) = 50$
+C. $x(x + 5) = 50$
+D. $2x + 5 = 50$
+2. Tổng của hai số tự nhiên liên tiếp bằng $31$ số nhỏ là $x$. Phương trình của bài toán là gì?
+A. $x + x + 2 = 31$
+B. $x + x = 31$
+C. $x + x + 1 = 31$
+D. $x(x + 1) = 31$
+3. Mẹ hơn con $26$ tuổi. Tính tuổi hiện nay của con biết tổng số tuổi của hai mẹ con là $50$ tuổi và gọi tuổi con là $x$. Phương trình đúng là gì?
+A. $x + x - 26 = 50$
+B. $x + 26 = 50$
+C. $x + x + 26 = 50$
+D. $26x = 50$
+4. Một ô tô đi quãng đường với vận tốc $50$ km/h trong thời gian $x$ giờ. Biểu thức tính quãng đường đi được là gì?
+A. $50 + x$
+B. $50x$
+C. $x : 50$
+D. $50 - x$
+5. Ô tô đi $A$ đến $B$ với vận tốc $50$ km/h, về với $40$ km/h, thời gian về hơn thời gian đi $30$ phút. Quãng đường $AB$ dài bao nhiêu?
+A. $100$ km
+B. $90$ km
+C. $200$ km
+D. $80$ km
+6. Cần bao nhiêu gam muối để pha $500$ g nước muối sinh lí có nồng độ $0,9\%$?
+A. $0,45$ g
+B. $9$ g
+C. $45$ g
+D. $4,5$ g
+
+### toan-8-2-lesson-27 (Toán 8: Khái niệm hàm số và đồ thị của hàm số)
+## Mục tiêu
+- Nhận biết được khái niệm hàm số và hiểu thế nào là đồ thị của một hàm số.
+- Biết cách tính giá trị của hàm số khi biết giá trị của biến số.
+
+## Kiến thức cần nhớ
+Khi em mua bút chì với giá hai nghìn đồng một chiếc, số tiền em phải trả phụ thuộc vào số lượng bút em mua. Khái niệm hàm số giúp ta mô tả sự phụ thuộc giữa hai đại lượng thay đổi. Nếu với mỗi giá trị của đại lượng $x$ chỉ xác định được một giá trị tương ứng của đại lượng $y$, thì $y$ được gọi là hàm số của $x$, và $x$ là biến số. Đồ thị của hàm số $y = f(x)$ là tập hợp tất cả các điểm biểu diễn các cặp giá trị tương ứng $(x; f(x))$ trên mặt phẳng tọa độ. Mặt phẳng tọa độ gồm hai trục vuông góc là trục hoành $Ox$ và trục tung $Oy$, cắt nhau tại gốc tọa độ $O$. Mỗi điểm trên mặt phẳng được xác định bởi một cặp số gọi là tọa độ $(x; y)$. Để vẽ đồ thị, ta thường lập bảng các giá trị của $x$ và $y$, sau đó biểu diễn các điểm đó lên mặt phẳng tọa độ. Hàm số có thể được cho bằng bảng, bằng công thức hoặc bằng biểu đồ.
+**Đọc toạ độ của một điểm.** Từ điểm đã cho, kẻ đường vuông góc xuống trục hoành để đọc hoành độ $x$, kẻ đường vuông góc sang trục tung để đọc tung độ $y$. Toạ độ viết là $(x;y)$, hoành độ viết trước.
+
+**Vẽ điểm khi biết toạ độ.** Tìm $x$ trên trục $Ox$ và $y$ trên trục $Oy$, kẻ đường thẳng vuông góc với mỗi trục qua các điểm đó, giao điểm là điểm cần vẽ.
+
+**Điểm đặc biệt.** Điểm trên trục hoành có tung độ $0$, dạng $(a;0)$. Điểm trên trục tung có hoành độ $0$, dạng $(0;b)$. Gốc $O(0;0)$.
+
+**Bốn góc phần tư.**
+- Góc I: $x>0$, $y>0$. Góc II: $x<0$, $y>0$.
+- Góc III: $x<0$, $y<0$. Góc IV: $x>0$, $y<0$.
+
+**Điểm thuộc đồ thị.** Điểm $M(x_0;y_0)$ thuộc đồ thị của $y=f(x)$ khi $y_0=f(x_0)$. Để vẽ đồ thị, lập bảng giá trị, biểu diễn các điểm rồi nối lại.
+
+## Ví dụ
+**Ví dụ 1.** Cho hàm số $y = 2x + 1$. Tính giá trị của hàm số khi $x = 3$.
+Bước 1. Thay giá trị $x = 3$ vào công thức của hàm số ta có $y = 2 \cdot 3 + 1$.
+Bước 2. Thực hiện phép tính ta được $y = 6 + 1 = 7$.
+
+**Ví dụ 2.** Cho các điểm $A(1; 2)$. Điểm này nằm trên mặt phẳng tọa độ với hoành độ bằng $1$ và tung độ bằng $2$.
+**Ví dụ 3.** Cho các điểm $A(2;3)$, $B(-1;4)$, $C(-3;-2)$, $D(4;-1)$, $E(0;-3)$, $F(5;0)$. Mỗi điểm nằm ở đâu?
+- $A$ ở góc I, $B$ ở góc II, $C$ ở góc III, $D$ ở góc IV.
+- $E$ có hoành độ $0$ nên nằm trên trục tung. $F$ có tung độ $0$ nên nằm trên trục hoành.
+**Ví dụ 4.** Cho hàm số $y=2x-1$. Lập bảng giá trị và kiểm tra các điểm $M(3;5)$, $N(2;4)$.
+- Bảng: $x=-1,0,1,2$ cho $y=-3,-1,1,3$. Biểu diễn các điểm $(-1;-3)$, $(0;-1)$, $(1;1)$, $(2;3)$, chúng nằm trên một đường thẳng.
+- Với $x=3$: $2\cdot3-1=5$, bằng tung độ của $M$ nên $M$ thuộc đồ thị.
+- Với $x=2$: $2\cdot2-1=3\ne4$ nên $N$ không thuộc đồ thị.
+
+## Dễ nhầm
+- Nhầm lẫn giữa hoành độ $x$ và tung độ $y$ khi viết tọa độ điểm $(x; y)$, luôn viết hoành độ trước tung độ.
+
+## Tóm tắt
+- Đại lượng $y$ là hàm số của $x$ nếu mỗi giá trị của $x$ xác định duy nhất một giá trị của $y$.
+- Đồ thị hàm số là tập hợp các điểm biểu diễn cặp giá trị tương ứng $(x; y)$ trên mặt phẳng tọa độ.
+
+CÂU HỎI
+1. Cho hàm số $y = 3x - 2$. Giá trị của hàm số khi $x = 2$ bằng bao nhiêu?
+A. $4$
+B. $3$
+C. $5$
+D. $6$
+2. Điểm nào sau đây thuộc đồ thị của hàm số $y = 2x$?
+A. $(1; 3)$
+B. $(2; 4)$
+C. $(3; 5)$
+D. $(1; 1)$
+3. Trên mặt phẳng tọa độ, trục hoành là trục nào?
+A. Trục $Oy$ đứng
+B. Trục $Ox$ nằm ngang
+C. Trục đi qua gốc tọa độ theo đường chéo
+D. Trục vuông góc với trục $Ox$ tại số $1$
+4. Cho hàm số $y = f(x)$ cho bởi bảng sau: $x$ nhận các giá trị $1, 2$; $y$ nhận các giá trị tương ứng $3, 6$. Khi $x = 1$ thì giá trị của hàm số là gì?
+A. $6$
+B. $2$
+C. $3$
+D. $1$
+5. Điểm $C(-3;-2)$ nằm ở góc phần tư thứ mấy?
+A. Thứ I
+B. Thứ II
+C. Thứ IV
+D. Thứ III
+6. Điểm nào thuộc đồ thị hàm số $y=2x-1$?
+A. $(2;4)$
+B. $(1;2)$
+C. $(3;5)$
+D. $(0;1)$
+
+### toan-8-2-lesson-28 (Toán 8: Hàm số bậc nhất và đồ thị của hàm số bậc nhất)
+## Mục tiêu
+- Hiểu được định nghĩa và tính chất của hàm số bậc nhất.
+- Biết cách vẽ và nhận diện đồ thị của hàm số bậc nhất.
+
+## Kiến thức cần nhớ
+Em hãy cùng quan sát hóa đơn tiền điện tháng này của gia đình để thấy sự phụ thuộc giữa tổng số tiền phải trả và lượng điện tiêu thụ nhé. 
+- Hàm số bậc nhất là hàm số được cho bằng công thức $y = ax + b$, trong đó $a$ và $b$ là các số cho trước và $a$ khác $0$.
+- Hàm số bậc nhất xác định với mọi giá trị của $x$ trên tập số thực và đồng biến khi $a > 0$, nghịch biến khi $a < 0$.
+- Đồ thị của hàm số $y = ax + b$ với $a$ khác $0$ là một đường thẳng cắt trục tung tại điểm có tung độ bằng $b$ và cắt trục hoành tại điểm có hoành độ $-\frac ba$.
+**Lập bảng giá trị.** Chọn vài giá trị của $x$ (nên có số âm, 0 và số dương), tính $y=ax+b$ rồi ghi vào bảng. Qua bảng, nếu $x$ tăng mà $y$ tăng thì hàm số đồng biến ($a>0$), nếu $x$ tăng mà $y$ giảm thì nghịch biến ($a<0$).
+
+**Các bước vẽ đồ thị $y=ax+b$.**
+- Bước 1: chọn hai điểm. Thuận tiện nhất là giao với hai trục: cho $x=0$ được $(0;b)$, cho $y=0$ được $\left(-\frac ba;0\right)$.
+- Bước 2: biểu diễn hai điểm trên mặt phẳng toạ độ.
+- Bước 3: vẽ đường thẳng đi qua hai điểm. Có thể lấy thêm điểm thứ ba để kiểm tra.
+
+**Nhận xét.** Hệ số $a$ cho biết độ dốc: $a>0$ đường thẳng đi lên (từ trái sang phải), $a<0$ đi xuống.
+
+## Ví dụ
+**Ví dụ 1.** Cho hàm số bậc nhất $y = 2x - 4$. Hãy tìm giá trị của hàm số khi $x = 3$.
+Bước 1. Thay giá trị $x = 3$ vào biểu thức của hàm số đã cho.
+Bước 2. Thực hiện phép tính nhân và trừ để tìm ra kết quả cuối cùng là $y = 2$.
+**Ví dụ 2.** Lập bảng giá trị của $y=-2x+1$ với $x=-2;-1;0;1;2$.
+- Ta có $y=5;3;1;-1;-3$ tương ứng.
+- Khi $x$ tăng thì $y$ giảm, phù hợp với $a=-2<0$ nên hàm số nghịch biến.
+**Ví dụ 3.** Vẽ đồ thị $y=2x-1$.
+- Cho $x=0$ thì $y=-1$, được $(0;-1)$. Cho $y=0$ thì $x=\frac12$, được $\left(\frac12;0\right)$.
+- Biểu diễn hai điểm rồi vẽ đường thẳng qua chúng. Kiểm tra: $x=1$ cho $y=1$, điểm $(1;1)$ nằm trên đường thẳng.
+**Ví dụ 4.** Vẽ đồ thị $y=-x+3$.
+- Cho $x=0$ thì $y=3$; cho $y=0$ thì $x=3$. Hai điểm là $(0;3)$ và $(3;0)$.
+- Đường thẳng đi xuống từ trái sang phải vì $a=-1<0$.
+
+## Dễ nhầm
+- Quên điều kiện $a$ khác $0$ dẫn đến nhận diện sai hàm số bậc nhất.
+- Nhầm lẫn giữa tính đồng biến và nghịch biến khi hệ số $a$ mang dấu âm.
+
+## Tóm tắt
+- Hàm số bậc nhất có dạng $y = ax + b$ với $a$ khác $0$.
+- Đồ thị của hàm số này luôn là một đường thẳng.
+
+CÂU HỎI
+1. Hàm số nào dưới đây là hàm số bậc nhất?
+A. $y = 3x^2 + 1$
+B. $y = 0x - 5$
+C. $y = -4x + 2$
+D. $y = \frac{1}{x} + 3$
+2. Cho hàm số bậc nhất $y = ax + 3$. Biết rằng đồ thị hàm số đi qua điểm có tọa độ $(1; 5)$. Giá trị của hệ số $a$ là bao nhiêu?
+A. $a = 2$
+B. $a = 5$
+C. $a = 3$
+D. $a = 1$
+3. Đồ thị của hàm số bậc nhất $y = -3x + 6$ cắt trục tung tại điểm có tung độ bằng bao nhiêu?
+A. $-3$
+B. $6$
+C. $2$
+D. $-6$
+4. Cho hàm số bậc nhất $y = (m - 2)x + 3$. Tìm điều kiện của tham số $m$ để hàm số đã cho đồng biến trên tập số thực.
+A. $m \neq 2$
+B. $m < 2$
+C. $m = 2$
+D. $m > 2$
+5. Đồ thị hàm số $y=-x+3$ cắt trục hoành tại điểm nào?
+A. $(0;3)$
+B. $(-3;0)$
+C. $(3;0)$
+D. $(1;2)$
+6. Giá trị của hàm số $y=-2x+1$ tại $x=2$ là bao nhiêu?
+A. $-3$
+B. $5$
+C. $3$
+D. $-5$
+
+### toan-8-2-lesson-29 (Toán 8: Hệ số góc của đường thẳng)
+## Mục tiêu
+- Hiểu ý nghĩa của hệ số góc của đường thẳng $y = ax + b$ với $a \neq 0$.
+- Nhận biết góc nhọn, góc tù và xét vị trí tương đối của hai đường thẳng.
+
+## Kiến thức cần nhớ
+Khi em vẽ đồ thị hàm số bậc nhất lên bảng, em có thấy đường thẳng nào cũng nghiêng một góc so với trục ngang không? Độ nghiêng đó được quyết định bởi hệ số $a$. 
+
+- Cho hàm số bậc nhất $y = ax + b$ với $a \neq 0$. Số $a$ được gọi là hệ số góc của đường thẳng.
+- Khi hệ số $a > 0$, góc tạo bởi đường thẳng và trục $Ox$ là góc nhọn. Giá trị của $a$ càng lớn thì góc càng lớn và đường thẳng càng dốc đứng.
+- Khi hệ số $a < 0$, góc tạo bởi đường thẳng và trục $Ox$ là góc tù.
+- Hai đường thẳng có cùng hệ số $a$ và khác số $b$ thì song song với nhau. Hai đường thẳng có hệ số góc khác nhau thì cắt nhau. Nếu cả hai hệ số $a$ và $b$ tương ứng đều bằng nhau thì hai đường thẳng trùng nhau.
+**Cách xét vị trí của hai đường thẳng.** Cho $d:y=ax+b$ và $d':y=a'x+b'$ với $a,a'\ne0$.
+- Nếu $a\ne a'$ thì $d$ và $d'$ cắt nhau tại một điểm.
+- Nếu $a=a'$ và $b\ne b'$ thì $d\parallel d'$.
+- Nếu $a=a'$ và $b=b'$ thì hai đường thẳng trùng nhau.
+
+**Bài toán có tham số $m$.** Hệ số góc có thể chứa $m$, chẳng hạn $y=(m-1)x+2$. Trước hết phải có điều kiện để hàm số là bậc nhất, tức $m-1\ne0$. Sau đó so sánh hệ số góc với đường thẳng kia. Với điều kiện song song, cần kiểm tra thêm $b\ne b'$ để loại trường hợp trùng nhau.
+
+## Ví dụ
+**Ví dụ 1.** Tìm hệ số góc của đường thẳng $y = 3x - 2$.
+Bước 1. Xác định phương trình có dạng $y = ax + b$.
+Bước 2. Ta có $a = 3$ và $b = -2$. Vậy hệ số góc là $3$.
+
+**Ví dụ 2.** Cho đường thẳng $y = -2x + 1$, hệ số góc là bao nhiêu?
+Bước 1. Nhận diện hệ số đi liền với biến $x$.
+Bước 2. Hệ số góc của đường thẳng là $-2$.
+**Ví dụ 3.** Xét vị trí của từng cặp đường thẳng.
+- $y=2x+3$ và $y=2x-1$: cùng hệ số góc $2$ và $3\ne-1$ nên song song.
+- $y=-x+2$ và $y=x+2$: hệ số góc $-1\ne1$ nên cắt nhau. Cả hai cùng cắt trục tung tại $(0;2)$, đó là giao điểm.
+- $y=3x+1$ và $y=3x+1$: hệ số bằng nhau nên trùng nhau.
+**Ví dụ 4.** Tìm $m$ để $y=(m-1)x+2$ song song với $y=3x-5$.
+- Điều kiện hàm số bậc nhất: $m\ne1$.
+- Song song khi $m-1=3$ nên $m=4$. Kiểm tra: $m=4$ thoả mãn $m\ne1$ và $2\ne-5$.
+- Với $m\ne4$ và $m\ne1$ thì hai đường thẳng cắt nhau.
+
+## Dễ nhầm
+- Nhầm lẫn giữa hệ số góc $a$ và tung độ gốc $b$.
+- Quên điều kiện $a \neq 0$ khi nhận diện hàm số bậc nhất.
+
+## Tóm tắt
+- Hệ số $a$ trong hàm số $y = ax + b$ là hệ số góc của đường thẳng.
+- Hệ số góc quyết định độ nghiêng của đường thẳng trên mặt phẳng tọa độ.
+
+- So sánh hệ số góc trước. Nếu chúng bằng nhau, so sánh tiếp tung độ gốc để phân biệt song song và trùng nhau.
+
+CÂU HỎI
+1. Cho hàm số bậc nhất $y = -5x + 3$, hệ số góc của đường thẳng này là số nào?
+A. $-5$
+B. $3$
+C. $-3$
+D. $5$
+2. Đường thẳng nào sau đây có hệ số góc bằng $4$?
+A. $y = 4$
+B. $y = 4x - 7$
+C. $y = -4x + 1$
+D. $y = x + 4$
+3. Khi hệ số góc $a$ của đường thẳng $y = ax + b$ nhận giá trị âm, góc tạo bởi đường thẳng đó và trục hoành là loại góc nào?
+A. Góc vuông
+B. Góc tù
+C. Góc bẹt
+D. Góc nhọn
+4. Cho hai đường thẳng $y = 2x - 1$ và $y = mx + 3$. Để hai đường thẳng này song song với nhau thì giá trị của $m$ là bao nhiêu?
+A. $m = -1$
+B. $m = 3$
+C. $m = 2$
+D. $m = -2$
+5. Hai đường thẳng $y=2x+3$ và $y=2x-1$ có vị trí nào?
+A. Trùng nhau
+B. Cắt nhau tại một điểm
+C. Vuông góc
+D. Song song
+6. Tìm $m$ để $y=(m-1)x+2$ song song với $y=3x-5$.
+A. $m=4$
+B. $m=2$
+C. $m=3$
+D. $m=-4$
+
+### toan-8-2-lesson-30 (Toán 8: Kết quả có thể và kết quả thuận lợi)
+## Mục tiêu
+- Nhận biết được các kết quả có thể và kết quả thuận lợi trong một trò chơi đơn giản.
+- Liệt kê chính xác các kết quả thuận lợi cho một biến cố.
+
+## Kiến thức cần nhớ
+Khi em tham gia một trò chơi quay số hoặc tung đồng xu, việc nắm rõ các khả năng xảy ra giúp em dự đoán tốt hơn. Kết quả có thể là tất cả những gì có khả năng xảy ra khi thực hiện một phép thử nghiệm. Kết quả thuận lợi là những kết quả làm cho biến cố mà em đang xét xảy ra. Để tìm kết quả thuận lợi, em cần đọc kỹ yêu cầu của đề bài và chọn ra các trường hợp thỏa mãn điều kiện đó.
+**Vài khái niệm cần phân biệt.**
+- Phép thử: hành động như tung xúc xắc, rút thẻ, quay vòng quay.
+- Kết quả có thể: mỗi điều có thể xảy ra của phép thử. Để tính xác suất ở bài sau, các kết quả này nên có khả năng xảy ra như nhau.
+- Biến cố: một sự kiện được mô tả bằng lời, như "số chấm là số chẵn".
+- Kết quả thuận lợi cho biến cố là kết quả có thể làm cho biến cố xảy ra.
+
+**Cách liệt kê không sót.** Dùng bảng hoặc sơ đồ cây khi phép thử có nhiều bước, như tung hai lần. Sau đó đánh dấu các kết quả thoả điều kiện của biến cố.
+
+**Kiểm tra.** Số kết quả thuận lợi luôn nhỏ hơn hoặc bằng số kết quả có thể.
+
+## Ví dụ
+**Ví dụ 1.** Tung một con xúc xắc sáu mặt một lần. Tìm số kết quả có thể và số kết quả thuận lợi cho biến cố số chấm xuất hiện là số nguyên tố.
+Bước 1. Xác định tập hợp tất cả các kết quả có thể là $\left\{1, 2, 3, 4, 5, 6\right\}$, tổng cộng có $6$ kết quả.
+Bước 2. Các số nguyên tố trong tập hợp trên là $2, 3, 5$. Vậy số kết quả thuận lợi là $3$.
+**Ví dụ 2.** Tung một đồng xu hai lần. Gọi $N$ là ngửa, $S$ là sấp. Liệt kê các kết quả có thể và kết quả thuận lợi cho biến cố "đúng một lần ngửa".
+- Kết quả có thể: $NN$, $NS$, $SN$, $SS$, tổng cộng $4$.
+- Kết quả thuận lợi: $NS$ và $SN$, có $2$ kết quả.
+**Ví dụ 3.** Rút một thẻ trong $10$ thẻ ghi số từ $1$ đến $10$. Tìm số kết quả thuận lợi cho biến cố "số trên thẻ chia hết cho $4$".
+- Kết quả có thể là $10$ số từ $1$ đến $10$.
+- Các số chia hết cho $4$: $4$ và $8$. Vậy có $2$ kết quả thuận lợi.
+
+## Dễ nhầm
+- Nhầm lẫn giữa tổng số kết quả có thể của phép thử và số kết quả thuận lợi cho một biến cố cụ thể.
+
+## Tóm tắt
+- Kết quả có thể là tất cả các khả năng khi thực hiện phép thử.
+- Kết quả thuận lợi là những kết quả thỏa mãn điều kiện của biến cố.
+
+CÂU HỎI
+1. Gieo một con xúc xắc sáu mặt cân đối một lần. Số kết quả thuận lợi cho biến cố số chấm xuất hiện chia hết cho $3$ là bao nhiêu?
+A. Sáu kết quả
+B. Hai kết quả
+C. Ba kết quả
+D. Một kết quả
+2. Bạn An lấy ngẫu nhiên một thẻ từ hộp chứa bốn thẻ đánh số lần lượt là $1, 2, 3, 4$. Biến cố số trên thẻ lớn hơn $2$ có bao nhiêu kết quả thuận lợi?
+A. Một kết quả
+B. Hai kết quả
+C. Bốn kết quả
+D. Ba kết quả
+3. Trong một hộp có một bóng đỏ, một bóng xanh và một bóng vàng có kích thước giống nhau. Lấy ra ngẫu nhiên một quả bóng. Biến cố lấy được bóng không phải màu đỏ có mấy kết quả thuận lợi?
+A. Hai kết quả
+B. Ba kết quả
+C. Bốn kết quả
+D. Một kết quả
+4. Quay tấm bìa hình tròn chia làm bốn phần bằng nhau được đánh số từ $1$ đến $4$. Số kết quả có thể xảy ra khi mũi tên chỉ vào một phần trên tấm bìa là bao nhiêu?
+A. Ba kết quả
+B. Bốn kết quả
+C. Hai kết quả
+D. Một kết quả
+5. Tung một đồng xu hai lần liên tiếp. Có bao nhiêu kết quả có thể?
+A. $2$
+B. $3$
+C. $4$
+D. $8$
+6. Rút một thẻ trong $10$ thẻ ghi số từ $1$ đến $10$. Biến cố "số chẵn lớn hơn $4$" có bao nhiêu kết quả thuận lợi?
+A. $2$
+B. $5$
+C. $4$
+D. $3$
+
+### toan-8-2-lesson-31 (Toán 8: Cách tính xác suất của biến cố bằng tỉ số)
+## Mục tiêu
+- Hiểu cách tính xác suất của một biến cố bằng tỉ số trong trường hợp các kết quả có thể có khả năng xuất hiện như nhau.
+- Vận dụng được công thức xác suất để giải quyết các bài toán thực tế quen thuộc.
+
+## Kiến thức cần nhớ
+Em chuẩn bị tung một đồng xu cân đối, em có tò mò xác suất xuất hiện mặt ngửa là bao nhiêu không? Để tìm hiểu điều này, chúng ta cùng học cách tính xác suất bằng tỉ số.
+
+- Xác suất của biến cố $E$, kí hiệu là $P(E)$, bằng tỉ số giữa số kết quả thuận lợi cho biến cố $E$ và tổng số kết quả có thể của hành động hoặc thí nghiệm, với điều kiện các kết quả này có khả năng xuất hiện như nhau.
+- Công thức tổng quát: $P(E) = \frac{n(E)}{n(\Omega)}$. Trong đó $n(E)$ là số kết quả thuận lợi cho biến cố $E$, còn $n(\Omega)$ là tổng số kết quả có thể.
+- Giá trị của xác suất luôn nằm trong đoạn từ $0$ đến $1$. Xác suất bằng $0$ nghĩa là biến cố không bao giờ xảy ra, còn xác suất bằng $1$ nghĩa là biến cố chắc chắn xảy ra.
+**Điều kiện áp dụng.** Công thức chỉ đúng khi các kết quả có thể có khả năng xảy ra như nhau, chẳng hạn xúc xắc cân đối, đồng xu cân đối, thẻ giống hệt nhau và được xáo trộn.
+
+**Các bước tính.**
+- Bước 1: đếm số kết quả có thể.
+- Bước 2: đếm số kết quả thuận lợi cho biến cố.
+- Bước 3: lập tỉ số rồi rút gọn.
+
+**Biến cố đặc biệt.** Biến cố chắc chắn có xác suất $1$ vì mọi kết quả đều thuận lợi. Biến cố không thể có xác suất $0$ vì không có kết quả thuận lợi.
+
+## Ví dụ
+**Ví dụ 1.** Gieo một con xúc xắc sáu mặt cân đối. Tính xác suất của biến cố G: "Số chấm xuất hiện là số chia hết cho $3$".
+Bước 1. Tổng số kết quả có thể là $6$, tương ứng với các mặt từ $1$ đến $6$. Số kết quả thuận lợi cho biến cố G là $2$ (mặt $3$ và mặt $6$).
+Bước 2. Áp dụng công thức, ta có $P(G) = \frac{2}{6} = \frac{1}{3}$.
+**Ví dụ 2.** Hộp có $3$ bi đỏ, $5$ bi xanh, $2$ bi vàng, giống nhau về kích thước. Lấy ngẫu nhiên một bi. Tính xác suất lấy được bi đỏ và xác suất lấy được bi không phải màu xanh.
+- Tổng số bi là $10$, nên có $10$ kết quả có thể.
+- Bi đỏ có $3$ kết quả thuận lợi: $P=\frac3{10}$.
+- Bi không xanh gồm $3+2=5$ bi: $P=\frac5{10}=\frac12$.
+- Lấy được bi màu trắng là biến cố không thể, có xác suất $0$.
+**Ví dụ 3.** Tung hai đồng xu cân đối. Tính xác suất hai mặt giống nhau.
+- Kết quả có thể: $NN$, $NS$, $SN$, $SS$ ($4$ kết quả).
+- Thuận lợi: $NN$ và $SS$, có $2$ kết quả. Vậy $P=\frac24=\frac12$.
+
+## Dễ nhầm
+- Nhầm lẫn giữa số kết quả thuận lợi và tổng số kết quả có thể dẫn đến việc lập sai phân số tỉ số.
+- Quên điều kiện các kết quả phải có khả năng xuất hiện như nhau mới dùng được công thức tỉ số.
+
+## Tóm tắt
+- Xác suất tính bằng tỉ số kết quả thuận lợi trên tổng số kết quả có thể.
+- Xác suất của một biến cố là một số từ $0$ đến $1$.
+
+CÂU HỎI
+1. Gieo ngẫu nhiên một con xúc xắc sáu mặt cân đối. Xác suất của biến cố số chấm xuất hiện là một số nguyên tố là bao nhiêu?
+A. $\frac{2}{3}$
+B. $\frac{1}{2}$
+C. $\frac{1}{3}$
+D. $\frac{5}{6}$
+2. Một hộp có $5$ thẻ cùng loại ghi số $1, 2, 3, 4, 5$. Rút ngẫu nhiên một thẻ. Xác suất để thẻ rút được ghi số chẵn là gì?
+A. $\frac{3}{5}$
+B. $\frac{1}{5}$
+C. $\frac{4}{5}$
+D. $\frac{2}{5}$
+3. Tung một đồng xu cân đối một lần. Xác suất để xuất hiện mặt sấp là bao nhiêu?
+A. $\frac{1}{2}$
+B. $1$
+C. $0$
+D. $\frac{1}{4}$
+4. Lớp học có $40$ học sinh gồm $24$ nam và $16$ nữ. Chọn ngẫu nhiên một học sinh lên bảng. Xác suất chọn được học sinh nữ là bao nhiêu?
+A. $\frac{3}{5}$
+B. $\frac{2}{5}$
+C. $\frac{1}{2}$
+D. $\frac{3}{8}$
+5. Hộp có $3$ bi đỏ, $5$ bi xanh, $2$ bi vàng. Lấy ngẫu nhiên một bi. Xác suất lấy được bi đỏ là bao nhiêu?
+A. $\dfrac37$
+B. $\dfrac35$
+C. $\dfrac3{10}$
+D. $\dfrac13$
+6. Tung hai đồng xu cân đối. Xác suất để hai mặt giống nhau là bao nhiêu?
+A. $\dfrac14$
+B. $\dfrac13$
+C. $\dfrac34$
+D. $\dfrac12$
+
+### toan-8-2-lesson-32 (Toán 8: Mối liên hệ giữa xác suất thực nghiệm với xác suất và ứng dụng)
+## Mục tiêu
+- Hiểu rõ mối liên hệ giữa xác suất thực nghiệm của một biến cố với xác suất của biến cố đó khi số lần thực hiện phép thử càng lớn.
+- Biết vận dụng mối liên hệ này vào một số bài toán thực tế đơn giản và gần gũi xung quanh cuộc sống hàng ngày.
+
+## Kiến thức cần nhớ
+Em hãy tưởng tượng khi em tung một đồng xu nhiều lần, số lần xuất hiện mặt ngửa sẽ dần chiếm khoảng một nửa tổng số lần tung. 
+
+- Xác suất thực nghiệm của một biến cố phụ thuộc vào số lần thực hiện phép thử. Số lần thực hiện phép thử càng lớn thì xác suất thực nghiệm của biến cố càng rất gần với xác suất của biến cố đó.
+- Nhờ mối liên hệ này, khi chưa biết xác suất lý thuyết, người ta có thể thực hiện phép thử nhiều lần để ước lượng xác suất của biến cố.
+- Ứng dụng: Dự đoán tỉ lệ sản phẩm đạt chuẩn trong nhà máy, ước lượng số lượng cá thể động vật trong tự nhiên hoặc dự báo thời tiết dựa trên số liệu quan sát nhiều năm.
+**Công thức xác suất thực nghiệm.** Xác suất thực nghiệm của biến cố bằng số lần biến cố xảy ra chia cho tổng số lần thực hiện phép thử. Với số lần thực hiện nhỏ, kết quả có thể lệch nhiều so với xác suất của biến cố.
+
+**Ước lượng bằng thực nghiệm.** Khi không biết xác suất, ta lấy xác suất thực nghiệm từ nhiều lần thử làm giá trị gần đúng. Ví dụ kiểm tra một mẫu sản phẩm, rồi dùng tỉ lệ sản phẩm hỏng của mẫu để ước lượng cho cả lô.
+
+**Dùng phần mềm Excel để đếm tần số.**
+- Nhập kết quả thí nghiệm vào một cột, chẳng hạn A1 đến A200.
+- Đếm số lần xuất hiện của giá trị $v$ bằng hàm COUNTIF, ví dụ =COUNTIF(A1:A200,1).
+- Lập bảng tần số: ghi các giá trị có thể ở cột C, ở ô D1 gõ =COUNTIF($A$1:$A$200,C1) rồi kéo xuống.
+- Xác suất thực nghiệm bằng tần số chia cho tổng số lần thử.
+
+## Ví dụ
+**Ví dụ 1.** Gieo một con xúc xắc cân đối và đồng chất $600$ lần thì thấy mặt $6$ chấm xuất hiện $102$ lần. Tính xác suất thực nghiệm của biến cố xuất hiện mặt $6$ chấm.
+Bước 1. Xác định số lần thực hiện phép thử là $600$ và số lần biến cố xảy ra là $102$.
+Bước 2. Lấy số lần biến cố xảy ra chia cho tổng số lần thực hiện ta có kết quả là $\frac{102}{600} = 0,17$.
+**Ví dụ 2.** Kiểm tra ngẫu nhiên $500$ bóng đèn của một lô thấy $5$ bóng hỏng. Ước lượng số bóng hỏng trong lô $20.000$ bóng.
+- Xác suất thực nghiệm bóng hỏng: $\frac5{500}=0,01$.
+- Ước lượng: $20.000\cdot0,01=200$ bóng.
+**Ví dụ 3.** Tung đồng xu $200$ lần, ghi $1$ nếu ngửa và $0$ nếu sấp vào A1 đến A200. Dùng =COUNTIF(A1:A200,1) được $104$.
+- Xác suất thực nghiệm mặt ngửa: $\frac{104}{200}=0,52$.
+- Gần với xác suất lí thuyết $0,5$. Nếu tung $2000$ lần, thường sẽ gần $0,5$ hơn.
+
+## Dễ nhầm
+- Nhầm lẫn rằng số lần thực hiện phép thử ít cũng cho ra xác suất thực nghiệm sát với xác suất lý thuyết.
+
+## Tóm tắt
+- Số lần thử càng lớn, xác suất thực nghiệm càng sát xác suất lý thuyết.
+- Dùng xác suất thực nghiệm để ước lượng khi chưa biết xác suất lý thuyết.
+
+CÂU HỎI
+1. Khi tung một cái nắp chai nước ngọt $1000$ lần và thấy có $420$ lần ngửa, số nào biểu diễn xác suất thực nghiệm của biến cố ngửa?
+A. Tỉ số $\frac{420}{1000}$ sau khi rút gọn là $0,42$.
+B. Tổng số lần ngửa chia đôi là $500$.
+C. Thương của $1000$ chia cho $420$ là khoảng $2,38$.
+D. Hiệu giữa số lần ngửa và số lần úp là $160$.
+2. Trong một trò chơi, bạn An quay vòng quay cân đối $200$ lần và thấy kim chỉ vào ô màu đỏ $50$ lần. Xác suất thực nghiệm của biến cố kim chỉ vào ô màu đỏ là bao nhiêu?
+A. Số lần quay được ô đỏ cộng tổng số lần quay là $250$.
+B. Tỉ số giữa số lần quay ô đỏ và tổng số lần là $\frac{50}{200}$.
+C. Hiệu số giữa tổng số lần và số lần ô đỏ là $150$.
+D. Tích của số lần ô đỏ với tổng số lần là $10000$.
+3. Phát biểu nào sau đây là đúng khi nói về mối liên hệ giữa xác suất thực nghiệm và xác suất của biến cố?
+A. Số lần thực hiện phép thử càng nhỏ thì xác suất thực nghiệm càng chính xác.
+B. Xác suất thực nghiệm không bao giờ thay đổi dù số lần thử có tăng lên.
+C. Khi số lần thực hiện phép thử càng lớn thì xác suất thực nghiệm càng rất gần xác suất của biến cố.
+D. Xác suất thực nghiệm luôn luôn bằng đúng xác suất lý thuyết trong mọi trường hợp thử.
+4. Một cửa hàng kiểm tra ngẫu nhiên $500$ bóng đèn do nhà máy sản xuất và thấy có $5$ bóng bị hỏng. Ước lượng xác suất để một bóng đèn được chọn ngẫu nhiên từ nhà máy đó bị hỏng là bao nhiêu?
+A. Thương của $500$ chia cho $5$ là $100$.
+B. Tỉ số giữa số bóng hỏng và tổng số bóng kiểm tra là $\frac{5}{500}$.
+C. Tổng của số bóng hỏng và số bóng tốt là $505$.
+D. Hiệu giữa tổng số bóng và số bóng hỏng là $495$.
+5. Xác suất thực nghiệm một bóng đèn hỏng là $0,01$. Ước lượng số bóng hỏng trong lô $20.000$ bóng.
+A. $100$
+B. $1000$
+C. $20$
+D. $200$
+6. Kết quả tung đồng xu ghi ở A1 đến A200 (1 là ngửa). Công thức Excel đếm số lần ngửa là gì?
+A. =COUNTIF(A1:A200,1)
+B. =SUM(A1)
+C. =RAND()
+D. =A1:A200
+
+### toan-8-2-lesson-33 (Toán 8: Hai tam giác đồng dạng)
+## Mục tiêu
+- Nhận biết được khái niệm hai tam giác đồng dạng trong hình học.
+- Biết viết đúng tỉ số các cạnh và các góc bằng nhau giữa hai tam giác.
+
+## Kiến thức cần nhớ
+Khi em muốn phóng to hoặc thu nhỏ một bức ảnh mà không làm méo hình, em đang dùng tỉ lệ đồng dạng. Trong hình học, hai tam giác đồng dạng là hai tam giác có hình dạng giống nhau nhưng kích thước khác nhau. 
+
+- Định nghĩa: Hai tam giác gọi là đồng dạng với nhau nếu chúng có ba cặp góc bằng nhau từng đôi một và ba cặp tỉ số cạnh tương ứng bằng nhau.
+- Ký hiệu: $\Delta ABC \sim \Delta A'B'C'$.
+- Nếu $\Delta ABC \sim \Delta A'B'C'$ với tỉ số k, ta có: $\frac{AB}{A'B'} = \frac{BC}{B'C'} = \frac{CA}{C'A'} = k$ và $\widehat{A} = \widehat{A'}$, $\widehat{B} = \widehat{B'}$, $\widehat{C} = \widehat{C'}$.
+**Tính chất của hai tam giác đồng dạng.**
+- $\triangle ABC\backsim\triangle ABC$ (mỗi tam giác đồng dạng với chính nó, tỉ số 1).
+- Nếu $\triangle ABC\backsim\triangle A'B'C'$ theo tỉ số $k$ thì $\triangle A'B'C'\backsim\triangle ABC$ theo tỉ số $\frac1k$.
+- Nếu $\triangle ABC\backsim\triangle A'B'C'$ và $\triangle A'B'C'\backsim\triangle A''B''C''$ thì $\triangle ABC\backsim\triangle A''B''C''$.
+
+**Viết đúng thứ tự đỉnh.** Các đỉnh tương ứng phải viết cùng thứ tự: $\triangle ABC\backsim\triangle DEF$ nghĩa là $A$ ứng với $D$, $B$ ứng với $E$, $C$ ứng với $F$.
+
+**Tỉ số chu vi.** Nếu hai tam giác đồng dạng theo tỉ số $k$ thì tỉ số chu vi cũng là $k$, vì mỗi cạnh nhân với cùng $k$.
+
+**Định lí quan trọng.** Đường thẳng song song với một cạnh của tam giác và cắt hai cạnh còn lại tạo thành tam giác đồng dạng với tam giác ban đầu.
+
+## Ví dụ
+**Ví dụ 1.** Cho tam giác $ABC$ đồng dạng với tam giác $MNP$ theo tỉ số $\frac{1}{2}$, biết cạnh $AB = 3$ cm. Tính độ dài cạnh $MN$.
+Bước 1. Viết tỉ số đồng dạng: $\frac{AB}{MN} = \frac{1}{2}$.
+Bước 2. Thay số và tính độ dài cạnh $MN$: $\frac{3}{MN} = \frac{1}{2}$, suy ra $MN = 3 \cdot 2 = 6$ cm.
+**Ví dụ 2.** $\triangle ABC\backsim\triangle DEF$ với $AB=4$, $BC=6$, $CA=8$ và $\frac{AB}{DE}=\frac23$. Tìm các cạnh còn lại của $\triangle DEF$ và tỉ số chu vi.
+- $DE=4\cdot\frac32=6$, $EF=6\cdot\frac32=9$, $FD=8\cdot\frac32=12$.
+- Chu vi $\triangle ABC$ là $18$, chu vi $\triangle DEF$ là $27$. Tỉ số chu vi $\frac{18}{27}=\frac23$, bằng tỉ số đồng dạng.
+**Ví dụ 3.** Cho $\triangle ABC$, $M\in AB$, $N\in AC$ và $MN\parallel BC$. Biết $AM=2$, $AB=5$, $BC=10$. Tính $MN$.
+- $MN\parallel BC$ nên $\triangle AMN\backsim\triangle ABC$ theo tỉ số $\frac{AM}{AB}=\frac25$.
+- $MN=\frac25\cdot BC=\frac25\cdot10=4$.
+
+## Dễ nhầm
+- Nhầm lẫn thứ tự các đỉnh tương ứng khi viết kí hiệu hai tam giác đồng dạng dẫn đến việc lập sai tỉ số các cạnh.
+
+## Tóm tắt
+- Hai tam giác đồng dạng có các góc tương ứng bằng nhau và các cạnh tương ứng tỉ lệ.
+- Tỉ số các cạnh tương ứng gọi là tỉ số đồng dạng.
+
+CÂU HỎI
+1. Nếu tam giác $DEF$ đồng dạng với tam giác $XYZ$ theo tỉ số $3$, phát biểu nào sau đây đúng?
+A. $\frac{DE}{XY} = \frac{EF}{YZ} = \frac{FD}{ZX} = \frac{1}{3}$
+B. $\frac{DE}{XY} = \frac{EF}{YZ} = \frac{FD}{ZX} = 3$
+C. $\frac{DE}{XY} = \frac{EF}{YZ} = \frac{FD}{ZX} = \frac{2}{3}$
+D. $\frac{DE}{XY} = \frac{EF}{YZ} = \frac{FD}{ZX} = 2$
+2. Cho $\Delta MNP \sim \Delta RST$, biết $\widehat{M} = 60^\circ$ và $\widehat{N} = 70^\circ$. Số đo của góc $S$ là bao nhiêu?
+A. $60^\circ$
+B. $70^\circ$
+C. $50^\circ$
+D. $80^\circ$
+3. Phát biểu nào sau đây là đúng nhất khi nói về hai tam giác đồng dạng?
+A. Chỉ cần ba cặp cạnh bằng nhau thì hai tam giác đồng dạng.
+B. Có ba cặp góc bằng nhau và các cặp cạnh tương ứng tỉ lệ.
+C. Chỉ cần ba cặp góc bằng nhau thì diện tích hai tam giác bằng nhau.
+D. Có ba cặp cạnh bằng nhau và ba cặp góc bù nhau.
+4. Cho $\Delta ABC \sim \Delta A'B'C'$ với tỉ số đồng dạng là $k = \frac{2}{5}$. Tỉ số chu vi của hai tam giác $\Delta A'B'C'$ và $\Delta ABC$ là bao nhiêu?
+A. $\frac{2}{5}$
+B. $\frac{4}{25}$
+C. $\frac{5}{2}$
+D. $\frac{25}{4}$
+5. Cho $\triangle ABC$ có $M\in AB$, $N\in AC$, $MN\parallel BC$, $AM=2$, $AB=5$, $BC=10$. Độ dài $MN$ là bao nhiêu?
+A. $4$
+B. $2,5$
+C. $5$
+D. $25$
+6. Tam giác $ABC$ có chu vi $18$ và $\triangle ABC\backsim\triangle DEF$ với $\frac{AB}{DE}=\frac23$. Chu vi tam giác $DEF$ là bao nhiêu?
+A. $12$
+B. $18$
+C. $20$
+D. $27$
+
+### toan-8-2-lesson-34 (Toán 8: Ba trường hợp đồng dạng của hai tam giác)
+## Mục tiêu
+- Nhận biết được ba trường hợp đồng dạng của hai tam giác.
+- Vận dụng các trường hợp đồng dạng để giải bài toán tính độ dài đoạn thẳng.
+
+## Kiến thức cần nhớ
+Em muốn tính chiều cao của một ngôi nhà cao tầng mà không cần trèo lên tận mái, em phải làm sao?
+- Trường hợp thứ nhất (cạnh - cạnh - cạnh): Nếu ba cạnh của tam giác này tỉ lệ với ba cạnh của tam giác kia thì hai tam giác đó đồng dạng với nhau.
+- Trường hợp thứ hai (cạnh - góc - cạnh): Nếu hai cạnh của tam giác này tỉ lệ với hai cạnh của tam giác kia và hai góc tạo bởi các cặp cạnh đó bằng nhau thì hai tam giác đồng dạng.
+- Trường hợp thứ ba (góc - góc): Nếu hai góc của tam giác này lần lượt bằng hai góc của tam giác kia thì hai tam giác đó đồng dạng với nhau.
+**Vì sao trường hợp c.c.c đúng (dùng định lí Thalès).** Cho $\frac{A'B'}{AB}=\frac{B'C'}{BC}=\frac{A'C'}{AC}$ với $A'B'<AB$. Trên tia $AB$ lấy $M$ sao cho $AM=A'B'$, kẻ $MN\parallel BC$ ($N\in AC$). Theo hệ quả của định lí Thalès, $\triangle AMN\backsim\triangle ABC$ nên $\frac{AM}{AB}=\frac{AN}{AC}=\frac{MN}{BC}$. So với giả thiết suy ra $MN=B'C'$ và $AN=A'C'$. Vậy $\triangle AMN=\triangle A'B'C'$ (c.c.c), do đó $\triangle A'B'C'\backsim\triangle ABC$. Hai trường hợp c.g.c và g.g giải thích bằng cách làm tương tự.
+
+**Chọn trường hợp nào.**
+- Biết độ dài cả ba cạnh: thử c.c.c, lập tỉ số từ cạnh nhỏ nhất với cạnh nhỏ nhất, lớn với lớn.
+- Biết hai cạnh và góc xen giữa: dùng c.g.c.
+- Biết hai góc: dùng g.g, vì góc thứ ba tự bằng nhau.
+
+**Lưu ý.** Luôn viết các đỉnh tương ứng cùng thứ tự để suy ra đúng các cạnh tỉ lệ.
+
+## Ví dụ
+**Ví dụ 1.** Cho tam giác $ABC$ và tam giác $MNP$ có các cạnh lần lượt là $AB = 2$, $AC = 3$, $BC = 4$ và $MN = 4$, $MP = 6$, $NP = 8$. Hỏi hai tam giác này có đồng dạng không?
+Bước 1. Lập tỉ số các cạnh tương ứng $\frac{AB}{MN} = \frac{AC}{MP} = \frac{BC}{NP} = \frac{1}{2}$.
+Bước 2. Kết luận hai tam giác đồng dạng theo trường hợp cạnh - cạnh - cạnh.
+**Ví dụ 2 (c.g.c).** $\triangle ABC$ có $AB=6$, $AC=9$, $\widehat A=40^\circ$. $\triangle DEF$ có $DE=4$, $DF=6$, $\widehat D=40^\circ$. Chúng có đồng dạng không?
+- $\frac{AB}{DE}=\frac64=\frac32$ và $\frac{AC}{DF}=\frac96=\frac32$. Hai tỉ số bằng nhau, góc xen giữa bằng nhau.
+- Vậy $\triangle ABC\backsim\triangle DEF$ (c.g.c) theo tỉ số $\frac32$.
+**Ví dụ 3 (g.g).** $\triangle ABC$ có $\widehat A=50^\circ$, $\widehat B=60^\circ$. $\triangle MNP$ có $\widehat M=50^\circ$, $\widehat P=70^\circ$. Chúng có đồng dạng không?
+- $\widehat N=180^\circ-50^\circ-70^\circ=60^\circ$ nên $\widehat B=\widehat N$ và $\widehat A=\widehat M$.
+- Vậy $\triangle ABC\backsim\triangle MNP$ (g.g).
+**Ví dụ 4 (chứng minh).** $D\in AB$, $E\in AC$ sao cho $\widehat{ADE}=\widehat{ACB}$. Chứng minh $AD\cdot AB=AE\cdot AC$.
+- Hai tam giác $ADE$ và $ACB$ có góc $A$ chung và $\widehat{ADE}=\widehat{ACB}$ nên $\triangle ADE\backsim\triangle ACB$ (g.g).
+- Suy ra $\frac{AD}{AC}=\frac{AE}{AB}$, tức $AD\cdot AB=AE\cdot AC$. Nếu $AD=3$, $AE=4$, $AC=6$ thì $AB=\frac{4\cdot6}3=8$.
+
+## Dễ nhầm
+- Nhầm lẫn thứ tự các đỉnh tương ứng khi lập tỉ số các cạnh của hai tam giác.
+
+## Tóm tắt
+- Ba trường hợp đồng dạng gồm cạnh - cạnh - cạnh, cạnh - góc - cạnh và góc - góc.
+- Cần xác định đúng tỉ số các cạnh và các góc xen giữa để áp dụng chính xác.
+
+CÂU HỎI
+1. Cho tam giác $ABC$ và tam giác $DEF$ có $\frac{AB}{DE} = \frac{BC}{EF} = \frac{AC}{DF}$. Hai tam giác này đồng dạng theo trường hợp nào?
+A. Cạnh - cạnh - cạnh.
+B. Cạnh - góc - cạnh.
+C. Góc - góc - cạnh.
+D. Góc - góc - góc.
+2. Cho tam giác $MNP$ và tam giác $IJK$ có $\widehat{M} = \widehat{I}$ và $\widehat{N} = \widehat{J}$. Phát biểu nào sau đây đúng?
+A. Tam giác $MNP$ đồng dạng tam giác $IKJ$.
+B. Tam giác $MNP$ đồng dạng tam giác $IJK$.
+C. Tam giác $MNP$ đồng dạng tam giác $JIK$.
+D. Tam giác $MNP$ đồng dạng tam giác $KJI$.
+3. Tam giác $ABC$ có $AB = 3$, $AC = 6$ và góc $A$ bằng $60^\circ$. Tam giác $DEF$ có $DE = 2$, $DF = 4$ và góc $D$ bằng $60^\circ$. Tỉ số đồng dạng của hai tam giác này bằng bao nhiêu?
+A. $\frac{2}{3}$.
+B. $2$.
+C. $\frac{3}{2}$.
+D. $3$.
+4. Hai tam giác nào dưới đây chắc chắn đồng dạng với nhau nếu chỉ biết các thông tin về góc?
+A. Hai tam giác nhọn bất kì.
+B. Hai tam giác cân bất kì.
+C. Hai tam giác vuông có một góc nhọn bằng nhau.
+D. Hai tam giác tù bất kì có một góc bằng nhau.
+5. $\triangle ABC$ có $AB=6$, $AC=9$, $\widehat A=40^\circ$ và $\triangle DEF$ có $DE=4$, $DF=6$, $\widehat D=40^\circ$. Kết luận nào đúng?
+A. Không đồng dạng
+B. Đồng dạng theo trường hợp g.g
+C. Đồng dạng theo trường hợp c.c.c
+D. Đồng dạng theo trường hợp c.g.c
+6. Biết $D\in AB$, $E\in AC$, $\widehat{ADE}=\widehat{ACB}$, $AD=3$, $AE=4$, $AC=6$. Độ dài $AB$ là bao nhiêu?
+A. $8$
+B. $4,5$
+C. $2$
+D. $12$
+
+### toan-8-2-lesson-35 (Toán 8: Định lí Pythagore và ứng dụng)
+## Mục tiêu
+- Phát biểu và vận dụng được định lí Pythagore để tính độ dài cạnh trong tam giác vuông.
+- Biết cách sử dụng định lí Pythagore đảo để nhận biết một tam giác vuông và giải quyết bài toán thực tế.
+
+## Kiến thức cần nhớ
+Em hãy tưởng tượng mình đang dùng một chiếc thang dài dựa vào bức tường thẳng đứng để leo lên cửa sổ, làm sao em biết chiếc thang có đứng vững và tạo thành góc vuông với mặt đất hay không. Định lí Pythagore sẽ giúp em trả lời câu hỏi đó một cách chính xác nhất. 
+Trong một tam giác vuông, bình phương độ dài cạnh huyền bằng tổng các bình phương độ dài hai cạnh góc vuông. Nếu gọi độ dài cạnh huyền là $c$, hai cạnh góc vuông là $a$ và $b$, ta có hệ thức $a^2 + b^2 = c^2$. Ngược lại, nếu một tam giác có bình phương độ dài một cạnh bằng tổng các bình phương độ dài hai cạnh kia thì tam giác đó là tam giác vuông. Đây gọi là định lí Pythagore đảo. Nhờ định lí này, em có thể tính được khoảng cách giữa hai điểm hoặc chiều cao của một vật thể cao lớn mà không cần đo trực tiếp.
+**Giải thích định lí bằng diện tích.** Lấy bốn tam giác vuông bằng nhau có hai cạnh góc vuông $a$, $b$ và cạnh huyền $c$. Xếp chúng vào một hình vuông cạnh $a+b$ sao cho ở giữa còn lại một hình vuông cạnh $c$. Diện tích hình vuông lớn là $(a+b)^2$, cũng bằng $4\cdot\frac{ab}2+c^2=2ab+c^2$. Vậy $a^2+2ab+b^2=2ab+c^2$, suy ra $a^2+b^2=c^2$.
+
+**Tính cạnh.** Cạnh huyền: $c=\sqrt{a^2+b^2}$. Cạnh góc vuông: $a=\sqrt{c^2-b^2}$. Cạnh huyền luôn là cạnh dài nhất.
+
+**Bộ ba Pythagore.** Ba số nguyên dương $a,b,c$ thoả $a^2+b^2=c^2$, ví dụ $(3;4;5)$, $(5;12;13)$, $(8;15;17)$ và các bội của chúng.
+
+**Kiểm tra tam giác vuông.** Tính bình phương của cạnh lớn nhất và so sánh với tổng bình phương hai cạnh còn lại. Bằng nhau thì là tam giác vuông (định lí đảo).
+
+## Ví dụ
+**Ví dụ 1.** Cho tam giác $ABC$ vuông tại $A$ có cạnh $AB = 3$ cm và $AC = 4$ cm. Tính độ dài cạnh huyền $BC$.
+Bước 1. Áp dụng định lí Pythagore vào tam giác vuông $ABC$, ta có hệ thức $BC^2 = AB^2 + AC^2$.
+Bước 2. Thay số vào ta được $BC^2 = 3^2 + 4^2 = 9 + 16 = 25$. Suy ra $BC = \sqrt{25} = 5$ cm.
+**Ví dụ 2.** Tam giác $MNP$ vuông tại $M$, $NP=13$ cm, $MN=5$ cm. Tính $MP$.
+- $MP^2=NP^2-MN^2=169-25=144$ nên $MP=12$ cm.
+**Ví dụ 3.** Tam giác nào là tam giác vuông: $7$, $24$, $25$ hay $6$, $8$, $9$?
+- $7^2+24^2=49+576=625=25^2$ nên tam giác thứ nhất vuông.
+- $6^2+8^2=100\ne81=9^2$ nên tam giác thứ hai không vuông.
+**Ví dụ 4 (thực tế).** Thang dài $5$ m dựa tường, chân thang cách tường $1,4$ m. Thang chạm tường ở độ cao bao nhiêu?
+- $h^2=5^2-1,4^2=25-1,96=23,04$. Vì $4,8^2=23,04$ nên $h=4,8$ m.
+**Ví dụ 5.** Màn hình chữ nhật dài $40$ cm, rộng $30$ cm. Đường chéo là $\sqrt{40^2+30^2}=\sqrt{2500}=50$ cm.
+**Ví dụ 6 (bản đồ).** Điểm $B$ cách $A$ là $6$ km về phía đông và $8$ km về phía bắc. Khoảng cách thẳng $AB=\sqrt{36+64}=10$ km.
+
+## Dễ nhầm
+- Nhầm lẫn giữa cạnh huyền và cạnh góc vuông khi áp dụng công thức, luôn nhớ cạnh huyền là cạnh lớn nhất và nằm đối diện với góc vuông.
+- Quên lấy căn bậc hai của tổng hai bình phương để ra kết quả cuối cùng của độ dài cạnh.
+
+## Tóm tắt
+- Định lí Pythagore áp dụng cho tam giác vuông với hệ thức $a^2 + b^2 = c^2$.
+- Định lí đảo dùng để chứng minh một tam giác là tam giác vuông.
+
+CÂU HỎI
+1. Cho tam giác vuông có hai cạnh góc vuông lần lượt bằng $6$ cm và $8$ cm. Độ dài cạnh huyền của tam giác đó là bao nhiêu?
+A. $10$ cm
+B. $14$ cm
+C. $100$ cm
+D. $7$ cm
+2. Tam giác nào dưới đây là tam giác vuông nếu có độ dài ba cạnh lần lượt là?
+A. $3$ cm, $4$ cm, $6$ cm
+B. $5$ cm, $12$ cm, $13$ cm
+C. $2$ cm, $3$ cm, $4$ cm
+D. $1$ cm, $2$ cm, $3$ cm
+3. Một chiếc thang dài $5$ m đặt dựa vào tường, chân thang cách tường $3$ m. Chiều cao của bức thang đạt tới so với mặt đất là bao nhiêu?
+A. $8$ m
+B. $4$ m
+C. $\sqrt{34}$ m
+D. $2$ m
+4. Cho tam giác $MNP$ vuông tại $M$ có $MP = 9$ cm và $NP = 15$ cm. Độ dài cạnh góc vuông $MN$ bằng bao nhiêu?
+A. $12$ cm
+B. $24$ cm
+C. $\sqrt{108}$ cm
+D. $6$ cm
+5. Tam giác vuông có cạnh huyền $13$ cm và một cạnh góc vuông $5$ cm. Cạnh góc vuông còn lại dài bao nhiêu?
+A. $8$ cm
+B. $18$ cm
+C. $12$ cm
+D. $\sqrt{194}$ cm
+6. Bộ ba độ dài nào là ba cạnh của một tam giác vuông?
+A. $4$, $5$, $6$
+B. $6$, $8$, $9$
+C. $5$, $6$, $7$
+D. $7$, $24$, $25$
+
+### toan-8-2-lesson-36 (Toán 8: Các trường hợp đồng dạng của hai tam giác vuông)
+## Mục tiêu
+- Nhận biết các trường hợp đồng dạng của hai tam giác vuông.
+- Vận dụng các trường hợp này để giải quyết các bài toán liên quan.
+
+## Kiến thức cần nhớ
+Khi em đo độ dài các cạnh của hai chiếc cổng hình tam giác vuông ở công viên và thấy chúng có tỉ lệ phù hợp, em có thể khẳng định chúng đồng dạng mà không cần đo tất cả các góc. Hai tam giác vuông đồng dạng với nhau khi thỏa mãn các dấu hiệu nhận biết đặc trưng.
+- Dấu hiệu một góc nhọn: Nếu tam giác vuông này có một góc nhọn bằng góc nhọn của tam giác vuông kia thì hai tam giác vuông đó đồng dạng.
+- Dấu hiệu hai cạnh góc vuông: Nếu hai cạnh góc vuông của tam giác vuông này tỉ lệ với hai cạnh góc vuông của tam giác vuông kia thì hai tam giác vuông đó đồng dạng.
+- Dấu hiệu cạnh huyền và cạnh góc vuông: Nếu cạnh huyền và một cạnh góc vuông của tam giác vuông này tỉ lệ với cạnh huyền và một cạnh góc vuông của tam giác vuông kia thì hai tam giác vuông đó đồng dạng.
+**Vì sao dấu hiệu cạnh huyền và cạnh góc vuông đúng.** Giả sử $\frac{BC}{EF}=\frac{AB}{DE}=k$ với hai tam giác vuông tại $A$ và $D$. Theo định lí Pythagore, $AC^2=BC^2-AB^2=k^2(EF^2-DE^2)=k^2DF^2$, nên $AC=k\cdot DF$. Ba cạnh tỉ lệ, suy ra hai tam giác đồng dạng (c.c.c).
+
+**Hệ thức về đường cao hạ xuống cạnh huyền.** Cho $\triangle ABC$ vuông tại $A$, đường cao $AH$. Đặt $BH=c'$, $CH=b'$, $BC=a$, $AH=h$.
+- $\triangle HBA\backsim\triangle ABC$ (góc $B$ chung, cùng có góc vuông) nên $\frac{BA}{BC}=\frac{BH}{BA}$, suy ra $AB^2=BH\cdot BC$. Tương tự $AC^2=CH\cdot BC$.
+- $\triangle HBA\backsim\triangle HAC$ nên $\frac{HA}{HC}=\frac{HB}{HA}$, suy ra $h^2=b'c'$.
+
+## Ví dụ
+**Ví dụ 1.** Cho tam giác $ABC$ vuông tại $A$ có $AB = 3$, $AC = 4$. Cho tam giác $DEF$ vuông tại $D$ có $DE = 6$, $DF = 8$. Hỏi hai tam giác này có đồng dạng không?
+Bước 1. Lập tỉ số giữa các cạnh góc vuông của hai tam giác vuông. Ta có $\frac{AB}{DE} = \frac{3}{6} = \frac{1}{2}$ và $\frac{AC}{DF} = \frac{4}{8} = \frac{1}{2}$.
+Bước 2. So sánh các tỉ số vừa tìm và kết luận dựa trên trường hợp hai cạnh góc vuông. Vì $\frac{AB}{DE} = \frac{AC}{DF}$ và $\angle A = \angle D = 90^\circ$, tam giác $ABC$ đồng dạng với tam giác $DEF$.
+**Ví dụ 2 (góc nhọn).** $\triangle ABC$ vuông tại $A$ có $\widehat B=60^\circ$ và $\triangle DEF$ vuông tại $D$ có $\widehat E=60^\circ$. Chúng đồng dạng vì có một góc nhọn bằng nhau, theo tỉ số của hai cạnh tương ứng.
+**Ví dụ 3 (cạnh huyền - cạnh góc vuông).** $\triangle ABC$ vuông tại $A$ có $BC=10$, $AB=6$. $\triangle DEF$ vuông tại $D$ có $EF=5$, $DE=3$. Chứng minh đồng dạng.
+- $\frac{BC}{EF}=\frac{10}5=2$ và $\frac{AB}{DE}=\frac63=2$.
+- Hai tam giác vuông có tỉ lệ cạnh huyền và một cạnh góc vuông nên đồng dạng.
+**Ví dụ 4 (đường cao).** $\triangle ABC$ vuông tại $A$, $AB=6$, $AC=8$, $BC=10$, đường cao $AH$. Tính $BH$, $CH$, $AH$.
+- $AB^2=BH\cdot BC$ nên $BH=\frac{36}{10}=3,6$. $AC^2=CH\cdot BC$ nên $CH=\frac{64}{10}=6,4$.
+- $AH^2=BH\cdot CH=3,6\cdot6,4=23,04$ nên $AH=4,8$. Kiểm tra: $\frac{6\cdot8}{10}=4,8$.
+
+## Dễ nhầm
+- Chỉ nhầm lẫn giữa cạnh huyền và cạnh góc vuông khi áp dụng tỉ số đồng dạng.
+- Quên kiểm tra góc vuông trước khi áp dụng các dấu hiệu đặc biệt của tam giác vuông.
+
+## Tóm tắt
+- Tam giác vuông đồng dạng qua góc nhọn, hai cạnh góc vuông, hoặc cạnh huyền và cạnh góc vuông.
+- Tỉ số đồng dạng giúp tính nhanh các độ dài đoạn thẳng chưa biết.
+
+CÂU HỎI
+1. Cho tam giác $ABC$ vuông tại $A$ và tam giác $MNP$ vuông tại $M$ có $\angle B = \angle N$. Phát biểu nào sau đây đúng?
+A. Tam giác $ABC$ đồng dạng với tam giác $PMN$
+B. Tam giác $ABC$ đồng dạng với tam giác $NMP$
+C. Tam giác $ABC$ đồng dạng với tam giác $NPM$
+D. Tam giác $ABC$ đồng dạng với tam giác $MNP$
+2. Cho tam giác $XYZ$ vuông tại $Y$ có $XY = 6$, $YZ = 8$. Tam giác $STV$ vuông tại $T$ có $ST = 3$, $TV = 4$. Tỉ số đồng dạng của tam giác $XYZ$ và tam giác $STV$ là bao nhiêu?
+A. Hai
+B. Một nửa
+C. Bốn phần ba
+D. Ba phần tư
+3. Tam giác $EFG$ vuông tại $E$ có $EF = 9$, cạnh huyền $FG = 15$. Tam giác $HIJ$ vuông tại $H$ có $HI = 3$, cạnh huyền $HJ = 5$. Kết luận nào sau đây chính xác?
+A. Hai tam giác đồng dạng theo trường hợp cạnh huyền và cạnh góc vuông
+B. Hai tam giác đồng dạng theo trường hợp hai cạnh góc vuông
+C. Hai tam giác không đồng dạng vì thiếu số đo góc nhọn
+D. Hai tam giác không đồng dạng vì các tỉ số cạnh huyền không bằng nhau
+4. Cho tam giác $ABC$ vuông tại $A$, $AB \neq AC$, đường cao $AH$. Khẳng định nào sau đây sai khi nói về các tam giác vuông ?
+A. Tam giác $AHB$ đồng dạng với tam giác $CHA$
+B. Tam giác $AHB$ đồng dạng với tam giác $CAB$
+C. Tam giác $AHC$ đồng dạng với tam giác $BAC$
+D. Tam giác $AHB$ đồng dạng với tam giác $AHC$
+5. Tam giác vuông có hai hình chiếu của hai cạnh góc vuông lên cạnh huyền dài $4$ cm và $9$ cm. Đường cao ứng với cạnh huyền dài bao nhiêu?
+A. $13$ cm
+B. $6$ cm
+C. $36$ cm
+D. $6,5$ cm
+6. $\triangle ABC$ vuông tại $A$, $AB=6$, $BC=10$, $AH$ là đường cao. Độ dài $BH$ là bao nhiêu?
+A. $4,8$
+B. $6,4$
+C. $3,6$
+D. $8$
+
+### toan-8-2-lesson-37 (Toán 8: Hình đồng dạng)
+## Mục tiêu
+- Nhận biết được hình đồng dạng trong thực tế xung quanh chúng ta.
+- Hiểu được hai hình đồng dạng là hai hình có hình dạng giống nhau nhưng kích thước có thể khác nhau.
+
+## Kiến thức cần nhớ
+Em thấy hai chiếc lá có hình dáng y hệt nhau nhưng một chiếc to và một chiếc nhỏ hơn phải không. 
+- Hình đồng dạng là những hình có cùng hình dạng nhưng kích thước to nhỏ khác nhau.
+- Phóng to hay thu nhỏ một hình ta sẽ được hình đồng dạng với hình ban đầu.
+- Bản đồ, ảnh phóng to, mô hình thu nhỏ đều là các hình đồng dạng.
+- Nếu một hình bằng hình phóng to hoặc thu nhỏ của hình kia thì hai hình đó đồng dạng với nhau.
+**Hình đồng dạng phối cảnh (hình vị tự).** Cho điểm $O$ và số $k>0$. Với mỗi điểm $A$, lấy $A'$ trên tia $OA$ sao cho $OA'=k\cdot OA$. Hình tạo bởi các điểm $A'$ đồng dạng với hình ban đầu theo tỉ số $k$. Điểm $O$ gọi là tâm, $k$ là tỉ số. Khi $k>1$ ta được hình phóng to, khi $0<k<1$ ta được hình thu nhỏ.
+
+**Cách vẽ phóng, thu một tam giác.**
+- Chọn tâm $O$, nối $O$ với các đỉnh $A,B,C$.
+- Trên các tia $OA,OB,OC$ lấy $A',B',C'$ sao cho $OA'=k\cdot OA$, $OB'=k\cdot OB$, $OC'=k\cdot OC$.
+- Nối $A',B',C'$. Khi đó $A'B'\parallel AB$ và $A'B'=k\cdot AB$.
+
+**Hình đồng dạng trong đời sống.** Bóng của một vật dưới một bóng đèn nhỏ, hình ảnh máy chiếu hắt lên màn là các hình phối cảnh. Thiên nhiên có hoa, lá, vỏ ốc với các phần giống hình dạng nhưng to nhỏ khác nhau. Trong kiến trúc, các cửa sổ, vòm cuốn lặp lại cùng hình dạng. Trong nghệ thuật có hoa văn lặp, bộ búp bê lồng nhau. Công nghệ dùng mô hình thu nhỏ, bản vẽ kĩ thuật theo tỉ lệ.
+
+**Hoạt động dự án.** Sưu tầm hoặc tự quay video 1 đến 2 phút về hình chóp (mái chóp, lều, kim tự tháp mô hình) và các hình đồng dạng phối cảnh trong tự nhiên, kiến trúc. Với mỗi hình, ghi tên, tỉ số ước lượng và giải thích vì sao đồng dạng.
+
+## Ví dụ
+**Ví dụ 1.** Cho hai hình chữ nhật có kích thước lần lượt là $2\text{ cm} \times 4\text{ cm}$ và $4\text{ cm} \times 8\text{ cm}$. Hỏi hai hình này có đồng dạng không.
+Bước 1. So sánh tỉ lệ các cạnh tương ứng là $\frac{4}{2} = 2$ và $\frac{8}{4} = 2$. Do các tỉ lệ bằng nhau và hình dạng giống nhau nên hai hình chữ nhật này là hình đồng dạng.
+**Ví dụ 2.** Vẽ ảnh của $\triangle ABC$ theo tâm $O$, tỉ số $k=2$ với $OA=3$ cm, $AB=4$ cm.
+- Trên tia $OA$ lấy $A'$ sao cho $OA'=2\cdot3=6$ cm; làm tương tự cho $B'$ và $C'$.
+- $A'B'=2\cdot4=8$ cm và $A'B'\parallel AB$. Các góc không đổi, nên $\triangle A'B'C'$ đồng dạng với $\triangle ABC$ theo tỉ số $2$.
+**Ví dụ 3.** Hai hình chữ nhật $2\times4$ cm và $3\times5$ cm có đồng dạng không?
+- $\frac32=1,5$ còn $\frac54=1,25$. Hai tỉ số khác nhau nên không đồng dạng, dù cùng là hình chữ nhật.
+**Ví dụ 4.** Một mô hình toà nhà có tỉ lệ $1:50$. Toà nhà thật cao $30$ m. Mô hình cao bao nhiêu?
+- $30:50=0,6$ m $=60$ cm.
+
+## Dễ nhầm
+- Nhầm lẫn giữa hình bằng nhau và hình đồng dạng. Hình bằng nhau vừa giống hình dạng vừa bằng kích thước, còn hình đồng dạng chỉ cần giống hình dạng.
+
+## Tóm tắt
+- Hình đồng dạng có cùng hình dạng nhưng khác kích thước.
+- Phóng to hoặc thu nhỏ cho ta hình đồng dạng.
+
+CÂU HỎI
+1. Trong các khẳng định sau về hình đồng dạng, khẳng định nào đúng nhất?
+A. Hai hình đồng dạng là hai hình có diện tích luôn luôn bằng nhau.
+B. Hai hình đồng dạng là hai hình có chu vi luôn bằng nhau.
+C. Hai hình đồng dạng là hai hình có cùng hình dạng nhưng kích thước khác nhau.
+D. Hai hình đồng dạng là hai hình có kích thước bằng nhau nhưng khác hình dạng.
+2. Cặp hình nào sau đây thường là hình đồng dạng phối cảnh trong thực tế?
+A. Một chiếc lá bàng thật và một chiếc lá bàng vẽ phóng to trên giấy.
+B. Một hình vuông cạnh $3\text{ cm}$ và một hình chữ nhật kích thước $3\text{ cm} \times 4\text{ cm}$.
+C. Một hình tròn bán kính $2\text{ cm}$ và một hình vuông cạnh $2\text{ cm}$.
+D. Một tam giác đều cạnh $5\text{ cm}$ và một hình tròn bán kính $5\text{ cm}$.
+3. Nếu thu nhỏ một tấm ảnh hình chữ nhật kích thước $6\text{ cm} \times 9\text{ cm}$ theo tỉ lệ $\frac{1}{3}$, ta được tấm ảnh mới có kích thước là bao nhiêu?
+A. $3\text{ cm} \times 4.5\text{ cm}$
+B. $2\text{ cm} \times 3\text{ cm}$
+C. $18\text{ cm} \times 27\text{ cm}$
+D. $3\text{ cm} \times 6\text{ cm}$
+4. Phát biểu nào sau đây là sai khi nói về các hình đồng dạng?
+A. Bản đồ địa lý tỉ lệ khác nhau của một tỉnh là các hình đồng dạng.
+B. Hai hình vuông bất kỳ luôn là hai hình đồng dạng với nhau.
+C. Hai hình tròn bất kỳ luôn là hai hình đồng dạng với nhau.
+D. Hai hình chữ nhật bất kỳ luôn là hai hình đồng dạng với nhau.
+5. Vị tự tâm $O$ tỉ số $k=3$ biến điểm $A$ với $OA=2$ cm thành $A'$. Độ dài $OA'$ là bao nhiêu?
+A. $\dfrac23$ cm
+B. $6$ cm
+C. $5$ cm
+D. $1$ cm
+6. Mô hình toà nhà tỉ lệ $1:50$, toà nhà thật cao $30$ m. Chiều cao mô hình là bao nhiêu?
+A. $15$ cm
+B. $600$ cm
+C. $60$ cm
+D. $6$ cm

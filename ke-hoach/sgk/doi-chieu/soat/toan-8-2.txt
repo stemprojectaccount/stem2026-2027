@@ -1,0 +1,898 @@
+### toan-8-1-lesson-17 (Toán 8: Tính chất đường phân giác của tam giác)
+## Mục tiêu
+- Viết tỉ lệ thức liên hệ hai cạnh kề một góc với hai đoạn do phân giác tạo ra.
+- Tính độ dài khi biết tổng hoặc một trong hai đoạn trên cạnh đối diện.
+
+## Kiến thức cần nhớ
+Trong tam giác $ABC$, tia phân giác của góc $BAC$ cắt $BC$ tại $D$. Ta biết $\widehat{BAD}=\widehat{DAC}$. Liệu hai đoạn $BD$ và $DC$ cũng bằng nhau?
+
+**Định lí đường phân giác** cho biết $\frac{BD}{DC}=\frac{AB}{AC}$. Hãy ghép đoạn có đầu mút $B$ với cạnh $AB$, đoạn có đầu mút $C$ với cạnh $AC$. Nếu $AB$ ngắn hơn $AC$ thì $BD$ cũng ngắn hơn $DC$. Hai đoạn chỉ bằng nhau khi $AB=AC$.
+
+Có thể giải thích định lí bằng hình minh họa. Qua $B$ kẻ đường song song với $AD$, cắt đường thẳng $AC$ tại $E$ ở phía ngoài đoạn $AC$ về phía $A$.
+
+- Từ các góc tạo bởi hai đường song song, $\widehat{ABE}=\widehat{BAD}$ và $\widehat{BEA}=\widehat{DAC}$. Vì $AD$ là phân giác nên tam giác $ABE$ cân, $AE=AB$.
+- Trong tam giác $CBE$, do $AD\parallel BE$, định lí Thalès cho $\frac{BD}{DC}=\frac{AE}{AC}$. Thay $AE$ bằng $AB$ được điều cần chứng minh.
+**Dạng dùng tổng.** Vì $BD+DC=BC$ nên từ $\frac{BD}{DC}=\frac{AB}{AC}$ ta suy ra $\frac{BD}{BC}=\frac{AB}{AB+AC}$ và $\frac{DC}{BC}=\frac{AC}{AB+AC}$. Dạng này giúp tính ngay từng đoạn khi biết ba cạnh.
+
+**Liên hệ diện tích.** Tam giác $ABD$ và $ACD$ có chung chiều cao hạ từ $A$ nên $\frac{S_{ABD}}{S_{ACD}}=\frac{BD}{DC}=\frac{AB}{AC}$.
+
+**Lưu ý khi làm bài.**
+- Chỉ dùng định lí cho phân giác của góc ở đỉnh $A$ và cắt cạnh đối diện $BC$.
+- Đoạn gần cạnh nào thì tỉ lệ với cạnh đó: $BD$ ứng với $AB$.
+- Thử lại bằng cách kiểm tra $BD+DC=BC$.
+
+## Ví dụ
+**Ví dụ 1.** Cho $AB=6$ cm, $AC=9$ cm và $BD=4$ cm. Tính $DC$.
+
+- Theo tính chất phân giác, $\frac4{DC}=\frac69=\frac23$ khi dùng cùng đơn vị xentimét.
+- Nhân chéo được $2DC=12$, suy ra $DC=6$ cm.
+
+**Ví dụ 2.** Cho $AB=10$ cm, $AC=15$ cm và $BC=20$ cm. Tính $BD,DC$.
+
+- Ta có $BD:DC=10:15=2:3$. Cả cạnh $BC$ gồm $2+3=5$ phần bằng nhau.
+- Mỗi phần dài $20:5=4$ cm. Vậy $BD=8$ cm và $DC=12$ cm. Tổng đúng bằng 20 cm.
+**Ví dụ 3.** Tam giác $ABC$ vuông tại $A$ có $AB=6$ cm, $AC=8$ cm, phân giác $AD$. Tính $BD$ và $DC$.
+- Tính $BC=\sqrt{36+64}=10$ cm.
+- Ta có $BD:DC=6:8=3:4$. Vậy $BD=\frac{3}{7}\cdot10=\frac{30}7$ cm và $DC=\frac47\cdot10=\frac{40}7$ cm.
+- Kiểm tra: $\frac{30}7+\frac{40}7=10$. Đúng.
+
+## Dễ nhầm
+- Không đảo riêng một vế của tỉ lệ thức.
+- Nếu đề cho $BC$, phải dùng $BD+DC=BC$ thay vì coi $BC$ là một trong hai đoạn.
+
+## Tóm tắt
+- Phân giác chia đôi góc ở đỉnh.
+- Hai đoạn trên cạnh đối diện tỉ lệ với hai cạnh kề tương ứng.
+- Dùng tổng số phần khi biết cả cạnh đối diện.
+
+CÂU HỎI
+1. Với $AD$ là phân giác trong của tam giác $ABC$, tỉ số $\frac{BD}{DC}$ bằng gì?
+A. $\frac{AC}{AB}$
+B. $\frac{AB}{AC}$
+C. $\frac{AB}{BC}$
+D. $\frac{AD}{AC}$
+2. Nếu $AB=AC$ và $BC=14$ cm thì $BD$ bằng bao nhiêu?
+A. 14 cm
+B. 28 cm
+C. 3,5 cm
+D. 7 cm
+3. Nếu $AB:AC=3:4$ và $BC=21$ cm thì $DC$ bằng bao nhiêu?
+A. 12 cm
+B. 9 cm
+C. 7 cm
+D. 15 cm
+4. Nếu $BD>DC$ thì kết luận nào đúng?
+A. $AB=AC$
+B. $AB<AC$
+C. $AB>AC$
+D. $AD=BC$
+5. Tam giác $ABC$ vuông tại $A$ có $AB=6$ cm, $AC=8$ cm, $AD$ là phân giác. Độ dài $BD$ bằng bao nhiêu?
+A. $5$ cm
+B. $\frac{30}7$ cm
+C. $4$ cm
+D. $6$ cm
+6. Tam giác $ABC$ có $AB=5$, $AC=7$, $AD$ là phân giác. Tỉ số diện tích $\frac{S_{ABD}}{S_{ACD}}$ bằng bao nhiêu?
+A. $\frac75$
+B. $\frac{25}{49}$
+C. $\frac57$
+D. $1$
+
+### toan-8-1-lesson-18 (Toán 8: Thu thập và phân loại dữ liệu)
+## Mục tiêu
+- Chọn cách thu thập trực tiếp hoặc gián tiếp phù hợp với câu hỏi.
+- Phân biệt số liệu rời rạc, số liệu liên tục và dữ liệu phân loại.
+- Nhận xét tính đại diện của nhóm khảo sát.
+
+## Kiến thức cần nhớ
+Muốn biết thời gian học sinh chờ ở quầy mượn sách, em có thể bấm giờ từng lượt. Muốn biết số lượt mượn của năm trước, em có thể xin xem bảng tổng hợp của thư viện. Cách thứ nhất tạo dữ liệu mới cho khảo sát, còn cách thứ hai dùng dữ liệu có sẵn.
+
+**Thu thập trực tiếp** gồm quan sát, đo đạc, làm thí nghiệm, phỏng vấn hoặc phát bảng hỏi. **Thu thập gián tiếp** là lấy thông tin từ nguồn có sẵn như báo cáo, sách, trang thống kê. Khi dùng nguồn có sẵn, ghi lại nguồn, thời điểm và đơn vị.
+
+Xét ý nghĩa của từng mục dữ liệu trước khi phân loại.
+
+- Dữ liệu dạng tên hoặc mức đánh giá dùng để phân nhóm, chẳng hạn loại sách hoặc mức hài lòng.
+- **Số liệu rời rạc** nhận các giá trị tách biệt, chẳng hạn số sách mỗi bạn mượn. Không thể mượn 2,4 cuốn sách nguyên vẹn.
+- **Số liệu liên tục** có thể nhận mọi giá trị trong một khoảng, chẳng hạn thời gian chờ. Dụng cụ có thể làm tròn kết quả đo nhưng đại lượng vẫn liên tục.
+**Kiểm tra tính hợp lí của dữ liệu.** Trước khi dùng một bộ số liệu, hãy tự hỏi:
+- Các phần có cộng lại đúng bằng tổng không? Nếu mỗi người chỉ chọn một đáp án thì các phần trăm phải cộng thành $100\%$, và số người ở các nhóm phải cộng thành tổng số người khảo sát.
+- Mỗi giá trị có nằm trong khoảng có thể không? Điểm kiểm tra không thể lớn hơn 10, số người không thể là số âm hay số thập phân.
+- Đơn vị và thời điểm có thống nhất không? Không so sánh trực tiếp số liệu "nghìn đồng" với "triệu đồng".
+- Nhóm khảo sát có đủ lớn và đại diện cho toàn thể không? Kết luận từ vài người quen thường không đáng tin.
+- Số liệu có khớp với nguồn khác hoặc với kinh nghiệm thực tế không?
+
+## Ví dụ
+**Ví dụ 1.** Một bảng ghi mã phiếu 032, số sách mượn 2, thời gian chờ 3 phút. Phân loại ba trường.
+
+- Mã 032 chỉ dùng nhận diện phiếu. Số sách là kết quả đếm nên rời rạc.
+- Thời gian chờ là đại lượng liên tục. Con số 3 phút có thể là kết quả đã làm tròn từ 2 phút 58 giây.
+
+**Ví dụ 2.** Lớp muốn biết thời gian chờ điển hình của học sinh toàn trường. Một nhóm chỉ đo vào giờ ra chơi sáng thứ Hai. Cách này có hạn chế gì?
+
+- Lượt đo tập trung ở một thời điểm, có thể bỏ qua lúc quầy ít đông hoặc đông hơn.
+- Chọn nhiều ngày, nhiều khung giờ và các khối lớp, dùng cùng quy ước bắt đầu và kết thúc đo. Cách này giúp dữ liệu có tính đại diện hơn.
+**Ví dụ 3.** Lớp 8A có 40 học sinh. Bảng tổng kết ghi: giỏi 12 em, khá 18 em, đạt 8 em, chưa đạt 4 em. Số liệu này có hợp lí không?
+- Cộng các nhóm: $12+18+8+4=42$.
+- Tổng này lớn hơn sĩ số 40 em, trong khi mỗi em chỉ thuộc một loại. Vậy số liệu không hợp lí, cần kiểm tra lại.
+**Ví dụ 4.** Một quảng cáo nói: "95% khách hàng hài lòng". Biết khảo sát chỉ hỏi 20 người đang mua hàng tại cửa hàng đó. Có nên tin kết luận này không?
+- Với 20 người, 95% tức là 19 người. Mẫu quá nhỏ.
+- Những người được hỏi chỉ là khách đang ở cửa hàng, có thể thiên về hài lòng. Mẫu này chưa đại diện cho mọi khách hàng, nên chưa đủ căn cứ để tin hoàn toàn.
+
+## Dễ nhầm
+- Dữ liệu thu qua bảng hỏi trực tuyến do chính nhóm thiết kế vẫn là trực tiếp.
+- Không dựa riêng vào việc có dấu phẩy thập phân để phân loại số liệu.
+
+## Tóm tắt
+- Phân biệt tự thu thập với dùng nguồn có sẵn.
+- Xét các giá trị mà đại lượng có thể nhận.
+- Kiểm tra nhóm khảo sát có phản ánh đối tượng cần tìm hiểu không.
+
+CÂU HỎI
+1. Dữ liệu nào rời rạc?
+A. Chiều dài bàn
+B. Thời gian đọc
+C. Số bàn trong lớp
+D. Nhiệt độ phòng
+2. Trường hợp nào là thu thập gián tiếp?
+A. Tra báo cáo đã công bố của thư viện
+B. Tự đo thời gian
+C. Phỏng vấn bạn đọc
+D. Tự đếm lượt vào cửa
+3. Đại lượng nào liên tục dù được ghi tròn đến đơn vị?
+A. Số lớp
+B. Số ghế
+C. Số phiếu
+D. Chiều dài sân theo mét
+4. Mã tủ 108 cho biết điều gì?
+A. Khối lượng tủ
+B. Tủ được nhận diện bằng nhãn 108
+C. Số đồ vật trong tủ
+D. Chiều cao tủ
+5. Một khảo sát mà mỗi bạn chỉ chọn một môn yêu thích cho kết quả: Toán $40\%$, Văn $35\%$, Anh $30\%$. Nhận xét nào đúng?
+A. Số liệu hợp lí vì có ba môn
+B. Số liệu không hợp lí vì tổng là $105\%$ lớn hơn $100\%$
+C. Số liệu hợp lí vì Toán lớn nhất
+D. Số liệu không hợp lí vì Anh nhỏ nhất
+6. Quảng cáo ghi "$95\%$ khách hài lòng" nhưng chỉ khảo sát $20$ khách quen của cửa hàng. Vì sao kết luận chưa đáng tin?
+A. Vì $95\%$ là số quá lớn
+B. Vì khảo sát phải đúng 100 người
+C. Vì mẫu nhỏ và chưa đại diện cho mọi khách hàng
+D. Vì quảng cáo luôn sai
+
+### toan-8-1-lesson-19 (Toán 8: Biểu diễn dữ liệu bằng bảng, biểu đồ)
+## Mục tiêu
+- Biết cách đọc và lập bảng thống kê, biểu đồ tranh, biểu đồ cột để biểu diễn dữ liệu.
+- Rèn luyện kỹ năng phân tích các thông tin từ bảng và biểu đồ đã cho.
+
+## Kiến thức cần nhớ
+Để hiểu rõ các số liệu thu được, em thường dùng bảng thống kê, biểu đồ tranh hoặc biểu đồ cột để biểu diễn dữ liệu một cách trực quan và dễ nhìn.
+- Bảng thống kê: Sắp xếp dữ liệu theo hàng và cột giúp em dễ dàng so sánh các số liệu với nhau.
+- Biểu đồ tranh: Dùng các hình ảnh hoặc biểu tượng để thể hiện số liệu của từng đối tượng.
+- Biểu đồ cột: Dùng các cột có chiều cao tỉ lệ với số liệu để so sánh độ lớn giữa các đối tượng khác nhau.
+**Chọn loại biểu đồ nào cho phù hợp.**
+- Biểu đồ cột: so sánh độ lớn giữa các đối tượng rời nhau.
+- Biểu đồ cột kép: so sánh hai nhóm (hai lớp, hai năm) trên cùng các đối tượng.
+- Biểu đồ quạt tròn: cho thấy tỉ lệ mỗi phần trong một tổng. Toàn bộ hình tròn là $100\%$, ứng với góc $360^\circ$.
+- Biểu đồ đoạn thẳng: theo dõi một đại lượng thay đổi theo thời gian, nhìn được xu hướng tăng, giảm.
+
+**Chuyển dữ liệu giữa các dạng.**
+- Bảng sang biểu đồ cột: chọn thang chia trên trục đứng, vẽ mỗi cột cao tương ứng với số liệu.
+- Cột sang quạt tròn: tính tỉ lệ phần trăm bằng $\frac{\text{giá trị}}{\text{tổng}}\cdot100\%$, rồi góc ở tâm bằng $\frac{\text{giá trị}}{\text{tổng}}\cdot360^\circ$.
+
+**Phát hiện số liệu chưa chính xác.** Kiểm tra tổng các phần có bằng tổng thể không, các phần trăm có cộng thành $100\%$ không, và số liệu trong bảng có khớp với biểu đồ không.
+
+**Dùng phần mềm Excel hoặc Google Sheets.**
+- Bước 1: nhập bảng dữ liệu, dòng đầu ghi tên các nhóm.
+- Bước 2: bôi đen vùng dữ liệu, chọn Insert (Chèn), rồi Chart (Biểu đồ).
+- Bước 3: chọn loại biểu đồ cột, quạt tròn hoặc đường (đoạn thẳng), sau đó đặt tên biểu đồ và ghi chú trục.
+
+## Ví dụ
+**Ví dụ 1.** Lớp em có số học sinh giỏi các môn như sau: Toán là $12$ em, Văn là $10$ em, Anh là $15$ em. Hãy biểu diễn số liệu này bằng bảng thống kê.
+Bước 1. Kẻ bảng gồm hai hàng: hàng trên ghi tên môn học, hàng dưới ghi số học sinh giỏi tương ứng.
+Bước 2. Điền các số liệu đã cho vào các ô thích hợp trong bảng để hoàn thành.
+**Ví dụ 2.** Bảng số học sinh chọn môn thể thao ở lớp 40 em: bóng đá 20, bóng rổ 10, cầu lông 6, bơi lội 4. Chuyển sang biểu đồ quạt tròn.
+- Tính tỉ lệ: $\frac{20}{40}=50\%$, $\frac{10}{40}=25\%$, $\frac6{40}=15\%$, $\frac4{40}=10\%$. Tổng là $100\%$.
+- Tính góc ở tâm: $180^\circ$, $90^\circ$, $54^\circ$ và $36^\circ$. Tổng $180+90+54+36=360$.
+**Ví dụ 3.** Số học sinh giỏi của hai lớp trong bốn tuần: lớp 8A là 5, 7, 6, 9; lớp 8B là 4, 6, 8, 7. Chọn biểu đồ và so sánh.
+- Cột kép: mỗi tuần vẽ hai cột cạnh nhau, dễ so sánh hai lớp trong cùng tuần.
+- Đoạn thẳng: vẽ hai đường nối các điểm theo tuần, nhìn rõ xu hướng. Nhược điểm của cột kép là khó thấy xu hướng; nhược điểm của đoạn thẳng là ít hợp để so sánh nhiều nhóm rời nhau. Quạt tròn không phù hợp vì dữ liệu không phải là các phần của một tổng.
+**Ví dụ 4.** Khảo sát 50 học sinh cách đến trường: đi bộ 18, xe đạp 22, xe buýt 14. Số liệu có hợp lí không?
+- Cộng: $18+22+14=54$, lớn hơn 50. Nếu mỗi em chỉ đi một cách thì số liệu không chính xác, cần kiểm tra lại.
+
+## Dễ nhầm
+- Quên không ghi chú thích về giá trị của mỗi hình ảnh trong biểu đồ tranh.
+- Vẽ các cột trong biểu đồ cột không đúng tỉ lệ với số liệu thực tế.
+
+## Tóm tắt
+- Bảng và biểu đồ giúp em trình bày dữ liệu gọn gàng và dễ hiểu.
+- Cần chọn đúng loại biểu đồ phù hợp với từng dạng số liệu thực tế.
+
+CÂU HỎI
+1. Khi em muốn so sánh nhanh số lượng học sinh tham gia các câu lạc bộ khác nhau của trường, em nên dùng loại biểu đồ nào?
+A. Biểu đồ đoạn thẳng
+B. Biểu đồ hình quạt
+C. Biểu đồ cột
+D. Biểu đồ tranh vẽ
+2. Bảng thống kê số lượng cây xanh trồng được của các lớp gồm các thông tin gì?
+A. Tên lớp và số lượng cây xanh tương ứng
+B. Chiều cao của cây và tên học sinh trồng
+C. Thời gian trong ngày và địa điểm trồng
+D. Tên dụng cụ và số lượng phân bón
+3. Trong một biểu đồ tranh, nếu một biểu tượng ngôi sao đại diện cho $5$ học sinh, thì $4$ ngôi sao biểu diễn số học sinh là bao nhiêu?
+A. $10$ học sinh
+B. $15$ học sinh
+C. $25$ học sinh
+D. $20$ học sinh
+4. Dữ liệu về số lượng sách trong thư viện được sắp xếp theo từng tháng trong năm thì phù hợp để biểu diễn bằng cách nào nhất?
+A. Chỉ dùng văn bản mô tả dài
+B. Dùng bảng thống kê hoặc biểu đồ
+C. Chỉ dùng các con số viết rời rạc
+D. Chỉ vẽ hình ảnh minh họa tự do
+5. Trong biểu đồ quạt tròn, nhóm chiếm $15\%$ có góc ở tâm là bao nhiêu độ?
+A. $15^\circ$
+B. $54^\circ$
+C. $90^\circ$
+D. $150^\circ$
+6. Khảo sát 50 học sinh, mỗi em đi đến trường bằng một cách: đi bộ 18, xe đạp 22, xe buýt 14. Nhận xét nào đúng?
+A. Số liệu đúng vì có ba cách đi
+B. Số liệu đúng vì $22$ lớn nhất
+C. Số liệu không hợp lí vì tổng $54$ khác $50$
+D. Số liệu không hợp lí vì xe buýt ít nhất
+
+### toan-8-1-lesson-20 (Toán 8: Phân tích số liệu thống kê dựa vào biểu đồ)
+## Mục tiêu
+- Biết cách đọc và phân tích số liệu thống kê từ các loại biểu đồ quen thuộc.
+- Vận dụng biểu đồ để giải quyết các bài toán thực tế đơn giản.
+
+## Kiến thức cần nhớ
+Em cùng quan sát một biểu đồ cột biểu diễn số học sinh giỏi của các lớp khối tám để thấy cách khai thác thông tin nhanh chóng nhé. Khi phân tích biểu đồ thống kê, em cần chú ý đọc tên biểu đồ, tên các trục số liệu, đơn vị tính và các chú thích đi kèm để hiểu đúng ý nghĩa của dữ liệu. Nhờ đó, em dễ dàng so sánh các đại lượng, nhận ra xu hướng tăng giảm hoặc tìm ra giá trị lớn nhất, nhỏ nhất trong bảng. Chẳng hạn, nhìn vào chiều cao của cột, em biết ngay lớp nào có nhiều học sinh giỏi nhất mà không cần đếm từng số liệu trong bảng dữ liệu gốc. Việc đọc biểu đồ đòi hỏi sự cẩn thận để tránh nhầm lẫn giữa các mốc thời gian hoặc các đối tượng được biểu diễn. Em cũng có thể dựa vào số liệu trên biểu đồ để tính toán tổng số, tỉ lệ phần trăm hoặc đưa ra những dự đoán hợp lý cho các trường hợp tương tự trong đời sống hằng ngày.
+**Đọc từng loại biểu đồ.**
+- Biểu đồ cột: so sánh chiều cao các cột để biết nhóm lớn nhất, nhỏ nhất và chênh lệch giữa các nhóm.
+- Biểu đồ cột kép: so sánh hai nhóm trong cùng một mốc, sau đó so sánh cả chuỗi để xem nhóm nào ổn định hơn.
+- Biểu đồ đoạn thẳng: đoạn đi lên là tăng, đi xuống là giảm, đoạn càng dốc thì thay đổi càng nhanh.
+- Biểu đồ quạt tròn: đọc phần trăm của từng phần. Muốn biết số lượng, lấy tổng nhân với tỉ lệ phần trăm.
+
+**Các phép tính thường dùng.**
+- Tổng: cộng các giá trị cần xét.
+- Chênh lệch: lấy giá trị lớn trừ giá trị nhỏ cùng đơn vị.
+- Trung bình: tổng các giá trị chia cho số giá trị.
+- Tỉ lệ: $\frac{\text{phần}}{\text{tổng}}\cdot100\%$.
+
+**Nhận xét xu hướng.** Nêu cụ thể: tăng hay giảm, từ mốc nào đến mốc nào, mức chênh bao nhiêu. Dự đoán chỉ nên coi là gợi ý, không phải kết quả chắc chắn.
+
+## Ví dụ
+**Ví dụ 1.** Cho biểu đồ cột biểu diễn số lượng sách bán được trong bốn tháng của một cửa hàng, với tháng Một là $120$ quyển, tháng Hai là $150$ quyển, tháng Ba là $100$ quyển và tháng Tư là $200$ quyển. Hãy tìm tháng bán được nhiều sách nhất.
+Bước 1. Quan sát chiều cao các cột tương ứng với bốn tháng để tìm cột cao nhất.
+Bước 2. Nhận thấy cột tháng Tư có độ cao lớn nhất với giá trị $200$ quyển, vậy tháng Tư bán được nhiều sách nhất.
+**Ví dụ 2.** Biểu đồ quạt tròn cho biết môn thể thao ưa thích của 40 học sinh: bóng đá $50\%$, bóng rổ $25\%$, cầu lông $15\%$, bơi lội $10\%$. Tính số học sinh thích bóng đá và chênh lệch giữa bóng đá với cầu lông.
+- Bóng đá: $40\cdot50\%=20$ em.
+- Cầu lông: $40\cdot15\%=6$ em.
+- Chênh lệch: $20-6=14$ em.
+**Ví dụ 3.** Biểu đồ đoạn thẳng cho số khách của một quán theo năm tháng liên tiếp: 200, 240, 220, 300, 360. Nhận xét xu hướng và tính số khách trung bình.
+- Thay đổi qua từng tháng: $+40$, $-20$, $+80$, $+60$. Số khách tăng ở ba trong bốn lần, tăng mạnh nhất ở tháng thứ tư.
+- Trung bình: $\frac{200+240+220+300+360}5=\frac{1320}5=264$ khách mỗi tháng.
+**Ví dụ 4.** Biểu đồ cột kép số học sinh giỏi theo bốn tháng: lớp 8A là 10, 12, 15, 18; lớp 8B là 12, 14, 13, 17. Tìm tổng và so sánh.
+- Tổng của 8A là $10+12+15+18=55$, tổng của 8B là $12+14+13+17=56$.
+- Tháng thứ ba, 8A hơn 8B là $15-13=2$ em. Lớp 8A tăng đều, lớp 8B giảm ở tháng thứ ba.
+
+## Dễ nhầm
+- Nhầm lẫn đơn vị đo trên trục tung dẫn đến đọc sai giá trị thực tế của dữ liệu.
+- Quên xem chú thích màu sắc khi biểu đồ có nhiều đối tượng so sánh trên cùng một hình.
+
+## Tóm tắt
+- Đọc kỹ tên biểu đồ, trục số liệu và chú thích trước khi phân tích.
+- So sánh chiều cao cột hoặc độ lớn của các phần biểu đồ để rút ra kết luận chính xác.
+
+CÂU HỎI
+1. Nhìn vào biểu đồ cột biểu diễn số điểm mười của bốn bạn An, Bình, Châu, Dung lần lượt là $10$, $15$, $8$, $12$. Ai là người đạt số điểm mười ít nhất?
+A. Bạn An đạt được tổng số mười điểm.
+B. Bạn Châu đạt được tổng số tám điểm.
+C. Bạn Dung đạt được tổng số mười hai điểm.
+D. Bạn Bình đạt được tổng số mười lăm điểm.
+2. Cho biểu đồ đoạn thẳng biểu diễn nhiệt độ lúc trưa của bốn ngày trong tuần là $30^\circ\text{C}$, $32^\circ\text{C}$, $28^\circ\text{C}$, $35^\circ\text{C}$. Ngày có nhiệt độ cao nhất là ngày nào?
+A. Ngày thứ nhất có nhiệt độ thấp nhất.
+B. Ngày thứ tư có nhiệt độ cao nhất.
+C. Ngày thứ ba có nhiệt độ bằng ngày hai.
+D. Ngày thứ hai có nhiệt độ bằng ba lươi độ.
+3. Một biểu đồ hình quạt tròn cho biết tỉ lệ các môn thể thao yêu thích của học sinh gồm bóng đá $50\%$, bóng rổ $25\%$, cầu lông $15\%$, bơi lội $10\%$. Môn nào được yêu thích thứ hai?
+A. Môn bóng đá chiếm tỉ lệ lớn nhất.
+B. Môn bóng rổ được yêu thích thứ hai.
+C. Môn bơi lội có tỉ lệ thấp nhất.
+D. Môn cầu lông nhiều hơn bơi lội.
+4. Biểu đồ tranh vẽ số cây trồng được của bốn lớp với quy ước mỗi hình cây ứng với $10$ cây. Lớp 8A có $5$ hình cây, lớp 8B có $3$ hình cây. Tổng số cây hai lớp trồng được là bao nhiêu?
+A. Lớp 8A trồng được tổng cộng năm mươi cây.
+B. Lớp 8B trồng được tổng cộng ba mươi cây.
+C. Tổng số cây hai lớp là tám mươi cây.
+D. Tổng số cây hai lớp là hai mươi cây.
+5. Biểu đồ quạt tròn cho biết $15\%$ trong tổng số $40$ học sinh thích cầu lông. Có bao nhiêu học sinh thích cầu lông?
+A. $15$
+B. $8$
+C. $60$
+D. $6$
+6. Số khách của một quán trong năm tháng là 200, 240, 220, 300, 360. Số khách trung bình mỗi tháng là bao nhiêu?
+A. $264$
+B. $250$
+C. $300$
+D. $1320$
+
+### toan-8-1-item-035 (Toán 8: Công thức lãi kép)
+## Mục tiêu
+- Hiểu được công thức tính lãi kép trong thực tế.
+- Vận dụng được công thức để giải các bài toán tài chính đơn giản.
+
+## Kiến thức cần nhớ
+Em muốn gửi một khoản tiền tiết kiệm vào ngân hàng để mua chiếc xe đạp mới, vậy số tiền nhận được sau nhiều năm sẽ tính thế nào? Lãi kép là hình thức tiền lãi của kỳ hạn trước nếu em không rút ra thì sẽ được gộp vào vốn để tính lãi cho kỳ hạn tiếp theo. Công thức tính tổng số tiền $A$ nhận được sau $n$ kì hạn là $A = P(1 + r)^n$. Trong đó, $P$ là số tiền gửi ban đầu, $r$ là lãi suất một kì hạn tính theo phần trăm, và $n$ là số kì hạn gửi.
+**Tìm vốn hoặc lãi suất để đạt mục tiêu.** Từ $A=P(1+r)^n$ ta suy ra hai cách làm ngược.
+- Tìm số tiền gửi ban đầu: $P=\dfrac{A}{(1+r)^n}$. Đây là số vốn cần có để sau $n$ kì hạn đạt số tiền mục tiêu $A$.
+- Tìm lãi suất: tính $(1+r)^n=\dfrac AP$, rồi tìm $1+r$ và suy ra $r$.
+
+**Lập kế hoạch chi tiêu cá nhân.** Ghi tổng khoản thu mỗi tháng (tiền tiêu vặt, tiền mừng). Chia các khoản chi thành nhóm: ăn uống, học tập, giải trí, tiết kiệm. Tính tỉ lệ phần trăm từng nhóm bằng $\dfrac{\text{khoản}}{\text{tổng thu}}\cdot100\%$; tổng các tỉ lệ phải bằng $100\%$. Nên dành một khoản cố định cho tiết kiệm trước khi tiêu.
+
+**Đọc bản sao kê.** Bản sao kê ghi ngày, nội dung, khoản tiền vào (cộng), khoản tiền ra (trừ) và số dư. Số dư cuối kì bằng số dư đầu kì cộng các khoản vào, trừ các khoản ra.
+
+**Chọn hình thức thanh toán.** Tiền mặt dễ dùng nhưng khó theo dõi và dễ thất lạc. Thẻ hoặc ví điện tử tiện, có lịch sử giao dịch, nhưng phải giữ kín mã PIN, mã OTP. Chuyển khoản phù hợp với khoản lớn và để lại chứng từ.
+
+## Ví dụ
+**Ví dụ 1.** Em gửi vào ngân hàng $10.000.000$ đồng với lãi suất kép $5\%$ một năm và để trong $2$ năm. Tính tổng số tiền em nhận được.
+Bước 1. Xác định các đại lượng gồm $P = 10.000.000$, $r = 5\% = 0,05$ và $n = 2$.
+Bước 2. Thay số vào công thức $A = 10.000.000(1 + 0,05)^2 = 10.000.000 \times 1,1025 = 11.025.000$ đồng.
+**Ví dụ 2.** Muốn có $12.100.000$ đồng sau $2$ năm, gửi lãi kép $10\%$ một năm. Cần gửi ban đầu bao nhiêu?
+- Ta có $(1+0,1)^2=1,21$. Vậy $P=\dfrac{12.100.000}{1,21}=10.000.000$ đồng.
+- Kiểm tra: $10.000.000\cdot1,21=12.100.000$.
+**Ví dụ 3.** Gửi $8.000.000$ đồng, sau $2$ năm nhận $8.820.000$ đồng theo lãi kép. Tìm lãi suất mỗi năm.
+- $(1+r)^2=\dfrac{8.820.000}{8.000.000}=1,1025$, nên $1+r=1,05$ vì $1,05^2=1,1025$.
+- Vậy $r=0,05=5\%$ một năm.
+**Ví dụ 4.** Bạn Nam có $600.000$ đồng mỗi tháng. Kế hoạch: ăn uống $240.000$, sách vở $90.000$, giải trí $90.000$, tiết kiệm $180.000$.
+- Tỉ lệ: $40\%$, $15\%$, $15\%$, $30\%$. Tổng $100\%$.
+- Mỗi năm tiết kiệm $180.000\cdot12=2.160.000$ đồng.
+**Ví dụ 5.** Bản sao kê (số liệu giả định): số dư đầu kì $500.000$; ngày 3 nhận $+300.000$; ngày 8 trả tiền ăn bằng thẻ $-45.000$; ngày 15 mua sách chuyển khoản $-120.000$; ngày 20 nhận $+100.000$.
+- Số dư cuối kì: $500.000+300.000-45.000-120.000+100.000=735.000$ đồng.
+
+## Dễ nhầm
+- Nhầm lẫn giữa lãi đơn và lãi kép, quên không cộng $1$ với lãi suất $r$ trong ngoặc.
+
+## Tóm tắt
+- Lãi kép là tiền lãi được gộp vào vốn để tiếp tục sinh lời.
+- Công thức tổng số tiền là $A = P(1 + r)^n$.
+
+CÂU HỎI
+1. Bạn An gửi $5.000.000$ đồng với lãi suất kép $6\%$ mỗi năm trong $2$ năm thì nhận được số tiền cả gốc lẫn lãi là bao nhiêu?
+A. $5.600.000$ đồng
+B. $5.618.000$ đồng
+C. $5.300.000$ đồng
+D. $5.500.000$ đồng
+2. Trong công thức tính lãi kép $A = P(1 + r)^n$, đại lượng $P$ biểu thị cho điều gì?
+A. Số kì hạn gửi tiền tiết kiệm
+B. Lãi suất của mỗi kì hạn gửi
+C. Số tiền gửi ban đầu
+D. Tổng số tiền nhận được sau $n$ kì hạn
+3. Nếu em gửi tiết kiệm $2.000.000$ đồng với lãi suất kép $10\%$ một năm trong $1$ năm thì số tiền thu được là bao nhiêu?
+A. $2.200.000$ đồng
+B. $2.020.000$ đồng
+C. $2.400.000$ đồng
+D. $2.100.000$ đồng
+4. Đại lượng $n$ trong công thức lãi kép $A = P(1 + r)^n$ có ý nghĩa là gì?
+A. Lãi suất tính theo phần trăm trên năm
+B. Số kì hạn gửi tiền tích lũy
+C. Tiền lãi phát sinh sau một năm
+D. Số tiền lãi thực tế nhận được
+5. Muốn có $12.100.000$ đồng sau $2$ năm với lãi kép $10\%$ một năm, số tiền gửi ban đầu là bao nhiêu?
+A. $10.000.000$ đồng
+B. $9.680.000$ đồng
+C. $10.500.000$ đồng
+D. $11.000.000$ đồng
+6. Số dư đầu kì $500.000$ đồng, sau đó nhận $300.000$, chi $45.000$, chi $120.000$, nhận $100.000$. Số dư cuối kì là bao nhiêu?
+A. $1.065.000$ đồng
+B. $635.000$ đồng
+C. $835.000$ đồng
+D. $735.000$ đồng
+
+### toan-8-1-item-037 (Toán 8: Vẽ hình đơn giản với phần mềm GeoGebra)
+## Mục tiêu
+- Biết cách khởi động và sử dụng các tính năng cơ bản của phần mềm GeoGebra để vẽ hình học.
+- Vẽ được các hình đơn giản như điểm, đường thẳng, đoạn thẳng và tam giác trên máy tính.
+
+## Kiến thức cần nhớ
+Em muốn vẽ hình nhanh và chính xác trên máy tính thì phần mềm GeoGebra là một công cụ rất hữu ích. 
+
+- Khởi động phần mềm GeoGebra và chọn chế độ hình học phù hợp.
+- Sử dụng thanh công cụ để chọn các đối tượng hình học cần vẽ như điểm, đường thẳng, đoạn thẳng hoặc đa giác.
+- Nháy chuột lên vùng làm việc để xác định vị trí các điểm và tạo hình theo yêu cầu.
+- Sử dụng công cụ di chuyển để điều chỉnh vị trí các điểm hoặc ẩn hiện nhãn tên của hình vẽ.
+**Dựng hình đồng dạng bằng phép vị tự.** Phép vị tự tâm $O$ tỉ số $k$ biến mỗi điểm $A$ thành điểm $A'$ nằm trên đường thẳng $OA$ sao cho $OA'=|k|\cdot OA$. Với $k>0$, $A'$ cùng phía với $A$ so với $O$. Ảnh của tam giác là tam giác đồng dạng với tam giác ban đầu theo tỉ số $|k|$.
+
+**Các bước trong GeoGebra.**
+- Bước 1: dùng công cụ Đa giác vẽ tam giác $ABC$ và công cụ Điểm tạo tâm $O$.
+- Bước 2: chọn công cụ Vị tự (cùng nhóm với Đối xứng, Quay, Tịnh tiến), nháy vào tam giác, nháy vào tâm $O$, rồi nhập tỉ số $k$, chẳng hạn 2. Cũng có thể gõ lệnh Dilate(ABC, 2, O) vào ô nhập lệnh.
+- Bước 3: đo độ dài các cạnh bằng công cụ Khoảng cách hoặc Độ dài, đo các góc bằng công cụ Góc.
+- Bước 4: gõ phép chia, chẳng hạn $A'B'/AB$, để xem tỉ số. Kéo điểm $A$ bằng công cụ Di chuyển và quan sát: các góc vẫn bằng nhau, tỉ số các cạnh luôn bằng $k$.
+
+**Ứng dụng thiết kế.** Muốn thu nhỏ hoặc phóng to một biểu tượng mà không méo hình, dùng chung một tỉ số cho mọi điểm.
+
+## Ví dụ
+**Ví dụ 1.** Vẽ đoạn thẳng AB có độ dài bất kỳ bằng phần mềm GeoGebra.
+Bước 1. Mở phần mềm GeoGebra, chọn công cụ Đoạn thẳng trên thanh công cụ.
+Bước 2. Nháy chuột tại vị trí bất kỳ trên vùng làm việc để tạo điểm A, sau đó nháy chuột lần nữa để tạo điểm B và hoàn thành đoạn thẳng.
+**Ví dụ 2.** Vẽ tam giác $A'B'C'$ đồng dạng với tam giác $ABC$ theo tỉ số $2$ bằng GeoGebra.
+- Vẽ tam giác $ABC$ và chọn một điểm $O$ làm tâm. Gõ Dilate(ABC, 2, O). Phần mềm vẽ tam giác $A'B'C'$ và tự đặt tên các đỉnh.
+- Đo $AB$ và $A'B'$. Nếu $AB=3$ thì $A'B'=6$. Tỉ số $A'B'/AB=2$ đúng với mọi cặp cạnh tương ứng.
+- Đo các góc: $\widehat A=\widehat{A'}$, $\widehat B=\widehat{B'}$, $\widehat C=\widehat{C'}$.
+**Ví dụ 3.** Thu nhỏ tam giác $ABC$ theo tỉ số $0,5$.
+- Gõ Dilate(ABC, 0.5, O). Tam giác mới có mỗi cạnh bằng một nửa cạnh tương ứng và vẫn đồng dạng với tam giác $ABC$.
+
+## Dễ nhầm
+- Nhầm lẫn giữa công cụ vẽ đường thẳng kéo dài vô hạn và công cụ vẽ đoạn thẳng có độ dài giới hạn.
+- Quên không chọn lại công cụ di chuyển khi muốn chỉnh sửa vị trí của các điểm trên hình vẽ.
+
+## Tóm tắt
+- GeoGebra là phần mềm hỗ trợ vẽ hình học trực quan và chính xác.
+- Cần nắm rõ các công cụ cơ bản trên thanh công cụ để vẽ điểm, đoạn thẳng và tam giác.
+
+CÂU HỎI
+1. Khi sử dụng phần mềm GeoGebra để tạo ra một đoạn thẳng nối giữa hai điểm cố định, em cần chọn công cụ nào trên thanh menu?
+A. Công cụ vẽ đường thẳng đi qua hai điểm phân biệt.
+B. Công cụ vẽ đoạn thẳng đi qua hai điểm cho trước.
+C. Công cụ vẽ đường thẳng vuông góc với trục số.
+D. Công cụ vẽ đường tròn đi qua một điểm bất kỳ.
+2. Để thay đổi vị trí của một điểm đã vẽ trên vùng làm việc của GeoGebra mà không làm mất hình, em nên làm gì?
+A. Nháy chuột vào nút xóa toàn bộ màn hình và vẽ lại từ đầu.
+B. Chọn công cụ di chuyển rồi kéo điểm đó đến vị trí mới.
+C. Nhấn phím cách liên tục để hình tự động dịch chuyển.
+D. Đóng phần mềm lại và khởi động lại phiên làm việc khác.
+3. Trong phần mềm GeoGebra, nếu em muốn ẩn tên nhãn của một điểm vừa vẽ, em cần thực hiện thao tác nào?
+A. Nháy chuột phải vào điểm đó và chọn ẩn nhãn tên.
+B. Dùng thước kẻ trên bàn phím để xóa tên đi.
+C. Kéo điểm đó ra ngoài biên của màn hình làm việc.
+D. Đổi tên điểm thành một số âm để hệ thống tự xóa.
+4. Phần mềm GeoGebra hỗ trợ người học môn toán trong hoạt động nào dưới đây là chủ yếu?
+A. Soạn thảo văn bản và tính toán bảng điểm cá nhân.
+B. Vẽ hình học, quan sát và trực quan hóa các tính chất.
+C. Lập trình trò chơi điện tử và thiết kế đồ họa 3D.
+D. Kết nối internet và tìm kiếm tài liệu học tập nhanh.
+5. Dùng GeoGebra vị tự tam giác $ABC$ với tỉ số $2$. Nếu $AB=3$ cm thì cạnh tương ứng của ảnh dài bao nhiêu?
+A. $1,5$ cm
+B. $5$ cm
+C. $6$ cm
+D. $9$ cm
+6. Để kiểm tra hai tam giác vẽ trong GeoGebra có đồng dạng hay không, em nên làm gì?
+A. Đổi màu hai tam giác cho giống nhau
+B. Ẩn tên các điểm
+C. Kéo hai tam giác lại gần nhau
+D. Đo các góc và tỉ số các cặp cạnh tương ứng
+
+### toan-8-1-item-038 (Toán 8: Phân tích đặc điểm khí hậu Việt Nam)
+## Mục tiêu
+- Biết cách thu thập và phân tích các số liệu thống kê về nhiệt độ và lượng mưa của một địa phương ở nước ta.
+- Vận dụng kiến thức toán học để đọc biểu đồ, tính toán số liệu và hiểu thêm về đặc điểm khí hậu Việt Nam.
+
+## Kiến thức cần nhớ
+Khi em muốn tìm hiểu xem thời tiết nơi mình sống nóng lạnh ra sao trong một năm, em cần thu thập các số liệu về nhiệt độ trung bình và lượng mưa các tháng. 
+
+- Thu thập số liệu: Lấy dữ liệu khí hậu từ các nguồn tin cậy như Tổng cục Thống kê hoặc trạm khí tượng địa phương.
+- Xử lý số liệu: Tính nhiệt độ trung bình năm bằng cách cộng tổng nhiệt độ các tháng rồi chia cho mười hai. Tính tổng lượng mưa năm bằng cách cộng dồn lượng mưa của tất cả các tháng.
+- Phân tích biểu đồ: Quan sát biểu đồ cột kết hợp đường để thấy rõ mùa mưa và mùa khô, tháng nào nóng nhất và tháng nào lạnh nhất.
+**Thống kê gắn với các môn học khác.**
+- Khoa học tự nhiên 8: ghi nhiệt độ của nước theo từng phút khi đun, lập bảng và nêu quy luật.
+- Lịch sử: bảng niên biểu, số liệu dân số hay sản lượng qua các năm, đọc để thấy xu hướng.
+- Giá cả: giá gạo, rau theo từng tháng, tính giá trung bình và tháng giá cao nhất.
+- Y tế: nhịp tim, thân nhiệt, chiều cao, cân nặng của các bạn trong lớp để nhận xét sức khoẻ chung.
+
+**Đọc khí hậu.** Nhiệt độ trung bình năm bằng tổng nhiệt độ 12 tháng chia 12. Biên độ nhiệt năm bằng nhiệt độ cao nhất trừ nhiệt độ thấp nhất. Mùa mưa là các tháng có lượng mưa lớn; có thể tính phần trăm lượng mưa của mùa mưa so với cả năm.
+
+**Chú ý.** Các bảng dưới đây là số liệu minh hoạ để luyện tính, không phải số đo của một trạm cụ thể.
+
+## Ví dụ
+**Ví dụ 1.** Cho bảng nhiệt độ trung bình các tháng trong năm của một tỉnh miền Bắc lần lượt là từ mười bảy độ đến ba mươi độ C. Em hãy tính nhiệt độ trung bình năm.
+Bước 1. Lập bảng thống kê nhiệt độ mười hai tháng trong năm.
+Bước 2. Cộng tổng số đo nhiệt độ của cả mười hai tháng lại với nhau.
+Bước 3. Chia tổng đó cho mười hai để tìm ra kết quả nhiệt độ trung bình năm.
+**Ví dụ 2.** Nhiệt độ trung bình 12 tháng ($^\circ$C) của một địa phương (số liệu minh hoạ): 17, 18, 20, 24, 28, 30, 30, 29, 29, 25, 22, 16. Tính nhiệt độ trung bình năm và biên độ nhiệt.
+- Tổng: $17+18+20+24+28+30+30+29+29+25+22+16=288$.
+- Trung bình: $288:12=24^\circ$C.
+- Biên độ nhiệt: $30-16=14^\circ$C.
+**Ví dụ 3.** Lượng mưa 12 tháng (mm, minh hoạ): 20, 30, 40, 90, 180, 250, 300, 320, 240, 130, 50, 20. Tính tổng lượng mưa năm và phần trăm của sáu tháng mưa nhiều nhất (tháng 5 đến tháng 10).
+- Tổng cả năm: $1670$ mm.
+- Sáu tháng 5 đến 10: $180+250+300+320+240+130=1420$ mm.
+- Tỉ lệ: $\dfrac{1420}{1670}\approx0,85$, tức khoảng $85\%$. Lượng mưa tập trung vào mùa mưa.
+**Ví dụ 4 (KHTN 8).** Đun nước, nhiệt độ ghi mỗi phút (minh hoạ): 25, 40, 55, 70, 85, 100 ($^\circ$C).
+- Hiệu hai lần đo liên tiếp luôn là $15^\circ$C, nên nhiệt độ tăng đều $15^\circ$C mỗi phút trong thí nghiệm này.
+
+## Dễ nhầm
+- Nhầm lẫn giữa việc tính trung bình cộng nhiệt độ với việc cộng dồn tổng lượng mưa các tháng trong năm.
+
+## Tóm tắt
+- Phân tích khí hậu giúp em hiểu rõ hơn về đặc điểm thời tiết nước ta qua các con số thống kê.
+- Cần nắm vững cách tính số trung bình cộng và đọc biểu đồ để làm bài tập chính xác.
+
+CÂU HỎI
+1. Để tính nhiệt độ trung bình năm của một địa phương, em cần làm theo thao tác nào dưới đây?
+A. Nhân lượng mưa với mười hai rồi chia cho tổng số tháng trong năm.
+B. Cộng tổng nhiệt độ của mười hai tháng rồi chia cho mười hai.
+C. Lấy nhiệt độ tháng cao nhất trừ đi nhiệt độ tháng thấp nhất.
+D. Cộng dồn số liệu nhiệt độ của tất cả các tháng trong năm lại với nhau.
+2. Khi quan sát biểu đồ khí hậu, phần biểu đồ cột thường dùng để thể hiện yếu tố nào sau đây?
+A. Hướng gió thổi chủ đạo trong năm của khu vực đó.
+B. Biên độ nhiệt lệch giữa tháng cao nhất và thấp nhất.
+C. Lượng mưa trung bình các tháng trong năm.
+D. Độ ẩm không khí trung bình tính theo phần trăm.
+3. Một địa phương có tổng lượng mưa các tháng trong năm lần lượt là một trăm milimét mỗi tháng. Tổng lượng mưa năm đó là bao nhiêu?
+A. Một nghìn hai trăm milimét.
+B. Một nghìn milimét.
+C. Một nghìn bốn trăm milimét.
+D. Tám trăm milimét.
+4. Mục đích chính của việc thu thập và phân tích số liệu khí hậu trong môn toán là gì?
+A. Dự báo chính xác thời tiết ngày mai để chuẩn bị áo mưa.
+B. Rèn luyện kĩ năng tính toán và vận dụng thống kê vào thực tế.
+C. Thay thế hoàn toàn các bản tin dự báo thời tiết hàng ngày.
+D. Đo đạc chính xác diện tích đất trồng trọt của địa phương.
+5. Nhiệt độ cao nhất trong năm là $30^\circ$C, thấp nhất là $16^\circ$C. Biên độ nhiệt năm là bao nhiêu?
+A. $23^\circ$C
+B. $46^\circ$C
+C. $16^\circ$C
+D. $14^\circ$C
+6. Giá gạo ba tháng liên tiếp là $16$, $17$, $18$ nghìn đồng một kilôgam. Giá trung bình là bao nhiêu?
+A. $17$ nghìn đồng
+B. $18$ nghìn đồng
+C. $51$ nghìn đồng
+D. $16$ nghìn đồng
+
+### toan-8-2-lesson-21 (Toán 8: Phân thức đại số)
+## Mục tiêu
+- Nhận biết được phân thức đại số và điều kiện xác định của phân thức.
+- Biết cách viết điều kiện xác định và giá trị của phân thức tại một giá trị của biến.
+
+## Kiến thức cần nhớ
+Em hãy tưởng tượng khi chia một đa thức cho một đa thức khác mà chưa chia hết, ta sẽ viết chúng dưới dạng một biểu thức có tử và mẫu như phân số. Phân thức đại số là một biểu thức có dạng $\frac{A}{B}$, trong đó $A$ và $B$ là hai đa thức và $B$ khác đa thức không.
+- $A$ được gọi là tử thức, $B$ được gọi là mẫu thức.
+- Mỗi đa thức cũng được coi là một phân thức với mẫu thức bằng $1$.
+- Số thực $a$ cũng là một phân thức đại số.
+- Điều kiện xác định của phân thức là điều kiện của biến để mẫu thức khác $0$.
+- Giá trị của phân thức tại một giá trị của biến là kết quả tính toán sau khi thay giá trị đó vào phân thức, với điều kiện giá trị đó phải thỏa mãn điều kiện xác định.
+**Hai phân thức bằng nhau.** Hai phân thức $\frac AB$ và $\frac CD$ gọi là bằng nhau nếu $A\cdot D=B\cdot C$, và viết $\frac AB=\frac CD$. Quy tắc này giống như với phân số: $\frac12=\frac24$ vì $1\cdot4=2\cdot2$.
+
+**Điều kiện xác định khi mẫu là đa thức bậc hai.** Cho mẫu khác 0, rồi phân tích mẫu thành nhân tử. Một tích khác 0 khi mọi thừa số đều khác 0.
+- Mẫu $x^2-4=(x-2)(x+2)$ khác 0 khi $x\ne2$ và $x\ne-2$.
+- Mẫu $x^2-5x+6=(x-2)(x-3)$ khác 0 khi $x\ne2$ và $x\ne3$.
+
+**Các bước tính giá trị phân thức.** Tìm điều kiện xác định, kiểm tra giá trị cho trước có thoả mãn không, rồi thay vào. Nếu không thoả mãn thì không có giá trị.
+
+## Ví dụ
+**Ví dụ 1.** Cho biểu thức $\frac{2x}{x - 3}$. Tìm điều kiện xác định và tính giá trị của phân thức khi $x = 5$.
+Bước 1. Tìm điều kiện xác định bằng cách cho mẫu thức khác không, ta có $x - 3 \neq 0$, suy ra $x \neq 3$.
+Bước 2. Thay $x = 5$ vào phân thức vì thỏa mãn điều kiện, ta có $\frac{2 \cdot 5}{5 - 3} = \frac{10}{2} = 5$.
+**Ví dụ 2.** Tìm điều kiện xác định của $\dfrac{3}{x^2-5x+6}$ và tính giá trị tại $x=1$.
+- Phân tích $x^2-5x+6=(x-2)(x-3)$. Điều kiện: $x\ne2$ và $x\ne3$.
+- $x=1$ thoả mãn điều kiện. Giá trị là $\dfrac{3}{1-5+6}=\dfrac32$.
+**Ví dụ 3.** Chứng tỏ $\dfrac2x=\dfrac{2x+2}{x^2+x}$ với $x\ne0$ và $x\ne-1$.
+- Tính hai tích chéo: $2\cdot(x^2+x)=2x^2+2x$ và $x\cdot(2x+2)=2x^2+2x$.
+- Hai tích bằng nhau nên hai phân thức bằng nhau.
+
+## Dễ nhầm
+- Quên không đặt điều kiện cho mẫu thức khác không trước khi tính toán.
+- Nhầm lẫn giữa tập nghiệm của phương trình mẫu bằng không và điều kiện xác định của phân thức.
+
+## Tóm tắt
+- Phân thức đại số có dạng thương của hai đa thức với mẫu khác không.
+- Luôn phải tìm điều kiện xác định trước khi làm việc với phân thức.
+
+CÂU HỎI
+1. Biểu thức nào sau đây là một phân thức đại số với biến $x$?
+A. $\frac{x^2 - 1}{\sqrt{x}}$
+B. $\frac{\sqrt{5}}{x + 2}$
+C. $\frac{x^2 - 3x + 2}{x - 1}$
+D. $\frac{1}{x} + \sqrt{x}$
+2. Điều kiện xác định của phân thức $\frac{3x}{2x - 6}$ là gì?
+A. $x \neq -3$
+B. $x \neq 3$
+C. $x \neq 0$
+D. $x = 3$
+3. Giá trị của phân thức $\frac{x + 1}{x - 2}$ tại $x = 4$ bằng bao nhiêu?
+A. $2$
+B. $2,5$
+C. $3$
+D. $1,5$
+4. Cho phân thức $\frac{A}{B}$. Phát biểu nào sau đây là đúng về điều kiện của $B$?
+A. $B$ là một số thực bất kì
+B. $B$ phải là đa thức bậc nhất
+C. $B$ phải là đa thức khác không
+D. $B$ phải lớn hơn hoặc bằng không
+5. Điều kiện xác định của phân thức $\dfrac1{x^2-9}$ là gì?
+A. $x\ne3$
+B. $x\ne-3$
+C. $x\ne9$
+D. $x\ne3$ và $x\ne-3$
+6. Cặp phân thức nào sau đây bằng nhau (với các giá trị biến làm mẫu khác 0)?
+A. $\dfrac2x$ và $\dfrac{2x+2}{x^2+x}$
+B. $\dfrac xy$ và $\dfrac yx$
+C. $\dfrac x3$ và $\dfrac{x+1}3$
+D. $\dfrac1x$ và $\dfrac1{x+1}$
+
+### toan-8-2-lesson-22 (Toán 8: Tính chất cơ bản của phân thức đại số)
+## Mục tiêu
+- Nắm vững tính chất cơ bản của phân thức đại số để áp dụng vào việc giải toán.
+- Biết cách rút gọn phân thức đại số và quy đồng mẫu thức đơn giản.
+
+## Kiến thức cần nhớ
+Khi em giải bài toán về phân thức, việc nắm rõ các tính chất cơ bản sẽ giúp biến đổi biểu thức trở nên gọn gàng hơn. Tính chất cơ bản của phân thức đại số gồm hai quy tắc quan trọng. Quy tắc thứ nhất cho phép nhân cả tử và mẫu của một phân thức với cùng một đa thức khác không. Quy tắc thứ hai cho phép chia cả tử và mẫu của một phân thức cho một nhân tử chung là nhân tử chung của cả tử và mẫu. Nhờ hai tính chất này, em có thể biến đổi một phân thức thành một phân thức mới bằng nó nhưng có bậc thấp hơn hoặc dễ tính toán hơn.
+
+- Tính chất 1: $\frac{A}{B} = \frac{A \cdot M}{B \cdot M}$ với $M$ là một đa thức khác không.
+- Tính chất 2: $\frac{A}{B} = \frac{A : N}{B : N}$ với $N$ là nhân tử chung của $A$ và $B$.
+**Đổi dấu tử và mẫu.** Nhân cả tử và mẫu với $-1$ ta có $\frac AB=\frac{-A}{-B}$. Đổi dấu một nhân tử trong ngoặc như $3-x=-(x-3)$ giúp tìm nhân tử chung.
+
+**Các bước rút gọn.**
+- Phân tích tử và mẫu thành nhân tử.
+- Tìm nhân tử chung, nhớ đổi dấu nếu cần.
+- Chia cả tử và mẫu cho nhân tử chung. Giữ điều kiện xác định của phân thức ban đầu.
+
+**Quy đồng mẫu thức.** Là biến đổi nhiều phân thức thành các phân thức bằng chúng và có cùng mẫu. Phân tích mẫu thành nhân tử, tìm mẫu thức chung, rồi nhân tử và mẫu của từng phân thức với nhân tử phụ tương ứng.
+
+**Lưu ý.** Không "gạch" các hạng tử trong tổng. Ví dụ không thể rút $x$ trong $\frac{x+2}{x}$ để thành 3.
+
+## Ví dụ
+**Ví dụ 1.** Rút gọn phân thức $\frac{2x^2}{4x}$ với điều kiện $x \neq 0$.
+Bước 1. Phân tích tử và mẫu thành nhân tử để tìm nhân tử chung. Tử số là $2x^2$, mẫu số là $4x$, nhân tử chung là $2x$.
+Bước 2. Chia cả tử và mẫu cho nhân tử chung $2x$, ta được kết quả là $\frac{x}{2}$.
+**Ví dụ 2.** Rút gọn $\dfrac{x^2-4}{x^2-2x}$ với $x\ne0$, $x\ne2$.
+- Tử: $x^2-4=(x-2)(x+2)$. Mẫu: $x^2-2x=x(x-2)$.
+- Chia cho nhân tử chung $x-2$: kết quả là $\dfrac{x+2}{x}$.
+**Ví dụ 3.** Rút gọn $\dfrac{x-3}{3-x}$ với $x\ne3$.
+- Viết $3-x=-(x-3)$. Vậy $\dfrac{x-3}{-(x-3)}=-1$.
+**Ví dụ 4.** Quy đồng mẫu thức hai phân thức $\dfrac1{x-1}$ và $\dfrac2{x+1}$.
+- Mẫu thức chung là $(x-1)(x+1)=x^2-1$.
+- Nhân phụ: $\dfrac1{x-1}=\dfrac{x+1}{x^2-1}$ và $\dfrac2{x+1}=\dfrac{2(x-1)}{x^2-1}=\dfrac{2x-2}{x^2-1}$.
+
+## Dễ nhầm
+- Quên điều kiện xác định của mẫu thức khi thực hiện rút gọn.
+- Chia hoặc nhân chỉ tử số hoặc chỉ mẫu số mà quên áp dụng cho cả hai.
+
+## Tóm tắt
+- Phân thức đại số có tính chất cơ bản giống như phân số số học.
+- Có thể nhân hoặc chia cả tử và mẫu với cùng một đa thức khác không để được phân thức bằng nó.
+
+CÂU HỎI
+1. Khi nhân cả tử và mẫu của phân thức $\frac{x}{y}$ với đa thức $x + 1$ (với $y \neq 0$ và $x \neq -1$), ta được phân thức nào dưới đây?
+A. $\frac{x(x + 1)}{y}$
+B. $\frac{x}{y(x + 1)}$
+C. $\frac{x(x + 1)}{y(x + 1)}$
+D. $\frac{x + 1}{y + x + 1}$
+2. Cho phân thức $\frac{3x^2y}{6xy^2}$ với $x \neq 0$ và $y \neq 0$. Nhân tử chung lớn nhất của cả tử và mẫu là gì?
+A. $3xy$
+B. $3x^2y^2$
+C. $6xy$
+D. $xy$
+3. Khi rút gọn phân thức $\frac{5x(x - 2)}{10x^2}$ với điều kiện $x \neq 0$, ta thu được kết quả nào?
+A. $\frac{x - 2}{2x}$
+B. $\frac{5(x - 2)}{10x}$
+C. $\frac{x - 2}{2}$
+D. $\frac{x - 2}{5x}$
+4. Phát biểu nào sau đây là đúng về tính chất cơ bản của phân thức đại số?
+A. Chỉ được nhân tử và mẫu với một số tự nhiên khác không.
+B. Chia cả tử và mẫu cho một đa thức khác không thì giá trị phân thức thay đổi.
+C. Nhân cả tử và mẫu với cùng một đa thức khác không thì được phân thức bằng phân thức đã cho.
+D. Chỉ được chia tử và mẫu cho các số nguyên tố.
+5. Với $x\ne3$, phân thức $\dfrac{x-3}{3-x}$ bằng bao nhiêu?
+A. $1$
+B. $-1$
+C. $x$
+D. $0$
+6. Rút gọn $\dfrac{x^2-9}{x^2+3x}$ với $x\ne0$, $x\ne-3$.
+A. $\dfrac{x+3}x$
+B. $x-3$
+C. $\dfrac{x^2-9}{x(x+3)}$
+D. $\dfrac{x-3}x$
+
+### toan-8-2-lesson-23 (Toán 8: Phép cộng và phép trừ phân thức đại số)
+## Mục tiêu
+- Nắm vững quy tắc cộng và trừ các phân thức đại số cùng mẫu và khác mẫu.
+- Biết cách quy đồng mẫu thức để thực hiện phép tính thành thạo.
+
+## Kiến thức cần nhớ
+Em muốn tính tổng số tiền mua quà cho các bạn tổ mình, em phải cộng từng phần lại, phân thức đại số cũng làm như vậy. Muốn cộng hoặc trừ hai phân thức, em làm theo các bước sau đây.
+- Phép cộng phân thức cùng mẫu: Cộng các tử thức với nhau và giữ nguyên mẫu thức chung.
+- Phép cộng phân thức khác mẫu: Quy đồng mẫu các phân thức rồi cộng các tử thức của các phân thức có cùng mẫu vừa tìm được.
+- Phép trừ phân thức: Làm tương tự phép cộng nhưng đổi dấu tử thức của phân thức trừ, hoặc cộng với phân thức đối.
+**Tìm mẫu thức chung.** Phân tích mỗi mẫu thành nhân tử. Mẫu thức chung gồm hệ số là bội chung nhỏ nhất của các hệ số, cùng với mọi nhân tử xuất hiện, mỗi nhân tử lấy số mũ lớn nhất.
+
+**Quy đồng và cộng, trừ.** Tìm nhân tử phụ của mỗi phân thức, nhân vào cả tử và mẫu, rồi cộng hoặc trừ các tử, giữ mẫu chung. Sau cùng rút gọn nếu được.
+
+**Tính chất của phép cộng phân thức.** Giao hoán: $\frac AB+\frac CD=\frac CD+\frac AB$. Kết hợp: $\left(\frac AB+\frac CD\right)+\frac EF=\frac AB+\left(\frac CD+\frac EF\right)$. Nhờ vậy có thể nhóm các phân thức cùng mẫu lại với nhau. Quy tắc dấu ngoặc như với số: dấu trừ trước ngoặc thì đổi dấu mọi phân thức trong ngoặc. Phép nhân phân phối đối với phép cộng.
+
+## Ví dụ
+**Ví dụ 1.** Tính tổng $\frac{1}{x} + \frac{2}{x}$ với $x \neq 0$.
+Bước 1. Nhận thấy hai phân thức có cùng mẫu là $x$.
+Bước 2. Cộng tử giữ nguyên mẫu, ta được $\frac{1 + 2}{x} = \frac{3}{x}$.
+**Ví dụ 2.** Tính $\dfrac1{x-1}+\dfrac2{x+1}$ với $x\ne\pm1$.
+- Mẫu thức chung: $(x-1)(x+1)$. Quy đồng: $\dfrac{x+1}{(x-1)(x+1)}+\dfrac{2(x-1)}{(x-1)(x+1)}$.
+- Cộng tử: $x+1+2x-2=3x-1$. Kết quả là $\dfrac{3x-1}{x^2-1}$.
+**Ví dụ 3.** Tính $\dfrac x{x-2}-\dfrac4{x^2-2x}$ với $x\ne0$, $x\ne2$.
+- Vì $x^2-2x=x(x-2)$ nên mẫu thức chung là $x(x-2)$. Quy đồng phân thức đầu: $\dfrac{x\cdot x}{x(x-2)}$.
+- Trừ: $\dfrac{x^2-4}{x(x-2)}=\dfrac{(x-2)(x+2)}{x(x-2)}=\dfrac{x+2}x$.
+**Ví dụ 4.** Tính hợp lí $\dfrac x{x+1}+\dfrac2{x+3}+\dfrac1{x+1}$.
+- Đổi chỗ, nhóm hai phân thức cùng mẫu: $\left(\dfrac x{x+1}+\dfrac1{x+1}\right)+\dfrac2{x+3}=1+\dfrac2{x+3}$.
+- Quy đồng: $\dfrac{x+3+2}{x+3}=\dfrac{x+5}{x+3}$.
+**Ví dụ 5.** Tính $\dfrac1x-\left(\dfrac1x-\dfrac2{x+1}\right)$ với $x\ne0$, $x\ne-1$.
+- Bỏ ngoặc, đổi dấu: $\dfrac1x-\dfrac1x+\dfrac2{x+1}=\dfrac2{x+1}$.
+**Ví dụ 6 (chia).** Tính $\dfrac{x^2-1}x:\dfrac{x+1}{x^2}$ với $x\ne0$, $x\ne-1$.
+- Nhân với phân thức nghịch đảo: $\dfrac{(x-1)(x+1)}x\cdot\dfrac{x^2}{x+1}=x(x-1)$.
+
+## Dễ nhầm
+- Quên đổi dấu các hạng tử ở tử thức khi thực hiện phép trừ phân thức.
+- Không tìm mẫu thức chung nhỏ nhất khi quy đồng.
+
+## Tóm tắt
+- Cộng trừ cùng mẫu: Cộng trừ tử, giữ nguyên mẫu.
+- Cộng trừ khác mẫu: Quy đồng rồi cộng trừ tử.
+
+CÂU HỎI
+1. Kết quả của phép tính $\frac{2x}{x+1} + \frac{2}{x+1}$ với $x \neq -1$ là gì?
+A. $\frac{2x}{x+1}$
+B. $\frac{2}{x+1}$
+C. $\frac{2}{x}$
+D. $\frac{2x+2}{x+1}$
+2. Phân thức đối của phân thức $\frac{x}{x-2}$ với $x \neq 2$ là gì?
+A. $\frac{x}{2-x}$
+B. $\frac{-x}{x-2}$
+C. $\frac{x+2}{x-2}$
+D. $\frac{x}{x+2}$
+3. Mẫu thức chung của hai phân thức $\frac{1}{x}$ và $\frac{1}{x+1}$ với $x \neq 0$ và $x \neq -1$ là gì?
+A. $x$
+B. $x+1$
+C. $x(x+1)$
+D. $2x+1$
+4. Kết quả của phép trừ $\frac{3x}{x-1} - \frac{x}{x-1}$ với $x \neq 1$ là gì?
+A. $\frac{2}{x-1}$
+B. $\frac{2x}{x-1}$
+C. $\frac{4x}{x-1}$
+D. $\frac{2x}{x-2}$
+5. Với $x\ne\pm1$, $\dfrac1{x-1}+\dfrac2{x+1}$ bằng gì?
+A. $\dfrac{3x-1}{x^2-1}$
+B. $\dfrac3{x^2-1}$
+C. $\dfrac{3x+1}{x^2-1}$
+D. $\dfrac3{2x}$
+6. Tính hợp lí $\dfrac x{x+1}+\dfrac2{x+3}+\dfrac1{x+1}$ được kết quả nào?
+A. $\dfrac{x+3}{x+1}$
+B. $\dfrac{x+3}{x+3}$
+C. $\dfrac{x+5}{x+3}$
+D. $\dfrac{x+2}{x+3}$
+
+### toan-8-2-lesson-24 (Toán 8: Phép nhân và phép chia phân thức đại số)
+## Mục tiêu
+- Nắm vững quy tắc nhân và chia hai phân thức đại số.
+- Vận dụng được tính chất của phép toán để rút gọn và tính toán chính xác.
+
+## Kiến thức cần nhớ
+Khi em giúp mẹ tính diện tích mảnh vườn hình chữ nhật có kích thước biểu thị bằng các đa thức, em cần dùng đến phép nhân phân thức. 
+- Phép nhân hai phân thức: Muốn nhân hai phân thức, em nhân các tử thức với nhau và nhân các mẫu thức với nhau. Công thức là $\frac{A}{B} \cdot \frac{C}{D} = \frac{A \cdot C}{B \cdot D}$.
+- Phép chia hai phân thức: Muốn chia một phân thức cho một phân thức khác khác không, em nhân phân thức bị chia với phân thức nghịch đảo của phân thức chia. Công thức là $\frac{A}{B} : \frac{C}{D} = \frac{A}{B} \cdot \frac{D}{C} = \frac{A \cdot D}{B \cdot C}$.
+- Chú ý rút gọn phân thức kết quả nếu có thể để biểu thức gọn gàng hơn.
+**Điều kiện của phép chia.** Chia cho phân thức $\frac CD$ chỉ thực hiện được khi $\frac CD\ne0$, tức $C\ne0$. Ngoài điều kiện xác định của từng phân thức, còn cần $C\ne0$.
+
+**Mẹo làm bài.** Phân tích tử và mẫu của từng phân thức thành nhân tử trước khi nhân. Khi đó có thể rút gọn chéo giữa tử của phân thức này và mẫu của phân thức kia, giúp phép tính ngắn hơn.
+
+**Tính chất.** Phép nhân phân thức có tính giao hoán, kết hợp và phân phối đối với phép cộng. Hai phân thức nghịch đảo của nhau khi tích bằng 1, ví dụ $\frac AB$ và $\frac BA$ với $A,B\ne0$.
+
+## Ví dụ
+**Ví dụ 1.** Thực hiện phép tính nhân hai phân thức sau: $\frac{2x}{y^2} \cdot \frac{3y}{4x^2}$.
+Bước 1. Nhân tử với tử và mẫu với mẫu ta được $\frac{2x \cdot 3y}{y^2 \cdot 4x^2} = \frac{6xy}{4x^2y^2}$.
+Bước 2. Rút gọn phân thức vừa nhận được cho nhân tử chung là $2xy$, kết quả là $\frac{3}{2xy}$.
+**Ví dụ 2.** Tính $\dfrac{x^2-4}{x+3}\cdot\dfrac{x+3}{x-2}$ với $x\ne-3$, $x\ne2$.
+- Phân tích $x^2-4=(x-2)(x+2)$. Viết tích: $\dfrac{(x-2)(x+2)(x+3)}{(x+3)(x-2)}$.
+- Rút gọn $x-2$ và $x+3$, kết quả là $x+2$.
+**Ví dụ 3.** Tính $\dfrac{2x}{x^2-1}:\dfrac{4x^2}{x+1}$ với $x\ne0$, $x\ne\pm1$.
+- Nhân với nghịch đảo: $\dfrac{2x}{(x-1)(x+1)}\cdot\dfrac{x+1}{4x^2}$.
+- Rút gọn $x+1$ và $2x$: $\dfrac1{2x(x-1)}$.
+
+## Dễ nhầm
+- Quên không tìm phân thức nghịch đảo khi thực hiện phép chia.
+- Nhầm lẫn giữa việc cộng trừ phân thức cần quy đồng mẫu và nhân chia phân thức chỉ cần nhân trực tiếp tử với tử, mẫu với mẫu.
+
+## Tóm tắt
+- Nhân phân thức: lấy tử nhân tử, mẫu nhân mẫu.
+- Chia phân thức: nhân với phân thức nghịch đảo.
+
+CÂU HỎI
+1. Kết quả của phép nhân hai phân thức $\frac{x-1}{x} \cdot \frac{x^2}{x^2-1}$ là gì?
+A. $\frac{x}{x+1}$
+B. $\frac{x-1}{x+1}$
+C. $\frac{1}{x+1}$
+D. $\frac{x^2}{x^2-x}$
+2. Phân thức nghịch đảo của phân thức $\frac{2x+1}{x-3}$ với điều kiện $x \neq 3$ và $x \neq -\frac{1}{2}$ là gì?
+A. $\frac{1-2x}{x-3}$
+B. $\frac{3-x}{2x+1}$
+C. $\frac{x-3}{2x+1}$
+D. $\frac{2x+1}{3-x}$
+3. Thực hiện phép chia phân thức $\frac{x^2}{3y} : \frac{2x}{9y^2}$ với $x \neq 0$ và $y \neq 0$, ta thu được kết quả nào sau đây?
+A. $\frac{3xy}{2}$
+B. $\frac{2xy}{3}$
+C. $\frac{3x}{2y}$
+D. $\frac{2x}{3y}$
+4. Biểu thức nào dưới đây biểu thị đúng kết quả của phép toán $\frac{x+2}{x-2} : \frac{(x+2)^2}{2x-4}$?
+A. $\frac{2}{x+2}$
+B. $\frac{1}{x-2}$
+C. $\frac{x+2}{2}$
+D. $\frac{x-2}{x+2}$
+5. Với $x\ne-3$, $x\ne2$, tích $\dfrac{x^2-4}{x+3}\cdot\dfrac{x+3}{x-2}$ bằng gì?
+A. $x-2$
+B. $x+2$
+C. $\dfrac{x+2}{x+3}$
+D. $(x+2)(x+3)$
+6. Với $x\ne0$, $x\ne-1$, $\dfrac{x^2}{x+1}:\dfrac x{x+1}$ bằng gì?
+A. $x^2$
+B. $\dfrac1x$
+C. $\dfrac{x^3}{(x+1)^2}$
+D. $x$
+
+### toan-8-2-lesson-25 (Toán 8: Phương trình bậc nhất một ẩn)
+## Mục tiêu
+- Nhận biết được phương trình bậc nhất một ẩn số và cách giải quyết.
+- Áp dụng quy tắc chuyển vế và nhân để tìm nghiệm của phương trình.
+
+## Kiến thức cần nhớ
+Em gặp một bài toán tính tiền mua sách mà chưa biết giá cụ thể, ta thường gọi ẩn số là x để thiết lập biểu thức. Phương trình bậc nhất một ẩn có dạng tổng quát là $ax + b = 0$, trong đó a và b là hai số đã cho trước, còn điều kiện quan trọng là hệ số $a\ne0$. Để tìm ra giá trị của ẩn số x, em áp dụng hai quy tắc quen thuộc. Quy tắc thứ nhất là chuyển vế, khi chuyển một hạng tử từ vế này sang vế kia của phương trình thì em phải đổi dấu hạng tử đó. Quy tắc thứ hai là nhân với một số khác không, khi nhân hoặc chia cả hai vế của phương trình với cùng một số khác không thì ta được phương trình mới tương đương. Em thực hiện lần lượt các bước này để đưa phương trình về dạng quen thuộc $ax = -b$ rồi tìm ra nghiệm số x bằng cách lấy $-b$ chia cho a. Quá trình giải toán đòi hỏi sự cẩn thận ở từng bước biến đổi dấu để không bị sai sót kết quả cuối cùng.
+**Phương trình có ngoặc.** Bỏ ngoặc bằng tính chất phân phối, chú ý dấu. Sau đó chuyển các hạng tử chứa $x$ về một vế, các số về vế còn lại, thu gọn rồi giải.
+
+**Phương trình có mẫu số (mẫu là số).** Quy đồng rồi nhân hai vế với mẫu chung để khử mẫu. Nhớ nhân cả những hạng tử không có mẫu.
+
+**Đưa về dạng $ax+b=0$.** Sau khi biến đổi, ta được ba trường hợp.
+- $a\ne0$: có đúng một nghiệm $x=-\frac ba$.
+- $a=0$ và $b\ne0$: phương trình $0x+b=0$ vô nghiệm.
+- $a=0$ và $b=0$: phương trình $0x=0$ nghiệm đúng với mọi $x$, tức vô số nghiệm.
+
+**Kiểm tra.** Thay nghiệm vào phương trình ban đầu để chắc chắn đúng.
+
+## Ví dụ
+**Ví dụ 1.** Giải phương trình $2x - 4 = 0$.
+Bước 1. Em chuyển số $-4$ sang vế phải và đổi dấu thành $4$, ta có $2x = 4$.
+Bước 2. Em chia cả hai vế cho $2$, ta tìm được nghiệm số là $x = 2$.
+
+**Ví dụ 2.** Giải phương trình $3x + 6 = 0$.
+Bước 1. Em chuyển số $6$ sang vế phải và đổi dấu thành $-6$, ta có $3x = -6$.
+Bước 2. Em chia cả hai vế cho $3$, ta tìm được nghiệm số là $x = -2$.
+**Ví dụ 3.** Giải $2(x-1)+3=x+4$.
+- Bỏ ngoặc: $2x-2+3=x+4$, thu gọn $2x+1=x+4$.
+- Chuyển vế: $2x-x=4-1$, nên $x=3$. Thử: vế trái $2\cdot2+3=7$, vế phải $3+4=7$.
+**Ví dụ 4.** Giải $\dfrac{x+1}2-\dfrac{x-1}3=1$.
+- Nhân hai vế với $6$: $3(x+1)-2(x-1)=6$.
+- Bỏ ngoặc: $3x+3-2x+2=6$, thu gọn $x+5=6$, nên $x=1$.
+**Ví dụ 5.** Giải $2(x+1)=2x+5$ và $3(x-1)=3x-3$.
+- Phương trình thứ nhất: $2x+2=2x+5$ suy ra $0x=3$, vô nghiệm.
+- Phương trình thứ hai: $3x-3=3x-3$ luôn đúng, nên có vô số nghiệm.
+
+## Dễ nhầm
+- Quên đổi dấu của số hạng khi chuyển vế từ bên này sang bên kia.
+- Nhầm lẫn điều kiện của hệ số $a$ phải khác không trong dạng tổng quát.
+
+## Tóm tắt
+- Phương trình bậc nhất một ẩn có dạng $ax + b = 0$ với $a \ khác \ 0$.
+- Sử dụng quy tắc chuyển vế và quy tắc nhân để tìm nghiệm số.
+
+CÂU HỎI
+1. Phương trình nào sau đây là phương trình bậc nhất một ẩn?
+A. $x^2 - 1 = 0$
+B. $0x + 5 = 0$
+C. $2x - 4 = 0$
+D. $\frac{1}{x} + 2 = 0$
+2. Nghiệm của phương trình $3x - 9 = 0$ là gì?
+A. $x = 3$
+B. $x = -3$
+C. $x = 9$
+D. $x = -9$
+3. Khi giải phương trình bằng quy tắc chuyển vế, ta phải làm gì với hạng tử?
+A. Giữ nguyên dấu của hạng tử đó ở mọi vế
+B. Đổi dấu hạng tử khi chuyển sang vế kia
+C. Bình phương hạng tử khi đổi chỗ cho nhau
+D. Chia hạng tử cho ẩn số ở vế đối diện
+4. Điều kiện đối với hệ số a trong phương trình bậc nhất một ẩn $ax + b = 0$ là gì?
+A. $a$ phải là một số nguyên âm bất kỳ
+B. $a$ phải là một số lớn hơn hoặc bằng không
+C. $a$ phải là một số khác không
+D. $a$ phải luôn luôn bằng một
+5. Nghiệm của phương trình $2(x-1)+3=x+4$ là gì?
+A. $x=1$
+B. $x=2$
+C. $x=5$
+D. $x=3$
+6. Phương trình $2(x+1)=2x+5$ có bao nhiêu nghiệm?
+A. Vô nghiệm
+B. Một nghiệm
+C. Hai nghiệm
+D. Vô số nghiệm

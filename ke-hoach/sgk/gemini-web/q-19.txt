@@ -1,0 +1,160 @@
+### khtn-8-2-lesson-28 (Khoa học tự nhiên 8: Sự truyền nhiệt)
+1. Hình thức truyền nhiệt chủ yếu diễn ra ở chất rắn là gì?
+A. Đối lưu bằng cách chuyển động thành dòng của các lớp chất lỏng.
+B. Bức xạ nhiệt bằng cách phát ra các tia nhiệt đi qua không gian.
+C. Dẫn nhiệt từ phần này sang phần khác hoặc qua tiếp xúc trực tiếp.
+D. Truyền nhiệt qua không gian chân không mà không cần vật chất.
+2. Quá trình truyền nhiệt năng từ Mặt Trời tới Trái Đất diễn ra qua hình thức nào?
+A. Dẫn nhiệt qua lớp không khí mỏng bao quanh Trái Đất.
+B. Bức xạ nhiệt truyền thẳng qua khoảng không gian vũ trụ.
+C. Đối lưu tạo thành các dòng không khí nóng đi lên cao.
+D. Truyền nhiệt trực tiếp bằng sự tiếp xúc giữa các vật.
+3. Đun nước trong một cái ấm bằng kim loại đặt trên bếp lửa, hiện tượng nào sau đây không xảy ra?
+A. Dẫn nhiệt từ ngọn lửa qua đáy ấm kim loại làm nước nóng lên.
+B. Đối lưu tạo ra các dòng nước chuyển động đối lưu trong ấm.
+C. Bức xạ nhiệt từ dây tóc bóng đèn truyền thẳng vào trong nước.
+D. Truyền nhiệt làm cho lớp nước ở đáy ấm nóng lên trước tiên.
+4. Phát biểu nào sau đây là đúng khi nói về chiều truyền nhiệt giữa hai vật?
+A. Nhiệt luôn tự truyền từ vật có nhiệt độ thấp sang vật có nhiệt độ cao hơn.
+B. Nhiệt chỉ truyền từ vật có nhiệt độ cao sang vật có nhiệt độ thấp hơn.
+C. Hai vật có cùng nhiệt độ thì vẫn có sự truyền nhiệt qua lại lẫn nhau.
+D. Chiều truyền nhiệt phụ thuộc vào khối lượng của hai vật tiếp xúc.
+5. Khí nào sau đây là khí nhà kính chủ yếu do đốt nhiên liệu hoá thạch thải ra?
+A. $\text{CO}_2$
+B. $\text{O}_2$
+C. $\text{N}_2$
+D. $\text{H}_2$
+6. Vật liệu nào sau đây phù hợp làm áo giữ ấm vì cách nhiệt tốt?
+A. Đồng
+B. Nhôm
+C. Sắt
+D. Bông, len
+
+### khtn-8-2-lesson-29 (Khoa học tự nhiên 8: Sự nở vì nhiệt)
+1. Khi nung nóng một khối chất lỏng thì thể tích của khối chất lỏng đó sẽ thay đổi như thế nào?
+A. Thể tích của khối chất lỏng đó sẽ tăng lên do hiện tượng nở vì nhiệt.
+B. Thể tích của khối chất lỏng đó sẽ giảm đi vì các phân tử co lại gần nhau.
+C. Thể tích của khối chất lỏng đó hoàn toàn không thay đổi trong mọi trường hợp.
+D. Thể tích của khối chất lỏng đó lúc đầu tăng nhưng sau đó sẽ giảm mạnh mẽ.
+2. Phát biểu nào sau đây là đúng khi so sánh sự nở vì nhiệt của các chất khác nhau?
+A. Chất rắn nở vì nhiệt nhiều hơn chất lỏng và chất khí trong cùng điều kiện.
+B. Chất khí nở vì nhiệt nhiều hơn chất lỏng và chất rắn khi tăng cùng nhiệt độ.
+C. Chất lỏng nở vì nhiệt nhiều nhất so với chất rắn và cả chất khí xung quanh.
+D. Các chất rắn, lỏng, khí khác nhau đều nở vì nhiệt hoàn toàn giống nhau.
+3. Hiện tượng nào sau đây ứng dụng sự nở vì nhiệt của chất khí trong đời sống hằng ngày?
+A. Quả bóng bàn bị móp thả vào nước nóng có thể phồng tròn trở lại như cũ.
+B. Thanh ray tàu hỏa phải để một khoảng hở nhỏ ở các mối nối giữa hai thanh.
+C. Đổ nước sôi vào cốc thủy tinh dày dễ làm cho cốc thủy tinh bị nứt vỡ.
+D. Nhiệt kế y tế dùng để đo nhiệt độ cơ thể người nở ra khi gặp nhiệt độ cao.
+4. Vì sao người ta không nên đổ nước thật đầy vào ấm khi đun nước trên bếp lửa?
+A. Nước sẽ bay hơi nhanh hơn làm cho lượng nước trong ấm cạn đi rất nhanh.
+B. Nước trong ấm sẽ không thể sôi lên được vì nhiệt lượng bị truyền ra ngoài.
+C. Nước nóng lên sẽ nở ra và tràn qua miệng ấm gây mất an toàn điện nước.
+D. Ấm đun nước bằng kim loại sẽ bị co lại khi gặp nhiệt độ cao từ ngọn lửa.
+5. Hiện tượng nào cho thấy các chất rắn khác nhau nở vì nhiệt khác nhau?
+A. Quả bóng bàn bẹp phồng lại trong nước nóng
+B. Băng kép đồng sắt cong khi nung nóng
+C. Nước đá tan chảy
+D. Nước bay hơi
+6. Ứng dụng nào sau đây dựa trên sự nở vì nhiệt của chất lỏng?
+A. Rơ le nhiệt dùng băng kép
+B. Nhiệt kế thuỷ ngân hoặc nhiệt kế rượu
+C. Khe hở đường ray
+D. Chốt thanh cầu
+
+### khtn-8-2-lesson-30 (Khoa học tự nhiên 8: Khái quát về cơ thể người)
+1. Khoang ngực và khoang bụng của cơ thể người được ngăn cách trực tiếp bởi bộ phận nào?
+A. Xương ức
+B. Cơ hoành
+C. Xương sườn
+D. Cột sống
+2. Hệ cơ quan nào dưới đây chịu trách nhiệm chính trong việc vận chuyển chất dinh dưỡng đến các tế bào?
+A. Hệ hô hấp
+B. Hệ bài tiết
+C. Hệ tuần hoàn
+D. Hệ tiêu hóa
+3. Tập hợp nhiều cơ quan cùng phối hợp hoạt động để thực hiện một chức năng nhất định trong cơ thể được gọi là gì?
+A. Hệ cơ quan
+B. Tế bào
+C. Mô
+D. Cơ thể
+4. Phần nào sau đây không thuộc các phần chính của cơ thể người theo cấu trúc giải phẫu học cơ bản?
+A. Đầu
+B. Cổ
+C. Thân
+D. Cánh
+5. Cơ quan nào sau đây thuộc hệ bài tiết?
+A. Dạ dày
+B. Phổi
+C. Tim
+D. Thận
+6. Hệ cơ quan nào tiếp nhận, xử lí thông tin và điều khiển, phối hợp hoạt động của cơ thể?
+A. Hệ tiêu hoá
+B. Hệ thần kinh
+C. Hệ vận động
+D. Hệ hô hấp
+
+### khtn-8-2-lesson-31 (Khoa học tự nhiên 8: Hệ vận động ở người)
+1. Bộ phận nào sau đây thuộc về phần xương thân của cơ thể người?
+A. Xương sọ và xương mặt
+B. Xương cột sống và lồng ngực
+C. Xương đùi và xương cẳng chân
+D. Xương cánh tay và xương bàn tay
+2. Loại khớp nào dưới đây cho phép các xương cử động linh hoạt nhất ở người?
+A. Khớp động
+B. Khớp bán động
+C. Khớp bất động
+D. Khớp cố định
+3. Khi một cơ ở cánh tay co lại thì hiện tượng trực tiếp xảy ra đối với xương mà nó bám vào là gì?
+A. Xương sẽ dài ra thêm
+B. Xương sẽ bị gãy hoặc nứt
+C. Xương sẽ di chuyển theo cơ
+D. Xương sẽ đứng yên bất động
+4. Biện pháp nào sau đây giúp phòng tránh các bệnh và tật về hệ vận động hiệu quả nhất?
+A. Ngồi học một tư thế lâu ngày
+B. Mang vác vật nặng quá sức mình
+C. Rèn luyện thể lực và ăn uống đủ chất
+D. Hạn chế tối đa việc đi lại hàng ngày
+5. Nguyên nhân nào sau đây dễ dẫn đến loãng xương?
+A. Ăn nhiều rau xanh
+B. Vận động đều đặn
+C. Uống đủ nước
+D. Thiếu canxi, vitamin D và ít vận động
+6. Khi sơ cứu người bị gãy xương cẳng tay, việc làm nào sau đây là đúng?
+A. Cố nắn thẳng xương ngay tại chỗ
+B. Dùng nẹp cố định chỗ gãy rồi đưa đến cơ sở y tế
+C. Bắt nạn nhân cử động mạnh để kiểm tra
+D. Xoa dầu nóng thật mạnh vào chỗ gãy
+
+### khtn-8-2-lesson-32 (Khoa học tự nhiên 8: Dinh dưỡng và tiêu hoá ở người)
+1. Cơ quan nào sau đây thuộc ống tiêu hoá ở người?
+A. Gan
+B. Tuyến tụy
+C. Dạ dày
+D. Tuyến nước bọt
+2. Quá trình biến đổi thức ăn thành các chất dinh dưỡng mà cơ thể hấp thụ được gọi là gì?
+A. Tiêu hoá
+B. Hô hấp
+C. Tuần hoàn
+D. Bài tiết
+3. Chất dinh dưỡng chủ yếu được hấp thụ ở cơ quan nào?
+A. Thực quản
+B. Dạ dày
+C. Ruột non
+D. Ruột già
+4. Tuyến tiêu hoá nào sau đây không nằm trong ống tiêu hoá nhưng tiết dịch đổ vào ruột non?
+A. Tuyến vị
+B. Tuyến ruột
+C. Tuyến nước bọt
+D. Tuyến tụy
+5. Cơ quan nào tiết dịch mật hỗ trợ tiêu hoá lipid?
+A. Dạ dày
+B. Gan
+C. Ruột già
+D. Thực quản
+6. Để phòng tiêu chảy và giun sán, việc làm nào sau đây là đúng?
+A. Ăn chín, uống nước đun sôi và rửa tay sạch
+B. Ăn rau sống không rửa
+C. Uống nước lã
+D. Dùng chung dao thớt cho thịt sống và thức ăn chín
+

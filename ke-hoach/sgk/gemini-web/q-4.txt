@@ -1,286 +1,224 @@
-### van-9-2-item-021 (Ngữ văn 9: Một kiểu phát biểu luận đề độc đáo của Xuân Diệu ở bài thơ “Vội vàng” (Phan Huy Dũng))
-1. Ai viết bài nghị luận?
-A. Xuân Diệu
-B. Nguyễn Bính
-C. Phan Huy Dũng
-D. Vũ Cao
-2. Bài thơ nào được phân tích?
-A. Vội vàng
-B. Mưa xuân
-C. Tiếng Việt
-D. Miền quê
-3. Điểm độc đáo được nhấn mạnh nằm ở đâu?
-A. Độ dày tập thơ
-B. Cách diễn đạt tư tưởng qua cảm xúc và hình ảnh
-C. Năm in
-D. Tên nhà xuất bản
-4. Ước muốn giữ hương hoa gợi điều gì?
-A. Thờ ơ
-B. Chán ghét cái đẹp
-C. Muốn quên hiện tại
-D. Yêu vẻ đẹp và sợ nó phai đi
+### toan-8-2-lesson-25 (Toán 8: Phương trình bậc nhất một ẩn)
+1. Phương trình nào sau đây là phương trình bậc nhất một ẩn?
+A. $x^2 - 1 = 0$
+B. $0x + 5 = 0$
+C. $2x - 4 = 0$
+D. $\frac{1}{x} + 2 = 0$
+2. Nghiệm của phương trình $3x - 9 = 0$ là gì?
+A. $x = 3$
+B. $x = -3$
+C. $x = 9$
+D. $x = -9$
+3. Khi giải phương trình bằng quy tắc chuyển vế, ta phải làm gì với hạng tử?
+A. Giữ nguyên dấu của hạng tử đó ở mọi vế
+B. Đổi dấu hạng tử khi chuyển sang vế kia
+C. Bình phương hạng tử khi đổi chỗ cho nhau
+D. Chia hạng tử cho ẩn số ở vế đối diện
+4. Điều kiện đối với hệ số a trong phương trình bậc nhất một ẩn $ax + b = 0$ là gì?
+A. $a$ phải là một số nguyên âm bất kỳ
+B. $a$ phải là một số lớn hơn hoặc bằng không
+C. $a$ phải là một số khác không
+D. $a$ phải luôn luôn bằng một
+5. Nghiệm của phương trình $2(x-1)+3=x+4$ là gì?
+A. $x=1$
+B. $x=2$
+C. $x=5$
+D. $x=3$
+6. Phương trình $2(x+1)=2x+5$ có bao nhiêu nghiệm?
+A. Vô nghiệm
+B. Một nghiệm
+C. Hai nghiệm
+D. Vô số nghiệm
 
-### van-9-2-item-023 (Ngữ văn 9: Tập làm một bài thơ tám chữ)
-1. Một dòng thơ tám chữ thường có bao nhiêu tiếng?
-A. Bảy
-B. Tám
-C. Chín
-D. Sáu
-2. Hai tiếng nào hiệp vần trong khổ mẫu?
-A. Gió và hè
-B. Nhỏ và khẽ
-C. Tím và lá
-D. Thềm và êm
-3. Dòng đầu được gợi ý ngắt theo nhịp nào?
-A. 4/4
-B. 2/5
-C. 3/4
-D. 5/4
-4. Sân trường biết gọi là cách dùng gì?
-A. Liệt kê
-B. Nói giảm
-C. Nhân hóa
-D. Chơi chữ
+### toan-8-2-lesson-26 (Toán 8: Giải bài toán bằng cách lập phương trình)
+1. Một hình chữ nhật có chu vi $50$ cm và chiều dài hơn chiều rộng $5$ cm. Nếu gọi chiều rộng là $x$ cm thì phương trình nào sau đây đúng?
+A. $x + (x + 5) = 50$
+B. $2(x + x + 5) = 50$
+C. $x(x + 5) = 50$
+D. $2x + 5 = 50$
+2. Tổng của hai số tự nhiên liên tiếp bằng $31$ số nhỏ là $x$. Phương trình của bài toán là gì?
+A. $x + x + 2 = 31$
+B. $x + x = 31$
+C. $x + x + 1 = 31$
+D. $x(x + 1) = 31$
+3. Mẹ hơn con $26$ tuổi. Tính tuổi hiện nay của con biết tổng số tuổi của hai mẹ con là $50$ tuổi và gọi tuổi con là $x$. Phương trình đúng là gì?
+A. $x + x - 26 = 50$
+B. $x + 26 = 50$
+C. $x + x + 26 = 50$
+D. $26x = 50$
+4. Một ô tô đi quãng đường với vận tốc $50$ km/h trong thời gian $x$ giờ. Biểu thức tính quãng đường đi được là gì?
+A. $50 + x$
+B. $50x$
+C. $x : 50$
+D. $50 - x$
+5. Ô tô đi $A$ đến $B$ với vận tốc $50$ km/h, về với $40$ km/h, thời gian về hơn thời gian đi $30$ phút. Quãng đường $AB$ dài bao nhiêu?
+A. $100$ km
+B. $90$ km
+C. $200$ km
+D. $80$ km
+6. Cần bao nhiêu gam muối để pha $500$ g nước muối sinh lí có nồng độ $0,9\%$?
+A. $0,45$ g
+B. $9$ g
+C. $45$ g
+D. $4,5$ g
 
-### van-9-2-item-024 (Ngữ văn 9: Viết đoạn văn ghi lại cảm nghĩ về một bài thơ tám chữ)
-1. Đoạn mẫu viết về bài nào?
-A. Mưa xuân
-B. Miền quê
-C. Tiếng Việt
-D. Ngày xưa
-2. Việc lặp từ đầu dòng gợi cảm giác gì trong đoạn mẫu?
-A. Các âm thanh tiếp nối
-B. Cảnh vật đứng yên
-C. Thời gian ngừng lại
-D. Âm thanh biến mất
-3. Câu cuối đoạn mẫu nhắc tới ai?
-A. Người thợ
-B. Người bạn
-C. Thầy giáo
-D. Người bà
-4. Khi nhắc nhịp thơ, cần làm rõ gì?
-A. Giá sách
-B. Tác dụng đối với cảm xúc
-C. Địa chỉ nhà in
-D. Số trang
+### toan-8-2-lesson-27 (Toán 8: Khái niệm hàm số và đồ thị của hàm số)
+1. Cho hàm số $y = 3x - 2$. Giá trị của hàm số khi $x = 2$ bằng bao nhiêu?
+A. $4$
+B. $3$
+C. $5$
+D. $6$
+2. Điểm nào sau đây thuộc đồ thị của hàm số $y = 2x$?
+A. $(1; 3)$
+B. $(2; 4)$
+C. $(3; 5)$
+D. $(1; 1)$
+3. Trên mặt phẳng tọa độ, trục hoành là trục nào?
+A. Trục $Oy$ đứng
+B. Trục $Ox$ nằm ngang
+C. Trục đi qua gốc tọa độ theo đường chéo
+D. Trục vuông góc với trục $Ox$ tại số $1$
+4. Cho hàm số $y = f(x)$ cho bởi bảng sau: $x$ nhận các giá trị $1, 2$; $y$ nhận các giá trị tương ứng $3, 6$. Khi $x = 1$ thì giá trị của hàm số là gì?
+A. $6$
+B. $2$
+C. $3$
+D. $1$
+5. Điểm $C(-3;-2)$ nằm ở góc phần tư thứ mấy?
+A. Thứ I
+B. Thứ II
+C. Thứ IV
+D. Thứ III
+6. Điểm nào thuộc đồ thị hàm số $y=2x-1$?
+A. $(2;4)$
+B. $(1;2)$
+C. $(3;5)$
+D. $(0;1)$
 
-### van-9-2-item-026 (Ngữ văn 9: Thảo luận về một vấn đề đáng quan tâm trong đời sống phù hợp với lứa tuổi (được gợi ra từ tác phẩm văn học))
-1. Vấn đề được gợi từ bài thơ nào?
-A. Tiếng Việt
-B. Mưa xuân
-C. Mẹ và quả
-D. Đường núi
-2. Khi chưa hiểu ý kiến bạn, nên làm gì?
-A. Cắt lời
-B. Phản đối ngay
-C. Đề nghị giải thích
-D. Đoán hộ
-3. Trong ví dụ, “bông” có nghĩa gì?
-A. Mây
-B. Hoa
-C. Giấy
-D. Lá
-4. Giải pháp nào đạt cả hai mục tiêu?
-A. Cấm mọi giọng địa phương
-B. Bắt chước để trêu
-C. Bỏ qua người nghe
-D. Giữ từ đặc sắc và giải thích khi cần
+### toan-8-2-lesson-28 (Toán 8: Hàm số bậc nhất và đồ thị của hàm số bậc nhất)
+1. Hàm số nào dưới đây là hàm số bậc nhất?
+A. $y = 3x^2 + 1$
+B. $y = 0x - 5$
+C. $y = -4x + 2$
+D. $y = \frac{1}{x} + 3$
+2. Cho hàm số bậc nhất $y = ax + 3$. Biết rằng đồ thị hàm số đi qua điểm có tọa độ $(1; 5)$. Giá trị của hệ số $a$ là bao nhiêu?
+A. $a = 2$
+B. $a = 5$
+C. $a = 3$
+D. $a = 1$
+3. Đồ thị của hàm số bậc nhất $y = -3x + 6$ cắt trục tung tại điểm có tung độ bằng bao nhiêu?
+A. $-3$
+B. $6$
+C. $2$
+D. $-6$
+4. Cho hàm số bậc nhất $y = (m - 2)x + 3$. Tìm điều kiện của tham số $m$ để hàm số đã cho đồng biến trên tập số thực.
+A. $m \neq 2$
+B. $m < 2$
+C. $m = 2$
+D. $m > 2$
+5. Đồ thị hàm số $y=-x+3$ cắt trục hoành tại điểm nào?
+A. $(0;3)$
+B. $(-3;0)$
+C. $(3;0)$
+D. $(1;2)$
+6. Giá trị của hàm số $y=-2x+1$ tại $x=2$ là bao nhiêu?
+A. $-3$
+B. $5$
+C. $3$
+D. $-5$
 
-### van-9-2-item-029 (Ngữ văn 9: Miền quê (Nguyễn Khoa Điềm))
-1. Mỗi dòng thơ thường có mấy tiếng?
-A. Bốn
-B. Năm
-C. Tám
-D. Sáu
-2. Âm thanh nào gợi cảnh đồng quê đầu bài?
-A. Tiếng còi
-B. Tiếng ếch
-C. Tiếng động cơ
-D. Tiếng chuông tàu
-3. Hình ảnh nào xuất hiện ở đầu và cuối bài?
-A. Vầng trăng
-B. Cánh cửa
-C. Ngọn đèn
-D. Mái trường
-4. Dòng cảm xúc chuyển từ cảnh xuân đến điều gì?
-A. Chuyện thi cử
-B. Cuộc họp
-C. Nỗi thương nhớ và chờ đợi
-D. Chuyện mua bán
+### toan-8-2-lesson-29 (Toán 8: Hệ số góc của đường thẳng)
+1. Cho hàm số bậc nhất $y = -5x + 3$, hệ số góc của đường thẳng này là số nào?
+A. $-5$
+B. $3$
+C. $-3$
+D. $5$
+2. Đường thẳng nào sau đây có hệ số góc bằng $4$?
+A. $y = 4$
+B. $y = 4x - 7$
+C. $y = -4x + 1$
+D. $y = x + 4$
+3. Khi hệ số góc $a$ của đường thẳng $y = ax + b$ nhận giá trị âm, góc tạo bởi đường thẳng đó và trục hoành là loại góc nào?
+A. Góc vuông
+B. Góc tù
+C. Góc bẹt
+D. Góc nhọn
+4. Cho hai đường thẳng $y = 2x - 1$ và $y = mx + 3$. Để hai đường thẳng này song song với nhau thì giá trị của $m$ là bao nhiêu?
+A. $m = -1$
+B. $m = 3$
+C. $m = 2$
+D. $m = -2$
+5. Hai đường thẳng $y=2x+3$ và $y=2x-1$ có vị trí nào?
+A. Trùng nhau
+B. Cắt nhau tại một điểm
+C. Vuông góc
+D. Song song
+6. Tìm $m$ để $y=(m-1)x+2$ song song với $y=3x-5$.
+A. $m=4$
+B. $m=2$
+C. $m=3$
+D. $m=-4$
 
-### van-9-2-unit-8 (Ngữ văn 9: Tiếng nói của lương tri)
-1. Luận đề là gì?
-A. Một từ viết tắt
-B. Tên tác giả
-C. Vấn đề trung tâm
-D. Một số liệu
-2. Chi tiết nào kiểm tra được trong ví dụ?
-A. Số vòi đang chảy
-B. Mức độ đáng tiếc
-C. Nỗi lo
-D. Sự thất vọng
-3. Từ nào bộc lộ đánh giá?
-A. Mười
-B. Vòi
-C. Đếm
-D. Đáng tiếc
-4. Vì sao ghi mốc thời gian của số liệu?
-A. Để tạo vần
-B. Để hiểu đúng bối cảnh
-C. Để thay nguồn
-D. Để kéo dài bài
+### toan-8-2-lesson-30 (Toán 8: Kết quả có thể và kết quả thuận lợi)
+1. Gieo một con xúc xắc sáu mặt cân đối một lần. Số kết quả thuận lợi cho biến cố số chấm xuất hiện chia hết cho $3$ là bao nhiêu?
+A. Sáu kết quả
+B. Hai kết quả
+C. Ba kết quả
+D. Một kết quả
+2. Bạn An lấy ngẫu nhiên một thẻ từ hộp chứa bốn thẻ đánh số lần lượt là $1, 2, 3, 4$. Biến cố số trên thẻ lớn hơn $2$ có bao nhiêu kết quả thuận lợi?
+A. Một kết quả
+B. Hai kết quả
+C. Bốn kết quả
+D. Ba kết quả
+3. Trong một hộp có một bóng đỏ, một bóng xanh và một bóng vàng có kích thước giống nhau. Lấy ra ngẫu nhiên một quả bóng. Biến cố lấy được bóng không phải màu đỏ có mấy kết quả thuận lợi?
+A. Hai kết quả
+B. Ba kết quả
+C. Bốn kết quả
+D. Một kết quả
+4. Quay tấm bìa hình tròn chia làm bốn phần bằng nhau được đánh số từ $1$ đến $4$. Số kết quả có thể xảy ra khi mũi tên chỉ vào một phần trên tấm bìa là bao nhiêu?
+A. Ba kết quả
+B. Bốn kết quả
+C. Hai kết quả
+D. Một kết quả
+5. Tung một đồng xu hai lần liên tiếp. Có bao nhiêu kết quả có thể?
+A. $2$
+B. $3$
+C. $4$
+D. $8$
+6. Rút một thẻ trong $10$ thẻ ghi số từ $1$ đến $10$. Biến cố "số chẵn lớn hơn $4$" có bao nhiêu kết quả thuận lợi?
+A. $2$
+B. $5$
+C. $4$
+D. $3$
 
-### van-9-2-item-033 (Ngữ văn 9: Đấu tranh cho một thế giới hoà bình (trích, Ga-bri-en Gác-xi-a Mác-két))
-1. Vấn đề trung tâm của văn bản là gì?
-A. Thiết kế lớp học
-B. Bảo vệ hòa bình
-C. Lịch sử văn tự
-D. Khám phá đại dương
-2. Đối chiếu chi phí với nhu cầu giáo dục làm rõ gì?
-A. Cách tính điểm
-B. Lịch khai giảng
-C. Số môn học
-D. Cơ hội giúp đỡ con người bị bỏ lỡ
-3. Vì sao tác giả nhắc lịch sử sự sống?
-A. Để nhấn mạnh giá trị khó bù đắp
-B. Để giới thiệu du lịch
-C. Để phân loại đá
-D. Để kể tuổi thơ
-4. Nên hiểu các số liệu theo thời điểm nào?
-A. Hôm nay
-B. Tương lai
-C. Bối cảnh phát biểu năm 1986
-D. Mọi năm đều giống nhau
-
-### van-9-2-item-034 (Ngữ văn 9: Thực hành tiếng Việt)
-1. WHO là tên viết tắt của tổ chức nào?
-A. Tổ chức Y tế Thế giới
-B. Tổ chức Thương mại Thế giới
-C. Liên hợp quốc
-D. Quỹ Nhi đồng Liên hợp quốc
-2. Tên viết tắt nào chỉ Quỹ Nhi đồng Liên hợp quốc?
-A. WTO
-B. UN
-C. UNICEF
-D. ASEAN
-3. Lần đầu gặp tên chưa quen nên viết thế nào?
-A. Chỉ ghi chữ cuối
-B. Tên đầy đủ kèm dạng viết tắt
-C. Tự đặt tên mới
-D. Bỏ cả tên
-4. ASEAN gắn với khu vực nào?
-A. Tây Á
-B. Bắc Âu
-C. Nam Mĩ
-D. Đông Nam Á
-
-### van-9-2-item-035 (Ngữ văn 9: Biến đổi khí hậu – mối đe doạ sự tồn vong của hành tinh chúng ta (trích Phát biểu của Tổng Thư kí Liên hợp quốc về biến đổi khí hậu, An-tô-ni-ô Gu-tê-rét))
-1. Vấn đề trung tâm là gì?
-A. Lịch sử chữ viết
-B. Bảo tồn một ngôi nhà
-C. Ứng phó biến đổi khí hậu
-D. Thể thức thư từ
-2. “Chúng ta” gợi điều gì?
-A. Trách nhiệm chung
-B. Sự tách biệt
-C. Ý từ chối
-D. Lời chế giễu
-3. Vì sao thanh niên được nhắc đến?
-A. Vì chỉ họ có trách nhiệm
-B. Vì tương lai của họ chịu tác động
-C. Vì họ không liên quan
-D. Vì họ đã giải quyết xong vấn đề
-4. Đâu là một đề xuất?
-A. Năm phát biểu
-B. Chức danh diễn giả
-C. Tên văn bản
-D. Cần hỗ trợ cộng đồng dễ bị tổn thương
-
-### van-9-2-item-036 (Ngữ văn 9: Thực hành tiếng Việt)
-1. Câu nào là câu đơn?
-A. Gió thổi, lá rơi.
-B. Trời tối, đèn sáng.
-C. Mẹ nấu cơm, bố rửa rau.
-D. Lan mở sách và đọc bài.
-2. “Vì… nên…” thể hiện quan hệ nào?
-A. Lựa chọn
-B. Nguyên nhân và kết quả
-C. Tăng tiến
-D. Đối chiếu
-3. Câu “Gió thổi, lá rơi” có mấy vế?
-A. Hai
-B. Một
-C. Ba
-D. Bốn
-4. Cặp từ nào biểu thị điều kiện và kết quả?
-A. Tuy… nhưng…
-B. Không những… mà còn…
-C. Nếu… thì…
-D. Càng… càng…
-
-### van-9-2-item-037 (Ngữ văn 9: Bài ca chúc Tết thanh niên (Phan Bội Châu))
-1. Tác giả gửi lời chúc tới ai?
-A. Thanh niên
-B. Khách buôn
-C. Quan lại
-D. Người đi đường
-2. Thể thơ của bài là gì?
-A. Lục bát
-B. Thất ngôn tứ tuyệt
-C. Hát nói
-D. Thơ bốn chữ
-3. Lời gọi đầu bài còn có ý nghĩa nào?
-A. Đuổi chim
-B. Thôi thúc ý thức trách nhiệm
-C. Báo tan học
-D. Mời khách ăn
-4. Tác giả khuyến khích thái độ nào?
-A. Ngại việc
-B. Chỉ lo danh lợi
-C. Chờ người khác
-D. Hợp sức vì việc chung
-
-### khtn-8-2-lesson-41 (Khoa học tự nhiên 8: Môi trường và các nhân tố sinh thái)
-1. Nhân tố nào là vô sinh?
-A. Vi khuẩn
-B. Ánh sáng
-C. Chim
-D. Cây cỏ
-2. Môi trường chủ yếu của giun đất là gì?
-A. Trên cây
-B. Nước biển
-C. Trong đất
-D. Không gian vũ trụ
-3. Đâu là nhân tố hữu sinh?
-A. Con người
-B. Độ ẩm
-C. Nhiệt độ
-D. Ánh sáng
-4. Khoảng thuận lợi nằm ở đâu?
-A. Ngoài giới hạn
-B. Chỉ ở giới hạn trên
-C. Chỉ ở giới hạn dưới
-D. Trong giới hạn sinh thái
-
-### khtn-8-2-lesson-47 (Khoa học tự nhiên 8: Bảo vệ môi trường)
-1. Hành động nào giúp giảm rác nhựa?
-A. Dùng bình nước nhiều lần
-B. Đốt chai nhựa
-C. Ném chai xuống suối
-D. Tăng dùng túi một lần
-2. Nguồn nào có thể gây ô nhiễm nước?
-A. Trồng cây đúng cách
-B. Nước thải chưa xử lí
-C. Tiết kiệm điện
-D. Thu gom rác đúng nơi
-3. Việc nào góp phần hạn chế xói mòn đất?
-A. Phá rừng dốc
-B. Đổ dầu lên đất
-C. Bảo vệ thảm thực vật
-D. Khai thác cát tùy ý
-4. Khi thấy chất lỏng lạ nghi độc hại bị đổ ra sân trường, nên làm gì?
-A. Chạm thử
-B. Ngửi sát
-C. Dùng tay thu gom
-D. Tránh xa và báo giáo viên
+### toan-8-2-lesson-31 (Toán 8: Cách tính xác suất của biến cố bằng tỉ số)
+1. Gieo ngẫu nhiên một con xúc xắc sáu mặt cân đối. Xác suất của biến cố số chấm xuất hiện là một số nguyên tố là bao nhiêu?
+A. $\frac{2}{3}$
+B. $\frac{1}{2}$
+C. $\frac{1}{3}$
+D. $\frac{5}{6}$
+2. Một hộp có $5$ thẻ cùng loại ghi số $1, 2, 3, 4, 5$. Rút ngẫu nhiên một thẻ. Xác suất để thẻ rút được ghi số chẵn là gì?
+A. $\frac{3}{5}$
+B. $\frac{1}{5}$
+C. $\frac{4}{5}$
+D. $\frac{2}{5}$
+3. Tung một đồng xu cân đối một lần. Xác suất để xuất hiện mặt sấp là bao nhiêu?
+A. $\frac{1}{2}$
+B. $1$
+C. $0$
+D. $\frac{1}{4}$
+4. Lớp học có $40$ học sinh gồm $24$ nam và $16$ nữ. Chọn ngẫu nhiên một học sinh lên bảng. Xác suất chọn được học sinh nữ là bao nhiêu?
+A. $\frac{3}{5}$
+B. $\frac{2}{5}$
+C. $\frac{1}{2}$
+D. $\frac{3}{8}$
+5. Hộp có $3$ bi đỏ, $5$ bi xanh, $2$ bi vàng. Lấy ngẫu nhiên một bi. Xác suất lấy được bi đỏ là bao nhiêu?
+A. $\dfrac37$
+B. $\dfrac35$
+C. $\dfrac3{10}$
+D. $\dfrac13$
+6. Tung hai đồng xu cân đối. Xác suất để hai mặt giống nhau là bao nhiêu?
+A. $\dfrac14$
+B. $\dfrac13$
+C. $\dfrac34$
+D. $\dfrac12$
 

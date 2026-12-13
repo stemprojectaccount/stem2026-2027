@@ -1,6 +1,7 @@
 ---
 id: gdcd-9-2-lesson-10
 title: Quyền tự do kinh doanh và nghĩa vụ nộp thuế
+checked: yes
 nguon: gemini
 timanh: business tax payment; Vietnamese tax office
 images:
@@ -35,7 +36,7 @@ Mức xử lí cụ thể do pháp luật quy định tuỳ hành vi và số ti
 - Cùng bố mẹ tìm hiểu cách kê khai, xin hướng dẫn từ cơ quan thuế.
 
 ## Ví dụ
-**Ví dụ 1.** Chị Hoa mở quán ăn nhỏ. Chị đăng kí giấy phép kinh doanh, ghi nhãn thực phẩm rõ ràng và nộp thuế môn bài, thuế giá trị gia tăng đúng hạn. Việc làm của chị thể hiện quyền tự do kinh doanh gắn với nghĩa vụ nộp thuế.
+**Ví dụ 1.** Chị Hoa mở quán ăn nhỏ. Chị đăng kí giấy phép kinh doanh, ghi nhãn thực phẩm rõ ràng và kê khai, nộp các loại thuế theo quy định đúng hạn. Việc làm của chị thể hiện quyền tự do kinh doanh gắn với nghĩa vụ nộp thuế.
 
 Bước 1. Xác định chị Hoa được tự do chọn nghề kinh doanh ăn uống.
 Bước 2. Chị thực hiện đúng nghĩa vụ: đăng kí kinh doanh, nộp thuế đầy đủ.

@@ -1,0 +1,741 @@
+### khtn-8-2-lesson-38 (Khoa học tự nhiên 8: Hệ nội tiết ở người)
+## Mục tiêu
+- Nêu được tên và vị trí của các tuyến nội tiết chính trong cơ thể người.
+- Trình bày được chức năng chính của hormone do các tuyến nội tiết tiết ra.
+
+## Kiến thức cần nhớ
+Em có bao giờ tự hỏi vì sao chiều cao của chúng ta tăng lên mỗi ngày và cơ thể lớn lên không. Đó là nhờ các tuyến nội tiết trong cơ thể âm thầm làm việc. Hệ nội tiết gồm các tuyến không có ống dẫn, sản xuất ra các chất hóa học gọi là hormone rồi tiết thẳng vào máu để đến cơ quan đích. Tuyến yên nằm ở nền não, tiết hormone kích thích sự tăng trưởng và điều hòa hoạt động của các tuyến khác. Tuyến giáp nằm trước khí quản, tiết hormone thyroxine giúp điều hòa quá trình trao đổi chất. Tuyến tụy vừa tiết dịch tiêu hóa vừa tiết insulin giúp điều hòa lượng đường trong máu. Tuyến trên thận nằm phía trên thận, tiết adrenaline giúp cơ thể ứng phó khi sợ hãi hoặc căng thẳng. Các hormone này dù với lượng rất nhỏ nhưng giữ vai trò quyết định giúp cơ thể phát triển cân đối, ổn định các hoạt động sinh lý và duy trì môi trường bên trong luôn ổn định.
+**Các tuyến nội tiết và hormone chính**
+- Tuyến yên: tiết hormone tăng trưởng (GH) và hormone điều hoà các tuyến khác. Thiếu GH ở trẻ gây lùn, thừa gây cao khổng lồ.
+- Tuyến giáp: tiết thyroxine điều hoà trao đổi chất; cần iodine để tạo hormone.
+- Tuyến cận giáp: nằm sát tuyến giáp, tiết hormone điều hoà lượng calcium trong máu.
+- Tuyến tuỵ (phần nội tiết): insulin làm giảm glucose máu; glucagon làm tăng glucose máu.
+- Tuyến trên thận: tiết adrenaline giúp ứng phó khi căng thẳng, và một số hormone khác.
+- Tuyến sinh dục: tinh hoàn tiết hormone testosterone; buồng trứng tiết các hormone estrogen và progesterone; các hormone này tạo đặc điểm giới tính và điều hoà chức năng sinh sản.
+
+**Bệnh nội tiết**
+- Tiểu đường: đường huyết tăng kéo dài do thiếu insulin hoặc tế bào kém đáp ứng với insulin. Biểu hiện: khát nhiều, đi tiểu nhiều, sụt cân, mệt. Phòng và hạn chế: ăn ít đường, tăng rau quả, vận động đều, giữ cân nặng hợp lí, kiểm tra đường huyết khi có nguy cơ.
+- Bướu cổ do thiếu iodine: tuyến giáp phình to vì thiếu nguyên liệu tạo hormone. Phòng: dùng muối ăn có bổ sung iodine, ăn hải sản.
+- Vận dụng: ăn uống cân đối, ngủ đủ, hạn chế căng thẳng, không lạm dụng thuốc chứa hormone; tìm hiểu bệnh nội tiết ở địa phương qua trạm y tế và phiếu hỏi người thân (tiểu đường, bướu cổ), tính tỉ lệ và đề xuất cách phòng.
+
+## Ví dụ
+**Ví dụ 1.** Xác định vai trò của tuyến tụy trong việc điều hòa lượng đường $Glucose$ ở trong máu người.
+Bước 1. Tuyến tụy tiết ra hormone $Insulin$ khi lượng đường trong máu tăng cao sau bữa ăn.
+Bước 2. Hormone $Insulin$ thúc đẩy các tế bào hấp thụ $Glucose$ từ máu, giúp đưa nồng độ đường trở về mức ổn định bình thường.
+**Ví dụ 2.** Vì sao dùng muối iodine giúp phòng bướu cổ?
+Bước 1. Tuyến giáp cần iodine để tổng hợp thyroxine.
+Bước 2. Thiếu iodine, tuyến giáp phải hoạt động quá mức và phình to; bổ sung iodine qua muối giúp tạo đủ hormone và phòng bướu cổ.
+
+**Ví dụ 3.** Sau bữa ăn nhiều đường, glucose máu tăng. Hormone nào được tiết để điều chỉnh?
+Bước 1. Tuyến tuỵ nhận biết glucose máu tăng.
+Bước 2. Tuyến tuỵ tiết insulin, thúc đẩy tế bào hấp thụ glucose nên glucose máu giảm.
+
+## Dễ nhầm
+- Nhầm lẫn giữa tuyến có ống dẫn là tuyến ngoại tiết và tuyến không có ống dẫn là tuyến nội tiết.
+- Nhầm lẫn chức năng điều hòa lượng đường trong máu của hormone $Insulin$ do tuyến tụy tiết ra.
+
+## Tóm tắt
+- Hệ nội tiết gồm các tuyến không ống dẫn tiết hormone trực tiếp vào máu.
+- Hormone vận chuyển theo đường máu để điều hòa hoạt động của các cơ quan đích.
+- Các tuyến chính gồm tuyến yên, tuyến giáp, tuyến tụy và tuyến trên thận.
+
+CÂU HỎI
+1. Tuyến nào sau đây đóng vai trò tiết hormone $Insulin$ giúp điều hòa lượng đường ở trong máu?
+A. Tuyến yên
+B. Tuyến giáp
+C. Tuyến tụy
+D. Tuyến trên thận
+2. Bộ phận nào trong cơ thể người có vị trí nằm ở nền não và được xem là tuyến đạo diễn hoạt động của nhiều tuyến khác?
+A. Tuyến giáp
+B. Tuyến yên
+C. Tuyến tụy
+D. Tuyến trên thận
+3. Khi một người gặp tình trạng sợ hãi hoặc chạy trốn nguy hiểm, tuyến nội tiết nào sau đây sẽ tiết hormone $Adrenaline$ để tăng nhịp tim và nhịp thở?
+A. Tuyến trên thận
+B. Tuyến tụy
+C. Tuyến yên
+D. Tuyến giáp
+4. Loại hormone nào sau đây do tuyến giáp tiết ra đóng vai trò quan trọng trong việc điều hòa quá trình trao đổi chất và năng lượng của cơ thể?
+A. $Insulin$
+B. $Thyroxine$
+C. $Adrenaline$
+D. $Glucagon$
+5. Hormone nào sau đây làm giảm lượng glucose trong máu?
+A. Adrenaline
+B. Thyroxine
+C. Testosterone
+D. Insulin
+6. Bướu cổ đơn thuần ở nhiều vùng có nguyên nhân chủ yếu nào?
+A. Thiếu iodine trong khẩu phần ăn
+B. Ăn quá nhiều rau xanh
+C. Uống quá nhiều nước
+D. Thiếu ngủ do học khuya
+
+### khtn-8-2-lesson-39 (Khoa học tự nhiên 8: Da và điều hoà thân nhiệt ở người)
+## Mục tiêu
+- Nêu được cấu tạo sơ lược và các chức năng của da người.
+- Giải thích được cơ chế điều hòa thân nhiệt và cách phòng bệnh về da.
+
+## Kiến thức cần nhớ
+Em hãy tưởng tượng da giống như một lớp áo giáp vừa mềm mại vừa thông minh che chở toàn bộ cơ thể.
+- Cấu tạo của da: Gồm ba lớp chính là lớp biểu bì, lớp bì và lớp mỡ dưới da. Bên trong da có các thụ quan, tuyến mồ hôi, tuyến nhờn và lông.
+- Chức năng của da: Bảo vệ cơ thể khỏi tác nhân có hại, bài tiết chất thải, tiếp nhận cảm giác và quan trọng nhất là tham gia điều hòa thân nhiệt.
+- Điều hòa thân nhiệt: Khi trời nóng, mạch máu ở da giãn ra, tuyến mồ hoả tiết mồ hôi để tỏa nhiệt. Khi trời lạnh, mạch máu co lại, cơ chân lông co để giảm thoát nhiệt.
+**Bệnh về da và chăm sóc da**
+- Mụn trứng cá: tuyến nhờn hoạt động mạnh làm bít lỗ chân lông. Rửa mặt dịu nhẹ, không nặn mụn bằng tay để tránh nhiễm trùng và để lại sẹo.
+- Nấm da: gây ngứa, vảy, vùng da đỏ. Giữ da khô sạch, không dùng chung khăn, quần áo, đi khám khi nghi bị nấm.
+- Dị ứng da: ngứa, nổi mẩn, mề đay; tránh tác nhân gây dị ứng. Nếu kèm khó thở, sưng môi hay họng, cần cấp cứu ngay.
+- Bảo vệ da: tắm rửa sạch, uống đủ nước, ngủ đủ, ăn nhiều rau quả; ra nắng đội mũ, che chắn, dùng kem chống nắng phù hợp.
+- Mĩ phẩm an toàn: chọn sản phẩm rõ nguồn gốc, còn hạn dùng, đọc thành phần; thử trước ở vùng da nhỏ; tránh sản phẩm trôi nổi hay "tẩy trắng nhanh". Học sinh nên chăm sóc da đơn giản, không lạm dụng mĩ phẩm.
+
+**Thân nhiệt và điều hoà thân nhiệt**
+- Thân nhiệt là nhiệt độ của cơ thể; ở người khoẻ mạnh được giữ ổn định, khoảng $37\ ^\circ\text{C}$. Thân nhiệt từ khoảng $38\ ^\circ\text{C}$ trở lên thường được gọi là sốt.
+- Thực hành đo: dùng nhiệt kế điện tử; lau khô nách, đặt đầu nhiệt kế vào hõm nách, kẹp cánh tay sát người, chờ đến khi nhiệt kế báo xong rồi đọc, ghi lại. Ý nghĩa: thân nhiệt thay đổi bất thường là dấu hiệu cơ thể có vấn đề.
+- Vai trò của hệ thần kinh: trung khu điều hoà thân nhiệt nằm ở não; nhận thông tin từ thụ quan nhiệt ở da và điều khiển mạch máu, tuyến mồ hôi, cơ. Khi lạnh, mạch co lại, cơ run, nổi da gà để sinh và giữ nhiệt.
+
+**Chống nóng, chống lạnh và sơ cứu**
+- Chống nóng: mặc đồ thoáng, đội mũ, uống đủ nước, tránh nắng gắt, nghỉ nơi mát. Chống lạnh: mặc ấm, giữ khô người, giữ ấm cổ và chân, ăn uống đủ chất.
+- Cảm nóng: mệt, chóng mặt, buồn nôn, da nóng. Đưa vào chỗ mát, nới lỏng quần áo, lau mát, cho uống nước từng ngụm nếu còn tỉnh; nếu lơ mơ hoặc nặng, gọi cấp cứu.
+- Cảm lạnh: run, môi tím, nói khó. Đưa vào chỗ ấm, thay đồ ướt, ủ ấm dần, cho uống ấm nếu còn tỉnh; nặng thì gọi cấp cứu.
+- Ghép da: dùng da lành (thường từ chính người bệnh) hoặc da nuôi cấy che phủ vùng da tổn thương, như bỏng nặng. Điều tra bệnh da ở trường: lập phiếu hỏi và quan sát, tính tỉ lệ, đề xuất phòng bệnh.
+
+## Ví dụ
+**Ví dụ 1.** Khi tập thể dục vào một ngày hè oi bức, cơ thể em sẽ tiết ra rất nhiều mồ hôi. Em hãy giải thích hiện tượng này.
+Bước 1. Xác định đây là phản ứng điều hòa thân nhiệt của cơ thể khi nhiệt độ môi trường và vận động cao.
+Bước 2. Tuyến mồ hôi dưới da tăng cường tiết nước lên bề mặt da, quá trình bay hơi mồ hôi sẽ lấy đi nhiệt lượng của cơ thể, giúp làm mát và giữ ổn định thân nhiệt ở mức $37^\circ\text{C}$.
+**Ví dụ 2.** Bạn A đứng nắng lâu, thấy chóng mặt, buồn nôn, da nóng. Em hướng dẫn bạn thế nào?
+Bước 1. Đưa bạn vào chỗ râm mát, cho ngồi nghỉ, nới lỏng áo.
+Bước 2. Lau mát bằng khăn ẩm, cho uống nước từng ngụm; báo thầy cô, gọi cấp cứu nếu bạn lơ mơ hoặc không đỡ.
+
+## Dễ nhầm
+- Nhầm lẫn giữa lớp biểu bì nằm ở ngoài cùng có chức năng bảo vệ với lớp bì chứa nhiều dây thần kinh và mạch máu ở phía dưới.
+
+## Tóm tắt
+- Da gồm ba lớp và đóng vai trò như lá chắn bảo vệ cơ thể.
+- Da đóng vai trò chủ đạo trong việc duy trì thân nhiệt ổn định.
+
+CÂU HỎI
+1. Lớp nào của da chứa các tuyến mồ hôi và thụ quan cảm giác?
+A. Lớp mỡ dưới da
+B. Lớp biểu bì
+C. Lớp bì
+D. Lớp sừng
+2. Bộ phận nào đóng vai trò chủ đạo trong việc điều hòa thân nhiệt của cơ thể người?
+A. Da
+B. Dạ dày
+C. Phổi
+D. Tim
+3. Khi trời lạnh, phản ứng nào sau đây của da giúp cơ thể giảm thoát nhiệt?
+A. Tuyến mồ hôi tiết ra nhiều nước hơn để làm ấm bề mặt da
+B. Mạch máu dưới da giãn nở tối đa để tăng cường tỏa nhiệt
+C. Cơ chân lông co lại làm nổi da gà và mạch máu dưới da co lại
+D. Lớp mỡ dưới da ngừng hoạt động để sinh ra năng lượng mới
+4. Biện pháp nào sau đây giúp em bảo vệ và chăm sóc da đúng cách?
+A. Rửa mặt bằng nước nóng nhiều lần trong ngày để diệt khuẩn
+B. Giữ gìn da sạch sẽ, tránh để da bị xây xát hoặc bỏng nắng
+C. Nặn mụn thường xuyên bằng tay không để nhanh khỏi bệnh
+D. Dùng mỹ phẩm không rõ nguồn gốc để làm trắng da nhanh
+5. Trung khu điều hoà thân nhiệt nằm ở đâu?
+A. Tim
+B. Phổi
+C. Gan
+D. Não
+6. Khi nặn mụn trứng cá bằng tay có nguy cơ gì?
+A. Da trắng hơn ngay
+B. Dễ nhiễm trùng và để lại sẹo
+C. Mụn hết hẳn
+D. Không có nguy cơ
+
+### khtn-8-2-lesson-40 (Khoa học tự nhiên 8: Sinh sản ở người)
+## Mục tiêu
+- Nêu được chức năng của cơ quan sinh dục nam và cơ quan sinh dục nữ trong cơ thể người.
+- Trình bày được khái niệm thụ tinh, thụ thai và sự phát triển của thai nhi.
+
+## Kiến thức cần nhớ
+Em hãy tưởng tượng cơ thể con người chúng ta được tạo ra từ sự kết hợp kỳ diệu giữa hai tế bào sinh dục của bố và mẹ. Cơ quan sinh dục nam có nhiệm vụ sản xuất tinh trùng là tế bào sinh dục đực. Cơ quan sinh dục nữ có nhiệm vụ sản xuất trứng là tế bào sinh dục cái. Quá trình thụ tinh xảy ra khi một tinh trùng kết hợp với một trứng tạo thành hợp tử ở vòi dẫn trứng. Sau đó, hợp tử di chuyển vào tử cung để làm tổ và phát triển thành thai nhi gọi là quá trình thụ thai. Trong suốt chín tháng mười ngày mang thai, người mẹ cung cấp chất dinh dưỡng và oxy cho thai nhi qua nhau thai. Khi đủ tháng, cơ thể em bé hoàn thiện và được sinh ra ngoài qua đường âm đạo hoặc phẫu thuật.
+**Chức năng và cơ quan sinh dục**
+- Chức năng chung: tạo tế bào sinh dục, tiết hormone sinh dục; ở nữ còn nuôi thai và sinh con.
+- Cơ quan sinh dục nam: tinh hoàn (sinh tinh trùng, tiết hormone testosterone), mào tinh, ống dẫn tinh, túi tinh và tuyến tiền liệt (tiết dịch), dương vật.
+- Cơ quan sinh dục nữ: buồng trứng (tạo trứng, tiết estrogen và progesterone), vòi dẫn trứng (nơi thường xảy ra thụ tinh), tử cung (nơi thai phát triển), âm đạo.
+
+**Kinh nguyệt và tránh thai**
+- Chu kì kinh nguyệt: mỗi chu kì thường có một trứng chín rụng khoảng giữa chu kì. Nếu không thụ tinh, lớp niêm mạc tử cung bong ra, gây hành kinh kéo dài vài ngày. Chu kì thường khoảng 28 ngày nhưng khác nhau giữa mỗi người.
+- Vệ sinh khi hành kinh: thay băng vệ sinh đều, vệ sinh sạch sẽ, ăn uống đủ chất, nghỉ ngơi hợp lí, theo dõi chu kì.
+- Tránh thai: bao cao su, thuốc tránh thai (theo chỉ định của bác sĩ), dụng cụ tử cung... Bao cao su còn giúp giảm nguy cơ bệnh lây qua đường tình dục. Ý nghĩa: chủ động kế hoạch hoá gia đình, bảo vệ sức khoẻ; vị thành niên cần hiểu biết và tránh quan hệ sớm.
+
+**Bệnh lây qua đường tình dục**
+- HIV/AIDS: virus HIV làm suy giảm miễn dịch. Lây qua quan hệ tình dục không an toàn, đường máu (dùng chung kim tiêm) và từ mẹ sang con. Không lây qua bắt tay, ôm, ăn chung, muỗi đốt. Giang mai và lậu do vi khuẩn gây ra, cần được khám và điều trị theo chỉ định của bác sĩ.
+- Phòng chống: sống lành mạnh, chung thuỷ, dùng bao cao su, không dùng chung kim tiêm, khám sớm khi nghi ngờ. Thái độ: thông cảm, không kì thị, không phân biệt đối xử với người nhiễm.
+
+**Sức khoẻ sinh sản vị thành niên**
+- Tuổi dậy thì có nhiều thay đổi về cơ thể và tâm lí; mỗi bạn bắt đầu lúc khác nhau. Cần giữ vệ sinh cá nhân, ăn ngủ điều độ, vận động, tìm hiểu kiến thức đúng và hỏi người lớn tin cậy.
+- Tình bạn, tình yêu tuổi học trò: tôn trọng, biết giới hạn, không để ảnh hưởng học tập. Mang thai sớm ảnh hưởng sức khoẻ của mẹ và con, học tập, tâm lí.
+- Điều tra hiểu biết của học sinh: lập phiếu hỏi ẩn danh, câu hỏi phù hợp lứa tuổi, chọn mẫu, thu thập, tính tỉ lệ trả lời đúng, báo cáo và đề xuất tuyên truyền; tôn trọng riêng tư.
+
+## Ví dụ
+**Ví dụ 1.** Xác định nơi diễn ra quá trình thụ tinh trong cơ thể người.
+Bước 1. Nhớ lại kiến thức về hệ sinh dục nữ và quá trình sinh sản.
+Bước 2. Xác định vị trí gặp nhau của tinh trùng và trứng là ở vòi dẫn trứng.
+**Ví dụ 2.** Vì sao HIV không lây khi ăn chung hoặc bắt tay người nhiễm?
+Bước 1. HIV lây qua máu, dịch sinh dục và từ mẹ sang con, không qua tiếp xúc thông thường.
+Bước 2. Vì vậy ta không kì thị, vẫn có thể học tập, vui chơi cùng người nhiễm.
+
+**Ví dụ 3.** Nêu hai việc giúp giữ vệ sinh khi hành kinh.
+Bước 1. Thay băng vệ sinh đều và vệ sinh sạch sẽ.
+Bước 2. Ăn uống đủ chất, nghỉ ngơi hợp lí.
+
+## Dễ nhầm
+- Nhầm lẫn giữa khái niệm thụ tinh là sự kết hợp giữa trứng và tinh trùng với thụ thai là quá trình hợp tử làm tổ trong tử cung.
+
+## Tóm tắt
+- Cơ quan sinh dục nam tạo tinh trùng, cơ quan sinh dục nữ tạo trứng.
+- Thụ tinh là trứng kết hợp với tinh trùng tạo thành hợp tử.
+- Thụ thai là hợp tử làm tổ ở tử cung và phát triển thành thai nhi.
+
+CÂU HỎI
+1. Quá trình thụ tinh ở người thường diễn ra tại cơ quan nào sau đây?
+A. Buồng trứng của cơ thể nữ.
+B. Vòi dẫn trứng của cơ thể nữ.
+C. Tử cung trong cơ thể người mẹ.
+D. Âm đạo của hệ sinh dục nữ.
+2. Bộ phận nào là nơi sản xuất ra tế bào sinh dục đực trong cơ thể nam giới?
+A. Ống dẫn tinh.
+B. Tuyến tiền liệt.
+C. Tinh hoàn.
+D. Dương vật.
+3. Sự kiện nào đánh dấu mốc hợp tử bắt đầu làm tổ và phát triển thành thai nhi?
+A. Thụ tinh.
+B. Thụ thai.
+C. Sinh con.
+D. Rụng trứng.
+4. Thai nhi nhận chất dinh dưỡng và oxy trực tiếp từ cơ thể mẹ thông qua bộ phận nào?
+A. Nước ối.
+B. Dây rốn và nhau thai.
+C. Vách tử cung.
+D. Thành vòi trứng.
+5. Cơ quan nào của nam vừa sinh tinh trùng vừa tiết hormone testosterone?
+A. Tinh hoàn
+B. Ống dẫn tinh
+C. Tuyến tiền liệt
+D. Túi tinh
+6. Hoạt động nào sau đây KHÔNG làm lây HIV?
+A. Dùng chung kim tiêm
+B. Quan hệ tình dục không an toàn
+C. Mẹ nhiễm HIV truyền sang con
+D. Ăn chung mâm cơm, bắt tay
+
+### khtn-8-2-lesson-41 (Khoa học tự nhiên 8: Môi trường và các nhân tố sinh thái)
+## Mục tiêu
+- Phân biệt các loại môi trường sống và nhân tố sinh thái.
+- Giải thích giới hạn sinh thái và ảnh hưởng của ánh sáng, nhiệt độ, độ ẩm.
+
+## Kiến thức cần nhớ
+**Môi trường sống** gồm các yếu tố bao quanh sinh vật, tác động trực tiếp hoặc gián tiếp tới hoạt động sống. Bốn nhóm môi trường thường gặp là nước, trên cạn, trong đất và sinh vật. Ví dụ cá sống trong nước, giun đất sống trong đất, nhiều kí sinh trùng sống trên hoặc trong cơ thể sinh vật khác.
+
+**Nhân tố sinh thái** là yếu tố môi trường có ảnh hưởng đến sinh vật. Nhân tố vô sinh gồm ánh sáng, nhiệt độ, độ ẩm, nước và đất. Nhân tố hữu sinh gồm các sinh vật và tác động của chúng, kể cả con người.
+
+Giới hạn sinh thái là khoảng giá trị của một nhân tố mà sinh vật có thể tồn tại và phát triển. Trong đó có khoảng thuận lợi, nơi hoạt động sống diễn ra tốt, và khoảng chống chịu, nơi hoạt động bị hạn chế. Vượt giới hạn dưới hoặc giới hạn trên, sinh vật có thể không tồn tại được.
+
+Mỗi loài có giới hạn khác nhau. Nhiệt độ, độ ẩm và ánh sáng ảnh hưởng tới sự phân bố của sinh vật. Các đặc điểm thích nghi giúp sinh vật sống trong điều kiện phù hợp.
+**Ví dụ và đồ thị giới hạn sinh thái**
+- Nhiệt độ: cá rô phi chịu được nhiệt độ trong khoảng khoảng $5,6$ đến $42\ ^\circ\text{C}$, thuận lợi nhất ở khoảng $30\ ^\circ\text{C}$. Dưới $5,6\ ^\circ\text{C}$ hoặc trên $42\ ^\circ\text{C}$ cá chết. Cá khác loài có giới hạn khác nhau.
+- Ánh sáng: cây ưa sáng (lúa, ngô, bạch đàn) cần nhiều ánh sáng, mọc nơi thoáng; cây ưa bóng (lá lốt, vạn niên thanh) sống tốt nơi ít sáng, dưới tán cây. Đặt cây ưa bóng ra nắng gắt có thể bị cháy lá, đặt cây ưa sáng vào chỗ tối sẽ còi cọc.
+- Đồ thị giới hạn sinh thái: trục ngang là giá trị nhân tố (ví dụ nhiệt độ), trục đứng là mức độ sống, sinh trưởng. Đường cong dạng chuông: đỉnh là điểm cực thuận (tốt nhất); hai đầu là giới hạn dưới và giới hạn trên; vùng gần đỉnh là khoảng thuận lợi; hai vùng sát giới hạn là khoảng chống chịu; ngoài hai đầu sinh vật không sống được.
+- Loài có giới hạn rộng đối với nhiều nhân tố thường phân bố rộng.
+
+## Ví dụ
+**Ví dụ 1.** Rêu mọc nhiều ở góc sân ẩm và ít nắng. Xác định hai nhân tố. Bước 1. Góc sân khác về độ ẩm và mức chiếu sáng. Bước 2. Đó là hai nhân tố vô sinh.
+
+**Ví dụ 2.** Một loài cá có khoảng chịu nhiệt từ 15 đến 32 độ C. Dự đoán khi nhiệt độ đạt 40 độ C. Bước 1. 40 lớn hơn giới hạn trên. Bước 2. Cá có thể không sống được nếu điều kiện kéo dài.
+**Ví dụ 3.** Cá rô phi có giới hạn nhiệt khoảng từ $5,6$ đến $42\ ^\circ\text{C}$. Chiều rộng giới hạn là bao nhiêu và ở $45\ ^\circ\text{C}$ điều gì xảy ra?
+Bước 1. Chiều rộng: $42 - 5,6 = 36,4\ ^\circ\text{C}$.
+Bước 2. $45 > 42$ nên vượt giới hạn trên, cá có thể chết nếu điều kiện kéo dài.
+
+## Dễ nhầm
+- Khoảng thuận lợi nằm trong giới hạn sinh thái; toàn bộ giới hạn không đều thuận lợi.
+
+## Tóm tắt
+- Có nhiều loại môi trường sống.
+- Nhân tố sinh thái gồm vô sinh và hữu sinh.
+- Mỗi loài có giới hạn sinh thái riêng.
+
+CÂU HỎI
+1. Nhân tố nào là vô sinh?
+A. Vi khuẩn
+B. Ánh sáng
+C. Chim
+D. Cây cỏ
+2. Môi trường chủ yếu của giun đất là gì?
+A. Trên cây
+B. Nước biển
+C. Trong đất
+D. Không gian vũ trụ
+3. Đâu là nhân tố hữu sinh?
+A. Con người
+B. Độ ẩm
+C. Nhiệt độ
+D. Ánh sáng
+4. Khoảng thuận lợi nằm ở đâu?
+A. Ngoài giới hạn
+B. Chỉ ở giới hạn trên
+C. Chỉ ở giới hạn dưới
+D. Trong giới hạn sinh thái
+5. Trên đồ thị giới hạn sinh thái, điểm cao nhất của đường cong thể hiện điều gì?
+A. Giới hạn dưới
+B. Giới hạn trên
+C. Điểm cực thuận
+D. Khoảng chống chịu
+6. Cây lá lốt thường mọc tốt dưới tán cây hoặc nơi ít ánh sáng. Cây này thuộc nhóm nào?
+A. Cây ưa sáng
+B. Cây ưa nóng
+C. Cây ưa bóng
+D. Cây ưa khô
+
+### khtn-8-2-lesson-42 (Khoa học tự nhiên 8: Quần thể sinh vật)
+## Mục tiêu
+- Nêu được khái niệm quần thể sinh vật và lấy ví dụ minh họa thực tế.
+- Nhận biết các đặc trưng cơ bản của quần thể sinh vật như mật độ và tỉ lệ giới tính.
+
+## Kiến thức cần nhớ
+Em hãy quan sát một rừng cây thông đang cùng sinh sống trên một ngọn đồi. Quần thể sinh vật là tập hợp các cá thể cùng loài, cùng sinh sống trong một không gian nhất định, ở một thời điểm nhất định và có khả năng sinh sản tạo ra thế hệ mới. 
+
+- Các cá thể trong quần thể phải cùng một loài sinh vật, ví dụ như đàn cá chép trong hồ nước hoặc rừng cây tràm.
+- Mật độ quần thể là số lượng cá thể trên một đơn vị diện tích hoặc thể tích, ví dụ như số con chim trên một hecta rừng.
+- Tỉ lệ giới tính là tỉ lệ giữa số lượng cá thể đực và cái, ảnh hưởng lớn tới khả năng sinh sản của loài.
+- Nhóm tuổi của quần thể gồm tuổi trước sinh sản, tuổi sinh sản và tuổi sau sinh sản, quyết định mức độ sinh sản của quần thể.
+- Sự tăng trưởng của quần thể là mức độ tăng số lượng cá thể theo thời gian tùy thuộc vào nguồn sống và điều kiện môi trường.
+**Các kiểu phân bố cá thể trong quần thể**
+- Phân bố đều: các cá thể cách nhau gần đều, như cây trồng thẳng hàng trong rừng trồng; thường do cạnh tranh gay gắt hoặc con người bố trí.
+- Phân bố ngẫu nhiên: cá thể rải rác không theo quy luật, như một số loài sâu trên ruộng, cỏ dại ngoài bãi, khi môi trường đồng đều.
+- Phân bố theo nhóm: cá thể tụ họp thành nhóm, như đàn cá, đàn voi, bụi tre mọc thành cụm; giúp tìm thức ăn, tự vệ nhưng có thể cạnh tranh trong nhóm. Đây là kiểu phổ biến.
+- Mật độ cá thể = số cá thể : diện tích (hoặc thể tích). Tỉ lệ giới tính thường gần $1:1$ nhưng thay đổi theo loài và điều kiện sống.
+
+**Biện pháp bảo vệ quần thể**
+- Bảo vệ sinh cảnh (rừng, đất ngập nước), hạn chế săn bắt, đánh bắt quá mức, nhân nuôi các loài quý hiếm rồi thả về tự nhiên, lập khu bảo tồn, tuyên truyền người dân bảo vệ loài nguy cấp.
+
+## Ví dụ
+**Ví dụ 1.** Xác định đâu là một quần thể sinh vật trong tự nhiên.
+Bước 1. Xét các tập hợp sinh vật gồm: đàn ong mật làm tổ trong một khu vườn, tập hợp các loài cá ở một khúc sông, các con chim trên một cái cây.
+Bước 2. Chỉ có đàn ong mật là tập hợp các cá thể cùng loài, cùng sống ở một khu vườn và giao phối với nhau, nên đó là quần thể sinh vật.
+**Ví dụ 2.** Khu rừng $4\text{ ha}$ có $120$ con chim cùng loài. Tính mật độ.
+Bước 1. Mật độ = số cá thể : diện tích.
+Bước 2. $120 : 4 = 30$ con/ha.
+
+**Ví dụ 3.** Hàng cây bạch đàn trồng thẳng hàng cách đều nhau thuộc kiểu phân bố nào?
+Bước 1. Các cá thể cách nhau gần đều.
+Bước 2. Đó là kiểu phân bố đều.
+
+## Dễ nhầm
+- Nhầm lẫn giữa quần thể sinh vật với quần xã sinh vật vì quần thể chỉ gồm một loài còn quần xã gồm nhiều loài khác nhau.
+
+## Tóm tắt
+- Quần thể sinh vật là tập hợp cá thể cùng loài, cùng không gian và thời gian.
+- Các đặc trưng cơ bản gồm mật độ, tỉ lệ giới tính, nhóm tuổi và sự tăng trưởng.
+
+CÂU HỎI
+1. Tập hợp nào sau đây được coi là một quần thể sinh vật?
+A. Các con vi khuẩn sống trong dạ dày của một con bò.
+B. Rừng cây thông nhựa cùng sống trên một sườn đồi.
+C. Tất cả các loài cá và tôm sống trong một cái hồ lớn.
+D. Các con chim và côn trùng trên một cánh đồng lúa.
+2. Đặc trưng nào sau đây không phải là đặc trưng cơ bản của quần thể sinh vật?
+A. Mật độ cá thể trong không gian sống.
+B. Tỉ lệ cá thể đực và cái của loài.
+C. Thành phần loài sinh sống trong khu vực.
+D. Các nhóm tuổi sinh học của quần thể.
+3. Mật độ của quần thể sinh vật được tính bằng cách nào?
+A. Số lượng cá thể trên một đơn vị diện tích hoặc thể tích.
+B. Tổng số lượng các loài sinh vật có trong khu vực sống.
+C. Khối lượng trung bình của tất cả cá thể trong quần thể.
+D. Tỉ lệ phần trăm giữa cá thể non và cá thể trưởng thành.
+4. Nhóm tuổi nào đóng vai trò quyết định chủ yếu đến mức độ sinh sản của quần thể?
+A. Nhóm tuổi trước sinh sản.
+B. Nhóm tuổi đang sinh sản.
+C. Nhóm tuổi sau sinh sản.
+D. Nhóm tuổi già và yếu.
+5. Tập hợp nào sau đây là kiểu phân bố theo nhóm?
+A. Cây trồng thẳng hàng trong vườn
+B. Mẫu sâu xuất hiện rải rác ngẫu nhiên
+C. Cá thể nằm cách đều nhau
+D. Đàn voi sống tụ họp theo bầy
+6. Biện pháp nào góp phần bảo vệ quần thể loài nguy cấp?
+A. Mở rộng khai thác rừng
+B. Bảo vệ sinh cảnh, hạn chế săn bắt và nhân nuôi rồi thả về tự nhiên
+C. Đánh bắt quá mức
+D. Đốt rừng làm nương
+
+### khtn-8-2-lesson-43 (Khoa học tự nhiên 8: Quần xã sinh vật)
+## Mục tiêu
+- Nêu được khái niệm quần xã sinh vật và các đặc trưng cơ bản của quần xã.
+- Lấy được ví dụ thực tế về một quần xã sinh vật quanh ta.
+
+## Kiến thức cần nhớ
+Em hãy quan sát khu vườn rau nhà mình, em sẽ thấy không chỉ có rau cải mà còn có cả sâu ăn lá, chim sẻ, giun đất và nhiều loài vi sinh vật cùng sinh sống. 
+
+Quần xã sinh vật là tập hợp các quần thể sinh vật thuộc nhiều loài khác nhau, cùng sống trong một không gian và thời gian nhất định, có mối quan hệ gắn bó mật thiết với nhau và với môi trường.
+
+- Độ đa dạng của quần xã thể hiện qua số lượng loài và số lượng cá thể của mỗi loài.
+- Loài ưu thế là loài đóng vai trò quan trọng trong quần xã do số lượng nhiều hoặc sinh khối lớn.
+- Loài đặc trưng là loài chỉ có ở một quần xã nào đó hoặc có số lượng nhiều hơn hẳn các loài khác.
+- Mối quan hệ giữa các loài gồm hỗ trợ như cộng sinh, hợp tác và đối kháng như cạnh tranh, ký sinh, sinh vật ăn sinh vật khác.
+**Biện pháp bảo vệ đa dạng sinh học**
+- Thành lập và quản lí khu bảo tồn (vườn quốc gia, khu bảo tồn thiên nhiên) để giữ nguyên nơi sống của nhiều loài.
+- Chống săn bắt, buôn bán trái phép động vật hoang dã và khai thác quá mức tài nguyên.
+- Trồng rừng, phục hồi rừng, bảo vệ rừng đầu nguồn, rừng ngập mặn.
+- Kiểm soát loài ngoại lai xâm hại, hạn chế ô nhiễm môi trường.
+- Tuyên truyền, giáo dục để mọi người cùng tham gia bảo vệ thiên nhiên. Học sinh có thể tham gia trồng cây, không mua bán, săn bắt động vật hoang dã, nhặt rác.
+
+## Ví dụ
+**Ví dụ 1.** Xác định loài ưu thế trong một khu rừng thông.
+Bước 1. Quan sát không gian sống và thống kê các loài sinh vật chủ yếu có trong khu rừng đó.
+Bước 2. Nhận thấy cây thông chiếm sinh khối lớn nhất và tạo ra điều kiện sống cho các loài khác, vậy cây thông là loài ưu thế.
+**Ví dụ 2.** Vì sao lập vườn quốc gia giúp bảo vệ đa dạng sinh học?
+Bước 1. Vườn quốc gia giữ nguyên rừng và nơi sống của nhiều loài.
+Bước 2. Việc săn bắt, khai thác được kiểm soát nên nhiều loài, trong đó có loài quý hiếm, được bảo vệ.
+
+## Dễ nhầm
+- Nhầm lẫn giữa quần thể sinh vật chỉ gồm các cá thể cùng một loài với quần xã sinh vật bao gồm nhiều loài khác nhau.
+
+## Tóm tắt
+- Quần xã sinh vật là tập hợp nhiều quần thể sinh vật cùng chung sống trong một không gian.
+- Quần xã có các đặc trưng cơ bản như độ đa dạng, loài ưu thế và loài đặc trưng.
+- Các loài trong quần xã có mối quan hệ hỗ trợ hoặc đối kháng lẫn nhau.
+
+CÂU HỎI
+1. Tập hợp các quần thể sinh vật thuộc nhiều loài khác nhau cùng sống ở một khu vực trong một khoảng thời gian nhất định được gọi là gì?
+A. Quần xã sinh vật.
+B. Quần thể sinh vật.
+C. Hệ sinh thái rừng.
+D. Môi trường sống.
+2. Loài sinh vật đóng vai trò quan trọng hàng đầu trong quần xã do có số lượng nhiều hoặc sinh khối lớn được gọi là gì?
+A. Loài đặc trưng.
+B. Loài ưu thế.
+C. Loài ngẫu nhiên.
+D. Loài bản địa.
+3. Trong các mối quan hệ sinh học sau đây, mối quan hệ nào thuộc nhóm quan hệ đối kháng giữa các loài trong quần xã?
+A. Cộng sinh giữa vi khuẩn nốt sần và cây họ Đậu.
+B. Hợp tác giữa chim mỏ đỏ và loài thú lớn.
+C. Cạnh tranh giành thức ăn giữa các loài thú ăn thịt.
+D. Hội sinh giữa cá ép và cá lớn dưới đại dương.
+4. Yếu tố nào sau đây không phải là đặc trưng cơ bản của một quần xã sinh vật tự nhiên?
+A. Độ đa dạng về số lượng loài sinh vật.
+B. Tỷ lệ đực cái trong từng quần thể nhỏ.
+C. Sự có mặt của loài ưu thế trong sinh cảnh.
+D. Sự xuất hiện của loài đặc trưng cho khu vực.
+5. Biện pháp nào sau đây giúp bảo vệ đa dạng sinh học?
+A. Thành lập khu bảo tồn và trồng rừng
+B. Mở rộng chặt phá rừng lấy gỗ
+C. Săn bắt động vật hoang dã làm thực phẩm
+D. Thả nhiều loài ngoại lai vào hồ tự nhiên
+6. Học sinh THCS có thể làm gì để bảo vệ đa dạng sinh học?
+A. Mua bán động vật hoang dã làm thú cưng
+B. Xả rác xuống sông
+C. Không săn bắt, mua bán động vật hoang dã và tham gia trồng cây
+D. Bẻ cành, hái hoa ở vườn quốc gia
+
+### khtn-8-2-lesson-44 (Khoa học tự nhiên 8: Hệ sinh thái)
+## Mục tiêu
+- Nêu được khái niệm hệ sinh thái và lấy ví dụ minh họa về hệ sinh thái.
+- Phân tích được các thành phần cấu trúc của một hệ sinh thái.
+
+## Kiến thức cần nhớ
+Em hãy quan sát một cái ao nhỏ trong vườn trường, nơi có cá bơi lội, rong rêu phát triển cùng ánh sáng mặt trời và nguồn nước. Đó chính là một hệ sinh thái thu nhỏ. Hệ sinh thái bao gồm quần xã sinh vật và môi trường sống của chúng, hay còn gọi là sinh cảnh. Trong hệ thống này, các sinh vật luôn có tác động qua lại lẫn nhau và với các yếu tố vô sinh xung quanh.
+
+- Thành phần vô sinh: các yếu tố không có sự sống như ánh sáng, nhiệt độ, nước, không khí và đất đá.
+- Thành phần hữu sinh: các sinh vật trong quần xã, được chia thành ba nhóm chính.
+- Sinh vật sản xuất: chủ yếu là thực vật có khả năng tự tổng hợp chất hữu cơ từ các chất vô sinh nhờ quá trình quang hợp.
+- Sinh vật tiêu thụ: gồm động vật ăn thực vật và động vật ăn thịt, không tự tổng hợp được chất hữu cơ mà phải lấy từ sinh vật khác.
+- Sinh vật phân giải: gồm vi khuẩn và nấm, có vai trò phân hủy xác sinh vật và chất thải thành chất dinh dưỡng cho đất.
+**Các kiểu hệ sinh thái và ví dụ**
+- Hệ sinh thái trên cạn: rừng mưa nhiệt đới, đồng cỏ, hoang mạc, đồng ruộng, vườn.
+- Hệ sinh thái nước ngọt: ao, hồ, sông, suối, ruộng lúa nước.
+- Hệ sinh thái nước mặn: biển, rạn san hô; rừng ngập mặn ở ven biển là hệ sinh thái chuyển tiếp giữa đất liền và biển.
+
+**Chuỗi thức ăn, lưới thức ăn, tháp sinh thái**
+- Chuỗi thức ăn là dãy sinh vật có quan hệ dinh dưỡng, mỗi sinh vật là một mắt xích, ăn mắt xích trước và bị mắt xích sau ăn. Ví dụ: lúa $\rightarrow$ châu chấu $\rightarrow$ ếch $\rightarrow$ rắn $\rightarrow$ diều hâu. Sinh vật phân giải (vi khuẩn, nấm) phân huỷ xác ở mọi bậc.
+- Lưới thức ăn gồm nhiều chuỗi thức ăn có chung mắt xích, nối với nhau thành mạng. Lưới thức ăn càng phức tạp thì hệ sinh thái càng ổn định.
+- Tháp sinh thái biểu diễn các bậc dinh dưỡng bằng các hình chữ nhật xếp chồng: tháp số lượng, tháp sinh khối, tháp năng lượng. Thường ở đáy là sinh vật sản xuất rồi nhỏ dần lên các bậc trên.
+
+**Vòng tuần hoàn chất và dòng năng lượng**
+- Vòng tuần hoàn chất: sinh vật sản xuất hút chất vô cơ từ môi trường tạo chất hữu cơ; sinh vật tiêu thụ ăn; xác và chất thải được sinh vật phân giải biến thành chất vô cơ trả lại môi trường, rồi cây hút lại. Chất được tái sử dụng liên tục.
+- Dòng năng lượng: bắt nguồn từ Mặt Trời, cây quang hợp cố định năng lượng, rồi truyền qua các bậc dinh dưỡng. Ở mỗi bậc, phần lớn năng lượng mất đi qua hô hấp và nhiệt; chỉ khoảng $10\%$ năng lượng truyền lên bậc kế tiếp. Năng lượng không tuần hoàn mà đi theo một chiều.
+
+**Bảo vệ hệ sinh thái ở Việt Nam**
+- Rừng: giữ đất, giữ nước, điều hoà khí hậu, nơi ở của nhiều loài; nguy cơ từ phá rừng, cháy rừng. Biển và ven biển (rừng ngập mặn, rạn san hô): cho thuỷ sản, chắn sóng, chống xói lở; nguy cơ từ đánh bắt quá mức, rác nhựa, ô nhiễm dầu. Nông nghiệp: cho lương thực; nguy cơ từ lạm dụng phân bón và thuốc bảo vệ thực vật, đất bạc màu. Biện pháp: trồng và bảo vệ rừng, khai thác hợp lí, giảm rác thải, canh tác bền vững.
+
+**Thực hành điều tra thành phần quần xã**
+- Chọn một khu vực (vườn trường), kẻ ô tiêu chuẩn (ví dụ $1\text{ m} \times 1\text{ m}$ cho cỏ), quan sát và ghi tên loài, đếm số cá thể từng loài, ghi vào bảng (loài, số cá thể, nhóm sinh vật), tính mật độ, vẽ chuỗi thức ăn. An toàn: đeo găng, không chạm vào loài lạ, không giẫm nát cây, thả lại động vật sau khi quan sát.
+
+## Ví dụ
+**Ví dụ 1.** Xác định thành phần vô sinh trong hệ sinh thái rừng mưa nhiệt đới.
+Bước 1. Nhận diện các yếu tố không có sự sống trong khu vực rừng mưa.
+Bước 2. Chọn ra các yếu tố như ánh sáng mặt trời, lượng mưa lớn, nhiệt độ cao và đất đai màu mỡ.
+
+**Ví dụ 2.** Phân loại nhóm sinh vật tiêu thụ trong hệ sinh thái đồng cỏ.
+Bước 1. Tìm các sinh vật không tự tổng hợp được chất hữu cơ trong đồng cỏ.
+Bước 2. Xác định các loài như châu chấu ăn cỏ và ếch nhái ăn côn trùng là sinh vật tiêu thụ.
+**Ví dụ 3.** Cho sinh vật: cỏ, châu chấu, ếch, rắn. Viết chuỗi thức ăn và nêu bậc dinh dưỡng của ếch.
+Bước 1. Chuỗi: cỏ $\rightarrow$ châu chấu $\rightarrow$ ếch $\rightarrow$ rắn.
+Bước 2. Cỏ là bậc 1 (sản xuất), châu chấu bậc 2, ếch bậc 3.
+
+**Ví dụ 4.** Sinh vật sản xuất tích luỹ $10000\text{ kJ}$. Tính năng lượng ở bậc tiêu thụ thứ ba, nếu mỗi bậc chỉ truyền $10\%$.
+Bước 1. Bậc tiêu thụ 1: $10000 \cdot 10\% = 1000\text{ kJ}$; bậc 2: $100\text{ kJ}$.
+Bước 2. Bậc tiêu thụ 3: $100 \cdot 10\% = 10\text{ kJ}$.
+
+## Dễ nhầm
+- Nhầm lẫn giữa sinh vật sản xuất và sinh vật tiêu thụ vì nghĩ rằng tất cả thực vật và động vật đều giống nhau.
+
+## Tóm tắt
+- Hệ sinh thái gồm quần xã sinh vật và môi trường sống của chúng.
+- Cấu trúc hệ sinh thái gồm thành phần vô sinh và thành phần hữu sinh.
+- Thành phần hữu sinh gồm sinh vật sản xuất, sinh vật tiêu thụ và sinh vật phân giải.
+
+CÂU HỎI
+1. Thành phần nào sau đây thuộc nhóm sinh vật phân giải trong hệ sinh thái?
+A. Cây xanh quang hợp tạo ra chất hữu cơ.
+B. Vi khuẩn và nấm mốc sống hoại sinh.
+C. Con bò ăn cỏ trên đồng cỏ xanh.
+D. Chim ăn sâu trên cành cây cao.
+2. Hệ sinh thái bao gồm những thành phần cơ bản nào?
+A. Chỉ có các loài động vật và thực vật sống trong cùng một khu vực.
+B. Chỉ có các yếu tố không có sự sống như đất, nước và không khí.
+C. Quần xã sinh vật cùng với môi trường sống của chúng là sinh cảnh.
+D. Các loài sinh vật sản xuất và sinh vật tiêu thụ không cần ánh sáng.
+3. Nhóm sinh vật nào có khả năng tự tổng hợp chất hữu cơ từ các chất vô sinh?
+A. Sinh vật tiêu thụ bậc cao chuyên ăn thịt.
+B. Sinh vật phân giải xác chết và chất thải.
+C. Sinh vật sản xuất như thực vật và tảo.
+D. Động vật ăn thực vật sống ở trong rừng.
+4. Phát biểu nào sau đây đúng khi nói về thành phần vô sinh của hệ sinh thái?
+A. Bao gồm tất cả các loài vi khuẩn và nấm có trong đất.
+B. Bao gồm các yếu tố không có sự sống như ánh sáng và nước.
+C. Bao gồm toàn bộ các loài động vật ăn thực vật và ăn thịt.
+D. Bao gồm các loài thực vật xanh đóng vai trò tạo ra chất hữu cơ.
+5. Trong chuỗi thức ăn lúa $\rightarrow$ châu chấu $\rightarrow$ ếch, sinh vật sản xuất là gì?
+A. Lúa
+B. Châu chấu
+C. Ếch
+D. Vi khuẩn
+6. Năng lượng truyền từ bậc dinh dưỡng này lên bậc kế tiếp có đặc điểm nào?
+A. Tăng dần
+B. Không đổi
+C. Chỉ khoảng một phần mười được truyền lên, phần lớn mất đi
+D. Truyền hết toàn bộ
+
+### khtn-8-2-lesson-45 (Khoa học tự nhiên 8: Sinh quyển)
+## Mục tiêu
+- Nêu được khái niệm sinh quyển và các khu sinh học trên Trái Đất.
+- Trân trọng ý nghĩa của sinh quyển đối với sự sống nhân loại.
+
+## Kiến thức cần nhớ
+Em hãy quan sát một khu rừng xanh mát quanh nhà, em có biết toàn bộ sinh vật sống trên Trái Đất tạo thành một lớp vỏ đặc biệt không.
+- Khái niệm: Sinh quyển là thể tổng thể toàn bộ các sinh vật sống trên Trái Đất, bao gồm phần dưới của khí quyển, toàn bộ thủy quyển và phần trên của thạch quyển.
+- Giới hạn: Sinh quyển kéo dài từ đáy vực thẳm đại dương sâu nhất đến lớp đất đá trên cạn và tầng thấp của không gian.
+- Các khu sinh học: Là những vùng sinh thái lớn trên cạn phân hóa theo khí hậu, bao gồm khu sinh học trên cạn như rừng mưa nhiệt đới, hoang mạc, đồng rêu và khu sinh học dưới nước như nước ngọt và nước mặn.
+**Các khu sinh học tiêu biểu**
+- Rừng mưa nhiệt đới: nóng ẩm, mưa nhiều, đa dạng sinh học rất cao. Savan và đồng cỏ: mưa vừa, cỏ phát triển, nhiều thú ăn cỏ. Hoang mạc: rất ít mưa, thực vật chịu hạn như xương rồng, nhiều động vật hoạt động ban đêm. Đồng rêu: rất lạnh, thực vật thấp như rêu, địa y.
+- Khu sinh học dưới nước: nước ngọt (ao, hồ, sông, suối) và nước mặn (biển, đại dương, rạn san hô, rừng ngập mặn ven biển).
+- Ở Việt Nam có một số khu dự trữ sinh quyển thế giới được công nhận, như Cần Giờ, Cát Tiên, Cù Lao Chàm - Hội An.
+
+**Vai trò của sinh quyển**
+- Cung cấp oxygen, thức ăn, nước, nguyên liệu; điều hoà khí hậu; tham gia vòng tuần hoàn carbon, nước và các chất. Hoạt động của con người như phá rừng, ô nhiễm có thể làm sinh quyển suy giảm, nên cần bảo vệ.
+
+## Ví dụ
+**Ví dụ 1.** Xác định thành phần cấu tạo chính của sinh quyển.
+Bước 1. Em nhớ lại các tầng bao quanh Trái Đất gồm không khí, nước và đất đá.
+Bước 2. Sinh vật phân bố ở cả ba tầng này nên sinh quyển bao gồm phần dưới khí quyển, toàn bộ thủy quyển và phần trên thạch quyển.
+**Ví dụ 2.** Phân loại: rừng mưa nhiệt đới, hồ nước ngọt, hoang mạc, biển. Khu nào thuộc khu sinh học dưới nước?
+Bước 1. Rừng mưa nhiệt đới và hoang mạc là khu sinh học trên cạn.
+Bước 2. Hồ nước ngọt và biển là khu sinh học dưới nước.
+
+## Dễ nhầm
+- Nhầm lẫn giữa sinh quyển và các hệ sinh thái nhỏ bé. Sinh quyển là hệ thống lớn nhất bao trùm tất cả các hệ sinh thái trên Trái Đất.
+
+## Tóm tắt
+- Sinh quyển là lớp vỏ chứa toàn bộ sinh vật của Trái Đất.
+- Sinh quyển bao gồm thạch quyển, thủy quyển và khí quyển.
+- Các khu sinh học trên cạn và dưới nước tạo nên sự đa dạng của sinh quyển.
+
+CÂU HỎI
+1. Sinh quyển trên Trái Đất bao gồm những thành phần nào theo không gian phân bố?
+A. Chỉ có phần đất liền trên cạn nơi con người xây dựng các khu đô thị và nhà cửa sinh sống.
+B. Phần dưới của khí quyển, toàn bộ lớp nước thủy quyển và phần trên cùng của thạch quyển.
+C. Chỉ có các vùng nước ngọt ở sông suối và các vùng biển sâu bao la trên khắp hành tinh.
+D. Toàn bộ các tầng khí quyển bao quanh Trái Đất từ mặt đất cho đến không gian vũ trụ xa xôi.
+2. Khu sinh học nào sau đây thuộc nhóm các khu sinh học trên cạn được phân chia theo khí hậu?
+A. Khu sinh học nước ngọt trong các ao hồ.
+B. Khu sinh học rừng mưa nhiệt đới.
+C. Khu sinh học nước mặn ngoài đại dương.
+D. Khu sinh học cửa sông ven bờ biển.
+3. Giới hạn phía dưới của sinh quyển kéo dài đến đâu trong lòng Trái Đất?
+A. Đến tâm của Trái Đất nơi có nhiệt độ và áp suất cực kỳ lớn.
+B. Xuống sâu tận lớp Man-ti của Trái Đất dưới lớp vỏ cứng.
+C. Đến phần trên của thạch quyển nơi có sinh vật tồn tại.
+D. Chỉ ở ngay trên bề mặt đất không sâu xuống dưới lòng đất.
+4. Ý nghĩa sinh học quan trọng nhất của sinh quyển đối với hành tinh chúng ta là gì?
+A. Cung cấp toàn bộ năng lượng nhiệt lượng từ ánh sáng Mặt Trời cho vũ trụ.
+B. Là nơi chứa đựng, duy trì sự sống và kết nối các dòng vật chất toàn cầu.
+C. Làm thay đổi hoàn toàn cấu trúc địa chất bên trong sâu của lòng Trái Đất.
+D. Tạo ra lớp khí quyển dày đặc để ngăn chặn hoàn toàn các tia vũ trụ.
+5. Khu sinh học nào có thực vật chịu hạn như xương rồng và rất ít mưa?
+A. Rừng mưa nhiệt đới
+B. Hoang mạc
+C. Rạn san hô
+D. Hồ nước ngọt
+6. Vai trò nào sau đây KHÔNG phải của sinh quyển?
+A. Cung cấp thức ăn, oxygen cho sinh vật
+B. Tham gia vòng tuần hoàn carbon và nước
+C. Điều hoà khí hậu
+D. Làm tăng ô nhiễm môi trường
+
+### khtn-8-2-lesson-46 (Khoa học tự nhiên 8: Cân bằng tự nhiên)
+## Mục tiêu
+- Nêu khái niệm cân bằng tự nhiên và các nguyên nhân phá vỡ cân bằng.
+- Giải thích và đề xuất cách duy trì cân bằng của hệ sinh thái.
+
+## Kiến thức cần nhớ
+Trong hệ sinh thái, số lượng cá thể của các quần thể luôn có thể thay đổi. **Cân bằng tự nhiên** là trạng thái ổn định tương đối của hệ sinh thái, trong đó các thành phần duy trì quan hệ phù hợp với nhau và với môi trường.
+
+Sinh vật ăn thịt điều chỉnh số lượng con mồi. Nguồn thức ăn, nơi ở, sinh vật gây bệnh cũng ảnh hưởng tới kích thước quần thể. Khi nguồn thức ăn ít, quần thể có thể giảm số lượng. Các mối quan hệ này góp phần điều chỉnh sự biến động.
+
+Cháy rừng, hạn hán, lũ lụt hoặc hoạt động của con người như khai thác quá mức, phá rừng và đưa loài ngoại lai xâm hại vào môi trường có thể làm mất cân bằng. Hệ sinh thái suy giảm đa dạng sinh học và khả năng phục hồi.
+
+Cần bảo vệ sinh cảnh, khai thác tài nguyên hợp lí, bảo tồn loài bản địa và theo dõi các biến động.
+**Phân tích biện pháp bảo vệ và duy trì cân bằng tự nhiên**
+- Loài ngoại lai xâm hại: loài được đưa vào nơi mới, sinh sản mạnh, thiếu thiên địch nên cạnh tranh và lấn át loài bản địa. Ví dụ ốc bươu vàng gây hại cho lúa, bèo lục bình lấn chiếm mặt nước, cây mai dương lấn đất ngập nước. Biện pháp: không thả bừa động vật, thực vật lạ ra tự nhiên, kiểm soát khi nhập loài, xử lí đúng khi đã xâm hại.
+- Chuỗi thức ăn: nếu mất một mắt xích, cả lưới thức ăn bị ảnh hưởng. Ví dụ diệt hết rắn thì chuột tăng nhanh, phá hoại mùa màng. Vì vậy cần bảo vệ động vật săn mồi.
+- Đấu tranh sinh học: dùng thiên địch (ong, bọ rùa, chim ăn sâu) thay hoá chất để hạn chế sâu hại, giảm ô nhiễm và giữ cân bằng.
+- Khai thác hợp lí: tôn trọng mùa cấm đánh bắt, không bắt cá con, chặt cây theo kế hoạch; bảo vệ rừng đầu nguồn giúp giữ nước và đất.
+
+## Ví dụ
+**Ví dụ 1.** Nếu số lượng chim ăn sâu giảm mạnh, điều gì có thể xảy ra? Bước 1. Chim giảm làm áp lực săn mồi đối với sâu giảm. Bước 2. Sâu có thể tăng và làm nhiều lá cây bị hại.
+
+**Ví dụ 2.** Ao bị mất nhiều cây thủy sinh do ô nhiễm. Hãy nêu biện pháp. Bước 1. Tìm và ngăn nguồn gây ô nhiễm. Bước 2. Khôi phục nơi sống thích hợp để các loài phục hồi.
+**Ví dụ 3.** Người dân thả nhiều ốc bươu vàng vào ruộng lúa. Hậu quả và cách xử lí?
+Bước 1. Ốc bươu vàng sinh sản nhanh, ăn lúa non, gây giảm năng suất và mất cân bằng.
+Bước 2. Thu gom, diệt trứng ốc, không phát tán; dùng biện pháp sinh học (nuôi vịt) khi phù hợp.
+
+## Dễ nhầm
+- Cân bằng tự nhiên vẫn cho phép các quần thể biến động trong giới hạn nhất định.
+
+## Tóm tắt
+- Cân bằng là sự ổn định tương đối.
+- Các quần thể điều chỉnh lẫn nhau.
+- Bảo vệ sinh cảnh góp phần duy trì cân bằng.
+
+CÂU HỎI
+1. Yếu tố nào dễ phá vỡ cân bằng tự nhiên?
+A. Bảo vệ rừng
+B. Phá rừng diện rộng
+C. Phục hồi sinh cảnh
+D. Bảo tồn loài bản địa
+2. Nếu số lượng rắn ăn chuột giảm mạnh, chuột có thể thay đổi thế nào khi điều kiện khác ổn định?
+A. Luôn biến mất
+B. Luôn giữ nguyên
+C. Tăng lên
+D. Chuyển thành loài mới
+3. Cân bằng tự nhiên có nghĩa là gì?
+A. Số lượng mọi loài bằng nhau
+B. Không có sinh vật chết
+C. Không có thiên tai
+D. Hệ sinh thái ổn định tương đối
+4. Cách nào góp phần giữ cân bằng tự nhiên?
+A. Bảo vệ nơi sống của sinh vật
+B. Thả loài ngoại lai tùy ý
+C. Khai thác vượt mức phục hồi
+D. Săn bắt mọi loài ăn thịt
+5. Vì sao không nên tuỳ tiện thả động vật lạ hoặc loài ngoại lai ra tự nhiên?
+A. Vì chúng làm đẹp phong cảnh
+B. Vì chúng luôn chết ngay
+C. Vì chúng có thể sinh sản mạnh, cạnh tranh và làm mất cân bằng quần xã
+D. Vì chúng làm tăng đa dạng loài bản địa
+6. Biện pháp nào giúp hạn chế sâu hại mà ít gây ô nhiễm?
+A. Phun thật nhiều thuốc hoá học
+B. Dùng thiên địch như ong, chim ăn sâu, bọ rùa
+C. Đốt đồng ruộng
+D. Phá bỏ bờ cỏ
+
+### khtn-8-2-lesson-47 (Khoa học tự nhiên 8: Bảo vệ môi trường)
+## Mục tiêu
+- Nhận biết các nguyên nhân gây ô nhiễm môi trường.
+- Đề xuất hành động bảo vệ môi trường ở trường học và nơi sinh sống.
+
+## Kiến thức cần nhớ
+**Ô nhiễm môi trường** xảy ra khi các yếu tố của môi trường biến đổi theo hướng gây hại cho sinh vật và con người. Khói bụi từ giao thông, sản xuất và đốt rác làm ô nhiễm không khí. Nước thải chưa xử lí có thể làm ô nhiễm sông hồ. Rác nhựa, hóa chất tồn lưu có thể làm ô nhiễm đất và nước.
+
+Qua các thời kì, con người tác động ngày càng rộng tới môi trường: săn bắt ở thời nguyên thủy, mở rộng đất canh tác thời nông nghiệp, khai thác tài nguyên và phát thải nhiều hơn thời công nghiệp. Phá rừng gây mất sinh cảnh, xói mòn và suy giảm đa dạng sinh học.
+
+Bảo vệ môi trường cần tiết kiệm tài nguyên, giảm rác, xử lí nước thải và bảo vệ rừng. Không săn bắt, mua bán trái phép động vật hoang dã, nhất là loài nguy cấp. Công ước CITES góp phần kiểm soát buôn bán quốc tế các loài hoang dã thuộc diện bảo vệ.
+**Vai trò con người trong bảo vệ, cải tạo môi trường**
+- Con người vừa gây tác hại vừa có thể bảo vệ, cải tạo: trồng rừng, phủ xanh đất trống, xử lí nước thải, tái chế rác, cải tạo đất bạc màu, phục hồi rừng ngập mặn.
+
+**Ô nhiễm môi trường và nguyên nhân**
+- Hoá chất bảo vệ thực vật: dư lượng tồn trong đất, nước, nông sản, diệt cả sinh vật có ích. Dùng đúng loại, đúng liều, đúng thời gian cách li.
+- Phóng xạ: từ sự cố hạt nhân hoặc chất thải phóng xạ; tia phóng xạ có thể làm hại tế bào. Chất thải phóng xạ phải được xử lí và quản lí đặc biệt.
+- Sinh vật gây bệnh: vi khuẩn, virus, kí sinh trùng từ nước thải, rác, xác động vật làm lan bệnh như tiêu chảy.
+- Chất thải công nghiệp: khí thải, nước thải chứa kim loại nặng, hoá chất độc.
+- Biện pháp: xử lí chất thải đạt chuẩn trước khi thải, giảm dùng hoá chất, phân loại rác, tái chế, dùng năng lượng sạch, giáo dục ý thức.
+
+**Bảo vệ động vật hoang dã**
+- CITES là công ước quốc tế về buôn bán các loài động, thực vật hoang dã nguy cấp; Việt Nam là thành viên. Cần bảo vệ vì mỗi loài có vai trò trong chuỗi thức ăn, giữ cân bằng sinh thái, giá trị khoa học và thẩm mĩ.
+- Voi, tê giác, hổ, sếu đầu đỏ và nhiều loài linh trưởng (voọc, vượn) bị đe doạ do mất rừng, săn bắt lấy ngà, sừng, da, xương; tê giác Java ở Việt Nam đã không còn. Mỗi người không mua, không bán sản phẩm từ động vật hoang dã.
+
+**Biến đổi khí hậu**
+- Khái niệm: sự thay đổi dài hạn của khí hậu (nhiệt độ, lượng mưa, gió...), hiện nay chủ yếu do con người thải nhiều khí nhà kính (đốt nhiên liệu hoá thạch, phá rừng).
+- Biểu hiện ở Việt Nam: nắng nóng gay gắt hơn, bão và mưa lớn bất thường, hạn hán, xâm nhập mặn, nước biển dâng ở vùng ven biển và đồng bằng sông Cửu Long.
+- Thích ứng và giảm thiểu: trồng rừng ngập mặn, củng cố đê điều, dùng giống cây chịu hạn mặn, tiết kiệm nước và điện, đi phương tiện công cộng, dự báo và cảnh báo thiên tai.
+
+**Điều tra hiện trạng ô nhiễm ở địa phương**
+- Chọn địa điểm (kênh mương, khu rác, quanh trường), quan sát (màu nước, mùi, lượng rác), phát phiếu hỏi người dân, đo đếm đơn giản (đếm số túi rác, đo pH bằng giấy pH), ghi vào bảng, tổng hợp, báo cáo và đề xuất giải pháp. Đứng ở nơi an toàn, đeo găng, không tự lấy mẫu độc hại.
+
+## Ví dụ
+**Ví dụ 1.** Lớp học tạo nhiều rác từ chai dùng một lần. Đề xuất giải pháp. Bước 1. Xác định chai dùng một lần là nguồn rác. Bước 2. Dùng bình nước cá nhân, phân loại chai còn lại và theo dõi số chai giảm mỗi tuần.
+
+**Ví dụ 2.** Suối có nước đục bất thường cạnh khu xả thải. Em nên làm gì? Bước 1. Ghi nhận hiện tượng từ vị trí an toàn. Bước 2. Báo người lớn có trách nhiệm để kiểm tra, không tự chạm hoặc lấy mẫu nguy hiểm.
+**Ví dụ 3.** Một nhóm đếm được $45$ túi nilon ở đoạn kênh $30\text{ m}$. Tính trung bình số túi trên mỗi mét và đề xuất việc làm.
+Bước 1. $45 : 30 = 1,5$ túi trên mỗi mét.
+Bước 2. Đề xuất: dọn rác với người lớn hướng dẫn, thùng rác dọc kênh, giảm túi nilon, tuyên truyền.
+
+**Ví dụ 4.** Nêu hai biểu hiện của biến đổi khí hậu ở nước ta.
+Bước 1. Nhiệt độ tăng, nắng nóng gay gắt.
+Bước 2. Xâm nhập mặn và nước biển dâng ở ven biển, đồng bằng sông Cửu Long.
+
+## Dễ nhầm
+- Thu gom rác là một phần của bảo vệ môi trường. Cần giảm cả lượng rác phát sinh.
+
+## Tóm tắt
+- Ô nhiễm ảnh hưởng đến nhiều thành phần môi trường.
+- Hạn chế ô nhiễm từ nguồn.
+- Cá nhân và cộng đồng cùng bảo vệ môi trường.
+
+CÂU HỎI
+1. Hành động nào giúp giảm rác nhựa?
+A. Dùng bình nước nhiều lần
+B. Đốt chai nhựa
+C. Ném chai xuống suối
+D. Tăng dùng túi một lần
+2. Nguồn nào có thể gây ô nhiễm nước?
+A. Trồng cây đúng cách
+B. Nước thải chưa xử lí
+C. Tiết kiệm điện
+D. Thu gom rác đúng nơi
+3. Việc nào góp phần hạn chế xói mòn đất?
+A. Phá rừng dốc
+B. Đổ dầu lên đất
+C. Bảo vệ thảm thực vật
+D. Khai thác cát tùy ý
+4. Khi thấy chất lỏng lạ nghi độc hại bị đổ ra sân trường, nên làm gì?
+A. Chạm thử
+B. Ngửi sát
+C. Dùng tay thu gom
+D. Tránh xa và báo giáo viên
+5. Công ước CITES có mục đích chính nào?
+A. Kiểm soát buôn bán quốc tế các loài hoang dã nguy cấp
+B. Xây dựng đường giao thông
+C. Chuyển giao công nghệ sản xuất phân bón
+D. Cấp phép đánh bắt cá không giới hạn
+6. Biểu hiện nào sau đây liên quan đến biến đổi khí hậu ở Việt Nam?
+A. Số ngày nắng không đổi
+B. Xâm nhập mặn và nước biển dâng ở vùng ven biển
+C. Mực nước biển giảm mạnh
+D. Khí hậu trở nên ổn định hơn mọi năm

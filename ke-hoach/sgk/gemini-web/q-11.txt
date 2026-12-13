@@ -1,0 +1,161 @@
+### toan-9-2-lesson-22 (Toán 9: Bảng tần số và biểu đồ tần số)
+1. Thống kê số lượng huy chương vàng của một đội thể thao trong $5$ giải đấu là $2, 3, 2, 4, 3$. Tần số của giá trị $2$ là bao nhiêu?
+A. Ba lần xuất hiện trong bảng.
+B. Hai lần xuất hiện trong dãy.
+C. Bốn đơn vị tính theo giá trị.
+D. Một lần thống kê tổng cộng.
+2. Điểm số của một nhóm học sinh gồm các giá trị $5, 6, 5, 7, 6, 5$. Tổng tất cả các tần số trong bảng tần số của dãy số liệu này bằng bao nhiêu?
+A. Tổng số lượng dữ liệu là sáu.
+B. Kết quả tính tổng bằng bảy.
+C. Tổng các tần số bằng tám.
+D. Tổng số liệu thống kê là năm.
+3. Khi vẽ biểu đồ tần số dạng cột cho một bảng thống kê, trục đứng của biểu đồ thường dùng để biểu diễn đại lượng nào sau đây?
+A. Biểu diễn các giá trị khác nhau của dữ liệu.
+B. Biểu diễn tần số hoặc số lần xuất hiện.
+C. Biểu diễn tên của các đối tượng thống kê.
+D. Biểu diễn thứ tự các bước làm bài toán.
+4. Bảng tần số của một dãy dữ liệu có các giá trị $10, 20, 30$ với các tần số lần lượt là $4, 5, 6$. Tổng số dữ liệu đã được thống kê trong bảng này là bao nhiêu?
+A. Tổng số dữ liệu thống kê là mười.
+B. Tổng số dữ liệu thống kê là mười lăm.
+C. Tổng số dữ liệu thống kê là mười bảy.
+D. Tổng số dữ liệu thống kê là mười chín.
+5. Cỡ giày của $8$ bạn là $36, 37, 37, 38, 37, 36, 39, 37$. Cửa hàng nên nhập nhiều nhất cỡ nào?
+A. Cỡ $36$
+B. Cỡ $38$
+C. Cỡ $39$
+D. Cỡ $37$
+6. Muốn so sánh số học sinh nam và nữ của từng khối lớp trong cùng một biểu đồ, em nên dùng
+A. Biểu đồ quạt tròn
+B. Biểu đồ tranh
+C. Biểu đồ cột kép
+D. Bảng một hàng
+
+### toan-9-2-lesson-23 (Toán 9: Bảng tần số tương đối và biểu đồ tần số tương đối)
+1. Công thức tính tần số tương đối $f$ của một giá trị với tần số $n$ và tổng số dữ liệu $N$ là gì?
+A. $f = \frac{n}{N}$
+B. $f = \frac{N}{n} \cdot 100\%$
+C. $f = \frac{n}{N} \cdot 100\%$
+D. $f = n \cdot N \cdot 100\%$
+2. Trong một cuộc khảo sát $200$ người về màu áo yêu thích, có $50$ người thích màu đỏ. Tần số tương đối của người thích màu đỏ là bao nhiêu?
+A. $25\%$
+B. $50\%$
+C. $20\%$
+D. $10\%$
+3. Tổng các tần số tương đối của tất cả các giá trị trong một bảng thống kê luôn bằng bao nhiêu?
+A. $50\%$
+B. $100\%$
+C. $200\%$
+D. $10\%$
+4. Biểu đồ nào dưới đây thường dùng để biểu diễn bảng tần số tương đối dạng tỉ lệ phần trăm trực quan nhất?
+A. Biểu đồ đoạn thẳng
+B. Biểu đồ tranh
+C. Biểu đồ cột
+D. Biểu đồ hình quạt tròn
+5. Một bảng có các tần số tương đối $25\%$, $35\%$, $30\%$, $20\%$. Nhận xét nào đúng?
+A. Bảng đúng vì mỗi giá trị đều nhỏ hơn $100\%$
+B. Bảng sai vì tổng bằng $110\%$, lớn hơn $100\%$
+C. Bảng sai vì có giá trị nhỏ hơn $30\%$
+D. Bảng đúng vì có bốn giá trị
+6. Trên biểu đồ quạt tròn, phần ứng với tần số tương đối $25\%$ có góc ở tâm là
+A. $25^\circ$
+B. $45^\circ$
+C. $180^\circ$
+D. $90^\circ$
+
+### toan-9-2-lesson-24 (Toán 9: Bảng tần số, tần số tương đối ghép nhóm và biểu đồ)
+1. Trong một bảng thống kê, nếu một khoảng ghép nhóm có dạng $[10; 20)$ thì độ dài của khoảng này bằng bao nhiêu?
+A. Khoảng cách này có giá trị đúng bằng mười đơn vị.
+B. Giá trị của khoảng cách này bằng mười lăm đơn vị.
+C. Khoảng cách này được tính ra kết quả là năm.
+D. Độ dài của khoảng này bằng hai mươi đơn vị.
+2. Cho tổng số lượng mẫu số liệu là $N = 50$, tần số của khoảng ghép nhóm $[20; 30)$ là $10$. Tần số tương đối ghép nhóm của khoảng này là bao nhiêu phần trăm?
+A. Tỉ lệ phần trăm được tính ra kết quả là mười phần trăm.
+B. Giá trị của tần số tương đối bằng hai mươi phần trăm.
+C. Kết quả tính toán cho ra con số ba mươi phần trăm.
+D. Tần số tương đối của khoảng này bằng năm mươi phần trăm.
+3. Khi vẽ biểu đồ tần số ghép nhóm dạng cột, trục hoành của biểu đồ biểu diễn đại lượng nào sau đây?
+A. Đại lượng thể hiện các khoảng ghép nhóm của mẫu số liệu.
+B. Trục hoành dùng để biểu diễn tần số tương đối của nhóm.
+C. Trục này biểu diễn tổng số lượng của toàn bộ mẫu số liệu.
+D. Đại lượng thể hiện giá trị trung bình cộng của các nhóm.
+4. Cho bảng tần số ghép nhóm có các khoảng $[0; 5)$ với tần số là $4$, $[5; 10)$ với tần số là $6$. Tổng số lượng mẫu số liệu của bảng thống kê này bằng bao nhiêu?
+A. Tổng số lượng mẫu số liệu của bảng này bằng tám.
+B. Tổng số lượng mẫu số liệu của bảng này bằng mười.
+C. Tổng số lượng mẫu số liệu của bảng này bằng mười hai.
+D. Tổng số lượng mẫu số liệu của bảng này bằng mười lăm.
+5. Với quy ước nhóm $[a; b)$, giá trị $160$ thuộc nhóm nào?
+A. $[160; 165)$
+B. $[155; 160)$
+C. Cả hai nhóm trên
+D. Không thuộc nhóm nào
+6. Điểm giữa của khoảng ghép nhóm $[150; 155)$ là
+A. $150$
+B. $155$
+C. $153$
+D. $152,5$
+
+### toan-9-2-lesson-25 (Toán 9: Phép thử ngẫu nhiên và không gian mẫu)
+1. Khi tung một đồng xu cân đối và đồng chất hai lần liên tiếp, không gian mẫu của phép thử có bao nhiêu phần tử?
+A. $2$
+B. $4$
+C. $6$
+D. $8$
+2. Gieo một con xúc xắc sáu mặt một lần. Không gian mẫu của phép thử này là gì?
+A. $\Omega = \{1; 2; 3; 4; 5; 6\}$
+B. $\Omega = \{0; 1; 2; 3; 4; 5\}$
+C. $\Omega = \{2; 4; 6\}$
+D. $\Omega = \{1; 3; 5\}$
+3. Bạn An chọn ngẫu nhiên một ngày trong tuần để đi chơi. Không gian mẫu của phép thử này có số phần tử là bao nhiêu?
+A. $5$
+B. $6$
+C. $7$
+D. $30$
+4. Trong một hộp có ba chiếc thẻ được đánh số $1$, $2$, $3$. Rút ngẫu nhiên một thẻ từ hộp đó. Không gian mẫu của phép thử là tập hợp nào?
+A. $\Omega = \{1; 2\}$
+B. $\Omega = \{1; 3\}$
+C. $\Omega = \{2; 3\}$
+D. $\Omega = \{1; 2; 3\}$
+5. Gieo hai con xúc xắc cân đối. Không gian mẫu có bao nhiêu phần tử?
+A. $12$
+B. $24$
+C. $36$
+D. $6$
+6. Khi gieo hai con xúc xắc, biến cố "tổng số chấm bằng $7$" có bao nhiêu kết quả thuận lợi?
+A. $5$
+B. $6$
+C. $7$
+D. $8$
+
+### toan-9-2-lesson-26 (Toán 9: Xác suất của biến cố liên quan tới phép thử)
+1. Gieo một con xúc xắc sáu mặt cân đối một lần. Xác suất để xuất hiện mặt có số chấm lớn hơn bốn là gì?
+A. Một phần ba
+B. Một phần hai
+C. Hai phần ba
+D. Một phần sáu
+2. Chọn ngẫu nhiên một số tự nhiên từ một đến mười. Xác suất để chọn được số chia hết cho ba là gì?
+A. Ba phần mười
+B. Một phần hai
+C. Hai phần năm
+D. Một phần năm
+3. Một hộp chứa bốn thẻ đánh số từ một đến bốn. Rút ngẫu nhiên một thẻ. Xác suất để rút được thẻ ghi số lẻ là gì?
+A. Một phần hai
+B. Ba phần tư
+C. Một phần tư
+D. Một phần ba
+4. Tung một đồng xu cân đối hai lần liên tiếp. Xác suất để có đúng một lần xuất hiện mặt ngửa là gì?
+A. Một phần hai
+B. Một phần tư
+C. Ba phần tư
+D. Một phần ba
+Giải thích: Không gian mẫu gồm bốn kết quả là ngửa ngửa, ngửa sấp, sấp ngửa, sấp sấp. Các kết quả có đúng một lần mặt ngửa là ngửa sấp và sấp ngửa, gồm hai kết quả. Xác suất là $2/4 = 1/2$.
+5. Hộp có $4$ bi đỏ và $6$ bi xanh. Lấy ngẫu nhiên một bi. Xác suất để lấy được bi không phải màu đỏ là
+A. $\frac{2}{5}$
+B. $\frac{1}{2}$
+C. $\frac{3}{5}$
+D. $\frac{3}{10}$
+6. Gieo hai con xúc xắc cân đối. Xác suất để tổng số chấm bằng $4$ là
+A. $\frac{1}{9}$
+B. $\frac{1}{12}$
+C. $\frac{1}{6}$
+D. $\frac{1}{4}$
+

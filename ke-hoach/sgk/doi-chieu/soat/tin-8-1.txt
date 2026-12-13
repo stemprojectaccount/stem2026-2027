@@ -1,0 +1,696 @@
+### tin-8-1-lesson-1 (Tin học 8: Lược sử công cụ tính toán)
+## Mục tiêu
+- Kể được các mốc chính của công cụ tính toán, từ máy cơ học đến máy tính điện tử.
+- Nêu được linh kiện chính của từng thế hệ máy tính và xu hướng thay đổi của máy.
+
+## Kiến thức cần nhớ
+Cha của Blaise Pascal làm nghề thu thuế và phải cộng sổ sách suốt ngày. Thấy vậy, năm 1642, chàng trai Pascal bắt đầu làm một chiếc máy cộng trừ bằng bánh răng. Ngày nay, chiếc điện thoại trong túi em làm được hàng tỉ phép tính mỗi giây. Giữa hai thiết bị là gần 400 năm cải tiến.
+
+**Máy tính cơ học** dùng bánh răng, quay bằng tay:
+- Máy của Pascal làm được phép cộng và phép trừ.
+- Leibniz cải tiến để máy làm được cả nhân và chia.
+- Thế kỉ 19, Charles Babbage thiết kế Máy phân tích. Máy có bộ phận tính toán, bộ phận nhớ và nhận lệnh từ thẻ đục lỗ. Ý tưởng này rất gần với máy tính ngày nay.
+
+**Máy tính điện cơ** dùng điện kết hợp bộ phận cơ khí. Ví dụ là máy Mark I hoàn thành năm 1944 tại Mĩ.
+
+**Máy tính điện tử** phát triển qua các thế hệ:
+
+| Thế hệ | Linh kiện chính | Đặc điểm |
+|---|---|---|
+| 1 | Đèn điện tử chân không | Rất lớn, nóng, tốn điện. Ví dụ ENIAC |
+| 2 | Bóng bán dẫn | Nhỏ hơn, bền hơn |
+| 3 | Mạch tích hợp | Nhiều linh kiện nằm trên một tấm chip |
+| 4 | Bộ vi xử lí | Khối xử lí nằm gọn trong một chip, máy tính cá nhân ra đời |
+| 5 | Vi xử lí mật độ rất cao | Thiết bị di động, trí tuệ nhân tạo |
+
+**Xu hướng chung:** máy ngày càng nhỏ, nhanh, rẻ, ít tốn điện và làm được nhiều việc hơn. Nhờ đó máy tính có mặt trong trường học, bệnh viện, nhà máy và trong từng gia đình.
+
+**Máy tính đem lại thay đổi lớn cho xã hội, trước và sau khi có máy tính:**
+
+| Lĩnh vực | Trước khi có máy tính | Sau khi có máy tính |
+|---|---|---|
+| Trường học | Học trên sách giấy, tra cứu ở thư viện, chấm bài thủ công | Học trực tuyến, tra cứu nhanh, sổ điểm điện tử |
+| Bệnh viện | Hồ sơ giấy dày, chẩn đoán dựa nhiều vào quan sát | Hồ sơ bệnh án điện tử, máy chụp chiếu, hỗ trợ chẩn đoán |
+| Nhà máy | Nhiều công đoạn làm bằng tay | Máy điều khiển tự động, rô-bốt, quản lí sản xuất bằng phần mềm |
+| Liên lạc | Thư tay, vài ngày mới tới | Thư điện tử, gọi video trong vài giây |
+
+## Ví dụ
+**Ví dụ 1.** Xếp theo thời gian ra đời: ENIAC, máy của Pascal, điện thoại thông minh, Mark I.
+Bước 1. Tìm máy cơ học: máy của Pascal, thế kỉ 17.
+Bước 2. Tìm máy điện cơ: Mark I, năm 1944.
+Bước 3. Tìm máy điện tử đời đầu: ENIAC, giới thiệu năm 1946.
+Bước 4. Điện thoại thông minh ra đời sau cùng.
+
+**Ví dụ 2.** ENIAC làm khoảng 5000 phép cộng mỗi giây. Một máy ngày nay làm 5 tỉ phép mỗi giây thì nhanh gấp bao nhiêu lần?
+Bước 1. Lấy $5\,000\,000\,000 : 5000 = 1\,000\,000$.
+Bước 2. Máy ngày nay nhanh gấp một triệu lần. Việc máy làm trong 1 giây thì ENIAC phải chạy một triệu giây, tức là hơn 11 ngày.
+
+**Ví dụ 3.** Em hãy nêu một thay đổi lớn nhờ máy tính trong việc mua vé tàu.
+Bước 1. Trước đây: người dân phải đến ga xếp hàng mua vé, dễ hết vé.
+Bước 2. Hiện nay: đặt vé trên mạng bằng máy tính hay điện thoại, thanh toán và nhận vé điện tử.
+Bước 3. Lợi ích: tiết kiệm thời gian, giảm đi lại, quản lí vé chính xác hơn.
+
+## Dễ nhầm
+- Nghĩ phải có điện mới có máy tính toán. Máy của Pascal chạy hoàn toàn bằng bánh răng.
+- Nghĩ Babbage đã chế tạo xong Máy phân tích. Lúc ông còn sống, máy chưa được hoàn thành.
+
+## Tóm tắt
+- Công cụ tính toán đi từ máy cơ học, máy điện cơ đến máy tính điện tử.
+- Các thế hệ máy tính điện tử gắn với linh kiện: đèn chân không, bóng bán dẫn, mạch tích hợp, bộ vi xử lí.
+- Máy tính ngày càng nhỏ, nhanh, rẻ và có mặt khắp nơi.
+
+CÂU HỎI
+1. Chiếc máy Pascal bắt đầu làm từ năm 1642 giúp con người làm việc gì?
+A. Soạn và in văn bản
+B. Cộng và trừ các số
+C. Gửi thư đi nơi xa
+D. Lưu trữ hình ảnh
+2. Linh kiện chính của máy tính điện tử thế hệ thứ nhất là gì?
+A. Bóng bán dẫn
+B. Mạch tích hợp
+C. Bộ vi xử lí
+D. Đèn điện tử chân không
+3. Qua các thế hệ, máy tính điện tử thay đổi theo hướng nào?
+A. Nhỏ hơn, nhanh hơn, ít tốn điện hơn
+B. Lớn hơn, nhanh hơn, nặng hơn
+C. Nhỏ hơn, chậm hơn, đắt hơn
+D. Lớn hơn, chậm hơn, rẻ hơn
+4. Vì sao bộ vi xử lí giúp máy tính cá nhân ra đời?
+A. Vì nó phát sáng tốt hơn bóng đèn
+B. Vì nó dùng bánh răng thay mạch điện
+C. Vì nó gói khối xử lí vào một chip nhỏ
+D. Vì nó giúp máy chạy không cần điện
+5. Nhờ máy tính, việc gửi thông điệp thay đổi thế nào so với thư tay?
+A. Chậm hơn nhiều
+B. Nhanh hơn: thư điện tử đến nơi sau vài giây
+C. Hoàn toàn không đổi
+D. Chỉ gửi được trong cùng một nhà
+6. Điều nào là thay đổi nhờ máy tính trong bệnh viện?
+A. Hồ sơ bệnh án chỉ ghi trên giấy
+B. Hồ sơ bệnh án điện tử, dễ lưu và tra cứu
+C. Không dùng máy móc
+D. Không ghi hồ sơ
+
+### tin-8-1-lesson-3 (Tin học 8: Thực hành: Khai thác thông tin số)
+## Mục tiêu
+- Biết dùng từ khóa để tìm thông tin số trên Internet.
+- Biết chọn nguồn tin đáng tin cậy, lưu và ghi nguồn khi sử dụng.
+
+## Kiến thức cần nhớ
+Em cần tư liệu cho bài trình chiếu về bảo vệ môi trường. Các bước cơ bản:
+- Xác định rõ mình cần thông tin gì, rồi chọn từ khóa ngắn, có nghĩa.
+- Mở trình duyệt, nhập từ khóa. Có thể dùng dấu ngoặc kép để tìm đúng cụm từ, dấu trừ để loại từ, site: để giới hạn website, filetype: để tìm một kiểu tệp.
+- Kiểm tra nguồn tin: tác giả, cơ quan đăng, ngày cập nhật, mục đích, dẫn chứng. So sánh vài nguồn trước khi dùng.
+- Ghi lại ý chính, địa chỉ trang, tác giả và ngày truy cập. Không sao chép nguyên văn; diễn đạt lại bằng lời của em và ghi nguồn.
+- Tôn trọng bản quyền: chỉ dùng ảnh, bài viết khi được phép hoặc đúng quy định.
+
+**Xử lí thông tin tìm được: chuyển đổi định dạng.** Sau khi tìm được tài liệu, em có thể:
+- Chuyển tệp Word sang PDF để giữ nguyên bố cục khi gửi.
+- Đổi ảnh từ PNG sang JPG để giảm dung lượng.
+- Cắt, sắp xếp lại các ý, tóm tắt bằng lời mình.
+
+**Trao đổi thông tin trong môi trường số:**
+- Gửi tệp qua thư điện tử hoặc ứng dụng nhắn tin.
+- Dùng thư mục dùng chung trên mạng (lưu trữ đám mây) và chia sẻ liên kết với đúng người xem.
+- Thảo luận trong nhóm lớp, ghi rõ nguồn khi trích.
+
+**Đánh giá lợi ích của thông tin tìm được.** Em tự hỏi:
+- Đủ: thông tin có trả lời đủ câu hỏi nhiệm vụ không?
+- Đúng: có từ nguồn đáng tin, có dẫn chứng không?
+- Mới: ngày cập nhật còn phù hợp không?
+- Phù hợp: dễ hiểu và đúng yêu cầu của bài không?
+
+## Ví dụ
+**Ví dụ 1.** Tìm thông tin về ô nhiễm không khí ở địa phương.
+Bước 1. Xác định cần số liệu và giải pháp.
+Bước 2. Nhập từ khóa “ô nhiễm không khí” kèm tên địa phương; thêm site:gov.vn để ưu tiên trang nhà nước.
+Bước 3. Mở hai hoặc ba kết quả, kiểm tra tác giả, cơ quan, ngày đăng.
+Bước 4. Ghi ý chính, nguồn vào phiếu học tập và diễn đạt lại trước khi đưa vào bài.
+
+**Ví dụ 2.** Nhiệm vụ: nêu 3 nguyên nhân gây ô nhiễm nước ở địa phương. Em tìm được hai bài viết: (1) báo của cơ quan môi trường, cập nhật năm ngoái, nêu 4 nguyên nhân; (2) một bài trên mạng xã hội không ghi nguồn, nêu 1 nguyên nhân. Chọn bài nào?
+Bước 1. Đủ: bài (1) nêu 4 nguyên nhân, đủ 3 yêu cầu; bài (2) chỉ 1.
+Bước 2. Đúng và mới: bài (1) từ cơ quan có thẩm quyền, mới; bài (2) không rõ nguồn.
+Bước 3. Kết luận: chọn bài (1), chọn 3 nguyên nhân và diễn đạt bằng lời mình, ghi nguồn.
+
+**Ví dụ 3.** Em cần gửi bài tìm hiểu cho cả nhóm 5 bạn.
+Bước 1. Chuyển tệp sang PDF để mọi máy mở giống nhau.
+Bước 2. Tải lên thư mục dùng chung, đặt quyền cho nhóm xem.
+Bước 3. Gửi liên kết cho các bạn và nhắn rõ hạn góp ý.
+
+## Dễ nhầm
+- Chọn ngay kết quả đầu tiên mà không kiểm tra nguồn.
+- Chép nguyên đoạn văn hoặc dùng ảnh mà không ghi nguồn.
+- Nghĩ rằng kết quả có nhiều hình ảnh là đáng tin cậy.
+
+## Tóm tắt
+- Tìm thông tin bằng từ khóa rõ ràng, có thể dùng toán tử tìm kiếm.
+- Đánh giá nguồn theo tác giả, cơ quan, ngày cập nhật và dẫn chứng.
+- Sử dụng thông tin hợp pháp, ghi nguồn, không đạo văn.
+
+CÂU HỎI
+1. Khi tìm thông tin cho bài học trên Internet, cách làm nào phù hợp nhất?
+A. Nhập một câu hỏi thật dài và chỉ xem kết quả đầu tiên.
+B. Chọn từ khóa ngắn, rõ rồi kiểm tra nhiều nguồn khác nhau.
+C. Sao chép toàn bộ bài viết của người khác mà không ghi nguồn.
+D. Chỉ dùng trang có thật nhiều hình ảnh màu sắc bắt mắt.
+2. Thông tin nào giúp em đánh giá một trang web đáng tin cậy hơn?
+A. Trang có nhiều quảng cáo và màu sắc nổi bật.
+B. Trang đứng đầu danh sách kết quả tìm kiếm.
+C. Trang nêu rõ tác giả, cơ quan đăng và ngày cập nhật.
+D. Trang có đoạn văn ngắn, dễ đọc và dễ chép lại.
+3. Khi dùng ý của một bài viết trên web vào sản phẩm học tập, em nên làm gì?
+A. Ghi nguồn và diễn đạt lại các ý bằng lời của mình.
+B. Chép nguyên đoạn văn và không cần ghi nguồn.
+C. Xóa tên tác giả rồi đăng lại như bài của mình.
+D. Dùng toàn bộ nội dung mà không xin phép ai.
+4. Dấu nào thường được dùng trong từ khóa để tìm đúng một cụm từ?
+A. Dấu cộng đặt trước từ cần tìm.
+B. Dấu trừ đặt trước từ cần loại.
+C. Dấu sao đặt giữa các từ khóa.
+D. Dấu ngoặc kép đặt quanh cụm từ.
+5. Khi đánh giá thông tin tìm được để giải quyết nhiệm vụ, tiêu chí nào đúng?
+A. Chỉ nhìn số hình ảnh
+B. Chỉ chọn bài dài nhất
+C. Đủ, đúng, mới và phù hợp với yêu cầu
+D. Chọn bài đầu tiên của kết quả tìm kiếm
+6. Muốn gửi một bài viết có bố cục đẹp cho nhiều máy khác nhau mở giống nhau, em nên làm gì?
+A. Chuyển sang PDF
+B. Xoá hình ảnh
+C. Đổi tên tệp
+D. Gửi từng chữ qua tin nhắn
+
+### tin-8-1-lesson-4 (Tin học 8: Đạo đức và văn hoá trong sử dụng công nghệ kĩ thuật số)
+## Mục tiêu
+- Hiểu đạo đức, văn hoá khi dùng công nghệ kĩ thuật số.
+- Biết ứng xử phù hợp, tránh hành vi sai trên môi trường số.
+
+## Kiến thức cần nhớ
+Khi nhận tin nhắn chưa rõ đúng sai, em kiểm tra nguồn trước khi chuyển tiếp.
+- Đạo đức số: làm điều đúng, không gây hại, trung thực, tôn trọng người khác, có trách nhiệm với nội dung mình tạo và chia sẻ.
+- Văn hoá số: lịch sự, tôn trọng riêng tư, không xúc phạm, không bắt nạt trực tuyến, không phát tán tin sai.
+- Tôn trọng bản quyền: không dùng phần mềm lậu, không sao chép bài của người khác như của mình; tham khảo tài liệu phải ghi nguồn.
+- Đăng ảnh, thông tin cá nhân của người khác cần được đồng ý.
+- Gặp nội dung xấu hoặc bị bắt nạt: không đáp trả, lưu bằng chứng, báo cáo, nhờ người lớn tin cậy.
+
+**Biểu hiện vi phạm đạo đức, pháp luật, thiếu văn hoá khi dùng thiết bị số:**
+- Thu âm, quay phim, chụp ảnh khi không được phép: ghi âm cuộc trò chuyện riêng, quay lén bạn trong lớp, chụp ảnh ở nơi cấm (bảo tàng, phòng thi). Pháp luật bảo vệ quyền riêng tư và quyền đối với hình ảnh của mỗi người; dùng hình ảnh người khác phải được đồng ý.
+- Vi phạm bản quyền: tải phim, nhạc, phần mềm lậu; chép bài của người khác mà không ghi nguồn; dùng ảnh có bản quyền vào sản phẩm đăng công khai. Luật Sở hữu trí tuệ bảo hộ quyền tác giả.
+- Phát tán tin giả, lời lẽ xúc phạm trên mạng: vi phạm Luật An ninh mạng và nội quy nhà trường.
+
+**Danh sách tự kiểm tra sản phẩm số em tạo ra:**
+- Nội dung: đúng sự thật, không xúc phạm ai, không có nội dung bạo lực, phản cảm.
+- Hình ảnh, âm thanh: có sự đồng ý của người trong ảnh; không dùng ảnh bản quyền khi chưa được phép.
+- Nguồn trích dẫn: ghi tên tác giả, tên nguồn, ngày truy cập.
+- Giấy phép: ưu tiên ảnh, nhạc cho phép dùng tự do và ghi rõ nguồn.
+
+## Ví dụ
+**Ví dụ 1.** Một bài đăng chê ngoại hình bạn cùng lớp.
+Bước 1. Em nhận ra đây là hành vi thiếu văn hoá, gây tổn thương.
+Bước 2. Em không thích, không bình luận, không chuyển tiếp.
+Bước 3. Em báo cáo bài đăng, động viên bạn và báo thầy cô nếu việc bắt nạt tiếp diễn.
+
+**Ví dụ 2.** Em làm video giới thiệu trường và muốn dùng một bài hát nổi tiếng làm nhạc nền, đăng lên mạng. Kiểm tra thế nào?
+Bước 1. Bài hát có bản quyền: dùng công khai cần được phép.
+Bước 2. Chọn nhạc được cho phép dùng tự do hoặc xin phép chủ sở hữu.
+Bước 3. Ghi nguồn nhạc trong phần mô tả video.
+
+**Ví dụ 3.** Bạn quay lén một bạn khác nói chuyện riêng rồi gửi vào nhóm lớp. Giải thích.
+Bước 1. Quay lén là xâm phạm quyền riêng tư.
+Bước 2. Gửi vào nhóm lan truyền làm bạn bị tổn thương.
+Bước 3. Cách đúng: xoá video, xin lỗi bạn, hỏi ý kiến trước khi quay.
+
+## Dễ nhầm
+- Chỉ không nói tục là đủ văn hoá số. Còn cần tôn trọng riêng tư, bản quyền, kiểm chứng thông tin.
+- Thông tin trên mạng dùng tuỳ ý. Không đúng: cần ghi nguồn và tôn trọng bản quyền.
+- Chuyển tiếp tin giả vô hại. Không đúng: có thể gây hiểu lầm, ảnh hưởng người khác.
+
+## Tóm tắt
+- Đạo đức, văn hoá số thể hiện qua lời nói, hành động, nội dung em chia sẻ.
+- Hãy lịch sự, trung thực, tôn trọng riêng tư, bản quyền và kiểm chứng thông tin.
+
+CÂU HỎI
+1. Hành vi nào thể hiện văn hoá khi dùng mạng xã hội?
+A. Bình luận lịch sự và tôn trọng ý kiến khác.
+B. Đăng ảnh của bạn bè khi chưa xin phép.
+C. Chuyển tiếp tin chưa được kiểm chứng.
+D. Dùng lời lẽ xúc phạm người khác.
+2. Khi tham khảo một bài viết trên Internet để làm bài tập, em nên làm gì?
+A. Chép nguyên văn và không ghi nguồn.
+B. Ghi nguồn và viết lại bằng hiểu biết.
+C. Nhận là bài viết của mình hoàn toàn.
+D. Xoá tên tác giả để dễ sử dụng.
+3. Gặp lời lẽ bắt nạt trên mạng, em nên xử lí thế nào?
+A. Đáp trả bằng lời lẽ mạnh hơn.
+B. Chia sẻ cho nhiều bạn cùng xem.
+C. Lưu bằng chứng, báo cáo và nhờ người lớn.
+D. Im lặng và xoá dấu vết mọi việc.
+4. Hành vi nào dưới đây là vi phạm đạo đức và cả pháp luật khi dùng công nghệ số?
+A. Cài đặt phần mềm diệt virus miễn phí.
+B. Ghi nguồn khi sử dụng tài liệu tham khảo.
+C. Hỏi ý kiến bạn trước khi đăng ảnh chung.
+D. Dùng phần mềm lậu để tránh trả phí.
+5. Hành vi nào vi phạm quyền riêng tư và đạo đức?
+A. Quay lén bạn nói chuyện riêng rồi gửi vào nhóm
+B. Xin phép bạn rồi chụp ảnh chung
+C. Ghi nguồn khi trích dẫn
+D. Dùng nhạc được phép dùng tự do
+6. Trước khi đăng sản phẩm số của em lên mạng, mục nào cần kiểm tra?
+A. Chỉ màu nền
+B. Chỉ tên tệp
+C. Chỉ số lượng hình ảnh
+D. Nội dung đúng sự thật, có xin phép, có ghi nguồn
+
+### tin-8-1-lesson-5 (Tin học 8: Sử dụng bảng tính giải quyết bài toán thực tế)
+## Mục tiêu
+- Biết cách dùng phần mềm bảng tính để xử lý dữ liệu và giải quyết bài toán thực tế.
+- Vận dụng được các hàm và công thức đã học để tính toán nhanh chóng.
+
+## Kiến thức cần nhớ
+Em muốn tính tổng chi tiêu trong tháng của gia đình nhưng không biết bắt đầu từ đâu. Sử dụng bảng tính điện tử là giải pháp tối ưu giúp em giải quyết bài toán này một cách chính xác và nhanh gọn.
+- Xác định bài toán thực tế cần giải quyết bằng bảng tính.
+- Xây dựng cấu trúc bảng dữ liệu hợp lý, khoa học và dễ đọc.
+- Sử dụng hàm tính toán như SUM, AVERAGE, MAX, MIN để xử lý số liệu.
+- Định dạng bảng tính và kiểm tra lại kết quả sau khi tính toán.
+
+**Địa chỉ tương đối và địa chỉ tuyệt đối của ô tính:**
+- **Địa chỉ tương đối** (ví dụ `B2`): khi sao chép công thức, địa chỉ tự đổi theo vị trí mới.
+- **Địa chỉ tuyệt đối** (ví dụ `$B$7`): có dấu `$` trước cột và hàng, luôn trỏ vào đúng ô đó khi sao chép. Gõ `B7` rồi nhấn F4 để thêm dấu `$`.
+
+**Sự thay đổi địa chỉ khi sao chép công thức.** Công thức `=B2*C2` đặt ở D2:
+
+| Sao chép tới | Công thức mới | Vì sao |
+|---|---|---|
+| D3 (xuống 1 hàng) | `=B3*C3` | Hàng tăng 1 |
+| D4 (xuống 2 hàng) | `=B4*C4` | Hàng tăng 2 |
+| E2 (sang phải 1 cột) | `=C2*D2` | Cột tăng 1 |
+
+**Ví dụ có địa chỉ tuyệt đối:** tính tỉ lệ phần trăm so với ô tổng cố định `B7`: ở C2 gõ `=B2/$B$7`, chép xuống C6 thì thành `=B3/$B$7`, `=B4/$B$7`... mẫu số vẫn là `B7`.
+
+**Sao chép dữ liệu từ tệp văn bản, trang trình chiếu sang bảng tính:**
+1. Trong Word hoặc PowerPoint, chọn nội dung hoặc bảng, nhấn Ctrl + C.
+2. Mở bảng tính, chọn ô đầu, nhấn Ctrl + V.
+3. Nếu dữ liệu nằm hết trong một cột, chọn cột đó, vào thẻ Data, chọn Text to Columns để tách theo dấu cách hoặc dấu phân cách.
+4. Nếu số bị canh trái và không tính được, đổi sang kiểu số hoặc nhập lại.
+
+## Ví dụ
+**Ví dụ 1.** Tính tổng tiền điện các tháng trong năm của gia đình.
+Bước 1. Nhập dữ liệu các tháng vào cột A và số tiền tương ứng vào cột B.
+Bước 2. Gõ hàm SUM vào ô cần hiển thị kết quả tổng cộng.
+
+**Ví dụ 2.** Bảng chi tiêu tháng (nghìn đồng): Ăn uống 2400, Học tập 600, Điện nước 500, Đi lại 300, Giải trí 200 ở B2 đến B6. Tính tổng và tỉ lệ phần trăm.
+Bước 1. Ô B7: `=SUM(B2:B6)`, $2400 + 600 + 500 + 300 + 200 = 4000$.
+Bước 2. Ô C2: `=B2/$B$7` được $2400 : 4000 = 0{,}6$, định dạng % thành 60%.
+Bước 3. Chép C2 xuống C6: Học tập 15%, Điện nước 12,5%, Đi lại 7,5%, Giải trí 5%. Tổng các tỉ lệ là $60 + 15 + 12{,}5 + 7{,}5 + 5 = 100\%$.
+
+**Ví dụ 3 (bài toán thực tế đầy đủ).** Điểm 3 môn của 5 bạn: An 8, 9, 7; Bình 6, 7, 8; Chi 9, 9, 10; Dũng 5, 6, 7; Hà 8, 8, 8. Tìm bạn có điểm trung bình từ 8 trở lên.
+Bước 1. Nhập bảng: A: Tên; B, C, D: ba môn; E: Trung bình.
+Bước 2. E2: `=AVERAGE(B2:D2)`, chép xuống E6. An $= 24 : 3 = 8$; Bình $= 21 : 3 = 7$; Chi $= 28 : 3 \approx 9{,}33$; Dũng $= 18 : 3 = 6$; Hà $= 24 : 3 = 8$.
+Bước 3. Lọc cột E có giá trị $\ge 8$: An, Chi, Hà.
+Bước 4. Chọn cột Tên và Trung bình, chèn biểu đồ cột để so sánh trực quan.
+Bài tập: thêm cột "Xếp loại" dùng kết quả trên và tìm bạn cao nhất bằng hàm MAX.
+
+## Dễ nhầm
+- Quên dấu bằng trước tên hàm khi nhập công thức tính toán.
+- Chọn nhầm vùng dữ liệu cần tính toán dẫn đến kết quả sai.
+
+## Tóm tắt
+- Bảng tính giúp giải quyết các bài toán thực tế hiệu quả.
+- Cần xác định đúng yêu cầu bài toán trước khi nhập dữ liệu.
+- Sử dụng thành thạo các hàm cơ bản để xử lý số liệu.
+
+CÂU HỎI
+1. Bước đầu tiên khi em muốn giải quyết một bài toán thực tế bằng bảng tính là gì?
+A. Nhập dữ liệu vào các ô tính trên trang tính
+B. Xác định rõ yêu cầu bài toán và dữ liệu cần có
+C. Viết công thức tính toán cho toàn bộ bảng dữ liệu
+D. Định dạng màu sắc và kẻ khung cho bảng tính
+2. Hàm nào sau đây thường được dùng để tính giá trị trung bình trong bảng tính?
+A. Hàm SUM dùng để tính tổng các số
+B. Hàm MAX dùng để tìm số lớn nhất
+C. Hàm AVERAGE dùng để tính trung bình
+D. Hàm MIN dùng để tìm số nhỏ nhất
+3. Khi nhập công thức hoặc hàm vào ô tính, ký tự bắt buộc phải gõ ở đầu tiên là gì?
+A. Dấu bằng
+B. Dấu cộng
+C. Dấu hai chấm
+D. Dấu ngoặc đơn
+4. Việc xây dựng cấu trúc bảng dữ liệu khoa học trước khi tính toán mang lại lợi ích gì?
+A. Giúp trang tính có nhiều màu sắc đẹp hơn
+B. Giúp em dễ dàng nhập và xử lý dữ liệu
+C. Làm cho dung lượng tệp tin tính toán nhẹ đi
+D. Giúp máy tính chạy nhanh hơn khi tính toán
+5. Công thức `=B2*C2` ở D2 được sao chép sang D3. Công thức mới là gì?
+A. `=B2*C2`
+B. `=C3*D3`
+C. `=B3*C3`
+D. `=B2*C3`
+6. Để địa chỉ ô tổng B7 không đổi khi sao chép xuống, em viết thế nào?
+A. B7
+B. $B$7
+C. (B7)
+D. 7B
+7. Dữ liệu dán từ Word vào bảng tính nằm hết trong một cột, em cần tách thành nhiều cột bằng lệnh nào?
+A. Text to Columns
+B. Print
+C. Save As
+D. Close
+
+### tin-8-1-lesson-7 (Tin học 8: Trình bày dữ liệu bằng biểu đồ)
+## Mục tiêu
+- Biết cách sử dụng biểu đồ để minh họa và so sánh dữ liệu trong bảng tính.
+- Nêu được các bước cơ bản để tạo biểu đồ từ một bảng dữ liệu có sẵn.
+
+## Kiến thức cần nhớ
+Em muốn trực quan hóa kết quả học tập của lớp để thầy cô và các bạn dễ theo dõi hơn.
+
+- Biểu đồ giúp trình bày dữ liệu dạng bảng một cách trực quan, giúp dễ dàng nhận biết xu hướng, so sánh các số liệu và đưa ra kết luận nhanh chóng.
+- Các dạng biểu đồ phổ biến gồm biểu đồ cột thích hợp để so sánh dữ liệu, biểu đồ đường phù hợp để theo dõi sự thay đổi theo thời gian, và biểu đồ hình tròn dùng để so sánh tỉ lệ các phần trong tổng thể.
+- Phần mềm bảng tính cung cấp sẵn công cụ tạo biểu đồ nằm trong dải lệnh Insert.
+- Người dùng cần chọn vùng dữ liệu cần vẽ, chọn nhóm biểu đồ phù hợp, sau đó chỉnh sửa tiêu đề và chú thích cho biểu đồ.
+
+**Chọn vùng dữ liệu cho từng loại biểu đồ:**
+- Biểu đồ cột: chọn cột tên (nhãn) và cột số, ví dụ danh sách môn và điểm.
+- Biểu đồ đường: chọn dữ liệu có thứ tự thời gian, như điểm theo từng tháng.
+- Biểu đồ tròn: chọn một cột số tạo thành các phần của một tổng, như tỉ lệ chi tiêu.
+Nếu cột tên và cột số không liền nhau, giữ phím Ctrl để chọn thêm.
+
+**Chỉnh biểu đồ sau khi tạo:**
+- Tiêu đề: nháy vào Chart Title, gõ tiêu đề rõ ràng ("Điểm các môn học kì I").
+- Chú thích (Legend): bật, tắt hoặc đổi vị trí; hữu ích khi có nhiều dãy số liệu.
+- Đổi loại biểu đồ: chọn biểu đồ, vào thẻ Chart Design, chọn Change Chart Type.
+- Nhãn dữ liệu, tên trục: thêm trong Chart Elements để người xem đọc dễ.
+
+## Ví dụ
+**Ví dụ 1.** Em muốn tạo biểu đồ cột để so sánh điểm trung bình các môn học của em trong học kỳ một.
+Bước 1. Em chọn toàn bộ bảng dữ liệu điểm số các môn.
+Bước 2. Em nháy chọn thẻ Insert trên dải lệnh.
+Bước 3. Em chọn nhóm biểu đồ cột Column và chọn kiểu biểu đồ em thích để hiển thị kết quả lên trang tính.
+
+**Ví dụ 2.** Điểm trung bình các môn: Toán 8, Văn 7, Anh 9, Tin 10. Vẽ biểu đồ cột và nhận xét.
+Bước 1. Nhập tên môn ở A2:A5, điểm ở B2:B5.
+Bước 2. Chọn A1:B5, vào Insert, chọn Column.
+Bước 3. Đặt tiêu đề "Điểm các môn học kì I", bật nhãn dữ liệu.
+Bước 4. Nhận xét: Tin cao nhất (10), Văn thấp nhất (7); chênh lệch $10 - 7 = 3$ điểm.
+
+**Ví dụ 3.** Chi tiêu tháng (nghìn đồng): Ăn 2400, Học 600, Khác 1000. Dùng biểu đồ nào?
+Bước 1. Tổng $= 2400 + 600 + 1000 = 4000$; tỉ lệ ăn $= 2400 : 4000 = 60\%$.
+Bước 2. Muốn xem tỉ lệ các phần trong tổng, dùng biểu đồ tròn.
+Bước 3. Chọn dữ liệu, Insert, Pie; bật nhãn phần trăm.
+Bài tập: vẽ biểu đồ đường cho điểm Toán theo tháng và đổi sang biểu đồ cột bằng Change Chart Type.
+
+## Dễ nhầm
+- Quên không chọn đúng vùng dữ liệu cần vẽ trước khi nhấn lệnh tạo biểu đồ khiến biểu đồ hiển thị trống hoặc sai thông tin.
+- Chọn nhầm dạng biểu đồ không phù hợp với mục đích so sánh số liệu.
+
+## Tóm tắt
+- Biểu đồ biến dữ liệu bảng thành hình ảnh trực quan, dễ so sánh.
+- Sử dụng dải lệnh Insert để chọn dạng biểu đồ phù hợp sau khi đã bôi đen vùng dữ liệu.
+- Có thể điều chỉnh tiêu đề và các thành phần của biểu đồ sau khi tạo.
+
+CÂU HỎI
+1. Dạng biểu đồ nào sau đây thích hợp nhất để so sánh dữ liệu giữa các mục?
+A. Biểu đồ đường
+B. Biểu đồ cột
+C. Biểu đồ hình tròn
+D. Biểu đồ dạng vùng
+2. Để bắt đầu tạo biểu đồ từ bảng dữ liệu trong phần mềm bảng tính, trước tiên em cần làm gì?
+A. Nháy chọn thẻ File và lưu lại tệp
+B. Chọn toàn bộ vùng dữ liệu cần vẽ
+C. Nhấn phím Delete để xóa bảng tính
+D. Mở bảng chọn định dạng văn bản
+3. Thẻ lệnh nào chứa các công cụ để tạo biểu đồ trong phần mềm bảng tính?
+A. Home
+B. Insert
+C. Formulas
+D. View
+4. Mục đích chính của việc sử dụng biểu đồ trong bảng tính là gì?
+A. Giúp lưu trữ tệp dữ liệu với dung lượng nhẹ hơn
+B. Làm cho bảng tính có nhiều màu sắc và trang trí đẹp
+C. Giúp người xem dễ dàng so sánh và nắm bắt xu hướng số liệu
+D. Tự động tính toán các hàm toán học phức tạp thay cho ô tính
+5. Muốn xem sự thay đổi điểm Toán qua các tháng, em chọn loại biểu đồ nào?
+A. Biểu đồ đường
+B. Biểu đồ tròn
+C. Không cần biểu đồ
+D. Biểu đồ cột bắt buộc
+6. Muốn đổi biểu đồ cột sang biểu đồ tròn sau khi đã tạo, em làm thế nào?
+A. Xoá biểu đồ vẽ lại từ đầu
+B. Dùng lệnh Change Chart Type
+C. Đổi tên tệp
+D. Không đổi được
+
+### tin-8-1-lesson-8a (Tin học 8: Làm việc với danh sách dạng liệt kê và hình ảnh trong văn bản)
+## Mục tiêu
+- Biết cách tạo danh sách dạng liệt kê trong phần mềm soạn thảo văn bản.
+- Biết cách đưa hình ảnh vào văn bản và điều chỉnh cơ bản.
+
+## Kiến thức cần nhớ
+Khi em làm báo cáo hay bài tập trên máy tính, trang văn bản sẽ rõ ràng và đẹp hơn nếu em biết cách trình bày hợp lý.
+
+- Danh sách dạng liệt kê giúp em sắp xếp các ý chính, các bước thực hiện hoặc các mục một cách ngắn gọn. Em chọn phần văn bản cần làm danh sách, sau đó dùng các lệnh ký hiệu hoặc số thứ tự trên thanh công cụ.
+- Hình ảnh minh họa làm cho trang viết sinh động và dễ hiểu hơn. Em chọn lệnh chèn hình ảnh từ tệp tin lưu trên máy tính, sau đó chỉnh sửa kích thước hoặc vị trí để ảnh nằm hài hòa với chữ.
+- Em có thể thay đổi cách hiển thị của ảnh so với văn bản xung quanh như để ảnh nằm trên một dòng riêng hoặc nằm ngay giữa các dòng chữ.
+
+**Chèn, xoá, co dãn ảnh và vẽ hình đồ hoạ:**
+- Chèn ảnh: thẻ Insert, chọn Pictures, chọn tệp ảnh.
+- Co dãn: kéo ở góc ảnh để giữ tỉ lệ, kéo ở cạnh sẽ làm méo.
+- Xoá ảnh: nháy chọn ảnh rồi nhấn Delete.
+- Vẽ hình đồ hoạ: Insert, Shapes, chọn hình (chữ nhật, mũi tên, ngôi sao), kéo chuột trên trang để vẽ; có thể đổi màu và đường viền.
+
+**Các loại danh sách:**
+- Kí hiệu (Bullets): dấu chấm tròn trước mỗi ý, đổi kiểu kí hiệu trong mũi tên của nút Bullets.
+- Đánh số (Numbering): 1, 2, 3 hoặc a, b, c cho các bước có thứ tự.
+- Nhiều cấp (Multilevel): ý chính và ý con; nhấn Tab để hạ cấp, Shift + Tab để nâng cấp.
+
+**Sản phẩm tổng hợp (tờ rơi, báo cáo, áp phích):** có tiêu đề to, ảnh minh hoạ, hình đồ hoạ, danh sách ngắn, đầu trang ghi tên lớp và ngày.
+
+## Ví dụ
+**Ví dụ 1.** Em muốn tạo danh sách ba món đồ dùng học tập gồm bút, thước và tẩy trong văn bản.
+Bước 1. Em gõ ba từ đó thành ba dòng riêng biệt.
+Bước 2. Em bôi đen ba dòng vừa gõ.
+Bước 3. Em nhấn chuột vào biểu tượng danh sách ký hiệu trên thanh công cụ để tạo dấu chấm tròn trước mỗi dòng.
+
+**Ví dụ 2.** Làm tờ rơi "Giữ gìn vệ sinh lớp học".
+Bước 1. Gõ tiêu đề, căn giữa, chữ lớn, màu nổi bật.
+Bước 2. Chèn ảnh dọn lớp, kéo góc thu nhỏ vừa trang.
+Bước 3. Vẽ mũi tên chỉ vào ảnh, ghi chú; tạo danh sách đánh số ba việc cần làm.
+Bước 4. Thêm đầu trang "Lớp 8A - Năm học", xem lại rồi lưu và in.
+
+**Ví dụ 3.** Em chèn ảnh bị méo mặt người. Nguyên nhân và cách sửa.
+Bước 1. Nguyên nhân: kéo ở cạnh nên tỉ lệ thay đổi.
+Bước 2. Nhấn Ctrl + Z hoàn tác.
+Bước 3. Kéo ở góc ảnh để giữ tỉ lệ.
+
+## Dễ nhầm
+- Nhầm lẫn giữa việc tạo danh sách thủ công bằng cách tự gõ dấu chấm với việc dùng lệnh tự động của phần mềm, dẫn đến khi xuống dòng hoặc thêm ý mới thì số thứ tự không tự động cập nhật.
+
+## Tóm tắt
+- Dùng lệnh danh sách dạng liệt kê giúp văn bản ngăn nắp, dễ theo dõi.
+- Chèn ảnh giúp minh họa nội dung và làm bài làm sinh động hơn.
+
+CÂU HỎI
+1. Lệnh nào sau đây dùng để tạo danh sách dạng liệt kê bằng ký hiệu chấm tròn?
+A. Numbering
+B. Bullets
+C. Picture
+D. Align Left
+2. Để đưa một bức ảnh từ máy tính vào trang soạn thảo văn bản, em chọn nhóm lệnh nào?
+A. Insert hình ảnh
+B. Home định dạng
+C. View xem trang
+D. Page Layout khổ giấy
+3. Sau khi chèn ảnh vào văn bản, nếu thấy ảnh quá lớn so với trang giấy, em cần làm gì để thu nhỏ ảnh?
+A. Xóa ảnh đi rồi gõ lại từ đầu
+B. Nháy đúp chuột vào chữ xung quanh
+C. Kéo thả các nút tròn ở góc bức ảnh
+D. Nhấn phím Enter để đẩy ảnh xuống dưới
+4. Việc sử dụng danh sách dạng liệt kê trong văn bản có tác dụng chính là gì?
+A. Làm cho văn bản dài hơn mức bình thường
+B. Giúp người đọc dễ theo dõi các ý chính
+C. Giúp máy tính in trang giấy nhanh hơn
+D. Biến toàn bộ chữ viết thành hình ảnh
+5. Muốn tạo danh sách các bước làm có thứ tự 1, 2, 3, em dùng lệnh nào?
+A. Bullets
+B. Numbering
+C. Shapes
+D. Pictures
+6. Cách nào đúng để thu nhỏ ảnh mà không bị méo?
+A. Kéo ở cạnh trên
+B. Kéo ở cạnh bên
+C. Kéo ở góc ảnh
+D. Xoá ảnh rồi chèn lại nhỏ
+
+### tin-8-1-lesson-8b (Tin học 8: Phần mềm chỉnh sửa ảnh)
+## Mục tiêu
+- Biết khái niệm và vai trò của phần mềm chỉnh sửa ảnh trong cuộc sống.
+- Nhận biết các tính năng cơ bản của phần mềm chỉnh sửa ảnh trên máy tính.
+
+## Kiến thức cần nhớ
+Khi em muốn làm cho bức ảnh của mình đẹp hơn hoặc loại bỏ những chi tiết thừa, em cần dùng đến công cụ gì trên máy tính? 
+- Phần mềm chỉnh sửa ảnh là công cụ giúp em thay đổi nội dung, màu sắc, ánh sáng và kích thước của một bức ảnh kỹ thuật số.
+- Các tính năng chính bao gồm cắt, ghép, thay đổi độ sáng, độ tương phản và thêm văn bản vào ảnh.
+- Phần mềm này giúp em tạo ra các sản phẩm truyền thông, bài trình bày hoặc lưu giữ kỷ niệm đẹp hơn.
+
+**Các bước chỉnh sửa ảnh cơ bản (với phần mềm như Paint hoặc phần mềm chỉnh ảnh khác):**
+1. Mở ảnh gốc, lưu ngay một bản sao để giữ lại ảnh gốc.
+2. Cắt ảnh (Crop): chọn vùng cần giữ, cắt bỏ phần thừa.
+3. Đổi kích thước: giữ tỉ lệ để ảnh không méo. Ví dụ ảnh $4000 \times 3000$ điểm ảnh, giảm còn một phần tư mỗi chiều thành $1000 \times 750$.
+4. Chỉnh độ sáng, độ tương phản nếu phần mềm có công cụ này.
+5. Thêm chữ (công cụ Text) làm tiêu đề, chú thích.
+6. Lưu ảnh: JPG nhẹ hơn, hợp ảnh chụp; PNG giữ nền trong suốt, hợp hình vẽ.
+
+**Đạo đức khi chỉnh ảnh:** không ghép, sửa ảnh làm sai sự thật hoặc làm người khác bị chế giễu; xin phép khi dùng ảnh người khác.
+
+## Ví dụ
+**Ví dụ 1.** Em chụp một bức ảnh phong cảnh nhưng có một người đi ngang qua làm mất đi vẻ đẹp tự nhiên.
+Bước 1. Mở bức ảnh đó bằng phần mềm chỉnh sửa ảnh.
+Bước 2. Sử dụng công cụ cắt ảnh hoặc công cụ tẩy xóa để loại bỏ người đi ngang qua.
+Bước 3. Lưu lại tệp ảnh mới sau khi đã hoàn thành.
+
+**Ví dụ 2.** Ảnh lớp chụp thiếu sáng. Em chỉnh thế nào?
+Bước 1. Mở ảnh và lưu bản sao.
+Bước 2. Tăng độ sáng một chút, tăng độ tương phản vừa phải để không bị cháy sáng.
+Bước 3. Thêm dòng chữ "Lớp 8A" ở góc dưới rồi lưu dạng JPG.
+
+**Ví dụ 3.** Cần giảm ảnh $2000 \times 1500$ xuống còn một nửa mỗi chiều.
+Bước 1. Chiều rộng: $2000 : 2 = 1000$.
+Bước 2. Chiều cao: $1500 : 2 = 750$.
+Bước 3. Kích thước mới $1000 \times 750$, giữ nguyên tỉ lệ.
+
+## Dễ nhầm
+- Nhầm lẫn giữa việc xem ảnh bằng ứng dụng mặc định và chỉnh sửa ảnh bằng phần mềm chuyên dụng.
+
+## Tóm tắt
+- Phần mềm chỉnh sửa ảnh giúp làm đẹp và thay đổi nội dung ảnh số.
+- Các tính năng thường dùng là cắt ảnh, chỉnh màu và xóa chi tiết thừa.
+
+CÂU HỎI
+1. Phần mềm chỉnh sửa ảnh có vai trò chính là gì?
+A. Soạn thảo văn bản và tính toán số liệu trên trang tính.
+B. Thay đổi nội dung, màu sắc và làm đẹp cho bức ảnh.
+C. Kết nối máy tính với mạng internet để tìm kiếm tài liệu.
+D. Lưu trữ dữ liệu an toàn trên các thiết bị nhớ ngoài.
+2. Tính năng nào sau đây thường có trong phần mềm chỉnh sửa ảnh?
+A. Lập công thức tính toán.
+B. Cắt bỏ chi tiết thừa.
+C. Kiểm tra lỗi chính tả.
+D. Tạo danh sách liệt kê.
+3. Khi muốn loại bỏ một phần rìa không cần thiết của bức ảnh, em dùng tính năng gì?
+A. Tính năng vẽ đường thẳng.
+B. Tính năng cắt ảnh.
+C. Tính năng lọc dữ liệu.
+D. Tính năng tô màu nền.
+4. Đâu là một ứng dụng thực tế của phần mềm chỉnh sửa ảnh?
+A. Làm cho bức ảnh kỷ yếu của lớp trở nên sáng và đẹp hơn.
+B. Tính toán điểm số trung bình của các bạn trong lớp.
+C. Soạn thảo một bài báo cáo môn văn bằng chữ viết.
+D. Sắp xếp danh sách học sinh theo thứ tự bảng chữ cái.
+5. Vì sao nên lưu bản sao trước khi chỉnh sửa ảnh?
+A. Để ảnh đổi màu
+B. Để ảnh to hơn
+C. Để giữ lại ảnh gốc
+D. Không có lí do
+6. Ảnh $1600 \times 1200$ điểm ảnh được thu nhỏ còn một nửa mỗi chiều và giữ tỉ lệ. Kích thước mới là bao nhiêu?
+A. 800 x 1200
+B. 400 x 300
+C. 1600 x 600
+D. 800 x 600
+
+### tin-8-2-lesson-11a (Tin học 8: Sử dụng bản mẫu tạo bài trình chiếu)
+## Mục tiêu
+- Tạo được bài trình chiếu từ một bản mẫu có sẵn và thay bằng nội dung của mình.
+- Sao chép được dữ liệu từ văn bản sang trang chiếu, chèn được đường dẫn đến video hoặc tài liệu khác.
+
+## Kiến thức cần nhớ
+Lan có một buổi tối để làm bài giới thiệu câu lạc bộ của lớp. Nếu bắt đầu từ trang trắng, Lan phải tự chọn màu, phông chữ, bố cục cho từng trang. Dùng bản mẫu, Lan có sẵn phần thiết kế và chỉ lo phần nội dung.
+
+**Bản mẫu** (template) là bài trình chiếu được thiết kế sẵn. Trong đó có màu sắc, phông chữ, hình nền, bố cục các trang và thường có cả nội dung gợi ý. Em thay nội dung gợi ý bằng nội dung của mình.
+
+**Tạo bài từ bản mẫu trong PowerPoint**
+1. Chọn File, chọn New.
+2. Chọn một mẫu đang hiện, hoặc gõ từ khoá vào ô tìm kiếm khi máy có mạng.
+3. Nháy vào mẫu phù hợp, chọn Create.
+4. Thay chữ, thay ảnh, xoá trang thừa rồi lưu tệp với tên mới.
+
+**Chọn mẫu thế nào?** Mẫu phải hợp với chủ đề và người xem. Bài về môi trường hợp với mẫu màu xanh, đơn giản. Mẫu quá nhiều hình trang trí sẽ lấn át nội dung.
+
+**Đưa dữ liệu từ văn bản sang trang chiếu.** Chọn phần cần lấy trong Word, nhấn Ctrl+C. Sang trang chiếu, đặt con trỏ vào khung chữ rồi nhấn Ctrl+V. Sau đó rút gọn thành các ý ngắn.
+
+**Chèn đường dẫn.** Chọn cụm từ hoặc hình ảnh, vào thẻ Insert, chọn Link. Dán địa chỉ trang web vào ô Address hoặc chọn một tệp trong máy, rồi nháy OK. Khi trình chiếu, em nháy vào đó để mở video hay tài liệu.
+
+**Bài thực hành tổng hợp: làm bài trình chiếu hoàn chỉnh.** Chủ đề ví dụ: "Giữ gìn môi trường học đường".
+1. Lập dàn ý: Mở đầu, Thực trạng, Nguyên nhân, Giải pháp, Kết luận (5 đến 7 trang).
+2. Chọn bản mẫu hợp chủ đề, đặt phông chữ thống nhất.
+3. Mỗi trang một ý chính, 3 đến 5 dòng ngắn, kèm ảnh hoặc biểu đồ.
+4. Sao chép số liệu từ bảng tính, dán dạng biểu đồ.
+5. Chèn đường dẫn đến video hoặc tài liệu nếu cần.
+6. Thêm hiệu ứng chuyển trang vừa phải.
+7. Chạy thử, tập nói, chỉnh thời gian.
+
+**Tiêu chí đánh giá bài trình chiếu:**
+
+| Tiêu chí | Đạt khi |
+|---|---|
+| Nội dung | Đúng chủ đề, có nguồn, không sao chép nguyên văn |
+| Bố cục | Mỗi trang một ý, chữ đủ lớn, hình rõ |
+| Thẩm mĩ | Màu và phông thống nhất, không quá nhiều hiệu ứng |
+| Trình bày | Nói rõ, đúng thời gian |
+| Đạo đức | Ghi nguồn ảnh, xin phép khi dùng ảnh người khác |
+
+## Ví dụ
+**Ví dụ 1.** Lan làm bài giới thiệu câu lạc bộ đọc sách từ bản mẫu.
+Bước 1. Vào File, New, chọn một mẫu đơn giản rồi chọn Create.
+Bước 2. Gõ tên câu lạc bộ vào trang tiêu đề.
+Bước 3. Sao chép phần kế hoạch từ tệp Word, rút lại còn bốn ý.
+Bước 4. Thay ảnh minh hoạ bằng ảnh của lớp, xoá hai trang không dùng.
+
+**Ví dụ 2.** Lan muốn mở một video giới thiệu sách khi trình bày.
+Bước 1. Gõ dòng "Xem video" trên trang chiếu rồi chọn dòng đó.
+Bước 2. Chọn Insert, Link, dán địa chỉ video vào ô Address, nháy OK.
+Bước 3. Chạy thử bài trình chiếu và nháy vào dòng chữ để kiểm tra.
+
+**Ví dụ 3.** Một trang trong bài có 12 dòng chữ nhỏ. Cải tiến thế nào?
+Bước 1. Giữ ba ý chính, rút gọn mỗi ý thành một dòng.
+Bước 2. Chuyển số liệu thành biểu đồ hoặc hình.
+Bước 3. Phần giải thích chi tiết để nói miệng, không ghi hết trên trang.
+
+## Dễ nhầm
+- Dán nguyên cả đoạn văn dài vào trang chiếu. Trang chiếu chỉ nên ghi ý chính, phần còn lại em nói.
+- Quên thay nội dung gợi ý của mẫu. Trước khi nộp, hãy xem lại hết từng trang.
+
+## Tóm tắt
+- Bản mẫu có sẵn màu, phông chữ, bố cục và nội dung gợi ý.
+- Chọn mẫu hợp chủ đề, thay nội dung, xoá trang thừa, lưu tên mới.
+- Đường dẫn giúp mở video hoặc tài liệu khác ngay khi trình chiếu.
+
+CÂU HỎI
+1. Lợi ích chính của việc dùng bản mẫu khi làm bài trình chiếu là gì?
+A. Tiết kiệm thời gian thiết kế màu sắc và bố cục
+B. Không cần chuẩn bị nội dung cho bài trình bày
+C. Bảo đảm mọi thông tin trong bài đều chính xác
+D. Có người khác thuyết trình thay cho mình
+2. Em sao chép một đoạn văn 15 dòng từ Word sang trang chiếu. Việc nên làm tiếp theo là gì?
+A. Giảm cỡ chữ để cả 15 dòng nằm gọn trong trang
+B. Chia 15 dòng thành 15 trang, mỗi trang một dòng
+C. Rút gọn đoạn văn thành vài ý chính ngắn gọn
+D. Thêm hiệu ứng cho từng chữ để đỡ nhàm chán
+3. Muốn nháy vào chữ "Xem video" để mở một trang web khi trình chiếu, em dùng lệnh nào?
+A. File rồi chọn New
+B. Insert rồi chọn Link
+C. File rồi chọn Create
+D. Insert rồi chọn Header & Footer
+4. Minh cần trình bày về tiết kiệm nước cho cả lớp. Bản mẫu nào hợp nhất?
+A. Mẫu thiệp sinh nhật có bóng bay phủ kín trang
+B. Mẫu quảng cáo giảm giá có chữ đỏ nhấp nháy
+C. Mẫu nền đen có rất nhiều hình tia chớp
+D. Mẫu nền sáng màu xanh, bố cục đơn giản, dễ đọc
+5. Cách nào làm trang trình chiếu dễ đọc hơn?
+A. Viết cả đoạn văn dài
+B. Dùng thật nhiều màu và hiệu ứng
+C. Mỗi trang một ý chính, vài dòng ngắn kèm hình
+D. Chữ rất nhỏ để nhiều chữ
+6. Trước khi nộp bài trình chiếu, việc nào quan trọng?
+A. Chạy thử, kiểm tra nội dung, nguồn ảnh và thời gian
+B. Xoá toàn bộ nguồn trích dẫn
+C. Thêm thật nhiều hiệu ứng
+D. Đổi tên tệp thành tên bạn

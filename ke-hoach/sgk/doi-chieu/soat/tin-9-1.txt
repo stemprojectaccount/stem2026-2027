@@ -1,0 +1,301 @@
+### tin-9-1-lesson-4 (Tin học 9: Một số vấn đề pháp lí về sử dụng dịch vụ Internet)
+## Mục tiêu
+- Nêu được một số tác động tiêu cực của công nghệ kĩ thuật số và quy định pháp luật liên quan.
+- Nhận ra được hành vi vi phạm pháp luật, trái đạo đức, thiếu văn hoá trên mạng và biết cách xử lí.
+
+## Kiến thức cần nhớ
+Một bạn trong lớp bị ghép mặt vào bức ảnh chế giễu. Ảnh được đăng lên nhóm chat, nhiều bạn chia sẻ tiếp và nói "đùa thôi mà". Việc này không chỉ kém tế nhị. Nó xâm phạm hình ảnh, danh dự của bạn ấy và có thể bị xử lí theo pháp luật.
+
+**Tác động tiêu cực của công nghệ số**
+- Sức khoẻ: mỏi mắt, mất ngủ, ít vận động, nghiện mạng.
+- Quan hệ: ít trò chuyện trực tiếp, bắt nạt qua mạng.
+- An toàn: lộ dữ liệu cá nhân, bị lừa đảo.
+- Xã hội: tin giả lan nhanh, rác thải điện tử tăng.
+
+**Một số quy định cần biết**
+- **Luật An ninh mạng**: cấm dùng mạng để lừa đảo, xúc phạm người khác, tung tin sai sự thật gây hoang mang. Bản luật mới có hiệu lực từ ngày 1/7/2026.
+- **Luật Bảo vệ dữ liệu cá nhân**: muốn thu thập, sử dụng, chia sẻ dữ liệu của người khác thì nói chung phải được người đó đồng ý.
+- **Luật Sở hữu trí tuệ**: bảo vệ quyền của tác giả đối với bài viết, ảnh, nhạc, phần mềm.
+- Luật Công nghệ thông tin năm 2006 đã được thay bằng **Luật Chuyển đổi số** từ ngày 1/7/2026.
+
+**Ba loại hành vi sai trên mạng**
+
+| Loại | Ví dụ |
+|---|---|
+| Vi phạm pháp luật | Chiếm tài khoản để lừa tiền, bịa tin xúc phạm người khác |
+| Trái đạo đức | Nhờ máy viết bài rồi nói dối thầy cô là tự làm |
+| Thiếu văn hoá | Nói tục trong bình luận, nhắn tin quấy rầy lúc nửa đêm |
+
+Ranh giới không phải lúc nào cũng tách bạch. Một lời bình luận thô tục là thiếu văn hoá, nếu xúc phạm nặng nề người khác thì còn vi phạm pháp luật.
+
+**Nội dung chính của Luật Công nghệ thông tin (bản năm 2006, nay được thay bằng Luật Chuyển đổi số) và nghị định về dịch vụ Internet:**
+- Luật Công nghệ thông tin bảo vệ quyền sở hữu trí tuệ với sản phẩm, phần mềm, nội dung số; cấm sao chép, phát tán trái phép.
+- Cấm tạo, đăng, truyền thông tin sai sự thật, xúc phạm danh dự, nhân phẩm, kích động bạo lực hoặc đồi truỵ.
+- Cấm xâm nhập trái phép, phá hoại hệ thống thông tin, phát tán virus.
+- Nghị định của Chính phủ về quản lí, cung cấp, sử dụng dịch vụ Internet và thông tin trên mạng quy định người dùng và doanh nghiệp phải chấp hành pháp luật khi đăng, chia sẻ nội dung, bảo vệ thông tin cá nhân người dùng, không lợi dụng mạng để vi phạm pháp luật.
+
+**Khía cạnh pháp lí của sở hữu, sử dụng, trao đổi thông tin:**
+
+| Khía cạnh | Quy tắc cần nhớ |
+|---|---|
+| Sở hữu | Người tạo ra nội dung (bài viết, ảnh, video) có quyền tác giả; thông tin cá nhân thuộc về người đó |
+| Sử dụng | Chỉ dùng khi được phép hoặc theo giấy phép; ghi nguồn khi trích |
+| Trao đổi | Không phát tán thông tin sai, xúc phạm; không chia sẻ dữ liệu cá nhân của người khác khi chưa được đồng ý |
+
+## Ví dụ
+**Ví dụ 1.** Xử lí tình huống ghép ảnh ở trên.
+Bước 1. Xác định quyền bị xâm phạm: quyền đối với hình ảnh, danh dự.
+Bước 2. Xác định người có lỗi: người ghép, người đăng và cả người chia sẻ tiếp.
+Bước 3. Hành động: chụp lại làm bằng chứng, yêu cầu gỡ ảnh, báo thầy cô và bố mẹ. Người làm sai phải xin lỗi.
+
+**Ví dụ 2.** Nhóm em muốn chèn một bài hát vào video của lớp rồi đăng công khai.
+Bước 1. Kiểm tra bài hát có được phép dùng không.
+Bước 2. Nếu không rõ, chọn nhạc mà tác giả cho phép dùng miễn phí.
+Bước 3. Ghi tên tác giả, nguồn nhạc ở cuối video.
+
+**Ví dụ 3.** Em đăng lại ảnh của một nhiếp ảnh gia lên trang cá nhân kèm dòng chữ "ảnh của em". Đúng hay sai về pháp lí?
+Bước 1. Ảnh có quyền tác giả thuộc về người chụp.
+Bước 2. Nhận ảnh của người khác là của mình là vi phạm quyền tác giả và không trung thực.
+Bước 3. Cách đúng: xin phép hoặc chọn ảnh cho phép dùng tự do, ghi rõ tên tác giả, nguồn.
+
+## Dễ nhầm
+- Nghĩ rằng dùng tài khoản ẩn danh thì không ai tìm ra. Cơ quan chức năng vẫn có thể truy tìm người vi phạm.
+- Nghĩ rằng chỉ người đăng đầu tiên có lỗi. Người chia sẻ tin sai sự thật cũng có thể bị xử phạt.
+
+## Tóm tắt
+- Công nghệ số có mặt trái về sức khoẻ, quan hệ, an toàn và xã hội.
+- Hoạt động trên mạng phải tuân theo pháp luật như ngoài đời.
+- Trước khi đăng hay chia sẻ, hãy hỏi: có đúng không, có được phép không, có làm ai tổn thương không?
+
+CÂU HỎI
+1. Hành vi nào sau đây vi phạm pháp luật?
+A. Quên trả lời tin nhắn của bạn trong nhóm học tập
+B. Viết bình luận góp ý lịch sự về một bài viết
+C. Lấy mật khẩu của người khác rồi nhắn tin lừa bạn bè họ chuyển tiền
+D. Đăng ảnh phong cảnh do chính mình chụp
+2. Lớp trưởng định đăng công khai danh sách lớp kèm số điện thoại và địa chỉ nhà cho tiện liên lạc. Nhận xét nào đúng?
+A. Nên đăng vì cả lớp đều quen biết nhau
+B. Nên đăng nhưng chỉ để trong một ngày
+C. Không sao vì số điện thoại không phải dữ liệu cá nhân
+D. Không nên đăng vì đó là dữ liệu cá nhân, cần được đồng ý
+3. Em nhận được tin "Ngày mai cả tỉnh nghỉ học" không rõ nguồn. Cách xử lí nào đúng?
+A. Chia sẻ ngay để các bạn khác biết sớm
+B. Xem thông báo chính thức của trường trước, chưa chia sẻ
+C. Sửa lại câu chữ cho hấp dẫn rồi gửi vào nhóm
+D. Chia sẻ kèm câu "không chắc có đúng không"
+4. Nam dùng tài khoản ẩn danh để chửi bới một người dưới video của họ. Nhận xét nào đúng?
+A. Đó là hành vi thiếu văn hoá và có thể bị xử phạt
+B. Đó là quyền tự do vì Nam không dùng tên thật
+C. Đó chỉ là chuyện đùa nên không ai bị ảnh hưởng
+D. Đó là lỗi của trang mạng, không phải của Nam
+5. Điều nào là khía cạnh pháp lí khi trao đổi thông tin trên mạng?
+A. Không được phát tán thông tin sai sự thật, xúc phạm người khác
+B. Có thể đăng mọi thứ miễn thích
+C. Chỉ quan tâm số lượt xem
+D. Chia sẻ thông tin cá nhân người khác cho mọi người
+6. Em muốn dùng ảnh của người khác trong sản phẩm số công khai. Cách làm đúng?
+A. Cắt tên tác giả đi
+B. Nhận là ảnh của mình
+C. Dùng luôn không cần hỏi
+D. Xin phép hoặc dùng ảnh cho phép dùng tự do và ghi nguồn
+
+### tin-9-2-lesson-14 (Tin học 9: Giải quyết vấn đề)
+## Mục tiêu
+- Trình bày được các bước giải quyết một vấn đề và mô tả giải pháp bằng thuật toán.
+- Chỉ ra được bước nào có thể giao cho máy tính, bước nào con người phải làm.
+
+## Kiến thức cần nhớ
+Tủ sách lớp em hay thất lạc sách. Sổ mượn ghi tay khó tra, không ai biết cuốn nào đã quá hạn. Cả lớp cần một cách giải quyết.
+
+**Quá trình giải quyết vấn đề**
+
+| Bước | Việc cần làm | Với tủ sách lớp |
+|---|---|---|
+| 1. Tìm hiểu vấn đề | Nêu rõ điều đã biết, điều cần đạt | Cần biết sách nào quá hạn, ai đang giữ |
+| 2. Phân tích vấn đề | Chia thành các việc nhỏ | Ghi lượt mượn, tìm sách quá hạn, nhắc bạn trả |
+| 3. Chọn giải pháp | So sánh các cách làm | Dùng bảng tính thay sổ giấy |
+| 4. Thực hiện | Làm theo các bước đã định | Nhập dữ liệu mỗi ngày |
+| 5. Đánh giá | Xem đã đạt mục tiêu chưa | Sau một tháng, đếm lại sách |
+
+**Mô tả giải pháp dưới dạng thuật toán** theo hai cách: liệt kê các bước bằng lời hoặc vẽ sơ đồ khối. Thuật toán dùng ba cấu trúc: tuần tự, rẽ nhánh, lặp.
+
+Trong sơ đồ khối, hình bầu dục chỉ chỗ bắt đầu và kết thúc, hình bình hành chỉ dữ liệu vào và ra, hình chữ nhật chỉ việc xử lí, hình thoi chỉ điều kiện cần kiểm tra.
+
+**Bước nào giao cho máy tính?** Những bước có dữ liệu rõ, quy tắc rõ và lặp lại nhiều lần: tính toán, sắp xếp, lọc, đếm. Con người đặt mục tiêu, chọn giải pháp và đánh giá kết quả.
+
+**Ví dụ vẽ sơ đồ khối hoàn chỉnh có rẽ nhánh và lặp.** Bài toán: nhập điểm của n bạn, đếm số bạn có điểm từ 5 trở lên.
+
+```
+[Bắt đầu]
+   ↓
+/ Nhập n /
+   ↓
+[d ← 0 ; i ← 1]
+   ↓
+< i ≤ n ? > ── Sai ──> / Hiển thị d / ──> [Kết thúc]
+   │ Đúng
+   ↓
+/ Nhập điểm /
+   ↓
+< điểm ≥ 5 ? > ── Đúng ──> [d ← d + 1]
+   │ Sai                        │
+   ↓                            ↓
+[i ← i + 1] <───────────────────┘
+   │
+   └──> quay lại kiểm tra "i ≤ n ?"
+```
+
+Hình thoi "i ≤ n ?" tạo vòng lặp; hình thoi "điểm ≥ 5 ?" là rẽ nhánh.
+
+## Ví dụ
+**Ví dụ 1.** Thuật toán tìm sách quá hạn, biết mỗi lượt được mượn 14 ngày.
+Bước 1. Nhập ngày hôm nay và danh sách các lượt mượn chưa trả.
+Bước 2. Lấy một lượt mượn, tính số ngày đã mượn.
+Bước 3. Nếu số ngày lớn hơn 14 thì ghi tên bạn mượn vào danh sách nhắc.
+Bước 4. Còn lượt mượn thì quay lại bước 2, hết thì in danh sách nhắc.
+Ở đây bước 3 là rẽ nhánh, còn bước 2 tới bước 4 tạo thành vòng lặp.
+
+**Ví dụ 2.** Lớp có 43 bạn đi tham quan, mỗi xe chở nhiều nhất 15 bạn. Việc nào giao cho máy?
+Bước 1. Chia việc: đếm số bạn đi, tính số xe, chọn nhà xe.
+Bước 2. Tính số xe có quy tắc rõ nên giao cho máy được: 43 chia 15 được 2 dư 13, cần 3 xe.
+Bước 3. Chọn nhà xe phải cân nhắc an toàn, giá cả, nên thầy cô và phụ huynh quyết định.
+
+**Ví dụ 3.** Chạy thử thuật toán với n = 4, các điểm 7, 3, 5, 9.
+Bước 1. d = 0, i = 1. Điểm 7 $\ge 5$ nên d = 1; i = 2.
+Bước 2. Điểm 3 < 5 nên d giữ 1; i = 3.
+Bước 3. Điểm 5 $\ge 5$ nên d = 2; i = 4.
+Bước 4. Điểm 9 $\ge 5$ nên d = 3; i = 5, không còn $i \le n$.
+Bước 5. Hiển thị d = 3: có 3 bạn đạt.
+
+## Dễ nhầm
+- Làm ngay khi chưa rõ cần đạt điều gì. Làm xong mà vấn đề vẫn còn.
+- Nghĩ máy tính tự giải quyết được cả vấn đề. Máy chỉ làm những bước đã được mô tả rõ ràng.
+
+## Tóm tắt
+- Năm bước: tìm hiểu, phân tích, chọn giải pháp, thực hiện, đánh giá.
+- Giải pháp được mô tả bằng các bước liệt kê hoặc sơ đồ khối.
+- Giao cho máy những bước có dữ liệu và quy tắc rõ ràng.
+
+CÂU HỎI
+1. Lớp em muốn giảm rác trong hộc bàn. Việc nào nên làm đầu tiên?
+A. Mua thêm thùng rác lớn đặt ở cuối lớp
+B. Phạt bạn có hộc bàn nhiều rác nhất
+C. Viết bản tổng kết kết quả vào cuối tháng
+D. Tìm hiểu đó là rác gì, vì sao bị bỏ lại
+2. Trong sơ đồ khối, câu hỏi "Số ngày mượn lớn hơn 14?" được đặt trong hình nào?
+A. Hình thoi
+B. Hình chữ nhật
+C. Hình bình hành
+D. Hình bầu dục
+3. Câu lạc bộ tổ chức cuộc thi ảnh. Việc nào hợp nhất để giao cho máy tính?
+A. Quyết định chủ đề của cuộc thi
+B. Đánh giá bức ảnh nào giàu cảm xúc
+C. Cộng phiếu bầu và xếp hạng theo số phiếu
+D. Chọn người tham gia ban giám khảo
+4. "Em lần lượt xem từng bài tập trong danh sách, bài nào chưa làm thì làm, đến khi hết danh sách." Cách làm này có những cấu trúc nào ngoài tuần tự?
+A. Không có cấu trúc nào khác
+B. Cả cấu trúc lặp và rẽ nhánh
+C. Chỉ có cấu trúc rẽ nhánh
+D. Chỉ có cấu trúc lặp
+5. Trong sơ đồ khối đếm số bạn đạt, biến d dùng để làm gì?
+A. Lưu tên bạn
+B. Đếm số bạn có điểm từ 5 trở lên
+C. Lưu điểm thấp nhất
+D. Lưu số trang
+6. Với n = 3, các điểm 4, 6, 2, kết quả d bằng bao nhiêu?
+A. 0
+B. 1
+C. 2
+D. 3
+
+### tin-9-2-lesson-17 (Tin học 9: Tin học và thế giới nghề nghiệp)
+## Mục tiêu
+- Nêu được công việc đặc thù và sản phẩm chính của một số nhóm nghề tin học.
+- Phân biệt được hướng Tin học ứng dụng với hướng Khoa học máy tính.
+
+## Kiến thức cần nhớ
+Một siêu thị gần nhà em có máy tính tiền, trang bán hàng trên mạng và áp phích quảng cáo. Phía sau những thứ đó là nhiều người làm nghề tin học.
+
+**Một số nhóm nghề**
+
+| Nhóm nghề | Công việc đặc thù | Sản phẩm chính |
+|---|---|---|
+| Phát triển phần mềm | Tìm hiểu yêu cầu, viết và kiểm thử chương trình | Ứng dụng, trang web, trò chơi |
+| Quản trị mạng, bảo mật | Lắp đặt, theo dõi mạng, ngăn tấn công | Hệ thống mạng ổn định, an toàn |
+| Phân tích dữ liệu | Thu thập, xử lí dữ liệu, tìm quy luật | Báo cáo, biểu đồ, dự báo |
+| Thiết kế đồ hoạ | Dùng phần mềm tạo hình ảnh | Áp phích, biểu trưng, giao diện |
+
+**Hai hướng chính**
+- **Tin học ứng dụng:** dùng thành thạo phần mềm, thiết bị có sẵn để làm tốt công việc trong một lĩnh vực. Ví dụ: thiết kế đồ hoạ, dựng video.
+- **Khoa học máy tính:** tìm hiểu nguyên lí hoạt động của máy tính, thiết kế thuật toán, tạo ra phần mềm và hệ thống mới. Ví dụ: kĩ sư phần mềm, kĩ sư trí tuệ nhân tạo.
+
+**Nam và nữ đều phù hợp.** Nghề tin học cần tư duy logic, kiên trì và ham học, không phụ thuộc giới tính. Bà Margaret Hamilton từng dẫn dắt nhóm viết phần mềm bay cho tàu Apollo lên Mặt Trăng.
+
+**Nêu ý kiến cá nhân (thích hay không) về một nhóm nghề.** Cách làm: chọn một nhóm nghề; nêu rõ thích hoặc chưa thích; giải thích bằng ít nhất hai lí do (sở thích, năng lực, giá trị, điều kiện).
+
+Mẫu: "Em thích nhóm nghề phân tích dữ liệu vì em thích Toán, thích tìm quy luật trong số liệu và kiên nhẫn làm việc với bảng tính."
+Mẫu: "Em chưa thích nhóm nghề quản trị mạng vì em ngại làm việc với thiết bị phần cứng, nhưng em hiểu nghề này rất cần cho trường học."
+
+**Tìm hiểu công việc ở công ty công nghệ qua Internet:**
+1. Vào trang web chính thức của công ty, tìm mục Tuyển dụng hoặc Giới thiệu.
+2. Đọc mô tả vị trí: tên, việc phải làm, kĩ năng yêu cầu.
+3. Ghi vào phiếu và so với bản thân.
+4. Kiểm tra thông tin từ hai nguồn; thận trọng với tin tuyển dụng lừa đảo, đòi tiền đặt cọc.
+
+**Phiếu mẫu:** Tên công ty | Vị trí | Công việc chính | Kĩ năng cần có | Em đã có | Em cần học thêm.
+
+## Ví dụ
+**Ví dụ 1.** Hà hay làm áp phích cho lớp bằng phần mềm vẽ. Tú thích tự viết trò chơi và tìm cách cho nó chạy nhanh hơn. Mỗi bạn hợp hướng nào?
+Bước 1. Xem bạn dùng công cụ có sẵn hay tạo ra công cụ mới.
+Bước 2. Hà dùng phần mềm có sẵn để tạo hình ảnh, gần với Tin học ứng dụng. Tú viết chương trình và cải tiến thuật toán, gần với Khoa học máy tính.
+
+**Ví dụ 2.** Tìm hiểu công việc tin học ở một bệnh viện.
+Bước 1. Đọc mục tuyển dụng trên trang web chính thức của bệnh viện.
+Bước 2. Ghi lại vị trí, việc phải làm, kĩ năng cần có.
+Bước 3. Xếp vào nhóm nghề. Người giữ cho máy tính các khoa luôn kết nối được thuộc nhóm quản trị mạng. Người thống kê số ca bệnh theo tháng thuộc nhóm phân tích dữ liệu.
+
+**Ví dụ 3.** Em tìm hiểu một công ty phát triển phần mềm và điền phiếu.
+Bước 1. Công ty: một công ty phần mềm trong nước (ghi tên theo trang chính thức em xem).
+Bước 2. Vị trí: lập trình viên; công việc: viết và kiểm thử chương trình.
+Bước 3. Kĩ năng: tư duy logic, một ngôn ngữ lập trình, làm việc nhóm. Em đã có: logic; cần học thêm: lập trình.
+
+## Dễ nhầm
+- Nghĩ chỉ công ti phần mềm mới cần người làm tin học. Ngân hàng, bệnh viện, trường học, nhà máy đều cần.
+- Nghĩ giỏi tin học là gõ phím nhanh. Quan trọng hơn là biết phân tích vấn đề và tự học cái mới.
+
+## Tóm tắt
+- Mỗi nhóm nghề tin học có công việc đặc thù và sản phẩm riêng.
+- Tin học ứng dụng thiên về dùng công cụ, Khoa học máy tính thiên về tạo ra công cụ.
+- Nam và nữ đều có thể làm tốt nghề tin học.
+
+CÂU HỎI
+1. Một siêu thị muốn biết mặt hàng nào hay hết vào cuối tuần để nhập thêm. Việc này hợp nhất với nhóm nghề nào?
+A. Thiết kế đồ hoạ
+B. Quản trị mạng
+C. Phân tích dữ liệu
+D. Lắp ráp máy tính
+2. Công việc nào thể hiện rõ nhất hướng Khoa học máy tính?
+A. Chỉnh màu ảnh chụp bằng một phần mềm có sẵn
+B. Thiết kế thuật toán giúp máy nhận ra giọng nói
+C. Nhập bảng điểm của trường vào bảng tính điện tử
+D. Làm bài trình chiếu giới thiệu sản phẩm mới
+3. Đâu là sản phẩm chính của người quản trị mạng, bảo mật?
+A. Bộ áp phích quảng cáo cho cửa hàng
+B. Báo cáo về số hàng bán ra mỗi tháng
+C. Trò chơi chạy được trên điện thoại
+D. Hệ thống mạng chạy ổn định, an toàn
+4. Có bạn nói: "Con gái không hợp làm lập trình viên." Ý kiến đáp lại nào đúng nhất?
+A. Không đúng, vì nghề này cần tư duy và kiên trì, nam hay nữ đều rèn được
+B. Đúng, vì lập trình là việc nặng nhọc, cần nhiều sức khoẻ như nam giới
+C. Đúng, vì chưa có phụ nữ nào thành công trong ngành phần mềm
+D. Không đúng, vì lập trình viên nữ không cần học thuật toán
+5. Khi tìm hiểu công việc ở công ty công nghệ, nguồn nào đáng tin hơn?
+A. Trang web chính thức của công ty
+B. Tin nhắn người lạ hứa lương cao
+C. Tin đồn không rõ nguồn
+D. Quảng cáo đòi đặt cọc tiền
+6. Khi nêu ý kiến thích hay không thích một nhóm nghề, điều quan trọng là gì?
+A. Chỉ nói thích hay không
+B. Nêu rõ ý kiến và giải thích lí do
+C. Nghe theo mọi người
+D. Không cần lí do

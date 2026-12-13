@@ -1,0 +1,160 @@
+### toan-9-2-lesson-27 (Toán 9: Góc nội tiếp)
+1. Cho góc nội tiếp $\widehat{MAN}$ chắn cung $MN$ của đường tròn tâm $O$. Biết số đo cung $MN$ là $120^\circ$, số đo của góc $\widehat{MAN}$ là bao nhiêu?
+A. Góc này bằng $60^\circ$ vì số đo góc nội tiếp bằng nửa số đo cung bị chắn.
+B. Góc này bằng $120^\circ$ vì góc nội tiếp bằng số đo cung bị chắn.
+C. Góc này bằng $240^\circ$ vì số đo góc nội tiếp gấp đôi số đo cung.
+D. Góc này bằng $90^\circ$ vì đây là góc nội tiếp chắn nửa đường tròn.
+2. Phát biểu nào sau đây là đúng về tính chất của góc nội tiếp trong một đường tròn?
+A. Các góc nội tiếp cùng chắn một cung hoặc chắn các cung bằng nhau thì bằng nhau.
+B. Các góc nội tiếp khác nhau trong một đường tròn luôn luôn có số đo bằng nhau.
+C. Góc nội tiếp có số đo luôn luôn bằng số đo của cung bị chắn bởi góc đó.
+D. Góc nội tiếp có đỉnh nằm ở tâm đường tròn và hai cạnh chứa hai dây cung.
+3. Cho một đường tròn tâm $O$ và một dây cung $AB$ là đường kính của đường tròn đó. Lấy điểm $C$ bất kỳ thuộc đường tròn. Số đo của góc $\widehat{ACB}$ là bao nhiêu?
+A. Góc $\widehat{ACB}$ bằng $180^\circ$ vì tạo thành một góc bẹt.
+B. Góc $\widehat{ACB}$ bằng $90^\circ$ vì là góc nội tiếp chắn nửa đường tròn.
+C. Góc $\widehat{ACB}$ bằng $45^\circ$ vì bằng nửa góc vuông.
+D. Góc $\widehat{ACB}$ bằng $60^\circ$ vì tam giác tạo thành là tam giác đều.
+4. Cho góc nội tiếp $\widehat{DEF}$ có số đo bằng $35^\circ$. Số đo của cung bị chắn $DF$ trong đường tròn là bao nhiêu?
+A. Cung bị chắn có số đo bằng $17,5^\circ$ vì lấy số đo góc chia đôi.
+B. Cung bị chắn có số đo bằng $35^\circ$ vì bằng số đo góc nội tiếp.
+C. Cung bị chắn có số đo bằng $70^\circ$ vì gấp đôi số đo góc nội tiếp.
+D. Cung bị chắn có số đo bằng $140^\circ$ vì nhân bốn lần số đo góc.
+5. Góc ở tâm $\widehat{AOB} = 100^\circ$. Góc nội tiếp cùng chắn cung nhỏ $AB$ có số đo là
+A. $200^\circ$
+B. $100^\circ$
+C. $50^\circ$
+D. $25^\circ$
+6. Cung nhỏ $AB$ có số đo $70^\circ$. Số đo cung lớn $AB$ là
+A. $110^\circ$
+B. $290^\circ$
+C. $70^\circ$
+D. $250^\circ$
+
+### toan-9-2-lesson-28 (Toán 9: Đường tròn ngoại tiếp và đường tròn nội tiếp của một tam giác)
+1. Tâm đường tròn ngoại tiếp của một tam giác là giao điểm của những đường nào trong tam giác đó?
+A. Ba đường trung tuyến của tam giác.
+B. Ba đường trung trực của tam giác.
+C. Ba đường phân giác của tam giác.
+D. Ba đường cao hạ từ ba đỉnh.
+2. Cho tam giác $DEF$ có giao điểm ba đường phân giác là điểm $I$. Biết khoảng cách từ $I$ đến cạnh $DE$ là $3$ cm, hỏi bán kính đường tròn nội tiếp tam giác $DEF$ bằng bao nhiêu?
+A. Khoảng cách đó bằng $6$ cm.
+B. Khoảng cách đó bằng $1,5$ cm.
+C. Khoảng cách đó bằng $3$ cm.
+D. Khoảng cách đó bằng $9$ cm.
+3. Phát biểu nào sau đây đúng khi nói về vị trí tâm đường tròn nội tiếp của bất kỳ tam giác nào?
+A. Tâm nằm ở bên ngoài tam giác.
+B. Tâm trùng với một đỉnh tam giác.
+C. Tâm nằm trên cạnh lớn nhất.
+D. Tâm nằm ở phía bên trong tam giác.
+4. Cho đường tròn tâm $O$ ngoại tiếp tam giác vuông $MNC$ có cạnh huyền $MC = 10$ cm. Bán kính đường tròn ngoại tiếp tam giác $MNC$ tính được là bao nhiêu?
+A. Bán kính đường tròn ngoại tiếp bằng $5$ cm.
+B. Bán kính đường tròn ngoại tiếp bằng $10$ cm.
+C. Bán kính đường tròn ngoại tiếp bằng $20$ cm.
+D. Bán kính đường tròn ngoại tiếp bằng $2,5$ cm.
+5. Tam giác đều cạnh $9$ cm có bán kính đường tròn ngoại tiếp là
+A. $3\sqrt{3}$ cm
+B. $9\sqrt{3}$ cm
+C. $\frac{3\sqrt{3}}{2}$ cm
+D. $\frac{9}{2}$ cm
+6. Tam giác vuông có các cạnh $3$ cm, $4$ cm, $5$ cm. Bán kính đường tròn nội tiếp là
+A. $2$ cm
+B. $1,5$ cm
+C. $2,5$ cm
+D. $1$ cm
+
+### toan-9-2-lesson-29 (Toán 9: Tứ giác nội tiếp)
+1. Tứ giác nội tiếp là tứ giác có đặc điểm nào sau đây về vị trí các đỉnh?
+A. Các đỉnh cùng nằm trên một đường thẳng duy nhất.
+B. Các đỉnh cùng nằm trên một đường tròn cho trước.
+C. Các đỉnh nằm bên trong và cách đều một điểm.
+D. Các đỉnh nằm bên ngoài và tiếp xúc đường tròn.
+2. Nếu tứ giác $EFGH$ nội tiếp đường tròn và có góc $\widehat{E} = 65^\circ$, số đo của góc $\widehat{G}$ đối diện là bao nhiêu?
+A. $65^\circ$
+B. $90^\circ$
+C. $115^\circ$
+D. $180^\circ$
+3. Trong một tứ giác nội tiếp, tổng số đo của hai góc đối diện bất kỳ bằng bao nhiêu độ?
+A. $360^\circ$
+B. $90^\circ$
+C. $270^\circ$
+D. $180^\circ$
+4. Cho tứ giác $ABCD$ nội tiếp đường tròn có góc $\widehat{B} = 100^\circ$. Góc đối diện với góc $\widehat{B}$ là góc nào và có số đo là bao nhiêu?
+A. Góc $\widehat{D}$ và số đo bằng $80^\circ$.
+B. Góc $\widehat{A}$ và số đo bằng $80^\circ$.
+C. Góc $\widehat{C}$ và số đo bằng $100^\circ$.
+D. Góc $\widehat{D}$ và số đo bằng $100^\circ$.
+5. Hình vuông cạnh $6$ cm có bán kính đường tròn ngoại tiếp là
+A. $6\sqrt{2}$ cm
+B. $3$ cm
+C. $3\sqrt{2}$ cm
+D. $6$ cm
+6. Tứ giác nào sau đây luôn nội tiếp được đường tròn?
+A. Hình bình hành bất kì
+B. Hình thoi không phải hình vuông
+C. Hình thang vuông không phải hình chữ nhật
+D. Hình chữ nhật
+
+### toan-9-2-lesson-30 (Toán 9: Đa giác đều)
+1. Hình nào sau đây là đa giác đều có bốn cạnh?
+A. Hình bình hành
+B. Hình thoi
+C. Hình chữ nhật
+D. Hình vuông
+2. Số đo mỗi góc trong của một ngũ giác đều là bao nhiêu độ?
+A. $108^{\circ}$
+B. $120^{\circ}$
+C. $90^{\circ}$
+D. $135^{\circ}$
+3. Tổng số đo các góc trong của một tam giác đều bằng bao nhiêu độ?
+A. $360^{\circ}$
+B. $180^{\circ}$
+C. $540^{\circ}$
+D. $720^{\circ}$
+4. Một đa giác đều có tổng số đo các góc trong bằng $720^{\circ}$ thì có số cạnh là bao nhiêu?
+A. 5
+B. 6
+C. 7
+D. 8
+5. Góc quay dương nhỏ nhất làm ngũ giác đều trùng với chính nó (quay quanh tâm) là
+A. $36^\circ$
+B. $60^\circ$
+C. $108^\circ$
+D. $72^\circ$
+6. Bánh răng có $12$ răng đặt đều quanh tâm. Góc quay nhỏ nhất làm bánh răng trùng với chính nó là
+A. $12^\circ$
+B. $24^\circ$
+C. $30^\circ$
+D. $36^\circ$
+
+### toan-9-2-lesson-31 (Toán 9: Hình trụ và hình nón)
+1. Một hình trụ có bán kính đáy $r = 2\text{ cm}$ và chiều cao $h = 4\text{ cm}$ thì thể tích của nó bằng bao nhiêu?
+A. $16\pi\text{ cm}^3$
+B. $8\pi\text{ cm}^3$
+C. $12\pi\text{ cm}^3$
+D. $32\pi\text{ cm}^3$
+2. Công thức nào dùng để tính diện tích xung quanh của hình nón có bán kính đáy $r$ và độ dài đường sinh $l$?
+A. $S_{xq} = 2\pi rl$
+B. $S_{xq} = \pi r^2 l$
+C. $S_{xq} = \pi rl$
+D. $S_{xq} = \frac{1}{3}\pi rl$
+3. Cho một hình nón có bán kính đáy bằng $3\text{ cm}$ và chiều cao bằng $4\text{ cm}$. Độ dài đường sinh của hình nón đó là bao nhiêu?
+A. $5\text{ cm}$
+B. $7\text{ cm}$
+C. $6\text{ cm}$
+D. $25\text{ cm}$
+4. Nếu tăng chiều cao của một hình trụ lên ba lần và giữ nguyên bán kính đáy thì thể tích của hình trụ sẽ thay đổi như thế nào?
+A. Thể tích tăng lên ba lần
+B. Thể tích tăng lên chín lần
+C. Thể tích không thay đổi
+D. Thể tích giảm đi ba lần
+5. Phễu hình nón có bán kính đáy $6$ cm và chiều cao $8$ cm. Diện tích xung quanh là
+A. $48\pi$ cm$^2$
+B. $80\pi$ cm$^2$
+C. $120\pi$ cm$^2$
+D. $60\pi$ cm$^2$
+6. Bể nước hình trụ có bán kính đáy $1$ m và chiều cao $2$ m có thể tích là
+A. $\pi$ m$^3$
+B. $2\pi$ m$^3$
+C. $4\pi$ m$^3$
+D. $8\pi$ m$^3$
+

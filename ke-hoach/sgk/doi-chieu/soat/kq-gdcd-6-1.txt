@@ -1,0 +1,10 @@
+gdcd-6-1-lesson-1 | CADB |
+gdcd-6-1-lesson-2 | DBACBD |
+gdcd-6-1-lesson-3 | ACBDCD | Bảng tự đánh giá có 3 việc x 7 ngày = 21 ô nhưng thang "6 đến 7 ô là tốt, 3 đến 5 ô tạm được, dưới 3 ô cần cố gắng" chỉ khớp 1 hàng 7 ô → sửa ngưỡng theo 21 ô (vd 17 đến 21 ô tốt, 10 đến 16 tạm được, dưới 10 cần cố gắng) hoặc ghi rõ "đếm theo từng hàng"
+gdcd-6-1-lesson-4 | BDAC |
+gdcd-6-1-lesson-5 | DCABDB |
+gdcd-6-1-lesson-6 | ACDBCA |
+gdcd-6-2-lesson-7 | ADCBBA |
+gdcd-6-2-lesson-8 | CBADCC |
+gdcd-6-2-lesson-10 | BDACBC |
+gdcd-6-2-lesson-12 | DBACBA |

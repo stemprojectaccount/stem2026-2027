@@ -1,6 +1,7 @@
 ---
 id: toan-9-1-lesson-8
 title: Khai căn bậc hai với phép nhân và phép chia
+checked: yes
 nguon: gemini
 timanh: multiplication and division square roots; math calculation board
 images:
@@ -80,7 +81,7 @@ Giải thích: Em sử dụng chiều ngược lại của quy tắc khai phươ
 4. Rút gọn biểu thức $\frac{\sqrt{75}}{\sqrt{3}}$ ta được kết quả là bao nhiêu?
 A. 5
 B. 25
-C. $\sqrt{25}$
+C. $\sqrt{5}$
 D. 15
 Đáp án: A
 Giải thích: Em dùng chiều ngược lại của quy tắc khai phương một thương để đưa chung về một căn lớn $\sqrt{\frac{75}{3}}$. Thực hiện phép chia bên trong ta thu được $\sqrt{25}$, và căn bậc hai của $25$ chính là $5$.

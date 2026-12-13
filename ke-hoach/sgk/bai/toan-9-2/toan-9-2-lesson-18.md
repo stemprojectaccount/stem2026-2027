@@ -1,7 +1,6 @@
 ---
 id: toan-9-2-lesson-18
 title: Hàm số y = ax² (a ≠ 0)
-checked: yes
 nguon: gemini
 timanh: quadratic graph parabola; math classroom student
 images:

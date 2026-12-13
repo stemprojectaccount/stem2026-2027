@@ -1,6 +1,7 @@
 ---
 id: toan-8-2-lesson-21
 title: Phân thức đại số
+checked: yes
 nguon: gemini
 timanh: algebraic fraction math. fraction expression math
 images:
@@ -53,7 +54,7 @@ Bước 2. Thay $x = 5$ vào phân thức vì thỏa mãn điều kiện, ta có
 ## Câu hỏi
 1. Biểu thức nào sau đây là một phân thức đại số với biến $x$?
 A. $\frac{x^2 - 1}{\sqrt{x}}$
-B. $\frac{\sqrt{5}}{x + 2}$
+B. $\frac{\sqrt{x}}{x + 2}$
 C. $\frac{x^2 - 3x + 2}{x - 1}$
 D. $\frac{1}{x} + \sqrt{x}$
 Đáp án: C

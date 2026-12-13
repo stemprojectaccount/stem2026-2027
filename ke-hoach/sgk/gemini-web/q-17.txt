@@ -1,0 +1,160 @@
+### khtn-8-1-lesson-18 (Khoa học tự nhiên 8: Tác dụng làm quay của lực. Moment lực)
+1. Đại lượng nào sau đây đặc trưng cho tác dụng làm quay của lực lên một vật quanh trục?
+A. Trọng lực của vật.
+B. Công suất của lực.
+C. Moment của lực.
+D. Áp lực của mặt sàn.
+2. Đơn vị của moment lực trong hệ đơn vị đo lường hợp pháp là gì?
+A. Ni-tô trên mét vuông.
+B. Ni-tô nhân mét.
+C. Jun trên giây.
+D. Ki-lô-gam trên mét khối.
+3. Khi em mở một cánh cửa, trục quay của cửa nằm ở vị trí nào?
+A. Tay nắm cửa ở phía đối diện.
+B. Đường thẳng đi qua các bản lề cửa.
+C. Tâm chính giữa của cánh cửa.
+D. Cạnh dưới sát mặt nền nhà.
+4. Nếu tăng gấp đôi lực tác dụng vuông góc vào cánh cửa và giữ nguyên khoảng cách từ trục quay đến điểm đặt lực thì điều gì xảy ra với moment lực?
+A. Giảm đi một nửa so với ban đầu.
+B. Tăng lên gấp bốn lần ban đầu.
+C. Không thay đổi so với ban đầu.
+D. Tăng lên gấp đôi ban đầu.
+5. Khi dùng cờ lê dài hơn để vặn một con ốc (cùng lực vuông góc), moment lực thay đổi như thế nào?
+A. Tăng lên vì tay đòn lớn hơn
+B. Giảm đi vì tay đòn lớn hơn
+C. Không đổi
+D. Bằng $0$
+6. Thanh quay quanh trục O. Lực $F_1 = 10\ N$ ở cách O là $0,4\ m$ làm thanh quay thuận chiều kim đồng hồ. Lực $F_2$ ở cách O là $0,2\ m$ làm thanh quay ngược chiều. Để thanh cân bằng thì $F_2$ bằng bao nhiêu?
+A. $5\ N$
+B. $10\ N$
+C. $20\ N$
+D. $2\ N$
+
+### khtn-8-1-lesson-19 (Khoa học tự nhiên 8: Đòn bẩy và ứng dụng)
+1. Bộ phận nào sau đây luôn có trên mọi loại đòn bẩy khi chúng ta sử dụng trong thực tế đời sống hàng ngày?
+A. Ròng rọc cố định giúp thay đổi chiều của lực kéo dây.
+B. Điểm tựa để thanh cứng có thể quay quanh đó.
+C. Mặt phẳng nghiêng giúp kéo vật lên cao nhẹ nhàng.
+D. Bánh xe có rãnh để luồn sợi dây cáp qua.
+2. Đâu là dụng cụ hoạt động theo nguyên tắc của đòn bẩy khi chúng ta dùng để cắt các vật liệu mỏng?
+A. Cái kéo cắt giấy.
+B. Cái thước kẻ bằng nhựa.
+C. Cái com pa vẽ hình tròn.
+D. Cuốn sách giáo khoa.
+3. Khi sử dụng đòn bẩy để nâng một vật nặng lên cao, điều kiện nào giúp chúng ta dùng lực kéo nhỏ hơn trọng lượng của vật?
+A. Khoảng cách từ điểm tựa đến điểm đặt lực của tay nhỏ hơn khoảng cách từ điểm tựa đến vật.
+B. Khoảng cách từ điểm tựa đến điểm đặt lực của tay lớn hơn khoảng cách từ điểm tựa đến vật.
+C. Đặt điểm tựa dịch chuyển đến sát vị trí của vật nặng cần nâng lên.
+D. Tác dụng lực trực tiếp vào vật nặng mà không thông qua thanh đòn bẩy.
+4. Trong các dụng cụ sau đây, dụng cụ nào không phải là ứng dụng của đòn bẩy trong đời sống?
+A. Cái búa dùng để nhổ đinh ra khỏi gỗ.
+B. Cái cày dùng để lật đất trên ruộng.
+C. Cái bấm móng tay nhỏ gọn.
+D. Cái xe cút kít chở vật liệu.
+5. Dụng cụ nào sau đây là đòn bẩy loại $3$ (lực tay nằm giữa điểm tựa và lực cản)?
+A. Cái kéo
+B. Xe cút kít
+C. Bập bênh
+D. Cái nhíp
+6. Một đòn bẩy cân bằng với $F_1 = 100\ N$, $d_1 = 0,5\ m$, $d_2 = 2\ m$. Lực $F_2$ bằng bao nhiêu?
+A. $400\ N$
+B. $50\ N$
+C. $25\ N$
+D. $200\ N$
+
+### khtn-8-2-lesson-20 (Khoa học tự nhiên 8: Hiện tượng nhiễm điện do cọ xát)
+1. Hiện tượng nào xảy ra khi chải đầu bằng lược nhựa khô vào những ngày thời tiết khô ráo?
+A. Tóc bị đẩy ra xa và không dính vào lược nhựa nữa.
+B. Tóc bị lược nhựa hút lại gần do đã bị nhiễm điện.
+C. Tóc và lược nhựa đều không có sự thay đổi nào.
+D. Tóc tự động rụng xuống do tác dụng của trọng lực.
+2. Phát biểu nào sau đây là đúng khi nói về hai vật mang điện tích?
+A. Hai vật mang điện tích cùng loại thì đẩy nhau.
+B. Hai vật mang điện tích khác loại thì đẩy nhau.
+C. Hai vật mang điện tích cùng loại thì hút nhau.
+D. Hai vật mang điện tích trái dấu thì đứng yên.
+3. Nguyên nhân chính khiến thước nhựa bị nhiễm điện sau khi cọ xát với vải khô là gì?
+A. Do sự truyền nhiệt độ từ vải sang thước nhựa.
+B. Do sự dịch chuyển của các electron qua lại.
+C. Do sự bay hơi của nước có trên bề mặt thước.
+D. Do áp suất tác dụng lên bề mặt thước nhựa.
+4. Để nhận biết một vật có bị nhiễm điện hay không, em có thể làm cách nào sau đây?
+A. Đưa vật lại gần nguồn điện xoay chiều trong nhà.
+B. Đưa vật lại gần các mẩu giấy vụn nhỏ và nhẹ.
+C. Cho vật tiếp xúc trực tiếp với một chậu nước sạch.
+D. Chiếu đèn pin sáng vào bề mặt của vật nhiễm điện.
+5. Hiện tượng sét xảy ra là do nguyên nhân nào?
+A. Mây giông nhiễm điện, phóng điện giữa mây và đất
+B. Mây bị nhiễm nhiệt
+C. Gió thổi mạnh làm mây va vào núi
+D. Nước mưa nóng lên
+6. Khi có giông sét, việc nào dưới đây là an toàn?
+A. Trú dưới gốc cây cao ở giữa cánh đồng
+B. Giơ cao dù kim loại
+C. Vào nhà hoặc nơi kín có che chắn
+D. Đứng ở bờ hồ trống trải
+
+### khtn-8-2-lesson-21 (Khoa học tự nhiên 8: Dòng điện, nguồn điện)
+1. Bộ phận nào dưới đây đóng vai trò là nguồn điện trong mạch điện của một chiếc đèn pin thông thường?
+A. Công tắc bật tắt
+B. Viên pin gắn bên trong
+C. Bóng đèn nhỏ phát sáng
+D. Dây dẫn nối các bộ phận
+2. Dòng điện được định nghĩa là gì?
+A. Dòng các nguyên tử chuyển động hỗn loạn không ngừng trong vật dẫn
+B. Dòng các điện tích dịch chuyển có hướng qua các thiết bị tiêu thụ
+C. Dòng không khí chuyển động từ nơi áp suất cao đến nơi áp suất thấp
+D. Dòng nước chảy từ trên cao xuống thấp qua các ống dẫn nước
+3. Kí hiệu nào sau đây dùng để chỉ cực âm của một nguồn điện?
+A. Kí hiệu dấu trừ
+B. Kí hiệu chữ N
+C. Kí hiệu dấu cộng
+D. Kí hiệu chữ S
+4. Thiết bị nào sau đây không phải là nguồn điện thường dùng trong đời sống?
+A. Ắc quy xe máy
+B. Pin mặt trời
+C. Bóng đèn sợi đốt
+D. Pin tiểu của đồng hồ
+5. Chất nào sau đây thường dùng làm vỏ bọc dây điện vì cách điện tốt?
+A. Đồng
+B. Nhôm
+C. Sắt
+D. Nhựa
+6. Trong mạch thử gồm pin, bóng đèn và hai đầu hở, vật nào sau đây làm đèn sáng khi nối vào chỗ hở?
+A. Thước nhựa
+B. Mẩu than chì
+C. Thanh gỗ khô
+D. Mẩu cao su
+
+### khtn-8-2-lesson-22 (Khoa học tự nhiên 8: Mạch điện đơn giản)
+1. Bộ phận nào dưới đây đóng vai trò cung cấp năng lượng điện cho mạch điện hoạt động?
+A. Dây dẫn điện bằng đồng
+B. Bóng đèn sợi đốt nhỏ
+C. Cục pin tiểu $1,5\text{ V}$
+D. Công tắc bằng nhựa
+2. Để dòng điện có thể chạy qua một bóng đèn và làm đèn sáng thì điều kiện cần là gì?
+A. Mạch điện phải là một mạch kín hoàn toàn
+B. Chỉ cần nối bóng đèn trực tiếp với công tắc
+C. Phải dùng dây dẫn bằng nhựa hoặc bằng sứ
+D. Chỉ cần nguồn điện và dây dẫn không cần bóng đèn
+3. Chiều quy ước của dòng điện trong một mạch điện kín được xác định như thế nào?
+A. Đi từ cực âm của nguồn điện qua dây dẫn tới cực dương
+B. Đi từ cực dương qua thiết bị điện và dây dẫn tới cực âm
+C. Chạy vòng tròn ngược chiều kim loại bên trong dây dẫn
+D. Chạy từ công tắc qua bóng đèn rồi quay về công tắc
+4. Trong một sơ đồ mạch điện đơn giản, ký hiệu của công tắc mở biểu thị điều gì?
+A. Dòng điện đang chạy mạnh qua bóng đèn
+B. Mạch điện đang hở và không có dòng điện
+C. Bóng đèn đang sáng với độ sáng tối đa
+D. Nguồn điện đang được sạc thêm năng lượng
+5. Kí hiệu vòng tròn có chữ V trong sơ đồ mạch điện là kí hiệu của thiết bị nào?
+A. Ampe kế
+B. Bóng đèn
+C. Công tắc
+D. Vôn kế
+6. Hành động nào sau đây là an toàn khi dùng điện?
+A. Chạm vào ổ điện khi tay còn ướt
+B. Rút phích cắm hoặc ngắt cầu dao trước khi sửa thiết bị
+C. Cắm nhiều thiết bị công suất lớn vào một ổ cắm
+D. Dùng tay không chạm dây điện trần
+

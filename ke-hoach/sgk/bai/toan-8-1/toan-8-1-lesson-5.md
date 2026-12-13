@@ -1,7 +1,6 @@
 ---
 id: toan-8-1-lesson-5
 title: Phép chia đa thức cho đơn thức
-checked: yes
 images:
   - Cuboid 02.svg | Hình hộp chữ nhật có đáy ABCD, hai cạnh đáy AB và BC mang kí hiệu a và b, cạnh AE biểu diễn chiều cao.
   - Polynomdivision 2 Sprung.svg | Các bước thực hiện phép chia đa thức

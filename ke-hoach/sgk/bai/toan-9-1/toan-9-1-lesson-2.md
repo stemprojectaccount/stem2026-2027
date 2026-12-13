@@ -81,7 +81,7 @@ D. $x - 2x = 6$
 Đáp án: A
 Giải thích: Em thế biểu thức $y = 2x$ từ phương trình thứ nhất vào vị trí của $y$ ở phương trình thứ hai, ta được phương trình $x + 2x = 6$.
 
-3. Để giải hệ phương trình $\begin{cases} 3x + y = 5 \\ 3x - y = 1 \end{cases}$ bằng phương pháp cộng đại số, bước đầu tiên em nên làm gì?
+3. Để giải hệ phương trình $\begin{cases} 3x + y = 5 \\ 2x - y = 5 \end{cases}$ bằng phương pháp cộng đại số, bước đầu tiên em nên làm gì?
 A. Nhân phương trình đầu với số hai
 B. Trừ hai phương trình vế với vế
 C. Cộng hai phương trình vế với vế

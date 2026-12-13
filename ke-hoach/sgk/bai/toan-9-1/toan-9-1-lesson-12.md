@@ -1,7 +1,6 @@
 ---
 id: toan-9-1-lesson-12
 title: Một số hệ thức giữa cạnh, góc trong tam giác vuông và ứng dụng
-checked: yes
 nguon: gemini
 timanh: right triangle formulas; math classroom
 images:

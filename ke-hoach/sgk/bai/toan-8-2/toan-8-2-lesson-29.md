@@ -1,7 +1,6 @@
 ---
 id: toan-8-2-lesson-29
 title: Hệ số góc của đường thẳng
-checked: yes
 nguon: gemini
 timanh: linear function graph; slope of line
 images:

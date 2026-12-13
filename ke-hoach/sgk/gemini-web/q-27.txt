@@ -1,0 +1,150 @@
+### tin-9-2-lesson-14 (Tin học 9: Giải quyết vấn đề)
+1. Lớp em muốn giảm rác trong hộc bàn. Việc nào nên làm đầu tiên?
+A. Mua thêm thùng rác lớn đặt ở cuối lớp
+B. Phạt bạn có hộc bàn nhiều rác nhất
+C. Viết bản tổng kết kết quả vào cuối tháng
+D. Tìm hiểu đó là rác gì, vì sao bị bỏ lại
+2. Trong sơ đồ khối, câu hỏi "Số ngày mượn lớn hơn 14?" được đặt trong hình nào?
+A. Hình thoi
+B. Hình chữ nhật
+C. Hình bình hành
+D. Hình bầu dục
+3. Câu lạc bộ tổ chức cuộc thi ảnh. Việc nào hợp nhất để giao cho máy tính?
+A. Quyết định chủ đề của cuộc thi
+B. Đánh giá bức ảnh nào giàu cảm xúc
+C. Cộng phiếu bầu và xếp hạng theo số phiếu
+D. Chọn người tham gia ban giám khảo
+4. "Em lần lượt xem từng bài tập trong danh sách, bài nào chưa làm thì làm, đến khi hết danh sách." Cách làm này có những cấu trúc nào ngoài tuần tự?
+A. Không có cấu trúc nào khác
+B. Cả cấu trúc lặp và rẽ nhánh
+C. Chỉ có cấu trúc rẽ nhánh
+D. Chỉ có cấu trúc lặp
+5. Trong sơ đồ khối đếm số bạn đạt, biến d dùng để làm gì?
+A. Lưu tên bạn
+B. Đếm số bạn có điểm từ 5 trở lên
+C. Lưu điểm thấp nhất
+D. Lưu số trang
+6. Với n = 3, các điểm 4, 6, 2, kết quả d bằng bao nhiêu?
+A. 0
+B. 1
+C. 2
+D. 3
+
+### tin-9-2-lesson-17 (Tin học 9: Tin học và thế giới nghề nghiệp)
+1. Một siêu thị muốn biết mặt hàng nào hay hết vào cuối tuần để nhập thêm. Việc này hợp nhất với nhóm nghề nào?
+A. Thiết kế đồ hoạ
+B. Quản trị mạng
+C. Phân tích dữ liệu
+D. Lắp ráp máy tính
+2. Công việc nào thể hiện rõ nhất hướng Khoa học máy tính?
+A. Chỉnh màu ảnh chụp bằng một phần mềm có sẵn
+B. Thiết kế thuật toán giúp máy nhận ra giọng nói
+C. Nhập bảng điểm của trường vào bảng tính điện tử
+D. Làm bài trình chiếu giới thiệu sản phẩm mới
+3. Đâu là sản phẩm chính của người quản trị mạng, bảo mật?
+A. Bộ áp phích quảng cáo cho cửa hàng
+B. Báo cáo về số hàng bán ra mỗi tháng
+C. Trò chơi chạy được trên điện thoại
+D. Hệ thống mạng chạy ổn định, an toàn
+4. Có bạn nói: "Con gái không hợp làm lập trình viên." Ý kiến đáp lại nào đúng nhất?
+A. Không đúng, vì nghề này cần tư duy và kiên trì, nam hay nữ đều rèn được
+B. Đúng, vì lập trình là việc nặng nhọc, cần nhiều sức khoẻ như nam giới
+C. Đúng, vì chưa có phụ nữ nào thành công trong ngành phần mềm
+D. Không đúng, vì lập trình viên nữ không cần học thuật toán
+5. Khi tìm hiểu công việc ở công ty công nghệ, nguồn nào đáng tin hơn?
+A. Trang web chính thức của công ty
+B. Tin nhắn người lạ hứa lương cao
+C. Tin đồn không rõ nguồn
+D. Quảng cáo đòi đặt cọc tiền
+6. Khi nêu ý kiến thích hay không thích một nhóm nghề, điều quan trọng là gì?
+A. Chỉ nói thích hay không
+B. Nêu rõ ý kiến và giải thích lí do
+C. Nghe theo mọi người
+D. Không cần lí do
+
+### gdcd-6-1-lesson-1 (Giáo dục công dân 6: Tự hào về truyền thống gia đình, dòng họ)
+1. Việc nào thể hiện rõ nhất sự nối tiếp truyền thống hiếu học của dòng họ?
+A. Kể với bạn bè rằng họ mình có nhiều tiến sĩ
+B. Xin tiền quỹ khuyến học để mua trò chơi
+C. Lập kế hoạch học và tự giác làm theo hằng ngày
+D. Treo thật nhiều giấy khen của anh chị trong nhà
+2. Nhà Hoà có nghề làm nón lá. Vài bạn chê nghề này cũ kĩ. Hoà nên làm gì?
+A. Giới thiệu cho các bạn cách làm và giá trị của chiếc nón
+B. Giấu bạn bè, không nhắc tới nghề của nhà mình nữa
+C. Khuyên bố mẹ bỏ nghề để cả nhà đỡ bị chê cười
+D. Không chơi với những bạn đã chê nghề của nhà mình
+3. Điều nào sau đây không phải là truyền thống tốt đẹp cần giữ gìn?
+A. Con cháu về thăm ông bà vào dịp lễ, Tết
+B. Họ hàng góp quỹ giúp các cháu nghèo đi học
+C. Cả nhà cùng nhau giữ nghề dệt của các cụ
+D. Bắt con gái nghỉ học sớm để ở nhà lấy chồng
+4. Vì sao nói truyền thống gia đình làm phong phú thêm bản sắc dân tộc?
+A. Vì nhà nào cũng phải làm một nghề giống nhau
+B. Vì nếp tốt của nhiều gia đình góp lại thành nét đẹp chung
+C. Vì truyền thống gia đình sẽ thay thế truyền thống dân tộc
+D. Vì chỉ những dòng họ lớn mới tạo ra được văn hoá
+
+### gdcd-6-1-lesson-2 (Giáo dục công dân 6: Yêu thương con người)
+1. Hành động nào thể hiện yêu thương con người?
+A. Quay phim cảnh bạn ngã để đăng lên mạng
+B. Lặng lẽ đi qua khi thấy một em nhỏ bị lạc
+C. Chỉ giúp những bạn trước đây đã giúp mình
+D. Hỏi thăm và chép bài hộ bạn đang bị gãy tay
+2. Đi chợ, em thấy một em nhỏ khóc vì lạc mẹ. Cách làm nào hợp lí nhất?
+A. Đưa em ấy về nhà mình rồi chờ mẹ em ấy tới tìm
+B. Ở bên em ấy và nhờ bảo vệ chợ hoặc công an giúp
+C. Cho em ấy mấy nghìn mua kẹo rồi đi tiếp việc mình
+D. Dặn em ấy nín khóc và tự đi quanh chợ tìm mẹ
+3. Bạn lỡ làm rách quyển truyện em thích, đã xin lỗi và dán lại cẩn thận. Cách cư xử nào thể hiện tình yêu thương?
+A. Nhận lời xin lỗi và chơi với bạn vui vẻ như trước
+B. Bắt bạn đền gấp đôi thì mới chịu bỏ qua chuyện này
+C. Nói là bỏ qua nhưng đem chuyện kể xấu với cả lớp
+D. Làm rách lại một quyển sách của bạn cho công bằng
+4. Có bạn nói: "Giúp người khác thì chỉ người đó được lợi." Nhận xét nào đúng?
+A. Đúng, vì người giúp luôn mất thời gian và tiền bạc
+B. Đúng, vì người giúp không bao giờ được giúp lại
+C. Sai, vì người giúp cũng thấy vui và được quý trọng
+D. Sai, vì người giúp luôn được trả công xứng đáng
+5. Bạn Minh thấy một bạn bị trêu vì béo, Minh cũng cười theo cho vui. Nhận xét nào đúng?
+A. Minh chỉ cười chứ không nói nên không có lỗi gì
+B. Minh thiếu yêu thương vì cười nỗi đau của bạn
+C. Minh đúng vì mọi người trong lớp đều cười
+D. Minh đúng vì đó chỉ là chuyện đùa vui thôi
+6. Em muốn góp ý bạn hay thờ ơ khi bạn khác gặp khó khăn. Cách nào đúng mực nhất?
+A. Nói to trước lớp để bạn biết xấu hổ mà sửa
+B. Kể với cả lớp để mọi người tránh xa bạn ấy
+C. Im lặng vì chuyện của người khác không liên quan
+D. Nói riêng, nêu việc cụ thể và rủ bạn cùng giúp
+
+### gdcd-6-1-lesson-3 (Giáo dục công dân 6: Siêng năng, kiên trì)
+1. Bạn nào dưới đây là người siêng năng?
+A. Nga tự giác ôn bài mỗi tối dù không có ai nhắc
+B. Bình chỉ chịu quét nhà khi được mẹ cho tiền
+C. Sơn thức cả đêm học dồn trước ngày kiểm tra
+D. Hà làm bài qua loa cho kịp giờ xem phim
+2. An tập bơi hai tuần mà người vẫn chưa nổi. Việc làm nào thể hiện sự kiên trì?
+A. Nghỉ tập vì cho rằng mình không có năng khiếu
+B. Nói với bạn là mình biết bơi rồi cho đỡ ngại
+C. Nhờ thầy chỉ lỗi sai rồi tiếp tục tập đều đặn
+D. Chuyển sang môn khác dễ hơn để nhanh giỏi
+3. Câu tục ngữ nào khuyên con người kiên trì?
+A. Lá lành đùm lá rách
+B. Có công mài sắt, có ngày nên kim
+C. Ăn quả nhớ kẻ trồng cây
+D. Uống nước nhớ nguồn
+4. Nhóm em nhận chăm vườn rau. Sau một tuần, nhiều bạn chán vì rau lớn chậm. Nhóm trưởng nên làm gì?
+A. Một mình làm hết để khỏi phải nhắc các bạn
+B. Xin cô cho nhóm thôi chăm vườn vì mất thời gian
+C. Nhổ hết rau rồi mua cây lớn về trồng cho nhanh
+D. Chia lịch tưới từng ngày và cùng ghi lại rau lớn lên
+5. Bạn Lâm hay nản lòng khi làm bài khó. Lời góp ý nào của em phù hợp nhất?
+A. Cậu lười quá, bài thế mà cũng không làm được
+B. Thôi bỏ đi, bài này khó thì cô không chấm đâu
+C. Mình chia bài thành hai phần, làm từng phần nhé
+D. Để tớ làm hộ cậu rồi cậu chép lại là xong
+6. Muốn biết mình có siêng năng trong tuần hay không, cách nào hợp lí nhất?
+A. Chỉ nhớ lại hôm gần nhất em học bài rất chăm
+B. Hỏi bạn thân rồi tin ngay mà không nghĩ lại
+C. Cho là mình siêng năng vì em học khá giỏi
+D. Ghi lại việc làm mỗi ngày rồi đếm số ngày làm được
+

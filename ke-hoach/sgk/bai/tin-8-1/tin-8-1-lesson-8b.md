@@ -1,7 +1,6 @@
 ---
 id: tin-8-1-lesson-8b
 title: Phần mềm chỉnh sửa ảnh
-checked: yes
 nguon: gemini
 timanh: photo editing software; computer editing tools
 images:

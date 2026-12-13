@@ -1,0 +1,160 @@
+### khtn-8-2-lesson-23 (Khoa học tự nhiên 8: Tác dụng của dòng điện)
+1. Dòng điện chạy qua dây dẫn của bóng đèn dây tóc làm bóng đèn vừa phát sáng vừa nóng lên. Tác dụng nào là chủ yếu của bóng đèn dây tóc khi hoạt động bình thường?
+A. Tác dụng sinh lý
+B. Tác dụng phát sáng
+C. Tác dụng hóa học
+D. Tác dụng từ
+2. Thiết bị nào sau đây hoạt động dựa trên tác dụng từ của dòng điện?
+A. Nồi cơm điện
+B. Bút thử điện
+C. Chuông cửa điện
+D. Đèn LED
+3. Hiện tượng lớp kim loại bám vào vật khi có dòng điện chạy qua dung dịch muối kim loại chứng tỏ dòng điện có tác dụng gì?
+A. Tác dụng nhiệt
+B. Tác dụng từ
+C. Tác dụng sinh lý
+D. Tác dụng hóa học
+4. Khi dòng điện đi qua cơ thể người gây co cơ, hiện tượng này thể hiện tác dụng nào của dòng điện?
+A. Tác dụng sinh lý
+B. Tác dụng phát sáng
+C. Tác dụng nhiệt
+D. Tác dụng hóa học
+5. Thiết bị nào sau đây có công dụng ngắt mạch khi dòng điện quá lớn nhờ dây mảnh nóng chảy?
+A. Chuông điện
+B. Công tắc thường
+C. Cầu chì
+D. Pin tiểu
+6. Khi quấn dây quanh đinh sắt và nối với pin, đinh hút được ghim giấy. Đó là biểu hiện của tác dụng nào?
+A. Tác dụng nhiệt
+B. Tác dụng từ
+C. Tác dụng hoá học
+D. Tác dụng sinh lí
+
+### khtn-8-2-lesson-24 (Khoa học tự nhiên 8: Cường độ dòng điện và hiệu điện thế)
+1. Dụng cụ nào dưới đây được dùng để đo trực tiếp cường độ dòng điện trong mạch?
+A. Vôn kế
+B. Nhiệt kế
+C. Ampe kế
+D. Thước kẻ
+2. Đại lượng nào sau đây đặc trưng cho khả năng thực hiện công của dòng điện và có đơn vị là vôn?
+A. Điện trở suất
+B. Hiệu điện thế
+C. Công suất định mức
+D. Cường độ dòng điện
+3. Khi số chỉ trên mặt ampe kế tăng lên, điều này thể hiện hiện tượng gì trong mạch điện?
+A. Dòng điện trở nên yếu hơn lúc trước
+B. Dòng điện đi qua mạch mạnh hơn
+C. Nguồn điện đã hoàn toàn cạn kiệt pin
+D. Hiệu điện thế trong mạch bằng không
+4. Trong các biểu thức và kí hiệu vật lí thông thường, chữ cái nào được dùng để kí hiệu cho đơn vị của hiệu điện thế?
+A. V
+B. A
+C. W
+D. J
+5. Đổi $0,25\text{ A}$ sang miliampe, kết quả là bao nhiêu?
+A. $25\text{ mA}$
+B. $2,5\text{ mA}$
+C. $2500\text{ mA}$
+D. $250\text{ mA}$
+6. Hai pin tiểu $1,5\text{ V}$ mắc nối tiếp cho hiệu điện thế khoảng bao nhiêu?
+A. $0,75\text{ V}$
+B. $1,5\text{ V}$
+C. $3\text{ V}$
+D. $6\text{ V}$
+
+### khtn-8-2-lesson-25 (Khoa học tự nhiên 8: Thực hành đo cường độ dòng điện và hiệu điện thế)
+1. Khi sử dụng ampe kế để đo cường độ dòng điện trong mạch điện một chiều, em phải mắc dụng cụ này như thế nào?
+A. Mắc song song với đoạn mạch cần đo cường độ dòng điện.
+B. Mắc nối tiếp với thiết bị cần đo cường độ dòng điện.
+C. Mắc trực tiếp vào hai cực của nguồn điện không cần tải.
+D. Mắc chéo vào hai đầu dây dẫn chính của mạch điện kín.
+2. Để đo hiệu điện thế giữa hai đầu một bóng đèn bằng vôn kế, cách mắc nào sau đây là đúng quy tắc an toàn?
+A. Mắc nối tiếp vôn kế vào cùng một nhánh với bóng đèn trong mạch.
+B. Mắc song song vôn kế vào hai đầu của bóng đèn cần đo điện thế.
+C. Mắc vôn kế nối tiếp trực tiếp giữa hai cực của nguồn điện một chiều.
+D. Mắc vôn kế song song với nguồn điện và bỏ qua bóng đèn của mạch.
+3. Trước khi tiến hành cắm dây và đóng công tắc để đo cường độ dòng điện bằng ampe kế, em cần chú ý điều gì nhất?
+A. Đảm bảo giới hạn đo của ampe kế nhỏ hơn dòng điện mạch.
+B. Chọn ampe kế có giới hạn đo lớn hơn giá trị dự tính đo.
+C. Đặt ngược cực dương và cực âm của ampe kế so với nguồn.
+D. Tháo bỏ nguồn điện ra khỏi mạch rồi mới cắm ampe kế vào.
+4. Trong một mạch điện kín, nếu em cắm nhầm cực dương của vôn kế vào phía cực âm của nguồn điện thì hiện tượng gì xảy ra?
+A. Kim của vôn kế sẽ quay ngược chiều kim đồng hồ và có thể bị hỏng.
+B. Vôn kế vẫn chỉ đúng giá trị hiệu điện thế mà không thay đổi gì.
+C. Đèn trong mạch điện sẽ lập tức bị cháy sáng do quá tải điện.
+D. Nguồn điện sẽ bị ngắn mạch và làm đứt cầu chì của mạch.
+5. Khi đọc số chỉ của ampe kế, em cần để mắt như thế nào?
+A. Nhìn chếch từ bên trái
+B. Nhìn chếch từ phía trên
+C. Nhìn vuông góc với mặt đồng hồ
+D. Nhắm mắt lại để tránh sai số
+6. Pin tiểu mới khi đo bằng vôn kế giữa hai cực (chưa nối thiết bị) cho số chỉ gần nhất là bao nhiêu?
+A. $0\text{ V}$
+B. $12\text{ V}$
+C. $220\text{ V}$
+D. $1,5\text{ V}$
+
+### khtn-8-2-lesson-26 (Khoa học tự nhiên 8: Năng lượng nhiệt và nội năng)
+1. Đại lượng nào sau đây cho biết mức độ chuyển động nhiệt của các hạt cấu tạo nên vật?
+A. Nội năng
+B. Nhiệt độ
+C. Khối lượng
+D. Thể tích
+2. Tổng động năng và thế năng của tất cả các hạt cấu tạo nên vật được gọi là gì?
+A. Năng lượng toàn phần
+B. Cơ năng của vật
+C. Nhiệt lượng truyền đi
+D. Nội năng của vật
+3. Có mấy cách chính để làm thay đổi nội năng của một vật trong quá trình cơ học và nhiệt học?
+A. Một cách
+B. Hai cách
+C. Ba cách
+D. Bốn cách
+4. Khi em chà xát hai bàn tay vào nhau thì tay ấm lên, hiện tượng này thể hiện sự thay đổi nội năng bằng cách nào?
+A. Truyền nhiệt
+B. Tỏa nhiệt
+C. Thực hiện công
+D. Bay hơi nước
+5. Nhiệt lượng cần để $0,5\text{ kg}$ nước tăng từ $25\ ^\circ\text{C}$ lên $45\ ^\circ\text{C}$ là bao nhiêu ($c = 4200\text{ J/(kg.K)}$)?
+A. $42000\text{ J}$
+B. $210000\text{ J}$
+C. $4200\text{ J}$
+D. $84000\text{ J}$
+6. Nhiệt dung riêng của nước là $4200\text{ J/(kg.K)}$ cho biết điều gì?
+A. Nước sôi ở $4200\ ^\circ\text{C}$
+B. $1\text{ kg}$ nước toả ra $4200\text{ J}$ khi đông đặc
+C. $4200\text{ kg}$ nước chứa $1\text{ J}$
+D. Cần $4200\text{ J}$ để $1\text{ kg}$ nước nóng thêm $1\ ^\circ\text{C}$
+
+### khtn-8-2-lesson-27 (Khoa học tự nhiên 8: Thực hành đo năng lượng nhiệt bằng joulemeter)
+1. Dụng cụ nào dùng để đo trực tiếp năng lượng nhiệt trong bài thực hành này?
+A. Cân điện tử dùng để xác định chính xác khối lượng của nước.
+B. Joulemeter hiển thị số đo năng lượng nhiệt cung cấp cho hệ thống.
+C. Nhiệt kế y tế dùng để đo thân nhiệt của người làm thí nghiệm.
+D. Bình nhiệt lượng kế giữ cho nhiệt độ nước không bị thoát ra ngoài.
+2. Trước khi bật nguồn điện để nung nóng nước, em cần làm gì với cảm biến nhiệt độ?
+A. Đọc và ghi lại giá trị nhiệt độ ban đầu của nước trong bình.
+B. Rút cảm biến ra ngoài để tránh làm hỏng thiết bị đo số liệu.
+C. Đặt cảm biến ở ngoài không khí để đo nhiệt độ phòng học.
+D. Chỉnh lại thông số kỹ thuật của cảm biến về mức số không.
+3. Đại lượng nào sau đây cần được đo bằng cân điện tử trước khi tiến hành thí nghiệm?
+A. Thể tích của không gian phòng thí nghiệm.
+B. Khối lượng của lượng nước cho vào bình.
+C. Thời gian dòng điện chạy qua điện trở.
+D. Nhiệt độ cao nhất mà nước có thể đạt.
+4. Thiết bị nào kết hợp với joulemeter để theo dõi sự thay đổi nhiệt độ của nước trong bình?
+A. Đồng hồ bấm giây đo thời gian.
+B. Cảm biến nhiệt độ gắn với màn hình.
+C. Thước kẻ dài dùng đo mực nước.
+D. Đèn cồn cung cấp ngọn lửa nhỏ.
+5. Trong thí nghiệm đun nước, nhiệt lượng nước thu vào thường nhỏ hơn số chỉ joulemeter. Nguyên nhân chính là gì?
+A. Joulemeter đo sai hoàn toàn
+B. Nước tự sinh ra năng lượng
+C. Một phần năng lượng toả ra bình và môi trường
+D. Khối lượng nước tăng lên
+6. Nước $0,1\text{ kg}$ tăng thêm $5\ ^\circ\text{C}$. Nhiệt lượng nước thu vào là bao nhiêu ($c = 4200\text{ J/(kg.K)}$)?
+A. $420\text{ J}$
+B. $2100\text{ J}$
+C. $4200\text{ J}$
+D. $21000\text{ J}$
+

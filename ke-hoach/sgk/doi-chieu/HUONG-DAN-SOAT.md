@@ -1,0 +1,4 @@
+Việc: soát bài học THCS như một giáo viên độc lập. Mỗi file trong ke-hoach/sgk/doi-chieu/soat/ có nhiều bài "### mã (môn lớp: tên)", gồm nội dung và câu hỏi KHÔNG có đáp án. Không mở file .md gốc, không xem public/sgk (có đáp án).
+Với mỗi bài: (1) tự giải từng câu hỏi, tính lại cẩn thận; không có hoặc có hơn một phương án đúng thì ghi X. (2) đọc nội dung, tính lại các ví dụ, tìm lỗi SAI KIẾN THỨC thật sự (số liệu, công thức, phép tính, phương trình chưa cân bằng, luật, sự kiện, y tế). Không góp ý văn phong, không nêu chỗ chỉ là giản lược.
+Ghi kết quả ke-hoach/sgk/doi-chieu/soat/kq-<tên file>.txt, mỗi bài đúng một dòng: mã | chuỗi đáp án liền nhau theo thứ tự câu (ví dụ ACBDXA) | lỗi (trích chỗ sai → sửa thành gì), không có lỗi thì để trống.
+Không sửa file khác, không gọi trợ lý. Suy nghĩ ngắn. Trả lời cuối: chỉ số bài đã soát và mã các bài có lỗi.

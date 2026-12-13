@@ -1,6 +1,7 @@
 ---
 id: toan-8-2-lesson-23
 title: Phép cộng và phép trừ phân thức đại số
+checked: yes
 nguon: gemini
 timanh: adding algebraic fractions; math classroom students
 images:
@@ -65,12 +66,12 @@ D. $\frac{2x+2}{x+1}$
 Giải thích: Hai phân thức đã cho có cùng mẫu thức là $x+1$. Em cộng hai tử thức lại với nhau và giữ nguyên mẫu thức, ta được tử thức mới là $2x+2$ và mẫu thức là $x+1$.
 
 2. Phân thức đối của phân thức $\frac{x}{x-2}$ với $x \neq 2$ là gì?
-A. $\frac{x}{2-x}$
+A. $\frac{x-2}{x}$
 B. $\frac{-x}{x-2}$
 C. $\frac{x+2}{x-2}$
 D. $\frac{x}{x+2}$
 Đáp án: B
-Giải thích: Phân thức đối của một phân thức là phân thức có giá trị đối, ta chỉ cần thêm dấu trừ vào trước tử thức và giữ nguyên mẫu thức, nên phân thức đối là $\frac{-x}{x-2}$.
+Giải thích: Phân thức đối của một phân thức là phân thức có giá trị đối, ta chỉ cần thêm dấu trừ vào trước tử thức và giữ nguyên mẫu thức, nên phân thức đối là $\frac{-x}{x-2}$ (cũng viết được là $\frac{x}{2-x}$).
 
 3. Mẫu thức chung của hai phân thức $\frac{1}{x}$ và $\frac{1}{x+1}$ với $x \neq 0$ và $x \neq -1$ là gì?
 A. $x$

@@ -1,6 +1,7 @@
 ---
 id: tin-7-1-lesson-1
 title: Thiết bị vào – ra
+checked: yes
 timanh: computer input devices; HDMI USB ports
 images:
   - Mouse mechanism diagram.svg | Sơ đồ cấu tạo chuột cơ học
@@ -51,7 +52,7 @@ Lan học trực tuyến ở nhà. Bạn nói vào micro thì cô giáo nghe đ�
 - Lưu bài, đóng các phần mềm rồi tắt máy bằng lệnh Shut down.
 - Tắt máy và ngắt điện trước khi lau chùi.
 
-**Thiết bị lưu trữ và vai trò trong bốn khâu xử lí thông tin:**
+**Thiết bị lưu trữ và vai trò trong các khâu xử lí thông tin:**
 
 | Khâu | Việc làm | Thiết bị tiêu biểu |
 |---|---|---|

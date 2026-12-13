@@ -1,6 +1,7 @@
 ---
 id: toan-8-2-item-033
 title: Một vài ứng dụng của hàm số bậc nhất trong tài chính
+checked: yes
 nguon: gemini
 timanh: finance graph, money calculator
 images:
@@ -62,7 +63,7 @@ D. $y = 40 - 30x$
 Đáp án: C
 Giải thích: Tiền thuê tính theo giờ là $30x$ và tiền đặt cọc cố định là $40$, do đó công thức tính tổng số tiền là $y = 30x + 40$.
 
-3. Một người thợ mộc nhận làm bàn với giá $500$ nghìn đồng một cái và chi phí mua dụng cụ ban đầu là $200$ nghìn đồng. Tổng chi phí $y$ khi làm $x$ cái bàn được tính theo hàm số nào?
+3. Một người thợ mộc làm bàn, mỗi cái tốn $500$ nghìn đồng tiền vật liệu, và đã mua dụng cụ ban đầu hết $200$ nghìn đồng. Tổng chi phí $y$ khi làm $x$ cái bàn được tính theo hàm số nào?
 A. $y = 200x + 500$
 B. $y = 500x + 200$
 C. $y = 700x$
