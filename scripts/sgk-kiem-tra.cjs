@@ -21,6 +21,8 @@ function content(l) {
   for (const s of SECTIONS) if (!c.includes(`## ${s}`)) e.push(`LOI thiếu mục ${s}`);
   if ((c.match(/\$/g) || []).length % 2) e.push("LOI lẻ dấu $");
   if (/undefined|\[object|TODO|lorem/i.test(c)) e.push("LOI chữ thừa của máy");
+  const odd = /[\u0400-\u06FF\u0E00-\u0E7F\u3040-\u30FF\u4E00-\u9FFF\uAC00-\uD7AF\uFFFD]/.exec(c + JSON.stringify(q)); // an AI writer slips letters of other alphabets into words
+  if (odd) e.push(`LOI chữ lạ "${odd[0]}"`);
   if (c.length < 1800) e.push(`MONG ${c.length} kí tự`);
   if ((c.match(/Ví dụ \d|Bài mẫu/g) || []).length < 2) e.push("MONG dưới 2 ví dụ đánh số");
   if (q.length < 6) e.push(`MONG ${q.length} câu hỏi`);
