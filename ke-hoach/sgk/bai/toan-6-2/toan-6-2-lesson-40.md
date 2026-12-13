@@ -3,6 +3,8 @@ id: toan-6-2-lesson-40
 title: Biểu đồ cột
 images:
   - Simple bar chart.svg | Biểu đồ cột dùng độ cao các cột để biểu diễn giá trị từng nhóm.
+  - Charts SVG Example 1 - Simple Bar Chart.svg | Biểu đồ cột đơn giản trên hai trục
+  - Bar Chart Showing South African Internet Usage by Year.png | Biểu đồ cột biểu diễn số liệu
 videos:
   - Gy1coyDF40E | Học cách vẽ, đọc và phân tích biểu đồ cột.
   - -1uLcrH5tKo | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

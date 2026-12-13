@@ -1,25 +1,25 @@
-van-7-1-item-029 | Ngữ văn 7 | Chiều sông Thương (Hữu Thỉnh) | Khúc nhạc tâm hồn | gợi ý: Hữu Thỉnh Chiều sông Thương; sông Thương Bắc Giang
-van-7-1-unit-3 | Ngữ văn 7 | Cội nguồn yêu thương | Bài 3. Cội nguồn yêu thương | gợi ý: family love illustration; Vietnamese family gathering
-van-7-1-item-032 | Ngữ văn 7 | Vừa nhắm mắt vừa mở cửa sổ (trích, Nguyễn Ngọc Thuần) | Cội nguồn yêu thương | gợi ý: children playing blindfold game; boy opening window garden
-van-7-1-item-033 | Ngữ văn 7 | Thực hành tiếng Việt | Cội nguồn yêu thương | gợi ý: Vietnamese school classroom; grammar lesson whiteboard
-van-7-1-item-034 | Ngữ văn 7 | Người thầy đầu tiên (trích, Trin-ghi-dơ Ai-tơ-ma-tốp) | Cội nguồn yêu thương | gợi ý: teacher portrait classroom; Kyrgyzstan village landscape
-van-7-1-item-035 | Ngữ văn 7 | Thực hành tiếng Việt | Cội nguồn yêu thương | gợi ý: Vietnamese mother and child reading book; classroom Vietnamese students studying grammar
-van-7-1-item-036 | Ngữ văn 7 | Quê hương (Tế Hanh) | Cội nguồn yêu thương | gợi ý: fisherman boat at sunrise; Vietnamese fishing village
-van-7-1-item-038 | Ngữ văn 7 | Viết bài văn phân tích đặc điểm nhân vật trong một tác phẩm văn học | Cội nguồn yêu thương | gợi ý: character analysis mind map; literature essay structure
-van-7-1-item-040 | Ngữ văn 7 | Trình bày ý kiến về một vấn đề đời sống (được gợi ra từ một nhân vật văn học) | Cội nguồn yêu thương | gợi ý: public speaking opinion; character discussion illustration
-van-7-1-item-043 | Ngữ văn 7 | Trong lòng mẹ (trích Những ngày thơ ấu, Nguyên Hồng) | Cội nguồn yêu thương | gợi ý: mother and child reunion; vintage Vietnamese family
-van-7-1-unit-4 | Ngữ văn 7 | Giai điệu đất nước | Bài 4. Giai điệu đất nước | gợi ý: Vietnamese folk music performance; traditional Vietnamese instruments
-van-7-1-item-047 | Ngữ văn 7 | Mùa xuân nho nhỏ (Thanh Hải) | Giai điệu đất nước | gợi ý: spring landscape vietnam; vietnamese spring poetry
-van-7-1-item-048 | Ngữ văn 7 | Thực hành tiếng Việt | Giai điệu đất nước | gợi ý: vietnamese countryside landscape; traditional vietnam poetry book
-van-7-1-item-049 | Ngữ văn 7 | Gò Me (trích, Hoàng Tố Nguyên) | Giai điệu đất nước | gợi ý: green rice fields in Vietnam; peaceful countryside river Vietnam
-van-7-1-item-050 | Ngữ văn 7 | Thực hành tiếng Việt | Giai điệu đất nước
-van-7-1-item-051 | Ngữ văn 7 | Bài thơ “Đường núi” của Nguyễn Đình Thi (Vũ Quần Phương) | Giai điệu đất nước
-van-7-1-item-053 | Ngữ văn 7 | Viết bài văn biểu cảm về con người hoặc sự việc | Giai điệu đất nước | gợi ý: vietnamese children writing; student writing essay
-van-7-1-item-055 | Ngữ văn 7 | Trình bày ý kiến về những hoạt động thiện nguyện vì cộng đồng | Giai điệu đất nước | gợi ý: volunteer work community; students sharing ideas
-van-7-1-item-058 | Ngữ văn 7 | Chiều biên giới (Lò Ngân Sủn) | Giai điệu đất nước
-van-7-1-unit-5 | Ngữ văn 7 | Màu sắc trăm miền | Bài 5. Màu sắc trăm miền
-van-7-1-item-061 | Ngữ văn 7 | Tháng Giêng, mơ về trăng non rét ngọt (trích, Vũ Bằng) | Màu sắc trăm miền | gợi ý: northern vietnam spring landscape; traditional vietnamese family preparing for tet
-van-7-1-item-062 | Ngữ văn 7 | Thực hành tiếng Việt | Màu sắc trăm miền | gợi ý: Vietnamese countryside landscape; spring food market
-van-7-1-item-063 | Ngữ văn 7 | Chuyện cơm hến (Hoàng Phủ Ngọc Tường) | Màu sắc trăm miền | gợi ý: bowl of rice with clams; spicy vietnamese food
-van-7-1-item-064 | Ngữ văn 7 | Thực hành tiếng Việt | Màu sắc trăm miền | gợi ý: Vietnamese food market; traditional rice dish
-van-7-1-item-065 | Ngữ văn 7 | Hội lồng tồng (Trần Quốc Vượng – Lê Văn Hảo – Dương Tất Từ) | Màu sắc trăm miền
+van-8-1-item-050 | Ngữ văn 8 | Một số giọng điệu của tiếng cười trong thơ trào phúng (Trần Thị Hoa Lê) | Bài 4. Tiếng cười trào phúng trong thơ
+van-8-1-item-052 | Ngữ văn 8 | Viết bài văn phân tích một tác phẩm văn học (thơ trào phúng) | Bài 4. Tiếng cười trào phúng trong thơ | gợi ý: satirical poem book; writing notebook student
+van-8-1-item-054 | Ngữ văn 8 | Trình bày ý kiến về một vấn đề xã hội (ý nghĩa của tiếng cười trong đời sống) | Bài 4. Tiếng cười trào phúng trong thơ | gợi ý: laughter happiness; people laughing together
+van-8-1-item-057 | Ngữ văn 8 | Vịnh cây vông (Nguyễn Công Trứ) | Bài 4. Tiếng cười trào phúng trong thơ
+van-8-1-unit-5 | Ngữ văn 8 | Những câu chuyện hài | Bài 5. Những câu chuyện hài
+van-8-1-item-060 | Ngữ văn 8 | Trưởng giả học làm sang (trích, Mô-li-e) | Bài 5. Những câu chuyện hài | gợi ý: rich man costume; funny theatrical play
+van-8-1-item-061 | Ngữ văn 8 | Thực hành tiếng Việt | Bài 5. Những câu chuyện hài | gợi ý: Vietnamese funny story illustration; comedy theater stage
+van-8-1-item-062 | Ngữ văn 8 | Chùm truyện cười dân gian Việt Nam | Bài 5. Những câu chuyện hài | gợi ý: Vietnamese funny stories; traditional cartoon books
+van-8-1-item-063 | Ngữ văn 8 | Chùm ca dao trào phúng | Bài 5. Những câu chuyện hài | gợi ý: Vietnamese satirical folk poetry; chùm ca dao trào phúng
+van-8-1-item-064 | Ngữ văn 8 | Thực hành tiếng Việt | Bài 5. Những câu chuyện hài | gợi ý: vietnamese humorous stories; funny traditional theater
+van-8-1-item-066 | Ngữ văn 8 | Viết bài văn nghị luận về một vấn đề đời sống (một thói xấu của con người trong xã hội hiện đại) | Bài 5. Những câu chuyện hài | gợi ý: bad habit modern society; writing argumentative essay social issue
+van-8-1-item-068 | Ngữ văn 8 | Trình bày ý kiến về một vấn đề xã hội (một thói xấu của con người trong xã hội hiện đại) | Bài 5. Những câu chuyện hài | gợi ý: modern social bad habits; people using smartphones
+van-8-1-item-071 | Ngữ văn 8 | Giá không có ruồi! (trích, A-dít Ne-xin) | Bài 5. Những câu chuyện hài | gợi ý: dead flies; courtroom scene
+van-8-2-unit-6 | Ngữ văn 8 | Chân dung cuộc sống | Bài 6. Chân dung cuộc sống | gợi ý: Vietnam street vendor; Vietnam market
+van-8-2-item-003 | Ngữ văn 8 | Mắt sói (trích, Đa-ni-en Pen-nắc) | Bài 6. Chân dung cuộc sống | gợi ý: gray wolf portrait; wolf eye
+van-8-2-item-004 | Ngữ văn 8 | Thực hành tiếng Việt | Bài 6. Chân dung cuộc sống
+van-8-2-item-005 | Ngữ văn 8 | Lặng lẽ Sa Pa (trích, Nguyễn Thành Long) | Bài 6. Chân dung cuộc sống | gợi ý: Sa Pa mountains clouds; mountain weather station
+van-8-2-item-006 | Ngữ văn 8 | Thực hành tiếng Việt | Bài 6. Chân dung cuộc sống
+van-8-2-item-007 | Ngữ văn 8 | Bếp lửa (Bằng Việt) | Bài 6. Chân dung cuộc sống | gợi ý: wood cooking fire; Asian koel
+van-8-2-item-009 | Ngữ văn 8 | Viết bài văn phân tích một tác phẩm (truyện) | Bài 6. Chân dung cuộc sống
+van-8-2-item-011 | Ngữ văn 8 | Giới thiệu về một cuốn sách (truyện) | Bài 6. Chân dung cuộc sống | gợi ý: children reading books; library bookshelf
+van-8-2-item-014 | Ngữ văn 8 | Chiếc lá cuối cùng (O. Hen-ry) | Bài 6. Chân dung cuộc sống | gợi ý: last leaf O. Henry illustration; autumn ivy vine window
+van-8-2-unit-7 | Ngữ văn 8 | Tin yêu và ước vọng | Bài 7. Tin yêu và ước vọng | gợi ý: open book reading; teenage students studying
+van-8-2-item-017 | Ngữ văn 8 | Đồng chí (Chính Hữu) | Bài 7. Tin yêu và ước vọng | gợi ý: Vietnamese soldier comradeship poetry; Chinh Huu Dong Chi poem illustration
+van-8-2-item-018 | Ngữ văn 8 | Thực hành tiếng Việt | Bài 7. Tin yêu và ước vọng | gợi ý: vietnamese classroom; teacher teaching students

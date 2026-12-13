@@ -1,25 +1,25 @@
-toan-8-1-lesson-1 | Toán 8 | Đơn thức | Chương I. Đa thức
-toan-8-1-lesson-3 | Toán 8 | Phép cộng và phép trừ đa thức | Chương I. Đa thức
-toan-8-1-lesson-4 | Toán 8 | Phép nhân đa thức | Chương I. Đa thức
-toan-8-1-lesson-5 | Toán 8 | Phép chia đa thức cho đơn thức | Chương I. Đa thức
-toan-8-1-lesson-6 | Toán 8 | Hiệu hai bình phương. Bình phương của một tổng hay một hiệu | Chương II. Hằng đẳng thức đáng nhớ và ứng dụng
-toan-8-1-lesson-7 | Toán 8 | Lập phương của một tổng. Lập phương của một hiệu | Chương II. Hằng đẳng thức đáng nhớ và ứng dụng
-toan-8-1-lesson-8 | Toán 8 | Tổng và hiệu hai lập phương | Chương II. Hằng đẳng thức đáng nhớ và ứng dụng
-toan-8-1-lesson-9 | Toán 8 | Phân tích đa thức thành nhân tử | Chương II. Hằng đẳng thức đáng nhớ và ứng dụng
-toan-8-1-lesson-10 | Toán 8 | Tứ giác | Chương III. Tứ giác
-toan-8-1-lesson-11 | Toán 8 | Hình thang cân | Chương III. Tứ giác
-toan-8-1-lesson-12 | Toán 8 | Hình bình hành | Chương III. Tứ giác
-toan-8-1-lesson-13 | Toán 8 | Hình chữ nhật | Chương III. Tứ giác
-toan-8-1-lesson-14 | Toán 8 | Hình thoi và hình vuông | Chương III. Tứ giác
-toan-8-1-lesson-15 | Toán 8 | Định lí Thalès trong tam giác | Chương IV. Định lí thalès
-toan-8-1-lesson-16 | Toán 8 | Đường trung bình của tam giác | Chương IV. Định lí thalès
-toan-8-1-lesson-17 | Toán 8 | Tính chất đường phân giác của tam giác | Chương IV. Định lí thalès
-toan-8-2-lesson-21 | Toán 8 | Phân thức đại số | Chương VI. Phân thức đại số | gợi ý: algebraic fraction math. fraction expression math
-toan-8-2-lesson-22 | Toán 8 | Tính chất cơ bản của phân thức đại số | Chương VI. Phân thức đại số | gợi ý: algebra equation; math fraction board
-toan-8-2-lesson-24 | Toán 8 | Phép nhân và phép chia phân thức đại số | Chương VI. Phân thức đại số | gợi ý: multiplication of fractions; division of algebraic fractions
-toan-8-2-lesson-26 | Toán 8 | Giải bài toán bằng cách lập phương trình | Chương VII. Phương trình bậc nhất và hàm số bậc nhất | gợi ý: word problem math, writing equation on board
-toan-8-2-lesson-27 | Toán 8 | Khái niệm hàm số và đồ thị của hàm số | Chương VII. Phương trình bậc nhất và hàm số bậc nhất | gợi ý: coordinate plane math; graph of a function
-toan-8-2-lesson-33 | Toán 8 | Hai tam giác đồng dạng | Chương IX. Tam giác đồng dạng | gợi ý: two similar triangles; math geometric shapes
-toan-8-2-lesson-35 | Toán 8 | Định lí Pythagore và ứng dụng | Chương IX. Tam giác đồng dạng | gợi ý: right triangle math; geometric shapes
-toan-8-2-lesson-37 | Toán 8 | Hình đồng dạng | Chương IX. Tam giác đồng dạng | gợi ý: similar geometric shapes; toy models and originals
-toan-8-2-lesson-38 | Toán 8 | Hình chóp tam giác đều | Chương X. Một số hình khối trong thực tiễn | gợi ý: triangular pyramid object; 3D geometric shape
+van-6-2-item-035 | Ngữ văn 6 | Thực hành tiếng Việt | Bài 8. Khác biệt và gần gũi | gợi ý: vietnamese classroom lesson. grammar study
+van-6-2-item-036 | Ngữ văn 6 | Bài tập làm văn (trích Nhóc Ni-cô-la: Những chuyện chưa kể, Rơ-nê Gô-xi-nhi và Giăng-giắc Xăng-pê) | Bài 8. Khác biệt và gần gũi
+van-6-2-item-038 | Ngữ văn 6 | Viết bài văn trình bày ý kiến về một hiện tượng (vấn đề) mà em quan tâm | Bài 8. Khác biệt và gần gũi | gợi ý: student writing; classroom discussion
+van-6-2-item-040 | Ngữ văn 6 | Trình bày ý kiến về một hiện tượng (vấn đề) đời sống | Bài 8. Khác biệt và gần gũi | gợi ý: student speaking in class; school presentation
+van-6-2-item-043 | Ngữ văn 6 | Tiếng cười không muốn nghe (Minh Đăng) | Bài 8. Khác biệt và gần gũi | gợi ý: reading a funny story; boy laughing at friend
+van-6-2-unit-9 | Ngữ văn 6 | Trái Đất – ngôi nhà chung | Bài 9. Trái Đất – ngôi nhà chung | gợi ý: planet Earth; nature environment
+van-6-2-item-046 | Ngữ văn 6 | Trái Đất – cái nôi của sự sống (Hồ Thanh Trang) | Bài 9. Trái Đất – ngôi nhà chung
+van-6-2-item-047 | Ngữ văn 6 | Thực hành tiếng Việt | Bài 9. Trái Đất – ngôi nhà chung | gợi ý: earth environment; green forest
+van-6-2-item-048 | Ngữ văn 6 | Các loài chung sống với nhau như thế nào? (Ngọc Phú) | Bài 9. Trái Đất – ngôi nhà chung | gợi ý: animals in nature; diverse wildlife ecosystem
+van-6-2-item-049 | Ngữ văn 6 | Thực hành tiếng Việt | Bài 9. Trái Đất – ngôi nhà chung
+van-6-2-item-050 | Ngữ văn 6 | Trái Đất (Ra-xun Gam-da-tốp) | Bài 9. Trái Đất – ngôi nhà chung
+van-6-2-item-052 | Ngữ văn 6 | Viết biên bản một cuộc họp, cuộc thảo luận | Bài 9. Trái Đất – ngôi nhà chung | gợi ý: meeting minutes template; group discussion note
+van-6-2-item-053 | Ngữ văn 6 | Tóm tắt bằng sơ đồ nội dung của một văn bản đơn giản | Bài 9. Trái Đất – ngôi nhà chung | gợi ý: mind map, drawing notes
+van-6-2-item-055 | Ngữ văn 6 | Thảo luận về giải pháp khắc phục nạn ô nhiễm môi trường | Bài 9. Trái Đất – ngôi nhà chung | gợi ý: environmental pollution solutions; group discussion skills
+van-6-2-item-058 | Ngữ văn 6 | Sinh vật trên Trái Đất được hình thành như thế nào? (Nguyễn Quang Riệu) | Bài 9. Trái Đất – ngôi nhà chung
+van-6-2-unit-10 | Ngữ văn 6 | Cuốn sách tôi yêu | Bài 10. Cuốn sách tôi yêu | gợi ý: children reading books; library with students
+van-6-2-item-062 | Ngữ văn 6 | Thách thức đầu tiên: Mỗi ngày một cuốn sách | Bài 10. Cuốn sách tôi yêu | gợi ý: reading a book; student studying
+van-6-2-item-063 | Ngữ văn 6 | Sách hay cùng đọc | Bài 10. Cuốn sách tôi yêu | gợi ý: reading book children; library bookshelf open
+van-6-2-item-064 | Ngữ văn 6 | Cuốn sách yêu thích | Bài 10. Cuốn sách tôi yêu | gợi ý: book cover; reading a book
+van-6-2-item-065 | Ngữ văn 6 | Gặp gỡ tác giả | Bài 10. Cuốn sách tôi yêu
+van-6-2-item-066 | Ngữ văn 6 | Phiêu lưu cùng trang sách | Bài 10. Cuốn sách tôi yêu | gợi ý: book adventure reading; children reading books
+van-6-2-item-068 | Ngữ văn 6 | Thách thức thứ hai: Sáng tạo cùng tác giả | Bài 10. Cuốn sách tôi yêu | gợi ý: teen reading book; creative book project
+van-6-2-item-069 | Ngữ văn 6 | Sáng tạo sản phẩm nghệ thuật | Bài 10. Cuốn sách tôi yêu | gợi ý: art and craft product; handmade book illustration
+van-6-2-item-070 | Ngữ văn 6 | Viết bài văn trình bày ý kiến về một hiện tượng đời sống được gợi ra từ cuốn sách đã đọc | Bài 10. Cuốn sách tôi yêu
+van-6-2-item-072 | Ngữ văn 6 | Về đích: Ngày hội với sách | Bài 10. Cuốn sách tôi yêu | gợi ý: book fair exhibition; students reading books

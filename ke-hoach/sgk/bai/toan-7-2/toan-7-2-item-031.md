@@ -3,6 +3,8 @@ id: toan-7-2-item-031
 title: Luyện tập
 images:
   - Net of triangular prism.svg | Khi làm một ống hở hai đầu, chỉ giữ ba mặt chữ nhật màu vàng. Khi làm hộp kín, cần thêm hai tam giác màu xanh.
+  - Net of Trapezoidal Prism.svg | Hình khai triển lăng trụ đáy hình thang
+  - Toblerone (9187821912).jpg | Hộp kẹo hình lăng trụ đứng tam giác
 videos:
   - 0p13WmQc-XE | Luyện nhận diện các mặt phải tính và giải bài toán lăng trụ ở trang 100–101.
 sources:

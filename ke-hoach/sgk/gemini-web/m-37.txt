@@ -1,25 +1,25 @@
-khtn-8-2-lesson-22 | Khoa học tự nhiên 8 | Mạch điện đơn giản | Chương V. Điện | gợi ý: simple electric circuit; science class school
-khtn-8-2-lesson-40 | Khoa học tự nhiên 8 | Sinh sản ở người | Chương VII. Sinh học cơ thể người | gợi ý: human reproductive system; pregnant mother and baby
-khtn-8-2-lesson-42 | Khoa học tự nhiên 8 | Quần thể sinh vật | Chương VIII. Sinh vật và môi trường | gợi ý: school of fish in coral reef; forest with many pine trees
-khtn-8-2-lesson-43 | Khoa học tự nhiên 8 | Quần xã sinh vật | Chương VIII. Sinh vật và môi trường | gợi ý: forest ecosystem; diverse animal groups
-khtn-8-2-lesson-44 | Khoa học tự nhiên 8 | Hệ sinh thái | Chương VIII. Sinh vật và môi trường | gợi ý: forest ecosystem; school aquarium
-khtn-8-2-lesson-45 | Khoa học tự nhiên 8 | Sinh quyển | Chương VIII. Sinh vật và môi trường | gợi ý: planet earth, green forest
-sudia-6-1-lich-su-lesson-2 | Lịch sử và Địa lí 6 | Dựa vào đâu để biết và phục dựng lại lịch sử? | Phần lịch sử | gợi ý: Ngoc Lu bronze drum; Temple of Literature stelae
-sudia-6-1-lich-su-lesson-4 | Lịch sử và Địa lí 6 | Nguồn gốc loài người | Phần lịch sử | gợi ý: human evolution skulls; Homo erectus Java skull
-sudia-6-1-lich-su-lesson-5 | Lịch sử và Địa lí 6 | Xã hội nguyên thuỷ | Phần lịch sử | gợi ý: Lascaux cave painting; Neolithic polished axe
-sudia-6-1-lich-su-lesson-6 | Lịch sử và Địa lí 6 | Sự chuyển biến và phân hoá của xã hội nguyên thuỷ | Phần lịch sử | gợi ý: Bronze Age axe; Bronze Age tools
-sudia-6-1-lich-su-lesson-7 | Lịch sử và Địa lí 6 | Ai Cập và Lưỡng Hà cổ đại | Phần lịch sử | gợi ý: Giza pyramids; cuneiform clay tablet
-sudia-6-1-lich-su-lesson-8 | Lịch sử và Địa lí 6 | Ấn Độ cổ đại | Phần lịch sử | gợi ý: Sanchi Stupa; Ashoka pillar
-sudia-6-1-lich-su-lesson-9 | Lịch sử và Địa lí 6 | Trung Quốc cổ đại | Phần lịch sử | gợi ý: Terracotta Army; Great Wall of China
-sudia-6-1-dia-li-lesson-1 | Lịch sử và Địa lí 6 | Hệ thống kinh, vĩ tuyến. Toạ độ địa lí | Phần địa lí | gợi ý: globe grid; map coordinates
-sudia-6-1-dia-li-lesson-3 | Lịch sử và Địa lí 6 | Tỉ lệ bản đồ. Tính khoảng cách thực tế dựa vào tỉ lệ bản đồ | Phần địa lí | gợi ý: map scale; calculating distance
-sudia-6-1-dia-li-lesson-5 | Lịch sử và Địa lí 6 | Lược đồ trí nhớ | Phần địa lí | gợi ý: mental map drawing; sketch map navigation
-sudia-6-1-dia-li-lesson-7 | Lịch sử và Địa lí 6 | Chuyển động tự quay quanh trục của Trái Đất và hệ quả | Phần địa lí | gợi ý: Earth rotation axis; day and night globe
-sudia-6-2-lich-su-lesson-12 | Lịch sử và Địa lí 6 | Sự hình thành và bước đầu phát triển của các vương quốc phong kiến ở Đông Nam Á (từ thế kỉ VII đến thế kỉ X) | Phần lịch sử | gợi ý: Srivijaya empire map; Strait of Malacca map
-sudia-6-2-lich-su-lesson-16 | Lịch sử và Địa lí 6 | Các cuộc khởi nghĩa tiêu biểu giành độc lập trước thế kỉ X | Phần lịch sử | gợi ý: Trung Sisters painting; Lady Trieu statue
-sudia-6-2-dia-li-lesson-13 | Lịch sử và Địa lí 6 | Các dạng địa hình chính trên Trái Đất. Khoáng sản | Phần địa lí | gợi ý: landforms mountain hill plateau plain; iron ore
-sudia-6-2-dia-li-lesson-16 | Lịch sử và Địa lí 6 | Nhiệt độ không khí. Mây và mưa | Phần địa lí | gợi ý: air temperature weather; clouds and rain
-sudia-6-2-dia-li-lesson-20 | Lịch sử và Địa lí 6 | Sông và hồ. Nước ngầm và băng hà | Phần địa lí | gợi ý: river landscape; melting glacier
-sudia-6-2-dia-li-lesson-27 | Lịch sử và Địa lí 6 | Dân số và sự phân bố dân cư trên thế giới | Phần địa lí | gợi ý: world population map; population density map
-sudia-7-1-lich-su-lesson-2 | Lịch sử và Địa lí 7 | Các cuộc phát kiến địa lí và sự hình thành quan hệ sản xuất tư bản chủ nghĩa ở Tây Âu | Chương 1. Tây Âu từ thế kỉ V đến nửa đầu thế kỉ XVI | gợi ý: caravel ship; Magellan voyage map
-sudia-7-1-lich-su-lesson-3 | Lịch sử và Địa lí 7 | Phong trào Văn hoá Phục hưng và Cải cách tôn giáo | Chương 1. Tây Âu từ thế kỉ V đến nửa đầu thế kỉ XVI | gợi ý: Michelangelo David statue; Martin Luther 95 theses
+toan-6-1-item-037 | Toán 6 | Vẽ hình đơn giản với phần mềm GeoGebra | Hoạt động thực hành trải nghiệm
+toan-6-2-lesson-23 | Toán 6 | Mở rộng khái niệm phân số. Phân số bằng nhau | Chương VI. Phân số
+toan-6-2-lesson-28 | Toán 6 | Số thập phân | Chương VII. Số thập phân
+toan-6-2-lesson-36 | Toán 6 | Góc | Chương VIII. Những hình hình học cơ bản
+toan-6-2-lesson-42 | Toán 6 | Kết quả có thể và sự kiện trong trò chơi, thí nghiệm | Chương IX. Dữ liệu và xác suất thực nghiệm
+toan-6-2-item-035 | Toán 6 | Vẽ hình đơn giản với phần mềm GeoGebra | Hoạt động thực hành trải nghiệm
+toan-7-1-lesson-6 | Toán 7 | Số vô tỉ. Căn bậc hai số học | Chương II. Số thực
+toan-7-1-lesson-7 | Toán 7 | Tập hợp các số thực | Chương II. Số thực
+toan-7-1-lesson-8 | Toán 7 | Góc ở vị trí đặc biệt. Tia phân giác của một góc | Chương III. Góc và đường thẳng song song
+toan-7-1-lesson-9 | Toán 7 | Hai đường thẳng song song và dấu hiệu nhận biết | Chương III. Góc và đường thẳng song song
+toan-7-1-lesson-14 | Toán 7 | Trường hợp bằng nhau thứ hai và thứ ba của tam giác | Chương IV. Tam giác bằng nhau
+toan-7-1-item-035 | Toán 7 | Dân số và cơ cấu dân số Việt Nam | Hoạt động thực hành trải nghiệm
+toan-7-2-lesson-21 | Toán 7 | Tính chất của dãy tỉ số bằng nhau | Chương VI. Tỉ lệ thức và đại lượng tỉ lệ
+toan-7-2-lesson-29 | Toán 7 | Làm quen với biến cố | Chương VIII. Làm quen với biến cố và xác suất của biến cố
+toan-7-2-lesson-30 | Toán 7 | Làm quen với xác suất của biến cố | Chương VIII. Làm quen với biến cố và xác suất của biến cố
+toan-7-2-lesson-31 | Toán 7 | Quan hệ giữa góc và cạnh đối diện trong một tam giác | Chương IX. Quan hệ giữa các yếu tố trong một tam giác
+toan-7-2-item-029 | Toán 7 | Luyện tập | Chương X. Một số hình khối trong thực tiễn
+toan-8-1-lesson-1 | Toán 8 | Đơn thức | Chương I. Đa thức
+toan-8-1-lesson-4 | Toán 8 | Phép nhân đa thức | Chương I. Đa thức
+toan-8-1-lesson-12 | Toán 8 | Hình bình hành | Chương III. Tứ giác
+toan-8-2-lesson-21 | Toán 8 | Phân thức đại số | Chương VI. Phân thức đại số | gợi ý: algebraic fraction math. fraction expression math
+toan-8-2-lesson-22 | Toán 8 | Tính chất cơ bản của phân thức đại số | Chương VI. Phân thức đại số | gợi ý: algebra equation; math fraction board
+toan-8-2-lesson-26 | Toán 8 | Giải bài toán bằng cách lập phương trình | Chương VII. Phương trình bậc nhất và hàm số bậc nhất | gợi ý: word problem math, writing equation on board
+toan-8-2-lesson-33 | Toán 8 | Hai tam giác đồng dạng | Chương IX. Tam giác đồng dạng | gợi ý: two similar triangles; math geometric shapes
+toan-6-1-lesson-1 | Toán 6 | Tập hợp | Chương I. Tập hợp các số tự nhiên

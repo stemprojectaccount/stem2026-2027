@@ -3,6 +3,11 @@ id: toan-6-1-lesson-2
 title: Cách ghi số tự nhiên
 images:
   - Números Romanos.svg | Các kí hiệu số La Mã từ I đến XII.
+  - Roman numerals on alarm clock (Unsplash).jpg | Đồng hồ ghi chữ số La Mã
+  - Counting board with calculi.jpg | Bảng đếm ghi các chữ số La Mã
+  - Values of digits in the Decimal numeral system.svg | Bảng giá trị hàng trong hệ thập phân
+  - Decimal digit.png | Bảng giá trị chữ số hệ thập phân
+  - Decimal duodecimal conversion clockface.png | Mặt đồng hồ có chữ số La Mã
 videos:
   - iTEXzpoYMic | Ôn hệ thập phân, giá trị chữ số và số La Mã.
   - 05R04yikd9w | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

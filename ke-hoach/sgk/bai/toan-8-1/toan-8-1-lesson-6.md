@@ -3,6 +3,11 @@ id: toan-8-1-lesson-6
 title: Hiệu hai bình phương. Bình phương của một tổng hay một hiệu
 images:
   - Difference of squares visual proof.svg | Cắt hình vuông nhỏ cạnh b khỏi hình vuông cạnh a, rồi ghép phần còn lại thành hình chữ nhật có hai cạnh a − b và a + b; diện tích là (a − b)(a + b).
+  - Difference of two squares geometric proof.png | Hình học minh họa hiệu hai bình phương
+  - Difference of squares and cubes visual proof.svg | Chứng minh trực quan hiệu hai bình phương
+  - 01 Binomische Formel-Einleitungsbild.svg | Hình vuông chia phần minh họa hằng đẳng thức
+  - 01 Euklid-1. binomische Formel.svg | Hình vuông minh họa bình phương một tổng
+  - 01 Quadratische Gleichung-5-1.svg | Sơ đồ diện tích hằng đẳng thức bậc hai
 videos:
   - uCRqHWb-1vE | Phân biệt hiệu hai bình phương với bình phương của một hiệu.
   - 54RUmXZ1Whg | Bài giảng trên kênh VietJack Tiểu học & THCS.

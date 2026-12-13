@@ -4,6 +4,7 @@ title: Phép chia đa thức cho đơn thức
 checked: yes
 images:
   - Cuboid 02.svg | Hình hộp chữ nhật có đáy ABCD, hai cạnh đáy AB và BC mang kí hiệu a và b, cạnh AE biểu diễn chiều cao.
+  - Polynomdivision 2 Sprung.svg | Các bước thực hiện phép chia đa thức
 videos:
   - fIRJTTGyCfQ | Kiểm tra số mũ từng biến trước khi chia các hạng tử cho một đơn thức.
   - beUJH45Kopk | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

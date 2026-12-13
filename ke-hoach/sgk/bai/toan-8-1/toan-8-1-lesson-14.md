@@ -4,6 +4,9 @@ title: Hình thoi và hình vuông
 images:
   - RhombusSVG.svg | Cả bốn cạnh đều dài a. Hai đường chéo nét đứt vuông góc và chia đôi nhau nhưng có thể khác độ dài.
   - Quadrilaterals.svg | Đối chiếu hình thoi, hình chữ nhật và hình vuông ở hàng dưới qua màu cạnh và dấu góc vuông.
+  - Rhombus 1.svg | Hình thoi có bốn cạnh bằng nhau
+  - Rhombus with diagonal labels el.svg | Hình thoi vẽ hai đường chéo vuông góc
+  - Square diagonals.svg | Hình vuông vẽ hai đường chéo và góc vuông
 videos:
   - 7ausuuIn-UI | Dùng cạnh, góc và đường chéo để nhận biết hình thoi và hình vuông.
   - 0DAk8fFgMZs | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

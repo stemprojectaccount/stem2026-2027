@@ -3,6 +3,8 @@ id: toan-6-1-lesson-3
 title: Thứ tự trong tập hợp các số tự nhiên
 images:
   - Zahlenstrahl natürliche Zahlen 1-7.svg | Một phần tia số từ 0 đến 7 thể hiện thứ tự của các số tự nhiên.
+  - Real Number Line.PNG | Tia số và trục số đánh dấu vạch
+  - Real number line for Algebra book.svg | Trục số biểu diễn thứ tự các số
 videos:
   - 2Bd1lFgyddQ | Luyện so sánh, tia số và số liền trước, liền sau.
   - SoG-nO2s1wU | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

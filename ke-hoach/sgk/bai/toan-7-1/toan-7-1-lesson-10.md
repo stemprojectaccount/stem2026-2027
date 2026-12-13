@@ -3,6 +3,8 @@ id: toan-7-1-lesson-10
 title: Tiên đề Euclid. Tính chất của hai đường thẳng song song
 images:
   - Parallel transversal.svg | Khi a song song với b, các góc mang cùng kí hiệu có số đo bằng nhau. Hai góc β và θ kề bù tại giao điểm trên.
+  - Parallel postulate.svg | Sơ đồ minh họa tiên đề Euclid
+  - Parallel postulate en.svg | Hình vẽ về tiên đề đường song song
 videos:
   - VTpRape_Wc0 | Từ giả thiết hai đường song song, suy ra quan hệ giữa các góc.
   - wTKZ36AajRs | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

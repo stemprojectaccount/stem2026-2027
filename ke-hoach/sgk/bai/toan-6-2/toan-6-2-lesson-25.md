@@ -3,6 +3,7 @@ id: toan-6-2-lesson-25
 title: Phép cộng và phép trừ phân số
 images:
   - Fraction addition example.svg | Minh họa cộng hai phân số 1/4 và 1/2 bằng cách quy về các phần tư bằng nhau.
+  - PieChartFraction threeFourths oneFourth-colored differently.svg | Hình tròn tô hai màu cộng phân số
 videos:
   - aCQll-ofz1o | Học quy tắc cộng trừ phân số cùng mẫu, khác mẫu và tính hợp lí.
   - Xi2YljtKOUk | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

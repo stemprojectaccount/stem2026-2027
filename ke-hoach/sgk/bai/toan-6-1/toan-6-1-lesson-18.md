@@ -3,6 +3,11 @@ id: toan-6-1-lesson-18
 title: Hình tam giác đều. Hình vuông. Hình lục giác đều
 images:
   - Hexagon and 6 equilateral triangles.svg | Chia hình lục giác đều thành sáu tam giác đều có chung một đỉnh ở tâm.
+  - Triangle.Equilateral.svg | Hình tam giác đều ba cạnh bằng nhau
+  - Equilateral-triangle.svg | Hình tam giác đều đánh dấu cạnh góc
+  - Regular hexagon.svg | Hình lục giác đều sáu cạnh bằng nhau
+  - Hexagonal prismatic honeycomb.png | Mô hình tổ ong hình lục giác đều
+  - 3D PRINTED HEXAGONAL HONEYCOMB CORE STRUCTURE.jpg | Cấu trúc tổ ong hình lục giác
 videos:
   - 9g3WAUockz4 | Nhận dạng và vẽ ba hình đều bằng dụng cụ học tập.
   - -NSI0IlrjCM | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

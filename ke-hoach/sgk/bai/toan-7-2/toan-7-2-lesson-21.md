@@ -5,6 +5,8 @@ checked: yes
 images:
   - Cake-quarters.jpg | Chiếc bánh được chia thành bốn phần bằng nhau minh họa cho các tỉ số bằng nhau trong toán học
   - Population Pie Chart for 1939.png | Biểu đồ hình tròn chia thành nhiều phần minh họa cho các tỉ lệ phần trăm và dãy tỉ số
+  - Similar Triangles.svg | Hai tam giác có các cạnh tỉ lệ
+  - Intercept theorem de.svg | Các đoạn thẳng cắt nhau tạo tỉ số
 videos:
   - wIEsJK01MT4 | Xem cách chọn tổng hoặc hiệu phù hợp để tìm giá trị chung của dãy tỉ số.
   - 95iXYfJVRj4 | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

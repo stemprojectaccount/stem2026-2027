@@ -1,0 +1,264 @@
+toan-6-1-lesson-1 | Venn Diagram of sets (P,Q).jpg | Biểu đồ Ven của hai tập hợp
+toan-6-1-lesson-1 | Symmetrical 5-set Venn diagram.svg | Biểu đồ Ven năm tập hợp đối xứng
+toan-6-1-lesson-1 | Venn1010.svg | Biểu đồ Ven minh hoạ tập hợp
+toan-6-1-lesson-1 | Venn0110.svg | Biểu đồ Ven hai vòng tròn giao nhau
+toan-6-1-lesson-2 | Roman numerals on alarm clock (Unsplash).jpg | Đồng hồ ghi chữ số La Mã
+toan-6-1-lesson-2 | Counting board with calculi.jpg | Bảng đếm ghi các chữ số La Mã
+toan-6-1-lesson-2 | Values of digits in the Decimal numeral system.svg | Bảng giá trị hàng trong hệ thập phân
+toan-6-1-lesson-2 | Decimal digit.png | Bảng giá trị chữ số hệ thập phân
+toan-6-1-lesson-2 | Decimal duodecimal conversion clockface.png | Mặt đồng hồ có chữ số La Mã
+toan-6-1-lesson-3 | Real Number Line.PNG | Tia số và trục số đánh dấu vạch
+toan-6-1-lesson-3 | Real number line for Algebra book.svg | Trục số biểu diễn thứ tự các số
+toan-6-1-lesson-7 | Order of operations PEMDAS and BODMAS acronyms.svg | Sơ đồ thứ tự thực hiện phép tính
+toan-6-1-lesson-10 | Sieve of Eratosthenes animation.gif | Ảnh động sàng Eratosthenes tìm số nguyên tố
+toan-6-1-lesson-10 | New Animation Sieve of Eratosthenes.gif | Hoạt ảnh sàng Eratosthenes lọc số nguyên tố
+toan-6-1-lesson-10 | Sieve of Eratosthenes 288.svg | Bảng sàng Eratosthenes đánh dấu số nguyên tố
+toan-6-1-lesson-10 | Prime Factorization of 42 (Second Example).png | Sơ đồ cây phân tích số 42
+toan-6-1-lesson-11 | Euclidean algorithm 1071 462.gif | Ảnh động chia hình vuông tìm ước chung
+toan-6-1-lesson-11 | Euclidean algorithm computes the greatest common divisor.gif | Ảnh động tìm ước chung lớn nhất
+toan-6-1-lesson-11 | GCD through successive divisions.svg | Sơ đồ phép chia tìm ước chung
+toan-6-1-lesson-11 | Lcm.png | Biểu đồ Ven tìm ước chung lớn nhất
+toan-6-1-lesson-12 | Lcm.png | Biểu đồ Ven tìm bội chung nhỏ nhất
+toan-6-1-lesson-12 | Symmetrical 5-set Venn diagram LCM 2 3 4 5 7.svg | Biểu đồ Ven bội chung nhỏ nhất
+toan-6-1-lesson-13 | Number-line.svg | Trục số nguyên từ âm 9 đến 9
+toan-6-1-lesson-13 | Integers-line.svg | Trục số nguyên có dấu cộng và trừ
+toan-6-1-lesson-13 | Thermometer Celsius.png | Nhiệt kế chia vạch theo độ C
+toan-6-1-lesson-13 | Celsius original thermometer.png | Hình vẽ nhiệt kế độ C cổ điển
+toan-6-1-lesson-14 | Addition of integers using Grothendieck construction.svg | Sơ đồ minh hoạ phép cộng số nguyên
+toan-6-1-lesson-14 | IntegerAddition.png | Hình minh hoạ cộng hai số nguyên
+toan-6-1-lesson-16 | Multiplication of Positive and Negative Numbers.svg | Trục số minh hoạ phép nhân số nguyên
+toan-6-1-lesson-16 | Multiplication chart.svg | Đồ thị minh hoạ tích hai số
+toan-6-1-lesson-16 | Multiplication by 6 to 10 mnemonic.svg | Hình bàn tay minh hoạ phép nhân
+toan-6-1-lesson-18 | Triangle.Equilateral.svg | Hình tam giác đều ba cạnh bằng nhau
+toan-6-1-lesson-18 | Equilateral-triangle.svg | Hình tam giác đều đánh dấu cạnh góc
+toan-6-1-lesson-18 | Regular hexagon.svg | Hình lục giác đều sáu cạnh bằng nhau
+toan-6-1-lesson-18 | Regular Hexagon Inscribed in a Circle 240px.gif | Ảnh động vẽ lục giác đều bằng compa
+toan-6-1-lesson-18 | Hexagonal prismatic honeycomb.png | Mô hình tổ ong hình lục giác đều
+toan-6-1-lesson-18 | 3D PRINTED HEXAGONAL HONEYCOMB CORE STRUCTURE.jpg | Cấu trúc tổ ong hình lục giác
+toan-6-1-lesson-19 | Trapezoid special cases.png | Sơ đồ hình thang, hình bình hành, thoi
+toan-6-1-lesson-19 | Quadrilateral hierarchy svg.svg | Sơ đồ phân loại các hình tứ giác
+toan-6-1-lesson-19 | Rhombus.svg | Hình thoi đánh dấu cạnh và đường chéo
+toan-6-1-lesson-19 | Rhombus example.png | Hình thoi có hai đường chéo vuông góc
+toan-6-1-lesson-19 | Rhombus (plain).svg | Hình vẽ đơn giản một hình thoi
+toan-6-1-lesson-19 | Isosceles trapezoid (plain).svg | Hình vẽ đơn giản một hình thang cân
+toan-6-1-lesson-19 | Isosceles trapezoid.jpg | Hình thang cân có hai cạnh bên bằng
+toan-6-1-lesson-19 | Isosceles trapezoid definition.svg | Hình thang cân đánh dấu cạnh và góc
+toan-6-1-lesson-20 | Parallelogram area.svg | Hình cắt ghép tính diện tích bình hành
+toan-6-1-lesson-20 | PerimeterRectangle.svg | Hình chữ nhật ghi kích thước chu vi
+toan-6-1-lesson-20 | Trapezoid, area problem, square units.png | Hình thang chia lưới tính diện tích
+toan-6-1-lesson-20 | TITIAN1.jpg | Hình vẽ minh hoạ diện tích hình thang
+toan-6-1-lesson-20 | XIETIAN2.jpg | Hình vẽ tính diện tích hình thang vuông
+toan-6-1-lesson-21 | Reflection symmetry.svg | Chữ F đối xứng qua một trục thẳng
+toan-6-1-lesson-21 | Mirror Reflection Symmetry Exhibit.jpg | Gương phản chiếu tạo hình đối xứng trục
+toan-6-1-lesson-21 | Quadrilateral symmetries.svg | Các trục đối xứng của hình tứ giác
+toan-6-1-lesson-21 | Symmetries of square.svg | Các trục đối xứng của hình vuông
+toan-6-1-lesson-21 | SnowflakeSymmetry.jpg | Bông tuyết minh hoạ các trục đối xứng
+toan-6-1-lesson-21 | The great eggfly butterfly.jpg | Con bướm có đôi cánh đối xứng trục
+toan-6-1-lesson-22 | Quadrilateral symmetries.svg | Hình bình hành và tứ giác có tâm
+toan-6-1-lesson-22 | Hexominoes.svg | Các hình ghép có tâm đối xứng
+toan-6-1-lesson-22 | Paper snowflakes.jpg | Bông tuyết giấy cắt đối xứng quanh tâm
+toan-6-1-lesson-22 | Ambigramo ambigramo.png | Chữ nghệ thuật đối xứng quay 180 độ
+toan-6-1-lesson-22 | Pythagorean Squares is a wallpaper with reflection points.svg | Hoa văn hình vuông có tâm đối xứng
+toan-6-1-item-036 | New Year greeting card (7964055846).jpg | Tấm thiệp chúc mừng trang trí cổ điển
+toan-6-1-item-036 | Paper usage.jpg | Các mẫu tấm thiệp và giấy trang trí
+toan-6-1-item-036 | 1925 Case Method Classroom Design Killam Korslund HBS Baker Library.jpg | Bản vẽ thiết kế mặt bằng phòng học
+toan-6-1-item-037 | GeoGebra icon wiki.png | Biểu tượng của phần mềm toán học GeoGebra
+toan-6-1-item-037 | GeoGebra Screenshot (6.0.528.0).png | Ảnh chụp giao diện phần mềm GeoGebra
+toan-6-1-item-037 | Geogebra software.png | Hình tam giác vẽ bằng phần mềm GeoGebra
+toan-6-1-item-038 | CASIO fx-5800P SUPER-FX PLUS Scientific Calculator.jpg | Máy tính khoa học cầm tay Casio
+toan-6-1-item-038 | Casio fx-991MS scientific calculator 1aa.jpg | Mặt trước máy tính cầm tay Casio
+toan-6-2-lesson-23 | Fraction Equivalents.jpg | Hình minh hoạ các phân số bằng nhau
+toan-6-2-lesson-23 | Equal Fractions 123.svg | Hình tròn chia phần minh hoạ phân số
+toan-6-2-lesson-23 | Cake-quarters.jpg | Chiếc bánh chia thành bốn phần bằng nhau
+toan-6-2-lesson-23 | Cake fractions.svg | Hình vẽ chiếc bánh chia theo phân số
+toan-6-2-lesson-24 | PieChartFractionComparisonFourthsThirdsGreater.svg | Hai hình tròn so sánh hai phân số
+toan-6-2-lesson-25 | Fraction addition example.svg | Hình vuông chia ô cộng hai phân số
+toan-6-2-lesson-25 | PieChartFraction threeFourths oneFourth-colored differently.svg | Hình tròn tô hai màu cộng phân số
+toan-6-2-lesson-25 | ROD FRACTION ADDITION.GIF | Ảnh động minh hoạ phép cộng phân số
+toan-6-2-lesson-27 | Cake quarters.svg | Chiếc bánh cắt bỏ một phần tư
+toan-6-2-lesson-27 | Cake-quarters.jpg | Chiếc bánh chia đều thành bốn phần
+toan-6-2-lesson-28 | Values of digits in the Decimal numeral system.svg | Bảng giá trị hàng của số thập phân
+toan-6-2-lesson-28 | Decimal-fraction equivalents--v0006.svg | Bảng quy đổi phân số sang thập phân
+toan-6-2-lesson-28 | Ruler with millimeter and centimeter marks.svg | Thước kẻ chia vạch xăng-ti-mét và mi-li-mét
+toan-6-2-lesson-28 | Ruler Lineal 25 cm Zentimeter and Millimeters on DIN A4.svg | Thước đo độ dài chia vạch mi-li-mét
+toan-6-2-lesson-31 | Square Pie Chart - Waffle Chart.jpg | Lưới ô vuông biểu diễn phần trăm
+toan-6-2-lesson-31 | World population percentage pie chart.png | Biểu đồ hình quạt ghi số phần trăm
+toan-6-2-lesson-31 | 30% discount on all bags sign, Siemes Shuh Center (2018).jpg | Biển thông báo giảm giá 30 phần trăm
+toan-6-2-lesson-31 | Kruidvat 25 percent discount on toys sign, Oude Pekela (2019) 02.jpg | Biển khuyến mãi giảm giá 25 phần trăm
+toan-6-2-lesson-32 | Two parallel lines being crossed by a third line.svg | Hai đường thẳng song song bị cắt ngang
+toan-6-2-lesson-32 | Three Intersecting Lines.svg | Ba đường thẳng cắt nhau tại một điểm
+toan-6-2-lesson-32 | Dilation collinear points.svg | Hình vẽ các điểm thẳng hàng trên đường
+toan-6-2-lesson-32 | Rekto duonrekto segmento.svg | Hình vẽ đường thẳng, tia và đoạn thẳng
+toan-6-2-lesson-33 | Ray (A, B, C).svg | Tia đi qua ba điểm thẳng hàng
+toan-6-2-lesson-33 | Half line el.svg | Minh họa hình học của một tia
+toan-6-2-lesson-34 | Line segment.svg | Đoạn thẳng giới hạn bởi hai điểm
+toan-6-2-lesson-34 | Metric centimeter ruler drawings 18 cm x 6.svg | Thước kẻ chia vạch đo độ dài
+toan-6-2-lesson-35 | Midpoint.svg | Trung điểm chia đôi một đoạn thẳng
+toan-6-2-lesson-35 | Perpendicular bisector construction step 4.svg | Dựng trung điểm của đoạn thẳng AB
+toan-6-2-lesson-36 | Two rays and one vertex.png | Góc tạo bởi hai tia chung gốc
+toan-6-2-lesson-36 | Right angle.svg | Hình vẽ minh họa một góc vuông
+toan-6-2-lesson-36 | Angle obtuse acute straight.svg | Minh họa góc nhọn, góc tù, góc bẹt
+toan-6-2-lesson-37 | 180° Protractor.svg | Thước đo góc chia vạch tới 180 độ
+toan-6-2-lesson-37 | Protractor1.svg | Thước đo góc tròn chia vạch độ
+toan-6-2-lesson-38 | Tally marks.svg | Các vạch kiểm đếm từ một đến năm
+toan-6-2-lesson-38 | 8219561 survey.svg | Biểu tượng bảng kẹp phiếu khảo sát
+toan-6-2-lesson-39 | Pictograph aligned and similar size.svg | Biểu đồ tranh gồm các biểu tượng
+toan-6-2-lesson-39 | Grafico con pittogrammi.svg | So sánh hai cách vẽ biểu đồ tranh
+toan-6-2-lesson-40 | Charts SVG Example 1 - Simple Bar Chart.svg | Biểu đồ cột đơn giản trên hai trục
+toan-6-2-lesson-40 | Bar Chart Showing South African Internet Usage by Year.png | Biểu đồ cột biểu diễn số liệu
+toan-6-2-lesson-41 | Double bar chart 01.svg | Biểu đồ cột kép so sánh hai nhóm
+toan-6-2-lesson-41 | Barra diagrama R barplot double lables 001.png | Biểu đồ cột kép ghép đôi dữ liệu
+toan-6-2-lesson-42 | Dice.jpg | Các viên xúc xắc với các mặt chấm
+toan-6-2-lesson-42 | Dice-prob-1.svg | Minh họa kết quả khi gieo xúc xắc
+toan-6-2-lesson-42 | Dice Distribution (bar).svg | Biểu đồ phân bố tổng hai xúc xắc
+toan-6-2-lesson-43 | Lawoflargenumbers.svg | Đồ thị minh họa luật số lớn
+toan-6-2-item-034 | Triathlon pictogram.svg | Biểu tượng môn bơi, chạy bộ, đạp xe
+toan-6-2-item-034 | Badminton competition.jpg | Trận thi đấu môn thể thao cầu lông
+toan-6-2-item-034 | Photo Football Match.jpg | Các cầu thủ đang chơi bóng đá
+toan-6-2-item-034 | Swimming Pool for FAIRY SPORTS CLUB.jpg | Hồ bơi dùng cho hoạt động bơi lội
+toan-6-2-item-035 | GeoGebra Screenshot (6.0.528.0).png | Giao diện làm việc của phần mềm GeoGebra
+toan-6-2-item-035 | Geogebra software.png | Vẽ tam giác bằng phần mềm GeoGebra
+toan-6-2-item-035 | GeoGebra icon geogebra.png | Biểu tượng của phần mềm hình học GeoGebra
+toan-7-1-lesson-1 | Number-systems (NZQRC).svg | Sơ đồ quan hệ các tập hợp số
+toan-7-1-lesson-1 | Number line - integers, rational and irrational numbers.svg | Trục số biểu diễn các số hữu tỉ
+toan-7-1-lesson-2 | Fraction addition example.svg | Minh họa phép cộng hai phân số
+toan-7-1-lesson-2 | Fractions - 2 sur 3 fois 4 sur 5.svg | Minh họa phép nhân hai phân số
+toan-7-1-lesson-5 | GeometricSquares.svg | Hình vuông minh họa số thập phân lặp
+toan-7-1-lesson-5 | Square-InfinitelyQuartered.svg | Chia nhỏ hình vuông minh họa phân số
+toan-7-1-lesson-6 | Square root of 2 triangle.svg | Cạnh huyền tam giác vuông bằng căn hai
+toan-7-1-lesson-6 | Spiral of Theodorus.svg | Xoắn ốc Theodorus gồm các căn bậc hai
+toan-7-1-lesson-6 | Square root of naturals (4 symmetric).svg | Hình vuông biểu diễn căn bậc hai
+toan-7-1-lesson-7 | Real number line.svg | Trục số thực biểu diễn các hằng số
+toan-7-1-lesson-7 | Venn Diagram of Numbers.svg | Biểu đồ Venn của các tập hợp số
+toan-7-1-lesson-7 | Set of real numbers (diagram).svg | Sơ đồ cấu trúc tập hợp số thực
+toan-7-1-lesson-8 | Vertical angles.svg | Hình vẽ minh họa hai góc đối đỉnh
+toan-7-1-lesson-8 | Supplementary angles.svg | Hình vẽ minh họa hai góc kề bù
+toan-7-1-lesson-8 | Angle bisector.svg | Tia phân giác chia đôi một góc
+toan-7-1-lesson-8 | Vertical angles bisectors el.svg | Tia phân giác của hai góc đối đỉnh
+toan-7-1-lesson-9 | Parallel transversal.svg | Hai đường thẳng song song bị cắt
+toan-7-1-lesson-9 | Corresponding angles.svg | Hình vẽ minh họa cặp góc đồng vị
+toan-7-1-lesson-9 | Angle alt int 2.svg | Minh họa cặp góc so le trong
+toan-7-1-lesson-9 | Parallel Lines.svg | Hai đường thẳng song song trên mặt phẳng
+toan-7-1-lesson-10 | Parallel postulate.svg | Sơ đồ minh họa tiên đề Euclid
+toan-7-1-lesson-10 | Parallel postulate en.svg | Hình vẽ về tiên đề đường song song
+toan-7-1-lesson-11 | Pythagoras Euclid.svg | Hình chứng minh định lí trong sách Euclid
+toan-7-1-lesson-11 | P. Oxy. I 29.jpg | Mảnh giấy cổ chứa hình vẽ của Euclid
+toan-7-1-lesson-12 | Triangle angles sum to 180 degrees.svg | Tổng ba góc tam giác bằng 180 độ
+toan-7-1-lesson-12 | Triangle-exteriour-angle-theorem-1.svg | Góc trong và góc ngoài của tam giác
+toan-7-1-lesson-13 | Triangle congruence sss el.svg | Hai tam giác bằng nhau theo ba cạnh
+toan-7-1-lesson-14 | Congruent triangles.svg | Các trường hợp bằng nhau của tam giác
+toan-7-1-lesson-14 | Triangle congruence sas el.svg | Hai tam giác bằng nhau cạnh góc cạnh
+toan-7-1-lesson-14 | Triangle congruence asa statement el.svg | Hai tam giác bằng nhau góc cạnh góc
+toan-7-1-lesson-15 | Congruence of right triangles SS.png | Hai tam giác vuông bằng nhau theo cạnh
+toan-7-1-lesson-15 | Right triangle shows hyp legs.PNG | Tam giác vuông ghi chú cạnh huyền
+toan-7-1-lesson-16 | Isosceles triangle.svg | Hình vẽ một tam giác cân đơn giản
+toan-7-1-lesson-16 | Isosceles triangle external bisector el.svg | Tam giác cân có đường phân giác ngoài
+toan-7-1-lesson-16 | Perpendicular Bisector.svg | Đường trung trực vuông góc một đoạn thẳng
+toan-7-1-lesson-17 | Tally marks.svg | Các vạch kiểm đếm số lượng dữ liệu
+toan-7-1-lesson-17 | Barchart pie frequency 01.svg | Biểu đồ biểu diễn tần số dữ liệu
+toan-7-1-lesson-18 | Piechart.svg | Biểu đồ hình quạt tròn chia nhiều phần
+toan-7-1-lesson-18 | 100% pie chart.svg | Biểu đồ hình quạt tròn đầy một vòng
+toan-7-1-lesson-19 | Charts SVG Example 2 - Simple Line Chart.svg | Biểu đồ đoạn thẳng hai chuỗi dữ liệu
+toan-7-1-lesson-19 | Line chart graph.png | Biểu đồ đoạn thẳng biểu diễn dữ liệu
+toan-7-1-lesson-19 | Line chart graph 2.png | Biểu đồ đoạn thẳng nối các điểm
+toan-7-1-item-034 | Geogebra Beispiel Bild.png | Giao diện vẽ hình trên phần mềm GeoGebra
+toan-7-1-item-034 | GeoGebra icon geogebra.png | Biểu tượng chính thức của phần mềm GeoGebra
+toan-7-1-item-034 | GeoGebra.svg | Biểu tượng phần mềm hình học động GeoGebra
+toan-7-1-item-035 | Vietnam population pyramid 01.04.2019.png | Tháp dân số Việt Nam năm 2019
+toan-7-1-item-035 | Population pyramid of Vietnam 2016.png | Tháp dân số Việt Nam năm 2016
+toan-7-1-item-035 | Vietnam population.svg | Biểu đồ tăng trưởng dân số Việt Nam
+toan-7-2-lesson-20 | Golden Rectangle.svg | Hình chữ nhật vẽ theo tỉ lệ vàng
+toan-7-2-lesson-20 | Scale model of a Spanish galleon.jpg | Mô hình tàu buồm theo đúng tỉ lệ
+toan-7-2-lesson-21 | Similar Triangles.svg | Hai tam giác có các cạnh tỉ lệ
+toan-7-2-lesson-21 | Intercept theorem de.svg | Các đoạn thẳng cắt nhau tạo tỉ số
+toan-7-2-lesson-22 | Prima umernost.svg | Đồ thị các đường thẳng tỉ lệ thuận
+toan-7-2-lesson-23 | Inverse proportionality function plot.gif | Đồ thị đường cong tỉ lệ nghịch
+toan-7-2-lesson-27 | Illustration of distributive property with rectangles.svg | Hình chữ nhật minh họa nhân phân phối
+toan-7-2-lesson-27 | Binomial expansion visualisation.svg | Hình học minh họa khai triển đa thức
+toan-7-2-lesson-29 | 6sided dice.jpg | Bốn viên xúc xắc sáu mặt nhiều màu
+toan-7-2-lesson-29 | 08OB Coin toss.jpg | Nghi thức tung đồng xu trên sân cỏ
+toan-7-2-lesson-29 | Rose Bowl 2018 - Overtime coin toss.jpg | Trọng tài tung đồng xu trước trận đấu
+toan-7-2-lesson-30 | Dice-prob-1.svg | Sơ đồ xác suất khi gieo xúc xắc
+toan-7-2-lesson-30 | Dice-prob-3.svg | Hình minh họa xác suất gieo xúc xắc
+toan-7-2-lesson-30 | Dice Distribution (bar).svg | Biểu đồ xác suất tổng hai xúc xắc
+toan-7-2-lesson-31 | Triangle-scalene.svg | Tam giác thường đánh dấu góc và cạnh
+toan-7-2-lesson-31 | Triangle-obtuse.svg | Tam giác tù có một góc lớn nhất
+toan-7-2-lesson-31 | Triangle-acute.svg | Tam giác nhọn đánh dấu ba góc nhọn
+toan-7-2-lesson-32 | Distance from a point to a line.svg | Đường vuông góc từ điểm đến đường thẳng
+toan-7-2-lesson-33 | Triangle inequality.svg | Hình minh họa bất đẳng thức tam giác
+toan-7-2-lesson-34 | Triangle.Centroid.svg | Ba đường trung tuyến cắt nhau một điểm
+toan-7-2-lesson-34 | Triangle centroid el.svg | Trọng tâm giao điểm ba đường trung tuyến
+toan-7-2-lesson-34 | Triangle.Incircle.svg | Giao điểm ba đường phân giác tam giác
+toan-7-2-lesson-34 | Triangle incenter.svg | Tâm đường tròn nội tiếp của tam giác
+toan-7-2-lesson-35 | Triangle.Circumcenter.svg | Giao điểm ba đường trung trực tam giác
+toan-7-2-lesson-35 | Triangle.Orthocenter.svg | Giao điểm ba đường cao của tam giác
+toan-7-2-lesson-36 | Cuboid simple.svg | Hình vẽ khung một hình hộp chữ nhật
+toan-7-2-lesson-36 | Cuboid 01.svg | Hình hộp chữ nhật thể hiện các cạnh
+toan-7-2-lesson-36 | Cube simple.svg | Hình vẽ đơn giản một hình lập phương
+toan-7-2-item-029 | Net cube.svg | Hình khai triển sáu mặt hình lập phương
+toan-7-2-item-029 | QuaderNetz.svg | Hình khai triển của hình hộp chữ nhật
+toan-7-2-item-029 | Net of cuboid.png | Bản khai triển sáu mặt hình hộp
+toan-7-2-item-029 | Rubiks cube.jpg | Khối lập phương Rubik nhiều ô màu
+toan-7-2-lesson-37 | Triangular prism.svg | Hình lăng trụ đứng đáy tam giác
+toan-7-2-lesson-37 | Rectangular prism.svg | Hình lăng trụ đứng có đáy tứ giác
+toan-7-2-item-031 | Net of triangular prism.svg | Hình khai triển lăng trụ đứng tam giác
+toan-7-2-item-031 | Net of Trapezoidal Prism.svg | Hình khai triển lăng trụ đáy hình thang
+toan-7-2-item-031 | Toblerone (9187821912).jpg | Hộp kẹo hình lăng trụ đứng tam giác
+toan-7-2-item-034 | Wheel of Fortune set 2006.jpg | Bánh xe vòng quay may mắn nhiều ô
+toan-7-2-item-034 | Liseberg gothenburg IMG 6764.JPG | Vòng quay may mắn tại khu vui chơi
+toan-7-2-item-035 | Gift box.jpg | Hộp quà hình hộp thắt nơ ruy băng
+toan-7-2-item-035 | Cardboard box.jpg | Hộp giấy hình hộp chữ nhật màu nâu
+toan-7-2-item-035 | Cardboard Boxes and their History.jpg | Hộp các tông mở nắp đặt trên sàn
+toan-8-1-lesson-1 | Algebraic equation notation.svg | Biểu thức đại số chú thích đơn thức
+toan-8-1-lesson-1 | End Behavior of Monomials.svg | Đồ thị bốn dạng đơn thức bậc chẵn lẻ
+toan-8-1-lesson-3 | Polynomial2.svg | Sơ đồ cấu tạo các hạng tử đa thức
+toan-8-1-lesson-3 | Algebra tile physical attributes.jpg | Bộ thẻ đại số biểu diễn dấu âm dương
+toan-8-1-lesson-4 | Illustration of distributive property with rectangles.svg | Hình chữ nhật minh họa tính chất phân phối
+toan-8-1-lesson-4 | Distributive property with rectangles.svg | Diện tích hình chữ nhật minh họa phân phối
+toan-8-1-lesson-5 | Polynomdivision 2 Sprung.svg | Các bước thực hiện phép chia đa thức
+toan-8-1-lesson-6 | Difference of two squares geometric proof.png | Hình học minh họa hiệu hai bình phương
+toan-8-1-lesson-6 | Difference of squares and cubes visual proof.svg | Chứng minh trực quan hiệu hai bình phương
+toan-8-1-lesson-6 | 01 Binomische Formel-Einleitungsbild.svg | Hình vuông chia phần minh họa hằng đẳng thức
+toan-8-1-lesson-6 | 01 Euklid-1. binomische Formel.svg | Hình vuông minh họa bình phương một tổng
+toan-8-1-lesson-6 | 01 Quadratische Gleichung-5-1.svg | Sơ đồ diện tích hằng đẳng thức bậc hai
+toan-8-1-lesson-7 | 01 Euklid-2. binomische Formel-(a-b)n=3.gif | Hình khối động minh họa lập phương một hiệu
+toan-8-1-lesson-8 | Sum and difference of 2 cubes.svg | Hình khối minh họa tổng hiệu hai lập phương
+toan-8-1-lesson-8 | Difference of squares and cubes visual proof.svg | Khối lập phương minh họa hiệu hai lập phương
+toan-8-1-lesson-9 | Algebra tile factoring.jpg | Thẻ đại số ghép hình phân tích đa thức
+toan-8-1-lesson-9 | Factorisatie.svg | Sơ đồ minh họa phân tích thành nhân tử
+toan-8-1-lesson-10 | Quadrilateral hierarchy svg.svg | Sơ đồ phân loại các dạng hình tứ giác
+toan-8-1-lesson-10 | Typologie quadrilateres.svg | Biểu đồ tập hợp phân loại hình tứ giác
+toan-8-1-lesson-11 | Isosceles trapezoid.svg | Hình thang cân đánh dấu cạnh và góc
+toan-8-1-lesson-11 | Isosceles trapezoid (plain).svg | Hình vẽ đơn giản của hình thang cân
+toan-8-1-lesson-12 | Parallelogram.svg | Hình bình hành với các cạnh đối song song
+toan-8-1-lesson-12 | Parallelogram area.svg | Hình bình hành minh họa đáy và chiều cao
+toan-8-1-lesson-12 | Parallelogram with diagonals and squares.svg | Hình bình hành vẽ hai đường chéo bên trong
+toan-8-1-lesson-13 | Rectangle (geometry).svg | Hình chữ nhật với bốn góc vuông chuẩn
+toan-8-1-lesson-13 | Diameter-rectangle.svg | Hình chữ nhật có hai đường chéo bằng nhau
+toan-8-1-lesson-14 | Rhombus 1.svg | Hình thoi có bốn cạnh bằng nhau
+toan-8-1-lesson-14 | Rhombus with diagonal labels el.svg | Hình thoi vẽ hai đường chéo vuông góc
+toan-8-1-lesson-14 | Square diagonals.svg | Hình vuông vẽ hai đường chéo và góc vuông
+toan-8-1-lesson-15 | Intercept theorem proof3a.svg | Tam giác có đường thẳng song song một cạnh
+toan-8-1-lesson-15 | Intercept theorem vectors 2.svg | Hình vẽ các đoạn thẳng tỉ lệ song song
+toan-8-1-lesson-16 | Midpoint theorem.svg | Đoạn thẳng nối trung điểm hai cạnh tam giác
+toan-8-1-lesson-17 | Angle bisector proof.svg | Tam giác có đường phân giác chia cạnh đối
+toan-8-1-lesson-17 | Angle bisector theorem. Proof.svg | Hình vẽ chứng minh định lí đường phân giác
+toan-8-2-lesson-21 | Rational function 2 el.svg | Biểu đồ minh họa một phân thức đại số
+toan-8-2-lesson-22 | FractionStrips.PNG | Các thanh minh họa phân số bằng nhau
+toan-8-2-lesson-24 | Fractions - 2 sur 3 fois 4 sur 5.svg | Biểu thức minh họa phép nhân hai phân số
+toan-8-2-lesson-26 | Equation illustration.svg | Cái cân thăng bằng minh họa phương trình
+toan-8-2-lesson-26 | Equation illustration subtraction.svg | Cân thăng bằng khi bớt cùng một lượng
+toan-8-2-lesson-27 | Cartesian-coordinate-system.svg | Mặt phẳng tọa độ có lưới và bốn góc
+toan-8-2-lesson-27 | Cartesian-coordinate-system v2.svg | Hệ trục tọa độ đánh dấu các điểm
+toan-8-2-lesson-27 | FunctionMachine.svg | Sơ đồ máy hàm số nhận vào trả ra
+toan-8-2-lesson-27 | Funktion2.svg | Đồ thị hàm số trên mặt phẳng tọa độ
+toan-8-2-lesson-27 | Linear Function Graph Orthogonal.svg | Đồ thị hai hàm số bậc nhất cắt nhau
+toan-8-2-lesson-33 | Similar Triangles.svg | Hai tam giác đồng dạng có góc bằng nhau
+toan-8-2-lesson-35 | Pythagorean.svg | Ba hình vuông dựng trên cạnh tam giác vuông
+toan-8-2-lesson-35 | Pythagorean-theorem.svg | Tam giác vuông chia ô vuông định lí Pythagore
+toan-8-2-lesson-35 | Pythagoras-proof-anim.svg | Hình động chứng minh định lí Pythagore trực quan
+toan-8-2-lesson-37 | Academ homothetic rectangles.svg | Các hình chữ nhật đồng dạng theo tỉ lệ
+toan-8-2-lesson-37 | Matryoshka from Hungary.jpg | Bộ búp bê đồng dạng kích thước tăng dần
+toan-8-2-lesson-38 | Triangular Pyramid (Tetrahedron).svg | Khối hình chóp tam giác đều không gian
+toan-8-2-lesson-38 | Geometric Net of a regular tetrahedron.svg | Hình trải phẳng của hình chóp tam giác đều
+toan-8-2-lesson-38 | Pyraminx scrambled cubemeister com.jpg | Khối rubik dạng hình chóp tam giác đều

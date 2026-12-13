@@ -1,25 +1,25 @@
-toan-6-1-lesson-15 | Toán 6 | Quy tắc dấu ngoặc | Chương III. Số nguyên
-toan-6-1-lesson-17 | Toán 6 | Phép chia hết. Ước và bội của một số nguyên | Chương III. Số nguyên
-toan-6-2-lesson-29 | Toán 6 | Tính toán với số thập phân | Chương VII. Số thập phân
-toan-6-2-item-033 | Toán 6 | Kế hoạch chi tiêu cá nhân và gia đình | Hoạt động thực hành trải nghiệm
-toan-7-1-lesson-3 | Toán 7 | Luỹ thừa với số mũ tự nhiên của một số hữu tỉ | Chương I. Số hữu tỉ
-toan-7-1-lesson-4 | Toán 7 | Thứ tự thực hiện các phép tính. Quy tắc chuyển vế | Chương I. Số hữu tỉ
-toan-7-2-lesson-24 | Toán 7 | Biểu thức đại số | Chương VII. Biểu thức đại số và đa thức một biến
-toan-7-2-lesson-26 | Toán 7 | Phép cộng và phép trừ đa thức một biến | Chương VII. Biểu thức đại số và đa thức một biến
-toan-7-2-lesson-28 | Toán 7 | Phép chia đa thức một biến | Chương VII. Biểu thức đại số và đa thức một biến
-toan-7-2-item-033 | Toán 7 | Đại lượng tỉ lệ trong đời sống | Hoạt động thực hành trải nghiệm
-toan-8-1-lesson-2 | Toán 8 | Đa thức | Chương I. Đa thức
-toan-8-1-lesson-18 | Toán 8 | Thu thập và phân loại dữ liệu | Chương V. Dữ liệu và biểu đồ
-toan-8-1-lesson-19 | Toán 8 | Biểu diễn dữ liệu bằng bảng, biểu đồ | Chương V. Dữ liệu và biểu đồ | gợi ý: data table; bar chart
-toan-8-1-lesson-20 | Toán 8 | Phân tích số liệu thống kê dựa vào biểu đồ | Chương V. Dữ liệu và biểu đồ | gợi ý: bar chart data analysis; statistical chart study
-toan-8-1-item-035 | Toán 8 | Công thức lãi kép | Hoạt động thực hành trải nghiệm | gợi ý: compound interest calculator; bank saving money
-toan-8-1-item-036 | Toán 8 | Thực hiện tính toán trên đa thức với phần mềm GeoGebra | Hoạt động thực hành trải nghiệm | gợi ý: geogebra software screen; math computer class
-toan-8-1-item-037 | Toán 8 | Vẽ hình đơn giản với phần mềm GeoGebra | Hoạt động thực hành trải nghiệm | gợi ý: geogebra geometry software. draw shapes math
-toan-8-1-item-038 | Toán 8 | Phân tích đặc điểm khí hậu Việt Nam | Hoạt động thực hành trải nghiệm | gợi ý: climate chart Vietnam; weather statistics data
-toan-8-2-lesson-23 | Toán 8 | Phép cộng và phép trừ phân thức đại số | Chương VI. Phân thức đại số | gợi ý: adding algebraic fractions; math classroom students
-toan-8-2-lesson-25 | Toán 8 | Phương trình bậc nhất một ẩn | Chương VII. Phương trình bậc nhất và hàm số bậc nhất | gợi ý: linear equation math, student studying algebra
-toan-8-2-lesson-28 | Toán 8 | Hàm số bậc nhất và đồ thị của hàm số bậc nhất | Chương VII. Phương trình bậc nhất và hàm số bậc nhất | gợi ý: linear function graph; math classroom
-toan-8-2-lesson-29 | Toán 8 | Hệ số góc của đường thẳng | Chương VII. Phương trình bậc nhất và hàm số bậc nhất | gợi ý: linear function graph; slope of line
-toan-8-2-lesson-30 | Toán 8 | Kết quả có thể và kết quả thuận lợi | Chương VIII. Mở đầu về tính xác suất của biến cố | gợi ý: rolling dice, spinning wheel
-toan-8-2-lesson-31 | Toán 8 | Cách tính xác suất của biến cố bằng tỉ số | Chương VIII. Mở đầu về tính xác suất của biến cố | gợi ý: roulette wheel numbers; tossing a coin
-toan-8-2-lesson-32 | Toán 8 | Mối liên hệ giữa xác suất thực nghiệm với xác suất và ứng dụng | Chương VIII. Mở đầu về tính xác suất của biến cố | gợi ý: rolling dice; coin toss statistics
+toan-8-1-lesson-7 | Toán 8 | Lập phương của một tổng. Lập phương của một hiệu | Chương II. Hằng đẳng thức đáng nhớ và ứng dụng
+toan-6-1-lesson-7 | Toán 6 | Thứ tự thực hiện các phép tính | Chương I. Tập hợp các số tự nhiên
+toan-6-2-lesson-24 | Toán 6 | So sánh phân số. Hỗn số dương | Chương VI. Phân số
+toan-6-2-lesson-25 | Toán 6 | Phép cộng và phép trừ phân số | Chương VI. Phân số
+toan-6-2-lesson-33 | Toán 6 | Điểm nằm giữa hai điểm. Tia | Chương VIII. Những hình hình học cơ bản
+toan-6-2-lesson-35 | Toán 6 | Trung điểm của đoạn thẳng | Chương VIII. Những hình hình học cơ bản
+toan-6-2-lesson-39 | Toán 6 | Bảng thống kê và biểu đồ tranh | Chương IX. Dữ liệu và xác suất thực nghiệm
+toan-6-2-lesson-43 | Toán 6 | Xác suất thực nghiệm | Chương IX. Dữ liệu và xác suất thực nghiệm
+toan-7-1-lesson-13 | Toán 7 | Hai tam giác bằng nhau. Trường hợp bằng nhau thứ nhất của tam giác | Chương IV. Tam giác bằng nhau
+toan-7-2-lesson-22 | Toán 7 | Đại lượng tỉ lệ thuận | Chương VI. Tỉ lệ thức và đại lượng tỉ lệ
+toan-7-2-lesson-32 | Toán 7 | Quan hệ giữa đường vuông góc và đường xiên | Chương IX. Quan hệ giữa các yếu tố trong một tam giác
+toan-7-2-lesson-33 | Toán 7 | Quan hệ giữa ba cạnh của một tam giác | Chương IX. Quan hệ giữa các yếu tố trong một tam giác
+toan-7-2-lesson-35 | Toán 7 | Sự đồng quy của ba đường trung trực, ba đường cao trong một tam giác | Chương IX. Quan hệ giữa các yếu tố trong một tam giác
+toan-8-1-lesson-5 | Toán 8 | Phép chia đa thức cho đơn thức | Chương I. Đa thức
+toan-8-1-lesson-8 | Toán 8 | Tổng và hiệu hai lập phương | Chương II. Hằng đẳng thức đáng nhớ và ứng dụng
+toan-8-1-lesson-11 | Toán 8 | Hình thang cân | Chương III. Tứ giác
+toan-8-1-lesson-16 | Toán 8 | Đường trung bình của tam giác | Chương IV. Định lí thalès
+toan-8-1-lesson-17 | Toán 8 | Tính chất đường phân giác của tam giác | Chương IV. Định lí thalès
+toan-6-1-lesson-3 | Toán 6 | Thứ tự trong tập hợp các số tự nhiên | Chương I. Tập hợp các số tự nhiên
+toan-6-1-lesson-10 | Toán 6 | Số nguyên tố | Chương II. Tính chia hết trong tập hợp các số tự nhiên
+toan-6-1-lesson-11 | Toán 6 | Ước chung. Ước chung lớn nhất | Chương II. Tính chia hết trong tập hợp các số tự nhiên
+toan-6-1-lesson-12 | Toán 6 | Bội chung. Bội chung nhỏ nhất | Chương II. Tính chia hết trong tập hợp các số tự nhiên
+toan-6-1-lesson-14 | Toán 6 | Phép cộng và phép trừ số nguyên | Chương III. Số nguyên
+toan-6-1-item-038 | Toán 6 | Sử dụng máy tính cầm tay | Hoạt động thực hành trải nghiệm
+toan-6-2-lesson-27 | Toán 6 | Hai bài toán về phân số | Chương VI. Phân số

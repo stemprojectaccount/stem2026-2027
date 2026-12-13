@@ -3,6 +3,8 @@ id: toan-6-1-lesson-10
 title: Số nguyên tố
 images:
   - Factor Tree 60.svg | Cây thừa số phân tích số 60 thành tích của các số nguyên tố.
+  - Sieve of Eratosthenes 288.svg | Bảng sàng Eratosthenes đánh dấu số nguyên tố
+  - Prime Factorization of 42 (Second Example).png | Sơ đồ cây phân tích số 42
 videos:
   - dsDM45N0UH0 | Hệ thống lý thuyết số nguyên tố, hợp số và phân tích thừa số.
   - 8Wio7dYpeU4 | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

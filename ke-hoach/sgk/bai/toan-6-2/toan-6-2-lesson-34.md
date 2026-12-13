@@ -3,6 +3,8 @@ id: toan-6-2-lesson-34
 title: Đoạn thẳng. Độ dài đoạn thẳng
 images:
   - Segment AB.svg | Đoạn thẳng AB có hai đầu mút A và B, khác đường thẳng kéo dài vô hạn.
+  - Line segment.svg | Đoạn thẳng giới hạn bởi hai điểm
+  - Metric centimeter ruler drawings 18 cm x 6.svg | Thước kẻ chia vạch đo độ dài
 videos:
   - nfZye5NoXzk | Học cách nhận biết và đo độ dài đoạn thẳng.
   - rY44jidrooE | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

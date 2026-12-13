@@ -1,25 +1,25 @@
-van-7-1-item-067 | Ngữ văn 7 | Viết văn bản tường trình | Màu sắc trăm miền
-van-7-1-item-069 | Ngữ văn 7 | Trình bày ý kiến về vấn đề văn hoá truyền thống trong xã hội hiện đại | Màu sắc trăm miền
-van-7-1-item-072 | Ngữ văn 7 | Những khuôn cửa dấu yêu (Trương Anh Ngọc) | Màu sắc trăm miền | gợi ý: window view; old house architecture
-van-7-2-unit-6 | Ngữ văn 7 | Bài học cuộc sống | Bài 6. Bài học cuộc sống | gợi ý: Aesop fables illustration; tortoise and hare
-van-7-2-item-003 | Ngữ văn 7 | Đẽo cày giữa đường (Ngụ ngôn Việt Nam) | Bài 6. Bài học cuộc sống | gợi ý: wooden plough; carpenter hand tools wood
-van-7-2-item-004 | Ngữ văn 7 | Ếch ngồi đáy giếng (Trang Tử) | Bài 6. Bài học cuộc sống | gợi ý: frog in well; sea turtle swimming
-van-7-2-item-005 | Ngữ văn 7 | Con mối và con kiến (Nam Hương) | Bài 6. Bài học cuộc sống | gợi ý: ants carrying food; termite damaged wood
-van-7-2-item-006 | Ngữ văn 7 | Thực hành tiếng Việt | Bài 6. Bài học cuộc sống
-van-7-2-item-007 | Ngữ văn 7 | Một số câu tục ngữ Việt Nam | Bài 6. Bài học cuộc sống | gợi ý: rice paddy Vietnam; dragonfly on leaf
-van-7-2-item-008 | Ngữ văn 7 | Thực hành tiếng Việt | Bài 6. Bài học cuộc sống
-van-7-2-item-009 | Ngữ văn 7 | Con hổ có nghĩa (Vũ Trinh) | Bài 6. Bài học cuộc sống | gợi ý: Indochinese tiger; tiger in forest
-van-7-2-item-011 | Ngữ văn 7 | Viết bài văn nghị luận về một vấn đề trong đời sống (trình bày ý kiến tán thành) | Bài 6. Bài học cuộc sống | gợi ý: student writing notebook; students classroom debate
-van-7-2-item-013 | Ngữ văn 7 | Kể lại một truyện ngụ ngôn | Bài 6. Bài học cuộc sống | gợi ý: storytelling to children; fox and grapes
-van-7-2-item-016 | Ngữ văn 7 | Thiên nga, cá măng và tôm hùm (I-van Cru-lốp) | Bài 6. Bài học cuộc sống | gợi ý: swan pike crayfish; Ivan Krylov portrait
-van-7-2-unit-7 | Ngữ văn 7 | Thế giới viễn tưởng | Bài 7. Thế giới viễn tưởng
-van-7-2-item-019 | Ngữ văn 7 | Cuộc chạm trán trên đại dương (trích Hai vạn dặm dưới biển, Giuyn Véc-nơ) | Bài 7. Thế giới viễn tưởng | gợi ý: giant squid ocean; submarine underwater
-van-7-2-item-020 | Ngữ văn 7 | Thực hành tiếng Việt | Bài 7. Thế giới viễn tưởng | gợi ý: science fiction; futuristic technology
-van-7-2-item-021 | Ngữ văn 7 | Đường vào trung tâm vũ trụ (trích Thiên Mã, Hà Thuỷ Nguyên) | Bài 7. Thế giới viễn tưởng | gợi ý: science fiction book; spaceship interior
-van-7-2-item-022 | Ngữ văn 7 | Thực hành tiếng Việt | Bài 7. Thế giới viễn tưởng
-van-7-2-item-023 | Ngữ văn 7 | Dấu ấn Hồ Khanh (Nhật Văn) | Bài 7. Thế giới viễn tưởng
-van-7-2-item-025 | Ngữ văn 7 | Viết bài văn kể lại sự việc có thật liên quan đến một nhân vật lịch sử | Bài 7. Thế giới viễn tưởng | gợi ý: historical figure memorial; Vietnamese history museum
-van-7-2-item-027 | Ngữ văn 7 | Thảo luận về vai trò của công nghệ đối với đời sống con người | Bài 7. Thế giới viễn tưởng | gợi ý: technology discussion classroom; students group discussion
-van-7-2-item-030 | Ngữ văn 7 | Chiếc đũa thần (trích Tinh vân Tiên Nữ, I. A. E-phơ-rê-mốp) | Bài 7. Thế giới viễn tưởng | gợi ý: futuristic city science fiction; magic wand technology
-van-7-2-unit-8 | Ngữ văn 7 | Trải nghiệm để trưởng thành | Bài 8. Trải nghiệm để trưởng thành | gợi ý: growth mindset illustration; teenager overcoming challenge
-van-7-2-item-034 | Ngữ văn 7 | Bản đồ dẫn đường (Đa-ni-en Gốt-li-ép) | Bài 8. Trải nghiệm để trưởng thành | gợi ý: road map sign; person reading book
+van-8-2-item-019 | Ngữ văn 8 | Lá đỏ (Nguyễn Đình Thi) | Bài 7. Tin yêu và ước vọng | gợi ý: Truong Son trail; red leaf poem
+van-8-2-item-020 | Ngữ văn 8 | Những ngôi sao xa xôi (trích, Lê Minh Khuê) | Bài 7. Tin yêu và ước vọng | gợi ý: young Vietnamese volunteers; Truong Son trail
+van-8-2-item-021 | Ngữ văn 8 | Thực hành tiếng Việt | Bài 7. Tin yêu và ước vọng
+van-8-2-item-023 | Ngữ văn 8 | Tập làm một bài thơ tự do | Bài 7. Tin yêu và ước vọng
+van-8-2-item-024 | Ngữ văn 8 | Viết đoạn văn ghi lại cảm nghĩ về một bài thơ tự do | Bài 7. Tin yêu và ước vọng | gợi ý: free verse poem; student writing paragraph
+van-8-2-item-026 | Ngữ văn 8 | Thảo luận ý kiến về một vấn đề đời sống phù hợp với lứa tuổi (được gợi ra từ tác phẩm văn học đã học) | Bài 7. Tin yêu và ước vọng | gợi ý: discussion teenagers life skills; group discussion classroom
+van-8-2-item-029 | Ngữ văn 8 | Bài thơ về tiểu đội xe không kính (Phạm Tiến Duật) | Bài 7. Tin yêu và ước vọng | gợi ý: military truck; poem book
+van-8-2-unit-8 | Ngữ văn 8 | Nhà văn và trang viết | Bài 8. Nhà văn và trang viết | gợi ý: Vietnamese writer portrait; open notebook and pen
+van-8-2-item-033 | Ngữ văn 8 | Nhà thơ của quê hương làng cảnh Việt Nam (trích, Xuân Diệu) | Bài 8. Nhà văn và trang viết | gợi ý: Xuân Diệu chân dung; làng quê Việt Nam tranh
+van-8-2-item-034 | Ngữ văn 8 | Thực hành tiếng Việt | Bài 8. Nhà văn và trang viết | gợi ý: Vietnamese literature classroom; writer writing at wooden desk
+van-8-2-item-035 | Ngữ văn 8 | Đọc văn – cuộc chơi tìm ý nghĩa (Trần Đình Sử) | Bài 8. Nhà văn và trang viết | gợi ý: reading literature concept; open book imagination
+van-8-2-item-036 | Ngữ văn 8 | Thực hành tiếng Việt | Bài 8. Nhà văn và trang viết | gợi ý: Vietnamese countryside landscape; books and reading
+van-8-2-item-037 | Ngữ văn 8 | Xe đêm (trích, Côn-xtan-tin Pau-xtốp-xki) | Bài 8. Nhà văn và trang viết | gợi ý: Pauxtopxki Xe đêm; train night reading literature
+van-8-2-item-039 | Ngữ văn 8 | Viết bài văn phân tích một tác phẩm (truyện) | Bài 8. Nhà văn và trang viết | gợi ý: writing book review; student studying literature
+van-8-2-item-041 | Ngữ văn 8 | Trình bày ý kiến về một vấn đề xã hội (văn học trong đời sống hiện nay) | Bài 8. Nhà văn và trang viết | gợi ý: literature and life; books reading community
+van-8-2-item-044 | Ngữ văn 8 | “Nắng mới” – sự thành thực của một tâm hồn giàu mơ mộng (Lê Quang Hưng) | Bài 8. Nhà văn và trang viết | gợi ý: autumn sunshine, vietnamese poetry
+van-8-2-unit-9 | Ngữ văn 8 | Hôm nay và ngày mai | Bài 9. Hôm nay và ngày mai
+van-8-2-item-047 | Ngữ văn 8 | Miền châu thổ sông Cửu Long cần chuyển đổi từ sống chung sang chào đón lũ (Lê Anh Tuấn) | Bài 9. Hôm nay và ngày mai | gợi ý: mekong delta flood; climate change vietnam
+van-8-2-item-048 | Ngữ văn 8 | Thực hành tiếng Việt | Bài 9. Hôm nay và ngày mai | gợi ý: vietnamese delta flood; environmental warning science
+van-8-2-item-049 | Ngữ văn 8 | Choáng ngợp và đau đớn những cảnh báo từ loạt phim “Hành tinh của chúng ta” (Lâm Lê) | Bài 9. Hôm nay và ngày mai | gợi ý: Earth planet documentary; environmental destruction documentary
+van-8-2-item-050 | Ngữ văn 8 | Diễn từ ứng khẩu của thủ lĩnh da đỏ Xi-át-tơn (Xi-át-tơn) | Bài 9. Hôm nay và ngày mai | gợi ý: Native American leader speaking; nature and environment protection
+van-8-2-item-051 | Ngữ văn 8 | Thực hành tiếng Việt | Bài 9. Hôm nay và ngày mai | gợi ý: vietnamese school classroom; students learning environment
+van-8-2-item-053 | Ngữ văn 8 | Viết văn bản thuyết minh giải thích một hiện tượng tự nhiên | Bài 9. Hôm nay và ngày mai | gợi ý: natural phenomenon science; volcano eruption classroom
+van-8-2-item-054 | Ngữ văn 8 | Viết văn bản kiến nghị về một vấn đề của đời sống | Bài 9. Hôm nay và ngày mai | gợi ý: student writing; school petition paper
+van-8-2-item-056 | Ngữ văn 8 | Thảo luận về một vấn đề trong đời sống phù hợp với lứa tuổi (tổ chức hợp lí nề nếp sinh hoạt của bản thân) | Bài 9. Hôm nay và ngày mai | gợi ý: teenage daily routine; study schedule planning

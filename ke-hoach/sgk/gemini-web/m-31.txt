@@ -1,25 +1,25 @@
-tin-7-1-lesson-6 | Tin học 7 | Làm quen với phần mềm bảng tính | Chủ đề 4. Ứng dụng tin học | gợi ý: spreadsheet screenshot; LibreOffice Calc
-tin-7-1-lesson-7 | Tin học 7 | Tính toán tự động trên bảng tính | Chủ đề 4. Ứng dụng tin học | gợi ý: spreadsheet formula cell; spreadsheet animation
-tin-7-1-lesson-8 | Tin học 7 | Công cụ hỗ trợ tính toán | Chủ đề 4. Ứng dụng tin học | gợi ý: spreadsheet sum function; LibreOffice Calc
-tin-7-2-lesson-9 | Tin học 7 | Trình bày bảng tính | Chủ đề 4. Ứng dụng tin học | gợi ý: spreadsheet table; LibreOffice Calc screenshot
-tin-7-2-lesson-10 | Tin học 7 | Hoàn thiện bảng tính | Chủ đề 4. Ứng dụng tin học | gợi ý: spreadsheet software window; laser printer paper
-tin-7-2-lesson-11 | Tin học 7 | Tạo bài trình chiếu | Chủ đề 4. Ứng dụng tin học | gợi ý: classroom presentation projector; LibreOffice Impress
-tin-7-2-lesson-12 | Tin học 7 | Định dạng đối tượng trên trang chiếu | Chủ đề 4. Ứng dụng tin học | gợi ý: color contrast text; LibreOffice Impress slide
-tin-7-2-lesson-13 | Tin học 7 | Thực hành tổng hợp: Hoàn thiện bài trình chiếu | Chủ đề 4. Ứng dụng tin học | gợi ý: student presentation classroom; presentation slides screen
-tin-7-2-lesson-14 | Tin học 7 | Thuật toán tìm kiếm tuần tự | Chủ đề 5. Giải quyết vấn đề với sự trợ giúp của máy tính | gợi ý: linear search algorithm; library card catalog
-tin-7-2-lesson-15 | Tin học 7 | Thuật toán tìm kiếm nhị phân | Chủ đề 5. Giải quyết vấn đề với sự trợ giúp của máy tính | gợi ý: binary search algorithm; dictionary pages
-tin-7-2-lesson-16 | Tin học 7 | Thuật toán sắp xếp | Chủ đề 5. Giải quyết vấn đề với sự trợ giúp của máy tính | gợi ý: bubble sort; selection sort
-tin-8-1-lesson-1 | Tin học 8 | Lược sử công cụ tính toán | Chủ đề 1. Máy tính và cộng đồng | gợi ý: Pascaline calculator; ENIAC computer
-tin-8-1-lesson-2 | Tin học 8 | Thông tin trong môi trường số | Chủ đề 2. Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin | gợi ý: data center servers; fake news
-tin-8-1-lesson-3 | Tin học 8 | Thực hành: Khai thác thông tin số | Chủ đề 2. Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin | gợi ý: digital information search; online search skills
-tin-8-1-lesson-4 | Tin học 8 | Đạo đức và văn hoá trong sử dụng công nghệ kĩ thuật số | Chủ đề 3. Đạo đức, pháp luật và văn hoá trong môi trường số | gợi ý: digital ethics; online culture
-tin-8-1-lesson-5 | Tin học 8 | Sử dụng bảng tính giải quyết bài toán thực tế | Chủ đề 4. Ứng dụng tin học | gợi ý: spreadsheet data; computer screen finance
-tin-8-1-lesson-6 | Tin học 8 | Sắp xếp và lọc dữ liệu | Chủ đề 4. Ứng dụng tin học | gợi ý: spreadsheet sort filter; data table sorting
-tin-8-1-lesson-7 | Tin học 8 | Trình bày dữ liệu bằng biểu đồ | Chủ đề 4. Ứng dụng tin học | gợi ý: excel chart; data visualization
-tin-8-1-lesson-8a | Tin học 8 | Làm việc với danh sách dạng liệt kê và hình ảnh trong văn bản | Chủ đề 4. Ứng dụng tin học | gợi ý: bullet list in text document; insert image into document
-tin-8-1-lesson-8b | Tin học 8 | Phần mềm chỉnh sửa ảnh | Chủ đề 4. Ứng dụng tin học | gợi ý: photo editing software; computer editing tools
-tin-8-2-lesson-9a | Tin học 8 | Tạo đầu trang, chân trang cho văn bản | Chủ đề 4. Ứng dụng tin học | gợi ý: page number book; book page header
-tin-8-2-lesson-10a | Tin học 8 | Định dạng nâng cao cho trang chiếu | Chủ đề 4. Ứng dụng tin học | gợi ý: color wheel; projector presentation classroom
-tin-8-2-lesson-11a | Tin học 8 | Sử dụng bản mẫu tạo bài trình chiếu | Chủ đề 4. Ứng dụng tin học | gợi ý: presentation slide; slide show presentation
-tin-8-2-lesson-9b | Tin học 8 | Thay đổi khung hình, kích thước ảnh | Chủ đề 4. Ứng dụng tin học | gợi ý: image cropping; aspect ratio comparison
-tin-8-2-lesson-10b | Tin học 8 | Thêm văn bản, tạo hiệu ứng cho ảnh | Chủ đề 4. Ứng dụng tin học | gợi ý: GIMP screenshot; blurred background photo
+toan-8-1-item-037 | Toán 8 | Vẽ hình đơn giản với phần mềm GeoGebra | Hoạt động thực hành trải nghiệm | gợi ý: geogebra geometry software. draw shapes math
+toan-8-2-lesson-29 | Toán 8 | Hệ số góc của đường thẳng | Chương VII. Phương trình bậc nhất và hàm số bậc nhất | gợi ý: linear function graph; slope of line
+toan-8-2-lesson-39 | Toán 8 | Hình chóp tứ giác đều | Chương X. Một số hình khối trong thực tiễn | gợi ý: square pyramid model; geometric pyramid object
+toan-8-2-item-035 | Toán 8 | Thực hành tính toán trên phân thức đại số và vẽ đồ thị hàm số với phần mềm GeoGebra | Hoạt động thực hành trải nghiệm | gợi ý: geogebra software graph; algebra calculation screen
+toan-9-1-lesson-4 | Toán 9 | Phương trình quy về phương trình bậc nhất một ẩn | Chương II. Phương trình và bất phương trình bậc nhất một ẩn | gợi ý: solving equation online. algebra student math class
+toan-9-1-lesson-8 | Toán 9 | Khai căn bậc hai với phép nhân và phép chia | Chương III. Căn bậc hai và căn bậc ba | gợi ý: multiplication and division square roots; math calculation board
+toan-9-1-lesson-9 | Toán 9 | Biến đổi đơn giản và rút gọn biểu thức chứa căn thức bậc hai | Chương III. Căn bậc hai và căn bậc ba | gợi ý: square root math; simplifying radical expressions
+khtn-8-1-lesson-13 | Khoa học tự nhiên 8 | Khối lượng riêng | Chương III. Khối lượng riêng và áp suất | gợi ý: metal cube, measuring cylinder scale
+khtn-8-2-lesson-20 | Khoa học tự nhiên 8 | Hiện tượng nhiễm điện do cọ xát | Chương V. Điện | gợi ý: glass rod rubbed with silk; plastic ruler rubbed with hair
+khtn-8-2-lesson-42 | Khoa học tự nhiên 8 | Quần thể sinh vật | Chương VIII. Sinh vật và môi trường | gợi ý: school of fish in coral reef; forest with many pine trees
+khtn-8-2-lesson-43 | Khoa học tự nhiên 8 | Quần xã sinh vật | Chương VIII. Sinh vật và môi trường | gợi ý: forest ecosystem; diverse animal groups
+khtn-8-2-lesson-44 | Khoa học tự nhiên 8 | Hệ sinh thái | Chương VIII. Sinh vật và môi trường | gợi ý: forest ecosystem; school aquarium
+khtn-8-2-lesson-45 | Khoa học tự nhiên 8 | Sinh quyển | Chương VIII. Sinh vật và môi trường | gợi ý: planet earth, green forest
+sudia-6-1-lich-su-lesson-2 | Lịch sử và Địa lí 6 | Dựa vào đâu để biết và phục dựng lại lịch sử? | Phần lịch sử | gợi ý: Ngoc Lu bronze drum; Temple of Literature stelae
+sudia-6-1-lich-su-lesson-5 | Lịch sử và Địa lí 6 | Xã hội nguyên thuỷ | Phần lịch sử | gợi ý: Lascaux cave painting; Neolithic polished axe
+sudia-6-1-lich-su-lesson-6 | Lịch sử và Địa lí 6 | Sự chuyển biến và phân hoá của xã hội nguyên thuỷ | Phần lịch sử | gợi ý: Bronze Age axe; Bronze Age tools
+sudia-6-1-dia-li-lesson-5 | Lịch sử và Địa lí 6 | Lược đồ trí nhớ | Phần địa lí | gợi ý: mental map drawing; sketch map navigation
+sudia-6-2-dia-li-lesson-13 | Lịch sử và Địa lí 6 | Các dạng địa hình chính trên Trái Đất. Khoáng sản | Phần địa lí | gợi ý: landforms mountain hill plateau plain; iron ore
+sudia-6-2-dia-li-lesson-16 | Lịch sử và Địa lí 6 | Nhiệt độ không khí. Mây và mưa | Phần địa lí | gợi ý: air temperature weather; clouds and rain
+sudia-6-2-dia-li-lesson-20 | Lịch sử và Địa lí 6 | Sông và hồ. Nước ngầm và băng hà | Phần địa lí | gợi ý: river landscape; melting glacier
+sudia-7-2-lich-su-lesson-10 | Lịch sử và Địa lí 7 | Đại Cồ Việt thời Đinh và Tiền Lê (968 – 1009) | Chương 4. Đất nước dưới thời các vương triều Ngô – Đinh – Tiền Lê (939 – 1009) | gợi ý: Hoa Lu ancient capital; Dinh Tien Hoang temple
+sudia-7-2-lich-su-lesson-12 | Lịch sử và Địa lí 7 | Cuộc kháng chiến chống quân xâm lược Tống (1075 – 1077) | Chương 5. Đại Việt thời Lý – Trần – Hồ (1009 – 1407) | gợi ý: Ly Thuong Kiet; Cau River Bac Ninh
+sudia-7-2-lich-su-lesson-18 | Lịch sử và Địa lí 7 | Vương quốc Chăm-pa và vùng đất Nam Bộ từ đầu thế kỉ X đến đầu thế kỉ XVI | Chương 7. Vùng đất phía Nam Việt Nam từ đầu thế kỉ X đến đầu thế kỉ XVI | gợi ý: Champa kingdom map; Nam Bo ancient land
+sudia-8-1-lich-su-lesson-8 | Lịch sử và Địa lí 8 | Phong trào Tây Sơn | Chương 3. Việt nam từ đầu thế kỉ xvi đến thế kỉ xviii | gợi ý: Quang Trung statue; Dong Da mound Hanoi
+toan-6-1-lesson-5 | Toán 6 | Phép nhân và phép chia số tự nhiên | Chương I. Tập hợp các số tự nhiên

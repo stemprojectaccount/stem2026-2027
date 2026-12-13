@@ -1,25 +1,25 @@
-sudia-6-2-dia-li-lesson-15 | Lịch sử và Địa lí 6 | Lớp vỏ khí của Trái Đất. Khí áp và gió | Phần địa lí | gợi ý: sky atmosphere; weather wind
-sudia-6-2-dia-li-lesson-17 | Lịch sử và Địa lí 6 | Thời tiết và khí hậu. Biến đổi khí hậu | Phần địa lí | gợi ý: weather forecast climate change; earth atmosphere weather
-sudia-6-2-dia-li-lesson-18 | Lịch sử và Địa lí 6 | Thực hành: Phân tích biểu đồ nhiệt độ, lượng mưa | Phần địa lí | gợi ý: climate chart weather graph; temperature precipitation chart
-sudia-6-2-dia-li-lesson-19 | Lịch sử và Địa lí 6 | Thuỷ quyển và vòng tuần hoàn lớn của nước | Phần địa lí | gợi ý: water cycle science diagram; earth oceans rivers from space
-sudia-6-2-dia-li-lesson-21 | Lịch sử và Địa lí 6 | Biển và đại dương | Phần địa lí | gợi ý: ocean waves; world ocean map
-sudia-6-2-dia-li-lesson-22 | Lịch sử và Địa lí 6 | Lớp đất trên Trái Đất | Phần địa lí | gợi ý: soil layers diagram; soil profile cross section
+khtn-9-2-lesson-43 | Khoa học tự nhiên 9 | Nguyên phân và giảm phân | Chương XII. Di truyền nhiễm sắc thể
+khtn-9-2-lesson-44 | Khoa học tự nhiên 9 | Nhiễm sắc thể giới tính và cơ chế xác định giới tính | Chương XII. Di truyền nhiễm sắc thể
+khtn-9-2-lesson-45 | Khoa học tự nhiên 9 | Di truyền liên kết | Chương XII. Di truyền nhiễm sắc thể
+khtn-9-2-lesson-46 | Khoa học tự nhiên 9 | Đột biến nhiễm sắc thể | Chương XII. Di truyền nhiễm sắc thể
+khtn-9-2-lesson-47 | Khoa học tự nhiên 9 | Di truyền học với con người | Chương XIII. Di truyền học với con người và đời sống
+khtn-9-2-lesson-48 | Khoa học tự nhiên 9 | Ứng dụng công nghệ di truyền vào đời sống | Chương XIII. Di truyền học với con người và đời sống
+khtn-9-2-lesson-49 | Khoa học tự nhiên 9 | Khái niệm tiến hoá và các hình thức chọn lọc | Chương XIV. Tiến hoá
+khtn-9-2-lesson-50 | Khoa học tự nhiên 9 | Cơ chế tiến hoá | Chương XIV. Tiến hoá
+khtn-9-2-lesson-51 | Khoa học tự nhiên 9 | Sự phát sinh và phát triển sự sống trên Trái Đất | Chương XIV. Tiến hoá
+sudia-6-2-dia-li-lesson-14 | Lịch sử và Địa lí 6 | Thực hành: Đọc lược đồ địa hình tỉ lệ lớn và lát cắt địa hình đơn giản | Phần địa lí
 sudia-6-2-dia-li-lesson-23 | Lịch sử và Địa lí 6 | Sự sống trên Trái Đất | Phần địa lí | gợi ý: planet Earth; green forest
-sudia-6-2-dia-li-lesson-24 | Lịch sử và Địa lí 6 | Rừng nhiệt đới | Phần địa lí | gợi ý: tropical rainforest; green jungle
 sudia-6-2-dia-li-lesson-25 | Lịch sử và Địa lí 6 | Sự phân bố các đới thiên nhiên trên Trái Đất | Phần địa lí | gợi ý: earth biomes map; natural zones globe
-sudia-6-2-dia-li-lesson-26 | Lịch sử và Địa lí 6 | Thực hành: Tìm hiểu môi trường tự nhiên địa phương | Phần địa lí | gợi ý: local natural environment; field trip observation
-sudia-7-1-dia-li-lesson-1 | Lịch sử và Địa lí 7 | Vị trí địa lí, đặc điểm tự nhiên châu Âu | Chương 1. Châu Âu | gợi ý: Europe map; Europe landscape
 sudia-7-1-dia-li-lesson-6 | Lịch sử và Địa lí 7 | Đặc điểm dân cư, xã hội châu Á | Chương 2. Châu Á | gợi ý: Asia population density; Asian cultural diversity
-sudia-7-1-dia-li-lesson-7 | Lịch sử và Địa lí 7 | Bản đồ chính trị châu Á, các khu vực của châu Á | Chương 2. Châu Á | gợi ý: Asia political map; Asia regions map
-sudia-7-2-lich-su-lesson-13 | Lịch sử và Địa lí 7 | Đại Việt thời Trần (1226 – 1400) | Chương 5. Đại Việt thời Lý – Trần – Hồ (1009 – 1407) | gợi ý: Pho Minh tower Nam Dinh; Yen Tu pagoda; Tran Nhan Tong
-sudia-7-2-dia-li-lesson-10 | Lịch sử và Địa lí 7 | Đặc điểm dân cư, xã hội châu Phi | Chương 3. Châu Phi | gợi ý: Africa population map; crowded African market
-sudia-7-2-dia-li-lesson-12 | Lịch sử và Địa lí 7 | Thực hành: Tìm hiểu khái quát Cộng hoà Nam Phi | Chương 3. Châu Phi | gợi ý: South Africa map; Cape Town city
-sudia-7-2-dia-li-lesson-19 | Lịch sử và Địa lí 7 | Châu Nam Cực | Chương 5. Châu Đại Dương và châu Nam Cực | gợi ý: Antarctica landscape; South Pole ice sheet
-sudia-8-2-dia-li-lesson-10 | Lịch sử và Địa lí 8 | Sinh vật Việt Nam | Chương 3. Thổ nhưỡng và sinh vật việt nam | gợi ý: Vietnam forest nature; Vietnamese animals landscape
-sudia-8-2-dia-li-lesson-12 | Lịch sử và Địa lí 8 | Môi trường và tài nguyên biển đảo Việt Nam | Chương 4. Biển đảo việt nam | gợi ý: ocean environment; vietnam marine resources
-sudia-9-2-dia-li-lesson-16 | Lịch sử và Địa lí 9 | Vùng Duyên hải Nam Trung Bộ và Tây Nguyên | Phần địa lí - chương 3. Địa lí các vùng kinh tế – xã hội | gợi ý: coastal landscape vietnam; central highlands nature
-sudia-9-2-dia-li-lesson-17 | Lịch sử và Địa lí 9 | Vùng Đông Nam Bộ | Phần địa lí - chương 3. Địa lí các vùng kinh tế – xã hội | gợi ý: Dong Nam Bo Vietnam map; Ho Chi Minh City skyline
-sudia-9-2-dia-li-lesson-18 | Lịch sử và Địa lí 9 | Thực hành: Phân tích ý nghĩa của việc tăng cường kết nối liên vùng đối với sự phát triển của vùng Đông Nam Bộ | Phần địa lí - chương 3. Địa lí các vùng kinh tế – xã hội | gợi ý: Southeast Vietnam map; modern highway Vietnam
-sudia-9-2-dia-li-lesson-19 | Lịch sử và Địa lí 9 | Vùng Đồng bằng sông Cửu Long | Phần địa lí - chương 3. Địa lí các vùng kinh tế – xã hội | gợi ý: delta landscape; mekong river vietnam
-sudia-9-2-dia-li-lesson-20 | Lịch sử và Địa lí 9 | Thực hành: Tìm hiểu về tác động của biến đổi khí hậu đối với vùng Đồng bằng sông Cửu Long | Phần địa lí - chương 3. Địa lí các vùng kinh tế – xã hội | gợi ý: Mekong Delta climate change impacts; saltwater intrusion rice fields Vietnam
-sudia-9-2-dia-li-lesson-21 | Lịch sử và Địa lí 9 | Phát triển tổng hợp kinh tế và bảo vệ tài nguyên, môi trường biển, đảo | Phần địa lí - chương 3. Địa lí các vùng kinh tế – xã hội | gợi ý: ocean shipping cargo; modern fishing boat
+tin-6-1-lesson-1 | Tin học 6 | Thông tin và dữ liệu | Chủ đề 1. Máy tính và cộng đồng
+tin-6-1-lesson-2 | Tin học 6 | Xử lí thông tin | Chủ đề 1. Máy tính và cộng đồng
+tin-6-1-lesson-4 | Tin học 6 | Mạng máy tính | Chủ đề 2. Mạng máy tính và Internet
+tin-6-1-lesson-5 | Tin học 6 | Internet | Chủ đề 2. Mạng máy tính và Internet
+tin-6-1-lesson-7 | Tin học 6 | Tìm kiếm thông tin trên Internet | Chủ đề 3. Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin
+tin-6-1-lesson-8 | Tin học 6 | Thư điện tử | Chủ đề 3. Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin
+tin-6-1-lesson-9 | Tin học 6 | An toàn thông tin trên Internet | Chủ đề 4. Đạo đức, pháp luật và văn hoá trong môi trường số
+tin-6-2-lesson-10 | Tin học 6 | Sơ đồ tư duy | Chủ đề 5. Ứng dụng tin học
+tin-6-2-lesson-11 | Tin học 6 | Định dạng văn bản | Chủ đề 5. Ứng dụng tin học
+tin-6-2-lesson-12 | Tin học 6 | Trình bày thông tin ở dạng bảng | Chủ đề 5. Ứng dụng tin học
+tin-6-2-lesson-13 | Tin học 6 | Thực hành: Tìm kiếm và thay thế | Chủ đề 5. Ứng dụng tin học
+tin-6-2-lesson-14 | Tin học 6 | Thực hành tổng hợp: Hoàn thiện sổ lưu niệm | Chủ đề 5. Ứng dụng tin học

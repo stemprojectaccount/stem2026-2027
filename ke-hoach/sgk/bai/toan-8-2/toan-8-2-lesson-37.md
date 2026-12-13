@@ -7,6 +7,8 @@ images:
   - Persoonia adenantha leaves (16118434065).jpg | Hai chiếc lá có hình dáng giống nhau nhưng kích thước to nhỏ khác nhau minh họa cho hai hình đồng dạng.
   - General Map of Switzerland.jpg | Tấm bản đồ địa hình minh họa cho các hình đồng dạng thu nhỏ từ thực tế.
   - Megapolis team building by Catalyst, tabletop miniature town with houses, felt trees, toy cars and fairy lights.jpg | Mô hình thu nhỏ của thành phố là một ví dụ thực tế về các hình đồng dạng.
+  - Academ homothetic rectangles.svg | Các hình chữ nhật đồng dạng theo tỉ lệ
+  - Matryoshka from Hungary.jpg | Bộ búp bê đồng dạng kích thước tăng dần
 videos:
   - H2iBCqFyjTI | Bài giảng cùng bài trên YouTube.
   - 9YYKQvi6OVk | Bài giảng trên kênh VietJack Tiểu học & THCS.

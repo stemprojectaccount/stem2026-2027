@@ -3,6 +3,8 @@ id: toan-7-1-lesson-18
 title: Biểu đồ hình quạt tròn
 images:
   - Pie-chart.svg | Bốn phần có tỉ lệ 6%, 31%, 44% và 19%. Phần màu vàng lớn nhất nhưng vẫn nhỏ hơn nửa hình tròn.
+  - Piechart.svg | Biểu đồ hình quạt tròn chia nhiều phần
+  - 100% pie chart.svg | Biểu đồ hình quạt tròn đầy một vòng
 videos:
   - D6T7lXRiBx8 | Đọc tỉ lệ trên biểu đồ hình quạt tròn và liên hệ với toàn bộ dữ liệu.
   - hUbkLt-A4Ik | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

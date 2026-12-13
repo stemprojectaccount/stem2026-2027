@@ -3,6 +3,8 @@ id: toan-7-1-lesson-2
 title: Cộng, trừ, nhân, chia số hữu tỉ
 images:
   - FractionStrips.PNG | So sánh các dải cùng chiều dài để thấy hai phần tư ghép lại vừa bằng một nửa.
+  - Fraction addition example.svg | Minh họa phép cộng hai phân số
+  - Fractions - 2 sur 3 fois 4 sur 5.svg | Minh họa phép nhân hai phân số
 videos:
   - TP_cp8UarXE | Hệ thống quy tắc thực hiện bốn phép tính với số hữu tỉ.
   - OhsOV8rAcRk | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

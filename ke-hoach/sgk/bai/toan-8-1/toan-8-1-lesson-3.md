@@ -5,6 +5,8 @@ images:
   - Cardboard Pieces.jpg | Các tấm bìa cát-tông phẳng phiu được dùng để minh họa cho diện tích các đa thức.
   - Attach two pieces of cardboard.JPG | Hai mảnh bìa tròn được gắn kết lại với nhau minh họa cho phép cộng hai đa thức.
   - Red jigsaw puzzle pieces 2.jpg | Những mảnh ghép hình rải rác tượng trưng cho việc thu gọn các hạng tử đồng dạng.
+  - Polynomial2.svg | Sơ đồ cấu tạo các hạng tử đa thức
+  - Algebra tile physical attributes.jpg | Bộ thẻ đại số biểu diễn dấu âm dương
 videos:
   - mxjsVdbKDw0 | Thực hành bỏ ngoặc và nhóm các hạng tử đồng dạng trong tổng, hiệu đa thức.
   - YhY8_8-rcKg | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

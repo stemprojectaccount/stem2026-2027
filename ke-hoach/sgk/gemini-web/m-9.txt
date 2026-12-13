@@ -1,25 +1,25 @@
-van-6-2-item-066 | Ngữ văn 6 | Phiêu lưu cùng trang sách | Bài 10. Cuốn sách tôi yêu | gợi ý: book adventure reading; children reading books
-van-6-2-item-068 | Ngữ văn 6 | Thách thức thứ hai: Sáng tạo cùng tác giả | Bài 10. Cuốn sách tôi yêu | gợi ý: teen reading book; creative book project
-van-6-2-item-069 | Ngữ văn 6 | Sáng tạo sản phẩm nghệ thuật | Bài 10. Cuốn sách tôi yêu | gợi ý: art and craft product; handmade book illustration
-van-6-2-item-070 | Ngữ văn 6 | Viết bài văn trình bày ý kiến về một hiện tượng đời sống được gợi ra từ cuốn sách đã đọc | Bài 10. Cuốn sách tôi yêu
-van-6-2-item-072 | Ngữ văn 6 | Về đích: Ngày hội với sách | Bài 10. Cuốn sách tôi yêu | gợi ý: book fair exhibition; students reading books
-van-6-2-item-073 | Ngữ văn 6 | Giới thiệu sản phẩm minh hoạ sách | Bài 10. Cuốn sách tôi yêu | gợi ý: book illustration display; student book project
-van-6-2-item-074 | Ngữ văn 6 | Trình bày ý kiến về một vấn đề trong đời sống được gợi ra từ cuốn sách đã đọc | Bài 10. Cuốn sách tôi yêu | gợi ý: book discussion students; classroom presentation speaking
-van-7-1-unit-1 | Ngữ văn 7 | Bầu trời tuổi thơ | Bài 1. Bầu trời tuổi thơ | gợi ý: children flying kites; wagtail bird
-van-7-1-item-003 | Ngữ văn 7 | Bầy chim chìa vôi (Nguyễn Quang Thiều) | Bầu trời tuổi thơ | gợi ý: white wagtail bird; river sandbank
-van-7-1-item-004 | Ngữ văn 7 | Thực hành tiếng Việt | Bầu trời tuổi thơ
-van-7-1-item-005 | Ngữ văn 7 | Đi lấy mật (trích Đất rừng phương Nam, Đoàn Giỏi) | Bầu trời tuổi thơ | gợi ý: Apis dorsata honeycomb; melaleuca forest Vietnam
-van-7-1-item-006 | Ngữ văn 7 | Thực hành tiếng Việt | Bầu trời tuổi thơ
-van-7-1-item-007 | Ngữ văn 7 | Ngàn sao làm việc (Võ Quảng) | Bầu trời tuổi thơ | gợi ý: Milky Way night sky; Big Dipper constellation
-van-7-1-item-009 | Ngữ văn 7 | Tóm tắt văn bản theo những yêu cầu khác nhau về độ dài | Bầu trời tuổi thơ | gợi ý: starfruit tree; student writing notebook
-van-7-1-item-011 | Ngữ văn 7 | Trao đổi về một vấn đề mà em quan tâm | Bầu trời tuổi thơ | gợi ý: classroom discussion students; birds in trees
-van-7-1-item-014 | Ngữ văn 7 | Ngôi nhà trên cây (trích Tốt-tô-chan bên cửa sổ, Cư-rô-ya-na-gi Tê-sư-cô) | Bầu trời tuổi thơ | gợi ý: Tetsuko Kuroyanagi; wooden ladder tree
-van-7-1-unit-2 | Ngữ văn 7 | Khúc nhạc tâm hồn | Bài 2. Khúc nhạc tâm hồn | gợi ý: rice field Vietnam morning; children reading poetry
-van-7-1-item-017 | Ngữ văn 7 | Đồng dao mùa xuân (Nguyễn Khoa Điềm) | Khúc nhạc tâm hồn | gợi ý: Ochna integerrima flowers; Truong Son trail
-van-7-1-item-018 | Ngữ văn 7 | Thực hành tiếng Việt | Khúc nhạc tâm hồn
-van-7-1-item-019 | Ngữ văn 7 | Gặp lá cơm nếp (Thanh Thảo) | Khúc nhạc tâm hồn | gợi ý: sticky rice Vietnam dish; Truong Son mountains
-van-7-1-item-020 | Ngữ văn 7 | Trở gió (Nguyễn Ngọc Tư) | Khúc nhạc tâm hồn | gợi ý: Mekong Delta rice harvest; star apple fruit tree
-van-7-1-item-021 | Ngữ văn 7 | Thực hành tiếng Việt | Khúc nhạc tâm hồn | gợi ý: Vietnamese poetry classroom; language exercise book
-van-7-1-item-023 | Ngữ văn 7 | Tập làm một bài thơ bốn chữ hoặc năm chữ | Khúc nhạc tâm hồn | gợi ý: four-line poem writing; five-word poem examples
-van-7-1-item-024 | Ngữ văn 7 | Viết đoạn văn ghi lại cảm xúc sau khi đọc một bài thơ bốn chữ hoặc năm chữ | Khúc nhạc tâm hồn | gợi ý: vietnamese student writing essay; four line poem five line poem
-van-7-1-item-026 | Ngữ văn 7 | Trình bày suy nghĩ về một vấn đề đời sống (được gợi ra từ tác phẩm văn học đã đọc) | Khúc nhạc tâm hồn | gợi ý: writing an opinion essay; expressing thoughts about life
+van-8-1-item-011 | Ngữ văn 8 | Trình bày bài giới thiệu ngắn về một cuốn sách (cuốn truyện lịch sử) | Bài 1. Câu chuyện của lịch sử | gợi ý: student giving presentation; children reading books library
+van-8-1-item-014 | Ngữ văn 8 | Minh sư (trích, Thái Bá Lợi) | Bài 1. Câu chuyện của lịch sử | gợi ý: Hai Van Pass; Lord Nguyen Hoang
+van-8-1-unit-2 | Ngữ văn 8 | Vẻ đẹp cổ điển | Bài 2. Vẻ đẹp cổ điển | gợi ý: Vietnamese village pond autumn; Vietnamese calligraphy poem
+van-8-1-item-017 | Ngữ văn 8 | Thu điếu (Nguyễn Khuyến) | Bài 2. Vẻ đẹp cổ điển | gợi ý: fishing pond Vietnam village; bamboo lane Vietnam
+van-8-1-item-018 | Ngữ văn 8 | Thực hành tiếng Việt | Bài 2. Vẻ đẹp cổ điển | gợi ý: vietnamese autumn poetry; traditional literature books
+van-8-1-item-019 | Ngữ văn 8 | Thiên Trường vãn vọng (Trần Nhân Tông) | Bài 2. Vẻ đẹp cổ điển | gợi ý: Tran Nhan Tong Thien Truong van vong; ancient temple sunset Vietnam
+van-8-1-item-020 | Ngữ văn 8 | Thực hành tiếng Việt | Bài 2. Vẻ đẹp cổ điển | gợi ý: classical Chinese poetry; Vietnamese poetry recitation
+van-8-1-item-021 | Ngữ văn 8 | Ca Huế trên sông Hương (Hà Ánh Minh) | Bài 2. Vẻ đẹp cổ điển | gợi ý: Hue city; Vietnamese boat song
+van-8-1-item-023 | Ngữ văn 8 | Viết bài văn phân tích một tác phẩm văn học (bài thơ thất ngôn bát cú hoặc tứ tuyệt Đường luật) | Bài 2. Vẻ đẹp cổ điển | gợi ý: writing essay, analyzing poem
+van-8-1-item-025 | Ngữ văn 8 | Trình bày ý kiến về một vấn đề xã hội (một sản phẩm văn hoá truyền thống trong cuộc sống hiện tại) | Bài 2. Vẻ đẹp cổ điển | gợi ý: traditional product vietnam; cultural heritage discussion
+van-8-1-item-028 | Ngữ văn 8 | Qua Đèo Ngang (Bà Huyện Thanh Quan) | Bài 2. Vẻ đẹp cổ điển | gợi ý: Ba Huyen Thanh Quan poet; Deo Ngang mountain pass
+van-8-1-unit-3 | Ngữ văn 8 | Lời sông núi | Bài 3. Lời sông núi | gợi ý: vietnamese flag landscape; ancient scroll poetry
+van-8-1-item-031 | Ngữ văn 8 | Hịch tướng sĩ (Trần Quốc Tuấn) | Bài 3. Lời sông núi
+van-8-1-item-032 | Ngữ văn 8 | Thực hành tiếng Việt | Bài 3. Lời sông núi | gợi ý: historical map; old documents
+van-8-1-item-033 | Ngữ văn 8 | Tinh thần yêu nước của nhân dân ta (Hồ Chí Minh) | Bài 3. Lời sông núi | gợi ý: patriotic speech; Ho Chi Minh portrait
+van-8-1-item-034 | Ngữ văn 8 | Thực hành tiếng Việt | Bài 3. Lời sông núi
+van-8-1-item-035 | Ngữ văn 8 | Nam quốc sơn hà | Bài 3. Lời sông núi | gợi ý: Vietnamese patriotic poem illustration; ancient Vietnamese temple and river
+van-8-1-item-037 | Ngữ văn 8 | Viết bài văn nghị luận về một vấn đề đời sống (con người trong mối quan hệ với cộng đồng, đất nước) | Bài 3. Lời sông núi | gợi ý: community responsibility essay; students volunteering community
+van-8-1-item-039 | Ngữ văn 8 | Thảo luận về một vấn đề trong đời sống phù hợp với lứa tuổi (ý thức trách nhiệm với cộng đồng của học sinh) | Bài 3. Lời sông núi
+van-8-1-item-042 | Ngữ văn 8 | Chiếu dời đô (Lý Công Uẩn) | Bài 3. Lời sông núi | gợi ý: ancient capital vietnam; imperial citadel hanoi
+van-8-1-unit-4 | Ngữ văn 8 | Tiếng cười trào phúng trong thơ | Bài 4. Tiếng cười trào phúng trong thơ | gợi ý: Vietnamese satire poem; school students laughing
+van-8-1-item-046 | Ngữ văn 8 | Lễ xướng danh khoa Đinh Dậu (Trần Tế Xương) | Bài 4. Tiếng cười trào phúng trong thơ
+van-8-1-item-047 | Ngữ văn 8 | Thực hành tiếng Việt | Bài 4. Tiếng cười trào phúng trong thơ | gợi ý: funny poem; classroom board
+van-8-1-item-048 | Ngữ văn 8 | Lai Tân (Hồ Chí Minh) | Bài 4. Tiếng cười trào phúng trong thơ
+van-8-1-item-049 | Ngữ văn 8 | Thực hành tiếng Việt | Bài 4. Tiếng cười trào phúng trong thơ | gợi ý: satirical poetry funny cartoon; funny classroom lesson

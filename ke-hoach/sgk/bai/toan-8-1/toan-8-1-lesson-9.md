@@ -3,6 +3,8 @@ id: toan-8-1-lesson-9
 title: Phân tích đa thức thành nhân tử
 images:
   - Difference of squares visual proof.svg | Hình chữ nhật sau khi ghép có hai kích thước a − b và a + b, gợi cách phân tích hiệu hai bình phương thành tích.
+  - Algebra tile factoring.jpg | Thẻ đại số ghép hình phân tích đa thức
+  - Factorisatie.svg | Sơ đồ minh họa phân tích thành nhân tử
 videos:
   - UuA9GzhWmo4 | Phối hợp đặt nhân tử chung, nhóm hạng tử và dùng hằng đẳng thức.
   - vkVs3J79cxo | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

@@ -3,6 +3,11 @@ id: toan-6-1-lesson-22
 title: Hình có tâm đối xứng
 images:
   - Group D8 180.svg | Hình vuông quay nửa vòng quanh tâm; vị trí các đỉnh đối diện hoán đổi.
+  - Quadrilateral symmetries.svg | Hình bình hành và tứ giác có tâm
+  - Hexominoes.svg | Các hình ghép có tâm đối xứng
+  - Paper snowflakes.jpg | Bông tuyết giấy cắt đối xứng quanh tâm
+  - Ambigramo ambigramo.png | Chữ nghệ thuật đối xứng quay 180 độ
+  - Pythagorean Squares is a wallpaper with reflection points.svg | Hoa văn hình vuông có tâm đối xứng
 videos:
   - hl52yipFOJY | Giải thích cách nhận biết tâm đối xứng và các ví dụ hình học.
   - SdX9dXN-QcM | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

@@ -3,6 +3,8 @@ id: toan-7-1-lesson-19
 title: Biểu đồ đoạn thẳng
 images:
   - Charts SVG Example 2 - Simple Line Chart.svg | Theo dõi riêng đường màu xanh lam. Giá trị giảm từ mốc 1 đến 2, tăng đến 3, giảm đến 4 rồi tăng đến 5.
+  - Line chart graph.png | Biểu đồ đoạn thẳng biểu diễn dữ liệu
+  - Line chart graph 2.png | Biểu đồ đoạn thẳng nối các điểm
 videos:
   - RLNe_aBGzwY | Đọc trục, xác định các điểm dữ liệu và nhận xét sự thay đổi theo thời gian.
   - zpkS7NL-VsY | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

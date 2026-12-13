@@ -3,6 +3,8 @@ id: toan-7-1-lesson-5
 title: Làm quen với số thập phân vô hạn tuần hoàn
 images:
   - Number Stories, p82-diagram.png | Sơ đồ phép chia đặt tính giúp ta tìm số dư để nhận biết số thập phân.
+  - GeometricSquares.svg | Hình vuông minh họa số thập phân lặp
+  - Square-InfinitelyQuartered.svg | Chia nhỏ hình vuông minh họa phân số
 videos:
   - Ypy_qlOM448 | Luyện đọc chu kì và làm bài tập về số thập phân vô hạn tuần hoàn.
   - _V97YzzY-Fc | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

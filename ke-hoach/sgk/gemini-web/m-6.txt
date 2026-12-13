@@ -1,25 +1,25 @@
-van-6-1-item-020 | Ngữ văn 6 | Thực hành tiếng Việt | Gõ cửa trái tim | gợi ý: vietnamese family dinner; children playing toys
-van-6-1-item-021 | Ngữ văn 6 | Bức tranh của em gái tôi (Tạ Duy Anh) | Gõ cửa trái tim
-van-6-1-item-023 | Ngữ văn 6 | Viết đoạn văn ghi lại cảm xúc về một bài thơ có yếu tố tự sự và miêu tả | Gõ cửa trái tim | gợi ý: writing student; diary open
-van-6-1-item-025 | Ngữ văn 6 | Trình bày ý kiến về một vấn đề trong đời sống gia đình | Gõ cửa trái tim
-van-6-1-item-028 | Ngữ văn 6 | Những cánh buồm (Hoàng Trung Thông) | Gõ cửa trái tim | gợi ý: white sails on sea; father and son walking
-van-6-1-unit-3 | Ngữ văn 6 | Yêu thương và chia sẻ | Bài 3. Yêu thương và chia sẻ | gợi ý: love and sharing; kind children helping
-van-6-1-item-031 | Ngữ văn 6 | Cô bé bán diêm (Han Cri-xti-an An-đéc-xen) | Yêu thương và chia sẻ | gợi ý: little match girl illustration; Hans Christian Andersen fairy tale
-van-6-1-item-032 | Ngữ văn 6 | Thực hành tiếng Việt | Yêu thương và chia sẻ | gợi ý: middle school Vietnamese classroom; grammar exercise book
-van-6-1-item-033 | Ngữ văn 6 | Gió lạnh đầu mùa (Thạch Lam) | Yêu thương và chia sẻ | gợi ý: Thạch Lam Gió lạnh đầu mùa; winter cold charity Vietnamese literature
-van-6-1-item-034 | Ngữ văn 6 | Thực hành tiếng Việt | Yêu thương và chia sẻ
-van-6-1-item-035 | Ngữ văn 6 | Con chào mào (Mai Văn Phấn) | Yêu thương và chia sẻ | gợi ý: bird cherry tree; small bird singing
-van-6-1-item-037 | Ngữ văn 6 | Viết bài văn kể lại một trải nghiệm của em | Yêu thương và chia sẻ | gợi ý: writing workshop; student journaling
-van-6-1-item-039 | Ngữ văn 6 | Kể về một trải nghiệm của em | Yêu thương và chia sẻ | gợi ý: kid writing diary; children sharing story
-van-6-1-item-042 | Ngữ văn 6 | Lắc-ki thực sự may mắn (trích Chuyện con mèo dạy hải âu bay, Lu-i Xe-pun-ve-đa) | Yêu thương và chia sẻ | gợi ý: seagull chick learning to fly; cat and seagull friendship
-van-6-1-unit-4 | Ngữ văn 6 | Quê hương yêu dấu | Bài 4. Quê hương yêu dấu
-van-6-1-item-046 | Ngữ văn 6 | Chùm ca dao về quê hương đất nước | Quê hương yêu dấu
-van-6-1-item-047 | Ngữ văn 6 | Thực hành tiếng Việt | Quê hương yêu dấu
-van-6-1-item-048 | Ngữ văn 6 | Chuyện cổ nước mình (Lâm Thị Mỹ Dạ) | Quê hương yêu dấu | gợi ý: vietnamese folk tale book; traditional story bookshelf
-van-6-1-item-049 | Ngữ văn 6 | Cây tre Việt Nam (Thép Mới) | Quê hương yêu dấu
-van-6-1-item-050 | Ngữ văn 6 | Thực hành tiếng Việt | Quê hương yêu dấu | gợi ý: vietnamese countryside river; traditional bamboo village
-van-6-1-item-052 | Ngữ văn 6 | Tập làm một bài thơ lục bát | Quê hương yêu dấu | gợi ý: vietnamese girl writing poetry; traditional wooden desk
-van-6-1-item-053 | Ngữ văn 6 | Viết đoạn văn thể hiện cảm xúc về một bài thơ lục bát | Quê hương yêu dấu
-van-6-1-item-055 | Ngữ văn 6 | Trình bày suy nghĩ về tình cảm của con người với quê hương | Quê hương yêu dấu | gợi ý: home village landscape; countryside emotions
-van-6-1-item-058 | Ngữ văn 6 | Hành trình của bầy ong (Nguyễn Đức Mậu) | Quê hương yêu dấu
-van-6-1-unit-5 | Ngữ văn 6 | Những nẻo đường xứ sở | Bài 5. Những nẻo đường xứ sở
+van-7-1-item-035 | Ngữ văn 7 | Thực hành tiếng Việt | Cội nguồn yêu thương | gợi ý: Vietnamese mother and child reading book; classroom Vietnamese students studying grammar
+van-7-1-item-036 | Ngữ văn 7 | Quê hương (Tế Hanh) | Cội nguồn yêu thương | gợi ý: fisherman boat at sunrise; Vietnamese fishing village
+van-7-1-item-038 | Ngữ văn 7 | Viết bài văn phân tích đặc điểm nhân vật trong một tác phẩm văn học | Cội nguồn yêu thương | gợi ý: character analysis mind map; literature essay structure
+van-7-1-item-040 | Ngữ văn 7 | Trình bày ý kiến về một vấn đề đời sống (được gợi ra từ một nhân vật văn học) | Cội nguồn yêu thương | gợi ý: public speaking opinion; character discussion illustration
+van-7-1-item-043 | Ngữ văn 7 | Trong lòng mẹ (trích Những ngày thơ ấu, Nguyên Hồng) | Cội nguồn yêu thương | gợi ý: mother and child reunion; vintage Vietnamese family
+van-7-1-unit-4 | Ngữ văn 7 | Giai điệu đất nước | Bài 4. Giai điệu đất nước | gợi ý: Vietnamese folk music performance; traditional Vietnamese instruments
+van-7-1-item-047 | Ngữ văn 7 | Mùa xuân nho nhỏ (Thanh Hải) | Giai điệu đất nước | gợi ý: spring landscape vietnam; vietnamese spring poetry
+van-7-1-item-048 | Ngữ văn 7 | Thực hành tiếng Việt | Giai điệu đất nước | gợi ý: vietnamese countryside landscape; traditional vietnam poetry book
+van-7-1-item-049 | Ngữ văn 7 | Gò Me (trích, Hoàng Tố Nguyên) | Giai điệu đất nước | gợi ý: green rice fields in Vietnam; peaceful countryside river Vietnam
+van-7-1-item-050 | Ngữ văn 7 | Thực hành tiếng Việt | Giai điệu đất nước
+van-7-1-item-051 | Ngữ văn 7 | Bài thơ “Đường núi” của Nguyễn Đình Thi (Vũ Quần Phương) | Giai điệu đất nước
+van-7-1-item-053 | Ngữ văn 7 | Viết bài văn biểu cảm về con người hoặc sự việc | Giai điệu đất nước | gợi ý: vietnamese children writing; student writing essay
+van-7-1-item-055 | Ngữ văn 7 | Trình bày ý kiến về những hoạt động thiện nguyện vì cộng đồng | Giai điệu đất nước | gợi ý: volunteer work community; students sharing ideas
+van-7-1-item-058 | Ngữ văn 7 | Chiều biên giới (Lò Ngân Sủn) | Giai điệu đất nước
+van-7-1-unit-5 | Ngữ văn 7 | Màu sắc trăm miền | Bài 5. Màu sắc trăm miền
+van-7-1-item-061 | Ngữ văn 7 | Tháng Giêng, mơ về trăng non rét ngọt (trích, Vũ Bằng) | Màu sắc trăm miền | gợi ý: northern vietnam spring landscape; traditional vietnamese family preparing for tet
+van-7-1-item-062 | Ngữ văn 7 | Thực hành tiếng Việt | Màu sắc trăm miền | gợi ý: Vietnamese countryside landscape; spring food market
+van-7-1-item-063 | Ngữ văn 7 | Chuyện cơm hến (Hoàng Phủ Ngọc Tường) | Màu sắc trăm miền | gợi ý: bowl of rice with clams; spicy vietnamese food
+van-7-1-item-064 | Ngữ văn 7 | Thực hành tiếng Việt | Màu sắc trăm miền | gợi ý: Vietnamese food market; traditional rice dish
+van-7-1-item-065 | Ngữ văn 7 | Hội lồng tồng (Trần Quốc Vượng – Lê Văn Hảo – Dương Tất Từ) | Màu sắc trăm miền
+van-7-1-item-067 | Ngữ văn 7 | Viết văn bản tường trình | Màu sắc trăm miền
+van-7-1-item-069 | Ngữ văn 7 | Trình bày ý kiến về vấn đề văn hoá truyền thống trong xã hội hiện đại | Màu sắc trăm miền
+van-7-1-item-072 | Ngữ văn 7 | Những khuôn cửa dấu yêu (Trương Anh Ngọc) | Màu sắc trăm miền | gợi ý: window view; old house architecture
+van-7-2-unit-6 | Ngữ văn 7 | Bài học cuộc sống | Bài 6. Bài học cuộc sống | gợi ý: Aesop fables illustration; tortoise and hare
+van-7-2-item-003 | Ngữ văn 7 | Đẽo cày giữa đường (Ngụ ngôn Việt Nam) | Bài 6. Bài học cuộc sống | gợi ý: wooden plough; carpenter hand tools wood

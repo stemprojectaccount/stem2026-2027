@@ -3,6 +3,9 @@ id: toan-7-2-item-029
 title: Luyện tập
 images:
   - Net cube.svg | Sáu hình vuông tạo nên một hộp kín. Nếu bỏ một mặt làm nắp thì chỉ còn năm mặt cần tính vật liệu.
+  - QuaderNetz.svg | Hình khai triển của hình hộp chữ nhật
+  - Net of cuboid.png | Bản khai triển sáu mặt hình hộp
+  - Rubiks cube.jpg | Khối lập phương Rubik nhiều ô màu
 videos:
   - PPKTQAPIzq8 | Luyện giải bài toán thực tế về hình hộp và hình lập phương ở trang 93.
 sources:

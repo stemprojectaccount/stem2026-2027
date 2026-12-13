@@ -3,6 +3,9 @@ id: toan-8-1-lesson-12
 title: Hình bình hành
 images:
   - Parallelogram and its diagonals.svg | Hai đường chéo AC và BD gặp nhau ở E. So sánh AE với EC và BE với ED.
+  - Parallelogram.svg | Hình bình hành với các cạnh đối song song
+  - Parallelogram area.svg | Hình bình hành minh họa đáy và chiều cao
+  - Parallelogram with diagonals and squares.svg | Hình bình hành vẽ hai đường chéo bên trong
 videos:
   - P2HFVfL-JXQ | Phân biệt các tính chất và dấu hiệu nhận biết hình bình hành.
   - T4xgjV2io7g | Bài giảng trên kênh VietJack Tiểu học & THCS.

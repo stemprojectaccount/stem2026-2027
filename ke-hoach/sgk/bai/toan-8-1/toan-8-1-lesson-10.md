@@ -4,6 +4,8 @@ title: Tứ giác
 checked: yes
 images:
   - Parallelogram and its diagonals.svg | Tứ giác ABCD có đường chéo AC màu hồng và BD màu xanh lá cắt nhau tại E.
+  - Quadrilateral hierarchy svg.svg | Sơ đồ phân loại các dạng hình tứ giác
+  - Typologie quadrilateres.svg | Biểu đồ tập hợp phân loại hình tứ giác
 videos:
   - ouGQUeExsb0 | Nhận biết các yếu tố của tứ giác và giải thích tổng bốn góc trong.
   - HVhFi6OO98A | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

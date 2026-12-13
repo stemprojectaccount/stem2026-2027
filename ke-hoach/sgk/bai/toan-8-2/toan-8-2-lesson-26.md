@@ -6,6 +6,8 @@ timanh: word problem math, writing equation on board
 images:
   - Citizen SLD-100NR calculator.jpg | Máy tính bỏ túi giúp học sinh tính toán nhanh chóng khi giải bài toán lập phương trình.
   - Christian Krohg - Mother and Child - Google Art Project.jpg | Hình ảnh mẹ và con là nguồn cảm hứng cho bài toán tính tuổi bằng cách lập phương trình.
+  - Equation illustration.svg | Cái cân thăng bằng minh họa phương trình
+  - Equation illustration subtraction.svg | Cân thăng bằng khi bớt cùng một lượng
 videos:
   - HRJ8d3Yjotg | Bài giảng cùng bài trên YouTube.
   - fPIV90JQESs | Bài giảng trên kênh VietJack Tiểu học & THCS.

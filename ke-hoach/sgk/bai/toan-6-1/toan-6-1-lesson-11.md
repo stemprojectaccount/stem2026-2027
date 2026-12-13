@@ -3,6 +3,8 @@ id: toan-6-1-lesson-11
 title: Ước chung. Ước chung lớn nhất
 images:
   - Greatest common divisor chart.svg | Bảng ƯCLN: chọn hai số ở đầu hàng và đầu cột, ô giao cho biết ước chung lớn nhất.
+  - GCD through successive divisions.svg | Sơ đồ phép chia tìm ước chung
+  - Lcm.png | Biểu đồ Ven tìm ước chung lớn nhất
 videos:
   - mWtYss5u7_s | Ôn cách tìm ƯCLN bằng phân tích thừa số nguyên tố.
   - Dqmdl1lprdo | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

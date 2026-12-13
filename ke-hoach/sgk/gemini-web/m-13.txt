@@ -1,25 +1,25 @@
-van-8-1-item-004 | Ngữ văn 8 | Thực hành tiếng Việt | Bài 1. Câu chuyện của lịch sử
-van-8-1-item-005 | Ngữ văn 8 | Quang Trung đại phá quân Thanh (trích Hoàng Lê nhất thống chí, Ngô gia văn phái) | Bài 1. Câu chuyện của lịch sử | gợi ý: Quang Trung monument; Dong Da mound festival
-van-8-1-item-006 | Ngữ văn 8 | Thực hành tiếng Việt | Bài 1. Câu chuyện của lịch sử
-van-8-1-item-007 | Ngữ văn 8 | Ta đi tới (trích, Tố Hữu) | Bài 1. Câu chuyện của lịch sử | gợi ý: Viet Bac mountains Vietnam; palm forest Phu Tho
-van-8-1-item-009 | Ngữ văn 8 | Viết bài văn kể lại một chuyến đi (tham quan một di tích lịch sử, văn hoá) | Bài 1. Câu chuyện của lịch sử | gợi ý: Temple of Literature Hanoi; Khue Van Cac
-van-8-1-item-011 | Ngữ văn 8 | Trình bày bài giới thiệu ngắn về một cuốn sách (cuốn truyện lịch sử) | Bài 1. Câu chuyện của lịch sử | gợi ý: student giving presentation; children reading books library
-van-8-1-item-014 | Ngữ văn 8 | Minh sư (trích, Thái Bá Lợi) | Bài 1. Câu chuyện của lịch sử | gợi ý: Hai Van Pass; Lord Nguyen Hoang
-van-8-1-unit-2 | Ngữ văn 8 | Vẻ đẹp cổ điển | Bài 2. Vẻ đẹp cổ điển | gợi ý: Vietnamese village pond autumn; Vietnamese calligraphy poem
-van-8-1-item-017 | Ngữ văn 8 | Thu điếu (Nguyễn Khuyến) | Bài 2. Vẻ đẹp cổ điển | gợi ý: fishing pond Vietnam village; bamboo lane Vietnam
-van-8-1-item-018 | Ngữ văn 8 | Thực hành tiếng Việt | Bài 2. Vẻ đẹp cổ điển | gợi ý: vietnamese autumn poetry; traditional literature books
-van-8-1-item-019 | Ngữ văn 8 | Thiên Trường vãn vọng (Trần Nhân Tông) | Bài 2. Vẻ đẹp cổ điển | gợi ý: Tran Nhan Tong Thien Truong van vong; ancient temple sunset Vietnam
-van-8-1-item-020 | Ngữ văn 8 | Thực hành tiếng Việt | Bài 2. Vẻ đẹp cổ điển | gợi ý: classical Chinese poetry; Vietnamese poetry recitation
-van-8-1-item-021 | Ngữ văn 8 | Ca Huế trên sông Hương (Hà Ánh Minh) | Bài 2. Vẻ đẹp cổ điển | gợi ý: Hue city; Vietnamese boat song
-van-8-1-item-023 | Ngữ văn 8 | Viết bài văn phân tích một tác phẩm văn học (bài thơ thất ngôn bát cú hoặc tứ tuyệt Đường luật) | Bài 2. Vẻ đẹp cổ điển | gợi ý: writing essay, analyzing poem
-van-8-1-item-025 | Ngữ văn 8 | Trình bày ý kiến về một vấn đề xã hội (một sản phẩm văn hoá truyền thống trong cuộc sống hiện tại) | Bài 2. Vẻ đẹp cổ điển | gợi ý: traditional product vietnam; cultural heritage discussion
-van-8-1-item-028 | Ngữ văn 8 | Qua Đèo Ngang (Bà Huyện Thanh Quan) | Bài 2. Vẻ đẹp cổ điển | gợi ý: Ba Huyen Thanh Quan poet; Deo Ngang mountain pass
-van-8-1-unit-3 | Ngữ văn 8 | Lời sông núi | Bài 3. Lời sông núi | gợi ý: vietnamese flag landscape; ancient scroll poetry
-van-8-1-item-031 | Ngữ văn 8 | Hịch tướng sĩ (Trần Quốc Tuấn) | Bài 3. Lời sông núi
-van-8-1-item-032 | Ngữ văn 8 | Thực hành tiếng Việt | Bài 3. Lời sông núi | gợi ý: historical map; old documents
-van-8-1-item-033 | Ngữ văn 8 | Tinh thần yêu nước của nhân dân ta (Hồ Chí Minh) | Bài 3. Lời sông núi | gợi ý: patriotic speech; Ho Chi Minh portrait
-van-8-1-item-034 | Ngữ văn 8 | Thực hành tiếng Việt | Bài 3. Lời sông núi
-van-8-1-item-035 | Ngữ văn 8 | Nam quốc sơn hà | Bài 3. Lời sông núi | gợi ý: Vietnamese patriotic poem illustration; ancient Vietnamese temple and river
-van-8-1-item-037 | Ngữ văn 8 | Viết bài văn nghị luận về một vấn đề đời sống (con người trong mối quan hệ với cộng đồng, đất nước) | Bài 3. Lời sông núi | gợi ý: community responsibility essay; students volunteering community
-van-8-1-item-039 | Ngữ văn 8 | Thảo luận về một vấn đề trong đời sống phù hợp với lứa tuổi (ý thức trách nhiệm với cộng đồng của học sinh) | Bài 3. Lời sông núi
-van-8-1-item-042 | Ngữ văn 8 | Chiếu dời đô (Lý Công Uẩn) | Bài 3. Lời sông núi | gợi ý: ancient capital vietnam; imperial citadel hanoi
+van-9-1-unit-3 | Ngữ văn 9 | Hồn nước nằm trong tiếng mẹ cha | Bài 3. Hồn nước nằm trong tiếng mẹ cha
+van-9-1-item-031 | Ngữ văn 9 | Kim – Kiều gặp gỡ (trích Truyện Kiều, Nguyễn Du) | Bài 3. Hồn nước nằm trong tiếng mẹ cha | gợi ý: traditional Vietnamese couple meeting; old poetic scene in Vietnam
+van-9-1-item-032 | Ngữ văn 9 | Thực hành tiếng Việt | Bài 3. Hồn nước nằm trong tiếng mẹ cha | gợi ý: Vietnamese school classroom; teacher talking to students
+van-9-1-item-033 | Ngữ văn 9 | Lục Vân Tiên đánh cướp, cứu Kiều Nguyệt Nga (trích Truyện Lục Vân Tiên, Nguyễn Đình Chiểu) | Bài 3. Hồn nước nằm trong tiếng mẹ cha | gợi ý: ancient vietnamese literature book; traditional hero painting
+van-9-1-item-034 | Ngữ văn 9 | Thực hành tiếng Việt | Bài 3. Hồn nước nằm trong tiếng mẹ cha | gợi ý: Vietnamese traditional books; student reading poetry
+van-9-1-item-035 | Ngữ văn 9 | Tự tình (bài 2) (Hồ Xuân Hương) | Bài 3. Hồn nước nằm trong tiếng mẹ cha | gợi ý: crying woman; traditional Vietnamese poem
+van-9-1-item-037 | Ngữ văn 9 | Viết bài văn nghị luận về một vấn đề cần giải quyết (trong đời sống của học sinh hiện nay) | Bài 3. Hồn nước nằm trong tiếng mẹ cha | gợi ý: student writing essay; teen studying together
+van-9-1-item-039 | Ngữ văn 9 | Trình bày ý kiến về một vấn đề có tính thời sự trong đời sống của lứa tuổi học sinh hiện nay | Bài 3. Hồn nước nằm trong tiếng mẹ cha | gợi ý: students group discussion; teenager using smartphone
+van-9-1-item-042 | Ngữ văn 9 | Kiều ở lầu Ngưng Bích (trích Truyện Kiều, Nguyễn Du) | Bài 3. Hồn nước nằm trong tiếng mẹ cha | gợi ý: lonely tower sea; sad girl sunset
+van-9-1-unit-4 | Ngữ văn 9 | Khám phá vẻ đẹp văn chương | Bài 4. Khám phá vẻ đẹp văn chương | gợi ý: Nguyen Du Truyen Kieu; Vietnamese literature beauty
+van-9-1-item-046 | Ngữ văn 9 | “Người con gái Nam Xương” – một bi kịch của con người (Nguyễn Đăng Na) | Bài 4. Khám phá vẻ đẹp văn chương | gợi ý: Nguyen Dang Na; Truyen Nguoi con gai Nam Xuong
+van-9-1-item-047 | Ngữ văn 9 | Thực hành tiếng Việt | Bài 4. Khám phá vẻ đẹp văn chương
+van-9-1-item-048 | Ngữ văn 9 | Từ “Thằng quỷ nhỏ” của Nguyễn Nhật Ánh nghĩ về những phẩm chất của một tác phẩm viết cho thiếu nhi (Trần Văn Toàn) | Bài 4. Khám phá vẻ đẹp văn chương | gợi ý: children book review; smiling young reader
+van-9-1-item-049 | Ngữ văn 9 | Thực hành tiếng Việt | Bài 4. Khám phá vẻ đẹp văn chương | gợi ý: vietnamese textbook open; studying literature class
+van-9-1-item-050 | Ngữ văn 9 | Ngày xưa (Vũ Cao) | Bài 4. Khám phá vẻ đẹp văn chương
+van-9-1-item-052 | Ngữ văn 9 | Viết bài văn nghị luận phân tích một tác phẩm văn học (truyện) | Bài 4. Khám phá vẻ đẹp văn chương | gợi ý: writing essay student desk; analysis literature book
+van-9-1-item-054 | Ngữ văn 9 | Thảo luận về một vấn đề đáng quan tâm trong đời sống phù hợp với lứa tuổi (Làm thế nào để học tốt môn Ngữ văn?) | Bài 4. Khám phá vẻ đẹp văn chương | gợi ý: students discussing study; school book reading
+van-9-1-item-057 | Ngữ văn 9 | “Hoàng Hạc lâu tống Mạnh Hạo Nhiên chi Quảng Lăng”, một bài thơ tiễn biệt tiêu biểu trong thơ Đường (Nguyễn Khắc Phi) | Bài 4. Khám phá vẻ đẹp văn chương | gợi ý: yellow crane tower poetry; classical chinese poem landscape
+van-9-1-unit-5 | Ngữ văn 9 | Đối diện với nỗi đau | Bài 5. Đối diện với nỗi đau | gợi ý: sad drama theater actors; dramatic poetry books
+van-9-1-item-060 | Ngữ văn 9 | Rô-mê-ô và Giu-li-ét (trích, Uy-li-am Sếch-xpia) | Bài 5. Đối diện với nỗi đau
+van-9-1-item-061 | Ngữ văn 9 | Thực hành tiếng Việt | Bài 5. Đối diện với nỗi đau
+van-9-1-item-062 | Ngữ văn 9 | Lơ Xít (trích, Coóc-nây) | Bài 5. Đối diện với nỗi đau | gợi ý: classical theatre performance; dramatic stage actors
+van-9-1-item-063 | Ngữ văn 9 | Bí ẩn của làn nước (Bảo Ninh) | Bài 5. Đối diện với nỗi đau | gợi ý: water mystery story; sad wooden boat
+van-9-1-item-064 | Ngữ văn 9 | Thực hành tiếng Việt | Bài 5. Đối diện với nỗi đau | gợi ý: vietnamese textbook; literature study
+van-9-1-item-066 | Ngữ văn 9 | Viết bài văn nghị luận phân tích một tác phẩm văn học (kịch) | Bài 5. Đối diện với nỗi đau | gợi ý: theatre play script; dramatic text analysis

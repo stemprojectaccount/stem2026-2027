@@ -3,6 +3,9 @@ id: toan-6-2-lesson-23
 title: Mở rộng khái niệm phân số. Phân số bằng nhau
 images:
   - Fraction Equivalents.jpg | Các phần được tô màu bằng nhau dù số phần chia khác nhau, minh họa phân số tương đương.
+  - Equal Fractions 123.svg | Hình tròn chia phần minh hoạ phân số
+  - Cake-quarters.jpg | Chiếc bánh chia thành bốn phần bằng nhau
+  - Cake fractions.svg | Hình vẽ chiếc bánh chia theo phân số
 videos:
   - NS6bj4vIqqA | Tìm hiểu phân số có tử và mẫu nguyên, tính bằng nhau và cách rút gọn.
   - 3Uydqzt1O1k | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

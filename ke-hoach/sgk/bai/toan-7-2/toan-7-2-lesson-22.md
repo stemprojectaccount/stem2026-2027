@@ -3,6 +3,7 @@ id: toan-7-2-lesson-22
 title: Đại lượng tỉ lệ thuận
 images:
   - Proportionality.svg | Theo đường xanh lam, khi x lần lượt bằng 1, 2, 3 thì y bằng 2, 4, 6. Thương y chia x luôn bằng 2 với x khác 0.
+  - Prima umernost.svg | Đồ thị các đường thẳng tỉ lệ thuận
 videos:
   - EnUOGJ94ipk | Luyện xác định hệ số tỉ lệ và lập công thức từ một cặp giá trị.
   - yrpQp9p6ENE | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

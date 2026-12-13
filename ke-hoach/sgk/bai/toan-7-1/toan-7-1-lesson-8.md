@@ -3,6 +3,9 @@ id: toan-7-1-lesson-8
 title: Góc ở vị trí đặc biệt. Tia phân giác của một góc
 images:
   - Angle bisector.svg | Tia ở giữa xuất phát từ O và chia góc AOB thành hai góc bằng nhau, được đánh số 1 và 2.
+  - Vertical angles.svg | Hình vẽ minh họa hai góc đối đỉnh
+  - Supplementary angles.svg | Hình vẽ minh họa hai góc kề bù
+  - Vertical angles bisectors el.svg | Tia phân giác của hai góc đối đỉnh
 videos:
   - 5DyoO5eDp1E | Quan sát vị trí các cạnh khi nhận biết góc kề bù, góc đối đỉnh và tia phân giác.
   - V5ECkW6FVQo | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

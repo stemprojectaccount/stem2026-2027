@@ -3,6 +3,7 @@ id: toan-6-2-lesson-39
 title: Bảng thống kê và biểu đồ tranh
 images:
   - Grafico con pittogrammi.svg | Biểu đồ tranh dùng số lượng hình biểu tượng lặp lại để thể hiện các nhóm dữ liệu.
+  - Pictograph aligned and similar size.svg | Biểu đồ tranh gồm các biểu tượng
 videos:
   - vIp0oLDgoRY | Cách lập bảng thống kê và đọc biểu đồ tranh.
   - j4UA244eN4Y | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

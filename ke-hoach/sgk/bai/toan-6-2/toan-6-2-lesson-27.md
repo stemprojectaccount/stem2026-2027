@@ -3,6 +3,8 @@ id: toan-6-2-lesson-27
 title: Hai bài toán về phân số
 images:
   - Fracción 3 de 4 modelo 001.svg | Hình chữ nhật được chia thành bốn phần bằng nhau, ba phần được tô màu xanh, tương ứng với 3/4.
+  - Cake quarters.svg | Chiếc bánh cắt bỏ một phần tư
+  - Cake-quarters.jpg | Chiếc bánh chia đều thành bốn phần
 videos:
   - MrRmD_iAf9M | Phân biệt tìm giá trị phân số của một số và tìm số khi biết giá trị phân số.
   - pzlq9-Eu1V0 | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

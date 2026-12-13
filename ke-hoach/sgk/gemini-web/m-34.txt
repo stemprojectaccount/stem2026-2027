@@ -1,25 +1,25 @@
-gdcd-8-1-lesson-1 | Giáo dục công dân 8 | Tự hào về truyền thống dân tộc Việt Nam |  | gợi ý: water puppetry Vietnam; Quan ho singing
-gdcd-8-1-lesson-2 | Giáo dục công dân 8 | Tôn trọng sự đa dạng của các dân tộc |  | gợi ý: Songkran water festival; kimono traditional dress
-gdcd-8-1-lesson-3 | Giáo dục công dân 8 | Lao động cần cù, sáng tạo |  | gợi ý: rice transplanting Vietnam; drip irrigation system
-gdcd-8-1-lesson-4 | Giáo dục công dân 8 | Bảo vệ lẽ phải |  | gợi ý: Lady Justice statue; balance scale
-gdcd-8-1-lesson-5 | Giáo dục công dân 8 | Bảo vệ môi trường và tài nguyên thiên nhiên |  | gợi ý: recycling bins sorting; plastic pollution river
-gdcd-8-2-lesson-6 | Giáo dục công dân 8 | Xác định mục tiêu cá nhân |  | gợi ý: weekly planner notebook; goal checklist
-gdcd-8-2-lesson-7 | Giáo dục công dân 8 | Phòng, chống bạo lực gia đình |  | gợi ý: domestic violence awareness ribbon; family dinner together
-gdcd-8-2-lesson-8 | Giáo dục công dân 8 | Lập kế hoạch chi tiêu |  | gợi ý: Vietnamese banknotes; piggy bank coins
-gdcd-8-2-lesson-9 | Giáo dục công dân 8 | Phòng ngừa tai nạn vũ khí, cháy, nổ và các chất độc hại |  | gợi ý: unexploded ordnance Vietnam; fire extinguisher
-gdcd-8-2-lesson-10 | Giáo dục công dân 8 | Quyền và nghĩa vụ lao động của công dân |  | gợi ý: factory workers Vietnam; signing employment contract
-gdcd-9-1-lesson-1 | Giáo dục công dân 9 | Sống có lí tưởng |  | gợi ý: youth volunteers Vietnam; doctor examining child
-gdcd-9-1-lesson-2 | Giáo dục công dân 9 | Khoan dung |  | gợi ý: children friendship hug; reconciliation handshake
-gdcd-9-1-lesson-3 | Giáo dục công dân 9 | Tích cực tham gia các hoạt động cộng đồng |  | gợi ý: volunteers cleaning beach; volunteers planting trees
-gdcd-9-1-lesson-4 | Giáo dục công dân 9 | Khách quan và công bằng |  | gợi ý: balance scale; football referee
-gdcd-9-1-lesson-5 | Giáo dục công dân 9 | Bảo vệ hoà bình |  | gợi ý: United Nations peacekeepers Vietnam; peace dove symbol
-gdcd-9-2-lesson-6 | Giáo dục công dân 9 | Quản lí thời gian hiệu quả |  | gợi ý: student studying; clock planning
-gdcd-9-2-lesson-7 | Giáo dục công dân 9 | Thích ứng với thay đổi |  | gợi ý: student studying room; happy teenager adapting
-gdcd-9-2-lesson-8 | Giáo dục công dân 9 | Tiêu dùng thông minh |  | gợi ý: smart consumer choices; smart shopping habits
-gdcd-9-2-lesson-9 | Giáo dục công dân 9 | Vi phạm pháp luật và trách nhiệm pháp lí |  | gợi ý: legal violation scales; courtroom gavel law
-gdcd-9-2-lesson-10 | Giáo dục công dân 9 | Quyền tự do kinh doanh và nghĩa vụ nộp thuế |  | gợi ý: business tax payment; Vietnamese tax office
-toan-6-1-lesson-4 | Toán 6 | Phép cộng và phép trừ số tự nhiên | Chương I. Tập hợp các số tự nhiên
-toan-6-1-lesson-5 | Toán 6 | Phép nhân và phép chia số tự nhiên | Chương I. Tập hợp các số tự nhiên
-toan-6-1-lesson-6 | Toán 6 | Luỹ thừa với số mũ tự nhiên | Chương I. Tập hợp các số tự nhiên
-toan-6-1-lesson-8 | Toán 6 | Quan hệ chia hết và tính chất | Chương II. Tính chia hết trong tập hợp các số tự nhiên
-toan-6-1-lesson-9 | Toán 6 | Dấu hiệu chia hết | Chương II. Tính chia hết trong tập hợp các số tự nhiên
+khtn-8-2-lesson-21 | Khoa học tự nhiên 8 | Dòng điện, nguồn điện | Chương V. Điện | gợi ý: electrical current, battery and wire
+sudia-6-1-dia-li-lesson-7 | Lịch sử và Địa lí 6 | Chuyển động tự quay quanh trục của Trái Đất và hệ quả | Phần địa lí | gợi ý: Earth rotation axis; day and night globe
+sudia-6-2-lich-su-lesson-12 | Lịch sử và Địa lí 6 | Sự hình thành và bước đầu phát triển của các vương quốc phong kiến ở Đông Nam Á (từ thế kỉ VII đến thế kỉ X) | Phần lịch sử | gợi ý: Srivijaya empire map; Strait of Malacca map
+sudia-7-1-lich-su-lesson-7 | Lịch sử và Địa lí 7 | Vương quốc Lào | Chương 3. Đông Nam Á từ nửa sau thế kỉ X đến nửa đầu thế kỉ XVI | gợi ý: Pha That Luang; Plain of Jars Laos
+sudia-8-2-lich-su-lesson-13 | Lịch sử và Địa lí 8 | Sự phát triển của khoa học, kĩ thuật, văn học, nghệ thuật trong các thế kỉ XVIII – XIX | Chương 5. Sự phát triển của khoa học, kĩ thuật, văn học, nghệ thuật trong các thế kỉ xviii – xix | gợi ý: steam locomotive 19th century; Edison light bulb
+sudia-9-1-lich-su-lesson-1 | Lịch sử và Địa lí 9 | Nước Nga và Liên Xô từ năm 1918 đến năm 1945 | Phần lịch sử - chương 1. Thế giới từ năm 1918 đến năm 1945 | gợi ý: Dnieper hydroelectric station; Soviet Union map 1922
+sudia-9-1-dia-li-lesson-9 | Lịch sử và Địa lí 9 | Thực hành: Xác định một số hình thức tổ chức lãnh thổ công nghiệp ở nước ta | Phần địa lí - chương 2. Địa lí các ngành kinh tế | gợi ý: industrial zone map; factory cluster Vietnam
+sudia-9-2-lich-su-lesson-10 | Lịch sử và Địa lí 9 | Liên Xô và Đông Âu từ năm 1945 đến năm 1991 | Phần lịch sử - chương 3. Thế giới từ năm 1945 đến năm 1991 | gợi ý: Yuri Gagarin Vostok; Sputnik 1 satellite
+sudia-9-2-lich-su-lesson-11 | Lịch sử và Địa lí 9 | Nước Mỹ và Tây Âu từ năm 1945 đến năm 1991 | Phần lịch sử - chương 3. Thế giới từ năm 1945 đến năm 1991 | gợi ý: March on Washington 1963; Marshall Plan poster
+toan-8-1-lesson-19 | Toán 8 | Biểu diễn dữ liệu bằng bảng, biểu đồ | Chương V. Dữ liệu và biểu đồ | gợi ý: data table; bar chart
+toan-9-2-lesson-30 | Toán 9 | Đa giác đều | Chương IX. Đường tròn ngoại tiếp và đường tròn nội tiếp | gợi ý: regular polygon geometry; geometric shape angles
+sudia-6-2-dia-li-lesson-27 | Lịch sử và Địa lí 6 | Dân số và sự phân bố dân cư trên thế giới | Phần địa lí | gợi ý: world population map; population density map
+sudia-7-1-lich-su-lesson-2 | Lịch sử và Địa lí 7 | Các cuộc phát kiến địa lí và sự hình thành quan hệ sản xuất tư bản chủ nghĩa ở Tây Âu | Chương 1. Tây Âu từ thế kỉ V đến nửa đầu thế kỉ XVI | gợi ý: caravel ship; Magellan voyage map
+sudia-7-1-dia-li-lesson-4 | Lịch sử và Địa lí 7 | Liên minh châu Âu | Chương 1. Châu Âu | gợi ý: European Union flag; European Union map
+sudia-7-1-dia-li-lesson-8 | Lịch sử và Địa lí 7 | Thực hành: Tìm hiểu về các nền kinh tế lớn và kinh tế mới nổi của châu Á | Chương 2. Châu Á | gợi ý: Asia largest economies map; emerging economies Asia infographic
+sudia-7-2-dia-li-lesson-11 | Lịch sử và Địa lí 7 | Phương thức con người khai thác, sử dụng và bảo vệ thiên nhiên ở châu Phi | Chương 3. Châu Phi | gợi ý: Africa land use; Africa nature conservation
+sudia-7-2-lien-mon-topic-1 | Lịch sử và Địa lí 7 | Các cuộc đại phát kiến địa lí | Chủ đề chung | gợi ý: Age of Discovery map; European explorers routes
+sudia-8-1-lich-su-lesson-5 | Lịch sử và Địa lí 8 | Cuộc xung đột Nam – Bắc triều và Trịnh – Nguyễn | Chương 3. Việt nam từ đầu thế kỉ xvi đến thế kỉ xviii | gợi ý: Gianh River Vietnam; Mac dynasty Cao Bang
+sudia-8-1-lich-su-lesson-7 | Lịch sử và Địa lí 8 | Khởi nghĩa nông dân ở Đàng Ngoài thế kỉ XVIII | Chương 3. Việt nam từ đầu thế kỉ xvi đến thế kỉ xviii | gợi ý: Tam Dao mountains; Dien Bien Muong Thanh valley
+sudia-8-2-lich-su-lesson-14 | Lịch sử và Địa lí 8 | Trung Quốc và Nhật Bản từ nửa sau thế kỉ XIX đến đầu thế kỉ XX | Chương 6. Châu á từ nửa sau thế kỉ xix đến đầu thế kỉ xx | gợi ý: Sun Yat-sen; Emperor Meiji
+sudia-8-2-lich-su-lesson-15 | Lịch sử và Địa lí 8 | Ấn Độ và Đông Nam Á từ nửa sau thế kỉ XIX đến đầu thế kỉ XX | Chương 6. Châu á từ nửa sau thế kỉ xix đến đầu thế kỉ xx | gợi ý: Indian Rebellion 1857; King Chulalongkorn
+sudia-8-2-dia-li-lesson-9 | Lịch sử và Địa lí 8 | Thổ nhưỡng Việt Nam | Chương 3. Thổ nhưỡng và sinh vật việt nam | gợi ý: soil layers Vietnam; terraced rice fields Vietnam
+sudia-9-1-lich-su-lesson-2 | Lịch sử và Địa lí 9 | Châu Âu và nước Mỹ từ năm 1918 đến năm 1945 | Phần lịch sử - chương 1. Thế giới từ năm 1918 đến năm 1945 | gợi ý: Great Depression bread line; Wall Street crash 1929
+sudia-9-1-lich-su-lesson-5 | Lịch sử và Địa lí 9 | Phong trào dân tộc dân chủ trong những năm 1918 – 1930 | Phần lịch sử - chương 2. Việt nam từ năm 1918 đến năm 1945 | gợi ý: Ba Son Shipyard Saigon; Phan Chau Trinh
+toan-7-2-lesson-23 | Toán 7 | Đại lượng tỉ lệ nghịch | Chương VI. Tỉ lệ thức và đại lượng tỉ lệ

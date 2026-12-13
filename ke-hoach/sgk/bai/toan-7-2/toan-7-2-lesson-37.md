@@ -4,6 +4,7 @@ title: Hình lăng trụ đứng tam giác và hình lăng trụ đứng tứ gi
 images:
   - Triangular prism.svg | Hai đáy hình tam giác được nối bằng ba cạnh bên song song và bằng nhau.
   - Net of triangular prism.svg | Hai tam giác màu xanh là hai đáy, ba hình chữ nhật màu vàng gấp thành các mặt bên.
+  - Rectangular prism.svg | Hình lăng trụ đứng có đáy tứ giác
 videos:
   - 50nxyVnHe3Y | Nhận dạng các mặt của lăng trụ đứng và tính diện tích xung quanh, thể tích.
   - bzBnAvUmKN8 | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

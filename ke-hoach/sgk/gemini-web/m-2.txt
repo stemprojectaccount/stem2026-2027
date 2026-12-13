@@ -1,25 +1,25 @@
-toan-6-2-lesson-33 | Toán 6 | Điểm nằm giữa hai điểm. Tia | Chương VIII. Những hình hình học cơ bản
-toan-6-2-lesson-34 | Toán 6 | Đoạn thẳng. Độ dài đoạn thẳng | Chương VIII. Những hình hình học cơ bản
-toan-6-2-lesson-35 | Toán 6 | Trung điểm của đoạn thẳng | Chương VIII. Những hình hình học cơ bản
-toan-6-2-lesson-36 | Toán 6 | Góc | Chương VIII. Những hình hình học cơ bản
-toan-6-2-lesson-37 | Toán 6 | Số đo góc | Chương VIII. Những hình hình học cơ bản
-toan-6-2-lesson-38 | Toán 6 | Dữ liệu và thu thập dữ liệu | Chương IX. Dữ liệu và xác suất thực nghiệm
-toan-6-2-lesson-39 | Toán 6 | Bảng thống kê và biểu đồ tranh | Chương IX. Dữ liệu và xác suất thực nghiệm
-toan-6-2-lesson-40 | Toán 6 | Biểu đồ cột | Chương IX. Dữ liệu và xác suất thực nghiệm
-toan-6-2-lesson-41 | Toán 6 | Biểu đồ cột kép | Chương IX. Dữ liệu và xác suất thực nghiệm
-toan-6-2-lesson-42 | Toán 6 | Kết quả có thể và sự kiện trong trò chơi, thí nghiệm | Chương IX. Dữ liệu và xác suất thực nghiệm
-toan-6-2-lesson-43 | Toán 6 | Xác suất thực nghiệm | Chương IX. Dữ liệu và xác suất thực nghiệm
-toan-6-2-item-034 | Toán 6 | Hoạt động thể thao nào được yêu thích nhất trong hè? | Hoạt động thực hành trải nghiệm
-toan-6-2-item-035 | Toán 6 | Vẽ hình đơn giản với phần mềm GeoGebra | Hoạt động thực hành trải nghiệm
-toan-7-1-lesson-1 | Toán 7 | Tập hợp các số hữu tỉ | Chương I. Số hữu tỉ
-toan-7-1-lesson-2 | Toán 7 | Cộng, trừ, nhân, chia số hữu tỉ | Chương I. Số hữu tỉ
-toan-7-1-lesson-5 | Toán 7 | Làm quen với số thập phân vô hạn tuần hoàn | Chương II. Số thực
-toan-7-1-lesson-6 | Toán 7 | Số vô tỉ. Căn bậc hai số học | Chương II. Số thực
-toan-7-1-lesson-7 | Toán 7 | Tập hợp các số thực | Chương II. Số thực
-toan-7-1-lesson-8 | Toán 7 | Góc ở vị trí đặc biệt. Tia phân giác của một góc | Chương III. Góc và đường thẳng song song
-toan-7-1-lesson-9 | Toán 7 | Hai đường thẳng song song và dấu hiệu nhận biết | Chương III. Góc và đường thẳng song song
-toan-7-1-lesson-10 | Toán 7 | Tiên đề Euclid. Tính chất của hai đường thẳng song song | Chương III. Góc và đường thẳng song song
-toan-7-1-lesson-11 | Toán 7 | Định lí và chứng minh định lí | Chương III. Góc và đường thẳng song song
-toan-7-1-lesson-12 | Toán 7 | Tổng các góc trong một tam giác | Chương IV. Tam giác bằng nhau
-toan-7-1-lesson-13 | Toán 7 | Hai tam giác bằng nhau. Trường hợp bằng nhau thứ nhất của tam giác | Chương IV. Tam giác bằng nhau
-toan-7-1-lesson-14 | Toán 7 | Trường hợp bằng nhau thứ hai và thứ ba của tam giác | Chương IV. Tam giác bằng nhau
+van-6-1-unit-3 | Ngữ văn 6 | Yêu thương và chia sẻ | Bài 3. Yêu thương và chia sẻ | gợi ý: love and sharing; kind children helping
+van-6-1-item-031 | Ngữ văn 6 | Cô bé bán diêm (Han Cri-xti-an An-đéc-xen) | Yêu thương và chia sẻ | gợi ý: little match girl illustration; Hans Christian Andersen fairy tale
+van-6-1-item-032 | Ngữ văn 6 | Thực hành tiếng Việt | Yêu thương và chia sẻ | gợi ý: middle school Vietnamese classroom; grammar exercise book
+van-6-1-item-033 | Ngữ văn 6 | Gió lạnh đầu mùa (Thạch Lam) | Yêu thương và chia sẻ | gợi ý: Thạch Lam Gió lạnh đầu mùa; winter cold charity Vietnamese literature
+van-6-1-item-034 | Ngữ văn 6 | Thực hành tiếng Việt | Yêu thương và chia sẻ
+van-6-1-item-035 | Ngữ văn 6 | Con chào mào (Mai Văn Phấn) | Yêu thương và chia sẻ | gợi ý: bird cherry tree; small bird singing
+van-6-1-item-037 | Ngữ văn 6 | Viết bài văn kể lại một trải nghiệm của em | Yêu thương và chia sẻ | gợi ý: writing workshop; student journaling
+van-6-1-item-039 | Ngữ văn 6 | Kể về một trải nghiệm của em | Yêu thương và chia sẻ | gợi ý: kid writing diary; children sharing story
+van-6-1-item-042 | Ngữ văn 6 | Lắc-ki thực sự may mắn (trích Chuyện con mèo dạy hải âu bay, Lu-i Xe-pun-ve-đa) | Yêu thương và chia sẻ | gợi ý: seagull chick learning to fly; cat and seagull friendship
+van-6-1-unit-4 | Ngữ văn 6 | Quê hương yêu dấu | Bài 4. Quê hương yêu dấu
+van-6-1-item-046 | Ngữ văn 6 | Chùm ca dao về quê hương đất nước | Quê hương yêu dấu
+van-6-1-item-047 | Ngữ văn 6 | Thực hành tiếng Việt | Quê hương yêu dấu
+van-6-1-item-048 | Ngữ văn 6 | Chuyện cổ nước mình (Lâm Thị Mỹ Dạ) | Quê hương yêu dấu | gợi ý: vietnamese folk tale book; traditional story bookshelf
+van-6-1-item-049 | Ngữ văn 6 | Cây tre Việt Nam (Thép Mới) | Quê hương yêu dấu
+van-6-1-item-050 | Ngữ văn 6 | Thực hành tiếng Việt | Quê hương yêu dấu | gợi ý: vietnamese countryside river; traditional bamboo village
+van-6-1-item-052 | Ngữ văn 6 | Tập làm một bài thơ lục bát | Quê hương yêu dấu | gợi ý: vietnamese girl writing poetry; traditional wooden desk
+van-6-1-item-053 | Ngữ văn 6 | Viết đoạn văn thể hiện cảm xúc về một bài thơ lục bát | Quê hương yêu dấu
+van-6-1-item-055 | Ngữ văn 6 | Trình bày suy nghĩ về tình cảm của con người với quê hương | Quê hương yêu dấu | gợi ý: home village landscape; countryside emotions
+van-6-1-item-058 | Ngữ văn 6 | Hành trình của bầy ong (Nguyễn Đức Mậu) | Quê hương yêu dấu
+van-6-1-unit-5 | Ngữ văn 6 | Những nẻo đường xứ sở | Bài 5. Những nẻo đường xứ sở
+van-6-1-item-061 | Ngữ văn 6 | Cô Tô (trích, Nguyễn Tuân) | Những nẻo đường xứ sở | gợi ý: co to island; vietnamese seascape
+van-6-1-item-062 | Ngữ văn 6 | Thực hành tiếng Việt | Những nẻo đường xứ sở
+van-6-1-item-063 | Ngữ văn 6 | Hang Én (Hà My) | Những nẻo đường xứ sở
+van-6-1-item-064 | Ngữ văn 6 | Thực hành tiếng Việt | Những nẻo đường xứ sở | gợi ý: cave exploration; nature landscape
+van-6-1-item-065 | Ngữ văn 6 | Cửu Long Giang ta ơi (trích, Nguyên Hồng) | Những nẻo đường xứ sở

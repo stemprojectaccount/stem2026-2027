@@ -3,6 +3,8 @@ id: toan-6-1-item-038
 title: Sử dụng máy tính cầm tay
 images:
   - Casio Calculator.jpg | Ví dụ máy tính khoa học Casio với bàn phím số và các phím phép tính; vị trí phím thay đổi tùy mẫu.
+  - CASIO fx-5800P SUPER-FX PLUS Scientific Calculator.jpg | Máy tính khoa học cầm tay Casio
+  - Casio fx-991MS scientific calculator 1aa.jpg | Mặt trước máy tính cầm tay Casio
 videos:
   - 9GqVHJJHIRA | Hướng dẫn thao tác máy tính cầm tay trong chương trình Toán 6.
   - UWDtB904tF8 | Bài giảng trên kênh VietJack Tiểu học & THCS.

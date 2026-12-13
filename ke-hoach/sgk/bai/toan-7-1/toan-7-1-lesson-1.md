@@ -3,6 +3,8 @@ id: toan-7-1-lesson-1
 title: Tập hợp các số hữu tỉ
 images:
   - NumberLineIntegers.svg | Dùng các vạch nguyên làm mốc. Điểm biểu diễn âm một phần hai nằm giữa −1 và 0, cách đều hai vạch.
+  - Number-systems (NZQRC).svg | Sơ đồ quan hệ các tập hợp số
+  - Number line - integers, rational and irrational numbers.svg | Trục số biểu diễn các số hữu tỉ
 videos:
   - Hoq1PPwtnrg | Ôn cách biểu diễn và so sánh hai số hữu tỉ trên trục số.
   - kmtepTI_8Sc | Bài giảng trên kênh VietJack Tiểu học & THCS.

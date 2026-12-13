@@ -4,6 +4,9 @@ title: Hộp quà và chân đế lịch để bàn của em
 images:
   - Net cube.svg | Một mẫu khai triển hộp lập phương. Nét chấm là nếp gấp. Khi làm thật, vẽ thêm tai dán ở các mép cần nối.
   - Net of triangular prism.svg | Hình khai triển gồm ba mặt chữ nhật màu vàng và hai đáy tam giác màu xanh; nếu bỏ hai tam giác thì được chân đế lịch hở hai đầu.
+  - Gift box.jpg | Hộp quà hình hộp thắt nơ ruy băng
+  - Cardboard box.jpg | Hộp giấy hình hộp chữ nhật màu nâu
+  - Cardboard Boxes and their History.jpg | Hộp các tông mở nắp đặt trên sàn
 videos:
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-7-tap-hai.4700015846

@@ -3,6 +3,8 @@ id: toan-8-1-lesson-13
 title: Hình chữ nhật
 images:
   - Quadrilateral diagonal test rectangle.svg | Hai đường chéo AC và BD bằng nhau, cắt nhau tại O. Bốn đoạn OA, OB, OC, OD có cùng độ dài.
+  - Rectangle (geometry).svg | Hình chữ nhật với bốn góc vuông chuẩn
+  - Diameter-rectangle.svg | Hình chữ nhật có hai đường chéo bằng nhau
 videos:
   - W45iQJwy4Ao | Vận dụng tính chất đường chéo hình chữ nhật và trung tuyến trong tam giác vuông.
   - QZ-KkZLTibU | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

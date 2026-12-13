@@ -3,6 +3,8 @@ id: toan-6-2-lesson-41
 title: Biểu đồ cột kép
 images:
   - Charts SVG Example 6 - Grouped Bar Chart.svg | Các cột được đặt cạnh nhau theo nhóm và phân biệt bằng màu, giúp đối chiếu các dãy số liệu.
+  - Double bar chart 01.svg | Biểu đồ cột kép so sánh hai nhóm
+  - Barra diagrama R barplot double lables 001.png | Biểu đồ cột kép ghép đôi dữ liệu
 videos:
   - VzwoZf9KzuM | Vẽ biểu đồ cột kép và đọc số liệu của hai nhóm.
   - QqxJNhs1Ic0 | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

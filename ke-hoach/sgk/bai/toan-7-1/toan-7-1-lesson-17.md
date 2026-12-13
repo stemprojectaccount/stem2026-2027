@@ -5,6 +5,8 @@ images:
   - Questionnaire-checklist.png | Biểu mẫu bảng hỏi giúp thu thập thông tin khảo sát sở thích đọc sách của học sinh.
   - Books available in the school library.jpg | Kệ sách trong thư viện với nhiều thể loại khác nhau phục vụ nhu cầu đọc của học sinh.
   - Thed Björk interview 2012.jpg | Hoạt động phỏng vấn trực tiếp giúp thu thập thêm ý kiến chi tiết từ người tham gia.
+  - Tally marks.svg | Các vạch kiểm đếm số lượng dữ liệu
+  - Barchart pie frequency 01.svg | Biểu đồ biểu diễn tần số dữ liệu
 videos:
   - 7HcqmyQ_15Q | Tìm hiểu cách chọn người trả lời và phân loại dữ liệu thu được.
   - 3tUTrrgUA1U | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

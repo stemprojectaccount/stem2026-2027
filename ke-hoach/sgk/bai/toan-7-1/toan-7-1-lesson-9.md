@@ -3,6 +3,9 @@ id: toan-7-1-lesson-9
 title: Hai đường thẳng song song và dấu hiệu nhận biết
 images:
   - Parallel transversal.svg | Nhìn hai góc ở phía trên bên phải mỗi giao điểm. Chúng ở vị trí đồng vị và cùng mang kí hiệu θ.
+  - Corresponding angles.svg | Hình vẽ minh họa cặp góc đồng vị
+  - Angle alt int 2.svg | Minh họa cặp góc so le trong
+  - Parallel Lines.svg | Hai đường thẳng song song trên mặt phẳng
 videos:
   - 87DXF_u9Dqw | Nhận dạng cặp góc đồng vị, so le trong và vận dụng dấu hiệu song song.
   - Qt-xHUfbAP0 | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

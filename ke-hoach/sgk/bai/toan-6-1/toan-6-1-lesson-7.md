@@ -3,6 +3,7 @@ id: toan-6-1-lesson-7
 title: Thứ tự thực hiện các phép tính
 images:
   - Order of operations.svg | Minh họa một biểu thức được tính từng bước từ ngoặc, lũy thừa đến các phép tính còn lại.
+  - Order of operations PEMDAS and BODMAS acronyms.svg | Sơ đồ thứ tự thực hiện phép tính
 videos:
   - 2dD3C3soRGg | Ôn thứ tự ưu tiên của phép tính và cách xử lí biểu thức.
   - _0JoptJ8Acc | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

@@ -3,6 +3,7 @@ id: toan-6-2-lesson-33
 title: Điểm nằm giữa hai điểm. Tia
 images:
   - Ray (A, B, C).svg | Tia có một điểm gốc và kéo dài theo một hướng; các điểm trên tia nằm cùng đường thẳng.
+  - Half line el.svg | Minh họa hình học của một tia
 videos:
   - t86tXtdnmhc | Phân biệt điểm nằm giữa, tia trùng nhau và hai tia đối nhau.
   - sTUHbbYPMqA | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

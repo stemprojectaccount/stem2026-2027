@@ -3,6 +3,10 @@ id: toan-6-1-lesson-13
 title: Tập hợp các số nguyên
 images:
   - NumberLineIntegers.svg | Trục số với số 0, các số nguyên âm bên trái và số nguyên dương bên phải.
+  - Number-line.svg | Trục số nguyên từ âm 9 đến 9
+  - Integers-line.svg | Trục số nguyên có dấu cộng và trừ
+  - Thermometer Celsius.png | Nhiệt kế chia vạch theo độ C
+  - Celsius original thermometer.png | Hình vẽ nhiệt kế độ C cổ điển
 videos:
   - 5Ac5DPmQ7rA | Nhận biết số nguyên âm, số nguyên dương và cách so sánh trên trục số.
   - S9KBelsHp9A | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

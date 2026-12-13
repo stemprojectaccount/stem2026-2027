@@ -4,6 +4,9 @@ title: Phép nhân số nguyên
 images:
   - Number line.svg | Trục số có các điểm biểu diễn số nguyên dùng trong phép nhân.
   - February-March 2011 FrontLines Photo Contest Top Entry (5856806294).jpg | Học sinh đang học toán và làm bài tập về phép nhân số nguyên.
+  - Multiplication of Positive and Negative Numbers.svg | Trục số minh hoạ phép nhân số nguyên
+  - Multiplication chart.svg | Đồ thị minh hoạ tích hai số
+  - Multiplication by 6 to 10 mnemonic.svg | Hình bàn tay minh hoạ phép nhân
 videos:
   - eS3gwJAe_hA | Ôn quy tắc dấu khi nhân số nguyên và tính chất của phép nhân.
   - jBU7rGyDgHQ | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

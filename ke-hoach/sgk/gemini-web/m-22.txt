@@ -1,25 +1,25 @@
-khtn-6-1-lesson-1 | Khoa học tự nhiên 6 | Giới thiệu về Khoa học tự nhiên | Chương I. Mở đầu về khoa học tự nhiên
-khtn-6-1-lesson-2 | Khoa học tự nhiên 6 | An toàn trong phòng thực hành | Chương I. Mở đầu về khoa học tự nhiên
-khtn-6-1-lesson-3 | Khoa học tự nhiên 6 | Sử dụng kính lúp | Chương I. Mở đầu về khoa học tự nhiên
-khtn-6-1-lesson-4 | Khoa học tự nhiên 6 | Sử dụng kính hiển vi quang học | Chương I. Mở đầu về khoa học tự nhiên
-khtn-6-1-lesson-5 | Khoa học tự nhiên 6 | Đo chiều dài | Chương I. Mở đầu về khoa học tự nhiên
-khtn-6-1-lesson-6 | Khoa học tự nhiên 6 | Đo khối lượng | Chương I. Mở đầu về khoa học tự nhiên
-khtn-6-1-lesson-7 | Khoa học tự nhiên 6 | Đo thời gian | Chương I. Mở đầu về khoa học tự nhiên
-khtn-6-1-lesson-8 | Khoa học tự nhiên 6 | Đo nhiệt độ | Chương I. Mở đầu về khoa học tự nhiên
-khtn-6-1-lesson-9 | Khoa học tự nhiên 6 | Sự đa dạng của chất | Chương II. Chất quanh ta
-khtn-6-1-lesson-10 | Khoa học tự nhiên 6 | Các thể của chất và sự chuyển thể | Chương II. Chất quanh ta
-khtn-6-1-lesson-11 | Khoa học tự nhiên 6 | Oxygen. Không khí | Chương II. Chất quanh ta
-khtn-6-1-lesson-12 | Khoa học tự nhiên 6 | Một số vật liệu | Chương III. Một số vật liệu, nguyên liệu, nhiên liệu, lương thực – thực phẩm thông dụng
-khtn-6-1-lesson-13 | Khoa học tự nhiên 6 | Một số nguyên liệu | Chương III. Một số vật liệu, nguyên liệu, nhiên liệu, lương thực – thực phẩm thông dụng
-khtn-6-1-lesson-14 | Khoa học tự nhiên 6 | Một số nhiên liệu | Chương III. Một số vật liệu, nguyên liệu, nhiên liệu, lương thực – thực phẩm thông dụng
-khtn-6-1-lesson-15 | Khoa học tự nhiên 6 | Một số lương thực, thực phẩm | Chương III. Một số vật liệu, nguyên liệu, nhiên liệu, lương thực – thực phẩm thông dụng
-khtn-6-1-lesson-16 | Khoa học tự nhiên 6 | Hỗn hợp các chất | Chương IV. Hỗn hợp. Tách chất ra khỏi hỗn hợp
-khtn-6-1-lesson-17 | Khoa học tự nhiên 6 | Tách chất khỏi hỗn hợp | Chương IV. Hỗn hợp. Tách chất ra khỏi hỗn hợp
-khtn-6-1-lesson-18 | Khoa học tự nhiên 6 | Tế bào – Đơn vị cơ bản của sự sống | Chương V. Tế bào
-khtn-6-1-lesson-19 | Khoa học tự nhiên 6 | Cấu tạo và chức năng các thành phần của tế bào | Chương V. Tế bào
-khtn-6-1-lesson-20 | Khoa học tự nhiên 6 | Sự lớn lên và sinh sản của tế bào | Chương V. Tế bào
-khtn-6-1-lesson-21 | Khoa học tự nhiên 6 | Thực hành: Quan sát và phân biệt một số loại tế bào | Chương V. Tế bào
-khtn-6-1-lesson-22 | Khoa học tự nhiên 6 | Cơ thể sinh vật | Chương VI. Từ tế bào đến cơ thể
-khtn-6-2-lesson-23 | Khoa học tự nhiên 6 | Tổ chức cơ thể đa bào | Chương VI. Từ tế bào đến cơ thể
-khtn-6-2-lesson-24 | Khoa học tự nhiên 6 | Thực hành: Quan sát và mô tả cơ thể đơn bào, cơ thể đa bào | Chương VI. Từ tế bào đến cơ thể
-khtn-6-2-lesson-25 | Khoa học tự nhiên 6 | Hệ thống phân loại sinh vật | Chương VII. Đa dạng thế giới sống
+gdcd-6-1-lesson-6 | Giáo dục công dân 6 | Tự nhận thức bản thân |  | gợi ý: child mirror reflection; self portrait drawing
+gdcd-6-2-lesson-7 | Giáo dục công dân 6 | Ứng phó với tình huống nguy hiểm |  | gợi ý: fire evacuation drill; lightning storm night
+gdcd-6-2-lesson-8 | Giáo dục công dân 6 | Tiết kiệm |  | gợi ý: piggy bank coins; dripping water tap
+gdcd-6-2-lesson-9 | Giáo dục công dân 6 | Công dân nước Cộng hoà xã hội chủ nghĩa Việt Nam |  | gợi ý: Vietnamese passport; Vietnam flag street
+gdcd-6-2-lesson-10 | Giáo dục công dân 6 | Quyền và nghĩa vụ cơ bản của công dân |  | gợi ý: ballot box voting; National Assembly Vietnam
+gdcd-6-2-lesson-11 | Giáo dục công dân 6 | Quyền cơ bản của trẻ em |  | gợi ý: child vaccination; children playing football
+gdcd-6-2-lesson-12 | Giáo dục công dân 6 | Thực hiện quyền trẻ em |  | gợi ý: Vietnamese school children; children's drawing
+gdcd-7-1-lesson-1 | Giáo dục công dân 7 | Tự hào về truyền thống quê hương |  | gợi ý: Quan ho singers; Bat Trang pottery
+gdcd-7-1-lesson-2 | Giáo dục công dân 7 | Quan tâm, cảm thông và chia sẻ |  | gợi ý: children hugging; volunteers helping elderly
+gdcd-7-1-lesson-3 | Giáo dục công dân 7 | Học tập tự giác, tích cực |  | gợi ý: student studying desk; children reading library
+gdcd-7-1-lesson-4 | Giáo dục công dân 7 | Giữ chữ tín |  | gợi ý: keeping promises; trust and honesty
+gdcd-7-1-lesson-5 | Giáo dục công dân 7 | Bảo tồn di sản văn hoá |  | gợi ý: bảo tồn di sản văn hóa; di tích lịch sử Việt Nam
+gdcd-7-2-lesson-6 | Giáo dục công dân 7 | Ứng phó với tâm lí căng thẳng |  | gợi ý: teen stress illustration; calm breathing student
+gdcd-7-2-lesson-7 | Giáo dục công dân 7 | Phòng, chống bạo lực học đường |  | gợi ý: school bullying prevention; anti-bullying classroom poster
+gdcd-7-2-lesson-8 | Giáo dục công dân 7 | Quản lí tiền |  | gợi ý: money management for students; pocket money budgeting
+gdcd-7-2-lesson-9 | Giáo dục công dân 7 | Phòng, chống tệ nạn xã hội |  | gợi ý: social evils prevention; anti social evils education
+gdcd-7-2-lesson-10 | Giáo dục công dân 7 | Quyền và nghĩa vụ của công dân trong gia đình |  | gợi ý: family responsibilities; Vietnamese family
+gdcd-8-1-lesson-1 | Giáo dục công dân 8 | Tự hào về truyền thống dân tộc Việt Nam |  | gợi ý: water puppetry Vietnam; Quan ho singing
+gdcd-8-1-lesson-2 | Giáo dục công dân 8 | Tôn trọng sự đa dạng của các dân tộc |  | gợi ý: Songkran water festival; kimono traditional dress
+gdcd-8-1-lesson-3 | Giáo dục công dân 8 | Lao động cần cù, sáng tạo |  | gợi ý: rice transplanting Vietnam; drip irrigation system
+gdcd-8-1-lesson-4 | Giáo dục công dân 8 | Bảo vệ lẽ phải |  | gợi ý: Lady Justice statue; balance scale
+gdcd-8-1-lesson-5 | Giáo dục công dân 8 | Bảo vệ môi trường và tài nguyên thiên nhiên |  | gợi ý: recycling bins sorting; plastic pollution river
+gdcd-8-2-lesson-6 | Giáo dục công dân 8 | Xác định mục tiêu cá nhân |  | gợi ý: weekly planner notebook; goal checklist
+gdcd-8-2-lesson-7 | Giáo dục công dân 8 | Phòng, chống bạo lực gia đình |  | gợi ý: domestic violence awareness ribbon; family dinner together
+gdcd-8-2-lesson-8 | Giáo dục công dân 8 | Lập kế hoạch chi tiêu |  | gợi ý: Vietnamese banknotes; piggy bank coins

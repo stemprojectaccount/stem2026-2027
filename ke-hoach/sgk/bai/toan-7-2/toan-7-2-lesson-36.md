@@ -4,6 +4,9 @@ title: Hình hộp chữ nhật và hình lập phương
 images:
   - Rectangular parallelepiped.svg | Dò cạnh AA₁, đường chéo mặt AC và đường chéo hình hộp AC₁ trên hình có ghi tên đỉnh.
   - Rectangular prism.svg | Ba mặt nhìn thấy được tô ba màu. Các nét đứt biểu diễn cạnh khuất.
+  - Cuboid simple.svg | Hình vẽ khung một hình hộp chữ nhật
+  - Cuboid 01.svg | Hình hộp chữ nhật thể hiện các cạnh
+  - Cube simple.svg | Hình vẽ đơn giản một hình lập phương
 videos:
   - KjTq2mOwQNk | Nhận dạng các yếu tố của hình hộp và lựa chọn công thức diện tích, thể tích.
   - _pK9Drb6XJA | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

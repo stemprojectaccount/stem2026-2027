@@ -3,6 +3,10 @@ id: toan-6-2-lesson-31
 title: Một số bài toán về tỉ số và tỉ số phần trăm
 images:
   - 25 percent.svg | Một phần tư hình được tô màu, tương ứng 25 phần trăm.
+  - Square Pie Chart - Waffle Chart.jpg | Lưới ô vuông biểu diễn phần trăm
+  - World population percentage pie chart.png | Biểu đồ hình quạt ghi số phần trăm
+  - 30% discount on all bags sign, Siemes Shuh Center (2018).jpg | Biển thông báo giảm giá 30 phần trăm
+  - Kruidvat 25 percent discount on toys sign, Oude Pekela (2019) 02.jpg | Biển khuyến mãi giảm giá 25 phần trăm
 videos:
   - 8Fw8gTsJPCw | Hướng dẫn cách tính tỉ số phần trăm và tìm đại lượng ban đầu.
   - y-GaYSSFH54 | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

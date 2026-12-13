@@ -7,6 +7,7 @@ images:
   - Igloo block angle.png | Hình ảnh minh họa việc rút gọn phân thức đại số trong bài toán hình học.
   - Classroom, blackboard, education, tableau, math, girls, man, braid Fortepan 2493.jpg | Học sinh thảo luận và viết các biểu thức toán học lên bảng trong lớp học.
   - Math student IMIT PetrSU 2021.jpg | Học sinh đang chăm chú theo dõi bài giảng toán học của giáo viên trên lớp.
+  - FractionStrips.PNG | Các thanh minh họa phân số bằng nhau
 videos:
   - yB9vvZNonIs | Bài giảng cùng bài trên YouTube.
   - 63xOnCBMm2Q | Bài giảng trên kênh VietJack Tiểu học & THCS.

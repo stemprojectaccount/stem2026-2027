@@ -1,25 +1,25 @@
-toan-8-2-lesson-36 | Toán 8 | Các trường hợp đồng dạng của hai tam giác vuông | Chương IX. Tam giác đồng dạng | gợi ý: right angle triangles, similar geometric shapes
-toan-8-2-lesson-39 | Toán 8 | Hình chóp tứ giác đều | Chương X. Một số hình khối trong thực tiễn | gợi ý: square pyramid model; geometric pyramid object
-toan-8-2-item-034 | Toán 8 | Ứng dụng định lí Thalès, định lí Pythagore và tam giác đồng dạng để đo chiều cao, khoảng cách | Hoạt động thực hành trải nghiệm | gợi ý: measuring tree height using shadow; using triangle similarity outdoors
-toan-8-2-item-035 | Toán 8 | Thực hành tính toán trên phân thức đại số và vẽ đồ thị hàm số với phần mềm GeoGebra | Hoạt động thực hành trải nghiệm | gợi ý: geogebra software graph; algebra calculation screen
-toan-9-1-lesson-2 | Toán 9 | Giải hệ hai phương trình bậc nhất hai ẩn | Chương I. Phương trình và hệ hai phương trình bậc nhất hai ẩn | gợi ý: math lesson, two linear equations
-toan-9-1-lesson-3 | Toán 9 | Giải bài toán bằng cách lập hệ phương trình | Chương I. Phương trình và hệ hai phương trình bậc nhất hai ẩn | gợi ý: math students solving equations; writing word problems
-toan-9-1-lesson-4 | Toán 9 | Phương trình quy về phương trình bậc nhất một ẩn | Chương II. Phương trình và bất phương trình bậc nhất một ẩn | gợi ý: solving equation online. algebra student math class
-toan-9-1-lesson-6 | Toán 9 | Bất phương trình bậc nhất một ẩn | Chương II. Phương trình và bất phương trình bậc nhất một ẩn | gợi ý: inequality number line; math classroom basic
-toan-9-1-lesson-7 | Toán 9 | Căn bậc hai và căn thức bậc hai | Chương III. Căn bậc hai và căn bậc ba | gợi ý: square root symbol; math student studying
-toan-9-1-lesson-8 | Toán 9 | Khai căn bậc hai với phép nhân và phép chia | Chương III. Căn bậc hai và căn bậc ba | gợi ý: multiplication and division square roots; math calculation board
-toan-9-1-lesson-9 | Toán 9 | Biến đổi đơn giản và rút gọn biểu thức chứa căn thức bậc hai | Chương III. Căn bậc hai và căn bậc ba | gợi ý: square root math; simplifying radical expressions
-toan-9-1-lesson-11 | Toán 9 | Tỉ số lượng giác của góc nhọn | Chương IV. Hệ thức lượng trong tam giác vuông | gợi ý: right triangle math; student studying geometry
-toan-9-1-lesson-13 | Toán 9 | Mở đầu về đường tròn | Chương V. Đường tròn | gợi ý: circle geometry; drawing compass math
-toan-9-2-lesson-22 | Toán 9 | Bảng tần số và biểu đồ tần số | Chương VII. Tần số và tần số tương đối | gợi ý: frequency table; bar chart math
-toan-9-2-lesson-23 | Toán 9 | Bảng tần số tương đối và biểu đồ tần số tương đối | Chương VII. Tần số và tần số tương đối | gợi ý: relative frequency table; percentage bar chart
-toan-9-2-lesson-27 | Toán 9 | Góc nội tiếp | Chương IX. Đường tròn ngoại tiếp và đường tròn nội tiếp | gợi ý: central angle inscribed angle; circle geometry math
-toan-9-2-lesson-30 | Toán 9 | Đa giác đều | Chương IX. Đường tròn ngoại tiếp và đường tròn nội tiếp | gợi ý: regular polygon geometry; geometric shape angles
-khtn-8-1-lesson-9 | Khoa học tự nhiên 8 | Base. Thang pH | Chương II. Một số hợp chất thông dụng | gợi ý: chemistry lab base scale; measuring pH liquid
-khtn-8-1-lesson-10 | Khoa học tự nhiên 8 | Oxide | Chương II. Một số hợp chất thông dụng | gợi ý: chemical laboratory bottles; chemistry experiment test tubes
-khtn-8-1-lesson-13 | Khoa học tự nhiên 8 | Khối lượng riêng | Chương III. Khối lượng riêng và áp suất | gợi ý: metal cube, measuring cylinder scale
-khtn-8-1-lesson-16 | Khoa học tự nhiên 8 | Áp suất chất lỏng. Áp suất khí quyển | Chương III. Khối lượng riêng và áp suất | gợi ý: underwater submarine; atmospheric pressure mountain
-khtn-8-1-lesson-17 | Khoa học tự nhiên 8 | Lực đẩy Archimedes | Chương III. Khối lượng riêng và áp suất | gợi ý: submerged block in water; spring balance measuring weight
-khtn-8-1-lesson-18 | Khoa học tự nhiên 8 | Tác dụng làm quay của lực. Moment lực | Chương IV. Tác dụng làm quay của lực | gợi ý: opening door, wrench turning nut
-khtn-8-2-lesson-20 | Khoa học tự nhiên 8 | Hiện tượng nhiễm điện do cọ xát | Chương V. Điện | gợi ý: glass rod rubbed with silk; plastic ruler rubbed with hair
-khtn-8-2-lesson-21 | Khoa học tự nhiên 8 | Dòng điện, nguồn điện | Chương V. Điện | gợi ý: electrical current, battery and wire
+toan-6-2-lesson-34 | Toán 6 | Đoạn thẳng. Độ dài đoạn thẳng | Chương VIII. Những hình hình học cơ bản
+toan-6-2-lesson-37 | Toán 6 | Số đo góc | Chương VIII. Những hình hình học cơ bản
+toan-6-2-lesson-38 | Toán 6 | Dữ liệu và thu thập dữ liệu | Chương IX. Dữ liệu và xác suất thực nghiệm
+toan-6-2-lesson-40 | Toán 6 | Biểu đồ cột | Chương IX. Dữ liệu và xác suất thực nghiệm
+toan-6-2-lesson-41 | Toán 6 | Biểu đồ cột kép | Chương IX. Dữ liệu và xác suất thực nghiệm
+toan-7-1-lesson-1 | Toán 7 | Tập hợp các số hữu tỉ | Chương I. Số hữu tỉ
+toan-7-1-lesson-2 | Toán 7 | Cộng, trừ, nhân, chia số hữu tỉ | Chương I. Số hữu tỉ
+toan-7-1-lesson-5 | Toán 7 | Làm quen với số thập phân vô hạn tuần hoàn | Chương II. Số thực
+toan-7-1-lesson-10 | Toán 7 | Tiên đề Euclid. Tính chất của hai đường thẳng song song | Chương III. Góc và đường thẳng song song
+toan-7-1-lesson-11 | Toán 7 | Định lí và chứng minh định lí | Chương III. Góc và đường thẳng song song
+toan-7-1-lesson-12 | Toán 7 | Tổng các góc trong một tam giác | Chương IV. Tam giác bằng nhau
+toan-7-1-lesson-15 | Toán 7 | Các trường hợp bằng nhau của tam giác vuông | Chương IV. Tam giác bằng nhau
+toan-7-1-lesson-16 | Toán 7 | Tam giác cân. Đường trung trực của đoạn thẳng | Chương IV. Tam giác bằng nhau
+toan-7-1-lesson-18 | Toán 7 | Biểu đồ hình quạt tròn | Chương V. Thu thập và biểu diễn dữ liệu
+toan-7-1-lesson-19 | Toán 7 | Biểu đồ đoạn thẳng | Chương V. Thu thập và biểu diễn dữ liệu
+toan-7-2-lesson-20 | Toán 7 | Tỉ lệ thức | Chương VI. Tỉ lệ thức và đại lượng tỉ lệ
+toan-7-2-lesson-37 | Toán 7 | Hình lăng trụ đứng tam giác và hình lăng trụ đứng tứ giác | Chương X. Một số hình khối trong thực tiễn
+toan-7-2-item-031 | Toán 7 | Luyện tập | Chương X. Một số hình khối trong thực tiễn
+toan-7-2-item-034 | Toán 7 | Vòng quay may mắn | Hoạt động thực hành trải nghiệm
+toan-8-1-lesson-9 | Toán 8 | Phân tích đa thức thành nhân tử | Chương II. Hằng đẳng thức đáng nhớ và ứng dụng
+toan-8-1-lesson-10 | Toán 8 | Tứ giác | Chương III. Tứ giác
+toan-8-1-lesson-13 | Toán 8 | Hình chữ nhật | Chương III. Tứ giác
+toan-8-1-lesson-15 | Toán 8 | Định lí Thalès trong tam giác | Chương IV. Định lí thalès
+toan-8-2-lesson-24 | Toán 8 | Phép nhân và phép chia phân thức đại số | Chương VI. Phân thức đại số | gợi ý: multiplication of fractions; division of algebraic fractions
+toan-6-1-item-036 | Toán 6 | Tấm thiệp và phòng học của em | Hoạt động thực hành trải nghiệm

@@ -3,6 +3,10 @@ id: toan-6-1-lesson-1
 title: Tập hợp
 images:
   - Example of a set.svg | Các hình đa giác được gom trong một tập hợp; mỗi hình là một phần tử.
+  - Venn Diagram of sets (P,Q).jpg | Biểu đồ Ven của hai tập hợp
+  - Symmetrical 5-set Venn diagram.svg | Biểu đồ Ven năm tập hợp đối xứng
+  - Venn1010.svg | Biểu đồ Ven minh hoạ tập hợp
+  - Venn0110.svg | Biểu đồ Ven hai vòng tròn giao nhau
 videos:
   - QFU-Lw451Fw | Giải thích phần tử và hai cách mô tả tập hợp.
   - gUtIhlCluwI | Bài giảng trên kênh VietJack Tiểu học & THCS.

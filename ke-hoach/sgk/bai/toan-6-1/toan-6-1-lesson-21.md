@@ -3,6 +3,11 @@ id: toan-6-1-lesson-21
 title: Hình có trục đối xứng
 images:
   - Reflection symmetry.svg | Hai chữ F màu xanh lá đối xứng qua trục thẳng đứng ở giữa, giống như ảnh phản chiếu qua gương.
+  - Mirror Reflection Symmetry Exhibit.jpg | Gương phản chiếu tạo hình đối xứng trục
+  - Quadrilateral symmetries.svg | Các trục đối xứng của hình tứ giác
+  - Symmetries of square.svg | Các trục đối xứng của hình vuông
+  - SnowflakeSymmetry.jpg | Bông tuyết minh hoạ các trục đối xứng
+  - The great eggfly butterfly.jpg | Con bướm có đôi cánh đối xứng trục
 videos:
   - BoniQ8bEzk4 | Nhận biết trục đối xứng trong các hình phẳng quen thuộc.
   - H1VIzN44tjg | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

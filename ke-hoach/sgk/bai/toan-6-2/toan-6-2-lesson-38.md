@@ -3,6 +3,8 @@ id: toan-6-2-lesson-38
 title: Dữ liệu và thu thập dữ liệu
 images:
   - Daten sammeln.png | Hình minh họa việc thu thập và tập hợp nhiều nguồn thông tin.
+  - Tally marks.svg | Các vạch kiểm đếm từ một đến năm
+  - 8219561 survey.svg | Biểu tượng bảng kẹp phiếu khảo sát
 videos:
   - JCawJRSCZqY | Kiến thức nền về kiểu dữ liệu, cách thu thập và kiểm tra tính hợp lí.
   - pblLELgg8p8 | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

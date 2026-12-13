@@ -3,6 +3,7 @@ id: toan-6-2-lesson-35
 title: Trung điểm của đoạn thẳng
 images:
   - Midpoint.svg | Điểm M nằm giữa A và B và chia đoạn AB thành hai đoạn có độ dài bằng nhau.
+  - Perpendicular bisector construction step 4.svg | Dựng trung điểm của đoạn thẳng AB
 videos:
   - FtVG_MJofKM | Hướng dẫn nhận biết, xác định và tính độ dài liên quan đến trung điểm.
   - s2E2RGy1Tlo | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

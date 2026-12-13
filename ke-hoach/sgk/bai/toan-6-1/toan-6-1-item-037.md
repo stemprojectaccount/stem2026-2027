@@ -3,6 +3,9 @@ id: toan-6-1-item-037
 title: Vẽ hình đơn giản với phần mềm GeoGebra
 images:
   - GeogebraScreenshot.png | Một giao diện GeoGebra có vùng vẽ, thanh công cụ và vùng hiển thị các đối tượng toán học.
+  - GeoGebra icon wiki.png | Biểu tượng của phần mềm toán học GeoGebra
+  - GeoGebra Screenshot (6.0.528.0).png | Ảnh chụp giao diện phần mềm GeoGebra
+  - Geogebra software.png | Hình tam giác vẽ bằng phần mềm GeoGebra
 videos:
   - JKyGeerbJL8 | Hướng dẫn thực hành vẽ các hình đơn giản trên GeoGebra.
 sources:

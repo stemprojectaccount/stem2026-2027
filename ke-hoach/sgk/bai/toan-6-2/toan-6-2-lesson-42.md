@@ -3,6 +3,9 @@ id: toan-6-2-lesson-42
 title: Kết quả có thể và sự kiện trong trò chơi, thí nghiệm
 images:
   - Dice 1-6.svg | Sáu mặt của một xúc xắc thông thường, minh họa các kết quả có thể của một lần gieo trong thí nghiệm toán học.
+  - Dice.jpg | Các viên xúc xắc với các mặt chấm
+  - Dice-prob-1.svg | Minh họa kết quả khi gieo xúc xắc
+  - Dice Distribution (bar).svg | Biểu đồ phân bố tổng hai xúc xắc
 videos:
   - emwqHKMjPEw | Hướng dẫn liệt kê kết quả có thể và xác định sự kiện có xảy ra hay không.
   - Y2gulIwgRnQ | Bài giảng trên kênh VietJack Tiểu học & THCS.

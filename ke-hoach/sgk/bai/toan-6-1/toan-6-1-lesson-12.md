@@ -3,6 +3,8 @@ id: toan-6-1-lesson-12
 title: Bội chung. Bội chung nhỏ nhất
 images:
   - Least common multiple chart.svg | Bảng BCNN của các cặp số từ 1 đến 20; tìm ô giao của hàng và cột.
+  - Lcm.png | Biểu đồ Ven tìm bội chung nhỏ nhất
+  - Symmetrical 5-set Venn diagram LCM 2 3 4 5 7.svg | Biểu đồ Ven bội chung nhỏ nhất
 videos:
   - DvWTK48e7Hw | Luyện tìm BCNN và quy đồng mẫu số.
   - iOfV-J1K5rk | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

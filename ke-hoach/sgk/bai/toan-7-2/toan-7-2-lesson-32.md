@@ -3,6 +3,7 @@ id: toan-7-2-lesson-32
 title: Quan hệ giữa đường vuông góc và đường xiên
 images:
   - Perpendicular Bisector.svg | Từ đỉnh phía trên đến đường thẳng AB, đoạn đỏ vuông góc ngắn hơn mỗi đoạn xiên nét đứt.
+  - Distance from a point to a line.svg | Đường vuông góc từ điểm đến đường thẳng
 videos:
   - jjWEiFDip4A | Xác định chân đường vuông góc và khoảng cách từ điểm đến đường thẳng.
   - F8b9Ki6P1BY | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

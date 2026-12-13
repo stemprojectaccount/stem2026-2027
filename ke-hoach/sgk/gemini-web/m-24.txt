@@ -1,25 +1,25 @@
-khtn-6-2-lesson-51 | Khoa học tự nhiên 6 | Tiết kiệm năng lượng | Chương IX. Năng lượng
-khtn-6-2-lesson-52 | Khoa học tự nhiên 6 | Chuyển động nhìn thấy của Mặt Trời. Thiên thể | Chương X. Trái đất và bầu trời
-khtn-6-2-lesson-53 | Khoa học tự nhiên 6 | Mặt Trăng | Chương X. Trái đất và bầu trời
-khtn-6-2-lesson-54 | Khoa học tự nhiên 6 | Hệ Mặt Trời | Chương X. Trái đất và bầu trời
-khtn-6-2-lesson-55 | Khoa học tự nhiên 6 | Ngân Hà | Chương X. Trái đất và bầu trời
-khtn-7-1-lesson-1 | Khoa học tự nhiên 7 | Phương pháp và kĩ năng học tập môn Khoa học tự nhiên | 
-khtn-7-1-lesson-2 | Khoa học tự nhiên 7 | Nguyên tử | Chương I. Nguyên tử sơ lược về bảng tuần hoàn các nguyên tố hoá học
-khtn-7-1-lesson-3 | Khoa học tự nhiên 7 | Nguyên tố hoá học | Chương I. Nguyên tử sơ lược về bảng tuần hoàn các nguyên tố hoá học
-khtn-7-1-lesson-4 | Khoa học tự nhiên 7 | Sơ lược về bảng tuần hoàn các nguyên tố hoá học | Chương I. Nguyên tử sơ lược về bảng tuần hoàn các nguyên tố hoá học
-khtn-7-1-lesson-5 | Khoa học tự nhiên 7 | Phân tử – Đơn chất – Hợp chất | Chương II. Phân tử • liên kết hoá học
-khtn-7-1-lesson-6 | Khoa học tự nhiên 7 | Giới thiệu về liên kết hoá học | Chương II. Phân tử • liên kết hoá học
-khtn-7-1-lesson-7 | Khoa học tự nhiên 7 | Hoá trị và công thức hoá học | Chương II. Phân tử • liên kết hoá học
-khtn-7-1-lesson-8 | Khoa học tự nhiên 7 | Tốc độ chuyển động | Chương III. Tốc độ
-khtn-7-1-lesson-9 | Khoa học tự nhiên 7 | Đo tốc độ | Chương III. Tốc độ
-khtn-7-1-lesson-10 | Khoa học tự nhiên 7 | Đồ thị quãng đường – thời gian | Chương III. Tốc độ
-khtn-7-1-lesson-11 | Khoa học tự nhiên 7 | Thảo luận về ảnh hưởng của tốc độ trong an toàn giao thông | Chương III. Tốc độ
-khtn-7-1-lesson-12 | Khoa học tự nhiên 7 | Sóng âm | Chương IV. Âm thanh
-khtn-7-1-lesson-13 | Khoa học tự nhiên 7 | Độ to và độ cao của âm | Chương IV. Âm thanh
-khtn-7-1-lesson-14 | Khoa học tự nhiên 7 | Phản xạ âm, chống ô nhiễm tiếng ồn | Chương IV. Âm thanh
-khtn-7-1-lesson-15 | Khoa học tự nhiên 7 | Năng lượng ánh sáng. Tia sáng, vùng tối | Chương V. Ánh sáng
-khtn-7-1-lesson-16 | Khoa học tự nhiên 7 | Sự phản xạ ánh sáng | Chương V. Ánh sáng
-khtn-7-1-lesson-17 | Khoa học tự nhiên 7 | Ảnh của vật qua gương phẳng | Chương V. Ánh sáng
-khtn-7-1-lesson-18 | Khoa học tự nhiên 7 | Nam châm | Chương VI. Từ
-khtn-7-1-lesson-19 | Khoa học tự nhiên 7 | Từ trường | Chương VI. Từ
-khtn-7-1-lesson-20 | Khoa học tự nhiên 7 | Chế tạo nam châm điện đơn giản | Chương VI. Từ
+khtn-6-1-lesson-13 | Khoa học tự nhiên 6 | Một số nguyên liệu | Chương III. Một số vật liệu, nguyên liệu, nhiên liệu, lương thực – thực phẩm thông dụng
+khtn-6-1-lesson-14 | Khoa học tự nhiên 6 | Một số nhiên liệu | Chương III. Một số vật liệu, nguyên liệu, nhiên liệu, lương thực – thực phẩm thông dụng
+khtn-6-1-lesson-15 | Khoa học tự nhiên 6 | Một số lương thực, thực phẩm | Chương III. Một số vật liệu, nguyên liệu, nhiên liệu, lương thực – thực phẩm thông dụng
+khtn-6-1-lesson-16 | Khoa học tự nhiên 6 | Hỗn hợp các chất | Chương IV. Hỗn hợp. Tách chất ra khỏi hỗn hợp
+khtn-6-1-lesson-17 | Khoa học tự nhiên 6 | Tách chất khỏi hỗn hợp | Chương IV. Hỗn hợp. Tách chất ra khỏi hỗn hợp
+khtn-6-1-lesson-18 | Khoa học tự nhiên 6 | Tế bào – Đơn vị cơ bản của sự sống | Chương V. Tế bào
+khtn-6-1-lesson-19 | Khoa học tự nhiên 6 | Cấu tạo và chức năng các thành phần của tế bào | Chương V. Tế bào
+khtn-6-1-lesson-20 | Khoa học tự nhiên 6 | Sự lớn lên và sinh sản của tế bào | Chương V. Tế bào
+khtn-6-1-lesson-21 | Khoa học tự nhiên 6 | Thực hành: Quan sát và phân biệt một số loại tế bào | Chương V. Tế bào
+khtn-6-1-lesson-22 | Khoa học tự nhiên 6 | Cơ thể sinh vật | Chương VI. Từ tế bào đến cơ thể
+khtn-6-2-lesson-23 | Khoa học tự nhiên 6 | Tổ chức cơ thể đa bào | Chương VI. Từ tế bào đến cơ thể
+khtn-6-2-lesson-24 | Khoa học tự nhiên 6 | Thực hành: Quan sát và mô tả cơ thể đơn bào, cơ thể đa bào | Chương VI. Từ tế bào đến cơ thể
+khtn-6-2-lesson-25 | Khoa học tự nhiên 6 | Hệ thống phân loại sinh vật | Chương VII. Đa dạng thế giới sống
+khtn-6-2-lesson-26 | Khoa học tự nhiên 6 | Khoá lưỡng phân | Chương VII. Đa dạng thế giới sống
+khtn-6-2-lesson-27 | Khoa học tự nhiên 6 | Vi khuẩn | Chương VII. Đa dạng thế giới sống
+khtn-6-2-lesson-28 | Khoa học tự nhiên 6 | Thực hành: Làm sữa chua và quan sát vi khuẩn | Chương VII. Đa dạng thế giới sống
+khtn-6-2-lesson-29 | Khoa học tự nhiên 6 | Virus | Chương VII. Đa dạng thế giới sống
+khtn-6-2-lesson-30 | Khoa học tự nhiên 6 | Nguyên sinh vật | Chương VII. Đa dạng thế giới sống
+khtn-6-2-lesson-31 | Khoa học tự nhiên 6 | Thực hành: Quan sát nguyên sinh vật | Chương VII. Đa dạng thế giới sống
+khtn-6-2-lesson-32 | Khoa học tự nhiên 6 | Nấm | Chương VII. Đa dạng thế giới sống
+khtn-6-2-lesson-33 | Khoa học tự nhiên 6 | Thực hành: Quan sát các loại nấm | Chương VII. Đa dạng thế giới sống
+khtn-6-2-lesson-34 | Khoa học tự nhiên 6 | Thực vật | Chương VII. Đa dạng thế giới sống
+khtn-6-2-lesson-35 | Khoa học tự nhiên 6 | Thực hành: Quan sát và phân biệt một số nhóm thực vật | Chương VII. Đa dạng thế giới sống
+khtn-6-2-lesson-36 | Khoa học tự nhiên 6 | Động vật | Chương VII. Đa dạng thế giới sống
+khtn-6-2-lesson-37 | Khoa học tự nhiên 6 | Thực hành: Quan sát và nhận biết một số nhóm động vật ngoài thiên nhiên | Chương VII. Đa dạng thế giới sống

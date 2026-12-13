@@ -3,6 +3,9 @@ id: toan-7-1-item-035
 title: Dân số và cơ cấu dân số Việt Nam
 images:
   - Historical population of Vietnam.svg | Đường biểu diễn dài hạn đến năm 2023 giúp quan sát xu hướng. Khi lập bảng 2011–2020, hãy lấy số cụ thể từ cùng một nguồn thống kê.
+  - Vietnam population pyramid 01.04.2019.png | Tháp dân số Việt Nam năm 2019
+  - Population pyramid of Vietnam 2016.png | Tháp dân số Việt Nam năm 2016
+  - Vietnam population.svg | Biểu đồ tăng trưởng dân số Việt Nam
 videos:
   - 6adwTMSGYKk | Bài giảng trên kênh VietJack Tiểu học & THCS.
 sources:

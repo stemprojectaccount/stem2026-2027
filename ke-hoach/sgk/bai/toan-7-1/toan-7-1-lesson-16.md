@@ -3,6 +3,8 @@ id: toan-7-1-lesson-16
 title: Tam giác cân. Đường trung trực của đoạn thẳng
 images:
   - Perpendicular Bisector.svg | Đường đỏ đi qua trung điểm và vuông góc với AB. Điểm phía trên đường đáy cách đều A và B.
+  - Isosceles triangle.svg | Hình vẽ một tam giác cân đơn giản
+  - Isosceles triangle external bisector el.svg | Tam giác cân có đường phân giác ngoài
 videos:
   - wZqzVZn6thc | Tìm mối liên hệ giữa tam giác cân và đường trung trực của đáy.
   - 50qPLI_k8uo | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

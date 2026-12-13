@@ -3,6 +3,8 @@ id: toan-6-1-lesson-14
 title: Phép cộng và phép trừ số nguyên
 images:
   - Number line with addition of -2 and 3.svg | Cộng -2 với 3 trên trục số: từ -2 đi sang phải 3 đơn vị đến 1.
+  - Addition of integers using Grothendieck construction.svg | Sơ đồ minh hoạ phép cộng số nguyên
+  - IntegerAddition.png | Hình minh hoạ cộng hai số nguyên
 videos:
   - 5kRbQiDTd6A | Giải thích phép cộng, trừ số nguyên và cách tính với dấu âm.
   - tw9FZ8BnaFs | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

@@ -7,6 +7,10 @@ images:
   - Cartesian-coordinate-system.svg | Mặt phẳng tọa độ gồm hai trục vuông góc giúp biểu diễn các cặp giá trị của hàm số.
   - Grasp of a Quadratic function.jpg | Đồ thị hàm số trên mặt phẳng tọa độ mô tả sự phụ thuộc giữa hai đại lượng.
   - Blue red school pencil, Hungarian Stationery Factory, Budapest 1963.jpg | Mua bút chì với giá nhất định giúp minh họa sự phụ thuộc giữa số tiền và số lượng.
+  - Cartesian-coordinate-system v2.svg | Hệ trục tọa độ đánh dấu các điểm
+  - FunctionMachine.svg | Sơ đồ máy hàm số nhận vào trả ra
+  - Funktion2.svg | Đồ thị hàm số trên mặt phẳng tọa độ
+  - Linear Function Graph Orthogonal.svg | Đồ thị hai hàm số bậc nhất cắt nhau
 videos:
   - WqkoDpgO2Qk | Bài giảng cùng bài trên YouTube.
   - Po1jmH4dEGc | Bài giảng trên kênh VietJack Tiểu học & THCS.

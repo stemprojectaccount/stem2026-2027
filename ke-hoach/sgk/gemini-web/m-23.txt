@@ -1,25 +1,25 @@
-khtn-6-2-lesson-26 | Khoa học tự nhiên 6 | Khoá lưỡng phân | Chương VII. Đa dạng thế giới sống
-khtn-6-2-lesson-27 | Khoa học tự nhiên 6 | Vi khuẩn | Chương VII. Đa dạng thế giới sống
-khtn-6-2-lesson-28 | Khoa học tự nhiên 6 | Thực hành: Làm sữa chua và quan sát vi khuẩn | Chương VII. Đa dạng thế giới sống
-khtn-6-2-lesson-29 | Khoa học tự nhiên 6 | Virus | Chương VII. Đa dạng thế giới sống
-khtn-6-2-lesson-30 | Khoa học tự nhiên 6 | Nguyên sinh vật | Chương VII. Đa dạng thế giới sống
-khtn-6-2-lesson-31 | Khoa học tự nhiên 6 | Thực hành: Quan sát nguyên sinh vật | Chương VII. Đa dạng thế giới sống
-khtn-6-2-lesson-32 | Khoa học tự nhiên 6 | Nấm | Chương VII. Đa dạng thế giới sống
-khtn-6-2-lesson-33 | Khoa học tự nhiên 6 | Thực hành: Quan sát các loại nấm | Chương VII. Đa dạng thế giới sống
-khtn-6-2-lesson-34 | Khoa học tự nhiên 6 | Thực vật | Chương VII. Đa dạng thế giới sống
-khtn-6-2-lesson-35 | Khoa học tự nhiên 6 | Thực hành: Quan sát và phân biệt một số nhóm thực vật | Chương VII. Đa dạng thế giới sống
-khtn-6-2-lesson-36 | Khoa học tự nhiên 6 | Động vật | Chương VII. Đa dạng thế giới sống
-khtn-6-2-lesson-37 | Khoa học tự nhiên 6 | Thực hành: Quan sát và nhận biết một số nhóm động vật ngoài thiên nhiên | Chương VII. Đa dạng thế giới sống
-khtn-6-2-lesson-38 | Khoa học tự nhiên 6 | Đa dạng sinh học | Chương VII. Đa dạng thế giới sống
-khtn-6-2-lesson-39 | Khoa học tự nhiên 6 | Tìm hiểu sinh vật ngoài thiên nhiên | Chương VII. Đa dạng thế giới sống
-khtn-6-2-lesson-40 | Khoa học tự nhiên 6 | Lực là gì? | Chương VIII. Lực trong đời sống
-khtn-6-2-lesson-41 | Khoa học tự nhiên 6 | Biểu diễn lực | Chương VIII. Lực trong đời sống
-khtn-6-2-lesson-42 | Khoa học tự nhiên 6 | Biến dạng của lò xo | Chương VIII. Lực trong đời sống
-khtn-6-2-lesson-43 | Khoa học tự nhiên 6 | Trọng lượng, lực hấp dẫn | Chương VIII. Lực trong đời sống
-khtn-6-2-lesson-44 | Khoa học tự nhiên 6 | Lực ma sát | Chương VIII. Lực trong đời sống
-khtn-6-2-lesson-45 | Khoa học tự nhiên 6 | Lực cản của nước | Chương VIII. Lực trong đời sống
-khtn-6-2-lesson-46 | Khoa học tự nhiên 6 | Năng lượng và sự truyền năng lượng | Chương IX. Năng lượng
-khtn-6-2-lesson-47 | Khoa học tự nhiên 6 | Một số dạng năng lượng | Chương IX. Năng lượng
-khtn-6-2-lesson-48 | Khoa học tự nhiên 6 | Sự chuyển hoá năng lượng | Chương IX. Năng lượng
-khtn-6-2-lesson-49 | Khoa học tự nhiên 6 | Năng lượng hao phí | Chương IX. Năng lượng
-khtn-6-2-lesson-50 | Khoa học tự nhiên 6 | Năng lượng tái tạo | Chương IX. Năng lượng
+gdcd-8-2-lesson-9 | Giáo dục công dân 8 | Phòng ngừa tai nạn vũ khí, cháy, nổ và các chất độc hại |  | gợi ý: unexploded ordnance Vietnam; fire extinguisher
+gdcd-8-2-lesson-10 | Giáo dục công dân 8 | Quyền và nghĩa vụ lao động của công dân |  | gợi ý: factory workers Vietnam; signing employment contract
+gdcd-9-1-lesson-1 | Giáo dục công dân 9 | Sống có lí tưởng |  | gợi ý: youth volunteers Vietnam; doctor examining child
+gdcd-9-1-lesson-2 | Giáo dục công dân 9 | Khoan dung |  | gợi ý: children friendship hug; reconciliation handshake
+gdcd-9-1-lesson-3 | Giáo dục công dân 9 | Tích cực tham gia các hoạt động cộng đồng |  | gợi ý: volunteers cleaning beach; volunteers planting trees
+gdcd-9-1-lesson-4 | Giáo dục công dân 9 | Khách quan và công bằng |  | gợi ý: balance scale; football referee
+gdcd-9-1-lesson-5 | Giáo dục công dân 9 | Bảo vệ hoà bình |  | gợi ý: United Nations peacekeepers Vietnam; peace dove symbol
+gdcd-9-2-lesson-6 | Giáo dục công dân 9 | Quản lí thời gian hiệu quả |  | gợi ý: student studying; clock planning
+gdcd-9-2-lesson-7 | Giáo dục công dân 9 | Thích ứng với thay đổi |  | gợi ý: student studying room; happy teenager adapting
+gdcd-9-2-lesson-8 | Giáo dục công dân 9 | Tiêu dùng thông minh |  | gợi ý: smart consumer choices; smart shopping habits
+gdcd-9-2-lesson-9 | Giáo dục công dân 9 | Vi phạm pháp luật và trách nhiệm pháp lí |  | gợi ý: legal violation scales; courtroom gavel law
+gdcd-9-2-lesson-10 | Giáo dục công dân 9 | Quyền tự do kinh doanh và nghĩa vụ nộp thuế |  | gợi ý: business tax payment; Vietnamese tax office
+toan-8-2-item-033 | Toán 8 | Một vài ứng dụng của hàm số bậc nhất trong tài chính | Hoạt động thực hành trải nghiệm | gợi ý: finance graph, money calculator
+khtn-6-1-lesson-1 | Khoa học tự nhiên 6 | Giới thiệu về Khoa học tự nhiên | Chương I. Mở đầu về khoa học tự nhiên
+khtn-6-1-lesson-2 | Khoa học tự nhiên 6 | An toàn trong phòng thực hành | Chương I. Mở đầu về khoa học tự nhiên
+khtn-6-1-lesson-3 | Khoa học tự nhiên 6 | Sử dụng kính lúp | Chương I. Mở đầu về khoa học tự nhiên
+khtn-6-1-lesson-4 | Khoa học tự nhiên 6 | Sử dụng kính hiển vi quang học | Chương I. Mở đầu về khoa học tự nhiên
+khtn-6-1-lesson-5 | Khoa học tự nhiên 6 | Đo chiều dài | Chương I. Mở đầu về khoa học tự nhiên
+khtn-6-1-lesson-6 | Khoa học tự nhiên 6 | Đo khối lượng | Chương I. Mở đầu về khoa học tự nhiên
+khtn-6-1-lesson-7 | Khoa học tự nhiên 6 | Đo thời gian | Chương I. Mở đầu về khoa học tự nhiên
+khtn-6-1-lesson-8 | Khoa học tự nhiên 6 | Đo nhiệt độ | Chương I. Mở đầu về khoa học tự nhiên
+khtn-6-1-lesson-9 | Khoa học tự nhiên 6 | Sự đa dạng của chất | Chương II. Chất quanh ta
+khtn-6-1-lesson-10 | Khoa học tự nhiên 6 | Các thể của chất và sự chuyển thể | Chương II. Chất quanh ta
+khtn-6-1-lesson-11 | Khoa học tự nhiên 6 | Oxygen. Không khí | Chương II. Chất quanh ta
+khtn-6-1-lesson-12 | Khoa học tự nhiên 6 | Một số vật liệu | Chương III. Một số vật liệu, nguyên liệu, nhiên liệu, lương thực – thực phẩm thông dụng

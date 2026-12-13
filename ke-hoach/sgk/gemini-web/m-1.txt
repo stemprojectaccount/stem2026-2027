@@ -1,25 +1,25 @@
-toan-6-1-lesson-1 | Toán 6 | Tập hợp | Chương I. Tập hợp các số tự nhiên
-toan-6-1-lesson-2 | Toán 6 | Cách ghi số tự nhiên | Chương I. Tập hợp các số tự nhiên
-toan-6-1-lesson-3 | Toán 6 | Thứ tự trong tập hợp các số tự nhiên | Chương I. Tập hợp các số tự nhiên
-toan-6-1-lesson-7 | Toán 6 | Thứ tự thực hiện các phép tính | Chương I. Tập hợp các số tự nhiên
-toan-6-1-lesson-10 | Toán 6 | Số nguyên tố | Chương II. Tính chia hết trong tập hợp các số tự nhiên
-toan-6-1-lesson-11 | Toán 6 | Ước chung. Ước chung lớn nhất | Chương II. Tính chia hết trong tập hợp các số tự nhiên
-toan-6-1-lesson-12 | Toán 6 | Bội chung. Bội chung nhỏ nhất | Chương II. Tính chia hết trong tập hợp các số tự nhiên
-toan-6-1-lesson-13 | Toán 6 | Tập hợp các số nguyên | Chương III. Số nguyên
-toan-6-1-lesson-14 | Toán 6 | Phép cộng và phép trừ số nguyên | Chương III. Số nguyên
-toan-6-1-lesson-16 | Toán 6 | Phép nhân số nguyên | Chương III. Số nguyên
-toan-6-1-lesson-18 | Toán 6 | Hình tam giác đều. Hình vuông. Hình lục giác đều | Chương IV. Một số hình phẳng trong thực tiễn
-toan-6-1-lesson-19 | Toán 6 | Hình chữ nhật. Hình thoi. Hình bình hành. Hình thang cân | Chương IV. Một số hình phẳng trong thực tiễn
-toan-6-1-lesson-20 | Toán 6 | Chu vi và diện tích của một số tứ giác đã học | Chương IV. Một số hình phẳng trong thực tiễn
-toan-6-1-lesson-21 | Toán 6 | Hình có trục đối xứng | Chương V. Tính đối xứng của hình phẳng trong tự nhiên
-toan-6-1-lesson-22 | Toán 6 | Hình có tâm đối xứng | Chương V. Tính đối xứng của hình phẳng trong tự nhiên
-toan-6-1-item-036 | Toán 6 | Tấm thiệp và phòng học của em | Hoạt động thực hành trải nghiệm
-toan-6-1-item-037 | Toán 6 | Vẽ hình đơn giản với phần mềm GeoGebra | Hoạt động thực hành trải nghiệm
-toan-6-1-item-038 | Toán 6 | Sử dụng máy tính cầm tay | Hoạt động thực hành trải nghiệm
-toan-6-2-lesson-23 | Toán 6 | Mở rộng khái niệm phân số. Phân số bằng nhau | Chương VI. Phân số
-toan-6-2-lesson-24 | Toán 6 | So sánh phân số. Hỗn số dương | Chương VI. Phân số
-toan-6-2-lesson-25 | Toán 6 | Phép cộng và phép trừ phân số | Chương VI. Phân số
-toan-6-2-lesson-27 | Toán 6 | Hai bài toán về phân số | Chương VI. Phân số
-toan-6-2-lesson-28 | Toán 6 | Số thập phân | Chương VII. Số thập phân
-toan-6-2-lesson-31 | Toán 6 | Một số bài toán về tỉ số và tỉ số phần trăm | Chương VII. Số thập phân
-toan-6-2-lesson-32 | Toán 6 | Điểm và đường thẳng | Chương VIII. Những hình hình học cơ bản
+toan-9-1-lesson-10 | Toán 9 | Căn bậc ba và căn thức bậc ba | Chương III. Căn bậc hai và căn bậc ba | gợi ý: cubic root math; cube number calculation
+toan-9-1-lesson-14 | Toán 9 | Cung và dây của một đường tròn | Chương V. Đường tròn | gợi ý: circle arc chord math; geometry student studying
+toan-9-1-lesson-15 | Toán 9 | Độ dài của cung tròn. Diện tích hình quạt tròn và hình vành khuyên | Chương V. Đường tròn | gợi ý: circle sector; math geometry
+toan-9-1-lesson-16 | Toán 9 | Vị trí tương đối của đường thẳng và đường tròn | Chương V. Đường tròn | gợi ý: line and circle geometry; math education vector
+toan-9-2-lesson-18 | Toán 9 | Hàm số y = ax² (a ≠ 0) | Chương VI. Hàm số y = ax² (a ≠ 0). Phương trình bậc hai một ẩn | gợi ý: quadratic graph parabola; math classroom student
+toan-9-2-lesson-20 | Toán 9 | Định lí Viète và ứng dụng | Chương VI. Hàm số y = ax² (a ≠ 0). Phương trình bậc hai một ẩn | gợi ý: vietnamese math classroom; students studying quadratic equation
+toan-9-2-lesson-21 | Toán 9 | Giải bài toán bằng cách lập phương trình | Chương VI. Hàm số y = ax² (a ≠ 0). Phương trình bậc hai một ẩn | gợi ý: word problem math. student studying
+van-6-1-unit-1 | Ngữ văn 6 | Tôi và các bạn | Bài 1. Tôi và các bạn | gợi ý: children reading book; field cricket insect
+van-6-1-item-003 | Ngữ văn 6 | Bài học đường đời đầu tiên (trích Dế Mèn phiêu lưu kí, Tô Hoài) | Tôi và các bạn | gợi ý: field cricket insect; cricket burrow grass
+van-6-1-item-004 | Ngữ văn 6 | Thực hành tiếng Việt | Tôi và các bạn
+van-6-1-item-005 | Ngữ văn 6 | Nếu cậu muốn có một người bạn... (trích Hoàng tử bé, Ăng-toan đơ Xanh-tơ Éc-xu-pe-ri) | Tôi và các bạn | gợi ý: red fox portrait; golden wheat field
+van-6-1-item-006 | Ngữ văn 6 | Thực hành tiếng Việt | Tôi và các bạn
+van-6-1-item-007 | Ngữ văn 6 | Bắt nạt (Nguyễn Thế Hoàng Linh) | Tôi và các bạn | gợi ý: baby rabbit; wasabi paste
+van-6-1-item-009 | Ngữ văn 6 | Viết bài văn kể lại một trải nghiệm của em | Tôi và các bạn | gợi ý: student writing notebook; stone bench schoolyard
+van-6-1-item-011 | Ngữ văn 6 | Kể lại một trải nghiệm của em | Tôi và các bạn | gợi ý: student classroom presentation; public speaking school
+van-6-1-item-014 | Ngữ văn 6 | Những người bạn (trích Tôi là Bê-tô, Nguyễn Nhật Ánh) | Tôi và các bạn | gợi ý: cute puppy reading book; children reading together
+van-6-1-unit-2 | Ngữ văn 6 | Gõ cửa trái tim | Bài 2. Gõ cửa trái tim
+van-6-1-item-017 | Ngữ văn 6 | Chuyện cổ tích về loài người (Xuân Quỳnh) | Gõ cửa trái tim | gợi ý: Xuan Quynh poetry; children imagination
+van-6-1-item-018 | Ngữ văn 6 | Thực hành tiếng Việt | Gõ cửa trái tim | gợi ý: vietnamese textbook; classroom learning
+van-6-1-item-019 | Ngữ văn 6 | Mây và sóng (Ra-bin-đơ-ra-nát Ta-go) | Gõ cửa trái tim | gợi ý: cloud wave child mother; indian poet poem
+van-6-1-item-020 | Ngữ văn 6 | Thực hành tiếng Việt | Gõ cửa trái tim | gợi ý: vietnamese family dinner; children playing toys
+van-6-1-item-021 | Ngữ văn 6 | Bức tranh của em gái tôi (Tạ Duy Anh) | Gõ cửa trái tim
+van-6-1-item-023 | Ngữ văn 6 | Viết đoạn văn ghi lại cảm xúc về một bài thơ có yếu tố tự sự và miêu tả | Gõ cửa trái tim | gợi ý: writing student; diary open
+van-6-1-item-025 | Ngữ văn 6 | Trình bày ý kiến về một vấn đề trong đời sống gia đình | Gõ cửa trái tim
+van-6-1-item-028 | Ngữ văn 6 | Những cánh buồm (Hoàng Trung Thông) | Gõ cửa trái tim | gợi ý: white sails on sea; father and son walking

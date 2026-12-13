@@ -7,6 +7,9 @@ images:
   - Rtriangle.svg | Tam giác vuông với các cạnh và góc vuông giúp em áp dụng định lí Pythagore.
   - Basic right triangle b.svg | Tam giác vuông với góc 90 độ minh họa trực quan cho định lí Pythagore.
   - Ladder leaning against wall.svg | Chiếc thang dựa vào bức tường thẳng đứng tạo thành hình ảnh tam giác vuông.
+  - Pythagorean.svg | Ba hình vuông dựng trên cạnh tam giác vuông
+  - Pythagorean-theorem.svg | Tam giác vuông chia ô vuông định lí Pythagore
+  - Pythagoras-proof-anim.svg | Hình động chứng minh định lí Pythagore trực quan
 videos:
   - FzEG52BEK8c | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---

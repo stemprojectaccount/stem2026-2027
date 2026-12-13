@@ -3,6 +3,9 @@ id: toan-6-2-lesson-36
 title: Góc
 images:
   - Two rays and one vertex.svg | Hai tia chung gốc (đỉnh) tạo thành một góc.
+  - Two rays and one vertex.png | Góc tạo bởi hai tia chung gốc
+  - Right angle.svg | Hình vẽ minh họa một góc vuông
+  - Angle obtuse acute straight.svg | Minh họa góc nhọn, góc tù, góc bẹt
 videos:
   - Sxcs3ZVOXDs | Nhận biết góc, đỉnh, cạnh góc, góc bẹt và điểm trong góc.
   - 4LTG7JmQFlQ | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

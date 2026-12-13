@@ -3,6 +3,8 @@ id: toan-6-2-lesson-37
 title: Số đo góc
 images:
   - Angle obtuse acute straight.svg | Ảnh minh họa góc nhọn (a < 90°), góc tù (b > 90°) và góc bẹt (c = 180°).
+  - 180° Protractor.svg | Thước đo góc chia vạch tới 180 độ
+  - Protractor1.svg | Thước đo góc tròn chia vạch độ
 videos:
   - ycYk49_jrO0 | Luyện đo góc và phân biệt góc nhọn, vuông, tù, bẹt.
   - L71o_IhYRu4 | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

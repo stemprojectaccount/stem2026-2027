@@ -3,6 +3,8 @@ id: toan-7-1-lesson-12
 title: Tổng các góc trong một tam giác
 images:
   - Triangle angle sum.svg | Đường thẳng qua B song song với AC. Góc 1 bằng góc A và góc 2 bằng góc C nên ba góc tại B ghép thành góc bẹt.
+  - Triangle angles sum to 180 degrees.svg | Tổng ba góc tam giác bằng 180 độ
+  - Triangle-exteriour-angle-theorem-1.svg | Góc trong và góc ngoài của tam giác
 videos:
   - 8XSW1AP6qJU | Theo dõi cách tìm góc chưa biết trong tam giác.
   - hn06eFWsQqs | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

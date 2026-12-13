@@ -6,6 +6,9 @@ timanh: triangular pyramid object; 3D geometric shape
 images:
   - Elongated triangular pyramid.png | Khối hình học không gian minh họa các mặt bên tam giác và đáy của hình chóp tam giác đều.
   - American Slag Glass Table Lamp underside.jpg | Đèn bàn trang trí có thân dạng hình chóp với các mặt bên ghép từ các mảnh kính màu.
+  - Triangular Pyramid (Tetrahedron).svg | Khối hình chóp tam giác đều không gian
+  - Geometric Net of a regular tetrahedron.svg | Hình trải phẳng của hình chóp tam giác đều
+  - Pyraminx scrambled cubemeister com.jpg | Khối rubik dạng hình chóp tam giác đều
 videos:
   - OpCr4Bj52vQ | Bài giảng cùng bài trên YouTube.
   - SEExAkZfIls | Bài giảng trên kênh VietJack Tiểu học & THCS.

@@ -1,25 +1,25 @@
-van-8-2-item-011 | Ngữ văn 8 | Giới thiệu về một cuốn sách (truyện) | Bài 6. Chân dung cuộc sống | gợi ý: children reading books; library bookshelf
-van-8-2-item-014 | Ngữ văn 8 | Chiếc lá cuối cùng (O. Hen-ry) | Bài 6. Chân dung cuộc sống | gợi ý: last leaf O. Henry illustration; autumn ivy vine window
-van-8-2-unit-7 | Ngữ văn 8 | Tin yêu và ước vọng | Bài 7. Tin yêu và ước vọng | gợi ý: open book reading; teenage students studying
-van-8-2-item-017 | Ngữ văn 8 | Đồng chí (Chính Hữu) | Bài 7. Tin yêu và ước vọng | gợi ý: Vietnamese soldier comradeship poetry; Chinh Huu Dong Chi poem illustration
-van-8-2-item-018 | Ngữ văn 8 | Thực hành tiếng Việt | Bài 7. Tin yêu và ước vọng | gợi ý: vietnamese classroom; teacher teaching students
-van-8-2-item-019 | Ngữ văn 8 | Lá đỏ (Nguyễn Đình Thi) | Bài 7. Tin yêu và ước vọng | gợi ý: Truong Son trail; red leaf poem
-van-8-2-item-020 | Ngữ văn 8 | Những ngôi sao xa xôi (trích, Lê Minh Khuê) | Bài 7. Tin yêu và ước vọng | gợi ý: young Vietnamese volunteers; Truong Son trail
-van-8-2-item-021 | Ngữ văn 8 | Thực hành tiếng Việt | Bài 7. Tin yêu và ước vọng
-van-8-2-item-023 | Ngữ văn 8 | Tập làm một bài thơ tự do | Bài 7. Tin yêu và ước vọng
-van-8-2-item-024 | Ngữ văn 8 | Viết đoạn văn ghi lại cảm nghĩ về một bài thơ tự do | Bài 7. Tin yêu và ước vọng | gợi ý: free verse poem; student writing paragraph
-van-8-2-item-026 | Ngữ văn 8 | Thảo luận ý kiến về một vấn đề đời sống phù hợp với lứa tuổi (được gợi ra từ tác phẩm văn học đã học) | Bài 7. Tin yêu và ước vọng | gợi ý: discussion teenagers life skills; group discussion classroom
-van-8-2-item-029 | Ngữ văn 8 | Bài thơ về tiểu đội xe không kính (Phạm Tiến Duật) | Bài 7. Tin yêu và ước vọng | gợi ý: military truck; poem book
-van-8-2-unit-8 | Ngữ văn 8 | Nhà văn và trang viết | Bài 8. Nhà văn và trang viết | gợi ý: Vietnamese writer portrait; open notebook and pen
-van-8-2-item-033 | Ngữ văn 8 | Nhà thơ của quê hương làng cảnh Việt Nam (trích, Xuân Diệu) | Bài 8. Nhà văn và trang viết | gợi ý: Xuân Diệu chân dung; làng quê Việt Nam tranh
-van-8-2-item-034 | Ngữ văn 8 | Thực hành tiếng Việt | Bài 8. Nhà văn và trang viết | gợi ý: Vietnamese literature classroom; writer writing at wooden desk
-van-8-2-item-035 | Ngữ văn 8 | Đọc văn – cuộc chơi tìm ý nghĩa (Trần Đình Sử) | Bài 8. Nhà văn và trang viết | gợi ý: reading literature concept; open book imagination
-van-8-2-item-036 | Ngữ văn 8 | Thực hành tiếng Việt | Bài 8. Nhà văn và trang viết | gợi ý: Vietnamese countryside landscape; books and reading
-van-8-2-item-037 | Ngữ văn 8 | Xe đêm (trích, Côn-xtan-tin Pau-xtốp-xki) | Bài 8. Nhà văn và trang viết | gợi ý: Pauxtopxki Xe đêm; train night reading literature
-van-8-2-item-039 | Ngữ văn 8 | Viết bài văn phân tích một tác phẩm (truyện) | Bài 8. Nhà văn và trang viết | gợi ý: writing book review; student studying literature
-van-8-2-item-041 | Ngữ văn 8 | Trình bày ý kiến về một vấn đề xã hội (văn học trong đời sống hiện nay) | Bài 8. Nhà văn và trang viết | gợi ý: literature and life; books reading community
-van-8-2-item-044 | Ngữ văn 8 | “Nắng mới” – sự thành thực của một tâm hồn giàu mơ mộng (Lê Quang Hưng) | Bài 8. Nhà văn và trang viết | gợi ý: autumn sunshine, vietnamese poetry
-van-8-2-unit-9 | Ngữ văn 8 | Hôm nay và ngày mai | Bài 9. Hôm nay và ngày mai
-van-8-2-item-047 | Ngữ văn 8 | Miền châu thổ sông Cửu Long cần chuyển đổi từ sống chung sang chào đón lũ (Lê Anh Tuấn) | Bài 9. Hôm nay và ngày mai | gợi ý: mekong delta flood; climate change vietnam
-van-8-2-item-048 | Ngữ văn 8 | Thực hành tiếng Việt | Bài 9. Hôm nay và ngày mai | gợi ý: vietnamese delta flood; environmental warning science
-van-8-2-item-049 | Ngữ văn 8 | Choáng ngợp và đau đớn những cảnh báo từ loạt phim “Hành tinh của chúng ta” (Lâm Lê) | Bài 9. Hôm nay và ngày mai | gợi ý: Earth planet documentary; environmental destruction documentary
+van-9-2-item-035 | Ngữ văn 9 | Biến đổi khí hậu – mối đe doạ sự tồn vong của hành tinh chúng ta (trích Phát biểu của Tổng Thư kí Liên hợp quốc về biến đổi khí hậu, An-tô-ni-ô Gu-tê-rét) | Bài 8. Tiếng nói của lương tri
+van-9-2-item-036 | Ngữ văn 9 | Thực hành tiếng Việt | Bài 8. Tiếng nói của lương tri
+van-9-2-item-037 | Ngữ văn 9 | Bài ca chúc Tết thanh niên (Phan Bội Châu) | Bài 8. Tiếng nói của lương tri
+van-9-2-item-039 | Ngữ văn 9 | Viết bài văn nghị luận về một vấn đề cần giải quyết (trong đời sống xã hội) | Bài 8. Tiếng nói của lương tri | gợi ý: students discussing environment; plastic waste collection
+van-9-2-item-041 | Ngữ văn 9 | Trình bày ý kiến về một sự việc có tính thời sự (trong đời sống của cộng đồng, đất nước, nhân loại) | Bài 8. Tiếng nói của lương tri | gợi ý: student public speaking; classroom presentation
+van-9-2-item-044 | Ngữ văn 9 | Chuẩn bị hành trang (Vũ Khoan) | Bài 8. Tiếng nói của lương tri | gợi ý: Vietnamese students classroom; students computer lab
+van-9-2-unit-9 | Ngữ văn 9 | Đi và suy ngẫm | Bài 9. Đi và suy ngẫm | gợi ý: Vietnam landscape travel; Ha Long Bay
+van-9-2-item-047 | Ngữ văn 9 | Yên Tử, núi thiêng (Thi Sảnh) | Bài 9. Đi và suy ngẫm | gợi ý: Yên Tử pagoda; Yen Tu mountain Quang Ninh
+van-9-2-item-048 | Ngữ văn 9 | Thực hành tiếng Việt | Bài 9. Đi và suy ngẫm | gợi ý: Vietnamese textbook writing; student notebook
+van-9-2-item-049 | Ngữ văn 9 | Văn hoá hoa – cây cảnh (Trần Quốc Vượng) | Bài 9. Đi và suy ngẫm | gợi ý: bonsai Vietnam; peach blossom Tet Hanoi; flower market Vietnam
+van-9-2-item-050 | Ngữ văn 9 | Thực hành tiếng Việt | Bài 9. Đi và suy ngẫm | gợi ý: student writing notebook; Vietnamese handwriting
+van-9-2-item-051 | Ngữ văn 9 | Tình sông núi (Trần Mai Ninh) | Bài 9. Đi và suy ngẫm | gợi ý: battlefield landscape; poem book
+van-9-2-item-053 | Ngữ văn 9 | Viết bài thuyết minh về một danh lam thắng cảnh hay một di tích lịch sử | Bài 9. Đi và suy ngẫm | gợi ý: historic temple Vietnam; scenic landscape travel
+van-9-2-item-055 | Ngữ văn 9 | Thuyết minh về một danh lam thắng cảnh hay một di tích lịch sử | Bài 9. Đi và suy ngẫm | gợi ý: historic citadel vietnam; ancient temple architecture
+van-9-2-item-058 | Ngữ văn 9 | Khu Trung tâm Hoàng thành Thăng Long – Hà Nội | Bài 9. Đi và suy ngẫm | gợi ý: Imperial Citadel of Hanoi; ancient citadel gate
+van-9-2-unit-10 | Ngữ văn 9 | Văn học – lịch sử tâm hồn | Bài 10. Văn học – lịch sử tâm hồn | gợi ý: teen reading books; students in library
+van-9-2-item-062 | Ngữ văn 9 | Thách thức đầu tiên | Bài 10. Văn học – lịch sử tâm hồn | gợi ý: young reader reading book; teenagers studying literature
+van-9-2-item-063 | Ngữ văn 9 | Đọc để trưởng thành | Bài 10. Văn học – lịch sử tâm hồn | gợi ý: reading books students; teenagers studying library
+van-9-2-item-065 | Ngữ văn 9 | Thách thức thứ hai | Bài 10. Văn học – lịch sử tâm hồn | gợi ý: book challenge reading; library bookshelf
+van-9-2-item-066 | Ngữ văn 9 | Quảng bá giá trị của sách | Bài 10. Văn học – lịch sử tâm hồn | gợi ý: teenage students reading books; school library book exhibition
+van-9-2-item-068 | Ngữ văn 9 | Về đích: Ngày hội với sách | Bài 10. Văn học – lịch sử tâm hồn | gợi ý: book festival exhibition; students reading books together
+van-9-2-item-069 | Ngữ văn 9 | Phát triển văn hoá đọc | Bài 10. Văn học – lịch sử tâm hồn | gợi ý: reading books; teenagers reading library
+anh-6-1-unit-1 | Tiếng Anh 6 | My new school |  | gợi ý: Vietnamese school students; drawing compass
+anh-6-1-unit-2 | Tiếng Anh 6 | My house |  | gợi ý: stilt house Vietnam; chest of drawers
+anh-6-1-unit-3 | Tiếng Anh 6 | My friends |  | gợi ý: students picnic park; friends playing chess

@@ -3,6 +3,10 @@ id: toan-6-1-lesson-20
 title: Chu vi và diện tích của một số tứ giác đã học
 images:
   - Parallelogram area.svg | Cắt ghép hình bình hành thành hình chữ nhật có cùng đáy và chiều cao để tính diện tích.
+  - PerimeterRectangle.svg | Hình chữ nhật ghi kích thước chu vi
+  - Trapezoid, area problem, square units.png | Hình thang chia lưới tính diện tích
+  - TITIAN1.jpg | Hình vẽ minh hoạ diện tích hình thang
+  - XIETIAN2.jpg | Hình vẽ tính diện tích hình thang vuông
 videos:
   - BqbSUW8Yj8o | Tổng hợp công thức chu vi, diện tích các tứ giác và bài tập vận dụng.
   - oLizLXVy63M | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

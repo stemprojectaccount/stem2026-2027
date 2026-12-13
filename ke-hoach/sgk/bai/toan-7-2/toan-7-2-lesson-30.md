@@ -3,6 +3,9 @@ id: toan-7-2-lesson-30
 title: Làm quen với xác suất của biến cố
 images:
   - Dice 1-6.svg | Nếu xúc xắc cân đối và đồng chất thì mỗi mặt có cùng khả năng xuất hiện khi gieo ngẫu nhiên.
+  - Dice-prob-1.svg | Sơ đồ xác suất khi gieo xúc xắc
+  - Dice-prob-3.svg | Hình minh họa xác suất gieo xúc xắc
+  - Dice Distribution (bar).svg | Biểu đồ xác suất tổng hai xúc xắc
 videos:
   - 2Ao7dA5BIzk | Tìm xác suất trong những thí nghiệm có các kết quả đồng khả năng.
   - UJVoGsyR-KM | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

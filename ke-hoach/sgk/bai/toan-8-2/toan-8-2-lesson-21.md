@@ -7,6 +7,7 @@ images:
   - Artikli kirjutamine.jpg | Quyển vở kẻ ô ly và chiếc bút là dụng cụ quen thuộc để học sinh viết phân thức đại số.
   - School boys of Baozhong Junior High School 20121108.jpg | Các học sinh trong lớp học đang chăm chú viết bài và tìm hiểu về phân thức đại số.
   - PH003 N823 Roy C. Andrews photographs - DPLA - c507372ed135b9468985c6343702b2ce.jpg | Quang cảnh lớp học với bàn ghế gỗ và bảng đen là nơi học sinh tiếp thu kiến thức toán học.
+  - Rational function 2 el.svg | Biểu đồ minh họa một phân thức đại số
 videos:
   - 5fNjbu6lOP4 | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
   - LUHzIfHAYQA | Bài giảng trên kênh VietJack Tiểu học & THCS.

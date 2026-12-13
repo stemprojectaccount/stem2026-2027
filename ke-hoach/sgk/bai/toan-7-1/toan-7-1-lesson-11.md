@@ -3,6 +3,8 @@ id: toan-7-1-lesson-11
 title: Định lí và chứng minh định lí
 images:
   - OppositeAngles.svg | Hai góc α và β cùng kề bù với góc γ. Đây là căn cứ để chứng minh hai góc đối đỉnh bằng nhau.
+  - Pythagoras Euclid.svg | Hình chứng minh định lí trong sách Euclid
+  - P. Oxy. I 29.jpg | Mảnh giấy cổ chứa hình vẽ của Euclid
 videos:
   - vWs20szom-0 | Tách giả thiết, kết luận và sắp xếp lí do cho từng bước chứng minh.
   - SiUpvw7pmyY | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

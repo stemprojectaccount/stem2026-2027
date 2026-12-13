@@ -3,6 +3,8 @@ id: toan-7-2-lesson-20
 title: Tỉ lệ thức
 images:
   - FractionStrips.PNG | So hai dải chia đôi và chia tư để kiểm tra tỉ lệ thức 1 : 2 = 2 : 4.
+  - Golden Rectangle.svg | Hình chữ nhật vẽ theo tỉ lệ vàng
+  - Scale model of a Spanish galleon.jpg | Mô hình tàu buồm theo đúng tỉ lệ
 videos:
   - RTK21bdAqZ8 | Luyện dùng tích chéo để kiểm tra tỉ lệ thức và tìm số chưa biết.
   - gGOOtqyHU_w | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

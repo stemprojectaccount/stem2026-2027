@@ -3,6 +3,9 @@ id: toan-7-1-lesson-14
 title: Trường hợp bằng nhau thứ hai và thứ ba của tam giác
 images:
   - Solve-sas.svg | Góc α nằm giữa hai cạnh nét liền. Khi biết hai cạnh ấy và góc xen giữa, ta xác định được cạnh nét đứt.
+  - Congruent triangles.svg | Các trường hợp bằng nhau của tam giác
+  - Triangle congruence sas el.svg | Hai tam giác bằng nhau cạnh góc cạnh
+  - Triangle congruence asa statement el.svg | Hai tam giác bằng nhau góc cạnh góc
 videos:
   - mVNSdLNwhBc | Xem cách xác định góc xen giữa hai cạnh trong trường hợp cạnh – góc – cạnh.
   - wwdd9L43ON0 | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

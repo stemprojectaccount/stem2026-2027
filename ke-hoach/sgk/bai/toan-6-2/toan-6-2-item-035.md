@@ -3,6 +3,9 @@ id: toan-6-2-item-035
 title: Vẽ hình đơn giản với phần mềm GeoGebra
 images:
   - Hexagon and 6 equilateral triangles.svg | Lục giác đều gồm sáu tam giác đều chung đỉnh ở tâm. Hãy tìm ba cặp đỉnh đối xứng qua tâm.
+  - GeoGebra Screenshot (6.0.528.0).png | Giao diện làm việc của phần mềm GeoGebra
+  - Geogebra software.png | Vẽ tam giác bằng phần mềm GeoGebra
+  - GeoGebra icon geogebra.png | Biểu tượng của phần mềm hình học GeoGebra
 videos:
   - H-v8GWWlcU4 | Làm quen với các thao tác dựng hình trong hoạt động GeoGebra của Toán 6.
 sources:

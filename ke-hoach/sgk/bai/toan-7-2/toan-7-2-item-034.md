@@ -3,6 +3,8 @@ id: toan-7-2-item-034
 title: Vòng quay may mắn
 images:
   - Hexagon and 6 equilateral triangles.svg | Hai hình lục giác đều: hình bên trái chưa chia, hình bên phải được chia thành 6 tam giác đều bằng ba đường chéo nối các đỉnh đối diện.
+  - Wheel of Fortune set 2006.jpg | Bánh xe vòng quay may mắn nhiều ô
+  - Liseberg gothenburg IMG 6764.JPG | Vòng quay may mắn tại khu vui chơi
 videos:
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-toan-7-tap-hai.4700015846

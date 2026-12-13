@@ -1,25 +1,25 @@
-van-9-1-item-061 | Ngữ văn 9 | Thực hành tiếng Việt | Bài 5. Đối diện với nỗi đau
-van-9-1-item-062 | Ngữ văn 9 | Lơ Xít (trích, Coóc-nây) | Bài 5. Đối diện với nỗi đau | gợi ý: classical theatre performance; dramatic stage actors
-van-9-1-item-063 | Ngữ văn 9 | Bí ẩn của làn nước (Bảo Ninh) | Bài 5. Đối diện với nỗi đau | gợi ý: water mystery story; sad wooden boat
-van-9-1-item-064 | Ngữ văn 9 | Thực hành tiếng Việt | Bài 5. Đối diện với nỗi đau | gợi ý: vietnamese textbook; literature study
-van-9-1-item-066 | Ngữ văn 9 | Viết bài văn nghị luận phân tích một tác phẩm văn học (kịch) | Bài 5. Đối diện với nỗi đau | gợi ý: theatre play script; dramatic text analysis
-van-9-1-item-068 | Ngữ văn 9 | Thảo luận về một vấn đề đáng quan tâm trong đời sống phù hợp với lứa tuổi (được gợi ra từ tác phẩm văn học) | Bài 5. Đối diện với nỗi đau
-van-9-1-item-071 | Ngữ văn 9 | Âm mưu và tình yêu (trích, Giô-han Cơ-rít-xtốp-phơ Phri-đơ-rích Si-lơ) | Bài 5. Đối diện với nỗi đau
-van-9-1-item-073 | Ngữ văn 9 | Ôn tập học kì I | Bài 5. Đối diện với nỗi đau
-van-9-2-unit-6 | Ngữ văn 9 | Giải mã những bí mật | Bài 6. Giải mã những bí mật | gợi ý: magnifying glass; detective footprint
-van-9-2-item-003 | Ngữ văn 9 | Ba chàng sinh viên (A-thơ Cô-nan Đoi-lơ) | Bài 6. Giải mã những bí mật | gợi ý: Sherlock Holmes statue; 221B Baker Street
-van-9-2-item-004 | Ngữ văn 9 | Thực hành tiếng Việt | Bài 6. Giải mã những bí mật
-van-9-2-item-005 | Ngữ văn 9 | Bài hát đồng sáu xu (A-ga-thơ Crít-xti) | Bài 6. Giải mã những bí mật | gợi ý: sixpence coin; Agatha Christie
-van-9-2-item-006 | Ngữ văn 9 | Phạm Xuân Ẩn – tên người như cuộc đời (trích, Nguyễn Thị Ngọc Hải) | Bài 6. Giải mã những bí mật | gợi ý: vintage typewriter; Saigon 1960s street
-van-9-2-item-007 | Ngữ văn 9 | Thực hành tiếng Việt | Bài 6. Giải mã những bí mật
-van-9-2-item-009 | Ngữ văn 9 | Viết truyện kể sáng tạo | Bài 6. Giải mã những bí mật | gợi ý: notebook and pen; writing desk lamp
-van-9-2-item-011 | Ngữ văn 9 | Kể một câu chuyện tưởng tượng | Bài 6. Giải mã những bí mật | gợi ý: storytelling campfire; microphone stage
-van-9-2-item-014 | Ngữ văn 9 | Ba viên ngọc bích (trích, Phạm Cao Củng) | Bài 6. Giải mã những bí mật | gợi ý: Hanoi 1930s street; magnifying glass
-van-9-2-unit-7 | Ngữ văn 9 | Hồn thơ muôn điệu | Bài 7. Hồn thơ muôn điệu | gợi ý: open poetry book; spring rain leaves
-van-9-2-item-017 | Ngữ văn 9 | Tiếng Việt (Lưu Quang Vũ) | Bài 7. Hồn thơ muôn điệu | gợi ý: egret rice field Vietnam; bamboo village Vietnam
-van-9-2-item-018 | Ngữ văn 9 | Thực hành tiếng Việt | Bài 7. Hồn thơ muôn điệu
-van-9-2-item-019 | Ngữ văn 9 | Mưa xuân (Nguyễn Bính) | Bài 7. Hồn thơ muôn điệu
-van-9-2-item-020 | Ngữ văn 9 | Thực hành tiếng Việt | Bài 7. Hồn thơ muôn điệu | gợi ý: vietnamese poetry books; students reading books
-van-9-2-item-021 | Ngữ văn 9 | Một kiểu phát biểu luận đề độc đáo của Xuân Diệu ở bài thơ “Vội vàng” (Phan Huy Dũng) | Bài 7. Hồn thơ muôn điệu
-van-9-2-item-023 | Ngữ văn 9 | Tập làm một bài thơ tám chữ | Bài 7. Hồn thơ muôn điệu
-van-9-2-item-024 | Ngữ văn 9 | Viết đoạn văn ghi lại cảm nghĩ về một bài thơ tám chữ | Bài 7. Hồn thơ muôn điệu
+khtn-8-2-lesson-29 | Khoa học tự nhiên 8 | Sự nở vì nhiệt | Chương VI. Nhiệt | gợi ý: thermal expansion science; metal expansion experiment
+khtn-8-2-lesson-30 | Khoa học tự nhiên 8 | Khái quát về cơ thể người | Chương VII. Sinh học cơ thể người | gợi ý: human body system diagram; anatomy education chart
+khtn-8-2-lesson-31 | Khoa học tự nhiên 8 | Hệ vận động ở người | Chương VII. Sinh học cơ thể người | gợi ý: human skeleton model; muscular system anatomy
+khtn-8-2-lesson-32 | Khoa học tự nhiên 8 | Dinh dưỡng và tiêu hoá ở người | Chương VII. Sinh học cơ thể người | gợi ý: human digestive system; healthy food plate
+khtn-8-2-lesson-33 | Khoa học tự nhiên 8 | Máu và hệ tuần hoàn của cơ thể người | Chương VII. Sinh học cơ thể người | gợi ý: human blood circulation; circulatory system diagram
+khtn-8-2-lesson-34 | Khoa học tự nhiên 8 | Hệ hô hấp ở người | Chương VII. Sinh học cơ thể người | gợi ý: human respiratory system; lungs breathing diagram
+khtn-8-2-lesson-35 | Khoa học tự nhiên 8 | Hệ bài tiết ở người | Chương VII. Sinh học cơ thể người | gợi ý: human urinary system; kidney anatomy diagram
+khtn-8-2-lesson-36 | Khoa học tự nhiên 8 | Điều hoà môi trường trong của cơ thể người | Chương VII. Sinh học cơ thể người | gợi ý: human body balance diagram; internal environment homeostasis biology
+khtn-8-2-lesson-37 | Khoa học tự nhiên 8 | Hệ thần kinh và các giác quan ở người | Chương VII. Sinh học cơ thể người | gợi ý: human nervous system; sensory organs anatomy
+khtn-8-2-lesson-38 | Khoa học tự nhiên 8 | Hệ nội tiết ở người | Chương VII. Sinh học cơ thể người | gợi ý: human endocrine system; endocrine glands anatomy
+sudia-6-1-dia-li-lesson-4 | Lịch sử và Địa lí 6 | Kí hiệu và bảng chú giải bản đồ. Tìm đường đi trên bản đồ | Phần địa lí
+sudia-6-1-dia-li-lesson-8 | Lịch sử và Địa lí 6 | Chuyển động của Trái Đất quanh Mặt Trời và hệ quả | Phần địa lí | gợi ý: Earth orbit diagram; seasons of the year illustration
+sudia-6-1-dia-li-lesson-10 | Lịch sử và Địa lí 6 | Cấu tạo của Trái Đất. Các mảng kiến tạo | Phần địa lí | gợi ý: Earth interior structure; tectonic plates map
+sudia-6-1-dia-li-lesson-11 | Lịch sử và Địa lí 6 | Quá trình nội sinh và quá trình ngoại sinh. Hiện tượng tạo núi | Phần địa lí | gợi ý: tectonic plates movement; mountain building process
+sudia-6-1-dia-li-lesson-12 | Lịch sử và Địa lí 6 | Núi lửa và động đất | Phần địa lí | gợi ý: active volcano; seismograph station
+sudia-6-2-lich-su-lesson-18 | Lịch sử và Địa lí 6 | Bước ngoặt lịch sử đầu thế kỉ X | Phần lịch sử | gợi ý: Bach Dang river stakes; Ngo Quyen
+sudia-6-2-lich-su-lesson-20 | Lịch sử và Địa lí 6 | Vương quốc Phù Nam | Phần lịch sử | gợi ý: Oc Eo culture artifacts; Funan Vishnu statue
+sudia-6-2-dia-li-lesson-15 | Lịch sử và Địa lí 6 | Lớp vỏ khí của Trái Đất. Khí áp và gió | Phần địa lí | gợi ý: sky atmosphere; weather wind
+sudia-6-2-dia-li-lesson-17 | Lịch sử và Địa lí 6 | Thời tiết và khí hậu. Biến đổi khí hậu | Phần địa lí | gợi ý: weather forecast climate change; earth atmosphere weather
+sudia-6-2-dia-li-lesson-18 | Lịch sử và Địa lí 6 | Thực hành: Phân tích biểu đồ nhiệt độ, lượng mưa | Phần địa lí | gợi ý: climate chart weather graph; temperature precipitation chart
+sudia-6-2-dia-li-lesson-19 | Lịch sử và Địa lí 6 | Thuỷ quyển và vòng tuần hoàn lớn của nước | Phần địa lí | gợi ý: water cycle science diagram; earth oceans rivers from space
+sudia-7-1-dia-li-lesson-1 | Lịch sử và Địa lí 7 | Vị trí địa lí, đặc điểm tự nhiên châu Âu | Chương 1. Châu Âu | gợi ý: Europe map; Europe landscape
+sudia-7-1-dia-li-lesson-7 | Lịch sử và Địa lí 7 | Bản đồ chính trị châu Á, các khu vực của châu Á | Chương 2. Châu Á | gợi ý: Asia political map; Asia regions map
+sudia-7-2-dia-li-lesson-10 | Lịch sử và Địa lí 7 | Đặc điểm dân cư, xã hội châu Phi | Chương 3. Châu Phi | gợi ý: Africa population map; crowded African market
+sudia-7-2-dia-li-lesson-12 | Lịch sử và Địa lí 7 | Thực hành: Tìm hiểu khái quát Cộng hoà Nam Phi | Chương 3. Châu Phi | gợi ý: South Africa map; Cape Town city

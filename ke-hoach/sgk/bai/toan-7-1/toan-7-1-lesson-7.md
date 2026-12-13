@@ -3,6 +3,9 @@ id: toan-7-1-lesson-7
 title: Tập hợp các số thực
 images:
   - AbsoluteValueDiagram.svg | Khoảng cách từ điểm −3 đến gốc 0 là 3 đơn vị. Dấu ngoặc đỏ đánh dấu khoảng cách ấy.
+  - Real number line.svg | Trục số thực biểu diễn các hằng số
+  - Venn Diagram of Numbers.svg | Biểu đồ Venn của các tập hợp số
+  - Set of real numbers (diagram).svg | Sơ đồ cấu trúc tập hợp số thực
 videos:
   - UJFrZiG5Pkk | Xác định vị trí số thực và giải thích giá trị tuyệt đối trên trục số.
   - VyQjQvyJzf4 | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

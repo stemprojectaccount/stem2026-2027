@@ -4,6 +4,9 @@ title: Quan hệ giữa góc và cạnh đối diện trong một tam giác
 checked: yes
 images:
   - Basic right triangle.svg | Tam giác vuông có kí hiệu góc vuông 90° ở một đỉnh; cạnh đối diện góc vuông là cạnh huyền.
+  - Triangle-scalene.svg | Tam giác thường đánh dấu góc và cạnh
+  - Triangle-obtuse.svg | Tam giác tù có một góc lớn nhất
+  - Triangle-acute.svg | Tam giác nhọn đánh dấu ba góc nhọn
 videos:
   - viRfL8eDQ1c | Ghép mỗi góc với cạnh đối diện để so sánh mà không cần đo trực tiếp.
   - YvlHVK41Jng | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

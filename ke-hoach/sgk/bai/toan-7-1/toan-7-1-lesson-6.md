@@ -3,6 +3,9 @@ id: toan-7-1-lesson-6
 title: Số vô tỉ. Căn bậc hai số học
 images:
   - Quadrat-Wurzel-2.svg | Hình vuông có cạnh bằng 1. Đường chéo màu đỏ có độ dài bằng căn bậc hai số học của 2.
+  - Square root of 2 triangle.svg | Cạnh huyền tam giác vuông bằng căn hai
+  - Spiral of Theodorus.svg | Xoắn ốc Theodorus gồm các căn bậc hai
+  - Square root of naturals (4 symmetric).svg | Hình vuông biểu diễn căn bậc hai
 videos:
   - eYtBuqbrR2Y | Nhận biết số vô tỉ và tìm căn bậc hai số học của số không âm.
   - ZsDzsDNNr6g | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

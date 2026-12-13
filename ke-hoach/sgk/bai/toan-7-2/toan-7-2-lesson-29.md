@@ -3,6 +3,9 @@ id: toan-7-2-lesson-29
 title: Làm quen với biến cố
 images:
   - Dice 1-6.svg | Quan sát sáu mặt để tìm kết quả làm biến cố “số chấm lớn hơn 4” xảy ra.
+  - 6sided dice.jpg | Bốn viên xúc xắc sáu mặt nhiều màu
+  - 08OB Coin toss.jpg | Nghi thức tung đồng xu trên sân cỏ
+  - Rose Bowl 2018 - Overtime coin toss.jpg | Trọng tài tung đồng xu trước trận đấu
 videos:
   - JUUkJ8wGGd8 | Phân biệt biến cố chắc chắn, biến cố không thể và biến cố ngẫu nhiên.
   - mviskZi2Rqw | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

@@ -1,25 +1,25 @@
-van-7-2-item-035 | Ngữ văn 7 | Thực hành tiếng Việt | Bài 8. Trải nghiệm để trưởng thành | gợi ý: vietnamese school classroom; students reading books
-van-7-2-item-036 | Ngữ văn 7 | Hãy cầm lấy và đọc (Huỳnh Như Phương) | Bài 8. Trải nghiệm để trưởng thành
-van-7-2-item-037 | Ngữ văn 7 | Thực hành tiếng Việt | Bài 8. Trải nghiệm để trưởng thành | gợi ý: vietnamese textbook reading; studying together
-van-7-2-item-038 | Ngữ văn 7 | Nói với con (Y Phương) | Bài 8. Trải nghiệm để trưởng thành | gợi ý: ethnic minority family; father and son walking
-van-7-2-item-040 | Ngữ văn 7 | Viết bài văn nghị luận về một vấn đề trong đời sống (trình bày ý kiến phản đối) | Bài 8. Trải nghiệm để trưởng thành | gợi ý: teenage students discussing; student writing essay
-van-7-2-item-042 | Ngữ văn 7 | Trình bày ý kiến về một vấn đề đời sống | Bài 8. Trải nghiệm để trưởng thành
-van-7-2-item-045 | Ngữ văn 7 | Câu chuyện về con đường (Đoàn Công Lê Huy) | Bài 8. Trải nghiệm để trưởng thành | gợi ý: road in countryside; walking on path
-van-7-2-unit-9 | Ngữ văn 7 | Hoà điệu với tự nhiên | Bài 9. Hoà điệu với tự nhiên | gợi ý: nature harmony; green environment
-van-7-2-item-048 | Ngữ văn 7 | Thuỷ tiên tháng Một (Thô-mát L. Phrít-man) | Bài 9. Hoà điệu với tự nhiên
-van-7-2-item-049 | Ngữ văn 7 | Thực hành tiếng Việt | Bài 9. Hoà điệu với tự nhiên
-van-7-2-item-050 | Ngữ văn 7 | Lễ rửa làng của người Lô Lô (Phạm Thuỳ Dung) | Bài 9. Hoà điệu với tự nhiên | gợi ý: Lolo ethnic festival Vietnam; traditional ritual mountains Vietnam
-van-7-2-item-051 | Ngữ văn 7 | Bản tin về hoa anh đào (Nguyễn Vĩnh Nguyên) | Bài 9. Hoà điệu với tự nhiên
-van-7-2-item-052 | Ngữ văn 7 | Thực hành tiếng Việt | Bài 9. Hoà điệu với tự nhiên | gợi ý: green leaves; vietnamese school
-van-7-2-item-054 | Ngữ văn 7 | Viết bài văn thuyết minh về quy tắc hoặc luật lệ trong trò chơi hay hoạt động | Bài 9. Hoà điệu với tự nhiên | gợi ý: board game instructions; rules of the game
-van-7-2-item-056 | Ngữ văn 7 | Giải thích quy tắc hoặc luật lệ trong một trò chơi hay hoạt động | Bài 9. Hoà điệu với tự nhiên | gợi ý: board game rules; team game instructions
-van-7-2-item-059 | Ngữ văn 7 | “Thân thiện với môi trường” (Nguyễn Hữu Quỳnh Hương) | Bài 9. Hoà điệu với tự nhiên | gợi ý: eco friendly activity; green living habits
-van-7-2-unit-10 | Ngữ văn 7 | Trang sách và cuộc sống | Bài 10. Trang sách và cuộc sống | gợi ý: book fair students; reading corner classroom
-van-7-2-item-063 | Ngữ văn 7 | Thách thức đầu tiên | Bài 10. Trang sách và cuộc sống | gợi ý: book fair students; reading challenge project
-van-7-2-item-064 | Ngữ văn 7 | Chinh phục những cuốn sách mới | Bài 10. Trang sách và cuộc sống | gợi ý: reading a book; teenager studying
-van-7-2-item-066 | Ngữ văn 7 | Thách thức thứ hai | Bài 10. Trang sách và cuộc sống | gợi ý: book fair students; reading challenge project
-van-7-2-item-067 | Ngữ văn 7 | Từ ý tưởng đến sản phẩm | Bài 10. Trang sách và cuộc sống | gợi ý: book fair exhibition; creative product display
-van-7-2-item-068 | Ngữ văn 7 | Viết bài văn phân tích một nhân vật văn học yêu thích trong cuốn sách đã đọc | Bài 10. Trang sách và cuộc sống | gợi ý: book character analysis; student reading books
-van-7-2-item-070 | Ngữ văn 7 | Về đích: Ngày hội với sách | Bài 10. Trang sách và cuộc sống | gợi ý: book festival; students book display
-van-8-1-unit-1 | Ngữ văn 8 | Câu chuyện của lịch sử | Bài 1. Câu chuyện của lịch sử | gợi ý: Bach Dang wooden stakes; Tran Hung Dao statue
-van-8-1-item-003 | Ngữ văn 8 | Lá cờ thêu sáu chữ vàng (trích, Nguyễn Huy Tưởng) | Bài 1. Câu chuyện của lịch sử | gợi ý: orange fruit; Tran dynasty dragon
+van-8-2-item-059 | Ngữ văn 8 | “Dấu chân sinh thái” của mỗi người và thông điệp từ Trái Đất (Dương Xuân Thảo) | Bài 9. Hôm nay và ngày mai | gợi ý: ecological footprint Earth; saving nature environment
+van-8-2-unit-10 | Ngữ văn 8 | Sách – người bạn đồng hành | Bài 10. Sách – người bạn đồng hành
+van-8-2-item-063 | Ngữ văn 8 | Thách thức đầu tiên | Bài 10. Sách – người bạn đồng hành
+van-8-2-item-064 | Ngữ văn 8 | Đọc như một hành trình | Bài 10. Sách – người bạn đồng hành | gợi ý: reading journey books; reading community
+van-8-2-item-066 | Ngữ văn 8 | Thách thức thứ hai | Bài 10. Sách – người bạn đồng hành | gợi ý: reading challenge books; book fair community
+van-8-2-item-067 | Ngữ văn 8 | Kết nối cộng đồng người đọc | Bài 10. Sách – người bạn đồng hành
+van-8-2-item-069 | Ngữ văn 8 | Về đích: Ngày hội với sách | Bài 10. Sách – người bạn đồng hành | gợi ý: book festival community; reading event students
+van-9-1-unit-1 | Ngữ văn 9 | Thế giới kì ảo | Bài 1. Thế giới kì ảo | gợi ý: Vietnamese Dong Ho painting; old Han Nom book
+van-9-1-item-003 | Ngữ văn 9 | Chuyện người con gái Nam Xương (Nguyễn Dữ) | Bài 1. Thế giới kì ảo | gợi ý: shadow on wall; oil lamp night
+van-9-1-item-004 | Ngữ văn 9 | Thực hành tiếng Việt | Bài 1. Thế giới kì ảo | gợi ý: Achilles statue; Trojan horse
+van-9-1-item-005 | Ngữ văn 9 | Dế chọi (Bồ Tùng Linh) | Bài 1. Thế giới kì ảo | gợi ý: cricket fighting China; field cricket
+van-9-1-item-006 | Ngữ văn 9 | Thực hành tiếng Việt | Bài 1. Thế giới kì ảo
+van-9-1-item-007 | Ngữ văn 9 | Sơn Tinh – Thuỷ Tinh (trích, Nguyễn Nhược Pháp) | Bài 1. Thế giới kì ảo | gợi ý: Ba Vi mountain Vietnam; Red River flood
+van-9-1-item-009 | Ngữ văn 9 | Viết bài văn nghị luận về một vấn đề cần giải quyết (con người trong mối quan hệ với tự nhiên) | Bài 1. Thế giới kì ảo | gợi ý: plastic waste river; students planting trees
+van-9-1-item-011 | Ngữ văn 9 | Trình bày ý kiến về một sự việc có tính thời sự (con người trong mối quan hệ với tự nhiên) | Bài 1. Thế giới kì ảo | gợi ý: student giving speech; landslide road mountain
+van-9-1-item-014 | Ngữ văn 9 | Ngọc nữ về tay chân chủ (khuyết danh) | Bài 1. Thế giới kì ảo | gợi ý: Jade Emperor statue; Jade Emperor Pagoda
+van-9-1-unit-2 | Ngữ văn 9 | Những cung bậc tâm trạng | Bài 2. Những cung bậc tâm trạng | gợi ý: moon lute Vietnam; rain on window
+van-9-1-item-017 | Ngữ văn 9 | Nỗi niềm chinh phụ (trích Chinh phụ ngâm, nguyên tác của Đặng Trần Côn, bản dịch của Đoàn Thị Điểm (?)) | Bài 2. Những cung bậc tâm trạng | gợi ý: mulberry field; misty mountains
+van-9-1-item-018 | Ngữ văn 9 | Thực hành tiếng Việt | Bài 2. Những cung bậc tâm trạng | gợi ý: Vietnamese poetry emotional expression; classical Vietnamese literature illustration
+van-9-1-item-019 | Ngữ văn 9 | Tiếng đàn mưa (Bích Khê) | Bài 2. Những cung bậc tâm trạng | gợi ý: rain on window; Vietnamese poetry book
+van-9-1-item-020 | Ngữ văn 9 | Thực hành tiếng Việt | Bài 2. Những cung bậc tâm trạng | gợi ý: Vietnamese poetry recitation; emotional expression in literature
+van-9-1-item-021 | Ngữ văn 9 | Một thể thơ độc đáo của người Việt (Dương Lâm An) | Bài 2. Những cung bậc tâm trạng | gợi ý: vietnamese traditional poetry; reading old book
+van-9-1-item-023 | Ngữ văn 9 | Viết bài văn nghị luận phân tích một tác phẩm văn học (thơ song thất lục bát) | Bài 2. Những cung bậc tâm trạng
+van-9-1-item-025 | Ngữ văn 9 | Thảo luận về một vấn đề đáng quan tâm trong đời sống phù hợp với lứa tuổi (được gợi ra từ tác phẩm văn học) | Bài 2. Những cung bậc tâm trạng | gợi ý: students discussing; teenagers talking
+van-9-1-item-028 | Ngữ văn 9 | Nỗi sầu oán của người cung nữ (trích Cung oán ngâm khúc, Nguyễn Gia Thiều) | Bài 2. Những cung bậc tâm trạng | gợi ý: woman in ancient palace; sad traditional poetry

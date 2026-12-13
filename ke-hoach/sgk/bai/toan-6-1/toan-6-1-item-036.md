@@ -3,6 +3,9 @@ id: toan-6-1-item-036
 title: Tấm thiệp và phòng học của em
 images:
   - Scrapbooking - cardmaking.jpg | Ví dụ tấm thiệp thủ công trang trí bằng giấy màu.
+  - New Year greeting card (7964055846).jpg | Tấm thiệp chúc mừng trang trí cổ điển
+  - Paper usage.jpg | Các mẫu tấm thiệp và giấy trang trí
+  - 1925 Case Method Classroom Design Killam Korslund HBS Baker Library.jpg | Bản vẽ thiết kế mặt bằng phòng học
 videos:
   - GLbsDOsx4U0 | Gợi ý thực hành làm thiệp và tính tỉ lệ diện tích cửa so với nền phòng học.
   - uABO60PbiPY | Bài giảng trên kênh VietJack Tiểu học & THCS.

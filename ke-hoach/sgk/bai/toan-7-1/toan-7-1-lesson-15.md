@@ -3,6 +3,8 @@ id: toan-7-1-lesson-15
 title: Các trường hợp bằng nhau của tam giác vuông
 images:
   - Basic right triangle.svg | Hai cạnh gặp nhau ở ô vuông đỏ là hai cạnh góc vuông. Cạnh nghiêng đối diện góc vuông là cạnh huyền.
+  - Congruence of right triangles SS.png | Hai tam giác vuông bằng nhau theo cạnh
+  - Right triangle shows hyp legs.PNG | Tam giác vuông ghi chú cạnh huyền
 videos:
   - WpPEE7pwOlM | Chọn trường hợp bằng nhau dựa vào cạnh huyền, cạnh góc vuông và góc nhọn.
   - wJD786YMm8w | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

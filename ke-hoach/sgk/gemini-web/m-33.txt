@@ -1,25 +1,25 @@
-tin-9-2-lesson-15 | Tin học 9 | Bài toán tin học | Chủ đề 5. Giải quyết vấn đề với sự trợ giúp của máy tính | gợi ý: algorithm flowchart; source code screen
-tin-9-2-lesson-16 | Tin học 9 | Thực hành: Lập chương trình máy tính | Chủ đề 5. Giải quyết vấn đề với sự trợ giúp của máy tính | gợi ý: Scratch programming blocks; if else flowchart
-tin-9-2-lesson-17 | Tin học 9 | Tin học và thế giới nghề nghiệp | Chủ đề 6. Hướng nghiệp với tin học | gợi ý: Margaret Hamilton Apollo; server room technician
-gdcd-6-1-lesson-1 | Giáo dục công dân 6 | Tự hào về truyền thống gia đình, dòng họ |  | gợi ý: Vietnamese ancestral altar; Vietnamese pottery village
-gdcd-6-1-lesson-2 | Giáo dục công dân 6 | Yêu thương con người |  | gợi ý: blood donation; flood relief volunteers
-gdcd-6-1-lesson-3 | Giáo dục công dân 6 | Siêng năng, kiên trì |  | gợi ý: student studying desk; rice farmers Vietnam
-gdcd-6-1-lesson-4 | Giáo dục công dân 6 | Tôn trọng sự thật |  | gợi ý: Pinocchio illustration; fake news newspaper
-gdcd-6-1-lesson-5 | Giáo dục công dân 6 | Tự lập |  | gợi ý: children doing chores; child washing dishes
-gdcd-6-1-lesson-6 | Giáo dục công dân 6 | Tự nhận thức bản thân |  | gợi ý: child mirror reflection; self portrait drawing
-gdcd-6-2-lesson-7 | Giáo dục công dân 6 | Ứng phó với tình huống nguy hiểm |  | gợi ý: fire evacuation drill; lightning storm night
-gdcd-6-2-lesson-8 | Giáo dục công dân 6 | Tiết kiệm |  | gợi ý: piggy bank coins; dripping water tap
-gdcd-6-2-lesson-9 | Giáo dục công dân 6 | Công dân nước Cộng hoà xã hội chủ nghĩa Việt Nam |  | gợi ý: Vietnamese passport; Vietnam flag street
-gdcd-6-2-lesson-10 | Giáo dục công dân 6 | Quyền và nghĩa vụ cơ bản của công dân |  | gợi ý: ballot box voting; National Assembly Vietnam
-gdcd-6-2-lesson-11 | Giáo dục công dân 6 | Quyền cơ bản của trẻ em |  | gợi ý: child vaccination; children playing football
-gdcd-6-2-lesson-12 | Giáo dục công dân 6 | Thực hiện quyền trẻ em |  | gợi ý: Vietnamese school children; children's drawing
-gdcd-7-1-lesson-1 | Giáo dục công dân 7 | Tự hào về truyền thống quê hương |  | gợi ý: Quan ho singers; Bat Trang pottery
-gdcd-7-1-lesson-2 | Giáo dục công dân 7 | Quan tâm, cảm thông và chia sẻ |  | gợi ý: children hugging; volunteers helping elderly
-gdcd-7-1-lesson-3 | Giáo dục công dân 7 | Học tập tự giác, tích cực |  | gợi ý: student studying desk; children reading library
-gdcd-7-1-lesson-4 | Giáo dục công dân 7 | Giữ chữ tín |  | gợi ý: keeping promises; trust and honesty
-gdcd-7-1-lesson-5 | Giáo dục công dân 7 | Bảo tồn di sản văn hoá |  | gợi ý: bảo tồn di sản văn hóa; di tích lịch sử Việt Nam
-gdcd-7-2-lesson-6 | Giáo dục công dân 7 | Ứng phó với tâm lí căng thẳng |  | gợi ý: teen stress illustration; calm breathing student
-gdcd-7-2-lesson-7 | Giáo dục công dân 7 | Phòng, chống bạo lực học đường |  | gợi ý: school bullying prevention; anti-bullying classroom poster
-gdcd-7-2-lesson-8 | Giáo dục công dân 7 | Quản lí tiền |  | gợi ý: money management for students; pocket money budgeting
-gdcd-7-2-lesson-9 | Giáo dục công dân 7 | Phòng, chống tệ nạn xã hội |  | gợi ý: social evils prevention; anti social evils education
-gdcd-7-2-lesson-10 | Giáo dục công dân 7 | Quyền và nghĩa vụ của công dân trong gia đình |  | gợi ý: family responsibilities; Vietnamese family
+sudia-6-1-dia-li-lesson-3 | Lịch sử và Địa lí 6 | Tỉ lệ bản đồ. Tính khoảng cách thực tế dựa vào tỉ lệ bản đồ | Phần địa lí | gợi ý: map scale; calculating distance
+sudia-7-1-dia-li-lesson-9 | Lịch sử và Địa lí 7 | Vị trí địa lí, đặc điểm tự nhiên châu Phi | Chương 3. Châu Phi | gợi ý: Africa physical map; Sahara desert
+sudia-7-2-lich-su-lesson-14 | Lịch sử và Địa lí 7 | Ba lần kháng chiến chống quân xâm lược Mông – Nguyên | Chương 5. Đại Việt thời Lý – Trần – Hồ (1009 – 1407) | gợi ý: Bach Dang river stakes; Tran Hung Dao statue
+toan-6-2-lesson-29 | Toán 6 | Tính toán với số thập phân | Chương VII. Số thập phân
+toan-8-2-lesson-23 | Toán 8 | Phép cộng và phép trừ phân thức đại số | Chương VI. Phân thức đại số | gợi ý: adding algebraic fractions; math classroom students
+toan-8-2-lesson-36 | Toán 8 | Các trường hợp đồng dạng của hai tam giác vuông | Chương IX. Tam giác đồng dạng | gợi ý: right angle triangles, similar geometric shapes
+toan-8-2-item-034 | Toán 8 | Ứng dụng định lí Thalès, định lí Pythagore và tam giác đồng dạng để đo chiều cao, khoảng cách | Hoạt động thực hành trải nghiệm | gợi ý: measuring tree height using shadow; using triangle similarity outdoors
+toan-9-1-lesson-2 | Toán 9 | Giải hệ hai phương trình bậc nhất hai ẩn | Chương I. Phương trình và hệ hai phương trình bậc nhất hai ẩn | gợi ý: math lesson, two linear equations
+toan-9-1-lesson-7 | Toán 9 | Căn bậc hai và căn thức bậc hai | Chương III. Căn bậc hai và căn bậc ba | gợi ý: square root symbol; math student studying
+toan-9-2-lesson-22 | Toán 9 | Bảng tần số và biểu đồ tần số | Chương VII. Tần số và tần số tương đối | gợi ý: frequency table; bar chart math
+khtn-8-1-lesson-10 | Khoa học tự nhiên 8 | Oxide | Chương II. Một số hợp chất thông dụng | gợi ý: chemical laboratory bottles; chemistry experiment test tubes
+sudia-6-1-dia-li-lesson-1 | Lịch sử và Địa lí 6 | Hệ thống kinh, vĩ tuyến. Toạ độ địa lí | Phần địa lí | gợi ý: globe grid; map coordinates
+sudia-6-2-lich-su-lesson-16 | Lịch sử và Địa lí 6 | Các cuộc khởi nghĩa tiêu biểu giành độc lập trước thế kỉ X | Phần lịch sử | gợi ý: Trung Sisters painting; Lady Trieu statue
+sudia-7-1-lich-su-lesson-9 | Lịch sử và Địa lí 7 | Đất nước buổi đầu độc lập (939 – 967) | Chương 4. Đất nước dưới thời các vương triều Ngô – Đinh – Tiền Lê (939 – 1009) | gợi ý: Ngo Quyen victory Bach Dang; Co Loa citadel ancient
+toan-7-1-lesson-4 | Toán 7 | Thứ tự thực hiện các phép tính. Quy tắc chuyển vế | Chương I. Số hữu tỉ
+toan-7-2-lesson-24 | Toán 7 | Biểu thức đại số | Chương VII. Biểu thức đại số và đa thức một biến
+toan-7-2-lesson-28 | Toán 7 | Phép chia đa thức một biến | Chương VII. Biểu thức đại số và đa thức một biến
+toan-8-1-lesson-2 | Toán 8 | Đa thức | Chương I. Đa thức
+toan-8-1-lesson-20 | Toán 8 | Phân tích số liệu thống kê dựa vào biểu đồ | Chương V. Dữ liệu và biểu đồ | gợi ý: bar chart data analysis; statistical chart study
+toan-8-1-item-038 | Toán 8 | Phân tích đặc điểm khí hậu Việt Nam | Hoạt động thực hành trải nghiệm | gợi ý: climate chart Vietnam; weather statistics data
+toan-8-2-lesson-25 | Toán 8 | Phương trình bậc nhất một ẩn | Chương VII. Phương trình bậc nhất và hàm số bậc nhất | gợi ý: linear equation math, student studying algebra
+toan-8-2-lesson-32 | Toán 8 | Mối liên hệ giữa xác suất thực nghiệm với xác suất và ứng dụng | Chương VIII. Mở đầu về tính xác suất của biến cố | gợi ý: rolling dice; coin toss statistics
+toan-9-1-lesson-6 | Toán 9 | Bất phương trình bậc nhất một ẩn | Chương II. Phương trình và bất phương trình bậc nhất một ẩn | gợi ý: inequality number line; math classroom basic
+toan-9-2-lesson-27 | Toán 9 | Góc nội tiếp | Chương IX. Đường tròn ngoại tiếp và đường tròn nội tiếp | gợi ý: central angle inscribed angle; circle geometry math
+khtn-8-1-lesson-9 | Khoa học tự nhiên 8 | Base. Thang pH | Chương II. Một số hợp chất thông dụng | gợi ý: chemistry lab base scale; measuring pH liquid

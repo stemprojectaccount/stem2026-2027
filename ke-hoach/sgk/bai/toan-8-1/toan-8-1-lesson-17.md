@@ -3,6 +3,7 @@ id: toan-8-1-lesson-17
 title: Tính chất đường phân giác của tam giác
 images:
   - Angle bisector theorem. Proof.svg | Trong tam giác ABC, AD chia đôi góc A. Đường qua B song song với AD gặp phần kéo dài của CA tại E.
+  - Angle bisector proof.svg | Tam giác có đường phân giác chia cạnh đối
 videos:
   - RomXaRX1QY8 | Lập tỉ số đúng thứ tự khi đường phân giác chia cạnh đối diện thành hai đoạn.
   - VaX_OugdO6g | Bài giảng trên kênh VietJack Tiểu học & THCS.

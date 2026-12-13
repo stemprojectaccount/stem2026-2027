@@ -3,6 +3,10 @@ id: toan-6-2-lesson-32
 title: Điểm và đường thẳng
 images:
   - Collinearity at line.svg | Ba điểm A, B, C cùng nằm trên một đường thẳng, minh họa ba điểm thẳng hàng.
+  - Two parallel lines being crossed by a third line.svg | Hai đường thẳng song song bị cắt ngang
+  - Three Intersecting Lines.svg | Ba đường thẳng cắt nhau tại một điểm
+  - Dilation collinear points.svg | Hình vẽ các điểm thẳng hàng trên đường
+  - Rekto duonrekto segmento.svg | Hình vẽ đường thẳng, tia và đoạn thẳng
 videos:
   - oNCner81vOo | Nhận biết điểm thuộc đường thẳng, ba điểm thẳng hàng và hai đường thẳng song song hoặc cắt nhau.
   - Kp-1O8LqljE | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

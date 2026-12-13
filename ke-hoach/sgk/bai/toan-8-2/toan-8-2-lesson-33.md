@@ -7,6 +7,7 @@ images:
   - FS EH dia.png | Sơ đồ hình học minh họa các tỉ lệ cạnh trong tam giác liên quan đến bài học tam giác đồng dạng.
   - FS HC dia.png | Hình vẽ hình học minh họa các đoạn thẳng và tỉ số giúp học sinh tìm hiểu về tính chất đồng dạng.
   - Magnifying glass2.jpg | Kính lúp phóng to con tem giúp em hình dung rõ hơn về việc phóng to hình không làm méo.
+  - Similar Triangles.svg | Hai tam giác đồng dạng có góc bằng nhau
 videos:
   - NwevADUPX9Y | Bài giảng cùng bài trên YouTube.
   - DSaKTM_Kv-0 | Bài giảng trên kênh VietJack Tiểu học & THCS.

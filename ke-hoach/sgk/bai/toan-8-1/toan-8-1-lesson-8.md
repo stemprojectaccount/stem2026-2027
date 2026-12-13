@@ -3,6 +3,7 @@ id: toan-8-1-lesson-8
 title: Tổng và hiệu hai lập phương
 images:
   - Difference of squares and cubes visual proof.svg | Xem phần dưới của hình. Sau khi bỏ khối lập phương cạnh b, ba khối còn lại có chung một kích thước a − b.
+  - Sum and difference of 2 cubes.svg | Hình khối minh họa tổng hiệu hai lập phương
 videos:
   - 4B-6j1wfLh4 | Xem cách nhận ra hai lập phương và xác định dấu trong từng nhân tử.
   - qHXielOfmlE | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

@@ -4,6 +4,9 @@ title: Sự đồng quy của ba đường trung tuyến, ba đường phân gi�
 images:
   - Triangle centroid.svg | Ba trung điểm trên các cạnh được đánh dấu bằng chấm nhỏ; ba đường trung tuyến (nối đỉnh với trung điểm cạnh đối diện) cùng đi qua một điểm, biểu diễn bằng vòng tròn màu hồng.
   - Triangle incenter.svg | Ba đường phân giác chia đôi các góc tại A, B, C và cùng đi qua điểm màu vàng.
+  - Triangle.Centroid.svg | Ba đường trung tuyến cắt nhau một điểm
+  - Triangle centroid el.svg | Trọng tâm giao điểm ba đường trung tuyến
+  - Triangle.Incircle.svg | Giao điểm ba đường phân giác tam giác
 videos:
   - VuygCmu2BrE | So sánh cách dựng và tính chất giao điểm của ba trung tuyến với ba đường phân giác.
   - 7aVOfcYv6Y0 | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.

@@ -1,25 +1,25 @@
-van-9-1-item-020 | Ngữ văn 9 | Thực hành tiếng Việt | Bài 2. Những cung bậc tâm trạng | gợi ý: Vietnamese poetry recitation; emotional expression in literature
-van-9-1-item-021 | Ngữ văn 9 | Một thể thơ độc đáo của người Việt (Dương Lâm An) | Bài 2. Những cung bậc tâm trạng | gợi ý: vietnamese traditional poetry; reading old book
-van-9-1-item-023 | Ngữ văn 9 | Viết bài văn nghị luận phân tích một tác phẩm văn học (thơ song thất lục bát) | Bài 2. Những cung bậc tâm trạng
-van-9-1-item-025 | Ngữ văn 9 | Thảo luận về một vấn đề đáng quan tâm trong đời sống phù hợp với lứa tuổi (được gợi ra từ tác phẩm văn học) | Bài 2. Những cung bậc tâm trạng | gợi ý: students discussing; teenagers talking
-van-9-1-item-028 | Ngữ văn 9 | Nỗi sầu oán của người cung nữ (trích Cung oán ngâm khúc, Nguyễn Gia Thiều) | Bài 2. Những cung bậc tâm trạng | gợi ý: woman in ancient palace; sad traditional poetry
-van-9-1-unit-3 | Ngữ văn 9 | Hồn nước nằm trong tiếng mẹ cha | Bài 3. Hồn nước nằm trong tiếng mẹ cha
-van-9-1-item-031 | Ngữ văn 9 | Kim – Kiều gặp gỡ (trích Truyện Kiều, Nguyễn Du) | Bài 3. Hồn nước nằm trong tiếng mẹ cha | gợi ý: traditional Vietnamese couple meeting; old poetic scene in Vietnam
-van-9-1-item-032 | Ngữ văn 9 | Thực hành tiếng Việt | Bài 3. Hồn nước nằm trong tiếng mẹ cha | gợi ý: Vietnamese school classroom; teacher talking to students
-van-9-1-item-033 | Ngữ văn 9 | Lục Vân Tiên đánh cướp, cứu Kiều Nguyệt Nga (trích Truyện Lục Vân Tiên, Nguyễn Đình Chiểu) | Bài 3. Hồn nước nằm trong tiếng mẹ cha | gợi ý: ancient vietnamese literature book; traditional hero painting
-van-9-1-item-034 | Ngữ văn 9 | Thực hành tiếng Việt | Bài 3. Hồn nước nằm trong tiếng mẹ cha | gợi ý: Vietnamese traditional books; student reading poetry
-van-9-1-item-035 | Ngữ văn 9 | Tự tình (bài 2) (Hồ Xuân Hương) | Bài 3. Hồn nước nằm trong tiếng mẹ cha | gợi ý: crying woman; traditional Vietnamese poem
-van-9-1-item-037 | Ngữ văn 9 | Viết bài văn nghị luận về một vấn đề cần giải quyết (trong đời sống của học sinh hiện nay) | Bài 3. Hồn nước nằm trong tiếng mẹ cha | gợi ý: student writing essay; teen studying together
-van-9-1-item-039 | Ngữ văn 9 | Trình bày ý kiến về một vấn đề có tính thời sự trong đời sống của lứa tuổi học sinh hiện nay | Bài 3. Hồn nước nằm trong tiếng mẹ cha | gợi ý: students group discussion; teenager using smartphone
-van-9-1-item-042 | Ngữ văn 9 | Kiều ở lầu Ngưng Bích (trích Truyện Kiều, Nguyễn Du) | Bài 3. Hồn nước nằm trong tiếng mẹ cha | gợi ý: lonely tower sea; sad girl sunset
-van-9-1-unit-4 | Ngữ văn 9 | Khám phá vẻ đẹp văn chương | Bài 4. Khám phá vẻ đẹp văn chương | gợi ý: Nguyen Du Truyen Kieu; Vietnamese literature beauty
-van-9-1-item-046 | Ngữ văn 9 | “Người con gái Nam Xương” – một bi kịch của con người (Nguyễn Đăng Na) | Bài 4. Khám phá vẻ đẹp văn chương | gợi ý: Nguyen Dang Na; Truyen Nguoi con gai Nam Xuong
-van-9-1-item-047 | Ngữ văn 9 | Thực hành tiếng Việt | Bài 4. Khám phá vẻ đẹp văn chương
-van-9-1-item-048 | Ngữ văn 9 | Từ “Thằng quỷ nhỏ” của Nguyễn Nhật Ánh nghĩ về những phẩm chất của một tác phẩm viết cho thiếu nhi (Trần Văn Toàn) | Bài 4. Khám phá vẻ đẹp văn chương | gợi ý: children book review; smiling young reader
-van-9-1-item-049 | Ngữ văn 9 | Thực hành tiếng Việt | Bài 4. Khám phá vẻ đẹp văn chương | gợi ý: vietnamese textbook open; studying literature class
-van-9-1-item-050 | Ngữ văn 9 | Ngày xưa (Vũ Cao) | Bài 4. Khám phá vẻ đẹp văn chương
-van-9-1-item-052 | Ngữ văn 9 | Viết bài văn nghị luận phân tích một tác phẩm văn học (truyện) | Bài 4. Khám phá vẻ đẹp văn chương | gợi ý: writing essay student desk; analysis literature book
-van-9-1-item-054 | Ngữ văn 9 | Thảo luận về một vấn đề đáng quan tâm trong đời sống phù hợp với lứa tuổi (Làm thế nào để học tốt môn Ngữ văn?) | Bài 4. Khám phá vẻ đẹp văn chương | gợi ý: students discussing study; school book reading
-van-9-1-item-057 | Ngữ văn 9 | “Hoàng Hạc lâu tống Mạnh Hạo Nhiên chi Quảng Lăng”, một bài thơ tiễn biệt tiêu biểu trong thơ Đường (Nguyễn Khắc Phi) | Bài 4. Khám phá vẻ đẹp văn chương | gợi ý: yellow crane tower poetry; classical chinese poem landscape
-van-9-1-unit-5 | Ngữ văn 9 | Đối diện với nỗi đau | Bài 5. Đối diện với nỗi đau | gợi ý: sad drama theater actors; dramatic poetry books
-van-9-1-item-060 | Ngữ văn 9 | Rô-mê-ô và Giu-li-ét (trích, Uy-li-am Sếch-xpia) | Bài 5. Đối diện với nỗi đau
+anh-8-1-unit-5 | Tiếng Anh 8 | Our customs and traditions |  | gợi ý: ancestor altar Vietnam; banh chung Tet
+anh-8-1-unit-6 | Tiếng Anh 8 | Lifestyles |  | gợi ý: dog sled Alaska; igloo snow house
+anh-8-2-unit-7 | Tiếng Anh 8 | Environmental protection |  | gợi ý: beach cleanup volunteers; coral reef fish
+anh-8-2-unit-8 | Tiếng Anh 8 | Shopping |  | gợi ý: farmers market stall; supermarket price tags
+anh-8-2-unit-9 | Tiếng Anh 8 | Natural disasters |  | gợi ý: volcano eruption lava; tornado funnel cloud
+anh-8-2-unit-10 | Tiếng Anh 8 | Communication in the future |  | gợi ý: video conference call; homing pigeon message
+anh-8-2-unit-11 | Tiếng Anh 8 | Science and technology |  | gợi ý: fingerprint scanner device; educational robot classroom
+anh-8-2-unit-12 | Tiếng Anh 8 | Life on other planets |  | gợi ý: Mars surface rover; solar system planets
+anh-9-1-unit-1 | Tiếng Anh 9 | Local community |  | gợi ý: Bat Trang pottery; conical hat making
+anh-9-1-unit-2 | Tiếng Anh 9 | City life |  | gợi ý: Ho Chi Minh City traffic; Hanoi metro train
+anh-9-1-unit-3 | Tiếng Anh 9 | Healthy living for teens |  | gợi ý: balanced diet food plate; teenagers jogging park
+anh-9-1-unit-4 | Tiếng Anh 9 | Remembering the past |  | gợi ý: historical artifacts; traditional Vietnamese crafts
+anh-9-1-unit-5 | Tiếng Anh 9 | Our experiences |  | gợi ý: english grammar past simple vs present perfect; english vocabulary travel experiences
+anh-9-1-unit-6 | Tiếng Anh 9 | Vietnamese lifestyle: Then and now |  | gợi ý: traditional lifestyle Vietnam; modern daily life
+anh-9-2-unit-7 | Tiếng Anh 9 | Natural wonders of the world |  | gợi ý: natural wonder landscape; Ha Long Bay Vietnam
+anh-9-2-unit-8 | Tiếng Anh 9 | Tourism |  | gợi ý: tourism vietnam; travel destinations
+anh-9-2-unit-9 | Tiếng Anh 9 | World englishes |  | gợi ý: world englishes map; english speaking countries flags
+anh-9-2-unit-10 | Tiếng Anh 9 | Planet earth |  | gợi ý: earth globe; natural landscapes
+anh-9-2-unit-11 | Tiếng Anh 9 | Electronic devices |  | gợi ý: electronic devices; modern technology
+anh-9-2-unit-12 | Tiếng Anh 9 | Career choices |  | gợi ý: teenager choosing career; job interview teenagers
+khtn-8-2-lesson-24 | Khoa học tự nhiên 8 | Cường độ dòng điện và hiệu điện thế | Chương V. Điện | gợi ý: electric circuit meter; voltage and current
+khtn-8-2-lesson-25 | Khoa học tự nhiên 8 | Thực hành đo cường độ dòng điện và hiệu điện thế | Chương V. Điện | gợi ý: ammeter voltmeter; electrical circuit measurement
+khtn-8-2-lesson-26 | Khoa học tự nhiên 8 | Năng lượng nhiệt và nội năng | Chương VI. Nhiệt | gợi ý: hot water steam; metal spoon in hot tea
+khtn-8-2-lesson-27 | Khoa học tự nhiên 8 | Thực hành đo năng lượng nhiệt bằng joulemeter | Chương VI. Nhiệt | gợi ý: science lab joulemeter; measuring thermal energy
+khtn-8-2-lesson-28 | Khoa học tự nhiên 8 | Sự truyền nhiệt | Chương VI. Nhiệt | gợi ý: heat transfer examples; hot and cold objects

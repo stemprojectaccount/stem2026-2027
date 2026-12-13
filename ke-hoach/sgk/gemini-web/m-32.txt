@@ -1,25 +1,25 @@
-tin-8-2-lesson-11b | Tin học 8 | Thực hành tổng hợp | Chủ đề 4. Ứng dụng tin học | gợi ý: poster design; book fair poster
-tin-8-2-lesson-12 | Tin học 8 | Từ thuật toán đến chương trình | Chủ đề 5. Giải quyết vấn đề với sự trợ giúp của máy tính | gợi ý: Scratch programming; algorithm flowchart
-tin-8-2-lesson-13 | Tin học 8 | Biểu diễn dữ liệu | Chủ đề 5. Giải quyết vấn đề với sự trợ giúp của máy tính | gợi ý: Scratch programming blocks; computer variable
-tin-8-2-lesson-14 | Tin học 8 | Cấu trúc điều khiển | Chủ đề 5. Giải quyết vấn đề với sự trợ giúp của máy tính | gợi ý: robot vacuum cleaner; loop flowchart
-tin-8-2-lesson-15 | Tin học 8 | Gỡ lỗi | Chủ đề 5. Giải quyết vấn đề với sự trợ giúp của máy tính | gợi ý: software debugging; first computer bug moth
-tin-8-2-lesson-16 | Tin học 8 | Tin học với nghề nghiệp | Chủ đề 6. Hướng nghiệp với Tin học | gợi ý: women programmers computer; smart farming sensor
-tin-9-1-lesson-1 | Tin học 9 | Thế giới kĩ thuật số | Chủ đề 1. Máy tính và cộng đồng | gợi ý: microcontroller chip; barcode scanner supermarket
-tin-9-1-lesson-2 | Tin học 9 | Thông tin trong giải quyết vấn đề | Chủ đề 2. Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin | gợi ý: museum opening hours sign; bus timetable
-tin-9-1-lesson-3 | Tin học 9 | Thực hành: Đánh giá chất lượng thông tin | Chủ đề 2. Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin | gợi ý: snake plant pot; internet search laptop
-tin-9-1-lesson-4 | Tin học 9 | Một số vấn đề pháp lí về sử dụng dịch vụ Internet | Chủ đề 3. Đạo đức, pháp luật và văn hoá trong môi trường số | gợi ý: cyberbullying; online privacy protection
-tin-9-1-lesson-5 | Tin học 9 | Tìm hiểu phần mềm mô phỏng | Chủ đề 4. Ứng dụng tin học | gợi ý: flight simulator cockpit; solar system model
-tin-9-1-lesson-6 | Tin học 9 | Thực hành: Khai thác phần mềm mô phỏng | Chủ đề 4. Ứng dụng tin học | gợi ý: simple electric circuit; parabola graph
-tin-9-1-lesson-7 | Tin học 9 | Trình bày thông tin trong trao đổi và hợp tác | Chủ đề 4. Ứng dụng tin học | gợi ý: mind map; line chart example
-tin-9-2-lesson-8 | Tin học 9 | Thực hành: Sử dụng công cụ trực quan trình bày thông tin trong trao đổi và hợp tác | Chủ đề 4. Ứng dụng tin học | gợi ý: student group presentation; mind map
-tin-9-2-lesson-9a | Tin học 9 | Sử dụng công cụ xác thực dữ liệu | A. Sử dụng bảng tính điện tử nâng cao | gợi ý: spreadsheet table; household budget
-tin-9-2-lesson-10a | Tin học 9 | Sử dụng hàm COUNTIF | A. Sử dụng bảng tính điện tử nâng cao | gợi ý: spreadsheet software; household expenses
-tin-9-2-lesson-11a | Tin học 9 | Sử dụng hàm SUMIF | A. Sử dụng bảng tính điện tử nâng cao | gợi ý: SUMIF function spreadsheet; conditional sum Excel
-tin-9-2-lesson-12a | Tin học 9 | Sử dụng hàm IF | A. Sử dụng bảng tính điện tử nâng cao | gợi ý: spreadsheet IF function; Excel IF formula
-tin-9-2-lesson-13a | Tin học 9 | Hoàn thiện bảng tính quản lí tài chính gia đình | A. Sử dụng bảng tính điện tử nâng cao | gợi ý: spreadsheet family budget; Excel budget table
-tin-9-2-lesson-9b | Tin học 9 | Các chức năng chính của phần mềm làm video | B. Làm quen với phần mềm làm video | gợi ý: video editing software; film strip frames
-tin-9-2-lesson-10b | Tin học 9 | Chuẩn bị dữ liệu và dựng video | B. Làm quen với phần mềm làm video | gợi ý: film storyboard; video camera tripod
-tin-9-2-lesson-11b | Tin học 9 | Thực hành: Dựng video theo kịch bản | B. Làm quen với phần mềm làm video | gợi ý: film subtitles; video editing workstation
-tin-9-2-lesson-12b | Tin học 9 | Hoàn thành việc dựng video | B. Làm quen với phần mềm làm video | gợi ý: microphone recording; audio waveform editor
-tin-9-2-lesson-13b | Tin học 9 | Biên tập và xuất video | B. Làm quen với phần mềm làm video | gợi ý: video editing timeline; film clapperboard
-tin-9-2-lesson-14 | Tin học 9 | Giải quyết vấn đề | Chủ đề 5. Giải quyết vấn đề với sự trợ giúp của máy tính | gợi ý: flowchart symbols; classroom bookshelf
+toan-6-1-lesson-6 | Toán 6 | Luỹ thừa với số mũ tự nhiên | Chương I. Tập hợp các số tự nhiên
+toan-6-1-lesson-15 | Toán 6 | Quy tắc dấu ngoặc | Chương III. Số nguyên
+toan-7-1-lesson-3 | Toán 7 | Luỹ thừa với số mũ tự nhiên của một số hữu tỉ | Chương I. Số hữu tỉ
+toan-7-2-lesson-26 | Toán 7 | Phép cộng và phép trừ đa thức một biến | Chương VII. Biểu thức đại số và đa thức một biến
+toan-7-2-item-033 | Toán 7 | Đại lượng tỉ lệ trong đời sống | Hoạt động thực hành trải nghiệm
+toan-8-2-lesson-31 | Toán 8 | Cách tính xác suất của biến cố bằng tỉ số | Chương VIII. Mở đầu về tính xác suất của biến cố | gợi ý: roulette wheel numbers; tossing a coin
+toan-9-1-lesson-3 | Toán 9 | Giải bài toán bằng cách lập hệ phương trình | Chương I. Phương trình và hệ hai phương trình bậc nhất hai ẩn | gợi ý: math students solving equations; writing word problems
+toan-9-1-lesson-11 | Toán 9 | Tỉ số lượng giác của góc nhọn | Chương IV. Hệ thức lượng trong tam giác vuông | gợi ý: right triangle math; student studying geometry
+toan-9-1-lesson-13 | Toán 9 | Mở đầu về đường tròn | Chương V. Đường tròn | gợi ý: circle geometry; drawing compass math
+toan-9-2-lesson-23 | Toán 9 | Bảng tần số tương đối và biểu đồ tần số tương đối | Chương VII. Tần số và tần số tương đối | gợi ý: relative frequency table; percentage bar chart
+khtn-8-1-lesson-17 | Khoa học tự nhiên 8 | Lực đẩy Archimedes | Chương III. Khối lượng riêng và áp suất | gợi ý: submerged block in water; spring balance measuring weight
+khtn-8-2-lesson-40 | Khoa học tự nhiên 8 | Sinh sản ở người | Chương VII. Sinh học cơ thể người | gợi ý: human reproductive system; pregnant mother and baby
+sudia-6-1-lich-su-lesson-4 | Lịch sử và Địa lí 6 | Nguồn gốc loài người | Phần lịch sử | gợi ý: human evolution skulls; Homo erectus Java skull
+sudia-6-1-lich-su-lesson-8 | Lịch sử và Địa lí 6 | Ấn Độ cổ đại | Phần lịch sử | gợi ý: Sanchi Stupa; Ashoka pillar
+sudia-6-1-lich-su-lesson-9 | Lịch sử và Địa lí 6 | Trung Quốc cổ đại | Phần lịch sử | gợi ý: Terracotta Army; Great Wall of China
+sudia-7-1-lich-su-lesson-3 | Lịch sử và Địa lí 7 | Phong trào Văn hoá Phục hưng và Cải cách tôn giáo | Chương 1. Tây Âu từ thế kỉ V đến nửa đầu thế kỉ XVI | gợi ý: Michelangelo David statue; Martin Luther 95 theses
+toan-8-1-lesson-18 | Toán 8 | Thu thập và phân loại dữ liệu | Chương V. Dữ liệu và biểu đồ
+toan-8-1-item-035 | Toán 8 | Công thức lãi kép | Hoạt động thực hành trải nghiệm | gợi ý: compound interest calculator; bank saving money
+toan-8-1-item-036 | Toán 8 | Thực hiện tính toán trên đa thức với phần mềm GeoGebra | Hoạt động thực hành trải nghiệm | gợi ý: geogebra software screen; math computer class
+toan-8-2-lesson-28 | Toán 8 | Hàm số bậc nhất và đồ thị của hàm số bậc nhất | Chương VII. Phương trình bậc nhất và hàm số bậc nhất | gợi ý: linear function graph; math classroom
+toan-8-2-lesson-30 | Toán 8 | Kết quả có thể và kết quả thuận lợi | Chương VIII. Mở đầu về tính xác suất của biến cố | gợi ý: rolling dice, spinning wheel
+khtn-8-1-lesson-16 | Khoa học tự nhiên 8 | Áp suất chất lỏng. Áp suất khí quyển | Chương III. Khối lượng riêng và áp suất | gợi ý: underwater submarine; atmospheric pressure mountain
+khtn-8-1-lesson-18 | Khoa học tự nhiên 8 | Tác dụng làm quay của lực. Moment lực | Chương IV. Tác dụng làm quay của lực | gợi ý: opening door, wrench turning nut
+khtn-8-2-lesson-22 | Khoa học tự nhiên 8 | Mạch điện đơn giản | Chương V. Điện | gợi ý: simple electric circuit; science class school
+sudia-6-1-lich-su-lesson-7 | Lịch sử và Địa lí 6 | Ai Cập và Lưỡng Hà cổ đại | Phần lịch sử | gợi ý: Giza pyramids; cuneiform clay tablet

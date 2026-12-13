@@ -1,25 +1,25 @@
-van-9-2-item-068 | Ngữ văn 9 | Về đích: Ngày hội với sách | Bài 10. Văn học – lịch sử tâm hồn | gợi ý: book festival exhibition; students reading books together
-van-9-2-item-069 | Ngữ văn 9 | Phát triển văn hoá đọc | Bài 10. Văn học – lịch sử tâm hồn | gợi ý: reading books; teenagers reading library
-anh-6-1-unit-1 | Tiếng Anh 6 | My new school |  | gợi ý: Vietnamese school students; drawing compass
-anh-6-1-unit-2 | Tiếng Anh 6 | My house |  | gợi ý: stilt house Vietnam; chest of drawers
-anh-6-1-unit-3 | Tiếng Anh 6 | My friends |  | gợi ý: students picnic park; friends playing chess
-anh-6-1-unit-4 | Tiếng Anh 6 | My neighbourhood |  | gợi ý: railway station Vietnam; city square Vietnam
-anh-6-1-unit-5 | Tiếng Anh 6 | Natural wonders of viet nam |  | gợi ý: Ha Long Bay; hiking compass
-anh-6-1-unit-6 | Tiếng Anh 6 | Our tet holiday |  | gợi ý: Tet peach blossom; banh chung
-anh-6-2-unit-7 | Tiếng Anh 6 | Television |  | gợi ý: television studio; remote control television
-anh-6-2-unit-8 | Tiếng Anh 6 | Sports and games |  | gợi ý: badminton racket; swimming goggles
-anh-6-2-unit-9 | Tiếng Anh 6 | Cities of the world |  | gợi ý: Sydney Opera House; floating market boats
-anh-6-2-unit-10 | Tiếng Anh 6 | Our houses in the future |  | gợi ý: solar panels roof; robot vacuum cleaner
-anh-6-2-unit-11 | Tiếng Anh 6 | Our greener world |  | gợi ý: recycling bins; reusable shopping bag
-anh-6-2-unit-12 | Tiếng Anh 6 | Robots |  | gợi ý: humanoid robot; industrial robot arm
-anh-7-1-unit-1 | Tiếng Anh 7 | Hobbies |  | gợi ý: dollhouse; horse riding
-anh-7-1-unit-2 | Tiếng Anh 7 | Healthy living |  | gợi ý: fresh vegetables market; lip balm
-anh-7-1-unit-3 | Tiếng Anh 7 | Community service |  | gợi ý: volunteers planting trees; beach cleanup volunteers
-anh-7-1-unit-4 | Tiếng Anh 7 | Music and arts |  | gợi ý: music instruments; art gallery
-anh-7-1-unit-5 | Tiếng Anh 7 | Food and drink |  | gợi ý: food and drink vocabulary; healthy eating plate
-anh-7-1-unit-6 | Tiếng Anh 7 | A visit to a school |  | gợi ý: school campus Vietnam; students in classroom
-anh-7-2-unit-7 | Tiếng Anh 7 | Traffic |  | gợi ý: traffic safety; road signs
-anh-7-2-unit-8 | Tiếng Anh 7 | Films |  | gợi ý: film genres; movie poster
-anh-7-2-unit-9 | Tiếng Anh 7 | Festivals around the world |  | gợi ý: world festival; international celebration
-anh-7-2-unit-10 | Tiếng Anh 7 | Energy sources |  | gợi ý: renewable energy sources; solar panels wind turbines
-anh-7-2-unit-11 | Tiếng Anh 7 | Travelling in the future |  | gợi ý: future transport; futuristic vehicles
+tin-7-2-lesson-14 | Tin học 7 | Thuật toán tìm kiếm tuần tự | Chủ đề 5. Giải quyết vấn đề với sự trợ giúp của máy tính | gợi ý: linear search algorithm; library card catalog
+tin-7-2-lesson-15 | Tin học 7 | Thuật toán tìm kiếm nhị phân | Chủ đề 5. Giải quyết vấn đề với sự trợ giúp của máy tính | gợi ý: binary search algorithm; dictionary pages
+tin-7-2-lesson-16 | Tin học 7 | Thuật toán sắp xếp | Chủ đề 5. Giải quyết vấn đề với sự trợ giúp của máy tính | gợi ý: bubble sort; selection sort
+tin-8-1-lesson-1 | Tin học 8 | Lược sử công cụ tính toán | Chủ đề 1. Máy tính và cộng đồng | gợi ý: Pascaline calculator; ENIAC computer
+tin-8-1-lesson-2 | Tin học 8 | Thông tin trong môi trường số | Chủ đề 2. Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin | gợi ý: data center servers; fake news
+tin-8-1-lesson-3 | Tin học 8 | Thực hành: Khai thác thông tin số | Chủ đề 2. Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin | gợi ý: digital information search; online search skills
+tin-8-1-lesson-4 | Tin học 8 | Đạo đức và văn hoá trong sử dụng công nghệ kĩ thuật số | Chủ đề 3. Đạo đức, pháp luật và văn hoá trong môi trường số | gợi ý: digital ethics; online culture
+tin-8-1-lesson-5 | Tin học 8 | Sử dụng bảng tính giải quyết bài toán thực tế | Chủ đề 4. Ứng dụng tin học | gợi ý: spreadsheet data; computer screen finance
+tin-8-1-lesson-6 | Tin học 8 | Sắp xếp và lọc dữ liệu | Chủ đề 4. Ứng dụng tin học | gợi ý: spreadsheet sort filter; data table sorting
+tin-8-1-lesson-7 | Tin học 8 | Trình bày dữ liệu bằng biểu đồ | Chủ đề 4. Ứng dụng tin học | gợi ý: excel chart; data visualization
+tin-8-1-lesson-8a | Tin học 8 | Làm việc với danh sách dạng liệt kê và hình ảnh trong văn bản | Chủ đề 4. Ứng dụng tin học | gợi ý: bullet list in text document; insert image into document
+tin-8-1-lesson-8b | Tin học 8 | Phần mềm chỉnh sửa ảnh | Chủ đề 4. Ứng dụng tin học | gợi ý: photo editing software; computer editing tools
+tin-8-2-lesson-9a | Tin học 8 | Tạo đầu trang, chân trang cho văn bản | Chủ đề 4. Ứng dụng tin học | gợi ý: page number book; book page header
+tin-8-2-lesson-10a | Tin học 8 | Định dạng nâng cao cho trang chiếu | Chủ đề 4. Ứng dụng tin học | gợi ý: color wheel; projector presentation classroom
+tin-8-2-lesson-11a | Tin học 8 | Sử dụng bản mẫu tạo bài trình chiếu | Chủ đề 4. Ứng dụng tin học | gợi ý: presentation slide; slide show presentation
+tin-8-2-lesson-9b | Tin học 8 | Thay đổi khung hình, kích thước ảnh | Chủ đề 4. Ứng dụng tin học | gợi ý: image cropping; aspect ratio comparison
+tin-8-2-lesson-10b | Tin học 8 | Thêm văn bản, tạo hiệu ứng cho ảnh | Chủ đề 4. Ứng dụng tin học | gợi ý: GIMP screenshot; blurred background photo
+tin-8-2-lesson-11b | Tin học 8 | Thực hành tổng hợp | Chủ đề 4. Ứng dụng tin học | gợi ý: poster design; book fair poster
+tin-8-2-lesson-12 | Tin học 8 | Từ thuật toán đến chương trình | Chủ đề 5. Giải quyết vấn đề với sự trợ giúp của máy tính | gợi ý: Scratch programming; algorithm flowchart
+tin-8-2-lesson-13 | Tin học 8 | Biểu diễn dữ liệu | Chủ đề 5. Giải quyết vấn đề với sự trợ giúp của máy tính | gợi ý: Scratch programming blocks; computer variable
+tin-8-2-lesson-14 | Tin học 8 | Cấu trúc điều khiển | Chủ đề 5. Giải quyết vấn đề với sự trợ giúp của máy tính | gợi ý: robot vacuum cleaner; loop flowchart
+tin-8-2-lesson-15 | Tin học 8 | Gỡ lỗi | Chủ đề 5. Giải quyết vấn đề với sự trợ giúp của máy tính | gợi ý: software debugging; first computer bug moth
+tin-8-2-lesson-16 | Tin học 8 | Tin học với nghề nghiệp | Chủ đề 6. Hướng nghiệp với Tin học | gợi ý: women programmers computer; smart farming sensor
+tin-9-1-lesson-1 | Tin học 9 | Thế giới kĩ thuật số | Chủ đề 1. Máy tính và cộng đồng | gợi ý: microcontroller chip; barcode scanner supermarket
+tin-9-1-lesson-2 | Tin học 9 | Thông tin trong giải quyết vấn đề | Chủ đề 2. Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin | gợi ý: museum opening hours sign; bus timetable

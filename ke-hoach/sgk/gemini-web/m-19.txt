@@ -1,25 +1,25 @@
-van-9-2-item-026 | Ngữ văn 9 | Thảo luận về một vấn đề đáng quan tâm trong đời sống phù hợp với lứa tuổi (được gợi ra từ tác phẩm văn học) | Bài 7. Hồn thơ muôn điệu
-van-9-2-item-029 | Ngữ văn 9 | Miền quê (Nguyễn Khoa Điềm) | Bài 7. Hồn thơ muôn điệu
-van-9-2-unit-8 | Ngữ văn 9 | Tiếng nói của lương tri | Bài 8. Tiếng nói của lương tri
-van-9-2-item-033 | Ngữ văn 9 | Đấu tranh cho một thế giới hoà bình (trích, Ga-bri-en Gác-xi-a Mác-két) | Bài 8. Tiếng nói của lương tri
-van-9-2-item-034 | Ngữ văn 9 | Thực hành tiếng Việt | Bài 8. Tiếng nói của lương tri
-van-9-2-item-035 | Ngữ văn 9 | Biến đổi khí hậu – mối đe doạ sự tồn vong của hành tinh chúng ta (trích Phát biểu của Tổng Thư kí Liên hợp quốc về biến đổi khí hậu, An-tô-ni-ô Gu-tê-rét) | Bài 8. Tiếng nói của lương tri
-van-9-2-item-036 | Ngữ văn 9 | Thực hành tiếng Việt | Bài 8. Tiếng nói của lương tri
-van-9-2-item-037 | Ngữ văn 9 | Bài ca chúc Tết thanh niên (Phan Bội Châu) | Bài 8. Tiếng nói của lương tri
-van-9-2-item-039 | Ngữ văn 9 | Viết bài văn nghị luận về một vấn đề cần giải quyết (trong đời sống xã hội) | Bài 8. Tiếng nói của lương tri | gợi ý: students discussing environment; plastic waste collection
-van-9-2-item-041 | Ngữ văn 9 | Trình bày ý kiến về một sự việc có tính thời sự (trong đời sống của cộng đồng, đất nước, nhân loại) | Bài 8. Tiếng nói của lương tri | gợi ý: student public speaking; classroom presentation
-van-9-2-item-044 | Ngữ văn 9 | Chuẩn bị hành trang (Vũ Khoan) | Bài 8. Tiếng nói của lương tri | gợi ý: Vietnamese students classroom; students computer lab
-van-9-2-unit-9 | Ngữ văn 9 | Đi và suy ngẫm | Bài 9. Đi và suy ngẫm | gợi ý: Vietnam landscape travel; Ha Long Bay
-van-9-2-item-047 | Ngữ văn 9 | Yên Tử, núi thiêng (Thi Sảnh) | Bài 9. Đi và suy ngẫm | gợi ý: Yên Tử pagoda; Yen Tu mountain Quang Ninh
-van-9-2-item-048 | Ngữ văn 9 | Thực hành tiếng Việt | Bài 9. Đi và suy ngẫm | gợi ý: Vietnamese textbook writing; student notebook
-van-9-2-item-049 | Ngữ văn 9 | Văn hoá hoa – cây cảnh (Trần Quốc Vượng) | Bài 9. Đi và suy ngẫm | gợi ý: bonsai Vietnam; peach blossom Tet Hanoi; flower market Vietnam
-van-9-2-item-050 | Ngữ văn 9 | Thực hành tiếng Việt | Bài 9. Đi và suy ngẫm | gợi ý: student writing notebook; Vietnamese handwriting
-van-9-2-item-051 | Ngữ văn 9 | Tình sông núi (Trần Mai Ninh) | Bài 9. Đi và suy ngẫm | gợi ý: battlefield landscape; poem book
-van-9-2-item-053 | Ngữ văn 9 | Viết bài thuyết minh về một danh lam thắng cảnh hay một di tích lịch sử | Bài 9. Đi và suy ngẫm | gợi ý: historic temple Vietnam; scenic landscape travel
-van-9-2-item-055 | Ngữ văn 9 | Thuyết minh về một danh lam thắng cảnh hay một di tích lịch sử | Bài 9. Đi và suy ngẫm | gợi ý: historic citadel vietnam; ancient temple architecture
-van-9-2-item-058 | Ngữ văn 9 | Khu Trung tâm Hoàng thành Thăng Long – Hà Nội | Bài 9. Đi và suy ngẫm | gợi ý: Imperial Citadel of Hanoi; ancient citadel gate
-van-9-2-unit-10 | Ngữ văn 9 | Văn học – lịch sử tâm hồn | Bài 10. Văn học – lịch sử tâm hồn | gợi ý: teen reading books; students in library
-van-9-2-item-062 | Ngữ văn 9 | Thách thức đầu tiên | Bài 10. Văn học – lịch sử tâm hồn | gợi ý: young reader reading book; teenagers studying literature
-van-9-2-item-063 | Ngữ văn 9 | Đọc để trưởng thành | Bài 10. Văn học – lịch sử tâm hồn | gợi ý: reading books students; teenagers studying library
-van-9-2-item-065 | Ngữ văn 9 | Thách thức thứ hai | Bài 10. Văn học – lịch sử tâm hồn | gợi ý: book challenge reading; library bookshelf
-van-9-2-item-066 | Ngữ văn 9 | Quảng bá giá trị của sách | Bài 10. Văn học – lịch sử tâm hồn | gợi ý: teenage students reading books; school library book exhibition
+sudia-7-2-dia-li-lesson-19 | Lịch sử và Địa lí 7 | Châu Nam Cực | Chương 5. Châu Đại Dương và châu Nam Cực | gợi ý: Antarctica landscape; South Pole ice sheet
+sudia-8-2-dia-li-lesson-10 | Lịch sử và Địa lí 8 | Sinh vật Việt Nam | Chương 3. Thổ nhưỡng và sinh vật việt nam | gợi ý: Vietnam forest nature; Vietnamese animals landscape
+sudia-8-2-dia-li-lesson-12 | Lịch sử và Địa lí 8 | Môi trường và tài nguyên biển đảo Việt Nam | Chương 4. Biển đảo việt nam | gợi ý: ocean environment; vietnam marine resources
+sudia-9-2-dia-li-lesson-16 | Lịch sử và Địa lí 9 | Vùng Duyên hải Nam Trung Bộ và Tây Nguyên | Phần địa lí - chương 3. Địa lí các vùng kinh tế – xã hội | gợi ý: coastal landscape vietnam; central highlands nature
+sudia-9-2-dia-li-lesson-17 | Lịch sử và Địa lí 9 | Vùng Đông Nam Bộ | Phần địa lí - chương 3. Địa lí các vùng kinh tế – xã hội | gợi ý: Dong Nam Bo Vietnam map; Ho Chi Minh City skyline
+sudia-9-2-dia-li-lesson-18 | Lịch sử và Địa lí 9 | Thực hành: Phân tích ý nghĩa của việc tăng cường kết nối liên vùng đối với sự phát triển của vùng Đông Nam Bộ | Phần địa lí - chương 3. Địa lí các vùng kinh tế – xã hội | gợi ý: Southeast Vietnam map; modern highway Vietnam
+sudia-9-2-dia-li-lesson-19 | Lịch sử và Địa lí 9 | Vùng Đồng bằng sông Cửu Long | Phần địa lí - chương 3. Địa lí các vùng kinh tế – xã hội | gợi ý: delta landscape; mekong river vietnam
+sudia-9-2-dia-li-lesson-20 | Lịch sử và Địa lí 9 | Thực hành: Tìm hiểu về tác động của biến đổi khí hậu đối với vùng Đồng bằng sông Cửu Long | Phần địa lí - chương 3. Địa lí các vùng kinh tế – xã hội | gợi ý: Mekong Delta climate change impacts; saltwater intrusion rice fields Vietnam
+sudia-9-2-dia-li-lesson-21 | Lịch sử và Địa lí 9 | Phát triển tổng hợp kinh tế và bảo vệ tài nguyên, môi trường biển, đảo | Phần địa lí - chương 3. Địa lí các vùng kinh tế – xã hội | gợi ý: ocean shipping cargo; modern fishing boat
+sudia-9-2-lien-mon-topic-1 | Lịch sử và Địa lí 9 | Đô thị: Lịch sử và hiện tại (2) | Chủ đề chung | gợi ý: modern city street; ancient capital map
+sudia-9-2-lien-mon-topic-2 | Lịch sử và Địa lí 9 | Văn minh châu thổ sông Hồng và sông Cửu Long (2) | Chủ đề chung | gợi ý: delta river vietnam; red river delta
+sudia-9-2-lien-mon-topic-3 | Lịch sử và Địa lí 9 | Bảo vệ chủ quyền, các quyền và lợi ích hợp pháp của Việt Nam ở Biển Đông (2) | Chủ đề chung | gợi ý: South China Sea map; Vietnamese coastline security
+tin-7-1-lesson-1 | Tin học 7 | Thiết bị vào – ra | Chủ đề 1. Máy tính và cộng đồng | gợi ý: computer input devices; HDMI USB ports
+tin-7-1-lesson-2 | Tin học 7 | Phần mềm máy tính | Chủ đề 1. Máy tính và cộng đồng | gợi ý: operating system placement; Linux desktop screenshot
+tin-7-1-lesson-3 | Tin học 7 | Quản lí dữ liệu trong máy tính | Chủ đề 1. Máy tính và cộng đồng | gợi ý: external hard drive; USB flash drive
+tin-7-1-lesson-4 | Tin học 7 | Mạng xã hội và một số kênh trao đổi thông tin trên Internet | Chủ đề 2. Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin | gợi ý: social media icons; using smartphone social network
+tin-7-1-lesson-5 | Tin học 7 | Ứng xử trên mạng | Chủ đề 3. Đạo đức, pháp luật và văn hoá trong môi trường số | gợi ý: cyberbullying poster; child using smartphone
+tin-7-1-lesson-6 | Tin học 7 | Làm quen với phần mềm bảng tính | Chủ đề 4. Ứng dụng tin học | gợi ý: spreadsheet screenshot; LibreOffice Calc
+tin-7-1-lesson-7 | Tin học 7 | Tính toán tự động trên bảng tính | Chủ đề 4. Ứng dụng tin học | gợi ý: spreadsheet formula cell; spreadsheet animation
+tin-7-1-lesson-8 | Tin học 7 | Công cụ hỗ trợ tính toán | Chủ đề 4. Ứng dụng tin học | gợi ý: spreadsheet sum function; LibreOffice Calc
+tin-7-2-lesson-9 | Tin học 7 | Trình bày bảng tính | Chủ đề 4. Ứng dụng tin học | gợi ý: spreadsheet table; LibreOffice Calc screenshot
+tin-7-2-lesson-10 | Tin học 7 | Hoàn thiện bảng tính | Chủ đề 4. Ứng dụng tin học | gợi ý: spreadsheet software window; laser printer paper
+tin-7-2-lesson-11 | Tin học 7 | Tạo bài trình chiếu | Chủ đề 4. Ứng dụng tin học | gợi ý: classroom presentation projector; LibreOffice Impress
+tin-7-2-lesson-12 | Tin học 7 | Định dạng đối tượng trên trang chiếu | Chủ đề 4. Ứng dụng tin học | gợi ý: color contrast text; LibreOffice Impress slide
+tin-7-2-lesson-13 | Tin học 7 | Thực hành tổng hợp: Hoàn thiện bài trình chiếu | Chủ đề 4. Ứng dụng tin học | gợi ý: student presentation classroom; presentation slides screen

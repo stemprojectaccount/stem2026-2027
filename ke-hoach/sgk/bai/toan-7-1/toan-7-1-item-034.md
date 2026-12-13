@@ -4,6 +4,9 @@ title: Vẽ hình đơn giản với phần mềm GeoGebra
 images:
   - Perpendicular Bisector.svg | Kiểm tra đường trung trực bằng hai dấu hiệu trên hình, góc vuông tại giao điểm và hai nửa đoạn AB bằng nhau.
   - Angle bisector.svg | Khi dựng phân giác góc AOB, hãy chọn O làm đỉnh và so sánh hai góc đánh số 1, 2.
+  - Geogebra Beispiel Bild.png | Giao diện vẽ hình trên phần mềm GeoGebra
+  - GeoGebra icon geogebra.png | Biểu tượng chính thức của phần mềm GeoGebra
+  - GeoGebra.svg | Biểu tượng phần mềm hình học động GeoGebra
 videos:
   - qz5UavQVmzM | Thực hành các công cụ dựng hình trong GeoGebra theo bài Toán 7.
 sources:

@@ -3,6 +3,10 @@ id: toan-6-2-item-034
 title: Hoạt động thể thao nào được yêu thích nhất trong hè?
 images:
   - Simple bar chart.svg | Mẫu biểu đồ cột đơn. Khi vẽ kết quả khảo sát, mỗi cột ứng với một lựa chọn thể thao.
+  - Triathlon pictogram.svg | Biểu tượng môn bơi, chạy bộ, đạp xe
+  - Badminton competition.jpg | Trận thi đấu môn thể thao cầu lông
+  - Photo Football Match.jpg | Các cầu thủ đang chơi bóng đá
+  - Swimming Pool for FAIRY SPORTS CLUB.jpg | Hồ bơi dùng cho hoạt động bơi lội
 videos:
   - 2AyPXB5Dq_A | Xem cách tổ chức khảo sát sở thích thể thao trong hè và trình bày kết quả.
   - Q8Siby0NMwM | Bài giảng trên kênh VietJack Tiểu học & THCS.

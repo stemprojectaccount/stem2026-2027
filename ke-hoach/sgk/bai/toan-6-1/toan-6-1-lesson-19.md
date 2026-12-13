@@ -3,6 +3,14 @@ id: toan-6-1-lesson-19
 title: Hình chữ nhật. Hình thoi. Hình bình hành. Hình thang cân
 images:
   - Quadrilaterals.svg | Một số dạng tứ giác được minh họa: hình chữ nhật, hình thoi, hình bình hành và hình thang cân.
+  - Trapezoid special cases.png | Sơ đồ hình thang, hình bình hành, thoi
+  - Quadrilateral hierarchy svg.svg | Sơ đồ phân loại các hình tứ giác
+  - Rhombus.svg | Hình thoi đánh dấu cạnh và đường chéo
+  - Rhombus example.png | Hình thoi có hai đường chéo vuông góc
+  - Rhombus (plain).svg | Hình vẽ đơn giản một hình thoi
+  - Isosceles trapezoid (plain).svg | Hình vẽ đơn giản một hình thang cân
+  - Isosceles trapezoid.jpg | Hình thang cân có hai cạnh bên bằng
+  - Isosceles trapezoid definition.svg | Hình thang cân đánh dấu cạnh và góc
 videos:
   - ia_YrqDc-dE | Quan sát đặc điểm của hình chữ nhật, hình thoi, hình bình hành và hình thang cân.
 sources:

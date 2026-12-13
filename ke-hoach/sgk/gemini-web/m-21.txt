@@ -1,25 +1,25 @@
-anh-7-2-unit-12 | Tiếng Anh 7 | English-speaking countries |  | gợi ý: English speaking countries map; flags of English speaking countries
-anh-8-1-unit-1 | Tiếng Anh 8 | Leisure time |  | gợi ý: origami paper crane; friendship bracelet making
-anh-8-1-unit-2 | Tiếng Anh 8 | Life in the countryside |  | gợi ý: combine harvester rice field; paddy field Vietnam
-anh-8-1-unit-3 | Tiếng Anh 8 | Teenagers |  | gợi ý: teenagers using smartphones; school chess club
-anh-8-1-unit-4 | Tiếng Anh 8 | Ethnic groups of viet nam |  | gợi ý: Rong house Kon Tum; terraced rice fields Vietnam
-anh-8-1-unit-5 | Tiếng Anh 8 | Our customs and traditions |  | gợi ý: ancestor altar Vietnam; banh chung Tet
-anh-8-1-unit-6 | Tiếng Anh 8 | Lifestyles |  | gợi ý: dog sled Alaska; igloo snow house
-anh-8-2-unit-7 | Tiếng Anh 8 | Environmental protection |  | gợi ý: beach cleanup volunteers; coral reef fish
-anh-8-2-unit-8 | Tiếng Anh 8 | Shopping |  | gợi ý: farmers market stall; supermarket price tags
-anh-8-2-unit-9 | Tiếng Anh 8 | Natural disasters |  | gợi ý: volcano eruption lava; tornado funnel cloud
-anh-8-2-unit-10 | Tiếng Anh 8 | Communication in the future |  | gợi ý: video conference call; homing pigeon message
-anh-8-2-unit-11 | Tiếng Anh 8 | Science and technology |  | gợi ý: fingerprint scanner device; educational robot classroom
-anh-8-2-unit-12 | Tiếng Anh 8 | Life on other planets |  | gợi ý: Mars surface rover; solar system planets
-anh-9-1-unit-1 | Tiếng Anh 9 | Local community |  | gợi ý: Bat Trang pottery; conical hat making
-anh-9-1-unit-2 | Tiếng Anh 9 | City life |  | gợi ý: Ho Chi Minh City traffic; Hanoi metro train
-anh-9-1-unit-3 | Tiếng Anh 9 | Healthy living for teens |  | gợi ý: balanced diet food plate; teenagers jogging park
-anh-9-1-unit-4 | Tiếng Anh 9 | Remembering the past |  | gợi ý: historical artifacts; traditional Vietnamese crafts
-anh-9-1-unit-5 | Tiếng Anh 9 | Our experiences |  | gợi ý: english grammar past simple vs present perfect; english vocabulary travel experiences
-anh-9-1-unit-6 | Tiếng Anh 9 | Vietnamese lifestyle: Then and now |  | gợi ý: traditional lifestyle Vietnam; modern daily life
-anh-9-2-unit-7 | Tiếng Anh 9 | Natural wonders of the world |  | gợi ý: natural wonder landscape; Ha Long Bay Vietnam
-anh-9-2-unit-8 | Tiếng Anh 9 | Tourism |  | gợi ý: tourism vietnam; travel destinations
-anh-9-2-unit-9 | Tiếng Anh 9 | World englishes |  | gợi ý: world englishes map; english speaking countries flags
-anh-9-2-unit-10 | Tiếng Anh 9 | Planet earth |  | gợi ý: earth globe; natural landscapes
-anh-9-2-unit-11 | Tiếng Anh 9 | Electronic devices |  | gợi ý: electronic devices; modern technology
-anh-9-2-unit-12 | Tiếng Anh 9 | Career choices |  | gợi ý: teenager choosing career; job interview teenagers
+tin-9-1-lesson-3 | Tin học 9 | Thực hành: Đánh giá chất lượng thông tin | Chủ đề 2. Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin | gợi ý: snake plant pot; internet search laptop
+tin-9-1-lesson-4 | Tin học 9 | Một số vấn đề pháp lí về sử dụng dịch vụ Internet | Chủ đề 3. Đạo đức, pháp luật và văn hoá trong môi trường số | gợi ý: cyberbullying; online privacy protection
+tin-9-1-lesson-5 | Tin học 9 | Tìm hiểu phần mềm mô phỏng | Chủ đề 4. Ứng dụng tin học | gợi ý: flight simulator cockpit; solar system model
+tin-9-1-lesson-6 | Tin học 9 | Thực hành: Khai thác phần mềm mô phỏng | Chủ đề 4. Ứng dụng tin học | gợi ý: simple electric circuit; parabola graph
+tin-9-1-lesson-7 | Tin học 9 | Trình bày thông tin trong trao đổi và hợp tác | Chủ đề 4. Ứng dụng tin học | gợi ý: mind map; line chart example
+tin-9-2-lesson-8 | Tin học 9 | Thực hành: Sử dụng công cụ trực quan trình bày thông tin trong trao đổi và hợp tác | Chủ đề 4. Ứng dụng tin học | gợi ý: student group presentation; mind map
+tin-9-2-lesson-9a | Tin học 9 | Sử dụng công cụ xác thực dữ liệu | A. Sử dụng bảng tính điện tử nâng cao | gợi ý: spreadsheet table; household budget
+tin-9-2-lesson-10a | Tin học 9 | Sử dụng hàm COUNTIF | A. Sử dụng bảng tính điện tử nâng cao | gợi ý: spreadsheet software; household expenses
+tin-9-2-lesson-11a | Tin học 9 | Sử dụng hàm SUMIF | A. Sử dụng bảng tính điện tử nâng cao | gợi ý: SUMIF function spreadsheet; conditional sum Excel
+tin-9-2-lesson-12a | Tin học 9 | Sử dụng hàm IF | A. Sử dụng bảng tính điện tử nâng cao | gợi ý: spreadsheet IF function; Excel IF formula
+tin-9-2-lesson-13a | Tin học 9 | Hoàn thiện bảng tính quản lí tài chính gia đình | A. Sử dụng bảng tính điện tử nâng cao | gợi ý: spreadsheet family budget; Excel budget table
+tin-9-2-lesson-9b | Tin học 9 | Các chức năng chính của phần mềm làm video | B. Làm quen với phần mềm làm video | gợi ý: video editing software; film strip frames
+tin-9-2-lesson-10b | Tin học 9 | Chuẩn bị dữ liệu và dựng video | B. Làm quen với phần mềm làm video | gợi ý: film storyboard; video camera tripod
+tin-9-2-lesson-11b | Tin học 9 | Thực hành: Dựng video theo kịch bản | B. Làm quen với phần mềm làm video | gợi ý: film subtitles; video editing workstation
+tin-9-2-lesson-12b | Tin học 9 | Hoàn thành việc dựng video | B. Làm quen với phần mềm làm video | gợi ý: microphone recording; audio waveform editor
+tin-9-2-lesson-13b | Tin học 9 | Biên tập và xuất video | B. Làm quen với phần mềm làm video | gợi ý: video editing timeline; film clapperboard
+tin-9-2-lesson-14 | Tin học 9 | Giải quyết vấn đề | Chủ đề 5. Giải quyết vấn đề với sự trợ giúp của máy tính | gợi ý: flowchart symbols; classroom bookshelf
+tin-9-2-lesson-15 | Tin học 9 | Bài toán tin học | Chủ đề 5. Giải quyết vấn đề với sự trợ giúp của máy tính | gợi ý: algorithm flowchart; source code screen
+tin-9-2-lesson-16 | Tin học 9 | Thực hành: Lập chương trình máy tính | Chủ đề 5. Giải quyết vấn đề với sự trợ giúp của máy tính | gợi ý: Scratch programming blocks; if else flowchart
+tin-9-2-lesson-17 | Tin học 9 | Tin học và thế giới nghề nghiệp | Chủ đề 6. Hướng nghiệp với tin học | gợi ý: Margaret Hamilton Apollo; server room technician
+gdcd-6-1-lesson-1 | Giáo dục công dân 6 | Tự hào về truyền thống gia đình, dòng họ |  | gợi ý: Vietnamese ancestral altar; Vietnamese pottery village
+gdcd-6-1-lesson-2 | Giáo dục công dân 6 | Yêu thương con người |  | gợi ý: blood donation; flood relief volunteers
+gdcd-6-1-lesson-3 | Giáo dục công dân 6 | Siêng năng, kiên trì |  | gợi ý: student studying desk; rice farmers Vietnam
+gdcd-6-1-lesson-4 | Giáo dục công dân 6 | Tôn trọng sự thật |  | gợi ý: Pinocchio illustration; fake news newspaper
+gdcd-6-1-lesson-5 | Giáo dục công dân 6 | Tự lập |  | gợi ý: children doing chores; child washing dishes

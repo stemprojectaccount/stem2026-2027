@@ -3,6 +3,9 @@ id: toan-6-2-lesson-28
 title: Số thập phân
 images:
   - Decimal-fraction equivalents--v0006.svg | Bảng biểu diễn một số phân số và số thập phân tương đương; dấu chấm trong bảng tương ứng dấu phẩy thập phân tiếng Việt.
+  - Values of digits in the Decimal numeral system.svg | Bảng giá trị hàng của số thập phân
+  - Ruler with millimeter and centimeter marks.svg | Thước kẻ chia vạch xăng-ti-mét và mi-li-mét
+  - Ruler Lineal 25 cm Zentimeter and Millimeters on DIN A4.svg | Thước đo độ dài chia vạch mi-li-mét
 videos:
   - 4ylM53Hp5d4 | Giải thích số thập phân âm, số đối và cách so sánh.
   - e296aTQqrEY | Bài giảng trên kênh Tech12h - Kênh học tập tốt nhất.
