@@ -2868,7 +2868,6 @@ html:is(.ss-effects-off, .ss-reduce-motion-chon) .ss-score-arc { animation: none
   .ss-book-title { font-size: 12px; }
   .ss-deco { display: none; }
 }
-.ss-fly3d { position: absolute; inset: 0; width: 100%; height: 100%; }
 /* shared textbook-cover look: cloth weave in the subject colour, hinge groove, dotted inner frame */
 .ss-cover { overflow: hidden; /* users are absolutely positioned faces */
   background: linear-gradient(90deg, transparent 12px, rgb(0 0 0 / .2) 12px 14px, rgb(255 255 255 / .35) 14px 15px, transparent 15px),
@@ -2898,6 +2897,8 @@ html:is(.ss-effects-off, .ss-reduce-motion-chon) .ss-score-arc { animation: none
 .ss-fly-page i { display: block; height: 7px; border-radius: 4px; background: #ccfbf1; }
 .ss-fly-page i:nth-child(2n) { width: 75%; }
 .ss-fly-edge { position: absolute; top: 0; bottom: 0; right: 0; width: 16px; transform-origin: right center; transform: rotateY(-90deg); background: repeating-linear-gradient(90deg, #fffaf0 0 2px, #e9dfc8 2px 3px); }
+.ss-fly-spread { position: absolute; inset: 0; transform-style: preserve-3d; perspective: 1400px; }
+.ss-fly-leaf { position: absolute; inset: 4px 6px 4px 2px; transform-origin: left center; border-radius: 4px 10px 10px 4px; box-shadow: inset 12px 0 16px rgb(0 0 0 / .06); background: repeating-linear-gradient(transparent 0 15px, #ccfbf1 15px 21px, transparent 21px 25px) 50% 45% / 72% 62% no-repeat, #fffdf7; }
 .ss-fly-cover { transform-origin: left center; transform-style: preserve-3d; }
 .ss-fly-front { backface-visibility: hidden; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; text-align: center; }
 .ss-fly-inside { backface-visibility: hidden; transform: rotateY(180deg); background: linear-gradient(90deg, #fffdf7, #f0fdfa); box-shadow: inset -10px 0 14px rgb(0 0 0 / .08); }

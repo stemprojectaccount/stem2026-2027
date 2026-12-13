@@ -4,6 +4,7 @@ import type { Lesson } from "../../types";
 import { SUBJECT_DEFINITIONS } from "../LessonLibraryFilterBar";
 import { loadSgkIndex, type SgkCourse, type SgkItem } from "../../lib/sgk";
 import { fold } from "../../lib/localMind";
+import { flySgkRow } from "./Bookshelf";
 
 // Textbook lessons by grade, subject and semester, in the order of the book. Names come from public/sgk/index.json;
 // the lesson itself is loaded when opened (App.tsx openSgkLesson).
@@ -13,7 +14,7 @@ interface Props {
   query: string;
   lessons: Lesson[]; // the student's list, for the "đã học" marks
   openingId: string | null;
-  onOpen: (id: string) => void;
+  onOpen: (id: string, flight?: Promise<void>) => void; // flight: the book-opening effect, resolved when the book is open
 }
 
 const PICK_KEY = "smartstudy_sgk_pick";
@@ -127,7 +128,7 @@ export default function SgkCatalog({ grade, query, lessons, openingId, onOpen }:
             <ul>
               {g.items.map((x) => (
                 <li key={x.id} className="border-b border-slate-100 last:border-b-0">
-                  <button type="button" disabled={openingId === x.id} onClick={() => onOpen(x.id)} className="flex min-h-14 w-full items-center gap-3 px-4 py-2.5 text-left hover:bg-[#f0fdfa]">
+                  <button type="button" disabled={!!openingId} onClick={(e) => !document.documentElement.classList.contains("ss-flying") && onOpen(x.id, flySgkRow(e.currentTarget, x.id, x.label ? `${x.label}. ${x.title}` : x.title))} className="flex min-h-14 w-full items-center gap-3 px-4 py-2.5 text-left hover:bg-[#f0fdfa]">
                     <span className="min-w-0 flex-1 text-base text-slate-900">
                       {x.label && <span className="font-semibold text-[#0f766e]">{x.label}. </span>}
                       {x.title}

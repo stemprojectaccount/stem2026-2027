@@ -2383,10 +2383,14 @@ export default function App() {
   };
 
   /** Opens a textbook lesson: loads its text, adds it to the student's lessons (notes and progress kept). */
-  const openSgkLesson = async (id: string): Promise<boolean> => {
-    setOpeningSgkId(id);
+  const openSgkLesson = async (id: string, flight?: Promise<void>): Promise<boolean> => {
+    let loading = true;
+    // the flying book is the loading sign; re-rendering the whole app now would make it stutter
+    if (flight) void flight.then(() => loading && setOpeningSgkId(id));
+    else setOpeningSgkId(id);
     try {
-      const { lessons: next, lesson } = mergeLesson(lessons, await loadSgkLesson(id));
+      const [loaded] = await Promise.all([loadSgkLesson(id), flight]); // the text loads while the book opens
+      const { lessons: next, lesson } = mergeLesson(lessons, loaded);
       setLessons(next);
       saveLessons(next);
       showLesson(lesson);
@@ -2400,6 +2404,7 @@ export default function App() {
       setErrorMessage("Chưa mở được bài này. Kiểm tra mạng rồi thử lại.");
       return false;
     } finally {
+      loading = false;
       setOpeningSgkId(null);
     }
   };
@@ -4983,7 +4988,7 @@ export default function App() {
                 </div>
 
                 {libraryView === "sgk" ? (
-                  <SgkCatalog grade={progress.grade || "Lớp 6"} query={searchQuery} lessons={lessons} openingId={openingSgkId} onOpen={(id) => void openSgkLesson(id)} />
+                  <SgkCatalog grade={progress.grade || "Lớp 6"} query={searchQuery} lessons={lessons} openingId={openingSgkId} onOpen={(id, flight) => void openSgkLesson(id, flight)} />
                 ) : (<>
                 {/* Bộ lọc Thư viện bài ôn tập (Môn học, Loại nội dung, Độ khó, Khối lớp, Trạng thái) */}
                 <LessonLibraryFilterBar

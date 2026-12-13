@@ -48,47 +48,68 @@ const DECOR = [
   <svg key="trophy" viewBox="0 0 48 60" width="38" height="48"><path d="M14 8h20v12a10 10 0 0 1-20 0z" fill="#fbbf24" /><path d="M14 12H7a7 7 0 0 0 8 10M34 12h7a7 7 0 0 1-8 10" fill="none" stroke="#f59e0b" strokeWidth="3" /><rect x="21" y="30" width="6" height="12" fill="#f59e0b" /><rect x="12" y="42" width="24" height="12" rx="2" fill="#134e4a" /><rect x="17" y="46" width="14" height="4" rx="1" fill="#fbbf24" /></svg>,
 ];
 
-// Three.js flight (lazy chunk, prefetched on shelf mount); the CSS-3D playOpen below is the fallback
-type Fly3d = typeof import("./bookFly3d");
-let fly3d: Fly3d | null = null;
-const loadFly3d = () => import("./bookFly3d").then((m) => (fly3d = m));
-const lowEnd = () => (navigator.hardwareConcurrency || 8) <= 4 || ((navigator as Navigator & { deviceMemory?: number }).deviceMemory ?? 8) <= 4;
-const gradeOf = (l: Lesson) => (l.grade?.startsWith("Lớp") ? l.grade : `Lớp ${l.grade || "6"}`);
+const gradeOf = (l: Pick<Lesson, "title" | "grade">) => (l.grade?.startsWith("Lớp") ? l.grade : `Lớp ${l.grade || "6"}`);
 
 const hash = (s: string) => [...s].reduce((h, c) => (h * 31 + c.charCodeAt(0)) | 0, 7) >>> 0;
 
-/** Fly the book out of the shelf, open its cover, flash, then hand over to the reader (~900ms, transform/opacity only). */
-function playOpen(from: HTMLElement, lesson: Lesson, colors: [string, string], icon: string, done: () => void) {
-  const r = from.getBoundingClientRect();
+/** Fly the book out of the shelf, open its cover, turn a few pages, then hand over to the reader at 1.5 s (transform/opacity only). */
+function playOpen(from: HTMLElement | null, r: DOMRect, lesson: Pick<Lesson, "title" | "grade">, colors: [string, string], icon: string, done: () => void) {
   const W = Math.min(innerWidth * 0.62, 280), H = W * 1.35;
   const left = (innerWidth - W) / 2, top = (innerHeight - H) / 2;
   const fly = document.createElement("div");
   fly.className = "ss-fly";
   fly.setAttribute("aria-hidden", "true");
   const grade = gradeOf(lesson);
-  fly.innerHTML = `<div class="ss-fly-book" style="left:${left}px;top:${top}px;width:${W}px;height:${H}px;--bg:${colors[0]};color:${colors[1]}"><div class="ss-fly-back ss-cover"></div><div class="ss-fly-page"><i></i><i></i><i></i><i></i><i></i><span class="ss-fly-edge"></span></div><div class="ss-fly-cover"><div class="ss-fly-front ss-cover"><span class="ss-cover-icon"></span><b class="ss-cover-label"></b><small class="ss-cover-foot"></small></div><div class="ss-fly-inside"></div></div></div><div class="ss-fly-flash"></div>`;
+  fly.innerHTML = `<div class="ss-fly-spread"><div class="ss-fly-book" style="left:${left}px;top:${top}px;width:${W}px;height:${H}px;--bg:${colors[0]};color:${colors[1]}"><div class="ss-fly-back ss-cover"></div><div class="ss-fly-page"><i></i><i></i><i></i><i></i><i></i><span class="ss-fly-edge"></span></div><div class="ss-fly-leaf"></div><div class="ss-fly-leaf"></div><div class="ss-fly-leaf"></div><div class="ss-fly-cover"><div class="ss-fly-front ss-cover"><span class="ss-cover-icon"></span><b class="ss-cover-label"></b><small class="ss-cover-foot"></small></div><div class="ss-fly-inside"></div></div></div></div><div class="ss-fly-flash"></div>`;
   (fly.querySelector(".ss-cover-icon") as HTMLElement).textContent = icon;
   (fly.querySelector(".ss-cover-label") as HTMLElement).textContent = lesson.title;
   (fly.querySelector(".ss-cover-foot") as HTMLElement).textContent = `SmartStudy · ${grade}`;
   document.body.appendChild(fly);
-  from.style.visibility = "hidden";
+  if (from) from.style.visibility = "hidden";
   const book = fly.querySelector(".ss-fly-book") as HTMLElement;
   const dx = r.left - left, dy = r.top - top, sx = r.width / W, sy = r.height / H;
   const ease = "cubic-bezier(.2,.8,.2,1)";
-  book.animate([
+  const flight = book.animate([
     { transform: `translate(${dx}px,${dy}px) scale(${sx},${sy}) rotateY(70deg)` },
     { transform: `translate(${dx}px,${dy - 28}px) scale(${sx},${sy}) rotateY(70deg)`, offset: 0.25 },
     { transform: "rotateX(6deg) rotateY(-10deg)" },
-  ], { duration: 420, easing: ease, fill: "both" });
-  (fly.querySelector(".ss-fly-cover") as HTMLElement).animate([{ transform: "translateZ(1px) rotateY(0)" }, { transform: "translateZ(1px) rotateY(-160deg)" }], { delay: 400, duration: 320, easing: ease, fill: "both" });
-  (fly.querySelector(".ss-fly-flash") as HTMLElement).animate([{ opacity: 0, transform: "scale(.6)" }, { opacity: 1, transform: "scale(1)", offset: 0.4 }, { opacity: 0, transform: "scale(1.4)" }], { delay: 600, duration: 260, fill: "both" });
-  setTimeout(() => {
-    from.style.visibility = "";
+  ], { duration: 560, easing: ease, fill: "both" });
+  const turn = "cubic-bezier(.65,0,.35,1)"; // slow start and end, like a page turned by hand
+  // an open book is two covers wide: slide right to centre the spread, shrink it on narrow screens
+  const open = Math.min(1, (innerWidth * 0.96) / (2 * W));
+  const spread = fly.querySelector(".ss-fly-spread") as HTMLElement;
+  spread.style.transformOrigin = `${innerWidth / 2}px ${innerHeight / 2}px`;
+  spread.animate([{ transform: "none" }, { transform: `translateX(${(W / 2) * open}px) scale(${open})` }], { delay: 480, duration: 700, easing: turn, fill: "both" });
+  fly.querySelectorAll(".ss-fly-leaf").forEach((leaf, i, all) =>
+    leaf.animate([{ transform: `translateZ(${(all.length - i) * 0.2}px) rotateY(0)` }, { transform: `translateZ(${i * 0.2}px) rotateY(${-158 + i * 5}deg)` }], { delay: 760 + (all.length - 1 - i) * 150, duration: 480, easing: turn, fill: "both" }));
+  (fly.querySelector(".ss-fly-cover") as HTMLElement).animate([{ transform: "translateZ(1px) rotateY(0)" }, { transform: "translateZ(1px) rotateY(-165deg)" }], { delay: 480, duration: 700, easing: turn, fill: "both" });
+  (fly.querySelector(".ss-fly-flash") as HTMLElement).animate([{ opacity: 0, transform: "scale(.6)" }, { opacity: 1, transform: "scale(1)", offset: 0.4 }, { opacity: 0, transform: "scale(1.4)" }], { delay: 1220, duration: 460, fill: "both" });
+  // counted from the first frame that really moved, so a slow first paint never eats the page turning
+  void flight.ready.then(() => setTimeout(() => {
+    if (from) from.style.visibility = "";
     done();
-    fly.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 180, fill: "forwards" }).onfinish = () => fly.remove();
-  }, 720);
+    fly.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 240, fill: "forwards" }).onfinish = () => fly.remove();
+  }, 1500));
 }
 
+/** Opens a book from the shelf (`from`) or from a list row (`r` only); `done` runs when it is fully open (1.5 s). */
+function flyOpen(from: HTMLElement | null, r: DOMRect, lesson: Pick<Lesson, "title" | "grade">, sub: string, done: () => void) {
+  const colors = SPINE[sub] || SPINE.other, icon = SUBJECT_DEFINITIONS.find((s) => s.id === sub)?.icon || "📖";
+  // html.ss-flying turns off the app's root view-transition cross-fade (index.css, Task 24): the reader appears under the
+  // still-opaque flying book, which then fades out over it, so there is no white dip between the two snapshots
+  const root = document.documentElement;
+  root.classList.add("ss-flying");
+  const end = () => { done(); setTimeout(() => root.classList.remove("ss-flying"), 600); };
+  playOpen(from, r, lesson, colors, icon, end);
+}
+
+const SGK_SUBJECT: Record<string, string> = { toan: "math", anh: "english", van: "literature", khtn: "science", sudia: "social", tin: "informatics", gdcd: "civic" };
+/** The same opening for a textbook lesson in the list: a small book leaves the row. Resolves when the book is open; nothing with effects off. */
+export function flySgkRow(row: HTMLElement, id: string, title: string): Promise<void> | undefined {
+  if (!effectsAllowed()) return undefined;
+  const r = row.getBoundingClientRect(), [sub, grade] = id.split("-");
+  return new Promise((ok) => flyOpen(null, new DOMRect(r.left + 12, r.top, 36, r.height), { title, grade: `Lớp ${grade}` as Lesson["grade"] }, SGK_SUBJECT[sub] || "other", ok));
+}
 export default function Bookshelf({ lessons, getPreview, sharedBadges, onOpen, onTogglePin, onToggleComplete, onShare, onRename, onDelete, onCreate, preload }: Props) {
   const [menu, setMenu] = useState<{ id: string; x: number; y: number } | null>(null);
   const busy = useRef(false);
@@ -99,7 +120,6 @@ export default function Bookshelf({ lessons, getPreview, sharedBadges, onOpen, o
 
   useEffect(() => {
     void preload().catch(() => {});
-    if (effectsAllowed() && !lowEnd()) void loadFly3d().catch(() => {});
   }, [preload]);
 
   // mark the first group of each wrapped shelf level so it gets no bookend against the cabinet side
@@ -128,21 +148,12 @@ export default function Bookshelf({ lessons, getPreview, sharedBadges, onOpen, o
     return () => { document.removeEventListener("pointerdown", close); document.removeEventListener("scroll", close, true); document.removeEventListener("keydown", esc); removeEventListener("resize", close); };
   }, [menu]);
 
-  const subjectOf = (l: Lesson) => SUBJECT_DEFINITIONS.find((s) => s.id === detectLessonSubject(l));
   const open = (l: Lesson, el: HTMLElement) => {
     if (busy.current) return;
-    const sub = detectLessonSubject(l);
     if (!effectsAllowed()) return onOpen(l);
     busy.current = true;
     const ready = preload().catch(() => {});
-    const colors = SPINE[sub] || SPINE.other, icon = subjectOf(l)?.icon || "📖";
-    // html.ss-flying turns off the app's root view-transition cross-fade (index.css, Task 24): the reader appears under the
-    // still-opaque flying book, which then fades out over it, so there is no white dip between the two snapshots
-    const root = document.documentElement;
-    root.classList.add("ss-flying");
-    const done = () => void ready.then(() => { busy.current = false; onOpen(l); setTimeout(() => root.classList.remove("ss-flying"), 600); });
-    if (fly3d && !lowEnd() && fly3d.playOpen3d(el.getBoundingClientRect(), { title: l.title, grade: gradeOf(l), icon, bg: colors[0], fg: colors[1] }, done)) return;
-    playOpen(el, l, colors, icon, done);
+    flyOpen(el, el.getBoundingClientRect(), l, detectLessonSubject(l), () => void ready.then(() => { busy.current = false; onOpen(l); }));
   };
   const shelf = useRef<HTMLDivElement>(null);
   // menu is absolute inside the shelf (a transformed page ancestor would break position: fixed)
@@ -188,7 +199,7 @@ export default function Bookshelf({ lessons, getPreview, sharedBadges, onOpen, o
               const sub = detectLessonSubject(l);
               const [bg, fg] = SPINE[sub] || SPINE.other;
               const h = hash(l.id);
-              const icon = subjectOf(l)?.icon || "📖";
+              const icon = SUBJECT_DEFINITIONS.find((s) => s.id === detectLessonSubject(l))?.icon || "📖";
               const w = Math.min(82, 58 + Math.round(Math.log10((l.content || "").length + 10) * 4));
               return (
                 <li key={l.id} className="ss-book-slot">
