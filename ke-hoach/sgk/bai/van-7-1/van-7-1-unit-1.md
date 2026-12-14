@@ -32,6 +32,10 @@ Một tác phẩm có thể chạm tới vài đề tài, trong đó có một �
 
 **Phần tiếng Việt và viết.** Bài này học thêm cách mở rộng trạng ngữ, mở rộng chủ ngữ và vị ngữ bằng cụm từ, và cách tóm tắt văn bản theo độ dài khác nhau.
 
+**Chủ đề và thông điệp.** Chủ đề là vấn đề chính tác giả đặt ra. Thông điệp là bài học, lời nhắn gửi người đọc. Cách xác định chủ đề: tóm tắt sự việc; xem chi tiết nổi bật; xem thái độ của tác giả (khen, chê, thương) qua cách kể; viết thành một câu.
+**Giá trị nhận thức của văn học** là giúp người đọc hiểu thêm về cuộc sống, con người, thiên nhiên và chính mình.
+**Tính cách qua ý nghĩ của nhân vật khác và lời người kể.** Ví dụ: "Bà thầm nghĩ: thằng bé lúc nào cũng thương em" cho ta biết tính cách bé qua ý nghĩ của bà; "Nam là cậu bé hay giúp bạn" là lời người kể nhận xét.
+
 ## Ví dụ
 **Ví dụ 1.** Một truyện kể về ba bạn nhỏ làng chài cứu chú rùa mắc lưới. Xác định đề tài.
 Bước 1. Nhân vật trung tâm là ba bạn nhỏ, gọi là đề tài trẻ em.
@@ -83,3 +87,19 @@ C. Thay từ "dũng cảm" bằng nhiều từ khen khác nhau
 D. Kể thêm về cuộc đời và quê quán của tác giả
 Đáp án: B
 Giải thích: Tính cách phải được rút ra từ chi tiết cụ thể trong truyện.
+
+5. Chủ đề của tác phẩm là gì?
+A. Số chương của truyện
+B. Tên nhân vật chính
+C. Vấn đề chính tác giả đặt ra
+D. Nơi xuất bản
+Đáp án: C
+Giải thích: Chủ đề là điều tác giả muốn nói thông qua phạm vi đời sống được chọn.
+
+6. "Bà thầm nghĩ: thằng bé lúc nào cũng thương em" cho biết tính cách bé qua cách nào?
+A. Qua tả cảnh thiên nhiên
+B. Qua hành động của chính bé
+C. Qua lời thoại của bé
+D. Qua ý nghĩ của nhân vật khác
+Đáp án: D
+Giải thích: Đây là ý nghĩ của bà về bé, thuộc cách thể hiện tính cách qua nhân vật khác.

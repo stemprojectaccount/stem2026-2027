@@ -34,6 +34,13 @@ Bạn Vy viết: "Con mèo ngủ." Cô giáo hỏi: "Mèo nào, ngủ ở đâu?
 
 **Tác dụng:** câu cung cấp nhiều thông tin hơn, hình ảnh rõ hơn, cảm xúc cũng rõ hơn.
 
+**Yếu tố Hán Việt "quốc", "gia"**
+| Yếu tố | Nghĩa | Từ chứa nó |
+|---|---|---|
+| quốc | nước | quốc kì (cờ của nước), quốc ca (bài hát chính thức của nước), quốc thể (thể diện của nước), quốc tế (giữa các nước) |
+| gia | nhà | gia đình, gia cảnh (hoàn cảnh của gia đình), gia phong (nếp nhà), gia sản (của cải trong nhà) |
+Từ *quốc gia* ghép hai yếu tố nghĩa là nước nhà, tức đất nước. Cần chú ý "gia" còn là thêm (gia tăng) hoặc người chuyên về một lĩnh vực (chuyên gia).
+
 ## Ví dụ
 **Ví dụ 1.** Rút gọn chủ ngữ của câu "Tiếng gà gáy ngoài xóm nhỏ làm tôi nhớ nhà." rồi nhận xét.
 Bước 1. Chủ ngữ là "Tiếng gà gáy ngoài xóm nhỏ".
@@ -44,6 +51,10 @@ Bước 3. Câu vẫn đúng ngữ pháp nhưng mất khung cảnh xóm nhỏ, n
 Bước 1. Chủ ngữ: "Các bạn học sinh lớp 7A".
 Bước 2. Vị ngữ: "chăm chú đọc sách dưới gốc phượng".
 Kết quả: "Các bạn học sinh lớp 7A chăm chú đọc sách dưới gốc phượng."
+
+**Ví dụ 3.** Giải nghĩa "gia cảnh" và "quốc thể".
+Bước 1. Tách yếu tố: gia = nhà, cảnh = hoàn cảnh; quốc = nước, thể = thể diện.
+Bước 2. Ghép nghĩa: gia cảnh là hoàn cảnh của gia đình; quốc thể là thể diện, danh dự của đất nước.
 
 ## Dễ nhầm
 - Lẫn mở rộng chủ ngữ với thêm trạng ngữ. "Sáng nay, mẹ đi chợ" chỉ thêm trạng ngữ; "Mẹ của Lan đi chợ" mới là mở rộng chủ ngữ.
@@ -86,3 +97,19 @@ C. Cụm động từ
 D. Cụm chủ vị
 Đáp án: A
 Giải thích: "Cao" là tính từ, "vời vợi" chỉ mức độ, nên đây là cụm tính từ.
+
+5. Yếu tố "quốc" trong "quốc kì" có nghĩa là gì?
+A. Nước
+B. Nhà
+C. Người
+D. Cờ
+Đáp án: A
+Giải thích: Quốc là nước; quốc kì là cờ của nước.
+
+6. Từ nào chứa yếu tố "gia" nghĩa là "nhà"?
+A. Chuyên gia
+B. Gia tăng
+C. Gia cảnh
+D. Gia vị
+Đáp án: C
+Giải thích: Gia cảnh là hoàn cảnh của gia đình. Gia tăng nghĩa là thêm, chuyên gia nghĩa là người.

@@ -35,6 +35,10 @@ Khi đọc, ta nghỉ ở dấu chấm phẩy lâu hơn dấu phẩy và ngắn 
 
 **3. Điệp ngữ** là lặp lại một từ hoặc cụm từ để nhấn mạnh ý, tạo nhịp điệu hoặc gợi cảm xúc. Khi kể cảnh nước lũ, người kể có thể lặp từ "nước" nhiều lần để người đọc thấy nước dâng ở khắp nơi.
 
+**4. Dấu ngoặc kép (" ")** dùng để:
+- Đánh dấu lời nói trực tiếp hoặc tên tác phẩm.
+- Đánh dấu từ ngữ được dùng với nghĩa đặc biệt, không theo nghĩa thông thường: mỉa mai, hàm ý, hoặc từ mượn nghĩa của sự vật khác.
+
 ## Ví dụ
 **Ví dụ 1.** Sửa câu báo cáo trực nhật ở trên.
 Bước 1. Tìm các nhóm lớn: tổ một, tổ hai, tổ ba.
@@ -44,6 +48,9 @@ Bước 3. Đặt dấu chấm phẩy giữa các tổ: Tổ một quét lớp, 
 **Ví dụ 2.** Tìm điệp ngữ trong câu tự đặt: Gió giật trên mái nhà, gió rít qua khe cửa, gió xô nghiêng hàng cau.
 Bước 1. Từ lặp lại: "gió", ba lần, ở đầu mỗi vế.
 Bước 2. Tác dụng: nhấn mạnh gió mạnh, dồn dập, có mặt ở mọi chỗ. Câu văn có nhịp nhanh như cơn bão.
+
+**Ví dụ 3.** Câu: Bạn ấy lại "đi tắt đón đầu" chép bài của bạn khác.
+Cụm trong ngoặc kép không nói chuyện đi đường mà là cách làm gian dối, mỉa mai. Dấu ngoặc kép báo cho người đọc: đừng hiểu theo nghĩa thông thường.
 
 ## Dễ nhầm
 - Dùng dấu chấm phẩy thay cho dấu hai chấm. Trước phần liệt kê, giải thích ta dùng dấu hai chấm, dấu chấm phẩy chỉ tách các phần bên trong.
@@ -86,3 +93,19 @@ C. Lan thích vẽ, múa; Nam thích bơi, chạy; Hoa thích hát, đàn.
 D. Trong cặp của em có; sách, vở, bút và thước kẻ.
 Đáp án: D
 Giải thích: Sau "có" là phần liệt kê. Chỗ này dùng dấu hai chấm hoặc không dùng dấu, không dùng dấu chấm phẩy.
+
+5. Dấu ngoặc kép trong câu "Em bé "chạy bằng cơm" suốt ngày" có công dụng gì?
+A. Đánh dấu lời nói trực tiếp của nhân vật
+B. Đánh dấu cách nói hài hước, không theo nghĩa thông thường
+C. Tách hai vế của một câu ghép
+D. Đánh dấu phần liệt kê phức tạp
+Đáp án: B
+Giải thích: Cụm "chạy bằng cơm" dùng với nghĩa bóng, nên đặt trong ngoặc kép.
+
+6. Trường hợp nào dùng dấu ngoặc kép để đánh dấu lời nói trực tiếp?
+A. Em mua vở, bút, thước.
+B. Bạn Lan là "mọt sách" của lớp.
+C. Tổ một quét lớp; tổ hai tưới cây.
+D. Mẹ bảo: "Con nhớ khoá cửa nhé."
+Đáp án: D
+Giải thích: Câu đầu ghi nguyên lời của mẹ nên đặt trong ngoặc kép.

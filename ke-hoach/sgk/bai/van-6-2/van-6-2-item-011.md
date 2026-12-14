@@ -39,6 +39,8 @@ Em được dùng lời của mình, thêm một câu tả cảnh hay tả ý ng
 
 **Khi là người nghe:** chú ý theo dõi, ghi một điểm hay và một điểm cần sửa. Góp ý bằng câu cụ thể, không chê bai.
 
+**Nghe và tóm tắt lời người khác.** Khi nghe, ghi từ khoá và ý chính, không ghi hết từng chữ. Dùng gạch đầu dòng hoặc kí hiệu. Nghe xong, đối chiếu ghi chép rồi tóm tắt bằng 3 đến 5 câu: ai kể, câu chuyện gì, các việc chính, kết quả và ý nghĩa.
+
 ## Ví dụ
 **Ví dụ 1.** Ghi sự việc chính của *Sự tích Hồ Gươm*:
 - Nước bị giặc Minh đô hộ, nghĩa quân Lam Sơn còn yếu.
@@ -49,6 +51,8 @@ Em được dùng lời của mình, thêm một câu tả cảnh hay tả ý ng
 **Ví dụ 2.** Lời mở đầu và một đoạn kể tự viết:
 Chào các bạn. Mình sẽ kể chuyện vì sao giữa Hà Nội có một cái hồ mang tên Hồ Gươm. Ngày ấy, giặc Minh sang chiếm nước ta. Ở vùng Thanh Hoá có chàng đánh cá tên là Lê Thận. Một đêm, chàng kéo lưới thấy nặng trĩu, tưởng được mẻ cá to.
 Đoạn này dừng ở chỗ gây tò mò. Người kể nên ngắt một nhịp rồi mới kể tiếp.
+
+**Ví dụ 3.** Bạn kể Thánh Gióng. Ghi chép: Gióng lên ba chưa nói; nghe tin giặc xin ngựa sắt; vươn vai thành người khổng lồ; đánh tan giặc; bay về trời. Tóm tắt: Cậu bé làng Phù Đổng lên ba mới cất tiếng nói xin đi đánh giặc, lớn nhanh, đánh tan giặc rồi bay về trời.
 
 ## Dễ nhầm
 - Đọc thuộc lòng hoặc cầm giấy đọc. Kể chuyện là nói bằng lời của mình, giấy chỉ để nhìn ý.
@@ -91,3 +95,19 @@ C. Bạn kể hay, mình không có ý kiến gì thêm cho bạn cả.
 D. Mình không thích truyện này nên mình không nghe nhiều.
 Đáp án: A
 Giải thích: Câu A chỉ ra chỗ tốt và chỗ cần sửa. Câu C lịch sự nhưng không giúp bạn biết mình cần làm gì.
+
+5. Khi nghe bạn kể, cách ghi chép nào hợp lí?
+A. Chỉ nhớ phần mở đầu
+B. Chép lại từng chữ bạn nói
+C. Ghi từ khoá và ý chính theo thứ tự
+D. Không ghi gì để tập trung nhìn bạn
+Đáp án: C
+Giải thích: Ghi từ khoá và ý chính giúp nhớ và tóm tắt được mà vẫn theo kịp lời kể.
+
+6. Bản tóm tắt lời người khác nên đạt yêu cầu nào?
+A. Dài hơn lời kể gốc
+B. Chỉ nêu cảm xúc của người tóm tắt
+C. Thêm các chi tiết em tự nghĩ ra
+D. Ngắn gọn, đủ các việc chính, đúng ý người kể
+Đáp án: D
+Giải thích: Tóm tắt phải ngắn, giữ đúng ý chính và không thêm ý mới.

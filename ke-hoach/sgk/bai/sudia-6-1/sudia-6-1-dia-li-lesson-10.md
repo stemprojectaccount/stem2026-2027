@@ -1,7 +1,6 @@
 ---
 id: sudia-6-1-dia-li-lesson-10
 title: Cấu tạo của Trái Đất. Các mảng kiến tạo
-checked: yes
 nguon: gemini
 timanh: Earth interior structure; tectonic plates map
 images:

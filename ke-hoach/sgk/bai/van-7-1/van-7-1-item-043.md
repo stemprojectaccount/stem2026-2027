@@ -26,11 +26,19 @@ Em hãy hình dung: một cậu bé xa mẹ lâu ngày, bỗng nghe tin mẹ v�
   - Trong lòng mẹ: em thấy ấm áp, hạnh phúc, quên hết tủi cực.
 - **Nghệ thuật:** miêu tả tâm lí tinh tế, giàu cảm xúc; hình ảnh so sánh, lời văn chân thành; giọng kể tự nhiên như lời tâm sự.
 
+**Trải nghiệm cuộc sống giúp hiểu văn học.** Đọc tác phẩm, ta hiểu sâu hơn khi nhớ những điều mình từng trải qua. Cách liên hệ: (1) tìm một tình huống hay cảm xúc trong văn bản; (2) nhớ việc em từng gặp có điểm giống; (3) so sánh điểm giống và khác; (4) nói em hiểu thêm điều gì. Trải nghiệm của em giúp em hiểu, nhưng không thay thế chi tiết trong văn bản.
+
 ## Ví dụ
 **Ví dụ 1.** Phân tích tâm trạng bé Hồng khi nghe bà cô nói xấu mẹ.
 Bước 1. Xác định tình huống: bà cô gợi chuyện, cố làm em nghi ngờ mẹ.
 Bước 2. Chỉ ra phản ứng của em: em nhận ra ý xấu trong lời nói ấy, lòng đau nhưng không chịu khuất phục.
 Bước 3. Kết luận: em càng thương mẹ hơn, tình mẫu tử càng bền chặt.
+
+**Ví dụ 2.** Liên hệ để hiểu niềm vui của bé Hồng khi gặp lại mẹ.
+Bước 1. Tình huống: sau thời gian xa cách, bé Hồng được ở trong lòng mẹ.
+Bước 2. Trải nghiệm của em: lần đi trại hè xa nhà vài ngày, khi về em chạy ngay đến ôm mẹ.
+Bước 3. Điểm giống: nhớ người thân và vui khi gặp lại. Điểm khác: bé Hồng chịu nhiều tủi cực hơn.
+Bước 4. Em hiểu vì sao hạnh phúc của bé Hồng lúc ấy lớn như vậy.
 
 ## Dễ nhầm
 - Nhầm "Những ngày thơ ấu" là tiểu thuyết. Thực ra đây là **hồi kí**, kể chuyện có thật của tác giả.
@@ -73,3 +81,19 @@ C. Lối kể chuyện trào phúng, châm biếm
 D. Nhiều điển tích, điển cố cổ
 Đáp án: A
 Giải thích: Nguyên Hồng khắc hoạ diễn biến tâm trạng bé Hồng rất chân thực, tinh tế, giàu cảm xúc.
+
+5. Việc liên hệ trải nghiệm giúp ích gì khi đọc tác phẩm?
+A. Bỏ qua chi tiết trong truyện
+B. Thay thế việc đọc văn bản
+C. Biết thêm tên tác giả
+D. Hiểu sâu hơn tình huống, cảm xúc của nhân vật
+Đáp án: D
+Giải thích: Trải nghiệm làm ta dễ đồng cảm với nhân vật và hiểu cảm xúc của họ.
+
+6. Khi liên hệ, em cần lưu ý điều nào?
+A. Chỉ kể chuyện của em mà bỏ văn bản
+B. Trải nghiệm của em không được thay chi tiết trong văn bản
+C. Bắt buộc mọi người có trải nghiệm giống nhau
+D. Chỉ nhắc đến điểm khác
+Đáp án: B
+Giải thích: Liên hệ là để hiểu văn bản rõ hơn, không thay cho chi tiết trong văn bản.

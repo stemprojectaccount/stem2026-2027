@@ -1,6 +1,7 @@
 ---
 id: sudia-6-1-dia-li-lesson-9
 title: Xác định phương hướng ngoài thực tế
+checked: yes
 nguon: gemini
 timanh: natural landscape compass; hiking map orientation
 images:
@@ -27,7 +28,7 @@ Khi em đi dã ngoại hoặc tham gia các hoạt động ngoài trời, việc
 
 - Xác định phương hướng bằng la bàn: Đặt la bàn nằm ngang trên mặt phẳng phẳng, chờ kim la bàn dừng lại. Đầu kim có màu đỏ chỉ hướng bắc, đầu kia chỉ hướng nam. Sau đó em xoay hộp la bàn sao cho chữ N trùng với hướng Bắc của kim.
 - Xác định phương hướng bằng Mặt Trời: Mặt Trời luôn mọc ở hướng đông và lặn ở hướng tây. Em có thể dựa vào đặc điểm này để ước lượng phương hướng cơ bản vào buổi sáng hoặc buổi chiều.
-- Xác định phương hướng bằng các dấu hiệu tự nhiên: Nhìn vào gốc cây, rêu thường mọc ở phía ẩm ướt hơn là phía tây hoặc phía bắc tùy theo vùng. Tổ kiến thường có cửa quay về hướng nam hoặc đông nam để đón nắng ấm và tránh gió lạnh.
+- Xác định phương hướng bằng các dấu hiệu tự nhiên: Cách chắc nhất là dựa vào Mặt Trời: mọc ở hướng đông, lặn ở hướng tây. Ban đêm ở Bắc bán cầu, sao Bắc Cực chỉ hướng bắc. Các mẹo như nhìn rêu trên thân cây hay cửa tổ kiến chỉ để tham khảo, vì dễ sai tuỳ nơi.
 
 **La bàn.** La bàn gồm hộp tròn, kim nam châm xoay tự do, và mặt chia độ có các chữ N (bắc), S (nam), E (đông), W (tây). Đầu kim từ tính luôn chỉ về hướng bắc từ của Trái Đất. Khi dùng, em để xa vật bằng sắt, nam châm hoặc dòng điện vì chúng làm kim chỉ sai.
 
@@ -92,13 +93,13 @@ D. Úp ngược mặt la bàn xuống dưới đất.
 Đáp án: C
 Giải thích: Để kim la bàn chuyển động tự do và chính xác, bắt buộc phải đặt la bàn nằm ngang trên một mặt phẳng ổn định.
 
-4. Cửa của tổ kiến thường có xu hướng quay về phía nào để tránh gió lạnh và đón nắng ấm?
-A. Hướng tây hoặc hướng tây bắc.
-B. Hướng nam hoặc hướng đông nam.
-C. Hướng bắc hoặc hướng đông bắc.
-D. Hướng tây hoặc hướng tây nam.
+4. Buổi sáng, em đứng quay mặt về phía Mặt Trời mọc và dang hai tay. Tay trái của em chỉ hướng nào?
+A. Hướng tây.
+B. Hướng bắc.
+C. Hướng nam.
+D. Hướng đông.
 Đáp án: B
-Giải thích: Dựa vào kinh nghiệm dân gian và tự nhiên, tổ kiến thường mở cửa về phía nam hoặc đông nam để đón ánh nắng và tránh gió mùa đông bắc lạnh giá.
+Giải thích: Mặt em hướng về phía đông. Khi đó tay trái chỉ hướng bắc, tay phải chỉ hướng nam, sau lưng là hướng tây.
 
 5. Theo góc phương vị tính từ hướng bắc theo chiều kim đồng hồ, hướng đông ứng với bao nhiêu độ?
 A. 0 độ

@@ -16,11 +16,23 @@ videos:
 ## Kiến thức cần nhớ
 Khi em thấy một vấn đề nóng hổi trong đời sống trường học như việc dùng điện thoại hay giữ gìn vệ sinh chung, em thường có suy nghĩ riêng phải không. Viết bài văn nêu ý kiến chính là cơ hội để em bày tỏ thái độ đồng tình hoặc phản đối của mình. Bài viết gồm ba phần chính. Phần mở bài giới thiệu hiện tượng và nêu rõ ý kiến của em. Phần thân bài trình bày các lý lẽ kết hợp bằng chứng thực tế để chứng minh. Phần kết bài khẳng định lại quan điểm và đưa ra bài học. Em cần dùng từ ngữ rõ ràng, lập luận logic và thái độ khách quan.
 
+**Yêu cầu.** Chọn hiện tượng em quan tâm; nêu rõ ý kiến (đồng tình hay phản đối); có lí lẽ và bằng chứng xác thực; bố cục ba phần.
+**Dàn ý chi tiết**
+- Mở bài: giới thiệu hiện tượng, nêu ý kiến.
+- Thân bài: (1) giải thích hiện tượng; (2) lí lẽ 1 kèm bằng chứng; (3) lí lẽ 2 kèm bằng chứng; (4) bàn luận ý kiến ngược lại rồi bác bỏ nhẹ nhàng.
+- Kết bài: khẳng định ý kiến, nêu lời khuyên.
+**Lí lẽ và bằng chứng.** Lí lẽ là lẽ phải giải thích vì sao ý kiến đúng. Bằng chứng là sự việc, số liệu, ví dụ thật để làm rõ lí lẽ. Mỗi lí lẽ cần ít nhất một bằng chứng.
+
 ## Ví dụ
 **Ví dụ. Viết bài về vấn đề học sinh đem điện thoại đến lớp.**
 Bước 1. Chuẩn bị trước khi viết: Xác định đề tài là việc dùng điện thoại trong giờ học, thu thập ý kiến từ bạn bè và thầy cô.
 Bước 2. Lập dàn ý: Mở bài nêu hiện tượng học sinh dùng điện thoại. Thân bài nêu lý do không nên dùng trong lớp vì gây mất tập trung, nhưng có thể dùng khi tìm tài liệu ở nhà. Kết bài khuyên các bạn dùng hợp lý.
 Bước 3. Viết bài và chỉnh sửa: Viết thành đoạn văn hoàn chỉnh, kiểm tra lỗi chính tả và cách dùng từ.
+
+**Bài mẫu ngắn (đề: vứt rác bừa bãi ở sân trường).**
+Mở bài: Dạo này em thấy nhiều vỏ bánh, hộp sữa rơi trên sân trường. Em cho rằng vứt rác bừa bãi là việc cần chấm dứt.
+Thân bài: Trước hết, rác làm sân trường mất vẻ đẹp. Chẳng hạn, buổi chào cờ vừa rồi, cả lớp phải nhặt rác trước khi xếp hàng. Thứ hai, rác dễ gây mất vệ sinh và bất tiện cho bạn khác. Có bạn nói thùng rác ở xa, nhưng đi thêm mười bước chân vẫn nhẹ hơn cả lớp phải dọn.
+Kết bài: Mỗi bạn nên bỏ rác đúng chỗ để sân trường luôn sạch.
 
 ## Dễ nhầm
 - Nhầm lẫn giữa việc kể lại một câu chuyện với việc trình bày ý kiến cá nhân về vấn đề đó.
@@ -61,3 +73,19 @@ C. Tóm tắt lại nội dung các bước chuẩn bị dàn ý từ đầu bà
 D. Khẳng định lại ý kiến và rút ra bài học cho bản thân
 Đáp án: D
 Giải thích: Kết bài dùng để khẳng định lại quan điểm của người viết và đưa ra bài học hoặc lời khuyên đối với vấn đề.
+
+5. Bằng chứng trong bài văn nêu ý kiến có vai trò gì?
+A. Thay thế phần mở bài
+B. Làm rõ và củng cố lí lẽ
+C. Làm bài dài hơn
+D. Kể chuyện cho vui
+Đáp án: B
+Giải thích: Bằng chứng là sự việc thật, giúp lí lẽ có sức thuyết phục.
+
+6. Trong bài mẫu, câu nào là bằng chứng?
+A. Em cho rằng vứt rác bừa bãi là việc cần chấm dứt
+B. Mỗi bạn nên bỏ rác đúng chỗ
+C. Buổi chào cờ vừa rồi, cả lớp phải nhặt rác trước khi xếp hàng
+D. Rác làm sân trường mất vẻ đẹp
+Đáp án: C
+Giải thích: Đó là sự việc cụ thể đã xảy ra, dùng để làm rõ lí lẽ.

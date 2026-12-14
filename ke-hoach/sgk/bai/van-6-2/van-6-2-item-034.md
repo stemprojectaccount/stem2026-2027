@@ -16,60 +16,86 @@ videos:
   - hnpxbew29YM | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
-- Hiểu được nội dung và ý nghĩa của văn bản Hai loại khác biệt do Giong-mi Mun sáng tác.
-- Nhận biết các chi tiết tiêu biểu và bài học ứng xử trong cuộc sống hằng ngày.
+- Nhận biết văn bản nghị luận nhiều đoạn và tóm tắt được nội dung chính theo từng đoạn.
+- Nêu được thông điệp về cách nhìn nhận sự khác biệt giữa mọi người.
 
 ## Kiến thức cần nhớ
-Em từng gặp ai có ngoại hình hoặc sở thích khác lạ so với phần đông mọi người chưa. Văn bản Hai loại khác biệt giúp chúng ta suy ngẫm về cách nhìn nhận và tôn trọng sự đa dạng của mỗi con người trong xã hội.
-- Tác giả Giong-mi Mun kể câu chuyện về trải nghiệm của nhân vật khi nhận ra sự khác biệt của bản thân.
-- Bài học cốt lõi là sự khác biệt không phải là điểm yếu mà là nét độc đáo riêng của mỗi cá nhân.
-- Chúng ta cần học cách lắng nghe, thấu hiểu và chấp nhận những điểm không giống nhau giữa mọi người.
-- Sự tôn trọng giúp xây dựng mối quan hệ gần gũi, gắn kết và tạo nên một môi trường sống thân thiện, hòa hợp.
+Trong lớp, có bạn thích vẽ, có bạn mê bóng đá, có bạn nói giọng vùng khác. Mỗi người một khác, nhưng đôi khi ta lại chê người không giống mình. *Hai loại khác biệt* của Giong-mi Mun là văn bản nghị luận bàn về sự khác biệt giữa người với người và cách ta nhìn nhận, ứng xử với những khác biệt ấy.
+
+**Văn bản nghị luận** nêu ý kiến về một vấn đề, rồi dùng lí lẽ và bằng chứng để thuyết phục người đọc. Văn bản thường gồm nhiều đoạn, mỗi đoạn làm rõ một ý.
+
+**Cách tóm tắt văn bản nghị luận theo đoạn**
+1. Đọc cả bài, đánh số từng đoạn.
+2. Ở mỗi đoạn, tìm câu nêu ý chính (thường là câu đầu hoặc câu cuối).
+3. Viết lại ý chính của đoạn thành một câu bằng lời của mình.
+4. Nối các câu theo thứ tự, bỏ ví dụ chi tiết.
+5. Đối chiếu với bài gốc để chắc chắn không sai ý, không thêm ý mới.
 
 ## Ví dụ
-**Ví dụ 1.** Phân tích ý nghĩa chi tiết nhân vật nhận ra điểm khác biệt của mình trong văn bản.
-Bước 1. Xác định vị trí xuất hiện của chi tiết trong câu chuyện.
-Bước 2. Nêu cảm xúc và suy nghĩ của nhân vật khi đó.
-Bước 3. Rút ra bài học về lòng tự tin và sự tôn trọng sự khác biệt.
+**Ví dụ 1.** Tóm tắt một văn bản ngắn tự đặt gồm ba đoạn.
+Đoạn 1: Mỗi bạn trong lớp có một sở thích khác nhau. Đoạn 2: Có người cười bạn vì sở thích lạ, khiến bạn ấy buồn và thu mình. Đoạn 3: Vì vậy ta nên tôn trọng sự khác biệt để lớp học thân thiện hơn.
+Bước 1. Ý chính mỗi đoạn: mọi người khác nhau; chê cười gây tổn thương; cần tôn trọng.
+Bước 2. Tóm tắt: Mỗi bạn có sở thích riêng, chê cười sẽ làm bạn buồn, nên chúng ta cần tôn trọng sự khác biệt.
+
+**Ví dụ 2.** Tìm câu nêu ý chính của đoạn: "Đọc sách giúp ta biết nhiều điều. Ví dụ, một truyện cổ tích dạy ta sống tốt. Vậy nên đọc sách là cách học tập quý giá."
+Câu đầu nêu ý chính. Câu hai là ví dụ nên khi tóm tắt có thể bỏ. Câu cuối khẳng định lại ý.
+
+**Liên hệ vấn đề với bản thân.** Sau khi tóm tắt, hỏi: vấn đề này có xảy ra quanh em không? Em đã từng ở vị trí nào (người bị trêu, người trêu, người chứng kiến)? Em thay đổi suy nghĩ hay việc làm nào? Trả lời bằng ba câu: nêu vấn đề, kể một việc của em, nói điều em sẽ làm.
 
 ## Dễ nhầm
-- Nhầm lẫn giữa sự khác biệt tự nhiên với những thói quen xấu cần thay đổi.
-- Quên mất thông điệp nhân văn về tình yêu thương và sự hòa hợp mà tác giả muốn truyền tải.
+- Tóm tắt bằng cách chép lại thật nhiều câu của bài. Tóm tắt phải ngắn hơn và dùng lời của mình.
+- Đưa ý kiến riêng vào bản tóm tắt. Ý kiến riêng để ở phần nhận xét sau đó.
 
 ## Tóm tắt
-- Văn bản bàn về hai loại khác biệt trong cuộc sống của con người.
-- Khuyến khích người đọc trân trọng giá trị bản thân và tôn trọng người khác.
-- Lan tỏa tinh thần bao dung, gắn kết cộng đồng.
+- Văn bản nghị luận có ý kiến, lí lẽ, bằng chứng.
+- Tóm tắt theo đoạn: tìm ý chính từng đoạn rồi nối lại.
+- Thông điệp: tôn trọng những điểm khác nhau giữa mọi người.
 
 ## Câu hỏi
-1. Văn bản Hai loại khác biệt thuộc thể loại nào được học trong chương trình ngữ văn lớp sáu?
-A. Truyện ngắn hiện đại mang yếu tố tự truyện.
-B. Văn bản nghị luận xã hội về một vấn đề.
-C. Truyền thuyết dân gian về cội nguồn dân tộc.
-D. Thơ tự do thể hiện cảm xúc của nhà thơ.
-Đáp án: A
-Giải thích: Văn bản Hai loại khác biệt là truyện ngắn hiện đại, mang yếu tố tự truyện kể về những trải nghiệm thực tế của tác giả Giong-mi Mun.
-
-2. Tác giả Giong-mi Mun viết văn bản này nhằm mục đích chính là gì?
-A. Phê phán những người có ngoại hình và lối sống khác lạ trong xã hội.
-B. Khuyên mọi người nên sống khép mình để tránh sự chú ý của người khác.
-C. Nhắc nhở người đọc tôn trọng sự khác biệt và trân trọng giá trị bản thân.
-D. Chứng minh rằng ai cũng phải thay đổi để giống với số đông xung quanh.
-Đáp án: C
-Giải thích: Mục đích chính của tác giả là truyền tải thông điệp về sự tôn trọng tính đa dạng và giá trị độc đáo của mỗi con người.
-
-3. Chi tiết nào sau đây thể hiện rõ nét bài học về sự khác biệt trong văn bản?
-A. Nhân vật cố gắng che giấu mọi sở thích cá nhân để hòa nhập hoàn toàn.
-B. Nhân vật nhận ra nét riêng của mình và học cách chấp nhận, tự hào.
-C. Mọi người xung quanh xa lánh những ai không có ngoại hình giống nhau.
-D. Nhân vật bắt chước hoàn toàn cách sống của những người nổi tiếng nhất.
+1. Văn bản Hai loại khác biệt thuộc kiểu văn bản nào?
+A. Truyện cổ tích
+B. Văn bản nghị luận
+C. Thơ lục bát
+D. Truyền thuyết
 Đáp án: B
-Giải thích: Việc nhận ra nét riêng và học cách chấp nhận, tự hào là chi tiết trung tâm thể hiện chủ đề của văn bản.
+Giải thích: Văn bản bàn luận về sự khác biệt giữa mọi người, nên là văn bản nghị luận.
 
-4. Qua văn bản Hai loại khác biệt, em rút ra bài học gì cho ứng xử hằng ngày?
-A. Cần chỉ trích những ai có suy nghĩ và lối sống không giống với số đông.
-B. Chỉ nên kết bạn với những người có hoàn cảnh và sở thích y hệt mình.
-C. Phải luôn tự ti về những điểm khác biệt nhỏ của bản thân trước đám đông.
-D. Cần biết lắng nghe, thấu hiểu và tôn trọng nét riêng của mỗi bạn bè.
-Đáp án: D
-Giải thích: Bài học thiết thực nhất là sự tôn trọng, thấu hiểu sự khác biệt của người khác để xây dựng tình bạn đẹp.
+2. Bước nào đúng khi tóm tắt văn bản nghị luận nhiều đoạn?
+A. Chép lại toàn bộ đoạn đầu
+B. Chỉ tóm tắt đoạn cuối
+C. Tìm ý chính từng đoạn rồi viết lại bằng lời của mình
+D. Thêm ý kiến riêng thật dài
+Đáp án: C
+Giải thích: Tóm tắt cần nắm ý chính của từng đoạn và nối chúng lại bằng lời văn của mình.
+
+3. Trong ví dụ về ba đoạn, đoạn 3 có ý chính nào?
+A. Mỗi bạn có sở thích khác nhau
+B. Chê cười làm bạn buồn
+C. Cần tôn trọng sự khác biệt để lớp thân thiện hơn
+D. Lớp học có nhiều bạn
+Đáp án: C
+Giải thích: Đoạn 3 rút ra kết luận về cách ứng xử, là ý chính của đoạn.
+
+4. Em ứng xử thế nào với một bạn có sở thích khác mình?
+A. Chê cười để bạn thay đổi
+B. Lắng nghe và tôn trọng sở thích của bạn
+C. Tránh xa không nói chuyện
+D. Bắt bạn làm giống mình
+Đáp án: B
+Giải thích: Thông điệp của bài là tôn trọng sự khác biệt giữa mọi người.
+
+5. Cách liên hệ vấn đề trong văn bản với bản thân nào hợp lí?
+A. Chép lại ý chính của bài
+B. Nhớ một việc có thật của em liên quan đến vấn đề và nêu điều em sẽ làm
+C. Chỉ khen tác giả viết hay
+D. Nói chuyện của người khác mà không nhắc đến mình
+Đáp án: B
+Giải thích: Liên hệ là nối vấn đề với trải nghiệm, suy nghĩ và hành động cụ thể của chính em.
+
+6. Câu nào là bản tóm tắt đúng của ví dụ ba đoạn?
+A. Mỗi bạn có sở thích riêng, chê cười làm bạn buồn nên cần tôn trọng sự khác biệt
+B. Lớp học nào cũng có nhiều bạn thích bóng đá
+C. Ai có sở thích lạ thì nên thay đổi
+D. Bạn buồn là do bạn quá nhạy cảm
+Đáp án: A
+Giải thích: Câu A nối đủ ba ý chính, ngắn gọn và đúng ý bài.

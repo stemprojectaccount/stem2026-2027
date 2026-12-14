@@ -30,10 +30,33 @@ Khi em quan sát xung quanh, tài nguyên rừng, đất và nước đang dần
 - Giải pháp bảo vệ: Trồng cây gây rừng, sử dụng tiết kiệm điện nước, ưu tiên năng lượng sạch và tái chế đồ dùng hằng ngày.
 - Phát triển bền vững: Đáp ứng nhu cầu hiện tại nhưng không làm tổn hại đến khả năng có được nguồn sống của thế hệ mai sau.
 
+**Phân loại tài nguyên.**
+- Tài nguyên có thể tái tạo: rừng, nguồn nước, đất, sinh vật; nếu khai thác vừa phải và có bảo vệ thì tự phục hồi.
+- Tài nguyên không thể tái tạo: than đá, dầu mỏ, khí đốt, quặng; dùng hết thì không còn.
+
+**Khai thác thông minh.**
+- Tiết kiệm: dùng điện, nước, giấy vừa đủ.
+- Quy tắc 3R: giảm sử dụng (Reduce), tái sử dụng (Reuse), tái chế (Recycle).
+- Dùng năng lượng tái tạo như ánh nắng mặt trời, sức gió.
+- Khai thác có kế hoạch: đánh bắt cá đúng mùa, không dùng lưới mắt quá nhỏ hay chất nổ; khai thác gỗ đi đôi với trồng lại rừng.
+
+**Bảo vệ ở nước ta.** Nhà nước có Luật Bảo vệ môi trường; có các vườn quốc gia, khu bảo tồn để giữ rừng và loài quý hiếm. Mỗi người có thể trồng cây, phân loại rác, không xả rác bừa bãi.
+
+**Phát triển bền vững** cần cân bằng ba mặt: kinh tế, xã hội và môi trường.
+
 ## Ví dụ
 **Ví dụ 1.** Em thấy người dân quanh khu vực mình ở xả rác xuống dòng sông làm nguồn nước bị ô nhiễm nặng.
 Bước 1. Lên kế hoạch cùng các bạn tham gia chiến dịch dọn dẹp vệ sinh bờ sông.
 Bước 2. Tuyên truyền cho mọi người xung quanh hiểu về tầm quan trọng của việc bảo vệ nguồn nước sạch.
+
+**Ví dụ 2.** Phân loại tài nguyên: nước, than đá, rừng, dầu mỏ.
+Bước 1. Nước và rừng có thể tái tạo nếu được bảo vệ.
+Bước 2. Than đá, dầu mỏ là không thể tái tạo.
+
+**Ví dụ 3.** Áp dụng 3R với chai nhựa dùng một lần.
+Bước 1. Giảm: dùng bình nước cá nhân thay chai dùng một lần.
+Bước 2. Tái sử dụng: dùng lại chai để đựng nước hoặc trồng cây.
+Bước 3. Tái chế: bỏ đúng nơi thu gom để làm nguyên liệu mới.
 
 ## Dễ nhầm
 - Nhầm lẫn giữa việc khai thác triệt để tài nguyên để làm giàu nhanh chóng với việc khai thác hợp lý đi đôi với phục hồi.
@@ -74,3 +97,19 @@ C. Hiện tượng triều cường dâng cao.
 D. Sét đánh gây ra các vụ cháy lớn.
 Đáp án: B
 Giải thích: Hoạt động chặt phá rừng làm nương rẫy, lấy gỗ và mở rộng đất ở của con người là nguyên nhân lớn nhất làm suy giảm diện tích rừng.
+
+5. Hoạt động nào là khai thác thông minh tài nguyên biển?
+A. Đánh bắt bằng chất nổ
+B. Dùng lưới mắt rất nhỏ bắt cả cá con
+C. Tạm nghỉ đánh bắt vào mùa cá sinh sản
+D. Xả dầu thải xuống biển
+Đáp án: C
+Giải thích: Nghỉ đánh bắt vào mùa cá đẻ giúp nguồn cá phục hồi, giữ nguồn lợi lâu dài. Các việc còn lại gây hại.
+
+6. 3R trong bảo vệ môi trường là gì?
+A. Giảm sử dụng, tái sử dụng, tái chế
+B. Mua nhiều, đốt nhiều, bỏ nhiều
+C. Khai thác, bán, nhập khẩu
+D. Đào, chặt, san lấp
+Đáp án: A
+Giải thích: 3R gồm giảm sử dụng (Reduce), tái sử dụng (Reuse) và tái chế (Recycle).

@@ -24,9 +24,14 @@ Cuối cùng cậu tự làm bài, viết về An-xe-xtơ và được cô giáo
 
 Ngôi kể thứ nhất đưa ta vào cách nhìn hồn nhiên của Ni-cô-la. Cậu kể lại những việc mình thấy, còn người đọc tự nhận ra sự vô lí trong cách ứng xử của người lớn.
 
+**Liên hệ ý nghĩa vấn đề với suy nghĩ, tình cảm của bản thân.** Làm ba bước: (1) nêu vấn đề văn bản đặt ra; (2) nhớ một trải nghiệm của em có điểm giống; (3) nói em nghĩ gì, thấy gì và sẽ làm gì. Ở đây, vấn đề là người lớn giúp trẻ làm bài nhưng lại quên lắng nghe trẻ.
+
 ## Ví dụ
 
 **Vì sao Ni-cô-la có thể tự viết tốt?** Chính cậu biết bạn mình thích gì và hai đứa thường làm gì cùng nhau. Khi chọn được người muốn kể, cậu có chất liệu của riêng mình. Người khác có thể gợi câu hỏi, nhưng kỉ niệm phải do cậu lựa chọn.
+
+**Ví dụ 2.** Trả lời: "Em từng gặp tình huống tương tự chưa?"
+Mẫu: Có lần em nhờ anh làm giúp bài thủ công, anh làm quá nhiều nên bài không còn là của em. Đọc truyện, em hiểu nên để mình làm chính, người giúp chỉ gợi ý. Lần sau em sẽ nhờ anh hướng dẫn rồi tự làm.
 
 ## Dễ nhầm
 
@@ -71,3 +76,18 @@ D. Bắt chép bài mẫu
 Đáp án: C
 Giải thích: Câu hỏi gợi ý giúp cậu tự tìm chất liệu.
 
+5. Khi liên hệ vấn đề trong văn bản với bản thân, bước nào đúng?
+A. Chỉ nhận xét về người viết
+B. Chỉ chép lại cốt truyện
+C. Nêu vấn đề, nhớ trải nghiệm của em rồi nói điều em nghĩ và sẽ làm
+D. Bỏ qua trải nghiệm riêng
+Đáp án: C
+Giải thích: Liên hệ là nối vấn đề với trải nghiệm và hành động cụ thể của em.
+
+6. Bài học em rút ra phù hợp nhất từ tình huống của Ni-cô-la là gì?
+A. Nhờ người lớn làm bài thay
+B. Chọn đề dễ để khỏi nhờ vả
+C. Không bao giờ hỏi ai
+D. Biết nhận gợi ý nhưng vẫn tự suy nghĩ, tự viết
+Đáp án: D
+Giải thích: Ni-cô-la chỉ thành công khi tự viết, người khác chỉ gợi ý.

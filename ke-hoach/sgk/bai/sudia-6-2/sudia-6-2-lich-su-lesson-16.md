@@ -41,6 +41,16 @@ Chính quyền đô hộ bóc lột nặng nề và muốn đồng hoá người
 
 **Ý nghĩa.** Các cuộc khởi nghĩa thể hiện tinh thần không chịu khuất phục, tạo nền tảng để giành độc lập ở thế kỉ X.
 
+**Nguyên nhân chung.** Chính quyền đô hộ bóc lột nặng (thuế, cống nạp), áp bức, muốn đồng hoá người Việt nên dân ta nổi dậy.
+
+**Bà Triệu (248).** Nguyên nhân: nhà Ngô đô hộ tàn bạo. Diễn biến: Triệu Thị Trinh cùng anh là Triệu Quốc Đạt dựng cờ ở núi Nưa, nghĩa quân đánh chiếm nhiều nơi ở Cửu Chân. Nhà Ngô cử Lục Dận sang đàn áp. Kết quả: khởi nghĩa thất bại nhưng làm nhà Ngô lo sợ.
+
+**Mai Thúc Loan (713 - 722).** Nguyên nhân: nhà Đường đô hộ, bắt dân cống nạp nặng nề. Diễn biến: năm 713, Mai Thúc Loan dựng cờ ở Hoan Châu, xây thành Vạn An, xưng là Mai Hắc Đế, rồi chiếm Tống Bình. Nhà Đường cử quân sang đàn áp. Kết quả: thất bại năm 722.
+
+**Phùng Hưng (cuối thế kỉ VIII).** Nguyên nhân: nhà Đường đánh thuế nặng. Diễn biến: Phùng Hưng cùng em là Phùng Hải khởi nghĩa ở Đường Lâm, chiếm Tống Bình. Kết quả: giành quyền tự chủ một thời gian; sau khi ông mất, nhà Đường đem quân chiếm lại.
+
+**Trục thời gian.** 40 - 43 (Hai Bà Trưng) → 248 (Bà Triệu) → 542 - 544 (Lý Bí, nước Vạn Xuân) → 713 - 722 (Mai Thúc Loan) → cuối thế kỉ VIII (Phùng Hưng).
+
 ## Ví dụ
 **Ví dụ 1.** Tên nước Vạn Xuân nói lên điều gì?
 Bước 1. "Vạn" là mười nghìn, thường chỉ số rất nhiều. "Xuân" là mùa xuân.
@@ -48,6 +58,11 @@ Bước 2. Ghép lại: đất nước có muôn mùa xuân.
 Bước 3. Kết luận: tên nước gửi gắm mong muốn đất nước độc lập, yên vui lâu dài.
 
 **Ví dụ 2.** Năm 248 thuộc thế kỉ nào? Lấy 2 cộng 1 được 3, vậy Bà Triệu khởi nghĩa ở thế kỉ III. Cách này giúp em xếp các cuộc khởi nghĩa theo thứ tự thời gian.
+
+**Ví dụ 3.** Cuộc khởi nghĩa của Mai Thúc Loan cách khởi nghĩa Bà Triệu bao nhiêu năm?
+Bước 1. Bà Triệu năm 248, Mai Thúc Loan năm 713.
+Bước 2. Hiệu: $713 - 248 = 465$ năm.
+Bước 3. Sơ đồ chung: bị bóc lột nặng (nguyên nhân) → nổi dậy (diễn biến) → có lúc giành quyền tự chủ nhưng cuối cùng bị đàn áp (kết quả) → để lại ý chí độc lập (ý nghĩa).
 
 ## Dễ nhầm
 - Lẫn hai danh hiệu. Mai Hắc Đế là Mai Thúc Loan, Bố Cái Đại Vương là Phùng Hưng.
@@ -90,3 +105,19 @@ C. Vì sau mỗi cuộc khởi nghĩa thuế đều được bỏ hết
 D. Vì chúng giúp mở rộng lãnh thổ lên phương Bắc
 Đáp án: B
 Giải thích: Các cuộc khởi nghĩa nối tiếp nhau cho thấy người Việt không khuất phục, tạo đà cho thắng lợi ở thế kỉ X.
+
+5. Khởi nghĩa Mai Thúc Loan nổ ra để chống lại triều đại nào?
+A. Nhà Hán
+B. Nhà Ngô
+C. Nhà Đường
+D. Nhà Lương
+Đáp án: C
+Giải thích: Mai Thúc Loan khởi nghĩa năm 713 chống lại ách đô hộ của nhà Đường.
+
+6. Cuộc khởi nghĩa năm 248 do Triệu Thị Trinh lãnh đạo bị triều đại nào đàn áp?
+A. Nhà Tuỳ
+B. Nhà Ngô
+C. Nhà Hán
+D. Nhà Đường
+Đáp án: B
+Giải thích: Khởi nghĩa Bà Triệu năm 248 bị nhà Ngô đàn áp.

@@ -1,6 +1,7 @@
 ---
 id: sudia-6-1-lich-su-lesson-9
 title: Trung Quốc cổ đại
+checked: yes
 timanh: Terracotta Army; Great Wall of China
 images:
   - Great Wall of China, Mutianyu Section.jpg | Đoạn tường thành đá kéo dài trên sườn núi
@@ -45,6 +46,13 @@ Nhà Hán thay nhà Tần từ năm 206 TCN đến năm 220. Sau đó là thời
 | Kĩ thuật | Làm giấy, dệt tơ lụa |
 | Kiến trúc | Vạn Lý Trường Thành, lăng Tần Thuỷ Hoàng |
 
+**Các mốc chính từ Hán đến Tuỳ**
+- 206 TCN: nhà Hán thành lập, đến năm 220 thì sụp đổ (khoảng 425 năm, có gián đoạn ngắn).
+- 220 - 280: thời Tam quốc.
+- Nhà Tấn rồi đất nước tiếp tục chia cắt.
+- 420 - 589: thời Nam Bắc triều. Trung Quốc chia thành hai miền: ở phía nam là các triều Tống, Tề, Lương, Trần kế tiếp nhau; ở phía bắc là các triều Bắc.
+- 581: nhà Tuỳ thành lập, năm 589 diệt nhà Trần và thống nhất đất nước; năm 618 nhà Tuỳ sụp đổ.
+
 ## Ví dụ
 **Ví dụ 1.** Vì sao Tần Thuỷ Hoàng dùng chung một loại tiền và một hệ thống đo lường?
 Bước 1. Hình dung trước năm 221 TCN: mỗi nước có tiền riêng, cân đo riêng. Người buôn đi sang nước khác phải đổi tiền, cân lại hàng, dễ bị thiệt.
@@ -55,6 +63,11 @@ Bước 3. Kết luận: việc này giúp kinh tế phát triển và giữ đ�
 Bước 1. Xác định hai bên: nhà giàu có đất là địa chủ, ông Vương là nông dân lĩnh canh.
 Bước 2. Năm gánh thóc phải nộp gọi là địa tô.
 Bước 3. Nhận xét: ông Vương làm lụng cả năm nhưng chỉ được giữ $10 - 5 = 5$ gánh. Đó là quan hệ bóc lột trong xã hội phong kiến.
+
+**Ví dụ 3.** Vẽ trục thời gian từ Hán đến Tuỳ.
+Bước 1. Kẻ một đường ngang, ghi 206 TCN (Hán) ở bên trái.
+Bước 2. Ghi lần lượt các mốc 220, 280, 420, 589, 618.
+Bước 3. Tính: Nam Bắc triều kéo dài $589 - 420 = 169$ năm; nhà Tuỳ tồn tại $618 - 581 = 37$ năm, rất ngắn.
 
 ## Dễ nhầm
 - Nghĩ toàn bộ Vạn Lý Trường Thành do nhà Tần xây. Nhà Tần nối và xây thêm các đoạn thành có trước, các triều đại sau còn xây tiếp nhiều lần.
@@ -97,3 +110,19 @@ C. Đều có băng tuyết phủ quanh năm
 D. Đều có rất ít đất để trồng trọt
 Đáp án: B
 Giải thích: Trung Quốc có Hoàng Hà, Trường Giang. Ấn Độ có sông Ấn, sông Hằng. Ai Cập có sông Nin. Sông bồi phù sa cho nghề nông.
+
+5. Thời Nam Bắc triều ở Trung Quốc có đặc điểm nào?
+A. Đất nước thống nhất dưới một triều đại
+B. Đất nước chia thành hai miền, nhiều triều đại kế tiếp nhau
+C. Chưa có nhà nước
+D. Bị người nước ngoài cai trị
+Đáp án: B
+Giải thích: Từ năm 420 đến 589 Trung Quốc chia thành miền Nam và miền Bắc, mỗi miền có nhiều triều đại kế tiếp.
+
+6. Nhà nào thống nhất lại Trung Quốc vào năm 589 sau thời kì chia cắt?
+A. Nhà Hán
+B. Nhà Tần
+C. Nhà Tuỳ
+D. Nhà Tống
+Đáp án: C
+Giải thích: Nhà Tuỳ diệt nhà Trần năm 589, chấm dứt thời kì Nam Bắc triều.

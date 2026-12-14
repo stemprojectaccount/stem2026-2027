@@ -39,6 +39,16 @@ videos:
 - Vẽ và khắc hình lên vách hang. Ở hang Đồng Nội (Hoà Bình, nay thuộc tỉnh Phú Thọ) có hình khắc trên vách đá.
 - Chôn người chết cùng công cụ hoặc đồ trang sức, cho thấy họ tin có thế giới bên kia.
 
+**Người nguyên thuỷ trên đất nước Việt Nam**
+Dấu tích người tối cổ có ở hang Thẩm Khuyên, Thẩm Hai (Lạng Sơn) và công cụ đá ghè ở Núi Đọ (Thanh Hoá). Sau đó là các văn hoá của người tinh khôn:
+
+| Văn hoá | Địa bàn | Công cụ | Cách sống |
+|---|---|---|---|
+| Sơn Vi (hàng chục nghìn năm trước) | Phú Thọ, trung du, ven sông miền Bắc | Rìu đá cuội ghè đẽo thô | Săn bắt, hái lượm |
+| Hoà Bình (hơn 10 000 năm trước) | Hang động, mái đá ở Hoà Bình và nhiều nơi | Đá cuội ghè, rìu mài một phần, công cụ xương, gốm thô | Hái lượm, săn bắt, bắt đầu trồng rau củ |
+| Bắc Sơn (khoảng 10 000 - 8 000 năm trước) | Vùng núi đá vôi Bắc Sơn (Lạng Sơn) | Rìu đá mài lưỡi | Hái lượm, trồng trọt sơ khai, làm gốm |
+| Quỳnh Văn (khoảng 6 000 năm trước) | Ven biển Quỳnh Lưu (Nghệ An) | Công cụ đá, xương | Đánh bắt, nhặt sò ốc; để lại đống vỏ sò lớn |
+
 ## Ví dụ
 **Ví dụ 1.** Vì sao trong thời nguyên thuỷ, của cải được chia đều?
 Bước 1. Xét công cụ: đồ đá còn thô sơ, làm cả ngày mới đủ ăn, không có thức ăn dư để dành.
@@ -49,6 +59,12 @@ Bước 3. Kết luận: cùng làm và không dư thừa nên họ chia đều 
 Bước 1. Chiếc B sắc hơn vì lưỡi được mài. Cán gỗ giúp tay ít mỏi và chặt mạnh hơn.
 Bước 2. Với chiếc B, con người chặt cây, làm đất nhanh hơn, kiếm được nhiều thức ăn hơn.
 Bước 3. Vậy chiếc B ra đời sau và cho thấy con người tiến bộ trong lao động.
+
+**Ví dụ 3.** Xếp ba văn hoá Sơn Vi, Hoà Bình, Bắc Sơn theo trình độ công cụ từ thấp đến cao.
+Bước 1. Sơn Vi: rìu đá cuội mới chỉ ghè đẽo thô.
+Bước 2. Hoà Bình: bắt đầu mài một phần lưỡi, có thêm công cụ xương, gốm.
+Bước 3. Bắc Sơn: lưỡi rìu được mài, tiến bộ hơn.
+Kết luận: Sơn Vi, Hoà Bình rồi Bắc Sơn.
 
 ## Dễ nhầm
 - Lẫn thị tộc với bộ lạc. Thị tộc là những người cùng dòng máu. Nhiều thị tộc mới hợp thành một bộ lạc.
@@ -91,3 +107,19 @@ C. Vì họ cần nhiều người để xây thành phố
 D. Vì thức ăn luôn dư thừa, một người ăn không hết
 Đáp án: A
 Giải thích: Sức một người với công cụ đá thô sơ là không đủ, nên phải dựa vào nhau. Thời đó chưa có nhà nước và thành phố.
+
+5. Chiếc rìu đá cuội ghè đẽo thô sơ tìm thấy ở Phú Thọ thuộc văn hoá nào?
+A. Bắc Sơn
+B. Quỳnh Văn
+C. Hoà Bình
+D. Sơn Vi
+Đáp án: D
+Giải thích: Rìu đá cuội ghè đẽo thô là công cụ tiêu biểu của văn hoá Sơn Vi (Phú Thọ).
+
+6. Những đống vỏ sò lớn ở Quỳnh Lưu (Nghệ An) cho biết cư dân Quỳnh Văn sống như thế nào?
+A. Sống ở vùng ven biển, thu nhặt và ăn sò ốc
+B. Sống trong hang động ở vùng núi cao
+C. Chuyên trồng lúa nước ở đồng bằng
+D. Chuyên làm đồ sắt
+Đáp án: A
+Giải thích: Đống vỏ sò lớn là dấu vết của cư dân ven biển nhặt sò ốc làm thức ăn.

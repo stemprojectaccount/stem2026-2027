@@ -25,9 +25,16 @@ Phần hội tạo cơ hội để mọi người vui chơi và giao lưu. Khi n
 
 Văn bản đi từ lời giải thích khái quát đến cách diễn ra từng hoạt động. Để ghi nhớ, em có thể chia vở thành hai cột, một bên ghi hoạt động, bên kia ghi ý nghĩa.
 
+**Xác định thông tin cơ bản.** Thông tin cơ bản là điều bài viết muốn người đọc biết trước hết. Cách tìm: (1) đọc nhan đề và câu mở đầu; (2) tìm từ khoá lặp lại; (3) tự hỏi: cái gì, khi nào, ở đâu, ai tham gia, để làm gì; (4) viết thành một câu. Các chi tiết khác (tên trò chơi, cách chơi) chỉ làm rõ thông tin ấy.
+
 ## Ví dụ
 
 **Phân biệt hai phần hát.** Với lượn tương, người hát dựa vào lời đã thuộc để mở đầu cuộc giao lưu. Sang lượn sương, họ sáng tác tại chỗ theo tình huống đối đáp. Điểm khác biệt nằm ở cách chuẩn bị lời hát.
+
+**Ví dụ 2.** Tìm thông tin cơ bản của văn bản Hội lồng tồng.
+Bước 1. Nhan đề cho biết đối tượng: một ngày hội.
+Bước 2. Hỏi: là gì? Hội xuống đồng của người Tày – Nùng ở vùng Việt Bắc. Khi nào? Mùa xuân, sau Tết. Làm gì? Có phần lễ cầu mùa màng và phần hội vui chơi.
+Bước 3. Câu thông tin cơ bản: Hội lồng tồng là hội xuống đồng đầu xuân, gửi ước vọng mùa màng và là dịp vui chơi, giao lưu.
 
 ## Dễ nhầm
 
@@ -72,3 +79,18 @@ D. Đan giỏ
 Đáp án: C
 Giải thích: Người hát sáng tác tại chỗ khi đối đáp.
 
+5. Cách nào giúp xác định thông tin cơ bản của một văn bản thông tin?
+A. Chép lại mọi con số
+B. Chỉ nhìn số trang
+C. Đọc cuối cùng mà bỏ phần đầu
+D. Đọc nhan đề, câu mở đầu và tìm từ khoá lặp lại
+Đáp án: D
+Giải thích: Nhan đề, câu mở đầu và từ khoá cho biết văn bản chủ yếu nói về điều gì.
+
+6. Trong Hội lồng tồng, chi tiết về cách chơi ném còn có vai trò gì?
+A. Thay thế thông tin cơ bản
+B. Làm rõ thông tin cơ bản về phần hội
+C. Không liên quan đến văn bản
+D. Giải thích tên của hội
+Đáp án: B
+Giải thích: Chi tiết ném còn làm rõ phần hội vui chơi, một nội dung của thông tin cơ bản.

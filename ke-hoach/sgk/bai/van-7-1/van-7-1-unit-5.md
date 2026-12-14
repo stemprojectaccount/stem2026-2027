@@ -1,7 +1,6 @@
 ---
 id: van-7-1-unit-5
 title: Màu sắc trăm miền
-checked: yes
 images:
   - Trung thu in 2014.jpg | Ảnh Tết Trung thu năm 2014.
   - Đèn lồng thỏ Trung Thu khổng lồ Times City.jpg | Đèn lồng thỏ khổng lồ tại Times City.
@@ -25,9 +24,17 @@ Muốn nhận ra cái tôi ấy, hãy tìm xem tác giả thích điều gì, nh
 
 Khi đọc *Chuyện cơm hến*, em có thể ghi lại từ ngữ gắn với Huế. Khi chuyển sang *Hội lồng tồng*, hãy chú ý cách văn bản thông tin giải thích tên hội và giới thiệu phong tục.
 
+**Ngôn ngữ tuỳ bút, tản văn.** Giàu hình ảnh, giàu cảm xúc, mềm mại, nhiều liên tưởng, so sánh. Thường xuất hiện từ xưng "tôi" và từ ngữ bộc lộ nhớ thương, tự hào.
+**Cách phân tích cái tôi và chất trữ tình:** (1) tìm điều tác giả thích, nhớ, đánh giá; (2) tìm từ ngữ, hình ảnh gợi cảm xúc; (3) xem cảm xúc ấy thấm vào cảnh vật ra sao; (4) nêu nét riêng của cái nhìn tác giả.
+
 ## Ví dụ
 
 **Thử so sánh hai lời kể.** “Chợ họp bên sông” cho biết vị trí. “Mỗi lần nghe tiếng rao bên sông, tôi lại nhớ buổi theo bà đi chợ” cho ta biết thêm một kỉ niệm. Ở câu sau, âm thanh làm hiện lên nỗi nhớ của người viết.
+
+**Ví dụ 2.** Phân tích đoạn tự đặt: "Tôi nhớ quán nhỏ đầu ngõ, khói bốc lên mỏng như sương, tiếng muỗng chạm vào bát nghe leng keng. Mùi nước dùng thơm khiến cả buổi sáng như ấm lại."
+Bước 1. Cái tôi: người viết nhớ quán nhỏ, chú ý tiếng muỗng, mùi thơm.
+Bước 2. Hình ảnh: so sánh khói như sương; âm thanh leng keng; cảm giác ấm lại.
+Bước 3. Chất trữ tình: cảnh được nhìn bằng nỗi nhớ nên rất ấm áp, gần gũi.
 
 ## Dễ nhầm
 
@@ -73,3 +80,18 @@ D. Luôn khó hiểu
 Đáp án: C
 Giải thích: Người đọc cảm nhận cách nói của một vùng.
 
+5. Chất trữ tình trong tản văn thể hiện chủ yếu ở đâu?
+A. Số liệu thống kê
+B. Cảm xúc thấm vào cảnh vật, giọng văn
+C. Cốt truyện kịch tính
+D. Lời giải thích khoa học
+Đáp án: B
+Giải thích: Chất trữ tình là cảm xúc của người viết thấm trong cảnh, giọng văn.
+
+6. Trong đoạn tự đặt, "khói bốc lên mỏng như sương" là gì?
+A. Số liệu
+B. Từ địa phương
+C. Hình ảnh so sánh gợi cảm
+D. Lời thoại
+Đáp án: C
+Giải thích: Đây là so sánh, giúp người đọc hình dung rõ và thấy cảnh nhẹ, ấm.

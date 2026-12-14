@@ -1,431 +1,389 @@
-## tin-9-2-lesson-8 | Tin học 9 | Thực hành: Sử dụng công cụ trực quan trình bày thông tin trong trao đổi và hợp tác
-E36BXzu0sLs :: Tin Học 9-Bài 8. Thực hành: Sử dụng công cụ trực quan trình bày thông tin trong trao đổi và hợp tác :: IT-Master :: 14:32
-XvNXnJb8kdo :: Tin học 9: Bài 8. Thực hành sử dụng công cụ trực quan trình bày thông tin trong trao đổi và hợp tác :: Thầy Dũng THCS Thạch Khôi :: 27:38
-zLc5RWEU76I :: BÀI 8: THỰC HÀNH: SỬ DỤNG CÔNG CỤ TRỰC QUAN TRÌNH BÀY THÔNG TIN TRONG TRAO ĐỔI VÀ HỢP TÁC|TIN HỌC 9 :: 365dha :: 23:01
-pDnyki6unjc :: Thực hành - Sử dụng công cụ trực quan trình bày thông trong trao đổi và hợp tác :: Kênh Giáo Viên :: 22:49
-qBmbyXuJN4U :: KNTT Tin 9 Bài 8 Thực Hành Sử Dụng Công Cụ Trực Quan Trình Bày Thông Tin Trong Trao Đổi Và Hợp Tác :: Education :: 4:48
-8Ht8dy7fjkE :: TIN HỌC 9_BÀI 8. THỰC HÀNH SỬ DỤNG CÔNG CỤ TRỰC QUAN TRÌNH BÀY THÔNG TIN TRONG TRAO ĐỔI VÀ HỢP TÁC :: Quang Thắng :: 6:22
-uLOBZaqcxdA :: Tin học 9 Bài 8 Thực hành Sử dụng công cụ trực quan trình bày thông tin trong trao đổi và hợp tác :: Thảo Phạm Thị Thu :: 2:19
-uzljDtqMDBw :: Tin học 9: Bài 8. Thực hành sử dụng công cụ trực quan trình bày thông tin trong trao đổi và hợp tác :: Thực Hành Tin Học :: 14:53
-hnOZ3sOLBQY :: Bài 8 Thực hành sử dụng công cụ trực quan trình bày thông tin trong trao đổi và hợp tác :: Hùng Lê LT2003 :: 16:00
+## van-8-1-item-039 | Ngữ văn 8 | Thảo luận về một vấn đề trong đời sống phù hợp với lứa tuổi (ý thức trách nhiệm với cộng đồng của học sinh)
+AVucZRFQrv4 :: Ngữ Văn 8 Bài 3 | Thảo Luận Về Một Vấn Đề Trong Đời Sống Phù Hợp Với Lứa Tuổi | Trang 75 – 76 :: THẦY KIỆT :: 8:01
+aUJ7KUbrNis :: BÀI 3- THẢO LUẬN VỀ MỘT VẤN ĐỀ TRONG ĐỜI SỐNG PHÙ HỢP VỚI LỨA TUỔI-(Ý THỨC TRÁCH NHIỆM VỚI CỘNG ĐỒNG :: Cô Ngọc Hà :: 9:59
+X3lyIv6bCMc :: Ngữ Văn 8 Bài 3 Thảo Luận Về Một Vấn Đề Trong Đời Sống Phù Hợp Trang 75 76 Kết Nối Tri Thức 2026 :: THẦY LIÊM :: 11:55
+vL4Zk6H3JHw :: Soạn văn 8 Thảo luận về một vấn đề trong đời sống phù hợp với lứa tuổi - Kết nối tri thức (MỚI) :: VietJack THPT Official :: 7:30
+_nofmrwBN5o :: Nói Và Nghe Thảo Luận Về Một Vấn Đề Trong Đời Sống Phù Hợp Với Lứa Tuổi | Ngữ Văn Lớp 8 Trang 75 :: THẦY KIỆT :: 10:31
+TUiEKyFksNE :: NÓI & NGHE Thảo Luận Ý Kiến Về Một Vấn Đề Đời Sống Phù Hợp Với Lứa Tuổi | Ngữ Văn 8 [Tập 2] KẾT NỐI :: Học Bạn Ơi :: 2:51
+0PDxEcLUqUk :: Nói Và Nghe: Thảo Luận Về Một Vấn Đề Trong Đời Sống Phù Hợp Với Lứa Tuổi | Ngữ Văn 8 – Cô Tú Dạy Văn :: Cô Tú Dạy Văn - LeTu :: 6:00
+4OZe4jHuAMQ :: Giáo án PowerPoint Thảo luận về một vấn đề trong đời sống phù hợp với lứa tuổi | Ngữ Văn 8 Kết nối :: Tài liệu Giáo viên Official :: 3:00
+_Ik9EmkFFYs :: Thảo Luận Ý Kiến Về Một Vấn Đề Đời Sống Phù Hợp Với Lứa Tuổi | Ngữ Văn Lớp 8 Tập 2 Trang 54 – 56 :: THẦY KIỆT :: 10:53
 
-## tin-9-2-lesson-15 | Tin học 9 | Bài toán tin học
-W2i_Q0VWKE0 :: Tin học Lớp 9 Bài 15: Bài toán tin học - Trang 79, 82 - Kết nối tri thức (DỄ HIỂU NHẤT) :: VietJack Tiểu học & THCS :: 16:18
-bcXEpWTuMxY :: Tin Học 9 - Bài 15. Bài toán tin học :: IT-Master :: 34:08
-S5o0PD3q29Y :: Tin học 9 Bài 9a: Sử dụng công cụ xác thực dữ liệu | Kết nối tri thức (DỄ HIỂU NHẤT) :: VietJack THPT Official :: 23:07
-9C3Q2sJdtBQ :: Tin học 9 Bài 10a: Sử dụng hàm COUNTIF | Kết nối tri thức (DỄ HIỂU NHẤT) :: VietJack THPT Official :: 18:53
-M64Emu2uqWE :: BÀI 15: BÀI TOÁN TIN HỌC | TIN HỌC 9 | KẾT NỐI TRI THỨC VỚI CUỘC SỐNG :: 365dha :: 18:20
-TgYfU9TW1Qc :: Tin Học 9 - Bài 9a. Sử dụng công cụ xác thực dữ liệu :: IT-Master :: 28:19
-FO72tQBCdXg :: Tin học Lớp 9 Bài 15  Bài toán tin học   Trang 79, 82   Kết nối tri thức DỄ HIỂU NHẤT online video c :: le Ngo :: 12:39
-PiSxWM6e8v4 :: Tin học Lớp 9 Bài 16: Thực hành: Lập chương trình máy tính - Trang 83, 86 - Kết nối tri thức :: VietJack Tiểu học & THCS :: 31:05
-BQFj-nVnung :: Tin học 9 Bài 5: Tìm hiểu phần mềm mô phỏng | Kết nối tri thức (DỄ HIỂU NHẤT) :: VietJack THPT Official :: 12:27
+## van-8-1-item-057 | Ngữ văn 8 | Vịnh cây vông (Nguyễn Công Trứ)
+fOm0aBFB0N0 :: BÀI 4 - Thực hành đọc: VỊNH CÂY VÔNG, Nguyễn Công Trứ- Ngữ văn 8, tập 1- trang 98 :: Cô Ngọc Hà :: 6:18
+6jl7oRy_dTc :: [Podcast Văn học] "Vịnh cây vông" của Nguyễn Công Trứ và cuộc tra vấn về giá trị thực - hư (Văn 8) :: Học Văn cùng Tôn Nữ :: 11:43
+51MVhF30z-8 :: Thiên trường vãn vọng | Ngữ văn lớp 8 - Kết nối tri thức - Cô Trương San (DỄ HIỂU NHẤT) :: VietJack Tiểu học & THCS :: 24:41
+IOAxKvAAEXk :: Chùm ca dao trào phúng Ngữ văn lớp 8 Kết nối tri thức - Cô Trương San (DỄ HIỂU NHẤT) :: VietJack Tiểu học & THCS :: 26:45
+yZpmH6RIGpo :: Mắt sói Ngữ văn lớp 8 Kết nối tri thức - Cô Trương San (DỄ HIỂU NHẤT) :: VietJack Tiểu học & THCS :: 36:10
+zZgM_0Xwuak :: Soạn văn 8 Chùm ca dao trào phúng - Kết nối tri thức (MỚI) :: VietJack THPT Official :: 7:28
+EUKtzfk98gc :: Đề thi Cuối kì học 1 | Ngữ văn 8 - Kết nối tri thức (MỚI) :: VietJack THPT Official :: 35:51
+Sb7fGtxXqwk :: Trưởng giả học làm sang Ngữ văn lớp 8 Kết nối tri thức - Cô Trương San (HAY NHẤT) :: VietJack Tiểu học & THCS :: 49:11
+nqdPG1gp2Ik :: Thiên Trường vãn vọng (Phần 1) - Ngữ văn 8 - Kết nối tri thức với cuộc sống [OLM.VN] :: Học trực tuyến OLM :: 8:26
 
-## gdcd-8-2-lesson-9 | Giáo dục công dân 8 | Phòng ngừa tai nạn vũ khí, cháy, nổ và các chất độc hại
-KIofBA0fo7A :: GDCD 8 - Bài 9. Phòng ngừa tai nạn vũ khí, cháy, nổ và các chất độc hại :: Học nhanh 6 phút :: 5:53
-iPEZvwLLhqc :: GDCD 8 BÀI 9 PHÒNG NGỪA TAI NẠN VŨ KHÍ, CHÁY, NỔ VÀ CÁC CHẤT ĐỘC HẠI (TIẾT 1) :: TEACHER SON - THCS BA DINH   :: 7:46
-BSd9Tc9NX_w :: Bài 9. Phòng ngừa tai nạn vũ khí, cháy, nổ và các chất độc hại – GDCD 8 | Thấy vật lạ, em làm gì? :: Lớp Học Trực Quan :: 4:52
-tp3A2WjpIWY :: Giáo dục công dân 8 Bài 9: Phòng ngừa tai nạn vũ khí cháy nổ và - Trang 54, 63 | Chân trời sáng tạo :: VietJack Tiểu học & THCS :: 39:27
-bVbRtuqASwk :: Cô Mi - Bài giảng Công dân 8 "Phòng ngừa tai nạn vũ khí, cháy, nổ và các chất độc hại" :: THCS Lê Văn Tám - Bình Thạnh :: 13:44
-x3VpL46Twt0 :: GDCD 8- BÀI 9- TIẾT 1: PHÒNG NGỪA TAI NẠN VŨ KHÍ CHÁY NỔ VÀ CÁC CHẤT ĐỘC HẠI :: Tuyet Phung :: 13:17
-OQC6rqwT12Y :: video giáo dục công dân phòng ngừa tai nạn vũ khí cháy nổ và các chất độc hại tổ 4 lớp 8/4 :: fan thuê Da LAB :: 6:22
--NZTE7jkiq0 :: Giáo dục công dân 8 Cánh diều Bài 9  Phòng ngừa tai nạn vũ khí cháy nổ và các chất độc hại 1 online :: Thắm nguyễn thị :: 3:16
-TbhZE8qr9HU :: GDCD 8   BAI 9   PHÒNG NGỪA TAI NẠN VŨ KHÍ CHÁY NỔ VÀ CÁC CHẤT ĐỘC HẠI (TIẾT 1) :: TEACHER SON - THCS BA DINH   :: 10:45
+## van-8-1-unit-5 | Ngữ văn 8 | Những câu chuyện hài
+fNpN-w5T9bQ :: Bài 5 - Tri thức Ngữ Văn: Hài kịch & Truyện cười | Ngữ văn 8 Kết nối tri thức SGK trang 100 :: Luyện thi cùng cô Thu :: 7:19
+NZjQmUrHSsA :: BÀI 5 - NHỮNG CÂU CHUYỆN HÀI - TRI THỨC NGỮ VĂN, Ngữ văn 8, tập 1- trang 100 :: Cô Ngọc Hà :: 9:02
+POQNnpkZ850 :: Ngữ Văn 8 Bài 5 | Những Câu Chuyện Hài | Trang 99 - 100 | Kết Nối Tri Thức :: THẦY LIÊM :: 5:23
+1hHYOaodRtE :: Bài giảng: Chùm truyện cười dân gian Việt Nam - Bài 5: Những câu chuyện hài -  Ngữ Văn 8 - KNTT. :: Cô Nguyễn Loan - Dạy học Ngữ Văn :: 28:07
+p6OFEUL7vF0 :: Bài 5. Ngữ văn 8. Những câu chuyện hài (Sách KNTT và CS)| Dễ hiểu, bám sát SGK :: KHO KIẾN THỨC PHỔ THÔNG :: 6:43
+Yd8qlAyugGc :: Soạn văn 8 Chùm truyện cười dân gian Việt Nam - Kết nối tri thức (MỚI) :: VietJack THPT Official :: 11:31
+cxPUGsDMlco :: Bài giảng: Trưởng giả học làm sang - Bài 5: Những câu chuyện hài -  Ngữ Văn 8 - Kết nối tri thức. :: Cô Nguyễn Loan - Dạy học Ngữ Văn :: 35:20
+P-o5p0VQr28 :: Ngữ Văn 8 Bài 5 | Chùm Truyện Cười Dân Gian Việt Nam | Trang 108 - 111 | Kết Nối Tri Thức :: THẦY LIÊM :: 10:08
+qqCOBCbu1YI :: Ngữ Văn 8 Bài 5 | Chùm Truyện Cười Dân Gian Việt Nam | Trang 108 - 111 | Kết Nối Tri Thức | 2026 :: THẦY LIÊM :: 15:38
 
-## van-6-1-item-018 | Ngữ văn 6 | Thực hành tiếng Việt | nội dung: Hiểu rõ về nghĩa của từ ngữ và biết cách sử dụng từ loại trong văn bản. Khi em muốn diễn đạt suy nghĩ của mình cho người khác hiểu rõ, em cần chọn đúng từ ngữ phù hợp với hoàn cảnh giao tiếp. 
-96166qq_mGM :: Nghĩa của từ ngữ và cách giải thích nghĩa của từ | Ngữ văn 6 - CHƯƠNG TRÌNH MỚI (HAY NHẤT) :: VietJack Tiểu học & THCS :: 14:07
-EZ0uvmDOz2s :: Từ đồng âm và từ đa nghĩa | Ngữ văn 6 - CHƯƠNG TRÌNH MỚI (HAY NHẤT) :: VietJack Tiểu học & THCS :: 17:37
-YK72_U1mFJ0 :: Nghĩa của từ - Ngữ văn 6 - Cô Trương San (DỄ HIỂU NHẤT) :: VietJack Tiểu học & THCS :: 22:08
-0fAMdP2U_YA :: Chuyên đề 2 : Từ loại tiếng Việt. :: Học Văn cùng cô Hà Vũ :: 13:53
-gHDUUNF8aZs :: Thực hành tiếng việt Cụm động từ, cụm tính từ- Ngữ văn 6- kết nối tri thức :: Kim Oanh - Học Văn - Văn Học :: 21:26
-UnaudkQQK7E :: Tất cả từ loại trong tiếng Anh trong 11 phút (cực dễ hiểu) :: Mất Gốc :: 11:30
-R3BB1SLDj0w :: Ngữ Văn 6 Bài 3 | Thực Hành Tiếng Việt | Cụm Động Từ Tính Từ | Trang 74 75 | Kết Nối Tri Thức | 2026 :: THẦY LIÊM :: 13:51
-1QGaYsOYRNQ :: Cụm danh từ - Ngữ văn 6 - Cô Trương San (DỄ HIỂU NHẤT) :: VietJack Tiểu học & THCS :: 37:50
-ZEqL8nEuUG8 :: Biện pháp tu từ So sánh, nhân hóa, ẩn dụ, hoán dụ | Ngữ văn 6 - CHƯƠNG TRÌNH MỚI (HAY NHẤT) :: VietJack Tiểu học & THCS :: 34:08
+## van-8-1-item-071 | Ngữ văn 8 | Giá không có ruồi! (trích, A-dít Ne-xin)
+vtxAIrduDEY :: BÀI 5 - Thực hành đọc GIÁ KHÔNG CÓ RUỒI - A dít ne xin, Ngữ văn 8, tập 1 :: Cô Ngọc Hà :: 13:06
+NxsL8RchM00 :: Thực hành đọc: Giá không có ruồi - Ngữ văn 8 Tập 1 -  Bộ Kết nối tri thức - Cô Thanh Hoa :: Lời giải :: 8:31
+4wT7nW8ILx8 :: Bếp lửa | Ngữ văn 8 - Kết nối tri thức - Cô Trương San (HAY NHẤT) :: VietJack Tiểu học & THCS :: 27:35
+tkjSoYbrl54 :: Đọc văn - cuộc chơi tìm ý nghĩa | Ngữ văn 8 - Kết nối tri thức - Cô San (HAY NHẤT) :: VietJack Tiểu học & THCS :: 39:26
+yZpmH6RIGpo :: Mắt sói Ngữ văn lớp 8 Kết nối tri thức - Cô Trương San (DỄ HIỂU NHẤT) :: VietJack Tiểu học & THCS :: 36:10
+zAqCo5Re7NA :: Xe đêm | Ngữ văn 8 - Kết nối tri thức - Cô San (HAY NHẤT) :: VietJack Tiểu học & THCS :: 28:42
+25kquqIjiZ4 :: Thực hành tiếng Việt trang 48 - Ngữ văn lớp 8 | Kết nối tri thức (DỄ HIỂU NHẤT) :: VietJack Tiểu học & THCS :: 10:39
+EUKtzfk98gc :: Đề thi Cuối kì học 1 | Ngữ văn 8 - Kết nối tri thức (MỚI) :: VietJack THPT Official :: 35:51
+xUqj-zBk3_E :: Soạn văn 8 Ta đi tới - Kết nối tri thức (MỚI) :: VietJack THPT Official :: 11:13
 
-## van-6-1-item-020 | Ngữ văn 6 | Thực hành tiếng Việt | nội dung: Nhận biết và hiểu được tác dụng của biện pháp tu từ ẩn dụ trong văn bản. Khi em quan sát thấy một sự vật này lại gợi liên tưởng đến sự vật khác có nét tương đồng, đó chính là cơ sở để dùng biện pháp ẩn dụ. Ẩn dụ là gọi tên sự vật hoặ
-ZEqL8nEuUG8 :: Biện pháp tu từ So sánh, nhân hóa, ẩn dụ, hoán dụ | Ngữ văn 6 - CHƯƠNG TRÌNH MỚI (HAY NHẤT) :: VietJack Tiểu học & THCS :: 34:08
-1deaC9yqCos :: Ẩn dụ - Ngữ văn 6 - Cô Nguyễn Ngọc Anh (DỄ HIỂU NHẤT) :: VietJack Tiểu học & THCS :: 22:33
-VZKsFpZpmZI :: Ngữ Văn 6 Bài 5 | Thực Hành Tiếng Việt | Biện Pháp Tu Từ | Trang 113 114 | Kết Nối Tri Thức | 2026 :: THẦY LIÊM :: 10:35
-FXvp0Upkf70 :: Bài tập rèn luyện các biện pháp tu từ so sánh, nhân hóa, ẩn dụ | Ngữ văn lớp 6 (DỄ HIỂU NHẤT) :: VietJack Tiểu học & THCS :: 14:53
-urqcYc79IXw :: HƯỚNG DẪN TỰ HỌC - VĂN 6 - ẨN DỤ - TRƯỜNG THCS PASCAL :: Trường THCS Pascal - Pascal TV :: 11:16
-61PdUmWLvDg :: Ngữ Văn 6 Bài 4 | Thực Hành Tiếng Việt | Biện Pháp Tu Từ | Trang 99 100 | Kết Nối Tri Thức | 2026 :: THẦY LIÊM :: 11:06
-LbaWQKosp3c :: Ngữ Văn 6 Bài 2 | Thực Hành Tiếng Việt | Nhận Biết Ẩn Dụ | Trang 47 | Kết Nối Tri Thức | 2026 :: THẦY LIÊM :: 12:44
-9yFLkvFDCyg :: Hoán dụ Ngữ văn 6 Kết nối :: Kim Oanh - Học Văn - Văn Học :: 19:32
-bsm90U0vb_M :: 10 biện pháp tu từ và VÍ DỤ DỄ HIỂU có trong Chương trình ngữ văn mới :: Văn Hay TV :: 2:07
+## van-8-2-unit-6 | Ngữ văn 8 | Chân dung cuộc sống
+8sAgM1cKufg :: Tri thức ngữ văn 8 bài 6/Chân dung cuộc sống :: Cô Thuận Văn :: 10:33
+vOE-sBoNh0g :: BÀI 6- CHÂN DUNG CUỘC SỐNG- TRI THỨC NGỮ VĂN- Ngữ văn 8, tập 2, trang  4,5 - Kết nối tri thức :: Cô Ngọc Hà :: 11:58
+6Bun9DQ3WP8 :: Ngữ Văn 8 Bài 6 | Chân Dung Cuộc Sống - Mắt Sói | Trang 5 - 13 | Kết Nối Tri Thức | Tập 2 :: THẦY LIÊM :: 27:32
+yZpmH6RIGpo :: Mắt sói Ngữ văn lớp 8 Kết nối tri thức - Cô Trương San (DỄ HIỂU NHẤT) :: VietJack Tiểu học & THCS :: 36:10
+WTWI7jjVIxU :: Bài giảng: Măts sói - Bài 6: Chân dung cuộc sống-  Ngữ Văn 8 - tập 2 - Kết nối tri thức :: Cô Nguyễn Loan - Dạy học Ngữ Văn :: 33:32
+iLjoZTjjKVI :: BÀI 6 - TRỢ TỪ - THỰC HÀNH TIẾNG VIỆT- CHÂN DUNG CUỘC SỐNG - Ngữ văn 8, tập 2- Kết nối tri thức :: Cô Ngọc Hà :: 17:49
+gpQOHnM2h-0 :: Giới thiệu bài học và tri thức Ngữ văn - Bài 6: Chân dung cuộc sống-  Ngữ Văn 8 - tập 2 - KNTT :: Cô Nguyễn Loan - Dạy học Ngữ Văn :: 8:39
+9MD0Anu5LrE :: Ngữ Văn 8 Bài 6 | Củng Cố Mở Rộng | Chân Dung Cuộc Sống | Trang 32 | Kết Nối Tri Thức 2026 Học Kì 2 :: THẦY LIÊM :: 3:00
+yIKegNoXut4 :: Ngữ Văn 8 Bài 6 | Chân Dung Cuộc Sống | Trang 4 - 5 | Kết Nối Tri Thức | tập 2 :: THẦY LIÊM :: 4:11
 
-## van-6-1-item-032 | Ngữ văn 6 | Thực hành tiếng Việt | nội dung: Nhận biết và phân biệt được cụm danh từ, cụm động từ, cụm tính từ trong câu. Em hãy thử nghĩ: khi kể "Cô bé bán diêm đi trong đêm", nếu thêm vài từ vào, câu sẽ cụ thể và cảm động hơn nhiều. Đó chính là việc mở rộng cụm từ.
-j5rWI1Rbzps :: HƯỚNG DẪN NHẬN DIỆN CỤM DANH TỪ | Ngữ văn 6 – Hiểu Nhanh, Nhớ Lâu, Làm Bài Dễ Dàng ::  Van hoc 360 :: 11:45
-1QGaYsOYRNQ :: Cụm danh từ - Ngữ văn 6 - Cô Trương San (DỄ HIỂU NHẤT) :: VietJack Tiểu học & THCS :: 37:50
-9SUkgV1nSFo :: HƯỚNG DẪN NHẬN DIỆN CỤM ĐỘNG TỪ – HỌC MỘT LẦN LÀ HIỂU! | NGỮ VĂN 6 ::  Van hoc 360 :: 13:24
-oEE5-08JH4g :: Thực hành tiếng Việt: Cụm động từ và cụm tính từ – Phần 1 – Ngữ văn 6 [OLM.VN] :: Học trực tuyến OLM :: 10:37
-1goE13b1bPc :: CỤM ĐỘNG TỪ & CỤM TÍNH TỪ | Thực Hành Tiếng Việt | Ngữ Văn 6 [Tập 1] KẾT NỐI TRI THỨC :: Học Bạn Ơi :: 12:33
-gkNFgIqyG2Q :: Cụm danh từ - Ngữ văn 6 - Cô Nguyễn Ngọc Anh ( DỄ HIỂU NHẤT ) :: VietJack TV Official :: 26:14
-3W2bIhZQxUc :: Ngữ văn 6 - Cụm danh từ - Cô Bùi Thiên Hương - Vinastudy.vn :: Vinastudy - Trường học Toán trực tuyến liên cấp :: 30:49
-gHDUUNF8aZs :: Thực hành tiếng việt Cụm động từ, cụm tính từ- Ngữ văn 6- kết nối tri thức :: Kim Oanh - Học Văn - Văn Học :: 21:26
-VFYVcH_9krs :: Cụm động từ - Ngữ văn 6 - Cô Nguyễn Ngọc Anh (HAY NHẤT) :: VietJack TV Official :: 17:12
+## van-8-2-item-009 | Ngữ văn 8 | Viết bài văn phân tích một tác phẩm (truyện)
+anKjqdQL9C8 :: Viết bài văn phân tích một tác phẩm (truyện) | Ngữ văn 8 - CHƯƠNG TRÌNH MỚI (DỄ HIỂU NHẤT) :: VietJack THPT Official :: 22:42
+VZcsoGQFlkQ :: Viết bài văn phân tích tác phẩm truyện -ngữ văn 8- sách kết nối- Cô Kim Oanh :: Kim Oanh - Học Văn - Văn Học :: 19:08
+bFUTl0pvEhg :: Viết bài văn phân tích một tác phẩm (truyện) - Ngữ văn lớp 8 (HAY NHẤT) :: VietJack THPT Official :: 43:44
+gJz1Hh4GAAI :: Viết bài văn phân tích một tác phẩm (truyện) - Ngữ văn lớp 8 | Kết nối tri thức (DỄ HIỂU NHẤT) :: VietJack Tiểu học & THCS :: 6:52
+yJJiOd12tn0 :: Viết bài văn phân tích một tác phẩm (truyện) | Ngữ văn lớp 8 - Kết nối tri thức (DỄ HIỂU NHẤT) :: VietJack Tiểu học & THCS :: 8:42
+yMudNgWbV0E :: Soạn văn 8 Viết bài văn phân tích một tác phẩm truyện - Kết nối tri thức (SGk Mới) :: VietJack THPT Official :: 9:04
+TQp-N27ZGXg :: Soạn bài Viết văn bản nghị luận phân tích, đánh giá một tác phẩm truyện - Ngữ văn 10 - Kết nối :: VietJack THPT Official :: 20:08
+RskQEAmE064 :: Soạn văn 8 Viết bài văn phân tích một tác phẩm văn học - Kết nối tri thức (MỚI) :: VietJack THPT Official :: 15:16
+57svlCGiQnc :: BÀI 8- VIẾT BÀI VĂN PHÂN TÍCH MỘT TÁC PHẨM TRUYỆN- Ngữ văn 8, tập 2- Kết nối tri thức, trang 77-81 :: Cô Ngọc Hà :: 37:58
 
-## van-6-1-item-034 | Ngữ văn 6 | Thực hành tiếng Việt | nội dung: Tìm từ trung tâm trong cụm động từ và cụm tính từ. Đọc câu “Lan đang vá chiếc áo cũ”. Nếu chỉ giữ “Lan vá”, ta vẫn nhận ra hành động chính nhưng chưa biết Lan vá vật gì và hành động đang diễn ra hay đã xong. Tro
-gHDUUNF8aZs :: Thực hành tiếng việt Cụm động từ, cụm tính từ- Ngữ văn 6- kết nối tri thức :: Kim Oanh - Học Văn - Văn Học :: 21:26
-R3BB1SLDj0w :: Ngữ Văn 6 Bài 3 | Thực Hành Tiếng Việt | Cụm Động Từ Tính Từ | Trang 74 75 | Kết Nối Tri Thức | 2026 :: THẦY LIÊM :: 13:51
-PzQUr1IcIB8 :: Bài 3-Thực hành tiếng Việt: Cụm động từ và cụm tính từ | Ngữ văn 6 Kết nối tri thức(SGK trang 74-75) :: Luyện thi cùng cô Thu :: 19:57
-1goE13b1bPc :: CỤM ĐỘNG TỪ & CỤM TÍNH TỪ | Thực Hành Tiếng Việt | Ngữ Văn 6 [Tập 1] KẾT NỐI TRI THỨC :: Học Bạn Ơi :: 12:33
-oEE5-08JH4g :: Thực hành tiếng Việt: Cụm động từ và cụm tính từ – Phần 1 – Ngữ văn 6 [OLM.VN] :: Học trực tuyến OLM :: 10:37
-rBSxKM9cH0s :: Thực hành tiếng Việt: Cụm động từ và cụm tính từ – Phần 2 – Ngữ văn lớp 6 [OLM.VN] :: Học trực tuyến OLM :: 8:32
-imh3Tf10w0E :: HƯỚNG DẪN NHẬN DIỆN CỤM TÍNH TỪ SIÊU DỄ ::  Van hoc 360 :: 10:38
-1QGaYsOYRNQ :: Cụm danh từ - Ngữ văn 6 - Cô Trương San (DỄ HIỂU NHẤT) :: VietJack Tiểu học & THCS :: 37:50
-9SUkgV1nSFo :: HƯỚNG DẪN NHẬN DIỆN CỤM ĐỘNG TỪ – HỌC MỘT LẦN LÀ HIỂU! | NGỮ VĂN 6 ::  Van hoc 360 :: 13:24
+## van-8-2-item-014 | Ngữ văn 8 | Chiếc lá cuối cùng (O. Hen-ry)
+_Avunre8ySM :: Chiếc lá cuối cùng - O'Henry | Truyện ngắn Chiếc lá cuối cùng| Ngữ văn 8 |Học Văn Thầy Lượng :: Học Văn Thầy Lượng :: 7:21
+vUid6zReUqY :: BÀI 6 THỰC HÀNH ĐỌC- CHIẾC LÁ CUỐI CÙNG (trích), O. HENRY - Ngữ văn 8, tập 2- Kết nối, trang 33-35 :: Cô Ngọc Hà :: 15:31
+NMT-AnPQlfE :: Chiếc Lá Cuối Cùng | Last Leaf in Vietnam | @VietnameseFairyTales :: Vietnamese Fairy Tales :: 28:51
+94Oex6rbAfk :: Chiếc lá cuối cùng | Tóm tắt và phân tích tác phẩm của O. Henry :: Audio With Me :: 30:44
+7BTpSQpma_E :: Chiếc lá cuối cùng – O. Henry – Bản đầy đủ :: Đọc đáo :: 14:40
+F2-52QmqPjI :: 7 mẫu tham khảo tóm tắt truyện ngắn Chiếc lá cuối cùng của O.Henri -  Ngữ văn lớp 8. :: HỌC LÀ GIỎI :: 13:05
+-zQzwSHShS8 :: Tóm tắt ngắn gọn _CHIẾC LÁ CUỐI CÙNG_Tác giả Ô Hen-ri_Ngữ Văn 6 tập 2 :: Thu Nga :: 3:25
+jWno1SP8CbA :: Ngữ Văn Lớp 8 - Phân tích truyện ngắn - Chiếc là cuối cùng - Ohenry Ngữ văn 8- Cô Lê Hạnh :: giuphoctot.vn :: 19:53
+9RkgXuEesA4 :: Chiếc lá cuối cùng - Ngữ văn 8 - Cô Phạm Lan Anh (DỄ HIỂU NHẤT) :: VietJack Tiểu học & THCS :: 54:18
 
-## van-6-1-item-047 | Ngữ văn 6 | Thực hành tiếng Việt | nội dung: Giải thích nghĩa của một từ khi đặt trong câu. Khi nghe một tiếng đứng riêng như “đường”, em có thể nghĩ đến lối đi hoặc một thứ gia vị. Đặt tiếng ấy bên cạnh “qua làng” hoặc “pha nước chanh”, em sẽ chọn đượ
+## van-8-2-unit-7 | Ngữ văn 8 | Tin yêu và ước vọng
+S7HfwvSVCqM :: BÀI 7- TIN YÊU VÀ ƯỚC VỌNG - TRI THỨC NGỮ VĂN - Ngữ văn 8, tập 2- Kết nối tri thức, trang 36-37 :: Cô Ngọc Hà :: 9:00
+1L-d8QXQbLg :: Ngữ Văn 8 Bài 7 | Tin Yêu Và Ước Vọng | Trang 36 - 37 | Kết Nối Tri Thức | Tập 2 :: THẦY LIÊM :: 4:47
+PlZYjXZWZsU :: BÀI 7- ĐỒNG CHÍ- CHÍNH HỮU- TIN YÊU VÀ ƯỚC VỌNG- Ngữ văn 8, tập 2- Kết nối tri thức, trang 37-39 :: Cô Ngọc Hà :: 36:21
+FKIiUXT-Pds :: Ngữ Văn 8 Bài 7 | Tình Yêu Và Ước Vọng | Củng Cố Mở Rộng | Trang 56 | Kết Nối Tri Thức | 2026 Tập 2 :: THẦY LIÊM :: 6:09
+qxItGAQmPxg :: Đồng chí | Ngữ văn 8 - Kết nối tri thức - Cô San (HAY NHẤT) :: VietJack Tiểu học & THCS :: 37:53
+NVV95EQqiN0 :: Tri thức ngữ văn 8 bài 7/Tin yêu và ước vọng :: Cô Thuận Văn :: 10:20
+51MVhF30z-8 :: Thiên trường vãn vọng | Ngữ văn lớp 8 - Kết nối tri thức - Cô Trương San (DỄ HIỂU NHẤT) :: VietJack Tiểu học & THCS :: 24:41
+-VteyLo8FaE :: Ngữ Văn 8 Bài 7 | Đồng Chí | Chính Hữu | Trang 37 - 39 | Kết Nối Tri Thức | Tập 2 2026 :: THẦY LIÊM :: 22:07
+_Zu7hszi4D0 :: Giới thiệu bài học và tri thức ngữ văn – Bài 7 - Ngữ Văn 8 Sách kết nối tri thức với cuộc sống :: Cô Nguyễn Loan - Dạy học Ngữ Văn :: 7:06
+
+## van-8-2-item-029 | Ngữ văn 8 | Bài thơ về tiểu đội xe không kính (Phạm Tiến Duật)
+3yMDSeQZUuo :: Bài thơ về tiểu đội xe không kính - Ngữ văn 9 - Cô Phạm Lan Anh (HAY NHẤT) :: VietJack Tiểu học & THCS :: 44:34
+f1UHZZRfk3w :: [THUYẾT TRÌNH 10A11 26-27] NHÓM "TOMPLAT": "Bài thơ về tiểu đội xe không kính" (Phạm Tiến Duật) :: Thu Vy Nguyen :: 6:22
+b3hFdrHgxR8 :: BÀI 7- THỰC HÀNH ĐỌC-  BÀI THƠ VỀ TIỂU ĐỘI XE KHÔNG KÍNH- Phạm Tiến Duật- Ngữ văn 8, tập 2- Kết nối :: Cô Ngọc Hà :: 21:08
+hran7LHYSwo :: Ngâm thơ : TIỂU ĐỘI XE KHÔNG KÍNH_ tác giả  Phạm Tiến Duật  :: Đọc Thơ - Ngâm Thơ  :: 8:38
+nllewFa_P04 :: [Bài Thơ Về Tiểu Đội Xe Không Kính]|Phạm Tiến Duật|Dàn Ý Chi Tiết|R0306 :: Radio 0306 :: 12:04
+UWXh_muPA5Y :: Bài thơ về tiểu đội xe không kính - Ngữ Văn 9 - Cô Nguyễn Hạnh :: CoLearn - Nền tảng học tập kết nối :: 23:53
+7cqk8XZ4kBA :: Nghị luận văn học: “Bài thơ về tiểu đội xe không kính” - Phạm Tiến Duật #cohalinhvan  :: Cô Hà Linh Văn :: 11:49
+kVpU3xzDdOM :: KỈ NIỆM 50 NĂM THỐNG NHẤT ĐẤT NƯỚC | "Bài Thơ Về Tiểu Đội Xe Không Kính" - nhà thơ Phạm Tiến Duật :: SuZu Studio :: 3:11
+uO33otvckyI :: BÀI THƠ VỀ TIỂU ĐỘI XE  KHÔNG KÍNH- PHẠM TIẾN DUẬT.-NGỮ VĂN 9 :: CôTrangVăn :: 16:20
+
+## van-8-2-item-039 | Ngữ văn 8 | Viết bài văn phân tích một tác phẩm (truyện)
+anKjqdQL9C8 :: Viết bài văn phân tích một tác phẩm (truyện) | Ngữ văn 8 - CHƯƠNG TRÌNH MỚI (DỄ HIỂU NHẤT) :: VietJack THPT Official :: 22:42
+VZcsoGQFlkQ :: Viết bài văn phân tích tác phẩm truyện -ngữ văn 8- sách kết nối- Cô Kim Oanh :: Kim Oanh - Học Văn - Văn Học :: 19:08
+bFUTl0pvEhg :: Viết bài văn phân tích một tác phẩm (truyện) - Ngữ văn lớp 8 (HAY NHẤT) :: VietJack THPT Official :: 43:44
+gJz1Hh4GAAI :: Viết bài văn phân tích một tác phẩm (truyện) - Ngữ văn lớp 8 | Kết nối tri thức (DỄ HIỂU NHẤT) :: VietJack Tiểu học & THCS :: 6:52
+yJJiOd12tn0 :: Viết bài văn phân tích một tác phẩm (truyện) | Ngữ văn lớp 8 - Kết nối tri thức (DỄ HIỂU NHẤT) :: VietJack Tiểu học & THCS :: 8:42
+TQp-N27ZGXg :: Soạn bài Viết văn bản nghị luận phân tích, đánh giá một tác phẩm truyện - Ngữ văn 10 - Kết nối :: VietJack THPT Official :: 20:08
+yMudNgWbV0E :: Soạn văn 8 Viết bài văn phân tích một tác phẩm truyện - Kết nối tri thức (SGk Mới) :: VietJack THPT Official :: 9:04
+RskQEAmE064 :: Soạn văn 8 Viết bài văn phân tích một tác phẩm văn học - Kết nối tri thức (MỚI) :: VietJack THPT Official :: 15:16
+57svlCGiQnc :: BÀI 8- VIẾT BÀI VĂN PHÂN TÍCH MỘT TÁC PHẨM TRUYỆN- Ngữ văn 8, tập 2- Kết nối tri thức, trang 77-81 :: Cô Ngọc Hà :: 37:58
+
+## van-8-2-item-044 | Ngữ văn 8 | “Nắng mới” – sự thành thực của một tâm hồn giàu mơ mộng (Lê Quang Hưng)
+xTgwxXyZEpk :: BÀI 8- NẮNG MỚI- SỰ THÀNH THỰC CỦA MỘT TÂM HỒN ĐẦY MƠ MỘNG - Lê Quang Hưng- Ngữ văn 8, tập 2-Kết nối :: Cô Ngọc Hà :: 17:04
+si-f1miqMLo :: Nắng mới | Ngữ văn lớp 8 - Cánh diều - Cô Trương San (DỄ HIỂU NHẤT) :: VietJack Tiểu học & THCS :: 28:06
+NBTYl2i-bTA :: Ngữ văn 8 Bài 8 tiết 8 Soạn bài Nắng mới sự thành thực của một tâm hồn giàu mơ mộng Trang 83 :: Công nghệ và Văn :: 6:09
+
+## van-8-2-unit-9 | Ngữ văn 8 | Hôm nay và ngày mai
 (không có)
 
-## van-6-1-item-050 | Ngữ văn 6 | Thực hành tiếng Việt | nội dung: Nhận biết và hiểu nghĩa của các từ ngữ địa phương trong văn bản văn học. Em đi chợ quê nghe người dân gọi quả dứa là quả thơm, khi giao tiếp chúng ta cần biết sử dụng từ ngữ phù hợp. Trong tiếng Việt, bên cạnh từ ngữ toàn dân được mọ
-96166qq_mGM :: Nghĩa của từ ngữ và cách giải thích nghĩa của từ | Ngữ văn 6 - CHƯƠNG TRÌNH MỚI (HAY NHẤT) :: VietJack Tiểu học & THCS :: 14:07
-EZ0uvmDOz2s :: Từ đồng âm và từ đa nghĩa | Ngữ văn 6 - CHƯƠNG TRÌNH MỚI (HAY NHẤT) :: VietJack Tiểu học & THCS :: 17:37
-YK72_U1mFJ0 :: Nghĩa của từ - Ngữ văn 6 - Cô Trương San (DỄ HIỂU NHẤT) :: VietJack Tiểu học & THCS :: 22:08
-qqIEZGJRZd8 :: Tri thức ngữ văn: Từ đồng âm và từ đa nghĩa - Ngữ văn lớp 6 [OLM.VN] :: Học trực tuyến OLM :: 9:50
-bdAa0Kys__U :: Tìm Hiểu NGHĨA CỦA TỪ & ĐIỆP NGỮ | Thực Hành Tiếng Việt [Bài 7] | Ngữ Văn 6 [Tập 2] KẾT NỐI TRI THỨC :: Học Bạn Ơi :: 9:19
-ZEqL8nEuUG8 :: Biện pháp tu từ So sánh, nhân hóa, ẩn dụ, hoán dụ | Ngữ văn 6 - CHƯƠNG TRÌNH MỚI (HAY NHẤT) :: VietJack Tiểu học & THCS :: 34:08
-TkSMPQ8FAZY :: Soạn văn Thực hành tiếng việt trang 20 - Ngữ văn 6 - Kết nối tri thức (HAY NHẤT) :: VietJack Tiểu học & THCS :: 8:47
-emMY94UUUhY :: Ngữ Văn 6 Bài 6 | Thực Hành Tiếng Việt | Nghĩa Của Từ Ngữ | Trang 9 - 10 | Kết Nối Tri Thức | 2026 :: THẦY LIÊM :: 9:53
-9pK0xNqKY9Q :: Ngữ Văn Lớp 6 –Bài giảng Nghĩa của từ ngữ văn lớp 6|Tiếng Việt Từ và câu |Cô Lê Hạnh :: giuphoctot.vn :: 5:42
+## van-8-2-item-059 | Ngữ văn 8 | “Dấu chân sinh thái” của mỗi người và thông điệp từ Trái Đất (Dương Xuân Thảo)
+cel-fvlFVUc :: Dấu chân sinh thái của mỗi người và thông điệp từ Trái Đất - Ngữ Văn 8 KNTT :: Blog Văn học :: 9:10
+wdXpmP2QRlc :: [Audio Văn bản] "Dấu chân sinh thái" của mỗi người và thông điệp từ Trái Đất (Ngữ Văn 8) :: Học Văn cùng Tôn Nữ :: 7:20
+d-eZYQCcRt8 :: Choáng ngợp và đau đớn những cảnh báo từ loạt phim Hành tinh của chúng | Ngữ văn 8 Kết nối tri thức :: VietJack Tiểu học & THCS :: 23:55
+OhQrZ1DbWGI :: Miền châu thổ sông Cửu Long cần chuyển đổi từ sống chung sang chào đón lũ Ngữ văn 8 Kết nối tri thức :: VietJack Tiểu học & THCS :: 24:46
+rxKOPRHxQsE :: Chùm truyện cười dân gian Việt Nam Ngữ văn lớp 8 Kết nối tri thức - Cô Trương San (DỄ HIỂU NHẤT) :: VietJack Tiểu học & THCS :: 39:04
+J4sZsAMIN10 :: BÀI 44. HỆ SINH THÁI | KHTN 8 | GIÁO ÁN VIOLET :: GIÁO ÁN VIOLET :: 7:25
+EUKtzfk98gc :: Đề thi Cuối kì học 1 | Ngữ văn 8 - Kết nối tri thức (MỚI) :: VietJack THPT Official :: 35:51
+sPAzSyxPOx4 :: Ngữ văn 8- ÔN CUỐI KÌ 1- ĐỌC HIỂU THƠ TRÀO PHÚNG- THƠ ĐƯỜNG LUẬT :: Cô Quách Thị Thảo :: 43:57
+cWAejupoidI :: Ngữ Văn 8 Bài 1 | Câu Chuyện Của Lịch Sử | Trang 8 - 10 | Kết Nối Tri Thức :: THẦY LIÊM :: 6:05
 
-## van-6-1-item-062 | Ngữ văn 6 | Thực hành tiếng Việt | nội dung: Phân biệt so sánh với ẩn dụ trong câu miêu tả. Hãy hình dung mặt trời vừa nhô lên khỏi mặt biển. Em có thể kể màu sắc và hình dáng của nó. Em cũng có thể mượn hình ảnh một vật quen thuộc để người chưa từng n
-ZEqL8nEuUG8 :: Biện pháp tu từ So sánh, nhân hóa, ẩn dụ, hoán dụ | Ngữ văn 6 - CHƯƠNG TRÌNH MỚI (HAY NHẤT) :: VietJack Tiểu học & THCS :: 34:08
-zZO3qi0X3z4 :: Bài 5. So sánh và ẩn dụ – Thực hành tiếng Việt Ngữ văn 6 | Giữa đồng, sao có biển? :: Lớp Học Trực Quan :: 4:46
-9WZQ3bwlVCg :: BPTT So Sánh, Ẩn Dụ | Thực Hành Tiếng Việt | Ngữ Văn 6 [Tập 1] KẾT NỐI TRI THỨC :: Học Bạn Ơi :: 6:29
-1deaC9yqCos :: Ẩn dụ - Ngữ văn 6 - Cô Nguyễn Ngọc Anh (DỄ HIỂU NHẤT) :: VietJack Tiểu học & THCS :: 22:33
-LbaWQKosp3c :: Ngữ Văn 6 Bài 2 | Thực Hành Tiếng Việt | Nhận Biết Ẩn Dụ | Trang 47 | Kết Nối Tri Thức | 2026 :: THẦY LIÊM :: 12:44
-FXvp0Upkf70 :: Bài tập rèn luyện các biện pháp tu từ so sánh, nhân hóa, ẩn dụ | Ngữ văn lớp 6 (DỄ HIỂU NHẤT) :: VietJack Tiểu học & THCS :: 14:53
-VZKsFpZpmZI :: Ngữ Văn 6 Bài 5 | Thực Hành Tiếng Việt | Biện Pháp Tu Từ | Trang 113 114 | Kết Nối Tri Thức | 2026 :: THẦY LIÊM :: 10:35
-iAr5H3ztndg :: Phân biệt ẩn dụ - hoán dụ - Ngữ Văn 6 - Thầy Nguyễn Phi Hùng - HOCMAI :: HOCMAI THCS :: 29:57
-gSXV-KXqE4g :: Bài 2 - Thực hành Tiếng Việt: Ẩn dụ & Dấu ngoặc kép & Đại từ | Ngữ văn 6 Kết nối tri thức :: Luyện thi cùng cô Thu :: 11:04
+## van-8-2-unit-10 | Ngữ văn 8 | Sách – người bạn đồng hành
+iZ95GTI9RbM :: NGỮ VĂN 8: Tiết 132 THÁCH THỨC ĐẦU TIÊN (BÀI 10 SÁCH - NGƯỜI BẠN ĐỒNG HÀNH) :: Thảo Hương :: 10:31
+LZ4AnZ_U_XQ :: Tri thức ngữ văn 8 bài 10/Sách - người bạn đồng hành :: Cô Thuận Văn :: 10:39
+_0zCBbR5TlI :: Tri thức ngữ văn bài 10- ngữ văn 8 kết nối tri thức với cuộc sống (Hay nhất) Cô Kim Oanh :: Kim Oanh - Học Văn - Văn Học :: 22:30
+TCcQLS8oGrY :: Bài giảng: Giới thiệu bài học và tri thức ngữ văn - Bài 10: Sách - Người bạn đồng hành :: Cô Nguyễn Loan - Dạy học Ngữ Văn :: 13:20
+z1nQLL9_nS8 :: Ngữ Văn 8 Bài 10 | Lời Giới Thiệu Cuốn Sách Nhóc Ni-Cô-La | Trang 117 - 119 Kết Nối Tri Thức Tóm Tắt :: THẦY LIÊM :: 12:37
+qxItGAQmPxg :: Đồng chí | Ngữ văn 8 - Kết nối tri thức - Cô San (HAY NHẤT) :: VietJack Tiểu học & THCS :: 37:53
+AI575zdcY8E :: NGỮ VĂN 8 -KNTT.  BÀI 10:  SÁCH - NGƯỜI BẠN ĐỒNG HÀNH :: Kiều Oanh và bài học Ngữ văn :: 5:51
+yZpmH6RIGpo :: Mắt sói Ngữ văn lớp 8 Kết nối tri thức - Cô Trương San (DỄ HIỂU NHẤT) :: VietJack Tiểu học & THCS :: 36:10
+w0sbXm94xCI :: Lời giới thiệu cuốn sách Nhóc Ni-cô-la những chuyện chưa kể Ngữ văn lớp 8 Kết nối tri thức - Cô San :: VietJack Tiểu học & THCS :: 21:57
 
-## van-6-1-item-064 | Ngữ văn 6 | Thực hành tiếng Việt | nội dung: Nhận biết và hiểu được tác dụng của biện pháp tu từ ẩn dụ trong văn bản. Khi em đọc bài viết về thiên nhiên, em thường bắt gặp những từ ngữ được dùng theo nghĩa chuyển dựa trên nét tương đồng. Đó chính là biện pháp tu từ ẩn dụ. Ẩn dụ
-ZEqL8nEuUG8 :: Biện pháp tu từ So sánh, nhân hóa, ẩn dụ, hoán dụ | Ngữ văn 6 - CHƯƠNG TRÌNH MỚI (HAY NHẤT) :: VietJack Tiểu học & THCS :: 34:08
-1deaC9yqCos :: Ẩn dụ - Ngữ văn 6 - Cô Nguyễn Ngọc Anh (DỄ HIỂU NHẤT) :: VietJack Tiểu học & THCS :: 22:33
-urqcYc79IXw :: HƯỚNG DẪN TỰ HỌC - VĂN 6 - ẨN DỤ - TRƯỜNG THCS PASCAL :: Trường THCS Pascal - Pascal TV :: 11:16
-FXvp0Upkf70 :: Bài tập rèn luyện các biện pháp tu từ so sánh, nhân hóa, ẩn dụ | Ngữ văn lớp 6 (DỄ HIỂU NHẤT) :: VietJack Tiểu học & THCS :: 14:53
-VZKsFpZpmZI :: Ngữ Văn 6 Bài 5 | Thực Hành Tiếng Việt | Biện Pháp Tu Từ | Trang 113 114 | Kết Nối Tri Thức | 2026 :: THẦY LIÊM :: 10:35
-9yFLkvFDCyg :: Hoán dụ Ngữ văn 6 Kết nối :: Kim Oanh - Học Văn - Văn Học :: 19:32
-61PdUmWLvDg :: Ngữ Văn 6 Bài 4 | Thực Hành Tiếng Việt | Biện Pháp Tu Từ | Trang 99 100 | Kết Nối Tri Thức | 2026 :: THẦY LIÊM :: 11:06
-LbaWQKosp3c :: Ngữ Văn 6 Bài 2 | Thực Hành Tiếng Việt | Nhận Biết Ẩn Dụ | Trang 47 | Kết Nối Tri Thức | 2026 :: THẦY LIÊM :: 12:44
-bsm90U0vb_M :: 10 biện pháp tu từ và VÍ DỤ DỄ HIỂU có trong Chương trình ngữ văn mới :: Văn Hay TV :: 2:07
+## van-8-2-item-063 | Ngữ văn 8 | Thách thức đầu tiên
+yZpmH6RIGpo :: Mắt sói Ngữ văn lớp 8 Kết nối tri thức - Cô Trương San (DỄ HIỂU NHẤT) :: VietJack Tiểu học & THCS :: 36:10
+51MVhF30z-8 :: Thiên trường vãn vọng | Ngữ văn lớp 8 - Kết nối tri thức - Cô Trương San (DỄ HIỂU NHẤT) :: VietJack Tiểu học & THCS :: 24:41
+PrhiUnUQbyk :: Thực hành tiếng việt trang 16 | Ngữ văn lớp 8 - Kết nối tri thức (HAY NHẤT) :: VietJack Tiểu học & THCS :: 11:17
+pWcuXVa3pGk :: Thách thức đầu tiên: Đọc như một hành trình- Ngữ văn 8- Sách kết nối- Cô Kim Oanh :: Kim Oanh - Học Văn - Văn Học :: 27:27
+h0YEjSdE1Wg :: Ngữ Văn 8 Bài 4 | Thực Hành Tiếng Việt | Sắc Thái Nghĩa Của Từ Ngữ Trang 86 87 Kết Nối Tri Thức 2026 :: THẦY LIÊM :: 12:26
+H45FS72KlEg :: Lai Tân - Ngữ văn lớp 8 - Kết nối tri thức - Cô Trương San (DỄ HIỂU NHẤT) :: VietJack Tiểu học & THCS :: 19:14
+cWAejupoidI :: Ngữ Văn 8 Bài 1 | Câu Chuyện Của Lịch Sử | Trang 8 - 10 | Kết Nối Tri Thức :: THẦY LIÊM :: 6:05
+tkjSoYbrl54 :: Đọc văn - cuộc chơi tìm ý nghĩa | Ngữ văn 8 - Kết nối tri thức - Cô San (HAY NHẤT) :: VietJack Tiểu học & THCS :: 39:26
+p7NyDxG2sQk :: Nam quốc Sơn Hà - Ngữ văn lớp 8 - Kết nối tri thức - Cô Trương San (HAY NHẤT) :: VietJack Tiểu học & THCS :: 29:23
 
-## van-6-2-item-004 | Ngữ văn 6 | Thực hành tiếng Việt | nội dung: Phân biệt được từ ghép và từ láy, hiểu nghĩa của một số từ Hán Việt có yếu tố "giả". Khi kể chuyện Thánh Gióng cho em nhỏ, em gặp từ "sứ giả". Bé hỏi: "Giả có phải là không thật không ạ?". Ở đây không phải. Muốn trả lời đúng, em cần hiểu nghĩa c
-3jKlyuet4vk :: Từ ghép và từ láy là gì? | Ngữ văn lớp 6 (DỄ HIỂU NHẤT) :: VietJack Tiểu học & THCS :: 2:01
-KXNpK4ojCCo :: Từ ghép và từ láy - Luyện từ và câu - Bài 70 - Tiếng Việt lớp 4 - Cô Hoàng Thị Thơ (DỄ HIỂU NHẤT) :: VietJack Tiểu học & THCS :: 23:34
-UtlfvW_IvZQ :: TỪ GHÉP, TỪ LÁY | Thực Hành Tiếng Việt | Ngữ Văn 6 [Tập 2] KẾT NỐI TRI THỨC :: Học Bạn Ơi :: 12:19
--SKbEI_5ZPM :: Từ đơn, từ phức, từ ghép, từ láy | Ngữ pháp Tiếng Việt :: Thuy TV :: 20:18
-96166qq_mGM :: Nghĩa của từ ngữ và cách giải thích nghĩa của từ | Ngữ văn 6 - CHƯƠNG TRÌNH MỚI (HAY NHẤT) :: VietJack Tiểu học & THCS :: 14:07
-_5lbzkqW6g8 :: [Tiếng Việt 4 ] Phân biệt TỪ LÁY - TỪ GHÉP - ÔN THI VÀO 6 - Thầy Khải- SĐT: 0943734664 :: Thầy Lê Quang Khải :: 24:17
-I8N_hUDLq48 :: Tri thức tiếng Việt - Từ đơn và từ phức (từ ghép, từ láy) :: Cửa sổ Văn học :: 9:11
-MmzDdBbFleA :: NGHĨA CỦA TỪ - BIỆN PHÁP TU TỪ - TỪ GHÉP, TỪ LÁY | Ngữ Văn 6 [Tập 1] KẾT NỐI TRI THỨC :: Học Bạn Ơi :: 5:16
-ZEqL8nEuUG8 :: Biện pháp tu từ So sánh, nhân hóa, ẩn dụ, hoán dụ | Ngữ văn 6 - CHƯƠNG TRÌNH MỚI (HAY NHẤT) :: VietJack Tiểu học & THCS :: 34:08
+## van-8-2-item-066 | Ngữ văn 8 | Thách thức thứ hai
+bZ-__-kK4c0 :: Giáo án powerpoint bài 10: Viết: Thách thức thứ hai...| GA điện tử Ngữ văn 8 kết nối tri thức :: Kênh giáo viên :: 3:06
+8yCG8hZ9VSM :: Bài giảng: Thách thức thứ hai - Kết nối cộng đồng người đọc - Bài 10 -  Ngữ Văn 8 - tập 2 :: Cô Nguyễn Loan - Dạy học Ngữ Văn :: 17:12
+oZ41c9R59es :: Soạn văn 8 Thực hành tiếng Việt trang 107 - Kết nối tri thức (MỚI) :: VietJack THPT Official :: 7:49
+ZCVnczXcMy8 :: Bài 10.2 Văn 8 KNTT: Thách thức thứ hai :: Giáo án SGK thống nhất :: 5:07
+VpuMlIz0ZxQ :: Ngữ Văn 8 Bài 5 | Thực Hành Tiếng Việt | Câu Hỏi Tu Từ | Trang 107 108 | Kết Nối Tri Thức | 2026 :: THẦY LIÊM :: 12:51
+rxKOPRHxQsE :: Chùm truyện cười dân gian Việt Nam Ngữ văn lớp 8 Kết nối tri thức - Cô Trương San (DỄ HIỂU NHẤT) :: VietJack Tiểu học & THCS :: 39:04
+EUKtzfk98gc :: Đề thi Cuối kì học 1 | Ngữ văn 8 - Kết nối tri thức (MỚI) :: VietJack THPT Official :: 35:51
+EPkhkeBcax8 :: Ôn tập giữa kì II | Ngữ Văn 8 (Kết nối tri thức với cuộc sống) | GV: Nguyễn Thị Hồng Lan :: Tuyensinh247 - Học trực tuyến :: 13:51
+Sb7fGtxXqwk :: Trưởng giả học làm sang Ngữ văn lớp 8 Kết nối tri thức - Cô Trương San (HAY NHẤT) :: VietJack Tiểu học & THCS :: 49:11
 
-## van-6-2-item-006 | Ngữ văn 6 | Thực hành tiếng Việt | nội dung: Dùng đúng dấu chấm phẩy trong câu có chuỗi liệt kê phức tạp. Em viết báo cáo trực nhật: "Tổ một quét lớp, lau bảng, tổ hai tưới cây, nhặt lá, tổ ba xếp ghế, đóng cửa". Câu toàn dấu phẩy nên khó nhìn ra việc nào của tổ nào
-p2cw4Sjd840 :: Bài tập vận dụng Dấu chấm phẩy, dấu ngoặc kép | Ngữ văn lớp 6 (DỄ HIỂU NHẤT) :: VietJack Tiểu học & THCS :: 11:07
-w6bdnM4dQyw :: Soạn bài Ôn tập về dấu câu dấu phẩy trang 157 SGK ngữ văn 6 tập 2 :: Lời giải hay - Loigiaihay :: 5:39
-lZB5QI08dkU :: Ngữ Văn Lớp 6 Bài 32 – Ôn Tập Về Dấu Câu (Dấu Phẩy)  – Trang 157 - 159 :: THẦY LIÊM :: 8:44
-lURLmU6T3dE :: Dấu chấm phẩy là gì và cách dùng dấu chấm phẩy? | Ngữ văn lớp 6 (DỄ HIỂU NHẤT) :: VietJack Tiểu học & THCS :: 2:45
-iLMW9iFsOp0 :: Thực hành tiếng viêt Dấu chấm phẩy ngữ văn 6 sách kết nối- dễ hiểu nhất :: Kim Oanh - Học Văn - Văn Học :: 12:41
-ljrYg2CS6Z8 :: Dấu câu Dấu ngoặc kép, dấu chấm phẩy | Ngữ văn 6 - CHƯƠNG TRÌNH MỚI (HAY NHẤT) :: VietJack Tiểu học & THCS :: 17:25
-BQz45DQK_Ek :: DẤU CÂU | Thực Hành Tiếng Việt | Ngữ Văn 6 [Tập 2] KẾT NỐI TRI THỨC :: Học Bạn Ơi :: 10:24
-cDlzVaABdy0 :: Ngữ Văn 6 Bài 5 | Thực Hành Tiếng Việt | Dấu Câu | Trang 118 | Kết Nối Tri Thức | 2026 :: THẦY LIÊM :: 12:00
-cF1sY-UVWQw :: Bài giảng ôn tập về dấu câu dấu phẩy Ngữ Văn 6 :: H. Yennn :: 14:54
+## van-8-2-item-067 | Ngữ văn 8 | Kết nối cộng đồng người đọc
+qxItGAQmPxg :: Đồng chí | Ngữ văn 8 - Kết nối tri thức - Cô San (HAY NHẤT) :: VietJack Tiểu học & THCS :: 37:53
+51MVhF30z-8 :: Thiên trường vãn vọng | Ngữ văn lớp 8 - Kết nối tri thức - Cô Trương San (DỄ HIỂU NHẤT) :: VietJack Tiểu học & THCS :: 24:41
+PVFJ9RkW7Vc :: Ca Huế trên sông Hương Ngữ văn 8 | Kết nối tri thức - Cô Trương San (HAY NHẤT) :: VietJack Tiểu học & THCS :: 24:22
+zAqCo5Re7NA :: Xe đêm | Ngữ văn 8 - Kết nối tri thức - Cô San (HAY NHẤT) :: VietJack Tiểu học & THCS :: 28:42
+G0XbfRRATTA :: Hịch tướng sĩ Ngữ văn 8 | Kết nối tri thức - Cô Trương San (HAY NHẤT) :: VietJack Tiểu học & THCS :: 48:59
+AgYYNWS-uzw :: Nhà thơ của quê hương làng cảnh Việt Nam | Ngữ văn 8 - Kết nối tri thức - Cô San (HAY NHẤT) :: VietJack Tiểu học & THCS :: 39:32
+iKCmcmAuy_E :: Lặng lẽ Sa Pa Ngữ văn lớp 8 Kết nối tri thức - Cô Trương San (HAY NHẤT) :: VietJack Tiểu học & THCS :: 48:20
+Sb7fGtxXqwk :: Trưởng giả học làm sang Ngữ văn lớp 8 Kết nối tri thức - Cô Trương San (HAY NHẤT) :: VietJack Tiểu học & THCS :: 49:11
+yZpmH6RIGpo :: Mắt sói Ngữ văn lớp 8 Kết nối tri thức - Cô Trương San (DỄ HIỂU NHẤT) :: VietJack Tiểu học & THCS :: 36:10
 
-## van-6-2-item-018 | Ngữ văn 6 | Thực hành tiếng Việt | nội dung: Đoán được nghĩa của từ dựa vào câu văn xung quanh rồi kiểm tra lại. Đọc truyện cổ tích, em gặp từ lạ như "vu vạ", "gia tài". Nếu dừng lại tra từng từ, mạch truyện sẽ bị ngắt. Người đọc tốt thường đoán nghĩa trước, đọc xong mới t
-96166qq_mGM :: Nghĩa của từ ngữ và cách giải thích nghĩa của từ | Ngữ văn 6 - CHƯƠNG TRÌNH MỚI (HAY NHẤT) :: VietJack Tiểu học & THCS :: 14:07
-JDw3PIKN1Ew :: Bài 4 - Thực hành tiếng Việt: Từ đồng âm, từ đa nghĩa | Ngữ văn 6 Kết nối tri thức SGK trang 92 :: Luyện thi cùng cô Thu :: 31:51
-61PdUmWLvDg :: Ngữ Văn 6 Bài 4 | Thực Hành Tiếng Việt | Biện Pháp Tu Từ | Trang 99 100 | Kết Nối Tri Thức | 2026 :: THẦY LIÊM :: 11:06
-IlP9C0jXGys :: Soạn văn Thực hành tiếng Việt: Biện pháp tu từ Hoán dụ & Nghĩa của từ ngữ | Ngữ Văn 6 KNTT trang 99 :: Luyện thi cùng cô Thu :: 4:30
-01UaCzXvg8M :: Viết bài văn kể lại một trải nghiệm (kỉ niệm) của em | Ngữ văn 6 - CHƯƠNG TRÌNH MỚI (HAY NHẤT) :: VietJack Tiểu học & THCS :: 26:55
-R6Qdxo8yl_M :: Ngữ Văn Lớp 6 –Bài giảng Phương pháp học Ngữ Văn 6|Cô Lê Hạnh :: giuphoctot.vn :: 18:59
-5ELWRoq8M9o :: Viết Đoạn Văn Ghi Lại Cảm Xúc Về Một Bài Thơ Có Yếu Tố Tự Sự Và Miêu Tả | Ngữ Văn Lớp 6 Trang 52 :: THẦY KIỆT :: 10:29
-qKj9DP6exXQ :: Viết bài văn kể lại một trải nghiệm của em - Ngữ văn 6 :: Nguyen Tuan TV :: 2:21
-dgUHexk7dEw :: Giải đề thi giữa học kì 1 môn Ngữ văn lớp 6 kết nối tri thức đề chính thức năm 2025 2026 :: Cô Châu (chuyên giải đề) :: 38:43
+## van-9-1-unit-1 | Ngữ văn 9 | Thế giới kì ảo
+WZueCibOHAY :: BÀI 1 THẾ GIỚI KÌ ẢO- TRI THỨC NGỮ VĂN- Ngữ văn 9, tập 1- Kết nối tri thức với cuộc sống, trang 9 :: Cô Ngọc Hà :: 13:12
+bIc1J3DXte4 :: CHUYÊN ĐỀ: TRUYỆN TRUYỀN KỲ (BÀI 1:THẾ GIỚI KỲ ẢO) | NGỮ VĂN 9 KẾT NỐI TRI THỨC CHƯƠNG TRÌNH MỚI :: Luyện thi cùng cô Thu :: 27:54
+GfsycP_pou0 :: Ngữ văn 9 - Bài 1: Thế giới kì ảo - Tri thức Ngữ văn :: Khánh Ngọc Triệu :: 2:46
+6RoA3J5KhnE :: BÀI 1 ĐIỂN TÍCH, ĐIỂN CỐ - THẾ GIỚI KÌ ẢO- Ngữ văn 9, tập 1- Kết nối tri thức, trang 47-48 :: Cô Ngọc Hà :: 26:07
+h8_ivCBupew :: TRI THỨC NGỮ VĂN 9, BÀI 1/THẾ GIỚI KÌ ẢO/KẾT NỐI TRI THỨC VỚI CUỘC SỐNG :: Cô Thuận Văn :: 8:33
+a9PdabshGqU :: Ngữ Văn 9 Kết nối tri thức - Bài 1: Thế giới kì ảo - Tri thức ngữ văn :: Ông thầy  :: 6:08
+OrmpoE5frTs :: Ba chàng sinh viên | Ngữ văn 9 - Kết nối tri thức - Cô Trương San (HAY NHẤT) :: VietJack Tiểu học & THCS :: 39:12
+I16OtTODxVk :: Ngữ Văn 9 Bài 1 Trang 9 | Tri Thức Ngữ Văn | Kết Nối Tri Thức :: THẦY KIỆT :: 10:37
+X9qlkY1rdkg :: Đấu tranh cho một thế giới hòa bình | Ngữ văn 9 - Kết nối tri thức - Cô San (HAY NHẤT) :: VietJack Tiểu học & THCS :: 33:58
 
-## van-6-2-item-020 | Ngữ văn 6 | Thực hành tiếng Việt | nội dung: Nhận ra các động từ, cụm động từ giúp làm rõ tính cách nhân vật. Hai bạn cùng nhận quà. Bạn thứ nhất **đỡ lấy**, bạn thứ hai **giật lấy**. Chỉ đổi một từ, em đã thấy hai cách cư xử khác nhau. Trong truyện *Cây khế*, người kể 
-gHDUUNF8aZs :: Thực hành tiếng việt Cụm động từ, cụm tính từ- Ngữ văn 6- kết nối tri thức :: Kim Oanh - Học Văn - Văn Học :: 21:26
-9SUkgV1nSFo :: HƯỚNG DẪN NHẬN DIỆN CỤM ĐỘNG TỪ – HỌC MỘT LẦN LÀ HIỂU! | NGỮ VĂN 6 ::  Van hoc 360 :: 13:24
-1goE13b1bPc :: CỤM ĐỘNG TỪ & CỤM TÍNH TỪ | Thực Hành Tiếng Việt | Ngữ Văn 6 [Tập 1] KẾT NỐI TRI THỨC :: Học Bạn Ơi :: 12:33
-VFYVcH_9krs :: Cụm động từ - Ngữ văn 6 - Cô Nguyễn Ngọc Anh (HAY NHẤT) :: VietJack TV Official :: 17:12
-R3BB1SLDj0w :: Ngữ Văn 6 Bài 3 | Thực Hành Tiếng Việt | Cụm Động Từ Tính Từ | Trang 74 75 | Kết Nối Tri Thức | 2026 :: THẦY LIÊM :: 13:51
-oEE5-08JH4g :: Thực hành tiếng Việt: Cụm động từ và cụm tính từ – Phần 1 – Ngữ văn 6 [OLM.VN] :: Học trực tuyến OLM :: 10:37
-TT5kdIRMwcg :: Cách phân biệt các Danh từ, Động từ, Tính từ dễ nhầm lẫn - Tiếng Việt 4 :: Bảo Thơ Tiếng Việt :: 2:05
-x9VmGYeulZQ :: Ngữ văn 6 - Bộ sách kết nối tri thức với cuộc sống - Thực hành Tiếng Việt - Cụm động từ, cụm tính từ :: Vượt Vũ Môn :: 23:06
-lQixLmp1KVA :: [Tổng Hợp] Ngữ Pháp Tiếng Anh Lớp 6 DỄ HIỂU NHẤT Phải Thuộc Lòng Để Tiến Bộ Nhanh :: KISS English Center :: 37:12
+## van-9-1-unit-2 | Ngữ văn 9 | Những cung bậc tâm trạng
+Vb6LfH0vdcM :: NGỮ VĂN 9 - Bài 2: Những cung bậc tâm trạng - Tri thức Ngữ văn :: Khánh Ngọc Triệu :: 3:57
+fIDloKt9z6Y :: Tri thức ngữ văn: Những cung bậc tâm trạng | Ngữ văn 9 | KNTTVCS | GV Tạ Minh Thủy :: Tuyensinh247 - Học trực tuyến :: 17:06
+uN5tMovQXPU :: BÀI 2- TRI THỨC NGỮ VĂN- NHỮNG CUNG BẬC TÂM TRẠNG- Ngữ văn 9, tập 1- Kết nối tri thức, trang 39-40 :: Cô Ngọc Hà :: 16:49
+gArqfjY99Eo :: TRI THỨC NGỮ VĂN 9 BÀI 2/NHỮNG CUNG BẬC TÂM TRẠNG/KẾT NỐI TRI THỨC VỚI CUỘC SỐNG :: Cô Thuận Văn :: 9:13
+ry5HsxEiqok :: Bài 2 - Tri thức Ngữ Văn: Thể thơ song thất lục bát | Ngữ Văn 9 Kết nối tri thức chương trình mới :: Luyện thi cùng cô Thu :: 42:03
+NaX-gsJyxw0 :: Bài giảng: Tiếng đàn mưa – Bài 2: Những cung bậc tâm trạng - Ngữ văn 9 tập 1 - KNTT :: Cô Nguyễn Loan - Dạy học Ngữ Văn :: 27:54
+oKox7pkDycg :: BÀI 2- TIẾNG ĐÀN MƯA - NHỮNG CUNG BẬC TÂM TRẠNG- Ngữ văn 9, tập 1- Kết nối tri thức, trang 46-47 :: Cô Ngọc Hà :: 32:58
+CbkjUetXhGc :: BÀI 2 NỖI NIỀM CHINH PHỤ- NHỮNG CUNG BẬC TÂM TRẠNG- Ngữ văn 9, tập 1- Kết nối tri thức, trang 41-44 :: Cô Ngọc Hà :: 44:07
+Wc6AsGzqMBM :: Tự tình (Bài 2) | Ngữ văn 9 - Kết nối tri thức - Cô San (HAY NHẤT) :: VietJack Tiểu học & THCS :: 19:29
 
-## van-6-2-item-033 | Ngữ văn 6 | Thực hành tiếng Việt | nội dung: Nhận biết và hiểu được tác dụng của biện pháp tu từ điệp ngữ và ẩn dụ trong văn bản. Khi em đọc các bài thơ hay đoạn văn, em có nhận thấy tác giả hay lặp lại một từ hoặc dùng từ ngữ gọi tên sự vật này bằng tên sự vật khác để tăng sức gợi hình kh
-ZEqL8nEuUG8 :: Biện pháp tu từ So sánh, nhân hóa, ẩn dụ, hoán dụ | Ngữ văn 6 - CHƯƠNG TRÌNH MỚI (HAY NHẤT) :: VietJack Tiểu học & THCS :: 34:08
-VZKsFpZpmZI :: Ngữ Văn 6 Bài 5 | Thực Hành Tiếng Việt | Biện Pháp Tu Từ | Trang 113 114 | Kết Nối Tri Thức | 2026 :: THẦY LIÊM :: 10:35
-YbDzlgoIoYI :: BPTT SO SÁNH, NHÂN HÓA, ĐIỆP NGỮ | Thực Hành Tiếng Việt | Ngữ Văn 6 [Tập 1] KẾT NỐI TRI THỨC :: Học Bạn Ơi :: 3:31
-bdAa0Kys__U :: Tìm Hiểu NGHĨA CỦA TỪ & ĐIỆP NGỮ | Thực Hành Tiếng Việt [Bài 7] | Ngữ Văn 6 [Tập 2] KẾT NỐI TRI THỨC :: Học Bạn Ơi :: 9:19
-61PdUmWLvDg :: Ngữ Văn 6 Bài 4 | Thực Hành Tiếng Việt | Biện Pháp Tu Từ | Trang 99 100 | Kết Nối Tri Thức | 2026 :: THẦY LIÊM :: 11:06
-1deaC9yqCos :: Ẩn dụ - Ngữ văn 6 - Cô Nguyễn Ngọc Anh (DỄ HIỂU NHẤT) :: VietJack Tiểu học & THCS :: 22:33
-otD5JPrU6vc :: Biện pháp tu từ điệp ngữ: khái niệm, phân loại, phân tích tác dụng :: Học văn cô Hiền Lương :: 5:54
-ZU42zdDLoS8 :: BIỆN PHÁP TU TỪ ĐIỆP NGỮ :: HỌC VĂN THẬT DỄ :: 5:49
-9yFLkvFDCyg :: Hoán dụ Ngữ văn 6 Kết nối :: Kim Oanh - Học Văn - Văn Học :: 19:32
+## van-9-1-item-018 | Ngữ văn 9 | Thực hành tiếng Việt | nội dung: Nhận biết và phân tích được tác dụng của biện pháp tu từ đối trong thơ song thất lục bát. Em hãy nghĩ đến hai câu thơ tả nỗi buồn của người chinh phụ: một câu tả cảnh, một câu tả tình, đặt cạnh nhau để thấy nỗi sầu dâng lên. Đó chính là cách các nhà 
+nXdnJEgreSs :: NGỮ VĂN 9 | Tri thức Ngữ văn: Thơ song thất lục bát - 2K12 XUẤT PHÁT SỚM :: Học Là Đỗ :: 49:28
+ry5HsxEiqok :: Bài 2 - Tri thức Ngữ Văn: Thể thơ song thất lục bát | Ngữ Văn 9 Kết nối tri thức chương trình mới :: Luyện thi cùng cô Thu :: 42:03
+ihNKZcsegCI :: Tri thức Ngữ văn Thơ song thất lục bát- Ngữ văn 9 CTST :: Kim Oanh - Học Văn - Văn Học :: 25:06
+u2vyc6afwQ8 :: Ôn thi giữa HKI - Ngữ văn 9 (Thơ song thất lục bát) :: CÔ MAI PHẠM DẠY VĂN :: 1:45:38
+pN2sehhtvyc :: Soạn văn 9 Viết bài văn nghị luận phân tích một tác phẩm văn học thơ song thất lục bát - Kết nối :: VietJack THPT Official :: 22:03
+D1mLVUYDuiU :: THƠ SONG THẤT LỤC BÁT | Tri Thức Ngữ Văn | Ngữ Văn 9 [Tập 1] KẾT NỐI TRI THỨC :: Học Bạn Ơi :: 3:28
+pMhs92JGoh0 :: Kĩ năng viết bài văn phân tích tác phẩm văn học (thơ song thất lục bát) | Ngữ Văn 9 | GV: Hồng Lan :: Tuyensinh247 - Học trực tuyến :: 27:23
+TgJq9eclYDk :: Viết bài văn nghị luận phân tích một tác phẩm văn học (thơ song thất lục bát) - Ngữ văn 9 :: VietJack THPT Official :: 19:53
+NDSh8UOZ4Bs :: HƯỚNG DẪN VIẾT 1 BÀI VĂN PHÂN TÍCH, ĐÁNH GIÁ 1 BÀI THƠ SONG THẤT LỤC BÁT - LỚP 9 || HỌC VĂN CHỊ HIÊN :: Học Văn Cô Minh Hiên :: 44:24
 
-## van-6-2-item-035 | Ngữ văn 6 | Thực hành tiếng Việt | nội dung: Nhận biết và hiểu đúng nghĩa của các thành ngữ thường dùng trong văn bản. Khi em đọc truyện hay văn bản nghị luận, đôi khi em gặp những cụm từ có nghĩa bóng rất hay mà không thể hiểu bằng cách dịch từng từ riêng lẻ, đó chính là thành 
-96166qq_mGM :: Nghĩa của từ ngữ và cách giải thích nghĩa của từ | Ngữ văn 6 - CHƯƠNG TRÌNH MỚI (HAY NHẤT) :: VietJack Tiểu học & THCS :: 14:07
-YK72_U1mFJ0 :: Nghĩa của từ - Ngữ văn 6 - Cô Trương San (DỄ HIỂU NHẤT) :: VietJack Tiểu học & THCS :: 22:08
-R6Qdxo8yl_M :: Ngữ Văn Lớp 6 –Bài giảng Phương pháp học Ngữ Văn 6|Cô Lê Hạnh :: giuphoctot.vn :: 18:59
-ZEqL8nEuUG8 :: Biện pháp tu từ So sánh, nhân hóa, ẩn dụ, hoán dụ | Ngữ văn 6 - CHƯƠNG TRÌNH MỚI (HAY NHẤT) :: VietJack Tiểu học & THCS :: 34:08
-EZ0uvmDOz2s :: Từ đồng âm và từ đa nghĩa | Ngữ văn 6 - CHƯƠNG TRÌNH MỚI (HAY NHẤT) :: VietJack Tiểu học & THCS :: 17:37
-CuSNEE1nUng :: Bài giảng Elearning TH Tiếng Việt Thành ngữ (Ngữ Văn 6) :: Lan Anh Đỗ :: 29:03
-UkMwwaJNZvI :: Tri thức ngữ văn - Bài 1 - Ngữ Văn 6 - Kết nối tri thức - Cô San (HAY NHẤT) :: VietJack Tiểu học & THCS :: 15:50
-OIWWk1iwzqs :: Bài 4 - Tri thức Ngữ Văn: Thơ lục bát | Ngữ văn 6 Kết nối tri thức :: Luyện thi cùng cô Thu :: 19:39
-CpkfoNoGlB0 :: [Tri thức tiếng Việt] Thành ngữ :: Cửa sổ Văn học :: 7:39
+## van-9-1-item-025 | Ngữ văn 9 | Thảo luận về một vấn đề đáng quan tâm trong đời sống phù hợp với lứa tuổi (được gợi ra từ tác phẩm văn học)
+(không có)
 
-## van-6-2-item-047 | Ngữ văn 6 | Thực hành tiếng Việt | nội dung: Nhận biết và hiểu cách dùng từ ngữ chỉ ý nghĩa quan trọng của từ, câu trong văn bản. Em hãy quan sát cách các từ ngữ kết hợp với nhau trong câu để diễn đạt ý nghĩa trọn vẹn và chính xác về thiên nhiên. 
-96166qq_mGM :: Nghĩa của từ ngữ và cách giải thích nghĩa của từ | Ngữ văn 6 - CHƯƠNG TRÌNH MỚI (HAY NHẤT) :: VietJack Tiểu học & THCS :: 14:07
-lKmpHp-wuFE :: Mở rộng thành phần chính của câu bằng cụm từ | Ngữ văn 6 - CHƯƠNG TRÌNH MỚI (HAY NHẤT) :: VietJack Tiểu học & THCS :: 20:28
-YK72_U1mFJ0 :: Nghĩa của từ - Ngữ văn 6 - Cô Trương San (DỄ HIỂU NHẤT) :: VietJack Tiểu học & THCS :: 22:08
-ZEqL8nEuUG8 :: Biện pháp tu từ So sánh, nhân hóa, ẩn dụ, hoán dụ | Ngữ văn 6 - CHƯƠNG TRÌNH MỚI (HAY NHẤT) :: VietJack Tiểu học & THCS :: 34:08
-1QGaYsOYRNQ :: Cụm danh từ - Ngữ văn 6 - Cô Trương San (DỄ HIỂU NHẤT) :: VietJack Tiểu học & THCS :: 37:50
-9pK0xNqKY9Q :: Ngữ Văn Lớp 6 –Bài giảng Nghĩa của từ ngữ văn lớp 6|Tiếng Việt Từ và câu |Cô Lê Hạnh :: giuphoctot.vn :: 5:42
-gHDUUNF8aZs :: Thực hành tiếng việt Cụm động từ, cụm tính từ- Ngữ văn 6- kết nối tri thức :: Kim Oanh - Học Văn - Văn Học :: 21:26
-R6Qdxo8yl_M :: Ngữ Văn Lớp 6 –Bài giảng Phương pháp học Ngữ Văn 6|Cô Lê Hạnh :: giuphoctot.vn :: 18:59
-u_gOUyCk250 :: PHƯƠNG PHÁP ĐỌC HIỂU của mọi bài văn 9+ (kinh nghiệm bài văn 9.75) :: Thanh Tâm :: 20:51
+## van-9-1-unit-3 | Ngữ văn 9 | Hồn nước nằm trong tiếng mẹ cha
+Z2ZPCnjzd04 :: BÀI 3 TRI THỨC NGỮ VĂN- HỒN NƯỚC NẰM TRONG TIẾNG MẸ CHA- Ngữ văn 9, tập 1- Kết nối, trang 64-65 :: Cô Ngọc Hà :: 15:47
+XR0W4jAp0dg :: Bài 3: HỒN NƯỚC NẰM TRONG TIẾNG MẸ CHA | Tri Thức Ngữ Văn | Ngữ Văn 9 [Tập 1] KẾT NỐI TRI THỨC :: Học Bạn Ơi :: 3:53
+MFocTAL7ebU :: TRI THỨC NGỮ VĂN 9 BÀI 3/HỒN NƯỚC NẰM TRONG TIẾNG MẸ CHA/KẾT NỐI TRI THỨC VỚI CUỘC SỐNG :: Cô Thuận Văn :: 10:37
+cLznJC9G990 :: BÀI 3 CHỮ NÔM - HỒN NƯỚC NẰM TRONG TIẾNG MẸ CHA- Ngữ văn 9, tập 1- Kết nối tri thức, trang 70 :: Cô Ngọc Hà :: 9:49
+TNBS8fgpbgs :: Giới thiệu bài học và tri thức ngữ văn  Bài 3  Hồn nước năm trong tiếng mẹ cha   Ngữ văn 9   KNTT :: Ha Hanh :: 8:54
+g2Cq-yF2fPw :: Giới thiệu bài học và tri thức ngữ văn  – Bài 3: Hồn nước năm trong tiếng mẹ cha - Ngữ văn 9 - KNTT :: Cô Nguyễn Loan - Dạy học Ngữ Văn :: 9:37
+RoQhJnx71V8 :: BÀI 3- CHỮ QUỐC NGỮ-  HỒN NƯỚC NẰM TRONG TIẾNG MẸ CHA- Ngữ văn 9, tập 1- Kết nối tri thức, trang 74 :: Cô Ngọc Hà :: 14:06
+w-eUqUPZ5QQ :: Bài giảng: Kim – Kiều gặp gỡ  – Bài 3: Hồn nước năm trong tiếng mẹ cha - Ngữ văn 9 tập 1 KNTT :: Cô Nguyễn Loan - Dạy học Ngữ Văn :: 29:11
+GMeqO8SY99c :: Bài giảng: Tự tình (bài 2) – Hồ Xuân Hương – Bài 3: Hồn nước năm trong tiếng mẹ cha - Ngữ văn 9 :: Cô Nguyễn Loan - Dạy học Ngữ Văn :: 29:18
 
-## van-6-2-item-049 | Ngữ văn 6 | Thực hành tiếng Việt | nội dung: Nhận biết từ mượn qua những ví dụ quen thuộc. Khi tiếp xúc với những cộng đồng khác, người Việt tiếp nhận nhiều từ để gọi tên sự vật, khái niệm hoặc cách làm mới. Những từ tiếp nhận từ ngôn ngữ khác được gọ
-a8-M2VmB3xg :: Từ mượn và hiện tượng vay mượn từ vựng | Ngữ văn 6 - CHƯƠNG TRÌNH MỚI (HAY NHẤT) :: VietJack Tiểu học & THCS :: 12:58
-lhYyV3QlRlg :: Từ mượn văn 6 kết nối :: Kim Oanh - Học Văn - Văn Học :: 14:22
-DHHFG1SgX44 :: Từ mượn - Ngữ văn 6 - Cô Trương San (HAY NHẤT) :: VietJack Tiểu học & THCS :: 25:35
-4O8IR1p89dM :: Từ mượn là gì? | Ngữ văn lớp 6 (DỄ HIỂU NHẤT) :: VietJack Tiểu học & THCS :: 6:04
-H-CwT09lL-U :: BÀI 8 - THỰC HÀNH TIẾNG VIỆT: TỪ MƯỢN - YẾU TỐ HÁN VIỆT | NGỮ VĂN 6 :: Luyện thi cùng cô Thu :: 53:50
-XqTVtALQEbk :: Ngữ Văn 6 - TỪ MƯỢN - Chuẩn Kiến Thức :: Kênh Hay Mỗi Ngày :: 10:17
-mYf9WxHpra8 :: TỪ MƯỢN | Thực Hành Tiếng Việt | Ngữ Văn 6 [Tập 2] KẾT NỐI TRI THỨC :: Học Bạn Ơi :: 7:00
-ZEqL8nEuUG8 :: Biện pháp tu từ So sánh, nhân hóa, ẩn dụ, hoán dụ | Ngữ văn 6 - CHƯƠNG TRÌNH MỚI (HAY NHẤT) :: VietJack Tiểu học & THCS :: 34:08
-EZ0uvmDOz2s :: Từ đồng âm và từ đa nghĩa | Ngữ văn 6 - CHƯƠNG TRÌNH MỚI (HAY NHẤT) :: VietJack Tiểu học & THCS :: 17:37
+## van-9-1-item-039 | Ngữ văn 9 | Trình bày ý kiến về một vấn đề có tính thời sự trong đời sống của lứa tuổi học sinh hiện nay
+r9adCcXGPNY :: Soạn văn 9 Trình bày ý kiến về một vấn đề có tính thời sự trong đời sống của lứa tuổi học sinh :: VietJack THPT Official :: 9:41
+UbnYYnOM9LQ :: Trình bày ý kiến về một vấn đề có tính thời sự trong đời sống | Ngữ văn 9 - Kết nối tri thức :: VietJack Tiểu học & THCS :: 7:38
+75-_3a8_JgA :: Trình bày ý kiến về một sự việc có tính thời sự | Ngữ văn 9 - Kết nối tri thức (HAY NHẤT) :: VietJack Tiểu học & THCS :: 7:02
+tUi7xPVjOXk :: BÀI 3 Nói và nghe TRÌNH BÀY Ý KIẾN VỀ VẤN ĐỀ CÓ TÍNH THỜI SỰ TRONG ĐỜI SỐNG  CỦA LỨA TUỔI HỌC SINH :: Cô Ngọc Hà :: 19:50
+OibQnGr8KN4 :: Ngữ Văn 9 Bài 3 | Trình Bày Ý Kiến Về Một Vấn Đề Có Tính Thời Sự Trong Đời Sống | Trang 82 – 83 :: THẦY KIỆT :: 8:03
+kAK2YaC6IhM :: Trình bày ý kiến về một vấn đề có tính thời sự trong đời sống của lứa tuổi học sinh hiện nay :: Cô Nguyễn Loan - Dạy học Ngữ Văn :: 7:48
+hZ9fN8rFaOs :: Nói Và Nghe Trình Bày Ý Kiến Về Một Vấn Đề Có Tính Thời Sự Trong Đời Sống | Ngữ Văn Lớp 9 Trang 82 :: THẦY KIỆT :: 10:20
+ui514sBms7w :: Trình bày ý kiến về một sự việc có tính thời sự | Ngữ văn 9 - Kết nối tri thức (DỄ HIỂU NHẤT) :: VietJack Tiểu học & THCS :: 9:01
+XMAxJrQFj3o :: Soạn bài Trình bày ý kiến về một sự việc có tính thời sự | Ngữ văn 9 - Kết nối tri thức (HAY NHẤT) :: VietJack Tiểu học & THCS :: 8:15
 
-## van-7-1-item-004 | Ngữ văn 7 | Thực hành tiếng Việt | nội dung: Mở rộng được trạng ngữ của câu bằng cụm từ và nêu được tác dụng. Bạn Tú nhắn: "Sáng, lớp mình tập trung." Cả nhóm hỏi lại: sáng nào, mấy giờ? Tú sửa: "Sáu rưỡi sáng thứ Bảy tuần này, lớp mình tập trung." Không ai phải hỏi nữa
-fbaF94crdP0 :: Mở rộng thành phần chính và trạng ngữ của câu bằng cụm từ | Ngữ văn 7 - CHƯƠNG TRÌNH MỚI (HAY NHẤT) :: VietJack Tiểu học & THCS :: 22:50
-i5kPzsLZUy0 :: Dùng cụm chủ vị để mở rộng câu - Ngữ văn 7 - Cô Trương San (DỄ HIỂU NHẤT) :: VietJack Tiểu học & THCS :: 1:04:04
-fGJMvRhKkqY :: THỰC HÀNH TIẾNG VIỆT: MỞ RỘNG TRẠNG NGỮ CỦA CÂU BẰNG CỤM TỪ | NGỮ VĂN 7 KẾT NỐI TRI THỨC :: Luyện thi cùng cô Thu :: 29:44
-PGnwwXEkv1w :: Thực Hành Tiếng Việt | Mở Rộng Trạng Ngữ Của Câu Bằng Cụm Từ, Từ Láy | Ngữ Văn 7 :: Cô Tú Dạy Văn - LeTu :: 13:36
-90Rvc-Bd6z0 :: Mở rộng thành phần chính và trạng ngữ của câu bằng cụm từ | Ngữ Văn 7 Chân trời sáng tạo :: Luyện thi cùng cô Thu :: 41:34
-nkURZo1Dw1U :: Thêm trạng ngữ cho câu - Ngữ văn 7 - Cô Trương San (DỄ HIỂU NHẤT) :: VietJack Tiểu học & THCS :: 32:41
-g6TJnAk0-rM :: Mở rộng thành phần chính và trạng ngữ trong câu bằng cụm từ- Ngữ văn 7 bài 9 Chân trời sáng tạo :: Kim Oanh - Học Văn - Văn Học :: 22:46
-KufwP87Xflw :: Mở rộng thành phần trạng ngữ của câu bằng cụm từ- Lớp 7- sách kết nối :: Kim Oanh - Học Văn - Văn Học :: 12:08
-qWsmzQpE1xs :: MỞ RỘNG THÀNH PHẦN CHÍNH & TRẠNG NGỮ CỦA CÂU BẰNG CỤM TỪ | Ngữ Văn 7 [Tập 1] KẾT NỐI TRI THỨC :: Học Bạn Ơi :: 5:41
+## van-9-1-unit-4 | Ngữ văn 9 | Khám phá vẻ đẹp văn chương
+7w4INSB8Drc :: BÀI 4 TRI THỨC NGỮ VĂN- KHÁM PHÁ VẺ ĐẸP CỦA VĂN CHƯƠNG- Ngữ văn 9, tập 1- Kết nối tri thức, trang 88 :: Cô Ngọc Hà :: 11:52
+iScl0Pki4YI :: Bài 4: KHÁM PHÁ VẺ ĐẸP VĂN CHƯƠNG | Tri Thức Ngữ Văn | Ngữ Văn 9 [Tập 1] KẾT NỐI TRI THỨC :: Học Bạn Ơi :: 2:58
+QzOnyRfTEiE :: Tri thức Ngữ văn bài 4- văn 9- KNTT :: Kim Oanh - Học Văn - Văn Học :: 17:03
+1aSEMRqOlUA :: Bài giảng: Giới thiệu bài học và tri thức ngữ văn - Bài 4: Khám phá vẻ đẹp văn chương - Ngữ văn 9 :: Cô Nguyễn Loan - Dạy học Ngữ Văn :: 14:14
+kmkXWU-oKaM :: TRI THỨC NGỮ VĂN 9 BÀI 4/KHÁM PHÁ VẺ ĐẸP VĂN CHƯƠNG/KẾT NỐI TRI THỨC VỚI CUỘC SỐNG :: Cô Thuận Văn :: 6:55
+k-V_bjU7JNU :: Bài 4 - Tri thức ngữ văn: Văn bản nghị luận viết về tác phẩm văn học | Ngữ Văn 9 KNTT :: Luyện thi cùng cô Thu :: 20:41
+VVyDze3ABqk :: Bài giảng: Ngày xưa – Vũ - Bài 4: Khám phá vẻ đẹp văn chương - Ngữ văn 9 tập 1 sách KNTT. :: Cô Nguyễn Loan - Dạy học Ngữ Văn :: 14:01
+mzWygBiVQ9s :: Bài giảng: “Người con gái Nam Xương” – một bi kịch của con người - Bài 4:Khám phá vẻ đẹp văn chương :: Cô Nguyễn Loan - Dạy học Ngữ Văn :: 11:03
+1GA7XbXGoSs :: Ngữ Văn 9 Bài 4 | Người Con Gái Nam Xương | Trang 90 - 94 | Kết Nối Tri Thức | Tóm Tắt :: THẦY LIÊM :: 24:00
 
-## van-7-1-item-006 | Ngữ văn 7 | Thực hành tiếng Việt | nội dung: Nhận ra chủ ngữ, vị ngữ được mở rộng bằng cụm từ. Bạn Vy viết: "Con mèo ngủ." Cô giáo hỏi: "Mèo nào, ngủ ở đâu?" Vy sửa: "Con mèo tam thể của bà ngủ ngon lành bên bếp lửa." Vẫn là một câu có một chủ ngữ và một 
-i5kPzsLZUy0 :: Dùng cụm chủ vị để mở rộng câu - Ngữ văn 7 - Cô Trương San (DỄ HIỂU NHẤT) :: VietJack Tiểu học & THCS :: 1:04:04
-uq3IJca4Jy4 :: Ngữ văn 7: Dùng cụm chủ, vị để mở rộng câu :: THCS Long Hoa :: 9:19
-lKmpHp-wuFE :: Mở rộng thành phần chính của câu bằng cụm từ | Ngữ văn 6 - CHƯƠNG TRÌNH MỚI (HAY NHẤT) :: VietJack Tiểu học & THCS :: 20:28
-fbaF94crdP0 :: Mở rộng thành phần chính và trạng ngữ của câu bằng cụm từ | Ngữ văn 7 - CHƯƠNG TRÌNH MỚI (HAY NHẤT) :: VietJack Tiểu học & THCS :: 22:50
-4my5Z2aUw_E :: Bài 1-Thực hành Tiếng Việt: Mở rộng thành phần chính của câu bằng cụm từ |Ngữ văn 7 Kết nối tri thức :: Luyện thi cùng cô Thu :: 24:55
-90Rvc-Bd6z0 :: Mở rộng thành phần chính và trạng ngữ của câu bằng cụm từ | Ngữ Văn 7 Chân trời sáng tạo :: Luyện thi cùng cô Thu :: 41:34
-vNxty7vDuRA :: Tiếng việt 7 Dùng cụm chủ vị để mở rộng câu :: THCS Kim Đồng :: 18:27
-g6TJnAk0-rM :: Mở rộng thành phần chính và trạng ngữ trong câu bằng cụm từ- Ngữ văn 7 bài 9 Chân trời sáng tạo :: Kim Oanh - Học Văn - Văn Học :: 22:46
-WPTFvuuxqQg :: Ngữ văn 7 - Tiết 95. Dùng cụm chủ vị để mở rộng câu :: KẾT NỐI DẠY & HỌC :: 39:21
+## van-9-1-item-048 | Ngữ văn 9 | Từ “Thằng quỷ nhỏ” của Nguyễn Nhật Ánh nghĩ về những phẩm chất của một tác phẩm viết cho thiếu nhi (Trần Văn Toàn)
+tfxt7pArL3A :: Soạn văn 9 Từ Thằng quỷ nhỏ của Nguyễn Nhật Ánh nghĩ về những phẩm chất - Kết nối tri thức :: VietJack THPT Official :: 40:53
+wwUag3JXZxE :: Từ "THẰNG QUỶ NHỎ" Của Nguyễn Nhật Ánh Nghĩ Về Phẩm Chất Của Tác Phẩm Thiếu Nhi | Ngữ Văn 9 [Tập 1] :: Học Bạn Ơi :: 11:54
+55iKUHb3-Mc :: Từ Thằng quỷ nhỏ của Nguyễn Nhật Ánh | Ngữ văn 9 - Kết nối tri thức (HAY NHẤT) :: VietJack Tiểu học & THCS :: 46:29
+pzydXNoRgM0 :: BÀI 4 TỪ THẰNG QUỶ NHỎ CỦA NGUYỄN NHẬT ÁNH NGHĨ VỀ PHẨM CHẤT CỦA MỘT TÁC PHẨM VIẾT CHO THIẾU NHI :: Cô Ngọc Hà :: 58:56
+xTEZVXkaYjY :: Từ “Thằng quỷ nhỏ” của Nguyễn Nhật Ánh nghĩ về những phẩm chất... (Phần 1) - NV9 - KNTTVCS - OLM.VN :: Học trực tuyến OLM :: 7:39
+tpUfR1aaDOU :: Bài 4: Từ “Thằng quỷ nhỏ” của Nguyễn Nhật Ánh nghĩ về những phẩm chất của tác phẩm viết về thiếu nhi :: Luyện thi cùng cô Thu :: 14:26
+2IDVpqblMz8 :: Soạn bài Từ Thằng quỷ nhỏ của Nguyễn Nhật Ánh ... một tác phẩm viết cho thiếu nhi SGK Văn 9 KNTT :: Lời giải hay - Loigiaihay :: 17:37
+PcGkM83i-c0 :: Từ " Thằng quỷ nhỉ" của Nguyễn Nhật Ánh nghĩ về những phẩm chất của một tác phẩm viết cho thiếu nhi :: Kim Oanh - Học Văn - Văn Học :: 41:45
+8w9vkFpjzBY :: Từ thằng quỷ nhỏ của Nguyễn Nhật Ánh nghĩ về những phẩm chất của một tác phẩm viết cho thiếu nhi :: Cô Nguyễn Loan - Dạy học Ngữ Văn :: 29:36
 
-## van-7-1-item-018 | Ngữ văn 7 | Thực hành tiếng Việt | nội dung: Nhận ra và nêu được tác dụng của nói giảm nói tránh, điệp ngữ trong câu văn, câu thơ. Bạn em nộp bức vẽ còn nhiều lỗi và hỏi: "Cậu thấy sao?" Nói "Xấu quá" thì bạn buồn. Nói "Phần nền đẹp rồi, phần người cần sửa thêm chút nữa" thì bạn vẫn hiểu mà
--rLOVd0xtAo :: Biện pháp tu từ nói giảm nói tránh, khái niệm, nhận biết, cách dùng, phân tích hiệu quả :: Học văn cô Hiền Lương :: 4:07
-xuV6uDKss-w :: Thực hành tiếng Việt: Nói giảm nói tránh | Ngữ Văn 7 | GV: Tạ Minh Thuỷ :: Tuyensinh247 - Học trực tuyến :: 20:59
-j1rP2t7MiuU :: Nói quá, nói giảm nói tránh | Ngữ văn 7 - CHƯƠNG TRÌNH MỚI (HAY NHẤT) :: VietJack Tiểu học & THCS :: 14:26
-vbP82YpHNCw :: Bài 2 - Thực hành Tiếng Việt: Nói giảm nói tránh - Nghĩa của từ ngữ | Ngữ văn 7 Kết nối tri thức :: Luyện thi cùng cô Thu :: 33:27
-j0R7htcaElY :: Thực hành tiếng việt: Biện pháp tu từ nói giảm nói tránh- Ngữ văn 7 kết nối :: Kim Oanh - Học Văn - Văn Học :: 15:41
-vpgbeGpc_OU :: NÓI QUÁ, NÓI GIẢM - NÓI TRÁNH | Thực Hành Tiếng Việt | Ngữ Văn 7 [Tập 2] CÁNH DIỀU :: Học Bạn Ơi :: 10:16
-xMDot_n3YNI :: Nói giảm nói tránh - Ngữ văn 8 - Cô Phạm Lan Anh (DỄ HIỂU NHẤT) :: VietJack Tiểu học & THCS :: 16:22
-tdcMhBiSAHk :: Điệp ngữ - Ngữ văn 7 - Cô Trương San (HAY NHẤT) :: VietJack Tiểu học & THCS :: 36:40
-3pcnuEcEk_0 :: NÓI GIẢM, NÓI TRÁNH | Thực Hành Tiếng Việt | Ngữ Văn 7 [Tập 1] KẾT NỐI TRI THỨC :: Học Bạn Ơi :: 9:59
+## van-9-1-item-057 | Ngữ văn 9 | “Hoàng Hạc lâu tống Mạnh Hạo Nhiên chi Quảng Lăng”, một bài thơ tiễn biệt tiêu biểu trong thơ Đường (Nguyễn Khắc Phi)
+C1McUQpXnj8 :: BÀI 4 Thực hành đọc HOÀNG HẠC LÂU TỐNG MẠNH HẠO NHIÊN CHI QUẢNG LĂNG, MỘT BÀI THƠ ĐƯỜNG TIÊU BIỂU :: Cô Ngọc Hà :: 17:59
 
-## van-7-1-item-021 | Ngữ văn 7 | Thực hành tiếng Việt | nội dung: Nhận biết và phân tích được tác dụng của biện pháp tu từ so sánh, nhân hoá, điệp ngữ trong câu thơ, đoạn văn. Em đọc một câu thơ tả mùa xuân, thấy sự vật như có hồn, có tình cảm. Đó là nhờ các biện pháp tu từ em đã học từ lớp 6, nay được ôn lại và mở rộng.
-ZEqL8nEuUG8 :: Biện pháp tu từ So sánh, nhân hóa, ẩn dụ, hoán dụ | Ngữ văn 6 - CHƯƠNG TRÌNH MỚI (HAY NHẤT) :: VietJack Tiểu học & THCS :: 34:08
-FXvp0Upkf70 :: Bài tập rèn luyện các biện pháp tu từ so sánh, nhân hóa, ẩn dụ | Ngữ văn lớp 6 (DỄ HIỂU NHẤT) :: VietJack Tiểu học & THCS :: 14:53
-bsm90U0vb_M :: 10 biện pháp tu từ và VÍ DỤ DỄ HIỂU có trong Chương trình ngữ văn mới :: Văn Hay TV :: 2:07
-PHU5mLWcFGo :: Mèo dễ nhớ phân biệt các biện pháp tu từ: so sánh, nhân hóa, ẩn dụ, hoán dụ :: Cô Châu (chuyên giải đề) :: 8:53
-tdcMhBiSAHk :: Điệp ngữ - Ngữ văn 7 - Cô Trương San (HAY NHẤT) :: VietJack Tiểu học & THCS :: 36:40
-Rq_1Im44ytU :: Tổng hợp các biện pháp tu từ - Bí kíp để đạt điểm tối đa đọc hiểu văn bản :: Trịnh Quỳnh :: 17:58
-fIQZV2AF5ZI :: Tổng ôn cấp tốc các biện pháp tu từ tiếng Việt | Học Văn Thầy Lượng :: Học Văn Thầy Lượng :: 34:52
-jjnfqF_U1sc :: [Cô Hà Thị Thu Hà - ĐGNL Định tính 30+ ] Biện pháp tu từ :: HOCMAI THPT :: 18:57
-WkRnOgwDOvc :: ĐIỆP NGỮ, NHÂN HÓA, SO SÁNH | Thực Hành Tiếng Việt | Ngữ Văn 7 [Tập 1] KẾT NỐI TRI THỨC :: Học Bạn Ơi :: 11:11
+## van-9-1-unit-5 | Ngữ văn 9 | Đối diện với nỗi đau
+RI5DUYPdvZk :: BÀI 5 TRI THỨC NGỮ VĂN- ĐỐI DIỆN VỚI NỖI ĐAU- Ngữ văn 9, tập 1- Kết nối trang 117 :: Cô Ngọc Hà :: 9:09
+V3a-56J2QQQ :: Bài giảng: Giới thiệu bài học và tri thức ngữ văn - Bài 5: Đối diện với nỗi đau :: Cô Nguyễn Loan - Dạy học Ngữ Văn :: 10:59
+WJIRNFokeko :: Bài giảng: Lơ Xít – trích, Coóc-Nây - Bài 5: Đối diện với nỗi đau - Ngữ văn 9 tập 1 sách . :: Cô Nguyễn Loan - Dạy học Ngữ Văn :: 20:30
+C6Hoa7bhRKs :: Tri thức Ngữ văn bài 5- Ngữ văn 9- Kết nối tri thức với cuộc sống- Cô Kim Oanh :: Kim Oanh - Học Văn - Văn Học :: 15:31
+l2O83U0Lpvo :: Ngữ Văn 9 Kết Nối Tri Thức - Bài 5 Đối Diện Với Nỗi Đau - Thực Hành Tiếng Việt Trang 131 :: Ms Tracy :: 6:20
+pHPqFvGx6dw :: TRI THỨC NGỮ VĂN 9 BÀI 5/ ĐỐI DIỆN VỚI NỖI ĐAU/KNTTVCS :: Cô Thuận Văn :: 5:19
+JzC__fKzQdM :: Ngữ Văn 9 Kết Nối Tri Thức - Bài 5 Đối Diện Với Nỗi Đau - Bí Ẩn Của Làn Nước :: Ms Tracy :: 9:01
+Gb588E3tK2Y :: Bài giảng: Bí ẩn của làn nước - Bài 5: Đối diện với nỗi đau - Ngữ văn 9 tập 1 sách :: Cô Nguyễn Loan - Dạy học Ngữ Văn :: 18:06
+gVI3MelKt2U :: Bài giảng: Thực hành tiếng Việt: Câu đặc biệt - Bài 5: Đối diện với nỗi đau - Ngữ văn 9 tập 1 :: Cô Nguyễn Loan - Dạy học Ngữ Văn :: 17:18
 
-## van-7-1-item-033 | Ngữ văn 7 | Thực hành tiếng Việt | nội dung: Nhận biết và hiểu tác dụng của biện pháp tu từ so sánh trong câu văn, câu thơ. Em hãy nghĩ đến câu "Mắt em bé sáng như sao" để hiểu vì sao câu văn hay hơn nhờ biện pháp so sánh.
-NDUeQsYkh3g :: Cách phân tích biện pháp tu từ so sánh trong đoạn thơ- Ngữ văn 7- dành cho cả 3 bộ sách( Hay nhất) :: Kim Oanh - Học Văn - Văn Học :: 28:35
-ZEqL8nEuUG8 :: Biện pháp tu từ So sánh, nhân hóa, ẩn dụ, hoán dụ | Ngữ văn 6 - CHƯƠNG TRÌNH MỚI (HAY NHẤT) :: VietJack Tiểu học & THCS :: 34:08
-FO617uvijp8 :: Nghĩa của từ ngữ. Dấu câu. Biện pháp tu từ - Ngữ văn 7 - Kết nối tri thức... [OLM.VN] :: Học trực tuyến OLM :: 6:34
-GRhP8v6ELAc :: Buổi 7: Biện pháp tu từ so sánh, ẩn dụ, hoán dụ, nhân hóa, nói giảm nói tránh, nói quá - Cô T. Thủy :: LUYỆN THI QUỐC GIA :: 1:38:08
-TSU_EE3-5TA :: Biện pháp tu từ So sánh là gì? | Ngữ văn lớp 6 (DỄ HIỂU NHẤT) :: VietJack Tiểu học & THCS :: 2:13
-I_yC68RUCgM :: Bài 56: Luyện từ và câu: Biện pháp so sánh | TIẾNG VIỆT 3 | VTV7 :: VTV7 :: 25:06
-bsm90U0vb_M :: 10 biện pháp tu từ và VÍ DỤ DỄ HIỂU có trong Chương trình ngữ văn mới :: Văn Hay TV :: 2:07
-CAj0dMEh37k :: Biện pháp tu từ so sánh- bồi dưỡng học sinh giỏi ngữ văn 6,7 :: Kim Oanh - Học Văn - Văn Học :: 28:35
-tdcMhBiSAHk :: Điệp ngữ - Ngữ văn 7 - Cô Trương San (HAY NHẤT) :: VietJack Tiểu học & THCS :: 36:40
-
-## van-7-1-item-035 | Ngữ văn 7 | Thực hành tiếng Việt | nội dung: Nhận biết và hiểu tác dụng của biện pháp tu từ so sánh trong câu văn, đoạn văn. Khi đọc truyện, em gặp câu "Mẹ em hiền như cô giáo" – đó là so sánh. So sánh giúp câu văn gợi hình, gợi cảm hơn.
-CAj0dMEh37k :: Biện pháp tu từ so sánh- bồi dưỡng học sinh giỏi ngữ văn 6,7 :: Kim Oanh - Học Văn - Văn Học :: 28:35
-1SV99OqNJLs :: Cách nêu tác dụng của các biện pháp tu từ đạt điểm tối đa! :: Học Văn Thầy Lượng :: 21:36
-Rq_1Im44ytU :: Tổng hợp các biện pháp tu từ - Bí kíp để đạt điểm tối đa đọc hiểu văn bản :: Trịnh Quỳnh :: 17:58
-ZEqL8nEuUG8 :: Biện pháp tu từ So sánh, nhân hóa, ẩn dụ, hoán dụ | Ngữ văn 6 - CHƯƠNG TRÌNH MỚI (HAY NHẤT) :: VietJack Tiểu học & THCS :: 34:08
-NDUeQsYkh3g :: Cách phân tích biện pháp tu từ so sánh trong đoạn thơ- Ngữ văn 7- dành cho cả 3 bộ sách( Hay nhất) :: Kim Oanh - Học Văn - Văn Học :: 28:35
+## van-9-1-item-064 | Ngữ văn 9 | Thực hành tiếng Việt | nội dung: Hiểu rõ cách sử dụng và tác dụng của các biện pháp tu từ trong văn bản kịch. Khi đọc các đoạn trích kịch như Rô-mê-ô và Giu-li-ét hay Lơ Xít, em thường bắt gặp nhiều biện pháp tu từ quen thuộc như ẩn dụ, so sánh hay phóng đại. Em hãy nhớ
 q6IN7vA4JWo :: ĐỌC HIỂU: CHINH PHỤC DẠNG CÂU PHÂN TÍCH BIỆN PHÁP TU TỪ | Ngữ Văn 9 thi vào 10 :: Mapstudy THCS :: 1:30:56
-GMH_nefcsuE :: Bài tập về biện pháp tu từ so sánh, ẩn dụ, nhân hoá, điệp ngữ theo chương trình phổ thông  2018 :: Kim Oanh - Học Văn - Văn Học :: 14:01
+ZEqL8nEuUG8 :: Biện pháp tu từ So sánh, nhân hóa, ẩn dụ, hoán dụ | Ngữ văn 6 - CHƯƠNG TRÌNH MỚI (HAY NHẤT) :: VietJack Tiểu học & THCS :: 34:08
+bsm90U0vb_M :: 10 biện pháp tu từ và VÍ DỤ DỄ HIỂU có trong Chương trình ngữ văn mới :: Văn Hay TV :: 2:07
+u_gOUyCk250 :: PHƯƠNG PHÁP ĐỌC HIỂU của mọi bài văn 9+ (kinh nghiệm bài văn 9.75) :: Thanh Tâm :: 20:51
+8TqFDbu9SYY :: Biện pháp tu từ chơi chữ, ôn thi vào 10, ôn thi tốt nghiệp THPT, Học văn cô Hiền Lương :: Học văn cô Hiền Lương :: 12:35
+GaIh_1Ygl5s :: Ôn tập các biện pháp tu từ – Tổng Ôn Ngữ văn 12 | Ôn Thi THPT (DỄ HIỂU NHẤT) :: VietJack THPT Official :: 33:03
 jjnfqF_U1sc :: [Cô Hà Thị Thu Hà - ĐGNL Định tính 30+ ] Biện pháp tu từ :: HOCMAI THPT :: 18:57
 fIQZV2AF5ZI :: Tổng ôn cấp tốc các biện pháp tu từ tiếng Việt | Học Văn Thầy Lượng :: Học Văn Thầy Lượng :: 34:52
+MJT4cJgOr2c :: Ôn tập các biện pháp tu từ | Ngữ văn 8 - CHƯƠNG TRÌNH MỚI (DỄ HIỂU NHẤT) :: VietJack THPT Official :: 14:21
 
-## van-7-1-item-048 | Ngữ văn 7 | Thực hành tiếng Việt | nội dung: Nhận biết và hiểu được tác dụng của biện pháp tu từ ẩn dụ trong văn bản thơ. Khi em đọc thơ, đôi khi em sẽ thấy tác giả không gọi tên sự vật trực tiếp mà dùng một sự vật khác có nét tương đồng để gọi thay thế. Đó chính là biện pháp ẩn dụ
-urqcYc79IXw :: HƯỚNG DẪN TỰ HỌC - VĂN 6 - ẨN DỤ - TRƯỜNG THCS PASCAL :: Trường THCS Pascal - Pascal TV :: 11:16
-1deaC9yqCos :: Ẩn dụ - Ngữ văn 6 - Cô Nguyễn Ngọc Anh (DỄ HIỂU NHẤT) :: VietJack Tiểu học & THCS :: 22:33
-ZEqL8nEuUG8 :: Biện pháp tu từ So sánh, nhân hóa, ẩn dụ, hoán dụ | Ngữ văn 6 - CHƯƠNG TRÌNH MỚI (HAY NHẤT) :: VietJack Tiểu học & THCS :: 34:08
-q8rgmTgzpCk :: FULL ĐIỂM BIỆN PHÁP TU TỪ (ẨN DỤ) - ÔN THI VÀO LỚP 10- CÔ QUÁCH THỊ THẢO :: Cô Quách Thị Thảo :: 13:09
-O7bTapgqxvI :: Biện pháp tu từ ẨN DỤ nhận biết và phân loại thế nào? | Dạy Học Ngữ Văn Online :: Dạy Học Ngữ Văn Online :: 7:38
-psvb0_-U55A :: Soạn bài Thực hành tiếng Việt trang 47 - Ngữ văn 7 (SGk Mới 2026) :: VietJack THPT Official :: 9:00
-bsm90U0vb_M :: 10 biện pháp tu từ và VÍ DỤ DỄ HIỂU có trong Chương trình ngữ văn mới :: Văn Hay TV :: 2:07
-tdcMhBiSAHk :: Điệp ngữ - Ngữ văn 7 - Cô Trương San (HAY NHẤT) :: VietJack Tiểu học & THCS :: 36:40
-IVONiM5mnnw :: Biện pháp tu từ ẩn dụ: khái niệm, phân loại, phân tích tác dụng. :: Học văn cô Hiền Lương :: 7:26
+## van-9-1-item-068 | Ngữ văn 9 | Thảo luận về một vấn đề đáng quan tâm trong đời sống phù hợp với lứa tuổi (được gợi ra từ tác phẩm văn học)
+RkMmjvhfJ5w :: Soạn văn 9 Thảo luận về một vấn đề đáng quan tâm trong đời sống phù hợp với lứa tuổi - Kết nối :: VietJack THPT Official :: 11:26
+3lBNbf64Mps :: Soạn văn 9 Thảo luận về một vấn đề đáng quan tâm trong đời sống phù hợp với lứa tuổi - Kết nối :: VietJack THPT Official :: 9:19
+vZ_Ed1_w3jo :: Soạn văn 9 Thảo luận về một vấn đề đáng quan tâm trong đời sống phù hợp với lứa tuổi :: VietJack THPT Official :: 16:00
+DmkOzdRFF0E :: Thảo Luận Về Một Vấn Đề Đáng Quan Tâm Trong Đời Sống Phù Hợp Với Lứa Tuổi | Ngữ Văn Lớp 9 Trang 63 :: THẦY KIỆT :: 9:17
+7MuC1JHmw3o :: Ngữ Văn 9 Kết Nối - Bài 4 - THẢO LUẬN VỀ 1 VẤN ĐỀ ĐÁNG QUAN TÂM TRONG ĐỜI SỐNG PHÙ HỢP VỚI LỨA TUỔI :: Ms Tracy :: 6:36
+6lTt31oeRLs :: Thảo Luận Về Một Vấn Đề Đáng Quan Tâm Trong Đời Sống Phù Hợp Với Lứa Tuổi – Ngữ Văn Lớp 9 Trang 108 :: THẦY KIỆT :: 11:41
+IXpjE9TvTCw :: Nói và nghe: Thảo luận về một vấn đề đáng quan tâm trong đời sống phù hợp với lứa tuổi :: Cô Nguyễn Loan - Dạy học Ngữ Văn :: 9:10
+I7fTPLHc_Kc :: Nói Và Nghe Thảo Luận Về Một Vấn Đề Đáng Quan Tâm Trong Đời Sống Phù Hợp Với Lứa Tuổi |  Ngữ Văn 9 :: THẦY KIỆT :: 8:47
+tfNZCvg4TdI :: Ngữ Văn 9 Kết Nối-Bài 2-Thảo luận về một vấn đề đáng quan tâm trong đời sống phù hợp với lứa tuổi :: Ms Tracy :: 4:10
 
-## van-7-1-item-050 | Ngữ văn 7 | Thực hành tiếng Việt | nội dung: Giải thích nghĩa của từ dựa trên ngữ cảnh và nhận xét tác dụng của từ láy. Khi đọc *Gò Me*, hãy chú ý những từ quen thuộc mà nhà thơ dùng theo một cách mới. Chẳng hạn, từ “thở” vốn chỉ hoạt động hô hấp. Khi gắn với mái lá và làn khói, 
-Vbdcw-Tb6sk :: Bài giảng Thực hành tiếng việt Ngữ cảnh và ngữ nghĩa của từ- Ngữ văn 7 Kết nối :: Kim Oanh - Học Văn - Văn Học :: 14:03
-C0ERcAAD7JA :: Ngữ cảnh và nghĩa của từ ngữ trong ngữ cảnh. Biện pháp tu từ - Ngữ văn 7 - Kết nối... [OLM.VN] :: Học trực tuyến OLM :: 7:36
-4YsHZO0H5xg :: Ngữ cảnh | Ngữ văn 7 - CHƯƠNG TRÌNH MỚI (HAY NHẤT) :: VietJack Tiểu học & THCS :: 15:50
-PDllw4i_TTM :: Thực hành tiếng Việt 7 - Ngữ cảnh và nghĩa của từ trong ngữ cảnh - Cô giáo Đào Mai Trang :: MEDIA STAR HẢI PHÒNG :: 1:04:42
-l11N624LOcM :: Thực hành tiếng Việt - Ngữ cảnh | Ngữ Văn 7 | KN | Cô Tạ Thuỷ :: Tuyensinh247 - Học trực tuyến :: 16:47
-FO617uvijp8 :: Nghĩa của từ ngữ. Dấu câu. Biện pháp tu từ - Ngữ văn 7 - Kết nối tri thức... [OLM.VN] :: Học trực tuyến OLM :: 6:34
-nRZg5TcPPLc :: Bài 4 - THTV: Ngữ cảnh và nghĩa của từ ngữ trong ngữ cảnh & Biện pháp tu từ |Ngữ văn 7 KNTT trang 92 :: Luyện thi cùng cô Thu :: 20:05
-Cj07aaLy05Q :: NGỮ CẢNH & NGHĨA CỦA TỪ TRONG NGỮ CẢNH | Thực Hành Tiếng Việt | Ngữ Văn 7 [Tập 1] KẾT NỐI TRI THỨC :: Học Bạn Ơi :: 4:34
--FcXp0KTWfI :: Soạn bài Thực hành tiếng Việt trang 110 - Ngữ văn 7 (SGk Mới 2026) :: VietJack THPT Official :: 9:51
+## van-9-2-unit-6 | Ngữ văn 9 | Giải mã những bí mật
+qqTKfYl9xqo :: BÀI 6 TRI THỨC NGỮ VĂN - GIẢI MÃ NHỮNG BÍ MẬT- Ngữ văn 9, tập 2- Kết nối tri thức, trang 4-16 :: Cô Ngọc Hà :: 13:23
+utPAV0OX_VY :: Ba chàng sinh viên - Bài 6. Giải mã những bí mật | Ngữ văn lớp 9 :: Tư liệu văn học :: 5:28
+OrmpoE5frTs :: Ba chàng sinh viên | Ngữ văn 9 - Kết nối tri thức - Cô Trương San (HAY NHẤT) :: VietJack Tiểu học & THCS :: 39:12
+Ex3uhMhR3NA :: Tri thức ngữ văn bài 6/Giải mã những bí mật :: Cô Thuận Văn :: 10:07
+cVj_RkcHsIk :: Bài giảng: Ba chàng sinh viên - Bài 6: Giải mã những bí mật - Ngữ văn 9 tập 2 sách KNTT :: Cô Nguyễn Loan - Dạy học Ngữ Văn :: 32:16
+-6qIWdoUrwc :: Tri thức ngữ văn truyện trinh thám- Ngữ văn 9- kết nối :: Kim Oanh - Học Văn - Văn Học :: 10:20
+ZFQlZ0hWC2o :: Tiếng việt | Ngữ văn 9 - Kết nối tri thức (HAY NHẤT) :: VietJack Tiểu học & THCS :: 45:50
+iDrZwo5V6jU :: Bài giảng: Giới thiệu bài học - Bài 6: Giải mã những bí mật - Ngữ văn 9 tập 2 sách . :: Cô Nguyễn Loan - Dạy học Ngữ Văn :: 14:06
+fxNuq4zbwMA :: Bài giảng: Thực hành tiếng Việt trang 28, 29 - Bài 6: Giải mã những bí mật - Ngữ văn 9 sách KNTT :: Cô Nguyễn Loan - Dạy học Ngữ Văn :: 19:14
 
-## van-7-1-item-062 | Ngữ văn 7 | Thực hành tiếng Việt | nội dung: Nhận biết và hiểu được tác dụng của phép ẩn dụ và hoán dụ trong văn bản. Em hãy nhớ lại cảm giác khi ăn một món ăn quen thuộc trên quê hương mình, nơi mỗi từ ngữ đều mang đậm âm hưởng vùng miền. Trong bài học này, em sẽ ôn tập về phé
-ef3D__RDB9c :: 💡💡[Mẹo học hay - Học tốt ngay] Cách phân biệt ẩn dụ và hoán dụ "siêu dễ dàng" :: HOCMAI THCS :: 5:50
-urqcYc79IXw :: HƯỚNG DẪN TỰ HỌC - VĂN 6 - ẨN DỤ - TRƯỜNG THCS PASCAL :: Trường THCS Pascal - Pascal TV :: 11:16
-ZEqL8nEuUG8 :: Biện pháp tu từ So sánh, nhân hóa, ẩn dụ, hoán dụ | Ngữ văn 6 - CHƯƠNG TRÌNH MỚI (HAY NHẤT) :: VietJack Tiểu học & THCS :: 34:08
-iAr5H3ztndg :: Phân biệt ẩn dụ - hoán dụ - Ngữ Văn 6 - Thầy Nguyễn Phi Hùng - HOCMAI :: HOCMAI THCS :: 29:57
-1deaC9yqCos :: Ẩn dụ - Ngữ văn 6 - Cô Nguyễn Ngọc Anh (DỄ HIỂU NHẤT) :: VietJack Tiểu học & THCS :: 22:33
-hgWv62Yw2KA :: Phân biệt ẩn dụ và hoán dụ :: HỌC VĂN THẬT DỄ :: 5:23
-9yFLkvFDCyg :: Hoán dụ Ngữ văn 6 Kết nối :: Kim Oanh - Học Văn - Văn Học :: 19:32
--FcXp0KTWfI :: Soạn bài Thực hành tiếng Việt trang 110 - Ngữ văn 7 (SGk Mới 2026) :: VietJack THPT Official :: 9:51
-Rq_1Im44ytU :: Tổng hợp các biện pháp tu từ - Bí kíp để đạt điểm tối đa đọc hiểu văn bản :: Trịnh Quỳnh :: 17:58
+## van-9-2-unit-7 | Ngữ văn 9 | Hồn thơ muôn điệu
+(không có)
 
-## van-7-1-item-064 | Ngữ văn 7 | Thực hành tiếng Việt | nội dung: Nhận biết và hiểu cách dùng các từ ngữ địa phương trong văn bản Chuyện cơm hến. Em đi ăn món cơm hến ở Huế và nghe người bán hàng dùng từ mắm ruốc, khế chua, nghe rất lạ tai phải không.
-YgdIUreur6o :: Soạn bài Chuyện cơm hến - Ngữ văn 7 (SGk Mới 2026) :: VietJack THPT Official :: 18:51
-DuBaBOSOWLY :: Ngữ Văn 7 Bài 5 | Chuyện Cơm Hến | Trang 111 - 116 | Kết Nối Tri Thức :: THẦY LIÊM :: 18:23
-9cD8lrIZw-U :: Bài giảng chuyện cơm hến Ngữ văn 7 Sách kết nối :: Kim Oanh - Học Văn - Văn Học :: 20:46
-27gUsYi9LCE :: Soạn văn lớp 7 Chuyện cơm hến - trang 111, 115, 116 | Kết nối tri thức (DỄ HIỂU NHẤT) :: VietJack Tiểu học & THCS :: 8:10
-WVVxzjg-Yg0 :: Bài giảng từ ngữ địa phương Ngữ văn 7 sách kết nối :: Kim Oanh - Học Văn - Văn Học :: 10:30
-qkx1dnVL740 :: Ngữ Văn 7 Bài 5 | Chuyện Cơm Hến | Trang 111 - 116 | Kết Nối Tri Thức | 2026 :: THẦY LIÊM :: 22:05
-b0ab2Ddvsno :: Soạn bài Chuyện cơm hến SGK Ngữ Văn 7 tập 1 Kết nối tri thức :: Lời giải hay - Loigiaihay :: 11:24
-YuIlg0FTOEM :: Chuyện cơm hến - Ngữ văn lớp 7 - Kết nối tri thức (HAY NHẤT) :: VietJack Tiểu học & THCS :: 27:44
-wwKJ76z9Va8 :: CHUYỆN CƠM HẾN | Ngữ Văn 7 [Tập 1] KẾT NỐI TRI THỨC :: Học Bạn Ơi :: 7:03
-
-## van-7-2-item-006 | Ngữ văn 7 | Thực hành tiếng Việt | nội dung: Nhận ra thành ngữ trong câu và giải thích được nghĩa của nó. Mẹ hỏi: "Phòng con dọn chưa?". Em đáp: "Con dọn rồi, sạch lắm". Mẹ mở cửa rồi lắc đầu: "Đúng là đầu voi đuôi chuột". Trong phòng không có voi, cũng không có chu
+## van-9-2-item-018 | Ngữ văn 9 | Thực hành tiếng Việt | nội dung: Giải thích từ ngữ và thành ngữ dựa vào hình ảnh xung quanh. Trong bài thơ *Tiếng Việt*, Lưu Quang Vũ gợi lại nhiều âm thanh của đời sống. Để giải thích một từ, trước hết xác định nó đang diễn tả âm thanh, dáng vẻ hay trạ
+u_gOUyCk250 :: PHƯƠNG PHÁP ĐỌC HIỂU của mọi bài văn 9+ (kinh nghiệm bài văn 9.75) :: Thanh Tâm :: 20:51
 AVGvn2dwrIA :: Thành ngữ - Ngữ văn 7 - Cô Trương San (HAY NHẤT) :: VietJack Tiểu học & THCS :: 45:34
+1S9bfnPJ5ac :: Thực hành tiếng Việt: Chơi chữ, điệp thanh, điệp vần | Ngữ Văn 9 | Bộ CTST | Cô Trần Hương Giang :: Tuyensinh247 - Học trực tuyến :: 28:07
+f-LhJa7CMEs :: Bài giảng Tiếng Việt- Lưu Quang Vũ- ngữ văn 9 KNTT (Hay nhất)- Cô Kim Oanh :: Kim Oanh - Học Văn - Văn Học :: 48:30
 t_eHM6IBLyU :: Thành ngữ | Ngữ văn 7 - CHƯƠNG TRÌNH MỚI (HAY NHẤT) :: VietJack Tiểu học & THCS :: 15:45
-9t6EQvc-Fvg :: Tìm hiểu chung về văn nghị luận - Ngữ văn 7 - Cô Trương San (DỄ HIỂU NHẤT) :: VietJack Tiểu học & THCS :: 57:40
-i5kPzsLZUy0 :: Dùng cụm chủ vị để mở rộng câu - Ngữ văn 7 - Cô Trương San (DỄ HIỂU NHẤT) :: VietJack Tiểu học & THCS :: 1:04:04
-J7XJ8qtJFTw :: Một số câu tục ngữ Việt Nam - Ngữ văn 7 - Kết nối tri thức (HAY NHẤT) :: VietJack Tiểu học & THCS :: 40:13
-pecWrUTqGxE :: Ôn tập phần tiếng việt - Ngữ văn 7 - Cô Trương San (DỄ HIỂU NHẤT) :: VietJack Tiểu học & THCS :: 1:30:34
-SsW9iXJuQ9o :: [Học Online] Thành ngữ _ Ngữ văn 7 _ TS Nguyễn Thị Vân Anh :: Phan Vỹ Hào :: 24:37
-s1XWwBPsLQk :: Từ Hán Việt - Ngữ văn 7 - Cô Trương San (HAY NHẤT) :: VietJack Tiểu học & THCS :: 36:37
-Vbdcw-Tb6sk :: Bài giảng Thực hành tiếng việt Ngữ cảnh và ngữ nghĩa của từ- Ngữ văn 7 Kết nối :: Kim Oanh - Học Văn - Văn Học :: 14:03
+6Tk9YGQ5PvM :: Soạn văn 9 Thực hành tiếng Việt trang 74 - Kết nối tri thức (SGk Mới 2026) :: VietJack THPT Official :: 10:49
+Qnllefv1Kow :: NGỮ VĂN 9 | CHỮA ĐỀ THI VÀO 10 MÔN NGỮ VĂN - SỞ GD&ĐT TP.HUẾ (2026 - 2027) :: Học Là Đỗ :: 1:16:05
+Yn8IIGbuAUg :: Soạn văn 9 Thực hành tiếng Việt trang 47 - Kết nối tri thức (SGk Mới 2026) :: VietJack THPT Official :: 8:39
+rLeOws8cpzM :: NGỮ VĂN 9 | CHỮA ĐỀ THI VÀO 10 MÔN NGỮ VĂN - SỞ GD&ĐT NGHỆ AN 2026 :: Học Là Đỗ :: 1:15:22
 
-## van-7-2-item-008 | Ngữ văn 7 | Thực hành tiếng Việt | nội dung: Nhận ra biện pháp tu từ nói quá và giải thích được ý thật của câu. Đi đá bóng về, em kêu: "Con đói đến mức ăn được cả con voi". Mẹ không đi tìm voi. Mẹ dọn cơm, vì mẹ hiểu em đang rất đói. Em vừa dùng biện pháp nói quá.
-ZEqL8nEuUG8 :: Biện pháp tu từ So sánh, nhân hóa, ẩn dụ, hoán dụ | Ngữ văn 6 - CHƯƠNG TRÌNH MỚI (HAY NHẤT) :: VietJack Tiểu học & THCS :: 34:08
-WqYFbwAIR5c :: CÁCH TRẢ LỜI CÁC DẠNG CÂU HỎI PHỔ BIẾN PHẦN ĐỌC HIỂU | ĐỌC HIỂU THPTQG :: Học Văn Cô Sương Mai :: 23:16
-H7qfeBjhlnA :: Biện pháp nói quá- thực hành tiếng việt trang 13- ngữ văn 7 sách kết nối :: Kim Oanh - Học Văn - Văn Học :: 19:40
-Rq_1Im44ytU :: Tổng hợp các biện pháp tu từ - Bí kíp để đạt điểm tối đa đọc hiểu văn bản :: Trịnh Quỳnh :: 17:58
-j1rP2t7MiuU :: Nói quá, nói giảm nói tránh | Ngữ văn 7 - CHƯƠNG TRÌNH MỚI (HAY NHẤT) :: VietJack Tiểu học & THCS :: 14:26
--FcXp0KTWfI :: Soạn bài Thực hành tiếng Việt trang 110 - Ngữ văn 7 (SGk Mới 2026) :: VietJack THPT Official :: 9:51
-Vbdcw-Tb6sk :: Bài giảng Thực hành tiếng việt Ngữ cảnh và ngữ nghĩa của từ- Ngữ văn 7 Kết nối :: Kim Oanh - Học Văn - Văn Học :: 14:03
-bsm90U0vb_M :: 10 biện pháp tu từ và VÍ DỤ DỄ HIỂU có trong Chương trình ngữ văn mới :: Văn Hay TV :: 2:07
-FO617uvijp8 :: Nghĩa của từ ngữ. Dấu câu. Biện pháp tu từ - Ngữ văn 7 - Kết nối tri thức... [OLM.VN] :: Học trực tuyến OLM :: 6:34
+## van-9-2-item-026 | Ngữ văn 9 | Thảo luận về một vấn đề đáng quan tâm trong đời sống phù hợp với lứa tuổi (được gợi ra từ tác phẩm văn học)
+3lBNbf64Mps :: Soạn văn 9 Thảo luận về một vấn đề đáng quan tâm trong đời sống phù hợp với lứa tuổi - Kết nối :: VietJack THPT Official :: 9:19
+RkMmjvhfJ5w :: Soạn văn 9 Thảo luận về một vấn đề đáng quan tâm trong đời sống phù hợp với lứa tuổi - Kết nối :: VietJack THPT Official :: 11:26
+vZ_Ed1_w3jo :: Soạn văn 9 Thảo luận về một vấn đề đáng quan tâm trong đời sống phù hợp với lứa tuổi :: VietJack THPT Official :: 16:00
+7MuC1JHmw3o :: Ngữ Văn 9 Kết Nối - Bài 4 - THẢO LUẬN VỀ 1 VẤN ĐỀ ĐÁNG QUAN TÂM TRONG ĐỜI SỐNG PHÙ HỢP VỚI LỨA TUỔI :: Ms Tracy :: 6:36
+DmkOzdRFF0E :: Thảo Luận Về Một Vấn Đề Đáng Quan Tâm Trong Đời Sống Phù Hợp Với Lứa Tuổi | Ngữ Văn Lớp 9 Trang 63 :: THẦY KIỆT :: 9:17
+IXpjE9TvTCw :: Nói và nghe: Thảo luận về một vấn đề đáng quan tâm trong đời sống phù hợp với lứa tuổi :: Cô Nguyễn Loan - Dạy học Ngữ Văn :: 9:10
+6lTt31oeRLs :: Thảo Luận Về Một Vấn Đề Đáng Quan Tâm Trong Đời Sống Phù Hợp Với Lứa Tuổi – Ngữ Văn Lớp 9 Trang 108 :: THẦY KIỆT :: 11:41
+I7fTPLHc_Kc :: Nói Và Nghe Thảo Luận Về Một Vấn Đề Đáng Quan Tâm Trong Đời Sống Phù Hợp Với Lứa Tuổi |  Ngữ Văn 9 :: THẦY KIỆT :: 8:47
+H9vzSFVeCqk :: Nói và nghe: Thảo luận về một VĐ đáng  trong đời sống phù hợp với lứa tuổi (được gợi ra từ TP VH) :: Cô Nguyễn Loan - Dạy học Ngữ Văn :: 12:06
 
-## van-7-2-item-020 | Ngữ văn 7 | Thực hành tiếng Việt | nội dung: Nắm vững đặc điểm và tác dụng của số từ trong văn bản. Khi em đọc truyện viễn tưởng về những cỗ máy thời gian, em sẽ thấy tác giả dùng rất nhiều từ chỉ số lượng để làm rõ các chi tiết kỳ lạ. Số từ là những từ chỉ số
-CmApu1MnXTU :: Thực hành tiếng Việt: Số từ - Ngữ văn 7 - Kết nối tri thức với cuộc sống [OLM.VN] :: Học trực tuyến OLM :: 11:27
-FqxWidLZ_3Q :: Đại từ - Ngữ văn 7 - Cô Trương San (DỄ HIỂU NHẤT) :: VietJack Tiểu học & THCS :: 36:10
-LTXImSQ87UE :: Ngữ Văn 7 Bài 3 | Thực Hành Tiếng Việt | Nhận Biết Số Từ | Trang 64 65 | Kết Nối Tri Thức | 2026 :: THẦY LIÊM :: 10:18
-7LGAUmK1KhQ :: Bài 3 - Thực hành Tiếng Việt: Số từ | Ngữ văn 7 Kết nối tri thức :: Luyện thi cùng cô Thu :: 28:50
-OvWNxJfngQ4 :: Thực hành tiếng Việt: Phó từ - Ngữ văn 7 - Kết nối tri thức với cuộc sống [OLM.VN] :: Học trực tuyến OLM :: 10:02
-o_VQL7cl88U :: Từ láy - Ngữ văn 7 - Cô Trương San (HAY NHẤT) :: VietJack Tiểu học & THCS :: 39:53
-pecWrUTqGxE :: Ôn tập phần tiếng việt - Ngữ văn 7 - Cô Trương San (DỄ HIỂU NHẤT) :: VietJack Tiểu học & THCS :: 1:30:34
-OIWWk1iwzqs :: Bài 4 - Tri thức Ngữ Văn: Thơ lục bát | Ngữ văn 6 Kết nối tri thức :: Luyện thi cùng cô Thu :: 19:39
-biHbftk3tyQ :: Bài giảng Thực hành tiếng việt Số từ- Ngữ văn 7 Kết nối :: Kim Oanh - Học Văn - Văn Học :: 13:57
+## van-9-2-unit-8 | Ngữ văn 9 | Tiếng nói của lương tri
+(không có)
 
-## van-7-2-item-022 | Ngữ văn 7 | Thực hành tiếng Việt | nội dung: Phân biệt ba công dụng của dấu chấm lửng. Dấu chấm lửng được viết thành ba chấm liên tiếp. Khi đọc thành tiếng, ta thường dừng lại ở vị trí này. Muốn biết vì sao có khoảng dừng ấy, hãy đọc cả phần trước
-QehMqp7eOGY :: Dấu chấm lửng | Ngữ văn 7 - CHƯƠNG TRÌNH MỚI (HAY NHẤT) :: VietJack Tiểu học & THCS :: 15:33
-0bdWDEtA55c :: Bài giảng dấu chấm lửng ngữ văn 7 sách kết nối :: Kim Oanh - Học Văn - Văn Học :: 11:08
-5OlBQATqzYw :: Thực hành tiếng việt dấu chấm lửng sách giáo khoa ngữ văn 7 trang 41 tập 2 :: Kim Oanh - Học Văn - Văn Học :: 16:34
-ukv_Hi1xb3g :: DẤU CHẤM LỬNG | Thực Hành Tiếng Việt [Bài 7] | Ngữ Văn 7 [Tập 2] KẾT NỐI TRI THỨC :: Học Bạn Ơi :: 6:43
-znPGJtGRY7Y :: Bài giảng dấu chấm lửng ngữ văn 7 sách kết nối :: Trà Giang :: 4:20
-AVGvn2dwrIA :: Thành ngữ - Ngữ văn 7 - Cô Trương San (HAY NHẤT) :: VietJack Tiểu học & THCS :: 45:34
-chTVdOBD8pY :: MÔN NGỮ VĂN - LỚP 7 | DẤU CHẤM LỬNG, DẤU CHẤM PHẨY VÀ DẤU GẠCH NGANG |9H15 NGÀY 06.05.2020 | HANOITV :: HTV - Đài Hà Nội :: 30:03
-nWqlA546lCc :: Ngữ văn 7: Dấu chấm lửng, dấu chấm phẩy và dấu gạch ngang - 01/7/2020 :: Đất phương Nam :: 29:02
-aDPywmn4kTI :: Nghĩa Của Từ Trong NGỮ CẢNH & DẤU CHẤM LỬNG | Thực Hành Tiếng Việt | Ngữ Văn 7 [Tập 2] CÁNH DIỀU :: Học Bạn Ơi :: 10:58
+## van-9-2-item-034 | Ngữ văn 9 | Thực hành tiếng Việt | nội dung: Giải thích nghĩa của một số tên viết tắt quốc tế thường gặp. Trong bài báo hoặc bài nghị luận, em có thể bắt gặp những nhóm chữ như UN, WHO, UNICEF. Đó là các dạng tên ngắn gọn giúp người đọc nhận diện tổ chức khi tên đầy
+TtZCSnOspno :: NGHĨA & CÁCH DÙNG TÊN VIẾT TẮT CÁC TỔ CHỨC QUAN TRỌNG | Ngữ Văn 9 [Tập 2] KẾT NỐI :: Học Bạn Ơi :: 5:48
+FGXnwmZjUyM :: Nghĩa và cách dùng tên viết tắt của các tổ chức quốc tế quan trọng- Ngữ văn 9 kết nối :: Kim Oanh - Học Văn - Văn Học :: 11:44
+I63JLQFWSGU :: Giảng bài 7: Nghĩa và tên viết tắt của các tổ chức | Bài giảng Ngữ văn 9 kết nối tri thức :: Tech12h - Kênh học tập tốt nhất :: 4:20
+LIWZT5yNuzE :: Thực hành tiếng Việt trang 71 | Ngữ văn 9 - Kết nối tri thức | Tập 2 (DỄ HIỂU NHẤT) :: VietJack Tiểu học & THCS :: 5:09
+5lAlKrb9JWA :: Nghĩa và cách dùng tên viết tắt của các tổ chức Quốc tế. Ngữ văn 9 Cánh Diều. TH Tiếng Việt bài 3 :: Thầy Nam :: 11:49
 
-## van-7-2-item-035 | Ngữ văn 7 | Thực hành tiếng Việt | nội dung: Nhận biết và hiểu tác dụng của từ nối trong văn bản. Khi em đọc sách hay viết văn, em có thấy các câu liên kết chặt chẽ với nhau không. Bài học hôm nay giúp em tìm hiểu về từ nối, những từ ngữ dùng để duy trì mạch
-i5kPzsLZUy0 :: Dùng cụm chủ vị để mở rộng câu - Ngữ văn 7 - Cô Trương San (DỄ HIỂU NHẤT) :: VietJack Tiểu học & THCS :: 1:04:04
-FO617uvijp8 :: Nghĩa của từ ngữ. Dấu câu. Biện pháp tu từ - Ngữ văn 7 - Kết nối tri thức... [OLM.VN] :: Học trực tuyến OLM :: 6:34
-pecWrUTqGxE :: Ôn tập phần tiếng việt - Ngữ văn 7 - Cô Trương San (DỄ HIỂU NHẤT) :: VietJack Tiểu học & THCS :: 1:30:34
-J7XJ8qtJFTw :: Một số câu tục ngữ Việt Nam - Ngữ văn 7 - Kết nối tri thức (HAY NHẤT) :: VietJack Tiểu học & THCS :: 40:13
--FcXp0KTWfI :: Soạn bài Thực hành tiếng Việt trang 110 - Ngữ văn 7 (SGk Mới 2026) :: VietJack THPT Official :: 9:51
-o_VQL7cl88U :: Từ láy - Ngữ văn 7 - Cô Trương San (HAY NHẤT) :: VietJack Tiểu học & THCS :: 39:53
-9t6EQvc-Fvg :: Tìm hiểu chung về văn nghị luận - Ngữ văn 7 - Cô Trương San (DỄ HIỂU NHẤT) :: VietJack Tiểu học & THCS :: 57:40
-OvWNxJfngQ4 :: Thực hành tiếng Việt: Phó từ - Ngữ văn 7 - Kết nối tri thức với cuộc sống [OLM.VN] :: Học trực tuyến OLM :: 10:02
-dNEaWYx2OGA :: Ngữ Văn 7 Bài 2 | Thực Hành Tiếng Việt | Trang 47 | Kết Nối Tri Thức | Tóm Tắt :: THẦY LIÊM :: 9:35
+## van-9-2-unit-9 | Ngữ văn 9 | Đi và suy ngẫm
+OrmpoE5frTs :: Ba chàng sinh viên | Ngữ văn 9 - Kết nối tri thức - Cô Trương San (HAY NHẤT) :: VietJack Tiểu học & THCS :: 39:12
+XWvw02SwtRc :: Yên tử núi thiêng | Ngữ văn 9 - Kết nối tri thức - Cô San (HAY NHẤT) :: VietJack Tiểu học & THCS :: 34:21
+7ua-YptriUw :: Ngữ văn 9 - Bài 9: Đi và suy ngẫm :: Học liệu số - ĐHSP Huế :: 9:20
+1kRTDnDlq0I :: Ngữ văn 9 - Bài 9: Đi và suy ngẫm - Hoạt động 1 :: Học liệu số - ĐHSP Huế :: 6:12
+ZFQlZ0hWC2o :: Tiếng việt | Ngữ văn 9 - Kết nối tri thức (HAY NHẤT) :: VietJack Tiểu học & THCS :: 45:50
+G_9FJC1g0eM :: Ngữ văn 9 - Bài 9: Đi và suy ngẫm - Hoạt động 2 :: Học liệu số - ĐHSP Huế :: 10:45
+rm5kyltOK5E :: Tình sông núi | Ngữ văn 9 - Kết nối tri thức (HAY NHẤT) :: VietJack Tiểu học & THCS :: 26:01
+I16OtTODxVk :: Ngữ Văn 9 Bài 1 Trang 9 | Tri Thức Ngữ Văn | Kết Nối Tri Thức :: THẦY KIỆT :: 10:37
+khVkJfN5eac :: Soạn văn 9 Kim - Kiều gặp gỡ - Kết nối tri thức (SGk Mới 2026) :: VietJack THPT Official :: 28:46
 
-## van-7-2-item-037 | Ngữ văn 7 | Thực hành tiếng Việt | nội dung: Nhận biết và hiểu đúng tác dụng của số từ trong văn bản. Khi em đọc một cuốn sách hoặc trò chuyện với bạn bè, em thường nghe thấy các từ chỉ số lượng như một, hai, trăm, nghìn phải không. Chào em, hôm nay chúng ta cùn
-lintWRFIDX4 :: Số từ và phó từ | Ngữ văn 7 - CHƯƠNG TRÌNH MỚI (HAY NHẤT) :: VietJack Tiểu học & THCS :: 18:12
-CmApu1MnXTU :: Thực hành tiếng Việt: Số từ - Ngữ văn 7 - Kết nối tri thức với cuộc sống [OLM.VN] :: Học trực tuyến OLM :: 11:27
-BKfFDxYIEhQ :: Ngữ văn 7-Tiết 37: Thực hành tiếng Việt-Phó từ|Ứng dụng AI, Plickers& Padlet|Cô Huỳnh Thị Bích Thùy :: Thầy Sỹ Dạy Hoá :: 30:54
-DkM3U2swVcY :: SỐ TỪ, NGỮ VĂN 7, GV: NGUYỄN THỊ NHUNG :: TUYEN NGUYEN :: 44:43
-OvWNxJfngQ4 :: Thực hành tiếng Việt: Phó từ - Ngữ văn 7 - Kết nối tri thức với cuộc sống [OLM.VN] :: Học trực tuyến OLM :: 10:02
-o_VQL7cl88U :: Từ láy - Ngữ văn 7 - Cô Trương San (HAY NHẤT) :: VietJack Tiểu học & THCS :: 39:53
-c26u4hqhwzI :: SỐ TỪ | Thực Hành Tiếng Việt | Ngữ Văn 7 [Tập 1] KẾT NỐI TRI THỨC :: Học Bạn Ơi :: 6:08
-SCLFlGfaFho :: Tuyệt chiêu giúp bạn lấy 9.25 điểm môn Văn | Từ Giải Nhì Học Sinh Giỏi Văn Thành Phố :: emily nè. :: 13:49
-bASHDBnJsAo :: Thực hành tiếng Việt: Biện pháp tu từ | Ngữ Văn 7 | GV: Cô Tạ Minh Thủy :: Tuyensinh247 - Học trực tuyến :: 24:13
+## van-9-2-unit-10 | Ngữ văn 9 | Văn học – lịch sử tâm hồn
+SWK62W383ws :: BÀI 10 TRI THỨC NGỮ VĂN - VĂN HỌC- LỊCH SỬ TÂM HỒN, Ngữ văn 9, tập 2-Kết nối tri thức, trang 113-116 :: Cô Ngọc Hà :: 16:24
+90Ca4GUcGlE :: BÀI 10-  VIẾT BÀI QUẢNG CÁO VỀ SÁCH DƯỚI HÌNH THỨC VĂN BẢN ĐA PHƯƠNG THỨC, Ngữ văn 9, tập 2 :: Cô Ngọc Hà :: 18:09
+gPV864McaP4 :: Văn học Việt Nam từ khu vực ra thế giới từ truyền thống đến hiện đại | Ngữ văn 9 - Kết nối tri thức :: VietJack Tiểu học & THCS :: 29:39
+JL2vnfYQjqg :: NGỮ VĂN 9 | TRI THỨC NGỮ VĂN: TRUYỆN TRUYỀN KÌ - 2K12 XUẤT PHÁT SỚM :: Học Là Đỗ :: 1:06:32
+u_gOUyCk250 :: PHƯƠNG PHÁP ĐỌC HIỂU của mọi bài văn 9+ (kinh nghiệm bài văn 9.75) :: Thanh Tâm :: 20:51
+OrmpoE5frTs :: Ba chàng sinh viên | Ngữ văn 9 - Kết nối tri thức - Cô Trương San (HAY NHẤT) :: VietJack Tiểu học & THCS :: 39:12
+cWAejupoidI :: Ngữ Văn 8 Bài 1 | Câu Chuyện Của Lịch Sử | Trang 8 - 10 | Kết Nối Tri Thức :: THẦY LIÊM :: 6:05
+PGu9q5JIJ2o :: Ngữ Văn 9 Bài 10 | Văn Học Việt Nam Từ Khu Vực Ra Thế Giới | Trang 116 - 120 Kết Nối Tri Thức Tập 2 :: THẦY LIÊM :: 18:16
+ZFQlZ0hWC2o :: Tiếng việt | Ngữ văn 9 - Kết nối tri thức (HAY NHẤT) :: VietJack Tiểu học & THCS :: 45:50
 
-## van-7-2-item-049 | Ngữ văn 7 | Thực hành tiếng Việt | nội dung: Nhận biết vị trí và chức năng của cước chú. Khi đọc một bài có nhiều tên riêng và thuật ngữ, ta thường gặp những con số nhỏ đặt ngay sau một từ. Hãy tìm số tương ứng ở chân trang để xem lời giải thích. Ph
-i5kPzsLZUy0 :: Dùng cụm chủ vị để mở rộng câu - Ngữ văn 7 - Cô Trương San (DỄ HIỂU NHẤT) :: VietJack Tiểu học & THCS :: 1:04:04
-pecWrUTqGxE :: Ôn tập phần tiếng việt - Ngữ văn 7 - Cô Trương San (DỄ HIỂU NHẤT) :: VietJack Tiểu học & THCS :: 1:30:34
-9t6EQvc-Fvg :: Tìm hiểu chung về văn nghị luận - Ngữ văn 7 - Cô Trương San (DỄ HIỂU NHẤT) :: VietJack Tiểu học & THCS :: 57:40
-vOg72mjo3Uk :: CƯỚC CHÚ & TÀI LIỆU THAM KHẢO | Thực Hành Tiếng Việt | Ngữ Văn 7 [Tập 2] KẾT NỐI TRI THỨC :: Học Bạn Ơi :: 6:48
-yuAcApjeTvg :: Thực hành tiếng việt Cước chú- SGK văn 7 trang 83 :: Kim Oanh - Học Văn - Văn Học :: 36:48
--FcXp0KTWfI :: Soạn bài Thực hành tiếng Việt trang 110 - Ngữ văn 7 (SGk Mới 2026) :: VietJack THPT Official :: 9:51
-6N08oOH45no :: Soạn văn lớp 7 Thực hành tiếng Việt trang 47 | Kết nối tri thức (HAY NHẤT) :: VietJack Tiểu học & THCS :: 7:29
-BgRZHjFbppk :: Soạn bài Thực hành tiếng Việt trang 95 - Ngữ văn 7 (SGk Mới 2026) :: VietJack THPT Official :: 9:28
-UDdhYX8cs10 :: Soạn bài Thực hành tiếng Việt trang 64 - Ngữ văn 7 (SGk Mới 2026) :: VietJack THPT Official :: 7:14
+## van-9-2-item-062 | Ngữ văn 9 | Thách thức đầu tiên
+OrmpoE5frTs :: Ba chàng sinh viên | Ngữ văn 9 - Kết nối tri thức - Cô Trương San (HAY NHẤT) :: VietJack Tiểu học & THCS :: 39:12
+ZFQlZ0hWC2o :: Tiếng việt | Ngữ văn 9 - Kết nối tri thức (HAY NHẤT) :: VietJack Tiểu học & THCS :: 45:50
+rm5kyltOK5E :: Tình sông núi | Ngữ văn 9 - Kết nối tri thức (HAY NHẤT) :: VietJack Tiểu học & THCS :: 26:01
+THGdxMJ-_fA :: Soạn văn 9 Tự tình (bài 2) - Kết nối tri thức (SGk Mới 2026) :: VietJack THPT Official :: 10:59
+SHXK-4Cxiyw :: Ngày xưa | Ngữ văn 9 - Kết nối tri thức - Cô Trương San (HAY NHẤT) :: VietJack Tiểu học & THCS :: 20:54
+XWmeGv3oUMA :: Soạn bài Ôn tập học kì 1 | Ngữ văn 9 - Kết nối tri thức (DỄ HIỂU NHẤT) :: VietJack Tiểu học & THCS :: 43:43
+hGM7klmEs2A :: Thách Thức Đầu Tiên Đọc Để Trưởng Thành | Ngữ Văn Lớp 9 Tập 2 Trang 116 | Kết Nối Tri Thức :: THẦY KIỆT :: 6:25
+Nm3z07wg7A0 :: Soạn văn 9 Thực hành tiếng Việt trang 100 - Kết nối tri thức (SGk Mới 2026) :: VietJack THPT Official :: 10:48
+kVjTwSWTbVk :: Thực hành tiếng Việt trang 100 | Ngữ văn 9 - Kết nối tri thức | Tập 2 (DỄ HIỂU NHẤT) :: VietJack Tiểu học & THCS :: 11:24
 
-## van-7-2-item-052 | Ngữ văn 7 | Thực hành tiếng Việt | nội dung: Hiểu rõ cách sử dụng và tác dụng của số từ trong văn bản. Em hãy nhìn vào vườn cây nhà bạn Nam có ba cây cam và năm cây ổi. Số từ là những từ chỉ số lượng và thứ tự của sự vật. Khi dùng số từ, em cần chú ý phân biệt rõ
-CmApu1MnXTU :: Thực hành tiếng Việt: Số từ - Ngữ văn 7 - Kết nối tri thức với cuộc sống [OLM.VN] :: Học trực tuyến OLM :: 11:27
-i5kPzsLZUy0 :: Dùng cụm chủ vị để mở rộng câu - Ngữ văn 7 - Cô Trương San (DỄ HIỂU NHẤT) :: VietJack Tiểu học & THCS :: 1:04:04
-FqxWidLZ_3Q :: Đại từ - Ngữ văn 7 - Cô Trương San (DỄ HIỂU NHẤT) :: VietJack Tiểu học & THCS :: 36:10
-J7XJ8qtJFTw :: Một số câu tục ngữ Việt Nam - Ngữ văn 7 - Kết nối tri thức (HAY NHẤT) :: VietJack Tiểu học & THCS :: 40:13
-biHbftk3tyQ :: Bài giảng Thực hành tiếng việt Số từ- Ngữ văn 7 Kết nối :: Kim Oanh - Học Văn - Văn Học :: 13:57
-7LGAUmK1KhQ :: Bài 3 - Thực hành Tiếng Việt: Số từ | Ngữ văn 7 Kết nối tri thức :: Luyện thi cùng cô Thu :: 28:50
-PfUlkFwGFFk :: Thực hành tiếng Việt  Số từ   Ngữ văn 7   Kết nối tri thức với cuộc sống OLM VN :: Minh Nguyệt Hoàng :: 11:27
-o_VQL7cl88U :: Từ láy - Ngữ văn 7 - Cô Trương San (HAY NHẤT) :: VietJack Tiểu học & THCS :: 39:53
-lintWRFIDX4 :: Số từ và phó từ | Ngữ văn 7 - CHƯƠNG TRÌNH MỚI (HAY NHẤT) :: VietJack Tiểu học & THCS :: 18:12
+## van-9-2-item-063 | Ngữ văn 9 | Đọc để trưởng thành
+OrmpoE5frTs :: Ba chàng sinh viên | Ngữ văn 9 - Kết nối tri thức - Cô Trương San (HAY NHẤT) :: VietJack Tiểu học & THCS :: 39:12
+WdIMC6B4uRU :: Đọc để trưởng thành Ngữ văn 9 KNTT :: Kim Oanh - Học Văn - Văn Học :: 22:59
+hGM7klmEs2A :: Thách Thức Đầu Tiên Đọc Để Trưởng Thành | Ngữ Văn Lớp 9 Tập 2 Trang 116 | Kết Nối Tri Thức :: THẦY KIỆT :: 6:25
+cGKkEnxOLeU :: Lơ xít | Ngữ văn 9 - Kết nối tri thức - Cô San (HAY NHẤT) :: VietJack Tiểu học & THCS :: 33:46
+ZFQlZ0hWC2o :: Tiếng việt | Ngữ văn 9 - Kết nối tri thức (HAY NHẤT) :: VietJack Tiểu học & THCS :: 45:50
+SHXK-4Cxiyw :: Ngày xưa | Ngữ văn 9 - Kết nối tri thức - Cô Trương San (HAY NHẤT) :: VietJack Tiểu học & THCS :: 20:54
+mmMdFysWe2E :: Dế chọi | Ngữ văn 9 - Kết nối tri thức - Cô San (HAY NHẤT) :: VietJack Tiểu học & THCS :: 27:30
+Wc6AsGzqMBM :: Tự tình (Bài 2) | Ngữ văn 9 - Kết nối tri thức - Cô San (HAY NHẤT) :: VietJack Tiểu học & THCS :: 19:29
+ry5HsxEiqok :: Bài 2 - Tri thức Ngữ Văn: Thể thơ song thất lục bát | Ngữ Văn 9 Kết nối tri thức chương trình mới :: Luyện thi cùng cô Thu :: 42:03
 
-## van-8-1-item-004 | Ngữ văn 8 | Thực hành tiếng Việt | nội dung: Nhận biết được biệt ngữ xã hội và giải thích được nghĩa của nó trong câu. Em nhắn cho bạn: "Sáng nay tớ trúng tủ!" Bạn hiểu ngay. Bà em đọc được lại hỏi: "Tủ nào rơi vào cháu?" Từ "trúng tủ" quen với học sinh nhưng lạ với người ngoài 
-O6vCHEGPHAQ :: Bài giảng: Thực hành tiếng Việt:  BIỆT NGỮ XÃ HỘI - Ngữ văn 8 - Sách kết nối tri thức với cuộc sống :: Cô Nguyễn Loan - Dạy học Ngữ Văn :: 20:17
-xzR6u656Tm4 :: Biệt ngữ xã hội- Ngữ văn 8 :: VĂN HỌC VÀ ĐỜI SỐNG :: 23:20
-ZWYOJOcV_cY :: BÀI 1- BIỆT NGỮ XÃ HỘI, Thực hành tiếng Việt- Ngữ văn 8, tập 1- trang 16-17 :: Cô Ngọc Hà :: 17:57
-7ClWLrG7M1s :: 2026 2027 Ngữ văn Khối 8 Tiết 4 Thực hành tiếng Việt Biệt ngữ xã hội :: Hoa Thiều Thị :: 9:06
-wbsoRoOfSQ8 :: Biện pháp tu từ đảo ngữ | Ngữ văn 8 - CHƯƠNG TRÌNH MỚI (DỄ HIỂU NHẤT) :: VietJack THPT Official :: 14:09
-3HhdZ6ScNCg :: BIỆT NGỮ XÃ HỘI | Ngữ Văn 8 | Khái Niệm, Ví Dụ & Bài Tập Dễ Hiểu | Cô Tú Dạy Văn :: Cô Tú Dạy Văn - LeTu :: 11:25
-QR_EZ5c2JFs :: BIỆT NGỮ XÃ HỘI | Thực Hành Tiếng Việt | Ngữ Văn 8 [Tập 1] KẾT NỐI TRI THỨC :: Học Bạn Ơi :: 11:01
-hD2XtN4DF-c :: Từ ngữ địa phương, biệt ngữ xã hội - Ngữ văn 8 - Cô Phạm Lan Anh (DỄ HIỂU NHẤT) :: VietJack Tiểu học & THCS :: 21:58
-8wO-foJPRi4 :: Giảng bài 1: Biệt ngữ xã hội | Bài giảng ngữ văn 8 kết nối tri thức :: Tech12h - Kênh học tập tốt nhất :: 5:12
-
-## van-8-1-item-006 | Ngữ văn 8 | Thực hành tiếng Việt | nội dung: Nhận biết được từ ngữ địa phương và tìm được từ toàn dân tương ứng. Bạn mới chuyển từ Nghệ An tới lớp em và hỏi: "Đi mô rứa?" Cả lớp ngơ ngác. Bạn chỉ hỏi "Đi đâu thế?" thôi. "Mô" và "rứa" là từ ngữ địa phương.
-5Zl_-jUyeP0 :: TỪ NGỮ Toàn Dân, Địa Phương & Biệt Ngữ Xã Hội | Thực Hành Tiếng Việt | Ngữ Văn 8 [Tập 2] CÁNH DIỀU :: Học Bạn Ơi :: 8:18
-DvElCA9ot9w :: 2026 2027 Ngữ văn Khối 8 Tiết 7 Thực hành tiếng Việt Từ ngữ địa phương :: Hoa Thiều Thị :: 6:54
-hD2XtN4DF-c :: Từ ngữ địa phương, biệt ngữ xã hội - Ngữ văn 8 - Cô Phạm Lan Anh (DỄ HIỂU NHẤT) :: VietJack Tiểu học & THCS :: 21:58
-IKqQHS54eMg :: Soạn Văn 8: Từ ngữ địa phương và biệt ngữ xã hội (Ngắn gọn nhất) :: HỌC LÀ GIỎI :: 10:16
-gWBX8hqz7Vk :: Bài giảng: Thực hành tiếng Việt: Từ địa phương -  Ngữ Văn 8 - Kết nối tri thức với cuộc sống :: Cô Nguyễn Loan - Dạy học Ngữ Văn :: 25:26
-yIW6GkldKxM :: Soạn văn 8 Thực hành tiếng Việt trang 24 - Kết nối tri thức (MỚI) :: VietJack THPT Official :: 10:56
-RgpVa7eR_3c :: Thực hành tiếng Việt: Từ ngữ địa phương | Ngữ Văn 8 | Bộ KNTTVCS | GV: Nguyễn Thị Hồng Lan :: Tuyensinh247 - Học trực tuyến :: 22:47
-WVVxzjg-Yg0 :: Bài giảng từ ngữ địa phương Ngữ văn 7 sách kết nối :: Kim Oanh - Học Văn - Văn Học :: 10:30
-dwwrpESqOoU :: THỰC HÀNH TIẾNG VIỆT | TỪ NGỮ ĐỊA PHƯƠNG | Ngữ văn 8 – Hiểu nhanh, làm bài dễ dàng :: Cô Tú Dạy Văn - LeTu :: 12:47
-
-## van-8-1-item-018 | Ngữ văn 8 | Thực hành tiếng Việt | nội dung: Nhận biết và hiểu tác dụng của từ ngữ, hình ảnh mang tính cổ điển và hiện đại trong thơ ca. Khi em đọc một bài thơ Đường luật như Thu điếu của Nguyễn Khuyến, em sẽ thấy sự kết hợp thú vị giữa yếu tố cổ điển và hiện đại. Yếu tố cổ điển là những thi liệu
-DJ7WM9samhE :: NGỮ VĂN 9 | CHỮA ĐỀ ÔN THI MÔN NGỮ VĂN CUỐI HỌC KÌ I  - ĐỀ SỐ 02 :: Học Là Đỗ :: 1:09:19
-Wp9t4LoJSZw :: BÀI GIẢNG | KĨ NĂNG CHUNG LÀM PHẦN ĐỌC HIỂU :: Học Văn Cô Sương Mai :: 33:15
-_OWaIbVHenY :: Tự học Văn - PHÂN TÍCH THƠ nhờ kiến thức Tiếng Việt cơ bản - 19 phút lấy gốc nghị luận văn học :: Triệu Nguyễn Huyền Trang :: 19:23
-H0PJ-5gHYF8 :: NHỮNG LƯU Ý KHI ĐỌC HIỂU VỀ THƠ 🤞 | Học văn cô Sương Mai :: Học Văn Cô Sương Mai :: 19:09
-ApLtJ8N7XBE :: Văn 8 Đặc điểm thơ Thất ngôn bát cú và Thất ngôn tứ tuyệt luật Đường :: Lê Hoàng Phi Yến :: 8:22
-PzHV7V_1Hsk :: NGỮ VĂN 9 | CHỮA ĐỀ ÔN THI MÔN NGỮ VĂN CUỐI HỌC KÌ I  - ĐỀ SỐ 01 :: Học Là Đỗ :: 1:01:24
-CMiY6kPiCe0 :: Từ tượng hình, từ tượng thanh | Ngữ văn 8 - CHƯƠNG TRÌNH MỚI (DỄ HIỂU NHẤT) :: VietJack THPT Official :: 11:25
-WqYFbwAIR5c :: CÁCH TRẢ LỜI CÁC DẠNG CÂU HỎI PHỔ BIẾN PHẦN ĐỌC HIỂU | ĐỌC HIỂU THPTQG :: Học Văn Cô Sương Mai :: 23:16
-wnQBZi2QJuM :: CÁCH PHÂN TÍCH MỌI TÁC PHẨM - NGỮ VĂN CHƯƠNG TRÌNH MỚI :: Thanh Tâm :: 20:55
+## van-9-2-item-065 | Ngữ văn 9 | Thách thức thứ hai
+Wc6AsGzqMBM :: Tự tình (Bài 2) | Ngữ văn 9 - Kết nối tri thức - Cô San (HAY NHẤT) :: VietJack Tiểu học & THCS :: 19:29
+ry5HsxEiqok :: Bài 2 - Tri thức Ngữ Văn: Thể thơ song thất lục bát | Ngữ Văn 9 Kết nối tri thức chương trình mới :: Luyện thi cùng cô Thu :: 42:03
+Hvqm3_5jTgk :: Ôn tập học kì 2 - Ngữ văn 9 - Kết nối tri thức (DỄ HIỂU NHẤT) :: VietJack Tiểu học & THCS :: 23:45
+cGKkEnxOLeU :: Lơ xít | Ngữ văn 9 - Kết nối tri thức - Cô San (HAY NHẤT) :: VietJack Tiểu học & THCS :: 33:46
+OrmpoE5frTs :: Ba chàng sinh viên | Ngữ văn 9 - Kết nối tri thức - Cô Trương San (HAY NHẤT) :: VietJack Tiểu học & THCS :: 39:12
+ZFQlZ0hWC2o :: Tiếng việt | Ngữ văn 9 - Kết nối tri thức (HAY NHẤT) :: VietJack Tiểu học & THCS :: 45:50
+49s4WYYyGUc :: Bài hát đồng sáu xu | Ngữ văn 9 - Kết nối tri thức - Cô Trương San (HAY NHẤT) :: VietJack Tiểu học & THCS :: 32:43
+WyVhd92z8Mc :: Bài giảng: Rô-mê-ô và Giu-li-et -  Ngữ văn 9 tập 1 sách kết nối tri thức với cuộc sống. :: Cô Nguyễn Loan - Dạy học Ngữ Văn :: 28:26
+SHXK-4Cxiyw :: Ngày xưa | Ngữ văn 9 - Kết nối tri thức - Cô Trương San (HAY NHẤT) :: VietJack Tiểu học & THCS :: 20:54

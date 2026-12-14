@@ -23,9 +23,23 @@ Trong *Mây và sóng*, em bé kể cho mẹ nghe những lời rủ đi chơi v
 
 Khi đọc thơ có yếu tố tự sự và miêu tả, hãy tách câu hỏi “Việc gì đã diễn ra?” khỏi câu hỏi “Cảnh vật có đặc điểm gì?”. Sau đó, thử nói xem lời kể và hình ảnh cùng gợi tình cảm nào.
 
+**Yếu tố tự sự và miêu tả trong thơ**
+- Tự sự là kể việc: có nhân vật, sự việc nối tiếp nhau. Miêu tả là tả người, cảnh, vật bằng các chi tiết cụ thể.
+- Cách nhận biết: dòng thơ trả lời "Chuyện gì xảy ra?" là tự sự; dòng trả lời "Trông thế nào, nghe thế nào?" là miêu tả.
+- Tác dụng: bài thơ có chuyện và hình ảnh nên cảm xúc có chỗ dựa, người đọc dễ hình dung và gần gũi hơn.
+
+**Tính biểu cảm của văn bản văn học** là khả năng gợi cảm xúc, tình cảm cho người đọc. Nhận biết qua từ ngữ chỉ cảm xúc (thương, nhớ), câu cảm thán, hình ảnh gợi cảm như so sánh, ẩn dụ và giọng điệu. Ví dụ ca dao: "Công cha như núi Thái Sơn, nghĩa mẹ như nước trong nguồn chảy ra". Phép so sánh khiến lòng biết ơn thêm sâu sắc.
+
 ## Ví dụ
 
 **Thử đọc một hình ảnh tự viết.** “Bố về khi phố lên đèn, vai áo còn sẫm nước mưa.” Việc bố trở về là phần kể. Màu áo sẫm là chi tiết tả. Từ đó, người đọc có thể cảm nhận nỗi thương bố vất vả trên đường về.
+
+**Ví dụ 2.** Phân tích hai dòng thơ lục bát tự đặt:
+Mẹ ngồi vá áo bên đèn
+Gió lùa khe cửa, tay mềm khẽ run
+Bước 1. Dòng đầu kể việc mẹ vá áo: yếu tố tự sự.
+Bước 2. Dòng sau tả gió lùa, bàn tay run khẽ: yếu tố miêu tả.
+Bước 3. Cả hai gợi nỗi thương mẹ vất vả: tính biểu cảm.
 
 ## Dễ nhầm
 
@@ -71,3 +85,18 @@ D. Giải thích cảm xúc gợi ra
 Đáp án: D
 Giải thích: Mục đích là hiểu tình cảm qua chi tiết.
 
+5. Dòng thơ nào chủ yếu thuộc yếu tố tự sự?
+A. Tay mềm khẽ run
+B. Gió lùa khe cửa lạnh
+C. Mẹ ngồi vá áo bên đèn
+D. Đèn vàng hắt lên vách
+Đáp án: C
+Giải thích: Dòng này kể một việc đang diễn ra (mẹ vá áo). Các dòng còn lại tả cảnh và chi tiết.
+
+6. Điều nào giúp nhận ra tính biểu cảm của một văn bản văn học?
+A. Số trang của văn bản
+B. Từ ngữ, hình ảnh gợi cảm xúc
+C. Tên nhà xuất bản
+D. Số dòng trong mỗi khổ
+Đáp án: B
+Giải thích: Tính biểu cảm thể hiện ở từ ngữ, hình ảnh, giọng điệu gợi tình cảm cho người đọc.

@@ -1,0 +1,12 @@
+sudia-6-1-lich-su-lesson-5 | DBCADA |
+sudia-6-1-lich-su-lesson-6 | CDABBC |
+sudia-6-1-lich-su-lesson-9 | ACDBBC | "206 TCN: nhà Hán thành lập, đến năm 220 thì sụp đổ (khoảng 426 năm...)" -> khoảng 425 năm (206 TCN đến 220 SCN, không có năm 0)
+sudia-6-1-dia-li-lesson-1 | ACBDBB |
+sudia-6-1-dia-li-lesson-2 | BDCAAD |
+sudia-6-1-dia-li-lesson-3 | BABBBD |
+sudia-6-1-dia-li-lesson-4 | BBBCBA |
+sudia-6-1-dia-li-lesson-5 | ACBCDB |
+sudia-6-1-dia-li-lesson-6 | BCABBB |
+sudia-6-1-dia-li-lesson-7 | BBACCA |
+sudia-6-1-dia-li-lesson-9 | ACCBDC | "Tổ kiến thường có cửa quay về hướng nam hoặc đông nam; rêu mọc phía tây hoặc bắc" là mẹo dân gian không đáng tin để định hướng -> bỏ hoặc ghi rõ chỉ là dấu hiệu tham khảo, không chắc chắn (Câu 4 dựa vào ý này nên nên đổi câu)
+sudia-6-1-dia-li-lesson-10 | BCADDA |

@@ -42,6 +42,10 @@ Giờ ra chơi, một bạn kể hàng cây trước cổng trường sắp bị
 - Người nghe nêu điều mình đồng ý, hỏi chỗ chưa rõ, góp ý với thái độ tôn trọng.
 - Người nói cảm ơn, trả lời đúng câu hỏi, nhận điều hợp lí, giải thích điều còn khác ý.
 
+**Nghe và tóm tắt ý chính của người khác.** Khi nghe: tập trung, ghi từ khoá và ý chính theo gạch đầu dòng, đánh dấu chỗ chưa rõ để hỏi. Sau khi nghe: sắp xếp ghi chú, tóm tắt bằng 3 đến 4 câu: vấn đề, ý kiến, lí lẽ chính, đề nghị.
+
+**Phiếu nghe:** Người nói | Vấn đề | Ý chính 1, 2, 3 | Điều chưa rõ | Em đồng ý hay không, vì sao.
+
 ## Ví dụ
 **Ví dụ 1.** Đoạn mở đầu bài nói về việc bắt chim non.
 "Chào cô và các bạn. Tuần trước, mình thấy hai bạn nhỏ trèo cây lấy tổ chim về nuôi. Hai hôm sau, chim chết. Vì thế hôm nay mình muốn trao đổi với các bạn: chúng ta nên làm gì để những con vật nhỏ quanh mình được yên ổn?"
@@ -51,6 +55,8 @@ Nhận xét: người nói kể việc có thật, nêu rõ vấn đề và gợ
 Bạn hỏi: "Nếu em bé chỉ tò mò thì có đáng trách không?"
 Đáp: "Cảm ơn bạn. Mình đồng ý là các em không có ý xấu. Vì vậy mình nghĩ nên giải thích nhẹ nhàng, thay vì mắng."
 Nhận xét: người nói ghi nhận ý đúng rồi mới bổ sung ý của mình.
+
+**Ví dụ 3.** Tóm tắt bài nói ở ví dụ 1. Ghi chép: hai bạn bắt tổ chim; chim chết; nên làm gì cho vật nhỏ được yên. Tóm tắt: Bạn kể việc hai em nhỏ lấy tổ chim về nuôi khiến chim chết, rồi đề nghị cả lớp cùng bàn cách bảo vệ những con vật nhỏ quanh mình.
 
 ## Dễ nhầm
 - Viết cả bài rồi cúi đọc. Người nghe sẽ khó theo dõi và nhanh chán.
@@ -93,3 +99,19 @@ C. Bạn nói nhỏ như thế thì lần sau đừng lên nói nữa.
 D. Mình không đồng ý, chỉ vậy thôi, bạn nói tiếp đi.
 Đáp án: B
 Giải thích: Câu này nêu điều hay, đồng thời hỏi cụ thể để cuộc trao đổi đi tiếp.
+
+5. Khi nghe bạn trình bày, nên ghi chép thế nào?
+A. Chép hết từng chữ
+B. Ghi từ khoá và ý chính, đánh dấu chỗ chưa rõ
+C. Không ghi gì
+D. Chỉ ghi lỗi nói sai
+Đáp án: B
+Giải thích: Ghi từ khoá và ý chính giúp tóm tắt dễ mà vẫn theo kịp lời nói.
+
+6. Bản tóm tắt ý chính cần đạt điều gì?
+A. Chỉ nêu cảm xúc của người nghe
+B. Dài hơn bài nói
+C. Thêm nhiều ý em nghĩ ra
+D. Ngắn gọn, đúng ý người nói, không thêm ý riêng
+Đáp án: D
+Giải thích: Tóm tắt phải ngắn, đủ ý chính và đúng ý người nói.

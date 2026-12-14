@@ -37,6 +37,8 @@ Mỗi con làm theo thói quen của mình và không bàn với hai con kia.
 
 **Ý nghĩa.** Làm việc chung mà không cùng mục tiêu, không bàn bạc thì công sức của người này triệt tiêu công sức của người kia. Chăm chỉ thôi chưa đủ, cần có sự thống nhất và phối hợp.
 
+**Kể truyện cười và nói dí dỏm.** Chọn truyện ngắn, có chỗ bất ngờ. Kể theo trình tự: giới thiệu tình huống, diễn biến, mấu chốt gây cười ở cuối. Kể chậm, ngắt đúng chỗ, thay đổi giọng; người kể tránh cười trước. Cách nói dí dỏm: nói quá, chơi chữ, đặt hai ý trái ngược. Khi nghe: chú ý, cười đúng lúc, không chê bai, không cười nhạo người khác.
+
 ## Ví dụ
 **Ví dụ 1.** Chứng minh xe không đi không phải vì nặng.
 Bước 1. Tìm chi tiết: hàng không quá sức của ba con vật, cả ba đều kéo hết sức.
@@ -47,6 +49,9 @@ Bước 3. Kết luận: thất bại do thiếu phối hợp, không do thiếu
 Bước 1. Cả nhóm thống nhất sản phẩm cuối cùng, vẽ phác ra giấy.
 Bước 2. Chia việc theo sở trường của từng bạn, việc này khớp với việc kia.
 Bước 3. Cứ 15 phút dừng lại kiểm tra xem mọi người còn đi cùng hướng không.
+
+**Ví dụ 3.** Truyện tự đặt: Cô hỏi: "Em có 5 cái kẹo, bạn xin 2 cái, em còn mấy cái?" Nam đáp: "Dạ, còn 5 ạ." Cô ngạc nhiên. Nam giải thích: "Vì em không cho bạn."
+Mấu chốt gây cười là câu trả lời bất ngờ, hợp lí theo cách nghĩ của Nam. Người kể nên ngắt một nhịp trước câu cuối.
 
 ## Dễ nhầm
 - Cho rằng ba con vật lười. Chúng đều rất cố gắng, chỉ là kéo khác hướng.
@@ -89,3 +94,19 @@ C. Để mỗi bạn đá theo ý thích của mình
 D. Đổi đội trưởng sau mỗi lần thua
 Đáp án: B
 Giải thích: Đội có sức nhưng thiếu phối hợp, giống ba con vật kéo xe. Thống nhất cách chơi thì sức của từng bạn mới cộng lại được.
+
+5. Mấu chốt gây cười trong truyện cười thường ở đâu?
+A. Ở số dòng
+B. Ở nhan đề
+C. Ở tên tác giả
+D. Cuối truyện, qua chi tiết bất ngờ
+Đáp án: D
+Giải thích: Truyện cười thường dồn tiếng cười vào chỗ bất ngờ ở cuối.
+
+6. Khi nghe bạn kể truyện cười, thái độ nào đúng?
+A. Ngắt lời bạn
+B. Chú ý, cười đúng lúc, không chê bai
+C. Cười nhạo người trong truyện
+D. Nói chuyện riêng
+Đáp án: B
+Giải thích: Lắng nghe và tôn trọng người kể là thái độ đúng.

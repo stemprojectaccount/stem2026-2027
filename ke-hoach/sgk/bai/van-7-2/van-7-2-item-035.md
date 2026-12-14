@@ -22,11 +22,30 @@ Khi em đọc sách hay viết văn, em có thấy các câu liên kết chặt 
 - Tác dụng: Giúp người đọc dễ dàng theo dõi mạch suy nghĩ của người viết, làm cho đoạn văn thêm mạch lạc và gắn kết chặt chẽ.
 - Phân loại phổ biến: Các từ biểu thị quan hệ bổ sung như thêm vào, bên cạnh đó, ngoài ra. Các từ biểu thị quan hệ tương phản như nhưng, tuy nhiên, mặt khác. Các từ biểu thị quan hệ kết quả như do đó, vì vậy, kết quả là.
 
+**Phép liên kết.** Các câu nối với nhau bằng:
+- Phép lặp: lặp từ ngữ ở câu trước. *Em có một chiếc cặp cũ. Chiếc cặp ấy theo em ba năm.*
+- Phép thế: dùng từ thay thế. *Lan thích đọc sách. Cô bé đọc mỗi tối.*
+- Phép nối: dùng từ nối. *Trời mưa to. Vì vậy, buổi lễ hoãn lại.*
+**Mạch lạc** là sự thống nhất về ý (cùng chủ đề) và sắp xếp ý theo trình tự hợp lí giữa các câu, đoạn. Có từ nối mà ý lan man thì chưa mạch lạc.
+
+**Phân biệt các kiểu văn bản**
+| Kiểu | Mục đích | Dấu hiệu |
+|---|---|---|
+| Tự sự | Kể sự việc | Nhân vật, diễn biến |
+| Biểu cảm | Bộc lộ cảm xúc | Từ ngữ cảm xúc, câu cảm thán |
+| Nghị luận | Thuyết phục | Ý kiến, lí lẽ, bằng chứng |
+| Thông tin | Cung cấp tri thức | Số liệu, đề mục |
+| Tóm tắt | Thuật lại ngắn ý chính | Ngắn, đúng ý bản gốc |
+| Tường trình | Báo cáo sự việc đã xảy ra | Thời gian, địa điểm, diễn biến, người liên quan |
+
 ## Ví dụ
 **Ví dụ 1.** Xác định từ nối trong câu sau. Em chăm chỉ học tập, vì vậy kết quả thi rất tốt.
 Bước 1. Đọc kỹ câu văn để tìm các từ ngữ có vai trò liên kết.
 Bước 2. Nhận diện từ vì vậy đứng giữa hai vế câu.
 Bước 3. Kết luận từ vì vậy là từ nối biểu thị quan hệ kết quả.
+
+**Ví dụ 2.** Nhận biết phép liên kết: "Nam làm vỡ lọ hoa. Cậu ấy vội xin lỗi cô giáo."
+Từ *Cậu ấy* thay cho *Nam* nên đó là phép thế.
 
 ## Dễ nhầm
 - Nhầm lẫn giữa từ nối với các từ loại khác như quan hệ từ đơn thuần vì từ nối thường có phạm vi liên kết rộng hơn ở mức độ câu hoặc đoạn văn.
@@ -67,3 +86,19 @@ C. Làm cho mạch văn thêm mạch lạc, logic và gắn kết chặt chẽ.
 D. Giúp trang trí văn bản trở nên sinh động và bắt mắt hơn nhiều.
 Đáp án: C
 Giải thích: Từ nối giúp liên kết các ý tưởng, làm cho mạch văn thêm mạch lạc, logic và dễ hiểu.
+
+5. Trong "Em có một chiếc cặp cũ. Chiếc cặp ấy theo em ba năm", phép liên kết là gì?
+A. Không có liên kết
+B. Phép thế
+C. Phép nối
+D. Phép lặp
+Đáp án: D
+Giải thích: Cụm "chiếc cặp" được lặp lại ở câu sau.
+
+6. Tường trình khác tóm tắt ở điểm nào?
+A. Thuật lại ngắn ý chính của một văn bản gốc
+B. Báo cáo sự việc đã xảy ra, nêu thời gian, địa điểm, diễn biến
+C. Bộc lộ cảm xúc cá nhân
+D. Kể chuyện tưởng tượng
+Đáp án: B
+Giải thích: Tường trình dùng để trình bày sự việc cho người có trách nhiệm biết, còn tóm tắt thuật lại ngắn văn bản gốc.

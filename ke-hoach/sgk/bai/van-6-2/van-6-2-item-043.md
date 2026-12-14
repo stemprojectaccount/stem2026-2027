@@ -20,6 +20,19 @@ Văn bản Tiếng cười không muốn nghe kể về một câu chuyện gầ
 - Nhân vật và sự việc: Xoay quanh tình huống cười cợt, trêu chọc nhau ở lớp học.
 - Bài học: Sự thấu hiểu và lòng nhân ái trong tình bạn.
 
+**Danh mục đọc mở rộng văn bản nghị luận (gợi ý, tác phẩm có thật; đọc theo sức)**
+- *Tinh thần yêu nước của nhân dân ta* (Hồ Chí Minh)
+- *Đức tính giản dị của Bác Hồ* (Phạm Văn Đồng)
+- *Ý nghĩa văn chương* (Hoài Thanh)
+- *Sự giàu đẹp của tiếng Việt* (Đặng Thai Mai)
+- *Lời kêu gọi toàn quốc kháng chiến* (Hồ Chí Minh)
+- *Tuyên ngôn Độc lập* (Hồ Chí Minh)
+- *Chống nạn thất học* (Hồ Chí Minh)
+- *Hiền tài là nguyên khí của quốc gia* (Thân Nhân Trung)
+- *Bàn về đọc sách* (Chu Quang Tiềm, bản dịch)
+
+**Phiếu đọc nghị luận.** Ghi: tên văn bản, tác giả; vấn đề bàn tới; ý kiến chính; một lí lẽ và một bằng chứng; em đồng tình không, vì sao; điều em rút ra.
+
 ## Ví dụ
 **Ví dụ 1.** Em thấy một bạn trong lớp có giọng nói khác lạ và có bạn khác đang bắt chước để trêu chọc.
 Bước 1. Nhận ra hành động đó làm bạn buồn và tổn thương.
@@ -64,3 +77,19 @@ C. Phải luôn luôn nghe theo lời người lớn trong mọi hoàn cảnh
 D. Cần chăm chỉ rèn luyện sức khỏe mỗi sáng sớm
 Đáp án: B
 Giải thích: Tác phẩm gửi gắm thông điệp sâu sắc về sự thấu hiểu, yêu thương và cẩn trọng trong lời nói để không làm tổn thương bạn bè.
+
+5. Phiếu đọc nghị luận cần ghi mục nào để nắm nội dung chính?
+A. Số chữ trong bài
+B. Tên cửa hàng bán sách
+C. Vấn đề bàn tới và ý kiến chính của tác giả
+D. Màu bìa sách
+Đáp án: C
+Giải thích: Hai mục này cho biết văn bản nói về điều gì và tác giả muốn thuyết phục điều gì.
+
+6. Văn bản nào dưới đây là văn bản nghị luận của Hồ Chí Minh?
+A. Dế Mèn phiêu lưu kí
+B. Tinh thần yêu nước của nhân dân ta
+C. Hoàng tử bé
+D. Cô bé bán diêm
+Đáp án: B
+Giải thích: Tinh thần yêu nước của nhân dân ta là bài nghị luận của Hồ Chí Minh. Ba tác phẩm còn lại là truyện.

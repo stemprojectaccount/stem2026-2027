@@ -1,7 +1,6 @@
 ---
 id: sudia-6-1-dia-li-lesson-12
 title: Núi lửa và động đất
-checked: yes
 nguon: gemini
 timanh: active volcano; seismograph station
 images:

@@ -26,9 +26,20 @@ Khi đọc *Xem người ta kìa!*, hãy theo dõi cách người viết nghĩ l
 
 Để đọc một bài nghị luận, hãy đặt ba câu hỏi. Người viết muốn ta đồng tình với điều gì? Đó là ý kiến. Vì sao người viết nghĩ như vậy? Câu trả lời cho ta lí lẽ. Người viết đưa việc gì ra để làm sáng tỏ lời giải thích? Đó là bằng chứng.
 
+**Đặc điểm văn bản nghị luận.** Văn bản nghị luận được viết để thuyết phục người đọc về một vấn đề. Đặc điểm: có ý kiến rõ ràng; có lí lẽ giải thích; có bằng chứng xác thực; bố cục mở, thân, kết; lời lẽ chính xác, mạch lạc.
+- **Nghị luận xã hội** bàn về hiện tượng, vấn đề đời sống (học tập, ứng xử, môi trường).
+- **Nghị luận văn học** bàn về tác phẩm, nhân vật, nhà văn.
+
+**Mối liên hệ ý kiến – lí lẽ – bằng chứng.** Ý kiến là điều cần thuyết phục. Lí lẽ giải thích vì sao ý kiến đúng. Bằng chứng làm sáng tỏ lí lẽ. Ba phần phải khớp nhau: bằng chứng không phù hợp thì lí lẽ yếu, lí lẽ yếu thì ý kiến khó tin.
+
 ## Ví dụ
 
 **Thử lập luận về phân công nhóm.** Em đề nghị để các thành viên chọn việc theo sở trường. Khi được làm điều mình thành thạo, mỗi bạn có thể đóng góp nhiều hơn. Chẳng hạn, trong tình huống đầu bài, một bạn có thể dẫn chuyện còn bạn vẽ minh họa. Hai phần bổ sung cho nhau trong buổi giới thiệu sách.
+
+**Ví dụ 2.** Phân tích đoạn tự đặt: "Em nên đọc sách mỗi ngày. Sách giúp ta mở rộng hiểu biết. Chẳng hạn, đọc truyện cổ tích, em biết thêm nhiều phong tục xưa."
+Bước 1. Ý kiến: nên đọc sách mỗi ngày.
+Bước 2. Lí lẽ: sách giúp mở rộng hiểu biết.
+Bước 3. Bằng chứng: đọc truyện cổ tích biết thêm phong tục xưa. Bằng chứng minh hoạ đúng lí lẽ nên đoạn chặt chẽ.
 
 ## Dễ nhầm
 
@@ -74,3 +85,18 @@ D. Bỏ qua ý kiến thiểu số
 Đáp án: B
 Giải thích: Lắng nghe tạo cơ hội để bạn giải thích.
 
+5. Bằng chứng trong bài nghị luận có vai trò gì?
+A. Thay cho ý kiến
+B. Làm sáng tỏ lí lẽ
+C. Tả cảnh thiên nhiên
+D. Giới thiệu tên tác giả
+Đáp án: B
+Giải thích: Bằng chứng là sự việc, ví dụ thật để làm rõ lí lẽ.
+
+6. Văn bản bàn về nhân vật Dế Mèn trong truyện thuộc loại nghị luận nào?
+A. Văn bản tự sự
+B. Nghị luận xã hội
+C. Văn bản thông tin
+D. Nghị luận văn học
+Đáp án: D
+Giải thích: Bàn về nhân vật trong tác phẩm là nghị luận văn học.

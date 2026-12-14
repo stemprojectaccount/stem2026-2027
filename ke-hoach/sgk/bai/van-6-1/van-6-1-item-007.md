@@ -39,7 +39,7 @@ Giờ ra chơi, mấy bạn giấu cặp của một bạn nhỏ con rồi cư�
 **Ý nghĩa.** Bắt nạt làm tổn thương người khác và dễ lây lan thành thói quen xấu. Mỗi người cần tôn trọng, yêu thương và lên tiếng bảo vệ người yếu hơn.
 
 **Nhan đề, dòng, khổ, vần, nhịp**
-- Nhan đề là tên bài, gợi vấn đề chính. *Bắt nạt* nêu ngay điều bài thơ bàn tới.
+- Nhan đề là tên bài, gợi vấn đề chính. *Bắt nạt* nêu ngay điều bài thơ bàn.
 - Dòng thơ là mỗi hàng chữ. Khổ thơ là nhóm dòng, cách khổ khác bằng một dòng trống. Thơ năm chữ có năm tiếng mỗi dòng, thường ngắt nhịp 2/3.
 - Vần là những tiếng cuối dòng hiệp âm với nhau (như con – non), giúp bài thơ dễ thuộc.
 
@@ -63,7 +63,7 @@ Bước 3. Báo ngay thầy cô, cha mẹ hoặc gọi 111, tổng đài quốc 
 Đừng giấu cặp bạn nữa
 Bạn buồn như chim non
 Lạc giữa ngày mưa gió
-Nhịp 2/3, vần chân con – non. Cụm *đừng* lặp hai lần là lời nhắc dứt khoát. Hình ảnh so sánh chim non lạc mưa gió gợi một bạn nhỏ bé, cô đơn, đáng thương.
+Nhịp 2/3, vần chân con – non. *Đừng* lặp hai lần là lời nhắc dứt khoát. Hình ảnh so sánh chim non lạc mưa gió gợi một bạn nhỏ bé, cô đơn.
 
 ## Dễ nhầm
 - Nghĩ rằng bắt nạt phải là đánh nhau. Đặt biệt danh xấu, cô lập bạn, nói xấu trên mạng cũng là bắt nạt.

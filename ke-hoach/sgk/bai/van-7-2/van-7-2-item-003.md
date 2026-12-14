@@ -35,6 +35,8 @@ Cuối cùng không ai đến mua. Gỗ hỏng, vốn mất. Anh hiểu ra thì 
 
 **Ý nghĩa.** Truyện phê phán người thiếu chủ kiến, ai nói gì cũng theo. Truyện không khuyên ta bỏ ngoài tai mọi lời góp ý, mà khuyên biết suy xét trước khi làm theo. Từ truyện này, dân gian có thành ngữ "đẽo cày giữa đường" để chỉ người hay thay đổi theo ý người khác, rốt cuộc hỏng việc.
 
+**Nêu quan điểm riêng về thái độ của tác giả dân gian.** Ba bước: (1) nói rõ em đồng tình, không đồng tình hay đồng tình một phần; (2) nêu lí do dựa vào chi tiết trong truyện; (3) nối với trải nghiệm của em.
+
 ## Ví dụ
 **Ví dụ 1.** Vì sao không nên đổ hết lỗi cho người qua đường?
 Bước 1. Người qua đường chỉ nói ý của họ, có người nói theo kinh nghiệm riêng, có người nói cho vui.
@@ -45,6 +47,8 @@ Bước 3. Kết luận: lỗi chính là anh không tự suy xét và không ki
 Bước 1. Ghi lại mọi ý kiến, hỏi lí do của từng ý.
 Bước 2. So với mục tiêu: thời gian tập, số người, trang phục.
 Bước 3. Chọn một phương án và giữ đến cùng, chỉ sửa khi có lí do rõ.
+
+**Ví dụ 3.** Em đồng tình với thái độ phê phán của truyện, vì anh thợ đổi cách làm ba lần mà không tìm hiểu người mua cần gì. Nhưng em không đồng tình nếu hiểu là không nên nghe ai: khi làm bài nhóm, em vẫn nghe ý kiến của bạn rồi mới chọn cách hợp lí.
 
 ## Dễ nhầm
 - Cho rằng truyện khuyên không nghe ai cả. Truyện chỉ phê phán việc nghe mà không suy xét.
@@ -87,3 +91,19 @@ C. Chi đổi đề tài thuyết trình năm lần theo lời từng bạn nên
 D. Dũng làm xong bài từ sớm nên có thời gian giúp bạn
 Đáp án: C
 Giải thích: Chi không có chủ kiến, ai nói gì cũng theo nên hỏng việc, đúng nghĩa của thành ngữ.
+
+5. Khi nêu quan điểm về thái độ của tác giả, câu nào có lí do rõ ràng?
+A. Em không biết
+B. Em thấy hay
+C. Em đồng tình vì anh thợ ba lần đổi ý mà không suy xét
+D. Truyện này ngắn
+Đáp án: C
+Giải thích: Câu A nêu quan điểm và dẫn chi tiết trong truyện làm lí do.
+
+6. Đồng tình một phần nghĩa là gì?
+A. Không đưa ý kiến
+B. Đồng ý với mọi điều
+C. Phản đối mọi điều
+D. Chấp nhận một ý của tác giả nhưng không tán thành hoàn toàn mọi ý
+Đáp án: D
+Giải thích: Em đồng ý với phần hợp lí và nêu rõ phần em chưa đồng ý cùng lí do.

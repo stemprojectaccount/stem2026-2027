@@ -42,6 +42,16 @@ Mẹ cho hai chị em một gói kẹo, dặn tự chia. Nếu một người v�
 
 **Ý nghĩa.** Truyện khuyên sống chăm chỉ, biết đủ, coi trọng tình anh em. Lòng tham có thể làm người ta mất hết.
 
+**So sánh người em với Thạch Sanh.** Chọn tiêu chí rồi lập bảng.
+
+| | Người em (Cây khế) | Thạch Sanh |
+|---|---|---|
+| Hoàn cảnh | Bị anh chiếm gia tài | Mồ côi, sống dưới gốc đa |
+| Phẩm chất | Hiền lành, biết đủ | Thật thà, dũng cảm |
+| Người giúp | Chim thần | Thiên thần, đàn thần, niêu cơm thần |
+| Kết cục | Sống no đủ | Cưới công chúa, lên ngôi |
+Giống: đều hiền lành, chịu thiệt, được giúp đỡ và có kết cục tốt.
+
 ## Ví dụ
 **Ví dụ 1.** Chiếc túi nói lên điều gì về mỗi người?
 Bước 1. Cùng một lời dặn: may túi ba gang.
@@ -92,3 +102,19 @@ C. Người em xin chim thần trừng phạt anh mình
 D. Anh ta tự nhảy xuống biển để tìm thêm ngọc
 Đáp án: B
 Giải thích: Vàng bạc nhồi đầy túi, đầy người làm chim đuối sức, người anh rơi xuống. Đó là hậu quả của lòng tham.
+
+5. Điểm giống nhau giữa người em trong Cây khế và Thạch Sanh là gì?
+A. Đều tham lam như người anh
+B. Đều là vua từ đầu truyện
+C. Đều có hoàn cảnh giàu có
+D. Đều hiền lành, chịu thiệt và cuối cùng được hạnh phúc
+Đáp án: D
+Giải thích: Cả hai đều tốt bụng, gặp khó khăn, được giúp đỡ và có kết cục tốt.
+
+6. Điểm khác nhau nổi bật giữa hai nhân vật là gì?
+A. Người em dũng cảm đánh quái vật, Thạch Sanh biết đủ
+B. Người em nổi bật ở sự biết đủ, Thạch Sanh nổi bật ở sự dũng cảm
+C. Cả hai đều có đàn thần
+D. Cả hai đều bị mẹ ruột bỏ rơi
+Đáp án: B
+Giải thích: Truyện Cây khế nhấn vào lòng biết đủ, truyện Thạch Sanh nhấn vào sự dũng cảm và thật thà.

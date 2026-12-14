@@ -24,11 +24,26 @@ Khi em muốn tìm hiểu về đặc điểm khí hậu của một nơi nào �
 - Nhiệt độ tháng cao nhất và thấp nhất được xác định bằng cách dòm sang trục bên trái.
 - Tổng lượng mưa trong năm tính bằng cách cộng lượng mưa của cả mười hai tháng lại với nhau.
 
+**Phân tích lượng mưa.** Từ các cột lượng mưa em xác định: tháng mưa nhiều nhất, tháng mưa ít nhất, mùa mưa (các tháng mưa nhiều, ví dụ mỗi tháng từ 100 mm trở lên) và tổng lượng mưa năm (cộng 12 tháng). Có thể tính tỉ lệ mưa mùa mưa so với cả năm.
+
+**Đọc bản đồ khí hậu thế giới.**
+- Bước 1: đọc tên bản đồ và bảng chú giải; mỗi màu là một kiểu khí hậu.
+- Bước 2: tìm vị trí cần xét theo vĩ độ, kinh độ hoặc tên nước.
+- Bước 3: xem màu tại đó, đối chiếu chú giải để biết kiểu khí hậu.
+- Bước 4: kết hợp biểu đồ nhiệt độ - lượng mưa của nơi đó (nếu có) để mô tả: nóng hay lạnh, mưa nhiều hay ít, mưa tập trung vào mùa nào.
+
 ## Ví dụ
 **Ví dụ 1.** Cho biểu đồ nhiệt độ và lượng mưa của một địa điểm có tháng cao nhất là ba mươi độ C vào tháng bảy và tháng thấp nhất là mười lăm độ C vào tháng một. Em hãy tìm biên độ nhiệt năm của địa điểm này.
 Bước 1. Xác định nhiệt độ tháng cao nhất là ba mươi độ C.
 Bước 2. Xác định nhiệt độ tháng thấp nhất là mười lăm độ C.
 Bước 3. Lấy nhiệt độ tháng cao nhất trừ đi nhiệt độ tháng thấp nhất, ta có kết quả là mười lăm độ C.
+
+**Ví dụ 2.** Bảng số liệu nhiệt độ (độ C) các tháng từ 1 đến 12 của địa điểm X: 16, 17, 20, 24, 27, 29, 29, 29, 28, 25, 21, 17. Lượng mưa (mm): 20, 30, 40, 90, 190, 260, 300, 320, 250, 110, 40, 20. Hãy phân tích.
+Bước 1. Nhiệt độ trung bình năm: tổng nhiệt độ là 282, chia 12 được 23,5 độ C.
+Bước 2. Biên độ nhiệt năm: $29 - 16 = 13$ độ C.
+Bước 3. Tổng lượng mưa năm: $20 + 30 + 40 + 90 + 190 + 260 + 300 + 320 + 250 + 110 + 40 + 20 = 1670$ mm.
+Bước 4. Mùa mưa từ tháng 5 đến tháng 10 (mỗi tháng từ 100 mm trở lên), tổng $190 + 260 + 300 + 320 + 250 + 110 = 1430$ mm, chiếm khoảng 86% lượng mưa cả năm ($1430 : 1670 \approx 0,86$).
+Bước 5. Nhận xét: nóng quanh năm, mưa nhiều, mưa tập trung vào mùa hè.
 
 ## Dễ nhầm
 - Nhầm lẫn giữa trục đọc nhiệt độ và trục đọc lượng mưa dẫn đến đọc sai giá trị của các tháng.
@@ -69,3 +84,19 @@ C. Cộng lượng mưa của tất cả mười hai tháng lại
 D. Lấy lượng mưa tháng lớn nhất trừ tháng nhỏ nhất
 Đáp án: C
 Giải thích: Tổng lượng mưa năm được tính bằng cách cộng tổng lượng mưa của cả mười hai tháng trong năm lại với nhau.
+
+5. Trong ví dụ 2, địa điểm X có tổng lượng mưa năm là bao nhiêu?
+A. 1 430 mm
+B. 1 670 mm
+C. 1 760 mm
+D. 320 mm
+Đáp án: B
+Giải thích: Cộng lượng mưa 12 tháng ta được 1 670 mm. 1 430 mm chỉ là lượng mưa của các tháng mùa mưa.
+
+6. Muốn biết kiểu khí hậu tại một vị trí trên bản đồ khí hậu thế giới, em cần làm gì?
+A. Đo khoảng cách bằng thước
+B. Đếm số sông
+C. Xem màu tại vị trí đó rồi đối chiếu với bảng chú giải
+D. Tính diện tích nước
+Đáp án: C
+Giải thích: Mỗi màu trên bản đồ khí hậu ứng với một kiểu khí hậu trong chú giải, nên cần đối chiếu.

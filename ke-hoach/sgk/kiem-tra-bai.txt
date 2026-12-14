@@ -80,49 +80,22 @@ khtn-9-1-lesson-13 | Năng lượng của dòng điện và công suất điện
 khtn-9-2-lesson-43 | Nguyên phân và giảm phân | MONG câu 2 thiếu giải thích
 khtn-9-2-lesson-46 | Đột biến nhiễm sắc thể | MONG câu 2 thiếu giải thích
 sudia-6-1-dia-li-item-011 | Bài mở đầu | MONG 4 câu hỏi
-sudia-6-1-dia-li-lesson-1 | Hệ thống kinh, vĩ tuyến. Toạ độ địa lí | MONG 1389 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-sudia-6-1-dia-li-lesson-2 | Bản đồ. Một số lưới kinh, vĩ tuyến. Phương hướng trên bản đồ | MONG 1663 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-sudia-6-1-dia-li-lesson-3 | Tỉ lệ bản đồ. Tính khoảng cách thực tế dựa vào tỉ lệ bản đồ | MONG 1719 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-sudia-6-1-dia-li-lesson-4 | Kí hiệu và bảng chú giải bản đồ. Tìm đường đi trên bản đồ | MONG 1566 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-sudia-6-1-dia-li-lesson-5 | Lược đồ trí nhớ | MONG 1213 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-sudia-6-1-dia-li-lesson-6 | Trái Đất trong hệ Mặt Trời | MONG 1434 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-sudia-6-1-dia-li-lesson-7 | Chuyển động tự quay quanh trục của Trái Đất và hệ quả | MONG 1440 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 sudia-6-1-dia-li-lesson-8 | Chuyển động của Trái Đất quanh Mặt Trời và hệ quả | MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-sudia-6-1-dia-li-lesson-9 | Xác định phương hướng ngoài thực tế | MONG 1693 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 sudia-6-1-lich-su-lesson-1 | Lịch sử và cuộc sống | MONG 4 câu hỏi
 sudia-6-1-lich-su-lesson-2 | Dựa vào đâu để biết và phục dựng lại lịch sử? | MONG 4 câu hỏi
 sudia-6-1-lich-su-lesson-3 | Thời gian trong lịch sử | MONG 4 câu hỏi
 sudia-6-1-lich-su-lesson-4 | Nguồn gốc loài người | MONG 4 câu hỏi
-sudia-6-1-lich-su-lesson-5 | Xã hội nguyên thuỷ | MONG 4 câu hỏi
-sudia-6-1-lich-su-lesson-6 | Sự chuyển biến và phân hoá của xã hội nguyên thuỷ | MONG 4 câu hỏi
 sudia-6-1-lich-su-lesson-7 | Ai Cập và Lưỡng Hà cổ đại | MONG 4 câu hỏi
 sudia-6-1-lich-su-lesson-8 | Ấn Độ cổ đại | MONG 4 câu hỏi
-sudia-6-1-lich-su-lesson-9 | Trung Quốc cổ đại | MONG 4 câu hỏi
 sudia-6-1-lich-su-lesson-10 | Hy Lạp và La Mã cổ đại | MONG 4 câu hỏi
 sudia-6-2-dia-li-lesson-13 | Các dạng địa hình chính trên Trái Đất. Khoáng sản | MONG 4 câu hỏi
-sudia-6-2-dia-li-lesson-14 | Thực hành: Đọc lược đồ địa hình tỉ lệ lớn và lát cắt địa hình đơn giản | MONG 1364 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-sudia-6-2-dia-li-lesson-15 | Lớp vỏ khí của Trái Đất. Khí áp và gió | MONG 1472 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-sudia-6-2-dia-li-lesson-16 | Nhiệt độ không khí. Mây và mưa | MONG 1740 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-sudia-6-2-dia-li-lesson-17 | Thời tiết và khí hậu. Biến đổi khí hậu | MONG 1585 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-sudia-6-2-dia-li-lesson-18 | Thực hành: Phân tích biểu đồ nhiệt độ, lượng mưa | MONG 1736 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 sudia-6-2-dia-li-lesson-19 | Thuỷ quyển và vòng tuần hoàn lớn của nước | MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-sudia-6-2-dia-li-lesson-20 | Sông và hồ. Nước ngầm và băng hà | MONG 1537 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-sudia-6-2-dia-li-lesson-21 | Biển và đại dương | MONG 4 câu hỏi
-sudia-6-2-dia-li-lesson-22 | Lớp đất trên Trái Đất | MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-sudia-6-2-dia-li-lesson-23 | Sự sống trên Trái Đất | MONG 1340 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-sudia-6-2-dia-li-lesson-24 | Rừng nhiệt đới | MONG 1591 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-sudia-6-2-dia-li-lesson-25 | Sự phân bố các đới thiên nhiên trên Trái Đất | MONG 1249 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 sudia-6-2-dia-li-lesson-26 | Thực hành: Tìm hiểu môi trường tự nhiên địa phương | MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-sudia-6-2-dia-li-lesson-27 | Dân số và sự phân bố dân cư trên thế giới | MONG 1352 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-sudia-6-2-dia-li-lesson-28 | Mối quan hệ giữa con người và thiên nhiên | MONG 1655 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-sudia-6-2-dia-li-lesson-29 | Bảo vệ tự nhiên và khai thác thông minh các tài nguyên thiên nhiên vì sự phát triển bền vững | MONG 1395 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 sudia-6-2-dia-li-lesson-30 | Thực hành: Tìm hiểu mối quan hệ giữa con người và thiên nhiên ở địa phương | MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 sudia-6-2-lich-su-lesson-11 | Các quốc gia sơ kì ở Đông Nam Á | MONG 4 câu hỏi
 sudia-6-2-lich-su-lesson-12 | Sự hình thành và bước đầu phát triển của các vương quốc phong kiến ở Đông Nam Á (từ thế kỉ VII đến thế kỉ X) | MONG 4 câu hỏi
 sudia-6-2-lich-su-lesson-13 | Giao lưu văn hoá ở Đông Nam Á từ đầu Công nguyên đến thế kỉ X | MONG 4 câu hỏi
-sudia-6-2-lich-su-lesson-14 | Nhà nước Văn Lang, Âu Lạc | MONG 4 câu hỏi
 sudia-6-2-lich-su-lesson-15 | Chính sách cai trị của các triều đại phong kiến phương Bắc và sự chuyển biến của xã hội Âu Lạc | MONG 4 câu hỏi
-sudia-6-2-lich-su-lesson-16 | Các cuộc khởi nghĩa tiêu biểu giành độc lập trước thế kỉ X | MONG 4 câu hỏi
 sudia-6-2-lich-su-lesson-17 | Cuộc đấu tranh bảo tồn và phát triển văn hoá dân tộc của người Việt | MONG 4 câu hỏi
 sudia-6-2-lich-su-lesson-18 | Bước ngoặt lịch sử đầu thế kỉ X | MONG 4 câu hỏi
 sudia-6-2-lich-su-lesson-19 | Vương quốc Chăm-pa từ thế kỉ II đến thế kỉ X | MONG 4 câu hỏi

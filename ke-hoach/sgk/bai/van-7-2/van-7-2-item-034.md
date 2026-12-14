@@ -22,11 +22,18 @@ Em từng tự hỏi làm thế nào để vượt qua những khó khăn chưa?
 
 Tác giả chia sẻ câu chuyện về một tấm bản đồ đặc biệt không vẽ đường đi trên mặt đất. Tấm bản đồ ấy chính là những trải nghiệm, những bài học rút ra từ biến cố lớn trong cuộc đời ông. Khi một tai nạn bất ngờ xảy ra khiến ông thay đổi hoàn toàn cuộc sống, ông phải học cách thích nghi và tìm lại hướng đi. Trải nghiệm không chỉ đến từ niềm vui mà còn từ những thử thách, vấp ngã và nỗi đau. Qua đó, con người mới trưởng thành, biết sống kiên cường và yêu thương hơn. Văn bản nhắc nhở chúng ta cần trân trọng mỗi bước đi trên hành trình khám phá thế giới rộng lớn này.
 
+**Xác định mục đích và nội dung chính của văn bản nghị luận.** Mục đích là điều người viết muốn người đọc tin, nghĩ hoặc làm. Nội dung chính là vấn đề được bàn và ý kiến chính. Cách làm: (1) đọc nhan đề, đoạn đầu và đoạn cuối; (2) tìm câu nêu ý kiến; (3) xem lí lẽ, bằng chứng phục vụ ý nào; (4) viết lại bằng hai câu: "Người viết bàn về... Mục đích là...".
+
 ## Ví dụ
 **Ví dụ 1.** Xác định bài học lớn nhất mà tác giả nhận được từ trải nghiệm của bản thân.
 Bước 1. Đọc kĩ toàn bộ văn bản để nắm bắt thông tin chính.
 Bước 2. Chú ý các đoạn tác giả nhắc đến biến cố và sự thay đổi trong suy nghĩ.
 Bước 3. Rút ra kết luận rằng trải nghiệm và tình yêu thương giúp con người vượt qua nghịch cảnh để trưởng thành.
+
+**Ví dụ 2.** Đoạn tự đặt: "Mỗi vấp ngã dạy ta một điều. Người biết nhìn lại sai lầm sẽ vững vàng hơn. Chẳng hạn, bạn làm sai bài kiểm tra rồi sửa lỗi, lần sau đạt điểm cao hơn."
+Bước 1. Ý kiến: vấp ngã giúp ta học được điều mới.
+Bước 2. Lí lẽ và bằng chứng: biết nhìn lại sai lầm thì vững hơn; ví dụ bạn sửa lỗi bài kiểm tra.
+Bước 3. Nội dung chính: giá trị của vấp ngã. Mục đích: thuyết phục người đọc nhìn sai lầm một cách tích cực.
 
 ## Dễ nhầm
 - Nhầm lẫn giữa việc chỉ kể lại sự việc trong văn bản với việc rút ra bài học nhận thức cho bản thân.
@@ -61,10 +68,26 @@ D. Tạo ra cơ hội để đi du lịch khám phá nhiều vùng đất mới 
 Đáp án: C
 Giải thích: Trải nghiệm, dù là vấp ngã hay đau đớn, đều giúp chúng ta mạnh mẽ và trưởng thành hơn trong cuộc sống.
 
-4. Văn bản Bản đồ dẫn đường thuộc thể loại chính nào trong chương trình ngữ văn?
+4. Văn bản Bản đồ dẫn đường thuộc kiểu văn bản nào trong chương trình ngữ văn?
 A. Truyện ngắn trinh thám.
 B. Thơ tự do có vần.
-C. Nghị luận xã hội.
-D. Hồi kí, tản văn.
+C. Văn bản nghị luận, có kể trải nghiệm của tác giả.
+D. Văn bản thông tin giới thiệu một di tích.
+Đáp án: C
+Giải thích: Tác giả nêu ý kiến về giá trị của trải nghiệm, dùng chuyện của bản thân làm lí lẽ và bằng chứng nên là văn bản nghị luận.
+
+5. Nội dung chính của văn bản nghị luận là gì?
+A. Tên các nhân vật
+B. Vấn đề được bàn và ý kiến chính của người viết
+C. Số đoạn văn
+D. Địa điểm xảy ra sự việc
+Đáp án: B
+Giải thích: Nghị luận bàn một vấn đề và đưa ý kiến để thuyết phục.
+
+6. Mục đích của đoạn tự đặt về vấp ngã là gì?
+A. Miêu tả một căn phòng
+B. Kể lại một chuyến đi
+C. Giới thiệu một loài cây
+D. Thuyết phục người đọc nhìn sai lầm một cách tích cực
 Đáp án: D
-Giải thích: Văn bản mang tính chất tự sự kết hợp biểu cảm, chia sẻ trải nghiệm thực tế của chính tác giả.
+Giải thích: Đoạn đưa ý kiến, lí lẽ và bằng chứng để người đọc đồng tình.

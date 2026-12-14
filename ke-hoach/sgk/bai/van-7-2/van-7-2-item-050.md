@@ -22,11 +22,24 @@ Khi em tham gia một lễ hội truyền thống ở bản làng, em sẽ thấ
 - Ý nghĩa: Thể hiện ước vọng về sự đổi mới, mùa màng bội thu và cuộc sống bình yên, no ấm của người dân.
 - Đặc điểm hình thức: Sử dụng bố cục mạch lạc, kết hợp hình ảnh và thông tin chi tiết để làm sáng tỏ chủ đề.
 
+**Vai trò của chi tiết.** Thông tin cơ bản là ý chính (lễ gì, của ai, để làm gì). Chi tiết cụ thể (thời gian, nghi thức, vật dụng) làm rõ nó. Cách chỉ ra: hỏi mỗi chi tiết nói thêm điều gì cho thông tin cơ bản.
+
+**Bốn cách triển khai ý**
+| Cách | Dấu hiệu | Ví dụ ngắn |
+|---|---|---|
+| Thời gian | Mốc trước, sau | Sáng sớm, mọi người dọn sân; buổi trưa, bắt đầu lễ |
+| Nhân quả | vì, nên, vì vậy | Mưa lớn nên đường trơn |
+| Mức độ quan trọng | trước hết, quan trọng nhất, ngoài ra | Trước hết cần ngủ đủ; ngoài ra nên tập thể dục |
+| Phân loại | Chia nhóm theo tiêu chí | Sách trong thư viện gồm truyện, sách khoa học, tạp chí |
+
 ## Ví dụ
 **Ví dụ 1.** Xác định mục đích chính của văn bản Lễ rửa làng của người Lô Lô.
-Bước 1. Đọc kỹ phần nhan đề và sa-lô của văn bản để nắm bắt thông tin bao quát.
+Bước 1. Đọc kỹ phần nhan đề và sa pô của văn bản để nắm bắt thông tin bao quát.
 Bước 2. Nhận ra văn bản cung cấp kiến thức về một phong tục tập quán lâu đời.
 Bước 3. Kết luận văn bản nhằm giới thiệu và tôn vinh nét đẹp văn hóa của người Lô Lô.
+
+**Ví dụ 2.** Bài giới thiệu ngày hội đọc sách của trường: "Sáng, các lớp ổn định chỗ ngồi. Tiếp theo, từng lớp giới thiệu sách yêu thích. Cuối cùng, nhà trường trao giải."
+Cách triển khai: theo thời gian (Sáng, Tiếp theo, Cuối cùng).
 
 ## Dễ nhầm
 - Nhầm lẫn giữa văn bản thông tin và văn bản biểu cảm vì bài viết cũng chứa đựng tình cảm trân trọng của tác giả đối với truyền thống văn hóa.
@@ -68,3 +81,19 @@ C. Tôn trọng, tự hào và giữ gìn nét đẹp văn hóa
 D. Muốn thay đổi hoàn toàn các nghi lễ cổ xưa
 Đáp án: C
 Giải thích: Tác giả thể hiện sự trân trọng, niềm tự hào và ý thức giữ gìn những giá trị văn hóa truyền thống tốt đẹp của người Lô Lô.
+
+5. Cách triển khai nào dùng các từ như "vì", "nên", "vì vậy"?
+A. Phân loại
+B. Quan hệ nhân quả
+C. Thời gian
+D. Mức độ quan trọng
+Đáp án: B
+Giải thích: Các từ này nối nguyên nhân với kết quả.
+
+6. Đoạn "Sách trong thư viện gồm truyện, sách khoa học và tạp chí" triển khai theo cách nào?
+A. Mức độ quan trọng
+B. Nhân quả
+C. Thời gian
+D. Phân loại
+Đáp án: D
+Giải thích: Đoạn chia sách thành các nhóm nên là phân loại.

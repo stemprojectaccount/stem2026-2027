@@ -28,6 +28,11 @@ Tác giả cũng tính đến sự xuất hiện của sách điện tử. Trang
 
 Muốn cải thiện văn hóa đọc, cần quan tâm cả sách và người đọc. Sách tốt dễ khơi gợi hứng thú. Ngược lại, một cuốn sách giá trị vẫn nằm im nếu chẳng ai muốn mở ra.
 
+**Trải nghiệm giúp hiểu vấn đề trong văn bản nghị luận.** Làm bốn bước: (1) nêu vấn đề (đọc sách); (2) nhớ trải nghiệm: em từng đọc một cuốn sách khiến em thay đổi ra sao; (3) so sánh với ý kiến của tác giả; (4) nêu em hiểu thêm điều gì.
+
+**Đọc mở rộng văn bản nghị luận (gợi ý, đọc theo sức):** *Tinh thần yêu nước của nhân dân ta* (Hồ Chí Minh); *Đức tính giản dị của Bác Hồ* (Phạm Văn Đồng); *Ý nghĩa văn chương* (Hoài Thanh); *Sự giàu đẹp của tiếng Việt* (Đặng Thai Mai); *Lời kêu gọi toàn quốc kháng chiến*, *Tuyên ngôn Độc lập*, *Chống nạn thất học* (Hồ Chí Minh); *Hiền tài là nguyên khí của quốc gia* (Thân Nhân Trung); *Bàn về đọc sách* (Chu Quang Tiềm, bản dịch).
+**Phiếu đọc:** vấn đề; ý kiến chính; một lí lẽ, một bằng chứng; em đồng tình không, vì sao.
+
 ## Ví dụ
 
 **Một bạn nói chỉ cần mua thêm sách cho lớp.** Em có thể đồng ý rằng sách hay là điều kiện cần, rồi đề nghị thêm buổi đọc thử. Khi mỗi bạn chia sẻ một điều bất ngờ vừa đọc, người khác có thể tìm được cuốn phù hợp với mình.
@@ -76,3 +81,18 @@ D. Chỉ trang trí bìa
 Đáp án: B
 Giải thích: Cách này vừa có tài liệu vừa tạo cơ hội đọc.
 
+5. Trải nghiệm của bản thân giúp em điều gì khi đọc văn bản nghị luận?
+A. Bỏ qua lí lẽ của tác giả
+B. Hiểu sâu hơn ý tưởng, vấn đề tác giả nêu
+C. Thay thế văn bản
+D. Không cần đọc văn bản
+Đáp án: B
+Giải thích: Trải nghiệm là căn cứ để em hiểu và đánh giá ý kiến của tác giả.
+
+6. Văn bản nào dưới đây là văn bản nghị luận của Hoài Thanh?
+A. Chống nạn thất học
+B. Tuyên ngôn Độc lập
+C. Ý nghĩa văn chương
+D. Đức tính giản dị của Bác Hồ
+Đáp án: C
+Giải thích: Ý nghĩa văn chương là bài nghị luận của Hoài Thanh. Các văn bản còn lại là của các tác giả khác.

@@ -29,9 +29,35 @@ Em quan sát lược đồ thế giới sẽ thấy có nơi đông dân, có n�
 - Dân cư phân bố không đều. Nơi đông dân thường là đồng bằng, ven biển, đô thị, khí hậu thuận lợi, kinh tế phát triển. Nơi thưa dân thường là hoang mạc, núi cao, vùng cực, rừng rậm.
 - Châu Á là châu lục đông dân nhất.
 
+**Quy mô dân số thế giới theo thời gian (số liệu làm tròn của Liên Hợp Quốc).**
+| Mốc | Dân số |
+|---|---|
+| Khoảng năm 1804 | 1 tỉ người |
+| Khoảng năm 1927 | 2 tỉ người |
+| Khoảng năm 1960 | 3 tỉ người |
+| Khoảng năm 1974 | 4 tỉ người |
+| Khoảng năm 1987 | 5 tỉ người |
+| Khoảng năm 1999 | 6 tỉ người |
+| Khoảng năm 2011 | 7 tỉ người |
+| Năm 2022 | 8 tỉ người |
+
+**Cách đọc biểu đồ.** Cột (hoặc đường) càng cao là dân số càng lớn. Tính mức tăng bằng hiệu hai mốc; tính thời gian tăng thêm 1 tỉ người bằng hiệu hai năm. Dân số tăng nhanh nhưng thời gian tăng thêm 1 tỉ người ngắn dần: từ 1 tỉ lên 2 tỉ mất khoảng 123 năm, từ 7 tỉ lên 8 tỉ mất khoảng 11 năm. Dự báo của Liên Hợp Quốc cho biết dân số vẫn tăng nhưng chậm dần.
+
+**Những thành phố rất đông dân.** Tô-ky-ô (Nhật Bản), Đê-li (Ấn Độ), Thượng Hải và Bắc Kinh (Trung Quốc), Mum-bai (Ấn Độ), Đắc-ca (Băng-la-đét), Xao Pao-lô (Bra-xin), Mê-hi-cô Xi-ti (Mê-hi-cô), Cai-rô (Ai Cập), Ô-xa-ka (Nhật Bản)... Thứ hạng thay đổi theo từng thống kê. Phần lớn nằm ở châu Á.
+Lí do đông dân: nằm ở đồng bằng ven sông, ven biển có đất đai màu mỡ, có cảng và giao thông thuận lợi, nhiều việc làm, kinh tế phát triển.
+
 ## Ví dụ
 **Ví dụ 1.** Một khu vực có 2 000 000 người, diện tích 10 000 km². Tính mật độ dân số.
 Bước 1. Mật độ dân số = 2 000 000 : 10 000 = 200 (người/km²).
+
+**Ví dụ 2.** Dân số thế giới đạt 6 tỉ năm 1999 và 7 tỉ năm 2011. Tính thời gian và mức tăng trung bình mỗi năm.
+Bước 1. Thời gian: $2011 - 1999 = 12$ năm.
+Bước 2. Mức tăng 1 tỉ người trong 12 năm, trung bình mỗi năm: 1 000 triệu : 12 $\approx$ 83 triệu người.
+
+**Ví dụ 3.** Vì sao Tô-ky-ô, Thượng Hải đông dân?
+Bước 1. Đều nằm ở đồng bằng ven biển, có cảng lớn.
+Bước 2. Là trung tâm kinh tế, công nghiệp, dịch vụ nên thu hút nhiều lao động.
+Bước 3. Giao thông thuận lợi, đời sống tiện nghi hơn nên dân tập trung đông.
 
 ## Dễ nhầm
 - Không nhầm dân số với mật độ dân số.
@@ -74,3 +100,19 @@ C. Kinh tế phát triển.
 D. Hoang mạc khô hạn.
 Đáp án: D
 Giải thích: Hoang mạc khô hạn thiếu nước, khó sản xuất và sinh sống nên dân cư thường thưa thớt.
+
+5. Dân số thế giới đạt 7 tỉ người vào khoảng năm nào?
+A. Khoảng năm 1999
+B. Khoảng năm 2011
+C. Năm 1960
+D. Năm 2022
+Đáp án: B
+Giải thích: Dân số thế giới đạt 7 tỉ người vào khoảng năm 2011. Năm 1999 là 6 tỉ người, năm 2022 là 8 tỉ người.
+
+6. Thành phố Tô-ky-ô thuộc quốc gia và châu lục nào?
+A. Trung Quốc, châu Á
+B. Ấn Độ, châu Á
+C. Nhật Bản, châu Á
+D. Bra-xin, châu Mỹ
+Đáp án: C
+Giải thích: Tô-ky-ô là thủ đô của Nhật Bản, nằm ở châu Á, và là một trong những thành phố đông dân nhất thế giới.

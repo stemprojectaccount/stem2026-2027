@@ -27,12 +27,24 @@ Em hãy nghĩ đến bữa cơm tối cả nhà quây quần, bà kể chuyện 
 - Các văn bản trong bài thường kể về kỉ niệm, sự hi sinh của cha mẹ, tình cảm anh em.
 - Khi đọc, em chú ý: ai kể chuyện, kể về ai, chi tiết nào làm em xúc động, bài học rút ra.
 
+**Người kể chuyện ngôi thứ nhất và ngôi thứ ba: tác dụng**
+| Ngôi kể | Tác dụng | Hạn chế |
+|---|---|---|
+| Thứ nhất (xưng tôi, em) | Bộc lộ trực tiếp suy nghĩ, cảm xúc; tạo cảm giác chân thực, gần gũi | Chỉ biết những gì người kể thấy, biết |
+| Thứ ba (người kể giấu mình) | Bao quát nhiều nhân vật, sự việc; kể khách quan | Cảm xúc ít trực tiếp hơn |
+Khi **đổi ngôi kể**, cùng một sự việc cho cảm giác khác: ngôi thứ nhất gần gũi, ngôi thứ ba rộng và khách quan hơn.
+
 ## Ví dụ
 **Ví dụ 1.** Đọc một đoạn truyện kể về người mẹ thức khuya vá áo cho con.
 Bước 1. Xác định ngôi kể: người kể xưng "tôi", đó là ngôi thứ nhất.
 Bước 2. Tìm nhân vật chính: người mẹ và người con.
 Bước 3. Chỉ ra chi tiết tiêu biểu: ánh đèn khuya, kim chỉ, bàn tay mẹ.
 Bước 4. Nêu cảm nhận: chi tiết ấy cho thấy tình yêu thương thầm lặng của mẹ.
+
+**Ví dụ 2.** Đổi ngôi kể.
+(a) Ngôi thứ nhất: Tôi thấy mẹ ngồi vá áo bên đèn, tim tôi nhói lên.
+(b) Ngôi thứ ba: Mẹ ngồi vá áo bên đèn. Đứa con đứng nhìn, lòng nhói lên.
+Câu (a) ta nghe trực tiếp nỗi xúc động của người kể. Câu (b) ta nhìn cả hai người từ bên ngoài.
 
 ## Dễ nhầm
 - Nhầm ngôi kể thứ nhất với ngôi thứ ba. Ngôi thứ nhất có từ xưng "tôi", "em"; ngôi thứ ba người kể không xưng mình.
@@ -76,3 +88,19 @@ C. Xác định ngôi kể, nhân vật, chi tiết tiêu biểu và bài học
 D. Chỉ tìm từ khó
 Đáp án: C
 Giải thích: Đọc hiểu cần nắm ngôi kể, nhân vật, chi tiết tiêu biểu và rút ra bài học.
+
+5. Tác dụng nổi bật của ngôi kể thứ nhất là gì?
+A. Giấu hoàn toàn người kể
+B. Kể được mọi chuyện của mọi nhân vật
+C. Làm câu chuyện khách quan tuyệt đối
+D. Bộc lộ trực tiếp suy nghĩ, cảm xúc của người kể
+Đáp án: D
+Giải thích: Người kể xưng "tôi" nên cảm xúc hiện ra trực tiếp và chân thực.
+
+6. Khi muốn kể bao quát nhiều nhân vật, sự việc, nên chọn ngôi nào?
+A. Ngôi thứ hai
+B. Ngôi thứ nhất
+C. Ngôi thứ ba
+D. Không cần ngôi kể
+Đáp án: C
+Giải thích: Ngôi thứ ba cho phép người kể quan sát và kể về nhiều nhân vật.

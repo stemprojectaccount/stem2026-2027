@@ -18,10 +18,18 @@ Em hãy quan sát khung cảnh thiên nhiên tươi đẹp ngoài cửa sổ đ�
 - Chủ đề: Ca ngợi vẻ đẹp của thiên nhiên, nhắc nhở con người trân trọng, bảo vệ và sống hài hòa với môi trường xung quanh.
 - Tri thức ngữ văn: Nhận diện văn bản thông tin, hiểu vai trò của các yếu tố phi ngôn ngữ như hình ảnh, số liệu và nắm vững khái niệm từ ngữ địa phương để sử dụng phù hợp với hoàn cảnh giao tiếp.
 
+**Ngôn ngữ các vùng miền.** Tiếng Việt có chung nền tảng nhưng mỗi vùng có từ ngữ, cách phát âm riêng. Ví dụ: *quả – trái*, *lợn – heo*, *mẹ – má, bầm*; vùng Trung có *răng* (sao), *mô* (nào), *rứa* (thế). Khác biệt này làm tiếng Việt phong phú, thể hiện bản sắc từng vùng.
+**Cách dùng:** trong giao tiếp hằng ngày hoặc lời nhân vật, dùng từ địa phương để tạo màu sắc vùng miền; trong văn bản chính thức, bài khoa học, nên dùng từ toàn dân. Hiểu và trân trọng, không chê cười cách nói của vùng khác.
+
+**Dùng hình ảnh, số liệu trong giao tiếp.** Chọn hình đúng nội dung, rõ nét, có chú thích; số liệu chính xác, có nguồn, đơn vị rõ. Không lạm dụng, vì thông tin chính vẫn nằm ở lời nói và chữ viết.
+
 ## Ví dụ
 **Ví dụ 1.** Xác định từ ngữ địa phương trong câu văn của người miền Trung.
 Bước 1. Đọc kỹ câu văn và tìm những từ ngữ có phát âm hoặc cách gọi khác với tiếng toàn dân phổ biến.
 Bước 2. Xác định từ tết trong câu để hiểu đúng ý nghĩa văn hóa vùng miền.
+
+**Ví dụ 2.** Câu "Con mô rồi?" là cách nói của người miền Trung, nghĩa là "Con đâu rồi?". Hiểu được từ *mô* giúp em không hiểu nhầm lời nói.
+**Ví dụ 3.** Khi viết bài giới thiệu đàn gà, em thêm biểu đồ số gà theo tháng, ghi chú đơn vị là con và nguồn số liệu.
 
 ## Dễ nhầm
 - Nhầm lẫn giữa từ ngữ địa phương và từ ngữ toàn dân do thói quen phát âm hàng ngày.
@@ -62,3 +70,19 @@ C. Giúp sử dụng từ ngữ phù hợp với tình huống
 D. Phục vụ riêng cho việc sáng tác thơ ca
 Đáp án: C
 Giải thích: Hiểu từ ngữ địa phương giúp em sử dụng từ ngữ chính xác, phù hợp với hoàn cảnh giao tiếp cụ thể.
+
+5. Từ "heo" và "lợn" cho thấy điều gì về ngôn ngữ các vùng miền?
+A. Chỉ dùng trong thơ
+B. Chỉ một cách gọi là đúng
+C. Hai từ này có nghĩa trái ngược
+D. Cùng một sự vật có thể có cách gọi khác nhau ở các vùng
+Đáp án: D
+Giải thích: Heo (miền Nam) và lợn (miền Bắc) cùng chỉ một con vật.
+
+6. Khi dùng hình ảnh, số liệu trong bài giới thiệu, cần chú ý điều gì?
+A. Số liệu chính xác, có nguồn và đơn vị rõ ràng
+B. Chọn hình đẹp, không cần liên quan
+C. Bỏ chú thích
+D. Dùng càng nhiều hình càng tốt
+Đáp án: A
+Giải thích: Thông tin phải chính xác và có nguồn để đáng tin cậy.

@@ -31,7 +31,10 @@ Em chép bài của bạn để được điểm cao. Bà biết chuyện nhưng
 
 **Nói quá** là biện pháp tu từ phóng đại mức độ, quy mô, tính chất của sự vật để nhấn mạnh và gây ấn tượng.
 
-Khi đọc truyện ngụ ngôn, em lần lượt hỏi: nhân vật gặp tình huống nào, đã làm gì, kết cục ra sao, kiểu người nào ngoài đời cũng làm như vậy.
+Khi đọc ngụ ngôn, hãy hỏi: nhân vật gặp tình huống nào, làm gì, kết cục ra sao.
+
+**Hình thức tục ngữ:** ngắn, thường có hai vế đối nhau, ngắt nhịp rõ và hay gieo vần lưng (vần ở giữa câu). Ví dụ: *Gần mực thì đen, gần đèn thì sáng* (hai vế đối, nhịp 2/2, vần lưng đen – đèn).
+**Truyện khoa học viễn tưởng** dựa trên tri thức khoa học để tưởng tượng về thế giới khác hoặc tương lai. Yếu tố: đề tài (công nghệ, vũ trụ, người máy); sự kiện, tình huống (phát minh hoặc sự cố gây biến cố); không gian (tàu vũ trụ, hành tinh); thời gian (tương lai); nhân vật (nhà khoa học, người máy). Khác cổ tích: điều kì lạ dựa trên suy đoán khoa học, không dựa vào phép màu.
 
 ## Ví dụ
 **Ví dụ 1.** Rút bài học từ truyện thỏ và rùa chạy thi.
@@ -84,3 +87,19 @@ C. Tìm xem câu chuyện xảy ra ở địa phương nào
 D. Đếm xem truyện có bao nhiêu câu đối thoại
 Đáp án: B
 Giải thích: Bài học của ngụ ngôn nói về con người, nên phải nối việc làm và kết cục của nhân vật với chuyện đời.
+
+5. Câu "Gần mực thì đen, gần đèn thì sáng" có đặc điểm hình thức nào?
+A. Là một bài thơ năm chữ
+B. Hai vế đối nhau, có vần lưng
+C. Không có vần
+D. Có đến mười khổ
+Đáp án: B
+Giải thích: Hai vế đối và vần lưng đen – đèn là đặc điểm của tục ngữ.
+
+6. Truyện khoa học viễn tưởng khác truyện cổ tích ở điểm nào?
+A. Luôn có yếu tố phép màu
+B. Có nhân vật là vua chúa
+C. Điều kì lạ dựa trên suy đoán khoa học
+D. Không có cốt truyện
+Đáp án: C
+Giải thích: Truyện khoa học viễn tưởng tưởng tượng dựa trên tri thức khoa học.

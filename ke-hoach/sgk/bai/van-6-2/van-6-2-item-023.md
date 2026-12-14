@@ -24,10 +24,21 @@ Em đã bao giờ thử bước vào thế giới thần kỳ và trở thành n
 - Kể lại sự việc: Trình bày các sự kiện chính theo trình tự thời gian hợp lý từ đầu đến cuối.
 - Thêm cảm xúc: Bộc lộ suy nghĩ và cảm xúc riêng của nhân vật trước các tình huống diễn ra trong truyện.
 
+**Kể lại truyền thuyết hoặc cổ tích theo dàn ý**
+- Truyền thuyết thường liên quan nhân vật, sự kiện lịch sử, giải thích nguồn gốc và có yếu tố kì ảo. Cổ tích có nhân vật bình thường, thiện thắng ác, kết có hậu.
+- Giữ đúng cốt truyện và chi tiết kì ảo quan trọng; dùng lời văn của mình; có thể kể ngôi thứ ba hoặc đóng vai nhân vật.
+- Dàn ý: **Mở bài** giới thiệu truyện, nhân vật, hoàn cảnh. **Thân bài** kể các việc chính: mở đầu, diễn biến, cao trào, kết thúc. **Kết bài** nêu kết cục và ý nghĩa.
+
 ## Ví dụ
 **Ví dụ 1.** Viết đoạn mở đầu khi em đóng vai Thạch Sanh kể về hoàn cảnh sống của mình.
 Bước 1. Xác định nhân vật kể chuyện là Thạch Sanh và dùng ngôi tôi.
 Bước 2. Viết đoạn văn giới thiệu tên tuổi, gốc gác và hoàn cảnh nghèo khó nhưng bình yên dưới gốc đa.
+
+**Ví dụ 2.** Dàn ý kể Thánh Gióng.
+- Mở bài: đời Hùng Vương thứ sáu, ở làng Phù Đổng.
+- Thân bài: bà mẹ ướm chân vào vết chân lớn rồi có thai; cậu bé lên ba không nói cười; nghe sứ giả, cậu xin ngựa sắt, roi sắt, giáp sắt; ăn khoẻ, vươn vai thành tráng sĩ; đánh giặc, roi gãy thì nhổ tre; thắng giặc, bay về trời.
+- Kết bài: nhớ ơn người anh hùng giữ nước.
+Đoạn mẫu: Giặc đến chân núi, Gióng nhổ những khóm tre bên đường quật vào quân thù. Giặc tan tác như đàn kiến vỡ tổ.
 
 ## Dễ nhầm
 - Nhầm lẫn giữa ngôi kể thứ ba khách quan với ngôi thứ nhất khi nhập vai nhân vật.
@@ -69,3 +80,19 @@ C. Phân tích ý nghĩa các tầng lớp ý nghĩa biểu tượng của toàn
 D. Vẽ tranh minh họa cho các nhân vật xuất hiện trong suốt quá trình viết bài.
 Đáp án: B
 Giải thích: Lập dàn ý là bước quan trọng trong quy trình viết giúp em sắp xếp các ý chính theo bố cục ba phần rõ ràng trước khi viết thành bài hoàn chỉnh.
+
+5. Khi kể lại truyền thuyết, điều nào nên làm?
+A. Thêm sự kiện lịch sử mới do em nghĩ ra
+B. Bỏ hết yếu tố kì ảo cho gọn
+C. Đổi nhân vật chính
+D. Giữ đúng cốt truyện và các chi tiết kì ảo quan trọng
+Đáp án: D
+Giải thích: Truyền thuyết có yếu tố kì ảo, cần giữ cốt truyện và chi tiết quan trọng.
+
+6. Phần nào của dàn ý nêu ý nghĩa của truyện?
+A. Mở bài
+B. Kết bài
+C. Thân bài, đoạn giữa
+D. Nhan đề
+Đáp án: B
+Giải thích: Kết bài nêu kết cục và ý nghĩa của truyện.

@@ -35,6 +35,8 @@ Giả sử em muốn kể cho bạn nghe về việc Bác Hồ ra đi tìm đư�
   - Lời văn trong sáng, mạch lạc, tránh lan man.
   - Kiểm tra lại các chi tiết lịch sử cho chính xác trước khi viết.
 
+**Lồng yếu tố miêu tả.** Miêu tả quang cảnh, dáng vẻ, âm thanh ở những chỗ quan trọng để bài sinh động. Miêu tả không được thay đổi sự thật, không bịa lời nói của nhân vật lịch sử.
+
 ## Ví dụ
 **Ví dụ 1.** Đề bài: Kể lại sự việc Bác Hồ đọc Tuyên ngôn Độc lập tại Quảng trường Ba Đình ngày 2/9/1945.
 
@@ -48,6 +50,8 @@ Bước 2. Lập dàn ý:
 Bước 3. Viết bài: kể theo trình tự thời gian, chú ý chi tiết có thật, kết hợp miêu tả quang cảnh và cảm xúc.
 
 Bước 4. Đọc lại và sửa lỗi chính tả, lỗi diễn đạt, kiểm tra chi tiết lịch sử.
+
+**Đoạn mẫu có miêu tả.** Sáng 2/9/1945, Quảng trường Ba Đình rợp cờ hoa, người đứng chật kín. Khi Bác bước lên lễ đài, ai cũng nín thở chờ đợi. Đọc xong Tuyên ngôn Độc lập, Bác dừng lại hỏi đồng bào có nghe rõ không, và cả quảng trường đồng thanh đáp rằng có.
 
 ## Dễ nhầm
 - Nhầm giữa văn kể chuyện lịch sử với văn kể chuyện tưởng tượng. Bài này phải bám sát sự thật lịch sử.
@@ -93,3 +97,19 @@ C. Chỉ miêu tả, không cần kể sự việc.
 D. Chỉ biểu cảm, không cần kể diễn biến.
 Đáp án: B
 Giải thích: Em nên kết hợp kể với miêu tả và biểu cảm để bài văn sinh động, thể hiện được cảm xúc của người viết.
+
+5. Khi lồng yếu tố miêu tả vào bài kể sự việc lịch sử, điều nào đúng?
+A. Bỏ hết phần kể
+B. Bịa thêm lời nói cho nhân vật
+C. Thay đổi kết quả sự kiện
+D. Miêu tả quang cảnh nhưng không thay đổi sự thật
+Đáp án: D
+Giải thích: Miêu tả để bài sinh động, vẫn phải trung thành với sự thật lịch sử.
+
+6. Trong đoạn mẫu, chi tiết nào là miêu tả quang cảnh?
+A. Quảng trường Ba Đình rợp cờ hoa, người đứng chật kín
+B. Bác đọc Tuyên ngôn Độc lập
+C. Ngày 2/9/1945
+D. Bác hỏi đồng bào có nghe rõ không
+Đáp án: A
+Giải thích: Đó là chi tiết tả cảnh; các chi tiết khác là sự việc, thời gian hoặc lời nói.

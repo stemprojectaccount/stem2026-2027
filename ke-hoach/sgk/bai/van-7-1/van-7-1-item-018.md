@@ -34,6 +34,9 @@ Bạn em nộp bức vẽ còn nhiều lỗi và hỏi: "Cậu thấy sao?" Nói
 
 **Hiểu nghĩa của từ trong thơ.** Một từ có thể mang nghĩa rộng hơn nghĩa thường gặp. "Xuân" là mùa đầu năm, nhưng trong "tuổi xuân" lại chỉ tuổi trẻ. Muốn hiểu đúng, em phải đặt từ vào câu.
 
+**Ngữ cảnh và nghĩa của từ trong ngữ cảnh.** Ngữ cảnh là những từ, câu đứng quanh một từ (ngữ cảnh ngôn ngữ) và hoàn cảnh nói, viết: ai nói, nói với ai, lúc nào, ở đâu. Cùng một từ có thể mang nghĩa khác nhau tuỳ ngữ cảnh: *nặng* trong "chiếc cặp nặng" là có trọng lượng lớn, còn trong "lời nói nặng" là gay gắt, làm tổn thương.
+**Cách đoán nghĩa:** (1) đọc câu chứa từ và các câu liền kề; (2) xem từ đi kèm; (3) thử thay bằng từ khác cho hợp nghĩa; (4) kiểm tra bằng từ điển.
+
 ## Ví dụ
 **Ví dụ 1.** Chỉ ra nói giảm nói tránh: "Ông ngoại tôi đã về với tổ tiên từ mùa đông năm ngoái."
 Bước 1. Cụm từ cần chú ý: "về với tổ tiên".
@@ -43,6 +46,11 @@ Bước 3. Tác dụng: giảm đau buồn, thể hiện sự kính trọng vớ
 **Ví dụ 2.** Tìm điệp ngữ: "Nhớ con đường đất đỏ, nhớ hàng rào dâm bụt, nhớ tiếng bà gọi về ăn cơm."
 Bước 1. Từ "nhớ" lặp lại ba lần ở đầu mỗi vế.
 Bước 2. Tác dụng: nhấn mạnh nỗi nhớ quê, làm cảm xúc dâng dần theo từng hình ảnh.
+
+**Ví dụ 3.** Hiểu từ "mở" trong hai câu.
+(a) Mẹ mở cửa cho em. → "mở" là làm cho không còn đóng.
+(b) Bạn hãy mở lòng với mọi người. → "mở lòng" là sẵn sàng chia sẻ, tin tưởng.
+Cùng từ nhưng nghĩa khác vì ngữ cảnh khác.
 
 ## Dễ nhầm
 - Coi nói giảm nói tránh là nói sai sự thật. Người nghe vẫn hiểu đúng sự việc, chỉ là lời nhẹ hơn.
@@ -85,3 +93,19 @@ C. Yêu dòng sông, yêu cánh đồng, yêu cả tiếng gà trưa quê mẹ.
 D. Con mèo nhà em có bộ lông trắng và đôi mắt xanh.
 Đáp án: C
 Giải thích: Từ "yêu" lặp lại ba lần có chủ ý, nhấn mạnh tình cảm với quê hương.
+
+5. Ngữ cảnh giúp ích gì khi đọc?
+A. Biết tên tác giả
+B. Đếm số từ trong câu
+C. Hiểu đúng nghĩa của từ trong câu
+D. Xác định số trang
+Đáp án: C
+Giải thích: Nhìn vào ngữ cảnh ta xác định từ được dùng với nghĩa nào.
+
+6. Từ "nặng" trong "Lời trách của cô hơi nặng" có nghĩa gì?
+A. Có trọng lượng lớn
+B. Rất to
+C. Rất đông
+D. Gay gắt, dễ làm người nghe buồn
+Đáp án: D
+Giải thích: Ở đây "nặng" nói về lời nói nên có nghĩa là gay gắt.

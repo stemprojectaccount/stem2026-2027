@@ -22,6 +22,15 @@ Em hãy nghĩ đến việc mình giúp một bạn khó khăn trong lớp: đó
 - **Ngôi kể:** Ngôi thứ nhất (tôi, em) và ngôi thứ ba (anh ấy, cô ấy, nhân vật).
 - **Biện pháp tu từ:** so sánh và nhân hóa giúp câu văn, câu thơ sinh động hơn.
 
+**Đề tài và chủ đề.** Đề tài là phạm vi cuộc sống được nói tới, như tình thân, tình bạn. Chủ đề là điều tác giả muốn gửi gắm. Tình cảm, cảm xúc của người viết lộ ra qua từ ngữ, hình ảnh.
+
+| | Đề tài | Chủ đề |
+|---|---|---|
+| Trả lời câu hỏi | Viết về cái gì? | Muốn nói điều gì? |
+| Ví dụ (truyện nhường cơm) | Chuyện giúp đỡ bạn nghèo | Chia sẻ là cho đi cả khi mình cũng thiếu thốn |
+
+Cách xác định chủ đề: tóm tắt sự việc chính; xem hành động nào được khen; nêu điều rút ra thành một câu.
+
 ## Ví dụ
 **Ví dụ 1.** Đọc một câu chuyện về bạn nhỏ nhường cơm cho bạn nghèo.
 Bước 1. Em xác định nhân vật chính trong truyện.
@@ -77,3 +86,19 @@ C. Điệp ngữ
 D. Liệt kê
 Đáp án: B
 Giải thích: Câu dùng từ "như" để so sánh bạn Lan với cô giáo, đó là biện pháp so sánh.
+
+5. Đề tài của một truyện kể về bạn nhỏ nhường cơm cho bạn nghèo là gì?
+A. Cuộc thi nấu ăn ở trường
+B. Cách nấu cơm ngon
+C. Tác hại của việc ăn vặt
+D. Chuyện giúp đỡ, chia sẻ giữa bạn bè
+Đáp án: D
+Giải thích: Đề tài là chuyện được nói tới: sự giúp đỡ, chia sẻ giữa bạn bè.
+
+6. Cách xác định chủ đề đúng là gì?
+A. Tóm tắt sự việc chính rồi nêu điều tác giả muốn gửi gắm
+B. Đếm số nhân vật
+C. Chép lại câu đầu tiên
+D. Chỉ đọc nhan đề
+Đáp án: A
+Giải thích: Chủ đề là điều tác giả muốn nói, tìm được từ sự việc và thái độ với nhân vật.

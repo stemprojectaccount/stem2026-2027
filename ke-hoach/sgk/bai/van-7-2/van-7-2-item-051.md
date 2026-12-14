@@ -23,9 +23,17 @@ Mỗi năm, tình hình hoa lại khác. Có khi hoa nở rộ, có khi nở mu�
 
 Người kể hình dung những băn khoăn ấy rồi tự hỏi vì sao chuyện hoa nở lại thường bị coi là ít quan trọng. Với người yêu Đà Lạt, mùa hoa là một phần diện mạo thành phố. Việc chia sẻ thông tin ấy giúp người đọc chú ý hơn tới thiên nhiên ngay bên mình.
 
+**Phương tiện phi ngôn ngữ trong văn bản in và điện tử:** hình ảnh, biểu đồ, bảng, sơ đồ, số liệu; trong văn bản điện tử còn có video, âm thanh. Tác dụng: minh hoạ trực quan; làm bằng chứng; tóm lược nhiều số liệu; tạo ấn tượng, thu hút.
+**Cách đọc biểu đồ:** xem tên biểu đồ; trục và đơn vị; so sánh các cột hay đường; rút ra nhận xét.
+
 ## Ví dụ
 
 **So sánh hai cách đọc nhan đề.** Thoạt đầu, em có thể chờ tin hoa nở ở đâu và lúc nào. Đọc hết bài, em nhận ra tác giả còn kể về người kiên trì đưa tin và suy ngẫm về những điều đáng được báo chí quan tâm.
+
+**Ví dụ 2.** Biểu đồ cột (tự đặt): số bạn đọc sách trong ba tháng: tháng 1 có 20 bạn, tháng 2 có 30 bạn, tháng 3 có 45 bạn.
+Bước 1. Số bạn tăng dần qua từng tháng.
+Bước 2. Từ tháng 1 đến tháng 3 tăng 45 - 20 = 25 bạn.
+Bước 3. Nhận xét: phong trào đọc sách phát triển.
 
 ## Dễ nhầm
 
@@ -71,3 +79,18 @@ D. Quan tâm tới thiên nhiên quanh mình
 Đáp án: D
 Giải thích: Một mùa hoa cũng có ý nghĩa với đời sống cộng đồng.
 
+5. Phương tiện nào là phương tiện phi ngôn ngữ?
+A. Câu tục ngữ
+B. Đoạn văn kể chuyện
+C. Biểu đồ, hình ảnh minh hoạ
+D. Bài thơ
+Đáp án: C
+Giải thích: Biểu đồ và hình ảnh truyền thông tin không bằng chữ.
+
+6. Theo biểu đồ trong ví dụ, từ tháng 1 đến tháng 3 số bạn đọc sách tăng thêm bao nhiêu?
+A. 65 bạn
+B. 10 bạn
+C. 15 bạn
+D. 25 bạn
+Đáp án: D
+Giải thích: 45 - 20 = 25.

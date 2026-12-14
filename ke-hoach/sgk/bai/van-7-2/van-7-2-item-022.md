@@ -29,9 +29,21 @@ Dấu chấm lửng được viết thành ba chấm liên tiếp. Khi đọc th
 
 **Làm chậm nhịp câu để chuẩn bị cho một điều bất ngờ.** Dấu chấm lửng có thể khiến người đọc chờ đợi rồi bật cười khi biết kết quả.
 
+**Cách nhận biết công dụng**
+- Ba chấm ở cuối một danh sách: liệt kê chưa hết. Ví dụ: *Mẹ mua cam, quýt, bưởi…*
+- Ba chấm ngay trong lời nhân vật: ngập ngừng. Ví dụ: *Con… con xin lỗi mẹ.*
+- Ba chấm trước một kết quả bất ngờ: giãn nhịp hài hước. Ví dụ: *Cả lớp chăm chú nghe giảng, chỉ có một bạn… đang ngủ.*
+Muốn chắc chắn, hãy bỏ dấu chấm lửng đi rồi đọc lại xem nghĩa hay nhịp câu thay đổi thế nào.
+
 ## Ví dụ
 
 **Đọc câu “Sau cả buổi tìm kho báu, chúng tôi đào được… một củ khoai”.** Thử bỏ dấu chấm lửng rồi đọc lại. Thông tin về vật tìm được vẫn còn nguyên, nhưng người nghe có ít thời gian hơn để tưởng tượng về kho báu. Sự chênh lệch giữa điều mong đợi và kết quả tạo tiếng cười.
+
+**Ví dụ 2.** Xác định công dụng của dấu chấm lửng trong từng câu.
+(a) Trong cặp em có sách, vở, bút… → chưa liệt kê hết.
+(b) "Em… em chưa làm xong bài", Lan lí nhí. → ngập ngừng.
+(c) Bố hứa tặng em một món quà bất ngờ… một quyển vở mới. → giãn nhịp hài hước.
+**Ví dụ 3.** Viết lại để dùng ba chấm cho hài hước: "Thầy tuyên bố sẽ phát phần thưởng. Phần thưởng là một lời khen." → "Thầy tuyên bố sẽ phát phần thưởng… là một lời khen."
 
 ## Dễ nhầm
 
@@ -77,3 +89,18 @@ D. Chuẩn bị cho kết quả bất ngờ
 Đáp án: D
 Giải thích: Người nghe chờ kho báu nhưng lại gặp củ khoai.
 
+5. Dấu chấm lửng trong "Trên bàn có bút, thước, tẩy…" cho biết điều gì?
+A. Người nói sợ hãi
+B. Còn đồ vật khác chưa kể
+C. Câu hỏi đã kết thúc
+D. Nhân vật đang ngập ngừng
+Đáp án: B
+Giải thích: Dấu ba chấm cuối danh sách báo hiệu chưa liệt kê hết.
+
+6. Công dụng của dấu chấm lửng trong "Con… con muốn nói với mẹ điều này" là gì?
+A. Ghi lại lời nói ngập ngừng
+B. Liệt kê chưa hết
+C. Tạo tiếng cười bất ngờ
+D. Dẫn lời trực tiếp
+Đáp án: A
+Giải thích: Lời nhân vật bị ngắt quãng nên dấu ba chấm thể hiện sự ngập ngừng.

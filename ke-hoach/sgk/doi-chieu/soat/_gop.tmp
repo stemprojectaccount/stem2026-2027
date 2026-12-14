@@ -1,55 +1,33 @@
-toan-6-1-lesson-6 | DBACDA | 
-toan-6-1-lesson-11 | BDACBD | 
-toan-6-1-lesson-12 | CADBBC | 
-toan-6-1-lesson-14 | CADBDA | 
-toan-6-1-lesson-17 | CADBBC | 
-toan-6-1-lesson-19 | ACBDBC | 
-toan-6-1-lesson-21 | BDACDC | 
-toan-6-1-lesson-22 | CADBCB | 
-toan-6-1-item-036 | BDACCD | 
-toan-6-1-item-037 | BDACCA | 
-toan-6-2-lesson-25 | CADBCA | 
-toan-6-2-lesson-27 | ABDCBC | 
+sudia-6-1-lich-su-lesson-5 | DBCADA |
+sudia-6-1-lich-su-lesson-6 | CDABBC |
+sudia-6-1-lich-su-lesson-9 | ACDBBC | "206 TCN: nhà Hán thành lập, đến năm 220 thì sụp đổ (khoảng 426 năm...)" -> khoảng 425 năm (206 TCN đến 220 SCN, không có năm 0)
+sudia-6-1-dia-li-lesson-1 | ACBDBB |
+sudia-6-1-dia-li-lesson-2 | BDCAAD |
+sudia-6-1-dia-li-lesson-3 | BABBBD |
+sudia-6-1-dia-li-lesson-4 | BBBCBA |
+sudia-6-1-dia-li-lesson-5 | ACBCDB |
+sudia-6-1-dia-li-lesson-6 | BCABBB |
+sudia-6-1-dia-li-lesson-7 | BBACCA |
+sudia-6-1-dia-li-lesson-9 | ACCBDC | "Tổ kiến thường có cửa quay về hướng nam hoặc đông nam; rêu mọc phía tây hoặc bắc" là mẹo dân gian không đáng tin để định hướng -> bỏ hoặc ghi rõ chỉ là dấu hiệu tham khảo, không chắc chắn (Câu 4 dựa vào ý này nên nên đổi câu)
+sudia-6-1-dia-li-lesson-10 | BCADDA |
 
-toan-6-2-lesson-29 | ACBDCD | 
-toan-6-2-lesson-31 | BDACCC | 
-toan-6-2-lesson-32 | ACBDBC | 
-toan-6-2-lesson-34 | CADBBC | Ví dụ 5: "AM=3 cm, MB=4 cm, AB=8 cm ... A hoặc B có thể nằm giữa" → số liệu bất khả thi vì ba điểm thẳng hàng thì một khoảng phải bằng tổng hai khoảng kia (8≠3+4, 4≠3+8, 3≠4+8); sửa AB=8 cm thành AB=1 cm (khi đó A nằm giữa M và B vì MA+AB=MB) hoặc AB=7 cm (M nằm giữa)
-toan-6-2-lesson-35 | ACBDAB | 
-toan-6-2-lesson-38 | BDACBD | 
-toan-6-2-lesson-39 | ACBDBC | 
-toan-6-2-lesson-40 | BDACAC | 
-toan-6-2-lesson-43 | BDACCB | 
-toan-6-2-item-033 | BCADBA | 
-toan-6-2-item-034 | BCADCA | 
+sudia-6-1-dia-li-lesson-11 | CCBDBC |
+sudia-6-1-dia-li-lesson-12 | BCCACC |
+sudia-6-2-lich-su-lesson-14 | ACBDBA |
+sudia-6-2-lich-su-lesson-16 | DACBCB |
+sudia-6-2-dia-li-lesson-14 | CABCCA |
+sudia-6-2-dia-li-lesson-15 | BCADBB |
+sudia-6-2-dia-li-lesson-16 | CBCBBB |
+sudia-6-2-dia-li-lesson-17 | BCADCC |
+sudia-6-2-dia-li-lesson-18 | ABCCBC |
+sudia-6-2-dia-li-lesson-20 | ABDCBC |
+sudia-6-2-dia-li-lesson-21 | CABCAA |
+sudia-6-2-dia-li-lesson-22 | BDCAAC |
 
-khtn-6-1-lesson-1 | BCADBC | 
-khtn-6-1-lesson-2 | BDACCA | 
-khtn-6-1-lesson-5 | ACBDBC | 
-khtn-6-1-lesson-6 | BCADBC | 
-khtn-6-1-lesson-7 | CBADCA | 
-khtn-6-1-lesson-8 | BDACAB | 
-khtn-6-1-lesson-10 | BCADCB | 
-khtn-6-1-lesson-11 | CABDCD | 
-khtn-6-1-lesson-12 | BDACDA | 
-khtn-6-1-lesson-14 | BCADAC | 
-khtn-6-1-lesson-16 | CABDAC | 
-khtn-6-1-lesson-17 | BACDDA | 
-
-khtn-6-1-lesson-18 | ACBDBC | 
-khtn-6-1-lesson-21 | ACBDDB | 
-khtn-6-2-lesson-28 | ACBDAB | 
-khtn-6-2-lesson-29 | DABCAB | 
-khtn-6-2-lesson-30 | BACDCA | 
-khtn-6-2-lesson-32 | BCADAB | 
-khtn-6-2-lesson-34 | BDACCB | 
-khtn-6-2-lesson-38 | DABCBD | 
-khtn-6-2-lesson-39 | BACDCB | 
-khtn-6-2-lesson-41 | BCADAC | 
-khtn-6-2-lesson-44 | BCADAB | 
-khtn-6-2-lesson-46 | ABCDBA | 
-
-khtn-6-2-lesson-47 | BDACAB | 
-khtn-6-2-lesson-52 | BDACCA | 
-khtn-6-2-lesson-53 | ACBDBA | 
+sudia-6-2-dia-li-lesson-23 | BCABAA |
+sudia-6-2-dia-li-lesson-24 | ABCACC |
+sudia-6-2-dia-li-lesson-25 | BCBABD |
+sudia-6-2-dia-li-lesson-27 | ABCDBC |
+sudia-6-2-dia-li-lesson-28 | BACBAB |
+sudia-6-2-dia-li-lesson-29 | CBABCA |
 

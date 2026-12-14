@@ -1151,11 +1151,9 @@
   "notes": []
  },
  "sudia-6-1-lich-su-lesson-5": {
-  "hash": "51a286cd2082",
+  "hash": "2e00c943ba2f",
   "wrong": [],
-  "notes": [
-   "Hang Đồng Nội thuộc tỉnh Hòa Bình, không phải 'nay thuộc tỉnh Phú Thọ'."
-  ]
+  "notes": []
  },
  "van-6-2-unit-6": {
   "hash": "831ad3097bea",
@@ -1183,7 +1181,7 @@
   "notes": []
  },
  "sudia-6-1-lich-su-lesson-6": {
-  "hash": "52ba501c19d8",
+  "hash": "f82a067bc75b",
   "wrong": [],
   "notes": []
  },
@@ -1198,9 +1196,11 @@
   "notes": []
  },
  "sudia-6-1-lich-su-lesson-9": {
-  "hash": "e8bae6ba10e6",
+  "hash": "ea3bc41e957c",
   "wrong": [],
-  "notes": []
+  "notes": [
+   "\"206 TCN: nhà Hán thành lập, đến năm 220 thì sụp đổ (khoảng 426 năm...)\" -> khoảng 425 năm (206 TCN đến 220 SCN, không có năm 0)"
+  ]
  },
  "sudia-6-1-lich-su-lesson-10": {
   "hash": "c1ab0aea270b",
@@ -1228,7 +1228,7 @@
   "notes": []
  },
  "sudia-6-2-lich-su-lesson-14": {
-  "hash": "3029092b6881",
+  "hash": "4097d866eee0",
   "wrong": [],
   "notes": []
  },
@@ -1238,7 +1238,7 @@
   "notes": []
  },
  "sudia-6-2-lich-su-lesson-16": {
-  "hash": "786c0c9dcf48",
+  "hash": "47c3b94cca76",
   "wrong": [],
   "notes": []
  },
@@ -2652,67 +2652,67 @@
   ]
  },
  "sudia-6-1-dia-li-lesson-1": {
-  "hash": "ce10ccc3ed01",
+  "hash": "6635c4b90085",
   "wrong": [],
   "notes": []
  },
  "sudia-6-1-dia-li-lesson-2": {
-  "hash": "b6338f393aee",
+  "hash": "6f65607e9d82",
   "wrong": [],
   "notes": []
  },
  "sudia-6-1-dia-li-lesson-3": {
-  "hash": "1a5f12286fd4",
+  "hash": "36e38069c9ae",
   "wrong": [],
   "notes": []
  },
  "sudia-6-1-dia-li-lesson-5": {
-  "hash": "5ae7835d1fc1",
+  "hash": "1d7b2f24fbcb",
   "wrong": [],
   "notes": []
  },
  "sudia-6-1-dia-li-lesson-6": {
-  "hash": "0ed3d0972540",
+  "hash": "05ea4ebe098f",
   "wrong": [],
   "notes": []
  },
  "sudia-6-1-dia-li-lesson-7": {
-  "hash": "6859d58c25ec",
+  "hash": "146f8a9c21f5",
   "wrong": [],
   "notes": []
  },
  "sudia-6-2-dia-li-lesson-14": {
-  "hash": "46effe4a3365",
+  "hash": "c4b893ebfe58",
   "wrong": [],
   "notes": []
  },
  "sudia-6-2-dia-li-lesson-16": {
-  "hash": "38675aaacb70",
+  "hash": "29837f0f42ff",
   "wrong": [],
   "notes": []
  },
  "sudia-6-2-dia-li-lesson-18": {
-  "hash": "ad645367e3a3",
+  "hash": "2464128e0ec4",
   "wrong": [],
   "notes": []
  },
  "sudia-6-2-dia-li-lesson-20": {
-  "hash": "bbc11b561409",
+  "hash": "db5f3873ad2a",
   "wrong": [],
   "notes": []
  },
  "sudia-6-2-dia-li-lesson-21": {
-  "hash": "ca26a44472c2",
+  "hash": "a6cac7d89817",
   "wrong": [],
   "notes": []
  },
  "sudia-6-2-dia-li-lesson-23": {
-  "hash": "468dc1b53f94",
+  "hash": "f0ffd945fdb7",
   "wrong": [],
   "notes": []
  },
  "sudia-6-2-dia-li-lesson-24": {
-  "hash": "395ed3067b5a",
+  "hash": "e27a0e2aa2b5",
   "wrong": [],
   "notes": []
  },
@@ -3098,12 +3098,12 @@
   "notes": []
  },
  "sudia-6-2-dia-li-lesson-22": {
-  "hash": "3d8c517228e9",
+  "hash": "c1f99b213a02",
   "wrong": [],
   "notes": []
  },
  "sudia-6-2-dia-li-lesson-25": {
-  "hash": "8d313c265d56",
+  "hash": "de734990afed",
   "wrong": [],
   "notes": []
  },
@@ -3113,7 +3113,7 @@
   "notes": []
  },
  "sudia-6-2-dia-li-lesson-27": {
-  "hash": "9f252fa54e3a",
+  "hash": "ff9638df5a4e",
   "wrong": [],
   "notes": []
  },
@@ -5010,17 +5010,19 @@
   "notes": []
  },
  "sudia-6-1-dia-li-lesson-9": {
-  "hash": "ae4de6d867e5",
+  "hash": "c399e609d766",
   "wrong": [],
-  "notes": []
+  "notes": [
+   "\"Tổ kiến thường có cửa quay về hướng nam hoặc đông nam; rêu mọc phía tây hoặc bắc\" là mẹo dân gian không đáng tin để định hướng -> bỏ hoặc ghi rõ chỉ là dấu hiệu tham khảo, không chắc chắn (Câu 4 dựa vào ý này nên nên đổi câu)"
+  ]
  },
  "sudia-6-2-dia-li-lesson-28": {
-  "hash": "a348b0d1c480",
+  "hash": "d68468455f51",
   "wrong": [],
   "notes": []
  },
  "sudia-6-2-dia-li-lesson-29": {
-  "hash": "91d326a8fbd5",
+  "hash": "f5ec0a6a09f4",
   "wrong": [],
   "notes": []
  },
@@ -5745,5 +5747,35 @@
   "notes": [
    "\"các mỏ cát thủy văn có giá trị cao\" không phải thuật ngữ địa lí → \"cát thủy tinh (sa khoáng ti-tan)\""
   ]
+ },
+ "sudia-6-1-dia-li-lesson-4": {
+  "hash": "6ef5a354fe94",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-6-1-dia-li-lesson-10": {
+  "hash": "5aed112f761c",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-6-1-dia-li-lesson-11": {
+  "hash": "2302bda47f75",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-6-1-dia-li-lesson-12": {
+  "hash": "d9f983840337",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-6-2-dia-li-lesson-15": {
+  "hash": "e96742cd0e44",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-6-2-dia-li-lesson-17": {
+  "hash": "bc73f0e68fba",
+  "wrong": [],
+  "notes": []
  }
 }

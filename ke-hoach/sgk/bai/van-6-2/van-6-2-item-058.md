@@ -24,6 +24,15 @@ Tiếp đó, văn bản giúp người đọc hiểu vì sao nước và ánh s�
 
 Các chú thích giúp giải nghĩa thuật ngữ. Em có thể đọc lại cả câu sau khi xem chú thích để hiểu thuật ngữ ấy đóng vai trò gì trong lời giải thích.
 
+**Danh mục đọc mở rộng văn bản thông tin (gợi ý nhóm và nguồn)**
+- Khoa học thường thức: bộ sách *Mười vạn câu hỏi vì sao*; các bài khoa học trong báo *Thiếu niên Tiền phong*, *Nhi đồng*.
+- Tự nhiên, môi trường: các bài đã học *Trái Đất – cái nôi của sự sống*, *Các loài chung sống với nhau như thế nào?*, *Sinh vật trên Trái Đất được hình thành như thế nào?*.
+- Địa lí, lịch sử, văn hoá: bài giới thiệu di tích, lễ hội trên cổng thông tin chính thống của bảo tàng, địa phương.
+- Sức khoẻ, kĩ năng sống: thông báo, hướng dẫn của trường, ngành y tế.
+Mục tiêu cả năm là đọc đủ số lượng văn bản thông tin; em ghi mỗi bài vào phiếu.
+
+**Phiếu đọc.** Ghi: nhan đề, nguồn; thông tin chính; hai chi tiết hoặc số liệu; phương tiện phi ngôn ngữ (hình, bảng); điều em học được; mức độ tin cậy của nguồn.
+
 ## Ví dụ
 
 **Hai nhận định có chắc chắn như nhau không?** Việc tìm thấy sinh vật ở biển sâu là một kết quả quan sát. Từ đó, một số nhà khoa học đặt giả thuyết về nơi xuất hiện sự sống đầu tiên. Kết quả quan sát gợi ra câu hỏi mới nhưng chưa tự nó chứng minh giả thuyết.
@@ -71,3 +80,18 @@ D. Có thể
 Đáp án: D
 Giải thích: Cụm từ này để ngỏ khả năng khác.
 
+5. Khi đọc văn bản thông tin, mục nào trong phiếu giúp kiểm tra độ tin cậy?
+A. Tên nhân vật
+B. Màu chữ
+C. Số trang trống
+D. Nguồn của văn bản
+Đáp án: D
+Giải thích: Biết nguồn từ đâu giúp đánh giá thông tin có đáng tin hay không.
+
+6. Nguồn nào phù hợp để đọc thêm văn bản thông tin?
+A. Lời truyền miệng
+B. Tin đồn chưa rõ nguồn
+C. Báo, cổng thông tin chính thống của bảo tàng, nhà trường
+D. Bài đăng ẩn danh
+Đáp án: C
+Giải thích: Nguồn chính thống thường kiểm chứng thông tin trước khi đăng.

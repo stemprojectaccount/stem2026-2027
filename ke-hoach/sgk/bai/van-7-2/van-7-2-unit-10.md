@@ -26,6 +26,10 @@ Em hãy nghĩ đến một cuốn sách em thích và nhân vật trong đó khi
 - Các bước đọc và giới thiệu sách: chọn sách, đọc, ghi chép, tóm tắt, nêu cảm nhận, trình bày trước lớp.
 - Các bước viết bài phân tích nhân vật: giới thiệu tác phẩm và nhân vật, nêu đặc điểm nhân vật kèm dẫn chứng, nhận xét ý nghĩa, kết bài.
 
+**Đọc mở rộng (gợi ý tác phẩm có thật).** Truyện: *Đất rừng phương Nam* (Đoàn Giỏi), *Tuổi thơ dữ dội* (Phùng Quán), *Những ngày thơ ấu* (Nguyên Hồng), *Tôi thấy hoa vàng trên cỏ xanh* (Nguyễn Nhật Ánh), *Hoàng tử bé* (Ăng-toan đơ Xanh-tơ Ê-xu-pe-ri), *Không gia đình* (Héc-to Ma-lô), *Những tấm lòng cao cả* (Ét-môn-đô đơ A-mi-xi). Thơ: *Góc sân và khoảng trời* (Trần Đăng Khoa). Ngoài ra: ca dao, tục ngữ, truyện ngụ ngôn. Mục tiêu là đọc đủ số lượng văn bản văn học trong năm học.
+**Nhật kí đọc:** ngày đọc, tên tác phẩm, tác giả; nhân vật hoặc hình ảnh em nhớ; một chi tiết em thích; bài học.
+**Học thuộc thơ:** chia khổ, đọc theo nhịp, hình dung hình ảnh, che chữ nhắc lại, ôn sau một ngày.
+
 ## Ví dụ
 **Ví dụ 1.** Phân tích nhân vật trong một cuốn sách đã đọc.
 Bước 1. Chọn nhân vật và ghi ra ba đặc điểm nổi bật của nhân vật.
@@ -78,3 +82,19 @@ C. Chỉ để trang trí cho bài văn thêm đẹp.
 D. Làm sáng tỏ nhận xét về nhân vật.
 Đáp án: D
 Giải thích: Dẫn chứng cụ thể từ tác phẩm giúp nhận xét về nhân vật trở nên có căn cứ, thuyết phục người đọc.
+
+5. Nhật kí đọc nên ghi những mục nào?
+A. Chỉ ghi số trang
+B. Chỉ ghi giá sách
+C. Tên tác phẩm, tác giả, chi tiết em thích và bài học
+D. Chỉ chép lại cả tác phẩm
+Đáp án: C
+Giải thích: Nhật kí đọc ghi suy nghĩ riêng của em về điều đã đọc.
+
+6. Cách học thuộc thơ nào hợp lí?
+A. Đọc một lần rồi bỏ
+B. Chia khổ, đọc theo nhịp, nhắc lại và ôn sau một ngày
+C. Chỉ nhìn chữ không đọc
+D. Học một lần mà không hiểu nghĩa
+Đáp án: B
+Giải thích: Hiểu nghĩa, đọc theo nhịp và ôn lại giúp nhớ lâu.

@@ -37,6 +37,8 @@ Nhịp thơ có thể thay đổi theo cảm xúc, không bắt buộc giữ m�
 
 **Phần viết, nói và nghe.** Em sẽ tập làm thơ bốn chữ hoặc năm chữ, viết đoạn văn ghi lại cảm xúc về một bài thơ và trình bày suy nghĩ về một vấn đề đời sống.
 
+**Tìm từ ngữ, hình ảnh bộc lộ cảm xúc.** Làm theo ba bước: (1) gạch từ chỉ cảm xúc (nhớ, thương, bồi hồi) và hình ảnh gợi cảm (so sánh, ẩn dụ); (2) xem giọng điệu (thiết tha, tự hào); (3) nêu điều người viết cảm nhận và từ nào cho thấy điều đó.
+
 ## Ví dụ
 **Ví dụ 1.** Đọc khổ thơ tự viết và nhận xét thể thơ, vần, nhịp:
 "Chiều nghiêng bóng nắng
@@ -50,6 +52,13 @@ Bước 3. Ngắt nhịp: "Chiều nghiêng / bóng nắng", nhịp 2/2.
 **Ví dụ 2.** Câu "Bà cụ đã yếu đi nhiều." dùng thay cho câu nào? Tác dụng?
 Bước 1. Ý trực tiếp là sức khoẻ của cụ rất kém.
 Bước 2. Cách nói nhẹ đi giúp người thân bớt buồn. Đó là nói giảm nói tránh.
+
+**Ví dụ 3.** Phân tích hai dòng thơ tự đặt:
+Mẹ đi, hương lúa còn thơm
+Con ngồi đếm nắng bên hiên đợi chiều
+Bước 1. "Hương lúa còn thơm", "đếm nắng", "đợi chiều" là hình ảnh gợi cảm.
+Bước 2. Hành động "đếm nắng" cho thấy con ngồi lâu, rất nhớ mẹ.
+Bước 3. Cảm xúc: nỗi nhớ mẹ nhẹ nhàng, thiết tha.
 
 ## Dễ nhầm
 - Đếm số dòng thay vì số tiếng để xác định thể thơ. Phải đếm số tiếng trong một dòng.
@@ -92,3 +101,19 @@ C. Vì dòng ngắn, có vần và nhịp đều, gần với đồng dao
 D. Vì không cần vần và nhịp như các thể thơ khác
 Đáp án: C
 Giải thích: Dòng thơ ngắn cùng vần, nhịp rõ ràng tạo nhạc điệu dễ nhớ.
+
+5. Điều nào giúp nhận ra cảm xúc của người viết trong thơ?
+A. Số dòng của bài
+B. Từ ngữ, hình ảnh gợi cảm xúc
+C. Tên nhà in
+D. Màu sắc trang bìa
+Đáp án: B
+Giải thích: Cảm xúc thể hiện qua từ ngữ và hình ảnh người viết chọn.
+
+6. Trong ví dụ, hình ảnh "đếm nắng bên hiên" gợi điều gì?
+A. Con sợ nắng
+B. Con đang ôn bài
+C. Con vui vì được chơi
+D. Con chờ đợi, nhớ mẹ
+Đáp án: D
+Giải thích: Ngồi đếm nắng và đợi chiều cho thấy nỗi chờ mong, nhớ nhung.

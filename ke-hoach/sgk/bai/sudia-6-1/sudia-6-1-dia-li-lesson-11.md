@@ -1,7 +1,6 @@
 ---
 id: sudia-6-1-dia-li-lesson-11
 title: Quá trình nội sinh và quá trình ngoại sinh. Hiện tượng tạo núi
-checked: yes
 nguon: gemini
 timanh: tectonic plates movement; mountain building process
 images:

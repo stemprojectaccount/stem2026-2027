@@ -22,9 +22,24 @@ Khi đọc *Cô Tô*, hãy chú ý sự thay đổi của cảnh đảo sau bão
 
 Chủ đề còn có thơ. Trong *Cửu Long Giang ta ơi*, kí ức lớp học mở ra hình dung về dòng sông. Em có thể so sánh chuyến đi trong tưởng tượng ấy với trải nghiệm trực tiếp của người viết du kí.
 
+**Hồi kí** ghi lại những người, việc người viết đã trải qua hoặc chứng kiến trong quá khứ. Thường kể ngôi thứ nhất, giọng hồi tưởng ("hồi ấy", "ngày đó"). **Du kí** ghi chép một chuyến đi theo trình tự di chuyển, nêu địa điểm, cảnh vật, con người kèm cảm xúc.
+
+| | Hồi kí | Du kí | Truyện hư cấu |
+|---|---|---|---|
+| Nội dung | Quá khứ của người viết | Một chuyến đi có thật | Việc do tác giả tưởng tượng |
+| Trình tự | Theo thời gian hồi tưởng | Theo hành trình | Theo cốt truyện |
+| Người kể | Chính tác giả | Chính tác giả | Do tác giả tạo ra |
+
+Dấu hiệu nhận biết kí: có thời gian, địa điểm cụ thể; người kể là tác giả; chỉ ghi điều tận mắt thấy hoặc đã trải qua. *Những ngày thơ ấu* của Nguyên Hồng là một tác phẩm hồi kí.
+
 ## Ví dụ
 
 **Thử ghi chép khi qua cầu.** “Từ giữa cầu, tôi nhìn thấy ba chiếc thuyền đang ghé bờ. Tiếng mái chèo khua nước làm tôi nhớ những buổi theo ông đi chợ.” Câu đầu ghi điều quan sát được. Câu sau nối âm thanh thực với kí ức riêng.
+
+**Ví dụ 2.** Đoạn tự đặt: "Hồi ấy tôi mới lên tám. Mỗi chiều, tôi theo bà ra bến nhặt vỏ sò."
+Bước 1. Có mốc "hồi ấy" và xưng "tôi" nhớ lại chuyện đã qua.
+Bước 2. Chuyện nhỏ, cụ thể, có thật của người viết.
+Bước 3. Kết luận: đây là đoạn hồi kí.
 
 ## Dễ nhầm
 
@@ -69,3 +84,18 @@ D. Các điểm dừng theo thứ tự
 Đáp án: D
 Giải thích: Thứ tự các nơi cho biết đường đi.
 
+5. Đặc điểm nào đúng với hồi kí?
+A. Chỉ gồm những câu tục ngữ
+B. Kể chuyện loài vật biết nói
+C. Kể lại việc người viết đã trải qua trong quá khứ
+D. Luôn viết bằng thơ lục bát
+Đáp án: C
+Giải thích: Hồi kí ghi người thật, việc thật mà tác giả đã trải qua.
+
+6. Trình tự thường thấy trong du kí là gì?
+A. Theo vần của câu thơ
+B. Theo hành trình di chuyển
+C. Theo số liệu thống kê
+D. Theo thứ tự chữ cái
+Đáp án: B
+Giải thích: Du kí ghi một chuyến đi nên thường kể theo thứ tự các chặng đường.

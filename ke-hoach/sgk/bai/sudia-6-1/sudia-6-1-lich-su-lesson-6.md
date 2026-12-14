@@ -38,6 +38,12 @@ Em thử bổ quả dừa bằng một hòn đá, rồi bổ bằng con dao. Con
 **Ở Việt Nam**
 Từ khoảng 2000 năm TCN, con người đã biết làm đồ đồng. Dấu tích có ở các nền văn hoá Phùng Nguyên, Đồng Đậu, Gò Mun (miền Bắc), tiền Sa Huỳnh (miền Trung) và Đồng Nai (miền Nam). Nhờ công cụ đồng, cư dân chuyển xuống vùng đồng bằng ven sông, trồng lúa nước và sống thành xóm làng đông hơn.
 
+**Ba nền văn hoá nối tiếp ở miền Bắc**
+- Phùng Nguyên (Phú Thọ, khoảng 4 000 - 3 500 năm trước): chủ yếu đồ đá mài tinh xảo, gốm có hoa văn khắc vạch, đã biết trồng lúa; đồ đồng mới xuất hiện rất ít.
+- Đồng Đậu (nay thuộc Phú Thọ, khoảng 3 500 - 3 000 năm trước): đồ đồng nhiều hơn như rìu, mũi tên, lưỡi câu; nghề luyện đồng phát triển.
+- Gò Mun (Phú Thọ, khoảng 3 000 - 2 500 năm trước): đồ đồng thau phổ biến, gốm cứng, kĩ thuật cao hơn.
+Ba văn hoá nối nhau, từ đó phát triển lên văn hoá Đông Sơn.
+
 ## Ví dụ
 **Ví dụ 1.** Nối các ý sau thành chuỗi nguyên nhân và kết quả: có người giàu người nghèo; dùng công cụ kim loại; có sản phẩm dư thừa; xã hội nguyên thuỷ tan rã.
 Bước 1. Tìm ý khởi đầu: dùng công cụ kim loại.
@@ -49,6 +55,12 @@ Bước 4. Không còn bình đẳng, nên xã hội nguyên thuỷ tan rã.
 Bước 1. So sánh: đồ chôn theo ở hai mộ chênh lệch rõ về số lượng và giá trị.
 Bước 2. Suy ra: khi còn sống, hai người có của cải khác nhau.
 Bước 3. Kết luận: thời đó đã có sự phân hoá giàu nghèo.
+
+**Ví dụ 3.** Xếp Phùng Nguyên, Gò Mun, Đồng Đậu theo thứ tự thời gian.
+Bước 1. Phùng Nguyên sớm nhất: đồ đá là chính.
+Bước 2. Đồng Đậu sau đó: đồ đồng tăng lên.
+Bước 3. Gò Mun muộn nhất: đồ đồng thau phổ biến.
+Thứ tự: Phùng Nguyên, Đồng Đậu, Gò Mun.
 
 ## Dễ nhầm
 - Nghĩ rằng có kim loại là con người bỏ ngay đồ đá. Thực ra đồ đá vẫn được dùng song song trong thời gian dài.
@@ -91,3 +103,19 @@ C. Nhờ vùng núi đã hết sạch cây rừng
 D. Nhờ biết đóng tàu lớn đi ra biển xa
 Đáp án: B
 Giải thích: Công cụ đồng giúp họ khai phá vùng đất mới. Đất ven sông có phù sa và nước nên hợp trồng lúa nước.
+
+5. Trong ba văn hoá, văn hoá nào sớm nhất và chủ yếu dùng đồ đá mài tinh xảo, đồ đồng rất ít?
+A. Gò Mun
+B. Phùng Nguyên
+C. Đồng Đậu
+D. Đông Sơn
+Đáp án: B
+Giải thích: Phùng Nguyên sớm nhất, đồ đồng mới xuất hiện rất ít; đồ đồng tăng dần ở Đồng Đậu và Gò Mun.
+
+6. Thứ tự đúng của các văn hoá từ sớm đến muộn là gì?
+A. Gò Mun, Đồng Đậu, Phùng Nguyên
+B. Đồng Đậu, Phùng Nguyên, Gò Mun
+C. Phùng Nguyên, Đồng Đậu, Gò Mun
+D. Phùng Nguyên, Gò Mun, Đồng Đậu
+Đáp án: C
+Giải thích: Ba văn hoá nối tiếp nhau theo thứ tự Phùng Nguyên, Đồng Đậu, Gò Mun, rồi tới Đông Sơn.

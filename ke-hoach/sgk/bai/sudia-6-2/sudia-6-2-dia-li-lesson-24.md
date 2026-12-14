@@ -22,11 +22,33 @@ Em hãy quan sát một khu rừng xanh tốt quanh năm và tự hỏi vì sao 
 - Động vật vô cùng đa dạng với nhiều loài chim, thú, côn trùng sinh sống trên cây hoặc dưới mặt đất.
 - Vai trò giữ cân bằng khí hậu, cung cấp ô-xy và là ngôi nhà chung của hàng triệu sinh vật.
 
+**Số liệu khí hậu.** Rừng mưa nhiệt đới có nhiệt độ trung bình năm thường từ khoảng 25 độ C trở lên, lượng mưa phần lớn trên 2 000 mm mỗi năm, mưa nhiều quanh năm hoặc mưa nhiều vào một mùa dài.
+
+**Các tầng của rừng.**
+- Tầng vượt tán: những cây rất cao, vươn lên trên mặt tán rừng.
+- Tầng tán rừng: tán cây dày, che kín bầu trời, nơi nhiều chim, khỉ sinh sống.
+- Tầng dưới tán: cây nhỏ, ưa bóng, nhiều dây leo.
+- Tầng cây bụi và thảm mục: tối, ẩm, nhiều nấm, côn trùng và sinh vật phân huỷ.
+
+**Sinh vật.** Rừng có hàng nghìn loài cây gỗ lớn, dây leo, phong lan; động vật như khỉ, vẹt, trăn, báo, côn trùng. Rừng mưa A-ma-dôn ở Nam Mỹ là rừng mưa nhiệt đới lớn nhất thế giới. Ở nước ta, vườn quốc gia Cúc Phương là khu rừng nhiệt đới nổi tiếng.
+
+**Vai trò và nguy cơ.** Rừng hút khí CO2, nhả khí oxy, giữ nước, hạn chế lũ và xói mòn, là nơi sống của rất nhiều loài. Phá rừng làm mất nơi ở của sinh vật, đất bị xói mòn, lũ lụt tăng và làm khí hậu nóng lên.
+
 ## Ví dụ
 **Ví dụ 1.** Xác định đặc điểm khí hậu của vùng phân bố rừng nhiệt đới.
 Bước 1. Nhớ lại vị trí của rừng nhiệt đới là nằm gần đường Xích đạo.
 Bước 2. Suy ra nơi đây nhận được lượng nhiệt lớn từ mặt trời và có mưa nhiều quanh năm.
 Bước 3. Kết luận khí hậu nóng ẩm là yếu tố quyết định sự phát triển của rừng.
+
+**Ví dụ 2.** Vì sao dưới đáy rừng nhiệt đới thường tối và ẩm?
+Bước 1. Tán rừng dày che gần hết ánh sáng.
+Bước 2. Mưa nhiều và cây giữ nước nên ẩm.
+Bước 3. Vì vậy dưới đáy rừng chủ yếu là cây ưa bóng, nấm và sinh vật phân huỷ.
+
+**Ví dụ 3.** Rừng đầu nguồn sông bị chặt phá. Điều gì có thể xảy ra?
+Bước 1. Mất cây nên nước mưa chảy nhanh xuống sông, ít ngấm vào đất.
+Bước 2. Đất bị xói mòn, sông dễ lên nhanh gây lũ.
+Bước 3. Mùa khô thiếu nước hơn. Vì vậy cần bảo vệ rừng, trồng lại rừng.
 
 ## Dễ nhầm
 - Nhầm lẫn giữa vị trí phân bố của rừng nhiệt đới quanh xích đạo với các khu rừng ôn đới ở vùng vĩ độ cao hơn.
@@ -68,3 +90,19 @@ C. Vì chúng làm tăng thêm diện tích đất ngập mặn ven biển.
 D. Vì chúng làm giảm lượng nước ngọt cho các con sông lớn.
 Đáp án: A
 Giải thích: Rừng nhiệt đới đóng vai trò là lá phổi xanh của Trái Đất, giúp điều hòa khí hậu và bảo vệ môi trường sống.
+
+5. Trong rừng nhiệt đới, những cây rất cao vươn lên trên mặt tán rừng thuộc tầng nào?
+A. Tầng thảm mục
+B. Tầng cây bụi
+C. Tầng vượt tán
+D. Tầng dưới tán
+Đáp án: C
+Giải thích: Tầng vượt tán gồm những cây cao nhất, vươn lên trên mặt tán rừng. Thảm mục và cây bụi ở sát đất.
+
+6. Việc phá rừng đầu nguồn có thể gây hậu quả nào?
+A. Làm đất tốt hơn
+B. Làm giảm lũ lụt
+C. Làm tăng xói mòn đất và nguy cơ lũ
+D. Tăng lượng khí oxy cho Trái Đất
+Đáp án: C
+Giải thích: Mất rừng thì đất bị xói mòn, nước mưa chảy nhanh nên dễ gây lũ. Khí oxy cũng giảm đi.

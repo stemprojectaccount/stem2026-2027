@@ -49,6 +49,14 @@ Trong giờ sinh hoạt, một bạn nói: "Học sinh lớp 7 nên làm việc 
   - Trả lời một ý kiến khác để bài chặt chẽ hơn.
 - **Kết bài:** khẳng định lại ý kiến là đúng, nêu việc cần làm.
 
+**So sánh hai loại nghị luận**
+| | Về vấn đề đời sống | Phân tích tác phẩm văn học |
+|---|---|---|
+| Bàn về | Hiện tượng, vấn đề xã hội | Tác phẩm, nhân vật, chi tiết |
+| Mục đích | Thuyết phục về cách nghĩ, cách làm | Giúp hiểu cái hay của tác phẩm |
+| Bằng chứng | Sự việc, số liệu thực tế | Chi tiết, từ ngữ trong tác phẩm |
+Mục đích quyết định cách chọn lí lẽ, bằng chứng.
+
 ## Ví dụ
 **Ví dụ 1.** Đoạn thân bài mẫu cho đề "Học sinh nên làm việc nhà mỗi ngày".
 "Làm việc nhà trước hết giúp ta tự lập. Người biết nấu cơm, giặt áo sẽ không lúng túng khi vắng bố mẹ. Hè năm ngoái, mẹ em ốm ba ngày. Nhờ đã quen phụ bếp, em nấu được cháo và canh cho cả nhà. Em nhận ra việc nhỏ làm hằng ngày đã trở thành kĩ năng lúc cần."
@@ -100,3 +108,19 @@ C. Ngày xưa có một khu vườn rất đẹp ở cuối làng.
 D. Tóm lại, góc xanh mang đến nhiều lợi ích cho lớp.
 Đáp án: B
 Giải thích: Mở bài cần dẫn ý kiến và nói rõ thái độ tán thành. Phương án D là câu mở đầu kết bài.
+
+5. Bằng chứng trong bài phân tích tác phẩm văn học chủ yếu lấy từ đâu?
+A. Tin tức thời sự
+B. Số liệu thống kê về dân số
+C. Chi tiết, từ ngữ trong tác phẩm
+D. Ý kiến của người qua đường
+Đáp án: C
+Giải thích: Phân tích tác phẩm phải dựa vào chính tác phẩm.
+
+6. Mục đích của nghị luận về vấn đề đời sống là gì?
+A. Kể chuyện tưởng tượng
+B. Thuyết phục người đọc về cách nghĩ, cách làm
+C. Giải nghĩa từ khó
+D. Chỉ miêu tả cảnh
+Đáp án: B
+Giải thích: Loại nghị luận này đưa ý kiến về vấn đề xã hội để người đọc tán thành.

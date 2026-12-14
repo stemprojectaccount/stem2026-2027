@@ -41,6 +41,11 @@ Nhà nước còn đơn giản, chưa có luật pháp thành văn.
 | Ăn, mặc, ở | Ăn cơm, rau, cá; nam đóng khố, nữ mặc váy; ở nhà sàn, đi thuyền |
 | Tinh thần | Thờ tổ tiên và thần tự nhiên; ăn trầu, nhuộm răng, xăm mình; mở lễ hội |
 
+**Phạm vi và cách xác định trên bản đồ.**
+- Văn Lang (khoảng thế kỉ VII TCN): tập trung ở lưu vực sông Hồng, sông Mã, sông Cả; địa bàn chủ yếu là Bắc Bộ và Bắc Trung Bộ ngày nay. Kinh đô Phong Châu (Phú Thọ).
+- Âu Lạc (208 - 179 TCN): kế tục Văn Lang, mở rộng thêm vùng Âu Việt ở phía bắc (vùng núi Việt Bắc). Kinh đô Phong Khê (Cổ Loa, Hà Nội).
+- Cách làm: tìm ba con sông trên bản đồ; chấm Phong Châu ở ngã ba sông (vùng Việt Trì) và Cổ Loa phía bắc Hà Nội; tô vùng sông Hồng, sông Mã, sông Cả cho Văn Lang, rồi tô thêm vùng núi phía bắc cho Âu Lạc.
+
 ## Ví dụ
 **Ví dụ 1.** Trên mặt trống đồng Đông Sơn có ngôi sao ở giữa, có người giã gạo, nhà sàn, người nhảy múa. Em đọc được gì?
 Bước 1. Ngôi sao nhiều cánh tượng trưng cho Mặt Trời, vị thần mà người xưa kính trọng.
@@ -48,6 +53,10 @@ Bước 2. Cảnh giã gạo cho biết họ trồng lúa và ăn gạo.
 Bước 3. Nhà sàn và người múa cho biết nơi ở và lễ hội của họ.
 
 **Ví dụ 2.** So sánh hai nhà nước. Giống nhau: đều có vua, Lạc hầu, Lạc tướng, Bồ chính. Khác nhau: kinh đô Văn Lang ở Phong Châu, kinh đô Âu Lạc ở Phong Khê; Âu Lạc có quân đội và thành luỹ mạnh hơn.
+
+**Ví dụ 3.** Tính thời gian tồn tại của Âu Lạc và khoảng cách thời gian từ Văn Lang đến Âu Lạc.
+Bước 1. Âu Lạc lập năm 208 TCN, bị Triệu Đà chiếm năm 179 TCN: $208 - 179 = 29$ năm.
+Bước 2. Văn Lang ra đời khoảng thế kỉ VII TCN (khoảng năm 700 đến 601 TCN). Đến năm 208 TCN cách khoảng bốn đến năm thế kỉ.
 
 ## Dễ nhầm
 - Lẫn người đứng đầu. Hùng Vương gắn với Văn Lang, An Dương Vương gắn với Âu Lạc.
@@ -90,3 +99,19 @@ C. Không còn Lạc hầu, Lạc tướng giúp việc vua
 D. Có thành luỹ kiên cố và vũ khí tốt hơn
 Đáp án: D
 Giải thích: Âu Lạc có thành Cổ Loa và nỏ tốt. Vua, Lạc hầu, Lạc tướng và nghề trồng lúa đều đã có từ thời Văn Lang.
+
+5. Nước Văn Lang ra đời vào khoảng thời gian nào?
+A. Thế kỉ III TCN
+B. Thế kỉ VII TCN
+C. Thế kỉ I
+D. Thế kỉ X
+Đáp án: B
+Giải thích: Nhà nước Văn Lang ra đời khoảng thế kỉ VII TCN, sớm hơn Âu Lạc rất nhiều.
+
+6. Nhà nước Âu Lạc tồn tại trong bao nhiêu năm (từ khi lập đến khi bị Triệu Đà chiếm)?
+A. Khoảng 29 năm
+B. Khoảng 100 năm
+C. Khoảng 300 năm
+D. Khoảng 500 năm
+Đáp án: A
+Giải thích: Âu Lạc lập năm 208 TCN và bị Triệu Đà chiếm năm 179 TCN, tức 29 năm.

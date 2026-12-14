@@ -38,6 +38,13 @@ Khi kể chuyện Thánh Gióng cho em nhỏ, em gặp từ "sứ giả". Bé h�
 
 **4. So sánh** là đối chiếu hai sự vật, sự việc có nét giống nhau để lời văn gợi hình, gợi cảm hơn. Từ so sánh hay gặp: như, tựa, giống như, là.
 
+**5. Yếu tố Hán Việt "bất", "phi".** Hai yếu tố đều mang nghĩa phủ định.
+
+| Yếu tố | Nghĩa | Từ chứa nó |
+|---|---|---|
+| bất | không | bất công (không công bằng), bất lực (không đủ sức), bất hạnh (không may) |
+| phi | không phải, trái với | phi nghĩa (trái đạo lí), phi pháp (trái pháp luật) |
+
 ## Ví dụ
 **Ví dụ 1.** "Buôn bán" là từ ghép hay từ láy?
 Bước 1. Xét từng tiếng: "buôn" có nghĩa, "bán" cũng có nghĩa.
@@ -48,6 +55,8 @@ Bước 3. Kết luận: đây là từ ghép. Hai tiếng giống âm đầu ch
 Bước 1. Vế được so sánh: tốc độ của ngựa sắt. Vế dùng để so sánh: tia chớp.
 Bước 2. Nét giống nhau: rất nhanh và sáng loá.
 Bước 3. Tác dụng: người đọc hình dung được sức mạnh, khí thế ra trận của người anh hùng.
+
+**Ví dụ 3.** Giải nghĩa "bất công": bất = không, công = công bằng, nên bất công là không công bằng. Giải nghĩa "phi nghĩa": phi = trái với, nghĩa = lẽ phải, nên phi nghĩa là trái với lẽ phải.
 
 ## Dễ nhầm
 - Thấy hai tiếng giống âm đầu thì vội cho là từ láy. Nếu cả hai tiếng đều có nghĩa và hợp nghĩa với nhau thì là từ ghép, như "tươi tốt", "đi đứng".
@@ -90,3 +99,19 @@ C. Giúp người đọc hình dung rõ màu tóc bạc của bà
 D. Cho biết bà vừa mới đi cắt tóc ngắn về
 Đáp án: C
 Giải thích: Cước có màu trắng. So sánh như vậy làm màu tóc bạc của bà hiện ra cụ thể hơn.
+
+5. Từ "bất công" có nghĩa là gì?
+A. Công lao to lớn
+B. Rất công bằng
+C. Công việc vất vả
+D. Không công bằng
+Đáp án: D
+Giải thích: Bất là không, công là công bằng nên bất công là không công bằng.
+
+6. Trong từ "phi nghĩa", yếu tố "phi" có nghĩa gì?
+A. Bay
+B. Rất nhiều
+C. Trái với, không phải
+D. Giỏi giang
+Đáp án: C
+Giải thích: Ở đây phi là trái với, không phải; phi nghĩa là trái với lẽ phải.

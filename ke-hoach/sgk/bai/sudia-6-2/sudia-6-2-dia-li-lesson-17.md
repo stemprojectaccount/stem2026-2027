@@ -1,7 +1,6 @@
 ---
 id: sudia-6-2-dia-li-lesson-17
 title: Thời tiết và khí hậu. Biến đổi khí hậu
-checked: yes
 nguon: gemini
 timanh: weather forecast climate change; earth atmosphere weather
 images:
@@ -19,16 +18,42 @@ videos:
 ## Kiến thức cần nhớ
 Hôm nay em thấy trời lúc nắng lúc mưa rồi chuyển lạnh thì đó là thời tiết hay khí hậu nhỉ. Em cùng tìm hiểu nhé.
 - Thời tiết là sự biểu hiện của các hiện tượng khí tượng ở một địa phương trong thời gian ngắn và có thể thay đổi nhanh chóng.
-- Kh khí hậu là sự lặp đi lặp lại tình hình thời tiết ở một địa phương trong thời gian dài và đã trở thành quy luật.
+- Khí hậu là sự lặp đi lặp lại tình hình thời tiết ở một địa phương trong thời gian dài và đã trở thành quy luật.
 - Biến đổi khí hậu toàn cầu là sự thay đổi của khí hậu trái đất do các hoạt động của con người làm gia tăng lượng khí thải nhà kính.
 - Biểu hiện chính là nhiệt độ trái đất tăng lên, băng tan ở hai cực và mực nước biển dâng cao cùng các hiện tượng thời tiết cực đoan.
-- Nguyên nhân chủ yếu do việc đốt nhiên liệu hóa học, chặt phá rừng và phát thải khí nhà kính từ các hoạt động sản xuất công nghiệp.
+- Nguyên nhân chủ yếu do việc đốt nhiên liệu hóa thạch, chặt phá rừng và phát thải khí nhà kính từ các hoạt động sản xuất công nghiệp.
+
+**Hai hướng ứng phó.** Giảm nhẹ (giảm nguyên nhân) và thích ứng (làm quen, giảm thiệt hại).
+
+**Biện pháp giảm khí thải và bảo vệ môi trường.**
+- Tiết kiệm điện, nước; tắt thiết bị khi không dùng.
+- Đi bộ, xe đạp, xe buýt thay cho xe cá nhân; dùng năng lượng sạch như điện mặt trời, điện gió.
+- Trồng cây, trồng rừng, bảo vệ rừng vì cây hấp thụ khí CO2.
+- Không đốt rơm rạ, rác bừa bãi; phân loại rác.
+
+**Cảnh báo và phòng chống thiên tai.**
+- Theo dõi bản tin dự báo bão, lũ của Đài Khí tượng Thuỷ văn và chính quyền địa phương.
+- Xây đê, hồ chứa, hệ thống thoát nước; đổi giống cây, thời vụ phù hợp.
+
+**Kĩ năng tự bảo vệ.**
+- Khi có bão: ở trong nhà chắc chắn, chằng chống nhà cửa, tránh xa cây to, cột điện, không ra khơi.
+- Khi có lũ: không đi qua nơi nước chảy xiết, ngắt cầu dao điện, di chuyển lên nơi cao.
+- Chuẩn bị túi khẩn cấp: nước uống, thức ăn khô, đèn pin, thuốc, giấy tờ quan trọng.
 
 ## Ví dụ
 **Ví dụ 1.** Phân biệt thời tiết và khí hậu trong đời sống.
 Bước 1. Xác định thời gian và tính chất của hiện tượng khí tượng.
 Bước 2. Nếu hiện tượng xảy ra trong vài giờ hoặc vài ngày thì đó là thời tiết như hôm nay trời mưa to.
 Bước 3. Nếu hiện tượng lặp lại trong nhiều năm tạo thành quy luật thì đó là khí hậu như mùa đông miền Bắc lạnh và khô.
+
+**Ví dụ 2.** Phân loại các việc sau là giảm nhẹ hay thích ứng: (a) trồng rừng ven đường; (b) đắp đê chống lũ; (c) dùng đèn tiết kiệm điện.
+Bước 1. Việc làm giảm khí nhà kính là giảm nhẹ: (a) cây hấp thụ CO2, (c) giảm tiêu thụ điện.
+Bước 2. Việc giúp chịu được tác động đã xảy ra là thích ứng: (b) đắp đê.
+
+**Ví dụ 3.** Bản tin báo bão sẽ đổ bộ trong 24 giờ tới. Em cần làm gì?
+Bước 1. Theo dõi bản tin chính thức, không tin tin đồn.
+Bước 2. Chằng chống nhà cửa, cất đồ ngoài sân, chuẩn bị túi khẩn cấp.
+Bước 3. Ở trong nhà chắc chắn, ngắt điện khi nước vào nhà, nghe hướng dẫn của chính quyền.
 
 ## Dễ nhầm
 - Nhầm lẫn giữa thời tiết mang tính tạm thời ngắn hạn và khí hậu mang tính ổn định dài hạn của một khu vực.
@@ -69,3 +94,19 @@ C. Chỉ bao gồm hiện tượng mưa và nhiệt độ không khí.
 D. Lặp đi lặp lại lâu dài và trở thành quy luật của một vùng.
 Đáp án: D
 Giải thích: Khí hậu là sự lặp đi lặp lại tình hình thời tiết trong thời gian dài nhiều năm và trở thành quy luật của địa phương đó.
+
+5. Hành động nào sau đây giúp giảm khí thải nhà kính?
+A. Đốt rác ngoài trời
+B. Bật điều hoà cả ngày không cần thiết
+C. Trồng cây và đi xe buýt, xe đạp
+D. Chặt rừng lấy đất
+Đáp án: C
+Giải thích: Trồng cây hấp thụ CO2, đi xe buýt hay xe đạp giúp giảm khí thải. Các việc còn lại làm tăng khí thải.
+
+6. Khi có bão, việc làm nào là an toàn?
+A. Ra bờ biển xem sóng
+B. Đứng dưới gốc cây to
+C. Ở trong nhà chắc chắn và theo dõi bản tin dự báo
+D. Ra khơi đánh cá
+Đáp án: C
+Giải thích: Bão rất nguy hiểm nên cần ở trong nhà chắc chắn, nghe bản tin chính thức. Gốc cây, bờ biển, ra khơi đều rất nguy hiểm.

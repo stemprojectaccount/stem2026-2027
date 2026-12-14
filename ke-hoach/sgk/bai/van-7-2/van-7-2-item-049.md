@@ -26,9 +26,17 @@ Khi sử dụng tài liệu của người khác, em cần cho biết nguồn. N
 
 Danh mục tài liệu tham khảo thường đặt cuối bài. Với sách, cần ghi các thông tin giúp tìm lại sách như tác giả, tên sách, nhà xuất bản và năm xuất bản.
 
+**Thuật ngữ** là từ ngữ biểu thị khái niệm của một ngành khoa học, công nghệ hay lĩnh vực chuyên môn.
+- Đặc điểm: chính xác, có định nghĩa rõ; thường chỉ có một nghĩa trong một lĩnh vực; không mang sắc thái biểu cảm.
+- Chức năng: gọi tên khái niệm, giúp trao đổi chính xác trong văn bản khoa học, hành chính.
+- Ví dụ: *quang hợp* (Sinh học), *hình bình hành* (Toán), *điện trở* (Vật lí), *ẩn dụ* (Ngữ văn).
+
 ## Ví dụ
 
 **Thực hành với từ “thủy triều”.** Đặt số 1 nhỏ sau từ này. Ở chân trang, ghi cùng số và giải thích ngắn gọn rằng đó là hiện tượng mực nước biển lên xuống theo chu kì. Nếu dùng định nghĩa từ một cuốn từ điển, nhớ ghi thông tin nguồn.
+
+**Ví dụ 2.** Tìm thuật ngữ trong câu: "Hình bình hành có hai cặp cạnh đối song song."
+Thuật ngữ Toán học: *hình bình hành*, *song song*. Hai từ này có nghĩa xác định, dùng chính xác trong Toán.
 
 ## Dễ nhầm
 
@@ -74,3 +82,18 @@ D. Tên sách và tác giả
 Đáp án: D
 Giải thích: Đây là các dữ liệu nhận diện tài liệu.
 
+5. Đặc điểm nào đúng với thuật ngữ?
+A. Chỉ dùng trong thơ
+B. Luôn mang nhiều nghĩa bóng
+C. Có nghĩa chính xác, thường chỉ một nghĩa trong một lĩnh vực
+D. Không có định nghĩa
+Đáp án: C
+Giải thích: Thuật ngữ cần chính xác và rõ nghĩa trong lĩnh vực chuyên môn.
+
+6. Từ nào là thuật ngữ?
+A. Xanh xanh
+B. Quang hợp
+C. Rì rào
+D. Nhẹ nhàng
+Đáp án: B
+Giải thích: Quang hợp là thuật ngữ Sinh học. Các từ còn lại là từ láy thông thường.

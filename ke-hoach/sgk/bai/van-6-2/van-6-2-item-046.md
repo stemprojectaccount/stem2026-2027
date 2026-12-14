@@ -24,9 +24,27 @@ Con người có khả năng khám phá, sáng tạo và thay đổi môi trư�
 
 Khi gặp số liệu hoặc tranh ảnh, em hãy tìm đề mục gần nhất và thử giải thích thông tin ấy làm rõ ý nào.
 
+**Thông tin cơ bản và chi tiết.** Thông tin cơ bản là ý chính cả bài muốn nói. Chi tiết, dữ liệu là những điều cụ thể (sự việc, số liệu, ví dụ) làm rõ ý chính ấy. Muốn tìm ý chính, hỏi: bài nói về điều gì, tất cả chi tiết phục vụ ý nào.
+
+**Các phương tiện trình bày**
+| Yếu tố | Tác dụng |
+|---|---|
+| Nhan đề | Cho biết đối tượng, gợi nội dung |
+| Sa pô | Đoạn ngắn dưới nhan đề, tóm lược nội dung để thu hút người đọc |
+| Đề mục | Chia bài thành phần, giúp tìm nhanh |
+| Chữ đậm | Làm nổi bật từ khoá |
+| Số thứ tự, dấu đầu dòng | Xếp ý rõ ràng, theo trình tự |
+
+**Phương tiện phi ngôn ngữ: hình ảnh, số liệu, sơ đồ.** Chúng minh hoạ trực quan, tăng độ tin cậy và giúp nhớ lâu. Cách đọc: xem chú thích, đơn vị, so sánh các số, rồi nói ý nó làm rõ.
+
 ## Ví dụ
 
 **Tóm lược một mối liên hệ.** Nước giúp duy trì sự sống. Nếu dòng suối gần làng bị ô nhiễm, cá có thể mất nơi sinh sống và người dân cũng mất nguồn nước sạch. Ví dụ này cho thấy bảo vệ nguồn nước đem lại lợi ích cho nhiều loài cùng lúc.
+
+**Ví dụ 2.** Biểu đồ tự đặt: lớp 6A có 40 học sinh, đi học bằng xe đạp 10 em, đi bộ 20 em, bố mẹ đưa đón 10 em.
+Bước 1. Đọc tiêu đề và đơn vị (số học sinh).
+Bước 2. Đi bộ là nhiều nhất (20 em), bằng một nửa lớp.
+Bước 3. Ý cơ bản: phần lớn các bạn tự đến trường, tốt cho sức khoẻ.
 
 ## Dễ nhầm
 
@@ -71,3 +89,18 @@ D. Thu gom rác đúng nơi
 Đáp án: D
 Giải thích: Thu gom đúng nơi hạn chế rác trôi xuống suối.
 
+5. Sa pô trong văn bản thông tin là gì?
+A. Tên nhà xuất bản
+B. Tên tác giả
+C. Danh sách tài liệu tham khảo
+D. Đoạn ngắn dưới nhan đề, tóm lược nội dung
+Đáp án: D
+Giải thích: Sa pô tóm lược nội dung để thu hút người đọc.
+
+6. Số liệu và hình ảnh trong văn bản thông tin có vai trò gì?
+A. Chỉ để trang trí
+B. Thay toàn bộ phần chữ
+C. Minh hoạ trực quan, làm rõ và tăng độ tin cậy của thông tin
+D. Làm văn bản dài hơn
+Đáp án: C
+Giải thích: Số liệu, hình ảnh giúp thông tin rõ ràng, đáng tin hơn.

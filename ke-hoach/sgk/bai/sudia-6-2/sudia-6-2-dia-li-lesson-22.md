@@ -26,12 +26,40 @@ Em hãy nghĩ đến luống rau trong vườn nhà. Khi bới xuống, em thấ
 - Độ phì là khả năng cung cấp nước, không khí và chất dinh dưỡng cho cây. Đất nhiều mùn thì độ phì cao.
 - Lớp đất có vai trò rất quan trọng: là nơi sinh sống của nhiều sinh vật, giữ nước, giữ chất dinh dưỡng và là môi trường cho cây trồng phát triển. Vì vậy em cần bảo vệ đất, không xả rác bừa bãi.
 
+**Các nhân tố hình thành đất.**
+- Đá mẹ: cung cấp khoáng chất; đá mẹ khác nhau cho đất có thành phần khác nhau.
+- Khí hậu: nhiệt độ và mưa làm đá phong hoá nhanh hay chậm, rửa trôi hay tích tụ chất.
+- Sinh vật: xác thực vật, động vật phân huỷ tạo mùn; rễ cây, giun làm đất tơi xốp.
+- Địa hình: nơi dốc đất mỏng dễ bị xói mòn, nơi bằng phẳng đất dày hơn.
+- Thời gian: đất hình thành rất lâu, có nơi hàng nghìn năm mới có lớp đất dày.
+- Con người: canh tác, bón phân, trồng rừng làm đất tốt lên, còn phá rừng, dùng quá mức làm đất thoái hoá.
+
+**Một số nhóm đất điển hình.**
+| Nhóm đất | Vùng phân bố | Đặc điểm |
+|---|---|---|
+| Feralit | Vùng nhiệt đới ẩm, đồi núi (có nhiều ở nước ta) | Màu đỏ vàng, chua, ít mùn; hợp cây chè, cà phê, cao su |
+| Phù sa | Đồng bằng ven các sông lớn (đồng bằng sông Hồng, sông Cửu Long) | Tơi xốp, màu mỡ; hợp trồng lúa, hoa màu |
+| Đất đen | Thảo nguyên ôn đới (Đông Âu, Bắc Mỹ) | Nhiều mùn, rất màu mỡ; vựa lúa mì |
+| Pốt-dôn | Rừng lá kim ôn đới lạnh (Bắc Á, Bắc Mỹ) | Màu xám tro, chua, nghèo mùn |
+
+**Cách xác định trên bản đồ.** Đọc chú giải để biết màu hay kí hiệu của từng nhóm đất, tìm vùng cần xét, đối chiếu vĩ độ và dạng địa hình, rồi nhận xét.
+
 ## Ví dụ
 **Ví dụ 1.** Quan sát một phẫu diện đất ở vườn trường.
 Bước 1. Đào một hố nhỏ sâu khoảng 50 cm.
 Bước 2. Quan sát màu sắc và độ tơi xốp từng tầng từ trên xuống.
 Bước 3. Ghi lại: tầng trên cùng màu sẫm, nhiều rễ cây; tầng giữa nhạt hơn; tầng dưới là đá mẹ.
 Bước 4. Kết luận: đất được chia thành các tầng, tầng trên giàu mùn nhất.
+
+**Ví dụ 2.** Một vùng đồi núi ở nước ta có đất màu đỏ vàng, chua, ít mùn. Đó là đất gì và trồng gì phù hợp?
+Bước 1. Vùng nhiệt đới ẩm, đồi núi, đất đỏ vàng, chua là dấu hiệu của đất feralit.
+Bước 2. Feralit hợp cây công nghiệp lâu năm như chè, cà phê, cao su.
+Bước 3. Cần chống xói mòn bằng trồng cây che phủ, làm ruộng bậc thang.
+
+**Ví dụ 3.** Vì sao đất phù sa ở đồng bằng sông Hồng màu mỡ?
+Bước 1. Sông mang phù sa từ thượng nguồn về.
+Bước 2. Mùa lũ phù sa lắng đọng ở hạ lưu.
+Bước 3. Phù sa giàu khoáng chất, tơi xốp, nên đất màu mỡ, thích hợp trồng lúa.
 
 ## Dễ nhầm
 - Nhầm đất với đá: đá là vật liệu cứng, đất là lớp tơi xốp trên bề mặt.
@@ -76,3 +104,19 @@ C. Màu sắc của tầng tích tụ
 D. Số lượng giun trong một hố đất
 Đáp án: A
 Giải thích: Độ phì là khả năng cung cấp nước, không khí và chất dinh dưỡng cho cây trồng.
+
+5. Nhân tố nào cung cấp khoáng chất ban đầu cho đất?
+A. Đá mẹ
+B. Thời gian
+C. Con người
+D. Sóng biển
+Đáp án: A
+Giải thích: Đá mẹ phong hoá cung cấp khoáng chất ban đầu. Các nhân tố khác ảnh hưởng thêm đến quá trình hình thành đất.
+
+6. Đất đỏ vàng, chua, ít mùn ở vùng nhiệt đới ẩm đồi núi thuộc nhóm đất nào?
+A. Đất phù sa
+B. Đất đen
+C. Đất feralit
+D. Đất pốt-dôn
+Đáp án: C
+Giải thích: Đất feralit phổ biến ở vùng nhiệt đới ẩm, màu đỏ vàng, chua, ít mùn. Pốt-dôn ở rừng lá kim ôn đới lạnh.
