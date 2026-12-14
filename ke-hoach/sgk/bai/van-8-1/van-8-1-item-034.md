@@ -1,6 +1,7 @@
 ---
 id: van-8-1-item-034
 title: Thực hành tiếng Việt
+checked: yes
 images:
   - Hue Vietnam Citadel-of-Huế-21.jpg | Cửa gỗ trong cung điện Hoàng thành Huế
   - Huế (2024) - Meridian Gate - Ngọ Môn (Hoàng thành Huế) - img 07.jpg | Cổng Ngọ Môn của Hoàng thành Huế

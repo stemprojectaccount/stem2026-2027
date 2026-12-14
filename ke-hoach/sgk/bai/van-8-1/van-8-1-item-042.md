@@ -1,6 +1,7 @@
 ---
 id: van-8-1-item-042
 title: Chiếu dời đô (Lý Công Uẩn)
+checked: yes
 nguon: gemini
 timanh: ancient capital vietnam; imperial citadel hanoi
 images:

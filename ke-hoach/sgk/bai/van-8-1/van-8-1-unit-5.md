@@ -1,6 +1,7 @@
 ---
 id: van-8-1-unit-5
 title: Những câu chuyện hài
+checked: yes
 images:
   - Auguste clown holding a pie.jpg | Chú hề Auguste cầm chiếc bánh
   - Auguste clown reading a book upside-down.jpg | Chú hề Auguste đọc sách ngược

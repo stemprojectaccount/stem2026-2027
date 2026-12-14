@@ -1,7 +1,6 @@
 ---
 id: anh-7-1-unit-6
 title: A visit to a school
-checked: yes
 nguon: gemini
 timanh: school campus Vietnam; students in classroom
 images:
@@ -133,7 +132,7 @@ D. They playing in the gym.
 Đáp án: C
 Giải thích: Chủ ngữ "They" đi với "are", động từ thêm -ing thành "playing". Các câu còn lại sai chia động từ hoặc thiếu "be".
 
-7. According to the reading, what are the visitors doing now?
+5. According to the reading, what are the visitors doing now?
 A. They are doing an experiment.
 B. They are eating lunch in the canteen.
 C. They are training for a competition.
@@ -141,7 +140,7 @@ D. They are taking photos and asking questions.
 Đáp án: D
 Giải thích: Bài đọc nói: The visitors are taking photos and asking many questions. Ăn trưa là việc sẽ làm sau chuyến tham quan.
 
-8. Choose the correct sentence.
+6. Choose the correct sentence.
 A. The students are play in the gym now.
 B. The students are playing in the gym now.
 C. The students play in the gym now.

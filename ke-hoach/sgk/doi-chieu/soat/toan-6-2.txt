@@ -482,6 +482,165 @@ B. 3
 C. 5
 D. 4
 
+### toan-6-2-lesson-39 (Toán 6: Bảng thống kê và biểu đồ tranh)
+## Mục tiêu
+- Lập bảng thống kê đơn giản từ dãy dữ liệu.
+- Đọc và biểu diễn dữ liệu bằng biểu đồ tranh.
+- So sánh các nhóm và kiểm tra tổng số liệu.
+
+## Kiến thức cần nhớ
+Khi có dãy dữ liệu dài, bảng thống kê giúp trình bày thông tin rõ hơn. Trước hết xác định các loại hoặc giá trị xuất hiện, sau đó đếm số lần xuất hiện của từng loại. Bảng thường có một hàng hoặc cột ghi tên loại, hàng hoặc cột kế bên ghi số lượng. Đặt tên bảng, ghi đơn vị nếu cần và kiểm tra tổng số lượng bằng số dữ liệu đã thu thập.
+
+Biểu đồ tranh dùng hình biểu tượng thay cho số lượng. Mỗi loại dữ liệu được biểu diễn bằng một hàng biểu tượng giống nhau. Cần có chú giải cho biết mỗi biểu tượng ứng với bao nhiêu đơn vị. Nếu một biểu tượng ứng với 4 quyển sách thì ba biểu tượng ứng với 12 quyển. Có thể dùng nửa biểu tượng để chỉ 2 quyển nếu chú giải phù hợp.
+
+Để đọc biểu đồ, xem tên, chú giải, loại dữ liệu rồi đếm biểu tượng của từng nhóm. Nhân số biểu tượng với giá trị của một biểu tượng. So sánh kết quả để biết nhóm nhiều nhất, ít nhất hoặc chênh lệch. Khi lập biểu đồ tranh, chọn giá trị biểu tượng sao cho hình không quá dài và phần lẻ dễ thể hiện.
+
+**Chọn loại biểu đồ phù hợp.**
+- Bảng thống kê: khi cần ghi đầy đủ số liệu chính xác.
+- Biểu đồ tranh: khi muốn gây ấn tượng, số lượng nhỏ và là bội của một giá trị chung (mỗi hình ứng với 2, 5, 10 đơn vị).
+- Biểu đồ cột: so sánh nhiều nhóm hoặc theo thời gian, số liệu có thể lớn.
+- Biểu đồ cột kép: so sánh hai tập số liệu cùng nhóm, như nam và nữ của mỗi lớp hoặc hai năm.
+
+**Liên hệ với các môn học và thực tiễn.** Thống kê xuất hiện ở Địa lí (bảng nhiệt độ, lượng mưa các tháng), Lịch sử (số liệu theo năm), KHTN (kết quả đo thí nghiệm), và cuộc sống (giá cả thị trường theo tuần, điểm số, chi tiêu). Khi đọc, luôn xem tên bảng, đơn vị và thang đo.
+
+**Dùng phần mềm bảng tính (Excel hoặc tương đương).** Nhập các tên nhóm vào cột A, số liệu vào cột B (với cột kép nhập thêm cột C). Bôi đen vùng dữ liệu rồi chọn Chèn (Insert), mục Biểu đồ (Chart) và chọn kiểu cột; chọn cột nhóm (clustered) cho biểu đồ cột kép. Đặt tên biểu đồ và tên trục. Với biểu đồ tranh, có thể chèn biểu tượng cho từng hàng hoặc dùng chức năng tô cột bằng hình ảnh. Tên mục có thể khác nhau tuỳ phiên bản.
+
+## Ví dụ
+**Ví dụ 1.** Dữ liệu màu bìa của tám quyển vở: đỏ, xanh, xanh, vàng, đỏ, xanh, vàng, xanh.
+
+Bước 1: Có ba loại màu. Bước 2: Đếm được đỏ 2, xanh 4, vàng 2. Bước 3: Tổng $2+4+2=8$, đúng số vở. Có thể lập bảng hai hàng: màu và số vở.
+
+**Ví dụ 2.** Biểu đồ tranh có một hình quyển sách ứng với 2 quyển. Tổ A có 5 hình, tổ B có 3 hình và một nửa hình.
+
+Bước 1: A có $5\cdot2=10$ quyển. Bước 2: B có $3\cdot2+1=7$ quyển. Bước 3: A nhiều hơn B 3 quyển.
+
+**Ví dụ 3 (Địa lí, số liệu giả định).** Lượng mưa (mm) bốn tháng: tháng 6: 120, tháng 7: 180, tháng 8: 200, tháng 9: 150. Chọn biểu đồ và nhận xét.
+
+Bước 1: Có bốn nhóm theo thời gian, số liệu lớn nên chọn biểu đồ cột (biểu đồ tranh không phù hợp). Bước 2: Cột cao nhất là tháng 8 (200 mm), thấp nhất là tháng 6 (120 mm). Bước 3: Chênh lệch $200-120=80$ mm; tổng bốn tháng $120+180+200+150=650$ mm.
+
+**Ví dụ 4 (giá cả).** Giá một loại rau theo tuần (nghìn đồng/kg): 15, 18, 17, 20. Sau bốn tuần giá tăng $20-15=5$ nghìn đồng; tuần thứ ba giá giảm 1 nghìn đồng so với tuần trước, nên không thể nói giá tăng đều.
+
+## Dễ nhầm
+- Luôn đọc chú giải, một hình không nhất thiết bằng một đơn vị.
+- Không nhầm số biểu tượng với số lượng thật.
+- Tổng bảng phải khớp số quan sát, nếu mỗi quan sát thuộc đúng một nhóm.
+
+## Tóm tắt
+- Bảng thống kê gom dữ liệu theo loại và số lượng.
+- Biểu đồ tranh biểu diễn số lượng bằng biểu tượng.
+- Dùng chú giải để tính đúng giá trị và so sánh.
+
+CÂU HỎI
+1. Một biểu tượng ứng với 5 cây, bốn biểu tượng ứng với bao nhiêu cây?
+A. 20
+B. 9
+C. 4
+D. 25
+2. Dãy dữ liệu A, B, A, C, B, A có bao nhiêu phần tử loại A?
+A. 2
+B. 6
+C. 3
+D. 1
+3. Nếu một biểu tượng ứng với 6 bạn, nửa biểu tượng ứng với mấy bạn?
+A. 6
+B. 3
+C. 12
+D. 1
+4. Phần nào giải thích giá trị của biểu tượng?
+A. Tên lớp
+B. Màu nền
+C. Đường viền
+D. Chú giải
+5. Muốn so sánh số học sinh nam và nữ của ba lớp, nên dùng biểu đồ nào?
+A. Biểu đồ tranh một hàng
+B. Biểu đồ cột kép
+C. Chỉ một cột tổng
+D. Không cần biểu đồ
+6. Lượng mưa tháng 6 là 120 mm, tháng 8 là 200 mm. Tháng 8 hơn tháng 6 bao nhiêu mm?
+A. 60 mm
+B. 20 mm
+C. 80 mm
+D. 320 mm
+
+### toan-6-2-lesson-40 (Toán 6: Biểu đồ cột)
+## Mục tiêu
+- Vẽ biểu đồ cột đơn từ bảng thống kê.
+- Đọc các giá trị và so sánh số liệu trên biểu đồ.
+- Nhận xét xu hướng hoặc sự khác biệt đơn giản.
+
+## Kiến thức cần nhớ
+Biểu đồ cột dùng các hình chữ nhật để biểu diễn giá trị theo từng nhóm. Với biểu đồ cột đứng, trục ngang mang tên các nhóm, trục đứng biểu diễn số lượng hoặc số đo. Độ cao của cột tương ứng giá trị. Tất cả các cột nên có cùng chiều rộng và cách đều nhau, dùng chung một thang đo để so sánh.
+
+Để vẽ, trước hết chọn dữ liệu và đơn vị. Kẻ hai trục, ghi tên trục và chia các vạch trục đứng đều nhau, thường bắt đầu từ 0. Chọn bước chia phù hợp để không quá nhiều vạch mà vẫn đọc được các giá trị. Với mỗi nhóm, vẽ cột cao đúng số liệu. Sau đó ghi tên biểu đồ; có thể ghi số trên đỉnh cột để dễ đọc.
+
+Đọc biểu đồ bằng cách xem tên, đơn vị, thang đo và tên từng nhóm. Quan sát đỉnh cột và đọc giá trị tương ứng trên trục đứng. Cột cao nhất biểu thị giá trị lớn nhất nếu dùng cùng thang đo. Chênh lệch hai nhóm được tìm bằng phép trừ, tổng bằng phép cộng. Nếu các cột theo thời gian, có thể nhận xét giá trị tăng, giảm hoặc dao động.
+
+**Nhận ra xu hướng và quy luật đơn giản.** Khi đọc biểu đồ theo thời gian, hãy quan sát các cột (hoặc hàng biểu tượng) nối tiếp nhau.
+- Xu hướng tăng: cột sau cao hơn cột trước. Xu hướng giảm: cột sau thấp hơn. Dao động: lúc tăng lúc giảm.
+- Quy luật: hiệu giữa hai giá trị liên tiếp không đổi (tăng thêm cùng một số mỗi lần) thì giá trị tăng đều và có thể dự đoán gần đúng giá trị tiếp theo. Dự đoán chỉ là ước lượng, không chắc chắn.
+- Biểu đồ cột kép: so sánh hai nhóm theo từng mốc, tìm mốc một nhóm vượt nhóm kia, nhóm nào tăng, nhóm nào giảm.
+
+**Nêu vấn đề cần tìm hiểu.** Từ biểu đồ, em đặt câu hỏi cho bước tìm hiểu tiếp theo, ví dụ "vì sao nhóm này giảm?", "tháng nào cần thêm nguồn lực?". Cần thu thập thêm số liệu để trả lời, không kết luận vội từ một biểu đồ.
+
+## Ví dụ
+**Ví dụ 1.** Ba lớp thu gom giấy được lần lượt 15, 20, 10 kg.
+
+Bước 1: Ghi tên ba lớp trên trục ngang. Bước 2: Chia trục đứng từ 0 đến 20 kg, mỗi vạch 5 kg. Bước 3: Vẽ ba cột cao 15, 20, 10 kg; ghi tên và đơn vị.
+
+**Ví dụ 2.** Một biểu đồ ghi số sách mượn thứ Hai đến thứ Năm là 8, 12, 15, 10.
+
+Bước 1: Giá trị lớn nhất là 15, vào thứ Tư. Bước 2: Nhỏ nhất là 8, thứ Hai. Bước 3: Chênh lệch $15-8=7$ quyển; tổng $8+12+15+10=45$ quyển.
+
+**Ví dụ 3.** Số học sinh đi xe đạp đến trường qua bốn tuần là 12, 15, 18, 21. Tìm quy luật và dự đoán tuần thứ năm.
+
+Bước 1: Hiệu liên tiếp: $15-12=3$, $18-15=3$, $21-18=3$. Bước 2: Mỗi tuần tăng 3 bạn. Bước 3: Tuần thứ năm dự đoán $21+3=24$ bạn (chỉ là ước lượng).
+
+**Ví dụ 4.** Biểu đồ cột kép: thu gom giấy (kg) của hai lớp trong bốn tháng. Lớp 6A: 10, 12, 15, 18. Lớp 6B: 14, 13, 12, 11.
+
+Bước 1: 6A tăng đều, 6B giảm đều. Bước 2: Tháng 1: $10<14$; tháng 2: $12<13$; tháng 3: $15>12$ nên tháng 3 lớp 6A vượt 6B lần đầu. Bước 3: Tổng 6A là $10+12+15+18=55$ kg, tổng 6B là $14+13+12+11=50$ kg. Vấn đề cần tìm hiểu: vì sao lớp 6B giảm dần?
+
+## Dễ nhầm
+- Không dùng thang đo khác nhau cho từng cột.
+- Phải đọc đơn vị, không chỉ nhìn số.
+- Không kết luận tăng đều nếu có ngày giảm.
+
+## Tóm tắt
+- Mỗi cột biểu diễn một giá trị, chiều cao theo cùng thang đo.
+- Cần ghi tên, trục, đơn vị và nhóm dữ liệu.
+- Đọc chiều cao để so sánh và phân tích.
+
+CÂU HỎI
+1. Trong biểu đồ cột đứng, đại lượng biểu diễn giá trị nằm ở đâu?
+A. Chiều rộng cột
+B. Độ cao cột
+C. Màu nền
+D. Khoảng cách mép giấy
+2. Các cột có giá trị 6, 9, 12. Giá trị lớn nhất là gì?
+A. 6
+B. 9
+C. 27
+D. 12
+3. Cột A cao đến vạch 18, B đến vạch 11. A hơn B bao nhiêu?
+A. 7
+B. 29
+C. 18
+D. 11
+4. Khi vẽ biểu đồ cột, các vạch trên trục số lượng cần như thế nào?
+A. Ngẫu nhiên
+B. Không ghi số
+C. Chia đều theo cùng bước
+D. Mỗi cột một thang
+5. Số học sinh đi xe đạp qua bốn tuần là 12, 15, 18, 21. Nếu quy luật giữ nguyên, tuần thứ năm khoảng bao nhiêu bạn?
+A. 24
+B. 22
+C. 27
+D. 30
+6. Lớp 6A thu gom 10, 12, 15, 18 kg và lớp 6B thu gom 14, 13, 12, 11 kg trong bốn tháng. Tháng nào 6A lần đầu vượt 6B?
+A. Tháng 1
+B. Tháng 2
+C. Tháng 3
+D. Tháng 4
+
 ### toan-6-2-lesson-43 (Toán 6: Xác suất thực nghiệm)
 ## Mục tiêu
 - Ghi lại kết quả của những lần lặp lại cùng một thí nghiệm.

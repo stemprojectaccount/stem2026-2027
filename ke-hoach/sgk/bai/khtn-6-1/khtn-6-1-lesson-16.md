@@ -22,10 +22,22 @@ Khi một ít đường tan hết trong nước, ta được dung dịch. Nướ
 
 Nếu các hạt rắn rất nhỏ lơ lửng trong chất lỏng, ta có huyền phù. Nếu các giọt chất lỏng rất nhỏ phân tán trong chất lỏng khác mà không tan vào nhau, ta có nhũ tương. Cả hai đều là hỗn hợp không đồng nhất dù nhìn thoáng qua có vẻ đều.
 
+**Thí nghiệm hoà tan.** Chuẩn bị 4 cốc, mỗi cốc 100 mL nước cùng nhiệt độ. Lần lượt cho vào mỗi cốc một thìa nhỏ: muối ăn, đường, cát, dầu ăn. Khuấy đều, để yên rồi quan sát. Muối và đường tan hết, tạo dung dịch trong suốt; cát lắng xuống đáy (không tan); dầu ăn nổi lên trên (không tan). Kết luận: chất rắn có thể tan hoặc không tan trong nước.
+
+**Dung môi khác nước.** Nước không phải dung môi duy nhất: cồn hoà tan iodine tạo cồn iot; xăng hoà tan được dầu mỡ mà nước không làm được. Vì vậy chọn dung môi phù hợp với chất cần hoà tan.
+
+**Khí hoà tan trong nước.** Một ít khí tan trong nước: oxygen hoà tan giúp cá hô hấp; carbon dioxide hoà tan trong nước giải khát có gas, khi mở nắp thì áp suất giảm, khí thoát ra thành bọt. Nước nóng hoà tan ít khí hơn nước lạnh.
+
+**Yếu tố ảnh hưởng đến lượng chất rắn tan.** Nhiệt độ: thường nước nóng hoà tan được nhiều chất rắn hơn nước lạnh. Khuấy và nghiền nhỏ chỉ làm tan nhanh hơn, không làm tan nhiều hơn. Dung dịch bão hoà ở một nhiệt độ là dung dịch không thể hoà tan thêm chất tan ở nhiệt độ đó.
+
 ## Ví dụ
 **Ví dụ 1.** Cho một ít bột phấn vào nước rồi khuấy. Vì sao sau một lúc đáy cốc có lớp trắng? Bước 1. Ngay sau khi khuấy, hạt phấn rắn phân tán trong nước tạo huyền phù. Bước 2. Khi để yên, các hạt phấn không tan dần lắng xuống đáy.
 
 **Ví dụ 2.** Lắc dầu ăn với nước trong lọ kín, rồi để yên. Hỗn hợp thay đổi thế nào? Bước 1. Khi lắc, dầu phân tán thành nhiều giọt nhỏ trong nước tạo nhũ tương tạm thời. Bước 2. Khi để yên, các giọt dầu nhập lại thành lớp nổi riêng.
+
+**Ví dụ 3.** Cho từng thìa đường vào cốc nước lạnh, khuấy đến khi đường không tan thêm, còn thừa ở đáy. Đun nhẹ cốc.
+
+Bước 1: Khi đường không tan thêm, dung dịch ở nhiệt độ đó đã bão hoà. Bước 2: Khi tăng nhiệt độ, phần đường còn thừa tan thêm, dung dịch hoà tan được nhiều đường hơn. Bước 3: Kết luận: nhiệt độ cao thường làm lượng chất rắn tan nhiều hơn.
 
 ## Dễ nhầm
 - Nước trong suốt vẫn có thể chứa muối hoà tan.
@@ -68,3 +80,19 @@ C. Có khí thoát ra
 D. Có giọt chất lỏng phân tán trong chất lỏng khác không hoà tan với nó
 Đáp án: D
 Giải thích: Phần phân tán và môi trường đều là chất lỏng.
+
+5. Dung dịch bão hoà ở một nhiệt độ xác định là dung dịch như thế nào?
+A. Không thể hoà tan thêm chất tan ở nhiệt độ đó
+B. Chỉ có dung môi
+C. Luôn có màu
+D. Có hạt rắn lơ lửng không tan
+Đáp án: A
+Giải thích: Dung dịch đã hoà tan tối đa chất tan ở nhiệt độ đó.
+
+6. Chất nào sau đây không tan trong nước?
+A. Đường
+B. Muối ăn
+C. Cát
+D. Giấm ăn
+Đáp án: C
+Giải thích: Cát không tan, chỉ lắng xuống đáy.

@@ -1,6 +1,7 @@
 ---
 id: van-8-1-item-017
 title: Thu điếu (Nguyễn Khuyến)
+checked: yes
 timanh: fishing pond Vietnam village; bamboo lane Vietnam
 images:
   - Portrait painting of Mr Nguyễn Khuyến.jpg | Chân dung thi hào Nguyễn Khuyến

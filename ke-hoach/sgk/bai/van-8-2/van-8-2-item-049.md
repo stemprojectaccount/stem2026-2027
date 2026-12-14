@@ -1,6 +1,7 @@
 ---
 id: van-8-2-item-049
 title: Choáng ngợp và đau đớn những cảnh báo từ loạt phim “Hành tinh của chúng ta” (Lâm Lê)
+checked: yes
 nguon: gemini
 timanh: Earth planet documentary; environmental destruction documentary
 images:

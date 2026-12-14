@@ -1,6 +1,7 @@
 ---
 id: van-8-1-item-032
 title: Thực hành tiếng Việt
+checked: yes
 nguon: gemini
 timanh: historical map; old documents
 images:

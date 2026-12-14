@@ -1,6 +1,7 @@
 ---
 id: van-8-1-item-064
 title: Thực hành tiếng Việt
+checked: yes
 nguon: gemini
 timanh: vietnamese humorous stories; funny traditional theater
 images:
@@ -64,12 +65,12 @@ D. Việc so sánh sự vật này với sự vật khác có nét tương đồ
 Giải thích: Chơi chữ là biện pháp tu từ lợi dụng đặc điểm về âm thanh hoặc ý nghĩa của từ ngữ để tạo ra những sắc thái ý nghĩa bất ngờ, thú vị cho người đọc.
 
 2. Đâu không phải là một trong các lối chơi chữ thường gặp trong tiếng Việt?
-A. Dùng các từ đồng nghĩa thay thế cho nhau.
+A. Dùng câu hỏi để nhấn mạnh điều đã rõ.
 B. Dùng các từ ngữ có âm thanh gần giống nhau.
 C. Dùng các từ ngữ có quan hệ trái nghĩa nhau.
 D. Dùng các từ ngữ có cùng âm nhưng khác nghĩa.
 Đáp án: A
-Giải thích: Dùng các từ đồng nghĩa thay thế cho nhau là hiện tượng trau dồi từ vựng hoặc diễn đạt thông thường, không phải là lối chơi chữ tạo sắc thái bất ngờ.
+Giải thích: Dùng câu hỏi để nhấn mạnh là câu hỏi tu từ. Ba cách còn lại đều là lối chơi chữ thường gặp.
 
 3. Tác dụng chính của biện pháp tu từ chơi chữ trong các văn bản trào phúng là gì?
 A. Giúp miêu tả thiên nhiên trở nên sinh động và gần gũi với con người hơn.

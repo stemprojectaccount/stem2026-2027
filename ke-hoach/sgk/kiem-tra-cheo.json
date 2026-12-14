@@ -1654,13 +1654,51 @@
   "notes": []
  },
  "van-8-1-unit-1": {
-  "hash": "5fa8937befba",
-  "wrong": [],
+  "hash": "dfab2ec680ad",
+  "wrong": [
+   {
+    "n": 3,
+    "key": "D",
+    "other": "B",
+    "why": ""
+   },
+   {
+    "n": 4,
+    "key": "B",
+    "other": "D",
+    "why": ""
+   },
+   {
+    "n": 5,
+    "key": "D",
+    "other": "B",
+    "why": ""
+   },
+   {
+    "n": 6,
+    "key": "C",
+    "other": "B",
+    "why": ""
+   }
+  ],
   "notes": []
  },
  "van-8-1-item-003": {
-  "hash": "cf249c5b33d4",
-  "wrong": [],
+  "hash": "5a8e7e15b4e9",
+  "wrong": [
+   {
+    "n": 5,
+    "key": "A",
+    "other": "C",
+    "why": ""
+   },
+   {
+    "n": 6,
+    "key": "D",
+    "other": "B",
+    "why": ""
+   }
+  ],
   "notes": []
  },
  "van-8-1-item-004": {
@@ -1679,13 +1717,27 @@
   "notes": []
  },
  "van-8-1-item-007": {
-  "hash": "37bc9b44fbc0",
-  "wrong": [],
+  "hash": "24cc215ce9fd",
+  "wrong": [
+   {
+    "n": 5,
+    "key": "D",
+    "other": "A",
+    "why": ""
+   }
+  ],
   "notes": []
  },
  "van-8-1-item-009": {
-  "hash": "20ed9aabd9cd",
-  "wrong": [],
+  "hash": "5a2f26a0b0c8",
+  "wrong": [
+   {
+    "n": 5,
+    "key": "C",
+    "other": "B",
+    "why": ""
+   }
+  ],
   "notes": []
  },
  "van-8-2-unit-6": {
@@ -1699,8 +1751,21 @@
   "notes": []
  },
  "van-8-2-item-004": {
-  "hash": "77b8e3514563",
-  "wrong": [],
+  "hash": "c68542a360d0",
+  "wrong": [
+   {
+    "n": 5,
+    "key": "A",
+    "other": "C",
+    "why": ""
+   },
+   {
+    "n": 6,
+    "key": "D",
+    "other": "C",
+    "why": ""
+   }
+  ],
   "notes": []
  },
  "van-8-2-item-005": {
@@ -1859,8 +1924,15 @@
   "notes": []
  },
  "van-8-1-item-011": {
-  "hash": "b6bfbbf75395",
-  "wrong": [],
+  "hash": "23b749a62dd9",
+  "wrong": [
+   {
+    "n": 6,
+    "key": "A",
+    "other": "C",
+    "why": ""
+   }
+  ],
   "notes": []
  },
  "van-8-1-item-014": {
@@ -1869,13 +1941,27 @@
   "notes": []
  },
  "van-8-1-unit-2": {
-  "hash": "2cb11e5fd230",
-  "wrong": [],
+  "hash": "db027d669ff8",
+  "wrong": [
+   {
+    "n": 5,
+    "key": "C",
+    "other": "B",
+    "why": ""
+   }
+  ],
   "notes": []
  },
  "van-8-1-item-017": {
-  "hash": "bfd2369af16b",
-  "wrong": [],
+  "hash": "d62f08c5d96c",
+  "wrong": [
+   {
+    "n": 6,
+    "key": "D",
+    "other": "C",
+    "why": ""
+   }
+  ],
   "notes": []
  },
  "anh-6-1-unit-1": {
@@ -3453,13 +3539,39 @@
   "notes": []
  },
  "van-8-1-item-032": {
-  "hash": "60783d2acb18",
-  "wrong": [],
+  "hash": "0803b3b7c8e5",
+  "wrong": [
+   {
+    "n": 5,
+    "key": "D",
+    "other": "C",
+    "why": ""
+   },
+   {
+    "n": 6,
+    "key": "A",
+    "other": "B",
+    "why": ""
+   }
+  ],
   "notes": []
  },
  "van-8-1-item-033": {
-  "hash": "427560c3f1ad",
-  "wrong": [],
+  "hash": "7cf00455c8c2",
+  "wrong": [
+   {
+    "n": 5,
+    "key": "A",
+    "other": "B",
+    "why": ""
+   },
+   {
+    "n": 6,
+    "key": "D",
+    "other": "B",
+    "why": ""
+   }
+  ],
   "notes": []
  },
  "van-8-1-item-035": {
@@ -3513,8 +3625,27 @@
   "notes": []
  },
  "van-8-1-item-064": {
-  "hash": "d239c4d46f00",
-  "wrong": [],
+  "hash": "117c435bc474",
+  "wrong": [
+   {
+    "n": 2,
+    "key": "A",
+    "other": "X",
+    "why": "Q2: phần Kiến thức liệt kê \"dùng từ đồng nghĩa\" là một lối chơi chữ (đúng theo SGK: đồng âm, gần âm, trái nghĩa, đồng nghĩa, gần nghĩa...) nhưng Q2 lại hỏi \"không phải lối chơi chữ\" với đáp án A là đồng nghĩa → cả 4 phương án đều là lối chơi chữ, nên ghi X; nên sửa câu hỏi (ví dụ đổi A thành \"Dùng các từ ngữ có nghĩa giống hệt nhau, thay thế tuỳ ý, không có dụng ý\") hoặc bỏ \"đồng nghĩa\" khỏi Kiến thức cho khớp phần Tóm tắt."
+   },
+   {
+    "n": 5,
+    "key": "D",
+    "other": "B",
+    "why": "Q2: phần Kiến thức liệt kê \"dùng từ đồng nghĩa\" là một lối chơi chữ (đúng theo SGK: đồng âm, gần âm, trái nghĩa, đồng nghĩa, gần nghĩa...) nhưng Q2 lại hỏi \"không phải lối chơi chữ\" với đáp án A là đồng nghĩa → cả 4 phương án đều là lối chơi chữ, nên ghi X; nên sửa câu hỏi (ví dụ đổi A thành \"Dùng các từ ngữ có nghĩa giống hệt nhau, thay thế tuỳ ý, không có dụng ý\") hoặc bỏ \"đồng nghĩa\" khỏi Kiến thức cho khớp phần Tóm tắt."
+   },
+   {
+    "n": 6,
+    "key": "D",
+    "other": "C",
+    "why": "Q2: phần Kiến thức liệt kê \"dùng từ đồng nghĩa\" là một lối chơi chữ (đúng theo SGK: đồng âm, gần âm, trái nghĩa, đồng nghĩa, gần nghĩa...) nhưng Q2 lại hỏi \"không phải lối chơi chữ\" với đáp án A là đồng nghĩa → cả 4 phương án đều là lối chơi chữ, nên ghi X; nên sửa câu hỏi (ví dụ đổi A thành \"Dùng các từ ngữ có nghĩa giống hệt nhau, thay thế tuỳ ý, không có dụng ý\") hoặc bỏ \"đồng nghĩa\" khỏi Kiến thức cho khớp phần Tóm tắt."
+   }
+  ],
   "notes": []
  },
  "van-8-1-item-066": {
@@ -3533,8 +3664,15 @@
   "notes": []
  },
  "van-8-2-item-014": {
-  "hash": "c4a177576418",
-  "wrong": [],
+  "hash": "53a8e0515665",
+  "wrong": [
+   {
+    "n": 5,
+    "key": "D",
+    "other": "B",
+    "why": ""
+   }
+  ],
   "notes": []
  },
  "van-8-2-unit-7": {
@@ -3573,7 +3711,7 @@
   "notes": []
  },
  "van-8-2-item-047": {
-  "hash": "f86d48b186e0",
+  "hash": "5799b0d6944f",
   "wrong": [],
   "notes": []
  },
@@ -3583,8 +3721,15 @@
   "notes": []
  },
  "van-8-2-item-049": {
-  "hash": "3f52d32fd075",
-  "wrong": [],
+  "hash": "e9e3686a098d",
+  "wrong": [
+   {
+    "n": 5,
+    "key": "D",
+    "other": "B",
+    "why": ""
+   }
+  ],
   "notes": []
  },
  "van-8-2-item-050": {
@@ -3598,8 +3743,21 @@
   "notes": []
  },
  "van-8-2-item-053": {
-  "hash": "e91a20504b70",
-  "wrong": [],
+  "hash": "72c70d1bf5ce",
+  "wrong": [
+   {
+    "n": 5,
+    "key": "D",
+    "other": "B",
+    "why": ""
+   },
+   {
+    "n": 6,
+    "key": "D",
+    "other": "A",
+    "why": ""
+   }
+  ],
   "notes": []
  },
  "van-8-2-item-054": {
@@ -3773,18 +3931,57 @@
   "notes": []
  },
  "van-8-2-item-033": {
-  "hash": "94f08ec7b4a1",
-  "wrong": [],
+  "hash": "8399bc08448e",
+  "wrong": [
+   {
+    "n": 5,
+    "key": "C",
+    "other": "B",
+    "why": ""
+   },
+   {
+    "n": 6,
+    "key": "D",
+    "other": "B",
+    "why": ""
+   }
+  ],
   "notes": []
  },
  "van-8-2-item-034": {
-  "hash": "ad5033ab4555",
-  "wrong": [],
+  "hash": "c2af63938f4e",
+  "wrong": [
+   {
+    "n": 5,
+    "key": "D",
+    "other": "B",
+    "why": "Mục Các cách nói giảm nói tránh gán nhãn sai ví dụ: \"không còn trẻ → đã lớn tuổi\" ghi là phủ định từ trái nghĩa nhưng \"đã lớn tuổi\" là từ đồng nghĩa nhẹ → sửa thành \"già → không còn trẻ\"; \"nó không được giỏi lắm thay vì nó dốt\" ghi là nói trống/nói lấp lửng nhưng thực chất là phủ định + giảm mức độ → sửa thành ví dụ nói lấp lửng thật (vd \"Bài làm của em cũng... tạm được\") hoặc chuyển sang nhóm phủ định từ trái nghĩa; \"người ta không còn sống → người đã khuất\" ghi là chỉ mức độ/nói vòng nhưng là nói vòng thay \"chết\" (bỏ \"chỉ mức độ\")."
+   },
+   {
+    "n": 6,
+    "key": "D",
+    "other": "B",
+    "why": "Mục Các cách nói giảm nói tránh gán nhãn sai ví dụ: \"không còn trẻ → đã lớn tuổi\" ghi là phủ định từ trái nghĩa nhưng \"đã lớn tuổi\" là từ đồng nghĩa nhẹ → sửa thành \"già → không còn trẻ\"; \"nó không được giỏi lắm thay vì nó dốt\" ghi là nói trống/nói lấp lửng nhưng thực chất là phủ định + giảm mức độ → sửa thành ví dụ nói lấp lửng thật (vd \"Bài làm của em cũng... tạm được\") hoặc chuyển sang nhóm phủ định từ trái nghĩa; \"người ta không còn sống → người đã khuất\" ghi là chỉ mức độ/nói vòng nhưng là nói vòng thay \"chết\" (bỏ \"chỉ mức độ\")."
+   }
+  ],
   "notes": []
  },
  "van-8-2-item-035": {
-  "hash": "da124d403bdd",
-  "wrong": [],
+  "hash": "6b04014e2703",
+  "wrong": [
+   {
+    "n": 5,
+    "key": "D",
+    "other": "B",
+    "why": ""
+   },
+   {
+    "n": 6,
+    "key": "C",
+    "other": "B",
+    "why": ""
+   }
+  ],
   "notes": []
  },
  "van-9-1-item-048": {
@@ -3898,8 +4095,21 @@
   "notes": []
  },
  "van-8-1-item-020": {
-  "hash": "5d755c4382d2",
-  "wrong": [],
+  "hash": "142510516dc1",
+  "wrong": [
+   {
+    "n": 5,
+    "key": "D",
+    "other": "C",
+    "why": ""
+   },
+   {
+    "n": 6,
+    "key": "C",
+    "other": "D",
+    "why": ""
+   }
+  ],
   "notes": []
  },
  "van-8-1-item-021": {
@@ -3913,13 +4123,39 @@
   "notes": []
  },
  "van-8-1-item-025": {
-  "hash": "cb6173f75d70",
-  "wrong": [],
+  "hash": "3ed8fc920714",
+  "wrong": [
+   {
+    "n": 5,
+    "key": "D",
+    "other": "B",
+    "why": ""
+   },
+   {
+    "n": 6,
+    "key": "C",
+    "other": "A",
+    "why": ""
+   }
+  ],
   "notes": []
  },
  "van-8-1-item-042": {
-  "hash": "7b1c88c486eb",
-  "wrong": [],
+  "hash": "04d1302f0167",
+  "wrong": [
+   {
+    "n": 5,
+    "key": "D",
+    "other": "C",
+    "why": ""
+   },
+   {
+    "n": 6,
+    "key": "A",
+    "other": "C",
+    "why": ""
+   }
+  ],
   "notes": []
  },
  "van-8-1-unit-4": {
@@ -5065,13 +5301,27 @@
   "notes": []
  },
  "van-8-1-item-034": {
-  "hash": "d4d94d296257",
-  "wrong": [],
+  "hash": "bfc224983170",
+  "wrong": [
+   {
+    "n": 5,
+    "key": "D",
+    "other": "A",
+    "why": ""
+   }
+  ],
   "notes": []
  },
  "van-8-1-item-039": {
-  "hash": "cfb2fea6c2e7",
-  "wrong": [],
+  "hash": "65fea1d6c446",
+  "wrong": [
+   {
+    "n": 5,
+    "key": "C",
+    "other": "B",
+    "why": ""
+   }
+  ],
   "notes": []
  },
  "van-8-1-item-046": {
@@ -5095,8 +5345,15 @@
   "notes": []
  },
  "van-8-1-unit-5": {
-  "hash": "38849e669d3b",
-  "wrong": [],
+  "hash": "c08cb5444531",
+  "wrong": [
+   {
+    "n": 6,
+    "key": "A",
+    "other": "B",
+    "why": ""
+   }
+  ],
   "notes": []
  },
  "van-8-2-item-021": {

@@ -1,6 +1,7 @@
 ---
 id: van-8-1-item-025
 title: Trình bày ý kiến về một vấn đề xã hội (một sản phẩm văn hoá truyền thống trong cuộc sống hiện tại)
+checked: yes
 nguon: gemini
 timanh: traditional product vietnam; cultural heritage discussion
 images:

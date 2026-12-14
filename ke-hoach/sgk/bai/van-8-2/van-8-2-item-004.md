@@ -1,6 +1,7 @@
 ---
 id: van-8-2-item-004
 title: Thực hành tiếng Việt
+checked: yes
 images:
   - Woman with black clothes sitting on a chair in front of a window and reading an old book.jpg | Người phụ nữ đọc sách cũ bên cửa sổ
   - Woman reading a book indoors.jpg | Người phụ nữ đọc sách bên cửa sổ

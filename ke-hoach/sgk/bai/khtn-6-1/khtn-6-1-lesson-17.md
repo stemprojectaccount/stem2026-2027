@@ -22,10 +22,29 @@ Khi chất rắn đã tan như muối trong nước, giấy lọc thông thườ
 
 Với hai chất lỏng không tan vào nhau và phân thành hai lớp, có thể dùng phễu chiết. Sau khi hỗn hợp phân lớp rõ, mở khoá cho lớp dưới chảy ra và đóng khoá khi mặt phân cách vừa tới khoá.
 
+**Bảng ghép tính chất khác nhau với cách tách.**
+- Hạt rắn không tan lẫn trong chất lỏng: lọc (hoặc lắng, gạn).
+- Chất rắn tan trong nước, khó bay hơi: cô cạn hoặc kết tinh.
+- Hai chất lỏng không tan vào nhau: chiết bằng phễu chiết.
+- Chất bị nam châm hút (như sắt) lẫn với chất không bị hút: dùng nam châm.
+- Hai chất lỏng có nhiệt độ sôi khác nhau, hoặc nước tinh khiết từ nước có chất tan: chưng cất.
+
+**Chưng cất (dựa vào bay hơi).** Đun hỗn hợp đến khi chất có nhiệt độ sôi thấp hơn bay hơi, dẫn hơi qua ống làm lạnh để ngưng tụ lại thành chất lỏng. Từ nước muối ta thu nước cất ở bình hứng, muối ở lại trong bình đun.
+
+**Kết tinh.** Làm bay hơi bớt dung môi hoặc làm nguội dung dịch bão hoà nóng thì chất tan tách ra thành tinh thể. Làm muối ở ruộng muối là ứng dụng quen thuộc.
+
 ## Ví dụ
 **Ví dụ 1.** Làm sao thu riêng cát và muối ăn từ hỗn hợp khô? Bước 1. Thêm đủ nước, khuấy cho muối tan, cát vẫn ở thể rắn. Bước 2. Lọc để giữ cát rồi làm khô phần cát. Cô cạn phần nước lọc để thu muối.
 
 **Ví dụ 2.** Một phễu chiết có dầu ăn nổi trên nước. Bình phía dưới hứng chất nào trước? Bước 1. Xác định nước ở lớp dưới, gần khoá phễu hơn. Bước 2. Khi mở khoá, nước chảy ra trước. Đóng khoá đúng lúc để dầu còn trong phễu.
+
+**Ví dụ 3.** Tách vụn sắt khỏi hỗn hợp vụn sắt và cát khô.
+
+Bước 1: Sắt bị nam châm hút, cát thì không. Bước 2: Di chuyển nam châm trên hỗn hợp, vụn sắt dính vào nam châm. Bước 3: Cát còn lại. Cách này không dùng nước nên không làm sắt gỉ.
+
+**Ví dụ 4.** Lấy nước cất từ nước muối bằng chưng cất.
+
+Bước 1: Đun nước muối, nước bay hơi trước. Bước 2: Dẫn hơi qua ống lạnh, hơi ngưng tụ thành nước. Bước 3: Muối ở lại trong bình đun.
 
 ## Dễ nhầm
 - Nước lọc nhìn trong vẫn có thể chứa chất tan và vi sinh vật.
@@ -68,3 +87,19 @@ C. Chỉ nước tinh khiết
 D. Nước và muối hoà tan
 Đáp án: D
 Giải thích: Muối tan đi qua giấy lọc cùng nước.
+
+5. Cách nào thích hợp để tách vụn sắt khỏi hỗn hợp vụn sắt và cát khô?
+A. Lọc bằng giấy
+B. Chiết bằng phễu
+C. Cô cạn
+D. Dùng nam châm
+Đáp án: D
+Giải thích: Sắt bị nam châm hút, còn cát thì không.
+
+6. Chưng cất nước biển để lấy nước ngọt dựa vào hiện tượng nào?
+A. Bay hơi rồi ngưng tụ
+B. Nóng chảy
+C. Đông đặc
+D. Lắng cặn
+Đáp án: A
+Giải thích: Nước bay hơi, ngưng tụ lại thành nước tinh khiết, muối ở lại.

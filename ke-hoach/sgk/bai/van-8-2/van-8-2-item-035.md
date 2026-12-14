@@ -1,6 +1,7 @@
 ---
 id: van-8-2-item-035
 title: Đọc văn – cuộc chơi tìm ý nghĩa (Trần Đình Sử)
+checked: yes
 nguon: gemini
 timanh: reading literature concept; open book imagination
 images:

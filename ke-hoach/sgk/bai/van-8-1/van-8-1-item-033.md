@@ -1,6 +1,7 @@
 ---
 id: van-8-1-item-033
 title: Tinh thần yêu nước của nhân dân ta (Hồ Chí Minh)
+checked: yes
 nguon: gemini
 timanh: patriotic speech; Ho Chi Minh portrait
 images:

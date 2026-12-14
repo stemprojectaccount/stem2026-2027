@@ -40,10 +40,9 @@ anh-9-1-unit-4 | Remembering the past | MONG 4 câu hỏi
 anh-9-1-unit-5 | Our experiences | MONG 4 câu hỏi
 anh-9-1-unit-6 | Vietnamese lifestyle: Then and now | MONG dưới 2 ví dụ đánh số
 anh-9-2-unit-7 | Natural wonders of the world | MONG 4 câu hỏi
-anh-9-2-unit-8 | Tourism | MONG 1777 kí tự; MONG 4 câu hỏi
 anh-9-2-unit-9 | World englishes | MONG 1743 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-anh-9-2-unit-10 | Planet earth | MONG 1212 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-anh-9-2-unit-11 | Electronic devices | MONG 1649 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
+anh-9-2-unit-10 | Planet earth | MONG dưới 2 ví dụ đánh số
+anh-9-2-unit-11 | Electronic devices | MONG dưới 2 ví dụ đánh số
 anh-9-2-unit-12 | Career choices | MONG 1153 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 gdcd-6-1-lesson-1 | Tự hào về truyền thống gia đình, dòng họ | MONG 4 câu hỏi
 gdcd-6-1-lesson-4 | Tôn trọng sự thật | MONG 4 câu hỏi
@@ -550,30 +549,18 @@ van-7-2-unit-7 | Thế giới viễn tưởng | MONG 1567 kí tự; MONG dưới
 van-7-2-unit-8 | Trải nghiệm để trưởng thành | MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-7-2-unit-9 | Hoà điệu với tự nhiên | MONG 1393 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-7-2-unit-10 | Trang sách và cuộc sống | MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-van-8-1-item-003 | Lá cờ thêu sáu chữ vàng (trích, Nguyễn Huy Tưởng) | MONG 4 câu hỏi
 van-8-1-item-004 | Thực hành tiếng Việt | MONG 4 câu hỏi
 van-8-1-item-005 | Quang Trung đại phá quân Thanh (trích Hoàng Lê nhất thống chí, Ngô gia văn phái) | MONG 4 câu hỏi
 van-8-1-item-006 | Thực hành tiếng Việt | MONG 4 câu hỏi
-van-8-1-item-007 | Ta đi tới (trích, Tố Hữu) | MONG 4 câu hỏi
-van-8-1-item-009 | Viết bài văn kể lại một chuyến đi (tham quan một di tích lịch sử, văn hoá) | MONG 4 câu hỏi
-van-8-1-item-011 | Trình bày bài giới thiệu ngắn về một cuốn sách (cuốn truyện lịch sử) | MONG 4 câu hỏi
 van-8-1-item-014 | Minh sư (trích, Thái Bá Lợi) | MONG 4 câu hỏi
-van-8-1-item-017 | Thu điếu (Nguyễn Khuyến) | MONG 4 câu hỏi
 van-8-1-item-018 | Thực hành tiếng Việt | MONG 1320 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-8-1-item-019 | Thiên Trường vãn vọng (Trần Nhân Tông) | MONG 1773 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-van-8-1-item-020 | Thực hành tiếng Việt | MONG 4 câu hỏi
 van-8-1-item-021 | Ca Huế trên sông Hương (Hà Ánh Minh) | MONG 1231 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-8-1-item-023 | Viết bài văn phân tích một tác phẩm văn học (bài thơ thất ngôn bát cú hoặc tứ tuyệt Đường luật) | MONG 1301 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi; MONG mọi đáp án cùng một chữ
-van-8-1-item-025 | Trình bày ý kiến về một vấn đề xã hội (một sản phẩm văn hoá truyền thống trong cuộc sống hiện tại) | MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-8-1-item-028 | Qua Đèo Ngang (Bà Huyện Thanh Quan) | MONG 1559 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-8-1-item-031 | Hịch tướng sĩ (Trần Quốc Tuấn) | MONG 1495 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-van-8-1-item-032 | Thực hành tiếng Việt | MONG 1235 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-van-8-1-item-033 | Tinh thần yêu nước của nhân dân ta (Hồ Chí Minh) | MONG 1632 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-van-8-1-item-034 | Thực hành tiếng Việt | MONG 1485 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-8-1-item-035 | Nam quốc sơn hà | MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-8-1-item-037 | Viết bài văn nghị luận về một vấn đề đời sống (con người trong mối quan hệ với cộng đồng, đất nước) | MONG 1499 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-van-8-1-item-039 | Thảo luận về một vấn đề trong đời sống phù hợp với lứa tuổi (ý thức trách nhiệm với cộng đồng của học sinh) | MONG 1491 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-van-8-1-item-042 | Chiếu dời đô (Lý Công Uẩn) | MONG 1577 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-8-1-item-046 | Lễ xướng danh khoa Đinh Dậu (Trần Tế Xương) | MONG 1438 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-8-1-item-047 | Thực hành tiếng Việt | MONG 1256 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-8-1-item-048 | Lai Tân (Hồ Chí Minh) | MONG 1441 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
@@ -586,23 +573,17 @@ van-8-1-item-060 | Trưởng giả học làm sang (trích, Mô-li-e) | MONG 157
 van-8-1-item-061 | Thực hành tiếng Việt | MONG 1680 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-8-1-item-062 | Chùm truyện cười dân gian Việt Nam | MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-8-1-item-063 | Chùm ca dao trào phúng | MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-van-8-1-item-064 | Thực hành tiếng Việt | MONG 1645 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-8-1-item-066 | Viết bài văn nghị luận về một vấn đề đời sống (một thói xấu của con người trong xã hội hiện đại) | MONG 4 câu hỏi
 van-8-1-item-068 | Trình bày ý kiến về một vấn đề xã hội (một thói xấu của con người trong xã hội hiện đại) | MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-8-1-item-071 | Giá không có ruồi! (trích, A-dít Ne-xin) | MONG 1728 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-van-8-1-unit-1 | Câu chuyện của lịch sử | MONG 4 câu hỏi
-van-8-1-unit-2 | Vẻ đẹp cổ điển | MONG 4 câu hỏi
 van-8-1-unit-3 | Lời sông núi | MONG 1570 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-8-1-unit-4 | Tiếng cười trào phúng trong thơ | MONG 1506 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-van-8-1-unit-5 | Những câu chuyện hài | MONG 1487 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-8-2-item-003 | Mắt sói (trích, Đa-ni-en Pen-nắc) | MONG 4 câu hỏi
-van-8-2-item-004 | Thực hành tiếng Việt | MONG 4 câu hỏi
 van-8-2-item-005 | Lặng lẽ Sa Pa (trích, Nguyễn Thành Long) | MONG 4 câu hỏi
 van-8-2-item-006 | Thực hành tiếng Việt | MONG 4 câu hỏi
 van-8-2-item-007 | Bếp lửa (Bằng Việt) | MONG 4 câu hỏi
 van-8-2-item-009 | Viết bài văn phân tích một tác phẩm (truyện) | MONG 4 câu hỏi
 van-8-2-item-011 | Giới thiệu về một cuốn sách (truyện) | MONG 4 câu hỏi
-van-8-2-item-014 | Chiếc lá cuối cùng (O. Hen-ry) | MONG 1481 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-8-2-item-017 | Đồng chí (Chính Hữu) | MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-8-2-item-018 | Thực hành tiếng Việt | MONG 1567 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-8-2-item-019 | Lá đỏ (Nguyễn Đình Thi) | MONG 1587 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
@@ -611,20 +592,14 @@ van-8-2-item-021 | Thực hành tiếng Việt | MONG 1406 kí tự; MONG dướ
 van-8-2-item-024 | Viết đoạn văn ghi lại cảm nghĩ về một bài thơ tự do | MONG 1719 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-8-2-item-026 | Thảo luận ý kiến về một vấn đề đời sống phù hợp với lứa tuổi (được gợi ra từ tác phẩm văn học đã học) | MONG 4 câu hỏi
 van-8-2-item-029 | Bài thơ về tiểu đội xe không kính (Phạm Tiến Duật) | MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-van-8-2-item-033 | Nhà thơ của quê hương làng cảnh Việt Nam (trích, Xuân Diệu) | MONG 1635 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-van-8-2-item-034 | Thực hành tiếng Việt | MONG 4 câu hỏi
-van-8-2-item-035 | Đọc văn – cuộc chơi tìm ý nghĩa (Trần Đình Sử) | MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-8-2-item-036 | Thực hành tiếng Việt | MONG 1580 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-8-2-item-037 | Xe đêm (trích, Côn-xtan-tin Pau-xtốp-xki) | MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-8-2-item-039 | Viết bài văn phân tích một tác phẩm (truyện) | MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-8-2-item-041 | Trình bày ý kiến về một vấn đề xã hội (văn học trong đời sống hiện nay) | MONG 4 câu hỏi
 van-8-2-item-044 | “Nắng mới” – sự thành thực của một tâm hồn giàu mơ mộng (Lê Quang Hưng) | MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-van-8-2-item-047 | Miền châu thổ sông Cửu Long cần chuyển đổi từ sống chung sang chào đón lũ (Lê Anh Tuấn) | MONG 1361 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-8-2-item-048 | Thực hành tiếng Việt | MONG 1744 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-van-8-2-item-049 | Choáng ngợp và đau đớn những cảnh báo từ loạt phim “Hành tinh của chúng ta” (Lâm Lê) | MONG 1041 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-8-2-item-050 | Diễn từ ứng khẩu của thủ lĩnh da đỏ Xi-át-tơn (Xi-át-tơn) | MONG 1469 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-8-2-item-051 | Thực hành tiếng Việt | MONG 1090 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-van-8-2-item-053 | Viết văn bản thuyết minh giải thích một hiện tượng tự nhiên | MONG 1488 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-8-2-item-054 | Viết văn bản kiến nghị về một vấn đề của đời sống | MONG 1408 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-8-2-item-056 | Thảo luận về một vấn đề trong đời sống phù hợp với lứa tuổi (tổ chức hợp lí nề nếp sinh hoạt của bản thân) | MONG 1414 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-8-2-item-059 | “Dấu chân sinh thái” của mỗi người và thông điệp từ Trái Đất (Dương Xuân Thảo) | MONG 1552 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi

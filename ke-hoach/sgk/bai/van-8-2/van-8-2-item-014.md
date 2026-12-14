@@ -1,6 +1,7 @@
 ---
 id: van-8-2-item-014
 title: Chiếc lá cuối cùng (O. Hen-ry)
+checked: yes
 nguon: gemini
 timanh: last leaf O. Henry illustration; autumn ivy vine window
 images:

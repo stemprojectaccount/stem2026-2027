@@ -1,6 +1,7 @@
 ---
 id: van-8-1-item-009
 title: Viết bài văn kể lại một chuyến đi (tham quan một di tích lịch sử, văn hoá)
+checked: yes
 timanh: Temple of Literature Hanoi; Khue Van Cac
 images:
   - Main gate of the Temple of Literature, Hanoi, Vietnam, 20240123 0929 3068.jpg | Cổng chính Văn Miếu, Hà Nội

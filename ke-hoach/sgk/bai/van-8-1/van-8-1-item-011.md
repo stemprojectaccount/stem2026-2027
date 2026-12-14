@@ -1,6 +1,7 @@
 ---
 id: van-8-1-item-011
 title: Trình bày bài giới thiệu ngắn về một cuốn sách (cuốn truyện lịch sử)
+checked: yes
 timanh: student giving presentation; children reading books library
 images:
   - Nikolaos Gyzis - Historia.jpg | Tranh Historia của Nikolaos Gyzis

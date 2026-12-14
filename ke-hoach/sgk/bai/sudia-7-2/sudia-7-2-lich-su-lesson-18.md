@@ -69,7 +69,7 @@ B. Vùng núi phía bắc (Nghệ An, Thanh Hoá ngày nay).
 C. Vùng đồng bằng sông Hồng.
 D. Vùng Nam Bộ.
 Đáp án: A
-Giải thích: Sau khi giành độc lập, Chăm-pa mở rộng lãnh thổ về phía nam, kinh đô dần chuyển về đồng bằng ven biển miền Trung.
+Giải thích: Từ năm 988, Chăm-pa đóng đô ở Vi-giay-a, vùng Bình Định cũ, thuộc dải đồng bằng ven biển miền Trung.
 
 2. Ngành kinh tế nào giữ vai trò quan trọng trong ngoại thương của Chăm-pa?
 A. Trồng lúa nước.

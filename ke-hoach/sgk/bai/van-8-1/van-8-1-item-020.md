@@ -1,6 +1,7 @@
 ---
 id: van-8-1-item-020
 title: Thực hành tiếng Việt
+checked: yes
 nguon: gemini
 timanh: classical Chinese poetry; Vietnamese poetry recitation
 images:

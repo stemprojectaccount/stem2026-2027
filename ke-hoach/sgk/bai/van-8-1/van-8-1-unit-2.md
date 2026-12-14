@@ -1,6 +1,7 @@
 ---
 id: van-8-1-unit-2
 title: Vẻ đẹp cổ điển
+checked: yes
 timanh: Vietnamese village pond autumn; Vietnamese calligraphy poem
 images:
   - Chùa Thiên Ấn.jpg | Cảnh chùa Thiên Ấn

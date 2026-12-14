@@ -22,10 +22,24 @@ Trước khi đo, ước lượng xem hoạt động diễn ra trong bao lâu. �
 
 Thống nhất dấu hiệu bắt đầu và kết thúc. Đưa đồng hồ về 0, bấm chạy khi có hiệu lệnh, bấm dừng khi người chạy tới đích. Ghi số đo trước khi đặt lại. Người bấm có thể phản ứng chậm, vì vậy ngay cả đồng hồ hiện nhiều chữ số cũng chưa bảo đảm kết quả hoàn toàn chính xác.
 
+**Các loại đồng hồ.** Đồng hồ cát và đồng hồ nước đo khoảng thời gian cố định, đồng hồ kim và đồng hồ điện tử chỉ giờ hằng ngày, đồng hồ bấm giây đo các khoảng ngắn chính xác hơn. Cần phân biệt thời điểm (mấy giờ) với khoảng thời gian (kéo dài bao lâu).
+
+**Đổi đơn vị.** $1\text{ h}=60\text{ phút}=3600\text{ s}$; $1\text{ phút}=60\text{ s}$. Đổi sang đơn vị nhỏ hơn thì nhân, sang đơn vị lớn hơn thì chia.
+
+**Đo nhiều lần và lấy trung bình.** Kết quả mỗi lần đo có thể hơi khác nhau do phản ứng của người bấm. Đo ít nhất ba lần rồi lấy trung bình cộng: tổng các lần đo chia cho số lần đo.
+
 ## Ví dụ
 **Ví dụ 1.** Một bạn đọc bài từ 8 giờ 58 phút đến 9 giờ 06 phút. Bạn đọc trong bao lâu? Bước 1. Từ 8 giờ 58 phút đến 9 giờ tròn là 2 phút. Bước 2. Cộng thêm 6 phút sau 9 giờ, được 8 phút, tương ứng 480 giây.
 
 **Ví dụ 2.** Làm thế nào để đo thời gian trung bình của một vòng quay khi bánh xe quay đều? Bước 1. Đánh dấu một điểm trên vành. Bắt đầu bấm khi điểm đi qua mốc, đếm đủ 10 vòng trọn vẹn rồi dừng. Bước 2. Nếu đồng hồ báo 24 giây, mỗi vòng mất trung bình $24:10=2{,}4$ giây.
+
+**Ví dụ 3.** Đổi 2 giờ 15 phút ra phút và ra giây.
+
+Bước 1: $2\text{ giờ}=120$ phút, cộng 15 phút được 135 phút. Bước 2: $135\cdot60=8100$ giây.
+
+**Ví dụ 4.** Ba lần bấm giờ một bạn chạy 60 m cho kết quả 12,1 s; 11,9 s; 12,0 s. Thời gian trung bình?
+
+Bước 1: Tổng $12{,}1+11{,}9+12{,}0=36{,}0$ s. Bước 2: Trung bình $36{,}0:3=12{,}0$ s. Kết quả đáng tin hơn một lần đo.
 
 ## Dễ nhầm
 - 1 phút 30 giây bằng 1,5 phút vì 30 giây là nửa phút.
@@ -68,3 +82,19 @@ C. 2 giây
 D. 1,5 giây
 Đáp án: D
 Giải thích: Chia tổng thời gian 30 giây cho 20 dao động.
+
+5. 1,5 giờ bằng bao nhiêu giây?
+A. 540
+B. 3 600
+C. 5 400
+D. 9 000
+Đáp án: C
+Giải thích: $1{,}5\cdot3600=5400$.
+
+6. Ba lần đo thời gian chạy lần lượt là 10,3 s; 9,9 s; 9,8 s. Thời gian trung bình là bao nhiêu?
+A. 10,0 s
+B. 10,3 s
+C. 9,8 s
+D. 30,0 s
+Đáp án: A
+Giải thích: Tổng $10{,}3+9{,}9+9{,}8=30{,}0$ s; chia 3 được 10,0 s.

@@ -1,6 +1,7 @@
 ---
 id: van-8-1-item-007
 title: Ta đi tới (trích, Tố Hữu)
+checked: yes
 timanh: Viet Bac mountains Vietnam; palm forest Phu Tho
 images:
   - To Huu's grave.jpg | Mộ nhà thơ Tố Hữu tại nghĩa trang Mai Dịch

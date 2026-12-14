@@ -1,6 +1,7 @@
 ---
 id: van-8-2-item-034
 title: Thực hành tiếng Việt
+checked: yes
 nguon: gemini
 timanh: Vietnamese literature classroom; writer writing at wooden desk
 images:
@@ -25,9 +26,9 @@ Khi đọc bài viết về một nhà văn, em gặp câu: "Cụ đã ra đi th
 - **Khái niệm:** Nói giảm nói tránh là biện pháp tu từ dùng cách diễn đạt tế nhị, uyển chuyển để tránh gây cảm giác đau buồn, ghê sợ, nặng nề; hoặc để tránh thô tục, thiếu lịch sự.
 - **Các cách nói giảm nói tránh thường gặp:**
   - Dùng từ đồng nghĩa hoặc gần nghĩa mang sắc thái nhẹ nhàng hơn (chết → ra đi, qua đời, từ trần; nghèo → khó khăn, thiếu thốn).
-  - Dùng cách phủ định từ trái nghĩa (không còn trẻ → đã lớn tuổi; không đẹp → chưa được đẹp).
-  - Dùng từ ngữ chỉ mức độ, cách nói vòng (người ta không còn sống → người đã khuất).
-  - Dùng cách nói trống, nói lấp lửng (nó không được giỏi lắm thay vì nó dốt).
+  - Dùng cách phủ định từ trái nghĩa (già → không còn trẻ; xấu → chưa được đẹp).
+  - Dùng cách nói vòng (chết → đã khuất, đã đi xa).
+  - Dùng cách nói giảm mức độ (học kém → chưa được giỏi lắm).
 - **Tác dụng:** thể hiện sự tôn trọng, đồng cảm, tế nhị trong giao tiếp; làm lời nói giàu hình ảnh, giàu cảm xúc; phù hợp với phong cách của nhà văn khi khắc hoạ con người, cảnh vật.
 - **Lưu ý khi dùng:** phải phù hợp hoàn cảnh giao tiếp, không lạm dụng vì dễ gây hiểu lầm hoặc làm mất đi sự chân thành, rõ ràng.
 

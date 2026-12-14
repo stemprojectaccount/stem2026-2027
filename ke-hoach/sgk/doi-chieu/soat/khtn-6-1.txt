@@ -1,0 +1,664 @@
+### khtn-6-1-lesson-1 (Khoa học tự nhiên 6: Giới thiệu về Khoa học tự nhiên)
+## Mục tiêu
+- Phân biệt vật sống với vật không sống dựa trên nhiều dấu hiệu.
+- Xác định lĩnh vực nghiên cứu qua câu hỏi đặt ra và nêu một ứng dụng.
+
+## Kiến thức cần nhớ
+Sau cơn mưa, trên sân xuất hiện vũng nước, còn trong luống rau có những mầm xanh. Vì sao vũng nước nhỏ dần trong khi cây mầm cao lên? Khoa học tự nhiên tìm hiểu các sự vật, hiện tượng và quy luật của tự nhiên. Người nghiên cứu quan sát, đặt câu hỏi, dự đoán rồi thu thập bằng chứng để kiểm tra dự đoán.
+
+Vật lí học tìm hiểu chuyển động, ánh sáng, nhiệt và nhiều hiện tượng khác. Hoá học nghiên cứu chất và sự biến đổi của chất. Sinh học nghiên cứu sinh vật. Khoa học Trái Đất tìm hiểu đất đá, khí quyển và các quá trình diễn ra trên hành tinh chúng ta. Thiên văn học nghiên cứu các thiên thể và vũ trụ. Một hiện tượng có thể được tìm hiểu từ nhiều góc độ.
+
+Sinh vật lấy các chất cần thiết từ môi trường, thải chất, lớn lên và phản ứng với môi trường. Sinh sản giúp duy trì nòi giống. Hãy xét nhiều dấu hiệu trong suốt vòng đời vì có những giai đoạn hoạt động sống rất khó nhận ra.
+
+Hiểu biết về thời tiết giúp người trồng rau chọn ngày gieo hạt. Biết cây cần nước nhưng rễ cũng cần không khí, người trồng có thể làm luống cao để thoát nước.
+
+**Vai trò của Khoa học tự nhiên trong cuộc sống.**
+- **Nâng cao hiểu biết về thế giới.** KHTN giải thích vì sao có ngày đêm, mưa, gió, vì sao cây cần ánh sáng. Hiểu biết đúng giúp con người tránh mê tín và dự báo được thiên tai như bão, lũ.
+- **Chăm sóc sức khoẻ.** Hiểu cơ thể và vi sinh vật giúp sản xuất thuốc, vaccine, hiểu cách ăn uống hợp lí, rửa tay, khám sức khoẻ để phòng bệnh. Máy đo nhiệt độ, máy chụp X-quang là ứng dụng của Vật lí.
+- **Sản xuất và phát triển kinh tế.** Chọn giống cây, phân bón, máy móc, thiết bị điện, vật liệu mới đều dựa trên KHTN. Nhờ vậy năng suất lúa, rau tăng, đồ dùng bền và tiện hơn.
+- **Bảo vệ môi trường.** KHTN giúp phát hiện ô nhiễm, xử lí rác và nước thải, dùng năng lượng sạch như năng lượng Mặt Trời, gió, bảo vệ rừng và các loài sinh vật.
+KHTN cũng có thể bị dùng sai, nên cần dùng hiểu biết một cách có trách nhiệm.
+
+## Ví dụ
+**Ví dụ 1.** Hạt đậu khô còn khả năng nảy mầm có sống không? Bước 1. Quan sát hạt khô, ta chưa thấy nó chuyển động. Bước 2. Khi gặp điều kiện phù hợp, hạt nảy mầm, rễ dài ra và lá mở rộng. Bước 3. Phôi trong hạt vẫn sống ngay cả khi hạt chưa nảy mầm.
+
+**Ví dụ 2.** Hai nhóm cùng tìm hiểu một ao nước. Các nhóm học lĩnh vực nào? Bước 1. Nhóm đầu đo độ sâu mà ánh sáng còn xuyên tới. Câu hỏi về ánh sáng thuộc Vật lí học. Bước 2. Nhóm sau đếm số loài cá ở từng độ sâu. Câu hỏi về sinh vật thuộc Sinh học. Bước 3. Ghép kết quả giúp tìm hiểu quan hệ giữa ánh sáng và nơi sống của cá.
+
+**Ví dụ 3.** Xếp mỗi ví dụ vào vai trò phù hợp: (a) tiêm vaccine phòng bệnh; (b) lắp tấm pin Mặt Trời; (c) giải thích vì sao có hiện tượng nhật thực; (d) dùng giống lúa mới cho năng suất cao.
+
+Bước 1: (a) liên quan chăm sóc sức khoẻ. Bước 2: (b) bảo vệ môi trường (và tiết kiệm năng lượng). Bước 3: (c) nâng cao hiểu biết về tự nhiên. Bước 4: (d) sản xuất, phát triển kinh tế. Mỗi ví dụ dựa trên một kiến thức khoa học cụ thể.
+
+## Dễ nhầm
+- Xe chạy được nhờ động cơ. Chuyển động riêng lẻ chưa chứng tỏ vật sống.
+- Dự đoán cần được kiểm tra trước khi dùng làm kết luận.
+
+## Tóm tắt
+- Khoa học tự nhiên tìm quy luật dựa trên bằng chứng.
+- Câu hỏi nghiên cứu giúp xác định lĩnh vực.
+- Con người ứng dụng kiến thức tự nhiên vào sản xuất và đời sống.
+
+CÂU HỎI
+1. Câu hỏi nào thuộc Thiên văn học?
+A. Rễ dài bao nhiêu?
+B. Vì sao có nhật thực?
+C. Sắt gỉ khi nào?
+D. Đất giữ nước ra sao?
+2. Vật nào là sinh vật?
+A. Xe đồ chơi
+B. Hòn sỏi
+C. Cây rêu
+D. Giọt mưa
+3. Việc nào trực tiếp kiểm tra dự đoán cây nghiêng về phía sáng?
+A. Theo dõi hướng mọc khi đổi phía chiếu sáng và giữ các điều kiện khác như nhau
+B. Đo đường kính chậu
+C. Đếm số bạn đồng ý
+D. Đổi cả đất, nước và vị trí đèn
+4. Nghiên cứu sự tạo thành gỉ sắt chủ yếu thuộc lĩnh vực nào?
+A. Thiên văn học
+B. Sinh học
+C. Địa chất học
+D. Hoá học
+5. Việc nào là ví dụ về vai trò bảo vệ môi trường của KHTN?
+A. Chọn giống lúa mới
+B. Lắp pin Mặt Trời để dùng điện sạch
+C. Tiêm vaccine
+D. Giải thích vì sao có nhật thực
+6. Việc tiêm vaccine phòng bệnh thuộc vai trò nào của KHTN?
+A. Sản xuất nông nghiệp
+B. Nâng cao hiểu biết về vũ trụ
+C. Chăm sóc sức khoẻ
+D. Bảo vệ môi trường
+
+### khtn-6-1-lesson-2 (Khoa học tự nhiên 6: An toàn trong phòng thực hành)
+## Mục tiêu
+- Giải thích vì sao cần tuân thủ nội quy phòng thực hành.
+- Đọc một số kí hiệu cảnh báo và lựa chọn cách ứng xử khi có sự cố.
+
+## Kiến thức cần nhớ
+Trên một bàn thực hành có cốc nước, lọ dung dịch trong suốt và ống thuỷ tinh. Chỉ nhìn màu sắc, em có biết chắc chất nào là nước uống được không? Trong phòng thực hành, mọi mẫu đều phải được nhận biết bằng nhãn và chỉ dẫn của giáo viên. Không ăn uống, nếm hoặc đưa mẫu lên mũi ngửi trực tiếp.
+
+Trước buổi học, đọc nhiệm vụ, buộc gọn tóc dài, cất cặp khỏi lối đi. Xác định vị trí lối ra và nơi đặt thiết bị an toàn. Mang kính, găng tay và trang phục bảo hộ theo hướng dẫn. Quan sát dụng cụ trước khi nhận, báo ngay nếu thấy vết nứt.
+
+Hình ngọn lửa trên nhãn hoá chất cảnh báo nguy cơ cháy. Hình đầu lâu với hai xương chéo cảnh báo độc tính cấp tính nghiêm trọng. Tia sét trong tam giác cảnh báo nguy hiểm về điện. Biển tròn có vạch chéo đỏ cho biết hành vi bị cấm, chẳng hạn cấm ăn uống. Đọc cả hình và chữ đi kèm.
+
+Trong giờ, chỉ làm phần việc được giao khi có người hướng dẫn. Nếu phát hiện sự cố, dừng thao tác, tránh vùng nguy hiểm, nhắc bạn giữ khoảng cách và báo giáo viên ngay. Cuối buổi, phân loại chất thải đúng nơi được chỉ định, trả dụng cụ và rửa tay.
+
+**Bảng kí hiệu cảnh báo thường gặp.** Các biển cảnh báo hoá chất thường có hình vẽ đen trên nền trắng hoặc vàng, đóng khung hình thoi hoặc tam giác. Em cần nhận biết hình và ý nghĩa.
+- **Chất ăn mòn:** hình giọt chất lỏng nhỏ xuống tay và kim loại, làm chúng bị ăn mòn. Tránh để dính da, mắt; đeo kính, găng tay.
+- **Chất oxi hoá:** hình ngọn lửa đặt trên một vòng tròn. Chất này làm đám cháy bùng mạnh hơn, cần để xa chất dễ cháy.
+- **Nguy hại sức khoẻ:** hình người có dấu hiệu tổn thương ở ngực hoặc dấu chấm than, cảnh báo chất gây hại khi hít, nuốt hoặc kích ứng da.
+- **Nguy hại môi trường:** hình cây và cá bị ảnh hưởng, cảnh báo chất độc với sinh vật, không đổ ra cống.
+- **Chất phóng xạ (bức xạ):** hình ba cánh quạt xếp quanh một chấm tròn. Chỉ làm việc khi có người hướng dẫn chuyên môn.
+- **Vật sắc nhọn:** hình bàn tay gần vật nhọn như dao, mảnh thuỷ tinh. Cầm đúng cách, không chĩa vào người.
+
+**Biển bắt buộc và biển cấm.** Biển bắt buộc thường là hình tròn nền xanh, hình trắng bên trong, như đeo kính bảo hộ, đeo găng tay, rửa tay trước khi ra khỏi phòng. Biển cấm là hình tròn viền đỏ có vạch chéo, như cấm ăn uống, cấm lửa. Biển cảnh báo là hình tam giác nền vàng, viền đen.
+
+## Ví dụ
+**Ví dụ 1.** Một lọ bị bong nhãn, đặt cạnh lọ nước. Có dùng được không? Bước 1. Nhận ra vị trí và vẻ ngoài chưa xác định được chất bên trong. Bước 2. Để nguyên lọ, báo giáo viên và chỉ sử dụng mẫu đã được xác nhận.
+
+**Ví dụ 2.** Một cốc vỡ cạnh lối đi. Em làm gì trước? Bước 1. Dừng lại, nhắc các bạn tránh chỗ có mảnh vỡ. Bước 2. Báo giáo viên vị trí cốc vỡ và chất đã đựng nếu biết. Không nhặt mảnh bằng tay.
+
+**Ví dụ 3.** Nhận biết biển: (a) hình tròn nền xanh, hình bàn tay đeo găng; (b) hình tròn viền đỏ, vạch chéo, hình cốc nước; (c) hình tam giác vàng, tia sét.
+
+Bước 1: (a) là biển bắt buộc, yêu cầu đeo găng tay. Bước 2: (b) là biển cấm, nghĩa là cấm ăn uống trong phòng. Bước 3: (c) là biển cảnh báo nguy hiểm về điện. Cách nhận: hình tròn xanh là phải làm, hình tròn viền đỏ là không được làm, tam giác vàng là cảnh báo.
+
+## Dễ nhầm
+- Đeo găng vẫn phải rửa tay sau buổi học.
+- Không tự đổ dung dịch thừa vào bồn rửa.
+
+## Tóm tắt
+- Đọc nhãn và nội quy trước khi làm.
+- Dùng bảo hộ đúng yêu cầu.
+- Báo ngay khi có sự cố.
+
+CÂU HỎI
+1. Hình tia sét trong tam giác cảnh báo điều gì?
+A. Chất độc
+B. Nguy hiểm về điện
+C. Cấm uống nước
+D. Dễ vỡ
+2. Lọ dung dịch mất nhãn cần được xử lí thế nào?
+A. Nếm thử
+B. Ngửi sát miệng lọ
+C. Tự dán nhãn nước
+D. Để nguyên và báo giáo viên
+3. Vì sao cần cất cặp gọn?
+A. Tránh vấp ngã khi di chuyển
+B. Làm phòng sáng hơn
+C. Ngăn thuỷ tinh giãn nở
+D. Khử mùi hoá chất
+4. Sau thực hành, chất thải cần đưa đến đâu?
+A. Lọ ban đầu
+B. Bồn rửa bất kì
+C. Nơi giáo viên chỉ định cho loại chất thải đó
+D. Thùng giấy vụn
+5. Biển hình tròn nền xanh có hình đôi kính bảo hộ có nghĩa là gì?
+A. Cấm đeo kính
+B. Chất độc
+C. Phải đeo kính bảo hộ
+D. Vật dễ vỡ
+6. Kí hiệu hình ngọn lửa đặt trên một vòng tròn cảnh báo loại chất nào?
+A. Chất oxi hoá
+B. Chất ăn mòn
+C. Chất phóng xạ
+D. Vật sắc nhọn
+
+### khtn-6-1-lesson-5 (Khoa học tự nhiên 6: Đo chiều dài)
+## Mục tiêu
+- Chọn thước phù hợp với kích thước của vật.
+- Xác định giới hạn đo, độ chia nhỏ nhất và đọc đúng kết quả.
+
+## Kiến thức cần nhớ
+Muốn biết cuốn vở có lọt vào ngăn bàn, em cần so sánh hai chiều dài theo cùng một đơn vị. Đơn vị cơ bản của chiều dài là mét (m). Một mét bằng 100 cm, một xentimét bằng 10 mm. Đổi từ cm sang mm thì số đo tăng gấp 10 lần, còn vật vẫn dài như cũ.
+
+Giới hạn đo là độ dài lớn nhất ghi trên thước. Độ chia nhỏ nhất là độ dài giữa hai vạch chia liên tiếp. Nếu các vạch cách đều, hãy lấy hiệu hai số ghi trên thước chia cho số khoảng giữa chúng.
+
+Ước lượng trước để chọn thước. Đo cạnh sách nên dùng thước thẳng có vạch milimét. Đo vòng quanh một chiếc hộp tròn nên dùng thước dây mềm, giữ dây sát hộp và không để dây chéo.
+
+Đặt thước dọc theo cạnh cần đo, cho một đầu cạnh trùng vạch 0. Nhìn theo hướng vuông góc với mặt thước tại đầu kia. Nếu đầu vật nằm giữa hai vạch, đọc theo vạch gần nhất rồi ghi cả đơn vị.
+
+**Đo thể tích chất lỏng.** Đơn vị thể tích thường dùng là lít (L) và mililít (mL): $1\text{ L}=1000\text{ mL}$; $1\text{ mL}=1\text{ cm}^3$. Dụng cụ gồm bình chia độ, cốc đong, ống đong. Mỗi dụng cụ có giới hạn đo (số lớn nhất ghi trên bình) và độ chia nhỏ nhất (thể tích giữa hai vạch liên tiếp). Cách đo: đặt bình trên mặt phẳng, rót chất lỏng; mắt ngang với mực chất lỏng; đọc theo vạch gần nhất với đáy mặt khum của nước.
+Đo thể tích vật rắn không thấm nước: đổ nước vào bình rồi ghi $V_1$, thả vật chìm hẳn rồi ghi $V_2$; thể tích vật $=V_2-V_1$.
+
+**Lỗi thường gặp khi đo và cách sửa.**
+- Đặt thước lệch, không song song với cạnh cần đo: đặt thước dọc theo cạnh, vạch 0 trùng đầu vật.
+- Nhìn xiên khi đọc số: đặt mắt vuông góc với mặt thước, ngang mực chất lỏng.
+- Cân chưa chỉnh về 0: chỉnh về 0 trước khi cân, nếu lệch thì trừ phần lệch.
+- Quên ghi đơn vị, đọc sai độ chia: ghi rõ đơn vị, xác định độ chia nhỏ nhất.
+
+**Ước lượng trước khi đo.** Ước lượng giúp chọn dụng cụ phù hợp và phát hiện kết quả vô lí. Có thể dùng thước đo cơ thể làm mốc: sải tay, bước chân (em đo thử một bước dài bao nhiêu mét). Ước lượng khối lượng bằng cách so với vật quen thuộc, nhiệt độ lớp học bằng cảm giác rồi so với nhiệt kế.
+
+## Ví dụ
+**Ví dụ 1.** Thước ghi từ 0 đến 30 cm. Từ vạch 4 đến 5 cm có 10 khoảng bằng nhau. Thước này có đặc điểm gì? Bước 1. Số lớn nhất là 30 cm nên giới hạn đo là 30 cm. Bước 2. Đoạn dài 1 cm gồm 10 khoảng, mỗi khoảng dài 0,1 cm. Độ chia nhỏ nhất là 1 mm.
+
+**Ví dụ 2.** Thước bị mờ đầu số 0. Bút chì nằm từ vạch 2 cm đến vạch 15,4 cm. Bút dài bao nhiêu? Bước 1. Đọc vị trí hai đầu trên cùng thang chia. Bước 2. Lấy số cuối trừ số đầu, được $15{,}4-2=13{,}4$ cm.
+
+**Ví dụ 3.** Bình chia độ có số 0 và số 10 mL cách nhau 5 khoảng đều. Mực nước ở vạch thứ ba sau số 40 mL. Thể tích là bao nhiêu?
+
+Bước 1: Độ chia nhỏ nhất $=10:5=2$ mL. Bước 2: Ba vạch sau 40 mL tương ứng $3\cdot2=6$ mL. Bước 3: Thể tích $=40+6=46$ mL.
+
+**Ví dụ 4.** Đo thể tích một hòn đá nhỏ: nước ban đầu 50 mL, sau khi thả đá chìm hẳn là 68 mL.
+
+Bước 1: $V=68-50=18$ mL. Bước 2: $1\text{ mL}=1\text{ cm}^3$ nên đá có thể tích $18\text{ cm}^3$.
+
+**Ví dụ 5.** Em ước lượng chiều dài phòng học bằng bước chân: một bước dài khoảng 0,5 m, đếm 12 bước.
+
+Bước 1: Ước lượng $12\cdot0{,}5=6$ m. Bước 2: Đo bằng thước cuộn được 6,2 m. Bước 3: Sai lệch $6{,}2-6=0{,}2$ m, nhỏ nên ước lượng khá tốt; nếu đo ra 20 m thì cần xem lại cả hai.
+
+## Dễ nhầm
+- Đếm cả hai vạch biên sẽ thừa một đơn vị. Hãy đếm khoảng trống giữa các vạch.
+- Mép nhựa có thể cách vạch 0 một đoạn. Hãy căn theo vạch.
+
+## Tóm tắt
+- Ước lượng rồi chọn thước.
+- Đặt thước song song với chiều cần đo.
+- Đọc thẳng góc và ghi đơn vị.
+
+CÂU HỎI
+1. Dụng cụ nào thuận tiện nhất để đo vòng eo?
+A. Thước dây mềm
+B. Thước kẻ 15 cm
+C. Thước đo góc
+D. Cân đĩa
+2. Giữa vạch 10 và 12 cm có 4 khoảng đều nhau. Mỗi khoảng dài bao nhiêu?
+A. 2 mm
+B. 4 mm
+C. 5 mm
+D. 8 mm
+3. Hai đầu tẩy trùng vạch 3 cm và 7,2 cm. Tẩy dài bao nhiêu?
+A. 7,2 cm
+B. 4,2 cm
+C. 10,2 cm
+D. 3 cm
+4. Khi đọc thước, mắt nên ở đâu?
+A. Phía trái đầu vật
+B. Phía phải đầu vật
+C. Sát mép bàn
+D. Ngay trên vạch cần đọc, nhìn vuông góc mặt thước
+5. Một chai nước có thể tích 1,5 L. Đổi ra mL là bao nhiêu?
+A. 150 mL
+B. 1500 mL
+C. 15 mL
+D. 15 000 mL
+6. Trước khi cân, kim cân lệch 20 g so với số 0 (chỉ thừa 20 g). Cân vật thấy 250 g. Khối lượng thật của vật là bao nhiêu?
+A. 270 g
+B. 250 g
+C. 230 g
+D. 20 g
+
+### khtn-6-1-lesson-6 (Khoa học tự nhiên 6: Đo khối lượng)
+## Mục tiêu
+- Đổi được các đơn vị khối lượng thường gặp.
+- Dùng cân để xác định khối lượng của vật và phân biệt khối lượng cả bì với khối lượng phần chứa bên trong.
+
+## Kiến thức cần nhớ
+Trên túi gạo có dòng chữ khối lượng tịnh 5 kg. Con số này cho biết lượng gạo trong túi, đã loại phần bao bì. Khối lượng là số đo lượng chất chứa trong vật. Đơn vị cơ bản là kilôgam (kg). Một kilôgam bằng 1 000 gam (g), một gam bằng 1 000 miligam (mg). Một tấn bằng 1 000 kg.
+
+Cân đồng hồ có kim và mặt chia độ. Giới hạn đo cho biết khối lượng lớn nhất cân đo được. Với mặt cân chia đều, lấy hiệu hai số ghi liên tiếp chia cho số khoảng nhỏ giữa chúng để tìm độ chia nhỏ nhất.
+
+Hãy ước lượng khối lượng trước. Cân một lá thư cần thấy được chênh lệch vài gam, còn cân một bao gạo cần chịu được tải lớn. Đặt cân trên mặt phẳng ngang, kiểm tra cân chỉ 0 khi chưa đặt vật. Đặt vật ở giữa đĩa, chờ kim đứng yên rồi nhìn vuông góc với mặt số.
+
+Với cân điện tử, kiểm tra đơn vị trên màn hình. Khi cần cân bột, đặt bát rỗng lên cân rồi nhấn nút trừ bì. Khi màn hình về 0 mới cho bột vào.
+
+**Các loại cân và cách chọn.** Cân đồng hồ (lò xo) dùng trong gia đình, cân điện tử cho kết quả hiện số, cân Roberval dùng đĩa và quả cân, cân y tế đo người, cân tiểu li đo vật rất nhẹ như thuốc, trang sức. Vật càng nhẹ càng cần cân có độ chia nhỏ; vật nặng cần cân có giới hạn đo lớn. Không đặt vật vượt giới hạn đo vì có thể làm hỏng cân.
+
+**Thêm đơn vị.** 1 tạ $=100$ kg, 1 tấn $=10$ tạ $=1000$ kg. Đổi sang đơn vị nhỏ hơn thì nhân, sang đơn vị lớn hơn thì chia. Khối lượng cả bì $=$ khối lượng tịnh $+$ khối lượng bao bì; muốn biết lượng chất bên trong thì lấy khối lượng cả bì trừ bao bì.
+
+## Ví dụ
+**Ví dụ 1.** Mặt cân có 5 khoảng đều nhau từ 1 kg đến 1,5 kg. Kim ở vạch nhỏ thứ ba sau 1 kg. Đọc kết quả. Bước 1. Hiệu hai số là 500 g nên mỗi khoảng ứng với 100 g. Bước 2. Kim đi thêm 300 g từ mốc 1 kg. Vật có khối lượng 1,3 kg.
+
+**Ví dụ 2.** Bát rỗng nặng 180 g. Bát đựng đậu nặng 620 g. Có bao nhiêu gam đậu? Bước 1. Cả hai lần cân đều có cùng chiếc bát. Bước 2. Trừ phần bát, ta được $620-180=440$ g đậu.
+
+**Ví dụ 3.** Đổi 0,75 kg và 3,5 tấn sang đơn vị nhỏ hơn.
+
+Bước 1: $0{,}75\text{ kg}=0{,}75\cdot1000=750$ g. Bước 2: $3{,}5\text{ tấn}=3{,}5\cdot1000=3500$ kg.
+
+**Ví dụ 4.** Khay thịt cả khay nặng 1,25 kg, khay rỗng nặng 50 g. Thịt nặng bao nhiêu?
+
+Bước 1: Đổi $1{,}25\text{ kg}=1250$ g. Bước 2: $1250-50=1200$ g, tức 1,2 kg. Kiểm tra: $1200+50=1250$.
+
+## Dễ nhầm
+- Cân đã trừ bì thì không trừ khối lượng bát lần nữa.
+- Kim còn dao động thì chưa nên ghi số đo.
+
+## Tóm tắt
+- Đo khối lượng bằng cân.
+- Chọn giới hạn đo và độ chia phù hợp.
+- Kiểm tra điểm 0 và ghi đúng đơn vị.
+
+CÂU HỎI
+1. Một túi có khối lượng tịnh 250 g. Số này tính phần nào?
+A. Vỏ túi
+B. Phần bên trong
+C. Cả túi và vỏ
+D. Đĩa cân
+2. 2,05 kg bằng bao nhiêu gam?
+A. 205
+B. 2 500
+C. 2 050
+D. 20 500
+3. Trước khi đặt vật lên cân đồng hồ trống, cần kiểm tra gì?
+A. Kim chỉ 0
+B. Kim chỉ số lớn nhất
+C. Kim chỉ 1 kg
+D. Đĩa cân nghiêng
+4. Hộp cùng bánh nặng 900 g, hộp rỗng nặng 120 g. Bánh nặng bao nhiêu?
+A. 1 020 g
+B. 900 g
+C. 820 g
+D. 780 g
+5. 3,5 tấn bằng bao nhiêu kilôgam?
+A. 350 kg
+B. 3 500 kg
+C. 35 000 kg
+D. 35 kg
+6. Khay thịt cả khay nặng 1,25 kg, khay rỗng nặng 50 g. Khối lượng thịt là bao nhiêu?
+A. 1 300 g
+B. 1 250 g
+C. 1 200 g
+D. 50 g
+
+### khtn-6-1-lesson-7 (Khoa học tự nhiên 6: Đo thời gian)
+## Mục tiêu
+- Chọn loại đồng hồ phù hợp với hoạt động cần đo.
+- Đổi giờ, phút, giây và tính thời gian trung bình của một hoạt động lặp lại.
+
+## Kiến thức cần nhớ
+Câu hỏi mấy giờ vào học cần một thời điểm. Câu hỏi tiết học kéo dài bao lâu cần một khoảng thời gian. Muốn tìm khoảng thời gian, em có thể lấy thời điểm kết thúc trừ thời điểm bắt đầu hoặc dùng đồng hồ bấm giây.
+
+Đơn vị cơ bản của thời gian là giây (s). Một phút bằng 60 giây, một giờ bằng 60 phút hay 3 600 giây. Trên đồng hồ điện tử, hãy xem từng nhóm chữ số biểu thị giờ, phút, giây hay phần nhỏ của giây.
+
+Trước khi đo, ước lượng xem hoạt động diễn ra trong bao lâu. Đồng hồ treo tường đủ để theo dõi giờ ra chơi. Với một lượt chạy ngắn, nên chọn đồng hồ bấm giây có thể hiện phần nhỏ của giây.
+
+Thống nhất dấu hiệu bắt đầu và kết thúc. Đưa đồng hồ về 0, bấm chạy khi có hiệu lệnh, bấm dừng khi người chạy tới đích. Ghi số đo trước khi đặt lại. Người bấm có thể phản ứng chậm, vì vậy ngay cả đồng hồ hiện nhiều chữ số cũng chưa bảo đảm kết quả hoàn toàn chính xác.
+
+**Các loại đồng hồ.** Đồng hồ cát và đồng hồ nước đo khoảng thời gian cố định, đồng hồ kim và đồng hồ điện tử chỉ giờ hằng ngày, đồng hồ bấm giây đo các khoảng ngắn chính xác hơn. Cần phân biệt thời điểm (mấy giờ) với khoảng thời gian (kéo dài bao lâu).
+
+**Đổi đơn vị.** $1\text{ h}=60\text{ phút}=3600\text{ s}$; $1\text{ phút}=60\text{ s}$. Đổi sang đơn vị nhỏ hơn thì nhân, sang đơn vị lớn hơn thì chia.
+
+**Đo nhiều lần và lấy trung bình.** Kết quả mỗi lần đo có thể hơi khác nhau do phản ứng của người bấm. Đo ít nhất ba lần rồi lấy trung bình cộng: tổng các lần đo chia cho số lần đo.
+
+## Ví dụ
+**Ví dụ 1.** Một bạn đọc bài từ 8 giờ 58 phút đến 9 giờ 06 phút. Bạn đọc trong bao lâu? Bước 1. Từ 8 giờ 58 phút đến 9 giờ tròn là 2 phút. Bước 2. Cộng thêm 6 phút sau 9 giờ, được 8 phút, tương ứng 480 giây.
+
+**Ví dụ 2.** Làm thế nào để đo thời gian trung bình của một vòng quay khi bánh xe quay đều? Bước 1. Đánh dấu một điểm trên vành. Bắt đầu bấm khi điểm đi qua mốc, đếm đủ 10 vòng trọn vẹn rồi dừng. Bước 2. Nếu đồng hồ báo 24 giây, mỗi vòng mất trung bình $24:10=2{,}4$ giây.
+
+**Ví dụ 3.** Đổi 2 giờ 15 phút ra phút và ra giây.
+
+Bước 1: $2\text{ giờ}=120$ phút, cộng 15 phút được 135 phút. Bước 2: $135\cdot60=8100$ giây.
+
+**Ví dụ 4.** Ba lần bấm giờ một bạn chạy 60 m cho kết quả 12,1 s; 11,9 s; 12,0 s. Thời gian trung bình?
+
+Bước 1: Tổng $12{,}1+11{,}9+12{,}0=36{,}0$ s. Bước 2: Trung bình $36{,}0:3=12{,}0$ s. Kết quả đáng tin hơn một lần đo.
+
+## Dễ nhầm
+- 1 phút 30 giây bằng 1,5 phút vì 30 giây là nửa phút.
+- Lúc bắt đầu bấm, bánh xe mới ở mốc xuất phát, số vòng đã hoàn thành là 0.
+
+## Tóm tắt
+- Chọn đồng hồ theo khoảng cần đo.
+- Bấm đúng hai mốc đã định.
+- Đổi về cùng đơn vị khi tính toán.
+
+CÂU HỎI
+1. Một phần tư giờ bằng bao nhiêu giây?
+A. 15
+B. 150
+C. 900
+D. 1 500
+2. Để đo thời gian chạy 60 m nên dùng gì?
+A. Lịch bàn
+B. Đồng hồ bấm giây
+C. Thước dây
+D. Đồng hồ chỉ có kim giờ
+3. Từ 15 giờ 53 phút đến 16 giờ 02 phút là bao lâu?
+A. 9 phút
+B. 11 phút
+C. 49 phút
+D. 51 phút
+4. Một con lắc thực hiện 20 dao động trong 30 giây. Trung bình một dao động mất bao lâu?
+A. 0,5 giây
+B. 1 giây
+C. 2 giây
+D. 1,5 giây
+5. 1,5 giờ bằng bao nhiêu giây?
+A. 540
+B. 3 600
+C. 5 400
+D. 9 000
+6. Ba lần đo thời gian chạy lần lượt là 10,3 s; 9,9 s; 9,8 s. Thời gian trung bình là bao nhiêu?
+A. 10,0 s
+B. 10,3 s
+C. 9,8 s
+D. 30,0 s
+
+### khtn-6-1-lesson-8 (Khoa học tự nhiên 6: Đo nhiệt độ)
+## Mục tiêu
+- Giải thích vì sao cần nhiệt kế khi so sánh độ nóng, lạnh.
+- Đọc nhiệt kế theo thang Celsius và mô tả cách đo nhiệt độ nước.
+
+## Kiến thức cần nhớ
+Cùng một cốc nước có thể cho cảm giác ấm với bàn tay vừa chạm vật lạnh và mát với bàn tay vừa chạm vật ấm. Cảm giác phụ thuộc vào trạng thái trước đó của tay. Để có số liệu so sánh, ta đo nhiệt độ bằng nhiệt kế.
+
+Nhiệt độ cho biết mức độ nóng, lạnh của vật. Trong thang Celsius, đơn vị là độ C (°C). Ở áp suất khí quyển tiêu chuẩn, nước đá tinh khiết đang tan có nhiệt độ 0 °C và nước tinh khiết đang sôi có nhiệt độ 100 °C. Nhiệt độ dưới mốc 0 được ghi bằng số âm.
+
+Nhiều nhiệt kế hoạt động dựa trên sự nở vì nhiệt của chất lỏng. Khi nóng lên, chất lỏng trong bầu nở ra, đẩy cột trong ống nhỏ lên cao. Đọc số ghi ở vị trí đầu cột khi cột đã ổn định.
+
+Để đo nước trong cốc, chọn nhiệt kế thực hành có khoảng đo bao gồm nhiệt độ dự kiến. Nhúng bầu theo chỉ dẫn, tránh chạm thành và đáy cốc. Giữ nguyên vị trí, đặt mắt ngang đầu cột rồi đọc kết quả.
+
+**Các loại nhiệt kế.** Nhiệt kế y tế đo nhiệt độ cơ thể, khoảng đo thường từ 35 đến 42 °C, độ chia nhỏ (0,1 °C); trước khi đo cần làm số chỉ về dưới mức cần đo (nhiệt kế thuỷ ngân thường phải vẩy nhẹ). Nhiệt kế rượu (phòng thí nghiệm, đo nhiệt độ phòng) có khoảng đo rộng hơn. Nhiệt kế điện tử hiện số, dùng nhanh và an toàn hơn nhiệt kế thuỷ ngân, vì thuỷ ngân độc; nếu nhiệt kế vỡ, phải báo người lớn xử lí.
+
+**Một số mốc quen thuộc.** Nhiệt độ cơ thể bình thường khoảng 37 °C. Nước đá tan là 0 °C, nước sôi là 100 °C ở áp suất tiêu chuẩn. Ước lượng nhiệt độ bằng cảm giác rồi kiểm tra lại bằng nhiệt kế để rèn kĩ năng.
+
+## Ví dụ
+**Ví dụ 1.** Từ 20 °C đến 30 °C có 5 khoảng đều nhau. Đầu cột ở vạch thứ ba trên 20 °C. Nhiệt độ là bao nhiêu? Bước 1. Mỗi khoảng ứng với $(30-20):5=2$ °C. Bước 2. Tính thêm ba khoảng từ mốc 20 °C, được 26 °C.
+
+**Ví dụ 2.** Cần đo nước khoảng 45 °C. Có hai nhiệt kế với khoảng đo 35–42 °C và 0–80 °C. Chọn chiếc nào? Bước 1. So sánh nhiệt độ ước lượng với giới hạn trên của mỗi chiếc. Bước 2. 45 °C vượt 42 °C nhưng nằm trong khoảng 0–80 °C nên chọn chiếc thứ hai.
+
+**Ví dụ 3.** Buổi sáng nhiệt độ là $-3$ °C, buổi trưa lên tới 5 °C. Nhiệt độ tăng bao nhiêu độ?
+
+Bước 1: Lấy nhiệt độ sau trừ nhiệt độ trước: $5-(-3)$. Bước 2: $5+3=8$ độ. Từ $-3$ lên 0 tăng 3 độ, từ 0 lên 5 tăng thêm 5 độ, cộng lại là 8.
+
+## Dễ nhầm
+- Nhấc bầu ra ngoài trước khi đọc có thể khiến số chỉ thay đổi.
+- 0 °C là một mốc nhiệt độ. Vẫn có những vật lạnh hơn mốc này.
+
+## Tóm tắt
+- Nhiệt kế đo nhiệt độ.
+- Kiểm tra khoảng đo và độ chia.
+- Chờ số chỉ ổn định rồi đọc ngang tầm mắt.
+
+CÂU HỎI
+1. Đại lượng nào biểu thị mức độ nóng, lạnh của vật?
+A. Khối lượng
+B. Nhiệt độ
+C. Chiều dài
+D. Thời gian
+2. Ở áp suất tiêu chuẩn, nước đá tinh khiết đang tan có nhiệt độ nào?
+A. 100 °C
+B. 37 °C
+C. 10 °C
+D. 0 °C
+3. Nhiệt độ nào thấp nhất?
+A. −5 °C
+B. −2 °C
+C. 0 °C
+D. 5 °C
+4. Vì sao nên tránh để bầu nhiệt kế tì vào đáy cốc?
+A. Để tăng độ chia
+B. Để cốc nhẹ hơn
+C. Đáy cốc có thể có nhiệt độ khác nước cần đo
+D. Để giảm lượng nước
+5. Nhiệt độ cơ thể bình thường của người khoẻ mạnh khoảng bao nhiêu?
+A. 37 °C
+B. 30 °C
+C. 42 °C
+D. 0 °C
+6. Nhiệt độ tăng từ $-3$ °C lên 5 °C. Nhiệt độ đã tăng bao nhiêu độ?
+A. 2 độ
+B. 8 độ
+C. 5 độ
+D. $-8$ độ
+
+### khtn-6-1-lesson-10 (Khoa học tự nhiên 6: Các thể của chất và sự chuyển thể)
+## Mục tiêu
+- So sánh hình dạng, thể tích và khả năng chịu nén của ba thể.
+- Gọi tên các quá trình chuyển thể trong sinh hoạt.
+
+## Kiến thức cần nhớ
+Thử hình dung chuyển một viên đá lạnh, một ít nước và không khí từ bình này sang bình khác. Viên đá giữ hình dạng riêng nếu chưa tan. Nước lỏng đổi hình dạng theo phần bình chứa nó nhưng vẫn chiếm một thể tích xác định. Không khí lan ra chiếm toàn bộ chỗ trống có thể tiếp cận trong bình.
+
+Ở cùng điều kiện, chất rắn và chất lỏng rất khó bị nén. Chất khí dễ bị nén hơn vì giữa các hạt có nhiều khoảng trống. Điều này giải thích vì sao có thể ép nhỏ một túi kín chứa không khí.
+
+Khi nhận nhiệt, chất rắn có thể nóng chảy thành chất lỏng. Quá trình ngược lại gọi là đông đặc. Sự chuyển từ thể lỏng sang thể khí gọi là hoá hơi. Khi hơi chuyển lại thành chất lỏng, ta có sự ngưng tụ.
+
+Bay hơi xảy ra ở mặt thoáng của chất lỏng tại nhiều nhiệt độ. Khi sôi, sự hoá hơi diễn ra cả trong lòng lẫn trên mặt thoáng, tạo các bọt hơi nổi lên. Nhiệt độ sôi phụ thuộc vào chất và áp suất bên ngoài.
+
+**Mô tả hạt trong ba thể.** Chất rắn: các hạt sắp xếp sít nhau, có trật tự, chỉ dao động quanh vị trí cố định. Chất lỏng: các hạt vẫn gần nhau nhưng xếp lộn xộn hơn, trượt lên nhau nên chất lỏng chảy được. Chất khí: các hạt rất xa nhau, chuyển động tự do theo mọi hướng.
+
+**Nóng chảy, đông đặc, sôi và nhiệt độ không đổi.** Khi nhận nhiệt, các hạt chuyển động mạnh hơn; khi nóng chảy, trật tự của chất rắn bị phá dần, chất chuyển thành lỏng. Trong suốt thời gian chất tinh khiết đang nóng chảy hoặc đang đông đặc, nhiệt độ không đổi (nước đá là 0 °C). Khi đang sôi, nhiệt độ chất lỏng cũng không đổi (nước là 100 °C ở áp suất tiêu chuẩn), nhiệt lượng cung cấp dùng để chuyển chất sang thể khí.
+
+**Bay hơi và sôi khác nhau.**
+- Bay hơi: xảy ra ở mọi nhiệt độ, chỉ ở mặt thoáng, chậm, không tạo bọt khí. Nhanh hơn khi nhiệt độ cao, mặt thoáng rộng, có gió.
+- Sôi: xảy ra ở nhiệt độ xác định, diễn ra cả trong lòng và mặt thoáng, nhanh, có bọt hơi, và nhiệt độ không đổi khi đang sôi.
+
+**Thí nghiệm theo dõi nhiệt độ khi nước đá nóng chảy.**
+- Bước 1: Cho nước đá đập nhỏ vào cốc, đặt nhiệt kế (bầu không chạm đáy), ghi nhiệt độ ban đầu.
+- Bước 2: Đun nhẹ bằng đèn cồn; khuấy nhẹ; cứ mỗi phút ghi nhiệt độ vào bảng.
+- Bước 3: Quan sát: khi còn đá, nhiệt độ gần 0 °C; khi đá tan hết, nhiệt độ mới tăng.
+- Bước 4: Vẽ nhiệt độ theo thời gian, rút kết luận. Đeo kính bảo hộ, cẩn thận với đèn cồn.
+
+## Ví dụ
+**Ví dụ 1.** Vì sao bên ngoài cốc nước đá vừa lau khô lại xuất hiện giọt nước? Bước 1. Xác định nơi xuất hiện giọt nước là mặt ngoài thành cốc lạnh. Bước 2. Hơi nước trong không khí gặp bề mặt lạnh, ngưng tụ thành giọt. Hiện tượng này vẫn xảy ra với cốc kín.
+
+**Ví dụ 2.** Hai khăn giống nhau ướt như nhau, một chiếc trải rộng, chiếc kia gấp tư. Trong cùng điều kiện, chiếc nào thường khô trước? Bước 1. So sánh diện tích vải ướt tiếp xúc với không khí. Bước 2. Khăn trải rộng có diện tích tiếp xúc lớn hơn nên nước bay hơi nhanh hơn.
+
+**Ví dụ 3.** Bảng nhiệt độ đo mỗi phút (số liệu mẫu, đơn vị °C): phút 0: $-4$; phút 1: $-1$; phút 2: 0; phút 3: 0; phút 4: 0; phút 5: 0; phút 6: 3; phút 7: 7. Rút ra nhận xét.
+
+Bước 1: Từ phút 2 đến phút 5 nhiệt độ giữ 0 °C: đây là lúc đá đang tan. Bước 2: Sau phút 5 đá đã tan hết, nhiệt độ tăng trở lại: 3 rồi 7 °C. Bước 3: Kết luận: khi đang nóng chảy, nhiệt độ của nước đá không đổi, dù vẫn được đun.
+
+## Dễ nhầm
+- Hơi nước ở thể khí không nhìn thấy được. Đám trắng trên miệng ấm gồm nhiều giọt nước nhỏ.
+- Nước có thể bay hơi khi chưa sôi, như nước trên sân sau mưa.
+
+## Tóm tắt
+- Chất rắn giữ hình dạng riêng, chất lỏng theo bình, chất khí lan đầy bình.
+- Nóng chảy và đông đặc ngược chiều nhau.
+- Hoá hơi và ngưng tụ ngược chiều nhau.
+
+CÂU HỎI
+1. Thể nào dễ bị nén nhất?
+A. Rắn
+B. Khí
+C. Lỏng
+D. Rắn và lỏng như nhau và dễ nén nhất
+2. Nước chuyển thành đá trong ngăn đông là hiện tượng gì?
+A. Nóng chảy
+B. Ngưng tụ
+C. Đông đặc
+D. Bay hơi
+3. Đặc điểm nào phân biệt sự sôi với bay hơi ở mặt thoáng?
+A. Có hoá hơi trong lòng chất lỏng
+B. Chỉ xảy ra ngoài trời
+C. Luôn xảy ra ở 0 °C
+D. Tạo ra chất mới
+4. Sương đọng trên lá hình thành chủ yếu do đâu?
+A. Lá nóng chảy
+B. Nước đông đặc
+C. Nước sôi
+D. Hơi nước ngưng tụ
+5. Khi nước đá đang tan trong cốc được đun nhẹ, nhiệt độ của hỗn hợp như thế nào?
+A. Tăng liên tục
+B. Giảm xuống dưới 0 °C
+C. Gần như không đổi ở 0 °C
+D. Tăng lên 100 °C ngay
+6. Các hạt trong chất khí có đặc điểm nào?
+A. Sắp xếp sít nhau, có trật tự
+B. Ở xa nhau và chuyển động tự do
+C. Chỉ dao động tại chỗ
+D. Đứng yên hoàn toàn
+
+### khtn-6-1-lesson-11 (Khoa học tự nhiên 6: Oxygen. Không khí)
+## Mục tiêu
+- Mô tả tính chất và vai trò của oxygen.
+- Ước tính lượng oxygen trong một thể tích không khí và đề xuất cách giảm ô nhiễm.
+
+## Kiến thức cần nhớ
+Trong một căn phòng trống vẫn có không khí. Không khí là hỗn hợp nhiều chất khí. Tính theo thể tích, không khí khô chứa khoảng 78% nitrogen, 21% oxygen và 1% các khí khác, trong đó có carbon dioxide. Không khí quanh ta còn chứa lượng hơi nước thay đổi theo thời tiết.
+
+Ở điều kiện thường, oxygen là chất khí không màu, không mùi, không vị và ít tan trong nước. Tuy chỉ một phần nhỏ oxygen tan vào nước, phần này rất quan trọng với cá. Qua mang, cá lấy được oxygen hoà tan để hô hấp.
+
+Oxygen duy trì sự cháy và cần cho hô hấp của người cùng nhiều sinh vật khác. Thực vật cũng hô hấp. Khi quang hợp, cây xanh sử dụng carbon dioxide và giải phóng oxygen. Hơi nước trong không khí góp phần hình thành mây và mưa.
+
+Không khí bị ô nhiễm khi có các chất ở mức gây hại cho con người hoặc môi trường. Bụi từ công trường, khí thải xe cộ và khói đốt rác là những nguồn thường gặp. Có thể giảm ô nhiễm bằng cách che chắn nơi thi công, hạn chế xe chạy không cần thiết và thu gom rác đúng cách.
+
+**Oxygen với sự cháy và nhiên liệu.** Sự cháy cần đủ ba điều kiện: chất cháy, oxygen và nhiệt độ đủ cao. Bếp gas, lò nung, động cơ xe máy, ô tô đều đốt nhiên liệu nhờ oxygen trong không khí; thiếu oxygen thì nhiên liệu cháy không hoàn toàn, sinh muội, khí độc. Muốn dập cháy, loại bỏ một điều kiện: phủ chăn ướt cắt oxygen, hạ nhiệt độ bằng nước, hoặc cắt nguồn chất cháy.
+
+**Thí nghiệm xác định phần trăm thể tích oxygen.** Đốt một cây nến nhỏ gắn trên đĩa nổi trong chậu nước (hoặc dùng phốt pho đỏ do giáo viên thực hiện), úp ống thuỷ tinh lên. Nến cháy hết oxygen trong ống rồi tắt. Nước dâng lên trong ống, chiếm chỗ của oxygen đã dùng. Chia ống thành 5 phần bằng nhau, nước dâng khoảng 1 phần, tức oxygen chiếm khoảng $\frac15$, xấp xỉ 21% thể tích không khí. Với nến, kết quả thường hơi nhỏ hơn vì nến cũng sinh ra khí carbon dioxide.
+
+**Vai trò của không khí.** Cung cấp oxygen cho hô hấp, cung cấp carbon dioxide cho quang hợp của cây xanh; hơi nước trong không khí tạo mây, mưa, giữ chu trình nước; khí quyển giữ nhiệt, điều hoà nhiệt độ Trái Đất và chắn bớt tia có hại từ Mặt Trời; không khí chuyển động tạo gió, truyền âm thanh.
+
+**Ô nhiễm không khí.** Các chất gây ô nhiễm thường gặp: bụi mịn, khí sulfur dioxide ($\text{SO}_2$), carbon monoxide ($\text{CO}$), các khí nitrogen oxide ($\text{NO}_x$). Nguồn tự nhiên: núi lửa phun, cháy rừng, bão bụi. Nguồn do con người: khí thải xe cộ, nhà máy, đốt rơm rạ, đốt rác. Biểu hiện: sương khói, bầu trời mờ, mùi khó chịu, mưa axit, và các bệnh về hô hấp như ho, viêm phổi.
+
+## Ví dụ
+**Ví dụ 1.** Trong 200 lít không khí khô có khoảng bao nhiêu lít oxygen? Bước 1. Cứ 100 lít không khí khô có khoảng 21 lít oxygen. Bước 2. 200 lít gấp đôi 100 lít nên chứa khoảng 42 lít oxygen.
+
+**Ví dụ 2.** Vì sao máy sục khí trong bể cá giúp cá hô hấp? Bước 1. Bọt khí và chuyển động của nước làm tăng tiếp xúc giữa nước và không khí. Bước 2. Oxygen có thể hoà tan thêm vào nước khi nước đang thiếu oxygen. Cá lấy phần khí đã hoà tan qua mang.
+
+**Ví dụ 3.** Úp ống thuỷ tinh có thể tích 250 mL lên nến cháy trong chậu nước. Nến tắt, nước dâng vào ống 50 mL. Oxygen chiếm bao nhiêu phần trăm?
+
+Bước 1: Thể tích nước dâng bằng thể tích oxygen đã dùng: 50 mL. Bước 2: Tỉ lệ: $\frac{50}{250}=0{,}2=20\%$. Bước 3: Kết quả gần 21%, sai khác nhỏ do nến sinh ra carbon dioxide và ống chưa kín hoàn toàn.
+
+## Dễ nhầm
+- Oxygen giúp nhiên liệu cháy nhưng bản thân oxygen không phải nhiên liệu.
+- Không thấy khói chưa đủ để khẳng định không khí sạch vì có khí gây ô nhiễm không màu.
+
+## Tóm tắt
+- Nitrogen chiếm phần lớn thể tích không khí.
+- Oxygen cần cho hô hấp và duy trì sự cháy.
+- Giảm phát thải ngay tại nguồn giúp bảo vệ không khí.
+
+CÂU HỎI
+1. Khí nào chiếm thể tích lớn nhất trong không khí khô?
+A. Oxygen
+B. Carbon dioxide
+C. Nitrogen
+D. Hơi nước
+2. Cá lấy oxygen chủ yếu từ đâu?
+A. Oxygen hoà tan trong nước
+B. Đáy bể bằng kính
+C. Ánh sáng chiếu xuống nước
+D. Nitrogen trong thức ăn
+3. Trong 10 lít không khí khô có khoảng bao nhiêu lít oxygen?
+A. 7,8
+B. 2,1
+C. 1
+D. 0,21
+4. Việc nào trực tiếp giảm khí thải trước cổng trường?
+A. Đốt lá khô
+B. Cho xe nổ máy lúc chờ
+C. Quét bụi ra đường
+D. Tắt máy xe khi dừng chờ lâu
+5. Úp ống thuỷ tinh lên nến đang cháy trong chậu nước, nến tắt và nước dâng lên khoảng một phần năm ống. Điều đó cho thấy gì?
+A. Nitrogen chiếm một phần năm không khí
+B. Carbon dioxide chiếm một phần năm không khí
+C. Oxygen chiếm khoảng một phần năm thể tích không khí
+D. Nến sinh ra nước
+6. Khí carbon monoxide ($\text{CO}$) độc có thể sinh ra khi nào?
+A. Cây xanh quang hợp
+B. Cá hô hấp trong nước
+C. Hơi nước ngưng tụ
+D. Nhiên liệu cháy không hoàn toàn do thiếu oxygen
+
+### khtn-6-1-lesson-12 (Khoa học tự nhiên 6: Một số vật liệu)
+## Mục tiêu
+- Nhận ra một số vật liệu được dùng trong gia đình và trường học.
+- Dựa vào tính chất để chọn vật liệu và đề xuất cách sử dụng tiết kiệm.
+
+## Kiến thức cần nhớ
+Một chiếc nồi có thể có thân bằng nhôm, tay cầm bằng nhựa chịu nhiệt và nắp bằng kính. Mỗi phần có nhiệm vụ riêng. Những gì con người dùng để làm ra đồ vật, xây dựng nhà cửa hoặc chế tạo máy móc được gọi là vật liệu.
+
+Kim loại như đồng, nhôm thường dẫn điện và dẫn nhiệt tốt. Nhiều kim loại có thể dát mỏng hoặc kéo thành dây. Thuỷ tinh thông thường trong suốt, không thấm nước nhưng giòn, dễ vỡ khi va đập mạnh. Gốm sứ cứng, chịu nhiệt khá tốt nhưng cũng dễ vỡ.
+
+Cao su có tính đàn hồi, có thể trở lại gần hình dạng ban đầu khi thôi tác dụng lực trong giới hạn phù hợp. Nhiều loại nhựa nhẹ, dễ tạo hình và cách điện. Các loại nhựa chịu nhiệt khác nhau, do đó cần xem hướng dẫn trước khi dùng đựng thức ăn nóng.
+
+Muốn so sánh hai vật liệu, hãy xác định đặc điểm cần thử rồi giữ các điều kiện khác giống nhau. Khi chọn vật liệu còn cần xét độ bền, khả năng sửa chữa, tái sử dụng và xử lí sau khi thải bỏ.
+
+**Gỗ và tính chất các vật liệu.** Gỗ nhẹ, dễ gia công, cứng vừa phải, cách nhiệt và cách điện tốt, nhưng dễ cháy, dễ bị mối mọt và mục khi ẩm; dùng làm bàn ghế, cửa, nhà, cán dụng cụ. Kim loại cứng, bền, dẫn nhiệt và dẫn điện tốt, nhưng sắt bị gỉ khi tiếp xúc nước và không khí; nhôm bền hơn vì có lớp bảo vệ mỏng. Nhựa nhẹ, không gỉ, cách điện, nhưng khó phân huỷ trong tự nhiên. Cao su đàn hồi, chống thấm. Thuỷ tinh và gốm cứng, chịu ăn mòn nhưng giòn.
+
+**Đề xuất phương án thử tính chất (biến cần giữ không đổi).**
+- Thử độ cứng: dùng cùng một vật nhọn (đinh), cùng lực, cào lên các mẫu; mẫu nào bị xước nhiều hơn thì mềm hơn.
+- Thử gỉ: ba ống nghiệm, mỗi ống một đinh sắt cùng loại: (1) nước và không khí; (2) nước đã đun sôi để nguội, có lớp dầu phủ mặt; (3) không nước, có chất hút ẩm. Sau vài ngày so sánh. Giữ không đổi: loại đinh, lượng nước, nhiệt độ, thời gian.
+- Thử chịu nhiệt (dẫn nhiệt): nhúng đầu các thìa cùng kích thước bằng kim loại, nhựa, gỗ vào cốc nước nóng cùng lượng và cùng nhiệt độ, sau cùng thời gian xem đầu kia nóng đến đâu.
+
+**Thu thập dữ liệu, phân tích, kết luận.** Ghi số liệu vào bảng, so sánh sự thay đổi (hiệu giữa sau và trước), chọn mẫu có thay đổi lớn nhất hoặc nhỏ nhất, rồi kết luận gắn với điều kiện thử.
+
+## Ví dụ
+**Ví dụ 1.** Vì sao thân nồi và tay cầm thường làm từ vật liệu khác nhau? Bước 1. Thân cần truyền nhiệt nhanh vào thức ăn nên kim loại dẫn nhiệt tốt là lựa chọn phù hợp. Bước 2. Tay cầm cần hạn chế truyền nhiệt tới tay nên có thể dùng nhựa chịu nhiệt dẫn nhiệt kém.
+
+**Ví dụ 2.** Thử xem vải hay tấm nhựa phù hợp hơn để làm lớp ngoài áo mưa bằng cách nào? Bước 1. Căng hai mẫu có cùng diện tích lên hai cốc khô rồi nhỏ cùng lượng nước lên mỗi mẫu. Bước 2. Sau cùng một khoảng thời gian, kiểm tra lượng nước lọt xuống cốc. Ưu tiên mẫu ít cho nước thấm qua hơn.
+
+**Ví dụ 3.** Nhúng đầu ba thìa cùng kích thước vào nước nóng 80 °C trong 3 phút; nhiệt độ đầu kia lúc đầu 25 °C. Số liệu mẫu sau 3 phút: kim loại 52 °C, gỗ 31 °C, nhựa 29 °C. Phân tích.
+
+Bước 1: Độ tăng nhiệt độ: kim loại $52-25=27$ độ; gỗ $31-25=6$ độ; nhựa $29-25=4$ độ. Bước 2: Kim loại tăng nhiều nhất nên dẫn nhiệt tốt nhất; nhựa tăng ít nhất. Bước 3: Kết luận: dùng kim loại làm thân nồi, dùng gỗ hoặc nhựa làm tay cầm.
+
+## Dễ nhầm
+- Cứng và khó vỡ là hai tính chất khác nhau. Gạch men cứng nhưng có thể vỡ khi rơi.
+- Đồ nhựa dùng được nhiều lần nên được giữ gìn để giảm lượng rác.
+
+## Tóm tắt
+- Mỗi vật liệu có nhóm tính chất riêng.
+- Chọn vật liệu theo nhiệm vụ của từng bộ phận.
+- Sử dụng lâu bền và phân loại khi thải bỏ.
+
+CÂU HỎI
+1. Tính chất nào giúp kính cửa sổ lấy sáng?
+A. Đàn hồi tốt
+B. Trong suốt
+C. Dẫn điện tốt
+D. Dễ vỡ
+2. Vật liệu nào thích hợp nhất để làm dây buộc cần co giãn?
+A. Sứ
+B. Kính
+C. Gạch
+D. Cao su
+3. Tại sao đồng thường được chọn làm lõi dây điện?
+A. Dẫn điện tốt và kéo được thành dây
+B. Cách điện tốt
+C. Trong suốt
+D. Dễ thấm nước
+4. Cách nào giúp so sánh công bằng khả năng thấm nước của hai mẫu vải?
+A. Dùng hai lượng nước khác nhau
+B. Chỉ làm ướt một mẫu
+C. Dùng cùng lượng nước và cùng thời gian quan sát
+D. Dùng mẫu thứ hai đã ướt sẵn
+5. Muốn chứng tỏ sắt cần nước mới gỉ, nên so sánh đinh ở hai ống nào?
+A. Cả hai ống đều có nước và không khí
+B. Ống có nước và không khí với ống có nước đun sôi, phủ dầu
+C. Cả hai ống đều khô
+D. Ống có nước và không khí với ống khô có chất hút ẩm
+6. Số liệu mẫu: sau 3 phút, độ tăng nhiệt độ đầu thìa kim loại là 27 độ, gỗ là 6 độ. Vật liệu nào phù hợp làm tay cầm nồi hơn?
+A. Gỗ
+B. Kim loại
+C. Cả hai như nhau
+D. Không dùng được vật liệu nào

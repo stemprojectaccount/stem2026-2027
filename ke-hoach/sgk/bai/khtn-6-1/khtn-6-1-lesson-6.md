@@ -22,10 +22,22 @@ Hãy ước lượng khối lượng trước. Cân một lá thư cần thấy 
 
 Với cân điện tử, kiểm tra đơn vị trên màn hình. Khi cần cân bột, đặt bát rỗng lên cân rồi nhấn nút trừ bì. Khi màn hình về 0 mới cho bột vào.
 
+**Các loại cân và cách chọn.** Cân đồng hồ (lò xo) dùng trong gia đình, cân điện tử cho kết quả hiện số, cân Roberval dùng đĩa và quả cân, cân y tế đo người, cân tiểu li đo vật rất nhẹ như thuốc, trang sức. Vật càng nhẹ càng cần cân có độ chia nhỏ; vật nặng cần cân có giới hạn đo lớn. Không đặt vật vượt giới hạn đo vì có thể làm hỏng cân.
+
+**Thêm đơn vị.** 1 tạ $=100$ kg, 1 tấn $=10$ tạ $=1000$ kg. Đổi sang đơn vị nhỏ hơn thì nhân, sang đơn vị lớn hơn thì chia. Khối lượng cả bì $=$ khối lượng tịnh $+$ khối lượng bao bì; muốn biết lượng chất bên trong thì lấy khối lượng cả bì trừ bao bì.
+
 ## Ví dụ
 **Ví dụ 1.** Mặt cân có 5 khoảng đều nhau từ 1 kg đến 1,5 kg. Kim ở vạch nhỏ thứ ba sau 1 kg. Đọc kết quả. Bước 1. Hiệu hai số là 500 g nên mỗi khoảng ứng với 100 g. Bước 2. Kim đi thêm 300 g từ mốc 1 kg. Vật có khối lượng 1,3 kg.
 
 **Ví dụ 2.** Bát rỗng nặng 180 g. Bát đựng đậu nặng 620 g. Có bao nhiêu gam đậu? Bước 1. Cả hai lần cân đều có cùng chiếc bát. Bước 2. Trừ phần bát, ta được $620-180=440$ g đậu.
+
+**Ví dụ 3.** Đổi 0,75 kg và 3,5 tấn sang đơn vị nhỏ hơn.
+
+Bước 1: $0{,}75\text{ kg}=0{,}75\cdot1000=750$ g. Bước 2: $3{,}5\text{ tấn}=3{,}5\cdot1000=3500$ kg.
+
+**Ví dụ 4.** Khay thịt cả khay nặng 1,25 kg, khay rỗng nặng 50 g. Thịt nặng bao nhiêu?
+
+Bước 1: Đổi $1{,}25\text{ kg}=1250$ g. Bước 2: $1250-50=1200$ g, tức 1,2 kg. Kiểm tra: $1200+50=1250$.
 
 ## Dễ nhầm
 - Cân đã trừ bì thì không trừ khối lượng bát lần nữa.
@@ -68,3 +80,19 @@ C. 820 g
 D. 780 g
 Đáp án: D
 Giải thích: Lấy 900 g trừ 120 g được 780 g.
+
+5. 3,5 tấn bằng bao nhiêu kilôgam?
+A. 350 kg
+B. 3 500 kg
+C. 35 000 kg
+D. 35 kg
+Đáp án: B
+Giải thích: $3{,}5\cdot1000=3500$.
+
+6. Khay thịt cả khay nặng 1,25 kg, khay rỗng nặng 50 g. Khối lượng thịt là bao nhiêu?
+A. 1 300 g
+B. 1 250 g
+C. 1 200 g
+D. 50 g
+Đáp án: C
+Giải thích: $1250-50=1200$ g.

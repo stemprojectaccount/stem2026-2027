@@ -22,10 +22,18 @@ Nhiều nhiệt kế hoạt động dựa trên sự nở vì nhiệt của ch�
 
 Để đo nước trong cốc, chọn nhiệt kế thực hành có khoảng đo bao gồm nhiệt độ dự kiến. Nhúng bầu theo chỉ dẫn, tránh chạm thành và đáy cốc. Giữ nguyên vị trí, đặt mắt ngang đầu cột rồi đọc kết quả.
 
+**Các loại nhiệt kế.** Nhiệt kế y tế đo nhiệt độ cơ thể, khoảng đo thường từ 35 đến 42 °C, độ chia nhỏ (0,1 °C); trước khi đo cần làm số chỉ về dưới mức cần đo (nhiệt kế thuỷ ngân thường phải vẩy nhẹ). Nhiệt kế rượu (phòng thí nghiệm, đo nhiệt độ phòng) có khoảng đo rộng hơn. Nhiệt kế điện tử hiện số, dùng nhanh và an toàn hơn nhiệt kế thuỷ ngân, vì thuỷ ngân độc; nếu nhiệt kế vỡ, phải báo người lớn xử lí.
+
+**Một số mốc quen thuộc.** Nhiệt độ cơ thể bình thường khoảng 37 °C. Nước đá tan là 0 °C, nước sôi là 100 °C ở áp suất tiêu chuẩn. Ước lượng nhiệt độ bằng cảm giác rồi kiểm tra lại bằng nhiệt kế để rèn kĩ năng.
+
 ## Ví dụ
 **Ví dụ 1.** Từ 20 °C đến 30 °C có 5 khoảng đều nhau. Đầu cột ở vạch thứ ba trên 20 °C. Nhiệt độ là bao nhiêu? Bước 1. Mỗi khoảng ứng với $(30-20):5=2$ °C. Bước 2. Tính thêm ba khoảng từ mốc 20 °C, được 26 °C.
 
 **Ví dụ 2.** Cần đo nước khoảng 45 °C. Có hai nhiệt kế với khoảng đo 35–42 °C và 0–80 °C. Chọn chiếc nào? Bước 1. So sánh nhiệt độ ước lượng với giới hạn trên của mỗi chiếc. Bước 2. 45 °C vượt 42 °C nhưng nằm trong khoảng 0–80 °C nên chọn chiếc thứ hai.
+
+**Ví dụ 3.** Buổi sáng nhiệt độ là $-3$ °C, buổi trưa lên tới 5 °C. Nhiệt độ tăng bao nhiêu độ?
+
+Bước 1: Lấy nhiệt độ sau trừ nhiệt độ trước: $5-(-3)$. Bước 2: $5+3=8$ độ. Từ $-3$ lên 0 tăng 3 độ, từ 0 lên 5 tăng thêm 5 độ, cộng lại là 8.
 
 ## Dễ nhầm
 - Nhấc bầu ra ngoài trước khi đọc có thể khiến số chỉ thay đổi.
@@ -68,3 +76,19 @@ C. Đáy cốc có thể có nhiệt độ khác nước cần đo
 D. Để giảm lượng nước
 Đáp án: C
 Giải thích: Tiếp xúc với đáy có thể làm số chỉ lệch so với nhiệt độ nước.
+
+5. Nhiệt độ cơ thể bình thường của người khoẻ mạnh khoảng bao nhiêu?
+A. 37 °C
+B. 30 °C
+C. 42 °C
+D. 0 °C
+Đáp án: A
+Giải thích: Khoảng 37 °C; 42 °C là mức quá cao.
+
+6. Nhiệt độ tăng từ $-3$ °C lên 5 °C. Nhiệt độ đã tăng bao nhiêu độ?
+A. 2 độ
+B. 8 độ
+C. 5 độ
+D. $-8$ độ
+Đáp án: B
+Giải thích: $5-(-3)=8$.

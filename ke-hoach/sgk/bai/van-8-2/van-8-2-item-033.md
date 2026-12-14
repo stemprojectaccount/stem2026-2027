@@ -1,6 +1,7 @@
 ---
 id: van-8-2-item-033
 title: Nhà thơ của quê hương làng cảnh Việt Nam (trích, Xuân Diệu)
+checked: yes
 nguon: gemini
 timanh: Xuân Diệu chân dung; làng quê Việt Nam tranh
 images:

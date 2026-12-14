@@ -1,6 +1,7 @@
 ---
 id: van-8-2-item-053
 title: Viết văn bản thuyết minh giải thích một hiện tượng tự nhiên
+checked: yes
 nguon: gemini
 timanh: natural phenomenon science; volcano eruption classroom
 images:
