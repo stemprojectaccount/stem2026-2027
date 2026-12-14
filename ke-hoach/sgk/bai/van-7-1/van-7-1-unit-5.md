@@ -6,6 +6,8 @@ images:
   - Đèn lồng thỏ Trung Thu khổng lồ Times City.jpg | Đèn lồng thỏ khổng lồ tại Times City.
   - Cỗ trung thu.JPG | Phá cỗ trung thu trong gia đình ở Hà Nội.
 videos:
+  - whCWMGNtFUk | Tri thức ngữ văn bài 5 Màu sắc trăm miền (Kim Oanh - Học Văn - Văn Học).
+  - -5Y2pihKumQ | Tri thức ngữ văn bài 5 Màu sắc trăm miền, trang 105-106 (THẦY KIỆT).
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-7-tap-mot.4699959987
 ---

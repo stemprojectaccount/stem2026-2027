@@ -5,6 +5,8 @@ images:
   - Gamzatov Rasul.jpg | Chân dung nhà thơ nổi tiếng Ra-xun Gam-da-tốp
   - The Earth seen from Apollo 17.jpg | Hình ảnh hành tinh Trái Đất nhìn từ vũ trụ
 videos:
+  - K01satzSJuU | Bài Trái Đất của Ra-xun Gam-da-tốp, cái nôi của sự sống (VietJack, Cô Trương San).
+  - 3sWhNa_sCzE | Văn bản Trái Đất, trang 87-88 (THẦY KIỆT).
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-6-tap-hai.4699846798
 ---

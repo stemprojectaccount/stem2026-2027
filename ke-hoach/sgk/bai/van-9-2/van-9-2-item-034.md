@@ -6,6 +6,8 @@ images:
   - HiroshimaPeaceMemorialPanorama-2.jpg | Toàn cảnh Công viên Hòa bình Hiroshima.
   - Genbaku Dome04-r.JPG | Mái vòm Genbaku, tỉnh Hiroshima, Nhật Bản.
 videos:
+  - TtZCSnOspno | Nghĩa và cách dùng tên viết tắt các tổ chức quốc tế, Ngữ văn 9 tập 2 (Học Bạn Ơi).
+  - FGXnwmZjUyM | Nghĩa và cách dùng tên viết tắt các tổ chức quốc tế, Ngữ văn 9 KNTT (Kim Oanh - Học Văn - Văn Học).
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-9-tap-hai.4714685580
 ---

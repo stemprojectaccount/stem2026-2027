@@ -7,6 +7,8 @@ images:
   - Teacher and Students of Baozhong Junior High School 20191213.jpg | Thầy cô và học sinh trường Baozhong
   - Discusing students CTU.jpg | Sinh viên Đại học Kỹ thuật Séc, Praha
 videos:
+  - aUJ7KUbrNis | Bài 3 Thảo luận vấn đề trong đời sống, ý thức trách nhiệm với cộng đồng, Ngữ văn 8 (Cô Ngọc Hà).
+  - AVucZRFQrv4 | Thảo luận vấn đề phù hợp lứa tuổi, Ngữ văn 8 trang 75-76 (THẦY KIỆT).
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-8-tap-mot.4700073646
 ---

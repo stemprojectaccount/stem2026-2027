@@ -6,6 +6,8 @@ timanh: vietnamese girl writing poetry; traditional wooden desk
 images:
   - Woman writing on a notebook with a pen.jpg | Người viết chữ bằng bút vào trang vở
 videos:
+  - vU8FcKv7CGE | Tập làm một bài thơ lục bát, trang 100-104 (THẦY LIÊM).
+  - CZ75M3DXfjI | Tập làm một bài thơ lục bát (Học trực tuyến OLM).
 ---
 ## Mục tiêu
 - Hiểu được luật thơ lục bát về số tiếng, cách gieo vần và ngắt nhịp.

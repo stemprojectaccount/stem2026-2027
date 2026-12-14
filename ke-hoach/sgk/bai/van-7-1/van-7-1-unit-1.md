@@ -7,6 +7,8 @@ images:
   - Vietnam - Rice fields near Da Lat.jpg | Cánh đồng lúa gần Đà Lạt, Việt Nam.
   - Rice Farmer in Hoi An, Vietnam.jpg | Nông dân trồng lúa ở Hội An, Việt Nam.
 videos:
+  - 8ECWac1JWNw | Tri thức ngữ văn bài 1 Bầu trời tuổi thơ (Vương Nhân).
+  - 0tkBREdhOQY | Tri thức ngữ văn bài 1 Bầu trời tuổi thơ, trang 9-10 (Cô Chi).
 ---
 ## Mục tiêu
 - Nêu được chủ đề của Bài 1 và kể tên các văn bản trong bài.

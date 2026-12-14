@@ -6,6 +6,8 @@ images:
   - Portrait of Nguyễn Công Trứ (1778 -1858).jpg | Chân dung Nguyễn Công Trứ, 1778–1858
   - Nguyễn Công Trứ Street, Hanoi 12-Jun-22 02.jpg | Phố Nguyễn Công Trứ, Hà Nội
 videos:
+  - fOm0aBFB0N0 | Thực hành đọc Vịnh cây vông, Nguyễn Công Trứ, Ngữ văn 8 (Cô Ngọc Hà).
+  - 6jl7oRy_dTc | Podcast phân tích Vịnh cây vông, Nguyễn Công Trứ (Học Văn cùng Tôn Nữ).
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-8-tap-mot.4700073646
 ---

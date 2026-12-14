@@ -6,6 +6,7 @@ timanh: love and sharing; kind children helping
 images:
   - Children Sharing Candy.jpg | Hai em nhỏ đang chia sẻ kẹo
 videos:
+  - esLatMZuVsU | Tri thức ngữ văn bài 3 Yêu thương và chia sẻ (Học Bạn Ơi).
 ---
 ## Mục tiêu
 - Nhận biết chủ đề yêu thương và chia sẻ trong các văn bản truyện và thơ.

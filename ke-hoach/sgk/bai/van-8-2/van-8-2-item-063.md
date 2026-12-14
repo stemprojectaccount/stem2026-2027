@@ -12,6 +12,7 @@ images:
   - Rammohun Library And Free Reading Room - Kolkata 07.jpg | Phòng đọc Thư viện Rammohun, Kolkata, Ấn Độ
   - Reading room of the State Library of Massachusetts-9318.jpg | Phòng đọc Thư viện Bang Massachusetts, Boston, Mỹ
 videos:
+  - pWcuXVa3pGk | Thách thức đầu tiên: Đọc như một hành trình, Ngữ văn 8 sách KNTT (Cô Kim Oanh).
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-8-tap-hai.4700085484
 ---

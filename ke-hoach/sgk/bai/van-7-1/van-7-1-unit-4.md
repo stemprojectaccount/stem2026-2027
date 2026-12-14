@@ -8,6 +8,7 @@ images:
   - Terraced fields Sa Pa Vietnam.JPG | Ruộng bậc thang trong thung lũng Sa Pa.
   - Terraced paddy fields, Ha Giang, Vietnam.jpg | Ruộng bậc thang ở Hà Giang, Việt Nam.
 videos:
+  - LWl4bcWml70 | Tri thức ngữ văn bài 4: cảm xúc, hình ảnh và nhịp trong thơ (Luyện thi cùng cô Thu).
 ---
 ## Mục tiêu
 - Nhận biết được đặc điểm của thơ bốn chữ, năm chữ và tác dụng của các yếu tố tự sự, miêu tả trong thơ.

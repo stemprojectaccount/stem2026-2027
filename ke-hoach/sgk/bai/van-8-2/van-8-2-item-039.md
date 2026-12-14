@@ -12,6 +12,8 @@ images:
   - Magnifying glass with focus on paper.png | Kính lúp soi lên trang giấy
   - Convex lens (magnifying glass) and upside-down image.jpg | Thấu kính lồi cho ảnh ngược của cảnh xa
 videos:
+  - 57svlCGiQnc | Viết bài văn phân tích một tác phẩm truyện, Ngữ văn 8 tập 2 KNTT (Cô Ngọc Hà).
+  - VZcsoGQFlkQ | Viết bài văn phân tích tác phẩm truyện, Ngữ văn 8 sách KNTT (Cô Kim Oanh).
 ---
 ## Mục tiêu
 - Nhận biết cấu trúc của bài văn phân tích một tác phẩm truyện: mở bài, thân bài, kết bài.

@@ -9,6 +9,8 @@ images:
   - Boston Book Festival 2023.jpg | Lễ hội sách Boston năm 2023, Mỹ.
   - Stall enclosure of Pune Book Festival 2025.jpg | Gian hàng Lễ hội sách Pune 2025, Ấn Độ.
 videos:
+  - QdSSWy8isxc | Về đích Ngày hội với sách, phát triển văn hóa đọc, Ngữ văn 9 tập 2 trang 128-130 KNTT (THẦY KIỆT).
+  - AOTAzGTZbys | Soạn bài Ngày hội với sách, phát triển văn hóa đọc, Ngữ văn 9 trang 128, 130 KNTT (VietJack Tiểu học & THCS).
 ---
 ## Mục tiêu
 - Tổng kết các kỹ năng đọc hiểu, viết, nói và nghe đã học trong bài.

@@ -13,6 +13,8 @@ images:
   - Hai ba trung Dong Ho painting.jpg | Tranh Đông Hồ vẽ Hai Bà Trưng ra trận
   - Ngô Quyền đại phá quân Nam Hán trên sông Bạch Đằng.jpg | Tranh dân gian cảnh trận chiến trên sông Bạch Đằng
 videos:
+  - IK-eLOQsOQI | Tri thức ngữ văn bài 6 Chuyện kể về những người anh hùng (Kim Oanh - Học Văn - Văn Học).
+  - WDAZGh0KgyM | Bài giảng bài 6 Chuyện kể về những người anh hùng, có văn bản Thánh Gióng (Thầy Quỳnh).
 ---
 ## Mục tiêu
 - Nhận ra các yếu tố của truyền thuyết: cốt truyện, nhân vật, lời kể, yếu tố kì ảo.

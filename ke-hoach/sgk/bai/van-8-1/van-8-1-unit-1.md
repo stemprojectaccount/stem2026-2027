@@ -8,6 +8,8 @@ images:
   - Central Sector of the Imperial Citadel of Thang Long - Hanoi.jpg | Khu trung tâm Hoàng thành Thăng Long
   - Imperial Citadel of Thang Long (26910835332).jpg | Hoàng thành Thăng Long
 videos:
+  - 7gM-tMxtM2A | Tri thức ngữ văn bài 1 Câu chuyện của lịch sử (Cô Ngọc Hà).
+  - KwxRTWZF1ro | Tri thức ngữ văn bài 1 Câu chuyện của lịch sử (Cô Thuận Văn).
 ---
 ## Mục tiêu
 - Nêu được chủ đề của Bài 1 và các yếu tố chính của truyện lịch sử.

@@ -8,6 +8,8 @@ images:
   - Children's books, Orkney Library, Kirkwall.jpg | Kệ sách thiếu nhi tại thư viện Kirkwall
   - Anupama author.jpg | Tác giả, người sáng lập nhà xuất bản sách thiếu nhi
 videos:
+  - pzydXNoRgM0 | Từ Thằng quỷ nhỏ của Nguyễn Nhật Ánh nghĩ về phẩm chất tác phẩm viết cho thiếu nhi (Cô Ngọc Hà).
+  - tfxt7pArL3A | Soạn văn 9 Từ Thằng quỷ nhỏ của Nguyễn Nhật Ánh, KNTT (VietJack THPT Official).
 ---
 ## Mục tiêu
 - Nhận biết được nội dung nghị luận và các luận điểm chính trong văn bản bàn về tác phẩm viết cho thiếu nhi.

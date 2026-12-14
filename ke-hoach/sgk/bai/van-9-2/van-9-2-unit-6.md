@@ -7,6 +7,8 @@ images:
   - Detective Lee Kiley 1930's.jpg | Thám tử Lee Kiley, khoảng năm 1935
   - Il Detective Visco Gilardi.jpg | Thám tử Giuseppe Visco Gilardi trong ảnh cũ
 videos:
+  - qqTKfYl9xqo | Tri thức ngữ văn bài 6 Giải mã những bí mật, Ngữ văn 9 tập 2 KNTT (Cô Ngọc Hà).
+  - Ex3uhMhR3NA | Tri thức ngữ văn bài 6 Giải mã những bí mật, KNTT (Cô Thuận Văn).
 ---
 ## Mục tiêu
 - Nêu được đặc điểm của truyện trinh thám: không gian, thời gian, cốt truyện, nhân vật, chi tiết, ngôi kể.

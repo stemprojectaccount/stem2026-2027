@@ -11,6 +11,8 @@ images:
   - The fairy tales of the Brothers Grimm (1916) (14780398774).jpg | Tranh minh họa trong tập truyện cổ tích Grimm
   - Hanoi Water Puppets - Fairy Dance (3695189852).jpg | Các con rối nàng tiên múa trên mặt nước
 videos:
+  - pz6C0GJEDY4 | Tri thức ngữ văn bài 7: khái niệm và yếu tố của truyện cổ tích (Học trực tuyến OLM).
+  - V_yrPHSbnUI | Tri thức ngữ văn bài 7 truyện cổ tích (Kim Oanh - Học Văn - Văn Học).
 ---
 ## Mục tiêu
 - Nêu được đặc điểm của truyện cổ tích: cốt truyện, nhân vật, lời kể, yếu tố kì ảo.

@@ -10,6 +10,8 @@ images:
   - Ecological footprint 2018.png | Dấu chân sinh thái trung bình mỗi người năm 2018
   - Earth From the Perspective of Artemis II.jpg | Trái Đất nhìn từ tàu Artemis II của NASA
 videos:
+  - cel-fvlFVUc | Dấu chân sinh thái của mỗi người và thông điệp từ Trái Đất, Ngữ văn 8 KNTT (Blog Văn học).
+  - wdXpmP2QRlc | Audio văn bản Dấu chân sinh thái, Ngữ văn 8 (Học Văn cùng Tôn Nữ).
 ---
 ## Mục tiêu
 - Hiểu được nội dung văn bản Dấu chân sinh thái của mỗi người và thông điệp từ Trái Đất của tác giả Dương Xuân Thảo.

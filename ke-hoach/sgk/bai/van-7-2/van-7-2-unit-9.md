@@ -8,6 +8,7 @@ images:
   - Green monkey (Chlorocebus sabaeus) juvenile head.jpg | Đầu khỉ xanh non
   - Two holes and green leaves on the bark of a tree trunk in the forest in Luang Prabang Laos.jpg | Thân cây rừng ở Luang Prabang, Lào
 videos:
+  - WdyJIyFOxzw | Bài 9 Hòa điệu với tự nhiên, giảng tổng quan bài (KHO KIẾN THỨC PHỔ THÔNG).
 ---
 ## Mục tiêu
 - Nhận biết được đặc điểm của văn bản thông tin và chủ đề hoà điệu với tự nhiên trong chương trình ngữ văn lớp bảy.

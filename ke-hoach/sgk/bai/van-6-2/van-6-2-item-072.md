@@ -8,6 +8,8 @@ images:
   - Tehran International Book Fair 0648.jpg | Không gian triển lãm và gian hàng tại hội sách
   - Patrick Cockburn - Gothenburg Book Fair 2016.jpg | Tác giả ký tặng sách trong khuôn khổ hội sách
 videos:
+  - ITwT8LO7am0 | Về đích: Ngày hội với sách, trang 106-107 (THẦY KIỆT).
+  - UukZ-4TB-Hg | Nói và nghe: Về đích Ngày hội với sách, bài 10 (Kim Oanh - Học Văn - Văn Học).
 ---
 ## Mục tiêu
 - Biết cách tổ chức và tham gia "Ngày hội với sách" ở lớp, ở trường.

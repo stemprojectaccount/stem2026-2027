@@ -6,6 +6,8 @@ timanh: teen reading book; creative book project
 images:
   - Person writing in a notebook while sitting at a desk.jpg | Người ngồi bàn viết sáng tạo vào cuốn sổ
 videos:
+  - fu5GwLK7xqo | Thách thức thứ hai: Sáng tạo cùng tác giả, trang 103 (THẦY KIỆT).
+  - _FJQk5-dy9s | Bài 10 Viết: Thách thức thứ hai sáng tạo cùng tác giả (Học Văn - KNTT&CS).
 ---
 ## Mục tiêu
 - Hiểu cách tạo ra sản phẩm sáng tạo từ nội dung cuốn sách đã đọc.

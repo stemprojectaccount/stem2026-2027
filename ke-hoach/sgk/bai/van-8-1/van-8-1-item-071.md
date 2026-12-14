@@ -8,6 +8,8 @@ images:
   - Musca domestica September 2007-1.jpg | Con ruồi nhà Musca domestica
   - Musca domestica, Burdwan, West Bengal, India 12 03 2012 (2).JPG | Ruồi nhà chụp ở Burdwan, Ấn Độ
 videos:
+  - vtxAIrduDEY | Thực hành đọc Giá không có ruồi, A-đít Ne-xin, Ngữ văn 8 (Cô Ngọc Hà).
+  - NxsL8RchM00 | Thực hành đọc Giá không có ruồi, Ngữ văn 8 KNTT (Cô Thanh Hoa).
 ---
 ## Mục tiêu
 - Hiểu nội dung châm biếm sâu cay về thói quen đùn đẩy trách nhiệm trong văn bản Giá không có ruồi.

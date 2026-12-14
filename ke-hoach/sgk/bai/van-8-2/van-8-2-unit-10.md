@@ -11,6 +11,8 @@ images:
   - Library, King Edward's School, Witley, Surrey - September 2025 - 01.jpg | Thư viện Trường King Edward's, Witley, Anh
   - Witheridge Library, Charterhouse School, Godalming, Surrey - September 2025 - 01.jpg | Thư viện Witheridge, Trường Charterhouse, Anh
 videos:
+  - LZ4AnZ_U_XQ | Tri thức ngữ văn bài 10 Sách, người bạn đồng hành (Cô Thuận Văn).
+  - _0zCBbR5TlI | Tri thức ngữ văn bài 10 Sách, người bạn đồng hành, KNTT (Cô Kim Oanh).
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-8-tap-hai.4700085484
 ---

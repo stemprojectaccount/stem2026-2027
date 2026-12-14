@@ -8,6 +8,8 @@ images:
   - Eva Dora Cowdery Young Girl Reading a Book.jpg | Tranh Cô gái đọc sách của Eva Dora Cowdery.
   - Thai girl reading a book.JPG | Cô gái Thái Lan tên Kreem đang đọc sách.
 videos:
+  - WdIMC6B4uRU | Đọc để trưởng thành, Ngữ văn 9 KNTT (Kim Oanh - Học Văn - Văn Học).
+  - hGM7klmEs2A | Thách thức đầu tiên, Đọc để trưởng thành, Ngữ văn 9 tập 2 trang 116 (THẦY KIỆT).
 ---
 ## Mục tiêu
 - Hiểu được ý nghĩa của việc đọc sách đối với sự phát triển tâm hồn và tư duy của học sinh.

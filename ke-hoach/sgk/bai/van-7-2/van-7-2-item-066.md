@@ -8,6 +8,8 @@ images:
   - School student reading a book; May 2010.jpg | Học sinh đọc sách
   - A student reading a text book.jpg | Nữ sinh học từ sách giáo khoa
 videos:
+  - imRQIVFIg14 | Viết: Thách thức thứ hai, từ ý tưởng đến sản phẩm, bài 10 (Cô Nguyễn Loan - Dạy học Ngữ Văn).
+  - 0z9fERRB8ng | Thách thức thứ hai: từ ý tưởng đến sản phẩm, trang 109-112 (THẦY KIỆT).
 ---
 ## Mục tiêu
 - Hiểu được yêu cầu của hoạt động "Thách thức thứ hai" trong Bài 10: biết chọn một cuốn sách, đọc và ghi chép, rồi trình bày sản phẩm của mình.

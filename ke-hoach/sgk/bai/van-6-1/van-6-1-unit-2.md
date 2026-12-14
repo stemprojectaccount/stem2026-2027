@@ -5,6 +5,8 @@ images:
   - A.Gentileschi - Mother and child.jpg | Tranh sơn dầu người mẹ bế em bé
   - Family Dinner.jpg | Gia đình quây quần bên bữa cơm tối
 videos:
+  - TxEUy3UQ2bg | Tri thức ngữ văn bài 2 Gõ cửa trái tim (Học trực tuyến OLM).
+  - 1r-A9cuWcx8 | Giới thiệu bài học và tri thức ngữ văn bài 2 Gõ cửa trái tim (Cô Nguyễn Loan - Dạy học Ngữ Văn).
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-6-tap-mot.4699839775
 ---

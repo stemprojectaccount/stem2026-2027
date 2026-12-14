@@ -11,6 +11,7 @@ images:
   - Chita City Central Library bookshelves ac (4).jpg | Kệ sách Thư viện Trung tâm thành phố Chita, Nhật Bản
   - Nonoichi City Library bookshelves ac (7).jpg | Kệ sách Thư viện thành phố Nonoichi, Nhật Bản
 videos:
+  - 8yCG8hZ9VSM | Bài giảng Thách thức thứ hai, kết nối cộng đồng người đọc, bài 10, Ngữ văn 8 tập 2 (Cô Nguyễn Loan).
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-8-tap-hai.4700085484
 ---

@@ -8,6 +8,8 @@ images:
   - Comedy mask and tragedy mask Pinhead icon.svg | Biểu tượng mặt nạ hài kịch và bi kịch
   - Tragedy Mask at the Majestic Theatre (Boston, MA).jpg | Mặt nạ bi kịch tại nhà hát ở Boston, Mỹ
 videos:
+  - RI5DUYPdvZk | Tri thức ngữ văn bài 5 Đối diện với nỗi đau, Ngữ văn 9 tập 1 KNTT (Cô Ngọc Hà).
+  - V3a-56J2QQQ | Giới thiệu bài học và tri thức ngữ văn bài 5 Đối diện với nỗi đau (Cô Nguyễn Loan).
 ---
 ## Mục tiêu
 - Hiểu được nội dung và nghệ thuật của các đoạn trích kịch tiêu biểu trong bài học.

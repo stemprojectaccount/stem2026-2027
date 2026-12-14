@@ -8,6 +8,8 @@ images:
   - Writing desk.jpg | Bàn viết nắp cuộn và không gian xung quanh
   - Jordan Shapiro - Rad Dad - At his desk in 2020.jpg | Tác giả Jordan Shapiro bên bàn làm việc năm 2020
 videos:
+  - 7w4INSB8Drc | Tri thức ngữ văn bài 4 Khám phá vẻ đẹp văn chương, Ngữ văn 9 tập 1 KNTT (Cô Ngọc Hà).
+  - 1aSEMRqOlUA | Giới thiệu bài học và tri thức ngữ văn bài 4 Khám phá vẻ đẹp văn chương (Cô Nguyễn Loan).
 ---
 ## Mục tiêu
 - Nhận biết chủ đề "Khám phá vẻ đẹp văn chương" và các tri thức ngữ văn của bài.

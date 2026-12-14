@@ -7,6 +7,8 @@ images:
   - View of sea from Titov Island, Ha Long Bay, Vietnam, 20240128 1337 3732.jpg | Thuyền du lịch trên biển, Vịnh Hạ Long.
   - Vietnam 08 - 176 - tourists visiting a minority village (3186676457).jpg | Du khách đi thuyền thăm làng dân tộc thiểu số.
 videos:
+  - 7ua-YptriUw | Ngữ văn 9 bài 9 Đi và suy ngẫm, giảng tổng quan (Học liệu số ĐHSP Huế).
+  - 1kRTDnDlq0I | Ngữ văn 9 bài 9 Đi và suy ngẫm, hoạt động 1 (Học liệu số ĐHSP Huế).
 ---
 ## Mục tiêu
 - Biết chủ đề và thể loại chính của Bài 9.

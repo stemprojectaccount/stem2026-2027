@@ -6,6 +6,8 @@ images:
   - Lục Tỉnh Tân Văn số 223, số 243, số 320, số 665 - Nghiên Cứu Lịch Sử.jpg | Báo Lục Tỉnh Tân Văn thời Pháp thuộc
   - Hình ảnh bìa sách Đại Nam thực lục chính biên đệ nhị kỉ (bằng chữ Hán).jpg | Bìa sách Đại Nam thực lục bằng chữ Hán
 videos:
+  - Z2ZPCnjzd04 | Tri thức ngữ văn bài 3 Hồn nước nằm trong tiếng mẹ cha, Ngữ văn 9 tập 1 KNTT (Cô Ngọc Hà).
+  - MFocTAL7ebU | Tri thức ngữ văn bài 3 Hồn nước nằm trong tiếng mẹ cha, KNTT (Cô Thuận Văn).
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-9-tap-mot.4700220434
 ---

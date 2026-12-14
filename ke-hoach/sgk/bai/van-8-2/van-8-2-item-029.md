@@ -9,6 +9,7 @@ images:
   - GAZ-63 was the best known, most popular, and longest produced Soviet truck pic1.jpg | Xe tải GAZ-63 phổ biến của Liên Xô
   - GAZ-63 was the best known, most popular, and longest produced Soviet truck pic2.jpg | Xe tải GAZ-63 được sản xuất lâu nhất
 videos:
+  - b3hFdrHgxR8 | Thực hành đọc Bài thơ về tiểu đội xe không kính, Ngữ văn 8 tập 2 (Cô Ngọc Hà).
 ---
 ## Mục tiêu
 - Hiểu được vẻ đẹp anh dũng và tinh thần lạc quan của người lính trong bài thơ.

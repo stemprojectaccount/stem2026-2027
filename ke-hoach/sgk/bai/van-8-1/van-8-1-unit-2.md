@@ -8,6 +8,8 @@ images:
   - Ảo mờ Thiên Ấn .jpg | Cảnh ảo mờ tại chùa Thiên Ấn
   - Cổng chùa Thiên Ấn.jpg | Cổng chùa Thiên Ấn
 videos:
+  - DlvByBea4Xs | Tri thức ngữ văn bài 2 Vẻ đẹp cổ điển, trang 38-40 (Cô Ngọc Hà).
+  - g35O3U2Kklk | Tri thức ngữ văn bài 2 Vẻ đẹp cổ điển (Cô Thuận Văn).
 ---
 ## Mục tiêu
 - Nhận ra được thơ thất ngôn bát cú và thơ tứ tuyệt Đường luật qua số câu, vần, đối, bố cục.

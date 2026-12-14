@@ -8,6 +8,8 @@ images:
   - Reading book Ada Zangemann school France 2024 05.jpg | Học sinh đọc sách Ada & Zangemann ở Pháp
   - Reading book Ada Zangemann school France 2024 09.jpg | Lớp học đọc sách Ada & Zangemann
 videos:
+  - WdFMCnhryAk | Bài 10 Thách thức đầu tiên, trang 101-109 (THẦY LIÊM).
+  - FI6gbjhDKw0 | Thách thức đầu tiên: chinh phục cuốn sách mới (Kim Oanh - Học Văn - Văn Học).
 ---
 ## Mục tiêu
 - Hiểu thế nào là một dự án đọc sách tập thể và vai trò của từng thành viên trong nhóm.

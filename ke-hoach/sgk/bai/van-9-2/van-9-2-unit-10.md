@@ -8,6 +8,7 @@ images:
   - 13-11-02-olb-by-RalfR-03.jpg | Thư viện khoa học Upper Lusatia ở Görlitz, Đức.
   - Grandes Heures Anne de Bretagne Saint Marc.jpg | Thánh Marc, tranh thu nhỏ trong sách Grandes Heures.
 videos:
+  - SWK62W383ws | Tri thức ngữ văn bài 10 Văn học, lịch sử tâm hồn, Ngữ văn 9 tập 2 KNTT (Cô Ngọc Hà).
 ---
 ## Mục tiêu
 - Nhận biết đặc điểm và ý nghĩa của văn học đối với đời sống tâm hồn con người.

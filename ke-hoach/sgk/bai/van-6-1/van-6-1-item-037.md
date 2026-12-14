@@ -6,6 +6,8 @@ timanh: writing workshop; student journaling
 images:
   - Student writing in field notebook (25630489366).jpg | Học sinh đang viết vào cuốn sổ tay
 videos:
+  - l4b3ymLSzlU | Hướng dẫn viết bài văn kể lại một trải nghiệm của em (Luyện thi cùng cô Thu).
+  - zd1uzkDOX0s | Soạn và hướng dẫn viết bài văn kể lại một trải nghiệm của em (VietJack Tiểu học & THCS).
 ---
 ## Mục tiêu
 - Hiểu được yêu cầu và cách viết bài văn kể lại một trải nghiệm của bản thân.

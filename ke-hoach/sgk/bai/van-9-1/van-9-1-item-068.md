@@ -6,6 +6,8 @@ images:
   - Teacher and Students of Baozhong Junior High School 20191213.jpg | Giáo viên và học sinh trường THCS Baozhong
   - Discusing students CTU.jpg | Sinh viên Đại học Kỹ thuật Séc tại Prague
 videos:
+  - DmkOzdRFF0E | Thảo luận về một vấn đề đáng quan tâm trong đời sống phù hợp lứa tuổi, Ngữ văn 9 trang 63 (THẦY KIỆT).
+  - IXpjE9TvTCw | Nói và nghe: Thảo luận về một vấn đề đáng quan tâm trong đời sống phù hợp lứa tuổi (Cô Nguyễn Loan).
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-9-tap-mot.4700220434
 ---

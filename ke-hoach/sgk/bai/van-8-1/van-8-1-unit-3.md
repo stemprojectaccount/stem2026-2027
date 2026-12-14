@@ -7,6 +7,8 @@ images:
   - Dai Trung gate, Temple of Literature, Hanoi, Vietnam, 20240123 0929 3066.jpg | Cổng Đại Trung của Văn Miếu, Hà Nội
   - Temple of Literature, 2003 July Hanoi 13.jpg | Khung cảnh Văn Miếu ở Hà Nội
 videos:
+  - ejANajfU2TA | Tri thức ngữ văn bài 3 Lời sông núi (Học Bạn Ơi).
+  - q_QdrQKMUPI | Giới thiệu bài học và tri thức ngữ văn bài 3 Lời sông núi (Cô Nguyễn Loan - Dạy học Ngữ Văn).
 ---
 ## Mục tiêu
 - Nhận biết đặc điểm thể loại hịch, chiếu, cáo và thơ cổ qua bài 3.

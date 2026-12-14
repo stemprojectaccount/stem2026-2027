@@ -8,6 +8,8 @@ images:
   - Group photo of RWC students at GHS Adeta.jpg | Ảnh nhóm học sinh RWC tại GHS Adeta
   - Training for Wikimedia for Illiterate Igbo Persons - Small group work 1.jpg | Nhóm tình nguyện viên làm việc nhóm nhỏ
 videos:
+  - tUi7xPVjOXk | Nói và nghe: trình bày ý kiến về vấn đề có tính thời sự của học sinh, Ngữ văn 9 bài 3 (Cô Ngọc Hà).
+  - kAK2YaC6IhM | Trình bày ý kiến về một vấn đề có tính thời sự của lứa tuổi học sinh (Cô Nguyễn Loan).
 ---
 ## Mục tiêu
 - Nắm được yêu cầu của kiểu bài trình bày ý kiến về một vấn đề thời sự trong đời sống học sinh.

@@ -6,6 +6,8 @@ timanh: reading a book; student studying
 images:
   - Girl reading a book (31986460391).jpg | Cô bé chăm chú đọc cuốn sách trên tay
 videos:
+  - E6zCYUoTTGw | Thách thức đầu tiên: Mỗi ngày một cuốn sách, trang 99-100 (THẦY KIỆT).
+  - bwvLxhx5xVM | Mỗi ngày một cuốn sách, Ngữ văn 6 tập 2 (Học Bạn Ơi).
 ---
 ## Mục tiêu
 - Hiểu được ý nghĩa của thử thách đọc sách mỗi ngày để rèn luyện thói quen tốt.

@@ -8,6 +8,8 @@ images:
   - Sunrise at viru bog.jpg | Bình minh tại đầm lầy Viru, Estonia
   - Tessellated Pavement Sunrise Landscape.jpg | Bình minh tại Eaglehawk Neck, Tasmania, Úc
 videos:
+  - S7HfwvSVCqM | Tri thức ngữ văn bài 7 Tin yêu và ước vọng, Ngữ văn 8 tập 2 (Cô Ngọc Hà).
+  - NVV95EQqiN0 | Tri thức ngữ văn bài 7 Tin yêu và ước vọng (Cô Thuận Văn).
 ---
 ## Mục tiêu
 - Nhận biết được chủ đề Tin yêu và ước vọng cùng những tri thức ngữ văn quan trọng của bài học.

@@ -12,6 +12,8 @@ images:
   - Morning sunlight, Stanford Street - geograph.org.uk - 7555178.jpg | Nắng sớm trên đường Stanford Street
   - Morning sunlight - geograph.org.uk - 7171426.jpg | Ánh nắng buổi sáng chiếu sáng cảnh vật
 videos:
+  - xTgwxXyZEpk | Bài 8 Nắng mới, sự thành thực của một tâm hồn giàu mơ mộng, Ngữ văn 8 tập 2 KNTT (Cô Ngọc Hà).
+  - NBTYl2i-bTA | Soạn bài Nắng mới, Ngữ văn 8 trang 83 (Công nghệ và Văn).
 ---
 ## Mục tiêu
 - Hiểu được nội dung và nghệ thuật của bài viết Nắng mới - sự thành thực của một tâm hồn giàu mơ mộng của tác giả Lê Quang Hưng.

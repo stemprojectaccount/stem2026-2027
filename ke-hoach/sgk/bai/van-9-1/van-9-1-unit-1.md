@@ -11,6 +11,8 @@ images:
   - Tranh Đông Hồ - Cá chép.jpg | Tranh Đông Hồ vẽ cá chép
   - Tranh Đông Hồ vẽ Phù Đổng Thiên Vương.jpg | Tranh Đông Hồ vẽ Phù Đổng Thiên Vương
 videos:
+  - WZueCibOHAY | Tri thức ngữ văn bài 1 Thế giới kì ảo, Ngữ văn 9 tập 1 KNTT (Cô Ngọc Hà).
+  - h8_ivCBupew | Tri thức ngữ văn bài 1 Thế giới kì ảo, KNTT (Cô Thuận Văn).
 ---
 ## Mục tiêu
 - Nêu được đặc điểm của truyện truyền kì: cốt truyện, nhân vật, không gian, thời gian, ngôn ngữ.

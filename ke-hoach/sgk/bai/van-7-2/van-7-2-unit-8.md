@@ -12,6 +12,8 @@ images:
   - Vietnam, Ha Long Bay, Tourist boat.jpg | Thuyền du lịch trên vịnh Hạ Long
   - River and tourists boats, northern Vietnam.jpg | Thuyền du lịch trên sông miền Bắc Việt Nam
 videos:
+  - M0mEhJ1ExJY | Bài 8 Trải nghiệm để trưởng thành, giảng tổng quan bài (KHO KIẾN THỨC PHỔ THÔNG).
+  - vTjMeC74IH0 | Ngữ văn 7 bài 8 Trải nghiệm để trưởng thành (Kiều Oanh và bài học Ngữ văn).
 ---
 ## Mục tiêu
 - Hiểu chủ đề "Trải nghiệm để trưởng thành": những trải nghiệm trong đời sống giúp em lớn lên về nhận thức và nhân cách.

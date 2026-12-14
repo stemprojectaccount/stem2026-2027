@@ -4,6 +4,7 @@ title: Những nẻo đường xứ sở
 images:
   - Halong Bay in Vietnam.jpg | Vịnh Hạ Long với các đảo đá vôi
 videos:
+  - hz2gGJcgMUU | Tri thức ngữ văn bài 5 Những nẻo đường xứ sở (Kim Oanh - Học Văn - Văn Học).
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-6-tap-mot.4699839775
 ---

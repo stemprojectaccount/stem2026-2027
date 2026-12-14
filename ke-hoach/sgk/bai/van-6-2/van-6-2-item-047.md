@@ -6,6 +6,7 @@ timanh: earth environment; green forest
 images:
   - Tropical rain forest.jpg | Khu rừng mưa nhiệt đới xanh tươi tự nhiên
 videos:
+  - lKmpHp-wuFE | Mở rộng thành phần chính của câu bằng cụm từ (VietJack Tiểu học & THCS).
 ---
 ## Mục tiêu
 - Nhận biết và hiểu cách dùng từ ngữ chỉ ý nghĩa quan trọng của từ, câu trong văn bản.

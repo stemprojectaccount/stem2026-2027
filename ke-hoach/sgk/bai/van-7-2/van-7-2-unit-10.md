@@ -8,6 +8,8 @@ images:
   - Chita City Central Library bookshelves ac (4).jpg | Kệ sách thư viện trung tâm thành phố Chita
   - Minamiuonuma City Library bookshelves ac (3).jpg | Kệ sách thư viện thành phố Minamiuonuma
 videos:
+  - H_YwbYsxwCk | Tri thức ngữ văn bài 10 Trang sách và cuộc sống (Kim Oanh - Học Văn - Văn Học).
+  - 7ZKKCWYZk58 | Giới thiệu bài học và tri thức ngữ văn bài 10 Trang sách và cuộc sống (Cô Nguyễn Loan - Dạy học Ngữ Văn).
 ---
 ## Mục tiêu
 - Nhận biết được đặc điểm của văn bản nghị luận văn học và cách phân tích một nhân vật văn học.

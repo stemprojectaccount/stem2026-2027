@@ -4,6 +4,7 @@ title: Thực hành tiếng Việt
 images:
   - Vietnamese calligraphy.jpg | Nét chữ thư pháp tiếng Việt trên giấy
 videos:
+  - 96166qq_mGM | Nghĩa của từ ngữ và cách giải thích nghĩa của từ (VietJack Tiểu học & THCS).
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-6-tap-mot.4699839775
 ---

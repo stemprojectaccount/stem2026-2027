@@ -7,6 +7,7 @@ images:
   - Xia Yong - Huang He Lou.jpg | Tranh Hoàng Hạc lâu vẽ thời nhà Nguyên
   - Yellow Crane Tower Park 黄鹤楼公园 - panoramio.jpg | Công viên Hoàng Hạc lâu ở Vũ Hán, Trung Quốc
 videos:
+  - C1McUQpXnj8 | Thực hành đọc Hoàng Hạc lâu tống Mạnh Hạo Nhiên chi Quảng Lăng, Ngữ văn 9 (Cô Ngọc Hà).
 ---
 ## Mục tiêu
 - Hiểu được nội dung và nghệ thuật của bài văn nghị luận bàn về bài thơ tiễn biệt Hoàng Hạc lâu tống Mạnh Hạo Nhiên chi Quảng Lăng của tác giả Lí Bạch.

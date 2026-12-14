@@ -12,6 +12,7 @@ images:
   - Books, anyone? Haslam's Book Store, St. Petersburg, Florida, interior.jpg | Hiệu sách Haslam's ở St. Petersburg, Florida, Mỹ
   - Bookshop in Halytskyi District, Lviv, Ukraine - July, 2019.jpg | Hiệu sách ở quận Halytskyi, Lviv, Ukraina
 videos:
+  - ZCVnczXcMy8 | Bài 10.2 Thách thức thứ hai, Ngữ văn 8 KNTT (Giáo án SGK thống nhất).
 ---
 ## Mục tiêu
 - Hiểu được thế nào là một thách thức đọc sách và cách vượt qua thách thức đó.

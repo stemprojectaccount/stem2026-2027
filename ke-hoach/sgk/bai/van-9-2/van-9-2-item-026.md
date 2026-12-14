@@ -6,6 +6,8 @@ images:
   - Group of students at school.jpg | Nhóm học sinh Indonesia tại trường.
   - Group Dances by Physically Challenge Students-008.jpg | Học sinh khuyết tật tham gia thi nhảy múa nhóm.
 videos:
+  - 6lTt31oeRLs | Thảo luận về một vấn đề đáng quan tâm trong đời sống phù hợp lứa tuổi, Ngữ văn 9 trang 108 (THẦY KIỆT).
+  - H9vzSFVeCqk | Nói và nghe: Thảo luận vấn đề đáng quan tâm được gợi ra từ tác phẩm văn học (Cô Nguyễn Loan).
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-9-tap-hai.4714685580
 ---

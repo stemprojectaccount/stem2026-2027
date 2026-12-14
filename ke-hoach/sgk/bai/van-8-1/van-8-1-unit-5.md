@@ -7,6 +7,8 @@ images:
   - Auguste clown reading a book upside-down.jpg | Chú hề Auguste đọc sách ngược
   - Auguste clown holding a rubber chicken.jpg | Chú hề Auguste cầm con gà cao su
 videos:
+  - NZjQmUrHSsA | Tri thức ngữ văn bài 5 Những câu chuyện hài, hài kịch và truyện cười (Cô Ngọc Hà).
+  - fNpN-w5T9bQ | Tri thức ngữ văn bài 5 Những câu chuyện hài, hài kịch và truyện cười (Luyện thi cùng cô Thu).
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-8-tap-mot.4700073646
 ---

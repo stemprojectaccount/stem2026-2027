@@ -9,6 +9,8 @@ images:
   - William Sydney Porter, 1910.jpg | Chân dung William Sydney Porter năm 1910
   - O. Henry in 1886.jpg | O. Henry chụp năm 1886
 videos:
+  - vUid6zReUqY | Thực hành đọc Chiếc lá cuối cùng, O. Henry, Ngữ văn 8 tập 2 (Cô Ngọc Hà).
+  - 9RkgXuEesA4 | Bài giảng Chiếc lá cuối cùng, Ngữ văn 8 (Cô Phạm Lan Anh).
 ---
 ## Mục tiêu
 - Nhận biết được tình huống truyện và diễn biến chính của truyện "Chiếc lá cuối cùng".

@@ -7,6 +7,8 @@ images:
   - Grandmother and Grandchild.jpg | Bà tết tóc cho cháu gái ở làng quê
   - Grandmother with Grandchild.JPG | Bà bế cháu gái mới chào đời
 videos:
+  - iYGWoCnmjiM | Giới thiệu bài học và tri thức ngữ văn bài 3 Cội nguồn yêu thương (Cô Nguyễn Loan - Dạy học Ngữ Văn).
+  - ByPSI8so2xE | Tri thức ngữ văn bài 3 Cội nguồn yêu thương (Học Bạn Ơi).
 ---
 ## Mục tiêu
 - Nhận biết được chủ đề và tri thức ngữ văn của bài 3: Cội nguồn yêu thương.

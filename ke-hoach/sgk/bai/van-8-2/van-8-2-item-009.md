@@ -6,6 +6,8 @@ images:
   - Students writing notes in class.jpg | Học sinh ghi chép trong lớp
   - Smiling Student Working on Assignments at Desk.jpg | Học sinh làm bài tập bên bàn học
 videos:
+  - 57svlCGiQnc | Viết bài văn phân tích một tác phẩm truyện, Ngữ văn 8 tập 2 KNTT (Cô Ngọc Hà).
+  - VZcsoGQFlkQ | Viết bài văn phân tích tác phẩm truyện, Ngữ văn 8 sách KNTT (Cô Kim Oanh).
 ---
 ## Mục tiêu
 - Lập được dàn ý và viết được bài văn phân tích một truyện.

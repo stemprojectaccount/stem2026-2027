@@ -6,6 +6,8 @@ images:
   - Ðàn Tranh.jpg | Đàn tranh 16 dây, nhạc cụ dân tộc.
   - Ps 1404537182 195.jpg | Đàn tranh 17 dây khảm trai.
 videos:
+  - uN5tMovQXPU | Tri thức ngữ văn bài 2 Những cung bậc tâm trạng, Ngữ văn 9 tập 1 KNTT (Cô Ngọc Hà).
+  - fIDloKt9z6Y | Tri thức ngữ văn bài 2 Những cung bậc tâm trạng, KNTT (GV Tạ Minh Thủy).
 ---
 ## Mục tiêu
 - Nêu được đặc điểm của thơ song thất lục bát về số câu, số chữ, vần và nhịp.

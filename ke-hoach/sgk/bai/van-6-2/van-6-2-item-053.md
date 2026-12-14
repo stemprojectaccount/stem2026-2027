@@ -7,6 +7,8 @@ images:
   - Mindmap.svg | Sơ đồ tư duy tóm tắt ý bằng nhánh màu
   - Icons8 flat mind map.svg | Biểu tượng sơ đồ tư duy kết nối các ý
 videos:
+  - f_df-7nmbU4 | Tóm tắt bằng sơ đồ nội dung của một văn bản đơn giản, phần 1 (Học trực tuyến OLM).
+  - -TTXfJfAkjY | Tóm tắt sơ đồ nội dung của một văn bản đơn giản (VietJack Tiểu học & THCS).
 ---
 ## Mục tiêu
 - Biết cách dùng sơ đồ để tóm tắt nội dung chính của một văn bản đơn giản.

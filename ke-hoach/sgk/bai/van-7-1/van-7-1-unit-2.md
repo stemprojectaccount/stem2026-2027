@@ -6,6 +6,8 @@ images:
   - Poetry collection cover.jpg | Trang bìa tập thơ đầu tiên.
   - Hrudayalaapana poetry book.jpg | Sách thơ Hrudayalaapana của Ch. Kishore Kumar.
 videos:
+  - i_ptHaNSqHI | Giới thiệu bài học và tri thức ngữ văn bài 2 Khúc nhạc tâm hồn (Cô Nguyễn Loan - Dạy học Ngữ Văn).
+  - TwYo2fLTj9U | Tri thức ngữ văn bài 2 Khúc nhạc tâm hồn (Cô Tú Dạy Văn - LeTu).
 ---
 ## Mục tiêu
 - Nêu được chủ đề của Bài 2 và đặc điểm của thơ bốn chữ, thơ năm chữ.

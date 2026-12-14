@@ -7,6 +7,8 @@ images:
   - John Jay (Gilbert Stuart portrait).jpg | Chân dung John Jay của Gilbert Stuart
   - Joseph Ducreux (French) - Self-Portrait, Yawning - Google Art Project.jpg | Tự họa ngáp của Joseph Ducreux
 videos:
+  - 8sAgM1cKufg | Tri thức ngữ văn bài 6 Chân dung cuộc sống (Cô Thuận Văn).
+  - vOE-sBoNh0g | Tri thức ngữ văn bài 6 Chân dung cuộc sống, Ngữ văn 8 tập 2 (Cô Ngọc Hà).
 ---
 ## Mục tiêu
 - Nêu được chủ đề của Bài 6 và tên các văn bản sẽ đọc.

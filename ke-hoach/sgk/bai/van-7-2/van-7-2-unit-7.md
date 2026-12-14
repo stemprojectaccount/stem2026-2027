@@ -1,7 +1,6 @@
 ---
 id: van-7-2-unit-7
 title: Thế giới viễn tưởng
-checked: yes
 images:
   - Fultondesign7.jpg | Bản vẽ tàu ngầm của Fulton
   - Fulton's Nautilus 1798 drawing.jpg | Bản vẽ tàu ngầm Nautilus năm 1798
@@ -10,6 +9,8 @@ images:
   - Hubble2005-01-barred-spiral-galaxy-NGC1300.jpg | Thiên hà xoắn ốc NGC 1300 chụp bằng Hubble
   - Blackeyegalaxy.jpg | Thiên hà M64 chụp bằng kính Hubble
 videos:
+  - 7CEGuUS6D5o | Giới thiệu bài học và tri thức ngữ văn bài 7 Thế giới viễn tưởng (Cô Nguyễn Loan - Dạy học Ngữ Văn).
+  - Gabo4AxcQ58 | Bài 7 Thế giới viễn tưởng, giảng tổng quan bài (KHO KIẾN THỨC PHỔ THÔNG).
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-7-tap-hai.4700000210
 ---

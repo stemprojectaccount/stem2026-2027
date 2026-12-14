@@ -10,6 +10,7 @@ images:
   - The butterfly book (Page 277) BHL21686245.jpg | Trang sách hướng dẫn về các loài bướm
   - Open book Pinhead icon.svg | Biểu tượng sách mở đơn giản
 videos:
+  - EFQv7kPjAR8 | Thực hành tiếng Việt Mạch lạc và liên kết, có từ nối, trang 59-70 (THẦY LIÊM).
 ---
 ## Mục tiêu
 - Nhận biết và hiểu tác dụng của từ nối trong văn bản.

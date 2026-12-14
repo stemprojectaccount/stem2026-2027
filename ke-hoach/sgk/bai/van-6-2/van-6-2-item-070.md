@@ -4,6 +4,8 @@ title: Viết bài văn trình bày ý kiến về một hiện tượng đời 
 images:
   - Person writing in a notebook while sitting at a desk.jpg | Ngồi viết bài trình bày suy nghĩ vào vở
 videos:
+  - TQtT3eTy2ps | Viết bài văn trình bày ý kiến về hiện tượng đời sống gợi ra từ cuốn sách đã đọc, trang 104 (THẦY KIỆT).
+  - eO5iAyJjowY | Viết bài văn trình bày ý kiến về hiện tượng đời sống gợi ra từ cuốn sách đã đọc, phần 1 (Học trực tuyến OLM).
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-6-tap-hai.4699846798
 ---

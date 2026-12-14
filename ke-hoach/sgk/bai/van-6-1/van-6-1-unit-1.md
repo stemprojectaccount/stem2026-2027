@@ -5,6 +5,8 @@ timanh: children reading book; field cricket insect
 images:
   - Édouard Vuillard - Children Reading - Google Art Project.jpg | Tranh vẽ hai bạn nhỏ đang đọc sách
 videos:
+  - luwgqf1XOlk | Tri thức ngữ văn bài 1 Tôi và các bạn (Học trực tuyến OLM).
+  - UkMwwaJNZvI | Tri thức ngữ văn bài 1 Ngữ văn 6 KNTT (VietJack, Cô San).
 ---
 ## Mục tiêu
 - Nêu được chủ đề của bài 1 và nhận ra đặc điểm của truyện đồng thoại.

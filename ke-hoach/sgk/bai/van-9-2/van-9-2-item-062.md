@@ -8,6 +8,7 @@ images:
   - Bookshelves in Hove Library 2025-08-20.jpg | Kệ sách tại thư viện Hove, Anh.
   - Bookshelves in Faculty of Arts Library, Chulalongkorn University.jpg | Kệ sách thư viện Đại học Chulalongkorn, Thái Lan.
 videos:
+  - hGM7klmEs2A | Thách thức đầu tiên, Đọc để trưởng thành, Ngữ văn 9 tập 2 trang 116 (THẦY KIỆT).
 ---
 ## Mục tiêu
 - Hiểu được ý nghĩa của văn bản Thách thức đầu tiên trong việc bồi đắp tâm hồn và nhân cách.

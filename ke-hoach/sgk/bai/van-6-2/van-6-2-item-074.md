@@ -8,6 +8,8 @@ images:
   - Student reading.jpg | Học sinh đang đọc sách.
   - A student reading a text book.jpg | Học sinh đọc sách giáo khoa.
 videos:
+  - 4ySskAyWQ4s | Trình bày ý kiến về một vấn đề trong đời sống, trang 55-56, bài 2 (THẦY LIÊM).
+  - hDIV6EySMT0 | Nói và nghe: Trình bày ý kiến về một vấn đề trong đời sống gia đình, phần 1 (Học trực tuyến OLM).
 ---
 ## Mục tiêu
 - Biết cách trình bày ý kiến về một vấn đề trong đời sống được gợi ra từ cuốn sách đã đọc.

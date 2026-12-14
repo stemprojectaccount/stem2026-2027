@@ -5,6 +5,8 @@ images:
   - Paddy field, Vietnam.jpg | Cánh đồng lúa xanh mướt ở Việt Nam
   - Cây Đa lịch sử Tân Trào.JPG | Cây đa cổ thụ tán rộng ở Việt Nam
 videos:
+  - nstPaOE8lkA | Giới thiệu bài học và tri thức ngữ văn bài 4 Quê hương yêu dấu (Cô Nguyễn Loan - Dạy học Ngữ Văn).
+  - lq8_NCYu8dI | Tri thức ngữ văn bài 4 Quê hương yêu dấu (Kim Oanh - Học Văn - Văn Học).
 sources:
   - https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-6-tap-mot.4699839775
 ---
