@@ -1,6 +1,7 @@
 ---
 id: van-6-1-unit-2
 title: Gõ cửa trái tim
+checked: yes
 images:
   - A.Gentileschi - Mother and child.jpg | Tranh sơn dầu người mẹ bế em bé
   - Family Dinner.jpg | Gia đình quây quần bên bữa cơm tối
@@ -37,7 +38,7 @@ Khi đọc thơ có yếu tố tự sự và miêu tả, hãy tách câu hỏi �
 **Thử đọc một hình ảnh tự viết.** “Bố về khi phố lên đèn, vai áo còn sẫm nước mưa.” Việc bố trở về là phần kể. Màu áo sẫm là chi tiết tả. Từ đó, người đọc có thể cảm nhận nỗi thương bố vất vả trên đường về.
 
 **Ví dụ 2.** Phân tích hai dòng thơ lục bát tự đặt:
-Mẹ ngồi vá áo bên đèn
+Mẹ ngồi vá áo bên thềm
 Gió lùa khe cửa, tay mềm khẽ run
 Bước 1. Dòng đầu kể việc mẹ vá áo: yếu tố tự sự.
 Bước 2. Dòng sau tả gió lùa, bàn tay run khẽ: yếu tố miêu tả.
@@ -90,7 +91,7 @@ Giải thích: Mục đích là hiểu tình cảm qua chi tiết.
 5. Dòng thơ nào chủ yếu thuộc yếu tố tự sự?
 A. Tay mềm khẽ run
 B. Gió lùa khe cửa lạnh
-C. Mẹ ngồi vá áo bên đèn
+C. Mẹ ngồi vá áo bên thềm
 D. Đèn vàng hắt lên vách
 Đáp án: C
 Giải thích: Dòng này kể một việc đang diễn ra (mẹ vá áo). Các dòng còn lại tả cảnh và chi tiết.

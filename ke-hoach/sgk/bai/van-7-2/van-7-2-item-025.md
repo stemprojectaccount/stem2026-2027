@@ -1,6 +1,7 @@
 ---
 id: van-7-2-item-025
 title: Viết bài văn kể lại sự việc có thật liên quan đến một nhân vật lịch sử
+checked: yes
 nguon: gemini
 timanh: historical figure memorial; Vietnamese history museum
 images:
@@ -51,7 +52,7 @@ Bước 3. Viết bài: kể theo trình tự thời gian, chú ý chi tiết c�
 
 Bước 4. Đọc lại và sửa lỗi chính tả, lỗi diễn đạt, kiểm tra chi tiết lịch sử.
 
-**Đoạn mẫu có miêu tả.** Sáng 2/9/1945, Quảng trường Ba Đình rợp cờ hoa, người đứng chật kín. Khi Bác bước lên lễ đài, ai cũng nín thở chờ đợi. Đọc xong Tuyên ngôn Độc lập, Bác dừng lại hỏi đồng bào có nghe rõ không, và cả quảng trường đồng thanh đáp rằng có.
+**Đoạn mẫu có miêu tả.** Sáng 2/9/1945, Quảng trường Ba Đình rợp cờ hoa, người đứng chật kín. Khi Bác bước lên lễ đài, ai cũng nín thở chờ đợi. Đang đọc Tuyên ngôn Độc lập, Bác dừng lại hỏi đồng bào có nghe rõ không, và cả quảng trường đồng thanh đáp rằng có.
 
 ## Dễ nhầm
 - Nhầm giữa văn kể chuyện lịch sử với văn kể chuyện tưởng tượng. Bài này phải bám sát sự thật lịch sử.

@@ -1,6 +1,7 @@
 ---
 id: van-6-2-item-043
 title: Tiếng cười không muốn nghe (Minh Đăng)
+checked: yes
 nguon: gemini
 timanh: reading a funny story; boy laughing at friend
 images:
@@ -10,15 +11,17 @@ videos:
   - 5Tj00Maseo0 | Bài giảng trên kênh VietJack Tiểu học & THCS.
 ---
 ## Mục tiêu
-- Hiểu nội dung và ý nghĩa của văn bản Tiếng cười không muốn nghe do Minh Đăng sáng tác trong chương trình Ngữ văn lớp sáu.
-- Nhận biết được đặc điểm của văn bản truyện, bài học đạo đức về thái độ khi giao tiếp và tôn trọng người khác.
+- Nêu được vấn đề và ý kiến chính của văn bản nghị luận Tiếng cười không muốn nghe (Minh Đăng).
+- Nhận ra lí lẽ, bằng chứng và rút ra bài học về thái độ tôn trọng người khác.
 
 ## Kiến thức cần nhớ
 Khi em đùa vui với bạn bè, tiếng cười sẽ mang lại niềm vui nếu cả hai cùng thoải mái, nhưng sẽ trở thành tiếng cười không muốn nghe nếu mang tính chế giễu hoặc làm tổn thương người khác. 
-Văn bản Tiếng cười không muốn nghe kể về một câu chuyện gần gũi trong trường học, qua đó nhắc nhở chúng ta cần biết suy nghĩ trước khi nói và tôn trọng sự khác biệt của bạn bè.
-- Thể loại: Truyện ngắn.
-- Nhân vật và sự việc: Xoay quanh tình huống cười cợt, trêu chọc nhau ở lớp học.
-- Bài học: Sự thấu hiểu và lòng nhân ái trong tình bạn.
+Văn bản Tiếng cười không muốn nghe bàn về những nụ cười nhạo báng, chê bai người khác, qua đó nhắc chúng ta suy nghĩ trước khi cười, trước khi nói và tôn trọng sự khác biệt của mọi người.
+- Kiểu văn bản: nghị luận, bàn về một hiện tượng trong đời sống. Văn bản không có nhân vật chính hay cốt truyện như truyện ngắn.
+- Vấn đề bàn tới: tiếng cười chế giễu làm người khác tổn thương.
+- Ý kiến chính: cần phê phán kiểu cười đó; lòng nhân ái và sự đồng cảm giúp ta bỏ thói quen chê bai.
+- Cách đọc: tìm câu nêu ý kiến, rồi tìm lí lẽ (vì sao kiểu cười đó có hại) và bằng chứng (những việc có thật trong đời sống).
+- Bài học: đặt mình vào hoàn cảnh của người khác trước khi cười họ.
 
 **Danh mục đọc mở rộng văn bản nghị luận (gợi ý, tác phẩm có thật; đọc theo sức)**
 - *Tinh thần yêu nước của nhân dân ta* (Hồ Chí Minh)
@@ -46,13 +49,13 @@ Bước 2. Không tham gia vào nhóm trêu chọc và nhắc nhở nhẹ nhàng
 - Tránh dùng lời nói hay hành động làm trò cười trên nỗi buồn của bạn.
 
 ## Câu hỏi
-1. Văn bản Tiếng cười không muốn nghe thuộc thể loại gì?
-A. Truyện ngắn
+1. Văn bản Tiếng cười không muốn nghe thuộc kiểu văn bản nào?
+A. Nghị luận
 B. Thơ bốn chữ
-C. Kịch bản phim
-D. Hồi ký lịch sử
+C. Truyện cổ tích
+D. Hồi kí lịch sử
 Đáp án: A
-Giải thích: Văn bản Tiếng cười không muốn nghe được viết dưới hình thức truyện ngắn, kể về các sự việc diễn ra trong môi trường học đường.
+Giải thích: Văn bản nêu ý kiến về tiếng cười chế giễu và dùng lí lẽ, bằng chứng để thuyết phục người đọc.
 
 2. Ý nghĩa chính của văn bản là gì?
 A. Khuyên chúng ta nên chăm chỉ học tập mỗi ngày ở trường
@@ -62,21 +65,21 @@ D. Hướng dẫn cách tổ chức trò chơi vui nhộn trong giờ ra chơi
 Đáp án: B
 Giải thích: Văn bản phê phán thói quen cười cợt, chế giễu người khác và khuyên học sinh cần biết tôn trọng sự khác biệt của bạn bè.
 
-3. Nhân vật chính trong câu chuyện thường gặp tình huống gì?
-A. Bị điểm kém vì không chuẩn bị bài tập môn toán
-B. Gặp khó khăn khi tham gia hội khỏe phù đổng
-C. Trở thành tâm điểm của tiếng cười trêu chọc
-D. Nhận được phần thưởng lớn từ nhà trường
+3. Hiện tượng nào bị phê phán trong văn bản?
+A. Cười vui khi bạn kể chuyện hài
+B. Mỉm cười chào người quen
+C. Cười nhạo, chê bai người khác
+D. Cười động viên khi bạn gặp khó khăn
 Đáp án: C
-Giải thích: Nội dung câu chuyện xoay quanh việc nhân vật phải đối mặt với những tiếng cười trêu chọc từ những người xung quanh.
+Giải thích: Tiếng cười nhạo báng, chê bai làm người khác tổn thương nên không ai muốn nghe.
 
-4. Bài học lớn nhất rút ra từ tác phẩm là gì?
+4. Bài học lớn nhất rút ra từ văn bản là gì?
 A. Cần biết giữ gìn vệ sinh chung trong lớp học
 B. Nên suy nghĩ kỹ trước khi nói để tránh làm tổn thương người khác
 C. Phải luôn luôn nghe theo lời người lớn trong mọi hoàn cảnh
 D. Cần chăm chỉ rèn luyện sức khỏe mỗi sáng sớm
 Đáp án: B
-Giải thích: Tác phẩm gửi gắm thông điệp sâu sắc về sự thấu hiểu, yêu thương và cẩn trọng trong lời nói để không làm tổn thương bạn bè.
+Giải thích: Văn bản gửi gắm thông điệp sâu sắc về sự thấu hiểu, yêu thương và cẩn trọng trong lời nói để không làm tổn thương bạn bè.
 
 5. Phiếu đọc nghị luận cần ghi mục nào để nắm nội dung chính?
 A. Số chữ trong bài

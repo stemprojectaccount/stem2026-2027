@@ -1,0 +1,12 @@
+van-6-1-unit-1 | BDACAC |
+van-6-1-item-003 | CADBAC |
+van-6-1-item-006 | CADBDA |
+van-6-1-item-007 | CBDABA |
+van-6-1-item-009 | BDACBA |
+van-6-1-item-014 | BACDAC | "như La-ha và Ha-mi" (nhân vật La-ha, Ha-mi, ở phần Kiến thức, Ví dụ 1, Dễ nhầm) → bịa; bạn của Bê-tô trong đoạn trích là Bi-nô (tra mạng không thấy Ha-mi/La-ha)
+van-6-1-unit-2 | BACDCB | hai dòng tự đặt gọi là lục bát: "bên đèn" (tiếng 6 dòng lục) không vần với "tay mềm" (tiếng 6 dòng bát) → phải đổi tiếng 6 dòng bát thành vần -èn (vd "tay mềm khẽ run" → "tay gầy run trên tấm mền") hoặc bỏ nhãn lục bát
+van-6-1-unit-3 | BCCBDA |
+van-6-1-item-034 | BCADCB |
+van-6-1-item-053 | BCADAD |
+van-6-1-unit-5 | BCADCB |
+van-6-1-item-062 | BCADAC |

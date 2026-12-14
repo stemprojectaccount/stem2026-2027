@@ -261,14 +261,10 @@ toan-8-1-lesson-13 | Hình chữ nhật | MONG 4 câu hỏi; MONG câu 3 thiếu
 toan-8-1-lesson-16 | Đường trung bình của tam giác | MONG 4 câu hỏi; MONG câu 3 thiếu giải thích
 toan-9-1-item-030 | Pha chế dung dịch theo nồng độ yêu cầu | MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 toan-9-1-item-031 | Tính chiều cao và xác định khoảng cách | MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-van-6-1-item-003 | Bài học đường đời đầu tiên (trích Dế Mèn phiêu lưu kí, Tô Hoài) | MONG 4 câu hỏi
 van-6-1-item-004 | Thực hành tiếng Việt | MONG 4 câu hỏi
 van-6-1-item-005 | Nếu cậu muốn có một người bạn... (trích Hoàng tử bé, Ăng-toan đơ Xanh-tơ Éc-xu-pe-ri) | MONG 4 câu hỏi
-van-6-1-item-006 | Thực hành tiếng Việt | MONG 4 câu hỏi
-van-6-1-item-007 | Bắt nạt (Nguyễn Thế Hoàng Linh) | MONG 4 câu hỏi
-van-6-1-item-009 | Viết bài văn kể lại một trải nghiệm của em | MONG 4 câu hỏi
 van-6-1-item-011 | Kể lại một trải nghiệm của em | MONG 4 câu hỏi
-van-6-1-item-014 | Những người bạn (trích Tôi là Bê-tô, Nguyễn Nhật Ánh) | MONG 1608 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
+van-6-1-item-014 | Những người bạn (trích Tôi là Bê-tô, Nguyễn Nhật Ánh) | MONG dưới 2 ví dụ đánh số
 van-6-1-item-017 | Chuyện cổ tích về loài người (Xuân Quỳnh) | MONG 1462 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-6-1-item-018 | Thực hành tiếng Việt | MONG 1123 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-6-1-item-019 | Mây và sóng (Ra-bin-đơ-ra-nát Ta-go) | MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
@@ -280,7 +276,7 @@ van-6-1-item-028 | Những cánh buồm (Hoàng Trung Thông) | MONG 1371 kí t�
 van-6-1-item-031 | Cô bé bán diêm (Han Cri-xti-an An-đéc-xen) | MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-6-1-item-032 | Thực hành tiếng Việt | MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi; MONG mọi đáp án cùng một chữ
 van-6-1-item-033 | Gió lạnh đầu mùa (Thạch Lam) | MONG 1601 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-van-6-1-item-034 | Thực hành tiếng Việt | MONG 1362 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
+van-6-1-item-034 | Thực hành tiếng Việt | MONG dưới 2 ví dụ đánh số
 van-6-1-item-035 | Con chào mào (Mai Văn Phấn) | MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-6-1-item-037 | Viết bài văn kể lại một trải nghiệm của em | MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-6-1-item-039 | Kể về một trải nghiệm của em | MONG 1149 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
@@ -291,55 +287,45 @@ van-6-1-item-048 | Chuyện cổ nước mình (Lâm Thị Mỹ Dạ) | MONG 137
 van-6-1-item-049 | Cây tre Việt Nam (Thép Mới) | MONG 1483 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-6-1-item-050 | Thực hành tiếng Việt | MONG 1558 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-6-1-item-052 | Tập làm một bài thơ lục bát | MONG 1468 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-van-6-1-item-053 | Viết đoạn văn thể hiện cảm xúc về một bài thơ lục bát | MONG 1441 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
+van-6-1-item-053 | Viết đoạn văn thể hiện cảm xúc về một bài thơ lục bát | MONG dưới 2 ví dụ đánh số
 van-6-1-item-055 | Trình bày suy nghĩ về tình cảm của con người với quê hương | MONG 1544 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-6-1-item-058 | Hành trình của bầy ong (Nguyễn Đức Mậu) | MONG 1386 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-6-1-item-061 | Cô Tô (trích, Nguyễn Tuân) | MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-van-6-1-item-062 | Thực hành tiếng Việt | MONG 1438 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-van-6-1-item-063 | Hang Én (Hà My) | MONG 1468 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
+van-6-1-item-062 | Thực hành tiếng Việt | MONG dưới 2 ví dụ đánh số
+van-6-1-item-063 | Hang Én (Hà My) | MONG dưới 2 ví dụ đánh số
 van-6-1-item-064 | Thực hành tiếng Việt | MONG 1412 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-6-1-item-065 | Cửu Long Giang ta ơi (trích, Nguyên Hồng) | MONG 1460 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-van-6-1-item-067 | Viết bài văn tả cảnh sinh hoạt | MONG 1376 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-6-1-item-069 | Chia sẻ một trải nghiệm về nơi em sống hoặc từng đến | MONG 1499 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-6-1-item-072 | Nghìn năm tháp Khương Mỹ (Lam Linh) | MONG 1455 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-van-6-1-unit-1 | Tôi và các bạn | MONG 4 câu hỏi
-van-6-1-unit-2 | Gõ cửa trái tim | MONG 1446 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-van-6-1-unit-3 | Yêu thương và chia sẻ | MONG 4 câu hỏi
+van-6-1-unit-2 | Gõ cửa trái tim | MONG dưới 2 ví dụ đánh số
 van-6-1-unit-4 | Quê hương yêu dấu | MONG 1439 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-van-6-1-unit-5 | Những nẻo đường xứ sở | MONG 1456 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
+van-6-1-unit-5 | Những nẻo đường xứ sở | MONG dưới 2 ví dụ đánh số
 van-6-2-item-003 | Thánh Gióng | MONG 4 câu hỏi
-van-6-2-item-004 | Thực hành tiếng Việt | MONG 4 câu hỏi
 van-6-2-item-005 | Sơn Tinh, Thuỷ Tinh | MONG 4 câu hỏi
-van-6-2-item-006 | Thực hành tiếng Việt | MONG 4 câu hỏi
 van-6-2-item-007 | Ai ơi mồng 9 tháng 4 (Anh Thư) | MONG 4 câu hỏi
 van-6-2-item-009 | Viết bài văn thuyết minh thuật lại một sự kiện | MONG 4 câu hỏi
-van-6-2-item-011 | Kể lại một truyền thuyết | MONG 4 câu hỏi
 van-6-2-item-014 | Bánh chưng, bánh giầy | MONG 4 câu hỏi
 van-6-2-item-017 | Thạch Sanh | MONG 4 câu hỏi
 van-6-2-item-018 | Thực hành tiếng Việt | MONG 4 câu hỏi
-van-6-2-item-019 | Cây khế | MONG 4 câu hỏi
 van-6-2-item-020 | Thực hành tiếng Việt | MONG 4 câu hỏi
 van-6-2-item-021 | Vua chích choè | MONG 1364 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-van-6-2-item-023 | Viết bài văn đóng vai nhân vật kể lại một truyện cổ tích | MONG 1431 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-6-2-item-025 | Kể lại một truyện cổ tích bằng lời một nhân vật | MONG 1189 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-6-2-item-028 | Sọ Dừa | MONG 1608 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-6-2-item-032 | Xem người ta kìa! (Lạc Thanh) | MONG 1569 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-6-2-item-033 | Thực hành tiếng Việt | MONG 1555 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-van-6-2-item-034 | Hai loại khác biệt (Giong-mi Mun) | MONG 1502 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-6-2-item-035 | Thực hành tiếng Việt | MONG 1332 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-van-6-2-item-036 | Bài tập làm văn (trích Nhóc Ni-cô-la: Những chuyện chưa kể, Rơ-nê Gô-xi-nhi và Giăng-giắc Xăng-pê) | MONG 1402 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-van-6-2-item-038 | Viết bài văn trình bày ý kiến về một hiện tượng (vấn đề) mà em quan tâm | MONG 1514 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
+van-6-2-item-036 | Bài tập làm văn (trích Nhóc Ni-cô-la: Những chuyện chưa kể, Rơ-nê Gô-xi-nhi và Giăng-giắc Xăng-pê) | MONG dưới 2 ví dụ đánh số
+van-6-2-item-038 | Viết bài văn trình bày ý kiến về một hiện tượng (vấn đề) mà em quan tâm | MONG dưới 2 ví dụ đánh số
 van-6-2-item-040 | Trình bày ý kiến về một hiện tượng (vấn đề) đời sống | MONG 1396 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-van-6-2-item-043 | Tiếng cười không muốn nghe (Minh Đăng) | MONG 1268 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-van-6-2-item-046 | Trái Đất – cái nôi của sự sống (Hồ Thanh Trang) | MONG 1491 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
+van-6-2-item-043 | Tiếng cười không muốn nghe (Minh Đăng) | MONG dưới 2 ví dụ đánh số
+van-6-2-item-046 | Trái Đất – cái nôi của sự sống (Hồ Thanh Trang) | MONG dưới 2 ví dụ đánh số
 van-6-2-item-047 | Thực hành tiếng Việt | MONG 1103 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-van-6-2-item-048 | Các loài chung sống với nhau như thế nào? (Ngọc Phú) | MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-6-2-item-049 | Thực hành tiếng Việt | MONG 1458 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-van-6-2-item-050 | Trái Đất (Ra-xun Gam-da-tốp) | MONG 1491 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
+van-6-2-item-050 | Trái Đất (Ra-xun Gam-da-tốp) | MONG dưới 2 ví dụ đánh số
 van-6-2-item-052 | Viết biên bản một cuộc họp, cuộc thảo luận | MONG 4 câu hỏi
 van-6-2-item-053 | Tóm tắt bằng sơ đồ nội dung của một văn bản đơn giản | MONG 1410 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-6-2-item-055 | Thảo luận về giải pháp khắc phục nạn ô nhiễm môi trường | MONG 1467 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-van-6-2-item-058 | Sinh vật trên Trái Đất được hình thành như thế nào? (Nguyễn Quang Riệu) | MONG 1502 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
+van-6-2-item-058 | Sinh vật trên Trái Đất được hình thành như thế nào? (Nguyễn Quang Riệu) | MONG dưới 2 ví dụ đánh số
 van-6-2-item-062 | Thách thức đầu tiên: Mỗi ngày một cuốn sách | MONG 1253 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-6-2-item-063 | Sách hay cùng đọc | MONG 1736 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-6-2-item-064 | Cuốn sách yêu thích | MONG 1044 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
@@ -353,19 +339,16 @@ van-6-2-item-073 | Giới thiệu sản phẩm minh hoạ sách | MONG dưới 2
 van-6-2-item-074 | Trình bày ý kiến về một vấn đề trong đời sống được gợi ra từ cuốn sách đã đọc | MONG 1730 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-6-2-unit-6 | Chuyện kể về những người anh hùng | MONG 4 câu hỏi
 van-6-2-unit-7 | Thế giới cổ tích | MONG 4 câu hỏi
-van-6-2-unit-8 | Khác biệt và gần gũi | MONG 1414 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
+van-6-2-unit-8 | Khác biệt và gần gũi | MONG dưới 2 ví dụ đánh số
 van-6-2-unit-9 | Trái Đất – ngôi nhà chung | MONG 1658 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-6-2-unit-10 | Cuốn sách tôi yêu | MONG 1391 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-7-1-item-003 | Bầy chim chìa vôi (Nguyễn Quang Thiều) | MONG 4 câu hỏi
 van-7-1-item-004 | Thực hành tiếng Việt | MONG 4 câu hỏi
 van-7-1-item-005 | Đi lấy mật (trích Đất rừng phương Nam, Đoàn Giỏi) | MONG 4 câu hỏi
-van-7-1-item-006 | Thực hành tiếng Việt | MONG 4 câu hỏi
 van-7-1-item-007 | Ngàn sao làm việc (Võ Quảng) | MONG 4 câu hỏi
 van-7-1-item-009 | Tóm tắt văn bản theo những yêu cầu khác nhau về độ dài | MONG 4 câu hỏi
-van-7-1-item-011 | Trao đổi về một vấn đề mà em quan tâm | MONG 4 câu hỏi
 van-7-1-item-014 | Ngôi nhà trên cây (trích Tốt-tô-chan bên cửa sổ, Cư-rô-ya-na-gi Tê-sư-cô) | MONG 4 câu hỏi
 van-7-1-item-017 | Đồng dao mùa xuân (Nguyễn Khoa Điềm) | MONG 4 câu hỏi
-van-7-1-item-018 | Thực hành tiếng Việt | MONG 4 câu hỏi
 van-7-1-item-019 | Gặp lá cơm nếp (Thanh Thảo) | MONG 4 câu hỏi
 van-7-1-item-020 | Trở gió (Nguyễn Ngọc Tư) | MONG 4 câu hỏi
 van-7-1-item-021 | Thực hành tiếng Việt | MONG 4 câu hỏi
@@ -380,73 +363,58 @@ van-7-1-item-035 | Thực hành tiếng Việt | MONG 1601 kí tự; MONG dướ
 van-7-1-item-036 | Quê hương (Tế Hanh) | MONG 1297 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-7-1-item-038 | Viết bài văn phân tích đặc điểm nhân vật trong một tác phẩm văn học | MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-7-1-item-040 | Trình bày ý kiến về một vấn đề đời sống (được gợi ra từ một nhân vật văn học) | MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-van-7-1-item-043 | Trong lòng mẹ (trích Những ngày thơ ấu, Nguyên Hồng) | MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-7-1-item-047 | Mùa xuân nho nhỏ (Thanh Hải) | MONG 1655 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-7-1-item-048 | Thực hành tiếng Việt | MONG 1292 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-7-1-item-049 | Gò Me (trích, Hoàng Tố Nguyên) | MONG 1280 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-7-1-item-050 | Thực hành tiếng Việt | MONG 1429 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-7-1-item-051 | Bài thơ “Đường núi” của Nguyễn Đình Thi (Vũ Quần Phương) | MONG 1434 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-van-7-1-item-053 | Viết bài văn biểu cảm về con người hoặc sự việc | MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
+van-7-1-item-053 | Viết bài văn biểu cảm về con người hoặc sự việc | MONG dưới 2 ví dụ đánh số
 van-7-1-item-055 | Trình bày ý kiến về những hoạt động thiện nguyện vì cộng đồng | MONG 1499 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-7-1-item-058 | Chiều biên giới (Lò Ngân Sủn) | MONG 1455 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-7-1-item-061 | Tháng Giêng, mơ về trăng non rét ngọt (trích, Vũ Bằng) | MONG 1573 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-7-1-item-062 | Thực hành tiếng Việt | MONG 1488 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-7-1-item-063 | Chuyện cơm hến (Hoàng Phủ Ngọc Tường) | MONG 1773 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-7-1-item-064 | Thực hành tiếng Việt | MONG 1127 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-van-7-1-item-065 | Hội lồng tồng (Trần Quốc Vượng – Lê Văn Hảo – Dương Tất Từ) | MONG 1463 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
+van-7-1-item-065 | Hội lồng tồng (Trần Quốc Vượng – Lê Văn Hảo – Dương Tất Từ) | MONG dưới 2 ví dụ đánh số
 van-7-1-item-067 | Viết văn bản tường trình | MONG 1472 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-7-1-item-069 | Trình bày ý kiến về vấn đề văn hoá truyền thống trong xã hội hiện đại | MONG 1490 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-7-1-item-072 | Những khuôn cửa dấu yêu (Trương Anh Ngọc) | MONG 1228 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-van-7-1-unit-1 | Bầu trời tuổi thơ | MONG 4 câu hỏi
-van-7-1-unit-2 | Khúc nhạc tâm hồn | MONG 4 câu hỏi
-van-7-1-unit-3 | Cội nguồn yêu thương | MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-7-1-unit-4 | Giai điệu đất nước | MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-van-7-1-unit-5 | Màu sắc trăm miền | MONG 1446 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-van-7-2-item-003 | Đẽo cày giữa đường (Ngụ ngôn Việt Nam) | MONG 4 câu hỏi
+van-7-1-unit-5 | Màu sắc trăm miền | MONG dưới 2 ví dụ đánh số
 van-7-2-item-004 | Ếch ngồi đáy giếng (Trang Tử) | MONG 4 câu hỏi
 van-7-2-item-005 | Con mối và con kiến (Nam Hương) | MONG 4 câu hỏi
 van-7-2-item-006 | Thực hành tiếng Việt | MONG 4 câu hỏi
 van-7-2-item-007 | Một số câu tục ngữ Việt Nam | MONG 4 câu hỏi
 van-7-2-item-008 | Thực hành tiếng Việt | MONG 4 câu hỏi
 van-7-2-item-009 | Con hổ có nghĩa (Vũ Trinh) | MONG 4 câu hỏi
-van-7-2-item-011 | Viết bài văn nghị luận về một vấn đề trong đời sống (trình bày ý kiến tán thành) | MONG 4 câu hỏi
 van-7-2-item-013 | Kể lại một truyện ngụ ngôn | MONG 4 câu hỏi
-van-7-2-item-016 | Thiên nga, cá măng và tôm hùm (I-van Cru-lốp) | MONG 4 câu hỏi
 van-7-2-item-019 | Cuộc chạm trán trên đại dương (trích Hai vạn dặm dưới biển, Giuyn Véc-nơ) | MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-7-2-item-020 | Thực hành tiếng Việt | MONG 1111 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-7-2-item-021 | Đường vào trung tâm vũ trụ (trích Thiên Mã, Hà Thuỷ Nguyên) | MONG 1304 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-van-7-2-item-022 | Thực hành tiếng Việt | MONG 1343 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-7-2-item-023 | Dấu ấn Hồ Khanh (Nhật Văn) | MONG 1542 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-van-7-2-item-025 | Viết bài văn kể lại sự việc có thật liên quan đến một nhân vật lịch sử | MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-van-7-2-item-027 | Thảo luận về vai trò của công nghệ đối với đời sống con người | MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
+van-7-2-item-025 | Viết bài văn kể lại sự việc có thật liên quan đến một nhân vật lịch sử | MONG dưới 2 ví dụ đánh số
 van-7-2-item-030 | Chiếc đũa thần (trích Tinh vân Tiên Nữ, I. A. E-phơ-rê-mốp) | MONG 1454 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-van-7-2-item-034 | Bản đồ dẫn đường (Đa-ni-en Gốt-li-ép) | MONG 1631 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-van-7-2-item-035 | Thực hành tiếng Việt | MONG 1451 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-van-7-2-item-036 | Hãy cầm lấy và đọc (Huỳnh Như Phương) | MONG 1451 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
+van-7-2-item-036 | Hãy cầm lấy và đọc (Huỳnh Như Phương) | MONG dưới 2 ví dụ đánh số
 van-7-2-item-037 | Thực hành tiếng Việt | MONG 1052 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-7-2-item-038 | Nói với con (Y Phương) | MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-7-2-item-040 | Viết bài văn nghị luận về một vấn đề trong đời sống (trình bày ý kiến phản đối) | MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-7-2-item-042 | Trình bày ý kiến về một vấn đề đời sống | MONG 1436 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-7-2-item-045 | Câu chuyện về con đường (Đoàn Công Lê Huy) | MONG 1468 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-7-2-item-048 | Thuỷ tiên tháng Một (Thô-mát L. Phrít-man) | MONG 1431 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-van-7-2-item-049 | Thực hành tiếng Việt | MONG 1505 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-van-7-2-item-050 | Lễ rửa làng của người Lô Lô (Phạm Thuỳ Dung) | MONG 1468 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-van-7-2-item-051 | Bản tin về hoa anh đào (Nguyễn Vĩnh Nguyên) | MONG 1389 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-van-7-2-item-052 | Thực hành tiếng Việt | MONG 1167 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
+van-7-2-item-049 | Thực hành tiếng Việt | MONG dưới 2 ví dụ đánh số
+van-7-2-item-051 | Bản tin về hoa anh đào (Nguyễn Vĩnh Nguyên) | MONG dưới 2 ví dụ đánh số; MONG câu 6 thiếu giải thích
 van-7-2-item-054 | Viết bài văn thuyết minh về quy tắc hoặc luật lệ trong trò chơi hay hoạt động | MONG 1500 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-7-2-item-056 | Giải thích quy tắc hoặc luật lệ trong một trò chơi hay hoạt động | MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-van-7-2-item-059 | “Thân thiện với môi trường” (Nguyễn Hữu Quỳnh Hương) | MONG 1518 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
+van-7-2-item-059 | “Thân thiện với môi trường” (Nguyễn Hữu Quỳnh Hương) | MONG dưới 2 ví dụ đánh số
 van-7-2-item-063 | Thách thức đầu tiên | MONG 1761 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-7-2-item-064 | Chinh phục những cuốn sách mới | MONG 1191 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-7-2-item-066 | Thách thức thứ hai | MONG 1761 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-7-2-item-067 | Từ ý tưởng đến sản phẩm | MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-7-2-item-068 | Viết bài văn phân tích một nhân vật văn học yêu thích trong cuốn sách đã đọc | MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-7-2-item-070 | Về đích: Ngày hội với sách | MONG 1360 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-van-7-2-unit-6 | Bài học cuộc sống | MONG 4 câu hỏi
 van-7-2-unit-7 | Thế giới viễn tưởng | MONG 1567 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-7-2-unit-8 | Trải nghiệm để trưởng thành | MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-van-7-2-unit-9 | Hoà điệu với tự nhiên | MONG 1393 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-van-7-2-unit-10 | Trang sách và cuộc sống | MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
+van-7-2-unit-10 | Trang sách và cuộc sống | MONG dưới 2 ví dụ đánh số
 van-8-1-item-004 | Thực hành tiếng Việt | MONG 4 câu hỏi
 van-8-1-item-005 | Quang Trung đại phá quân Thanh (trích Hoàng Lê nhất thống chí, Ngô gia văn phái) | MONG 4 câu hỏi
 van-8-1-item-006 | Thực hành tiếng Việt | MONG 4 câu hỏi

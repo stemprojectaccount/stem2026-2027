@@ -1166,7 +1166,7 @@
   "notes": []
  },
  "van-6-2-item-004": {
-  "hash": "13e783f45daa",
+  "hash": "e9bb54e4f836",
   "wrong": [],
   "notes": []
  },
@@ -1176,7 +1176,7 @@
   "notes": []
  },
  "van-6-2-item-006": {
-  "hash": "d3e615f8a026",
+  "hash": "d2b0b77e2a92",
   "wrong": [],
   "notes": []
  },
@@ -1462,12 +1462,12 @@
   "notes": []
  },
  "van-6-1-unit-1": {
-  "hash": "7f8924b86953",
+  "hash": "86b1ab33e7e2",
   "wrong": [],
   "notes": []
  },
  "van-6-1-item-003": {
-  "hash": "9d4b97dfda83",
+  "hash": "56ef96a094e7",
   "wrong": [],
   "notes": []
  },
@@ -1482,19 +1482,17 @@
   "notes": []
  },
  "van-6-1-item-006": {
-  "hash": "0861fbd321ba",
+  "hash": "002b713fc8b1",
   "wrong": [],
   "notes": []
  },
  "van-6-1-item-007": {
-  "hash": "6b84183020b4",
+  "hash": "d5df192806c9",
   "wrong": [],
-  "notes": [
-   "Lỗi chính tả: 'Đặt biệt danh' phải là 'Đặt biệt danh' → đúng ra là 'Đặt biệt danh' (đã đúng) nhưng mục 'Dễ nhầm' viết 'Đặt biệt danh xấu' – thực ra đúng chính tả, không lỗi."
-  ]
+  "notes": []
  },
  "van-6-1-item-009": {
-  "hash": "6fa9257365a0",
+  "hash": "5040f3c7effc",
   "wrong": [],
   "notes": []
  },
@@ -1514,7 +1512,7 @@
   "notes": []
  },
  "van-6-2-item-011": {
-  "hash": "e7b2a7f394ba",
+  "hash": "38c81125a796",
   "wrong": [],
   "notes": []
  },
@@ -1539,7 +1537,7 @@
   "notes": []
  },
  "van-6-2-item-019": {
-  "hash": "d3ed68d053ca",
+  "hash": "28132d76b2ba",
   "wrong": [],
   "notes": []
  },
@@ -1549,7 +1547,7 @@
   "notes": []
  },
  "van-7-1-unit-1": {
-  "hash": "c362d9dd6dba",
+  "hash": "3fadee24b21b",
   "wrong": [],
   "notes": []
  },
@@ -1574,7 +1572,7 @@
   "notes": []
  },
  "van-7-1-unit-2": {
-  "hash": "1bd9257f14ad",
+  "hash": "a7cd85b57304",
   "wrong": [],
   "notes": []
  },
@@ -1584,7 +1582,7 @@
   "notes": []
  },
  "van-7-1-item-018": {
-  "hash": "3c437bc3d3b6",
+  "hash": "a1eb55fe4baf",
   "wrong": [],
   "notes": []
  },
@@ -1599,12 +1597,12 @@
   "notes": []
  },
  "van-7-2-unit-6": {
-  "hash": "851811ea2d5f",
+  "hash": "1b5cbc7fe535",
   "wrong": [],
   "notes": []
  },
  "van-7-2-item-003": {
-  "hash": "53d4f9881edd",
+  "hash": "52450be8f313",
   "wrong": [],
   "notes": []
  },
@@ -1639,7 +1637,7 @@
   "notes": []
  },
  "van-7-2-item-011": {
-  "hash": "6d41952de0d8",
+  "hash": "28f15ad47b22",
   "wrong": [],
   "notes": []
  },
@@ -1649,7 +1647,7 @@
   "notes": []
  },
  "van-7-2-item-016": {
-  "hash": "e29976f9c58c",
+  "hash": "5954a4575984",
   "wrong": [],
   "notes": []
  },
@@ -1904,7 +1902,7 @@
   "notes": []
  },
  "van-7-1-item-006": {
-  "hash": "7edc026d6a52",
+  "hash": "912eae0d5191",
   "wrong": [],
   "notes": []
  },
@@ -1919,7 +1917,7 @@
   "notes": []
  },
  "van-7-1-item-011": {
-  "hash": "2241db617020",
+  "hash": "ca82b50fe351",
   "wrong": [],
   "notes": []
  },
@@ -3048,7 +3046,7 @@
   "notes": []
  },
  "van-6-1-unit-3": {
-  "hash": "c617ea8bba20",
+  "hash": "b867a0154b79",
   "wrong": [],
   "notes": []
  },
@@ -3180,7 +3178,7 @@
   "notes": []
  },
  "van-6-1-item-067": {
-  "hash": "39d9d11235ba",
+  "hash": "f1531e1a6bba",
   "wrong": [],
   "notes": []
  },
@@ -3190,7 +3188,7 @@
   "notes": []
  },
  "van-6-2-item-023": {
-  "hash": "7ad6b9e0de34",
+  "hash": "b4c5946f1d7a",
   "wrong": [],
   "notes": []
  },
@@ -3205,7 +3203,7 @@
   "notes": []
  },
  "van-6-2-item-038": {
-  "hash": "3a9a1a76fe66",
+  "hash": "721b29f9c98c",
   "wrong": [],
   "notes": []
  },
@@ -3215,8 +3213,21 @@
   "notes": []
  },
  "van-6-2-item-043": {
-  "hash": "8f7c7be5c7b4",
-  "wrong": [],
+  "hash": "374f23c77057",
+  "wrong": [
+   {
+    "n": 1,
+    "key": "A",
+    "other": "X",
+    "why": "\"Thể loại: Truyện ngắn\", \"kể về một câu chuyện ... ở lớp học\", \"Nhân vật chính\" (Kiến thức + CH1, CH3) → Tiếng cười không muốn nghe là văn bản nghị luận (bàn về tiếng cười chế giễu), không phải truyện ngắn, không có nhân vật chính; CH1 không có phương án đúng (X), CH3 tiền đề sai (X)"
+   },
+   {
+    "n": 3,
+    "key": "C",
+    "other": "X",
+    "why": "\"Thể loại: Truyện ngắn\", \"kể về một câu chuyện ... ở lớp học\", \"Nhân vật chính\" (Kiến thức + CH1, CH3) → Tiếng cười không muốn nghe là văn bản nghị luận (bàn về tiếng cười chế giễu), không phải truyện ngắn, không có nhân vật chính; CH1 không có phương án đúng (X), CH3 tiền đề sai (X)"
+   }
+  ],
   "notes": []
  },
  "van-6-2-unit-9": {
@@ -3230,7 +3241,7 @@
   "notes": []
  },
  "van-6-2-item-048": {
-  "hash": "a4cc891a02e5",
+  "hash": "0509cedc7023",
   "wrong": [],
   "notes": []
  },
@@ -3315,7 +3326,7 @@
   "notes": []
  },
  "van-7-1-unit-3": {
-  "hash": "923800406c45",
+  "hash": "5f753dfb3f4d",
   "wrong": [],
   "notes": []
  },
@@ -3375,12 +3386,14 @@
   "notes": []
  },
  "van-7-2-item-025": {
-  "hash": "9b7a58bf8830",
+  "hash": "dbfdd5948faa",
   "wrong": [],
-  "notes": []
+  "notes": [
+   "\"Đọc xong Tuyên ngôn Độc lập, Bác dừng lại hỏi đồng bào có nghe rõ không\" → sai sự thật lịch sử: Bác hỏi \"đồng bào nghe rõ không\" khi đang đọc (đầu bản Tuyên ngôn), không phải sau khi đọc xong; sửa thành \"Đang đọc Tuyên ngôn Độc lập, Bác dừng lại hỏi...\""
+  ]
  },
  "van-7-2-item-027": {
-  "hash": "2658750e6680",
+  "hash": "138293d73bfb",
   "wrong": [],
   "notes": []
  },
@@ -3422,7 +3435,7 @@
   "notes": []
  },
  "van-7-1-item-043": {
-  "hash": "671663793784",
+  "hash": "0ac17a8a8f24",
   "wrong": [],
   "notes": []
  },
@@ -3462,12 +3475,12 @@
   "notes": []
  },
  "van-7-2-item-034": {
-  "hash": "b6726b443242",
+  "hash": "c5995fd25220",
   "wrong": [],
   "notes": []
  },
  "van-7-1-item-053": {
-  "hash": "2e11921598e8",
+  "hash": "2d3dfe645bda",
   "wrong": [],
   "notes": []
  },
@@ -3497,17 +3510,17 @@
   "notes": []
  },
  "van-7-2-unit-9": {
-  "hash": "cd4058318503",
+  "hash": "4a1c9c6ae208",
   "wrong": [],
   "notes": []
  },
  "van-7-2-item-050": {
-  "hash": "65b7593745a0",
+  "hash": "f28f6a809eba",
   "wrong": [],
   "notes": []
  },
  "van-7-2-item-052": {
-  "hash": "2903c75a83e6",
+  "hash": "fde7df823f01",
   "wrong": [],
   "notes": []
  },
@@ -3522,12 +3535,12 @@
   "notes": []
  },
  "van-7-2-item-059": {
-  "hash": "76f63b64060c",
+  "hash": "b4799874a783",
   "wrong": [],
   "notes": []
  },
  "van-7-2-unit-10": {
-  "hash": "ac476a44cb25",
+  "hash": "b60bd119b0bf",
   "wrong": [],
   "notes": []
  },
@@ -4038,7 +4051,7 @@
   "notes": []
  },
  "van-6-2-item-034": {
-  "hash": "8af536546c80",
+  "hash": "f8053ef3b429",
   "wrong": [],
   "notes": []
  },
@@ -4093,7 +4106,7 @@
   "notes": []
  },
  "van-7-2-item-035": {
-  "hash": "f2b47f11f71d",
+  "hash": "480aae8c5e3b",
   "wrong": [],
   "notes": []
  },
@@ -4524,9 +4537,11 @@
   "notes": []
  },
  "van-6-1-item-014": {
-  "hash": "18afd46666ef",
+  "hash": "8418b44f6cbf",
   "wrong": [],
-  "notes": []
+  "notes": [
+   "\"như La-ha và Ha-mi\" (nhân vật La-ha, Ha-mi, ở phần Kiến thức, Ví dụ 1, Dễ nhầm) → bịa; bạn của Bê-tô trong đoạn trích là Bi-nô (tra mạng không thấy Ha-mi/La-ha)"
+  ]
  },
  "van-6-1-item-017": {
   "hash": "51c3c69c1e8c",
@@ -4539,7 +4554,7 @@
   "notes": []
  },
  "van-6-1-item-034": {
-  "hash": "79114ab66313",
+  "hash": "1e58e7f4c9e3",
   "wrong": [],
   "notes": []
  },
@@ -4564,7 +4579,7 @@
   "notes": []
  },
  "van-6-1-item-053": {
-  "hash": "cdcb436beef1",
+  "hash": "e972aeb854fa",
   "wrong": [],
   "notes": []
  },
@@ -4574,12 +4589,12 @@
   "notes": []
  },
  "van-6-1-unit-5": {
-  "hash": "3d3bb362fc48",
+  "hash": "34e57d5cc1bb",
   "wrong": [],
   "notes": []
  },
  "van-6-1-item-062": {
-  "hash": "b4afb3a0ef1a",
+  "hash": "189cf31c7ce4",
   "wrong": [],
   "notes": []
  },
@@ -5062,7 +5077,7 @@
   "notes": []
  },
  "van-6-1-item-063": {
-  "hash": "8786193140c1",
+  "hash": "fdb4566cdbc9",
   "wrong": [],
   "notes": []
  },
@@ -5082,17 +5097,17 @@
   "notes": []
  },
  "van-6-2-unit-8": {
-  "hash": "3b99465c955d",
+  "hash": "e7fec3e866fc",
   "wrong": [],
   "notes": []
  },
  "van-6-2-item-036": {
-  "hash": "dbe472dda9d1",
+  "hash": "8487c83fc247",
   "wrong": [],
   "notes": []
  },
  "van-6-2-item-046": {
-  "hash": "7a54296550cd",
+  "hash": "a32a395b5eeb",
   "wrong": [],
   "notes": []
  },
@@ -5102,7 +5117,7 @@
   "notes": []
  },
  "van-6-2-item-058": {
-  "hash": "6279e902d288",
+  "hash": "74e40e3def1a",
   "wrong": [],
   "notes": []
  },
@@ -5222,12 +5237,14 @@
   "notes": []
  },
  "van-6-1-unit-2": {
-  "hash": "5b12d7e39f99",
+  "hash": "1825de910397",
   "wrong": [],
-  "notes": []
+  "notes": [
+   "hai dòng tự đặt gọi là lục bát: \"bên đèn\" (tiếng 6 dòng lục) không vần với \"tay mềm\" (tiếng 6 dòng bát) → phải đổi tiếng 6 dòng bát thành vần -èn (vd \"tay mềm khẽ run\" → \"tay gầy run trên tấm mền\") hoặc bỏ nhãn lục bát"
+  ]
  },
  "van-6-2-item-050": {
-  "hash": "eab297441413",
+  "hash": "2643d43cdaaa",
   "wrong": [],
   "notes": []
  },
@@ -5247,19 +5264,12 @@
   "notes": []
  },
  "van-7-1-unit-5": {
-  "hash": "4dc435b610db",
-  "wrong": [
-   {
-    "n": 2,
-    "key": "B",
-    "other": "X",
-    "why": "Câu 2 thiếu ngữ liệu ví dụ"
-   }
-  ],
+  "hash": "71dbad39d82a",
+  "wrong": [],
   "notes": []
  },
  "van-7-1-item-065": {
-  "hash": "1f418ee5a221",
+  "hash": "0ae0773e497e",
   "wrong": [],
   "notes": []
  },
@@ -5286,7 +5296,7 @@
   "notes": []
  },
  "van-7-2-item-022": {
-  "hash": "5b90ef7c7ec4",
+  "hash": "078a19a8efba",
   "wrong": [],
   "notes": []
  },
@@ -5296,7 +5306,7 @@
   "notes": []
  },
  "van-7-2-item-036": {
-  "hash": "921d0f41e2c4",
+  "hash": "c489de6265f5",
   "wrong": [],
   "notes": []
  },
@@ -5311,12 +5321,12 @@
   "notes": []
  },
  "van-7-2-item-049": {
-  "hash": "1d7825694bd0",
+  "hash": "dff55ac6d616",
   "wrong": [],
   "notes": []
  },
  "van-7-2-item-051": {
-  "hash": "e3363ad69e66",
+  "hash": "a0df5be9ef85",
   "wrong": [],
   "notes": []
  },

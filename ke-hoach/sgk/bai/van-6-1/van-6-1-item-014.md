@@ -1,6 +1,7 @@
 ---
 id: van-6-1-item-014
 title: Những người bạn (trích Tôi là Bê-tô, Nguyễn Nhật Ánh)
+checked: yes
 nguon: gemini
 timanh: cute puppy reading book; children reading together
 images:
@@ -18,7 +19,7 @@ videos:
 Hôm nay em cùng các bạn đọc đoạn trích Những người bạn trong tác phẩm Tôi là Bê-tô của nhà văn Nguyễn Nhật Ánh để hiểu thêm về tình bạn qua góc nhìn ngộ nghĩnh của chú cún. Tác phẩm viết về thế giới loài vật nhưng mang đậm hơi thở cuộc sống con người, qua đó ca ngợi lòng trung thành, sự quan tâm và tình yêu thương chân thành.
 
 - Nhân vật chính là chú cún Bê-tô thông minh, nhân hậu và hay suy ngẫm.
-- Các nhân vật khác là những người bạn thân của Bê-tô, như La-ha và Ha-mi.
+- Bê-tô xưng “tôi” và kể về những người bạn của mình, trong đó có Bi-nô và Lai-ca.
 - Qua những trò đùa và sự quan tâm dành cho nhau, tình bạn giữa các con vật trở nên gắn bó sâu sắc.
 - Truyện có giọng điệu hóm hỉnh, nhẹ nhàng, mang lại bài học sâu sắc về cách đối xử giữa con người với nhau và với vật nuôi.
 
@@ -34,12 +35,12 @@ Mục tiêu cả năm là đọc thêm nhiều văn bản văn học ngoài sác
 
 ## Ví dụ
 **Ví dụ 1.** Phân tích cách ứng xử của các nhân vật vật nuôi trong đoạn trích.
-Bước 1. Xác định tình huống gặp gỡ hoặc trò chuyện giữa Bê-tô, La-ha và Ha-mi.
+Bước 1. Xác định tình huống gặp gỡ hoặc trò chuyện giữa Bê-tô và các bạn. Ghi lại một chi tiết cụ thể trong sách cho thấy điều đó.
 Bước 2. Nhận xét về thái độ quan tâm, chia sẻ và yêu thương lẫn nhau của các con vật.
 Bước 3. Rút ra bài học về tình bạn trong cuộc sống.
 
 ## Dễ nhầm
-- Nhầm lẫn tên và tính cách các nhân vật La-ha, Ha-mi, Bê-tô trong cốt truyện.
+- Nhầm người kể chuyện (cún Bê-tô xưng “tôi”) với tác giả Nguyễn Nhật Ánh.
 - Nghĩ rằng đây chỉ là câu chuyện vui về loài vật mà quên mất ý nghĩa nhân văn về tình bạn con người.
 
 ## Tóm tắt
@@ -58,8 +59,8 @@ Giải thích: Đoạn trích Những người bạn nằm trong tác phẩm Tô
 
 2. Nhân vật chính đóng vai trò người kể chuyện trong tác phẩm Tôi là Bê-tô tên là gì?
 A. Cún Bê-tô.
-B. La-ha.
-C. Ha-mi.
+B. Cậu bé An.
+C. Dế Choắt.
 D. Dế Mèn.
 Đáp án: A
 Giải thích: Nhân vật chính xưng tôi và kể chuyện chính là chú cún Bê-tô.

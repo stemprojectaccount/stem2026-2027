@@ -1,4 +1,5 @@
 // Danh sách bài cần soạn, lấy từ mục lục SGK: node ke-hoach/sgk/tao-danh-sach.cjs
+// LƯU Ý: 16 bài "Skills" Tiếng Anh (id ...-review-N) được thêm tay vào danh-sach-bai.json; chạy lại lệnh này sẽ mất chúng.
 const fs = require("fs"), path = require("path");
 const d = JSON.parse(fs.readFileSync(path.join(__dirname, "..", "smartstudy-du-lieu-chung-thcs-6-9.json"), "utf8"));
 // Mục chỉ là tiêu đề nhóm trong sách Ngữ văn, không phải một bài riêng

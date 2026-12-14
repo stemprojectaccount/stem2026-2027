@@ -6558,6 +6558,30 @@
   "loai": "lesson"
  },
  {
+  "id": "anh-6-1-review-1",
+  "mon": "Tiếng Anh",
+  "lop": 6,
+  "hocKy": 1,
+  "thuMuc": "anh-6-1",
+  "nhan": "Skills 1",
+  "ten": "Listening (Luyện nghe)",
+  "chuong": "",
+  "trang": 0,
+  "loai": "review"
+ },
+ {
+  "id": "anh-6-1-review-2",
+  "mon": "Tiếng Anh",
+  "lop": 6,
+  "hocKy": 1,
+  "thuMuc": "anh-6-1",
+  "nhan": "Skills 2",
+  "ten": "Pronunciation and speaking (Phát âm và nói)",
+  "chuong": "",
+  "trang": 0,
+  "loai": "review"
+ },
+ {
   "id": "anh-6-2-unit-7",
   "mon": "Tiếng Anh",
   "lop": 6,
@@ -6628,6 +6652,30 @@
   "chuong": "",
   "trang": 58,
   "loai": "lesson"
+ },
+ {
+  "id": "anh-6-2-review-3",
+  "mon": "Tiếng Anh",
+  "lop": 6,
+  "hocKy": 2,
+  "thuMuc": "anh-6-2",
+  "nhan": "Skills 3",
+  "ten": "Reading everyday texts (Đọc hiểu)",
+  "chuong": "",
+  "trang": 0,
+  "loai": "review"
+ },
+ {
+  "id": "anh-6-2-review-4",
+  "mon": "Tiếng Anh",
+  "lop": 6,
+  "hocKy": 2,
+  "thuMuc": "anh-6-2",
+  "nhan": "Skills 4",
+  "ten": "Writing and grammar (Viết và ngữ pháp)",
+  "chuong": "",
+  "trang": 0,
+  "loai": "review"
  },
  {
   "id": "anh-7-1-unit-1",
@@ -6702,6 +6750,30 @@
   "loai": "lesson"
  },
  {
+  "id": "anh-7-1-review-1",
+  "mon": "Tiếng Anh",
+  "lop": 7,
+  "hocKy": 1,
+  "thuMuc": "anh-7-1",
+  "nhan": "Skills 1",
+  "ten": "Listening (Luyện nghe)",
+  "chuong": "",
+  "trang": 0,
+  "loai": "review"
+ },
+ {
+  "id": "anh-7-1-review-2",
+  "mon": "Tiếng Anh",
+  "lop": 7,
+  "hocKy": 1,
+  "thuMuc": "anh-7-1",
+  "nhan": "Skills 2",
+  "ten": "Pronunciation and speaking (Phát âm và nói)",
+  "chuong": "",
+  "trang": 0,
+  "loai": "review"
+ },
+ {
   "id": "anh-7-2-unit-7",
   "mon": "Tiếng Anh",
   "lop": 7,
@@ -6772,6 +6844,30 @@
   "chuong": "",
   "trang": 124,
   "loai": "lesson"
+ },
+ {
+  "id": "anh-7-2-review-3",
+  "mon": "Tiếng Anh",
+  "lop": 7,
+  "hocKy": 2,
+  "thuMuc": "anh-7-2",
+  "nhan": "Skills 3",
+  "ten": "Reading everyday texts (Đọc hiểu)",
+  "chuong": "",
+  "trang": 0,
+  "loai": "review"
+ },
+ {
+  "id": "anh-7-2-review-4",
+  "mon": "Tiếng Anh",
+  "lop": 7,
+  "hocKy": 2,
+  "thuMuc": "anh-7-2",
+  "nhan": "Skills 4",
+  "ten": "Writing and grammar (Viết và ngữ pháp)",
+  "chuong": "",
+  "trang": 0,
+  "loai": "review"
  },
  {
   "id": "anh-8-1-unit-1",
@@ -6846,6 +6942,30 @@
   "loai": "lesson"
  },
  {
+  "id": "anh-8-1-review-1",
+  "mon": "Tiếng Anh",
+  "lop": 8,
+  "hocKy": 1,
+  "thuMuc": "anh-8-1",
+  "nhan": "Skills 1",
+  "ten": "Listening (Luyện nghe)",
+  "chuong": "",
+  "trang": 0,
+  "loai": "review"
+ },
+ {
+  "id": "anh-8-1-review-2",
+  "mon": "Tiếng Anh",
+  "lop": 8,
+  "hocKy": 1,
+  "thuMuc": "anh-8-1",
+  "nhan": "Skills 2",
+  "ten": "Pronunciation and speaking (Phát âm và nói)",
+  "chuong": "",
+  "trang": 0,
+  "loai": "review"
+ },
+ {
   "id": "anh-8-2-unit-7",
   "mon": "Tiếng Anh",
   "lop": 8,
@@ -6916,6 +7036,30 @@
   "chuong": "",
   "trang": 124,
   "loai": "lesson"
+ },
+ {
+  "id": "anh-8-2-review-3",
+  "mon": "Tiếng Anh",
+  "lop": 8,
+  "hocKy": 2,
+  "thuMuc": "anh-8-2",
+  "nhan": "Skills 3",
+  "ten": "Reading everyday texts (Đọc hiểu)",
+  "chuong": "",
+  "trang": 0,
+  "loai": "review"
+ },
+ {
+  "id": "anh-8-2-review-4",
+  "mon": "Tiếng Anh",
+  "lop": 8,
+  "hocKy": 2,
+  "thuMuc": "anh-8-2",
+  "nhan": "Skills 4",
+  "ten": "Writing and grammar (Viết và ngữ pháp)",
+  "chuong": "",
+  "trang": 0,
+  "loai": "review"
  },
  {
   "id": "anh-9-1-unit-1",
@@ -6990,6 +7134,30 @@
   "loai": "lesson"
  },
  {
+  "id": "anh-9-1-review-1",
+  "mon": "Tiếng Anh",
+  "lop": 9,
+  "hocKy": 1,
+  "thuMuc": "anh-9-1",
+  "nhan": "Skills 1",
+  "ten": "Listening (Luyện nghe)",
+  "chuong": "",
+  "trang": 0,
+  "loai": "review"
+ },
+ {
+  "id": "anh-9-1-review-2",
+  "mon": "Tiếng Anh",
+  "lop": 9,
+  "hocKy": 1,
+  "thuMuc": "anh-9-1",
+  "nhan": "Skills 2",
+  "ten": "Pronunciation and speaking (Phát âm và nói)",
+  "chuong": "",
+  "trang": 0,
+  "loai": "review"
+ },
+ {
   "id": "anh-9-2-unit-7",
   "mon": "Tiếng Anh",
   "lop": 9,
@@ -7060,6 +7228,30 @@
   "chuong": "",
   "trang": 124,
   "loai": "lesson"
+ },
+ {
+  "id": "anh-9-2-review-3",
+  "mon": "Tiếng Anh",
+  "lop": 9,
+  "hocKy": 2,
+  "thuMuc": "anh-9-2",
+  "nhan": "Skills 3",
+  "ten": "Reading everyday texts (Đọc hiểu)",
+  "chuong": "",
+  "trang": 0,
+  "loai": "review"
+ },
+ {
+  "id": "anh-9-2-review-4",
+  "mon": "Tiếng Anh",
+  "lop": 9,
+  "hocKy": 2,
+  "thuMuc": "anh-9-2",
+  "nhan": "Skills 4",
+  "ten": "Writing and grammar (Viết và ngữ pháp)",
+  "chuong": "",
+  "trang": 0,
+  "loai": "review"
  },
  {
   "id": "khtn-6-1-lesson-1",

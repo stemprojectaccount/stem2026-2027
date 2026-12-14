@@ -1,0 +1,12 @@
+van-6-1-item-063 | CADBBD |
+van-6-1-item-067 | ABBBCD |
+van-6-2-item-004 | BDACDC |
+van-6-2-item-006 | ACBDBD |
+van-6-2-item-011 | DBCACD |
+van-6-2-item-019 | CADBDB |
+van-6-2-item-023 | BAABDB |
+van-6-2-unit-8 | CADBBD |
+van-6-2-item-034 | BCCBBA |
+van-6-2-item-036 | DBACCD |
+van-6-2-item-038 | ABCDBC |
+van-6-2-item-043 | XBXBCB | "Thể loại: Truyện ngắn", "kể về một câu chuyện ... ở lớp học", "Nhân vật chính" (Kiến thức + CH1, CH3) → Tiếng cười không muốn nghe là văn bản nghị luận (bàn về tiếng cười chế giễu), không phải truyện ngắn, không có nhân vật chính; CH1 không có phương án đúng (X), CH3 tiền đề sai (X)

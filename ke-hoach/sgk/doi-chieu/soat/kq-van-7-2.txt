@@ -1,0 +1,12 @@
+van-7-2-item-011 | DACBCB |
+van-7-2-item-016 | ADCBDB |
+van-7-2-item-022 | CABDBA |
+van-7-2-item-025 | BCCBDA | "Đọc xong Tuyên ngôn Độc lập, Bác dừng lại hỏi đồng bào có nghe rõ không" → sai sự thật lịch sử: Bác hỏi "đồng bào nghe rõ không" khi đang đọc (đầu bản Tuyên ngôn), không phải sau khi đọc xong; sửa thành "Đang đọc Tuyên ngôn Độc lập, Bác dừng lại hỏi..."
+van-7-2-item-027 | BCDABC |
+van-7-2-item-034 | BACCBD |
+van-7-2-item-035 | ACBCDB |
+van-7-2-item-036 | CADBBC |
+van-7-2-unit-9 | BCBCDA |
+van-7-2-item-049 | BACDCB |
+van-7-2-item-050 | BACCBD |
+van-7-2-item-051 | ACBDCD |
