@@ -22,10 +22,20 @@ Các loài có quan hệ với nhau. Cây cung cấp thức ăn và chỗ trú c
 
 Phá rừng, khai thác quá mức và ô nhiễm có thể làm mất nơi sống hoặc giảm số cá thể. Bảo vệ rừng, phục hồi thảm thực vật bản địa và không mua bán động vật hoang dã trái phép giúp giảm các sức ép này.
 
+**Nguy cơ tuyệt chủng và Sách đỏ.** Một loài tuyệt chủng khi không còn cá thể nào sống sót. Loài có nguy cơ tuyệt chủng khi số cá thể giảm mạnh hoặc nơi sống bị thu hẹp. Sách đỏ là tài liệu liệt kê các loài sinh vật quý hiếm, có nguy cơ tuyệt chủng, nhằm cảnh báo và đề ra biện pháp bảo vệ. Ở Việt Nam, một số loài như voọc, tê tê, hổ được xem là nguy cấp; tê giác Java ở Việt Nam đã bị coi là tuyệt chủng.
+
+**Nơi bảo vệ.** Vườn quốc gia (như Cúc Phương, Cát Tiên) và khu bảo tồn thiên nhiên là những khu vực được bảo vệ để giữ nguyên hệ sinh thái, loài quý hiếm và phục vụ nghiên cứu, giáo dục.
+
+**Biện pháp cụ thể.** Bảo vệ nơi sống: giữ rừng, trồng rừng, bảo vệ vùng đất ngập nước. Hạn chế khai thác: cấm săn bắt, buôn bán, đánh bắt huỷ diệt. Nhân nuôi bảo tồn và thả về tự nhiên, lưu giữ nguồn gen. Giảm ô nhiễm; tuyên truyền, không mua, không dùng sản phẩm từ động vật hoang dã, tham gia trồng cây, nhặt rác.
+
 ## Ví dụ
 **Ví dụ 1.** Hai ô khảo sát cùng diện tích đều có 30 cây. Ô A có 2 loài, ô B có 5 loài. Có thể kết luận gì? Bước 1. So sánh tổng số cá thể, hai ô bằng nhau. Bước 2. So sánh số loài, ô B ghi nhận nhiều hơn 3 loài. Kết luận này chỉ áp dụng cho các ô đã khảo sát.
 
 **Ví dụ 2.** Vì sao giữ một dải cây ven suối có thể giúp nhiều loài cùng lúc? Bước 1. Xác định cây vừa che bóng, giữ đất vừa tạo nơi trú ẩn. Bước 2. Giữ cây giúp bảo vệ cả nơi sống trên bờ và hạn chế đất bị cuốn xuống suối.
+
+**Ví dụ 3.** Một khu rừng bị chia cắt bởi con đường lớn, số cá thể một loài thú giảm dần. Vì sao nên bảo vệ?
+
+Bước 1: Nơi sống bị chia cắt khiến thú khó tìm thức ăn và gặp bạn tình. Bước 2: Số lượng giảm nhiều, loài có thể gần tuyệt chủng. Bước 3: Mất một loài làm ảnh hưởng đến chuỗi thức ăn. Bước 4: Cần giữ hành lang rừng, lập khu bảo tồn và cấm săn bắt.
 
 ## Dễ nhầm
 - Nhiều cá thể chưa chắc có nhiều loài.
@@ -68,3 +78,19 @@ C. Chọn diện tích và thời gian khảo sát tương đương
 D. Chỉ ghi loài thích nhất
 Đáp án: C
 Giải thích: Cùng điều kiện khảo sát giúp hạn chế sai khác do cách thu thập dữ liệu.
+
+5. Sách đỏ là tài liệu gì?
+A. Công thức nấu ăn
+B. Danh sách các loài quý hiếm, có nguy cơ tuyệt chủng cần được bảo vệ
+C. Sách ghi giá thị trường
+D. Sách hướng dẫn trồng cây
+Đáp án: B
+Giải thích: Sách đỏ cảnh báo các loài đang bị đe doạ để có biện pháp bảo vệ.
+
+6. Việc làm nào giúp bảo vệ các loài động vật hoang dã nguy cấp?
+A. Mua đồ trang sức làm từ ngà, vảy
+B. Bẫy thú để nuôi làm cảnh
+C. Phá rừng lấy đất ở
+D. Không mua bán, không sử dụng sản phẩm từ động vật hoang dã
+Đáp án: D
+Giải thích: Giảm nhu cầu sẽ giảm săn bắt và buôn bán trái phép.

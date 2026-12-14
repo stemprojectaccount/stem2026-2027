@@ -1,7 +1,6 @@
 ---
 id: anh-9-2-unit-10
 title: Planet earth
-checked: yes
 nguon: gemini
 timanh: earth globe; natural landscapes
 images:

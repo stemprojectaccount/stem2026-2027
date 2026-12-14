@@ -21,10 +21,20 @@ Khi xem hình ảnh hai mẫu trước và sau lên men do giáo viên cung cấ
 
 Trên ảnh hiển vi minh hoạ vi khuẩn lactic, tìm những đường bao rõ rồi mô tả từng tế bào. Có thể gặp dạng que hoặc dạng cầu xếp thành chuỗi. Không thể biết chính xác tên loài hay đánh giá chất lượng sản phẩm chỉ từ hình dạng ấy.
 
+**Giải thích thức ăn ôi thiu.** Thức ăn để lâu, nhất là nơi ấm và ẩm, có vi khuẩn và nấm mốc từ không khí, dụng cụ, tay bẩn rơi vào rồi sinh sôi nhanh. Chúng phân giải chất dinh dưỡng, làm thức ăn có mùi lạ, đổi màu, nhớt, và có thể tạo ra chất độc. Ăn thức ăn ôi thiu dễ đau bụng, nôn, tiêu chảy, thậm chí ngộ độc. Đun lại không chắc loại hết chất độc, nên không ăn. Cách phòng: nấu chín, đậy kín, bảo quản lạnh, ăn sớm, rửa tay và dụng cụ sạch.
+
+**Các bước làm sữa chua tại nhà.** (1) Chuẩn bị sữa đặc có đường, nước đun sôi để nguội bớt (còn ấm khoảng 40 °C), 1 hộp sữa chua làm giống (có vi khuẩn lactic). (2) Hoà sữa đặc với nước ấm, cho sữa chua giống vào, khuấy đều. (3) Chia vào hộp sạch đậy nắp, ủ ấm khoảng 6 đến 8 giờ. (4) Cho vào tủ lạnh. Nước quá nóng làm chết vi khuẩn lactic, quá lạnh thì lên men chậm.
+
+**Thực hành tiêu bản vi khuẩn từ sữa chua (có giáo viên hướng dẫn).** Dùng que sạch lấy một giọt sữa chua loãng đặt lên lam kính, dàn mỏng, để khô rồi cố định theo hướng dẫn. Nhỏ thuốc nhuộm (như xanh methylen) khoảng 1 phút, rửa nhẹ, thấm khô, đậy lá kính. Đặt lên kính hiển vi, tìm mẫu bằng vật kính nhỏ rồi tăng dần. Vẽ các tế bào thấy được (hình que hoặc hình cầu), ghi tên mẫu và độ phóng đại. Không nếm mẫu, rửa tay sau khi làm.
+
 ## Ví dụ
 **Ví dụ 1.** Một nhóm ghi rằng nhìn ảnh thấy sữa có vị chua. Nên sửa báo cáo thế nào? Bước 1. Ảnh có thể cho thấy vết thìa và độ đặc tương đối, còn vị không thể nhìn thấy. Bước 2. Chuyển nhận xét về vị sang phần thông tin do giáo viên cung cấp. Giữ mô tả về hình dạng bề mặt ở phần quan sát.
 
 **Ví dụ 2.** Một ảnh cho thấy nhiều đoạn ngắn nằm cạnh các chuỗi hạt. Nên vẽ ra sao? Bước 1. Chọn vùng có ranh giới từng tế bào rõ. Bước 2. Vẽ riêng các dạng que ngắn và các tế bào hình cầu nối thành chuỗi, ghi đúng tên dạng hình.
+
+**Ví dụ 3.** Một bạn ủ sữa chua ở nhiệt độ rất cao rồi thấy sữa không đặc. Vì sao?
+
+Bước 1: Nhiệt độ quá cao làm vi khuẩn lactic giống bị chết. Bước 2: Không còn vi khuẩn chuyển lactose thành acid lactic nên sữa không chua và không đặc. Bước 3: Cần ủ ấm vừa phải khoảng 40 °C.
 
 ## Dễ nhầm
 - Không đồng nhất mọi hiện tượng sữa bị chua với quá trình tạo sữa chua thực phẩm.
@@ -67,3 +77,19 @@ C. Ảnh chụp từ xa một cốc sữa
 D. Ảnh hiển vi đủ rõ
 Đáp án: D
 Giải thích: Tế bào vi khuẩn rất nhỏ, cần ảnh có độ phóng đại và độ phân giải phù hợp.
+
+5. Vì sao ủ sữa chua ở nhiệt độ quá cao thì sữa không đặc lại?
+A. Vi khuẩn lactic bị chết nên không lên men
+B. Sữa bay hơi hết
+C. Lactose biến thành nước
+D. Vi khuẩn lactic sinh sản quá nhanh
+Đáp án: A
+Giải thích: Không còn vi khuẩn lactic, không tạo ra acid lactic để làm đặc sữa.
+
+6. Dấu hiệu nào cho thấy thức ăn có thể đã ôi thiu?
+A. Còn nóng hổi
+B. Có mùi lạ, nhớt, đổi màu
+C. Vừa nấu xong
+D. Được đậy kín trong tủ lạnh vài giờ
+Đáp án: B
+Giải thích: Vi khuẩn, nấm mốc phát triển làm thức ăn đổi mùi, nhớt và có thể sinh chất độc.

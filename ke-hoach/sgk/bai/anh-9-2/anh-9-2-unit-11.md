@@ -1,7 +1,6 @@
 ---
 id: anh-9-2-unit-11
 title: Electronic devices
-checked: yes
 nguon: gemini
 timanh: electronic devices; modern technology
 images:

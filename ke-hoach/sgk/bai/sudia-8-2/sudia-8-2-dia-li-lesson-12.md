@@ -1,7 +1,6 @@
 ---
 id: sudia-8-2-dia-li-lesson-12
 title: Môi trường và tài nguyên biển đảo Việt Nam
-checked: yes
 nguon: gemini
 timanh: ocean environment; vietnam marine resources
 images:

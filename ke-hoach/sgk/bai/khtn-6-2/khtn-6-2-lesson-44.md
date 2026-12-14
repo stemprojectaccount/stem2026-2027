@@ -22,10 +22,28 @@ Khi sách trượt sang phải trên bàn đứng yên, mặt bàn tác dụng l
 
 Ma sát có thể giúp ích hoặc gây trở ngại tuỳ công việc. Đế giày cần bám đường để chân không trượt. Má phanh ép vào vành xe đạp tạo ma sát giúp xe chậm lại. Trong máy, ma sát giữa các chi tiết chuyển động có thể gây nóng và mài mòn, nên người ta dùng dầu bôi trơn hoặc ổ bi ở vị trí phù hợp.
 
+**Vì sao có ma sát: bề mặt gồ ghề.** Nhìn bằng mắt, mặt bàn hay mặt đường có vẻ nhẵn, nhưng nếu phóng đại sẽ thấy nhiều chỗ lồi lõm. Khi hai bề mặt ép vào nhau và trượt, các chỗ lồi của mặt này mắc vào chỗ lõm của mặt kia, cản trở chuyển động; đó là nguồn gốc của lực ma sát.
+
+**Yếu tố ảnh hưởng.** Bề mặt càng nhám thì ma sát càng lớn; bề mặt càng nhẵn (hoặc có dầu, nước) thì ma sát càng nhỏ. Lực ép của vật lên bề mặt càng lớn thì ma sát càng lớn. Vì vậy hộp chất thêm đồ nặng khó đẩy hơn.
+
+**Ma sát và an toàn giao thông đường bộ.**
+- Đường trơn (mưa, dầu, cát, rêu) làm ma sát giảm, xe dễ trượt, phanh kém hiệu quả.
+- Lốp mòn, mất gai làm giảm độ bám, quãng đường phanh dài hơn.
+- Tốc độ càng lớn thì quãng đường phanh càng dài; vì vậy cần đi chậm khi trời mưa, qua khúc cua, giữ khoảng cách an toàn với xe phía trước.
+- Phanh tốt, lốp còn gai, đường sạch giúp tăng an toàn; mặt đường có rãnh cũng làm tăng độ bám.
+
 ## Ví dụ
 **Ví dụ 1.** Vì sao khi bước đi, lực ma sát của mặt đường lên chân có thể hướng về phía trước? Bước 1. Khi đạp chân về phía sau, đế giày có xu hướng trượt lùi trên đường. Bước 2. Ma sát nghỉ của đường tác dụng lên đế giày hướng về phía trước, giúp người tiến lên.
 
 **Ví dụ 2.** Một hộp trượt sang trái trên sàn nằm ngang. Ma sát của sàn lên hộp hướng nào? Bước 1. Xác định chiều trượt của hộp so với sàn là sang trái. Bước 2. Ma sát trượt cản sự trượt ấy nên hướng sang phải.
+
+**Ví dụ 3.** Vì sao đẩy thùng hàng có chất thêm đồ nặng thì khó hơn?
+
+Bước 1: Thêm đồ nặng làm tăng lực ép của thùng lên sàn. Bước 2: Lực ép lớn hơn làm ma sát giữa thùng và sàn lớn hơn. Bước 3: Cần lực đẩy lớn hơn mới làm thùng trượt.
+
+**Ví dụ 4.** Vì sao trời mưa người lái xe phải đi chậm hơn và giữ khoảng cách xa hơn?
+
+Bước 1: Mưa làm mặt đường ướt, giảm ma sát giữa lốp và đường. Bước 2: Phanh ít hiệu quả, quãng đường phanh dài hơn. Bước 3: Đi chậm và giữ khoảng cách xa giúp có đủ quãng đường để dừng an toàn.
 
 ## Dễ nhầm
 - Không phải vật đứng yên nào cũng đang chịu ma sát nghỉ khác 0.
@@ -68,3 +86,19 @@ C. Tăng lực cản
 D. Giảm ma sát cản trở chuyển động
 Đáp án: D
 Giải thích: Các viên bi lăn giúp giảm sự trượt giữa các bộ phận.
+
+5. Yếu tố nào làm lực ma sát trượt tăng lên?
+A. Tăng lực ép giữa hai mặt tiếp xúc
+B. Bôi dầu lên mặt tiếp xúc
+C. Làm bề mặt nhẵn hơn
+D. Cho vật nhẹ hơn
+Đáp án: A
+Giải thích: Lực ép lớn hơn và bề mặt nhám hơn thì ma sát lớn hơn.
+
+6. Vì sao khi đường trơn do mưa, xe cần đi chậm?
+A. Vì lốp xe nặng hơn
+B. Vì ma sát giữa lốp và đường giảm, quãng đường phanh dài hơn
+C. Vì ma sát tăng lên
+D. Vì trọng lực giảm
+Đáp án: B
+Giải thích: Mặt đường ướt làm giảm độ bám của lốp.

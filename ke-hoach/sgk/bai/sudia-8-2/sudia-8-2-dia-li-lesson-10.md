@@ -1,7 +1,6 @@
 ---
 id: sudia-8-2-dia-li-lesson-10
 title: Sinh vật Việt Nam
-checked: yes
 nguon: gemini
 timanh: Vietnam forest nature; Vietnamese animals landscape
 images:

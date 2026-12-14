@@ -22,10 +22,19 @@ Rêu thường sống ở nơi ẩm, kích thước nhỏ, chưa có mạch dẫ
 
 Thực vật cung cấp thức ăn, oxygen và nơi ở cho nhiều sinh vật. Tán cây làm giảm tác động trực tiếp của hạt mưa xuống đất, rễ góp phần giữ đất. Con người còn dùng thực vật làm nguyên liệu sản xuất giấy, vải, đồ gỗ và nhiều sản phẩm khác.
 
+**Vai trò thêm của thực vật.**
+- **Làm đồ dùng và nguyên liệu:** gỗ, tre, nứa, mây làm nhà, bàn ghế, đồ thủ công; bông, đay làm vải; cây lấy sợi, lấy giấy.
+- **Làm thuốc:** nhiều cây như gừng, nghệ, tía tô, sả, hoa cúc, lá lốt được dùng làm thuốc hoặc hỗ trợ chữa bệnh theo chỉ dẫn của người có chuyên môn.
+- **Bảo vệ môi trường:** cây xanh đô thị hấp thụ carbon dioxide, giảm bụi, cho bóng mát và làm dịu nhiệt độ. Trồng rừng, nhất là rừng đầu nguồn, giữ nước, giữ đất, chống xói mòn và giảm lũ quét. Rừng ngập mặn ven biển chắn sóng, giảm tác hại của bão và là nơi trú ẩn của nhiều loài thuỷ sản.
+
 ## Ví dụ
 **Ví dụ 1.** Một cây có mạch dẫn, dưới lá có nhiều ổ túi bào tử và không tạo hạt. Cây thuộc nhóm nào trong bốn nhóm đã học? Bước 1. Có mạch dẫn nên loại rêu. Sinh sản bằng bào tử nên loại hai nhóm cây có hạt. Bước 2. Các dấu hiệu còn lại phù hợp với dương xỉ.
 
 **Ví dụ 2.** Vì sao đậu có quả khô vẫn được xếp vào nhóm Hạt kín? Bước 1. Tách hai mảnh vỏ của một quả đậu đã già để xác định vị trí hạt. Bước 2. Trước khi quả mở, hạt được vỏ quả bao bọc. Đó là dấu hiệu của Hạt kín.
+
+**Ví dụ 3.** Vì sao nên trồng cây xanh ven đường phố và trồng rừng đầu nguồn?
+
+Bước 1: Ven đường phố, tán cây che nắng, hấp thụ bụi và khí, làm không khí mát hơn. Bước 2: Ở đầu nguồn, rễ cây giữ đất, tán cây làm giảm sức mưa, nước thấm vào đất từ từ, giảm lũ quét. Bước 3: Cả hai đều bảo vệ môi trường và đời sống con người.
 
 ## Dễ nhầm
 - Nón thông thường được gọi là quả thông nhưng không phải quả thật.
@@ -68,3 +77,19 @@ C. Bám và giữ các phần đất lại
 D. Ngăn mọi nước thấm xuống đất
 Đáp án: C
 Giải thích: Mạng rễ giúp giữ đất, giảm lượng đất bị cuốn đi.
+
+5. Rừng phòng hộ đầu nguồn có tác dụng chính nào?
+A. Làm tăng ô nhiễm nước
+B. Làm nước chảy xiết hơn
+C. Giữ đất, hạn chế xói mòn và giảm lũ quét
+D. Làm giảm lượng mưa
+Đáp án: C
+Giải thích: Rễ giữ đất và tán cây làm giảm sức chảy của nước mưa.
+
+6. Cây xanh trồng ở đô thị mang lại lợi ích nào?
+A. Làm tăng bụi
+B. Cho bóng mát, hấp thụ bụi và làm dịu nhiệt độ
+C. Làm nóng không khí
+D. Làm mất oxygen
+Đáp án: B
+Giải thích: Tán lá che nắng, hấp thụ bụi và khí, giúp không khí dễ chịu hơn.

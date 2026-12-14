@@ -1,7 +1,6 @@
 ---
 id: sudia-7-1-dia-li-lesson-1
 title: Vị trí địa lí, đặc điểm tự nhiên châu Âu
-checked: yes
 nguon: gemini
 timanh: Europe map; Europe landscape
 images:

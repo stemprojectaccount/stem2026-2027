@@ -1,0 +1,792 @@
+### khtn-6-1-lesson-18 (Khoa học tự nhiên 6: Tế bào – Đơn vị cơ bản của sự sống)
+## Mục tiêu
+- Giải thích vì sao tế bào là đơn vị cơ bản của sự sống.
+- Liên hệ hình dạng của một số tế bào với chức năng của chúng.
+
+## Kiến thức cần nhớ
+Điểm chung giữa một cây phượng lớn và một trùng giày nhỏ đến mức khó nhìn bằng mắt thường là gì? Cả hai đều được cấu tạo từ tế bào. Cơ thể trùng giày chỉ gồm một tế bào, còn cây phượng có rất nhiều tế bào ở rễ, thân, lá và các bộ phận khác.
+
+Tế bào là đơn vị cấu tạo cơ bản của mọi cơ thể sống. Các hoạt động sống như trao đổi chất, chuyển hoá năng lượng, lớn lên và sinh sản diễn ra ở cấp độ tế bào. Vì vậy, tế bào còn là đơn vị chức năng cơ bản của sự sống.
+
+Hình dạng tế bào rất đa dạng. Tế bào thần kinh có các nhánh giúp liên hệ với nhiều tế bào khác và phần kéo dài giúp truyền tín hiệu đi xa. Tế bào cơ có dạng dài, có khả năng co. Nhiều tế bào biểu bì thực vật xếp sát nhau tạo lớp bảo vệ.
+
+Phần lớn tế bào rất nhỏ, cần dùng kính hiển vi để quan sát. Đơn vị thường dùng là micrômét (µm). Một milimét bằng 1 000 µm. Một số tế bào đủ lớn để nhìn bằng mắt thường, chẳng hạn tế bào trứng của một số loài cá.
+
+**Đơn bào và đa bào.** Sinh vật đơn bào có cơ thể chỉ gồm một tế bào, mọi hoạt động sống như lấy thức ăn, di chuyển, sinh sản đều do tế bào đó đảm nhiệm; ví dụ trùng giày, amip, trùng roi. Sinh vật đa bào gồm rất nhiều tế bào, các tế bào chuyên hoá để làm những việc khác nhau; ví dụ cây phượng, con gà, con người.
+
+**Hình dạng gắn với chức năng (thêm ví dụ).** Hồng cầu dạng đĩa lõm, nhỏ, mềm, giúp vận chuyển oxygen trong mạch máu. Tế bào lông hút ở rễ có phần kéo dài ra, giúp tăng diện tích hấp thụ nước và muối khoáng. Tế bào mô giậu trong lá chứa nhiều lục lạp để quang hợp. Mỗi loại tế bào có hình dạng và cấu tạo phù hợp với nhiệm vụ.
+
+**Kích thước.** Đa số tế bào chỉ vài chục micrômét; một số rất nhỏ, như hồng cầu khoảng 7 µm. Đơn vị: $1\text{ mm}=1000\ \mu\text{m}$. Vì tế bào nhỏ nên nhiều tế bào xếp cạnh nhau mới tạo thành cơ quan lớn; cơ thể lớn là do số tế bào nhiều.
+
+## Ví dụ
+**Ví dụ 1.** Hai tế bào dài lần lượt 0,08 mm và 50 µm. Tế bào nào dài hơn? Bước 1. Đưa hai độ dài về cùng đơn vị. Nhân 0,08 với 1 000 được 80 µm. Bước 2. So sánh 80 với 50. Tế bào thứ nhất dài hơn 30 µm.
+
+**Ví dụ 2.** Vì sao lớp biểu bì của lá thường gồm những tế bào xếp sát nhau? Bước 1. Xác định nhiệm vụ của lớp ngoài là bảo vệ phần bên trong. Bước 2. Các tế bào nằm cạnh nhau như những viên gạch lát, tạo lớp phủ tương đối liên tục.
+
+**Ví dụ 3.** Xếp 100 tế bào, mỗi tế bào dài 10 µm, thành một hàng. Hàng dài bao nhiêu?
+
+Bước 1: $100\cdot10=1000\ \mu\text{m}$. Bước 2: $1000\ \mu\text{m}=1$ mm. Bước 3: Dù hàng chỉ dài 1 mm vẫn có đến 100 tế bào, nên cần kính hiển vi để thấy từng tế bào.
+
+## Dễ nhầm
+- Cơ thể lớn hơn có thể có nhiều tế bào hơn, không nhất thiết từng tế bào lớn hơn.
+- Kích thước ảnh phóng đại khác kích thước thật của tế bào.
+
+## Tóm tắt
+- Mọi cơ thể sống đều gồm tế bào.
+- Hoạt động sống diễn ra ở tế bào.
+- Hình dạng tế bào phù hợp với chức năng.
+
+CÂU HỎI
+1. Đơn vị cơ bản của sự sống là gì?
+A. Tế bào
+B. Lá
+C. Cơ quan
+D. Bộ xương
+2. 0,02 mm bằng bao nhiêu micrômét?
+A. 2
+B. 200
+C. 20
+D. 2 000
+3. Đặc điểm nào giúp tế bào thần kinh liên hệ với nhiều tế bào khác?
+A. Không có nhánh
+B. Có nhiều nhánh
+C. Có vỏ đá vôi
+D. Có hình khối vuông đều
+4. Để quan sát rõ từng tế bào biểu bì hành, nên dùng gì?
+A. Thước kẻ
+B. Ống nhòm
+C. Mắt thường
+D. Kính hiển vi quang học
+5. Xếp 100 tế bào, mỗi tế bào dài 10 µm, thành một hàng. Hàng dài bao nhiêu?
+A. 0,1 mm
+B. 1 mm
+C. 10 mm
+D. 100 mm
+6. Sinh vật nào sau đây là sinh vật đa bào?
+A. Trùng giày
+B. Amip
+C. Cây phượng
+D. Trùng roi
+
+### khtn-6-1-lesson-21 (Khoa học tự nhiên 6: Thực hành: Quan sát và phân biệt một số loại tế bào)
+## Mục tiêu
+- Quan sát được tế bào biểu bì hành và hồng cầu người trên tiêu bản.
+- Vẽ và ghi chú những đặc điểm nhìn thấy để phân biệt hai loại tế bào.
+
+## Kiến thức cần nhớ
+Một mảnh hành nhìn bằng mắt thường có vẻ liền khối. Qua kính hiển vi, lớp biểu bì mỏng hiện ra thành nhiều ô nằm sát nhau. Đường bao quanh từng ô là dấu hiệu quan trọng để xác định đâu là một tế bào.
+
+Trong giờ thực hành, dùng tiêu bản biểu bì hành và tiêu bản máu người đã chuẩn bị sẵn của nhà trường. Không tự lấy mẫu máu. Đặt tiêu bản lên bàn kính, cố định và đưa vùng có mẫu vào giữa vùng sáng. Bắt đầu với vật kính có độ phóng đại nhỏ để tìm vùng quan sát rõ.
+
+Sau khi chỉnh nét, đưa nhóm tế bào cần xem vào giữa trường nhìn. Khi chuyển sang vật kính lớn hơn, chỉ chỉnh nhẹ bằng ốc vi cấp. Chọn vùng mẫu mỏng, ít chồng lớp. Nếu các đường viền chồng chéo, hãy thử di chuyển sang vùng bên cạnh trước khi kết luận về hình dạng.
+
+Tế bào biểu bì vảy hành thường dài, có góc cạnh và xếp sát nhau. Hồng cầu người trưởng thành có dạng đĩa lõm hai mặt, nhìn từ trên thường thấy hình tròn với vùng giữa nhạt hơn. Hãy vẽ vài tế bào tiêu biểu, ghi tên mẫu, độ phóng đại và các phần quan sát được.
+
+**Quan sát tế bào lớn bằng mắt thường và kính lúp.** Một số tế bào đủ lớn để thấy khi không có kính hiển vi.
+- Trứng cá là một tế bào rất lớn (đường kính vài milimét), nhìn thấy rõ hình cầu.
+- Tép bưởi gồm nhiều tế bào dài chứa nước quả, xếp sát nhau.
+- Cà chua chín: dùng dao cạo nhẹ lấy ít thịt quả đặt lên đĩa, thấy những hạt nhỏ li ti, đó là các tế bào thịt quả.
+
+**Dùng kính lúp.** Kính lúp có độ phóng đại nhỏ (thường vài lần). Cầm kính sát mắt, đưa mẫu lại gần hoặc ra xa đến khi ảnh rõ nét. Ghi độ phóng đại ghi trên kính.
+
+**Các bước thực hành.** (1) Lấy mẫu sạch, sắp xếp lên đĩa; (2) quan sát bằng mắt, vẽ và mô tả hình dạng, màu sắc; (3) quan sát bằng kính lúp, so sánh với bước (2); (4) quan sát tế bào nhỏ dưới kính hiển vi như biểu bì hành; (5) vẽ, ghi chú, rửa tay sau khi làm.
+
+## Ví dụ
+**Ví dụ 1.** Thị kính ghi 10×, vật kính ghi 40×. Hình vẽ cần ghi độ phóng đại nào? Bước 1. Đọc cả hai số trên kính tại thời điểm quan sát. Bước 2. Nhân $10\times40=400$. Ghi độ phóng đại 400 lần bên dưới hình.
+
+**Ví dụ 2.** Mẫu A có các ô dài xếp như hàng gạch. Mẫu B có nhiều đĩa nhỏ, giữa nhạt màu. Nhận diện hai mẫu trên. Bước 1. So đường bao và cách sắp xếp của các tế bào. Bước 2. A phù hợp với biểu bì hành, B phù hợp với hồng cầu người.
+
+**Ví dụ 3.** Quan sát tép bưởi bằng mắt thường và kính lúp.
+
+Bước 1: Bóc một tép bưởi, đặt lên đĩa trắng; mắt thường thấy tép dài, mọng nước. Bước 2: Dùng kim nhỏ tách nhẹ lớp ngoài, đưa kính lúp lại gần. Bước 3: Thấy nhiều túi nhỏ dài hình thoi xếp sát nhau, mỗi túi là một tế bào chứa dịch quả. Bước 4: Vẽ hình và ghi: "tế bào dài, xếp sát, chứa nước".
+
+**Ví dụ 4.** Kính lúp phóng đại 5 lần. Một tế bào rộng 2 mm trông rộng bao nhiêu? Bước 1: $2\cdot5=10$ mm. Bước 2: Chỉ ảnh to lên, kích thước thật vẫn là 2 mm.
+
+## Dễ nhầm
+- Vùng giữa nhạt màu của hồng cầu không phải lỗ thủng.
+- Nếu chưa thấy rõ nhân tế bào hành, ghi nhận điều đó thay vì vẽ thêm theo trí nhớ.
+
+## Tóm tắt
+- Tìm mẫu ở độ phóng đại nhỏ trước.
+- So sánh hình dạng và cách sắp xếp.
+- Vẽ trung thực và ghi độ phóng đại.
+
+CÂU HỎI
+1. Muốn tìm vùng có mẫu lúc mới đặt tiêu bản, nên chọn gì?
+A. Vật kính nhỏ nhất về độ phóng đại
+B. Vật kính phóng đại lớn nhất
+C. Tháo thị kính
+D. Tắt đèn kính
+2. Dấu hiệu nào phù hợp nhất với biểu bì vảy hành?
+A. Các đĩa tròn rời nhau
+B. Những sợi dài phân nhánh
+C. Nhiều ô dài có góc cạnh xếp sát nhau
+D. Một khối không có ranh giới
+3. Hồng cầu người trưởng thành có dạng nào?
+A. Hình hộp
+B. Đĩa lõm hai mặt
+C. Hình sao nhiều nhánh
+D. Hình sợi
+4. Thị kính 10× và vật kính 10× cho độ phóng đại bao nhiêu lần?
+A. 10
+B. 20
+C. 40
+D. 100
+5. Tế bào nào sau đây có thể nhìn thấy bằng mắt thường?
+A. Tế bào biểu bì vảy hành
+B. Hồng cầu người
+C. Tế bào vi khuẩn
+D. Trứng cá
+6. Khi dùng kính lúp, cách làm nào đúng?
+A. Để kính xa mắt, mẫu để sát mắt
+B. Cầm kính sát mắt rồi đưa mẫu lại gần hoặc ra xa đến khi rõ nét
+C. Dùng kính để nhìn mặt trời
+D. Nhìn qua kính bằng một mắt khi nhắm mắt
+
+### khtn-6-2-lesson-28 (Khoa học tự nhiên 6: Thực hành: Làm sữa chua và quan sát vi khuẩn)
+## Mục tiêu
+- Giải thích vai trò của vi khuẩn lactic trong quá trình tạo sữa chua.
+- So sánh hình ảnh sữa trước và sau lên men, mô tả vi khuẩn từ ảnh hiển vi có sẵn.
+
+## Kiến thức cần nhớ
+Vì sao sữa tươi có thể rót thành dòng, còn sữa chua đặc có thể giữ lại vết lõm của chiếc thìa? Để trả lời, em cần kết hợp hai nguồn thông tin. Hình ảnh sản phẩm cho biết trạng thái của sữa. Sơ đồ lên men giúp giải thích biến đổi diễn ra trong sữa.
+
+Sữa có chứa một loại đường gọi là lactose. Trong quá trình lên men sữa chua, vi khuẩn lactic chuyển hoá một phần đường này thành acid lactic. Lượng acid tăng khiến sữa có vị chua đặc trưng. Môi trường trở nên chua hơn cũng làm các protein trong sữa liên kết thành mạng giữ nước, góp phần tạo cấu trúc sánh đặc.
+
+Khi xem hình ảnh hai mẫu trước và sau lên men do giáo viên cung cấp, hãy lập bảng với các hàng màu sắc, độ lỏng hoặc đặc và thông tin về vị đã được ghi trong tài liệu. Đánh dấu đặc điểm nào em nhìn thấy trực tiếp, đặc điểm nào do tài liệu cho biết. Không dùng vị giác để kiểm tra mẫu thực hành.
+
+Trên ảnh hiển vi minh hoạ vi khuẩn lactic, tìm những đường bao rõ rồi mô tả từng tế bào. Có thể gặp dạng que hoặc dạng cầu xếp thành chuỗi. Không thể biết chính xác tên loài hay đánh giá chất lượng sản phẩm chỉ từ hình dạng ấy.
+
+**Giải thích thức ăn ôi thiu.** Thức ăn để lâu, nhất là nơi ấm và ẩm, có vi khuẩn và nấm mốc từ không khí, dụng cụ, tay bẩn rơi vào rồi sinh sôi nhanh. Chúng phân giải chất dinh dưỡng, làm thức ăn có mùi lạ, đổi màu, nhớt, và có thể tạo ra chất độc. Ăn thức ăn ôi thiu dễ đau bụng, nôn, tiêu chảy, thậm chí ngộ độc. Đun lại không chắc loại hết chất độc, nên không ăn. Cách phòng: nấu chín, đậy kín, bảo quản lạnh, ăn sớm, rửa tay và dụng cụ sạch.
+
+**Các bước làm sữa chua tại nhà.** (1) Chuẩn bị sữa đặc có đường, nước đun sôi để nguội bớt (còn ấm khoảng 40 °C), 1 hộp sữa chua làm giống (có vi khuẩn lactic). (2) Hoà sữa đặc với nước ấm, cho sữa chua giống vào, khuấy đều. (3) Chia vào hộp sạch đậy nắp, ủ ấm khoảng 6 đến 8 giờ. (4) Cho vào tủ lạnh. Nước quá nóng làm chết vi khuẩn lactic, quá lạnh thì lên men chậm.
+
+**Thực hành tiêu bản vi khuẩn từ sữa chua (có giáo viên hướng dẫn).** Dùng que sạch lấy một giọt sữa chua loãng đặt lên lam kính, dàn mỏng, để khô rồi cố định theo hướng dẫn. Nhỏ thuốc nhuộm (như xanh methylen) khoảng 1 phút, rửa nhẹ, thấm khô, đậy lá kính. Đặt lên kính hiển vi, tìm mẫu bằng vật kính nhỏ rồi tăng dần. Vẽ các tế bào thấy được (hình que hoặc hình cầu), ghi tên mẫu và độ phóng đại. Không nếm mẫu, rửa tay sau khi làm.
+
+## Ví dụ
+**Ví dụ 1.** Một nhóm ghi rằng nhìn ảnh thấy sữa có vị chua. Nên sửa báo cáo thế nào? Bước 1. Ảnh có thể cho thấy vết thìa và độ đặc tương đối, còn vị không thể nhìn thấy. Bước 2. Chuyển nhận xét về vị sang phần thông tin do giáo viên cung cấp. Giữ mô tả về hình dạng bề mặt ở phần quan sát.
+
+**Ví dụ 2.** Một ảnh cho thấy nhiều đoạn ngắn nằm cạnh các chuỗi hạt. Nên vẽ ra sao? Bước 1. Chọn vùng có ranh giới từng tế bào rõ. Bước 2. Vẽ riêng các dạng que ngắn và các tế bào hình cầu nối thành chuỗi, ghi đúng tên dạng hình.
+
+**Ví dụ 3.** Một bạn ủ sữa chua ở nhiệt độ rất cao rồi thấy sữa không đặc. Vì sao?
+
+Bước 1: Nhiệt độ quá cao làm vi khuẩn lactic giống bị chết. Bước 2: Không còn vi khuẩn chuyển lactose thành acid lactic nên sữa không chua và không đặc. Bước 3: Cần ủ ấm vừa phải khoảng 40 °C.
+
+## Dễ nhầm
+- Không đồng nhất mọi hiện tượng sữa bị chua với quá trình tạo sữa chua thực phẩm.
+- Màu trắng của sữa không cho biết hình dạng vi khuẩn.
+
+## Tóm tắt
+- Vi khuẩn lactic tham gia lên men.
+- Acid lactic góp phần tạo vị chua và làm thay đổi cấu trúc sữa.
+- Ghi riêng quan sát và giải thích.
+
+CÂU HỎI
+1. Đường nào trong sữa được nhắc tới trong bài?
+A. Lactose
+B. Tinh bột
+C. Cellulose
+D. Chất béo
+2. Chất nào góp phần chính tạo vị chua khi lên men sữa chua?
+A. Nước
+B. Muối ăn
+C. Acid lactic
+D. Oxygen
+3. Điều gì có thể nhận xét trực tiếp qua ảnh chiếc thìa để lại vết trên sữa chua?
+A. Tên loài vi khuẩn
+B. Sản phẩm có cấu trúc tương đối đặc
+C. Vị chua chính xác
+D. Số vi khuẩn trong hộp
+4. Nguồn nào phù hợp nhất để mô tả hình dạng từng vi khuẩn?
+A. Ảnh vỏ hộp
+B. Nhãn giá
+C. Ảnh chụp từ xa một cốc sữa
+D. Ảnh hiển vi đủ rõ
+5. Vì sao ủ sữa chua ở nhiệt độ quá cao thì sữa không đặc lại?
+A. Vi khuẩn lactic bị chết nên không lên men
+B. Sữa bay hơi hết
+C. Lactose biến thành nước
+D. Vi khuẩn lactic sinh sản quá nhanh
+6. Dấu hiệu nào cho thấy thức ăn có thể đã ôi thiu?
+A. Còn nóng hổi
+B. Có mùi lạ, nhớt, đổi màu
+C. Vừa nấu xong
+D. Được đậy kín trong tủ lạnh vài giờ
+
+### khtn-6-2-lesson-29 (Khoa học tự nhiên 6: Virus)
+## Mục tiêu
+- Mô tả hai thành phần cơ bản của virus.
+- Giải thích vì sao virus cần tế bào chủ để nhân lên và liên hệ với cách hạn chế lây truyền.
+
+## Kiến thức cần nhớ
+Khi phóng lớn hình một virus, em có thể thấy một khối gần hình cầu, một que dài hoặc một cấu trúc phức tạp trông giống chiếc tàu đổ bộ. Hình dạng đa dạng nhưng các virus đều có điểm chung là chưa có cấu tạo tế bào.
+
+Một virus có phần lõi chứa vật chất di truyền và lớp vỏ protein bao bọc, bảo vệ phần lõi. Một số virus còn có thêm vỏ ngoài. Những phần nhô ra trên bề mặt ở một số loại virus giúp chúng nhận biết và bám vào tế bào chủ phù hợp.
+
+Khác với một tế bào vi khuẩn, virus không tự thực hiện đầy đủ các hoạt động sống. Muốn tạo ra các virus mới, virus phải sử dụng bộ máy của tế bào sống thích hợp. Vì vậy, người ta gọi virus là dạng kí sinh nội bào bắt buộc. Phần lớn virus nhỏ hơn vi khuẩn và thường được nghiên cứu bằng kính hiển vi điện tử.
+
+Virus có thể gặp ở động vật, thực vật và cả vi khuẩn. Một số gây bệnh như cúm ở người hoặc bệnh khảm lá ở cây. Nghiên cứu virus còn giúp con người phát triển vaccine. Để hạn chế lây lan, cần chú ý con đường truyền của từng bệnh.
+
+**Một số bệnh do virus và vi khuẩn.**
+- **Do virus:** cúm, sởi, COVID-19 lây chủ yếu qua giọt bắn khi ho, hắt hơi, nói chuyện gần; bệnh dại do virus dại lây qua nước bọt khi bị động vật bị dại (chó, mèo) cắn hoặc liếm vào vết thương.
+- **Do vi khuẩn:** lao phổi lây qua không khí khi người bệnh ho; tả lây qua nước uống và thức ăn nhiễm vi khuẩn, gây tiêu chảy mất nước nhanh.
+
+**Cách phòng chống.**
+- Tiêm vaccine đầy đủ (vaccine sởi, cúm, phòng lao...), vaccine giúp cơ thể sẵn sàng chống lại tác nhân.
+- Vệ sinh cá nhân: rửa tay bằng xà phòng, ăn chín uống sôi, dùng nước sạch, đeo khẩu trang nơi đông người khi có dịch.
+- Cách ly người mắc bệnh truyền nhiễm, khử khuẩn đồ dùng, giữ nhà thông thoáng.
+- Với bệnh dại: không trêu chó mèo lạ, tiêm phòng cho vật nuôi; nếu bị cắn, rửa vết thương bằng nước xà phòng ngay và đến cơ sở y tế tiêm vaccine dại.
+- Kháng sinh chỉ tác dụng với vi khuẩn, không dùng để chữa bệnh do virus.
+
+## Ví dụ
+**Ví dụ 1.** Một sơ đồ chỉ có lõi vật chất di truyền và vỏ protein, không có tế bào chất. Mẫu phù hợp với virus hay vi khuẩn? Bước 1. Đối chiếu với tế bào vi khuẩn vốn phải có tế bào chất. Bước 2. Cấu trúc lõi và vỏ, không có cấu tạo tế bào, phù hợp với virus.
+
+**Ví dụ 2.** Vì sao cần che miệng và mũi bằng khuỷu tay khi hắt hơi ở lớp? Bước 1. Khi hắt hơi, các hạt dịch hô hấp có thể phát tán ra xung quanh. Bước 2. Che bằng khuỷu tay giúp giảm phát tán hạt dịch và hạn chế làm bẩn bàn tay thường chạm đồ dùng chung.
+
+**Ví dụ 3.** Phân loại và chọn biện pháp phòng: tả, sởi, lao phổi, dại.
+
+Bước 1: Tả và lao phổi do vi khuẩn; sởi và dại do virus. Bước 2: Tả lây qua ăn uống, nên ăn chín uống sôi, rửa tay, dùng nước sạch. Bước 3: Sởi và lao phòng bằng vaccine, giữ thông thoáng, cách ly người bệnh. Bước 4: Dại: rửa vết thương bằng xà phòng và đi tiêm vaccine ngay sau khi bị cắn.
+
+## Dễ nhầm
+- Lõi mang vật chất di truyền của virus không phải nhân tế bào.
+- Vỏ ngoài chỉ có ở một số virus, còn vỏ protein là thành phần cơ bản.
+
+## Tóm tắt
+- Virus chưa có cấu tạo tế bào.
+- Lõi chứa vật chất di truyền, vỏ protein bảo vệ lõi.
+- Virus chỉ nhân lên trong tế bào chủ phù hợp.
+
+CÂU HỎI
+1. Thành phần nào bao bọc và bảo vệ lõi virus?
+A. Tế bào chất
+B. Lục lạp
+C. Không bào
+D. Vỏ protein
+2. Virus cần điều kiện nào để nhân lên?
+A. Tế bào chủ sống phù hợp
+B. Chỉ có nước sạch
+C. Chỉ có ánh sáng
+D. Một mặt kính trống
+3. Đặc điểm nào có ở vi khuẩn nhưng không có ở virus?
+A. Có vật chất di truyền
+B. Có cấu tạo tế bào
+C. Có kích thước nhỏ
+D. Có thể liên quan đến bệnh
+4. Nhận định nào đúng về hình dạng virus?
+A. Luôn hình cầu
+B. Luôn hình que
+C. Có nhiều hình dạng
+D. Luôn giống một tế bào thực vật
+5. Bệnh nào sau đây do vi khuẩn gây ra?
+A. Bệnh tả
+B. Bệnh sởi
+C. Bệnh cúm
+D. Bệnh dại
+6. Sau khi bị chó cắn, việc cần làm trước tiên là gì?
+A. Bôi lá cây lên vết thương
+B. Rửa vết thương bằng nước xà phòng và đến cơ sở y tế tiêm phòng
+C. Không làm gì vì vết thương nhỏ
+D. Uống kháng sinh rồi thôi
+
+### khtn-6-2-lesson-30 (Khoa học tự nhiên 6: Nguyên sinh vật)
+## Mục tiêu
+- Nêu đặc điểm chung và môi trường sống của nguyên sinh vật.
+- Phân biệt một số đại diện qua hình dạng, cách di chuyển và vai trò.
+
+## Kiến thức cần nhớ
+Trong một giọt nước, có sinh vật bơi nhanh với hình dáng khá ổn định, có sinh vật lại luôn thay đổi đường viền cơ thể. Nhiều sinh vật như vậy thuộc giới Nguyên sinh trong hệ thống năm giới. Phần lớn nguyên sinh vật là cơ thể đơn bào nhân thực, nghĩa là tế bào có nhân được màng nhân bao bọc.
+
+Nguyên sinh vật thường sống trong nước ngọt, nước mặn hoặc môi trường ẩm. Một số sống kí sinh trong cơ thể sinh vật khác. Môi trường sống cho ta gợi ý đầu tiên nhưng chưa đủ để xác định một sinh vật thuộc nhóm nào.
+
+Trùng biến hình tạo chân giả bằng cách đưa một phần tế bào chất nhô ra. Chân giả giúp nó di chuyển và bao lấy thức ăn. Trùng giày có nhiều lông bơi ngắn quanh cơ thể. Trùng roi xanh di chuyển nhờ roi và có lục lạp nên có thể quang hợp khi có ánh sáng thích hợp.
+
+Nhiều tảo đơn bào quang hợp, góp phần cung cấp oxygen và thức ăn cho sinh vật dưới nước. Một số nguyên sinh vật gây bệnh. Trùng sốt rét có thể được truyền qua muỗi Anopheles cái mang mầm bệnh. Trùng kiết lị có thể theo thức ăn, nước uống nhiễm bẩn vào cơ thể.
+
+**Triệu chứng và đường lây.** Sốt rét do trùng sốt rét gây ra, truyền qua vết đốt của muỗi Anopheles cái mang mầm bệnh; người bệnh sốt cao, rét run, đổ mồ hôi. Kiết lị do trùng kiết lị (một loại amip) theo thức ăn, nước uống nhiễm bẩn vào ruột; người bệnh đau bụng, đi ngoài phân có nhầy và máu.
+
+**Cách phòng chống sốt rét.** Diệt muỗi và bọ gậy; lấp vũng nước đọng, dọn dẹp bụi rậm quanh nhà; ngủ màn (nhất là màn tẩm hoá chất); mặc quần áo dài, dùng thuốc xua muỗi; khi đến vùng có sốt rét thì dùng thuốc phòng theo chỉ dẫn y tế; sốt cần đến cơ sở y tế xét nghiệm và điều trị.
+
+**Cách phòng chống kiết lị.** Ăn chín, uống nước đã đun sôi; rửa rau quả kĩ; rửa tay bằng xà phòng trước khi ăn và sau khi đi vệ sinh; xử lí phân hợp vệ sinh, giữ nguồn nước sạch; che đậy thức ăn, diệt ruồi nhặng.
+
+## Ví dụ
+**Ví dụ 1.** Một cá thể trong phim liên tục đổi hình và đưa phần cơ thể nhô ra bao lấy hạt thức ăn. Đó có thể là gì? Bước 1. Nhận ra phần nhô ra tạm thời là chân giả. Bước 2. Đối chiếu ba đại diện đã học, dấu hiệu ấy phù hợp nhất với trùng biến hình.
+
+**Ví dụ 2.** Vì sao ngủ màn và dùng nước sạch lại giúp phòng những bệnh khác nhau? Bước 1. Xác định đường truyền của trùng sốt rét là qua muỗi mang mầm bệnh, còn trùng kiết lị có thể qua đường ăn uống. Bước 2. Màn giúp ngăn muỗi đốt, nước sạch giúp hạn chế tiếp xúc mầm bệnh trong nước.
+
+**Ví dụ 3.** Một xóm có nhiều ao tù, bụi rậm, gần đây nhiều người sốt rét. Nên làm gì?
+
+Bước 1: Xác định muỗi sinh sản ở nơi nước đọng, bụi rậm. Bước 2: Lấp vũng nước đọng, phát quang bụi rậm, thả cá diệt bọ gậy. Bước 3: Mỗi nhà ngủ màn, dùng thuốc xua muỗi. Bước 4: Ai sốt thì đến cơ sở y tế để xét nghiệm, điều trị kịp thời.
+
+## Dễ nhầm
+- Vi khuẩn và trùng giày đều đơn bào nhưng chỉ trùng giày có nhân được màng bao bọc.
+- Muỗi là vật truyền trùng sốt rét, còn tác nhân gây bệnh là trùng sốt rét.
+
+## Tóm tắt
+- Phần lớn nguyên sinh vật là sinh vật đơn bào nhân thực.
+- Chân giả, lông bơi và roi giúp nhận diện một số đại diện.
+- Nguyên sinh vật có cả vai trò có ích và tác hại.
+
+CÂU HỎI
+1. Trùng giày di chuyển chủ yếu nhờ gì?
+A. Chân giả
+B. Lông bơi
+C. Vây
+D. Cánh
+2. Loài nào tạo chân giả để bao lấy thức ăn?
+A. Trùng biến hình
+B. Trùng giày
+C. Cá chép
+D. Trùng roi xanh
+3. Đặc điểm nào giúp trùng roi xanh quang hợp?
+A. Có roi
+B. Có chân giả
+C. Có lục lạp
+D. Có lông bơi
+4. Đâu là vai trò có ích của nhiều tảo đơn bào?
+A. Làm mất mọi khí hoà tan
+B. Truyền bệnh sốt rét
+C. Ngăn mọi sinh vật khác lớn lên
+D. Cung cấp thức ăn cho sinh vật dưới nước
+5. Biện pháp nào giúp phòng bệnh sốt rét?
+A. Uống nước lã
+B. Ăn rau sống không rửa
+C. Ngủ màn và lấp các vũng nước đọng
+D. Dùng chung khăn mặt
+6. Biện pháp nào giúp phòng bệnh kiết lị?
+A. Ăn chín, uống nước đun sôi, rửa tay bằng xà phòng
+B. Ngủ màn
+C. Mặc quần áo dài
+D. Đeo khẩu trang khi ngủ
+
+### khtn-6-2-lesson-32 (Khoa học tự nhiên 6: Nấm)
+## Mục tiêu
+- Nhận biết đặc điểm của nấm và phân biệt nấm đơn bào với nấm đa bào.
+- Liên hệ cách dinh dưỡng của nấm với vai trò phân giải và hiện tượng hư hỏng thực phẩm.
+
+## Kiến thức cần nhớ
+Sau những ngày mưa, có thể thấy nhiều tai nấm mọc trên thân cây mục. Phần nhô lên dễ thấy thường là cơ quan sinh sản của nấm lớn. Bên trong gỗ còn có các sợi nấm nhỏ phân nhánh, đan xen thành hệ sợi. Vì thế, nhìn thấy một mũ nấm chưa có nghĩa là đã thấy toàn bộ cơ thể nấm.
+
+Nấm là sinh vật nhân thực. Nấm men thường có cơ thể chỉ gồm một tế bào. Nấm mốc và nhiều nấm có mũ là nấm đa bào. Nhiều loại nấm sinh sản bằng bào tử. Tuỳ cấu trúc tạo bào tử, có thể gặp các nhóm như nấm túi và nấm đảm.
+
+Nấm không có diệp lục để quang hợp như cây xanh. Chúng lấy chất dinh dưỡng từ các nguồn hữu cơ có sẵn. Nhiều nấm phân giải lá rụng và gỗ mục. Một số sống cộng sinh với rễ cây, số khác kí sinh gây bệnh ở sinh vật.
+
+Con người dùng một số nấm làm thực phẩm và dùng nấm men trong sản xuất bánh mì. Mặt khác, nấm mốc có thể làm hỏng đồ ăn hoặc đồ dùng ở nơi ẩm. Giữ đồ dùng sạch, khô, thông thoáng giúp hạn chế nấm mốc. Không tự hái nấm lạ để ăn vì màu sắc và hình dạng bên ngoài không đủ xác định nấm an toàn.
+
+**Vai trò của nấm.** Trong tự nhiên, nấm cùng vi khuẩn phân giải xác sinh vật, trả chất khoáng cho đất. Trong đời sống: nấm men dùng làm bánh mì, nấu rượu, bia, sản xuất thực phẩm lên men; nhiều nấm ăn như nấm rơm, nấm sò, nấm hương, mộc nhĩ, nấm kim châm giàu dinh dưỡng; nấm linh chi được dùng làm thuốc theo chỉ dẫn của người có chuyên môn; nấm mốc dùng sản xuất tương, một số chất kháng sinh.
+
+**Một số bệnh do nấm.** Ở người: nấm da, hắc lào gây ngứa, ban đỏ hình vòng; nấm miệng (tưa) tạo mảng trắng trong miệng; nấm móng. Ở cây: bệnh đạo ôn trên lúa, mốc sương, bệnh gỉ sắt do nấm gây ra. Cách phòng: giữ da khô, sạch, không dùng chung khăn, quần áo; phơi đồ khô; chữa sớm theo chỉ dẫn y tế; ở cây, chọn giống tốt, vệ sinh đồng ruộng, dùng thuốc đúng hướng dẫn.
+
+**Trồng nấm (nấm rơm, nấm sò).** (1) Chuẩn bị nguyên liệu như rơm rạ, mùn cưa; (2) xử lí để diệt tạp (ngâm vôi, hấp); (3) trộn, đóng bịch hoặc xếp luống, cấy giống; (4) ủ nơi tối, ẩm, thoáng, giữ nhiệt độ ổn định; (5) tưới ẩm nhẹ, theo dõi, thu hoạch khi mũ nấm đạt kích thước.
+
+**Nấm ăn được, nấm độc.** Không thể phân biệt chắc chắn chỉ bằng màu sắc, mùi hay mẹo dân gian. Chỉ ăn nấm trồng hoặc đã được người có chuyên môn xác định. Nếu nghi ngộ độc (đau bụng, nôn, chóng mặt sau khi ăn nấm), đưa người bệnh đến cơ sở y tế ngay, mang theo mẫu nấm còn lại; không tự điều trị bằng mẹo.
+
+## Ví dụ
+**Ví dụ 1.** Vì sao nấm mọc trên khúc gỗ mục vẫn phát triển dù chỗ đó ít ánh sáng? Bước 1. Xác định nguồn thức ăn là chất hữu cơ có trong gỗ. Bước 2. Nấm hấp thụ chất dinh dưỡng từ nguồn này nên không cần quang hợp để tự tạo thức ăn.
+
+**Ví dụ 2.** Hai mẫu ảnh cho thấy các tế bào hình bầu dục riêng lẻ và một mạng sợi phân nhánh. Mẫu nào giống nấm men hơn? Bước 1. Nấm men thường tồn tại ở dạng đơn bào. Bước 2. Mẫu tế bào riêng lẻ phù hợp hơn với nấm men, còn mạng sợi gợi ý nấm dạng sợi.
+
+**Ví dụ 3.** Một gia đình hái nấm lạ mọc sau mưa để nấu canh, cho là "ăn được" vì trông giống nấm rơm. Nhận xét.
+
+Bước 1: Nhận ra hình dáng giống nhau chưa đủ để kết luận vì nhiều nấm độc giống nấm ăn. Bước 2: Chỉ ăn nấm đã được xác định hoặc nấm trồng. Bước 3: Nếu đã ăn và có triệu chứng, đưa ngay đến cơ sở y tế, mang theo mẫu nấm.
+
+## Dễ nhầm
+- Nấm mọc cố định nhưng thuộc giới riêng với thực vật.
+- Nấm không có màu sặc sỡ vẫn có thể chứa độc tố.
+
+## Tóm tắt
+- Nấm có tế bào nhân thực.
+- Có nấm đơn bào và đa bào.
+- Nấm sử dụng chất hữu cơ có sẵn và góp phần phân giải.
+
+CÂU HỎI
+1. Đại diện nào thường có cơ thể đơn bào?
+A. Nấm rơm
+B. Nấm men
+C. Nấm hương
+D. Nấm sò
+2. Nấm lấy chất dinh dưỡng từ đâu khi sống trên gỗ mục?
+A. Chỉ từ ánh sáng
+B. Từ cát vô cơ
+C. Từ chất hữu cơ trong gỗ
+D. Chỉ từ oxygen
+3. Phần nào của nấm lớn thường nằm trong gỗ mục?
+A. Hệ sợi nấm
+B. Lá thật
+C. Rễ chính
+D. Hoa
+4. Gặp nấm lạ gần trường, em nên làm gì?
+A. Nếm thử
+B. Hái về nấu
+C. Dựa vào màu để chọn ăn
+D. Quan sát từ xa, không tự hái ăn
+5. Nấm nào được dùng trong làm bánh mì và nấu rượu?
+A. Nấm men
+B. Nấm rơm
+C. Mộc nhĩ
+D. Nấm linh chi
+6. Một người sau khi ăn nấm hái lạ bị đau bụng, nôn mửa. Cần làm gì?
+A. Tự uống thuốc theo mẹo
+B. Đưa đến cơ sở y tế ngay và mang theo mẫu nấm
+C. Cho ngủ cho đỡ
+D. Ăn thêm để hết khó chịu
+
+### khtn-6-2-lesson-34 (Khoa học tự nhiên 6: Thực vật)
+## Mục tiêu
+- Phân biệt rêu, dương xỉ, thực vật hạt trần và thực vật hạt kín.
+- Giải thích vai trò của thực vật với môi trường và đời sống.
+
+## Kiến thức cần nhớ
+Một đám rêu nhỏ trên đá, bụi dương xỉ dưới bóng cây và cây xoài trong vườn đều thuộc giới Thực vật. Phần lớn thực vật có diệp lục và quang hợp, tạo chất hữu cơ từ nước và carbon dioxide nhờ năng lượng ánh sáng. Để phân nhóm, cần xét thêm cấu tạo và cách sinh sản.
+
+Rêu thường sống ở nơi ẩm, kích thước nhỏ, chưa có mạch dẫn thực sự và có rễ giả. Dương xỉ có mạch dẫn, rễ, thân, lá thật. Lá non của nhiều dương xỉ cuộn ở đầu. Cả rêu và dương xỉ đều sinh sản bằng bào tử, không tạo hạt.
+
+Ở nhóm Hạt trần như thông, hạt nằm lộ trên các lá noãn của nón cái đã phát triển thành vảy mang hạt. Cây không tạo quả thật. Ở nhóm Hạt kín như đậu, xoài và lúa, cây có hoa và hạt được bao bọc trong quả. Quả có thể khô hoặc mọng, to hoặc rất nhỏ.
+
+Thực vật cung cấp thức ăn, oxygen và nơi ở cho nhiều sinh vật. Tán cây làm giảm tác động trực tiếp của hạt mưa xuống đất, rễ góp phần giữ đất. Con người còn dùng thực vật làm nguyên liệu sản xuất giấy, vải, đồ gỗ và nhiều sản phẩm khác.
+
+**Vai trò thêm của thực vật.**
+- **Làm đồ dùng và nguyên liệu:** gỗ, tre, nứa, mây làm nhà, bàn ghế, đồ thủ công; bông, đay làm vải; cây lấy sợi, lấy giấy.
+- **Làm thuốc:** nhiều cây như gừng, nghệ, tía tô, sả, hoa cúc, lá lốt được dùng làm thuốc hoặc hỗ trợ chữa bệnh theo chỉ dẫn của người có chuyên môn.
+- **Bảo vệ môi trường:** cây xanh đô thị hấp thụ carbon dioxide, giảm bụi, cho bóng mát và làm dịu nhiệt độ. Trồng rừng, nhất là rừng đầu nguồn, giữ nước, giữ đất, chống xói mòn và giảm lũ quét. Rừng ngập mặn ven biển chắn sóng, giảm tác hại của bão và là nơi trú ẩn của nhiều loài thuỷ sản.
+
+## Ví dụ
+**Ví dụ 1.** Một cây có mạch dẫn, dưới lá có nhiều ổ túi bào tử và không tạo hạt. Cây thuộc nhóm nào trong bốn nhóm đã học? Bước 1. Có mạch dẫn nên loại rêu. Sinh sản bằng bào tử nên loại hai nhóm cây có hạt. Bước 2. Các dấu hiệu còn lại phù hợp với dương xỉ.
+
+**Ví dụ 2.** Vì sao đậu có quả khô vẫn được xếp vào nhóm Hạt kín? Bước 1. Tách hai mảnh vỏ của một quả đậu đã già để xác định vị trí hạt. Bước 2. Trước khi quả mở, hạt được vỏ quả bao bọc. Đó là dấu hiệu của Hạt kín.
+
+**Ví dụ 3.** Vì sao nên trồng cây xanh ven đường phố và trồng rừng đầu nguồn?
+
+Bước 1: Ven đường phố, tán cây che nắng, hấp thụ bụi và khí, làm không khí mát hơn. Bước 2: Ở đầu nguồn, rễ cây giữ đất, tán cây làm giảm sức mưa, nước thấm vào đất từ từ, giảm lũ quét. Bước 3: Cả hai đều bảo vệ môi trường và đời sống con người.
+
+## Dễ nhầm
+- Nón thông thường được gọi là quả thông nhưng không phải quả thật.
+- Cây chưa ra hoa ở thời điểm quan sát vẫn có thể thuộc nhóm Hạt kín.
+
+## Tóm tắt
+- Rêu chưa có mạch dẫn thực sự.
+- Dương xỉ có mạch dẫn và sinh sản bằng bào tử.
+- Vị trí của hạt giúp phân biệt Hạt trần với Hạt kín.
+
+CÂU HỎI
+1. Nhóm nào chưa có mạch dẫn thực sự?
+A. Hạt kín
+B. Rêu
+C. Dương xỉ
+D. Hạt trần
+2. Đặc điểm nào chung cho rêu và dương xỉ?
+A. Có quả
+B. Có hoa
+C. Có nón
+D. Sinh sản bằng bào tử
+3. Cây nào thuộc nhóm Hạt trần?
+A. Thông
+B. Xoài
+C. Lúa
+D. Đậu xanh
+4. Rễ cây góp phần hạn chế xói mòn bằng cách nào?
+A. Tạo thêm mưa
+B. Làm đất trôi nhanh
+C. Bám và giữ các phần đất lại
+D. Ngăn mọi nước thấm xuống đất
+5. Rừng phòng hộ đầu nguồn có tác dụng chính nào?
+A. Làm tăng ô nhiễm nước
+B. Làm nước chảy xiết hơn
+C. Giữ đất, hạn chế xói mòn và giảm lũ quét
+D. Làm giảm lượng mưa
+6. Cây xanh trồng ở đô thị mang lại lợi ích nào?
+A. Làm tăng bụi
+B. Cho bóng mát, hấp thụ bụi và làm dịu nhiệt độ
+C. Làm nóng không khí
+D. Làm mất oxygen
+
+### khtn-6-2-lesson-38 (Khoa học tự nhiên 6: Đa dạng sinh học)
+## Mục tiêu
+- Mô tả đa dạng sinh học qua số loài, số cá thể của từng loài và môi trường sống.
+- Giải thích tác dụng của một số biện pháp bảo vệ đa dạng sinh học.
+
+## Kiến thức cần nhớ
+Trong vườn trường có thể có hàng trăm cây cỏ cùng loài và chỉ vài cây thuộc những loài khác. Đếm tất cả cây cho biết số cá thể. Muốn tìm hiểu sự đa dạng, em còn cần biết chúng thuộc bao nhiêu loài, mỗi loài có bao nhiêu cá thể và chúng sống ở đâu.
+
+Đa dạng sinh học biểu hiện qua sự phong phú về loài, số lượng cá thể trong loài và sự đa dạng của môi trường sống. Điều kiện ánh sáng, nhiệt độ, nước và nguồn thức ăn khác nhau tạo cơ hội sống cho những nhóm sinh vật khác nhau. Rừng mưa nhiệt đới thường có nhiều loài hơn vùng băng giá.
+
+Các loài có quan hệ với nhau. Cây cung cấp thức ăn và chỗ trú cho động vật. Nhiều loài côn trùng chuyển phấn giữa các hoa. Nấm và vi khuẩn phân giải xác sinh vật. Khi một nhóm suy giảm, nhiều nhóm khác cũng có thể bị ảnh hưởng. Đa dạng sinh học còn cung cấp cho con người thực phẩm, nguyên liệu và nguồn dược liệu.
+
+Phá rừng, khai thác quá mức và ô nhiễm có thể làm mất nơi sống hoặc giảm số cá thể. Bảo vệ rừng, phục hồi thảm thực vật bản địa và không mua bán động vật hoang dã trái phép giúp giảm các sức ép này.
+
+**Nguy cơ tuyệt chủng và Sách đỏ.** Một loài tuyệt chủng khi không còn cá thể nào sống sót. Loài có nguy cơ tuyệt chủng khi số cá thể giảm mạnh hoặc nơi sống bị thu hẹp. Sách đỏ là tài liệu liệt kê các loài sinh vật quý hiếm, có nguy cơ tuyệt chủng, nhằm cảnh báo và đề ra biện pháp bảo vệ. Ở Việt Nam, một số loài như voọc, tê tê, hổ được xem là nguy cấp; tê giác Java ở Việt Nam đã bị coi là tuyệt chủng.
+
+**Nơi bảo vệ.** Vườn quốc gia (như Cúc Phương, Cát Tiên) và khu bảo tồn thiên nhiên là những khu vực được bảo vệ để giữ nguyên hệ sinh thái, loài quý hiếm và phục vụ nghiên cứu, giáo dục.
+
+**Biện pháp cụ thể.** Bảo vệ nơi sống: giữ rừng, trồng rừng, bảo vệ vùng đất ngập nước. Hạn chế khai thác: cấm săn bắt, buôn bán, đánh bắt huỷ diệt. Nhân nuôi bảo tồn và thả về tự nhiên, lưu giữ nguồn gen. Giảm ô nhiễm; tuyên truyền, không mua, không dùng sản phẩm từ động vật hoang dã, tham gia trồng cây, nhặt rác.
+
+## Ví dụ
+**Ví dụ 1.** Hai ô khảo sát cùng diện tích đều có 30 cây. Ô A có 2 loài, ô B có 5 loài. Có thể kết luận gì? Bước 1. So sánh tổng số cá thể, hai ô bằng nhau. Bước 2. So sánh số loài, ô B ghi nhận nhiều hơn 3 loài. Kết luận này chỉ áp dụng cho các ô đã khảo sát.
+
+**Ví dụ 2.** Vì sao giữ một dải cây ven suối có thể giúp nhiều loài cùng lúc? Bước 1. Xác định cây vừa che bóng, giữ đất vừa tạo nơi trú ẩn. Bước 2. Giữ cây giúp bảo vệ cả nơi sống trên bờ và hạn chế đất bị cuốn xuống suối.
+
+**Ví dụ 3.** Một khu rừng bị chia cắt bởi con đường lớn, số cá thể một loài thú giảm dần. Vì sao nên bảo vệ?
+
+Bước 1: Nơi sống bị chia cắt khiến thú khó tìm thức ăn và gặp bạn tình. Bước 2: Số lượng giảm nhiều, loài có thể gần tuyệt chủng. Bước 3: Mất một loài làm ảnh hưởng đến chuỗi thức ăn. Bước 4: Cần giữ hành lang rừng, lập khu bảo tồn và cấm săn bắt.
+
+## Dễ nhầm
+- Nhiều cá thể chưa chắc có nhiều loài.
+- Không thấy một loài trong một buổi khảo sát chưa đủ kết luận loài đó đã biến mất.
+
+## Tóm tắt
+- Ghi cả số loài và số cá thể.
+- Các loài phụ thuộc lẫn nhau.
+- Bảo vệ nơi sống giúp duy trì đa dạng sinh học.
+
+CÂU HỎI
+1. Có 12 cá thể cùng một loài và 3 cá thể của một loài khác. Có bao nhiêu loài?
+A. 15
+B. 12
+C. 3
+D. 2
+2. Hoạt động nào bảo vệ đa dạng sinh học?
+A. Phục hồi rừng bản địa
+B. Lấp hết ao tự nhiên
+C. Xả rác xuống suối
+D. Phá tổ chim
+3. Khi số côn trùng thụ phấn giảm, quá trình nào có thể bị ảnh hưởng trực tiếp?
+A. Đá phong hoá
+B. Sự chuyển phấn giữa các hoa
+C. Nước biển bốc hơi
+D. Sự hình thành mây
+4. Để so sánh số loài cây trong hai vườn công bằng hơn, nên làm gì?
+A. Chỉ đếm cây cao nhất
+B. Khảo sát một vườn lâu gấp đôi
+C. Chọn diện tích và thời gian khảo sát tương đương
+D. Chỉ ghi loài thích nhất
+5. Sách đỏ là tài liệu gì?
+A. Công thức nấu ăn
+B. Danh sách các loài quý hiếm, có nguy cơ tuyệt chủng cần được bảo vệ
+C. Sách ghi giá thị trường
+D. Sách hướng dẫn trồng cây
+6. Việc làm nào giúp bảo vệ các loài động vật hoang dã nguy cấp?
+A. Mua đồ trang sức làm từ ngà, vảy
+B. Bẫy thú để nuôi làm cảnh
+C. Phá rừng lấy đất ở
+D. Không mua bán, không sử dụng sản phẩm từ động vật hoang dã
+
+### khtn-6-2-lesson-39 (Khoa học tự nhiên 6: Tìm hiểu sinh vật ngoài thiên nhiên)
+## Mục tiêu
+- Lập kế hoạch khảo sát sinh vật tại hai khu vực gần trường.
+- Tổng hợp số liệu, nhận xét sự khác biệt và nêu giới hạn của kết quả.
+
+## Kiến thức cần nhớ
+Một câu hỏi có thể kiểm tra ngay ở sân trường là dưới tán cây và trên bãi cỏ có nắng, nơi nào ghi nhận được nhiều loài thực vật hơn? Hãy xác định nhóm sinh vật cần quan sát trước khi ra ngoài. Nếu đếm cây ở nơi này nhưng đếm cả cây và động vật ở nơi kia, kết quả sẽ khó so sánh.
+
+Trong phạm vi giáo viên cho phép, chọn hai ô có diện tích bằng nhau. Dành thời gian tương đương cho mỗi ô, quan sát theo cùng một thứ tự từ mặt đất lên cao. Ghi ngày, giờ, thời tiết, độ che bóng và đặc điểm nền đất. Không tự ý bẻ cành, bắt con vật hay nếm quả lạ.
+
+Dùng sổ ghi chép, bút, kính lúp hoặc ống nhòm phù hợp với đối tượng. Với mẫu chưa rõ tên, đặt mã như C1 và vẽ đặc điểm lá, hoa hoặc quả. Khi gặp lại dạng tương tự, đối chiếu trước khi gán mã mới. Một mã tạm thời chưa chắc tương ứng chính xác với một loài.
+
+Sau buổi khảo sát, đối chiếu hình với tài liệu nhận diện, lập bảng số loài và số cá thể từng loài trong mỗi ô. Trình bày kết quả theo thứ tự câu hỏi, cách làm, số liệu, nhận xét và điều còn cần kiểm tra.
+
+**Chụp ảnh sinh vật để làm bộ sưu tập.**
+- **Chuẩn bị:** điện thoại hoặc máy ảnh, sổ ghi chép, bút. Chỉ chụp, không bẻ cành, hái hoa, bắt hay chọc phá động vật; giữ khoảng cách an toàn, tránh côn trùng cắn, vật nhọn.
+- **Cách chụp:** chụp nơi đủ sáng, giữ máy vững, lấy nét vào sinh vật. Mỗi sinh vật nên có một ảnh toàn cảnh (cho thấy nơi sống) và một ảnh cận cảnh (lá, hoa, quả hoặc đặc điểm cơ thể). Có thể đặt thước hoặc đồng xu cạnh để so kích thước.
+- **Ghi chú:** ghi ngày, giờ, địa điểm, mã hoặc tên (nếu biết), đặc điểm quan sát, môi trường sống. Đặt tên tệp có mã, ví dụ TV01-xoai-1.
+- **Sắp xếp thành bộ sưu tập:** chia thư mục theo nhóm: thực vật (rêu, dương xỉ, hạt trần, hạt kín), động vật (không xương sống, có xương sống), nấm và sinh vật khác. Mỗi ảnh kèm chú thích; làm mục lục hoặc album, ghi nguồn nếu dùng tư liệu tra cứu.
+
+## Ví dụ
+**Ví dụ 1.** Ô nắng ghi nhận cỏ A, cây B và cây C. Ô râm có cây B và cây D. Tổng cộng có bao nhiêu loài đã xác định? Bước 1. Gộp hai danh sách, đánh dấu cây B có mặt ở cả hai. Bước 2. Chỉ tính B một lần. Danh sách chung gồm A, B, C và D, có 4 loài.
+
+**Ví dụ 2.** Một nhóm quan sát 5 phút ở ô nắng và 20 phút ở ô râm. Nên sửa kế hoạch thế nào? Bước 1. Nhận ra thời gian dài hơn tạo thêm cơ hội phát hiện loài. Bước 2. Lặp lại với cùng thời lượng, cùng số người và cùng cách tìm ở hai ô.
+
+**Ví dụ 3.** Em chụp 4 ảnh: một đám rêu, một cây thông, một cây phượng, một bụi dương xỉ. Xếp vào thư mục.
+
+Bước 1: Rêu và dương xỉ sinh sản bằng bào tử, xếp vào nhóm thực vật không hạt (chia thành hai nhóm rêu và dương xỉ). Bước 2: Thông có hạt nằm trên vảy nón, xếp vào Hạt trần. Bước 3: Phượng có hoa, quả, xếp vào Hạt kín. Bước 4: Mỗi ảnh ghi chú ngày, nơi chụp, mã và đặc điểm.
+
+## Dễ nhầm
+- Một mối liên hệ giữa bóng râm và số loài chưa chứng minh bóng râm là nguyên nhân duy nhất.
+- Hai lá khác kích thước có thể cùng thuộc một loài.
+
+## Tóm tắt
+- Đặt câu hỏi cụ thể.
+- Giữ điều kiện khảo sát có thể so sánh.
+- Đối chiếu tên và nêu giới hạn kết luận.
+
+CÂU HỎI
+1. Yếu tố nào nên giữ giống nhau khi so sánh hai ô khảo sát?
+A. Mọi loài trong ô
+B. Diện tích ô
+C. Số cá thể thực tế
+D. Màu tất cả lá
+2. Gặp cây chưa biết tên, nên làm gì?
+A. Gán mã và ghi đặc điểm
+B. Đoán tên rồi ghi chắc chắn
+C. Nhổ cả cây
+D. Bỏ qua mọi cây lạ
+3. Hai ô lần lượt có 4 và 3 loài, trong đó 2 loài chung. Tổng cộng có bao nhiêu loài khác nhau?
+A. 7
+B. 9
+C. 5
+D. 2
+4. Kết luận nào phù hợp sau một buổi khảo sát?
+A. Đã tìm hết sinh vật trên thế giới
+B. Loài chưa thấy chắc chắn tuyệt chủng
+C. Mọi nơi có nắng đều giống nhau
+D. Trong thời gian khảo sát, ô A ghi nhận nhiều loài hơn ô B theo số liệu đã thu
+5. Khi làm bộ sưu tập ảnh sinh vật, cần ghi chú thông tin nào cho mỗi ảnh?
+A. Chỉ tên người chụp
+B. Chỉ màu của ảnh
+C. Ngày, nơi chụp, mã hoặc tên và đặc điểm quan sát
+D. Không cần ghi gì
+6. Ảnh cây thông nên xếp vào nhóm nào trong bộ sưu tập thực vật?
+A. Rêu
+B. Hạt trần
+C. Dương xỉ
+D. Hạt kín
+
+### khtn-6-2-lesson-41 (Khoa học tự nhiên 6: Biểu diễn lực)
+## Mục tiêu
+- Nêu được điểm đặt, phương, chiều và độ lớn của lực.
+- Vẽ và đọc mũi tên biểu diễn lực theo tỉ lệ xích cho trước.
+
+## Kiến thức cần nhớ
+Hai bạn cùng tác dụng lực lên một chiếc hộp. Một bạn đẩy ngang sang phải, bạn kia nhấc hộp lên. Dù hai lực có độ lớn bằng nhau, tác dụng của chúng vẫn có thể khác nhau. Muốn mô tả đầy đủ một lực, ta cần biết điểm đặt, phương, chiều và độ lớn.
+
+Điểm đặt là vị trí lực tác dụng lên vật đang xét. Phương có thể là nằm ngang, thẳng đứng hoặc nghiêng. Trên mỗi phương có hai chiều ngược nhau. Chẳng hạn, trên phương thẳng đứng, lực có thể hướng từ dưới lên hoặc từ trên xuống.
+
+Độ lớn cho biết lực mạnh hay yếu, đo bằng niutơn. Khi dùng lực kế lò xo, chọn giới hạn đo phù hợp, kiểm tra số 0 và đặt lực kế dọc theo phương lực cần đo. Chờ số chỉ ổn định rồi đọc theo độ chia của lực kế.
+
+Để biểu diễn lực trên giấy, chọn tỉ lệ xích thuận tiện. Vẽ mũi tên có gốc tại điểm đặt, thân nằm theo phương của lực và đầu nhọn chỉ chiều tác dụng. Chiều dài mũi tên biểu thị độ lớn theo tỉ lệ đã chọn. Ghi tỉ lệ cạnh hình để người khác đọc được.
+
+**Lực là gì?** Lực là tác dụng đẩy hoặc kéo của vật này lên vật khác. Lực có thể làm vật biến dạng hoặc làm biến đổi chuyển động (bắt đầu chuyển động, dừng lại, nhanh lên, chậm đi, đổi hướng). Lực tiếp xúc cần hai vật chạm nhau (đẩy xe, kéo dây); lực không tiếp xúc tác dụng từ xa (lực hút của nam châm, trọng lực).
+
+**Trọng lượng.** Trọng lực là lực hút của Trái Đất lên vật, có phương thẳng đứng, chiều hướng xuống. Độ lớn của trọng lực là trọng lượng; vật có khối lượng 1 kg có trọng lượng khoảng 10 N.
+
+**Hai lực cân bằng.** Hai lực cân bằng khi cùng tác dụng lên một vật, cùng phương, ngược chiều và có độ lớn bằng nhau. Vật đang đứng yên chịu tác dụng của hai lực cân bằng vẫn đứng yên.
+
+## Ví dụ
+**Ví dụ 1.** Tại điểm A, dây kéo hộp sang phải theo phương ngang với lực 6 N. Vẽ lực theo tỉ lệ 1 cm ứng với 2 N. Bước 1. Tính chiều dài cần vẽ là $6:2=3$ cm. Bước 2. Từ A vẽ mũi tên nằm ngang dài 3 cm, đầu nhọn ở bên phải. Ghi tên lực và tỉ lệ.
+
+**Ví dụ 2.** Mũi tên dài 2,5 cm từ điểm B hướng thẳng đứng xuống dưới. Mỗi xentimét ứng với 4 N. Đọc lực. Bước 1. Nhận ra điểm đặt B, phương thẳng đứng và chiều từ trên xuống. Bước 2. Tính độ lớn $2{,}5\times4=10$ N.
+
+**Ví dụ 3.** Vẽ trọng lực của vật khối lượng 2 kg, tỉ lệ 1 cm ứng với 5 N.
+
+Bước 1: Trọng lượng khoảng $2\cdot10=20$ N. Bước 2: Chiều dài mũi tên $20:5=4$ cm. Bước 3: Vẽ mũi tên thẳng đứng, gốc ở trọng tâm của vật, chiều hướng xuống, dài 4 cm.
+
+**Ví dụ 4.** Quyển sách 0,5 kg nằm yên trên bàn. Mặt bàn tác dụng lên sách lực nào?
+
+Bước 1: Trọng lực khoảng $0{,}5\cdot10=5$ N, hướng xuống. Bước 2: Sách đứng yên nên có lực của mặt bàn đỡ sách, cùng phương, ngược chiều (hướng lên) và độ lớn bằng 5 N. Hai lực này cân bằng.
+
+## Dễ nhầm
+- Cùng phương chưa chắc cùng chiều.
+- Chỉ so sánh trực tiếp chiều dài hai mũi tên khi chúng dùng cùng tỉ lệ.
+
+## Tóm tắt
+- Gốc chỉ điểm đặt.
+- Thân và đầu nhọn cho biết phương và chiều.
+- Chiều dài kết hợp với tỉ lệ cho biết độ lớn.
+
+CÂU HỎI
+1. Phần nào của mũi tên biểu thị điểm đặt lực?
+A. Đầu nhọn
+B. Gốc
+C. Trung điểm
+D. Tên lực
+2. Tỉ lệ 1 cm ứng với 5 N. Lực 15 N được vẽ dài bao nhiêu?
+A. 75 cm
+B. 10 cm
+C. 3 cm
+D. 5 cm
+3. Hai lực cùng phương ngang có thể khác nhau về chiều như thế nào?
+A. Một sang trái, một sang phải
+B. Một lên trên, một xuống dưới
+C. Một nằm ngang, một thẳng đứng
+D. Cả hai đều sang phải
+4. Mũi tên dài 4 cm, mỗi xentimét ứng với 3 N. Lực lớn bao nhiêu?
+A. 1 N
+B. 7 N
+C. 9 N
+D. 12 N
+5. Hai lực cân bằng cần điều kiện nào?
+A. Cùng tác dụng lên một vật, cùng phương, ngược chiều, độ lớn bằng nhau
+B. Cùng phương, cùng chiều
+C. Tác dụng lên hai vật khác nhau
+D. Khác phương, khác độ lớn
+6. Vật có khối lượng 3 kg, trọng lượng khoảng 30 N. Vẽ trọng lực với tỉ lệ 1 cm ứng với 10 N thì mũi tên dài bao nhiêu?
+A. 30 cm
+B. 10 cm
+C. 3 cm
+D. 0,3 cm
+
+### khtn-6-2-lesson-44 (Khoa học tự nhiên 6: Lực ma sát)
+## Mục tiêu
+- Phân biệt ma sát nghỉ với ma sát trượt qua chuyển động tương đối tại chỗ tiếp xúc.
+- Giải thích vai trò của ma sát khi đi lại, cầm nắm và vận hành máy.
+
+## Kiến thức cần nhớ
+Đặt bàn tay lên quyển sách rồi đẩy nhẹ theo phương ngang. Lúc đầu sách có thể vẫn đứng yên. Khi đẩy mạnh hơn, sách trượt trên bàn. Trong cả hai giai đoạn, mặt bàn có thể tác dụng lên sách một lực ma sát dọc theo bề mặt tiếp xúc.
+
+Khi tay đẩy mà sách chưa trượt, lực ma sát nghỉ của mặt bàn cản trở xu hướng trượt của sách. Trong tình huống chỉ có hai lực theo phương ngang, ma sát nghỉ cân bằng với lực đẩy khi sách còn đứng yên. Ma sát nghỉ có giới hạn nên không thể giữ sách đứng yên trước mọi lực đẩy.
+
+Khi sách trượt sang phải trên bàn đứng yên, mặt bàn tác dụng lực ma sát trượt lên sách theo chiều sang trái. Ma sát trượt cản trở chuyển động trượt tương đối giữa hai bề mặt. Vì vậy, khi buông tay, sách trượt chậm dần rồi dừng.
+
+Ma sát có thể giúp ích hoặc gây trở ngại tuỳ công việc. Đế giày cần bám đường để chân không trượt. Má phanh ép vào vành xe đạp tạo ma sát giúp xe chậm lại. Trong máy, ma sát giữa các chi tiết chuyển động có thể gây nóng và mài mòn, nên người ta dùng dầu bôi trơn hoặc ổ bi ở vị trí phù hợp.
+
+**Vì sao có ma sát: bề mặt gồ ghề.** Nhìn bằng mắt, mặt bàn hay mặt đường có vẻ nhẵn, nhưng nếu phóng đại sẽ thấy nhiều chỗ lồi lõm. Khi hai bề mặt ép vào nhau và trượt, các chỗ lồi của mặt này mắc vào chỗ lõm của mặt kia, cản trở chuyển động; đó là nguồn gốc của lực ma sát.
+
+**Yếu tố ảnh hưởng.** Bề mặt càng nhám thì ma sát càng lớn; bề mặt càng nhẵn (hoặc có dầu, nước) thì ma sát càng nhỏ. Lực ép của vật lên bề mặt càng lớn thì ma sát càng lớn. Vì vậy hộp chất thêm đồ nặng khó đẩy hơn.
+
+**Ma sát và an toàn giao thông đường bộ.**
+- Đường trơn (mưa, dầu, cát, rêu) làm ma sát giảm, xe dễ trượt, phanh kém hiệu quả.
+- Lốp mòn, mất gai làm giảm độ bám, quãng đường phanh dài hơn.
+- Tốc độ càng lớn thì quãng đường phanh càng dài; vì vậy cần đi chậm khi trời mưa, qua khúc cua, giữ khoảng cách an toàn với xe phía trước.
+- Phanh tốt, lốp còn gai, đường sạch giúp tăng an toàn; mặt đường có rãnh cũng làm tăng độ bám.
+
+## Ví dụ
+**Ví dụ 1.** Vì sao khi bước đi, lực ma sát của mặt đường lên chân có thể hướng về phía trước? Bước 1. Khi đạp chân về phía sau, đế giày có xu hướng trượt lùi trên đường. Bước 2. Ma sát nghỉ của đường tác dụng lên đế giày hướng về phía trước, giúp người tiến lên.
+
+**Ví dụ 2.** Một hộp trượt sang trái trên sàn nằm ngang. Ma sát của sàn lên hộp hướng nào? Bước 1. Xác định chiều trượt của hộp so với sàn là sang trái. Bước 2. Ma sát trượt cản sự trượt ấy nên hướng sang phải.
+
+**Ví dụ 3.** Vì sao đẩy thùng hàng có chất thêm đồ nặng thì khó hơn?
+
+Bước 1: Thêm đồ nặng làm tăng lực ép của thùng lên sàn. Bước 2: Lực ép lớn hơn làm ma sát giữa thùng và sàn lớn hơn. Bước 3: Cần lực đẩy lớn hơn mới làm thùng trượt.
+
+**Ví dụ 4.** Vì sao trời mưa người lái xe phải đi chậm hơn và giữ khoảng cách xa hơn?
+
+Bước 1: Mưa làm mặt đường ướt, giảm ma sát giữa lốp và đường. Bước 2: Phanh ít hiệu quả, quãng đường phanh dài hơn. Bước 3: Đi chậm và giữ khoảng cách xa giúp có đủ quãng đường để dừng an toàn.
+
+## Dễ nhầm
+- Không phải vật đứng yên nào cũng đang chịu ma sát nghỉ khác 0.
+- Không bôi dầu lên mặt phanh cần bám.
+
+## Tóm tắt
+- Ma sát xuất hiện tại chỗ tiếp xúc.
+- Ma sát nghỉ cản xu hướng trượt, ma sát trượt cản sự trượt.
+- Tăng hay giảm ma sát phụ thuộc mục đích.
+
+CÂU HỎI
+1. Hộp bị đẩy ngang nhưng vẫn đứng yên trên bàn nhờ lực nào theo phương ngang?
+A. Trọng lực
+B. Ma sát nghỉ
+C. Lực hút của nam châm
+D. Ma sát trượt
+2. Vật trượt về phía đông trên sàn đứng yên. Ma sát của sàn lên vật hướng nào?
+A. Đông
+B. Bắc
+C. Tây
+D. Nam
+3. Ở vị trí nào cần duy trì độ bám lớn?
+A. Giữa đế giày và mặt đường
+B. Trong ổ trục quay
+C. Giữa các chi tiết được bôi trơn để trượt dễ
+D. Trong bản lề cửa cần mở nhẹ
+4. Lợi ích chính của việc dùng ổ bi trong trục bánh xe là gì?
+A. Tăng độ mòn
+B. Làm bánh nặng hơn
+C. Tăng lực cản
+D. Giảm ma sát cản trở chuyển động
+5. Yếu tố nào làm lực ma sát trượt tăng lên?
+A. Tăng lực ép giữa hai mặt tiếp xúc
+B. Bôi dầu lên mặt tiếp xúc
+C. Làm bề mặt nhẵn hơn
+D. Cho vật nhẹ hơn
+6. Vì sao khi đường trơn do mưa, xe cần đi chậm?
+A. Vì lốp xe nặng hơn
+B. Vì ma sát giữa lốp và đường giảm, quãng đường phanh dài hơn
+C. Vì ma sát tăng lên
+D. Vì trọng lực giảm

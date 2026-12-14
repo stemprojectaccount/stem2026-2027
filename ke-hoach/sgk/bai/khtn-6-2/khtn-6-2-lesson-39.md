@@ -21,10 +21,20 @@ Dùng sổ ghi chép, bút, kính lúp hoặc ống nhòm phù hợp với đố
 
 Sau buổi khảo sát, đối chiếu hình với tài liệu nhận diện, lập bảng số loài và số cá thể từng loài trong mỗi ô. Trình bày kết quả theo thứ tự câu hỏi, cách làm, số liệu, nhận xét và điều còn cần kiểm tra.
 
+**Chụp ảnh sinh vật để làm bộ sưu tập.**
+- **Chuẩn bị:** điện thoại hoặc máy ảnh, sổ ghi chép, bút. Chỉ chụp, không bẻ cành, hái hoa, bắt hay chọc phá động vật; giữ khoảng cách an toàn, tránh côn trùng cắn, vật nhọn.
+- **Cách chụp:** chụp nơi đủ sáng, giữ máy vững, lấy nét vào sinh vật. Mỗi sinh vật nên có một ảnh toàn cảnh (cho thấy nơi sống) và một ảnh cận cảnh (lá, hoa, quả hoặc đặc điểm cơ thể). Có thể đặt thước hoặc đồng xu cạnh để so kích thước.
+- **Ghi chú:** ghi ngày, giờ, địa điểm, mã hoặc tên (nếu biết), đặc điểm quan sát, môi trường sống. Đặt tên tệp có mã, ví dụ TV01-xoai-1.
+- **Sắp xếp thành bộ sưu tập:** chia thư mục theo nhóm: thực vật (rêu, dương xỉ, hạt trần, hạt kín), động vật (không xương sống, có xương sống), nấm và sinh vật khác. Mỗi ảnh kèm chú thích; làm mục lục hoặc album, ghi nguồn nếu dùng tư liệu tra cứu.
+
 ## Ví dụ
 **Ví dụ 1.** Ô nắng ghi nhận cỏ A, cây B và cây C. Ô râm có cây B và cây D. Tổng cộng có bao nhiêu loài đã xác định? Bước 1. Gộp hai danh sách, đánh dấu cây B có mặt ở cả hai. Bước 2. Chỉ tính B một lần. Danh sách chung gồm A, B, C và D, có 4 loài.
 
 **Ví dụ 2.** Một nhóm quan sát 5 phút ở ô nắng và 20 phút ở ô râm. Nên sửa kế hoạch thế nào? Bước 1. Nhận ra thời gian dài hơn tạo thêm cơ hội phát hiện loài. Bước 2. Lặp lại với cùng thời lượng, cùng số người và cùng cách tìm ở hai ô.
+
+**Ví dụ 3.** Em chụp 4 ảnh: một đám rêu, một cây thông, một cây phượng, một bụi dương xỉ. Xếp vào thư mục.
+
+Bước 1: Rêu và dương xỉ sinh sản bằng bào tử, xếp vào nhóm thực vật không hạt (chia thành hai nhóm rêu và dương xỉ). Bước 2: Thông có hạt nằm trên vảy nón, xếp vào Hạt trần. Bước 3: Phượng có hoa, quả, xếp vào Hạt kín. Bước 4: Mỗi ảnh ghi chú ngày, nơi chụp, mã và đặc điểm.
 
 ## Dễ nhầm
 - Một mối liên hệ giữa bóng râm và số loài chưa chứng minh bóng râm là nguyên nhân duy nhất.
@@ -67,3 +77,19 @@ C. Mọi nơi có nắng đều giống nhau
 D. Trong thời gian khảo sát, ô A ghi nhận nhiều loài hơn ô B theo số liệu đã thu
 Đáp án: D
 Giải thích: Kết luận cần giới hạn trong phạm vi và thời gian quan sát.
+
+5. Khi làm bộ sưu tập ảnh sinh vật, cần ghi chú thông tin nào cho mỗi ảnh?
+A. Chỉ tên người chụp
+B. Chỉ màu của ảnh
+C. Ngày, nơi chụp, mã hoặc tên và đặc điểm quan sát
+D. Không cần ghi gì
+Đáp án: C
+Giải thích: Thông tin này giúp đối chiếu, phân loại và kiểm tra lại sau.
+
+6. Ảnh cây thông nên xếp vào nhóm nào trong bộ sưu tập thực vật?
+A. Rêu
+B. Hạt trần
+C. Dương xỉ
+D. Hạt kín
+Đáp án: B
+Giải thích: Hạt thông nằm lộ trên vảy nón, không nằm trong quả.

@@ -21,10 +21,25 @@ Sau khi chỉnh nét, đưa nhóm tế bào cần xem vào giữa trường nhì
 
 Tế bào biểu bì vảy hành thường dài, có góc cạnh và xếp sát nhau. Hồng cầu người trưởng thành có dạng đĩa lõm hai mặt, nhìn từ trên thường thấy hình tròn với vùng giữa nhạt hơn. Hãy vẽ vài tế bào tiêu biểu, ghi tên mẫu, độ phóng đại và các phần quan sát được.
 
+**Quan sát tế bào lớn bằng mắt thường và kính lúp.** Một số tế bào đủ lớn để thấy khi không có kính hiển vi.
+- Trứng cá là một tế bào rất lớn (đường kính vài milimét), nhìn thấy rõ hình cầu.
+- Tép bưởi gồm nhiều tế bào dài chứa nước quả, xếp sát nhau.
+- Cà chua chín: dùng dao cạo nhẹ lấy ít thịt quả đặt lên đĩa, thấy những hạt nhỏ li ti, đó là các tế bào thịt quả.
+
+**Dùng kính lúp.** Kính lúp có độ phóng đại nhỏ (thường vài lần). Cầm kính sát mắt, đưa mẫu lại gần hoặc ra xa đến khi ảnh rõ nét. Ghi độ phóng đại ghi trên kính.
+
+**Các bước thực hành.** (1) Lấy mẫu sạch, sắp xếp lên đĩa; (2) quan sát bằng mắt, vẽ và mô tả hình dạng, màu sắc; (3) quan sát bằng kính lúp, so sánh với bước (2); (4) quan sát tế bào nhỏ dưới kính hiển vi như biểu bì hành; (5) vẽ, ghi chú, rửa tay sau khi làm.
+
 ## Ví dụ
 **Ví dụ 1.** Thị kính ghi 10×, vật kính ghi 40×. Hình vẽ cần ghi độ phóng đại nào? Bước 1. Đọc cả hai số trên kính tại thời điểm quan sát. Bước 2. Nhân $10\times40=400$. Ghi độ phóng đại 400 lần bên dưới hình.
 
 **Ví dụ 2.** Mẫu A có các ô dài xếp như hàng gạch. Mẫu B có nhiều đĩa nhỏ, giữa nhạt màu. Nhận diện hai mẫu trên. Bước 1. So đường bao và cách sắp xếp của các tế bào. Bước 2. A phù hợp với biểu bì hành, B phù hợp với hồng cầu người.
+
+**Ví dụ 3.** Quan sát tép bưởi bằng mắt thường và kính lúp.
+
+Bước 1: Bóc một tép bưởi, đặt lên đĩa trắng; mắt thường thấy tép dài, mọng nước. Bước 2: Dùng kim nhỏ tách nhẹ lớp ngoài, đưa kính lúp lại gần. Bước 3: Thấy nhiều túi nhỏ dài hình thoi xếp sát nhau, mỗi túi là một tế bào chứa dịch quả. Bước 4: Vẽ hình và ghi: "tế bào dài, xếp sát, chứa nước".
+
+**Ví dụ 4.** Kính lúp phóng đại 5 lần. Một tế bào rộng 2 mm trông rộng bao nhiêu? Bước 1: $2\cdot5=10$ mm. Bước 2: Chỉ ảnh to lên, kích thước thật vẫn là 2 mm.
 
 ## Dễ nhầm
 - Vùng giữa nhạt màu của hồng cầu không phải lỗ thủng.
@@ -67,3 +82,19 @@ C. 40
 D. 100
 Đáp án: D
 Giải thích: Độ phóng đại của kính bằng tích hai độ phóng đại.
+
+5. Tế bào nào sau đây có thể nhìn thấy bằng mắt thường?
+A. Tế bào biểu bì vảy hành
+B. Hồng cầu người
+C. Tế bào vi khuẩn
+D. Trứng cá
+Đáp án: D
+Giải thích: Trứng cá là một tế bào lớn; các tế bào còn lại quá nhỏ.
+
+6. Khi dùng kính lúp, cách làm nào đúng?
+A. Để kính xa mắt, mẫu để sát mắt
+B. Cầm kính sát mắt rồi đưa mẫu lại gần hoặc ra xa đến khi rõ nét
+C. Dùng kính để nhìn mặt trời
+D. Nhìn qua kính bằng một mắt khi nhắm mắt
+Đáp án: B
+Giải thích: Điều chỉnh khoảng cách giữa kính và mẫu để có ảnh rõ.

@@ -618,11 +618,8 @@ van-9-1-item-004 | Thực hành tiếng Việt | MONG 4 câu hỏi
 van-9-1-item-005 | Dế chọi (Bồ Tùng Linh) | MONG 4 câu hỏi
 van-9-1-item-006 | Thực hành tiếng Việt | MONG 4 câu hỏi
 van-9-1-item-007 | Sơn Tinh – Thuỷ Tinh (trích, Nguyễn Nhược Pháp) | MONG 4 câu hỏi
-van-9-1-item-009 | Viết bài văn nghị luận về một vấn đề cần giải quyết (con người trong mối quan hệ với tự nhiên) | MONG 4 câu hỏi
 van-9-1-item-011 | Trình bày ý kiến về một sự việc có tính thời sự (con người trong mối quan hệ với tự nhiên) | MONG 4 câu hỏi
 van-9-1-item-014 | Ngọc nữ về tay chân chủ (khuyết danh) | MONG 4 câu hỏi
-van-9-1-item-017 | Nỗi niềm chinh phụ (trích Chinh phụ ngâm, nguyên tác của Đặng Trần Côn, bản dịch của Đoàn Thị Điểm (?)) | MONG 4 câu hỏi
-van-9-1-item-018 | Thực hành tiếng Việt | MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-9-1-item-019 | Tiếng đàn mưa (Bích Khê) | MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-9-1-item-020 | Thực hành tiếng Việt | MONG 4 câu hỏi
 van-9-1-item-021 | Một thể thơ độc đáo của người Việt (Dương Lâm An) | MONG 1211 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
@@ -646,7 +643,7 @@ van-9-1-item-052 | Viết bài văn nghị luận phân tích một tác phẩm 
 van-9-1-item-054 | Thảo luận về một vấn đề đáng quan tâm trong đời sống phù hợp với lứa tuổi (Làm thế nào để học tốt môn Ngữ văn?) | MONG 1277 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-9-1-item-057 | “Hoàng Hạc lâu tống Mạnh Hạo Nhiên chi Quảng Lăng”, một bài thơ tiễn biệt tiêu biểu trong thơ Đường (Nguyễn Khắc Phi) | MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-9-1-item-060 | Rô-mê-ô và Giu-li-ét (trích, Uy-li-am Sếch-xpia) | MONG 1431 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-van-9-1-item-061 | Thực hành tiếng Việt | MONG 1386 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
+van-9-1-item-061 | Thực hành tiếng Việt | MONG dưới 2 ví dụ đánh số
 van-9-1-item-062 | Lơ Xít (trích, Coóc-nây) | MONG 1194 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-9-1-item-063 | Bí ẩn của làn nước (Bảo Ninh) | MONG 1588 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-9-1-item-064 | Thực hành tiếng Việt | MONG 1518 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
@@ -655,16 +652,11 @@ van-9-1-item-068 | Thảo luận về một vấn đề đáng quan tâm trong �
 van-9-1-item-071 | Âm mưu và tình yêu (trích, Giô-han Cơ-rít-xtốp-phơ Phri-đơ-rích Si-lơ) | MONG 1469 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-9-1-item-073 | Ôn tập học kì I | MONG 1498 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-9-1-unit-1 | Thế giới kì ảo | MONG 4 câu hỏi
-van-9-1-unit-2 | Những cung bậc tâm trạng | MONG 4 câu hỏi
-van-9-1-unit-3 | Hồn nước nằm trong tiếng mẹ cha | MONG 1493 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-van-9-1-unit-4 | Khám phá vẻ đẹp văn chương | MONG 1716 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-van-9-1-unit-5 | Đối diện với nỗi đau | MONG 1306 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-9-2-item-003 | Ba chàng sinh viên (A-thơ Cô-nan Đoi-lơ) | MONG 4 câu hỏi
 van-9-2-item-004 | Thực hành tiếng Việt | MONG 4 câu hỏi
 van-9-2-item-005 | Bài hát đồng sáu xu (A-ga-thơ Crít-xti) | MONG 4 câu hỏi
 van-9-2-item-006 | Phạm Xuân Ẩn – tên người như cuộc đời (trích, Nguyễn Thị Ngọc Hải) | MONG 4 câu hỏi
 van-9-2-item-007 | Thực hành tiếng Việt | MONG 4 câu hỏi
-van-9-2-item-009 | Viết truyện kể sáng tạo | MONG 4 câu hỏi
 van-9-2-item-011 | Kể một câu chuyện tưởng tượng | MONG 4 câu hỏi
 van-9-2-item-014 | Ba viên ngọc bích (trích, Phạm Cao Củng) | MONG 4 câu hỏi
 van-9-2-item-017 | Tiếng Việt (Lưu Quang Vũ) | MONG 4 câu hỏi
@@ -676,30 +668,15 @@ van-9-2-item-023 | Tập làm một bài thơ tám chữ | MONG 1386 kí tự; M
 van-9-2-item-024 | Viết đoạn văn ghi lại cảm nghĩ về một bài thơ tám chữ | MONG 1490 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-9-2-item-026 | Thảo luận về một vấn đề đáng quan tâm trong đời sống phù hợp với lứa tuổi (được gợi ra từ tác phẩm văn học) | MONG 1460 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-9-2-item-029 | Miền quê (Nguyễn Khoa Điềm) | MONG 1470 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-van-9-2-item-033 | Đấu tranh cho một thế giới hoà bình (trích, Ga-bri-en Gác-xi-a Mác-két) | MONG 1484 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
+van-9-2-item-033 | Đấu tranh cho một thế giới hoà bình (trích, Ga-bri-en Gác-xi-a Mác-két) | MONG dưới 2 ví dụ đánh số
 van-9-2-item-034 | Thực hành tiếng Việt | MONG 1457 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-van-9-2-item-035 | Biến đổi khí hậu – mối đe doạ sự tồn vong của hành tinh chúng ta (trích Phát biểu của Tổng Thư kí Liên hợp quốc về biến đổi khí hậu, An-tô-ni-ô Gu-tê-rét) | MONG 1504 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-9-2-item-036 | Thực hành tiếng Việt | MONG 1329 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-9-2-item-037 | Bài ca chúc Tết thanh niên (Phan Bội Châu) | MONG 1475 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-9-2-item-039 | Viết bài văn nghị luận về một vấn đề cần giải quyết (trong đời sống xã hội) | MONG 1243 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-van-9-2-item-041 | Trình bày ý kiến về một sự việc có tính thời sự (trong đời sống của cộng đồng, đất nước, nhân loại) | MONG 1133 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-van-9-2-item-044 | Chuẩn bị hành trang (Vũ Khoan) | MONG 1243 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-9-2-item-047 | Yên Tử, núi thiêng (Thi Sảnh) | MONG 1229 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-9-2-item-048 | Thực hành tiếng Việt | MONG 1210 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-van-9-2-item-049 | Văn hoá hoa – cây cảnh (Trần Quốc Vượng) | MONG 1254 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-van-9-2-item-050 | Thực hành tiếng Việt | MONG 1071 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-9-2-item-051 | Tình sông núi (Trần Mai Ninh) | MONG 1392 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-van-9-2-item-053 | Viết bài thuyết minh về một danh lam thắng cảnh hay một di tích lịch sử | MONG 1395 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-van-9-2-item-055 | Thuyết minh về một danh lam thắng cảnh hay một di tích lịch sử | MONG 1535 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-van-9-2-item-058 | Khu Trung tâm Hoàng thành Thăng Long – Hà Nội | MONG 1658 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-van-9-2-item-062 | Thách thức đầu tiên | MONG 1304 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-van-9-2-item-063 | Đọc để trưởng thành | MONG 1324 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-9-2-item-065 | Thách thức thứ hai | MONG 1370 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi; MONG mọi đáp án cùng một chữ
-van-9-2-item-066 | Quảng bá giá trị của sách | MONG 1523 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-9-2-item-068 | Về đích: Ngày hội với sách | MONG 1411 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-9-2-item-069 | Phát triển văn hoá đọc | MONG 1458 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-9-2-unit-6 | Giải mã những bí mật | MONG 4 câu hỏi
-van-9-2-unit-7 | Hồn thơ muôn điệu | MONG 4 câu hỏi
-van-9-2-unit-8 | Tiếng nói của lương tri | MONG 1536 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-van-9-2-unit-9 | Đi và suy ngẫm | MONG 1235 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-van-9-2-unit-10 | Văn học – lịch sử tâm hồn | MONG 1407 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi; MONG mọi đáp án cùng một chữ

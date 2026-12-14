@@ -22,10 +22,20 @@ Hình dạng tế bào rất đa dạng. Tế bào thần kinh có các nhánh g
 
 Phần lớn tế bào rất nhỏ, cần dùng kính hiển vi để quan sát. Đơn vị thường dùng là micrômét (µm). Một milimét bằng 1 000 µm. Một số tế bào đủ lớn để nhìn bằng mắt thường, chẳng hạn tế bào trứng của một số loài cá.
 
+**Đơn bào và đa bào.** Sinh vật đơn bào có cơ thể chỉ gồm một tế bào, mọi hoạt động sống như lấy thức ăn, di chuyển, sinh sản đều do tế bào đó đảm nhiệm; ví dụ trùng giày, amip, trùng roi. Sinh vật đa bào gồm rất nhiều tế bào, các tế bào chuyên hoá để làm những việc khác nhau; ví dụ cây phượng, con gà, con người.
+
+**Hình dạng gắn với chức năng (thêm ví dụ).** Hồng cầu dạng đĩa lõm, nhỏ, mềm, giúp vận chuyển oxygen trong mạch máu. Tế bào lông hút ở rễ có phần kéo dài ra, giúp tăng diện tích hấp thụ nước và muối khoáng. Tế bào mô giậu trong lá chứa nhiều lục lạp để quang hợp. Mỗi loại tế bào có hình dạng và cấu tạo phù hợp với nhiệm vụ.
+
+**Kích thước.** Đa số tế bào chỉ vài chục micrômét; một số rất nhỏ, như hồng cầu khoảng 7 µm. Đơn vị: $1\text{ mm}=1000\ \mu\text{m}$. Vì tế bào nhỏ nên nhiều tế bào xếp cạnh nhau mới tạo thành cơ quan lớn; cơ thể lớn là do số tế bào nhiều.
+
 ## Ví dụ
 **Ví dụ 1.** Hai tế bào dài lần lượt 0,08 mm và 50 µm. Tế bào nào dài hơn? Bước 1. Đưa hai độ dài về cùng đơn vị. Nhân 0,08 với 1 000 được 80 µm. Bước 2. So sánh 80 với 50. Tế bào thứ nhất dài hơn 30 µm.
 
 **Ví dụ 2.** Vì sao lớp biểu bì của lá thường gồm những tế bào xếp sát nhau? Bước 1. Xác định nhiệm vụ của lớp ngoài là bảo vệ phần bên trong. Bước 2. Các tế bào nằm cạnh nhau như những viên gạch lát, tạo lớp phủ tương đối liên tục.
+
+**Ví dụ 3.** Xếp 100 tế bào, mỗi tế bào dài 10 µm, thành một hàng. Hàng dài bao nhiêu?
+
+Bước 1: $100\cdot10=1000\ \mu\text{m}$. Bước 2: $1000\ \mu\text{m}=1$ mm. Bước 3: Dù hàng chỉ dài 1 mm vẫn có đến 100 tế bào, nên cần kính hiển vi để thấy từng tế bào.
 
 ## Dễ nhầm
 - Cơ thể lớn hơn có thể có nhiều tế bào hơn, không nhất thiết từng tế bào lớn hơn.
@@ -68,3 +78,19 @@ C. Mắt thường
 D. Kính hiển vi quang học
 Đáp án: D
 Giải thích: Kính hiển vi phóng đại các tế bào nhỏ trong lớp biểu bì.
+
+5. Xếp 100 tế bào, mỗi tế bào dài 10 µm, thành một hàng. Hàng dài bao nhiêu?
+A. 0,1 mm
+B. 1 mm
+C. 10 mm
+D. 100 mm
+Đáp án: B
+Giải thích: $100\cdot10=1000\ \mu\text{m}=1$ mm.
+
+6. Sinh vật nào sau đây là sinh vật đa bào?
+A. Trùng giày
+B. Amip
+C. Cây phượng
+D. Trùng roi
+Đáp án: C
+Giải thích: Cây phượng gồm rất nhiều tế bào; ba sinh vật còn lại chỉ có một tế bào.

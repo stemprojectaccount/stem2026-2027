@@ -1824,7 +1824,7 @@
   "notes": []
  },
  "van-9-1-item-009": {
-  "hash": "ffd5fb732138",
+  "hash": "4d5c3b4658e6",
   "wrong": [],
   "notes": []
  },
@@ -1839,12 +1839,12 @@
   "notes": []
  },
  "van-9-1-unit-2": {
-  "hash": "6b69c8ca2ceb",
+  "hash": "76502448e50f",
   "wrong": [],
   "notes": []
  },
  "van-9-1-item-017": {
-  "hash": "382d01fa0586",
+  "hash": "ecd5f4d10f3f",
   "wrong": [],
   "notes": []
  },
@@ -1879,7 +1879,7 @@
   "notes": []
  },
  "van-9-2-item-009": {
-  "hash": "af0f528501f5",
+  "hash": "09e39afc9032",
   "wrong": [],
   "notes": []
  },
@@ -1894,7 +1894,7 @@
   "notes": []
  },
  "van-9-2-unit-7": {
-  "hash": "651fab7829a4",
+  "hash": "d6181dac7092",
   "wrong": [],
   "notes": []
  },
@@ -3791,7 +3791,7 @@
   "notes": []
  },
  "van-9-1-item-018": {
-  "hash": "78e6ff9486a5",
+  "hash": "da9152892eb5",
   "wrong": [],
   "notes": []
  },
@@ -3891,27 +3891,27 @@
   "notes": []
  },
  "van-9-2-item-053": {
-  "hash": "db688942c38e",
+  "hash": "41337ad17a97",
   "wrong": [],
   "notes": []
  },
  "van-9-2-item-055": {
-  "hash": "fcdbc27564f6",
+  "hash": "f143b89c63af",
   "wrong": [],
   "notes": []
  },
  "van-9-2-item-058": {
-  "hash": "d893bc79bb17",
+  "hash": "f644bd90913c",
   "wrong": [],
   "notes": []
  },
  "van-9-2-unit-10": {
-  "hash": "090b1edf149f",
+  "hash": "012ef92d9f88",
   "wrong": [],
   "notes": []
  },
  "van-9-2-item-063": {
-  "hash": "45626993b122",
+  "hash": "95fd8b2ac428",
   "wrong": [],
   "notes": []
  },
@@ -4045,7 +4045,7 @@
   "notes": []
  },
  "van-9-2-item-066": {
-  "hash": "499543a84ec7",
+  "hash": "8e0c16f051af",
   "wrong": [],
   "notes": []
  },
@@ -4169,7 +4169,7 @@
   "notes": []
  },
  "van-9-1-unit-5": {
-  "hash": "3ded3ac51b50",
+  "hash": "8a21b28cbf21",
   "wrong": [],
   "notes": []
  },
@@ -4561,7 +4561,7 @@
   "notes": []
  },
  "van-9-1-unit-4": {
-  "hash": "760d38f09792",
+  "hash": "0e22ab65432c",
   "wrong": [],
   "notes": []
  },
@@ -5406,7 +5406,7 @@
   "notes": []
  },
  "van-9-1-unit-3": {
-  "hash": "fea3ff39fa58",
+  "hash": "4f2ce10b8175",
   "wrong": [],
   "notes": []
  },
@@ -5433,7 +5433,7 @@
   "notes": []
  },
  "van-9-1-item-061": {
-  "hash": "8644645006dc",
+  "hash": "8a66b5f38c5f",
   "wrong": [],
   "notes": []
  },
@@ -5495,12 +5495,12 @@
   "notes": []
  },
  "van-9-2-unit-8": {
-  "hash": "d6c165dd05f8",
+  "hash": "da2aa74157e0",
   "wrong": [],
   "notes": []
  },
  "van-9-2-item-033": {
-  "hash": "b6f23e1afd4b",
+  "hash": "823294fa5895",
   "wrong": [],
   "notes": []
  },
@@ -5510,7 +5510,7 @@
   "notes": []
  },
  "van-9-2-item-035": {
-  "hash": "b16fac13713b",
+  "hash": "ab4dd61c26b2",
   "wrong": [],
   "notes": []
  },
@@ -5649,6 +5649,36 @@
  },
  "sudia-7-2-dia-li-lesson-19": {
   "hash": "d825b9c9022b",
+  "wrong": [],
+  "notes": []
+ },
+ "van-9-2-item-041": {
+  "hash": "e10631a8edbc",
+  "wrong": [],
+  "notes": []
+ },
+ "van-9-2-item-044": {
+  "hash": "3a378d2c4c13",
+  "wrong": [],
+  "notes": []
+ },
+ "van-9-2-unit-9": {
+  "hash": "b9f5f1ba1330",
+  "wrong": [],
+  "notes": []
+ },
+ "van-9-2-item-049": {
+  "hash": "d6c63c1952c8",
+  "wrong": [],
+  "notes": []
+ },
+ "van-9-2-item-050": {
+  "hash": "0f0d2f543427",
+  "wrong": [],
+  "notes": []
+ },
+ "van-9-2-item-062": {
+  "hash": "59a2df923214",
   "wrong": [],
   "notes": []
  }

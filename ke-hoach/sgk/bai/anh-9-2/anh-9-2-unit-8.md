@@ -1,7 +1,6 @@
 ---
 id: anh-9-2-unit-8
 title: Tourism
-checked: yes
 nguon: gemini
 timanh: tourism vietnam; travel destinations
 images:

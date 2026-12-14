@@ -662,3 +662,231 @@ A. Gỗ
 B. Kim loại
 C. Cả hai như nhau
 D. Không dùng được vật liệu nào
+
+### khtn-6-1-lesson-14 (Khoa học tự nhiên 6: Một số nhiên liệu)
+## Mục tiêu
+- Phân biệt nhiên liệu rắn, lỏng và khí qua ví dụ.
+- Giải thích vì sao cần tiết kiệm nhiên liệu hoá thạch và giảm khí thải.
+
+## Kiến thức cần nhớ
+Một khúc gỗ có thể được xẻ làm bàn hoặc dùng làm củi. Trong trường hợp đầu, người ta tận dụng độ cứng của gỗ. Trong trường hợp sau, người ta cần nhiệt toả ra khi gỗ cháy. Những chất cháy được và khi cháy toả nhiệt, phát sáng, được sử dụng để cung cấp năng lượng gọi là nhiên liệu.
+
+Dựa vào thể ở điều kiện thường, có thể chia nhiên liệu thành ba nhóm. Củi và than đá thuộc nhóm rắn. Xăng và dầu hoả thuộc nhóm lỏng. Khí thiên nhiên và khí sinh học thuộc nhóm khí. Để phân loại, hãy xét chính nhiên liệu chứ đừng nhìn vỏ bình chứa.
+
+Than đá, dầu mỏ và khí thiên nhiên hình thành từ phần còn lại của sinh vật cổ qua thời gian rất dài. Đây là những nguồn nhiên liệu hoá thạch. Chúng được sử dụng nhanh hơn nhiều so với tốc độ hình thành nên trữ lượng có hạn.
+
+Khi đốt nhiên liệu chứa carbon, khí carbon dioxide được thải ra. Sự cháy không hoàn toàn còn có thể tạo muội và khí carbon monoxide độc. Dùng năng lượng hiệu quả giúp giảm lượng nhiên liệu tiêu thụ và lượng khí thải. Một số nhu cầu có thể đáp ứng bằng năng lượng mặt trời hoặc gió.
+
+**Một số nhiên liệu cụ thể.**
+- Than (than đá, than củi): nhiên liệu rắn, cháy toả nhiệt lớn, dùng ở nhà máy nhiệt điện, lò nung, bếp; cháy tạo bụi và khí $\text{CO}_2$, nếu thiếu oxygen sinh khí CO độc.
+- Xăng, dầu diesel: nhiên liệu lỏng từ dầu mỏ cho động cơ xe; xăng dễ bay hơi, dễ cháy nổ.
+- Khí gas (LPG, khí dầu mỏ hoá lỏng, thành phần chính là propane và butane): nén trong bình ở thể lỏng, khi mở van thì thành khí; cháy sạch hơn than nhưng dễ cháy nổ khi rò rỉ; nặng hơn không khí nên tụ ở chỗ thấp.
+
+**An ninh năng lượng (sơ lược).** Là việc bảo đảm đất nước có đủ nhiên liệu, năng lượng với giá hợp lí, ổn định lâu dài. Muốn vậy cần: đa dạng nguồn cung (than, dầu khí, thuỷ điện, điện gió, điện mặt trời); có dự trữ; khai thác hợp lí nguồn trong nước; tiết kiệm; phát triển nguồn tái tạo; không phụ thuộc vào một nguồn hay một nơi.
+
+**Sử dụng an toàn, hiệu quả, bền vững.**
+- Gas: kiểm tra ống dẫn, van; dùng nước xà phòng thử rò rỉ, không dùng lửa; nếu nghi ngờ rò rỉ thì khoá van, mở cửa, không bật tắt điện, không châm lửa.
+- Xăng: để nơi thoáng mát, xa lửa, tắt máy khi đổ xăng.
+- Than: không đốt trong phòng kín vì khí CO độc.
+- Tiết kiệm, tái chế, thay thế: tắt máy khi dừng lâu, đi xe công cộng, bảo dưỡng xe, dùng pin mặt trời, khí sinh học.
+
+## Ví dụ
+**Ví dụ 1.** Ở xưởng gốm, đất sét và khí thiên nhiên có vai trò gì? Bước 1. Đất sét được tạo hình rồi nung thành sản phẩm nên là nguyên liệu. Bước 2. Khí thiên nhiên cháy cung cấp nhiệt cho lò nên là nhiên liệu.
+
+**Ví dụ 2.** Một gia đình thay máy nước nóng đốt khí bằng thiết bị thu nhiệt mặt trời. Khi trời nắng, vì sao gia đình dùng ít khí hơn? Bước 1. Xác định nhu cầu vẫn là làm nóng nước. Bước 2. Ánh sáng mặt trời cung cấp một phần năng lượng cần thiết nên lượng khí phải đốt giảm.
+
+**Ví dụ 3.** Một bếp gas bị rò rỉ, ngửi thấy mùi khó chịu. Cần làm gì theo thứ tự?
+
+Bước 1: Khoá van bình gas. Bước 2: Mở cửa thoáng cho khí thoát ra, nhất là gần sàn nhà. Bước 3: Không bật hoặc tắt công tắc điện, không châm lửa. Bước 4: Báo người lớn, gọi đơn vị cung cấp để kiểm tra bình, van, ống dẫn.
+
+## Dễ nhầm
+- Điện cung cấp năng lượng cho quạt nhưng không phải là chất được đốt cháy trong quạt.
+- Khí thiên nhiên có chữ thiên nhiên trong tên nhưng vẫn là nguồn hoá thạch hữu hạn.
+
+## Tóm tắt
+- Nhiên liệu cung cấp năng lượng khi cháy.
+- Có nhiên liệu rắn, lỏng và khí.
+- Tiết kiệm nhiên liệu giúp giảm phát thải.
+
+CÂU HỎI
+1. Chất nào là nhiên liệu lỏng ở điều kiện thường?
+A. Than đá
+B. Dầu hoả
+C. Khí thiên nhiên
+D. Củi
+2. Nhóm nào chỉ gồm nguồn nhiên liệu hoá thạch?
+A. Củi và rơm
+B. Gió và ánh sáng
+C. Than đá và khí thiên nhiên
+D. Củi và khí sinh học
+3. Trong lò nung gạch dùng than, nhiên liệu là gì?
+A. Than
+B. Đất sét
+C. Gạch thành phẩm
+D. Không khí
+4. Biện pháp nào trực tiếp tiết kiệm xăng khi đi học?
+A. Để xe nổ máy khi chờ
+B. Đi vòng xa hơn
+C. Mỗi người đi một xe máy
+D. Đi bộ trên tuyến đường ngắn an toàn
+5. Khi nghi ngờ bình gas rò rỉ, việc làm đúng là gì?
+A. Khoá van bình và mở cửa thoáng
+B. Bật quạt để thổi gas đi
+C. Bật công tắc điện kiểm tra
+D. Châm diêm tìm chỗ rò
+6. An ninh năng lượng được hiểu đúng là gì?
+A. Dùng hết nhiên liệu càng nhanh càng tốt
+B. Chỉ phụ thuộc vào một nguồn nhiên liệu
+C. Bảo đảm đủ nguồn năng lượng ổn định, đa dạng, có dự trữ cho nhu cầu của đất nước
+D. Không cần tiết kiệm năng lượng
+
+### khtn-6-1-lesson-16 (Khoa học tự nhiên 6: Hỗn hợp các chất)
+## Mục tiêu
+- Phân biệt chất tinh khiết, hỗn hợp đồng nhất và hỗn hợp không đồng nhất.
+- Nhận biết dung môi, chất tan, huyền phù và nhũ tương trong ví dụ cụ thể.
+
+## Kiến thức cần nhớ
+Nước cất dùng trong một số thí nghiệm được coi là chất tinh khiết vì chỉ gồm một chất là nước. Nước khoáng trông cũng trong suốt nhưng chứa nước và các chất khoáng hoà tan. Hai hay nhiều chất trộn lẫn với nhau tạo thành hỗn hợp.
+
+Nếu thành phần giống nhau tại mọi vị trí đang xét, hỗn hợp là đồng nhất. Nếu có những phần khác nhau về thành phần, hỗn hợp là không đồng nhất. Một cốc nước có cát lắng ở đáy là ví dụ rõ ràng vì lấy ở đáy sẽ gặp nhiều cát hơn ở phía trên.
+
+Khi một ít đường tan hết trong nước, ta được dung dịch. Nước là dung môi, đường là chất tan. Dung dịch là hỗn hợp đồng nhất của dung môi và chất tan. Khả năng tan phụ thuộc vào chất, dung môi và nhiệt độ. Khuấy và nghiền nhỏ thường giúp chất rắn tan nhanh hơn.
+
+Nếu các hạt rắn rất nhỏ lơ lửng trong chất lỏng, ta có huyền phù. Nếu các giọt chất lỏng rất nhỏ phân tán trong chất lỏng khác mà không tan vào nhau, ta có nhũ tương. Cả hai đều là hỗn hợp không đồng nhất dù nhìn thoáng qua có vẻ đều.
+
+**Thí nghiệm hoà tan.** Chuẩn bị 4 cốc, mỗi cốc 100 mL nước cùng nhiệt độ. Lần lượt cho vào mỗi cốc một thìa nhỏ: muối ăn, đường, cát, dầu ăn. Khuấy đều, để yên rồi quan sát. Muối và đường tan hết, tạo dung dịch trong suốt; cát lắng xuống đáy (không tan); dầu ăn nổi lên trên (không tan). Kết luận: chất rắn có thể tan hoặc không tan trong nước.
+
+**Dung môi khác nước.** Nước không phải dung môi duy nhất: cồn hoà tan iodine tạo cồn iot; xăng hoà tan được dầu mỡ mà nước không làm được. Vì vậy chọn dung môi phù hợp với chất cần hoà tan.
+
+**Khí hoà tan trong nước.** Một ít khí tan trong nước: oxygen hoà tan giúp cá hô hấp; carbon dioxide hoà tan trong nước giải khát có gas, khi mở nắp thì áp suất giảm, khí thoát ra thành bọt. Nước nóng hoà tan ít khí hơn nước lạnh.
+
+**Yếu tố ảnh hưởng đến lượng chất rắn tan.** Nhiệt độ: thường nước nóng hoà tan được nhiều chất rắn hơn nước lạnh. Khuấy và nghiền nhỏ chỉ làm tan nhanh hơn, không làm tan nhiều hơn. Dung dịch bão hoà ở một nhiệt độ là dung dịch không thể hoà tan thêm chất tan ở nhiệt độ đó.
+
+## Ví dụ
+**Ví dụ 1.** Cho một ít bột phấn vào nước rồi khuấy. Vì sao sau một lúc đáy cốc có lớp trắng? Bước 1. Ngay sau khi khuấy, hạt phấn rắn phân tán trong nước tạo huyền phù. Bước 2. Khi để yên, các hạt phấn không tan dần lắng xuống đáy.
+
+**Ví dụ 2.** Lắc dầu ăn với nước trong lọ kín, rồi để yên. Hỗn hợp thay đổi thế nào? Bước 1. Khi lắc, dầu phân tán thành nhiều giọt nhỏ trong nước tạo nhũ tương tạm thời. Bước 2. Khi để yên, các giọt dầu nhập lại thành lớp nổi riêng.
+
+**Ví dụ 3.** Cho từng thìa đường vào cốc nước lạnh, khuấy đến khi đường không tan thêm, còn thừa ở đáy. Đun nhẹ cốc.
+
+Bước 1: Khi đường không tan thêm, dung dịch ở nhiệt độ đó đã bão hoà. Bước 2: Khi tăng nhiệt độ, phần đường còn thừa tan thêm, dung dịch hoà tan được nhiều đường hơn. Bước 3: Kết luận: nhiệt độ cao thường làm lượng chất rắn tan nhiều hơn.
+
+## Dễ nhầm
+- Nước trong suốt vẫn có thể chứa muối hoà tan.
+- Tan nhanh hơn và tan được nhiều hơn là hai nhận xét khác nhau.
+
+## Tóm tắt
+- Chất tinh khiết chỉ gồm một chất.
+- Dung dịch có thành phần đồng nhất.
+- Phân biệt huyền phù và nhũ tương bằng thể của phần phân tán.
+
+CÂU HỎI
+1. Đâu là chất tinh khiết theo mô hình đã học?
+A. Nước khoáng
+B. Nước biển
+C. Nước cất
+D. Nước đường
+2. Trong nước muối loãng, chất tan là gì?
+A. Muối
+B. Nước
+C. Cốc
+D. Cả cốc nước muối
+3. Hạt đất rắn lơ lửng trong nước tạo thành gì?
+A. Dung dịch
+B. Huyền phù
+C. Nhũ tương
+D. Chất tinh khiết
+4. Dấu hiệu nào đặc trưng cho nhũ tương?
+A. Chỉ có một chất
+B. Có hạt rắn lắng đáy
+C. Có khí thoát ra
+D. Có giọt chất lỏng phân tán trong chất lỏng khác không hoà tan với nó
+5. Dung dịch bão hoà ở một nhiệt độ xác định là dung dịch như thế nào?
+A. Không thể hoà tan thêm chất tan ở nhiệt độ đó
+B. Chỉ có dung môi
+C. Luôn có màu
+D. Có hạt rắn lơ lửng không tan
+6. Chất nào sau đây không tan trong nước?
+A. Đường
+B. Muối ăn
+C. Cát
+D. Giấm ăn
+
+### khtn-6-1-lesson-17 (Khoa học tự nhiên 6: Tách chất khỏi hỗn hợp)
+## Mục tiêu
+- Chọn cách tách dựa trên kích thước hạt, khả năng tan và khả năng bay hơi.
+- Sắp xếp các bước để thu riêng cát và muối từ hỗn hợp.
+
+## Kiến thức cần nhớ
+Muốn tách một hỗn hợp, trước hết hãy xác định cần thu phần nào. Khi vo gạo, ta muốn giữ hạt gạo và bỏ nước đục. Khi pha trà bằng túi lọc, ta muốn thu phần nước chứa các chất đã tan từ lá trà. Trong hai trường hợp, kích thước lỗ lọc quyết định phần được giữ lại.
+
+Lắng và gạn thích hợp khi hạt rắn chìm dần xuống đáy. Sau khi để yên, có thể rót nhẹ lớp chất lỏng phía trên sang bình khác. Để giữ thêm các hạt rắn không tan còn lơ lửng, có thể cho hỗn hợp đi qua giấy lọc phù hợp.
+
+Khi chất rắn đã tan như muối trong nước, giấy lọc thông thường không giữ được chất tan. Có thể cô cạn để dung môi bay hơi, thu chất rắn khó bay hơi còn lại. Trên ruộng muối, người dân tận dụng nắng và gió để nước bay hơi dần, muối kết tinh.
+
+Với hai chất lỏng không tan vào nhau và phân thành hai lớp, có thể dùng phễu chiết. Sau khi hỗn hợp phân lớp rõ, mở khoá cho lớp dưới chảy ra và đóng khoá khi mặt phân cách vừa tới khoá.
+
+**Bảng ghép tính chất khác nhau với cách tách.**
+- Hạt rắn không tan lẫn trong chất lỏng: lọc (hoặc lắng, gạn).
+- Chất rắn tan trong nước, khó bay hơi: cô cạn hoặc kết tinh.
+- Hai chất lỏng không tan vào nhau: chiết bằng phễu chiết.
+- Chất bị nam châm hút (như sắt) lẫn với chất không bị hút: dùng nam châm.
+- Hai chất lỏng có nhiệt độ sôi khác nhau, hoặc nước tinh khiết từ nước có chất tan: chưng cất.
+
+**Chưng cất (dựa vào bay hơi).** Đun hỗn hợp đến khi chất có nhiệt độ sôi thấp hơn bay hơi, dẫn hơi qua ống làm lạnh để ngưng tụ lại thành chất lỏng. Từ nước muối ta thu nước cất ở bình hứng, muối ở lại trong bình đun.
+
+**Kết tinh.** Làm bay hơi bớt dung môi hoặc làm nguội dung dịch bão hoà nóng thì chất tan tách ra thành tinh thể. Làm muối ở ruộng muối là ứng dụng quen thuộc.
+
+## Ví dụ
+**Ví dụ 1.** Làm sao thu riêng cát và muối ăn từ hỗn hợp khô? Bước 1. Thêm đủ nước, khuấy cho muối tan, cát vẫn ở thể rắn. Bước 2. Lọc để giữ cát rồi làm khô phần cát. Cô cạn phần nước lọc để thu muối.
+
+**Ví dụ 2.** Một phễu chiết có dầu ăn nổi trên nước. Bình phía dưới hứng chất nào trước? Bước 1. Xác định nước ở lớp dưới, gần khoá phễu hơn. Bước 2. Khi mở khoá, nước chảy ra trước. Đóng khoá đúng lúc để dầu còn trong phễu.
+
+**Ví dụ 3.** Tách vụn sắt khỏi hỗn hợp vụn sắt và cát khô.
+
+Bước 1: Sắt bị nam châm hút, cát thì không. Bước 2: Di chuyển nam châm trên hỗn hợp, vụn sắt dính vào nam châm. Bước 3: Cát còn lại. Cách này không dùng nước nên không làm sắt gỉ.
+
+**Ví dụ 4.** Lấy nước cất từ nước muối bằng chưng cất.
+
+Bước 1: Đun nước muối, nước bay hơi trước. Bước 2: Dẫn hơi qua ống lạnh, hơi ngưng tụ thành nước. Bước 3: Muối ở lại trong bình đun.
+
+## Dễ nhầm
+- Nước lọc nhìn trong vẫn có thể chứa chất tan và vi sinh vật.
+- Cô cạn làm mất phần dung môi vào không khí nên không phù hợp nếu cần thu chính dung môi.
+
+## Tóm tắt
+- Xét tính chất khác nhau giữa các thành phần.
+- Lọc giữ hạt rắn không tan có kích thước phù hợp.
+- Cô cạn thu chất rắn đã tan, chiết tách các lớp lỏng.
+
+CÂU HỎI
+1. Nên dùng cách nào để giữ bã trà khi rót trà?
+A. Chiết
+B. Lọc
+C. Cô cạn
+D. Đông đặc
+2. Cách nào thu muối từ dung dịch muối ăn?
+A. Cô cạn
+B. Gạn ngay
+C. Lọc qua vải
+D. Dùng nam châm
+3. Phễu chiết phù hợp nhất với hỗn hợp nào?
+A. Đường tan hết trong nước
+B. Muối tan trong nước
+C. Dầu ăn và nước đã phân lớp
+D. Nước và cát
+4. Sau khi lọc hỗn hợp cát và nước muối, dịch lọc chứa gì?
+A. Chỉ cát
+B. Chỉ muối rắn
+C. Chỉ nước tinh khiết
+D. Nước và muối hoà tan
+5. Cách nào thích hợp để tách vụn sắt khỏi hỗn hợp vụn sắt và cát khô?
+A. Lọc bằng giấy
+B. Chiết bằng phễu
+C. Cô cạn
+D. Dùng nam châm
+6. Chưng cất nước biển để lấy nước ngọt dựa vào hiện tượng nào?
+A. Bay hơi rồi ngưng tụ
+B. Nóng chảy
+C. Đông đặc
+D. Lắng cặn
