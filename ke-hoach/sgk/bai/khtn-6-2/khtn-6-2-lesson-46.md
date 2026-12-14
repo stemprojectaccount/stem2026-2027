@@ -22,10 +22,23 @@ Năng lượng còn có thể truyền qua sự truyền nhiệt. Khi thả mộ
 
 Để so sánh tác dụng của hai lần truyền năng lượng, cần giữ các điều kiện khác gần giống nhau. Với cùng một xe đồ chơi trên cùng mặt sàn, đẩy mạnh hơn theo cùng hướng trên cùng quãng đường thường làm xe nhận nhiều năng lượng hơn và rời tay với tốc độ lớn hơn.
 
+**Năng lượng là khả năng tác dụng lực.** Một vật có năng lượng khi nó có khả năng tác dụng lực lên vật khác, làm vật khác chuyển động, biến dạng hoặc nóng lên. Vật có nhiều năng lượng hơn thì có khả năng tác dụng lực lớn hơn hoặc lâu hơn. Đơn vị đo năng lượng là jun (J).
+
+**Nhận ra năng lượng từ hình ảnh hiện tượng.**
+- Búa đang giáng xuống đinh: búa chuyển động có năng lượng, tác dụng lực làm đinh lún sâu.
+- Dòng nước chảy đẩy bánh xe nước quay: nước chảy có năng lượng.
+- Gió thổi căng cánh buồm làm thuyền đi: gió có năng lượng.
+- Cung đã giương, dây cung bị kéo căng: dây cung có năng lượng, khi thả sẽ đẩy mũi tên bay đi.
+- Quả bóng đứng yên trên sàn, không đẩy được vật nào nên chưa thể hiện năng lượng chuyển động; khi lăn tới va vào chai, nó đẩy đổ chai, tức là có năng lượng.
+
 ## Ví dụ
 **Ví dụ 1.** Gió làm cánh tua-bin quay. Đâu là nguồn truyền và vật nhận năng lượng? Bước 1. Xác định phần chuyển động ban đầu là không khí đang chuyển động. Bước 2. Gió tác dụng lực lên cánh, truyền năng lượng cho cánh quay. Sau đó chuyển động quay có thể làm máy phát điện hoạt động.
 
 **Ví dụ 2.** Đặt túi nước mát kín vào chậu nước ấm. Sau một lúc túi bớt mát. Năng lượng truyền theo chiều nào? Bước 1. So sánh nhiệt độ ban đầu, nước trong chậu nóng hơn nước trong túi. Bước 2. Năng lượng truyền từ nước ấm qua thành túi tới nước mát dù hai phần nước không hoà lẫn.
+
+**Ví dụ 3.** Quan sát tranh: (a) quả bóng đang lăn đến làm đổ chai nhựa; (b) lò xo bị nén giữ trong hộp. Mỗi trường hợp, vật nào có năng lượng và nhận ra bằng cách nào?
+
+Bước 1: (a) Quả bóng đang lăn tác dụng lực đẩy đổ chai, nên có năng lượng; dấu hiệu là chai đổ. Bước 2: (b) Lò xo nén sẽ đẩy vật khác khi được thả, nên có khả năng tác dụng lực, tức có năng lượng. Bước 3: Cả hai ví dụ đều cho thấy năng lượng gắn với khả năng làm vật khác thay đổi.
 
 ## Dễ nhầm
 - Nhiệt độ và năng lượng là hai đại lượng khác nhau.
@@ -68,3 +81,19 @@ C. Đẩy trên hai độ dốc khác nhau
 D. Giữ mặt sàn và quãng đường đẩy như nhau
 Đáp án: D
 Giải thích: Giữ các điều kiện khác tương đương giúp so sánh ảnh hưởng của lực đẩy.
+
+5. Năng lượng của một vật đặc trưng cho điều gì?
+A. Màu sắc của vật
+B. Khả năng tác dụng lực lên vật khác
+C. Hình dạng của vật
+D. Khối lượng riêng của vật
+Đáp án: B
+Giải thích: Vật có năng lượng khi có thể tác dụng lực, làm vật khác biến đổi.
+
+6. Hình ảnh nào cho thấy một vật có năng lượng?
+A. Quả bóng lăn đẩy đổ chai
+B. Chiếc bút nằm yên trên bàn
+C. Hòn đá đặt dưới đất
+D. Cái ghế đứng yên
+Đáp án: A
+Giải thích: Quả bóng đang chuyển động tác dụng lực làm chai đổ.

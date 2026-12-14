@@ -1,6 +1,7 @@
 ---
 id: anh-9-2-unit-11
 title: Electronic devices
+checked: yes
 nguon: gemini
 timanh: electronic devices; modern technology
 images:
@@ -23,7 +24,7 @@ videos:
 
 ## Kiến thức cần nhớ
 Khi em muốn nói về các thiết bị máy móc quanh mình, em cần nhớ chủ đề Unit 11 giúp chúng ta gọi tên chúng bằng tiếng Anh và nói về công dụng. Dưới đây là tám từ vựng quan trọng em cần ghi nhớ.
-- smartphone /ˈsmɑːtɡfəʊn/: điện thoại thông minh
+- smartphone /ˈsmɑːtfəʊn/: điện thoại thông minh
 - laptop /ˈlæptɒp/: máy tính xách tay
 - printer /ˈprɪntə(r)/: máy in
 - tablet /ˈtæblət/: máy tính bảng

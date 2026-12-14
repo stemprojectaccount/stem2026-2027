@@ -1,6 +1,7 @@
 ---
 id: anh-7-1-unit-6
 title: A visit to a school
+checked: yes
 nguon: gemini
 timanh: school campus Vietnam; students in classroom
 images:
@@ -68,7 +69,7 @@ B: Great. I'm getting hungry.
 Tự nói: giới thiệu hai phòng của trường em và nói học sinh đang làm gì ở đó.
 
 **Reading**
-Last week, a group of visitors came to our school. Our headteacher welcomed them at the gate, and I was their guide. Now we are walking along the corridor. In the science laboratory, some students are doing an experiment. In the library, others are reading quietly. In the gym, a basketball team is training for a competition. The visitors are taking photos and asking many questions. They say our school is clean, modern and friendly. After the tour, we will have lunch together in the canteen. I am very proud because I think our school is a great place to study.
+Today, a group of visitors is at our school. Our headteacher welcomed them at the gate this morning, and I am their guide. Now we are walking along the corridor. In the science laboratory, some students are doing an experiment. In the library, others are reading quietly. In the gym, a basketball team is training for a competition. The visitors are taking photos and asking many questions. They say our school is clean, modern and friendly. After the tour, we will have lunch together in the canteen. I am very proud because I think our school is a great place to study.
 Từ khó: experiment (thí nghiệm), competition (cuộc thi), tour (chuyến tham quan), proud (tự hào).
 
 **Writing**
@@ -90,7 +91,7 @@ Bước 2. Đảo "Is" lên trước chủ ngữ.
 
 ## Dễ nhầm
 - Nhầm hiện tại tiếp diễn với hiện tại đơn. Có "now", "at the moment" thì dùng tiếp diễn.
-- Quên thêm -ing sau động từ khuyết "be".
+- Quên thêm -ing sau trợ động từ "be".
 - Viết sai đuôi -ing: "run" thành "running" (gấp đôi phụ âm), "write" bỏ "e" thành "writing".
 - Nhầm "library" (thư viện) với "bookshop" (hiệu sách).
 

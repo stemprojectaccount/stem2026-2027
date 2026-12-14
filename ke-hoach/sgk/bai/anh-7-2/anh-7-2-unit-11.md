@@ -1,6 +1,7 @@
 ---
 id: anh-7-2-unit-11
 title: Travelling in the future
+checked: yes
 nguon: gemini
 timanh: future transport; futuristic vehicles
 images:
@@ -39,7 +40,7 @@ Em hãy tưởng tượng năm 2050 em đi học bằng xe tự lái trên khôn
 - Cấu trúc: S + will/might + V (nguyên thể). Phủ định: will not (won't), might not.
 
 **Phát âm: trọng âm câu**
-Trong câu, từ mang nghĩa chính được nhấn mạnh. Từ chức năng như "to", "the", "and" thường không nhấn. Ví dụ: I WILL travel BY flying CAR.
+Trong câu, từ mang nghĩa chính được nhấn mạnh. Từ chức năng như "to", "the", "and" thường không nhấn. Ví dụ: I will TRAVEL by FLYING CAR.
 
 **Từ vựng chủ đề mở rộng**
 - **flying car** /ˈflaɪɪŋ kɑː/ (n): ô tô bay
@@ -110,13 +111,13 @@ D. do
 Đáp án: B
 Giải thích: Câu khẳng định chắc chắn về tương lai nên dùng "will". "Might" chỉ khả năng không chắc.
 
-2. Which word has the stress when we say: "People might travel by flying car"?
-A. People
+2. Which word is normally stressed in the sentence "We might travel by flying car"?
+A. We
 B. by
 C. flying
 D. might
 Đáp án: C
-Giải thích: Từ mang nghĩa chính "flying" được nhấn mạnh. "by" là giới từ, "might" là trợ động từ, "People" là chủ ngữ ít nhấn.
+Giải thích: Từ mang nghĩa chính "flying" được nhấn mạnh. "by" là giới từ, "might" là trợ động từ, "We" là đại từ, thường không nhấn.
 
 3. A bus with no driver is called a ___ bus.
 A. solar-powered

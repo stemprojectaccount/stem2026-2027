@@ -22,10 +22,22 @@ Lò xo bị nén hoặc dây cao su bị kéo dãn có thế năng đàn hồi. 
 
 Thức ăn, nhiên liệu và pin lưu trữ hoá năng. Dòng điện truyền điện năng tới thiết bị. Ánh sáng mang quang năng, âm thanh mang năng lượng âm. Nhiệt năng liên quan đến chuyển động hỗn loạn của các hạt cấu tạo nên vật. Khi một vật được làm nóng mà không chuyển thể, nhiệt năng của vật thường tăng.
 
+**Phân loại năng lượng theo tiêu chí.**
+- **Theo dạng năng lượng:** cơ năng (gồm động năng và thế năng), nhiệt năng, điện năng, quang năng (ánh sáng), hoá năng, năng lượng âm.
+- **Theo khả năng tái tạo của nguồn:** nguồn năng lượng tái tạo là nguồn không cạn kiệt hoặc được bổ sung nhanh như ánh nắng Mặt Trời, gió, nước chảy, sinh khối (củi, rơm rạ, khí sinh học khi trồng và khai thác hợp lí), nhiệt từ lòng đất. Nguồn không tái tạo là nguồn hình thành rất chậm, dùng hết thì mất như than đá, dầu mỏ, khí thiên nhiên.
+
 ## Ví dụ
 **Ví dụ 1.** Một xe đồ chơi đứng yên trên đỉnh dốc rồi lăn xuống. Xét hai thời điểm xe còn trên dốc. Bước 1. Lúc đầu xe có thế năng hấp dẫn so với chân dốc và chưa có động năng so với mặt đường. Bước 2. Khi xe lăn xuống, nó có cả động năng và thế năng hấp dẫn vì vẫn ở cao hơn chân dốc.
 
 **Ví dụ 2.** Đèn pin bật sáng nhờ pin. Tìm ba dạng năng lượng liên quan. Bước 1. Pin ban đầu dự trữ hoá năng, sau đó cung cấp điện năng cho đèn. Bước 2. Đèn phát ánh sáng mang quang năng, đồng thời có thể nóng lên.
+
+**Ví dụ 3.** Phân loại theo khả năng tái tạo: gió, dầu mỏ, than đá, nước chảy qua đập, ánh nắng, khí thiên nhiên.
+
+Bước 1: Tái tạo: gió, nước chảy qua đập, ánh nắng. Bước 2: Không tái tạo: dầu mỏ, than đá, khí thiên nhiên. Bước 3: Kiểm tra $3+3=6$ vật, không bỏ sót.
+
+**Ví dụ 4.** Phân loại theo dạng năng lượng: bếp đang đun, xe đang lăn, pin mới, lò xo bị nén.
+
+Bước 1: Bếp đang đun: nhiệt năng. Bước 2: Xe đang lăn: động năng (cơ năng). Bước 3: Pin: hoá năng. Bước 4: Lò xo nén: thế năng đàn hồi (cơ năng).
 
 ## Dễ nhầm
 - Vật đứng yên vẫn có thể có thế năng.
@@ -68,3 +80,19 @@ C. Thế năng hấp dẫn
 D. Thế năng đàn hồi của bìa
 Đáp án: C
 Giải thích: Độ cao của sách so với cùng một mốc tăng.
+
+5. Nguồn năng lượng nào là nguồn tái tạo?
+A. Gió
+B. Than đá
+C. Dầu mỏ
+D. Khí thiên nhiên
+Đáp án: A
+Giải thích: Gió liên tục được hình thành; ba nguồn còn lại là nhiên liệu hoá thạch, hình thành rất chậm.
+
+6. Cơ năng gồm những dạng nào?
+A. Nhiệt năng và điện năng
+B. Động năng và thế năng
+C. Quang năng và hoá năng
+D. Năng lượng âm và nhiệt năng
+Đáp án: B
+Giải thích: Cơ năng bao gồm động năng và thế năng.

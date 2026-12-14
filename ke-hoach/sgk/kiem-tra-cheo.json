@@ -1965,7 +1965,7 @@
   "notes": []
  },
  "anh-6-1-unit-1": {
-  "hash": "5b57ec17f79a",
+  "hash": "72c30f04076b",
   "wrong": [],
   "notes": []
  },
@@ -1975,22 +1975,22 @@
   "notes": []
  },
  "anh-6-1-unit-3": {
-  "hash": "f7256df28c88",
+  "hash": "ef2d91e66df9",
   "wrong": [],
   "notes": []
  },
  "anh-6-1-unit-4": {
-  "hash": "fbbe80427e75",
+  "hash": "aa05e8bd808c",
   "wrong": [],
   "notes": []
  },
  "anh-8-1-unit-1": {
-  "hash": "6ec3395f2afd",
+  "hash": "3d1c79f44391",
   "wrong": [],
   "notes": []
  },
  "anh-8-1-unit-2": {
-  "hash": "ebc9548bbf95",
+  "hash": "d8ab5c1760e0",
   "wrong": [],
   "notes": []
  },
@@ -2149,7 +2149,7 @@
   "notes": []
  },
  "anh-6-1-unit-5": {
-  "hash": "17b8b587352b",
+  "hash": "b6ee49317a15",
   "wrong": [],
   "notes": []
  },
@@ -2159,7 +2159,7 @@
   "notes": []
  },
  "anh-6-2-unit-7": {
-  "hash": "8edbe500586e",
+  "hash": "c18c701798ba",
   "wrong": [],
   "notes": []
  },
@@ -2169,47 +2169,47 @@
   "notes": []
  },
  "anh-6-2-unit-9": {
-  "hash": "8f7de7f9bfe4",
+  "hash": "c76b0b179ef6",
   "wrong": [],
   "notes": []
  },
  "anh-6-2-unit-10": {
-  "hash": "67e4ab9ff1e3",
+  "hash": "0620bb6db8ab",
   "wrong": [],
   "notes": []
  },
  "anh-6-2-unit-11": {
-  "hash": "8f54919be53b",
+  "hash": "cbed6089d643",
   "wrong": [],
   "notes": []
  },
  "anh-6-2-unit-12": {
-  "hash": "0ebfcb5d7088",
+  "hash": "c33b682bac27",
   "wrong": [],
   "notes": []
  },
  "anh-7-1-unit-1": {
-  "hash": "218747d2f74c",
+  "hash": "bd4e88e10ca8",
   "wrong": [],
   "notes": []
  },
  "anh-7-1-unit-2": {
-  "hash": "6bfe12860bb5",
+  "hash": "28a34de3df1d",
   "wrong": [],
   "notes": []
  },
  "anh-7-1-unit-3": {
-  "hash": "ea372fcf3ef7",
+  "hash": "e00cdb212f3d",
   "wrong": [],
   "notes": []
  },
  "anh-8-2-unit-7": {
-  "hash": "ab7a73e1cb74",
+  "hash": "4b805b4e006e",
   "wrong": [],
   "notes": []
  },
  "anh-8-2-unit-8": {
-  "hash": "54d0b3f8947a",
+  "hash": "002019ebee5f",
   "wrong": [],
   "notes": []
  },
@@ -2219,17 +2219,17 @@
   "notes": []
  },
  "anh-8-2-unit-10": {
-  "hash": "a95940e9748b",
+  "hash": "d4f9229969d2",
   "wrong": [],
   "notes": []
  },
  "anh-8-2-unit-11": {
-  "hash": "70a057e62ee8",
+  "hash": "b096e0bc9916",
   "wrong": [],
   "notes": []
  },
  "anh-8-2-unit-12": {
-  "hash": "a20d76189a51",
+  "hash": "57bd9283a7a1",
   "wrong": [],
   "notes": []
  },
@@ -2484,62 +2484,78 @@
   "notes": []
  },
  "anh-7-1-unit-4": {
-  "hash": "6df5ed1dc341",
+  "hash": "878bee347eb1",
   "wrong": [],
   "notes": []
  },
  "anh-7-1-unit-5": {
-  "hash": "dd6af0657830",
+  "hash": "65e793afe5a4",
   "wrong": [],
   "notes": []
  },
  "anh-7-2-unit-7": {
-  "hash": "cfa4c15989b2",
+  "hash": "3cca5ac73701",
   "wrong": [],
   "notes": []
  },
  "anh-7-2-unit-12": {
-  "hash": "97d4a236dc5b",
+  "hash": "655fe8dc5c4a",
   "wrong": [],
-  "notes": []
+  "notes": [
+   "\"Cana**dian**, Ja**pa**nese\" và quy tắc \"phần lớn từ quốc tịch nhấn âm thứ ba tính từ cuối\" sai → Canadian /kəˈneɪdiən/ nhấn \"na\", Japanese /ˌdʒæpəˈniːz/ nhấn \"-nese\" (âm cuối); quy tắc mạo từ \"có the với tên gồm nhiều từ\" sai (Viet Nam, New Zealand, Sri Lanka không có the) → có the với tên có Kingdom/States/Republic... hoặc dạng số nhiều (the Philippines)"
+  ]
  },
  "anh-9-1-unit-1": {
-  "hash": "c40bf9bb0bc4",
+  "hash": "f8efe279c772",
   "wrong": [],
   "notes": []
  },
  "anh-9-1-unit-2": {
-  "hash": "40854585077c",
+  "hash": "564d5493d465",
   "wrong": [],
   "notes": []
  },
  "anh-9-1-unit-3": {
-  "hash": "bd34cf2f1d23",
+  "hash": "f4d0d47451e9",
   "wrong": [],
   "notes": []
  },
  "anh-9-1-unit-4": {
-  "hash": "874984bf8ba7",
+  "hash": "538d8d66973e",
   "wrong": [],
   "notes": []
  },
  "anh-9-1-unit-5": {
-  "hash": "ce846f4f19ea",
+  "hash": "d0b5deecd07b",
   "wrong": [],
   "notes": []
  },
  "anh-9-2-unit-7": {
-  "hash": "d2aa524f57fb",
-  "wrong": [],
+  "hash": "939cd144919d",
+  "wrong": [
+   {
+    "n": 2,
+    "key": "B",
+    "other": "X",
+    "why": "Câu 2 cả bốn từ canyon, waterfall, breathtaking, natural đều nhấn âm tiết thứ nhất nên ghi X (bài không có lỗi kiến thức trong phần nội dung)"
+   }
+  ],
   "notes": []
  },
  "anh-9-2-unit-9": {
-  "hash": "b133e35a8056",
-  "wrong": [],
+  "hash": "2002a8c54281",
+  "wrong": [
+   {
+    "n": 4,
+    "key": "C",
+    "other": "X",
+    "why": "Câu 4 có hai đáp án đúng (\"become\" là câu điều kiện loại 0 vẫn đúng, \"will become\" là loại 1) nên ghi X"
+   }
+  ],
   "notes": []
  },
  "anh-9-2-unit-12": {
-  "hash": "f8bf2251c8cc",
+  "hash": "605f99b845ce",
   "wrong": [],
   "notes": []
  },
@@ -3369,23 +3385,30 @@
   "notes": []
  },
  "anh-7-2-unit-8": {
-  "hash": "9b0d6e111928",
+  "hash": "05bec8561ea0",
   "wrong": [],
   "notes": []
  },
  "anh-7-2-unit-9": {
-  "hash": "67377a9d7f26",
+  "hash": "57c341282335",
   "wrong": [],
   "notes": []
  },
  "anh-7-2-unit-10": {
-  "hash": "2894916e6b8d",
+  "hash": "8f7694f4efbf",
   "wrong": [],
   "notes": []
  },
  "anh-7-2-unit-11": {
-  "hash": "d09848ea7a53",
-  "wrong": [],
+  "hash": "3dbfb98ad265",
+  "wrong": [
+   {
+    "n": 2,
+    "key": "C",
+    "other": "X",
+    "why": "Phần phát âm \"I WILL travel BY flying CAR\" nhấn will và giới từ by, trái chính quy tắc vừa nêu (từ chức năng không nhấn) → \"I will TRAVEL by FLYING CAR\"; câu 2 có hai đáp án đúng (People và flying đều là từ nội dung được nhấn) nên ghi X"
+   }
+  ],
   "notes": []
  },
  "van-7-1-item-038": {
@@ -3771,7 +3794,7 @@
   "notes": []
  },
  "van-8-2-item-059": {
-  "hash": "cba94ce5bd66",
+  "hash": "34a09db5a575",
   "wrong": [],
   "notes": []
  },
@@ -3926,7 +3949,7 @@
   "notes": []
  },
  "van-8-2-unit-8": {
-  "hash": "ddf76e9396e7",
+  "hash": "8994318c3a65",
   "wrong": [],
   "notes": []
  },
@@ -5362,24 +5385,17 @@
   "notes": []
  },
  "van-8-2-item-023": {
-  "hash": "70c622a0e545",
-  "wrong": [
-   {
-    "n": 2,
-    "key": "C",
-    "other": "X",
-    "why": "Câu 2 thiếu ngữ liệu khổ mẫu"
-   }
-  ],
+  "hash": "b352da759b34",
+  "wrong": [],
   "notes": []
  },
  "van-8-2-unit-9": {
-  "hash": "5f37f6311803",
+  "hash": "55a1e1c21a2a",
   "wrong": [],
   "notes": []
  },
  "van-8-2-unit-10": {
-  "hash": "7302e3f49545",
+  "hash": "14ff6a25a525",
   "wrong": [],
   "notes": []
  },
@@ -5681,5 +5697,53 @@
   "hash": "59a2df923214",
   "wrong": [],
   "notes": []
+ },
+ "anh-7-1-unit-6": {
+  "hash": "174392d6599f",
+  "wrong": [],
+  "notes": [
+   "Bài đọc \"Last week, a group of visitors came... I was their guide. Now we are walking...\" tự mâu thuẫn thì (last week/quá khứ nhưng lại Now/hiện tại tiếp diễn) → sửa thành \"Today, a group of visitors is visiting our school... I am their guide\"; mục Dễ nhầm \"động từ khuyết be\" → \"trợ động từ be\" (be không phải động từ khuyết)"
+  ]
+ },
+ "anh-9-1-unit-6": {
+  "hash": "b83eeb411799",
+  "wrong": [],
+  "notes": []
+ },
+ "anh-9-2-unit-8": {
+  "hash": "fa6f13055818",
+  "wrong": [],
+  "notes": [
+   "Phần phát âm \"acCOMmodation, desTInation\" sai trọng âm → accomMOdation/accommoDAtion nhấn \"-da-\" (/əˌkɒməˈdeɪʃn/), destiNAtion nhấn \"-na-\" (/ˌdestɪˈneɪʃn/); mục Dễ nhầm \"HOtel nhấn âm 2\" tự mâu thuẫn (viết hoa HO là âm 1) → hoTEL"
+  ]
+ },
+ "anh-9-2-unit-10": {
+  "hash": "3eb633c8740c",
+  "wrong": [],
+  "notes": []
+ },
+ "anh-9-2-unit-11": {
+  "hash": "6ee51750920a",
+  "wrong": [],
+  "notes": [
+   "Phiên âm smartphone \"/ˈsmɑːtɡfəʊn/\" thừa ký tự ɡ → /ˈsmɑːtfəʊn/"
+  ]
+ },
+ "sudia-7-1-dia-li-lesson-1": {
+  "hash": "7a76e0a5f9c5",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-8-2-dia-li-lesson-10": {
+  "hash": "8d6879f2e901",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-8-2-dia-li-lesson-12": {
+  "hash": "05f81bcc95b3",
+  "wrong": [],
+  "notes": [
+   "\"các mỏ cát thủy văn có giá trị cao\" không phải thuật ngữ địa lí → \"cát thủy tinh (sa khoáng ti-tan)\""
+  ]
  }
 }

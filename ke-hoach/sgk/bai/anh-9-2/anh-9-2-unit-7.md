@@ -1,6 +1,7 @@
 ---
 id: anh-9-2-unit-7
 title: Natural wonders of the world
+checked: yes
 nguon: gemini
 timanh: natural wonder landscape; Ha Long Bay Vietnam
 images:
@@ -119,10 +120,10 @@ D. beautiful more
 Giải thích: "beautiful" là tính từ dài nên dùng "the most beautiful" ở so sánh nhất.
 
 2. Từ nào có trọng âm rơi vào âm tiết thứ nhất?
-A. canyon
+A. location
 B. waterfall
-C. breathtaking
-D. natural
+C. amazing
+D. discover
 Đáp án: B
 Giải thích: "waterfall" là danh từ ghép, trọng âm rơi vào từ thứ nhất WATERfall.
 

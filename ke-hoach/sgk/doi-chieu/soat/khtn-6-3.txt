@@ -1,0 +1,215 @@
+### khtn-6-2-lesson-47 (Khoa học tự nhiên 6: Một số dạng năng lượng)
+## Mục tiêu
+- Phân biệt động năng, thế năng hấp dẫn và thế năng đàn hồi.
+- Nhận biết nhiệt năng, điện năng, quang năng, hoá năng và năng lượng âm qua ví dụ.
+
+## Kiến thức cần nhớ
+Hãy hình dung một quả bóng được giữ trên cao rồi thả cho rơi. Ngay trước khi thả, quả bóng đứng yên nhưng có khả năng làm một vật khác chuyển động nếu rơi trúng nó. Trong lúc rơi, bóng vừa còn ở trên cao vừa đang chuyển động. Một vật có thể có nhiều dạng năng lượng cùng lúc.
+
+Năng lượng của vật do chuyển động gọi là động năng. Với cùng một vật, chuyển động càng nhanh thì động năng càng lớn. Thế năng hấp dẫn gắn với vị trí của vật trong trường hấp dẫn. So với cùng mốc mặt đất, cùng một vật được nâng càng cao thì thế năng hấp dẫn càng lớn.
+
+Lò xo bị nén hoặc dây cao su bị kéo dãn có thế năng đàn hồi. Khi được thả, chúng có thể trở về hình dạng ban đầu và làm vật khác chuyển động. Động năng và thế năng là các dạng cơ năng.
+
+Thức ăn, nhiên liệu và pin lưu trữ hoá năng. Dòng điện truyền điện năng tới thiết bị. Ánh sáng mang quang năng, âm thanh mang năng lượng âm. Nhiệt năng liên quan đến chuyển động hỗn loạn của các hạt cấu tạo nên vật. Khi một vật được làm nóng mà không chuyển thể, nhiệt năng của vật thường tăng.
+
+**Phân loại năng lượng theo tiêu chí.**
+- **Theo dạng năng lượng:** cơ năng (gồm động năng và thế năng), nhiệt năng, điện năng, quang năng (ánh sáng), hoá năng, năng lượng âm.
+- **Theo khả năng tái tạo của nguồn:** nguồn năng lượng tái tạo là nguồn không cạn kiệt hoặc được bổ sung nhanh như ánh nắng Mặt Trời, gió, nước chảy, sinh khối (củi, rơm rạ, khí sinh học khi trồng và khai thác hợp lí), nhiệt từ lòng đất. Nguồn không tái tạo là nguồn hình thành rất chậm, dùng hết thì mất như than đá, dầu mỏ, khí thiên nhiên.
+
+## Ví dụ
+**Ví dụ 1.** Một xe đồ chơi đứng yên trên đỉnh dốc rồi lăn xuống. Xét hai thời điểm xe còn trên dốc. Bước 1. Lúc đầu xe có thế năng hấp dẫn so với chân dốc và chưa có động năng so với mặt đường. Bước 2. Khi xe lăn xuống, nó có cả động năng và thế năng hấp dẫn vì vẫn ở cao hơn chân dốc.
+
+**Ví dụ 2.** Đèn pin bật sáng nhờ pin. Tìm ba dạng năng lượng liên quan. Bước 1. Pin ban đầu dự trữ hoá năng, sau đó cung cấp điện năng cho đèn. Bước 2. Đèn phát ánh sáng mang quang năng, đồng thời có thể nóng lên.
+
+**Ví dụ 3.** Phân loại theo khả năng tái tạo: gió, dầu mỏ, than đá, nước chảy qua đập, ánh nắng, khí thiên nhiên.
+
+Bước 1: Tái tạo: gió, nước chảy qua đập, ánh nắng. Bước 2: Không tái tạo: dầu mỏ, than đá, khí thiên nhiên. Bước 3: Kiểm tra $3+3=6$ vật, không bỏ sót.
+
+**Ví dụ 4.** Phân loại theo dạng năng lượng: bếp đang đun, xe đang lăn, pin mới, lò xo bị nén.
+
+Bước 1: Bếp đang đun: nhiệt năng. Bước 2: Xe đang lăn: động năng (cơ năng). Bước 3: Pin: hoá năng. Bước 4: Lò xo nén: thế năng đàn hồi (cơ năng).
+
+## Dễ nhầm
+- Vật đứng yên vẫn có thể có thế năng.
+- Cần nêu mốc độ cao khi so sánh thế năng hấp dẫn.
+
+## Tóm tắt
+- Chuyển động gắn với động năng.
+- Độ cao và biến dạng đàn hồi gắn với hai dạng thế năng.
+- Một vật có thể mang nhiều dạng năng lượng.
+
+CÂU HỎI
+1. Xe đang chạy có năng lượng nào do chuyển động?
+A. Hoá năng
+B. Động năng
+C. Quang năng
+D. Thế năng đàn hồi
+2. Lò xo bị nén dự trữ dạng năng lượng nào do biến dạng?
+A. Năng lượng âm
+B. Điện năng
+C. Quang năng
+D. Thế năng đàn hồi
+3. Dạng năng lượng dự trữ chủ yếu trong thức ăn mà cơ thể sử dụng là gì?
+A. Hoá năng
+B. Điện năng
+C. Quang năng
+D. Năng lượng âm
+4. Nâng cùng một quyển sách từ ghế lên kệ cao hơn làm tăng đại lượng nào so với sàn?
+A. Khối lượng sách
+B. Số trang
+C. Thế năng hấp dẫn
+D. Thế năng đàn hồi của bìa
+5. Nguồn năng lượng nào là nguồn tái tạo?
+A. Gió
+B. Than đá
+C. Dầu mỏ
+D. Khí thiên nhiên
+6. Cơ năng gồm những dạng nào?
+A. Nhiệt năng và điện năng
+B. Động năng và thế năng
+C. Quang năng và hoá năng
+D. Năng lượng âm và nhiệt năng
+
+### khtn-6-2-lesson-52 (Khoa học tự nhiên 6: Chuyển động nhìn thấy của Mặt Trời. Thiên thể)
+## Mục tiêu
+- Mô tả hướng chuyển động hằng ngày của Mặt Trời nhìn từ mặt đất.
+- Giải thích sự luân phiên ngày đêm và phân biệt một số thiên thể quen thuộc.
+
+## Kiến thức cần nhớ
+Từ sân trường, em thấy bóng cột cờ đổi hướng và độ dài trong ngày. Buổi sáng bóng thường kéo về phía tây, buổi chiều bóng thường kéo về phía đông. Những thay đổi đó cho thấy hướng ánh sáng mặt trời chiếu tới đã thay đổi so với sân trường.
+
+Ở Việt Nam, mỗi ngày ta thường thấy Mặt Trời mọc ở phía đông, lên cao dần rồi hạ thấp và lặn ở phía tây. Đây là chuyển động nhìn thấy từ Trái Đất. Vị trí mọc và lặn có thể lệch về phía bắc hoặc phía nam tuỳ mùa.
+
+Trái Đất tự quay quanh trục từ tây sang đông. Người đứng trên mặt đất cũng chuyển động theo, nên thấy Mặt Trời dịch chuyển trên bầu trời theo chiều ngược lại. Tại mỗi thời điểm, gần một nửa Trái Đất được Mặt Trời chiếu sáng. Một nơi lần lượt đi vào và ra khỏi vùng sáng nên có ngày và đêm luân phiên.
+
+Các vật thể tự nhiên trong không gian như sao, hành tinh và vệ tinh tự nhiên được gọi là thiên thể. Mặt Trời là ngôi sao tự phát sáng. Trái Đất là hành tinh còn Mặt Trăng là vệ tinh tự nhiên của Trái Đất. Ta thấy Mặt Trăng sáng nhờ ánh sáng mặt trời phản xạ.
+
+**Thiên thể phát sáng và thiên thể phản xạ ánh sáng.**
+- **Tự phát sáng:** Mặt Trời và các ngôi sao. Sao là khối khí cực nóng tự phát ra ánh sáng. Ban đêm ta thấy sao như những chấm sáng nhỏ vì chúng rất xa Trái Đất; Mặt Trời trông to và sáng vì gần hơn rất nhiều.
+- **Không tự phát sáng, phản xạ ánh sáng Mặt Trời:** hành tinh (như Sao Kim, Sao Hoả), vệ tinh tự nhiên (như Mặt Trăng), sao chổi. Chúng sáng vì được Mặt Trời chiếu sáng rồi phản xạ một phần ánh sáng về phía Trái Đất.
+- Sao chổi gồm lõi băng và bụi; khi lại gần Mặt Trời thì tạo thành đuôi dài, phản xạ ánh sáng mặt trời nên ta thấy được.
+- Có thể dựa vào ánh sáng để phân biệt: sao nhấp nháy, hành tinh thường sáng ổn định hơn.
+
+## Ví dụ
+**Ví dụ 1.** Dùng đèn và quả địa cầu để minh hoạ bình minh như thế nào? Bước 1. Đặt đèn cố định tượng trưng cho Mặt Trời, đánh dấu vị trí Việt Nam trên quả địa cầu. Bước 2. Quay quả địa cầu từ tây sang đông. Khi điểm đánh dấu vừa từ vùng tối sang vùng sáng, nơi đó bắt đầu ngày mới.
+
+**Ví dụ 2.** Cuối buổi chiều bóng cột cờ kéo dài về phía đông. Mặt Trời ở phía nào? Bước 1. Bóng trên mặt sân nằm về phía đối diện nguồn sáng. Bước 2. Suy ra Mặt Trời ở phía tây. Có thể quan sát bóng thay vì nhìn trực tiếp vào Mặt Trời.
+
+**Ví dụ 3.** Phân loại: Mặt Trời, Sao Hoả, Mặt Trăng, một ngôi sao ban đêm, sao chổi.
+
+Bước 1: Tự phát sáng: Mặt Trời, ngôi sao ban đêm. Bước 2: Phản xạ ánh sáng Mặt Trời: Sao Hoả (hành tinh), Mặt Trăng (vệ tinh), sao chổi. Bước 3: Kiểm tra $2+3=5$.
+
+## Dễ nhầm
+- Chuyển động nhìn thấy trong ngày không chứng minh Mặt Trời quay quanh Trái Đất mỗi ngày.
+- Không phải ngày nào Mặt Trời cũng mọc đúng điểm chính đông.
+
+## Tóm tắt
+- Trái Đất quay từ tây sang đông.
+- Ta thấy Mặt Trời đi từ phía đông sang phía tây.
+- Sự tự quay gây luân phiên ngày và đêm.
+
+CÂU HỎI
+1. Trái Đất tự quay quanh trục theo chiều nào?
+A. Từ đông sang tây
+B. Từ tây sang đông
+C. Từ bắc xuống nam
+D. Từ nam lên bắc
+2. Vật nào là một ngôi sao?
+A. Trái Đất
+B. Mặt Trăng
+C. Sao Hoả
+D. Mặt Trời
+3. Trong mô hình, một điểm chuyển từ vùng sáng sang vùng tối ứng với lúc nào?
+A. Hoàng hôn
+B. Bình minh
+C. Giữa trưa
+D. Giữa đêm
+4. Cách nào phù hợp để tìm hiểu sự thay đổi hướng ánh sáng trong ngày?
+A. Nhìn thẳng Mặt Trời
+B. Nhìn Mặt Trời qua kính lúp
+C. Đánh dấu bóng một cọc thẳng đứng ở nhiều thời điểm
+D. Chỉ đo nhiệt độ một lần
+5. Thiên thể nào tự phát ra ánh sáng?
+A. Mặt Trăng
+B. Sao Hoả
+C. Ngôi sao
+D. Sao chổi
+6. Vì sao ta nhìn thấy được sao chổi?
+A. Sao chổi phản xạ ánh sáng Mặt Trời
+B. Sao chổi tự phát ra ánh sáng như sao
+C. Nhờ ánh sáng đèn trên mặt đất
+D. Nhờ ánh sáng của Mặt Trăng chiếu tới
+
+### khtn-6-2-lesson-53 (Khoa học tự nhiên 6: Mặt Trăng)
+## Mục tiêu
+- Mô tả sự thay đổi phần sáng của Mặt Trăng nhìn từ Trái Đất.
+- Dùng mô hình để giải thích các pha của Mặt Trăng.
+
+## Kiến thức cần nhớ
+Nếu cùng nhìn bầu trời vào những ngày khác nhau, ta có thể thấy trăng mảnh như lưỡi liềm, trăng nửa đĩa hoặc trăng sáng gần tròn. Mặt Trăng vẫn có dạng gần hình cầu. Điều thay đổi là phần được chiếu sáng mà người quan sát ở Trái Đất nhìn thấy.
+
+Mặt Trăng là vệ tinh tự nhiên chuyển động quanh Trái Đất. Mặt Trăng không tự phát ra ánh sáng nhìn thấy như Mặt Trời. Ánh sáng mặt trời chiếu tới bề mặt Mặt Trăng rồi phản xạ một phần về phía Trái Đất, nhờ đó ta thấy trăng.
+
+Thông thường, Mặt Trời chiếu sáng gần một nửa quả cầu Mặt Trăng. Khi Mặt Trăng chuyển động quanh Trái Đất, vị trí tương đối của ba thiên thể thay đổi. Có lúc nửa được chiếu sáng gần như quay hết về phía ta, có lúc lại gần như quay hẳn ra xa. Mỗi hình dạng phần sáng nhìn thấy được gọi là một pha của Mặt Trăng.
+
+Từ pha không trăng, phần sáng nhìn thấy lớn dần qua lưỡi liềm, bán nguyệt và trăng khuyết đến trăng tròn. Sau đó phần sáng nhỏ dần, trở về pha không trăng. Chu kì từ một lần trăng tròn đến lần trăng tròn tiếp theo kéo dài khoảng 29,5 ngày.
+
+**Làm mô hình các pha của Mặt Trăng.** Chuẩn bị: một đèn pin (Mặt Trời) đặt cố định trên bàn, một quả bóng nhỏ (Mặt Trăng), em là người quan sát trên Trái Đất; làm trong phòng tối.
+- Vị trí 1: đứng quay mặt về phía đèn, giơ bóng ở giữa em và đèn, hơi cao hơn đầu. Nửa sáng của bóng quay ra phía đèn, nhìn từ em thấy mặt tối: không trăng.
+- Vị trí 2: giữ bóng, quay người một phần tư vòng: thấy nửa đĩa sáng: bán nguyệt (trăng thượng huyền hoặc hạ huyền tuỳ chiều).
+- Vị trí 3: quay thêm một phần tư vòng để quay lưng với đèn, giơ bóng cao hơn đầu, thấy gần trọn đĩa sáng: trăng tròn.
+- Vị trí tiếp theo: lặp lại các hình bán nguyệt rồi lưỡi liềm.
+
+**Vẽ hình giải thích.** Vẽ Mặt Trời một bên, Trái Đất ở giữa, quanh Trái Đất vẽ 8 vị trí của Mặt Trăng. Tô sáng nửa Mặt Trăng hướng về Mặt Trời. Từ Trái Đất nhìn lên, vẽ phần sáng thấy được ở mỗi vị trí. Hình vẽ chỉ minh hoạ, kích thước và khoảng cách không đúng tỉ lệ.
+
+## Ví dụ
+**Ví dụ 1.** Vì sao lúc bán nguyệt ta chỉ thấy nửa đĩa trăng sáng dù Mặt Trời vẫn chiếu sáng gần nửa quả cầu? Bước 1. Xác định phần quay về phía người quan sát. Bước 2. Ở vị trí này, chỉ một nửa đĩa nhìn thấy nằm trong vùng sáng, nửa kia ở phía tối.
+
+**Ví dụ 2.** Dùng đèn cố định và quả bóng sáng màu để tạo hình trăng tròn ra sao? Bước 1. Đặt bóng ở phía đối diện đèn qua vị trí người quan sát, nâng bóng cao hơn bóng đầu người. Bước 2. Nhìn phần bóng hướng về mình. Gần toàn bộ đĩa nhìn thấy được đèn chiếu sáng.
+
+**Ví dụ 3.** Trong hình vẽ, Mặt Trăng nằm giữa Mặt Trời và Trái Đất. Pha nào?
+
+Bước 1: Nửa sáng của Mặt Trăng quay về phía Mặt Trời, tức quay ra xa Trái Đất. Bước 2: Từ Trái Đất ta thấy nửa tối. Bước 3: Đó là pha không trăng.
+
+**Ví dụ 4.** Trong mô hình, bóng ở vị trí vuông góc với đường nối đèn và đầu người. Em thấy gì? Bước 1: Một nửa bóng được đèn chiếu, nửa kia tối. Bước 2: Từ vị trí quan sát chỉ thấy một nửa đĩa sáng, đó là bán nguyệt.
+
+## Dễ nhầm
+- Các pha thông thường không phải do bóng Trái Đất che Mặt Trăng.
+- Nửa đĩa sáng không có nghĩa Mặt Trăng bị mất một nửa.
+
+## Tóm tắt
+- Mặt Trăng phản xạ ánh sáng mặt trời.
+- Vị trí tương đối làm thay đổi phần sáng nhìn thấy.
+- Các pha lặp lại theo chu kì.
+
+CÂU HỎI
+1. Ánh sáng giúp ta thấy trăng chủ yếu đến từ đâu?
+A. Ánh sáng mặt trời phản xạ trên Mặt Trăng
+B. Đèn trên Trái Đất
+C. Lửa trên Mặt Trăng
+D. Mây phát sáng
+2. Khi nào gần toàn bộ đĩa trăng nhìn từ Trái Đất sáng?
+A. Không trăng
+B. Trăng lưỡi liềm
+C. Trăng tròn
+D. Bán nguyệt
+3. Hai lần trăng tròn liên tiếp cách nhau khoảng bao lâu?
+A. Một ngày
+B. 29,5 ngày
+C. Một năm
+D. Sáu tháng
+4. Khi phần sáng tăng dần sau pha không trăng, pha nào đến trước trăng tròn?
+A. Không còn Mặt Trăng
+B. Nhật thực bắt buộc
+C. Nguyệt thực bắt buộc
+D. Bán nguyệt đầu tháng
+5. Trong mô hình, quả bóng nằm giữa đèn và đầu người quan sát. Em nhìn thấy pha nào?
+A. Trăng tròn
+B. Không trăng (mặt tối)
+C. Bán nguyệt
+D. Lưỡi liềm sáng nhất
+6. Trong hình vẽ các pha của Mặt Trăng, nửa nào của Mặt Trăng luôn được tô sáng?
+A. Nửa hướng về Mặt Trời
+B. Nửa hướng về Trái Đất
+C. Nửa phía trên
+D. Nửa bên trái

@@ -1,6 +1,7 @@
 ---
 id: sudia-8-2-dia-li-lesson-12
 title: Môi trường và tài nguyên biển đảo Việt Nam
+checked: yes
 nguon: gemini
 timanh: ocean environment; vietnam marine resources
 images:
@@ -18,7 +19,7 @@ videos:
 ## Kiến thức cần nhớ
 Em thấy biển nước ta rất đẹp và giàu có, nhưng liệu nguồn tài nguyên ấy có bị cạn kiệt nếu chúng ta không biết cách giữ gìn hay không?
 - Môi trường biển đảo: Nước ta có vùng biển rộng lớn với nhiều hệ sinh thái phong phú như rừng ngập mặn, rạn san hô và cỏ biển. Hiện nay, môi trường biển ở một số nơi đang bị ô nhiễm do rác thải sinh hoạt, dầu mỏ và nước thải chưa qua xử lý.
-- Tài nguyên khoáng sản: Biển Việt Nam giàu dầu mỏ, khí tự nhiên ở thềm lục địa, cùng với trữ lượng muối biển lớn và các mỏ cát thủy văn có giá trị cao.
+- Tài nguyên khoáng sản: Biển Việt Nam giàu dầu mỏ, khí tự nhiên ở thềm lục địa, cùng với trữ lượng muối biển lớn và các mỏ cát thuỷ tinh, ti-tan có giá trị cao.
 - Tài nguyên sinh vật: Nguồn hải sản vô cùng phong phú với hàng ngàn loài cá, tôm và rong biển tạo điều kiện phát triển ngành thủy sản.
 - Tài nguyên du lịch: Dọc bờ biển có nhiều bãi tắm đẹp và các hòn đảo kỳ vĩ thu hút khách du lịch trong và ngoài nước.
 - Biện pháp bảo vệ: Em cần nâng cao ý thức bảo vệ môi trường, không vứt rác bừa bãi khi đi biển, đồng thời nhà nước cần quản lý chặt chẽ việc khai thác tài nguyên đi đôi với bảo vệ thiên nhiên.

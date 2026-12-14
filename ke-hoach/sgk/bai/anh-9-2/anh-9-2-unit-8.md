@@ -1,6 +1,7 @@
 ---
 id: anh-9-2-unit-8
 title: Tourism
+checked: yes
 nguon: gemini
 timanh: tourism vietnam; travel destinations
 images:
@@ -26,7 +27,7 @@ Em hãy tưởng tượng em đang lên kế hoạch cho một chuyến đi cùn
 
 - **Từ vựng chính:** tour (chuyến đi), guide (hướng dẫn viên), sightseeing (ngắm cảnh), package (gói du lịch), brochure (tờ quảng cáo), itinerary (lịch trình), destination (điểm đến), accommodation (nơi lưu trú).
 - **Ngữ pháp:** Câu hỏi với "How much", "How long", "What time", "Where". Ví dụ: How much does the tour cost? How long does the trip last?
-- **Phát âm:** Trọng âm từ có 3 âm tiết trở lên (ví dụ: acCOMmodation, desTI nation). Ngữ điệu xuống cuối câu hỏi Wh-.
+- **Phát âm:** Trọng âm từ có 3 âm tiết trở lên (từ đuôi -tion nhấn vào âm tiết ngay trước đuôi: accommo**da**tion, desti**na**tion). Ngữ điệu xuống cuối câu hỏi Wh-.
 
 **Từ vựng chủ đề mở rộng**
 - **resort** /rɪˈzɔːt/ (n): khu nghỉ dưỡng
@@ -78,7 +79,7 @@ Bước 3. Hỏi tiếp: What time do we start? We start at 6 a.m.
 ## Dễ nhầm
 - "How much" hỏi giá, "How many" hỏi số lượng đếm được. Không dùng lẫn.
 - "Trip" là chuyến đi ngắn, "journey" là hành trình dài, "travel" là động từ hoặc danh từ chung.
-- Trọng âm: "HOtel" nhấn âm 2, "BROchure" nhấn âm 1, dễ đọc sai.
+- Trọng âm: "hoTEL" nhấn âm 2, "BROchure" nhấn âm 1, dễ đọc sai.
 
 ## Tóm tắt
 - Học 8 từ vựng du lịch và cách dùng trong câu.

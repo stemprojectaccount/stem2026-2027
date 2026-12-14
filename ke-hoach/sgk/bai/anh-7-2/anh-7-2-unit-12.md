@@ -1,6 +1,7 @@
 ---
 id: anh-7-2-unit-12
 title: English-speaking countries
+checked: yes
 nguon: gemini
 timanh: English speaking countries map; flags of English speaking countries
 images:
@@ -40,7 +41,7 @@ Em hãy tưởng tượng lớp em có một bạn mới đến từ nước ngo
 - Lưu ý: tên nước khác tính từ quốc tịch. Ví dụ England là tên nước, còn English là tính từ quốc tịch và cũng là tên ngôn ngữ.
 
 **Phát âm: trọng âm của từ chỉ quốc tịch**
-Phần lớn từ chỉ quốc tịch có trọng âm rơi vào âm tiết thứ ba tính từ cuối. Ví dụ: Cana**dian**, Aust**ra**lian, Ja**pa**nese. Em đọc to và vỗ tay vào âm tiết được nhấn để nhớ lâu hơn.
+Từ chỉ quốc tịch đuôi **-ian** nhấn vào âm tiết ngay trước đuôi: Ca**na**dian /kəˈneɪdiən/, Aus**tra**lian /ɒˈstreɪliən/. Từ đuôi **-ese** nhấn vào chính đuôi này: Japan**ese** /ˌdʒæpəˈniːz/, Vietnam**ese**. Em đọc to và vỗ tay vào âm tiết được nhấn để nhớ lâu hơn.
 
 **Từ vựng chủ đề mở rộng**
 - **landmark** /ˈlændmɑːk/ (n): địa danh nổi bật
@@ -55,7 +56,7 @@ Phần lớn từ chỉ quốc tịch có trọng âm rơi vào âm tiết thứ
 - **flag** /flæɡ/ (n): lá cờ
 
 **Ngữ pháp: mạo từ the với tên nước và câu hỏi về quê hương**
-- Hầu hết tên nước không có the: Viet Nam, Australia, Canada. Có the với tên gồm nhiều từ hoặc số nhiều: the United States, the United Kingdom, the Philippines.
+- Hầu hết tên nước không có the: Viet Nam, Australia, Canada. Có the với tên chứa các từ như States, Kingdom, Republic hoặc tên ở dạng số nhiều: the United States, the United Kingdom, the Philippines.
 - Hỏi: Where are you from? / What is your nationality? Trả lời: I'm from Canada. I'm Canadian.
 - Đúng: She lives in the United Kingdom. The capital of Australia is Canberra.
 - Sai: She lives in United Kingdom. / He is from the Viet Nam.
@@ -93,7 +94,7 @@ Bước 2. Viết câu: England is in Europe. Its capital is London. People spea
 - Nhầm tên nước với tính từ quốc tịch. England là nước, English là quốc tịch và ngôn ngữ.
 - Nhầm cách dùng giới từ. Ta nói from + tên nước, không nói from + tính từ quốc tịch.
 - Nhầm viết hoa. Tên nước, tính từ quốc tịch và tên ngôn ngữ đều phải viết hoa chữ cái đầu.
-- Nhầm trọng âm. Không phải từ quốc tịch nào cũng nhấn âm tiết thứ ba, em cần nghe và đọc theo mẫu.
+- Nhầm trọng âm. Từ đuôi -ian và từ đuôi -ese có trọng âm khác nhau, em cần nghe và đọc theo mẫu.
 
 ## Tóm tắt
 - Có nhiều nước nói tiếng Anh trên các châu lục khác nhau.
@@ -132,7 +133,7 @@ B. English
 C. Chinese
 D. French
 Đáp án: A
-Giải thích: Canadian có trọng âm ở âm tiết thứ ba tính từ cuối là na. Các từ còn lại có trọng âm ở âm tiết đầu hoặc âm tiết cuối.
+Giải thích: Canadian nhấn vào âm tiết na, ngay trước đuôi -ian. Các từ còn lại có trọng âm ở âm tiết đầu hoặc âm tiết cuối.
 
 5. According to the reading, why do many signs in Canada have two languages?
 A. There are too many tourists.

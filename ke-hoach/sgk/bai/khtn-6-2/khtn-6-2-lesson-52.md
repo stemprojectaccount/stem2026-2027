@@ -22,10 +22,20 @@ Trái Đất tự quay quanh trục từ tây sang đông. Người đứng trê
 
 Các vật thể tự nhiên trong không gian như sao, hành tinh và vệ tinh tự nhiên được gọi là thiên thể. Mặt Trời là ngôi sao tự phát sáng. Trái Đất là hành tinh còn Mặt Trăng là vệ tinh tự nhiên của Trái Đất. Ta thấy Mặt Trăng sáng nhờ ánh sáng mặt trời phản xạ.
 
+**Thiên thể phát sáng và thiên thể phản xạ ánh sáng.**
+- **Tự phát sáng:** Mặt Trời và các ngôi sao. Sao là khối khí cực nóng tự phát ra ánh sáng. Ban đêm ta thấy sao như những chấm sáng nhỏ vì chúng rất xa Trái Đất; Mặt Trời trông to và sáng vì gần hơn rất nhiều.
+- **Không tự phát sáng, phản xạ ánh sáng Mặt Trời:** hành tinh (như Sao Kim, Sao Hoả), vệ tinh tự nhiên (như Mặt Trăng), sao chổi. Chúng sáng vì được Mặt Trời chiếu sáng rồi phản xạ một phần ánh sáng về phía Trái Đất.
+- Sao chổi gồm lõi băng và bụi; khi lại gần Mặt Trời thì tạo thành đuôi dài, phản xạ ánh sáng mặt trời nên ta thấy được.
+- Có thể dựa vào ánh sáng để phân biệt: sao nhấp nháy, hành tinh thường sáng ổn định hơn.
+
 ## Ví dụ
 **Ví dụ 1.** Dùng đèn và quả địa cầu để minh hoạ bình minh như thế nào? Bước 1. Đặt đèn cố định tượng trưng cho Mặt Trời, đánh dấu vị trí Việt Nam trên quả địa cầu. Bước 2. Quay quả địa cầu từ tây sang đông. Khi điểm đánh dấu vừa từ vùng tối sang vùng sáng, nơi đó bắt đầu ngày mới.
 
 **Ví dụ 2.** Cuối buổi chiều bóng cột cờ kéo dài về phía đông. Mặt Trời ở phía nào? Bước 1. Bóng trên mặt sân nằm về phía đối diện nguồn sáng. Bước 2. Suy ra Mặt Trời ở phía tây. Có thể quan sát bóng thay vì nhìn trực tiếp vào Mặt Trời.
+
+**Ví dụ 3.** Phân loại: Mặt Trời, Sao Hoả, Mặt Trăng, một ngôi sao ban đêm, sao chổi.
+
+Bước 1: Tự phát sáng: Mặt Trời, ngôi sao ban đêm. Bước 2: Phản xạ ánh sáng Mặt Trời: Sao Hoả (hành tinh), Mặt Trăng (vệ tinh), sao chổi. Bước 3: Kiểm tra $2+3=5$.
 
 ## Dễ nhầm
 - Chuyển động nhìn thấy trong ngày không chứng minh Mặt Trời quay quanh Trái Đất mỗi ngày.
@@ -68,3 +78,19 @@ C. Đánh dấu bóng một cọc thẳng đứng ở nhiều thời điểm
 D. Chỉ đo nhiệt độ một lần
 Đáp án: C
 Giải thích: Vị trí bóng phản ánh hướng ánh sáng mà không cần nhìn trực tiếp vào Mặt Trời.
+
+5. Thiên thể nào tự phát ra ánh sáng?
+A. Mặt Trăng
+B. Sao Hoả
+C. Ngôi sao
+D. Sao chổi
+Đáp án: C
+Giải thích: Ngôi sao tự phát sáng; các thiên thể còn lại phản xạ ánh sáng Mặt Trời.
+
+6. Vì sao ta nhìn thấy được sao chổi?
+A. Sao chổi phản xạ ánh sáng Mặt Trời
+B. Sao chổi tự phát ra ánh sáng như sao
+C. Nhờ ánh sáng đèn trên mặt đất
+D. Nhờ ánh sáng của Mặt Trăng chiếu tới
+Đáp án: A
+Giải thích: Sao chổi không tự phát sáng mà phản xạ ánh sáng từ Mặt Trời.

@@ -1,6 +1,7 @@
 ---
 id: anh-9-2-unit-9
 title: World englishes
+checked: yes
 nguon: gemini
 timanh: world englishes map; english speaking countries flags
 images:
@@ -123,8 +124,8 @@ D. English are spoken in many countries.
 Đáp án: B
 Giải thích: Câu bị động đúng cấu trúc S + be + V3/ed: is spoken.
 
-4. If you practise every day, you ______ more fluent.
-A. become
+4. If you practise every day, you ______ more fluent next year.
+A. became to
 B. became
 C. will become
 D. would become

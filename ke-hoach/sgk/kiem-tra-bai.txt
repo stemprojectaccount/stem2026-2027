@@ -1,49 +1,17 @@
-anh-6-1-unit-1 | My new school | MONG 4 câu hỏi
 anh-6-1-unit-2 | My house | MONG 4 câu hỏi
-anh-6-1-unit-3 | My friends | MONG 4 câu hỏi
-anh-6-1-unit-4 | My neighbourhood | MONG 4 câu hỏi
-anh-6-1-unit-5 | Natural wonders of viet nam | MONG 4 câu hỏi
 anh-6-1-unit-6 | Our tet holiday | MONG 4 câu hỏi
-anh-6-2-unit-7 | Television | MONG 4 câu hỏi
 anh-6-2-unit-8 | Sports and games | MONG 4 câu hỏi
-anh-6-2-unit-9 | Cities of the world | MONG 4 câu hỏi
-anh-6-2-unit-10 | Our houses in the future | MONG 4 câu hỏi
-anh-6-2-unit-11 | Our greener world | MONG 4 câu hỏi
-anh-6-2-unit-12 | Robots | MONG 4 câu hỏi
-anh-7-1-unit-1 | Hobbies | MONG 4 câu hỏi
-anh-7-1-unit-2 | Healthy living | MONG 4 câu hỏi
-anh-7-1-unit-3 | Community service | MONG 4 câu hỏi
-anh-7-1-unit-4 | Music and arts | MONG 4 câu hỏi
-anh-7-1-unit-5 | Food and drink | MONG 4 câu hỏi
-anh-7-2-unit-7 | Traffic | MONG 1688 kí tự; MONG 4 câu hỏi
-anh-7-2-unit-8 | Films | MONG 1677 kí tự; MONG 4 câu hỏi
-anh-7-2-unit-9 | Festivals around the world | MONG 1582 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-anh-7-2-unit-10 | Energy sources | MONG 4 câu hỏi
-anh-7-2-unit-11 | Travelling in the future | MONG 4 câu hỏi
-anh-7-2-unit-12 | English-speaking countries | MONG 4 câu hỏi
-anh-8-1-unit-1 | Leisure time | MONG 4 câu hỏi
-anh-8-1-unit-2 | Life in the countryside | MONG 4 câu hỏi
+anh-7-2-unit-9 | Festivals around the world | MONG dưới 2 ví dụ đánh số
 anh-8-1-unit-3 | Teenagers | MONG 4 câu hỏi
 anh-8-1-unit-4 | Ethnic groups of viet nam | MONG 4 câu hỏi
 anh-8-1-unit-5 | Our customs and traditions | MONG 4 câu hỏi
 anh-8-1-unit-6 | Lifestyles | MONG 4 câu hỏi
-anh-8-2-unit-7 | Environmental protection | MONG 4 câu hỏi
-anh-8-2-unit-8 | Shopping | MONG 4 câu hỏi
 anh-8-2-unit-9 | Natural disasters | MONG 4 câu hỏi
-anh-8-2-unit-10 | Communication in the future | MONG 4 câu hỏi
-anh-8-2-unit-11 | Science and technology | MONG 4 câu hỏi
-anh-8-2-unit-12 | Life on other planets | MONG 4 câu hỏi
-anh-9-1-unit-1 | Local community | MONG 4 câu hỏi
-anh-9-1-unit-2 | City life | MONG 4 câu hỏi
-anh-9-1-unit-3 | Healthy living for teens | MONG 4 câu hỏi
-anh-9-1-unit-4 | Remembering the past | MONG 4 câu hỏi
-anh-9-1-unit-5 | Our experiences | MONG 4 câu hỏi
 anh-9-1-unit-6 | Vietnamese lifestyle: Then and now | MONG dưới 2 ví dụ đánh số
-anh-9-2-unit-7 | Natural wonders of the world | MONG 4 câu hỏi
-anh-9-2-unit-9 | World englishes | MONG 1743 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
+anh-9-2-unit-9 | World englishes | MONG dưới 2 ví dụ đánh số
 anh-9-2-unit-10 | Planet earth | MONG dưới 2 ví dụ đánh số
 anh-9-2-unit-11 | Electronic devices | MONG dưới 2 ví dụ đánh số
-anh-9-2-unit-12 | Career choices | MONG 1153 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
+anh-9-2-unit-12 | Career choices | MONG dưới 2 ví dụ đánh số
 gdcd-6-1-lesson-1 | Tự hào về truyền thống gia đình, dòng họ | MONG 4 câu hỏi
 gdcd-6-1-lesson-4 | Tôn trọng sự thật | MONG 4 câu hỏi
 gdcd-6-2-lesson-9 | Công dân nước Cộng hoà xã hội chủ nghĩa Việt Nam | MONG 4 câu hỏi
@@ -602,7 +570,6 @@ van-8-2-item-050 | Diễn từ ứng khẩu của thủ lĩnh da đỏ Xi-át-t�
 van-8-2-item-051 | Thực hành tiếng Việt | MONG 1090 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-8-2-item-054 | Viết văn bản kiến nghị về một vấn đề của đời sống | MONG 1408 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-8-2-item-056 | Thảo luận về một vấn đề trong đời sống phù hợp với lứa tuổi (tổ chức hợp lí nề nếp sinh hoạt của bản thân) | MONG 1414 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-van-8-2-item-059 | “Dấu chân sinh thái” của mỗi người và thông điệp từ Trái Đất (Dương Xuân Thảo) | MONG 1552 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-8-2-item-063 | Thách thức đầu tiên | MONG 1500 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-8-2-item-064 | Đọc như một hành trình | MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-8-2-item-066 | Thách thức thứ hai | MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
@@ -610,9 +577,6 @@ van-8-2-item-067 | Kết nối cộng đồng người đọc | MONG 1506 kí t�
 van-8-2-item-069 | Về đích: Ngày hội với sách | MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-8-2-unit-6 | Chân dung cuộc sống | MONG 4 câu hỏi
 van-8-2-unit-7 | Tin yêu và ước vọng | MONG 1417 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-van-8-2-unit-8 | Nhà văn và trang viết | MONG 4 câu hỏi
-van-8-2-unit-9 | Hôm nay và ngày mai | MONG 1498 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-van-8-2-unit-10 | Sách – người bạn đồng hành | MONG 1522 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 van-9-1-item-003 | Chuyện người con gái Nam Xương (Nguyễn Dữ) | MONG 4 câu hỏi
 van-9-1-item-004 | Thực hành tiếng Việt | MONG 4 câu hỏi
 van-9-1-item-005 | Dế chọi (Bồ Tùng Linh) | MONG 4 câu hỏi
