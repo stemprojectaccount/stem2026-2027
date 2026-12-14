@@ -11,7 +11,7 @@ import html2canvas from "html2canvas";
 import { useReactToPrint } from "react-to-print";
 import { buildPublicLessonUrl } from "../lib/shareLink";
 import EasyReadPanel from "./support/EasyReadPanel";
-import { LessonImages, LessonVideos, YouTubeSearchLink, useLessonMedia } from "./LessonMedia";
+import { LessonImages, LessonVideos, useLessonMedia } from "./LessonMedia";
 import { isSgkId } from "../lib/sgk";
 import { apiUrl } from "../lib/apiBase";
 import { loudAudio } from "../lib/loudAudio";
@@ -2752,9 +2752,9 @@ export default function LessonReader({
 
           {!imagesInText && <LessonImages images={media.images} />}
           <LessonVideos videos={media.videos} />
-          {media.looking ? (
+          {media.looking && (
             <p role="status" className="mt-8 text-base text-slate-600">Đang tìm hình ảnh và video cho bài này…</p>
-          ) : !media.videos?.length && <YouTubeSearchLink lesson={lesson} />}
+          )}
 
           {/* End of lesson: mark it done or take its quiz */}
           <div className="not-prose mt-10 flex flex-wrap gap-3 border-t border-slate-200 pt-6">

@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { ExternalLink, Play, X } from "lucide-react";
+import { Play, X } from "lucide-react";
 import type { Lesson, LessonImage, LessonVideo } from "../types";
 import { apiUrl } from "../lib/apiBase";
 import { isSgkId } from "../lib/sgk";
@@ -88,6 +88,8 @@ function Video({ video }: { video: LessonVideo }) {
             title={video.title}
             allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; fullscreen"
             allowFullScreen
+            // no allow-popups: the logo and title inside the player cannot take the student out to YouTube
+            sandbox="allow-scripts allow-same-origin allow-presentation"
             // YouTube refuses to play without a referrer (error 153)
             referrerPolicy="strict-origin-when-cross-origin"
             className="absolute inset-0 size-full border-0"
@@ -133,21 +135,6 @@ export function LessonVideos({ videos }: { videos?: LessonVideo[] }) {
         <p className="text-base text-slate-700">Cần có mạng để xem video.</p>
       )}
     </section>
-  );
-}
-
-/** Opens YouTube's own search in a new tab; shown when a lesson has no checked video. */
-export function YouTubeSearchLink({ lesson }: { lesson: Lesson }) {
-  const q = `${lesson.title} ${lesson.bookName}`.trim();
-  return (
-    <a
-      href={`https://www.youtube.com/results?search_query=${encodeURIComponent(q)}`}
-      target="_blank"
-      rel="noreferrer"
-      className="not-prose mt-8 inline-flex min-h-11 items-center gap-2 rounded-lg border border-slate-300 px-4 text-base font-semibold text-[#0f766e] hover:bg-[#f0fdfa]"
-    >
-      Tìm video bài này trên YouTube <ExternalLink aria-hidden="true" className="size-4" />
-    </a>
   );
 }
 
