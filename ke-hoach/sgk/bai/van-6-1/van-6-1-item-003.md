@@ -36,6 +36,13 @@ Trong lớp có một bạn rất khoẻ, hay chế giễu người gầy yếu.
 
 **Ý nghĩa.** Có sức mạnh mà thiếu suy nghĩ thì dễ làm hại người khác. Biết nhận lỗi là bước đầu để lớn lên.
 
+**Nêu ấn tượng chung, tìm đề tài và chi tiết tiêu biểu**
+- Ấn tượng chung: nói ngắn điều đọng lại nhất sau khi đọc, như "em thương Dế Choắt".
+- Đề tài: hỏi "truyện viết về ai, về chuyện gì?". Ở đây là đời sống loài vật được nhân hoá, nói về quan hệ hàng xóm và hậu quả của thói kiêu căng.
+- Chi tiết tiêu biểu: chi tiết làm rõ nhất tính cách hoặc ý nghĩa, như việc Mèn trêu chị Cốc rồi trốn vào hang, để mặc Choắt chịu đòn.
+
+**Liên hệ bản thân.** Làm ba bước: nêu bài học; nhớ một việc em từng gặp giống thế; nói em sẽ làm khác đi thế nào.
+
 ## Ví dụ
 **Ví dụ 1.** Dế Mèn đáng khen hay đáng trách?
 Bước 1. Đáng khen: sống tự lập, ăn ở điều độ, biết ân hận trước nấm mộ bạn.
@@ -44,6 +51,15 @@ Bước 3. Kết luận: Mèn còn non dại, nhưng biết hối lỗi nên có
 
 **Ví dụ 2.** Viết một câu nêu bài học, có kèm lí do.
 Gợi ý: Trước khi đùa, em cần nghĩ xem ai có thể bị tổn thương, vì Dế Mèn chỉ trêu cho vui mà Dế Choắt mất mạng.
+
+**Ví dụ 3.** Phân tích Dế Mèn (bốn phương diện).
+
+| Phương diện | Biểu hiện ở Dế Mèn |
+|---|---|
+| Hình dáng | Thân hình khoẻ mạnh, cậu rất tự hào về vẻ ngoài |
+| Hành động | Trêu chị Cốc rồi trốn; sau đó chôn cất Choắt |
+| Lời nói | Giọng kẻ cả khi từ chối Choắt |
+| Ý nghĩ | Lúc đầu coi thường Choắt, về sau ân hận |
 
 ## Dễ nhầm
 - Cho rằng bài học chỉ là đừng trêu chị Cốc. Bài học rộng hơn: bỏ thói kiêu căng, hung hăng và biết nghĩ trước khi làm.
@@ -86,3 +102,19 @@ C. Chỉ nên đùa với những bạn khoẻ hơn mình
 D. Đùa xong thì nên lánh đi cho được an toàn
 Đáp án: B
 Giải thích: Mèn đùa mà không nghĩ, người chịu hậu quả lại là Choắt. Vì vậy cần nghĩ trước khi làm.
+
+5. Khi phân tích Dế Mèn qua phương diện ý nghĩ, chi tiết nào phù hợp?
+A. Mèn nghĩ lại và thấy ân hận trước mộ Dế Choắt
+B. Mèn đi đứng oai vệ trước cửa hang
+C. Mèn hát để trêu chị Cốc
+D. Mèn đào đất chôn cất Dế Choắt
+Đáp án: A
+Giải thích: Ân hận là điều Mèn nghĩ trong lòng. Ba chi tiết còn lại là cử chỉ hoặc hành động bên ngoài.
+
+6. Đề tài của đoạn trích Bài học đường đời đầu tiên là gì?
+A. Cuộc chiến giành thức ăn giữa các loài vật
+B. Cách đào hang an toàn cho loài dế
+C. Quan hệ hàng xóm và hậu quả của thói kiêu căng
+D. Hành trình đi tìm bạn của chị Cốc
+Đáp án: C
+Giải thích: Truyện kể chuyện Mèn kiêu căng làm hại Choắt. Đó là điều tác phẩm viết về, tức là đề tài.

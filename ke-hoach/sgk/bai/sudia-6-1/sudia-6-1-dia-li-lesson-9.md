@@ -29,11 +29,35 @@ Khi em đi dã ngoại hoặc tham gia các hoạt động ngoài trời, việc
 - Xác định phương hướng bằng Mặt Trời: Mặt Trời luôn mọc ở hướng đông và lặn ở hướng tây. Em có thể dựa vào đặc điểm này để ước lượng phương hướng cơ bản vào buổi sáng hoặc buổi chiều.
 - Xác định phương hướng bằng các dấu hiệu tự nhiên: Nhìn vào gốc cây, rêu thường mọc ở phía ẩm ướt hơn là phía tây hoặc phía bắc tùy theo vùng. Tổ kiến thường có cửa quay về hướng nam hoặc đông nam để đón nắng ấm và tránh gió lạnh.
 
+**La bàn.** La bàn gồm hộp tròn, kim nam châm xoay tự do, và mặt chia độ có các chữ N (bắc), S (nam), E (đông), W (tây). Đầu kim từ tính luôn chỉ về hướng bắc từ của Trái Đất. Khi dùng, em để xa vật bằng sắt, nam châm hoặc dòng điện vì chúng làm kim chỉ sai.
+
+**Góc phương vị.** Có thể ghi hướng bằng số độ tính từ hướng bắc theo chiều kim đồng hồ: bắc là 0°, đông là 90°, nam là 180°, tây là 270°, đông nam là 135°.
+
+**Dùng Mặt Trời.** Mặt Trời mọc ở phía đông và lặn ở phía tây, nhưng chỉ vào khoảng 21/3 và 23/9 mới mọc đúng hướng đông và lặn đúng hướng tây. Những ngày khác điểm mọc và lặn lệch về phía bắc hoặc phía nam. Vì vậy cách này chỉ cho hướng gần đúng.
+
+**Cách dùng cọc và bóng nắng (không cần la bàn).**
+- Cắm một cây gậy thẳng đứng, đánh dấu đầu bóng của gậy (điểm 1).
+- Chờ khoảng 15 phút, đánh dấu đầu bóng mới (điểm 2).
+- Bóng dịch chuyển từ tây sang đông nên điểm 1 là phía tây, điểm 2 là phía đông. Đứng sao cho điểm 1 bên trái, điểm 2 bên phải thì mặt em hướng về phía bắc.
+
+**Ban đêm.** Ở bán cầu Bắc, sao Bắc Đẩu gần như đứng yên trên bầu trời và chỉ hướng bắc.
+
 ## Ví dụ
 **Ví dụ 1.** Em muốn xác định hướng bắc bằng la bàn khi đang đứng giữa sân trường.
 Bước 1. Đặt la bàn trên mặt phẳng ngang, giữ yên cho kim nam châm dừng dao động hoàn toàn.
 Bước 2. Xoay vỏ la bàn cho đến khi vạch số 0 hoặc chữ N trùng khít với đầu kim màu đỏ chỉ hướng bắc.
 Bước 3. Đọc các hướng khác như nam, đông, tây trên mặt số của la bàn.
+
+**Ví dụ 2.** Chỉ có một cây gậy và nắng, hãy tìm hướng bắc.
+Bước 1. Cắm gậy thẳng đứng trên nền phẳng, đánh dấu đầu bóng tại điểm 1.
+Bước 2. Sau 15 phút, đánh dấu đầu bóng tại điểm 2.
+Bước 3. Nối hai điểm: đây là đường tây - đông, điểm 1 ở phía tây.
+Bước 4. Đứng sao cho điểm 1 ở bên trái, điểm 2 ở bên phải thì hướng nhìn là hướng bắc.
+
+**Ví dụ 3.** Cô giáo bảo đi theo hướng đông nam. Dùng la bàn, em đi thế nào?
+Bước 1. Đặt la bàn nằm ngang, chờ kim đứng yên.
+Bước 2. Xoay mặt số cho chữ N trùng đầu kim chỉ bắc.
+Bước 3. Hướng đông nam nằm giữa E (90°) và S (180°), tức góc 135°. Em đi theo hướng đó.
 
 ## Dễ nhầm
 - Nhầm lẫn giữa chiều chỉ của kim la bàn, trong đó đầu kim sơn màu đỏ hoặc có ký hiệu đặc biệt luôn chỉ hướng bắc chứ không phải hướng nam.
@@ -75,3 +99,19 @@ C. Hướng bắc hoặc hướng đông bắc.
 D. Hướng tây hoặc hướng tây nam.
 Đáp án: B
 Giải thích: Dựa vào kinh nghiệm dân gian và tự nhiên, tổ kiến thường mở cửa về phía nam hoặc đông nam để đón ánh nắng và tránh gió mùa đông bắc lạnh giá.
+
+5. Theo góc phương vị tính từ hướng bắc theo chiều kim đồng hồ, hướng đông ứng với bao nhiêu độ?
+A. 0 độ
+B. 180 độ
+C. 270 độ
+D. 90 độ
+Đáp án: D
+Giải thích: Bắc là 0°, đông là 90°, nam là 180°, tây là 270°.
+
+6. Khi tìm hướng bằng cọc và bóng nắng, điểm đánh dấu đầu bóng lần thứ nhất nằm ở phía nào?
+A. Phía đông
+B. Phía nam
+C. Phía tây
+D. Phía bắc
+Đáp án: C
+Giải thích: Bóng dịch chuyển từ tây sang đông vì Mặt Trời di chuyển từ đông sang tây trên bầu trời, nên điểm đánh dấu đầu tiên ở phía tây.

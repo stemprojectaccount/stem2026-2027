@@ -28,11 +28,32 @@ Em có bao giờ tự hỏi Trái Đất của chúng ta nằm ở đâu giữa 
 - Khoảng cách từ Trái Đất đến Mặt Trời là vừa phải, giúp hành tinh này có nhiệt độ thích hợp cho sự sống phát triển.
 - Trái Đất có hình dạng cầu và kích thước lớn, là ngôi nhà chung của tất cả chúng ta.
 
+**Hình dạng và kích thước Trái Đất.** Trái Đất có dạng hình cầu, hơi dẹt ở hai cực và hơi phình ở xích đạo.
+- Bán kính trung bình khoảng 6 371 km (bán kính xích đạo khoảng 6 378 km, bán kính cực khoảng 6 357 km).
+- Chu vi xích đạo khoảng 40 000 km (chính xác hơn là khoảng 40 075 km).
+- Diện tích bề mặt khoảng 510 triệu km2, trong đó đại dương chiếm khoảng 71%.
+- Khoảng cách trung bình từ Trái Đất đến Mặt Trời khoảng 150 triệu km.
+
+**Bằng chứng Trái Đất hình cầu.**
+- Đoàn thám hiểm của Ma-gien-lăng đi theo hướng tây từ năm 1519 và trở về đúng điểm xuất phát năm 1522, chứng tỏ Trái Đất khép kín, không phẳng.
+- Khi tàu ra khơi, ta thấy thân tàu khuất trước rồi mới đến cột buồm vì mặt biển cong.
+- Trong nguyệt thực, bóng Trái Đất trên Mặt Trăng luôn có mép cong hình tròn.
+- Ảnh chụp từ vệ tinh và tàu vũ trụ cho thấy Trái Đất là một khối cầu.
+
 ## Ví dụ
 **Ví dụ 1.** Xác định vị trí của Trái Đất trong hệ Mặt Trời.
 Bước 1. Quan sát hình vẽ các hành tinh trong hệ Mặt Trời theo thứ tự từ tâm ra ngoài.
 Bước 2. Đếm vị trí của Trái Đất bắt đầu từ Mặt Trời.
 Bước 3. Kết luận Trái Đất ở vị trí thứ ba.
+
+**Ví dụ 2.** Dùng bán kính trung bình 6 371 km, tính gần đúng chu vi Trái Đất (lấy $\pi \approx 3,14$).
+Bước 1. Công thức: chu vi = $2 \times \pi \times R$.
+Bước 2. Thay số: $2 \times 3,14 \times 6\,371 = 6,28 \times 6\,371 \approx 40\,010$ km.
+Kết quả gần với 40 000 km đã nêu.
+
+**Ví dụ 3.** Một máy bay bay với vận tốc 900 km/h theo vòng xích đạo dài khoảng 40 000 km. Mất bao lâu để bay hết một vòng?
+Bước 1. Thời gian = quãng đường : vận tốc.
+Bước 2. 40 000 : 900 $\approx$ 44,4 giờ, tức khoảng 44 giờ 27 phút nếu bay liên tục.
 
 ## Dễ nhầm
 - Nhầm lẫn thứ tự các hành tinh gần Mặt Trời nhất dẫn đến đếm sai vị trí của Trái Đất.
@@ -75,3 +96,19 @@ C. Vệ tinh Mặt Trăng.
 D. Ngôi sao Bắc Đẩu.
 Đáp án: B
 Giải thích: Mặt Trời là ngôi sao lớn nằm ở trung tâm, giữ vai trò cung cấp ánh sáng và lực hấp dẫn cho các hành tinh.
+
+5. Bán kính trung bình của Trái Đất khoảng bao nhiêu?
+A. Khoảng 637 km
+B. Khoảng 6 371 km
+C. Khoảng 63 710 km
+D. Khoảng 150 triệu km
+Đáp án: B
+Giải thích: Bán kính trung bình Trái Đất khoảng 6 371 km. 150 triệu km là khoảng cách từ Trái Đất đến Mặt Trời.
+
+6. Sự kiện nào dưới đây là bằng chứng cho thấy Trái Đất hình cầu?
+A. Ban ngày có Mặt Trời, ban đêm có Mặt Trăng
+B. Đoàn Ma-gien-lăng đi mãi theo hướng tây rồi quay về đúng điểm xuất phát
+C. Mùa hè nóng hơn mùa đông
+D. Sông chảy từ nơi cao xuống nơi thấp
+Đáp án: B
+Giải thích: Đi theo một hướng mà trở về điểm xuất phát (đoàn Ma-gien-lăng, 1519 - 1522) cho thấy Trái Đất cong khép kín. Các phương án còn lại không liên quan đến hình dạng.

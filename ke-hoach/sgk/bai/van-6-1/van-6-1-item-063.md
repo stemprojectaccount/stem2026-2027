@@ -25,9 +25,19 @@ Khi đến hang, điểm nhìn cũng thay đổi. Từ ngoài nhìn vào, cửa 
 
 Cách kể ở ngôi thứ nhất kết hợp thông tin về hang động với trải nghiệm trực tiếp. Người đọc vừa hiểu thêm về thiên nhiên vừa chia sẻ niềm thích thú của người đi.
 
+**Chi tiết và mối liên hệ giữa các chi tiết**
+- Chi tiết là những yếu tố nhỏ, cụ thể làm nên văn bản: một hình ảnh, hành động, lời nói, âm thanh, con số. Chi tiết tiêu biểu là chi tiết làm rõ nhất ý nghĩa hoặc cảm xúc.
+- Các chi tiết thường liên hệ với nhau theo trình tự thời gian, theo nguyên nhân – kết quả, hoặc cùng làm rõ một ý.
+- Cách chỉ ra mối liên hệ: (1) gạch chân vài chi tiết nổi bật; (2) hỏi chúng cùng nói lên điều gì; (3) nêu điều đó trong một câu.
+
 ## Ví dụ
 
 **Chi tiết con én bị thương cho thấy điều gì?** Người kể thấy một cánh én rủ xuống, cho chim ăn và sáng hôm sau vẫn để ý đến nó. Sự quan tâm tới một sinh vật bé nhỏ cho thấy thái độ gần gũi, nâng niu sự sống.
+
+**Ví dụ 2.** Các chi tiết xuống dốc, lội suối nhiều lần, đi qua thung lũng liên hệ với nhau thế nào?
+Bước 1. Ba chi tiết đều là chặng đường đoàn đã vượt qua.
+Bước 2. Chúng nối nhau theo thời gian và cùng cho thấy hành trình dài, nhiều khó khăn.
+Bước 3. Vì vậy, khi tới hang, niềm vui của người kể càng rõ: gian nan đã được đền đáp bằng cảnh đẹp.
 
 ## Dễ nhầm
 
@@ -72,3 +82,18 @@ D. Nửa đêm
 Đáp án: B
 Giải thích: Nắng chiếu vào hang khi đoàn thức dậy.
 
+5. Chi tiết trong văn bản là gì?
+A. Toàn bộ tiểu sử của tác giả
+B. Yếu tố nhỏ, cụ thể như hình ảnh, hành động, âm thanh
+C. Tên các tác phẩm cùng chủ đề
+D. Số trang của văn bản
+Đáp án: B
+Giải thích: Chi tiết là những yếu tố nhỏ, cụ thể tạo nên văn bản.
+
+6. Chi tiết lội suối nhiều lần và xuống dốc cùng cho thấy điều gì?
+A. Người kể không thích đi bộ
+B. Đoàn đi quá chậm nên bị lạc
+C. Khu vực này rất ít nước
+D. Hành trình dài và nhiều khó khăn
+Đáp án: D
+Giải thích: Hai chi tiết nối nhau trên đường đi, cùng làm rõ sự vất vả của chuyến đi.

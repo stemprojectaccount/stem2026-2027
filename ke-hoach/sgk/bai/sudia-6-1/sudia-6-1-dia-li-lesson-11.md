@@ -24,10 +24,29 @@ Khi em quan sát thấy những dãy núi cao hùng vĩ hay những thung lũng 
 - Hai quá trình này diễn ra đồng thời, đối lập nhau nhưng lại thống nhất trong lịch sử phát triển của tự nhiên.
 - Hiện tượng tạo núi xảy ra khi các mảng kiến tạo va vào nhau, làm cho các lớp đất đá bị nén ép, uốn nếp thành núi cao.
 
+**Các biểu hiện của quá trình nội sinh.** Uốn nếp (lớp đá bị nén ngang nên cong lên như nếp gấp), đứt gãy (đá bị nứt, một khối nâng lên, một khối hạ xuống), động đất và núi lửa. Các quá trình này làm bề mặt Trái Đất gồ ghề thêm.
+
+**Các biểu hiện của quá trình ngoại sinh.**
+- Phong hoá: đá bị vỡ vụn hoặc biến đổi do nhiệt độ, nước, không khí và sinh vật. Phong hoá lí học là đá nứt vỡ do nóng - lạnh thay đổi đột ngột. Phong hoá hoá học là nước mưa và khí hoà tan hoặc làm biến đổi đá (ví dụ nước hoà tan đá vôi tạo hang động).
+- Xâm thực: nước chảy, gió, băng làm bào mòn bề mặt.
+- Vận chuyển và bồi tụ: vật liệu bị cuốn đi rồi lắng đọng ở nơi khác, tạo đồng bằng.
+
+**Núi uốn nếp và núi đứt gãy.** Lực nội sinh nén ngang làm các lớp đá uốn cong tạo núi uốn nếp (ví dụ Hi-ma-lay-a). Khi đá bị nứt gãy và các khối chuyển dịch tạo ra núi đứt gãy. Núi trẻ thường cao và đỉnh nhọn, núi già đã bị ngoại sinh bào mòn nên thấp và đỉnh tròn.
+
 ## Ví dụ
 **Ví dụ 1.** Em hãy tìm hiểu nguyên nhân chính hình thành dãy núi uốn nếp cao.
 Bước 1. Xác định lực tác động thuộc nội sinh hay ngoại sinh. Lực nén ép từ bên trong Trái Đất là lực nội sinh.
 Bước 2. Nhận xét quá trình biến dạng của đất đá. Các lớp đá bị uốn nếp đẩy lên cao tạo thành núi.
+
+**Ví dụ 2.** Nước mưa hoà tan đá vôi tạo ra hang động. Đây là quá trình nội sinh hay ngoại sinh?
+Bước 1. Nguồn gây ra là nước mưa ở bên ngoài, không phải lực bên trong Trái Đất.
+Bước 2. Nước phá huỷ, làm biến đổi đá nên là quá trình ngoại sinh.
+Bước 3. Cụ thể là phong hoá hoá học.
+
+**Ví dụ 3.** Một dãy núi cao, đỉnh nhọn, có nhiều nếp uốn. Dự đoán dãy núi hình thành thế nào?
+Bước 1. Có nếp uốn nghĩa là đá bị nén ngang rồi cong lên.
+Bước 2. Lực nén ngang thường do các mảng kiến tạo xô vào nhau (lực nội sinh).
+Bước 3. Dãy núi này là núi uốn nếp, còn trẻ nên đỉnh nhọn.
 
 ## Dễ nhầm
 - Nhầm lẫn giữa nguồn năng lượng của hai quá trình nội sinh và ngoại sinh.
@@ -68,3 +87,19 @@ C. Quá trình ngoại sinh chỉ diễn ra ở những vùng không có nội s
 D. Hai quá trình này diễn ra đồng thời và đối lập nhau trong tự nhiên.
 Đáp án: D
 Giải thích: Nội sinh và ngoại sinh là hai quá trình diễn ra đồng thời, đối lập nhau nhưng cùng tạo nên bề mặt địa hình Trái Đất.
+
+5. Nước mưa hoà tan đá vôi tạo ra hang động là kết quả của quá trình nào?
+A. Quá trình nội sinh
+B. Quá trình ngoại sinh
+C. Quá trình núi lửa
+D. Quá trình đứt gãy mảng
+Đáp án: B
+Giải thích: Nước mưa tác động từ bên ngoài, làm biến đổi và phá huỷ đá nên đó là quá trình ngoại sinh (phong hoá hoá học).
+
+6. Dãy Hi-ma-lay-a hình thành chủ yếu do hiện tượng nào?
+A. Gió thổi bồi đắp cát
+B. Nước biển dâng lên
+C. Hai mảng xô vào nhau, đá bị nén ép và uốn nếp
+D. Băng tan chảy
+Đáp án: C
+Giải thích: Hi-ma-lay-a là núi uốn nếp, do lực nội sinh khi hai mảng kiến tạo xô vào nhau làm các lớp đá cong lên.

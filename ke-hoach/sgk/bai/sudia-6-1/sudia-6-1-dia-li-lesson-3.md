@@ -27,10 +27,28 @@ Em muốn tính khoảng cách từ nhà đến trường trên một bản đ�
 - Tỉ lệ thước được vẽ thành các đoạn thẳng có ghi số đo độ dài tương ứng trên thực tế.
 - Cách tính khoảng cách thực tế dựa vào tỉ lệ bản đồ gồm hai bước đơn giản. Em đo khoảng cách giữa hai điểm trên bản đồ bằng thước kẻ. Sau đó, em lấy số đo đó nhân với mẫu số của tỉ lệ bản đồ rồi đổi sang đơn vị mét hoặc ki-lô-mét.
 
+**Tỉ lệ lớn và tỉ lệ nhỏ.** Với tỉ lệ số, mẫu số càng nhỏ thì tỉ lệ càng lớn. Bản đồ tỉ lệ 1 : 10 000 có tỉ lệ lớn hơn bản đồ 1 : 1 000 000. Bản đồ tỉ lệ lớn vẽ khu vực nhỏ nhưng chi tiết, bản đồ tỉ lệ nhỏ vẽ khu vực rộng nhưng ít chi tiết.
+
+**Công thức tính.**
+- Khoảng cách thực tế = khoảng cách trên bản đồ × mẫu số của tỉ lệ.
+- Khoảng cách trên bản đồ = khoảng cách thực tế : mẫu số của tỉ lệ.
+- Cần đổi cùng một đơn vị trước khi tính. Ghi nhớ: 1 km = 1 000 m = 100 000 cm.
+
+**Đo đường cong.** Nếu đường đi không thẳng, em dùng sợi chỉ đặt theo đường đi, rồi căng thẳng sợi chỉ và đo bằng thước. Khi dùng tỉ lệ thước, em đặt mép giấy lên hai điểm, đánh dấu rồi so với thước vẽ sẵn.
+
 ## Ví dụ
 **Ví dụ 1.** Tính khoảng cách thực tế giữa hai điểm A và B trên bản đồ có tỉ lệ một phần năm mươi nghìn, biết khoảng cách đo được trên bản đồ là năm xăng-ti-mét.
 Bước 1. Lấy khoảng cách trên bản đồ nhân với mẫu số của tỉ lệ số, ta có năm nhân năm mươi nghìn bằng hai trăm năm mươi nghìn xăng-ti-mét.
 Bước 2. Đổi đơn vị kết quả sang ki-lô-mét, ta được hai phẩy lăm ki-lô-mét.
+
+**Ví dụ 2.** Bản đồ tỉ lệ 1 : 200 000, khoảng cách giữa hai điểm trên bản đồ là 3,5 cm. Tính khoảng cách thực tế.
+Bước 1. Nhân: 3,5 × 200 000 = 700 000 cm.
+Bước 2. Đổi: 700 000 cm = 7 000 m = 7 km.
+
+**Ví dụ 3.** Hai thành phố cách nhau 12 km ngoài thực tế. Trên bản đồ tỉ lệ 1 : 300 000 chúng cách nhau bao nhiêu xăng-ti-mét?
+Bước 1. Đổi: 12 km = 1 200 000 cm.
+Bước 2. Chia cho mẫu số: 1 200 000 : 300 000 = 4 cm.
+Kết luận: trên bản đồ hai thành phố cách nhau 4 cm.
 
 ## Dễ nhầm
 - Quên đổi đơn vị xăng-ti-mét sang mét hoặc ki-lô-mét ở kết quả cuối cùng.
@@ -73,3 +91,19 @@ C. Đổi đơn vị ki-lô-mét của thực tế ra xăng-ti-mét.
 D. Chia mẫu số cho khoảng cách đo được trên bản đồ.
 Đáp án: B
 Giải thích: Bước đầu tiên để tính khoảng cách thực tế là dùng thước có vạch chia xăng-ti-mét để đo khoảng cách giữa hai điểm đó trên bản đồ.
+
+5. Bản đồ tỉ lệ 1 : 200 000, hai điểm cách nhau 3 cm trên bản đồ. Khoảng cách thực tế là bao nhiêu?
+A. 3 km
+B. 6 km
+C. 60 km
+D. 600 km
+Đáp án: B
+Giải thích: 3 × 200 000 = 600 000 cm. Đổi 600 000 cm = 6 000 m = 6 km.
+
+6. Trong các bản đồ sau, bản đồ nào có tỉ lệ lớn nhất?
+A. 1 : 5 000 000
+B. 1 : 1 000 000
+C. 1 : 100 000
+D. 1 : 10 000
+Đáp án: D
+Giải thích: Mẫu số càng nhỏ thì tỉ lệ càng lớn. Mẫu số 10 000 nhỏ nhất nên bản đồ 1 : 10 000 có tỉ lệ lớn nhất và chi tiết nhất.

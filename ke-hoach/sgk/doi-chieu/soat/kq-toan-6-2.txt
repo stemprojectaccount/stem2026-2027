@@ -1,0 +1,11 @@
+toan-6-2-lesson-29 | ACBDCD | 
+toan-6-2-lesson-31 | BDACCC | 
+toan-6-2-lesson-32 | ACBDBC | 
+toan-6-2-lesson-34 | CADBBC | Ví dụ 5: "AM=3 cm, MB=4 cm, AB=8 cm ... A hoặc B có thể nằm giữa" → số liệu bất khả thi vì ba điểm thẳng hàng thì một khoảng phải bằng tổng hai khoảng kia (8≠3+4, 4≠3+8, 3≠4+8); sửa AB=8 cm thành AB=1 cm (khi đó A nằm giữa M và B vì MA+AB=MB) hoặc AB=7 cm (M nằm giữa)
+toan-6-2-lesson-35 | ACBDAB | 
+toan-6-2-lesson-38 | BDACBD | 
+toan-6-2-lesson-39 | ACBDBC | 
+toan-6-2-lesson-40 | BDACAC | 
+toan-6-2-lesson-43 | BDACCB | 
+toan-6-2-item-033 | BCADBA | 
+toan-6-2-item-034 | BCADCA | 

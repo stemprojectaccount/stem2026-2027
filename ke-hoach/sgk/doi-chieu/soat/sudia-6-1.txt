@@ -1,0 +1,622 @@
+### sudia-6-1-dia-li-lesson-1 (Lịch sử và Địa lí 6: Hệ thống kinh, vĩ tuyến. Toạ độ địa lí)
+## Mục tiêu
+- Nêu được khái niệm kinh tuyến, vĩ tuyến và cách xác định tọa độ địa lí.
+- Biết cách tìm tọa độ một điểm trên bản đồ hoặc quả địa cầu.
+
+## Kiến thức cần nhớ
+Em hãy tưởng tượng quả địa cầu được bao phủ bởi một mạng lưới các đường ngang và dọc giúp ta xác định chính xác vị trí của bất kỳ địa điểm nào. 
+
+- Kinh tuyến là các đường nối liền cực Bắc và cực Nam, có độ dài bằng nhau và chỉ hướng bắc - nam. Kinh tuyến gốc là kinh tuyến 0 độ đi qua đài thiên văn Greenwich ở nước Anh.
+- Vĩ tuyến là các vòng tròn nằm ngang vuông góc với các đường kinh tuyến, có độ dài nhỏ dần từ xích đạo về hai cực và chỉ hướng đông - tây. Vĩ tuyến gốc là vĩ tuyến 0 độ hay còn gọi là đường xích đạo.
+- Tọa độ địa lí của một điểm là tên gọi chung của số độ kinh tuyến và số độ vĩ tuyến đi qua điểm đó trên bản đồ. Kinh độ viết trước, vĩ độ viết sau.
+
+**Các bán cầu.** Đường xích đạo (vĩ tuyến 0°) chia Trái Đất thành bán cầu Bắc và bán cầu Nam. Kinh tuyến gốc (0°) cùng kinh tuyến 180° chia Trái Đất thành bán cầu Đông (bên phải kinh tuyến gốc) và bán cầu Tây (bên trái kinh tuyến gốc). Nước ta nằm ở bán cầu Bắc và bán cầu Đông.
+
+**Kinh độ và vĩ độ.**
+- Kinh độ của một điểm là số độ từ kinh tuyến gốc đến kinh tuyến đi qua điểm đó, từ 0° đến 180°. Phía đông kinh tuyến gốc ghi chữ Đ (kinh độ Đông), phía tây ghi chữ T (kinh độ Tây).
+- Vĩ độ của một điểm là số độ từ xích đạo đến vĩ tuyến đi qua điểm đó, từ 0° đến 90°. Phía bắc xích đạo ghi chữ B (vĩ độ Bắc), phía nam ghi chữ N (vĩ độ Nam). Cực Bắc có vĩ độ 90°B, cực Nam có vĩ độ 90°N.
+- Kinh tuyến gốc đi qua đài thiên văn Greenwich gần thủ đô Luân Đôn (nước Anh).
+
+**Cách xác định toạ độ địa lí trên bản đồ.** Nhìn số độ ghi ở mép khung bản đồ hoặc trên các đường lưới, tìm kinh tuyến và vĩ tuyến đi qua điểm cần tìm. Nếu điểm nằm giữa hai đường lưới, em ước lượng theo khoảng cách tới mỗi đường.
+
+## Ví dụ
+**Ví dụ 1.** Cách viết tọa độ địa lí của một điểm A trên bản đồ.
+Bước 1. Xác định kinh tuyến đi qua điểm A để tìm kinh độ.
+Bước 2. Xác định vĩ tuyến đi qua điểm A để tìm vĩ độ.
+Bước 3. Viết tọa độ điểm A theo dạng kinh độ đứng trước, vĩ độ đứng sau.
+
+**Ví dụ 2.** Điểm M nằm trên kinh tuyến 20° ở bên trái kinh tuyến gốc và trên vĩ tuyến 30° ở phía dưới xích đạo. Hãy viết toạ độ và cho biết M thuộc những bán cầu nào.
+Bước 1. M nằm bên trái kinh tuyến gốc nên là kinh độ Tây, kinh độ là 20°T.
+Bước 2. M nằm dưới xích đạo nên là vĩ độ Nam, vĩ độ là 30°N.
+Bước 3. Toạ độ của M là 20°T, 30°N. M thuộc bán cầu Tây và bán cầu Nam.
+
+**Ví dụ 3.** Hà Nội có toạ độ khoảng 105°Đ, 21°B. Em hãy tìm Hà Nội trên bản đồ.
+Bước 1. Tìm kinh tuyến 105° ở phía đông kinh tuyến gốc.
+Bước 2. Tìm vĩ tuyến 21° ở phía bắc xích đạo.
+Bước 3. Giao điểm của hai đường này chính là vị trí Hà Nội. Hà Nội thuộc bán cầu Bắc và bán cầu Đông.
+
+## Dễ nhầm
+- Nhầm lẫn giữa thứ tự viết kinh độ và vĩ độ trong cặp tọa độ địa lí.
+- Quên không ghi rõ bán cầu bắc, nam hoặc đông, tây khi viết tọa độ.
+
+## Tóm tắt
+- Kinh tuyến nối hai cực, vĩ tuyến là vòng tròn vuông góc với kinh tuyến.
+- Tọa độ địa lí gồm kinh độ và vĩ độ của một điểm.
+
+CÂU HỎI
+1. Đường vĩ tuyến gốc trên quả địa cầu có số độ là bao nhiêu?
+A. 0 độ
+B. 90 độ
+C. 180 độ
+D. 360 độ
+2. Các đường kinh tuyến trên bản đồ có đặc điểm nào dưới đây?
+A. Các vòng tròn song song với đường xích đạo.
+B. Các đường cong dài ngắn khác nhau theo khu vực.
+C. Các đường nối liền cực Bắc và cực Nam.
+D. Các đường thẳng nằm ngang chỉ hướng đông tây.
+3. Khi viết tọa độ địa lí của một điểm, thành phần nào phải được viết trước?
+A. Vĩ độ
+B. Kinh độ
+C. Độ cao
+D. Hướng đi
+4. Nửa phía trên đường xích đạo trên quả địa cầu được gọi là gì?
+A. Bán cầu tây
+B. Bán cầu đông
+C. Bán cầu nam
+D. Bán cầu bắc
+5. Điểm có toạ độ 20°T, 30°N nằm ở những bán cầu nào?
+A. Bán cầu Đông và bán cầu Bắc
+B. Bán cầu Tây và bán cầu Nam
+C. Bán cầu Đông và bán cầu Nam
+D. Bán cầu Tây và bán cầu Bắc
+6. Kinh tuyến gốc cùng kinh tuyến 180° chia Trái Đất thành hai nửa nào?
+A. Bán cầu Bắc và bán cầu Nam
+B. Bán cầu Đông và bán cầu Tây
+C. Bán cầu Lục địa và bán cầu Đại dương
+D. Bán cầu Gần Mặt Trời và bán cầu Xa Mặt Trời
+
+### sudia-6-1-dia-li-lesson-2 (Lịch sử và Địa lí 6: Bản đồ. Một số lưới kinh, vĩ tuyến. Phương hướng trên bản đồ)
+## Mục tiêu
+- Hiểu được khái niệm cơ bản về bản đồ và hệ thống lưới kinh, vĩ tuyến trên bản đồ.
+- Xác định chính xác các phương hướng trên bản đồ theo quy định.
+
+## Kiến thức cần nhớ
+Khi em muốn vẽ toàn bộ hoặc một phần bề mặt Trái Đất lên mặt phẳng giấy, em cần dùng đến bản đồ. Bản đồ là hình vẽ thu nhỏ của bề mặt Trái Đất hoặc một khu vực lên mặt phẳng. Để biểu hiện độ cong của Trái Đất, người làm bản đồ thường vẽ thêm các đường kinh tuyến và vĩ tuyến tạo thành một lưới kinh vĩ tuyến. Trên bản đồ, hệ thống kinh, vĩ tuyến có thể là các đường thẳng cắt nhau vuông góc hoặc các đường cong tuỳ theo phép chiếu hình bản đồ. Để tìm đường đi hoặc vị trí, em cần biết cách xác định phương hướng. Quy ước chung trên bản đồ là phía trên là hướng bắc, phía dưới là hướng nam, phía bên phải là hướng đông và phía bên trái là hướng tây. Ngoài ra, người ta còn dùng các hướng phụ như đông bắc, tây bắc, đông nam và tây nam để chỉ vị trí chi tiết hơn.
+
+**Các dạng lưới kinh, vĩ tuyến theo phép chiếu.** Muốn vẽ mặt cầu lên mặt phẳng, người ta dùng phép chiếu bản đồ. Mỗi phép chiếu cho một dạng lưới kinh, vĩ tuyến khác nhau:
+- Phép chiếu hình trụ: kinh tuyến và vĩ tuyến đều là các đường thẳng, cắt nhau vuông góc như ô vuông. Càng gần cực, hình càng bị kéo to ra.
+- Phép chiếu phương vị (chiếu lên mặt phẳng, ví dụ tại cực): kinh tuyến là các đường thẳng toả ra từ tâm, vĩ tuyến là các vòng tròn đồng tâm.
+- Phép chiếu hình nón: kinh tuyến là các đường thẳng cùng chụm về một điểm, vĩ tuyến là các cung tròn.
+- Nhiều bản đồ thế giới hiện nay có vĩ tuyến là các đường thẳng song song, còn kinh tuyến là các đường cong (trừ kinh tuyến giữa bản đồ), nhìn gần giống quả địa cầu hơn.
+
+**Cách nhận ra dạng lưới.** Em nhìn xem kinh tuyến là đường thẳng hay đường cong, vĩ tuyến là đường thẳng hay vòng tròn, và hai loại đường có vuông góc không. Bản đồ phẳng nào cũng có sai lệch về diện tích, hình dạng hoặc khoảng cách so với quả địa cầu.
+
+**Hướng phụ và hoa gió.** Hoa gió vẽ tám hướng: bốn hướng chính (bắc, nam, đông, tây) và bốn hướng phụ (đông bắc, tây bắc, đông nam, tây nam). Trên bản đồ có lưới, hướng bắc - nam chạy theo kinh tuyến, hướng đông - tây chạy theo vĩ tuyến.
+
+## Ví dụ
+**Ví dụ 1.** Em đang đứng nhìn vào bản đồ và muốn xác định phía bên phải của mình chỉ hướng nào.
+Bước 1. Quan sát khung bản đồ và tìm mũi tên chỉ hướng bắc hoặc quy ước mặc định.
+Bước 2. Xác định chiều các hướng theo quy tắc phía trên là bắc, dưới là nam, phải là đông, trái là tây. Do đó, phía bên phải bản đồ chỉ hướng đông.
+
+**Ví dụ 2.** Một bản đồ thế giới có kinh tuyến và vĩ tuyến đều là đường thẳng, vuông góc với nhau. Đó là phép chiếu nào?
+Bước 1. Quan sát: kinh tuyến thẳng, vĩ tuyến thẳng, tạo thành các ô vuông.
+Bước 2. Đối chiếu với các dạng lưới đã học: dạng này đặc trưng của phép chiếu hình trụ.
+Bước 3. Kết luận: bản đồ dùng phép chiếu hình trụ, vùng gần cực bị phóng to.
+
+**Ví dụ 3.** Trên bản đồ, điểm P nằm phía trên và lệch sang bên phải so với điểm Q. P ở hướng nào so với Q?
+Bước 1. Phía trên là hướng bắc, bên phải là hướng đông.
+Bước 2. Hướng nằm giữa bắc và đông là đông bắc.
+Bước 3. Kết luận: P ở phía đông bắc của Q, còn Q ở phía tây nam của P.
+
+## Dễ nhầm
+- Nhầm lẫn giữa phía bên phải bản đồ là hướng tây thay vì hướng đông.
+- Quên rằng lưới kinh vĩ tuyến trên bản đồ có thể là đường cong chứ không chỉ toàn đường thẳng.
+
+## Tóm tắt
+- Bản đồ là hình vẽ thu nhỏ của bề mặt Trái Đất lên mặt phẳng.
+- Lưới kinh, vĩ tuyến trên bản đồ giúp xác định vị trí và kinh độ, vĩ độ.
+- Các hướng chính trên bản đồ gồm bắc, nam, đông, tây.
+
+CÂU HỎI
+1. Bản đồ được định nghĩa là gì trong Địa lí?
+A. Hình chụp toàn bộ bề mặt Trái Đất từ ngoài không gian
+B. Hình vẽ thu nhỏ của bề mặt Trái Đất lên mặt phẳng giấy
+C. Cuốn sách ghi chép thông tin chi tiết về các châu lục
+D. Mô hình hình cầu thu nhỏ mô phỏng chính xác Trái Đất
+2. Theo quy ước chung, phía bên trái của một bản đồ thông thường là hướng nào?
+A. Hướng Bắc
+B. Hướng Nam
+C. Hướng Đông
+D. Hướng Tây
+3. Lưới kinh vĩ tuyến trên bản đồ có tác dụng chính là gì?
+A. Giúp trang trí cho bản đồ thêm sinh động và đẹp mắt
+B. Đo đạc chính xác chiều cao của các dãy núi lớn
+C. Thể hiện độ cong của Trái Đất và xác định vị trí
+D. Phân chia ranh giới hành chính giữa các quốc gia
+4. Ngoài bốn hướng chính là bắc, nam, đông, tây, bản đồ còn sử dụng các hướng phụ nào?
+A. Đông bắc, tây bắc, đông nam, tây nam
+B. Đông bắc, đông nam, chính đông, chính tây
+C. Bắc-tây bắc, nam-đông nam, bắc-đông bắc
+D. Tây-tây bắc, đông-đông bắc, nam-tây nam
+5. Bản đồ có kinh tuyến và vĩ tuyến đều là các đường thẳng vuông góc với nhau thường dùng phép chiếu nào?
+A. Phép chiếu hình trụ
+B. Phép chiếu hình nón
+C. Phép chiếu phương vị tại cực
+D. Phép chiếu theo các vòng tròn đồng tâm
+6. Trên bản đồ, điểm A nằm phía dưới và lệch sang bên trái điểm B. A ở hướng nào so với B?
+A. Đông bắc
+B. Tây bắc
+C. Đông nam
+D. Tây nam
+
+### sudia-6-1-dia-li-lesson-3 (Lịch sử và Địa lí 6: Tỉ lệ bản đồ. Tính khoảng cách thực tế dựa vào tỉ lệ bản đồ)
+## Mục tiêu
+- Hiểu được ý nghĩa và các dạng thể hiện của tỉ lệ bản đồ.
+- Biết cách tính khoảng cách thực tế giữa hai điểm dựa vào tỉ lệ bản đồ.
+
+## Kiến thức cần nhớ
+Em muốn tính khoảng cách từ nhà đến trường trên một bản đồ treo tường, em phải làm thế nào? Tỉ lệ bản đồ chính là chìa khóa giúp em giải quyết điều đó.
+
+- Tỉ lệ bản đồ cho biết khoảng cách trên bản đồ nhỏ hơn bao nhiêu lần so với khoảng cách thực tế trên mặt đất.
+- Có hai dạng thể hiện chính là tỉ lệ số và tỉ lệ thước.
+- Tỉ lệ số được viết dưới dạng phân số như một phần một trăm nghìn, nghĩa là một xăng-ti-mét trên bản đồ bằng một trăm nghìn xăng-ti-mét ngoài thực tế.
+- Tỉ lệ thước được vẽ thành các đoạn thẳng có ghi số đo độ dài tương ứng trên thực tế.
+- Cách tính khoảng cách thực tế dựa vào tỉ lệ bản đồ gồm hai bước đơn giản. Em đo khoảng cách giữa hai điểm trên bản đồ bằng thước kẻ. Sau đó, em lấy số đo đó nhân với mẫu số của tỉ lệ bản đồ rồi đổi sang đơn vị mét hoặc ki-lô-mét.
+
+**Tỉ lệ lớn và tỉ lệ nhỏ.** Với tỉ lệ số, mẫu số càng nhỏ thì tỉ lệ càng lớn. Bản đồ tỉ lệ 1 : 10 000 có tỉ lệ lớn hơn bản đồ 1 : 1 000 000. Bản đồ tỉ lệ lớn vẽ khu vực nhỏ nhưng chi tiết, bản đồ tỉ lệ nhỏ vẽ khu vực rộng nhưng ít chi tiết.
+
+**Công thức tính.**
+- Khoảng cách thực tế = khoảng cách trên bản đồ × mẫu số của tỉ lệ.
+- Khoảng cách trên bản đồ = khoảng cách thực tế : mẫu số của tỉ lệ.
+- Cần đổi cùng một đơn vị trước khi tính. Ghi nhớ: 1 km = 1 000 m = 100 000 cm.
+
+**Đo đường cong.** Nếu đường đi không thẳng, em dùng sợi chỉ đặt theo đường đi, rồi căng thẳng sợi chỉ và đo bằng thước. Khi dùng tỉ lệ thước, em đặt mép giấy lên hai điểm, đánh dấu rồi so với thước vẽ sẵn.
+
+## Ví dụ
+**Ví dụ 1.** Tính khoảng cách thực tế giữa hai điểm A và B trên bản đồ có tỉ lệ một phần năm mươi nghìn, biết khoảng cách đo được trên bản đồ là năm xăng-ti-mét.
+Bước 1. Lấy khoảng cách trên bản đồ nhân với mẫu số của tỉ lệ số, ta có năm nhân năm mươi nghìn bằng hai trăm năm mươi nghìn xăng-ti-mét.
+Bước 2. Đổi đơn vị kết quả sang ki-lô-mét, ta được hai phẩy lăm ki-lô-mét.
+
+**Ví dụ 2.** Bản đồ tỉ lệ 1 : 200 000, khoảng cách giữa hai điểm trên bản đồ là 3,5 cm. Tính khoảng cách thực tế.
+Bước 1. Nhân: 3,5 × 200 000 = 700 000 cm.
+Bước 2. Đổi: 700 000 cm = 7 000 m = 7 km.
+
+**Ví dụ 3.** Hai thành phố cách nhau 12 km ngoài thực tế. Trên bản đồ tỉ lệ 1 : 300 000 chúng cách nhau bao nhiêu xăng-ti-mét?
+Bước 1. Đổi: 12 km = 1 200 000 cm.
+Bước 2. Chia cho mẫu số: 1 200 000 : 300 000 = 4 cm.
+Kết luận: trên bản đồ hai thành phố cách nhau 4 cm.
+
+## Dễ nhầm
+- Quên đổi đơn vị xăng-ti-mét sang mét hoặc ki-lô-mét ở kết quả cuối cùng.
+- Nhầm lẫn giữa tỉ lệ số và tỉ lệ thước khi đọc bản đồ.
+
+## Tóm tắt
+- Tỉ lệ bản đồ thể hiện mức độ thu nhỏ khoảng cách trên bản đồ so với thực tế.
+- Tỉ lệ bản đồ gồm tỉ lệ số và tỉ lệ thước.
+- Tính khoảng cách thực tế bằng cách nhân khoảng cách trên bản đồ với mẫu số tỉ lệ rồi đổi đơn vị.
+
+CÂU HỎI
+1. Tỉ lệ số trên bản đồ có đặc điểm nào dưới đây?
+A. Luôn được thể hiện bằng các đoạn thẳng có chia vạch sẵn.
+B. Được viết dưới dạng một phân số có tử số luôn là một.
+C. Chỉ dùng để tính diện tích chứ không tính được khoảng cách.
+D. Có mẫu số càng lớn thì bản đồ càng chi tiết và rõ nét hơn.
+2. Trên bản đồ tỉ lệ một phần mười nghìn, khoảng cách giữa hai điểm A và B đo được là hai xăng-ti-mét. Khoảng cách thực tế là bao nhiêu?
+A. Hai trăm mét.
+B. Hai ki-lô-mét.
+C. Hai mươi mét.
+D. Hai mươi ki-lô-mét.
+3. Dạng tỉ lệ nào trên bản đồ được thể hiện bằng một thước vẽ cụ thể có chia các khoảng cách đã tính sẵn?
+A. Tỉ lệ số.
+B. Tỉ lệ thước.
+C. Tỉ lệ phần trăm.
+D. Tỉ lệ xích đạo.
+4. Để tính khoảng cách thực tế giữa hai điểm trên bản đồ có tỉ lệ số, bước đầu tiên em cần làm là gì?
+A. Cộng khoảng cách hai điểm với mẫu số của tỉ lệ.
+B. Đo khoảng cách thẳng giữa hai điểm đó bằng thước.
+C. Đổi đơn vị ki-lô-mét của thực tế ra xăng-ti-mét.
+D. Chia mẫu số cho khoảng cách đo được trên bản đồ.
+5. Bản đồ tỉ lệ 1 : 200 000, hai điểm cách nhau 3 cm trên bản đồ. Khoảng cách thực tế là bao nhiêu?
+A. 3 km
+B. 6 km
+C. 60 km
+D. 600 km
+6. Trong các bản đồ sau, bản đồ nào có tỉ lệ lớn nhất?
+A. 1 : 5 000 000
+B. 1 : 1 000 000
+C. 1 : 100 000
+D. 1 : 10 000
+
+### sudia-6-1-dia-li-lesson-4 (Lịch sử và Địa lí 6: Kí hiệu và bảng chú giải bản đồ. Tìm đường đi trên bản đồ)
+## Mục tiêu
+- Nhanh chóng nhận biết được các loại kí hiệu bản đồ quen thuộc và đọc hiểu bảng chú giải.
+- Biết cách tìm đường đi trên bản đồ để di chuyển từ điểm này sang điểm khác một cách an toàn và chính xác.
+
+## Kiến thức cần nhớ
+Em muốn đi từ nhà đến trường mà chưa rõ đường đi thì phải làm thế nào nhỉ. Bản đồ chính là người bạn giúp em giải quyết việc đó thông qua hệ thống kí hiệu và bảng chú giải đấy. Kí hiệu bản đồ là những hình vẽ, chữ viết hoặc màu sắc dùng để thể hiện các đối tượng địa lí lên bản đồ. Bảng chú giải nằm ở góc bản đồ có nhiệm vụ giải thích ý nghĩa của các kí hiệu đó. Có ba loại kí hiệu chính gồm kí hiệu điểm, kí hiệu đường và kí hiệu diện tích. Khi tìm đường đi, em cần quan sát kĩ bảng chú giải, xác định hướng di chuyển và chọn tuyến đường phù hợp nhất dựa vào các kí hiệu giao thông hoặc địa danh trên bản đồ.
+
+**Đọc kí hiệu và chú giải.**
+- Bản đồ hành chính: kí hiệu điểm thể hiện thủ đô, thành phố, tỉnh lị (thường dùng hình tròn hoặc ngôi sao, kích thước theo cấp); kí hiệu đường thể hiện đường biên giới, ranh giới tỉnh, đường giao thông; màu nền phân biệt các tỉnh.
+- Bản đồ địa hình: dùng màu sắc theo thang độ cao (thường xanh lục là thấp, vàng rồi nâu là cao dần) hoặc đường đồng mức; số ghi cạnh kí hiệu đỉnh núi cho biết độ cao của đỉnh.
+
+**Các bước đọc bản đồ và xác định vị trí đối tượng.**
+- Bước 1: đọc tên bản đồ để biết nội dung và khu vực.
+- Bước 2: xem tỉ lệ và bảng chú giải.
+- Bước 3: xác định phương hướng (mũi tên bắc hoặc quy ước).
+- Bước 4: tìm đối tượng bằng toạ độ (kinh tuyến, vĩ tuyến) hoặc bằng phương hướng so với đối tượng đã biết.
+
+**Tìm đường đi.** Chọn tuyến theo kí hiệu đường giao thông, chia tuyến thành các đoạn thẳng, mỗi đoạn xác định hướng và đo độ dài trên bản đồ rồi đổi ra khoảng cách thực bằng tỉ lệ.
+
+## Ví dụ
+**Ví dụ 1.** Em cần tìm đường từ bưu điện đến trường học trên bản đồ tỉ lệ nhỏ.
+Bước 1. Quan sát bảng chú giải để nhận diện kí hiệu của bưu điện và trường học.
+Bước 2. Xác định phương hướng bắc nam đông tây trên bản đồ để biết vị trí tương đối giữa hai nơi.
+Bước 3. Tìm tuyến đường ngắn nhất nối từ kí hiệu bưu điện đến kí hiệu trường học.
+
+**Ví dụ 2.** Tìm Hà Nội trên bản đồ hành chính có lưới kinh vĩ tuyến, biết Hà Nội ở khoảng 21°B, 105°Đ.
+Bước 1. Xem chú giải để biết thủ đô thường là kí hiệu ngôi sao hoặc hình tròn lớn.
+Bước 2. Tìm vĩ tuyến 21°B và kinh tuyến 105°Đ.
+Bước 3. Tìm kí hiệu thủ đô ở gần giao điểm của hai đường này, đọc tên ghi cạnh để kiểm tra.
+
+**Ví dụ 3.** Bản đồ tỉ lệ 1 : 50 000. Từ A đi về hướng đông đến C đo được 4 cm, rồi từ C đi về hướng bắc đến B đo được 3 cm. Tính quãng đường và mô tả hướng đi.
+Bước 1. Đoạn AC: 4 × 50 000 = 200 000 cm = 2 km.
+Bước 2. Đoạn CB: 3 × 50 000 = 150 000 cm = 1,5 km.
+Bước 3. Tổng quãng đường: 2 + 1,5 = 3,5 km.
+Bước 4. Mô tả: từ A đi hướng đông 2 km đến C, rẽ hướng bắc 1,5 km đến B. Khoảng cách thẳng AB đo trên bản đồ là 5 cm, tương ứng 2,5 km, B ở phía đông bắc của A.
+
+## Dễ nhầm
+- Nhầm lẫn giữa kí hiệu đường và kí hiệu diện tích khi quan sát các đối tượng có chiều rộng nhỏ trên bản đồ.
+
+## Tóm tắt
+- Kí hiệu bản đồ gồm kí hiệu điểm, đường và diện tích giúp thể hiện các đối tượng địa lí.
+- Bảng chú giải giải thích ý nghĩa của toàn bộ các kí hiệu có trên bản đồ.
+- Tìm đường đi cần kết hợp đọc kí hiệu và xác định phương hướng chính xác.
+
+CÂU HỎI
+1. Thành phần nào trên bản đồ có chức năng giải thích ý nghĩa của các loại kí hiệu địa lí?
+A. Tỉ lệ bản đồ
+B. Bảng chú giải
+C. Kinh tuyến gốc
+D. Lưới tọa độ
+2. Loại kí hiệu nào sau đây thường dùng để thể hiện các đối tượng địa lí kéo dài như con đường hoặc dòng sông?
+A. Kí hiệu diện tích
+B. Kí hiệu đường
+C. Kí hiệu điểm
+D. Kí hiệu chữ viết
+3. Khi bắt đầu tìm đường đi trên bản đồ, việc đầu tiên em cần làm là gì để không bị nhầm hướng?
+A. Đo chiều dài tuyến đường
+B. Xác định phương hướng
+C. Đếm số lượng nhà cửa
+D. Tô màu lên các kí hiệu
+4. Kí hiệu mỏ khoáng sản hoặc thành phố trên bản đồ thường thuộc nhóm kí hiệu nào sau đây?
+A. Kí hiệu diện tích
+B. Kí hiệu đường
+C. Kí hiệu điểm
+D. Kí hiệu biên giới
+5. Trên bản đồ tỉ lệ 1 : 50 000, một đoạn đường dài 6 cm. Ngoài thực tế đoạn đường dài bao nhiêu?
+A. 0,3 km
+B. 3 km
+C. 30 km
+D. 300 km
+6. Trên bản đồ địa hình, số 1 200 ghi cạnh kí hiệu một đỉnh núi cho biết điều gì?
+A. Đỉnh núi cao 1 200 m
+B. Đỉnh núi cách thủ đô 1 200 km
+C. Núi rộng 1 200 ha
+D. Núi có 1 200 người sống
+
+### sudia-6-1-dia-li-lesson-5 (Lịch sử và Địa lí 6: Lược đồ trí nhớ)
+## Mục tiêu
+- Hiểu được khái niệm lược đồ trí nhớ và ý nghĩa của nó trong đời sống hàng ngày.
+- Biết cách vẽ một lược đồ trí nhớ đơn giản để định hướng đường đi.
+
+## Kiến thức cần nhớ
+Khi em muốn chỉ đường cho bạn đến nhà mình mà không có bản đồ sẵn, em sẽ làm thế nào. Lược đồ trí nhớ là bản vẽ phác thảo không gian theo trí nhớ của mỗi người, giúp chúng ta định hình phương hướng và vị trí các địa điểm quen thuộc.
+- Lược đồ trí nhớ thể hiện không gian theo góc nhìn và trải nghiệm cá nhân.
+- Nội dung thường gồm các điểm mốc quan trọng như trường học, cửa hàng, ngã rẽ.
+- Giúp ích cho việc di chuyển, tìm đường và ghi nhớ không gian xung quanh.
+
+**Vì sao cần lược đồ trí nhớ?** Mỗi người có hình dung riêng về nơi mình sống. Khi vẽ ra giấy, hình dung đó giúp em nhớ đường, chỉ đường cho người khác và rèn kĩ năng đọc bản đồ sau này.
+
+**So sánh với bản đồ.**
+- Bản đồ: có tỉ lệ, kí hiệu thống nhất, đo đạc chính xác, ai đọc cũng hiểu như nhau.
+- Lược đồ trí nhớ: vẽ theo trí nhớ, khoảng cách chỉ là ước chừng, kí hiệu do người vẽ tự đặt nên cần ghi chú giải đơn giản.
+
+**Các bước vẽ lược đồ trí nhớ.**
+- Bước 1: chọn khu vực và hai điểm đầu - cuối (ví dụ nhà và trường).
+- Bước 2: nhớ lại các mốc ổn định, dễ nhận ra như ngã tư, cổng trường, cây cổ thụ, cầu, chợ.
+- Bước 3: vẽ đường đi và đặt các mốc theo đúng thứ tự gặp trên đường.
+- Bước 4: thêm mũi tên chỉ hướng bắc, tên mốc và chú giải ngắn.
+- Bước 5: nhờ người khác thử đi theo lược đồ hoặc so với bản đồ thật rồi sửa chỗ sai.
+
+**Mốc tốt** là vật ít thay đổi và dễ thấy. Vật tạm thời như xe đỗ bên đường không nên dùng làm mốc.
+
+## Ví dụ
+**Ví dụ 1.** Em vẽ đường từ nhà đến trường bằng lược đồ trí nhớ.
+Bước 1. Xác định điểm xuất phát là nhà và điểm kết thúc là trường học.
+Bước 2. Ghi nhớ các đặc điểm nổi bật trên đường đi như cây xăng, siêu thị, ngã ba.
+Bước 3. Vẽ phác thảo đường đi và các mốc đó lên giấy theo hướng di chuyển.
+
+**Ví dụ 2.** Viết lời chỉ đường từ cổng trường đến nhà bạn dựa trên lược đồ.
+Bước 1. Từ cổng trường rẽ phải, đi thẳng đến ngã tư có cây xăng.
+Bước 2. Qua ngã tư, đi tiếp khoảng hai trăm bước chân đến chợ nhỏ.
+Bước 3. Rẽ trái ở chợ, nhà bạn là nhà thứ ba bên phải.
+Mỗi bước nên có hướng rẽ và một mốc rõ ràng để người nghe không lạc.
+
+**Ví dụ 3.** Em vẽ xong lược đồ nhưng bạn đi theo lại bị lạc. Em cần làm gì?
+Bước 1. Hỏi bạn lạc ở đoạn nào.
+Bước 2. Kiểm tra mốc ở đoạn đó có đúng thứ tự và còn tồn tại không.
+Bước 3. Sửa hoặc thêm mốc, kiểm tra lại hướng rẽ rồi cho bạn thử lần nữa.
+
+## Dễ nhầm
+- Nhầm lẫn lược đồ trí nhớ với bản đồ chính xác về tỉ lệ và khoảng cách thực tế.
+
+## Tóm tắt
+- Lược đồ trí nhớ là bản vẽ không gian dựa trên hiểu biết và trí nhớ cá nhân.
+- Gồm các mốc quan trọng giúp định hướng đường đi dễ dàng mà không cần đo đạc.
+
+CÂU HỎI
+1. Lược đồ trí nhớ khác với bản đồ thông thường ở điểm nào?
+A. Không cần tuân theo tỉ lệ chính xác và đo đạc nghiêm ngặt.
+B. Phải được vẽ bằng máy tính và có hệ thống kinh vĩ tuyến.
+C. Chỉ thể hiện được khoảng cách tính bằng kilômét trên thực tế.
+D. Luôn có độ chính xác tuyệt đối về diện tích của các vùng đất.
+2. Yếu tố nào sau đây thường có trên một lược đồ trí nhớ?
+A. Hệ thống kinh tuyến gốc và vĩ tuyến gốc.
+B. Tỉ lệ số và tỉ lệ thước đo chính xác.
+C. Các điểm mốc quen thuộc trên đường đi.
+D. Số liệu thống kê dân số của khu vực.
+3. Phát biểu nào sau đây đúng khi nói về ý nghĩa của lược đồ trí nhớ?
+A. Thay thế hoàn toàn cho các bản đồ số hiện đại.
+B. Giúp ghi nhớ không gian và tìm đường đi quen thuộc.
+C. Dùng để đo đạc chính xác diện tích các quốc gia.
+D. Bắt buộc phải có trong các sách địa lí chuyên sâu.
+4. Khi vẽ lược đồ trí nhớ từ nhà đến siêu thị, em nên bắt đầu từ đâu?
+A. Xác định toạ độ địa lí chính xác của siêu thị trên Trái Đất.
+B. Tính toán diện tích mặt bằng của khu vực siêu thị đó.
+C. Xác định điểm xuất phát là nhà và hướng di chuyển chung.
+D. Tra cứu số liệu khoảng cách bằng các thiết bị viễn thám.
+5. Vật nào dưới đây không nên chọn làm mốc trên lược đồ trí nhớ?
+A. Cổng trường
+B. Ngã tư lớn
+C. Cây cổ thụ ven đường
+D. Chiếc xe máy đỗ tạm bên lề
+6. Sau khi vẽ xong lược đồ trí nhớ, việc nên làm tiếp theo là gì?
+A. Đem in lớn rồi treo lên tường
+B. Nhờ người khác đi thử theo lược đồ hoặc so với bản đồ thật rồi sửa
+C. Xoá hết các mốc cho gọn
+D. Tính diện tích khu vực theo ki-lô-mét vuông
+
+### sudia-6-1-dia-li-lesson-6 (Lịch sử và Địa lí 6: Trái Đất trong hệ Mặt Trời)
+## Mục tiêu
+- Nêu được hình dạng và kích thước của Trái Đất.
+- Trình bày được vị trí của Trái Đất trong hệ Mặt Trời và chuyển động của các hành tinh.
+
+## Kiến thức cần nhớ
+Em có bao giờ tự hỏi Trái Đất của chúng ta nằm ở đâu giữa vũ trụ bao la và rộng lớn này không. Hôm nay, chúng ta sẽ cùng nhau khám phá vị trí đặc biệt của hành tinh xanh trong hệ Mặt Trời nhé. Hệ Mặt Trời gồm có Mặt Trời ở trung tâm và các thiên thể chuyển động xung quanh. Trái Đất là một trong các hành tinh quay quanh Mặt Trời theo quỹ đạo hình elip gần tròn.
+- Trái Đất nằm ở vị trí thứ ba tính từ Mặt Trời đi ra, sau sao Thủy và sao Kim.
+- Khoảng cách từ Trái Đất đến Mặt Trời là vừa phải, giúp hành tinh này có nhiệt độ thích hợp cho sự sống phát triển.
+- Trái Đất có hình dạng cầu và kích thước lớn, là ngôi nhà chung của tất cả chúng ta.
+
+**Hình dạng và kích thước Trái Đất.** Trái Đất có dạng hình cầu, hơi dẹt ở hai cực và hơi phình ở xích đạo.
+- Bán kính trung bình khoảng 6 371 km (bán kính xích đạo khoảng 6 378 km, bán kính cực khoảng 6 357 km).
+- Chu vi xích đạo khoảng 40 000 km (chính xác hơn là khoảng 40 075 km).
+- Diện tích bề mặt khoảng 510 triệu km2, trong đó đại dương chiếm khoảng 71%.
+- Khoảng cách trung bình từ Trái Đất đến Mặt Trời khoảng 150 triệu km.
+
+**Bằng chứng Trái Đất hình cầu.**
+- Đoàn thám hiểm của Ma-gien-lăng đi theo hướng tây từ năm 1519 và trở về đúng điểm xuất phát năm 1522, chứng tỏ Trái Đất khép kín, không phẳng.
+- Khi tàu ra khơi, ta thấy thân tàu khuất trước rồi mới đến cột buồm vì mặt biển cong.
+- Trong nguyệt thực, bóng Trái Đất trên Mặt Trăng luôn có mép cong hình tròn.
+- Ảnh chụp từ vệ tinh và tàu vũ trụ cho thấy Trái Đất là một khối cầu.
+
+## Ví dụ
+**Ví dụ 1.** Xác định vị trí của Trái Đất trong hệ Mặt Trời.
+Bước 1. Quan sát hình vẽ các hành tinh trong hệ Mặt Trời theo thứ tự từ tâm ra ngoài.
+Bước 2. Đếm vị trí của Trái Đất bắt đầu từ Mặt Trời.
+Bước 3. Kết luận Trái Đất ở vị trí thứ ba.
+
+**Ví dụ 2.** Dùng bán kính trung bình 6 371 km, tính gần đúng chu vi Trái Đất (lấy $\pi \approx 3,14$).
+Bước 1. Công thức: chu vi = $2 \times \pi \times R$.
+Bước 2. Thay số: $2 \times 3,14 \times 6\,371 = 6,28 \times 6\,371 \approx 40\,010$ km.
+Kết quả gần với 40 000 km đã nêu.
+
+**Ví dụ 3.** Một máy bay bay với vận tốc 900 km/h theo vòng xích đạo dài khoảng 40 000 km. Mất bao lâu để bay hết một vòng?
+Bước 1. Thời gian = quãng đường : vận tốc.
+Bước 2. 40 000 : 900 $\approx$ 44,4 giờ, tức khoảng 44 giờ 27 phút nếu bay liên tục.
+
+## Dễ nhầm
+- Nhầm lẫn thứ tự các hành tinh gần Mặt Trời nhất dẫn đến đếm sai vị trí của Trái Đất.
+- Nghĩ rằng Trái Đất là hành tinh lớn nhất hoặc gần Mặt Trời nhất trong hệ thống.
+
+## Tóm tắt
+- Hệ Mặt Trời gồm Mặt Trời và các hành tinh quay quanh.
+- Trái Đất là hành tinh thứ ba trong hệ Mặt Trời.
+- Khoảng cách vừa phải giúp Trái Đất có điều kiện sống lý tưởng.
+
+CÂU HỎI
+1. Trái Đất đứng ở vị trí thứ mấy nếu tính từ Mặt Trời ra xa?
+A. Vị trí thứ nhất.
+B. Vị trí thứ ba.
+C. Vị trí thứ năm.
+D. Vị trí thứ hai.
+2. Hình dạng chung của quỹ đạo các hành tinh chuyển động quanh Mặt Trời là gì?
+A. Hình tròn đều.
+B. Hình vuông nhỏ.
+C. Hình elip gần tròn.
+D. Hình tam giác dài.
+3. Yếu tố nào sau đây giúp Trái Đất duy trì sự sống phong phú?
+A. Khoảng cách phù hợp với Mặt Trời.
+B. Nằm sát ngay cạnh trung tâm tâm điểm.
+C. Không có nước và không khí bao quanh.
+D. Nhiệt độ luôn ở mức rất cao quanh năm.
+4. Trong hệ Mặt Trời, tâm của hệ thống là thiên thể nào?
+A. Hành tinh Trái Đất.
+B. Ngôi sao Mặt Trời.
+C. Vệ tinh Mặt Trăng.
+D. Ngôi sao Bắc Đẩu.
+5. Bán kính trung bình của Trái Đất khoảng bao nhiêu?
+A. Khoảng 637 km
+B. Khoảng 6 371 km
+C. Khoảng 63 710 km
+D. Khoảng 150 triệu km
+6. Sự kiện nào dưới đây là bằng chứng cho thấy Trái Đất hình cầu?
+A. Ban ngày có Mặt Trời, ban đêm có Mặt Trăng
+B. Đoàn Ma-gien-lăng đi mãi theo hướng tây rồi quay về đúng điểm xuất phát
+C. Mùa hè nóng hơn mùa đông
+D. Sông chảy từ nơi cao xuống nơi thấp
+
+### sudia-6-1-dia-li-lesson-7 (Lịch sử và Địa lí 6: Chuyển động tự quay quanh trục của Trái Đất và hệ quả)
+## Mục tiêu
+- Nêu được chiều và thời gian Trái Đất tự quay quanh trục.
+- Trình bày được hệ quả về hiện tượng ngày đêm và sự lệch hướng chuyển động.
+
+## Kiến thức cần nhớ
+Khi em đứng trên sân trường nhìn mặt trời mọc rồi lặn, em có tự hỏi vì sao lại có hiện tượng ngày và đêm luân phiên nhau không? Trái Đất không đứng yên mà luôn thực hiện chuyển động tự quay quanh một trục tưởng tượng nối liền cực Bắc và cực Nam. Trục này không thẳng đứng mà nghiêng một góc trên mặt phẳng quỹ đạo. Trái Đất tự quay từ Tây sang Đông. Thời gian để Trái Đất quay hết một vòng quanh trục là hai mươi tư giờ, tương ứng với một ngày đêm. Chuyển động này tạo ra hai hệ quả chính. Thứ nhất là khắp nơi trên Trái Đất đều lần lượt có ngày và đêm vì ánh sáng mặt trời chỉ chiếu được một nửa. Thứ hai là mọi vật thể chuyển động trên bề mặt đều bị lệch hướng so với hướng ban đầu, lệch về bên phải ở bán cầu Bắc và bên trái ở bán cầu Nam.
+
+**Giờ địa phương và giờ khu vực.** Trái Đất quay từ tây sang đông nên Mặt Trời lên đến đỉnh cao nhất ở mỗi nơi vào lúc khác nhau. Mỗi kinh tuyến có một giờ riêng gọi là giờ địa phương. Nếu mỗi nơi dùng giờ riêng thì rất bất tiện, nên người ta chia bề mặt Trái Đất thành các múi giờ.
+
+**24 múi giờ.**
+- Trái Đất quay một vòng 360° trong 24 giờ, nên chia thành 24 múi giờ. Mỗi múi giờ rộng 15° kinh tuyến (360° : 24 = 15°). Các nơi trong cùng một múi giờ dùng chung một giờ.
+- Múi giờ số 0 có kinh tuyến gốc đi qua giữa, giờ ở đây gọi là giờ GMT (nay thường gọi là giờ UTC). Các múi giờ được đánh số từ 0 đến 23.
+- Đi về phía đông, cứ qua một múi giờ thì giờ sớm hơn 1 giờ. Đi về phía tây thì giờ muộn hơn 1 giờ. Việt Nam ở múi giờ số 7, tức là sớm hơn giờ GMT 7 giờ (viết GMT+7).
+- Kinh tuyến 180° là đường đổi ngày quốc tế: đi qua đường này về phía đông phải lùi lại một ngày, về phía tây phải tăng lên một ngày.
+
+**Cách tính chênh lệch giờ.** Lấy số hiệu múi giờ của nơi phía đông trừ số hiệu múi giờ của nơi phía tây. Nơi phía đông có giờ lớn hơn.
+
+## Ví dụ
+**Ví dụ 1.** Xác định thời gian Trái Đất quay một vòng quanh trục.
+Bước 1. Nhớ lại thời gian Trái Đất hoàn thành một vòng tự quay.
+Bước 2. Kết luận thời gian đó là hai mươi tư giờ hay một ngày đêm.
+
+**Ví dụ 2.** Khi ở Luân Đôn (múi giờ 0, mùa đông) là 12 giờ trưa ngày 10/1 thì ở Hà Nội (múi giờ 7) là mấy giờ?
+Bước 1. Hà Nội nằm phía đông Luân Đôn nên giờ sớm hơn.
+Bước 2. Chênh lệch: 7 - 0 = 7 giờ.
+Bước 3. 12 giờ + 7 giờ = 19 giờ ngày 10/1. Vậy Hà Nội là 19 giờ cùng ngày.
+
+**Ví dụ 3.** Khi ở Hà Nội là 5 giờ sáng ngày 2/5 thì ở Luân Đôn (múi giờ 0) là mấy giờ?
+Bước 1. Luân Đôn nằm phía tây nên giờ muộn hơn, kém Hà Nội 7 giờ.
+Bước 2. 5 giờ - 7 giờ = -2 giờ, nghĩa là phải lùi sang ngày hôm trước: 24 - 2 = 22 giờ.
+Bước 3. Vậy Luân Đôn là 22 giờ ngày 1/5.
+Lưu ý: mùa hè nước Anh dùng giờ mùa hè sớm hơn 1 giờ, khi đó chênh lệch với Hà Nội chỉ còn 6 giờ.
+
+## Dễ nhầm
+- Nhầm chiều tự quay của Trái Đất từ Đông sang Tây thay vì từ Tây sang Đông.
+- Nhầm hiện tượng ngày đêm là do Mặt Trời quay quanh Trái Đất.
+
+## Tóm tắt
+- Trái Đất tự quay quanh trục từ Tây sang Đông trong hai mươi tư giờ.
+- Hệ quả gồm hiện tượng ngày đêm luân phiên và sự lệch hướng chuyển động của vật thể.
+
+CÂU HỎI
+1. Trái Đất tự quay quanh trục theo chiều nào?
+A. Từ Đông sang Tây.
+B. Từ Tây sang Đông.
+C. Từ Bắc xuống Nam.
+D. Từ Nam lên Bắc.
+2. Thời gian Trái Đất tự quay hết một vòng quanh trục là bao lâu?
+A. Mười hai giờ.
+B. Hai mươi tư giờ.
+C. Ba mươi ngày.
+D. Ba trăm sáu lăm ngày.
+3. Nguyên nhân chính gây ra hiện tượng ngày và đêm luân phiên trên Trái Đất là gì?
+A. Trái Đất có hình cầu và tự quay quanh trục.
+B. Mặt Trời chuyển động quanh Trái Đất mỗi ngày.
+C. Trái Đất chuyển động tịnh tiến quanh Mặt Trời.
+D. Khoảng cách giữa Trái Đất và Mặt Trời thay đổi.
+4. Ở bán cầu Nam, các vật thể chuyển động trên bề mặt Trái Đất bị lệch theo hướng nào?
+A. Lệch về phía đông.
+B. Lệch về phía tây.
+C. Lệch về bên trái.
+D. Lệch về bên phải.
+5. Mỗi múi giờ rộng bao nhiêu độ kinh tuyến?
+A. 10 độ
+B. 12 độ
+C. 15 độ
+D. 24 độ
+6. Khi ở Hà Nội (múi giờ 7) là 20 giờ thì ở Luân Đôn (múi giờ 0, giờ GMT) là mấy giờ?
+A. 13 giờ
+B. 27 giờ
+C. 19 giờ
+D. 12 giờ
+
+### sudia-6-1-dia-li-lesson-9 (Lịch sử và Địa lí 6: Xác định phương hướng ngoài thực tế)
+## Mục tiêu
+- Biết cách xác định phương hướng ngoài thực tế bằng la bàn.
+- Hiểu cách dùng Mặt Trời và các hiện tượng tự nhiên để tìm phương hướng.
+
+## Kiến thức cần nhớ
+Khi em đi dã ngoại hoặc tham gia các hoạt động ngoài trời, việc xác định đúng phương hướng giúp em không bị lạc đường. 
+
+- Xác định phương hướng bằng la bàn: Đặt la bàn nằm ngang trên mặt phẳng phẳng, chờ kim la bàn dừng lại. Đầu kim có màu đỏ chỉ hướng bắc, đầu kia chỉ hướng nam. Sau đó em xoay hộp la bàn sao cho chữ N trùng với hướng Bắc của kim.
+- Xác định phương hướng bằng Mặt Trời: Mặt Trời luôn mọc ở hướng đông và lặn ở hướng tây. Em có thể dựa vào đặc điểm này để ước lượng phương hướng cơ bản vào buổi sáng hoặc buổi chiều.
+- Xác định phương hướng bằng các dấu hiệu tự nhiên: Nhìn vào gốc cây, rêu thường mọc ở phía ẩm ướt hơn là phía tây hoặc phía bắc tùy theo vùng. Tổ kiến thường có cửa quay về hướng nam hoặc đông nam để đón nắng ấm và tránh gió lạnh.
+
+**La bàn.** La bàn gồm hộp tròn, kim nam châm xoay tự do, và mặt chia độ có các chữ N (bắc), S (nam), E (đông), W (tây). Đầu kim từ tính luôn chỉ về hướng bắc từ của Trái Đất. Khi dùng, em để xa vật bằng sắt, nam châm hoặc dòng điện vì chúng làm kim chỉ sai.
+
+**Góc phương vị.** Có thể ghi hướng bằng số độ tính từ hướng bắc theo chiều kim đồng hồ: bắc là 0°, đông là 90°, nam là 180°, tây là 270°, đông nam là 135°.
+
+**Dùng Mặt Trời.** Mặt Trời mọc ở phía đông và lặn ở phía tây, nhưng chỉ vào khoảng 21/3 và 23/9 mới mọc đúng hướng đông và lặn đúng hướng tây. Những ngày khác điểm mọc và lặn lệch về phía bắc hoặc phía nam. Vì vậy cách này chỉ cho hướng gần đúng.
+
+**Cách dùng cọc và bóng nắng (không cần la bàn).**
+- Cắm một cây gậy thẳng đứng, đánh dấu đầu bóng của gậy (điểm 1).
+- Chờ khoảng 15 phút, đánh dấu đầu bóng mới (điểm 2).
+- Bóng dịch chuyển từ tây sang đông nên điểm 1 là phía tây, điểm 2 là phía đông. Đứng sao cho điểm 1 bên trái, điểm 2 bên phải thì mặt em hướng về phía bắc.
+
+**Ban đêm.** Ở bán cầu Bắc, sao Bắc Đẩu gần như đứng yên trên bầu trời và chỉ hướng bắc.
+
+## Ví dụ
+**Ví dụ 1.** Em muốn xác định hướng bắc bằng la bàn khi đang đứng giữa sân trường.
+Bước 1. Đặt la bàn trên mặt phẳng ngang, giữ yên cho kim nam châm dừng dao động hoàn toàn.
+Bước 2. Xoay vỏ la bàn cho đến khi vạch số 0 hoặc chữ N trùng khít với đầu kim màu đỏ chỉ hướng bắc.
+Bước 3. Đọc các hướng khác như nam, đông, tây trên mặt số của la bàn.
+
+**Ví dụ 2.** Chỉ có một cây gậy và nắng, hãy tìm hướng bắc.
+Bước 1. Cắm gậy thẳng đứng trên nền phẳng, đánh dấu đầu bóng tại điểm 1.
+Bước 2. Sau 15 phút, đánh dấu đầu bóng tại điểm 2.
+Bước 3. Nối hai điểm: đây là đường tây - đông, điểm 1 ở phía tây.
+Bước 4. Đứng sao cho điểm 1 ở bên trái, điểm 2 ở bên phải thì hướng nhìn là hướng bắc.
+
+**Ví dụ 3.** Cô giáo bảo đi theo hướng đông nam. Dùng la bàn, em đi thế nào?
+Bước 1. Đặt la bàn nằm ngang, chờ kim đứng yên.
+Bước 2. Xoay mặt số cho chữ N trùng đầu kim chỉ bắc.
+Bước 3. Hướng đông nam nằm giữa E (90°) và S (180°), tức góc 135°. Em đi theo hướng đó.
+
+## Dễ nhầm
+- Nhầm lẫn giữa chiều chỉ của kim la bàn, trong đó đầu kim sơn màu đỏ hoặc có ký hiệu đặc biệt luôn chỉ hướng bắc chứ không phải hướng nam.
+- Quên giữ la bàn ở trạng thái nằm ngang khiến kim bị kẹt và chỉ hướng sai lệch.
+
+## Tóm tắt
+- La bàn là dụng cụ chính xác nhất để xác định phương hướng ngoài thực tế.
+- Mặt Trời và các dấu hiệu tự nhiên hỗ trợ tìm phương hướng khi không có dụng cụ.
+
+CÂU HỎI
+1. Khi sử dụng la bàn để tìm phương hướng ngoài thực tế, đầu kim màu đỏ của la bàn chỉ về hướng nào?
+A. Hướng Bắc.
+B. Hướng Nam.
+C. Hướng Đông.
+D. Hướng Tây.
+2. Mặt Trời luôn mọc ở phía nào và lặn ở phía nào mỗi ngày?
+A. Mọc ở hướng tây và lặn ở hướng nam.
+B. Mọc ở hướng bắc và lặn ở hướng tây.
+C. Mọc ở hướng đông và lặn ở hướng tây.
+D. Mọc ở hướng nam và lặn ở hướng đông.
+3. Đâu là cách đặt la bàn đúng để xác định phương hướng chính xác?
+A. Cầm la bàn trên tay và chạy nhanh.
+B. Đặt la bàn nghiêng góc 45 độ trên vai.
+C. Đặt la bàn nằm ngang trên mặt phẳng.
+D. Úp ngược mặt la bàn xuống dưới đất.
+4. Cửa của tổ kiến thường có xu hướng quay về phía nào để tránh gió lạnh và đón nắng ấm?
+A. Hướng tây hoặc hướng tây bắc.
+B. Hướng nam hoặc hướng đông nam.
+C. Hướng bắc hoặc hướng đông bắc.
+D. Hướng tây hoặc hướng tây nam.
+5. Theo góc phương vị tính từ hướng bắc theo chiều kim đồng hồ, hướng đông ứng với bao nhiêu độ?
+A. 0 độ
+B. 180 độ
+C. 270 độ
+D. 90 độ
+6. Khi tìm hướng bằng cọc và bóng nắng, điểm đánh dấu đầu bóng lần thứ nhất nằm ở phía nào?
+A. Phía đông
+B. Phía nam
+C. Phía tây
+D. Phía bắc

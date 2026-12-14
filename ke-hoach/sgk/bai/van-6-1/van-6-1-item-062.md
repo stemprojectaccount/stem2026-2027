@@ -24,9 +24,28 @@ Hãy hình dung mặt trời vừa nhô lên khỏi mặt biển. Em có thể k
 
 Muốn phân tích tác dụng, hãy chỉ rõ điều gì trở nên dễ hình dung hơn. Đó có thể là màu sắc, hình khối, âm thanh hoặc cảm giác về chuyển động.
 
+**Hoán dụ** gọi tên sự vật, hiện tượng bằng tên của một sự vật, hiện tượng khác có quan hệ gần gũi với nó. Các kiểu thường gặp:
+- Lấy bộ phận chỉ toàn thể: *Nhà em có bốn miệng ăn* (miệng ăn chỉ người).
+- Lấy vật chứa chỉ vật bị chứa: *Cả lớp im lặng nghe cô giảng* (lớp chỉ các bạn học sinh).
+- Lấy dấu hiệu chỉ sự vật: *Sân trường rộn tiếng áo trắng* (áo trắng chỉ học sinh).
+
+**Phân biệt ẩn dụ và hoán dụ**
+
+| | Ẩn dụ | Hoán dụ |
+|---|---|---|
+| Dựa trên | Nét giống nhau | Quan hệ gần gũi, đi đôi với nhau |
+| Ví dụ | *Thuyền* chỉ người đi, *bến* chỉ người ở lại | *Áo trắng* chỉ học sinh |
+
+Mẹo: thử hỏi hai sự vật giống nhau (ẩn dụ) hay luôn đi cùng nhau (hoán dụ). Hoán dụ giúp câu văn gọn, giàu hình ảnh.
+
 ## Ví dụ
 
 **Đọc câu “Trên nền trời đêm, những hạt bạc lấp lánh quanh vầng trăng”.** Trước hết, tìm sự vật có thể tỏa sáng trên trời đêm. Đó là những ngôi sao. Sao và hạt bạc đều nhỏ, sáng, nổi bật trên nền tối. Cách gọi ẩn dụ khiến cả bầu trời giống một tấm vải được đính hạt.
+
+**Ví dụ 2.** Câu ca dao: "Thuyền về có nhớ bến chăng, bến thì một dạ khăng khăng đợi thuyền."
+Bước 1. *Thuyền, bến* không còn nghĩa thông thường mà chỉ người.
+Bước 2. Thuyền đi xa, bến đứng yên giống người đi và người ở lại.
+Bước 3. Dựa trên nét giống nên đây là ẩn dụ, không phải hoán dụ.
 
 ## Dễ nhầm
 
@@ -71,3 +90,18 @@ D. Ngữ cảnh và nét tương đồng
 Đáp án: D
 Giải thích: Hai căn cứ này giúp tìm ra sự vật được gọi gián tiếp.
 
+5. Câu nào dùng hoán dụ?
+A. Cả lớp im lặng nghe cô giảng.
+B. Mây trắng như bông.
+C. Mặt trời như chiếc đĩa đồng.
+D. Trăng tròn như quả bóng.
+Đáp án: A
+Giải thích: Lớp (vật chứa) chỉ các học sinh trong lớp. Ba câu còn lại là so sánh.
+
+6. Điều gì phân biệt hoán dụ với ẩn dụ?
+A. Hoán dụ luôn có từ "như", ẩn dụ thì không
+B. Hoán dụ dựa trên nét giống nhau, ẩn dụ dựa trên quan hệ gần gũi
+C. Hoán dụ dựa trên quan hệ gần gũi, ẩn dụ dựa trên nét giống nhau
+D. Hoán dụ chỉ dùng trong thơ, ẩn dụ chỉ dùng trong văn xuôi
+Đáp án: C
+Giải thích: Ẩn dụ dựa trên sự tương đồng, hoán dụ dựa trên quan hệ gần gũi giữa hai sự vật.

@@ -29,6 +29,9 @@ Ngày đầu vào lớp 6, em ngồi cạnh một bạn chưa quen. Bạn ít n�
 - **Từ ghép**: các tiếng có quan hệ với nhau về nghĩa, như *bàn ghế, xe đạp*.
 - **Từ láy**: các tiếng có quan hệ với nhau về âm, như *xinh xắn, lao xao*.
 
+**Chủ đề và đề tài.** Đề tài là phạm vi cuộc sống mà tác phẩm nói tới (tình bạn, loài vật, quê hương...). Chủ đề là vấn đề chính, ý nghĩa mà tác giả muốn gửi tới người đọc. Cùng một đề tài có thể có nhiều chủ đề.
+**Cách tìm chủ đề:** (1) tóm tắt sự việc chính; (2) xem nhân vật thay đổi hay rút ra điều gì; (3) tự hỏi tác giả muốn nói điều gì; (4) viết thành một câu.
+
 ## Ví dụ
 **Ví dụ 1.** Đọc đoạn sau: Tôi là chiếc bút chì cũ. Sáng nay cậu tẩy nhỏ lăn tới, hỏi khẽ: "Cậu gãy ngòi rồi à?". Tôi xấu hổ quay đi.
 Bước 1. Nhân vật là bút chì và tẩy. Đồ vật biết nói, biết xấu hổ nên đây là truyện đồng thoại.
@@ -39,6 +42,11 @@ Bước 3. Câu trong ngoặc kép là lời nhân vật tẩy. Phần còn lạ
 Bước 1. *Mưa* có một tiếng: từ đơn.
 Bước 2. *Sách vở, hoa hồng* có các tiếng liên quan về nghĩa: từ ghép.
 Bước 3. *Rì rào* lặp âm đầu r: từ láy.
+
+**Ví dụ 3.** Tìm chủ đề của đoạn trích Bài học đường đời đầu tiên.
+Bước 1. Đề tài: đời sống loài vật được nhân hoá, nói về hàng xóm.
+Bước 2. Sự việc chính: Mèn kiêu căng, trêu chị Cốc, Choắt chết, Mèn ân hận.
+Bước 3. Chủ đề: kiêu căng, hung hăng làm hại người khác; biết ân hận là bước đầu để trưởng thành.
 
 ## Dễ nhầm
 - Coi người kể chuyện là tác giả. Tô Hoài viết truyện, còn người kể trong truyện của ông là Dế Mèn.
@@ -81,3 +89,19 @@ C. Tớ xin lỗi cậu
 D. Toàn bộ cả đoạn văn
 Đáp án: C
 Giải thích: Phần đặt trong ngoặc kép là câu Mèo Mun nói. Hai phần còn lại là lời người kể chuyện.
+
+5. Đề tài khác chủ đề ở điểm nào?
+A. Đề tài là phạm vi cuộc sống được nói tới, chủ đề là vấn đề chính tác giả gửi gắm
+B. Đề tài là nhan đề, chủ đề là nhân vật
+C. Đề tài là lời người kể, chủ đề là lời nhân vật
+D. Hai khái niệm hoàn toàn giống nhau
+Đáp án: A
+Giải thích: Đề tài trả lời "viết về cái gì", chủ đề trả lời "muốn nói điều gì".
+
+6. Truyện kể chuyện hai bạn giận nhau rồi làm hoà. Phát biểu nào nêu đúng chủ đề?
+A. Thời tiết ảnh hưởng đến tâm trạng
+B. Đồ vật có thể biết nói
+C. Tình bạn cần sự bao dung và biết xin lỗi
+D. Nên mang đủ đồ dùng học tập
+Đáp án: C
+Giải thích: Tình bạn là đề tài, còn ý nghĩa tác giả gửi gắm là bao dung và biết xin lỗi.

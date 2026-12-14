@@ -23,12 +23,24 @@ videos:
 ## Kiến thức cần nhớ
 Hôm nay, em sẽ cùng học cách quan sát và miêu tả một khung cảnh sinh hoạt gần gũi quanh mình như buổi chợ sớm hay giờ ra chơi ở trường. Để viết tốt bài văn này, em cần tuân theo các bước cụ thể. Trước hết, em mở bài bằng cách giới thiệu cảnh sinh hoạt và thời gian, không gian diễn ra. Tiếp theo, ở phần thân bài, em miêu tả bao quát toàn cảnh rồi đi vào chi tiết từng hoạt động của con người kết hợp với cảnh vật xung quanh. Cuối cùng, em kết bài bằng cách nêu cảm nghĩ của bản thân về khung cảnh ấy. Khi viết, em chú ý dùng từ ngữ gợi tả, kết hợp giữa kể và tả để bức tranh cuộc sống hiện lên sinh động nhất.
 
+**Cách quan sát.** Đứng ở một vị trí, nhìn bao quát rồi nhìn gần từng nhóm người. Dùng nhiều giác quan: mắt thấy màu sắc, dáng người; tai nghe tiếng rao, tiếng cười; mũi ngửi mùi hàng; tay chạm vào đồ vật. Ghi lại chi tiết đáng nhớ: một câu nói, một cử chỉ.
+
+**Dàn ý chi tiết (chợ sớm)**
+- Mở bài: chợ nào, vào lúc nào, em đến cùng ai.
+- Thân bài: (1) tả bao quát: ánh đèn, sương sớm, người đông dần; (2) tả các hoạt động: người bán xếp hàng, người mua chọn rau, tiếng mặc cả; (3) tả một chi tiết nổi bật như bà cụ bán hoa, chú bé phụ mẹ.
+- Kết bài: cảm nghĩ của em về nhịp sống ấy.
+
+**Từ ngữ miêu tả.** Dùng từ láy (nhộn nhịp, ồn ào, tấp nập), động từ mạnh, so sánh. Ví dụ: tiếng rao *lanh lảnh*, người đi chợ *tấp nập* như đàn kiến.
+
 ## Ví dụ
 **Ví dụ 1.** Viết bài văn tả cảnh buổi chợ phiên ở làng quê em.
 Bước 1. Xác định đề tài, mục đích viết và người đọc.
 Bước 2. Lập dàn ý với phần mở bài, thân bài và kết bài chi tiết.
 Bước 3. Viết thành bài văn hoàn chỉnh theo dàn ý đã lập.
 Bước 4. Đọc lại, tự sửa lỗi chính tả và cách dùng từ.
+
+**Ví dụ 2.** Đoạn mẫu thân bài:
+Trời còn mờ sương, chợ đã sáng đèn. Các bác bán rau xếp từng mớ xanh mướt, nước còn long lanh. Tiếng mời chào lanh lảnh trộn với tiếng cười nói rộn ràng. Bà bán hoa cẩn thận cắm từng cành cúc vàng vào chiếc xô cũ. Em đứng nhìn mà thấy lòng ấm lại, như thể buổi sáng này mới thật sự bắt đầu.
 
 ## Dễ nhầm
 - Chỉ tả cảnh vật thiên nhiên mà quên mất hoạt động của con người, trong khi trọng tâm của bài là cảnh sinh hoạt.
@@ -69,3 +81,19 @@ C. Đặt ra các câu hỏi trắc nghiệm để kiểm tra bạn bè.
 D. Liệt kê danh sách các vật dụng cần mua ở chợ.
 Đáp án: B
 Giải thích: Kết bài dùng để nêu cảm nghĩ hoặc ấn tượng chung của người viết về khung cảnh sinh hoạt.
+
+5. Khi quan sát để tả cảnh chợ, nên làm gì?
+A. Chỉ nhìn thật kĩ một người bán hàng
+B. Chỉ dùng mắt để nhìn mà không cần nghe
+C. Nhìn bao quát rồi đi vào chi tiết, dùng nhiều giác quan
+D. Chỉ nhớ giá cả từng mặt hàng
+Đáp án: C
+Giải thích: Quan sát tốt là đi từ bao quát đến chi tiết và dùng nhiều giác quan.
+
+6. Từ nào là từ láy gợi tả không khí chợ đông vui?
+A. Hàng hoá
+B. Chợ búa
+C. Quần áo
+D. Nhộn nhịp
+Đáp án: D
+Giải thích: Nhộn nhịp là từ láy, gợi không khí sôi động. Ba từ kia là từ ghép.

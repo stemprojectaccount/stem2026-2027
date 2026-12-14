@@ -37,6 +37,18 @@ Cô giáo ra đề: kể lại một trải nghiệm của em. Bạn Minh kêu k
 - Thân bài: hoàn cảnh xảy ra, diễn biến theo thứ tự, lúc đáng nhớ nhất (tả kĩ hơn), kết quả.
 - Kết bài: cảm xúc và điều em học được.
 
+**Đặc điểm và cách nhận diện năm kiểu văn bản**
+
+| Kiểu | Mục đích | Dấu hiệu nhận diện |
+|---|---|---|
+| Tự sự | Kể chuyện, sự việc | Có nhân vật, sự việc, diễn biến theo thời gian |
+| Miêu tả | Làm hiện lên người, vật, cảnh | Nhiều chi tiết về hình dáng, màu sắc, âm thanh; từ láy, so sánh |
+| Biểu cảm | Bày tỏ tình cảm, cảm xúc | Từ chỉ cảm xúc, câu cảm thán, hình ảnh gợi cảm |
+| Nghị luận | Thuyết phục về một ý kiến | Có ý kiến, lí lẽ, bằng chứng |
+| Thông tin | Cung cấp tri thức | Nhan đề, đề mục, số liệu, sự kiện cụ thể |
+
+Một văn bản thường phối hợp nhiều kiểu. Bài kể trải nghiệm là tự sự nhưng có miêu tả và biểu cảm. Kiểu chính được xác định theo mục đích chính.
+
 ## Ví dụ
 **Ví dụ 1.** Lập dàn ý cho chuyện: Lần em làm mất cuốn truyện mượn của bạn.
 Bước 1. Mở bài: giới thiệu chuyện làm mất cuốn truyện của Hà.
@@ -48,6 +60,11 @@ Tôi đứng trước mặt Hà, hai tay vặn chặt quai cặp. Tim tôi đậ
 Nhận xét: đoạn có hành động, lời nói, miêu tả và cảm xúc, không chỉ liệt kê sự việc.
 
 **Tự kiểm tra:** bài đã có đủ ba phần chưa, có một chỗ tả kĩ chưa, câu kết có nêu điều em học được chưa.
+
+**Ví dụ 3.** Xác định kiểu văn bản của ba đoạn tự đặt.
+(a) Na chạy ra cổng, thấy mẹ cầm giỏ quà. Em reo lên rồi ôm chầm lấy mẹ. → Tự sự: có nhân vật và việc nối nhau.
+(b) Mặt hồ phẳng như tấm gương xanh, vài chiếc lá khô trôi lững lờ. → Miêu tả: nhiều hình ảnh về cảnh.
+(c) Mỗi ngày nên đọc sách mười lăm phút, vì sách mở rộng hiểu biết và giúp ta viết tốt hơn. → Nghị luận: có ý kiến và lí lẽ.
 
 ## Dễ nhầm
 - Kể hết mọi việc trong ngày nên bài dài mà nhạt. Chỉ giữ những việc liên quan tới trải nghiệm.
@@ -90,3 +107,19 @@ C. Không thống nhất ngôi kể
 D. Kể sai thứ tự các sự việc
 Đáp án: C
 Giải thích: Câu đầu xưng "tôi", câu sau lại gọi mình là "Nam". Cần giữ "tôi" ở cả hai câu.
+
+5. Lá thư bày tỏ nỗi nhớ bà, đầy từ ngữ chỉ cảm xúc, thuộc kiểu văn bản nào?
+A. Thông tin
+B. Biểu cảm
+C. Nghị luận
+D. Miêu tả
+Đáp án: B
+Giải thích: Mục đích chính là bày tỏ tình cảm nên đó là văn bản biểu cảm.
+
+6. Bài giới thiệu các đề mục, số liệu và sự kiện về một lễ hội thuộc kiểu nào?
+A. Thông tin
+B. Tự sự
+C. Biểu cảm
+D. Nghị luận
+Đáp án: A
+Giải thích: Bài cung cấp tri thức bằng đề mục và số liệu cụ thể nên là văn bản thông tin.

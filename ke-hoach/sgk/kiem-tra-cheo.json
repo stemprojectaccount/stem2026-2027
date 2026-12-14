@@ -25,11 +25,9 @@
   "notes": []
  },
  "toan-6-1-lesson-6": {
-  "hash": "4d97a4d7cb24",
+  "hash": "ed9583153aea",
   "wrong": [],
-  "notes": [
-   "Ví dụ 2 sai: ban đầu có 3 viên, sau mỗi lượt gấp 3 lần. Sau lượt 1: 3·3=9; sau lượt 2: 9·3=27; sau lượt 3: 27·3=81 = 3^4. Bài giảng ghi 'Sau lượt 1 có 3·3=9 viên. Bước 2: Sau lượt 2 có 27 viên. Bước 3: Sau lượt 3 có 3^4=81 viên' — số liệu đúng nhưng lập luận 'Sau lượt 3 có 3^4' là sai vì ban đầu đã có 3 viên (3^1), sau 3 lượt là 3^4 đúng; tuy nhiên câu 'Sau lượt 1 có 3·3=9' đúng. Không có lỗi số liệu rõ ràng. Tuy nhiên, câu 'Sau lượt 3 có 3^4=81' là đúng. Vậy không có lỗi."
-  ]
+  "notes": []
  },
  "toan-6-1-lesson-7": {
   "hash": "991a4ddddb44",
@@ -54,12 +52,12 @@
   ]
  },
  "toan-6-1-lesson-11": {
-  "hash": "07644f6360fe",
+  "hash": "be8754e878cb",
   "wrong": [],
   "notes": []
  },
  "toan-6-1-lesson-12": {
-  "hash": "a474e176b076",
+  "hash": "189d3eb8b407",
   "wrong": [],
   "notes": []
  },
@@ -69,7 +67,7 @@
   "notes": []
  },
  "toan-6-1-lesson-14": {
-  "hash": "4ecabdbf0034",
+  "hash": "4d79fadc1898",
   "wrong": [],
   "notes": []
  },
@@ -84,7 +82,7 @@
   "notes": []
  },
  "toan-6-1-lesson-17": {
-  "hash": "942af9dd9b77",
+  "hash": "bd1c3169f968",
   "wrong": [],
   "notes": []
  },
@@ -94,7 +92,7 @@
   "notes": []
  },
  "toan-6-1-lesson-19": {
-  "hash": "50732d057a14",
+  "hash": "ca61076a96f2",
   "wrong": [],
   "notes": []
  },
@@ -104,22 +102,22 @@
   "notes": []
  },
  "toan-6-1-lesson-21": {
-  "hash": "42f3d4bdd233",
+  "hash": "8104bf6b07db",
   "wrong": [],
   "notes": []
  },
  "toan-6-1-lesson-22": {
-  "hash": "5c423181b351",
+  "hash": "194e83a76564",
   "wrong": [],
   "notes": []
  },
  "toan-6-1-item-036": {
-  "hash": "6ff90ae1458e",
+  "hash": "ad9f991ed4fa",
   "wrong": [],
   "notes": []
  },
  "toan-6-1-item-037": {
-  "hash": "1f4a3cdf18cb",
+  "hash": "f7161b0a68a7",
   "wrong": [],
   "notes": []
  },
@@ -129,12 +127,12 @@
   "notes": []
  },
  "khtn-6-1-lesson-1": {
-  "hash": "de3739d61f66",
+  "hash": "c7c50d1d17aa",
   "wrong": [],
   "notes": []
  },
  "khtn-6-1-lesson-2": {
-  "hash": "e9b5b70020ef",
+  "hash": "d9b01a08446d",
   "wrong": [],
   "notes": []
  },
@@ -149,22 +147,22 @@
   "notes": []
  },
  "khtn-6-1-lesson-5": {
-  "hash": "bee796bd39e5",
+  "hash": "0293f9c4893d",
   "wrong": [],
   "notes": []
  },
  "khtn-6-1-lesson-6": {
-  "hash": "4fabf19488d2",
+  "hash": "7f0ada4ef587",
   "wrong": [],
   "notes": []
  },
  "khtn-6-1-lesson-7": {
-  "hash": "8f2e272b5f71",
+  "hash": "653362c3ca13",
   "wrong": [],
   "notes": []
  },
  "khtn-6-1-lesson-8": {
-  "hash": "ce8892288e48",
+  "hash": "39bdbf115e68",
   "wrong": [],
   "notes": []
  },
@@ -179,7 +177,7 @@
   "notes": []
  },
  "toan-6-2-lesson-25": {
-  "hash": "f3e45fad10f2",
+  "hash": "8f6ad949c8c0",
   "wrong": [],
   "notes": []
  },
@@ -189,7 +187,7 @@
   "notes": []
  },
  "toan-6-2-lesson-27": {
-  "hash": "c596fe689b68",
+  "hash": "48234ef14d32",
   "wrong": [],
   "notes": []
  },
@@ -199,7 +197,7 @@
   "notes": []
  },
  "toan-6-2-lesson-29": {
-  "hash": "1fa1774f9ae2",
+  "hash": "9608bf693d0c",
   "wrong": [],
   "notes": []
  },
@@ -209,17 +207,17 @@
   "notes": []
  },
  "khtn-6-1-lesson-10": {
-  "hash": "9706ae563884",
+  "hash": "7c8ab7b6af0f",
   "wrong": [],
   "notes": []
  },
  "khtn-6-1-lesson-11": {
-  "hash": "13cdf8542b7d",
+  "hash": "f0d47cb1f8a0",
   "wrong": [],
   "notes": []
  },
  "khtn-6-1-lesson-12": {
-  "hash": "8b1500695fc1",
+  "hash": "a11df5613fca",
   "wrong": [],
   "notes": []
  },
@@ -229,7 +227,7 @@
   "notes": []
  },
  "khtn-6-1-lesson-14": {
-  "hash": "27e4481a9d79",
+  "hash": "541978d5c77f",
   "wrong": [],
   "notes": []
  },
@@ -239,7 +237,7 @@
   "notes": []
  },
  "khtn-6-1-lesson-16": {
-  "hash": "588540668759",
+  "hash": "844cc9c6591d",
   "wrong": [],
   "notes": []
  },
@@ -249,12 +247,12 @@
   "notes": []
  },
  "toan-6-2-lesson-31": {
-  "hash": "d5560f85ee94",
+  "hash": "eb005c2a2c59",
   "wrong": [],
   "notes": []
  },
  "toan-6-2-lesson-32": {
-  "hash": "8a259e50f335",
+  "hash": "e82e38626be0",
   "wrong": [],
   "notes": []
  },
@@ -264,12 +262,14 @@
   "notes": []
  },
  "toan-6-2-lesson-34": {
-  "hash": "1a7ec43cc6be",
+  "hash": "15d9cfecee2d",
   "wrong": [],
-  "notes": []
+  "notes": [
+   "Ví dụ 5: \"AM=3 cm, MB=4 cm, AB=8 cm ... A hoặc B có thể nằm giữa\" → số liệu bất khả thi vì ba điểm thẳng hàng thì một khoảng phải bằng tổng hai khoảng kia (8≠3+4, 4≠3+8, 3≠4+8); sửa AB=8 cm thành AB=1 cm (khi đó A nằm giữa M và B vì MA+AB=MB) hoặc AB=7 cm (M nằm giữa)"
+  ]
  },
  "toan-6-2-lesson-35": {
-  "hash": "ab07c970c21c",
+  "hash": "e4c30f0f4249",
   "wrong": [],
   "notes": []
  },
@@ -284,12 +284,12 @@
   "notes": []
  },
  "khtn-6-1-lesson-17": {
-  "hash": "275e056b8f8c",
+  "hash": "48717a9dbac5",
   "wrong": [],
   "notes": []
  },
  "khtn-6-1-lesson-18": {
-  "hash": "ec97a16e0d65",
+  "hash": "696811cc64b0",
   "wrong": [],
   "notes": []
  },
@@ -304,17 +304,17 @@
   "notes": []
  },
  "toan-6-2-lesson-38": {
-  "hash": "0dd2528377d0",
+  "hash": "b2cf139050d5",
   "wrong": [],
   "notes": []
  },
  "toan-6-2-lesson-39": {
-  "hash": "f5631d522550",
+  "hash": "5c8fbff51b88",
   "wrong": [],
   "notes": []
  },
  "toan-6-2-lesson-40": {
-  "hash": "e38e7039a5a0",
+  "hash": "645ffae35746",
   "wrong": [],
   "notes": []
  },
@@ -329,12 +329,12 @@
   "notes": []
  },
  "toan-6-2-lesson-43": {
-  "hash": "85bdd4cc07e0",
+  "hash": "6d4b7e40ecac",
   "wrong": [],
   "notes": []
  },
  "khtn-6-1-lesson-21": {
-  "hash": "8326a4c444b6",
+  "hash": "99ef05558dcb",
   "wrong": [],
   "notes": []
  },
@@ -359,12 +359,12 @@
   "notes": []
  },
  "toan-6-2-item-033": {
-  "hash": "8861f98b335a",
+  "hash": "1009d8329630",
   "wrong": [],
   "notes": []
  },
  "toan-6-2-item-034": {
-  "hash": "4dc5848dbce7",
+  "hash": "b144d6e0e6f4",
   "wrong": [],
   "notes": []
  },
@@ -384,12 +384,12 @@
   "notes": []
  },
  "khtn-6-2-lesson-28": {
-  "hash": "476952e939d8",
+  "hash": "c0ec20d91382",
   "wrong": [],
   "notes": []
  },
  "khtn-6-2-lesson-29": {
-  "hash": "1797087cfa35",
+  "hash": "1c639b305f58",
   "wrong": [],
   "notes": []
  },
@@ -409,7 +409,7 @@
   "notes": []
  },
  "khtn-6-2-lesson-30": {
-  "hash": "40a71127de4b",
+  "hash": "3d0017d97383",
   "wrong": [],
   "notes": []
  },
@@ -419,7 +419,7 @@
   "notes": []
  },
  "khtn-6-2-lesson-32": {
-  "hash": "d19cef31cbd1",
+  "hash": "3298b8f08d04",
   "wrong": [],
   "notes": []
  },
@@ -429,7 +429,7 @@
   "notes": []
  },
  "khtn-6-2-lesson-34": {
-  "hash": "65234cc0936f",
+  "hash": "343feca3ab13",
   "wrong": [],
   "notes": []
  },
@@ -449,12 +449,12 @@
   "notes": []
  },
  "khtn-6-2-lesson-38": {
-  "hash": "a2519c5ab417",
+  "hash": "6ab431148f91",
   "wrong": [],
   "notes": []
  },
  "khtn-6-2-lesson-39": {
-  "hash": "1f768f4ad09f",
+  "hash": "93f50e3c45e5",
   "wrong": [],
   "notes": []
  },
@@ -504,7 +504,7 @@
   "notes": []
  },
  "khtn-6-2-lesson-41": {
-  "hash": "e0378b75db40",
+  "hash": "743d2088238f",
   "wrong": [],
   "notes": []
  },
@@ -519,7 +519,7 @@
   "notes": []
  },
  "khtn-6-2-lesson-44": {
-  "hash": "c045dbb1044b",
+  "hash": "d933e59b100b",
   "wrong": [],
   "notes": []
  },
@@ -529,12 +529,12 @@
   "notes": []
  },
  "khtn-6-2-lesson-46": {
-  "hash": "bad22e67e164",
+  "hash": "10971b530ee8",
   "wrong": [],
   "notes": []
  },
  "khtn-6-2-lesson-47": {
-  "hash": "e3f982191734",
+  "hash": "25a4b8422910",
   "wrong": [],
   "notes": []
  },
@@ -604,12 +604,12 @@
   "notes": []
  },
  "khtn-6-2-lesson-52": {
-  "hash": "5a3263ebffaf",
+  "hash": "7b9aa5904246",
   "wrong": [],
   "notes": []
  },
  "khtn-6-2-lesson-53": {
-  "hash": "45976c2e34d6",
+  "hash": "aa45a477709f",
   "wrong": [],
   "notes": []
  },

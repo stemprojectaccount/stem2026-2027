@@ -29,6 +29,10 @@ videos:
 
 **3. Dùng từ ghép, từ láy khi viết.** Từ ghép gọi tên sự vật, sự việc rõ và đủ nghĩa: *tình bạn, cánh đồng*. Từ láy gợi hình ảnh, âm thanh, cảm xúc: *rực rỡ, thì thầm*. Viết xong, em gạch chân các từ này để kiểm tra.
 
+**4. Chọn từ ngữ và cấu trúc câu phù hợp.** Cùng một ý có thể nói nhiều cách. Hãy chọn cách hợp với mục đích, người nghe và hoàn cảnh.
+- Chọn từ ngữ: *mất, qua đời, ra đi* cùng chỉ cái chết nhưng sắc thái khác nhau. *Qua đời* trang trọng, *ra đi* nhẹ nhàng, gợi tiếc thương.
+- Chọn cấu trúc câu: các câu ngắn nối tiếp tạo nhịp nhanh, căng thẳng. Một câu dài nhiều vế hợp để kể liền mạch hoặc tả cảnh. Đổi trật tự các bộ phận câu để nhấn mạnh ý.
+
 ## Ví dụ
 **Ví dụ 1.** Đọc đoạn: Mẹ dặn tôi khoá cửa. Mẹ dặn tôi tắt bếp. Mẹ dặn tôi đừng thức khuya. Việc lặp từ có tác dụng gì?
 Bước 1. Cụm từ *Mẹ dặn tôi* được lặp ba lần ở đầu câu.
@@ -38,6 +42,11 @@ Bước 3. Nếu gộp thành một câu thì vẫn đủ ý nhưng cảm xúc n
 **Ví dụ 2.** Đoạn văn nêu cảm nhận về con cáo, có từ ghép và từ láy:
 Con cáo sống **lặng lẽ** và rất **cô đơn**. Nó mong có bạn nhưng hiểu rằng phải chờ đợi. Khi chia tay, cáo buồn, song vẫn giữ trong lòng màu vàng **rực rỡ** của **cánh đồng** lúa mì.
 Từ láy: lặng lẽ, rực rỡ. Từ ghép: cô đơn, cánh đồng.
+
+**Ví dụ 3.** So sánh hai cách viết cùng một ý.
+(a) Nam chạy. Nam vấp. Nam ngã. Nam khóc.
+(b) Nam vừa chạy vừa ngoái lại thì vấp phải hòn đá, ngã nhào xuống sân và oà khóc.
+Câu (a) ngắn, dồn dập, hợp để tạo cảm giác bất ngờ. Câu (b) nối các việc thành một dòng và nêu rõ nguyên nhân của cú ngã. Em chọn cách nào tuỳ ý muốn nhấn mạnh.
 
 ## Dễ nhầm
 - Lặp từ vì thiếu vốn từ là lỗi diễn đạt. Lặp có chủ ý để nhấn mạnh mới là điệp ngữ.
@@ -80,3 +89,19 @@ C. Từ láy: trải khắp; từ ghép: rực rỡ
 D. Từ láy: sân trường; từ ghép: trải khắp
 Đáp án: B
 Giải thích: "Rực rỡ" lặp âm đầu r nên là từ láy. "Sân trường" gồm hai tiếng có nghĩa nên là từ ghép.
+
+5. Em xin phép thầy cô cho cả lớp nghỉ chiều mai. Câu nào phù hợp nhất?
+A. Thầy ơi, mai tụi em nghỉ nha!
+B. Mai bọn em nghỉ nhé.
+C. Nghỉ mai nhá thầy.
+D. Kính thưa thầy, lớp em xin phép được nghỉ buổi sinh hoạt chiều mai ạ.
+Đáp án: D
+Giải thích: Hoàn cảnh trang trọng với thầy cô nên cần cách nói lễ phép, đầy đủ. Ba câu kia quá suồng sã.
+
+6. Muốn tả cảnh căng thẳng, nhịp nhanh, nên dùng cách nào?
+A. Nhiều câu ngắn nối tiếp nhau
+B. Một câu rất dài, nhiều vế
+C. Một đoạn dài không có dấu câu
+D. Các câu có nhiều từ nối chậm rãi
+Đáp án: A
+Giải thích: Câu ngắn nối tiếp tạo nhịp dồn dập, hợp với không khí căng thẳng.

@@ -23,9 +23,23 @@ Sau khi đọc một bài thơ, em hãy nhắm mắt lại một lát. Cảnh n�
 
 **Kết đoạn** nói điều còn đọng lại sau khi đọc. Viết xong, đọc liền cả đoạn để phát hiện câu lặp ý.
 
+**Đoạn văn và văn bản**
+- Đoạn văn là đơn vị tạo nên văn bản. Đoạn bắt đầu bằng chữ cái viết hoa, lùi đầu dòng và kết thúc bằng dấu ngắt câu rồi xuống dòng. Mỗi đoạn thường nói một ý tương đối trọn vẹn.
+- Văn bản là sản phẩm giao tiếp bằng ngôn ngữ, có chủ đề, mục đích rõ ràng. Văn bản có thể ngắn như lời nhắn, hoặc gồm nhiều đoạn như một bài văn.
+- **Câu chủ đề** nêu ý chính của đoạn, thường ngắn gọn, đứng đầu hoặc cuối đoạn. Các câu còn lại làm rõ ý ấy.
+
+**Liên kết trong đoạn.** Các câu cần liên kết về nội dung (cùng nói về một ý) và về hình thức: lặp lại từ ngữ quan trọng, dùng từ nối như *nhưng, vì vậy, sau đó*, hoặc dùng từ thay thế như *nó, ấy*. Thiếu liên kết, câu rời rạc như những mảnh ghép không khớp.
+
 ## Ví dụ
 
 **Đoạn tham khảo.** Bài ca dao về buổi sớm ở Hồ Tây khiến em thấy lòng mình dịu lại. Em tưởng tượng một cành trúc khẽ lay trong sương. Từ bên kia hồ, tiếng chuông vọng tới, nghe như xa hơn trong khoảng trời còn mờ. Nhịp thơ đều đặn khiến em muốn đọc chậm để lắng nghe từng âm thanh. Đọc xong, em bỗng muốn dậy sớm một lần để nghe quê mình thức giấc.
+
+**Ví dụ 2.** Xác định câu chủ đề và liên kết trong đoạn tự đặt:
+Mùa thu ở quê em thật yên bình. Sáng sớm, sương phủ trắng ngoài vườn. Trưa đến, nắng vàng nhạt trải trên sân. Chiều xuống, gió mang mùi lúa chín về.
+Bước 1. Câu đầu nêu ý chung nên là câu chủ đề.
+Bước 2. Ba câu sau kể các buổi trong ngày, cùng làm rõ ý "yên bình".
+Bước 3. Các từ *sáng sớm, trưa đến, chiều xuống* nối ý theo thời gian.
+Nếu chen câu "Bài toán hôm qua rất khó", đoạn sẽ lạc ý vì không cùng chủ đề.
 
 ## Dễ nhầm
 
@@ -71,3 +85,18 @@ D. Câu lặp ý
 Đáp án: D
 Giải thích: Câu lặp khiến đoạn văn dài mà không thêm ý.
 
+5. Câu chủ đề của đoạn văn có vai trò gì?
+A. Nêu ý chính của cả đoạn
+B. Chỉ nêu tên tác giả bài thơ
+C. Kết thúc bằng một câu hỏi
+D. Để liệt kê số dòng trong đoạn
+Đáp án: A
+Giải thích: Câu chủ đề nêu ý chính, các câu khác làm rõ ý ấy.
+
+6. Câu nào làm đoạn tả mùa thu ở trên bị lạc ý?
+A. Sáng sớm, sương phủ trắng ngoài vườn.
+B. Chiều xuống, gió mang mùi lúa chín về.
+C. Trưa đến, nắng vàng nhạt trải trên sân.
+D. Bài toán hôm qua rất khó.
+Đáp án: D
+Giải thích: Câu về bài toán không cùng chủ đề mùa thu yên bình, nên làm đoạn lạc ý.

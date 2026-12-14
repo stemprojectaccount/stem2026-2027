@@ -1,6 +1,7 @@
 ---
 id: toan-6-2-lesson-34
 title: Đoạn thẳng. Độ dài đoạn thẳng
+checked: yes
 images:
   - Segment AB.svg | Đoạn thẳng AB có hai đầu mút A và B, khác đường thẳng kéo dài vô hạn.
   - Line segment.svg | Đoạn thẳng giới hạn bởi hai điểm
@@ -44,9 +45,9 @@ Bước 1: $AB=AM+MN+NB$. Bước 2: $AB=3+4+2=9$ cm.
 
 Bước 1: $2{,}5\text{ dm}=25\text{ cm}$. Bước 2: $25>24$ nên đoạn 2,5 dm dài hơn, hơn 1 cm.
 
-**Ví dụ 5.** Ba điểm A, M, B thẳng hàng, $AM=3$ cm, $MB=4$ cm, $AB=8$ cm. M có nằm giữa A và B không?
+**Ví dụ 5.** Ba điểm A, M, B thẳng hàng, $AM=3$ cm, $MB=4$ cm, $AB=1$ cm. M có nằm giữa A và B không?
 
-Bước 1: $AM+MB=3+4=7$ cm. Bước 2: $7\ne8$ nên M không nằm giữa A và B. Trường hợp này điểm khác nằm giữa, chẳng hạn A hoặc B có thể nằm giữa hai điểm còn lại.
+Bước 1: $AM+MB=3+4=7$ cm. Bước 2: $7\ne1$ nên M không nằm giữa A và B. Bước 3: $AM+AB=3+1=4=MB$ nên A nằm giữa M và B.
 
 ## Dễ nhầm
 - Đo từ vạch khác 0 cần trừ hai số đọc.

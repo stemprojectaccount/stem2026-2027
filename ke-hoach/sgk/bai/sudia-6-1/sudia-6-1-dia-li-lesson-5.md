@@ -22,11 +22,37 @@ Khi em muốn chỉ đường cho bạn đến nhà mình mà không có bản �
 - Nội dung thường gồm các điểm mốc quan trọng như trường học, cửa hàng, ngã rẽ.
 - Giúp ích cho việc di chuyển, tìm đường và ghi nhớ không gian xung quanh.
 
+**Vì sao cần lược đồ trí nhớ?** Mỗi người có hình dung riêng về nơi mình sống. Khi vẽ ra giấy, hình dung đó giúp em nhớ đường, chỉ đường cho người khác và rèn kĩ năng đọc bản đồ sau này.
+
+**So sánh với bản đồ.**
+- Bản đồ: có tỉ lệ, kí hiệu thống nhất, đo đạc chính xác, ai đọc cũng hiểu như nhau.
+- Lược đồ trí nhớ: vẽ theo trí nhớ, khoảng cách chỉ là ước chừng, kí hiệu do người vẽ tự đặt nên cần ghi chú giải đơn giản.
+
+**Các bước vẽ lược đồ trí nhớ.**
+- Bước 1: chọn khu vực và hai điểm đầu - cuối (ví dụ nhà và trường).
+- Bước 2: nhớ lại các mốc ổn định, dễ nhận ra như ngã tư, cổng trường, cây cổ thụ, cầu, chợ.
+- Bước 3: vẽ đường đi và đặt các mốc theo đúng thứ tự gặp trên đường.
+- Bước 4: thêm mũi tên chỉ hướng bắc, tên mốc và chú giải ngắn.
+- Bước 5: nhờ người khác thử đi theo lược đồ hoặc so với bản đồ thật rồi sửa chỗ sai.
+
+**Mốc tốt** là vật ít thay đổi và dễ thấy. Vật tạm thời như xe đỗ bên đường không nên dùng làm mốc.
+
 ## Ví dụ
 **Ví dụ 1.** Em vẽ đường từ nhà đến trường bằng lược đồ trí nhớ.
 Bước 1. Xác định điểm xuất phát là nhà và điểm kết thúc là trường học.
 Bước 2. Ghi nhớ các đặc điểm nổi bật trên đường đi như cây xăng, siêu thị, ngã ba.
 Bước 3. Vẽ phác thảo đường đi và các mốc đó lên giấy theo hướng di chuyển.
+
+**Ví dụ 2.** Viết lời chỉ đường từ cổng trường đến nhà bạn dựa trên lược đồ.
+Bước 1. Từ cổng trường rẽ phải, đi thẳng đến ngã tư có cây xăng.
+Bước 2. Qua ngã tư, đi tiếp khoảng hai trăm bước chân đến chợ nhỏ.
+Bước 3. Rẽ trái ở chợ, nhà bạn là nhà thứ ba bên phải.
+Mỗi bước nên có hướng rẽ và một mốc rõ ràng để người nghe không lạc.
+
+**Ví dụ 3.** Em vẽ xong lược đồ nhưng bạn đi theo lại bị lạc. Em cần làm gì?
+Bước 1. Hỏi bạn lạc ở đoạn nào.
+Bước 2. Kiểm tra mốc ở đoạn đó có đúng thứ tự và còn tồn tại không.
+Bước 3. Sửa hoặc thêm mốc, kiểm tra lại hướng rẽ rồi cho bạn thử lần nữa.
 
 ## Dễ nhầm
 - Nhầm lẫn lược đồ trí nhớ với bản đồ chính xác về tỉ lệ và khoảng cách thực tế.
@@ -67,3 +93,19 @@ C. Xác định điểm xuất phát là nhà và hướng di chuyển chung.
 D. Tra cứu số liệu khoảng cách bằng các thiết bị viễn thám.
 Đáp án: C
 Giải thích: Để vẽ lược đồ trí nhớ, bước đầu tiên là xác định điểm xuất phát và hướng đi chung dựa trên trí nhớ của bản thân.
+
+5. Vật nào dưới đây không nên chọn làm mốc trên lược đồ trí nhớ?
+A. Cổng trường
+B. Ngã tư lớn
+C. Cây cổ thụ ven đường
+D. Chiếc xe máy đỗ tạm bên lề
+Đáp án: D
+Giải thích: Mốc cần ổn định, dễ nhận ra. Xe máy đỗ tạm có thể di chuyển bất cứ lúc nào nên không phải mốc tốt.
+
+6. Sau khi vẽ xong lược đồ trí nhớ, việc nên làm tiếp theo là gì?
+A. Đem in lớn rồi treo lên tường
+B. Nhờ người khác đi thử theo lược đồ hoặc so với bản đồ thật rồi sửa
+C. Xoá hết các mốc cho gọn
+D. Tính diện tích khu vực theo ki-lô-mét vuông
+Đáp án: B
+Giải thích: Kiểm tra lược đồ bằng cách nhờ người khác thử đi theo hoặc đối chiếu với bản đồ thật giúp phát hiện và sửa chỗ sai.

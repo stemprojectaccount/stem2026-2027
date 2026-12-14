@@ -21,59 +21,34 @@ gdcd-8-1-lesson-2 | Tôn trọng sự đa dạng của các dân tộc | MONG 4 
 gdcd-8-1-lesson-3 | Lao động cần cù, sáng tạo | MONG 4 câu hỏi
 gdcd-8-1-lesson-4 | Bảo vệ lẽ phải | MONG 4 câu hỏi
 gdcd-8-2-lesson-6 | Xác định mục tiêu cá nhân | MONG 4 câu hỏi
-khtn-6-1-lesson-1 | Giới thiệu về Khoa học tự nhiên | MONG 4 câu hỏi
-khtn-6-1-lesson-2 | An toàn trong phòng thực hành | MONG 4 câu hỏi
 khtn-6-1-lesson-3 | Sử dụng kính lúp | MONG 4 câu hỏi
 khtn-6-1-lesson-4 | Sử dụng kính hiển vi quang học | MONG 4 câu hỏi
-khtn-6-1-lesson-5 | Đo chiều dài | MONG 1673 kí tự; MONG 4 câu hỏi
-khtn-6-1-lesson-6 | Đo khối lượng | MONG 1709 kí tự; MONG 4 câu hỏi
-khtn-6-1-lesson-7 | Đo thời gian | MONG 1776 kí tự; MONG 4 câu hỏi
-khtn-6-1-lesson-8 | Đo nhiệt độ | MONG 1734 kí tự; MONG 4 câu hỏi
+khtn-6-1-lesson-8 | Đo nhiệt độ | MONG câu 6 thiếu giải thích
 khtn-6-1-lesson-9 | Sự đa dạng của chất | MONG 4 câu hỏi
-khtn-6-1-lesson-10 | Các thể của chất và sự chuyển thể | MONG 4 câu hỏi
-khtn-6-1-lesson-11 | Oxygen. Không khí | MONG 4 câu hỏi
-khtn-6-1-lesson-12 | Một số vật liệu | MONG 4 câu hỏi
 khtn-6-1-lesson-13 | Một số nguyên liệu | MONG 4 câu hỏi
-khtn-6-1-lesson-14 | Một số nhiên liệu | MONG 4 câu hỏi
 khtn-6-1-lesson-15 | Một số lương thực, thực phẩm | MONG 4 câu hỏi
-khtn-6-1-lesson-16 | Hỗn hợp các chất | MONG 4 câu hỏi
-khtn-6-1-lesson-17 | Tách chất khỏi hỗn hợp | MONG 4 câu hỏi
-khtn-6-1-lesson-18 | Tế bào – Đơn vị cơ bản của sự sống | MONG 1791 kí tự; MONG 4 câu hỏi
 khtn-6-1-lesson-19 | Cấu tạo và chức năng các thành phần của tế bào | MONG 4 câu hỏi
 khtn-6-1-lesson-20 | Sự lớn lên và sinh sản của tế bào | MONG 4 câu hỏi
-khtn-6-1-lesson-21 | Thực hành: Quan sát và phân biệt một số loại tế bào | MONG 4 câu hỏi
 khtn-6-1-lesson-22 | Cơ thể sinh vật | MONG 4 câu hỏi
 khtn-6-2-lesson-23 | Tổ chức cơ thể đa bào | MONG 4 câu hỏi
 khtn-6-2-lesson-24 | Thực hành: Quan sát và mô tả cơ thể đơn bào, cơ thể đa bào | MONG 4 câu hỏi
 khtn-6-2-lesson-25 | Hệ thống phân loại sinh vật | MONG 4 câu hỏi
 khtn-6-2-lesson-26 | Khoá lưỡng phân | MONG 4 câu hỏi; MONG không có ảnh
 khtn-6-2-lesson-27 | Vi khuẩn | MONG 4 câu hỏi
-khtn-6-2-lesson-28 | Thực hành: Làm sữa chua và quan sát vi khuẩn | MONG 4 câu hỏi
-khtn-6-2-lesson-29 | Virus | MONG 4 câu hỏi
-khtn-6-2-lesson-30 | Nguyên sinh vật | MONG 4 câu hỏi
 khtn-6-2-lesson-31 | Thực hành: Quan sát nguyên sinh vật | MONG 4 câu hỏi
-khtn-6-2-lesson-32 | Nấm | MONG 4 câu hỏi
 khtn-6-2-lesson-33 | Thực hành: Quan sát các loại nấm | MONG 4 câu hỏi
-khtn-6-2-lesson-34 | Thực vật | MONG 4 câu hỏi
 khtn-6-2-lesson-35 | Thực hành: Quan sát và phân biệt một số nhóm thực vật | MONG 4 câu hỏi
 khtn-6-2-lesson-36 | Động vật | MONG 4 câu hỏi
 khtn-6-2-lesson-37 | Thực hành: Quan sát và nhận biết một số nhóm động vật ngoài thiên nhiên | MONG 4 câu hỏi
-khtn-6-2-lesson-38 | Đa dạng sinh học | MONG 4 câu hỏi
-khtn-6-2-lesson-39 | Tìm hiểu sinh vật ngoài thiên nhiên | MONG 4 câu hỏi
 khtn-6-2-lesson-40 | Lực là gì? | MONG 4 câu hỏi
-khtn-6-2-lesson-41 | Biểu diễn lực | MONG 1795 kí tự; MONG 4 câu hỏi
+khtn-6-2-lesson-41 | Biểu diễn lực | MONG câu 6 thiếu giải thích
 khtn-6-2-lesson-42 | Biến dạng của lò xo | MONG 4 câu hỏi
 khtn-6-2-lesson-43 | Trọng lượng, lực hấp dẫn | MONG 4 câu hỏi
-khtn-6-2-lesson-44 | Lực ma sát | MONG 4 câu hỏi
 khtn-6-2-lesson-45 | Lực cản của nước | MONG 4 câu hỏi
-khtn-6-2-lesson-46 | Năng lượng và sự truyền năng lượng | MONG 4 câu hỏi
-khtn-6-2-lesson-47 | Một số dạng năng lượng | MONG 4 câu hỏi
 khtn-6-2-lesson-48 | Sự chuyển hoá năng lượng | MONG 4 câu hỏi; MONG không có ảnh
 khtn-6-2-lesson-49 | Năng lượng hao phí | MONG 4 câu hỏi
 khtn-6-2-lesson-50 | Năng lượng tái tạo | MONG 4 câu hỏi
 khtn-6-2-lesson-51 | Tiết kiệm năng lượng | MONG 4 câu hỏi
-khtn-6-2-lesson-52 | Chuyển động nhìn thấy của Mặt Trời. Thiên thể | MONG 4 câu hỏi
-khtn-6-2-lesson-53 | Mặt Trăng | MONG 4 câu hỏi
 khtn-6-2-lesson-54 | Hệ Mặt Trời | MONG 4 câu hỏi
 khtn-6-2-lesson-55 | Ngân Hà | MONG 4 câu hỏi
 khtn-7-1-lesson-2 | Nguyên tử | MONG 4 câu hỏi
@@ -114,9 +89,6 @@ sudia-6-1-dia-li-lesson-6 | Trái Đất trong hệ Mặt Trời | MONG 1434 kí
 sudia-6-1-dia-li-lesson-7 | Chuyển động tự quay quanh trục của Trái Đất và hệ quả | MONG 1440 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 sudia-6-1-dia-li-lesson-8 | Chuyển động của Trái Đất quanh Mặt Trời và hệ quả | MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 sudia-6-1-dia-li-lesson-9 | Xác định phương hướng ngoài thực tế | MONG 1693 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-sudia-6-1-dia-li-lesson-10 | Cấu tạo của Trái Đất. Các mảng kiến tạo | MONG 1484 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-sudia-6-1-dia-li-lesson-11 | Quá trình nội sinh và quá trình ngoại sinh. Hiện tượng tạo núi | MONG 1504 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-sudia-6-1-dia-li-lesson-12 | Núi lửa và động đất | MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 sudia-6-1-lich-su-lesson-1 | Lịch sử và cuộc sống | MONG 4 câu hỏi
 sudia-6-1-lich-su-lesson-2 | Dựa vào đâu để biết và phục dựng lại lịch sử? | MONG 4 câu hỏi
 sudia-6-1-lich-su-lesson-3 | Thời gian trong lịch sử | MONG 4 câu hỏi
@@ -255,55 +227,40 @@ tin-9-2-lesson-13a | Hoàn thiện bảng tính quản lí tài chính gia đìn
 tin-9-2-lesson-13b | Biên tập và xuất video | MONG 4 câu hỏi
 tin-9-2-lesson-15 | Bài toán tin học | MONG 4 câu hỏi
 tin-9-2-lesson-16 | Thực hành: Lập chương trình máy tính | MONG 4 câu hỏi
-toan-6-1-item-036 | Tấm thiệp và phòng học của em | MONG 4 câu hỏi; MONG câu 4 thiếu giải thích
-toan-6-1-item-037 | Vẽ hình đơn giản với phần mềm GeoGebra | MONG 4 câu hỏi
+toan-6-1-item-036 | Tấm thiệp và phòng học của em | MONG câu 4 thiếu giải thích
 toan-6-1-item-038 | Sử dụng máy tính cầm tay | MONG 4 câu hỏi
 toan-6-1-lesson-1 | Tập hợp | MONG 4 câu hỏi
 toan-6-1-lesson-2 | Cách ghi số tự nhiên | MONG 4 câu hỏi
 toan-6-1-lesson-3 | Thứ tự trong tập hợp các số tự nhiên | MONG 4 câu hỏi; MONG câu 1 thiếu giải thích; MONG câu 3 thiếu giải thích
 toan-6-1-lesson-4 | Phép cộng và phép trừ số tự nhiên | MONG 4 câu hỏi; MONG câu 3 thiếu giải thích; MONG câu 4 thiếu giải thích
 toan-6-1-lesson-5 | Phép nhân và phép chia số tự nhiên | MONG 4 câu hỏi; MONG câu 4 thiếu giải thích
-toan-6-1-lesson-6 | Luỹ thừa với số mũ tự nhiên | MONG 1763 kí tự; MONG 4 câu hỏi
 toan-6-1-lesson-7 | Thứ tự thực hiện các phép tính | MONG 4 câu hỏi
 toan-6-1-lesson-8 | Quan hệ chia hết và tính chất | MONG 4 câu hỏi; MONG câu 1 thiếu giải thích; MONG câu 2 thiếu giải thích
 toan-6-1-lesson-9 | Dấu hiệu chia hết | MONG 4 câu hỏi; MONG câu 2 thiếu giải thích
 toan-6-1-lesson-10 | Số nguyên tố | MONG 4 câu hỏi
-toan-6-1-lesson-11 | Ước chung. Ước chung lớn nhất | MONG 4 câu hỏi
-toan-6-1-lesson-12 | Bội chung. Bội chung nhỏ nhất | MONG 4 câu hỏi
 toan-6-1-lesson-13 | Tập hợp các số nguyên | MONG 4 câu hỏi
-toan-6-1-lesson-14 | Phép cộng và phép trừ số nguyên | MONG 4 câu hỏi; MONG câu 4 thiếu giải thích
+toan-6-1-lesson-14 | Phép cộng và phép trừ số nguyên | MONG câu 4 thiếu giải thích; MONG câu 6 thiếu giải thích
 toan-6-1-lesson-15 | Quy tắc dấu ngoặc | MONG 4 câu hỏi; MONG câu 2 thiếu giải thích; MONG câu 3 thiếu giải thích
 toan-6-1-lesson-16 | Phép nhân số nguyên | MONG 4 câu hỏi
-toan-6-1-lesson-17 | Phép chia hết. Ước và bội của một số nguyên | MONG 1747 kí tự; MONG 4 câu hỏi
 toan-6-1-lesson-18 | Hình tam giác đều. Hình vuông. Hình lục giác đều | MONG 4 câu hỏi
-toan-6-1-lesson-19 | Hình chữ nhật. Hình thoi. Hình bình hành. Hình thang cân | MONG 4 câu hỏi
 toan-6-1-lesson-20 | Chu vi và diện tích của một số tứ giác đã học | MONG 4 câu hỏi; MONG câu 2 thiếu giải thích
-toan-6-1-lesson-21 | Hình có trục đối xứng | MONG 4 câu hỏi
-toan-6-1-lesson-22 | Hình có tâm đối xứng | MONG 4 câu hỏi
-toan-6-2-item-033 | Kế hoạch chi tiêu cá nhân và gia đình | MONG 4 câu hỏi; MONG câu 2 thiếu giải thích
-toan-6-2-item-034 | Hoạt động thể thao nào được yêu thích nhất trong hè? | MONG 4 câu hỏi; MONG câu 2 thiếu giải thích
+toan-6-2-item-033 | Kế hoạch chi tiêu cá nhân và gia đình | MONG câu 2 thiếu giải thích
+toan-6-2-item-034 | Hoạt động thể thao nào được yêu thích nhất trong hè? | MONG câu 2 thiếu giải thích; MONG câu 5 thiếu giải thích
 toan-6-2-item-035 | Vẽ hình đơn giản với phần mềm GeoGebra | MONG 4 câu hỏi
 toan-6-2-lesson-23 | Mở rộng khái niệm phân số. Phân số bằng nhau | MONG 4 câu hỏi
 toan-6-2-lesson-24 | So sánh phân số. Hỗn số dương | MONG 4 câu hỏi; MONG câu 1 thiếu giải thích; MONG câu 2 thiếu giải thích
-toan-6-2-lesson-25 | Phép cộng và phép trừ phân số | MONG 4 câu hỏi
 toan-6-2-lesson-26 | Phép nhân và phép chia phân số | MONG 4 câu hỏi
-toan-6-2-lesson-27 | Hai bài toán về phân số | MONG 4 câu hỏi
 toan-6-2-lesson-28 | Số thập phân | MONG 4 câu hỏi
-toan-6-2-lesson-29 | Tính toán với số thập phân | MONG 4 câu hỏi
 toan-6-2-lesson-30 | Làm tròn và ước lượng | MONG 4 câu hỏi
-toan-6-2-lesson-31 | Một số bài toán về tỉ số và tỉ số phần trăm | MONG 4 câu hỏi; MONG câu 3 thiếu giải thích
-toan-6-2-lesson-32 | Điểm và đường thẳng | MONG 4 câu hỏi
+toan-6-2-lesson-31 | Một số bài toán về tỉ số và tỉ số phần trăm | MONG câu 3 thiếu giải thích
 toan-6-2-lesson-33 | Điểm nằm giữa hai điểm. Tia | MONG 4 câu hỏi
-toan-6-2-lesson-34 | Đoạn thẳng. Độ dài đoạn thẳng | MONG 1635 kí tự; MONG 4 câu hỏi; MONG câu 2 thiếu giải thích
-toan-6-2-lesson-35 | Trung điểm của đoạn thẳng | MONG 1799 kí tự; MONG 4 câu hỏi
+toan-6-2-lesson-34 | Đoạn thẳng. Độ dài đoạn thẳng | MONG câu 2 thiếu giải thích
 toan-6-2-lesson-36 | Góc | MONG 4 câu hỏi
 toan-6-2-lesson-37 | Số đo góc | MONG 4 câu hỏi
-toan-6-2-lesson-38 | Dữ liệu và thu thập dữ liệu | MONG 4 câu hỏi
-toan-6-2-lesson-39 | Bảng thống kê và biểu đồ tranh | MONG 4 câu hỏi; MONG câu 1 thiếu giải thích; MONG câu 3 thiếu giải thích
-toan-6-2-lesson-40 | Biểu đồ cột | MONG 4 câu hỏi; MONG câu 3 thiếu giải thích
+toan-6-2-lesson-39 | Bảng thống kê và biểu đồ tranh | MONG câu 1 thiếu giải thích; MONG câu 3 thiếu giải thích; MONG câu 6 thiếu giải thích
+toan-6-2-lesson-40 | Biểu đồ cột | MONG câu 3 thiếu giải thích
 toan-6-2-lesson-41 | Biểu đồ cột kép | MONG 4 câu hỏi; MONG câu 2 thiếu giải thích
 toan-6-2-lesson-42 | Kết quả có thể và sự kiện trong trò chơi, thí nghiệm | MONG 4 câu hỏi; MONG câu 2 thiếu giải thích
-toan-6-2-lesson-43 | Xác suất thực nghiệm | MONG 1778 kí tự; MONG 4 câu hỏi
 toan-7-1-lesson-1 | Tập hợp các số hữu tỉ | MONG 4 câu hỏi
 toan-7-1-lesson-6 | Số vô tỉ. Căn bậc hai số học | MONG câu 3 thiếu giải thích
 toan-7-1-lesson-9 | Hai đường thẳng song song và dấu hiệu nhận biết | MONG 4 câu hỏi

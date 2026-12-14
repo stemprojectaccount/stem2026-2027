@@ -25,10 +25,30 @@ videos:
 ## Kiến thức cần nhớ
 Khi em muốn vẽ toàn bộ hoặc một phần bề mặt Trái Đất lên mặt phẳng giấy, em cần dùng đến bản đồ. Bản đồ là hình vẽ thu nhỏ của bề mặt Trái Đất hoặc một khu vực lên mặt phẳng. Để biểu hiện độ cong của Trái Đất, người làm bản đồ thường vẽ thêm các đường kinh tuyến và vĩ tuyến tạo thành một lưới kinh vĩ tuyến. Trên bản đồ, hệ thống kinh, vĩ tuyến có thể là các đường thẳng cắt nhau vuông góc hoặc các đường cong tuỳ theo phép chiếu hình bản đồ. Để tìm đường đi hoặc vị trí, em cần biết cách xác định phương hướng. Quy ước chung trên bản đồ là phía trên là hướng bắc, phía dưới là hướng nam, phía bên phải là hướng đông và phía bên trái là hướng tây. Ngoài ra, người ta còn dùng các hướng phụ như đông bắc, tây bắc, đông nam và tây nam để chỉ vị trí chi tiết hơn.
 
+**Các dạng lưới kinh, vĩ tuyến theo phép chiếu.** Muốn vẽ mặt cầu lên mặt phẳng, người ta dùng phép chiếu bản đồ. Mỗi phép chiếu cho một dạng lưới kinh, vĩ tuyến khác nhau:
+- Phép chiếu hình trụ: kinh tuyến và vĩ tuyến đều là các đường thẳng, cắt nhau vuông góc như ô vuông. Càng gần cực, hình càng bị kéo to ra.
+- Phép chiếu phương vị (chiếu lên mặt phẳng, ví dụ tại cực): kinh tuyến là các đường thẳng toả ra từ tâm, vĩ tuyến là các vòng tròn đồng tâm.
+- Phép chiếu hình nón: kinh tuyến là các đường thẳng cùng chụm về một điểm, vĩ tuyến là các cung tròn.
+- Nhiều bản đồ thế giới hiện nay có vĩ tuyến là các đường thẳng song song, còn kinh tuyến là các đường cong (trừ kinh tuyến giữa bản đồ), nhìn gần giống quả địa cầu hơn.
+
+**Cách nhận ra dạng lưới.** Em nhìn xem kinh tuyến là đường thẳng hay đường cong, vĩ tuyến là đường thẳng hay vòng tròn, và hai loại đường có vuông góc không. Bản đồ phẳng nào cũng có sai lệch về diện tích, hình dạng hoặc khoảng cách so với quả địa cầu.
+
+**Hướng phụ và hoa gió.** Hoa gió vẽ tám hướng: bốn hướng chính (bắc, nam, đông, tây) và bốn hướng phụ (đông bắc, tây bắc, đông nam, tây nam). Trên bản đồ có lưới, hướng bắc - nam chạy theo kinh tuyến, hướng đông - tây chạy theo vĩ tuyến.
+
 ## Ví dụ
 **Ví dụ 1.** Em đang đứng nhìn vào bản đồ và muốn xác định phía bên phải của mình chỉ hướng nào.
 Bước 1. Quan sát khung bản đồ và tìm mũi tên chỉ hướng bắc hoặc quy ước mặc định.
 Bước 2. Xác định chiều các hướng theo quy tắc phía trên là bắc, dưới là nam, phải là đông, trái là tây. Do đó, phía bên phải bản đồ chỉ hướng đông.
+
+**Ví dụ 2.** Một bản đồ thế giới có kinh tuyến và vĩ tuyến đều là đường thẳng, vuông góc với nhau. Đó là phép chiếu nào?
+Bước 1. Quan sát: kinh tuyến thẳng, vĩ tuyến thẳng, tạo thành các ô vuông.
+Bước 2. Đối chiếu với các dạng lưới đã học: dạng này đặc trưng của phép chiếu hình trụ.
+Bước 3. Kết luận: bản đồ dùng phép chiếu hình trụ, vùng gần cực bị phóng to.
+
+**Ví dụ 3.** Trên bản đồ, điểm P nằm phía trên và lệch sang bên phải so với điểm Q. P ở hướng nào so với Q?
+Bước 1. Phía trên là hướng bắc, bên phải là hướng đông.
+Bước 2. Hướng nằm giữa bắc và đông là đông bắc.
+Bước 3. Kết luận: P ở phía đông bắc của Q, còn Q ở phía tây nam của P.
 
 ## Dễ nhầm
 - Nhầm lẫn giữa phía bên phải bản đồ là hướng tây thay vì hướng đông.
@@ -71,3 +91,19 @@ C. Bắc-tây bắc, nam-đông nam, bắc-đông bắc
 D. Tây-tây bắc, đông-đông bắc, nam-tây nam
 Đáp án: A
 Giải thích: Các hướng phụ được dùng phổ biến trên bản đồ gồm đông bắc, tây bắc, đông nam và tây nam nằm giữa các hướng chính.
+
+5. Bản đồ có kinh tuyến và vĩ tuyến đều là các đường thẳng vuông góc với nhau thường dùng phép chiếu nào?
+A. Phép chiếu hình trụ
+B. Phép chiếu hình nón
+C. Phép chiếu phương vị tại cực
+D. Phép chiếu theo các vòng tròn đồng tâm
+Đáp án: A
+Giải thích: Kinh tuyến và vĩ tuyến đều thẳng, cắt nhau vuông góc là dạng lưới của phép chiếu hình trụ. Phép chiếu nón có cung tròn, phép chiếu phương vị tại cực có vòng tròn đồng tâm.
+
+6. Trên bản đồ, điểm A nằm phía dưới và lệch sang bên trái điểm B. A ở hướng nào so với B?
+A. Đông bắc
+B. Tây bắc
+C. Đông nam
+D. Tây nam
+Đáp án: D
+Giải thích: Phía dưới là hướng nam, bên trái là hướng tây. Hướng nằm giữa nam và tây là tây nam nên A ở phía tây nam của B.

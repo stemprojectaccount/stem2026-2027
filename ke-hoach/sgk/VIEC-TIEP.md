@@ -1,0 +1,1 @@
+- [ ] (người dùng báo 14/12 sáng, làm lúc 12:20) Một số bài không có video, bấm vào lại bị chuyển sang YouTube. Sửa: bài chưa có video thì không đưa ra ngoài app; tìm video nhúng được cho các bài còn thiếu.
