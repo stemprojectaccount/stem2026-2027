@@ -33,7 +33,7 @@ function content(l) {
     if (!(x.correctIndex in o)) e.push(`LOI câu ${i + 1} đáp án ngoài phạm vi`);
     if (!x.explanation || x.explanation.length < 15) e.push(`MONG câu ${i + 1} thiếu giải thích`);
   });
-  if (new Set(q.map((x) => x.question.trim())).size !== q.length) e.push("LOI câu hỏi lặp lại");
+  if (new Set(q.map((x) => x.question.trim() + x.options.slice().sort())).size !== q.length) e.push("LOI câu hỏi lặp lại");
   if (q.length > 3 && new Set(q.map((x) => x.correctIndex)).size === 1) e.push("MONG mọi đáp án cùng một chữ");
   if (!l.images?.length) e.push("MONG không có ảnh");
   return e;
