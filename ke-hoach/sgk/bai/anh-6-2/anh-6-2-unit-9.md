@@ -57,6 +57,43 @@ Dì em đi công tác ở Sydney và gửi về một tấm bưu thiếp. Em nh�
 - /əʊ/: bắt đầu nhẹ, miệng mở ít: boat, postcard, show.
 - /aʊ/: bắt đầu với miệng mở rộng: town, crowded, house.
 
+**Từ vựng chủ đề mở rộng**
+- **skyscraper** /ˈskaɪskreɪpə/ (n): nhà chọc trời
+- **palace** /ˈpæləs/ (n): cung điện
+- **bridge** /brɪdʒ/ (n): cây cầu
+- **museum** /mjuˈziːəm/ (n): viện bảo tàng
+- **tower** /ˈtaʊə/ (n): tòa tháp
+- **tourist** /ˈtʊərɪst/ (n): khách du lịch
+- **famous** /ˈfeɪməs/ (adj): nổi tiếng
+- **historic** /hɪˈstɒrɪk/ (adj): có tính lịch sử
+- **busy** /ˈbɪzi/ (adj): bận rộn, nhộn nhịp
+- **capital** /ˈkæpɪtl/ (n): thủ đô
+
+**Ngữ pháp: câu cảm thán với What**
+- What + a/an + tính từ + danh từ số ít! What + tính từ + danh từ số nhiều/không đếm được!
+- Đúng: What a beautiful bridge! What tall buildings! What an old palace!
+- Sai: What beautiful bridge! (thiếu a) / What a tall buildings! (a không đi với số nhiều).
+- Đại từ sở hữu thay cho cụm "tính từ sở hữu + danh từ": This is my camera. = This camera is mine. Không viết "The camera is my".
+
+**Conversation** (luyện nói theo cặp)
+A: Look! This is a photo of my trip to Ha Noi.
+B: What a beautiful lake! Is it big?
+A: Yes, it is. It is in the city centre.
+B: Whose bike is that near the tower?
+A: It's mine. My cousin took the photo.
+B: What a nice trip! Did you go to a museum?
+A: Yes, we did. What an interesting place!
+B: I want to visit it too.
+Tự nói: nói về một thành phố em muốn đến bằng hai câu cảm thán với What; hỏi bạn một đồ vật là của ai.
+
+**Reading**
+Last summer, my family visited a famous city in the south of Viet Nam. It is busy and crowded, but it is also exciting. We walked along a wide river and crossed a long bridge. In the evening, we went up a very tall tower and looked at the lights of the city. What a wonderful view! My brother took many photos with his phone. The camera was mine, but he borrowed it. We also visited a small museum and bought some souvenirs. I think this city is a great place for tourists, and I hope to come back one day.
+Từ khó: cross (băng qua), borrow (mượn), souvenir (quà lưu niệm), view (khung cảnh).
+
+**Writing**
+Khung 5 câu: (1) I want to visit ... (2) It is a ... city. (3) There is/are ... there. (4) What a/an ... ! (5) This ... is mine/yours/his.
+Mẫu: I want to visit Da Nang. It is a beautiful and clean city. There are many bridges and beaches there. What a lovely place! I hope I will come back soon.
+
 ## Ví dụ
 **Ví dụ 1.** Fill in her or hers: "This postcard isn't mine. It's ....... Look, ...... name is on it."
 Bước 1. Sau chỗ trống đầu không có danh từ, cần đại từ sở hữu: **hers**.
@@ -108,3 +145,19 @@ C. What buildings tall!
 D. What tall buildings!
 Đáp án: D
 Giải thích: Buildings là danh từ số nhiều nên không có a, và tính từ tall đứng trước danh từ.
+
+5. According to the reading, what did the family do in the evening?
+A. They crossed a river by boat.
+B. They went up a tall tower.
+C. They bought a camera.
+D. They visited a small museum.
+Đáp án: B
+Giải thích: Bài đọc nói: In the evening, we went up a very tall tower. Bảo tàng và quà lưu niệm không nói là buổi tối.
+
+6. Choose the correct exclamation.
+A. What tall building!
+B. What a tall buildings!
+C. What a tall building!
+D. What tall a building!
+Đáp án: C
+Giải thích: Building là danh từ số ít đếm được nên dùng What a + tính từ + danh từ. Các câu còn lại sai mạo từ hoặc sai thứ tự.

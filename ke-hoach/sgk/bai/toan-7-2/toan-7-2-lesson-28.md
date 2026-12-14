@@ -31,6 +31,10 @@ Trước khi chia, thu gọn và sắp xếp các đa thức theo bậc giảm d
 - Nhân kết quả vừa tìm với toàn bộ đa thức chia.
 - Trừ tích ấy khỏi phần đang xét. Lặp lại nếu phần còn lại khác 0 và bậc vẫn đủ lớn.
 
+**Chia đa thức dài.** Khi đa thức chia có hai hạng tử, ta vẫn lặp lại chia, nhân, trừ. Để tránh nhầm, viết các hạng tử thẳng cột và ghi hệ số 0 cho bậc bị khuyết.
+
+**Điều kiện dừng.** Dừng khi phần còn lại bằng 0 hoặc có bậc nhỏ hơn bậc đa thức chia.
+
 ## Ví dụ
 **Ví dụ 1.** Chia $6x^3-9x^2+3x$ cho $3x$.
 
@@ -42,6 +46,18 @@ Trước khi chia, thu gọn và sắp xếp các đa thức theo bậc giảm d
 - Lấy $x^2:x=x$. Trừ $x(x+1)=x^2+x$ khỏi đa thức ban đầu, còn $3x+5$.
 - Lấy $3x:x=3$. Trừ $3(x+1)=3x+3$ khỏi $3x+5$, còn 2.
 - Số 2 có bậc 0, nhỏ hơn bậc 1 của $x+1$. Vậy thương là $x+3$, dư 2. Kiểm tra $(x+1)(x+3)+2=x^2+4x+5$.
+
+**Ví dụ 3.** Chia $x^3+2x^2-x-2$ cho $x+2$.
+
+- Lấy $x^3:x=x^2$. Trừ $x^2(x+2)=x^3+2x^2$, còn $-x-2$.
+- Lấy $-x:x=-1$. Trừ $-1\cdot(x+2)=-x-2$, còn 0.
+- Thương là $x^2-1$, dư 0.
+
+**Ví dụ 4.** Chia $2x^2-5x+3$ cho $2x-1$.
+
+- Lấy $2x^2:2x=x$. Trừ $x(2x-1)=2x^2-x$, còn $-4x+3$.
+- Lấy $-4x:2x=-2$. Trừ $-2(2x-1)=-4x+2$, còn 1.
+- Thương là $x-2$, dư 1. Kiểm tra $(2x-1)(x-2)+1=2x^2-5x+3$.
 
 ## Dễ nhầm
 - Khi trừ tích, đổi dấu tất cả hạng tử trong tích.
@@ -85,3 +101,18 @@ D. 3
 Đáp án: D
 Giải thích: $2x+7=2(x+2)+3$.
 
+5. Thương của $x^2+3x+2$ chia cho $x+1$ là gì?
+A. $x+1$
+B. $x$
+C. $x+3$
+D. $x+2$
+Đáp án: D
+Giải thích: $(x+1)(x+2)=x^2+3x+2$.
+
+6. Chia $2x^2-5x+3$ cho $2x-1$ có dư bằng bao nhiêu?
+A. 0
+B. 1
+C. $-2$
+D. 3
+Đáp án: B
+Giải thích: Sau hai lượt chia còn lại số 1, bậc 0 nhỏ hơn bậc 1.

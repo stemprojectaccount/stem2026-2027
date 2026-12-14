@@ -95,17 +95,17 @@ D. Xả rác thải nhựa trực tiếp ra các dòng suối trong rừng.
 Giải thích: Trồng cây gây rừng và bảo vệ động vật hoang dã là những việc làm thiết thực giúp duy trì và phát triển nguồn tài nguyên sinh vật.
 
 5. Hệ sinh thái nào sau đây có vai trò chắn sóng, giữ đất ven biển và là nơi sinh sống của nhiều thuỷ sản?
-A. Rừng lá kim
-B. Rừng ngập mặn
+A. Rừng ngập mặn
+B. Rừng lá kim
 C. Sa mạc cát
 D. Đồng cỏ cao nguyên lạnh
-Đáp án: B
+Đáp án: A
 Giải thích: Rễ cây ngập mặn giữ phù sa, làm giảm sóng, cung cấp nơi ở cho cua, tôm, cá.
 
 6. Việc nào góp phần bảo tồn đa dạng sinh học ở nước ta?
 A. Săn bắt thú quý hiếm để bán
-B. Xây dựng vườn quốc gia và khu bảo tồn thiên nhiên
-C. Đốt rừng lấy đất làm nương
-D. Xả chất thải chưa xử lí vào rừng ngập mặn
-Đáp án: B
+B. Đốt rừng lấy đất làm nương
+C. Xả chất thải chưa xử lí vào rừng ngập mặn
+D. Xây dựng vườn quốc gia và khu bảo tồn thiên nhiên
+Đáp án: D
 Giải thích: Vườn quốc gia và khu bảo tồn thiên nhiên bảo vệ nơi sống của các loài, như Cúc Phương, Cát Tiên.

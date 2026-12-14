@@ -22,11 +22,38 @@ Khi em đọc các văn bản trung đại như Hịch tướng sĩ, em sẽ g�
 - Để hiểu nghĩa của từ Hán Việt, em cần dựa vào nghĩa của từng yếu tố cấu tạo nên từ đó.
 - Ví dụ, từ phụng mệnh gồm phụng nghĩa là vâng, kính theo và mệnh nghĩa là lệnh, mệnh lệnh.
 
+**Yếu tố Hán Việt "vô" và "hữu"**
+
+| Yếu tố | Nghĩa | Từ chứa yếu tố | Nghĩa của từ |
+|---|---|---|---|
+| vô | không, không có | vô tư | không nghĩ riêng cho mình |
+| | | vô hình | không có hình dạng |
+| | | vô ích | không có ích |
+| | | vô danh | không có tên tuổi |
+| hữu | có | hữu hạn | có giới hạn |
+| | | hữu ích | có ích |
+| | | hữu dụng | có công dụng, dùng được |
+| | | hữu tình | có tình, gợi cảm xúc |
+
+- Hai yếu tố này trái nghĩa nhau, nên nhiều cặp từ trái nghĩa: vô hạn – hữu hạn, vô ích – hữu ích.
+- Cẩn thận: "hữu" còn có nghĩa khác là bạn (bằng hữu, hữu nghị), là yếu tố đồng âm khác nghĩa. Cần xét cả từ để xác định nghĩa.
+- Cách làm: tách từ thành yếu tố, nhớ nghĩa từng yếu tố rồi ghép lại; kiểm tra bằng cách đặt câu.
+
 ## Ví dụ
 **Ví dụ 1.** Em hãy giải nghĩa từ ái quốc trong văn bản Tinh thần yêu nước của nhân dân ta.
 Bước 1. Tách từ ái quốc thành hai yếu tố Hán Việt là ái và quốc.
 Bước 2. Xác định nghĩa của từng yếu tố, ái có nghĩa là yêu, quốc có nghĩa là nước.
 Bước 3. Tổng hợp lại, ái quốc có nghĩa là yêu nước.
+
+**Ví dụ 2.** Giải nghĩa từ vô tư và đặt câu.
+Bước 1. Tách: vô (không) + tư (riêng).
+Bước 2. Ghép: không có điều riêng tư, không tính toán cho bản thân.
+Bước 3. Đặt câu: Bạn Lan giúp bạn một cách vô tư.
+
+**Ví dụ 3.** Phân biệt hữu hạn và vô hạn.
+Bước 1. Hữu = có, hạn = giới hạn nên hữu hạn là có giới hạn.
+Bước 2. Vô = không nên vô hạn là không có giới hạn.
+Bước 3. Đặt câu: Tài nguyên dầu mỏ là hữu hạn, nên cần tiết kiệm.
 
 ## Dễ nhầm
 - Nhầm lẫn trật tự các yếu tố trong từ Hán Việt, dẫn đến việc giải nghĩa sai lệch bản chất của từ.
@@ -67,3 +94,19 @@ C. Từ ghép đẳng lập
 D. Từ láy toàn bộ
 Đáp án: C
 Giải thích: Hòa bình là từ ghép đẳng lập vì hai yếu tố hòa và bình đều có vai trò bình đẳng, bổ sung nghĩa cho nhau.
+
+5. Từ nào có nghĩa là "không có hình dạng"?
+A. Hữu hình
+B. Vô tư
+C. Vô hình
+D. Hữu ích
+Đáp án: C
+Giải thích: Vô là không, hình là hình dạng nên vô hình là không có hình.
+
+6. Yếu tố "hữu" trong từ "hữu ích" có nghĩa gì?
+A. Bạn bè
+B. Có
+C. Không
+D. Bên phải
+Đáp án: B
+Giải thích: Hữu ích là có ích. Yếu tố hữu ở đây nghĩa là có, không phải nghĩa bạn.

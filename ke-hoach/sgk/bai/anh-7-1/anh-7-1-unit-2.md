@@ -55,6 +55,43 @@ Nếu câu có hai cụm chủ ngữ và động từ riêng, nối bằng and, 
 - /f/: cổ họng không rung: food, leaf, affect.
 - /v/: cổ họng rung: avoid, vitamin, active.
 
+**Từ vựng chủ đề mở rộng**
+- **balanced diet** /ˈbælənst ˈdaɪət/ (n): chế độ ăn cân bằng
+- **vitamin** /ˈvɪtəmɪn/ (n): vi-ta-min
+- **exercise** /ˈeksəsaɪz/ (n, v): bài tập; tập thể dục
+- **stress** /stres/ (n): căng thẳng
+- **fit** /fɪt/ (adj): khỏe mạnh, cân đối
+- **junk food** /dʒʌŋk fuːd/ (n): đồ ăn vặt kém dinh dưỡng
+- **sugar** /ˈʃʊɡə/ (n): đường
+- **headache** /ˈhedeɪk/ (n): chứng đau đầu
+- **sleep** /sliːp/ (v, n): ngủ; giấc ngủ
+- **habit** /ˈhæbɪt/ (n): thói quen
+
+**Ngữ pháp: câu ghép đơn giản và should/shouldn't**
+- Câu ghép = hai mệnh đề nối bằng dấu phẩy và **and** (thêm ý), **but** (đối lập), **or** (lựa chọn), **so** (kết quả).
+- should/shouldn't + động từ gốc để khuyên: You should drink more water.
+- Đúng: I want to stay fit, so I run every morning. You should eat fruit, but you shouldn't eat too much sugar.
+- Sai: You should to sleep early. / He should eats vegetables.
+
+**Conversation** (luyện nói theo cặp)
+A: You look tired, Nam. What's the matter?
+B: I have a headache. I stayed up late last night.
+A: You should go to bed early, and you should drink more water.
+B: I know, but I have a lot of homework.
+A: You shouldn't play games at night, so you can sleep well.
+B: You're right. What about my diet?
+A: Eat more vegetables and don't eat much junk food.
+B: Thanks. I will try.
+Tự nói: cho bạn hai lời khuyên về sức khỏe với should; nói một thói quen tốt của em.
+
+**Reading**
+Many students in my class have bad habits. Some of them stay up late to play games, so they feel sleepy at school. Others eat a lot of junk food, but they don't take any exercise. Our teacher says we should change these habits. She advises us to eat a balanced diet with fruit, vegetables and fish. We should also sleep for about eight hours and walk or play sports every day. I follow her advice now. I get up at six, and I do exercise for twenty minutes. I feel fitter, and I have fewer headaches. Healthy habits are not difficult if we start early.
+Từ khó: advise (khuyên), balanced diet (chế độ ăn cân bằng), habit (thói quen), fitter (khỏe hơn).
+
+**Writing**
+Khung 5 câu: (1) A healthy lifestyle is important because ... (2) You should ... (3) You shouldn't ... (4) I ..., so I ... (5) I want to ..., but ...
+Mẫu: A healthy lifestyle is important because it makes us strong. You should eat fruit and drink water. You shouldn't eat too much sugar. I run every morning, so I feel fit. I want to play football, but I have no time on Monday.
+
 ## Ví dụ
 **Ví dụ 1.** Is this a simple sentence? "My brother and I wash our hands before meals."
 Bước 1. Tìm chủ ngữ: my brother and I.
@@ -106,3 +143,19 @@ C. leaf
 D. affect
 Đáp án: B
 Giải thích: Avoid đọc là /əˈvɔɪd/. Food, leaf, affect đều có âm /f/.
+
+5. According to the reading, why do some students feel sleepy at school?
+A. They eat too much fruit.
+B. They take too much exercise.
+C. They walk to school.
+D. They stay up late to play games.
+Đáp án: D
+Giải thích: Bài đọc nói: Some of them stay up late to play games, so they feel sleepy at school.
+
+6. Choose the correct sentence.
+A. You should drink more water, so you feel better.
+B. You should to drink more water.
+C. You should drinks more water.
+D. You shouldn't drinking more water.
+Đáp án: A
+Giải thích: Should + động từ gốc, nên B, C, D sai. Câu A nối lời khuyên với kết quả bằng so.

@@ -37,6 +37,12 @@ Em đi học trên con đường giữa ban ngày, đó là chuyện bình thư�
 
 **Ý nghĩa.** Bài thơ ca ngợi đất nước tự do và khẳng định Nam Bắc là một nhà.
 
+**Cảm hứng chủ đạo**
+- Cảm hứng chủ đạo là cảm xúc, thái độ nổi bật, xuyên suốt bài thơ hay văn bản, chi phối cách chọn hình ảnh, từ ngữ, giọng điệu.
+- Cảm hứng chủ đạo không giống một cảm xúc thoáng qua ở từng câu. Nó là mạch cảm xúc lớn nhất của cả bài.
+- Cách xác định: (1) đọc cả bài, ghi các từ chỉ cảm xúc, các hình ảnh nổi bật; (2) xem giọng điệu: vui, tự hào, buồn, thiết tha, trầm lắng; (3) hỏi: người viết yêu, ca ngợi, nhớ, tiếc hay lo điều gì; (4) gọi tên bằng một cụm ngắn, ví dụ "niềm tự hào về đất nước tự do".
+- Với bài này, cảm hứng chủ đạo là niềm vui, tự hào của người làm chủ đất nước, đan với nỗi nhớ và niềm tin vào ngày thống nhất.
+
 ## Ví dụ
 **Ví dụ 1.** Tìm hiểu hình ảnh con đường.
 Bước 1. Nghĩa thực: con đường rộng người ta đi ban ngày, nối các vùng từng là chiến khu, chiến trường.
@@ -47,6 +53,13 @@ Bước 3. Cảm xúc: ung dung, tự hào vì được làm chủ.
 Bước 1. Ghi các tên trong bài rồi xếp theo hướng từ Bắc vào Nam.
 Bước 2. Nhận xét: các nơi nối nhau thành hình đất nước trọn vẹn.
 Bước 3. Kết luận: cách liệt kê nói lên tình yêu và ý chí thống nhất.
+
+**Ví dụ 3.** Xác định cảm hứng chủ đạo của một đoạn thơ tự đặt: "Mưa rơi trên mái hiên quen / Con đường ngày nhỏ giờ nên xa rồi / Về thăm chỉ thấy gió trời / Mà sao lòng cứ nhớ người năm xưa."
+Bước 1. Từ ngữ, hình ảnh: mái hiên quen, con đường ngày nhỏ, xa, nhớ.
+Bước 2. Giọng điệu: trầm, hơi buồn, nhẹ nhàng.
+Bước 3. Kết luận: cảm hứng chủ đạo là nỗi nhớ người và nơi chốn cũ.
+
+**Ví dụ 4.** Phân biệt cảm xúc từng câu với cảm hứng chủ đạo. Một bài thơ về buổi chia tay có câu nói vui khi gặp lại bạn, có câu buồn lúc chia tay, nhưng toàn bài nghiêng về sự quý mến và luyến tiếc. Cảm hứng chủ đạo là tình bạn gắn bó, không phải riêng niềm vui hay nỗi buồn.
 
 ## Dễ nhầm
 - Cho rằng bài thơ viết sau ngày thống nhất 1975. Bài viết năm 1954, khi đất nước còn bị chia cắt.
@@ -89,3 +102,19 @@ C. Tạo sắc thái thân mật với miền Trung, miền Nam
 D. Giúp câu thơ ngắn hơn một tiếng
 Đáp án: C
 Giải thích: "Vô" là từ địa phương quen dùng ở miền Trung, miền Nam nên lời nhắn gần gũi. Hai từ đều có một tiếng.
+
+5. Cảm hứng chủ đạo của một bài thơ là gì?
+A. Cảm xúc, thái độ nổi bật xuyên suốt cả bài
+B. Cảm xúc ở một câu thơ bất kì
+C. Số câu thơ trong bài
+D. Tên của tác giả bài thơ
+Đáp án: A
+Giải thích: Cảm hứng chủ đạo là mạch cảm xúc lớn bao trùm cả bài, không phải cảm xúc của riêng một câu.
+
+6. Muốn xác định cảm hứng chủ đạo, cách làm nào hợp lí nhất?
+A. Chỉ đọc câu đầu rồi suy ra
+B. Đếm số lần xuất hiện của từ "đường"
+C. Đọc cả bài, ghi từ ngữ chỉ cảm xúc, xét giọng điệu rồi gọi tên cảm xúc bao trùm
+D. Đoán theo nhan đề, không cần đọc bài
+Đáp án: C
+Giải thích: Cần dựa vào căn cứ trong bài: từ ngữ, hình ảnh, giọng điệu của toàn bài rồi mới khái quát.

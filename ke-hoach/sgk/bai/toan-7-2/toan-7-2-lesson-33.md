@@ -21,6 +21,10 @@ Dùng hai thanh dài 3 cm và 5 cm nối tiếp nhau. Nếu duỗi thẳng hết
 
 Nếu biết hai cạnh $a,b$ và cần tìm cạnh $x$, ta có $x<a+b$. Từ $a+x>b$ và $b+x>a$, suy ra $x>b-a$ và $x>a-b$. Kết hợp lại được $|a-b|<x<a+b$.
 
+**Tam giác cân và bất đẳng thức tam giác.** Với tam giác cân, nếu biết hai độ dài khác nhau, có hai cách chọn độ dài cạnh còn lại. Cạnh thứ ba bằng độ dài này hoặc độ dài kia. Em thử cả hai trường hợp bằng bất đẳng thức.
+
+**Đếm số giá trị nguyên.** Khi $|a-b|<x<a+b$ với $x$ nguyên, các giá trị là các số nguyên nằm giữa hai đầu mút, không kể hai đầu mút.
+
 ## Ví dụ
 **Ví dụ 1.** Có ba que dài 4 cm, 7 cm và 11 cm. Có ghép thành tam giác không?
 
@@ -31,6 +35,16 @@ Nếu biết hai cạnh $a,b$ và cần tìm cạnh $x$, ta có $x<a+b$. Từ $a
 
 - Gọi số đo đó là $x$. Áp dụng bất đẳng thức được $9-5<x<9+5$, tức $4<x<14$.
 - Các số nguyên chẵn thỏa mãn là 6, 8, 10 và 12. Cả bốn giá trị đều cho tam giác.
+
+**Ví dụ 3.** Hai cạnh một tam giác là 7 cm và 2 cm. Cạnh thứ ba là số nguyên. Có những giá trị nào?
+
+- Ta có $7-2<x<7+2$, tức $5<x<9$.
+- Các số nguyên là 6, 7, 8.
+
+**Ví dụ 4.** Tam giác cân có hai cạnh dài 4 cm và 9 cm. Tính chu vi.
+
+- Nếu cạnh thứ ba là 4 cm, ba cạnh là 4, 4, 9. Vì $4+4=8<9$ nên không lập được tam giác.
+- Nếu cạnh thứ ba là 9 cm, ba cạnh 9, 9, 4 thỏa $4+9>9$. Chu vi là $9+9+4=22$ cm.
 
 ## Dễ nhầm
 - Không lấy hai đầu mút của khoảng vì cả hai bất đẳng thức đều nghiêm ngặt.
@@ -74,3 +88,18 @@ D. 9
 Đáp án: C
 Giải thích: Phải có $x<5+5=10$.
 
+5. Tam giác cân có hai cạnh dài 3 cm và 8 cm. Chu vi bằng bao nhiêu?
+A. 14 cm
+B. 19 cm
+C. 11 cm
+D. 16 cm
+Đáp án: B
+Giải thích: Ba cạnh 3, 3, 8 không lập được tam giác vì $3+3<8$. Ba cạnh 8, 8, 3 có chu vi $8+8+3=19$ cm.
+
+6. Hai cạnh một tam giác dài 7 cm và 2 cm. Cạnh thứ ba là số nguyên có bao nhiêu giá trị?
+A. 2
+B. 4
+C. 3
+D. 5
+Đáp án: C
+Giải thích: $5<x<9$ nên $x\in\{6,7,8\}$.

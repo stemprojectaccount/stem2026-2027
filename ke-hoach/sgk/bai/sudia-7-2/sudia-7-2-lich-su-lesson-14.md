@@ -40,6 +40,19 @@ videos:
 
 **Ý nghĩa.** Nền độc lập được giữ vững. Dân tộc ta có thêm bài học quý về đoàn kết toàn dân.
 
+**Cách lập lược đồ diễn biến**: ghi tên các địa danh theo mũi tên đường tiến quân của giặc (đường đỏ) và hướng phản công của quân ta (đường xanh), kèm thời gian từng trận.
+
+**Đường tiến quân của giặc**
+- Lần 1 (1258): quân Mông Cổ từ Vân Nam theo sông Thao (sông Hồng) xuống, đánh vào Thăng Long.
+- Lần 2 (1285): Thoát Hoan chia quân; đạo chính từ Lạng Sơn tiến xuống Thăng Long, đạo của Toa Đô từ phía Chăm-pa đánh ra phía bắc.
+- Lần 3 (1287 – 1288): Thoát Hoan từ Lạng Sơn xuống Vạn Kiếp, Thăng Long; thuỷ quân Ô Mã Nhi theo đường biển vào.
+
+**Diễn biến các trận quan trọng**
+- Đông Bộ Đầu (1258): quân ta phản công ở bến sông Hồng gần Thăng Long, giặc rút theo đường cũ.
+- Hàm Tử và Tây Kết (khoảng tháng 5 – 6 năm 1285), ở vùng Khoái Châu bên sông Hồng: quân ta chặn đánh đạo quân của Toa Đô, giết Toa Đô ở Tây Kết, giặc mất lực lượng.
+- Chương Dương (tháng 6 năm 1285), bên sông Hồng phía nam Thăng Long: quân ta thắng lớn, giải phóng Thăng Long; Thoát Hoan rút chạy.
+- Vân Đồn (đầu năm 1288): Trần Khánh Dư diệt đoàn thuyền lương. Bạch Đằng (tháng 4 năm 1288): cọc ngầm trên sông, thuỷ quân giặc bị diệt, Ô Mã Nhi bị bắt.
+
 ## Ví dụ
 **Ví dụ 1.** Vì sao "vườn không nhà trống" làm giặc khốn đốn?
 Bước 1. Quân giặc đông và ở xa nhà, mỗi ngày cần rất nhiều lương thực.
@@ -49,6 +62,11 @@ Bước 3. Giặc mệt mỏi, đó là lúc quân ta phản công.
 **Ví dụ 2.** Trận địa cọc ở Bạch Đằng hoạt động thế nào?
 Bước 1. Khi nước triều lên, cọc bị ngập, giặc không nhìn thấy. Quân ta nhử thuyền giặc đi vào.
 Bước 2. Khi nước triều rút, cọc nhô lên. Thuyền lớn của giặc bị vướng, quân ta đánh từ nhiều phía.
+
+**Ví dụ 3.** Dựa vào lược đồ, em nêu diễn biến lần thứ hai ngắn gọn.
+Bước 1. Giặc từ hai phía vào: Thoát Hoan từ Lạng Sơn, Toa Đô từ phía nam.
+Bước 2. Quân ta rút lui chiến lược để giữ lực lượng, giặc chiếm Thăng Long nhưng thiếu lương, mệt mỏi.
+Bước 3. Quân ta phản công ở Tây Kết, Hàm Tử, Chương Dương, giải phóng Thăng Long.
 
 ## Dễ nhầm
 - Trận Vân Đồn và trận Bạch Đằng thuộc lần thứ ba, không phải lần thứ hai.
@@ -91,3 +109,19 @@ C. Nhà Trần dựa vào dân, trên dưới đồng lòng đánh giặc
 D. Các tướng nhà Trần không muốn cầm quân ra trận
 Đáp án: C
 Giải thích: Vua Trần hỏi ý kiến các bô lão, đại diện cho dân, và mọi người đều muốn đánh giặc.
+
+5. Trận nào dưới đây diễn ra trong lần kháng chiến thứ hai (1285)?
+A. Đông Bộ Đầu
+B. Bạch Đằng
+C. Vân Đồn
+D. Chương Dương
+Đáp án: D
+Giải thích: Chương Dương, Hàm Tử, Tây Kết thuộc lần thứ hai; Đông Bộ Đầu thuộc lần một; Vân Đồn, Bạch Đằng thuộc lần ba.
+
+6. Trong lần thứ ba, đạo thuỷ quân của Ô Mã Nhi bị tiêu diệt ở đâu?
+A. Trên sông Bạch Đằng
+B. Ở Đông Bộ Đầu
+C. Ở Hàm Tử
+D. Ở Chương Dương
+Đáp án: A
+Giải thích: Ô Mã Nhi bị bắt khi thuỷ quân giặc rút qua sông Bạch Đằng, nơi bãi cọc ngầm của quân ta.

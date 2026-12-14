@@ -57,6 +57,43 @@ Có thể đưa mệnh đề if ra sau, khi đó bỏ dấu phẩy: We will have
 
 **Cảnh báo ai đó:** "Don't touch that broken glass! If you touch it, you'll cut your hand."
 
+**Từ vựng chủ đề mở rộng**
+- **recycle** /ˌriːˈsaɪkl/ (v): tái chế
+- **reuse** /ˌriːˈjuːz/ (v): tái sử dụng
+- **reduce** /rɪˈdjuːs/ (v): giảm bớt
+- **plastic bag** /ˈplæstɪk bæɡ/ (n): túi ni lông
+- **litter** /ˈlɪtə/ (n): rác vứt bừa bãi
+- **bin** /bɪn/ (n): thùng rác
+- **save** /seɪv/ (v): tiết kiệm
+- **switch off** /swɪtʃ ɒf/ (phr v): tắt (đèn, máy)
+- **planet** /ˈplænɪt/ (n): hành tinh
+- **bottle** /ˈbɒtl/ (n): cái chai
+
+**Ngữ pháp: câu điều kiện loại 1 và mạo từ**
+- Công thức: If + chủ ngữ + hiện tại đơn, chủ ngữ + will/won't + động từ gốc. Dùng cho việc có thể xảy ra ở tương lai.
+- Đúng: If we recycle bottles, we will save energy. If you don't switch off the light, you will waste electricity.
+- Sai: If we will recycle bottles, we save energy. (mệnh đề If không dùng will).
+- Mạo từ: an + âm nguyên âm (an old bottle); a + âm phụ âm (a bin); the + vật đã xác định (the bin in our class).
+
+**Conversation** (luyện nói theo cặp)
+A: Look! There is a lot of litter in the school yard.
+B: What can we do?
+A: If we put it in the bin, the yard will be clean.
+B: Good idea. Let's also recycle the plastic bottles.
+A: Yes. If we reuse them, we will reduce rubbish.
+B: And we should bring a cloth bag, not a plastic bag.
+A: I agree. If everyone helps, our school will be greener.
+B: Let's tell our classmates tomorrow.
+Tự nói: nói hai việc em làm để bảo vệ môi trường; dùng If để nói điều gì sẽ xảy ra nếu em làm vậy.
+
+**Reading**
+Our class has a Green Week every month. We collect used paper and plastic bottles and put them in special bins. If we recycle them, factories will make new things from them. Last week, we also planted ten small trees along the school wall. Our teacher says that trees make the air clean. We always switch off the lights and fans when we leave the classroom. If we waste less energy, we will save money for our school. We think small actions will make our planet greener, and we feel happy to be part of the team.
+Từ khó: collect (thu gom), factory (nhà máy), waste (lãng phí), plant (trồng).
+
+**Writing**
+Khung 5 câu: (1) We should ... to protect the environment. (2) If we ..., we will ... (3) We shouldn't ... (4) At school, we ... (5) I think ...
+Mẫu: We should recycle paper and bottles. If we recycle them, we will save trees. We shouldn't throw rubbish on the street. At school, we switch off the lights after class. I think a green school is a happy school.
+
 ## Ví dụ
 **Ví dụ 1.** Put the verbs in the correct form: "If Nam (go) ...... to school by bike, he (save) ...... money."
 Bước 1. Vế có if dùng hiện tại đơn. Nam là số ít nên viết **goes**.
@@ -107,3 +144,19 @@ C. How about drinking some water?
 D. Don't drink that water! You'll be ill.
 Đáp án: D
 Giải thích: Câu D bảo đừng làm và nêu hậu quả xấu, đó là lời cảnh báo.
+
+5. According to the reading, what happened last week?
+A. The class planted small trees.
+B. The class bought new bins.
+C. The class cleaned a lake.
+D. The class visited a factory.
+Đáp án: A
+Giải thích: Bài đọc nói: Last week, we also planted ten small trees along the school wall.
+
+6. Choose the correct sentence.
+A. If we will recycle bottles, we save energy.
+B. If we recycle bottles, we saved energy.
+C. If we recycle bottles, we will save energy.
+D. If we recycle bottles, we are save energy.
+Đáp án: C
+Giải thích: Câu điều kiện loại 1: If + hiện tại đơn, will + động từ gốc. Mệnh đề If không dùng will.

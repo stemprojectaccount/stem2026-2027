@@ -24,9 +24,34 @@ Một người muốn tỏ ra hiểu biết nhưng càng nói càng lộ ra mìn
 
 Trong giao tiếp, nghĩa tường minh được thể hiện trực tiếp bằng từ ngữ. Nghĩa hàm ẩn cần được suy ra từ lời nói và hoàn cảnh. Câu hỏi tu từ thường dùng để khẳng định, phủ định hoặc bộc lộ cảm xúc.
 
+**Các yếu tố của hài kịch**
+- Xung đột: sự va chạm giữa các nhân vật, hoặc giữa vẻ ngoài và bản chất, giữa mong muốn và thực tế. Xung đột hài kịch thường gây cười vì mâu thuẫn ấy lộ ra.
+- Hành động: việc nhân vật làm trên sân khấu, thúc đẩy xung đột phát triển.
+- Nhân vật: thường có tính cách nổi bật, được phóng đại (keo kiệt, khoe khoang, sợ vợ, thích sĩ diện).
+- Lời thoại: lời nói của nhân vật, gồm đối thoại (nói với nhau), độc thoại (nói một mình), bàng thoại (nói riêng với khán giả).
+- Chỉ dẫn sân khấu: lời của tác giả đặt trong ngoặc, nói về ra vào, cử chỉ, giọng nói, bối cảnh.
+- Thủ pháp trào phúng: phóng đại, đối lập (nói một đằng làm một nẻo), mỉa mai, hiểu lầm, lặp lại, chơi chữ.
+
+**Nghĩa tường minh và nghĩa hàm ẩn**
+- Nghĩa tường minh nằm ngay trong từ ngữ. Nghĩa hàm ẩn là ý ngầm người nói không nói thẳng, người nghe phải suy ra.
+- Cách suy ra: (1) đọc nghĩa bề mặt của câu; (2) xét hoàn cảnh, quan hệ giữa người nói và người nghe; (3) hỏi vì sao người nói nói câu ấy mà không nói thẳng; (4) rút ra ý ngầm.
+
 ## Ví dụ
 
 **Thử đọc một cuộc đối thoại.** Một bạn khoe mình chưa từng đến muộn. Đúng lúc ấy, bạn cùng bàn hỏi “Thế ai vừa vào lớp sau tiếng trống mười phút nhỉ?”. Nếu cả hai đều biết người đến muộn là ai, câu hỏi nhằm nhắc khéo sự trái ngược giữa lời khoe và việc làm.
+
+**Ví dụ 2.** Phân tích đoạn kịch tự đặt:
+Chủ quán (vênh mặt): Quán này sạch nhất vùng, tôi chưa từng để ruồi vào.
+(Một con ruồi bay vo ve ngang mặt ông.)
+Khách: Ông chủ quán giỏi thật, ruồi cũng biết đường lịch sự chào ông.
+Bước 1. Lời thoại: chủ quán khoe; khách đáp mỉa. Chỉ dẫn sân khấu: ruồi bay qua.
+Bước 2. Xung đột: lời khoe trái với thực tế trên sân khấu.
+Bước 3. Thủ pháp: mỉa mai và đối lập, gây cười.
+
+**Ví dụ 3.** Suy ra nghĩa hàm ẩn: Mẹ nói với con đang chơi game: "Trời đã khuya quá nhỉ?"
+Bước 1. Nghĩa tường minh: nhận xét giờ giấc.
+Bước 2. Hoàn cảnh: con vẫn đang chơi, chưa đi ngủ.
+Bước 3. Nghĩa hàm ẩn: mẹ nhắc con nghỉ chơi, đi ngủ.
 
 ## Dễ nhầm
 
@@ -72,3 +97,18 @@ D. Lời nói và hoàn cảnh
 Đáp án: D
 Giải thích: Ý ngầm được suy ra từ cả hai yếu tố.
 
+5. Trong kịch, lời của tác giả đặt trong ngoặc, nói về cử chỉ, giọng điệu của nhân vật gọi là gì?
+A. Lời thoại
+B. Chỉ dẫn sân khấu
+C. Nhan đề
+D. Chú thích tác giả
+Đáp án: B
+Giải thích: Chỉ dẫn sân khấu giúp hình dung cách diễn xuất và bối cảnh.
+
+6. Mẹ nói: "Trời nóng quá nhỉ?" khi con chưa mở quạt. Nghĩa hàm ẩn có thể là gì?
+A. Mẹ hỏi nhiệt độ ngoài trời
+B. Mẹ nhắc con mở quạt
+C. Mẹ khen căn phòng
+D. Mẹ khoe thời tiết
+Đáp án: B
+Giải thích: Từ hoàn cảnh con chưa mở quạt, ta suy ra mẹ muốn con bật quạt.

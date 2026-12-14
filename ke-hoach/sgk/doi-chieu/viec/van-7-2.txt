@@ -1,0 +1,59 @@
+### van-7-2-item-025
+ke-hoach/sgk/bai/van-7-2/van-7-2-item-025.md
+- [MONG] 3.3 Kiểu văn bản: tự sự, biểu cảm, nghị luận, thông tin → Thêm bài tổng hợp phân biệt các kiểu văn bản, tóm tắt, tường trình
+- [MONG] Viết bài văn kể sự việc có thật liên quan nhân vật, sự kiện lịch sử, có yếu tố miêu tả → Thêm cách lồng yếu tố miêu tả vào bài kể và bài mẫu
+
+### van-7-2-item-027
+ke-hoach/sgk/bai/van-7-2/van-7-2-item-027.md
+- [MONG] Thảo luận nhóm vấn đề gây tranh cãi; xác định điểm thống nhất, khác biệt → Có quy trình thảo luận; thêm cách chỉ ra điểm thống nhất, khác biệt và tìm giải pháp
+
+### van-7-2-item-034
+ke-hoach/sgk/bai/van-7-2/van-7-2-item-034.md
+- [MONG] Xác định mục đích và nội dung chính của văn bản nghị luận → Thêm cách xác định mục đích và nội dung chính, ví dụ
+
+### van-7-2-item-035
+ke-hoach/sgk/bai/van-7-2/van-7-2-item-035.md
+- [MONG] 3.2 Liên kết và mạch lạc của văn bản → Chỉ có từ nối; thêm phép liên kết (lặp, thế, nối) và khái niệm mạch lạc
+
+### van-7-2-item-036
+ke-hoach/sgk/bai/van-7-2/van-7-2-item-036.md
+- [MONG] Trải nghiệm giúp hiểu ý tưởng, vấn đề trong văn bản nghị luận → Thêm cách liên hệ trải nghiệm với vấn đề đặt ra, ví dụ
+- [THIEU] Đọc mở rộng: tối thiểu 9 văn bản nghị luận → Thêm danh mục văn bản nghị luận đọc thêm và phiếu đọc
+
+### van-7-2-item-049
+ke-hoach/sgk/bai/van-7-2/van-7-2-item-049.md
+- [THIEU] 1.2 Thuật ngữ: đặc điểm và chức năng → Không có bài dạy thuật ngữ; thêm khái niệm, đặc điểm (chính xác, một nghĩa), chức năng, ví dụ
+
+### van-7-2-item-050
+ke-hoach/sgk/bai/van-7-2/van-7-2-item-050.md
+- [MONG] Vai trò các chi tiết trong việc thể hiện thông tin cơ bản → Thêm cách chỉ ra chi tiết và vai trò của chúng, ví dụ
+- [THIEU] Cách triển khai ý: thời gian, nhân quả, mức độ quan trọng, phân loại → Không bài nào giải thích bốn cách triển khai; thêm định nghĩa, dấu hiệu, ví dụ
+
+### van-7-2-item-051
+ke-hoach/sgk/bai/van-7-2/van-7-2-item-051.md
+- [MONG] Tác dụng biểu đạt của phương tiện phi ngôn ngữ trong văn bản in hoặc điện tử → Mới nhắc tên; thêm giải thích tác dụng hình ảnh, biểu đồ, số liệu qua ví dụ
+
+### van-7-2-item-052
+ke-hoach/sgk/bai/van-7-2/van-7-2-item-052.md
+- [MONG] 2.1 Số từ, phó từ: đặc điểm, chức năng → Có số từ; thiếu hẳn phó từ; thêm các loại phó từ và chức năng
+
+### van-7-2-item-059
+ke-hoach/sgk/bai/van-7-2/van-7-2-item-059.md
+- [MONG] Trải nghiệm giúp hiểu ý tưởng, vấn đề trong văn bản thông tin → Thêm cách liên hệ trải nghiệm với vấn đề đặt ra, ví dụ
+- [THIEU] Đọc mở rộng: tối thiểu 18 văn bản thông tin → Thêm danh mục văn bản thông tin đọc thêm và phiếu đọc
+
+### van-7-2-unit-6
+ke-hoach/sgk/bai/van-7-2/van-7-2-unit-6.md
+- [MONG] Yếu tố của tục ngữ: số câu, chữ, vần → Mới nêu ngắn, có nhịp, có vần; thêm hình thức tục ngữ (số chữ, vần lưng) có ví dụ
+- [MONG] Yếu tố truyện ngụ ngôn, khoa học viễn tưởng: đề tài, sự kiện, tình huống, cốt truyện, không gian, thời gian → Ngụ ngôn có bảng; viễn tưởng chỉ ba câu hỏi, thêm sự kiện, tình huống, không gian, thời gian
+- [MONG] 2.1 Hình thức của tục ngữ → Thêm số chữ, vần lưng, đối, nhịp và ví dụ
+- [MONG] 2.2 Truyện ngụ ngôn, khoa học viễn tưởng: đề tài, sự kiện, tình huống, cốt truyện, không gian, thời gian, nhân vật → Viễn tưởng còn sơ sài; thêm đặc điểm các yếu tố truyện khoa học viễn tưởng
+
+### van-7-2-unit-9
+ke-hoach/sgk/bai/van-7-2/van-7-2-unit-9.md
+- [MONG] 4.1 Ngôn ngữ các vùng miền: hiểu và trân trọng khác biệt → Chỉ nhắc từ địa phương một ví dụ; thêm giải thích khác biệt vùng miền, cách dùng
+- [MONG] 4.2 Phương tiện giao tiếp phi ngôn ngữ: hình ảnh, số liệu → Thêm bài riêng giải thích và hướng dẫn dùng hình ảnh, số liệu
+
+### van-7-2-unit-10
+ke-hoach/sgk/bai/van-7-2/van-7-2-unit-10.md
+- [MONG] Đọc mở rộng: tối thiểu 35 văn bản văn học; học thuộc lòng thơ → Thêm danh mục đọc mở rộng, nhật kí đọc, gợi ý học thuộc thơ

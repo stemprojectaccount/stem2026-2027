@@ -1,0 +1,644 @@
+### toan-7-2-lesson-28 (Toán 7: Phép chia đa thức một biến)
+## Mục tiêu
+- Thực hiện phép chia đa thức một biến cho đa thức khác 0.
+- Nhận biết phép chia hết, phép chia có dư và kiểm tra kết quả.
+
+## Kiến thức cần nhớ
+Với $17=5\cdot3+2$, số dư 2 nhỏ hơn số chia 5. Khi chia đa thức, ta cũng có thương và dư nhưng điều kiện dừng dựa trên **bậc**.
+
+Với đa thức bị chia $A$ và đa thức chia $B\ne0$, ta tìm thương $Q$ và dư $R$ sao cho $A=BQ+R$. Nếu $R=0$, phép chia là phép chia hết. Nếu $R\ne0$, bậc của $R$ phải nhỏ hơn bậc của $B$.
+
+Trước khi chia, thu gọn và sắp xếp các đa thức theo bậc giảm dần. Mỗi lượt làm ba bước.
+
+- Chia hạng tử bậc cao nhất của phần đang xét cho hạng tử bậc cao nhất của đa thức chia.
+- Nhân kết quả vừa tìm với toàn bộ đa thức chia.
+- Trừ tích ấy khỏi phần đang xét. Lặp lại nếu phần còn lại khác 0 và bậc vẫn đủ lớn.
+
+**Chia đa thức dài.** Khi đa thức chia có hai hạng tử, ta vẫn lặp lại chia, nhân, trừ. Để tránh nhầm, viết các hạng tử thẳng cột và ghi hệ số 0 cho bậc bị khuyết.
+
+**Điều kiện dừng.** Dừng khi phần còn lại bằng 0 hoặc có bậc nhỏ hơn bậc đa thức chia.
+
+## Ví dụ
+**Ví dụ 1.** Chia $6x^3-9x^2+3x$ cho $3x$.
+
+- Mỗi hạng tử đều chia hết cho $3x$. Chia lần lượt được $2x^2$, $-3x$ và 1.
+- Thương là $2x^2-3x+1$. Nhân lại với $3x$ được đúng đa thức ban đầu nên dư bằng 0.
+
+**Ví dụ 2.** Chia $x^2+4x+5$ cho $x+1$.
+
+- Lấy $x^2:x=x$. Trừ $x(x+1)=x^2+x$ khỏi đa thức ban đầu, còn $3x+5$.
+- Lấy $3x:x=3$. Trừ $3(x+1)=3x+3$ khỏi $3x+5$, còn 2.
+- Số 2 có bậc 0, nhỏ hơn bậc 1 của $x+1$. Vậy thương là $x+3$, dư 2. Kiểm tra $(x+1)(x+3)+2=x^2+4x+5$.
+
+**Ví dụ 3.** Chia $x^3+2x^2-x-2$ cho $x+2$.
+
+- Lấy $x^3:x=x^2$. Trừ $x^2(x+2)=x^3+2x^2$, còn $-x-2$.
+- Lấy $-x:x=-1$. Trừ $-1\cdot(x+2)=-x-2$, còn 0.
+- Thương là $x^2-1$, dư 0.
+
+**Ví dụ 4.** Chia $2x^2-5x+3$ cho $2x-1$.
+
+- Lấy $2x^2:2x=x$. Trừ $x(2x-1)=2x^2-x$, còn $-4x+3$.
+- Lấy $-4x:2x=-2$. Trừ $-2(2x-1)=-4x+2$, còn 1.
+- Thương là $x-2$, dư 1. Kiểm tra $(2x-1)(x-2)+1=2x^2-5x+3$.
+
+## Dễ nhầm
+- Khi trừ tích, đổi dấu tất cả hạng tử trong tích.
+- Phần còn lại có cùng bậc với đa thức chia thì vẫn phải chia tiếp.
+
+## Tóm tắt
+- Sắp xếp theo bậc giảm dần.
+- Mỗi lượt thực hiện chia, nhân, trừ.
+- Kiểm tra bằng cách nhân đa thức chia với thương rồi cộng dư.
+
+CÂU HỎI
+1. Thương của $12x^5$ chia cho $3x^2$ là gì?
+A. $4x^3$
+B. $4x^7$
+C. $9x^3$
+D. $4x^2$
+2. Khi chia cho đa thức bậc 2, số dư khác 0 có thể có bậc nào?
+A. Chỉ bậc 2
+B. Bậc 2 hoặc 3
+C. Bậc 0 hoặc 1
+D. Bất kì bậc nào
+3. Chia $x^2-4$ cho $x-2$ được thương nào?
+A. $x-2$
+B. $x+2$
+C. $x+4$
+D. $x$
+4. Chia $2x+7$ cho $x+2$ có dư bằng bao nhiêu?
+A. 7
+B. 2
+C. 5
+D. 3
+5. Thương của $x^2+3x+2$ chia cho $x+1$ là gì?
+A. $x+1$
+B. $x$
+C. $x+3$
+D. $x+2$
+6. Chia $2x^2-5x+3$ cho $2x-1$ có dư bằng bao nhiêu?
+A. 0
+B. 1
+C. $-2$
+D. 3
+
+### toan-7-2-lesson-31 (Toán 7: Quan hệ giữa góc và cạnh đối diện trong một tam giác)
+## Mục tiêu
+- Xác định cạnh đối diện một góc và góc đối diện một cạnh.
+- So sánh các cạnh khi biết góc và so sánh các góc khi biết cạnh trong cùng một tam giác.
+
+## Kiến thức cần nhớ
+Trong tam giác $ABC$, hãy đặt ngón tay tại đỉnh $A$. Hai cạnh $AB,AC$ gặp nhau ở đỉnh này. Cạnh còn lại là $BC$, ta gọi đó là **cạnh đối diện góc $A$**. Tương tự, góc $B$ đối diện cạnh $AC$, góc $C$ đối diện cạnh $AB$.
+
+Trong cùng một tam giác, góc lớn hơn đối diện với cạnh dài hơn. Ngược lại, cạnh dài hơn đối diện với góc lớn hơn. Vì thế có thể chuyển một thứ tự về góc thành thứ tự về cạnh và ngược lại.
+
+Nếu hai cạnh bằng nhau, hai góc đối diện cũng bằng nhau theo tính chất tam giác cân. Trong tam giác vuông, hai góc nhọn đều nhỏ hơn góc vuông nên cạnh huyền là cạnh dài nhất. Trong tam giác tù, cạnh đối diện góc tù dài nhất.
+
+**Hai trường hợp đặc biệt.** Trong tam giác tù, góc tù là góc lớn nhất, nên cạnh đối diện nó là cạnh dài nhất. Thật vậy, hai góc còn lại có tổng nhỏ hơn $90^\circ$, nên mỗi góc đều nhỏ hơn góc tù.
+
+**Cách làm bài.** Viết ra ba cặp (cạnh, góc đối diện), sắp xếp các góc hoặc các cạnh đã biết, rồi đổi sang thứ tự còn lại.
+
+## Ví dụ
+**Ví dụ 1.** Cho tam giác $ABC$ có $\widehat A=48^\circ$, $\widehat B=73^\circ$. Sắp xếp ba cạnh từ ngắn đến dài.
+
+- Tính $\widehat C=180^\circ-48^\circ-73^\circ=59^\circ$.
+- Ta có $\widehat A<\widehat C<\widehat B$. Viết cạnh đối diện từng góc theo đúng thứ tự, được $BC<AB<AC$.
+
+**Ví dụ 2.** Một khu đất hình tam giác $MNP$ có $MN=18$ m, $NP=23$ m, $PM=20$ m. Đỉnh nào có góc mở lớn nhất?
+
+- So sánh $MN<PM<NP$, suy ra $NP$ dài nhất.
+- Đỉnh không thuộc cạnh $NP$ là $M$. Vậy góc $M$ lớn nhất, dù chưa biết số đo cụ thể.
+
+**Ví dụ 3.** Tam giác $ABC$ có $AB=8$, $BC=11$, $CA=9$ (cùng đơn vị). Sắp xếp các góc từ nhỏ đến lớn.
+
+- Cạnh đối diện góc $A$ là $BC=11$, đối diện góc $B$ là $CA=9$, đối diện góc $C$ là $AB=8$.
+- Vì $8<9<11$ nên $\widehat C<\widehat B<\widehat A$.
+
+**Ví dụ 4.** Tam giác $ABC$ có $\widehat A=100^\circ$. Cạnh nào dài nhất?
+
+- Góc $A$ là góc tù. Tổng $\widehat B+\widehat C=80^\circ$ nên mỗi góc đều nhỏ hơn $100^\circ$.
+- Góc $A$ lớn nhất nên cạnh $BC$ đối diện nó dài nhất.
+
+## Dễ nhầm
+- Cạnh $AB$ đối diện góc $C$, không đối diện góc $A$ hay $B$.
+- Chỉ dùng quy tắc so sánh này cho các góc và cạnh của cùng một tam giác.
+
+## Tóm tắt
+- Tên cạnh đối diện không chứa tên đỉnh đang xét.
+- Góc lớn hơn ứng với cạnh đối diện dài hơn.
+- Cạnh dài nhất đối diện góc lớn nhất.
+
+CÂU HỎI
+1. Trong tam giác $ABC$, góc nào đối diện cạnh $AC$?
+A. Góc $A$
+B. Góc $B$
+C. Góc $C$
+D. Cả góc $A$ và góc $C$
+2. Tam giác $ABC$ có $\widehat A>\widehat B$. Kết luận nào đúng?
+A. $BC<AC$
+B. $AB=BC$
+C. $BC>AC$
+D. $AC=BC$
+3. Tam giác $PQR$ vuông tại $Q$. Cạnh nào dài nhất?
+A. $PR$
+B. $PQ$
+C. $QR$
+D. Ba cạnh bằng nhau
+4. Tam giác $ABC$ có $AB=5$, $BC=6$, $AC=7$. Góc nào nhỏ nhất?
+A. Góc $A$
+B. Góc $B$
+C. Cả ba bằng nhau
+D. Góc $C$
+5. Tam giác $ABC$ có $AB=8$, $BC=11$, $CA=9$. Góc nào lớn nhất?
+A. Góc $B$
+B. Góc $C$
+C. Không xác định được
+D. Góc $A$
+6. Tam giác $ABC$ có $\widehat A=100^\circ$. Cạnh nào dài nhất?
+A. $AB$
+B. $AC$
+C. $BC$
+D. Không xác định được
+
+### toan-7-2-lesson-32 (Toán 7: Quan hệ giữa đường vuông góc và đường xiên)
+## Mục tiêu
+- Phân biệt đường vuông góc và đường xiên kẻ từ một điểm đến đường thẳng.
+- Tìm khoảng cách từ một điểm đến một đường thẳng và giải thích cách chọn đường ngắn nhất.
+
+## Kiến thức cần nhớ
+Giả sử em đứng tại điểm $A$ ngoài đường thẳng $d$. Kẻ $AH$ vuông góc với $d$ tại $H$. Đoạn $AH$ gọi là **đường vuông góc** kẻ từ $A$ đến $d$, còn $H$ gọi là chân đường vuông góc.
+
+Với điểm $M$ bất kì trên $d$ và khác $H$, đoạn $AM$ là một **đường xiên** từ $A$ đến $d$. So sánh hai đoạn này bằng cách xét tam giác $AHM$. Tam giác vuông tại $H$ nên cạnh huyền $AM$ dài hơn cạnh góc vuông $AH$.
+
+Vì lập luận đúng với mọi $M$ khác $H$ trên $d$, đường vuông góc ngắn nhất trong các đoạn nối $A$ với các điểm trên $d$. Độ dài $AH$ được gọi là **khoảng cách** từ $A$ đến $d$. Nếu điểm nằm ngay trên đường thẳng thì khoảng cách bằng 0.
+
+**Hai đường xiên có hình chiếu bằng nhau.** Từ $A$ kẻ $AH$ vuông góc với $d$. Lấy $B,C$ thuộc $d$ sao cho $HB=HC$. Hai tam giác $AHB$ và $AHC$ có $AH$ chung, $\widehat{AHB}=\widehat{AHC}=90^\circ$ và $HB=HC$ nên bằng nhau theo c.g.c. Suy ra $AB=AC$.
+
+**Tìm khoảng cách.** Nếu một đoạn thẳng từ $A$ đến $d$ vuông góc với $d$, độ dài đoạn đó là khoảng cách. Dùng ê ke để kiểm tra góc vuông.
+
+## Ví dụ
+**Ví dụ 1.** Từ $P$ hạ $PH$ vuông góc với đường thẳng $a$, biết $PH=6$ cm. Có thể có điểm $K$ trên $a$ sao cho $PK=5$ cm không?
+
+- Khoảng cách từ $P$ đến $a$ là 6 cm.
+- Nếu $K=H$ thì $PK=6$ cm. Nếu $K$ khác $H$ thì $PK>6$ cm. Vậy không có điểm nào thỏa mãn.
+
+**Ví dụ 2.** Một vòi nước ở $S$ cần nối với đường ống thẳng qua đoạn $AB$. Chân đường vuông góc $H$ từ $S$ nằm giữa $A,B$. Biết $SH=8$ m và $SA=10$ m.
+
+- Nối tại $H$ dùng ít ống nhất vì $SH$ vuông góc với $AB$ và $H$ thuộc đoạn được phép nối.
+- So với nối tại $A$, cách này tiết kiệm $10-8=2$ m ống.
+
+**Ví dụ 3.** Điểm $A$ cách đường thẳng $d$ là 5 cm. Ba đoạn nối $A$ với ba điểm $M_1,M_2,M_3$ trên $d$ dài 5,2 cm, 5 cm và 7 cm. Đoạn nào vuông góc với $d$?
+
+- Đường vuông góc ngắn hơn mọi đường xiên, và độ dài của nó bằng khoảng cách là 5 cm.
+- Đoạn $AM_2=5$ cm có độ dài bằng khoảng cách, nên $AM_2$ vuông góc với $d$.
+
+**Ví dụ 4.** Tam giác $ABC$ vuông tại $A$, $AB=6$ cm, $AC=8$ cm. Tìm khoảng cách từ $B$ đến đường thẳng $AC$.
+
+- $BA$ vuông góc với $AC$ tại $A$, nên $A$ là chân đường vuông góc.
+- Khoảng cách là $BA=6$ cm.
+
+## Dễ nhầm
+- Độ dài một đường xiên không phải khoảng cách đến đường thẳng.
+- Nếu điểm đích phải thuộc một đoạn hữu hạn, cần kiểm tra chân vuông góc có thuộc đoạn đó không.
+
+## Tóm tắt
+- Xác định chân vuông góc bằng dấu góc vuông.
+- Đường vuông góc ngắn hơn mọi đường xiên cùng xuất phát đến cùng đường thẳng.
+- Khoảng cách là một độ dài.
+
+CÂU HỎI
+1. $AH$ vuông góc với $d$ tại $H$, $M$ thuộc $d$ và khác $H$, $A$ ngoài $d$. So sánh đúng là gì?
+A. $AM<AH$
+B. $AM=AH$
+C. $AM>AH$
+D. $AM=0$
+2. Nếu $P$ thuộc $d$, khoảng cách từ $P$ đến $d$ bằng bao nhiêu?
+A. 0
+B. 1
+C. 2
+D. Không xác định
+3. Khoảng cách từ $A$ đến $d$ là 7 cm. Đường xiên từ $A$ đến $d$ có thể dài bao nhiêu?
+A. 5 cm
+B. 6 cm
+C. 7 cm
+D. 8 cm
+4. Nếu $PQ$ vuông góc với $a$ tại $Q$ thì chân đường vuông góc từ $P$ là điểm nào?
+A. $P$
+B. $Q$
+C. Trung điểm $PQ$
+D. Mọi điểm thuộc $a$
+5. $AH$ vuông góc với $d$ tại $H$. $B,C$ thuộc $d$ sao cho $HB=HC$. So sánh $AB$ và $AC$.
+A. $AB<AC$
+B. $AB>AC$
+C. $AB=AC$
+D. Chưa xác định được
+6. Tam giác $ABC$ vuông tại $A$, $AB=6$ cm, $AC=8$ cm. Khoảng cách từ $B$ đến đường thẳng $AC$ bằng bao nhiêu?
+A. 8 cm
+B. 6 cm
+C. 7 cm
+D. 14 cm
+
+### toan-7-2-lesson-33 (Toán 7: Quan hệ giữa ba cạnh của một tam giác)
+## Mục tiêu
+- Kiểm tra ba độ dài có thể là ba cạnh của một tam giác hay không.
+- Tìm các giá trị có thể của cạnh thứ ba khi biết hai cạnh.
+
+## Kiến thức cần nhớ
+Dùng hai thanh dài 3 cm và 5 cm nối tiếp nhau. Nếu duỗi thẳng hết mức, hai đầu ngoài cách nhau 8 cm. Muốn tạo thành tam giác, phải gập hai thanh tại chỗ nối, nên khoảng cách giữa hai đầu ngoài phải nhỏ hơn 8 cm.
+
+**Bất đẳng thức tam giác** cho biết tổng độ dài hai cạnh bất kì của một tam giác lớn hơn độ dài cạnh còn lại. Với ba độ dài dương đã sắp xếp $a\le b\le c$, ta chỉ cần kiểm tra $a+b>c$. Hai tổng chứa cạnh dài nhất đều tự động lớn hơn cạnh còn lại.
+
+Nếu biết hai cạnh $a,b$ và cần tìm cạnh $x$, ta có $x<a+b$. Từ $a+x>b$ và $b+x>a$, suy ra $x>b-a$ và $x>a-b$. Kết hợp lại được $|a-b|<x<a+b$.
+
+**Tam giác cân và bất đẳng thức tam giác.** Với tam giác cân, nếu biết hai độ dài khác nhau, có hai cách chọn độ dài cạnh còn lại. Cạnh thứ ba bằng độ dài này hoặc độ dài kia. Em thử cả hai trường hợp bằng bất đẳng thức.
+
+**Đếm số giá trị nguyên.** Khi $|a-b|<x<a+b$ với $x$ nguyên, các giá trị là các số nguyên nằm giữa hai đầu mút, không kể hai đầu mút.
+
+## Ví dụ
+**Ví dụ 1.** Có ba que dài 4 cm, 7 cm và 11 cm. Có ghép thành tam giác không?
+
+- Que dài nhất là 11 cm. Tổng hai que ngắn hơn là $4+7=11$ cm.
+- Tổng này chỉ bằng độ dài que thứ ba nên các que chỉ có thể nằm thẳng hàng khi nối kín. Không tạo được tam giác.
+
+**Ví dụ 2.** Hai cạnh một tam giác dài 5 cm và 9 cm. Cạnh còn lại có số đo là số nguyên chẵn theo xentimét. Tìm tất cả khả năng.
+
+- Gọi số đo đó là $x$. Áp dụng bất đẳng thức được $9-5<x<9+5$, tức $4<x<14$.
+- Các số nguyên chẵn thỏa mãn là 6, 8, 10 và 12. Cả bốn giá trị đều cho tam giác.
+
+**Ví dụ 3.** Hai cạnh một tam giác là 7 cm và 2 cm. Cạnh thứ ba là số nguyên. Có những giá trị nào?
+
+- Ta có $7-2<x<7+2$, tức $5<x<9$.
+- Các số nguyên là 6, 7, 8.
+
+**Ví dụ 4.** Tam giác cân có hai cạnh dài 4 cm và 9 cm. Tính chu vi.
+
+- Nếu cạnh thứ ba là 4 cm, ba cạnh là 4, 4, 9. Vì $4+4=8<9$ nên không lập được tam giác.
+- Nếu cạnh thứ ba là 9 cm, ba cạnh 9, 9, 4 thỏa $4+9>9$. Chu vi là $9+9+4=22$ cm.
+
+## Dễ nhầm
+- Không lấy hai đầu mút của khoảng vì cả hai bất đẳng thức đều nghiêm ngặt.
+- Khi chỉ kiểm tra một tổng, phải chọn tổng của hai độ dài nhỏ nhất.
+
+## Tóm tắt
+- Tổng hai cạnh lớn hơn cạnh còn lại.
+- Cạnh thứ ba lớn hơn hiệu giữa cạnh lớn và cạnh nhỏ đã biết.
+- Lọc thêm các điều kiện về số nguyên, chẵn hoặc lẻ nếu có.
+
+CÂU HỎI
+1. Bộ độ dài nào tạo thành tam giác?
+A. 2, 3, 5
+B. 3, 4, 6
+C. 1, 4, 7
+D. 2, 6, 9
+2. Hai cạnh dài 6 cm và 10 cm. Cạnh thứ ba dài $x$ cm thỏa mãn điều kiện nào chính xác nhất?
+A. $4\le x\le16$
+B. $0<x<16$
+C. $6<x<10$
+D. $4<x<16$
+3. Hai cạnh có độ dài 3 và 7. Độ dài nguyên nhỏ nhất của cạnh còn lại là bao nhiêu?
+A. 5
+B. 4
+C. 3
+D. 10
+4. Ba cạnh của tam giác là 5, 5 và $x$. Giá trị nào không thể là $x$?
+A. 1
+B. 6
+C. 10
+D. 9
+5. Tam giác cân có hai cạnh dài 3 cm và 8 cm. Chu vi bằng bao nhiêu?
+A. 14 cm
+B. 19 cm
+C. 11 cm
+D. 16 cm
+6. Hai cạnh một tam giác dài 7 cm và 2 cm. Cạnh thứ ba là số nguyên có bao nhiêu giá trị?
+A. 2
+B. 4
+C. 3
+D. 5
+
+### toan-7-2-lesson-36 (Toán 7: Hình hộp chữ nhật và hình lập phương)
+## Mục tiêu
+- Nhận biết mặt, đỉnh, cạnh và đường chéo của hình hộp chữ nhật, hình lập phương.
+- Tính diện tích xung quanh và thể tích trong tình huống thực tế.
+
+## Kiến thức cần nhớ
+Hãy quan sát một hộp bút hình hộp chữ nhật. Chọn mặt dưới và mặt trên làm hai đáy. Bốn mặt còn lại là các mặt bên. Sáu mặt đều là hình chữ nhật, các mặt đối diện bằng nhau. Hình có 8 đỉnh, 12 cạnh và 4 đường chéo nối các cặp đỉnh đối diện nhau trong không gian.
+
+Trong hình minh họa, $AC$ nằm trên mặt đáy, còn $AC_1$ nối hai đỉnh không cùng nằm trên một mặt. Vì thế chỉ $AC_1$ trong hai đoạn này là đường chéo của hình hộp.
+
+Nếu đáy có chiều dài $a$, chiều rộng $b$ và chiều cao hình hộp là $h$, bốn mặt bên trải ra thành một dải có chiều dài bằng chu vi đáy.
+
+- Diện tích xung quanh là $S_{xq}=2(a+b)h$.
+- Thể tích bằng diện tích đáy nhân với chiều cao, $V=abh$.
+
+**Hình lập phương** có sáu mặt là các hình vuông bằng nhau. Khi mọi cạnh đều dài $a$, ta có $S_{xq}=4a^2$ và $V=a^3$.
+
+**Diện tích toàn phần.** Muốn phủ kín hộp, cộng diện tích xung quanh với diện tích hai đáy: $S_{tp}=S_{xq}+2ab=2(ab+ah+bh)$.
+
+**Đổi đơn vị trong thể tích.** $1\ \text{m}^3=1000$ lít và $1\ \text{dm}^3=1$ lít. Khi dùng các số đo theo mét, hãy đổi thể tích ra lít bằng cách nhân với 1000.
+
+## Ví dụ
+**Ví dụ 1.** Một hộp dài 24 cm, rộng 15 cm và cao 10 cm. Tính diện tích giấy vừa đủ quấn bốn mặt bên, bỏ qua mép dán.
+
+- Chu vi đáy là $2(24+15)=78$ cm.
+- Giấy phải phủ chiều cao 10 cm nên diện tích là $78\cdot10=780$ cm². Hai đáy không cần phủ.
+
+**Ví dụ 2.** Một khối lập phương có cạnh 5 cm. Tính thể tích rồi dự đoán thể tích khi cạnh gấp đôi.
+
+- Thể tích ban đầu là $5^3=125$ cm³.
+- Cạnh mới dài 10 cm, thể tích là $10^3=1000$ cm³. Tỉ số $1000:125=8$, vì cả ba kích thước đều gấp đôi.
+
+**Ví dụ 3.** Hộp dài 24 cm, rộng 15 cm, cao 10 cm (như ví dụ 1). Tính diện tích toàn phần.
+
+- Diện tích xung quanh là 780 cm².
+- Diện tích một đáy là $24\cdot15=360$ cm², hai đáy là 720 cm².
+- Diện tích toàn phần là $780+720=1500$ cm².
+
+**Ví dụ 4.** Bể nước dạng hộp chữ nhật bên trong dài 1,2 m, rộng 0,5 m, cao 0,6 m. Bể chứa tối đa bao nhiêu lít?
+
+- Thể tích là $1{,}2\cdot0{,}5\cdot0{,}6=0{,}36$ m³.
+- Đổi sang lít: $0{,}36\cdot1000=360$ lít.
+
+## Dễ nhầm
+- Diện tích xung quanh chỉ tính bốn mặt bên. Nếu phủ kín hộp cần cộng thêm hai đáy.
+- Diện tích dùng đơn vị vuông, thể tích dùng đơn vị khối.
+
+## Tóm tắt
+- Hình hộp chữ nhật có 6 mặt, 8 đỉnh, 12 cạnh.
+- Nhân chu vi đáy với chiều cao để tính diện tích xung quanh.
+- Nhân diện tích đáy với chiều cao để tính thể tích.
+
+CÂU HỎI
+1. Hình hộp chữ nhật có bao nhiêu đường chéo của hình hộp?
+A. 2
+B. 4
+C. 6
+D. 12
+2. Hộp dài 8 cm, rộng 3 cm, cao 5 cm có thể tích bao nhiêu?
+A. 16 cm³
+B. 110 cm³
+C. 120 cm³
+D. 24 cm³
+3. Hình lập phương cạnh 4 cm có diện tích xung quanh bao nhiêu?
+A. 16 cm²
+B. 32 cm²
+C. 96 cm²
+D. 64 cm²
+4. Hình lập phương có thể tích 27 cm³. Cạnh dài bao nhiêu?
+A. 3 cm
+B. 9 cm
+C. 6 cm
+D. 4 cm
+5. Hộp chữ nhật dài 8 cm, rộng 3 cm, cao 5 cm. Diện tích toàn phần là bao nhiêu?
+A. 120 cm²
+B. 158 cm²
+C. 79 cm²
+D. 110 cm²
+6. Bể chứa dạng hộp chữ nhật bên trong dài 1 m, rộng 0,5 m, cao 0,8 m. Bể chứa tối đa bao nhiêu lít?
+A. 40 lít
+B. 4 000 lít
+C. 400 lít
+D. 4 lít
+
+### toan-7-2-item-029 (Toán 7: Luyện tập)
+## Mục tiêu
+- Đọc tên cạnh, đỉnh và đường chéo từ kí hiệu hình hộp.
+- Phân biệt lượng vật liệu cần dùng với dung tích bên trong hộp.
+
+## Kiến thức cần nhớ
+Khi đọc một bài toán về hộp, em hãy gạch dưới việc cần làm. Viền khung dùng độ dài, bọc các mặt dùng diện tích, còn đổ đầy hộp cần tính thể tích phần bên trong.
+
+Với hình hộp chữ nhật $ABCD.A'B'C'D'$, các cạnh bên là $AA',BB',CC',DD'$. Từ đỉnh $A$, đi theo cạnh bên đến $A'$, đi theo đường chéo đáy đến $C$, còn đỉnh đối diện trong không gian là $C'$.
+
+Nếu chiều dài, chiều rộng, chiều cao lần lượt là $a,b,h$, có bốn cạnh mỗi loại nên tổng chiều dài khung là $4(a+b+h)$. Diện tích bốn mặt bên bằng $2(a+b)h$. Cộng thêm $ab$ cho mỗi đáy cần bọc.
+
+Khi tính dung tích, dùng kích thước bên trong. Nhớ rằng 1 dm³ bằng 1 lít và 1 000 cm³ bằng 1 lít.
+
+**Bài toán với bể và hộp thực tế.** Để làm đúng, em thực hiện ba bước.
+
+- Xác định vật có nắp hay không, rồi đếm các mặt cần tính.
+- Nếu cần lượng nước, dùng thể tích. Nếu cần lượng kính, bìa, sơn, dùng diện tích các mặt.
+- Mực nước chỉ là chiều cao của khối nước. Thể tích nước bằng $\text{dài}\cdot\text{rộng}\cdot\text{mực nước}$.
+
+## Ví dụ
+**Ví dụ 1.** Một khay không nắp dài 30 cm, rộng 20 cm và cao 8 cm. Cần bao nhiêu giấy để dán bên ngoài bốn mặt bên và đáy, bỏ qua mép dán?
+
+- Diện tích xung quanh là $2(30+20)\cdot8=800$ cm².
+- Đáy có diện tích $30\cdot20=600$ cm². Tổng diện tích cần dán là $800+600=1400$ cm².
+
+**Ví dụ 2.** Một bể hình lập phương có cạnh trong 4 dm. Bể đang chứa nước đến ba phần tư chiều cao. Tính lượng nước cần thêm để đầy bể.
+
+- Dung tích bể là $4^3=64$ dm³, tức 64 lít.
+- Các lớp nước có cùng diện tích đáy nên phần còn trống chiếm $\frac14$ dung tích. Cần thêm $64:4=16$ lít.
+
+**Ví dụ 3.** Bể cá hình hộp chữ nhật không nắp, dài 60 cm, rộng 30 cm, cao 40 cm. Nước đổ đến mực 30 cm.
+
+- Thể tích nước là $60\cdot30\cdot30=54\,000$ cm³, tức 54 lít.
+- Diện tích kính cần dùng gồm bốn mặt bên và đáy: $2(60+30)\cdot40+60\cdot30=7200+1800=9000$ cm².
+
+## Dễ nhầm
+- Bể không nắp vẫn có đáy. Khi tính vật liệu, đừng bỏ cả hai mặt ngang.
+- Không dùng số đo ngoài thay cho số đo trong nếu thành hộp dày đáng kể.
+
+## Tóm tắt
+- Xác định cần độ dài, diện tích hay thể tích.
+- Đếm đúng các mặt cần phủ.
+- Đổi đơn vị dung tích trước khi kết luận.
+
+CÂU HỎI
+1. Đường chéo hình hộp $ABCD.A'B'C'D'$ đi từ $B$ đến đỉnh nào?
+A. $D'$
+B. $B'$
+C. $C$
+D. $D$
+2. Hộp lập phương không nắp cạnh 6 cm cần bao nhiêu bìa nếu bỏ qua mép dán?
+A. 36 cm²
+B. 144 cm²
+C. 180 cm²
+D. 216 cm²
+3. Thể tích 3 500 cm³ tương ứng bao nhiêu lít?
+A. 35
+B. 3,5
+C. 350
+D. 0,35
+4. Khung hộp chữ nhật có ba kích thước 2, 3 và 5 dm. Tổng độ dài 12 cạnh bằng bao nhiêu?
+A. 10 dm
+B. 20 dm
+C. 30 dm
+D. 40 dm
+5. Hộp chữ nhật bên trong dài 20 cm, rộng 15 cm, cao 10 cm. Hộp chứa được bao nhiêu lít?
+A. 30 lít
+B. 0,3 lít
+C. 3 lít
+D. 300 lít
+6. Bể không nắp dài 50 cm, rộng 40 cm, cao 30 cm. Diện tích kính cần dùng cho bốn mặt bên và đáy là bao nhiêu?
+A. $7\,400$ cm²
+B. $5\,400$ cm²
+C. $8\,000$ cm²
+D. $9\,400$ cm²
+
+### toan-7-2-item-031 (Toán 7: Luyện tập)
+## Mục tiêu
+- Gọi đúng tên hai đáy, các cạnh bên và mặt bên của lăng trụ đứng.
+- Chọn các mặt cần tính trong bài toán làm mô hình, tính thể tích và lượng vật liệu.
+
+## Kiến thức cần nhớ
+Với lăng trụ đứng $ABC.DEF$, các đỉnh tương ứng là $A,D$ rồi $B,E$ và $C,F$. Hai đáy là $ABC$ và $DEF$. Ba cạnh bên $AD,BE,CF$ có cùng độ dài. Muốn gọi tên mặt bên chứa $AB$, hãy đi quanh đường bao theo thứ tự $A,B,E,D$.
+
+Trước khi tính, thử hình dung tháo rời mô hình. Mỗi cạnh đáy tạo ra một mặt bên hình chữ nhật, có chiều còn lại bằng chiều cao lăng trụ. Cộng diện tích đúng những mặt thực sự dùng vật liệu.
+
+Nếu cần tìm sức chứa, tính diện tích lòng đáy rồi nhân chiều cao bên trong. Nếu đã biết thể tích $V$ và diện tích đáy $S$, tìm chiều cao bằng $h=V:S$.
+
+**Hoạt động: đo vật thật dạng lăng trụ đứng.** Em tìm các vật như hộp sữa, hộp bánh, mô hình mái nhà. Với mỗi vật:
+
+- Đo các cạnh của đáy rồi cộng lại để có chu vi đáy $C$. Đo chiều cao $h$ của lăng trụ.
+- Diện tích xung quanh là $S_{xq}=C\cdot h$, vì các mặt bên là những hình chữ nhật có cùng chiều cao $h$.
+- Ghi bảng gồm các cột: tên vật, các cạnh đáy, chu vi đáy, chiều cao, diện tích xung quanh. Ghi đơn vị đo ở đầu cột.
+
+## Ví dụ
+**Ví dụ 1.** Một ống bìa hở hai đầu dài 20 cm, tiết diện vuông góc với chiều dài là tam giác có ba cạnh 5, 5 và 6 cm. Cần bao nhiêu bìa, bỏ qua mép dán?
+
+- Hai đầu hở nên chỉ cần ba hình chữ nhật có cùng chiều dài 20 cm.
+- Tổng chiều rộng là $5+5+6=16$ cm. Diện tích bìa bằng $16\cdot20=320$ cm².
+- Kiểm tra riêng từng mặt được $100+100+120=320$ cm².
+
+**Ví dụ 2.** Một khối trưng bày dạng lăng trụ đứng có đáy hình bình hành, cạnh đáy 12 cm và đường cao tương ứng của hình bình hành 5 cm. Thể tích là 900 cm³. Tìm chiều cao khối.
+
+- Diện tích một đáy là $12\cdot5=60$ cm².
+- Chiều cao khối là $900:60=15$ cm. Thử lại $60\cdot15=900$ cm³.
+
+**Ví dụ 3.** Mô hình mái nhà là lăng trụ đứng đáy tam giác có ba cạnh 13 cm, 13 cm, 10 cm, dài 40 cm. Tính diện tích xung quanh và diện tích hai mặt mái nghiêng.
+
+- Chu vi đáy là $13+13+10=36$ cm. Diện tích xung quanh là $36\cdot40=1440$ cm².
+- Hai mặt mái nghiêng ứng với hai cạnh 13 cm, mỗi mặt có diện tích $13\cdot40=520$ cm². Tổng là $2\cdot520=1040$ cm².
+- Mặt còn lại có diện tích $10\cdot40=400$ cm², và $1040+400=1440$ cm², khớp với kết quả trên.
+
+## Dễ nhầm
+- Khi mô hình nằm ngang, chiều dài ống có thể chính là chiều cao lăng trụ.
+- Với hình bình hành, không lấy cạnh xiên thay cho đường cao khi tính diện tích đáy.
+
+## Tóm tắt
+- Ghép đúng các đỉnh của hai đáy.
+- Đếm các mặt được phủ trước khi tính vật liệu.
+- Dùng $V=Sh$ để tìm đại lượng còn thiếu.
+
+CÂU HỎI
+1. Lăng trụ đứng $ABC.DEF$ có cạnh bên nào qua $B$?
+A. $BA$
+B. $BE$
+C. $BC$
+D. $BF$
+2. Một ống lăng trụ đứng đáy tam giác hở hai đầu có bao nhiêu mặt cần phủ để kín phần bên?
+A. 2
+B. 4
+C. 5
+D. 3
+3. Đáy có diện tích 18 cm², lăng trụ cao 6 cm. Thể tích là bao nhiêu?
+A. 108 cm³
+B. 54 cm³
+C. 24 cm³
+D. 3 cm³
+4. Một lăng trụ đứng có diện tích xung quanh 120 cm² và diện tích mỗi đáy 14 cm². Diện tích toàn phần bằng bao nhiêu?
+A. 134 cm²
+B. 106 cm²
+C. 148 cm²
+D. 240 cm²
+5. Lăng trụ đứng có chu vi đáy 36 cm và chiều cao 12 cm. Diện tích xung quanh là bao nhiêu?
+A. 48 cm²
+B. 216 cm²
+C. 432 cm²
+D. 24 cm²
+6. Trong mô hình mái nhà ở ví dụ 3, tổng diện tích hai mặt mái nghiêng là bao nhiêu?
+A. 520 cm²
+B. 1 040 cm²
+C. 1 440 cm²
+D. 2 080 cm²
+
+### toan-7-2-item-033 (Toán 7: Đại lượng tỉ lệ trong đời sống)
+## Mục tiêu
+- Dùng hệ số tỉ lệ để chuyển đổi một số đơn vị độ dài và khối lượng.
+- Tính giá sau khi tăng, giảm và tiền lãi sau một năm trong ví dụ giả định.
+- Ước lượng thời gian tăng gấp đôi theo quy tắc 72.
+
+## Kiến thức cần nhớ
+Cùng một chiều dài, số đo thay đổi theo đơn vị. Vì 1 inch bằng 2,54 cm nên số đo bằng xentimét luôn gấp 2,54 lần số đo bằng inch. Muốn đổi ngược lại, ta chia cho 2,54.
+
+Một số mốc dùng trong hoạt động này gồm 1 foot bằng 12 inch, 1 hải lí bằng 1 852 m và 1 pound xấp xỉ 0,4536 kg. Với số đo gồm cả foot và inch, hãy đổi toàn bộ về inch trước. Giữ đủ chữ số khi tính và làm tròn ở cuối.
+
+Nếu giá ban đầu là $P$, sau khi tăng $r\%$ giá mới bằng $P(1+\frac r{100})$. Khi giảm $r\%$, giá còn $P(1-\frac r{100})$.
+
+Trong mô hình lãi kép hằng năm, sau mỗi năm tiền lãi được cộng vào vốn để tính cho năm sau. Với lãi suất dương cố định $r\%$ mỗi năm, **quy tắc 72** ước tính thời gian để số vốn tăng gấp đôi là $\frac{72}r$ năm. Đây là cách tính gần đúng, phù hợp để ước lượng nhanh với mức lãi suất vừa phải.
+
+**Giao dịch ngân hàng cơ bản.** Tài khoản có số dư. Mỗi giao dịch làm thay đổi số dư.
+
+- Gửi tiền vào tài khoản làm số dư tăng. Rút tiền hoặc chuyển khoản đi làm số dư giảm.
+- Sao kê là bảng liệt kê các giao dịch theo thời gian. Số dư cuối bằng số dư đầu cộng các khoản vào, trừ các khoản ra.
+
+**Thuế giá trị gia tăng (VAT).** Khi mua hàng, hóa đơn có thể gồm giá chưa thuế và thuế tính theo phần trăm.
+
+- Thuế $=$ giá chưa thuế $\cdot\frac r{100}$ và tổng tiền $=$ giá chưa thuế $\cdot(1+\frac r{100})$.
+- Thuế suất có thể thay đổi theo quy định. Trong bài này, em dùng thuế suất cho trong đề, ví dụ 10%.
+- Muốn tìm giá chưa thuế khi biết tổng tiền, chia tổng tiền cho $1+\frac r{100}$.
+
+## Ví dụ
+**Ví dụ 1.** Một dải ruy băng dài 2 foot 6 inch, được bán với giá 50 nghìn đồng rồi giảm 12%. Tính chiều dài theo xentimét và giá sau giảm.
+
+- Tổng số inch bằng $2\cdot12+6=30$. Chiều dài là $30\cdot2{,}54=76{,}2$ cm.
+- Giá còn $100\%-12\%=88\%$ giá ban đầu, tức $50\cdot0{,}88=44$ nghìn đồng.
+
+**Ví dụ 2.** Trong bài toán giả định, vốn ban đầu là 2 triệu đồng, lãi suất 6% mỗi năm, lãi nhập vốn cuối năm. Không có khoản nộp thêm hay rút ra.
+
+- Tiền lãi năm đầu là $2\,000\,000\cdot0{,}06=120\,000$ đồng. Cuối năm có 2 120 000 đồng.
+- Năm sau, lãi được tính trên 2 120 000 đồng. Theo quy tắc 72, thời gian tăng gấp đôi vốn ban đầu xấp xỉ $72:6=12$ năm.
+
+**Ví dụ 3.** Sao kê: số dư đầu 2 000 000 đồng. Gửi vào 500 000 đồng, rút 300 000 đồng, chuyển khoản đi 450 000 đồng. Tính số dư cuối.
+
+- Các khoản vào là 500 000. Các khoản ra là $300\,000+450\,000=750\,000$.
+- Số dư cuối là $2\,000\,000+500\,000-750\,000=1\,750\,000$ đồng.
+
+**Ví dụ 4.** Hóa đơn giá chưa thuế 200 000 đồng, thuế VAT 10%. Tính thuế và tổng tiền. Nếu tổng tiền là 330 000 đồng thì giá chưa thuế là bao nhiêu?
+
+- Thuế là $200\,000\cdot0{,}1=20\,000$ đồng. Tổng tiền là $220\,000$ đồng.
+- Với tổng 330 000 đồng, giá chưa thuế là $330\,000:1{,}1=300\,000$ đồng.
+
+## Dễ nhầm
+- Giảm 20% nghĩa là còn 80% giá cũ.
+- Trong quy tắc 72, khi lãi suất là 6% thì dùng số 6 làm số chia.
+
+## Tóm tắt
+- Đổi đơn vị bằng hệ số tương ứng.
+- Tính phần trăm dựa trên giá trị gốc của từng lần thay đổi.
+- Phân biệt số tiền tính được sau một năm với thời gian tăng gấp đôi ước tính.
+
+CÂU HỎI
+1. 10 inch bằng bao nhiêu xentimét?
+A. 2,54
+B. 25,4
+C. 254
+D. 12
+2. Dùng 1 pound xấp xỉ 0,4536 kg thì 5 pound xấp xỉ bao nhiêu kilôgam?
+A. 0,9072
+B. 4,536
+C. 2,268
+D. 22,68
+3. Giá 80 nghìn đồng tăng 10% thì giá mới là bao nhiêu nghìn đồng?
+A. 88
+B. 72
+C. 90
+D. 8
+4. Với lãi kép 8% mỗi năm, quy tắc 72 ước tính bao nhiêu năm để vốn tăng gấp đôi?
+A. 6
+B. 8
+C. 12
+D. 9
+5. Số dư đầu là 4 000 000 đồng. Rút 500 000 đồng rồi chuyển khoản đi 700 000 đồng. Số dư còn lại là bao nhiêu?
+A. 3 200 000 đồng
+B. 2 800 000 đồng
+C. 5 200 000 đồng
+D. 2 000 000 đồng
+6. Hàng giá chưa thuế 250 000 đồng, VAT 10%. Tổng tiền phải trả là bao nhiêu?
+A. 25 000 đồng
+B. 260 000 đồng
+C. 275 000 đồng
+D. 2 750 000 đồng

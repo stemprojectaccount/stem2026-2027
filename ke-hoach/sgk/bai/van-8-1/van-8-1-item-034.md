@@ -24,11 +24,19 @@ Muốn nhận diện cách tổ chức đoạn văn, hãy thử tìm câu khái 
 
 **Đoạn phối hợp** mở đầu bằng câu chủ đề, tiếp theo là các câu giải thích hoặc đưa bằng chứng. Câu cuối khái quát lại vấn đề, có thể nâng cao hoặc mở rộng ý đã nêu. Cách viết này kết hợp diễn dịch và quy nạp.
 
+**Đoạn diễn dịch** có câu chủ đề đứng đầu đoạn; các câu sau triển khai, giải thích, đưa ví dụ. Sơ đồ: ý chung → ý cụ thể.
+**Đoạn quy nạp** đưa các ý cụ thể trước, câu chủ đề đứng cuối đoạn để khái quát. Sơ đồ: ý cụ thể → ý chung.
+Cách phân biệt: tìm câu chủ đề (câu nêu ý bao trùm) rồi xem nó ở đầu hay cuối; các câu còn lại có làm rõ nó không.
+
 ## Ví dụ
 
 **Đọc đoạn sau.** “Tổ Một gom giấy vụn. Tổ Hai phân loại chai nhựa. Tổ Ba chăm sóc bồn hoa.” Ba câu cùng kể việc các tổ làm cho trường lớp. Không câu nào bao quát hai câu kia nên đây là đoạn song song.
 
 **Chuyển thành đoạn phối hợp.** Thêm vào đầu đoạn câu “Cả lớp cùng góp sức giữ gìn sân trường”. Giữ ba câu nêu việc cụ thể. Kết đoạn bằng “Nhờ mỗi tổ nhận một phần việc, sân trường đã sạch và xanh hơn”. Câu cuối khái quát kết quả chung.
+
+**Ví dụ 3.** Đoạn diễn dịch (tự đặt): "Đọc sách giúp em lớn lên mỗi ngày. Qua sách, em biết thêm nhiều từ mới. Em học được cách ứng xử từ nhân vật. Em còn hiểu thêm về thế giới xung quanh." Câu đầu là câu chủ đề, ba câu sau làm rõ.
+
+**Ví dụ 4.** Đoạn quy nạp (tự đặt): "Sáng nào bạn Hà cũng đến lớp sớm. Bạn lau bảng, tưới cây trước giờ học. Khi bạn nào quên bút, bạn sẵn lòng cho mượn. Vì vậy, Hà là người bạn chu đáo của cả lớp." Câu chủ đề ở cuối.
 
 ## Dễ nhầm
 
@@ -74,3 +82,18 @@ D. Kết quả chung
 Đáp án: D
 Giải thích: Sân trường sạch và xanh hơn là thành quả chung.
 
+5. Đoạn văn diễn dịch có câu chủ đề ở vị trí nào?
+A. Đầu đoạn
+B. Cuối đoạn
+C. Giữa đoạn
+D. Không có
+Đáp án: A
+Giải thích: Diễn dịch đi từ ý khái quát ở đầu đến các ý cụ thể phía sau.
+
+6. Đoạn văn có các câu cụ thể trước rồi mới nêu câu khái quát ở cuối là đoạn nào?
+A. Diễn dịch
+B. Song song
+C. Quy nạp
+D. Câu đơn
+Đáp án: C
+Giải thích: Quy nạp đi từ ý cụ thể đến kết luận chung ở cuối đoạn.

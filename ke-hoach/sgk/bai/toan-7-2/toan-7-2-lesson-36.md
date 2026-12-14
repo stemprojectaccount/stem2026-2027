@@ -29,6 +29,10 @@ Nếu đáy có chiều dài $a$, chiều rộng $b$ và chiều cao hình hộp
 
 **Hình lập phương** có sáu mặt là các hình vuông bằng nhau. Khi mọi cạnh đều dài $a$, ta có $S_{xq}=4a^2$ và $V=a^3$.
 
+**Diện tích toàn phần.** Muốn phủ kín hộp, cộng diện tích xung quanh với diện tích hai đáy: $S_{tp}=S_{xq}+2ab=2(ab+ah+bh)$.
+
+**Đổi đơn vị trong thể tích.** $1\ \text{m}^3=1000$ lít và $1\ \text{dm}^3=1$ lít. Khi dùng các số đo theo mét, hãy đổi thể tích ra lít bằng cách nhân với 1000.
+
 ## Ví dụ
 **Ví dụ 1.** Một hộp dài 24 cm, rộng 15 cm và cao 10 cm. Tính diện tích giấy vừa đủ quấn bốn mặt bên, bỏ qua mép dán.
 
@@ -39,6 +43,17 @@ Nếu đáy có chiều dài $a$, chiều rộng $b$ và chiều cao hình hộp
 
 - Thể tích ban đầu là $5^3=125$ cm³.
 - Cạnh mới dài 10 cm, thể tích là $10^3=1000$ cm³. Tỉ số $1000:125=8$, vì cả ba kích thước đều gấp đôi.
+
+**Ví dụ 3.** Hộp dài 24 cm, rộng 15 cm, cao 10 cm (như ví dụ 1). Tính diện tích toàn phần.
+
+- Diện tích xung quanh là 780 cm².
+- Diện tích một đáy là $24\cdot15=360$ cm², hai đáy là 720 cm².
+- Diện tích toàn phần là $780+720=1500$ cm².
+
+**Ví dụ 4.** Bể nước dạng hộp chữ nhật bên trong dài 1,2 m, rộng 0,5 m, cao 0,6 m. Bể chứa tối đa bao nhiêu lít?
+
+- Thể tích là $1{,}2\cdot0{,}5\cdot0{,}6=0{,}36$ m³.
+- Đổi sang lít: $0{,}36\cdot1000=360$ lít.
 
 ## Dễ nhầm
 - Diện tích xung quanh chỉ tính bốn mặt bên. Nếu phủ kín hộp cần cộng thêm hai đáy.
@@ -82,3 +97,18 @@ D. 4 cm
 Đáp án: A
 Giải thích: $3^3=27$.
 
+5. Hộp chữ nhật dài 8 cm, rộng 3 cm, cao 5 cm. Diện tích toàn phần là bao nhiêu?
+A. 120 cm²
+B. 158 cm²
+C. 79 cm²
+D. 110 cm²
+Đáp án: B
+Giải thích: $2(8\cdot3+8\cdot5+3\cdot5)=2(24+40+15)=158$ cm².
+
+6. Bể chứa dạng hộp chữ nhật bên trong dài 1 m, rộng 0,5 m, cao 0,8 m. Bể chứa tối đa bao nhiêu lít?
+A. 40 lít
+B. 4 000 lít
+C. 400 lít
+D. 4 lít
+Đáp án: C
+Giải thích: $1\cdot0{,}5\cdot0{,}8=0{,}4$ m³ $=400$ lít.

@@ -26,6 +26,10 @@ Một hình chữ nhật có chiều rộng $x$ và chiều dài $x+3$ có thể
 
 Phép nhân đa thức có tính giao hoán, kết hợp và phân phối đối với phép cộng. Em có thể đổi thứ tự hai thừa số để thuận tiện khi viết.
 
+**Nhân hai đa thức nhiều hạng tử.** Với $(a+b)(c+d+e)$ có $2\cdot3=6$ tích. Em có thể nhân theo cột hoặc theo hàng, nhưng phải thu gọn sau khi có đủ các tích.
+
+**Bình phương của một tổng, một hiệu.** $(a+b)^2=a^2+2ab+b^2$ và $(a-b)^2=a^2-2ab+b^2$. Nhớ hạng tử giữa là gấp đôi tích hai số.
+
 ## Ví dụ
 **Ví dụ 1.** Tính $-2x(3x^2-x+4)$.
 
@@ -37,6 +41,17 @@ Phép nhân đa thức có tính giao hoán, kết hợp và phân phối đối
 - Tách tích thành $x(x+2)+4(x+2)$.
 - Khai triển được $x^2+2x+4x+8=x^2+6x+8$.
 - Thử với $x=3$. Tính theo kích thước được $7\cdot5=35$, theo đa thức được $9+18+8=35$.
+
+**Ví dụ 3.** Tính $(2x-1)(x^2+3x-2)$.
+
+- Nhân $2x$ với từng hạng tử: $2x^3+6x^2-4x$.
+- Nhân $-1$ với từng hạng tử: $-x^2-3x+2$.
+- Cộng lại: $2x^3+5x^2-7x+2$. Thử $x=1$, vế đầu $1\cdot2=2$ và vế sau $2+5-7+2=2$.
+
+**Ví dụ 4.** Tính $(x+3)^2$ và $(2x-1)^2$.
+
+- $(x+3)^2=x^2+6x+9$.
+- $(2x-1)^2=4x^2-4x+1$.
 
 ## Dễ nhầm
 - $(x+2)^2$ là $(x+2)(x+2)$ nên có cả hai tích $2x$. Kết quả là $x^2+4x+4$.
@@ -80,3 +95,18 @@ D. $x^2+6x+9$
 Đáp án: A
 Giải thích: $3x$ và $-3x$ triệt tiêu, còn $x^2-9$.
 
+5. $(2x-1)(x+4)$ bằng bao nhiêu?
+A. $2x^2+7x-4$
+B. $2x^2+9x-4$
+C. $2x^2-7x-4$
+D. $2x^2+7x+4$
+Đáp án: A
+Giải thích: $2x^2+8x-x-4=2x^2+7x-4$.
+
+6. Hệ số của $x^2$ trong tích đã thu gọn $(x^2+2x)(3x-1)$ bằng bao nhiêu?
+A. 6
+B. 5
+C. $-1$
+D. 3
+Đáp án: B
+Giải thích: Tích bằng $3x^3-x^2+6x^2-2x=3x^3+5x^2-2x$.

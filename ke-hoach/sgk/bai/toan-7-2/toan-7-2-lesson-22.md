@@ -23,6 +23,10 @@ Khi $y=ax$ với $a$ là hằng số khác 0, ta nói $y$ **tỉ lệ thuận** 
 - Nếu $x$ gấp lên một số lần thì giá trị tương ứng của $y$ cũng gấp lên bấy nhiêu lần. Với các giá trị khác 0, $\frac{y_1}{y_2}=\frac{x_1}{x_2}$.
 - Hệ số có thể âm. Chẳng hạn $y=-3x$ vẫn là công thức tỉ lệ thuận.
 
+**Bài toán chia tỉ lệ thuận.** Nếu các phần $x,y$ tỉ lệ thuận với $a,b$ thì $\frac xa=\frac yb=\frac{x+y}{a+b}$. Ví dụ chia tiền lãi theo số vốn góp.
+
+**Bảng giá trị.** Hai đại lượng tỉ lệ thuận khi thương $\frac yx$ ở mọi cột đều bằng nhau. Nếu một cột cho thương khác, hai đại lượng không tỉ lệ thuận.
+
 ## Ví dụ
 **Ví dụ 1.** Biết $y$ tỉ lệ thuận với $x$ và khi $x=4$ thì $y=-10$. Tìm $y$ khi $x=6$.
 
@@ -33,6 +37,16 @@ Khi $y=ax$ với $a$ là hằng số khác 0, ta nói $y$ **tỉ lệ thuận** 
 
 - Một túi cần $4{,}5:6=0{,}75$ m vải. Đây là hệ số tỉ lệ của lượng vải theo số túi.
 - Với 14 túi, cần $0{,}75\cdot14=10{,}5$ m vải.
+
+**Ví dụ 3.** Hai bạn góp vốn 2 triệu đồng và 3 triệu đồng. Tiền lãi 180 nghìn đồng chia tỉ lệ thuận với vốn. Tính phần của mỗi bạn.
+
+- Tổng vốn là 5 triệu, nên mỗi triệu được $180:5=36$ nghìn đồng.
+- Phần của hai bạn là $2\cdot36=72$ nghìn và $3\cdot36=108$ nghìn đồng.
+
+**Ví dụ 4.** Xe chạy với vận tốc không đổi 45 km/h. Quãng đường $s$ tỉ lệ thuận với thời gian $t$ theo công thức $s=45t$. Tính $s$ khi $t=2{,}5$ giờ và tính $t$ khi $s=90$ km.
+
+- Với $t=2{,}5$: $s=45\cdot2{,}5=112{,}5$ km.
+- Với $s=90$: $t=90:45=2$ giờ.
 
 ## Dễ nhầm
 - Hai đại lượng cùng tăng chưa chắc tỉ lệ thuận. Với $y=2x+3$, khi $x$ tăng từ 1 lên 2 thì $y$ tăng từ 5 lên 7, không gấp đôi.
@@ -76,3 +90,18 @@ D. 12
 Đáp án: C
 Giải thích: $y=4\cdot0=0$.
 
+5. Hai bạn góp vốn 1 triệu và 3 triệu đồng, lãi 120 nghìn đồng chia theo tỉ lệ thuận. Bạn góp 3 triệu nhận bao nhiêu?
+A. 30 nghìn đồng
+B. 40 nghìn đồng
+C. 90 nghìn đồng
+D. 60 nghìn đồng
+Đáp án: C
+Giải thích: Mỗi triệu được $120:4=30$ nghìn, nên bạn góp 3 triệu nhận $3\cdot30=90$ nghìn đồng.
+
+6. Xe chạy với vận tốc 45 km/h, quãng đường $s=45t$. Đi quãng đường 135 km hết bao nhiêu giờ?
+A. 2 giờ
+B. 3 giờ
+C. 4 giờ
+D. 6 giờ
+Đáp án: B
+Giải thích: $t=135:45=3$ giờ.

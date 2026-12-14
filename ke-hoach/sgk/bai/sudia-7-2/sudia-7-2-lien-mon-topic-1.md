@@ -28,11 +28,34 @@ Từ nhu cầu mua hương liệu, người châu Âu tìm đường biển sang
 - Tiêu biểu: B. Đi-a-xơ đến mũi Hảo Vọng; Va-xcô đơ Ga-ma đến Ấn Độ; C. Cô-lôm-bô đến vùng Ca-ri-bê; Ma-gien-lăng và En-ca-nô vòng quanh Trái Đất.
 - Ý nghĩa: mở rộng hiểu biết địa lí, giao lưu thương mại, khẳng định Trái Đất hình cầu. Hệ quả tiêu cực: xâm chiếm thuộc địa, cướp bóc tài nguyên.
 
+**Hành trình của Cô-lôm-bô (1492 – 1504)**
+- Ông đi bốn chuyến từ Tây Ban Nha sang châu Mỹ (chuyến thứ tư xuất phát năm 1502). Chuyến đầu năm 1492: ba tàu vượt Đại Tây Dương về phía tây, hơn hai tháng sau đến quần đảo Ba-ha-ma. Các chuyến sau ông đến Cu-ba, Ha-i-ti, bờ biển Nam Mỹ và Trung Mỹ.
+- Khó khăn: hành trình dài, thuỷ thủ sợ hãi và mệt mỏi, thiếu lương thực. Kết quả: ông tìm ra vùng đất mới nhưng đến cuối đời vẫn tin đó là châu Á.
+
+**Hành trình của Ma-gien-lăng (1519 – 1522)**
+- Năm 1519 đoàn năm tàu rời Tây Ban Nha, vượt Đại Tây Dương, đi dọc bờ Nam Mỹ, qua eo biển ở cực Nam (sau mang tên ông) để vào Thái Bình Dương.
+- Khó khăn: bão, thiếu nước ngọt và lương thực, bệnh tật, có người nổi loạn. Năm 1521 Ma-gien-lăng chết ở Phi-líp-pin. Năm 1522 chỉ còn một tàu do En-ca-nô chỉ huy về tới Tây Ban Nha, hoàn thành chuyến đi vòng quanh Trái Đất.
+
+**Tác động của đại phát kiến địa lí**
+- Kinh tế: đường biển thay đường bộ, hình thành thương mại giữa các châu lục; vàng bạc từ châu Mỹ chảy về châu Âu; trung tâm buôn bán chuyển dần từ Địa Trung Hải sang Đại Tây Dương. Thương nhân tích luỹ vốn, thúc đẩy chủ nghĩa tư bản ra đời.
+- Chính trị: Tây Ban Nha, Bồ Đào Nha rồi Hà Lan, Anh, Pháp lập thuộc địa; năm 1494 Bồ Đào Nha và Tây Ban Nha kí hiệp ước chia phạm vi chiếm đất ngoài châu Âu.
+- Văn hoá: mở rộng hiểu biết về Trái Đất, bản đồ; giao lưu văn hoá, cây trồng. Tiêu cực: thổ dân bị giết, nạn buôn bán nô lệ.
+
 ## Ví dụ
 **Ví dụ 1.** Đoàn của Ma-gien-lăng đi sang phía tây, vượt Đại Tây Dương, qua eo biển Nam Mĩ, tiến vào Thái Bình Dương.
 Bước 1. Xác định hướng đi trên lược đồ.
 Bước 2. Nối các đại dương, châu lục mà đoàn đã qua.
 Bước 3. Rút ra ý nghĩa: mở rộng hiểu biết địa lí, chứng minh Trái Đất hình cầu.
+
+**Ví dụ 2.** Vì sao chuyến đi của Ma-gien-lăng chứng minh Trái Đất hình cầu?
+Bước 1. Đoàn đi liên tục về phía tây, không quay đầu.
+Bước 2. Cuối cùng trở về đúng nơi xuất phát là Tây Ban Nha.
+Bước 3. Điều đó chỉ xảy ra khi Trái Đất có dạng hình cầu.
+
+**Ví dụ 3.** Phân tích tác động kinh tế của đại phát kiến.
+Bước 1. Có đường biển mới, hàng hoá từ nhiều châu lục đến châu Âu.
+Bước 2. Thương nhân kiếm lời, tích luỹ vốn, mở xưởng, công ty.
+Bước 3. Kết luận: tạo điều kiện cho chủ nghĩa tư bản ra đời.
 
 ## Dễ nhầm
 - Cô-lôm-bô không đến Ấn Độ ngay; ông tới vùng Ca-ri-bê và tưởng đó là Ấn Độ.
@@ -75,3 +98,19 @@ C. Tìm ra con đường thương mại mới.
 D. Dẫn tới cướp bóc, xâm chiếm thuộc địa.
 Đáp án: D
 Giải thích: Các cuộc phát kiến mở rộng hiểu biết nhưng cũng gắn với xâm chiếm thuộc địa và cướp bóc tài nguyên.
+
+5. Ma-gien-lăng chết ở đâu trong chuyến đi vòng quanh Trái Đất?
+A. Ở Tây Ban Nha
+B. Ở Ấn Độ
+C. Ở Phi-líp-pin
+D. Ở Ca-ri-bê
+Đáp án: C
+Giải thích: Ma-gien-lăng chết năm 1521 ở Phi-líp-pin; En-ca-nô đưa tàu về Tây Ban Nha năm 1522.
+
+6. Tác động kinh tế quan trọng của đại phát kiến địa lí là gì?
+A. Thương mại giữa các châu lục phát triển, thúc đẩy chủ nghĩa tư bản ra đời.
+B. Làm chấm dứt buôn bán đường biển.
+C. Làm nông nghiệp châu Âu không còn quan trọng.
+D. Làm châu Âu mất hết vàng bạc.
+Đáp án: A
+Giải thích: Đường biển mới mở rộng thị trường, giúp tích luỹ vốn và thúc đẩy chủ nghĩa tư bản.

@@ -55,6 +55,42 @@ So sánh: "It will have ten rooms" nghĩa là người nói tin chắc. "It migh
 
 **Tỏ ra ngạc nhiên:** "My house will fly." "Wow! Really? That's amazing!"
 
+**Từ vựng chủ đề mở rộng**
+- **smart home** /smɑːt həʊm/ (n): ngôi nhà thông minh
+- **solar panel** /ˈsəʊlə ˈpænl/ (n): tấm pin mặt trời
+- **hi-tech** /ˌhaɪ ˈtek/ (adj): công nghệ cao
+- **wireless** /ˈwaɪələs/ (adj): không dây
+- **dishwasher** /ˈdɪʃwɒʃə/ (n): máy rửa bát
+- **fridge** /frɪdʒ/ (n): tủ lạnh
+- **villa** /ˈvɪlə/ (n): biệt thự
+- **space** /speɪs/ (n): không gian; vũ trụ
+- **control** /kənˈtrəʊl/ (v): điều khiển
+- **electricity** /ɪˌlekˈtrɪsəti/ (n): điện
+
+**Ngữ pháp: will, won't và might**
+- will/won't + động từ gốc, dùng cho dự đoán chắc chắn. Might + động từ gốc, dùng khi chưa chắc. Câu hỏi: Will + chủ ngữ + động từ gốc?
+- Đúng: My house will use solar energy. It might be on the moon. Will robots clean the house?
+- Sai: My house will uses solar energy. / It might to be big. (sau will, might không dùng to hay thêm s).
+
+**Conversation** (luyện nói theo cặp)
+A: What will your house be like in the future?
+B: It will be very hi-tech. It will have a smart fridge.
+A: Will it use solar energy?
+B: Yes, it will. It will have solar panels on the roof.
+A: Will you live on the Earth?
+B: I'm not sure. I might live in space.
+A: Wow! Really? That's amazing!
+B: And my robot will cook dinner for me.
+Tự nói: nói ngôi nhà tương lai của em sẽ có hai thiết bị gì; nói một điều có thể xảy ra bằng might.
+
+**Reading**
+In the future, houses will be very different. My dream house will be a smart home. It will have a wireless system, so I will control the lights and the door with my phone. There will be solar panels on the roof, and the house will use clean energy. A robot will clean the rooms and wash the dishes, but it won't cook for me because I love cooking. I might have a garden on the roof. I think life in a smart home will be easier, and it will help to protect our environment.
+Từ khó: wireless (không dây), control (điều khiển), clean energy (năng lượng sạch), environment (môi trường).
+
+**Writing**
+Khung 5 câu: (1) In the future, my house will be ... (2) It will have ... (3) A robot will ... (4) It won't ... (5) I might ...
+Mẫu: In the future, my house will be a smart home. It will have solar panels and a big garden. A robot will clean the floor. It won't make a lot of noise. I might build a house near the sea.
+
 ## Ví dụ
 **Ví dụ 1.** Choose will or might: "I'm not sure, but people ...... live on the Moon in 2100."
 Bước 1. "I'm not sure" cho biết người nói chưa chắc.
@@ -105,3 +141,19 @@ C. I might go there by bus.
 D. Thank you. The same to you!
 Đáp án: A
 Giải thích: "Wow!" và "Really?" là cách tỏ ra ngạc nhiên. Các câu còn lại không hợp với tình huống.
+
+5. According to the reading, how will the writer control the lights?
+A. With a robot.
+B. With a remote on the wall.
+C. With a phone.
+D. With a voice from the roof.
+Đáp án: C
+Giải thích: Bài đọc nói: I will control the lights and the door with my phone.
+
+6. Choose the correct sentence.
+A. The robot will cooks dinner.
+B. The robot will cook dinner.
+C. The robot will to cook dinner.
+D. The robot might cooks dinner.
+Đáp án: B
+Giải thích: Sau will là động từ gốc, không thêm s hay to. Câu D sai vì sau might cũng dùng động từ gốc.

@@ -32,6 +32,14 @@ Có lần cả nhà bàn chuyện lớn, em muốn góp ý nhưng người lớn
 
 **Ý nghĩa.** Lòng yêu nước không chờ tuổi. Nhan đề nhắc tới lá cờ về sau của Quốc Toản, thêu sáu chữ "Phá cường địch, báo hoàng ân", nghĩa là phá giặc mạnh, đền ơn vua.
 
+**Nhan đề và cách đặt nhan đề**
+- Nhan đề là tên của văn bản. Nó cho người đọc biết trước nội dung, đề tài hoặc chủ đề và tạo sự tò mò.
+- Một nhan đề tốt thường: ngắn gọn; sát nội dung; gợi được ý chính hoặc hình ảnh đặc sắc; không trùng lặp nhàm chán.
+- Có nhiều cách đặt: nêu thẳng đề tài (*Bài học đầu tiên*); lấy tên nhân vật hoặc sự vật trung tâm; lấy một chi tiết giàu ý nghĩa; lấy câu có ý khái quát.
+- Cách nhận biết nhan đề hay: đọc xong văn bản, em thấy nhan đề không chỉ là tên gọi mà còn mang thêm ý nghĩa.
+- Với truyện này, nhan đề lấy hình ảnh lá cờ, một chi tiết gắn với ý chí đánh giặc của nhân vật, nên vừa gợi tò mò vừa nhấn mạnh chủ đề lòng yêu nước.
+- Khi tự đặt nhan đề cho bài viết: xác định ý chính, chọn từ khoá, thử hai ba phương án rồi chọn cái ngắn và gợi nhất.
+
 ## Ví dụ
 **Ví dụ 1.** Phân tích chi tiết bóp nát quả cam.
 Bước 1. Hoàn cảnh: vừa được vua ban cam nhưng không được bàn việc nước.
@@ -42,6 +50,13 @@ Bước 3. Ý nghĩa: chi tiết nhỏ cho thấy lòng căm giặc và khát kh
 Bước 1. Sự kiện có thật: cuộc họp ở Bình Than.
 Bước 2. Nhân vật có thật: vua Trần, Trần Quốc Toản.
 Bước 3. Phần tưởng tượng: lời thoại, ý nghĩ của Quốc Toản trên bến.
+
+**Ví dụ 3.** Đặt nhan đề cho đoạn tự đặt: "Sáng nào bà cũng dậy sớm quét sân, nhóm bếp rồi gọi cả nhà dậy. Hôm nay mưa to, bà vẫn ra sân, che nón và quét những chiếc lá đã ướt."
+Bước 1. Ý chính: sự chăm chỉ, thói quen bền bỉ của bà.
+Bước 2. Từ khoá: bà, buổi sáng, quét sân.
+Bước 3. Phương án: "Bà và buổi sáng" (gọn, gợi), "Tiếng chổi của bà" (có chi tiết riêng, gợi hơn). Chọn phương án thứ hai.
+
+**Ví dụ 4.** Phát hiện nhan đề chưa tốt: bài tả cảnh mùa thu ở làng mà đặt nhan đề "Một bài văn". Nhan đề này quá chung, không nói được đề tài. Sửa: "Thu ở làng em".
 
 ## Dễ nhầm
 - Cho rằng Quốc Toản bóp nát quả cam vì ghét vua. Chàng ấm ức vì chưa được đánh giặc và căm quân xâm lược.
@@ -84,3 +99,19 @@ C. Những ý nghĩ của Quốc Toản khi đứng trên bến
 D. Việc vua Trần họp các vương hầu
 Đáp án: C
 Giải thích: Sử ghi sự kiện và con người, không ghi từng ý nghĩ trong đầu nhân vật. Phần đó do nhà văn hư cấu.
+
+5. Nhan đề nào dưới đây hợp với truyện kể về một thiếu niên quyết đi đánh giặc dù bị coi là nhỏ tuổi?
+A. Một ngày ở bến sông
+B. Chiếc áo mới của em
+C. Lá cờ thêu sáu chữ vàng
+D. Mùa gặt đã về
+Đáp án: C
+Giải thích: Nhan đề này gắn với nhân vật và ý chí đánh giặc của chàng, sát nội dung. Các phương án còn lại không liên quan.
+
+6. Cách đặt nhan đề nào đúng yêu cầu ngắn gọn, sát nội dung và gợi hình ảnh?
+A. Những điều mà tôi muốn viết về bà của tôi trong ngày mưa to
+B. Tiếng chổi của bà
+C. Văn bản số 1
+D. Bài viết về bà
+Đáp án: B
+Giải thích: Phương án B ngắn, có hình ảnh cụ thể gợi người đọc muốn biết thêm. A quá dài, C và D quá chung.

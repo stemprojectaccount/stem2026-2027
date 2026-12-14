@@ -26,10 +26,26 @@ Với hợp chất hai nguyên tố $A_xB_y$, gọi hoá trị tương ứng là
 
 Muốn tính phần trăm khối lượng của một nguyên tố, lấy tổng khối lượng của các nguyên tử thuộc nguyên tố đó trong một phân tử chia cho khối lượng phân tử rồi nhân với 100%.
 
+**Xác định công thức hợp chất từ phần trăm nguyên tố**
+Giả sử hợp chất có công thức $A_xB_y$, khối lượng nguyên tử của A và B là $a$ và $b$ amu, phần trăm khối lượng là $\%A$ và $\%B$.
+- **Khi chưa biết khối lượng phân tử:** lập tỉ lệ $x:y=\frac{\%A}{a}:\frac{\%B}{b}$, rồi chia cho số nhỏ nhất và đưa về số nguyên nhỏ nhất. Nếu có tỉ lệ như 1 : 1,5 thì nhân đôi thành 2 : 3.
+- **Khi biết khối lượng phân tử $M$:** số nguyên tử A là $x=\frac{\%A\times M}{100\times a}$, số nguyên tử B là $y=\frac{\%B\times M}{100\times b}$. Kết quả phải là số nguyên (làm tròn nếu chỉ lệch rất nhỏ do làm tròn số).
+- Kiểm tra lại: tổng phần trăm bằng 100%, và khối lượng phân tử tính lại từ công thức phải khớp với $M$.
+
 ## Ví dụ
 **Ví dụ 1.** Lập công thức hợp chất của Al hoá trị III và O hoá trị II. Bước 1. Đặt công thức $Al_xO_y$, suy ra $3x=2y$. Bước 2. Chọn $x=2$, $y=3$. Hai tích đều bằng 6 nên công thức là $Al_2O_3$.
 
 **Ví dụ 2.** Trong $CO_2$, C có hoá trị nào và chiếm bao nhiêu phần trăm khối lượng? Lấy C bằng 12 amu, O bằng 16 amu. Bước 1. Một C liên kết với hai O hoá trị II nên C có hoá trị IV. Bước 2. Khối lượng phân tử bằng $12+2\times16=44$ amu. Phần của C bằng $12:44\times100\%\approx27{,}3\%$.
+
+**Ví dụ 3.** Một chất khí gồm 82,35% N và 17,65% H, khối lượng phân tử bằng 17 amu. Tìm công thức (N bằng 14, H bằng 1).
+Bước 1. Số nguyên tử N: $x=\frac{82{,}35\times17}{100\times14}\approx1$.
+Bước 2. Số nguyên tử H: $y=\frac{17{,}65\times17}{100\times1}\approx3$.
+Bước 3. Công thức là $NH_3$. Kiểm tra: $14+3=17$ amu.
+
+**Ví dụ 4.** Một oxide của sắt có 70% Fe và 30% O. Tìm công thức (Fe bằng 56, O bằng 16).
+Bước 1. Tỉ lệ $x:y=\frac{70}{56}:\frac{30}{16}=1{,}25:1{,}875$.
+Bước 2. Chia cho 0,625 được $2:3$.
+Bước 3. Công thức là $Fe_2O_3$. Kiểm tra: $2\times56+3\times16=160$ amu, Fe chiếm $\frac{112}{160}=70\%$.
 
 ## Dễ nhầm
 - Chỉ số thuộc kí hiệu ngay trước nó. Trong $CO_2$, số 2 chỉ áp dụng cho O.
@@ -72,3 +88,19 @@ C. 50%
 D. 33,3%
 Đáp án: B
 Giải thích: Khối lượng phân tử là 18 amu. Lấy 16 chia 18 rồi nhân 100% được khoảng 88,9%.
+
+5. Một hợp chất có 75% C và 25% H về khối lượng, khối lượng phân tử bằng 16 amu. Công thức là gì (C bằng 12, H bằng 1)?
+A. $C_2H_6$
+B. $CH_4$
+C. $C_2H_2$
+D. $CH_2$
+Đáp án: B
+Giải thích: Số C: $75\times16:(100\times12)=1$. Số H: $25\times16:100=4$. Vậy là $CH_4$.
+
+6. Một oxide của lưu huỳnh có 40% S và 60% O về khối lượng (S bằng 32, O bằng 16). Công thức đơn giản nhất là gì?
+A. $SO$
+B. $SO_2$
+C. $SO_3$
+D. $S_2O_3$
+Đáp án: C
+Giải thích: Tỉ lệ $x:y=\frac{40}{32}:\frac{60}{16}=1{,}25:3{,}75=1:3$. Công thức là $SO_3$.

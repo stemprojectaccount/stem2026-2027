@@ -41,6 +41,43 @@ Hôm nay em đi chợ cùng mẹ, em thấy rất nhiều thứ để ăn và u�
 
 **Phát âm:** âm /ə/ trong các từ như banana, vegetable, water.
 
+**Từ vựng chủ đề mở rộng**
+- **ingredient** /ɪnˈɡriːdiənt/ (n): nguyên liệu
+- **recipe** /ˈresəpi/ (n): công thức nấu ăn
+- **slice** /slaɪs/ (n, v): lát; cắt lát
+- **fry** /fraɪ/ (v): rán, chiên
+- **boil** /bɔɪl/ (v): luộc, đun sôi
+- **delicious** /dɪˈlɪʃəs/ (adj): ngon
+- **fresh** /freʃ/ (adj): tươi
+- **noodles** /ˈnuːdlz/ (n): mì, bún
+- **sauce** /sɔːs/ (n): nước sốt, nước chấm
+- **snack** /snæk/ (n): đồ ăn nhẹ
+
+**Ngữ pháp: lượng từ a few, a little, how much/how many**
+- a few + danh từ đếm được số nhiều (a few eggs). a little + danh từ không đếm được (a little sugar). Few, little (không có a) mang nghĩa gần như không có.
+- How many + danh từ đếm được số nhiều? How much + danh từ không đếm được?
+- Đúng: We need a few tomatoes and a little oil. How much rice do you want?
+- Sai: a few milk / a little eggs / How many milk?
+
+**Conversation** (luyện nói theo cặp)
+A: Let's make some fried noodles for lunch.
+B: Good idea! What do we need?
+A: We need a few eggs and some vegetables.
+B: How many eggs do we need?
+A: Two eggs are enough. And a little oil.
+B: How much sauce should I add?
+A: Only a little. Too much sauce is not good.
+B: OK. It smells delicious!
+Tự nói: kể ba nguyên liệu để nấu một món em thích và nói số lượng của chúng.
+
+**Reading**
+My grandmother makes the best spring rolls in our family. She uses fresh vegetables, a few shrimps and a little pork. First, she cuts the vegetables into thin slices. Then she puts the ingredients on a thin sheet of rice paper and rolls it carefully. Finally, she fries the rolls in hot oil until they are golden. We eat them with rice noodles, fresh herbs and a sweet and sour sauce. My cousins and I always ask for more. She says healthy food does not need many things, but it needs time and love. I hope I can cook like her one day.
+Từ khó: shrimp (con tôm), rice paper (bánh tráng), golden (vàng giòn), herbs (rau thơm).
+
+**Writing**
+Khung 5 câu: (1) My favourite dish is ... (2) It needs ... (nguyên liệu với a few/a little). (3) First, ... Then, ... (4) We eat it with ... (5) It tastes ...
+Mẫu: My favourite dish is fried rice. It needs a little oil, a few eggs and some vegetables. First, I fry the eggs. Then I add the rice. We eat it with soup. It tastes delicious.
+
 ## Ví dụ
 **Ví dụ 1.** Chọn some hoặc any.
 Bước 1. Xác định câu khẳng định hay phủ định. Câu "I have ... apples" là khẳng định.
@@ -93,3 +130,19 @@ C. I would like many water.
 D. I would like a water.
 Đáp án: A
 Giải thích: Câu mời hoặc đề nghị dùng some. water không đếm được nên không dùng many hay a.
+
+5. According to the reading, what does the grandmother do last?
+A. She cuts the vegetables.
+B. She fries the rolls in hot oil.
+C. She puts the ingredients on rice paper.
+D. She makes the sauce.
+Đáp án: B
+Giải thích: Bài đọc nói: Finally, she fries the rolls in hot oil. Cắt rau và cuốn bánh là các bước trước.
+
+6. Choose the correct sentence.
+A. We need a few milk.
+B. How many oil do you need?
+C. I need a little eggs.
+D. We need a few eggs and a little oil.
+Đáp án: D
+Giải thích: A few đi với danh từ đếm được số nhiều (eggs), a little đi với danh từ không đếm được (oil). Các câu khác sai loại danh từ.

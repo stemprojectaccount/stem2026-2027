@@ -56,6 +56,42 @@ Nếu lên giọng ở cuối, người nghe tưởng em đang hỏi.
 
 **Đồng ý và không đồng ý:** "I think robots are useful." "I agree with you." hoặc "I don't agree." "I don't think so."
 
+**Từ vựng chủ đề mở rộng**
+- **helper** /ˈhelpə/ (n): người giúp đỡ
+- **repair** /rɪˈpeə/ (v): sửa chữa
+- **program** /ˈprəʊɡræm/ (v): lập trình
+- **battery** /ˈbætəri/ (n): pin
+- **dangerous** /ˈdeɪndʒərəs/ (adj): nguy hiểm
+- **heavy** /ˈhevi/ (adj): nặng
+- **safe** /seɪf/ (adj): an toàn
+- **invent** /ɪnˈvent/ (v): phát minh
+- **machine** /məˈʃiːn/ (n): máy móc
+- **lift** /lɪft/ (v): nhấc lên
+
+**Ngữ pháp: so sánh nhất**
+- Tính từ ngắn: the + adj + -est (the tallest, the biggest, the happiest). Tính từ dài: the most + adj (the most useful). Bất quy tắc: the best, the worst.
+- Đúng: This is the strongest robot in our class. It is the most helpful machine at home.
+- Sai: the most strong / the more useful / the most easiest.
+
+**Conversation** (luyện nói theo cặp)
+A: What is the best robot in the picture?
+B: I think the red robot is the best.
+A: Why do you think so?
+B: It is the strongest. It can lift heavy boxes.
+A: And the blue one?
+B: It is the smallest, but it is the most helpful at home.
+A: I agree with you. It can clean the floor.
+B: I don't agree. I think the cooking robot is the most useful.
+Tự nói: nói em nghĩ loại robot nào hữu ích nhất và vì sao; đồng ý hoặc không đồng ý với ý kiến của bạn.
+
+**Reading**
+My uncle works in a factory where robots are the most important workers. They are the strongest members of the team because they can lift very heavy boxes all day. They never feel tired, but they need batteries and a good program. When something is dangerous, a robot does it first, so people are safer. Last month, my uncle showed me the newest robot. It is smaller than the others, but it is the most clever. It can repair other machines. I think robots are great helpers, and I hope to invent a useful robot when I grow up.
+Từ khó: factory (nhà máy), tired (mệt), program (chương trình điều khiển), repair (sửa chữa).
+
+**Writing**
+Khung 5 câu: (1) I think ... is the most useful robot. (2) It can ... (3) It is the ...est/most ... (4) It helps people to ... (5) I agree/don't agree because ...
+Mẫu: I think a cleaning robot is the most useful robot. It can clean the floor and wash the dishes. It is the best helper at home. It helps people to save time. I agree with this idea because my mother is always busy.
+
 ## Ví dụ
 **Ví dụ 1.** Robot A weighs 40 kg, robot B weighs 25 kg, robot C weighs 60 kg. Compare them.
 Bước 1. Có ba robot nên dùng so sánh nhất.
@@ -107,3 +143,19 @@ C. I don't think so. People will still cook.
 D. I think so, too. They are useful.
 Đáp án: C
 Giải thích: "I don't think so" là cách nói không đồng ý, sau đó người nói nêu lí do.
+
+5. According to the reading, which robot is the most clever?
+A. The strongest robot.
+B. The robot in the factory.
+C. The oldest robot.
+D. The newest and smallest robot.
+Đáp án: D
+Giải thích: Bài đọc nói robot mới nhất nhỏ hơn các robot khác nhưng là the most clever.
+
+6. Which sentence is correct?
+A. This is the most strong robot.
+B. This is the strongest robot.
+C. This is the more strong robot.
+D. This is the strongest of robot.
+Đáp án: B
+Giải thích: Strong là tính từ ngắn nên so sánh nhất là the strongest. Không dùng the most strong.

@@ -39,6 +39,14 @@ Em vừa đọc xong một cuốn truyện hay. Bạn hỏi: "Truyện nói gì 
 
 **Sau khi nói.** Nghe câu hỏi, cảm ơn, trả lời đúng ý. Nếu chưa biết, em nói thật và hẹn tìm hiểu thêm. Người nghe thì ghi lại điều thú vị, hỏi điều chưa rõ, góp ý lịch sự.
 
+**Nghe và tóm tắt bài thuyết trình của người khác**
+- Trước khi nghe: biết đề tài, mục đích và chuẩn bị giấy bút.
+- Khi nghe, ghi từ khoá, không chép từng câu. Dùng cách ghi: gạch đầu dòng; mũi tên (→) cho nguyên nhân, kết quả; chữ viết tắt riêng; dấu ? bên cạnh chỗ chưa rõ.
+- Chú ý: ý lớn mở đầu, các ý chính ở thân bài, thông tin quan trọng người nói nhấn mạnh (nhắc lại, nói chậm, đưa lên slide), kết luận.
+- Phân biệt thông tin và ý kiến của người nói. Thông tin là điều có thể kiểm chứng; ý kiến là đánh giá riêng.
+- Sau khi nghe, tóm tắt theo ba bước: (1) viết lại đề tài và mục đích; (2) gom các từ khoá thành 3–5 ý chính; (3) viết 3–5 câu bằng lời của mình, giữ đúng ý người nói.
+- Nếu cần hỏi lại, chờ lúc kết thúc, hỏi ngắn và lịch sự.
+
 ## Ví dụ
 **Ví dụ 1.** Mở đầu mẫu: Chào các bạn. Nếu một ngày đất nước có giặc mà ai cũng bảo bạn còn nhỏ, bạn sẽ làm gì? Cậu thiếu niên trong cuốn sách mình cầm trên tay đã có câu trả lời. Đó là *Lá cờ thêu sáu chữ vàng* của nhà văn Nguyễn Huy Tưởng.
 
@@ -51,6 +59,15 @@ Bước 3. Dừng trước đoạn kết và đặt một câu hỏi gợi tò m
 - Đã nêu đủ tên sách, tác giả, thời kì chưa?
 - Có ít nhất một lí do cụ thể vì sao nên đọc chưa?
 - Bài nói có vượt quá thời gian không?
+
+**Ví dụ 3.** Một bạn thuyết trình về việc đọc sách mỗi ngày. Bản ghi chép của em:
+- Đề tài: thói quen đọc sách.
+- Ý 1: đọc 15 phút/ngày → vốn từ tăng.
+- Ý 2: chọn sách hợp sở thích → dễ duy trì.
+- Ý 3: ghi lại điều thú vị → nhớ lâu.
+Tóm tắt: Bạn thuyết trình cho rằng nên đọc sách đều mỗi ngày, dù chỉ ít phút. Nên chọn sách hợp sở thích và ghi lại điều thú vị để nhớ lâu.
+
+**Ví dụ 4.** Sửa ghi chép chưa tốt: chép nguyên cả câu dài, bỏ sót ý ở cuối. Cách sửa: chỉ ghi từ khoá, đánh số ý và dành chỗ trống ghi thêm điều người nói nhấn mạnh.
 
 ## Dễ nhầm
 - Kể lại toàn bộ truyện, kể cả kết thúc. Giới thiệu là gợi để người nghe muốn đọc.
@@ -93,3 +110,19 @@ C. Vì đề cương không cần chuẩn bị trước
 D. Vì em sẽ nói tự nhiên và nhìn được người nghe
 Đáp án: D
 Giải thích: Cầm bài viết sẵn dễ sa vào đọc. Đề cương chỉ nhắc ý nên em giao tiếp tốt hơn.
+
+5. Khi nghe thuyết trình, cách ghi chép nào hiệu quả hơn cả?
+A. Chép nguyên văn từng câu của người nói
+B. Ghi từ khoá, đánh số ý chính, dùng mũi tên cho quan hệ nguyên nhân – kết quả
+C. Không ghi gì để tập trung nhìn người nói
+D. Chỉ ghi tên người thuyết trình
+Đáp án: B
+Giải thích: Ghi từ khoá và ý chính vừa kịp tốc độ nói vừa giúp tóm tắt sau đó.
+
+6. Bản tóm tắt bài thuyết trình cần đạt yêu cầu nào?
+A. Dài bằng bài gốc
+B. Thêm ý kiến riêng của người tóm tắt vào như ý của người nói
+C. Ngắn gọn, đủ ý chính, dùng lời của mình và giữ đúng ý người nói
+D. Chỉ nêu tên đề tài
+Đáp án: C
+Giải thích: Tóm tắt phải gọn, đủ ý chính và trung thành với nội dung, không thêm bớt ý.

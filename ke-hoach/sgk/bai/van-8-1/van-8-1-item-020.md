@@ -28,6 +28,12 @@ Khi đọc thơ cổ, em gặp những câu như "Lom khom dưới núi tiều v
 - Câu bị động: chủ ngữ là người, vật chịu tác động của hành động (Ví dụ: Cành lá bị gió thổi rung).
 - Cách chuyển đổi: đưa đối tượng chịu tác động lên làm chủ ngữ, thêm từ "bị" hoặc "được".
 
+**3. Câu hỏi tu từ**
+- Là câu có hình thức câu hỏi (thường có từ hỏi, dấu chấm hỏi) nhưng người nói, người viết không cần câu trả lời, vì đã biết hoặc đã có ý khẳng định, phủ định.
+- Cách nhận biết: thử trả lời. Nếu trả lời trở nên thừa vì đáp án đã rõ thì đó là câu hỏi tu từ. Câu hỏi thật thì cần thông tin từ người nghe.
+- Tác dụng: khẳng định hoặc phủ định mạnh; bộc lộ cảm xúc (buồn, tiếc, ngạc nhiên, căm giận); gợi suy nghĩ; làm lời văn thêm sinh động, tha thiết.
+- Ví dụ tự đặt: "Ai lại nỡ bỏ rơi người bạn đang gặp khó?" Câu này khẳng định không ai nên làm vậy.
+
 ## Ví dụ
 **Ví dụ 1.** Phân tích đảo ngữ trong câu thơ "Lom khom dưới núi tiều vài chú".
 Bước 1. Xác định trật tự thông thường: "Vài chú tiều lom khom dưới núi".
@@ -38,6 +44,13 @@ Bước 3. Nêu tác dụng: nhấn mạnh dáng vẻ nhỏ bé, vất vả củ
 Bước 1. Xác định chủ ngữ thực hiện hành động: Nguyễn Khuyến.
 Bước 2. Đưa đối tượng chịu tác động lên đầu: bài thơ Thu điếu.
 Bước 3. Thêm từ "được": "Bài thơ Thu điếu được Nguyễn Khuyến viết ra."
+
+**Ví dụ 3.** Phân tích câu: "Nhìn quê hương đổi mới, ai mà không tự hào?"
+Bước 1. Hình thức: có từ hỏi "ai", có dấu chấm hỏi.
+Bước 2. Thử trả lời: không cần ai trả lời, vì ý đã rõ là ai cũng tự hào.
+Bước 3. Tác dụng: khẳng định niềm tự hào mạnh hơn câu "Ai cũng tự hào".
+
+**Ví dụ 4.** Phân biệt hai câu: (a) "Bạn có biết đường tới thư viện không?" (b) "Chẳng lẽ chúng ta cứ đứng nhìn mãi?" Câu (a) hỏi thật vì cần thông tin. Câu (b) là câu hỏi tu từ, ý là không thể đứng nhìn mãi.
 
 ## Dễ nhầm
 - Đảo ngữ không phải là câu sai trật tự từ. Đó là cách diễn đạt có chủ đích nghệ thuật.
@@ -82,3 +95,19 @@ C. Trên sông Hương, ca Huế biểu diễn.
 D. Các nghệ nhân được ca Huế biểu diễn trên sông Hương.
 Đáp án: A
 Giải thích: Đưa đối tượng chịu tác động "ca Huế" lên làm chủ ngữ, thêm từ "được" và giữ nguyên chủ thể hành động phía sau.
+
+5. Câu nào dưới đây là câu hỏi tu từ?
+A. Mấy giờ lớp mình bắt đầu học?
+B. Bạn mượn quyển sách này từ bao giờ?
+C. Chẳng lẽ chúng ta để môi trường mỗi ngày một ô nhiễm?
+D. Cô giáo hỏi: Ai chưa nộp bài?
+Đáp án: C
+Giải thích: Câu C có hình thức hỏi nhưng ý là khẳng định không nên để môi trường ô nhiễm, không cần trả lời. Các câu còn lại hỏi để lấy thông tin.
+
+6. Tác dụng chính của câu hỏi tu từ là gì?
+A. Chỉ để người nghe cung cấp thông tin
+B. Làm câu văn dài hơn
+C. Đổi chủ ngữ thành vị ngữ
+D. Khẳng định hoặc phủ định mạnh, bộc lộ cảm xúc, gợi suy nghĩ
+Đáp án: D
+Giải thích: Câu hỏi tu từ không nhằm hỏi để biết mà nhằm nhấn mạnh ý và biểu lộ cảm xúc.

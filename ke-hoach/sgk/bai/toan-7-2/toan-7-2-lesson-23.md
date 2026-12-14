@@ -22,6 +22,10 @@ Nếu $y=\frac ax$ với $a$ là hằng số khác 0 và $x\ne0$, ta nói $y$ **
 
 Với hai cặp giá trị tương ứng, ta có $x_1y_1=x_2y_2$ hay $\frac{x_1}{x_2}=\frac{y_2}{y_1}$. Hãy chú ý thứ tự đảo ngược ở vế phải.
 
+**Chia theo tỉ lệ nghịch.** Nếu $x,y,z$ tỉ lệ nghịch với $a,b,c$ thì $ax=by=cz$. Khi đó $x,y,z$ tỉ lệ thuận với $\frac1a,\frac1b,\frac1c$. Em đưa về tỉ lệ thuận rồi dùng tính chất của dãy tỉ số bằng nhau.
+
+**Bài toán nhiều người làm một việc.** Số người và số ngày tỉ lệ nghịch nếu mỗi người làm việc như nhau và tổng khối lượng việc không đổi.
+
 ## Ví dụ
 **Ví dụ 1.** Biết $x,y$ tỉ lệ nghịch. Khi $x=5$ thì $y=-6$. Tìm $y$ khi $x=-10$.
 
@@ -32,6 +36,17 @@ Với hai cặp giá trị tương ứng, ta có $x_1y_1=x_2y_2$ hay $\frac{x_1}
 
 - Với cùng lô tài liệu, tích số máy và thời gian không đổi. Gọi thời gian mới là $t$ phút.
 - Từ $6t=4\cdot15=60$ suy ra $t=10$. Dùng nhiều máy hơn nên thời gian ngắn hơn, phù hợp với kết quả.
+
+**Ví dụ 3.** 12 công nhân làm xong một công việc trong 10 ngày. Nếu có 15 công nhân thì làm trong mấy ngày?
+
+- Tích số công nhân và số ngày không đổi: $12\cdot10=120$.
+- Với 15 công nhân, số ngày là $120:15=8$.
+
+**Ví dụ 4.** Chia 60 viên bi cho ba bạn $x,y,z$ tỉ lệ nghịch với $2,3,6$. Tìm mỗi phần.
+
+- Ta có $2x=3y=6z=m$ nên $x=\frac m2$, $y=\frac m3$, $z=\frac m6$.
+- Tổng bằng $m(\frac12+\frac13+\frac16)=m=60$.
+- Vậy $x=30$, $y=20$, $z=10$. Kiểm tra $30+20+10=60$.
 
 ## Dễ nhầm
 - Một đại lượng tăng và đại lượng kia giảm chưa đủ để kết luận tỉ lệ nghịch. Cần kiểm tra tích.
@@ -75,3 +90,18 @@ D. $(1,12)$
 Đáp án: B
 Giải thích: $4\cdot6=24=2\cdot12$.
 
+5. 12 công nhân làm xong việc trong 10 ngày. Với 20 công nhân thì làm xong trong bao nhiêu ngày?
+A. 6
+B. 8
+C. 12
+D. 16
+Đáp án: A
+Giải thích: $12\cdot10=120$ nên số ngày là $120:20=6$.
+
+6. Chia 60 viên bi cho ba bạn tỉ lệ nghịch với $2,3,6$. Bạn thứ nhất nhận bao nhiêu viên?
+A. 10
+B. 20
+C. 30
+D. 40
+Đáp án: C
+Giải thích: $2x=3y=6z$ và tổng là 60 cho $x=30$, $y=20$, $z=10$.

@@ -26,6 +26,10 @@ Phép cộng $3x^2+5x^2$ giống như ghép ba nhóm và năm nhóm cùng loại
 
 Phép cộng đa thức có tính giao hoán và kết hợp. Vì thế có thể đổi chỗ, nhóm những đa thức có các hạng tử đối nhau để tính nhanh. Phép trừ không có tính giao hoán.
 
+**Cộng trừ nhiều đa thức.** Với ba đa thức trở lên, em bỏ ngoặc lần lượt, chú ý dấu trước mỗi ngoặc. Sau đó nhóm các hạng tử cùng bậc. Nếu hai hạng tử cùng bậc có hệ số đối nhau, chúng triệt tiêu.
+
+**Tìm đa thức chưa biết.** Nếu $A+X=C$ thì $X=C-A$. Nếu $X-A=C$ thì $X=C+A$.
+
 ## Ví dụ
 **Ví dụ 1.** Cộng $P=4x^3-2x+5$ với $Q=-4x^3+3x^2+x-8$.
 
@@ -37,6 +41,17 @@ Phép cộng đa thức có tính giao hoán và kết hợp. Vì thế có th�
 - Ghi hệ số theo bậc 2, 1, 0. Đa thức $A$ có dãy $5,0,4$, còn $B$ có dãy $2,-3,7$.
 - Trừ từng cột được $5-2=3$, $0-(-3)=3$, $4-7=-3$.
 - Vậy $A-B=3x^2+3x-3$. Cộng lại với $B$ được $5x^2+4$, đúng bằng $A$.
+
+**Ví dụ 3.** Tính $(x^3+2x^2-1)+(-x^3+x-5)-(2x^2-3x)$.
+
+- Bỏ ngoặc: $x^3+2x^2-1-x^3+x-5-2x^2+3x$.
+- Nhóm theo bậc: $(1-1)x^3+(2-2)x^2+(1+3)x+(-1-5)$.
+- Kết quả là $4x-6$.
+
+**Ví dụ 4.** Cho $A=2x^2-3x+1$ và $B=x^2+x-4$. Tính $A+B$ và $A-B$.
+
+- $A+B=3x^2-2x-3$.
+- $A-B=(2-1)x^2+(-3-1)x+(1+4)=x^2-4x+5$.
 
 ## Dễ nhầm
 - Khi cộng $x^2+x^2$, kết quả là $2x^2$. Chỉ cộng số mũ khi nhân các lũy thừa cùng cơ số.
@@ -80,3 +95,18 @@ D. $C+B$
 Đáp án: D
 Giải thích: Cộng $B$ vào hai vế được $A=C+B$.
 
+5. Đa thức nào cộng với $x^2-3x+1$ thì được $2x^2+x$?
+A. $x^2+4x-1$
+B. $x^2-2x+1$
+C. $3x^2-2x+1$
+D. $x^2+4x+1$
+Đáp án: A
+Giải thích: $(2x^2+x)-(x^2-3x+1)=x^2+4x-1$.
+
+6. $(4x^2-x)-(x^2-x+2)$ bằng bao nhiêu?
+A. $3x^2-2x-2$
+B. $3x^2+2$
+C. $3x^2-2$
+D. $5x^2-2x+2$
+Đáp án: C
+Giải thích: $4x^2-x-x^2+x-2=3x^2-2$.

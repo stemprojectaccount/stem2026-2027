@@ -1,0 +1,602 @@
+### khtn-7-2-lesson-35 (Khoa học tự nhiên 7: Thực hành: Cảm ứng ở sinh vật)
+## Mục tiêu
+- Bố trí mẫu so sánh để khảo sát hướng nước của rễ và hướng sáng của chồi.
+- Ghi được kích thích, phản ứng và ý nghĩa qua quan sát cây leo và động vật.
+
+## Kiến thức cần nhớ
+Rễ thường mọc xuống dưới, còn chồi thường vươn lên. Nếu chỉ nhìn một cây mọc thẳng, rất khó biết rễ có hướng về nơi ẩm hơn hay chồi có hướng về phía sáng hay không. Ta cần tạo ra sự khác biệt có thể quan sát theo chiều ngang.
+
+**Hướng nước.** Dùng hai chậu có cây non cùng loài, cùng độ tuổi, đất tương tự và đặt cùng điều kiện sáng. Ở chậu A, duy trì độ ẩm tương đối đều. Ở chậu B, đặt một nguồn nước thấm chậm ở một phía để tạo vùng đất ẩm hơn. Đánh dấu phía đó trên thành chậu. Sau vài ngày, quan sát theo hướng dẫn của giáo viên và vẽ sự phân bố của rễ ở hai chậu.
+
+**Hướng sáng.** Đặt hai chậu cây tương đương vào hai hộp có lỗ lấy sáng cùng kích thước. Hộp thứ nhất có lỗ trên nắp, hộp thứ hai có lỗ bên hông. Giữ lượng nước và thời gian theo dõi giống nhau. Ghi hướng ban đầu của chồi rồi so sánh sau vài ngày. Không xoay hộp trong quá trình thử.
+
+**Quan sát ngoài lớp.** Tìm một cây có tua cuốn. So sánh tua đang bám giàn với tua chưa chạm giàn, vẽ vị trí tiếp xúc. Với động vật, có thể quan sát chim kiếm ăn từ xa hoặc xem đoạn phim giáo viên cung cấp. Ghi tên loài, tác động xảy ra trước, hành vi sau đó và lợi ích có thể có.
+
+Trong báo cáo, tách phần quan sát được khỏi phần suy luận. Nếu các mẫu chưa khác biệt rõ, ghi đúng kết quả và kiểm tra lại cách bố trí.
+
+**Thực hành quan sát tập tính động vật**
+- Chọn một con vật dễ gặp (chim sẻ, gà, mèo, kiến), quan sát từ xa, không trêu chọc, không làm con vật hoảng sợ, giữ vệ sinh sau khi tiếp xúc.
+- Quan sát trong khoảng 15 đến 20 phút, mỗi lần ghi một hành vi vào bảng. Quan sát ở cùng một địa điểm, thời gian, và lặp lại ít nhất vài lần.
+
+**Mẫu bảng ghi chép**
+
+| Thời gian | Con vật, địa điểm | Kích thích (điều xảy ra trước) | Hành vi (phản ứng) | Ý nghĩa dự đoán |
+|---|---|---|---|---|
+| 7h00 | Gà mẹ, sân nhà | Gà con kêu | Gà mẹ gọi con lại gần | Bảo vệ, dẫn con |
+| 7h05 | Chim sẻ, cây xoan | Có người đến gần | Bay lên cao | Tránh nguy hiểm |
+| 7h10 | Kiến, bờ tường | Rơi hạt cơm | Cả đàn kéo đến | Kiếm thức ăn |
+
+**Cách trình bày kết quả**
+1. Nêu mục tiêu, thời gian, địa điểm quan sát.
+2. Dán bảng ghi chép, có thể vẽ hoặc chụp ảnh.
+3. Thống kê: đếm số lần mỗi loại hành vi, tính phần trăm, vẽ biểu đồ cột.
+4. Nhận xét: phân biệt tập tính bẩm sinh (sinh ra đã có, ví dụ nhện giăng tơ) và tập tính học được (học từ kinh nghiệm, ví dụ chó nghe lệnh).
+5. Kết luận ngắn gọn, nêu hạn chế (quan sát ngắn, ít lần).
+
+## Ví dụ
+**Ví dụ 1.** Rễ ở chậu B phát triển nhiều về phía đặt cốc thấm nước. Nhóm cần đối chiếu gì? Bước 1. Xem chậu A có rễ phân bố tương đối đều hay cũng lệch về cùng một phía. Bước 2. Nếu chỉ B lệch rõ về phía ẩm, kết quả ủng hộ nhận định rễ có tính hướng nước.
+
+**Ví dụ 2.** Một con chim thấy mèo tới gần liền bay lên cành. Ghi vào phiếu thế nào? Bước 1. Ghi kích thích là mèo tới gần, phản ứng là chim bay lên cành. Bước 2. Ghi ý nghĩa dự kiến là giúp chim tránh nguy hiểm.
+
+**Ví dụ 3.** Một nhóm quan sát chim sẻ 20 phút, ghi được 12 lần kiếm ăn, 5 lần rỉa lông, 3 lần cảnh giác nhìn quanh. Tính phần trăm và nhận xét.
+Bước 1. Tổng cộng $12+5+3=20$ lần quan sát.
+Bước 2. Kiếm ăn $\frac{12}{20}=60\%$; rỉa lông $\frac{5}{20}=25\%$; cảnh giác $\frac{3}{20}=15\%$. Tổng $60+25+15=100\%$.
+Bước 3. Nhận xét: chim dành phần lớn thời gian kiếm ăn, có cảnh giác để tránh nguy hiểm.
+
+## Dễ nhầm
+- Lỗ bên hông phải là hướng sáng chính. Khe hở lớn trên nắp có thể làm sai bố trí.
+- Không suy từ một lần thấy chim bay rằng mọi lần chim bay đều vì gặp mèo.
+
+## Tóm tắt
+- Tạo chênh lệch độ ẩm để quan sát rễ.
+- Thay vị trí lỗ sáng để quan sát chồi.
+- Ghi bằng chứng trước rồi giải thích ý nghĩa của phản ứng.
+
+CÂU HỎI
+1. Muốn khảo sát hướng sáng của chồi, cần thay đổi gì giữa hai hộp?
+A. Loài cây
+B. Hướng ánh sáng đi vào
+C. Tuổi cây
+D. Loại đất
+2. Rễ tập trung nhiều về phía vùng đất ẩm hơn gợi ý tính gì?
+A. Hướng sáng
+B. Hướng tiếp xúc
+C. Hướng âm thanh
+D. Hướng nước
+3. Quan sát nào phù hợp để nghiên cứu phản ứng với tiếp xúc?
+A. Tua cuốn quấn quanh dây đỡ
+B. Cây bị thiếu nước
+C. Chim bay tránh mèo
+D. Chồi hướng về cửa sổ
+4. Nếu hai chậu cho kết quả chưa rõ, nhóm nên làm gì?
+A. Sửa số liệu cho đúng dự đoán
+B. Bỏ qua chậu đối chứng
+C. Ghi kết quả thực và kiểm tra điều kiện thử
+D. Kết luận mọi cây đều không cảm ứng
+5. Trong bảng ghi chép tập tính, cột "kích thích" ghi nội dung nào?
+A. Điều xảy ra trước, làm con vật phản ứng
+B. Phản ứng của con vật sau đó
+C. Tên người quan sát
+D. Kết luận cuối cùng
+6. Quan sát 20 lần hành vi, trong đó có 5 lần rỉa lông. Rỉa lông chiếm bao nhiêu phần trăm?
+A. 5%
+B. 15%
+C. 25%
+D. 50%
+
+### khtn-7-2-lesson-36 (Khoa học tự nhiên 7: Khái quát về sinh trưởng và phát triển ở sinh vật)
+## Mục tiêu
+- Phân biệt sinh trưởng và phát triển qua số liệu, hình ảnh của sinh vật.
+- Xác định vai trò của mô phân sinh và mô tả các giai đoạn chính trong một vòng đời.
+
+## Kiến thức cần nhớ
+Hôm qua cây đậu cao 12 cm, hôm nay cao 13 cm. Một thời gian sau, cây xuất hiện nụ hoa đầu tiên. Thước đo cho biết thân đã dài thêm bao nhiêu nhưng làm sao ghi nhận việc cây đã có khả năng tạo hoa?
+
+**Sinh trưởng** là sự tăng kích thước và khối lượng cơ thể do tế bào tăng về số lượng hoặc kích thước. Có thể theo dõi quá trình này bằng cách đo chiều dài thân, đường kính thân cây hoặc cân khối lượng động vật ở những thời điểm khác nhau.
+
+**Phát triển** bao gồm sinh trưởng, sự phân hoá tế bào và phát sinh hình thái tạo nên các cơ quan, cơ thể. Chẳng hạn, ở cây đậu, một số tế bào dần có cấu tạo và chức năng chuyên biệt, các cơ quan như rễ, lá và hoa hình thành. Sinh trưởng và phát triển gắn bó với nhau trong suốt đời sống sinh vật.
+
+Ở thực vật, **mô phân sinh** gồm những tế bào có khả năng phân chia tạo tế bào mới. Mô phân sinh đỉnh ở đỉnh rễ và đỉnh chồi giúp rễ và thân dài ra. Mô phân sinh bên ở nhiều cây thân gỗ giúp thân và rễ tăng đường kính.
+
+Có thể biểu diễn các giai đoạn sống bằng sơ đồ. Ở cây đậu, hạt nảy mầm thành cây con, cây lớn lên, ra hoa, tạo quả chứa hạt mới. Ở bướm, trứng nở thành sâu non, sâu hoá nhộng rồi bướm trưởng thành ra khỏi nhộng và có thể sinh sản.
+
+**Sơ đồ cắt ngang thân cây Hai lá mầm và vị trí mô phân sinh**
+Nhìn lát cắt ngang một thân cây Hai lá mầm (như cây bưởi, cây đậu), theo thứ tự từ ngoài vào trong:
+
+| Vị trí | Bộ phận | Chức năng chính |
+|---|---|---|
+| Ngoài cùng | Biểu bì hoặc vỏ | Bảo vệ |
+| Tiếp theo | Mạch rây | Vận chuyển chất hữu cơ từ lá |
+| Giữa mạch rây và mạch gỗ | **Tầng sinh mạch** (mô phân sinh bên) | Phân chia tạo mạch rây và mạch gỗ mới |
+| Trong tầng sinh mạch | Mạch gỗ | Vận chuyển nước và muối khoáng |
+| Chính giữa | Ruột | Dự trữ |
+
+- Tầng sinh mạch là vòng tế bào phân chia nằm giữa mạch rây và mạch gỗ. Nó tạo mạch rây mới ở phía ngoài và mạch gỗ mới ở phía trong, làm thân to ra về đường kính. Ở cây gỗ lâu năm còn có tầng sinh bần ở vùng vỏ.
+- Mô phân sinh đỉnh nằm ở đỉnh chồi và đỉnh rễ, giúp cây dài ra, tạo lá và chồi mới.
+- Ở vùng có mùa rõ rệt, mỗi năm tầng sinh mạch tạo thêm một lớp gỗ, hình thành vòng năm có thể đếm để ước tính tuổi cây.
+
+## Ví dụ
+**Ví dụ 1.** Cây non cao từ 8 cm lên 14 cm và xuất hiện cặp lá thật đầu tiên. Ghi nhận thế nào? Bước 1. Chiều cao tăng $14-8=6$ cm là số liệu sinh trưởng. Bước 2. Cặp lá mới là dấu hiệu hình thành cơ quan trong quá trình phát triển.
+
+**Ví dụ 2.** Thân cây gỗ vừa cao vừa to thêm. Hai vùng mô nào tham gia? Bước 1. Chiều dài thân tăng nhờ hoạt động của mô phân sinh đỉnh chồi. Bước 2. Đường kính thân tăng nhờ hoạt động của mô phân sinh bên.
+
+**Ví dụ 3.** Vì sao khi bị khoanh vỏ một vòng quanh thân, cây có thể chết?
+Bước 1. Lớp vỏ có mạch rây vận chuyển chất hữu cơ từ lá xuống.
+Bước 2. Khoanh vỏ cắt đứt mạch rây, rễ không nhận được chất hữu cơ.
+Bước 3. Rễ yếu dần rồi chết, cây khó sống lâu.
+
+**Ví dụ 4.** Một lát cắt thân cây có 12 vòng năm rõ. Ước đoán tuổi cây.
+Bước 1. Mỗi năm tầng sinh mạch tạo một vòng gỗ.
+Bước 2. Có 12 vòng nên cây khoảng 12 tuổi.
+Bước 3. Đây chỉ là ước tính vì một số năm vòng có thể mờ.
+
+## Dễ nhầm
+- Phát triển bao gồm cả sinh trưởng nên một giai đoạn có thể có cả hai dấu hiệu.
+- Không phải mọi động vật đều có giai đoạn nhộng như bướm.
+
+## Tóm tắt
+- Sinh trưởng biểu hiện ở sự tăng kích thước và khối lượng.
+- Phát triển còn bao gồm phân hoá và hình thành cơ quan.
+- Mô phân sinh cung cấp tế bào mới cho cây.
+
+CÂU HỎI
+1. Số liệu nào phản ánh trực tiếp sinh trưởng của cây?
+A. Màu hoa
+B. Giờ mặt trời mọc
+C. Số giờ chiếu sáng
+D. Chiều cao tăng từ 15 cm tới 19 cm
+2. Mô nào giúp rễ dài ra?
+A. Mô phân sinh bên
+B. Mô phân sinh đỉnh rễ
+C. Mạch rây già
+D. Biểu bì lá
+3. Giai đoạn nào nằm giữa sâu non và bướm trưởng thành?
+A. Nhộng
+B. Trứng
+C. Hạt
+D. Cây con
+4. Hiện tượng nào cho thấy một loại cơ quan sinh sản mới xuất hiện ở cây?
+A. Thân dài thêm 2 cm
+B. Rễ dài thêm 1 cm
+C. Cây ra hoa lần đầu
+D. Đường kính thân tăng
+5. Trên lát cắt ngang thân cây Hai lá mầm, mô phân sinh bên là bộ phận nào?
+A. Ruột
+B. Biểu bì
+C. Mạch gỗ
+D. Tầng sinh mạch nằm giữa mạch rây và mạch gỗ
+6. Mô phân sinh nào làm thân cây dài thêm?
+A. Mô phân sinh đỉnh chồi
+B. Tầng sinh mạch
+C. Mạch gỗ già
+D. Ruột thân
+
+### khtn-7-2-lesson-37 (Khoa học tự nhiên 7: Ứng dụng sinh trưởng và phát triển ở sinh vật vào thực tiễn)
+## Mục tiêu
+- Giải thích ảnh hưởng của nhiệt độ, ánh sáng, nước và dinh dưỡng tới sinh trưởng.
+- Vận dụng hiểu biết về các giai đoạn phát triển để chăm sóc cây trồng và vật nuôi.
+
+## Kiến thức cần nhớ
+Hai luống rau cùng giống được gieo cùng ngày. Luống sát tường bị che sáng có thân dài, mảnh và lá nhạt hơn luống ngoài sáng. Nếu chỉ so chiều cao, ta có thể tưởng luống sát tường phát triển tốt hơn. Cần xem thêm độ cứng của thân, màu lá và số lá mới.
+
+**Ánh sáng** giúp cây quang hợp để tạo chất hữu cơ. Thời gian chiếu sáng trong ngày còn có thể ảnh hưởng tới thời điểm ra hoa ở một số loài. Trồng đúng mật độ, tỉa cành hợp lí giúp các lá nhận đủ sáng.
+
+**Nhiệt độ** ảnh hưởng đến tốc độ của các hoạt động sống. Mỗi loài và mỗi giai đoạn có khoảng nhiệt độ thuận lợi. Trời quá lạnh hoặc quá nóng đều có thể làm chậm sinh trưởng. Nhà kính có thể giữ ấm khi trời lạnh nhưng cũng cần thông gió hoặc che bớt nắng khi bên trong quá nóng.
+
+**Nước và dinh dưỡng** cung cấp điều kiện, nguyên liệu cho tế bào hoạt động và tạo chất mới. Cần điều chỉnh lượng tưới, phân bón theo đất, loại cây và thời kì phát triển. Trong chăn nuôi, con non và con trưởng thành khác nhau về nhu cầu thức ăn và điều kiện giữ ấm.
+
+Hiểu vòng đời còn giúp chọn thời điểm bảo vệ cây. Với loài bướm có sâu non ăn lá, theo dõi mặt dưới lá và phát hiện ổ trứng sớm giúp người trồng chủ động xử lí trước khi nhiều sâu non xuất hiện.
+
+**Chất kích thích sinh trưởng và ứng dụng**
+- Cây tự sản sinh các chất điều hoà sinh trưởng như **auxin**, gibberellin, ethylene. Người ta cũng dùng chất tương tự tổng hợp.
+- **Auxin (và chất tương tự):** kích thích ra rễ. Nhúng gốc cành giâm vào dung dịch kích thích ra rễ giúp cành bén rễ nhanh.
+- **Gibberellin:** kích thích hạt nảy mầm và thân vươn dài.
+- **Ethylene:** thúc quả chín, nên người ta dùng để ủ chín chuối, xoài.
+- Dùng đúng loại, đúng nồng độ và theo hướng dẫn; dùng quá liều hoặc dùng chất cấm có hại cho cây và sức khoẻ.
+
+**Vòng đời muỗi và biện pháp diệt**
+- Vòng đời muỗi: trứng → lăng quăng (bọ gậy) → cung quăng → muỗi trưởng thành. Trứng và lăng quăng sống trong nước đọng.
+- Diệt muỗi hiệu quả nhất ở giai đoạn lăng quăng vì chúng tập trung ở chỗ nước đọng, chưa bay. Biện pháp: đậy kín lu, vại; thay nước bình hoa, chum; dọn vật phế thải đọng nước; thả cá ăn lăng quăng; làm việc này mỗi tuần.
+
+**Ví dụ chăn nuôi**
+- Cho gà con ăn thức ăn nhiều đạm và giữ ấm; khi gà lớn đổi sang khẩu phần khác.
+- Nuôi tằm: cho ăn lá dâu theo từng tuổi; nhộng tạo kén nên tách tằm chín cho làm kén.
+- Cá giống nuôi riêng ở ao ương trước khi thả ao lớn để tăng tỉ lệ sống.
+
+## Ví dụ
+**Ví dụ 1.** Cây con trong nhà kính héo vào giữa trưa dù đất còn đủ ẩm. Có nên lập tức tưới thêm thật nhiều? Bước 1. Kiểm tra nhiệt độ bên trong và mức độ chiếu sáng. Nóng quá có thể làm lá mất nước nhanh. Bước 2. Nếu nhiệt độ vượt khoảng phù hợp, điều chỉnh thông gió và che nắng, theo dõi lại cây trước khi quyết định lượng tưới.
+
+**Ví dụ 2.** Vì sao cần chú ý giữ ấm cho gà con hơn gà trưởng thành khi trời lạnh? Bước 1. Gà mới nở có lớp lông còn mỏng và điều hoà thân nhiệt chưa tốt. Bước 2. Giữ môi trường đủ ấm, thoáng và phù hợp lứa tuổi giúp gà con duy trì hoạt động bình thường.
+
+**Ví dụ 3.** Vì sao tuần nào cũng nên lật úp chậu, thay nước bình hoa để phòng sốt xuất huyết?
+Bước 1. Muỗi đẻ trứng ở nước đọng, lăng quăng phát triển trong nước.
+Bước 2. Thời gian lăng quăng thành muỗi khoảng một tuần.
+Bước 3. Làm sạch nước đọng mỗi tuần cắt vòng đời, ngăn muỗi trưởng thành.
+
+**Ví dụ 4.** Người trồng giâm cành hoa hồng, nhúng gốc cành vào dung dịch kích thích ra rễ. Vì sao?
+Bước 1. Chất tương tự auxin kích thích tế bào ở gốc cành phân chia và tạo rễ.
+Bước 2. Cành bén rễ nhanh hơn, tỉ lệ sống cao hơn.
+Bước 3. Cần dùng đúng liều theo hướng dẫn.
+
+## Dễ nhầm
+- Cây cao nhanh nhưng yếu, lá vàng chưa chắc sinh trưởng tốt.
+- Tăng lượng phân quá mức có thể làm cây khó hút nước.
+
+## Tóm tắt
+- Mỗi loài có khoảng điều kiện sống phù hợp.
+- Nhu cầu thay đổi theo giai đoạn phát triển.
+- Theo dõi nhiều dấu hiệu trước khi điều chỉnh cách chăm sóc.
+
+CÂU HỎI
+1. Luống rau thân vươn dài, yếu và lá nhạt ở góc bị che có thể đang thiếu yếu tố nào?
+A. Ánh sáng
+B. Bóng râm
+C. Vật đỡ
+D. Độ tối
+2. Tại sao cần điều chỉnh khẩu phần vật nuôi theo lứa tuổi?
+A. Mọi lứa tuổi cần thức ăn giống hệt nhau
+B. Con trưởng thành không cần dinh dưỡng
+C. Nhu cầu sinh trưởng và hoạt động thay đổi
+D. Con non không cần nước
+3. Với loài bướm có sâu non ăn lá, phát hiện ổ trứng sớm có lợi gì?
+A. Làm cây ngừng ra lá
+B. Giúp theo dõi và ngăn thiệt hại trước khi nhiều sâu nở
+C. Làm mọi trứng tự biến mất
+D. Làm tăng số sâu non
+4. Nhà kính quá nóng vào trưa nắng. Biện pháp nào tác động trực tiếp tới nhiệt độ?
+A. Bón thêm phân
+B. Tăng mật độ cây
+C. Giữ cửa kín hơn
+D. Thông gió và che nắng phù hợp
+5. Chất nào thường dùng để kích thích cành giâm ra rễ?
+A. Chất tương tự auxin
+B. Ethylene
+C. Muối ăn
+D. Nước vôi
+6. Biện pháp nào hiệu quả để hạn chế muỗi phát triển?
+A. Để chậu cây đọng nước nhiều ngày
+B. Bỏ rác đọng nước quanh nhà
+C. Đậy kín lu nước, thay nước bình hoa mỗi tuần
+D. Trồng thêm nhiều cây ở chỗ nước đọng
+
+### khtn-7-2-lesson-39 (Khoa học tự nhiên 7: Sinh sản vô tính ở sinh vật)
+## Mục tiêu
+- Nêu được khái niệm sinh sản vô tính ở sinh vật.
+- Phân biệt được các hình thức sinh sản vô tính phổ biến.
+
+## Kiến thức cần nhớ
+Em quan sát thấy cây khoai tây mọc mầm từ củ hay cây con mọc ra từ lá cây bỏng, đó chính là hiện tượng sinh sản vô tính trong tự nhiên. Sinh sản vô tính là quá trình sinh sản mà không có sự kết hợp của tế bào sinh dục đực và tế bào sinh dục cái. Cơ thể con được tạo ra từ một cơ thể mẹ, mang các đặc điểm di truyền giống hệt cơ thể mẹ. Các hình thức sinh sản vô tính phổ biến ở sinh vật gồm có: sinh sản bằng bào tử ở rêu và dương xỉ, sinh sản sinh dưỡng từ các cơ quan rễ, thân, lá ở thực vật như củ khoai tây và rau má, phân đôi ở vi khuẩn và động vật nguyên sinh, nảy chồi ở thủy tức và men bia, cùng với tái sinh ở giun dẹp và sao biển. Hình thức này giúp sinh vật gia tăng nhanh chóng số lượng cá thể trong điều kiện môi trường thuận lợi.
+
+**Khái niệm sinh sản và vai trò**
+Sinh sản là quá trình tạo ra những cá thể mới từ cá thể ban đầu. Nhờ sinh sản mà loài sinh vật được duy trì và phát triển qua nhiều thế hệ, không bị biến mất khi các cá thể già đi hoặc chết. Có hai hình thức chính là sinh sản vô tính và sinh sản hữu tính.
+
+**Các hình thức sinh sản sinh dưỡng ở thực vật** (cơ thể mới mọc từ cơ quan sinh dưỡng)
+- **Thân bò:** thân mọc bò sát mặt đất, ở mắt mọc rễ và chồi, như rau má, khoai lang, dâu tây.
+- **Thân rễ:** thân nằm dưới đất giống rễ, có mắt chồi, như gừng, nghệ, cỏ tranh.
+- **Thân củ:** như củ khoai tây, mắt củ mọc thành cây mới.
+- **Lá:** ở mép lá cây thuốc bỏng mọc chồi nhỏ rồi rụng xuống đất thành cây mới.
+- **Nhân giống do người tạo:** giâm cành, chiết cành, ghép cây (xem dưới).
+
+**Vai trò và hạn chế của sinh sản vô tính**
+- Tăng nhanh số lượng, giữ nguyên đặc tính tốt của cây mẹ (quả ngọt, hoa đẹp), không cần hạt, cho thu hoạch sớm; có ý nghĩa với trồng trọt (nhân giống cây ăn quả, hoa), chăn nuôi (nhân giống vô tính một số động vật nhỏ trong nghiên cứu).
+- Hạn chế: các cá thể giống nhau nên thiếu đa dạng di truyền, khi gặp dịch bệnh hoặc môi trường xấu có thể bị hại hàng loạt.
+
+**Ứng dụng nhân giống vô tính ở cây**
+- **Giâm cành:** cắt cành hoặc đoạn thân có mắt, cắm xuống đất ẩm cho mọc rễ (mía, sắn, hoa hồng, rau muống).
+- **Chiết cành:** khoanh vỏ một đoạn cành trên cây mẹ, bó đất ẩm cho ra rễ rồi cắt đem trồng (bưởi, cam, nhãn).
+- **Ghép cành, ghép mắt:** gắn cành (mắt) của giống tốt lên gốc cây khác để có cây mang đặc tính cành ghép trên gốc khoẻ (cam, xoài, hồng).
+- **Nuôi cấy mô:** (1) lấy mô nhỏ (đỉnh chồi) của cây mẹ; (2) khử trùng; (3) cấy vào môi trường dinh dưỡng vô trùng trong phòng thí nghiệm để tạo chồi; (4) chuyển sang môi trường ra rễ; (5) đem ra vườn ươm rồi trồng. Ưu điểm: tạo số lượng lớn cây giống đồng đều, sạch bệnh, trong thời gian ngắn, thường dùng cho lan, chuối, khoai tây.
+
+## Ví dụ
+**Ví dụ 1.** Giải thích vì sao khi trồng khoai tây, người nông dân thường dùng củ thay vì dùng hạt.
+Bước 1. Xác định hình thức sinh sản của khoai tây qua củ là sinh sản vô tính dạng sinh dưỡng.
+Bước 2. Nhận xét ưu điểm là cơ thể con mọc từ củ sẽ giữ nguyên vẹn các đặc tính tốt của cây mẹ và rút ngắn thời gian sinh trưởng.
+
+**Ví dụ 2.** Vì sao chiết cành bưởi cho quả giống cây mẹ?
+Bước 1. Cành chiết ra rễ rồi trồng riêng thành cây mới mà không có sự kết hợp giao tử.
+Bước 2. Cây mới có đặc điểm di truyền giống hệt cây mẹ.
+Bước 3. Vì vậy quả ngọt, to như cây mẹ.
+
+**Ví dụ 3.** Vì sao nuôi cấy mô được dùng để nhân giống lan?
+Bước 1. Từ một mô nhỏ có thể tạo ra rất nhiều chồi.
+Bước 2. Cây giống đồng đều, ít bệnh, thời gian nhanh hơn trồng từ hạt.
+Bước 3. Nhờ vậy người trồng nhanh có nhiều cây cùng chất lượng.
+
+## Dễ nhầm
+- Nhầm lẫn giữa sinh sản vô tính và sinh sản hữu tính vì nghĩ rằng cây nào cũng có hoa và hạt.
+
+## Tóm tắt
+- Sinh sản vô tính không có sự kết hợp giao tử đực và cái.
+- Cơ thể con giống hệt cơ thể mẹ.
+- Các hình thức chính gồm phân đôi, nảy chồi, sinh sản bằng bào tử và sinh sản sinh dưỡng.
+
+CÂU HỎI
+1. Sinh sản vô tính ở sinh vật có đặc điểm quan trọng nào sau đây?
+A. Cần có sự kết hợp giữa tế bào sinh dục đực và tế bào sinh dục cái.
+B. Không có sự kết hợp giữa tế bào sinh dục đực và tế bào sinh dục cái.
+C. Cơ thể con sinh ra luôn có sự biến đổi khác lạ so với cơ thể mẹ.
+D. Chỉ diễn ra ở các loài động vật bậc cao sống trong môi trường nước.
+2. Hình thức sinh sản vô tính nào dưới đây thường gặp ở loài thủy tức?
+A. Phân đôi cơ thể thành hai phần bằng nhau.
+B. Phát triển từ các bào tử phát tán trong gió.
+C. Nảy chồi mọc ra từ cơ thể mẹ rồi tách ra.
+D. Tái sinh toàn bộ cơ thể từ một đoạn thân.
+3. Ví dụ nào sau đây thể hiện hình thức sinh sản sinh dưỡng ở thực vật?
+A. Cây lúa mọc lên từ hạt thóc gieo xuống ruộng bùn.
+B. Cây khoai lang mọc chồi non từ các đoạn thân bò.
+C. Cây ngô tạo ra hạt sau khi hoa thụ phấn thành công.
+D. Cây đậu xanh ra hoa kết quả trong mùa vụ mới.
+4. Phát biểu nào sau đây không đúng khi nói về ý nghĩa của sinh sản vô tính?
+A. Giúp các loài sinh vật gia tăng nhanh chóng số lượng cá thể.
+B. Tạo ra thế hệ con cháu mang đặc điểm thích nghi hoàn toàn mới.
+C. Giúp duy trì các đặc tính di truyền tốt của cơ thể mẹ ban đầu.
+D. Có lợi thế trong điều kiện môi trường sống ổn định và thuận lợi.
+5. Cây thuốc bỏng sinh sản sinh dưỡng bằng bộ phận nào?
+A. Hạt
+B. Rễ
+C. Thân bò
+D. Lá
+6. Ưu điểm nổi bật của nuôi cấy mô là gì?
+A. Tạo nhiều cây giống đồng đều, sạch bệnh trong thời gian ngắn
+B. Tạo cây mới có nhiều đặc điểm khác hẳn cây mẹ
+C. Không cần môi trường dinh dưỡng
+D. Chỉ dùng cho cây có hạt
+
+### khtn-7-2-lesson-40 (Khoa học tự nhiên 7: Sinh sản hữu tính ở sinh vật)
+## Mục tiêu
+- Nêu được khái niệm sinh sản hữu tính ở sinh vật.
+- Trình bày được quá trình sinh sản hữu tính ở thực vật và động vật.
+
+## Kiến thức cần nhớ
+Khi em quan sát một cây táo ra hoa rồi kết hạt để mọc thành cây con, em đang chứng kiến một quá trình sinh sản rất đặc biệt. Đó là sinh sản hữu tính, hình thức sinh sản tạo ra thế hệ mới thông qua sự kết hợp giữa giao tử đực và giao tử cái để tạo thành hợp tử.
+
+- Khái niệm: Sinh sản hữu tính là quá trình kết hợp giữa giao tử đực và giao tử cái, qua quá trình thụ tinh tạo thành hợp tử, rồi phát triển thành cơ thể mới.
+- Đặc điểm: Luôn có sự dung hợp nhân của tế bào sinh dục đực và tế bào sinh dục cái. Thế hệ mới mang đặc điểm di truyền của cả bố và mẹ nên có sự đa dạng di truyền, giúp sinh vật thích nghi tốt hơn với môi trường thay đổi.
+- Sinh sản hữu tính ở thực vật có hoa: Hoa là cơ quan sinh sản. Quá trình thụ phấn là hạt phấn chuyển đến nhụy. Sau đó xảy ra thụ tinh để hình thành hạt và quả.
+- Sinh sản hữu tính ở động vật: Gồm quá trình đực cái giao phối, thụ tinh tạo hợp tử. Thụ tinh có thể là thụ tinh ngoài hoặc thụ tinh trong cơ thể mẹ.
+
+**So sánh sinh sản vô tính và hữu tính**
+
+| Tiêu chí | Vô tính | Hữu tính |
+|---|---|---|
+| Giao tử | Không có | Có giao tử đực và cái, thụ tinh |
+| Số cơ thể mẹ | Một | Thường hai (hoặc hai loại giao tử) |
+| Đặc điểm con | Giống hệt mẹ | Mang đặc điểm cả bố, mẹ, đa dạng hơn |
+| Ví dụ | Khoai tây, thuỷ tức | Lúa, ngô, gà, người |
+
+**Cấu tạo hoa**
+- Hoa gồm cuống, đài, cánh hoa, nhị và nhuỵ. **Nhị** gồm chỉ nhị và bao phấn chứa hạt phấn (giao tử đực). **Nhuỵ** gồm đầu nhuỵ, vòi nhuỵ và bầu nhuỵ chứa noãn (giao tử cái).
+- **Hoa lưỡng tính:** có cả nhị và nhuỵ (hoa hồng, bưởi, dâm bụt).
+- **Hoa đơn tính:** chỉ có nhị (hoa đực) hoặc chỉ có nhuỵ (hoa cái). Cây bí có hoa đực và hoa cái riêng; ở ngô, hoa đực nằm ở bông cờ trên đỉnh, hoa cái ở bắp (râu ngô là vòi nhuỵ).
+
+**Thụ phấn, thụ tinh và hình thành quả, hạt**
+- **Thụ phấn:** hạt phấn tới đầu nhuỵ. Tự thụ phấn là hạt phấn rơi vào nhuỵ của cùng hoa (hoặc cùng cây); giao phấn là hạt phấn của hoa khác. Thụ phấn nhờ gió: hoa nhỏ, không sặc sỡ, nhiều phấn nhẹ (ngô, lúa). Nhờ côn trùng: hoa to, màu sắc, mùi thơm, có mật (bưởi, bí).
+- **Thụ tinh:** hạt phấn nảy ống phấn, giao tử đực đi theo ống đến noãn và kết hợp với giao tử cái tạo hợp tử. Hợp tử phát triển thành phôi; noãn thành hạt; bầu nhuỵ thành quả.
+
+**Động vật đẻ trứng và đẻ con**
+- **Đẻ trứng:** thụ tinh trong (gà, chim) hoặc thụ tinh ngoài ở môi trường nước (cá, ếch). Trứng phát triển ngoài cơ thể mẹ, nhờ chất dinh dưỡng của noãn hoàng; có loài ấp trứng.
+- **Đẻ con:** thú và người thụ tinh trong, phôi phát triển trong cơ thể mẹ, nhận chất qua nhau thai, con sinh ra được nuôi bằng sữa.
+- So sánh: đẻ con thường được bảo vệ tốt hơn trước khi ra đời, tỉ lệ sống cao hơn.
+
+**Vai trò và ứng dụng:** sinh sản hữu tính tạo đa dạng di truyền. Người ta tận dụng bằng lai giống để tạo giống mới: lúa, ngô lai năng suất cao; lai bò, lợn để tăng sản lượng thịt, sữa.
+
+## Ví dụ
+**Ví dụ 1.** Quá trình thụ phấn ở hoa hồng diễn ra khi hạt phấn bay từ nhị đến đầu nhụy nhờ gió hoặc côn trùng.
+Bước 1. Hạt phấn tiếp xúc với đầu nhụy và nảy mầm thành ống phấn.
+Bước 2. Giao tử đực kết hợp với giao tử cái trong noãn để thực hiện thụ tinh tạo thành hợp tử.
+
+**Ví dụ 2.** Ở gà, quá trình sinh sản hữu tính diễn ra qua thụ tinh trong.
+Bước 1. Gà trống và gà mái giao phối để truyền tinh trùng vào cơ thể gà mái.
+Bước 2. Trứng được thụ tinh trong cơ thể mẹ trước khi đẻ ra ngoài và ấp thành gà con.
+
+**Ví dụ 3.** Hoa bí đực và hoa bí cái có thể tự thụ phấn trên cùng một hoa không? Vì sao?
+Bước 1. Hoa đực chỉ có nhị, hoa cái chỉ có nhuỵ, đều là hoa đơn tính.
+Bước 2. Hạt phấn từ hoa đực phải chuyển sang hoa cái nhờ côn trùng hoặc người.
+Bước 3. Một hoa đơn tính không tự thụ phấn trong chính hoa đó.
+
+**Ví dụ 4.** Vì sao ngô cần trồng thành một vạt rộng thay vì một hàng đơn lẻ?
+Bước 1. Ngô thụ phấn nhờ gió, hạt phấn từ bông cờ bay xuống râu ngô.
+Bước 2. Trồng dày nhiều cây thì có nhiều phấn rơi trúng râu hơn.
+Bước 3. Bắp có nhiều hạt hơn, ít bị khuyết hạt.
+
+## Dễ nhầm
+- Nhầm lẫn giữa sinh sản vô tính và hữu tính do không chú ý đến sự có hay không quá trình kết hợp giao tử đực và giao tử cái.
+
+## Tóm tắt
+- Sinh sản hữu tính là hình thức sinh sản có sự kết hợp giữa giao tử đực và giao tử cái qua thụ tinh để tạo hợp tử.
+- Hình thức này giúp tạo ra thế hệ con đa dạng về di truyền, thích nghi cao với môi trường.
+
+CÂU HỎI
+1. Bản chất của quá trình sinh sản hữu tính ở sinh vật là gì?
+A. Sự phân chia tế bào chất và nhân không qua thụ tinh.
+B. Sự kết hợp giữa giao tử đực và giao tử cái tạo hợp tử.
+C. Sự phát triển của cơ thể mới từ một phần cơ thể mẹ.
+D. Sự nảy chồi trực tiếp từ cơ thể sinh vật ban đầu.
+2. Cơ quan sinh sản chủ yếu của loài thực vật có hoa là gì?
+A. Rễ cây.
+B. Thân cây.
+C. Lá cây.
+D. Hoa.
+3. Hình thức thụ tinh nào diễn ra bên ngoài cơ thể của con cái?
+A. Thụ tinh trong.
+B. Thụ tinh kép.
+C. Thụ tinh ngoài.
+D. Thụ tinh đơn.
+4. Ưu điểm nổi bật của sinh sản hữu tính so với sinh sản vô tính là gì?
+A. Tạo ra thế hệ con hoàn toàn giống hệt cơ thể mẹ.
+B. Tạo ra sự đa dạng di truyền giúp thích nghi tốt hơn.
+C. Tốc độ tạo ra cá thể mới nhanh hơn trong thời gian ngắn.
+D. Không cần tiêu tốn năng lượng để tìm kiếm bạn tình.
+5. Hoa nào sau đây là hoa đơn tính?
+A. Hoa hồng
+B. Hoa dâm bụt
+C. Hoa bưởi
+D. Hoa bí
+6. Điểm khác nhau giữa động vật đẻ trứng và động vật đẻ con là gì?
+A. Đẻ con thì phôi phát triển trong cơ thể mẹ, đẻ trứng thì phát triển ngoài cơ thể mẹ
+B. Đẻ trứng không có thụ tinh
+C. Đẻ con không cần giao tử
+D. Đẻ trứng thì con non luôn được nuôi bằng sữa
+
+### khtn-7-2-lesson-41 (Khoa học tự nhiên 7: Một số yếu tố ảnh hưởng và điều hoà, điều khiển sinh sản ở sinh vật)
+## Mục tiêu
+- Nêu được một số yếu tố chủ yếu ảnh hưởng đến sinh sản ở sinh vật.
+- Lấy được ví dụ thực tế về điều hòa và điều khiển sinh sản ở sinh vật.
+
+## Kiến thức cần nhớ
+Em thấy cây trồng hay vật nuôi nhà mình lớn lên và sinh sản tốt hơn khi được chăm sóc đầy đủ phải không. Quá trình sinh sản ở sinh vật chịu ảnh hưởng lớn từ các yếu tố môi trường và con người có thể chủ động điều khiển chúng.
+- Các yếu tố môi trường ảnh hưởng đến sinh sản gồm nhiệt độ, ánh sáng, độ ẩm và dinh dưỡng.
+- Nhiệt độ quá cao hoặc quá thấp làm giảm khả năng sinh sản của sinh vật.
+- Thiếu dinh dưỡng khiến động vật chậm dậy thì hoặc giảm số lượng trứng và tinh trùng.
+- Con người ứng dụng hiểu biết này để điều hòa và điều khiển sinh sản nhằm tăng năng suất.
+- Các biện pháp phổ biến gồm chiếu sáng nhân tạo cho cây ra trái vụ, cung cấp thức ăn đầy đủ, dùng hormone nhân tạo hoặc thụ tinh nhân tạo.
+
+**Thụ phấn nhân tạo ở cây trồng**
+- Khi tự nhiên thụ phấn kém (ít côn trùng, trời mưa, trồng trong nhà lưới), người ta lấy hạt phấn từ hoa đực quét lên đầu nhuỵ hoa cái. Cách này dùng cho bí, dưa, ngô trồng thí nghiệm, vani...
+- Lợi ích: tăng tỉ lệ đậu quả, quả to đều, và dùng để lai tạo giống mới.
+
+**Điều khiển số con và giới tính trong chăn nuôi**
+- **Số con:** chọn con giống khoẻ, cho ăn đủ dinh dưỡng; dùng thụ tinh nhân tạo (lấy tinh dịch con đực tốt thụ tinh cho nhiều con cái); dùng hormone theo hướng dẫn của người có chuyên môn để nhiều con cái cùng động dục; nuôi cá ở ao riêng, tiêm kích thích cho cá đẻ đồng loạt.
+- **Giới tính:** nhiều loài, giới tính do nhiễm sắc thể quy định. Ở một số loài như rùa, cá sấu, nhiệt độ ấp trứng làm thay đổi tỉ lệ đực - cái. Người nuôi cá rô phi thường chọn nuôi cá đực vì cá đực lớn nhanh hơn.
+- Đây là những ứng dụng giúp tăng sản lượng; cần làm đúng quy trình, không dùng chất cấm, không làm hại vật nuôi.
+
+**Bảo vệ côn trùng thụ phấn**
+- Ong, bướm, ruồi hoa... mang hạt phấn từ hoa này sang hoa khác giúp nhiều loài cây đậu quả, tạo hạt. Thiếu côn trùng thụ phấn thì quả ít, méo, năng suất giảm.
+- Thuốc trừ sâu phun bừa bãi giết cả ong, bướm; phá tổ, chặt cây, mất nơi ở cũng làm số lượng giảm.
+- Biện pháp bảo vệ: phun thuốc đúng liều, tránh phun khi cây đang ra hoa, ưu tiên thuốc ít độc hoặc biện pháp sinh học; trồng hoa quanh vườn; giữ cây xanh; nuôi ong lấy mật; không phá tổ ong.
+
+## Ví dụ
+**Ví dụ 1.** Giải thích vì sao người trồng thanh long thường thắp đèn vào ban đêm ở các tỉnh miền Nam nước ta.
+Bước 1. Xác định yếu tố ảnh hưởng là ánh sáng và thời gian chiếu sáng.
+Bước 2. Thắp đèn giúp kéo dài thời gian chiếu sáng trong ngày, kích thích cây thanh long ra hoa trái vụ để thu hoạch nhiều quả hơn.
+
+**Ví dụ 2.** Vườn bí trong nhà lưới có ít côn trùng nên hoa nở nhiều nhưng quả ít. Làm thế nào?
+Bước 1. Nguyên nhân: hoa đực và cái đơn tính, thiếu côn trùng mang phấn.
+Bước 2. Cách khắc phục: sáng sớm hái hoa đực, chạm bao phấn vào đầu nhuỵ hoa cái.
+Bước 3. Thụ phấn thành công thì bầu nhuỵ lớn lên thành quả.
+
+**Ví dụ 3.** Tại sao nên phun thuốc trừ sâu vào chiều tối, tránh lúc ong đang bay?
+Bước 1. Ban ngày ong đi lấy mật, tiếp xúc thuốc sẽ chết hoặc mang thuốc về tổ.
+Bước 2. Chiều tối ong đã về tổ, ít bị ảnh hưởng hơn.
+Bước 3. Nhờ vậy vẫn trừ sâu mà bảo vệ ong thụ phấn.
+
+## Dễ nhầm
+- Nhầm lẫn giữa yếu tố dinh dưỡng và nhiệt độ khi giải thích sự giảm sinh sản của động vật mùa đông.
+
+## Tóm tắt
+- Sinh sản ở sinh vật chịu ảnh hưởng bởi nhiệt độ, ánh sáng, độ ẩm và thức ăn.
+- Con người chủ động điều khiển sinh sản bằng cách thay đổi môi trường và dùng chất kích thích.
+
+CÂU HỎI
+1. Yếu tố nào sau đây là môi trường bên ngoài ảnh hưởng trực tiếp đến quá trình sinh sản của sinh vật?
+A. Số lượng tế bào sinh dưỡng trong cơ thể
+B. Nhiệt độ và ánh sáng chiếu sáng hàng ngày
+C. Tốc độ di chuyển của máu trong hệ mạch
+D. Khối lượng xương và cơ của động vật
+2. Biện pháp nào dưới đây giúp điều khiển sinh sản ở thực vật nhằm thu hoạch trái vụ?
+A. Giảm lượng nước tưới tiêu cho cây trồng vào mùa mưa
+B. Thắp đèn chiếu sáng ban đêm để kéo dài thời gian ngày
+C. Chặt bớt cành lá già để cây tập trung dinh dưỡng vào thân
+D. Đưa cây vào trong tối hoàn toàn để hạn chế quang hợp
+3. Khi động vật nuôi bị thiếu hụt nghiêm trọng chất dinh dưỡng, hiện tượng nào thường xảy ra?
+A. Quá trình sinh sản bị trì hoãn hoặc số lượng con non giảm
+B. Cơ thể tự động sinh sản nhanh hơn để thích nghi với đói kém
+C. Động vật chuyển sang hình thức sinh sản vô tính thay hữu tính
+D. Nhiệt độ cơ thể tăng lên cao để bù đắp năng lượng bị thiếu
+4. Ứng dụng nào sau đây không dùng để điều khiển sinh sản ở động vật?
+A. Tiêm hormone sinh dục nhân tạo để kích thích rụng trứng
+B. Chiếu đèn sưởi ấm chuồng nuôi vào những ngày mùa đông
+C. Cho động vật ăn uống đầy đủ chất dinh dưỡng theo từng lứa tuổi
+D. Cắt tỉa cành cây ăn quả sau mỗi vụ thu hoạch để kích thích nảy chồi
+5. Biện pháp nào giúp bảo vệ ong thụ phấn?
+A. Phun thuốc trừ sâu mạnh khi cây đang nở hoa
+B. Phá bỏ các tổ ong quanh vườn
+C. Chặt hết cây hoa để vườn gọn gàng
+D. Trồng thêm hoa và hạn chế dùng thuốc trừ sâu độc
+6. Khi trồng bí trong nhà lưới ít côn trùng, người trồng nên làm gì để tăng đậu quả?
+A. Tưới thật nhiều nước cho hoa đực
+B. Thụ phấn nhân tạo bằng cách chuyển phấn từ hoa đực sang hoa cái
+C. Cắt bỏ hết hoa cái
+D. Che kín cây suốt ngày
+
+### khtn-7-2-lesson-42 (Khoa học tự nhiên 7: Cơ thể sinh vật là một thể thống nhất)
+## Mục tiêu
+- Nêu được mối quan hệ gắn bó giữa các cơ quan và hệ cơ quan trong cơ thể sinh vật.
+- Giải thích vì sao cơ thể sinh vật là một thể thống nhất thông qua các hoạt động sống.
+
+## Kiến thức cần nhớ
+Em có bao giờ tự hỏi vì sao khi ta chạy nhanh, tim lại đập mạnh hơn và ta thở dốc hơn không. Đó là vì cơ thể chúng ta không phải là những bộ phận rời rạc mà là một khối thống nhất hoạt động nhịp nhàng.
+
+- Các tế bào cấu tạo nên mô, mô tạo nên cơ quan, cơ quan tạo nên hệ cơ quan và cuối cùng cấu thành cơ thể hoàn chỉnh.
+- Mọi hoạt động sống như trao đổi chất, cảm ứng và sinh sản đều có sự phối hợp nhịp nhàng của nhiều cơ quan.
+- Hệ thần kinh và hệ nội tiết đóng vai trò chủ đạo trong việc điều hòa, phối hợp hoạt động của các cơ quan.
+- Khi một cơ quan bị bệnh, toàn bộ cơ thể sẽ chịu ảnh hưởng và mệt mỏi theo.
+
+**Sơ đồ tế bào - cơ thể - môi trường**
+Tế bào là đơn vị cơ bản; nhiều tế bào cùng loại hợp thành mô; mô tạo thành cơ quan; cơ quan hợp thành hệ cơ quan; hệ cơ quan phối hợp thành cơ thể. Cơ thể luôn trao đổi chất với môi trường: lấy nước, chất dinh dưỡng, oxygen từ môi trường và thải ra carbon dioxide, nước tiểu, mồ hôi.
+
+Có thể ghi gọn theo sơ đồ:
+Môi trường → (lấy chất, nhận kích thích) → Cơ thể (hệ cơ quan → cơ quan → mô → tế bào) → (thải chất, phản ứng) → Môi trường.
+
+**Quan hệ giữa các hoạt động sống**
+- **Trao đổi chất** cung cấp năng lượng và nguyên liệu cho mọi hoạt động.
+- **Sinh trưởng** làm cơ thể lớn lên, cần nhiều chất hơn; lúc đó trao đổi chất tăng.
+- **Cảm ứng** giúp sinh vật phát hiện thức ăn, tránh nguy hiểm, nhờ vậy duy trì trao đổi chất và sinh trưởng.
+- **Sinh sản** tạo cá thể mới, duy trì loài; chỉ diễn ra tốt khi cơ thể trao đổi chất và sinh trưởng bình thường.
+- Nếu một hoạt động rối loạn, các hoạt động khác bị ảnh hưởng.
+
+Ở thực vật: lá quang hợp tạo chất hữu cơ, rễ hút nước, thân vận chuyển; các bộ phận phối hợp để cây lớn lên, ra hoa, kết hạt.
+
+## Ví dụ
+**Ví dụ 1.** Giải thích mối liên hệ giữa hệ tiêu hóa và hệ vận động khi em đá bóng.
+Bước 1. Hệ tiêu hóa lấy thức ăn và biến đổi thành chất dinh dưỡng để cung cấp năng lượng cho cơ thể.
+Bước 2. Hệ vận động, cụ thể là các cơ và xương, sử dụng năng lượng đó để co duỗi giúp chân em đá bóng.
+
+**Ví dụ 2.** Dùng sơ đồ để giải thích vì sao khi em nhìn thấy mèo chạy lại gần, chim bay lên.
+Bước 1. Môi trường (mèo) tác động lên mắt chim, là kích thích.
+Bước 2. Thần kinh truyền tín hiệu, cơ cánh co nhanh nên chim bay lên. Cơ cần năng lượng, nên hô hấp, tuần hoàn tăng.
+Bước 3. Chim tránh nguy hiểm, tiếp tục kiếm ăn, sinh trưởng và sinh sản: các hoạt động gắn với nhau.
+
+**Ví dụ 3.** Một cây thiếu nước bị héo, ra hoa ít. Giải thích bằng quan hệ các hoạt động.
+Bước 1. Thiếu nước làm trao đổi chất yếu (quang hợp giảm).
+Bước 2. Cây ít chất hữu cơ nên sinh trưởng chậm.
+Bước 3. Không đủ chất cho hoa nên sinh sản giảm.
+
+## Dễ nhầm
+- Nhiều bạn nghĩ các cơ quan trong cơ thể hoạt động hoàn toàn độc lập với nhau.
+
+## Tóm tắt
+- Cơ thể sinh vật là một thể thống nhất nhờ sự phối hợp hoạt động của tất cả các cơ quan và hệ cơ quan.
+- Hệ thần kinh và hệ nội tiết giữ vai trò điều hòa chính trong cơ thể.
+
+CÂU HỎI
+1. Hoạt động nào sau đây thể hiện rõ nhất cơ thể sinh vật là một thể thống nhất?
+A. Tim đập nhanh và ta thở hổn hển khi vận động mạnh để cung cấp đủ khí oxy.
+B. Tóc và móng tay mọc dài ra mỗi ngày mà không cần sự can thiệp của dạ dày.
+C. Dạ dày tiêu hóa thức ăn trong ống tiêu hóa mà không cần sự tham gia của tim.
+D. Xương tay cử động linh hoạt mà không phụ thuộc vào năng lượng từ chất dinh dưỡng.
+2. Hệ cơ quan nào đóng vai trò chủ đạo trong việc điều hòa và phối hợp hoạt động của toàn bộ cơ thể sinh vật?
+A. Hệ tiêu hóa và hệ bài tiết.
+B. Hệ thần kinh và hệ nội tiết.
+C. Hệ vận động và hệ hô hấp.
+D. Hệ sinh sản và hệ tuần hoàn.
+3. Phát biểu nào sau đây là đúng khi nói về mối quan hệ giữa các bộ phận trong cơ thể sinh vật?
+A. Các cơ quan hoạt động riêng lẻ và không hề có sự liên quan gì đến nhau trong mọi tình huống.
+B. Chỉ có hệ thần kinh mới làm việc, còn các hệ cơ quan khác trong cơ thể hoàn toàn nghỉ ngơi.
+C. Cơ thể sinh vật là một thể thống nhất, nếu một cơ quan bị bệnh thì các cơ quan khác cũng bị ảnh hưởng.
+D. Khi một cơ quan bị tổn thương, các cơ quan còn lại sẽ tự động thay thế hoàn toàn chức năng của nó.
+4. Vì sao nói sự trao đổi chất và chuyển hóa năng lượng minh họa cho tính thống nhất của cơ thể?
+A. Vì quá trình này chỉ diễn ra ở một cơ quan duy nhất là dạ dày mà không cần các cơ quan khác.
+B. Vì nó cần sự tham gia phối hợp của nhiều cơ quan như tiêu hóa, hô hấp, tuần hoàn và bài tiết.
+C. Vì năng lượng được tạo ra chỉ để dùng riêng cho hoạt động của hệ thần kinh trung ương.
+D. Vì chất dinh dưỡng hấp thụ vào cơ thể sẽ được giữ lại hoàn toàn ở gan mà không đi đâu khác.
+5. Mối quan hệ nào đúng giữa trao đổi chất và sinh trưởng ở sinh vật?
+A. Trao đổi chất cung cấp chất và năng lượng cho sinh trưởng
+B. Sinh trưởng xảy ra mà không cần trao đổi chất
+C. Hai quá trình hoàn toàn độc lập
+D. Sinh trưởng làm ngừng trao đổi chất
+6. Trong sơ đồ "môi trường - cơ thể - môi trường", cơ thể trả lại cho môi trường cái gì?
+A. Chỉ oxygen
+B. Chỉ nước uống
+C. Nguyên liệu quang hợp
+D. Chất thải như carbon dioxide, nước tiểu, mồ hôi

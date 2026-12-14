@@ -21,9 +21,29 @@ Khi em xem một bộ phim buồn về sự chia ly của người thân, em th�
 - Nội dung chính: Phản ánh những mâu thuẫn gay gắt trong xã hội và tình yêu, đặt con người vào những thử thách nghiệt ngã và nỗi đau khổ tột cùng.
 - Kỹ năng đọc hiểu: Cần chú ý phân tích xung đột, hành động và ngôn ngữ nhân vật để hiểu rõ tư tưởng của tác giả.
 
+**Các yếu tố của bi kịch.**
+- *Xung đột bi kịch*: va chạm giữa khát vọng, lí tưởng đẹp của con người với thế lực hoặc hoàn cảnh cản trở. Xung đột có thể ở bên ngoài (giữa nhân vật với nhân vật, với xã hội) hoặc ở bên trong (giằng xé trong lòng nhân vật). Kết cục thường là mất mát, đau thương, nhưng khiến người xem xót thương và suy ngẫm.
+- *Hành động kịch*: việc làm, lời nói, cử chỉ của nhân vật nhằm đạt mục đích, làm xung đột phát triển. Có hành động thì kịch mới tiến lên.
+- *Cốt truyện*: thường có các phần mở đầu, thắt nút, phát triển, cao trào, kết thúc. Bi kịch thường đi đến cao trào là lúc xung đột gay gắt nhất.
+- *Nhân vật*: người có khát vọng đẹp, đi vào xung đột và chịu đau khổ hay hi sinh.
+- *Lời thoại*: lời nhân vật nói. Có đối thoại (nói với nhau), độc thoại (nói một mình để bộc lộ suy nghĩ), bàng thoại (nói riêng với khán giả). Lời chỉ dẫn sân khấu ghi động tác, cảnh trí, không phải lời nhân vật.
+
 ## Ví dụ
 **Ví dụ 1.** Phân tích đoạn trích Rô-mê-ô và Giu-li-ét.
 Bước 1. Xác định tình huống bi kịch của hai nhân vật chính trong hoàn cảnh thù hận gia đình.
+
+**Ví dụ 2.** Phân tích xung đột trong *Rô-mê-ô và Giu-li-ét* của Uy-li-am Sếch-xpia.
+Bước 1. Hai nhân vật yêu nhau, nhưng gia đình hai bên là kẻ thù của nhau.
+Bước 2. Xung đột: tình yêu chân thành của hai người va chạm với mối thù truyền kiếp của hai dòng họ.
+Bước 3. Hành động: họ bí mật gặp gỡ, kết hôn, tìm cách ở bên nhau; mỗi hành động làm xung đột căng thêm.
+Bước 4. Kết cục: cả hai chết, hai gia đình mới nhận ra mối thù vô lí. Cái chết gợi xót thương và lên án sự thù hận.
+
+**Ví dụ 3.** Phân tích một lời thoại tự đặt trong kịch bản nhỏ.
+Con (cúi đầu): Bố ơi, con muốn đi học xa.
+Bố (quay đi, nhìn ra cửa sổ): Nhà mình chỉ có mình con...
+Bước 1. Chỉ dẫn sân khấu “cúi đầu”, “quay đi” cho thấy cả hai đều ngần ngại.
+Bước 2. Lời con nêu khát vọng; lời bố bỏ lửng, cho thấy giằng xé giữa thương con và muốn giữ con.
+Bước 3. Xung đột nhẹ ở đây là giữa khát vọng của con và nỗi lo của cha; hành động và lời thoại cùng đẩy xung đột phát triển.
 
 ## Dễ nhầm
 - Nhầm lẫn giữa xung đột xã hội bên ngoài và xung đột tâm lý bên trong nhân vật kịch.
@@ -64,3 +84,19 @@ C. Phân tích xung đột, hành động và lời thoại của nhân vật.
 D. Khen ngợi bối cảnh sân khấu và trang phục diễn viên.
 Đáp án: C
 Giải thích: Khi phân tích tác phẩm kịch, trọng tâm là làm rõ xung đột kịch, hành động và lời thoại để thấy được giá trị nội dung và nghệ thuật.
+
+5. Xung đột bi kịch thường là va chạm giữa những yếu tố nào?
+A. Hai bạn cùng chơi một trò chơi
+B. Nhân vật chính và người chỉ dẫn sân khấu
+C. Thời gian diễn ra vở kịch và thời gian viết kịch
+D. Khát vọng đẹp của con người và thế lực hoặc hoàn cảnh cản trở
+Đáp án: D
+Giải thích: Bi kịch đặt con người có khát vọng đẹp vào xung đột với điều ngăn cản, dẫn đến mất mát.
+
+6. Nhân vật nói một mình để bộc lộ suy nghĩ trong kịch gọi là gì?
+A. Độc thoại
+B. Đối thoại
+C. Chỉ dẫn sân khấu
+D. Hồi kết
+Đáp án: A
+Giải thích: Độc thoại là lời nhân vật nói với chính mình, giúp người xem biết nội tâm nhân vật.

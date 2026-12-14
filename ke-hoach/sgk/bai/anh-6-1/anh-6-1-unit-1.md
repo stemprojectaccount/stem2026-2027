@@ -58,6 +58,43 @@ Với he, she, it, động từ thường thêm s: plays, wears. Từ tận cùn
 
 **Giới thiệu một người:** "Linh, this is Nam. He's my new classmate." Linh đáp: "Nice to meet you, Nam."
 
+**Từ vựng chủ đề mở rộng**
+- **pencil case** /ˈpensl keɪs/ (n): hộp bút
+- **ruler** /ˈruːlə/ (n): thước kẻ
+- **textbook** /ˈtekstbʊk/ (n): sách giáo khoa
+- **timetable** /ˈtaɪmteɪbl/ (n): thời khóa biểu
+- **subject** /ˈsʌbdʒɪkt/ (n): môn học
+- **break** /breɪk/ (n): giờ ra chơi
+- **playground** /ˈpleɪɡraʊnd/ (n): sân chơi
+- **library** /ˈlaɪbrəri/ (n): thư viện
+- **join** /dʒɔɪn/ (v): tham gia
+- **weekday** /ˈwiːkdeɪ/ (n): ngày trong tuần (thứ Hai đến thứ Sáu)
+
+**Ngữ pháp: câu hỏi Yes/No và giới từ thời gian**
+- Công thức: Do/Does + chủ ngữ + động từ gốc? Trả lời: Yes, I do. / No, she doesn't. Với be: Is/Are + chủ ngữ + ...? Yes, he is.
+- Giới từ thời gian: **at** + giờ (at 7 a.m.), **on** + thứ, ngày (on Monday), **in** + tháng, mùa, năm (in July).
+- Đúng: Does she like art? Yes, she does. Her class starts at 7 a.m. on Monday.
+- Sai: Does she likes art? / Her class starts on 7 a.m. (giờ phải dùng at).
+
+**Conversation** (luyện nói theo cặp)
+A: Hi, I'm Nam. Are you a new student?
+B: Yes, I am. My name is Mai.
+A: Nice to meet you. Do you like maths?
+B: No, I don't. I like English.
+A: Does your class have English on Monday?
+B: Yes, it does. It starts at 7.30 a.m.
+A: Great! Let's go to the library at break.
+B: OK. Thank you!
+Tự nói: giới thiệu tên và lớp của em trong 3 câu; nói em thường làm gì ở giờ ra chơi.
+
+**Reading**
+I am Mai, and I am in Class 6A. I go to school at 7 a.m. on weekdays. I usually walk with my classmate, Lan. We have four lessons in the morning. My favourite subject is English because the teacher is kind. At break, Lan and I often play in the playground. Sometimes we read books in the library. On Saturday, I don't have lessons. I help my mother at home, and I do my homework in the evening. I wear a uniform every day. My classmates are friendly. I like my school very much.
+Từ khó: weekday (ngày đi học trong tuần), kind (tốt bụng), playground (sân chơi), uniform (đồng phục).
+
+**Writing**
+Khung 5 câu: (1) My name is ... (2) I am in Class ... (3) I go to school at ... (4) My favourite subject is ... because ... (5) At break, I ...
+Mẫu: My name is Nam. I am in Class 6B. I go to school at 6.45 a.m. My favourite subject is maths because it is interesting. At break, I often play football with my friends.
+
 ## Ví dụ
 **Ví dụ 1.** Put the verbs in the correct form: "Lan (go) ...... to school by bike. She (not have) ...... lessons on Sunday."
 Bước 1. Lan và she là ngôi thứ ba số ít.
@@ -110,3 +147,19 @@ C. Trang, do you like Huy? He wears a uniform.
 D. Trang, Huy never plays chess with my classmates.
 Đáp án: A
 Giải thích: Khi giới thiệu một người, ta dùng "this is" rồi nói tên và một thông tin ngắn về người đó.
+
+5. According to the reading, why is English Mai's favourite subject?
+A. The teacher is kind.
+B. The lessons start early.
+C. Lan studies it too.
+D. It has no homework.
+Đáp án: A
+Giải thích: Bài đọc nói: My favourite subject is English because the teacher is kind.
+
+6. Choose the correct sentence.
+A. Does Mai goes to school at 7 a.m.?
+B. Do Mai go to school on 7 a.m.?
+C. Is Mai go to school at 7 a.m.?
+D. Does Mai go to school at 7 a.m.?
+Đáp án: D
+Giải thích: Mai là ngôi thứ ba số ít nên dùng Does, động từ giữ dạng gốc go, và giờ đi với at.

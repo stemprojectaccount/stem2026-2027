@@ -1,0 +1,60 @@
+### van-6-2-item-004
+ke-hoach/sgk/bai/van-6-2/van-6-2-item-004.md
+- [MONG] 1.4 Nghĩa yếu tố Hán Việt thông dụng (bất, phi) và từ có yếu tố đó → Dạy giả, gia; thiếu bất, phi và từ bất công, phi nghĩa; thêm bảng yếu tố Hán Việt
+
+### van-6-2-item-006
+ke-hoach/sgk/bai/van-6-2/van-6-2-item-006.md
+- [MONG] 2.3 Dấu chấm phẩy; dấu ngoặc kép (cách hiểu từ ngữ không theo nghĩa thông thường) → Có dấu chấm phẩy; thiếu hẳn dấu ngoặc kép; thêm công dụng và ví dụ
+
+### van-6-2-item-011
+ke-hoach/sgk/bai/van-6-2/van-6-2-item-011.md
+- [MONG] NGHE Tóm tắt nội dung trình bày của người khác → Chỉ nhắc cách nghe; thêm cách ghi chép và tóm tắt lời người khác, có bài tập
+
+### van-6-2-item-019
+ke-hoach/sgk/bai/van-6-2/van-6-2-item-019.md
+- [MONG] Giống và khác nhau giữa hai nhân vật trong hai văn bản → Thêm cách so sánh nhân vật hai văn bản khác nhau (bảng so sánh, ví dụ)
+
+### van-6-2-item-023
+ke-hoach/sgk/bai/van-6-2/van-6-2-item-023.md
+- [MONG] Viết bài văn kể lại một truyền thuyết hoặc cổ tích → Có kể bằng lời nhân vật; thiếu hướng dẫn viết lại truyền thuyết và cổ tích theo dàn ý
+
+### van-6-2-item-034
+ke-hoach/sgk/bai/van-6-2/van-6-2-item-034.md
+- [MONG] Tóm tắt nội dung chính văn bản nghị luận nhiều đoạn → Thêm cách tóm tắt văn bản nghị luận theo đoạn, ví dụ mẫu
+
+### van-6-2-item-036
+ke-hoach/sgk/bai/van-6-2/van-6-2-item-036.md
+- [MONG] Ý nghĩa vấn đề trong văn bản nghị luận với suy nghĩ, tình cảm bản thân → Thêm cách liên hệ vấn đề với bản thân, ví dụ trả lời
+
+### van-6-2-item-038
+ke-hoach/sgk/bai/van-6-2/van-6-2-item-038.md
+- [MONG] Viết bài văn trình bày ý kiến về một hiện tượng: vấn đề, lí lẽ, bằng chứng → Thêm yêu cầu, dàn ý chi tiết, cách nêu lí lẽ và bằng chứng, bài mẫu
+
+### van-6-2-item-043
+ke-hoach/sgk/bai/van-6-2/van-6-2-item-043.md
+- [THIEU] Đọc mở rộng: tối thiểu 9 văn bản nghị luận → Thêm danh mục văn bản nghị luận đọc thêm và phiếu đọc
+
+### van-6-2-item-046
+ke-hoach/sgk/bai/van-6-2/van-6-2-item-046.md
+- [MONG] Văn bản thông tin: chi tiết, dữ liệu, mối liên hệ với thông tin cơ bản → Thêm cách nhận biết thông tin cơ bản và chi tiết, dữ liệu phục vụ nó
+- [MONG] Tác dụng của nhan đề, sa pô, đề mục, chữ đậm, số thứ tự, dấu đầu dòng → Có nhan đề, đề mục; thiếu sa pô, chữ đậm, số thứ tự, dấu đầu dòng
+- [MONG] Vai trò phương tiện giao tiếp phi ngôn ngữ (hình ảnh, số liệu) → Mới nhắc số liệu, tranh ảnh; thêm giải thích vai trò và cách đọc hình ảnh, số liệu
+- [MONG] 4.2 Phương tiện giao tiếp phi ngôn ngữ: hình ảnh, số liệu → Thêm bài riêng về cách dùng và đọc hình ảnh, số liệu, sơ đồ trong giao tiếp
+
+### van-6-2-item-048
+ke-hoach/sgk/bai/van-6-2/van-6-2-item-048.md
+- [MONG] Tóm tắt ý chính mỗi đoạn văn bản thông tin nhiều đoạn → Thêm cách tóm tắt ý từng đoạn, ví dụ mẫu
+- [MONG] Cách triển khai theo trật tự thời gian và quan hệ nhân quả → Nhân quả chỉ nhắc một dòng, thời gian chưa giải thích; thêm định nghĩa và ví dụ phân biệt
+
+### van-6-2-item-050
+ke-hoach/sgk/bai/van-6-2/van-6-2-item-050.md
+- [MONG] Vấn đề trong văn bản thông tin liên quan suy nghĩ, hành động bản thân → Thêm cách liên hệ vấn đề với hành động cụ thể của bản thân
+
+### van-6-2-item-058
+ke-hoach/sgk/bai/van-6-2/van-6-2-item-058.md
+- [THIEU] Đọc mở rộng: tối thiểu 18 văn bản thông tin → Thêm danh mục văn bản thông tin đọc thêm và phiếu đọc
+
+### van-6-2-unit-8
+ke-hoach/sgk/bai/van-6-2/van-6-2-unit-8.md
+- [MONG] Nghị luận: ý kiến, lí lẽ, bằng chứng và mối liên hệ giữa chúng → Chỉ có ba câu hỏi nhận diện; thêm phân tích mối liên hệ ý kiến-lí lẽ-bằng chứng
+- [MONG] Đặc điểm nổi bật của văn bản nghị luận → Thêm khái niệm, đặc điểm và phân biệt nghị luận xã hội, văn học

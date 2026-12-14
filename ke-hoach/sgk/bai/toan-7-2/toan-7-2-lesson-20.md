@@ -24,6 +24,10 @@ Nhân hai vế với $bd$ sẽ cho $ad=bc$. Như vậy tích hai ngoại tỉ b�
 
 Khi cả bốn số khác 0, ta còn có thể lập tỉ lệ thức $\frac ac=\frac bd$ từ cùng đẳng thức tích. Hãy kiểm tra bằng cách nhân chéo sau mỗi lần đổi vị trí.
 
+**Lập tỉ lệ thức từ đẳng thức tích.** Từ $ad=bc$ với cả bốn số khác 0, ta viết được bốn tỉ lệ thức: $\frac ab=\frac cd$, $\frac ac=\frac bd$, $\frac db=\frac ca$, $\frac dc=\frac ba$. Mỗi lần đổi, em kiểm tra lại bằng cách nhân chéo ra cùng tích $ad=bc$.
+
+**Tìm số hạng chưa biết.** Nếu tử hoặc mẫu của tỉ số chứa biểu thức, vẫn nhân chéo rồi giải như thường. Cuối cùng thay lại để kiểm tra mẫu khác 0.
+
 ## Ví dụ
 **Ví dụ 1.** Hai tỉ số $(-6):9$ và $8:(-12)$ có lập thành tỉ lệ thức không?
 
@@ -35,6 +39,16 @@ Khi cả bốn số khác 0, ta còn có thể lập tỉ lệ thức $\frac ac=
 
 - Gọi chiều cao mới là $x$ cm, $x>0$. Giữ cùng thứ tự rộng chia cao, ta có $\frac{15}{10}=\frac9x$.
 - Nhân chéo được $15x=90$, suy ra $x=6$. Kiểm tra $\frac96=\frac32=\frac{15}{10}$. Ảnh mới cao 6 cm.
+
+**Ví dụ 3.** Tìm $x$ biết $\frac{x+1}{5}=\frac{6}{10}$.
+
+- Nhân chéo: $10(x+1)=5\cdot6=30$.
+- Suy ra $x+1=3$ nên $x=2$. Thử lại: $\frac35=\frac6{10}$, đúng.
+
+**Ví dụ 4.** Từ $3\cdot20=4\cdot15$, lập một tỉ lệ thức.
+
+- Lấy hai ngoại tỉ là 3 và 20, hai trung tỉ là 4 và 15, được $\frac34=\frac{15}{20}$.
+- Kiểm tra: cả hai vế bằng $0{,}75$.
 
 ## Dễ nhầm
 - Đổi các độ dài về cùng đơn vị trước khi lập tỉ số.
@@ -78,3 +92,18 @@ D. 40
 Đáp án: C
 Giải thích: Đổi 2 m thành 200 cm rồi tính $200:50=4$.
 
+5. Tìm $x$ biết $\frac{x-2}{4}=\frac9{12}$.
+A. 3
+B. 5
+C. 7
+D. 1
+Đáp án: B
+Giải thích: $12(x-2)=36$ nên $x-2=3$ và $x=5$.
+
+6. Từ $6\cdot10=4\cdot15$ suy ra tỉ lệ thức nào đúng?
+A. $\frac64=\frac{15}{10}$
+B. $\frac6{10}=\frac{15}4$
+C. $\frac6{15}=\frac{10}4$
+D. $\frac64=\frac{10}{15}$
+Đáp án: A
+Giải thích: Tích chéo của $\frac64=\frac{15}{10}$ là $6\cdot10=4\cdot15=60$. Ba đáp án còn lại có hai tích chéo khác nhau.

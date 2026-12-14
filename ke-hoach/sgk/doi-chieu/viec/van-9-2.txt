@@ -1,0 +1,52 @@
+### van-9-2-item-050
+ke-hoach/sgk/bai/van-9-2/van-9-2-item-050.md
+- [MONG] 2.1 Biến đổi và mở rộng cấu trúc câu → Mở rộng có; thiếu thay đổi trật tự thành phần câu; thêm ví dụ và tác dụng
+
+### van-9-2-item-053
+ke-hoach/sgk/bai/van-9-2/van-9-2-item-053.md
+- [MONG] Đặc điểm văn bản giới thiệu danh lam thắng cảnh, di tích; bài phỏng vấn; quan hệ với mục đích → Có thuyết minh danh lam; thiếu hẳn bài phỏng vấn; thêm đặc điểm bài phỏng vấn
+- [THIEU] 3.4 Tham khảo, trích dẫn tài liệu để tránh đạo văn → Không bài nào dạy; thêm cách trích dẫn, ghi nguồn, diễn đạt lại, đạo văn
+- [MONG] Viết bài thuyết minh danh lam thắng cảnh, di tích, có sơ đồ, bảng biểu, hình ảnh → Chưa hướng dẫn dùng sơ đồ, bảng biểu, hình ảnh minh hoạ; thêm bài mẫu
+
+### van-9-2-item-055
+ke-hoach/sgk/bai/van-9-2/van-9-2-item-055.md
+- [MONG] Thuyết minh danh lam thắng cảnh, di tích, có sơ đồ, bảng biểu, hình ảnh → Thêm hướng dẫn nói thuyết minh có hình ảnh, sơ đồ
+
+### van-9-2-item-058
+ke-hoach/sgk/bai/van-9-2/van-9-2-item-058.md
+- [THIEU] Đọc mở rộng: tối thiểu 18 văn bản thông tin → Thêm danh mục văn bản thông tin đọc thêm và phiếu đọc
+- [THIEU] Tiến hành cuộc phỏng vấn ngắn: mục đích, nội dung, cách thức → Không bài nào dạy; thêm bài phỏng vấn, cách chuẩn bị câu hỏi và tiến hành
+
+### van-9-2-item-062
+ke-hoach/sgk/bai/van-9-2/van-9-2-item-062.md
+- [MONG] Vai trò của người đọc và bối cảnh tiếp nhận → Chỉ nhắc rào cản ngôn ngữ; thêm giải thích vai trò người đọc, bối cảnh tiếp nhận
+
+### van-9-2-item-063
+ke-hoach/sgk/bai/van-9-2/van-9-2-item-063.md
+- [MONG] Thay đổi suy nghĩ, tình cảm, lối sống, cách thưởng thức sau khi học văn bản → Thêm cách trình bày thay đổi của bản thân, ví dụ
+- [MONG] Đọc mở rộng: tối thiểu 35 văn bản văn học; học thuộc lòng thơ → Thêm danh mục đọc mở rộng, nhật kí đọc, gợi ý học thuộc thơ
+
+### van-9-2-item-066
+ke-hoach/sgk/bai/van-9-2/van-9-2-item-066.md
+- [THIEU] Nhận biết và đánh giá cách thuyết phục trong quảng cáo thương mại → Không bài nào dạy; thêm bài về cách thuyết phục của quảng cáo và đánh giá
+- [THIEU] Viết quảng cáo hoặc tờ rơi, kết hợp ngôn ngữ và phi ngôn ngữ → Không bài nào dạy; thêm đặc điểm quảng cáo, tờ rơi, bố cục, cách thiết kế
+
+### van-9-2-unit-7
+ke-hoach/sgk/bai/van-9-2/van-9-2-unit-7.md
+- [THIEU] 4.1 Sự phát triển của ngôn ngữ: từ ngữ mới và nghĩa mới → Chỉ nhắc tên trong mục tiêu; thêm khái niệm, cách hình thành từ mới, nghĩa mới, ví dụ
+
+### van-9-2-unit-8
+ke-hoach/sgk/bai/van-9-2/van-9-2-unit-8.md
+- [MONG] Phân tích mối liên hệ và vai trò của luận điểm, lí lẽ, bằng chứng với luận đề → Mới nêu các bước đọc; thêm sơ đồ lập luận và mẫu phân tích vai trò từng yếu tố
+- [MONG] Phân biệt cách trình bày khách quan và chủ quan → Mới có gợi ý chung; thêm bài phân biệt, ví dụ so sánh hai cách trình bày
+
+### van-9-2-unit-9
+ke-hoach/sgk/bai/van-9-2/van-9-2-unit-9.md
+- [MONG] Tác dụng cách trình bày thông tin: thời gian, nhân quả, phân loại, so sánh đối chiếu → Chỉ nhắc trật tự thời gian, không gian, mức độ; thêm nhân quả, phân loại, so sánh, ví dụ
+- [MONG] Quan hệ phương tiện ngôn ngữ và phi ngôn ngữ (đồ thị, sơ đồ) → Mới nhắc ảnh, bản đồ, sơ đồ; thêm cách đọc đồ thị, quan hệ với lời văn
+- [MONG] 4.3 Phương tiện phi ngôn ngữ: hình ảnh, số liệu, biểu đồ → Thêm bài riêng; thiếu biểu đồ; cách đọc và dùng
+
+### van-9-2-unit-10
+ke-hoach/sgk/bai/van-9-2/van-9-2-unit-10.md
+- [THIEU] Vận dụng hiểu biết lịch sử văn học Việt Nam để đọc hiểu → Không có bài dạy lịch sử văn học; thêm sơ lược các giai đoạn và cách vận dụng
+- [THIEU] 3. Sơ giản lịch sử văn học và vai trò đối với đọc hiểu → Không bài nào dạy; thêm sơ lược các giai đoạn văn học Việt Nam

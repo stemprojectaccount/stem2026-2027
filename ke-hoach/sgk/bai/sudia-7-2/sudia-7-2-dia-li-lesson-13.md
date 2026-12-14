@@ -31,6 +31,18 @@ Châu Mỹ là châu lục rộng lớn ở phía tây bán cầu.
 - Eo đất Trung Mỹ nối Bắc Mỹ với Nam Mỹ.
 - Cuối thế kỉ XV, Cô-lôm-bô đi về phía tây và đến châu Mỹ năm 1492. Ông nhầm tưởng nơi đến là Ấn Độ. Sự phát kiến mở ra giao lưu giữa châu Âu và châu Mỹ, mở đầu quá trình xâm chiếm thuộc địa.
 
+**Bốn chuyến đi của Cô-lôm-bô**
+- Chuyến 1 (1492 – 1493): từ Tây Ban Nha vượt Đại Tây Dương, tháng 10 năm 1492 đến quần đảo Ba-ha-ma, sau đó tới Cu-ba và đảo Ha-i-ti.
+- Chuyến 2 (1493 – 1496): đi với đoàn tàu lớn, lập khu định cư của người Tây Ban Nha ở đảo Ha-i-ti.
+- Chuyến 3 (1498 – 1500): tới đảo Tơ-ri-ni-đát và gần cửa sông Ô-ri-nô-cô, chạm vào phần đất liền Nam Mỹ.
+- Chuyến 4 (1502 – 1504): đi dọc bờ biển Trung Mỹ. Ông vẫn tin mình đã tới châu Á, nên vùng này bị gọi là "Tây Ấn". Về sau châu Mỹ lấy tên từ nhà hàng hải A-mê-ri-gô Ve-xpu-xi.
+
+**Hệ quả địa lí – lịch sử**
+- Người châu Âu lập thuộc địa, khai thác vàng bạc; bản đồ thế giới được mở rộng.
+- Thổ dân bị giết, bị bắt lao động nặng nhọc và mắc các bệnh từ châu Âu mang tới, nên dân số giảm mạnh.
+- Thiếu lao động, chủ đồn điền mua nô lệ châu Phi đưa sang, mở đầu nạn buôn bán nô lệ qua Đại Tây Dương.
+- Trao đổi giống cây, vật nuôi: từ châu Mỹ sang châu Âu có ngô, khoai tây, cà chua, ca cao; từ châu Âu sang châu Mỹ có ngựa, bò, lúa mì, mía.
+
 ## Ví dụ
 **Ví dụ 1.** Xác định vị trí châu Mỹ.
 Bước 1. Tìm châu Mỹ ở bán cầu Tây.
@@ -41,6 +53,11 @@ Bước 3. Chỉ Bắc Mỹ, Trung Mỹ, Nam Mỹ.
 Bước 1. Đi từ Tây Ban Nha sang phía tây.
 Bước 2. Đến vùng đảo Ca-ri-bê năm 1492.
 Bước 3. Nêu ý nghĩa: mở ra hiểu biết và giao lưu.
+
+**Ví dụ 3.** Nêu hệ quả của việc Cô-lôm-bô đến châu Mỹ.
+Bước 1. Về địa lí: loài người biết thêm một châu lục lớn.
+Bước 2. Về lịch sử: thuộc địa hình thành, thổ dân giảm mạnh, nô lệ châu Phi bị đưa sang.
+Bước 3. Về sinh học: trao đổi cây trồng, vật nuôi giữa hai bờ Đại Tây Dương.
 
 ## Dễ nhầm
 - Châu Mỹ gồm cả Bắc Mỹ, Trung Mỹ và Nam Mỹ.
@@ -84,3 +101,19 @@ C. Đi về phía bắc để tìm vùng đất mới.
 D. Đi về phía tây và nhầm tưởng đến Ấn Độ.
 Đáp án: D
 Giải thích: Cô-lôm-bô đi về phía tây, đến vùng đảo Ca-ri-bê năm 1492 và nhầm tưởng nơi đến là Ấn Độ.
+
+5. Cô-lôm-bô thực hiện tất cả bao nhiêu chuyến đi tới châu Mỹ?
+A. Hai chuyến
+B. Ba chuyến
+C. Bốn chuyến
+D. Năm chuyến
+Đáp án: C
+Giải thích: Ông đi bốn chuyến, từ 1492 đến 1504.
+
+6. Cây trồng nào có nguồn gốc từ châu Mỹ rồi lan sang châu Âu?
+A. Lúa mì
+B. Khoai tây
+C. Mía
+D. Cà phê
+Đáp án: B
+Giải thích: Khoai tây có nguồn gốc châu Mỹ; lúa mì và mía được người châu Âu đưa sang châu Mỹ.

@@ -24,10 +24,29 @@ Muốn biết quãng đường tại một thời điểm, tìm thời điểm �
 
 Đoạn nằm ngang cho biết quãng đường không tăng, tức là bạn đang nghỉ. Trên cùng một hệ trục, đoạn thẳng đi lên càng dốc thì tốc độ càng lớn.
 
+**Tính tốc độ từ độ dốc của đồ thị**
+- Trên đồ thị, tốc độ trong một đoạn bằng quãng đường tăng thêm chia cho thời gian tương ứng, nghĩa là độ dốc của đoạn đó: $v=\frac{s_2-s_1}{t_2-t_1}$.
+- Đoạn thẳng càng dốc (cùng tỉ lệ trục) thì tốc độ càng lớn. Đoạn nằm ngang có tốc độ bằng 0. Hai vật khác nhau vẽ trên cùng đồ thị thì vật nào đường dốc hơn là vật chuyển động nhanh hơn.
+- Tốc độ trung bình cả hành trình bằng tổng quãng đường chia cho tổng thời gian, kể cả thời gian nghỉ. Không lấy trung bình cộng của tốc độ từng đoạn.
+
+**Đồ thị có nhiều đoạn**
+Các bước: (1) Chia đồ thị thành các đoạn thẳng; (2) Với mỗi đoạn, ghi hai mốc thời gian và hai mốc quãng đường; (3) Tính tốc độ từng đoạn; (4) Nếu cần, tính tốc độ trung bình toàn bộ.
+
 ## Ví dụ
 **Ví dụ 1.** Bạn nghỉ trong bao lâu và đi được bao xa trong phút đầu? Bước 1. Đoạn ngang từ phút 2 đến phút 3 kéo dài 1 phút. Bước 2. Trong 2 phút đầu bạn đi đều được 120 m nên phút đầu đi được 60 m.
 
 **Ví dụ 2.** Tìm tốc độ trong hai phút cuối theo m/s. Bước 1. Quãng đường tăng thêm $300-120=180$ m trong $5-3=2$ phút. Bước 2. Đổi 2 phút thành 120 giây rồi tính $180:120=1{,}5$ m/s.
+
+**Ví dụ 3.** Đồ thị của một xe đạp qua các điểm (0 phút; 0 m), (4 phút; 800 m), (6 phút; 800 m), (10 phút; 1 400 m). Tính tốc độ từng đoạn và tốc độ trung bình.
+Bước 1. Đoạn 1: $\frac{800-0}{4-0}=200$ m/phút.
+Bước 2. Đoạn 2: quãng đường không đổi nên tốc độ bằng 0, xe nghỉ.
+Bước 3. Đoạn 3: $\frac{1400-800}{10-6}=150$ m/phút.
+Bước 4. Trung bình cả hành trình: $\frac{1400}{10}=140$ m/phút, tức khoảng 2,33 m/s. Không bằng trung bình cộng của 200, 0 và 150.
+
+**Ví dụ 4.** Vật A đi được 60 m trong 10 s, vật B đi được 40 m trong 10 s từ cùng điểm xuất phát. Vật nào nhanh hơn?
+Bước 1. $v_A=\frac{60}{10}=6$ m/s.
+Bước 2. $v_B=\frac{40}{10}=4$ m/s.
+Bước 3. Đồ thị của A dốc hơn nên A nhanh hơn.
 
 ## Dễ nhầm
 - Tung độ điểm cuối là tổng quãng đường từ lúc bắt đầu. Hãy trừ tung độ điểm đầu đoạn để tìm phần đi thêm.
@@ -70,3 +89,19 @@ C. 8 m
 D. 12 m
 Đáp án: B
 Giải thích: Đồ thị thẳng cho biết mỗi giây đi 3 m nên sau 2 giây đi được 6 m.
+
+5. Trên một đồ thị, đoạn nào cho biết vật có tốc độ lớn nhất?
+A. Đoạn nằm ngang
+B. Đoạn dốc nhất
+C. Đoạn thoải nhất
+D. Đoạn dài nhất theo trục ngang
+Đáp án: B
+Giải thích: Cùng tỉ lệ trục, đoạn dốc nhất có quãng đường tăng nhiều nhất trong cùng thời gian nên tốc độ lớn nhất.
+
+6. Điểm đầu (2 s; 6 m) và điểm cuối (6 s; 30 m) của một đoạn thẳng. Tốc độ của vật trong đoạn này là bao nhiêu?
+A. 6 m/s
+B. 4 m/s
+C. 5 m/s
+D. 3 m/s
+Đáp án: A
+Giải thích: Quãng đường tăng $30-6=24$ m trong $6-2=4$ s nên tốc độ là $24:4=6$ m/s.

@@ -24,12 +24,35 @@ Em hãy nghĩ về một câu thơ hay khiến em xúc động, rồi xem vì sa
   - Một số yếu tố của truyện: nhân vật, cốt truyện, tình huống, người kể chuyện.
 - Khi đọc văn bản nghị luận, em cần tìm luận điểm, lí lẽ, bằng chứng và cách lập luận.
 
+**Nội dung và hình thức của văn bản văn học.**
+- *Nội dung* là điều tác phẩm nói đến: đề tài, chủ đề, tư tưởng, tình cảm, nhân vật, sự việc.
+- *Hình thức* là cách nói điều ấy: thể loại, ngôn từ, hình ảnh, kết cấu, giọng điệu, biện pháp tu từ.
+- Hai mặt này gắn bó, không tách rời. Nội dung quyết định hình thức; hình thức làm nội dung hiện ra rõ, sinh động và có sức gợi. Cùng một nội dung nhưng hình thức khác thì sức hấp dẫn khác.
+
+**Chủ đề, tư tưởng, thông điệp, cảm hứng chủ đạo.**
+- *Chủ đề*: vấn đề chính được nêu trong tác phẩm.
+- *Tư tưởng*: nhận thức, quan điểm, thái độ của tác giả về vấn đề ấy.
+- *Thông điệp*: điều tác giả nhắn gửi người đọc.
+- *Cảm hứng chủ đạo*: tình cảm, cảm xúc bao trùm tác phẩm. Cảm hứng ấy thường tạo nên giọng điệu và dẫn tới tư tưởng.
+
+**Căn cứ xác định chủ đề, tư tưởng.** Nhan đề; nhân vật và sự việc chính; chi tiết hay hình ảnh lặp lại; từ ngữ và giọng điệu; đoạn mở đầu và đoạn kết; bối cảnh sáng tác. Không được suy đoán mà không có chi tiết trong văn bản.
+
 ## Ví dụ
 **Ví dụ 1.** Đọc một đoạn nghị luận về truyện "Người con gái Nam Xương".
 Bước 1. Xác định vấn đề bàn luận: bi kịch của con người.
 Bước 2. Tìm luận điểm: số phận người phụ nữ bị oan khuất.
 Bước 3. Tìm lí lẽ, bằng chứng: chi tiết trong truyện làm rõ bi kịch.
 Bước 4. Rút ra vẻ đẹp văn chương: tiếng nói cảm thương con người.
+
+**Ví dụ 2.** Xác định chủ đề, tư tưởng, thông điệp từ một truyện rất ngắn tự đặt:
+“Mưa to, bà Tư vẫn ngồi bán nốt mớ rau. Cậu bé đi qua, đặt chiếc ô lên tay bà rồi chạy vụt đi. Bà nhìn theo, nắm chặt cán ô, không kịp hỏi tên.”
+Bước 1. Căn cứ: sự việc (cậu bé đưa ô), chi tiết “không kịp hỏi tên”, giọng kể nhẹ nhàng.
+Bước 2. Chủ đề: sự sẻ chia, lòng tốt giữa những người xa lạ.
+Bước 3. Tư tưởng: người viết trân trọng việc tốt lặng lẽ, không đòi đáp lại.
+Bước 4. Thông điệp: những hành động nhỏ cũng có thể làm ấm lòng người khác.
+
+**Ví dụ 3.** Chỉ ra quan hệ nội dung – hình thức trong truyện trên.
+Nội dung là lòng tốt vô tư. Hình thức: câu ngắn, dồn dập như bước chạy của cậu bé; kết bỏ lửng bằng “không kịp hỏi tên”. Hình thức ấy làm ta thấy việc tốt diễn ra thoáng qua, lặng lẽ, rồi còn đọng lại trong lòng người đọc.
 
 ## Dễ nhầm
 - Nhầm luận điểm với lí lẽ: luận điểm là ý chính, lí lẽ là cách giải thích.
@@ -73,3 +96,35 @@ C. Chỉ kết cấu tác phẩm
 D. Nội dung và nghệ thuật
 Đáp án: D
 Giải thích: Vẻ đẹp văn chương gồm cả giá trị nội dung (tư tưởng, tình cảm) và nghệ thuật (ngôn từ, hình ảnh, kết cấu).
+
+5. Căn cứ nào giúp xác định đúng chủ đề của một truyện?
+A. Số trang của truyện
+B. Nhan đề, sự việc, chi tiết, giọng điệu và đoạn kết
+C. Tên nhà xuất bản
+D. Ý thích của người đọc, không cần dựa vào văn bản
+Đáp án: B
+Giải thích: Chủ đề phải được rút ra từ các yếu tố của văn bản, không phải suy đoán tùy ý.
+
+6. Tư tưởng của tác phẩm là gì?
+A. Số nhân vật trong tác phẩm
+B. Cốt truyện được kể theo thứ tự thời gian
+C. Nhận thức, quan điểm, thái độ của tác giả về vấn đề được nêu
+D. Cách trình bày bìa sách
+Đáp án: C
+Giải thích: Tư tưởng là cách tác giả nhận thức và đánh giá vấn đề, thể hiện qua toàn bộ tác phẩm.
+
+7. Câu nói nào đúng về quan hệ giữa nội dung và hình thức văn bản văn học?
+A. Hình thức không liên quan đến nội dung
+B. Chỉ nội dung quan trọng, hình thức có cũng được
+C. Hình thức quyết định tất cả, không cần nội dung
+D. Hai mặt gắn bó, hình thức giúp nội dung hiện ra sinh động
+Đáp án: D
+Giải thích: Nội dung cần có hình thức phù hợp để được thể hiện, và hình thức làm nội dung hấp dẫn, giàu sức gợi.
+
+8. Cảm hứng chủ đạo của một tác phẩm là gì?
+A. Tình cảm, cảm xúc bao trùm toàn tác phẩm
+B. Tên nhân vật xuất hiện nhiều nhất
+C. Số lần dùng biện pháp so sánh
+D. Thời gian tác giả viết xong bài
+Đáp án: A
+Giải thích: Cảm hứng chủ đạo là tình cảm, cảm xúc xuyên suốt, tạo nên giọng điệu và dẫn đến tư tưởng.

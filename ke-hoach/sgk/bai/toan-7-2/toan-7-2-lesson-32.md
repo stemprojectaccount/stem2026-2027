@@ -21,6 +21,10 @@ Với điểm $M$ bất kì trên $d$ và khác $H$, đoạn $AM$ là một **đ
 
 Vì lập luận đúng với mọi $M$ khác $H$ trên $d$, đường vuông góc ngắn nhất trong các đoạn nối $A$ với các điểm trên $d$. Độ dài $AH$ được gọi là **khoảng cách** từ $A$ đến $d$. Nếu điểm nằm ngay trên đường thẳng thì khoảng cách bằng 0.
 
+**Hai đường xiên có hình chiếu bằng nhau.** Từ $A$ kẻ $AH$ vuông góc với $d$. Lấy $B,C$ thuộc $d$ sao cho $HB=HC$. Hai tam giác $AHB$ và $AHC$ có $AH$ chung, $\widehat{AHB}=\widehat{AHC}=90^\circ$ và $HB=HC$ nên bằng nhau theo c.g.c. Suy ra $AB=AC$.
+
+**Tìm khoảng cách.** Nếu một đoạn thẳng từ $A$ đến $d$ vuông góc với $d$, độ dài đoạn đó là khoảng cách. Dùng ê ke để kiểm tra góc vuông.
+
 ## Ví dụ
 **Ví dụ 1.** Từ $P$ hạ $PH$ vuông góc với đường thẳng $a$, biết $PH=6$ cm. Có thể có điểm $K$ trên $a$ sao cho $PK=5$ cm không?
 
@@ -31,6 +35,16 @@ Vì lập luận đúng với mọi $M$ khác $H$ trên $d$, đường vuông g�
 
 - Nối tại $H$ dùng ít ống nhất vì $SH$ vuông góc với $AB$ và $H$ thuộc đoạn được phép nối.
 - So với nối tại $A$, cách này tiết kiệm $10-8=2$ m ống.
+
+**Ví dụ 3.** Điểm $A$ cách đường thẳng $d$ là 5 cm. Ba đoạn nối $A$ với ba điểm $M_1,M_2,M_3$ trên $d$ dài 5,2 cm, 5 cm và 7 cm. Đoạn nào vuông góc với $d$?
+
+- Đường vuông góc ngắn hơn mọi đường xiên, và độ dài của nó bằng khoảng cách là 5 cm.
+- Đoạn $AM_2=5$ cm có độ dài bằng khoảng cách, nên $AM_2$ vuông góc với $d$.
+
+**Ví dụ 4.** Tam giác $ABC$ vuông tại $A$, $AB=6$ cm, $AC=8$ cm. Tìm khoảng cách từ $B$ đến đường thẳng $AC$.
+
+- $BA$ vuông góc với $AC$ tại $A$, nên $A$ là chân đường vuông góc.
+- Khoảng cách là $BA=6$ cm.
 
 ## Dễ nhầm
 - Độ dài một đường xiên không phải khoảng cách đến đường thẳng.
@@ -74,3 +88,18 @@ D. Mọi điểm thuộc $a$
 Đáp án: B
 Giải thích: $Q$ là giao điểm của đường vuông góc với $a$.
 
+5. $AH$ vuông góc với $d$ tại $H$. $B,C$ thuộc $d$ sao cho $HB=HC$. So sánh $AB$ và $AC$.
+A. $AB<AC$
+B. $AB>AC$
+C. $AB=AC$
+D. Chưa xác định được
+Đáp án: C
+Giải thích: Hai tam giác vuông $AHB$ và $AHC$ bằng nhau theo c.g.c nên $AB=AC$.
+
+6. Tam giác $ABC$ vuông tại $A$, $AB=6$ cm, $AC=8$ cm. Khoảng cách từ $B$ đến đường thẳng $AC$ bằng bao nhiêu?
+A. 8 cm
+B. 6 cm
+C. 7 cm
+D. 14 cm
+Đáp án: B
+Giải thích: $BA\perp AC$ nên khoảng cách bằng $BA=6$ cm.

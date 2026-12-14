@@ -21,17 +21,29 @@ videos:
 ## Kiến thức cần nhớ
 Em hãy nghĩ đến một bài thơ tả cảnh làng quê mà em từng đọc. Vì sao cảnh ấy lại đẹp trong mắt em? Bài viết của Xuân Diệu cũng xuất phát từ cách nhìn như vậy.
 
-- Đây là đoạn trích trong bài viết của Xuân Diệu về thơ của mình, bàn về cái đẹp của làng cảnh Việt Nam.
-- Tác giả cho thấy thơ ông gắn với cảnh sắc quê hương: đồng lúa, con sông, bến đò, mái đình, ánh trăng, mùa xuân.
+- Đây là đoạn trích trong bài viết của Xuân Diệu bàn về thơ Nguyễn Khuyến và cái đẹp của làng cảnh Việt Nam.
+- Tác giả cho thấy thơ Nguyễn Khuyến gắn với cảnh sắc làng quê Bắc Bộ: ao làng, bờ tre, ngõ trúc, cánh đồng, trời thu.
 - Cái đẹp ấy không chỉ ở phong cảnh mà còn ở tình cảm con người với quê hương.
 - Người viết dùng lời văn giàu hình ảnh, nhịp điệu để người đọc hình dung ra cảnh.
 - Qua đó, em thấy được tình yêu quê hương tha thiết của nhà thơ và cách viết văn nghị luận về văn học.
+
+**Cách nhận xét nội dung phản ánh và cách nhìn cuộc sống, con người của tác giả**
+- Nội dung phản ánh là những mảng đời sống, con người, cảnh vật mà tác phẩm nói tới. Cách nhìn là thái độ, tình cảm, đánh giá riêng của tác giả với những điều ấy (yêu mến, trân trọng, xót thương, phê phán).
+- Cách nhận xét: (1) nêu tác phẩm phản ánh điều gì; (2) tìm từ ngữ, hình ảnh bộc lộ thái độ; (3) rút ra cách nhìn: tác giả thấy điều gì đáng quý, đáng buồn; (4) nêu giá trị đối với người đọc.
+- Với bài này, người viết nhìn thơ Nguyễn Khuyến như tiếng nói của một người gắn bó thiết tha với làng quê, nhìn cảnh vật bằng tình yêu và sự thấu hiểu.
 
 ## Ví dụ
 **Ví dụ 1.** Khi đọc một đoạn văn tả cảnh làng quê, em cần chú ý các từ ngữ gợi hình ảnh, âm thanh, màu sắc.
 Bước 1. Đọc kĩ đoạn văn, gạch chân các từ chỉ cảnh vật.
 Bước 2. Nêu nhận xét về cách tác giả miêu tả.
 Bước 3. Rút ra vẻ đẹp của cảnh và tình cảm của người viết.
+
+**Ví dụ 2.** Nhận xét cách nhìn cuộc sống trong đoạn tự đặt: "Bà ngồi vá áo bên hiên, nắng chiều dịu xuống trên mái tóc bạc."
+Bước 1. Phản ánh: hình ảnh người bà làm việc lặng lẽ.
+Bước 2. Từ ngữ: "dịu xuống", "tóc bạc" gợi sự trìu mến.
+Bước 3. Cách nhìn: tác giả trân trọng và yêu thương những điều bình dị.
+
+**Ví dụ 3.** Câu nhận xét mẫu: Qua đoạn văn, tác giả nhìn làng quê bằng cặp mắt yêu thương, thấy cái đẹp ngay trong những cảnh vật quen thuộc.
 
 ## Dễ nhầm
 - Nhầm bài viết này là bài thơ. Đây là đoạn văn nghị luận về thơ.
@@ -75,3 +87,19 @@ C. Chỉ dùng câu hỏi
 D. Chỉ kể lại sự việc
 Đáp án: B
 Giải thích: Lời văn của Xuân Diệu giàu hình ảnh, nhịp điệu, giúp người đọc dễ cảm nhận.
+
+5. Nội dung phản ánh của tác phẩm là gì?
+A. Số trang của tác phẩm
+B. Mảng đời sống, con người, cảnh vật mà tác phẩm nói tới
+C. Tên nhà xuất bản
+D. Ngày sinh của tác giả
+Đáp án: B
+Giải thích: Nội dung phản ánh là hiện thực được tác phẩm tái hiện.
+
+6. Khi nhận xét cách nhìn của tác giả, cần dựa vào điều gì?
+A. Ý thích của người nhận xét, không cần văn bản
+B. Từ ngữ, hình ảnh bộc lộ thái độ, tình cảm của tác giả trong văn bản
+C. Chỉ tên nhan đề
+D. Số lượng từ láy
+Đáp án: B
+Giải thích: Cách nhìn của tác giả được suy ra từ những từ ngữ, hình ảnh cụ thể trong văn bản.

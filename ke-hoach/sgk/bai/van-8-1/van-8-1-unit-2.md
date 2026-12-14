@@ -34,6 +34,12 @@ Một bài hát có thể dài ngắn tuỳ ý. Còn một ván cờ thì bàn c
 - Từ tượng thanh mô phỏng âm thanh: rì rào, lộp độp, khúc khích.
 - Đảo ngữ là đổi trật tự từ thông thường để nhấn mạnh.
 
+**Từ tượng hình, từ tượng thanh: tác dụng và cách phân tích**
+- Từ tượng hình gợi hình ảnh, dáng vẻ, trạng thái: lênh khênh, thập thò, loắt choắt. Từ tượng thanh mô phỏng âm thanh tự nhiên hay con người: ào ào, gâu gâu, thì thầm.
+- Tác dụng: làm câu văn, câu thơ sinh động, giàu hình ảnh và âm thanh; giúp người đọc như thấy, như nghe; bộc lộ cảm xúc, thái độ của người viết.
+- Cách phân tích: (1) tìm từ trong câu; (2) xác định tượng hình hay tượng thanh; (3) nói nó gợi hình ảnh hoặc âm thanh gì; (4) nêu hiệu quả đối với cảnh, người, tâm trạng.
+- Phân biệt: từ tượng hình thường gợi cái nhìn, từ tượng thanh gợi cái nghe.
+
 ## Ví dụ
 **Ví dụ 1.** Xác định thể thơ. Một bài có 8 dòng, mỗi dòng 7 chữ, dòng 3 và 4 đối nhau, dòng 5 và 6 đối nhau.
 Bước 1. Đếm: 8 câu, 7 chữ.
@@ -44,6 +50,13 @@ Bước 3. Kết luận: thất ngôn bát cú Đường luật.
 Bước 1. Trật tự thường: Một vùng trời xanh ngắt.
 Bước 2. Từ được đưa lên đầu: xanh ngắt.
 Bước 3. Tác dụng: người đọc thấy màu sắc trước, ấn tượng mạnh hơn.
+
+**Ví dụ 3.** Phân tích câu tự đặt: "Cậu bé lò dò bước qua cầu, nước chảy róc rách bên dưới."
+Bước 1. Từ tìm được: "lò dò" (tượng hình), "róc rách" (tượng thanh).
+Bước 2. "Lò dò" gợi dáng đi chậm, dè dặt; "róc rách" gợi tiếng nước nhỏ, đều.
+Bước 3. Tác dụng: cảnh sinh động, người đọc vừa thấy cậu bé thận trọng vừa nghe tiếng suối.
+
+**Ví dụ 4.** Bài tập nhỏ: thay từ tượng thanh "rì rào" bằng "ầm ầm" trong câu "Gió thổi rì rào trong tán lá". Nghĩa đổi: gió nhẹ thành gió mạnh. Vậy chọn đúng từ tượng thanh sẽ giúp diễn tả đúng cảnh.
 
 ## Dễ nhầm
 - Nghĩ rằng bài thơ bảy chữ nào cũng là thơ Đường luật. Phải xét cả số câu, vần, luật, đối.
@@ -86,3 +99,19 @@ C. Trên sông có vài chiếc thuyền nhỏ
 D. Những chiếc thuyền neo lại bên bờ sông
 Đáp án: A
 Giải thích: Từ "lác đác" được đưa lên trước "vài chiếc thuyền" để nhấn mạnh sự thưa vắng.
+
+5. Từ nào là từ tượng hình trong câu "Ông cụ lom khom bước ra sân"?
+A. Ông cụ
+B. Lom khom
+C. Bước
+D. Sân
+Đáp án: B
+Giải thích: Lom khom gợi dáng đi cúi thấp, đó là từ tượng hình.
+
+6. Tác dụng chung của từ tượng hình và từ tượng thanh trong văn bản là gì?
+A. Làm câu văn khó hiểu hơn
+B. Làm câu văn sinh động, gợi hình ảnh và âm thanh
+C. Chỉ để tăng số chữ
+D. Thay thế hoàn toàn các từ khác
+Đáp án: B
+Giải thích: Chúng giúp người đọc hình dung và nghe thấy sự vật, tăng sức gợi tả và biểu cảm.

@@ -25,13 +25,41 @@ videos:
 ## Kiến thức cần nhớ
 Em hãy tưởng tượng mình đang đứng giữa một vùng biển vô cùng rộng lớn với hàng ngàn hòn đảo lớn nhỏ và lục địa Australia xinh đẹp. Đó chính là không gian của châu Đại Dương mà chúng ta sẽ cùng nhau khám phá ngay sau đây. 
 - Vị trí và phạm vi: Châu Đại Dương nằm ở bán cầu Nam, bao gồm lục địa Australia và các đảo thuộc khu vực Thái Bình Dương.
-- Đặc điểm tự nhiên: Lục địa Australia có khí hậu khô hạn, diện tích hoang mạc lớn. Các đảo có khí hậu nhiệt đới hải hòa, nhiều đảo núi lửa và san hô.
+- Đặc điểm tự nhiên: Lục địa Australia có khí hậu khô hạn, diện tích hoang mạc lớn. Các đảo có khí hậu nhiệt đới hải dương, nhiều đảo núi lửa và san hô.
 - Thiên nhiên độc đáo: Nơi đây có nhiều loài sinh vật đặc hữu chỉ có riêng trên Trái Đất như thú có túi.
+
+**Các bộ phận và lục địa Australia**
+- Châu Đại Dương gồm lục địa Australia và ba nhóm đảo ở Thái Bình Dương: Mê-la-nê-di (như Pa-pua Niu Ghi-nê, Phi-gi), Mi-crô-nê-di (như Gu-am, Ki-ri-ba-ti), Pô-li-nê-di (như Xa-moa, Tông-ga, Ha-oai) và Niu Di-lân.
+- Lục địa Australia rộng khoảng 7,7 triệu km², hình dạng gần như khối, bờ biển ít bị cắt xẻ. Nằm ở bán cầu Nam, giữa Ấn Độ Dương và Thái Bình Dương.
+
+**Địa hình và khoáng sản**
+- Phía tây: cao nguyên Tây Australia, có nhiều hoang mạc.
+- Ở giữa: đồng bằng Trung Tâm, thấp, có nhiều nước ngầm.
+- Phía đông: dãy Đại Phân Thuỷ, đỉnh cao nhất khoảng 2 200 m.
+- Khoáng sản: sắt (ở phía tây), than (ở phía đông), vàng, bô-xít...
+
+**Khí hậu và sinh vật**
+- Bắc: nhiệt đới, mưa mùa hạ. Đông: ẩm hơn do gió từ Thái Bình Dương. Nam, tây nam: ôn hoà, mùa hạ khô. Trung tâm: khô hạn, hoang mạc.
+- Sinh vật đặc hữu: can-gu-ru, ko-a-la, thú mỏ vịt; cây bạch đàn (ko-a-la ăn lá bạch đàn).
+
+**Dân cư, lịch sử, khai thác**
+- Dân cư: phần lớn là người nhập cư gốc châu Âu, châu Á; thổ dân A-bô-ri-gin đã sống ở đây hàng chục nghìn năm, nay chiếm tỉ lệ nhỏ. Năm 1788 người Anh lập thuộc địa đầu tiên; năm 1901 Liên bang Australia ra đời. Văn hoá đa dạng.
+- Khai thác: nuôi cừu lấy len, trồng lúa mì, khai thác mỏ. Cần bảo vệ rạn san hô Great Barrier (dài trên 2 000 km), tiết kiệm nước và bảo vệ rừng.
 
 ## Ví dụ
 **Ví dụ 1.** Em hãy xác định dạng địa hình phổ biến ở phần lớn diện tích lục địa Australia.
 Bước 1. Quan sát bản đồ tự nhiên châu Đại Dương và nhận diện vùng lục địa Australia.
 Bước 2. Nhận thấy phần lớn diện tích là các hoang mạc và thảo nguyên rộng lớn, địa hình tương đối thấp.
+
+**Ví dụ 2.** Vì sao Australia có nhiều hoang mạc ở trung tâm?
+Bước 1. Dãy Đại Phân Thuỷ ở phía đông chắn gió ẩm từ Thái Bình Dương.
+Bước 2. Vùng trung tâm xa biển, ít mưa, khô hạn.
+Bước 3. Kết luận: trung tâm và phía tây có hoang mạc rộng lớn.
+
+**Ví dụ 3.** Vì sao ko-a-la khó sống ở nơi không có bạch đàn?
+Bước 1. Ko-a-la ăn lá bạch đàn là chính.
+Bước 2. Nơi thiếu bạch đàn thì không có thức ăn.
+Bước 3. Kết luận: cần bảo vệ rừng bạch đàn để ko-a-la sống được.
 
 ## Dễ nhầm
 - Nhầm lẫn giữa quy mô của lục địa Australia với toàn bộ châu Đại Dương, vì châu Đại Dương còn bao gồm hàng vạn hòn đảo lớn nhỏ xung quanh.
@@ -72,3 +100,19 @@ C. Sự bồi đắp phù sa của các hệ thống sông ngòi lớn đổ ra 
 D. Quá trình phong hóa đá diễn ra mạnh mẽ qua hàng triệu năm.
 Đáp án: B
 Giải thích: Các đảo và quần đảo ở châu Đại Dương phần lớn có nguồn gốc từ hoạt động núi lửa hoặc do các rạn san hô kiến tạo nên.
+
+5. Ba nhóm đảo của châu Đại Dương là gì?
+A. An-đét, Cooc-di-e, A-pa-lát
+B. Xcan-đi-na-vi, I-bê-ri, Ban Căng
+C. Ca-ri-bê, Ba-ha-ma, Ha-i-ti
+D. Mê-la-nê-di, Mi-crô-nê-di, Pô-li-nê-di
+Đáp án: D
+Giải thích: Ba nhóm đảo là Mê-la-nê-di, Mi-crô-nê-di và Pô-li-nê-di.
+
+6. Hoạt động nào là thế mạnh nông nghiệp của Australia?
+A. Trồng chà là ở ốc đảo.
+B. Khai thác dầu từ biển băng.
+C. Chăn nuôi cừu lấy len và trồng lúa mì.
+D. Trồng cà phê ở vùng băng giá.
+Đáp án: C
+Giải thích: Australia nổi tiếng chăn nuôi cừu lấy len và trồng lúa mì trên các đồng cỏ, đồng bằng.

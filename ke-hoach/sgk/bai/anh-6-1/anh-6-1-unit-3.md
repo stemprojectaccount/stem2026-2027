@@ -56,6 +56,43 @@ Việc lặp lại như thói quen vẫn dùng hiện tại đơn: We **play** c
 
 Mẹo: để tờ giấy mỏng trước miệng. Đọc pen thì giấy bay nhiều hơn khi đọc ben.
 
+**Từ vựng chủ đề mở rộng**
+- **curly** /ˈkɜːli/ (adj): xoăn
+- **straight** /streɪt/ (adj): thẳng
+- **glasses** /ˈɡlɑːsɪz/ (n): kính
+- **friendly** /ˈfrendli/ (adj): thân thiện
+- **helpful** /ˈhelpfl/ (adj): hay giúp đỡ
+- **funny** /ˈfʌni/ (adj): vui tính, hài hước
+- **clever** /ˈklevə/ (adj): thông minh
+- **honest** /ˈɒnɪst/ (adj): trung thực
+- **generous** /ˈdʒenərəs/ (adj): hào phóng
+- **classmate** /ˈklɑːsmeɪt/ (n): bạn cùng lớp
+
+**Ngữ pháp: vị trí và thứ tự của tính từ**
+- Tính từ đứng **sau be** (She is tall.) hoặc **trước danh từ** (a tall girl). Không thêm s cho tính từ: two tall boys.
+- Thứ tự cơ bản trước danh từ: kích thước/độ dài, rồi màu sắc: long black hair, a small brown dog.
+- Đúng: She has long straight black hair. They are taking photos now.
+- Sai: She has black long hair. / He is play football now (thiếu -ing).
+
+**Conversation** (luyện nói theo cặp)
+A: Who is your best friend?
+B: It's Hoa. Look at this photo.
+A: Which girl is she?
+B: She's tall and slim. She has long black hair.
+A: Is she friendly?
+B: Yes, she is. She is also very helpful.
+A: What is she doing in the photo?
+B: She is talking to our teacher.
+Tự nói: tả một người bạn của em bằng 3 câu (ngoại hình và tính cách); nói bạn ấy đang làm gì.
+
+**Reading**
+This is my best friend, Hoa. She is tall and slim, and she has long straight black hair. She wears glasses. Hoa is friendly and helpful. She is also very creative, so she often draws funny pictures for our class. Now we are in the school yard. Hoa is talking to our teacher, and I am taking photos of our classmates. After school, Hoa and I usually do our homework together. I think she is the best friend in the world. She always listens to me when I am sad, and she never tells lies.
+Từ khó: slim (mảnh mai), creative (sáng tạo), take photos (chụp ảnh), school yard (sân trường).
+
+**Writing**
+Khung 5 câu: (1) My friend is ... (2) He/She is ... and ... (3) He/She has ... hair. (4) He/She is ... (tính cách). (5) Now he/she is ...-ing ...
+Mẫu: My friend is Nam. He is tall and strong. He has short black hair. He is clever and funny. Now he is playing chess with me.
+
 ## Ví dụ
 **Ví dụ 1.** Put the verbs in the correct form: "Look! Nam (play) ...... football. He (play) ...... football every Sunday."
 Bước 1. "Look!" cho biết việc đang diễn ra, dùng hiện tại tiếp diễn: **is playing**.
@@ -106,3 +143,19 @@ C. funny
 D. slim
 Đáp án: B
 Giải thích: Học đều mỗi tối và luôn làm xong bài là biểu hiện của người chăm chỉ.
+
+5. According to the reading, what is Hoa doing now?
+A. She is drawing a picture.
+B. She is taking photos.
+C. She is doing her homework.
+D. She is talking to the teacher.
+Đáp án: D
+Giải thích: Bài đọc nói: Hoa is talking to our teacher. Người chụp ảnh là người kể chuyện.
+
+6. Which sentence has the correct word order?
+A. She has long straight black hair.
+B. She has black long straight hair.
+C. She has straight black long hair.
+D. She has hair long straight black.
+Đáp án: A
+Giải thích: Độ dài và hình dạng đứng trước màu sắc: long straight black hair. Các câu còn lại sai thứ tự.

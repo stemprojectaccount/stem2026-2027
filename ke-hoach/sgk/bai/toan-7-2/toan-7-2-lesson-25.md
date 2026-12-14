@@ -35,6 +35,10 @@ Sau khi thu gọn và sắp xếp theo số mũ giảm dần, hãy đọc từ b
 
 Nếu $P(a)=0$ thì $a$ là một **nghiệm** của đa thức $P(x)$.
 
+**Giá trị của đa thức tại một số.** Kí hiệu $P(a)$ là giá trị của đa thức $P(x)$ khi thay $x$ bằng $a$. Các bước: viết lại đa thức, thay $x$ bằng $a$ (đặt số âm trong ngoặc), tính lũy thừa trước, rồi nhân và cộng trừ.
+
+Nếu $P(a)=0$ thì $a$ là nghiệm. Nếu $P(a)\ne0$ thì $a$ không phải nghiệm, nhưng $P(a)$ vẫn là một giá trị bình thường của đa thức.
+
 ## Ví dụ
 **Ví dụ 1.** Xét $P(x)=3x^4-2x+5-x^4+2x-7$.
 
@@ -45,6 +49,17 @@ Nếu $P(a)=0$ thì $a$ là một **nghiệm** của đa thức $P(x)$.
 
 - $Q(-1)=(-1)^2+3(-1)+2=1-3+2=0$, nên $-1$ là nghiệm.
 - $Q(2)=4+6+2=12\ne0$, nên 2 không phải nghiệm.
+
+**Ví dụ 3.** Cho $P(x)=2x^3-x^2+4$. Tính $P(-1)$ và $P(2)$.
+
+- $P(-1)=2\cdot(-1)^3-(-1)^2+4=-2-1+4=1$.
+- $P(2)=2\cdot8-4+4=16$.
+
+**Ví dụ 4.** Cho $P(x)=x^2-5x+6$. Tính $P(1)$, $P(2)$, $P(3)$ và kết luận nghiệm.
+
+- $P(1)=1-5+6=2$.
+- $P(2)=4-10+6=0$ và $P(3)=9-15+6=0$.
+- Vậy 2 và 3 là nghiệm, còn 1 không phải nghiệm.
 
 ## Dễ nhầm
 - Phải thu gọn trước khi tìm bậc vì các hạng tử bậc cao nhất có thể triệt tiêu.
@@ -88,3 +103,18 @@ D. $-6$
 Đáp án: C
 Giải thích: $2(-3)+6=0$.
 
+5. Cho $P(x)=x^2-3x+2$. Giá trị $P(-2)$ bằng bao nhiêu?
+A. 0
+B. 12
+C. 8
+D. $-8$
+Đáp án: B
+Giải thích: $P(-2)=(-2)^2-3(-2)+2=4+6+2=12$.
+
+6. Số nào là nghiệm của $P(x)=x^2-5x+6$?
+A. 1
+B. 4
+C. 5
+D. 3
+Đáp án: D
+Giải thích: $P(3)=9-15+6=0$. Còn $P(1)=2$, $P(4)=2$, $P(5)=6$ đều khác 0.

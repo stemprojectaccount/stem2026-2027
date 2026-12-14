@@ -29,10 +29,34 @@ Em hãy tưởng tượng mình đang bay qua những khu rừng rậm khổng l
 - Rừng A-ma-dôn: Là khu rừng nhiệt đới lớn nhất thế giới, đóng vai trò là "lá phổi xanh", điều hòa khí hậu và cung cấp nguồn tài nguyên khổng lồ.
 - Bảo vệ rừng: Việc khai thác quá mức làm rừng suy giảm diện tích. Cần kết hợp khai thác hợp lý với trồng rừng và bảo vệ nghiêm ngặt.
 
+**Văn hoá Mỹ Latinh**
+- Ngôn ngữ: phần lớn dùng tiếng Tây Ban Nha; Bra-xin dùng tiếng Bồ Đào Nha. Nhiều cộng đồng bản địa vẫn giữ tiếng riêng.
+- Tôn giáo: phần đông theo Công giáo, có pha lẫn tín ngưỡng bản địa.
+- Âm nhạc, vũ điệu: sam-ba (Bra-xin), tan-gô (Ác-hen-ti-na, U-ru-goay), sal-sa (vùng Ca-ri-bê).
+- Lễ hội: lễ hội hoá trang ở Ri-ô đê Gia-nê-rô (Bra-xin); Ngày của người chết ở Mê-hi-cô.
+- Bóng đá: môn thể thao số một; Bra-xin 5 lần vô địch World Cup, Ác-hen-ti-na 3 lần.
+- Sự hoà trộn: văn hoá thổ dân In-đi-an, người châu Âu và người gốc Phi hoà vào nhau tạo nên bản sắc riêng.
+
+**Rừng A-ma-dôn: vì sao mất rừng?**
+- Nguyên nhân: mở đồng cỏ chăn nuôi bò (lớn nhất), trồng đậu tương, khai thác gỗ, khai thác mỏ, làm đường, cháy rừng.
+- Số liệu: các nghiên cứu cho biết rừng A-ma-dôn đã mất khoảng 1/6 đến 1/5 diện tích so với trước; có năm Bra-xin mất trên 10 000 km² rừng.
+- Hậu quả: mất loài sinh vật, thổ dân mất nơi ở, đất xói mòn, khí hậu biến đổi, thêm khí nhà kính.
+- Biện pháp: bảo vệ khu bảo tồn và đất của thổ dân, giám sát bằng vệ tinh, xử lí khai thác gỗ trái phép, trồng lại rừng, canh tác bền vững, hợp tác quốc tế.
+
 ## Ví dụ
 **Ví dụ 1.** Em hãy tìm hiểu về nguyên nhân gây ô nhiễm môi trường đô thị ở Trung và Nam Mỹ.
 Bước 1. Xác định hiện tượng đô thị hóa tự phát, dân nghèo từ nông thôn ra thành phố tìm việc làm nhưng thiếu nhà ở và việc làm ổn định.
 Bước 2. Nhận xét hệ thống xử lý rác thải và nước thải chưa đáp ứng kịp nhu cầu của các khu ổ chuột xung quanh thành phố lớn.
+
+**Ví dụ 2.** Vì sao Mỹ Latinh có văn hoá hoà trộn?
+Bước 1. Thổ dân In-đi-an là cư dân bản địa lâu đời.
+Bước 2. Người châu Âu đến mang theo ngôn ngữ, tôn giáo; người gốc Phi mang theo âm nhạc, vũ điệu.
+Bước 3. Kết luận: ba nguồn văn hoá hoà trộn nên mới có sam-ba, lễ hội và bản sắc riêng.
+
+**Ví dụ 3.** Phân tích nguyên nhân và hậu quả mất rừng A-ma-dôn.
+Bước 1. Nguyên nhân: đốt rừng lấy đất chăn nuôi, trồng đậu tương, khai thác gỗ, mỏ.
+Bước 2. Hậu quả: mất nơi sống của sinh vật, đất xói mòn, khí hậu biến đổi.
+Bước 3. Biện pháp: giám sát bằng vệ tinh, bảo vệ khu bảo tồn, trồng lại rừng, hợp tác quốc tế.
 
 ## Dễ nhầm
 - Nhầm lẫn giữa tốc độ đô thị hóa nhanh và sự phát triển kinh tế bền vững của các thành phố lớn tại Trung và Nam Mỹ.
@@ -73,3 +97,19 @@ C. Ngăn chặn nạn phá rừng, kết hợp khai thác hợp lý và trồng 
 D. Xây dựng thêm nhiều tuyến đường cao tốc xuyên qua lõi rừng già.
 Đáp án: C
 Giải thích: Để bảo vệ rừng A-ma-dôn, cần ngăn chặn nạn phá rừng trái phép, kiểm soát khai thác gỗ và đẩy mạnh trồng phục hồi rừng.
+
+5. Ngôn ngữ nào được dùng phổ biến ở Bra-xin?
+A. Tiếng Anh
+B. Tiếng Bồ Đào Nha
+C. Tiếng Tây Ban Nha
+D. Tiếng Pháp
+Đáp án: B
+Giải thích: Bra-xin từng là thuộc địa của Bồ Đào Nha nên dùng tiếng Bồ Đào Nha.
+
+6. Nguyên nhân lớn nhất làm rừng A-ma-dôn mất diện tích là gì?
+A. Mở đồng cỏ chăn nuôi, trồng trọt và khai thác gỗ, mỏ.
+B. Xây thêm nhiều công viên.
+C. Trồng nhiều rừng mới.
+D. Dân số quá ít.
+Đáp án: A
+Giải thích: Việc mở đất chăn nuôi, trồng trọt, khai thác gỗ và mỏ là nguyên nhân chính làm mất rừng A-ma-dôn.

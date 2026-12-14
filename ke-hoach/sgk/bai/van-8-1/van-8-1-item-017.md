@@ -40,6 +40,22 @@ Em ngồi câu cá một buổi sáng. Mặt ao im, chỉ một chiếc lá rơi
 - Lấy động tả tĩnh: một tiếng động nhỏ làm rõ sự yên lặng.
 - Từ ngữ thuần Việt, giản dị, nhiều từ láy gợi hình.
 
+**Phân tích bố cục và mạch cảm xúc**
+- Bố cục là cách sắp xếp các phần của bài thơ. Bài thơ thất ngôn bát cú Đường luật có bốn phần, mỗi phần hai câu: đề (mở bài, giới thiệu cảnh), thực (tả cảnh cụ thể), luận (mở rộng, bàn luận hoặc tả tiếp), kết (thu lại, gửi gắm ý, tình).
+- Mạch cảm xúc là sự vận động của cảm xúc từ đầu đến cuối bài: từ quan sát cảnh đến suy nghĩ, từ tĩnh đến động, từ vui sang buồn, từ cảnh sang tình.
+- Cách phân tích: (1) chia bố cục; (2) nêu ý chính từng phần; (3) nối các ý thành mạch; (4) chỉ ra chỗ cảm xúc chuyển; (5) nhận xét sự chặt chẽ, tinh tế.
+
+**Mẫu phân tích bài này (tự viết)**
+
+| Phần | Nội dung | Cảm xúc |
+|---|---|---|
+| Hai câu đề | Giới thiệu ao thu, thuyền câu nhỏ | Nhẹ nhàng, tĩnh lặng |
+| Hai câu thực | Sóng nhỏ và lá khẽ đưa | Quan sát tinh tế |
+| Hai câu luận | Trời mây, ngõ trúc vắng | Cảnh mở rộng, càng vắng |
+| Hai câu kết | Người câu ôm gối, tiếng cá | Tâm tư lắng sâu |
+
+Mạch cảm xúc đi từ cảnh sang người: càng về cuối, cảnh càng lùi lại, nỗi niềm của nhà thơ hiện rõ.
+
 ## Ví dụ
 **Ví dụ 1.** Phân tích chi tiết tiếng cá đớp ở cuối bài.
 Bước 1. Âm thanh ấy rất khẽ, lại không rõ từ đâu.
@@ -49,6 +65,13 @@ Bước 3. Kết luận: đây là thủ pháp lấy động tả tĩnh, đồng
 **Ví dụ 2.** Vì sao gọi đây là mùa thu Bắc Bộ?
 Bước 1. Tìm hình ảnh: ao làng, thuyền câu, ngõ trúc, bèo.
 Bước 2. Nhận xét: đó là cảnh quen thuộc ở vùng đồng bằng chiêm trũng, không phải hình ảnh vay mượn trong thơ cổ.
+
+**Ví dụ 3.** Viết đoạn nhận xét mạch cảm xúc.
+Bước 1. Nêu mạch: từ mặt ao (gần) lên trời mây (xa), rồi về ngõ trúc và người câu.
+Bước 2. Chỉ chỗ chuyển: ở hai câu kết, nhà thơ quay vào người và tâm trạng.
+Bước 3. Đoạn mẫu: Mạch cảm xúc bài thơ đi từ ngoại cảnh vào nội tâm. Ba cặp câu đầu mở ra cảnh thu thanh vắng, hai câu cuối đưa người đọc vào dòng suy nghĩ lặng lẽ của người câu, nên nỗi buồn không nói ra mà thấm trong cảnh.
+
+**Ví dụ 4.** Chia bố cục bài thơ bốn câu tự đặt: câu 1 giới thiệu cảnh, câu 2–3 tả chi tiết, câu 4 nêu cảm xúc. Bố cục: mở (câu 1), triển khai (câu 2–3), kết (câu 4).
 
 ## Dễ nhầm
 - Cho rằng bài thơ chỉ tả việc câu cá. Câu cá là cái cớ để ngắm cảnh và gửi tâm sự.
@@ -91,3 +114,19 @@ C. Gợi không gian nhỏ dần, hẹp dần, vắng vẻ
 D. Giúp bài thơ không cần dùng phép đối
 Đáp án: C
 Giải thích: Âm "eo" khép, gợi sự thu nhỏ, hợp với ao bé, thuyền bé và ngõ vắng.
+
+5. Bài thơ thất ngôn bát cú Đường luật thường có bố cục nào?
+A. Đề, thực, luận, kết
+B. Mở bài, thân bài, kết bài, phụ lục
+C. Sáu phần bằng nhau
+D. Không có bố cục
+Đáp án: A
+Giải thích: Thất ngôn bát cú gồm tám câu chia bốn phần: đề, thực, luận, kết.
+
+6. Mạch cảm xúc của bài Thu điếu được nhận xét đúng nhất là gì?
+A. Từ nội tâm ra ngoại cảnh rồi dừng ở cảnh
+B. Từ vui tươi sang giận dữ
+C. Từ cảnh thu thanh vắng lắng vào nỗi niềm của người câu
+D. Giữ nguyên một cảm xúc ở mọi câu, không thay đổi gì
+Đáp án: C
+Giải thích: Phần đầu tả cảnh, phần kết hướng vào người câu và tâm sự.

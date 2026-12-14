@@ -28,9 +28,33 @@ Thứ nhất, về dân cư và xã hội, Bắc Mỹ là nơi có tỉ lệ dâ
 
 Thứ hai, về phương thức khai thác tự nhiên bền vững, người dân Bắc Mỹ rất chú trọng bảo vệ môi trường trong sản xuất nông nghiệp và lâm nghiệp. Họ áp dụng nông nghiệp công nghệ cao, canh tác hữu cơ để bảo vệ đất và nguồn nước. Trong lâm nghiệp, việc khai thác gỗ luôn gắn liền với trồng mới và bảo vệ hệ sinh thái rừng. Các nguồn năng lượng tái tạo cũng được phát triển mạnh mẽ nhằm giảm thiểu ô nhiễm không khí và biến đổi khí hậu trên toàn cầu.
 
+**Nhập cư và chủng tộc**
+- Bắc Mỹ là nơi tiếp nhận nhiều người nhập cư nhất thế giới. Họ đến từ châu Âu, châu Phi (nhiều người bị đưa sang làm nô lệ trước đây), châu Á và Mỹ Latinh.
+- Thành phần ở Hoa Kỳ: người da trắng khoảng 6 trong 10 người; người gốc Mỹ Latinh gần 1/5; người da đen hơn 1/10; người gốc Á khoảng 6%; thổ dân (In-điêng) chiếm tỉ lệ nhỏ, dưới 2%. Vì thế xã hội đa văn hoá, nhưng cũng còn vấn đề phân biệt chủng tộc và hoà nhập.
+
+**Đô thị hoá**
+- Tỉ lệ dân thành thị ở Hoa Kỳ, Ca-na-đa, Mê-hi-cô đều trên 80%. Có nhiều đô thị rất lớn, vùng đô thị Niu Oóc, Lốt An-giơ-lét, Mê-hi-cô Xi-ti đều trên 10 triệu người.
+- Vấn đề: ùn tắc, ô nhiễm, chênh lệch giàu nghèo giữa các khu vực trong thành phố.
+
+**Một số trung tâm kinh tế (xác định trên bản đồ)**
+- Niu Oóc: ven Đại Tây Dương ở đông bắc Hoa Kỳ; trung tâm tài chính, thương mại.
+- Si-ca-gô: bên hồ Mi-si-gân (thuộc Ngũ Hồ); trung tâm giao thông, chế biến nông sản, công nghiệp.
+- Lốt An-giơ-lét: ven Thái Bình Dương; công nghiệp giải trí, hàng không, cảng biển.
+- Tô-rôn-tô: bờ hồ Ôn-ta-ri-ô, Ca-na-đa; trung tâm tài chính, công nghiệp lớn của Ca-na-đa.
+
 ## Ví dụ
 **Ví dụ 1.** Em hãy tìm hiểu vì sao Bắc Mỹ lại có tỉ lệ dân nhập cư cao trong lịch sử phát triển.
 Bước 1. Xác định vị trí và sự phát triển kinh tế mạnh mẽ của Bắc Mỹ thu hút người lao động từ nhiều nơi trên thế giới đến sinh sống.
+
+**Ví dụ 2.** Vì sao Si-ca-gô là trung tâm giao thông và kinh tế?
+Bước 1. Xác định vị trí: bên hồ Mi-si-gân, nằm giữa vùng nông nghiệp rộng của đồng bằng Trung Tâm và vùng công nghiệp phía đông.
+Bước 2. Có hồ và sông, đường sắt, đường bộ toả đi các hướng.
+Bước 3. Kết luận: thuận lợi tập trung, chế biến và vận chuyển nông sản, hàng hoá nên phát triển mạnh.
+
+**Ví dụ 3.** Giải thích dòng nhập cư làm cho Bắc Mỹ đa văn hoá.
+Bước 1. Người từ châu Âu, châu Phi, châu Á, Mỹ Latinh đến sống lâu dài.
+Bước 2. Họ mang theo ngôn ngữ, ẩm thực, lễ hội riêng.
+Bước 3. Kết luận: xã hội gồm nhiều nhóm chủng tộc và nền văn hoá cùng chung sống.
 
 ## Dễ nhầm
 - Nhầm lẫn giữa tỉ lệ gia tăng dân số tự nhiên thấp với số lượng dân cư thực tế của Bắc Mỹ vốn rất đông đúc do lượng người nhập cư lớn.
@@ -71,3 +95,19 @@ C. Đốt rừng hàng năm để làm sạch đất trước khi bắt đầu m
 D. Cấm hoàn toàn mọi hoạt động khai thác lâm sản dưới mọi hình thức.
 Đáp án: B
 Giải thích: Khai thác rừng bền vững là vừa sử dụng hợp lý vừa đi đôi với trồng rừng mới để duy trì nguồn tài nguyên cho tương lai.
+
+5. Trung tâm tài chính nổi tiếng ven Đại Tây Dương ở Hoa Kỳ là thành phố nào?
+A. Lốt An-giơ-lét
+B. Si-ca-gô
+C. Tô-rôn-tô
+D. Niu Oóc
+Đáp án: D
+Giải thích: Niu Oóc nằm ven Đại Tây Dương, là trung tâm tài chính và thương mại lớn.
+
+6. Vì sao Bắc Mỹ có xã hội đa văn hoá?
+A. Vì ít người nhập cư.
+B. Vì tiếp nhận nhiều người nhập cư từ các châu lục khác nhau.
+C. Vì dân cư chỉ gồm một dân tộc.
+D. Vì không có đô thị lớn.
+Đáp án: B
+Giải thích: Người nhập cư từ nhiều châu lục mang theo ngôn ngữ và văn hoá riêng nên xã hội rất đa dạng.

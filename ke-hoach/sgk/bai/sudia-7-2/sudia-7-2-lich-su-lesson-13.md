@@ -42,6 +42,11 @@ Trong nhiều gia đình, khi con lớn, cha mẹ giao dần việc nhà cho con
 
 Cuối thế kỉ XIV, nhà Trần suy yếu. Năm 1400, Hồ Quý Ly lên ngôi, lập ra nhà Hồ.
 
+**Đánh giá vai trò một số nhân vật**
+- Trần Thủ Độ (1194 – 1264): người sắp đặt việc Lý Chiêu Hoàng nhường ngôi cho Trần Cảnh (1226), giúp nhà Trần lên nắm quyền. Làm Thái sư, ông giữ nghiêm phép nước, củng cố triều đình và giúp ổn định đất nước. Trong cuộc kháng chiến lần thứ nhất, ông thể hiện quyết tâm chống giặc. Vai trò: dựng và giữ vững triều Trần ở buổi đầu.
+- Trần Quốc Tuấn (còn gọi Hưng Đạo Vương, mất năm 1300): được giao chỉ huy quân đội trong kháng chiến chống Nguyên. Ông viết "Hịch tướng sĩ", soạn sách binh thư, chủ trì trận Bạch Đằng năm 1288. Vai trò: vị tướng tài, người chỉ huy then chốt của ba lần kháng chiến.
+- Trần Nhân Tông (1258 – 1308): làm vua từ năm 1278, cho tổ chức hội nghị Diên Hồng (1285), cùng quân dân chống quân Nguyên lần hai và lần ba. Năm 1293 ông nhường ngôi cho con, làm Thái thượng hoàng, sau xuất gia ở Yên Tử và lập thiền phái Trúc Lâm. Vai trò: vị vua anh hùng, đồng thời là người sáng lập một thiền phái của Việt Nam.
+
 ## Ví dụ
 **Ví dụ 1.** Chế độ Thái thượng hoàng có lợi gì?
 Bước 1. Vua mới còn trẻ, ít kinh nghiệm, nên có vua cha chỉ dẫn thì việc nước ít sai sót.
@@ -52,6 +57,11 @@ Bước 3. Kết luận: cách làm này giúp triều đình ổn định.
 Bước 1. Nghề chính của nước ta là trồng lúa nước ở đồng bằng, gần các sông lớn.
 Bước 2. Lũ dâng cao có thể làm mất mùa, mất nhà cửa.
 Bước 3. Cần có người chuyên lo đắp và giữ đê để bảo vệ mùa màng và đời sống.
+
+**Ví dụ 3.** So sánh vai trò Trần Thủ Độ và Trần Quốc Tuấn.
+Bước 1. Trần Thủ Độ: lo việc dựng triều và giữ trật tự, thời kì đầu nhà Trần.
+Bước 2. Trần Quốc Tuấn: lo việc quân sự, chỉ huy kháng chiến chống Nguyên.
+Bước 3. Kết luận: một người giúp triều đại vững vàng, một người giúp bảo vệ độc lập dân tộc; hai vai trò bổ sung cho nhau.
 
 ## Dễ nhầm
 - Thái thượng hoàng không phải vua bị phế. Đó là vua cha đã nhường ngôi nhưng vẫn tham gia việc nước.
@@ -94,3 +104,19 @@ C. Nhà Trần chỉ cho người họ Trần đi lính
 D. Nhà Trần giữ quân thật đông nhưng ít luyện tập
 Đáp án: B
 Giải thích: "Tinh nhuệ" là giỏi và được luyện tập kĩ. Quân giỏi thì không cần quá đông vẫn mạnh.
+
+5. Ai là người có vai trò lớn trong việc sắp đặt Lý Chiêu Hoàng nhường ngôi cho Trần Cảnh năm 1226?
+A. Trần Nhân Tông
+B. Trần Quốc Tuấn
+C. Trần Khánh Dư
+D. Trần Thủ Độ
+Đáp án: D
+Giải thích: Trần Thủ Độ là người có vai trò lớn trong việc nhà Trần thay nhà Lý.
+
+6. Sau khi nhường ngôi, Trần Nhân Tông đã làm gì?
+A. Rời Đại Việt sang nước khác.
+B. Xuất gia ở Yên Tử và lập thiền phái Trúc Lâm.
+C. Tiếp tục làm vua đến hết đời.
+D. Giao quyền cho Trần Thủ Độ.
+Đáp án: B
+Giải thích: Ông làm Thái thượng hoàng rồi xuất gia ở Yên Tử, lập thiền phái Trúc Lâm.

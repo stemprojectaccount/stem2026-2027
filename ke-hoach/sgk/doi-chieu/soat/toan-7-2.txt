@@ -1,0 +1,979 @@
+### toan-7-1-lesson-18 (Toán 7: Biểu đồ hình quạt tròn)
+## Mục tiêu
+- Đọc chú giải, xác định tỉ lệ từng nhóm trên biểu đồ hình quạt tròn.
+- Tính số lượng từ tỉ lệ và hoàn thiện biểu đồ đã chia phần.
+
+## Kiến thức cần nhớ
+Giả sử mỗi học sinh chọn đúng một câu lạc bộ. Toàn bộ học sinh được biểu diễn bằng một hình tròn, mỗi câu lạc bộ ứng với một hình quạt. Nhóm càng đông thì phần hình tròn tương ứng càng lớn.
+
+**Đọc biểu đồ.** Trước tiên đọc tiêu đề để biết hình tròn đại diện cho tập hợp nào. Ghép màu hoặc kí hiệu của từng phần với chú giải. Đọc tỉ lệ ghi trên hình và kiểm tra tổng. Nếu các nhóm không trùng nhau và đã bao quát toàn bộ dữ liệu, tổng tỉ lệ trước khi làm tròn là $100\%$.
+
+**Tính số lượng.** Nếu có tất cả $N$ đối tượng, nhóm chiếm $p\%$ có $N\cdot\frac p{100}$ đối tượng. Muốn làm ngược lại, chia số lượng của nhóm cho tổng rồi nhân với $100\%$.
+
+**Hoàn thiện hình.** Nếu hình tròn chia sẵn thành 20 phần bằng nhau thì mỗi phần ứng với $100\%:20=5\%$. Tô các phần liền nhau cho cùng một nhóm rồi ghi tỉ lệ, chú giải và tiêu đề.
+
+**Dùng Excel hoặc Google Sheets để vẽ biểu đồ.**
+
+- Nhập bảng: cột A ghi tên nhóm hoặc mốc thời gian, cột B ghi số liệu. Dòng đầu là tiêu đề cột.
+- Bôi đen bảng, chọn Insert (Chèn) rồi Chart (Biểu đồ). Với biểu đồ quạt tròn, chọn Pie chart. Với biểu đồ đoạn thẳng, chọn Line chart.
+- Bật nhãn dữ liệu để hiện phần trăm trên từng hình quạt. Đặt tiêu đề và kiểm tra chú giải.
+- Muốn tính tỉ lệ, đặt công thức chia số liệu của mỗi nhóm cho tổng, rồi định dạng ô theo phần trăm.
+
+**Hoạt động khảo sát trong lớp.** Chọn một câu hỏi như “Môn học yêu thích nhất của em là gì?”, mỗi bạn chọn một môn. Ghi số phiếu, lập bảng, tính tỉ lệ rồi vẽ biểu đồ quạt tròn. Nếu khảo sát lặp lại theo tuần thì vẽ biểu đồ đoạn thẳng để xem thay đổi.
+
+## Ví dụ
+**Ví dụ 1.** Dùng hình minh họa để biểu diễn giả định 200 lượt chọn. Có bao nhiêu lượt thuộc nhóm màu vàng và nhóm màu đỏ?
+
+- Màu vàng chiếm $44\%$, tương ứng $200\cdot0{,}44=88$ lượt.
+- Màu đỏ chiếm $31\%$, tương ứng $200\cdot0{,}31=62$ lượt.
+- Hai nhóm có $88+62=150$ lượt, đúng bằng $75\%$ tổng số.
+
+**Ví dụ 2.** Trong 40 chậu cây có 12 chậu hoa, 18 chậu rau, còn lại là cây cảnh. Biểu diễn trên hình tròn chia sẵn 20 phần đều nhau.
+
+- Số chậu cây cảnh là $40-12-18=10$. Tỉ lệ ba nhóm lần lượt là $30\%,45\%,25\%$.
+- Mỗi phần ứng với hai chậu. Tô lần lượt 6, 9 và 5 phần. Kiểm tra $6+9+5=20$.
+
+**Ví dụ 3.** Lớp có 40 bạn chọn môn yêu thích: Toán 10, Ngữ văn 8, Tiếng Anh 12, Khoa học tự nhiên 6, môn khác 4. Tính tỉ lệ và góc ở tâm.
+
+- Tổng $10+8+12+6+4=40$. Tỉ lệ lần lượt là $25\%$, $20\%$, $30\%$, $15\%$, $10\%$, cộng lại là $100\%$.
+- Góc ở tâm là $90^\circ$, $72^\circ$, $108^\circ$, $54^\circ$, $36^\circ$. Tổng các góc bằng $360^\circ$.
+- Trong bảng tính, chỉ cần nhập số phiếu rồi chọn Pie chart, phần mềm tự chia hình quạt.
+
+## Dễ nhầm
+- Nhóm lớn nhất có thể chiếm dưới $50\%$.
+- Khi hai biểu đồ có tổng số khác nhau, tỉ lệ lớn hơn chưa chắc ứng với số lượng lớn hơn.
+
+## Tóm tắt
+- Cả hình tròn biểu diễn $100\%$.
+- Dùng chú giải để nhận diện từng nhóm.
+- Nhân tổng số với tỉ lệ để tìm số lượng.
+
+CÂU HỎI
+1. Ba nhóm chiếm $22\%$, $48\%$ và phần còn lại. Nhóm cuối chiếm bao nhiêu?
+A. $26\%$
+B. $30\%$
+C. $52\%$
+D. $70\%$
+2. Nhóm chiếm $15\%$ của 80 bạn có bao nhiêu bạn?
+A. 8
+B. 15
+C. 20
+D. 12
+3. Một phần tư hình tròn biểu diễn tỉ lệ nào?
+A. $25\%$
+B. $4\%$
+C. $40\%$
+D. $75\%$
+4. Hình tròn chia thành 20 phần bằng nhau. Muốn biểu diễn $35\%$ cần tô mấy phần?
+A. 5
+B. 6
+C. 7
+D. 8
+5. Trong khảo sát 40 bạn, có 12 bạn chọn Tiếng Anh. Phần trăm của nhóm này là bao nhiêu?
+A. $10\%$
+B. $15\%$
+C. $25\%$
+D. $30\%$
+6. Muốn vẽ nhiệt độ trung bình mỗi tháng trong năm bằng Excel hoặc Google Sheets, nên chọn loại biểu đồ nào?
+A. Biểu đồ quạt tròn (Pie)
+B. Biểu đồ đường, tức đoạn thẳng (Line)
+C. Bảng tên học sinh
+D. Sơ đồ tổ chức
+
+### toan-7-1-lesson-19 (Toán 7: Biểu đồ đoạn thẳng)
+## Mục tiêu
+- Đọc và vẽ biểu đồ đoạn thẳng từ một dãy số liệu theo thời gian.
+- Tính mức thay đổi giữa hai mốc, nhận xét xu hướng tăng hoặc giảm.
+
+## Kiến thức cần nhớ
+Một cây đậu có thể cao thêm rất nhanh ở tuần đầu rồi chậm lại ở tuần sau. Nếu chỉ biết chiều cao cuối cùng, em khó nhận ra sự khác biệt ấy. **Biểu đồ đoạn thẳng** giúp theo dõi các giá trị qua từng mốc thời gian.
+
+Trục ngang thường biểu diễn thời gian, trục đứng biểu diễn đại lượng cần theo dõi. Mỗi điểm cho biết một giá trị tại một thời điểm. Để đọc, tìm mốc trên trục ngang, dò lên điểm tương ứng rồi dóng ngang sang trục đứng. Nhớ xem mỗi khoảng chia ứng với bao nhiêu đơn vị.
+
+Khi vẽ, chọn thang đo bao quát các giá trị. Những khoảng thời gian bằng nhau cần có độ dài bằng nhau trên trục ngang. Đánh dấu các điểm rồi nối hai điểm liên tiếp theo thứ tự thời gian. Ghi tên biểu đồ, đơn vị và chú giải nếu có nhiều đường.
+
+Đọc từ trái sang phải, đoạn đi lên cho thấy giá trị tăng, đoạn đi xuống cho thấy giá trị giảm. Đoạn nằm ngang cho thấy hai đầu mút có giá trị bằng nhau.
+
+**Chọn dạng biểu diễn cho cùng một dữ liệu.** Dữ liệu về số sách mượn các ngày có thể trình bày theo bốn dạng.
+
+- Bảng: ghi chính xác từng số, tiện tra cứu.
+- Biểu đồ cột: so sánh nhanh các giá trị giữa các nhóm hoặc các ngày.
+- Biểu đồ quạt tròn: cho thấy phần trăm mỗi nhóm trong tổng thể, chỉ dùng khi các phần không chồng lên nhau.
+- Biểu đồ đoạn thẳng: theo dõi sự thay đổi theo thời gian.
+
+Cùng dữ liệu nhưng câu hỏi khác nhau thì dạng phù hợp khác nhau.
+
+## Ví dụ
+**Ví dụ 1.** Chiều cao cây đậu ở cuối bốn tuần lần lượt là 4, 10, 14, 16 cm. Vẽ biểu đồ và tìm khoảng tăng nhiều nhất.
+
+- Trục ngang ghi tuần 1 đến 4, trục đứng từ 0 đến 16 cm, mỗi khoảng 2 cm. Chấm các điểm ứng với bốn chiều cao và nối theo thứ tự.
+- Mức tăng lần lượt là $10-4=6$, $14-10=4$ và $16-14=2$ cm. Cây tăng nhiều nhất từ cuối tuần 1 đến cuối tuần 2.
+
+**Ví dụ 2.** Số sách mượn trong ba ngày liên tiếp là 32, 25 và 29 cuốn. Có thể nói số sách giảm liên tục không?
+
+- Từ ngày đầu đến ngày thứ hai giảm $32-25=7$ cuốn. Từ ngày thứ hai đến ngày thứ ba tăng $29-25=4$ cuốn.
+- Ngày cuối ít hơn ngày đầu 3 cuốn, nhưng có một khoảng tăng nên không giảm liên tục.
+
+**Ví dụ 3.** Số sách mượn từ thứ Hai đến thứ Năm là 30, 20, 25, 25 cuốn. Chọn dạng biểu diễn cho từng câu hỏi.
+
+- Ngày nào mượn nhiều nhất? Dùng biểu đồ cột để so sánh chiều cao các cột, thứ Hai cao nhất.
+- Mỗi ngày chiếm bao nhiêu phần trăm? Tổng là $30+20+25+25=100$ cuốn, nên các ngày chiếm $30\%$, $20\%$, $25\%$, $25\%$. Dùng biểu đồ quạt tròn.
+- Số sách thay đổi thế nào qua các ngày? Dùng biểu đồ đoạn thẳng, thấy giảm từ thứ Hai sang thứ Ba rồi tăng lên thứ Tư.
+
+## Dễ nhầm
+- Điểm cao nhất cho biết giá trị lớn nhất. Muốn biết mức tăng lớn nhất, hãy tính hiệu giữa các mốc liên tiếp.
+- Đoạn nối chưa cho biết chính xác mọi giá trị giữa hai lần đo.
+
+## Tóm tắt
+- Đọc tên trục, đơn vị và thang chia.
+- Nối các điểm theo thứ tự thời gian.
+- So sánh từng khoảng trước khi kết luận xu hướng.
+
+CÂU HỎI
+1. Biểu đồ đoạn thẳng thích hợp nhất cho dữ liệu nào?
+A. Tên học sinh
+B. Các màu bút
+C. Lượng mưa từng tháng trong năm
+D. Tên câu lạc bộ
+2. Nhiệt độ từ 24°C lên 31°C. Mức tăng là bao nhiêu?
+A. 7°C
+B. 55°C
+C. 24°C
+D. 31°C
+3. Hai điểm liên tiếp nằm trên cùng một đường ngang cho biết điều gì?
+A. Giá trị tăng
+B. Giá trị giảm
+C. Cả hai giá trị bằng 0
+D. Hai giá trị bằng nhau
+4. Dãy giá trị 6, 11, 13, 17 tăng mạnh nhất giữa hai mốc nào?
+A. 2 và 3
+B. 1 và 2
+C. 3 và 4
+D. Cả ba khoảng tăng như nhau
+5. Muốn cho thấy mỗi loại sách chiếm bao nhiêu phần trăm trong tổng số sách của thư viện, nên chọn dạng nào?
+A. Biểu đồ đoạn thẳng
+B. Bảng ghi tên sách
+C. Biểu đồ quạt tròn
+D. Chỉ ghi tổng số sách
+6. Số sách mượn bốn ngày là 30, 20, 25, 25 cuốn. Ngày thứ Ba chiếm bao nhiêu phần trăm?
+A. $20\%$
+B. $25\%$
+C. $30\%$
+D. $40\%$
+
+### toan-7-1-item-034 (Toán 7: Vẽ hình đơn giản với phần mềm GeoGebra)
+## Mục tiêu
+- Dựng đường song song, đường trung trực và tia phân giác bằng GeoGebra.
+- Dựng tam giác biết hai cạnh và góc xen giữa, kiểm tra lại bằng công cụ đo.
+
+## Kiến thức cần nhớ
+Khi vẽ bằng phần mềm, hãy chọn công cụ thể hiện đúng quan hệ hình học. Hai đường trông có vẻ song song có thể cắt nhau sau khi kéo một điểm nếu em chỉ ước lượng bằng mắt.
+
+- **Đường song song.** Tạo đường thẳng $AB$ và điểm $P$ ngoài đường. Chọn công cụ Đường song song, chọn $P$ và đường $AB$. Kéo $P$ sang vị trí khác ngoài $AB$ để kiểm tra.
+- **Đường trung trực.** Vẽ đoạn $AB$, chọn công cụ Đường trung trực rồi chọn đoạn vừa vẽ. Dùng Giao điểm để đánh dấu nơi đường trung trực gặp $AB$.
+- **Phân giác.** Với góc $AOB$, chọn công cụ Phân giác rồi chọn lần lượt $A,O,B$. Đỉnh góc đứng thứ hai. Nếu phần mềm hiện cả đường thẳng, lấy điểm $M$ trên phần nằm trong góc rồi dùng công cụ Tia để tạo tia $OM$.
+
+**Trung tuyến, đường cao, trọng tâm, trực tâm.** Vẽ tam giác $ABC$ bằng công cụ Đa giác.
+
+- Trung tuyến: chọn Trung điểm hoặc Tâm, nhấn vào cạnh $BC$ để có trung điểm $M$. Dùng Đoạn thẳng nối $A$ với $M$ được trung tuyến $AM$. Làm tương tự với hai cạnh còn lại.
+- Ba trung tuyến cắt nhau tại một điểm. Chọn Giao điểm, nhấn hai trung tuyến để có trọng tâm $G$.
+- Đường cao: chọn công cụ Đường vuông góc, nhấn đỉnh $A$ rồi nhấn đường thẳng $BC$. Giao điểm của đường vuông góc với $BC$ là chân đường cao $H$. Nối $A$ với $H$ được đường cao $AH$.
+- Ba đường cao (hoặc đường thẳng chứa chúng) cắt nhau tại trực tâm. Kéo một đỉnh sang vị trí để góc tù, em sẽ thấy trực tâm nằm ngoài tam giác, còn trọng tâm luôn nằm trong tam giác.
+
+## Ví dụ
+**Ví dụ 1.** Dựng tam giác $ABC$ biết $AB=6$, $AC=4$ và $\widehat{BAC}=60^\circ$.
+
+- Dùng công cụ Đoạn thẳng với độ dài cho trước để dựng $AB$ dài 6 đơn vị.
+- Chọn Góc với số đo cho trước, nhấn $B$ rồi $A$, nhập $60^\circ$ theo chiều ngược kim đồng hồ. Gọi điểm ảnh của $B$ là $D$. Vẽ tia $AD$.
+- Vẽ đường tròn tâm $A$ bán kính 4. Lấy giao điểm của đường tròn với tia $AD$ làm $C$.
+- Chọn Đa giác, nhấn $A,B,C,A$. Đo hai cạnh và góc tại $A$ để đối chiếu.
+
+**Ví dụ 2.** Kiểm tra tính chất đường trung trực.
+
+- Dựng đường trung trực $d$ của $AB$. Chọn Điểm trên đối tượng để tạo $P$ thuộc $d$.
+- Đo $PA$ và $PB$. Kéo $P$ dọc theo $d$. Hai độ dài có thể cùng thay đổi nhưng luôn bằng nhau vì $P$ thuộc đường trung trực.
+
+**Ví dụ 3.** Dùng GeoGebra kiểm tra tính chất của trọng tâm.
+
+- Dựng trung tuyến $AM$ và $BN$, lấy giao điểm $G$.
+- Dùng công cụ Khoảng cách hoặc Độ dài để đo $AM$, $AG$, $GM$. Giả sử $AM=9$ cm.
+- Khi đó $AG=\frac23\cdot9=6$ cm và $GM=9-6=3$ cm, nên $AG=2\cdot GM$.
+- Kéo các đỉnh cho tam giác thay đổi. Độ dài đổi nhưng tỉ số $AG:GM$ vẫn bằng 2, nên đó là tính chất chung của mọi tam giác.
+
+## Dễ nhầm
+- Khi tạo góc, đổi thứ tự hai điểm đầu sẽ thay đổi tâm quay.
+- Muốn bỏ đường phụ khỏi màn hình mà vẫn giữ kết quả, hãy ẩn đường đó thay vì xóa.
+
+## Tóm tắt
+- Chọn công cụ theo quan hệ cần dựng.
+- Chọn điểm đúng thứ tự.
+- Đo và kéo thả để phát hiện lỗi dựng hình.
+
+CÂU HỎI
+1. Khi chọn ba điểm để dựng phân giác góc $MNP$, điểm nào được chọn thứ hai?
+A. $M$
+B. $P$
+C. $N$
+D. Trung điểm $MP$
+2. Muốn dựng đường qua $P$ song song với $AB$, cần chọn những đối tượng nào trong công cụ Đường song song?
+A. Điểm $P$ và đường $AB$
+B. Chỉ điểm $P$
+C. Chỉ đoạn $AP$
+D. Hai điểm $A,B$
+3. Trong ví dụ 1, vì sao $AC=4$?
+A. Vì $AB=6$
+B. Vì $C$ thuộc đường tròn tâm $A$ bán kính 4
+C. Vì góc tại $A$ bằng $60^\circ$
+D. Vì $C$ thuộc tia $AD$
+4. Kéo $P$ trên trung trực của $AB$ thì điều gì luôn đúng?
+A. $PA=AB$
+B. $PB=0$
+C. $PA$ không đổi
+D. $PA=PB$
+5. Ba đường trung tuyến của một tam giác cắt nhau tại điểm nào?
+A. Trọng tâm
+B. Trực tâm
+C. Trung điểm một cạnh
+D. Một đỉnh của tam giác
+6. Trong tam giác $ABC$, trung tuyến $AM=12$ cm và $G$ là trọng tâm. Độ dài $AG$ bằng bao nhiêu?
+A. 4 cm
+B. 6 cm
+C. 8 cm
+D. 9 cm
+
+### toan-7-1-item-035 (Toán 7: Dân số và cơ cấu dân số Việt Nam)
+## Mục tiêu
+- Lập bảng và vẽ biểu đồ đoạn thẳng về dân số Việt Nam giai đoạn 2011–2020.
+- Biểu diễn cơ cấu dân số năm 2020 bằng biểu đồ hình quạt tròn.
+- Phân biệt số liệu công bố với kết quả ước tính từ tỉ lệ đã làm tròn.
+
+## Kiến thức cần nhớ
+Câu hỏi “Dân số thay đổi ra sao?” cần số liệu của nhiều năm. Câu hỏi “Trong một năm, mỗi nhóm chiếm bao nhiêu phần trăm?” lại cần biết từng phần của một tổng thể.
+
+**Thu thập.** Tra bảng dân số trung bình cả nước của cơ quan thống kê. Chọn cùng một phiên bản số liệu cho mười năm từ 2011 đến 2020, ghi nguồn và đơn vị. Nếu bảng dùng nghìn người, chia số liệu cho 1 000 để đổi ra triệu người. Tránh trộn dân số tại một ngày điều tra với dân số trung bình năm.
+
+**Vẽ biểu đồ.** Ghi năm trên trục ngang, dân số trung bình tính bằng triệu người trên trục đứng. Nối các điểm theo thứ tự năm. So sánh hai năm liên tiếp bằng cách lấy số năm sau trừ số năm trước.
+
+**Xem cơ cấu.** Theo thông cáo thống kê cuối năm 2020, dân số trung bình năm đó ước tính là 97,58 triệu người. Theo nơi cư trú, thành thị chiếm 36,8% và nông thôn chiếm 63,2%. Theo giới tính trong bảng công bố, nữ chiếm 50,2% và nam chiếm 49,8%. Hãy dùng hai hình tròn riêng, vì một người vừa thuộc một nhóm cư trú vừa thuộc một nhóm giới tính.
+
+**Thống kê trong các môn học và đời sống.** Biểu đồ và bảng số liệu xuất hiện ở nhiều nơi.
+
+- Môi trường: bảng nhiệt độ, lượng mưa theo tháng của một nơi gọi là bảng khí hậu. Em đọc để biết tháng nóng nhất, tháng mưa nhiều nhất.
+- Khoa học tự nhiên: ghi nhiệt độ của nước theo từng phút khi đun, rồi vẽ biểu đồ đoạn thẳng để thấy nhiệt độ tăng thế nào.
+- Y học: theo dõi cân nặng hay chiều cao của em bé theo tháng bằng biểu đồ đoạn thẳng, để biết em phát triển đều hay không.
+- Tài chính: ghi các khoản chi trong tháng rồi chia thành phần trăm, vẽ biểu đồ quạt tròn để biết gia đình chi nhiều nhất vào việc nào.
+
+Khi đọc bảng ở môn Lịch sử và Địa lí 7 hay Khoa học tự nhiên 7, em làm ba bước: đọc tiêu đề và đơn vị, tìm số liệu cần dùng, rồi so sánh hoặc tính toán. Các số trong ví dụ dưới đây là số giả định để luyện tập.
+
+## Ví dụ
+**Ví dụ 1.** Ước tính số người sống ở thành thị và nông thôn từ các tỉ lệ trên.
+
+- Thành thị có khoảng $97{,}58\cdot0{,}368=35{,}90944$ triệu người, làm tròn được 35,91 triệu.
+- Nông thôn có khoảng $97{,}58-35{,}90944=61{,}67056$ triệu người, làm tròn được 61,67 triệu.
+- Thông cáo ghi lần lượt 35,93 và 61,65 triệu người. Chênh lệch nhỏ xuất hiện vì tỉ lệ dùng để nhân đã được làm tròn.
+
+**Ví dụ 2.** So sánh hai nhóm giới tính bằng số liệu công bố năm 2020.
+
+- Tỉ lệ nữ cao hơn tỉ lệ nam $50{,}2-49{,}8=0{,}4$ điểm phần trăm.
+- Với số dân công bố là 48,99 triệu nữ và 48,59 triệu nam, chênh lệch là $48{,}99-48{,}59=0{,}40$ triệu người, tức khoảng 400 nghìn người.
+
+**Ví dụ 3.** Bảng khí hậu giả định ghi nhiệt độ trung bình bốn tháng: tháng 1 là 17 °C, tháng 4 là 24 °C, tháng 7 là 29 °C, tháng 10 là 25 °C.
+
+- Tháng nóng nhất là tháng 7, tháng lạnh nhất là tháng 1.
+- Chênh lệch là $29-17=12$ °C.
+- Nhiệt độ trung bình bốn tháng là $(17+24+29+25):4=95:4=23{,}75$ °C.
+
+**Ví dụ 4.** Một gia đình chi 10 triệu đồng trong tháng: ăn uống 4 triệu, học tập 2 triệu, điện nước 1 triệu, các khoản khác 3 triệu. Tính góc của mỗi hình quạt.
+
+- Tỉ lệ lần lượt là 40%, 20%, 10%, 30%.
+- Góc ở tâm là $0{,}4\cdot360^\circ=144^\circ$, $0{,}2\cdot360^\circ=72^\circ$, $0{,}1\cdot360^\circ=36^\circ$, $0{,}3\cdot360^\circ=108^\circ$.
+- Kiểm tra $144+72+36+108=360$, đúng một vòng tròn.
+
+## Dễ nhầm
+- Mười mốc năm liên tiếp tạo ra chín khoảng thay đổi.
+- Số liệu năm 2020 chỉ mô tả thời điểm nghiên cứu. Luôn ghi năm ngay trong tiêu đề.
+
+## Tóm tắt
+- Dùng cùng chỉ tiêu và đơn vị cho cả dãy năm.
+- Dùng biểu đồ đoạn thẳng cho sự thay đổi, hình quạt tròn cho cơ cấu.
+- Ghi rõ khi tính gần đúng từ tỉ lệ làm tròn.
+
+CÂU HỎI
+1. Từ 2011 đến hết 2020 có bao nhiêu mốc năm?
+A. 9
+B. 10
+C. 11
+D. 12
+2. Theo thông cáo năm 2020, nhóm nào chiếm 63,2% dân số?
+A. Thành thị
+B. Nam
+C. Nữ
+D. Nông thôn
+3. Dùng biểu đồ nào để theo dõi dân số từng năm?
+A. Biểu đồ đoạn thẳng
+B. Một hình quạt của năm cuối
+C. Sơ đồ trường học
+D. Một hình tròn không chú giải
+4. Nông thôn hơn thành thị bao nhiêu điểm phần trăm theo tỉ lệ năm 2020?
+A. 100
+B. 36,8
+C. 26,4
+D. 63,2
+5. Trong ví dụ chi tiêu, khoản ăn uống chiếm 4 trên 10 triệu đồng. Góc của hình quạt biểu diễn khoản này là bao nhiêu?
+A. $40^\circ$
+B. $144^\circ$
+C. $100^\circ$
+D. $36^\circ$
+6. Nhiệt độ bốn tháng là 17 °C, 24 °C, 29 °C, 25 °C. Nhiệt độ trung bình bốn tháng bằng bao nhiêu?
+A. 24,75 °C
+B. 23,5 °C
+C. 23,75 °C
+D. 95 °C
+
+### toan-7-2-lesson-20 (Toán 7: Tỉ lệ thức)
+## Mục tiêu
+- Nhận biết tỉ lệ thức và kiểm tra bằng tích chéo.
+- Tìm số hạng chưa biết trong tỉ lệ thức.
+
+## Kiến thức cần nhớ
+Một ảnh có chiều rộng 8 cm, chiều cao 6 cm. Khi phóng thành ảnh rộng 12 cm và cao 9 cm, tỉ số giữa chiều rộng và chiều cao vẫn là $\frac43$. Đẳng thức $\frac86=\frac{12}9$ là một **tỉ lệ thức**.
+
+Tỉ lệ thức là đẳng thức của hai tỉ số. Ta có thể viết $\frac ab=\frac cd$ hoặc $a:b=c:d$, với $b,d$ khác 0. Hai số $a,d$ ở ngoài gọi là ngoại tỉ. Hai số $b,c$ ở giữa gọi là trung tỉ.
+
+Nhân hai vế với $bd$ sẽ cho $ad=bc$. Như vậy tích hai ngoại tỉ bằng tích hai trung tỉ. Ngược lại, nếu $ad=bc$ và $bd\ne0$, chia hai vế cho $bd$ ta được $\frac ab=\frac cd$.
+
+Khi cả bốn số khác 0, ta còn có thể lập tỉ lệ thức $\frac ac=\frac bd$ từ cùng đẳng thức tích. Hãy kiểm tra bằng cách nhân chéo sau mỗi lần đổi vị trí.
+
+**Lập tỉ lệ thức từ đẳng thức tích.** Từ $ad=bc$ với cả bốn số khác 0, ta viết được bốn tỉ lệ thức: $\frac ab=\frac cd$, $\frac ac=\frac bd$, $\frac db=\frac ca$, $\frac dc=\frac ba$. Mỗi lần đổi, em kiểm tra lại bằng cách nhân chéo ra cùng tích $ad=bc$.
+
+**Tìm số hạng chưa biết.** Nếu tử hoặc mẫu của tỉ số chứa biểu thức, vẫn nhân chéo rồi giải như thường. Cuối cùng thay lại để kiểm tra mẫu khác 0.
+
+## Ví dụ
+**Ví dụ 1.** Hai tỉ số $(-6):9$ và $8:(-12)$ có lập thành tỉ lệ thức không?
+
+- Hai số chia 9 và $-12$ đều khác 0.
+- Tích ngoại tỉ là $(-6)\cdot(-12)=72$. Tích trung tỉ là $9\cdot8=72$.
+- Hai tích bằng nhau nên hai tỉ số lập thành tỉ lệ thức.
+
+**Ví dụ 2.** Ảnh gốc rộng 15 cm, cao 10 cm. Thu nhỏ ảnh còn rộng 9 cm, giữ nguyên tỉ lệ. Tìm chiều cao mới.
+
+- Gọi chiều cao mới là $x$ cm, $x>0$. Giữ cùng thứ tự rộng chia cao, ta có $\frac{15}{10}=\frac9x$.
+- Nhân chéo được $15x=90$, suy ra $x=6$. Kiểm tra $\frac96=\frac32=\frac{15}{10}$. Ảnh mới cao 6 cm.
+
+**Ví dụ 3.** Tìm $x$ biết $\frac{x+1}{5}=\frac{6}{10}$.
+
+- Nhân chéo: $10(x+1)=5\cdot6=30$.
+- Suy ra $x+1=3$ nên $x=2$. Thử lại: $\frac35=\frac6{10}$, đúng.
+
+**Ví dụ 4.** Từ $3\cdot20=4\cdot15$, lập một tỉ lệ thức.
+
+- Lấy hai ngoại tỉ là 3 và 20, hai trung tỉ là 4 và 15, được $\frac34=\frac{15}{20}$.
+- Kiểm tra: cả hai vế bằng $0{,}75$.
+
+## Dễ nhầm
+- Đổi các độ dài về cùng đơn vị trước khi lập tỉ số.
+- Nếu ẩn ở mẫu, loại giá trị 0 trước khi giải.
+
+## Tóm tắt
+- Hai tỉ số bằng nhau tạo thành tỉ lệ thức.
+- Hai tích chéo bằng nhau.
+- Kiểm tra mẫu và thay kết quả vào đẳng thức ban đầu.
+
+CÂU HỎI
+1. Tỉ số nào bằng $3:5$?
+A. $5:3$
+B. $9:15$
+C. $6:15$
+D. $12:15$
+2. Nếu $\frac{x}{12}=\frac34$ thì $x$ bằng bao nhiêu?
+A. 3
+B. 4
+C. 16
+D. 9
+3. Từ $\frac ab=\frac cd$ với hai mẫu khác 0 suy ra đẳng thức nào luôn đúng?
+A. $ad=bc$
+B. $ab=cd$
+C. $ac=bd$
+D. $a+b=c+d$
+4. $2$ m so với $50$ cm có tỉ số bằng bao nhiêu?
+A. $0{,}04$
+B. $0{,}25$
+C. 4
+D. 40
+5. Tìm $x$ biết $\frac{x-2}{4}=\frac9{12}$.
+A. 3
+B. 5
+C. 7
+D. 1
+6. Từ $6\cdot10=4\cdot15$ suy ra tỉ lệ thức nào đúng?
+A. $\frac64=\frac{15}{10}$
+B. $\frac6{10}=\frac{15}4$
+C. $\frac6{15}=\frac{10}4$
+D. $\frac64=\frac{10}{15}$
+
+### toan-7-2-lesson-21 (Toán 7: Tính chất của dãy tỉ số bằng nhau)
+## Mục tiêu
+- Lập dãy tỉ số bằng nhau khi biết các số tỉ lệ với nhau.
+- Tìm các số chưa biết dựa vào tổng hoặc hiệu.
+
+## Kiến thức cần nhớ
+Hai lớp nhận số cây theo tỉ lệ $3:5$. Ta có thể hình dung lớp thứ nhất nhận 3 phần, lớp thứ hai nhận 5 phần, các phần đều bằng nhau. Nếu biết tổng số cây thì chia cho 8 phần. Nếu biết lớp thứ hai nhận nhiều hơn bao nhiêu thì chia phần chênh lệch cho $5-3=2$.
+
+Gọi giá trị chung của $\frac ab=\frac cd$ là $k$. Khi đó $a=bk$ và $c=dk$. Cộng lại được $a+c=(b+d)k$. Vì vậy nếu $b+d\ne0$ thì $\frac{a+c}{b+d}=k$. Tương tự, nếu $b-d\ne0$ thì $\frac{a-c}{b-d}=k$.
+
+Với ba số $x,y,z$ tỉ lệ với $2,3,4$, ta viết $\frac x2=\frac y3=\frac z4$. Giá trị chung bằng $\frac{x+y+z}{2+3+4}$. Nếu đề cho $x-y+z$, ta dùng mẫu tương ứng là $2-3+4$.
+
+**Chia theo ba phần hoặc nhiều phần.** Với $\frac x3=\frac y4=\frac z5$, một phần bằng $k$ và $x=3k$, $y=4k$, $z=5k$. Biết tổng $x+y+z$ thì $k=\frac{x+y+z}{12}$.
+
+**Gộp hai tỉ số có chung một số.** Nếu $x:y=2:3$ và $y:z=4:5$, đổi sao cho số của $y$ bằng nhau. $2:3=8:12$ và $4:5=12:15$. Khi đó $x:y:z=8:12:15$.
+
+## Ví dụ
+**Ví dụ 1.** Chia 72 nhãn vở cho ba tổ theo tỉ lệ $2:3:4$.
+
+- Gọi số nhãn của từng tổ là $x,y,z$. Ta có $\frac x2=\frac y3=\frac z4=\frac{72}{9}=8$.
+- Nhân 8 với từng số phần được 16, 24 và 32 nhãn. Kiểm tra $16+24+32=72$.
+
+**Ví dụ 2.** Hai đoạn dây có độ dài tỉ lệ $5:8$. Đoạn dài hơn đoạn ngắn 21 cm. Tìm mỗi độ dài.
+
+- Gọi độ dài theo xentimét là $a,b$, với $b>a$. Ta có $\frac a5=\frac b8=\frac{b-a}{8-5}=\frac{21}3=7$.
+- Suy ra $a=35$, $b=56$. Hiệu $56-35=21$ cm đúng với đề bài.
+
+**Ví dụ 3.** Một tam giác có chu vi 60 cm, ba cạnh tỉ lệ với $3:4:5$. Tìm độ dài ba cạnh.
+
+- Ta có $\frac a3=\frac b4=\frac c5=\frac{60}{12}=5$.
+- Ba cạnh là $15$ cm, $20$ cm, $25$ cm. Kiểm tra $15+20+25=60$.
+
+**Ví dụ 4.** Ba bạn góp tổng 70 nghìn đồng, biết $x:y=2:3$ và $y:z=4:5$. Tìm số tiền mỗi bạn.
+
+- Đưa về $x:y:z=8:12:15$, tổng phần là $35$. Một phần là $70:35=2$ nghìn đồng.
+- Số tiền là $16$, $24$, $30$ nghìn đồng. Kiểm tra $16:24=2:3$ và $24:30=4:5$.
+
+## Dễ nhầm
+- Trừ tử theo thứ tự nào thì trừ mẫu theo thứ tự đó.
+- Tránh dùng hiệu hai mẫu khi chúng bằng nhau vì sẽ phải chia cho 0.
+
+## Tóm tắt
+- Viết đúng số phần tương ứng với từng đại lượng.
+- Chọn tổng hoặc hiệu dựa trên dữ kiện.
+- Nhân giá trị một phần với số phần rồi kiểm tra.
+
+CÂU HỎI
+1. Nếu $x:y=4:7$ và $x+y=33$ thì một phần bằng bao nhiêu?
+A. 11
+B. 7
+C. 3
+D. 4
+2. Nếu $\frac x3=\frac y5=6$ thì $y$ bằng bao nhiêu?
+A. 30
+B. 18
+C. 11
+D. 15
+3. Hai số tỉ lệ $2:5$ và có hiệu số lớn trừ số bé bằng 12. Số bé bằng bao nhiêu?
+A. 4
+B. 6
+C. 20
+D. 8
+4. Nếu $\frac a4=\frac b9$ thì tỉ số nào luôn bằng giá trị chung?
+A. $\frac{a+b}{5}$
+B. $\frac{b-a}{5}$
+C. $\frac{a-b}{5}$
+D. $\frac{a+b}{36}$
+5. Tam giác có chu vi 72 cm, ba cạnh tỉ lệ với $3:4:5$. Cạnh dài nhất bằng bao nhiêu?
+A. 18 cm
+B. 24 cm
+C. 30 cm
+D. 36 cm
+6. Nếu $x:y=2:3$ và $y:z=4:5$ thì $x:y:z$ bằng tỉ số nào?
+A. $2:3:5$
+B. $8:12:15$
+C. $2:4:5$
+D. $8:12:5$
+
+### toan-7-2-lesson-22 (Toán 7: Đại lượng tỉ lệ thuận)
+## Mục tiêu
+- Nhận biết hai đại lượng tỉ lệ thuận và tìm hệ số tỉ lệ.
+- Dùng công thức tỉ lệ thuận để giải bài toán thực tế.
+
+## Kiến thức cần nhớ
+Một máy in đều đặn 12 trang mỗi phút. Nếu máy hoạt động liên tục từ lúc bắt đầu tính giờ, sau $x$ phút máy in được $y=12x$ trang. Số 12 cho biết mỗi phút máy in thêm bao nhiêu trang.
+
+Khi $y=ax$ với $a$ là hằng số khác 0, ta nói $y$ **tỉ lệ thuận** với $x$ theo hệ số $a$. Đổi chiều, $x=\frac1a y$, nên hệ số của $x$ đối với $y$ là $\frac1a$.
+
+- Với $x\ne0$, thương $\frac yx=a$ không đổi.
+- Nếu $x$ gấp lên một số lần thì giá trị tương ứng của $y$ cũng gấp lên bấy nhiêu lần. Với các giá trị khác 0, $\frac{y_1}{y_2}=\frac{x_1}{x_2}$.
+- Hệ số có thể âm. Chẳng hạn $y=-3x$ vẫn là công thức tỉ lệ thuận.
+
+**Bài toán chia tỉ lệ thuận.** Nếu các phần $x,y$ tỉ lệ thuận với $a,b$ thì $\frac xa=\frac yb=\frac{x+y}{a+b}$. Ví dụ chia tiền lãi theo số vốn góp.
+
+**Bảng giá trị.** Hai đại lượng tỉ lệ thuận khi thương $\frac yx$ ở mọi cột đều bằng nhau. Nếu một cột cho thương khác, hai đại lượng không tỉ lệ thuận.
+
+## Ví dụ
+**Ví dụ 1.** Biết $y$ tỉ lệ thuận với $x$ và khi $x=4$ thì $y=-10$. Tìm $y$ khi $x=6$.
+
+- Hệ số là $a=\frac{-10}{4}=-2{,}5$. Vậy $y=-2{,}5x$.
+- Thay $x=6$ được $y=-15$. Kiểm tra $-15:6=-2{,}5$.
+
+**Ví dụ 2.** May 6 túi giống nhau cần 4,5 m vải. Hỏi may 14 túi cần bao nhiêu mét nếu lượng vải mỗi túi không đổi?
+
+- Một túi cần $4{,}5:6=0{,}75$ m vải. Đây là hệ số tỉ lệ của lượng vải theo số túi.
+- Với 14 túi, cần $0{,}75\cdot14=10{,}5$ m vải.
+
+**Ví dụ 3.** Hai bạn góp vốn 2 triệu đồng và 3 triệu đồng. Tiền lãi 180 nghìn đồng chia tỉ lệ thuận với vốn. Tính phần của mỗi bạn.
+
+- Tổng vốn là 5 triệu, nên mỗi triệu được $180:5=36$ nghìn đồng.
+- Phần của hai bạn là $2\cdot36=72$ nghìn và $3\cdot36=108$ nghìn đồng.
+
+**Ví dụ 4.** Xe chạy với vận tốc không đổi 45 km/h. Quãng đường $s$ tỉ lệ thuận với thời gian $t$ theo công thức $s=45t$. Tính $s$ khi $t=2{,}5$ giờ và tính $t$ khi $s=90$ km.
+
+- Với $t=2{,}5$: $s=45\cdot2{,}5=112{,}5$ km.
+- Với $s=90$: $t=90:45=2$ giờ.
+
+## Dễ nhầm
+- Hai đại lượng cùng tăng chưa chắc tỉ lệ thuận. Với $y=2x+3$, khi $x$ tăng từ 1 lên 2 thì $y$ tăng từ 5 lên 7, không gấp đôi.
+- Khi đổi chiều quan hệ, nhớ lấy nghịch đảo của hệ số.
+
+## Tóm tắt
+- Công thức tỉ lệ thuận là $y=ax$ với $a\ne0$.
+- Tìm $a$ bằng cách chia $y$ cho $x$ khác 0.
+- Kiểm tra các cặp giá trị bằng thương tương ứng.
+
+CÂU HỎI
+1. Công thức nào biểu diễn $y$ tỉ lệ thuận với $x$?
+A. $y=5x+1$
+B. $y=5-x$
+C. $y=\frac5x$
+D. $y=-5x$
+2. Nếu $y=4x$ thì $x$ tỉ lệ thuận với $y$ theo hệ số nào?
+A. 4
+B. $\frac14$
+C. $-4$
+D. 16
+3. Mua 3 quyển vở hết 24 nghìn đồng. Cùng đơn giá, 5 quyển hết bao nhiêu nghìn đồng?
+A. 40
+B. 32
+C. 48
+D. 72
+4. Biết $y=ax$, khi $x=3$ thì $y=12$. Khi $x=0$ thì $y$ bằng bao nhiêu?
+A. 3
+B. 4
+C. 0
+D. 12
+5. Hai bạn góp vốn 1 triệu và 3 triệu đồng, lãi 120 nghìn đồng chia theo tỉ lệ thuận. Bạn góp 3 triệu nhận bao nhiêu?
+A. 30 nghìn đồng
+B. 40 nghìn đồng
+C. 90 nghìn đồng
+D. 60 nghìn đồng
+6. Xe chạy với vận tốc 45 km/h, quãng đường $s=45t$. Đi quãng đường 135 km hết bao nhiêu giờ?
+A. 2 giờ
+B. 3 giờ
+C. 4 giờ
+D. 6 giờ
+
+### toan-7-2-lesson-23 (Toán 7: Đại lượng tỉ lệ nghịch)
+## Mục tiêu
+- Tìm hệ số và công thức liên hệ hai đại lượng tỉ lệ nghịch.
+- Giải bài toán có tổng khối lượng công việc hoặc quãng đường không đổi.
+
+## Kiến thức cần nhớ
+Chia đều 24 tấm thẻ cho 3 bạn thì mỗi bạn nhận 8 thẻ. Nếu có 6 bạn, mỗi bạn chỉ nhận 4 thẻ. Số bạn tăng gấp đôi, số thẻ mỗi bạn giảm còn một nửa. Tích của hai số luôn bằng 24.
+
+Nếu $y=\frac ax$ với $a$ là hằng số khác 0 và $x\ne0$, ta nói $y$ **tỉ lệ nghịch** với $x$ theo hệ số $a$. Công thức tương đương là $xy=a$. Do đó $x=\frac ay$, nghĩa là khi đổi vai trò hai đại lượng, hệ số tỉ lệ nghịch vẫn giữ nguyên.
+
+Với hai cặp giá trị tương ứng, ta có $x_1y_1=x_2y_2$ hay $\frac{x_1}{x_2}=\frac{y_2}{y_1}$. Hãy chú ý thứ tự đảo ngược ở vế phải.
+
+**Chia theo tỉ lệ nghịch.** Nếu $x,y,z$ tỉ lệ nghịch với $a,b,c$ thì $ax=by=cz$. Khi đó $x,y,z$ tỉ lệ thuận với $\frac1a,\frac1b,\frac1c$. Em đưa về tỉ lệ thuận rồi dùng tính chất của dãy tỉ số bằng nhau.
+
+**Bài toán nhiều người làm một việc.** Số người và số ngày tỉ lệ nghịch nếu mỗi người làm việc như nhau và tổng khối lượng việc không đổi.
+
+## Ví dụ
+**Ví dụ 1.** Biết $x,y$ tỉ lệ nghịch. Khi $x=5$ thì $y=-6$. Tìm $y$ khi $x=-10$.
+
+- Tính tích $a=5\cdot(-6)=-30$ nên $y=\frac{-30}{x}$.
+- Thay $x=-10$ được $y=3$. Kiểm tra $(-10)\cdot3=-30$.
+
+**Ví dụ 2.** Bốn máy giống nhau cùng in xong một lô tài liệu trong 15 phút. Nếu dùng sáu máy thì cần bao lâu? Giả sử các máy làm việc đồng thời, năng suất không đổi, công việc chia đều.
+
+- Với cùng lô tài liệu, tích số máy và thời gian không đổi. Gọi thời gian mới là $t$ phút.
+- Từ $6t=4\cdot15=60$ suy ra $t=10$. Dùng nhiều máy hơn nên thời gian ngắn hơn, phù hợp với kết quả.
+
+**Ví dụ 3.** 12 công nhân làm xong một công việc trong 10 ngày. Nếu có 15 công nhân thì làm trong mấy ngày?
+
+- Tích số công nhân và số ngày không đổi: $12\cdot10=120$.
+- Với 15 công nhân, số ngày là $120:15=8$.
+
+**Ví dụ 4.** Chia 60 viên bi cho ba bạn $x,y,z$ tỉ lệ nghịch với $2,3,6$. Tìm mỗi phần.
+
+- Ta có $2x=3y=6z=m$ nên $x=\frac m2$, $y=\frac m3$, $z=\frac m6$.
+- Tổng bằng $m(\frac12+\frac13+\frac16)=m=60$.
+- Vậy $x=30$, $y=20$, $z=10$. Kiểm tra $30+20+10=60$.
+
+## Dễ nhầm
+- Một đại lượng tăng và đại lượng kia giảm chưa đủ để kết luận tỉ lệ nghịch. Cần kiểm tra tích.
+- Vận tốc và thời gian chỉ tỉ lệ nghịch khi xét cùng quãng đường với vận tốc trung bình khác 0.
+
+## Tóm tắt
+- Tích hai giá trị tương ứng luôn bằng $a\ne0$.
+- Tìm giá trị chưa biết bằng cách chia hệ số cho giá trị đã biết.
+- Kiểm tra điều kiện giữ nguyên của bài toán thực tế.
+
+CÂU HỎI
+1. Công thức nào thể hiện tỉ lệ nghịch?
+A. $y=6x$
+B. $y=6-x$
+C. $y=\frac6x$ với $x\ne0$
+D. $y=x+6$
+2. Khi $xy=42$ và $x=7$ thì $y$ bằng bao nhiêu?
+A. 6
+B. 35
+C. 49
+D. 294
+3. Trên cùng quãng đường, vận tốc trung bình tăng gấp ba thì thời gian thay đổi thế nào?
+A. Tăng gấp ba
+B. Giảm 3 giờ
+C. Không đổi
+D. Còn một phần ba
+4. Cặp nào cùng hệ số tỉ lệ nghịch với cặp $(2,12)$?
+A. $(3,9)$
+B. $(4,6)$
+C. $(6,6)$
+D. $(1,12)$
+5. 12 công nhân làm xong việc trong 10 ngày. Với 20 công nhân thì làm xong trong bao nhiêu ngày?
+A. 6
+B. 8
+C. 12
+D. 16
+6. Chia 60 viên bi cho ba bạn tỉ lệ nghịch với $2,3,6$. Bạn thứ nhất nhận bao nhiêu viên?
+A. 10
+B. 20
+C. 30
+D. 40
+
+### toan-7-2-lesson-24 (Toán 7: Biểu thức đại số)
+## Mục tiêu
+- Nhận biết biểu thức số, biểu thức đại số và biến.
+- Viết biểu thức từ tình huống thực tế và tính giá trị của nó.
+
+## Kiến thức cần nhớ
+Một hộp đựng 12 bút chì. Nếu có 3 hộp và 5 bút rời thì tổng số bút là $12\cdot3+5$. Đây là một **biểu thức số**. Nếu chưa biết số hộp, gọi số hộp là $x$. Khi đó $12x+5$ mô tả được tổng số bút cho nhiều trường hợp.
+
+Trong **biểu thức đại số**, ngoài các số và phép toán, ta có thể dùng chữ để đại diện cho số. Chữ có thể nhận những giá trị khác nhau gọi là **biến**. Với ví dụ trên, $x$ chỉ nhận giá trị nguyên không âm vì ta đếm số hộp.
+
+Khi viết tích của số với chữ, thường viết số trước và bỏ dấu nhân. Chẳng hạn $3\cdot a=3a$, $1x=x$, $(-1)x=-x$. Tích của hai chữ $a,b$ viết là $ab$.
+
+Muốn tính giá trị biểu thức, thay mỗi biến bằng giá trị đã cho ở mọi vị trí của nó rồi tính theo thứ tự phép toán. Khi thay số âm, đặt số ấy trong ngoặc.
+
+**Biểu thức trong đời sống.** Công thức chu vi, diện tích, tiền mua hàng, giảm giá đều là biểu thức đại số. Khi viết biểu thức, em xác định chữ nào đại diện cho đại lượng nào, rồi gộp các phần giống nhau.
+
+**Tính giá trị khi có phân thức.** Với biểu thức như $\frac{x+y}{x-y}$, trước hết kiểm tra mẫu khác 0 sau khi thay số, rồi tính tử và mẫu riêng.
+
+## Ví dụ
+**Ví dụ 1.** Một tấm bảng hình chữ nhật rộng $x$ cm, dài hơn chiều rộng 8 cm. Viết biểu thức tính diện tích rồi tính khi $x=20$.
+
+- Chiều dài là $x+8$ cm, nên diện tích theo đơn vị cm² là $x(x+8)$.
+- Thay $x=20$ được $20(20+8)=560$. Diện tích là 560 cm².
+
+**Ví dụ 2.** Tính $2a^2-3b$ tại $a=-2$, $b=5$.
+
+- Thay số được $2\cdot(-2)^2-3\cdot5$.
+- Bình phương trước, ta có $2\cdot4-15=8-15=-7$.
+
+**Ví dụ 3.** Một vé vào cửa giá $a$ nghìn đồng, vé trẻ em được giảm 20%. Gia đình mua 2 vé người lớn và 3 vé trẻ em. Viết biểu thức tổng tiền và tính khi $a=60$.
+
+- Vé trẻ em giá $a\cdot0{,}8=0{,}8a$ nghìn đồng.
+- Tổng tiền là $2a+3\cdot0{,}8a=2a+2{,}4a=4{,}4a$ nghìn đồng.
+- Khi $a=60$ tổng tiền là $4{,}4\cdot60=264$ nghìn đồng.
+
+**Ví dụ 4.** Tính $\frac{x+y}{x-y}$ tại $x=5$, $y=-3$.
+
+- Tử là $5+(-3)=2$. Mẫu là $5-(-3)=8$, khác 0.
+- Giá trị là $\frac28=\frac14$.
+
+## Dễ nhầm
+- “Gấp ba tổng của $x$ và 2” viết là $3(x+2)$. Viết $3x+2$ chỉ gấp ba số $x$.
+- $x^2$ là $x\cdot x$, còn $2x$ là $x+x$.
+
+## Tóm tắt
+- Xác định chữ đại diện cho đại lượng nào.
+- Dùng dấu ngoặc để giữ đúng nhóm phép tính.
+- Thay đủ các biến, tính rồi ghi đơn vị nếu có.
+
+CÂU HỎI
+1. Biểu thức nào biểu thị số lớn hơn $x$ đúng 7 đơn vị?
+A. $7x$
+B. $7-x$
+C. $x+7$
+D. $x-7$
+2. Giá trị của $3x-1$ khi $x=-2$ là bao nhiêu?
+A. $-7$
+B. $-5$
+C. 5
+D. 7
+3. Hình vuông cạnh $a$ có chu vi bằng biểu thức nào?
+A. $a^2$
+B. $2a$
+C. $a+4$
+D. $4a$
+4. Khi $x=3$ và $y=4$, tích $xy$ bằng bao nhiêu?
+A. 7
+B. 12
+C. 34
+D. 1
+5. Giá trị của $x^2-2xy$ tại $x=3$, $y=-1$ là bao nhiêu?
+A. 15
+B. 3
+C. 12
+D. $-3$
+6. Trong ví dụ mua vé, với $a=60$ thì tổng tiền $4{,}4a$ bằng bao nhiêu nghìn đồng?
+A. 240
+B. 264
+C. 300
+D. 528
+
+### toan-7-2-lesson-25 (Toán 7: Đa thức một biến)
+## Mục tiêu
+- Thu gọn đa thức một biến, xác định bậc, hệ số cao nhất và hệ số tự do.
+- Kiểm tra một số có phải nghiệm của đa thức hay không.
+
+## Kiến thức cần nhớ
+Một **đơn thức một biến** có dạng $ax^n$, trong đó $a$ là số thực và $n$ là số tự nhiên. Nếu $a\ne0$, hệ số là $a$ và bậc là $n$. Chẳng hạn $-5x^3$ có hệ số $-5$, bậc 3. Mỗi số khác 0 là đơn thức bậc 0.
+
+**Đa thức một biến** là tổng các đơn thức của cùng một biến. Một đơn thức cũng được coi là đa thức. Khi thu gọn, ta cộng hệ số của các hạng tử cùng bậc và giữ nguyên phần biến. Nếu hệ số thu được bằng 0 thì bỏ hạng tử đó.
+
+Sau khi thu gọn và sắp xếp theo số mũ giảm dần, hãy đọc từ bậc lớn nhất xuống bậc 0.
+
+- Bậc của đa thức khác 0 là bậc lớn nhất trong các hạng tử có hệ số khác 0.
+- Hệ số của hạng tử bậc lớn nhất gọi là hệ số cao nhất. Hệ số tự do bằng giá trị của đa thức tại $x=0$.
+- Đa thức 0 không có bậc.
+
+Nếu $P(a)=0$ thì $a$ là một **nghiệm** của đa thức $P(x)$.
+
+**Giá trị của đa thức tại một số.** Kí hiệu $P(a)$ là giá trị của đa thức $P(x)$ khi thay $x$ bằng $a$. Các bước: viết lại đa thức, thay $x$ bằng $a$ (đặt số âm trong ngoặc), tính lũy thừa trước, rồi nhân và cộng trừ.
+
+Nếu $P(a)=0$ thì $a$ là nghiệm. Nếu $P(a)\ne0$ thì $a$ không phải nghiệm, nhưng $P(a)$ vẫn là một giá trị bình thường của đa thức.
+
+## Ví dụ
+**Ví dụ 1.** Xét $P(x)=3x^4-2x+5-x^4+2x-7$.
+
+- Ghép các hạng tử cùng bậc, được $P(x)=(3-1)x^4+(-2+2)x+5-7=2x^4-2$.
+- Đa thức có bậc 4, hệ số cao nhất 2 và hệ số tự do $-2$.
+
+**Ví dụ 2.** Trong hai số $-1$ và 2, số nào là nghiệm của $Q(x)=x^2+3x+2$?
+
+- $Q(-1)=(-1)^2+3(-1)+2=1-3+2=0$, nên $-1$ là nghiệm.
+- $Q(2)=4+6+2=12\ne0$, nên 2 không phải nghiệm.
+
+**Ví dụ 3.** Cho $P(x)=2x^3-x^2+4$. Tính $P(-1)$ và $P(2)$.
+
+- $P(-1)=2\cdot(-1)^3-(-1)^2+4=-2-1+4=1$.
+- $P(2)=2\cdot8-4+4=16$.
+
+**Ví dụ 4.** Cho $P(x)=x^2-5x+6$. Tính $P(1)$, $P(2)$, $P(3)$ và kết luận nghiệm.
+
+- $P(1)=1-5+6=2$.
+- $P(2)=4-10+6=0$ và $P(3)=9-15+6=0$.
+- Vậy 2 và 3 là nghiệm, còn 1 không phải nghiệm.
+
+## Dễ nhầm
+- Phải thu gọn trước khi tìm bậc vì các hạng tử bậc cao nhất có thể triệt tiêu.
+- Trong $-x^3$, hệ số là $-1$ dù số 1 không được viết ra.
+
+## Tóm tắt
+- Ghép hạng tử cùng bậc.
+- Đọc bậc và hệ số sau khi thu gọn.
+- Thay số vào đa thức để kiểm tra nghiệm.
+
+CÂU HỎI
+1. Đơn thức $-7x^5$ có hệ số nào?
+A. 5
+B. $-7$
+C. 7
+D. $-5$
+2. Bậc của $x^4+3x^2-x^4+1$ là bao nhiêu?
+A. 4
+B. 3
+C. 1
+D. 2
+3. Hệ số tự do của $2x^3-5x$ là gì?
+A. 0
+B. 2
+C. $-5$
+D. 3
+4. Số nào là nghiệm của $P(x)=2x+6$?
+A. 3
+B. 0
+C. $-3$
+D. $-6$
+5. Cho $P(x)=x^2-3x+2$. Giá trị $P(-2)$ bằng bao nhiêu?
+A. 0
+B. 12
+C. 8
+D. $-8$
+6. Số nào là nghiệm của $P(x)=x^2-5x+6$?
+A. 1
+B. 4
+C. 5
+D. 3
+
+### toan-7-2-lesson-26 (Toán 7: Phép cộng và phép trừ đa thức một biến)
+## Mục tiêu
+- Cộng, trừ đa thức một biến theo hàng ngang hoặc cột dọc.
+- Áp dụng tính chất phép cộng để tính nhanh và kiểm tra kết quả.
+
+## Kiến thức cần nhớ
+Phép cộng $3x^2+5x^2$ giống như ghép ba nhóm và năm nhóm cùng loại. Ta cộng hai hệ số được $8x^2$. Còn $3x^2+5x$ có hai hạng tử khác bậc nên phải giữ riêng.
+
+**Theo hàng ngang**, viết mỗi đa thức trong ngoặc. Khi cộng, bỏ ngoặc và giữ nguyên dấu. Khi trừ, đổi dấu mọi hạng tử của đa thức bị trừ đi, tức đa thức đứng sau dấu trừ. Sau đó nhóm các hạng tử cùng bậc, cộng hệ số và sắp xếp kết quả.
+
+**Theo cột dọc**, sắp xếp cả hai đa thức theo cùng thứ tự số mũ. Viết các hạng tử cùng bậc thẳng cột, bậc nào thiếu có thể ghi hệ số 0. Thực hiện phép tính trên từng cột.
+
+Phép cộng đa thức có tính giao hoán và kết hợp. Vì thế có thể đổi chỗ, nhóm những đa thức có các hạng tử đối nhau để tính nhanh. Phép trừ không có tính giao hoán.
+
+**Cộng trừ nhiều đa thức.** Với ba đa thức trở lên, em bỏ ngoặc lần lượt, chú ý dấu trước mỗi ngoặc. Sau đó nhóm các hạng tử cùng bậc. Nếu hai hạng tử cùng bậc có hệ số đối nhau, chúng triệt tiêu.
+
+**Tìm đa thức chưa biết.** Nếu $A+X=C$ thì $X=C-A$. Nếu $X-A=C$ thì $X=C+A$.
+
+## Ví dụ
+**Ví dụ 1.** Cộng $P=4x^3-2x+5$ với $Q=-4x^3+3x^2+x-8$.
+
+- Nhóm theo bậc được $(4-4)x^3+3x^2+(-2+1)x+(5-8)$.
+- Thu gọn, $P+Q=3x^2-x-3$. Hai hạng tử bậc ba triệt tiêu nên tổng chỉ còn bậc hai.
+
+**Ví dụ 2.** Tính $A-B$ với $A=5x^2+4$ và $B=2x^2-3x+7$.
+
+- Ghi hệ số theo bậc 2, 1, 0. Đa thức $A$ có dãy $5,0,4$, còn $B$ có dãy $2,-3,7$.
+- Trừ từng cột được $5-2=3$, $0-(-3)=3$, $4-7=-3$.
+- Vậy $A-B=3x^2+3x-3$. Cộng lại với $B$ được $5x^2+4$, đúng bằng $A$.
+
+**Ví dụ 3.** Tính $(x^3+2x^2-1)+(-x^3+x-5)-(2x^2-3x)$.
+
+- Bỏ ngoặc: $x^3+2x^2-1-x^3+x-5-2x^2+3x$.
+- Nhóm theo bậc: $(1-1)x^3+(2-2)x^2+(1+3)x+(-1-5)$.
+- Kết quả là $4x-6$.
+
+**Ví dụ 4.** Cho $A=2x^2-3x+1$ và $B=x^2+x-4$. Tính $A+B$ và $A-B$.
+
+- $A+B=3x^2-2x-3$.
+- $A-B=(2-1)x^2+(-3-1)x+(1+4)=x^2-4x+5$.
+
+## Dễ nhầm
+- Khi cộng $x^2+x^2$, kết quả là $2x^2$. Chỉ cộng số mũ khi nhân các lũy thừa cùng cơ số.
+- Chừa một cột cho bậc khuyết để tránh trừ nhầm hệ số.
+
+## Tóm tắt
+- Sắp xếp theo cùng thứ tự bậc.
+- Đổi dấu toàn bộ đa thức đứng sau dấu trừ khi bỏ ngoặc.
+- Cộng hiệu với đa thức vừa trừ để kiểm tra.
+
+CÂU HỎI
+1. $7x^3-2x^3$ bằng gì?
+A. $5x^3$
+B. $5x^6$
+C. $9x^3$
+D. $5$
+2. $x-(2x-5)$ bằng gì?
+A. $-x-5$
+B. $3x-5$
+C. $-x+5$
+D. $3x+5$
+3. Tổng của $x^2+1$ và $-x^2+4$ là gì?
+A. $2x^2+5$
+B. 5
+C. 3
+D. $-3$
+4. Nếu $A-B=C$ thì biểu thức nào luôn bằng $A$?
+A. $C-B$
+B. $B-C$
+C. $-B-C$
+D. $C+B$
+5. Đa thức nào cộng với $x^2-3x+1$ thì được $2x^2+x$?
+A. $x^2+4x-1$
+B. $x^2-2x+1$
+C. $3x^2-2x+1$
+D. $x^2+4x+1$
+6. $(4x^2-x)-(x^2-x+2)$ bằng bao nhiêu?
+A. $3x^2-2x-2$
+B. $3x^2+2$
+C. $3x^2-2$
+D. $5x^2-2x+2$
+
+### toan-7-2-lesson-27 (Toán 7: Phép nhân đa thức một biến)
+## Mục tiêu
+- Nhân một đơn thức với một đa thức và nhân hai đa thức cùng biến.
+- Vận dụng tính phân phối để tính diện tích và thu gọn biểu thức.
+
+## Kiến thức cần nhớ
+Một hình chữ nhật có chiều rộng $x$ và chiều dài $x+3$ có thể tách thành một hình vuông cạnh $x$ và một hình chữ nhật rộng $x$, dài 3. Tổng diện tích là $x^2+3x$. Đây là một cách nhìn thấy đẳng thức $x(x+3)=x^2+3x$ với $x>0$.
+
+**Nhân đơn thức với đa thức.** Nhân đơn thức với từng hạng tử rồi cộng các tích. Khi nhân hai đơn thức, nhân các hệ số và cộng số mũ của cùng biến. Ví dụ $3x^2\cdot(-2x^3)=-6x^5$.
+
+**Nhân hai đa thức.** Chọn lần lượt từng hạng tử của đa thức thứ nhất, nhân nó với mọi hạng tử của đa thức thứ hai. Cộng các tích và thu gọn hạng tử cùng bậc. Trước khi thu gọn, nếu mỗi đa thức có hai hạng tử thì cần tính đủ bốn tích.
+
+Phép nhân đa thức có tính giao hoán, kết hợp và phân phối đối với phép cộng. Em có thể đổi thứ tự hai thừa số để thuận tiện khi viết.
+
+**Nhân hai đa thức nhiều hạng tử.** Với $(a+b)(c+d+e)$ có $2\cdot3=6$ tích. Em có thể nhân theo cột hoặc theo hàng, nhưng phải thu gọn sau khi có đủ các tích.
+
+**Bình phương của một tổng, một hiệu.** $(a+b)^2=a^2+2ab+b^2$ và $(a-b)^2=a^2-2ab+b^2$. Nhớ hạng tử giữa là gấp đôi tích hai số.
+
+## Ví dụ
+**Ví dụ 1.** Tính $-2x(3x^2-x+4)$.
+
+- Nhân lần lượt được $-6x^3$, $2x^2$ và $-8x$.
+- Cộng lại được $-6x^3+2x^2-8x$. Hạng tử giữa mang dấu cộng vì có hai thừa số âm.
+
+**Ví dụ 2.** Một khu vườn hình chữ nhật có hai kích thước $x+4$ và $x+2$ mét, với $x>0$. Viết đa thức diện tích theo mét vuông.
+
+- Tách tích thành $x(x+2)+4(x+2)$.
+- Khai triển được $x^2+2x+4x+8=x^2+6x+8$.
+- Thử với $x=3$. Tính theo kích thước được $7\cdot5=35$, theo đa thức được $9+18+8=35$.
+
+**Ví dụ 3.** Tính $(2x-1)(x^2+3x-2)$.
+
+- Nhân $2x$ với từng hạng tử: $2x^3+6x^2-4x$.
+- Nhân $-1$ với từng hạng tử: $-x^2-3x+2$.
+- Cộng lại: $2x^3+5x^2-7x+2$. Thử $x=1$, vế đầu $1\cdot2=2$ và vế sau $2+5-7+2=2$.
+
+**Ví dụ 4.** Tính $(x+3)^2$ và $(2x-1)^2$.
+
+- $(x+3)^2=x^2+6x+9$.
+- $(2x-1)^2=4x^2-4x+1$.
+
+## Dễ nhầm
+- $(x+2)^2$ là $(x+2)(x+2)$ nên có cả hai tích $2x$. Kết quả là $x^2+4x+4$.
+- Giữ dấu âm đi kèm từng hạng tử khi nhân.
+
+## Tóm tắt
+- Nhân hệ số và cộng số mũ của cùng biến.
+- Nhân đủ mọi cặp hạng tử.
+- Gom các tích cùng bậc trước khi kết luận.
+
+CÂU HỎI
+1. $2x^2\cdot3x^4$ bằng gì?
+A. $5x^6$
+B. $6x^8$
+C. $6x^6$
+D. $5x^8$
+2. $-x(x-5)$ bằng gì?
+A. $-x^2-5x$
+B. $-x^2+5x$
+C. $x^2-5x$
+D. $-x^2+5$
+3. Hệ số của $x$ trong tích đã thu gọn $(x+1)(x+7)$ là bao nhiêu?
+A. 1
+B. 7
+C. 9
+D. 8
+4. $(x-3)(x+3)$ bằng gì?
+A. $x^2-9$
+B. $x^2+9$
+C. $x^2-6x+9$
+D. $x^2+6x+9$
+5. $(2x-1)(x+4)$ bằng bao nhiêu?
+A. $2x^2+7x-4$
+B. $2x^2+9x-4$
+C. $2x^2-7x-4$
+D. $2x^2+7x+4$
+6. Hệ số của $x^2$ trong tích đã thu gọn $(x^2+2x)(3x-1)$ bằng bao nhiêu?
+A. 6
+B. 5
+C. $-1$
+D. 3

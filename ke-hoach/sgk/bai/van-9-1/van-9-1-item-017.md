@@ -35,6 +35,17 @@ Có lần tiễn người thân ra bến xe, em đứng nhìn mãi tới khi xe 
 
 **Ý nghĩa.** Đoạn thơ cảm thông với khát khao hạnh phúc gia đình của người phụ nữ, đồng thời gián tiếp lên án chiến tranh chia rẽ con người.
 
+**Cảm xúc cụ thể và cảm hứng chủ đạo.**
+- *Tình cảm, cảm xúc* là những rung động cụ thể người viết bộc lộ ở từng câu, từng đoạn: lưu luyến, lo lắng, cô đơn, trách móc.
+- *Cảm hứng chủ đạo* là tình cảm, cảm xúc bao trùm, xuyên suốt cả tác phẩm. Nó làm nên giọng điệu chính và gắn với vấn đề người viết quan tâm nhất. Cảm hứng chủ đạo khác với chủ đề: chủ đề trả lời “viết về điều gì”, còn cảm hứng chủ đạo trả lời “viết với tình cảm gì”.
+
+**Cách xác định cảm hứng chủ đạo.**
+1. Đọc nhan đề và hoàn cảnh sáng tác.
+2. Gạch chân từ ngữ bộc lộ cảm xúc và các từ ngữ, hình ảnh lặp lại.
+3. Nhận xét giọng điệu: tha thiết, than thở, ca ngợi, phẫn nộ…
+4. Gom các cảm xúc cụ thể thành một tình cảm bao trùm rồi gọi tên.
+5. Kiểm tra lại: tình cảm ấy có phủ khắp đoạn không, có phù hợp với bối cảnh không.
+
 ## Ví dụ
 **Ví dụ 1.** Phân tích màu xanh ở cuối đoạn.
 Bước 1. Màu xanh hiện ra nhiều lần: mây biếc, núi xanh, ngàn dâu xanh.
@@ -45,6 +56,12 @@ Bước 3. Đây không phải màu hi vọng. Nó gợi khoảng cách mênh m�
 Bước 1. Tìm hai vế: chàng ra nơi xa, thiếp về phòng cũ.
 Bước 2. Nêu tác dụng: hai hướng đi ngược nhau.
 Câu mẫu: Phép đối đặt hai vợ chồng ở hai đầu xa cách, khiến người đọc thấy rõ cuộc chia li không ai mong muốn.
+
+**Ví dụ 3.** Xác định cảm hứng chủ đạo của đoạn trích.
+Bước 1. Cảm xúc cụ thể: bịn rịn lúc tiễn, trống trải sau chia tay, buồn không biết ai hơn ai.
+Bước 2. Hình ảnh lặp lại: cảnh mênh mông, xa vắng; giọng thơ chậm, than thở.
+Bước 3. Gom lại: các cảm xúc đều là nỗi buồn thương của người ở lại vì cuộc chia li do chiến tranh.
+Bước 4. Kết luận: cảm hứng chủ đạo có thể gọi là nỗi thương cảm, xót xa cho người phụ nữ và nỗi oán trách chiến tranh.
 
 ## Dễ nhầm
 - Hiểu Hàm Dương, Tiêu Tương là quê của hai nhân vật. Đó là địa danh trong sách cổ, dùng để gợi sự xa xôi.
@@ -87,3 +104,19 @@ C. Cảm thông với người phụ nữ, oán trách chiến tranh
 D. Kể lại tỉ mỉ một trận đánh lớn thời trung đại
 Đáp án: C
 Giải thích: Đoạn thơ đi sâu vào nỗi cô đơn của người vợ. Nguyên nhân của nỗi đau ấy là chiến tranh gây chia lìa.
+
+5. Cảm hứng chủ đạo của một tác phẩm là gì?
+A. Tình cảm, cảm xúc bao trùm và xuyên suốt cả tác phẩm
+B. Một câu thơ hay nhất trong bài
+C. Số lần tác giả dùng từ ngữ biểu cảm
+D. Tên của nhân vật chính trong tác phẩm
+Đáp án: A
+Giải thích: Cảm hứng chủ đạo là tình cảm, cảm xúc bao trùm, làm nên giọng điệu chung của tác phẩm.
+
+6. Bước nào giúp xác định cảm hứng chủ đạo của đoạn thơ?
+A. Đếm số chữ của mỗi dòng thơ
+B. Chỉ đọc nhan đề rồi suy đoán
+C. Gom các cảm xúc cụ thể, nhận xét giọng điệu rồi gọi tên tình cảm bao trùm
+D. Chọn cảm xúc xuất hiện ở dòng đầu tiên
+Đáp án: C
+Giải thích: Phải dựa vào từ ngữ, hình ảnh, giọng điệu trong cả đoạn rồi gom lại, không chỉ dựa vào một dòng.

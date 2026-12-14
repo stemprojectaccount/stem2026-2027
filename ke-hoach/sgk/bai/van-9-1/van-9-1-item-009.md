@@ -39,6 +39,17 @@ Con mương sau trường em ngày trước có cá, nay đầy vỏ hộp và t
 
 **Tự kiểm tra:** Vấn đề đã rõ chưa? Mỗi ý có bằng chứng chưa? Giải pháp có đúng với nguyên nhân đã nêu không? Câu chữ còn lỗi không?
 
+**Quy trình viết bốn bước.**
+1. *Chuẩn bị*: xác định đề, mục đích, người đọc; tìm tư liệu.
+2. *Tìm ý và lập dàn ý*: ghi các ý, sắp xếp theo bảng dàn ý ở trên.
+3. *Viết bài*: viết từng đoạn theo dàn ý, mỗi đoạn một ý chính.
+4. *Xem lại và chỉnh sửa*: đọc lại, sửa ý, câu chữ, lỗi chính tả; rút kinh nghiệm cho bài sau.
+
+**Quyền sở hữu trí tuệ và trích dẫn.** Bài, tranh, ảnh, bài hát mà một người sáng tạo ra là sản phẩm trí tuệ của người ấy. Pháp luật Việt Nam (Luật Sở hữu trí tuệ) bảo vệ quyền của tác giả đối với sản phẩm đó. Vì vậy, khi dùng ý hay lời của người khác, em phải ghi rõ nguồn. Chép nguyên văn mà không ghi nguồn gọi là đạo văn.
+- *Trích trực tiếp*: giữ nguyên câu chữ, đặt trong dấu ngoặc kép, chỉ trích ngắn, ghi tác giả hoặc tên tài liệu.
+- *Trích gián tiếp*: diễn đạt lại bằng lời của mình, ý vẫn của người khác nên vẫn phải ghi nguồn.
+- *Danh mục nguồn* ở cuối bài: tác giả, tên bài hoặc sách, nơi đăng (báo, trang web), năm.
+
 ## Ví dụ
 **Ví dụ 1.** Từ nguyên nhân tìm ra giải pháp cho vấn đề rác ở con mương.
 Bước 1. Nguyên nhân: cổng trường thiếu thùng rác, nhiều bạn mua đồ ăn đựng trong hộp dùng một lần.
@@ -47,6 +58,12 @@ Bước 3. Kiểm tra: học sinh làm được, tốn ít tiền, sau một th�
 
 **Ví dụ 2.** Đoạn văn mẫu trả lời ý kiến trái ngược.
 Có người cho rằng một mình học sinh thì chẳng thay đổi được dòng nước. Điều đó đúng nếu chỉ một bạn làm trong một ngày. Nhưng khi cả lớp cùng mang bình nước riêng, mỗi tuần chúng em bớt được hàng trăm chai nhựa. Người lớn đi qua thấy con mương sạch dần cũng ngại vứt rác xuống. Việc nhỏ làm đều đặn sẽ tạo thành thói quen chung.
+
+**Ví dụ 3.** Dùng ý của một bài báo mà không đạo văn.
+Bước 1. Giả sử bài báo có câu: “Rác nhựa tồn tại trong môi trường rất lâu mới phân huỷ.”
+Bước 2. Cách sai: chép nguyên câu vào bài mà không ngoặc kép, không ghi nguồn.
+Bước 3. Trích trực tiếp: Theo bài báo “[tên bài]” của [tác giả], “rác nhựa tồn tại trong môi trường rất lâu mới phân huỷ”.
+Bước 4. Trích gián tiếp: Theo [tác giả] trong bài “[tên bài]” ([năm]), nhựa nằm lại ngoài môi trường trong thời gian dài trước khi tan hết. Cuối bài ghi thêm nguồn đầy đủ.
 
 ## Dễ nhầm
 - Chỉ kể thực trạng rồi kêu gọi chung chung. Bài này bắt buộc có giải pháp cụ thể.
@@ -89,3 +106,19 @@ C. Mỗi lớp gom chai nhựa, thứ Sáu cân và báo kết quả.
 D. Con người phải thay đổi hoàn toàn cách sống hiện nay.
 Đáp án: C
 Giải thích: Câu C nói rõ ai làm, làm gì, khi nào và cách đo. Các câu còn lại chung chung hoặc quá sức học sinh.
+
+5. Cách làm nào đúng khi dùng ý của một bài báo trong bài văn của em?
+A. Chép nguyên câu của bài báo, không cần ghi gì thêm
+B. Diễn đạt lại bằng lời của mình và ghi rõ nguồn
+C. Đổi vài chữ rồi coi như ý của mình, không ghi nguồn
+D. Bỏ tên tác giả vì tên đó không quan trọng
+Đáp án: B
+Giải thích: Dùng ý của người khác, dù chép hay diễn đạt lại, đều phải ghi nguồn để tôn trọng quyền của tác giả.
+
+6. Trong quy trình viết bốn bước, việc đọc lại bài và sửa lỗi chính tả thuộc bước nào?
+A. Chuẩn bị
+B. Tìm ý và lập dàn ý
+C. Viết bài
+D. Xem lại và chỉnh sửa
+Đáp án: D
+Giải thích: Đọc lại, sửa ý và sửa lỗi là công việc của bước cuối: xem lại và chỉnh sửa.

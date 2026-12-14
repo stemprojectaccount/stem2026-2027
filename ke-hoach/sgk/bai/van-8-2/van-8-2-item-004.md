@@ -34,6 +34,25 @@ Mẹ kể với bà: "Hôm nay con ăn hai bát cơm." Rồi mẹ nói lại: "H
 - Thử bỏ từ đó. Câu vẫn đúng ngữ pháp và sự việc không đổi thì có thể là trợ từ.
 - Xem từ đó làm nổi bật từ ngữ nào, hoặc tỏ thái độ gì.
 
+**Thành phần biệt lập**
+Thành phần biệt lập không tham gia trực tiếp vào việc diễn đạt nghĩa sự việc của câu. Có bốn loại:
+- Tình thái: thể hiện cách nhìn của người nói với sự việc (chắc chắn, có lẽ, dường như). Ví dụ: Có lẽ trời sẽ mưa.
+- Cảm thán: bộc lộ tâm lí (ôi, trời ơi, chao ôi). Ví dụ: Ôi, cảnh đẹp quá!
+- Gọi – đáp: dùng để gọi hoặc đáp (này, thưa, vâng). Ví dụ: Thưa cô, em xin phép vào lớp.
+- Phụ chú: giải thích thêm, thường đặt giữa hai dấu gạch ngang, dấu phẩy hoặc dấu ngoặc đơn. Ví dụ: Bạn Hà, lớp trưởng của em, rất chăm chỉ.
+Cách nhận biết: bỏ thành phần đó đi, câu vẫn nguyên nghĩa sự việc.
+
+**Các kiểu câu**
+
+| Kiểu câu | Chức năng | Ví dụ |
+|---|---|---|
+| Câu kể | Kể, tả, nêu nhận định | Hôm nay lớp em lao động. |
+| Câu hỏi | Hỏi, cần trả lời | Bạn đã làm bài chưa? |
+| Câu khiến | Yêu cầu, đề nghị | Hãy giữ yên lặng. |
+| Câu cảm | Bộc lộ cảm xúc | Đẹp quá! |
+
+Câu khẳng định nêu có sự việc; câu phủ định (có không, chưa, chẳng) nêu không có hoặc ngăn cấm. Ví dụ: Em đã học bài. – Em chưa học bài.
+
 ## Ví dụ
 **Ví dụ 1.** Tìm trợ từ trong câu: Bài toán này khó, cả thầy giáo cũng phải nghĩ lâu.
 Bước 1. Thử bỏ từ "cả". Phần còn lại vẫn là câu đúng, sự việc không đổi.
@@ -44,6 +63,12 @@ Kết luận: "cả" là trợ từ, giúp người nghe thấy bài toán rất
 Bước 1. "Nhé" thân mật, hợp khi nói với bạn bè hoặc em nhỏ.
 Bước 2. "Ạ" tỏ sự lễ phép, hợp khi nói với thầy cô.
 Kết luận: chọn câu có từ "ạ".
+
+**Ví dụ 3.** Xác định thành phần biệt lập: "Thưa thầy, có lẽ em đã hiểu bài, bạn Nam, người ngồi cạnh em, cũng vậy."
+Bước 1. "Thưa thầy": gọi – đáp. "Có lẽ": tình thái. "bạn Nam, người ngồi cạnh em": phụ chú (giải thích thêm).
+Bước 2. Bỏ các phần này, câu vẫn có nghĩa sự việc.
+
+**Ví dụ 4.** Phân loại câu: "Đừng bỏ rác xuống sông!" là câu khiến (có từ "đừng") và là câu phủ định (ngăn cấm). "Sông quê em đẹp thật!" là câu cảm.
 
 ## Dễ nhầm
 - Cứ thấy "những", "có", "chính" là cho ngay là trợ từ. Em phải xem nghĩa của từ trong câu cụ thể.
@@ -86,3 +111,19 @@ C. Chiều nay mình đi đá bóng nhé.
 D. Chiều nay cậu đi đá bóng ư?
 Đáp án: C
 Giải thích: "Nhé" tạo lời rủ thân mật. "Phải" nghe như ra lệnh, "ạ" dùng với người trên, "ư" để hỏi lại với ý ngạc nhiên.
+
+5. Trong câu "Chao ôi, bài toán khó quá!" thành phần nào là thành phần biệt lập?
+A. Bài toán
+B. Khó
+C. Chao ôi
+D. Quá
+Đáp án: C
+Giải thích: "Chao ôi" là thành phần cảm thán, không tham gia diễn đạt sự việc của câu.
+
+6. Câu "Hãy giữ gìn vệ sinh lớp học." thuộc kiểu câu nào?
+A. Câu kể
+B. Câu hỏi
+C. Câu khiến
+D. Câu cảm
+Đáp án: C
+Giải thích: Câu có từ "hãy", dùng để yêu cầu, đề nghị nên là câu khiến.

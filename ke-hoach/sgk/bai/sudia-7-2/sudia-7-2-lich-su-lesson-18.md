@@ -20,20 +20,37 @@ videos:
 Em hãy tưởng tượng mình là một thương nhân đi thuyền dọc bờ biển miền Trung và miền Nam nước ta cách đây khoảng 500 năm, ghé thăm các cảng thị và vùng đất ven sông để hiểu về cuộc sống nơi đây.
 
 **1. Vương quốc Chăm-pa (từ đầu thế kỉ X đến đầu thế kỉ XVI)**
-- Chính trị: sau khi giành lại độc lập từ tay nhà Đường, Chăm-pa tiếp tục phát triển. Kinh đô dần chuyển về vùng đồng bằng ven biển phía nam (khu vực Quảng Nam, Bình Định ngày nay). Các vua Chăm-pa củng cố bộ máy nhà nước, mở rộng lãnh thổ về phía nam.
+- Chính trị: sau khi giành lại độc lập từ tay nhà Đường, Chăm-pa tiếp tục phát triển. Kinh đô dần chuyển về vùng đồng bằng ven biển phía nam (khu vực Quảng Nam, Bình Định cũ). Các vua Chăm-pa củng cố bộ máy nhà nước, mở rộng lãnh thổ về phía nam.
 - Kinh tế: nông nghiệp trồng lúa nước, kết hợp khai thác lâm sản và đánh cá. Thủ công nghiệp nổi bật với gốm, dệt, chế tác vàng bạc. Ngoại thương phát triển mạnh qua các cảng thị ven biển, buôn bán với Trung Quốc, Ấn Độ và các nước Đông Nam Á.
-- Văn hoá: chịu ảnh hưởng sâu sắc của văn hoá Ấn Độ (chữ Phạn, Hin-đu giáo, Phật giáo). Xây dựng nhiều đền tháp bằng gạch, tiêu biểu là khu tháp ở Mỹ Sơn (Quảng Nam). Đời sống tín ngưỡng, lễ hội phong phú.
+- Văn hoá: chịu ảnh hưởng sâu sắc của văn hoá Ấn Độ (chữ Phạn, Hin-đu giáo, Phật giáo). Xây dựng nhiều đền tháp bằng gạch, tiêu biểu là khu tháp ở Mỹ Sơn (Quảng Nam cũ, nay thuộc Đà Nẵng). Đời sống tín ngưỡng, lễ hội phong phú.
 
 **2. Vùng đất Nam Bộ**
 - Từ đầu thế kỉ X đến đầu thế kỉ XVI, vùng đất Nam Bộ nằm trong ảnh hưởng của các quốc gia cổ như Phù Nam (suy yếu dần) và sau đó là Chân Lạp. Đây là vùng đất trù phú với hệ thống sông ngòi, kênh rạch.
 - Cư dân sinh sống chủ yếu bằng nông nghiệp, đánh bắt thuỷ sản, khai thác rừng. Giao thương đường biển và đường sông khá phát triển.
 - Vùng đất này còn hoang hoá nhiều nơi, dân cư thưa thớt. Đến cuối thế kỉ XVI, người Việt bắt đầu khai phá mạnh mẽ hơn.
 
+**Quan hệ Đại Việt – Chăm-pa**
+- Năm 1306, vua Trần Anh Tông gả công chúa Huyền Trân cho vua Chăm-pa là Chế Mân; Chăm-pa dâng hai châu Ô, Lí.
+- Năm 1471, vua Lê Thánh Tông thân chinh đem quân đánh Chăm-pa, chiếm kinh đô Vi-giay-a (Đồ Bàn, ở Bình Định cũ), bắt vua Chăm. Đại Việt lập thừa tuyên Quảng Nam. Chăm-pa bị thu hẹp, chia rẽ và suy yếu dần.
+
+**Chăm-pa: kinh đô và văn hoá**
+- Kinh đô Vi-giay-a là trung tâm chính trị và buôn bán. Người Chăm dùng chữ viết riêng, có nghệ thuật điêu khắc đá, tháp Chăm; khu đền tháp Mỹ Sơn được UNESCO ghi danh là Di sản văn hoá thế giới năm 1999.
+
+**Nam Bộ và Chân Lạp**
+- Sau khi Phù Nam suy yếu (văn hoá Óc Eo để lại nhiều di tích), vùng Nam Bộ ngày nay thuộc "Thuỷ Chân Lạp" theo cách gọi của sử cũ: nhiều đầm lầy, sông rạch, dân cư thưa.
+- Chân Lạp có kinh đô Ăng-co phát triển rực rỡ, có đền Ăng-co Vát nổi tiếng. Sau thế kỉ XV, Ăng-co suy yếu, trung tâm quyền lực chuyển dần xuống phía nam.
+- Cư dân ở Nam Bộ gồm người Khơ-me, Chăm, người Hoa và các nhóm khác; cuối thế kỉ XVI người Việt vào khai phá nhiều hơn, tạo nên sự giao thoa văn hoá.
+
 ## Ví dụ
 **Ví dụ 1.** Phân tích vai trò của cảng thị với kinh tế Chăm-pa.
 Bước 1. Xác định vị trí: các cảng thị nằm ven biển miền Trung, thuận lợi cho thuyền buôn nước ngoài ghé vào.
 Bước 2. Nêu hoạt động: trao đổi hàng hoá như gốm, lâm sản, vàng bạc lấy đồ sứ, tơ lụa.
 Bước 3. Kết luận: cảng thị là đầu mối giao thương, góp phần làm giàu cho vương quốc và mở rộng giao lưu văn hoá.
+
+**Ví dụ 2.** Nêu ý nghĩa sự kiện năm 1471.
+Bước 1. Nêu sự kiện: Lê Thánh Tông đánh Chăm-pa, chiếm Vi-giay-a, lập thừa tuyên Quảng Nam.
+Bước 2. Hệ quả với Chăm-pa: bị thu hẹp lãnh thổ, chia rẽ, suy yếu.
+Bước 3. Hệ quả với Đại Việt: lãnh thổ mở rộng về phía nam; người Việt và người Chăm cùng sinh sống, giao lưu văn hoá.
 
 ## Dễ nhầm
 - Nhầm Chăm-pa với Phù Nam: Phù Nam ở vùng Nam Bộ, suy yếu từ thế kỉ VII; Chăm-pa ở miền Trung, phát triển mạnh từ thế kỉ X.
@@ -46,7 +63,7 @@ Bước 3. Kết luận: cảng thị là đầu mối giao thương, góp phầ
 
 ## Câu hỏi
 1. Kinh đô của Chăm-pa từ đầu thế kỉ X đến đầu thế kỉ XVI dần chuyển về khu vực nào?
-A. Vùng đồng bằng ven biển phía nam (Quảng Nam, Bình Định ngày nay).
+A. Vùng đồng bằng ven biển phía nam (Quảng Nam, Bình Định cũ).
 B. Vùng núi phía bắc (Nghệ An, Thanh Hoá ngày nay).
 C. Vùng đồng bằng sông Hồng.
 D. Vùng Nam Bộ.
@@ -73,6 +90,22 @@ Giải thích: Phù Nam suy yếu từ thế kỉ VII, vùng Nam Bộ nằm tron
 A. Dân cư đông đúc, đô thị phát triển.
 B. Kinh tế công nghiệp phát triển.
 C. Dân cư thưa thớt, nhiều vùng còn hoang hoá.
-D. Chịu ảnh hưởng mạnh của văn hoá Ấn Độ qua chữ Phạn.
+D. Là trung tâm chính trị của nhà nước Đại Việt.
 Đáp án: C
 Giải thích: Nam Bộ thời kì này dân cư thưa, nhiều nơi hoang hoá, kinh tế chủ yếu dựa vào tự nhiên; đến cuối thế kỉ XVI người Việt mới khai phá mạnh.
+
+5. Năm 1471, vua nào của Đại Việt thân chinh đánh Chăm-pa?
+A. Lê Thái Tổ
+B. Lê Thánh Tông
+C. Trần Anh Tông
+D. Lý Thánh Tông
+Đáp án: B
+Giải thích: Năm 1471 vua Lê Thánh Tông đánh Chăm-pa, chiếm kinh đô Vi-giay-a và lập thừa tuyên Quảng Nam.
+
+6. Khu đền tháp nào của người Chăm được UNESCO ghi danh Di sản văn hoá thế giới?
+A. Ăng-co Vát
+B. Chùa Một Cột
+C. Tháp Phổ Minh
+D. Mỹ Sơn
+Đáp án: D
+Giải thích: Khu đền tháp Mỹ Sơn của người Chăm được UNESCO ghi danh năm 1999.

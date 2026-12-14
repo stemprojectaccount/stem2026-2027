@@ -29,10 +29,35 @@ Em có bao giờ tự hỏi vì sao khi ta chạy nhanh, tim lại đập mạnh
 - Hệ thần kinh và hệ nội tiết đóng vai trò chủ đạo trong việc điều hòa, phối hợp hoạt động của các cơ quan.
 - Khi một cơ quan bị bệnh, toàn bộ cơ thể sẽ chịu ảnh hưởng và mệt mỏi theo.
 
+**Sơ đồ tế bào - cơ thể - môi trường**
+Tế bào là đơn vị cơ bản; nhiều tế bào cùng loại hợp thành mô; mô tạo thành cơ quan; cơ quan hợp thành hệ cơ quan; hệ cơ quan phối hợp thành cơ thể. Cơ thể luôn trao đổi chất với môi trường: lấy nước, chất dinh dưỡng, oxygen từ môi trường và thải ra carbon dioxide, nước tiểu, mồ hôi.
+
+Có thể ghi gọn theo sơ đồ:
+Môi trường → (lấy chất, nhận kích thích) → Cơ thể (hệ cơ quan → cơ quan → mô → tế bào) → (thải chất, phản ứng) → Môi trường.
+
+**Quan hệ giữa các hoạt động sống**
+- **Trao đổi chất** cung cấp năng lượng và nguyên liệu cho mọi hoạt động.
+- **Sinh trưởng** làm cơ thể lớn lên, cần nhiều chất hơn; lúc đó trao đổi chất tăng.
+- **Cảm ứng** giúp sinh vật phát hiện thức ăn, tránh nguy hiểm, nhờ vậy duy trì trao đổi chất và sinh trưởng.
+- **Sinh sản** tạo cá thể mới, duy trì loài; chỉ diễn ra tốt khi cơ thể trao đổi chất và sinh trưởng bình thường.
+- Nếu một hoạt động rối loạn, các hoạt động khác bị ảnh hưởng.
+
+Ở thực vật: lá quang hợp tạo chất hữu cơ, rễ hút nước, thân vận chuyển; các bộ phận phối hợp để cây lớn lên, ra hoa, kết hạt.
+
 ## Ví dụ
 **Ví dụ 1.** Giải thích mối liên hệ giữa hệ tiêu hóa và hệ vận động khi em đá bóng.
 Bước 1. Hệ tiêu hóa lấy thức ăn và biến đổi thành chất dinh dưỡng để cung cấp năng lượng cho cơ thể.
 Bước 2. Hệ vận động, cụ thể là các cơ và xương, sử dụng năng lượng đó để co duỗi giúp chân em đá bóng.
+
+**Ví dụ 2.** Dùng sơ đồ để giải thích vì sao khi em nhìn thấy mèo chạy lại gần, chim bay lên.
+Bước 1. Môi trường (mèo) tác động lên mắt chim, là kích thích.
+Bước 2. Thần kinh truyền tín hiệu, cơ cánh co nhanh nên chim bay lên. Cơ cần năng lượng, nên hô hấp, tuần hoàn tăng.
+Bước 3. Chim tránh nguy hiểm, tiếp tục kiếm ăn, sinh trưởng và sinh sản: các hoạt động gắn với nhau.
+
+**Ví dụ 3.** Một cây thiếu nước bị héo, ra hoa ít. Giải thích bằng quan hệ các hoạt động.
+Bước 1. Thiếu nước làm trao đổi chất yếu (quang hợp giảm).
+Bước 2. Cây ít chất hữu cơ nên sinh trưởng chậm.
+Bước 3. Không đủ chất cho hoa nên sinh sản giảm.
 
 ## Dễ nhầm
 - Nhiều bạn nghĩ các cơ quan trong cơ thể hoạt động hoàn toàn độc lập với nhau.
@@ -73,3 +98,19 @@ C. Vì năng lượng được tạo ra chỉ để dùng riêng cho hoạt đ�
 D. Vì chất dinh dưỡng hấp thụ vào cơ thể sẽ được giữ lại hoàn toàn ở gan mà không đi đâu khác.
 Đáp án: B
 Giải thích: Trao đổi chất cần tiêu hóa lấy chất, hô hấp lấy khí oxy, tuần hoàn vận chuyển đi nuôi cơ thể và bài tiết thải chất cặn bã, qua đó thể hiện sự phối hợp của nhiều hệ cơ quan.
+
+5. Mối quan hệ nào đúng giữa trao đổi chất và sinh trưởng ở sinh vật?
+A. Trao đổi chất cung cấp chất và năng lượng cho sinh trưởng
+B. Sinh trưởng xảy ra mà không cần trao đổi chất
+C. Hai quá trình hoàn toàn độc lập
+D. Sinh trưởng làm ngừng trao đổi chất
+Đáp án: A
+Giải thích: Cơ thể muốn lớn lên phải nhận chất và năng lượng từ trao đổi chất.
+
+6. Trong sơ đồ "môi trường - cơ thể - môi trường", cơ thể trả lại cho môi trường cái gì?
+A. Chỉ oxygen
+B. Chỉ nước uống
+C. Nguyên liệu quang hợp
+D. Chất thải như carbon dioxide, nước tiểu, mồ hôi
+Đáp án: D
+Giải thích: Cơ thể lấy chất từ môi trường và thải chất không cần thiết ra môi trường.

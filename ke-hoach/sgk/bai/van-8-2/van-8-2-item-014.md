@@ -21,11 +21,25 @@ Hai cô gái trẻ Xiu và Giôn-xi cùng thuê một căn hộ nhỏ để vẽ
 - Chiếc lá là biểu tượng của hi vọng và tình yêu thương.
 - Nghệ thuật: xây dựng tình huống đảo ngược, kết thúc bất ngờ.
 
+**Cách viết liên hệ bản thân sau khi đọc**
+- Mục đích: nói về điều em suy nghĩ, cảm nhận hoặc thay đổi nhờ tác phẩm, không kể lại truyện.
+- Các bước: (1) nêu điều nổi bật em nhận ra từ truyện (một chi tiết, một nhân vật); (2) nói vì sao nó chạm tới em; (3) liên hệ một việc thật trong đời em; (4) nêu điều em muốn làm hoặc làm khác đi.
+- Dùng ngôi thứ nhất, giọng chân thành, có ví dụ cụ thể. Tránh những lời khuyên chung chung, to tát.
+
+**Đoạn mẫu tự viết:** Đọc xong truyện, em nhớ mãi việc cụ Bơ-men lặng lẽ giúp người khác mà không đòi được biết ơn. Em chợt nghĩ tới bạn cùng bàn hay ốm, ít được bạn bè hỏi thăm. Từ nay em sẽ nhắn hỏi bạn mỗi khi bạn nghỉ học, thay vì nghĩ đó là việc của người khác.
+
 ## Ví dụ
 **Ví dụ 1.** Phân tích ý nghĩa chiếc lá cuối cùng.
 Bước 1. Chỉ ra chiếc lá thật hay vẽ.
 Bước 2. Nêu tác dụng với Giôn-xi: em có hi vọng sống.
 Bước 3. Chỉ ra tấm lòng cụ Bơ-men: hi sinh để cứu người.
+
+**Ví dụ 2.** Từ ý "một lời động viên đúng lúc có thể cứu một người" em liên hệ bản thân.
+Bước 1. Ý rút ra: lời động viên làm người khác có hi vọng.
+Bước 2. Liên hệ: em từng thấy bạn buồn vì điểm kém, không ai nói gì.
+Bước 3. Hành động: lần sau em sẽ rủ bạn cùng ôn bài và nói lời khích lệ.
+
+**Ví dụ 3.** Câu chưa tốt: "Em thấy truyện này rất hay và ý nghĩa." Câu tốt hơn: "Chi tiết chiếc lá làm em nghĩ lại cách mình quan tâm bạn bè."
 
 ## Dễ nhầm
 - Nhầm chiếc lá là thật, trong khi đó là bức vẽ của cụ Bơ-men.
@@ -69,3 +83,19 @@ C. Kết thúc bằng một bài thơ.
 D. Kết thúc bằng lời giảng giải của tác giả.
 Đáp án: B
 Giải thích: Truyện kết thúc bất ngờ khi Xiu kể lại sự thật về chiếc lá, tạo sức hấp dẫn.
+
+5. Khi viết liên hệ bản thân sau khi đọc truyện, em nên làm gì?
+A. Chép lại toàn bộ truyện
+B. Nêu điều em rút ra, liên hệ việc thật và việc em sẽ làm
+C. Chỉ nhận xét về tác giả
+D. Viết thật dài với nhiều lời khuyên chung chung
+Đáp án: B
+Giải thích: Phần liên hệ cần chân thành, cụ thể, nói về suy nghĩ và hành động của chính em.
+
+6. Câu nào thể hiện liên hệ bản thân rõ nhất?
+A. Truyện này rất hay.
+B. Nhân vật cụ Bơ-men tên là Bơ-men.
+C. Sau khi đọc, em sẽ hỏi thăm bạn mỗi khi bạn nghỉ học.
+D. Truyện của O. Hen-ry có kết thúc bất ngờ.
+Đáp án: C
+Giải thích: Phương án C nói về việc em thay đổi sau khi đọc, đúng yêu cầu liên hệ bản thân.

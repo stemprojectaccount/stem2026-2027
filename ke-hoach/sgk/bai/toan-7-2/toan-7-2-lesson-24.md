@@ -29,6 +29,10 @@ Khi viết tích của số với chữ, thường viết số trước và bỏ
 
 Muốn tính giá trị biểu thức, thay mỗi biến bằng giá trị đã cho ở mọi vị trí của nó rồi tính theo thứ tự phép toán. Khi thay số âm, đặt số ấy trong ngoặc.
 
+**Biểu thức trong đời sống.** Công thức chu vi, diện tích, tiền mua hàng, giảm giá đều là biểu thức đại số. Khi viết biểu thức, em xác định chữ nào đại diện cho đại lượng nào, rồi gộp các phần giống nhau.
+
+**Tính giá trị khi có phân thức.** Với biểu thức như $\frac{x+y}{x-y}$, trước hết kiểm tra mẫu khác 0 sau khi thay số, rồi tính tử và mẫu riêng.
+
 ## Ví dụ
 **Ví dụ 1.** Một tấm bảng hình chữ nhật rộng $x$ cm, dài hơn chiều rộng 8 cm. Viết biểu thức tính diện tích rồi tính khi $x=20$.
 
@@ -39,6 +43,17 @@ Muốn tính giá trị biểu thức, thay mỗi biến bằng giá trị đã 
 
 - Thay số được $2\cdot(-2)^2-3\cdot5$.
 - Bình phương trước, ta có $2\cdot4-15=8-15=-7$.
+
+**Ví dụ 3.** Một vé vào cửa giá $a$ nghìn đồng, vé trẻ em được giảm 20%. Gia đình mua 2 vé người lớn và 3 vé trẻ em. Viết biểu thức tổng tiền và tính khi $a=60$.
+
+- Vé trẻ em giá $a\cdot0{,}8=0{,}8a$ nghìn đồng.
+- Tổng tiền là $2a+3\cdot0{,}8a=2a+2{,}4a=4{,}4a$ nghìn đồng.
+- Khi $a=60$ tổng tiền là $4{,}4\cdot60=264$ nghìn đồng.
+
+**Ví dụ 4.** Tính $\frac{x+y}{x-y}$ tại $x=5$, $y=-3$.
+
+- Tử là $5+(-3)=2$. Mẫu là $5-(-3)=8$, khác 0.
+- Giá trị là $\frac28=\frac14$.
 
 ## Dễ nhầm
 - “Gấp ba tổng của $x$ và 2” viết là $3(x+2)$. Viết $3x+2$ chỉ gấp ba số $x$.
@@ -82,3 +97,18 @@ D. 1
 Đáp án: B
 Giải thích: $xy$ có nghĩa là $x\cdot y=3\cdot4=12$.
 
+5. Giá trị của $x^2-2xy$ tại $x=3$, $y=-1$ là bao nhiêu?
+A. 15
+B. 3
+C. 12
+D. $-3$
+Đáp án: A
+Giải thích: $3^2-2\cdot3\cdot(-1)=9+6=15$.
+
+6. Trong ví dụ mua vé, với $a=60$ thì tổng tiền $4{,}4a$ bằng bao nhiêu nghìn đồng?
+A. 240
+B. 264
+C. 300
+D. 528
+Đáp án: B
+Giải thích: $4{,}4\cdot60=264$.

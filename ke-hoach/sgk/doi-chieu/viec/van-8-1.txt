@@ -1,0 +1,61 @@
+### van-8-1-item-003
+ke-hoach/sgk/bai/van-8-1/van-8-1-item-003.md
+- [THIEU] 1.2 Nhan đề và cách đặt nhan đề văn bản → Không bài nào dạy cách đặt nhan đề; thêm ý nghĩa nhan đề và cách đặt, ví dụ
+
+### van-8-1-item-007
+ke-hoach/sgk/bai/van-8-1/van-8-1-item-007.md
+- [MONG] Phân tích tình cảm, cảm xúc, cảm hứng chủ đạo của người viết → Thiếu khái niệm cảm hứng chủ đạo; thêm cách xác định, ví dụ phân tích
+
+### van-8-1-item-009
+ke-hoach/sgk/bai/van-8-1/van-8-1-item-009.md
+- [MONG] 3.4 Kiểu văn bản và thể loại → Thêm bài tổng hợp đặc điểm các kiểu văn bản của lớp
+
+### van-8-1-item-011
+ke-hoach/sgk/bai/van-8-1/van-8-1-item-011.md
+- [MONG] NGHE Nghe và tóm tắt nội dung thuyết trình của người khác → Chỉ nhắc nghe; thêm cách ghi chép và tóm tắt bài thuyết trình, bài tập
+
+### van-8-1-item-017
+ke-hoach/sgk/bai/van-8-1/van-8-1-item-017.md
+- [MONG] Nét độc đáo của bài thơ: từ ngữ, hình ảnh, bố cục, mạch cảm xúc → Thêm cách phân tích bố cục, mạch cảm xúc với mẫu phân tích
+- [MONG] 2.5 Yếu tố hình thức bài thơ: từ ngữ, hình ảnh, bố cục, mạch cảm xúc → Thêm giải thích bố cục, mạch cảm xúc với ví dụ phân tích
+
+### van-8-1-item-020
+ke-hoach/sgk/bai/van-8-1/van-8-1-item-020.md
+- [MONG] 3.1 Đảo ngữ, câu hỏi tu từ: đặc điểm, tác dụng → Đảo ngữ đủ; câu hỏi tu từ chỉ nhắc một dòng; thêm khái niệm, tác dụng
+
+### van-8-1-item-025
+ke-hoach/sgk/bai/van-8-1/van-8-1-item-025.md
+- [MONG] NÓI Trình bày ý kiến về vấn đề xã hội; luận điểm; lí lẽ, bằng chứng; công nghệ thông tin → Thiếu hướng dẫn dùng công nghệ thông tin (slide, hình) hỗ trợ trình bày
+
+### van-8-1-item-032
+ke-hoach/sgk/bai/van-8-1/van-8-1-item-032.md
+- [MONG] 1.4 Yếu tố Hán Việt (vô, hữu) và từ chứa chúng → Chỉ có Hán Việt chung (phụng mệnh); thêm bảng vô, hữu và vô tư, vô hình, hữu hạn
+
+### van-8-1-item-033
+ke-hoach/sgk/bai/van-8-1/van-8-1-item-033.md
+- [MONG] Nghị luận: nhận biết luận đề, luận điểm, lí lẽ, bằng chứng → Thiếu khái niệm luận đề; thêm bảng phân biệt luận đề, luận điểm, lí lẽ, bằng chứng
+- [MONG] Phân tích mối liên hệ và vai trò của luận điểm, lí lẽ, bằng chứng với luận đề → Thêm mẫu sơ đồ lập luận và cách phân tích vai trò từng yếu tố
+- [MONG] Liên hệ nội dung văn bản nghị luận với vấn đề xã hội đương đại → Thêm cách liên hệ vấn đề xã hội hiện nay, ví dụ
+
+### van-8-1-item-034
+ke-hoach/sgk/bai/van-8-1/van-8-1-item-034.md
+- [MONG] 3.3 Đoạn văn diễn dịch, quy nạp, song song, phối hợp → Có song song, phối hợp; thiếu diễn dịch, quy nạp; thêm sơ đồ, ví dụ
+
+### van-8-1-item-039
+ke-hoach/sgk/bai/van-8-1/van-8-1-item-039.md
+- [MONG] Nắm bắt và trình bày lại nội dung nhóm đã thảo luận → Thêm cách ghi biên bản thảo luận và trình bày lại kết luận nhóm
+
+### van-8-1-item-042
+ke-hoach/sgk/bai/van-8-1/van-8-1-item-042.md
+- [THIEU] Đọc mở rộng: tối thiểu 9 văn bản nghị luận → Thêm danh mục văn bản nghị luận đọc thêm và phiếu đọc
+
+### van-8-1-item-064
+ke-hoach/sgk/bai/van-8-1/van-8-1-item-064.md
+- [THIEU] TIẾNG VIỆT 1.1 Nghĩa của thành ngữ và tục ngữ thông dụng → Không bài nào dạy; thêm bảng thành ngữ, tục ngữ thông dụng, nghĩa và cách dùng
+
+### van-8-1-unit-1
+ke-hoach/sgk/bai/van-8-1/van-8-1-unit-1.md
+- [MONG] Phân tích chủ đề, tư tưởng, thông điệp qua hình thức nghệ thuật; căn cứ xác định chủ đề → Mới phân biệt đề tài, chủ đề; thêm cách xác định chủ đề từ căn cứ văn bản, tư tưởng, thông điệp
+- [MONG] Vai trò của tưởng tượng trong tiếp nhận văn bản văn học → Có nhắc hư cấu, tưởng tượng; thiếu bài giải thích vai trò tưởng tượng của người đọc
+- [MONG] KIẾN THỨC VĂN HỌC 1.1 Tưởng tượng trong tác phẩm văn học → Thêm giải thích vai trò tưởng tượng của tác giả và người đọc
+- [MONG] 1.3 Đề tài, chủ đề, cách xác định chủ đề; kết cấu → Có đề tài, chủ đề; thiếu cách xác định chủ đề và kết cấu

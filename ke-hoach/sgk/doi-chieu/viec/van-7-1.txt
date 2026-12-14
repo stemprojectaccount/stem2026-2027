@@ -1,0 +1,61 @@
+### van-7-1-item-006
+ke-hoach/sgk/bai/van-7-1/van-7-1-item-006.md
+- [THIEU] 1.3 Yếu tố Hán Việt (quốc, gia) và từ chứa chúng → Không bài nào dạy; thêm bảng yếu tố quốc, gia và từ quốc thể, gia cảnh
+
+### van-7-1-item-011
+ke-hoach/sgk/bai/van-7-1/van-7-1-item-011.md
+- [MONG] NGHE Tóm tắt ý chính do người khác trình bày → Chỉ nhắc ghi ý chính; thêm cách nghe ghi chú và tóm tắt, bài tập
+
+### van-7-1-item-018
+ke-hoach/sgk/bai/van-7-1/van-7-1-item-018.md
+- [THIEU] 1.4 Ngữ cảnh và nghĩa của từ trong ngữ cảnh → Không có bài riêng; thêm khái niệm ngữ cảnh và cách đoán nghĩa từ theo ngữ cảnh
+
+### van-7-1-item-043
+ke-hoach/sgk/bai/van-7-1/van-7-1-item-043.md
+- [MONG] Trải nghiệm cuộc sống giúp hiểu nhân vật, sự việc trong tác phẩm → Thêm cách liên hệ trải nghiệm bản thân với nhân vật, ví dụ
+- [MONG] 3. Trải nghiệm cuộc sống và việc hiểu văn học → Thêm bài hướng dẫn liên hệ trải nghiệm để hiểu tác phẩm
+
+### van-7-1-item-053
+ke-hoach/sgk/bai/van-7-1/van-7-1-item-053.md
+- [MONG] Viết bài văn biểu cảm về con người hoặc sự việc → Thêm cách bộc lộ cảm xúc, dàn ý chi tiết, bài mẫu
+
+### van-7-1-item-065
+ke-hoach/sgk/bai/van-7-1/van-7-1-item-065.md
+- [MONG] Văn bản thông tin: nhận biết thông tin cơ bản → Thêm cách xác định thông tin cơ bản, ví dụ từng bước
+
+### van-7-1-unit-1
+ke-hoach/sgk/bai/van-7-1/van-7-1-unit-1.md
+- [MONG] Nhận biết chủ đề, thông điệp văn bản gửi đến người đọc → Có đề tài, chi tiết; thiếu giải thích chủ đề, thông điệp và cách xác định
+- [MONG] Tính cách nhân vật qua cử chỉ, hành động, lời thoại, ý nghĩ nhân vật khác, lời người kể → Thiếu qua ý nghĩ của nhân vật khác; thêm ví dụ phân tích
+- [THIEU] KIẾN THỨC VĂN HỌC 1.1 Giá trị nhận thức của văn học → Không giải thích; thêm khái niệm giá trị nhận thức và ví dụ từ văn bản đã học
+- [MONG] 1.2 Đề tài, chủ đề; chi tiết với chủ đề; cách xác định chủ đề; thái độ tác giả → Có đề tài, chi tiết; thiếu chủ đề, cách xác định chủ đề, thái độ tác giả
+
+### van-7-1-unit-2
+ke-hoach/sgk/bai/van-7-1/van-7-1-unit-2.md
+- [MONG] Tình cảm, cảm xúc của người viết thể hiện qua ngôn ngữ văn bản → Thêm cách tìm từ ngữ, hình ảnh bộc lộ cảm xúc, ví dụ phân tích
+
+### van-7-1-unit-3
+ke-hoach/sgk/bai/van-7-1/van-7-1-unit-3.md
+- [MONG] Tác dụng của việc thay đổi người kể chuyện ngôi thứ nhất/thứ ba → Mới nêu hai ngôi; thêm tác dụng của từng ngôi và việc đổi ngôi kể
+- [MONG] 2.3 Người kể chuyện ngôi thứ nhất, thứ ba; tác dụng mỗi kiểu → Có nhận diện ngôi kể; thiếu tác dụng của từng kiểu
+
+### van-7-1-unit-5
+ke-hoach/sgk/bai/van-7-1/van-7-1-unit-5.md
+- [MONG] Chất trữ tình, cái tôi, ngôn ngữ của tuỳ bút, tản văn → Có khái niệm ngắn; thêm cách nhận biết ngôn ngữ và ví dụ phân tích
+- [MONG] 2.5 Chất trữ tình, cái tôi, ngôn ngữ của tuỳ bút, tản văn → Thêm ví dụ phân tích ngôn ngữ và cái tôi trong từng văn bản
+
+### van-7-2-item-003
+ke-hoach/sgk/bai/van-7-2/van-7-2-item-003.md
+- [MONG] Đồng tình hoặc không với thái độ, tình cảm, cách giải quyết của tác giả; nêu lí do → Thêm cách nêu quan điểm riêng về tác giả và lí do, ví dụ
+
+### van-7-2-item-011
+ke-hoach/sgk/bai/van-7-2/van-7-2-item-011.md
+- [MONG] Đặc điểm nghị luận về vấn đề đời sống và nghị luận phân tích tác phẩm văn học; quan hệ với mục đích → Thêm bài đọc hiểu so sánh hai loại nghị luận và mối quan hệ với mục đích
+
+### van-7-2-item-016
+ke-hoach/sgk/bai/van-7-2/van-7-2-item-016.md
+- [THIEU] Kể truyện cười; dùng và thưởng thức cách nói dí dỏm, hài hước → Không bài nào dạy kể truyện cười; thêm hướng dẫn kể, cách nói hài hước, thái độ nghe
+
+### van-7-2-item-022
+ke-hoach/sgk/bai/van-7-2/van-7-2-item-022.md
+- [MONG] 2.3 Công dụng của dấu chấm lửng → Thêm ba công dụng đủ ví dụ (liệt kê chưa hết, ngập ngừng, giãn nhịp hài hước)

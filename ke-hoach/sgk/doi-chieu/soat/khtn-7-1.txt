@@ -1,0 +1,1012 @@
+### khtn-7-1-lesson-1 (Khoa học tự nhiên 7: Phương pháp và kĩ năng học tập môn Khoa học tự nhiên)
+## Mục tiêu
+- Sắp xếp các bước tìm hiểu tự nhiên và lựa chọn kĩ năng tương ứng.
+- Lập kế hoạch kiểm tra một dự đoán, ghi số liệu và viết kết luận có căn cứ.
+
+## Kiến thức cần nhớ
+Hai chiếc khăn cùng được giặt lúc sáng nhưng chiếc trải rộng khô trước chiếc gấp đôi. Từ quan sát này, em có thể đặt câu hỏi diện tích tiếp xúc với không khí ảnh hưởng thế nào đến tốc độ khô của khăn. Một câu hỏi cụ thể sẽ giúp em quyết định cần đo đại lượng nào.
+
+Phương pháp tìm hiểu tự nhiên gồm năm bước chính. Đầu tiên quan sát và đặt câu hỏi nghiên cứu. Tiếp theo hình thành giả thuyết, tức lời giải thích có thể kiểm tra. Sau đó lập kế hoạch, thực hiện kế hoạch và cuối cùng rút ra kết luận. Nếu số liệu không ủng hộ giả thuyết, cần xem lại cách làm hoặc điều chỉnh giả thuyết.
+
+Quan sát giúp nhận biết đặc điểm. Phân loại giúp nhóm các đối tượng theo tiêu chí. Liên kết giúp tìm quan hệ giữa các thông tin, còn dự báo cho biết điều có thể xảy ra dựa trên bằng chứng đã có. Kĩ năng đo giúp diễn đạt kết quả bằng số và đơn vị.
+
+Cần chọn dụng cụ theo đại lượng. Có thể dùng ống đong đo thể tích nước, cân đo khối lượng và đồng hồ đo thời gian. Đồng hồ đo thời gian hiện số kết hợp cổng quang điện giúp xác định những khoảng thời gian ngắn. Báo cáo nên trình bày câu hỏi, dự đoán, dụng cụ, cách làm, kết quả và kết luận.
+
+**Mẫu báo cáo ngắn**
+1. Tên đề tài, tên nhóm, ngày thực hiện.
+2. Câu hỏi nghiên cứu và giả thuyết.
+3. Dụng cụ, vật liệu; điều kiện giữ nguyên và yếu tố thay đổi.
+4. Các bước tiến hành.
+5. Kết quả: bảng số liệu hoặc biểu đồ, kèm đơn vị.
+6. Kết luận: trả lời câu hỏi, nói rõ số liệu có ủng hộ giả thuyết không.
+7. Hạn chế và đề xuất: sai số, cách làm tốt hơn lần sau.
+
+**Kĩ năng thuyết trình**
+- **Bố cục slide:** một slide chỉ một ý chính; tiêu đề ngắn, tối đa khoảng 5 đến 6 dòng, chữ đủ lớn để cuối lớp đọc được. Dùng bảng, biểu đồ, hình ảnh thay cho đoạn văn dài. Thứ tự thường gặp: tiêu đề, câu hỏi, cách làm, kết quả, kết luận.
+- **Cách nói:** nói chậm, rõ, nhìn vào người nghe, không đọc nguyên văn slide. Nếu làm theo nhóm, chia phần để mỗi bạn nói một đoạn. Chuẩn bị trước và tập nói đúng thời gian quy định.
+- **Trả lời câu hỏi:** nghe hết câu hỏi, nhắc lại ý chính nếu cần, trả lời bằng số liệu hoặc bằng chứng trong bài. Nếu chưa biết, hãy nói thật là sẽ tìm hiểu thêm, không đoán bừa.
+
+## Ví dụ
+**Ví dụ 1.** Làm thế nào kiểm tra giả thuyết khăn trải rộng khô nhanh hơn? Bước 1. Dùng hai khăn giống nhau, cho thấm cùng lượng nước rồi đặt cùng nơi, một chiếc trải rộng và một chiếc gấp đôi. Bước 2. Cân từng khăn sau các khoảng thời gian bằng nhau. So sánh lượng nước mỗi khăn đã mất sau cùng thời gian.
+
+**Ví dụ 2.** Một nhóm đo thời gian xe đi cùng quãng đường ba lần, được 4,1 giây, 3,9 giây và 4,0 giây. Báo cáo thế nào? Bước 1. Ghi đủ ba số đo, không chỉ chọn lần nhanh nhất. Bước 2. Tính trung bình $(4{,}1+3{,}9+4{,}0):3=4{,}0$ giây.
+
+**Ví dụ 3.** Trình bày kết quả thí nghiệm khăn khô ở dạng bảng. Sau 60 phút, khăn trải rộng mất 40 g nước, khăn gấp đôi mất 25 g.
+Bước 1. Lập bảng hai cột gồm cách đặt khăn và lượng nước mất đi (g).
+Bước 2. Tính chênh lệch: $40-25=15$ g.
+Bước 3. Kết luận: khăn trải rộng mất nhiều nước hơn 15 g, số liệu ủng hộ giả thuyết. Nêu thêm hạn chế: chỉ làm một lần nên cần lặp lại.
+
+## Dễ nhầm
+- Giả thuyết là điều cần kiểm tra, chưa phải kết luận.
+- Thay đổi nhiều điều kiện cùng lúc khiến khó xác định nguyên nhân.
+
+## Tóm tắt
+- Đặt câu hỏi có thể kiểm tra.
+- Lập kế hoạch và đo có kiểm soát.
+- Dựa vào dữ liệu để kết luận.
+
+CÂU HỎI
+1. Sau khi hình thành giả thuyết, bước tiếp theo là gì?
+A. Công bố kết luận
+B. Lập kế hoạch kiểm tra
+C. Bỏ qua đo đạc
+D. Chỉ giữ kết quả thuận lợi
+2. Xếp lá cây theo kiểu gân lá thể hiện kĩ năng gì?
+A. Phân loại
+B. Đo thời gian
+C. Dự báo
+D. Đo khối lượng
+3. Dụng cụ nào phù hợp để đo 30 mL nước?
+A. Lực kế
+B. Cân đồng hồ
+C. Ống đong 50 mL
+D. Nhiệt kế
+4. Khi số liệu trái dự đoán, nên làm gì?
+A. Sửa số liệu
+B. Bỏ hết số liệu
+C. Chép dự đoán thành kết luận
+D. Kiểm tra cách làm và xem xét lại giả thuyết
+5. Khi thuyết trình kết quả thí nghiệm, cách chuẩn bị slide nào hợp lí nhất?
+A. Chép toàn bộ báo cáo vào một slide để không bỏ sót
+B. Chỉ để một hình đẹp, không có chữ hay số liệu
+C. Mỗi slide một ý chính, dùng bảng hoặc biểu đồ và chữ đủ lớn
+D. Dùng chữ rất nhỏ để nhét được nhiều nội dung
+6. Một bạn hỏi về cách em đo mà em chưa biết câu trả lời. Em nên làm gì?
+A. Nói thật là chưa biết và sẽ tìm hiểu thêm
+B. Bịa số liệu cho nghe có vẻ chắc chắn
+C. Im lặng bỏ đi
+D. Trách bạn hỏi khó
+
+### khtn-7-1-lesson-3 (Khoa học tự nhiên 7: Nguyên tố hoá học)
+## Mục tiêu
+- Dùng số proton để nhận ra các nguyên tử cùng nguyên tố.
+- Đọc và viết đúng kí hiệu của một số nguyên tố thông dụng.
+
+## Kiến thức cần nhớ
+Ruột bút chì chứa than chì mềm, dễ để lại vệt đen trên giấy. Kim cương lại rất cứng. Làm sao hai vật liệu khác nhau như vậy đều chứa cùng một loại nguyên tử? Muốn trả lời, ta xét bên trong hạt nhân.
+
+**Nguyên tố hoá học** là tập hợp những nguyên tử có cùng số proton trong hạt nhân. Số proton là dấu hiệu đặc trưng của mỗi nguyên tố. Chẳng hạn, mọi nguyên tử có 6 proton đều thuộc nguyên tố carbon, dù số neutron có thể khác nhau. Cách sắp xếp các nguyên tử carbon trong than chì và kim cương khác nhau nên tính chất cũng khác nhau.
+
+Để viết ngắn gọn, người ta dùng **kí hiệu hoá học** thống nhất trên thế giới. Với các nguyên tố thường gặp, kí hiệu gồm một hoặc hai chữ cái. Chữ đầu luôn viết hoa, chữ tiếp theo nếu có viết thường. Hydrogen viết là H, helium là He, oxygen là O và calcium là Ca.
+
+Một số kí hiệu bắt nguồn từ tên Latin. Chẳng hạn, sodium có kí hiệu Na, iron có kí hiệu Fe. Khi học, em có thể làm thẻ hai mặt và tự kiểm tra theo cả hai chiều từ tên sang kí hiệu và ngược lại.
+
+**Bảng 20 nguyên tố đầu tiên**
+
+| Số proton | Tên | Kí hiệu | Khối lượng nguyên tử (amu) | Cách đọc |
+|---|---|---|---|---|
+| 1 | Hydrogen | H | 1 | hai-đrô-gen |
+| 2 | Helium | He | 4 | hê-li-om |
+| 3 | Lithium | Li | 7 | li-thi-om |
+| 4 | Beryllium | Be | 9 | bê-ri-li-om |
+| 5 | Boron | B | 11 | bo-ron |
+| 6 | Carbon | C | 12 | các-bon |
+| 7 | Nitrogen | N | 14 | nai-trô-gen |
+| 8 | Oxygen | O | 16 | ốc-xi-gen |
+| 9 | Fluorine | F | 19 | phlo-rin |
+| 10 | Neon | Ne | 20 | ni-on |
+| 11 | Sodium | Na | 23 | sô-đi-om |
+| 12 | Magnesium | Mg | 24 | mag-nê-xi-om |
+| 13 | Aluminium | Al | 27 | a-lu-mi-ni-om |
+| 14 | Silicon | Si | 28 | xi-li-con |
+| 15 | Phosphorus | P | 31 | phốt-pho-rớt |
+| 16 | Sulfur | S | 32 | sơn-phơ |
+| 17 | Chlorine | Cl | 35,5 | clo-rin |
+| 18 | Argon | Ar | 40 | a-gon |
+| 19 | Potassium | K | 39 | pô-tát-xi-om |
+| 20 | Calcium | Ca | 40 | can-xi-om |
+
+Lưu ý: số proton chính là số thứ tự (số hiệu) của nguyên tố trong bảng này. Cách đọc ở cột cuối chỉ là gần đúng để dễ nhớ; em cần nhớ đúng tên và kí hiệu.
+
+**Mẹo nhớ 20 nguyên tố:** học theo từng nhóm tám nguyên tố liền nhau, ghép với câu vần. Chú ý các kí hiệu dễ nhầm: Na (sodium), K (potassium), Cl (chlorine), Ca (calcium), Ne (neon), N (nitrogen).
+
+**Tra bảng để viết công thức:** nước gồm H và O; muối ăn gồm Na và Cl; vôi sống gồm Ca và O.
+
+## Ví dụ
+**Ví dụ 1.** Ba nguyên tử X, Y, Z lần lượt có số proton và neutron là (8, 8), (8, 10), (9, 9). Có mấy nguyên tố? Bước 1. So sánh số proton, ta thấy X và Y cùng có 8 proton. Bước 2. Z có 9 proton nên thuộc nguyên tố khác. Vậy có hai nguyên tố.
+
+**Ví dụ 2.** Một bạn ghi kí hiệu của chlorine là CL và của carbon là c. Sửa thế nào? Bước 1. Chlorine có hai chữ cái trong kí hiệu. Giữ C hoa và đổi L thành l thường, được Cl. Bước 2. Carbon chỉ dùng một chữ cái nên viết hoa thành C.
+
+**Ví dụ 3.** Tra bảng: nguyên tố có 12 proton và nguyên tố có 17 proton là gì? Khối lượng nguyên tử của hai nguyên tố hơn kém nhau bao nhiêu?
+Bước 1. Số proton 12 là magnesium, kí hiệu Mg, khối lượng 24 amu.
+Bước 2. Số proton 17 là chlorine, kí hiệu Cl, khối lượng 35,5 amu.
+Bước 3. Hiệu: $35{,}5-24=11{,}5$ amu.
+
+## Dễ nhầm
+- Hai nguyên tử cùng khối lượng gần đúng vẫn có thể khác số proton.
+- Không tự lấy chữ đầu của tên làm kí hiệu. Chẳng hạn, S là sulfur, còn sodium là Na.
+
+## Tóm tắt
+- Mỗi nguyên tố có số proton xác định.
+- Các nguyên tử cùng nguyên tố có thể khác số neutron.
+- Kí hiệu phải đúng cả chữ cái lẫn cách viết hoa.
+
+CÂU HỎI
+1. Dấu hiệu quyết định hai nguyên tử thuộc cùng một nguyên tố là gì?
+A. Cùng số neutron
+B. Cùng số lớp electron
+C. Cùng tổng số hạt
+D. Cùng số proton
+2. Kí hiệu đúng của calcium là gì?
+A. CA
+B. Ca
+C. ca
+D. C
+3. Hai nguyên tử đều có 11 proton, một hạt nhân có 12 neutron và hạt nhân kia có 13 neutron. Nhận xét nào đúng?
+A. Cùng nguyên tố và khác số neutron
+B. Khác nguyên tố vì khác số neutron
+C. Cùng số hạt trong hạt nhân
+D. Khác số electron ở vỏ
+4. Dãy nào chỉ gồm kí hiệu của hydrogen, oxygen và iron theo thứ tự này?
+A. He, O, Fe
+B. H, O, F
+C. H, O, Fe
+D. H, S, Fe
+5. Nguyên tố có 11 proton là nguyên tố nào?
+A. Sodium, kí hiệu Na
+B. Potassium, kí hiệu K
+C. Magnesium, kí hiệu Mg
+D. Neon, kí hiệu Ne
+6. Cặp tên - kí hiệu nào sau đây sai?
+A. Silicon - Si
+B. Argon - Ar
+C. Phosphorus - P
+D. Sulfur - Sn
+
+### khtn-7-1-lesson-6 (Khoa học tự nhiên 7: Giới thiệu về liên kết hoá học)
+## Mục tiêu
+- Mô tả cách hình thành ion dương, ion âm và liên kết ion.
+- Giải thích bằng mô hình cách hai nguyên tử dùng chung electron.
+
+## Kiến thức cần nhớ
+Vì sao hai nguyên tử hydrogen có thể gắn với nhau thành một phân tử? Manh mối nằm ở lớp electron ngoài cùng. Nguyên tử khí hiếm có lớp ngoài cùng bền vững với 8 electron, riêng helium có 2. Khi liên kết, nhiều nguyên tử có xu hướng đạt lớp ngoài cùng giống khí hiếm.
+
+Một nguyên tử nhường electron thì số proton lớn hơn số electron còn lại. Hạt thu được mang điện dương, gọi là **ion dương**. Ngược lại, nguyên tử nhận thêm electron tạo thành **ion âm**. Số proton trong hạt nhân vẫn giữ nguyên.
+
+**Liên kết ion** hình thành do lực hút tĩnh điện giữa các ion mang điện tích trái dấu. Trong tinh thể muối ăn, các ion sodium và chloride xếp xen kẽ theo một trật tự xác định. Hợp chất ion thường ở thể rắn trong điều kiện thường và có nhiệt độ nóng chảy cao.
+
+Với **liên kết cộng hoá trị**, các nguyên tử dùng chung một hay nhiều cặp electron. Khi xét lớp ngoài cùng của mỗi nguyên tử, ta tính cả electron trong cặp dùng chung. Nhiều chất cộng hoá trị như nước tinh khiết, đường và khí oxygen dẫn điện rất kém.
+
+**Cấu hình electron của khí hiếm**
+- Heli (He): 2 electron, lớp duy nhất đã đủ.
+- Neon (Ne): 2, 8 (hai lớp, lớp ngoài đủ 8).
+- Argon (Ar): 2, 8, 8 (lớp ngoài đủ 8).
+Nguyên tử các nguyên tố khác khi liên kết có xu hướng nhường, nhận hoặc góp chung electron để lớp ngoài cùng giống khí hiếm.
+
+**Sự hình thành liên kết ion**
+- **NaCl:** Na có cấu hình 2, 8, 1 nhường 1 electron thành $Na^+$ (2, 8, giống Ne). Cl có 2, 8, 7 nhận 1 electron thành $Cl^-$ (2, 8, 8, giống Ar). Hai ion trái dấu hút nhau.
+- **MgO:** Mg có 2, 8, 2 nhường 2 electron thành $Mg^{2+}$ (2, 8). O có 2, 6 nhận 2 electron thành $O^{2-}$ (2, 8). Tổng điện tích bằng 0.
+
+**Liên kết cộng hoá trị: dùng chung electron** (mỗi gạch nối là một cặp electron dùng chung)
+- $Cl_2$: mỗi nguyên tử Cl có 7 electron ngoài cùng, góp 1 electron tạo 1 cặp chung, mỗi nguyên tử đủ 8 (Cl-Cl).
+- $N_2$: mỗi N có 5 electron ngoài cùng, góp 3 electron tạo 3 cặp chung, mỗi N đủ 8 (N≡N).
+- $H_2O$: O có 6 electron ngoài cùng, mỗi H góp 1 electron; O dùng chung 2 cặp, đủ 8; mỗi H đủ 2 (H-O-H).
+- $NH_3$: N có 5 electron ngoài cùng, ba nguyên tử H mỗi nguyên tử góp 1; N dùng chung 3 cặp, đủ 8 (ba liên kết N-H).
+- $CO_2$: C có 4 electron ngoài cùng, mỗi O có 6. Mỗi O dùng chung 2 cặp với C, C dùng chung 4 cặp, tất cả đủ 8 (O=C=O).
+
+**So sánh chất ion và chất cộng hoá trị**
+
+| Tính chất | Chất ion (NaCl, MgO) | Chất cộng hoá trị (nước, đường, $CO_2$) |
+|---|---|---|
+| Trạng thái thường | Rắn | Khí, lỏng hoặc rắn |
+| Nhiệt độ nóng chảy | Cao (NaCl khoảng 801 °C) | Thường thấp |
+| Độ tan | Nhiều chất tan trong nước | Tuỳ chất, nhiều chất ít tan trong nước |
+| Dẫn điện | Rắn không dẫn; dẫn khi nóng chảy hoặc hoà tan | Thường không dẫn |
+
+## Ví dụ
+**Ví dụ 1.** Sodium có 11 proton, 11 electron. Fluorine có 9 proton, 9 electron. Điều gì xảy ra khi một electron chuyển từ sodium sang fluorine? Bước 1. Sodium còn 10 electron nên thành ion mang điện tích $+1$. Bước 2. Fluorine có 10 electron nên thành ion mang điện tích $-1$. Hai ion hút nhau tạo liên kết ion.
+
+**Ví dụ 2.** Hai nguyên tử hydrogen, mỗi nguyên tử có một electron, liên kết thế nào? Bước 1. Mỗi nguyên tử góp một electron tạo một cặp chung. Bước 2. Mỗi bên được tính đủ 2 electron như helium. Phân tử $H_2$ có một liên kết cộng hoá trị.
+
+**Ví dụ 3.** Mô tả sự hình thành MgO.
+Bước 1. Mg (2, 8, 2) nhường 2 electron thành $Mg^{2+}$ có 10 electron.
+Bước 2. O (2, 6) nhận 2 electron thành $O^{2-}$ có 10 electron.
+Bước 3. Hai ion trái dấu hút nhau, tạo MgO có điện tích tổng bằng $+2-2=0$.
+
+**Ví dụ 4.** Vẽ sự dùng chung electron trong $CO_2$.
+Bước 1. C cần thêm 4 electron, mỗi O cần thêm 2 electron.
+Bước 2. Mỗi O dùng chung 2 cặp electron với C: O=C=O.
+Bước 3. Kiểm tra: C có 4 cặp chung, đủ 8 electron; mỗi O có 2 cặp chung và hai cặp riêng, đủ 8.
+
+## Dễ nhầm
+- Electron mang điện âm nên mất electron làm hạt mang điện dương.
+- Cặp dùng chung chỉ gồm hai electron dù được tính cho cả hai nguyên tử.
+
+## Tóm tắt
+- Nhường electron tạo ion dương, nhận electron tạo ion âm.
+- Các ion trái dấu hút nhau.
+- Dùng chung electron tạo liên kết cộng hoá trị.
+
+CÂU HỎI
+1. Một nguyên tử trung hoà nhường hai electron. Ion thu được có điện tích nào?
+A. $-2$
+B. $+2$
+C. $+1$
+D. $0$
+2. Điều gì giữ các ion trái dấu cạnh nhau trong tinh thể muối ăn?
+A. Lực hút tĩnh điện
+B. Lực đẩy tĩnh điện
+C. Một cặp proton chung
+D. Sự trao đổi neutron
+3. Trong phân tử hydrogen có bao nhiêu electron dùng chung?
+A. 1
+B. 4
+C. 3
+D. 2
+4. Một ion có 17 proton và 18 electron. Nhận định nào đúng?
+A. Đây là nguyên tử trung hoà
+B. Hạt mang điện tích $+1$
+C. Hạt mang điện tích $-1$
+D. Hạt đã mất một proton khi nhận electron
+5. Trong NaCl, ion $Na^+$ có cấu hình electron giống khí hiếm nào?
+A. Heli (He)
+B. Neon (Ne)
+C. Argon (Ar)
+D. Krypton
+6. Chất nào sau đây khi hoà tan trong nước thì dẫn điện?
+A. Đường
+B. Khí nitrogen
+C. Dầu ăn
+D. Muối ăn
+
+### khtn-7-1-lesson-7 (Khoa học tự nhiên 7: Hoá trị và công thức hoá học)
+## Mục tiêu
+- Đọc công thức và tính phần trăm khối lượng một nguyên tố trong hợp chất.
+- Vận dụng quy tắc hoá trị để tìm chỉ số hoặc xác định hoá trị còn thiếu.
+
+## Kiến thức cần nhớ
+Một kí hiệu O cho biết nguyên tố oxygen. Trong công thức $CO_2$, số 2 nhỏ ở dưới bên phải O cho biết có hai nguyên tử oxygen trong mỗi phân tử carbon dioxide. Sau C không ghi số, ta hiểu chỉ có một nguyên tử carbon.
+
+**Công thức hoá học** cho biết chất gồm những nguyên tố nào và số nguyên tử hoặc tỉ lệ số nguyên tử của các nguyên tố. Đơn chất kim loại thường được biểu diễn bằng kí hiệu nguyên tố như Fe. Một số đơn chất phi kim có phân tử gồm hai nguyên tử như $O_2$.
+
+**Hoá trị** biểu thị khả năng liên kết của nguyên tử nguyên tố này với nguyên tử nguyên tố khác. Trong mô hình liên kết cộng hoá trị, mỗi gạch biểu diễn một cặp electron dùng chung. Đếm tổng số gạch nối với nguyên tử đang xét. Hydrogen có hoá trị I, oxygen thường có hoá trị II.
+
+Với hợp chất hai nguyên tố $A_xB_y$, gọi hoá trị tương ứng là $a$ và $b$. Quy tắc hoá trị cho ta $x\times a=y\times b$. Khi lập công thức theo hoá trị, tìm tỉ lệ $x:y=b:a$ rồi rút gọn về cặp số nguyên dương nhỏ nhất.
+
+Muốn tính phần trăm khối lượng của một nguyên tố, lấy tổng khối lượng của các nguyên tử thuộc nguyên tố đó trong một phân tử chia cho khối lượng phân tử rồi nhân với 100%.
+
+**Xác định công thức hợp chất từ phần trăm nguyên tố**
+Giả sử hợp chất có công thức $A_xB_y$, khối lượng nguyên tử của A và B là $a$ và $b$ amu, phần trăm khối lượng là $\%A$ và $\%B$.
+- **Khi chưa biết khối lượng phân tử:** lập tỉ lệ $x:y=\frac{\%A}{a}:\frac{\%B}{b}$, rồi chia cho số nhỏ nhất và đưa về số nguyên nhỏ nhất. Nếu có tỉ lệ như 1 : 1,5 thì nhân đôi thành 2 : 3.
+- **Khi biết khối lượng phân tử $M$:** số nguyên tử A là $x=\frac{\%A\times M}{100\times a}$, số nguyên tử B là $y=\frac{\%B\times M}{100\times b}$. Kết quả phải là số nguyên (làm tròn nếu chỉ lệch rất nhỏ do làm tròn số).
+- Kiểm tra lại: tổng phần trăm bằng 100%, và khối lượng phân tử tính lại từ công thức phải khớp với $M$.
+
+## Ví dụ
+**Ví dụ 1.** Lập công thức hợp chất của Al hoá trị III và O hoá trị II. Bước 1. Đặt công thức $Al_xO_y$, suy ra $3x=2y$. Bước 2. Chọn $x=2$, $y=3$. Hai tích đều bằng 6 nên công thức là $Al_2O_3$.
+
+**Ví dụ 2.** Trong $CO_2$, C có hoá trị nào và chiếm bao nhiêu phần trăm khối lượng? Lấy C bằng 12 amu, O bằng 16 amu. Bước 1. Một C liên kết với hai O hoá trị II nên C có hoá trị IV. Bước 2. Khối lượng phân tử bằng $12+2\times16=44$ amu. Phần của C bằng $12:44\times100\%\approx27{,}3\%$.
+
+**Ví dụ 3.** Một chất khí gồm 82,35% N và 17,65% H, khối lượng phân tử bằng 17 amu. Tìm công thức (N bằng 14, H bằng 1).
+Bước 1. Số nguyên tử N: $x=\frac{82{,}35\times17}{100\times14}\approx1$.
+Bước 2. Số nguyên tử H: $y=\frac{17{,}65\times17}{100\times1}\approx3$.
+Bước 3. Công thức là $NH_3$. Kiểm tra: $14+3=17$ amu.
+
+**Ví dụ 4.** Một oxide của sắt có 70% Fe và 30% O. Tìm công thức (Fe bằng 56, O bằng 16).
+Bước 1. Tỉ lệ $x:y=\frac{70}{56}:\frac{30}{16}=1{,}25:1{,}875$.
+Bước 2. Chia cho 0,625 được $2:3$.
+Bước 3. Công thức là $Fe_2O_3$. Kiểm tra: $2\times56+3\times16=160$ amu, Fe chiếm $\frac{112}{160}=70\%$.
+
+## Dễ nhầm
+- Chỉ số thuộc kí hiệu ngay trước nó. Trong $CO_2$, số 2 chỉ áp dụng cho O.
+- Phần trăm số nguyên tử và phần trăm khối lượng có thể khác nhau.
+
+## Tóm tắt
+- Công thức thể hiện thành phần của chất.
+- Hai tích chỉ số nhân hoá trị phải bằng nhau.
+- Khi tính phần trăm khối lượng, nhớ nhân khối lượng nguyên tử với chỉ số.
+
+CÂU HỎI
+1. Một phân tử $NH_3$ có tổng cộng bao nhiêu nguyên tử?
+A. 2
+B. 3
+C. 4
+D. 5
+2. Trong $H_2S$, H hoá trị I. S có hoá trị nào?
+A. II
+B. I
+C. III
+D. IV
+3. Công thức nào phù hợp với Mg hoá trị II và Cl hoá trị I?
+A. $Mg_2Cl$
+B. $MgCl$
+C. $MgCl_3$
+D. $MgCl_2$
+4. Trong $H_2O$, lấy H bằng 1 amu và O bằng 16 amu. Oxygen chiếm khoảng bao nhiêu phần trăm khối lượng?
+A. 11,1%
+B. 88,9%
+C. 50%
+D. 33,3%
+5. Một hợp chất có 75% C và 25% H về khối lượng, khối lượng phân tử bằng 16 amu. Công thức là gì (C bằng 12, H bằng 1)?
+A. $C_2H_6$
+B. $CH_4$
+C. $C_2H_2$
+D. $CH_2$
+6. Một oxide của lưu huỳnh có 40% S và 60% O về khối lượng (S bằng 32, O bằng 16). Công thức đơn giản nhất là gì?
+A. $SO$
+B. $SO_2$
+C. $SO_3$
+D. $S_2O_3$
+
+### khtn-7-1-lesson-10 (Khoa học tự nhiên 7: Đồ thị quãng đường – thời gian)
+## Mục tiêu
+- Vẽ đồ thị quãng đường theo thời gian từ một bảng số liệu.
+- Đọc quãng đường, nhận biết lúc nghỉ và tính tốc độ trên từng đoạn.
+
+## Kiến thức cần nhớ
+Một bạn đi bộ từ cổng trường. Sau 2 phút bạn đi được 120 m, sau 3 phút vẫn ghi nhận 120 m, đến phút thứ 5 bạn đã đi tổng cộng 300 m. Con số 120 m xuất hiện hai lần cho ta biết điều gì?
+
+Để vẽ **đồ thị quãng đường – thời gian**, kẻ hai trục vuông góc. Trục ngang biểu diễn thời gian $t$ tính bằng phút, trục đứng biểu diễn quãng đường $s$ tính bằng mét. Ghi tên và đơn vị trên từng trục. Trên cùng một trục, những khoảng chia bằng nhau phải ứng với những giá trị tăng thêm bằng nhau.
+
+Chọn mỗi ô ngang ứng với 1 phút, mỗi ô đứng ứng với 60 m. Đánh dấu các điểm $(0;0)$, $(2;120)$, $(3;120)$ và $(5;300)$. Nếu bạn đi đều hoặc đứng yên trong từng khoảng đã cho, nối các điểm liên tiếp bằng đoạn thẳng.
+
+Muốn biết quãng đường tại một thời điểm, tìm thời điểm đó trên trục ngang, dóng thẳng đứng tới đồ thị rồi dóng ngang sang trục quãng đường. Làm theo chiều ngược lại để tìm thời điểm ứng với một quãng đường.
+
+Đoạn nằm ngang cho biết quãng đường không tăng, tức là bạn đang nghỉ. Trên cùng một hệ trục, đoạn thẳng đi lên càng dốc thì tốc độ càng lớn.
+
+**Tính tốc độ từ độ dốc của đồ thị**
+- Trên đồ thị, tốc độ trong một đoạn bằng quãng đường tăng thêm chia cho thời gian tương ứng, nghĩa là độ dốc của đoạn đó: $v=\frac{s_2-s_1}{t_2-t_1}$.
+- Đoạn thẳng càng dốc (cùng tỉ lệ trục) thì tốc độ càng lớn. Đoạn nằm ngang có tốc độ bằng 0. Hai vật khác nhau vẽ trên cùng đồ thị thì vật nào đường dốc hơn là vật chuyển động nhanh hơn.
+- Tốc độ trung bình cả hành trình bằng tổng quãng đường chia cho tổng thời gian, kể cả thời gian nghỉ. Không lấy trung bình cộng của tốc độ từng đoạn.
+
+**Đồ thị có nhiều đoạn**
+Các bước: (1) Chia đồ thị thành các đoạn thẳng; (2) Với mỗi đoạn, ghi hai mốc thời gian và hai mốc quãng đường; (3) Tính tốc độ từng đoạn; (4) Nếu cần, tính tốc độ trung bình toàn bộ.
+
+## Ví dụ
+**Ví dụ 1.** Bạn nghỉ trong bao lâu và đi được bao xa trong phút đầu? Bước 1. Đoạn ngang từ phút 2 đến phút 3 kéo dài 1 phút. Bước 2. Trong 2 phút đầu bạn đi đều được 120 m nên phút đầu đi được 60 m.
+
+**Ví dụ 2.** Tìm tốc độ trong hai phút cuối theo m/s. Bước 1. Quãng đường tăng thêm $300-120=180$ m trong $5-3=2$ phút. Bước 2. Đổi 2 phút thành 120 giây rồi tính $180:120=1{,}5$ m/s.
+
+**Ví dụ 3.** Đồ thị của một xe đạp qua các điểm (0 phút; 0 m), (4 phút; 800 m), (6 phút; 800 m), (10 phút; 1 400 m). Tính tốc độ từng đoạn và tốc độ trung bình.
+Bước 1. Đoạn 1: $\frac{800-0}{4-0}=200$ m/phút.
+Bước 2. Đoạn 2: quãng đường không đổi nên tốc độ bằng 0, xe nghỉ.
+Bước 3. Đoạn 3: $\frac{1400-800}{10-6}=150$ m/phút.
+Bước 4. Trung bình cả hành trình: $\frac{1400}{10}=140$ m/phút, tức khoảng 2,33 m/s. Không bằng trung bình cộng của 200, 0 và 150.
+
+**Ví dụ 4.** Vật A đi được 60 m trong 10 s, vật B đi được 40 m trong 10 s từ cùng điểm xuất phát. Vật nào nhanh hơn?
+Bước 1. $v_A=\frac{60}{10}=6$ m/s.
+Bước 2. $v_B=\frac{40}{10}=4$ m/s.
+Bước 3. Đồ thị của A dốc hơn nên A nhanh hơn.
+
+## Dễ nhầm
+- Tung độ điểm cuối là tổng quãng đường từ lúc bắt đầu. Hãy trừ tung độ điểm đầu đoạn để tìm phần đi thêm.
+- Đồ thị mô tả số đo theo thời gian. Đường dốc lên không có nghĩa là bạn đang leo dốc.
+
+## Tóm tắt
+- Trục ngang chỉ thời gian, trục đứng chỉ quãng đường.
+- Đoạn nằm ngang biểu diễn thời gian nghỉ.
+- Tốc độ bằng phần quãng đường tăng thêm chia cho thời gian tương ứng.
+
+CÂU HỎI
+1. Điểm có hoành độ 4 phút và tung độ 250 m cho biết điều gì?
+A. Vật đi 4 m trong 250 phút
+B. Tốc độ là 250 m/s
+C. Sau 4 phút vật đã đi được 250 m
+D. Vật nghỉ 4 phút
+2. Đồ thị nằm ngang từ giây thứ 6 đến giây thứ 10. Vật nghỉ bao lâu?
+A. 4 s
+B. 6 s
+C. 10 s
+D. 16 s
+3. Tại 3 s và 7 s, quãng đường lần lượt là 9 m và 29 m. Tốc độ trung bình trong khoảng đó bằng bao nhiêu?
+A. 3 m/s
+B. 4 m/s
+C. 7 m/s
+D. 5 m/s
+4. Một đoạn thẳng nối hai điểm ứng với 0 s, 0 m và 8 s, 24 m. Sau 2 s vật đi được bao xa?
+A. 3 m
+B. 6 m
+C. 8 m
+D. 12 m
+5. Trên một đồ thị, đoạn nào cho biết vật có tốc độ lớn nhất?
+A. Đoạn nằm ngang
+B. Đoạn dốc nhất
+C. Đoạn thoải nhất
+D. Đoạn dài nhất theo trục ngang
+6. Điểm đầu (2 s; 6 m) và điểm cuối (6 s; 30 m) của một đoạn thẳng. Tốc độ của vật trong đoạn này là bao nhiêu?
+A. 6 m/s
+B. 4 m/s
+C. 5 m/s
+D. 3 m/s
+
+### khtn-7-1-lesson-12 (Khoa học tự nhiên 7: Sóng âm)
+## Mục tiêu
+- Nhận ra vật dao động trong một số nguồn âm quen thuộc.
+- Mô tả sự truyền sóng âm trong không khí và nêu môi trường truyền được âm.
+
+## Kiến thức cần nhớ
+Khi gảy nhẹ dây đàn, ta thấy dây rung qua lại quanh vị trí ban đầu. Chạm nhẹ để dây ngừng rung, tiếng đàn cũng tắt dần. Chuyển động qua lại quanh một vị trí cân bằng gọi là **dao động**. Vật phát ra âm gọi là nguồn âm. Khi phát âm, nguồn âm dao động.
+
+Hãy hình dung một hàng người lần lượt đứng lên rồi ngồi xuống tạo thành một làn sóng trên khán đài. Mỗi người vẫn ở chỗ mình, còn vùng nhô lên di chuyển dọc hàng ghế. Tương tự, sự lan truyền dao động trong môi trường tạo thành sóng.
+
+Khi mặt loa tiến ra, lớp không khí ngay trước nó bị nén lại. Khi mặt loa lùi vào, lớp không khí đó giãn ra. Các lớp không khí này tác động lên những lớp kế bên. Những vùng nén và giãn nối tiếp nhau lan đi, tạo thành **sóng âm**. Khi sóng tới tai, màng nhĩ dao động và ta có thể nghe thấy âm.
+
+Âm truyền được trong chất rắn, chất lỏng và chất khí. Tốc độ truyền âm phụ thuộc vào môi trường. Trong chân không không có các hạt vật chất để truyền dao động nên sóng âm không truyền được.
+
+**Thí nghiệm âm truyền trong chất rắn, lỏng, khí**
+- **Chất khí:** đặt một chiếc loa nhỏ đang phát nhạc gần ngọn nến (cách khoảng 10 cm), ngọn lửa rung theo nhịp. Âm đã truyền qua không khí. Cách khác: gảy dây đàn và nghe từ xa.
+- **Chất rắn:** dùng một thanh kim loại hoặc cái bàn gỗ. Một bạn áp tai vào đầu bàn, bạn kia khẽ gõ ở đầu bàn bên kia. Tiếng gõ nghe rất to, rõ hơn nghe qua không khí. Có thể gảy đàn rồi chạm một nhánh âm thoa vào mặt bàn: tiếng vang to lên.
+- **Chất lỏng:** cho một chuông điện nhỏ vào túi nilon kín rồi thả xuống chậu nước, áp tai (hoặc đặt ống nghe) sát thành chậu. Vẫn nghe được tiếng chuông. Hoặc gõ hai viên sỏi vào nhau dưới nước, người đứng ngoài vẫn nghe tiếng.
+- **Kết luận:** âm truyền được trong cả ba loại môi trường vật chất. Thường chất rắn truyền âm nhanh hơn chất lỏng, chất lỏng nhanh hơn chất khí. Với tốc độ khoảng 340 m/s trong không khí, khoảng 1 500 m/s trong nước và hơn 5 000 m/s trong thép.
+
+**Chú ý khi làm thí nghiệm:** giữ môi trường yên tĩnh, không gõ quá mạnh, ghi lại điều nghe thấy ở mỗi lần để so sánh.
+
+## Ví dụ
+**Ví dụ 1.** Một bạn gảy dây đàn rồi giữ chặt dây. Vì sao âm tắt nhanh? Bước 1. Xác định dây đàn là bộ phận đang dao động và làm không khí quanh nó dao động. Bước 2. Khi dây bị giữ lại, dao động giảm rất nhanh. Dây không còn duy trì sóng âm như trước.
+
+**Ví dụ 2.** Một chuông điện hoạt động trong bình kín. Khi rút dần không khí, tiếng nghe yếu đi dù vẫn thấy búa gõ. Giải thích. Bước 1. Búa vẫn gõ nên chuông vẫn dao động. Bước 2. Không khí trong bình thưa dần khiến âm truyền qua lớp khí tới thành bình kém đi. Một phần âm vẫn có thể truyền qua giá đỡ rắn.
+
+**Ví dụ 3.** Em thấy chớp, sau 3 giây nghe tiếng sấm. Tia chớp cách em bao xa nếu âm truyền 340 m/s (ánh sáng truyền gần như tức thời)?
+Bước 1. Quãng đường $s=v\times t$.
+Bước 2. $s=340\times3=1020$ m.
+Bước 3. Tia chớp cách em khoảng 1 km.
+
+**Ví dụ 4.** Một tiếng gõ truyền theo một thanh thép dài 1 000 m với tốc độ 5 000 m/s. Mất bao lâu? Và nếu truyền trong không khí (340 m/s)?
+Bước 1. Qua thép: $t=\frac{1000}{5000}=0{,}2$ s.
+Bước 2. Qua không khí: $t=\frac{1000}{340}\approx2{,}94$ s.
+Bước 3. Thép truyền âm nhanh hơn không khí khoảng 14 lần.
+
+## Dễ nhầm
+- Không khí dao động quanh vị trí cân bằng, không cần chạy từ loa đến tận tai.
+- Vật chuyển động một chiều chưa chắc đang dao động. Hãy tìm chuyển động qua lại.
+
+## Tóm tắt
+- Nguồn âm dao động khi phát âm.
+- Sóng âm mang dao động lan qua môi trường vật chất.
+- Âm không truyền qua chân không.
+
+CÂU HỎI
+1. Khi đánh trống, bộ phận nào bị dùi gõ và dao động trực tiếp tạo âm?
+A. Chân trống
+B. Mặt trống
+C. Dây đeo
+D. Giá trống
+2. Đâu là một dao động?
+A. Xe đi thẳng đều
+B. Hòn đá rơi xuống
+C. Quả lắc đung đưa quanh vị trí cân bằng
+D. Nước chảy xuôi dòng
+3. Sóng âm không truyền được trong môi trường nào?
+A. Chân không
+B. Nước biển
+C. Không khí
+D. Thép
+4. Khi loa phát âm, hiện tượng nào xảy ra trong không khí trước loa?
+A. Các hạt đứng yên hoàn toàn
+B. Không khí chỉ bị nén
+C. Mọi hạt chạy thẳng từ loa đến tai
+D. Các vùng nén và giãn lan truyền
+5. Một bạn áp tai xuống mặt bàn và nghe rõ tiếng gõ nhẹ ở đầu bàn bên kia. Thí nghiệm này chứng tỏ điều gì?
+A. Âm truyền được trong chất rắn
+B. Âm chỉ truyền trong chân không
+C. Âm không truyền được trong chất khí
+D. Bàn tự phát ra âm
+6. Sau khi nhìn thấy tia chớp 4 giây thì nghe tiếng sấm. Lấy tốc độ âm 340 m/s, tia chớp cách người đó khoảng bao nhiêu?
+A. 85 m
+B. 1 360 m
+C. 340 m
+D. 4 m
+
+### khtn-7-1-lesson-13 (Khoa học tự nhiên 7: Độ to và độ cao của âm)
+## Mục tiêu
+- Phân biệt biên độ với tần số của dao động.
+- Giải thích sự thay đổi độ to, độ cao của âm và tính tần số bằng hertz.
+
+## Kiến thức cần nhớ
+Một bạn chơi hai lần cùng một nốt đàn, lần sau gảy mạnh hơn. Ta nghe tiếng thứ hai to hơn nhưng vẫn nhận ra cùng nốt nhạc. Muốn giải thích điều này, cần phân biệt dây rung xa đến đâu với dây rung nhanh đến mức nào.
+
+**Biên độ dao động** là độ lệch lớn nhất của vật so với vị trí cân bằng. Nếu đầu thước dao động đều về hai phía, khoảng cách giữa hai vị trí xa nhất bằng hai lần biên độ. Với cùng nguồn âm và điều kiện nghe, biên độ dao động của nguồn càng lớn thì âm nghe càng to.
+
+Đánh dấu một đầu dây đang ở vị trí cao nhất. Dây đi xuống vị trí thấp nhất rồi trở về vị trí cao nhất là hoàn thành một dao động. **Tần số** là số dao động thực hiện trong một giây. Nếu vật thực hiện $N$ dao động trong $t$ giây thì $f=N/t$. Đơn vị là hertz, kí hiệu Hz.
+
+Tần số càng lớn thì âm phát ra càng cao, còn gọi là âm bổng. Tần số càng nhỏ thì âm càng thấp, còn gọi là âm trầm. Trên màn hình biểu diễn dao động, nếu thang đo giống nhau, hãy so số chu kì trong cùng khoảng thời gian để xét độ cao của âm.
+
+**Đọc biên độ, chu kì, tần số từ đồ thị dao động**
+Dao động kí (hoặc phần mềm đo âm trên điện thoại) hiển thị đồ thị li độ theo thời gian khi nối với micrô.
+- **Biên độ:** đo từ trục nằm ngang (vị trí cân bằng) đến đỉnh cao nhất hoặc đáy thấp nhất, tính theo số ô và thang đo của mỗi ô.
+- **Chu kì $T$:** thời gian thực hiện một dao động, đo bằng khoảng cách ngang giữa hai đỉnh liên tiếp, nhân với thời gian của mỗi ô.
+- **Tần số $f$:** $f=\frac{1}{T}$. Chu kì tính bằng giây thì tần số tính bằng Hz.
+- Hai đồ thị có cùng thang: đồ thị nào có nhiều đỉnh hơn trong cùng một khoảng thời gian thì tần số lớn hơn, âm cao hơn; đồ thị có đỉnh cao hơn thì biên độ lớn hơn, âm to hơn.
+
+**Độ cao của âm và thí nghiệm**
+- **Thước thép:** kẹp chặt một đầu thước thép vào mép bàn, phần nhô ra dài thì thước dao động chậm, tần số thấp, âm trầm; phần nhô ra ngắn thì dao động nhanh, tần số cao, âm bổng.
+- **Đàn:** dây ngắn, căng và mảnh cho âm cao; dây dài, chùng và to cho âm trầm.
+- **Phạm vi nghe:** tai người nghe được âm có tần số khoảng từ 20 Hz đến 20 000 Hz. Âm dưới 20 Hz là **hạ âm**, âm trên 20 000 Hz là **siêu âm**. Nhiều loài vật như dơi, cá heo phát và nghe được siêu âm; siêu âm cũng được dùng để siêu âm y tế.
+
+## Ví dụ
+**Ví dụ 1.** Đầu thước đi từ mép trên đến mép dưới cách nhau 8 mm. Vị trí cân bằng nằm chính giữa. Tìm biên độ. Bước 1. Đánh dấu điểm giữa hai mép. Bước 2. Khoảng cách lớn nhất từ điểm giữa đến một mép là $8:2=4$ mm.
+
+**Ví dụ 2.** Nguồn A thực hiện 600 dao động trong 3 giây. Nguồn B thực hiện 500 dao động trong 2 giây. Âm nào cao hơn? Bước 1. Tính tần số A bằng $600:3=200$ Hz, B bằng $500:2=250$ Hz. Bước 2. Vì 250 lớn hơn 200 nên B phát âm cao hơn dù tổng số dao động đếm được ít hơn.
+
+**Ví dụ 3.** Trên màn dao động kí, hai đỉnh liên tiếp cách nhau 4 ô, mỗi ô ứng với 0,5 ms (mili giây). Tìm tần số.
+Bước 1. $T=4\times0{,}5=2$ ms $=0{,}002$ s.
+Bước 2. $f=\frac{1}{0{,}002}=500$ Hz.
+Bước 3. Âm này nghe được vì nằm trong khoảng 20 Hz đến 20 000 Hz.
+
+**Ví dụ 4.** Một thước thép phần nhô ra dài dao động 5 lần mỗi giây, khi rút ngắn phần nhô ra thì dao động 200 lần mỗi giây. Giải thích những gì nghe được.
+Bước 1. Ở 5 Hz thước dao động rất chậm, âm dưới 20 Hz là hạ âm nên tai không nghe được, chỉ thấy thước đung đưa.
+Bước 2. Ở 200 Hz nằm trong khoảng nghe được, ta nghe âm trầm.
+Bước 3. Tần số càng lớn, âm càng cao.
+
+## Dễ nhầm
+- Không lấy khoảng cách giữa hai biên làm biên độ.
+- Âm trầm vẫn có thể rất to. Muốn biết âm cao hay thấp, hãy xét tần số.
+
+## Tóm tắt
+- Biên độ đo độ lệch lớn nhất khỏi vị trí cân bằng.
+- Tần số cho biết số dao động mỗi giây.
+- Biên độ liên quan đến độ to, tần số quyết định độ cao của âm.
+
+CÂU HỎI
+1. Vật thực hiện 900 dao động trong 3 s. Tần số là bao nhiêu?
+A. 2700 Hz
+B. 903 Hz
+C. 300 Hz
+D. 90 Hz
+2. Âm nào cao nhất trong bốn âm sau?
+A. 440 Hz
+B. 220 Hz
+C. 110 Hz
+D. 330 Hz
+3. Cùng một dây đàn, tăng biên độ nhưng giữ nguyên tần số. Nghe ở cùng vị trí, âm thay đổi thế nào?
+A. Cao hơn
+B. Trầm hơn
+C. Nhỏ hơn
+D. To hơn
+4. Một điểm dao động giữa hai vị trí cách đều vị trí cân bằng và cách nhau 12 mm. Biên độ bằng bao nhiêu?
+A. 12 mm
+B. 6 mm
+C. 24 mm
+D. 3 mm
+5. Trên đồ thị dao động, chu kì $T=0{,}004$ s. Tần số là bao nhiêu?
+A. 250 Hz
+B. 0,004 Hz
+C. 4 Hz
+D. 2 500 Hz
+6. Âm có tần số 15 Hz thuộc loại nào?
+A. Siêu âm
+B. Âm nghe được thông thường
+C. Hạ âm
+D. Âm thanh trong chân không
+
+### khtn-7-1-lesson-15 (Khoa học tự nhiên 7: Năng lượng ánh sáng. Tia sáng, vùng tối)
+## Mục tiêu
+- Nêu được bằng chứng cho thấy ánh sáng mang năng lượng.
+- Biểu diễn tia sáng và dùng đường truyền ánh sáng để giải thích hình dạng bóng.
+
+## Kiến thức cần nhớ
+Đặt một máy tính dùng pin mặt trời dưới đèn đủ sáng, các chữ số hiện lên. Che kín tấm pin của máy không có pin dự phòng, màn hình có thể tắt. Tấm pin nhận năng lượng ánh sáng và chuyển một phần thành điện năng để máy hoạt động. Ánh sáng còn có thể làm nóng bề mặt vật hấp thụ nó.
+
+Trong môi trường trong suốt và đồng tính như một vùng không khí đồng đều, ánh sáng truyền theo đường thẳng. Ta dùng một đường thẳng có mũi tên chỉ chiều truyền để biểu diễn **tia sáng**. Trong thực hành có thể tạo chùm sáng rất hẹp qua khe nhỏ để mô phỏng một tia sáng.
+
+Một chùm sáng gồm nhiều tia. Nếu các tia không tiến gần hay rời xa nhau, ta có chùm song song. Các tia tiến tới gặp nhau tạo chùm hội tụ. Các tia loe rộng dần theo chiều truyền tạo chùm phân kì.
+
+Một vật cản sáng đặt giữa đèn và màn làm xuất hiện bóng. Nơi không nhận ánh sáng trực tiếp từ phần nào của nguồn là **vùng tối**. Với nguồn sáng rộng, một số nơi chỉ nhận ánh sáng từ một phần nguồn. Đó là vùng tối không hoàn toàn, thường nằm quanh vùng tối.
+
+**Vẽ vùng tối với nguồn sáng hẹp (nguồn điểm)**
+Nguồn sáng hẹp coi như một điểm sáng S. Cách vẽ:
+1. Vẽ nguồn S, vật chắn (đoạn thẳng đứng) và màn.
+2. Từ S vẽ hai tia đi sát hai mép trên và dưới của vật chắn, kéo dài tới màn.
+3. Phần màn giữa hai điểm tia tới là **vùng tối**. Với nguồn điểm, bóng có ranh giới rõ nét, **không có vùng nửa tối**.
+Có thể tính độ cao bóng nhờ tam giác đồng dạng: $\frac{\text{chiều cao bóng}}{\text{chiều cao vật}}=\frac{\text{khoảng cách từ nguồn đến màn}}{\text{khoảng cách từ nguồn đến vật}}$.
+
+**Vẽ vùng tối và nửa tối với nguồn sáng rộng**
+Gọi A, B là hai mép trên, dưới của nguồn; C, D là hai mép trên, dưới của vật. Vẽ bốn tia sát mép:
+- Hai tia AC và BD (nối mép trên với mép trên, mép dưới với mép dưới) giới hạn **vùng tối** ở giữa.
+- Hai tia chéo AD và BC mở rộng thêm hai dải hai bên. Dải này là **vùng nửa tối**, chỉ nhận ánh sáng từ một phần của nguồn.
+- Gần màn, bóng dễ có vùng nửa tối rộng hơn khi nguồn càng to hoặc vật càng gần màn.
+
+## Ví dụ
+**Ví dụ 1.** Làm thế nào dự đoán biên bóng của một miếng bìa khi dùng nguồn sáng điểm? Bước 1. Trên hình nhìn từ bên, vẽ hai tia từ nguồn đi sát hai mép đối diện của miếng bìa rồi kéo dài tới màn. Bước 2. Đoạn màn giữa hai giao điểm bị bìa che, tương ứng với phần bóng tối.
+
+**Ví dụ 2.** Hai đèn nhỏ chiếu vào một quả bóng. Tại điểm M trên màn, quả bóng chỉ che đèn bên trái. M thuộc vùng nào? Bước 1. Xét từng đèn, M không nhận ánh sáng trực tiếp từ đèn trái nhưng vẫn nhận từ đèn phải. Bước 2. M thuộc vùng tối không hoàn toàn vì chỉ một phần ánh sáng bị chắn.
+
+**Ví dụ 3.** Một nguồn điểm S, vật cao 6 cm đặt cách nguồn 20 cm, màn cách nguồn 60 cm. Tính chiều cao vùng tối.
+Bước 1. Dùng tam giác đồng dạng: $\frac{h}{6}=\frac{60}{20}=3$.
+Bước 2. $h=6\times3=18$ cm.
+Bước 3. Vùng tối trên màn cao 18 cm.
+
+**Ví dụ 4.** So sánh bóng của một quả bóng khi dùng đèn LED nhỏ và khi dùng ống đèn dài.
+Bước 1. Đèn LED nhỏ coi là nguồn hẹp: bóng gọn, mép rõ, không có nửa tối.
+Bước 2. Ống đèn dài là nguồn rộng: giữa là vùng tối, xung quanh là viền mờ nửa tối.
+
+## Dễ nhầm
+- Mũi tên hướng từ nguồn về phía vật nhận sáng.
+- Bóng trên tường hình thành do ánh sáng bị chắn. Bóng không phải vật tự phát ra ánh sáng màu đen.
+
+## Tóm tắt
+- Ánh sáng mang năng lượng.
+- Tia sáng thể hiện đường đi và chiều truyền ánh sáng.
+- Mức độ nguồn bị che quyết định vùng tối hay tối không hoàn toàn.
+
+CÂU HỎI
+1. Hiện tượng nào thể hiện sự chuyển hoá ánh sáng thành điện năng?
+A. Bóng cây in trên sân
+B. Pin mặt trời cấp điện cho máy tính
+C. Ánh sáng đổi hướng ở gương
+D. Vật chắn tạo bóng
+2. Các tia càng đi xa càng loe rộng tạo thành chùm gì?
+A. Hội tụ
+B. Song song
+C. Phân kì
+D. Tia đơn
+3. Điểm nào nằm trong vùng tối hoàn toàn do một đèn rộng tạo ra?
+A. Điểm không nhận ánh sáng trực tiếp từ bất cứ phần nào của đèn
+B. Điểm nhận ánh sáng từ nửa đèn
+C. Điểm nhận ánh sáng từ cả đèn
+D. Điểm chỉ bị che một góc đèn
+4. Trên hình biểu diễn tia sáng, mũi tên cho biết gì?
+A. Nhiệt độ của nguồn
+B. Độ rộng của bóng
+C. Màu ánh sáng
+D. Chiều truyền ánh sáng
+5. Với nguồn sáng là một điểm sáng nhỏ, bóng của vật cản có đặc điểm gì?
+A. Có cả vùng tối và vùng nửa tối rộng
+B. Chỉ có vùng nửa tối
+C. Chỉ có vùng tối, mép rõ nét
+D. Không có bóng
+6. Với nguồn sáng rộng AB và vật chắn CD, các tia chéo AD và BC giới hạn vùng nào?
+A. Chỉ vùng tối hoàn toàn
+B. Vùng sáng hoàn toàn bên ngoài
+C. Hai bên ngoài của vùng nửa tối
+D. Bên trong vật
+
+### khtn-7-1-lesson-16 (Khoa học tự nhiên 7: Sự phản xạ ánh sáng)
+## Mục tiêu
+- Mô tả và vận dụng định luật phản xạ ánh sáng để vẽ tia phản xạ.
+- Phân biệt phản xạ trên bề mặt nhẵn với phản xạ khuếch tán.
+
+## Kiến thức cần nhớ
+Khi mặt hồ lặng gió, ta có thể thấy hình ngọn núi rõ trên mặt nước. Khi gió làm mặt hồ gợn sóng, hình ấy vỡ thành nhiều mảnh sáng. Cả hai trường hợp đều xảy ra **phản xạ ánh sáng**, tức là ánh sáng gặp bề mặt rồi bị hắt trở lại môi trường cũ.
+
+Trên hình vẽ, gọi tia hướng đến gương là tia tới SI. Điểm I nơi tia chạm gương gọi là điểm tới. Tại I, dựng đường thẳng vuông góc với mặt gương, gọi là pháp tuyến. Tia rời gương là tia phản xạ IR.
+
+Góc giữa tia tới và pháp tuyến gọi là góc tới $i$. Góc giữa tia phản xạ và pháp tuyến gọi là góc phản xạ $i'$. Theo **định luật phản xạ ánh sáng**, tia phản xạ nằm trong mặt phẳng chứa tia tới và pháp tuyến tại điểm tới. Góc phản xạ bằng góc tới, tức $i'=i$.
+
+Trên mặt nhẵn phẳng, chùm tia tới song song cho chùm tia phản xạ song song. Trên mặt gồ ghề, pháp tuyến tại mỗi điểm có thể theo hướng khác nhau. Các tia phản xạ đi theo nhiều hướng, tạo ra phản xạ khuếch tán. Mỗi tia riêng lẻ vẫn tuân theo định luật phản xạ.
+
+**Thí nghiệm rút ra định luật phản xạ ánh sáng**
+- **Dụng cụ:** gương phẳng, bút laze hoặc đèn có khe hẹp, tờ giấy trắng, thước đo góc, bút chì, giá đỡ.
+- **Chuẩn bị:** trải giấy trên bàn, vẽ một đường thẳng làm vị trí gương, vẽ pháp tuyến ON vuông góc với đường đó tại O. Đặt gương đứng thẳng trên đường vẽ.
+- **Cách làm:**
+  1. Chiếu tia sáng đi sát mặt giấy, vào O với góc tới $i=20^\circ$ so với pháp tuyến. Đánh dấu hai điểm trên tia tới và hai điểm trên tia phản xạ.
+  2. Bỏ gương, nối các điểm, dùng thước đo góc phản xạ $i'$.
+  3. Lặp lại với $i=40^\circ$ và $i=60^\circ$.
+  4. Ghi vào bảng.
+
+| Lần | Góc tới $i$ | Góc phản xạ $i'$ |
+|---|---|---|
+| 1 | $20^\circ$ | $20^\circ$ |
+| 2 | $40^\circ$ | $40^\circ$ |
+| 3 | $60^\circ$ | $60^\circ$ |
+
+(Số liệu minh hoạ. Khi làm thật có thể lệch khoảng $1^\circ$ do sai số đọc thước.)
+- **Kiểm tra mặt phẳng:** nếu dùng tấm bìa gập được, gập phần chứa tia phản xạ ra sau thì không còn thấy tia phản xạ; điều này cho biết tia phản xạ nằm cùng mặt phẳng với tia tới và pháp tuyến.
+- **Kết luận (định luật phản xạ ánh sáng):** tia phản xạ nằm trong mặt phẳng chứa tia tới và pháp tuyến; góc phản xạ bằng góc tới.
+- **An toàn:** không chiếu bút laze vào mắt người.
+
+## Ví dụ
+**Ví dụ 1.** Một tia sáng hợp với mặt gương góc $25^\circ$. Tìm góc phản xạ. Bước 1. Pháp tuyến vuông góc mặt gương nên góc tới là $90^\circ-25^\circ=65^\circ$. Bước 2. Góc phản xạ bằng góc tới nên cũng bằng $65^\circ$.
+
+**Ví dụ 2.** Tia tới tạo với pháp tuyến góc $35^\circ$. Vẽ tia phản xạ và tìm góc SIR. Bước 1. Đặt tâm thước đo góc tại I, lấy pháp tuyến làm mốc. Đánh dấu góc $35^\circ$ phía đối diện tia tới qua pháp tuyến rồi vẽ tia IR hướng ra. Bước 2. Góc SIR gồm hai góc bằng nhau nên bằng $70^\circ$.
+
+**Ví dụ 3.** Trong thí nghiệm, một nhóm đo được $i=30^\circ$ và $i'=29^\circ$; $i=50^\circ$ và $i'=51^\circ$. Có mâu thuẫn với định luật không?
+Bước 1. Hai góc chỉ lệch $1^\circ$.
+Bước 2. Đó là sai số khi đo bằng thước đo góc và khi vạch tia.
+Bước 3. Nếu lặp lại nhiều lần, giá trị trung bình sát nhau nên không mâu thuẫn.
+
+## Dễ nhầm
+- Đo góc tới từ pháp tuyến. Nếu đề cho góc với mặt gương thì cần tính góc phụ.
+- Mặt giấy trắng phản xạ ánh sáng theo nhiều hướng dù ta không nhìn thấy ảnh rõ trên giấy.
+
+## Tóm tắt
+- Dựng pháp tuyến vuông góc mặt gương tại điểm tới.
+- Góc phản xạ bằng góc tới.
+- Bề mặt gồ ghề gây phản xạ khuếch tán.
+
+CÂU HỎI
+1. Pháp tuyến tại điểm tới có đặc điểm gì?
+A. Song song với gương
+B. Trùng với tia tới trong mọi trường hợp
+C. Vuông góc với gương tại điểm tới
+D. Luôn nằm ngang
+2. Tia tới hợp với mặt gương góc $20^\circ$. Góc phản xạ là bao nhiêu?
+A. $70^\circ$
+B. $20^\circ$
+C. $40^\circ$
+D. $90^\circ$
+3. Góc SIR giữa hai tia tại I bằng $80^\circ$. Góc tới bằng bao nhiêu?
+A. $80^\circ$
+B. $10^\circ$
+C. $50^\circ$
+D. $40^\circ$
+4. Vì sao ánh sáng chiếu vào giấy nhám bị phản xạ theo nhiều hướng?
+A. Ánh sáng dừng lại trên giấy
+B. Pháp tuyến tại các điểm có hướng khác nhau
+C. Mọi tia đều tới vuông góc
+D. Giấy tự phát sáng
+5. Trong thí nghiệm với gương phẳng, người ta thay đổi góc tới nhiều lần để làm gì?
+A. Để làm gương nóng lên
+B. Để kiểm tra hệ thức góc phản xạ bằng góc tới đúng với nhiều góc tới
+C. Để tạo thêm tia sáng khác màu
+D. Để chứng tỏ ánh sáng không truyền thẳng
+6. Gập phần bìa chứa tia phản xạ ra sau thì không còn thấy tia phản xạ. Điều đó cho thấy gì?
+A. Tia phản xạ nằm ngoài mặt phẳng tới
+B. Tia phản xạ nằm cùng mặt phẳng với tia tới và pháp tuyến
+C. Gương hấp thụ hết ánh sáng
+D. Ánh sáng không phản xạ trên gương
+
+### khtn-7-1-lesson-19 (Khoa học tự nhiên 7: Từ trường)
+## Mục tiêu
+- Dùng kim nam châm để nhận biết từ trường và xác định chiều đường sức từ.
+- Phân biệt từ phổ với đường sức từ và giải thích cách dùng la bàn.
+
+## Kiến thức cần nhớ
+Một kim nam châm nhỏ đang đứng yên bỗng quay khi ta đưa thanh nam châm đến gần. Hai vật chưa chạm nhau. Vậy vùng không gian quanh thanh nam châm có đặc điểm gì?
+
+Xung quanh nam châm và dây dẫn có dòng điện tồn tại **từ trường**. Từ trường tác dụng lực từ lên vật có tính chất từ đặt trong nó. Ta có thể khảo sát từ trường bằng cách đặt một kim nam châm nhỏ quay tự do tại nhiều vị trí và ghi lại hướng kim khi ổn định.
+
+Khi các mạt sắt trên tấm nhựa đặt gần nam châm sắp xếp thành những đường cong, hình ảnh thu được gọi là **từ phổ**. Từ phổ cho thấy hình dạng phân bố của từ trường nhưng không có mũi tên chỉ chiều.
+
+Để biểu diễn từ trường, ta vẽ các **đường sức từ**. Tại một điểm, chiều đường sức là chiều từ cực Nam tới cực Bắc của kim nam châm thử nằm cân bằng ở đó. Ở bên ngoài thanh nam châm, đường sức đi ra từ cực Bắc và đi vào cực Nam của thanh. Nơi đường sức được vẽ dày hơn biểu thị từ trường mạnh hơn.
+
+Trái Đất có từ trường. Hai cực từ của Trái Đất không trùng hẳn với hai cực địa lí. Đặt la bàn nằm ngang, xa vật sắt và nam châm khác. Đợi kim ổn định rồi xoay mặt chia hướng sao cho chữ N trùng đầu Bắc của kim để ước định các hướng.
+
+**Tạo từ phổ bằng mạt sắt và nam châm**
+- **Dụng cụ:** thanh nam châm, tấm nhựa trong (hoặc tờ giấy cứng), mạt sắt, bút để vẽ.
+- **Các bước:**
+  1. Đặt thanh nam châm trên bàn, đặt tấm nhựa phẳng lên trên.
+  2. Rải mạt sắt đều thành một lớp mỏng trên tấm nhựa.
+  3. Gõ nhẹ vào tấm nhựa nhiều lần để mạt sắt dễ sắp xếp.
+  4. Quan sát hình mạt sắt tạo thành, vẽ lại các đường cong nối hai cực.
+  5. Đặt kim nam châm thử ở nhiều chỗ để xác định chiều, rồi thêm mũi tên.
+- **Nhận xét:** mạt sắt dày nhất ở hai đầu nam châm, nơi từ trường mạnh nhất, và thưa dần ra xa. Các đường nối từ cực này sang cực kia, không cắt nhau.
+
+**Từ trường Trái Đất**
+- Trái Đất giống một thanh nam châm khổng lồ. Kim la bàn quay như vậy vì chịu lực từ của từ trường Trái Đất.
+- **Cực Bắc địa từ** nằm gần cực Bắc địa lí nhưng không trùng; chúng cách nhau một khoảng, và vị trí cực từ còn dịch chuyển theo thời gian. Do cực từ ở gần cực Bắc địa lí thực chất là cực Nam của "nam châm Trái Đất" nên nó hút đầu Bắc (N) của kim la bàn.
+- **Độ lệch từ** là góc giữa hướng chỉ của kim la bàn (bắc từ) và hướng bắc địa lí tại một nơi. Độ lệch phụ thuộc vị trí trên Trái Đất, nên khi đi biển, đi rừng người ta dùng la bàn kèm bản đồ có ghi độ lệch từ.
+- Xung quanh Trái Đất, từ trường còn che chắn bớt các hạt mang điện từ Mặt Trời.
+
+## Ví dụ
+**Ví dụ 1.** Trên hình thanh nam châm có cực N bên trái, S bên phải. Đặt mũi tên thế nào trên đường sức vòng phía trên thanh? Bước 1. Xác định đây là phần bên ngoài thanh. Bước 2. Vẽ mũi tên dọc đường cong đi từ đầu trái N sang đầu phải S.
+
+**Ví dụ 2.** Vì sao la bàn gần loa có thể chỉ sai hướng? Bước 1. Trong nhiều loa có nam châm tạo từ trường riêng. Bước 2. Kim chịu ảnh hưởng cả từ trường này. Đưa la bàn ra xa loa rồi chờ kim ổn định để đọc lại.
+
+**Ví dụ 3.** Vì sao kim la bàn có đầu Bắc (N) quay về phía cực Bắc địa lí?
+Bước 1. Gần cực Bắc địa lí có cực Nam từ của từ trường Trái Đất.
+Bước 2. Hai cực khác tên hút nhau nên đầu N của kim quay về phía đó.
+Bước 3. Vì cực từ không trùng cực địa lí nên la bàn chỉ gần đúng hướng bắc địa lí, có độ lệch từ nhỏ.
+
+**Ví dụ 4.** Quan sát từ phổ thấy mạt sắt rất dày ở hai đầu thanh nam châm và thưa ở giữa phía ngoài. Điều đó cho biết gì?
+Bước 1. Nơi mạt sắt dày là nơi lực từ lớn hơn.
+Bước 2. Từ trường mạnh nhất ở hai cực.
+Bước 3. Càng xa nam châm, từ trường càng yếu, mạt sắt thưa dần.
+
+## Dễ nhầm
+- Phân biệt chiều trên kim thử với chiều đường sức bên ngoài nam châm tạo từ trường.
+- Mạt sắt cho biết dạng đường, cần kim thử để xác định chiều.
+
+## Tóm tắt
+- Kim nam châm giúp nhận biết từ trường.
+- Đường sức từ có chiều xác định.
+- La bàn hoạt động nhờ từ trường Trái Đất.
+
+CÂU HỎI
+1. Dụng cụ nào có thể chỉ hướng từ trường tại một điểm?
+A. Nhiệt kế
+B. Kim nam châm quay tự do
+C. Thước dây
+D. Cân
+2. Bên ngoài thanh nam châm, đường sức có chiều nào?
+A. Từ S đến N
+B. Từ giữa ra hai đầu
+C. Từ N đến S
+D. Từ dưới lên trên trong mọi trường hợp
+3. Hình ảnh các mạt sắt sắp xếp quanh nam châm gọi là gì?
+A. Từ phổ
+B. Quang phổ
+C. Đồ thị tốc độ
+D. Tia sáng
+4. Nên đặt la bàn ở đâu để xác định hướng địa lí gần đúng?
+A. Trên vỏ loa
+B. Sát thanh nam châm
+C. Trên tấm thép lớn
+D. Trên bàn gỗ xa các nguồn từ gây nhiễu
+5. Khi tạo từ phổ bằng mạt sắt, việc gõ nhẹ vào tấm nhựa nhằm mục đích gì?
+A. Làm mạt sắt dễ sắp xếp theo hướng từ trường
+B. Làm nam châm mất từ tính
+C. Làm mạt sắt nóng lên
+D. Làm mạt sắt biến thành nam châm vĩnh cửu
+6. Độ lệch từ là gì?
+A. Góc giữa kim la bàn và phương thẳng đứng
+B. Góc giữa hướng chỉ của kim la bàn và hướng bắc địa lí
+C. Khoảng cách giữa hai cực của nam châm
+D. Số lần kim la bàn quay trong một phút
+
+### khtn-7-2-lesson-22 (Khoa học tự nhiên 7: Quang hợp ở thực vật)
+## Mục tiêu
+- Nêu được nguyên liệu, sản phẩm và điều kiện của quang hợp.
+- Giải thích vì sao lá phù hợp với chức năng quang hợp và mô tả sự chuyển hoá năng lượng.
+
+## Kiến thức cần nhớ
+Một cây bí chỉ được tưới nước và bón phân khoáng nhưng vẫn tạo được những quả chứa nhiều chất hữu cơ. Một phần nguyên liệu để tạo nên quả đến từ không khí. Chính lá cây là nơi tiếp nhận nguyên liệu ấy và sử dụng năng lượng ánh sáng.
+
+**Quang hợp** là quá trình thực vật sử dụng năng lượng ánh sáng đã được diệp lục hấp thụ để tổng hợp chất hữu cơ từ nước và carbon dioxide, đồng thời giải phóng oxygen. Có thể ghi sơ đồ bằng lời như sau.
+
+**Nước + carbon dioxide → glucose + oxygen**. Trên mũi tên, ghi điều kiện ánh sáng và diệp lục. Glucose là một loại đường. Cây có thể chuyển một phần glucose thành tinh bột dự trữ hoặc dùng để tạo các chất cấu tạo nên cơ thể.
+
+Quan sát một lá cây điển hình. Phiến lá rộng giúp đón nhiều ánh sáng. Lá mỏng tạo thuận lợi cho khí khuếch tán. Bên trong nhiều tế bào thịt lá có lục lạp chứa diệp lục. Khí khổng cho carbon dioxide đi vào và oxygen thoát ra khi quang hợp. Gân lá có mạch gỗ đưa nước tới lá và mạch rây chuyển sản phẩm hữu cơ tới những bộ phận khác.
+
+Cùng với sự biến đổi các chất, một phần năng lượng ánh sáng chuyển thành năng lượng hoá học tích luỹ trong chất hữu cơ. Chất hữu cơ cây tạo ra còn là nguồn thức ăn cho nhiều sinh vật.
+
+**Ý nghĩa thực tiễn của trồng và bảo vệ cây xanh**
+- **Cung cấp thức ăn và oxygen:** cây quang hợp tạo chất hữu cơ nuôi sống người và động vật; đồng thời thải oxygen cho sinh vật hô hấp.
+- **Điều hoà không khí:** cây hấp thụ carbon dioxide, giúp giảm khí nhà kính. Lá cây giữ bớt bụi, giảm tiếng ồn. Bóng mát và sự thoát hơi nước làm không khí dưới tán cây mát hơn.
+- **Chống xói mòn, giữ nước:** rễ giữ đất, tán lá làm giảm sức rơi của mưa, nên rừng đầu nguồn hạn chế lũ quét, sạt lở.
+- **Nơi ở của động vật và nguồn nguyên liệu:** rừng, công viên là nhà của chim, côn trùng; cây cho gỗ, giấy, thuốc.
+- Ở trường và địa phương, có thể tham gia trồng cây, chăm sóc, không bẻ cành, không xả rác dưới gốc cây.
+
+## Ví dụ
+**Ví dụ 1.** Một bạn xếp nước, ánh sáng, carbon dioxide vào cùng nhóm nguyên liệu. Hãy sửa sơ đồ. Bước 1. Xét những chất được cây sử dụng để tổng hợp đường. Đó là nước và carbon dioxide. Bước 2. Đưa ánh sáng lên phía trên mũi tên cùng với diệp lục vì ánh sáng cung cấp năng lượng.
+
+**Ví dụ 2.** Vì sao rễ hút nước còn lá lại dùng được nước để quang hợp? Bước 1. Nước từ đất đi vào rễ rồi theo mạch gỗ lên thân. Bước 2. Mạch gỗ trong gân lá đưa nước đến gần các tế bào thịt lá chứa lục lạp.
+
+**Ví dụ 3.** Vì sao đứng dưới tán cây to mát hơn ngoài nắng?
+Bước 1. Tán lá cản một phần ánh nắng.
+Bước 2. Lá thoát hơi nước, nước bay hơi lấy nhiệt nên không khí giảm nóng.
+Bước 3. Đồng thời cây quang hợp, hấp thụ carbon dioxide và thải oxygen nên không khí trong lành hơn.
+
+**Ví dụ 4.** Một sườn đồi bị chặt hết cây, mưa lớn gây sạt lở. Nên làm gì?
+Bước 1. Nguyên nhân: không còn rễ giữ đất, mưa xối thẳng vào đất.
+Bước 2. Giải pháp: trồng lại rừng và cây che phủ, đặc biệt ở đầu nguồn.
+Bước 3. Rễ giữ đất, tán lá giảm sức mưa, hạn chế xói mòn.
+
+## Dễ nhầm
+- Phân khoáng cung cấp nguyên tố dinh dưỡng nhưng không thể thay thế carbon dioxide trong quang hợp.
+- Lá là cơ quan quang hợp chủ yếu. Thân non có diệp lục cũng có thể quang hợp.
+
+## Tóm tắt
+- Nước và carbon dioxide là nguyên liệu.
+- Quang hợp tạo đường và giải phóng oxygen.
+- Diệp lục hấp thụ ánh sáng để cây tổng hợp chất hữu cơ.
+
+CÂU HỎI
+1. Khí nào được cây sử dụng làm nguyên liệu cho quang hợp?
+A. Oxygen
+B. Nitrogen
+C. Carbon dioxide
+D. Helium
+2. Bộ phận nào trong tế bào lá chứa diệp lục thực hiện quang hợp?
+A. Lục lạp
+B. Nhân
+C. Không bào
+D. Màng tế bào
+3. Đặc điểm nào trực tiếp giúp lá đón nhiều ánh sáng?
+A. Cuống có mạch gỗ
+B. Phiến lá rộng
+C. Rễ có lông hút
+D. Khí khổng có thể đóng
+4. Trong quang hợp, dạng năng lượng nào được tích luỹ trong glucose?
+A. Năng lượng âm
+B. Cơ năng
+C. Điện năng
+D. Năng lượng hoá học
+5. Việc trồng cây xanh ở đô thị có lợi ích nào sau đây?
+A. Làm tăng khí carbon dioxide trong không khí
+B. Làm không khí nóng và nhiều bụi hơn
+C. Giảm bụi, giảm nóng và cung cấp oxygen
+D. Làm tăng tiếng ồn giao thông
+6. Vì sao cần bảo vệ rừng đầu nguồn?
+A. Vì rừng đầu nguồn làm tăng xói mòn đất
+B. Vì rễ cây giữ đất, giữ nước, hạn chế lũ quét và sạt lở
+C. Vì rừng đầu nguồn chỉ cho gỗ
+D. Vì rừng đầu nguồn làm cạn nguồn nước
+
+### khtn-7-2-lesson-31 (Khoa học tự nhiên 7: Trao đổi nước và chất dinh dưỡng ở động vật)
+## Mục tiêu
+- Mô tả con đường thu nhận, tiêu hoá, hấp thụ và vận chuyển chất dinh dưỡng ở người.
+- Nêu các đường lấy nước, thải nước và mối liên hệ giữa hệ tiêu hoá với hệ tuần hoàn.
+
+## Kiến thức cần nhớ
+Sau khi em ăn cơm, làm thế nào một phần vật chất trong hạt cơm có thể đến được cơ chân? Hạt cơm không đi nguyên vẹn vào mạch máu. Nó trải qua một loạt biến đổi trước khi tế bào nhận được chất dinh dưỡng.
+
+Động vật lấy nước từ nước uống và thức ăn. Một phần nước còn được tạo ra trong quá trình chuyển hoá ở tế bào. Ở người, nước đi qua thành ống tiêu hoá vào máu và được vận chuyển đến các cơ quan. Nước rời cơ thể qua nước tiểu, mồ hôi, hơi thở và phân. Lượng nước mất phụ thuộc vào hoạt động và điều kiện môi trường.
+
+**Tiêu hoá** là quá trình biến đổi thức ăn thành những chất mà cơ thể có thể hấp thụ. Trong miệng, răng nghiền nhỏ thức ăn, nước bọt làm ẩm và bắt đầu biến đổi tinh bột. Thức ăn qua hầu, thực quản xuống dạ dày, được nhào trộn với dịch vị rồi chuyển dần xuống ruột non.
+
+Ở **ruột non**, dịch tiêu hoá tiếp tục biến đổi thức ăn. Phần lớn chất dinh dưỡng được hấp thụ qua thành ruột non vào máu hoặc bạch huyết. Ruột già hấp thụ thêm nước. Bã thức ăn tạo thành phân, được thải qua hậu môn.
+
+**Hệ tuần hoàn** nối các cơ quan với nhau. Trong vòng tuần hoàn nhỏ, máu từ tim đến phổi để trao đổi khí rồi trở về tim. Trong vòng tuần hoàn lớn, tim đẩy máu đến các cơ quan, cung cấp oxygen và chất dinh dưỡng, nhận sản phẩm thải rồi đưa máu về tim.
+
+**Nhu cầu nước của cơ thể người**
+- Nước chiếm khoảng 60 đến 70% khối lượng cơ thể, là dung môi cho các phản ứng và giúp vận chuyển chất, điều hoà thân nhiệt.
+- Học sinh THCS cần khoảng 1,5 đến 2 lít nước uống mỗi ngày (chưa kể nước trong thức ăn). Nhu cầu cao hơn khi trời nóng, khi chơi thể thao ra nhiều mồ hôi, và thay đổi theo tuổi, cân nặng.
+- **Hậu quả khi thiếu nước:** khát, miệng khô, nước tiểu sẫm màu, mệt, đau đầu, khó tập trung, táo bón; mất nước nặng (do tiêu chảy, nôn nhiều) có thể nguy hiểm.
+
+**Hai vòng tuần hoàn ở người**
+- **Tim** có 4 ngăn: 2 tâm nhĩ ở trên và 2 tâm thất ở dưới. Máu chảy trong mạch kín gồm **động mạch** (đưa máu ra khỏi tim), **mao mạch** (nơi trao đổi chất, thành rất mỏng) và **tĩnh mạch** (đưa máu về tim).
+- **Vòng tuần hoàn lớn:** tâm thất trái → động mạch chủ → động mạch → mao mạch ở các cơ quan (máu giao oxygen và chất dinh dưỡng, nhận carbon dioxide, trở thành máu đỏ thẫm) → tĩnh mạch → tâm nhĩ phải.
+- **Vòng tuần hoàn nhỏ:** tâm thất phải → động mạch phổi (máu đỏ thẫm) → mao mạch phổi (nhận oxygen, thải carbon dioxide, thành máu đỏ tươi) → tĩnh mạch phổi (máu đỏ tươi) → tâm nhĩ trái.
+- Lưu ý: ở vòng nhỏ, động mạch chứa máu đỏ thẫm còn tĩnh mạch chứa máu đỏ tươi; ngược với vòng lớn.
+
+**Dinh dưỡng và vệ sinh ăn uống**
+- **Khẩu phần cân đối:** đủ chất bột đường, chất đạm, chất béo, vitamin, chất khoáng, chất xơ và nước; ăn đa dạng, nhiều rau và trái cây, hạn chế đồ ngọt, mặn, chiên rán.
+- **An toàn thực phẩm:** chọn thực phẩm tươi, còn hạn dùng; rửa sạch rau quả; nấu chín; bảo quản đúng cách; tách thức ăn sống và chín.
+- **Vệ sinh:** rửa tay bằng xà phòng trước khi ăn và sau khi đi vệ sinh; uống nước đã đun sôi hoặc nước sạch.
+- **Bệnh đường tiêu hoá:** tiêu chảy, ngộ độc thực phẩm, giun sán, lị. Phòng bằng ăn chín uống sôi, rửa tay, giữ sạch nhà bếp. Khi tiêu chảy cần bù nước và đi khám khi nặng.
+
+## Ví dụ
+**Ví dụ 1.** Lần theo đường đi của tinh bột trong cơm tới tế bào cơ. Bước 1. Tinh bột được tiêu hoá thành đường đơn như glucose. Glucose được hấp thụ qua thành ruột non vào máu. Bước 2. Máu vận chuyển glucose đến các mao mạch ở cơ, từ đó glucose đi tới tế bào.
+
+**Ví dụ 2.** Vì sao áo có thể ướt sau buổi chạy dù trời không mưa? Bước 1. Khi chạy, cơ thể sinh nhiều nhiệt và tiết mồ hôi. Bước 2. Một phần nước bay hơi giúp làm mát, phần còn lại thấm vào áo. Cơ thể đã mất nước qua da.
+
+**Ví dụ 3.** Theo dõi một giọt máu đi từ tâm thất phải về tâm nhĩ trái.
+Bước 1. Tâm thất phải bơm máu đỏ thẫm vào động mạch phổi.
+Bước 2. Ở mao mạch phổi, máu nhận oxygen và thải carbon dioxide, thành máu đỏ tươi.
+Bước 3. Máu theo tĩnh mạch phổi về tâm nhĩ trái.
+
+**Ví dụ 4.** Một bạn chơi bóng đá ra nhiều mồ hôi, thấy khát và đau đầu. Nên làm gì?
+Bước 1. Dấu hiệu cho thấy cơ thể mất nước.
+Bước 2. Nghỉ nơi mát, uống nước từng ngụm, uống thêm nước đã đun sôi hoặc nước có muối đường pha loãng.
+Bước 3. Về sau uống nước đều trong và sau khi tập.
+
+## Dễ nhầm
+- Thức ăn đi qua thực quản, còn không khí đi qua khí quản.
+- Tiêu hoá biến đổi thức ăn. Hấp thụ đưa chất qua thành ống tiêu hoá vào môi trường trong cơ thể.
+
+## Tóm tắt
+- Cơ thể nhận nước và mất nước qua nhiều đường.
+- Ruột non là nơi hấp thụ phần lớn chất dinh dưỡng.
+- Tuần hoàn đưa các chất đến tế bào và vận chuyển chất thải đi.
+
+CÂU HỎI
+1. Sau khi qua thực quản, thức ăn đến đâu?
+A. Ruột già
+B. Dạ dày
+C. Phổi
+D. Tim
+2. Phần lớn chất dinh dưỡng được hấp thụ ở đâu?
+A. Miệng
+B. Dạ dày
+C. Ruột non
+D. Thực quản
+3. Đường nào đưa nước ra khỏi cơ thể?
+A. Thở ra hơi nước
+B. Uống nước
+C. Ăn canh
+D. Hấp thụ nước ở ruột
+4. Đường đi nào mô tả vòng tuần hoàn nhỏ ở người?
+A. Tim đến ruột rồi về tim
+B. Tim đến cơ rồi về tim
+C. Tim đến thận rồi về tim
+D. Tim đến phổi rồi về tim
+5. Máu trong động mạch phổi có đặc điểm nào?
+A. Đỏ tươi, giàu oxygen
+B. Đỏ thẫm, nhiều carbon dioxide
+C. Không chứa máu
+D. Đỏ tươi và chảy về tâm nhĩ trái
+6. Biện pháp nào giúp phòng bệnh đường tiêu hoá?
+A. Ăn thức ăn để lâu ngoài trời
+B. Uống nước lã chưa đun sôi
+C. Không rửa tay trước bữa ăn
+D. Ăn chín, uống nước đun sôi và rửa tay bằng xà phòng

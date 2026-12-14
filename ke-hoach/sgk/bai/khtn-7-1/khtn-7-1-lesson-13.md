@@ -24,10 +24,32 @@ Một bạn chơi hai lần cùng một nốt đàn, lần sau gảy mạnh hơn
 
 Tần số càng lớn thì âm phát ra càng cao, còn gọi là âm bổng. Tần số càng nhỏ thì âm càng thấp, còn gọi là âm trầm. Trên màn hình biểu diễn dao động, nếu thang đo giống nhau, hãy so số chu kì trong cùng khoảng thời gian để xét độ cao của âm.
 
+**Đọc biên độ, chu kì, tần số từ đồ thị dao động**
+Dao động kí (hoặc phần mềm đo âm trên điện thoại) hiển thị đồ thị li độ theo thời gian khi nối với micrô.
+- **Biên độ:** đo từ trục nằm ngang (vị trí cân bằng) đến đỉnh cao nhất hoặc đáy thấp nhất, tính theo số ô và thang đo của mỗi ô.
+- **Chu kì $T$:** thời gian thực hiện một dao động, đo bằng khoảng cách ngang giữa hai đỉnh liên tiếp, nhân với thời gian của mỗi ô.
+- **Tần số $f$:** $f=\frac{1}{T}$. Chu kì tính bằng giây thì tần số tính bằng Hz.
+- Hai đồ thị có cùng thang: đồ thị nào có nhiều đỉnh hơn trong cùng một khoảng thời gian thì tần số lớn hơn, âm cao hơn; đồ thị có đỉnh cao hơn thì biên độ lớn hơn, âm to hơn.
+
+**Độ cao của âm và thí nghiệm**
+- **Thước thép:** kẹp chặt một đầu thước thép vào mép bàn, phần nhô ra dài thì thước dao động chậm, tần số thấp, âm trầm; phần nhô ra ngắn thì dao động nhanh, tần số cao, âm bổng.
+- **Đàn:** dây ngắn, căng và mảnh cho âm cao; dây dài, chùng và to cho âm trầm.
+- **Phạm vi nghe:** tai người nghe được âm có tần số khoảng từ 20 Hz đến 20 000 Hz. Âm dưới 20 Hz là **hạ âm**, âm trên 20 000 Hz là **siêu âm**. Nhiều loài vật như dơi, cá heo phát và nghe được siêu âm; siêu âm cũng được dùng để siêu âm y tế.
+
 ## Ví dụ
 **Ví dụ 1.** Đầu thước đi từ mép trên đến mép dưới cách nhau 8 mm. Vị trí cân bằng nằm chính giữa. Tìm biên độ. Bước 1. Đánh dấu điểm giữa hai mép. Bước 2. Khoảng cách lớn nhất từ điểm giữa đến một mép là $8:2=4$ mm.
 
 **Ví dụ 2.** Nguồn A thực hiện 600 dao động trong 3 giây. Nguồn B thực hiện 500 dao động trong 2 giây. Âm nào cao hơn? Bước 1. Tính tần số A bằng $600:3=200$ Hz, B bằng $500:2=250$ Hz. Bước 2. Vì 250 lớn hơn 200 nên B phát âm cao hơn dù tổng số dao động đếm được ít hơn.
+
+**Ví dụ 3.** Trên màn dao động kí, hai đỉnh liên tiếp cách nhau 4 ô, mỗi ô ứng với 0,5 ms (mili giây). Tìm tần số.
+Bước 1. $T=4\times0{,}5=2$ ms $=0{,}002$ s.
+Bước 2. $f=\frac{1}{0{,}002}=500$ Hz.
+Bước 3. Âm này nghe được vì nằm trong khoảng 20 Hz đến 20 000 Hz.
+
+**Ví dụ 4.** Một thước thép phần nhô ra dài dao động 5 lần mỗi giây, khi rút ngắn phần nhô ra thì dao động 200 lần mỗi giây. Giải thích những gì nghe được.
+Bước 1. Ở 5 Hz thước dao động rất chậm, âm dưới 20 Hz là hạ âm nên tai không nghe được, chỉ thấy thước đung đưa.
+Bước 2. Ở 200 Hz nằm trong khoảng nghe được, ta nghe âm trầm.
+Bước 3. Tần số càng lớn, âm càng cao.
 
 ## Dễ nhầm
 - Không lấy khoảng cách giữa hai biên làm biên độ.
@@ -70,3 +92,19 @@ C. 24 mm
 D. 3 mm
 Đáp án: B
 Giải thích: Khoảng cách từ vị trí cân bằng đến mỗi biên là 12 chia 2 bằng 6 mm.
+
+5. Trên đồ thị dao động, chu kì $T=0{,}004$ s. Tần số là bao nhiêu?
+A. 250 Hz
+B. 0,004 Hz
+C. 4 Hz
+D. 2 500 Hz
+Đáp án: A
+Giải thích: $f=\frac{1}{T}=\frac{1}{0{,}004}=250$ Hz.
+
+6. Âm có tần số 15 Hz thuộc loại nào?
+A. Siêu âm
+B. Âm nghe được thông thường
+C. Hạ âm
+D. Âm thanh trong chân không
+Đáp án: C
+Giải thích: Âm có tần số dưới 20 Hz gọi là hạ âm, tai người thường không nghe được.

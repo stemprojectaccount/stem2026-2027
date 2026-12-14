@@ -59,6 +59,43 @@ Câu chỉ đường bắt đầu bằng động từ, không cần chủ ngữ.
 - /ɪ/ là âm ngắn, môi thả lỏng: big, bridge, village.
 - /iː/ là âm dài, môi kéo sang hai bên như đang cười: street, cheap, peaceful.
 
+**Từ vựng chủ đề mở rộng**
+- **volunteer** /ˌvɒlənˈtɪə/ (n, v): tình nguyện viên; tình nguyện
+- **donate** /dəʊˈneɪt/ (v): quyên góp, tặng
+- **clean up** /ˌkliːn ˈʌp/ (phr v): dọn dẹp
+- **neighbour** /ˈneɪbə/ (n): hàng xóm
+- **market** /ˈmɑːkɪt/ (n): chợ
+- **narrow** /ˈnærəʊ/ (adj): hẹp
+- **crowded** /ˈkraʊdɪd/ (adj): đông đúc
+- **quiet** /ˈkwaɪət/ (adj): yên tĩnh
+- **convenient** /kənˈviːniənt/ (adj): thuận tiện
+- **post office** /ˈpəʊst ɒfɪs/ (n): bưu điện
+
+**Ngữ pháp: so sánh hơn và lời mời**
+- Tính từ ngắn: adj + -er + than (quieter than). Tính từ dài: more + adj + than (more crowded than). Bất quy tắc: good, better; bad, worse.
+- Lời mời: Would you like to join us? Đồng ý: Yes, I'd love to. Từ chối: Sorry, I can't.
+- Đúng: My street is quieter than the market. This area is more convenient than that one.
+- Sai: more quieter than / quieter that.
+
+**Conversation** (luyện nói theo cặp)
+A: What are you doing on Sunday, Minh?
+B: Nothing special. Why?
+A: We are cleaning up the park in our neighbourhood.
+B: Sounds good. Is it far from here?
+A: No, it is near the post office.
+B: What do volunteers do there?
+A: We pick up rubbish and plant trees. Would you like to join us?
+B: Yes, I'd love to.
+Tự nói: mời một bạn cùng dọn dẹp khu phố; so sánh nơi em ở với một nơi khác bằng 2 câu.
+
+**Reading**
+I live in a small neighbourhood near a market. It is noisier than my grandmother's village, but it is more convenient. There are a post office, a bookshop and a park near my house. Every month, I join a group of volunteers. We clean up the street and collect old clothes. We donate them to poor families. The streets here are narrow, so we do not use big cars. I like my neighbourhood because my neighbours are friendly and helpful. On weekends, I often play badminton with them in the park near my house.
+Từ khó: noisy (ồn ào), collect (thu gom), donate (quyên góp), narrow (hẹp).
+
+**Writing**
+Khung 5 câu: (1) I live in ... (2) It is ...er/more ... than ... (3) Near my house, there are ... (4) On Sunday, I ... (hoạt động tình nguyện). (5) I like it because ...
+Mẫu: I live in a quiet neighbourhood. It is smaller than the city centre. Near my house, there are a market and a library. On Sunday, I clean up the park with my friends. I like it because it is green.
+
 ## Ví dụ
 **Ví dụ 1.** Compare: "The market is very noisy. The library is not noisy."
 Bước 1. Noisy có hai âm tiết, tận cùng là y, đổi thành noisier.
@@ -110,3 +147,19 @@ C. Go along this street and take the second turning on the left.
 D. Excuse me, can you tell me the way to the station, please?
 Đáp án: C
 Giải thích: Câu C dùng "go along" và "take the second turning" để chỉ đường. Câu D là câu hỏi đường.
+
+5. According to the reading, what do the volunteers do with the old clothes?
+A. They sell them at the market.
+B. They donate them to poor families.
+C. They throw them away.
+D. They keep them at home.
+Đáp án: B
+Giải thích: Bài đọc nói: We donate them to poor families.
+
+6. Which sentence is correct?
+A. My street is more quiet than the market.
+B. My street is quieter that the market.
+C. My street is more quieter than the market.
+D. My street is quieter than the market.
+Đáp án: D
+Giải thích: Quiet là tính từ ngắn nên dùng quieter than. Không dùng more cùng -er và phải có than.

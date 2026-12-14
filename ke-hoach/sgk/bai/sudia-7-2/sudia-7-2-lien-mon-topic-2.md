@@ -24,10 +24,33 @@ videos:
 ## Kiến thức cần nhớ
 Khi em quan sát một thành phố đông đúc ngày nay, em có tự hỏi những nơi này hình thành từ bao giờ không? Đô thị là trung tâm kinh tế, chính trị và văn hóa của một vùng. Trong lịch sử, đô thị ra đời từ thời cổ đại gắn liền với sự phát triển của sản xuất thủ công nghiệp và thương nghiệp. Thời kỳ trung đại chứng kiến sự phục hồi và phát triển mạnh mẽ của các thành phố tự trị ở châu Âu. Đến thời hiện đại, các siêu đô thị xuất hiện với quy mô rất lớn nhờ công nghiệp hóa và đô thị hóa nhanh chóng. Đô thị đóng vai trò thúc đẩy kinh tế phát triển, tạo ra nhiều việc làm và thay đổi lối sống của con người, nhưng cũng đặt ra nhiều thách thức về môi trường và giao thông.
 
+**Một số đô thị tiêu biểu: vị trí và điều kiện hình thành**
+- A-ten (Hy Lạp cổ đại): gần biển, có cảng Pi-rê, buôn bán đường biển và thủ công phát triển; là thành quốc có nền dân chủ.
+- Rô-ma (cổ đại): nằm bên sông Ti-be, không xa biển, trung tâm chính trị của đế quốc Rô-ma, đường sá toả đi nhiều nơi.
+- Ve-ni-xơ (trung đại, I-ta-li-a): xây trên đầm phá bên bờ biển Địa Trung Hải, buôn bán với phương Đông, trở thành thành phố giàu có.
+- Thăng Long (Việt Nam): năm 1010 Lý Thái Tổ dời đô từ Hoa Lư ra Đại La, đổi tên Thăng Long; nằm giữa đồng bằng sông Hồng, thuận lợi giao thông đường sông và buôn bán; là trung tâm chính trị, kinh tế.
+
+**Đô thị và văn minh cổ đại**
+- Các đô thị cổ đại là nơi sinh ra những thành tựu văn minh: A-ten có triết học, kịch, dân chủ; Rô-ma có luật pháp, kiến trúc. Vì vậy văn minh cổ đại phát triển rực rỡ ở các đô thị.
+
+**Thương nhân và đô thị trung đại châu Âu**
+- Thương nhân lập hội buôn để cùng bảo vệ nhau; họ mở các hội chợ buôn bán lớn.
+- Thành phố có tiền nhưng chịu sự cai trị của lãnh chúa, nên thương nhân và thợ thủ công đấu tranh hoặc mua quyền tự trị. Thành phố tự trị có hội đồng và luật lệ riêng; sản xuất, buôn bán phát triển, góp phần làm xã hội phong kiến thay đổi.
+
 ## Ví dụ
 **Ví dụ 1.** Em hãy tìm hiểu quá trình hình thành của một đô thị cổ.
 Bước 1. Xác định vị trí địa lí thuận lợi của đô thị bên các con sông lớn như sông Nin hoặc sông Ti-grít.
 Bước 2. Phân tích nguyên nhân ra đời do nhu cầu trao đổi hàng hóa và quản lý xã hội.
+
+**Ví dụ 2.** Giải thích vì sao Ve-ni-xơ trở nên giàu có.
+Bước 1. Vị trí gần biển, có cảng, thuyền buôn dễ đi lại.
+Bước 2. Thương nhân buôn bán với phương Đông, mang về hương liệu, tơ lụa.
+Bước 3. Kết luận: thương mại làm thành phố giàu và trở thành thành phố tự trị lớn.
+
+**Ví dụ 3.** Vì sao thương nhân muốn thành phố tự trị?
+Bước 1. Lãnh chúa đánh thuế nặng và gây cản trở buôn bán.
+Bước 2. Thương nhân lập hội, trả tiền hoặc đấu tranh để được quyền tự trị.
+Bước 3. Kết luận: được tự do buôn bán, tự quản lí, thương mại phát triển hơn.
 
 ## Dễ nhầm
 - Nhầm lẫn giữa mốc thời gian xuất hiện đô thị thời cổ đại và thời trung đại.
@@ -69,3 +92,19 @@ C. Thúc đẩy kinh tế tăng trưởng và tạo ra nhiều việc làm.
 D. Giảm số lượng lao động làm việc trong mọi lĩnh vực.
 Đáp án: C
 Giải thích: Đô thị là động lực phát triển kinh tế, tập trung thị trường lớn và tạo ra nhiều cơ hội việc làm cho người lao động.
+
+5. Thăng Long trở thành kinh đô của nước ta vào năm nào?
+A. Năm 938
+B. Năm 1226
+C. Năm 1010
+D. Năm 1428
+Đáp án: C
+Giải thích: Năm 1010 Lý Thái Tổ dời đô từ Hoa Lư ra Đại La và đổi tên là Thăng Long.
+
+6. Vì sao thương nhân châu Âu thời trung đại lập hội buôn và mở hội chợ?
+A. Để đóng cửa thành phố.
+B. Để chống lại mọi hoạt động buôn bán.
+C. Để nộp toàn bộ tài sản cho lãnh chúa.
+D. Để cùng bảo vệ nhau và đẩy mạnh buôn bán.
+Đáp án: D
+Giải thích: Hội buôn giúp thương nhân đoàn kết, hội chợ giúp mở rộng buôn bán.

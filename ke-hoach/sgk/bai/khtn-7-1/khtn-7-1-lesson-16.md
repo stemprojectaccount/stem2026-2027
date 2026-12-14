@@ -24,10 +24,35 @@ Góc giữa tia tới và pháp tuyến gọi là góc tới $i$. Góc giữa ti
 
 Trên mặt nhẵn phẳng, chùm tia tới song song cho chùm tia phản xạ song song. Trên mặt gồ ghề, pháp tuyến tại mỗi điểm có thể theo hướng khác nhau. Các tia phản xạ đi theo nhiều hướng, tạo ra phản xạ khuếch tán. Mỗi tia riêng lẻ vẫn tuân theo định luật phản xạ.
 
+**Thí nghiệm rút ra định luật phản xạ ánh sáng**
+- **Dụng cụ:** gương phẳng, bút laze hoặc đèn có khe hẹp, tờ giấy trắng, thước đo góc, bút chì, giá đỡ.
+- **Chuẩn bị:** trải giấy trên bàn, vẽ một đường thẳng làm vị trí gương, vẽ pháp tuyến ON vuông góc với đường đó tại O. Đặt gương đứng thẳng trên đường vẽ.
+- **Cách làm:**
+  1. Chiếu tia sáng đi sát mặt giấy, vào O với góc tới $i=20^\circ$ so với pháp tuyến. Đánh dấu hai điểm trên tia tới và hai điểm trên tia phản xạ.
+  2. Bỏ gương, nối các điểm, dùng thước đo góc phản xạ $i'$.
+  3. Lặp lại với $i=40^\circ$ và $i=60^\circ$.
+  4. Ghi vào bảng.
+
+| Lần | Góc tới $i$ | Góc phản xạ $i'$ |
+|---|---|---|
+| 1 | $20^\circ$ | $20^\circ$ |
+| 2 | $40^\circ$ | $40^\circ$ |
+| 3 | $60^\circ$ | $60^\circ$ |
+
+(Số liệu minh hoạ. Khi làm thật có thể lệch khoảng $1^\circ$ do sai số đọc thước.)
+- **Kiểm tra mặt phẳng:** nếu dùng tấm bìa gập được, gập phần chứa tia phản xạ ra sau thì không còn thấy tia phản xạ; điều này cho biết tia phản xạ nằm cùng mặt phẳng với tia tới và pháp tuyến.
+- **Kết luận (định luật phản xạ ánh sáng):** tia phản xạ nằm trong mặt phẳng chứa tia tới và pháp tuyến; góc phản xạ bằng góc tới.
+- **An toàn:** không chiếu bút laze vào mắt người.
+
 ## Ví dụ
 **Ví dụ 1.** Một tia sáng hợp với mặt gương góc $25^\circ$. Tìm góc phản xạ. Bước 1. Pháp tuyến vuông góc mặt gương nên góc tới là $90^\circ-25^\circ=65^\circ$. Bước 2. Góc phản xạ bằng góc tới nên cũng bằng $65^\circ$.
 
 **Ví dụ 2.** Tia tới tạo với pháp tuyến góc $35^\circ$. Vẽ tia phản xạ và tìm góc SIR. Bước 1. Đặt tâm thước đo góc tại I, lấy pháp tuyến làm mốc. Đánh dấu góc $35^\circ$ phía đối diện tia tới qua pháp tuyến rồi vẽ tia IR hướng ra. Bước 2. Góc SIR gồm hai góc bằng nhau nên bằng $70^\circ$.
+
+**Ví dụ 3.** Trong thí nghiệm, một nhóm đo được $i=30^\circ$ và $i'=29^\circ$; $i=50^\circ$ và $i'=51^\circ$. Có mâu thuẫn với định luật không?
+Bước 1. Hai góc chỉ lệch $1^\circ$.
+Bước 2. Đó là sai số khi đo bằng thước đo góc và khi vạch tia.
+Bước 3. Nếu lặp lại nhiều lần, giá trị trung bình sát nhau nên không mâu thuẫn.
 
 ## Dễ nhầm
 - Đo góc tới từ pháp tuyến. Nếu đề cho góc với mặt gương thì cần tính góc phụ.
@@ -70,3 +95,19 @@ C. Mọi tia đều tới vuông góc
 D. Giấy tự phát sáng
 Đáp án: B
 Giải thích: Các phần nhỏ của bề mặt có độ nghiêng khác nhau nên hướng phản xạ khác nhau.
+
+5. Trong thí nghiệm với gương phẳng, người ta thay đổi góc tới nhiều lần để làm gì?
+A. Để làm gương nóng lên
+B. Để kiểm tra hệ thức góc phản xạ bằng góc tới đúng với nhiều góc tới
+C. Để tạo thêm tia sáng khác màu
+D. Để chứng tỏ ánh sáng không truyền thẳng
+Đáp án: B
+Giải thích: Làm nhiều lần với các góc khác nhau giúp rút ra kết luận chắc chắn hơn.
+
+6. Gập phần bìa chứa tia phản xạ ra sau thì không còn thấy tia phản xạ. Điều đó cho thấy gì?
+A. Tia phản xạ nằm ngoài mặt phẳng tới
+B. Tia phản xạ nằm cùng mặt phẳng với tia tới và pháp tuyến
+C. Gương hấp thụ hết ánh sáng
+D. Ánh sáng không phản xạ trên gương
+Đáp án: B
+Giải thích: Chỉ khi hai phần bìa cùng một mặt phẳng ta mới thấy tia phản xạ, nghĩa là nó nằm trong mặt phẳng chứa tia tới và pháp tuyến.

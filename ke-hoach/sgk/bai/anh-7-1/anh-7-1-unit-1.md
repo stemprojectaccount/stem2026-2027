@@ -55,6 +55,43 @@ Hỏi và đáp: "Do you like gardening?" "Yes, very much." hoặc "No, I don't.
 - /ə/ là âm rất ngắn, nhẹ, chỉ nằm ở âm tiết không nhấn: **a**way, c**o**llect, yog**a**.
 - /ɜː/ là âm dài, môi để tự nhiên: l**ear**n, w**or**k, b**ir**d.
 
+**Từ vựng chủ đề mở rộng**
+- **collect** /kəˈlekt/ (v): sưu tầm
+- **stamp** /stæmp/ (n): con tem
+- **gardening** /ˈɡɑːdnɪŋ/ (n): làm vườn
+- **pottery** /ˈpɒtəri/ (n): đồ gốm; nghề làm gốm
+- **photography** /fəˈtɒɡrəfi/ (n): nhiếp ảnh
+- **knit** /nɪt/ (v): đan len
+- **jogging** /ˈdʒɒɡɪŋ/ (n): chạy bộ
+- **board game** /ˈbɔːd ɡeɪm/ (n): trò chơi bàn cờ
+- **relaxing** /rɪˈlæksɪŋ/ (adj): thư giãn
+- **creative** /kriˈeɪtɪv/ (adj): sáng tạo
+
+**Ngữ pháp: love, like, enjoy, hate + V-ing**
+- Công thức: S + love/like/enjoy/hate + V-ing. Phủ định: S + don't/doesn't + like + V-ing. Hỏi: Do/Does + S + like + V-ing?
+- Cách dùng: nói về sở thích thường xuyên, mức độ từ thích nhất đến ghét: love, like, enjoy, don't like, hate.
+- Đúng: My brother enjoys collecting stamps. She doesn't like jogging.
+- Sai: My brother enjoys collect stamps. / She doesn't likes jogging.
+
+**Conversation** (luyện nói theo cặp)
+A: What do you do in your free time, Lan?
+B: I enjoy making pottery. What about you?
+A: I love collecting stamps. I have more than 200.
+B: Wow! Do you collect them from other countries?
+A: Yes, I do. My uncle sends them to me.
+B: That sounds interesting. Do you like gardening?
+A: No, I don't. I think it is boring.
+B: I don't agree. I find it very relaxing.
+Tự nói: nói về hai sở thích của em và một việc em không thích; hỏi bạn một câu về sở thích.
+
+**Reading**
+My hobby is making pottery, and I started it two years ago. I go to a small class every Saturday morning. At first, my bowls were not round, and I felt sad. Now my teacher says I am improving. I enjoy making pottery because it is creative and relaxing. When I use my hands to make something, I forget my homework for a while. My sister doesn't like pottery. She loves taking photographs, and she often takes pictures of our dog. We sometimes share our hobbies at the weekend, and we make presents for our grandparents.
+Từ khó: improve (tiến bộ), relaxing (thư giãn), take photographs (chụp ảnh), present (món quà).
+
+**Writing**
+Khung 5 câu: (1) My hobby is ... (2) I enjoy ...-ing because ... (3) I do it ... (tần suất/lúc nào). (4) My friend/sister likes ...-ing. (5) She/He doesn't like ...-ing.
+Mẫu: My hobby is collecting stamps. I enjoy collecting stamps because it is interesting. I do it every weekend. My friend likes playing the guitar. He doesn't like gardening.
+
 ## Ví dụ
 **Ví dụ 1.** Put the verbs in the correct form: "My sister (like) ...... making dollhouses. She (not use) ...... glue."
 Bước 1. My sister và she là ngôi thứ ba số ít.
@@ -107,3 +144,19 @@ C. patient
 D. valuable
 Đáp án: C
 Giải thích: Chờ nhiều tuần mà không bực mình là kiên nhẫn, tức là patient.
+
+5. According to the reading, why does the writer enjoy making pottery?
+A. It is cheap and easy.
+B. It is creative and relaxing.
+C. It is a school subject.
+D. It makes the writer taller.
+Đáp án: B
+Giải thích: Bài đọc nói: I enjoy making pottery because it is creative and relaxing.
+
+6. Which sentence is correct?
+A. My sister enjoys take photographs.
+B. My sister doesn't likes photographs.
+C. My sister enjoy taking photographs.
+D. My sister enjoys taking photographs.
+Đáp án: D
+Giải thích: Sau enjoy dùng V-ing. Chủ ngữ my sister là ngôi thứ ba số ít nên enjoy phải thêm s.

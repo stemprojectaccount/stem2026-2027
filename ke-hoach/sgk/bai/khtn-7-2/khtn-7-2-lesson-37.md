@@ -25,10 +25,36 @@ Hai luống rau cùng giống được gieo cùng ngày. Luống sát tường b
 
 Hiểu vòng đời còn giúp chọn thời điểm bảo vệ cây. Với loài bướm có sâu non ăn lá, theo dõi mặt dưới lá và phát hiện ổ trứng sớm giúp người trồng chủ động xử lí trước khi nhiều sâu non xuất hiện.
 
+**Chất kích thích sinh trưởng và ứng dụng**
+- Cây tự sản sinh các chất điều hoà sinh trưởng như **auxin**, gibberellin, ethylene. Người ta cũng dùng chất tương tự tổng hợp.
+- **Auxin (và chất tương tự):** kích thích ra rễ. Nhúng gốc cành giâm vào dung dịch kích thích ra rễ giúp cành bén rễ nhanh.
+- **Gibberellin:** kích thích hạt nảy mầm và thân vươn dài.
+- **Ethylene:** thúc quả chín, nên người ta dùng để ủ chín chuối, xoài.
+- Dùng đúng loại, đúng nồng độ và theo hướng dẫn; dùng quá liều hoặc dùng chất cấm có hại cho cây và sức khoẻ.
+
+**Vòng đời muỗi và biện pháp diệt**
+- Vòng đời muỗi: trứng → lăng quăng (bọ gậy) → cung quăng → muỗi trưởng thành. Trứng và lăng quăng sống trong nước đọng.
+- Diệt muỗi hiệu quả nhất ở giai đoạn lăng quăng vì chúng tập trung ở chỗ nước đọng, chưa bay. Biện pháp: đậy kín lu, vại; thay nước bình hoa, chum; dọn vật phế thải đọng nước; thả cá ăn lăng quăng; làm việc này mỗi tuần.
+
+**Ví dụ chăn nuôi**
+- Cho gà con ăn thức ăn nhiều đạm và giữ ấm; khi gà lớn đổi sang khẩu phần khác.
+- Nuôi tằm: cho ăn lá dâu theo từng tuổi; nhộng tạo kén nên tách tằm chín cho làm kén.
+- Cá giống nuôi riêng ở ao ương trước khi thả ao lớn để tăng tỉ lệ sống.
+
 ## Ví dụ
 **Ví dụ 1.** Cây con trong nhà kính héo vào giữa trưa dù đất còn đủ ẩm. Có nên lập tức tưới thêm thật nhiều? Bước 1. Kiểm tra nhiệt độ bên trong và mức độ chiếu sáng. Nóng quá có thể làm lá mất nước nhanh. Bước 2. Nếu nhiệt độ vượt khoảng phù hợp, điều chỉnh thông gió và che nắng, theo dõi lại cây trước khi quyết định lượng tưới.
 
 **Ví dụ 2.** Vì sao cần chú ý giữ ấm cho gà con hơn gà trưởng thành khi trời lạnh? Bước 1. Gà mới nở có lớp lông còn mỏng và điều hoà thân nhiệt chưa tốt. Bước 2. Giữ môi trường đủ ấm, thoáng và phù hợp lứa tuổi giúp gà con duy trì hoạt động bình thường.
+
+**Ví dụ 3.** Vì sao tuần nào cũng nên lật úp chậu, thay nước bình hoa để phòng sốt xuất huyết?
+Bước 1. Muỗi đẻ trứng ở nước đọng, lăng quăng phát triển trong nước.
+Bước 2. Thời gian lăng quăng thành muỗi khoảng một tuần.
+Bước 3. Làm sạch nước đọng mỗi tuần cắt vòng đời, ngăn muỗi trưởng thành.
+
+**Ví dụ 4.** Người trồng giâm cành hoa hồng, nhúng gốc cành vào dung dịch kích thích ra rễ. Vì sao?
+Bước 1. Chất tương tự auxin kích thích tế bào ở gốc cành phân chia và tạo rễ.
+Bước 2. Cành bén rễ nhanh hơn, tỉ lệ sống cao hơn.
+Bước 3. Cần dùng đúng liều theo hướng dẫn.
 
 ## Dễ nhầm
 - Cây cao nhanh nhưng yếu, lá vàng chưa chắc sinh trưởng tốt.
@@ -71,3 +97,19 @@ C. Giữ cửa kín hơn
 D. Thông gió và che nắng phù hợp
 Đáp án: D
 Giải thích: Thông gió giúp thoát nhiệt còn che nắng hạn chế năng lượng ánh sáng đi vào.
+
+5. Chất nào thường dùng để kích thích cành giâm ra rễ?
+A. Chất tương tự auxin
+B. Ethylene
+C. Muối ăn
+D. Nước vôi
+Đáp án: A
+Giải thích: Auxin và các chất tương tự kích thích ra rễ. Ethylene thúc quả chín.
+
+6. Biện pháp nào hiệu quả để hạn chế muỗi phát triển?
+A. Để chậu cây đọng nước nhiều ngày
+B. Bỏ rác đọng nước quanh nhà
+C. Đậy kín lu nước, thay nước bình hoa mỗi tuần
+D. Trồng thêm nhiều cây ở chỗ nước đọng
+Đáp án: C
+Giải thích: Lăng quăng sống trong nước đọng nên đậy kín và thay nước thường xuyên sẽ cắt vòng đời muỗi.

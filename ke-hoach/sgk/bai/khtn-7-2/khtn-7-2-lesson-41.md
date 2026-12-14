@@ -29,10 +29,34 @@ Em thấy cây trồng hay vật nuôi nhà mình lớn lên và sinh sản tố
 - Con người ứng dụng hiểu biết này để điều hòa và điều khiển sinh sản nhằm tăng năng suất.
 - Các biện pháp phổ biến gồm chiếu sáng nhân tạo cho cây ra trái vụ, cung cấp thức ăn đầy đủ, dùng hormone nhân tạo hoặc thụ tinh nhân tạo.
 
+**Thụ phấn nhân tạo ở cây trồng**
+- Khi tự nhiên thụ phấn kém (ít côn trùng, trời mưa, trồng trong nhà lưới), người ta lấy hạt phấn từ hoa đực quét lên đầu nhuỵ hoa cái. Cách này dùng cho bí, dưa, ngô trồng thí nghiệm, vani...
+- Lợi ích: tăng tỉ lệ đậu quả, quả to đều, và dùng để lai tạo giống mới.
+
+**Điều khiển số con và giới tính trong chăn nuôi**
+- **Số con:** chọn con giống khoẻ, cho ăn đủ dinh dưỡng; dùng thụ tinh nhân tạo (lấy tinh dịch con đực tốt thụ tinh cho nhiều con cái); dùng hormone theo hướng dẫn của người có chuyên môn để nhiều con cái cùng động dục; nuôi cá ở ao riêng, tiêm kích thích cho cá đẻ đồng loạt.
+- **Giới tính:** nhiều loài, giới tính do nhiễm sắc thể quy định. Ở một số loài như rùa, cá sấu, nhiệt độ ấp trứng làm thay đổi tỉ lệ đực - cái. Người nuôi cá rô phi thường chọn nuôi cá đực vì cá đực lớn nhanh hơn.
+- Đây là những ứng dụng giúp tăng sản lượng; cần làm đúng quy trình, không dùng chất cấm, không làm hại vật nuôi.
+
+**Bảo vệ côn trùng thụ phấn**
+- Ong, bướm, ruồi hoa... mang hạt phấn từ hoa này sang hoa khác giúp nhiều loài cây đậu quả, tạo hạt. Thiếu côn trùng thụ phấn thì quả ít, méo, năng suất giảm.
+- Thuốc trừ sâu phun bừa bãi giết cả ong, bướm; phá tổ, chặt cây, mất nơi ở cũng làm số lượng giảm.
+- Biện pháp bảo vệ: phun thuốc đúng liều, tránh phun khi cây đang ra hoa, ưu tiên thuốc ít độc hoặc biện pháp sinh học; trồng hoa quanh vườn; giữ cây xanh; nuôi ong lấy mật; không phá tổ ong.
+
 ## Ví dụ
 **Ví dụ 1.** Giải thích vì sao người trồng thanh long thường thắp đèn vào ban đêm ở các tỉnh miền Nam nước ta.
 Bước 1. Xác định yếu tố ảnh hưởng là ánh sáng và thời gian chiếu sáng.
 Bước 2. Thắp đèn giúp kéo dài thời gian chiếu sáng trong ngày, kích thích cây thanh long ra hoa trái vụ để thu hoạch nhiều quả hơn.
+
+**Ví dụ 2.** Vườn bí trong nhà lưới có ít côn trùng nên hoa nở nhiều nhưng quả ít. Làm thế nào?
+Bước 1. Nguyên nhân: hoa đực và cái đơn tính, thiếu côn trùng mang phấn.
+Bước 2. Cách khắc phục: sáng sớm hái hoa đực, chạm bao phấn vào đầu nhuỵ hoa cái.
+Bước 3. Thụ phấn thành công thì bầu nhuỵ lớn lên thành quả.
+
+**Ví dụ 3.** Tại sao nên phun thuốc trừ sâu vào chiều tối, tránh lúc ong đang bay?
+Bước 1. Ban ngày ong đi lấy mật, tiếp xúc thuốc sẽ chết hoặc mang thuốc về tổ.
+Bước 2. Chiều tối ong đã về tổ, ít bị ảnh hưởng hơn.
+Bước 3. Nhờ vậy vẫn trừ sâu mà bảo vệ ong thụ phấn.
 
 ## Dễ nhầm
 - Nhầm lẫn giữa yếu tố dinh dưỡng và nhiệt độ khi giải thích sự giảm sinh sản của động vật mùa đông.
@@ -73,3 +97,19 @@ C. Cho động vật ăn uống đầy đủ chất dinh dưỡng theo từng l�
 D. Cắt tỉa cành cây ăn quả sau mỗi vụ thu hoạch để kích thích nảy chồi
 Đáp án: D
 Giải thích: Cắt tỉa cành cây là biện pháp tác động lên thực vật, không phải là ứng dụng điều khiển sinh sản ở động vật.
+
+5. Biện pháp nào giúp bảo vệ ong thụ phấn?
+A. Phun thuốc trừ sâu mạnh khi cây đang nở hoa
+B. Phá bỏ các tổ ong quanh vườn
+C. Chặt hết cây hoa để vườn gọn gàng
+D. Trồng thêm hoa và hạn chế dùng thuốc trừ sâu độc
+Đáp án: D
+Giải thích: Cây hoa cung cấp mật và phấn cho ong; hạn chế thuốc độc giúp ong không bị chết.
+
+6. Khi trồng bí trong nhà lưới ít côn trùng, người trồng nên làm gì để tăng đậu quả?
+A. Tưới thật nhiều nước cho hoa đực
+B. Thụ phấn nhân tạo bằng cách chuyển phấn từ hoa đực sang hoa cái
+C. Cắt bỏ hết hoa cái
+D. Che kín cây suốt ngày
+Đáp án: B
+Giải thích: Thụ phấn nhân tạo thay cho côn trùng, giúp hoa cái được thụ phấn và đậu quả.

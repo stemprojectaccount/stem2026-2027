@@ -1,0 +1,985 @@
+### toan-7-1-lesson-2 (Toán 7: Cộng, trừ, nhân, chia số hữu tỉ)
+## Mục tiêu
+- Thực hiện bốn phép tính với số hữu tỉ.
+- Dùng quy tắc dấu ngoặc và tính chất phép tính để tính nhanh.
+
+## Kiến thức cần nhớ
+Khi gặp cả số thập phân và phân số, em hãy chọn một cách viết chung thuận tiện. Chẳng hạn, với $\frac13$ và $0{,}5$, đổi $0{,}5$ thành $\frac12$ sẽ giữ được kết quả chính xác.
+
+- **Cộng và trừ.** Quy đồng rồi cộng hoặc trừ các tử, giữ nguyên mẫu chung. Trừ một số cũng là cộng với số đối của nó.
+- **Nhân.** Nhân tử với tử, mẫu với mẫu. Có thể rút gọn các thừa số chung trước khi nhân.
+- **Chia.** Muốn chia cho một số khác 0, nhân với nghịch đảo của số đó. Với $b,c,d$ khác 0, ta có $\frac ab:\frac cd=\frac ab\cdot\frac dc$.
+
+Phép cộng và phép nhân có tính giao hoán, kết hợp. Khi nhiều tích có chung thừa số, dùng $ax+ay=a(x+y)$ để giảm số phép tính.
+
+Bỏ ngoặc có dấu cộng phía trước thì giữ nguyên dấu các số hạng. Bỏ ngoặc có dấu trừ phía trước thì đổi dấu tất cả số hạng trong ngoặc.
+
+**Bài toán chuyển động và đo đạc.** Trong Vật lí, ta dùng ba đại lượng: quãng đường $s$, vận tốc $v$, thời gian $t$, với $s=v\cdot t$, $v=s:t$, $t=s:v$.
+
+- Các đại lượng thường là số thập phân hoặc phân số, như $0{,}75$ giờ hay $\frac23$ giờ. Em tính bằng các quy tắc đã học ở trên.
+- Đơn vị phải khớp nhau. Vận tốc km/h thì quãng đường tính bằng km, thời gian tính bằng giờ.
+- Trong đo đạc, chia một đoạn dài cho độ dài một mảnh nhỏ cho biết số mảnh cắt được.
+
+## Ví dụ
+**Ví dụ 1.** Tính $0{,}75-(\frac14-\frac23)$.
+
+- Đổi số thập phân và bỏ ngoặc, được $\frac34-\frac14+\frac23$.
+- Hai phân số đầu cho $\frac12$. Kết quả là $\frac36+\frac46=\frac76$.
+
+**Ví dụ 2.** Một bình có $2{,}4$ lít nước. Người ta dùng $\frac38$ lượng nước rồi rót phần còn lại vào các cốc, mỗi cốc $0{,}25$ lít. Rót đầy được bao nhiêu cốc?
+
+- Phần còn lại chiếm $1-\frac38=\frac58$ lượng ban đầu.
+- Lượng nước còn lại là $2{,}4\cdot\frac58=1{,}5$ lít.
+- Số cốc là $1{,}5:0{,}25=\frac32\cdot4=6$.
+
+**Ví dụ 3.** Một xe đạp đi được $12{,}6$ km trong $\frac34$ giờ. Tính vận tốc.
+
+- Vận tốc là $v=12{,}6:\frac34=12{,}6:0{,}75$.
+- Ta có $12{,}6:0{,}75=16{,}8$ km/h. Thử lại, $16{,}8\cdot0{,}75=12{,}6$.
+
+**Ví dụ 4.** Một ô tô chạy với vận tốc 54 km/h trong $\frac23$ giờ. Sau đó một tấm vải dài $7{,}5$ m được cắt thành các mảnh dài $\frac34$ m. Tính quãng đường ô tô đi và số mảnh vải.
+
+- Quãng đường là $54\cdot\frac23=36$ km.
+- Số mảnh vải là $7{,}5:\frac34=\frac{15}{2}\cdot\frac43=10$ mảnh.
+
+## Dễ nhầm
+- Khi chia, chỉ đảo phân số làm số chia.
+- Chỉ rút gọn thừa số chung, tránh gạch bỏ một số hạng trong tổng.
+
+## Tóm tắt
+- Quy đồng trước khi cộng, trừ phân số.
+- Chuyển phép chia thành phép nhân với nghịch đảo.
+- Tìm nhóm thuận tiện hoặc thừa số chung.
+
+CÂU HỎI
+1. $-\frac23+\frac16$ bằng bao nhiêu?
+A. $-\frac12$
+B. $\frac12$
+C. $-\frac56$
+D. $-\frac19$
+2. $\frac35:(-\frac9{10})$ bằng bao nhiêu?
+A. $-\frac{27}{50}$
+B. $\frac23$
+C. $-\frac32$
+D. $-\frac23$
+3. Biểu thức nào bằng $a-(b-c)$?
+A. $a-b-c$
+B. $a-b+c$
+C. $a+b-c$
+D. $a+b+c$
+4. $0{,}7\cdot13+0{,}7\cdot(-3)$ có giá trị nào?
+A. 10
+B. 11,2
+C. 7
+D. 0,7
+5. Một người đi bộ đi 36 km hết $1{,}5$ giờ. Vận tốc trung bình là bao nhiêu?
+A. 54 km/h
+B. 24 km/h
+C. 36 km/h
+D. 27 km/h
+6. Một xe chạy với vận tốc 48 km/h trong $\frac56$ giờ. Quãng đường xe đi được là bao nhiêu?
+A. $57{,}6$ km
+B. 8 km
+C. 40 km
+D. 288 km
+
+### toan-7-1-lesson-3 (Toán 7: Luỹ thừa với số mũ tự nhiên của một số hữu tỉ)
+## Mục tiêu
+- Tính lũy thừa của một số hữu tỉ với số mũ tự nhiên.
+- Chọn đúng quy tắc để thu gọn biểu thức chứa lũy thừa.
+
+## Kiến thức cần nhớ
+Mỗi lần gấp đôi một dải giấy theo chiều dài, chiều dài còn lại bằng một nửa trước đó. Sau ba lần, phần chiều dài còn lại so với ban đầu là $\frac12\cdot\frac12\cdot\frac12=(\frac12)^3$.
+
+Với số hữu tỉ $x$ và số tự nhiên $n>1$, lũy thừa $x^n$ là tích của $n$ thừa số đều bằng $x$. Ta gọi $x$ là cơ số, $n$ là số mũ. Quy ước $x^1=x$ và $x^0=1$ nếu $x\ne0$.
+
+Khi nâng phân số lên lũy thừa, ta nâng cả tử và mẫu lên cùng số mũ. Chẳng hạn $(\frac23)^2=\frac49$.
+
+Với các số mũ tự nhiên và các lũy thừa đã xác định, hãy nhìn phép toán nối chúng.
+
+- Nhân cùng cơ số, $x^m\cdot x^n=x^{m+n}$.
+- Chia cùng cơ số, $x^m:x^n=x^{m-n}$ khi $x\ne0$ và $m\ge n$.
+- Nâng một lũy thừa lên lũy thừa, $(x^m)^n=x^{mn}$.
+
+**Lũy thừa của một tích và của một thương.** Với $y\ne0$ và số mũ tự nhiên $n$:
+
+- $(x\cdot y)^n=x^n\cdot y^n$.
+- $(\frac xy)^n=\frac{x^n}{y^n}$.
+
+Nhờ đó, khi hai lũy thừa cùng số mũ, ta có thể gộp cơ số rồi tính cho gọn.
+
+**Nhận xét dấu.** Cơ số âm với số mũ chẵn cho kết quả dương, với số mũ lẻ cho kết quả âm. Khi so sánh hai lũy thừa, hãy đưa về cùng cơ số hoặc cùng số mũ.
+
+## Ví dụ
+**Ví dụ 1.** Tính $(-\frac23)^3$ và $(-\frac23)^4$.
+
+- Ba thừa số âm cho tích âm, nên $(-\frac23)^3=-\frac8{27}$.
+- Nhân thêm một lần với $-\frac23$ được $\frac{16}{81}$. Số mũ chẵn làm các dấu âm triệt tiêu từng cặp.
+
+**Ví dụ 2.** Một dải giấy dài 96 cm được gấp đôi liên tiếp ba lần như trên. Sau đó mở ra một nếp gấp vừa tạo. Dải giấy đang gấp dài bao nhiêu?
+
+- Sau ba lần gấp, chiều dài là $96\cdot(\frac12)^3=12$ cm.
+- Mở một nếp làm chiều dài gấp đôi, được $12\cdot2=24$ cm. Có thể kiểm tra bằng $96\cdot(\frac12)^2=24$.
+
+**Ví dụ 3.** Tính $(\frac12)^5\cdot2^5$.
+
+- Hai lũy thừa cùng số mũ 5, nên gộp được: $(\frac12\cdot2)^5=1^5=1$.
+
+**Ví dụ 4.** Tính $\frac{2^6\cdot3^6}{6^4}$.
+
+- Tử bằng $(2\cdot3)^6=6^6$.
+- Vậy giá trị là $6^6:6^4=6^{6-4}=6^2=36$.
+
+## Dễ nhầm
+- $(-3)^2=9$ còn $-3^2=-(3^2)=-9$.
+- Quy tắc cộng số mũ áp dụng cho phép nhân cùng cơ số, không áp dụng cho tổng.
+
+## Tóm tắt
+- Số mũ cho biết số thừa số bằng nhau khi số mũ dương.
+- Nhân hoặc chia cùng cơ số thì cộng hoặc trừ số mũ theo điều kiện.
+- Lũy thừa của lũy thừa thì nhân số mũ.
+
+CÂU HỎI
+1. $(-0{,}5)^2$ bằng bao nhiêu?
+A. $-1$
+B. $-0{,}25$
+C. $1$
+D. $0{,}25$
+2. $(\frac35)^7:(\frac35)^3$ bằng lũy thừa nào?
+A. $(\frac35)^{10}$
+B. $(\frac35)^4$
+C. $(\frac35)^{21}$
+D. $(\frac35)^3$
+3. $(2^3)^4$ bằng bao nhiêu?
+A. $2^7$
+B. $2^1$
+C. $2^{12}$
+D. $2^{34}$
+4. $(-\frac79)^0$ bằng bao nhiêu?
+A. 1
+B. 0
+C. $-\frac79$
+D. $-1$
+5. $(-2)^3\cdot(-2)^2$ bằng bao nhiêu?
+A. $32$
+B. $-10$
+C. $-32$
+D. $64$
+6. $\frac{4^5}{2^7}$ bằng bao nhiêu?
+A. 8
+B. 2
+C. 16
+D. 32
+
+### toan-7-1-lesson-4 (Toán 7: Thứ tự thực hiện các phép tính. Quy tắc chuyển vế)
+## Mục tiêu
+- Thực hiện đúng thứ tự các phép tính có số hữu tỉ và lũy thừa.
+- Dùng quy tắc chuyển vế để tìm số chưa biết và thử lại.
+
+## Kiến thức cần nhớ
+Cùng ba số 2, 3, 4 nhưng $2+3\cdot4=14$ còn $(2+3)\cdot4=20$. Dấu ngoặc cho biết phần nào cần được xem như một số.
+
+**Tính giá trị biểu thức.** Nếu có nhiều tầng ngoặc, tính từ trong ra ngoài. Trong mỗi tầng, tính lũy thừa trước, tiếp đến nhân và chia, cuối cùng cộng và trừ. Các phép nhân, chia cùng mức ưu tiên nên thực hiện từ trái sang phải. Phép cộng và trừ cũng vậy.
+
+**Tìm số chưa biết.** Một đẳng thức giống như hai đĩa cân đang thăng bằng. Cộng cùng một số vào cả hai vế thì đẳng thức vẫn đúng. Từ $x+a=b$, trừ $a$ ở cả hai vế được $x=b-a$.
+
+Đó là cơ sở của quy tắc chuyển vế. Khi chuyển một số hạng sang vế kia, ta đổi dấu số hạng đó. Nếu đang có một tích như $3x=12$, ta chia cả hai vế cho 3 để tìm $x$.
+
+**Tìm $x$ qua hai bước.** Với phương trình có dạng $ax+b=c$, ta chuyển $b$ sang vế phải (đổi dấu) rồi chia cả hai vế cho $a$ với $a\ne0$. Cuối cùng, thay $x$ vào đề để kiểm tra.
+
+**Chú ý khi có nhiều phép tính.** Khi gặp số trừ một tích hoặc một thương, hãy tính tích hoặc thương trước, rồi mới trừ.
+
+## Ví dụ
+**Ví dụ 1.** Tính $18:[2+(\frac32-1)^2]$.
+
+- Trong ngoặc tròn, $\frac32-1=\frac12$.
+- Bình phương được $\frac14$, nên trong ngoặc vuông có $2+\frac14=\frac94$.
+- Tính $18:\frac94=18\cdot\frac49=8$.
+
+**Ví dụ 2.** Tìm $x$ biết $\frac56-x=\frac14$.
+
+- Chuyển $-x$ sang phải và $\frac14$ sang trái, được $\frac56-\frac14=x$.
+- Quy đồng, $x=\frac{10}{12}-\frac3{12}=\frac7{12}$.
+- Thử lại, $\frac56-\frac7{12}=\frac3{12}=\frac14$.
+
+**Ví dụ 3.** Tìm $x$ biết $\frac23x-\frac12=\frac16$.
+
+- Chuyển vế: $\frac23x=\frac16+\frac12=\frac46=\frac23$.
+- Chia hai vế cho $\frac23$ được $x=1$.
+- Thử lại, $\frac23-\frac12=\frac16$, đúng.
+
+**Ví dụ 4.** Tính $(-2)^2-3\cdot\frac12:\frac34$.
+
+- Lũy thừa trước: $(-2)^2=4$.
+- Nhân chia từ trái sang phải: $3\cdot\frac12=\frac32$, rồi $\frac32:\frac34=2$.
+- Kết quả là $4-2=2$.
+
+## Dễ nhầm
+- $12:3\cdot2=4\cdot2=8$. Nếu muốn chia cho cả tích, cần viết $12:(3\cdot2)$.
+- Khi chuyển cả cụm trong ngoặc, giữ nguyên ngoặc đến khi xử lí dấu phía trước.
+
+## Tóm tắt
+- Tính ngoặc trong trước.
+- Ưu tiên lũy thừa rồi nhân chia, sau đó cộng trừ.
+- Đổi dấu số hạng chuyển vế và thay kết quả vào đề để kiểm tra.
+
+CÂU HỎI
+1. $5+2^3\cdot3$ bằng bao nhiêu?
+A. 39
+B. 29
+C. 21
+D. 45
+2. $24:6:2$ có giá trị nào?
+A. 8
+B. 12
+C. 2
+D. 4
+3. Nếu $x-\frac35=-\frac15$ thì $x$ bằng bao nhiêu?
+A. $\frac25$
+B. $-\frac45$
+C. $\frac45$
+D. $-\frac25$
+4. Từ $x+(a-b)=c$ suy ra đẳng thức nào luôn đúng?
+A. $x=c+a-b$
+B. $x=c-a-b$
+C. $x=c+a+b$
+D. $x=c-a+b$
+5. Tìm $x$ biết $2x+\frac12=\frac52$.
+A. $2$
+B. $\frac32$
+C. $1$
+D. $\frac12$
+6. $10-2\cdot3^2$ bằng bao nhiêu?
+A. 72
+B. $-8$
+C. 8
+D. $-26$
+
+### toan-7-1-lesson-5 (Toán 7: Làm quen với số thập phân vô hạn tuần hoàn)
+## Mục tiêu
+- Phân biệt số thập phân hữu hạn với số thập phân vô hạn tuần hoàn.
+- Viết gọn phần lặp và làm tròn theo độ chính xác cho trước.
+
+## Kiến thức cần nhớ
+Khi chia tử cho mẫu, em hãy theo dõi số dư. Nếu số dư bằng 0, phép chia kết thúc. Chẳng hạn $\frac38=0{,}375$ là một số thập phân hữu hạn.
+
+Nếu một số dư khác 0 xuất hiện lần thứ hai, từ đó các bước chia sẽ lặp lại. Ta được số thập phân vô hạn tuần hoàn. Nhóm chữ số ngắn nhất lặp mãi theo cùng thứ tự gọi là **chu kì**. Ta đặt chu kì trong ngoặc, ví dụ $0{,}12222\ldots=0{,}1(2)$.
+
+Vì số dư khi chia cho một số nguyên dương chỉ có hữu hạn khả năng nên dạng thập phân của một số hữu tỉ luôn hữu hạn hoặc vô hạn tuần hoàn.
+
+**Làm tròn.** Chọn hàng làm tròn sao cho nửa đơn vị của hàng ấy không vượt quá độ chính xác yêu cầu. Xem chữ số ngay sau hàng giữ lại. Nếu từ 5 trở lên, tăng chữ số hàng giữ lại thêm 1 và nhớ sang trái nếu cần. Nếu dưới 5, giữ nguyên.
+
+**Nhận biết nhanh bằng mẫu số.** Viết phân số về dạng tối giản với mẫu dương.
+
+- Nếu mẫu chỉ có ước nguyên tố là 2 hoặc 5, phân số viết được thành số thập phân hữu hạn. Chẳng hạn $\frac7{20}$ có $20=2^2\cdot5$ nên $\frac7{20}=0{,}35$.
+- Nếu mẫu còn có ước nguyên tố khác 2 và 5, phân số viết thành số thập phân vô hạn tuần hoàn. Chẳng hạn $12=2^2\cdot3$ có thừa số 3 nên $\frac5{12}$ tuần hoàn.
+- Phải rút gọn phân số trước. Ví dụ $\frac6{15}=\frac25$ có mẫu 5 nên là $0{,}4$, dù mẫu ban đầu 15 có thừa số 3.
+
+## Ví dụ
+**Ví dụ 1.** Viết $\frac5{12}$ dưới dạng thập phân.
+
+- Chia 50 cho 12 được 4 dư 2. Hạ tiếp 0, chia 20 cho 12 được 1 dư 8.
+- Chia 80 cho 12 được 6 dư 8. Số dư 8 lặp lại, nên các chữ số tiếp theo đều là 6.
+- Vậy $\frac5{12}=0{,}41(6)$.
+
+**Ví dụ 2.** Làm tròn $3{,}(27)$ với độ chính xác $0{,}005$.
+
+- Nửa đơn vị hàng phần trăm là $0{,}005$, nên giữ hai chữ số sau dấu phẩy.
+- Viết $3{,}272727\ldots$. Chữ số thứ ba là 2, do đó $3{,}(27)\approx3{,}27$.
+
+**Ví dụ 3.** Trong các phân số $\frac{11}{40}$ và $\frac7{15}$, phân số nào là số thập phân hữu hạn? Viết dạng thập phân của chúng.
+
+- $40=2^3\cdot5$ nên $\frac{11}{40}=0{,}275$ hữu hạn.
+- $15=3\cdot5$ có ước 3 nên $\frac7{15}$ tuần hoàn. Chia 70 cho 15 được 4 dư 10, rồi 100 chia 15 được 6 dư 10, số dư lặp lại. Vậy $\frac7{15}=0{,}4(6)$.
+
+## Dễ nhầm
+- $0{,}(03)$ bắt đầu bằng $0{,}0303\ldots$, khác $0{,}(3)$.
+- Màn hình máy tính có giới hạn chữ số. Hãy xét số dư để kết luận phép chia có kết thúc hay không.
+
+## Tóm tắt
+- Số dư 0 báo hiệu phép chia hết.
+- Số dư lặp lại giúp tìm chu kì.
+- Dùng dấu gần bằng cho kết quả làm tròn có thay đổi giá trị.
+
+CÂU HỎI
+1. Phân số nào có dạng thập phân hữu hạn?
+A. $\frac13$
+B. $\frac29$
+C. $\frac7{20}$
+D. $\frac16$
+2. Chu kì của $2{,}4(15)$ là gì?
+A. 15
+B. 4
+C. 415
+D. 5
+3. Chữ số thứ năm sau dấu phẩy của $0{,}(37)$ là gì?
+A. 0
+B. 7
+C. 5
+D. 3
+4. Làm tròn $1{,}2(6)$ đến hàng phần mười được gì?
+A. $1{,}2$
+B. $1{,}3$
+C. $1{,}26$
+D. $1{,}27$
+5. Phân số nào viết được dưới dạng số thập phân hữu hạn?
+A. $\frac7{30}$
+B. $\frac5{14}$
+C. $\frac9{25}$
+D. $\frac4{15}$
+6. Làm tròn $0{,}(7)$ đến hàng phần trăm được kết quả nào?
+A. $0{,}77$
+B. $0{,}78$
+C. $0{,}8$
+D. $0{,}7$
+
+### toan-7-1-lesson-6 (Toán 7: Số vô tỉ. Căn bậc hai số học)
+## Mục tiêu
+- Nhận biết số vô tỉ qua dạng thập phân.
+- Tìm căn bậc hai số học và kiểm tra bằng phép bình phương.
+- Dùng máy tính để tìm giá trị gần đúng.
+
+## Kiến thức cần nhớ
+Đường chéo của một hình vuông cạnh 1 dài bao nhiêu? Hãy tưởng tượng ghép bốn nửa hình vuông đơn vị, mỗi nửa cắt theo đường chéo, quanh một điểm sao cho bốn góc vuông gặp nhau. Đường bao là hình vuông có diện tích $4\cdot\frac12=2$. Mỗi cạnh của hình mới chính là một đường chéo ban đầu.
+
+Để tìm độ dài ấy, ta cần số dương có bình phương bằng 2. Số đó kí hiệu là $\sqrt2$. Dạng thập phân của nó kéo dài vô hạn và không tuần hoàn. Những số có dạng thập phân như vậy gọi là **số vô tỉ**, kí hiệu tập hợp là $\mathbb I$. Không thể viết chúng thành phân số có tử và mẫu nguyên, mẫu khác 0.
+
+Với $a\ge0$, **căn bậc hai số học** của $a$ là số $x$ không âm thỏa mãn $x^2=a$. Ta viết $x=\sqrt a$. Đặc biệt, $\sqrt0=0$. Có dấu căn chưa đủ để kết luận một số là vô tỉ, chẳng hạn $\sqrt{16}=4$.
+
+**Dùng máy tính cầm tay (ví dụ Casio fx-570VN).** Các bước tính căn bậc hai số học:
+
+- Nhấn phím căn bậc hai $\sqrt{\ }$. Trên nhiều máy, phím này ghi bằng chữ nhỏ phía trên phím $x^2$ nên cần nhấn SHIFT trước. Em xem kí hiệu in trên máy mình.
+- Nhập số dưới dấu căn, ví dụ 30, rồi nhấn dấu $=$.
+- Nếu máy hiện kết quả dạng căn hoặc phân số, nhấn phím S⇔D để đổi sang số thập phân.
+
+**Cách đọc kết quả.** Với số vô tỉ, màn hình chỉ hiện một số chữ số đầu của số thập phân vô hạn, nên đó là giá trị gần đúng. Em làm tròn theo yêu cầu, rồi kiểm tra bằng cách bình phương kết quả đã làm tròn xem có gần số ban đầu không.
+
+## Ví dụ
+**Ví dụ 1.** Tìm $\sqrt{0{,}81}$.
+
+- Ta có $0{,}81=\frac{81}{100}=(\frac9{10})^2$.
+- Vì $\frac9{10}>0$, kết quả là $0{,}9$. Số $-0{,}9$ cũng có bình phương bằng $0{,}81$ nhưng không thỏa mãn điều kiện không âm.
+
+**Ví dụ 2.** Một tấm bìa hình vuông có diện tích 30 cm². Tính cạnh đến hàng phần trăm của xentimét.
+
+- Gọi số đo cạnh theo xentimét là $x$. Vì $x^2=30$ và $x>0$, ta có $x=\sqrt{30}$.
+- Nhập $\sqrt{30}$ trên máy tính, được $5{,}477225\ldots$. Cạnh dài khoảng $5{,}48$ cm.
+- Kiểm tra nhanh bằng $25<30<36$, nên cạnh phải nằm giữa 5 cm và 6 cm.
+
+**Ví dụ 3.** Tính $\sqrt{20}$ đến hàng phần trăm.
+
+- Nhập $\sqrt{20}$ và nhấn $=$. Máy hiện $2\sqrt5$, nhấn S⇔D được $4{,}472135955$.
+- Chữ số hàng phần nghìn là 2, nhỏ hơn 5, nên $\sqrt{20}\approx4{,}47$.
+- Kiểm tra: $4{,}47^2=19{,}9809$, gần 20.
+
+## Dễ nhầm
+- Số thập phân vô hạn có chu kì vẫn là số hữu tỉ.
+- Không tách căn của một tổng thành tổng hai căn. Chẳng hạn $\sqrt{9+16}=5$ còn $3+4=7$.
+
+## Tóm tắt
+- Số vô tỉ có phần thập phân vô hạn không tuần hoàn.
+- Căn bậc hai số học luôn không âm.
+- Dùng bình phương để kiểm tra và làm tròn ở bước cuối.
+
+CÂU HỎI
+1. Số nào vô tỉ?
+A. $\sqrt2$
+B. $\sqrt9$
+C. $0{,}(12)$
+D. $\frac17$
+2. $\sqrt{49}$ bằng bao nhiêu?
+A. $-7$
+B. 24,5
+C. 7
+D. 14
+3. $\sqrt{13}$ nằm giữa hai số nguyên liên tiếp nào?
+A. 1 và 2
+B. 3 và 4
+C. 4 và 5
+D. 6 và 7
+4. Hình vuông diện tích 2,25 m² có cạnh dài bao nhiêu?
+A. 1,125 m
+B. 4,5 m
+C. 2 m
+D. 1,5 m
+5. Máy tính hiện $\sqrt{56}=7{,}483314774$. Làm tròn đến hàng phần mười được kết quả nào?
+A. $7{,}4$
+B. $7{,}5$
+C. $7{,}48$
+D. $8$
+6. Hình vuông diện tích 50 cm² có cạnh nằm giữa hai số nguyên liên tiếp nào?
+A. 6 và 7
+B. 7 và 8
+C. 8 và 9
+D. 24 và 25
+
+### toan-7-1-lesson-7 (Toán 7: Tập hợp các số thực)
+## Mục tiêu
+- Phân loại số thực thành số hữu tỉ hoặc số vô tỉ.
+- So sánh hai số thực và xác định số đối, giá trị tuyệt đối.
+
+## Kiến thức cần nhớ
+Trên trục số, giữa 1 và 2 có điểm biểu diễn $\frac32$ và cả điểm biểu diễn $\sqrt2$. Số thứ nhất là hữu tỉ, số thứ hai là vô tỉ. Cả hai đều là **số thực**.
+
+Tập hợp số thực kí hiệu là $\mathbb R$, gồm tất cả số hữu tỉ và số vô tỉ. Mỗi số thực ứng với một điểm trên trục số và mỗi điểm trên trục số biểu diễn đúng một số thực.
+
+Để so sánh hai số thực dương có dạng thập phân, so sánh phần nguyên trước. Nếu bằng nhau, nhìn lần lượt các chữ số sau dấu phẩy đến vị trí đầu tiên khác nhau. Với hai số âm, số có điểm biểu diễn xa gốc hơn thì nhỏ hơn.
+
+Số đối của $x$ là $-x$. **Giá trị tuyệt đối** của $x$, kí hiệu $|x|$, là khoảng cách từ điểm biểu diễn $x$ đến gốc 0. Vì khoảng cách không âm nên $|x|=x$ nếu $x\ge0$ và $|x|=-x$ nếu $x<0$. Hai số đối nhau có cùng giá trị tuyệt đối.
+
+**Biểu diễn $\sqrt2$ và $\sqrt5$ trên trục số bằng compa.**
+
+- Với $\sqrt2$: vẽ trục số có gốc $O$, điểm 1 là $A$. Dựng hình vuông $OABC$ cạnh $OA=1$. Đường chéo $OB$ có $OB^2=2$ (hình vuông dựng trên $OB$ có diện tích gấp đôi), nên $OB=\sqrt2$. Đặt đầu nhọn compa tại $O$, mở đến $B$, quay cung cắt tia dương của trục tại $M$. Điểm $M$ biểu diễn $\sqrt2$.
+- Với $\sqrt5$: lấy điểm $D$ biểu diễn 2. Tại $D$ dựng đoạn $DE$ vuông góc với trục, $DE=1$. Đường chéo của hình chữ nhật $1\times2$ này là $OE$, có $OE^2=1^2+2^2=5$. Quay compa tâm $O$ bán kính $OE$ cắt trục tại $N$, điểm $N$ biểu diễn $\sqrt5$.
+- Điểm biểu diễn $-\sqrt2$ đối xứng với $M$ qua $O$.
+
+## Ví dụ
+**Ví dụ 1.** Sắp xếp $-\sqrt2$, $-1{,}42$ và 0 theo thứ tự tăng dần.
+
+- Ta có $\sqrt2=1{,}4142\ldots<1{,}4200\ldots$ vì ở hàng phần trăm, $1<2$.
+- Đổi sang hai số đối thì thứ tự đảo lại. Vậy $-1{,}42<-\sqrt2<0$.
+
+**Ví dụ 2.** Hai điểm trên đường thẳng cách mốc 0 đúng $2{,}5$ đơn vị. Tìm các số mà chúng biểu diễn.
+
+- Gọi số cần tìm là $x$. Điều kiện khoảng cách cho $|x|=2{,}5$.
+- Bên trái mốc 0 có $-2{,}5$, bên phải có $2{,}5$. Cả hai đều thỏa mãn.
+
+**Ví dụ 3.** Điểm $M$ biểu diễn $\sqrt2$ nằm ở đâu so với 1,4 và 1,5?
+
+- Ta có $1{,}4^2=1{,}96<2$ và $1{,}5^2=2{,}25>2$.
+- Vậy $1{,}4<\sqrt2<1{,}5$, điểm $M$ nằm giữa điểm 1,4 và điểm 1,5.
+- Cách làm này cũng dùng cho $\sqrt5$: vì $2{,}2^2=4{,}84<5<5{,}29=2{,}3^2$ nên $2{,}2<\sqrt5<2{,}3$.
+
+## Dễ nhầm
+- Dấu trừ trước một số chưa biết không đảm bảo kết quả âm. Nếu $x=-4$ thì $-x=4$.
+- $|0|=0$, vì vậy giá trị tuyệt đối có thể bằng 0.
+
+## Tóm tắt
+- Số hữu tỉ và số vô tỉ hợp thành tập hợp số thực.
+- Trên trục số, điểm bên phải biểu diễn số lớn hơn.
+- Giá trị tuyệt đối đo khoảng cách đến gốc.
+
+CÂU HỎI
+1. Số nào thuộc $\mathbb R$ nhưng không thuộc $\mathbb Q$?
+A. $-3$
+B. $\sqrt2$
+C. $\sqrt4$
+D. $0{,}5$
+2. $|-\frac57|$ bằng bao nhiêu?
+A. $-\frac57$
+B. $\frac75$
+C. $-\frac75$
+D. $\frac57$
+3. Số nào nhỏ nhất?
+A. $-2{,}09$
+B. $-2{,}1$
+C. $-2{,}19$
+D. $-2$
+4. Có bao nhiêu số thực $x$ thỏa mãn $|x|=0$?
+A. 1
+B. 2
+C. 0
+D. Vô số
+5. Để biểu diễn $\sqrt2$ trên trục số, ta dùng đường chéo của hình vuông có cạnh bằng bao nhiêu?
+A. 1
+B. 2
+C. $\sqrt2$
+D. $\frac12$
+6. $\sqrt5$ nằm giữa hai số nào sau đây?
+A. $2{,}1$ và $2{,}2$
+B. $2{,}2$ và $2{,}3$
+C. $2{,}3$ và $2{,}4$
+D. $2{,}4$ và $2{,}5$
+
+### toan-7-1-lesson-8 (Toán 7: Góc ở vị trí đặc biệt. Tia phân giác của một góc)
+## Mục tiêu
+- Nhận biết hai góc kề bù và hai góc đối đỉnh.
+- Vẽ tia phân giác của một góc và tính số đo góc thành phần.
+
+## Kiến thức cần nhớ
+Khi hai đường thẳng cắt nhau, bốn góc xuất hiện quanh giao điểm. Chọn một góc rồi nhìn xem góc nào ở sát cạnh nó và góc nào ở phía đối diện.
+
+**Hai góc kề bù** có một cạnh chung, hai cạnh còn lại là hai tia đối nhau. Hai góc này ghép lại thành góc bẹt nên tổng số đo bằng $180^\circ$.
+
+**Hai góc đối đỉnh** có mỗi cạnh của góc này là tia đối của một cạnh góc kia. Chúng bằng nhau vì cùng kề bù với một góc thứ ba.
+
+**Tia phân giác** có gốc tại đỉnh, nằm giữa hai cạnh của góc và chia góc đó thành hai góc bằng nhau. Để vẽ, đo góc ban đầu rồi chia đôi số đo. Đặt tâm thước đo góc tại đỉnh, cho vạch 0 trùng một cạnh. Đánh dấu vị trí ứng với nửa số đo ở phía trong góc và kẻ tia từ đỉnh qua dấu đó.
+
+**Cách tìm số đo bằng cách đặt ẩn.** Khi đề cho quan hệ giữa các góc, gọi một góc là $x$ rồi viết các góc còn lại theo $x$.
+
+- Hai góc kề bù, góc này gấp $k$ lần góc kia: góc nhỏ là $x$, góc lớn là $kx$, và $x+kx=180^\circ$.
+- Hai đường thẳng cắt nhau tạo ra hai cặp góc đối đỉnh và bốn cặp góc kề bù. Chỉ cần biết một góc là tính được cả bốn.
+- Nếu biết tổng của hai góc đối đỉnh, chia đôi để có từng góc.
+
+## Ví dụ
+**Ví dụ 1.** Hai đường thẳng $xx'$ và $yy'$ cắt nhau tại $O$. Biết $\widehat{xOy}=68^\circ$. Tính ba góc còn lại.
+
+- Góc đối đỉnh là $\widehat{x'Oy'}=68^\circ$.
+- Góc kề bù $\widehat{yOx'}=180^\circ-68^\circ=112^\circ$.
+- Góc đối đỉnh với góc vừa tính là $\widehat{xOy'}=112^\circ$.
+
+**Ví dụ 2.** Cho góc $AOB$ bằng $106^\circ$. Tia $OM$ là phân giác của góc ấy. Tia $OC$ đối với $OA$. Tính góc $MOC$.
+
+- Vì $OM$ là tia phân giác nên $\widehat{AOM}=106^\circ:2=53^\circ$.
+- Hai góc $AOM$ và $MOC$ kề bù nên $\widehat{MOC}=180^\circ-53^\circ=127^\circ$.
+
+**Ví dụ 3.** Hai góc kề bù, góc này gấp 4 lần góc kia. Tính mỗi góc.
+
+- Gọi góc nhỏ là $x$, góc lớn là $4x$. Ta có $x+4x=180^\circ$, nên $5x=180^\circ$ và $x=36^\circ$.
+- Góc lớn là $4\cdot36^\circ=144^\circ$. Thử lại, $36^\circ+144^\circ=180^\circ$.
+
+**Ví dụ 4.** Hai đường thẳng cắt nhau tạo ra hai góc đối đỉnh có tổng bằng $140^\circ$. Tính bốn góc.
+
+- Hai góc đối đỉnh bằng nhau nên mỗi góc bằng $140^\circ:2=70^\circ$.
+- Mỗi góc kề bù với chúng bằng $180^\circ-70^\circ=110^\circ$.
+- Bốn góc là $70^\circ$, $110^\circ$, $70^\circ$, $110^\circ$.
+
+## Dễ nhầm
+- Hai góc có tổng bằng $180^\circ$ có thể ở hai đỉnh khác nhau. Hãy kiểm tra cạnh chung và hai tia đối.
+- Hai góc bằng nhau chưa chắc đối đỉnh.
+
+## Tóm tắt
+- Hai góc kề bù có tổng bằng $180^\circ$.
+- Hai góc đối đỉnh bằng nhau.
+- Tia phân giác chia đôi góc ban đầu.
+
+CÂU HỎI
+1. Góc kề bù với góc $74^\circ$ bằng bao nhiêu?
+A. $16^\circ$
+B. $74^\circ$
+C. $106^\circ$
+D. $116^\circ$
+2. Góc đối đỉnh với góc $125^\circ$ có số đo nào?
+A. $125^\circ$
+B. $55^\circ$
+C. $65^\circ$
+D. $90^\circ$
+3. Phân giác của góc vuông tạo với mỗi cạnh góc bao nhiêu độ?
+A. $30^\circ$
+B. $60^\circ$
+C. $90^\circ$
+D. $45^\circ$
+4. Tia $Ot$ là phân giác góc $xOy$, biết $\widehat{xOt}=37^\circ$. Góc $xOy$ bằng bao nhiêu?
+A. $37^\circ$
+B. $74^\circ$
+C. $143^\circ$
+D. $18{,}5^\circ$
+5. Hai góc kề bù, góc này gấp 3 lần góc kia. Góc nhỏ bằng bao nhiêu?
+A. $30^\circ$
+B. $45^\circ$
+C. $60^\circ$
+D. $90^\circ$
+6. Hai đường thẳng cắt nhau, hai góc đối đỉnh có tổng $100^\circ$. Mỗi góc kề bù với chúng bằng bao nhiêu?
+A. $50^\circ$
+B. $80^\circ$
+C. $100^\circ$
+D. $130^\circ$
+
+### toan-7-1-lesson-12 (Toán 7: Tổng các góc trong một tam giác)
+## Mục tiêu
+- Giải thích vì sao tổng ba góc trong một tam giác bằng $180^\circ$.
+- Tính góc còn thiếu và nhận dạng tam giác theo góc.
+
+## Kiến thức cần nhớ
+Cắt ba góc của một tam giác giấy, rồi ghép các đỉnh vào cùng một điểm sao cho các góc nằm sát nhau. Em sẽ thấy hai cạnh ngoài cùng gần như tạo thành một đường thẳng. Có thể giải thích kết quả này bằng tính chất hai đường song song.
+
+Xét tam giác $ABC$. Qua $B$ vẽ đường thẳng song song với $AC$ như hình minh họa.
+
+- Khi $AB$ là đường cắt, góc 1 bằng góc $A$ vì chúng so le trong.
+- Khi $BC$ là đường cắt, góc 2 bằng góc $C$ cũng vì chúng so le trong.
+- Góc 1, góc $ABC$ và góc 2 ghép thành góc bẹt. Thay các góc bằng nhau, ta có $\widehat A+\widehat B+\widehat C=180^\circ$.
+
+Tam giác có ba góc nhọn gọi là tam giác nhọn. Nếu có một góc vuông, đó là tam giác vuông. Nếu có một góc tù, đó là tam giác tù. Trong tam giác vuông, hai góc nhọn có tổng $90^\circ$.
+
+**Góc ngoài của tam giác.** Kéo dài cạnh $BC$ về phía $C$, ta có góc ngoài tại đỉnh $C$ là góc kề bù với góc $\widehat{ACB}$.
+
+- Góc ngoài bằng $180^\circ-\widehat C$.
+- Vì $\widehat A+\widehat B+\widehat C=180^\circ$ nên $180^\circ-\widehat C=\widehat A+\widehat B$. Vậy góc ngoài bằng tổng hai góc trong không kề với nó.
+
+## Ví dụ
+**Ví dụ 1.** Tam giác $MNP$ có $\widehat M=35^\circ$ và $\widehat N=48^\circ$. Tam giác thuộc loại nào?
+
+- Tổng hai góc đã biết là $35^\circ+48^\circ=83^\circ$.
+- Góc $P$ bằng $180^\circ-83^\circ=97^\circ$. Vì $97^\circ>90^\circ$, đây là tam giác tù.
+
+**Ví dụ 2.** Trong một tam giác vuông, góc nhọn lớn gấp đôi góc nhọn nhỏ. Tìm hai góc đó.
+
+- Gọi số đo góc nhỏ là $x$, góc lớn là $2x$.
+- Ta có $x+2x=90^\circ$, suy ra $x=30^\circ$. Góc còn lại bằng $60^\circ$.
+- Kiểm tra, $30^\circ+60^\circ+90^\circ=180^\circ$.
+
+**Ví dụ 3.** Tam giác $ABC$ có $\widehat A=50^\circ$, $\widehat B=60^\circ$. Tính góc ngoài tại $C$.
+
+- Cách 1: $\widehat C=180^\circ-110^\circ=70^\circ$, góc ngoài là $180^\circ-70^\circ=110^\circ$.
+- Cách 2: góc ngoài bằng $50^\circ+60^\circ=110^\circ$. Hai cách cho cùng kết quả.
+
+**Ví dụ 4.** Ba góc của một tam giác tỉ lệ với 2, 3, 4. Tính ba góc.
+
+- Gọi ba góc là $2k$, $3k$, $4k$. Ta có $9k=180^\circ$ nên $k=20^\circ$.
+- Ba góc là $40^\circ$, $60^\circ$, $80^\circ$. Cả ba nhỏ hơn $90^\circ$ nên đây là tam giác nhọn.
+
+## Dễ nhầm
+- Hai góc nhọn chưa đủ để kết luận tam giác nhọn. Cần kiểm tra cả góc thứ ba.
+- Hai góc có tổng bằng $180^\circ$ không thể là hai góc trong cùng một tam giác vì góc còn lại phải dương.
+
+## Tóm tắt
+- Tổng ba góc trong tam giác bằng $180^\circ$.
+- Trừ tổng hai góc đã biết để tìm góc còn lại.
+- Tam giác có nhiều nhất một góc vuông hoặc tù.
+
+CÂU HỎI
+1. Hai góc của tam giác bằng $58^\circ$ và $62^\circ$. Góc thứ ba bằng bao nhiêu?
+A. $60^\circ$
+B. $70^\circ$
+C. $120^\circ$
+D. $80^\circ$
+2. Tam giác vuông có một góc nhọn $27^\circ$. Góc nhọn kia bằng bao nhiêu?
+A. $153^\circ$
+B. $73^\circ$
+C. $63^\circ$
+D. $53^\circ$
+3. Bộ nào có thể là ba góc của một tam giác?
+A. $40^\circ,50^\circ,80^\circ$
+B. $30^\circ,50^\circ,100^\circ$
+C. $90^\circ,90^\circ,10^\circ$
+D. $60^\circ,60^\circ,70^\circ$
+4. Tam giác có ba góc bằng nhau thì mỗi góc bằng bao nhiêu?
+A. $30^\circ$
+B. $45^\circ$
+C. $90^\circ$
+D. $60^\circ$
+5. Tam giác $ABC$ có $\widehat A=45^\circ$, $\widehat B=70^\circ$. Góc ngoài tại đỉnh $C$ bằng bao nhiêu?
+A. $65^\circ$
+B. $115^\circ$
+C. $25^\circ$
+D. $135^\circ$
+6. Ba góc của một tam giác tỉ lệ với 1, 2, 3. Tam giác đó thuộc loại nào?
+A. Tam giác nhọn
+B. Tam giác tù
+C. Tam giác vuông
+D. Không tồn tại
+
+### toan-7-1-lesson-13 (Toán 7: Hai tam giác bằng nhau. Trường hợp bằng nhau thứ nhất của tam giác)
+## Mục tiêu
+- Viết đúng thứ tự đỉnh của hai tam giác bằng nhau.
+- Dùng ba cặp cạnh bằng nhau để chứng minh hai tam giác bằng nhau và suy ra các góc tương ứng bằng nhau.
+
+## Kiến thức cần nhớ
+Hai mảnh bìa hình tam giác có thể chồng khít lên nhau sau khi dịch chuyển, xoay hoặc lật thì biểu diễn hai tam giác bằng nhau. Chúng có các cạnh tương ứng bằng nhau và các góc tương ứng bằng nhau.
+
+Trong kí hiệu $\triangle ABC=\triangle DEF$, các chữ cùng vị trí chỉ đỉnh tương ứng. Ta ghép $A$ với $D$, $B$ với $E$, $C$ với $F$. Vì vậy cạnh $AC$ ứng với $DF$, còn góc $ABC$ ứng với góc $DEF$.
+
+**Trường hợp cạnh – cạnh – cạnh (c.c.c).** Nếu ba cạnh của tam giác này lần lượt bằng ba cạnh của tam giác kia thì hai tam giác đó bằng nhau. Em có thể dùng ngay ba cặp cạnh để suy ra sự bằng nhau của các góc mà không cần đo góc.
+
+**Vì sao các trường hợp bằng nhau đúng?**
+
+- c.c.c: vẽ $BC=6$ cm. Quay compa tâm $B$ bán kính 4 cm và tâm $C$ bán kính 5 cm, hai cung cắt nhau tại $A$. Hình vẽ chỉ có thể là $A$ hoặc điểm đối xứng với $A$ qua $BC$. Lật tam giác thứ hai thì hai tam giác chồng khít, nên ba cạnh bằng nhau đủ để hai tam giác bằng nhau.
+- c.g.c và g.c.g: đặt tam giác này lên tam giác kia sao cho cạnh bằng nhau trùng nhau. Khi đó góc và cạnh còn lại bị cố định, nên hai tam giác chồng khít.
+
+**Phản ví dụ.** Hai cạnh và một góc không xen giữa thì chưa đủ. Chẳng hạn vẽ tia $Ax$ tạo với $AB$ góc $30^\circ$, $AB=6$ cm. Cung tròn tâm $B$ bán kính $BC=4$ cm cắt tia $Ax$ tại hai điểm $C_1,C_2$ (khoảng 2,5 cm và 7,8 cm kể từ $A$). Hai tam giác $ABC_1$ và $ABC_2$ đều có $AB=6$, $BC=4$, $\widehat A=30^\circ$ nhưng không bằng nhau.
+
+## Ví dụ
+**Ví dụ 1.** Cho $AB=4$, $BC=6$, $CA=7$ và $MN=6$, $NP=7$, $PM=4$, cùng đơn vị. Viết đẳng thức hai tam giác.
+
+- Cạnh $AB$ ứng với $PM$, cạnh $BC$ ứng với $MN$. Đỉnh chung $B$ ứng với đỉnh chung $M$.
+- Do đó $A$ ứng với $P$ và $C$ ứng với $N$. Kiểm tra $CA=NP=7$.
+- Vậy $\triangle ABC=\triangle PMN$ theo c.c.c.
+
+**Ví dụ 2.** Hai điểm $M,N$ nằm khác phía đối với đường thẳng $AB$, có $AM=AN$ và $BM=BN$. Chứng minh $\widehat{MAB}=\widehat{NAB}$.
+
+- Xét $\triangle MAB$ và $\triangle NAB$. Ngoài hai cặp cạnh đã cho, hai tam giác có $AB$ chung.
+- Suy ra $\triangle MAB=\triangle NAB$ theo c.c.c. Hai góc tương ứng tại $A$ bằng nhau, đúng như cần chứng minh.
+
+**Ví dụ 3.** Đo khoảng cách $AB$ giữa hai điểm hai bên ao khi không đi thẳng được.
+
+- Chọn điểm $O$ mà từ đó nhìn thấy cả $A$ và $B$. Kéo dài $AO$ đến $A'$ sao cho $OA'=OA$. Kéo dài $BO$ đến $B'$ sao cho $OB'=OB$.
+- Hai tam giác $OAB$ và $OA'B'$ có $OA=OA'$, $OB=OB'$ và $\widehat{AOB}=\widehat{A'OB'}$ vì đối đỉnh.
+- Theo c.g.c, hai tam giác bằng nhau, suy ra $A'B'=AB$. Đo $A'B'$ trên mặt đất là biết khoảng cách $AB$.
+
+## Dễ nhầm
+- Cạnh chung cung cấp một cặp bằng nhau, đừng bỏ sót.
+- Hai tam giác có cùng chu vi chưa chắc bằng nhau. Các bộ cạnh 3, 4, 5 và 4, 4, 4 đều cho chu vi 12.
+
+## Tóm tắt
+- Ghép các đỉnh theo thứ tự tương ứng.
+- Tìm đủ ba cặp cạnh bằng nhau để dùng c.c.c.
+- Từ hai tam giác bằng nhau suy ra các góc tương ứng bằng nhau.
+
+CÂU HỎI
+1. Nếu $\triangle ABC=\triangle XYZ$ thì $BC$ tương ứng với cạnh nào?
+A. $XY$
+B. $XZ$
+C. $YZ$
+D. $AB$
+2. Theo trường hợp c.c.c, cần bao nhiêu cặp cạnh tương ứng bằng nhau?
+A. 1
+B. 3
+C. 2
+D. 6
+3. Nếu $\triangle MNP=\triangle QRS$ và $\widehat N=53^\circ$ thì góc nào chắc chắn bằng $53^\circ$?
+A. Góc $R$
+B. Góc $Q$
+C. Góc $S$
+D. Góc $M$
+4. Cho $AB=AD$, $CB=CD$. Cặp tam giác $ABC$ và $ADC$ còn có cạnh chung nào?
+A. $BD$
+B. $AB$
+C. $CD$
+D. $AC$
+5. Bộ điều kiện nào dưới đây không đủ để kết luận hai tam giác bằng nhau?
+A. Ba cặp cạnh bằng nhau
+B. Hai cặp cạnh và góc xen giữa bằng nhau
+C. Hai cặp cạnh và một góc không xen giữa bằng nhau
+D. Một cặp cạnh và hai góc kề bằng nhau
+6. Trong bài đo khoảng cách qua ao, hai tam giác $OAB$ và $OA'B'$ bằng nhau theo trường hợp nào?
+A. c.c.c
+B. c.g.c
+C. g.c.g
+D. Cạnh huyền – cạnh góc vuông
+
+### toan-7-1-lesson-14 (Toán 7: Trường hợp bằng nhau thứ hai và thứ ba của tam giác)
+## Mục tiêu
+- Phân biệt góc xen giữa hai cạnh với hai góc kề một cạnh.
+- Chứng minh hai tam giác bằng nhau theo hai trường hợp c.g.c và g.c.g.
+
+## Kiến thức cần nhớ
+Hãy tưởng tượng hai thanh gỗ có độ dài cố định được ghép ở một đầu bằng bản lề. Nếu thay đổi độ mở của bản lề, khoảng cách giữa hai đầu tự do cũng thay đổi. Vì vậy, khi biết hai cạnh, góc ở nơi chúng gặp nhau là dữ kiện quan trọng.
+
+**Cạnh – góc – cạnh (c.g.c).** Nếu hai cạnh và góc xen giữa của tam giác này lần lượt bằng hai cạnh và góc xen giữa của tam giác kia thì hai tam giác bằng nhau. Với $AB$ và $AC$, góc xen giữa phải có đỉnh $A$.
+
+**Góc – cạnh – góc (g.c.g).** Nếu một cạnh và hai góc kề cạnh ấy của tam giác này lần lượt bằng một cạnh và hai góc kề cạnh ấy của tam giác kia thì hai tam giác bằng nhau. Với cạnh $BC$, hai góc cần xét là góc $B$ và góc $C$.
+
+**Hoạt động: đo khoảng cách qua ao bằng g.c.g.** Cần đo khoảng cách $AB$, trong đó $B$ ở bờ bên kia ao.
+
+- Tại $A$, dùng ê ke dựng đoạn $AC$ vuông góc với $AB$ trên mặt đất. Cắm cọc $O$ là trung điểm của $AC$.
+- Tại $C$, dựng $CD$ vuông góc với $AC$ ở phía đối diện $B$. Di chuyển $D$ dọc theo đường này đến khi $B$, $O$, $D$ thẳng hàng.
+- Hai tam giác $OAB$ và $OCD$ có $\widehat A=\widehat C=90^\circ$, $OA=OC$ và $\widehat{AOB}=\widehat{COD}$ (đối đỉnh). Theo g.c.g, chúng bằng nhau nên $AB=CD$.
+
+## Ví dụ
+**Ví dụ 1.** Cho $AB=DE=5$ cm, $AC=DF=7$ cm và $\widehat{BAC}=\widehat{EDF}=50^\circ$. Chứng minh $BC=EF$.
+
+- Hai cạnh đã biết gặp nhau ở $A$ và $D$. Hai góc $50^\circ$ chính là hai góc xen giữa.
+- Theo c.g.c, $\triangle ABC=\triangle DEF$. Suy ra $BC=EF$ vì chúng là hai cạnh tương ứng.
+
+**Ví dụ 2.** Hai điểm $P,Q$ ở hai phía đường thẳng $MN$. Biết $\widehat{PMN}=\widehat{QMN}$ và $\widehat{PNM}=\widehat{QNM}$. So sánh $MP$ và $MQ$.
+
+- Trong hai tam giác $MPN$ và $MQN$, hai cặp góc bằng nhau nằm ở hai đầu cạnh chung $MN$.
+- Theo g.c.g, $\triangle MPN=\triangle MQN$. Do đó $MP=MQ$.
+
+**Ví dụ 3.** Trong hoạt động trên, em đo được $AC=40$ m và $CD=18$ m. Tính $OA$ và $AB$.
+
+- $O$ là trung điểm của $AC$ nên $OA=40:2=20$ m.
+- Hai tam giác $OAB$ và $OCD$ bằng nhau theo g.c.g, nên cạnh tương ứng $AB=CD=18$ m.
+
+## Dễ nhầm
+- Biết $AB,AC$ và góc $B$ chưa đủ để áp dụng c.g.c.
+- Ba cặp góc bằng nhau vẫn cho phép hai hình có kích thước khác nhau.
+
+## Tóm tắt
+- Với c.g.c, tìm đỉnh chung của hai cạnh.
+- Với g.c.g, xác định cạnh nối hai đỉnh đã biết góc.
+- Ghi đúng thứ tự đỉnh trước khi suy ra cạnh hoặc góc bằng nhau.
+
+CÂU HỎI
+1. Góc xen giữa $MN$ và $NP$ là góc nào?
+A. $\widehat{NMP}$
+B. $\widehat{MNP}$
+C. $\widehat{MPN}$
+D. Góc ngoài tại $N$ kề bù với góc trong
+2. Hai góc kề cạnh $AC$ trong tam giác $ABC$ ở hai đỉnh nào?
+A. $A,B$
+B. $B,C$
+C. Chỉ ở đỉnh $B$
+D. $A,C$
+3. Đã có $AB=DE$ và $BC=EF$. Để dùng c.g.c, cần thêm điều gì?
+A. $\widehat B=\widehat E$
+B. $\widehat A=\widehat D$
+C. $\widehat C=\widehat F$
+D. $AB=BC$
+4. Biết $\widehat A=\widehat D$, $AC=DF$, $\widehat C=\widehat F$. Trường hợp nào áp dụng trực tiếp?
+A. c.c.c
+B. c.g.c
+C. g.c.g
+D. Cạnh huyền – cạnh góc vuông
+5. Trong hoạt động đo qua ao, vì sao $\widehat{AOB}=\widehat{COD}$?
+A. Hai góc đối đỉnh
+B. Hai góc so le trong
+C. Hai góc kề bù
+D. Cả hai cùng bằng $90^\circ$
+6. Biết $CD=18$ m trong hoạt động đo qua ao. Khoảng cách $AB$ bằng bao nhiêu?
+A. 9 m
+B. 18 m
+C. 36 m
+D. 27 m
+
+### toan-7-1-lesson-16 (Toán 7: Tam giác cân. Đường trung trực của đoạn thẳng)
+## Mục tiêu
+- Nhận biết tam giác cân qua cạnh hoặc góc.
+- Vẽ đường trung trực của đoạn thẳng và vận dụng tính chất cách đều hai đầu mút.
+
+## Kiến thức cần nhớ
+Để dựng mái nhà có hai cạnh nghiêng bằng nhau, em có thể bắt đầu từ hai đầu đáy $A,B$. Đỉnh mái $P$ phải thỏa mãn $PA=PB$. Có những vị trí nào đặt được $P$?
+
+Tam giác $PAB$ có $PA=PB$ được gọi là **tam giác cân tại $P$**. Hai cạnh bằng nhau là cạnh bên, $AB$ là cạnh đáy. Hai góc ở đáy $A,B$ bằng nhau. Ngược lại, nếu hai góc của một tam giác bằng nhau thì tam giác đó cân, hai cạnh đối diện hai góc ấy bằng nhau.
+
+**Đường trung trực** của đoạn thẳng là đường thẳng vuông góc với đoạn đó tại trung điểm. Mỗi điểm trên đường trung trực cách đều hai đầu mút. Ngược lại, mọi điểm cách đều hai đầu mút đều thuộc đường trung trực. Vậy đỉnh mái có thể đặt trên phần đường trung trực ở phía trên đáy.
+
+Để dựng bằng compa, chọn bán kính lớn hơn nửa độ dài $AB$. Giữ nguyên độ mở, vẽ hai đường tròn tâm $A$ và $B$. Nối hai giao điểm của chúng. Mỗi giao điểm cách đều $A,B$ nên đường vừa dựng là trung trực của $AB$.
+
+**Giải thích tính chất tam giác cân.**
+
+- Tam giác $ABC$ cân tại $A$. Kẻ tia phân giác $AD$ của góc $A$, $D$ thuộc $BC$. Hai tam giác $ABD$ và $ACD$ có $AB=AC$, $\widehat{BAD}=\widehat{CAD}$ và $AD$ chung. Theo c.g.c, chúng bằng nhau nên $\widehat B=\widehat C$.
+- Ngược lại, nếu $\widehat B=\widehat C$, kẻ phân giác $AD$. Khi đó $\widehat{ADB}=180^\circ-\widehat B-\widehat{BAD}=180^\circ-\widehat C-\widehat{CAD}=\widehat{ADC}$. Hai tam giác $ABD$ và $ACD$ bằng nhau theo g.c.g, suy ra $AB=AC$.
+
+**Dấu hiệu nhận biết.** Tam giác có hai cạnh bằng nhau, hoặc hai góc bằng nhau, là tam giác cân. Đỉnh cân là đỉnh chung của hai cạnh bằng nhau.
+
+## Ví dụ
+**Ví dụ 1.** Tam giác $ABC$ cân tại $A$, góc $A$ bằng $44^\circ$. Tính hai góc đáy.
+
+- Tổng hai góc đáy là $180^\circ-44^\circ=136^\circ$.
+- Vì $AB=AC$ nên $\widehat B=\widehat C=136^\circ:2=68^\circ$.
+
+**Ví dụ 2.** Hai điểm $P,Q$ phân biệt thỏa mãn $PA=PB=5$ cm và $QA=QB=7$ cm. Biết $AB=8$ cm. Gọi $H$ là giao điểm của $PQ$ với $AB$. Tính $AH$.
+
+- Cả $P$ và $Q$ đều cách đều $A,B$ nên $PQ$ là đường trung trực của $AB$.
+- Do đó $H$ là trung điểm của $AB$, suy ra $AH=8:2=4$ cm.
+
+**Ví dụ 3.** Tam giác có hai góc $50^\circ$ và $80^\circ$. Tam giác có cân không?
+
+- Góc thứ ba là $180^\circ-(50^\circ+80^\circ)=50^\circ$.
+- Có hai góc bằng nhau, cùng $50^\circ$, nên tam giác cân. Đỉnh cân là đỉnh của góc $80^\circ$.
+
+**Ví dụ 4.** Tam giác $ABC$ cân tại $A$ có chu vi 36 cm, đáy $BC=10$ cm. Tính cạnh bên.
+
+- Hai cạnh bên có tổng $36-10=26$ cm.
+- Vì $AB=AC$ nên mỗi cạnh dài $26:2=13$ cm.
+
+## Dễ nhầm
+- Đường qua trung điểm chưa chắc là trung trực. Phải kiểm tra cả tính vuông góc.
+- Góc ở đỉnh là góc giữa hai cạnh bên, không phụ thuộc hướng đặt hình.
+
+## Tóm tắt
+- Hai góc đáy của tam giác cân bằng nhau.
+- Hai góc bằng nhau cho hai cạnh đối diện bằng nhau.
+- Đường trung trực gồm tất cả các điểm cách đều hai đầu mút.
+
+CÂU HỎI
+1. Nếu $AB=BC$ thì tam giác $ABC$ cân tại đâu?
+A. $A$
+B. $B$
+C. $C$
+D. Trung điểm $AC$
+2. Một tam giác cân có góc đáy $54^\circ$. Góc ở đỉnh bằng bao nhiêu?
+A. $126^\circ$
+B. $63^\circ$
+C. $108^\circ$
+D. $72^\circ$
+3. Điểm $M$ nằm trên trung trực của $AB$ và $MA=9$ cm. Khi đó $MB$ bằng bao nhiêu?
+A. 9 cm
+B. 18 cm
+C. 4,5 cm
+D. 3 cm
+4. Trong tam giác $ABC$, nếu $\widehat A=\widehat C$ thì hai cạnh nào bằng nhau?
+A. $AB=AC$
+B. $AC=BC$
+C. $BC=AB$
+D. Không xác định được
+5. Tam giác $ABC$ có $\widehat A=40^\circ$, $\widehat B=70^\circ$. Tam giác cân tại đỉnh nào?
+A. $A$
+B. $B$
+C. $C$
+D. Không cân
+6. Tam giác $ABC$ cân tại $A$ có chu vi 40 cm, đáy $BC=12$ cm. Cạnh bên $AB$ bằng bao nhiêu?
+A. 28 cm
+B. 14 cm
+C. 7 cm
+D. 20 cm
+
+### toan-7-1-lesson-17 (Toán 7: Thu thập và phân loại dữ liệu)
+## Mục tiêu
+- Thu thập dữ liệu bằng phỏng vấn hoặc bảng hỏi.
+- Phân biệt dữ liệu dạng số với dữ liệu phân loại.
+- Nhận xét nhóm được hỏi có đại diện cho đối tượng cần tìm hiểu hay không.
+
+## Kiến thức cần nhớ
+Thư viện muốn biết học sinh toàn trường thích đọc thể loại nào. Nếu chỉ hỏi những bạn tới mượn truyện tranh vào giờ ra chơi, kết quả có thể nghiêng về truyện tranh. Để có **tính đại diện**, nhóm được hỏi cần phản ánh được các nhóm học sinh khác nhau trong trường.
+
+Trước khi khảo sát, xác định đối tượng, thông tin cần thu và thời gian khảo sát. Phỏng vấn giúp hỏi thêm khi câu trả lời chưa rõ. Bảng hỏi giúp nhiều người trả lời cùng một bộ câu hỏi, thuận tiện khi tổng hợp.
+
+Có thể phân loại dữ liệu theo ý nghĩa của câu trả lời.
+
+- **Dữ liệu số** thể hiện số đếm hoặc số đo, như số cuốn sách đã đọc, thời gian đọc mỗi ngày.
+- **Dữ liệu không phải số có thể sắp thứ tự** gồm các mức như ít thích, thích, rất thích.
+- **Dữ liệu không phải số không có thứ tự tự nhiên** gồm các nhóm như truyện tranh, thơ, truyện ngắn. Việc xếp chúng theo bảng chữ cái không tạo ra mức độ hơn kém.
+
+**Đánh giá tính hợp lí của dữ liệu.** Trước khi tin một kết luận, em hỏi bốn câu.
+
+- Ai hỏi và hỏi ai? Nhóm được hỏi có đại diện cho đối tượng cần tìm hiểu không?
+- Có bao nhiêu người được hỏi? Quá ít người thì kết luận dễ sai.
+- Câu hỏi có dẫn dắt không? Ví dụ “Bạn có thích món kem ngon nhất này không?” gợi sẵn câu trả lời.
+- Kết luận có vượt quá dữ liệu không? Dữ liệu về một nhóm không nói được điều gì chắc chắn về toàn bộ.
+
+Quảng cáo thường nêu tỉ lệ đẹp mà không nói cách khảo sát, nên em cần xem kĩ.
+
+## Ví dụ
+**Ví dụ 1.** Một phiếu ghi mã người trả lời 015, số sách mượn là 3 và mức hài lòng là “tốt”. Phân loại từng dữ liệu.
+
+- Số 3 cho biết lượng sách, có thể cộng với số sách của bạn khác để tính tổng.
+- Mã 015 chỉ để phân biệt các phiếu. Mức “tốt” thuộc thang đánh giá có thứ tự. Cả hai đều là dữ liệu phân loại.
+
+**Ví dụ 2.** Khối 7 có bốn lớp đông bằng nhau. Muốn hỏi 40 bạn về giờ mở cửa thư viện, nên chọn thế nào?
+
+- Hỏi 40 bạn trong một lớp sẽ bỏ qua ba lớp còn lại.
+- Có thể chọn ngẫu nhiên $40:4=10$ bạn mỗi lớp, dùng cùng câu hỏi. Cách này giúp cả bốn lớp có mặt trong khảo sát.
+
+**Ví dụ 3.** Quảng cáo ghi: “9 trong 10 người dùng hài lòng với nước rửa tay X”. Có đáng tin chưa?
+
+- $9$ trên $10$ là 90%, nhưng chỉ có 10 người được hỏi, quá ít.
+- Chưa rõ 10 người đó là ai. Nếu họ là nhân viên của hãng thì kết quả thiên lệch.
+- Kết luận: chưa đủ cơ sở để tin. Cần biết số người, cách chọn họ và câu hỏi.
+
+**Ví dụ 4.** Phỏng vấn 20 bạn trong câu lạc bộ bóng đá, có 15 bạn thích bóng đá. Có thể kết luận “75% học sinh toàn trường thích bóng đá” không?
+
+- Tỉ lệ trong nhóm là $\frac{15}{20}=0{,}75=75\%$.
+- Nhóm toàn người chơi bóng đá nên không đại diện cho toàn trường. Chỉ nên kết luận: trong 20 bạn được hỏi có 15 bạn thích bóng đá.
+
+## Dễ nhầm
+- Mã viết bằng chữ số không nhất thiết là số đo hay số đếm.
+- Hỏi nhiều người trong một nhóm chưa chắc giúp kết quả đại diện cho toàn trường.
+
+## Tóm tắt
+- Xác định rõ muốn tìm hiểu ai và điều gì.
+- Chọn cách thu thập phù hợp.
+- Phân loại theo ý nghĩa và kiểm tra tính đại diện.
+
+CÂU HỎI
+1. Dữ liệu nào là số đo?
+A. Tên lớp
+B. Màu bìa sách
+C. Mã sách
+D. Thời gian đọc tính bằng phút
+2. Nhóm dữ liệu nào có thứ tự theo mức độ?
+A. Đỏ, xanh, tím
+B. Thấp, vừa, cao
+C. Toán, Văn, Anh
+D. Bút, vở, thước
+3. Muốn biết sở thích thể thao toàn trường, cách nào có tính đại diện tốt nhất trong các lựa chọn?
+A. Chỉ hỏi đội bóng
+B. Chỉ hỏi lớp 7A
+C. Chọn ngẫu nhiên học sinh ở từng khối theo tỉ lệ số học sinh
+D. Chỉ hỏi các bạn thân
+4. Khi cần hỏi thêm ngay lí do của một câu trả lời, cách nào phù hợp nhất?
+A. Phỏng vấn trực tiếp
+B. Đếm số ghế
+C. Đo chiều dài bàn
+D. Đọc thời khóa biểu
+5. Phỏng vấn 20 bạn câu lạc bộ bóng đá, có 15 bạn thích bóng đá. Kết luận nào hợp lí?
+A. 75% học sinh toàn trường thích bóng đá
+B. Đa số học sinh Việt Nam thích bóng đá
+C. Các bạn trong câu lạc bộ không thích bóng đá
+D. Trong 20 bạn được hỏi, có 15 bạn thích bóng đá
+6. Quảng cáo nói “9 trong 10 người hài lòng”. Thông tin nào cần biết nhất để đánh giá độ tin cậy?
+A. Màu của bao bì sản phẩm
+B. Giá bán sản phẩm
+C. Tên người đọc quảng cáo
+D. Số người được hỏi và cách chọn họ

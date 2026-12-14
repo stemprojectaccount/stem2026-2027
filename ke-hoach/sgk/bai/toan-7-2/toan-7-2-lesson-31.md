@@ -1,7 +1,6 @@
 ---
 id: toan-7-2-lesson-31
 title: Quan hệ giữa góc và cạnh đối diện trong một tam giác
-checked: yes
 images:
   - Basic right triangle.svg | Tam giác vuông có kí hiệu góc vuông 90° ở một đỉnh; cạnh đối diện góc vuông là cạnh huyền.
   - Triangle-scalene.svg | Tam giác thường đánh dấu góc và cạnh
@@ -24,6 +23,10 @@ Trong cùng một tam giác, góc lớn hơn đối diện với cạnh dài hơ
 
 Nếu hai cạnh bằng nhau, hai góc đối diện cũng bằng nhau theo tính chất tam giác cân. Trong tam giác vuông, hai góc nhọn đều nhỏ hơn góc vuông nên cạnh huyền là cạnh dài nhất. Trong tam giác tù, cạnh đối diện góc tù dài nhất.
 
+**Hai trường hợp đặc biệt.** Trong tam giác tù, góc tù là góc lớn nhất, nên cạnh đối diện nó là cạnh dài nhất. Thật vậy, hai góc còn lại có tổng nhỏ hơn $90^\circ$, nên mỗi góc đều nhỏ hơn góc tù.
+
+**Cách làm bài.** Viết ra ba cặp (cạnh, góc đối diện), sắp xếp các góc hoặc các cạnh đã biết, rồi đổi sang thứ tự còn lại.
+
 ## Ví dụ
 **Ví dụ 1.** Cho tam giác $ABC$ có $\widehat A=48^\circ$, $\widehat B=73^\circ$. Sắp xếp ba cạnh từ ngắn đến dài.
 
@@ -34,6 +37,16 @@ Nếu hai cạnh bằng nhau, hai góc đối diện cũng bằng nhau theo tín
 
 - So sánh $MN<PM<NP$, suy ra $NP$ dài nhất.
 - Đỉnh không thuộc cạnh $NP$ là $M$. Vậy góc $M$ lớn nhất, dù chưa biết số đo cụ thể.
+
+**Ví dụ 3.** Tam giác $ABC$ có $AB=8$, $BC=11$, $CA=9$ (cùng đơn vị). Sắp xếp các góc từ nhỏ đến lớn.
+
+- Cạnh đối diện góc $A$ là $BC=11$, đối diện góc $B$ là $CA=9$, đối diện góc $C$ là $AB=8$.
+- Vì $8<9<11$ nên $\widehat C<\widehat B<\widehat A$.
+
+**Ví dụ 4.** Tam giác $ABC$ có $\widehat A=100^\circ$. Cạnh nào dài nhất?
+
+- Góc $A$ là góc tù. Tổng $\widehat B+\widehat C=80^\circ$ nên mỗi góc đều nhỏ hơn $100^\circ$.
+- Góc $A$ lớn nhất nên cạnh $BC$ đối diện nó dài nhất.
 
 ## Dễ nhầm
 - Cạnh $AB$ đối diện góc $C$, không đối diện góc $A$ hay $B$.
@@ -77,3 +90,18 @@ D. Góc $C$
 Đáp án: D
 Giải thích: Góc $C$ đối diện cạnh ngắn nhất $AB$.
 
+5. Tam giác $ABC$ có $AB=8$, $BC=11$, $CA=9$. Góc nào lớn nhất?
+A. Góc $B$
+B. Góc $C$
+C. Không xác định được
+D. Góc $A$
+Đáp án: D
+Giải thích: Cạnh dài nhất là $BC=11$, đối diện góc $A$.
+
+6. Tam giác $ABC$ có $\widehat A=100^\circ$. Cạnh nào dài nhất?
+A. $AB$
+B. $AC$
+C. $BC$
+D. Không xác định được
+Đáp án: C
+Giải thích: Góc $A$ là góc lớn nhất, $BC$ đối diện góc $A$.

@@ -1,7 +1,6 @@
 ---
 id: sudia-7-2-dia-li-lesson-16
 title: Đặc điểm tự nhiên Trung và Nam Mỹ
-checked: yes
 nguon: gemini
 timanh: South America landscape; Andes mountains nature
 images:
@@ -28,10 +27,37 @@ Em hãy quan sát một lát cắt tự nhiên từ tây sang đông của khu v
 
 Khu vực Trung và Nam Mỹ có diện tích rộng lớn với các đặc điểm tự nhiên phân hóa đa dạng. Địa hình chia làm ba khu vực chính gồm hệ thống núi trẻ An-đét ở phía tây, các sơn nguyên ở phía đông và các đồng bằng rộng lớn ở giữa. Khí hậu trải dài trên nhiều đới khác nhau từ xích đạo, cận xích đạo, nhiệt đới đến ôn đới, trong đó đới khí hậu nhiệt đới chiếm diện tích lớn nhất. Thiên nhiên phân hóa rất phong phú theo chiều đông tây, từ bắc xuống nam và từ thấp lên cao. Rừng xích đạo và cận xích đạo xanh quanh năm phát triển mạnh ở lưu vực sông A-ma-dôn, mang lại nguồn sinh quyển vô giá cho Trái Đất.
 
+**Phân hoá theo chiều cao ở dãy An-đét**
+- Chân núi (dưới khoảng 1 000 m): nóng ẩm, rừng nhiệt đới, trồng chuối, ca cao, mía.
+- Khoảng 1 000 – 3 000 m: mát hơn, trồng cà phê, ngô.
+- Khoảng 3 000 – 4 500 m: lạnh, đồng cỏ, trồng khoai tây, nuôi lạc đà llama và alpaca.
+- Trên khoảng 4 500 – 5 000 m: băng tuyết quanh năm.
+Nhiệt độ giảm khi lên cao nên cảnh quan thay đổi từng đai. Các độ cao trên chỉ là khoảng gần đúng.
+
+**Phân hoá đông – tây**
+- Sườn đông An-đét và vùng phía đông nhận gió từ Đại Tây Dương, mưa nhiều (rừng A-ma-dôn).
+- Dải ven Thái Bình Dương ở Pê-ru và bắc Chi-lê khô hạn, có hoang mạc A-ta-ca-ma do ảnh hưởng của dòng biển lạnh và áp cao. Nam Chi-lê nhận gió tây ôn đới nên mưa nhiều.
+
+**Rừng A-ma-dôn**
+- Khí hậu xích đạo: nóng ẩm quanh năm, mưa nhiều (trên 2 000 mm mỗi năm), diện tích rừng hơn 5 triệu km², phần lớn ở Bra-xin.
+- Rừng nhiều tầng: tầng vượt tán, tầng tán, tầng dưới tán, tầng thảm. Cây có tán dày nên mặt đất rất tối.
+- Sinh vật cực kì phong phú: báo đốm, khỉ, vẹt, trăn A-na-côn-đa, cá sấu, vô số côn trùng. Sông A-ma-dôn có lưu lượng nước lớn nhất thế giới.
+
 ## Ví dụ
 **Ví dụ 1.** Xác định đặc điểm nổi bật của địa hình Trung và Nam Mỹ.
 Bước 1. Nhận diện các khu vực địa hình chính gồm núi trẻ An-đét, các đồng bằng và sơn nguyên.
 Bước 2. Xác định hệ thống núi trẻ An-đét chạy dọc bờ biển phía tây là dạng địa hình hiểm trở nhất.
+
+**Ví dụ 2.** Mô tả sự thay đổi thiên nhiên khi đi từ chân núi An-đét lên đỉnh.
+Bước 1. Chân núi nóng ẩm: rừng nhiệt đới, trồng chuối, mía.
+Bước 2. Lên cao hơn: mát, trồng cà phê, ngô.
+Bước 3. Cao hơn nữa: lạnh, đồng cỏ, trồng khoai tây.
+Bước 4. Trên cùng: băng tuyết. Nhiệt độ giảm dần theo độ cao nên cảnh quan đổi theo.
+
+**Ví dụ 3.** Vì sao rừng A-ma-dôn phát triển rậm rạp?
+Bước 1. Nằm gần xích đạo nên nóng quanh năm.
+Bước 2. Mưa nhiều, nước dồi dào nhờ sông A-ma-dôn.
+Bước 3. Nóng và ẩm giúp cây phát triển nhiều tầng, sinh vật phong phú.
 
 ## Dễ nhầm
 - Nhầm lẫn giữa vị trí của các đồng bằng lớn như đồng bằng Ô-ri-nô-cô, đồng bằng A-ma-dôn và đồng bằng La Pla-ta.
@@ -73,3 +99,19 @@ C. Sông ngòi trên núi chỉ có nguồn nước do băng tuyết tan duy nh�
 D. Nhiệt độ ở các đỉnh núi cao luôn luôn cao hơn vùng đồng bằng
 Đáp án: A
 Giải thích: Càng lên cao, nhiệt độ và độ ẩm thay đổi tạo ra các vành đai thực vật khác nhau rõ rệt từ chân núi lên đỉnh núi An-đét.
+
+5. Sườn nào của dãy An-đét mưa nhiều và có rừng A-ma-dôn ở phía chân?
+A. Đỉnh núi băng tuyết
+B. Sườn tây ở Pê-ru
+C. Sườn đông
+D. Hoang mạc A-ta-ca-ma
+Đáp án: C
+Giải thích: Sườn đông và vùng phía đông nhận gió ẩm từ Đại Tây Dương nên mưa nhiều và có rừng A-ma-dôn.
+
+6. Khi lên cao ở dãy An-đét thì nhiệt độ thay đổi thế nào và cảnh quan ra sao?
+A. Nhiệt độ tăng, rừng nhiệt đới mở rộng.
+B. Nhiệt độ giảm, cảnh quan đổi từ rừng sang đồng cỏ rồi băng tuyết.
+C. Nhiệt độ không đổi, cảnh quan không đổi.
+D. Nhiệt độ tăng, xuất hiện hoang mạc nóng.
+Đáp án: B
+Giải thích: Càng lên cao càng lạnh nên cảnh quan thay đổi theo từng đai: rừng, đồng cỏ rồi băng tuyết.

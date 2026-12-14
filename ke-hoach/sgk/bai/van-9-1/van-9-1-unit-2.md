@@ -33,6 +33,15 @@ Có hôm em nghe một bản nhạc buồn, chưa hiểu lời mà lòng đã ch
 
 Thanh bằng gồm thanh ngang và thanh huyền. Thanh trắc gồm sắc, hỏi, ngã, nặng.
 
+**Chơi chữ.** Chơi chữ là cách dùng đặc sắc về âm, về nghĩa của từ để tạo cách hiểu bất ngờ, hóm hỉnh hoặc sâu cay. Muốn nhận ra chơi chữ, hãy hỏi: một từ có đang được hiểu theo hai nghĩa, hoặc hai từ có đang gần nhau về âm không?
+Các lối chơi chữ thường gặp:
+- *Dùng từ đồng âm*: từ giống âm, khác nghĩa. Ví dụ tự đặt: “Bác thợ đóng chiếc bàn rồi cả nhà ngồi bàn chuyện về quê.” (bàn là đồ vật, bàn là trao đổi).
+- *Dùng từ nhiều nghĩa (nghĩa kép)*: một từ vừa mang nghĩa này vừa gợi nghĩa kia.
+- *Dùng từ gần âm*: các từ chỉ khác chút ít về âm, làm câu vừa có nhạc vừa có ý.
+- *Nói lái*: đảo vần và thanh của các tiếng để tạo nghĩa khác.
+- *Dùng các từ cùng trường nghĩa*: nhiều từ cùng một nhóm nghĩa đi liền nhau.
+Tác dụng: tạo tiếng cười, nhấn mạnh ý, thể hiện thái độ, làm câu văn thêm sinh động. Chơi chữ hay là chơi chữ có duyên, không làm người đọc hiểu sai ý.
+
 ## Ví dụ
 **Ví dụ 1.** Xét khổ thơ tự viết sau thuộc thể nào:
 Chiều xuống chậm, đò ngang ghé bến,
@@ -46,6 +55,11 @@ Kết luận: đây là thơ song thất lục bát.
 **Ví dụ 2.** Câu tự viết: "Sương rơi im lìm trên sông dài" gợi cảm giác gì?
 Bước 1. Cả bảy tiếng đều mang thanh bằng, đó là điệp thanh.
 Bước 2. Câu thơ đọc lên nhẹ, đều, không có chỗ gãy. Cảnh vì thế mênh mang và vắng lặng.
+
+**Ví dụ 3.** Chơi chữ trong ca dao: “Bói xem một quẻ lấy chồng lợi chăng. / Thầy bói gieo quẻ nói rằng / Lợi thì có lợi nhưng răng không còn.”
+Bước 1. Tìm từ lặp: “lợi” xuất hiện hai lần.
+Bước 2. Xét nghĩa: lần đầu là lợi ích, lần sau là phần thịt giữ chân răng.
+Bước 3. Kết luận: dùng từ đồng âm để chơi chữ. Cái hóm hỉnh là người đoán số “có lợi” nhưng “răng không còn”, tức người chồng đã già, rụng hết răng.
 
 ## Dễ nhầm
 - Lẫn song thất lục bát với lục bát. Lục bát chỉ có câu 6 và câu 8, không có cặp câu 7.
@@ -88,3 +102,19 @@ C. Vì mọi câu thơ bắt buộc phải có từ chỉ nỗi buồn
 D. Vì thể thơ này không cần gieo vần ở cuối câu
 Đáp án: B
 Giải thích: Vần chữ cuối khổ trước bắt sang khổ sau, nhịp lặp đều, tạo âm hưởng triền miên.
+
+5. Câu ca dao “Lợi thì có lợi nhưng răng không còn” chơi chữ bằng cách nào?
+A. Dùng từ đồng âm “lợi”
+B. Dùng từ trái nghĩa
+C. Dùng điệp thanh trắc
+D. Dùng phép nhân hóa
+Đáp án: A
+Giải thích: “Lợi” có hai nghĩa: lợi ích và phần thịt ở chân răng, nên người đọc hiểu theo hai hướng.
+
+6. Câu nào dùng lối chơi chữ?
+A. Trời mưa rả rích suốt đêm.
+B. Mẹ mua cái bàn học rồi bàn với bố chuyện về quê.
+C. Gió thổi nhè nhẹ qua đồi.
+D. Chiều xuống, bầy chim bay về tổ.
+Đáp án: B
+Giải thích: Từ “bàn” vừa chỉ đồ vật vừa chỉ hành động trao đổi, đó là dùng từ đồng âm để chơi chữ.

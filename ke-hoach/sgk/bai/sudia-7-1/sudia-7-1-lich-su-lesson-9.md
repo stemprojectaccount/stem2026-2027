@@ -95,10 +95,10 @@ Giải thích: Bỏ chức tiết độ sứ của phương Bắc và tự đặ
 
 5. Đinh Bộ Lĩnh lên ngôi hoàng đế, đặt tên nước là gì?
 A. Vạn Xuân
-B. Đại Cồ Việt
-C. Đại Việt
+B. Đại Việt
+C. Đại Cồ Việt
 D. Âu Lạc
-Đáp án: B
+Đáp án: C
 Giải thích: Năm 968, ông lên ngôi hoàng đế và đặt tên nước là Đại Cồ Việt, đóng đô ở Hoa Lư.
 
 6. Nguyên nhân nào dưới đây KHÔNG giúp Đinh Bộ Lĩnh thắng các sứ quân?

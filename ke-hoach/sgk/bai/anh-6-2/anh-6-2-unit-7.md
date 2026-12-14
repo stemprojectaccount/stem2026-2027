@@ -55,6 +55,43 @@ Tối thứ Bảy, em rủ bạn cùng xem một chương trình mới. Bạn h�
 
 **Hỏi về chương trình:** "What's your favourite TV programme?" "What channel is it on?" "What time is it on?"
 
+**Từ vựng chủ đề mở rộng**
+- **channel** /ˈtʃænl/ (n): kênh
+- **programme** /ˈprəʊɡræm/ (n): chương trình
+- **cartoon** /kɑːˈtuːn/ (n): phim hoạt hình
+- **remote control** /rɪˌməʊt kənˈtrəʊl/ (n): điều khiển từ xa
+- **viewer** /ˈvjuːə/ (n): người xem
+- **news** /njuːz/ (n): tin tức
+- **weather forecast** /ˈweðə ˈfɔːkɑːst/ (n): dự báo thời tiết
+- **talent show** /ˈtælənt ʃəʊ/ (n): chương trình tìm kiếm tài năng
+- **educational** /ˌedʒuˈkeɪʃənl/ (adj): mang tính giáo dục
+- **schedule** /ˈʃedjuːl/ (n): lịch phát sóng
+
+**Ngữ pháp: liên từ because, so, and, but, or**
+- **because** nêu lí do; **so** nêu kết quả; **and** thêm ý; **but** đối lập; **or** lựa chọn.
+- Because + lí do: I watch cartoons **because** they are funny. So + kết quả: Cartoons are funny, **so** I watch them.
+- Đúng: I like the news because it is useful.
+- Sai: Because it is funny, so I watch it (không dùng cả hai từ nối trong một câu).
+
+**Conversation** (luyện nói theo cặp)
+A: What is your favourite TV programme?
+B: I love The Talent Show. What about you?
+A: I like the weather forecast.
+B: Why do you like it?
+A: Because I need to know the weather before I go to school.
+B: What channel is it on?
+A: It is on VTV1 at 7 p.m. every day.
+B: Thanks. I will watch it tonight.
+Tự nói: nói chương trình truyền hình em thích và vì sao; nói em xem tivi lúc nào.
+
+**Reading**
+My family watches TV every evening, but we like different programmes. My father watches the news because he wants to know what is happening. My mother likes cooking shows, so she writes new recipes in her notebook. My little sister loves cartoons because they are funny and colourful. I prefer educational programmes about animals. They are interesting, and I learn a lot from them. We have only one TV, so we make a schedule. On Sunday, we watch a film together on the sofa. I like these quiet evenings with my family very much.
+Từ khó: recipe (công thức nấu ăn), educational (mang tính giáo dục), schedule (lịch), prefer (thích hơn).
+
+**Writing**
+Khung 5 câu: (1) My favourite programme is ... (2) It is on channel ... at ... (3) I like it because ... (4) My family/friend likes ..., so ... (5) We watch TV ... but ...
+Mẫu: My favourite programme is Animal World. It is on channel VTV3 at 8 p.m. I like it because it is interesting. My brother likes football, so he watches sports. We watch TV in the evening, but we don't watch it on school days.
+
 ## Ví dụ
 **Ví dụ 1.** Make a question for the answer: "The talent show starts at 8 p.m."
 Bước 1. Phần cần hỏi là 8 p.m., tức là giờ, dùng What time.
@@ -106,3 +143,19 @@ C. Who is your favourite character?
 D. How often do you watch the show?
 Đáp án: A
 Giải thích: Câu trả lời nêu tên kênh, nên câu hỏi phải là What channel.
+
+5. According to the reading, why does the writer's father watch the news?
+A. He wants to cook new dishes.
+B. He likes funny programmes.
+C. He wants to know what is happening.
+D. He wants to learn about animals.
+Đáp án: C
+Giải thích: Bài đọc nói: my father watches the news because he wants to know what is happening.
+
+6. Choose the correct sentence.
+A. Cartoons are funny, so I watch them.
+B. Because cartoons are funny, so I watch them.
+C. Cartoons are funny because I watch them.
+D. I watch cartoons, so they are funny.
+Đáp án: A
+Giải thích: So đứng trước kết quả (I watch them). Câu B dùng thừa hai từ nối; câu C và D đảo lí do và kết quả.

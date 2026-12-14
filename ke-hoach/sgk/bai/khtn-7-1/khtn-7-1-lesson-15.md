@@ -24,10 +24,32 @@ Một chùm sáng gồm nhiều tia. Nếu các tia không tiến gần hay rờ
 
 Một vật cản sáng đặt giữa đèn và màn làm xuất hiện bóng. Nơi không nhận ánh sáng trực tiếp từ phần nào của nguồn là **vùng tối**. Với nguồn sáng rộng, một số nơi chỉ nhận ánh sáng từ một phần nguồn. Đó là vùng tối không hoàn toàn, thường nằm quanh vùng tối.
 
+**Vẽ vùng tối với nguồn sáng hẹp (nguồn điểm)**
+Nguồn sáng hẹp coi như một điểm sáng S. Cách vẽ:
+1. Vẽ nguồn S, vật chắn (đoạn thẳng đứng) và màn.
+2. Từ S vẽ hai tia đi sát hai mép trên và dưới của vật chắn, kéo dài tới màn.
+3. Phần màn giữa hai điểm tia tới là **vùng tối**. Với nguồn điểm, bóng có ranh giới rõ nét, **không có vùng nửa tối**.
+Có thể tính độ cao bóng nhờ tam giác đồng dạng: $\frac{\text{chiều cao bóng}}{\text{chiều cao vật}}=\frac{\text{khoảng cách từ nguồn đến màn}}{\text{khoảng cách từ nguồn đến vật}}$.
+
+**Vẽ vùng tối và nửa tối với nguồn sáng rộng**
+Gọi A, B là hai mép trên, dưới của nguồn; C, D là hai mép trên, dưới của vật. Vẽ bốn tia sát mép:
+- Hai tia AC và BD (nối mép trên với mép trên, mép dưới với mép dưới) giới hạn **vùng tối** ở giữa.
+- Hai tia chéo AD và BC mở rộng thêm hai dải hai bên. Dải này là **vùng nửa tối**, chỉ nhận ánh sáng từ một phần của nguồn.
+- Gần màn, bóng dễ có vùng nửa tối rộng hơn khi nguồn càng to hoặc vật càng gần màn.
+
 ## Ví dụ
 **Ví dụ 1.** Làm thế nào dự đoán biên bóng của một miếng bìa khi dùng nguồn sáng điểm? Bước 1. Trên hình nhìn từ bên, vẽ hai tia từ nguồn đi sát hai mép đối diện của miếng bìa rồi kéo dài tới màn. Bước 2. Đoạn màn giữa hai giao điểm bị bìa che, tương ứng với phần bóng tối.
 
 **Ví dụ 2.** Hai đèn nhỏ chiếu vào một quả bóng. Tại điểm M trên màn, quả bóng chỉ che đèn bên trái. M thuộc vùng nào? Bước 1. Xét từng đèn, M không nhận ánh sáng trực tiếp từ đèn trái nhưng vẫn nhận từ đèn phải. Bước 2. M thuộc vùng tối không hoàn toàn vì chỉ một phần ánh sáng bị chắn.
+
+**Ví dụ 3.** Một nguồn điểm S, vật cao 6 cm đặt cách nguồn 20 cm, màn cách nguồn 60 cm. Tính chiều cao vùng tối.
+Bước 1. Dùng tam giác đồng dạng: $\frac{h}{6}=\frac{60}{20}=3$.
+Bước 2. $h=6\times3=18$ cm.
+Bước 3. Vùng tối trên màn cao 18 cm.
+
+**Ví dụ 4.** So sánh bóng của một quả bóng khi dùng đèn LED nhỏ và khi dùng ống đèn dài.
+Bước 1. Đèn LED nhỏ coi là nguồn hẹp: bóng gọn, mép rõ, không có nửa tối.
+Bước 2. Ống đèn dài là nguồn rộng: giữa là vùng tối, xung quanh là viền mờ nửa tối.
 
 ## Dễ nhầm
 - Mũi tên hướng từ nguồn về phía vật nhận sáng.
@@ -70,3 +92,19 @@ C. Màu ánh sáng
 D. Chiều truyền ánh sáng
 Đáp án: D
 Giải thích: Mũi tên hướng theo chiều ánh sáng truyền đi.
+
+5. Với nguồn sáng là một điểm sáng nhỏ, bóng của vật cản có đặc điểm gì?
+A. Có cả vùng tối và vùng nửa tối rộng
+B. Chỉ có vùng nửa tối
+C. Chỉ có vùng tối, mép rõ nét
+D. Không có bóng
+Đáp án: C
+Giải thích: Mọi điểm trên màn chỉ nhận ánh sáng từ một điểm hoặc không nhận gì, nên bóng chỉ có vùng tối với ranh giới rõ.
+
+6. Với nguồn sáng rộng AB và vật chắn CD, các tia chéo AD và BC giới hạn vùng nào?
+A. Chỉ vùng tối hoàn toàn
+B. Vùng sáng hoàn toàn bên ngoài
+C. Hai bên ngoài của vùng nửa tối
+D. Bên trong vật
+Đáp án: C
+Giải thích: Hai tia chéo xác định mép ngoài của vùng nửa tối; hai tia AC và BD xác định vùng tối.

@@ -26,7 +26,7 @@ Với $a\ge0$, **căn bậc hai số học** của $a$ là số $x$ không âm t
 
 **Dùng máy tính cầm tay (ví dụ Casio fx-570VN).** Các bước tính căn bậc hai số học:
 
-- Nhấn phím căn bậc hai $\sqrt{\ }$. Trên nhiều máy, phím này ghi bằng chữ nhỏ phía trên phím $x^2$ nên cần nhấn SHIFT trước. Em xem kí hiệu in trên máy mình.
+- Nhấn phím căn bậc hai $\sqrt{\ }$. Trên fx-570VN và fx-580VN, đây là một phím riêng, không cần nhấn SHIFT. Máy loại khác có thể khác, em xem kí hiệu in trên máy mình.
 - Nhập số dưới dấu căn, ví dụ 30, rồi nhấn dấu $=$.
 - Nếu máy hiện kết quả dạng căn hoặc phân số, nhấn phím S⇔D để đổi sang số thập phân.
 
