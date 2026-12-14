@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { Play, X } from "lucide-react";
-import type { Lesson, LessonImage, LessonVideo } from "../types";
+import type { Lesson, LessonAudio, LessonImage, LessonVideo } from "../types";
 import { apiUrl } from "../lib/apiBase";
 import { isSgkId } from "../lib/sgk";
 
@@ -134,6 +134,33 @@ export function LessonVideos({ videos }: { videos?: LessonVideo[] }) {
       ) : (
         <p className="text-base text-slate-700">Cần có mạng để xem video.</p>
       )}
+    </section>
+  );
+}
+
+/** Listening practice of English lessons. One track plays at a time. */
+export function LessonAudios({ audio }: { audio?: LessonAudio[] }) {
+  const box = useRef<HTMLElement>(null);
+  if (!audio?.length) return null;
+  return (
+    <section ref={box} data-no-speech aria-labelledby="lesson-audio" className="not-prose mt-10">
+      <h2 id="lesson-audio" className="mb-1 text-xl font-bold text-slate-900">Luyện nghe tiếng Anh</h2>
+      <p className="mb-3 text-base text-slate-700">Nghe một, hai lần trước khi xem lời trong bài. Giọng đọc do máy tạo.</p>
+      <ul className="m-0 grid list-none gap-3 p-0">
+        {audio.map((a) => (
+          <li key={a.src} className="rounded-xl border border-slate-200 bg-white px-4 py-3">
+            <p className="mb-2 text-base font-semibold text-slate-900">{a.title}</p>
+            <audio
+              controls
+              preload="none"
+              src={a.src}
+              aria-label={`Nghe: ${a.title}`}
+              className="w-full"
+              onPlay={(e) => box.current?.querySelectorAll("audio").forEach((x) => x !== e.currentTarget && x.pause())}
+            />
+          </li>
+        ))}
+      </ul>
     </section>
   );
 }

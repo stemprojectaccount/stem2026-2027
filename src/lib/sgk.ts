@@ -1,7 +1,7 @@
 // Textbook lessons (both semesters, 7 subjects, grades 6–9). Files: public/sgk/index.json (names only) and one file
 // per book and semester, loaded when a student opens a lesson from it. Made by scripts/sgk-build.cjs.
 // Only lessons the student opens join their own lesson list, so 1,000 lessons never sit in localStorage (≈5 MB limit).
-import type { Lesson, LessonImage, LessonVideo, Question } from "../types";
+import type { Lesson, LessonAudio, LessonImage, LessonVideo, Question } from "../types";
 
 export interface SgkItem { id: string; label: string; title: string; group: string; i?: number; v?: number }
 export interface SgkCourse {
@@ -12,7 +12,7 @@ export interface SgkCourse {
   series: string;
   terms: Record<string, SgkItem[]>; // "1" | "2"
 }
-interface SgkBody { content: string; quiz: Question[]; images: LessonImage[]; videos: LessonVideo[] }
+interface SgkBody { content: string; quiz: Question[]; images: LessonImage[]; videos: LessonVideo[]; audio?: LessonAudio[] }
 
 /** Textbook lesson ids look like "toan-8-1-lesson-3"; ids of other lessons start with lib-, lesson-, sample… */
 export const isSgkId = (id: string) => /^(toan|van|anh|khtn|sudia|tin|gdcd)-[6-9]-[12]-/.test(id);
@@ -67,6 +67,7 @@ export async function loadSgkLesson(id: string): Promise<Lesson> {
     semester: Number(semester),
     images: body.images,
     videos: body.videos,
+    audio: body.audio,
     quiz: body.quiz,
   };
 }
@@ -87,7 +88,7 @@ export function compactLessons(lessons: Lesson[]): Lesson[] {
   let kept = 0;
   return lessons.map((l) => {
     if (!isSgkId(l.id)) return l;
-    const { images: _i, videos: _v, quiz: _q, ...rest } = l;
+    const { images: _i, videos: _v, audio: _a, quiz: _q, ...rest } = l;
     return kept++ < KEEP_TEXT ? rest : { ...rest, content: "" };
   });
 }

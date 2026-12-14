@@ -16,6 +16,12 @@ export interface LessonVideo {
   note: string;
 }
 
+/** A listening track of an English lesson (natural computer voices, made by scripts/sgk-audio.mts). */
+export interface LessonAudio {
+  title: string;
+  src: string;
+}
+
 export interface Lesson {
   id: string;
   title: string;
@@ -32,6 +38,7 @@ export interface Lesson {
   // textbook lessons (public/sgk) and lessons whose media the AI looked up; undefined = not looked up yet
   images?: LessonImage[];
   videos?: LessonVideo[];
+  audio?: LessonAudio[];
   quiz?: Question[];
   semester?: number;
   subjectId?: string; // known subject (textbook lessons); others are guessed from their words

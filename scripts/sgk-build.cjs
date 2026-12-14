@@ -18,6 +18,7 @@ const CACHE_FILE = path.join(ROOT, "ke-hoach", "sgk", "link-cache.json");
 const LIST = JSON.parse(fs.readFileSync(path.join(ROOT, "ke-hoach", "sgk", "danh-sach-bai.json"), "utf8"));
 const SUBJECT = { toan: "math", van: "literature", anh: "english", khtn: "science", sudia: "social", tin: "informatics", gdcd: "civic" };
 const CHECKED_ONLY = process.argv.includes("--checked");
+const AUDIO_FILE = path.join(ROOT, "ke-hoach", "sgk", "audio.json"), AUDIO = fs.existsSync(AUDIO_FILE) ? JSON.parse(fs.readFileSync(AUDIO_FILE, "utf8")) : {}; // sgk-audio.mts
 const CHECK_FILE = path.join(ROOT, "ke-hoach", "sgk", "kiem-tra-cheo.json");
 const checks = CHECKED_ONLY && fs.existsSync(CHECK_FILE) ? JSON.parse(fs.readFileSync(CHECK_FILE, "utf8")) : {};
 const LOOK_FILE = path.join(ROOT, "ke-hoach", "sgk", "kiem-tra-anh.json");
@@ -199,7 +200,7 @@ async function buildFolder(folder) {
       return { id, title: info.title, channel: info.channel, note };
     }).filter(Boolean);
     images.splice(MAX_SHOWN);
-    lessons[x.id] = { content: p.content, quiz: p.quiz, images, videos, ...(p.meta.review ? { review: p.meta.review } : {}) };
+    lessons[x.id] = { content: p.content, quiz: p.quiz, images, videos, ...(AUDIO[x.id] ? { audio: AUDIO[x.id] } : {}), ...(p.meta.review ? { review: p.meta.review } : {}) };
   }
   fs.mkdirSync(OUT, { recursive: true });
   if (files.length) fs.writeFileSync(outFile, JSON.stringify({ lessons }));

@@ -11,7 +11,7 @@ import html2canvas from "html2canvas";
 import { useReactToPrint } from "react-to-print";
 import { buildPublicLessonUrl } from "../lib/shareLink";
 import EasyReadPanel from "./support/EasyReadPanel";
-import { LessonImages, LessonVideos, useLessonMedia } from "./LessonMedia";
+import { LessonAudios, LessonImages, LessonVideos, useLessonMedia } from "./LessonMedia";
 import { isSgkId } from "../lib/sgk";
 import { apiUrl } from "../lib/apiBase";
 import { loudAudio } from "../lib/loudAudio";
@@ -2751,6 +2751,7 @@ export default function LessonReader({
           </div>
 
           {!imagesInText && <LessonImages images={media.images} />}
+          <LessonAudios audio={lesson.audio} />
           <LessonVideos videos={media.videos} />
           {media.looking && (
             <p role="status" className="mt-8 text-base text-slate-600">Đang tìm hình ảnh và video cho bài này…</p>
