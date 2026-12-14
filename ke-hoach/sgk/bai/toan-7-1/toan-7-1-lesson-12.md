@@ -26,6 +26,11 @@ Xét tam giác $ABC$. Qua $B$ vẽ đường thẳng song song với $AC$ như h
 
 Tam giác có ba góc nhọn gọi là tam giác nhọn. Nếu có một góc vuông, đó là tam giác vuông. Nếu có một góc tù, đó là tam giác tù. Trong tam giác vuông, hai góc nhọn có tổng $90^\circ$.
 
+**Góc ngoài của tam giác.** Kéo dài cạnh $BC$ về phía $C$, ta có góc ngoài tại đỉnh $C$ là góc kề bù với góc $\widehat{ACB}$.
+
+- Góc ngoài bằng $180^\circ-\widehat C$.
+- Vì $\widehat A+\widehat B+\widehat C=180^\circ$ nên $180^\circ-\widehat C=\widehat A+\widehat B$. Vậy góc ngoài bằng tổng hai góc trong không kề với nó.
+
 ## Ví dụ
 **Ví dụ 1.** Tam giác $MNP$ có $\widehat M=35^\circ$ và $\widehat N=48^\circ$. Tam giác thuộc loại nào?
 
@@ -37,6 +42,16 @@ Tam giác có ba góc nhọn gọi là tam giác nhọn. Nếu có một góc vu
 - Gọi số đo góc nhỏ là $x$, góc lớn là $2x$.
 - Ta có $x+2x=90^\circ$, suy ra $x=30^\circ$. Góc còn lại bằng $60^\circ$.
 - Kiểm tra, $30^\circ+60^\circ+90^\circ=180^\circ$.
+
+**Ví dụ 3.** Tam giác $ABC$ có $\widehat A=50^\circ$, $\widehat B=60^\circ$. Tính góc ngoài tại $C$.
+
+- Cách 1: $\widehat C=180^\circ-110^\circ=70^\circ$, góc ngoài là $180^\circ-70^\circ=110^\circ$.
+- Cách 2: góc ngoài bằng $50^\circ+60^\circ=110^\circ$. Hai cách cho cùng kết quả.
+
+**Ví dụ 4.** Ba góc của một tam giác tỉ lệ với 2, 3, 4. Tính ba góc.
+
+- Gọi ba góc là $2k$, $3k$, $4k$. Ta có $9k=180^\circ$ nên $k=20^\circ$.
+- Ba góc là $40^\circ$, $60^\circ$, $80^\circ$. Cả ba nhỏ hơn $90^\circ$ nên đây là tam giác nhọn.
 
 ## Dễ nhầm
 - Hai góc nhọn chưa đủ để kết luận tam giác nhọn. Cần kiểm tra cả góc thứ ba.
@@ -80,3 +95,18 @@ D. $60^\circ$
 Đáp án: D
 Giải thích: $180^\circ:3=60^\circ$.
 
+5. Tam giác $ABC$ có $\widehat A=45^\circ$, $\widehat B=70^\circ$. Góc ngoài tại đỉnh $C$ bằng bao nhiêu?
+A. $65^\circ$
+B. $115^\circ$
+C. $25^\circ$
+D. $135^\circ$
+Đáp án: B
+Giải thích: Góc ngoài bằng $45^\circ+70^\circ=115^\circ$.
+
+6. Ba góc của một tam giác tỉ lệ với 1, 2, 3. Tam giác đó thuộc loại nào?
+A. Tam giác nhọn
+B. Tam giác tù
+C. Tam giác vuông
+D. Không tồn tại
+Đáp án: C
+Giải thích: $6k=180^\circ$ nên $k=30^\circ$, các góc là $30^\circ$, $60^\circ$, $90^\circ$.

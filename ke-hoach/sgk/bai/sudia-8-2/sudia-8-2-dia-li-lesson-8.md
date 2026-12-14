@@ -31,10 +31,40 @@ Tác động lớn nhất đối với tự nhiên là sự thay đổi chế đ
 
 Hệ sinh thái tự nhiên bị suy giảm nghiêm trọng. Rừng ngập mặn bị thu hẹp diện tích, nhiều loài động thực vật nguy cấp vì mất nơi sống. Diện tích đất nông nghiệp bị thu hẹp do ngập mặn và hoang mạc hóa ở một số vùng.
 
+**Giải pháp ứng phó với biến đổi khí hậu**
+Có hai hướng: giảm nhẹ (làm ít khí nhà kính đi) và thích ứng (sống an toàn trong điều kiện mới).
+
+*Giảm nhẹ*
+- Tiết kiệm điện, tắt thiết bị khi không dùng, dùng đèn LED, đi xe buýt hoặc đi bộ gần nhà.
+- Dùng năng lượng sạch như điện mặt trời, điện gió; trồng thêm cây xanh, bảo vệ rừng vì cây hút khí CO₂.
+- Việt Nam đã cam kết đưa mức phát thải ròng về 0 vào năm 2050.
+
+*Thích ứng*
+- **Trồng rừng ngập mặn** ven biển để giảm sóng, chắn gió bão, giữ đất khỏi sạt lở.
+- **Xây đê, kè, cống ngăn mặn**, nâng cấp hồ chứa để trữ nước mùa khô.
+- **Dùng giống cây chịu hạn, chịu mặn**, chuyển đổi mùa vụ, nuôi xen lúa và tôm.
+- Xây nhà an toàn, nâng cấp hệ thống dự báo, cảnh báo sớm bão và lũ, tập huấn kĩ năng phòng tránh thiên tai.
+
+**Ví dụ giải pháp ở địa phương**
+- Ở đồng bằng sông Cửu Long, nhiều nơi chuyển từ trồng ba vụ lúa sang mô hình lúa - tôm, trồng giống lúa chịu mặn.
+- Rừng ngập mặn ở Cà Mau và Cần Giờ (Thành phố Hồ Chí Minh) vừa giữ đất, vừa là nơi sống của nhiều loài.
+- Ở vùng núi, trồng rừng chống sạt lở; ở thành phố, trồng cây xanh, hạn chế đốt rác để giảm nóng.
+
+Em có thể tham gia: trồng cây ở trường, tiết kiệm nước và điện, phân loại rác, tuyên truyền cho người thân.
+
 ## Ví dụ
 **Ví dụ 1.** Em hãy tìm hiểu vì sao đồng bằng ven biển nước ta thường xuyên bị xâm nhập mặn vào mùa khô.
 Bước 1. Xác định nguyên nhân do mùa cạn lưu lượng nước sông giảm mạnh kết hợp với mực nước biển dâng cao.
 Bước 2. Nước biển mặn lấn sâu vào đất liền qua hệ thống sông ngòi và các tầng nước ngầm ven biển.
+
+**Ví dụ 2.** Một xã ven biển hay bị sóng lớn làm sạt bờ. Nên chọn giải pháp nào?
+Bước 1. Nguyên nhân: sóng và nước biển dâng đánh trực tiếp vào bờ không có cây chắn.
+Bước 2. Giải pháp: trồng dải rừng ngập mặn phía ngoài, kết hợp đắp kè ở những đoạn xung yếu.
+Bước 3. Rừng ngập mặn làm sóng yếu đi, rễ giữ phù sa, còn kè bảo vệ làng. Đây là giải pháp thích ứng.
+
+**Ví dụ 3.** Một lớp học tiết kiệm điện bằng cách tắt đèn, quạt khi ra khỏi lớp. Đó là giải pháp giảm nhẹ hay thích ứng?
+Bước 1. Dùng ít điện thì nhà máy đốt ít than, khí hơn, thải ít khí nhà kính hơn.
+Bước 2. Việc này làm giảm nguyên nhân gây biến đổi khí hậu, nên là giải pháp giảm nhẹ.
 
 ## Dễ nhầm
 - Nhầm lẫn giữa thời tiết nắng nóng theo mùa với xu thế tăng nhiệt độ lâu dài do biến đổi khí hậu toàn cầu.
@@ -75,3 +105,19 @@ C. Hệ sinh thái thảo nguyên cao nguyên.
 D. Hệ sinh thái sa mạc cát khô hạn.
 Đáp án: A
 Giải thích: Hệ sinh thái rừng ngập mặn ven biển chịu ảnh hưởng trực tiếp và nặng nề nhất khi mực nước biển dâng cao làm ngập úng và thay đổi độ mặn.
+
+5. Giải pháp nào sau đây là giải pháp thích ứng với nước biển dâng và xâm nhập mặn?
+A. Dùng nhiều xe máy chạy xăng hơn
+B. Phá rừng ngập mặn để lấy đất nuôi tôm
+C. Tăng việc đốt rơm rạ sau thu hoạch
+D. Trồng rừng ngập mặn và làm giống cây chịu mặn
+Đáp án: D
+Giải thích: Rừng ngập mặn chắn sóng, giữ đất; giống chịu mặn giúp sản xuất khi nước mặn lấn vào. Các việc còn lại làm tình hình xấu hơn.
+
+6. Việc nào sau đây là giải pháp giảm nhẹ biến đổi khí hậu?
+A. Dùng điện mặt trời, tiết kiệm điện và trồng thêm cây xanh
+B. Xây thêm nhà máy đốt than không kiểm soát
+C. Chặt rừng đầu nguồn để mở rộng nương rẫy
+D. Chuyển hết xe buýt thành xe cá nhân
+Đáp án: A
+Giải thích: Năng lượng sạch, tiết kiệm điện và cây xanh giúp giảm khí nhà kính hoặc hút CO₂. Các lựa chọn còn lại làm tăng phát thải.

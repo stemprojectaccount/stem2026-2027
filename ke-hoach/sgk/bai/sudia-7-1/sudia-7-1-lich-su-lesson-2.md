@@ -45,12 +45,25 @@ Lọ hạt tiêu trong bếp nhà em hôm nay khá rẻ. Ở châu Âu thế k�
 - **Giai cấp tư sản**: chủ xưởng, chủ ngân hàng, thương nhân giàu, chủ đồn điền. Họ có của cải nhưng chưa có địa vị chính trị tương xứng.
 - **Giai cấp vô sản**: người làm thuê, không có xưởng, máy móc hay ruộng đất.
 
+**Hành trình từng chuyến (đọc trên lược đồ)**
+- Đi-a-xơ (1487 – 1488): xuất phát từ Bồ Đào Nha, đi dọc bờ biển phía tây châu Phi về phía nam, gặp bão và vòng qua cực Nam châu Phi, sau đó quay về. Nơi này về sau được gọi là mũi Hảo Vọng.
+- Ga-ma (từ 1497): từ Bồ Đào Nha đi vòng mũi Hảo Vọng, lên dọc bờ đông châu Phi, rồi vượt Ấn Độ Dương và tới Ca-li-cút (Ấn Độ) năm 1498. Đây là đường biển thẳng từ châu Âu sang Ấn Độ.
+- Cô-lôm-bô (từ 1492): từ Tây Ban Nha vượt Đại Tây Dương về phía tây, tới quần đảo Ba-ha-ma ở vùng Ca-ri-bê. Ông còn đi thêm ba chuyến nữa, đến khoảng năm 1504, nhưng vẫn tưởng mình đã đến châu Á.
+- Ma-gien-lăng (từ 1519): từ Tây Ban Nha vượt Đại Tây Dương, men theo bờ đông Nam Mỹ, qua eo biển ở cực Nam rồi vào Thái Bình Dương, tới quần đảo Phi-líp-pin. Ông bị giết ở đây năm 1521. Đoàn thuỷ thủ còn lại tiếp tục đi và về Tây Ban Nha năm 1522 với một tàu.
+
+**Cách đọc lược đồ**: nhìn chú giải để biết mỗi màu là một chuyến, theo mũi tên từ nơi xuất phát, ghi các điểm đến, rồi đối chiếu năm.
+
 ## Ví dụ
 **Ví dụ 1.** Vì sao Cô-lôm-bô muốn tới phương Đông mà lại đi về phía tây?
 Bước 1. Ông tin Trái Đất hình cầu, nên đi mãi về phía tây cũng sẽ tới phương Đông.
 Bước 2. Ông không biết giữa đường có châu Mỹ. Vì thế khi gặp đất liền, ông tưởng mình đã tới Ấn Độ.
 
 **Ví dụ 2.** Một xưởng dệt có 50 thợ. Chủ mua khung cửi và lông cừu, trả tiền công và giữ phần lãi. Đây là quan hệ tư bản chủ nghĩa, vì chủ có vốn và công cụ, thợ chỉ có sức lao động.
+
+**Ví dụ 3.** Dựa vào lược đồ, so sánh đường đi của Ga-ma và Cô-lôm-bô.
+Bước 1. Ga-ma đi về phía nam, vòng qua châu Phi rồi sang phía đông tới Ấn Độ.
+Bước 2. Cô-lôm-bô đi về phía tây, vượt Đại Tây Dương và tới vùng Ca-ri-bê.
+Bước 3. Kết luận: hai ông đi hai hướng khác nhau; Ga-ma tới đúng Ấn Độ, còn Cô-lôm-bô tìm ra vùng đất mới ở châu Mỹ.
 
 ## Dễ nhầm
 - Nghĩ Ma-gien-lăng đi trọn vòng quanh Trái Đất. Ông mất ở Phi-líp-pin năm 1521, các thuỷ thủ còn lại hoàn thành chuyến đi.
@@ -93,3 +106,19 @@ C. Lãnh chúa và các hiệp sĩ
 D. Thuỷ thủ và phu khuân vác
 Đáp án: B
 Giải thích: Tư sản là những người có vốn, mở xưởng, ngân hàng, đồn điền và thuê người làm.
+
+5. Ai là người vòng qua cực Nam châu Phi đầu tiên trong các chuyến đi nói trên, nơi sau gọi là mũi Hảo Vọng?
+A. Cô-lôm-bô
+B. Ma-gien-lăng
+C. Đi-a-xơ
+D. Ga-ma
+Đáp án: C
+Giải thích: Đi-a-xơ (1487 – 1488) vòng qua cực Nam châu Phi; Ga-ma sau đó đi tiếp tới Ấn Độ.
+
+6. Đoàn thám hiểm của Ma-gien-lăng sau khi vào Thái Bình Dương đã đến đâu và kết thúc ra sao?
+A. Tới Phi-líp-pin, Ma-gien-lăng bị giết, đoàn còn lại về Tây Ban Nha năm 1522.
+B. Tới Ấn Độ năm 1498 rồi trở về Bồ Đào Nha.
+C. Tới quần đảo Ba-ha-ma năm 1492.
+D. Quay lại Nam Mỹ và định cư tại đó.
+Đáp án: A
+Giải thích: Ma-gien-lăng chết ở Phi-líp-pin năm 1521; đoàn còn lại hoàn thành vòng quanh Trái Đất năm 1522.

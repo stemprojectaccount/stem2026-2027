@@ -49,12 +49,27 @@ Sau này vương triều suy yếu. Giữa thế kỉ XIX, thực dân Anh lật
 - Chữ viết, văn học: chữ Phạn được dùng để sáng tác. Nổi tiếng có vở kịch Sơ-cun-tơ-la của Ka-li-đa-sa.
 - Kiến trúc: chùa hang A-gian-ta, tháp Cu-túp Mi-na, lăng Ta-giơ Ma-han.
 
+**Điều kiện tự nhiên Ấn Độ**
+- Vị trí: ở Nam Á, ba mặt giáp Ấn Độ Dương, thuận lợi cho buôn bán đường biển.
+- Địa hình: phía bắc là dãy Hi-ma-lay-a chắn gió lạnh; ở giữa là đồng bằng sông Ấn – Hằng rộng, đất phù sa màu mỡ; phía nam là sơn nguyên Đê-can.
+- Khí hậu nhiệt đới gió mùa, có mùa mưa và mùa khô. Nhờ vậy nông nghiệp (lúa, bông, mía) phát triển, nhưng hạn hán và lũ lụt cũng thường xảy ra.
+
+**Sự ra đời và cách cai trị**
+- Gúp-ta: lập đầu thế kỉ IV ở miền Bắc, sau thời kì chia cắt. Vua đứng đầu, dưới có quan lại cai quản các vùng. Xã hội chia thành các đẳng cấp (Bà-la-môn, Sát-đế-lị, Phệ-xá, Thủ-đà-la); nông dân sống trong các làng.
+- Đê-li: năm 1206 người Hồi giáo gốc Thổ lập vương quốc ở Đê-li; đứng đầu là vua (Xuy-tan), do các triều đại nối nhau cai trị. Kinh tế dựa vào nông nghiệp, thu thuế ruộng đất, thủ công dệt và buôn bán phát triển ở các thành thị.
+- Mô-gôn: năm 1526, Ba-bua đánh bại quân Đê-li ở Pa-ni-pát và lập vương triều. Bộ máy nhà nước tập trung hơn dưới thời A-cơ-ba; thủ công nghiệp dệt bông, buôn bán với nước ngoài phát triển mạnh.
+
 ## Ví dụ
 **Ví dụ 1.** Vì sao xã hội thời A-cơ-ba ổn định hơn thời Đê-li?
 Bước 1. Thời Đê-li, người không theo Hồi giáo bị phân biệt nên bất bình.
 Bước 2. A-cơ-ba dùng người tài, không kể tôn giáo, và đánh thuế hợp lí hơn. Mâu thuẫn giảm, kinh tế có điều kiện phát triển.
 
 **Ví dụ 2.** Lăng Ta-giơ Ma-han được vua Sa Gia-han cho xây ở thế kỉ XVII để tưởng nhớ hoàng hậu. Mái vòm tròn và các tháp cao mang nét Hồi giáo, hoạ tiết hoa sen mang nét Ấn Độ. Công trình cho thấy hai nền văn hoá đã hoà vào nhau.
+
+**Ví dụ 3.** Vì sao đồng bằng sông Ấn – Hằng quan trọng với các vương triều Ấn Độ?
+Bước 1. Đồng bằng do phù sa sông bồi đắp nên đất rất màu mỡ.
+Bước 2. Khí hậu gió mùa có mưa, thuận lợi trồng lúa và bông.
+Bước 3. Nông nghiệp phát triển giúp nhà nước thu được thuế và nuôi quân, vì thế các vương triều đều đặt trung tâm ở vùng này.
 
 ## Dễ nhầm
 - Lẫn vương triều Mô-gôn với đế quốc Mông Cổ. Mô-gôn là triều đại ở Ấn Độ, bắt đầu từ năm 1526.
@@ -97,3 +112,19 @@ C. Tháp Cu-túp Mi-na
 D. Cung Tử Cấm Thành
 Đáp án: A
 Giải thích: Ta-giơ Ma-han là lăng mộ đá trắng thời Mô-gôn. A-gian-ta là chùa đục trong núi, Cu-túp Mi-na là tháp thời Đê-li, Tử Cấm Thành ở Trung Quốc.
+
+5. Dãy núi nào ở phía bắc Ấn Độ chắn gió lạnh từ phương bắc?
+A. An-pơ
+B. Hi-ma-lay-a
+C. U-ran
+D. An-đét
+Đáp án: B
+Giải thích: Hi-ma-lay-a nằm ở phía bắc Nam Á, rất cao nên chắn gió lạnh từ phương bắc.
+
+6. Ba-bua đánh bại quân Đê-li ở Pa-ni-pát năm nào và lập vương triều nào?
+A. Năm 1206, vương triều Gúp-ta
+B. Năm 1526, vương triều Mô-gôn
+C. Năm 1857, vương triều Đê-li
+D. Năm 1526, vương triều Gúp-ta
+Đáp án: B
+Giải thích: Năm 1526 Ba-bua lập vương triều Mô-gôn; vương triều Gúp-ta ra đời đầu thế kỉ IV, Đê-li năm 1206.

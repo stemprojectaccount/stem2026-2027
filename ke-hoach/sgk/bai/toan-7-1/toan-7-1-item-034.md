@@ -23,6 +23,13 @@ Khi vẽ bằng phần mềm, hãy chọn công cụ thể hiện đúng quan h�
 - **Đường trung trực.** Vẽ đoạn $AB$, chọn công cụ Đường trung trực rồi chọn đoạn vừa vẽ. Dùng Giao điểm để đánh dấu nơi đường trung trực gặp $AB$.
 - **Phân giác.** Với góc $AOB$, chọn công cụ Phân giác rồi chọn lần lượt $A,O,B$. Đỉnh góc đứng thứ hai. Nếu phần mềm hiện cả đường thẳng, lấy điểm $M$ trên phần nằm trong góc rồi dùng công cụ Tia để tạo tia $OM$.
 
+**Trung tuyến, đường cao, trọng tâm, trực tâm.** Vẽ tam giác $ABC$ bằng công cụ Đa giác.
+
+- Trung tuyến: chọn Trung điểm hoặc Tâm, nhấn vào cạnh $BC$ để có trung điểm $M$. Dùng Đoạn thẳng nối $A$ với $M$ được trung tuyến $AM$. Làm tương tự với hai cạnh còn lại.
+- Ba trung tuyến cắt nhau tại một điểm. Chọn Giao điểm, nhấn hai trung tuyến để có trọng tâm $G$.
+- Đường cao: chọn công cụ Đường vuông góc, nhấn đỉnh $A$ rồi nhấn đường thẳng $BC$. Giao điểm của đường vuông góc với $BC$ là chân đường cao $H$. Nối $A$ với $H$ được đường cao $AH$.
+- Ba đường cao (hoặc đường thẳng chứa chúng) cắt nhau tại trực tâm. Kéo một đỉnh sang vị trí để góc tù, em sẽ thấy trực tâm nằm ngoài tam giác, còn trọng tâm luôn nằm trong tam giác.
+
 ## Ví dụ
 **Ví dụ 1.** Dựng tam giác $ABC$ biết $AB=6$, $AC=4$ và $\widehat{BAC}=60^\circ$.
 
@@ -35,6 +42,13 @@ Khi vẽ bằng phần mềm, hãy chọn công cụ thể hiện đúng quan h�
 
 - Dựng đường trung trực $d$ của $AB$. Chọn Điểm trên đối tượng để tạo $P$ thuộc $d$.
 - Đo $PA$ và $PB$. Kéo $P$ dọc theo $d$. Hai độ dài có thể cùng thay đổi nhưng luôn bằng nhau vì $P$ thuộc đường trung trực.
+
+**Ví dụ 3.** Dùng GeoGebra kiểm tra tính chất của trọng tâm.
+
+- Dựng trung tuyến $AM$ và $BN$, lấy giao điểm $G$.
+- Dùng công cụ Khoảng cách hoặc Độ dài để đo $AM$, $AG$, $GM$. Giả sử $AM=9$ cm.
+- Khi đó $AG=\frac23\cdot9=6$ cm và $GM=9-6=3$ cm, nên $AG=2\cdot GM$.
+- Kéo các đỉnh cho tam giác thay đổi. Độ dài đổi nhưng tỉ số $AG:GM$ vẫn bằng 2, nên đó là tính chất chung của mọi tam giác.
 
 ## Dễ nhầm
 - Khi tạo góc, đổi thứ tự hai điểm đầu sẽ thay đổi tâm quay.
@@ -78,3 +92,18 @@ D. $PA=PB$
 Đáp án: D
 Giải thích: Mỗi vị trí của $P$ đều cách đều hai đầu mút.
 
+5. Ba đường trung tuyến của một tam giác cắt nhau tại điểm nào?
+A. Trọng tâm
+B. Trực tâm
+C. Trung điểm một cạnh
+D. Một đỉnh của tam giác
+Đáp án: A
+Giải thích: Giao điểm của ba trung tuyến gọi là trọng tâm của tam giác.
+
+6. Trong tam giác $ABC$, trung tuyến $AM=12$ cm và $G$ là trọng tâm. Độ dài $AG$ bằng bao nhiêu?
+A. 4 cm
+B. 6 cm
+C. 8 cm
+D. 9 cm
+Đáp án: C
+Giải thích: $AG=\frac23\cdot12=8$ cm.

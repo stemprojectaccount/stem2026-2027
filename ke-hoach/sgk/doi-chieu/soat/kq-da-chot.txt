@@ -1,0 +1,4 @@
+anh-9-1-unit-6 | 4 | D → A | Đáp án đang ghi D (New) trái với GT nói "traditional" là từ trái nghĩa của modern; đổi dòng "=> D" thành "=> A". New đồng nghĩa với modern nên D sai.
+anh-9-2-unit-10 | 4 | C → X | Hai phương án cùng đúng: A "we reduce waste" là câu điều kiện loại 0 hoàn toàn đúng ngữ pháp. Sửa A thành "reducing" (hoặc "are reducing"), giữ "=> C".
+sudia-9-2-dia-li-lesson-18 | 2 | A → B | Đáp án ghi A (đường sắt tốc độ cao) lệch với GT nói đường bộ cao tốc và đường vành đai là hạ tầng cốt lõi, tức phương án B. Đổi "=> A" thành "=> B" (đường sắt tốc độ cao xuyên quốc gia còn chưa vận hành).
+van-9-2-item-062 | 4 | C → C | Đáp án đúng nhưng dòng giải thích viết "Giải thích đúng: C. ..." thay vì "GT: ..." nên bộ đọc có thể bỏ sót giải thích. Đổi thành "GT: Mục đích chính của việc đọc văn học là bồi đắp tâm hồn, phát triển tư duy và năng lực cảm thụ thẩm mỹ cho học sinh."

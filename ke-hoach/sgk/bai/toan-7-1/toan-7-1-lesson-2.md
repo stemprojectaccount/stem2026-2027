@@ -26,6 +26,12 @@ Phép cộng và phép nhân có tính giao hoán, kết hợp. Khi nhiều tíc
 
 Bỏ ngoặc có dấu cộng phía trước thì giữ nguyên dấu các số hạng. Bỏ ngoặc có dấu trừ phía trước thì đổi dấu tất cả số hạng trong ngoặc.
 
+**Bài toán chuyển động và đo đạc.** Trong Vật lí, ta dùng ba đại lượng: quãng đường $s$, vận tốc $v$, thời gian $t$, với $s=v\cdot t$, $v=s:t$, $t=s:v$.
+
+- Các đại lượng thường là số thập phân hoặc phân số, như $0{,}75$ giờ hay $\frac23$ giờ. Em tính bằng các quy tắc đã học ở trên.
+- Đơn vị phải khớp nhau. Vận tốc km/h thì quãng đường tính bằng km, thời gian tính bằng giờ.
+- Trong đo đạc, chia một đoạn dài cho độ dài một mảnh nhỏ cho biết số mảnh cắt được.
+
 ## Ví dụ
 **Ví dụ 1.** Tính $0{,}75-(\frac14-\frac23)$.
 
@@ -37,6 +43,16 @@ Bỏ ngoặc có dấu cộng phía trước thì giữ nguyên dấu các số 
 - Phần còn lại chiếm $1-\frac38=\frac58$ lượng ban đầu.
 - Lượng nước còn lại là $2{,}4\cdot\frac58=1{,}5$ lít.
 - Số cốc là $1{,}5:0{,}25=\frac32\cdot4=6$.
+
+**Ví dụ 3.** Một xe đạp đi được $12{,}6$ km trong $\frac34$ giờ. Tính vận tốc.
+
+- Vận tốc là $v=12{,}6:\frac34=12{,}6:0{,}75$.
+- Ta có $12{,}6:0{,}75=16{,}8$ km/h. Thử lại, $16{,}8\cdot0{,}75=12{,}6$.
+
+**Ví dụ 4.** Một ô tô chạy với vận tốc 54 km/h trong $\frac23$ giờ. Sau đó một tấm vải dài $7{,}5$ m được cắt thành các mảnh dài $\frac34$ m. Tính quãng đường ô tô đi và số mảnh vải.
+
+- Quãng đường là $54\cdot\frac23=36$ km.
+- Số mảnh vải là $7{,}5:\frac34=\frac{15}{2}\cdot\frac43=10$ mảnh.
 
 ## Dễ nhầm
 - Khi chia, chỉ đảo phân số làm số chia.
@@ -80,3 +96,18 @@ D. 0,7
 Đáp án: C
 Giải thích: Đặt thừa số chung được $0{,}7(13-3)=7$.
 
+5. Một người đi bộ đi 36 km hết $1{,}5$ giờ. Vận tốc trung bình là bao nhiêu?
+A. 54 km/h
+B. 24 km/h
+C. 36 km/h
+D. 27 km/h
+Đáp án: B
+Giải thích: $v=36:1{,}5=24$ km/h.
+
+6. Một xe chạy với vận tốc 48 km/h trong $\frac56$ giờ. Quãng đường xe đi được là bao nhiêu?
+A. $57{,}6$ km
+B. 8 km
+C. 40 km
+D. 288 km
+Đáp án: C
+Giải thích: $s=48\cdot\frac56=40$ km.

@@ -24,6 +24,13 @@ Tam giác $PAB$ có $PA=PB$ được gọi là **tam giác cân tại $P$**. Hai
 
 Để dựng bằng compa, chọn bán kính lớn hơn nửa độ dài $AB$. Giữ nguyên độ mở, vẽ hai đường tròn tâm $A$ và $B$. Nối hai giao điểm của chúng. Mỗi giao điểm cách đều $A,B$ nên đường vừa dựng là trung trực của $AB$.
 
+**Giải thích tính chất tam giác cân.**
+
+- Tam giác $ABC$ cân tại $A$. Kẻ tia phân giác $AD$ của góc $A$, $D$ thuộc $BC$. Hai tam giác $ABD$ và $ACD$ có $AB=AC$, $\widehat{BAD}=\widehat{CAD}$ và $AD$ chung. Theo c.g.c, chúng bằng nhau nên $\widehat B=\widehat C$.
+- Ngược lại, nếu $\widehat B=\widehat C$, kẻ phân giác $AD$. Khi đó $\widehat{ADB}=180^\circ-\widehat B-\widehat{BAD}=180^\circ-\widehat C-\widehat{CAD}=\widehat{ADC}$. Hai tam giác $ABD$ và $ACD$ bằng nhau theo g.c.g, suy ra $AB=AC$.
+
+**Dấu hiệu nhận biết.** Tam giác có hai cạnh bằng nhau, hoặc hai góc bằng nhau, là tam giác cân. Đỉnh cân là đỉnh chung của hai cạnh bằng nhau.
+
 ## Ví dụ
 **Ví dụ 1.** Tam giác $ABC$ cân tại $A$, góc $A$ bằng $44^\circ$. Tính hai góc đáy.
 
@@ -34,6 +41,16 @@ Tam giác $PAB$ có $PA=PB$ được gọi là **tam giác cân tại $P$**. Hai
 
 - Cả $P$ và $Q$ đều cách đều $A,B$ nên $PQ$ là đường trung trực của $AB$.
 - Do đó $H$ là trung điểm của $AB$, suy ra $AH=8:2=4$ cm.
+
+**Ví dụ 3.** Tam giác có hai góc $50^\circ$ và $80^\circ$. Tam giác có cân không?
+
+- Góc thứ ba là $180^\circ-(50^\circ+80^\circ)=50^\circ$.
+- Có hai góc bằng nhau, cùng $50^\circ$, nên tam giác cân. Đỉnh cân là đỉnh của góc $80^\circ$.
+
+**Ví dụ 4.** Tam giác $ABC$ cân tại $A$ có chu vi 36 cm, đáy $BC=10$ cm. Tính cạnh bên.
+
+- Hai cạnh bên có tổng $36-10=26$ cm.
+- Vì $AB=AC$ nên mỗi cạnh dài $26:2=13$ cm.
 
 ## Dễ nhầm
 - Đường qua trung điểm chưa chắc là trung trực. Phải kiểm tra cả tính vuông góc.
@@ -77,3 +94,18 @@ D. Không xác định được
 Đáp án: C
 Giải thích: Đối diện góc $A$ là $BC$, đối diện góc $C$ là $AB$.
 
+5. Tam giác $ABC$ có $\widehat A=40^\circ$, $\widehat B=70^\circ$. Tam giác cân tại đỉnh nào?
+A. $A$
+B. $B$
+C. $C$
+D. Không cân
+Đáp án: A
+Giải thích: $\widehat C=70^\circ=\widehat B$ nên $AB=AC$, tam giác cân tại $A$.
+
+6. Tam giác $ABC$ cân tại $A$ có chu vi 40 cm, đáy $BC=12$ cm. Cạnh bên $AB$ bằng bao nhiêu?
+A. 28 cm
+B. 14 cm
+C. 7 cm
+D. 20 cm
+Đáp án: B
+Giải thích: $(40-12):2=14$ cm.

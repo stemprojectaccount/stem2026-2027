@@ -1,0 +1,61 @@
+### khtn-7-1-lesson-1
+ke-hoach/sgk/bai/khtn-7-1/khtn-7-1-lesson-1.md
+- [MONG] Làm được báo cáo, thuyết trình → Có cấu trúc báo cáo; thiếu kĩ năng thuyết trình: bố cục slide, cách nói, trả lời câu hỏi; thêm mẫu báo cáo
+
+### khtn-7-1-lesson-3
+ke-hoach/sgk/bai/khtn-7-1/khtn-7-1-lesson-3.md
+- [MONG] Viết công thức hoá học và đọc tên của 20 nguyên tố đầu tiên → Chỉ có vài nguyên tố; thêm bảng đầy đủ 20 nguyên tố đầu (tên, kí hiệu, khối lượng, cách đọc) và bài tập tra
+
+### khtn-7-1-lesson-6
+ke-hoach/sgk/bai/khtn-7-1/khtn-7-1-lesson-6.md
+- [MONG] Mô hình electron của khí hiếm; liên kết cộng hoá trị: H2, Cl2, NH3, H2O, CO2, N2 → Chỉ có H2; thêm sơ đồ dùng chung electron của Cl2, N2, H2O, NH3, CO2 và cấu hình khí hiếm (He, Ne, Ar)
+- [MONG] Sự hình thành liên kết ion theo nguyên tắc cho nhận electron: NaCl, MgO → Chỉ có ví dụ Na-F; thêm sơ đồ hình thành NaCl, MgO và cách viết ion có lớp vỏ khí hiếm
+- [MONG] Khác nhau về tính chất giữa chất ion và chất cộng hoá trị → Có thể rắn, nóng chảy cao, dẫn điện kém; thiếu độ tan, dẫn điện khi nóng chảy hoặc hoà tan; thêm bảng so sánh
+
+### khtn-7-1-lesson-7
+ke-hoach/sgk/bai/khtn-7-1/khtn-7-1-lesson-7.md
+- [THIEU] Xác định công thức hợp chất từ phần trăm nguyên tố và khối lượng phân tử → Thêm cách lập tỉ lệ khối lượng nguyên tử/phần trăm, tìm số nguyên tử mỗi nguyên tố với khối lượng phân tử; ví dụ và bài tập
+
+### khtn-7-1-lesson-10
+ke-hoach/sgk/bai/khtn-7-1/khtn-7-1-lesson-10.md
+- [MONG] Từ đồ thị quãng đường - thời gian tìm quãng đường, tốc độ, thời gian → Có đọc quãng đường, thời gian; thiếu tính tốc độ từ độ dốc đồ thị và ví dụ nhiều đoạn chuyển động
+
+### khtn-7-1-lesson-12
+ke-hoach/sgk/bai/khtn-7-1/khtn-7-1-lesson-12.md
+- [MONG] Thí nghiệm tạo sóng âm chứng tỏ truyền được trong chất rắn, lỏng, khí → Có nêu kết luận nhưng thiếu thí nghiệm (gảy đàn, gõ thanh kim loại, âm trong nước) với các bước
+
+### khtn-7-1-lesson-13
+ke-hoach/sgk/bai/khtn-7-1/khtn-7-1-lesson-13.md
+- [MONG] Từ hình ảnh hoặc đồ thị xác định biên độ và tần số sóng âm → Thêm cách đọc biên độ, chu kì, tần số từ đồ thị dao động kí và ví dụ số
+- [MONG] Độ cao của âm liên hệ với tần số; dùng nhạc cụ, dao động kí → Thêm thí nghiệm thước thép, đàn, dao động kí; phạm vi tần số nghe được (hạ âm, siêu âm)
+
+### khtn-7-1-lesson-15
+ke-hoach/sgk/bai/khtn-7-1/khtn-7-1-lesson-15.md
+- [MONG] Vẽ vùng tối do nguồn sáng rộng và do nguồn sáng hẹp → Chỉ nhắc nguồn rộng; thêm hình vẽ vùng tối và vùng nửa tối với nguồn hẹp, kèm cách vẽ
+
+### khtn-7-1-lesson-16
+ke-hoach/sgk/bai/khtn-7-1/khtn-7-1-lesson-16.md
+- [MONG] Thí nghiệm rút ra và phát biểu định luật phản xạ ánh sáng → Có phát biểu định luật; thiếu thí nghiệm đo góc tới, góc phản xạ bằng gương phẳng và bảng số liệu
+
+### khtn-7-1-lesson-19
+ke-hoach/sgk/bai/khtn-7-1/khtn-7-1-lesson-19.md
+- [MONG] Khái niệm từ phổ; tạo từ phổ bằng mạt sắt và nam châm → Thêm các bước rải mạt sắt trên tấm nhựa, gõ nhẹ, quan sát và vẽ từ phổ
+- [MONG] Trái Đất có từ trường; cực Bắc địa từ khác cực Bắc địa lí → Chỉ nhắc ngắn; thêm hình từ trường Trái Đất, độ lệch giữa cực địa từ và cực địa lí, lệch từ
+
+### khtn-7-2-lesson-22
+ke-hoach/sgk/bai/khtn-7-2/khtn-7-2-lesson-22.md
+- [MONG] Giải thích ý nghĩa thực tiễn của trồng và bảo vệ cây xanh → Thêm điều hoà không khí, giảm CO2, cung cấp thức ăn và O2, chống xói mòn; kết nối với việc trồng cây
+
+### khtn-7-2-lesson-31
+ke-hoach/sgk/bai/khtn-7-2/khtn-7-2-lesson-31.md
+- [MONG] Con đường trao đổi nước và nhu cầu sử dụng nước ở động vật (người) → Có đường vào và ra của nước; thiếu nhu cầu nước theo tuổi, hoạt động (khoảng lít/ngày) và hậu quả thiếu nước
+- [MONG] Vận chuyển các chất ở động vật; hai vòng tuần hoàn ở người → Mô tả sơ lược; thêm sơ đồ tim, động mạch, tĩnh mạch, mao mạch, máu đỏ thẫm và đỏ tươi qua hai vòng
+- [MONG] Vận dụng trao đổi chất ở động vật: dinh dưỡng, vệ sinh ăn uống → Thêm khẩu phần cân đối, an toàn thực phẩm, rửa tay, bệnh đường tiêu hoá và cách phòng
+
+### khtn-7-2-lesson-35
+ke-hoach/sgk/bai/khtn-7-2/khtn-7-2-lesson-35.md
+- [MONG] Thực hành quan sát, ghi chép, trình bày tập tính động vật → Chỉ gợi ý quan sát ngoài lớp; thêm mẫu bảng ghi chép tập tính, thời gian quan sát, cách trình bày kết quả
+
+### khtn-7-2-lesson-36
+ke-hoach/sgk/bai/khtn-7-2/khtn-7-2-lesson-36.md
+- [MONG] Mô phân sinh trên sơ đồ cắt ngang thân cây Hai lá mầm; chức năng → Có mô phân sinh đỉnh, bên; thiếu sơ đồ cắt ngang thân cây Hai lá mầm để chỉ vị trí mô phân sinh

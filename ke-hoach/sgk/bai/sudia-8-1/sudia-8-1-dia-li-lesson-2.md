@@ -49,6 +49,13 @@ Một bạn ở Lào Cai đi học phải leo dốc, một bạn ở Cần Thơ 
 - Vùng đồi núi hợp trồng rừng, cây công nghiệp, chăn nuôi gia súc lớn, làm thuỷ điện, nhưng đi lại khó và hay có lũ quét, sạt lở.
 - Đồng bằng hợp trồng lúa, nuôi thuỷ sản và tập trung dân cư.
 
+**Bờ biển và thềm lục địa**
+- Bờ biển nước ta dài khoảng 3 260 km, chạy từ Móng Cái (tỉnh Quảng Ninh) đến Hà Tiên (tỉnh An Giang).
+- **Bờ biển bồi tụ:** ở nơi có đồng bằng châu thổ lớn như ven biển Bắc Bộ và Nam Bộ. Bờ thấp, phẳng, có bãi bùn, rừng ngập mặn; phù sa sông làm đất lấn dần ra biển.
+- **Bờ biển mài mòn:** ở nơi núi đá, núi lan ra sát biển, nhất là miền Trung và vùng vịnh Hạ Long. Bờ khúc khuỷu, nhiều vịnh, vũng, mũi đá, đảo nhỏ, sóng làm đá bị bào mòn và sạt lở. Nhiều vũng vịnh sâu, kín gió như Vân Phong, Cam Ranh rất thuận lợi để xây cảng nước sâu.
+- **Thềm lục địa:** là phần đáy biển nông nối liền với đất liền, thoải và thấp dần ra biển, độ sâu khoảng 200 m. Thềm lục địa rộng ở vịnh Bắc Bộ và phía nam, nhưng hẹp và dốc ở miền Trung, nơi núi sát biển.
+- **Giá trị kinh tế:** thềm lục địa có dầu mỏ, khí tự nhiên, nhiều cá, tôm; bờ biển có thể xây cảng, làm muối, nuôi trồng thuỷ sản và phát triển du lịch biển.
+
 ## Ví dụ
 **Ví dụ 1.** Diện tích đồi núi nước ta khoảng bao nhiêu?
 Bước 1. Diện tích vùng đất khoảng 331 nghìn km².
@@ -56,6 +63,11 @@ Bước 2. Đồi núi chiếm $\frac{3}{4}$, ta lấy $331 \times \frac{3}{4} \
 Bước 3. Vậy đồi núi rộng khoảng 248 nghìn km².
 
 **Ví dụ 2.** Vì sao Đồng bằng sông Hồng có những ô đất trũng không được phù sa bồi hằng năm? Đê ngăn nước lũ tràn vào đồng nên phù sa chỉ lắng ở ngoài đê. Đồng bằng sông Cửu Long không có đê lớn, nước lũ mang phù sa vào ruộng.
+
+**Ví dụ 3.** Vì sao bờ biển Nam Định thấp, phẳng, còn bờ biển Khánh Hoà có nhiều vịnh sâu?
+Bước 1. Nam Định (nay thuộc tỉnh Ninh Bình) nằm ở rìa Đồng bằng sông Hồng, phù sa bồi đắp nên bờ biển thấp, phẳng, đất lấn dần ra biển.
+Bước 2. Ở Khánh Hoà, núi đá lan ra sát biển, sóng mài mòn, tạo vịnh Cam Ranh, Vân Phong.
+Bước 3. Vịnh sâu, kín gió hợp xây cảng, còn bờ bồi tụ hợp làm muối và nuôi thuỷ sản.
 
 ## Dễ nhầm
 - Nghe "ba phần tư là đồi núi" rồi nghĩ nước ta toàn núi cao. Phần lớn là đồi núi thấp dưới 1 000 m.
@@ -98,3 +110,19 @@ C. Làm ruộng bậc thang và giữ rừng ở phía trên
 D. Đắp đê dọc sông suối để ngăn nước mưa
 Đáp án: C
 Giải thích: Bậc thang làm nước chảy chậm lại, rừng giữ đất và nước. Chặt rừng hay cày dọc dốc làm đất trôi nhanh hơn.
+
+5. Bờ biển nước ta dài khoảng bao nhiêu và chạy từ đâu đến đâu?
+A. Khoảng 1 650 km, từ Hạ Long đến Cà Mau
+B. Khoảng 5 000 km, từ Hải Phòng đến Đà Nẵng
+C. Khoảng 3 260 km, từ Móng Cái đến Hà Tiên
+D. Khoảng 2 000 km, từ Móng Cái đến Vũng Tàu
+Đáp án: C
+Giải thích: Bờ biển nước ta dài khoảng 3 260 km, từ Móng Cái (Quảng Ninh) đến Hà Tiên (nay thuộc An Giang).
+
+6. Bờ biển mài mòn thường gặp ở đâu và có đặc điểm gì?
+A. Ven Đồng bằng sông Cửu Long, thấp phẳng, nhiều bãi bùn
+B. Nơi núi đá lan sát biển như miền Trung, bờ khúc khuỷu, nhiều vịnh
+C. Ở vùng cửa sông lớn, đất lấn dần ra biển
+D. Ở các đồng bằng rộng, không có đảo và vịnh
+Đáp án: B
+Giải thích: Bờ mài mòn có núi đá sát biển, sóng bào mòn tạo mũi đá, vịnh, vũng. Bờ thấp, phẳng, lấn ra biển là bờ bồi tụ.

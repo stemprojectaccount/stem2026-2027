@@ -1,0 +1,60 @@
+### toan-6-1-item-036
+ke-hoach/sgk/bai/toan-6-1/toan-6-1-item-036.md
+- [MONG] HĐ vận dụng công thức diện tích, thể tích: đo đạc đồ vật → Có đo diện tích phòng; thiếu thể tích và diện tích bề mặt đồ vật các hình đã học
+
+### toan-6-1-item-037
+ke-hoach/sgk/bai/toan-6-1/toan-6-1-item-037.md
+- [MONG] Dùng phần mềm hỗ trợ học hình học; vẽ tam giác đều, hình vuông, hình chữ nhật, thoi, bình hành, thang cân, hình đối xứng → Có tam giác đều, thoi, lục giác, đối xứng; thiếu hướng dẫn dựng hình chữ nhật, hình vuông, bình hành, thang cân
+
+### toan-6-1-lesson-6
+ke-hoach/sgk/bai/toan-6-1/toan-6-1-lesson-6.md
+- [MONG] Vận dụng tính chất phép tính (kể cả luỹ thừa) để tính nhẩm, tính nhanh hợp lí → Thêm ví dụ tính nhanh có luỹ thừa (như 2^5·5^5, 4^3·25^3) và tính nhẩm kết hợp luỹ thừa với phân phối
+- [MỎNG] bài mới có 1763 kí tự
+
+### toan-6-1-lesson-11
+ke-hoach/sgk/bai/toan-6-1/toan-6-1-lesson-11.md
+- [MONG] Xác định ước chung, ước chung lớn nhất của hai hoặc ba số tự nhiên → Chỉ có ví dụ hai số; thêm ví dụ tìm ƯCLN, ƯC của ba số và cách dùng ƯCLN trong bài toán chia nhóm
+
+### toan-6-1-lesson-12
+ke-hoach/sgk/bai/toan-6-1/toan-6-1-lesson-12.md
+- [MONG] Xác định bội chung, bội chung nhỏ nhất của hai hoặc ba số tự nhiên → Chỉ có ví dụ hai số; thêm ví dụ BCNN ba số, liệt kê bội chung bằng BCNN
+
+### toan-6-1-lesson-14
+ke-hoach/sgk/bai/toan-6-1/toan-6-1-lesson-14.md
+- [MONG] Giải quyết vấn đề thực tiễn gắn với phép tính số nguyên (tính lỗ lãi khi buôn bán) → Thêm ví dụ lỗ lãi buôn bán, dư nợ, độ cao âm; hiện chỉ có nhiệt độ
+
+### toan-6-1-lesson-17
+ke-hoach/sgk/bai/toan-6-1/toan-6-1-lesson-17.md
+- [MỎNG] bài mới có 1747 kí tự
+
+### toan-6-1-lesson-19
+ke-hoach/sgk/bai/toan-6-1/toan-6-1-lesson-19.md
+- [MONG] Vẽ hình chữ nhật, hình thoi, hình bình hành bằng dụng cụ học tập → Thiếu cách vẽ hình bình hành bằng thước, ê ke (hai cặp cạnh song song); thêm ví dụ có số đo
+
+### toan-6-1-lesson-21
+ke-hoach/sgk/bai/toan-6-1/toan-6-1-lesson-21.md
+- [MONG] Nhận biết hình phẳng trong tự nhiên có trục đối xứng (hình ảnh 2 chiều) → Thêm ví dụ lá cây, cánh bướm, hoa có trục đối xứng; cách xác định trục trên hình ảnh
+- [MONG] HĐ đối xứng: gấp giấy, sưu tầm hình có trục/tâm đối xứng → Có gấp giấy trái tim; thêm hoạt động sưu tầm hình tự nhiên và gấp hình có tâm đối xứng
+
+### toan-6-1-lesson-22
+ke-hoach/sgk/bai/toan-6-1/toan-6-1-lesson-22.md
+- [MONG] Nhận biết hình phẳng trong thế giới tự nhiên có tâm đối xứng (hình ảnh 2 chiều) → Thêm ví dụ hoa, bông tuyết, sao biển có tâm đối xứng; cách xác định tâm trên hình ảnh
+- [THIEU] Nhận biết tính đối xứng trong Toán học, tự nhiên, nghệ thuật, kiến trúc, công nghệ chế tạo → Thêm mục đối xứng trong kiến trúc, hoa văn, logo, chế tạo máy kèm ví dụ nhận biết
+- [THIEU] Nhận biết vẻ đẹp tự nhiên biểu hiện qua tính đối xứng (thực vật, động vật) → Thêm ví dụ thực vật, động vật có trục hoặc tâm đối xứng, phân loại hình ảnh
+
+### toan-6-2-item-033
+ke-hoach/sgk/bai/toan-6-2/toan-6-2-item-033.md
+- [THIEU] HĐ tài chính: gửi tiết kiệm, vay vốn; tính lỗ, lãi, dư nợ, lãi suất → Thêm hoạt động tính lãi tiền gửi tiết kiệm, vay vốn, dư nợ với số liệu giả định
+- [MONG] HĐ tài chính: trả đúng hoá đơn, tính tiền thừa, ghi chép thu chi, giữ hoá đơn → Thêm tính tiền thừa khi mua hàng, đọc hoá đơn và mẫu sổ ghi thu nhập chi tiêu
+
+### toan-6-2-item-034
+ke-hoach/sgk/bai/toan-6-2/toan-6-2-item-034.md
+- [THIEU] HĐ liên môn: đọc bảng biểu Lịch sử và Địa lí 6; thu thập nhiệt độ một tuần, nhận xét → Thêm hoạt động thu thập nhiệt độ địa phương một tuần, vẽ biểu đồ, nhận xét thời tiết
+
+### toan-6-2-lesson-25
+ke-hoach/sgk/bai/toan-6-2/toan-6-2-lesson-25.md
+- [MONG] Nhận biết số đối của một phân số → Số đối chỉ nhắc trong bài cộng trừ; thêm định nghĩa, kí hiệu, ví dụ tìm số đối ở bài 23 hoặc 24
+
+### toan-6-2-lesson-27
+ke-hoach/sgk/bai/toan-6-2/toan-6-2-lesson-27.md
+- [MONG] Giải quyết vấn đề thực tiễn với phân số (bài toán chuyển động trong Vật lí) → Thêm bài toán chuyển động (quãng đường, thời gian dạng phân số) và phép tính với hỗn số

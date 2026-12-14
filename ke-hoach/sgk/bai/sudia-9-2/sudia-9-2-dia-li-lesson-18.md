@@ -49,7 +49,7 @@ A. Hệ thống đường sắt tốc độ cao xuyên quốc gia
 B. Các tuyến đường bộ cao tốc và đường vành đai
 C. Mạng lưới đường mòn Hồ Chí Minh qua miền núi
 D. Hệ thống đường giao thông nông thôn liên xã
-Đáp án: A
+Đáp án: B
 Giải thích: Các tuyến đường bộ cao tốc và hệ thống đường vành đai là hạ tầng cốt lõi giúp rút ngắn thời gian và tăng cường kết nối giao thương giữa hai vùng kinh tế.
 
 3. Kết nối liên vùng giữa Đông Nam Bộ và Tây Nguyên mang lại ý nghĩa nổi bật nào về mặt kinh tế?

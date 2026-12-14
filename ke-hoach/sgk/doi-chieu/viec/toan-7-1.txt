@@ -1,0 +1,60 @@
+### toan-7-1-item-034
+ke-hoach/sgk/bai/toan-7-1/toan-7-1-item-034.md
+- [MONG] Dùng phần mềm hỗ trợ học hình học; vẽ tia phân giác, đường trung trực, đường đặc biệt trong tam giác → Có phân giác, trung trực; thiếu hướng dẫn dựng trung tuyến, đường cao, trọng tâm, trực tâm
+
+### toan-7-1-item-035
+ke-hoach/sgk/bai/toan-7-1/toan-7-1-item-035.md
+- [MONG] Nhận biết liên hệ thống kê với môn học lớp 7 và thực tiễn (môi trường, y học, tài chính) → Chỉ có dân số (Địa lí); thêm ví dụ KHTN, môi trường, y học, tài chính
+- [MONG] HĐ liên môn: đọc bảng biểu Lịch sử và Địa lí 7, Khoa học tự nhiên 7 → Thêm hoạt động đọc bảng khí hậu, dân số châu lục, số liệu KHTN 7
+
+### toan-7-1-lesson-2
+ke-hoach/sgk/bai/toan-7-1/toan-7-1-lesson-2.md
+- [MONG] Giải quyết vấn đề thực tiễn với số hữu tỉ (chuyển động trong Vật lí, đo đạc) → Thêm bài toán chuyển động (vận tốc, quãng đường, thời gian) và đo đạc với số hữu tỉ
+- [MỎNG] bài mới có 1703 kí tự
+
+### toan-7-1-lesson-3
+ke-hoach/sgk/bai/toan-7-1/toan-7-1-lesson-3.md
+- [MỎNG] bài mới có 1679 kí tự
+
+### toan-7-1-lesson-4
+ke-hoach/sgk/bai/toan-7-1/toan-7-1-lesson-4.md
+- [MỎNG] bài mới có 1628 kí tự
+
+### toan-7-1-lesson-5
+ke-hoach/sgk/bai/toan-7-1/toan-7-1-lesson-5.md
+- [MỎNG] bài mới có 1692 kí tự
+
+### toan-7-1-lesson-6
+ke-hoach/sgk/bai/toan-7-1/toan-7-1-lesson-6.md
+- [MONG] Tính căn bậc hai số học của số nguyên dương bằng máy tính cầm tay → Chỉ nói nhập √ trên máy; thêm các phím cụ thể (Casio fx-570VN) và cách đọc kết quả gần đúng
+
+### toan-7-1-lesson-7
+ke-hoach/sgk/bai/toan-7-1/toan-7-1-lesson-7.md
+- [MONG] Nhận biết trục số thực; biểu diễn số thực trên trục số trong trường hợp thuận lợi → Thêm cách dựng √2, √5 trên trục số bằng compa và đường chéo hình vuông
+- [MỎNG] bài mới có 1690 kí tự
+
+### toan-7-1-lesson-8
+ke-hoach/sgk/bai/toan-7-1/toan-7-1-lesson-8.md
+- [MỎNG] bài mới có 1679 kí tự
+
+### toan-7-1-lesson-12
+ke-hoach/sgk/bai/toan-7-1/toan-7-1-lesson-12.md
+- [MỎNG] bài mới có 1791 kí tự
+
+### toan-7-1-lesson-13
+ke-hoach/sgk/bai/toan-7-1/toan-7-1-lesson-13.md
+- [MONG] Giải thích các trường hợp bằng nhau của hai tam giác, tam giác vuông → Các trường hợp c.c.c, c.g.c, g.c.g chỉ phát biểu; thêm giải thích bằng dựng hình hoặc ghép chồng, nêu phản ví dụ (góc không xen giữa)
+- [MONG] Giải quyết vấn đề thực tiễn ứng dụng hình học: đo, vẽ, tạo dựng các hình đã học → Thêm bài toán đo khoảng cách có vật cản bằng tam giác bằng nhau, dựng hình theo tình huống thực
+
+### toan-7-1-lesson-14
+ke-hoach/sgk/bai/toan-7-1/toan-7-1-lesson-14.md
+- [THIEU] HĐ đo khoảng cách giữa hai vị trí có vật cản bằng tam giác bằng nhau → Thêm hoạt động đo khoảng cách qua ao, hồ bằng dựng tam giác bằng nhau (g.c.g, c.g.c)
+- [MỎNG] bài mới có 1738 kí tự
+
+### toan-7-1-lesson-16
+ke-hoach/sgk/bai/toan-7-1/toan-7-1-lesson-16.md
+- [MONG] Mô tả tam giác cân và giải thích tính chất tam giác cân → Chỉ nêu hai góc đáy bằng nhau, chưa giải thích; thêm chứng minh bằng đường phân giác, c.g.c, và dấu hiệu nhận biết
+
+### toan-7-1-lesson-17
+ke-hoach/sgk/bai/toan-7-1/toan-7-1-lesson-17.md
+- [MONG] Giải thích tính hợp lí, tính đại diện của dữ liệu (phỏng vấn, quảng cáo) → Có tính đại diện; thiếu ví dụ đánh giá tính hợp lí của quảng cáo và kết luận từ phỏng vấn

@@ -46,6 +46,19 @@ Tháng 10, Bình ở miền Trung được nghỉ học vì nước sông dâng 
 - Dùng cho ăn uống, tưới cây, công nghiệp. Ở Tây Nguyên, nước ngầm rất quan trọng trong mùa khô. Nước khoáng, nước nóng dùng để nghỉ dưỡng, chữa bệnh.
 - Bơm quá nhiều sẽ làm hạ mực nước, sụt lún đất, nhiễm mặn ở ven biển.
 
+**Lưu vực và cách xác định trên bản đồ**
+- **Lưu vực** là vùng đất mà nước mưa chảy về một con sông chính cùng các phụ lưu, rồi đổ ra biển. Ranh giới lưu vực là đường phân thuỷ, thường chạy trên các dãy núi, đồi cao.
+- Hình lưu vực: các phụ lưu ở thượng nguồn toả ra như các nhánh cây, dồn về dòng chính rồi ra cửa sông. Lưu vực hình nan quạt (sông Hồng) thì lũ dồn về nhanh; lưu vực dài, hẹp (sông Mã, sông Cả) thì lũ lên chậm hơn.
+- **Cách xác định trên bản đồ:** (1) Tìm tên sông chính và cửa sông đổ ra biển. (2) Lần ngược lên nguồn, tô các phụ lưu đổ vào dòng chính. (3) Nối các dãy núi cao nằm giữa lưu vực này với lưu vực bên cạnh để vẽ ranh giới. (4) Xem sông đi qua tỉnh nào, có chảy ra nước ngoài không.
+
+**Sáu hệ thống sông cần nhận biết**
+- **Sông Hồng:** có hai phụ lưu lớn là sông Đà và sông Lô, chảy về đồng bằng Bắc Bộ, đổ biển qua nhiều cửa như cửa Ba Lạt.
+- **Sông Thái Bình:** gồm sông Cầu, sông Thương, sông Lục Nam hợp lại, nối với sông Hồng qua sông Đuống và sông Luộc, đổ ra vịnh Bắc Bộ.
+- **Sông Mã:** bắt nguồn từ vùng núi Tây Bắc, một đoạn chảy qua Lào rồi qua Thanh Hoá ra biển.
+- **Sông Cả (sông Lam):** bắt nguồn từ Lào, chảy qua Nghệ An, Hà Tĩnh, đổ ra biển ở cửa Hội.
+- **Sông Đồng Nai:** bắt nguồn từ cao nguyên phía nam Tây Nguyên, hợp với sông Bé, sông Sài Gòn, sông Vàm Cỏ, đổ ra biển ở vùng Cần Giờ.
+- **Sông Cửu Long (sông Mê Công):** ở nước ta chia thành sông Tiền và sông Hậu, đổ ra biển bằng khoảng chín cửa.
+
 ## Ví dụ
 **Ví dụ 1.** Một con sông giả định có 50 tỉ m³ nước mỗi năm, riêng 5 tháng mùa lũ có 37,5 tỉ m³. Tính tỉ lệ nước mùa lũ và nhận xét.
 Bước 1. Mùa lũ: 37,5 : 50 × 100 = 75%.
@@ -56,6 +69,12 @@ Bước 3. Nước phân bố rất lệch, nên cần hồ chứa để giữ n
 Bước 1. Sông Thu Bồn ngắn, dốc, gặp mưa lớn thì nước dồn xuống đồng bằng trong vài giờ đến một ngày.
 Bước 2. Sông Mê Công dài, đoạn hạ lưu ít dốc, lại có hồ Tôn-lê Sáp ở Cam-pu-chia chứa bớt nước.
 Bước 3. Vì vậy người miền Trung phải theo dõi cảnh báo để sơ tán sớm, còn người miền Tây có thể chủ động sống chung với mùa nước nổi.
+
+**Ví dụ 3.** Xác định lưu vực sông Mã trên bản đồ.
+Bước 1. Tìm sông Mã ở Bắc Trung Bộ, cửa sông ở Thanh Hoá.
+Bước 2. Lần ngược về phía tây bắc, thấy sông bắt nguồn từ vùng núi Tây Bắc, một đoạn đi qua Lào.
+Bước 3. Hai bên là các dãy núi ngăn với lưu vực sông Hồng ở phía bắc và sông Cả ở phía nam; đó là ranh giới lưu vực.
+Bước 4. Lưu vực dài, hẹp nên lũ không dồn nhanh như hình nan quạt của sông Hồng.
 
 ## Dễ nhầm
 - Nhiều sông không có nghĩa là nhiều sông lớn. Phần lớn sông nước ta nhỏ và ngắn.
@@ -98,3 +117,19 @@ C. Lượng mưa trong xã tăng lên gấp đôi mỗi năm
 D. Nước sông gần đó đổi chiều chảy lên đầu nguồn
 Đáp án: A
 Giải thích: Khi nước ngọt trong đất bị lấy đi quá nhiều, nước mặn từ biển lấn vào làm giếng nhiễm mặn.
+
+5. Ranh giới giữa hai lưu vực sông thường là gì?
+A. Bờ biển và các đảo ven bờ
+B. Các dãy núi và đồi cao gọi là đường phân thuỷ
+C. Các hồ lớn nằm giữa đồng bằng
+D. Đường biên giới quốc gia
+Đáp án: B
+Giải thích: Nước mưa chảy về hai phía của dãy núi cao nên đường phân thuỷ trên núi là ranh giới giữa hai lưu vực.
+
+6. Hệ thống sông nào có các phụ lưu lớn là sông Đà và sông Lô?
+A. Sông Hồng
+B. Sông Cả
+C. Sông Đồng Nai
+D. Sông Mã
+Đáp án: A
+Giải thích: Sông Đà và sông Lô là hai phụ lưu lớn của sông Hồng. Sông Cả chảy ở Nghệ An, Hà Tĩnh; sông Đồng Nai ở Nam Bộ; sông Mã ở Thanh Hoá.

@@ -1,0 +1,37 @@
+### toan-6-2-lesson-29
+ke-hoach/sgk/bai/toan-6-2/toan-6-2-lesson-29.md
+- [MONG] Vận dụng tính chất phép tính, quy tắc dấu ngoặc với số thập phân để tính hợp lí → Chỉ nhắc ở một đoạn, chưa có ví dụ tính nhanh; thêm ví dụ nhóm số, đặt thừa số chung, bỏ ngoặc
+
+### toan-6-2-lesson-31
+ke-hoach/sgk/bai/toan-6-2/toan-6-2-lesson-31.md
+- [MONG] Giải quyết vấn đề thực tiễn với số thập phân, tỉ số, phần trăm (lãi suất, thành phần chất Hoá học) → Thêm ví dụ lãi suất tín dụng, nồng độ phần trăm dung dịch, tỉ lệ thành phần hỗn hợp
+
+### toan-6-2-lesson-32
+ke-hoach/sgk/bai/toan-6-2/toan-6-2-lesson-32.md
+- [MONG] HĐ ba điểm thẳng hàng: trồng cây thẳng hàng, xếp đồ vật thẳng hàng → Thêm tình huống thực tế trồng cây, xếp đồ thẳng hàng và cách kiểm tra bằng dây, thước
+
+### toan-6-2-lesson-34
+ke-hoach/sgk/bai/toan-6-2/toan-6-2-lesson-34.md
+- [MỎNG] bài mới có 1635 kí tự
+
+### toan-6-2-lesson-35
+ke-hoach/sgk/bai/toan-6-2/toan-6-2-lesson-35.md
+- [MỎNG] bài mới có 1799 kí tự
+
+### toan-6-2-lesson-38
+ke-hoach/sgk/bai/toan-6-2/toan-6-2-lesson-38.md
+- [MONG] Thu thập, phân loại dữ liệu theo tiêu chí cho trước từ bảng biểu, môn học khác → Thêm ví dụ thu thập từ bảng biểu và từ môn khác (Địa lí, KHTN), cách phân loại theo tiêu chí
+
+### toan-6-2-lesson-39
+ke-hoach/sgk/bai/toan-6-2/toan-6-2-lesson-39.md
+- [MONG] Lựa chọn và biểu diễn dữ liệu vào bảng, biểu đồ tranh, cột/cột kép thích hợp → Thêm hướng dẫn chọn loại biểu đồ phù hợp với dữ liệu và ví dụ biểu diễn dữ liệu thực tế
+- [THIEU] Nhận biết liên hệ thống kê với các môn học lớp 6 và thực tiễn (khí hậu, giá cả) → Thêm ví dụ đọc bảng nhiệt độ, lượng mưa (Địa lí), số liệu Lịch sử, KHTN và giá cả thị trường
+- [THIEU] Dùng phần mềm vẽ biểu đồ tranh; biểu đồ cột/cột kép → Thêm hướng dẫn dùng Excel hoặc phần mềm vẽ biểu đồ tranh, cột, cột kép từ bảng số liệu
+
+### toan-6-2-lesson-40
+ke-hoach/sgk/bai/toan-6-2/toan-6-2-lesson-40.md
+- [MONG] Nhận ra vấn đề hoặc quy luật đơn giản từ bảng thống kê, biểu đồ tranh, cột/cột kép → Thêm ví dụ nhận xét xu hướng, quy luật tăng giảm từ biểu đồ và nêu vấn đề cần tìm hiểu
+
+### toan-6-2-lesson-43
+ke-hoach/sgk/bai/toan-6-2/toan-6-2-lesson-43.md
+- [MỎNG] bài mới có 1778 kí tự

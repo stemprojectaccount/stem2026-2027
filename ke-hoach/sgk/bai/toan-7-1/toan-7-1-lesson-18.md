@@ -24,6 +24,15 @@ Giả sử mỗi học sinh chọn đúng một câu lạc bộ. Toàn bộ họ
 
 **Hoàn thiện hình.** Nếu hình tròn chia sẵn thành 20 phần bằng nhau thì mỗi phần ứng với $100\%:20=5\%$. Tô các phần liền nhau cho cùng một nhóm rồi ghi tỉ lệ, chú giải và tiêu đề.
 
+**Dùng Excel hoặc Google Sheets để vẽ biểu đồ.**
+
+- Nhập bảng: cột A ghi tên nhóm hoặc mốc thời gian, cột B ghi số liệu. Dòng đầu là tiêu đề cột.
+- Bôi đen bảng, chọn Insert (Chèn) rồi Chart (Biểu đồ). Với biểu đồ quạt tròn, chọn Pie chart. Với biểu đồ đoạn thẳng, chọn Line chart.
+- Bật nhãn dữ liệu để hiện phần trăm trên từng hình quạt. Đặt tiêu đề và kiểm tra chú giải.
+- Muốn tính tỉ lệ, đặt công thức chia số liệu của mỗi nhóm cho tổng, rồi định dạng ô theo phần trăm.
+
+**Hoạt động khảo sát trong lớp.** Chọn một câu hỏi như “Môn học yêu thích nhất của em là gì?”, mỗi bạn chọn một môn. Ghi số phiếu, lập bảng, tính tỉ lệ rồi vẽ biểu đồ quạt tròn. Nếu khảo sát lặp lại theo tuần thì vẽ biểu đồ đoạn thẳng để xem thay đổi.
+
 ## Ví dụ
 **Ví dụ 1.** Dùng hình minh họa để biểu diễn giả định 200 lượt chọn. Có bao nhiêu lượt thuộc nhóm màu vàng và nhóm màu đỏ?
 
@@ -35,6 +44,12 @@ Giả sử mỗi học sinh chọn đúng một câu lạc bộ. Toàn bộ họ
 
 - Số chậu cây cảnh là $40-12-18=10$. Tỉ lệ ba nhóm lần lượt là $30\%,45\%,25\%$.
 - Mỗi phần ứng với hai chậu. Tô lần lượt 6, 9 và 5 phần. Kiểm tra $6+9+5=20$.
+
+**Ví dụ 3.** Lớp có 40 bạn chọn môn yêu thích: Toán 10, Ngữ văn 8, Tiếng Anh 12, Khoa học tự nhiên 6, môn khác 4. Tính tỉ lệ và góc ở tâm.
+
+- Tổng $10+8+12+6+4=40$. Tỉ lệ lần lượt là $25\%$, $20\%$, $30\%$, $15\%$, $10\%$, cộng lại là $100\%$.
+- Góc ở tâm là $90^\circ$, $72^\circ$, $108^\circ$, $54^\circ$, $36^\circ$. Tổng các góc bằng $360^\circ$.
+- Trong bảng tính, chỉ cần nhập số phiếu rồi chọn Pie chart, phần mềm tự chia hình quạt.
 
 ## Dễ nhầm
 - Nhóm lớn nhất có thể chiếm dưới $50\%$.
@@ -78,3 +93,18 @@ D. 8
 Đáp án: C
 Giải thích: Mỗi phần bằng $5\%$, nên cần $35:5=7$ phần.
 
+5. Trong khảo sát 40 bạn, có 12 bạn chọn Tiếng Anh. Phần trăm của nhóm này là bao nhiêu?
+A. $10\%$
+B. $15\%$
+C. $25\%$
+D. $30\%$
+Đáp án: D
+Giải thích: $\frac{12}{40}=0{,}3=30\%$.
+
+6. Muốn vẽ nhiệt độ trung bình mỗi tháng trong năm bằng Excel hoặc Google Sheets, nên chọn loại biểu đồ nào?
+A. Biểu đồ quạt tròn (Pie)
+B. Biểu đồ đường, tức đoạn thẳng (Line)
+C. Bảng tên học sinh
+D. Sơ đồ tổ chức
+Đáp án: B
+Giải thích: Dữ liệu theo thời gian, cần nối các điểm để thấy xu hướng.

@@ -79,5 +79,5 @@ A. Traditional
 B. Current
 C. Recent
 D. New
-Đáp án: D
+Đáp án: A
 Giải thích: Từ "traditional" (truyền thống) là từ trái nghĩa phù hợp nhất với từ "modern" (hiện đại) trong ngữ cảnh bài học về lối sống.

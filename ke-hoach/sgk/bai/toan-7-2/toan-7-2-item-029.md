@@ -24,6 +24,12 @@ Nếu chiều dài, chiều rộng, chiều cao lần lượt là $a,b,h$, có b
 
 Khi tính dung tích, dùng kích thước bên trong. Nhớ rằng 1 dm³ bằng 1 lít và 1 000 cm³ bằng 1 lít.
 
+**Bài toán với bể và hộp thực tế.** Để làm đúng, em thực hiện ba bước.
+
+- Xác định vật có nắp hay không, rồi đếm các mặt cần tính.
+- Nếu cần lượng nước, dùng thể tích. Nếu cần lượng kính, bìa, sơn, dùng diện tích các mặt.
+- Mực nước chỉ là chiều cao của khối nước. Thể tích nước bằng $\text{dài}\cdot\text{rộng}\cdot\text{mực nước}$.
+
 ## Ví dụ
 **Ví dụ 1.** Một khay không nắp dài 30 cm, rộng 20 cm và cao 8 cm. Cần bao nhiêu giấy để dán bên ngoài bốn mặt bên và đáy, bỏ qua mép dán?
 
@@ -34,6 +40,11 @@ Khi tính dung tích, dùng kích thước bên trong. Nhớ rằng 1 dm³ bằn
 
 - Dung tích bể là $4^3=64$ dm³, tức 64 lít.
 - Các lớp nước có cùng diện tích đáy nên phần còn trống chiếm $\frac14$ dung tích. Cần thêm $64:4=16$ lít.
+
+**Ví dụ 3.** Bể cá hình hộp chữ nhật không nắp, dài 60 cm, rộng 30 cm, cao 40 cm. Nước đổ đến mực 30 cm.
+
+- Thể tích nước là $60\cdot30\cdot30=54\,000$ cm³, tức 54 lít.
+- Diện tích kính cần dùng gồm bốn mặt bên và đáy: $2(60+30)\cdot40+60\cdot30=7200+1800=9000$ cm².
 
 ## Dễ nhầm
 - Bể không nắp vẫn có đáy. Khi tính vật liệu, đừng bỏ cả hai mặt ngang.
@@ -77,3 +88,18 @@ D. 40 dm
 Đáp án: D
 Giải thích: $4(2+3+5)=40$ dm.
 
+5. Hộp chữ nhật bên trong dài 20 cm, rộng 15 cm, cao 10 cm. Hộp chứa được bao nhiêu lít?
+A. 30 lít
+B. 0,3 lít
+C. 3 lít
+D. 300 lít
+Đáp án: C
+Giải thích: $20\cdot15\cdot10=3000$ cm³ $=3$ lít.
+
+6. Bể không nắp dài 50 cm, rộng 40 cm, cao 30 cm. Diện tích kính cần dùng cho bốn mặt bên và đáy là bao nhiêu?
+A. $7\,400$ cm²
+B. $5\,400$ cm²
+C. $8\,000$ cm²
+D. $9\,400$ cm²
+Đáp án: A
+Giải thích: $2(50+40)\cdot30+50\cdot40=5400+2000=7400$ cm².

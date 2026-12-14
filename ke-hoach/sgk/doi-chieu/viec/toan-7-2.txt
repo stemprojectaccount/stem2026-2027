@@ -1,0 +1,59 @@
+### toan-7-1-lesson-18
+ke-hoach/sgk/bai/toan-7-1/toan-7-1-lesson-18.md
+- [THIEU] Dùng phần mềm tổ chức dữ liệu vào biểu đồ hình quạt tròn, biểu đồ đoạn thẳng → Thêm hướng dẫn dùng Excel hoặc Google Sheets vẽ biểu đồ quạt tròn, đoạn thẳng từ bảng số liệu
+- [MONG] HĐ liên môn: thu thập, biểu diễn dữ liệu vào biểu đồ quạt tròn hoặc đoạn thẳng từ tình huống thực → Thêm hoạt động tự khảo sát trong lớp rồi vẽ biểu đồ quạt tròn, đoạn thẳng
+
+### toan-7-1-lesson-19
+ke-hoach/sgk/bai/toan-7-1/toan-7-1-lesson-19.md
+- [MONG] Nhận biết các dạng biểu diễn khác nhau cho một tập dữ liệu → Thêm bài so sánh cùng một dữ liệu trên bảng, cột, quạt tròn, đoạn thẳng và chọn dạng phù hợp
+
+### toan-7-2-item-029
+ke-hoach/sgk/bai/toan-7-2/toan-7-2-item-029.md
+- [MỎNG] bài mới có 1663 kí tự
+
+### toan-7-2-item-031
+ke-hoach/sgk/bai/toan-7-2/toan-7-2-item-031.md
+- [MONG] HĐ thu thập vật thể dạng lăng trụ đứng và tính diện tích xung quanh → Thêm hoạt động đo vật thật (hộp, mái nhà) và ghi bảng diện tích xung quanh
+- [MỎNG] bài mới có 1705 kí tự
+
+### toan-7-2-item-033
+ke-hoach/sgk/bai/toan-7-2/toan-7-2-item-033.md
+- [MONG] HĐ tài chính: làm quen giao dịch ngân hàng → Có lãi kép; thêm gửi, rút, chuyển khoản, sao kê và tính số dư
+- [THIEU] HĐ tài chính: làm quen thuế và việc tính thuế → Thêm hoạt động tính thuế giá trị gia tăng (VAT) trên hoá đơn và thuế theo phần trăm
+
+### toan-7-2-lesson-20
+ke-hoach/sgk/bai/toan-7-2/toan-7-2-lesson-20.md
+- [MỎNG] bài mới có 1644 kí tự
+
+### toan-7-2-lesson-21
+ke-hoach/sgk/bai/toan-7-2/toan-7-2-lesson-21.md
+- [MỎNG] bài mới có 1549 kí tự
+
+### toan-7-2-lesson-22
+ke-hoach/sgk/bai/toan-7-2/toan-7-2-lesson-22.md
+- [MỎNG] bài mới có 1550 kí tự
+
+### toan-7-2-lesson-23
+ke-hoach/sgk/bai/toan-7-2/toan-7-2-lesson-23.md
+- [MỎNG] bài mới có 1675 kí tự
+
+### toan-7-2-lesson-24
+ke-hoach/sgk/bai/toan-7-2/toan-7-2-lesson-24.md
+- [MỎNG] bài mới có 1572 kí tự
+
+### toan-7-2-lesson-25
+ke-hoach/sgk/bai/toan-7-2/toan-7-2-lesson-25.md
+- [MONG] Tính giá trị của đa thức khi biết giá trị của biến → Thêm ví dụ tính P(a) cho đa thức một biến; hiện chỉ có thay vào để kiểm tra nghiệm
+- [MỎNG] bài mới có 1568 kí tự
+
+### toan-7-2-lesson-26
+ke-hoach/sgk/bai/toan-7-2/toan-7-2-lesson-26.md
+- [MỎNG] bài mới có 1655 kí tự
+
+### toan-7-2-lesson-27
+ke-hoach/sgk/bai/toan-7-2/toan-7-2-lesson-27.md
+- [MỎNG] bài mới có 1670 kí tự
+
+### toan-7-2-lesson-28
+ke-hoach/sgk/bai/toan-7-2/toan-7-2-lesson-28.md
+- [MỎNG] bài mới có 1539 kí tự

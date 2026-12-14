@@ -1,0 +1,64 @@
+### sudia-6-1-dia-li-lesson-1
+ke-hoach/sgk/bai/sudia-6-1/sudia-6-1-dia-li-lesson-1.md
+- [MONG] Xác định trên bản đồ, quả Địa Cầu kinh tuyến gốc, xích đạo, các bán cầu; ghi toạ độ địa lí → Thêm bán cầu Đông, Tây, Bắc, Nam; ví dụ ghi toạ độ với số độ cụ thể và cách xác định trên bản đồ
+- [MỎNG] bài mới có 1389 kí tự
+
+### sudia-6-1-dia-li-lesson-2
+ke-hoach/sgk/bai/sudia-6-1/sudia-6-1-dia-li-lesson-2.md
+- [MONG] Nhận biết một số lưới kinh vĩ tuyến của bản đồ thế giới → Thêm hình và cách nhận ra các dạng lưới (thẳng, cong) theo phép chiếu; ví dụ nhận biết trên bản đồ thế giới
+- [MỎNG] bài mới có 1663 kí tự
+
+### sudia-6-1-dia-li-lesson-3
+ke-hoach/sgk/bai/sudia-6-1/sudia-6-1-dia-li-lesson-3.md
+- [MỎNG] bài mới có 1719 kí tự
+
+### sudia-6-1-dia-li-lesson-4
+ke-hoach/sgk/bai/sudia-6-1/sudia-6-1-dia-li-lesson-4.md
+- [MONG] Biết đọc kí hiệu bản đồ và chú giải bản đồ hành chính, bản đồ địa hình → Thêm ví dụ đọc kí hiệu và chú giải trên bản đồ hành chính và bản đồ địa hình cụ thể
+- [MONG] Biết đọc bản đồ, xác định vị trí đối tượng địa lí trên bản đồ → Thêm các bước đọc bản đồ và xác định vị trí đối tượng bằng toạ độ, phương hướng, ví dụ tìm một thành phố
+- [MONG] Biết tìm đường đi trên bản đồ → Thêm ví dụ có số liệu: chọn tuyến, đo khoảng cách theo tỉ lệ, mô tả hướng đi từng đoạn
+- [MỎNG] bài mới có 1566 kí tự
+
+### sudia-6-1-dia-li-lesson-5
+ke-hoach/sgk/bai/sudia-6-1/sudia-6-1-dia-li-lesson-5.md
+- [MỎNG] bài mới có 1213 kí tự
+
+### sudia-6-1-dia-li-lesson-6
+ke-hoach/sgk/bai/sudia-6-1/sudia-6-1-dia-li-lesson-6.md
+- [MONG] Mô tả hình dạng, kích thước Trái Đất → Thêm số liệu bán kính, chu vi, diện tích Trái Đất và bằng chứng Trái Đất hình cầu
+- [MỎNG] bài mới có 1434 kí tự
+
+### sudia-6-1-dia-li-lesson-7
+ke-hoach/sgk/bai/sudia-6-1/sudia-6-1-dia-li-lesson-7.md
+- [THIEU] Nhận biết giờ địa phương, giờ khu vực; so sánh giờ hai địa điểm → Thêm bài múi giờ: giờ địa phương, 24 múi giờ, giờ GMT, cách tính chênh lệch giờ hai nơi, ví dụ Hà Nội với Luân Đôn
+- [MỎNG] bài mới có 1440 kí tự
+
+### sudia-6-1-dia-li-lesson-9
+ke-hoach/sgk/bai/sudia-6-1/sudia-6-1-dia-li-lesson-9.md
+- [MỎNG] bài mới có 1693 kí tự
+
+### sudia-6-1-dia-li-lesson-10
+ke-hoach/sgk/bai/sudia-6-1/sudia-6-1-dia-li-lesson-10.md
+- [MONG] Xác định trên lược đồ các mảng kiến tạo lớn, đới tiếp giáp hai mảng xô vào nhau → Thêm tên 7 mảng lớn, lược đồ, đới xô vào nhau, tách xa nhau và ví dụ vành đai lửa Thái Bình Dương
+- [MỎNG] bài mới có 1484 kí tự
+
+### sudia-6-1-dia-li-lesson-11
+ke-hoach/sgk/bai/sudia-6-1/sudia-6-1-dia-li-lesson-11.md
+- [MỎNG] bài mới có 1504 kí tự
+
+### sudia-6-1-dia-li-lesson-12
+ke-hoach/sgk/bai/sudia-6-1/sudia-6-1-dia-li-lesson-12.md
+- [MONG] Trình bày động đất, núi lửa và nguyên nhân → Thêm nguyên nhân núi lửa (mác-ma dâng theo đới tiếp giáp), phân biệt chấn tiêu và chấn tâm, thang đo độ lớn
+- [THIEU] Biết tìm kiếm thông tin về thảm hoạ do động đất, núi lửa → Thêm ví dụ thảm hoạ thật (sóng thần 2004, núi lửa Pi-na-tu-bô), cách tìm tin từ nguồn tin cậy
+
+### sudia-6-1-lich-su-lesson-5
+ke-hoach/sgk/bai/sudia-6-1/sudia-6-1-lich-su-lesson-5.md
+- [MONG] Đôi nét đời sống người nguyên thuỷ trên đất nước Việt Nam → Thêm văn hoá Sơn Vi, Hoà Bình, Bắc Sơn, Quỳnh Văn: địa bàn, công cụ, cách sống ở Việt Nam
+
+### sudia-6-1-lich-su-lesson-6
+ke-hoach/sgk/bai/sudia-6-1/sudia-6-1-lich-su-lesson-6.md
+- [MONG] Nét cơ bản xã hội nguyên thuỷ Việt Nam qua văn hoá Phùng Nguyên - Đồng Đậu - Gò Mun → Thêm đặc điểm riêng từng văn hoá: địa bàn, công cụ đồng, gốm, nông nghiệp và nối tiếp nhau
+
+### sudia-6-1-lich-su-lesson-9
+ke-hoach/sgk/bai/sudia-6-1/sudia-6-1-lich-su-lesson-9.md
+- [MONG] Xây dựng đường thời gian từ đế chế Hán, Nam Bắc triều đến nhà Tuỳ → Thêm Nam Bắc triều, các mốc năm chính và trục thời gian từ Hán đến Tuỳ

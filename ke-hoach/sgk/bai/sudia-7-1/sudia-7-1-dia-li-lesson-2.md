@@ -30,10 +30,33 @@ Em thấy lớp mình mỗi năm lại đông học sinh hơn đúng không. Ch�
 - Đô thị hóa: Lịch sử đô thị hóa lâu đời, phần lớn dân cư sinh sống trong các đô thị với lối sống đô thị phổ biến rộng rãi.
 - Tôn giáo và ngôn ngữ: Đa số người dân theo đạo Thiên Chúa giáo, ngoài ra còn có Hồi giáo và Do Thái giáo. Hệ thống ngôn ngữ rất đa dạng thuộc các nhóm khác nhau.
 
+**Cơ cấu tuổi (dân số già)**
+- Tỉ lệ người dưới 15 tuổi chỉ khoảng 15%, trong khi người từ 65 tuổi trở lên khoảng một phần năm dân số. Số người cao tuổi nhiều hơn số trẻ em.
+- Hệ quả: thiếu lao động trẻ, chi phí chăm sóc y tế và lương hưu tăng. Nhiều nước phải khuyến khích sinh con và nhận thêm lao động nhập cư.
+
+**Di cư**
+- Nguyên nhân: châu Âu có mức sống cao, nhiều việc làm, thiếu lao động; một số người rời khỏi nơi có chiến tranh, xung đột hoặc đời sống khó khăn.
+- Hướng di cư: từ Bắc Phi, Tây Á, Nam Á và các nước Đông Âu đến Tây Âu và Bắc Âu (Đức, Pháp, Anh, Thụy Điển...).
+- Ý nghĩa: bổ sung lao động, làm xã hội đa dạng văn hoá; nhưng cũng đặt ra vấn đề hoà nhập, việc làm, nhà ở.
+
+**Đô thị hoá**
+- Hơn 70% dân số châu Âu sống ở thành thị; nhiều nước Tây Âu và Bắc Âu có tỉ lệ trên 80%.
+- Các đô thị rất lớn là Mát-xcơ-va, Luân Đôn, Pa-ri. Đô thị phát triển kéo theo ùn tắc giao thông, ô nhiễm và giá nhà cao.
+
 ## Ví dụ
 **Ví dụ 1.** Em hãy cho biết vì sao châu Âu có cơ cấu dân số già.
 Bước 1. Xác định nguyên nhân chính là mức gia tăng dân số tự nhiên thấp và tuổi thọ trung bình của người dân ngày càng tăng lên.
 Bước 2. Kết luận rằng tỉ lệ người cao tuổi chiếm tỉ trọng lớn trong tổng số dân của khu vực này.
+
+**Ví dụ 2.** Một nước có 80 triệu dân, trong đó 16 triệu người từ 65 tuổi trở lên. Tính tỉ lệ người cao tuổi và nhận xét.
+Bước 1. Lấy số người cao tuổi chia tổng dân số: $16 : 80 = 0{,}2$.
+Bước 2. Đổi ra phần trăm: $0{,}2 \times 100 = 20\%$.
+Bước 3. Nhận xét: cứ 5 người dân có 1 người cao tuổi, đó là dấu hiệu dân số già, giống nhiều nước châu Âu.
+
+**Ví dụ 3.** Nêu hướng và nguyên nhân di cư vào châu Âu.
+Bước 1. Xác định nơi đi: Bắc Phi, Tây Á, Nam Á, một số nước Đông Âu.
+Bước 2. Xác định nơi đến: Tây Âu và Bắc Âu, nơi có nhiều việc làm, thu nhập cao.
+Bước 3. Kết luận: dân di cư tìm việc làm và cuộc sống ổn định hơn, đồng thời giúp bù lao động còn thiếu.
 
 ## Dễ nhầm
 - Nhầm lẫn giữa tỉ lệ gia tăng dân số tự nhiên thấp với việc dân số châu Âu giảm sút nhanh chóng vì khu vực này vẫn nhận được lượng lớn dân di cư đến từ nơi khác.
@@ -75,3 +98,19 @@ C. Lượng người di cư rời khỏi châu Âu để đến các châu lục
 D. Chính sách cấm người dân kết hôn của các chính phủ châu Âu.
 Đáp án: A
 Giải thích: Đời sống phát triển khiến nhiều người kết hôn muộn và sinh ít con, làm giảm tỉ suất sinh tự nhiên.
+
+5. Một nước có 50 triệu dân, trong đó có 10 triệu người từ 65 tuổi trở lên. Tỉ lệ người cao tuổi là bao nhiêu?
+A. 10%
+B. 15%
+C. 25%
+D. 20%
+Đáp án: D
+Giải thích: Tỉ lệ là $10 : 50 \times 100 = 20\%$.
+
+6. Dòng di cư vào châu Âu chủ yếu đến những khu vực nào?
+A. Tây Âu và Bắc Âu, nơi nhiều việc làm và mức sống cao.
+B. Các vùng núi cao hoang vắng ở phía bắc.
+C. Các đảo nhỏ ngoài khơi Bắc Băng Dương.
+D. Chỉ những làng nhỏ ở vùng nông thôn.
+Đáp án: A
+Giải thích: Người di cư thường đến Tây Âu và Bắc Âu (Đức, Pháp, Anh...) vì nhiều việc làm và thu nhập cao.

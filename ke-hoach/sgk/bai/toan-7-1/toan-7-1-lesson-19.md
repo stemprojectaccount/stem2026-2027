@@ -24,6 +24,15 @@ Khi vẽ, chọn thang đo bao quát các giá trị. Những khoảng thời gi
 
 Đọc từ trái sang phải, đoạn đi lên cho thấy giá trị tăng, đoạn đi xuống cho thấy giá trị giảm. Đoạn nằm ngang cho thấy hai đầu mút có giá trị bằng nhau.
 
+**Chọn dạng biểu diễn cho cùng một dữ liệu.** Dữ liệu về số sách mượn các ngày có thể trình bày theo bốn dạng.
+
+- Bảng: ghi chính xác từng số, tiện tra cứu.
+- Biểu đồ cột: so sánh nhanh các giá trị giữa các nhóm hoặc các ngày.
+- Biểu đồ quạt tròn: cho thấy phần trăm mỗi nhóm trong tổng thể, chỉ dùng khi các phần không chồng lên nhau.
+- Biểu đồ đoạn thẳng: theo dõi sự thay đổi theo thời gian.
+
+Cùng dữ liệu nhưng câu hỏi khác nhau thì dạng phù hợp khác nhau.
+
 ## Ví dụ
 **Ví dụ 1.** Chiều cao cây đậu ở cuối bốn tuần lần lượt là 4, 10, 14, 16 cm. Vẽ biểu đồ và tìm khoảng tăng nhiều nhất.
 
@@ -34,6 +43,12 @@ Khi vẽ, chọn thang đo bao quát các giá trị. Những khoảng thời gi
 
 - Từ ngày đầu đến ngày thứ hai giảm $32-25=7$ cuốn. Từ ngày thứ hai đến ngày thứ ba tăng $29-25=4$ cuốn.
 - Ngày cuối ít hơn ngày đầu 3 cuốn, nhưng có một khoảng tăng nên không giảm liên tục.
+
+**Ví dụ 3.** Số sách mượn từ thứ Hai đến thứ Năm là 30, 20, 25, 25 cuốn. Chọn dạng biểu diễn cho từng câu hỏi.
+
+- Ngày nào mượn nhiều nhất? Dùng biểu đồ cột để so sánh chiều cao các cột, thứ Hai cao nhất.
+- Mỗi ngày chiếm bao nhiêu phần trăm? Tổng là $30+20+25+25=100$ cuốn, nên các ngày chiếm $30\%$, $20\%$, $25\%$, $25\%$. Dùng biểu đồ quạt tròn.
+- Số sách thay đổi thế nào qua các ngày? Dùng biểu đồ đoạn thẳng, thấy giảm từ thứ Hai sang thứ Ba rồi tăng lên thứ Tư.
 
 ## Dễ nhầm
 - Điểm cao nhất cho biết giá trị lớn nhất. Muốn biết mức tăng lớn nhất, hãy tính hiệu giữa các mốc liên tiếp.
@@ -77,3 +92,18 @@ D. Cả ba khoảng tăng như nhau
 Đáp án: B
 Giải thích: Các mức tăng lần lượt là 5, 2 và 4.
 
+5. Muốn cho thấy mỗi loại sách chiếm bao nhiêu phần trăm trong tổng số sách của thư viện, nên chọn dạng nào?
+A. Biểu đồ đoạn thẳng
+B. Bảng ghi tên sách
+C. Biểu đồ quạt tròn
+D. Chỉ ghi tổng số sách
+Đáp án: C
+Giải thích: Biểu đồ quạt tròn thể hiện phần của từng nhóm trong tổng thể.
+
+6. Số sách mượn bốn ngày là 30, 20, 25, 25 cuốn. Ngày thứ Ba chiếm bao nhiêu phần trăm?
+A. $20\%$
+B. $25\%$
+C. $30\%$
+D. $40\%$
+Đáp án: A
+Giải thích: $\frac{20}{100}=20\%$.

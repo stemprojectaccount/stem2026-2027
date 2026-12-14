@@ -1,0 +1,31 @@
+### khtn-7-2-lesson-37
+ke-hoach/sgk/bai/khtn-7-2/khtn-7-2-lesson-37.md
+- [MONG] Ứng dụng sinh trưởng và phát triển: chất kích thích, điều khiển môi trường → Có điều khiển môi trường; thiếu chất kích thích sinh trưởng (auxin, hormone) và ứng dụng thực tế
+- [MONG] Vận dụng giải thích: tiêu diệt muỗi giai đoạn ấu trùng, phòng trừ sâu bệnh, chăn nuôi → Có sâu non của bướm; thiếu vòng đời muỗi, diệt lăng quăng, và ví dụ chăn nuôi cụ thể
+
+### khtn-7-2-lesson-39
+ke-hoach/sgk/bai/khtn-7-2/khtn-7-2-lesson-39.md
+- [MONG] Khái niệm sinh sản ở sinh vật → Chưa có bài hay đoạn nêu khái niệm sinh sản chung và vai trò duy trì nòi giống; thêm vào đầu bài 39
+- [MONG] Phân biệt các hình thức sinh sản sinh dưỡng ở thực vật → Mới có củ khoai tây, rau má; thêm thân bò, thân rễ, lá (thuốc bỏng), chiết, giâm, ghép, kèm hình ảnh và ví dụ
+- [MONG] Vai trò của sinh sản vô tính trong thực tiễn → Mới có tăng số lượng và giữ đặc tính; thêm ý nghĩa với trồng trọt, chăn nuôi, hạn chế như thiếu đa dạng di truyền
+- [THIEU] Ứng dụng sinh sản vô tính: nhân giống vô tính cây, nuôi cấy mô → Thêm giâm, chiết, ghép cành, nuôi cấy mô (các bước, ưu điểm) và ví dụ ứng dụng thực tế
+- [MỎNG] bài mới có 1522 kí tự
+
+### khtn-7-2-lesson-40
+ke-hoach/sgk/bai/khtn-7-2/khtn-7-2-lesson-40.md
+- [MONG] Khái niệm sinh sản hữu tính; phân biệt vô tính và hữu tính → Có khái niệm hữu tính; thêm bảng so sánh hai hình thức (giao tử, số cơ thể mẹ, đặc điểm con, ví dụ)
+- [THIEU] Bộ phận hoa lưỡng tính; phân biệt hoa đơn tính → Thêm cấu tạo hoa (nhị, nhuỵ, cánh, đài), hoa lưỡng tính, hoa đơn tính, hình vẽ và ví dụ bí, ngô
+- [MONG] Thụ phấn; thụ tinh và lớn lên của quả → Có thụ phấn, thụ tinh sơ lược; thiếu tự thụ, giao phấn, thụ phấn nhờ gió, côn trùng, và hình thành quả, hạt
+- [MONG] Sinh sản hữu tính ở động vật đẻ con và đẻ trứng → Chỉ có ví dụ gà; thêm động vật đẻ con (thú, người), thụ tinh ngoài ở cá, ếch, và so sánh đẻ trứng với đẻ con
+- [MONG] Vai trò sinh sản hữu tính và ứng dụng trong thực tiễn → Có đa dạng di truyền; thêm ứng dụng lai giống tạo giống mới cho cây trồng, vật nuôi
+
+### khtn-7-2-lesson-41
+ke-hoach/sgk/bai/khtn-7-2/khtn-7-2-lesson-41.md
+- [MONG] Thụ phấn nhân tạo, điều khiển số con, giới tính trong thực tiễn đời sống và chăn nuôi → Chỉ có thụ tinh nhân tạo và chiếu sáng; thêm thụ phấn nhân tạo ở cây, điều khiển số con, giới tính
+- [THIEU] Giải thích vì sao phải bảo vệ côn trùng thụ phấn cho cây → Thêm vai trò ong, bướm thụ phấn, ảnh hưởng thuốc trừ sâu, và biện pháp bảo vệ
+- [MỎNG] bài mới có 1507 kí tự
+
+### khtn-7-2-lesson-42
+ke-hoach/sgk/bai/khtn-7-2/khtn-7-2-lesson-42.md
+- [MONG] Chứng minh cơ thể sinh vật là một thể thống nhất qua sơ đồ tế bào - cơ thể - môi trường → Thiếu sơ đồ quan hệ tế bào - cơ thể - môi trường và quan hệ giữa trao đổi chất, sinh trưởng, cảm ứng, sinh sản
+- [MỎNG] bài mới có 1397 kí tự

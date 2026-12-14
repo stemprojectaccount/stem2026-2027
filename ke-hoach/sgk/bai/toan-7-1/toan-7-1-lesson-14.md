@@ -23,6 +23,12 @@ Hãy tưởng tượng hai thanh gỗ có độ dài cố định được ghép
 
 **Góc – cạnh – góc (g.c.g).** Nếu một cạnh và hai góc kề cạnh ấy của tam giác này lần lượt bằng một cạnh và hai góc kề cạnh ấy của tam giác kia thì hai tam giác bằng nhau. Với cạnh $BC$, hai góc cần xét là góc $B$ và góc $C$.
 
+**Hoạt động: đo khoảng cách qua ao bằng g.c.g.** Cần đo khoảng cách $AB$, trong đó $B$ ở bờ bên kia ao.
+
+- Tại $A$, dùng ê ke dựng đoạn $AC$ vuông góc với $AB$ trên mặt đất. Cắm cọc $O$ là trung điểm của $AC$.
+- Tại $C$, dựng $CD$ vuông góc với $AC$ ở phía đối diện $B$. Di chuyển $D$ dọc theo đường này đến khi $B$, $O$, $D$ thẳng hàng.
+- Hai tam giác $OAB$ và $OCD$ có $\widehat A=\widehat C=90^\circ$, $OA=OC$ và $\widehat{AOB}=\widehat{COD}$ (đối đỉnh). Theo g.c.g, chúng bằng nhau nên $AB=CD$.
+
 ## Ví dụ
 **Ví dụ 1.** Cho $AB=DE=5$ cm, $AC=DF=7$ cm và $\widehat{BAC}=\widehat{EDF}=50^\circ$. Chứng minh $BC=EF$.
 
@@ -33,6 +39,11 @@ Hãy tưởng tượng hai thanh gỗ có độ dài cố định được ghép
 
 - Trong hai tam giác $MPN$ và $MQN$, hai cặp góc bằng nhau nằm ở hai đầu cạnh chung $MN$.
 - Theo g.c.g, $\triangle MPN=\triangle MQN$. Do đó $MP=MQ$.
+
+**Ví dụ 3.** Trong hoạt động trên, em đo được $AC=40$ m và $CD=18$ m. Tính $OA$ và $AB$.
+
+- $O$ là trung điểm của $AC$ nên $OA=40:2=20$ m.
+- Hai tam giác $OAB$ và $OCD$ bằng nhau theo g.c.g, nên cạnh tương ứng $AB=CD=18$ m.
 
 ## Dễ nhầm
 - Biết $AB,AC$ và góc $B$ chưa đủ để áp dụng c.g.c.
@@ -76,3 +87,18 @@ D. Cạnh huyền – cạnh góc vuông
 Đáp án: C
 Giải thích: Hai góc đã biết kề với cạnh đã cho trong mỗi tam giác.
 
+5. Trong hoạt động đo qua ao, vì sao $\widehat{AOB}=\widehat{COD}$?
+A. Hai góc đối đỉnh
+B. Hai góc so le trong
+C. Hai góc kề bù
+D. Cả hai cùng bằng $90^\circ$
+Đáp án: A
+Giải thích: $A,O,C$ thẳng hàng và $B,O,D$ thẳng hàng nên hai góc ở $O$ đối đỉnh.
+
+6. Biết $CD=18$ m trong hoạt động đo qua ao. Khoảng cách $AB$ bằng bao nhiêu?
+A. 9 m
+B. 18 m
+C. 36 m
+D. 27 m
+Đáp án: B
+Giải thích: $\triangle OAB=\triangle OCD$ nên $AB=CD=18$ m.

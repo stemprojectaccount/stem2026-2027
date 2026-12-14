@@ -24,6 +24,14 @@ sources:
 
 Với $a\ge0$, **căn bậc hai số học** của $a$ là số $x$ không âm thỏa mãn $x^2=a$. Ta viết $x=\sqrt a$. Đặc biệt, $\sqrt0=0$. Có dấu căn chưa đủ để kết luận một số là vô tỉ, chẳng hạn $\sqrt{16}=4$.
 
+**Dùng máy tính cầm tay (ví dụ Casio fx-570VN).** Các bước tính căn bậc hai số học:
+
+- Nhấn phím căn bậc hai $\sqrt{\ }$. Trên nhiều máy, phím này ghi bằng chữ nhỏ phía trên phím $x^2$ nên cần nhấn SHIFT trước. Em xem kí hiệu in trên máy mình.
+- Nhập số dưới dấu căn, ví dụ 30, rồi nhấn dấu $=$.
+- Nếu máy hiện kết quả dạng căn hoặc phân số, nhấn phím S⇔D để đổi sang số thập phân.
+
+**Cách đọc kết quả.** Với số vô tỉ, màn hình chỉ hiện một số chữ số đầu của số thập phân vô hạn, nên đó là giá trị gần đúng. Em làm tròn theo yêu cầu, rồi kiểm tra bằng cách bình phương kết quả đã làm tròn xem có gần số ban đầu không.
+
 ## Ví dụ
 **Ví dụ 1.** Tìm $\sqrt{0{,}81}$.
 
@@ -35,6 +43,12 @@ Với $a\ge0$, **căn bậc hai số học** của $a$ là số $x$ không âm t
 - Gọi số đo cạnh theo xentimét là $x$. Vì $x^2=30$ và $x>0$, ta có $x=\sqrt{30}$.
 - Nhập $\sqrt{30}$ trên máy tính, được $5{,}477225\ldots$. Cạnh dài khoảng $5{,}48$ cm.
 - Kiểm tra nhanh bằng $25<30<36$, nên cạnh phải nằm giữa 5 cm và 6 cm.
+
+**Ví dụ 3.** Tính $\sqrt{20}$ đến hàng phần trăm.
+
+- Nhập $\sqrt{20}$ và nhấn $=$. Máy hiện $2\sqrt5$, nhấn S⇔D được $4{,}472135955$.
+- Chữ số hàng phần nghìn là 2, nhỏ hơn 5, nên $\sqrt{20}\approx4{,}47$.
+- Kiểm tra: $4{,}47^2=19{,}9809$, gần 20.
 
 ## Dễ nhầm
 - Số thập phân vô hạn có chu kì vẫn là số hữu tỉ.
@@ -78,3 +92,18 @@ D. 1,5 m
 Đáp án: D
 Giải thích: $1{,}5^2=2{,}25$ nên cạnh dài 1,5 m.
 
+5. Máy tính hiện $\sqrt{56}=7{,}483314774$. Làm tròn đến hàng phần mười được kết quả nào?
+A. $7{,}4$
+B. $7{,}5$
+C. $7{,}48$
+D. $8$
+Đáp án: B
+Giải thích: Chữ số hàng phần trăm là 8, từ 5 trở lên nên tăng 4 thành 5, được $7{,}5$.
+
+6. Hình vuông diện tích 50 cm² có cạnh nằm giữa hai số nguyên liên tiếp nào?
+A. 6 và 7
+B. 7 và 8
+C. 8 và 9
+D. 24 và 25
+Đáp án: B
+Giải thích: $7^2=49<50<64=8^2$ nên $7<\sqrt{50}<8$.

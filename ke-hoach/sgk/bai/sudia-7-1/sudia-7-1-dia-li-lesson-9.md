@@ -27,11 +27,34 @@ Khi xem bản đồ thế giới, em thấy châu Phi vắt qua xích đạo, ti
 - Khí hậu nóng, khô; mưa ít và phân bố không đều. Xa-ha-ra là hoang mạc lớn nhất thế giới.
 - Sông Nin dài nhất châu Phi; hồ Victoria lớn.
 
+**Sông, hồ, đỉnh núi tiêu biểu**
+- Sông Nin dài khoảng 6 650 km, chảy từ nam lên bắc rồi đổ ra Địa Trung Hải; sông Công-gô chảy qua vùng xích đạo nên nhiều nước quanh năm; sông Dăm-be-di có thác Vic-to-ri-a nổi tiếng.
+- Hồ Vic-to-ri-a là hồ lớn nhất châu Phi. Núi Ki-li-man-gia-rô (Tan-da-ni-a) cao nhất châu Phi, khoảng 5 900 m.
+
+**Vì sao khí hậu nóng, khô?**
+- Đường xích đạo đi qua giữa lục địa, hai bên là hai chí tuyến, nên phần lớn lãnh thổ nằm trong đới nóng.
+- Vùng gần hai chí tuyến chịu áp cao, ít mưa nên hình thành các hoang mạc Xa-ha-ra, Ca-la-ha-ri, Na-mip.
+- Gần xích đạo (lưu vực sông Công-gô) mưa nhiều quanh năm. Ven Địa Trung Hải và cực nam có khí hậu cận nhiệt.
+
+**Cảnh quan và khoáng sản**
+- Từ xích đạo ra hai phía: rừng xích đạo, rừng nhiệt đới, xa van, hoang mạc, rồi cảnh quan cận nhiệt.
+- Khoáng sản: dầu mỏ ở Bắc Phi và Tây Phi; vàng, kim cương ở Nam Phi; đồng ở vùng Trung Phi; phốt phát ở Bắc Phi.
+
 ## Ví dụ
 **Ví dụ 1.** Xác định vị trí châu Phi trên lược đồ.
 Bước 1. Tìm đường xích đạo và hai chí tuyến.
 Bước 2. Nhận ra phần lớn châu Phi nằm giữa hai chí tuyến.
 Bước 3. Chỉ các biển, đại dương tiếp giáp và kênh Xuy-ê.
+
+**Ví dụ 2.** Giải thích vì sao Xa-ha-ra là hoang mạc.
+Bước 1. Xác định vị trí: Xa-ha-ra nằm gần chí tuyến Bắc.
+Bước 2. Vùng này chịu áp cao, không khí khô, ít mây và mưa.
+Bước 3. Kết luận: mưa rất ít, nhiệt độ ban ngày rất cao nên hình thành hoang mạc lớn nhất thế giới.
+
+**Ví dụ 3.** Mô tả cảnh quan châu Phi theo hướng từ xích đạo ra phía bắc.
+Bước 1. Gần xích đạo: rừng xích đạo mưa nhiều.
+Bước 2. Xa hơn: rừng nhiệt đới và xa van, mưa giảm dần.
+Bước 3. Gần chí tuyến Bắc: hoang mạc Xa-ha-ra, rồi cận nhiệt ven Địa Trung Hải.
 
 ## Dễ nhầm
 - Châu Phi lớn thứ ba thế giới, không phải thứ hai, khi tính châu Mĩ là một châu lục.
@@ -73,3 +96,19 @@ C. Gô-bi
 D. Xa-ha-ra
 Đáp án: D
 Giải thích: Xa-ha-ra ở Bắc Phi là hoang mạc lớn nhất thế giới.
+
+5. Núi nào cao nhất châu Phi?
+A. Hi-ma-lay-a.
+B. An-pơ.
+C. Ki-li-man-gia-rô.
+D. An-đét.
+Đáp án: C
+Giải thích: Ki-li-man-gia-rô ở Tan-da-ni-a là đỉnh cao nhất châu Phi, khoảng 5 900 m.
+
+6. Vì sao vùng lưu vực sông Công-gô có mưa nhiều?
+A. Vì nằm gần xích đạo, nóng ẩm quanh năm.
+B. Vì gần cực Nam, rất lạnh.
+C. Vì nằm gần chí tuyến, chịu áp cao.
+D. Vì là hoang mạc cát.
+Đáp án: A
+Giải thích: Lưu vực sông Công-gô nằm gần xích đạo, nhiệt độ cao, hơi nước nhiều nên mưa quanh năm.

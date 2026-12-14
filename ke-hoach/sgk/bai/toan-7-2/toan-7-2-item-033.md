@@ -27,6 +27,17 @@ Nếu giá ban đầu là $P$, sau khi tăng $r\%$ giá mới bằng $P(1+\frac 
 
 Trong mô hình lãi kép hằng năm, sau mỗi năm tiền lãi được cộng vào vốn để tính cho năm sau. Với lãi suất dương cố định $r\%$ mỗi năm, **quy tắc 72** ước tính thời gian để số vốn tăng gấp đôi là $\frac{72}r$ năm. Đây là cách tính gần đúng, phù hợp để ước lượng nhanh với mức lãi suất vừa phải.
 
+**Giao dịch ngân hàng cơ bản.** Tài khoản có số dư. Mỗi giao dịch làm thay đổi số dư.
+
+- Gửi tiền vào tài khoản làm số dư tăng. Rút tiền hoặc chuyển khoản đi làm số dư giảm.
+- Sao kê là bảng liệt kê các giao dịch theo thời gian. Số dư cuối bằng số dư đầu cộng các khoản vào, trừ các khoản ra.
+
+**Thuế giá trị gia tăng (VAT).** Khi mua hàng, hóa đơn có thể gồm giá chưa thuế và thuế tính theo phần trăm.
+
+- Thuế $=$ giá chưa thuế $\cdot\frac r{100}$ và tổng tiền $=$ giá chưa thuế $\cdot(1+\frac r{100})$.
+- Thuế suất có thể thay đổi theo quy định. Trong bài này, em dùng thuế suất cho trong đề, ví dụ 10%.
+- Muốn tìm giá chưa thuế khi biết tổng tiền, chia tổng tiền cho $1+\frac r{100}$.
+
 ## Ví dụ
 **Ví dụ 1.** Một dải ruy băng dài 2 foot 6 inch, được bán với giá 50 nghìn đồng rồi giảm 12%. Tính chiều dài theo xentimét và giá sau giảm.
 
@@ -37,6 +48,16 @@ Trong mô hình lãi kép hằng năm, sau mỗi năm tiền lãi được cộn
 
 - Tiền lãi năm đầu là $2\,000\,000\cdot0{,}06=120\,000$ đồng. Cuối năm có 2 120 000 đồng.
 - Năm sau, lãi được tính trên 2 120 000 đồng. Theo quy tắc 72, thời gian tăng gấp đôi vốn ban đầu xấp xỉ $72:6=12$ năm.
+
+**Ví dụ 3.** Sao kê: số dư đầu 2 000 000 đồng. Gửi vào 500 000 đồng, rút 300 000 đồng, chuyển khoản đi 450 000 đồng. Tính số dư cuối.
+
+- Các khoản vào là 500 000. Các khoản ra là $300\,000+450\,000=750\,000$.
+- Số dư cuối là $2\,000\,000+500\,000-750\,000=1\,750\,000$ đồng.
+
+**Ví dụ 4.** Hóa đơn giá chưa thuế 200 000 đồng, thuế VAT 10%. Tính thuế và tổng tiền. Nếu tổng tiền là 330 000 đồng thì giá chưa thuế là bao nhiêu?
+
+- Thuế là $200\,000\cdot0{,}1=20\,000$ đồng. Tổng tiền là $220\,000$ đồng.
+- Với tổng 330 000 đồng, giá chưa thuế là $330\,000:1{,}1=300\,000$ đồng.
 
 ## Dễ nhầm
 - Giảm 20% nghĩa là còn 80% giá cũ.
@@ -80,3 +101,18 @@ D. 9
 Đáp án: D
 Giải thích: $72:8=9$.
 
+5. Số dư đầu là 4 000 000 đồng. Rút 500 000 đồng rồi chuyển khoản đi 700 000 đồng. Số dư còn lại là bao nhiêu?
+A. 3 200 000 đồng
+B. 2 800 000 đồng
+C. 5 200 000 đồng
+D. 2 000 000 đồng
+Đáp án: B
+Giải thích: $4\,000\,000-(500\,000+700\,000)=2\,800\,000$.
+
+6. Hàng giá chưa thuế 250 000 đồng, VAT 10%. Tổng tiền phải trả là bao nhiêu?
+A. 25 000 đồng
+B. 260 000 đồng
+C. 275 000 đồng
+D. 2 750 000 đồng
+Đáp án: C
+Giải thích: Thuế là 25 000 đồng, tổng tiền là $250\,000+25\,000=275\,000$.

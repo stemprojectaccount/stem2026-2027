@@ -1,0 +1,46 @@
+### anh-6-1-unit-1
+ke-hoach/sgk/bai/anh-6-1/anh-6-1-unit-1.md
+- [THIEU] Ngữ pháp: câu đơn → Thêm mục khái niệm câu đơn (một chủ ngữ, một động từ) để làm nền cho câu ghép
+- [MONG] Ngữ pháp: câu hỏi Yes/No → Chỉ nằm trong bảng và trả lời ngắn; thêm mục riêng với be, do/does/did, cách đáp
+- [MONG] Ngữ pháp: giới từ chỉ thời gian → Thêm mục in/on/at chỉ thời gian (in July, on Monday, at 7 a.m.) với ví dụ và bài tập
+- [MONG] Nghe: nhận biết âm, trọng âm, ngữ điệu, nhịp điệu trong câu ngắn → Có mô tả cách đọc nhưng chưa có bài nghe; cần câu mẫu có audio và bài tập khoanh âm nghe được
+- [THIEU] Nghe: hiểu chỉ dẫn ngắn trong lớp học → Thêm mục câu lệnh lớp học (Open your book, Listen and repeat) kèm nghĩa và cách phản hồi
+- [THIEU] Nghe: hiểu hội thoại, độc thoại 80-100 từ, truyện đơn giản → Cần đoạn hội thoại mẫu 80-100 từ kèm kịch bản, câu hỏi nghe hiểu và mẹo nghe ý chính
+- [MONG] Nói: phát âm âm, trọng âm, ngữ điệu, nhịp điệu → Có tả khẩu hình nhưng thiếu câu đọc mẫu; thêm bài luyện đọc theo cặp và tự ghi âm đối chiếu
+- [THIEU] Nói: chỉ dẫn ngắn dùng trong lớp, câu đơn giản liền ý → Thêm mẫu câu nói trong lớp (May I come in?) và mẫu nói 3-4 câu liền ý có gợi ý từ
+- [MONG] Nói: hỏi đáp ngắn về trường, bạn bè, lễ hội, danh lam → Có mẫu câu rời; thêm đoạn hội thoại mẫu hoàn chỉnh cho từng chủ đề để luyện theo cặp
+- [THIEU] Đọc: hiểu hội thoại, độc thoại đơn giản → Chưa có bài đọc; thêm đoạn hội thoại/độc thoại ngắn kèm câu hỏi và cách tìm ý chính
+
+### anh-6-1-unit-3
+ke-hoach/sgk/bai/anh-6-1/anh-6-1-unit-3.md
+- [MONG] Ngữ pháp: tính từ → Thêm vị trí tính từ (trước danh từ, sau be) và thứ tự tính từ cơ bản, ví dụ
+
+### anh-6-1-unit-4
+ke-hoach/sgk/bai/anh-6-1/anh-6-1-unit-4.md
+- [THIEU] Chủ đề: Dịch vụ cộng đồng → Thêm bài về hoạt động tình nguyện: từ vựng (volunteer, donate, clean up), mẫu câu mời tham gia, ví dụ
+
+### anh-6-1-unit-5
+ke-hoach/sgk/bai/anh-6-1/anh-6-1-unit-5.md
+- [THIEU] Ngữ âm: tổ hợp phụ âm → Thêm mục tổ hợp phụ âm (st, pl, br, str) kèm từ ví dụ và cách đọc
+
+### anh-6-2-unit-7
+ke-hoach/sgk/bai/anh-6-2/anh-6-2-unit-7.md
+- [MONG] Ngữ pháp: liên từ because → Mới có but, so; thêm because (nêu lí do), and, or và so sánh because với so
+
+### anh-6-2-unit-9
+ke-hoach/sgk/bai/anh-6-2/anh-6-2-unit-9.md
+- [THIEU] Đọc: thư cá nhân, thông báo, đoạn văn 100-120 từ → Thêm bài đọc thư, thông báo, đoạn văn 100-120 từ kèm câu hỏi đúng/sai và tìm thông tin
+- [THIEU] Viết: thư, bưu thiếp, tin nhắn, ghi chép ngắn → Thêm mẫu thư/bưu thiếp/tin nhắn (lời chào, nội dung, lời kết) và bài viết theo gợi ý
+
+### anh-6-2-unit-10
+ke-hoach/sgk/bai/anh-6-2/anh-6-2-unit-10.md
+- [THIEU] Nói: trình bày dự án có chuẩn bị và gợi ý → Thêm khung thuyết trình 5-6 câu (mở đầu, ý chính, kết) kèm bài mẫu và cụm nối ý
+- [MONG] Viết: đoạn văn có hướng dẫn 40-60 từ → Mới viết câu đơn lẻ; thêm khung đoạn văn 40-60 từ, từ nối ý và bài mẫu
+
+### anh-6-2-unit-11
+ke-hoach/sgk/bai/anh-6-2/anh-6-2-unit-11.md
+- [MONG] Chủ đề: Môi trường địa phương → Thêm từ và mẫu câu nói về môi trường nơi mình sống (rác, không khí, cây xanh), không chỉ túi tái sử dụng
+
+### anh-6-2-unit-12
+ke-hoach/sgk/bai/anh-6-2/anh-6-2-unit-12.md
+- [MONG] Ngữ âm: ngữ điệu → Mới có giọng xuống câu kể; thêm lên giọng Yes/No, xuống giọng Wh-, ví dụ đọc mẫu

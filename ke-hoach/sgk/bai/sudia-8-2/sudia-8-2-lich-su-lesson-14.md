@@ -43,6 +43,20 @@ Năm 1868, Thiên hoàng Minh Trị tiến hành cải cách, gọi là Duy tân
 
 Nhờ đó Nhật Bản giữ được độc lập và phát triển công nghiệp. Cuối thế kỉ XIX, các công ti độc quyền ra đời. Nhật Bản gây chiến với Trung Quốc (1894 – 1895) và Nga (1904 – 1905), trở thành nước đế quốc.
 
+**Quá trình các nước đế quốc xâm lược Trung Quốc**
+- Chiến tranh Trung - Nhật (1894 - 1895): Nhật thắng, ép nhà Thanh kí Hiệp ước Mã Quan, phải nhường Đài Loan và bồi thường chiến phí lớn. Sự yếu kém của nhà Thanh lộ rõ.
+- Cuối thế kỉ XIX, các nước đế quốc chia nhau Trung Quốc thành các khu vực ảnh hưởng: Anh ở lưu vực sông Trường Giang, Đức ở Sơn Đông, Pháp ở miền Nam, Nga ở Đông Bắc, Nhật ở Phúc Kiến.
+- Phong trào Nghĩa Hoà đoàn (1899 - 1901): nông dân, thợ thủ công nổi dậy chống đế quốc, tiến vào Bắc Kinh. Tám nước (Anh, Pháp, Mĩ, Đức, Nga, Nhật, Ý, Áo - Hung) lập Bát quốc liên quân kéo vào Bắc Kinh năm 1900 để đàn áp. Năm 1901, nhà Thanh phải kí hiệp ước bồi thường rất lớn và để các nước đóng quân. Trung Quốc rơi sâu hơn vào cảnh nửa thuộc địa.
+
+**Nguyên nhân thắng lợi và ý nghĩa của Cách mạng Tân Hợi**
+- Nguyên nhân thắng lợi: có tổ chức lãnh đạo là Trung Quốc Đồng minh hội do Tôn Trung Sơn đứng đầu, có đường lối rõ ràng (Tam dân); khởi nghĩa Vũ Xương ngày 10-10-1911 đúng lúc, được nhiều tỉnh hưởng ứng; nhà Thanh đã suy yếu, bị nhân dân căm ghét, không còn đủ sức chống lại.
+- Ý nghĩa: lật đổ nhà Thanh, chấm dứt chế độ quân chủ hơn hai nghìn năm, mở đường cho tư tưởng dân chủ, cổ vũ phong trào giải phóng dân tộc ở châu Á. Hạn chế: không đánh đuổi đế quốc, không giải quyết ruộng đất cho nông dân.
+
+**Biểu hiện chủ nghĩa đế quốc ở Nhật Bản**
+- Công nghiệp phát triển nhanh, các công ti độc quyền lớn như Mít-xưi, Mít-su-bi-si nắm các ngành kinh tế, chi phối chính trị.
+- Để tìm thị trường và nguyên liệu, giới cầm quyền theo đuổi chính sách bành trướng, gây chiến tranh xâm lược.
+- Chiến tranh với Trung Quốc (1894 - 1895), với Nga (1904 - 1905), sáp nhập Triều Tiên năm 1910.
+
 ## Ví dụ
 **Ví dụ 1.** Vì sao Duy tân Minh Trị có tính chất của một cuộc cách mạng tư sản?
 Bước 1. Cải cách xoá bỏ chế độ Mạc phủ và quyền cát cứ của lãnh chúa.
@@ -53,6 +67,11 @@ Bước 3. Chủ nghĩa tư bản có điều kiện phát triển, nên cải c
 Bước 1. Nhà Thanh bảo thủ, chậm thay đổi, nên bị các nước xâu xé.
 Bước 2. Nhật Bản cải cách sớm và trên nhiều mặt, nên giữ được độc lập.
 Bước 3. Bài học: muốn giữ nước phải biết đổi mới kịp thời.
+
+**Ví dụ 3.** Chọn dấu hiệu cho thấy Nhật Bản trở thành nước đế quốc.
+Bước 1. Có độc quyền: Mít-xưi, Mít-su-bi-si chi phối kinh tế.
+Bước 2. Có xâm lược: đánh Trung Quốc, đánh Nga, chiếm Triều Tiên.
+Bước 3. Hai dấu hiệu trên là biểu hiện của chủ nghĩa đế quốc, tuy đất nước còn nhiều tàn dư phong kiến.
 
 ## Dễ nhầm
 - Cách mạng Tân Hợi lật đổ nhà Thanh nhưng chưa đuổi được các nước đế quốc.
@@ -95,3 +114,19 @@ C. Giúp Trung Quốc lấy lại Hồng Công từ tay Anh
 D. Bỏ nhà máy để quay về làm nông nghiệp
 Đáp án: B
 Giải thích: Có công ti độc quyền và gây chiến tranh giành đất đai là những biểu hiện của một nước đế quốc.
+
+5. Phong trào Nghĩa Hoà đoàn ở Trung Quốc diễn ra vào khoảng thời gian nào?
+A. Từ 1840 đến 1842
+B. Từ 1899 đến 1901
+C. Từ 1911 đến 1912
+D. Từ 1868 đến 1889
+Đáp án: B
+Giải thích: Nghĩa Hoà đoàn nổi dậy 1899 - 1901. Năm 1840 - 1842 là Chiến tranh thuốc phiện, 1911 - 1912 là Cách mạng Tân Hợi.
+
+6. Nguyên nhân nào giúp Cách mạng Tân Hợi thắng lợi nhanh chóng?
+A. Nhà Thanh còn rất mạnh và được nhân dân ủng hộ
+B. Có Đồng minh hội lãnh đạo, khởi nghĩa Vũ Xương được hưởng ứng, nhà Thanh suy yếu
+C. Các nước đế quốc ủng hộ cuộc cách mạng
+D. Nông dân đã được chia ruộng đất từ trước
+Đáp án: B
+Giải thích: Tổ chức lãnh đạo, khởi nghĩa Vũ Xương và sự suy yếu của nhà Thanh là điều kiện chính.

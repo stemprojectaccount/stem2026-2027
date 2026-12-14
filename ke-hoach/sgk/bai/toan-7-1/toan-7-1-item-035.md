@@ -26,6 +26,15 @@ Câu hỏi “Dân số thay đổi ra sao?” cần số liệu của nhiều n
 
 **Xem cơ cấu.** Theo thông cáo thống kê cuối năm 2020, dân số trung bình năm đó ước tính là 97,58 triệu người. Theo nơi cư trú, thành thị chiếm 36,8% và nông thôn chiếm 63,2%. Theo giới tính trong bảng công bố, nữ chiếm 50,2% và nam chiếm 49,8%. Hãy dùng hai hình tròn riêng, vì một người vừa thuộc một nhóm cư trú vừa thuộc một nhóm giới tính.
 
+**Thống kê trong các môn học và đời sống.** Biểu đồ và bảng số liệu xuất hiện ở nhiều nơi.
+
+- Môi trường: bảng nhiệt độ, lượng mưa theo tháng của một nơi gọi là bảng khí hậu. Em đọc để biết tháng nóng nhất, tháng mưa nhiều nhất.
+- Khoa học tự nhiên: ghi nhiệt độ của nước theo từng phút khi đun, rồi vẽ biểu đồ đoạn thẳng để thấy nhiệt độ tăng thế nào.
+- Y học: theo dõi cân nặng hay chiều cao của em bé theo tháng bằng biểu đồ đoạn thẳng, để biết em phát triển đều hay không.
+- Tài chính: ghi các khoản chi trong tháng rồi chia thành phần trăm, vẽ biểu đồ quạt tròn để biết gia đình chi nhiều nhất vào việc nào.
+
+Khi đọc bảng ở môn Lịch sử và Địa lí 7 hay Khoa học tự nhiên 7, em làm ba bước: đọc tiêu đề và đơn vị, tìm số liệu cần dùng, rồi so sánh hoặc tính toán. Các số trong ví dụ dưới đây là số giả định để luyện tập.
+
 ## Ví dụ
 **Ví dụ 1.** Ước tính số người sống ở thành thị và nông thôn từ các tỉ lệ trên.
 
@@ -37,6 +46,18 @@ Câu hỏi “Dân số thay đổi ra sao?” cần số liệu của nhiều n
 
 - Tỉ lệ nữ cao hơn tỉ lệ nam $50{,}2-49{,}8=0{,}4$ điểm phần trăm.
 - Với số dân công bố là 48,99 triệu nữ và 48,59 triệu nam, chênh lệch là $48{,}99-48{,}59=0{,}40$ triệu người, tức khoảng 400 nghìn người.
+
+**Ví dụ 3.** Bảng khí hậu giả định ghi nhiệt độ trung bình bốn tháng: tháng 1 là 17 °C, tháng 4 là 24 °C, tháng 7 là 29 °C, tháng 10 là 25 °C.
+
+- Tháng nóng nhất là tháng 7, tháng lạnh nhất là tháng 1.
+- Chênh lệch là $29-17=12$ °C.
+- Nhiệt độ trung bình bốn tháng là $(17+24+29+25):4=95:4=23{,}75$ °C.
+
+**Ví dụ 4.** Một gia đình chi 10 triệu đồng trong tháng: ăn uống 4 triệu, học tập 2 triệu, điện nước 1 triệu, các khoản khác 3 triệu. Tính góc của mỗi hình quạt.
+
+- Tỉ lệ lần lượt là 40%, 20%, 10%, 30%.
+- Góc ở tâm là $0{,}4\cdot360^\circ=144^\circ$, $0{,}2\cdot360^\circ=72^\circ$, $0{,}1\cdot360^\circ=36^\circ$, $0{,}3\cdot360^\circ=108^\circ$.
+- Kiểm tra $144+72+36+108=360$, đúng một vòng tròn.
 
 ## Dễ nhầm
 - Mười mốc năm liên tiếp tạo ra chín khoảng thay đổi.
@@ -80,3 +101,18 @@ D. 63,2
 Đáp án: C
 Giải thích: $63{,}2-36{,}8=26{,}4$.
 
+5. Trong ví dụ chi tiêu, khoản ăn uống chiếm 4 trên 10 triệu đồng. Góc của hình quạt biểu diễn khoản này là bao nhiêu?
+A. $40^\circ$
+B. $144^\circ$
+C. $100^\circ$
+D. $36^\circ$
+Đáp án: B
+Giải thích: $\frac{4}{10}\cdot360^\circ=144^\circ$.
+
+6. Nhiệt độ bốn tháng là 17 °C, 24 °C, 29 °C, 25 °C. Nhiệt độ trung bình bốn tháng bằng bao nhiêu?
+A. 24,75 °C
+B. 23,5 °C
+C. 23,75 °C
+D. 95 °C
+Đáp án: C
+Giải thích: Tổng là 95, chia cho 4 được 23,75.

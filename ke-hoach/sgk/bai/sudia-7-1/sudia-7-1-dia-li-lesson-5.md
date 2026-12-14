@@ -28,11 +28,36 @@ Em thấy trên quả địa cầu, châu Á là một lục địa khổng lồ
 - Khí hậu: Phân hóa thành nhiều đới và các kiểu khí hậu khác nhau, phổ biến là khí hậu gió mùa và khí hậu lục địa.
 - Sông ngòi và đới thiên nhiên: Mạng lưới sông ngòi khá phát triển, có các hệ thống sông lớn; cảnh quan thiên nhiên phân hóa đa dạng từ bắc xuống nam, từ đông sang tây.
 
+**Hình dạng, điểm cực và ý nghĩa vị trí**
+- Châu Á có dạng khối rất rộng, đường bờ biển dài và bị cắt xẻ, có nhiều bán đảo và đảo lớn.
+- Điểm cực: cực Bắc là mũi Sê-li-u-xkin (Nga), cực Nam trên đất liền là mũi Pi-ai (Ma-lai-xi-a), cực Đông là mũi Đê-giơ-nép (Nga), cực Tây là mũi Ba-ba (Thổ Nhĩ Kỳ). Chiều dài từ bắc xuống nam khoảng 8 500 km, từ đông sang tây trên 9 000 km.
+- Ý nghĩa: lãnh thổ trải từ vùng cực đến vùng xích đạo nên có nhiều đới khí hậu và cảnh quan; giáp ba đại dương thuận lợi cho giao thông biển.
+
+**Địa hình và khoáng sản (xác định trên bản đồ)**
+- Núi và sơn nguyên: dãy Hi-ma-lay-a (đỉnh Ê-vơ-rét gần 8 850 m), sơn nguyên Tây Tạng, sơn nguyên I-ran, sơn nguyên Đê-can.
+- Đồng bằng lớn: Tây Xi-bia, Hoa Bắc, Hoa Trung, Ấn – Hằng, Lưỡng Hà, đồng bằng sông Mê Công.
+- Khoáng sản: dầu mỏ, khí đốt tập trung ở Tây Nam Á (Ả Rập Xê Út, I-ran, I-rắc, Cô-oét); than và sắt có nhiều ở Trung Quốc, Ấn Độ; thiếc ở Đông Nam Á như Ma-lai-xi-a, In-đô-nê-xi-a, Thái Lan.
+
+**Phân tích sâu: khí hậu gió mùa**
+- Mùa hạ gió thổi từ biển vào, nóng ẩm, mưa nhiều; mùa đông gió từ lục địa thổi ra, lạnh khô.
+- Thuận lợi: nước và nhiệt dồi dào, trồng lúa nước, làm nhiều vụ. Khó khăn: bão, lũ lụt, hạn hán, mùa mưa và mùa khô lệch nhau.
+- Sử dụng và bảo vệ: xây hồ chứa, thuỷ lợi, bố trí mùa vụ hợp lí, trồng rừng, phòng chống thiên tai.
+
 ## Ví dụ
 **Ví dụ 1.** Xác định các đại dương giáp với châu Á.
 Bước 1. Quan sát lược đồ tự nhiên châu Á trong sách giáo khoa.
 Bước 2. Xác định các phía của châu Á và tên các đại dương bao quanh ở phía bắc, phía đông và phía nam.
 Bước 3. Kết luận châu Á giáp Bắc Băng Dương, Thái Bình Dương và Ấn Độ Dương.
+
+**Ví dụ 2.** Vì sao khu vực Tây Nam Á giàu dầu mỏ lại quan trọng với thế giới?
+Bước 1. Xác định vị trí: Tây Nam Á ở phía tây châu Á, quanh vịnh Péc-xích.
+Bước 2. Nhớ tài nguyên: dầu mỏ, khí đốt tập trung nhiều ở đây.
+Bước 3. Kết luận: nhiều nước trên thế giới nhập dầu từ khu vực này nên nơi đây có vai trò quan trọng về năng lượng.
+
+**Ví dụ 3.** Phân tích tác động của gió mùa đối với nông nghiệp.
+Bước 1. Mùa hạ mưa nhiều, nóng, hợp với trồng lúa nước.
+Bước 2. Mùa đông khô, lạnh, nếu thiếu nước tưới thì cây dễ thiếu nước.
+Bước 3. Kết luận: cần xây hồ chứa, kênh mương để chủ động nước và tránh lũ, hạn.
 
 ## Dễ nhầm
 - Nhầm lẫn giữa diện tích của châu Á với tổng diện tích các châu lục khác.
@@ -75,3 +100,19 @@ C. Chế độ nước sông phụ thuộc vào nguồn cung cấp nước.
 D. Sông ngòi ở Bắc Á có mùa đông nước đóng băng.
 Đáp án: A
 Giải thích: Châu Á có mạng lưới sông ngòi khá phát triển với nhiều hệ thống sông lớn, không phải là kém phát triển và ít nước.
+
+5. Khoáng sản nào tập trung nhiều ở khu vực Tây Nam Á?
+A. Thiếc.
+B. Dầu mỏ và khí đốt.
+C. Boxit.
+D. Than nâu.
+Đáp án: B
+Giải thích: Tây Nam Á có trữ lượng dầu mỏ và khí đốt rất lớn, tập trung ở các nước quanh vịnh Péc-xích.
+
+6. Đặc điểm của khí hậu gió mùa châu Á là gì?
+A. Quanh năm khô hạn như hoang mạc.
+B. Nhiệt độ quanh năm dưới 0°C.
+C. Hướng gió đổi theo mùa, mùa hạ nóng ẩm mưa nhiều, mùa đông lạnh khô.
+D. Mưa đều quanh năm, không có mùa khô.
+Đáp án: C
+Giải thích: Gió mùa làm hướng gió đổi theo mùa: mùa hạ từ biển vào nóng ẩm, mùa đông từ lục địa ra lạnh khô.

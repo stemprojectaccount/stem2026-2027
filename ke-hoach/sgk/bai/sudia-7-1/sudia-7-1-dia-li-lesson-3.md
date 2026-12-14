@@ -30,10 +30,34 @@ Em thấy nước sạch và rừng xanh quanh nhà mình rất quan trọng, đ
 - Bảo vệ nguồn nước: Nguồn nước sông hồ được làm sạch và quản lý rất chặt chẽ.
 - Bảo vệ rừng: Rừng được trồng mới nhiều hơn và phòng chống cháy rừng hiệu quả.
 
+**Phân tích một vấn đề: ô nhiễm không khí**
+- Nguyên nhân: đốt than, dầu mỏ ở nhà máy nhiệt điện; khí thải xe cộ ở đô thị; khí thải công nghiệp và hoạt động nông nghiệp.
+- Hậu quả: gây bệnh về hô hấp và tim mạch; hình thành mưa axit làm hại rừng, hồ nước, công trình; góp phần làm Trái Đất nóng lên.
+- Biện pháp: đặt giới hạn khí thải cho nhà máy và xe; lập khu vực hạn chế xe gây ô nhiễm trong thành phố; khuyến khích xe điện, phương tiện công cộng; tăng điện gió, điện mặt trời; hợp tác giữa các nước.
+- Ví dụ: Đức, Đan Mạch đẩy mạnh điện gió; nhiều thành phố như Luân Đôn hạn chế xe thải nhiều khí độc ở trung tâm.
+
+**Phân tích một vấn đề: ô nhiễm nước**
+- Nguyên nhân: nước thải công nghiệp, sinh hoạt xả ra sông chưa xử lí; phân bón, thuốc trừ sâu từ đồng ruộng chảy xuống sông.
+- Hậu quả: cá và sinh vật chết, nước khó dùng cho sinh hoạt.
+- Biện pháp: xây nhà máy xử lí nước thải; kiểm soát nước thải của các nhà máy; các nước ven sông hợp tác. Sông Rai-nơ từng ô nhiễm nặng, sau khi các nước ven sông cùng làm sạch thì nước sông tốt lên nhiều.
+
+**Cách trình bày một vấn đề môi trường**: nêu vấn đề, nguyên nhân, hậu quả, biện pháp, rồi lấy một ví dụ ở nước cụ thể.
+
 ## Ví dụ
 **Ví dụ 1.** Nêu một biện pháp bảo vệ môi trường không khí ở châu Âu.
 Bước 1. Xác định vấn đề là khí thải nhà kính làm ô nhiễm không khí.
 Bước 2. Tìm giải pháp châu Âu đang áp dụng là phát triển năng lượng gió và mặt trời để thay thế than đá.
+
+**Ví dụ 2.** Trình bày ngắn về ô nhiễm nước sông Rai-nơ.
+Bước 1. Nêu vấn đề: sông chảy qua nhiều nước công nghiệp nên bị xả nhiều nước thải.
+Bước 2. Nêu hậu quả: sinh vật suy giảm, nguồn nước kém an toàn.
+Bước 3. Nêu biện pháp: các nước ven sông hợp tác, xử lí nước thải trước khi xả.
+Bước 4. Kết quả: chất lượng nước được cải thiện, cho thấy hợp tác quốc tế có hiệu quả.
+
+**Ví dụ 3.** Vì sao khí thải ô tô gây hại cho thành phố?
+Bước 1. Xe chạy xăng, dầu thải khói bụi và khí độc.
+Bước 2. Thành phố đông xe nên khí thải tập trung, không khí bẩn.
+Bước 3. Biện pháp: dùng xe điện, đi xe buýt, tàu điện, hạn chế xe cũ.
 
 ## Dễ nhầm
 - Chỉ nghĩ châu Âu chỉ khai thác kiệt quệ tài nguyên mà quên mất họ rất chú trọng việc phục hồi và bảo vệ thiên nhiên.
@@ -74,3 +98,19 @@ C. Làm cạn kiệt nguồn nước ngầm phục vụ cho việc khai thác kh
 D. Ngăn cản hoàn toàn các hoạt động giao thông đường thủy nội địa.
 Đáp án: A
 Giải thích: Làm sạch nguồn nước sông hồ nhằm bảo đảm nguồn nước sinh hoạt an toàn cho người dân và bảo vệ các loài sinh vật dưới nước.
+
+5. Mưa axit chủ yếu hình thành do loại khí thải nào?
+A. Hơi nước từ biển bốc lên.
+B. Khí thải từ đốt than, dầu mỏ và khí thải công nghiệp.
+C. Khí ô-xi do cây xanh tạo ra.
+D. Gió mùa mang hơi ẩm vào đất liền.
+Đáp án: B
+Giải thích: Khí thải từ đốt than, dầu mỏ và công nghiệp hoà vào nước mưa tạo thành mưa axit, làm hại rừng và hồ nước.
+
+6. Biện pháp nào giúp làm sạch nước sông ở châu Âu?
+A. Xả nước thải thẳng ra sông cho nhanh.
+B. Chặt rừng đầu nguồn để lấy đất.
+C. Xây nhà máy xử lí nước thải và các nước ven sông cùng hợp tác.
+D. Dùng nhiều thuốc trừ sâu hơn.
+Đáp án: C
+Giải thích: Xử lí nước thải và hợp tác giữa các nước ven sông, như trường hợp sông Rai-nơ, giúp nước sông sạch hơn.

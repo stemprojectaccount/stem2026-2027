@@ -1,0 +1,73 @@
+### sudia-6-2-dia-li-lesson-14
+ke-hoach/sgk/bai/sudia-6-2/sudia-6-2-dia-li-lesson-14.md
+- [MONG] Biết đọc lược đồ địa hình tỉ lệ lớn và lát cắt địa hình đơn giản → Thêm ví dụ có số liệu: tính độ cao, so sánh độ dốc hai sườn, các bước vẽ và đọc lát cắt
+- [MỎNG] bài mới có 1364 kí tự
+
+### sudia-6-2-dia-li-lesson-15
+ke-hoach/sgk/bai/sudia-6-2/sudia-6-2-dia-li-lesson-15.md
+- [MONG] Mô tả các tầng khí quyển, tầng đối lưu, tầng bình lưu; vai trò oxy, hơi nước, khí carbonic → Thêm tầng bình lưu (tầng ô-dôn), các tầng trên, tỉ lệ thành phần không khí, vai trò oxy, hơi nước, CO2
+- [THIEU] Kể tên, đặc điểm nhiệt độ, độ ẩm của một số khối khí → Thêm bài khối khí: nóng, lạnh, đại dương, lục địa; đặc điểm nhiệt độ, độ ẩm từng khối, ví dụ khối khí lạnh miền Bắc
+- [MONG] Phân bố các đai khí áp và các loại gió thổi thường xuyên → Thêm các đai áp cao, áp thấp trên hình, tín phong, Tây ôn đới, Đông cực; hướng thổi và nguyên nhân lệch hướng
+- [MỎNG] bài mới có 1472 kí tự
+
+### sudia-6-2-dia-li-lesson-16
+ke-hoach/sgk/bai/sudia-6-2/sudia-6-2-dia-li-lesson-16.md
+- [THIEU] Biết sử dụng nhiệt kế, ẩm kế, khí áp kế → Thêm cách đọc nhiệt kế, ẩm kế, khí áp kế, vũ kế; thực hành đo và ghi số liệu thời tiết
+- [MỎNG] bài mới có 1740 kí tự
+
+### sudia-6-2-dia-li-lesson-17
+ke-hoach/sgk/bai/sudia-6-2/sudia-6-2-dia-li-lesson-17.md
+- [MONG] Biện pháp phòng tránh thiên tai và ứng phó biến đổi khí hậu → Thêm biện pháp cụ thể: giảm khí thải, trồng rừng, cảnh báo bão lũ, kĩ năng tự bảo vệ khi thiên tai
+- [MỎNG] bài mới có 1585 kí tự
+
+### sudia-6-2-dia-li-lesson-18
+ke-hoach/sgk/bai/sudia-6-2/sudia-6-2-dia-li-lesson-18.md
+- [MONG] Phân tích biểu đồ nhiệt độ, lượng mưa; đặc điểm khí hậu một số nơi trên bản đồ khí hậu thế giới → Thêm ví dụ phân tích lượng mưa, mùa mưa, tổng lượng mưa; cách đọc bản đồ khí hậu thế giới
+- [MỎNG] bài mới có 1736 kí tự
+
+### sudia-6-2-dia-li-lesson-20
+ke-hoach/sgk/bai/sudia-6-2/sudia-6-2-dia-li-lesson-20.md
+- [MONG] Mô tả các bộ phận của sông lớn; mối quan hệ mùa lũ với nguồn cấp nước sông → Thêm thượng, trung, hạ lưu; nguồn cấp nước (mưa, băng tuyết, nước ngầm) và mùa lũ theo từng nguồn
+- [THIEU] Tầm quan trọng của việc sử dụng tổng hợp nước sông, hồ → Thêm các lợi ích: thuỷ điện, tưới tiêu, giao thông, nuôi trồng; ví dụ hồ Hoà Bình, sông Mê Công
+- [MONG] Tầm quan trọng của nước ngầm và băng hà → Thêm vai trò nước ngầm (nước sinh hoạt, tưới), tác hại khi khai thác quá mức, vai trò băng hà
+- [MỎNG] bài mới có 1537 kí tự
+
+### sudia-6-2-dia-li-lesson-21
+ke-hoach/sgk/bai/sudia-6-2/sudia-6-2-dia-li-lesson-21.md
+- [MONG] Trình bày sóng, thuỷ triều, dòng biển → Thêm cơ chế thuỷ triều (triều cường, triều kém), dòng biển nóng và lạnh, ví dụ ảnh hưởng đến đời sống
+- [MONG] Khác biệt nhiệt độ, độ muối giữa vùng biển nhiệt đới và ôn đới → Thêm so sánh độ muối, nhiệt độ vùng nhiệt đới và ôn đới với số liệu và nguyên nhân
+
+### sudia-6-2-dia-li-lesson-22
+ke-hoach/sgk/bai/sudia-6-2/sudia-6-2-dia-li-lesson-22.md
+- [MONG] Trình bày một số nhân tố hình thành đất → Thêm đủ nhân tố: đá mẹ, khí hậu, sinh vật, địa hình, thời gian, con người và vai trò từng nhân tố
+- [THIEU] Kể tên, xác định trên bản đồ một số nhóm đất điển hình ở nhiệt đới hoặc ôn đới → Thêm đất feralit, đất phù sa, đất đen, đất pốt-dôn: vùng phân bố, đặc điểm, cách xác định trên bản đồ
+
+### sudia-6-2-dia-li-lesson-23
+ke-hoach/sgk/bai/sudia-6-2/sudia-6-2-dia-li-lesson-23.md
+- [MONG] Ví dụ về đa dạng thế giới sinh vật ở lục địa và đại dương → Thêm ví dụ loài ở lục địa và đại dương, đa dạng theo độ cao và theo đới
+- [MỎNG] bài mới có 1340 kí tự
+
+### sudia-6-2-dia-li-lesson-24
+ke-hoach/sgk/bai/sudia-6-2/sudia-6-2-dia-li-lesson-24.md
+- [MỎNG] bài mới có 1591 kí tự
+
+### sudia-6-2-dia-li-lesson-25
+ke-hoach/sgk/bai/sudia-6-2/sudia-6-2-dia-li-lesson-25.md
+- [MONG] Trình bày khái quát đặc điểm một đới khí hậu → Thêm đặc điểm nhiệt độ, lượng mưa của đới nóng, ôn hoà, lạnh và vĩ độ giới hạn từng đới
+- [MONG] Xác định trên bản đồ sự phân bố các đới thiên nhiên trên thế giới → Thêm bản đồ, giới hạn vĩ độ các đới, các kiểu cảnh quan chính (rừng, thảo nguyên, hoang mạc, đài nguyên)
+- [MỎNG] bài mới có 1249 kí tự
+
+### sudia-6-2-dia-li-lesson-27
+ke-hoach/sgk/bai/sudia-6-2/sudia-6-2-dia-li-lesson-27.md
+- [MONG] Đọc biểu đồ quy mô dân số thế giới → Thêm biểu đồ số liệu dân số theo năm, cách đọc, tính mức tăng, dự báo
+- [THIEU] Xác định trên bản đồ một số thành phố đông dân nhất thế giới → Thêm danh sách thành phố đông dân nhất, vị trí trên bản đồ và lí do tập trung dân cư
+- [MỎNG] bài mới có 1352 kí tự
+
+### sudia-6-2-dia-li-lesson-28
+ke-hoach/sgk/bai/sudia-6-2/sudia-6-2-dia-li-lesson-28.md
+- [MONG] Nêu tác động của thiên nhiên lên sản xuất, sinh hoạt của con người → Thêm ví dụ cụ thể: địa hình, khí hậu, nước ảnh hưởng nông nghiệp, nhà ở, giao thông
+- [MỎNG] bài mới có 1655 kí tự
+
+### sudia-6-2-dia-li-lesson-29
+ke-hoach/sgk/bai/sudia-6-2/sudia-6-2-dia-li-lesson-29.md
+- [MỎNG] bài mới có 1395 kí tự

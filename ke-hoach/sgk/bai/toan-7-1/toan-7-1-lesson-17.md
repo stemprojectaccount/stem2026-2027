@@ -29,6 +29,15 @@ Có thể phân loại dữ liệu theo ý nghĩa của câu trả lời.
 - **Dữ liệu không phải số có thể sắp thứ tự** gồm các mức như ít thích, thích, rất thích.
 - **Dữ liệu không phải số không có thứ tự tự nhiên** gồm các nhóm như truyện tranh, thơ, truyện ngắn. Việc xếp chúng theo bảng chữ cái không tạo ra mức độ hơn kém.
 
+**Đánh giá tính hợp lí của dữ liệu.** Trước khi tin một kết luận, em hỏi bốn câu.
+
+- Ai hỏi và hỏi ai? Nhóm được hỏi có đại diện cho đối tượng cần tìm hiểu không?
+- Có bao nhiêu người được hỏi? Quá ít người thì kết luận dễ sai.
+- Câu hỏi có dẫn dắt không? Ví dụ “Bạn có thích món kem ngon nhất này không?” gợi sẵn câu trả lời.
+- Kết luận có vượt quá dữ liệu không? Dữ liệu về một nhóm không nói được điều gì chắc chắn về toàn bộ.
+
+Quảng cáo thường nêu tỉ lệ đẹp mà không nói cách khảo sát, nên em cần xem kĩ.
+
 ## Ví dụ
 **Ví dụ 1.** Một phiếu ghi mã người trả lời 015, số sách mượn là 3 và mức hài lòng là “tốt”. Phân loại từng dữ liệu.
 
@@ -39,6 +48,17 @@ Có thể phân loại dữ liệu theo ý nghĩa của câu trả lời.
 
 - Hỏi 40 bạn trong một lớp sẽ bỏ qua ba lớp còn lại.
 - Có thể chọn ngẫu nhiên $40:4=10$ bạn mỗi lớp, dùng cùng câu hỏi. Cách này giúp cả bốn lớp có mặt trong khảo sát.
+
+**Ví dụ 3.** Quảng cáo ghi: “9 trong 10 người dùng hài lòng với nước rửa tay X”. Có đáng tin chưa?
+
+- $9$ trên $10$ là 90%, nhưng chỉ có 10 người được hỏi, quá ít.
+- Chưa rõ 10 người đó là ai. Nếu họ là nhân viên của hãng thì kết quả thiên lệch.
+- Kết luận: chưa đủ cơ sở để tin. Cần biết số người, cách chọn họ và câu hỏi.
+
+**Ví dụ 4.** Phỏng vấn 20 bạn trong câu lạc bộ bóng đá, có 15 bạn thích bóng đá. Có thể kết luận “75% học sinh toàn trường thích bóng đá” không?
+
+- Tỉ lệ trong nhóm là $\frac{15}{20}=0{,}75=75\%$.
+- Nhóm toàn người chơi bóng đá nên không đại diện cho toàn trường. Chỉ nên kết luận: trong 20 bạn được hỏi có 15 bạn thích bóng đá.
 
 ## Dễ nhầm
 - Mã viết bằng chữ số không nhất thiết là số đo hay số đếm.
@@ -82,3 +102,18 @@ D. Đọc thời khóa biểu
 Đáp án: A
 Giải thích: Phỏng vấn cho phép đặt câu hỏi tiếp theo dựa vào câu trả lời.
 
+5. Phỏng vấn 20 bạn câu lạc bộ bóng đá, có 15 bạn thích bóng đá. Kết luận nào hợp lí?
+A. 75% học sinh toàn trường thích bóng đá
+B. Đa số học sinh Việt Nam thích bóng đá
+C. Các bạn trong câu lạc bộ không thích bóng đá
+D. Trong 20 bạn được hỏi, có 15 bạn thích bóng đá
+Đáp án: D
+Giải thích: Chỉ kết luận được cho nhóm đã hỏi; nhóm này không đại diện cho toàn trường.
+
+6. Quảng cáo nói “9 trong 10 người hài lòng”. Thông tin nào cần biết nhất để đánh giá độ tin cậy?
+A. Màu của bao bì sản phẩm
+B. Giá bán sản phẩm
+C. Tên người đọc quảng cáo
+D. Số người được hỏi và cách chọn họ
+Đáp án: D
+Giải thích: Số lượng và cách chọn người quyết định kết quả có đại diện hay không.

@@ -31,6 +31,23 @@ Em hãy tưởng tượng lớp em tổ chức triển lãm về kinh tế châu
 - **Cách làm báo cáo**: chọn quốc gia, thu thập số liệu từ bảng biểu và lược đồ trong bài, lập bảng so sánh, rồi viết nhận xét ngắn.
 - **Lưu ý**: số liệu thay đổi theo năm, em chỉ dùng số liệu SGK cung cấp, không tự thêm số liệu khác.
 
+**Bài mẫu 1: Trung Quốc**
+- Vị trí: ở Đông Á, rộng lớn, giáp nhiều nước. Dân số trên 1,4 tỉ người, thuộc nhóm đông nhất thế giới.
+- Kinh tế: là một trong những nền kinh tế lớn nhất thế giới; công nghiệp chế tạo phát triển mạnh, xuất khẩu nhiều hàng hoá.
+- Nhận xét: nền kinh tế lớn, nhờ thị trường rộng và lực lượng lao động đông.
+
+**Bài mẫu 2: Hàn Quốc**
+- Vị trí: nằm ở phía nam bán đảo Triều Tiên, Đông Á.
+- Kinh tế: công nghiệp hoá nhanh từ nửa sau thế kỉ XX; nổi bật các ngành điện tử, ô tô, đóng tàu; đầu tư nhiều cho giáo dục và công nghệ.
+- Nhận xét: nền kinh tế mới nổi phát triển cao, ít tài nguyên nhưng thành công nhờ con người và công nghệ.
+
+**Bài mẫu 3: Xin-ga-po**
+- Vị trí: quốc đảo nhỏ ở Đông Nam Á, nằm cạnh eo biển Man-ca, tuyến hàng hải quan trọng.
+- Kinh tế: cảng biển, tài chính, thương mại và dịch vụ chiếm vai trò lớn; thu nhập bình quân đầu người thuộc nhóm cao ở châu Á. Nước này độc lập năm 1965.
+- Nhận xét: diện tích nhỏ nhưng phát triển nhờ vị trí và dịch vụ.
+
+**Cách tìm tư liệu**: dùng SGK, atlat, cổng thông tin của Tổng cục Thống kê, các tổ chức như Ngân hàng Thế giới, Liên hợp quốc; luôn ghi nguồn và năm.
+
 ## Ví dụ
 **Ví dụ 1.** Tìm hiểu Nhật Bản theo 4 tiêu chí.
 Bước 1. Xác định vị trí: quốc đảo ở Đông Á, phía tây Thái Bình Dương.
@@ -43,6 +60,11 @@ Bước 1. Vị trí: Đông Nam Á, ven Biển Đông.
 Bước 2. Quy mô GDP: thuộc nhóm kinh tế mới nổi, tăng trưởng nhanh.
 Bước 3. Cơ cấu ngành: nông nghiệp còn tỉ trọng nhất định, công nghiệp và dịch vụ tăng.
 Bước 4. Nhận xét: hội nhập sâu, thu hút đầu tư nước ngoài.
+
+**Ví dụ 3.** Lập bảng so sánh Trung Quốc, Hàn Quốc, Xin-ga-po.
+Bước 1. Chọn tiêu chí: vị trí, đặc điểm kinh tế, ngành nổi bật, nhóm kinh tế.
+Bước 2. Điền: Trung Quốc – Đông Á, quy mô lớn, công nghiệp chế tạo, kinh tế lớn. Hàn Quốc – Đông Á, điện tử và ô tô, kinh tế mới nổi. Xin-ga-po – Đông Nam Á, tài chính và cảng biển, kinh tế mới nổi.
+Bước 3. Nhận xét: mỗi nước có thế mạnh riêng; nước nhỏ vẫn phát triển nhờ vị trí và công nghệ.
 
 ## Dễ nhầm
 - Nhầm "kinh tế lớn" với "kinh tế mới nổi": kinh tế lớn nhấn mạnh quy mô GDP, kinh tế mới nổi nhấn mạnh tốc độ tăng trưởng và quá trình chuyển đổi.
@@ -59,10 +81,10 @@ Bước 4. Nhận xét: hội nhập sâu, thu hút đầu tư nước ngoài.
 ## Câu hỏi
 1. Nền kinh tế mới nổi của châu Á thường có đặc điểm nào sau đây?
 A. Quy mô GDP luôn đứng đầu thế giới.
-B. Tăng trưởng nhanh, đang chuyển đổi cơ cấu kinh tế.
-C. Chỉ phát triển nông nghiệp truyền thống.
+B. Chỉ phát triển nông nghiệp truyền thống.
+C. Tăng trưởng nhanh, đang chuyển đổi cơ cấu kinh tế.
 D. Không tham gia hội nhập kinh tế quốc tế.
-Đáp án: B
+Đáp án: C
 Giải thích: Kinh tế mới nổi tăng trưởng nhanh và đang chuyển dịch cơ cấu. Các phương án còn lại sai vì không phản ánh đúng đặc điểm này.
 
 2. Khi tìm hiểu một nền kinh tế lớn của châu Á, tiêu chí nào phù hợp nhất?
@@ -74,17 +96,33 @@ D. Số bài hát về quốc gia đó.
 Giải thích: Quy mô GDP và cơ cấu ngành là tiêu chí kinh tế cơ bản. Các phương án còn lại không liên quan đến nội dung thực hành.
 
 3. Việc ghi rõ năm của số liệu trong báo cáo thực hành có tác dụng gì?
-A. Làm báo cáo dài hơn.
-B. Giúp số liệu đúng và dễ kiểm chứng.
+A. Giúp số liệu đúng và dễ kiểm chứng.
+B. Làm báo cáo dài hơn.
 C. Thay thế cho phần nhận xét.
 D. Không cần thiết vì số liệu không đổi.
-Đáp án: B
+Đáp án: A
 Giải thích: Số liệu kinh tế thay đổi theo năm nên cần ghi năm để đảm bảo chính xác. Các phương án còn lại không đúng.
 
 4. Bước nào nên làm ngay sau khi chọn quốc gia để tìm hiểu?
 A. Viết nhận xét cuối bài.
-B. Thu thập số liệu theo các tiêu chí đã định.
+B. Đổi sang quốc gia khác.
 C. Trang trí bài trình bày.
-D. Đổi sang quốc gia khác.
-Đáp án: B
+D. Thu thập số liệu theo các tiêu chí đã định.
+Đáp án: D
 Giải thích: Sau khi chọn quốc gia, cần thu thập số liệu theo tiêu chí rồi mới so sánh và nhận xét. Các phương án còn lại sai thứ tự hoặc không phù hợp.
+
+5. Xin-ga-po phát triển mạnh nhất ở lĩnh vực nào dưới đây?
+A. Khai thác than đá.
+B. Cảng biển, tài chính và dịch vụ.
+C. Chăn nuôi du mục.
+D. Trồng cây lương thực.
+Đáp án: B
+Giải thích: Xin-ga-po có vị trí gần eo Man-ca nên cảng biển, tài chính, thương mại và dịch vụ rất phát triển.
+
+6. Nguồn tư liệu nào phù hợp để làm báo cáo về một nền kinh tế châu Á?
+A. Tin đồn trên mạng xã hội, không rõ nguồn.
+B. Số liệu tự đoán.
+C. Bài hát nói về quốc gia đó.
+D. Số liệu của SGK, Tổng cục Thống kê hoặc Ngân hàng Thế giới có ghi năm.
+Đáp án: D
+Giải thích: Báo cáo cần nguồn đáng tin và có ghi năm. Tin đồn, bài hát hay số liệu tự đoán đều không đảm bảo chính xác.

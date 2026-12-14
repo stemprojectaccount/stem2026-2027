@@ -24,9 +24,27 @@ Em thấy biển nước ta rất đẹp và giàu có, nhưng liệu nguồn t�
 - Tài nguyên du lịch: Dọc bờ biển có nhiều bãi tắm đẹp và các hòn đảo kỳ vĩ thu hút khách du lịch trong và ngoài nước.
 - Biện pháp bảo vệ: Em cần nâng cao ý thức bảo vệ môi trường, không vứt rác bừa bãi khi đi biển, đồng thời nhà nước cần quản lý chặt chẽ việc khai thác tài nguyên đi đôi với bảo vệ thiên nhiên.
 
+**Thuận lợi và khó khăn khi phát triển kinh tế biển**
+- **Thuận lợi:** bờ biển dài, nhiều vũng vịnh để xây cảng; hải sản phong phú; dầu khí ở thềm lục địa; nhiều bãi biển và đảo đẹp cho du lịch; vị trí gần tuyến hàng hải quốc tế quan trọng.
+- **Khó khăn:**
+  - Bão, nước dâng, sóng lớn gây thiệt hại cho tàu thuyền, nhà cửa vùng ven biển.
+  - Ô nhiễm biển do rác thải nhựa, tràn dầu, nước thải; ảnh hưởng đến san hô, thuỷ sản, du lịch.
+  - Khai thác quá mức, đánh bắt tận diệt làm nguồn lợi hải sản cạn dần, nhất là vùng ven bờ.
+  - Tranh chấp trên Biển Đông, an ninh hàng hải và an toàn của ngư dân khi ra khơi.
+
+**Bảo vệ chủ quyền và phát triển bền vững**
+- Giải quyết tranh chấp bằng biện pháp hoà bình, dựa trên luật pháp quốc tế và Công ước của Liên hợp quốc về Luật Biển (UNCLOS).
+- Ngư dân bám biển vừa làm kinh tế vừa góp phần khẳng định chủ quyền; Nhà nước hỗ trợ tàu cá, thông tin dự báo bão.
+- Khai thác đi đôi với bảo vệ: cấm đánh bắt trong mùa sinh sản, không dùng chất nổ, điện; phát triển nuôi trồng và đánh bắt xa bờ có kiểm soát.
+
 ## Ví dụ
 **Ví dụ 1.** Xác định nhóm tài nguyên khoáng sản quan trọng nhất thềm lục địa nước ta.
 Bước 1. Dựa vào kiến thức về địa lí kinh tế biển, ta thấy dầu mỏ và khí tự nhiên là nguồn tài nguyên khoáng sản có giá trị kinh tế cao nhất nằm ở thềm lục địa nước ta.
+
+**Ví dụ 2.** Vì sao cần cấm đánh bắt thuỷ sản bằng chất nổ và xung điện?
+Bước 1. Chất nổ và xung điện giết cả cá lớn, cá bé, cả trứng cá.
+Bước 2. Nguồn lợi bị cạn kiệt, về lâu dài ngư dân không còn cá để đánh bắt.
+Bước 3. Môi trường san hô, nơi cá sinh sống, cũng bị phá huỷ.
 
 ## Dễ nhầm
 - Nhầm lẫn giữa việc khai thác quá mức hải sản ven bờ với việc đánh bắt xa bờ bền vững.
@@ -68,3 +86,19 @@ C. Mở rộng diện tích nuôi trồng thủy sản nước mặn
 D. Tăng cường xuất khẩu hải sản tươi sống sang các nước
 Đáp án: B
 Giải thích: Khai thác hợp lý và bảo vệ nguồn lợi trong mùa sinh sản giúp các loài hải sản có thời gian sinh trưởng và phục hồi.
+
+5. Khó khăn nào sau đây do thiên nhiên gây ra khi phát triển kinh tế biển ở nước ta?
+A. Dùng xung điện để đánh bắt cá
+B. Rác thải nhựa bị xả ra biển
+C. Bão, sóng lớn và nước dâng gây thiệt hại ven biển
+D. Đánh bắt quá mức ở vùng ven bờ
+Đáp án: C
+Giải thích: Bão và sóng lớn là hiện tượng thiên nhiên. Ba lựa chọn còn lại do hoạt động của con người.
+
+6. Cách nào phù hợp để giải quyết tranh chấp trên Biển Đông?
+A. Dùng biện pháp hoà bình, dựa trên luật pháp quốc tế
+B. Đánh bắt càng nhiều càng tốt để giành quyền
+C. Bỏ hết hoạt động kinh tế ngoài khơi
+D. Cấm tất cả tàu nước ngoài đi qua mọi vùng biển
+Đáp án: A
+Giải thích: Việt Nam chủ trương giải quyết tranh chấp bằng biện pháp hoà bình, dựa trên luật pháp quốc tế và UNCLOS.

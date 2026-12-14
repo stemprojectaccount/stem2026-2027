@@ -1,0 +1,68 @@
+### khtn-6-1-lesson-1
+ke-hoach/sgk/bai/khtn-6-1/khtn-6-1-lesson-1.md
+- [MONG] Vai trò của Khoa học tự nhiên trong cuộc sống → Thêm vai trò: nâng cao hiểu biết, chăm sóc sức khoẻ, sản xuất, bảo vệ môi trường, kèm ví dụ cụ thể
+
+### khtn-6-1-lesson-2
+ke-hoach/sgk/bai/khtn-6-1/khtn-6-1-lesson-2.md
+- [MONG] Phân biệt các kí hiệu cảnh báo trong phòng thực hành → Thiếu kí hiệu chất ăn mòn, chất oxi hoá, nguy hại sức khoẻ, môi trường, bức xạ, vật sắc nhọn; thêm bảng kí hiệu
+- [MONG] Đọc và phân biệt hình ảnh quy định an toàn phòng thực hành → Thêm các biển quy định bắt buộc (đeo kính, găng tay, rửa tay) và biển cấm; ví dụ nhận biết biển
+
+### khtn-6-1-lesson-5
+ke-hoach/sgk/bai/khtn-6-1/khtn-6-1-lesson-5.md
+- [MONG] Cách sử dụng dụng cụ đo chiều dài, thể tích → Chưa có dụng cụ đo thể tích: bình chia độ, cốc đong, đơn vị lít/mL, cách đọc mực nước; thêm ví dụ
+- [MONG] Chỉ ra thao tác sai khi đo và cách khắc phục → Thêm danh sách lỗi thường gặp (đặt thước lệch, nhìn xiên, cân chưa về 0) và cách sửa
+- [MONG] Tầm quan trọng của ước lượng trước khi đo; ước lượng khối lượng, chiều dài, thời gian, nhiệt độ → Có nhắc ước lượng nhưng thiếu ví dụ ước lượng số liệu (bước chân, nhiệt độ lớp học) và so sánh với kết quả đo
+- [MỎNG] bài mới có 1673 kí tự
+
+### khtn-6-1-lesson-6
+ke-hoach/sgk/bai/khtn-6-1/khtn-6-1-lesson-6.md
+- [MỎNG] bài mới có 1709 kí tự
+
+### khtn-6-1-lesson-7
+ke-hoach/sgk/bai/khtn-6-1/khtn-6-1-lesson-7.md
+- [MỎNG] bài mới có 1776 kí tự
+
+### khtn-6-1-lesson-8
+ke-hoach/sgk/bai/khtn-6-1/khtn-6-1-lesson-8.md
+- [MỎNG] bài mới có 1734 kí tự
+
+### khtn-6-1-lesson-10
+ke-hoach/sgk/bai/khtn-6-1/khtn-6-1-lesson-10.md
+- [MONG] Tiến hành được thí nghiệm về sự chuyển thể của chất → Thêm thí nghiệm có các bước: đun nước đá/sáp, theo dõi nhiệt độ theo thời gian, ghi bảng, rút kết luận
+- [MONG] Trình bày quá trình nóng chảy, đông đặc; bay hơi, ngưng tụ; sôi → Thiếu nhiệt độ không đổi khi nóng chảy, đông đặc, sôi; thiếu mô tả hạt; bay hơi và sôi phân biệt chưa đủ
+
+### khtn-6-1-lesson-11
+ke-hoach/sgk/bai/khtn-6-1/khtn-6-1-lesson-11.md
+- [MONG] Tầm quan trọng của oxygen đối với sự sống, sự cháy, đốt nhiên liệu → Thiếu ví dụ oxygen với đốt nhiên liệu trong động cơ, bếp, lò; thêm điều kiện cháy
+- [THIEU] Thí nghiệm xác định thành phần phần trăm thể tích oxygen trong không khí → Thêm thí nghiệm đốt nến/phốt pho trong ống úp trong nước, đo mực nước dâng, tính khoảng 21%
+- [MONG] Vai trò của không khí đối với tự nhiên → Thêm vai trò với sinh vật, quang hợp, hô hấp, điều hoà nhiệt, chu trình nước; chỉ nhắc ngắn
+- [MONG] Sự ô nhiễm không khí: chất gây ô nhiễm, nguồn, biểu hiện → Thiếu tên chất (bụi mịn, SO2, CO, NOx), nguồn tự nhiên, biểu hiện (sương khói, mùi, bệnh hô hấp)
+
+### khtn-6-1-lesson-12
+ke-hoach/sgk/bai/khtn-6-1/khtn-6-1-lesson-12.md
+- [MONG] Tính chất và ứng dụng của vật liệu: kim loại, nhựa, gỗ, cao su, gốm, thuỷ tinh → Thiếu gỗ và ứng dụng cụ thể; thêm tính chất cứng, bền, bị ăn mòn của từng vật liệu
+- [MONG] Đề xuất phương án tìm hiểu tính cứng, ăn mòn, gỉ, chịu nhiệt của vật liệu, nhiên liệu → Chỉ có thử thấm nước; thêm phương án thử độ cứng, gỉ sắt, chịu nhiệt, kèm biến cần giữ không đổi
+- [MONG] Thu thập dữ liệu, phân tích, so sánh để kết luận về tính chất vật liệu, nhiên liệu → Thêm bảng số liệu mẫu, cách so sánh các mẫu và rút kết luận từ dữ liệu
+
+### khtn-6-1-lesson-14
+ke-hoach/sgk/bai/khtn-6-1/khtn-6-1-lesson-14.md
+- [MONG] Tính chất và ứng dụng của nhiên liệu: than, gas, xăng dầu; an ninh năng lượng → Thiếu khí gas (LPG), xăng dầu cụ thể, và sơ lược an ninh năng lượng (nguồn cung, dự trữ, đa dạng nguồn)
+- [MONG] Sử dụng nguyên liệu, nhiên liệu, vật liệu an toàn, hiệu quả, phát triển bền vững → Thêm quy tắc an toàn khi dùng gas, xăng, than; tiết kiệm, tái chế, thay thế bằng nguồn bền vững
+
+### khtn-6-1-lesson-16
+ke-hoach/sgk/bai/khtn-6-1/khtn-6-1-lesson-16.md
+- [MONG] Thí nghiệm biết dung môi, dung dịch; phân biệt dung môi và dung dịch → Có khái niệm, thiếu thí nghiệm hoà tan đường/muối với các bước; thêm ví dụ dung môi khác nước (cồn, xăng)
+- [MONG] Một số khí hoà tan trong nước; chất rắn tan và không tan trong nước → Thêm ví dụ khí CO2 trong nước giải khát; bảng chất tan/không tan trong nước (muối, đường, cát, dầu)
+- [MONG] Các yếu tố ảnh hưởng đến lượng chất rắn hoà tan trong nước → Nhắc nhiệt độ mà chưa có thí nghiệm hay khái niệm dung dịch bão hoà; thêm ví dụ so sánh nước nóng, nước lạnh
+
+### khtn-6-1-lesson-17
+ke-hoach/sgk/bai/khtn-6-1/khtn-6-1-lesson-17.md
+- [MONG] Liên hệ tính chất vật lí của chất với phương pháp tách và ứng dụng → Thêm bay hơi (chưng cất), kết tinh, hút nam châm; bảng ghép tính chất khác nhau với cách tách
+
+### khtn-6-1-lesson-18
+ke-hoach/sgk/bai/khtn-6-1/khtn-6-1-lesson-18.md
+- [MỎNG] bài mới có 1791 kí tự
+
+### khtn-6-1-lesson-21
+ke-hoach/sgk/bai/khtn-6-1/khtn-6-1-lesson-21.md
+- [MONG] Thực hành quan sát tế bào lớn bằng mắt thường, tế bào nhỏ dưới kính → Thiếu quan sát tế bào lớn bằng mắt thường (trứng cá, tép bưởi, cà chua) và dùng kính lúp

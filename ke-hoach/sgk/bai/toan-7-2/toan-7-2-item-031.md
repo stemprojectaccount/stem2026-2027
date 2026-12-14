@@ -21,6 +21,12 @@ Trước khi tính, thử hình dung tháo rời mô hình. Mỗi cạnh đáy t
 
 Nếu cần tìm sức chứa, tính diện tích lòng đáy rồi nhân chiều cao bên trong. Nếu đã biết thể tích $V$ và diện tích đáy $S$, tìm chiều cao bằng $h=V:S$.
 
+**Hoạt động: đo vật thật dạng lăng trụ đứng.** Em tìm các vật như hộp sữa, hộp bánh, mô hình mái nhà. Với mỗi vật:
+
+- Đo các cạnh của đáy rồi cộng lại để có chu vi đáy $C$. Đo chiều cao $h$ của lăng trụ.
+- Diện tích xung quanh là $S_{xq}=C\cdot h$, vì các mặt bên là những hình chữ nhật có cùng chiều cao $h$.
+- Ghi bảng gồm các cột: tên vật, các cạnh đáy, chu vi đáy, chiều cao, diện tích xung quanh. Ghi đơn vị đo ở đầu cột.
+
 ## Ví dụ
 **Ví dụ 1.** Một ống bìa hở hai đầu dài 20 cm, tiết diện vuông góc với chiều dài là tam giác có ba cạnh 5, 5 và 6 cm. Cần bao nhiêu bìa, bỏ qua mép dán?
 
@@ -32,6 +38,12 @@ Nếu cần tìm sức chứa, tính diện tích lòng đáy rồi nhân chiề
 
 - Diện tích một đáy là $12\cdot5=60$ cm².
 - Chiều cao khối là $900:60=15$ cm. Thử lại $60\cdot15=900$ cm³.
+
+**Ví dụ 3.** Mô hình mái nhà là lăng trụ đứng đáy tam giác có ba cạnh 13 cm, 13 cm, 10 cm, dài 40 cm. Tính diện tích xung quanh và diện tích hai mặt mái nghiêng.
+
+- Chu vi đáy là $13+13+10=36$ cm. Diện tích xung quanh là $36\cdot40=1440$ cm².
+- Hai mặt mái nghiêng ứng với hai cạnh 13 cm, mỗi mặt có diện tích $13\cdot40=520$ cm². Tổng là $2\cdot520=1040$ cm².
+- Mặt còn lại có diện tích $10\cdot40=400$ cm², và $1040+400=1440$ cm², khớp với kết quả trên.
 
 ## Dễ nhầm
 - Khi mô hình nằm ngang, chiều dài ống có thể chính là chiều cao lăng trụ.
@@ -75,3 +87,18 @@ D. 240 cm²
 Đáp án: C
 Giải thích: Cộng hai đáy được $120+2\cdot14=148$ cm².
 
+5. Lăng trụ đứng có chu vi đáy 36 cm và chiều cao 12 cm. Diện tích xung quanh là bao nhiêu?
+A. 48 cm²
+B. 216 cm²
+C. 432 cm²
+D. 24 cm²
+Đáp án: C
+Giải thích: $S_{xq}=36\cdot12=432$ cm².
+
+6. Trong mô hình mái nhà ở ví dụ 3, tổng diện tích hai mặt mái nghiêng là bao nhiêu?
+A. 520 cm²
+B. 1 040 cm²
+C. 1 440 cm²
+D. 2 080 cm²
+Đáp án: B
+Giải thích: Mỗi mặt $13\cdot40=520$ cm², hai mặt là 1 040 cm².

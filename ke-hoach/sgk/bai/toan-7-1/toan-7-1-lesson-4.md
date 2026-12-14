@@ -29,6 +29,10 @@ Cùng ba số 2, 3, 4 nhưng $2+3\cdot4=14$ còn $(2+3)\cdot4=20$. Dấu ngoặc
 
 Đó là cơ sở của quy tắc chuyển vế. Khi chuyển một số hạng sang vế kia, ta đổi dấu số hạng đó. Nếu đang có một tích như $3x=12$, ta chia cả hai vế cho 3 để tìm $x$.
 
+**Tìm $x$ qua hai bước.** Với phương trình có dạng $ax+b=c$, ta chuyển $b$ sang vế phải (đổi dấu) rồi chia cả hai vế cho $a$ với $a\ne0$. Cuối cùng, thay $x$ vào đề để kiểm tra.
+
+**Chú ý khi có nhiều phép tính.** Khi gặp số trừ một tích hoặc một thương, hãy tính tích hoặc thương trước, rồi mới trừ.
+
 ## Ví dụ
 **Ví dụ 1.** Tính $18:[2+(\frac32-1)^2]$.
 
@@ -41,6 +45,18 @@ Cùng ba số 2, 3, 4 nhưng $2+3\cdot4=14$ còn $(2+3)\cdot4=20$. Dấu ngoặc
 - Chuyển $-x$ sang phải và $\frac14$ sang trái, được $\frac56-\frac14=x$.
 - Quy đồng, $x=\frac{10}{12}-\frac3{12}=\frac7{12}$.
 - Thử lại, $\frac56-\frac7{12}=\frac3{12}=\frac14$.
+
+**Ví dụ 3.** Tìm $x$ biết $\frac23x-\frac12=\frac16$.
+
+- Chuyển vế: $\frac23x=\frac16+\frac12=\frac46=\frac23$.
+- Chia hai vế cho $\frac23$ được $x=1$.
+- Thử lại, $\frac23-\frac12=\frac16$, đúng.
+
+**Ví dụ 4.** Tính $(-2)^2-3\cdot\frac12:\frac34$.
+
+- Lũy thừa trước: $(-2)^2=4$.
+- Nhân chia từ trái sang phải: $3\cdot\frac12=\frac32$, rồi $\frac32:\frac34=2$.
+- Kết quả là $4-2=2$.
 
 ## Dễ nhầm
 - $12:3\cdot2=4\cdot2=8$. Nếu muốn chia cho cả tích, cần viết $12:(3\cdot2)$.
@@ -84,3 +100,18 @@ D. $x=c-a+b$
 Đáp án: D
 Giải thích: $x=c-(a-b)=c-a+b$.
 
+5. Tìm $x$ biết $2x+\frac12=\frac52$.
+A. $2$
+B. $\frac32$
+C. $1$
+D. $\frac12$
+Đáp án: C
+Giải thích: $2x=\frac52-\frac12=2$ nên $x=1$.
+
+6. $10-2\cdot3^2$ bằng bao nhiêu?
+A. 72
+B. $-8$
+C. 8
+D. $-26$
+Đáp án: B
+Giải thích: $3^2=9$, $2\cdot9=18$, nên $10-18=-8$.

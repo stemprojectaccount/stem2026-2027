@@ -24,6 +24,12 @@ Vì số dư khi chia cho một số nguyên dương chỉ có hữu hạn khả
 
 **Làm tròn.** Chọn hàng làm tròn sao cho nửa đơn vị của hàng ấy không vượt quá độ chính xác yêu cầu. Xem chữ số ngay sau hàng giữ lại. Nếu từ 5 trở lên, tăng chữ số hàng giữ lại thêm 1 và nhớ sang trái nếu cần. Nếu dưới 5, giữ nguyên.
 
+**Nhận biết nhanh bằng mẫu số.** Viết phân số về dạng tối giản với mẫu dương.
+
+- Nếu mẫu chỉ có ước nguyên tố là 2 hoặc 5, phân số viết được thành số thập phân hữu hạn. Chẳng hạn $\frac7{20}$ có $20=2^2\cdot5$ nên $\frac7{20}=0{,}35$.
+- Nếu mẫu còn có ước nguyên tố khác 2 và 5, phân số viết thành số thập phân vô hạn tuần hoàn. Chẳng hạn $12=2^2\cdot3$ có thừa số 3 nên $\frac5{12}$ tuần hoàn.
+- Phải rút gọn phân số trước. Ví dụ $\frac6{15}=\frac25$ có mẫu 5 nên là $0{,}4$, dù mẫu ban đầu 15 có thừa số 3.
+
 ## Ví dụ
 **Ví dụ 1.** Viết $\frac5{12}$ dưới dạng thập phân.
 
@@ -35,6 +41,11 @@ Vì số dư khi chia cho một số nguyên dương chỉ có hữu hạn khả
 
 - Nửa đơn vị hàng phần trăm là $0{,}005$, nên giữ hai chữ số sau dấu phẩy.
 - Viết $3{,}272727\ldots$. Chữ số thứ ba là 2, do đó $3{,}(27)\approx3{,}27$.
+
+**Ví dụ 3.** Trong các phân số $\frac{11}{40}$ và $\frac7{15}$, phân số nào là số thập phân hữu hạn? Viết dạng thập phân của chúng.
+
+- $40=2^3\cdot5$ nên $\frac{11}{40}=0{,}275$ hữu hạn.
+- $15=3\cdot5$ có ước 3 nên $\frac7{15}$ tuần hoàn. Chia 70 cho 15 được 4 dư 10, rồi 100 chia 15 được 6 dư 10, số dư lặp lại. Vậy $\frac7{15}=0{,}4(6)$.
 
 ## Dễ nhầm
 - $0{,}(03)$ bắt đầu bằng $0{,}0303\ldots$, khác $0{,}(3)$.
@@ -78,3 +89,18 @@ D. $1{,}27$
 Đáp án: B
 Giải thích: Chữ số hàng phần trăm là 6 nên tăng 2 thành 3.
 
+5. Phân số nào viết được dưới dạng số thập phân hữu hạn?
+A. $\frac7{30}$
+B. $\frac5{14}$
+C. $\frac9{25}$
+D. $\frac4{15}$
+Đáp án: C
+Giải thích: $25=5^2$ chỉ có ước nguyên tố 5 nên $\frac9{25}=0{,}36$. Các mẫu 30, 14, 15 đều có ước 3 hoặc 7.
+
+6. Làm tròn $0{,}(7)$ đến hàng phần trăm được kết quả nào?
+A. $0{,}77$
+B. $0{,}78$
+C. $0{,}8$
+D. $0{,}7$
+Đáp án: B
+Giải thích: $0{,}7777\ldots$ có chữ số hàng phần nghìn là 7, từ 5 trở lên nên tăng 7 thành 8, được $0{,}78$.

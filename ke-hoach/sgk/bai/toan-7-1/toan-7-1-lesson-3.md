@@ -30,6 +30,15 @@ Với các số mũ tự nhiên và các lũy thừa đã xác định, hãy nh�
 - Chia cùng cơ số, $x^m:x^n=x^{m-n}$ khi $x\ne0$ và $m\ge n$.
 - Nâng một lũy thừa lên lũy thừa, $(x^m)^n=x^{mn}$.
 
+**Lũy thừa của một tích và của một thương.** Với $y\ne0$ và số mũ tự nhiên $n$:
+
+- $(x\cdot y)^n=x^n\cdot y^n$.
+- $(\frac xy)^n=\frac{x^n}{y^n}$.
+
+Nhờ đó, khi hai lũy thừa cùng số mũ, ta có thể gộp cơ số rồi tính cho gọn.
+
+**Nhận xét dấu.** Cơ số âm với số mũ chẵn cho kết quả dương, với số mũ lẻ cho kết quả âm. Khi so sánh hai lũy thừa, hãy đưa về cùng cơ số hoặc cùng số mũ.
+
 ## Ví dụ
 **Ví dụ 1.** Tính $(-\frac23)^3$ và $(-\frac23)^4$.
 
@@ -40,6 +49,15 @@ Với các số mũ tự nhiên và các lũy thừa đã xác định, hãy nh�
 
 - Sau ba lần gấp, chiều dài là $96\cdot(\frac12)^3=12$ cm.
 - Mở một nếp làm chiều dài gấp đôi, được $12\cdot2=24$ cm. Có thể kiểm tra bằng $96\cdot(\frac12)^2=24$.
+
+**Ví dụ 3.** Tính $(\frac12)^5\cdot2^5$.
+
+- Hai lũy thừa cùng số mũ 5, nên gộp được: $(\frac12\cdot2)^5=1^5=1$.
+
+**Ví dụ 4.** Tính $\frac{2^6\cdot3^6}{6^4}$.
+
+- Tử bằng $(2\cdot3)^6=6^6$.
+- Vậy giá trị là $6^6:6^4=6^{6-4}=6^2=36$.
 
 ## Dễ nhầm
 - $(-3)^2=9$ còn $-3^2=-(3^2)=-9$.
@@ -83,3 +101,18 @@ D. $-1$
 Đáp án: A
 Giải thích: Cơ số khác 0 nên lũy thừa bậc 0 bằng 1.
 
+5. $(-2)^3\cdot(-2)^2$ bằng bao nhiêu?
+A. $32$
+B. $-10$
+C. $-32$
+D. $64$
+Đáp án: C
+Giải thích: Cộng số mũ, $(-2)^5=-32$ vì số mũ lẻ.
+
+6. $\frac{4^5}{2^7}$ bằng bao nhiêu?
+A. 8
+B. 2
+C. 16
+D. 32
+Đáp án: A
+Giải thích: $4^5=2^{10}$ nên $2^{10}:2^7=2^3=8$.

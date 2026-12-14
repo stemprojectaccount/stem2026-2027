@@ -75,7 +75,7 @@ D. /ˈklaɪmət/
 Giải thích: Forest phát âm là /ˈfɒrɪst/. Các lựa chọn còn lại lần lượt là planet, ocean và climate.
 
 4. Choose the correct form to complete: If we recycle more, we _____ waste.
-A. reduce
+A. reducing
 B. reduced
 C. will reduce
 D. would reduce

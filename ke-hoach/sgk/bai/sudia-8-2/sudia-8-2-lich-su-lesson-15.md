@@ -39,6 +39,19 @@ videos:
 - Thực dân vơ vét tài nguyên, lập đồn điền, mở mỏ, thu thuế nặng. Xã hội có thêm công nhân, tư sản và trí thức mới.
 - Phong trào tiêu biểu: cách mạng 1896 – 1898 ở Phi-líp-pin, khởi nghĩa của Pu-côm-bô ở Cam-pu-chia (1866 – 1867), của Pha-ca-đuốc ở Lào (1901 – 1903), phong trào Cần vương ở Việt Nam.
 
+**Cách mạng Phi-líp-pin (1896 - 1898)**
+- Nguyên nhân: Tây Ban Nha cai trị tàn bạo, đất đai tập trung vào tay địa chủ và giáo hội, nhân dân đói khổ. Tầng lớp trí thức yêu nước như Hô-xê Ri-xan viết sách báo đòi cải cách và bị xử tử năm 1896.
+- Diễn biến: Bô-ni-pha-xi-ô lập tổ chức bí mật Ca-ti-pu-nan. Tháng 8-1896 khởi nghĩa bùng nổ, nhanh chóng lan nhiều tỉnh. Năm 1898, A-ghi-nan-đô tuyên bố nền độc lập và lập nước Cộng hoà.
+- Kết quả: Mĩ đánh bại Tây Ban Nha rồi chiếm Phi-líp-pin, nhân dân tiếp tục chiến đấu chống Mĩ nhưng thất bại. Cách mạng vẫn là cuộc cách mạng tư sản đầu tiên ở Đông Nam Á.
+
+**Phong trào ở In-đô-nê-xi-a và Miến Điện**
+- **In-đô-nê-xi-a** (thuộc Hà Lan): nhiều cuộc khởi nghĩa nổ ra trong thế kỉ XIX. Đầu thế kỉ XX, xuất hiện các tổ chức yêu nước như Bu-đi Ô-tô-mô (1908) và Hội Hồi giáo (1912), đòi quyền lợi cho người bản xứ và mở trường học.
+- **Miến Điện** (thuộc Anh): Anh phát động ba cuộc chiến tranh xâm lược và hoàn thành chiếm đóng năm 1885, rồi sáp nhập vào Ấn Độ thuộc Anh. Nhân dân nổi dậy nhiều nơi; đầu thế kỉ XX, các hội thanh niên Phật giáo ra đời, đấu tranh đòi quyền tự chủ.
+
+**Nguyên nhân và kết quả chung**
+- Nguyên nhân: bị thực dân bóc lột nặng, mâu thuẫn dân tộc gay gắt, cộng thêm ảnh hưởng của Duy tân Nhật Bản và Cách mạng Tân Hợi.
+- Kết quả: phần lớn đều bị đàn áp, nhưng tinh thần dân tộc lan rộng, xuất hiện lực lượng mới như công nhân, tư sản, trí thức, chuẩn bị cho các phong trào sau này.
+
 ## Ví dụ
 **Ví dụ 1.** Vì sao người Anh ít hơn rất nhiều mà vẫn cai trị được Ấn Độ rộng lớn?
 Bước 1. Anh có quân đội, vũ khí mạnh và nắm kinh tế.
@@ -49,6 +62,11 @@ Bước 3. Khi người dân chia rẽ, các cuộc đấu tranh khó tạo thà
 Bước 1. Vua Ra-ma V tiến hành cải cách hành chính, giáo dục, quân đội.
 Bước 2. Xiêm nằm giữa vùng thuộc Anh và vùng thuộc Pháp, nên khéo lợi dụng mâu thuẫn giữa hai nước.
 Bước 3. Xiêm giữ được độc lập, nhưng vẫn phải nhường một số quyền lợi cho Anh, Pháp.
+
+**Ví dụ 3.** Vì sao Cách mạng Phi-líp-pin 1896 - 1898 chưa giành được độc lập thật sự?
+Bước 1. Cách mạng đã đánh bại quân Tây Ban Nha và tuyên bố độc lập năm 1898.
+Bước 2. Cùng năm đó Mĩ đánh Tây Ban Nha rồi đưa quân chiếm Phi-líp-pin.
+Bước 3. Lực lượng nghĩa quân còn yếu hơn quân đội Mĩ, nên thất bại; Phi-líp-pin từ thuộc địa Tây Ban Nha trở thành thuộc địa Mĩ.
 
 ## Dễ nhầm
 - Khởi nghĩa Xi-pay không chỉ là cuộc nổi dậy của binh lính. Nông dân, thợ thủ công cũng tham gia.
@@ -91,3 +109,19 @@ C. Thực dân Pháp
 D. Thực dân Tây Ban Nha
 Đáp án: C
 Giải thích: Cả ba nước đều bị Pháp xâm chiếm nên có chung kẻ thù.
+
+5. Nước nào là thực dân thống trị Phi-líp-pin trước năm 1898?
+A. Anh
+B. Hà Lan
+C. Pháp
+D. Tây Ban Nha
+Đáp án: D
+Giải thích: Phi-líp-pin thuộc Tây Ban Nha cho đến năm 1898, sau đó rơi vào tay Mĩ.
+
+6. In-đô-nê-xi-a trước đây là thuộc địa của nước nào?
+A. Hà Lan
+B. Tây Ban Nha
+C. Anh
+D. Mĩ
+Đáp án: A
+Giải thích: In-đô-nê-xi-a bị Hà Lan thống trị, còn Miến Điện thuộc Anh.
