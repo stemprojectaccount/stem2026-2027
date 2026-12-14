@@ -1,13 +1,29 @@
+anh-6-1-review-1 | Listening (Luyện nghe) | MONG dưới 2 ví dụ đánh số; MONG không có ảnh
+anh-6-1-review-2 | Pronunciation and speaking (Phát âm và nói) | MONG dưới 2 ví dụ đánh số; MONG không có ảnh
 anh-6-1-unit-2 | My house | MONG 4 câu hỏi
 anh-6-1-unit-6 | Our tet holiday | MONG 4 câu hỏi
+anh-6-2-review-3 | Reading everyday texts (Đọc hiểu) | MONG dưới 2 ví dụ đánh số; MONG không có ảnh
+anh-6-2-review-4 | Writing and grammar (Viết và ngữ pháp) | MONG dưới 2 ví dụ đánh số; MONG không có ảnh
 anh-6-2-unit-8 | Sports and games | MONG 4 câu hỏi
+anh-7-1-review-1 | Listening (Luyện nghe) | MONG dưới 2 ví dụ đánh số; MONG không có ảnh
+anh-7-1-review-2 | Pronunciation and speaking (Phát âm và nói) | MONG dưới 2 ví dụ đánh số; MONG không có ảnh
+anh-7-2-review-3 | Reading everyday texts (Đọc hiểu) | MONG dưới 2 ví dụ đánh số; MONG không có ảnh
+anh-7-2-review-4 | Writing and grammar (Viết và ngữ pháp) | MONG dưới 2 ví dụ đánh số; MONG không có ảnh
 anh-7-2-unit-9 | Festivals around the world | MONG dưới 2 ví dụ đánh số
+anh-8-1-review-1 | Listening (Luyện nghe) | MONG dưới 2 ví dụ đánh số; MONG không có ảnh
+anh-8-1-review-2 | Pronunciation and speaking (Phát âm và nói) | MONG dưới 2 ví dụ đánh số; MONG không có ảnh
 anh-8-1-unit-3 | Teenagers | MONG 4 câu hỏi
 anh-8-1-unit-4 | Ethnic groups of viet nam | MONG 4 câu hỏi
 anh-8-1-unit-5 | Our customs and traditions | MONG 4 câu hỏi
 anh-8-1-unit-6 | Lifestyles | MONG 4 câu hỏi
+anh-8-2-review-3 | Reading everyday texts (Đọc hiểu) | MONG dưới 2 ví dụ đánh số; MONG không có ảnh
+anh-8-2-review-4 | Writing and grammar (Viết và ngữ pháp) | MONG dưới 2 ví dụ đánh số; MONG không có ảnh
 anh-8-2-unit-9 | Natural disasters | MONG 4 câu hỏi
+anh-9-1-review-1 | Listening (Luyện nghe) | MONG dưới 2 ví dụ đánh số; MONG không có ảnh
+anh-9-1-review-2 | Pronunciation and speaking (Phát âm và nói) | MONG dưới 2 ví dụ đánh số; MONG không có ảnh
 anh-9-1-unit-6 | Vietnamese lifestyle: Then and now | MONG dưới 2 ví dụ đánh số
+anh-9-2-review-3 | Reading everyday texts (Đọc hiểu) | MONG dưới 2 ví dụ đánh số; MONG không có ảnh
+anh-9-2-review-4 | Writing and grammar (Viết và ngữ pháp) | MONG dưới 2 ví dụ đánh số; MONG không có ảnh
 anh-9-2-unit-9 | World englishes | MONG dưới 2 ví dụ đánh số
 anh-9-2-unit-10 | Planet earth | MONG dưới 2 ví dụ đánh số
 anh-9-2-unit-11 | Electronic devices | MONG dưới 2 ví dụ đánh số

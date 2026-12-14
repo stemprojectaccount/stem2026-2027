@@ -1,6 +1,7 @@
 ---
 id: anh-9-2-unit-12
 title: Career choices
+checked: yes
 nguon: gemini
 timanh: teenager choosing career; job interview teenagers
 images:
@@ -39,6 +40,11 @@ Khi em đứng trước ngưỡng cửa chọn nghề tương lai, việc hiểu
 - **vocational school** /vəʊˈkeɪʃənl skuːl/ (n): trường dạy nghề
 - **passion** /ˈpæʃn/ (n): niềm đam mê
 - **profession** /prəˈfeʃn/ (n): nghề nghiệp
+
+**Nghề nghiệp và phẩm chất**
+- Nghề: **doctor** /ˈdɒktə/ bác sĩ, **nurse** /nɜːs/ y tá, **mechanic** /məˈkænɪk/ thợ cơ khí, **chef** /ʃef/ đầu bếp, **software developer** /ˈsɒftweə dɪˈveləpə/ lập trình viên, **designer** /dɪˈzaɪnə/ nhà thiết kế, **farmer** /ˈfɑːmə/ nông dân.
+- Phẩm chất: **creative** /kriˈeɪtɪv/ sáng tạo, **responsible** /rɪˈspɒnsəbl/ có trách nhiệm, **hard-working** /ˌhɑːd ˈwɜːkɪŋ/ chăm chỉ, **patient** /ˈpeɪʃnt/ kiên nhẫn, **careful** /ˈkeəfl/ cẩn thận.
+- Nói dự định: I want to be a nurse because I like helping people. / To become a chef, you need to be creative and patient. / I'm going to study at a vocational school after Grade 9.
 
 **Ngữ pháp: mệnh đề chỉ mục đích với to, in order to, so as to**
 - to / in order to / so as to + V gốc: để làm gì. Phủ định: in order not to / so as not to + V.

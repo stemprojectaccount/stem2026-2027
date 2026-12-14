@@ -1,6 +1,7 @@
 ---
 id: sudia-7-2-dia-li-lesson-18
 title: Châu Đại Dương
+checked: yes
 nguon: gemini
 timanh: Oceania map; Australian landscape
 images:
@@ -44,7 +45,11 @@ Em hãy tưởng tượng mình đang đứng giữa một vùng biển vô cùn
 
 **Dân cư, lịch sử, khai thác**
 - Dân cư: phần lớn là người nhập cư gốc châu Âu, châu Á; thổ dân A-bô-ri-gin đã sống ở đây hàng chục nghìn năm, nay chiếm tỉ lệ nhỏ. Năm 1788 người Anh lập thuộc địa đầu tiên; năm 1901 Liên bang Australia ra đời. Văn hoá đa dạng.
-- Khai thác: nuôi cừu lấy len, trồng lúa mì, khai thác mỏ. Cần bảo vệ rạn san hô Great Barrier (dài trên 2 000 km), tiết kiệm nước và bảo vệ rừng.
+- **Khai thác và bảo vệ thiên nhiên**
+  - Đất: vùng trong nội địa khô hạn dùng để chăn thả cừu, bò trên đồng cỏ rộng. Vùng đông nam và tây nam mưa nhiều hơn nên trồng lúa mì, nho và cây ăn quả bằng máy móc hiện đại.
+  - Khoáng sản: giàu sắt, than, vàng, bô-xít; phần lớn để xuất khẩu. Sau khi khai thác phải phục hồi đất và trồng lại cây.
+  - Nước: hiếm, nên người dân dùng nước ngầm, hồ chứa, tưới nhỏ giọt và dùng lại nước đã xử lí.
+  - Biển và sinh vật: rạn san hô Great Barrier (dài trên 2 000 km) và nhiều khu rừng được lập khu bảo tồn; hạn chế tàu thuyền, đánh bắt và ngăn loài ngoại lai như thỏ phá đồng cỏ.
 
 ## Ví dụ
 **Ví dụ 1.** Em hãy xác định dạng địa hình phổ biến ở phần lớn diện tích lục địa Australia.

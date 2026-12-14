@@ -5787,5 +5787,96 @@
   "hash": "bc73f0e68fba",
   "wrong": [],
   "notes": []
+ },
+ "anh-6-1-review-1": {
+  "hash": "81cf30bf61a4",
+  "wrong": [],
+  "notes": []
+ },
+ "anh-6-1-review-2": {
+  "hash": "2bf34c5592ee",
+  "wrong": [],
+  "notes": []
+ },
+ "anh-6-2-review-3": {
+  "hash": "0b0b389e3b26",
+  "wrong": [],
+  "notes": []
+ },
+ "anh-6-2-review-4": {
+  "hash": "d7c132d92bee",
+  "wrong": [],
+  "notes": []
+ },
+ "anh-7-1-review-1": {
+  "hash": "54a924f13f83",
+  "wrong": [],
+  "notes": []
+ },
+ "anh-7-1-review-2": {
+  "hash": "644643db3813",
+  "wrong": [],
+  "notes": []
+ },
+ "anh-7-2-review-3": {
+  "hash": "11191701e453",
+  "wrong": [],
+  "notes": []
+ },
+ "anh-7-2-review-4": {
+  "hash": "378c3ca2c9ea",
+  "wrong": [],
+  "notes": []
+ },
+ "anh-8-1-review-1": {
+  "hash": "8eefa6480c36",
+  "wrong": [],
+  "notes": []
+ },
+ "anh-8-1-review-2": {
+  "hash": "a506158389c6",
+  "wrong": [],
+  "notes": [
+   "\"TIM can PLAY the GUiTAR\" viết hoa GU: guitar /ɡɪˈtɑː/ nhấn âm sau → guiTAR (còn 3 nhịp TIM, PLAY, TAR)"
+  ]
+ },
+ "anh-8-2-review-3": {
+  "hash": "bc83963f502c",
+  "wrong": [],
+  "notes": []
+ },
+ "anh-8-2-review-4": {
+  "hash": "b7478c255609",
+  "wrong": [
+   {
+    "n": 2,
+    "key": "C",
+    "other": "X",
+    "why": "(không phải lỗi nội dung) câu 2: \"but\" và \"although\" đều đúng (I wanted to join the club, although I had no free time) → X"
+   }
+  ],
+  "notes": []
+ },
+ "anh-9-1-review-1": {
+  "hash": "5d7734db9567",
+  "wrong": [],
+  "notes": []
+ },
+ "anh-9-1-review-2": {
+  "hash": "228b75f82cd2",
+  "wrong": [],
+  "notes": [
+   "\"Our TEACHer ASKED us to PREsent our PROject\": present (động từ) /prɪˈzent/ nhấn âm sau → preSENT; \"The STUdents HAVE been LEARNing...\": have là trợ động từ đọc nhẹ → bỏ nhấn HAVE (STUdents have been LEARNing ENGlish for TEN YEARS)"
+  ]
+ },
+ "anh-9-2-review-3": {
+  "hash": "32b50a9bd580",
+  "wrong": [],
+  "notes": []
+ },
+ "anh-9-2-review-4": {
+  "hash": "6da235457a0e",
+  "wrong": [],
+  "notes": []
  }
 }

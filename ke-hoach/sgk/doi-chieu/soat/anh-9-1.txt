@@ -1,1350 +1,479 @@
-### anh-9-1-unit-1 (Tiếng Anh 9: Local community)
+### anh-9-1-review-1 (Tiếng Anh 9: Listening (Luyện nghe))
 ## Mục tiêu
-- Dùng được từ vựng về người và nghề ở địa phương em.
-- Dùng đúng từ để hỏi trước *to V* (where to go, how to make) và một số cụm động từ.
+- Nghe hiểu cụm từ, chỉ dẫn và cách diễn đạt đơn giản hằng ngày.
+- Nghe hiểu hội thoại, độc thoại dài khoảng 160 đến 180 từ: ý chính và ý chi tiết.
+- Xác định ý chính trong giao dịch (mua vé), thông báo và bản tin ngắn.
 
 ## Kiến thức cần nhớ
-Gia đình em mới chuyển tới khu phố khác. Em hỏi cô hàng xóm: "I don't know where to buy fresh vegetables. Could you tell me how to get to the market?" Hai câu đều có một từ để hỏi đi liền với *to V*. Cách nói này ngắn và lịch sự, rất hay dùng khi cần giúp đỡ.
+Ở lớp 9, bài nghe giống bài thi vào lớp 10: nhiều lượt lời, nhiều con số, và đáp án thường bị gây nhiễu bằng thông tin gần giống. Em cần có thói quen nghe có chiến lược.
 
-**1. Từ vựng**
+**Chiến lược nghe**
+1. Trước khi nghe: đọc câu hỏi và các đáp án, gạch từ khoá, đoán dạng thông tin cần nghe.
+2. Nghe lần 1: bắt ý chính. Ai nói, nói ở đâu, mục đích gì (hỏi ý kiến, mua vé, báo tin).
+3. Nghe lần 2: bắt ý chi tiết. Đánh dấu các con số, giờ, tên riêng, lí do.
+4. Chú ý từ gây nhiễu: người nói nêu thông tin cũ rồi sửa lại (not..., but..., sorry..., actually...). Đáp án là thông tin sau cùng.
+5. Từ nối báo hiệu: because, so (lí do, kết quả), but, however (đổi hướng), first, then, finally (trình tự).
 
-| Từ | Phiên âm | Nghĩa |
-|---|---|---|
-| community (n) | /kəˈmjuːnəti/ | cộng đồng |
-| suburb (n) | /ˈsʌbɜːb/ | vùng ngoại ô |
-| artisan (n) | /ˌɑːtɪˈzæn/ | thợ thủ công |
-| handicraft (n) | /ˈhændikrɑːft/ | sản phẩm thủ công |
-| pottery (n) | /ˈpɒtəri/ | đồ gốm |
-| fragrance (n) | /ˈfreɪɡrəns/ | hương thơm |
-| preserve (v) | /prɪˈzɜːv/ | giữ gìn, bảo tồn |
-| electrician (n) | /ɪˌlekˈtrɪʃn/ | thợ điện |
-| garbage collector (n) | /ˈɡɑːbɪdʒ kəˌlektə/ | người thu gom rác |
-| tourist attraction (n) | /ˈtʊərɪst əˌtrækʃn/ | điểm du lịch |
+**Cụm từ và chỉ dẫn hằng ngày**
 
-**2. Ngữ pháp: từ để hỏi + to V**
+| Cụm từ nghe được | Nghĩa |
+|---|---|
+| Could you repeat that, please? | Bạn nhắc lại được không? |
+| Hold the line, please. | Xin giữ máy. |
+| Mind the gap. | Cẩn thận khe hở (ở sân ga). |
+| Please keep to the right. | Xin đi bên phải. |
+| Hand in your papers. | Nộp bài của các em. |
+| Switch off your phones. | Tắt điện thoại. |
 
-Mẫu câu: **S + V + (O) + who/what/where/when/how + to V**.
+**Thông báo, bản tin, giao dịch**
+- Thông báo (announcement): nghe what, when, where, what to do.
+- Bản tin (news): câu đầu nêu sự kiện chính; các câu sau nêu số liệu, nguyên nhân, kết quả. Từ khoá: have hit, will stay closed, rescue teams.
+- Giao dịch (transaction): nghe mục đích (mua vé), số lượng, giá, giờ, cách thanh toán, lời dặn. Tính tổng tiền: số vé nhân giá.
 
-Cách nói này hay đi sau *know, ask, tell, wonder, decide, learn, be sure*.
-- I'm not sure **what to buy** for my grandma.
-- The artisan showed us **how to make** a conical hat.
-- We are wondering **when to visit** the craft village.
+**Nhiệm vụ nghe 1: Choosing a high school.** Tình huống: hai bạn bàn việc chọn trường cấp ba. Từ cần biết: specialised school (trường chuyên), dormitory (kí túc xá), entrance exam (kì thi vào lớp), background (nền tảng), engineer (kĩ sư). Cần nghe: lí do chọn, khó khăn, ngày thi, lời khuyên.
 
-Không dùng *why* trước *to V*.
+**Nhiệm vụ nghe 2: News bulletin.** Từ cần biết: flood (lũ lụt), province (tỉnh), rescue team (đội cứu hộ), region (khu vực). Cần nghe: sự việc chính, số người bị ảnh hưởng, thời gian nghỉ học, dự báo.
 
-**3. Ngữ pháp: cụm động từ (phần 1)**
+**Nhiệm vụ nghe 3: Buying theatre tickets.** Từ cần biết: show (buổi diễn), row (hàng ghế), receipt (biên lai), in total (tổng cộng). Cần nghe: số vé, loại vé, giá, giờ diễn, cách trả tiền.
 
-| Cụm động từ | Nghĩa | Ví dụ |
-|---|---|---|
-| look around | ngắm quanh, đi xem quanh | We looked around the village. |
-| get on with | hoà thuận với | I get on with my neighbours. |
-| run out of | dùng hết | We've run out of rice. |
-| take care of | chăm sóc | He takes care of the garden. |
-| pass down | truyền lại | They pass down their skills. |
+**Listening 1: Choosing a high school**
+A: Hi, Minh. You look worried. What is the matter?
+B: I have to choose a high school next month, and I cannot decide. My parents want me to go to a school near home, but I would like to study at a specialised school in the city.
+A: Why do you prefer the specialised school?
+B: Because it has excellent teachers and a big science lab. I want to become an engineer, so I need a good background in maths and physics.
+A: That makes sense. But the school is thirty kilometres from your house, isn't it?
+B: Yes, it is. I would have to live in the dormitory and see my family only at weekends.
+A: Hmm. Have you thought about the entrance exam?
+B: Of course. The exam is on the third of June, and I have been studying every evening for three months.
+A: Then why not take the exam first? If you pass it, you can talk to your parents again.
+B: That is a good idea. I will also visit the school next Saturday to see the dormitory.
 
-**4. Phát âm: /æ/, /ɑː/ và /e/**
-- /æ/: miệng mở rộng, âm ngắn: *hand, fabric, pack*.
-- /ɑː/: miệng mở, âm dài, phát ra từ phía sau: *craft, artist, garbage*.
-- /e/: miệng mở vừa, âm ngắn: *get, help, collect*.
+**Listening 2: News bulletin**
+A: Good evening. This is the news at eight o'clock. Heavy floods have hit several provinces in the central region after three days of rain. More than ten thousand people have left their homes, and schools will stay closed until Monday. Rescue teams are delivering food and clean water to the worst areas. The weather office says the rain will stop tomorrow afternoon, but people near the rivers should stay careful. That is all for the news.
 
-**Từ vựng chủ đề mở rộng**
-- **artisan** /ˌɑːtɪˈzæn/ (n): thợ thủ công lành nghề
-- **handicraft** /ˈhændikrɑːft/ (n): sản phẩm thủ công
-- **workshop** /ˈwɜːkʃɒp/ (n): xưởng
-- **weave** /wiːv/ (v): dệt, đan
-- **carve** /kɑːv/ (v): chạm khắc
-- **bamboo** /ˌbæmˈbuː/ (n): tre
-- **skilled** /skɪld/ (adj): có kĩ năng
-- **cooperative** /kəʊˈɒpərətɪv/ (n): hợp tác xã
-- **preserve** /prɪˈzɜːv/ (v): giữ gìn
-- **generation** /ˌdʒenəˈreɪʃn/ (n): thế hệ
-
-**Ngữ pháp: mệnh đề quan hệ xác định who, which, that**
-- who/that thay cho người; which/that thay cho vật. Đặt ngay sau danh từ cần bổ sung: noun + who/which/that + V.
-- Đúng: The artisan who makes lanterns is my uncle. This is the village which is famous for pottery.
-- Sai: The artisan who he makes lanterns... (không nhắc lại chủ ngữ). Không dùng dấu phẩy trước who/which/that xác định.
-
-**Conversation** (luyện nói theo cặp)
-A: Have you ever visited a craft village, Mai?
-B: Yes, I have. I visited a pottery village with my class.
-A: What did you do there?
-B: We met an artisan who has made pots for forty years.
-A: Did you make something?
-B: I made a small bowl which was a bit crooked.
-A: How interesting! Do the young people still learn the craft?
-B: Some do. They want to preserve it for the next generation.
-Tự nói: giới thiệu một nghề thủ công em biết bằng câu có who hoặc which; nói vì sao cần giữ gìn nó.
-
-**Reading**
-There is a village near my grandmother's town where most families weave bamboo baskets. The artisans who live there learnt the craft from their parents. They go to the forest to choose strong bamboo, then they split it into thin strips and weave patterns by hand. The baskets which they make are light, strong and eco-friendly. Many tourists buy them as gifts. However, young people often leave to work in cities, so the number of skilled artisans is falling. The local cooperative organises workshops to teach students this craft. I joined one last summer, and I understood how hard and valuable this work is.
-Từ khó: split (chẻ), strip (nan, dải mỏng), valuable (có giá trị), cooperative (hợp tác xã).
-
-**Writing**
-Khung 5 câu: (1) ... is a craft village which ... (2) The artisans who ... (3) Their products are ... (4) However, ... (5) We should ... to preserve it.
-Mẫu: Bat Trang is a craft village which is famous for pottery. The artisans who work there are very skilled. Their products are beautiful and strong. However, fewer young people want to learn the craft. We should visit workshops to preserve it.
+**Listening 3: Buying theatre tickets**
+A: Good morning. How can I help you?
+B: I would like two tickets for the evening show of the water puppet theatre, please.
+A: For which day?
+B: This Friday. Do you have any seats in the middle?
+A: Let me check. Yes, there are two seats in row F. Adult tickets are one hundred and fifty thousand dong each, and student tickets are one hundred thousand.
+B: One adult and one student, please.
+A: That is two hundred and fifty thousand in total. The show starts at seven thirty, so please arrive fifteen minutes early.
+B: Can I pay by card?
+A: Yes, of course. Here is your receipt.
 
 ## Ví dụ
-**Ví dụ 1.** Viết gọn câu: I don't know where I should buy pottery.
-Bước 1. Giữ từ để hỏi *where*.
-Bước 2. Bỏ *I should*, thay bằng *to* trước động từ *buy*.
-Viết lại: I don't know **where to buy** pottery.
-
-**Ví dụ 2.** Chọn cụm động từ: My grandfather ______ his weaving skills to my father.
-Ý của câu là ông truyền nghề cho bố, nên dùng *pass down*. Việc đã xảy ra nên chia quá khứ đơn: My grandfather **passed down** his weaving skills to my father.
+- Câu hỏi "Why does Minh prefer the specialised school?" Từ khoá why, prefer. Nghe because it has excellent teachers and a big science lab.
+- Câu hỏi "What is the main idea of the news?" Đáp án bao quát: floods in the central region and their effects.
+- Giao dịch: 150,000 cộng 100,000 bằng 250,000 dong.
+- Nghe "not ten, but eleven" thì chọn eleven.
 
 ## Dễ nhầm
-- Quên *to*: *I don't know how use this tool.* Đúng là: I don't know **how to use** this tool.
-- Viết thiếu giới từ: *We ran out rice.* Đúng là: We **ran out of** rice.
+- Chọn đáp án đầu tiên nghe được mà quên người nói sửa lại.
+- Nhầm 150 (one hundred and fifty) với 15 (fifteen) hoặc 50 (fifty).
+- Nhầm giờ diễn (seven thirty) với giờ đến sớm (fifteen minutes early).
+- Chọn ý chi tiết khi câu hỏi hỏi ý chính.
 
 ## Tóm tắt
-- *Who, what, where, when, how* + *to V* thay cho mệnh đề có *should* hoặc *can*.
-- Cụm động từ có nghĩa riêng, em học cả cụm kèm giới từ.
-- /ɑː/ dài, /æ/ và /e/ ngắn.
+- Đọc câu hỏi trước, nghe ý chính rồi ý chi tiết.
+- Chú ý từ sửa thông tin và từ nối.
+- Bản tin có sự việc chính ở câu đầu; giao dịch cần số lượng, giá, giờ, cách trả.
+- Biết các cụm từ chỉ dẫn hằng ngày.
 
 CÂU HỎI
-1. Could you tell me ______ to the craft village?
-A. how get
-B. how to get
-C. how getting
-D. how do I get
-2. We have ______ milk. Can you buy some on your way home?
-A. got on with
-B. looked around
-C. run out of
-D. passed down
-3. Từ nào có âm /ɑː/?
-A. hand
-B. village
-C. collect
-D. craft
-4. Which sentence is correct?
-A. She isn't sure who to ask for help.
-B. She isn't sure who ask for help.
-C. She isn't sure who asking for help.
-D. She isn't sure to who ask for help.
-5. According to the reading, what problem do the craft villages face?
-A. Bamboo is too expensive.
-B. Tourists never buy baskets.
-C. Young people leave to work in cities.
-D. Artisans don't like to teach.
-6. Choose the correct sentence.
-A. The artisan who he makes lanterns is my uncle.
-B. The artisan which makes lanterns is my uncle.
-C. The artisan who make lanterns is my uncle.
-D. The artisan who makes lanterns is my uncle.
+1. In Listening 1, why does Minh prefer the specialised school?
+A. It is near his home
+B. His friends study there
+C. It is cheaper
+D. It has excellent teachers and a big science lab
+2. In Listening 1, what is the problem with the specialised school?
+A. It is far from home
+B. It has no dormitory
+C. It has no science lab
+D. It is too small
+3. In Listening 1, what does Minh's friend advise him to do?
+A. Choose the school near home
+B. Take the exam first
+C. Talk to the teachers
+D. Move to the city
+4. In Listening 2, what is the main news?
+A. The weather will be sunny tomorrow
+B. The schools will open on Monday
+C. Floods have hit several provinces in the central region
+D. Rescue teams have stopped working
+5. In Listening 2, when will the schools open again?
+A. On Monday
+B. On Tuesday
+C. Tomorrow afternoon
+D. After three days
+6. In Listening 3, how much do the tickets cost in total?
+A. 150,000 dong
+B. 300,000 dong
+C. 250,000 dong
+D. 100,000 dong
+7. In Listening 3, what time should the customers arrive?
+A. At seven thirty
+B. At seven fifteen
+C. At eight
+D. At six thirty
+8. What does "Hold the line, please" mean?
+A. Please stand in a queue
+B. Please speak louder
+C. Please wait on the phone
+D. Please draw a line
 
-### anh-9-1-unit-2 (Tiếng Anh 9: City life)
+### anh-9-1-review-2 (Tiếng Anh 9: Pronunciation and speaking (Phát âm và nói))
 ## Mục tiêu
-- Dùng được từ vựng về cuộc sống, giao thông và tiện ích ở thành phố.
-- Viết được câu *càng … càng …* bằng so sánh kép và dùng đúng một số cụm động từ.
+- Đọc đúng tổ hợp phụ âm str, spl, thr và cụm -sts; đặt đúng trọng âm từ ba âm tiết trở lên.
+- Dùng trọng âm câu, nhịp điệu và ngữ điệu (câu hỏi Yes/No, câu hỏi đuôi, liệt kê).
+- Nêu quan điểm, lí do, đồng ý hoặc không đồng ý và trình bày dự án.
 
 ## Kiến thức cần nhớ
-Em lên thành phố thăm cô. Năm giờ chiều, xe buýt đứng yên giữa hàng xe máy. Cô nói: "The later you leave, the heavier the traffic gets." Nghĩa là em đi càng muộn thì đường càng đông. Đây là câu **so sánh kép**: một việc thay đổi kéo theo việc khác thay đổi.
+**1. Tổ hợp phụ âm**
 
-**1. Từ vựng**
-
-| Từ | Phiên âm | Nghĩa |
+| Tổ hợp | Ví dụ có IPA | Lưu ý |
 |---|---|---|
-| downtown (adv, n) | /ˌdaʊnˈtaʊn/ | (ở) khu trung tâm |
-| bustling (adj) | /ˈbʌslɪŋ/ | nhộn nhịp |
-| congested (adj) | /kənˈdʒestɪd/ | tắc nghẽn |
-| rush hour (n) | /ˈrʌʃ aʊə/ | giờ cao điểm |
-| metro (n) | /ˈmetrəʊ/ | tàu điện đô thị |
-| public amenities (n) | /ˌpʌblɪk əˈmiːnətiz/ | tiện ích công cộng |
-| construction site (n) | /kənˈstrʌkʃn saɪt/ | công trường xây dựng |
-| pricey (adj) | /ˈpraɪsi/ | đắt đỏ |
-| hygiene (n) | /ˈhaɪdʒiːn/ | vệ sinh |
-| liveable (adj) | /ˈlɪvəbl/ | đáng sống |
+| str | street /striːt/, strategy /ˈstrætədʒi/, structure /ˈstrʌktʃə/ | ba phụ âm liền, đọc nhanh |
+| spl | splash /splæʃ/, split /splɪt/, splendid /ˈsplendɪd/ | /s/ rồi /pl/ |
+| thr | three /θriː/, throw /θrəʊ/, thrilling /ˈθrɪlɪŋ/ | lưỡi chạm răng cho /θ/ rồi cuộn /r/ |
+| -sts | lists /lɪsts/, tests /tests/, tourists /ˈtʊərɪsts/ | đọc /s/, /t/, /s/ liền, nhẹ ở cuối |
 
-**2. Ngữ pháp: so sánh kép**
+Lỗi hay gặp: bỏ âm /t/ giữa trong -sts (đọc lists như lis), hoặc đọc /θ/ thành /s/ hay /t/.
 
-Mẫu câu: **The + so sánh hơn + S + V, the + so sánh hơn + S + V.**
+**2. Trọng âm từ có ba âm tiết trở lên**
+- Từ có đuôi -tion, -sion, -ic, -ical, -ity, -ial, -ious: nhấn âm ngay trước đuôi. edu'cation /ˌedʒuˈkeɪʃn/, eco'nomic /ˌiːkəˈnɒmɪk/, ac'tivity /ækˈtɪvəti/, tra'ditional /trəˈdɪʃənl/.
+- Từ có đuôi -ate, -ize/-ise, -fy: nhấn âm thứ ba tính từ cuối lên. com'municate /kəˈmjuːnɪkeɪt/, 'organise /ˈɔːɡənaɪz/, 'modify /ˈmɒdɪfaɪ/.
+- Từ có đuôi -ee, -eer, -ese, -ique: nhấn chính đuôi. volun'teer /ˌvɒlənˈtɪə/, Vietna'mese /ˌvjetnəˈmiːz/, tech'nique /tekˈniːk/.
+- Đuôi -ful, -less, -ness, -ment, -ing, -ly không đổi trọng âm: 'beautiful /ˈbjuːtɪfl/, 'government /ˈɡʌvənmənt/.
+Cách luyện: tra từ điển, ghi trọng âm, đọc to hai lần.
 
-| Từ dùng để so sánh | Cách viết | Ví dụ |
-|---|---|---|
-| Tính từ ngắn | the + tính từ-er | **The bigger** the city is, … |
-| Tính từ dài | the more + tính từ | …, **the more crowded** it becomes. |
-| Danh từ | the more + danh từ | **The more cars** there are, … |
-| Bất quy tắc | the better, the worse | …, **the worse** the air gets. |
+**3. Trọng âm câu và nhịp điệu**
+Từ nội dung (danh từ, động từ chính, tính từ, trạng từ) nhấn mạnh. Từ chức năng (a, the, of, to, can) đọc nhẹ. Nhịp mạnh cách đều nhau, vỗ tay theo chữ in hoa.
+- Our TEACHer ASKED us to PREsent our PROject.
+- The STUdents HAVE been LEARNing ENGlish for TEN YEARS.
+Muốn nhấn mạnh ý, có thể nhấn từ khác: I did NOT say that. (nhấn not để phủ định mạnh).
 
-Từ so sánh luôn đứng **đầu** mỗi vế, sau đó mới tới chủ ngữ và động từ. Giữa hai vế có dấu phẩy.
+**4. Ngữ điệu**
+- Câu hỏi Yes/No: lên giọng. Have you finished?
+- Câu hỏi Wh-: xuống giọng. Why did you choose this school?
+- Câu hỏi đuôi: lên giọng nếu thật sự hỏi (You are new here, aren't you? lên); xuống giọng nếu chỉ xin xác nhận (It's a lovely day, isn't it? xuống).
+- Liệt kê: lên giọng ở các mục đầu, xuống giọng ở mục cuối. I bought apples, oranges and bananas. (apples lên, oranges lên, bananas xuống)
 
-**3. Ngữ pháp: cụm động từ (phần 2)**
-- **get around**: đi lại. The metro helps people get around easily.
-- **hang out with**: đi chơi với. I often hang out with my friends downtown.
-- **carry out**: thực hiện. The city is carrying out a new project.
-- **come down with**: bị ốm vì. He came down with a cold.
-- **cut down on**: cắt giảm. We should cut down on plastic bags.
+**5. Luyện cặp và tự ghi âm**
+Em A đọc bài mẫu ở dưới dòng Read aloud, em B đánh dấu từ đọc sai trọng âm hoặc ngữ điệu. Đổi vai. Sau đó ghi âm, nghe lại, so với bản mẫu, rồi đọc lại.
 
-**4. Phát âm: /aʊ/, /əʊ/ và /eə/**
-- /aʊ/: *downtown, crowded, around*.
-- /əʊ/: *metro, road, home*.
-- /eə/: *air, square, share*.
+**6. Nêu quan điểm, lí do, đồng ý và không đồng ý**
+- Nêu quan điểm: I think that... / In my opinion, ... / As far as I am concerned, ...
+- Nêu lí do: because, since, that is why.
+- Đồng ý: I agree with you. / That is true. / Exactly.
+- Đồng ý một phần: I see your point, but...
+- Không đồng ý: I do not agree because... / I am afraid I do not think so.
 
-Cả ba là nguyên âm đôi. Em đọc phần đầu rõ rồi lướt nhẹ sang phần sau.
+Hội thoại mẫu (luyện theo cặp, thay chủ đề):
+A: In my opinion, students should wear uniforms.
+B: Why do you think so?
+A: Because uniforms make everyone equal, and students do not worry about clothes.
+B: I see your point, but I do not completely agree. Uniforms are not comfortable in hot weather.
+A: That is true. Maybe the school can choose lighter fabric.
+B: Good idea. I agree with that.
 
-**Từ vựng chủ đề mở rộng**
-- **metro** /ˈmetrəʊ/ (n): tàu điện ngầm
-- **skyline** /ˈskaɪlaɪn/ (n): đường chân trời, đường nét các tòa nhà
-- **suburb** /ˈsʌbɜːb/ (n): vùng ngoại ô
-- **commute** /kəˈmjuːt/ (v): đi làm, đi học hằng ngày
-- **overcrowded** /ˌəʊvəˈkraʊdɪd/ (adj): quá đông đúc
-- **facilities** /fəˈsɪlətiz/ (n): cơ sở vật chất, tiện nghi
-- **cost of living** /ˌkɒst əv ˈlɪvɪŋ/ (n): chi phí sinh hoạt
-- **downtown** /ˌdaʊnˈtaʊn/ (n, adv): khu trung tâm
-- **noisy** /ˈnɔɪzi/ (adj): ồn ào
-- **pollution** /pəˈluːʃn/ (n): ô nhiễm
+**7. Trình bày dự án, nêu lí do và giải thích quan điểm**
+Khung: mở đầu, quan điểm, 2 đến 3 lí do kèm ví dụ, kết.
+Bài mẫu: Good morning, everyone. Today I would like to talk about learning English online. In my opinion, it is very useful. First, we can learn at any time because lessons are available all day. Second, we can listen to native speakers, so our pronunciation improves. For example, I watch short videos every evening. However, we need self-discipline, since nobody checks us. In conclusion, online learning is a good way to learn English if we study regularly. Thank you for listening.
 
-**Ngữ pháp: be/get used to + V-ing**
-- be used to + V-ing/danh từ: quen với việc gì (đã quen). get used to + V-ing: dần trở nên quen. Khác với used to + V gốc (thói quen trong quá khứ).
-- Đúng: I am used to living in a busy city. She is getting used to taking the metro. I used to live in a village.
-- Sai: I am used to live in the city. / I used to living in the village.
-
-**Conversation** (luyện nói theo cặp)
-A: How do you like living in the city, Binh?
-B: It's exciting, but I'm not used to the noise yet.
-A: How long have you lived here?
-B: About three months. I'm getting used to taking the bus.
-A: Where did you use to live?
-B: I used to live in a small village.
-A: Do you miss it?
-B: Sometimes. But the city has better facilities.
-Tự nói: nói em đã quen hoặc chưa quen với điều gì ở thành phố; kể em từng sống ở đâu (used to).
-
-**Reading**
-Moving from a small town to a big city was not easy for my cousin. At first, she was not used to the noise, the traffic jams and the crowds. She had to commute for an hour to school every day. However, she is getting used to taking the metro, and she now reads a book on the way. She also enjoys the city's facilities, such as libraries, modern hospitals and big parks. The cost of living is higher than in her hometown, so she saves money carefully. She says that city life is stressful but full of chances. She thinks she will be used to it completely after a year.
-Từ khó: commute (đi lại hằng ngày), facilities (tiện nghi), cost of living (chi phí sinh hoạt), chance (cơ hội).
-
-**Writing**
-Khung 5 câu: (1) I used to live in ... (2) Now I live in ... (3) I am used to ...-ing. (4) I am getting used to ...-ing. (5) City life is ... but ...
-Mẫu: I used to live in the countryside. Now I live in a city. I am used to taking the bus. I am getting used to the noise. City life is busy but interesting.
+**Listening 1: Read aloud**
+A: Three tourists split the street lists and the tests.
+A: Our teacher asked us to present our project. The students have been learning English for ten years.
+A: You are new here, aren't you? It is a lovely day, isn't it?
+A: I bought apples, oranges and bananas.
+A: In my opinion, online learning is useful because we can learn at any time. However, we need self-discipline.
 
 ## Ví dụ
-**Ví dụ 1.** Nối hai ý bằng so sánh kép: The city gets bigger. The traffic gets heavier.
-Bước 1. Tìm hai từ so sánh: *bigger* và *heavier*.
-Bước 2. Đưa từ so sánh lên đầu mỗi vế, thêm *the*.
-Bước 3. Viết chủ ngữ và động từ phía sau, đặt dấu phẩy ở giữa.
-Câu đúng: **The bigger** the city gets, **the heavier** the traffic gets.
-
-**Ví dụ 2.** Giúp một du khách ở bến xe.
-Tourist: What's the best way to get around the city?
-Lan: You can take the metro. Would you like me to show you the station?
-Lan trả lời rồi đề nghị giúp bằng *Would you like me to + V*.
+- education /ˌedʒuˈkeɪʃn/ nhấn trước đuôi -tion; communicate /kəˈmjuːnɪkeɪt/ nhấn âm thứ ba từ cuối.
+- Have you finished? lên giọng; Why did you choose this school? xuống giọng.
+- I think that online learning is useful because we can learn at any time.
+- I see your point, but I do not completely agree: đồng ý một phần, lịch sự.
 
 ## Dễ nhầm
-- Quên *the* ở một trong hai vế: *Bigger the city is, …* Đúng là: **The bigger** the city is, …
-- Để tính từ ở cuối: *The more the city is crowded, …* Đúng là: **The more crowded** the city is, …
+- Nhấn âm đầu cho mọi từ dài. Từ đuôi -tion nhấn trước đuôi, không nhấn đuôi.
+- Đọc câu hỏi đuôi luôn lên giọng, dù chỉ xin xác nhận.
+- Đọc mọi từ trong câu mạnh như nhau.
+- Chỉ nói I think... mà không đưa lí do.
 
 ## Tóm tắt
-- So sánh kép: *The* + so sánh hơn + S + V, *the* + so sánh hơn + S + V.
-- Từ so sánh đứng ở đầu mỗi vế.
-- Cụm động từ như *get around, come down with* cần học cả cụm.
+- Tổ hợp phụ âm: str, spl, thr, -sts.
+- Trọng âm: -tion, -ic, -ity nhấn trước đuôi; -ate, -ise nhấn âm thứ ba từ cuối; -ee, -eer, -ese nhấn đuôi.
+- Câu: từ nội dung mạnh, từ chức năng nhẹ.
+- Ngữ điệu: Yes/No lên, Wh- xuống, câu hỏi đuôi tuỳ ý, liệt kê lên rồi xuống.
+- Nói: nêu quan điểm, lí do, đồng ý hoặc không đồng ý, bài thuyết trình có mở, ý, kết.
 
 CÂU HỎI
-1. The more crowded the city becomes, ______ it is to find a parking space.
-A. harder
-B. the hard
-C. the more hard
-D. the harder
-2. "What's the best way to ______ the city?" "By metro. It's fast and cheap."
-A. get around
-B. come down with
-C. carry out
-D. hang out with
-3. Từ nào có âm /eə/?
-A. metro
-B. crowd
-C. square
-D. around
-4. Which sentence is correct?
-A. The more fresh the air is, the healthier we feel.
-B. The fresher the air is, the healthier we feel.
-C. Fresher the air is, healthier we feel.
-D. The fresher is the air, the healthier feel we.
-5. According to the reading, how does the cousin spend her time on the metro?
-A. She reads a book.
-B. She does homework.
-C. She sleeps.
-D. She talks to friends.
-6. Choose the correct sentence.
-A. I am used to live in a big city.
-B. I am used to living in a big city.
-C. I used to living in a big city.
-D. I am use to living in a big city.
+1. Which word has a consonant cluster /spl/ at the beginning?
+A. street
+B. splash
+C. three
+D. strict
+2. Which transcription is correct for "lists"?
+A. /lɪs/
+B. /lɪst/
+C. /lɪsts/
+D. /laɪsts/
+3. Where is the main stress in "education"?
+A. On the first syllable
+B. On the second syllable
+C. On the last syllable
+D. On the third syllable
+4. Which word has stress on the last syllable?
+A. beautiful
+B. government
+C. volunteer
+D. activity
+5. How should you read "You are new here, aren't you?" when you really want to know?
+A. With a rising voice
+B. With a falling voice
+C. Without stress
+D. With a level voice
+6. In "I bought apples, oranges and bananas", which word has a falling voice?
+A. apples
+B. oranges
+C. and
+D. bananas
+7. Which phrase shows partial agreement?
+A. I completely agree.
+B. I see your point, but I do not completely agree.
+C. That is wrong.
+D. Exactly.
+8. Which sentence gives a reason for the opinion?
+A. I think online learning is useful because we can learn at any time.
+B. I think online learning is useful.
+C. Online learning is new.
+D. Thank you for listening.
 
-### anh-9-1-unit-3 (Tiếng Anh 9: Healthy living for teens)
+### anh-9-2-review-3 (Tiếng Anh 9: Reading everyday texts (Đọc hiểu))
 ## Mục tiêu
-- Dùng được từ vựng về sức khoẻ thể chất, sức khoẻ tinh thần và quản lí thời gian.
-- Dùng đúng động từ khuyết thiếu *can, may, might, should, must* trong câu điều kiện loại 1.
+- Xác định thông tin trong quảng cáo tour, biển báo, thông báo và bài báo ngắn.
+- Đọc một đoạn văn 180 đến 200 từ về chủ đề quen thuộc, trả lời câu hỏi ý chính và chi tiết.
+- Đoán nghĩa từ theo văn cảnh và nhận biết tổ chức đoạn văn: câu chủ đề, ý hỗ trợ, ví dụ.
 
 ## Kiến thức cần nhớ
-Tuần này em có ba bài phải nộp. Cô tư vấn ở trường nói: "If you make a plan, you can finish on time. If you feel stressed out, you should take a break." Hai câu đều là điều kiện loại 1. Thay cho *will*, cô dùng *can* để nói về khả năng và *should* để khuyên.
+Bài đọc lớp 9 dài hơn, có nhiều từ mới. Em cần biết cách lấy thông tin nhanh và nhìn ra cấu trúc của bài.
 
-**1. Từ vựng**
+**Cách làm bài đọc**
+1. Đọc tiêu đề, đoán chủ đề.
+2. Đọc câu hỏi, gạch từ khoá. Với câu hỏi ý chính (main idea, best title), đọc câu đầu và câu cuối mỗi đoạn.
+3. Quét văn bản tìm từ khoá hoặc từ đồng nghĩa; đọc kĩ câu xung quanh.
+4. Loại đáp án sai: nói ngược, nói quá (always, never, all), chỉ đúng một phần, không có trong bài.
+5. Với câu True/False/Not given: nếu bài không nói, đáp án là Not given.
 
-| Từ | Phiên âm | Nghĩa |
-|---|---|---|
-| physical (adj) | /ˈfɪzɪkl/ | thuộc về thể chất |
-| mental (adj) | /ˈmentl/ | thuộc về tinh thần |
-| priority (n) | /praɪˈɒrəti/ | việc ưu tiên |
-| deadline (n) | /ˈdedlaɪn/ | hạn chót |
-| assignment (n) | /əˈsaɪnmənt/ | bài tập được giao |
-| distraction (n) | /dɪˈstrækʃn/ | điều làm mất tập trung |
-| anxiety (n) | /æŋˈzaɪəti/ | sự lo âu |
-| counsellor (n) | /ˈkaʊnsələ/ | người tư vấn |
-| optimistic (adj) | /ˌɒptɪˈmɪstɪk/ | lạc quan |
-| accomplish (v) | /əˈkʌmplɪʃ/ | hoàn thành, đạt được |
+**Đoán nghĩa từ theo văn cảnh**
+- Xác định từ loại (danh từ, động từ, tính từ, trạng từ).
+- Tìm manh mối: từ đồng nghĩa hoặc trái nghĩa gần đó; dấu hiệu giải thích (that is, which means, or); ví dụ (such as, for example); từ nối đối lập (but, however) hoặc nguyên nhân (because, so).
+- Thử thay nghĩa vừa đoán vào câu.
+Ví dụ: "Houses were small and often made of timber, a kind of wood." Cụm a kind of wood giải thích timber là gỗ. Ví dụ khác: "Few students could continue to university, so most had to start working early." Từ so cho thấy hậu quả: ít người học tiếp, nên continue là tiếp tục.
 
-Cụm hay dùng: a well-balanced diet (chế độ ăn cân bằng), be stressed out (quá căng thẳng), manage your time (quản lí thời gian), be in a good mood (tâm trạng vui).
+**Tổ chức đoạn văn**
+- Câu chủ đề (topic sentence): thường là câu đầu, nêu ý chính của đoạn.
+- Ý hỗ trợ (supporting ideas): giải thích, lí do, so sánh.
+- Ví dụ (examples): minh hoạ ý hỗ trợ, thường mở đầu bằng for example, such as.
+- Câu kết (concluding sentence): thường là câu cuối, nhắc lại ý chính. Mở đầu bằng In short, In conclusion.
+Biết cấu trúc này giúp em tìm ý chính nhanh và loại câu lạc đề.
 
-**2. Ngữ pháp: động từ khuyết thiếu trong câu điều kiện loại 1**
+**Văn bản 1: Quảng cáo tour (Brochure)**
+HA LONG BAY DISCOVERY TOUR, 2 days and 1 night
+Day 1: Leave Ha Noi at 8 a.m. by coach. Arrive at noon and board the boat. Enjoy lunch, kayaking and a sunset party.
+Day 2: Visit a cave at 7 a.m. and return to Ha Noi by 6 p.m.
+Price: 2,800,000 dong per person. Children under 5 are free. Includes meals, boat and a guide. Not included: drinks. Book before 15 May and receive a 10 percent discount.
 
-Mẫu câu: **If + S + V (hiện tại đơn), S + can/may/might/should/must + V nguyên mẫu.**
+**Văn bản 2: Biển báo (Signs)**
+- DANGER: DEEP WATER, NO SWIMMING (nguy hiểm: nước sâu, cấm bơi)
+- PLEASE SEPARATE YOUR RUBBISH (xin phân loại rác)
+- STAFF ONLY (chỉ dành cho nhân viên)
 
-| Động từ | Dùng để nói | Ví dụ |
-|---|---|---|
-| can | khả năng, sự cho phép | If you finish early, you **can** go out. |
-| may, might | điều có thể xảy ra, chưa chắc | If you stay up late, you **may** feel tired. |
-| should | lời khuyên | If you have a headache, you **should** rest. |
-| must | điều bắt buộc | If you want to join, you **must** sign up today. |
+**Văn bản 3: Thông báo (Notice)**
+THE SCHOOL SCIENCE FAIR will be held in the school hall on Saturday, 9 November, from 8 a.m. to 11 a.m. Each class will present one project. Parents are welcome. Projects must be sent to Room 5 by Thursday afternoon.
 
-Hãy so sánh với *will*: If you stay up late, you **will** feel tired. Câu này nói chắc hơn câu có *may*.
+**Văn bản 4: Bài báo ngắn (Short article)**
+City bans plastic bags. From 1 July, shops in the city can no longer give free plastic bags to customers. Shoppers must bring their own bags or buy paper bags. The city hopes to reduce plastic waste by 30 percent in two years.
 
-**3. Phát âm: /h/ và /r/**
-- /h/: thở nhẹ ra, cổ họng không rung: *healthy, habit, behave*. Chữ *h* không được đọc trong *hour* và *honest*.
-- /r/: đầu lưỡi cong lên nhưng không chạm vòm miệng, cổ họng rung: *rest, relax, priority*.
-
-**Từ vựng chủ đề mở rộng**
-- **puberty** /ˈpjuːbəti/ (n): tuổi dậy thì
-- **mood swing** /ˈmuːd swɪŋ/ (n): tâm trạng thất thường
-- **peer pressure** /ˌpɪə ˈpreʃə/ (n): áp lực từ bạn bè
-- **self-esteem** /ˌself ɪˈstiːm/ (n): lòng tự trọng
-- **anxiety** /æŋˈzaɪəti/ (n): sự lo âu
-- **mental health** /ˈmentl helθ/ (n): sức khỏe tinh thần
-- **nutrition** /njuˈtrɪʃn/ (n): dinh dưỡng
-- **obesity** /əʊˈbiːsəti/ (n): bệnh béo phì
-- **energetic** /ˌenəˈdʒetɪk/ (adj): tràn đầy năng lượng
-- **acne** /ˈækni/ (n): mụn trứng cá
-
-**Ngữ pháp: had better và ought to**
-- had better + V gốc: lời khuyên mạnh, có hậu quả nếu không làm. Phủ định: had better not + V. ought to + V gốc: nên làm (đạo lí, lẽ phải).
-- Đúng: You had better sleep early, or you will feel tired. Teenagers ought to eat more vegetables. You'd better not skip breakfast.
-- Sai: You had better to sleep. / You had better don't skip breakfast. (phủ định là had better not).
-
-**Conversation** (luyện nói theo cặp)
-A: You look worried, Lan. What's the matter?
-B: I have a lot of stress. I can't sleep well.
-A: You had better talk to your parents or your teacher.
-B: I'm afraid they will be busy.
-A: You ought to find time to relax. Why don't you exercise?
-B: I don't have time. I have an exam next week.
-A: You'd better not stay up too late. You will feel worse.
-B: You're right. I'll go to bed early tonight.
-Tự nói: cho bạn một lời khuyên mạnh bằng had better; nói một việc thanh thiếu niên ought to làm để giữ sức khỏe tinh thần.
-
-**Reading**
-Teenagers go through many changes in body and mind. Some feel tired, others have mood swings, and many worry about school results. A healthy lifestyle can reduce these problems. First, teens ought to eat a balanced diet with enough protein, fruit and vegetables. They had better not skip breakfast, or they may feel weak in class. Second, they need at least eight hours of sleep, because rest helps the brain work well. Third, exercise and hobbies reduce stress. Most importantly, teens should talk to family or friends when they feel anxious. Asking for help is not a weakness. It is a smart way to protect our mental health.
-Từ khó: mood swing (tâm trạng thất thường), protein (chất đạm), weakness (điểm yếu), anxious (lo lắng).
-
-**Writing**
-Khung 5 câu: (1) Teenagers ought to ... (2) They had better not ... or ... (3) They need ... (4) Exercise helps them to ... (5) If they feel ..., they should ...
-Mẫu: Teenagers ought to eat healthy food. They had better not stay up late, or they will feel tired. They need enough sleep. Sports help them to reduce stress. If they feel sad, they should talk to someone.
+**Đoạn đọc (khoảng 190 từ): Life in Vietnam: past and present**
+Life in Vietnam has changed greatly over the last fifty years. In the past, most families lived in the countryside and worked on the land. Houses were small and often made of wood or bamboo, and many villages had no electricity. Meals were simple, mostly rice, vegetables and fish from the pond. People travelled on foot, by bicycle or by buffalo cart, so a trip to the city could take a whole day. Children walked long distances to school, and few of them could continue to university. Today, the situation is very different. Roads are wider, hospitals are better equipped, and young people have many more chances to choose their careers. Many people have moved to big cities, where they work in offices, factories and shops. Modern houses have electricity, running water and the Internet, and motorbikes and cars have replaced bicycles. Students can learn online and apply for scholarships to study abroad. However, some traditions have not changed. Families still gather at Tet, and children still respect their grandparents. In short, Vietnam has developed fast, but it has kept the values that make its culture special.
 
 ## Ví dụ
-**Ví dụ 1.** Chọn động từ khuyết thiếu: If you want to keep fit, you ______ do exercise regularly.
-Bước 1. Người nói đang đưa ra lời khuyên.
-Bước 2. Khuyên thì dùng *should*, theo sau là động từ nguyên mẫu *do*.
-Câu đúng: If you want to keep fit, you **should do** exercise regularly.
-
-**Ví dụ 2.** Viết lại bằng câu có *if*: Don't eat too much fast food. Perhaps you will gain weight.
-Bước 1. Điều kiện là ăn quá nhiều đồ ăn nhanh: *If you eat too much fast food*.
-Bước 2. *Perhaps* cho biết kết quả chưa chắc, nên dùng *may* hoặc *might*.
-Viết lại: If you eat too much fast food, you **may gain** weight.
+- Câu hỏi "What is the topic sentence of the passage?" Đó là câu đầu: Life in Vietnam has changed greatly over the last fifty years.
+- Câu "In short, Vietnam has developed fast, but it has kept..." là câu kết.
+- Câu hỏi "How long does the Ha Long Bay tour last?" Từ khoá how long. Tìm thấy 2 days and 1 night.
+- Câu "Children walked long distances to school" là chi tiết hỗ trợ cho ý đời sống khó khăn hơn ngày xưa.
 
 ## Dễ nhầm
-- Thêm *to* sau động từ khuyết thiếu: *You should to rest.* Đúng là: You **should rest**.
-- Dùng *will* cùng *can, may*: *you will can finish*. Chỉ dùng một trong hai: you **can** finish.
+- Chọn đáp án chứa từ trùng với bài nhưng ý khác.
+- Nhầm các giờ trong tour (giờ đi, giờ đến, giờ về).
+- Chọn một chi tiết làm ý chính của đoạn.
+- Với True/False/Not given: quên rằng thông tin không có trong bài là Not given, không phải False.
+- Đoán nghĩa từ theo nghĩa quen thuộc mà không xét văn cảnh.
 
 ## Tóm tắt
-- Mệnh đề *if* vẫn dùng hiện tại đơn.
-- Mệnh đề chính có thể dùng *can, may, might, should, must* thay cho *will*.
-- Sau động từ khuyết thiếu là động từ nguyên mẫu không *to*.
+- Đọc câu hỏi trước, gạch từ khoá, quét văn bản.
+- Đoán nghĩa từ nhờ từ loại, giải thích, ví dụ và từ nối.
+- Đoạn văn gồm câu chủ đề, ý hỗ trợ, ví dụ và câu kết.
+- Quảng cáo, biển báo, thông báo và bài báo ngắn: tìm ai, khi nào, ở đâu, bao nhiêu, điều kiện.
 
 CÂU HỎI
-1. Here is my advice: if you feel stressed out, you ______ talk to a counsellor.
-A. mustn't
-B. can't
-C. should
-D. shouldn't
-2. If Nam ______ his time well, he can meet all the deadlines.
-A. manages
-B. managed
-C. will manage
-D. managing
-3. If you play computer games all night, you ______ tired the next morning.
-A. may to feel
-B. might feeling
-C. will may feel
-D. may feel
-4. Từ nào có chữ "h" không được đọc?
-A. healthy
-B. honest
-C. habit
-D. behave
-5. According to the reading, what happens if teenagers skip breakfast?
-A. They sleep earlier.
-B. They may feel weak in class.
-C. They get taller.
-D. They have more energy.
-6. Choose the correct sentence.
-A. You had better to see a doctor.
-B. You had better don't stay up late.
-C. You ought see a doctor.
-D. You had better not stay up late.
+1. How much does the Ha Long Bay tour cost for an adult?
+A. 280,000 dong
+B. 2,800,000 dong
+C. 1,400,000 dong
+D. It is free
+2. What is NOT included in the tour price?
+A. Meals
+B. A guide
+C. The boat
+D. Drinks
+3. What does the sign "STAFF ONLY" mean?
+A. Everyone can enter
+B. Only workers may enter
+C. Students may enter
+D. Visitors must queue
+4. By when must the science fair projects be sent to Room 5?
+A. Saturday morning
+B. Friday afternoon
+C. Thursday afternoon
+D. Wednesday afternoon
+5. According to the article, what will shoppers do from 1 July?
+A. Get free plastic bags
+B. Pay more for food
+C. Stop going to shops
+D. Bring their own bags or buy paper bags
+6. What is the main idea of the passage "Life in Vietnam: past and present"?
+A. Vietnam has changed a lot but keeps its traditions
+B. Cities in Vietnam are too crowded
+C. Children no longer respect their grandparents
+D. Everyone in Vietnam travels by bicycle
+7. In the passage, what replaced bicycles?
+A. Buffalo carts
+B. Motorbikes and cars
+C. Trains
+D. Buses only
+8. Which sentence is the concluding sentence of the passage?
+A. Children walked long distances to school.
+B. Today, the situation is very different.
+C. Families still gather at Tet.
+D. In short, Vietnam has developed fast, but it has kept the values that make its culture special.
 
-### anh-9-1-unit-4 (Tiếng Anh 9: Remembering the past)
+### anh-9-2-review-4 (Tiếng Anh 9: Writing and grammar (Viết và ngữ pháp))
 ## Mục tiêu
-- Nắm được từ vựng về di sản, truyền thống và quá khứ.
-- Dùng được thì quá khứ đơn và cấu trúc "used to" để kể về quá khứ.
-- Phân biệt cách phát âm âm /t/, /d/, /ɪd/ ở đuôi -ed.
+- Viết đoạn văn 100 đến 120 từ về gia đình, thư và tin nhắn; biết tóm tắt thông tin.
+- Dùng đúng quá khứ tiếp diễn, câu ước wish, động từ tình thái, suggest, V-ing và to V, câu tường thuật.
+- Dùng đúng mệnh đề chỉ nguyên nhân, kết quả, nhượng bộ và mệnh đề quan hệ.
 
 ## Kiến thức cần nhớ
-Hôm nay lớp em học về cách kể lại những điều đã qua, ví dụ ông bà kể chuyện ngày xưa hoặc em nhớ về một chuyến đi cũ.
+**1. Quá khứ tiếp diễn:** was/were + V-ing. Dùng cho việc đang diễn ra tại một thời điểm hoặc bị việc khác cắt ngang.
+- I was watching TV when she came. (việc dài dùng tiếp diễn, việc ngắn dùng quá khứ đơn)
+- While I was cooking, my brother was doing homework. (hai việc song song)
+Phủ định: wasn't/weren't + V-ing. Câu hỏi: Was he sleeping?
 
-- **Từ vựng:** heritage (di sản), tradition (truyền thống), ancestor (tổ tiên), craft (nghề thủ công), ancient (cổ xưa), preserve (gìn giữ), remind (gợi nhớ), generation (thế hệ).
-- **Ngữ pháp 1 – Thì quá khứ đơn:** diễn tả việc đã xảy ra và kết thúc trong quá khứ. Ví dụ: *My grandmother told me a story last night.*
-- **Ngữ pháp 2 – "used to + động từ nguyên mẫu":** diễn tả thói quen hoặc tình trạng trong quá khứ, nay không còn. Ví dụ: *People used to make pottery by hand.*
-- **Phát âm:** đuôi -ed đọc là /t/ sau âm vô thanh (watched), /d/ sau âm hữu thanh (played), /ɪd/ sau âm /t/ hoặc /d/ (visited).
+**2. Câu ước wish:** wish + quá khứ đơn, dùng were cho mọi chủ ngữ, để ước điều không có thật ở hiện tại. I wish I had more free time. I wish I were taller.
 
-**Từ vựng chủ đề mở rộng**
-- **monument** /ˈmɒnjumənt/ (n): tượng đài, di tích
-- **relic** /ˈrelɪk/ (n): di vật
-- **ruins** /ˈruːɪnz/ (n): tàn tích
-- **archaeologist** /ˌɑːkiˈɒlədʒɪst/ (n): nhà khảo cổ
-- **legend** /ˈledʒənd/ (n): truyền thuyết
-- **century** /ˈsentʃəri/ (n): thế kỉ
-- **dynasty** /ˈdɪnəsti/ (n): triều đại
-- **memory** /ˈmeməri/ (n): kí ức
-- **restore** /rɪˈstɔː/ (v): trùng tu, khôi phục
-- **historic** /hɪˈstɒrɪk/ (adj): có ý nghĩa lịch sử
+**3. Động từ tình thái**
+- can: khả năng, xin phép. could: khả năng trong quá khứ, lời nhờ lịch sự.
+- must: bắt buộc do người nói; have to: bắt buộc do quy định bên ngoài. You must be careful. Students have to wear uniforms.
+- mustn't: cấm. don't have to: không cần thiết. You mustn't smoke here. You don't have to come.
+- should, ought to: lời khuyên. You ought to see a doctor.
+Sau động từ tình thái dùng động từ nguyên mẫu không to.
 
-**Ngữ pháp: quá khứ tiếp diễn với when và while**
-- Công thức: S + was/were + V-ing. while + quá khứ tiếp diễn (việc kéo dài); when + quá khứ đơn (việc xen vào).
-- Đúng: While I was visiting the museum, I met an old friend. She was telling a legend when the lights went out.
-- Sai: While I visited the museum, I was meeting an old friend. / She was tell a legend.
+**4. suggest:** suggest + V-ing hoặc suggest that + chủ ngữ + (should) + V. She suggested going by bus. He suggested that we (should) leave early. Không viết suggest to go.
 
-**Conversation** (luyện nói theo cặp)
-A: What were you doing when I called you yesterday?
-B: I was visiting a historic site with my class.
-A: What did you see there?
-B: We saw ancient ruins. A guide was telling us a legend.
-A: What did the guide say?
-B: He said the site was built long ago and restored recently.
-A: Did you take photos?
-B: Yes. While I was taking photos, I dropped my phone!
-Tự nói: kể một việc em đang làm khi có chuyện khác xảy ra (when/while); nói một nơi lịch sử em muốn đến.
+**5. V-ing sau like, dislike, love, enjoy, hate:** I enjoy reading. She hates getting up early. (Love, like, hate có thể đi với to V để nói về thói quen cụ thể, nhưng enjoy chỉ đi với V-ing.)
 
-**Reading**
-Last month, my class visited an old temple in our province. While we were walking around the yard, our guide was explaining its history. He said that people had built it many centuries ago, and later they restored it several times. When we entered the main hall, we saw old stone statues and wooden pillars with careful carvings. Some students were taking notes, and others were drawing pictures. I was thinking about the artists who made these things by hand. We left the temple at noon, but the memory stayed with me. I believe we must protect such places because they tell us about our roots.
-Từ khó: carving (hình chạm khắc), pillar (cột), restore (trùng tu), roots (cội nguồn).
+**6. Động từ + to V:** want, decide, plan, hope, promise, agree, refuse, learn, need. I decided to study abroad. They hope to win.
 
-**Writing**
-Khung 5 câu: (1) I visited ... last ... (2) While we were ...-ing, ... (3) When we ..., we saw ... (4) It was built/restored ... (5) We must protect it because ...
-Mẫu: I visited an old citadel last summer. While we were walking, a guide was telling us its history. When we entered the gate, we saw a stone road. It was restored recently. We must protect it because it is our heritage.
+**7. Câu tường thuật**
+Lùi một thì: hiện tại đơn thành quá khứ đơn; hiện tại tiếp diễn thành quá khứ tiếp diễn; will thành would; can thành could; quá khứ đơn thành quá khứ hoàn thành. Đổi đại từ theo người nói, đổi trạng từ: today thành that day, tomorrow thành the next day, yesterday thành the day before, now thành then, here thành there.
+- "I like the book," she said. Thành: She said (that) she liked the book.
+- Câu hỏi Yes/No: dùng if hoặc whether, trật tự câu kể. He asked if I was ready.
+- Câu hỏi Wh-: từ hỏi + trật tự câu kể. She asked me where I lived.
+
+**8. Mệnh đề chỉ nguyên nhân, kết quả, nhượng bộ**
+- Nguyên nhân: because, since, as + mệnh đề. We stayed home because it rained.
+- Kết quả: so (nối hai mệnh đề), therefore (đầu câu, có dấu phẩy). It rained, so we stayed home. It rained. Therefore, we stayed home.
+- Nhượng bộ: although, though, even though + mệnh đề. Although it rained, we went out. Không dùng although và but cùng một câu.
+
+**9. Đại từ quan hệ:** who (người, làm chủ ngữ), whom (người, làm tân ngữ), which (vật), that (người hoặc vật, chỉ trong mệnh đề xác định), whose (sở hữu). The girl who lives next door is my friend. The book which I bought is interesting. The man whose car was stolen called the police.
+
+**10. Mệnh đề quan hệ xác định và không xác định**
+- Xác định: cần để biết nói về ai, không có dấu phẩy, có thể dùng that, có thể bỏ đại từ khi nó là tân ngữ. The film (that) we saw was good.
+- Không xác định: thêm thông tin, có dấu phẩy, không dùng that, không bỏ đại từ. My brother, who lives in Hue, is a doctor.
+
+**11. Đoạn văn 100 đến 120 từ về gia đình**
+Khung: câu chủ đề (gia đình có mấy người), giới thiệu từng người (nghề, tính cách), hoạt động chung, cảm nghĩ.
+Bài mẫu (khoảng 110 từ): There are five people in my family: my parents, my older brother, my little sister and me. My father is an engineer who works for a construction company, and my mother is a nurse. They work hard to give us a good life. My brother, who is nineteen, studies at university in Ha Noi, so he comes home only at weekends. My little sister is eight, and she loves drawing. In the evening, we often have dinner together and talk about our day. At weekends, we sometimes visit our grandparents in the countryside. I love my family because they always support me. I hope we will stay close forever.
+
+**12. Thư, tin nhắn và tóm tắt**
+Thư gồm: chào, lí do viết, nội dung, lời kết. Tin nhắn: người nhận, thông tin chính, người gửi. Dear Mr Long, I am writing to ask about the English course. Could you tell me the fee and the start date? Yours sincerely, Mai.
+Tóm tắt: tìm ý chính, bỏ ví dụ, diễn đạt lại bằng từ của mình, giữ thứ tự ý, độ dài khoảng một phần ba. Đoạn gốc: Our city has banned plastic bags. Shops cannot give free bags to customers. Shoppers must bring their own bags or buy paper bags. The city wants to reduce plastic waste by 30 percent. Tóm tắt: The city has banned free plastic bags to reduce plastic waste.
 
 ## Ví dụ
-**Ví dụ 1.** Chia động từ trong ngoặc.
-*Last summer, my family (visit) ___ a craft village.*
-Bước 1. Xác định dấu hiệu "Last summer" chỉ quá khứ.
-Bước 2. Động từ "visit" là quy tắc, thêm -ed thành "visited".
-Bước 3. Đáp án: visited.
-
-**Ví dụ 2.** Viết lại câu với "used to".
-*My father often walked to school when he was young.*
-Bước 1. Xác định đây là thói quen trong quá khứ, nay không còn.
-Bước 2. Dùng cấu trúc "used to + V".
-Bước 3. Đáp án: My father used to walk to school when he was young.
+- When the phone rang, I was taking a shower.
+- If I were rich, I would travel around the world. Đúng: I wish I were rich.
+- She said that she was tired. = "I am tired," she said.
+- Although he was ill, he went to school.
+- The teacher who taught me English is kind.
 
 ## Dễ nhầm
-- "used to + V" (thói quen quá khứ) khác "be used to + V-ing" (quen với việc gì).
-- Đuôi -ed không phải lúc nào cũng đọc là /ɪd/; chỉ đọc /ɪd/ sau âm /t/ và /d/.
-- Trong câu phủ định và nghi vấn quá khứ đơn dùng "didn't" và "Did", động từ chính trở về nguyên mẫu.
+- Dùng quá khứ đơn thay cho tiếp diễn cho việc đang diễn ra: When he called, I watched TV là sai.
+- Viết I wish I am. Phải viết I wish I were.
+- Dùng mustn't thay cho don't have to.
+- Viết suggest to go. Phải viết suggest going.
+- Dùng that trong mệnh đề không xác định có dấu phẩy.
+- Viết although... but... trong một câu.
+- Quên lùi thì khi tường thuật, hoặc dùng trật tự câu hỏi thay vì trật tự câu kể.
 
 ## Tóm tắt
-- Từ vựng về di sản và truyền thống.
-- Quá khứ đơn kể việc đã xảy ra.
-- "Used to + V" kể thói quen cũ.
-- Phát âm -ed: /t/, /d/, /ɪd/.
+- Quá khứ tiếp diễn: was/were + V-ing, đi với when, while.
+- Wish: wish + quá khứ đơn hoặc were.
+- Modal: must, have to, mustn't, don't have to, should, ought to.
+- suggest + V-ing; enjoy, like, love, hate + V-ing; want, decide, plan, hope + to V.
+- Tường thuật: lùi thì, đổi đại từ, đổi trạng từ.
+- because, since; so, therefore; although, though.
+- who, whom, which, that, whose; xác định không dấu phẩy, không xác định có dấu phẩy.
 
 CÂU HỎI
-1. Choose the word whose underlined part is pronounced differently: visit**ed**, want**ed**, play**ed**, need**ed**.
-A. visited
-B. wanted
-C. played
-D. needed
-2. My grandfather ___ us a story about his childhood yesterday.
-A. tells
-B. told
-C. is telling
-D. tell
-3. People in this village ___ make pottery by hand, but now they use machines.
-A. use to
-B. used to
-C. are used to
-D. used
+1. Choose the correct sentence.
+A. While I cooked, my father read the newspaper.
+B. While I was cooking, my father was reading the newspaper.
+C. While I was cook, my father was read the newspaper.
+D. While I am cooking, my father reading the newspaper.
+2. Choose the correct sentence.
+A. I wish I am taller.
+B. I wish I will be taller.
+C. I wish I were taller.
+D. I wish I would taller.
+3. Fill in the blank: You ___ wear a helmet. It is the law.
+A. have to
+B. don't have to
+C. mustn't
+D. can
 4. Choose the correct sentence.
-A. Did you visited the museum last week?
-B. Did you visit the museum last week?
-C. Do you visited the museum last week?
-D. Are you visit the museum last week?
-5. According to the reading, what was the guide doing while the students were walking in the yard?
-A. He was taking notes.
-B. He was restoring the temple.
-C. He was drawing pictures.
-D. He was explaining its history.
-6. Choose the correct sentence.
-A. While I visited the museum, I met a friend.
-B. While I was visit the museum, I met a friend.
-C. While I was visiting the museum, I met a friend.
-D. While I am visiting the museum, I met a friend.
-
-### anh-9-1-unit-5 (Tiếng Anh 9: Our experiences)
-## Mục tiêu
-- Nắm được cách dùng thì quá khứ đơn và hiện tại hoàn thành khi nói về trải nghiệm.
-- Học 8 từ vựng về trải nghiệm du lịch và sử dụng được trong câu.
-- Phân biệt cách phát âm đuôi -ed và viết được đoạn ngắn kể về một trải nghiệm.
-
-## Kiến thức cần nhớ
-Em hãy nghĩ về lần đầu em đi biển hoặc đi tham quan một nơi mới. Em sẽ kể lại chuyến đi đó như thế nào?
-
-**Ngữ pháp:**
-- Quá khứ đơn (Past simple): diễn tả việc đã xảy ra và kết thúc trong quá khứ, có thời gian xác định. Ví dụ: I visited Ha Long Bay last summer.
-- Hiện tại hoàn thành (Present perfect): diễn tả trải nghiệm tính đến hiện tại, không nêu thời gian cụ thể. Ví dụ: I have visited Ha Long Bay.
-- Dấu hiệu: quá khứ đơn đi với last year, in 2020, yesterday; hiện tại hoàn thành đi với ever, never, already, yet, before.
-
-**Từ vựng:** experience (trải nghiệm), journey (hành trình), destination (điểm đến), souvenir (quà lưu niệm), adventure (cuộc phiêu lưu), memorable (đáng nhớ), explore (khám phá), breathtaking (đẹp đến ngỡ ngàng).
-
-**Phát âm:** đuôi -ed có ba cách đọc: /t/ sau âm vô thanh (watched), /d/ sau âm hữu thanh (played), /ɪd/ sau t, d (visited).
-
-**Từ vựng chủ đề mở rộng**
-- **sightseeing** /ˈsaɪtsiːɪŋ/ (n): đi tham quan
-- **excursion** /ɪkˈskɜːʃn/ (n): chuyến tham quan ngắn
-- **homestay** /ˈhəʊmsteɪ/ (n): ở nhà dân
-- **local cuisine** /ˈləʊkl kwɪˈziːn/ (n): ẩm thực địa phương
-- **unforgettable** /ˌʌnfəˈɡetəbl/ (adj): khó quên
-- **thrilling** /ˈθrɪlɪŋ/ (adj): hồi hộp, thú vị
-- **hospitable** /hɒˈspɪtəbl/ (adj): hiếu khách
-- **challenge** /ˈtʃælɪndʒ/ (n): thử thách
-- **backpack** /ˈbækpæk/ (n): ba lô
-- **lifetime** /ˈlaɪftaɪm/ (n): cả cuộc đời
-
-**Ngữ pháp: hiện tại hoàn thành với for, since và how long**
-- have/has + V3. for + khoảng thời gian (for two years). since + mốc thời gian (since 2022). Hỏi: How long have you + V3?
-- Đúng: I have lived here for ten years. She has studied English since she was six. How long have you known him?
-- Sai: I have lived here since ten years. / I have been to Da Lat last year (có thời gian xác định thì dùng quá khứ đơn).
-- been to: đã đi và đã về; gone to: đã đi và chưa về.
-
-**Conversation** (luyện nói theo cặp)
-A: Have you ever been to a homestay, Nam?
-B: Yes, I have. I stayed in one in the mountains.
-A: How long did you stay there?
-B: For three days. The family was very hospitable.
-A: Did you try the local cuisine?
-B: Yes. I have never eaten such delicious fish!
-A: Would you go there again?
-B: Of course. It was an unforgettable experience.
-Tự nói: kể một trải nghiệm em đã có (Have you ever...?); nói em đã học tiếng Anh được bao lâu (for hoặc since).
-
-**Reading**
-I have wanted to join a volunteer trip since I was twelve. Last summer, my dream came true. With a school group, I stayed with a family in a mountain village for one week. We helped them paint their school and plant vegetables. At first, I found it difficult to carry heavy buckets of water, but I have never felt so proud. In the evenings, the villagers taught us traditional songs and cooked local dishes. I made many new friends there, and I learnt that happiness does not depend on money. It was the most unforgettable experience of my life. I hope to return next year.
-Từ khó: volunteer (tình nguyện), bucket (cái xô), depend on (phụ thuộc vào), proud (tự hào).
-
-**Writing**
-Khung 5 câu: (1) I have been to ... (2) I stayed there for ... (3) I have never ... before. (4) I have learnt that ... (5) It was an unforgettable experience because ...
-Mẫu: I have been to Hoi An. I stayed there for three days. I have never eaten such delicious noodles before. I have learnt that old streets are beautiful. It was an unforgettable experience because it was peaceful.
-
-## Ví dụ
-**Ví dụ 1.** Chia động từ: "I (visit) Hue last year." và "I (visit) Hue twice."
-Bước 1. Câu một có "last year" là thời gian xác định trong quá khứ, dùng quá khứ đơn: visited.
-Bước 2. Câu hai nói về số lần trải nghiệm đến hiện tại, dùng hiện tại hoàn thành: have visited.
-
-**Ví dụ 2.** Đọc các từ: watched, played, visited.
-Bước 1. watched tận cùng là âm /tʃ/ vô thanh nên đọc /t/.
-Bước 2. played tận cùng là âm /eɪ/ hữu thanh nên đọc /d/.
-Bước 3. visited tận cùng là /t/ nên đọc /ɪd/.
-
-## Dễ nhầm
-- Dùng hiện tại hoàn thành với thời gian quá khứ xác định: sai khi nói "I have visited Hue last year".
-- Nhầm cách đọc -ed: "visited" không đọc là /t/ mà là /ɪd/.
-- Nhầm "journey" (hành trình) với "destination" (điểm đến).
-
-## Tóm tắt
-- Quá khứ đơn: việc đã kết thúc, có thời gian rõ.
-- Hiện tại hoàn thành: trải nghiệm đến nay, không nêu thời gian.
-- Đuôi -ed đọc /t/, /d/ hoặc /ɪd/ tùy âm cuối.
-
-CÂU HỎI
-1. Chọn đáp án đúng: "We ____ that museum last Sunday."
-A. have visited
-B. visited
-C. visit
-D. are visiting
-2. Chọn đáp án đúng: "She has never ____ a roller coaster before."
-A. ride
-B. rode
-C. ridden
-D. riding
-3. Từ nào có đuôi -ed đọc là /ɪd/?
-A. watched
-B. played
-C. wanted
-D. laughed
-4. Chọn từ đúng: "The view from the mountain was ____."
-A. souvenir
-B. breathtaking
-C. destination
-D. journey
-5. According to the reading, how long did the writer stay in the village?
-A. For one week.
-B. Since the age of twelve.
-C. For one month.
-D. Since last year.
-6. Choose the correct sentence.
-A. I have lived here since five years.
-B. I have lived here for since five years.
-C. I have lived here for five years.
-D. I live here for five years.
-
-### anh-9-1-unit-6 (Tiếng Anh 9: Vietnamese lifestyle: Then and now)
-## Mục tiêu
-- Nắm được các từ vựng và cấu trúc ngữ pháp liên quan đến lối sống của người Việt Nam xưa và nay.
-- Luyện tập cách sử dụng từ chỉ thời gian và thì quá khứ đơn kết hợp với thì hiện tại đơn trong giao tiếp.
-
-## Kiến thức cần nhớ
-Chào em, khi chúng ta so sánh cuộc sống ngày xưa và bây giờ của người Việt Nam, việc nắm vững từ vựng và ngữ pháp là rất quan trọng.
-
-- Từ vựng (Vocabulary):
-1. Extended family /ɪkˈstɛndɪd ˈfæmɪli/ gia đình nhiều thế hệ
-2. Nuclear family /ˈnuːkliər ˈfæmɪli/ gia đình hạt nhân
-3. Tradition /trəˈdɪʃn/ truyền thống
-4. Custom /ˈkʌstəm/ phong tục
-5. Modern /ˈmɑːdərn/ hiện đại
-6. Lifestyle /ˈlaɪfstaɪl/ lối sống
-7. Generation /ˌdʒenəˈreɪʃn/ thế hệ
-8. Value /ˈvæljuː/ giá trị
-
-- Ngữ pháp (Grammar): Ôn tập thì quá khứ đơn (Past simple) để nói về quá khứ và thì hiện tại đơn (Present simple) để nói về hiện tại.
-- Phát âm (Pronunciation): Luyện tập trọng âm của từ có ba âm tiết trở lên (Stress in words with three or more syllables).
-
-**Từ vựng chủ đề mở rộng**
-- **household** /ˈhaʊshəʊld/ (n): hộ gia đình
-- **chore** /tʃɔː/ (n): việc nhà
-- **appliance** /əˈplaɪəns/ (n): thiết bị gia dụng
-- **respect** /rɪˈspekt/ (v, n): tôn trọng
-- **bond** /bɒnd/ (n): sự gắn bó
-- **social media** /ˌsəʊʃl ˈmiːdiə/ (n): mạng xã hội
-- **typically** /ˈtɪpɪkli/ (adv): thường thấy
-- **convenient** /kənˈviːniənt/ (adj): thuận tiện
-- **contrast** /ˈkɒntrɑːst/ (n): sự tương phản
-- **elder** /ˈeldə/ (n): người lớn tuổi
-
-**Ngữ pháp: used to, would và liên từ tương phản while, whereas**
-- used to + V (việc thường làm và tình trạng trong quá khứ). would + V chỉ dùng cho thói quen lặp lại, không dùng cho trạng thái (không nói I would be shy).
-- while/whereas nối hai ý tương phản: In the past, people wrote letters, whereas now they send messages.
-- Đúng: We used to live in an extended family. Families would gather every evening.
-- Sai: I would have a small house when I was young (trạng thái nên dùng used to).
-
-**Conversation** (luyện nói theo cặp)
-A: How is family life different from the past, Hoa?
-B: In the past, many generations used to live together.
-A: And now?
-B: Many families are nuclear, whereas some grandparents live alone.
-A: Did your grandparents cook on a wood stove?
-B: Yes, they did. Now we use a gas cooker.
-A: Which is better, then or now?
-B: I think both have advantages. Today is more convenient, but the past was closer.
-Tự nói: so sánh cuộc sống ngày xưa và bây giờ bằng used to và whereas; nói một giá trị truyền thống em muốn giữ.
-
-**Reading**
-In the past, many Vietnamese families lived in extended families. Grandparents, parents and children shared one house, and they would eat together every evening. Children used to respect elders and help with chores such as feeding chickens or cooking rice. Today, many families are smaller and live in apartments, whereas some members work far from home. Modern appliances make housework easier, and social media helps relatives keep in touch. However, some people say that family bonds are weaker now. In my opinion, we should keep good traditions, such as visiting grandparents and having meals together, while enjoying the convenience of modern life.
-Từ khó: extended family (gia đình nhiều thế hệ), chore (việc nhà), keep in touch (giữ liên lạc), bond (sự gắn bó).
-
-**Writing**
-Khung 5 câu: (1) In the past, people used to ... (2) Now, they ... (3) ..., whereas ... (4) Modern life is more ... but ... (5) I think we should keep ...
-Mẫu: In the past, people used to write letters. Now they send messages. Letters took days, whereas messages arrive at once. Modern life is more convenient, but it is less personal. I think we should keep the habit of visiting our grandparents.
-
-## Ví dụ
-**Ví dụ 1.** Em hãy phân biệt cách dùng thì cho câu nói về lối sống.
-Bước 1. Xác định mốc thời gian trong câu là quá khứ hay hiện tại.
-Bước 2. Dùng thì quá khứ đơn với từ như "in the past" và thì hiện tại đơn với từ như "today".
-
-## Dễ nhầm
-- Nhầm lẫn giữa cấu trúc dùng để miêu tả thói quen trong quá khứ là used to với động từ thường ở hiện tại.
-
-## Tóm tắt
-- Unit 6 giúp em khám phá sự thay đổi trong lối sống của người Việt qua các thế hệ.
-- Em cần ghi nhớ từ vựng về gia đình và xã hội, cùng với cách kết hợp thì quá khứ và hiện tại.
-
-CÂU HỎI
-1. Which phrase means gia đình nhiều thế hệ in English?
-A. Extended family
-B. Nuclear family
-C. Single parent
-D. Working class
-2. What tense is mainly used to describe life in the past in this unit?
-A. Present simple
-B. Past simple
-C. Future simple
-D. Present continuous
-3. Where does the primary stress usually fall in the word "generation"?
-A. First syllable
-B. Second syllable
-C. Third syllable
-D. Fourth syllable
-4. Which word is an antonym of "modern"?
-A. Traditional
-B. Current
-C. Recent
-D. New
-5. According to the reading, what did children use to do in the past?
-A. They lived alone in apartments.
-B. They used social media.
-C. They respected elders and helped with chores.
-D. They ate in restaurants every day.
-6. Choose the correct sentence.
-A. In the past, people sent letters, whereas now they send messages.
-B. In the past, people send letters, whereas now they sent messages.
-C. In the past, people used to sending letters.
-D. In the past, people would be shy, whereas now they confident.
-
-### anh-9-2-unit-7 (Tiếng Anh 9: Natural wonders of the world)
-## Mục tiêu
-- Nêu được tên và đặc điểm của một số kì quan thiên nhiên nổi tiếng thế giới và Việt Nam.
-- Dùng được từ vựng về cảnh quan thiên nhiên và cấu trúc so sánh để mô tả, so sánh các kì quan.
-- Hỏi và trả lời được về một kì quan thiên nhiên em muốn tham quan.
-
-## Kiến thức cần nhớ
-Em hãy tưởng tượng mình đang lên kế hoạch cho một chuyến đi ngắm cảnh đẹp. Em cần biết gọi tên cảnh vật và nói cảnh nào đẹp hơn, lớn hơn cảnh nào.
-
-**Từ vựng (8 từ)**
-| Từ | Phiên âm | Nghĩa |
-|---|---|---|
-| wonder | /ˈwʌndə(r)/ | kì quan, điều kì diệu |
-| landscape | /ˈlændskeɪp/ | phong cảnh |
-| waterfall | /ˈwɔːtəfɔːl/ | thác nước |
-| canyon | /ˈkænjən/ | hẻm núi |
-| cave | /keɪv/ | hang động |
-| island | /ˈaɪlənd/ | hòn đảo |
-| breathtaking | /ˈbreθteɪkɪŋ/ | đẹp đến ngỡ ngàng |
-| natural | /ˈnætʃrəl/ | thuộc tự nhiên |
-
-**Ngữ pháp: So sánh nhất**
-- Tính từ ngắn: the + adj + est (the longest, the deepest).
-- Tính từ dài: the most + adj (the most beautiful, the most famous).
-- Bất quy tắc: good → the best, bad → the worst.
-- Ví dụ: Ha Long Bay is one of the most beautiful natural wonders in Vietnam. It has the clearest water in the area.
-
-**Phát âm: Trọng âm của từ ghép**
-- Danh từ ghép thường nhấn trọng âm ở từ thứ nhất: WATERfall, LANDscape, CAVE system.
-- Ví dụ: TRANG An, not trang AN.
-
-**Mẫu câu hỏi đáp**
-- Which natural wonder do you want to visit? – I want to visit Ha Long Bay because it is breathtaking.
-- What is the most famous waterfall in the world? – I think it is Niagara Falls.
-
-**Từ vựng chủ đề mở rộng**
-- **canyon** /ˈkænjən/ (n): hẻm núi
-- **glacier** /ˈɡlæsiə/ (n): sông băng
-- **volcano** /vɒlˈkeɪnəʊ/ (n): núi lửa
-- **coral reef** /ˈkɒrəl riːf/ (n): rạn san hô
-- **rainforest** /ˈreɪnfɒrɪst/ (n): rừng mưa nhiệt đới
-- **peak** /piːk/ (n): đỉnh núi
-- **erupt** /ɪˈrʌpt/ (v): phun trào
-- **spectacular** /spekˈtækjələ/ (adj): ngoạn mục
-- **stunning** /ˈstʌnɪŋ/ (adj): đẹp choáng ngợp
-- **creature** /ˈkriːtʃə/ (n): sinh vật
-
-**Ngữ pháp: one of the + so sánh nhất + danh từ số nhiều**
-- Công thức: one of the + adj-est/most + adj + danh từ số nhiều + động từ số ít (vì chủ ngữ là one).
-- Đúng: Ha Long Bay is one of the most beautiful places in Viet Nam. The Amazon is one of the largest rainforests.
-- Sai: one of the most beautiful place / one of the most beautiful places are... (động từ phải số ít: is).
-- Thêm in/of: the highest mountain in the world; the best of all.
-
-**Conversation** (luyện nói theo cặp)
-A: Which natural wonder would you like to visit?
-B: I'd like to visit a coral reef. It is one of the most colourful places on Earth.
-A: What can you see there?
-B: Fish, turtles and many kinds of coral.
-A: Is it safe to swim there?
-B: Yes, but we must not touch the coral.
-A: Why not?
-B: It is very delicate. We should protect it.
-Tự nói: nói một kì quan thiên nhiên em thích bằng one of the most ...; nói vì sao cần bảo vệ nó.
-
-**Reading**
-Natural wonders show us the power and beauty of our planet. Some of them are among the most spectacular places in the world. A coral reef is one of the most colourful ecosystems, because thousands of sea creatures live in it. A glacier is a huge river of ice that moves very slowly down a valley. A canyon is a deep valley with steep sides, which water has cut for millions of years. Unfortunately, many of these wonders are in danger because of pollution and climate change. Tourists also make the problem worse when they leave rubbish. If we want future generations to enjoy them, we must travel responsibly and protect them.
-Từ khó: ecosystem (hệ sinh thái), steep (dốc), climate change (biến đổi khí hậu), responsibly (một cách có trách nhiệm).
-
-**Writing**
-Khung 5 câu: (1) ... is one of the most ... places in the world. (2) You can see ... there. (3) It is in danger because ... (4) Visitors should ... (5) We must protect it because ...
-Mẫu: Ha Long Bay is one of the most beautiful places in the world. You can see many islands there. It is in danger because of pollution. Visitors should not throw rubbish into the sea. We must protect it because it belongs to everyone.
-
-## Ví dụ
-**Ví dụ 1.** Viết câu so sánh nhất từ gợi ý: Ha Long Bay / beautiful / bay / Vietnam.
-Bước 1. Xác định tính từ dài hay ngắn: beautiful là tính từ dài nên dùng the most.
-Bước 2. Sắp xếp câu: Ha Long Bay is the most beautiful bay in Vietnam.
-
-**Ví dụ 2.** Trả lời câu hỏi: Which wonder do you want to visit?
-Bước 1. Chọn một kì quan em biết, ví dụ Phong Nha Cave.
-Bước 2. Nêu lí do ngắn gọn: I want to visit Phong Nha Cave because it is amazing and natural.
-
-## Dễ nhầm
-- Dùng "most" với tính từ ngắn: sai khi nói "the most long"; đúng là "the longest".
-- Quên "the" trước so sánh nhất: phải là "the most famous", không phải "most famous" khi đứng trước danh từ.
-- Nhầm "island" (hòn đảo) với "islet" (đảo nhỏ): island đọc /ˈaɪlənd/, âm s câm.
-- Nhầm "cave" (hang) với "canyon" (hẻm núi): hai cảnh vật khác nhau.
-
-## Tóm tắt
-- Có 8 từ vựng chính về cảnh quan thiên nhiên.
-- Dùng so sánh nhất với tính từ ngắn và dài để mô tả kì quan.
-- Trọng âm từ ghép thường rơi vào từ đầu.
-- Biết hỏi đáp về kì quan em muốn tham quan và nêu lí do.
-
-CÂU HỎI
-1. Chọn đáp án đúng để điền vào câu: Ha Long Bay is one of the ______ natural wonders in Vietnam.
-A. most beautiful
-B. more beautiful
-C. beautifulest
-D. beautiful more
-2. Từ nào có trọng âm rơi vào âm tiết thứ nhất?
-A. canyon
-B. waterfall
-C. breathtaking
-D. natural
-3. Câu nào đúng ngữ pháp?
-A. This is the longest cave in the world.
-B. This is longest cave in the world.
-C. This is the most long cave in the world.
-D. This is more long cave in the world.
-4. Đáp án nào phù hợp nhất cho câu hỏi: Which natural wonder do you want to visit?
-A. I want to visit because it is far.
-B. Yes, I do.
-C. I want to visit Phong Nha Cave because it is breathtaking.
-D. It is in Vietnam.
-5. According to the reading, why are many natural wonders in danger?
-A. They are too old.
-B. Pollution and climate change harm them.
-C. No one visits them.
-D. They are too small.
-6. Choose the correct sentence.
-A. The Amazon is one of the largest rainforest.
-B. The Amazon is one of the most large rainforests.
-C. The Amazon are one of the largest rainforests.
-D. The Amazon is one of the largest rainforests.
-
-### anh-9-2-unit-8 (Tiếng Anh 9: Tourism)
-## Mục tiêu
-- Nắm được từ vựng về du lịch: tour, guide, sightseeing, package, brochure, itinerary, destination, accommodation.
-- Dùng đúng cấu trúc câu hỏi và câu trả lời về kế hoạch du lịch, biết cách hỏi thông tin chuyến đi.
-- Phân biệt cách phát âm trọng âm từ và ngữ điệu trong câu hỏi du lịch.
-
-## Kiến thức cần nhớ
-Em hãy tưởng tượng em đang lên kế hoạch cho một chuyến đi cùng gia đình. Em cần biết hỏi giá, hỏi lịch trình, hỏi nơi ở. Đó chính là nội dung Unit 8: Tourism.
-
-- **Từ vựng chính:** tour (chuyến đi), guide (hướng dẫn viên), sightseeing (ngắm cảnh), package (gói du lịch), brochure (tờ quảng cáo), itinerary (lịch trình), destination (điểm đến), accommodation (nơi lưu trú).
-- **Ngữ pháp:** Câu hỏi với "How much", "How long", "What time", "Where". Ví dụ: How much does the tour cost? How long does the trip last?
-- **Phát âm:** Trọng âm từ có 3 âm tiết trở lên (ví dụ: acCOMmodation, desTI nation). Ngữ điệu xuống cuối câu hỏi Wh-.
-
-**Từ vựng chủ đề mở rộng**
-- **resort** /rɪˈzɔːt/ (n): khu nghỉ dưỡng
-- **ecotourism** /ˌiːkəʊˈtʊərɪzəm/ (n): du lịch sinh thái
-- **cruise** /kruːz/ (n): chuyến du thuyền
-- **luggage** /ˈlʌɡɪdʒ/ (n): hành lí
-- **passport** /ˈpɑːspɔːt/ (n): hộ chiếu
-- **booking** /ˈbʊkɪŋ/ (n): sự đặt chỗ
-- **guesthouse** /ˈɡesthaʊs/ (n): nhà nghỉ
-- **tourist attraction** /ˈtʊərɪst əˈtrækʃn/ (n): điểm tham quan
-- **depart** /dɪˈpɑːt/ (v): khởi hành
-- **sightsee** /ˈsaɪtsiː/ (v): đi ngắm cảnh
-
-**Ngữ pháp: be going to và hiện tại tiếp diễn nói về kế hoạch**
-- be going to + V gốc: dự định đã có từ trước. Hiện tại tiếp diễn + thời gian tương lai: lịch trình đã sắp xếp (I am flying to Da Nang on Friday).
-- Đúng: We are going to visit Hue next month. They are leaving at 6 a.m. tomorrow. What are you going to do there?
-- Sai: We are going visit Hue. / We going to visit Hue. (thiếu to hoặc thiếu be).
-
-**Conversation** (luyện nói theo cặp)
-A: What are you going to do this summer, Mai?
-B: We are going to travel to Phu Quoc.
-A: How are you getting there?
-B: We are flying. Our flight leaves at 8 a.m. on Saturday.
-A: Where are you going to stay?
-B: We have booked a small guesthouse near the beach.
-A: What are you going to do there?
-B: We are going to swim, try seafood and visit a fishing village.
-Tự nói: nói kế hoạch du lịch của em bằng be going to; hỏi bạn một câu về kế hoạch của bạn.
-
-**Reading**
-Next month, my family is going to visit a national park in the north. We have booked a guesthouse run by a local family, so we will eat local food and learn about their culture. On the first day, we are going to take a boat trip on the lake. On the second day, a guide will take us on a walk through the forest, where we can see rare birds. My father has already bought the tickets, and my mother is packing the luggage. I am going to bring my camera and a notebook. I hope tourists respect nature there, because ecotourism only works when everyone protects the environment.
-Từ khó: national park (vườn quốc gia), rare (hiếm), luggage (hành lí), ecotourism (du lịch sinh thái).
-
-**Writing**
-Khung 5 câu: (1) Next ..., I am going to visit ... (2) We are going to stay in ... (3) First, we are going to ... (4) Then we are going to ... (5) I hope ...
-Mẫu: Next month, I am going to visit Da Lat. We are going to stay in a small hotel. First, we are going to visit a flower garden. Then we are going to try local food. I hope the weather will be cool.
-
-## Ví dụ
-**Ví dụ 1.** Hỏi giá một tour du lịch.
-Bước 1. Xác định câu hỏi: How much does the package tour cost?
-Bước 2. Trả lời: It costs 5 million dong per person.
-Bước 3. Hỏi thêm: What does the price include? It includes meals and accommodation.
-
-**Ví dụ 2.** Hỏi lịch trình.
-Bước 1. Hỏi: How long does the tour last?
-Bước 2. Đáp: It lasts three days and two nights.
-Bước 3. Hỏi tiếp: What time do we start? We start at 6 a.m.
-
-## Dễ nhầm
-- "How much" hỏi giá, "How many" hỏi số lượng đếm được. Không dùng lẫn.
-- "Trip" là chuyến đi ngắn, "journey" là hành trình dài, "travel" là động từ hoặc danh từ chung.
-- Trọng âm: "HOtel" nhấn âm 2, "BROchure" nhấn âm 1, dễ đọc sai.
-
-## Tóm tắt
-- Học 8 từ vựng du lịch và cách dùng trong câu.
-- Luyện câu hỏi Wh- về giá, thời gian, địa điểm.
-- Chú ý trọng âm từ và ngữ điệu câu hỏi.
-
-CÂU HỎI
-1. What does the word "itinerary" mean?
-A. A place to sleep
-B. A detailed plan of a journey
-C. A person who guides tourists
-D. A small advertisement book
-2. Choose the correct question to ask about the price.
-A. How many does the tour cost?
-B. How long does the tour cost?
-C. How much does the tour cost?
-D. How often does the tour cost?
-3. Which word has the stress on the second syllable?
-A. brochure
-B. hotel
-C. tourist
-D. visitor
-4. Complete the sentence: The tour guide will show us the main ____ in the city.
-A. accommodation
-B. sightseeing
-C. destinations
-D. brochures
-5. According to the reading, what is going to happen on the second day?
-A. The family will take a boat trip.
-B. A guide will take them on a walk through the forest.
-C. They will buy tickets.
-D. They will fly home.
-6. Choose the correct sentence.
-A. We are going visit Hue next month.
-B. We going to visit Hue next month.
-C. We are going to visiting Hue next month.
-D. We are going to visit Hue next month.
-
-### anh-9-2-unit-9 (Tiếng Anh 9: World englishes)
-## Mục tiêu
-- Nhận biết khái niệm World Englishes và các biến thể tiếng Anh trên thế giới.
-- Phân biệt sự khác nhau về từ vựng, phát âm giữa các biến thể tiếng Anh.
-- Sử dụng đúng từ vựng và cấu trúc của Unit 9 để nói về tiếng Anh toàn cầu.
-
-## Kiến thức cần nhớ
-Tiếng Anh ngày nay được dùng ở nhiều nơi trên thế giới, mỗi nơi có cách nói riêng. Em hãy tìm hiểu vì sao tiếng Anh có nhiều biến thể và chúng khác nhau thế nào.
-
-**Từ vựng**
-| Từ | Phiên âm | Nghĩa |
-|---|---|---|
-| accent | /ˈæksent/ | giọng điệu |
-| dialect | /ˈdaɪəlekt/ | phương ngữ |
-| native speaker | /ˈneɪtɪv ˈspiːkə/ | người bản ngữ |
-| fluent | /ˈfluːənt/ | trôi chảy |
-| vocabulary | /vəˈkæbjələri/ | từ vựng |
-| pronunciation | /prəˌnʌnsiˈeɪʃn/ | cách phát âm |
-| communicate | /kəˈmjuːnɪkeɪt/ | giao tiếp |
-| variety | /vəˈraɪəti/ | sự đa dạng, biến thể |
-
-**Ngữ pháp**
-- Câu bị động (passive voice): S + be + V3/ed. Ví dụ: English is spoken in many countries.
-- Câu điều kiện loại 1: If + S + V(s/es), S + will + V. Ví dụ: If you practise, you will speak fluently.
-
-**Phát âm**
-- Trọng âm từ: nhấn đúng âm tiết trong các từ dài như pronunciation, communicate.
-
-**Từ vựng chủ đề mở rộng**
-- **native language** /ˈneɪtɪv ˈlæŋɡwɪdʒ/ (n): tiếng mẹ đẻ
-- **second language** /ˈsekənd ˈlæŋɡwɪdʒ/ (n): ngôn ngữ thứ hai
-- **official language** /əˈfɪʃl ˈlæŋɡwɪdʒ/ (n): ngôn ngữ chính thức
-- **slang** /slæŋ/ (n): tiếng lóng
-- **spelling** /ˈspelɪŋ/ (n): cách viết chữ
-- **expression** /ɪkˈspreʃn/ (n): cách diễn đạt
-- **borrow** /ˈbɒrəʊ/ (v): vay mượn
-- **spread** /spred/ (v): lan rộng
-- **global** /ˈɡləʊbl/ (adj): toàn cầu
-- **mutual** /ˈmjuːtʃuəl/ (adj): chung, lẫn nhau
-
-**Ngữ pháp: so ... that và such ... that**
-- so + tính từ/trạng từ + that + mệnh đề (kết quả). such + (a/an) + tính từ + danh từ + that + mệnh đề.
-- Đúng: His accent is so strong that I can't understand him. It was such a long text that she needed an hour.
-- Sai: such strong that / so a long text that. (such đi với danh từ, so đi với tính từ).
-
-**Conversation** (luyện nói theo cặp)
-A: Do you find English hard to understand?
-B: Sometimes. Some people speak so fast that I can't follow.
-A: Have you heard different accents?
-B: Yes. The accent of my online teacher is so clear that it's easy.
-A: What about vocabulary?
-B: It's such a big difference. A "lift" in one country is an "elevator" in another.
-A: Interesting! English is changing all the time.
-B: Yes. I enjoy learning about these varieties.
-Tự nói: nói một lí do khiến em thấy tiếng Anh khó hoặc dễ bằng so ... that; nói một điểm khác nhau giữa hai cách nói tiếng Anh.
-
-**Reading**
-English is spoken by millions of people, but they do not all speak it in the same way. There are varieties such as British English, American English and Indian English. They differ in accent, vocabulary and spelling. For example, some people write colour, while others write color. The accent of some speakers is so strong that learners find it hard to understand. However, the differences are not so great that people cannot communicate. English has also borrowed words from many languages, and new words spread quickly through the internet. I think we should accept all these varieties and focus on speaking clearly with confidence.
-Từ khó: variety (biến thể), accent (giọng), borrow (vay mượn), confidence (sự tự tin).
-
-**Writing**
-Khung 5 câu: (1) English has many varieties, such as ... (2) They differ in ... (3) ... is so ... that ... (4) It is such a ... that ... (5) I think learners should ...
-Mẫu: English has many varieties, such as British and American English. They differ in accent and spelling. Some accents are so fast that learners can't follow. It is such a rich language that we never stop learning. I think learners should listen to many speakers.
-
-## Ví dụ
-**Ví dụ 1.** Chuyển câu chủ động sang bị động.
-Bước 1. Xác định tân ngữ của câu chủ động.
-Bước 2. Đưa tân ngữ lên làm chủ ngữ.
-Bước 3. Chia be theo thì và thêm V3/ed.
-Câu: People speak English everywhere. → English is spoken everywhere.
-
-## Dễ nhầm
-- Nhầm giữa accent (giọng điệu) và dialect (phương ngữ).
-- Nhầm vị trí be trong câu bị động ở các thì khác nhau.
-- Nhầm câu điều kiện loại 1 với loại 2.
-
-## Tóm tắt
-- World Englishes chỉ các biến thể tiếng Anh trên toàn cầu.
-- Các biến thể khác nhau về từ vựng, phát âm, giọng điệu.
-- Dùng câu bị động và câu điều kiện loại 1 để nói về tiếng Anh.
-
-CÂU HỎI
-1. What does "World Englishes" mean?
-A. English spoken only in England
-B. The many varieties of English around the world
-C. English used only in schools
-D. A new language from Asia
-2. Which word means "phương ngữ"?
-A. accent
-B. vocabulary
-C. dialect
-D. fluency
-3. Choose the correct passive sentence.
-A. English is speak in many countries.
-B. English is spoken in many countries.
-C. English spoken is in many countries.
-D. English are spoken in many countries.
-4. If you practise every day, you ______ more fluent.
-A. become
-B. became
-C. will become
-D. would become
-5. According to the reading, how do varieties of English differ?
-A. They have different alphabets.
-B. They differ in accent, vocabulary and spelling.
-C. They are all the same.
-D. They do not use verbs.
-6. Choose the correct sentence.
-A. It was so a difficult test that I failed.
-B. It was such difficult that I failed the test.
-C. It was such a difficult test that I failed.
-D. It was so difficult test that I failed.
-
-### anh-9-2-unit-10 (Tiếng Anh 9: Planet earth)
-## Mục tiêu
-- Nắm vững từ vựng và cấu trúc ngữ pháp về chủ đề Trái Đất.
-- Sử dụng thành thạo câu điều kiện loại một và loại hai trong giao tiếp.
-
-## Kiến thức cần nhớ
-Hôm nay em sẽ học cách nói về các vấn đề môi trường và bảo vệ hành tinh xanh của chúng ta.
-- Từ vựng: Các từ chỉ thiên nhiên, môi trường và hành tinh.
-- Bảng từ vựng:
-1. planet /ˈplænɪt/ hành tinh
-2. environment /ɪnˈvaɪrənmənt/ môi trường
-3. pollution /pəˈluːʃn/ sự ô nhiễm
-4. forest /ˈfɒrɪst/ rừng
-5. ocean /ˈəʊʃn/ đại dương
-6. climate /ˈklaɪmət/ khí hậu
-7. energy /ˈenədʒi/ năng lượng
-8. protect /prəˈtekt/ bảo vệ
-- Ngữ pháp: Ôn tập và mở rộng về câu điều kiện loại một diễn tả sự việc có thể xảy ra và loại hai diễn tả sự việc không có thực ở hiện tại.
-- Phát âm: Luyện tập trọng âm của từ có ba âm tiết.
-
-**Từ vựng chủ đề mở rộng**
-- **biodiversity** /ˌbaɪəʊdaɪˈvɜːsəti/ (n): đa dạng sinh học
-- **sustainable** /səˈsteɪnəbl/ (adj): bền vững
-- **ozone layer** /ˈəʊzəʊn ˈleɪə/ (n): tầng ô-dôn
-- **extinct** /ɪkˈstɪŋkt/ (adj): tuyệt chủng
-- **drought** /draʊt/ (n): hạn hán
-- **flood** /flʌd/ (n): lũ lụt
-- **ecosystem** /ˈiːkəʊsɪstəm/ (n): hệ sinh thái
-- **fossil fuel** /ˈfɒsl ˈfjuːəl/ (n): nhiên liệu hóa thạch
-- **renewable** /rɪˈnjuːəbl/ (adj): tái tạo được
-- **emission** /ɪˈmɪʃn/ (n): khí thải
-
-**Ngữ pháp: wish + quá khứ đơn (điều ước ở hiện tại)**
-- Công thức: S + wish + S + V2 (be dùng were cho mọi ngôi). Diễn tả mong ước trái với thực tế hiện tại.
-- Đúng: I wish people used less plastic. I wish I were a scientist. I wish there weren't so much pollution.
-- Sai: I wish people will use less plastic. / I wish I was a scientist (trang trọng nên dùng were).
-- Đối chiếu: If people used less plastic, the oceans would be cleaner.
-
-**Conversation** (luyện nói theo cặp)
-A: What do you wish for our planet, Linh?
-B: I wish people used less plastic.
-A: Me too. I wish there weren't so many cars in my city.
-B: What would happen if there were fewer cars?
-A: The air would be cleaner, and we would be healthier.
-B: I wish everybody planted more trees.
-A: If we did that, the Earth would be greener.
-B: Let's start with our school garden.
-Tự nói: nói hai điều em ước về Trái Đất bằng I wish ...; nói điều gì sẽ xảy ra nếu điều ước đó thành thật.
-
-**Reading**
-Our planet faces serious problems such as climate change, pollution and the loss of species. Burning fossil fuels releases emissions that warm the Earth, and warming brings more droughts and floods. Many animals have become extinct because their habitats disappeared. I often think, "I wish people cared more about nature." If every person saved energy, recycled waste and used renewable sources, the situation would be much better. Our school has started a small project to protect biodiversity. We are planting native trees and building a pond for frogs and insects. It is only a small step, but it shows that young people can make a difference.
-Từ khó: emission (khí thải), extinct (tuyệt chủng), native (bản địa), make a difference (tạo ra sự khác biệt).
-
-**Writing**
-Khung 5 câu: (1) I wish people ... (2) I wish there were ... (3) If people ..., the Earth would ... (4) At school, we ... (5) Small actions can ...
-Mẫu: I wish people used less plastic. I wish there were more green parks in my city. If people planted more trees, the air would be cleaner. At school, we recycle paper. Small actions can protect our planet.
-
-## Ví dụ
-**Ví dụ 1.** If we plant more trees, the air will be cleaner.
-Bước 1. Xác định đây là câu điều kiện loại một vì mệnh đề if chia ở thì hiện tại đơn.
-Bước 2. Dùng thì tương lai đơn ở mệnh đề chính để chỉ kết quả có thể đạt được.
-
-## Dễ nhầm
-- Nhầm lẫn giữa cấu trúc câu điều kiện loại một và loại hai khi chia động từ.
-
-## Tóm tắt
-- Nắm chắc từ vựng về môi trường.
-- Phân biệt rõ cách dùng của câu điều kiện loại một và loại hai.
-
-CÂU HỎI
-1. What does the word environment mean in Vietnamese?
-A. Môi trường.
-B. Đại dương.
-C. Năng lượng.
-D. Khí hậu.
-2. Which sentence is a first conditional sentence?
-A. If I were you, I would save energy.
-B. If she studies hard, she will pass the test.
-C. If they went early, they caught the bus.
-D. If water boils, it turns into steam.
-3. How do you pronounce the word forest?
-A. /ˈfɒrɪst/
-B. /ˈplænɪt/
-C. /ˈəʊʃn/
-D. /ˈklaɪmət/
-4. Choose the correct form to complete: If we recycle more, we _____ waste.
-A. reducing
-B. reduced
-C. will reduce
-D. would reduce
-5. According to the reading, what is the school doing to protect biodiversity?
-A. Selling plastic bags.
-B. Planting native trees and building a pond.
-C. Closing the garden.
-D. Burning waste.
-6. Choose the correct sentence.
-A. I wish people will use less plastic.
-B. I wish people use less plastic.
-C. I wish people used less plastic.
-D. I wish people using less plastic.
-
-### anh-9-2-unit-11 (Tiếng Anh 9: Electronic devices)
-## Mục tiêu
-- Nắm vững từ vựng và cấu trúc ngữ pháp về các thiết bị điện tử trong cuộc sống hằng ngày.
-- Biết cách sử dụng câu bị động trong tiếng Anh và phân biệt các âm tiết trọng âm trong từ.
-
-## Kiến thức cần nhớ
-Khi em muốn nói về các thiết bị máy móc quanh mình, em cần nhớ chủ đề Unit 11 giúp chúng ta gọi tên chúng bằng tiếng Anh và nói về công dụng. Dưới đây là tám từ vựng quan trọng em cần ghi nhớ.
-- smartphone /ˈsmɑːtɡfəʊn/: điện thoại thông minh
-- laptop /ˈlæptɒp/: máy tính xách tay
-- printer /ˈprɪntə(r)/: máy in
-- tablet /ˈtæblət/: máy tính bảng
-- screen /skriːn/: màn hình
-- battery /ˈbætəri/: pin
-- charge /tʃɑːdʒ/: sạc pin
-- connect /kəˈnekt/: kết nối
-Về ngữ pháp, em ôn tập câu bị động (Passive voice) với các thì cơ bản. Khi chuyển từ câu chủ động sang bị động, tân ngữ lên làm chủ ngữ mới, động từ chính đổi thành dạng quá khứ phân thế đi kèm trợ động từ to be. Về phát âm, chúng ta học cách nhấn trọng âm vào từ có hai âm tiết với quy tắc danh từ, tính từ thường nhấn âm đầu, còn động từ thường nhấn âm sau.
-
-**Từ vựng chủ đề mở rộng**
-- **touchscreen** /ˈtʌtʃskriːn/ (n): màn hình cảm ứng
-- **headphones** /ˈhedfəʊnz/ (n): tai nghe
-- **storage** /ˈstɔːrɪdʒ/ (n): bộ nhớ, dung lượng lưu trữ
-- **download** /ˌdaʊnˈləʊd/ (v): tải xuống
-- **upload** /ˌʌpˈləʊd/ (v): tải lên
-- **app** /æp/ (n): ứng dụng
-- **sensor** /ˈsensə/ (n): cảm biến
-- **wearable** /ˈweərəbl/ (adj): có thể đeo
-- **update** /ˌʌpˈdeɪt/ (v): cập nhật
-- **gadget** /ˈɡædʒɪt/ (n): thiết bị nhỏ tiện lợi
-
-**Ngữ pháp: be used for + V-ing và bị động với can/must**
-- be used for + V-ing / be used to + V: dùng để làm gì. Bị động với modal: modal + be + V3.
-- Đúng: A laptop is used for working and studying. Phones can be charged in the classroom. Files must be saved before you close the computer.
-- Sai: Phones can charged. / Phones can be charge. (thiếu be hoặc sai dạng V3).
-- Phân biệt: be used to + V-ing (đã quen) khác be used to + V (được dùng để).
-
-**Conversation** (luyện nói theo cặp)
-A: What is a smartwatch used for?
-B: It is used for checking the time, counting steps and receiving messages.
-A: Can it be used to make phone calls?
-B: Yes, some models can. But it must be charged every day.
-A: How is your phone different?
-B: Mine has a bigger screen. It can be used for watching films.
-A: Are apps free?
-B: Some can be downloaded for free, but others must be paid for.
-Tự nói: nói một thiết bị em dùng và nó được dùng để làm gì; nói một quy tắc dùng thiết bị bằng must be ...
-
-**Reading**
-Electronic devices have become an important part of our lives. A smartphone is used for communicating, studying and taking photos. A laptop can be used for writing homework and watching educational videos. Wearable devices such as smartwatches are used for counting steps and checking health. However, devices must be used carefully. Too much screen time can cause tired eyes and poor sleep. Batteries should be charged properly, and old devices must be recycled instead of being thrown away. In my family, we have a rule that phones must be put away during meals. This helps us to talk to one another and enjoy being together.
-Từ khó: wearable (đeo được), educational (có tính giáo dục), screen time (thời gian dùng màn hình), recycle (tái chế).
-
-**Writing**
-Khung 5 câu: (1) ... is used for ...-ing. (2) It can be used to ... (3) It must be ... (4) Too much ... can cause ... (5) In my family, ... must be ...
-Mẫu: A laptop is used for studying and writing. It can be used to watch videos. It must be charged regularly. Too much screen time can cause tired eyes. In my family, phones must be put away at dinner.
-
-## Ví dụ
-**Ví dụ 1.** Em hãy chuyển câu sau sang câu bị động: People use smartphones every day.
-Bước 1. Xác định tân ngữ là smartphones và đưa lên làm chủ ngữ.
-Bước 2. Xác định thì hiện tại đơn, chia động từ to be là are và động từ chính dạng phân từ hai là used.
-Bước 3. Viết hoàn chỉnh: Smartphones are used every day.
-
-## Dễ nhầm
-- Nhầm lẫn giữa vị trí trọng âm của danh từ và động từ có cùng cách viết. Ví dụ từ record là danh từ thì nhấn âm đầu, nhưng là động từ thì nhấn âm sau.
-
-## Tóm tắt
-- Học từ vựng về các thiết bị điện tử quen thuộc.
-- Nắm chắc cấu trúc câu bị động và quy tắc nhấn trọng âm hai âm tiết.
-
-CÂU HỎI
-1. Which word means a small computer that you can carry easily?
-A. Printer
-B. Tablet
-C. Screen
-D. Battery
-2. Choose the correct passive sentence for: "He buys a new laptop."
-A. A new laptop is bought by him.
-B. A new laptop was bought by him.
-C. A new laptop will be bought by him.
-D. A new laptop has been bought by him.
-3. Which of the following words has the stress on the first syllable?
-A. Correct
-B. Connect
-C. Record (noun)
-D. Prepare
-4. What is the correct passive form of: "They will repair the printer"?
-A. The printer is repaired.
-B. The printer was repaired.
-C. The printer will be repaired.
-D. The printer is being repaired.
-5. According to the reading, what rule does the writer's family have?
-A. Phones must be put away during meals.
-B. Laptops must not be used.
-C. Smartwatches must be recycled.
-D. Videos must be watched at dinner.
-6. Choose the correct sentence.
-A. Phones can charged in the classroom.
-B. Phones can be charge in the classroom.
-C. Phones can be charged in the classroom.
-D. Phones can being charged in the classroom.
-
-### anh-9-2-unit-12 (Tiếng Anh 9: Career choices)
-## Mục tiêu
-- Nắm được các từ vựng và cấu trúc ngữ pháp liên quan đến chủ đề lựa chọn nghề nghiệp.
-- Biết cách sử dụng từ chỉ định lượng và ôn tập các thì trong tiếng Anh để giao tiếp cơ bản.
-
-## Kiến thức cần nhớ
-Khi em đứng trước ngưỡng cửa chọn nghề tương lai, việc hiểu rõ các ngành nghề và yêu cầu công việc là rất quan trọng. Bài học này giúp em gọi tên các công việc quen thuộc và bày tỏ định hướng bản thân.
-- Từ vựng: Các từ chỉ nghề nghiệp, kỹ năng làm việc và phẩm chất cá nhân.
-- Ngữ pháp: Ôn tập các thì cơ bản và cấu trúc câu mô tả dự định nghề nghiệp trong tương lai.
-- Phát âm: Luyện tập trọng âm của từ có nhiều âm tiết khi nói về công việc.
-
-**Từ vựng chủ đề mở rộng**
-- **career** /kəˈrɪə/ (n): sự nghiệp
-- **qualification** /ˌkwɒlɪfɪˈkeɪʃn/ (n): bằng cấp, trình độ
-- **requirement** /rɪˈkwaɪəmənt/ (n): yêu cầu
-- **apply for** /əˈplaɪ fɔː/ (v phr): xin, nộp đơn vào
-- **salary** /ˈsæləri/ (n): tiền lương
-- **engineer** /ˌendʒɪˈnɪə/ (n): kĩ sư
-- **architect** /ˈɑːkɪtekt/ (n): kiến trúc sư
-- **vocational school** /vəʊˈkeɪʃənl skuːl/ (n): trường dạy nghề
-- **passion** /ˈpæʃn/ (n): niềm đam mê
-- **profession** /prəˈfeʃn/ (n): nghề nghiệp
-
-**Ngữ pháp: mệnh đề chỉ mục đích với to, in order to, so as to**
-- to / in order to / so as to + V gốc: để làm gì. Phủ định: in order not to / so as not to + V.
-- Đúng: She studies hard to become a doctor. He works part-time in order to save money. They left early so as not to be late.
-- Sai: She studies hard for to become a doctor. / He works for save money. (for + V-ing không dùng để chỉ mục đích).
-
-**Conversation** (luyện nói theo cặp)
-A: What career would you like to choose, Khoa?
-B: I'd like to be an engineer.
-A: Why do you want that job?
-B: I enjoy solving problems, and I want to build useful things.
-A: What do you need to do to become an engineer?
-B: I have to study maths and physics hard in order to pass the entrance exam.
-A: Have you thought about a back-up plan?
-B: Yes. I might go to a vocational school if I fail.
-Tự nói: nói nghề em muốn làm và em cần làm gì để đạt được (dùng to hoặc in order to); nói lí do em chọn nghề đó.
-
-**Reading**
-Choosing a career is one of the biggest decisions in a young person's life. Before deciding, students should ask themselves what they love, what they are good at and what the job market needs. Some professions, such as engineer or architect, require a university degree. Others can be learnt at a vocational school in two or three years. It is important to gain experience, so many teenagers join clubs or do volunteer work. In order to make a good choice, they should talk to teachers, parents and people who do the job. A high salary is useful, but real satisfaction comes from a job which matches our interests and values.
-Từ khó: vocational school (trường nghề), degree (bằng đại học), job market (thị trường lao động), satisfaction (sự hài lòng).
-
-**Writing**
-Khung 5 câu: (1) I would like to be a/an ... (2) I want this job because ... (3) To become ..., I must ... (4) In order to ..., I will ... (5) I think a good job should ...
-Mẫu: I would like to be a teacher. I want this job because I enjoy helping children. To become a teacher, I must study at a university. In order to speak well, I will practise every day. I think a good job should make us happy.
-
-## Ví dụ
-**Ví dụ 1.** Em muốn nói về dự định trở thành một giáo viên trong tương lai bằng tiếng Anh.
-Bước 1. Xác định từ vựng chỉ nghề nghiệp là teacher.
-Bước 2. Dùng thì tương lai đơn để diễn tả dự định.
-Bước 3. Viết câu hoàn chỉnh: I will be a teacher in the future.
-
-## Dễ nhầm
-- Nhầm lẫn giữa danh từ chỉ người làm nghề và tên gọi của ngành nghề đó trong câu.
-
-## Tóm tắt
-- Học từ vựng về các nghề nghiệp phổ biến và kỹ năng.
-- Luyện tập cấu trúc câu diễn tả dự định nghề nghiệp tương lai.
-
-CÂU HỎI
-1. Từ nào sau đây chỉ một nghề nghiệp liên quan đến việc chữa bệnh cho bệnh nhân?
-A. Doctor
-B. Teacher
-C. Engineer
-D. Architect
-2. Cấu trúc nào dùng để nói về dự định làm nghề gì trong tương lai?
-A. I want to be a...
-B. I am cooking now.
-C. She went to school.
-D. They played football.
-3. Từ nào có nghĩa là kỹ sư trong tiếng Anh?
-A. Pilot
-B. Farmer
-C. Engineer
-D. Singer
-4. Chọn câu viết đúng ngữ pháp khi nói về ước mơ nghề nghiệp.
-A. He want to be a pilot.
-B. She wants to be a nurse.
-C. They wants to be singers.
-D. I wanting to be a doctor.
-5. According to the reading, where can some professions be learnt?
-A. Only at a factory.
-B. At a vocational school in two or three years.
-C. At home without a teacher.
-D. Only abroad.
-6. Choose the correct sentence.
-A. He studies hard for to become a doctor.
-B. He studies hard for become a doctor.
-C. He studies hard to become a doctor.
-D. He studies hard to becoming a doctor.
+A. She suggested to go by bus.
+B. She suggested go by bus.
+C. She suggested going by bus.
+D. She suggested goes by bus.
+5. Which sentence is correct?
+A. I enjoy to swim.
+B. I decided studying abroad.
+C. I enjoy swim.
+D. I decided to study abroad.
+6. Report the sentence: "I will call you tomorrow," he said.
+A. He said he would call me the next day.
+B. He said he will call me tomorrow.
+C. He said he called you the next day.
+D. He said I would call him tomorrow.
+7. Choose the correct sentence.
+A. Although it was cold, but we went out.
+B. Although it was cold, we went out.
+C. Because it was cold, but we went out.
+D. It was cold although, we went out.
+8. Which sentence is punctuated correctly?
+A. My brother who lives in Hue is a doctor, that works at a hospital.
+B. My brother, that lives in Hue, is a doctor.
+C. My brother, who lives in Hue, is a doctor.
+D. My brother who, lives in Hue is a doctor.

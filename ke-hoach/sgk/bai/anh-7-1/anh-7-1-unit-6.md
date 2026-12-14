@@ -51,6 +51,15 @@ Hôm nay lớp em có chuyến thăm một ngôi trường mới. Em sẽ học 
 - **notice board** /ˈnəʊtɪs bɔːd/ (n): bảng thông báo
 - **welcome** /ˈwelkəm/ (v): chào đón
 
+**Chủ đề giáo dục: môn học, thời khoá biểu, kì thi**
+- **subject** /ˈsʌbdʒɪkt/ (n): môn học
+- **timetable** /ˈtaɪmteɪbl/ (n): thời khoá biểu
+- **exam** /ɪɡˈzæm/ (n): kì thi
+- **mark** /mɑːk/ (n): điểm số
+- **lower secondary school** /ˌləʊə ˈsekəndri skuːl/ (n): trường trung học cơ sở
+- **take an exam**: dự thi; **pass**: thi đỗ; **fail**: thi trượt
+- Hỏi và đáp: What subjects do you have on Monday? – I have maths, English and history. / How many lessons do you have a day? – We have five. / When do you take the exam? – At the end of the term.
+
 **Ngữ pháp: hiện tại tiếp diễn và hiện tại đơn**
 - Hiện tại tiếp diễn (am/is/are + V-ing): việc đang xảy ra lúc nói, dấu hiệu now, at the moment, Look! Hiện tại đơn: thói quen, sự thật, dấu hiệu every day, usually.
 - Đúng: The visitors are looking at the science lab now. The students have lunch at 11 a.m. every day.

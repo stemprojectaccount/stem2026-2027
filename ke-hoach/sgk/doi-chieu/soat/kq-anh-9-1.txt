@@ -1,12 +1,4 @@
-anh-9-1-unit-1 | BCDACD |
-anh-9-1-unit-2 | DACBAB |
-anh-9-1-unit-3 | CADBBD |
-anh-9-1-unit-4 | CBBBDC |
-anh-9-1-unit-5 | BCCBAC |
-anh-9-1-unit-6 | ABCACA |
-anh-9-2-unit-7 | AXACBD | Câu 2 cả bốn từ canyon, waterfall, breathtaking, natural đều nhấn âm tiết thứ nhất nên ghi X (bài không có lỗi kiến thức trong phần nội dung)
-anh-9-2-unit-8 | BCBCBD | Phần phát âm "acCOMmodation, desTInation" sai trọng âm → accomMOdation/accommoDAtion nhấn "-da-" (/əˌkɒməˈdeɪʃn/), destiNAtion nhấn "-na-" (/ˌdestɪˈneɪʃn/); mục Dễ nhầm "HOtel nhấn âm 2" tự mâu thuẫn (viết hoa HO là âm 1) → hoTEL
-anh-9-2-unit-9 | BCBXBC | Câu 4 có hai đáp án đúng ("become" là câu điều kiện loại 0 vẫn đúng, "will become" là loại 1) nên ghi X
-anh-9-2-unit-10 | ABACBC |
-anh-9-2-unit-11 | BACCAC | Phiên âm smartphone "/ˈsmɑːtɡfəʊn/" thừa ký tự ɡ → /ˈsmɑːtfəʊn/
-anh-9-2-unit-12 | AACBBC |
+anh-9-1-review-1 | DABCACBC |
+anh-9-1-review-2 | BCDCADBA | "Our TEACHer ASKED us to PREsent our PROject": present (động từ) /prɪˈzent/ nhấn âm sau → preSENT; "The STUdents HAVE been LEARNing...": have là trợ động từ đọc nhẹ → bỏ nhấn HAVE (STUdents have been LEARNing ENGlish for TEN YEARS)
+anh-9-2-review-3 | BDBCDABD |
+anh-9-2-review-4 | BCACDABC |

@@ -1,7 +1,4 @@
-anh-8-1-unit-1 | CBDAAB |
-anh-8-1-unit-2 | DBACCD |
-anh-8-2-unit-7 | BDACBC |
-anh-8-2-unit-8 | CADBDB |
-anh-8-2-unit-10 | ACBDAC |
-anh-8-2-unit-11 | CADBBA |
-anh-8-2-unit-12 | BDACDB |
+anh-8-1-review-1 | CBCADABD |
+anh-8-1-review-2 | BCBDBDAA | "TIM can PLAY the GUiTAR" viết hoa GU: guitar /ɡɪˈtɑː/ nhấn âm sau → guiTAR (còn 3 nhịp TIM, PLAY, TAR)
+anh-8-2-review-3 | AABDBDCB |
+anh-8-2-review-4 | BXDDABCC | (không phải lỗi nội dung) câu 2: "but" và "although" đều đúng (I wanted to join the club, although I had no free time) → X

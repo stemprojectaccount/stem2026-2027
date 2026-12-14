@@ -1,6 +1,7 @@
 ---
 id: khtn-8-2-lesson-32
 title: Dinh dưỡng và tiêu hoá ở người
+checked: yes
 nguon: gemini
 timanh: human digestive system; healthy food plate
 images:
@@ -44,6 +45,7 @@ Em hãy nhớ lại cảm giác đói bụng sau giờ thể dục, lúc đó c�
 - Nguyên nhân ngộ độc: vi sinh vật (vi khuẩn như Salmonella), hoá chất (dư lượng thuốc bảo vệ thực vật, chất cấm), độc tố tự nhiên (nấm độc, cá nóc, khoai tây mọc mầm). Thực phẩm dễ mất an toàn: thịt cá sống để ngoài lâu, thức ăn thừa, đồ hộp phồng, rau không rõ nguồn gốc.
 - Bảo quản, chế biến: rửa tay, tách thực phẩm sống và chín, nấu chín kĩ, bảo quản lạnh đúng cách, dùng nước sạch. Thực phẩm mất an toàn gây ngộ độc, tiêu chảy, thương hàn, giun sán. Khi nghi ngộ độc (đau bụng, nôn, tiêu chảy) cần ngừng ăn, báo người lớn và đến cơ sở y tế.
 - Đọc nhãn: tên sản phẩm, thành phần (xếp từ nhiều đến ít), giá trị dinh dưỡng, phụ gia, ngày sản xuất và hạn dùng, hướng dẫn bảo quản, nơi sản xuất. Chọn sản phẩm bao bì nguyên vẹn, còn hạn.
+- Thực hành đọc một nhãn mẫu (số liệu minh hoạ): hộp sữa 180 ml ghi "năng lượng 70 kcal/100 ml; đường 8 g/100 ml; hạn dùng 20/6; bảo quản nơi khô mát". Uống cả hộp, em nhận $70 \times 1,8 = 126$ kcal và $8 \times 1,8 = 14,4$ g đường. Sau ngày 20/6 thì không dùng nữa. Muốn bớt đường, em so hai nhãn theo cùng 100 ml rồi chọn loại ít đường hơn.
 
 **Dự án điều tra vệ sinh an toàn thực phẩm**
 - Các bước: xác định mục tiêu; lập phiếu hỏi (ví dụ thói quen rửa tay, ăn quà vặt, số lần bị tiêu chảy); chọn mẫu (một lớp hoặc khối); thu thập; xử lí số liệu (đếm, tính phần trăm, lập bảng, biểu đồ); báo cáo và đề xuất biện pháp.
