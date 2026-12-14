@@ -38,7 +38,7 @@ anh-9-1-unit-2 | City life | MONG 4 câu hỏi
 anh-9-1-unit-3 | Healthy living for teens | MONG 4 câu hỏi
 anh-9-1-unit-4 | Remembering the past | MONG 4 câu hỏi
 anh-9-1-unit-5 | Our experiences | MONG 4 câu hỏi
-anh-9-1-unit-6 | Vietnamese lifestyle: Then and now | MONG 1516 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
+anh-9-1-unit-6 | Vietnamese lifestyle: Then and now | MONG dưới 2 ví dụ đánh số
 anh-9-2-unit-7 | Natural wonders of the world | MONG 4 câu hỏi
 anh-9-2-unit-8 | Tourism | MONG 1777 kí tự; MONG 4 câu hỏi
 anh-9-2-unit-9 | World englishes | MONG 1743 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
@@ -109,28 +109,17 @@ khtn-6-2-lesson-52 | Chuyển động nhìn thấy của Mặt Trời. Thiên th
 khtn-6-2-lesson-53 | Mặt Trăng | MONG 4 câu hỏi
 khtn-6-2-lesson-54 | Hệ Mặt Trời | MONG 4 câu hỏi
 khtn-6-2-lesson-55 | Ngân Hà | MONG 4 câu hỏi
-khtn-7-1-lesson-1 | Phương pháp và kĩ năng học tập môn Khoa học tự nhiên | MONG 4 câu hỏi
 khtn-7-1-lesson-2 | Nguyên tử | MONG 4 câu hỏi
-khtn-7-1-lesson-3 | Nguyên tố hoá học | MONG 4 câu hỏi
 khtn-7-1-lesson-4 | Sơ lược về bảng tuần hoàn các nguyên tố hoá học | MONG 4 câu hỏi
 khtn-7-1-lesson-5 | Phân tử – Đơn chất – Hợp chất | MONG 4 câu hỏi
-khtn-7-1-lesson-6 | Giới thiệu về liên kết hoá học | MONG 4 câu hỏi
-khtn-7-1-lesson-7 | Hoá trị và công thức hoá học | MONG 4 câu hỏi
 khtn-7-1-lesson-8 | Tốc độ chuyển động | MONG 4 câu hỏi
 khtn-7-1-lesson-9 | Đo tốc độ | MONG 4 câu hỏi
-khtn-7-1-lesson-10 | Đồ thị quãng đường – thời gian | MONG 4 câu hỏi
 khtn-7-1-lesson-11 | Thảo luận về ảnh hưởng của tốc độ trong an toàn giao thông | MONG 4 câu hỏi
-khtn-7-1-lesson-12 | Sóng âm | MONG 4 câu hỏi
-khtn-7-1-lesson-13 | Độ to và độ cao của âm | MONG 4 câu hỏi
 khtn-7-1-lesson-14 | Phản xạ âm, chống ô nhiễm tiếng ồn | MONG 4 câu hỏi
-khtn-7-1-lesson-15 | Năng lượng ánh sáng. Tia sáng, vùng tối | MONG 4 câu hỏi
-khtn-7-1-lesson-16 | Sự phản xạ ánh sáng | MONG 4 câu hỏi
 khtn-7-1-lesson-17 | Ảnh của vật qua gương phẳng | MONG 4 câu hỏi
 khtn-7-1-lesson-18 | Nam châm | MONG 4 câu hỏi
-khtn-7-1-lesson-19 | Từ trường | MONG 4 câu hỏi
 khtn-7-1-lesson-20 | Chế tạo nam châm điện đơn giản | MONG 4 câu hỏi
 khtn-7-1-lesson-21 | Khái quát về trao đổi chất và chuyển hoá năng lượng | MONG 4 câu hỏi
-khtn-7-2-lesson-22 | Quang hợp ở thực vật | MONG 4 câu hỏi
 khtn-7-2-lesson-23 | Một số yếu tố ảnh hưởng đến quang hợp | MONG 4 câu hỏi
 khtn-7-2-lesson-24 | Thực hành: Chứng minh quang hợp ở cây xanh | MONG 4 câu hỏi
 khtn-7-2-lesson-25 | Hô hấp tế bào | MONG 4 câu hỏi
@@ -139,18 +128,10 @@ khtn-7-2-lesson-27 | Thực hành: Hô hấp ở thực vật | MONG 4 câu hỏ
 khtn-7-2-lesson-28 | Trao đổi khí ở sinh vật | MONG 4 câu hỏi
 khtn-7-2-lesson-29 | Vai trò của nước và chất dinh dưỡng đối với sinh vật | MONG 4 câu hỏi
 khtn-7-2-lesson-30 | Trao đổi nước và chất dinh dưỡng ở thực vật | MONG 4 câu hỏi
-khtn-7-2-lesson-31 | Trao đổi nước và chất dinh dưỡng ở động vật | MONG 4 câu hỏi
 khtn-7-2-lesson-32 | Thực hành: Chứng minh thân vận chuyển nước và lá thoát hơi nước | MONG 4 câu hỏi
 khtn-7-2-lesson-33 | Cảm ứng ở sinh vật và tập tính ở động vật | MONG 4 câu hỏi
 khtn-7-2-lesson-34 | Vận dụng hiện tượng cảm ứng ở sinh vật vào thực tiễn | MONG 4 câu hỏi
-khtn-7-2-lesson-35 | Thực hành: Cảm ứng ở sinh vật | MONG 4 câu hỏi
-khtn-7-2-lesson-36 | Khái quát về sinh trưởng và phát triển ở sinh vật | MONG 4 câu hỏi
-khtn-7-2-lesson-37 | Ứng dụng sinh trưởng và phát triển ở sinh vật vào thực tiễn | MONG 4 câu hỏi
 khtn-7-2-lesson-38 | Thực hành: Quan sát, mô tả sự sinh trưởng và phát triển ở một số sinh vật | MONG 4 câu hỏi
-khtn-7-2-lesson-39 | Sinh sản vô tính ở sinh vật | MONG 1522 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-khtn-7-2-lesson-40 | Sinh sản hữu tính ở sinh vật | MONG 4 câu hỏi
-khtn-7-2-lesson-41 | Một số yếu tố ảnh hưởng và điều hoà, điều khiển sinh sản ở sinh vật | MONG 1507 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-khtn-7-2-lesson-42 | Cơ thể sinh vật là một thể thống nhất | MONG 1397 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 khtn-8-1-lesson-3 | Mol và tỉ khối chất khí | MONG 4 câu hỏi; MONG mọi đáp án cùng một chữ
 khtn-9-1-lesson-9 | Thực hành đo tiêu cự của thấu kính hội tụ | MONG câu 2 thiếu giải thích
 khtn-9-1-lesson-13 | Năng lượng của dòng điện và công suất điện | MONG câu 1 thiếu giải thích

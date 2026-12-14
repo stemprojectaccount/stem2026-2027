@@ -26,6 +26,12 @@ Nếu chỉ hỏi các bạn đang đứng cạnh sân cầu lông, em có thể
 
 **Báo cáo.** Dùng biểu đồ cột cho tổng số lượt hoặc biểu đồ cột kép để đối chiếu hai lớp. Ghi đơn vị, chú giải và số người trả lời. Giới hạn kết luận trong nhóm đã khảo sát.
 
+**Hoạt động liên môn: nhiệt độ địa phương trong một tuần.** Khi học Địa lí 6 em đã đọc bảng nhiệt độ, lượng mưa; khi học Lịch sử 6 em đọc bảng niên đại. Ở đây em tự thu thập số liệu.
+- Chọn một địa điểm và cách đo cố định: cùng giờ mỗi ngày (ví dụ 12 giờ trưa), cùng vị trí, cùng dụng cụ hoặc cùng nguồn (nhiệt kế, ứng dụng dự báo thời tiết). Có vậy các số liệu mới so sánh được.
+- Ghi vào bảng 7 cột (Thứ hai đến Chủ nhật), mỗi cột một nhiệt độ, đơn vị $^\circ\text{C}$.
+- Vẽ biểu đồ cột: trục ngang là các ngày, trục dọc là nhiệt độ, chia vạch đều (mỗi vạch 1 hoặc 2 độ).
+- Nhận xét: ngày nóng nhất, ngày mát nhất, chênh lệch giữa hai ngày đó, ngày nào tăng hay giảm so với hôm trước, xu hướng chung của tuần, có mưa hay nắng. Chỉ kết luận cho tuần đã đo, không suy ra cả mùa.
+
 ## Ví dụ
 **Ví dụ 1.** Lớp 6A có 12 bạn chọn bơi, 8 chọn cầu lông và 5 chọn bóng đá. Lớp 6B có các số tương ứng là 7, 13 và 5.
 
@@ -36,6 +42,10 @@ Nếu chỉ hỏi các bạn đang đứng cạnh sân cầu lông, em có thể
 
 - Tính riêng từng tỉ lệ, $\frac9{15}=60\%$ và $\frac{12}{30}=40\%$.
 - Nhóm thứ nhất có tỉ lệ cao hơn dù số bạn chọn chạy ít hơn.
+
+**Ví dụ 3.** Nhiệt độ lúc 12 giờ trưa trong một tuần ở một thành phố (số liệu giả định, đơn vị $^\circ\text{C}$): Thứ hai 28, Thứ ba 29, Thứ tư 30, Thứ năm 31, Thứ sáu 32, Thứ bảy 30, Chủ nhật 30.
+
+Bước 1: Cao nhất là 32 (Thứ sáu), thấp nhất là 28 (Thứ hai). Bước 2: Chênh lệch $32-28=4$ độ. Bước 3: Từ Thứ hai đến Thứ sáu nhiệt độ tăng đều mỗi ngày 1 độ; sau đó giảm 2 độ rồi giữ nguyên. Bước 4: Có 5 ngày từ 30 độ trở lên (Thứ tư, năm, sáu, bảy, Chủ nhật). Nhận xét: tuần này nóng dần lên giữa tuần, sau đó dịu bớt.
 
 ## Dễ nhầm
 - Câu “Bạn cũng thích bơi nhất phải không?” dễ gợi ý câu trả lời.
@@ -79,3 +89,18 @@ D. $40\%$
 Đáp án: D
 Giải thích: $\frac8{20}=0{,}4=40\%$.
 
+5. Nhiệt độ cao nhất trong tuần là $32^\circ\text{C}$, thấp nhất là $28^\circ\text{C}$. Chênh lệch là bao nhiêu?
+A. 2 độ
+B. 6 độ
+C. 4 độ
+D. 60 độ
+Đáp án: C
+Giải thích: $32-28=4$.
+
+6. Vì sao nên đo nhiệt độ vào cùng một giờ mỗi ngày?
+A. Để số liệu so sánh được với nhau
+B. Để nhiệt độ luôn cao hơn
+C. Để không phải vẽ biểu đồ
+D. Để mỗi ngày có cùng nhiệt độ
+Đáp án: A
+Giải thích: Cùng giờ, cùng vị trí thì thay đổi giữa các ngày mới phản ánh thời tiết.

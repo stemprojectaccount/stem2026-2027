@@ -262,7 +262,7 @@ B. They take too much exercise.
 C. They walk to school.
 D. They stay up late to play games.
 6. Choose the correct sentence.
-A. You should drink more water, so you feel better.
+A. You should drink more water, so you can feel better.
 B. You should to drink more water.
 C. You should drinks more water.
 D. You shouldn't drinking more water.
@@ -639,3 +639,703 @@ A. We need a few milk.
 B. How many oil do you need?
 C. I need a little eggs.
 D. We need a few eggs and a little oil.
+
+### anh-7-2-unit-7 (Tiếng Anh 7: Traffic)
+## Mục tiêu
+- Nắm được từ vựng về giao thông và phương tiện đi lại.
+- Dùng được "it" chỉ khoảng cách và "used to" để nói thói quen trong quá khứ.
+- Phát âm đúng âm /e/ và /eɪ/ trong các từ chỉ giao thông.
+
+## Kiến thức cần nhớ
+Hôm nay em học về giao thông: các loại phương tiện, biển báo và cách nói khoảng cách từ nhà đến trường.
+
+**Từ vựng chính**
+
+| Từ | Phiên âm | Nghĩa |
+|---|---|---|
+| traffic | /ˈtræfɪk/ | giao thông |
+| vehicle | /ˈviːəkl/ | phương tiện |
+| road sign | /rəʊd saɪn/ | biển báo giao thông |
+| pedestrian | /pəˈdestriən/ | người đi bộ |
+| helmet | /ˈhelmɪt/ | mũ bảo hiểm |
+| pavement | /ˈpeɪvmənt/ | vỉa hè |
+| traffic jam | /ˈtræfɪk dʒæm/ | tắc đường |
+| obey | /əˈbeɪ/ | tuân theo |
+
+**Ngữ pháp**
+- "It" chỉ khoảng cách: It is about two kilometres from my house to school.
+- "Used to + động từ nguyên thể" nói thói quen trong quá khứ: I used to walk to school.
+
+**Phát âm**: phân biệt /e/ (pedestrian, helmet) và /eɪ/ (pavement, traffic jam không có, nhưng "lane" /leɪn/).
+
+**Từ vựng chủ đề mở rộng**
+- **zebra crossing** /ˌzebrə ˈkrɒsɪŋ/ (n): vạch kẻ qua đường
+- **traffic light** /ˈtræfɪk laɪt/ (n): đèn giao thông
+- **speed limit** /ˈspiːd ˈlɪmɪt/ (n): giới hạn tốc độ
+- **seat belt** /ˈsiːt belt/ (n): dây an toàn
+- **accident** /ˈæksɪdənt/ (n): tai nạn
+- **rush hour** /ˈrʌʃ aʊə/ (n): giờ cao điểm
+- **public transport** /ˌpʌblɪk ˈtrænspɔːt/ (n): phương tiện công cộng
+- **junction** /ˈdʒʌŋkʃn/ (n): ngã ba, ngã tư
+- **cycle** /ˈsaɪkl/ (v): đạp xe
+- **dangerous** /ˈdeɪndʒərəs/ (adj): nguy hiểm
+
+**Ngữ pháp: used to và hỏi khoảng cách**
+- Khẳng định: S + used to + V gốc (thói quen trong quá khứ, nay không còn). Phủ định: S + didn't use to + V. Câu hỏi: Did + S + use to + V?
+- Khoảng cách: How far is it from your house to school? It is about two kilometres.
+- Đúng: I used to cycle to school, but now I take the bus. Did you use to walk here?
+- Sai: I used to walking. / She didn't used to go by bike (sau didn't dùng use, không dùng used).
+
+**Conversation** (luyện nói theo cặp)
+A: How far is it from your house to school, Nam?
+B: It is about three kilometres.
+A: How do you go there?
+B: I go by bus. I used to cycle, but the road is dangerous now.
+A: Did you use to ride in the rush hour?
+B: No, I didn't. I left home earlier.
+A: Now you have to wait at the bus stop.
+B: Yes, but I feel safer on the bus.
+Tự nói: nói em từng đi học bằng phương tiện gì và bây giờ đi bằng gì; hỏi bạn khoảng cách từ nhà đến trường.
+
+**Reading**
+When I was in primary school, I used to walk to school with my friends. It was only about one kilometre from my house, so it took fifteen minutes. We always used the zebra crossing and waited for the green light. Now I go to secondary school, which is about four kilometres away. I take the bus every morning, and I wear a helmet when my father takes me by motorbike. The traffic is heavier at rush hour, and some drivers don't obey the speed limit. I think everyone should follow the rules to avoid accidents.
+Từ khó: obey (tuân theo), speed limit (giới hạn tốc độ), accident (tai nạn), heavy traffic (giao thông đông).
+
+**Writing**
+Khung 5 câu: (1) I used to ... when I was ... (2) Now I ... (3) It is about ... from my house to school. (4) The traffic is ... (5) We should/must ... to be safe.
+Mẫu: I used to walk to school when I was in Grade 5. Now I cycle. It is about two kilometres from my house to school. The traffic is busy in the morning. We must wear helmets to be safe.
+
+## Ví dụ
+**Ví dụ 1.** Viết câu về khoảng cách.
+Bước 1. Xác định hai địa điểm: nhà em và trường.
+Bước 2. Dùng "It is about ... from ... to ...".
+Bước 3. Viết: It is about one kilometre from my house to the market.
+
+**Ví dụ 2.** Nói thói quen cũ.
+Bước 1. Chọn hoạt động: đi xe đạp đến trường.
+Bước 2. Dùng "used to": I used to cycle to school.
+Bước 3. Thêm thông tin: Now I go by bus.
+
+## Dễ nhầm
+- "Used to" chỉ thói quen quá khứ, không dùng cho hiện tại.
+- "It" chỉ khoảng cách khác với "there is/are" chỉ sự tồn tại.
+- Phân biệt /e/ ngắn và /eɪ/ dài khi đọc.
+
+## Tóm tắt
+- Học 8 từ vựng về giao thông.
+- Dùng "it" nói khoảng cách, "used to" nói thói quen cũ.
+- Phát âm đúng /e/ và /eɪ/.
+
+CÂU HỎI
+1. It is about 500 metres ______ my house to the bus stop.
+A. from
+B. at
+C. on
+D. in
+2. I ______ walk to school when I was young.
+A. use to
+B. used to
+C. using
+D. uses
+3. Which word has the sound /eɪ/?
+A. helmet
+B. pedestrian
+C. pavement
+D. traffic
+4. You must ______ the traffic rules when you ride a bike.
+A. obey
+B. obeys
+C. obeying
+D. obeyed
+5. According to the reading, how far is the writer's secondary school from home?
+A. About one kilometre.
+B. About fifteen kilometres.
+C. About four kilometres.
+D. About fourteen kilometres.
+6. Choose the correct sentence.
+A. I used to cycle to school when I was ten.
+B. I used to cycling to school when I was ten.
+C. I use to cycle to school when I was ten.
+D. I used to cycled to school when I was ten.
+
+### anh-7-2-unit-8 (Tiếng Anh 7: Films)
+## Mục tiêu
+- Nêu được tên một số thể loại phim và tính từ mô tả phim.
+- Dùng được although/though, however để nói ý tương phản và phát âm đúng /ɪə/, /eə/.
+
+## Kiến thức cần nhớ
+Em muốn kể về một bộ phim em thích. Em cần biết từ vựng, ngữ pháp và cách phát âm của bài.
+
+- Thể loại phim: action, animation, comedy, documentary, horror, science fiction.
+- Tính từ: exciting, boring, funny, moving, scary, violent.
+- Phát âm: /ɪə/ trong here, idea; /eə/ trong there, care.
+- Ngữ pháp: Although/Though + mệnh đề, mệnh đề. However, mệnh đề. Dùng để nối hai ý tương phản. Although/Though đứng đầu câu hoặc giữa câu. However thường đứng đầu câu, sau có dấu phẩy.
+
+Bảng từ vựng:
+| Từ | IPA | Nghĩa |
+| film | /fɪlm/ | phim |
+| genre | /ˈʒɒnrə/ | thể loại |
+| action | /ˈækʃn/ | hành động |
+| comedy | /ˈkɒmədi/ | hài |
+| documentary | /ˌdɒkjuˈmentri/ | phim tài liệu |
+| horror | /ˈhɒrə(r)/ | kinh dị |
+| exciting | /ɪkˈsaɪtɪŋ/ | hấp dẫn |
+| boring | /ˈbɔːrɪŋ/ | buồn tẻ |
+
+**Từ vựng chủ đề mở rộng**
+- **plot** /plɒt/ (n): cốt truyện
+- **character** /ˈkærəktə/ (n): nhân vật
+- **director** /dəˈrektə/ (n): đạo diễn
+- **actor** /ˈæktə/ (n): nam diễn viên
+- **scene** /siːn/ (n): cảnh phim
+- **review** /rɪˈvjuː/ (n): bài đánh giá
+- **thriller** /ˈθrɪlə/ (n): phim ly kì
+- **ending** /ˈendɪŋ/ (n): kết thúc
+- **cinema** /ˈsɪnəmə/ (n): rạp chiếu phim
+- **scary** /ˈskeəri/ (adj): đáng sợ
+
+**Ngữ pháp: although/though và however**
+- Although/Though + mệnh đề, mệnh đề chính. Dùng khi hai ý trái nhau. However, + mệnh đề mới (đứng đầu câu, sau có dấu phẩy).
+- Đúng: Although the film was long, it was exciting. The film was long. However, it was exciting.
+- Sai: Although the film was long, but it was exciting. (không dùng cả although và but).
+
+**Conversation** (luyện nói theo cặp)
+A: Did you see the new film at the cinema?
+B: Yes, I did. It was a science fiction film.
+A: Did you like it?
+B: Although the plot was a little confusing, I loved the characters.
+A: What about the ending?
+B: The ending was sad. However, it was very moving.
+A: Who directed it?
+B: A famous Vietnamese director. You should watch it.
+Tự nói: nói tên một bộ phim em thích và dùng although để nói một điểm chưa tốt; nói thể loại phim em không thích.
+
+**Reading**
+Last weekend, I watched an animated film with my cousin. Although the story was simple, it was very touching. The main character was a little robot who lived alone on a lonely planet. He collected old things and tried to make friends. The scenes of space were beautiful, and the music was lovely. However, the middle part was a bit slow, so my cousin almost fell asleep. At the end, the robot found a real friend. I felt happy and a little sad at the same time. I think the film is suitable for both children and adults.
+Từ khó: touching (cảm động), lonely (cô đơn), suitable (phù hợp), animated (hoạt hình).
+
+**Writing**
+Khung 5 câu: (1) I watched ... (thể loại). (2) Although ..., ... (3) The main character was ... (4) However, ... (5) I recommend it because ...
+Mẫu: I watched a comedy last Sunday. Although the plot was simple, it was very funny. The main character was a clever boy. However, the ending was short. I recommend it because it makes us laugh.
+
+## Ví dụ
+**Ví dụ 1.** Although the film was long, it was interesting.
+Bước 1. Xác định hai ý tương phản: phim dài nhưng thú vị.
+Bước 2. Dùng Although trước mệnh đề thứ nhất, thêm dấu phẩy trước mệnh đề thứ hai.
+**Ví dụ 2.** The film was long. However, it was interesting.
+Bước 1. Tách thành hai câu.
+Bước 2. Dùng However ở đầu câu thứ hai, sau However có dấu phẩy.
+
+## Dễ nhầm
+- Although/Though không dùng với however trong cùng một mệnh đề.
+- However khác although: however là trạng từ, thường đứng riêng, có dấu phẩy.
+- Phát âm /ɪə/ khác /eə/: here /hɪə(r)/, there /ðeə(r)/.
+
+## Tóm tắt
+- Nắm thể loại phim và tính từ mô tả phim.
+- Dùng although/though, however để nói tương phản.
+- Phát âm /ɪə/ và /eə/ đúng.
+
+CÂU HỎI
+1. What is a film that makes people laugh called?
+A. horror film
+B. comedy
+C. documentary
+D. animation
+2. The film was long. _______, it was interesting.
+A. Although
+B. Because
+C. However
+D. So
+3. Which word has the sound /eə/?
+A. here
+B. idea
+C. near
+D. care
+4. Which word describes a film that makes you feel excited?
+A. exciting
+B. boring
+C. moving
+D. scary
+5. According to the reading, what was the problem with the middle part of the film?
+A. The music was too loud.
+B. It was a bit slow.
+C. The robot was scary.
+D. The story was sad.
+6. Choose the correct sentence.
+A. Although the film was long, but I enjoyed it.
+B. Although the film was long, however I enjoyed it.
+C. Although the film was long, I enjoyed it.
+D. The film was long, although but I enjoyed it.
+
+### anh-7-2-unit-9 (Tiếng Anh 7: Festivals around the world)
+## Mục tiêu
+- Nắm được các từ vựng và cấu trúc câu liên quan đến chủ đề lễ hội trên thế giới.
+- Sử dụng chính xác thì quá khứ đơn để nói và viết về các sự kiện đã diễn ra.
+
+## Kiến thức cần nhớ
+Em chuẩn bị đi tham gia một lễ hội hóa trang quốc tế và cần gọi tên các hoạt động ở đó bằng tiếng Anh nhé. 
+
+- Từ vựng Unit 9 (Bảng 8 từ quan trọng):
+1. Festival /ˈfɛstɪvəl/ (n): Lễ hội
+2. Celebrate /ˈsɛlɪbreɪt/ (v): Kỷ niệm, tổ chức
+3. Costume /ˈkɒstjuːm/ (n): Trang phục
+4. Parades /pəˈreɪdz/ (n): Cuộc diễu hành
+5. Firework /ˈfaɪəwɜːk/ (n): Pháo hoa
+6. Music /ˈmjuːzɪk/ (n): Âm nhạc
+7. Special /ˈspɛʃəl/ (adj): Đặc biệt
+8. Tradition /trəˈdɪʃən/ (n): Truyền thống
+
+- Ngữ pháp: Thì quá khứ đơn (Past simple tense). Dùng để diễn tả hành động đã xảy ra và kết thúc trong quá khứ. Cấu trúc câu khẳng định với động từ thường: Subject cộng với Verb ở cột hai hoặc thêm đuôi ed.
+- Phát âm: Luyện tập trọng âm của từ có hai âm tiết. Phần lớn danh từ và tính từ có hai âm tiết thường nhấn trọng âm vào âm tiết thứ nhất.
+
+**Từ vựng chủ đề mở rộng**
+- **lantern** /ˈlæntən/ (n): đèn lồng
+- **lion dance** /ˈlaɪən dɑːns/ (n): múa lân
+- **ancestor** /ˈænsestə/ (n): tổ tiên
+- **harvest** /ˈhɑːvɪst/ (n): mùa gặt
+- **feast** /fiːst/ (n): bữa tiệc lớn
+- **carnival** /ˈkɑːnɪvl/ (n): lễ hội hóa trang
+- **decorate** /ˈdekəreɪt/ (v): trang trí
+- **gather** /ˈɡæðə/ (v): tụ họp
+- **colourful** /ˈkʌləfl/ (adj): nhiều màu sắc
+- **ceremony** /ˈserəməni/ (n): nghi lễ
+
+**Ngữ pháp: quá khứ đơn, câu phủ định và câu hỏi**
+- Phủ định: S + didn't + V gốc. Câu hỏi: Did + S + V gốc? Wh-: Where did you go? What did you eat? Dấu hiệu: yesterday, last year, two days ago, in 2020.
+- Đúng: We watched a lion dance last night. We didn't see fireworks. Did they decorate the street?
+- Sai: We didn't saw fireworks. / Did they decorated the street?
+
+**Conversation** (luyện nói theo cặp)
+A: Did you go to the Mid-Autumn Festival last year?
+B: Yes, I did. I went to my grandparents' village.
+A: What did you do there?
+B: We carried lanterns and watched a lion dance.
+A: Did you eat mooncakes?
+B: Of course! We ate mooncakes and fruit.
+A: It sounds wonderful. Did you take photos?
+B: Yes, but I didn't post them.
+Tự nói: kể một lễ hội em đã tham dự năm ngoái bằng 3 câu quá khứ; hỏi bạn một câu bắt đầu bằng Did.
+
+**Reading**
+Last January, my family celebrated Tet at my grandparents' house. Two days before Tet, we cleaned the house and decorated it with yellow flowers. On the last evening of the year, everyone gathered around the table for a big feast. We ate sticky rice cakes and boiled chicken. At midnight, we watched fireworks on television. The next morning, I wore my new clothes, and my grandparents gave me lucky money. My cousins and I didn't stay at home. We watched a lion dance in the village yard. It was a colourful and happy festival, and I want to celebrate it again.
+Từ khó: gather (tụ họp), feast (bữa tiệc lớn), lucky money (tiền mừng tuổi), midnight (nửa đêm).
+
+**Writing**
+Khung 5 câu: (1) Last ..., I celebrated ... (2) First, we ... (3) Then, we ... (4) We didn't ... (5) It was ... because ...
+Mẫu: Last year, I celebrated the Mid-Autumn Festival. First, we decorated our classroom. Then, we carried lanterns. We didn't go out late. It was fun because I was with my friends.
+
+## Ví dụ
+**Ví dụ 1.** Em muốn nói về việc xem pháo hoa ở lễ hội năm ngoái bằng tiếng Anh.
+Bước 1. Xác định thời gian trong quá khứ là năm ngoái, dùng từ last year.
+Bước 2. Dùng động từ watch chuyển sang quá khứ là watched.
+Bước 3. Hoàn thành câu: We watched fireworks at the festival last year.
+
+## Dễ nhầm
+- Nhầm lẫn khi chia động từ bất quy tắc sang thì quá khứ đơn như dùng goed thay cho went.
+
+## Tóm tắt
+- Học từ vựng về các lễ hội và hoạt động trong lễ hội.
+- Ôn tập cách dùng thì quá khứ đơn cho sự việc đã qua.
+- Chú ý trọng âm của từ có hai âm tiết trong tiếng Anh.
+
+CÂU HỎI
+1. Which word has a different stress pattern from the others?
+A. festival
+B. costume
+C. parade
+D. special
+2. We ______ a wonderful time at the local harvest festival last weekend.
+A. have
+B. had
+C. has
+D. having
+3. Which of the following is a traditional event with music, dancing, and colorful clothes?
+A. Festival
+B. Homework
+C. Traffic
+D. Energy
+4. What did you do at the Mid-Autumn Festival yesterday?
+A. I watch the lion dance.
+B. I am watching the lion dance.
+C. I watched the lion dance.
+D. I will watch the lion dance.
+5. According to the reading, what did the family do on the last evening of the year?
+A. They visited a village.
+B. They cleaned the house.
+C. They watched a lion dance.
+D. They had a big feast.
+6. Choose the correct sentence.
+A. Did they decorated the house yesterday?
+B. Did they decorate the house yesterday?
+C. They didn't decorated the house yesterday.
+D. They didn't decorates the house yesterday.
+
+### anh-7-2-unit-10 (Tiếng Anh 7: Energy sources)
+## Mục tiêu
+- Nêu được tên và đặc điểm của một số nguồn năng lượng trong tiếng Anh.
+- Dùng được từ vựng về năng lượng và cấu trúc câu đơn giản để nói về lợi ích, hạn chế của từng nguồn.
+- Phân biệt được cách phát âm một số âm trong bài và vận dụng vào giao tiếp.
+
+## Kiến thức cần nhớ
+Em hãy tưởng tượng gia đình em đang tìm cách tiết kiệm điện và chọn nguồn năng lượng sạch cho tương lai. Bài học này giúp em gọi tên và mô tả các nguồn năng lượng đó bằng tiếng Anh.
+
+**Từ vựng**
+
+| Từ | Phiên âm | Nghĩa |
+|---|---|---|
+| energy | /ˈenədʒi/ | năng lượng |
+| source | /sɔːs/ | nguồn |
+| renewable | /rɪˈnjuːəbl/ | tái tạo được |
+| solar | /ˈsəʊlə/ | thuộc về mặt trời |
+| wind | /wɪnd/ | gió |
+| coal | /kəʊl/ | than đá |
+| oil | /ɔɪl/ | dầu mỏ |
+| pollution | /pəˈluːʃn/ | sự ô nhiễm |
+
+**Ngữ pháp**
+- Hỏi và trả lời về nguồn năng lượng: *What energy source does your family use? – We use solar energy.*
+- Dùng *should / shouldn't* để khuyên: *We should use renewable energy. We shouldn't waste electricity.*
+- Dùng *because* để nêu lí do: *Solar energy is good because it is clean.*
+
+**Phát âm**
+- Trọng âm của từ ghép và cụm danh từ: *solar panel*, *wind turbine*, *fossil fuel*. Trọng âm thường rơi vào từ chính.
+
+**Từ vựng chủ đề mở rộng**
+- **fuel** /ˈfjuːəl/ (n): nhiên liệu
+- **electric** /ɪˈlektrɪk/ (adj): thuộc về điện
+- **power station** /ˈpaʊə ˈsteɪʃn/ (n): nhà máy điện
+- **natural gas** /ˈnætʃrəl ɡæs/ (n): khí thiên nhiên
+- **hydropower** /ˈhaɪdrəʊpaʊə/ (n): thủy điện
+- **limited** /ˈlɪmɪtɪd/ (adj): có hạn
+- **cheap** /tʃiːp/ (adj): rẻ
+- **waste** /weɪst/ (v, n): lãng phí; chất thải
+- **produce** /prəˈdjuːs/ (v): sản xuất, tạo ra
+- **generate** /ˈdʒenəreɪt/ (v): tạo ra (điện)
+
+**Ngữ pháp: so sánh với more, less, fewer**
+- more + danh từ: nhiều hơn. less + danh từ không đếm được: ít hơn (less pollution). fewer + danh từ đếm được số nhiều: ít hơn (fewer cars).
+- Đúng: Wind energy causes less pollution than coal. Solar energy is cheaper than oil in the long run.
+- Sai: fewer pollution / less cars. (pollution không đếm được, cars đếm được).
+
+**Conversation** (luyện nói theo cặp)
+A: Which energy source does your town use?
+B: We use hydropower and a little solar power.
+A: Is solar energy better than coal?
+B: Yes, it is. It causes less pollution.
+A: But it is more expensive to build, isn't it?
+B: Yes, but it will be cheaper later.
+A: I think we should use fewer cars and save electricity.
+B: I agree with you.
+Tự nói: so sánh hai nguồn năng lượng bằng less hoặc fewer; nói một việc em làm để tiết kiệm điện.
+
+**Reading**
+Fossil fuels such as coal and oil give us most of our energy today. However, they are limited, and they cause a lot of pollution. Renewable sources, such as solar and wind power, are cleaner. They use the sun and wind, which will never run out. A wind farm produces less pollution than a coal power station, but it needs a lot of space. In my family, we try to save electricity. We switch off the lights, and we use the washing machine less often. If more people take these small steps, we will need fewer power stations and have a cleaner future.
+Từ khó: fossil fuel (nhiên liệu hóa thạch), renewable (tái tạo được), run out (cạn kiệt), wind farm (trang trại điện gió).
+
+**Writing**
+Khung 5 câu: (1) ... energy is ... than ... (2) It causes less/more ... (3) We should ... (4) We shouldn't ... (5) I save energy by ...
+Mẫu: Solar energy is cleaner than coal. It causes less pollution. We should use more renewable energy. We shouldn't waste electricity. I save energy by switching off the fan when I leave the room.
+
+## Ví dụ
+**Ví dụ 1.** Nói về nguồn năng lượng em biết.
+Bước 1. Chọn nguồn: solar energy.
+Bước 2. Nêu đặc điểm: clean, renewable.
+Bước 3. Đặt câu: *Solar energy is clean and renewable.*
+Bước 4. Thêm lí do: *We should use it because it does not cause much pollution.*
+
+**Ví dụ 2.** So sánh hai nguồn.
+Bước 1. Chọn: coal và wind.
+Bước 2. Nêu hạn chế của than: *Coal causes pollution.*
+Bước 3. Nêu lợi ích của gió: *Wind energy is clean.*
+Bước 4. Kết luận: *We should use more wind energy.*
+
+## Dễ nhầm
+- *Renewable* (tái tạo được) khác với *non-renewable* (không tái tạo được như than, dầu).
+- *Energy* là năng lượng nói chung, *source* là nguồn; không dùng lẫn *energy source* với *power station*.
+- *Should* dùng để khuyên, không dùng để bắt buộc; *must* mạnh hơn.
+- Phát âm *wind* /wɪnd/ (gió) khác *wind* /waɪnd/ (quấn, xoay).
+
+## Tóm tắt
+- Có hai nhóm chính: năng lượng tái tạo (mặt trời, gió, nước) và không tái tạo (than, dầu, khí đốt).
+- Năng lượng tái tạo sạch hơn, ít gây ô nhiễm.
+- Dùng *should / shouldn't* để đưa ra lời khuyên về tiết kiệm và chọn nguồn năng lượng.
+- Cần nhớ trọng âm cụm danh từ như *solar panel*, *wind turbine*.
+
+CÂU HỎI
+1. Which of these is a renewable energy source?
+A. coal
+B. oil
+C. solar energy
+D. gas
+2. We ______ use renewable energy because it is clean.
+A. shouldn't
+B. should
+C. mustn't
+D. don't
+3. Coal causes a lot of ______.
+A. pollution
+B. energy
+C. source
+D. panel
+4. Choose the word with different stress pattern.
+A. energy
+B. pollution
+C. renewable
+D. remember
+5. According to the reading, what is a disadvantage of a wind farm?
+A. It needs a lot of space.
+B. It causes a lot of pollution.
+C. It uses coal.
+D. It will run out soon.
+6. Choose the correct sentence.
+A. Solar power causes fewer pollution than coal.
+B. Solar power causes less pollution than coal.
+C. Solar power causes less pollutions than coal.
+D. Solar power cause less pollution than coal.
+
+### anh-7-2-unit-11 (Tiếng Anh 7: Travelling in the future)
+## Mục tiêu
+- Nắm được từ vựng về phương tiện giao thông trong tương lai.
+- Dùng được "will" và "might" để nói về dự đoán phương tiện tương lai.
+- Phát âm đúng trọng âm câu (sentence stress) cho câu khẳng định và câu hỏi.
+- Đọc và nói về các phương tiện giao thông tương lai.
+
+## Kiến thức cần nhớ
+Em hãy tưởng tượng năm 2050 em đi học bằng xe tự lái trên không. Đó là chủ đề Unit 11: Travelling in the future.
+
+**Từ vựng chính**
+
+| Từ | Phiên âm | Nghĩa |
+|---|---|---|
+| futuristic | /ˌfjuːtʃəˈrɪstɪk/ | mang tính tương lai |
+| driverless | /ˈdraɪvələs/ | không người lái |
+| flying car | /ˈflaɪɪŋ kɑː(r)/ | ô tô bay |
+| high-speed train | /ˌhaɪ spiːd ˈtreɪn/ | tàu cao tốc |
+| solar-powered | /ˈsəʊlə paʊəd/ | chạy bằng năng lượng mặt trời |
+| eco-friendly | /ˌiːkəʊ ˈfrendli/ | thân thiện môi trường |
+| traffic jam | /ˈtræfɪk dʒæm/ | tắc đường |
+| passenger | /ˈpæsɪndʒə(r)/ | hành khách |
+
+**Ngữ pháp: will và might**
+- "Will" dùng khi em chắc chắn về tương lai. Ví dụ: Cars will fly in 2050.
+- "Might" dùng khi em không chắc, chỉ là khả năng. Ví dụ: People might travel to the Moon.
+- Cấu trúc: S + will/might + V (nguyên thể). Phủ định: will not (won't), might not.
+
+**Phát âm: trọng âm câu**
+Trong câu, từ mang nghĩa chính được nhấn mạnh. Từ chức năng như "to", "the", "and" thường không nhấn. Ví dụ: I WILL travel BY flying CAR.
+
+**Từ vựng chủ đề mở rộng**
+- **flying car** /ˈflaɪɪŋ kɑː/ (n): ô tô bay
+- **self-driving** /ˌself ˈdraɪvɪŋ/ (adj): tự lái
+- **spaceship** /ˈspeɪsʃɪp/ (n): tàu vũ trụ
+- **high-speed train** /ˌhaɪ ˈspiːd treɪn/ (n): tàu cao tốc
+- **passenger** /ˈpæsɪndʒə/ (n): hành khách
+- **journey** /ˈdʒɜːni/ (n): chuyến đi
+- **speed** /spiːd/ (n): tốc độ
+- **comfortable** /ˈkʌmftəbl/ (adj): thoải mái
+- **traffic jam** /ˈtræfɪk dʒæm/ (n): tắc đường
+- **convenient** /kənˈviːniənt/ (adj): thuận tiện
+
+**Ngữ pháp: vị trí của probably, definitely với will**
+- Khẳng định: will + probably/definitely + V (probably nghĩa là có lẽ, definitely nghĩa là chắc chắn). Phủ định: probably/definitely + won't + V.
+- Câu hỏi: Will + chủ ngữ + V? Trả lời: Yes, it will. / No, it won't. Might nói khả năng thấp: We might travel to the Moon.
+- Đúng: Cars will probably fly. Self-driving cars definitely won't need drivers.
+- Sai: Cars will to fly. / Cars probably will fly (ít tự nhiên hơn khi nói ngắn).
+
+**Conversation** (luyện nói theo cặp)
+A: How will people travel in the future?
+B: They will probably use flying cars.
+A: Will flying cars be safe?
+B: I think so. They will be controlled by computers.
+A: Will there be traffic jams in the sky?
+B: There might be a few, but they won't be bad.
+A: I'd like to travel on a spaceship.
+B: Me too! It will definitely be exciting.
+Tự nói: dự đoán hai phương tiện của tương lai bằng will; nói một phương tiện em nghĩ sẽ không còn.
+
+**Reading**
+I think travelling in 2050 will be very different. People will probably use self-driving cars, so nobody will need a driver's licence. The cars will be electric, and they won't make much noise or smoke. High-speed trains will definitely carry passengers between cities in one or two hours. Maybe we will even fly in small cars over the traffic jams. For long journeys, people might travel by spaceship to other planets. However, travel will not be easy for everyone, because new vehicles may be expensive. I hope all of them will be safe, clean and comfortable.
+Từ khó: licence (bằng lái), passenger (hành khách), expensive (đắt), comfortable (thoải mái).
+
+**Writing**
+Khung 5 câu: (1) In the future, people will probably ... (2) ... will definitely ... (3) ... won't ... (4) We might ... (5) I hope ... will be ...
+Mẫu: In the future, people will probably travel by flying cars. Trains will definitely be faster. Cars won't use petrol. We might go on holiday to the Moon. I hope all vehicles will be safe and clean.
+
+## Ví dụ
+**Ví dụ 1.** Chọn will hoặc might.
+Câu: In the future, people ___ use flying cars because they are fast.
+Bước 1. Xác định mức độ chắc chắn. Đây là dự đoán có lí do rõ ràng nên dùng "will".
+Bước 2. Điền: will.
+
+**Ví dụ 2.** Đọc câu và xác định từ được nhấn mạnh.
+Câu: We might go to school by driverless bus.
+Bước 1. Từ mang nghĩa chính: go, school, driverless, bus.
+Bước 2. Nhấn các từ đó, không nhấn "We", "to", "by".
+
+## Dễ nhầm
+- "Will" và "might": "will" là chắc chắn, "might" là có thể. Không dùng "might" khi chắc chắn 100%.
+- Sau "will/might" phải là động từ nguyên thể, không thêm "to" hay "s".
+- "Driverless" viết liền, không viết "driver less".
+- Trọng âm câu không rơi vào giới từ và mạo từ.
+
+## Tóm tắt
+- Từ vựng: phương tiện giao thông tương lai (flying car, driverless, high-speed train...).
+- Ngữ pháp: will (chắc chắn), might (không chắc) + V nguyên thể.
+- Phát âm: nhấn từ mang nghĩa chính trong câu.
+- Kĩ năng: đọc, nói về phương tiện tương lai.
+
+CÂU HỎI
+1. In the future, cars ___ fly because technology is developing fast.
+A. might
+B. will
+C. are
+D. do
+2. Which word has the stress when we say: "People might travel by flying car"?
+A. People
+B. by
+C. flying
+D. might
+3. A bus with no driver is called a ___ bus.
+A. solar-powered
+B. high-speed
+C. eco-friendly
+D. driverless
+4. Choose the correct sentence.
+A. She might to go by train.
+B. She might goes by train.
+C. She might go by train.
+D. She will goes by train.
+5. According to the reading, what will the cars be like?
+A. They will be cheap and small.
+B. They will make a lot of noise.
+C. They will be electric and quiet.
+D. They will need many drivers.
+6. Choose the correct sentence.
+A. Cars will to fly in 2050.
+B. Cars will probably fly in 2050.
+C. Cars probably flies in 2050.
+D. Cars will flying in 2050.
+
+### anh-7-2-unit-12 (Tiếng Anh 7: English-speaking countries)
+## Mục tiêu
+- Nêu được tên và vị trí một số nước nói tiếng Anh trên thế giới.
+- Dùng được từ vựng chỉ quốc gia, quốc tịch và ngôn ngữ.
+- Hỏi và trả lời được về nguồn gốc, quốc tịch của một người.
+- Viết được câu giới thiệu ngắn về một nước nói tiếng Anh.
+
+## Kiến thức cần nhớ
+Em hãy tưởng tượng lớp em có một bạn mới đến từ nước ngoài. Em muốn biết bạn ấy đến từ đâu, nói tiếng gì. Bài này giúp em làm được điều đó bằng tiếng Anh.
+
+**Từ vựng về quốc gia và quốc tịch**
+
+| Từ | Phiên âm | Nghĩa |
+|---|---|---|
+| country | /ˈkʌntri/ | đất nước |
+| nationality | /ˌnæʃəˈnæləti/ | quốc tịch |
+| language | /ˈlæŋɡwɪdʒ/ | ngôn ngữ |
+| capital | /ˈkæpɪtl/ | thủ đô |
+| population | /ˌpɒpjuˈleɪʃn/ | dân số |
+| continent | /ˈkɒntɪnənt/ | châu lục |
+| native speaker | /ˈneɪtɪv ˈspiːkə/ | người bản ngữ |
+| official | /əˈfɪʃl/ | chính thức |
+
+**Ngữ pháp: câu hỏi về nguồn gốc và quốc tịch**
+- Hỏi ai đó đến từ đâu: Where are you from? Mình trả lời: I am from + tên nước.
+- Hỏi quốc tịch: What is your nationality? Mình trả lời: I am + tính từ quốc tịch.
+- Hỏi ngôn ngữ: What language do you speak? Mình trả lời: I speak + tên ngôn ngữ.
+- Lưu ý: tên nước khác tính từ quốc tịch. Ví dụ England là tên nước, còn English là tính từ quốc tịch và cũng là tên ngôn ngữ.
+
+**Phát âm: trọng âm của từ chỉ quốc tịch**
+Phần lớn từ chỉ quốc tịch có trọng âm rơi vào âm tiết thứ ba tính từ cuối. Ví dụ: Cana**dian**, Aust**ra**lian, Ja**pa**nese. Em đọc to và vỗ tay vào âm tiết được nhấn để nhớ lâu hơn.
+
+**Từ vựng chủ đề mở rộng**
+- **landmark** /ˈlændmɑːk/ (n): địa danh nổi bật
+- **population** /ˌpɒpjuˈleɪʃn/ (n): dân số
+- **official language** /əˈfɪʃl ˈlæŋɡwɪdʒ/ (n): ngôn ngữ chính thức
+- **multicultural** /ˌmʌltiˈkʌltʃərəl/ (adj): đa văn hóa
+- **native** /ˈneɪtɪv/ (adj): bản địa; bản ngữ
+- **tourist attraction** /ˈtʊərɪst əˈtrækʃn/ (n): điểm thu hút khách du lịch
+- **coast** /kəʊst/ (n): bờ biển
+- **countryside** /ˈkʌntrisaɪd/ (n): vùng nông thôn
+- **symbol** /ˈsɪmbl/ (n): biểu tượng
+- **flag** /flæɡ/ (n): lá cờ
+
+**Ngữ pháp: mạo từ the với tên nước và câu hỏi về quê hương**
+- Hầu hết tên nước không có the: Viet Nam, Australia, Canada. Có the với tên gồm nhiều từ hoặc số nhiều: the United States, the United Kingdom, the Philippines.
+- Hỏi: Where are you from? / What is your nationality? Trả lời: I'm from Canada. I'm Canadian.
+- Đúng: She lives in the United Kingdom. The capital of Australia is Canberra.
+- Sai: She lives in United Kingdom. / He is from the Viet Nam.
+
+**Conversation** (luyện nói theo cặp)
+A: Where are you from, Tom?
+B: I'm from the United Kingdom. I'm British.
+A: What is the capital of your country?
+B: It's London. It is famous for Big Ben.
+A: What languages do people speak there?
+B: English is the official language.
+A: I'm from Viet Nam. Our capital is Ha Noi.
+B: I'd love to visit it one day.
+Tự nói: nói em muốn đến nước nào, thủ đô và ngôn ngữ ở đó; hỏi bạn quốc tịch của bạn.
+
+**Reading**
+Canada is a large country in North America. It has two official languages, English and French, so many signs have two languages. The population is not very big, but people come from many different cultures. In the east of the country, tourists visit big cities and old streets. In the west, they enjoy snowy mountains and beautiful lakes. Winters are long and cold, so people love ice hockey. My pen friend, Emma, lives in Canada. She often sends me pictures of the maple leaf, which is a symbol of her country. I hope to visit her next year and see the lakes.
+Từ khó: official language (ngôn ngữ chính thức), population (dân số), symbol (biểu tượng), maple leaf (lá phong).
+
+**Writing**
+Khung 5 câu: (1) ... is a country in ... (2) The capital is ... (3) People speak ... (4) It is famous for ... (5) I want to visit it because ...
+Mẫu: Australia is a country in the Southern Hemisphere. The capital is Canberra. People speak English there. It is famous for beautiful beaches. I want to visit it because I love animals.
+
+## Ví dụ
+**Ví dụ 1.** Đặt câu hỏi và trả lời về bạn Minh đến từ Việt Nam.
+Bước 1. Xác định thông tin cần hỏi: nguồn gốc.
+Bước 2. Dùng mẫu câu: Where are you from?
+Bước 3. Trả lời: I am from Viet Nam. I am Vietnamese.
+
+**Ví dụ 2.** Giới thiệu ngắn về nước Anh.
+Bước 1. Chọn thông tin: tên nước, thủ đô, ngôn ngữ.
+Bước 2. Viết câu: England is in Europe. Its capital is London. People speak English there.
+
+## Dễ nhầm
+- Nhầm tên nước với tính từ quốc tịch. England là nước, English là quốc tịch và ngôn ngữ.
+- Nhầm cách dùng giới từ. Ta nói from + tên nước, không nói from + tính từ quốc tịch.
+- Nhầm viết hoa. Tên nước, tính từ quốc tịch và tên ngôn ngữ đều phải viết hoa chữ cái đầu.
+- Nhầm trọng âm. Không phải từ quốc tịch nào cũng nhấn âm tiết thứ ba, em cần nghe và đọc theo mẫu.
+
+## Tóm tắt
+- Có nhiều nước nói tiếng Anh trên các châu lục khác nhau.
+- Cần phân biệt tên nước, tính từ quốc tịch và tên ngôn ngữ.
+- Dùng đúng mẫu câu hỏi về nguồn gốc, quốc tịch và ngôn ngữ.
+- Chú ý viết hoa và trọng âm khi nói và viết.
+
+CÂU HỎI
+1. Which word means "quốc tịch" in English?
+A. country
+B. nationality
+C. capital
+D. continent
+2. Lan is from Viet Nam. What is her nationality?
+A. She is from Viet Nam.
+B. She speaks Vietnamese.
+C. She is Vietnamese.
+D. She lives in Ha Noi.
+3. Choose the correct sentence.
+A. He is from English.
+B. He is from England.
+C. He is from Englandish.
+D. He is from Englishes.
+4. Which word has the stress on the third syllable from the end?
+A. Canadian
+B. English
+C. Chinese
+D. French
+5. According to the reading, why do many signs in Canada have two languages?
+A. There are too many tourists.
+B. The country has two official languages.
+C. The winters are long.
+D. The country is very small.
+6. Choose the correct sentence.
+A. My cousin lives in the United States.
+B. My cousin lives in United States.
+C. My cousin lives in the Canada.
+D. My cousin live in the Viet Nam.

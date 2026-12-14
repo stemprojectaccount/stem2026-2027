@@ -89,17 +89,17 @@ D. Chỉ kể lại sự việc
 Giải thích: Lời văn của Xuân Diệu giàu hình ảnh, nhịp điệu, giúp người đọc dễ cảm nhận.
 
 5. Nội dung phản ánh của tác phẩm là gì?
-A. Số trang của tác phẩm
-B. Mảng đời sống, con người, cảnh vật mà tác phẩm nói tới
-C. Tên nhà xuất bản
-D. Ngày sinh của tác giả
-Đáp án: B
+A. Ngày sinh của tác giả
+B. Số trang của tác phẩm
+C. Mảng đời sống, con người, cảnh vật mà tác phẩm nói tới
+D. Tên nhà xuất bản
+Đáp án: C
 Giải thích: Nội dung phản ánh là hiện thực được tác phẩm tái hiện.
 
 6. Khi nhận xét cách nhìn của tác giả, cần dựa vào điều gì?
-A. Ý thích của người nhận xét, không cần văn bản
-B. Từ ngữ, hình ảnh bộc lộ thái độ, tình cảm của tác giả trong văn bản
-C. Chỉ tên nhan đề
-D. Số lượng từ láy
-Đáp án: B
+A. Chỉ tên nhan đề
+B. Số lượng từ láy
+C. Ý thích của người nhận xét, không cần văn bản
+D. Từ ngữ, hình ảnh bộc lộ thái độ, tình cảm của tác giả trong văn bản
+Đáp án: D
 Giải thích: Cách nhìn của tác giả được suy ra từ những từ ngữ, hình ảnh cụ thể trong văn bản.

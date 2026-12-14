@@ -106,9 +106,9 @@ D. Chú thích tác giả
 Giải thích: Chỉ dẫn sân khấu giúp hình dung cách diễn xuất và bối cảnh.
 
 6. Mẹ nói: "Trời nóng quá nhỉ?" khi con chưa mở quạt. Nghĩa hàm ẩn có thể là gì?
-A. Mẹ hỏi nhiệt độ ngoài trời
-B. Mẹ nhắc con mở quạt
-C. Mẹ khen căn phòng
-D. Mẹ khoe thời tiết
-Đáp án: B
+A. Mẹ nhắc con mở quạt
+B. Mẹ khen căn phòng
+C. Mẹ khoe thời tiết
+D. Mẹ hỏi nhiệt độ ngoài trời
+Đáp án: A
 Giải thích: Từ hoàn cảnh con chưa mở quạt, ta suy ra mẹ muốn con bật quạt.

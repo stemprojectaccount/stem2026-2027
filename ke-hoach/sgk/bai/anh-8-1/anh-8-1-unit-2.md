@@ -55,6 +55,42 @@ Mẫu câu: **S1 + V + trạng từ so sánh + than + S2**.
 
 Từ *picture* /ˈpɪktʃə/ có cả hai âm: /ɪ/ ở đầu, /ə/ ở cuối.
 
+**Từ vựng chủ đề mở rộng**
+- **paddy field** /ˈpædi fiːld/ (n): ruộng lúa
+- **buffalo** /ˈbʌfələʊ/ (n): con trâu
+- **crop** /krɒp/ (n): cây trồng, vụ mùa
+- **orchard** /ˈɔːtʃəd/ (n): vườn cây ăn quả
+- **livestock** /ˈlaɪvstɒk/ (n): gia súc, vật nuôi
+- **peaceful** /ˈpiːsfl/ (adj): yên bình
+- **rural** /ˈrʊərəl/ (adj): thuộc nông thôn
+- **vast** /vɑːst/ (adj): rộng lớn
+- **pick** /pɪk/ (v): hái
+- **generous** /ˈdʒenərəs/ (adj): hào phóng
+
+**Ngữ pháp: so sánh bằng as ... as**
+- Khẳng định: S + be + as + tính từ + as. Phủ định: S + be + not as/so + tính từ + as. Trạng từ: S + V + as + trạng từ + as.
+- Đúng: Life in the village is as peaceful as a lake. The city is not as quiet as the countryside. He works as hard as his father.
+- Sai: as more peaceful as / as peaceful than. Giữa as và as chỉ dùng dạng gốc của tính từ, trạng từ.
+
+**Conversation** (luyện nói theo cặp)
+A: Do you like life in the countryside, Hung?
+B: Yes, I do. It is as peaceful as a garden.
+A: Is it as convenient as the city?
+B: No, it isn't. The shops are not as near as in the city.
+A: What do you do after school?
+B: I help my parents feed the buffalo and pick fruit.
+A: That sounds hard.
+B: It is, but I run as fast as the dog in the yard!
+Tự nói: so sánh cuộc sống ở quê và thành phố bằng as ... as và not as ... as.
+
+**Reading**
+My grandparents live in a small village near the rice fields. Every summer, I stay with them for two weeks. Life there is not as busy as in my city. People get up early, and they work in the paddy fields or take care of their buffaloes. In the evening, the air is as fresh as spring, and the sky is full of stars. Neighbours know each other well and help one another when they harvest rice. I can't use the internet there as often as I do at home, but I never feel bored. I think the countryside is a wonderful place for children to grow up.
+Từ khó: paddy field (ruộng lúa), harvest (thu hoạch), fresh (trong lành, tươi), neighbour (hàng xóm).
+
+**Writing**
+Khung 5 câu: (1) My grandparents live in ... (2) Life there is as ... as ... (3) It is not as ... as ... in the city. (4) People ... (5) I like/don't like it because ...
+Mẫu: My grandparents live in a village. Life there is as peaceful as a park. It is not as noisy as in the city. People often grow rice and vegetables. I like it because the air is fresh.
+
 ## Ví dụ
 **Ví dụ 1.** Viết một câu so sánh: Mr Hai ploughs his field in two hours. Mr Nam ploughs a field of the same size in four hours.
 Bước 1. Cùng một việc, ông Hai làm mất ít giờ hơn, tức là nhanh hơn.
@@ -107,3 +143,19 @@ C. Thank you. I'm glad you like it.
 D. Yes, I'd love to come there.
 Đáp án: C
 Giải thích: Đây là lời khen. Em cảm ơn và nói mình vui vì bạn thích nơi đó.
+
+5. According to the reading, how is the air in the village in the evening?
+A. It is as hot as summer.
+B. It is not as clean as in the city.
+C. It is as fresh as spring.
+D. It is full of smoke.
+Đáp án: C
+Giải thích: Bài đọc nói: the air is as fresh as spring.
+
+6. Choose the correct sentence.
+A. The village is more peaceful as the city.
+B. The village is as peaceful than the city.
+C. The village is as more peaceful as the city.
+D. The village is as peaceful as the city.
+Đáp án: D
+Giải thích: So sánh bằng dùng as + tính từ gốc + as. Các câu A, B, C trộn lẫn cấu trúc so sánh hơn.

@@ -1,0 +1,12 @@
+khtn-7-1-lesson-1 | BACDCA |
+khtn-7-1-lesson-3 | DBACAD |
+khtn-7-1-lesson-6 | BADCBD |
+khtn-7-1-lesson-7 | CADBBC |
+khtn-7-1-lesson-10 | CADBBA |
+khtn-7-1-lesson-12 | BCADAB |
+khtn-7-1-lesson-13 | CADBAC |
+khtn-7-1-lesson-15 | BCADCA | "Hai tia AC và BD (nối mép trên với mép trên, mép dưới với mép dưới) giới hạn vùng tối ở giữa. Hai tia chéo AD và BC mở rộng thêm hai dải hai bên (vùng nửa tối)" → ngược: tia chéo AD và BC giới hạn vùng tối, còn AC và BD giới hạn phía ngoài của vùng nửa tối; "vùng nửa tối rộng hơn khi vật càng gần màn" → vật càng xa màn (càng gần nguồn) thì nửa tối càng rộng; câu 6 đáp án đúng là A (AD, BC giới hạn vùng tối), không phải "hai bên ngoài vùng nửa tối"
+khtn-7-1-lesson-16 | CADBBB |
+khtn-7-1-lesson-19 | BCADAB |
+khtn-7-2-lesson-22 | CABDCB |
+khtn-7-2-lesson-31 | BCADBD |

@@ -25,9 +25,28 @@ Sau khi nêu nguy cơ, tác giả đề cập khả năng chuyển đổi cách 
 
 Lời kêu gọi hướng tới nhiều nhóm, trong đó có thanh niên. Việc nhắc tới tương lai của thế hệ trẻ đưa vấn đề toàn cầu về gần cuộc sống của người nghe.
 
+**Đánh giá tính đúng sai của một vấn đề.** Hỏi lần lượt:
+1. Căn cứ: có bằng chứng đáng tin (số liệu, nguồn khoa học, sự việc kiểm chứng được) không?
+2. Lí lẽ: từ bằng chứng có suy ra được kết luận không, có bước nhảy vội không?
+3. Phạm vi: nhận định đúng trong điều kiện nào, với ai?
+4. Ý kiến khác: đã được xét chưa?
+Sau đó kết luận mức độ: đúng, đúng một phần, chưa đủ căn cứ hoặc sai.
+
+**Người đọc có thể tiếp nhận khác nhau.** Hiểu biết, kinh nghiệm, hoàn cảnh sống khác nhau nên cùng một vấn đề có thể được hiểu khác nhau. Khi bàn luận: nêu cách hiểu của mình kèm căn cứ trong văn bản; tôn trọng cách hiểu khác; tìm điểm chung; chỉ bác bỏ khi có lí lẽ.
+
 ## Ví dụ
 
 **Phân tích cách xưng hô.** Khi dùng từ “chúng ta”, người phát biểu đặt mình cùng phía với người nghe. Cách gọi ấy khiến trách nhiệm trở thành việc chung, đồng thời tạo cơ sở để ông đề nghị từng nhóm góp sức theo khả năng.
+
+**Ví dụ 2.** Đánh giá nhận định: “Biến đổi khí hậu chỉ là chuyện của vài nước giàu.”
+Bước 1. Căn cứ: bài phát biểu nói rằng những người ít gây ra vấn đề lại có thể chịu thiệt hại nặng nề.
+Bước 2. Lí lẽ: nếu hậu quả lan tới nhiều nơi, thì không thể nói đó chỉ là chuyện của vài nước.
+Bước 3. Kết luận: nhận định này chưa đủ căn cứ, sai về phạm vi ảnh hưởng.
+
+**Ví dụ 3.** Hai cách hiểu cùng một câu: “Mỗi người cần góp sức ứng phó biến đổi khí hậu.”
+- An hiểu: đây là việc của người lớn và chính phủ.
+- Bình hiểu: học sinh cũng làm được, như tiết kiệm điện, trồng cây.
+Bàn luận: văn bản nhắc tới nhiều nhóm, trong đó có thanh niên, nên cách hiểu của Bình có căn cứ. An đúng ở chỗ những quyết định lớn thuộc về người có quyền. Hai cách hiểu bổ sung nhau.
 
 ## Dễ nhầm
 
@@ -73,3 +92,18 @@ D. Cần hỗ trợ cộng đồng dễ bị tổn thương
 Đáp án: D
 Giải thích: Câu nêu việc cần làm.
 
+5. Khi đánh giá một nhận định đúng hay sai, bước nào quan trọng?
+A. Chọn nhận định có nhiều người thích nhất
+B. Xem bằng chứng có đáng tin và lí lẽ có hợp lí không
+C. Chỉ tin lời người nổi tiếng
+D. Bỏ qua ý kiến trái chiều
+Đáp án: B
+Giải thích: Đánh giá phải dựa vào căn cứ và lí lẽ, đồng thời xét cả ý kiến khác.
+
+6. Vì sao cùng một văn bản, hai bạn có thể hiểu khác nhau?
+A. Vì văn bản luôn sai
+B. Vì một bạn không biết đọc
+C. Vì tác giả cố ý viết khó hiểu
+D. Vì hiểu biết, kinh nghiệm và hoàn cảnh của mỗi người khác nhau
+Đáp án: D
+Giải thích: Người đọc đem kinh nghiệm riêng vào việc hiểu, nên có thể có nhiều cách hiểu hợp lí.

@@ -1,6 +1,7 @@
 ---
 id: khtn-7-2-lesson-41
 title: Một số yếu tố ảnh hưởng và điều hoà, điều khiển sinh sản ở sinh vật
+checked: yes
 nguon: gemini
 timanh: plant growth factors; greenhouse control
 images:
@@ -92,8 +93,8 @@ Giải thích: Thiếu dinh dưỡng khiến cơ thể không đủ năng lượ
 
 4. Ứng dụng nào sau đây không dùng để điều khiển sinh sản ở động vật?
 A. Tiêm hormone sinh dục nhân tạo để kích thích rụng trứng
-B. Chiếu đèn sưởi ấm chuồng nuôi vào những ngày mùa đông
-C. Cho động vật ăn uống đầy đủ chất dinh dưỡng theo từng lứa tuổi
+B. Thụ tinh nhân tạo cho bò để nhân nhanh giống tốt
+C. Thay đổi thời gian chiếu sáng trong chuồng để gà đẻ nhiều trứng
 D. Cắt tỉa cành cây ăn quả sau mỗi vụ thu hoạch để kích thích nảy chồi
 Đáp án: D
 Giải thích: Cắt tỉa cành cây là biện pháp tác động lên thực vật, không phải là ứng dụng điều khiển sinh sản ở động vật.

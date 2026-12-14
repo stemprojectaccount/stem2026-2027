@@ -79,15 +79,15 @@ B. Ngôn ngữ không hợp với thời đại và địa vị nhân vật
 C. Truyện lịch sử không được có lời thoại của quan
 D. Nhân vật quan không được nói chuyện với vua
 5. Muốn xác định chủ đề của một truyện, nên dựa vào căn cứ nào?
-A. Chỉ dựa vào tên tác giả
-B. Nhan đề, nhân vật, sự việc chính và chi tiết nổi bật
-C. Số trang của truyện
-D. Ý kiến đoán của người ngoài
+A. Số trang của truyện
+B. Ý kiến đoán của người ngoài
+C. Chỉ dựa vào tên tác giả
+D. Nhan đề, nhân vật, sự việc chính và chi tiết nổi bật
 6. Thông điệp của tác phẩm là gì?
-A. Số lần nhân vật xuất hiện
-B. Điều nhà văn muốn nhắn gửi người đọc
-C. Tên của chương cuối
-D. Số từ trong truyện
+A. Số từ trong truyện
+B. Số lần nhân vật xuất hiện
+C. Điều nhà văn muốn nhắn gửi người đọc
+D. Tên của chương cuối
 
 ### van-8-1-item-003 (Ngữ văn 8: Lá cờ thêu sáu chữ vàng (trích, Nguyễn Huy Tưởng))
 ## Mục tiêu
@@ -170,15 +170,15 @@ B. Việc có một người tên là Trần Quốc Toản
 C. Những ý nghĩ của Quốc Toản khi đứng trên bến
 D. Việc vua Trần họp các vương hầu
 5. Nhan đề nào dưới đây hợp với truyện kể về một thiếu niên quyết đi đánh giặc dù bị coi là nhỏ tuổi?
-A. Một ngày ở bến sông
-B. Chiếc áo mới của em
-C. Lá cờ thêu sáu chữ vàng
-D. Mùa gặt đã về
+A. Lá cờ thêu sáu chữ vàng
+B. Mùa gặt đã về
+C. Một ngày ở bến sông
+D. Chiếc áo mới của em
 6. Cách đặt nhan đề nào đúng yêu cầu ngắn gọn, sát nội dung và gợi hình ảnh?
-A. Những điều mà tôi muốn viết về bà của tôi trong ngày mưa to
-B. Tiếng chổi của bà
-C. Văn bản số 1
-D. Bài viết về bà
+A. Văn bản số 1
+B. Bài viết về bà
+C. Những điều mà tôi muốn viết về bà của tôi trong ngày mưa to
+D. Tiếng chổi của bà
 
 ### van-8-1-item-007 (Ngữ văn 8: Ta đi tới (trích, Tố Hữu))
 ## Mục tiêu
@@ -263,10 +263,10 @@ B. Cho thấy nhà thơ viết sai chính tả
 C. Tạo sắc thái thân mật với miền Trung, miền Nam
 D. Giúp câu thơ ngắn hơn một tiếng
 5. Cảm hứng chủ đạo của một bài thơ là gì?
-A. Cảm xúc, thái độ nổi bật xuyên suốt cả bài
-B. Cảm xúc ở một câu thơ bất kì
-C. Số câu thơ trong bài
-D. Tên của tác giả bài thơ
+A. Cảm xúc ở một câu thơ bất kì
+B. Số câu thơ trong bài
+C. Tên của tác giả bài thơ
+D. Cảm xúc, thái độ nổi bật xuyên suốt cả bài
 6. Muốn xác định cảm hứng chủ đạo, cách làm nào hợp lí nhất?
 A. Chỉ đọc câu đầu rồi suy ra
 B. Đếm số lần xuất hiện của từ "đường"
@@ -368,10 +368,10 @@ B. Hỏi một bạn rồi chép theo, không cần xem lại
 C. Viết rằng ngôi đền không rõ lịch sử
 D. Tra lại bảng giới thiệu hoặc nguồn tin cậy
 5. Văn bản chủ yếu kể diễn biến một chuyến đi, kèm cảm nghĩ, thuộc kiểu nào?
-A. Nghị luận
-B. Tự sự kết hợp miêu tả, biểu cảm
-C. Văn bản thông tin thuần tuý
-D. Chỉ miêu tả
+A. Chỉ miêu tả
+B. Nghị luận
+C. Tự sự kết hợp miêu tả, biểu cảm
+D. Văn bản thông tin thuần tuý
 6. Dấu hiệu nào cho biết một văn bản là nghị luận?
 A. Có nhiều từ láy gợi hình
 B. Có luận đề, luận điểm, lí lẽ và bằng chứng
@@ -474,10 +474,10 @@ B. Ghi từ khoá, đánh số ý chính, dùng mũi tên cho quan hệ nguyên 
 C. Không ghi gì để tập trung nhìn người nói
 D. Chỉ ghi tên người thuyết trình
 6. Bản tóm tắt bài thuyết trình cần đạt yêu cầu nào?
-A. Dài bằng bài gốc
-B. Thêm ý kiến riêng của người tóm tắt vào như ý của người nói
-C. Ngắn gọn, đủ ý chính, dùng lời của mình và giữ đúng ý người nói
-D. Chỉ nêu tên đề tài
+A. Ngắn gọn, đủ ý chính, dùng lời của mình và giữ đúng ý người nói
+B. Chỉ nêu tên đề tài
+C. Dài bằng bài gốc
+D. Thêm ý kiến riêng của người tóm tắt vào như ý của người nói
 
 ### van-8-1-unit-2 (Ngữ văn 8: Vẻ đẹp cổ điển)
 ## Mục tiêu
@@ -561,10 +561,10 @@ B. Vài chiếc thuyền lác đác trên sông
 C. Trên sông có vài chiếc thuyền nhỏ
 D. Những chiếc thuyền neo lại bên bờ sông
 5. Từ nào là từ tượng hình trong câu "Ông cụ lom khom bước ra sân"?
-A. Ông cụ
-B. Lom khom
-C. Bước
-D. Sân
+A. Sân
+B. Ông cụ
+C. Lom khom
+D. Bước
 6. Tác dụng chung của từ tượng hình và từ tượng thanh trong văn bản là gì?
 A. Làm câu văn khó hiểu hơn
 B. Làm câu văn sinh động, gợi hình ảnh và âm thanh
@@ -671,10 +671,10 @@ B. Mở bài, thân bài, kết bài, phụ lục
 C. Sáu phần bằng nhau
 D. Không có bố cục
 6. Mạch cảm xúc của bài Thu điếu được nhận xét đúng nhất là gì?
-A. Từ nội tâm ra ngoại cảnh rồi dừng ở cảnh
-B. Từ vui tươi sang giận dữ
-C. Từ cảnh thu thanh vắng lắng vào nỗi niềm của người câu
-D. Giữ nguyên một cảm xúc ở mọi câu, không thay đổi gì
+A. Giữ nguyên một cảm xúc ở mọi câu, không thay đổi gì
+B. Từ nội tâm ra ngoại cảnh rồi dừng ở cảnh
+C. Từ vui tươi sang giận dữ
+D. Từ cảnh thu thanh vắng lắng vào nỗi niềm của người câu
 
 ### van-8-1-item-020 (Ngữ văn 8: Thực hành tiếng Việt)
 ## Mục tiêu
@@ -751,15 +751,15 @@ B. Ca Huế biểu diễn các nghệ nhân trên sông Hương.
 C. Trên sông Hương, ca Huế biểu diễn.
 D. Các nghệ nhân được ca Huế biểu diễn trên sông Hương.
 5. Câu nào dưới đây là câu hỏi tu từ?
-A. Mấy giờ lớp mình bắt đầu học?
-B. Bạn mượn quyển sách này từ bao giờ?
-C. Chẳng lẽ chúng ta để môi trường mỗi ngày một ô nhiễm?
-D. Cô giáo hỏi: Ai chưa nộp bài?
+A. Cô giáo hỏi: Ai chưa nộp bài?
+B. Mấy giờ lớp mình bắt đầu học?
+C. Bạn mượn quyển sách này từ bao giờ?
+D. Chẳng lẽ chúng ta để môi trường mỗi ngày một ô nhiễm?
 6. Tác dụng chính của câu hỏi tu từ là gì?
-A. Chỉ để người nghe cung cấp thông tin
-B. Làm câu văn dài hơn
-C. Đổi chủ ngữ thành vị ngữ
-D. Khẳng định hoặc phủ định mạnh, bộc lộ cảm xúc, gợi suy nghĩ
+A. Làm câu văn dài hơn
+B. Đổi chủ ngữ thành vị ngữ
+C. Khẳng định hoặc phủ định mạnh, bộc lộ cảm xúc, gợi suy nghĩ
+D. Chỉ để người nghe cung cấp thông tin
 
 ### van-8-1-item-025 (Ngữ văn 8: Trình bày ý kiến về một vấn đề xã hội (một sản phẩm văn hoá truyền thống trong cuộc sống hiện tại))
 ## Mục tiêu
@@ -824,15 +824,15 @@ B. Kéo dài thời gian trình bày để đáp ứng đủ số phút quy đ�
 C. Giúp người nghe ghi nhớ chính xác từng con số và tên gọi của sản phẩm.
 D. Thể hiện sự hiểu biết rộng của người nói về tất cả các lĩnh vực đời sống.
 5. Cách dùng slide nào hợp lí khi trình bày ý kiến?
-A. Chép toàn bộ bài nói lên slide rồi đọc lại
-B. Mỗi slide một ý chính, chữ ngắn gọn, dễ đọc
-C. Dùng thật nhiều màu và hiệu ứng để gây chú ý
-D. Không cần kiểm tra thiết bị trước khi nói
+A. Dùng thật nhiều màu và hiệu ứng để gây chú ý
+B. Không cần kiểm tra thiết bị trước khi nói
+C. Chép toàn bộ bài nói lên slide rồi đọc lại
+D. Mỗi slide một ý chính, chữ ngắn gọn, dễ đọc
 6. Trước giờ trình bày, việc nào cần làm?
-A. Mở thử file, kiểm tra máy chiếu và chuẩn bị bản dự phòng
-B. Thay hết hình ảnh bằng chữ
-C. Học thuộc từng chữ trên slide mà không cần luyện nói
-D. Chỉ chuẩn bị slide mà không cần dàn ý
+A. Học thuộc từng chữ trên slide mà không cần luyện nói
+B. Chỉ chuẩn bị slide mà không cần dàn ý
+C. Mở thử file, kiểm tra máy chiếu và chuẩn bị bản dự phòng
+D. Thay hết hình ảnh bằng chữ
 
 ### van-8-1-item-032 (Ngữ văn 8: Thực hành tiếng Việt)
 ## Mục tiêu
@@ -908,15 +908,15 @@ B. Từ ghép chính phụ
 C. Từ ghép đẳng lập
 D. Từ láy toàn bộ
 5. Từ nào có nghĩa là "không có hình dạng"?
-A. Hữu hình
-B. Vô tư
-C. Vô hình
-D. Hữu ích
+A. Hữu ích
+B. Hữu hình
+C. Vô tư
+D. Vô hình
 6. Yếu tố "hữu" trong từ "hữu ích" có nghĩa gì?
-A. Bạn bè
-B. Có
-C. Không
-D. Bên phải
+A. Có
+B. Không
+C. Bên phải
+D. Bạn bè
 
 ### van-8-1-item-033 (Ngữ văn 8: Tinh thần yêu nước của nhân dân ta (Hồ Chí Minh))
 ## Mục tiêu
@@ -984,15 +984,15 @@ B. Phê phán những biểu hiện lơ là, mất cảnh giác trong chiến đ
 C. Cổ vũ và khơi dậy sức mạnh đoàn kết, tinh thần yêu nước của toàn dân.
 D. Giới thiệu truyền thống văn hóa lâu đời của các dân tộc Việt Nam.
 5. Luận đề của văn bản nghị luận là gì?
-A. Một câu dẫn chứng
-B. Vấn đề chính mà cả văn bản bàn tới
-C. Tên tác giả
-D. Một từ ngữ khó
+A. Vấn đề chính mà cả văn bản bàn tới
+B. Tên tác giả
+C. Một từ ngữ khó
+D. Một câu dẫn chứng
 6. Trong lập luận, "bằng chứng" khác "lí lẽ" ở chỗ nào?
-A. Bằng chứng là lời giải thích chung, lí lẽ là số liệu
-B. Bằng chứng là sự việc, con người, số liệu thực tế; lí lẽ là lời giải thích vì sao ý đúng
-C. Hai khái niệm hoàn toàn giống nhau
-D. Bằng chứng chỉ có ở phần mở bài
+A. Hai khái niệm hoàn toàn giống nhau
+B. Bằng chứng chỉ có ở phần mở bài
+C. Bằng chứng là lời giải thích chung, lí lẽ là số liệu
+D. Bằng chứng là sự việc, con người, số liệu thực tế; lí lẽ là lời giải thích vì sao ý đúng
 
 ### van-8-1-item-034 (Ngữ văn 8: Thực hành tiếng Việt)
 ## Mục tiêu
@@ -1055,10 +1055,10 @@ B. Một việc mới của tổ Ba
 C. Ngày trực nhật
 D. Kết quả chung
 5. Đoạn văn diễn dịch có câu chủ đề ở vị trí nào?
-A. Đầu đoạn
-B. Cuối đoạn
-C. Giữa đoạn
-D. Không có
+A. Cuối đoạn
+B. Giữa đoạn
+C. Không có
+D. Đầu đoạn
 6. Đoạn văn có các câu cụ thể trước rồi mới nêu câu khái quát ở cuối là đoạn nào?
 A. Diễn dịch
 B. Song song

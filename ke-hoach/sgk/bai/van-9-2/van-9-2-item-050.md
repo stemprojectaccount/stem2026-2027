@@ -1,7 +1,6 @@
 ---
 id: van-9-2-item-050
 title: Thực hành tiếng Việt
-checked: yes
 timanh: student writing notebook; Vietnamese handwriting
 images:
   - Tokio Happo-En Bonsai-20091016-RM-100259.jpg | Cây thông đen Nhật Bản bonsai tại Tokyo.
@@ -22,11 +21,22 @@ Mở rộng cấu trúc câu là thêm từ ngữ để câu có nhiều thông 
 - Dùng cụm chủ ngữ – vị ngữ làm một thành phần của câu: “Bạn đến khiến em rất vui.” Ở đây “bạn đến” là một cụm chủ ngữ – vị ngữ làm chủ ngữ.
 - Chỉ thêm thông tin cần thiết, tránh làm câu dài và rối.
 
+**Thay đổi trật tự các thành phần câu.** Trong câu tiếng Việt, một số thành phần có thể đổi chỗ mà ý chính vẫn giữ nguyên.
+- Đưa trạng ngữ lên đầu hoặc đặt cuối câu: “Hoa đào nở rộ trước sân.” thành “Trước sân, hoa đào nở rộ.”
+- Đảo vị ngữ lên trước chủ ngữ để nhấn mạnh trạng thái: “Ánh nắng lấp lánh trên mặt hồ.” thành “Lấp lánh trên mặt hồ là ánh nắng.”
+- Đưa thành phần cần nhấn mạnh lên đầu câu: “Em nhớ nhất tiếng sáo diều.” thành “Tiếng sáo diều, em nhớ nhất.”
+Tác dụng: nhấn mạnh ý, gợi hình ảnh, làm nhịp câu thay đổi, giúp câu nối với câu trước. Lưu ý: không đổi chỗ khiến câu khó hiểu hoặc sai nghĩa.
+
 ## Ví dụ
 **Ví dụ 1.** Mở rộng câu “Cây mai nở hoa.”
 Bước 1. Thêm trạng ngữ: “Sáng mồng Một, cây mai nở hoa.”
 Bước 2. Mở rộng cụm danh từ: “Sáng mồng Một, cây mai trước sân nhà ông nở hoa.”
 Bước 3. So sánh: câu mới cho biết thêm thời gian, vị trí và chủ nhân của cây.
+
+**Ví dụ 2.** Thay đổi trật tự câu “Tiếng sáo vọng lại từ xa.”
+Bước 1. Đưa trạng ngữ lên đầu: “Từ xa, tiếng sáo vọng lại.”
+Bước 2. So sánh: câu mới nhấn mạnh khoảng cách xa, gợi cảm giác tiếng sáo đến từ từ.
+Bước 3. Kết luận: nghĩa cơ bản không đổi, nhưng điểm nhấn thay đổi.
 
 ## Dễ nhầm
 - Thêm nhiều từ nhưng trùng ý, ví dụ “nở rộ rất rộ”.
@@ -68,3 +78,19 @@ C. Tránh dùng vị ngữ
 D. Diễn đạt cụ thể, đầy đủ hơn
 Đáp án: D
 Giải thích: Thành phần được thêm vào giúp câu có thông tin cụ thể hơn.
+
+5. Câu “Lấp lánh trên mặt hồ là ánh nắng.” được tạo ra bằng cách nào?
+A. Thêm trạng ngữ chỉ nguyên nhân
+B. Đảo vị ngữ lên trước chủ ngữ
+C. Bỏ hết chủ ngữ
+D. Đổi thành câu hỏi
+Đáp án: B
+Giải thích: Vị ngữ “lấp lánh trên mặt hồ” đứng trước chủ ngữ “ánh nắng” để nhấn mạnh trạng thái.
+
+6. Thay đổi trật tự thành phần câu có tác dụng gì?
+A. Làm câu sai ngữ pháp
+B. Làm mất thông tin của câu
+C. Biến mọi câu thành câu ghép
+D. Nhấn mạnh ý, thay đổi nhịp và điểm nhấn của câu
+Đáp án: D
+Giải thích: Đổi chỗ thành phần giúp nhấn mạnh phần quan trọng mà vẫn giữ ý chính.

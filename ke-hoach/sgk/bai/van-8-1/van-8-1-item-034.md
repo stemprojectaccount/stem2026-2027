@@ -83,11 +83,11 @@ D. Kết quả chung
 Giải thích: Sân trường sạch và xanh hơn là thành quả chung.
 
 5. Đoạn văn diễn dịch có câu chủ đề ở vị trí nào?
-A. Đầu đoạn
-B. Cuối đoạn
-C. Giữa đoạn
-D. Không có
-Đáp án: A
+A. Cuối đoạn
+B. Giữa đoạn
+C. Không có
+D. Đầu đoạn
+Đáp án: D
 Giải thích: Diễn dịch đi từ ý khái quát ở đầu đến các ý cụ thể phía sau.
 
 6. Đoạn văn có các câu cụ thể trước rồi mới nêu câu khái quát ở cuối là đoạn nào?

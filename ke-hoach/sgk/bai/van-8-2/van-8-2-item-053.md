@@ -27,11 +27,30 @@ Em có bao giờ tự hỏi vì sao mưa đá lại xuất hiện vào mùa hè 
 - Kết thúc: Khẳng định ý nghĩa của hiện tượng và đưa ra bài học hoặc lời khuyên ứng xử phù hợp cho con người.
 - Ngôn ngữ: Sử dụng từ ngữ khách quan, chính xác, kết hợp các phương thức biểu đạt như giải thích và miêu tả.
 
+**Đặc điểm hai kiểu văn bản thuyết minh**
+
+| Tiêu chí | Giải thích hiện tượng tự nhiên | Giới thiệu sách, phim |
+|---|---|---|
+| Mục đích | Giúp người đọc hiểu nguyên nhân, diễn biến | Giúp người đọc biết nội dung, giá trị, quyết định có nên đọc/xem |
+| Nội dung | Khái niệm, nguyên nhân, quá trình, tác động | Thông tin về tác phẩm, tác giả, nội dung chính, điểm hay, đối tượng phù hợp |
+| Cách trình bày | Theo trình tự nhân quả, thời gian | Theo bố cục: giới thiệu chung, nội dung, đánh giá |
+| Ngôn ngữ | Khách quan, chính xác | Rõ ràng, có thể kèm nhận xét, khơi gợi |
+
+**Hướng dẫn viết bài giới thiệu sách**
+1. Chọn sách em đã đọc; ghi tên sách, tác giả, thể loại, nhà xuất bản (nếu biết chắc).
+2. Lập dàn ý: mở bài (giới thiệu chung); thân bài (nội dung chính không kể hết, điểm hay, nhân vật hoặc kiến thức nổi bật); kết bài (đánh giá, lời mời đọc).
+3. Viết bằng lời của mình, không chép lời bìa sách; thông tin phải chính xác.
+4. Đọc lại, sửa lỗi.
+
 ## Ví dụ
 **Ví dụ 1.** Em muốn viết bài thuyết minh về hiện tượng mưa axit.
 Bước 1. Xác định đề tài là mưa axit và mục đích giải thích nguyên nhân do khói thải công nghiệp.
 Bước 2. Lập dàn ý ba phần gồm mở đầu, giải thích nguyên nhân, tác hại và kết luận.
 Bước 3. Viết bài bằng lời văn rõ ràng, dùng số liệu và thuật ngữ khoa học chính xác.
+
+**Ví dụ 2.** Đoạn giải thích hiện tượng tự nhiên (tự viết): Cầu vồng xuất hiện khi ánh sáng mặt trời đi qua những giọt nước nhỏ trong không khí. Ánh sáng bị khúc xạ, phản xạ rồi tách thành nhiều màu nên ta thấy dải màu cong trên trời. Vì vậy, cầu vồng thường xuất hiện lúc vừa mưa xong và có nắng.
+
+**Ví dụ 3.** Đoạn giới thiệu sách (tự viết): *Dế Mèn phiêu lưu kí* của Tô Hoài là truyện dành cho thiếu nhi, kể hành trình khám phá thế giới của chú dế. Truyện giúp người đọc hiểu giá trị của sự khiêm tốn và tình bạn. Em nghĩ các bạn học sinh lớp 6, 7 sẽ thích cuốn sách này.
 
 ## Dễ nhầm
 - Nhầm lẫn giữa văn bản thuyết minh giải thích hiện tượng tự nhiên với văn bản tự sự kể chuyện.
@@ -73,3 +92,19 @@ C. Viết bằng thơ ca với nhịp điệu uyển chuyển và nhiều biện
 D. Sử dụng đại từ xưng hô thân mật để trò chuyện trực tiếp với người đọc.
 Đáp án: B
 Giải thích: Văn bản thuyết minh đòi hỏi tính khách quan, chính xác và khoa học nên cần dùng từ ngữ rõ ràng, đúng chuẩn mực.
+
+5. Mục đích chính của bài giới thiệu sách là gì?
+A. Chỉ nêu giá bán
+B. Chỉ khen tác giả
+C. Chép lại toàn bộ nội dung sách
+D. Giúp người đọc biết nội dung, giá trị sách để quyết định đọc
+Đáp án: D
+Giải thích: Bài giới thiệu sách cần cung cấp thông tin và gợi hứng thú đọc.
+
+6. Đoạn nào là đoạn giải thích hiện tượng tự nhiên?
+A. Sáng nay em thấy bầu trời rất đẹp
+B. Em rất thích cầu vồng
+C. Hôm qua chúng em đi chơi công viên
+D. Cầu vồng xuất hiện khi ánh sáng đi qua những giọt nước nhỏ và bị tách thành nhiều màu
+Đáp án: D
+Giải thích: Đoạn A nêu nguyên nhân và cơ chế của hiện tượng, đúng đặc điểm thuyết minh giải thích.

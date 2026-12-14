@@ -31,6 +31,12 @@ Khi đọc bài viết về một nhà văn, em gặp câu: "Cụ đã ra đi th
 - **Tác dụng:** thể hiện sự tôn trọng, đồng cảm, tế nhị trong giao tiếp; làm lời nói giàu hình ảnh, giàu cảm xúc; phù hợp với phong cách của nhà văn khi khắc hoạ con người, cảnh vật.
 - **Lưu ý khi dùng:** phải phù hợp hoàn cảnh giao tiếp, không lạm dụng vì dễ gây hiểu lầm hoặc làm mất đi sự chân thành, rõ ràng.
 
+**Sắc thái nghĩa của từ ngữ và việc lựa chọn từ ngữ**
+- Sắc thái nghĩa là phần nghĩa bổ sung bên cạnh nghĩa chính: trang trọng hay thân mật, tích cực hay tiêu cực, mạnh hay nhẹ, thanh nhã hay thông tục.
+- Các từ gần nghĩa có thể khác sắc thái: *chết, qua đời, hi sinh, toi* cùng nói về cái chết nhưng khác thái độ; *gầy, mảnh mai, gầy gò, còm nhom* cùng nói về thân hình nhưng khác nhau về khen chê; *ăn, xơi, chén* khác về mức độ lễ phép.
+- Cách chọn từ: (1) xác định nội dung cần nói; (2) xét đối tượng nghe và hoàn cảnh (nói với thầy cô, bạn bè, viết thư, viết báo cáo); (3) xét thái độ muốn bộc lộ (kính trọng, thân mật, phê phán); (4) thử thay từ, chọn từ làm câu tự nhiên nhất.
+- Chọn sai sắc thái dễ làm lời nói thiếu lịch sự, khó hiểu hoặc gây phản cảm.
+
 ## Ví dụ
 **Ví dụ 1.** Trong câu "Bà cụ đã về với đất mẹ sau những tháng năm tần tảo", tác giả dùng cách nói giảm nói tránh cho sự việc bà cụ qua đời.
 Bước 1. Xác định sự việc cần nói đến: bà cụ đã chết.
@@ -38,6 +44,13 @@ Bước 2. Nhận ra tác giả thay bằng hình ảnh "về với đất mẹ"
 Bước 3. Nêu tác dụng: thể hiện lòng kính trọng với người đã khuất, làm câu văn giàu cảm xúc.
 
 **Ví dụ 2.** Câu "Cô ấy không được nhanh nhẹn lắm trong công việc" dùng phủ định từ trái nghĩa thay cho "chậm chạp", giúp lời nhận xét nhẹ nhàng, tránh làm người nghe mất lòng.
+
+**Ví dụ 3.** Chọn từ thích hợp cho câu: Bà em đã ____ sau một thời gian ốm. (qua đời / toi mạng / chết)
+Bước 1. Hoàn cảnh: nói về người thân đã mất, cần trang trọng.
+Bước 2. Loại "toi mạng" (thô tục, coi thường) và cân nhắc "chết" (trực tiếp, nặng).
+Bước 3. Chọn "qua đời".
+
+**Ví dụ 4.** So sánh: "Bạn Lan mảnh mai" và "Bạn Lan còm nhom". Cả hai nói về dáng người gầy, nhưng "mảnh mai" mang sắc thái khen, "còm nhom" mang sắc thái chê. Muốn khen, chọn từ thứ nhất.
 
 ## Dễ nhầm
 - Nhầm nói giảm nói tránh với nói quá. Nói quá phóng đại sự việc, còn nói giảm nói tránh làm nhẹ đi sự việc.
@@ -81,3 +94,19 @@ C. Khi viết văn bản khoa học cần thông tin chính xác, rõ ràng.
 D. Khi nói chuyện với người lớn tuổi.
 Đáp án: C
 Giải thích: Văn bản khoa học cần diễn đạt chính xác, rõ ràng nên không nên dùng nói giảm nói tránh vì dễ gây mơ hồ. Ba phương án còn lại đều là hoàn cảnh phù hợp.
+
+5. Từ nào mang sắc thái trang trọng, thích hợp khi nói về người đã mất?
+A. Ngoẻo
+B. Chết
+C. Toi
+D. Qua đời
+Đáp án: D
+Giải thích: "Qua đời" là cách nói trang trọng, tế nhị.
+
+6. Khi viết thư gửi thầy cô, em nên chọn từ nào cho hợp sắc thái?
+A. Thầy chén cơm thôi
+B. Thầy làm một bữa đi
+C. Chén cơm xong rồi em sẽ học
+D. Thầy dùng bữa ngon miệng ạ
+Đáp án: D
+Giải thích: "Dùng bữa" trang trọng, lịch sự, hợp khi nói với thầy cô.

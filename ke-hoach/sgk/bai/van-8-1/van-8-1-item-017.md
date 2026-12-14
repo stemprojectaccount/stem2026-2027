@@ -124,9 +124,9 @@ D. Không có bố cục
 Giải thích: Thất ngôn bát cú gồm tám câu chia bốn phần: đề, thực, luận, kết.
 
 6. Mạch cảm xúc của bài Thu điếu được nhận xét đúng nhất là gì?
-A. Từ nội tâm ra ngoại cảnh rồi dừng ở cảnh
-B. Từ vui tươi sang giận dữ
-C. Từ cảnh thu thanh vắng lắng vào nỗi niềm của người câu
-D. Giữ nguyên một cảm xúc ở mọi câu, không thay đổi gì
-Đáp án: C
+A. Giữ nguyên một cảm xúc ở mọi câu, không thay đổi gì
+B. Từ nội tâm ra ngoại cảnh rồi dừng ở cảnh
+C. Từ vui tươi sang giận dữ
+D. Từ cảnh thu thanh vắng lắng vào nỗi niềm của người câu
+Đáp án: D
 Giải thích: Phần đầu tả cảnh, phần kết hướng vào người câu và tâm sự.

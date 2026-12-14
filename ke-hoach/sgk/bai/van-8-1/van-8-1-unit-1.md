@@ -100,17 +100,17 @@ D. Nhân vật quan không được nói chuyện với vua
 Giải thích: Ngôn ngữ nhân vật phải hợp thời đại. Từ "ok" là cách nói hiện nay, người thời Trần không dùng.
 
 5. Muốn xác định chủ đề của một truyện, nên dựa vào căn cứ nào?
-A. Chỉ dựa vào tên tác giả
-B. Nhan đề, nhân vật, sự việc chính và chi tiết nổi bật
-C. Số trang của truyện
-D. Ý kiến đoán của người ngoài
-Đáp án: B
+A. Số trang của truyện
+B. Ý kiến đoán của người ngoài
+C. Chỉ dựa vào tên tác giả
+D. Nhan đề, nhân vật, sự việc chính và chi tiết nổi bật
+Đáp án: D
 Giải thích: Chủ đề phải suy ra từ chính văn bản: nhan đề, nhân vật, sự việc, chi tiết.
 
 6. Thông điệp của tác phẩm là gì?
-A. Số lần nhân vật xuất hiện
-B. Điều nhà văn muốn nhắn gửi người đọc
-C. Tên của chương cuối
-D. Số từ trong truyện
-Đáp án: B
+A. Số từ trong truyện
+B. Số lần nhân vật xuất hiện
+C. Điều nhà văn muốn nhắn gửi người đọc
+D. Tên của chương cuối
+Đáp án: C
 Giải thích: Thông điệp là bài học, lời nhắn mà tác phẩm gửi tới người đọc.

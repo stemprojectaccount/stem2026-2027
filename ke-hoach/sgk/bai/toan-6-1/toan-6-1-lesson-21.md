@@ -26,6 +26,15 @@ Một hình có thể không có trục, có một trục hoặc có nhiều tr�
 
 Để thử một hình trên giấy, chọn đường gấp dự kiến, gấp sao cho các phần tương ứng chồng lên nhau, quan sát đường viền. Chỉ cần một phần không khớp thì đường gấp ấy không phải trục đối xứng. Trong thực tế, lá cây hay công trình có thể chỉ gần đối xứng; hình toán học lý tưởng yêu cầu chồng khít.
 
+**Trục đối xứng trong hình ảnh tự nhiên.** Nhiều hình trong tự nhiên gần như đối xứng qua một đường thẳng: cánh bướm xoè ra, chiếc lá có gân giữa, bông hoa nhìn chính diện, con chuồn chuồn, khuôn mặt nhìn thẳng. Ảnh chụp là hình phẳng (hai chiều), nên ta tìm trục như với hình vẽ.
+
+**Cách xác định trục trên ảnh.**
+- Chọn một cặp điểm tương ứng ở hai bên (hai đầu cánh, hai mép lá), nối chúng thành đoạn $MM'$. Trục đối xứng đi qua trung điểm của $MM'$ và vuông góc với $MM'$.
+- Kiểm tra lại bằng cách đặt gương nhỏ lên đường dự đoán, hoặc in ảnh rồi gấp lại theo đường đó.
+- Hình tự nhiên chỉ đối xứng gần đúng, nên nếu hai nửa khác nhau rất ít vẫn nói là có trục (xấp xỉ).
+
+**Hoạt động.** Sưu tầm hoặc chụp 5 hình có trục đối xứng (lá, hoa, cánh bướm, đồ vật) rồi vẽ trục; ghi mỗi hình có bao nhiêu trục. Gấp tư tờ giấy theo hai nếp vuông góc, vẽ một góc hình và cắt rồi mở ra: hình có hai trục vuông góc và có tâm đối xứng là giao điểm hai nếp.
+
 ## Ví dụ
 **Ví dụ 1.** Tìm trục đối xứng của hình chữ nhật dài 8 cm, rộng 4 cm.
 
@@ -34,6 +43,10 @@ Bước 1: Đánh dấu trung điểm bốn cạnh. Bước 2: Nối từng cặ
 **Ví dụ 2.** Tạo một họa tiết đối xứng hình trái tim.
 
 Bước 1: Gấp đôi tờ giấy. Bước 2: Vẽ nửa trái tim sát đường gấp. Bước 3: Cắt theo đường vẽ bằng kéo thủ công, mở giấy. Hai nửa chồng khít theo nếp gấp.
+
+**Ví dụ 3.** Ảnh một con bướm xoè cánh. Tìm trục và kiểm tra.
+
+Bước 1: Chọn hai điểm ở hai đầu cánh trên, kí hiệu M và M'. Bước 2: Nối $MM'$, lấy trung điểm I; đường thẳng qua I vuông góc $MM'$ cũng đi qua thân bướm. Bước 3: Gấp ảnh theo đường này, hai cánh chồng khít (gần đúng). Bướm có một trục đối xứng.
 
 ## Dễ nhầm
 - Chia hình thành hai phần có cùng diện tích chưa chắc tạo trục đối xứng.
@@ -77,3 +90,19 @@ C. 3
 D. 6
 Đáp án: C
 Giải thích: Mỗi đỉnh có một trục đi qua trung điểm cạnh đối diện.
+
+5. Chữ cái in hoa nào sau đây có đúng một trục đối xứng?
+A. H
+B. S
+C. O
+D. A
+Đáp án: D
+Giải thích: Chữ A chỉ có một trục dọc; H có hai trục, S không có trục, O (hình tròn) có vô số trục.
+
+6. Hai điểm M và M' đối xứng nhau qua trục d. Phát biểu nào đúng?
+A. d đi qua M
+B. d song song MM'
+C. d vuông góc MM' tại trung điểm của MM'
+D. d chia MM' theo tỉ lệ 1 : 2
+Đáp án: C
+Giải thích: Trục đối xứng là đường trung trực của đoạn nối hai điểm tương ứng.

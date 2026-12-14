@@ -116,11 +116,11 @@ D. Tra lại bảng giới thiệu hoặc nguồn tin cậy
 Giải thích: Thông tin lịch sử phải chính xác. Nếu không tra được thì bỏ chi tiết đó.
 
 5. Văn bản chủ yếu kể diễn biến một chuyến đi, kèm cảm nghĩ, thuộc kiểu nào?
-A. Nghị luận
-B. Tự sự kết hợp miêu tả, biểu cảm
-C. Văn bản thông tin thuần tuý
-D. Chỉ miêu tả
-Đáp án: B
+A. Chỉ miêu tả
+B. Nghị luận
+C. Tự sự kết hợp miêu tả, biểu cảm
+D. Văn bản thông tin thuần tuý
+Đáp án: C
 Giải thích: Bài có diễn biến theo trình tự nên tự sự là chính; miêu tả cảnh và nêu cảm xúc là yếu tố kết hợp.
 
 6. Dấu hiệu nào cho biết một văn bản là nghị luận?

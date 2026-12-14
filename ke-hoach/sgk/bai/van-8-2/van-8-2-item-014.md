@@ -85,11 +85,11 @@ D. Kết thúc bằng lời giảng giải của tác giả.
 Giải thích: Truyện kết thúc bất ngờ khi Xiu kể lại sự thật về chiếc lá, tạo sức hấp dẫn.
 
 5. Khi viết liên hệ bản thân sau khi đọc truyện, em nên làm gì?
-A. Chép lại toàn bộ truyện
-B. Nêu điều em rút ra, liên hệ việc thật và việc em sẽ làm
-C. Chỉ nhận xét về tác giả
-D. Viết thật dài với nhiều lời khuyên chung chung
-Đáp án: B
+A. Chỉ nhận xét về tác giả
+B. Viết thật dài với nhiều lời khuyên chung chung
+C. Chép lại toàn bộ truyện
+D. Nêu điều em rút ra, liên hệ việc thật và việc em sẽ làm
+Đáp án: D
 Giải thích: Phần liên hệ cần chân thành, cụ thể, nói về suy nghĩ và hành động của chính em.
 
 6. Câu nào thể hiện liên hệ bản thân rõ nhất?

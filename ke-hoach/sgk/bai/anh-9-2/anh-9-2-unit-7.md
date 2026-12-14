@@ -51,6 +51,43 @@ Em hãy tưởng tượng mình đang lên kế hoạch cho một chuyến đi n
 - Which natural wonder do you want to visit? – I want to visit Ha Long Bay because it is breathtaking.
 - What is the most famous waterfall in the world? – I think it is Niagara Falls.
 
+**Từ vựng chủ đề mở rộng**
+- **canyon** /ˈkænjən/ (n): hẻm núi
+- **glacier** /ˈɡlæsiə/ (n): sông băng
+- **volcano** /vɒlˈkeɪnəʊ/ (n): núi lửa
+- **coral reef** /ˈkɒrəl riːf/ (n): rạn san hô
+- **rainforest** /ˈreɪnfɒrɪst/ (n): rừng mưa nhiệt đới
+- **peak** /piːk/ (n): đỉnh núi
+- **erupt** /ɪˈrʌpt/ (v): phun trào
+- **spectacular** /spekˈtækjələ/ (adj): ngoạn mục
+- **stunning** /ˈstʌnɪŋ/ (adj): đẹp choáng ngợp
+- **creature** /ˈkriːtʃə/ (n): sinh vật
+
+**Ngữ pháp: one of the + so sánh nhất + danh từ số nhiều**
+- Công thức: one of the + adj-est/most + adj + danh từ số nhiều + động từ số ít (vì chủ ngữ là one).
+- Đúng: Ha Long Bay is one of the most beautiful places in Viet Nam. The Amazon is one of the largest rainforests.
+- Sai: one of the most beautiful place / one of the most beautiful places are... (động từ phải số ít: is).
+- Thêm in/of: the highest mountain in the world; the best of all.
+
+**Conversation** (luyện nói theo cặp)
+A: Which natural wonder would you like to visit?
+B: I'd like to visit a coral reef. It is one of the most colourful places on Earth.
+A: What can you see there?
+B: Fish, turtles and many kinds of coral.
+A: Is it safe to swim there?
+B: Yes, but we must not touch the coral.
+A: Why not?
+B: It is very delicate. We should protect it.
+Tự nói: nói một kì quan thiên nhiên em thích bằng one of the most ...; nói vì sao cần bảo vệ nó.
+
+**Reading**
+Natural wonders show us the power and beauty of our planet. Some of them are among the most spectacular places in the world. A coral reef is one of the most colourful ecosystems, because thousands of sea creatures live in it. A glacier is a huge river of ice that moves very slowly down a valley. A canyon is a deep valley with steep sides, which water has cut for millions of years. Unfortunately, many of these wonders are in danger because of pollution and climate change. Tourists also make the problem worse when they leave rubbish. If we want future generations to enjoy them, we must travel responsibly and protect them.
+Từ khó: ecosystem (hệ sinh thái), steep (dốc), climate change (biến đổi khí hậu), responsibly (một cách có trách nhiệm).
+
+**Writing**
+Khung 5 câu: (1) ... is one of the most ... places in the world. (2) You can see ... there. (3) It is in danger because ... (4) Visitors should ... (5) We must protect it because ...
+Mẫu: Ha Long Bay is one of the most beautiful places in the world. You can see many islands there. It is in danger because of pollution. Visitors should not throw rubbish into the sea. We must protect it because it belongs to everyone.
+
 ## Ví dụ
 **Ví dụ 1.** Viết câu so sánh nhất từ gợi ý: Ha Long Bay / beautiful / bay / Vietnam.
 Bước 1. Xác định tính từ dài hay ngắn: beautiful là tính từ dài nên dùng the most.
@@ -104,3 +141,19 @@ C. I want to visit Phong Nha Cave because it is breathtaking.
 D. It is in Vietnam.
 Đáp án: C
 Giải thích: Câu hỏi hỏi về kì quan muốn tham quan, nên trả lời nêu tên kì quan và lí do là phù hợp nhất.
+
+5. According to the reading, why are many natural wonders in danger?
+A. They are too old.
+B. Pollution and climate change harm them.
+C. No one visits them.
+D. They are too small.
+Đáp án: B
+Giải thích: Bài đọc nói many wonders are in danger because of pollution and climate change.
+
+6. Choose the correct sentence.
+A. The Amazon is one of the largest rainforest.
+B. The Amazon is one of the most large rainforests.
+C. The Amazon are one of the largest rainforests.
+D. The Amazon is one of the largest rainforests.
+Đáp án: D
+Giải thích: Cấu trúc đúng là one of the + so sánh nhất + danh từ số nhiều, động từ số ít is. Large là tính từ ngắn nên dùng largest.

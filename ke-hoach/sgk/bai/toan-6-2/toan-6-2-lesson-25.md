@@ -24,6 +24,10 @@ Phép cộng phân số có tính giao hoán, kết hợp và cộng với 0 kh�
 
 Nếu bài toán thực tế cho các phần của cùng một tổng hoặc cùng một đơn vị, dùng phép cộng để gộp các phần và phép trừ để tìm phần còn lại. Chỉ cộng được các số đo sau khi thống nhất đơn vị.
 
+**Số đối của một phân số.** Hai phân số gọi là đối nhau nếu tổng của chúng bằng 0. Số đối của $\frac ab$ kí hiệu là $-\frac ab$ và $-\frac ab=\frac{-a}{b}=\frac a{-b}$ (với $b\ne0$). Số đối của $\frac{-a}{b}$ là $\frac ab$. Số đối của 0 là 0. Số đối của số đối của một phân số là chính nó: $-\left(-\frac ab\right)=\frac ab$.
+
+**Cách tìm.** Giữ nguyên tử và mẫu, đổi dấu một lần (đổi dấu tử hoặc thêm dấu trừ phía trước). Kiểm tra bằng phép cộng: $\frac ab+\left(-\frac ab\right)=0$. Số đối cũng dùng để tìm số hạng chưa biết: nếu $x+\frac ab=0$ thì $x=-\frac ab$.
+
 ## Ví dụ
 **Ví dụ 1.** Tính $\frac{-3}{8}+\frac56$.
 
@@ -32,6 +36,14 @@ Bước 1: Mẫu chung nhỏ nhất là 24. Bước 2: $\frac{-3}{8}=\frac{-9}{2
 **Ví dụ 2.** Tính $\frac7{10}-(\frac25+\frac7{10})$.
 
 Bước 1: Bỏ ngoặc sau dấu trừ: $\frac7{10}-\frac25-\frac7{10}$. Bước 2: Ghép hai phân số đối nhau. Bước 3: Kết quả $-\frac25$.
+
+**Ví dụ 3.** Tìm số đối của $\frac57$, $\frac{-3}{8}$, $\frac{4}{-9}$ và số nguyên 6.
+
+Bước 1: Số đối của $\frac57$ là $-\frac57$. Bước 2: Số đối của $\frac{-3}{8}$ là $\frac38$. Bước 3: $\frac4{-9}=\frac{-4}{9}$ nên số đối là $\frac49$. Bước 4: Số nguyên $6=\frac61$ có số đối là $-6$. Kiểm tra: $\frac{-3}{8}+\frac38=0$.
+
+**Ví dụ 4.** Tìm $x$ biết $x+\frac3{5}=0$ và tính $\frac2{3}-\left(-\frac13\right)$.
+
+Bước 1: $x$ là số đối của $\frac35$, nên $x=-\frac35$. Bước 2: Trừ số âm bằng cộng số đối: $\frac23-\left(-\frac13\right)=\frac23+\frac13=1$.
 
 ## Dễ nhầm
 - Không cộng hoặc trừ cả hai mẫu: mẫu là kích thước của các phần bằng nhau.
@@ -75,3 +87,19 @@ C. $\frac76$
 D. $\frac23$
 Đáp án: B
 Giải thích: Hai số đối $\frac13$ và $-\frac13$ có tổng bằng 0.
+
+5. Tìm $x$ biết $x+\frac37=0$.
+A. $\frac37$
+B. $\frac73$
+C. $-\frac37$
+D. 0
+Đáp án: C
+Giải thích: $x$ là số đối của $\frac37$ nên $x=-\frac37$.
+
+6. Tính $\frac23-\left(-\frac13\right)$.
+A. 1
+B. $\frac13$
+C. $-\frac13$
+D. 3
+Đáp án: A
+Giải thích: $\frac23+\frac13=\frac33=1$.

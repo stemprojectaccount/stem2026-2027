@@ -29,9 +29,32 @@ Khi đọc một ý kiến, em có thể hỏi người viết đã đưa ra b�
 
 Khi viết, em sẽ luyện giải thích một hiện tượng tự nhiên hoặc trình bày kiến nghị để giải quyết một vấn đề gần gũi.
 
+**Phân biệt lí lẽ, bằng chứng khách quan với ý kiến, đánh giá chủ quan**
+- Bằng chứng khách quan: có thể kiểm chứng bằng quan sát, đo đếm, tra cứu (số liệu, sự việc, thời gian, địa điểm).
+- Lí lẽ: lời giải thích, suy luận nối bằng chứng với kết luận.
+- Ý kiến, đánh giá chủ quan: thể hiện thái độ, cảm xúc, quan điểm riêng, hay có từ như "theo em", "có lẽ", "thật tuyệt", "nên", "đáng tiếc".
+- Cách phân biệt: hỏi "có thể kiểm tra đúng hay sai không?" Nếu có thì là thông tin khách quan; nếu mang tính thích, chê, đề nghị thì là ý kiến. Một văn bản tốt dùng bằng chứng khách quan để nâng đỡ ý kiến.
+
+**Phương tiện phi ngôn ngữ: hình ảnh, số liệu, biểu đồ**
+- Hình ảnh: minh hoạ, tăng sức thuyết phục; cần ghi nguồn, chú thích; ảnh một thời điểm không đủ kết luận lâu dài.
+- Số liệu: cho thấy mức độ chính xác; cần nêu đơn vị, thời gian, nguồn.
+- Biểu đồ: cột (so sánh các đối tượng), đường (xu hướng theo thời gian), tròn (tỉ lệ phần trăm). Cách đọc: xem nhan đề, đơn vị, trục, so sánh giá trị, rồi rút ra nhận xét.
+- Đánh giá hiệu quả: hình/biểu đồ có rõ, đúng chủ đề, dễ hiểu và hỗ trợ ý chính không; có dấu hiệu gây hiểu lầm không (thiếu nguồn, trục cắt ngắn, hình không liên quan).
+
 ## Ví dụ
 
 **Phân biệt hai câu.** “Sân trường còn ba vũng nước sau trận mưa sáng nay” là thông tin có thể kiểm tra tại chỗ. “Theo em, trường nên kiểm tra các rãnh thoát nước” là một đề xuất. Muốn thuyết phục, cần tìm thêm nguyên nhân nước đọng.
+
+**Ví dụ 2.** Phân loại các câu tự đặt:
+(a) "Lớp 8A thu gom 20 kg giấy vụn trong tuần đầu." – khách quan, kiểm chứng được.
+(b) "Nhìn đống giấy vụn thật đáng tiếc." – chủ quan, bộc lộ cảm xúc.
+(c) "Trường nên đặt thêm thùng thu giấy." – ý kiến, đề nghị.
+
+**Ví dụ 3.** Đọc biểu đồ tự đặt: lượng rác thải của lớp theo tuần: tuần 1: 20 kg; tuần 2: 16 kg; tuần 3: 12 kg; tuần 4: 10 kg.
+Bước 1. Đơn vị: kg; trục ngang: tuần.
+Bước 2. Xu hướng: giảm dần qua bốn tuần.
+Bước 3. Tính: giảm 20 - 10 = 10 kg, tức 10 : 20 = 50 phần trăm.
+Bước 4. Nhận xét: lượng rác của lớp giảm một nửa sau bốn tuần.
 
 ## Dễ nhầm
 
@@ -77,3 +100,18 @@ D. Ý kiến của mọi người
 Đáp án: C
 Giải thích: Ảnh ghi lại một khoảnh khắc cụ thể.
 
+5. Biểu đồ trong ví dụ cho thấy lượng rác thải của lớp thay đổi thế nào từ tuần 1 đến tuần 4?
+A. Giảm 5 kg
+B. Giảm 10 kg, tức giảm 50 phần trăm
+C. Tăng 10 kg
+D. Không thay đổi
+Đáp án: B
+Giải thích: Từ 20 kg xuống 10 kg là giảm 10 kg, bằng 50 phần trăm của 20 kg.
+
+6. Câu nào dưới đây là ý kiến, đánh giá chủ quan?
+A. Theo em, lớp mình làm việc thật đáng khen.
+B. Bản đồ ghi tỉ lệ 1 : 1000.
+C. Lớp em có 40 học sinh.
+D. Hôm nay trời mưa từ sáng.
+Đáp án: A
+Giải thích: Cụm "theo em", "thật đáng khen" thể hiện đánh giá riêng, không thể kiểm chứng như số liệu.

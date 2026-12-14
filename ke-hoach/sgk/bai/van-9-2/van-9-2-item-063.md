@@ -22,10 +22,26 @@ Khi em đọc một cuốn sách hay, em không chỉ tiếp thu kiến thức m
   + Giúp em tự tin hơn khi giao tiếp và ứng xử.
 - Cách đọc hiệu quả: Xác định mục đích đọc, ghi chép lại những ý hay và suy ngẫm sau khi đọc xong một cuốn sách.
 
+**Trình bày sự thay đổi của bản thân sau khi đọc.** Gồm bốn ý: (1) trước khi đọc, em nghĩ, cảm hay làm thế nào; (2) điều trong văn bản tác động (một chi tiết, một câu); (3) sau khi đọc, em đổi khác ra sao về suy nghĩ, tình cảm, lối sống hay cách thưởng thức; (4) minh chứng bằng một việc làm cụ thể.
+
+**Nhật kí đọc.** Mỗi lần đọc ghi: ngày; tên tác phẩm, tác giả; điều ấn tượng; câu hay; điều em nghĩ hoặc thay đổi; xếp loại yêu thích. Đọc đều đặn quan trọng hơn đọc nhiều.
+
+**Gợi ý học thuộc thơ.** Chia bài thành từng khổ; đọc to, chép tay; học một khổ một lần rồi nối lại; ôn lại sau một ngày, một tuần; hiểu nghĩa trước khi học để nhớ lâu.
+
+**Danh mục đọc mở rộng (gợi ý 35 tác phẩm văn học).**
+- *Trung đại*: Truyện Kiều (Nguyễn Du); Truyện Lục Vân Tiên (Nguyễn Đình Chiểu); Chinh phụ ngâm (Đặng Trần Côn, bản dịch); Truyền kì mạn lục (Nguyễn Dữ).
+- *Truyện hiện đại Việt Nam*: Tôi đi học (Thanh Tịnh); Lão Hạc (Nam Cao); Tắt đèn (Ngô Tất Tố); Dế Mèn phiêu lưu kí (Tô Hoài); Những ngày thơ ấu (Nguyên Hồng); Hai đứa trẻ (Thạch Lam); Làng (Kim Lân); Chiếc lược ngà (Nguyễn Quang Sáng); Lặng lẽ Sa Pa (Nguyễn Thành Long); Những ngôi sao xa xôi (Lê Minh Khuê); Bến quê (Nguyễn Minh Châu).
+- *Thơ Việt Nam*: Đồng chí (Chính Hữu); Đoàn thuyền đánh cá (Huy Cận); Bài thơ về tiểu đội xe không kính (Phạm Tiến Duật); Sang thu (Hữu Thỉnh); Viếng lăng Bác (Viễn Phương); Mùa xuân nho nhỏ (Thanh Hải); Nói với con (Y Phương); Ánh trăng (Nguyễn Duy); Đất nước (Nguyễn Khoa Điềm); Quê hương (Tế Hanh); Ông đồ (Vũ Đình Liên); Nhớ rừng (Thế Lữ); Tây Tiến (Quang Dũng).
+- *Văn học nước ngoài*: Cô bé bán diêm (An-đéc-xen); Hoàng tử bé (Xanh-tơ Ê-xu-pe-ri); Ông già và biển cả (Hê-minh-uê); Những người khốn khổ (Huy-gô); Rô-bin-xơn Cru-xô (Đi-phô); Tom Sawyer (Mác Tuên); Hai vạn dặm dưới đáy biển (Giuy-lơ Véc-nơ).
+
 ## Ví dụ
 **Ví dụ 1.** Em muốn đọc sách để hiểu thêm về lịch sử dân tộc.
 Bước 1. Xác định thể loại sách lịch sử hoặc tiểu thuyết lịch sử phù hợp với lứa tuổi.
 Bước 2. Tìm đọc và ghi chú lại những sự kiện hoặc nhân vật em ấn tượng nhất.
+
+**Ví dụ 2.** Đoạn mẫu trình bày thay đổi của bản thân (tự đặt).
+Trước đây, em nghĩ đọc sách chỉ để làm bài. Sau khi đọc truyện về một cậu bé nghèo vẫn kiên trì đến lớp, em nhận ra mình hay bỏ dở việc khi gặp khó. Từ đó, em đặt kế hoạch đọc mười lăm phút mỗi tối và ghi nhật kí đọc. Sau một tháng, em thấy mình bình tĩnh hơn khi làm bài khó, và bắt đầu thích chia sẻ sách cho bạn.
+Nhận xét: đủ ba ý trước, tác động của văn bản, sau; có việc làm cụ thể.
 
 ## Dễ nhầm
 - Chỉ đọc những cuốn sách giải trí nhẹ nhàng mà quên đi những cuốn sách có giá trị tri thức cao.
@@ -67,3 +83,27 @@ C. Vì sách có thể giúp chúng ta giải quyết mọi rắc rối trong đ
 D. Vì sách thay thế được tất cả các mối quan hệ bạn bè ở nhà trường.
 Đáp án: B
 Giải thích: Sách được gọi là người bạn lớn vì mang lại tri thức, đồng hành cùng cảm xúc và giúp học sinh nuôi dưỡng tâm hồn cao đẹp.
+
+5. Khi trình bày sự thay đổi của bản thân sau khi đọc, phần nào cần có?
+A. Trước khi đọc, điều tác động từ văn bản, sau khi đọc và minh chứng cụ thể
+B. Chỉ liệt kê tên sách đã đọc
+C. Chỉ chép lại cốt truyện
+D. Chỉ khen tác giả
+Đáp án: A
+Giải thích: Trình bày thay đổi cần có sự so sánh trước, sau, nêu điều tác động và việc làm cụ thể.
+
+6. Cách học thuộc thơ nào hiệu quả?
+A. Đọc nhanh một lần rồi thôi
+B. Học hết bài trong một phút
+C. Chỉ nhìn bài, không đọc thành tiếng
+D. Hiểu nghĩa, chia khổ, đọc to, chép tay và ôn lại theo ngày
+Đáp án: D
+Giải thích: Hiểu nghĩa và ôn lại nhiều lần giúp nhớ bền hơn.
+
+7. Tác phẩm nào sau đây là của nhà văn Nam Cao?
+A. Tắt đèn
+B. Hai đứa trẻ
+C. Lão Hạc
+D. Dế Mèn phiêu lưu kí
+Đáp án: C
+Giải thích: Lão Hạc là truyện ngắn của Nam Cao; Tắt đèn là của Ngô Tất Tố, Hai đứa trẻ của Thạch Lam, Dế Mèn phiêu lưu kí của Tô Hoài.

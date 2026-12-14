@@ -57,6 +57,43 @@ Hai điều cần nhớ:
 
 Đọc phụ âm đầu rồi đưa lưỡi ngay lên lợi trên để đọc /l/. Không đọc thành "bờ-lu" hay "cờ-lin".
 
+**Từ vựng chủ đề mở rộng**
+- **deforestation** /diːˌfɒrɪˈsteɪʃn/ (n): nạn phá rừng
+- **global warming** /ˌɡləʊbl ˈwɔːmɪŋ/ (n): sự nóng lên toàn cầu
+- **greenhouse gas** /ˈɡriːnhaʊs ɡæs/ (n): khí nhà kính
+- **habitat** /ˈhæbɪtæt/ (n): môi trường sống
+- **endangered** /ɪnˈdeɪndʒəd/ (adj): có nguy cơ tuyệt chủng
+- **wildlife** /ˈwaɪldlaɪf/ (n): động vật hoang dã
+- **conserve** /kənˈsɜːv/ (v): bảo tồn
+- **dispose of** /dɪˈspəʊz ɒv/ (v): vứt bỏ, xử lí
+- **toxic** /ˈtɒksɪk/ (adj): độc hại
+- **eco-friendly** /ˌiːkəʊ ˈfrendli/ (adj): thân thiện với môi trường
+
+**Ngữ pháp: mệnh đề thời gian với when, while, before, after, as soon as**
+- Mệnh đề thời gian đứng đầu hoặc giữa câu. Nói về tương lai thì dùng hiện tại đơn trong mệnh đề thời gian, không dùng will.
+- Đúng: As soon as the rain stops, we will clean the beach. While she was collecting rubbish, it began to rain.
+- Sai: When we will arrive, we will plant trees. (phải là When we arrive).
+- Dấu phẩy: có khi mệnh đề thời gian đứng đầu câu: After we finish, we will go home.
+
+**Conversation** (luyện nói theo cặp)
+A: What are you doing this Sunday?
+B: We're going to clean the river bank.
+A: Who is going?
+B: Our whole class. As soon as we arrive, we will collect plastic bags.
+A: What will you do with the rubbish?
+B: Before we leave, we will sort it into different bins.
+A: That's a great idea. I'll join you.
+B: Wonderful! We will meet at seven.
+Tự nói: nói em sẽ làm gì ngay khi tan học (as soon as); nói một việc em làm trước khi ra khỏi lớp (before).
+
+**Reading**
+Deforestation is one of the biggest environmental problems today. When people cut down forests, animals lose their homes, and many species become endangered. Trees also take in carbon dioxide, so fewer trees mean more greenhouse gases in the air. This makes global warming worse. Our class wants to help. As soon as we get the seeds next month, we will plant trees around our school. Before we plant them, we will learn how to take care of young trees. After they grow, they will give us shade and clean air. We hope other schools will do the same, because protecting nature is everybody's job.
+Từ khó: deforestation (nạn phá rừng), species (loài), shade (bóng mát), carbon dioxide (khí CO2).
+
+**Writing**
+Khung 5 câu: (1) ... is a big problem today. (2) When people ..., ... (3) As soon as ..., we will ... (4) Before we ..., we will ... (5) After ..., ...
+Mẫu: Air pollution is a big problem today. When people burn rubbish, the air becomes dirty. As soon as we finish school, we will plant trees. Before we leave the room, we will turn off the lights. After we do this, we will feel proud.
+
 ## Ví dụ
 **Ví dụ 1.** Chia động từ: As soon as we (get) home tomorrow, we (sort) the rubbish.
 Bước 1. *Tomorrow* cho biết đây là việc tương lai.
@@ -112,3 +149,19 @@ C. climate
 D. public
 Đáp án: C
 Giải thích: "Climate" đọc là /ˈklaɪmət/. Ba từ kia có cụm âm /bl/.
+
+5. According to the reading, what will the class do before they plant trees?
+A. They will cut down old trees.
+B. They will learn how to take care of young trees.
+C. They will clean the river.
+D. They will visit another school.
+Đáp án: B
+Giải thích: Bài đọc nói: Before we plant them, we will learn how to take care of young trees.
+
+6. Choose the correct sentence.
+A. When we will arrive, we will plant trees.
+B. When we arrived, we will plant trees.
+C. When we arrive, we will plant trees.
+D. When we arriving, we plant trees.
+Đáp án: C
+Giải thích: Nói về tương lai thì mệnh đề thời gian dùng hiện tại đơn: When we arrive, we will plant trees.

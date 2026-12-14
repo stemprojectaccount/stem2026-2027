@@ -38,6 +38,43 @@ Hôm nay em học về giao thông: các loại phương tiện, biển báo và
 
 **Phát âm**: phân biệt /e/ (pedestrian, helmet) và /eɪ/ (pavement, traffic jam không có, nhưng "lane" /leɪn/).
 
+**Từ vựng chủ đề mở rộng**
+- **zebra crossing** /ˌzebrə ˈkrɒsɪŋ/ (n): vạch kẻ qua đường
+- **traffic light** /ˈtræfɪk laɪt/ (n): đèn giao thông
+- **speed limit** /ˈspiːd ˈlɪmɪt/ (n): giới hạn tốc độ
+- **seat belt** /ˈsiːt belt/ (n): dây an toàn
+- **accident** /ˈæksɪdənt/ (n): tai nạn
+- **rush hour** /ˈrʌʃ aʊə/ (n): giờ cao điểm
+- **public transport** /ˌpʌblɪk ˈtrænspɔːt/ (n): phương tiện công cộng
+- **junction** /ˈdʒʌŋkʃn/ (n): ngã ba, ngã tư
+- **cycle** /ˈsaɪkl/ (v): đạp xe
+- **dangerous** /ˈdeɪndʒərəs/ (adj): nguy hiểm
+
+**Ngữ pháp: used to và hỏi khoảng cách**
+- Khẳng định: S + used to + V gốc (thói quen trong quá khứ, nay không còn). Phủ định: S + didn't use to + V. Câu hỏi: Did + S + use to + V?
+- Khoảng cách: How far is it from your house to school? It is about two kilometres.
+- Đúng: I used to cycle to school, but now I take the bus. Did you use to walk here?
+- Sai: I used to walking. / She didn't used to go by bike (sau didn't dùng use, không dùng used).
+
+**Conversation** (luyện nói theo cặp)
+A: How far is it from your house to school, Nam?
+B: It is about three kilometres.
+A: How do you go there?
+B: I go by bus. I used to cycle, but the road is dangerous now.
+A: Did you use to ride in the rush hour?
+B: No, I didn't. I left home earlier.
+A: Now you have to wait at the bus stop.
+B: Yes, but I feel safer on the bus.
+Tự nói: nói em từng đi học bằng phương tiện gì và bây giờ đi bằng gì; hỏi bạn khoảng cách từ nhà đến trường.
+
+**Reading**
+When I was in primary school, I used to walk to school with my friends. It was only about one kilometre from my house, so it took fifteen minutes. We always used the zebra crossing and waited for the green light. Now I go to secondary school, which is about four kilometres away. I take the bus every morning, and I wear a helmet when my father takes me by motorbike. The traffic is heavier at rush hour, and some drivers don't obey the speed limit. I think everyone should follow the rules to avoid accidents.
+Từ khó: obey (tuân theo), speed limit (giới hạn tốc độ), accident (tai nạn), heavy traffic (giao thông đông).
+
+**Writing**
+Khung 5 câu: (1) I used to ... when I was ... (2) Now I ... (3) It is about ... from my house to school. (4) The traffic is ... (5) We should/must ... to be safe.
+Mẫu: I used to walk to school when I was in Grade 5. Now I cycle. It is about two kilometres from my house to school. The traffic is busy in the morning. We must wear helmets to be safe.
+
 ## Ví dụ
 **Ví dụ 1.** Viết câu về khoảng cách.
 Bước 1. Xác định hai địa điểm: nhà em và trường.
@@ -91,3 +128,19 @@ C. obeying
 D. obeyed
 Đáp án: A
 Giải thích: Sau "must" dùng động từ nguyên thể "obey".
+
+5. According to the reading, how far is the writer's secondary school from home?
+A. About one kilometre.
+B. About fifteen kilometres.
+C. About four kilometres.
+D. About fourteen kilometres.
+Đáp án: C
+Giải thích: Bài đọc nói trường cấp hai cách nhà about four kilometres. Một kilômét là quãng đường tới trường tiểu học.
+
+6. Choose the correct sentence.
+A. I used to cycle to school when I was ten.
+B. I used to cycling to school when I was ten.
+C. I use to cycle to school when I was ten.
+D. I used to cycled to school when I was ten.
+Đáp án: A
+Giải thích: Used to + động từ gốc để nói thói quen trong quá khứ. Câu B, C, D sai dạng động từ hoặc sai used to.

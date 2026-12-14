@@ -1,7 +1,6 @@
 ---
 id: van-9-2-item-044
 title: Chuẩn bị hành trang (Vũ Khoan)
-checked: yes
 timanh: Vietnamese students classroom; students computer lab
 images:
   - Study-abroad students of Qing Dynasty.jpg | Du học sinh thời nhà Thanh, Trung Quốc.
@@ -22,10 +21,30 @@ Vũ Khoan viết bài này vào đầu năm 2001, khi đất nước bước và
 - Cái yếu: hổng kiến thức cơ bản, kém khả năng thực hành, thiếu tỉ mỉ, chưa coi trọng quy trình, còn đố kị.
 - Cách viết: nêu điểm mạnh đi liền điểm yếu, dùng nhiều thành ngữ, tục ngữ nên gần gũi.
 
+**Vận dụng điều đã đọc vào đời sống.** Các bước: (1) chọn một cái mạnh hoặc cái yếu trong bài mà em thấy giống mình; (2) tìm tình huống cụ thể ở lớp, ở nhà; (3) đặt việc làm cụ thể, có thời gian; (4) cuối tuần tự đánh giá.
+
+| Điều trong bài | Việc làm có thể thực hiện |
+|---|---|
+| Kém khả năng thực hành | Làm thêm bài tập vận dụng, thí nghiệm, tự tay thực hành mỗi tuần |
+| Thiếu tỉ mỉ | Soát lại bài trước khi nộp |
+| Chưa coi trọng quy trình | Làm đúng các bước, đúng hẹn |
+| Còn đố kị | Chúc mừng thành công của bạn, cùng làm việc nhóm |
+| Nhạy bén với cái mới | Học thêm công cụ học tập mới |
+
 ## Ví dụ
 **Ví dụ 1.** Vì sao tác giả nói cả cái mạnh và cái yếu?
 Bước 1. Nhận ra cách lập luận: mỗi điểm mạnh đi kèm một điểm yếu.
 Bước 2. Nêu tác dụng: người đọc nhìn lại mình một cách khách quan, vừa tự tin vừa biết cần sửa gì.
+
+**Ví dụ 2.** Tình huống: Nam học lí thuyết Vật lí tốt nhưng làm thí nghiệm hay sai.
+Bước 1. Nhận ra liên hệ: đây là hạn chế “kém khả năng thực hành”.
+Bước 2. Việc làm: mỗi tuần tự làm một thí nghiệm nhỏ, ghi lại các bước và kết quả.
+Bước 3. Tự đánh giá: sau bốn tuần, đếm số lần làm đúng ngay lần đầu.
+
+**Ví dụ 3.** Tình huống: nhóm làm dự án, một bạn khó chịu vì bạn khác được khen.
+Bước 1. Liên hệ: biểu hiện của đố kị, trái với tinh thần đùm bọc.
+Bước 2. Việc làm: ghi nhận phần việc của bạn, nói lời khen thật lòng, đề nghị phân công theo sở trường.
+Bước 3. Kết quả mong đợi: nhóm hợp tác tốt hơn, sản phẩm tốt hơn.
 
 ## Dễ nhầm
 - Nhầm đây là văn bản thông tin, trong khi đây là văn bản nghị luận.
@@ -67,3 +86,19 @@ C. Không thích cái mới
 D. Lười lao động
 Đáp án: B
 Giải thích: Tác giả chỉ ra hạn chế về khả năng thực hành và sáng tạo do lối học chay, học vẹt.
+
+5. Em học tốt lí thuyết nhưng làm thực hành hay sai. Theo bài của Vũ Khoan, việc làm phù hợp nhất là gì?
+A. Chỉ học thêm lí thuyết
+B. Tự thực hành đều đặn và ghi lại kết quả
+C. Bỏ môn thực hành
+D. Nhờ bạn làm thay
+Đáp án: B
+Giải thích: Hạn chế là kém khả năng thực hành, nên cần luyện thực hành cụ thể, có theo dõi.
+
+6. Việc vận dụng bài học vào đời sống tốt nhất cần có điều gì?
+A. Lời hứa chung chung
+B. Chỉ chép lại ý của tác giả
+C. Việc làm cụ thể, có thời gian và cách tự đánh giá
+D. Chờ người khác nhắc nhở
+Đáp án: C
+Giải thích: Việc làm cụ thể, có hạn thời gian và có đánh giá giúp biến hiểu biết thành hành động.

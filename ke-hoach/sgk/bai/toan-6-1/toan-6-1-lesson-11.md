@@ -23,6 +23,10 @@ Một số là ước chung của hai hoặc nhiều số nếu nó là ước c
 
 Phân số có tử và mẫu là số tự nhiên (mẫu khác 0) có thể rút gọn bằng cách chia cả tử và mẫu cho cùng một ước chung khác 0. Chia cả hai cho ƯCLN của chúng sẽ thu được phân số tối giản. Hai số nguyên tố cùng nhau không nhất thiết tự chúng là số nguyên tố.
 
+**Ba số tự nhiên.** Với ba số, làm tương tự hai số: phân tích từng số, chỉ chọn thừa số nguyên tố có mặt ở cả ba số, lấy số mũ nhỏ nhất. Tập ƯC của các số chính là tập các ước của ƯCLN.
+
+**Dùng ƯCLN chia nhóm.** Khi cần chia các lượng khác nhau thành nhiều phần như nhau, không thừa, số phần lớn nhất chính là ƯCLN. Khi cần cắt một tấm hình chữ nhật thành các hình vuông bằng nhau, không thừa, cạnh hình vuông lớn nhất là ƯCLN của chiều dài và chiều rộng.
+
 ## Ví dụ
 **Ví dụ 1.** Tìm ƯCLN(48, 72).
 
@@ -31,6 +35,18 @@ Bước 1: $48=2^4\cdot3$, $72=2^3\cdot3^2$. Bước 2: Chọn 2 và 3, số mũ
 **Ví dụ 2.** Rút gọn phân số $\frac{45}{75}$.
 
 Bước 1: $45=3^2\cdot5$, $75=3\cdot5^2$. Bước 2: ƯCLN bằng $3\cdot5=15$. Bước 3: Chia tử và mẫu cho 15, được $\frac35$, không rút gọn thêm.
+
+**Ví dụ 3.** Tìm ƯCLN và ƯC của 24, 36, 60.
+
+Bước 1: $24=2^3\cdot3$, $36=2^2\cdot3^2$, $60=2^2\cdot3\cdot5$. Bước 2: Thừa số chung là 2 và 3, số mũ nhỏ nhất lần lượt 2 và 1. Bước 3: ƯCLN $=2^2\cdot3=12$. ƯC(24, 36, 60) là các ước của 12: 1, 2, 3, 4, 6, 12.
+
+**Ví dụ 4.** Có 24 quả cam, 36 quả quýt, 60 quả bưởi. Chia vào các đĩa như nhau, nhiều đĩa nhất. Mỗi đĩa có gì?
+
+Bước 1: Số đĩa là ƯCLN(24, 36, 60) $=12$. Bước 2: Mỗi đĩa có $24:12=2$ cam, $36:12=3$ quýt, $60:12=5$ bưởi.
+
+**Ví dụ 5.** Cắt tấm bìa 60 cm $\times$ 84 cm thành các hình vuông bằng nhau, không thừa. Cạnh lớn nhất và số hình?
+
+Bước 1: ƯCLN(60, 84) $=12$ vì $60=2^2\cdot3\cdot5$, $84=2^2\cdot3\cdot7$. Bước 2: Cạnh lớn nhất 12 cm. Bước 3: Số hình $=(60:12)\cdot(84:12)=5\cdot7=35$.
 
 ## Dễ nhầm
 - Chọn số mũ nhỏ nhất, không phải lớn nhất.
@@ -74,3 +90,19 @@ C. 12
 D. 8
 Đáp án: C
 Giải thích: ƯCLN(36,24)=12; mỗi phần 3 bút, 2 vở.
+
+5. ƯCLN(12, 18, 30) bằng bao nhiêu?
+A. 3
+B. 6
+C. 12
+D. 2
+Đáp án: B
+Giải thích: $12=2^2\cdot3$, $18=2\cdot3^2$, $30=2\cdot3\cdot5$; chung 2 và 3, ƯCLN $=2\cdot3=6$.
+
+6. Cắt tấm bìa 48 cm $\times$ 72 cm thành các hình vuông bằng nhau, không thừa. Cạnh lớn nhất của hình vuông là bao nhiêu?
+A. 12 cm
+B. 8 cm
+C. 36 cm
+D. 24 cm
+Đáp án: D
+Giải thích: ƯCLN(48, 72) $=24$ vì $48=2^4\cdot3$, $72=2^3\cdot3^2$.

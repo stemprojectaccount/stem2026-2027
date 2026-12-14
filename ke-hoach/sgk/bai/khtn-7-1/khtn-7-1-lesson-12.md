@@ -1,6 +1,7 @@
 ---
 id: khtn-7-1-lesson-12
 title: Sóng âm
+checked: yes
 images:
   - Thoth08BigasDrumEvansChalmette.jpg | Khi được gõ, mặt trống dao động và làm lớp không khí sát nó dao động theo.
   - Diapason Wittner à branches carrées à 440 Hz.jpg | Âm thoa tần số 440 Hz
@@ -45,7 +46,7 @@ Bước 3. Tia chớp cách em khoảng 1 km.
 **Ví dụ 4.** Một tiếng gõ truyền theo một thanh thép dài 1 000 m với tốc độ 5 000 m/s. Mất bao lâu? Và nếu truyền trong không khí (340 m/s)?
 Bước 1. Qua thép: $t=\frac{1000}{5000}=0{,}2$ s.
 Bước 2. Qua không khí: $t=\frac{1000}{340}\approx2{,}94$ s.
-Bước 3. Thép truyền âm nhanh hơn không khí khoảng 14 lần.
+Bước 3. Thép truyền âm nhanh hơn không khí gần 15 lần.
 
 ## Dễ nhầm
 - Không khí dao động quanh vị trí cân bằng, không cần chạy từ loa đến tận tai.

@@ -88,17 +88,17 @@ D. Ghi nhớ tên tất cả các nhà thơ đã từng sử dụng lối chơi 
 Giải thích: Để phân tích chơi chữ, bước đầu tiên và quan trọng nhất là phải xác định được từ ngữ mang nghĩa kép và ngữ cảnh mà từ đó đang được sử dụng.
 
 5. "Uống nước nhớ nguồn" thuộc loại nào và có ý gì?
-A. Thành ngữ, nói về sự khát nước
-B. Tục ngữ, khuyên nhớ ơn người tạo nên thành quả cho mình
-C. Từ láy, gợi âm thanh
-D. Câu hỏi tu từ
-Đáp án: B
+A. Từ láy, gợi âm thanh
+B. Câu hỏi tu từ
+C. Thành ngữ, nói về sự khát nước
+D. Tục ngữ, khuyên nhớ ơn người tạo nên thành quả cho mình
+Đáp án: D
 Giải thích: Đây là câu tục ngữ diễn đạt trọn lời khuyên về đạo lí biết ơn.
 
 6. Thành ngữ nào dùng để chỉ việc mở đầu rầm rộ nhưng kết thúc yếu ớt?
-A. Một nắng hai sương
-B. Chân lấm tay bùn
-C. Đầu voi đuôi chuột
-D. Học thầy không tày học bạn
-Đáp án: C
+A. Học thầy không tày học bạn
+B. Một nắng hai sương
+C. Chân lấm tay bùn
+D. Đầu voi đuôi chuột
+Đáp án: D
 Giải thích: Đầu voi đuôi chuột: lúc đầu to tát, về sau nhỏ yếu, dùng để phê phán việc làm dở dang.

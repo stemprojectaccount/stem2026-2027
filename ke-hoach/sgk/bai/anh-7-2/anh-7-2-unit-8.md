@@ -34,6 +34,42 @@ Bảng từ vựng:
 | exciting | /ɪkˈsaɪtɪŋ/ | hấp dẫn |
 | boring | /ˈbɔːrɪŋ/ | buồn tẻ |
 
+**Từ vựng chủ đề mở rộng**
+- **plot** /plɒt/ (n): cốt truyện
+- **character** /ˈkærəktə/ (n): nhân vật
+- **director** /dəˈrektə/ (n): đạo diễn
+- **actor** /ˈæktə/ (n): nam diễn viên
+- **scene** /siːn/ (n): cảnh phim
+- **review** /rɪˈvjuː/ (n): bài đánh giá
+- **thriller** /ˈθrɪlə/ (n): phim ly kì
+- **ending** /ˈendɪŋ/ (n): kết thúc
+- **cinema** /ˈsɪnəmə/ (n): rạp chiếu phim
+- **scary** /ˈskeəri/ (adj): đáng sợ
+
+**Ngữ pháp: although/though và however**
+- Although/Though + mệnh đề, mệnh đề chính. Dùng khi hai ý trái nhau. However, + mệnh đề mới (đứng đầu câu, sau có dấu phẩy).
+- Đúng: Although the film was long, it was exciting. The film was long. However, it was exciting.
+- Sai: Although the film was long, but it was exciting. (không dùng cả although và but).
+
+**Conversation** (luyện nói theo cặp)
+A: Did you see the new film at the cinema?
+B: Yes, I did. It was a science fiction film.
+A: Did you like it?
+B: Although the plot was a little confusing, I loved the characters.
+A: What about the ending?
+B: The ending was sad. However, it was very moving.
+A: Who directed it?
+B: A famous Vietnamese director. You should watch it.
+Tự nói: nói tên một bộ phim em thích và dùng although để nói một điểm chưa tốt; nói thể loại phim em không thích.
+
+**Reading**
+Last weekend, I watched an animated film with my cousin. Although the story was simple, it was very touching. The main character was a little robot who lived alone on a lonely planet. He collected old things and tried to make friends. The scenes of space were beautiful, and the music was lovely. However, the middle part was a bit slow, so my cousin almost fell asleep. At the end, the robot found a real friend. I felt happy and a little sad at the same time. I think the film is suitable for both children and adults.
+Từ khó: touching (cảm động), lonely (cô đơn), suitable (phù hợp), animated (hoạt hình).
+
+**Writing**
+Khung 5 câu: (1) I watched ... (thể loại). (2) Although ..., ... (3) The main character was ... (4) However, ... (5) I recommend it because ...
+Mẫu: I watched a comedy last Sunday. Although the plot was simple, it was very funny. The main character was a clever boy. However, the ending was short. I recommend it because it makes us laugh.
+
 ## Ví dụ
 **Ví dụ 1.** Although the film was long, it was interesting.
 Bước 1. Xác định hai ý tương phản: phim dài nhưng thú vị.
@@ -84,3 +120,19 @@ C. moving
 D. scary
 Đáp án: A
 Giải thích: exciting nghĩa là hấp dẫn, gây hào hứng. boring là buồn tẻ, moving là cảm động, scary là đáng sợ.
+
+5. According to the reading, what was the problem with the middle part of the film?
+A. The music was too loud.
+B. It was a bit slow.
+C. The robot was scary.
+D. The story was sad.
+Đáp án: B
+Giải thích: Bài đọc nói: the middle part was a bit slow, so my cousin almost fell asleep.
+
+6. Choose the correct sentence.
+A. Although the film was long, but I enjoyed it.
+B. Although the film was long, however I enjoyed it.
+C. Although the film was long, I enjoyed it.
+D. The film was long, although but I enjoyed it.
+Đáp án: C
+Giải thích: Although đã nối hai ý, không thêm but hay however. Câu C đúng.

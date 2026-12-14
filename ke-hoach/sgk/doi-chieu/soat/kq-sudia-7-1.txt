@@ -1,0 +1,12 @@
+sudia-7-1-lich-su-lesson-2 | DACBCA |
+sudia-7-1-lich-su-lesson-5 | DBCABB |
+sudia-7-1-lich-su-lesson-9 | BACBCD |
+sudia-7-1-dia-li-lesson-2 | BCDADA |
+sudia-7-1-dia-li-lesson-3 | BBCABC |
+sudia-7-1-dia-li-lesson-4 | CBBDBC |
+sudia-7-1-dia-li-lesson-5 | BCBABC |
+sudia-7-1-dia-li-lesson-6 | BCAACB |
+sudia-7-1-dia-li-lesson-7 | ABCDDB |
+sudia-7-1-dia-li-lesson-8 | CBADBD |
+sudia-7-1-dia-li-lesson-9 | ABCDCA |
+sudia-7-2-lich-su-lesson-13 | CDABDB | "hội nghị Diên Hồng (1285)" → hội nghị Diên Hồng họp cuối năm 1284 (trước cuộc kháng chiến lần hai, năm 1285)

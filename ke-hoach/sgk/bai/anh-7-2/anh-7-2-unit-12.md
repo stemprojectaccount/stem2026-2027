@@ -42,6 +42,43 @@ Em hãy tưởng tượng lớp em có một bạn mới đến từ nước ngo
 **Phát âm: trọng âm của từ chỉ quốc tịch**
 Phần lớn từ chỉ quốc tịch có trọng âm rơi vào âm tiết thứ ba tính từ cuối. Ví dụ: Cana**dian**, Aust**ra**lian, Ja**pa**nese. Em đọc to và vỗ tay vào âm tiết được nhấn để nhớ lâu hơn.
 
+**Từ vựng chủ đề mở rộng**
+- **landmark** /ˈlændmɑːk/ (n): địa danh nổi bật
+- **population** /ˌpɒpjuˈleɪʃn/ (n): dân số
+- **official language** /əˈfɪʃl ˈlæŋɡwɪdʒ/ (n): ngôn ngữ chính thức
+- **multicultural** /ˌmʌltiˈkʌltʃərəl/ (adj): đa văn hóa
+- **native** /ˈneɪtɪv/ (adj): bản địa; bản ngữ
+- **tourist attraction** /ˈtʊərɪst əˈtrækʃn/ (n): điểm thu hút khách du lịch
+- **coast** /kəʊst/ (n): bờ biển
+- **countryside** /ˈkʌntrisaɪd/ (n): vùng nông thôn
+- **symbol** /ˈsɪmbl/ (n): biểu tượng
+- **flag** /flæɡ/ (n): lá cờ
+
+**Ngữ pháp: mạo từ the với tên nước và câu hỏi về quê hương**
+- Hầu hết tên nước không có the: Viet Nam, Australia, Canada. Có the với tên gồm nhiều từ hoặc số nhiều: the United States, the United Kingdom, the Philippines.
+- Hỏi: Where are you from? / What is your nationality? Trả lời: I'm from Canada. I'm Canadian.
+- Đúng: She lives in the United Kingdom. The capital of Australia is Canberra.
+- Sai: She lives in United Kingdom. / He is from the Viet Nam.
+
+**Conversation** (luyện nói theo cặp)
+A: Where are you from, Tom?
+B: I'm from the United Kingdom. I'm British.
+A: What is the capital of your country?
+B: It's London. It is famous for Big Ben.
+A: What languages do people speak there?
+B: English is the official language.
+A: I'm from Viet Nam. Our capital is Ha Noi.
+B: I'd love to visit it one day.
+Tự nói: nói em muốn đến nước nào, thủ đô và ngôn ngữ ở đó; hỏi bạn quốc tịch của bạn.
+
+**Reading**
+Canada is a large country in North America. It has two official languages, English and French, so many signs have two languages. The population is not very big, but people come from many different cultures. In the east of the country, tourists visit big cities and old streets. In the west, they enjoy snowy mountains and beautiful lakes. Winters are long and cold, so people love ice hockey. My pen friend, Emma, lives in Canada. She often sends me pictures of the maple leaf, which is a symbol of her country. I hope to visit her next year and see the lakes.
+Từ khó: official language (ngôn ngữ chính thức), population (dân số), symbol (biểu tượng), maple leaf (lá phong).
+
+**Writing**
+Khung 5 câu: (1) ... is a country in ... (2) The capital is ... (3) People speak ... (4) It is famous for ... (5) I want to visit it because ...
+Mẫu: Australia is a country in the Southern Hemisphere. The capital is Canberra. People speak English there. It is famous for beautiful beaches. I want to visit it because I love animals.
+
 ## Ví dụ
 **Ví dụ 1.** Đặt câu hỏi và trả lời về bạn Minh đến từ Việt Nam.
 Bước 1. Xác định thông tin cần hỏi: nguồn gốc.
@@ -96,3 +133,19 @@ C. Chinese
 D. French
 Đáp án: A
 Giải thích: Canadian có trọng âm ở âm tiết thứ ba tính từ cuối là na. Các từ còn lại có trọng âm ở âm tiết đầu hoặc âm tiết cuối.
+
+5. According to the reading, why do many signs in Canada have two languages?
+A. There are too many tourists.
+B. The country has two official languages.
+C. The winters are long.
+D. The country is very small.
+Đáp án: B
+Giải thích: Bài đọc nói Canada có hai ngôn ngữ chính thức là tiếng Anh và tiếng Pháp.
+
+6. Choose the correct sentence.
+A. My cousin lives in the United States.
+B. My cousin lives in United States.
+C. My cousin lives in the Canada.
+D. My cousin live in the Viet Nam.
+Đáp án: A
+Giải thích: The United States có the. Canada và Viet Nam không có the, và cousin là số ít nên động từ cần lives.

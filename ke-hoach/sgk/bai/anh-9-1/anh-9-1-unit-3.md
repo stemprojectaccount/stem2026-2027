@@ -55,6 +55,42 @@ Hãy so sánh với *will*: If you stay up late, you **will** feel tired. Câu n
 - /h/: thở nhẹ ra, cổ họng không rung: *healthy, habit, behave*. Chữ *h* không được đọc trong *hour* và *honest*.
 - /r/: đầu lưỡi cong lên nhưng không chạm vòm miệng, cổ họng rung: *rest, relax, priority*.
 
+**Từ vựng chủ đề mở rộng**
+- **puberty** /ˈpjuːbəti/ (n): tuổi dậy thì
+- **mood swing** /ˈmuːd swɪŋ/ (n): tâm trạng thất thường
+- **peer pressure** /ˌpɪə ˈpreʃə/ (n): áp lực từ bạn bè
+- **self-esteem** /ˌself ɪˈstiːm/ (n): lòng tự trọng
+- **anxiety** /æŋˈzaɪəti/ (n): sự lo âu
+- **mental health** /ˈmentl helθ/ (n): sức khỏe tinh thần
+- **nutrition** /njuˈtrɪʃn/ (n): dinh dưỡng
+- **obesity** /əʊˈbiːsəti/ (n): bệnh béo phì
+- **energetic** /ˌenəˈdʒetɪk/ (adj): tràn đầy năng lượng
+- **acne** /ˈækni/ (n): mụn trứng cá
+
+**Ngữ pháp: had better và ought to**
+- had better + V gốc: lời khuyên mạnh, có hậu quả nếu không làm. Phủ định: had better not + V. ought to + V gốc: nên làm (đạo lí, lẽ phải).
+- Đúng: You had better sleep early, or you will feel tired. Teenagers ought to eat more vegetables. You'd better not skip breakfast.
+- Sai: You had better to sleep. / You had better don't skip breakfast. (phủ định là had better not).
+
+**Conversation** (luyện nói theo cặp)
+A: You look worried, Lan. What's the matter?
+B: I have a lot of stress. I can't sleep well.
+A: You had better talk to your parents or your teacher.
+B: I'm afraid they will be busy.
+A: You ought to find time to relax. Why don't you exercise?
+B: I don't have time. I have an exam next week.
+A: You'd better not stay up too late. You will feel worse.
+B: You're right. I'll go to bed early tonight.
+Tự nói: cho bạn một lời khuyên mạnh bằng had better; nói một việc thanh thiếu niên ought to làm để giữ sức khỏe tinh thần.
+
+**Reading**
+Teenagers go through many changes in body and mind. Some feel tired, others have mood swings, and many worry about school results. A healthy lifestyle can reduce these problems. First, teens ought to eat a balanced diet with enough protein, fruit and vegetables. They had better not skip breakfast, or they may feel weak in class. Second, they need at least eight hours of sleep, because rest helps the brain work well. Third, exercise and hobbies reduce stress. Most importantly, teens should talk to family or friends when they feel anxious. Asking for help is not a weakness. It is a smart way to protect our mental health.
+Từ khó: mood swing (tâm trạng thất thường), protein (chất đạm), weakness (điểm yếu), anxious (lo lắng).
+
+**Writing**
+Khung 5 câu: (1) Teenagers ought to ... (2) They had better not ... or ... (3) They need ... (4) Exercise helps them to ... (5) If they feel ..., they should ...
+Mẫu: Teenagers ought to eat healthy food. They had better not stay up late, or they will feel tired. They need enough sleep. Sports help them to reduce stress. If they feel sad, they should talk to someone.
+
 ## Ví dụ
 **Ví dụ 1.** Chọn động từ khuyết thiếu: If you want to keep fit, you ______ do exercise regularly.
 Bước 1. Người nói đang đưa ra lời khuyên.
@@ -107,3 +143,19 @@ C. habit
 D. behave
 Đáp án: B
 Giải thích: "Honest" đọc là /ˈɒnɪst/, chữ "h" câm. Ba từ kia đều có âm /h/.
+
+5. According to the reading, what happens if teenagers skip breakfast?
+A. They sleep earlier.
+B. They may feel weak in class.
+C. They get taller.
+D. They have more energy.
+Đáp án: B
+Giải thích: Bài đọc nói: They had better not skip breakfast, or they may feel weak in class.
+
+6. Choose the correct sentence.
+A. You had better to see a doctor.
+B. You had better don't stay up late.
+C. You ought see a doctor.
+D. You had better not stay up late.
+Đáp án: D
+Giải thích: Phủ định của had better là had better not + động từ gốc. Ought phải đi với to.

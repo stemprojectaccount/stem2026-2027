@@ -23,6 +23,13 @@ GeoGebra là phần mềm hỗ trợ xây dựng và quan sát hình học. Tron
 
 Có thể dựng đường tròn bằng cách chọn tâm và một điểm nằm trên đường tròn, hoặc dùng công cụ tâm và bán kính. Công cụ Di chuyển giúp kéo điểm tự do để xem hình thay đổi; nếu hình được dựng đúng bằng công cụ phù hợp, các quan hệ hình học đã thiết lập vẫn được giữ. Dùng công cụ độ dài, góc để kiểm tra kết quả. Khi dựng hình đối xứng, chọn đối tượng và đường thẳng đối xứng hoặc điểm đối xứng theo công cụ tương ứng.
 
+**Dựng các tứ giác trong GeoGebra.** Dựng bằng công cụ đúng quan hệ thì khi kéo điểm, hình vẫn giữ tính chất.
+- **Hình vuông:** dùng Đa giác đều, chọn hai điểm A, B và nhập số đỉnh 4. Bốn cạnh bằng nhau, bốn góc vuông.
+- **Hình chữ nhật:** vẽ đoạn AB; dựng đường vuông góc với AB tại A và tại B; lấy điểm D trên đường vuông góc qua A; dựng đường thẳng qua D song song AB; giao điểm của nó với đường vuông góc qua B là C. Dùng Đa giác nối A, B, C, D.
+- **Hình bình hành:** vẽ A, B, D; qua D dựng đường song song AB, qua B dựng đường song song AD; giao điểm là C. Hai cặp cạnh đối song song.
+- **Hình thang cân:** vẽ đoạn AB, dựng đường trung trực của AB làm trục đối xứng; lấy điểm D rồi dựng đường thẳng qua D song song AB; lấy C đối xứng với D qua trung trực của AB. ABCD là hình thang cân vì hai cạnh bên đối xứng nhau, hai đường chéo bằng nhau.
+Sau khi dựng, có thể ẩn các đường phụ và dùng công cụ độ dài để kiểm tra.
+
 ## Ví dụ
 **Ví dụ 1.** Dựng tam giác đều ABC.
 
@@ -31,6 +38,14 @@ Bước 1: Tạo hai điểm A, B khác nhau. Bước 2: Chọn Đa giác đều
 **Ví dụ 2.** Dựng đường tròn và một bán kính.
 
 Bước 1: Tạo điểm O, điểm M khác O. Bước 2: Chọn Đường tròn biết tâm và một điểm, nháy O rồi M. Bước 3: Chọn Đoạn thẳng, nháy O rồi M. Đoạn OM là bán kính.
+
+**Ví dụ 3.** Dựng hình chữ nhật ABCD.
+
+Bước 1: Vẽ đoạn AB. Bước 2: Dùng Đường vuông góc, nháy A rồi đoạn AB; làm tương tự tại B. Bước 3: Lấy D trên đường vuông góc qua A, dựng đường song song AB qua D, tìm giao điểm C. Bước 4: Dùng Đa giác nối A, B, C, D; đo AD và BC (bằng nhau), đo bốn góc (đều $90^\circ$).
+
+**Ví dụ 4.** Dựng hình thang cân ABCD (AB song song CD).
+
+Bước 1: Vẽ AB và đường trung trực d của AB. Bước 2: Lấy D bất kì không nằm trên d, dựng đường qua D song song AB. Bước 3: Dùng Đối xứng qua đường thẳng d để lấy C từ D. Bước 4: Nối A, B, C, D, rồi đo AC và BD để kiểm tra bằng nhau.
 
 ## Dễ nhầm
 - Công cụ đa giác thường không tự bảo đảm các cạnh bằng nhau.
@@ -74,3 +89,19 @@ C. Chọn lại đỉnh đầu
 D. Đóng phần mềm
 Đáp án: C
 Giải thích: Chọn lại đỉnh đầu để tạo hình khép kín.
+
+5. Muốn dựng hình bình hành ABCD từ ba điểm A, B, D, cần dựng thêm gì?
+A. Hai đường tròn bằng nhau
+B. Một đường vuông góc với AB
+C. Hai đường thẳng song song với AB và AD
+D. Chỉ cần đo góc A
+Đáp án: C
+Giải thích: Qua D kẻ song song AB, qua B kẻ song song AD; giao điểm là C.
+
+6. Công cụ nào của GeoGebra giúp dựng nhanh một hình vuông?
+A. Đa giác đều với số đỉnh bằng 4
+B. Đường thẳng với hai điểm
+C. Điểm trên đối tượng
+D. Đa giác thường với bốn đỉnh bất kì
+Đáp án: A
+Giải thích: Đa giác đều 4 đỉnh có bốn cạnh bằng nhau và bốn góc vuông.

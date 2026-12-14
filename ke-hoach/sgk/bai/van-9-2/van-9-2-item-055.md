@@ -24,11 +24,21 @@ Khi em muốn giới thiệu cho mọi người biết về một chốn thiêng
 - Kết bài khẳng định ý nghĩa của địa điểm đối với đời sống và nêu cảm xúc của người viết.
 - Sử dụng ngôn ngữ mạch lạc, kết hợp thêm yếu tố miêu tả hoặc biểu cảm để bài viết sinh động hơn.
 
+**Nói thuyết minh có hình ảnh, sơ đồ.**
+1. *Chuẩn bị*: viết dàn ý nói ngắn gọn; chọn vài hình ảnh rõ, sơ đồ đơn giản (ví dụ dòng thời gian hay lược đồ tuyến tham quan); mỗi hình có chú thích.
+2. *Trình bày*: chào, giới thiệu tên di tích; vừa nói vừa chỉ vào hình; dùng cụm dẫn như “Mời các bạn nhìn vào Hình 1”, “Theo sơ đồ…”.
+3. *Cách nói*: giọng rõ, tốc độ vừa, nhìn người nghe; không đọc nguyên văn chữ trên màn hình; mỗi hình chỉ nói điều quan trọng.
+4. *Kết thúc*: nhắc ý nghĩa, cảm ơn, mời người nghe đặt câu hỏi.
+
 ## Ví dụ
 **Ví dụ 1.** Lập dàn ý thuyết minh về khu di tích Hoàng thành Thăng Long.
 Bước 1. Mở bài giới thiệu Hoàng thành Thăng Long ở Hà Nội là di sản văn hóa thế giới.
 Bước 2. Thân bài nêu lịch sử hình thành qua các triều đại, miêu tả các công trình tiêu biểu như Điện Kính Thiên và Đoan Môn, rồi nêu giá trị lịch sử.
 Bước 3. Kết bài nêu cảm nhận tự hào và trách nhiệm bảo tồn di sản.
+
+**Ví dụ 2.** Đoạn nói mẫu về vịnh Hạ Long, có hình.
+“Kính chào các bạn. Hôm nay mình giới thiệu vịnh Hạ Long ở tỉnh Quảng Ninh. Mời các bạn nhìn vào Hình 1: những đảo đá vôi nhô lên giữa mặt nước xanh. Vịnh được UNESCO công nhận là di sản thiên nhiên thế giới. Nhờ cảnh quan độc đáo ấy, nơi đây thu hút nhiều du khách. Chúng ta cần cùng giữ gìn để vịnh luôn trong lành. Cảm ơn các bạn đã lắng nghe.”
+Nhận xét: có chào, giới thiệu, dẫn vào hình bằng cụm “Mời các bạn nhìn vào”, kết thúc có lời cảm ơn.
 
 ## Dễ nhầm
 - Nhầm lẫn giữa văn miêu tả thông thường và văn thuyết minh có kết hợp miêu tả.
@@ -41,7 +51,7 @@ Bước 3. Kết bài nêu cảm nhận tự hào và trách nhiệm bảo tồn
 
 ## Câu hỏi
 1. Bài văn thuyết minh về một danh lam thắng cảnh cần đảm bảo yếu tố nào dưới đây?
-A. Kể lại một câu chuyện cổ tích ho đường để thu hút người đọc xem.
+A. Kể lại một câu chuyện cổ tích dài để thu hút người đọc xem.
 B. Cung cấp thông tin chính xác về vị trí, lịch sử và giá trị của nơi đó.
 C. Sử dụng nhiều lời thoại dài của các nhân vật lịch sử để minh họa.
 D. Tập trung miêu tả cảm xúc buồn vui cá nhân thay vì giới thiệu cảnh quan.
@@ -71,3 +81,19 @@ C. Khẳng định giá trị của danh thắng và nêu suy nghĩ, cảm xúc 
 D. Hướng dẫn chi tiết đường đi ngắn nhất để đến được khu di tích đó.
 Đáp án: C
 Giải thích: Phần kết bài tổng kết lại ý nghĩa của danh lam thắng cảnh, di tích lịch sử và bày tỏ tình cảm, thái độ giữ gìn, trân trọng của người viết.
+
+5. Khi vừa nói vừa chiếu hình, em nên làm gì?
+A. Quay lưng đọc hết chữ trên màn hình
+B. Chỉ vào hình, dẫn người nghe nhìn vào hình và nói điều quan trọng
+C. Không nhắc gì đến hình
+D. Nói thật nhanh để kịp hết giờ
+Đáp án: B
+Giải thích: Hình minh họa để hỗ trợ lời nói, nên cần dẫn người nghe nhìn vào hình và chỉ nêu ý chính.
+
+6. Câu nào là cụm dẫn người nghe vào hình ảnh?
+A. Hôm qua mình đi ăn kem.
+B. Chúc các bạn ngủ ngon.
+C. Bài này nói về toán học.
+D. Mời các bạn nhìn vào Hình 1.
+Đáp án: D
+Giải thích: Cụm “Mời các bạn nhìn vào Hình 1” hướng sự chú ý của người nghe tới hình minh họa.

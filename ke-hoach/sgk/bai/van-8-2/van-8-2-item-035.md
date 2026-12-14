@@ -25,12 +25,27 @@ Khi em đọc một truyện hay bài thơ, em có thể hiểu theo nhiều cá
 - Đọc văn đòi hỏi sự chủ động, tò mò, biết đặt câu hỏi và biết lắng nghe văn bản.
 - Cách đọc đúng không phải là áp đặt ý của mình, mà là đối thoại với tác phẩm để tìm ra nghĩa phù hợp.
 
+**Mỗi người đọc có cách tiếp nhận riêng**
+- Cùng một văn bản, mỗi người có thể hiểu khác nhau vì vốn sống, tuổi tác, kinh nghiệm, tâm trạng và sở thích khác nhau. Đó là điều bình thường, thậm chí thú vị.
+- Có hai giới hạn: cách hiểu phải dựa vào chữ nghĩa, hình ảnh trong văn bản; và không được suy diễn trái với nội dung văn bản.
+- Tôn trọng cách tiếp nhận khác: lắng nghe, hỏi lại căn cứ, không chê cười; có thể nêu ý khác một cách lịch sự và dựa vào văn bản.
+- Tác dụng: giúp ta hiểu tác phẩm sâu hơn, mở rộng cách nhìn, học được từ bạn bè.
+
 ## Ví dụ
 **Ví dụ 1.** Cùng đọc một bài thơ về mùa thu, bạn A thấy nỗi buồn, bạn B thấy vẻ đẹp. Cả hai đều có lí nếu biết dựa vào từ ngữ, hình ảnh của bài thơ để giải thích.
 Bước 1. Đọc kĩ văn bản, ghi lại những từ ngữ, hình ảnh gây chú ý.
 Bước 2. Đặt câu hỏi: chi tiết này gợi điều gì, vì sao tác giả viết như vậy.
 Bước 3. Liên hệ với hiểu biết và trải nghiệm của bản thân để lí giải.
 Bước 4. Trình bày ý hiểu của mình, biết lắng nghe cách hiểu khác.
+
+**Ví dụ 2.** Hai cách đọc cùng một khổ thơ tự đặt: "Chiếc ghế trống ở cuối lớp / Mùa đông nằm yên trong nắng nhạt".
+Bạn Mai đọc: ghế trống gợi sự vắng mặt của một bạn, bài thơ buồn và nhớ.
+Bạn Tuấn đọc: "nắng nhạt" cũng ấm, bài thơ nhẹ nhàng, chờ ngày bạn trở lại.
+Bước 1. Cả hai đều dựa vào hình ảnh "ghế trống", "nắng nhạt".
+Bước 2. Cách hiểu của Mai thiên về nỗi buồn, của Tuấn thiên về hi vọng.
+Bước 3. Kết luận: cả hai đều có lí, em có thể kết hợp cả hai.
+
+**Ví dụ 3.** Cách phản hồi lịch sự: "Mình hiểu khác bạn, vì mình thấy từ nắng nhạt vẫn gợi sự ấm áp. Bạn nghĩ sao?"
 
 ## Dễ nhầm
 - Nghĩ rằng mỗi tác phẩm chỉ có một ý nghĩa duy nhất, đúng tuyệt đối.
@@ -74,3 +89,19 @@ C. Chỉ tìm một đáp án duy nhất cho tác phẩm.
 D. Áp đặt ý hiểu của mình lên văn bản.
 Đáp án: A
 Giải thích: Đọc văn cần chủ động đối thoại với văn bản, lí giải dựa trên từ ngữ, hình ảnh và tôn trọng cách hiểu khác.
+
+5. Vì sao mỗi người có thể hiểu một văn bản khác nhau?
+A. Vì người đọc không cần đọc kĩ
+B. Vì chỉ một người đọc đúng
+C. Vì văn bản thay đổi mỗi lần đọc
+D. Vì vốn sống, tâm trạng, kinh nghiệm của mỗi người khác nhau
+Đáp án: D
+Giải thích: Tiếp nhận phụ thuộc vào người đọc, nên cùng một văn bản có thể có nhiều cách hiểu hợp lí.
+
+6. Khi bạn hiểu khác em về một bài thơ, cách ứng xử nào đúng?
+A. Đổi ý mà không cần nghe
+B. Bác bỏ ngay vì bạn sai
+C. Lắng nghe, hỏi căn cứ rồi nêu ý khác dựa vào văn bản
+D. Cười để bạn im lặng
+Đáp án: C
+Giải thích: Cần tôn trọng và trao đổi dựa trên chi tiết của văn bản.

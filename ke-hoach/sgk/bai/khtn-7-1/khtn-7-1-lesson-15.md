@@ -1,6 +1,7 @@
 ---
 id: khtn-7-1-lesson-15
 title: Năng lượng ánh sáng. Tia sáng, vùng tối
+checked: yes
 images:
   - The shadow of a musician playing transverse flute.jpg | Bóng người thổi sáo trên tường cho thấy nơi cơ thể và cây sáo chắn ánh sáng trực tiếp.
   - Courtyard of colorful paper lanterns and shadow patterns at Bulguksa temple Gyeongju South Korea.jpg | Bóng đổ từ đèn lồng ở Hàn Quốc
@@ -35,7 +36,7 @@ Có thể tính độ cao bóng nhờ tam giác đồng dạng: $\frac{\text{chi
 Gọi A, B là hai mép trên, dưới của nguồn; C, D là hai mép trên, dưới của vật. Vẽ bốn tia sát mép:
 - Hai tia AC và BD (nối mép trên với mép trên, mép dưới với mép dưới) giới hạn **vùng tối** ở giữa.
 - Hai tia chéo AD và BC mở rộng thêm hai dải hai bên. Dải này là **vùng nửa tối**, chỉ nhận ánh sáng từ một phần của nguồn.
-- Gần màn, bóng dễ có vùng nửa tối rộng hơn khi nguồn càng to hoặc vật càng gần màn.
+- Vùng nửa tối trên màn càng rộng khi nguồn càng to hoặc khi màn càng xa vật.
 
 ## Ví dụ
 **Ví dụ 1.** Làm thế nào dự đoán biên bóng của một miếng bìa khi dùng nguồn sáng điểm? Bước 1. Trên hình nhìn từ bên, vẽ hai tia từ nguồn đi sát hai mép đối diện của miếng bìa rồi kéo dài tới màn. Bước 2. Đoạn màn giữa hai giao điểm bị bìa che, tương ứng với phần bóng tối.

@@ -23,6 +23,10 @@ Bội chung của các số tự nhiên khác 0 là một số chia hết cho t�
 
 Khi cộng hoặc trừ phân số khác mẫu, có thể chọn BCNN của hai mẫu làm mẫu chung. Chia mẫu chung cho mẫu của mỗi phân số để tìm thừa số phụ. Nhân cả tử và mẫu với thừa số đó, sau đó cộng hoặc trừ các tử số và giữ nguyên mẫu chung. Nếu cần, rút gọn kết quả.
 
+**Ba số tự nhiên.** Phân tích cả ba số, lấy mọi thừa số nguyên tố xuất hiện, mỗi thừa số lấy số mũ lớn nhất rồi nhân lại.
+
+**Liệt kê bội chung nhờ BCNN.** Mọi bội chung của các số đã cho đều là bội của BCNN. Vì vậy muốn liệt kê bội chung, chỉ cần tìm BCNN rồi nhân lần lượt với $0, 1, 2, 3,\dots$ Không cần liệt kê bội của từng số rồi dò.
+
 ## Ví dụ
 **Ví dụ 1.** Hai câu lạc bộ gặp nhau mỗi 6 ngày và 8 ngày, hôm nay cả hai cùng sinh hoạt. Sau ít nhất bao nhiêu ngày họ cùng sinh hoạt lại?
 
@@ -31,6 +35,18 @@ Bước 1: $6=2\cdot3$, $8=2^3$. Bước 2: BCNN bằng $2^3\cdot3=24$. Bước 
 **Ví dụ 2.** Tính $\frac38+\frac16$.
 
 Bước 1: BCNN(8,6)=24. Bước 2: $\frac38=\frac9{24}$; $\frac16=\frac4{24}$. Bước 3: Kết quả $\frac{13}{24}$, đã tối giản.
+
+**Ví dụ 3.** Tìm BCNN(4, 6, 10).
+
+Bước 1: $4=2^2$, $6=2\cdot3$, $10=2\cdot5$. Bước 2: Các thừa số là 2, 3, 5; số mũ lớn nhất của 2 là 2. Bước 3: BCNN $=2^2\cdot3\cdot5=60$. Kiểm tra: 60 chia hết cho 4, 6, 10 (thương 15, 10, 6).
+
+**Ví dụ 4.** Tìm các bội chung dương nhỏ hơn 100 của 4 và 10.
+
+Bước 1: $4=2^2$, $10=2\cdot5$ nên BCNN $=2^2\cdot5=20$. Bước 2: Các bội dương của 20 nhỏ hơn 100: 20, 40, 60, 80. Đó là các bội chung cần tìm.
+
+**Ví dụ 5.** Ba bạn trực nhật theo chu kỳ 4, 6, 10 ngày, hôm nay cả ba cùng trực. Sau ít nhất bao nhiêu ngày thì lại cùng trực?
+
+Theo Ví dụ 3, sau 60 ngày.
 
 ## Dễ nhầm
 - BCNN dùng số mũ lớn nhất, khác với ƯCLN dùng số mũ nhỏ nhất của thừa số chung.
@@ -74,3 +90,19 @@ C. $\frac17$
 D. $\frac3{12}$
 Đáp án: B
 Giải thích: $\frac8{12}-\frac3{12}=\frac5{12}$.
+
+5. BCNN(6, 10, 15) bằng bao nhiêu?
+A. 90
+B. 30
+C. 15
+D. 60
+Đáp án: B
+Giải thích: $6=2\cdot3$, $10=2\cdot5$, $15=3\cdot5$; BCNN $=2\cdot3\cdot5=30$.
+
+6. Có bao nhiêu bội chung dương nhỏ hơn 50 của 6 và 8?
+A. 1
+B. 3
+C. 2
+D. 4
+Đáp án: C
+Giải thích: BCNN(6, 8) $=24$; các bội chung dương nhỏ hơn 50 là 24 và 48.

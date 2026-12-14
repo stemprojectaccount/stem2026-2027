@@ -1,7 +1,6 @@
 ---
 id: van-8-2-item-023
 title: Tập làm một bài thơ tự do
-checked: yes
 images:
   - Student writing in field notebook (25564115031).jpg | Học sinh viết vào sổ ghi chép
   - Student writing in field notebook (25630489366).jpg | Học sinh ghi chép bằng sổ tay
@@ -108,17 +107,17 @@ D. Đọc thành tiếng
 Giải thích: Lắng nghe chính mình đọc giúp phát hiện chỗ ngắt chưa tự nhiên.
 
 5. Dòng thơ "Sương tan trên lá sau mưa" có bao nhiêu chữ?
-A. Năm chữ
-B. Sáu chữ
-C. Bảy chữ
-D. Tám chữ
-Đáp án: B
+A. Tám chữ
+B. Năm chữ
+C. Sáu chữ
+D. Bảy chữ
+Đáp án: C
 Giải thích: Sương – tan – trên – lá – sau – mưa: sáu chữ.
 
 6. Nhịp thường gặp của thơ bảy chữ là gì?
-A. 4/3 hoặc 3/4
-B. 1/1/1/1/1/1/1
-C. Chỉ 5/2
-D. Không có nhịp
-Đáp án: A
+A. Không có nhịp
+B. 4/3 hoặc 3/4
+C. 1/1/1/1/1/1/1
+D. Chỉ 5/2
+Đáp án: B
 Giải thích: Thơ bảy chữ thường ngắt nhịp 4/3 hoặc 3/4.

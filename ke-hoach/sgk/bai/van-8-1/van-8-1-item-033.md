@@ -87,17 +87,17 @@ D. Giới thiệu truyền thống văn hóa lâu đời của các dân tộc V
 Giải thích: Mục đích lớn nhất là khơi dậy tinh thần yêu nước, động viên toàn dân tham gia kháng chiến chống giặc ngoại xâm.
 
 5. Luận đề của văn bản nghị luận là gì?
-A. Một câu dẫn chứng
-B. Vấn đề chính mà cả văn bản bàn tới
-C. Tên tác giả
-D. Một từ ngữ khó
-Đáp án: B
+A. Vấn đề chính mà cả văn bản bàn tới
+B. Tên tác giả
+C. Một từ ngữ khó
+D. Một câu dẫn chứng
+Đáp án: A
 Giải thích: Luận đề là vấn đề trung tâm của cả bài, các luận điểm làm sáng tỏ nó.
 
 6. Trong lập luận, "bằng chứng" khác "lí lẽ" ở chỗ nào?
-A. Bằng chứng là lời giải thích chung, lí lẽ là số liệu
-B. Bằng chứng là sự việc, con người, số liệu thực tế; lí lẽ là lời giải thích vì sao ý đúng
-C. Hai khái niệm hoàn toàn giống nhau
-D. Bằng chứng chỉ có ở phần mở bài
-Đáp án: B
+A. Hai khái niệm hoàn toàn giống nhau
+B. Bằng chứng chỉ có ở phần mở bài
+C. Bằng chứng là lời giải thích chung, lí lẽ là số liệu
+D. Bằng chứng là sự việc, con người, số liệu thực tế; lí lẽ là lời giải thích vì sao ý đúng
+Đáp án: D
 Giải thích: Lí lẽ giải thích bằng suy luận, bằng chứng đưa sự thật cụ thể, kiểm chứng được.

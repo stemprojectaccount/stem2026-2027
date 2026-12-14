@@ -1,0 +1,959 @@
+### toan-6-1-lesson-6 (Toán 6: Luỹ thừa với số mũ tự nhiên)
+## Mục tiêu
+- Đọc, viết và tính lũy thừa với số mũ tự nhiên.
+- Dùng quy tắc nhân, chia lũy thừa cùng cơ số.
+- Nhận ra cách biểu diễn một quá trình tăng theo nhiều lần nhân bằng lũy thừa.
+
+## Kiến thức cần nhớ
+Khi một số được nhân với chính nó nhiều lần, viết gọn bằng lũy thừa. Chẳng hạn $5\cdot5\cdot5\cdot5=5^4$. Số 5 là cơ số, số 4 là số mũ. Với n là số tự nhiên khác 0, $a^n$ là tích của n thừa số, mỗi thừa số đều bằng a. Ta có $a^1=a$ và quy ước $a^0=1$ nếu $a\ne0$. Số $a^2$ gọi là bình phương của a, $a^3$ gọi là lập phương của a.
+
+Khi nhân hai lũy thừa cùng cơ số, giữ nguyên cơ số và cộng các số mũ: $a^m\cdot a^n=a^{m+n}$. Điều này tương ứng với việc nối hai nhóm thừa số giống nhau.
+
+Khi chia hai lũy thừa cùng cơ số khác 0, nếu $m\ge n$, giữ nguyên cơ số và trừ các số mũ: $a^m:a^n=a^{m-n}$. Chẳng hạn chia $3^5$ cho $3^2$ là bỏ hai thừa số 3 ở tích gồm năm thừa số 3.
+
+Các quy tắc cộng và trừ số mũ chỉ áp dụng khi có phép nhân hoặc phép chia và các cơ số giống nhau. Khi gặp phép cộng hai lũy thừa, hãy tính giá trị từng lũy thừa rồi cộng.
+
+**Tính nhanh, tính nhẩm với luỹ thừa.**
+- Nhóm các luỹ thừa cùng số mũ: $a^n\cdot b^n=(a\cdot b)^n$, vì có $n$ thừa số $a$ và $n$ thừa số $b$ ghép thành $n$ cặp $(a\cdot b)$. Chẳng hạn $2^5\cdot5^5=10^5$.
+- Luỹ thừa của 10: $10^n$ là số 1 viết kèm $n$ chữ số 0, ví dụ $10^3=1000$.
+- Luỹ thừa kết hợp tính chất phân phối: $a^n\cdot b+a^n\cdot c=a^n\cdot(b+c)$. Đặt luỹ thừa chung ra ngoài rồi tính nhẩm phần trong ngoặc.
+- Thứ tự thực hiện phép tính: luỹ thừa trước, rồi nhân chia, sau cùng cộng trừ.
+
+## Ví dụ
+**Ví dụ 1.** Tính $2^3\cdot2^4$.
+
+Bước 1: Cơ số đều là 2 nên cộng số mũ: $2^{3+4}=2^7$. Bước 2: Tính $2^7=128$. Kiểm tra riêng $8\cdot16=128$.
+
+**Ví dụ 2.** Một hộp ban đầu có 3 viên bi. Qua mỗi lượt, số bi gấp 3 lần. Sau 3 lượt có bao nhiêu viên?
+
+Bước 1: Sau lượt 1 có $3\cdot3=9$ viên. Bước 2: Sau lượt 2 có 27 viên. Bước 3: Sau lượt 3 có $3^4=81$ viên.
+
+**Ví dụ 3.** Tính nhanh $2^5\cdot5^5$ và $4^3\cdot25^3$.
+
+Bước 1: $2^5\cdot5^5=(2\cdot5)^5=10^5=100\,000$. Bước 2: $4^3\cdot25^3=(4\cdot25)^3=100^3=1\,000\,000$. Kiểm tra: $64\cdot15\,625=1\,000\,000$.
+
+**Ví dụ 4.** Tính nhẩm $3^2\cdot17+3^2\cdot3$.
+
+Bước 1: Đặt $3^2$ làm thừa số chung: $3^2\cdot(17+3)$. Bước 2: $9\cdot20=180$. Kiểm tra: $9\cdot17=153$, $9\cdot3=27$, $153+27=180$.
+
+## Dễ nhầm
+- $4^3$ không phải $4\cdot3$: đó là $4\cdot4\cdot4=64$.
+- Không cộng số mũ khi cộng hai lũy thừa.
+- Quy tắc chia không áp dụng với cơ số 0.
+
+## Tóm tắt
+- Cơ số là thừa số lặp lại, số mũ cho biết số lần xuất hiện.
+- Nhân cùng cơ số thì cộng số mũ.
+- Chia cùng cơ số khác 0 thì trừ số mũ khi số mũ bị chia không nhỏ hơn số mũ chia.
+
+CÂU HỎI
+1. $3^4$ bằng bao nhiêu?
+A. 12
+B. 27
+C. 64
+D. 81
+2. $7^2\cdot7^5$ bằng biểu thức nào?
+A. $7^{10}$
+B. $7^7$
+C. $14^7$
+D. $7^3$
+3. $5^6:5^4$ có giá trị bao nhiêu?
+A. 25
+B. 5
+C. 125
+D. 625
+4. Giá trị của $10^0$ là gì?
+A. 0
+B. 10
+C. 1
+D. 100
+5. Giá trị của $2^4\cdot5^4$ là bao nhiêu?
+A. 100
+B. 1000
+C. 20
+D. 10000
+6. Giá trị của $5^2\cdot13+5^2\cdot7$ là bao nhiêu?
+A. 500
+B. 200
+C. 25
+D. 100
+
+### toan-6-1-lesson-11 (Toán 6: Ước chung. Ước chung lớn nhất)
+## Mục tiêu
+- Tìm ước chung và ước chung lớn nhất của hai hoặc ba số tự nhiên khác 0.
+- Nhận biết hai số nguyên tố cùng nhau và phân số tối giản.
+- Dùng ƯCLN giải bài toán chia thành nhiều phần đều nhau.
+
+## Kiến thức cần nhớ
+Một số là ước chung của hai hoặc nhiều số nếu nó là ước của từng số đã cho. Viết ƯC(a,b) để chỉ tập hợp ước chung của a và b, còn ƯCLN(a,b) là số lớn nhất trong tập hợp đó. Với các số tự nhiên khác 0, mọi ước chung đều là ước của ƯCLN.
+
+Để tìm ƯCLN bằng phân tích thừa số nguyên tố, thực hiện ba bước: phân tích từng số; chọn các thừa số nguyên tố xuất hiện ở tất cả các số; lấy mỗi thừa số chung với số mũ nhỏ nhất rồi nhân lại. Nếu không có thừa số nguyên tố chung, ƯCLN bằng 1, và các số được gọi là nguyên tố cùng nhau. Với hai số, nếu số lớn chia hết cho số nhỏ thì ƯCLN là số nhỏ.
+
+Phân số có tử và mẫu là số tự nhiên (mẫu khác 0) có thể rút gọn bằng cách chia cả tử và mẫu cho cùng một ước chung khác 0. Chia cả hai cho ƯCLN của chúng sẽ thu được phân số tối giản. Hai số nguyên tố cùng nhau không nhất thiết tự chúng là số nguyên tố.
+
+**Ba số tự nhiên.** Với ba số, làm tương tự hai số: phân tích từng số, chỉ chọn thừa số nguyên tố có mặt ở cả ba số, lấy số mũ nhỏ nhất. Tập ƯC của các số chính là tập các ước của ƯCLN.
+
+**Dùng ƯCLN chia nhóm.** Khi cần chia các lượng khác nhau thành nhiều phần như nhau, không thừa, số phần lớn nhất chính là ƯCLN. Khi cần cắt một tấm hình chữ nhật thành các hình vuông bằng nhau, không thừa, cạnh hình vuông lớn nhất là ƯCLN của chiều dài và chiều rộng.
+
+## Ví dụ
+**Ví dụ 1.** Tìm ƯCLN(48, 72).
+
+Bước 1: $48=2^4\cdot3$, $72=2^3\cdot3^2$. Bước 2: Chọn 2 và 3, số mũ nhỏ lần lượt là 3 và 1. Bước 3: ƯCLN bằng $2^3\cdot3=24$. Các ước chung là 1, 2, 3, 4, 6, 8, 12, 24.
+
+**Ví dụ 2.** Rút gọn phân số $\frac{45}{75}$.
+
+Bước 1: $45=3^2\cdot5$, $75=3\cdot5^2$. Bước 2: ƯCLN bằng $3\cdot5=15$. Bước 3: Chia tử và mẫu cho 15, được $\frac35$, không rút gọn thêm.
+
+**Ví dụ 3.** Tìm ƯCLN và ƯC của 24, 36, 60.
+
+Bước 1: $24=2^3\cdot3$, $36=2^2\cdot3^2$, $60=2^2\cdot3\cdot5$. Bước 2: Thừa số chung là 2 và 3, số mũ nhỏ nhất lần lượt 2 và 1. Bước 3: ƯCLN $=2^2\cdot3=12$. ƯC(24, 36, 60) là các ước của 12: 1, 2, 3, 4, 6, 12.
+
+**Ví dụ 4.** Có 24 quả cam, 36 quả quýt, 60 quả bưởi. Chia vào các đĩa như nhau, nhiều đĩa nhất. Mỗi đĩa có gì?
+
+Bước 1: Số đĩa là ƯCLN(24, 36, 60) $=12$. Bước 2: Mỗi đĩa có $24:12=2$ cam, $36:12=3$ quýt, $60:12=5$ bưởi.
+
+**Ví dụ 5.** Cắt tấm bìa 60 cm $\times$ 84 cm thành các hình vuông bằng nhau, không thừa. Cạnh lớn nhất và số hình?
+
+Bước 1: ƯCLN(60, 84) $=12$ vì $60=2^2\cdot3\cdot5$, $84=2^2\cdot3\cdot7$. Bước 2: Cạnh lớn nhất 12 cm. Bước 3: Số hình $=(60:12)\cdot(84:12)=5\cdot7=35$.
+
+## Dễ nhầm
+- Chọn số mũ nhỏ nhất, không phải lớn nhất.
+- ƯC là một tập hợp, còn ƯCLN là một số.
+- Không kết luận hai số nguyên tố cùng nhau phải đều là số nguyên tố.
+
+## Tóm tắt
+- Mọi số đã cho đều chia hết cho mỗi ước chung của chúng.
+- ƯCLN là tích thừa số nguyên tố chung với số mũ nhỏ nhất.
+- ƯCLN bằng 1 thể hiện hai số nguyên tố cùng nhau.
+
+CÂU HỎI
+1. ƯCLN(20, 30) bằng bao nhiêu?
+A. 5
+B. 10
+C. 20
+D. 60
+2. Hai số nào nguyên tố cùng nhau?
+A. 6 và 9
+B. 10 và 15
+C. 12 và 18
+D. 8 và 15
+3. Phân số tối giản của $\frac{42}{56}$ là gì?
+A. $\frac34$
+B. $\frac67$
+C. $\frac{21}{28}$
+D. $\frac23$
+4. Có 36 bút và 24 vở, chia đều hết vào số phần quà giống nhau nhiều nhất. Có bao nhiêu phần?
+A. 6
+B. 24
+C. 12
+D. 8
+5. ƯCLN(12, 18, 30) bằng bao nhiêu?
+A. 3
+B. 6
+C. 12
+D. 2
+6. Cắt tấm bìa 48 cm $\times$ 72 cm thành các hình vuông bằng nhau, không thừa. Cạnh lớn nhất của hình vuông là bao nhiêu?
+A. 12 cm
+B. 8 cm
+C. 36 cm
+D. 24 cm
+
+### toan-6-1-lesson-12 (Toán 6: Bội chung. Bội chung nhỏ nhất)
+## Mục tiêu
+- Tìm bội chung, bội chung nhỏ nhất của hai hoặc ba số tự nhiên khác 0.
+- Dùng BCNN để tìm thời điểm các hoạt động lặp lại đồng thời.
+- Quy đồng mẫu số và cộng, trừ phân số.
+
+## Kiến thức cần nhớ
+Bội chung của các số tự nhiên khác 0 là một số chia hết cho tất cả các số đã cho. Bội chung nhỏ nhất, viết tắt BCNN, là số dương nhỏ nhất trong tập hợp bội chung. Số 0 tuy là bội chung nhưng không được chọn làm BCNN. Tập hợp bội chung của các số đã cho gồm tất cả các bội của BCNN.
+
+Để tìm BCNN, phân tích từng số thành thừa số nguyên tố, chọn tất cả các thừa số nguyên tố xuất hiện trong ít nhất một số. Với mỗi thừa số, lấy số mũ lớn nhất rồi nhân lại. Nếu hai số nguyên tố cùng nhau thì BCNN bằng tích của chúng. Nếu số lớn chia hết cho số nhỏ thì chính số lớn là BCNN.
+
+Khi cộng hoặc trừ phân số khác mẫu, có thể chọn BCNN của hai mẫu làm mẫu chung. Chia mẫu chung cho mẫu của mỗi phân số để tìm thừa số phụ. Nhân cả tử và mẫu với thừa số đó, sau đó cộng hoặc trừ các tử số và giữ nguyên mẫu chung. Nếu cần, rút gọn kết quả.
+
+**Ba số tự nhiên.** Phân tích cả ba số, lấy mọi thừa số nguyên tố xuất hiện, mỗi thừa số lấy số mũ lớn nhất rồi nhân lại.
+
+**Liệt kê bội chung nhờ BCNN.** Mọi bội chung của các số đã cho đều là bội của BCNN. Vì vậy muốn liệt kê bội chung, chỉ cần tìm BCNN rồi nhân lần lượt với $0, 1, 2, 3,\dots$ Không cần liệt kê bội của từng số rồi dò.
+
+## Ví dụ
+**Ví dụ 1.** Hai câu lạc bộ gặp nhau mỗi 6 ngày và 8 ngày, hôm nay cả hai cùng sinh hoạt. Sau ít nhất bao nhiêu ngày họ cùng sinh hoạt lại?
+
+Bước 1: $6=2\cdot3$, $8=2^3$. Bước 2: BCNN bằng $2^3\cdot3=24$. Bước 3: Sau 24 ngày, cả hai cùng sinh hoạt (4 chu kỳ 6 ngày và 3 chu kỳ 8 ngày).
+
+**Ví dụ 2.** Tính $\frac38+\frac16$.
+
+Bước 1: BCNN(8,6)=24. Bước 2: $\frac38=\frac9{24}$; $\frac16=\frac4{24}$. Bước 3: Kết quả $\frac{13}{24}$, đã tối giản.
+
+**Ví dụ 3.** Tìm BCNN(4, 6, 10).
+
+Bước 1: $4=2^2$, $6=2\cdot3$, $10=2\cdot5$. Bước 2: Các thừa số là 2, 3, 5; số mũ lớn nhất của 2 là 2. Bước 3: BCNN $=2^2\cdot3\cdot5=60$. Kiểm tra: 60 chia hết cho 4, 6, 10 (thương 15, 10, 6).
+
+**Ví dụ 4.** Tìm các bội chung dương nhỏ hơn 100 của 4 và 10.
+
+Bước 1: $4=2^2$, $10=2\cdot5$ nên BCNN $=2^2\cdot5=20$. Bước 2: Các bội dương của 20 nhỏ hơn 100: 20, 40, 60, 80. Đó là các bội chung cần tìm.
+
+**Ví dụ 5.** Ba bạn trực nhật theo chu kỳ 4, 6, 10 ngày, hôm nay cả ba cùng trực. Sau ít nhất bao nhiêu ngày thì lại cùng trực?
+
+Theo Ví dụ 3, sau 60 ngày.
+
+## Dễ nhầm
+- BCNN dùng số mũ lớn nhất, khác với ƯCLN dùng số mũ nhỏ nhất của thừa số chung.
+- Không lấy số 0 làm BCNN.
+- Khi quy đồng cần nhân cả tử lẫn mẫu, không chỉ mẫu.
+
+## Tóm tắt
+- BCNN là bội chung dương nhỏ nhất.
+- Phân tích thừa số, chọn mọi thừa số với số mũ lớn nhất.
+- BCNN giúp giải bài toán chu kỳ và quy đồng phân số.
+
+CÂU HỎI
+1. BCNN(9,12) bằng bao nhiêu?
+A. 3
+B. 21
+C. 36
+D. 108
+2. Số nào là bội chung của 4 và 10?
+A. 20
+B. 8
+C. 10
+D. 14
+3. Mẫu chung nhỏ nhất của $\frac15$ và $\frac1{15}$ là bao nhiêu?
+A. 5
+B. 30
+C. 75
+D. 15
+4. $\frac23-\frac14$ bằng bao nhiêu?
+A. $\frac18$
+B. $\frac5{12}$
+C. $\frac17$
+D. $\frac3{12}$
+5. BCNN(6, 10, 15) bằng bao nhiêu?
+A. 90
+B. 30
+C. 15
+D. 60
+6. Có bao nhiêu bội chung dương nhỏ hơn 50 của 6 và 8?
+A. 1
+B. 3
+C. 2
+D. 4
+
+### toan-6-1-lesson-14 (Toán 6: Phép cộng và phép trừ số nguyên)
+## Mục tiêu
+- Cộng hai số nguyên cùng dấu hoặc khác dấu, nhận biết số đối.
+- Chuyển phép trừ thành phép cộng với số đối.
+- Tính hợp lí hoặc giải tình huống tăng giảm bằng số nguyên.
+
+## Kiến thức cần nhớ
+Khi cộng hai số nguyên dương, cộng như số tự nhiên. Với hai số âm, cộng phần số tự nhiên của chúng và đặt dấu âm trước kết quả. Ví dụ $(-6)+(-4)=-10$.
+
+Với hai số khác dấu, so sánh hai phần số tự nhiên (không kể dấu), lấy số lớn trừ số nhỏ. Kết quả mang dấu của số có phần số tự nhiên lớn hơn. Nếu hai phần bằng nhau thì tổng bằng 0. Cộng số 0 với bất kỳ số nguyên nào không làm thay đổi số đó.
+
+Hai số gọi là đối nhau khi tổng của chúng bằng 0, chẳng hạn 7 và -7. Số đối của a kí hiệu $-a$; số đối của 0 là 0. Phép trừ số nguyên được chuyển thành phép cộng với số đối: $a-b=a+(-b)$. Khi b là một số âm, trừ b tức là cộng số dương đối của nó.
+
+Phép cộng số nguyên có tính giao hoán và kết hợp như phép cộng số tự nhiên. Ta có thể đổi chỗ, nhóm các cặp số đối hoặc nhóm các số cho kết quả tròn chục, tròn trăm. Trên trục số, cộng một số dương tương ứng với đi sang phải; cộng số âm tương ứng với đi sang trái.
+
+**Số nguyên trong lỗ lãi, nợ và độ cao.**
+- Lãi hoặc tiền có được ghi bằng số dương; lỗ hoặc tiền mất đi ghi bằng số âm. Tổng các số cho biết kết quả cuối: dương là lãi, âm là lỗ.
+- Số tiền còn nợ (dư nợ) ghi bằng số âm. Trả bớt nợ là cộng thêm số dương; vay thêm là cộng thêm số âm.
+- Độ cao so với mực nước biển: trên mực nước biển là số dương, dưới mực nước biển (đáy biển, tàu ngầm) là số âm. Lên cao là cộng số dương, xuống sâu là cộng số âm.
+
+## Ví dụ
+**Ví dụ 1.** Tính $(-18)+25$.
+
+Bước 1: Hai số khác dấu. Bước 2: $25-18=7$. Bước 3: 25 có phần số tự nhiên lớn hơn và mang dấu dương, kết quả là 7.
+
+**Ví dụ 2.** Nhiệt độ trong một phòng lạnh là $-4^\circ\text{C}$, tăng thêm 9 độ rồi giảm 7 độ.
+
+Bước 1: Sau khi tăng: $-4+9=5$. Bước 2: Sau khi giảm: $5-7=-2$. Vậy nhiệt độ cuối là $-2^\circ\text{C}$.
+
+**Ví dụ 3.** Một cửa hàng ngày thứ nhất lãi 250 nghìn đồng, ngày thứ hai lỗ 400 nghìn đồng, ngày thứ ba lãi 180 nghìn đồng. Sau ba ngày lãi hay lỗ?
+
+Bước 1: Ghi các số: $+250$, $-400$, $+180$. Bước 2: $250+(-400)=-150$. Bước 3: $-150+180=30$. Kết quả dương nên cửa hàng lãi 30 nghìn đồng.
+
+**Ví dụ 4.** Lan còn nợ mẹ 500 nghìn đồng (ghi $-500$). Lan trả 200 nghìn đồng, sau đó vay thêm 100 nghìn đồng. Dư nợ hiện nay?
+
+Bước 1: Trả nợ: $-500+200=-300$. Bước 2: Vay thêm: $-300+(-100)=-400$. Lan còn nợ 400 nghìn đồng.
+
+**Ví dụ 5.** Tàu ngầm ở độ cao $-120$ m, lên 45 m rồi xuống 60 m. Độ cao cuối?
+
+Bước 1: $-120+45=-75$. Bước 2: $-75-60=-135$. Tàu ở độ cao $-135$ m, nghĩa là dưới mực nước biển 135 m.
+
+## Dễ nhầm
+- Không coi dấu âm của số trừ là dấu của kết quả.
+- Khi trừ số âm, đổi thành cộng số dương tương ứng.
+- Cộng hai số khác dấu phải xét dấu của số có phần số tự nhiên lớn hơn.
+
+## Tóm tắt
+- Cùng dấu: cộng độ lớn, giữ dấu.
+- Khác dấu: lấy độ lớn lớn trừ độ lớn nhỏ rồi chọn dấu phù hợp.
+- Trừ một số bằng cộng số đối của nó.
+
+CÂU HỎI
+1. $(-12)+(-5)$ bằng bao nhiêu?
+A. -7
+B. 17
+C. -17
+D. 7
+2. $9+(-14)$ bằng bao nhiêu?
+A. -5
+B. 5
+C. 23
+D. -23
+3. $(-8)-(-11)$ bằng bao nhiêu?
+A. -19
+B. -3
+C. 19
+D. 3
+4. Số đối của -32 là gì?
+A. -32
+B. 32
+C. 0
+D. -1
+5. Một cửa hàng ngày đầu lãi 120 nghìn đồng, ngày sau lỗ 150 nghìn đồng. Kết quả sau hai ngày là gì?
+A. Lãi 30 nghìn đồng
+B. Lỗ 270 nghìn đồng
+C. Lãi 270 nghìn đồng
+D. Lỗ 30 nghìn đồng
+6. Tàu ngầm ở độ cao $-80$ m, rồi lên 35 m. Độ cao mới là bao nhiêu?
+A. $-45$ m
+B. $-115$ m
+C. 45 m
+D. 115 m
+
+### toan-6-1-lesson-17 (Toán 6: Phép chia hết. Ước và bội của một số nguyên)
+## Mục tiêu
+- Thực hiện phép chia hết hai số nguyên với số chia khác 0.
+- Nhận biết quan hệ ước, bội trong tập hợp số nguyên.
+- Tìm các ước và một số bội của một số nguyên cho trước.
+
+## Kiến thức cần nhớ
+Với hai số nguyên a và b, $b\ne0$, nếu tìm được số nguyên q sao cho $a=bq$ thì a chia hết cho b. Ta viết $a:b=q$. Khi hai số khác 0 cùng dấu thì thương dương; khác dấu thì thương âm. Để tính thương, chia phần số tự nhiên rồi đặt dấu thích hợp. Số 0 chia hết cho mọi số nguyên khác 0 và thương bằng 0.
+
+Nếu a chia hết cho b thì b là một ước của a và a là một bội của b. Khác với khi tìm ước trong số tự nhiên, trong tập hợp số nguyên cần xét cả các ước âm. Nếu b là ước của a thì -b cũng là ước của a. Vì thế, để tìm ước của một số nguyên khác 0, tìm các ước dương của phần số tự nhiên rồi bổ sung số đối của từng ước.
+
+Bội của một số nguyên b khác 0 có dạng $bk$, với k là số nguyên bất kỳ. Bội có thể âm, dương hoặc bằng 0. Một số nguyên khác 0 có hữu hạn ước nhưng vô số bội. Không được viết phép chia cho 0, do đó 0 không được xét là ước.
+
+**Quy tắc dấu của phép chia.** Chia hai số cùng dấu cho thương dương; chia hai số khác dấu cho thương âm. Nhớ nhanh: $(+):(+)=+$, $(-):(-)=+$, $(+):(-)=-$, $(-):(+)=-$.
+
+**Một số tính chất chia hết.**
+- Nếu $a$ chia hết cho $b$ và $b$ chia hết cho $c$ thì $a$ chia hết cho $c$.
+- Nếu $a$ chia hết cho $b$ thì $a$ cũng chia hết cho $-b$, và $-a$ cũng chia hết cho $b$.
+- Phép chia không hết (có dư) thì không gọi là phép chia hết, chẳng hạn $-17$ không chia hết cho 5.
+
+**Tìm số chưa biết.** Từ $b\cdot x=a$ với $b\ne0$ suy ra $x=a:b$. Luôn kiểm tra lại bằng phép nhân.
+
+## Ví dụ
+**Ví dụ 1.** Tính $(-96):12$.
+
+Bước 1: $96:12=8$. Bước 2: Hai số khác dấu nên thương âm: $-8$. Bước 3: Kiểm tra $12\cdot(-8)=-96$.
+
+**Ví dụ 2.** Tìm các ước nguyên của -18.
+
+Bước 1: Các ước dương của 18 là 1, 2, 3, 6, 9, 18. Bước 2: Lấy thêm các số đối. Kết quả: $\{-18;-9;-6;-3;-2;-1;1;2;3;6;9;18\}$. Số -18 chia hết cho từng số trong tập hợp này.
+
+**Ví dụ 3.** Tìm các bội của $-6$ nằm giữa $-20$ và 20.
+
+Bước 1: Bội của $-6$ có dạng $-6k$ với $k$ nguyên. Bước 2: $k=0,\pm1,\pm2,\pm3$ cho $0,\ \mp6,\ \mp12,\ \mp18$. Bước 3: Kết quả: $-18;-12;-6;0;6;12;18$. Với $k=\pm4$ được $\mp24$, đã ra ngoài khoảng.
+
+**Ví dụ 4.** Tìm số nguyên $x$ biết $(-5)\cdot x=45$.
+
+Bước 1: $x=45:(-5)$. Bước 2: Hai số khác dấu nên thương âm; $45:5=9$, vậy $x=-9$. Bước 3: Kiểm tra $(-5)\cdot(-9)=45$. Đúng.
+
+## Dễ nhầm
+- Khi tìm ước nguyên, không quên các ước âm.
+- Thương của hai số âm (chia hết) là số dương.
+- Nếu phép chia có phần dư thì không phải phép chia hết trong tập hợp số nguyên.
+
+## Tóm tắt
+- Phép chia hết thỏa mãn $a=bq$ với $b\ne0$.
+- Ước của số nguyên khác 0 xuất hiện thành các cặp số đối.
+- Bội của b là $bk$ với k nguyên bất kỳ.
+
+CÂU HỎI
+1. $(-56):(-7)$ bằng bao nhiêu?
+A. -8
+B. 49
+C. 8
+D. -49
+2. Số nào là ước của -20?
+A. -5
+B. 3
+C. -6
+D. 8
+3. Số nào không phải bội của -4?
+A. 0
+B. -8
+C. 12
+D. 10
+4. Số 7 có bao nhiêu ước nguyên?
+A. 2
+B. 4
+C. 6
+D. 8
+5. Số nguyên $x$ thoả mãn $7\cdot x=-56$ là
+A. 8
+B. $-8$
+C. 49
+D. $-49$
+6. Số $-12$ có bao nhiêu ước nguyên?
+A. 6
+B. 4
+C. 12
+D. 8
+
+### toan-6-1-lesson-19 (Toán 6: Hình chữ nhật. Hình thoi. Hình bình hành. Hình thang cân)
+## Mục tiêu
+- Nhận biết hình chữ nhật, hình thoi, hình bình hành và hình thang cân.
+- Mô tả cạnh, góc, đường chéo của các hình.
+- Vẽ hình chữ nhật, hình thoi hoặc hình bình hành bằng dụng cụ học tập.
+
+## Kiến thức cần nhớ
+Tứ giác có bốn cạnh và bốn đỉnh. Hai cạnh không có đầu mút chung được gọi là cạnh đối. Đường chéo nối hai đỉnh không kề nhau.
+
+Hình chữ nhật có bốn góc vuông, hai cặp cạnh đối song song và bằng nhau. Hai đường chéo bằng nhau. Mặt bàn hoặc trang vở thường gợi hình chữ nhật.
+
+Hình thoi có bốn cạnh bằng nhau, hai cặp cạnh đối song song, hai góc đối bằng nhau. Hai đường chéo vuông góc tại trung điểm mỗi đường. Không nhất thiết hai đường chéo dài bằng nhau.
+
+Hình bình hành có hai cặp cạnh đối song song và bằng nhau, các góc đối bằng nhau; hai đường chéo cắt nhau ở trung điểm của mỗi đường. Một hình bình hành có thể nghiêng, không nhất thiết có góc vuông.
+
+Hình thang cân có hai cạnh đáy song song và hai góc ở mỗi đáy bằng nhau. Hai cạnh bên bằng nhau, hai đường chéo bằng nhau. Khi nhận diện, cần xem đúng đường nét và số đo, không chỉ dựa vào dáng hình.
+
+**Vẽ hình bình hành bằng thước và ê ke.** Hình bình hành có hai cặp cạnh đối song song, nên cách vẽ tự nhiên là vẽ hai cặp đường song song.
+- Vẽ đoạn AB. Từ A vẽ cạnh AD có độ dài cho trước, tạo với AB một góc cho trước (dùng thước đo góc) hoặc cho tuỳ ý.
+- Qua D, đặt ê ke và thước để vẽ đường thẳng song song AB (trượt ê ke dọc theo thước). Qua B, vẽ đường thẳng song song AD theo cách tương tự.
+- Giao điểm của hai đường vừa vẽ là đỉnh C. Nối các điểm thành hình ABCD.
+- Cách khác dùng compa: lấy B làm tâm vẽ cung bán kính AD, lấy D làm tâm vẽ cung bán kính AB; hai cung cắt nhau ở C (phía đối diện A). Khi đó $CD=AB$ và $BC=AD$.
+Kiểm tra: đo các cạnh đối có bằng nhau không, đo các góc đối có bằng nhau không.
+
+## Ví dụ
+**Ví dụ 1.** Vẽ hình chữ nhật ABCD dài 6 cm, rộng 4 cm.
+
+Bước 1: Vẽ AB dài 6 cm. Bước 2: Dùng ê ke dựng hai đoạn AD và BC vuông góc AB, cùng phía và dài 4 cm. Bước 3: Nối C với D. Kiểm tra AB = CD, AD = BC và bốn góc vuông.
+
+**Ví dụ 2.** Vẽ hình thoi có hai đường chéo dài 6 cm và 4 cm.
+
+Bước 1: Vẽ AC dài 6 cm, đánh dấu trung điểm O. Bước 2: Dựng đường vuông góc AC tại O, lấy B, D ở hai phía sao cho OB = OD = 2 cm. Bước 3: Nối A, B, C, D theo thứ tự. Bốn cạnh thu được bằng nhau.
+
+**Ví dụ 3.** Vẽ hình bình hành ABCD có $AB=5$ cm, $AD=3$ cm, góc $A=60^\circ$.
+
+Bước 1: Vẽ AB dài 5 cm. Bước 2: Dùng thước đo góc vẽ tia Ax sao cho $\widehat{BAx}=60^\circ$, lấy D trên Ax với $AD=3$ cm. Bước 3: Qua D vẽ đường song song AB, qua B vẽ đường song song AD, giao điểm là C. Bước 4: Đo kiểm tra $CD=5$ cm, $BC=3$ cm, góc C cũng bằng $60^\circ$ (hai góc đối bằng nhau). Chu vi là $2\cdot(5+3)=16$ cm.
+
+## Dễ nhầm
+- Hình thoi không nhất thiết có góc vuông.
+- Hình bình hành thông thường không có hai đường chéo bằng nhau.
+- Hình thang cân không chỉ cần hai cạnh đáy song song mà còn có các góc ở mỗi đáy bằng nhau.
+
+## Tóm tắt
+- Hình chữ nhật có bốn góc vuông; hình thoi có bốn cạnh bằng.
+- Hình bình hành có hai cặp cạnh đối song song.
+- Hình thang cân có cặp đáy song song và hai góc ở cùng đáy bằng nhau.
+
+CÂU HỎI
+1. Hai đường chéo của hình thoi luôn có tính chất nào?
+A. Vuông góc
+B. Bằng nhau
+C. Song song
+D. Không giao nhau
+2. Hình chữ nhật luôn có bao nhiêu góc vuông?
+A. 1
+B. 2
+C. 4
+D. 3
+3. Hai cạnh đáy của hình thang cân có quan hệ nào?
+A. Vuông góc
+B. Song song
+C. Luôn bằng nhau
+D. Cắt nhau
+4. Hình bình hành có một cạnh 7 cm và cạnh kề 4 cm. Cạnh đối với cạnh 7 cm dài bao nhiêu?
+A. 4 cm
+B. 11 cm
+C. 3 cm
+D. 7 cm
+5. Hình bình hành có hai cạnh kề dài 8 cm và 5 cm. Chu vi bằng bao nhiêu?
+A. 13 cm
+B. 26 cm
+C. 40 cm
+D. 21 cm
+6. Hình bình hành ABCD có góc $A=70^\circ$. Góc C bằng bao nhiêu?
+A. $110^\circ$
+B. $20^\circ$
+C. $70^\circ$
+D. $140^\circ$
+
+### toan-6-1-lesson-21 (Toán 6: Hình có trục đối xứng)
+## Mục tiêu
+- Nhận biết hình có trục đối xứng và xác định trục đối xứng.
+- Kiểm tra tính đối xứng của hình bằng gấp giấy hoặc quan sát.
+- Tạo được hình trang trí đơn giản có trục đối xứng.
+
+## Kiến thức cần nhớ
+Một hình có trục đối xứng nếu có một đường thẳng chia hình thành hai phần sao cho khi gấp theo đường đó, hai phần chồng khít lên nhau. Đường gấp gọi là trục đối xứng. Có thể hình dung trục là một chiếc gương: điểm ở một bên có điểm tương ứng ở bên kia, cách trục một khoảng bằng nhau theo phương vuông góc. Điểm nằm trên trục không đổi vị trí khi phản chiếu.
+
+Một hình có thể không có trục, có một trục hoặc có nhiều trục đối xứng. Hình vuông có bốn trục: hai đường chéo và hai đường qua trung điểm các cặp cạnh đối. Hình chữ nhật không phải hình vuông có hai trục qua trung điểm các cặp cạnh đối. Tam giác đều có ba trục qua mỗi đỉnh và trung điểm cạnh đối diện. Hình tròn có vô số trục, mỗi đường thẳng đi qua tâm là một trục đối xứng.
+
+Để thử một hình trên giấy, chọn đường gấp dự kiến, gấp sao cho các phần tương ứng chồng lên nhau, quan sát đường viền. Chỉ cần một phần không khớp thì đường gấp ấy không phải trục đối xứng. Trong thực tế, lá cây hay công trình có thể chỉ gần đối xứng; hình toán học lý tưởng yêu cầu chồng khít.
+
+**Trục đối xứng trong hình ảnh tự nhiên.** Nhiều hình trong tự nhiên gần như đối xứng qua một đường thẳng: cánh bướm xoè ra, chiếc lá có gân giữa, bông hoa nhìn chính diện, con chuồn chuồn, khuôn mặt nhìn thẳng. Ảnh chụp là hình phẳng (hai chiều), nên ta tìm trục như với hình vẽ.
+
+**Cách xác định trục trên ảnh.**
+- Chọn một cặp điểm tương ứng ở hai bên (hai đầu cánh, hai mép lá), nối chúng thành đoạn $MM'$. Trục đối xứng đi qua trung điểm của $MM'$ và vuông góc với $MM'$.
+- Kiểm tra lại bằng cách đặt gương nhỏ lên đường dự đoán, hoặc in ảnh rồi gấp lại theo đường đó.
+- Hình tự nhiên chỉ đối xứng gần đúng, nên nếu hai nửa khác nhau rất ít vẫn nói là có trục (xấp xỉ).
+
+**Hoạt động.** Sưu tầm hoặc chụp 5 hình có trục đối xứng (lá, hoa, cánh bướm, đồ vật) rồi vẽ trục; ghi mỗi hình có bao nhiêu trục. Gấp tư tờ giấy theo hai nếp vuông góc, vẽ một góc hình và cắt rồi mở ra: hình có hai trục vuông góc và có tâm đối xứng là giao điểm hai nếp.
+
+## Ví dụ
+**Ví dụ 1.** Tìm trục đối xứng của hình chữ nhật dài 8 cm, rộng 4 cm.
+
+Bước 1: Đánh dấu trung điểm bốn cạnh. Bước 2: Nối từng cặp trung điểm của hai cạnh đối. Bước 3: Gấp theo hai đường này đều chồng khít; gấp theo đường chéo thì không. Có hai trục.
+
+**Ví dụ 2.** Tạo một họa tiết đối xứng hình trái tim.
+
+Bước 1: Gấp đôi tờ giấy. Bước 2: Vẽ nửa trái tim sát đường gấp. Bước 3: Cắt theo đường vẽ bằng kéo thủ công, mở giấy. Hai nửa chồng khít theo nếp gấp.
+
+**Ví dụ 3.** Ảnh một con bướm xoè cánh. Tìm trục và kiểm tra.
+
+Bước 1: Chọn hai điểm ở hai đầu cánh trên, kí hiệu M và M'. Bước 2: Nối $MM'$, lấy trung điểm I; đường thẳng qua I vuông góc $MM'$ cũng đi qua thân bướm. Bước 3: Gấp ảnh theo đường này, hai cánh chồng khít (gần đúng). Bướm có một trục đối xứng.
+
+## Dễ nhầm
+- Chia hình thành hai phần có cùng diện tích chưa chắc tạo trục đối xứng.
+- Đường chéo hình chữ nhật không phải hình vuông không là trục đối xứng.
+- Không nhầm trục là một điểm; trục là đường thẳng.
+
+## Tóm tắt
+- Trục đối xứng là đường gấp để hình chồng khít.
+- Mỗi hình có thể có số trục khác nhau.
+- Gấp giấy là cách trực quan để kiểm tra và tạo hình đối xứng.
+
+CÂU HỎI
+1. Hình vuông có mấy trục đối xứng?
+A. 2
+B. 4
+C. 1
+D. 3
+2. Hình nào có vô số trục đối xứng?
+A. Tam giác đều
+B. Hình vuông
+C. Hình chữ nhật
+D. Hình tròn
+3. Tính chất nào đúng với trục đối xứng?
+A. Gấp theo trục, hình chồng khít
+B. Trục luôn là đường chéo
+C. Trục luôn nằm ngang
+D. Trục là một điểm
+4. Tam giác đều có mấy trục đối xứng?
+A. 1
+B. 2
+C. 3
+D. 6
+5. Chữ cái in hoa nào sau đây có đúng một trục đối xứng?
+A. H
+B. S
+C. O
+D. A
+6. Hai điểm M và M' đối xứng nhau qua trục d. Phát biểu nào đúng?
+A. d đi qua M
+B. d song song MM'
+C. d vuông góc MM' tại trung điểm của MM'
+D. d chia MM' theo tỉ lệ 1 : 2
+
+### toan-6-1-lesson-22 (Toán 6: Hình có tâm đối xứng)
+## Mục tiêu
+- Nhận biết một hình có tâm đối xứng thông qua thao tác quay nửa vòng.
+- Xác định tâm đối xứng của một số hình quen thuộc.
+- Phân biệt tâm đối xứng với trục đối xứng.
+
+## Kiến thức cần nhớ
+Một hình có tâm đối xứng O nếu khi quay hình quanh O đúng nửa vòng (góc $180^\circ$), hình thu được chồng khít với hình ban đầu. Điểm O gọi là tâm đối xứng. Mỗi điểm A của hình có điểm tương ứng A' nằm ở phía đối diện O sao cho O là trung điểm của đoạn AA'. Nếu A trùng O thì A không đổi vị trí.
+
+Hình vuông, hình chữ nhật, hình thoi và hình bình hành đều có tâm đối xứng là giao điểm hai đường chéo. Hình tròn có tâm đối xứng chính là tâm đường tròn. Hình lục giác đều cũng có tâm đối xứng tại giao điểm các đường chéo chính. Tam giác đều không có tâm đối xứng dù có ba trục đối xứng.
+
+Không phải cứ có trục đối xứng là có tâm đối xứng. Ngược lại, một hình bình hành không phải hình chữ nhật hay hình thoi thường không có trục đối xứng nhưng vẫn có tâm đối xứng. Khi kiểm tra họa tiết, cần xem toàn bộ hình, không chỉ đường viền; nếu màu sắc thuộc thiết kế thì màu cũng cần khớp sau khi quay.
+
+Để kiểm tra, đánh dấu một điểm dự đoán là tâm, chép lại hình lên giấy trong hoặc xoay tờ giấy nửa vòng quanh điểm đó rồi đối chiếu.
+
+**Tâm đối xứng trong hình ảnh tự nhiên.** Bông tuyết có sáu nhánh đều nhau nên có tâm đối xứng ở giữa. Hoa có số cánh chẵn xếp đều, như hoa bốn cánh hay sáu cánh, có tâm đối xứng là tâm hoa. Hoa năm cánh đều và sao biển năm nhánh không có tâm đối xứng, vì quay nửa vòng thì nhánh này rơi vào chỗ trống của hình. Cách xác định tâm trên ảnh: nối hai điểm tương ứng A và A'; tâm O là trung điểm của AA', và các đoạn nối khác cũng cắt nhau ở O.
+
+**Đối xứng trong đời sống.**
+- Toán học: hình vuông, hình tròn, hình bình hành.
+- Tự nhiên: cánh bướm và lá cây (có trục); bông tuyết, hoa nhiều cánh (có trục và tâm). Động vật như bướm, cua, chuồn chuồn có một trục; thực vật như hoa, lá thường có một hoặc nhiều trục.
+- Nghệ thuật và kiến trúc: hoa văn trên gạch lát, mặt trống đồng, mặt tiền cổng đền, cửa chính của nhà thường đối xứng qua một trục thẳng đứng.
+- Chế tạo: bánh xe, đai ốc lục giác, nắp cống tròn, cánh quạt bốn cánh có trục hoặc tâm đối xứng giúp vật cân bằng, dễ quay và đẹp mắt.
+- Chữ cái: H có hai trục và có tâm; S và N có tâm nhưng không có trục.
+
+**Vẻ đẹp tự nhiên.** Sự cân đối qua trục hoặc tâm tạo cảm giác hài hoà, nên được nhiều người coi là đẹp. Em có thể phân loại ảnh thành ba nhóm: chỉ có trục, chỉ có tâm, có cả trục và tâm.
+
+## Ví dụ
+**Ví dụ 1.** Xác định tâm đối xứng của hình chữ nhật ABCD.
+
+Bước 1: Vẽ AC và BD, gọi giao điểm là O. Bước 2: Quay hình $180^\circ$ quanh O, A đổi chỗ với C, B đổi chỗ với D. Bước 3: Các cạnh trùng khít với cạnh đối nên O là tâm.
+
+**Ví dụ 2.** Tam giác đều có tâm đối xứng không?
+
+Bước 1: Giả sử quay nửa vòng quanh tâm của hình tam giác đều. Bước 2: Một đỉnh hướng lên sẽ được đưa về phía đối diện, nơi không có đỉnh tương ứng. Bước 3: Hình không chồng khít; tam giác đều không có tâm đối xứng.
+
+**Ví dụ 3.** Phân loại: cánh bướm, bông tuyết, sao biển năm nhánh, hình bình hành thường.
+
+Bước 1: Cánh bướm: có một trục, không có tâm (chỉ có trục). Bước 2: Bông tuyết sáu nhánh: có sáu trục và có tâm (có cả trục và tâm). Bước 3: Sao biển năm nhánh: có năm trục, không có tâm (chỉ có trục). Bước 4: Hình bình hành thường: có tâm, không có trục (chỉ có tâm).
+
+## Dễ nhầm
+- Quay một vòng đầy luôn chồng khít, nhưng không chứng tỏ có tâm đối xứng.
+- Tâm là một điểm, trục là một đường thẳng.
+- Tam giác đều có trục nhưng không có tâm đối xứng.
+
+## Tóm tắt
+- Tâm đối xứng là điểm để quay nửa vòng và hình chồng khít.
+- Các điểm tương ứng nằm đối diện tâm và cách tâm bằng nhau.
+- Giao điểm hai đường chéo của hình bình hành là tâm đối xứng.
+
+CÂU HỎI
+1. Để kiểm tra tâm đối xứng cần quay hình góc bao nhiêu?
+A. $90^\circ$
+B. $60^\circ$
+C. $180^\circ$
+D. $360^\circ$
+2. Hình nào không có tâm đối xứng?
+A. Tam giác đều
+B. Hình tròn
+C. Hình vuông
+D. Hình thoi
+3. Tâm đối xứng của hình bình hành nằm ở đâu?
+A. Một đỉnh
+B. Trung điểm một cạnh
+C. Ngoài hình
+D. Giao điểm hai đường chéo
+4. Hình có tâm đối xứng nhất thiết phải có trục đối xứng không?
+A. Có, luôn có hai trục
+B. Không
+C. Có, luôn có một trục
+D. Có, luôn có bốn trục
+5. Hình nào sau đây có tâm đối xứng?
+A. Hoa năm cánh đều
+B. Sao biển năm nhánh
+C. Bông tuyết sáu nhánh
+D. Cánh bướm xoè rộng
+6. Chữ cái in hoa nào có tâm đối xứng nhưng không có trục đối xứng?
+A. H
+B. S
+C. A
+D. O
+
+### toan-6-1-item-036 (Toán 6: Tấm thiệp và phòng học của em)
+## Mục tiêu
+- Thiết kế một tấm thiệp bằng các hình phẳng đã học.
+- Đo và tính diện tích nền phòng học, tổng diện tích các cửa.
+- Tính chỉ số phần trăm diện tích cửa so với diện tích nền theo tiêu chí của hoạt động.
+
+## Kiến thức cần nhớ
+Hoạt động thứ nhất là biến kiến thức hình học thành đồ thủ công. Chuẩn bị bìa, giấy màu, thước, compa, bút chì, kéo thủ công và hồ dán. Vẽ phác mặt thiệp rồi chọn hình trang trí như tam giác đều, hình vuông, hình chữ nhật. Tính kích thước để các hình không vượt ra khỏi bìa. Có thể gấp đôi bìa hình chữ nhật để tạo thiệp mở, hoặc dùng họa tiết đối xứng để trang trí. Viết lời chúc bên trong. Dùng thước kiểm tra độ dài các cạnh và đặt giấy trên mặt phẳng khi cắt.
+
+Hoạt động thứ hai là thực hành đo đạc theo nhóm. Đo chiều dài và chiều rộng nền phòng; nếu nền hình chữ nhật, tính diện tích $S_1=ab$. Đo kích thước cửa ra vào, cửa sổ rồi cộng diện tích các cửa để được $S_2$. Đổi về cùng đơn vị trước khi tính. Chỉ số theo bài thực hành là $A=\frac{S_2}{S_1}\cdot100$. So sánh với mốc 20: $A\ge20$ nghĩa là đạt tiêu chí diện tích cửa của bài thực hành, còn $A<20$ là chưa đạt. Đây là mô hình kiểm tra bằng diện tích, không thay thế phép đo độ sáng thực tế hoặc đánh giá chuyên môn. Nhờ thầy cô hỗ trợ nếu cần đo ở vị trí cao.
+
+**Đo thể tích và diện tích bề mặt đồ vật.** Nhiều đồ vật quanh em có dạng hình hộp chữ nhật (hộp bút, hộp sữa, cục tẩy) hoặc hình lập phương (khối rubik, hộp quà). Dùng thước đo ba kích thước: chiều dài $a$, chiều rộng $b$, chiều cao $h$ (cùng đơn vị).
+- Thể tích hình hộp chữ nhật: $V=a\cdot b\cdot h$. Hình lập phương cạnh $a$: $V=a^3$.
+- Diện tích xung quanh (bốn mặt bên): $S_{xq}=2(a+b)\cdot h$.
+- Diện tích toàn phần (cả sáu mặt): $S_{tp}=S_{xq}+2ab$. Đây chính là tổng diện tích sáu hình chữ nhật (hoặc hình vuông) tạo nên bề mặt; muốn dán giấy gói quanh hộp thì cần tối thiểu từng ấy giấy, chưa kể phần chồng mép.
+- Đơn vị: diện tích là $\text{cm}^2$, $\text{m}^2$; thể tích là $\text{cm}^3$, $\text{m}^3$. Đổi hết về cùng một đơn vị đo rồi mới nhân.
+
+## Ví dụ
+**Ví dụ 1.** Dùng bìa 18 cm × 24 cm, gấp đôi cạnh 24 cm.
+
+Bước 1: Mỗi mặt thiệp rộng 12 cm, cao 18 cm. Bước 2: Diện tích mỗi mặt là $12\cdot18=216\text{ cm}^2$. Bước 3: Dán bốn hình vuông cạnh 3 cm; tổng diện tích trang trí là $4\cdot9=36\text{ cm}^2$ nếu không chồng nhau.
+
+**Ví dụ 2.** Nền phòng dài 8 m, rộng 5 m. Các cửa có tổng diện tích $9\text{ m}^2$.
+
+Bước 1: $S_1=8\cdot5=40\text{ m}^2$. Bước 2: $A=9:40\cdot100=22{,}5$. Bước 3: $22{,}5\ge20$ nên đạt tiêu chí diện tích cửa trong hoạt động.
+
+**Ví dụ 3.** Hộp bút dạng hình hộp chữ nhật dài 20 cm, rộng 6 cm, cao 4 cm. Tính thể tích và diện tích toàn phần.
+
+Bước 1: $V=20\cdot6\cdot4=480\text{ cm}^3$. Bước 2: $S_{xq}=2(20+6)\cdot4=2\cdot26\cdot4=208\text{ cm}^2$. Bước 3: Hai đáy: $2\cdot20\cdot6=240\text{ cm}^2$. Bước 4: $S_{tp}=208+240=448\text{ cm}^2$. Kiểm tra bằng công thức khác: $2(120+80+24)=2\cdot224=448$.
+
+## Dễ nhầm
+- Không cộng chu vi cửa thay cho diện tích cửa.
+- Không để cm và m lẫn nhau trong cùng phép tính.
+- Chỉ số diện tích cửa không phải phép đo độ rọi thực tế.
+
+## Tóm tắt
+- Dùng hình phẳng để trang trí thiệp.
+- Đo diện tích nền và mọi cửa rồi tính tỉ số phần trăm.
+- So sánh chỉ số với mốc 20 của bài thực hành.
+
+CÂU HỎI
+1. Bìa 16 cm × 20 cm gấp đôi cạnh 20 cm. Diện tích mỗi mặt là gì?
+A. $320\text{ cm}^2$
+B. $160\text{ cm}^2$
+C. $36\text{ cm}^2$
+D. $80\text{ cm}^2$
+2. Cửa hình chữ nhật 2 m × 1,5 m có diện tích bao nhiêu?
+A. $7\text{ m}^2$
+B. $4\text{ m}^2$
+C. $1{,}5\text{ m}^2$
+D. $3\text{ m}^2$
+3. Nền 50 mét vuông, tổng diện tích cửa 10 mét vuông. A bằng bao nhiêu?
+A. 20
+B. 5
+C. 10
+D. 50
+4. Nếu A bằng 18, kết luận theo tiêu chí bài thực hành là gì?
+A. Đạt vì 18 lớn hơn 0
+B. Không thể tính
+C. Chưa đạt
+D. Đạt vì phòng có cửa
+5. Hộp lập phương cạnh 3 cm. Diện tích toàn phần là bao nhiêu?
+A. $36\text{ cm}^2$
+B. $27\text{ cm}^2$
+C. $54\text{ cm}^2$
+D. $18\text{ cm}^2$
+6. Hộp hình hộp chữ nhật có kích thước 5 cm, 4 cm, 3 cm. Thể tích bằng bao nhiêu?
+A. $12\text{ cm}^3$
+B. $47\text{ cm}^3$
+C. $24\text{ cm}^3$
+D. $60\text{ cm}^3$
+
+### toan-6-1-item-037 (Toán 6: Vẽ hình đơn giản với phần mềm GeoGebra)
+## Mục tiêu
+- Nhận biết vùng làm việc và một số nhóm công cụ hình học trong GeoGebra.
+- Vẽ điểm, đoạn thẳng, tam giác đều, hình vuông và đường tròn.
+- Dùng công cụ đo, di chuyển hoặc đối xứng để kiểm tra hình.
+
+## Kiến thức cần nhớ
+GeoGebra là phần mềm hỗ trợ xây dựng và quan sát hình học. Trong vùng vẽ, em có thể đặt điểm và tạo các đối tượng phụ thuộc vào điểm đó. Thanh công cụ thường chia thành các nhóm như điểm, đường thẳng, đường vuông góc, đa giác, đường tròn và góc. Tên và vị trí các nút có thể thay đổi theo phiên bản hoặc ngôn ngữ.
+
+Để tạo điểm, chọn công cụ Điểm rồi nháy vào vùng trống. Để tạo đoạn thẳng, chọn công cụ Đoạn thẳng và lần lượt chọn hai điểm đầu mút. Đừng nhầm với công cụ Đường thẳng, vì đường thẳng kéo dài về cả hai phía. Để vẽ đa giác, chọn các đỉnh theo thứ tự và nháy lại đỉnh đầu để khép hình. Công cụ Đa giác đều giúp tạo đa giác đều từ hai điểm và số đỉnh mong muốn.
+
+Có thể dựng đường tròn bằng cách chọn tâm và một điểm nằm trên đường tròn, hoặc dùng công cụ tâm và bán kính. Công cụ Di chuyển giúp kéo điểm tự do để xem hình thay đổi; nếu hình được dựng đúng bằng công cụ phù hợp, các quan hệ hình học đã thiết lập vẫn được giữ. Dùng công cụ độ dài, góc để kiểm tra kết quả. Khi dựng hình đối xứng, chọn đối tượng và đường thẳng đối xứng hoặc điểm đối xứng theo công cụ tương ứng.
+
+**Dựng các tứ giác trong GeoGebra.** Dựng bằng công cụ đúng quan hệ thì khi kéo điểm, hình vẫn giữ tính chất.
+- **Hình vuông:** dùng Đa giác đều, chọn hai điểm A, B và nhập số đỉnh 4. Bốn cạnh bằng nhau, bốn góc vuông.
+- **Hình chữ nhật:** vẽ đoạn AB; dựng đường vuông góc với AB tại A và tại B; lấy điểm D trên đường vuông góc qua A; dựng đường thẳng qua D song song AB; giao điểm của nó với đường vuông góc qua B là C. Dùng Đa giác nối A, B, C, D.
+- **Hình bình hành:** vẽ A, B, D; qua D dựng đường song song AB, qua B dựng đường song song AD; giao điểm là C. Hai cặp cạnh đối song song.
+- **Hình thang cân:** vẽ đoạn AB, dựng đường trung trực của AB làm trục đối xứng; lấy điểm D rồi dựng đường thẳng qua D song song AB; lấy C đối xứng với D qua trung trực của AB. ABCD là hình thang cân vì hai cạnh bên đối xứng nhau, hai đường chéo bằng nhau.
+Sau khi dựng, có thể ẩn các đường phụ và dùng công cụ độ dài để kiểm tra.
+
+## Ví dụ
+**Ví dụ 1.** Dựng tam giác đều ABC.
+
+Bước 1: Tạo hai điểm A, B khác nhau. Bước 2: Chọn Đa giác đều, nháy A rồi B, nhập số đỉnh là 3. Bước 3: Dùng công cụ đo để kiểm tra ba cạnh bằng nhau; kéo A hoặc B để quan sát.
+
+**Ví dụ 2.** Dựng đường tròn và một bán kính.
+
+Bước 1: Tạo điểm O, điểm M khác O. Bước 2: Chọn Đường tròn biết tâm và một điểm, nháy O rồi M. Bước 3: Chọn Đoạn thẳng, nháy O rồi M. Đoạn OM là bán kính.
+
+**Ví dụ 3.** Dựng hình chữ nhật ABCD.
+
+Bước 1: Vẽ đoạn AB. Bước 2: Dùng Đường vuông góc, nháy A rồi đoạn AB; làm tương tự tại B. Bước 3: Lấy D trên đường vuông góc qua A, dựng đường song song AB qua D, tìm giao điểm C. Bước 4: Dùng Đa giác nối A, B, C, D; đo AD và BC (bằng nhau), đo bốn góc (đều $90^\circ$).
+
+**Ví dụ 4.** Dựng hình thang cân ABCD (AB song song CD).
+
+Bước 1: Vẽ AB và đường trung trực d của AB. Bước 2: Lấy D bất kì không nằm trên d, dựng đường qua D song song AB. Bước 3: Dùng Đối xứng qua đường thẳng d để lấy C từ D. Bước 4: Nối A, B, C, D, rồi đo AC và BD để kiểm tra bằng nhau.
+
+## Dễ nhầm
+- Công cụ đa giác thường không tự bảo đảm các cạnh bằng nhau.
+- Không quên khép đa giác bằng cách chọn lại đỉnh đầu tiên.
+- Một hình trông cân đối chưa chắc đúng kích thước; hãy đo kiểm tra.
+
+## Tóm tắt
+- Chọn đúng công cụ trước khi đặt điểm.
+- Các công cụ dựng hình giúp duy trì quan hệ khi di chuyển điểm.
+- Dùng đo độ dài, góc và quan sát để kiểm tra.
+
+CÂU HỎI
+1. Muốn nối hai điểm bằng đoạn hữu hạn, dùng công cụ nào?
+A. Đường thẳng
+B. Đoạn thẳng
+C. Đường tròn
+D. Điểm
+2. Đa giác đều có bốn đỉnh là hình nào?
+A. Tam giác đều
+B. Lục giác đều
+C. Hình thang bất kỳ
+D. Hình vuông
+3. Để kiểm tra hai cạnh có bằng nhau, dùng thông tin nào?
+A. Độ dài
+B. Màu nền
+C. Tên tệp
+D. Tên điểm
+4. Khi tạo đa giác thường, thao tác kết thúc là gì?
+A. Xóa đỉnh cuối
+B. Đổi màu
+C. Chọn lại đỉnh đầu
+D. Đóng phần mềm
+5. Muốn dựng hình bình hành ABCD từ ba điểm A, B, D, cần dựng thêm gì?
+A. Hai đường tròn bằng nhau
+B. Một đường vuông góc với AB
+C. Hai đường thẳng song song với AB và AD
+D. Chỉ cần đo góc A
+6. Công cụ nào của GeoGebra giúp dựng nhanh một hình vuông?
+A. Đa giác đều với số đỉnh bằng 4
+B. Đường thẳng với hai điểm
+C. Điểm trên đối tượng
+D. Đa giác thường với bốn đỉnh bất kì
+
+### toan-6-2-lesson-25 (Toán 6: Phép cộng và phép trừ phân số)
+## Mục tiêu
+- Cộng, trừ phân số cùng mẫu hoặc khác mẫu.
+- Nhận biết số đối của phân số và chuyển phép trừ thành phép cộng.
+- Sử dụng tính chất phép cộng, quy tắc dấu ngoặc để tính hợp lí.
+
+## Kiến thức cần nhớ
+Muốn cộng hai phân số có cùng mẫu khác 0, cộng các tử rồi giữ nguyên mẫu: $\frac am+\frac bm=\frac{a+b}{m}$. Nếu các mẫu khác nhau, trước hết đưa về mẫu dương, quy đồng mẫu số rồi mới cộng các tử. Sau khi tính xong, rút gọn kết quả nếu có thể.
+
+Số đối của $\frac ab$ là $-\frac ab$. Tổng hai phân số đối nhau bằng 0. Phép trừ phân số cũng được chuyển thành cộng số đối: $\frac ab-\frac cd=\frac ab+\frac{-c}{d}$. Vậy với mẫu chung m, $\frac am-\frac bm=\frac{a-b}{m}$.
+
+Phép cộng phân số có tính giao hoán, kết hợp và cộng với 0 không làm thay đổi phân số. Ta có thể dùng các tính chất này để ghép các phân số cùng mẫu hoặc đối nhau. Khi bỏ ngoặc có dấu cộng đứng trước, giữ nguyên dấu số hạng bên trong; với dấu trừ trước ngoặc, đổi dấu toàn bộ các số hạng bên trong.
+
+Nếu bài toán thực tế cho các phần của cùng một tổng hoặc cùng một đơn vị, dùng phép cộng để gộp các phần và phép trừ để tìm phần còn lại. Chỉ cộng được các số đo sau khi thống nhất đơn vị.
+
+**Số đối của một phân số.** Hai phân số gọi là đối nhau nếu tổng của chúng bằng 0. Số đối của $\frac ab$ kí hiệu là $-\frac ab$ và $-\frac ab=\frac{-a}{b}=\frac a{-b}$ (với $b\ne0$). Số đối của $\frac{-a}{b}$ là $\frac ab$. Số đối của 0 là 0. Số đối của số đối của một phân số là chính nó: $-\left(-\frac ab\right)=\frac ab$.
+
+**Cách tìm.** Giữ nguyên tử và mẫu, đổi dấu một lần (đổi dấu tử hoặc thêm dấu trừ phía trước). Kiểm tra bằng phép cộng: $\frac ab+\left(-\frac ab\right)=0$. Số đối cũng dùng để tìm số hạng chưa biết: nếu $x+\frac ab=0$ thì $x=-\frac ab$.
+
+## Ví dụ
+**Ví dụ 1.** Tính $\frac{-3}{8}+\frac56$.
+
+Bước 1: Mẫu chung nhỏ nhất là 24. Bước 2: $\frac{-3}{8}=\frac{-9}{24}$, $\frac56=\frac{20}{24}$. Bước 3: Tổng là $\frac{-9+20}{24}=\frac{11}{24}$.
+
+**Ví dụ 2.** Tính $\frac7{10}-(\frac25+\frac7{10})$.
+
+Bước 1: Bỏ ngoặc sau dấu trừ: $\frac7{10}-\frac25-\frac7{10}$. Bước 2: Ghép hai phân số đối nhau. Bước 3: Kết quả $-\frac25$.
+
+**Ví dụ 3.** Tìm số đối của $\frac57$, $\frac{-3}{8}$, $\frac{4}{-9}$ và số nguyên 6.
+
+Bước 1: Số đối của $\frac57$ là $-\frac57$. Bước 2: Số đối của $\frac{-3}{8}$ là $\frac38$. Bước 3: $\frac4{-9}=\frac{-4}{9}$ nên số đối là $\frac49$. Bước 4: Số nguyên $6=\frac61$ có số đối là $-6$. Kiểm tra: $\frac{-3}{8}+\frac38=0$.
+
+**Ví dụ 4.** Tìm $x$ biết $x+\frac3{5}=0$ và tính $\frac2{3}-\left(-\frac13\right)$.
+
+Bước 1: $x$ là số đối của $\frac35$, nên $x=-\frac35$. Bước 2: Trừ số âm bằng cộng số đối: $\frac23-\left(-\frac13\right)=\frac23+\frac13=1$.
+
+## Dễ nhầm
+- Không cộng hoặc trừ cả hai mẫu: mẫu là kích thước của các phần bằng nhau.
+- Khi lấy trừ phân số âm, phải đổi thành cộng số đối của nó.
+- Đừng đổi dấu một số hạng mà quên các số hạng khác trong ngoặc.
+
+## Tóm tắt
+- Cùng mẫu: cộng hoặc trừ tử, giữ mẫu.
+- Khác mẫu: quy đồng trước khi tính.
+- Tính hợp lí bằng giao hoán, kết hợp, số đối và quy tắc dấu ngoặc.
+
+CÂU HỎI
+1. $\frac29+\frac49$ bằng bao nhiêu?
+A. $\frac6{18}$
+B. $\frac29$
+C. $\frac23$
+D. $\frac89$
+2. $\frac12-\frac34$ bằng bao nhiêu?
+A. $\frac{-1}{4}$
+B. $\frac14$
+C. $\frac{-2}{4}$
+D. $\frac54$
+3. Số đối của $\frac{-7}{11}$ là gì?
+A. $\frac{-11}{7}$
+B. $\frac{-7}{11}$
+C. $\frac{11}{7}$
+D. $\frac7{11}$
+4. Tính $\frac13+\frac56-\frac13$.
+A. $\frac16$
+B. $\frac56$
+C. $\frac76$
+D. $\frac23$
+5. Tìm $x$ biết $x+\frac37=0$.
+A. $\frac37$
+B. $\frac73$
+C. $-\frac37$
+D. 0
+6. Tính $\frac23-\left(-\frac13\right)$.
+A. 1
+B. $\frac13$
+C. $-\frac13$
+D. 3
+
+### toan-6-2-item-033 (Toán 6: Kế hoạch chi tiêu cá nhân và gia đình)
+## Mục tiêu
+- Lập bảng chi tiêu, tính tổng và tỉ lệ phần trăm từng khoản.
+- Điều chỉnh dự kiến chi tiêu cho phù hợp với số tiền có thể sử dụng.
+
+## Kiến thức cần nhớ
+Giả sử em đã ghi lại mọi khoản chi trong tuần nhưng cuối tuần vẫn chưa biết vì sao mình thiếu tiền mua bút. Hãy nhóm các khoản cùng mục đích. Khi đó em có thể nhìn ngay ra phần nào đã dùng nhiều hơn dự kiến.
+
+**Bước 1.** Chọn một khoảng thời gian như một tuần hoặc một tháng. Dùng số liệu giả định để thực hành. Kẻ bảng với các cột tên khoản, số tiền dự kiến, số tiền thực chi và chênh lệch. Ghi rõ đơn vị tiền ở đầu bảng.
+
+**Bước 2.** Cộng các khoản thực chi. Nếu tổng chi dương, chia số tiền từng khoản cho tổng chi rồi nhân với $100\%$ để tìm tỉ lệ. Tổng các tỉ lệ trước khi làm tròn bằng $100\%$.
+
+**Bước 3.** So sánh số tiền thực chi với dự kiến. Khi lấy thực chi trừ dự kiến, kết quả dương cho biết khoản đó vượt kế hoạch. Khi lập kế hoạch mới, dành tiền cho nhu cầu thiết yếu trước, rồi cân nhắc các khoản có thể thay đổi và phần để dành.
+
+**Gửi tiết kiệm và vay vốn (số liệu giả định).**
+- Khi gửi tiết kiệm, số tiền gửi gọi là tiền gốc. Ngân hàng trả thêm tiền lãi theo lãi suất (tính theo phần trăm mỗi năm). Lãi trong một năm $=$ gốc $\cdot$ lãi suất. Với một số tháng, nhân thêm $\frac{\text{số tháng}}{12}$. Ở lớp 6 ta tính lãi đơn: lãi không được cộng vào gốc để tính tiếp.
+- Khi vay vốn, số tiền vay là gốc, tiền lãi phải trả được tính tương tự. Số tiền phải trả $=$ gốc $+$ lãi. Dư nợ là số tiền gốc còn phải trả; mỗi lần trả bớt gốc thì dư nợ giảm đi.
+- Lỗ lãi trong buôn bán: lãi $=$ tiền bán $-$ tiền vốn nếu kết quả dương, lỗ nếu kết quả âm.
+
+**Tiền thừa, hoá đơn, sổ thu chi.**
+- Tiền thừa $=$ tiền đưa $-$ tổng tiền hàng. Tính tổng bằng cách nhân số lượng với đơn giá của từng món (thành tiền), rồi cộng lại; kiểm tra tiền thừa trước khi rời quầy.
+- Hoá đơn thường có các cột: tên hàng, số lượng, đơn giá, thành tiền, tổng cộng. Nên giữ hoá đơn để đối chiếu, đổi trả hoặc ghi vào sổ chi tiêu.
+- Mẫu sổ thu chi: ngày | nội dung | thu | chi | còn lại. Số còn lại mới $=$ số còn lại cũ $+$ thu $-$ chi.
+
+## Ví dụ
+**Ví dụ 1.** Trong tuần, Hà chi 45 nghìn đồng đi lại, 30 nghìn đồng mua đồ dùng học tập và 15 nghìn đồng mua đồ trang trí. Đi lại chiếm bao nhiêu phần trăm tổng chi?
+
+- Tổng chi là $45+30+15=90$ nghìn đồng.
+- Tỉ lệ cho đi lại là $\frac{45}{90}\cdot100\%=50\%$. Dù đầu tuần Hà có 120 nghìn đồng, mẫu số ở đây vẫn là 90.
+
+**Ví dụ 2.** Một gia đình giả định có 9 triệu đồng cho tháng này. Các khoản dự kiến gồm 4 triệu tiền ăn, 3 triệu tiền ở, 1 triệu đi lại và 0,8 triệu vui chơi. Gia đình muốn để dành 0,5 triệu đồng.
+
+- Mức có thể chi là $9-0{,}5=8{,}5$ triệu đồng. Tổng dự kiến là $8{,}8$ triệu đồng.
+- Cần giảm $0{,}3$ triệu đồng. Nếu điều chỉnh tiền vui chơi còn 0,5 triệu đồng thì tổng chi vừa đủ 8,5 triệu đồng.
+
+**Ví dụ 3.** Bà gửi tiết kiệm 10 triệu đồng, lãi suất 6% một năm. Tính lãi sau 1 năm và sau 6 tháng.
+
+Bước 1: Lãi 1 năm $=10\,000\,000\cdot6\%=600\,000$ đồng. Bước 2: Lãi 6 tháng $=600\,000\cdot\frac6{12}=300\,000$ đồng. Bước 3: Sau 1 năm có $10\,600\,000$ đồng.
+
+**Ví dụ 4.** Bác An vay 20 triệu đồng, lãi suất 12% một năm, vay 1 năm. Giữa kì bác trả bớt 5 triệu đồng tiền gốc.
+
+Bước 1: Lãi 1 năm $=20\,000\,000\cdot12\%=2\,400\,000$ đồng. Bước 2: Số tiền cả gốc và lãi (nếu trả hết) $=22\,400\,000$ đồng. Bước 3: Sau khi trả 5 triệu gốc, dư nợ gốc là $20-5=15$ triệu đồng.
+
+**Ví dụ 5.** Mua 3 quyển vở, mỗi quyển 12 000 đồng, và 1 chiếc bút giá 8 000 đồng. Đưa 50 000 đồng. Tiền thừa?
+
+Bước 1: Tiền vở $3\cdot12\,000=36\,000$. Bước 2: Tổng tiền $36\,000+8\,000=44\,000$. Bước 3: Tiền thừa $50\,000-44\,000=6\,000$ đồng.
+
+**Ví dụ 6.** Sổ thu chi: đầu tuần còn 100 nghìn đồng; thu 50 nghìn đồng (tiền thưởng); chi 30 nghìn đồng (vở); chi 25 nghìn đồng (đi lại). Còn lại $100+50-30-25=95$ nghìn đồng.
+
+## Dễ nhầm
+- Đổi về cùng đơn vị trước khi cộng.
+- Một hóa đơn đã tính vào tiền ăn thì không cộng lần nữa vào mục mua sắm.
+
+## Tóm tắt
+- Ghi khoản chi theo nhóm và theo thời gian.
+- Xác định đúng tổng dùng làm mẫu số.
+- Kiểm tra cả tiền chi và phần để dành.
+
+CÂU HỎI
+1. Chi 20 nghìn trong tổng chi 80 nghìn đồng thì tỉ lệ bằng bao nhiêu?
+A. $20\%$
+B. $25\%$
+C. $40\%$
+D. $80\%$
+2. Có 150 nghìn đồng và muốn để dành 35 nghìn đồng thì được chi tối đa bao nhiêu nghìn đồng?
+A. 35
+B. 105
+C. 115
+D. 185
+3. Dự kiến chi 60 nghìn nhưng thực chi 72 nghìn đồng. Khoản này thế nào?
+A. Vượt 12 nghìn đồng
+B. Thiếu 12 nghìn đồng so với dự kiến
+C. Vừa đủ dự kiến
+D. Vượt 72 nghìn đồng
+4. Ba nhóm chi chiếm lần lượt $40\%$, $35\%$ và phần còn lại. Nhóm cuối chiếm bao nhiêu?
+A. $5\%$
+B. $65\%$
+C. $75\%$
+D. $25\%$
+5. Gửi tiết kiệm 20 triệu đồng, lãi suất 5% một năm. Lãi sau 1 năm là bao nhiêu?
+A. 100 000 đồng
+B. 1 000 000 đồng
+C. 5 000 000 đồng
+D. 10 000 000 đồng
+6. Mua 2 hộp bút, mỗi hộp 35 000 đồng, và 1 chiếc thước giá 12 000 đồng. Đưa 100 000 đồng. Tiền thừa là bao nhiêu?
+A. 18 000 đồng
+B. 28 000 đồng
+C. 8 000 đồng
+D. 82 000 đồng

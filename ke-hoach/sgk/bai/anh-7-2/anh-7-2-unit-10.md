@@ -40,6 +40,42 @@ Em hãy tưởng tượng gia đình em đang tìm cách tiết kiệm điện v
 **Phát âm**
 - Trọng âm của từ ghép và cụm danh từ: *solar panel*, *wind turbine*, *fossil fuel*. Trọng âm thường rơi vào từ chính.
 
+**Từ vựng chủ đề mở rộng**
+- **fuel** /ˈfjuːəl/ (n): nhiên liệu
+- **electric** /ɪˈlektrɪk/ (adj): thuộc về điện
+- **power station** /ˈpaʊə ˈsteɪʃn/ (n): nhà máy điện
+- **natural gas** /ˈnætʃrəl ɡæs/ (n): khí thiên nhiên
+- **hydropower** /ˈhaɪdrəʊpaʊə/ (n): thủy điện
+- **limited** /ˈlɪmɪtɪd/ (adj): có hạn
+- **cheap** /tʃiːp/ (adj): rẻ
+- **waste** /weɪst/ (v, n): lãng phí; chất thải
+- **produce** /prəˈdjuːs/ (v): sản xuất, tạo ra
+- **generate** /ˈdʒenəreɪt/ (v): tạo ra (điện)
+
+**Ngữ pháp: so sánh với more, less, fewer**
+- more + danh từ: nhiều hơn. less + danh từ không đếm được: ít hơn (less pollution). fewer + danh từ đếm được số nhiều: ít hơn (fewer cars).
+- Đúng: Wind energy causes less pollution than coal. Solar energy is cheaper than oil in the long run.
+- Sai: fewer pollution / less cars. (pollution không đếm được, cars đếm được).
+
+**Conversation** (luyện nói theo cặp)
+A: Which energy source does your town use?
+B: We use hydropower and a little solar power.
+A: Is solar energy better than coal?
+B: Yes, it is. It causes less pollution.
+A: But it is more expensive to build, isn't it?
+B: Yes, but it will be cheaper later.
+A: I think we should use fewer cars and save electricity.
+B: I agree with you.
+Tự nói: so sánh hai nguồn năng lượng bằng less hoặc fewer; nói một việc em làm để tiết kiệm điện.
+
+**Reading**
+Fossil fuels such as coal and oil give us most of our energy today. However, they are limited, and they cause a lot of pollution. Renewable sources, such as solar and wind power, are cleaner. They use the sun and wind, which will never run out. A wind farm produces less pollution than a coal power station, but it needs a lot of space. In my family, we try to save electricity. We switch off the lights, and we use the washing machine less often. If more people take these small steps, we will need fewer power stations and have a cleaner future.
+Từ khó: fossil fuel (nhiên liệu hóa thạch), renewable (tái tạo được), run out (cạn kiệt), wind farm (trang trại điện gió).
+
+**Writing**
+Khung 5 câu: (1) ... energy is ... than ... (2) It causes less/more ... (3) We should ... (4) We shouldn't ... (5) I save energy by ...
+Mẫu: Solar energy is cleaner than coal. It causes less pollution. We should use more renewable energy. We shouldn't waste electricity. I save energy by switching off the fan when I leave the room.
+
 ## Ví dụ
 **Ví dụ 1.** Nói về nguồn năng lượng em biết.
 Bước 1. Chọn nguồn: solar energy.
@@ -97,3 +133,19 @@ C. renewable
 D. remember
 Đáp án: A
 Giải thích: *Energy* có trọng âm âm đầu, ba từ còn lại trọng âm âm thứ hai.
+
+5. According to the reading, what is a disadvantage of a wind farm?
+A. It needs a lot of space.
+B. It causes a lot of pollution.
+C. It uses coal.
+D. It will run out soon.
+Đáp án: A
+Giải thích: Bài đọc nói trang trại gió ít ô nhiễm hơn nhưng it needs a lot of space.
+
+6. Choose the correct sentence.
+A. Solar power causes fewer pollution than coal.
+B. Solar power causes less pollution than coal.
+C. Solar power causes less pollutions than coal.
+D. Solar power cause less pollution than coal.
+Đáp án: B
+Giải thích: Pollution không đếm được nên dùng less. Câu D sai vì solar power là số ít nên động từ phải là causes.

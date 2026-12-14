@@ -153,7 +153,7 @@ D. They stay up late to play games.
 Giải thích: Bài đọc nói: Some of them stay up late to play games, so they feel sleepy at school.
 
 6. Choose the correct sentence.
-A. You should drink more water, so you feel better.
+A. You should drink more water, so you can feel better.
 B. You should to drink more water.
 C. You should drinks more water.
 D. You shouldn't drinking more water.

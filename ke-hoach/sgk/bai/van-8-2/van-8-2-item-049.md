@@ -27,10 +27,23 @@ Khi em xem một bộ phim tài liệu về thiên nhiên bị tàn phá, cảm 
 - Vấn đề bàn luận: Thực trạng môi trường Trái Đất qua loạt phim tài liệu.
 - Ý nghĩa: Cảnh báo nguy cơ sinh thái và kêu gọi hành động bảo vệ thiên nhiên.
 
+**Cách liên hệ thông tin trong văn bản với vấn đề xã hội đương đại**
+- Liên hệ là nối điều đọc được với đời sống hiện nay, cho thấy văn bản còn có ý nghĩa với em và cộng đồng.
+- Các bước: (1) tóm tắt thông tin chính của văn bản; (2) tìm vấn đề tương ứng ở địa phương, nhà trường, gia đình; (3) nêu một việc thật em thấy hoặc làm được; (4) nêu thông điệp hoặc kiến nghị ngắn.
+- Lưu ý: dùng ví dụ thật, gần gũi; không phóng đại; không chép lại cả văn bản; nếu nêu số liệu phải chắc chắn đúng.
+- Với đề tài môi trường: có thể liên hệ việc giảm rác nhựa, phân loại rác, tiết kiệm điện và nước, trồng cây, không xả rác xuống kênh rạch.
+
 ## Ví dụ
 **Ví dụ 1.** Em đọc phần đầu bài viết để tìm hiểu vấn đề tác giả đặt ra.
 Bước 1. Xác định tên bộ phim và mục đích đạo diễn hướng tới.
 Bước 2. Nhận biết cảm xúc choáng ngợp và đau đớn của người viết.
+
+**Ví dụ 2.** Liên hệ từ ý "con người cần thay đổi hành vi để bảo vệ môi trường".
+Bước 1. Vấn đề ở trường: nhiều chai nhựa bị bỏ vào thùng rác chung.
+Bước 2. Việc làm được: mỗi lớp đặt thùng riêng thu chai nhựa, mỗi bạn mang bình nước cá nhân.
+Bước 3. Thông điệp: những việc nhỏ lặp lại mỗi ngày góp phần giữ môi trường.
+
+**Ví dụ 3.** Đoạn liên hệ mẫu: Xem bài viết, em nghĩ đến con kênh gần nhà đã nhiều lần đầy rác. Nếu mỗi gia đình không xả rác xuống kênh, nước sẽ sạch hơn. Em sẽ rủ các bạn trong xóm nhặt rác vào cuối tuần.
 
 ## Dễ nhầm
 - Nhầm lẫn giữa văn bản thông tin thuần túy và văn bản nghị luận kết hợp biểu cảm.
@@ -71,3 +84,19 @@ C. Chúng ta cần thay đổi hành vi để cứu lấy môi trường sống.
 D. Phim tài liệu khoa học chỉ mang tính giải trí thông thường.
 Đáp án: C
 Giải thích: Văn bản là lời cảnh báo và kêu gọi hành động bảo vệ Trái Đất.
+
+5. Muốn liên hệ văn bản với vấn đề xã hội hiện nay, em nên làm gì?
+A. Chỉ nhận xét tác giả viết dài
+B. Chỉ viết một câu khen
+C. Chép lại toàn bộ văn bản
+D. Nêu thông tin chính rồi nối với một vấn đề và việc làm thật ở gần em
+Đáp án: D
+Giải thích: Liên hệ cần có thông tin từ văn bản và ví dụ gần gũi, kèm việc có thể làm.
+
+6. Ví dụ liên hệ nào hợp lí nhất với văn bản về bảo vệ môi trường?
+A. Em sẽ mang bình nước cá nhân để giảm chai nhựa ở trường
+B. Em thích xem phim hoạt hình
+C. Em sẽ đổi chỗ ngồi trong lớp
+D. Em đã đọc nhan đề ba lần
+Đáp án: A
+Giải thích: Việc làm cụ thể, thật và liên quan trực tiếp đến vấn đề môi trường.

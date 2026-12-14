@@ -113,17 +113,17 @@ D. Chiều nay cậu đi đá bóng ư?
 Giải thích: "Nhé" tạo lời rủ thân mật. "Phải" nghe như ra lệnh, "ạ" dùng với người trên, "ư" để hỏi lại với ý ngạc nhiên.
 
 5. Trong câu "Chao ôi, bài toán khó quá!" thành phần nào là thành phần biệt lập?
-A. Bài toán
-B. Khó
-C. Chao ôi
-D. Quá
-Đáp án: C
+A. Chao ôi
+B. Quá
+C. Bài toán
+D. Khó
+Đáp án: A
 Giải thích: "Chao ôi" là thành phần cảm thán, không tham gia diễn đạt sự việc của câu.
 
 6. Câu "Hãy giữ gìn vệ sinh lớp học." thuộc kiểu câu nào?
-A. Câu kể
-B. Câu hỏi
-C. Câu khiến
-D. Câu cảm
-Đáp án: C
+A. Câu cảm
+B. Câu kể
+C. Câu hỏi
+D. Câu khiến
+Đáp án: D
 Giải thích: Câu có từ "hãy", dùng để yêu cầu, đề nghị nên là câu khiến.

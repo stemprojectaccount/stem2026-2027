@@ -63,6 +63,42 @@ Không dùng *why* trước *to V*.
 - /ɑː/: miệng mở, âm dài, phát ra từ phía sau: *craft, artist, garbage*.
 - /e/: miệng mở vừa, âm ngắn: *get, help, collect*.
 
+**Từ vựng chủ đề mở rộng**
+- **artisan** /ˌɑːtɪˈzæn/ (n): thợ thủ công lành nghề
+- **handicraft** /ˈhændikrɑːft/ (n): sản phẩm thủ công
+- **workshop** /ˈwɜːkʃɒp/ (n): xưởng
+- **weave** /wiːv/ (v): dệt, đan
+- **carve** /kɑːv/ (v): chạm khắc
+- **bamboo** /ˌbæmˈbuː/ (n): tre
+- **skilled** /skɪld/ (adj): có kĩ năng
+- **cooperative** /kəʊˈɒpərətɪv/ (n): hợp tác xã
+- **preserve** /prɪˈzɜːv/ (v): giữ gìn
+- **generation** /ˌdʒenəˈreɪʃn/ (n): thế hệ
+
+**Ngữ pháp: mệnh đề quan hệ xác định who, which, that**
+- who/that thay cho người; which/that thay cho vật. Đặt ngay sau danh từ cần bổ sung: noun + who/which/that + V.
+- Đúng: The artisan who makes lanterns is my uncle. This is the village which is famous for pottery.
+- Sai: The artisan who he makes lanterns... (không nhắc lại chủ ngữ). Không dùng dấu phẩy trước who/which/that xác định.
+
+**Conversation** (luyện nói theo cặp)
+A: Have you ever visited a craft village, Mai?
+B: Yes, I have. I visited a pottery village with my class.
+A: What did you do there?
+B: We met an artisan who has made pots for forty years.
+A: Did you make something?
+B: I made a small bowl which was a bit crooked.
+A: How interesting! Do the young people still learn the craft?
+B: Some do. They want to preserve it for the next generation.
+Tự nói: giới thiệu một nghề thủ công em biết bằng câu có who hoặc which; nói vì sao cần giữ gìn nó.
+
+**Reading**
+There is a village near my grandmother's town where most families weave bamboo baskets. The artisans who live there learnt the craft from their parents. They go to the forest to choose strong bamboo, then they split it into thin strips and weave patterns by hand. The baskets which they make are light, strong and eco-friendly. Many tourists buy them as gifts. However, young people often leave to work in cities, so the number of skilled artisans is falling. The local cooperative organises workshops to teach students this craft. I joined one last summer, and I understood how hard and valuable this work is.
+Từ khó: split (chẻ), strip (nan, dải mỏng), valuable (có giá trị), cooperative (hợp tác xã).
+
+**Writing**
+Khung 5 câu: (1) ... is a craft village which ... (2) The artisans who ... (3) Their products are ... (4) However, ... (5) We should ... to preserve it.
+Mẫu: Bat Trang is a craft village which is famous for pottery. The artisans who work there are very skilled. Their products are beautiful and strong. However, fewer young people want to learn the craft. We should visit workshops to preserve it.
+
 ## Ví dụ
 **Ví dụ 1.** Viết gọn câu: I don't know where I should buy pottery.
 Bước 1. Giữ từ để hỏi *where*.
@@ -113,3 +149,19 @@ C. She isn't sure who asking for help.
 D. She isn't sure to who ask for help.
 Đáp án: A
 Giải thích: Mẫu đúng là từ để hỏi "who" + "to" + động từ nguyên mẫu "ask".
+
+5. According to the reading, what problem do the craft villages face?
+A. Bamboo is too expensive.
+B. Tourists never buy baskets.
+C. Young people leave to work in cities.
+D. Artisans don't like to teach.
+Đáp án: C
+Giải thích: Bài đọc nói young people often leave to work in cities nên số thợ giỏi giảm.
+
+6. Choose the correct sentence.
+A. The artisan who he makes lanterns is my uncle.
+B. The artisan which makes lanterns is my uncle.
+C. The artisan who make lanterns is my uncle.
+D. The artisan who makes lanterns is my uncle.
+Đáp án: D
+Giải thích: Who thay cho người và làm chủ ngữ nên không nhắc lại he; động từ makes chia số ít theo artisan.

@@ -64,6 +64,42 @@ Từ so sánh luôn đứng **đầu** mỗi vế, sau đó mới tới chủ ng
 
 Cả ba là nguyên âm đôi. Em đọc phần đầu rõ rồi lướt nhẹ sang phần sau.
 
+**Từ vựng chủ đề mở rộng**
+- **metro** /ˈmetrəʊ/ (n): tàu điện ngầm
+- **skyline** /ˈskaɪlaɪn/ (n): đường chân trời, đường nét các tòa nhà
+- **suburb** /ˈsʌbɜːb/ (n): vùng ngoại ô
+- **commute** /kəˈmjuːt/ (v): đi làm, đi học hằng ngày
+- **overcrowded** /ˌəʊvəˈkraʊdɪd/ (adj): quá đông đúc
+- **facilities** /fəˈsɪlətiz/ (n): cơ sở vật chất, tiện nghi
+- **cost of living** /ˌkɒst əv ˈlɪvɪŋ/ (n): chi phí sinh hoạt
+- **downtown** /ˌdaʊnˈtaʊn/ (n, adv): khu trung tâm
+- **noisy** /ˈnɔɪzi/ (adj): ồn ào
+- **pollution** /pəˈluːʃn/ (n): ô nhiễm
+
+**Ngữ pháp: be/get used to + V-ing**
+- be used to + V-ing/danh từ: quen với việc gì (đã quen). get used to + V-ing: dần trở nên quen. Khác với used to + V gốc (thói quen trong quá khứ).
+- Đúng: I am used to living in a busy city. She is getting used to taking the metro. I used to live in a village.
+- Sai: I am used to live in the city. / I used to living in the village.
+
+**Conversation** (luyện nói theo cặp)
+A: How do you like living in the city, Binh?
+B: It's exciting, but I'm not used to the noise yet.
+A: How long have you lived here?
+B: About three months. I'm getting used to taking the bus.
+A: Where did you use to live?
+B: I used to live in a small village.
+A: Do you miss it?
+B: Sometimes. But the city has better facilities.
+Tự nói: nói em đã quen hoặc chưa quen với điều gì ở thành phố; kể em từng sống ở đâu (used to).
+
+**Reading**
+Moving from a small town to a big city was not easy for my cousin. At first, she was not used to the noise, the traffic jams and the crowds. She had to commute for an hour to school every day. However, she is getting used to taking the metro, and she now reads a book on the way. She also enjoys the city's facilities, such as libraries, modern hospitals and big parks. The cost of living is higher than in her hometown, so she saves money carefully. She says that city life is stressful but full of chances. She thinks she will be used to it completely after a year.
+Từ khó: commute (đi lại hằng ngày), facilities (tiện nghi), cost of living (chi phí sinh hoạt), chance (cơ hội).
+
+**Writing**
+Khung 5 câu: (1) I used to live in ... (2) Now I live in ... (3) I am used to ...-ing. (4) I am getting used to ...-ing. (5) City life is ... but ...
+Mẫu: I used to live in the countryside. Now I live in a city. I am used to taking the bus. I am getting used to the noise. City life is busy but interesting.
+
 ## Ví dụ
 **Ví dụ 1.** Nối hai ý bằng so sánh kép: The city gets bigger. The traffic gets heavier.
 Bước 1. Tìm hai từ so sánh: *bigger* và *heavier*.
@@ -117,3 +153,19 @@ C. Fresher the air is, healthier we feel.
 D. The fresher is the air, the healthier feel we.
 Đáp án: B
 Giải thích: "Fresh" là tính từ ngắn nên dùng "fresher". Mỗi vế cần "the" ở đầu và giữ trật tự chủ ngữ rồi tới động từ.
+
+5. According to the reading, how does the cousin spend her time on the metro?
+A. She reads a book.
+B. She does homework.
+C. She sleeps.
+D. She talks to friends.
+Đáp án: A
+Giải thích: Bài đọc nói cô ấy now reads a book on the way.
+
+6. Choose the correct sentence.
+A. I am used to live in a big city.
+B. I am used to living in a big city.
+C. I used to living in a big city.
+D. I am use to living in a big city.
+Đáp án: B
+Giải thích: Be used to + V-ing nghĩa là đã quen với việc gì. Các câu còn lại sai dạng động từ hoặc sai cấu trúc.

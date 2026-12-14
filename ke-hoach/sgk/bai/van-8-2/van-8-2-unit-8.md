@@ -36,6 +36,12 @@ Em hãy nghĩ: khi đọc một truyện hay, em nhớ mãi nhân vật ấy. V�
 | Phong cách | Nét riêng của nhà văn |
 | Bạn đọc | Người tiếp nhận, làm sống tác phẩm |
 
+**Người đọc và cách tiếp nhận riêng**
+- Mỗi người đọc mang vào văn bản vốn sống, hiểu biết, tâm trạng và sở thích của mình. Vì vậy cùng một văn bản, mỗi người có thể thấy điều khác nhau.
+- Cách tiếp nhận riêng chỉ có giá trị khi dựa vào văn bản: chỉ ra chi tiết, từ ngữ làm căn cứ. Không phải cứ nghĩ thế nào cũng được.
+- Cần tôn trọng cách tiếp nhận khác: lắng nghe, hỏi căn cứ, nếu khác thì nêu lí do một cách lịch sự.
+- Lợi ích: đọc cùng nhau giúp ta hiểu tác phẩm đầy đủ và học hỏi bạn.
+
 ## Ví dụ
 **Ví dụ 1.** Đọc một truyện ngắn, em thấy nhà văn tả cảnh làng quê rất tỉ mỉ.
 Bước 1. Em chỉ ra những chi tiết miêu tả cảnh.
@@ -47,6 +53,13 @@ Bước 1. Xác định tác giả bài viết đang bàn về ai, tác phẩm n
 Bước 2. Tìm ý kiến, nhận xét của người viết.
 Bước 3. Tìm dẫn chứng họ dùng để làm rõ ý kiến.
 Bước 4. Nêu suy nghĩ của em về ý kiến đó.
+
+**Ví dụ 3.** So sánh hai cách tiếp nhận cùng một truyện ngắn tự đặt. Truyện: Một cậu bé mỗi chiều đứng ở cổng ga đợi cha về, tàu đến rồi đi mà cha vẫn chưa về.
+Bạn An: truyện nói về nỗi nhớ và tình cha con; An căn cứ vào việc cậu bé đứng đợi mỗi chiều.
+Bạn Bình: truyện nói về sự kiên nhẫn và niềm tin; Bình căn cứ vào việc cậu bé không bỏ cuộc.
+Bước 1. Tìm chi tiết chung: việc đợi mỗi chiều.
+Bước 2. Mỗi bạn nhấn vào một phương diện khác (tình cảm, ý chí).
+Bước 3. Kết luận: hai cách hiểu đều có căn cứ, bổ sung cho nhau.
 
 ## Dễ nhầm
 - Nhầm giữa **tác giả** (người viết) và **nhân vật** (người trong truyện).
@@ -93,3 +106,19 @@ C. Giá bán cuốn sách
 D. Tác giả bài viết bàn về ai, tác phẩm nào
 Đáp án: D
 Giải thích: Việc đầu tiên là xác định đối tượng được bàn tới, sau đó mới tìm ý kiến và dẫn chứng.
+
+5. Vì sao mỗi người có thể có cách tiếp nhận riêng về một văn bản?
+A. Vì người đọc không đọc kĩ
+B. Vì văn bản tự thay đổi
+C. Vì vốn sống, tâm trạng, hiểu biết của mỗi người khác nhau
+D. Vì tác giả không nói rõ gì
+Đáp án: C
+Giải thích: Tiếp nhận chịu ảnh hưởng của người đọc nên có thể khác nhau.
+
+6. Cách tiếp nhận riêng của người đọc cần dựa vào điều gì để thuyết phục?
+A. Dựa vào số trang
+B. Dựa vào chi tiết, từ ngữ trong văn bản
+C. Dựa vào sở thích mà không cần căn cứ
+D. Dựa vào ý kiến của người nổi tiếng
+Đáp án: B
+Giải thích: Căn cứ trong văn bản làm cho cách hiểu của em có sức thuyết phục.

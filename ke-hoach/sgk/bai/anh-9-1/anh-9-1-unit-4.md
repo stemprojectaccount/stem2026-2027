@@ -30,6 +30,42 @@ Hôm nay lớp em học về cách kể lại những điều đã qua, ví dụ
 - **Ngữ pháp 2 – "used to + động từ nguyên mẫu":** diễn tả thói quen hoặc tình trạng trong quá khứ, nay không còn. Ví dụ: *People used to make pottery by hand.*
 - **Phát âm:** đuôi -ed đọc là /t/ sau âm vô thanh (watched), /d/ sau âm hữu thanh (played), /ɪd/ sau âm /t/ hoặc /d/ (visited).
 
+**Từ vựng chủ đề mở rộng**
+- **monument** /ˈmɒnjumənt/ (n): tượng đài, di tích
+- **relic** /ˈrelɪk/ (n): di vật
+- **ruins** /ˈruːɪnz/ (n): tàn tích
+- **archaeologist** /ˌɑːkiˈɒlədʒɪst/ (n): nhà khảo cổ
+- **legend** /ˈledʒənd/ (n): truyền thuyết
+- **century** /ˈsentʃəri/ (n): thế kỉ
+- **dynasty** /ˈdɪnəsti/ (n): triều đại
+- **memory** /ˈmeməri/ (n): kí ức
+- **restore** /rɪˈstɔː/ (v): trùng tu, khôi phục
+- **historic** /hɪˈstɒrɪk/ (adj): có ý nghĩa lịch sử
+
+**Ngữ pháp: quá khứ tiếp diễn với when và while**
+- Công thức: S + was/were + V-ing. while + quá khứ tiếp diễn (việc kéo dài); when + quá khứ đơn (việc xen vào).
+- Đúng: While I was visiting the museum, I met an old friend. She was telling a legend when the lights went out.
+- Sai: While I visited the museum, I was meeting an old friend. / She was tell a legend.
+
+**Conversation** (luyện nói theo cặp)
+A: What were you doing when I called you yesterday?
+B: I was visiting a historic site with my class.
+A: What did you see there?
+B: We saw ancient ruins. A guide was telling us a legend.
+A: What did the guide say?
+B: He said the site was built long ago and restored recently.
+A: Did you take photos?
+B: Yes. While I was taking photos, I dropped my phone!
+Tự nói: kể một việc em đang làm khi có chuyện khác xảy ra (when/while); nói một nơi lịch sử em muốn đến.
+
+**Reading**
+Last month, my class visited an old temple in our province. While we were walking around the yard, our guide was explaining its history. He said that people had built it many centuries ago, and later they restored it several times. When we entered the main hall, we saw old stone statues and wooden pillars with careful carvings. Some students were taking notes, and others were drawing pictures. I was thinking about the artists who made these things by hand. We left the temple at noon, but the memory stayed with me. I believe we must protect such places because they tell us about our roots.
+Từ khó: carving (hình chạm khắc), pillar (cột), restore (trùng tu), roots (cội nguồn).
+
+**Writing**
+Khung 5 câu: (1) I visited ... last ... (2) While we were ...-ing, ... (3) When we ..., we saw ... (4) It was built/restored ... (5) We must protect it because ...
+Mẫu: I visited an old citadel last summer. While we were walking, a guide was telling us its history. When we entered the gate, we saw a stone road. It was restored recently. We must protect it because it is our heritage.
+
 ## Ví dụ
 **Ví dụ 1.** Chia động từ trong ngoặc.
 *Last summer, my family (visit) ___ a craft village.*
@@ -86,3 +122,19 @@ C. Do you visited the museum last week?
 D. Are you visit the museum last week?
 Đáp án: B
 Giải thích: Câu nghi vấn quá khứ đơn dùng "Did + S + V nguyên mẫu".
+
+5. According to the reading, what was the guide doing while the students were walking in the yard?
+A. He was taking notes.
+B. He was restoring the temple.
+C. He was drawing pictures.
+D. He was explaining its history.
+Đáp án: D
+Giải thích: Bài đọc nói: While we were walking around the yard, our guide was explaining its history.
+
+6. Choose the correct sentence.
+A. While I visited the museum, I met a friend.
+B. While I was visit the museum, I met a friend.
+C. While I was visiting the museum, I met a friend.
+D. While I am visiting the museum, I met a friend.
+Đáp án: C
+Giải thích: While đi với quá khứ tiếp diễn cho việc đang diễn ra, việc xen vào dùng quá khứ đơn (met).

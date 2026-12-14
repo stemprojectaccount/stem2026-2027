@@ -60,6 +60,42 @@ Còn một quyết định em vừa nghĩ ra thì dùng *will*: It's cheap. I'll
 
 Đứng sau /s/, hai âm /p/ và /t/ gần như không bật hơi. Đừng bỏ mất âm /s/ ở đầu.
 
+**Từ vựng chủ đề mở rộng**
+- **discount** /ˈdɪskaʊnt/ (n): giảm giá
+- **bargain** /ˈbɑːɡɪn/ (n, v): món hời; mặc cả
+- **receipt** /rɪˈsiːt/ (n): hóa đơn
+- **cashier** /kæˈʃɪə/ (n): thu ngân
+- **customer** /ˈkʌstəmə/ (n): khách hàng
+- **refund** /ˈriːfʌnd/ (n): tiền hoàn lại
+- **brand** /brænd/ (n): thương hiệu
+- **afford** /əˈfɔːd/ (v): đủ tiền mua
+- **price tag** /ˈpraɪs tæɡ/ (n): nhãn giá
+- **online shopping** /ˌɒnlaɪn ˈʃɒpɪŋ/ (n): mua sắm trực tuyến
+
+**Ngữ pháp: too và enough**
+- too + tính từ: quá (mang nghĩa tiêu cực). tính từ + enough: đủ (đứng sau tính từ). enough + danh từ: đủ (đứng trước danh từ).
+- Đúng: This bag is too expensive for me. I don't have enough money. The jacket isn't big enough for him.
+- Sai: enough big / too much expensive / I have money enough.
+
+**Conversation** (luyện nói theo cặp)
+A: Excuse me. How much is this jacket?
+B: It's 400,000 dong, but today it has a 20 percent discount.
+A: It is still too expensive for me.
+B: How about this one? It is cheaper.
+A: It looks nice. Is it big enough for me?
+B: Why don't you try it on?
+A: OK. ... It fits well. I'll take it.
+B: Please pay at the cashier. Don't forget your receipt.
+Tự nói: nói em muốn mua gì và vì sao nó quá đắt hoặc đủ rẻ; hỏi giá một món đồ.
+
+**Reading**
+Last Sunday, my mother and I went shopping for a new school bag. In the first shop, the bags were nice, but they were too expensive. In the second shop, there was a sale, and one bag had a thirty percent discount. It was big enough for my books and light enough to carry. My mother checked the price tag, the zip and the pockets. Then we asked the cashier for a receipt, because we might need it to change the bag. At home, my mother told me to always compare prices before buying. I think shopping carefully helps us to save money for more important things.
+Từ khó: discount (giảm giá), price tag (nhãn giá), zip (khóa kéo), compare (so sánh).
+
+**Writing**
+Khung 5 câu: (1) I went shopping for ... (2) The first one was too ... (3) The second one was ... enough. (4) It had a ... discount. (5) I think shopping carefully ...
+Mẫu: I went shopping for a pair of shoes. The first pair was too small. The second pair was comfortable enough. It had a ten percent discount. I think shopping carefully helps us to save money.
+
 ## Ví dụ
 **Ví dụ 1.** Đặt trạng từ vào đúng chỗ.
 (a) My mother goes to the farmers' market. (always)
@@ -113,3 +149,19 @@ C. customer
 D. honest
 Đáp án: B
 Giải thích: "Speciality" đọc là /ˌspeʃiˈæləti/. Ba từ kia có cụm âm /st/.
+
+5. According to the reading, why didn't they buy a bag in the first shop?
+A. The bags were too small.
+B. The bags were too heavy.
+C. The shop had no cashier.
+D. The bags were too expensive.
+Đáp án: D
+Giải thích: Bài đọc nói bag ở cửa hàng đầu đẹp nhưng they were too expensive.
+
+6. Choose the correct sentence.
+A. The bag is enough big for my books.
+B. The bag is big enough for my books.
+C. The bag is too much big for my books.
+D. The bag is enough too big for my books.
+Đáp án: B
+Giải thích: Enough đứng sau tính từ: big enough. Các câu còn lại sai vị trí hoặc dùng sai từ.

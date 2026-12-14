@@ -1,6 +1,7 @@
 ---
 id: khtn-7-2-lesson-37
 title: Ứng dụng sinh trưởng và phát triển ở sinh vật vào thực tiễn
+checked: yes
 images:
   - Botanical Garden V.L. Komarov Botanical Institute.jpg | Nhà kính giúp người trồng điều chỉnh ánh sáng, nhiệt độ và độ ẩm theo nhu cầu của cây.
   - Incubator with freshly hatched chick.jpg | Gà con mới nở trong lồng ấp
@@ -38,7 +39,7 @@ Hiểu vòng đời còn giúp chọn thời điểm bảo vệ cây. Với loà
 
 **Ví dụ chăn nuôi**
 - Cho gà con ăn thức ăn nhiều đạm và giữ ấm; khi gà lớn đổi sang khẩu phần khác.
-- Nuôi tằm: cho ăn lá dâu theo từng tuổi; nhộng tạo kén nên tách tằm chín cho làm kén.
+- Nuôi tằm: cho ăn lá dâu theo từng tuổi; tằm chín nhả tơ làm kén rồi hoá nhộng trong kén, nên cần chuyển tằm chín lên né đúng lúc.
 - Cá giống nuôi riêng ở ao ương trước khi thả ao lớn để tăng tỉ lệ sống.
 
 ## Ví dụ

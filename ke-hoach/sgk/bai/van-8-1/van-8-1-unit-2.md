@@ -101,11 +101,11 @@ D. Những chiếc thuyền neo lại bên bờ sông
 Giải thích: Từ "lác đác" được đưa lên trước "vài chiếc thuyền" để nhấn mạnh sự thưa vắng.
 
 5. Từ nào là từ tượng hình trong câu "Ông cụ lom khom bước ra sân"?
-A. Ông cụ
-B. Lom khom
-C. Bước
-D. Sân
-Đáp án: B
+A. Sân
+B. Ông cụ
+C. Lom khom
+D. Bước
+Đáp án: C
 Giải thích: Lom khom gợi dáng đi cúi thấp, đó là từ tượng hình.
 
 6. Tác dụng chung của từ tượng hình và từ tượng thanh trong văn bản là gì?

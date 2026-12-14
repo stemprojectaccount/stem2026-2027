@@ -27,6 +27,12 @@ Khi chia hai lũy thừa cùng cơ số khác 0, nếu $m\ge n$, giữ nguyên c
 
 Các quy tắc cộng và trừ số mũ chỉ áp dụng khi có phép nhân hoặc phép chia và các cơ số giống nhau. Khi gặp phép cộng hai lũy thừa, hãy tính giá trị từng lũy thừa rồi cộng.
 
+**Tính nhanh, tính nhẩm với luỹ thừa.**
+- Nhóm các luỹ thừa cùng số mũ: $a^n\cdot b^n=(a\cdot b)^n$, vì có $n$ thừa số $a$ và $n$ thừa số $b$ ghép thành $n$ cặp $(a\cdot b)$. Chẳng hạn $2^5\cdot5^5=10^5$.
+- Luỹ thừa của 10: $10^n$ là số 1 viết kèm $n$ chữ số 0, ví dụ $10^3=1000$.
+- Luỹ thừa kết hợp tính chất phân phối: $a^n\cdot b+a^n\cdot c=a^n\cdot(b+c)$. Đặt luỹ thừa chung ra ngoài rồi tính nhẩm phần trong ngoặc.
+- Thứ tự thực hiện phép tính: luỹ thừa trước, rồi nhân chia, sau cùng cộng trừ.
+
 ## Ví dụ
 **Ví dụ 1.** Tính $2^3\cdot2^4$.
 
@@ -35,6 +41,14 @@ Bước 1: Cơ số đều là 2 nên cộng số mũ: $2^{3+4}=2^7$. Bước 2:
 **Ví dụ 2.** Một hộp ban đầu có 3 viên bi. Qua mỗi lượt, số bi gấp 3 lần. Sau 3 lượt có bao nhiêu viên?
 
 Bước 1: Sau lượt 1 có $3\cdot3=9$ viên. Bước 2: Sau lượt 2 có 27 viên. Bước 3: Sau lượt 3 có $3^4=81$ viên.
+
+**Ví dụ 3.** Tính nhanh $2^5\cdot5^5$ và $4^3\cdot25^3$.
+
+Bước 1: $2^5\cdot5^5=(2\cdot5)^5=10^5=100\,000$. Bước 2: $4^3\cdot25^3=(4\cdot25)^3=100^3=1\,000\,000$. Kiểm tra: $64\cdot15\,625=1\,000\,000$.
+
+**Ví dụ 4.** Tính nhẩm $3^2\cdot17+3^2\cdot3$.
+
+Bước 1: Đặt $3^2$ làm thừa số chung: $3^2\cdot(17+3)$. Bước 2: $9\cdot20=180$. Kiểm tra: $9\cdot17=153$, $9\cdot3=27$, $153+27=180$.
 
 ## Dễ nhầm
 - $4^3$ không phải $4\cdot3$: đó là $4\cdot4\cdot4=64$.
@@ -78,3 +92,19 @@ C. 1
 D. 100
 Đáp án: C
 Giải thích: Lũy thừa số mũ 0 của số khác 0 bằng 1.
+
+5. Giá trị của $2^4\cdot5^4$ là bao nhiêu?
+A. 100
+B. 1000
+C. 20
+D. 10000
+Đáp án: D
+Giải thích: $2^4\cdot5^4=(2\cdot5)^4=10^4=10000$.
+
+6. Giá trị của $5^2\cdot13+5^2\cdot7$ là bao nhiêu?
+A. 500
+B. 200
+C. 25
+D. 100
+Đáp án: A
+Giải thích: $5^2\cdot(13+7)=25\cdot20=500$.

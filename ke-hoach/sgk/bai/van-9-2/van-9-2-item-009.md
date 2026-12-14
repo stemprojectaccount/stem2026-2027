@@ -40,6 +40,27 @@ Em đọc xong *Ba chàng sinh viên* và nghĩ: nếu chuyện xảy ra ở l�
 4. **Viết:** bám dàn ý, mỗi cảnh một đoạn, cho nhân vật hành động thay vì chỉ nhận xét về họ.
 5. **Chỉnh sửa:** đọc lại, bỏ chi tiết thừa, kiểm tra mạch truyện.
 
+**Lời người kể và lời nhân vật.**
+- *Lời người kể chuyện*: lời dẫn dắt, giới thiệu, miêu tả, bình luận. Người kể có thể xưng “tôi” (ngôi thứ nhất) hoặc đứng ngoài gọi tên nhân vật (ngôi thứ ba).
+- *Lời nhân vật*: lời mà nhân vật nói hoặc nghĩ. Thường đặt sau dấu gạch ngang đầu dòng hoặc trong ngoặc kép, đi kèm các từ như “nói”, “hỏi”, “nghĩ”.
+
+**Đối thoại và độc thoại.**
+- *Đối thoại*: lời trao đổi giữa hai người trở lên, có lượt nói và lượt đáp.
+- *Độc thoại*: lời nhân vật nói một mình. *Độc thoại nội tâm* là lời nghĩ thầm, không nói thành tiếng, giúp người đọc hiểu suy nghĩ thật của nhân vật.
+Tác dụng: đối thoại làm câu chuyện sinh động, bộc lộ tính cách; độc thoại cho thấy điều nhân vật giấu kín.
+
+**Kiểu văn bản và thể loại.**
+
+| Kiểu văn bản | Mục đích chính | Ví dụ |
+|---|---|---|
+| Tự sự | Kể sự việc, nhân vật | Truyện, tiểu thuyết |
+| Miêu tả | Tả người, cảnh, vật | Đoạn tả cảnh |
+| Biểu cảm | Bộc lộ cảm xúc | Thơ trữ tình |
+| Thuyết minh | Cung cấp thông tin | Giới thiệu di tích |
+| Nghị luận | Thuyết phục bằng lí lẽ | Bài bàn về học tập |
+
+Thể loại là loại hình cụ thể như truyện ngắn, thơ, kịch, bài phát biểu. *Quảng cáo* và *tờ rơi* là văn bản nhằm giới thiệu và thuyết phục người đọc; chúng kết hợp chữ với hình ảnh, màu sắc, bố cục, thường có tiêu đề nổi, nội dung ngắn gọn, thông tin liên hệ.
+
 ## Ví dụ
 **Ví dụ 1.** Dàn ý truyện "Chiếc hộp trong phòng nhạc".
 Bước 1. Mở đầu: buổi trực nhật, Nam thấy hộp sáo của lớp trống rỗng.
@@ -49,6 +70,13 @@ Bước 4. Kết thúc: hoá ra cháu bác bảo vệ mượn sáo để tập t
 
 **Ví dụ 2.** Đoạn mở đầu tự viết: Nắp hộp bật ra nhẹ tênh. Bên trong chỉ còn lớp vải nhung in hằn hình cây sáo. Tôi nhìn quanh. Cửa sổ vẫn cài then, phấn trên bảng vẫn nguyên nét chữ cô giáo. Chỉ có một điều lạ: trên nền gạch vừa lau, dấu chân nhỏ xíu dẫn thẳng ra cửa sau.
 Nhận xét: đoạn văn nêu ngay điều bất thường, có dấu vết, dùng ngôi thứ nhất.
+
+**Ví dụ 3.** Phân biệt lời người kể và lời nhân vật trong đoạn tự đặt:
+Mai nhìn đồng hồ, tay run run. Cô nghĩ thầm: “Mình sắp muộn rồi.” Hà hỏi: “Cậu sao thế?” Mai đáp: “Không có gì.”
+Bước 1. “Mai nhìn đồng hồ, tay run run” là lời người kể (ngôi thứ ba).
+Bước 2. “Mình sắp muộn rồi” là độc thoại nội tâm, chỉ người đọc biết.
+Bước 3. “Cậu sao thế?” và “Không có gì” là đối thoại giữa Hà và Mai.
+Bước 4. Mai nói “Không có gì” trong khi nghĩ khác, nên ta thấy cô đang giấu lo lắng.
 
 ## Dễ nhầm
 - Kể lại truyện đã đọc rồi đổi tên nhân vật. Như vậy chưa phải sáng tạo.
@@ -91,3 +119,27 @@ C. Lời nhận xét của người viết về truyện đã đọc
 D. Danh sách các nhân vật xuất hiện trong truyện
 Đáp án: B
 Giải thích: Các sự việc dồn lại ở đỉnh điểm, sau đó truyện đi tới kết thúc.
+
+5. Câu nào là độc thoại nội tâm?
+A. Hà bước vào lớp và chào cô giáo.
+B. Hà hỏi: “Cậu ăn cơm chưa?”
+C. Trời mưa suốt buổi sáng.
+D. Hà nghĩ thầm: “Không biết bạn có giận mình không.”
+Đáp án: D
+Giải thích: Đây là lời nhân vật nghĩ thầm, không nói ra thành tiếng nên là độc thoại nội tâm.
+
+6. Dấu hiệu nào giúp nhận ra lời đối thoại?
+A. Có lượt nói và lượt đáp giữa hai người, thường sau dấu gạch ngang hoặc trong ngoặc kép
+B. Chỉ có lời tả cảnh thiên nhiên
+C. Toàn bộ đoạn văn nói về một đồ vật
+D. Không có lời nói nào của nhân vật
+Đáp án: A
+Giải thích: Đối thoại là lời trao đổi qua lại giữa hai người trở lên.
+
+7. Tờ rơi quảng cáo khác bài văn tự sự ở điểm nào?
+A. Không có chữ
+B. Chỉ có hình, không có thông tin
+C. Chỉ kể chuyện của một nhân vật
+D. Giới thiệu và thuyết phục, kết hợp chữ với hình, màu sắc, bố cục ngắn gọn
+Đáp án: D
+Giải thích: Tờ rơi nhằm giới thiệu, thuyết phục người đọc, nên trình bày ngắn gọn, có hình ảnh và thông tin liên hệ.

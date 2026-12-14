@@ -99,17 +99,17 @@ D. Tạo điều kiện để phát triển mạnh mẽ nghề trồng lúa nư�
 Giải thích: Quyết định dời đô thể hiện tầm nhìn chiến lược của Lý Công Uẩn, đưa quốc gia bước vào thời kỳ phát triển thịnh trị.
 
 5. Văn bản nào dưới đây là văn bản nghị luận trung đại do Nguyễn Trãi viết?
-A. Chống nạn thất học
-B. Ôn dịch, thuốc lá
-C. Nước Đại Việt ta (trích Bình Ngô đại cáo)
-D. Đi bộ ngao du
-Đáp án: C
+A. Đi bộ ngao du
+B. Chống nạn thất học
+C. Ôn dịch, thuốc lá
+D. Nước Đại Việt ta (trích Bình Ngô đại cáo)
+Đáp án: D
 Giải thích: Nước Đại Việt ta là đoạn trích từ Bình Ngô đại cáo của Nguyễn Trãi.
 
 6. Khi đọc mở rộng văn bản nghị luận, phiếu đọc nên ghi gì?
-A. Chép nguyên văn cả văn bản
-B. Chỉ ghi tên người đọc
-C. Luận đề, luận điểm, lí lẽ hoặc bằng chứng và nhận xét của em
-D. Chỉ ghi số trang
-Đáp án: C
+A. Luận đề, luận điểm, lí lẽ hoặc bằng chứng và nhận xét của em
+B. Chỉ ghi số trang
+C. Chép nguyên văn cả văn bản
+D. Chỉ ghi tên người đọc
+Đáp án: A
 Giải thích: Phiếu đọc giúp em nắm lập luận và nêu ý kiến riêng, không cần chép lại văn bản.

@@ -71,10 +71,10 @@ B. Chỉ nhắc ý đầu
 C. Chuyển đề tài ngay
 D. Tóm tắt kết quả
 5. Biên bản thảo luận cần có nội dung nào?
-A. Chỉ tên người ghi
-B. Đề tài, ý kiến chính, điều đã thống nhất và việc cần làm
-C. Nhận xét của người ghi về từng bạn
-D. Toàn bộ lời nói của mọi người, chép nguyên văn
+A. Toàn bộ lời nói của mọi người, chép nguyên văn
+B. Chỉ tên người ghi
+C. Đề tài, ý kiến chính, điều đã thống nhất và việc cần làm
+D. Nhận xét của người ghi về từng bạn
 6. Khi trình bày lại kết luận của nhóm, điều nào cần nhất?
 A. Chỉ nêu ý kiến riêng của mình
 B. Nêu điều nhóm thống nhất, lí do và việc ai làm gì khi nào
@@ -159,15 +159,15 @@ B. Giúp nhà vua tránh khỏi sự dòm ngó của các thế lực phản đ�
 C. Đánh dấu sự kết thúc hoàn toàn của các cuộc chiến tranh phong kiến.
 D. Tạo điều kiện để phát triển mạnh mẽ nghề trồng lúa nước ở đồng bằng.
 5. Văn bản nào dưới đây là văn bản nghị luận trung đại do Nguyễn Trãi viết?
-A. Chống nạn thất học
-B. Ôn dịch, thuốc lá
-C. Nước Đại Việt ta (trích Bình Ngô đại cáo)
-D. Đi bộ ngao du
+A. Đi bộ ngao du
+B. Chống nạn thất học
+C. Ôn dịch, thuốc lá
+D. Nước Đại Việt ta (trích Bình Ngô đại cáo)
 6. Khi đọc mở rộng văn bản nghị luận, phiếu đọc nên ghi gì?
-A. Chép nguyên văn cả văn bản
-B. Chỉ ghi tên người đọc
-C. Luận đề, luận điểm, lí lẽ hoặc bằng chứng và nhận xét của em
-D. Chỉ ghi số trang
+A. Luận đề, luận điểm, lí lẽ hoặc bằng chứng và nhận xét của em
+B. Chỉ ghi số trang
+C. Chép nguyên văn cả văn bản
+D. Chỉ ghi tên người đọc
 
 ### van-8-1-unit-5 (Ngữ văn 8: Những câu chuyện hài)
 ## Mục tiêu
@@ -252,10 +252,10 @@ B. Chỉ dẫn sân khấu
 C. Nhan đề
 D. Chú thích tác giả
 6. Mẹ nói: "Trời nóng quá nhỉ?" khi con chưa mở quạt. Nghĩa hàm ẩn có thể là gì?
-A. Mẹ hỏi nhiệt độ ngoài trời
-B. Mẹ nhắc con mở quạt
-C. Mẹ khen căn phòng
-D. Mẹ khoe thời tiết
+A. Mẹ nhắc con mở quạt
+B. Mẹ khen căn phòng
+C. Mẹ khoe thời tiết
+D. Mẹ hỏi nhiệt độ ngoài trời
 
 ### van-8-1-item-064 (Ngữ văn 8: Thực hành tiếng Việt)
 ## Mục tiêu
@@ -323,15 +323,15 @@ B. Đếm chính xác số lượng tiếng có trong câu ca dao hoặc câu th
 C. Tìm hiểu năm sáng tác và hoàn cảnh ra đời của tác giả viết ra câu đó.
 D. Ghi nhớ tên tất cả các nhà thơ đã từng sử dụng lối chơi chữ này.
 5. "Uống nước nhớ nguồn" thuộc loại nào và có ý gì?
-A. Thành ngữ, nói về sự khát nước
-B. Tục ngữ, khuyên nhớ ơn người tạo nên thành quả cho mình
-C. Từ láy, gợi âm thanh
-D. Câu hỏi tu từ
+A. Từ láy, gợi âm thanh
+B. Câu hỏi tu từ
+C. Thành ngữ, nói về sự khát nước
+D. Tục ngữ, khuyên nhớ ơn người tạo nên thành quả cho mình
 6. Thành ngữ nào dùng để chỉ việc mở đầu rầm rộ nhưng kết thúc yếu ớt?
-A. Một nắng hai sương
-B. Chân lấm tay bùn
-C. Đầu voi đuôi chuột
-D. Học thầy không tày học bạn
+A. Học thầy không tày học bạn
+B. Một nắng hai sương
+C. Chân lấm tay bùn
+D. Đầu voi đuôi chuột
 
 ### van-8-2-item-004 (Ngữ văn 8: Thực hành tiếng Việt)
 ## Mục tiêu
@@ -426,15 +426,15 @@ B. Chiều nay em mời bạn đá bóng ạ.
 C. Chiều nay mình đi đá bóng nhé.
 D. Chiều nay cậu đi đá bóng ư?
 5. Trong câu "Chao ôi, bài toán khó quá!" thành phần nào là thành phần biệt lập?
-A. Bài toán
-B. Khó
-C. Chao ôi
-D. Quá
+A. Chao ôi
+B. Quá
+C. Bài toán
+D. Khó
 6. Câu "Hãy giữ gìn vệ sinh lớp học." thuộc kiểu câu nào?
-A. Câu kể
-B. Câu hỏi
-C. Câu khiến
-D. Câu cảm
+A. Câu cảm
+B. Câu kể
+C. Câu hỏi
+D. Câu khiến
 
 ### van-8-2-item-014 (Ngữ văn 8: Chiếc lá cuối cùng (O. Hen-ry))
 ## Mục tiêu
@@ -501,15 +501,203 @@ B. Kết thúc bất ngờ, để người đọc tự hiểu.
 C. Kết thúc bằng một bài thơ.
 D. Kết thúc bằng lời giảng giải của tác giả.
 5. Khi viết liên hệ bản thân sau khi đọc truyện, em nên làm gì?
-A. Chép lại toàn bộ truyện
-B. Nêu điều em rút ra, liên hệ việc thật và việc em sẽ làm
-C. Chỉ nhận xét về tác giả
-D. Viết thật dài với nhiều lời khuyên chung chung
+A. Chỉ nhận xét về tác giả
+B. Viết thật dài với nhiều lời khuyên chung chung
+C. Chép lại toàn bộ truyện
+D. Nêu điều em rút ra, liên hệ việc thật và việc em sẽ làm
 6. Câu nào thể hiện liên hệ bản thân rõ nhất?
 A. Truyện này rất hay.
 B. Nhân vật cụ Bơ-men tên là Bơ-men.
 C. Sau khi đọc, em sẽ hỏi thăm bạn mỗi khi bạn nghỉ học.
 D. Truyện của O. Hen-ry có kết thúc bất ngờ.
+
+### van-8-2-item-023 (Ngữ văn 8: Tập làm một bài thơ tự do)
+## Mục tiêu
+
+- Chọn một hình ảnh có khả năng gợi cảm xúc để viết thơ tự do.
+- Biết thử và sửa cách ngắt dòng, tạo nhịp, lựa chọn từ ngữ.
+
+## Kiến thức cần nhớ
+
+Thơ tự do cho phép người viết linh hoạt về số tiếng mỗi dòng, số dòng mỗi khổ và cách gieo vần. Sự linh hoạt ấy giúp em tìm nhịp phù hợp với điều đang cảm thấy. Một dòng ngắn có thể tạo khoảng lặng, còn một dòng dài có thể diễn tả dòng suy nghĩ nối tiếp.
+
+Trước khi viết, nhớ lại một khoảnh khắc cụ thể. Nếu muốn viết về nỗi nhớ lớp học trong kì nghỉ, em có thể bắt đầu bằng tiếng quạt, ô cửa hoặc một vệt phấn sót lại. Chọn một hình ảnh khiến em muốn dừng lại lâu nhất.
+
+Khi viết bản đầu, thử sắp xếp hình ảnh theo hướng nhìn hoặc theo sự thay đổi cảm xúc. Đọc thành tiếng, đánh dấu nơi giọng mình tự nhiên chậm lại. Em có thể xuống dòng ở đó hoặc thử một cách ngắt khác để tạo bất ngờ.
+
+**Thơ sáu chữ, bảy chữ**
+- Thơ sáu chữ: mỗi dòng sáu chữ; nhịp thường 3/3 hoặc 2/2/2; thường gieo vần chân ở cuối dòng (dòng 2, 4 hoặc dòng 1, 2, 4).
+- Thơ bảy chữ: mỗi dòng bảy chữ; nhịp thường 4/3 hoặc 3/4; vần thường gieo ở cuối câu 2 và 4 (vần cách) hoặc nhiều dòng liên tiếp.
+- Cách làm: chọn số chữ cho dòng; xác định chữ cuối dòng gieo vần; đọc to để thử nhịp; chỉnh từ nếu thừa thiếu chữ.
+- Số dòng mỗi khổ thường bốn, nhưng có thể thay đổi. Vì tự do nên em có thể xen một dòng ngắn hoặc dài hơn để nhấn mạnh.
+
+**Mẫu thơ sáu chữ (tự viết)**
+Nắng lên trên mái trường xưa
+Sương tan trên lá sau mưa
+Chim reo ngoài ngõ gió đưa
+Cả lớp cười giòn buổi trưa.
+Nhịp 2/2/2; vần "ưa" ở cuối các dòng.
+
+**Mẫu thơ bảy chữ (tự viết)**
+Chiều về gió thổi qua triền đê
+Cánh diều ai thả vút lên cao
+Tiếng cười trẻ nhỏ vang ngoài ngõ
+Mà thấy lòng mình nhẹ biết bao.
+Nhịp 4/3; vần "ao" ở cuối câu 2 và 4.
+
+## Ví dụ
+
+**Khổ thơ tự viết.**
+
+Sân trường nghỉ hè  
+Chiếc xích đu còn đung đưa  
+Gió ngồi vào chỗ bạn  
+Một mình.
+
+Dòng cuối chỉ có hai tiếng. Tách riêng hai tiếng ấy làm nhịp đọc chậm lại, gợi khoảng trống khi bạn bè vắng mặt. Việc để gió ngồi vào chỗ bạn khiến cái vắng trở nên dễ hình dung.
+
+**Ví dụ 2.** Đếm chữ và nhịp dòng "Cánh diều ai thả vút lên cao".
+Bước 1. Đếm: cánh – diều – ai – thả – vút – lên – cao: 7 chữ.
+Bước 2. Nhịp: cánh diều ai thả / vút lên cao: 4/3.
+Bước 3. Vần: chữ cuối "cao" vần với "bao" ở dòng 4.
+
+**Ví dụ 3.** Sửa dòng thừa chữ: "Em ngồi nhìn mãi ngoài cửa sổ trời" (8 chữ). Bớt chữ thành "Em ngồi nhìn mãi cửa sổ trời" (7 chữ).
+
+## Dễ nhầm
+
+- Đừng bẻ dòng ngẫu nhiên chỉ để câu văn trông giống thơ.
+- Không ép vần bằng một từ làm sai cảm xúc ban đầu.
+
+## Tóm tắt
+
+- Chọn khoảnh khắc.
+- Dùng hình ảnh gợi cảm.
+- Đọc thành tiếng để sửa nhịp.
+
+CÂU HỎI
+1. Điểm nào có thể thay đổi trong thơ tự do?
+A. Số tiếng mỗi dòng
+B. Tên tác giả sau mỗi dòng
+C. Nghĩa mọi từ theo ý thích
+D. Bảng chữ cái
+2. Hình ảnh nào được nhân hóa trong khổ mẫu?
+A. Sân
+B. Kì nghỉ
+C. Gió
+D. Dòng thơ
+3. Tách “Một mình” thành dòng riêng gợi điều gì?
+A. Không khí đông đúc
+B. Khoảng lặng vắng bạn
+C. Cuộc đua
+D. Tiếng reo hò
+4. Muốn kiểm tra nhịp nên làm gì?
+A. Chỉ đếm khổ
+B. Bỏ hết dấu câu
+C. Thêm nhiều từ khó
+D. Đọc thành tiếng
+5. Dòng thơ "Sương tan trên lá sau mưa" có bao nhiêu chữ?
+A. Tám chữ
+B. Năm chữ
+C. Sáu chữ
+D. Bảy chữ
+6. Nhịp thường gặp của thơ bảy chữ là gì?
+A. Không có nhịp
+B. 4/3 hoặc 3/4
+C. 1/1/1/1/1/1/1
+D. Chỉ 5/2
+
+### van-8-2-unit-8 (Ngữ văn 8: Nhà văn và trang viết)
+## Mục tiêu
+- Hiểu được vai trò của nhà văn và trang viết trong đời sống.
+- Nắm được tri thức ngữ văn của bài: tác giả, tác phẩm, phong cách, bạn đọc và ý nghĩa của văn chương.
+- Biết cách đọc hiểu một văn bản phê bình văn học đơn giản.
+
+## Kiến thức cần nhớ
+Em hãy nghĩ: khi đọc một truyện hay, em nhớ mãi nhân vật ấy. Vì sao? Vì nhà văn đã gửi vào trang viết một điều gì đó.
+
+- **Nhà văn** là người sáng tạo ra tác phẩm bằng vốn sống, trí tưởng tượng và tình cảm của mình.
+- **Trang viết** là nơi nhà văn gửi gắm suy nghĩ, tình cảm tới người đọc.
+- **Tác giả** là người viết ra tác phẩm. **Tác phẩm** là sản phẩm do tác giả sáng tạo.
+- **Phong cách** là nét riêng, dễ nhận ra của mỗi nhà văn qua nhiều tác phẩm.
+- **Bạn đọc** cùng nhà văn làm nên đời sống của tác phẩm: đọc, cảm nhận, suy ngẫm.
+- Văn chương giúp em hiểu con người, hiểu cuộc sống và bồi đắp tâm hồn.
+
+| Khái niệm | Hiểu ngắn |
+|---|---|
+| Tác giả | Người sáng tác |
+| Tác phẩm | Cái tác giả viết ra |
+| Phong cách | Nét riêng của nhà văn |
+| Bạn đọc | Người tiếp nhận, làm sống tác phẩm |
+
+**Người đọc và cách tiếp nhận riêng**
+- Mỗi người đọc mang vào văn bản vốn sống, hiểu biết, tâm trạng và sở thích của mình. Vì vậy cùng một văn bản, mỗi người có thể thấy điều khác nhau.
+- Cách tiếp nhận riêng chỉ có giá trị khi dựa vào văn bản: chỉ ra chi tiết, từ ngữ làm căn cứ. Không phải cứ nghĩ thế nào cũng được.
+- Cần tôn trọng cách tiếp nhận khác: lắng nghe, hỏi căn cứ, nếu khác thì nêu lí do một cách lịch sự.
+- Lợi ích: đọc cùng nhau giúp ta hiểu tác phẩm đầy đủ và học hỏi bạn.
+
+## Ví dụ
+**Ví dụ 1.** Đọc một truyện ngắn, em thấy nhà văn tả cảnh làng quê rất tỉ mỉ.
+Bước 1. Em chỉ ra những chi tiết miêu tả cảnh.
+Bước 2. Em nêu cảm xúc của nhà văn gửi vào đó.
+Bước 3. Em nói điều em học được từ trang viết ấy.
+
+**Ví dụ 2.** Đọc bài phê bình văn học, em cần:
+Bước 1. Xác định tác giả bài viết đang bàn về ai, tác phẩm nào.
+Bước 2. Tìm ý kiến, nhận xét của người viết.
+Bước 3. Tìm dẫn chứng họ dùng để làm rõ ý kiến.
+Bước 4. Nêu suy nghĩ của em về ý kiến đó.
+
+**Ví dụ 3.** So sánh hai cách tiếp nhận cùng một truyện ngắn tự đặt. Truyện: Một cậu bé mỗi chiều đứng ở cổng ga đợi cha về, tàu đến rồi đi mà cha vẫn chưa về.
+Bạn An: truyện nói về nỗi nhớ và tình cha con; An căn cứ vào việc cậu bé đứng đợi mỗi chiều.
+Bạn Bình: truyện nói về sự kiên nhẫn và niềm tin; Bình căn cứ vào việc cậu bé không bỏ cuộc.
+Bước 1. Tìm chi tiết chung: việc đợi mỗi chiều.
+Bước 2. Mỗi bạn nhấn vào một phương diện khác (tình cảm, ý chí).
+Bước 3. Kết luận: hai cách hiểu đều có căn cứ, bổ sung cho nhau.
+
+## Dễ nhầm
+- Nhầm giữa **tác giả** (người viết) và **nhân vật** (người trong truyện).
+- Nhầm **phong cách** với **nội dung** một tác phẩm cụ thể.
+- Nghĩ văn chương chỉ để giải trí, bỏ qua ý nghĩa sâu xa.
+- Cho rằng chỉ nhà văn làm nên tác phẩm, quên vai trò bạn đọc.
+
+## Tóm tắt
+- Nhà văn sáng tạo tác phẩm từ vốn sống và tài năng.
+- Trang viết gửi gắm tư tưởng, tình cảm tới bạn đọc.
+- Phong cách là nét riêng của mỗi nhà văn.
+- Bạn đọc góp phần làm nên đời sống của tác phẩm.
+- Văn chương giúp hiểu người, hiểu đời, bồi đắp tâm hồn.
+
+CÂU HỎI
+1. Nhà văn là người như thế nào?
+A. Người sáng tạo ra tác phẩm bằng vốn sống và tài năng
+B. Người chỉ chép lại lời người khác
+C. Người đọc sách cho mọi người nghe
+D. Người in sách và bán sách
+2. Phong cách của nhà văn là gì?
+A. Số lượng sách nhà văn đã viết
+B. Nét riêng dễ nhận ra qua nhiều tác phẩm
+C. Tên nhà xuất bản in sách
+D. Nơi nhà văn sinh sống
+3. Bạn đọc có vai trò gì với tác phẩm?
+A. Viết lại tác phẩm theo ý mình
+B. Xóa bỏ những gì không thích
+C. Đọc, cảm nhận và làm sống tác phẩm
+D. Quyết định nhà văn viết gì
+4. Khi đọc một bài phê bình văn học, em nên tìm gì trước?
+A. Số trang của bài viết
+B. Tên nhà in
+C. Giá bán cuốn sách
+D. Tác giả bài viết bàn về ai, tác phẩm nào
+5. Vì sao mỗi người có thể có cách tiếp nhận riêng về một văn bản?
+A. Vì người đọc không đọc kĩ
+B. Vì văn bản tự thay đổi
+C. Vì vốn sống, tâm trạng, hiểu biết của mỗi người khác nhau
+D. Vì tác giả không nói rõ gì
+6. Cách tiếp nhận riêng của người đọc cần dựa vào điều gì để thuyết phục?
+A. Dựa vào số trang
+B. Dựa vào chi tiết, từ ngữ trong văn bản
+C. Dựa vào sở thích mà không cần căn cứ
+D. Dựa vào ý kiến của người nổi tiếng
 
 ### van-8-2-item-033 (Ngữ văn 8: Nhà thơ của quê hương làng cảnh Việt Nam (trích, Xuân Diệu))
 ## Mục tiêu
@@ -576,12 +764,257 @@ B. Giàu hình ảnh và nhịp điệu
 C. Chỉ dùng câu hỏi
 D. Chỉ kể lại sự việc
 5. Nội dung phản ánh của tác phẩm là gì?
-A. Số trang của tác phẩm
-B. Mảng đời sống, con người, cảnh vật mà tác phẩm nói tới
-C. Tên nhà xuất bản
-D. Ngày sinh của tác giả
+A. Ngày sinh của tác giả
+B. Số trang của tác phẩm
+C. Mảng đời sống, con người, cảnh vật mà tác phẩm nói tới
+D. Tên nhà xuất bản
 6. Khi nhận xét cách nhìn của tác giả, cần dựa vào điều gì?
-A. Ý thích của người nhận xét, không cần văn bản
-B. Từ ngữ, hình ảnh bộc lộ thái độ, tình cảm của tác giả trong văn bản
-C. Chỉ tên nhan đề
-D. Số lượng từ láy
+A. Chỉ tên nhan đề
+B. Số lượng từ láy
+C. Ý thích của người nhận xét, không cần văn bản
+D. Từ ngữ, hình ảnh bộc lộ thái độ, tình cảm của tác giả trong văn bản
+
+### van-8-2-item-034 (Ngữ văn 8: Thực hành tiếng Việt)
+## Mục tiêu
+- Nhận biết và phân tích được đặc điểm, tác dụng của biện pháp tu từ nói giảm nói tránh trong câu văn, câu thơ.
+- Biết cách sử dụng nói giảm nói tránh phù hợp với ngữ cảnh giao tiếp để thể hiện thái độ tế nhị, lịch sự.
+
+## Kiến thức cần nhớ
+Khi đọc bài viết về một nhà văn, em gặp câu: "Cụ đã ra đi thanh thản sau một đời cầm bút" thay vì nói "Cụ đã chết". Cách nói như vậy gọi là nói giảm nói tránh.
+
+- **Khái niệm:** Nói giảm nói tránh là biện pháp tu từ dùng cách diễn đạt tế nhị, uyển chuyển để tránh gây cảm giác đau buồn, ghê sợ, nặng nề; hoặc để tránh thô tục, thiếu lịch sự.
+- **Các cách nói giảm nói tránh thường gặp:**
+  - Dùng từ đồng nghĩa hoặc gần nghĩa mang sắc thái nhẹ nhàng hơn (chết → ra đi, qua đời, từ trần; nghèo → khó khăn, thiếu thốn).
+  - Dùng cách phủ định từ trái nghĩa (không còn trẻ → đã lớn tuổi; không đẹp → chưa được đẹp).
+  - Dùng từ ngữ chỉ mức độ, cách nói vòng (người ta không còn sống → người đã khuất).
+  - Dùng cách nói trống, nói lấp lửng (nó không được giỏi lắm thay vì nó dốt).
+- **Tác dụng:** thể hiện sự tôn trọng, đồng cảm, tế nhị trong giao tiếp; làm lời nói giàu hình ảnh, giàu cảm xúc; phù hợp với phong cách của nhà văn khi khắc hoạ con người, cảnh vật.
+- **Lưu ý khi dùng:** phải phù hợp hoàn cảnh giao tiếp, không lạm dụng vì dễ gây hiểu lầm hoặc làm mất đi sự chân thành, rõ ràng.
+
+**Sắc thái nghĩa của từ ngữ và việc lựa chọn từ ngữ**
+- Sắc thái nghĩa là phần nghĩa bổ sung bên cạnh nghĩa chính: trang trọng hay thân mật, tích cực hay tiêu cực, mạnh hay nhẹ, thanh nhã hay thông tục.
+- Các từ gần nghĩa có thể khác sắc thái: *chết, qua đời, hi sinh, toi* cùng nói về cái chết nhưng khác thái độ; *gầy, mảnh mai, gầy gò, còm nhom* cùng nói về thân hình nhưng khác nhau về khen chê; *ăn, xơi, chén* khác về mức độ lễ phép.
+- Cách chọn từ: (1) xác định nội dung cần nói; (2) xét đối tượng nghe và hoàn cảnh (nói với thầy cô, bạn bè, viết thư, viết báo cáo); (3) xét thái độ muốn bộc lộ (kính trọng, thân mật, phê phán); (4) thử thay từ, chọn từ làm câu tự nhiên nhất.
+- Chọn sai sắc thái dễ làm lời nói thiếu lịch sự, khó hiểu hoặc gây phản cảm.
+
+## Ví dụ
+**Ví dụ 1.** Trong câu "Bà cụ đã về với đất mẹ sau những tháng năm tần tảo", tác giả dùng cách nói giảm nói tránh cho sự việc bà cụ qua đời.
+Bước 1. Xác định sự việc cần nói đến: bà cụ đã chết.
+Bước 2. Nhận ra tác giả thay bằng hình ảnh "về với đất mẹ" nhằm giảm nhẹ, gợi sự yên bình, trang trọng.
+Bước 3. Nêu tác dụng: thể hiện lòng kính trọng với người đã khuất, làm câu văn giàu cảm xúc.
+
+**Ví dụ 2.** Câu "Cô ấy không được nhanh nhẹn lắm trong công việc" dùng phủ định từ trái nghĩa thay cho "chậm chạp", giúp lời nhận xét nhẹ nhàng, tránh làm người nghe mất lòng.
+
+**Ví dụ 3.** Chọn từ thích hợp cho câu: Bà em đã ____ sau một thời gian ốm. (qua đời / toi mạng / chết)
+Bước 1. Hoàn cảnh: nói về người thân đã mất, cần trang trọng.
+Bước 2. Loại "toi mạng" (thô tục, coi thường) và cân nhắc "chết" (trực tiếp, nặng).
+Bước 3. Chọn "qua đời".
+
+**Ví dụ 4.** So sánh: "Bạn Lan mảnh mai" và "Bạn Lan còm nhom". Cả hai nói về dáng người gầy, nhưng "mảnh mai" mang sắc thái khen, "còm nhom" mang sắc thái chê. Muốn khen, chọn từ thứ nhất.
+
+## Dễ nhầm
+- Nhầm nói giảm nói tránh với nói quá. Nói quá phóng đại sự việc, còn nói giảm nói tránh làm nhẹ đi sự việc.
+- Nhầm với cách nói lịch sự thông thường không mang tính tu từ. Chỉ gọi là biện pháp tu từ khi cách nói tạo ra sắc thái biểu cảm rõ rệt.
+- Dùng sai hoàn cảnh: trong văn bản hành chính, khoa học cần rõ ràng thì không nên nói giảm nói tránh.
+
+## Tóm tắt
+- Nói giảm nói tránh là cách diễn đạt tế nhị, tránh gây cảm giác nặng nề, đau buồn hoặc thiếu lịch sự.
+- Có bốn cách thường dùng: từ đồng nghĩa nhẹ hơn, phủ định từ trái nghĩa, nói vòng, nói lấp lửng.
+- Cần dùng đúng lúc, đúng chỗ để lời nói vừa tế nhị vừa chân thành.
+
+CÂU HỎI
+1. Nói giảm nói tránh là gì?
+A. Là cách phóng đại sự việc để gây ấn tượng mạnh.
+B. Là cách diễn đạt tế nhị, tránh gây cảm giác nặng nề, thô tục.
+C. Là cách lặp lại từ ngữ để nhấn mạnh ý.
+D. Là cách so sánh sự vật này với sự vật khác.
+2. Câu nào sau đây dùng biện pháp nói giảm nói tránh?
+A. Ông ấy đã qua đời vào sáng nay.
+B. Ông ấy chết vào sáng nay.
+C. Ông ấy mất tích từ sáng nay.
+D. Ông ấy ra ngoài từ sáng nay.
+3. Cách nói "không còn trẻ" thay cho "đã già" thuộc cách nói giảm nói tránh nào?
+A. Dùng từ đồng nghĩa nhẹ nhàng hơn.
+B. Dùng cách nói vòng.
+C. Dùng phủ định từ trái nghĩa.
+D. Dùng cách nói lấp lửng.
+4. Khi nào KHÔNG nên dùng nói giảm nói tránh?
+A. Khi chia buồn với người thân của người đã khuất.
+B. Khi nhận xét khuyết điểm của bạn một cách tế nhị.
+C. Khi viết văn bản khoa học cần thông tin chính xác, rõ ràng.
+D. Khi nói chuyện với người lớn tuổi.
+5. Từ nào mang sắc thái trang trọng, thích hợp khi nói về người đã mất?
+A. Ngoẻo
+B. Chết
+C. Toi
+D. Qua đời
+6. Khi viết thư gửi thầy cô, em nên chọn từ nào cho hợp sắc thái?
+A. Thầy chén cơm thôi
+B. Thầy làm một bữa đi
+C. Chén cơm xong rồi em sẽ học
+D. Thầy dùng bữa ngon miệng ạ
+
+### van-8-2-item-035 (Ngữ văn 8: Đọc văn – cuộc chơi tìm ý nghĩa (Trần Đình Sử))
+## Mục tiêu
+- Hiểu được quan niệm của tác giả Trần Đình Sử: đọc văn là một cuộc chơi tìm ý nghĩa, người đọc cùng sáng tạo với nhà văn.
+- Nhận biết vai trò của người đọc trong việc kiến tạo nghĩa cho tác phẩm văn học.
+
+## Kiến thức cần nhớ
+Khi em đọc một truyện hay bài thơ, em có thể hiểu theo nhiều cách khác nhau. Đó chính là điều thú vị mà văn bản "Đọc văn – cuộc chơi tìm ý nghĩa" của Trần Đình Sử muốn nói.
+
+- Văn bản là một bài nghị luận văn học, bàn về cách đọc và vai trò của người đọc.
+- Tác giả cho rằng đọc văn không phải là tìm một đáp án duy nhất, mà là quá trình khám phá, phát hiện ý nghĩa.
+- Ý nghĩa của tác phẩm không nằm sẵn trong văn bản mà được hình thành khi người đọc suy nghĩ, liên tưởng, cảm nhận.
+- Người đọc vừa tiếp nhận vừa sáng tạo, góp phần làm nên đời sống của tác phẩm.
+- Đọc văn đòi hỏi sự chủ động, tò mò, biết đặt câu hỏi và biết lắng nghe văn bản.
+- Cách đọc đúng không phải là áp đặt ý của mình, mà là đối thoại với tác phẩm để tìm ra nghĩa phù hợp.
+
+**Mỗi người đọc có cách tiếp nhận riêng**
+- Cùng một văn bản, mỗi người có thể hiểu khác nhau vì vốn sống, tuổi tác, kinh nghiệm, tâm trạng và sở thích khác nhau. Đó là điều bình thường, thậm chí thú vị.
+- Có hai giới hạn: cách hiểu phải dựa vào chữ nghĩa, hình ảnh trong văn bản; và không được suy diễn trái với nội dung văn bản.
+- Tôn trọng cách tiếp nhận khác: lắng nghe, hỏi lại căn cứ, không chê cười; có thể nêu ý khác một cách lịch sự và dựa vào văn bản.
+- Tác dụng: giúp ta hiểu tác phẩm sâu hơn, mở rộng cách nhìn, học được từ bạn bè.
+
+## Ví dụ
+**Ví dụ 1.** Cùng đọc một bài thơ về mùa thu, bạn A thấy nỗi buồn, bạn B thấy vẻ đẹp. Cả hai đều có lí nếu biết dựa vào từ ngữ, hình ảnh của bài thơ để giải thích.
+Bước 1. Đọc kĩ văn bản, ghi lại những từ ngữ, hình ảnh gây chú ý.
+Bước 2. Đặt câu hỏi: chi tiết này gợi điều gì, vì sao tác giả viết như vậy.
+Bước 3. Liên hệ với hiểu biết và trải nghiệm của bản thân để lí giải.
+Bước 4. Trình bày ý hiểu của mình, biết lắng nghe cách hiểu khác.
+
+**Ví dụ 2.** Hai cách đọc cùng một khổ thơ tự đặt: "Chiếc ghế trống ở cuối lớp / Mùa đông nằm yên trong nắng nhạt".
+Bạn Mai đọc: ghế trống gợi sự vắng mặt của một bạn, bài thơ buồn và nhớ.
+Bạn Tuấn đọc: "nắng nhạt" cũng ấm, bài thơ nhẹ nhàng, chờ ngày bạn trở lại.
+Bước 1. Cả hai đều dựa vào hình ảnh "ghế trống", "nắng nhạt".
+Bước 2. Cách hiểu của Mai thiên về nỗi buồn, của Tuấn thiên về hi vọng.
+Bước 3. Kết luận: cả hai đều có lí, em có thể kết hợp cả hai.
+
+**Ví dụ 3.** Cách phản hồi lịch sự: "Mình hiểu khác bạn, vì mình thấy từ nắng nhạt vẫn gợi sự ấm áp. Bạn nghĩ sao?"
+
+## Dễ nhầm
+- Nghĩ rằng mỗi tác phẩm chỉ có một ý nghĩa duy nhất, đúng tuyệt đối.
+- Hiểu sai "cuộc chơi" là thích hiểu gì cũng được, không cần dựa vào văn bản.
+- Nhầm người đọc chỉ tiếp nhận thụ động, không góp phần tạo nghĩa.
+
+## Tóm tắt
+- Đọc văn là cuộc chơi tìm ý nghĩa, đòi hỏi người đọc chủ động khám phá.
+- Ý nghĩa tác phẩm hình thành trong quá trình người đọc tiếp nhận và sáng tạo.
+- Cách đọc đúng là đối thoại với văn bản, dựa vào chi tiết để lí giải, tôn trọng cách hiểu khác.
+
+CÂU HỎI
+1. Theo văn bản, đọc văn được ví như điều gì?
+A. Một cuộc thi ghi nhớ nội dung.
+B. Một cuộc chơi tìm ý nghĩa.
+C. Một bài kiểm tra đọc hiểu.
+D. Một buổi học thuộc lòng.
+2. Ý nghĩa của tác phẩm văn học được hình thành khi nào?
+A. Khi nhà văn viết xong bản thảo.
+B. Khi tác phẩm được in thành sách.
+C. Khi người đọc tiếp nhận và suy nghĩ về tác phẩm.
+D. Khi tác phẩm được đưa vào chương trình học.
+3. Vai trò của người đọc trong việc đọc văn là gì?
+A. Chỉ ghi nhớ đúng nội dung tác giả viết.
+B. Chỉ học thuộc các chi tiết trong văn bản.
+C. Chỉ chép lại lời bình của người khác.
+D. Vừa tiếp nhận vừa sáng tạo, góp phần tạo nghĩa.
+4. Cách đọc văn đúng theo văn bản là gì?
+A. Đối thoại với tác phẩm, dựa vào chi tiết để lí giải.
+B. Hiểu thế nào cũng được, không cần căn cứ.
+C. Chỉ tìm một đáp án duy nhất cho tác phẩm.
+D. Áp đặt ý hiểu của mình lên văn bản.
+5. Vì sao mỗi người có thể hiểu một văn bản khác nhau?
+A. Vì người đọc không cần đọc kĩ
+B. Vì chỉ một người đọc đúng
+C. Vì văn bản thay đổi mỗi lần đọc
+D. Vì vốn sống, tâm trạng, kinh nghiệm của mỗi người khác nhau
+6. Khi bạn hiểu khác em về một bài thơ, cách ứng xử nào đúng?
+A. Đổi ý mà không cần nghe
+B. Bác bỏ ngay vì bạn sai
+C. Lắng nghe, hỏi căn cứ rồi nêu ý khác dựa vào văn bản
+D. Cười để bạn im lặng
+
+### van-8-2-unit-9 (Ngữ văn 8: Hôm nay và ngày mai)
+## Mục tiêu
+
+- Phân biệt thông tin có thể kiểm chứng với nhận xét của người viết.
+- Liên hệ cách ứng xử với thiên nhiên hôm nay và những hệ quả về sau.
+
+## Kiến thức cần nhớ
+
+Một mùa nước lên có thể khiến người dân lo lắng, nhưng cũng đem lại phù sa cho đồng ruộng. Để hiểu hiện tượng ấy, em cần biết nước lên ở đâu, vào thời điểm nào và ảnh hưởng tới những ai. Đó cũng là cách bắt đầu đọc các văn bản thông tin của chủ đề này.
+
+Trong bài viết về miền châu thổ sông Cửu Long, hãy tách những thông tin về tác động của lũ khỏi đề xuất ứng xử với lũ. Với văn bản giới thiệu loạt phim *Hành tinh của chúng ta*, hãy để ý điều người viết kể về hình ảnh trong phim và những cảm xúc nảy sinh khi xem.
+
+Khi đọc một ý kiến, em có thể hỏi người viết đã đưa ra bằng chứng nào và bằng chứng đó giải thích được bao nhiêu phần của nhận định. Một bức ảnh ghi lại cảnh ở một thời điểm, còn kết luận về thay đổi lâu dài thường cần nhiều lần quan sát.
+
+Khi viết, em sẽ luyện giải thích một hiện tượng tự nhiên hoặc trình bày kiến nghị để giải quyết một vấn đề gần gũi.
+
+**Phân biệt lí lẽ, bằng chứng khách quan với ý kiến, đánh giá chủ quan**
+- Bằng chứng khách quan: có thể kiểm chứng bằng quan sát, đo đếm, tra cứu (số liệu, sự việc, thời gian, địa điểm).
+- Lí lẽ: lời giải thích, suy luận nối bằng chứng với kết luận.
+- Ý kiến, đánh giá chủ quan: thể hiện thái độ, cảm xúc, quan điểm riêng, hay có từ như "theo em", "có lẽ", "thật tuyệt", "nên", "đáng tiếc".
+- Cách phân biệt: hỏi "có thể kiểm tra đúng hay sai không?" Nếu có thì là thông tin khách quan; nếu mang tính thích, chê, đề nghị thì là ý kiến. Một văn bản tốt dùng bằng chứng khách quan để nâng đỡ ý kiến.
+
+**Phương tiện phi ngôn ngữ: hình ảnh, số liệu, biểu đồ**
+- Hình ảnh: minh hoạ, tăng sức thuyết phục; cần ghi nguồn, chú thích; ảnh một thời điểm không đủ kết luận lâu dài.
+- Số liệu: cho thấy mức độ chính xác; cần nêu đơn vị, thời gian, nguồn.
+- Biểu đồ: cột (so sánh các đối tượng), đường (xu hướng theo thời gian), tròn (tỉ lệ phần trăm). Cách đọc: xem nhan đề, đơn vị, trục, so sánh giá trị, rồi rút ra nhận xét.
+- Đánh giá hiệu quả: hình/biểu đồ có rõ, đúng chủ đề, dễ hiểu và hỗ trợ ý chính không; có dấu hiệu gây hiểu lầm không (thiếu nguồn, trục cắt ngắn, hình không liên quan).
+
+## Ví dụ
+
+**Phân biệt hai câu.** “Sân trường còn ba vũng nước sau trận mưa sáng nay” là thông tin có thể kiểm tra tại chỗ. “Theo em, trường nên kiểm tra các rãnh thoát nước” là một đề xuất. Muốn thuyết phục, cần tìm thêm nguyên nhân nước đọng.
+
+**Ví dụ 2.** Phân loại các câu tự đặt:
+(a) "Lớp 8A thu gom 20 kg giấy vụn trong tuần đầu." – khách quan, kiểm chứng được.
+(b) "Nhìn đống giấy vụn thật đáng tiếc." – chủ quan, bộc lộ cảm xúc.
+(c) "Trường nên đặt thêm thùng thu giấy." – ý kiến, đề nghị.
+
+**Ví dụ 3.** Đọc biểu đồ tự đặt: lượng rác thải của lớp theo tuần: tuần 1: 20 kg; tuần 2: 16 kg; tuần 3: 12 kg; tuần 4: 10 kg.
+Bước 1. Đơn vị: kg; trục ngang: tuần.
+Bước 2. Xu hướng: giảm dần qua bốn tuần.
+Bước 3. Tính: giảm 20 - 10 = 10 kg, tức 10 : 20 = 50 phần trăm.
+Bước 4. Nhận xét: lượng rác của lớp giảm một nửa sau bốn tuần.
+
+## Dễ nhầm
+
+- Không suy ra mọi trận lũ đều có lợi.
+- Cảm xúc mạnh không thay thế được bằng chứng.
+
+## Tóm tắt
+
+- Xác định thông tin chính.
+- Nhận ra quan điểm riêng.
+- Cân nhắc hệ quả trước khi đề xuất.
+
+CÂU HỎI
+1. Câu nào có thể kiểm tra trực tiếp bằng cách đếm?
+A. Sân đẹp nhất vùng.
+B. Sân có ba vũng nước.
+C. Sân thật buồn.
+D. Nên sửa sân.
+2. Từ nào trong ví dụ báo hiệu đề xuất?
+A. Ba
+B. Mưa
+C. Sáng
+D. Nên
+3. Muốn kiến nghị xử lí nước đọng, cần tìm gì?
+A. Nguyên nhân đọng nước
+B. Tên tác giả phim
+C. Số trang sách
+D. Vần thơ
+4. Một ảnh chụp riêng lẻ cho biết rõ nhất điều gì?
+A. Mọi thay đổi tương lai
+B. Toàn bộ lịch sử
+C. Cảnh tại thời điểm chụp
+D. Ý kiến của mọi người
+5. Biểu đồ trong ví dụ cho thấy lượng rác thải của lớp thay đổi thế nào từ tuần 1 đến tuần 4?
+A. Giảm 5 kg
+B. Giảm 10 kg, tức giảm 50 phần trăm
+C. Tăng 10 kg
+D. Không thay đổi
+6. Câu nào dưới đây là ý kiến, đánh giá chủ quan?
+A. Theo em, lớp mình làm việc thật đáng khen.
+B. Bản đồ ghi tỉ lệ 1 : 1000.
+C. Lớp em có 40 học sinh.
+D. Hôm nay trời mưa từ sáng.

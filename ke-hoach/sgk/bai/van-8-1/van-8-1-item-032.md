@@ -96,17 +96,17 @@ D. Từ láy toàn bộ
 Giải thích: Hòa bình là từ ghép đẳng lập vì hai yếu tố hòa và bình đều có vai trò bình đẳng, bổ sung nghĩa cho nhau.
 
 5. Từ nào có nghĩa là "không có hình dạng"?
-A. Hữu hình
-B. Vô tư
-C. Vô hình
-D. Hữu ích
-Đáp án: C
+A. Hữu ích
+B. Hữu hình
+C. Vô tư
+D. Vô hình
+Đáp án: D
 Giải thích: Vô là không, hình là hình dạng nên vô hình là không có hình.
 
 6. Yếu tố "hữu" trong từ "hữu ích" có nghĩa gì?
-A. Bạn bè
-B. Có
-C. Không
-D. Bên phải
-Đáp án: B
+A. Có
+B. Không
+C. Bên phải
+D. Bạn bè
+Đáp án: A
 Giải thích: Hữu ích là có ích. Yếu tố hữu ở đây nghĩa là có, không phải nghĩa bạn.

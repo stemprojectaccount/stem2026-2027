@@ -63,6 +63,43 @@ Trong một câu tiếng Anh, người nói nhấn vào những từ mang nghĩa
 
 Ví dụ: The **robot** can **mark** our **tests**. Em đọc rõ và to hơn ở ba từ in đậm, các từ còn lại đọc nhẹ và nhanh.
 
+**Từ vựng chủ đề mở rộng**
+- **invention** /ɪnˈvenʃn/ (n): phát minh
+- **discover** /dɪˈskʌvə/ (v): khám phá
+- **experiment** /ɪkˈsperɪmənt/ (n): thí nghiệm
+- **research** /rɪˈsɜːtʃ/ (n, v): nghiên cứu
+- **breakthrough** /ˈbreɪkθruː/ (n): bước đột phá
+- **gadget** /ˈɡædʒɪt/ (n): thiết bị nhỏ tiện lợi
+- **software** /ˈsɒftweə/ (n): phần mềm
+- **artificial intelligence** /ˌɑːtɪˈfɪʃl ɪnˈtelɪdʒəns/ (n): trí tuệ nhân tạo
+- **benefit** /ˈbenɪfɪt/ (n): lợi ích
+- **harmful** /ˈhɑːmfl/ (adj): có hại
+
+**Ngữ pháp: lùi thì và đổi từ chỉ thời gian trong câu tường thuật**
+- say that / tell + tân ngữ + that. Lùi thì: hiện tại đơn thành quá khứ đơn, will thành would, can thành could.
+- Đổi từ: now thành then; today thành that day; tomorrow thành the next day; here thành there.
+- Đúng: She said, "I will finish tomorrow." thành She said (that) she would finish the next day. He told me that he could help.
+- Sai: She told that she was busy. (told cần tân ngữ: told me).
+
+**Conversation** (luyện nói theo cặp)
+A: What did the teacher say about the science project?
+B: She said that we would do an experiment next week.
+A: Did she say what we would need?
+B: She told us that we could use the school laboratory.
+A: Great! Did she mention the deadline?
+B: She said the report was due the following Friday.
+A: Let's start the research today.
+B: OK. I'll search for some information.
+Tự nói: kể lại một lời thầy cô vừa nói với em bằng câu tường thuật; đổi một câu có tomorrow sang tường thuật.
+
+**Reading**
+My brother is a student at a science club. Yesterday, he told me that his team had finished a robot. He said that the robot could move and carry small things. The teacher said it was a good breakthrough for beginners, and she told them that they would join a contest next month. My brother explained that they had spent three weeks building the body and writing the software. He said that they sometimes made mistakes, but they learnt from every one. I was proud of him. I think science is not only about big inventions. It also begins with curiosity and patience.
+Từ khó: breakthrough (bước tiến lớn), contest (cuộc thi), curiosity (tính tò mò), patience (tính kiên nhẫn).
+
+**Writing**
+Khung 5 câu: (1) My friend told me that ... (2) The teacher said that ... (3) He/She said that he/she would ... (4) They could ... (5) I think science ...
+Mẫu: My friend told me that he had made a small robot. The teacher said that it was a good idea. He said that he would join a contest. He could program the robot. I think science is exciting.
+
 ## Ví dụ
 **Ví dụ 1.** Đổi sang câu tường thuật: Mr Long said to us, "I am using a new app now."
 Bước 1. Đổi động từ: *am using* thành *was using*.
@@ -114,3 +151,19 @@ C. are, waiting, the
 D. students, are, for
 Đáp án: B
 Giải thích: Danh từ "students", "results" và động từ chính "waiting" mang nghĩa chính nên được nhấn.
+
+5. According to the reading, what did the teacher tell the team?
+A. They would stop the project.
+B. They would join a contest next month.
+C. They would visit a factory.
+D. They could not use the software.
+Đáp án: B
+Giải thích: Bài đọc nói cô giáo told them that they would join a contest next month.
+
+6. Which is the correct reported sentence? Lan said, "I will visit the museum tomorrow."
+A. Lan said that she would visit the museum the next day.
+B. Lan said that she will visit the museum tomorrow.
+C. Lan said that I would visit the museum the next day.
+D. Lan told that she would visit the museum the next day.
+Đáp án: A
+Giải thích: Will lùi thành would, tomorrow đổi thành the next day, I đổi thành she. Câu D sai vì told cần tân ngữ.

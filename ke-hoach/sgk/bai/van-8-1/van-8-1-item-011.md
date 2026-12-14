@@ -120,9 +120,9 @@ D. Chỉ ghi tên người thuyết trình
 Giải thích: Ghi từ khoá và ý chính vừa kịp tốc độ nói vừa giúp tóm tắt sau đó.
 
 6. Bản tóm tắt bài thuyết trình cần đạt yêu cầu nào?
-A. Dài bằng bài gốc
-B. Thêm ý kiến riêng của người tóm tắt vào như ý của người nói
-C. Ngắn gọn, đủ ý chính, dùng lời của mình và giữ đúng ý người nói
-D. Chỉ nêu tên đề tài
-Đáp án: C
+A. Ngắn gọn, đủ ý chính, dùng lời của mình và giữ đúng ý người nói
+B. Chỉ nêu tên đề tài
+C. Dài bằng bài gốc
+D. Thêm ý kiến riêng của người tóm tắt vào như ý của người nói
+Đáp án: A
 Giải thích: Tóm tắt phải gọn, đủ ý chính và trung thành với nội dung, không thêm bớt ý.

@@ -60,6 +60,43 @@ Các bước đổi:
 - Câu hỏi Wh-: thường **xuống giọng** ở cuối. *What is a galaxy?*
 - Câu tường thuật là câu kể, nên **xuống giọng** ở cuối. *She asked if there was life on Mars.*
 
+**Từ vựng chủ đề mở rộng**
+- **alien** /ˈeɪliən/ (n): người ngoài hành tinh
+- **spacecraft** /ˈspeɪskrɑːft/ (n): tàu vũ trụ
+- **astronaut** /ˈæstrənɔːt/ (n): phi hành gia
+- **gravity** /ˈɡrævəti/ (n): trọng lực
+- **atmosphere** /ˈætməsfɪə/ (n): bầu khí quyển
+- **oxygen** /ˈɒksɪdʒən/ (n): khí ô-xy
+- **orbit** /ˈɔːbɪt/ (n, v): quỹ đạo; quay quanh
+- **galaxy** /ˈɡæləksi/ (n): thiên hà
+- **surface** /ˈsɜːfɪs/ (n): bề mặt
+- **telescope** /ˈtelɪskəʊp/ (n): kính thiên văn
+
+**Ngữ pháp: câu hỏi Yes/No tường thuật và mệnh lệnh tường thuật**
+- Yes/No: asked + (tân ngữ) + if/whether + chủ ngữ + động từ lùi thì (không đảo). Mệnh lệnh: told/asked + tân ngữ + (not) to + V.
+- Đúng: He asked me if there was water on Mars. She told us not to touch the equipment.
+- Sai: He asked me if was there water. / She told us don't touch the equipment.
+- Đổi đại từ, thời gian giống câu tường thuật khác.
+
+**Conversation** (luyện nói theo cặp)
+A: What did the reporter ask the astronaut?
+B: He asked her if she felt scared in space.
+A: What did she answer?
+B: She said she felt a little nervous, but excited.
+A: Did he ask about food?
+B: Yes. He asked whether astronauts could eat normal meals.
+A: And what did she tell the audience?
+B: She told them to study hard and never stop dreaming.
+Tự nói: kể lại một câu hỏi Yes/No bằng if hoặc whether; kể lại một lời dặn bằng told ... to.
+
+**Reading**
+Last week, an astronomer visited our school and talked about space. A student asked him if people could live on other planets. He answered that it was not possible yet, because other planets have no breathable air or are too hot or too cold. Another student asked whether we would find aliens one day. The scientist said that scientists were still searching, but there was no proof. At the end, he told us to look at the sky through a telescope and to keep asking questions. I felt inspired. I want to learn more about galaxies and study science harder.
+Từ khó: astronomer (nhà thiên văn), breathable (thở được), proof (bằng chứng), inspired (được truyền cảm hứng).
+
+**Writing**
+Khung 5 câu: (1) A visitor talked about ... (2) A student asked him if/whether ... (3) He said that ... (4) He told us to ... (5) I felt ...
+Mẫu: A scientist talked about stars. A student asked him if there was life on other planets. He said that nobody had found proof. He told us to look at the sky. I felt curious.
+
 ## Ví dụ
 **Ví dụ 1.** Đổi sang câu tường thuật: "Do astronauts wear special suits?" Minh asked his teacher.
 Bước 1. Đây là câu hỏi Yes/No, dùng *if*.
@@ -114,3 +151,19 @@ C. habitable
 D. independent
 Đáp án: C
 Giải thích: "Habitable" nghĩa là có điều kiện để sống được, hợp với phần giải thích phía sau.
+
+5. According to the reading, what did the scientist tell the students to do?
+A. Visit other planets soon.
+B. Stop asking questions.
+C. Study only at night.
+D. Look at the sky through a telescope.
+Đáp án: D
+Giải thích: Bài đọc nói: he told us to look at the sky through a telescope and to keep asking questions.
+
+6. Choose the correct reported sentence. "Do you like space?" he asked me.
+A. He asked me did I like space.
+B. He asked me if I liked space.
+C. He asked me if did I like space.
+D. He asked me that I liked space.
+Đáp án: B
+Giải thích: Câu hỏi Yes/No tường thuật dùng if + chủ ngữ + động từ lùi thì (liked), không đảo trợ động từ.

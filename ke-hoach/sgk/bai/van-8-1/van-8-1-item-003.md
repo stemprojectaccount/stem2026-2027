@@ -101,17 +101,17 @@ D. Việc vua Trần họp các vương hầu
 Giải thích: Sử ghi sự kiện và con người, không ghi từng ý nghĩ trong đầu nhân vật. Phần đó do nhà văn hư cấu.
 
 5. Nhan đề nào dưới đây hợp với truyện kể về một thiếu niên quyết đi đánh giặc dù bị coi là nhỏ tuổi?
-A. Một ngày ở bến sông
-B. Chiếc áo mới của em
-C. Lá cờ thêu sáu chữ vàng
-D. Mùa gặt đã về
-Đáp án: C
+A. Lá cờ thêu sáu chữ vàng
+B. Mùa gặt đã về
+C. Một ngày ở bến sông
+D. Chiếc áo mới của em
+Đáp án: A
 Giải thích: Nhan đề này gắn với nhân vật và ý chí đánh giặc của chàng, sát nội dung. Các phương án còn lại không liên quan.
 
 6. Cách đặt nhan đề nào đúng yêu cầu ngắn gọn, sát nội dung và gợi hình ảnh?
-A. Những điều mà tôi muốn viết về bà của tôi trong ngày mưa to
-B. Tiếng chổi của bà
-C. Văn bản số 1
-D. Bài viết về bà
-Đáp án: B
-Giải thích: Phương án B ngắn, có hình ảnh cụ thể gợi người đọc muốn biết thêm. A quá dài, C và D quá chung.
+A. Văn bản số 1
+B. Bài viết về bà
+C. Những điều mà tôi muốn viết về bà của tôi trong ngày mưa to
+D. Tiếng chổi của bà
+Đáp án: D
+Giải thích: Nhan đề "Tiếng chổi của bà" ngắn, có hình ảnh cụ thể gợi người đọc muốn biết thêm. Các nhan đề còn lại quá dài hoặc quá chung.

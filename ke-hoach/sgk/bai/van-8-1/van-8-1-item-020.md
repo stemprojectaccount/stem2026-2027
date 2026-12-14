@@ -97,17 +97,17 @@ D. Các nghệ nhân được ca Huế biểu diễn trên sông Hương.
 Giải thích: Đưa đối tượng chịu tác động "ca Huế" lên làm chủ ngữ, thêm từ "được" và giữ nguyên chủ thể hành động phía sau.
 
 5. Câu nào dưới đây là câu hỏi tu từ?
-A. Mấy giờ lớp mình bắt đầu học?
-B. Bạn mượn quyển sách này từ bao giờ?
-C. Chẳng lẽ chúng ta để môi trường mỗi ngày một ô nhiễm?
-D. Cô giáo hỏi: Ai chưa nộp bài?
-Đáp án: C
+A. Cô giáo hỏi: Ai chưa nộp bài?
+B. Mấy giờ lớp mình bắt đầu học?
+C. Bạn mượn quyển sách này từ bao giờ?
+D. Chẳng lẽ chúng ta để môi trường mỗi ngày một ô nhiễm?
+Đáp án: D
 Giải thích: Câu C có hình thức hỏi nhưng ý là khẳng định không nên để môi trường ô nhiễm, không cần trả lời. Các câu còn lại hỏi để lấy thông tin.
 
 6. Tác dụng chính của câu hỏi tu từ là gì?
-A. Chỉ để người nghe cung cấp thông tin
-B. Làm câu văn dài hơn
-C. Đổi chủ ngữ thành vị ngữ
-D. Khẳng định hoặc phủ định mạnh, bộc lộ cảm xúc, gợi suy nghĩ
-Đáp án: D
+A. Làm câu văn dài hơn
+B. Đổi chủ ngữ thành vị ngữ
+C. Khẳng định hoặc phủ định mạnh, bộc lộ cảm xúc, gợi suy nghĩ
+D. Chỉ để người nghe cung cấp thông tin
+Đáp án: C
 Giải thích: Câu hỏi tu từ không nhằm hỏi để biết mà nhằm nhấn mạnh ý và biểu lộ cảm xúc.

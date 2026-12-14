@@ -1,7 +1,6 @@
 ---
 id: van-9-2-item-062
 title: Thách thức đầu tiên
-checked: yes
 nguon: gemini
 timanh: young reader reading book; teenagers studying literature
 images:
@@ -21,10 +20,22 @@ Khi em bắt đầu đọc một cuốn sách mới, việc vượt qua những 
 - Thách thức đầu tiên khi tiếp nhận tác phẩm là vượt qua rào cản ngôn ngữ và hoàn cảnh lịch sử để hiểu đúng thông điệp.
 - Kỹ năng đọc hiểu cần dựa trên việc nắm bắt cốt truyện, nhân vật và tư tưởng chủ đề mà tác giả gửi gắm.
 
+**Vai trò của người đọc.** Người đọc không chỉ nhận ý của tác giả mà còn chủ động tạo nghĩa cho văn bản: dựa vào hiểu biết, kinh nghiệm, cảm xúc và trí tưởng tượng của mình. Vì vậy, cùng một tác phẩm, người đọc khác nhau có thể có những cảm nhận khác nhau, miễn là cách hiểu có căn cứ trong văn bản.
+
+**Bối cảnh tiếp nhận.** Đó là hoàn cảnh người đọc đang sống và đọc: thời đại, nền văn hóa, tuổi tác, trải nghiệm riêng. Cùng một văn bản, đọc ở thời xưa hay hôm nay, ở nơi này hay nơi khác có thể được hiểu khác. Muốn hiểu đúng, cần kết hợp hai việc: tìm hiểu bối cảnh ra đời của văn bản và nhận ra bối cảnh tiếp nhận của chính mình.
+
+**Cách vượt rào cản khi đọc:** tra từ cổ, điển cố; tìm hiểu hoàn cảnh sáng tác; đọc chậm; ghi lại điều chưa hiểu rồi trao đổi với bạn, thầy cô.
+
 ## Ví dụ
 **Ví dụ 1.** Khi em đọc một đoạn văn miêu tả tâm trạng nhân vật trong sách giáo khoa.
 Bước 1. Xác định từ ngữ biểu cảm mà tác giả sử dụng để diễn tả cảm xúc.
 Bước 2. Liên hệ với trải nghiệm thực tế của bản thân để hiểu vì sao nhân vật lại có tâm trạng đó.
+
+**Ví dụ 2.** Đọc câu ca dao “Thân em như tấm lụa đào / Phất phơ giữa chợ biết vào tay ai”.
+Bước 1. Bối cảnh ra đời: xã hội xưa, người phụ nữ ít quyền tự quyết hôn nhân.
+Bước 2. Người đọc xưa cảm nhận: thương cảm cho thân phận lệ thuộc.
+Bước 3. Người đọc hôm nay (bối cảnh tiếp nhận khác): vừa thương cảm, vừa nhận ra quan niệm ấy đã đổi thay, phụ nữ ngày nay được tự quyết định cuộc đời mình.
+Bước 4. Kết luận: cả hai cách hiểu đều có căn cứ, vì bối cảnh người đọc khác nhau.
 
 ## Dễ nhầm
 - Nhầm lẫn giữa việc đọc lấy thông tin nhanh với việc đọc hiểu văn bản văn học đòi hỏi sự chiêm nghiệm sâu sắc.
@@ -65,3 +76,19 @@ C. Bồi đắp tâm hồn, nhân cách và năng lực cảm thụ thẩm mỹ.
 D. Cung cấp số liệu lịch sử chính xác về các cuộc chiến tranh.
 Đáp án: C
 Giải thích: Mục đích chính của việc đọc văn học là bồi đắp tâm hồn, phát triển tư duy và năng lực cảm thụ thẩm mỹ cho học sinh.
+
+5. Bối cảnh tiếp nhận của người đọc là gì?
+A. Hoàn cảnh người đọc đang sống và đọc: thời đại, văn hóa, trải nghiệm riêng
+B. Số trang của cuốn sách
+C. Nơi in cuốn sách
+D. Năm sinh của tác giả
+Đáp án: A
+Giải thích: Bối cảnh tiếp nhận là hoàn cảnh của người đọc, ảnh hưởng đến cách hiểu văn bản.
+
+6. Vì sao cùng một tác phẩm, hai người đọc có thể hiểu khác nhau?
+A. Vì tác phẩm luôn tự thay đổi chữ
+B. Vì người đọc không cần dựa vào văn bản
+C. Vì một trong hai người chắc chắn sai
+D. Vì người đọc tạo nghĩa dựa trên hiểu biết, trải nghiệm và bối cảnh của mình
+Đáp án: D
+Giải thích: Người đọc chủ động tạo nghĩa, nhưng cách hiểu vẫn phải có căn cứ trong văn bản.

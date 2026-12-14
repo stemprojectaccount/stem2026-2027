@@ -66,6 +66,42 @@ Ngoài ra còn có *next to* (bên cạnh), *between* (ở giữa hai vật), *o
 
 Trọng âm rơi vào chính hai đuôi này: Japaˈnese, Vietnaˈmese, traiˈnee, refuˈgee. Một số từ có chữ *ee* ở cuối không theo quy tắc này: ˈcoffee, comˈmittee.
 
+**Từ vựng chủ đề mở rộng**
+- **video conference** /ˈvɪdiəʊ ˈkɒnfərəns/ (n): cuộc họp trực tuyến
+- **instant messaging** /ˈɪnstənt ˈmesɪdʒɪŋ/ (n): nhắn tin tức thời
+- **hologram** /ˈhɒləɡræm/ (n): ảnh ba chiều
+- **signal** /ˈsɪɡnəl/ (n): tín hiệu
+- **translate** /trænzˈleɪt/ (v): dịch
+- **smartwatch** /ˈsmɑːtwɒtʃ/ (n): đồng hồ thông minh
+- **emoji** /ɪˈməʊdʒi/ (n): biểu tượng cảm xúc
+- **virtual reality** /ˈvɜːtʃuəl riˈæləti/ (n): thực tế ảo
+- **connect** /kəˈnekt/ (v): kết nối
+- **distance** /ˈdɪstəns/ (n): khoảng cách
+
+**Ngữ pháp: will be able to**
+- Công thức: S + will (not) be able to + V gốc. Dùng cho khả năng trong tương lai. Câu hỏi: Will + S + be able to + V?
+- Đúng: In 2050, we will be able to talk to people by hologram. We won't be able to live without the internet.
+- Sai: We will can talk. / We will be able to talking. (không dùng will can, sau to dùng động từ gốc).
+
+**Conversation** (luyện nói theo cặp)
+A: How will people communicate in the future?
+B: We will be able to use holograms.
+A: Will we be able to see the person in 3D?
+B: Yes, we will. It will feel like a real meeting.
+A: What about languages?
+B: A smartwatch will translate for us at once.
+A: That's amazing. We won't need to learn languages.
+B: I don't agree. Learning languages is still useful.
+Tự nói: nói hai điều em sẽ làm được nhờ công nghệ trong tương lai; nói một điều em nghĩ sẽ không thay đổi.
+
+**Reading**
+Technology is changing the way we communicate. Ten years ago, we mostly used phone calls and text messages. Today, we can see our friends on a video call from any place. In the future, communication will be even faster and more natural. We will be able to project a hologram of a friend into our living room and talk as if they were there. Devices will translate our words at once, so we will not be afraid of speaking to foreigners. However, we should not forget face-to-face conversations. Real friends need time together, and no machine will be able to replace a warm hug.
+Từ khó: project (chiếu hình), hologram (ảnh ba chiều), at once (ngay lập tức), replace (thay thế).
+
+**Writing**
+Khung 5 câu: (1) Communication will be ... in the future. (2) We will be able to ... (3) Devices will ... (4) We won't be able to ... (5) However, we should ...
+Mẫu: Communication will be faster in the future. We will be able to talk to people by hologram. Devices will translate languages for us. We won't be able to replace real friendships. However, we should still meet our friends often.
+
 ## Ví dụ
 **Ví dụ 1.** Điền giới từ: The meeting is (1) ___ 8 a.m. (2) ___ 20 November. Please put your tablet (3) ___ the table.
 Chỗ (1) là giờ, dùng **at**. Chỗ (2) là ngày cụ thể, dùng **on**. Chỗ (3) là bề mặt bàn, dùng **on**.
@@ -117,3 +153,19 @@ C. That tablet on the desk is her's.
 D. That tablet on the desk is hers.
 Đáp án: D
 Giải thích: Sau "is" cần đại từ sở hữu "hers", viết liền và không có danh từ theo sau.
+
+5. According to the reading, what will devices do in the future?
+A. Translate words at once.
+B. Replace all teachers.
+C. Hug our friends.
+D. Stop video calls.
+Đáp án: A
+Giải thích: Bài đọc nói: Devices will translate our words at once.
+
+6. Choose the correct sentence.
+A. We will can talk by hologram.
+B. We will able to talk by hologram.
+C. We will be able to talk by hologram.
+D. We will be able to talking by hologram.
+Đáp án: C
+Giải thích: Will be able to + động từ gốc. Không dùng will can, và không thiếu be.

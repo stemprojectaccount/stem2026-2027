@@ -41,6 +41,43 @@ Em hãy tưởng tượng năm 2050 em đi học bằng xe tự lái trên khôn
 **Phát âm: trọng âm câu**
 Trong câu, từ mang nghĩa chính được nhấn mạnh. Từ chức năng như "to", "the", "and" thường không nhấn. Ví dụ: I WILL travel BY flying CAR.
 
+**Từ vựng chủ đề mở rộng**
+- **flying car** /ˈflaɪɪŋ kɑː/ (n): ô tô bay
+- **self-driving** /ˌself ˈdraɪvɪŋ/ (adj): tự lái
+- **spaceship** /ˈspeɪsʃɪp/ (n): tàu vũ trụ
+- **high-speed train** /ˌhaɪ ˈspiːd treɪn/ (n): tàu cao tốc
+- **passenger** /ˈpæsɪndʒə/ (n): hành khách
+- **journey** /ˈdʒɜːni/ (n): chuyến đi
+- **speed** /spiːd/ (n): tốc độ
+- **comfortable** /ˈkʌmftəbl/ (adj): thoải mái
+- **traffic jam** /ˈtræfɪk dʒæm/ (n): tắc đường
+- **convenient** /kənˈviːniənt/ (adj): thuận tiện
+
+**Ngữ pháp: vị trí của probably, definitely với will**
+- Khẳng định: will + probably/definitely + V (probably nghĩa là có lẽ, definitely nghĩa là chắc chắn). Phủ định: probably/definitely + won't + V.
+- Câu hỏi: Will + chủ ngữ + V? Trả lời: Yes, it will. / No, it won't. Might nói khả năng thấp: We might travel to the Moon.
+- Đúng: Cars will probably fly. Self-driving cars definitely won't need drivers.
+- Sai: Cars will to fly. / Cars probably will fly (ít tự nhiên hơn khi nói ngắn).
+
+**Conversation** (luyện nói theo cặp)
+A: How will people travel in the future?
+B: They will probably use flying cars.
+A: Will flying cars be safe?
+B: I think so. They will be controlled by computers.
+A: Will there be traffic jams in the sky?
+B: There might be a few, but they won't be bad.
+A: I'd like to travel on a spaceship.
+B: Me too! It will definitely be exciting.
+Tự nói: dự đoán hai phương tiện của tương lai bằng will; nói một phương tiện em nghĩ sẽ không còn.
+
+**Reading**
+I think travelling in 2050 will be very different. People will probably use self-driving cars, so nobody will need a driver's licence. The cars will be electric, and they won't make much noise or smoke. High-speed trains will definitely carry passengers between cities in one or two hours. Maybe we will even fly in small cars over the traffic jams. For long journeys, people might travel by spaceship to other planets. However, travel will not be easy for everyone, because new vehicles may be expensive. I hope all of them will be safe, clean and comfortable.
+Từ khó: licence (bằng lái), passenger (hành khách), expensive (đắt), comfortable (thoải mái).
+
+**Writing**
+Khung 5 câu: (1) In the future, people will probably ... (2) ... will definitely ... (3) ... won't ... (4) We might ... (5) I hope ... will be ...
+Mẫu: In the future, people will probably travel by flying cars. Trains will definitely be faster. Cars won't use petrol. We might go on holiday to the Moon. I hope all vehicles will be safe and clean.
+
 ## Ví dụ
 **Ví dụ 1.** Chọn will hoặc might.
 Câu: In the future, people ___ use flying cars because they are fast.
@@ -96,3 +133,19 @@ C. She might go by train.
 D. She will goes by train.
 Đáp án: C
 Giải thích: Sau "might" dùng động từ nguyên thể "go". Các câu còn lại sai vì thêm "to" hoặc "s".
+
+5. According to the reading, what will the cars be like?
+A. They will be cheap and small.
+B. They will make a lot of noise.
+C. They will be electric and quiet.
+D. They will need many drivers.
+Đáp án: C
+Giải thích: Bài đọc nói xe sẽ electric và won't make much noise or smoke, nên chạy êm.
+
+6. Choose the correct sentence.
+A. Cars will to fly in 2050.
+B. Cars will probably fly in 2050.
+C. Cars probably flies in 2050.
+D. Cars will flying in 2050.
+Đáp án: B
+Giải thích: Will đi với động từ gốc, probably đứng sau will. Các câu khác sai dạng động từ.

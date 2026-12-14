@@ -93,11 +93,11 @@ D. Tóm tắt kết quả
 Giải thích: Nhóm cần biết nội dung đã thống nhất.
 
 5. Biên bản thảo luận cần có nội dung nào?
-A. Chỉ tên người ghi
-B. Đề tài, ý kiến chính, điều đã thống nhất và việc cần làm
-C. Nhận xét của người ghi về từng bạn
-D. Toàn bộ lời nói của mọi người, chép nguyên văn
-Đáp án: B
+A. Toàn bộ lời nói của mọi người, chép nguyên văn
+B. Chỉ tên người ghi
+C. Đề tài, ý kiến chính, điều đã thống nhất và việc cần làm
+D. Nhận xét của người ghi về từng bạn
+Đáp án: C
 Giải thích: Biên bản ghi ngắn và đủ ý: đề tài, ý chính, kết quả thống nhất, việc tiếp theo.
 
 6. Khi trình bày lại kết luận của nhóm, điều nào cần nhất?

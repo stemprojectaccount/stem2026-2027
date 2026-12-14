@@ -104,11 +104,11 @@ D. Giúp câu thơ ngắn hơn một tiếng
 Giải thích: "Vô" là từ địa phương quen dùng ở miền Trung, miền Nam nên lời nhắn gần gũi. Hai từ đều có một tiếng.
 
 5. Cảm hứng chủ đạo của một bài thơ là gì?
-A. Cảm xúc, thái độ nổi bật xuyên suốt cả bài
-B. Cảm xúc ở một câu thơ bất kì
-C. Số câu thơ trong bài
-D. Tên của tác giả bài thơ
-Đáp án: A
+A. Cảm xúc ở một câu thơ bất kì
+B. Số câu thơ trong bài
+C. Tên của tác giả bài thơ
+D. Cảm xúc, thái độ nổi bật xuyên suốt cả bài
+Đáp án: D
 Giải thích: Cảm hứng chủ đạo là mạch cảm xúc lớn bao trùm cả bài, không phải cảm xúc của riêng một câu.
 
 6. Muốn xác định cảm hứng chủ đạo, cách làm nào hợp lí nhất?

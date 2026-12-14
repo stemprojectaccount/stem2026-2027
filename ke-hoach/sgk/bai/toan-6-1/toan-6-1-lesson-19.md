@@ -32,6 +32,13 @@ Hình bình hành có hai cặp cạnh đối song song và bằng nhau, các g�
 
 Hình thang cân có hai cạnh đáy song song và hai góc ở mỗi đáy bằng nhau. Hai cạnh bên bằng nhau, hai đường chéo bằng nhau. Khi nhận diện, cần xem đúng đường nét và số đo, không chỉ dựa vào dáng hình.
 
+**Vẽ hình bình hành bằng thước và ê ke.** Hình bình hành có hai cặp cạnh đối song song, nên cách vẽ tự nhiên là vẽ hai cặp đường song song.
+- Vẽ đoạn AB. Từ A vẽ cạnh AD có độ dài cho trước, tạo với AB một góc cho trước (dùng thước đo góc) hoặc cho tuỳ ý.
+- Qua D, đặt ê ke và thước để vẽ đường thẳng song song AB (trượt ê ke dọc theo thước). Qua B, vẽ đường thẳng song song AD theo cách tương tự.
+- Giao điểm của hai đường vừa vẽ là đỉnh C. Nối các điểm thành hình ABCD.
+- Cách khác dùng compa: lấy B làm tâm vẽ cung bán kính AD, lấy D làm tâm vẽ cung bán kính AB; hai cung cắt nhau ở C (phía đối diện A). Khi đó $CD=AB$ và $BC=AD$.
+Kiểm tra: đo các cạnh đối có bằng nhau không, đo các góc đối có bằng nhau không.
+
 ## Ví dụ
 **Ví dụ 1.** Vẽ hình chữ nhật ABCD dài 6 cm, rộng 4 cm.
 
@@ -40,6 +47,10 @@ Bước 1: Vẽ AB dài 6 cm. Bước 2: Dùng ê ke dựng hai đoạn AD và B
 **Ví dụ 2.** Vẽ hình thoi có hai đường chéo dài 6 cm và 4 cm.
 
 Bước 1: Vẽ AC dài 6 cm, đánh dấu trung điểm O. Bước 2: Dựng đường vuông góc AC tại O, lấy B, D ở hai phía sao cho OB = OD = 2 cm. Bước 3: Nối A, B, C, D theo thứ tự. Bốn cạnh thu được bằng nhau.
+
+**Ví dụ 3.** Vẽ hình bình hành ABCD có $AB=5$ cm, $AD=3$ cm, góc $A=60^\circ$.
+
+Bước 1: Vẽ AB dài 5 cm. Bước 2: Dùng thước đo góc vẽ tia Ax sao cho $\widehat{BAx}=60^\circ$, lấy D trên Ax với $AD=3$ cm. Bước 3: Qua D vẽ đường song song AB, qua B vẽ đường song song AD, giao điểm là C. Bước 4: Đo kiểm tra $CD=5$ cm, $BC=3$ cm, góc C cũng bằng $60^\circ$ (hai góc đối bằng nhau). Chu vi là $2\cdot(5+3)=16$ cm.
 
 ## Dễ nhầm
 - Hình thoi không nhất thiết có góc vuông.
@@ -83,3 +94,19 @@ C. 3 cm
 D. 7 cm
 Đáp án: D
 Giải thích: Hai cạnh đối của hình bình hành bằng nhau.
+
+5. Hình bình hành có hai cạnh kề dài 8 cm và 5 cm. Chu vi bằng bao nhiêu?
+A. 13 cm
+B. 26 cm
+C. 40 cm
+D. 21 cm
+Đáp án: B
+Giải thích: Chu vi $=2\cdot(8+5)=26$ cm.
+
+6. Hình bình hành ABCD có góc $A=70^\circ$. Góc C bằng bao nhiêu?
+A. $110^\circ$
+B. $20^\circ$
+C. $70^\circ$
+D. $140^\circ$
+Đáp án: C
+Giải thích: Hai góc đối của hình bình hành bằng nhau.

@@ -624,7 +624,7 @@
   "notes": []
  },
  "khtn-7-1-lesson-1": {
-  "hash": "3f167d44e62b",
+  "hash": "de481c380cff",
   "wrong": [],
   "notes": []
  },
@@ -669,7 +669,7 @@
   "notes": []
  },
  "khtn-7-1-lesson-3": {
-  "hash": "7662e0c66afe",
+  "hash": "2a0c0f3a0b17",
   "wrong": [],
   "notes": []
  },
@@ -684,12 +684,12 @@
   "notes": []
  },
  "khtn-7-1-lesson-6": {
-  "hash": "cca9d222832a",
+  "hash": "334a31417f0d",
   "wrong": [],
   "notes": []
  },
  "khtn-7-1-lesson-7": {
-  "hash": "3dc5108c28ed",
+  "hash": "07452bef6999",
   "wrong": [],
   "notes": []
  },
@@ -704,7 +704,7 @@
   "notes": []
  },
  "khtn-7-1-lesson-10": {
-  "hash": "ea764663ad3f",
+  "hash": "c2d09226d7fa",
   "wrong": [],
   "notes": []
  },
@@ -779,12 +779,12 @@
   "notes": []
  },
  "khtn-7-1-lesson-12": {
-  "hash": "114cc447e74d",
+  "hash": "c3a2a5028d91",
   "wrong": [],
   "notes": []
  },
  "khtn-7-1-lesson-13": {
-  "hash": "36ab73944be5",
+  "hash": "6a59c5978cc5",
   "wrong": [],
   "notes": []
  },
@@ -794,12 +794,19 @@
   "notes": []
  },
  "khtn-7-1-lesson-15": {
-  "hash": "beb5fb143958",
-  "wrong": [],
+  "hash": "b5020e5ba0a5",
+  "wrong": [
+   {
+    "n": 6,
+    "key": "C",
+    "other": "A",
+    "why": "\"Hai tia AC và BD (nối mép trên với mép trên, mép dưới với mép dưới) giới hạn vùng tối ở giữa. Hai tia chéo AD và BC mở rộng thêm hai dải hai bên (vùng nửa tối)\" → ngược: tia chéo AD và BC giới hạn vùng tối, còn AC và BD giới hạn phía ngoài của vùng nửa tối; \"vùng nửa tối rộng hơn khi vật càng gần màn\" → vật càng xa màn (càng gần nguồn) thì nửa tối càng rộng; câu 6 đáp án đúng là A (AD, BC giới hạn vùng tối), không phải \"hai bên ngoài vùng nửa tối\""
+   }
+  ],
   "notes": []
  },
  "khtn-7-1-lesson-16": {
-  "hash": "6c82fa2f3955",
+  "hash": "66b521f24f2c",
   "wrong": [],
   "notes": []
  },
@@ -814,7 +821,7 @@
   "notes": []
  },
  "khtn-7-1-lesson-19": {
-  "hash": "33ddb6fe720c",
+  "hash": "8ffd8656746a",
   "wrong": [],
   "notes": []
  },
@@ -854,7 +861,7 @@
   "notes": []
  },
  "khtn-7-2-lesson-22": {
-  "hash": "902ba0991404",
+  "hash": "4e31257bef8d",
   "wrong": [],
   "notes": []
  },
@@ -944,7 +951,7 @@
   "notes": []
  },
  "khtn-7-2-lesson-31": {
-  "hash": "65e6542a32d8",
+  "hash": "372a189f25a9",
   "wrong": [],
   "notes": []
  },
@@ -964,19 +971,21 @@
   "notes": []
  },
  "khtn-7-2-lesson-35": {
-  "hash": "8809b6cb6fb3",
+  "hash": "f17460053dbf",
   "wrong": [],
   "notes": []
  },
  "khtn-7-2-lesson-36": {
-  "hash": "017170cf4399",
+  "hash": "7ae19aa9d564",
   "wrong": [],
   "notes": []
  },
  "khtn-7-2-lesson-37": {
-  "hash": "9ea4abdad659",
+  "hash": "7f3110d60fbf",
   "wrong": [],
-  "notes": []
+  "notes": [
+   "\"Nuôi tằm: ... nhộng tạo kén nên tách tằm chín cho làm kén\" → tằm (sâu non) chín nhả tơ làm kén rồi mới hoá nhộng trong kén; sửa \"tằm chín nhả tơ tạo kén (rồi hoá nhộng trong kén)\""
+  ]
  },
  "toan-8-1-lesson-11": {
   "hash": "52f212cfba74",
@@ -1266,7 +1275,7 @@
   "notes": []
  },
  "sudia-7-1-lich-su-lesson-2": {
-  "hash": "38add1bbca6c",
+  "hash": "f2fd84211561",
   "wrong": [],
   "notes": []
  },
@@ -1281,7 +1290,7 @@
   "notes": []
  },
  "sudia-7-1-lich-su-lesson-5": {
-  "hash": "34f194b58ca2",
+  "hash": "cfc48b57ed15",
   "wrong": [],
   "notes": []
  },
@@ -1316,12 +1325,14 @@
   "notes": []
  },
  "sudia-7-2-lich-su-lesson-13": {
-  "hash": "4a9be36e6f5c",
+  "hash": "0a70a75bc43f",
   "wrong": [],
-  "notes": []
+  "notes": [
+   "\"hội nghị Diên Hồng (1285)\" → hội nghị Diên Hồng họp cuối năm 1284 (trước cuộc kháng chiến lần hai, năm 1285)"
+  ]
  },
  "sudia-7-2-lich-su-lesson-14": {
-  "hash": "77a158c51a8d",
+  "hash": "debd74055554",
   "wrong": [],
   "notes": []
  },
@@ -1341,7 +1352,7 @@
   "notes": []
  },
  "sudia-8-1-lich-su-lesson-1": {
-  "hash": "e7f338ebe549",
+  "hash": "70434341f0a0",
   "wrong": [],
   "notes": []
  },
@@ -1391,7 +1402,7 @@
   "notes": []
  },
  "sudia-8-1-dia-li-lesson-2": {
-  "hash": "d7693d9b14b5",
+  "hash": "542e33487510",
   "wrong": [],
   "notes": []
  },
@@ -2207,7 +2218,7 @@
   "notes": []
  },
  "sudia-8-2-lich-su-lesson-11": {
-  "hash": "df74b1d28835",
+  "hash": "ade789e53893",
   "wrong": [],
   "notes": []
  },
@@ -2604,7 +2615,7 @@
   "notes": []
  },
  "sudia-8-1-dia-li-lesson-6": {
-  "hash": "0a025a0cdf3a",
+  "hash": "6808f3e8717c",
   "wrong": [],
   "notes": []
  },
@@ -2614,7 +2625,7 @@
   "notes": []
  },
  "sudia-8-2-lich-su-lesson-17": {
-  "hash": "9d1abac9193c",
+  "hash": "643f7d27f3e4",
   "wrong": [],
   "notes": []
  },
@@ -2711,57 +2722,59 @@
   "notes": []
  },
  "sudia-7-1-dia-li-lesson-9": {
-  "hash": "3ab0167b8fd4",
+  "hash": "7226b330cda4",
   "wrong": [],
   "notes": []
  },
  "sudia-7-2-lich-su-lesson-18": {
-  "hash": "2bf322f8fac9",
+  "hash": "ef7c28c96873",
   "wrong": [],
-  "notes": []
+  "notes": [
+   "\"sau khi giành lại độc lập từ tay nhà Đường, Chăm-pa...\" → bỏ ý này (Chăm-pa không bị nhà Đường đô hộ; đã độc lập từ trước thế kỉ X)"
+  ]
  },
  "sudia-7-2-dia-li-lesson-11": {
-  "hash": "ab33104ca8ab",
+  "hash": "687ba74e1956",
   "wrong": [],
   "notes": []
  },
  "sudia-7-2-dia-li-lesson-13": {
-  "hash": "a1b4737a0d5a",
+  "hash": "15b9a52cc6d6",
   "wrong": [],
   "notes": []
  },
  "sudia-7-2-dia-li-lesson-14": {
-  "hash": "784bfb417cc2",
+  "hash": "0dec8b034835",
   "wrong": [],
   "notes": []
  },
  "sudia-7-2-dia-li-lesson-15": {
-  "hash": "f1a76328218c",
+  "hash": "027087bfc376",
   "wrong": [],
   "notes": []
  },
  "sudia-7-2-dia-li-lesson-16": {
-  "hash": "7655057b7c2e",
+  "hash": "d52430dd6d88",
   "wrong": [],
   "notes": []
  },
  "sudia-7-2-dia-li-lesson-17": {
-  "hash": "205642f4c543",
+  "hash": "b029327c5f6e",
   "wrong": [],
   "notes": []
  },
  "sudia-7-2-dia-li-lesson-18": {
-  "hash": "549b4e60a763",
+  "hash": "03d94e203dc9",
   "wrong": [],
   "notes": []
  },
  "sudia-7-2-lien-mon-topic-1": {
-  "hash": "98c9ed742820",
+  "hash": "bace63b85d7d",
   "wrong": [],
   "notes": []
  },
  "sudia-7-2-lien-mon-topic-2": {
-  "hash": "0857a00adac0",
+  "hash": "ea4ccbb81381",
   "wrong": [],
   "notes": []
  },
@@ -2771,12 +2784,12 @@
   "notes": []
  },
  "sudia-8-2-lich-su-lesson-14": {
-  "hash": "4b705e5ff1f2",
+  "hash": "89d4920e3e10",
   "wrong": [],
   "notes": []
  },
  "sudia-8-2-lich-su-lesson-15": {
-  "hash": "be4279bbe826",
+  "hash": "7da4fe4106e1",
   "wrong": [],
   "notes": []
  },
@@ -2786,22 +2799,22 @@
   "notes": []
  },
  "sudia-8-2-dia-li-lesson-8": {
-  "hash": "a511909d12df",
+  "hash": "7bb38616fb54",
   "wrong": [],
   "notes": []
  },
  "sudia-8-2-dia-li-lesson-9": {
-  "hash": "41ea2164f673",
+  "hash": "67b3c3867717",
   "wrong": [],
   "notes": []
  },
  "sudia-8-2-dia-li-lesson-11": {
-  "hash": "e69a7a8a1a5b",
+  "hash": "7d4d80b3956b",
   "wrong": [],
   "notes": []
  },
  "sudia-8-2-lien-mon-topic-1": {
-  "hash": "4ced8b11540a",
+  "hash": "5881f1168900",
   "wrong": [],
   "notes": []
  },
@@ -3003,22 +3016,22 @@
   "notes": []
  },
  "sudia-7-1-dia-li-lesson-5": {
-  "hash": "cbe2b676dc63",
+  "hash": "a66f3bebfb2f",
   "wrong": [],
   "notes": []
  },
  "sudia-7-1-dia-li-lesson-6": {
-  "hash": "0f10e3d18811",
+  "hash": "face54bf22ad",
   "wrong": [],
   "notes": []
  },
  "sudia-7-1-dia-li-lesson-7": {
-  "hash": "1d164e4e2667",
+  "hash": "e77b7cf403ff",
   "wrong": [],
   "notes": []
  },
  "sudia-7-1-dia-li-lesson-8": {
-  "hash": "9c64e2bc9a8f",
+  "hash": "b1fde638b479",
   "wrong": [],
   "notes": []
  },
@@ -4322,22 +4335,22 @@
   "notes": []
  },
  "khtn-7-2-lesson-39": {
-  "hash": "7ef6d637211b",
+  "hash": "28865dc2782f",
   "wrong": [],
   "notes": []
  },
  "khtn-7-2-lesson-40": {
-  "hash": "48a522c6b182",
+  "hash": "6b23115a200c",
   "wrong": [],
   "notes": []
  },
  "khtn-7-2-lesson-41": {
-  "hash": "98e541dd66e6",
+  "hash": "208166ea274d",
   "wrong": [],
   "notes": []
  },
  "khtn-7-2-lesson-42": {
-  "hash": "2b6bcf2d7c6d",
+  "hash": "8f8c2b242fe8",
   "wrong": [],
   "notes": []
  },
@@ -4758,22 +4771,22 @@
   "notes": []
  },
  "sudia-7-1-lich-su-lesson-9": {
-  "hash": "516b7ab87188",
+  "hash": "5faa96b0569b",
   "wrong": [],
   "notes": []
  },
  "sudia-7-1-dia-li-lesson-2": {
-  "hash": "be23638dee7a",
+  "hash": "1024cf116b8d",
   "wrong": [],
   "notes": []
  },
  "sudia-7-1-dia-li-lesson-3": {
-  "hash": "deef1fc2184d",
+  "hash": "a5f5bc158f0b",
   "wrong": [],
   "notes": []
  },
  "sudia-7-1-dia-li-lesson-4": {
-  "hash": "3e1c2f302012",
+  "hash": "3cc4c498c7e2",
   "wrong": [],
   "notes": []
  },
@@ -5365,6 +5378,21 @@
     "why": ""
    }
   ],
+  "notes": []
+ },
+ "sudia-7-2-dia-li-lesson-10": {
+  "hash": "8cb9e0a5277b",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-7-2-dia-li-lesson-12": {
+  "hash": "7a7d2ba2f23d",
+  "wrong": [],
+  "notes": []
+ },
+ "sudia-7-2-dia-li-lesson-19": {
+  "hash": "d825b9c9022b",
+  "wrong": [],
   "notes": []
  }
 }

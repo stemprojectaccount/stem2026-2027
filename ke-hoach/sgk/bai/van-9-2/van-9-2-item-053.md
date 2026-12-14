@@ -21,11 +21,31 @@ Khi em đi tham quan một ngôi đền cổ, em thấy mọi người rất mu�
 - Bố cục ba phần: Mở bài giới thiệu địa danh. Thân bài miêu tả chi tiết vị trí, cảnh quan, các công trình bên trong và ý nghĩa lịch sử văn hóa. Kết bài khẳng định giá trị và bài học bảo vệ di tích.
 - Ngôn ngữ: Sử dụng từ ngữ rõ ràng, kết hợp miêu tả và biểu cảm hợp lý để bài viết sinh động hơn.
 
+**Bài phỏng vấn và mục đích thuyết minh.** Bài phỏng vấn ghi lại cuộc hỏi – đáp giữa người phỏng vấn và người được phỏng vấn để lấy thông tin, ý kiến. Bài thường có: tiêu đề; lời giới thiệu người được hỏi; các cặp câu hỏi – trả lời; lời kết. Mục đích của bài quyết định câu hỏi: muốn thuyết minh về di tích thì hỏi người hướng dẫn viên hoặc người dân quanh đó về lịch sử, kiến trúc, cách giữ gìn.
+
+**Tham khảo, trích dẫn, tránh đạo văn.** Khi dùng tư liệu của người khác: (1) chọn nguồn đáng tin; (2) ghi tên tác giả, tên tài liệu, năm; (3) trích nguyên văn thì đặt trong ngoặc kép và ngắn; (4) diễn đạt lại bằng lời của mình vẫn phải ghi nguồn; (5) đối chiếu nhiều nguồn. Chép nguyên văn mà không ghi nguồn là đạo văn.
+
+**Dùng sơ đồ, bảng biểu, hình ảnh.** Bảng giúp liệt kê thông tin gọn; sơ đồ cho thấy trình tự hoặc quan hệ; hình ảnh giúp hình dung. Mỗi hình cần có số thứ tự, chú thích, nguồn và phải được nhắc trong lời văn.
+
 ## Ví dụ
 **Ví dụ 1.** Lập dàn ý thuyết minh về đền Ngọc Sơn ở Hà Nội.
 Bước 1. Mở bài giới thiệu đền Ngọc Sơn nằm ở hồ Hoàn Kiếm.
-Bước 2. Thân bài tả cầu Thê Húc màu đỏ, tháp Bút và miếu Sơn Dương, đồng thời nhắc tới lịch sử xây dựng đền.
+Bước 2. Thân bài tả cầu Thê Húc màu đỏ, tháp Bút, Đài Nghiên và đình Trấn Ba, đồng thời nhắc tới lịch sử xây dựng đền.
 Bước 3. Kết bài nêu cảm nhận và ý nghĩa của di tích với Thủ đô.
+
+**Ví dụ 2.** Bài mẫu ngắn về chùa Một Cột, có bảng và hình.
+Chùa Một Cột (còn gọi là chùa Diên Hựu) ở Hà Nội, gần Lăng Chủ tịch Hồ Chí Minh. Theo sử sách, chùa được dựng dưới thời vua Lý Thái Tông, năm 1049. Điều độc đáo là ngôi chùa nhỏ đặt trên một cột đá giữa hồ, dáng như đóa sen nở trên mặt nước (xem Hình 1).
+
+| Nội dung | Thông tin |
+|---|---|
+| Tên gọi | Chùa Một Cột, tên khác là Diên Hựu |
+| Thời gian | Năm 1049, thời Lý |
+| Nét độc đáo | Một cột đá, dáng hoa sen |
+
+*Hình 1. Chùa Một Cột nhìn từ phía hồ (nguồn: Wikimedia Commons).*
+Chùa tượng trưng cho tinh hoa kiến trúc thời Lý và là biểu tượng quen thuộc của Thủ đô.
+
+**Ví dụ 3.** Câu hỏi phỏng vấn tự đặt: “Thưa cô, vì sao người xưa chọn xây chùa trên một cột?” (câu hỏi mở); tránh câu chỉ trả lời “có” hoặc “không”.
 
 ## Dễ nhầm
 - Nhầm lẫn giữa bài văn thuyết minh di tích với bài văn miêu tả cảnh sắc thiên nhiên thuần túy.
@@ -66,3 +86,19 @@ C. Hướng dẫn chi tiết cách mua vé vào cổng cho du khách ở xa.
 D. Khẳng định giá trị của di tích và nêu ý thức giữ gìn, bảo vệ.
 Đáp án: D
 Giải thích: Phần kết bài tổng kết lại ý nghĩa của danh lam thắng cảnh và kêu gọi ý thức bảo tồn di tích.
+
+5. Khi dùng ý của một tài liệu để viết bài thuyết minh, cách làm nào đúng?
+A. Chép nguyên văn, không ghi nguồn
+B. Chỉ đổi vài chữ rồi không ghi nguồn
+C. Chọn nguồn đáng tin, ghi nguồn, diễn đạt lại hoặc trích ngắn trong ngoặc kép
+D. Giấu tên tác giả để bài của em có vẻ độc đáo
+Đáp án: C
+Giải thích: Dùng tư liệu của người khác phải ghi nguồn; chép mà không ghi là đạo văn.
+
+6. Hình ảnh trong bài thuyết minh cần có điều gì?
+A. Số thứ tự, chú thích, nguồn và được nhắc trong lời văn
+B. Màu sắc rực rỡ nhất
+C. Kích thước thật lớn
+D. Không cần nhắc đến trong bài
+Đáp án: A
+Giải thích: Hình có chú thích, nguồn và được nhắc đến trong bài mới giúp người đọc hiểu rõ thông tin.

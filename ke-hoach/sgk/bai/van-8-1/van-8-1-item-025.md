@@ -85,17 +85,17 @@ D. Thể hiện sự hiểu biết rộng của người nói về tất cả c�
 Giải thích: Bằng chứng thực tế giúp các lý lẽ của em có cơ sở vững chắc, từ đó tạo được niềm tin và sức thuyết phục mạnh mẽ đối với người nghe.
 
 5. Cách dùng slide nào hợp lí khi trình bày ý kiến?
-A. Chép toàn bộ bài nói lên slide rồi đọc lại
-B. Mỗi slide một ý chính, chữ ngắn gọn, dễ đọc
-C. Dùng thật nhiều màu và hiệu ứng để gây chú ý
-D. Không cần kiểm tra thiết bị trước khi nói
-Đáp án: B
+A. Dùng thật nhiều màu và hiệu ứng để gây chú ý
+B. Không cần kiểm tra thiết bị trước khi nói
+C. Chép toàn bộ bài nói lên slide rồi đọc lại
+D. Mỗi slide một ý chính, chữ ngắn gọn, dễ đọc
+Đáp án: D
 Giải thích: Slide chỉ hỗ trợ lời nói nên cần ngắn, rõ, một ý một slide.
 
 6. Trước giờ trình bày, việc nào cần làm?
-A. Mở thử file, kiểm tra máy chiếu và chuẩn bị bản dự phòng
-B. Thay hết hình ảnh bằng chữ
-C. Học thuộc từng chữ trên slide mà không cần luyện nói
-D. Chỉ chuẩn bị slide mà không cần dàn ý
-Đáp án: A
+A. Học thuộc từng chữ trên slide mà không cần luyện nói
+B. Chỉ chuẩn bị slide mà không cần dàn ý
+C. Mở thử file, kiểm tra máy chiếu và chuẩn bị bản dự phòng
+D. Thay hết hình ảnh bằng chữ
+Đáp án: C
 Giải thích: Kiểm tra và dự phòng giúp bài nói không bị gián đoạn khi thiết bị gặp sự cố.
