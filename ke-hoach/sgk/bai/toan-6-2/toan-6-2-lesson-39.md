@@ -22,6 +22,16 @@ Biểu đồ tranh dùng hình biểu tượng thay cho số lượng. Mỗi lo�
 
 Để đọc biểu đồ, xem tên, chú giải, loại dữ liệu rồi đếm biểu tượng của từng nhóm. Nhân số biểu tượng với giá trị của một biểu tượng. So sánh kết quả để biết nhóm nhiều nhất, ít nhất hoặc chênh lệch. Khi lập biểu đồ tranh, chọn giá trị biểu tượng sao cho hình không quá dài và phần lẻ dễ thể hiện.
 
+**Chọn loại biểu đồ phù hợp.**
+- Bảng thống kê: khi cần ghi đầy đủ số liệu chính xác.
+- Biểu đồ tranh: khi muốn gây ấn tượng, số lượng nhỏ và là bội của một giá trị chung (mỗi hình ứng với 2, 5, 10 đơn vị).
+- Biểu đồ cột: so sánh nhiều nhóm hoặc theo thời gian, số liệu có thể lớn.
+- Biểu đồ cột kép: so sánh hai tập số liệu cùng nhóm, như nam và nữ của mỗi lớp hoặc hai năm.
+
+**Liên hệ với các môn học và thực tiễn.** Thống kê xuất hiện ở Địa lí (bảng nhiệt độ, lượng mưa các tháng), Lịch sử (số liệu theo năm), KHTN (kết quả đo thí nghiệm), và cuộc sống (giá cả thị trường theo tuần, điểm số, chi tiêu). Khi đọc, luôn xem tên bảng, đơn vị và thang đo.
+
+**Dùng phần mềm bảng tính (Excel hoặc tương đương).** Nhập các tên nhóm vào cột A, số liệu vào cột B (với cột kép nhập thêm cột C). Bôi đen vùng dữ liệu rồi chọn Chèn (Insert), mục Biểu đồ (Chart) và chọn kiểu cột; chọn cột nhóm (clustered) cho biểu đồ cột kép. Đặt tên biểu đồ và tên trục. Với biểu đồ tranh, có thể chèn biểu tượng cho từng hàng hoặc dùng chức năng tô cột bằng hình ảnh. Tên mục có thể khác nhau tuỳ phiên bản.
+
 ## Ví dụ
 **Ví dụ 1.** Dữ liệu màu bìa của tám quyển vở: đỏ, xanh, xanh, vàng, đỏ, xanh, vàng, xanh.
 
@@ -30,6 +40,12 @@ Bước 1: Có ba loại màu. Bước 2: Đếm được đỏ 2, xanh 4, vàng
 **Ví dụ 2.** Biểu đồ tranh có một hình quyển sách ứng với 2 quyển. Tổ A có 5 hình, tổ B có 3 hình và một nửa hình.
 
 Bước 1: A có $5\cdot2=10$ quyển. Bước 2: B có $3\cdot2+1=7$ quyển. Bước 3: A nhiều hơn B 3 quyển.
+
+**Ví dụ 3 (Địa lí, số liệu giả định).** Lượng mưa (mm) bốn tháng: tháng 6: 120, tháng 7: 180, tháng 8: 200, tháng 9: 150. Chọn biểu đồ và nhận xét.
+
+Bước 1: Có bốn nhóm theo thời gian, số liệu lớn nên chọn biểu đồ cột (biểu đồ tranh không phù hợp). Bước 2: Cột cao nhất là tháng 8 (200 mm), thấp nhất là tháng 6 (120 mm). Bước 3: Chênh lệch $200-120=80$ mm; tổng bốn tháng $120+180+200+150=650$ mm.
+
+**Ví dụ 4 (giá cả).** Giá một loại rau theo tuần (nghìn đồng/kg): 15, 18, 17, 20. Sau bốn tuần giá tăng $20-15=5$ nghìn đồng; tuần thứ ba giá giảm 1 nghìn đồng so với tuần trước, nên không thể nói giá tăng đều.
 
 ## Dễ nhầm
 - Luôn đọc chú giải, một hình không nhất thiết bằng một đơn vị.
@@ -73,3 +89,19 @@ C. Đường viền
 D. Chú giải
 Đáp án: D
 Giải thích: Chú giải cho biết một biểu tượng ứng với bao nhiêu đơn vị.
+
+5. Muốn so sánh số học sinh nam và nữ của ba lớp, nên dùng biểu đồ nào?
+A. Biểu đồ tranh một hàng
+B. Biểu đồ cột kép
+C. Chỉ một cột tổng
+D. Không cần biểu đồ
+Đáp án: B
+Giải thích: Mỗi lớp có hai số liệu cần đối chiếu nên cột kép phù hợp.
+
+6. Lượng mưa tháng 6 là 120 mm, tháng 8 là 200 mm. Tháng 8 hơn tháng 6 bao nhiêu mm?
+A. 60 mm
+B. 20 mm
+C. 80 mm
+D. 320 mm
+Đáp án: C
+Giải thích: $200-120=80$.

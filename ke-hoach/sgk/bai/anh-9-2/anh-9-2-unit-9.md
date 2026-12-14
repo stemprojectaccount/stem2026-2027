@@ -45,6 +45,42 @@ Tiếng Anh ngày nay được dùng ở nhiều nơi trên thế giới, mỗi 
 **Phát âm**
 - Trọng âm từ: nhấn đúng âm tiết trong các từ dài như pronunciation, communicate.
 
+**Từ vựng chủ đề mở rộng**
+- **native language** /ˈneɪtɪv ˈlæŋɡwɪdʒ/ (n): tiếng mẹ đẻ
+- **second language** /ˈsekənd ˈlæŋɡwɪdʒ/ (n): ngôn ngữ thứ hai
+- **official language** /əˈfɪʃl ˈlæŋɡwɪdʒ/ (n): ngôn ngữ chính thức
+- **slang** /slæŋ/ (n): tiếng lóng
+- **spelling** /ˈspelɪŋ/ (n): cách viết chữ
+- **expression** /ɪkˈspreʃn/ (n): cách diễn đạt
+- **borrow** /ˈbɒrəʊ/ (v): vay mượn
+- **spread** /spred/ (v): lan rộng
+- **global** /ˈɡləʊbl/ (adj): toàn cầu
+- **mutual** /ˈmjuːtʃuəl/ (adj): chung, lẫn nhau
+
+**Ngữ pháp: so ... that và such ... that**
+- so + tính từ/trạng từ + that + mệnh đề (kết quả). such + (a/an) + tính từ + danh từ + that + mệnh đề.
+- Đúng: His accent is so strong that I can't understand him. It was such a long text that she needed an hour.
+- Sai: such strong that / so a long text that. (such đi với danh từ, so đi với tính từ).
+
+**Conversation** (luyện nói theo cặp)
+A: Do you find English hard to understand?
+B: Sometimes. Some people speak so fast that I can't follow.
+A: Have you heard different accents?
+B: Yes. The accent of my online teacher is so clear that it's easy.
+A: What about vocabulary?
+B: It's such a big difference. A "lift" in one country is an "elevator" in another.
+A: Interesting! English is changing all the time.
+B: Yes. I enjoy learning about these varieties.
+Tự nói: nói một lí do khiến em thấy tiếng Anh khó hoặc dễ bằng so ... that; nói một điểm khác nhau giữa hai cách nói tiếng Anh.
+
+**Reading**
+English is spoken by millions of people, but they do not all speak it in the same way. There are varieties such as British English, American English and Indian English. They differ in accent, vocabulary and spelling. For example, some people write colour, while others write color. The accent of some speakers is so strong that learners find it hard to understand. However, the differences are not so great that people cannot communicate. English has also borrowed words from many languages, and new words spread quickly through the internet. I think we should accept all these varieties and focus on speaking clearly with confidence.
+Từ khó: variety (biến thể), accent (giọng), borrow (vay mượn), confidence (sự tự tin).
+
+**Writing**
+Khung 5 câu: (1) English has many varieties, such as ... (2) They differ in ... (3) ... is so ... that ... (4) It is such a ... that ... (5) I think learners should ...
+Mẫu: English has many varieties, such as British and American English. They differ in accent and spelling. Some accents are so fast that learners can't follow. It is such a rich language that we never stop learning. I think learners should listen to many speakers.
+
 ## Ví dụ
 **Ví dụ 1.** Chuyển câu chủ động sang bị động.
 Bước 1. Xác định tân ngữ của câu chủ động.
@@ -94,3 +130,19 @@ C. will become
 D. would become
 Đáp án: C
 Giải thích: Câu điều kiện loại 1 dùng will + V ở mệnh đề chính.
+
+5. According to the reading, how do varieties of English differ?
+A. They have different alphabets.
+B. They differ in accent, vocabulary and spelling.
+C. They are all the same.
+D. They do not use verbs.
+Đáp án: B
+Giải thích: Bài đọc nói they differ in accent, vocabulary and spelling.
+
+6. Choose the correct sentence.
+A. It was so a difficult test that I failed.
+B. It was such difficult that I failed the test.
+C. It was such a difficult test that I failed.
+D. It was so difficult test that I failed.
+Đáp án: C
+Giải thích: Such đi với a/an + tính từ + danh từ: such a difficult test that ... Còn so chỉ đi trực tiếp với tính từ hoặc trạng từ.

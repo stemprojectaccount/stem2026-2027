@@ -1,3 +1,656 @@
+### toan-6-2-lesson-29 (Toán 6: Tính toán với số thập phân)
+## Mục tiêu
+- Cộng, trừ, nhân và chia số thập phân.
+- Áp dụng quy tắc dấu, tính chất của phép tính để tính hợp lí.
+- Giải bài toán thực tế có đại lượng thập phân âm và dương.
+
+## Kiến thức cần nhớ
+Khi cộng hoặc trừ các số thập phân dương, đặt các dấu phẩy thẳng cột, có thể thêm chữ số 0 vào cuối phần thập phân để các hàng tương ứng thẳng nhau. Với hai số âm, cộng phần số dương rồi đặt dấu âm. Với hai số khác dấu, lấy phần số lớn trừ phần số nhỏ và lấy dấu của số có phần số lớn hơn. Trừ một số là cộng với số đối của số đó: $a-b=a+(-b)$.
+
+Để nhân hai số thập phân dương, nhân như hai số tự nhiên (tạm bỏ dấu phẩy) rồi đếm tổng số chữ số sau dấu phẩy của hai thừa số để đặt dấu phẩy trong tích. Nếu hai thừa số khác dấu thì tích âm; nếu cùng dấu và khác 0 thì tích dương.
+
+Để chia số thập phân, có thể nhân cả số bị chia và số chia với cùng một lũy thừa của 10 để số chia trở thành số tự nhiên, rồi thực hiện phép chia. Số chia phải khác 0. Với hai số khác 0, thương cùng dấu là dương, khác dấu là âm.
+
+Các tính chất giao hoán, kết hợp và phân phối được dùng để nhóm những số thuận tiện. Khi tính biểu thức nhiều phép tính, vẫn tuân theo thứ tự ưu tiên đã học.
+
+**Tính hợp lí với số thập phân.**
+- Nhóm các số có tổng hoặc tích tròn: cộng các số có phần thập phân bù nhau thành số nguyên (như $4{,}7+5{,}3=10$), hoặc nhân các số tạo thành 1, 10, 100 (như $0{,}25\cdot4=1$).
+- Đặt thừa số chung: $a\cdot b+a\cdot c=a\cdot(b+c)$ và $a\cdot b-a\cdot c=a\cdot(b-c)$.
+- Quy tắc dấu ngoặc: bỏ ngoặc có dấu $+$ đứng trước thì giữ nguyên dấu các số hạng; bỏ ngoặc có dấu $-$ đứng trước thì đổi dấu tất cả số hạng trong ngoặc.
+
+## Ví dụ
+**Ví dụ 1.** Tính $-8{,}75+3{,}2-(-1{,}55)$.
+
+Bước 1: Chuyển phép trừ số âm thành phép cộng. Bước 2: $-8{,}75+3{,}2+1{,}55=-8{,}75+4{,}75$. Bước 3: Kết quả là -4.
+
+**Ví dụ 2.** Tính $(-4{,}8):0{,}16$.
+
+Bước 1: Nhân cả số bị chia và số chia với 100, được $(-480):16$. Bước 2: $480:16=30$. Bước 3: Khác dấu nên thương là -30. Kiểm tra $-30\cdot0{,}16=-4{,}8$.
+
+**Ví dụ 3.** Tính nhanh $4{,}7+3{,}8+5{,}3+6{,}2$.
+
+Bước 1: Ghép $(4{,}7+5{,}3)+(3{,}8+6{,}2)$. Bước 2: $10+10=20$.
+
+**Ví dụ 4.** Tính nhanh $0{,}25\cdot4{,}6\cdot4$ và $3{,}7\cdot6{,}3+3{,}7\cdot3{,}7$.
+
+Bước 1: $0{,}25\cdot4{,}6\cdot4=(0{,}25\cdot4)\cdot4{,}6=1\cdot4{,}6=4{,}6$. Bước 2: $3{,}7\cdot6{,}3+3{,}7\cdot3{,}7=3{,}7\cdot(6{,}3+3{,}7)=3{,}7\cdot10=37$.
+
+**Ví dụ 5.** Bỏ ngoặc rồi tính $12{,}5-(3{,}5+7{,}25)$ và $8{,}6-(2{,}6-5{,}4)$.
+
+Bước 1: $12{,}5-3{,}5-7{,}25=9-7{,}25=1{,}75$. Bước 2: $8{,}6-2{,}6+5{,}4=6+5{,}4=11{,}4$ (đổi dấu hai số trong ngoặc).
+
+## Dễ nhầm
+- Trong phép cộng, trừ, căn theo dấu phẩy chứ không căn theo chữ số cuối.
+- Trong phép chia, phải dịch dấu phẩy ở cả hai số cùng số hàng.
+- Quy tắc dấu âm khi cộng khác với quy tắc khi nhân.
+
+## Tóm tắt
+- Cộng, trừ: căn dấu phẩy và xử lí dấu như số nguyên.
+- Nhân, chia: tính phần số, xác định dấu và vị trí dấu phẩy.
+- Dùng tính chất phép tính và ước lượng để kiểm tra.
+
+CÂU HỎI
+1. $3{,}25+0{,}8$ bằng bao nhiêu?
+A. 4,05
+B. 3,33
+C. 11,25
+D. 3,105
+2. $(-2{,}4)\cdot1{,}5$ bằng bao nhiêu?
+A. -36
+B. 3,6
+C. -3,6
+D. -0,36
+3. $5{,}4:0{,}9$ bằng bao nhiêu?
+A. 0,6
+B. 6
+C. 60
+D. 4,5
+4. $-1{,}2-(-0{,}7)$ bằng bao nhiêu?
+A. -1,9
+B. 1,9
+C. 0,5
+D. -0,5
+5. Tính nhanh $6{,}8+2{,}9+3{,}2+7{,}1$.
+A. 19
+B. 21
+C. 20
+D. 22
+6. Tính nhanh $4{,}5\cdot7{,}3+4{,}5\cdot2{,}7$.
+A. 4,5
+B. 450
+C. 9,8
+D. 45
+
+### toan-6-2-lesson-31 (Toán 6: Một số bài toán về tỉ số và tỉ số phần trăm)
+## Mục tiêu
+- Tính tỉ số và tỉ số phần trăm của hai số hoặc hai đại lượng cùng loại.
+- Tìm giá trị phần trăm của một số và tìm số khi biết giá trị phần trăm.
+- Giải các bài toán đơn giản về tỉ lệ, giảm giá và thống kê.
+
+## Kiến thức cần nhớ
+Tỉ số của hai số a và b với $b\ne0$ là thương $a:b$, cũng viết $\frac ab$. Tỉ số của hai đại lượng cùng loại chỉ tính sau khi đổi chúng về cùng đơn vị. Thứ tự rất quan trọng: tỉ số của a so với b khác tỉ số của b so với a.
+
+Tỉ số phần trăm của a và b là $\frac ab\cdot100\%$. Chẳng hạn 6 bạn trong nhóm 24 bạn chiếm $\frac6{24}\cdot100\%=25\%$. Kí hiệu 25% nghĩa là 25 phần trên 100, tức $\frac{25}{100}=\frac14$.
+
+Muốn tìm p% của a, tính $a\cdot\frac p{100}$. Muốn tìm số x khi biết p% của nó bằng b, tính $x=b:\frac p{100}$ với p khác 0. Nếu giá một món đồ giảm p%, phần tiền giảm bằng p% của giá ban đầu, còn giá mới bằng giá ban đầu trừ phần giảm.
+
+Khi bài toán hỏi tỉ lệ tăng hay giảm, cần xác định số gốc. Chênh lệch được chia cho số gốc rồi nhân với 100%. Viết rõ đại lượng dùng làm mốc tránh nhầm phần trăm với số lượng.
+
+**Lãi suất tín dụng.** Khi gửi hoặc vay tiền, lãi $=$ tiền gốc $\cdot$ lãi suất $\cdot$ thời gian. Lãi suất ghi theo phần trăm mỗi tháng hoặc mỗi năm; cần để ý đơn vị thời gian của lãi suất khi nhân. Ở lớp 6 ta tính lãi đơn.
+
+**Nồng độ phần trăm dung dịch (Hoá học).** Nồng độ phần trăm cho biết khối lượng chất tan trong 100 phần khối lượng dung dịch: $C\%=\frac{\text{khối lượng chất tan}}{\text{khối lượng dung dịch}}\cdot100\%$, trong đó khối lượng dung dịch $=$ chất tan $+$ dung môi (nước).
+
+**Tỉ lệ thành phần hỗn hợp.** Phần trăm của một thành phần là khối lượng (hoặc thể tích) thành phần đó chia cho tổng rồi nhân 100%. Các thành phần cộng lại phải bằng 100%.
+
+## Ví dụ
+**Ví dụ 1.** Một lớp có 40 học sinh, 14 bạn chọn tham gia câu lạc bộ ôn tập. Tỉ lệ tham gia là bao nhiêu?
+
+Bước 1: Số bạn tham gia là 14, tổng là 40. Bước 2: $\frac{14}{40}\cdot100\%=35\%$. Bước 3: Có 35% học sinh tham gia.
+
+**Ví dụ 2.** Một túi sách giảm 15% so với giá niêm yết 200 000 đồng. Tính giá sau giảm.
+
+Bước 1: Tiền giảm $200000\cdot\frac{15}{100}=30000$ đồng. Bước 2: Giá sau giảm $200000-30000=170000$ đồng. Bước 3: Kiểm tra giá còn 85% giá gốc.
+
+**Ví dụ 3.** Hoà 30 g đường vào 120 g nước. Tính nồng độ phần trăm của dung dịch.
+
+Bước 1: Khối lượng dung dịch $30+120=150$ g. Bước 2: $C\%=\frac{30}{150}\cdot100\%=20\%$.
+
+**Ví dụ 4.** Cần pha 400 g dung dịch muối 5%. Bao nhiêu gam muối, bao nhiêu gam nước?
+
+Bước 1: Muối $400\cdot5\%=20$ g. Bước 2: Nước $400-20=380$ g.
+
+**Ví dụ 5.** Hợp kim nặng 200 g gồm 70% đồng, còn lại là kẽm. Tính khối lượng mỗi kim loại.
+
+Bước 1: Đồng $200\cdot70\%=140$ g. Bước 2: Kẽm chiếm $100\%-70\%=30\%$, tức $200-140=60$ g.
+
+**Ví dụ 6.** Vay 50 triệu đồng, lãi suất 1% mỗi tháng, trong 3 tháng. Lãi phải trả: $50\,000\,000\cdot1\%\cdot3=1\,500\,000$ đồng.
+
+## Dễ nhầm
+- Tỉ số phần trăm cần nhân với 100%.
+- Khi giảm 15%, không lấy 15% làm giá còn lại.
+- Hai số đo khác đơn vị phải đổi về cùng đơn vị trước.
+
+## Tóm tắt
+- Tỉ số của a và b là a chia b.
+- Tỉ số phần trăm lấy tỉ số nhân 100%.
+- Tìm một phần trăm của số bằng phép nhân, tìm số gốc bằng phép chia.
+
+CÂU HỎI
+1. 12 trên 48 bằng bao nhiêu phần trăm?
+A. 20%
+B. 25%
+C. 40%
+D. 48%
+2. Tìm 35% của 200.
+A. 35
+B. 57
+C. 135
+D. 70
+3. 40% của một số bằng 28. Số đó là gì?
+A. 70
+B. 40
+C. 112
+D. 11,2
+4. Một món hàng giá 80 000 đồng, giảm 10%. Giá mới là gì?
+A. 8 000 đồng
+B. 88 000 đồng
+C. 72 000 đồng
+D. 70 000 đồng
+5. Hoà 30 g đường vào 120 g nước. Nồng độ phần trăm của dung dịch là bao nhiêu?
+A. 25%
+B. 30%
+C. 20%
+D. 15%
+6. Vay 40 triệu đồng, lãi suất 1% mỗi tháng, vay 2 tháng. Tiền lãi là bao nhiêu?
+A. 80 000 đồng
+B. 400 000 đồng
+C. 800 000 đồng
+D. 8 000 000 đồng
+
+### toan-6-2-lesson-32 (Toán 6: Điểm và đường thẳng)
+## Mục tiêu
+- Nhận biết điểm, đường thẳng và kí hiệu điểm thuộc hoặc không thuộc đường thẳng.
+- Xác định ba điểm thẳng hàng và đường thẳng qua hai điểm phân biệt.
+- Phân biệt hai đường thẳng cắt nhau, song song và trùng nhau.
+
+## Kiến thức cần nhớ
+Điểm được minh họa bằng một dấu chấm nhỏ, thường đặt tên bằng chữ cái in hoa như A, B, C. Đường thẳng có thể hình dung là một nét thẳng kéo dài vô hạn về cả hai phía; đặt tên bằng chữ thường như d, m hoặc bằng hai điểm phân biệt nằm trên nó.
+
+Nếu điểm A nằm trên d, viết $A\in d$, đọc là A thuộc đường thẳng d. Nếu A không nằm trên d, viết $A\notin d$. Qua hai điểm phân biệt A và B có một và chỉ một đường thẳng, kí hiệu AB hoặc BA. Dùng thước thẳng đặt sát hai điểm rồi kẻ và kéo dài nét theo cả hai hướng để biểu diễn đường thẳng.
+
+Ba điểm gọi là thẳng hàng nếu có một đường thẳng chứa cả ba. Nếu không có đường thẳng nào đi qua cả ba, chúng không thẳng hàng. Để kiểm tra trên hình, kẻ đường qua hai điểm rồi xem điểm thứ ba có thuộc đường đó không.
+
+Hai đường thẳng phân biệt có một điểm chung gọi là cắt nhau; điểm chung là giao điểm. Hai đường thẳng phân biệt không có điểm chung gọi là song song. Hai đường thẳng có hai điểm chung phân biệt thì thực chất là cùng một đường thẳng, tức trùng nhau.
+
+**Trồng cây, xếp đồ thẳng hàng trong thực tế.** Ba cây (hoặc ba vật) thẳng hàng khi nằm trên một đường thẳng. Cách làm và kiểm tra:
+- Dùng dây: cắm cọc ở hai đầu A và C, căng dây thật thẳng giữa hai cọc. Trồng cây B ngay sát dây; nếu B chạm dây thì A, B, C thẳng hàng.
+- Dùng thước dài hoặc que thẳng: đặt sát hai vật rồi xem vật thứ ba có chạm vào thước không.
+- Ngắm: đứng phía sau cây A, nhìn thẳng về cây B; nếu cây B che khuất cây C thì ba cây thẳng hàng. Cách này dùng khi xếp hàng, xếp cọc tiêu.
+- Ứng dụng: trồng cây ven đường, xếp bàn ghế theo hàng, xếp cọc dựng hàng rào, đặt gạch lát thẳng hàng.
+
+## Ví dụ
+**Ví dụ 1.** Chọn ba điểm A, B, C không thẳng hàng. Vẽ các đường thẳng AB, AC và BC.
+
+Bước 1: Qua A và B kẻ AB. Bước 2: Tương tự kẻ AC và BC. Bước 3: Vì ba điểm không thẳng hàng, ta thu được ba đường thẳng phân biệt.
+
+**Ví dụ 2.** Hai đường thẳng m, n cùng đi qua P và không trùng nhau.
+
+Bước 1: P là điểm chung của m và n. Bước 2: Vì hai đường phân biệt, không thể có hai điểm chung. Bước 3: m và n cắt nhau tại P.
+
+**Ví dụ 3.** Bác nông dân có hai cọc A và C cách nhau 12 m, muốn trồng cây B nằm giữa hai cọc, thẳng hàng với hai cọc.
+
+Bước 1: Căng dây từ A đến C. Bước 2: Đo từ A dọc theo dây 6 m, đánh dấu. Bước 3: Trồng cây B tại điểm đó, sát dây. Ba điểm A, B, C thẳng hàng.
+
+**Ví dụ 4.** Có bốn điểm A, B, C, D, trong đó không có ba điểm nào thẳng hàng. Vẽ được bao nhiêu đường thẳng đi qua hai trong các điểm đó?
+
+Bước 1: Các cặp điểm: AB, AC, AD, BC, BD, CD. Bước 2: Mỗi cặp xác định một đường thẳng và không có hai cặp trùng nhau (vì không ba điểm nào thẳng hàng). Bước 3: Có 6 đường thẳng.
+
+## Dễ nhầm
+- Đường thẳng không phải đoạn hữu hạn giữa hai điểm.
+- AB và BA là cùng một đường thẳng.
+- Hai đường thẳng song song không có giao điểm, kể cả khi kéo dài.
+
+## Tóm tắt
+- Điểm có thể thuộc hoặc không thuộc đường thẳng.
+- Qua hai điểm phân biệt chỉ có một đường thẳng.
+- Hai đường thẳng phân biệt có thể cắt nhau hoặc song song.
+
+CÂU HỎI
+1. Qua hai điểm phân biệt có bao nhiêu đường thẳng?
+A. 1
+B. 2
+C. 0
+D. Vô số
+2. Kí hiệu nào chỉ điểm M không thuộc đường thẳng d?
+A. $M\in d$
+B. $M=d$
+C. $M\notin d$
+D. $M>d$
+3. Hai đường thẳng phân biệt không có điểm chung gọi là gì?
+A. Trùng nhau
+B. Song song
+C. Cắt nhau
+D. Thẳng hàng
+4. Nếu ba điểm A, B, C cùng thuộc một đường thẳng, chúng được gọi là gì?
+A. Vuông góc
+B. Song song
+C. Trùng nhau
+D. Thẳng hàng
+5. Căng dây từ cọc A đến cọc C, cọc B chạm sát dây. Kết luận nào đúng?
+A. A, B, C không thẳng hàng
+B. A, B, C thẳng hàng
+C. B là trung điểm của AC
+D. AB bằng BC
+6. Có bốn điểm A, B, C, D, không có ba điểm nào thẳng hàng. Có bao nhiêu đường thẳng đi qua hai trong các điểm đó?
+A. 3
+B. 4
+C. 6
+D. 12
+
+### toan-6-2-lesson-34 (Toán 6: Đoạn thẳng. Độ dài đoạn thẳng)
+## Mục tiêu
+- Nhận biết đoạn thẳng và hai đầu mút của nó.
+- Đo, so sánh độ dài đoạn thẳng bằng thước.
+- Tính độ dài đoạn thẳng khi biết một điểm nằm giữa hai điểm khác.
+
+## Kiến thức cần nhớ
+Đoạn thẳng AB gồm hai điểm A, B và mọi điểm nằm giữa A, B. Hai điểm A và B gọi là hai đầu mút. Đoạn AB và đoạn BA là một hình, khác với tia AB và tia BA. Đoạn thẳng có giới hạn ở hai đầu, còn đường thẳng kéo dài về hai phía.
+
+Mỗi đoạn thẳng có một độ dài. Nếu A và B phân biệt thì $AB>0$. Độ dài AB cũng là khoảng cách giữa A và B, nên $AB=BA$. Muốn đo đoạn thẳng, đặt thước sao cho vạch 0 trùng với đầu A, mép thước đi qua A, B, rồi đọc vạch tại B. Nếu vạch 0 bị mờ, đặt A tại một vạch khác và lấy số đọc tại B trừ số đọc tại A.
+
+Có thể so sánh hai đoạn thẳng bằng số đo sau khi đổi về cùng đơn vị. Hai đoạn thẳng bằng nhau về độ dài nếu số đo bằng nhau. Nếu M nằm giữa A và B thì $AM+MB=AB$. Từ đó, biết hai trong ba độ dài có thể tìm được độ dài còn lại. Không tự ý dùng công thức cộng đoạn thẳng nếu chưa biết thứ tự các điểm.
+
+**Điểm nằm giữa và cộng nhiều đoạn.** Điểm M nằm giữa hai điểm A và B khi M thuộc đoạn AB và khác A, B. Khi đó $AM+MB=AB$. Ngược lại, nếu ba điểm A, M, B thẳng hàng mà $AM+MB\ne AB$ thì M không nằm giữa A và B. Với nhiều điểm liên tiếp trên một đường thẳng, độ dài cả đoạn bằng tổng các đoạn nhỏ: nếu A, M, N, B nằm theo thứ tự này thì $AB=AM+MN+NB$.
+
+**So sánh và đổi đơn vị.** Hai đoạn thẳng chỉ so sánh được khi đã đổi về cùng đơn vị: $1\text{ m}=10\text{ dm}=100\text{ cm}$, $1\text{ cm}=10\text{ mm}$. Đoạn nào có số đo lớn hơn thì dài hơn. Dụng cụ đo thường dùng: thước thẳng (bút, vở), thước dây (vải, người), thước cuộn (phòng, sân).
+
+## Ví dụ
+**Ví dụ 1.** Đặt đầu A của một đoạn tại vạch 2 cm, đầu B tại vạch 9,5 cm của thước.
+
+Bước 1: Đọc số vạch ở hai đầu. Bước 2: Lấy $9{,}5-2=7{,}5$. Bước 3: AB dài 7,5 cm.
+
+**Ví dụ 2.** M nằm giữa A và B, AB dài 13 cm, AM dài 5 cm.
+
+Bước 1: Viết $AM+MB=AB$. Bước 2: $MB=AB-AM$. Bước 3: $MB=13-5=8$ cm. Kiểm tra $5+8=13$.
+
+**Ví dụ 3.** Bốn điểm A, M, N, B nằm theo thứ tự trên một đường thẳng, $AM=3$ cm, $MN=4$ cm, $NB=2$ cm. Tính AB.
+
+Bước 1: $AB=AM+MN+NB$. Bước 2: $AB=3+4+2=9$ cm.
+
+**Ví dụ 4.** So sánh đoạn dài 2,5 dm và đoạn dài 24 cm.
+
+Bước 1: $2{,}5\text{ dm}=25\text{ cm}$. Bước 2: $25>24$ nên đoạn 2,5 dm dài hơn, hơn 1 cm.
+
+**Ví dụ 5.** Ba điểm A, M, B thẳng hàng, $AM=3$ cm, $MB=4$ cm, $AB=8$ cm. M có nằm giữa A và B không?
+
+Bước 1: $AM+MB=3+4=7$ cm. Bước 2: $7\ne8$ nên M không nằm giữa A và B. Trường hợp này điểm khác nằm giữa, chẳng hạn A hoặc B có thể nằm giữa hai điểm còn lại.
+
+## Dễ nhầm
+- Đo từ vạch khác 0 cần trừ hai số đọc.
+- Đổi đơn vị trước khi so sánh (1 cm = 10 mm).
+- Chỉ cộng độ dài theo công thức khi điểm nằm giữa.
+
+## Tóm tắt
+- Đoạn thẳng gồm hai đầu mút và các điểm nằm giữa.
+- Độ dài đoạn AB bằng độ dài BA.
+- Nếu M nằm giữa A và B thì $AM+MB=AB$.
+
+CÂU HỎI
+1. Đoạn thẳng AB có bao nhiêu đầu mút?
+A. 0
+B. 1
+C. 2
+D. Vô số
+2. Một đoạn bắt đầu tại vạch 3 cm và kết thúc tại vạch 10 cm có độ dài gì?
+A. 7 cm
+B. 13 cm
+C. 10 cm
+D. 3 cm
+3. M nằm giữa A, B; AM = 4 cm, MB = 6 cm. AB dài bao nhiêu?
+A. 2 cm
+B. 24 cm
+C. 6 cm
+D. 10 cm
+4. Đoạn nào có cùng độ dài với 5 cm?
+A. 5 mm
+B. 50 mm
+C. 500 mm
+D. 0,5 mm
+5. A, M, N, B nằm theo thứ tự trên một đường thẳng, $AM=3$ cm, $MN=4$ cm, $NB=2$ cm. AB dài bao nhiêu?
+A. 7 cm
+B. 9 cm
+C. 24 cm
+D. 8 cm
+6. Phát biểu nào đúng?
+A. 2,5 dm nhỏ hơn 24 cm
+B. 2,5 dm bằng 24 cm
+C. 2,5 dm lớn hơn 24 cm
+D. Không thể so sánh hai độ dài này
+
+### toan-6-2-lesson-35 (Toán 6: Trung điểm của đoạn thẳng)
+## Mục tiêu
+- Nhận biết trung điểm của đoạn thẳng qua hai điều kiện.
+- Tìm trung điểm bằng cách đo hoặc gấp đôi.
+- Tính độ dài các đoạn thẳng liên quan đến trung điểm.
+
+## Kiến thức cần nhớ
+Trung điểm M của đoạn thẳng AB là điểm nằm giữa A và B, đồng thời $MA=MB$. Hai điều kiện đều cần thiết: điểm cách đều A và B nhưng nằm ngoài đường thẳng AB không phải trung điểm. Vì M nằm giữa A và B, ta có $MA+MB=AB$. Kết hợp với hai độ dài bằng nhau, suy ra $MA=MB=\frac{AB}{2}$.
+
+Mỗi đoạn thẳng AB có hai đầu mút phân biệt thì có đúng một trung điểm. Muốn vẽ trung điểm, đo AB rồi chia độ dài cho 2; trên đoạn AB, đánh dấu điểm cách A một nửa độ dài vừa đo. Có thể kiểm tra bằng cách đo khoảng cách đến B. Với đoạn thẳng trên giấy, gấp để A và B trùng nhau; vị trí nếp gấp cắt đoạn AB chính là trung điểm.
+
+Trong thực tế, vị trí chính giữa một thanh thẳng hoặc điểm chia một đoạn đường thành hai phần bằng nhau gợi hình ảnh trung điểm. Khi giải bài, nếu đề cho một điểm nằm giữa và hai đoạn bằng nhau, có thể kết luận ngay đó là trung điểm. Nếu đề cho một điểm là trung điểm, dùng cả tính nằm giữa và bằng nhau để tính toán.
+
+**Trung điểm của đoạn thẳng trên thước và trong tính toán.** Nếu đầu mút A ở vạch $x_1$ và B ở vạch $x_2$ trên cùng một thước thì trung điểm M ở vạch $\frac{x_1+x_2}{2}$ (cùng đơn vị). Từ M là trung điểm AB suy ra $AB=2\cdot AM=2\cdot MB$.
+
+**Trung điểm nhiều lần.** Khi M là trung điểm AB và N là trung điểm AM, mỗi lần lấy trung điểm thì độ dài giảm đi một nửa: $AM=\frac{AB}{2}$, $AN=\frac{AM}{2}=\frac{AB}{4}$. Tính các đoạn còn lại bằng phép cộng, trừ như bài đoạn thẳng.
+
+## Ví dụ
+**Ví dụ 1.** M là trung điểm của AB dài 18 cm.
+
+Bước 1: M nằm giữa A và B. Bước 2: $MA=MB$ và $MA+MB=18$. Bước 3: $MA=MB=18:2=9$ cm.
+
+**Ví dụ 2.** Trên đoạn CD dài 14 cm, lấy N cách C 7 cm. N có là trung điểm không?
+
+Bước 1: N thuộc đoạn và khác hai đầu mút nên nằm giữa. Bước 2: $ND=14-7=7$ cm. Bước 3: $CN=ND$ nên N là trung điểm CD.
+
+**Ví dụ 3.** $AB=16$ cm, M là trung điểm AB, N là trung điểm AM. Tính AN và NB.
+
+Bước 1: $AM=16:2=8$ cm. Bước 2: $AN=8:2=4$ cm. Bước 3: N nằm giữa A và B nên $NB=AB-AN=16-4=12$ cm. Kiểm tra: $NB=NM+MB=4+8=12$ cm.
+
+**Ví dụ 4.** Đầu A của đoạn ở vạch 2 cm, đầu B ở vạch 11 cm trên thước. M là trung điểm AB. M ở vạch nào?
+
+Bước 1: $AB=11-2=9$ cm. Bước 2: $AM=9:2=4{,}5$ cm. Bước 3: Vạch của M là $2+4{,}5=6{,}5$ cm. Kiểm tra bằng công thức $\frac{2+11}{2}=6{,}5$.
+
+**Ví dụ 5.** Thanh gỗ dài 1,2 m cần đánh dấu điểm chính giữa. Điểm đó cách mỗi đầu $1{,}2:2=0{,}6$ m.
+
+## Dễ nhầm
+- Chỉ biết MA = MB chưa đủ nếu chưa biết M nằm giữa.
+- Trung điểm là một điểm, không phải độ dài nửa đoạn.
+- Nếu biết độ dài nửa đoạn, nhân 2 để tìm độ dài cả đoạn.
+
+## Tóm tắt
+- Trung điểm nằm giữa và cách đều hai đầu mút.
+- Mỗi đoạn có đúng một trung điểm.
+- Độ dài từ trung điểm đến mỗi đầu mút bằng một nửa độ dài đoạn.
+
+CÂU HỎI
+1. M là trung điểm AB, AB = 16 cm. AM bằng gì?
+A. 8 cm
+B. 16 cm
+C. 4 cm
+D. 32 cm
+2. Điều kiện nào đủ để M là trung điểm AB?
+A. MA = MB nhưng M ở ngoài đường thẳng AB
+B. M nằm giữa A, B nhưng MA khác MB
+C. M nằm giữa A, B và MA = MB
+D. M trùng A
+3. I là trung điểm CD, IC = 5 cm. CD dài bao nhiêu?
+A. 2,5 cm
+B. 10 cm
+C. 5 cm
+D. 15 cm
+4. Đoạn thẳng có hai đầu mút phân biệt có bao nhiêu trung điểm?
+A. 0
+B. 2
+C. Vô số
+D. 1
+5. $AB=16$ cm, M là trung điểm AB, N là trung điểm AM. AN dài bao nhiêu?
+A. 4 cm
+B. 8 cm
+C. 12 cm
+D. 2 cm
+6. Đầu A của đoạn ở vạch 2 cm, đầu B ở vạch 11 cm. Trung điểm M của AB ở vạch nào?
+A. 4,5 cm
+B. 6,5 cm
+C. 13 cm
+D. 9 cm
+
+### toan-6-2-lesson-38 (Toán 6: Dữ liệu và thu thập dữ liệu)
+## Mục tiêu
+- Nhận biết dữ liệu là số và dữ liệu không phải số.
+- Lựa chọn cách thu thập dữ liệu phù hợp với mục đích.
+- Phát hiện một số dữ liệu không hợp lí hoặc không liên quan.
+
+## Kiến thức cần nhớ
+Dữ liệu là thông tin thu được về sự vật, hiện tượng hoặc đối tượng đang tìm hiểu. Dữ liệu có thể là số liệu như số sách đã đọc, số ngày mưa, nhiệt độ; cũng có thể không phải số, như màu sắc, tên môn học hoặc loại thời tiết. Những dữ liệu không phải số đôi khi có thể phân loại hoặc sắp xếp, tùy đặc điểm.
+
+Trước khi thu thập, xác định câu hỏi cần trả lời. Sau đó chọn đối tượng, thông tin cần ghi và cách thu thập. Có thể quan sát trực tiếp, đo đạc, làm thí nghiệm, hỏi người tham gia bằng phiếu khảo sát hoặc tra cứu nguồn đáng tin cậy. Cần thống nhất câu hỏi và đơn vị đo để có dữ liệu có thể so sánh. Nếu hỏi nhiều người, tránh câu hỏi dẫn dắt khiến câu trả lời bị lệch.
+
+Sau khi ghi chép, kiểm tra tính hợp lí. Số học sinh không thể âm, số lần thực hiện phải là số tự nhiên, các tên nhóm phải đúng với lựa chọn được đưa ra. Dữ liệu bất thường có thể do sai khi ghi, nhưng không nên tự sửa hoặc xóa nếu chưa kiểm tra lại. Dữ liệu dùng cho học tập không cần kèm tên, địa chỉ hay thông tin riêng tư nếu không phục vụ mục đích.
+
+**Thu thập và phân loại dữ liệu từ bảng biểu và từ các môn học khác.** Nhiều dữ liệu có sẵn trong sách, bảng số liệu hoặc bài thực hành các môn khác (Địa lí, KHTN, Lịch sử). Ta đọc bảng, lấy đúng thông tin cần cho câu hỏi rồi phân loại.
+- **Tiêu chí phân loại** là quy tắc để xếp dữ liệu vào nhóm, ví dụ "nhiệt độ dưới 22 độ" hay "có xương sống". Tiêu chí phải rõ ràng để mỗi dữ liệu thuộc đúng một nhóm.
+- Sau khi phân loại, đếm số dữ liệu mỗi nhóm; tổng các nhóm phải bằng tổng số dữ liệu ban đầu, nếu không là đã bỏ sót hoặc đếm hai lần.
+- Ghi rõ nguồn dữ liệu (bảng nào, môn nào) và đơn vị.
+
+## Ví dụ
+**Ví dụ 1.** Khảo sát phương tiện đến trường của năm bạn: xe đạp, đi bộ, xe đạp, xe buýt, đi bộ.
+
+Bước 1: Đây là dữ liệu không phải số. Bước 2: Nhóm theo loại phương tiện. Bước 3: Xe đạp 2 bạn, đi bộ 2 bạn, xe buýt 1 bạn; tổng đúng 5.
+
+**Ví dụ 2.** Ghi số cây trồng trong bốn tổ: 8, 12, -3, 10.
+
+Bước 1: Đây là số liệu. Bước 2: -3 không hợp lí vì không thể có âm ba cây. Bước 3: Kiểm tra ghi chép của tổ đó và sửa theo kết quả thật, không đoán.
+
+**Ví dụ 3 (Địa lí, số liệu giả định).** Nhiệt độ trung bình năm của năm địa điểm A, B, C, D, E lần lượt là 16, 23, 27, 24, 20 (đơn vị $^\circ\text{C}$). Phân loại theo tiêu chí: dưới 22 độ là "mát", từ 22 độ trở lên là "ấm".
+
+Bước 1: Xét từng giá trị: 16 mát, 23 ấm, 27 ấm, 24 ấm, 20 mát. Bước 2: Nhóm mát gồm A, E (2 địa điểm); nhóm ấm gồm B, C, D (3 địa điểm). Bước 3: Kiểm tra $2+3=5$.
+
+**Ví dụ 4 (KHTN).** Cho các con vật: gà, ếch, ốc sên, cá, giun, chó. Phân loại theo tiêu chí có xương sống hay không.
+
+Bước 1: Có xương sống: gà, ếch, cá, chó. Bước 2: Không có xương sống: ốc sên, giun. Bước 3: Kiểm tra $4+2=6$.
+
+## Dễ nhầm
+- Không đồng nhất mọi dữ liệu với số liệu.
+- Không tự ý bỏ dữ liệu bất thường mà chưa kiểm tra.
+- Chỉ thu thập thông tin cần cho câu hỏi nghiên cứu.
+
+## Tóm tắt
+- Dữ liệu có thể là số hoặc không phải số.
+- Thu thập bằng quan sát, đo, hỏi hoặc tra cứu.
+- Kiểm tra tính hợp lí và tính đầy đủ trước khi phân tích.
+
+CÂU HỎI
+1. Dữ liệu nào là số liệu?
+A. Tên môn học
+B. Số quyển vở
+C. Màu bút
+D. Tên con vật
+2. Cách phù hợp để biết môn thể thao yêu thích của cả lớp là gì?
+A. Đo nhiệt độ
+B. Đọc đồng hồ
+C. Đo chiều dài bàn
+D. Khảo sát các bạn
+3. Số liệu nào không hợp lí khi đếm học sinh?
+A. -4
+B. 0
+C. 12
+D. 27
+4. Khi gặp dữ liệu đáng ngờ, nên làm gì?
+A. Tự đặt số mới
+B. Luôn bỏ đi
+C. Kiểm tra lại nguồn
+D. Sao chép sang mọi dòng
+5. Nhiệt độ của năm địa điểm là 16, 23, 27, 24, 20 độ. Có bao nhiêu địa điểm có nhiệt độ từ 22 độ trở lên?
+A. 2
+B. 3
+C. 4
+D. 5
+6. Cho các con vật: gà, ếch, ốc sên, cá, giun, chó. Có bao nhiêu con có xương sống?
+A. 2
+B. 3
+C. 5
+D. 4
+
+### toan-6-2-lesson-43 (Toán 6: Xác suất thực nghiệm)
+## Mục tiêu
+- Ghi lại kết quả của những lần lặp lại cùng một thí nghiệm.
+- Tính và giải thích xác suất thực nghiệm của một sự kiện.
+
+## Kiến thức cần nhớ
+Một chiếc cốc úp có thể đứng thẳng hoặc nằm nghiêng sau khi được thả xuống thảm. Muốn biết trong thí nghiệm của lớp cốc đứng thẳng thường xuyên đến mức nào, em cần ghi cả những lần cốc nằm nghiêng.
+
+Trước khi làm, hãy thống nhất điều kiện thử và cách nhận biết sự kiện cần theo dõi. Mỗi lần thử xong, ghi một kết quả. Nếu sự kiện xảy ra $k$ lần trong tổng cộng $N$ lần thử, với $N>0$, thì **xác suất thực nghiệm** của sự kiện ấy là $\frac{k}{N}$.
+
+Vì $0\le k\le N$, kết quả luôn từ 0 đến 1. Nếu không quan sát thấy sự kiện lần nào, kết quả bằng 0. Điều này chưa đủ để kết luận sự kiện không thể xảy ra. Hai nhóm làm cùng một thí nghiệm có thể thu được những tỉ số khác nhau.
+
+**Ghi kết quả bằng bảng kiểm.** Khi thử nhiều lần, kẻ bảng hai cột "kết quả" và "số lần", cứ mỗi lần thử gạch một nét rồi đếm cuối cùng. Tổng số lần ở tất cả các kết quả phải bằng $N$.
+
+**Hai điều cần nhớ.** Nếu các kết quả không thể xảy ra cùng lúc (như mặt sấp hoặc mặt ngửa của một lần tung) thì các xác suất thực nghiệm cộng lại bằng 1. Số lần thử càng nhiều thì tỉ số thường càng ổn định, nhưng không bao giờ cho biết chắc chắn kết quả của lần sau. Có thể viết kết quả dưới dạng phân số, số thập phân hoặc phần trăm.
+
+## Ví dụ
+**Ví dụ 1.** Một nhóm gieo xúc xắc 20 lần. Số lần xuất hiện các mặt từ 1 đến 6 lần lượt là 3, 5, 2, 4, 4, 2. Tính xác suất thực nghiệm của sự kiện ra số chẵn.
+
+- Kiểm tra tổng số lượt bằng $3+5+2+4+4+2=20$.
+- Các mặt chẵn là 2, 4, 6. Cộng số lần xuất hiện của ba mặt ấy được $5+4+2=11$.
+- Tỉ số cần tìm là $\frac{11}{20}=0{,}55$.
+
+**Ví dụ 2.** Mai ném bóng vào rổ, trúng 6 trong 10 lần đầu và 9 trong 20 lần tiếp theo. Tính xác suất thực nghiệm ném trúng trong cả buổi.
+
+- Số lần trúng là $6+9=15$. Tổng số lần ném là $10+20=30$.
+- Kết quả bằng $\frac{15}{30}=\frac12$. Hai đợt có số lần ném khác nhau nên lấy trung bình cộng hai tỉ số sẽ cho kết quả sai.
+
+**Ví dụ 3.** Tung một đồng xu 50 lần, mặt sấp xuất hiện 27 lần. Tính xác suất thực nghiệm của mặt sấp và mặt ngửa.
+
+Bước 1: Mặt sấp: $\frac{27}{50}=0{,}54=54\%$. Bước 2: Mặt ngửa xuất hiện $50-27=23$ lần, tỉ số $\frac{23}{50}=0{,}46$. Bước 3: Kiểm tra $0{,}54+0{,}46=1$.
+
+**Ví dụ 4.** Nhóm A tung 30 lần được 14 lần sấp, nhóm B tung 20 lần được 13 lần sấp. Tính xác suất thực nghiệm sấp khi gộp hai nhóm.
+
+Bước 1: Số lần sấp $14+13=27$. Bước 2: Tổng số lần $30+20=50$. Bước 3: Tỉ số $\frac{27}{50}=0{,}54$.
+
+**Ví dụ 5.** Lấy bóng từ hộp 40 lần (có trả lại), được bóng đỏ 18 lần. Xác suất thực nghiệm lấy được bóng đỏ là $\frac{18}{40}=\frac9{20}$ và lấy bóng không đỏ là $\frac{22}{40}=\frac{11}{20}$.
+
+## Dễ nhầm
+- Mẫu số bao gồm cả những lần sự kiện không xảy ra.
+- Tỉ số quan sát được không cho biết chắc chắn kết quả lần thử tiếp theo.
+
+## Tóm tắt
+- Xác định rõ sự kiện trước khi đếm.
+- Chia số lần xảy ra cho tổng số lần thử.
+- Khi gộp các đợt, cộng riêng hai số đếm rồi mới chia.
+
+CÂU HỎI
+1. Trong 25 lần thử, đèn sáng 10 lần. Xác suất thực nghiệm đèn sáng bằng bao nhiêu?
+A. $\frac{10}{15}$
+B. $\frac25$
+C. $\frac35$
+D. $\frac52$
+2. Trong 18 lần quay, kim chỉ màu xanh 7 lần. Có bao nhiêu lần kim không chỉ màu xanh?
+A. 7
+B. 18
+C. 25
+D. 11
+3. Giá trị nào không thể là xác suất thực nghiệm?
+A. $1{,}2$
+B. $0$
+C. $0{,}8$
+D. $1$
+4. Sau 40 lần thử, xác suất thực nghiệm của sự kiện A là $0{,}35$. A xảy ra bao nhiêu lần?
+A. 12
+B. 13
+C. 14
+D. 26
+5. Tung đồng xu 50 lần, mặt sấp xuất hiện 27 lần. Xác suất thực nghiệm của mặt sấp là bao nhiêu?
+A. $\frac{27}{23}$
+B. $\frac{23}{50}$
+C. $\frac{27}{50}$
+D. $\frac{50}{27}$
+6. Lấy bóng 40 lần, bóng đỏ 18 lần. Xác suất thực nghiệm lấy được bóng không đỏ là bao nhiêu?
+A. $\frac9{20}$
+B. $\frac{11}{20}$
+C. $\frac{18}{22}$
+D. $\frac{22}{18}$
+
+### toan-6-2-item-033 (Toán 6: Kế hoạch chi tiêu cá nhân và gia đình)
+## Mục tiêu
+- Lập bảng chi tiêu, tính tổng và tỉ lệ phần trăm từng khoản.
+- Điều chỉnh dự kiến chi tiêu cho phù hợp với số tiền có thể sử dụng.
+
+## Kiến thức cần nhớ
+Giả sử em đã ghi lại mọi khoản chi trong tuần nhưng cuối tuần vẫn chưa biết vì sao mình thiếu tiền mua bút. Hãy nhóm các khoản cùng mục đích. Khi đó em có thể nhìn ngay ra phần nào đã dùng nhiều hơn dự kiến.
+
+**Bước 1.** Chọn một khoảng thời gian như một tuần hoặc một tháng. Dùng số liệu giả định để thực hành. Kẻ bảng với các cột tên khoản, số tiền dự kiến, số tiền thực chi và chênh lệch. Ghi rõ đơn vị tiền ở đầu bảng.
+
+**Bước 2.** Cộng các khoản thực chi. Nếu tổng chi dương, chia số tiền từng khoản cho tổng chi rồi nhân với $100\%$ để tìm tỉ lệ. Tổng các tỉ lệ trước khi làm tròn bằng $100\%$.
+
+**Bước 3.** So sánh số tiền thực chi với dự kiến. Khi lấy thực chi trừ dự kiến, kết quả dương cho biết khoản đó vượt kế hoạch. Khi lập kế hoạch mới, dành tiền cho nhu cầu thiết yếu trước, rồi cân nhắc các khoản có thể thay đổi và phần để dành.
+
+**Gửi tiết kiệm và vay vốn (số liệu giả định).**
+- Khi gửi tiết kiệm, số tiền gửi gọi là tiền gốc. Ngân hàng trả thêm tiền lãi theo lãi suất (tính theo phần trăm mỗi năm). Lãi trong một năm $=$ gốc $\cdot$ lãi suất. Với một số tháng, nhân thêm $\frac{\text{số tháng}}{12}$. Ở lớp 6 ta tính lãi đơn: lãi không được cộng vào gốc để tính tiếp.
+- Khi vay vốn, số tiền vay là gốc, tiền lãi phải trả được tính tương tự. Số tiền phải trả $=$ gốc $+$ lãi. Dư nợ là số tiền gốc còn phải trả; mỗi lần trả bớt gốc thì dư nợ giảm đi.
+- Lỗ lãi trong buôn bán: lãi $=$ tiền bán $-$ tiền vốn nếu kết quả dương, lỗ nếu kết quả âm.
+
+**Tiền thừa, hoá đơn, sổ thu chi.**
+- Tiền thừa $=$ tiền đưa $-$ tổng tiền hàng. Tính tổng bằng cách nhân số lượng với đơn giá của từng món (thành tiền), rồi cộng lại; kiểm tra tiền thừa trước khi rời quầy.
+- Hoá đơn thường có các cột: tên hàng, số lượng, đơn giá, thành tiền, tổng cộng. Nên giữ hoá đơn để đối chiếu, đổi trả hoặc ghi vào sổ chi tiêu.
+- Mẫu sổ thu chi: ngày | nội dung | thu | chi | còn lại. Số còn lại mới $=$ số còn lại cũ $+$ thu $-$ chi.
+
+## Ví dụ
+**Ví dụ 1.** Trong tuần, Hà chi 45 nghìn đồng đi lại, 30 nghìn đồng mua đồ dùng học tập và 15 nghìn đồng mua đồ trang trí. Đi lại chiếm bao nhiêu phần trăm tổng chi?
+
+- Tổng chi là $45+30+15=90$ nghìn đồng.
+- Tỉ lệ cho đi lại là $\frac{45}{90}\cdot100\%=50\%$. Dù đầu tuần Hà có 120 nghìn đồng, mẫu số ở đây vẫn là 90.
+
+**Ví dụ 2.** Một gia đình giả định có 9 triệu đồng cho tháng này. Các khoản dự kiến gồm 4 triệu tiền ăn, 3 triệu tiền ở, 1 triệu đi lại và 0,8 triệu vui chơi. Gia đình muốn để dành 0,5 triệu đồng.
+
+- Mức có thể chi là $9-0{,}5=8{,}5$ triệu đồng. Tổng dự kiến là $8{,}8$ triệu đồng.
+- Cần giảm $0{,}3$ triệu đồng. Nếu điều chỉnh tiền vui chơi còn 0,5 triệu đồng thì tổng chi vừa đủ 8,5 triệu đồng.
+
+**Ví dụ 3.** Bà gửi tiết kiệm 10 triệu đồng, lãi suất 6% một năm. Tính lãi sau 1 năm và sau 6 tháng.
+
+Bước 1: Lãi 1 năm $=10\,000\,000\cdot6\%=600\,000$ đồng. Bước 2: Lãi 6 tháng $=600\,000\cdot\frac6{12}=300\,000$ đồng. Bước 3: Sau 1 năm có $10\,600\,000$ đồng.
+
+**Ví dụ 4.** Bác An vay 20 triệu đồng, lãi suất 12% một năm, vay 1 năm. Giữa kì bác trả bớt 5 triệu đồng tiền gốc.
+
+Bước 1: Lãi 1 năm $=20\,000\,000\cdot12\%=2\,400\,000$ đồng. Bước 2: Số tiền cả gốc và lãi (nếu trả hết) $=22\,400\,000$ đồng. Bước 3: Sau khi trả 5 triệu gốc, dư nợ gốc là $20-5=15$ triệu đồng.
+
+**Ví dụ 5.** Mua 3 quyển vở, mỗi quyển 12 000 đồng, và 1 chiếc bút giá 8 000 đồng. Đưa 50 000 đồng. Tiền thừa?
+
+Bước 1: Tiền vở $3\cdot12\,000=36\,000$. Bước 2: Tổng tiền $36\,000+8\,000=44\,000$. Bước 3: Tiền thừa $50\,000-44\,000=6\,000$ đồng.
+
+**Ví dụ 6.** Sổ thu chi: đầu tuần còn 100 nghìn đồng; thu 50 nghìn đồng (tiền thưởng); chi 30 nghìn đồng (vở); chi 25 nghìn đồng (đi lại). Còn lại $100+50-30-25=95$ nghìn đồng.
+
+## Dễ nhầm
+- Đổi về cùng đơn vị trước khi cộng.
+- Một hóa đơn đã tính vào tiền ăn thì không cộng lần nữa vào mục mua sắm.
+
+## Tóm tắt
+- Ghi khoản chi theo nhóm và theo thời gian.
+- Xác định đúng tổng dùng làm mẫu số.
+- Kiểm tra cả tiền chi và phần để dành.
+
+CÂU HỎI
+1. Chi 20 nghìn trong tổng chi 80 nghìn đồng thì tỉ lệ bằng bao nhiêu?
+A. $20\%$
+B. $25\%$
+C. $40\%$
+D. $80\%$
+2. Có 150 nghìn đồng và muốn để dành 35 nghìn đồng thì được chi tối đa bao nhiêu nghìn đồng?
+A. 35
+B. 105
+C. 115
+D. 185
+3. Dự kiến chi 60 nghìn nhưng thực chi 72 nghìn đồng. Khoản này thế nào?
+A. Vượt 12 nghìn đồng
+B. Thiếu 12 nghìn đồng so với dự kiến
+C. Vừa đủ dự kiến
+D. Vượt 72 nghìn đồng
+4. Ba nhóm chi chiếm lần lượt $40\%$, $35\%$ và phần còn lại. Nhóm cuối chiếm bao nhiêu?
+A. $5\%$
+B. $65\%$
+C. $75\%$
+D. $25\%$
+5. Gửi tiết kiệm 20 triệu đồng, lãi suất 5% một năm. Lãi sau 1 năm là bao nhiêu?
+A. 100 000 đồng
+B. 1 000 000 đồng
+C. 5 000 000 đồng
+D. 10 000 000 đồng
+6. Mua 2 hộp bút, mỗi hộp 35 000 đồng, và 1 chiếc thước giá 12 000 đồng. Đưa 100 000 đồng. Tiền thừa là bao nhiêu?
+A. 18 000 đồng
+B. 28 000 đồng
+C. 8 000 đồng
+D. 82 000 đồng
+
 ### toan-6-2-item-034 (Toán 6: Hoạt động thể thao nào được yêu thích nhất trong hè?)
 ## Mục tiêu
 - Soạn câu hỏi khảo sát có thể tổng hợp được thành bảng.

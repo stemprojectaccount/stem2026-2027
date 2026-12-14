@@ -1,6 +1,7 @@
 ---
 id: sudia-7-2-lich-su-lesson-18
 title: Vương quốc Chăm-pa và vùng đất Nam Bộ từ đầu thế kỉ X đến đầu thế kỉ XVI
+checked: yes
 nguon: gemini
 timanh: Champa kingdom map; Nam Bo ancient land
 images:
@@ -20,7 +21,7 @@ videos:
 Em hãy tưởng tượng mình là một thương nhân đi thuyền dọc bờ biển miền Trung và miền Nam nước ta cách đây khoảng 500 năm, ghé thăm các cảng thị và vùng đất ven sông để hiểu về cuộc sống nơi đây.
 
 **1. Vương quốc Chăm-pa (từ đầu thế kỉ X đến đầu thế kỉ XVI)**
-- Chính trị: sau khi giành lại độc lập từ tay nhà Đường, Chăm-pa tiếp tục phát triển. Kinh đô dần chuyển về vùng đồng bằng ven biển phía nam (khu vực Quảng Nam, Bình Định cũ). Các vua Chăm-pa củng cố bộ máy nhà nước, mở rộng lãnh thổ về phía nam.
+- Chính trị: từ năm 988, Chăm-pa bước vào thời kì Vi-giay-a với kinh đô Vi-giay-a (Chà Bàn, vùng Bình Định cũ, nay thuộc tỉnh Gia Lai). Các vua củng cố chính quyền. Từ năm 1220 đến năm 1353 là giai đoạn phát triển nhất của vương triều Vi-giay-a.
 - Kinh tế: nông nghiệp trồng lúa nước, kết hợp khai thác lâm sản và đánh cá. Thủ công nghiệp nổi bật với gốm, dệt, chế tác vàng bạc. Ngoại thương phát triển mạnh qua các cảng thị ven biển, buôn bán với Trung Quốc, Ấn Độ và các nước Đông Nam Á.
 - Văn hoá: chịu ảnh hưởng sâu sắc của văn hoá Ấn Độ (chữ Phạn, Hin-đu giáo, Phật giáo). Xây dựng nhiều đền tháp bằng gạch, tiêu biểu là khu tháp ở Mỹ Sơn (Quảng Nam cũ, nay thuộc Đà Nẵng). Đời sống tín ngưỡng, lễ hội phong phú.
 

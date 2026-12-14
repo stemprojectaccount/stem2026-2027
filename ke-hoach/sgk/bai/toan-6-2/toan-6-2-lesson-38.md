@@ -23,6 +23,11 @@ Trước khi thu thập, xác định câu hỏi cần trả lời. Sau đó ch�
 
 Sau khi ghi chép, kiểm tra tính hợp lí. Số học sinh không thể âm, số lần thực hiện phải là số tự nhiên, các tên nhóm phải đúng với lựa chọn được đưa ra. Dữ liệu bất thường có thể do sai khi ghi, nhưng không nên tự sửa hoặc xóa nếu chưa kiểm tra lại. Dữ liệu dùng cho học tập không cần kèm tên, địa chỉ hay thông tin riêng tư nếu không phục vụ mục đích.
 
+**Thu thập và phân loại dữ liệu từ bảng biểu và từ các môn học khác.** Nhiều dữ liệu có sẵn trong sách, bảng số liệu hoặc bài thực hành các môn khác (Địa lí, KHTN, Lịch sử). Ta đọc bảng, lấy đúng thông tin cần cho câu hỏi rồi phân loại.
+- **Tiêu chí phân loại** là quy tắc để xếp dữ liệu vào nhóm, ví dụ "nhiệt độ dưới 22 độ" hay "có xương sống". Tiêu chí phải rõ ràng để mỗi dữ liệu thuộc đúng một nhóm.
+- Sau khi phân loại, đếm số dữ liệu mỗi nhóm; tổng các nhóm phải bằng tổng số dữ liệu ban đầu, nếu không là đã bỏ sót hoặc đếm hai lần.
+- Ghi rõ nguồn dữ liệu (bảng nào, môn nào) và đơn vị.
+
 ## Ví dụ
 **Ví dụ 1.** Khảo sát phương tiện đến trường của năm bạn: xe đạp, đi bộ, xe đạp, xe buýt, đi bộ.
 
@@ -31,6 +36,14 @@ Bước 1: Đây là dữ liệu không phải số. Bước 2: Nhóm theo loạ
 **Ví dụ 2.** Ghi số cây trồng trong bốn tổ: 8, 12, -3, 10.
 
 Bước 1: Đây là số liệu. Bước 2: -3 không hợp lí vì không thể có âm ba cây. Bước 3: Kiểm tra ghi chép của tổ đó và sửa theo kết quả thật, không đoán.
+
+**Ví dụ 3 (Địa lí, số liệu giả định).** Nhiệt độ trung bình năm của năm địa điểm A, B, C, D, E lần lượt là 16, 23, 27, 24, 20 (đơn vị $^\circ\text{C}$). Phân loại theo tiêu chí: dưới 22 độ là "mát", từ 22 độ trở lên là "ấm".
+
+Bước 1: Xét từng giá trị: 16 mát, 23 ấm, 27 ấm, 24 ấm, 20 mát. Bước 2: Nhóm mát gồm A, E (2 địa điểm); nhóm ấm gồm B, C, D (3 địa điểm). Bước 3: Kiểm tra $2+3=5$.
+
+**Ví dụ 4 (KHTN).** Cho các con vật: gà, ếch, ốc sên, cá, giun, chó. Phân loại theo tiêu chí có xương sống hay không.
+
+Bước 1: Có xương sống: gà, ếch, cá, chó. Bước 2: Không có xương sống: ốc sên, giun. Bước 3: Kiểm tra $4+2=6$.
 
 ## Dễ nhầm
 - Không đồng nhất mọi dữ liệu với số liệu.
@@ -74,3 +87,19 @@ C. Kiểm tra lại nguồn
 D. Sao chép sang mọi dòng
 Đáp án: C
 Giải thích: Cần xác minh trước khi quyết định xử lí dữ liệu.
+
+5. Nhiệt độ của năm địa điểm là 16, 23, 27, 24, 20 độ. Có bao nhiêu địa điểm có nhiệt độ từ 22 độ trở lên?
+A. 2
+B. 3
+C. 4
+D. 5
+Đáp án: B
+Giải thích: Các giá trị 23, 27, 24 thoả mãn, còn 16 và 20 không.
+
+6. Cho các con vật: gà, ếch, ốc sên, cá, giun, chó. Có bao nhiêu con có xương sống?
+A. 2
+B. 3
+C. 5
+D. 4
+Đáp án: D
+Giải thích: Gà, ếch, cá, chó có xương sống; ốc sên và giun không có.

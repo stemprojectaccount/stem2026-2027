@@ -1,6 +1,7 @@
 ---
 id: sudia-7-2-dia-li-lesson-17
 title: Đặc điểm dân cư, xã hội Trung và Nam Mỹ, khai thác, sử dụng và bảo vệ rừng A-ma-dôn
+checked: yes
 nguon: gemini
 timanh: South America population; Amazon rainforest aerial
 images:
@@ -34,7 +35,7 @@ Em hãy tưởng tượng mình đang bay qua những khu rừng rậm khổng l
 - Tôn giáo: phần đông theo Công giáo, có pha lẫn tín ngưỡng bản địa.
 - Âm nhạc, vũ điệu: sam-ba (Bra-xin), tan-gô (Ác-hen-ti-na, U-ru-goay), sal-sa (vùng Ca-ri-bê).
 - Lễ hội: lễ hội hoá trang ở Ri-ô đê Gia-nê-rô (Bra-xin); Ngày của người chết ở Mê-hi-cô.
-- Bóng đá: môn thể thao số một; Bra-xin 5 lần vô địch World Cup, Ác-hen-ti-na 3 lần.
+- Bóng đá: môn thể thao số một; Bra-xin và Ác-hen-ti-na đều nhiều lần vô địch thế giới.
 - Sự hoà trộn: văn hoá thổ dân In-đi-an, người châu Âu và người gốc Phi hoà vào nhau tạo nên bản sắc riêng.
 
 **Rừng A-ma-dôn: vì sao mất rừng?**

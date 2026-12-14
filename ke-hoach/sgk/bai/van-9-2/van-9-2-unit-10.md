@@ -16,9 +16,23 @@ videos:
 ## Kiến thức cần nhớ
 Em hãy nhớ rằng sách và văn học giống như người bạn đồng hành giúp nuôi dưỡng cảm xúc và bồi đắp nhân cách mỗi ngày. Tri thức ngữ văn trong bài này nhấn mạnh văn học là lịch sử của tâm hồn con người. Qua các tác phẩm, em sẽ hiểu thêm về cuộc sống, quá khứ, hiện tại và những giá trị nhân văn cao đẹp. Đọc sách không chỉ để tiếp thu kiến thức mà còn để hoàn thiện bản thân, biết đồng cảm và sẻ chia với mọi người xung quanh. Khi đọc một tác phẩm, em cần chú ý đến bối cảnh lịch sử, tình cảm của tác giả gửi gắm qua từng trang viết, từ đó rút ra bài học cho chính mình. Văn học phản ánh hiện thực nhưng đồng thời cũng nâng đỡ ước mơ và khát vọng sống của con người qua các thế hệ.
 
+**Sơ lược các giai đoạn văn học Việt Nam.**
+1. *Văn học dân gian*: có từ xa xưa, truyền miệng, của tập thể. Gồm truyền thuyết, cổ tích, ca dao, tục ngữ, truyện cười…
+2. *Văn học trung đại* (từ thế kỉ X đến hết thế kỉ XIX): viết bằng chữ Hán và chữ Nôm; chịu ảnh hưởng tư tưởng Nho, Phật, Đạo; nhiều thể loại như chiếu, hịch, cáo, thơ Đường luật, truyện thơ Nôm. Nội dung nổi bật: lòng yêu nước, tinh thần nhân đạo. Tác giả tiêu biểu: Nguyễn Trãi, Nguyễn Du, Hồ Xuân Hương, Nguyễn Đình Chiểu.
+3. *Văn học hiện đại* (từ đầu thế kỉ XX đến nay): viết chủ yếu bằng chữ Quốc ngữ; tiếp xúc nhiều với văn học thế giới; có thơ mới, truyện ngắn, tiểu thuyết, kịch. Thường chia: từ đầu thế kỉ XX đến Cách mạng tháng Tám 1945; từ 1945 đến 1975; từ sau 1975 đến nay.
+
+**Vận dụng vào đọc hiểu.** Khi gặp một tác phẩm: (1) xác định thuộc giai đoạn nào; (2) đoán đặc điểm chữ viết, thể loại, đề tài; (3) tra từ cổ, điển cố nếu là văn học trung đại; (4) đặt vào hoàn cảnh xã hội của giai đoạn để hiểu nhân vật, tư tưởng.
+
 ## Ví dụ
 **Ví dụ 1.** Em hiểu thế nào về nhận định văn học là lịch sử tâm hồn con người?
 Bước 1. Xác định văn học không chỉ ghi lại sự kiện lịch sử mà còn lưu giữ cảm xúc, suy nghĩ và khát vọng của con người qua các thời kỳ.
+
+**Ví dụ 2.** Vận dụng giai đoạn để đọc *Truyện Kiều* của Nguyễn Du.
+Bước 1. Giai đoạn: văn học trung đại.
+Bước 2. Dự đoán đặc điểm: viết bằng chữ Nôm, thể lục bát, có nhiều điển cố và từ Hán Việt.
+Bước 3. Hiểu nội dung: gắn với xã hội phong kiến; thấy rõ tinh thần nhân đạo khi nói về thân phận người phụ nữ.
+
+**Ví dụ 3.** Truyện ngắn *Lão Hạc* của Nam Cao thuộc văn học hiện đại, giai đoạn trước Cách mạng tháng Tám 1945: viết bằng chữ Quốc ngữ, nói về người nông dân nghèo trong xã hội cũ.
 
 ## Dễ nhầm
 - Nhầm lẫn giữa việc đọc sách giải trí thông thường với việc đọc văn học để nuôi dưỡng chiều sâu tâm hồn và nhận thức giá trị sống.
@@ -59,3 +73,19 @@ C. Làm giảm thời gian nghỉ ngơi và vui chơi ngoài trời của học 
 D. Buộc học sinh phải đọc những cuốn sách khô khan không phù hợp với lứa tuổi.
 Đáp án: B
 Giải thích: Phát triển văn hóa đọc giúp học sinh hình thành thói quen đọc sách và học tập suốt đời.
+
+5. Văn học trung đại Việt Nam được viết chủ yếu bằng loại chữ nào?
+A. Chữ Hán và chữ Nôm
+B. Chỉ chữ Quốc ngữ
+C. Chỉ chữ Latinh
+D. Chỉ chữ cái tiếng Anh
+Đáp án: A
+Giải thích: Văn học trung đại dùng chữ Hán và chữ Nôm; chữ Quốc ngữ chỉ phổ biến ở văn học hiện đại.
+
+6. Tác phẩm nào thuộc văn học hiện đại Việt Nam?
+A. Hịch tướng sĩ
+B. Chinh phụ ngâm
+C. Truyện Kiều
+D. Lão Hạc
+Đáp án: D
+Giải thích: Lão Hạc của Nam Cao ra đời trước Cách mạng tháng Tám 1945, thuộc văn học hiện đại; ba tác phẩm còn lại thuộc văn học trung đại.

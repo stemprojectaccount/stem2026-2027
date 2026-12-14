@@ -188,52 +188,23 @@ sudia-6-2-lich-su-lesson-17 | Cuộc đấu tranh bảo tồn và phát triển 
 sudia-6-2-lich-su-lesson-18 | Bước ngoặt lịch sử đầu thế kỉ X | MONG 4 câu hỏi
 sudia-6-2-lich-su-lesson-19 | Vương quốc Chăm-pa từ thế kỉ II đến thế kỉ X | MONG 4 câu hỏi
 sudia-6-2-lich-su-lesson-20 | Vương quốc Phù Nam | MONG 4 câu hỏi
-sudia-7-1-dia-li-lesson-2 | Đặc điểm dân cư, xã hội châu Âu | MONG 1570 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-sudia-7-1-dia-li-lesson-3 | Khai thác, sử dụng và bảo vệ thiên nhiên ở châu Âu | MONG 1264 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-sudia-7-1-dia-li-lesson-4 | Liên minh châu Âu | MONG 1411 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-sudia-7-1-dia-li-lesson-5 | Vị trí địa lí, đặc điểm tự nhiên châu Á | MONG 1696 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-sudia-7-1-dia-li-lesson-6 | Đặc điểm dân cư, xã hội châu Á | MONG 1444 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-sudia-7-1-dia-li-lesson-7 | Bản đồ chính trị châu Á, các khu vực của châu Á | MONG 1300 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-sudia-7-1-dia-li-lesson-8 | Thực hành: Tìm hiểu về các nền kinh tế lớn và kinh tế mới nổi của châu Á | MONG 4 câu hỏi; MONG mọi đáp án cùng một chữ
-sudia-7-1-dia-li-lesson-9 | Vị trí địa lí, đặc điểm tự nhiên châu Phi | MONG 1404 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 sudia-7-1-lich-su-lesson-1 | Quá trình hình thành và phát triển của chế độ phong kiến ở Tây Âu | MONG 4 câu hỏi
-sudia-7-1-lich-su-lesson-2 | Các cuộc phát kiến địa lí và sự hình thành quan hệ sản xuất tư bản chủ nghĩa ở Tây Âu | MONG 4 câu hỏi
 sudia-7-1-lich-su-lesson-3 | Phong trào Văn hoá Phục hưng và Cải cách tôn giáo | MONG 4 câu hỏi
 sudia-7-1-lich-su-lesson-4 | Trung Quốc từ thế kỉ III TCN đến giữa thế kỉ XIX | MONG 4 câu hỏi
-sudia-7-1-lich-su-lesson-5 | Ấn Độ từ thế kỉ IV đến giữa thế kỉ XIX | MONG 4 câu hỏi
 sudia-7-1-lich-su-lesson-6 | Các vương quốc phong kiến Đông Nam Á từ nửa sau thế kỉ X đến nửa đầu thế kỉ XVI | MONG 4 câu hỏi
 sudia-7-1-lich-su-lesson-7 | Vương quốc Lào | MONG 4 câu hỏi
 sudia-7-1-lich-su-lesson-8 | Vương quốc Cam-pu-chia | MONG 4 câu hỏi
-sudia-7-1-lich-su-lesson-9 | Đất nước buổi đầu độc lập (939 – 967) | MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-sudia-7-2-dia-li-lesson-10 | Đặc điểm dân cư, xã hội châu Phi | MONG 1550 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-sudia-7-2-dia-li-lesson-11 | Phương thức con người khai thác, sử dụng và bảo vệ thiên nhiên ở châu Phi | MONG 1372 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-sudia-7-2-dia-li-lesson-12 | Thực hành: Tìm hiểu khái quát Cộng hoà Nam Phi | MONG 1367 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-sudia-7-2-dia-li-lesson-13 | Vị trí địa lí, phạm vi châu Mỹ. Sự phát kiến ra châu Mỹ | MONG 1363 kí tự; MONG 4 câu hỏi
-sudia-7-2-dia-li-lesson-14 | Đặc điểm tự nhiên Bắc Mỹ | MONG 1346 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-sudia-7-2-dia-li-lesson-15 | Đặc điểm dân cư, xã hội, phương thức khai thác tự nhiên bền vững ở Bắc Mỹ | MONG 1687 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-sudia-7-2-dia-li-lesson-16 | Đặc điểm tự nhiên Trung và Nam Mỹ | MONG 1642 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-sudia-7-2-dia-li-lesson-17 | Đặc điểm dân cư, xã hội Trung và Nam Mỹ, khai thác, sử dụng và bảo vệ rừng A-ma-dôn | MONG 1553 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-sudia-7-2-dia-li-lesson-18 | Châu Đại Dương | MONG 1392 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-sudia-7-2-dia-li-lesson-19 | Châu Nam Cực | MONG 1324 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 sudia-7-2-lich-su-lesson-10 | Đại Cồ Việt thời Đinh và Tiền Lê (968 – 1009) | MONG 4 câu hỏi
 sudia-7-2-lich-su-lesson-11 | Nhà Lý xây dựng và phát triển đất nước (1009 – 1225) | MONG 4 câu hỏi
 sudia-7-2-lich-su-lesson-12 | Cuộc kháng chiến chống quân xâm lược Tống (1075 – 1077) | MONG 4 câu hỏi
-sudia-7-2-lich-su-lesson-13 | Đại Việt thời Trần (1226 – 1400) | MONG 4 câu hỏi
-sudia-7-2-lich-su-lesson-14 | Ba lần kháng chiến chống quân xâm lược Mông – Nguyên | MONG 4 câu hỏi
 sudia-7-2-lich-su-lesson-15 | Nước Đại Ngu thời Hồ (1400 – 1407) | MONG 4 câu hỏi
 sudia-7-2-lich-su-lesson-16 | Khởi nghĩa Lam Sơn (1418 – 1427) | MONG 4 câu hỏi
 sudia-7-2-lich-su-lesson-17 | Đại Việt thời Lê sơ (1428 – 1527) | MONG 4 câu hỏi
-sudia-7-2-lich-su-lesson-18 | Vương quốc Chăm-pa và vùng đất Nam Bộ từ đầu thế kỉ X đến đầu thế kỉ XVI | MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-sudia-7-2-lien-mon-topic-1 | Các cuộc đại phát kiến địa lí | MONG 1533 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-sudia-7-2-lien-mon-topic-2 | Đô thị: Lịch sử và hiện tại | MONG 1422 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 sudia-8-1-dia-li-lesson-1 | Vị trí địa lí và phạm vi lãnh thổ Việt Nam | MONG 4 câu hỏi
-sudia-8-1-dia-li-lesson-2 | Địa hình Việt Nam | MONG 4 câu hỏi
 sudia-8-1-dia-li-lesson-3 | Khoáng sản Việt Nam | MONG 4 câu hỏi
 sudia-8-1-dia-li-lesson-4 | Khí hậu Việt Nam | MONG 4 câu hỏi
 sudia-8-1-dia-li-lesson-5 | Thực hành: Đọc biểu đồ khí hậu | MONG 4 câu hỏi
-sudia-8-1-dia-li-lesson-6 | Thuỷ văn Việt Nam | MONG 4 câu hỏi
 sudia-8-1-dia-li-lesson-7 | Vai trò của tài nguyên khí hậu và tài nguyên nước đối với sự phát triển kinh tế – xã hội của nước ta | MONG 4 câu hỏi
-sudia-8-1-lich-su-lesson-1 | Cách mạng tư sản Anh và Chiến tranh giành độc lập của 13 thuộc địa Anh ở Bắc Mỹ | MONG 4 câu hỏi
 sudia-8-1-lich-su-lesson-2 | Cách mạng tư sản Pháp cuối thế kỉ XVIII | MONG 4 câu hỏi
 sudia-8-1-lich-su-lesson-3 | Cách mạng công nghiệp (nửa sau thế kỉ XVIII – giữa thế kỉ XIX) | MONG 4 câu hỏi
 sudia-8-1-lich-su-lesson-4 | Đông Nam Á từ nửa sau thế kỉ XVI đến giữa thế kỉ XIX | MONG 4 câu hỏi
@@ -242,20 +213,12 @@ sudia-8-1-lich-su-lesson-6 | Công cuộc khai phá vùng đất phía Nam từ 
 sudia-8-1-lich-su-lesson-7 | Khởi nghĩa nông dân ở Đàng Ngoài thế kỉ XVIII | MONG 4 câu hỏi
 sudia-8-1-lich-su-lesson-8 | Phong trào Tây Sơn | MONG 4 câu hỏi
 sudia-8-1-lich-su-lesson-9 | Tình hình kinh tế, văn hoá, tôn giáo trong các thế kỉ XVI – XVIII | MONG 4 câu hỏi
-sudia-8-2-dia-li-lesson-8 | Tác động của biến đổi khí hậu đối với tự nhiên Việt Nam | MONG 1690 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
-sudia-8-2-dia-li-lesson-9 | Thổ nhưỡng Việt Nam | MONG 4 câu hỏi
-sudia-8-2-dia-li-lesson-11 | Phạm vi Biển Đông. Vùng biển đảo và đặc điểm tự nhiên vùng biển đảo Việt Nam | MONG 1666 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 sudia-8-2-lich-su-lesson-10 | Sự hình thành chủ nghĩa đế quốc ở các nước Âu – Mỹ (cuối thế kỉ XIX – đầu thế kỉ XX) | MONG 4 câu hỏi
-sudia-8-2-lich-su-lesson-11 | Phong trào công nhân từ cuối thế kỉ XVIII đến đầu thế kỉ XX và sự ra đời của chủ nghĩa xã hội khoa học | MONG 4 câu hỏi
 sudia-8-2-lich-su-lesson-12 | Chiến tranh thế giới thứ nhất (1914 – 1918) và Cách mạng tháng Mười Nga năm 1917 | MONG 4 câu hỏi
 sudia-8-2-lich-su-lesson-13 | Sự phát triển của khoa học, kĩ thuật, văn học, nghệ thuật trong các thế kỉ XVIII – XIX | MONG 4 câu hỏi
-sudia-8-2-lich-su-lesson-14 | Trung Quốc và Nhật Bản từ nửa sau thế kỉ XIX đến đầu thế kỉ XX | MONG 4 câu hỏi
-sudia-8-2-lich-su-lesson-15 | Ấn Độ và Đông Nam Á từ nửa sau thế kỉ XIX đến đầu thế kỉ XX | MONG 4 câu hỏi
 sudia-8-2-lich-su-lesson-16 | Việt Nam dưới thời Nguyễn (nửa đầu thế kỉ XIX) | MONG 4 câu hỏi
-sudia-8-2-lich-su-lesson-17 | Cuộc kháng chiến chống thực dân Pháp xâm lược từ năm 1858 đến năm 1884 | MONG 4 câu hỏi
 sudia-8-2-lich-su-lesson-18 | Phong trào chống Pháp trong những năm 1885 – 1896 | MONG 4 câu hỏi
 sudia-8-2-lich-su-lesson-19 | Phong trào yêu nước chống Pháp ở Việt Nam từ đầu thế kỉ XX đến năm 1917 | MONG 4 câu hỏi
-sudia-8-2-lien-mon-topic-1 | Văn minh châu thổ sông Hồng và sông Cửu Long | MONG 1725 kí tự; MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 sudia-8-2-lien-mon-topic-2 | Bảo vệ chủ quyền, các quyền và lợi ích hợp pháp của Việt Nam ở Biển Đông | MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi
 sudia-9-1-dia-li-lesson-3 | Lao động và việc làm | MONG 4 câu hỏi
 sudia-9-1-dia-li-lesson-7 | Thực hành: Viết báo cáo về một mô hình sản xuất nông nghiệp có hiệu quả | MONG dưới 2 ví dụ đánh số; MONG 4 câu hỏi

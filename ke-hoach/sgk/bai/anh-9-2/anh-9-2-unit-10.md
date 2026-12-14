@@ -37,6 +37,43 @@ Hôm nay em sẽ học cách nói về các vấn đề môi trường và bảo
 - Ngữ pháp: Ôn tập và mở rộng về câu điều kiện loại một diễn tả sự việc có thể xảy ra và loại hai diễn tả sự việc không có thực ở hiện tại.
 - Phát âm: Luyện tập trọng âm của từ có ba âm tiết.
 
+**Từ vựng chủ đề mở rộng**
+- **biodiversity** /ˌbaɪəʊdaɪˈvɜːsəti/ (n): đa dạng sinh học
+- **sustainable** /səˈsteɪnəbl/ (adj): bền vững
+- **ozone layer** /ˈəʊzəʊn ˈleɪə/ (n): tầng ô-dôn
+- **extinct** /ɪkˈstɪŋkt/ (adj): tuyệt chủng
+- **drought** /draʊt/ (n): hạn hán
+- **flood** /flʌd/ (n): lũ lụt
+- **ecosystem** /ˈiːkəʊsɪstəm/ (n): hệ sinh thái
+- **fossil fuel** /ˈfɒsl ˈfjuːəl/ (n): nhiên liệu hóa thạch
+- **renewable** /rɪˈnjuːəbl/ (adj): tái tạo được
+- **emission** /ɪˈmɪʃn/ (n): khí thải
+
+**Ngữ pháp: wish + quá khứ đơn (điều ước ở hiện tại)**
+- Công thức: S + wish + S + V2 (be dùng were cho mọi ngôi). Diễn tả mong ước trái với thực tế hiện tại.
+- Đúng: I wish people used less plastic. I wish I were a scientist. I wish there weren't so much pollution.
+- Sai: I wish people will use less plastic. / I wish I was a scientist (trang trọng nên dùng were).
+- Đối chiếu: If people used less plastic, the oceans would be cleaner.
+
+**Conversation** (luyện nói theo cặp)
+A: What do you wish for our planet, Linh?
+B: I wish people used less plastic.
+A: Me too. I wish there weren't so many cars in my city.
+B: What would happen if there were fewer cars?
+A: The air would be cleaner, and we would be healthier.
+B: I wish everybody planted more trees.
+A: If we did that, the Earth would be greener.
+B: Let's start with our school garden.
+Tự nói: nói hai điều em ước về Trái Đất bằng I wish ...; nói điều gì sẽ xảy ra nếu điều ước đó thành thật.
+
+**Reading**
+Our planet faces serious problems such as climate change, pollution and the loss of species. Burning fossil fuels releases emissions that warm the Earth, and warming brings more droughts and floods. Many animals have become extinct because their habitats disappeared. I often think, "I wish people cared more about nature." If every person saved energy, recycled waste and used renewable sources, the situation would be much better. Our school has started a small project to protect biodiversity. We are planting native trees and building a pond for frogs and insects. It is only a small step, but it shows that young people can make a difference.
+Từ khó: emission (khí thải), extinct (tuyệt chủng), native (bản địa), make a difference (tạo ra sự khác biệt).
+
+**Writing**
+Khung 5 câu: (1) I wish people ... (2) I wish there were ... (3) If people ..., the Earth would ... (4) At school, we ... (5) Small actions can ...
+Mẫu: I wish people used less plastic. I wish there were more green parks in my city. If people planted more trees, the air would be cleaner. At school, we recycle paper. Small actions can protect our planet.
+
 ## Ví dụ
 **Ví dụ 1.** If we plant more trees, the air will be cleaner.
 Bước 1. Xác định đây là câu điều kiện loại một vì mệnh đề if chia ở thì hiện tại đơn.
@@ -81,3 +118,19 @@ C. will reduce
 D. would reduce
 Đáp án: C
 Giải thích: Đây là câu điều kiện loại một nên mệnh đề chính cần dùng động từ nguyên mẫu có will.
+
+5. According to the reading, what is the school doing to protect biodiversity?
+A. Selling plastic bags.
+B. Planting native trees and building a pond.
+C. Closing the garden.
+D. Burning waste.
+Đáp án: B
+Giải thích: Bài đọc nói trường đang planting native trees and building a pond for frogs and insects.
+
+6. Choose the correct sentence.
+A. I wish people will use less plastic.
+B. I wish people use less plastic.
+C. I wish people used less plastic.
+D. I wish people using less plastic.
+Đáp án: C
+Giải thích: Wish + quá khứ đơn diễn tả điều ước trái với hiện tại: I wish people used less plastic.

@@ -37,6 +37,11 @@ So với thơ lục bát (một dòng sáu, một dòng tám, vần có quy tắ
 
 **Cách đọc thơ.** Đọc thành tiếng hai lần. Tìm chỗ ngắt nhịp, chữ gieo vần. Gạch chân hình ảnh đáng nhớ. Sau đó mới hỏi: ai đang nói, nói với ai, cảm xúc thay đổi thế nào?
 
+**Sự phát triển của ngôn ngữ: từ ngữ mới và nghĩa mới.** Đời sống thay đổi nên ngôn ngữ cũng phát triển. Có hai hướng chính:
+- *Từ ngữ mới*: từ hoặc cụm từ xuất hiện để gọi tên sự vật, hiện tượng mới. Cách hình thành: ghép các từ có sẵn (ví dụ: mạng xã hội, ví điện tử, thương mại điện tử); mượn từ nước ngoài rồi Việt hoá (ví dụ: ti vi, in-tơ-nét); rút gọn cụm từ.
+- *Nghĩa mới của từ*: từ cũ được dùng thêm nghĩa mới, thường nhờ ẩn dụ hoặc hoán dụ. Ví dụ: “chuột” (con vật) thêm nghĩa thiết bị điều khiển máy tính; “mạng” có thêm nghĩa hệ thống kết nối máy tính; “đám mây” có thêm nghĩa nơi lưu trữ dữ liệu trên Internet.
+Khi dùng, cần: hiểu nghĩa trước khi dùng; dùng đúng ngữ cảnh, hợp người nghe; không lạm dụng từ nước ngoài khi tiếng Việt đã có từ tương đương. Muốn biết nghĩa mới, tra từ điển có cập nhật hoặc đoán qua ngữ cảnh.
+
 ## Ví dụ
 **Ví dụ 1.** Phân tích khổ thơ tự viết:
 Chiều tan học con đường thơm mùi gió
@@ -50,6 +55,11 @@ Bước 3. Ngắt nhịp dòng đầu: Chiều tan học / con đường thơm m
 **Ví dụ 2.** Nhận xét hình ảnh "tiếng cười còn để ngỏ".
 Bước 1. "Để ngỏ" vốn nói về cánh cửa.
 Bước 2. Dùng cho tiếng cười, cụm từ gợi niềm vui chưa dứt, như lời mời.
+
+**Ví dụ 3.** Nhận biết nghĩa mới của từ “bão”.
+Bước 1. Nghĩa gốc: hiện tượng gió mạnh có mưa lớn.
+Bước 2. Trong câu “Tuần qua, thị trường có một cơn bão giá”, từ “bão” chỉ sự thay đổi dữ dội, nhanh của giá cả.
+Bước 3. Cách tạo nghĩa: dựa vào nét giống (mạnh, dữ dội, gây xáo trộn), tức là chuyển nghĩa theo cách ẩn dụ.
 
 ## Dễ nhầm
 - Thấy dòng tám chữ trong thơ lục bát liền gọi là thơ tám chữ. Phải xem cả bài.
@@ -92,3 +102,19 @@ C. Xem cách ngắt nhịp, lặp hình ảnh và chọn từ ngữ
 D. Đếm xem bài thơ có bao nhiêu dấu phẩy
 Đáp án: C
 Giải thích: Nhịp, kết cấu hình ảnh và từ ngữ là những yếu tố hình thức làm nên giọng riêng của bài thơ.
+
+5. Từ “mạng” trong câu “Em tìm tài liệu trên mạng” là kết quả của sự phát triển nào của ngôn ngữ?
+A. Từ có thêm nghĩa mới
+B. Từ bị bỏ hẳn nghĩa cũ
+C. Từ vay mượn nguyên dạng
+D. Từ viết tắt
+Đáp án: A
+Giải thích: “Mạng” vốn chỉ lưới đan bằng sợi, nay thêm nghĩa hệ thống kết nối máy tính.
+
+6. Cụm từ nào là từ ngữ mới được tạo bằng cách ghép các từ có sẵn?
+A. Bàn học
+B. Con trâu
+C. Mạng xã hội
+D. Trời mưa
+Đáp án: C
+Giải thích: “Mạng xã hội” là cụm từ mới gọi tên hiện tượng mới, ghép từ các từ quen thuộc.
