@@ -95,7 +95,7 @@ Giải thích: Kích điện giết cả cá nhỏ và sinh vật khác, gây ng
 A. Đem rác đổ trước cửa quán để chủ quán khó chịu
 B. Cùng bố mẹ góp ý, quán không sửa thì báo phường
 C. Mặc kệ vì cống thoát nước là của chung mọi người
-D. Quay clip rồi đăng lên mạng kèm lời chửi chủ quán
+D. Quay video rồi đăng lên mạng kèm lời chửi chủ quán
 Đáp án: B
 Giải thích: Góp ý trước, sau đó nhờ chính quyền xử lí là cách đúng luật và không gây thêm mâu thuẫn.
 
@@ -108,7 +108,7 @@ D. Mua thêm thùng rác nhưng vẫn để lẫn mọi loại rác
 Giải thích: Giảm dùng đồ nhựa và phân loại đều đặn làm rác ít đi thật sự. Đốt nhựa sinh khói độc.
 
 5. Em thấy bạn vứt vỏ chai nhựa xuống hồ. Cách phê phán nào phù hợp nhất?
-A. Quay clip rồi đăng lên mạng chế giễu
+A. Quay video rồi đăng lên mạng chế giễu
 B. Nhắc nhẹ nhàng: "Cậu nhặt lên bỏ vào thùng rác nhé, hồ sẽ sạch hơn"
 C. Làm ngơ vì chuyện nhỏ
 D. Ném lại chai vào bạn để bạn nhớ

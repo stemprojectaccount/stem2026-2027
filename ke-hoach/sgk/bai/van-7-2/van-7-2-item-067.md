@@ -17,15 +17,15 @@ videos:
 ## Kiến thức cần nhớ
 Em hãy tưởng tượng lớp em chuẩn bị làm một sản phẩm giới thiệu cuốn sách yêu thích để trưng bày ở "Ngày hội với sách". Vậy em cần bắt đầu từ đâu?
 
-- **Ý tưởng:** Hình thành ý tưởng về sản phẩm (ví dụ: mô hình, tranh vẽ, video, tập san, poster...). Ý tưởng cần gắn với nội dung cuốn sách em đã đọc.
+- **Ý tưởng:** Hình thành ý tưởng về sản phẩm (ví dụ: mô hình, tranh vẽ, video, tập san, áp phích...). Ý tưởng cần gắn với nội dung cuốn sách em đã đọc.
 - **Lập kế hoạch:** Xác định mục đích, đối tượng người xem, thời gian, vật liệu cần chuẩn bị.
 - **Phân công:** Chia nhóm, giao việc cụ thể cho từng thành viên (người viết nội dung, người vẽ, người thuyết trình...).
 - **Thực hiện:** Tạo sản phẩm theo kế hoạch, chỉnh sửa và hoàn thiện.
 - **Trình bày và đánh giá:** Giới thiệu sản phẩm, lắng nghe góp ý và rút kinh nghiệm.
 
 ## Ví dụ
-**Ví dụ 1.** Nhóm em chọn cuốn sách kể về một nhân vật dũng cảm. Nhóm quyết định làm một tấm poster có hình vẽ nhân vật và vài câu giới thiệu ngắn.
-Bước 1. Thống nhất ý tưởng: làm poster giới thiệu nhân vật chính.
+**Ví dụ 1.** Nhóm em chọn cuốn sách kể về một nhân vật dũng cảm. Nhóm quyết định làm một tấm áp phích có hình vẽ nhân vật và vài câu giới thiệu ngắn.
+Bước 1. Thống nhất ý tưởng: làm áp phích giới thiệu nhân vật chính.
 Bước 2. Lập kế hoạch: cần giấy A0, bút màu, ảnh minh hoạ; hoàn thành trong một tuần.
 Bước 3. Phân công: bạn A viết nội dung, bạn B vẽ hình, bạn C thuyết trình.
 Bước 4. Thực hiện và chỉnh sửa sản phẩm cho đẹp hơn.

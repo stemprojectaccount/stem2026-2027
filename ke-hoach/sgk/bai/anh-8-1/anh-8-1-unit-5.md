@@ -56,6 +56,21 @@ Với một vật đếm được, nhắc lần đầu, em dùng *a* hoặc *an*
 
 Chữ *n* đứng trước âm /k/ thường đọc là /ŋ/: *monk* /mʌŋk/, *think* /θɪŋk/.
 
+**Conversation** (luyện nói theo cặp)
+A: What does your family do at Tet, Mai?
+B: We worship our ancestors on New Year's Eve.
+A: What offerings do you put on the altar?
+B: We usually put flowers, fruit and banh chung there.
+A: Do children get lucky money?
+B: Yes. Grandparents give lucky money and wish children good health.
+A: Are there any rules at the dinner table?
+B: Yes. We wait for the oldest person to start eating. It's part of our table manners.
+Tự nói: kể một phong tục của gia đình em vào dịp lễ, Tết, chú ý dùng hoặc không dùng mạo từ.
+
+**Reading**
+In Viet Nam, many families keep the custom of worshipping their ancestors. People believe that their ancestors still look after the family. On special days, they put offerings such as flowers, fruit and food on the altar, and they pray for good health and luck. On the 23rd day of the twelfth lunar month, many families say goodbye to the Kitchen Gods. They release carp into rivers or lakes because they believe the Kitchen Gods ride carp to heaven. During Tet, people visit relatives and admire ornamental trees like peach and kumquat trees. A family reunion at Tet is very important. These customs help young people remember their roots.
+Từ khó: lunar month (tháng âm lịch), Kitchen Gods (ông Công ông Táo), carp (cá chép), roots (cội nguồn).
+
 ## Ví dụ
 **Ví dụ 1.** Điền *a, an, the* hoặc để trống: My grandmother makes (1) ___ banh chung every year. (2) ___ banh chung she made last Tet was delicious.
 Chỗ (1): nói về bánh chưng nói chung, nên để trống.

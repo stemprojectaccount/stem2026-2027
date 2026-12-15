@@ -69,7 +69,7 @@ Giải thích: Đột biến có thể tạo allele mới.
 
 4. Yếu tố nào ảnh hưởng đến chọn lọc tự nhiên?
 A. Màu bìa sách
-B. Số slide
+B. Số trang chiếu
 C. Quy ước kí hiệu
 D. Điều kiện môi trường và khả năng sinh sản
 Đáp án: D

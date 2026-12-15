@@ -56,6 +56,21 @@ Was đi với I, he, she, it. Were đi với you, we, they.
 
 **Chúc mừng:** "Congratulations! You played really well." "Thank you!"
 
+**Conversation** (luyện nói theo cặp)
+A: Hi, Lan. Did you watch the badminton match yesterday?
+B: Yes, I did. Our class team played in the final.
+A: Was it exciting?
+B: Yes, it was! We won the competition.
+A: Great! Who scored the last point?
+B: Hoa did. She played really well.
+A: Congratulations! Do you play any other sports?
+B: Yes. I go swimming and do karate at the weekend.
+Tự nói: kể về một trận đấu em đã xem hoặc một lần em chơi thể thao, dùng thì quá khứ đơn.
+
+**Reading**
+Last month, my school had a sports week. It took place from Monday to Friday. There were many competitions: football, table tennis, chess and a mini marathon. I took part in the marathon. On Friday morning, we ran five kilometres around the park. It was hard, but I didn't stop. I finished in tenth place. My friend Duc played in the chess tournament, and he won the first prize. After the sports week, our teacher said, "Do exercise every day and keep fit!" Now I go cycling every evening, and Duc goes to the gym twice a week.
+Từ khó: take part in (tham gia), prize (giải thưởng), twice a week (hai lần một tuần).
+
 ## Ví dụ
 **Ví dụ 1.** Put the verbs in the past simple: "Last Sunday we (win) ...... the match, but Nam (not score) ...... a goal."
 Bước 1. Last Sunday cho biết việc đã qua.

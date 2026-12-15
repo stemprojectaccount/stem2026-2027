@@ -54,7 +54,7 @@ Bước 2. Người bắt nạt thường muốn tỏ ra mình mạnh.
 Bước 3. Ý thơ: muốn chứng tỏ bản lĩnh thì hãy đối mặt với thử thách, đừng chọn người yếu để ra oai. Cách nói vui nên người nghe dễ nhận lỗi.
 
 **Ví dụ 2.** Em thấy một bạn bị chặn đường đòi tiền ăn sáng. Em nên làm gì?
-Bước 1. Không reo hò, không quay clip đăng lên mạng.
+Bước 1. Không reo hò, không quay video đăng lên mạng.
 Bước 2. Nếu an toàn, gọi bạn đi cùng mình ra chỗ đông người.
 Bước 3. Báo ngay thầy cô, cha mẹ hoặc gọi 111, tổng đài quốc gia bảo vệ trẻ em.
 

@@ -34,8 +34,8 @@ Cần chọn dụng cụ theo đại lượng. Có thể dùng ống đong đo t
 7. Hạn chế và đề xuất: sai số, cách làm tốt hơn lần sau.
 
 **Kĩ năng thuyết trình**
-- **Bố cục slide:** một slide chỉ một ý chính; tiêu đề ngắn, tối đa khoảng 5 đến 6 dòng, chữ đủ lớn để cuối lớp đọc được. Dùng bảng, biểu đồ, hình ảnh thay cho đoạn văn dài. Thứ tự thường gặp: tiêu đề, câu hỏi, cách làm, kết quả, kết luận.
-- **Cách nói:** nói chậm, rõ, nhìn vào người nghe, không đọc nguyên văn slide. Nếu làm theo nhóm, chia phần để mỗi bạn nói một đoạn. Chuẩn bị trước và tập nói đúng thời gian quy định.
+- **Bố cục trang chiếu:** một trang chiếu chỉ một ý chính; tiêu đề ngắn, tối đa khoảng 5 đến 6 dòng, chữ đủ lớn để cuối lớp đọc được. Dùng bảng, biểu đồ, hình ảnh thay cho đoạn văn dài. Thứ tự thường gặp: tiêu đề, câu hỏi, cách làm, kết quả, kết luận.
+- **Cách nói:** nói chậm, rõ, nhìn vào người nghe, không đọc nguyên văn trang chiếu. Nếu làm theo nhóm, chia phần để mỗi bạn nói một đoạn. Chuẩn bị trước và tập nói đúng thời gian quy định.
 - **Trả lời câu hỏi:** nghe hết câu hỏi, nhắc lại ý chính nếu cần, trả lời bằng số liệu hoặc bằng chứng trong bài. Nếu chưa biết, hãy nói thật là sẽ tìm hiểu thêm, không đoán bừa.
 
 ## Ví dụ
@@ -90,13 +90,13 @@ D. Kiểm tra cách làm và xem xét lại giả thuyết
 Đáp án: D
 Giải thích: Giải thích khoa học phải phù hợp với bằng chứng.
 
-5. Khi thuyết trình kết quả thí nghiệm, cách chuẩn bị slide nào hợp lí nhất?
-A. Chép toàn bộ báo cáo vào một slide để không bỏ sót
+5. Khi thuyết trình kết quả thí nghiệm, cách chuẩn bị trang chiếu nào hợp lí nhất?
+A. Chép toàn bộ báo cáo vào một trang chiếu để không bỏ sót
 B. Chỉ để một hình đẹp, không có chữ hay số liệu
-C. Mỗi slide một ý chính, dùng bảng hoặc biểu đồ và chữ đủ lớn
+C. Mỗi trang chiếu một ý chính, dùng bảng hoặc biểu đồ và chữ đủ lớn
 D. Dùng chữ rất nhỏ để nhét được nhiều nội dung
 Đáp án: C
-Giải thích: Slide ngắn gọn, một ý chính, có bảng hoặc biểu đồ giúp người nghe theo dõi dễ dàng. Các cách còn lại làm khó người nghe.
+Giải thích: Trang chiếu ngắn gọn, một ý chính, có bảng hoặc biểu đồ giúp người nghe theo dõi dễ dàng. Các cách còn lại làm khó người nghe.
 
 6. Một bạn hỏi về cách em đo mà em chưa biết câu trả lời. Em nên làm gì?
 A. Nói thật là chưa biết và sẽ tìm hiểu thêm

@@ -58,6 +58,21 @@ Mẫu câu: **If + S + V (hiện tại đơn), S + will + V.** Câu này nói v�
 
 Đọc hai phụ âm liền nhau, không thêm nguyên âm vào giữa.
 
+**Conversation** (luyện nói theo cặp)
+A: Kenji will stay with us next week, Mai. How should we greet him?
+B: In Japan, people often bow when they meet. If you bow, he will feel welcome.
+A: What will we cook for him?
+B: Rice is a staple food in Japan, so he will probably like our rice dishes.
+A: Will he try street food?
+B: I'm sure he will. If we have time, we'll take him to a food market.
+A: Great! I'll show him around our town.
+B: OK, but we'll miss the bus unless we hurry now!
+Tự nói: nói 2 câu điều kiện loại 1 về thói quen của em, một câu dùng if và một câu dùng unless.
+
+**Reading**
+People around the world have different lifestyles. In the Arctic, some Inuit families used to live in igloos and travel by dogsled. Today, most of them live in modern houses, but some still go hunting in the traditional way. In Mongolia, many people have a nomadic lifestyle. They move with their livestock to find fresh grass. Lifestyles are also changing in Viet Nam. More young people are in the habit of shopping online, and many students learn online. Some experts think that more people will work from home in the future. If we want a healthy lifestyle, we will need to eat well and exercise every day. Unless we maintain good habits, our health will suffer.
+Từ khó: Arctic (vùng Bắc Cực), hunt (săn bắt), expert (chuyên gia), suffer (bị ảnh hưởng xấu).
+
 ## Ví dụ
 **Ví dụ 1.** Chia động từ: If the weather (be) good tomorrow, we (have) breakfast in the garden.
 Bước 1. Mệnh đề *if* dùng hiện tại đơn, chủ ngữ số ít: *is*.

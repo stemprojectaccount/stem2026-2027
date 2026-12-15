@@ -15,7 +15,7 @@ videos:
 - Chọn được hoạt động vừa sức và tham gia có trách nhiệm.
 
 ## Kiến thức cần nhớ
-Chủ nhật, khu phố dọn rác bờ kênh. Minh ở nhà chơi game vì nghĩ đông người rồi, thiếu mình cũng xong.
+Chủ nhật, khu phố dọn rác bờ kênh. Minh ở nhà chơi trò chơi điện tử vì nghĩ đông người rồi, thiếu mình cũng xong.
 
 - **Hoạt động cộng đồng** là hoạt động do cá nhân, nhóm hoặc tổ chức thực hiện để mang lại lợi ích chung cho cộng đồng.
 - **Ý nghĩa:** em có thêm hiểu biết, kĩ năng, bạn bè; cộng đồng gắn bó và giải quyết được việc chung.

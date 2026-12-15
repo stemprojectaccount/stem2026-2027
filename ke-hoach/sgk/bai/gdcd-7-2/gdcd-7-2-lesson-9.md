@@ -16,10 +16,10 @@ videos:
 - Hình thành thái độ sống lành mạnh, biết từ chối và biết tìm người giúp đỡ khi gặp nguy cơ.
 
 ## Kiến thức cần nhớ
-Giả sử một bạn trong lớp bị rủ rê chơi game cá độ, em sẽ nhận ra đây là tệ nạn xã hội và cần ứng xử thế nào?
+Giả sử một bạn trong lớp bị rủ rê chơi trò chơi cá độ, em sẽ nhận ra đây là tệ nạn xã hội và cần ứng xử thế nào?
 
 - Tệ nạn xã hội là những hành vi sai lệch chuẩn mực xã hội, gây hại cho bản thân, gia đình và cộng đồng, thường lặp lại thành thói quen khó bỏ.
-- Một số tệ nạn phổ biến: cờ bạc, cá độ, nghiện game có tính chất đỏ đen, ma túy, rượu bia quá mức, mại dâm, mê tín dị đoan, bạo lực.
+- Một số tệ nạn phổ biến: cờ bạc, cá độ, nghiện trò chơi điện tử có tính chất đỏ đen, ma túy, rượu bia quá mức, mại dâm, mê tín dị đoan, bạo lực.
 - Nguyên nhân: thiếu hiểu biết, đua đòi, bị bạn xấu lôi kéo, gia đình thiếu quan tâm, buồn chán, muốn thử cảm giác mạnh.
 - Hậu quả: mất tiền, mất sức khỏe, sa sút học tập, tan vỡ gia đình, vi phạm pháp luật, ảnh hưởng đến người khác.
 - Phòng, chống: sống lành mạnh, có mục tiêu học tập, chọn bạn tốt, từ chối lời rủ rê, báo ngay cho cha mẹ hoặc thầy cô khi bị đe dọa.

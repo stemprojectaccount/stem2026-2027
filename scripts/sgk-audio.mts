@@ -39,6 +39,25 @@ function parts(md: string): Part[] {
     const title = head[1] === "Conversation" ? "Hội thoại (Conversation)" : head[1] === "Reading" ? "Bài đọc (Reading)" : clean(head[1]);
     if (turns.length) out.push({ title, turns });
   }
+  // The lesson's first vocabulary list, read word by word. It comes last so the older parts keep their file names.
+  // Lessons write it as a table, as "- word: nghĩa" or "1. Word /ipa/ (n): nghĩa" lines, or inline as "word (nghĩa), word (nghĩa)".
+  const v = lines.findIndex((l) => /^(-\s*)?(\*\*)?(\d+\. )?(Bảng )?từ vựng/i.test(l.trim()));
+  if (v >= 0) {
+    const words: string[] = [], add = (s: string) => {
+      const w = clean(s.replace(/\/[^/]*\//g, "").replace(/\((n|v|adj|adv|n, v|prep|phr)\)/g, "")).toLowerCase();
+      if (/^[a-z][a-z '-]*$/.test(w) && w !== "từ") words.push(w);
+    };
+    const inline = lines[v].split(/:\*{0,2}/).slice(1).join(":");
+    if (/\([^)]*[À-ỹ][^)]*\)/.test(inline)) for (const m of inline.matchAll(/([A-Za-z][A-Za-z '-]*?)\s*\(/g)) add(m[1]);
+    else for (let j = v + 1; j < lines.length; j++) {
+      const t = lines[j].trim();
+      if (!t) { if (words.length) break; continue; }
+      const m = /^\|([^|]+)\|/.exec(t) ?? /^(?:-|\d+\.)\s*([A-Za-z][A-Za-z '-]*?)\s*(?:\/|\(|:)/.exec(t);
+      if (!m) break;
+      if (!/^-+$/.test(m[1].trim())) add(m[1]);
+    }
+    if (words.length >= 3) out.push({ title: "Từ vựng (Vocabulary)", turns: [["C", words.join(". ") + "."]] });
+  }
   return out;
 }
 

@@ -57,6 +57,21 @@ Từ special /ˈspeʃl/ có cả hai âm.
 
 **Chúc năm mới:** "Happy New Year!" "I wish you good health." "Thank you. The same to you!"
 
+**Conversation** (luyện nói theo cặp)
+A: Tet is coming, Minh. What do you do before Tet?
+B: We clean the house and decorate the living room.
+A: Do you buy any flowers?
+B: Yes, we buy some peach flowers.
+A: What should I do when I visit your family?
+B: You should wish my grandparents good health.
+A: Should I bring a gift?
+B: Yes, you can bring some fruit. Happy New Year!
+Tự nói: nói 3 việc nhà em làm trước Tết và 1 việc trẻ em không nên làm vào dịp Tết.
+
+**Reading**
+Tet is the most important holiday in Viet Nam. Before Tet, people clean and decorate their houses. My family buys some peach flowers and makes banh chung. On the first day of Tet, we wear new clothes and visit our relatives. Children get lucky money in red envelopes, and they wish their grandparents good health. At Tet, we should behave well. We shouldn't break things or say bad words. On New Year's Eve, my family watches fireworks together. Tet is a time for family gatherings, and everyone is happy. I love Tet because I can see all my relatives.
+Từ khó: envelope (phong bao), New Year's Eve (đêm giao thừa), break (làm vỡ).
+
 ## Ví dụ
 **Ví dụ 1.** Your friend asks: "My room is very messy and Tet is coming. What should I do?"
 Bước 1. Bạn cần lời khuyên, dùng should.

@@ -40,7 +40,7 @@ Giờ ra chơi, em thấy một bạn bị nhóm khác chặn ở hành lang, gi
 **Từ chối khi bị rủ rê, sống tự chủ:**
 - Nói rõ, ngắn: "Tớ không tham gia, việc đó sai."
 - Rời đi, không tranh cãi; kể lại cho người lớn.
-- Không cổ vũ, không quay clip bạn bị đánh để đăng lên mạng.
+- Không cổ vũ, không quay video bạn bị đánh để đăng lên mạng.
 - Can ngăn an toàn: gọi thầy cô, bảo vệ, hoặc nhờ người lớn; không tự lao vào can khi đông và nguy hiểm.
 
 ## Ví dụ

@@ -57,6 +57,21 @@ Mẹo: đặt tay lên cổ họng. Âm đứng ngay trước s làm cổ rung t
 
 **Đưa ra gợi ý:** "How about putting a picture on the wall?" hoặc "Let's buy a new lamp." Sau how about, động từ thêm -ing. Sau let's, động từ ở dạng gốc.
 
+**Conversation** (luyện nói theo cặp)
+A: Hi, Mai. Is your new flat big?
+B: Yes, it is. It has a living room, two bedrooms and a kitchen.
+A: What's in your bedroom?
+B: There's a bed, a desk and a chest of drawers.
+A: Where is your desk?
+B: It's next to the window. My lamp is on the desk.
+A: How about putting a picture on the wall?
+B: Good idea! Let's buy one at the weekend.
+Tự nói: tả phòng ngủ của em trong 3 câu, dùng in, on, next to, under.
+
+**Reading**
+My name is Nam, and I live in a town house in Ha Noi. My house has four floors. On the first floor, there is a living room and a kitchen. The kitchen has a sink, a fridge and a dishwasher. My parents sleep on the second floor. My bedroom is on the third floor. It is small, but I love it. There is a bed between two windows. My desk is in front of the bed, and my bookshelf is next to it. My clothes are in the chest of drawers. My sister's room is next to my room. Our cat often sleeps under my bed. My grandparents live in a stilt house in the countryside. I visit them every summer.
+Từ khó: floor (tầng nhà), bookshelf (giá sách), countryside (vùng nông thôn).
+
 ## Ví dụ
 **Ví dụ 1.** Rewrite with 's: "This is the bedroom of my sister."
 Bước 1. Người sở hữu là my sister, vật là bedroom.

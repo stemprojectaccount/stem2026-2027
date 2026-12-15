@@ -43,7 +43,7 @@ Em vừa đọc xong một cuốn truyện hay. Bạn hỏi: "Truyện nói gì 
 **Nghe và tóm tắt bài thuyết trình của người khác**
 - Trước khi nghe: biết đề tài, mục đích và chuẩn bị giấy bút.
 - Khi nghe, ghi từ khoá, không chép từng câu. Dùng cách ghi: gạch đầu dòng; mũi tên (→) cho nguyên nhân, kết quả; chữ viết tắt riêng; dấu ? bên cạnh chỗ chưa rõ.
-- Chú ý: ý lớn mở đầu, các ý chính ở thân bài, thông tin quan trọng người nói nhấn mạnh (nhắc lại, nói chậm, đưa lên slide), kết luận.
+- Chú ý: ý lớn mở đầu, các ý chính ở thân bài, thông tin quan trọng người nói nhấn mạnh (nhắc lại, nói chậm, đưa lên trang chiếu), kết luận.
 - Phân biệt thông tin và ý kiến của người nói. Thông tin là điều có thể kiểm chứng; ý kiến là đánh giá riêng.
 - Sau khi nghe, tóm tắt theo ba bước: (1) viết lại đề tài và mục đích; (2) gom các từ khoá thành 3–5 ý chính; (3) viết 3–5 câu bằng lời của mình, giữ đúng ý người nói.
 - Nếu cần hỏi lại, chờ lúc kết thúc, hỏi ngắn và lịch sự.

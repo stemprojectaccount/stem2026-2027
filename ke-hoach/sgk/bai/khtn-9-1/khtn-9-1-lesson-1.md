@@ -28,7 +28,7 @@ Hóa chất cần được nhận biết bằng nhãn, tên, công thức và bi
 - **Kết luận**: trả lời đúng câu hỏi ở mục tiêu, dựa trên kết quả; nêu sai số hoặc hạn chế nếu có.
 **Mẫu báo cáo ngắn**: Tên bài – Họ tên, lớp – Mục tiêu – Dụng cụ – Các bước – Bảng kết quả – Kết luận – Đề xuất cải tiến.
 **An toàn**: đeo kính bảo hộ, găng tay khi dùng hóa chất; buộc tóc gọn; không ăn uống trong phòng thí nghiệm; biểu tượng ngọn lửa cảnh báo chất dễ cháy, biểu tượng giọt ăn mòn cảnh báo acid, base mạnh; rửa tay và dọn dụng cụ sau khi làm.
-**Bài thuyết trình khoa học** thường có mở đầu (vấn đề), thân bài (phương pháp, bằng chứng), kết luận và phần trả lời câu hỏi; mỗi slide chỉ nên có một ý chính.
+**Bài thuyết trình khoa học** thường có mở đầu (vấn đề), thân bài (phương pháp, bằng chứng), kết luận và phần trả lời câu hỏi; mỗi trang chiếu chỉ nên có một ý chính.
 
 ## Ví dụ
 **Ví dụ 1.** Cần đo thể tích 35 mL nước. Chọn dụng cụ nào? Bước 1. Chọn ống đong có giới hạn đo phù hợp. Bước 2. Đặt thẳng đứng, đọc vạch ngang tầm mắt.
@@ -72,7 +72,7 @@ Giải thích: Ống đong có các vạch đo thể tích.
 4. Kết luận của bài thuyết trình nên dựa vào gì?
 A. Độ dài tiêu đề
 B. Màu chữ
-C. Số slide
+C. Số trang chiếu
 D. Bằng chứng đã thu thập
 Đáp án: D
 Giải thích: Bằng chứng giúp kiểm tra tính hợp lí của kết luận.

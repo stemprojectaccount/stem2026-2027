@@ -39,7 +39,7 @@ Bước 3. Kết luận đây là bằng chứng xác thực về tính liên t�
 - Em: Thưa cô, cô thấy học sinh thường làm hỏng sách ở điểm nào ạ?
 - Cô: Nhiều bạn gập mép trang hoặc ghi vào sách.
 - Em: Theo cô, chúng em nên làm gì để sách bền lâu?
-- Cô: Dùng bookmark, bọc sách và trả đúng hạn.
+- Cô: Dùng thẻ đánh dấu trang, bọc sách và trả đúng hạn.
 Nhận xét: câu hỏi mở, ngắn, nối tiếp theo câu trả lời, giữ thái độ lễ phép.
 
 ## Dễ nhầm

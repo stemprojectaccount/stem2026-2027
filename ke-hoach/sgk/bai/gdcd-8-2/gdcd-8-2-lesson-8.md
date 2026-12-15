@@ -13,7 +13,7 @@ videos:
 - Lập được một kế hoạch chi tiêu đơn giản cho bản thân.
 
 ## Kiến thức cần nhớ
-Đầu tháng, mẹ cho Tùng 400 nghìn đồng để ăn thêm và mua đồ dùng. Mười ngày sau, Tùng hết tiền vì trà sữa và thẻ game. Đến lúc cần mua vở, bạn phải đi vay.
+Đầu tháng, mẹ cho Tùng 400 nghìn đồng để ăn thêm và mua đồ dùng. Mười ngày sau, Tùng hết tiền vì trà sữa và thẻ nạp trò chơi. Đến lúc cần mua vở, bạn phải đi vay.
 
 **Kế hoạch chi tiêu** là bản dự tính số tiền thu vào, chi ra và để dành trong một khoảng thời gian.
 
@@ -35,7 +35,7 @@ videos:
 |---|---|
 | Bút, vở, sách | Hình dán, móc khoá |
 | Bữa sáng, nước uống | Trà sữa, đồ ăn vặt |
-| Vé xe buýt, vá xe đạp | Thẻ game, đồ trang trí |
+| Vé xe buýt, vá xe đạp | Thẻ nạp trò chơi, đồ trang trí |
 
 **Thói quen tốt:** so sánh giá trước khi mua, không mua chỉ vì bạn rủ hay vì giảm giá.
 

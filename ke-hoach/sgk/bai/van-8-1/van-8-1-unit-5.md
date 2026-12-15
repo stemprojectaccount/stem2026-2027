@@ -51,7 +51,7 @@ Bước 1. Lời thoại: chủ quán khoe; khách đáp mỉa. Chỉ dẫn sân
 Bước 2. Xung đột: lời khoe trái với thực tế trên sân khấu.
 Bước 3. Thủ pháp: mỉa mai và đối lập, gây cười.
 
-**Ví dụ 3.** Suy ra nghĩa hàm ẩn: Mẹ nói với con đang chơi game: "Trời đã khuya quá nhỉ?"
+**Ví dụ 3.** Suy ra nghĩa hàm ẩn: Mẹ nói với con đang chơi trò chơi điện tử: "Trời đã khuya quá nhỉ?"
 Bước 1. Nghĩa tường minh: nhận xét giờ giấc.
 Bước 2. Hoàn cảnh: con vẫn đang chơi, chưa đi ngủ.
 Bước 3. Nghĩa hàm ẩn: mẹ nhắc con nghỉ chơi, đi ngủ.

@@ -56,6 +56,21 @@ Hai đuôi này không mang trọng âm. Phần lớn từ giữ nguyên trọng
 
 Một vài từ có đổi, ví dụ ˈaccident → acciˈdental. Gặp từ mới, em nên tra từ điển.
 
+**Conversation** (luyện nói theo cặp)
+A: Did you hear about the storm last night, Nam?
+B: Yes. We were having dinner when the lights went out.
+A: What were you doing when the wind got stronger?
+B: I was helping my dad close the windows.
+A: Was anyone hurt?
+B: No, but the storm damaged some houses in my street.
+A: I'm sorry to hear that. Do you need any help?
+B: Thanks. Rescue workers are clearing the roads now.
+Tự nói: kể em đang làm gì khi một trận mưa lớn hoặc cơn bão xảy ra, dùng when và while.
+
+**Reading**
+Last year, a big storm hit my hometown in central Viet Nam. The weather forecast predicted heavy rain, so my family prepared an emergency kit with food, water, a torch and some medicine. On the night of the storm, we were sitting in the living room while the wind was blowing hard outside. Suddenly, a tree fell onto our neighbour's roof. Luckily, nobody was hurt. The next morning, the river was flooding, and the water was rising quickly. Rescue workers helped many families move to a safe place. The storm destroyed many houses and crops, but people helped each other to rebuild the village. Now I always listen carefully to warnings about natural disasters.
+Từ khó: weather forecast (dự báo thời tiết), torch (đèn pin), flood (ngập lụt), rebuild (xây lại).
+
 ## Ví dụ
 **Ví dụ 1.** Chia động từ: The villagers (sleep) when the volcano (erupt).
 Bước 1. Tìm việc kéo dài: ngủ. Chủ ngữ số nhiều nên dùng *were sleeping*.

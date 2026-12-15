@@ -44,7 +44,7 @@ Giải thích: Bước đầu tiên và quan trọng nhất của buổi thảo 
 
 2. Đâu là biểu hiện của việc tổ chức hợp lí nề nếp sinh hoạt của bản thân?
 A. Thức khuya dậy muộn và bỏ bữa sáng liên tục.
-B. Dành toàn bộ thời gian trong ngày để chơi game.
+B. Dành toàn bộ thời gian trong ngày để chơi trò chơi điện tử.
 C. Cân đối thời gian học tập, nghỉ ngơi và thể thao.
 D. Học liên tục không nghỉ ngơi suốt cả ngày đêm.
 Đáp án: C

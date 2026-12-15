@@ -21,14 +21,14 @@ Em từng thắc mắc vì sao chiếc áo dài hay chiếc nón lá vẫn gắn
 
 Em cần chuẩn bị nội dung theo ba phần chính gồm mở đầu, thân bài và kết luận. Phần mở đầu giới thiệu sản phẩm văn hoá. Phần thân bài trình bày thực trạng, vai trò của sản phẩm đó trong đời sống hiện tại và những đề xuất để bảo tồn, phát huy giá trị. Phần kết luận khẳng định lại ý nghĩa của sản phẩm đối với cộng đồng. Trong khi nói, em cần chú ý sử dụng ngôn ngữ cơ thể phù hợp, giọng điệu rõ ràng và biết cách tương tác với người nghe. Em cũng cần chuẩn bị tinh thần để lắng nghe và trao đổi ý kiến một cách lịch sự, tôn trọng các góc nhìn khác nhau từ thầy cô và bạn bè trong lớp.
 
-**Dùng công nghệ thông tin hỗ trợ trình bày (slide, hình ảnh)**
-- Slide chỉ hỗ trợ lời nói, không thay lời nói. Không chép cả bài lên slide rồi đọc.
-- Mỗi slide một ý chính: tiêu đề ngắn, tối đa 4–6 dòng, mỗi dòng là cụm từ khoá.
+**Dùng công nghệ thông tin hỗ trợ trình bày (trang chiếu, hình ảnh)**
+- Trang chiếu chỉ hỗ trợ lời nói, không thay lời nói. Không chép cả bài lên trang chiếu rồi đọc.
+- Mỗi trang chiếu một ý chính: tiêu đề ngắn, tối đa 4–6 dòng, mỗi dòng là cụm từ khoá.
 - Chữ đủ lớn để người ngồi cuối lớp đọc được; màu chữ tương phản với nền; dùng ít màu.
 - Hình ảnh phải rõ, đúng chủ đề, ghi nguồn; tránh hình chỉ để trang trí. Có thể dùng biểu đồ hoặc bảng nhỏ để cho thấy số liệu.
-- Một bài nói khoảng 5 phút nên có khoảng 5–8 slide: nhan đề, vấn đề, các luận điểm kèm bằng chứng, kết luận, cảm ơn.
+- Một bài nói khoảng 5 phút nên có khoảng 5–8 trang chiếu: nhan đề, vấn đề, các luận điểm kèm bằng chứng, kết luận, cảm ơn.
 - Chuẩn bị thiết bị: kiểm tra máy chiếu, mở thử file, mang bản dự phòng; nếu hỏng thiết bị vẫn nói được bằng dàn ý.
-- Khi nói: nhìn người nghe, chỉ liếc slide; dùng con trỏ để chỉ vào phần đang nói; chuyển slide đúng lúc.
+- Khi nói: nhìn người nghe, chỉ liếc trang chiếu; dùng con trỏ để chỉ vào phần đang nói; chuyển trang chiếu đúng lúc.
 
 ## Ví dụ
 **Ví dụ 1.** Trình bày ý kiến về việc mặc áo dài truyền thống trong các dịp lễ tết.
@@ -36,12 +36,12 @@ Bước 1. Xác định đề tài là chiếc áo dài truyền thống trong �
 Bước 2. Lập dàn ý với phần mở đầu giới thiệu áo dài, phần thân bàn về vẻ đẹp và ý nghĩa, phần kết khẳng định trách nhiệm giữ gìn.
 Bước 3. Luyện tập thuyết trình trước gương với giọng điệu tự tin, phát âm chuẩn xác.
 
-**Ví dụ 2.** Thiết kế slide cho luận điểm "Chiếc nón lá vẫn hữu ích trong đời sống".
+**Ví dụ 2.** Thiết kế trang chiếu cho luận điểm "Chiếc nón lá vẫn hữu ích trong đời sống".
 Bước 1. Tiêu đề: "Nón lá hôm nay".
 Bước 2. Ba dòng từ khoá: che mưa nắng; nhẹ, thân thiện môi trường; dùng làm quà tặng.
 Bước 3. Một ảnh nón lá rõ nét, chú thích nguồn. Phần giải thích chi tiết đưa vào lời nói.
 
-**Ví dụ 3.** Sửa slide chưa tốt: một slide dày đặc 15 dòng chữ nhỏ. Cách sửa: tách thành ba slide, mỗi slide một ý, rút mỗi dòng còn từ khoá.
+**Ví dụ 3.** Sửa trang chiếu chưa tốt: một trang chiếu dày đặc 15 dòng chữ nhỏ. Cách sửa: tách thành ba trang chiếu, mỗi trang chiếu một ý, rút mỗi dòng còn từ khoá.
 
 ## Dễ nhầm
 - Chỉ kể lể tên gọi sản phẩm mà quên nêu quan điểm đánh giá riêng của bản thân.
@@ -85,17 +85,17 @@ D. Thể hiện sự hiểu biết rộng của người nói về tất cả c�
 Đáp án: A
 Giải thích: Bằng chứng thực tế giúp các lý lẽ của em có cơ sở vững chắc, từ đó tạo được niềm tin và sức thuyết phục mạnh mẽ đối với người nghe.
 
-5. Cách dùng slide nào hợp lí khi trình bày ý kiến?
+5. Cách dùng trang chiếu nào hợp lí khi trình bày ý kiến?
 A. Dùng thật nhiều màu và hiệu ứng để gây chú ý
 B. Không cần kiểm tra thiết bị trước khi nói
-C. Chép toàn bộ bài nói lên slide rồi đọc lại
-D. Mỗi slide một ý chính, chữ ngắn gọn, dễ đọc
+C. Chép toàn bộ bài nói lên trang chiếu rồi đọc lại
+D. Mỗi trang chiếu một ý chính, chữ ngắn gọn, dễ đọc
 Đáp án: D
-Giải thích: Slide chỉ hỗ trợ lời nói nên cần ngắn, rõ, một ý một slide.
+Giải thích: Trang chiếu chỉ hỗ trợ lời nói nên cần ngắn, rõ, một ý một trang chiếu.
 
 6. Trước giờ trình bày, việc nào cần làm?
-A. Học thuộc từng chữ trên slide mà không cần luyện nói
-B. Chỉ chuẩn bị slide mà không cần dàn ý
+A. Học thuộc từng chữ trên trang chiếu mà không cần luyện nói
+B. Chỉ chuẩn bị trang chiếu mà không cần dàn ý
 C. Mở thử file, kiểm tra máy chiếu và chuẩn bị bản dự phòng
 D. Thay hết hình ảnh bằng chữ
 Đáp án: C

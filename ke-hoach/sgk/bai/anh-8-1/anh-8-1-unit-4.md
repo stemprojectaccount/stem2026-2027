@@ -56,6 +56,21 @@ Khi hỏi về chủ ngữ, em không thêm *do, does, did*.
 **4. Phát âm: /k/ và /ɡ/**
 Hai âm có cùng vị trí lưỡi. /k/ là âm vô thanh, cổ họng không rung: *keep, cook, folk*. /ɡ/ là âm hữu thanh, cổ họng rung: *gong, group, flag*. Đặt tay lên cổ họng, em sẽ thấy khác nhau. Chữ *l* trong *folk* /fəʊk/ không được đọc.
 
+**Conversation** (luyện nói theo cặp)
+A: Hi, Lan. Do you live in a stilt house?
+B: Yes, I do. Most Tay families in my village live in wooden stilt houses.
+A: What do people in your village do?
+B: They grow rice, and they raise livestock.
+A: How many people live in your village?
+B: About three hundred people.
+A: What do you do at the village festival?
+B: We sing folk songs, play games and wear our traditional costumes.
+Tự nói: hỏi bạn 3 câu về một dân tộc em biết, gồm 1 câu Yes/No và 2 câu hỏi Wh-.
+
+**Reading**
+Viet Nam has 54 ethnic groups. The Viet, or Kinh, is the largest group, and the other 53 groups are ethnic minorities. Each group has its own language, costumes and customs. The Ede live in the Central Highlands. Many Ede families live in long houses made of wood and bamboo. In the Central Highlands, many villages also have a communal house for festivals and meetings. Gongs are important musical instruments there. The Hmong live in the northern mountains. They grow rice and corn on terraced fields, and they raise livestock such as pigs and chickens. Hmong women weave cloth and make colourful clothes. Learning about ethnic groups helps us understand our country better.
+Từ khó: long house (nhà dài), bamboo (tre), musical instrument (nhạc cụ), corn (ngô).
+
 ## Ví dụ
 **Ví dụ 1.** Đặt câu hỏi cho phần in đậm: The Thai women weave **colourful scarves**.
 Bước 1. Phần in đậm chỉ đồ vật, nên dùng *What*.

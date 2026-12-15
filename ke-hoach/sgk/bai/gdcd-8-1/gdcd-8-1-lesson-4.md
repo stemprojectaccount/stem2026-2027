@@ -24,7 +24,7 @@ Giờ kiểm tra, Phong thấy bạn thân mở sách dưới gầm bàn. Im l�
 | Bảo vệ lẽ phải | Không bảo vệ lẽ phải |
 |---|---|
 | Nói đúng sự thật dù bất lợi cho mình | Nói dối để được yên thân |
-| Bênh vực người bị bắt nạt | Đứng xem, cổ vũ hoặc quay clip |
+| Bênh vực người bị bắt nạt | Đứng xem, cổ vũ hoặc quay video |
 | Dám nhận lỗi và sửa sai | Đổ lỗi cho người khác |
 | Góp ý khi bạn thân làm sai | Bao che vì là bạn thân |
 
@@ -80,7 +80,7 @@ Giải thích: Bảo vệ lẽ phải giúp cái đúng được tôn trọng, n
 3. Trên đường về, em thấy một nhóm người lớn tuổi hơn đang đánh một bạn. Cách nào vừa bảo vệ lẽ phải vừa an toàn?
 A. Lao ngay vào đánh lại cả nhóm để cứu bạn
 B. Bỏ đi thật nhanh vì chuyện không phải của mình
-C. Quay clip rồi đăng lên mạng cho nhiều người xem
+C. Quay video rồi đăng lên mạng cho nhiều người xem
 D. Gọi người lớn gần đó và báo công an qua số 113
 Đáp án: D
 Giải thích: Gọi người có khả năng can thiệp giúp bạn thoát nguy hiểm mà em vẫn an toàn.

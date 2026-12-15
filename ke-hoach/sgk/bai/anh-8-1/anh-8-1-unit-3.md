@@ -53,6 +53,21 @@ Muốn chọn từ nối, em hỏi: ý sau **thêm vào**, **trái ngược**, h
 
 Cả hai đều là nguyên âm đôi. Em đọc liền một hơi, phần đầu dài và rõ hơn phần sau.
 
+**Conversation** (luyện nói theo cặp)
+A: You look tired, Nam. What's wrong?
+B: I have a test tomorrow, but I can't concentrate on my homework.
+A: Why not?
+B: My phone keeps getting notifications from the class forum.
+A: Turn off your phone, or you can't finish your work.
+B: You're right. I also feel under pressure, for my parents have high expectations.
+A: Talk to them, and tell them how you feel.
+B: Thanks. I'll do that tonight.
+Tự nói: kể một áp lực em gặp ở trường và cách em giải quyết, dùng and, but, so.
+
+**Reading**
+Being a teenager is exciting, but it is not always easy. Many students have social media accounts, and they browse the internet every day. They upload photos and chat with friends on forums. However, too much time online can be a problem. Some teenagers cannot concentrate on their studies, so their marks go down. Teenagers also face pressure from schoolwork and from their parents' expectations. Peer pressure is another problem; for example, some students buy expensive things to look cool. Online bullying can make young people sad and lonely. To deal with these problems, teenagers should talk to their parents or teachers. They should also learn to manage their time. This is how they become more mature.
+Từ khó: social media (mạng xã hội), marks (điểm số), lonely (cô đơn), manage (sắp xếp, quản lí).
+
 ## Ví dụ
 **Ví dụ 1.** Nối hai câu: My phone is old. It still works well.
 Bước 1. Hai ý trái ngược nhau: máy cũ mà vẫn chạy tốt.
