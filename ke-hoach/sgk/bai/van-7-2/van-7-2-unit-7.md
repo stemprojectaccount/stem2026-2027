@@ -1,6 +1,7 @@
 ---
 id: van-7-2-unit-7
 title: Thế giới viễn tưởng
+checked: yes
 images:
   - Fultondesign7.jpg | Bản vẽ tàu ngầm của Fulton
   - Fulton's Nautilus 1798 drawing.jpg | Bản vẽ tàu ngầm Nautilus năm 1798
@@ -52,13 +53,13 @@ D. Một danh sách lớp
 Đáp án: A
 Giải thích: Thiết bị giả định làm thay đổi khả năng của nhân vật.
 
-2. Trong ví dụ, bạn nhỏ nghe thấy gì?
-A. Tiếng trống
-B. Tiếng chim
-C. Tiếng gió
-D. Tiếng nước
+2. Đọc giả định sau: "Một bạn nhỏ có máy nghe được âm thanh rất yếu từ lòng đất. Bạn phát hiện tiếng nước dưới sân trường và tự hỏi phía dưới có một dòng suối hay không." Khả năng đặc biệt của chiếc máy dẫn bạn nhỏ đến câu hỏi nào?
+A. Ai đã đánh trống trường?
+B. Chim làm tổ ở đâu?
+C. Ngày mai trời có gió không?
+D. Dưới sân trường có dòng suối hay không?
 Đáp án: D
-Giải thích: Âm thanh dưới sân gợi ra câu hỏi về dòng suối.
+Giải thích: Máy nghe được tiếng nước dưới lòng đất, nên bạn nhỏ tự hỏi phía dưới có dòng suối. Khả năng đặc biệt của thiết bị tạo ra câu hỏi cần khám phá.
 
 3. Văn bản nào ghi người thật và việc thật?
 A. Câu chuyện máy thời gian
