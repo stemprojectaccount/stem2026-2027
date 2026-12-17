@@ -93,6 +93,8 @@ export default function GradeCalculator() {
   const [state, setState] = useState<State>(load);
   const [term, setTerm] = useState<Term>("hk1");
   const [view, setView] = useState<Term | "year">("hk1");
+  const [pendingPreset, setPendingPreset] = useState<"thcs" | "thpt" | null>(null);
+  const [confirmClearTerm, setConfirmClearTerm] = useState(false);
 
   useEffect(() => {
     try {
@@ -136,8 +138,13 @@ export default function GradeCalculator() {
   const addSubject = () =>
     setState((p) => ({ ...p, subjects: [...p.subjects, ...makeSubjects([`Môn ${p.subjects.length + 1}`])] }));
 
-  const usePreset = (names: string[]) => {
-    if (state.subjects.some((s) => s.hk1.tx.length || s.hk2.tx.length) && !window.confirm("Đổi danh sách môn sẽ xoá điểm đã nhập. Tiếp tục?")) return;
+  const usePreset = (kind: "thcs" | "thpt", names: string[]) => {
+    const hasScores = state.subjects.some((s) => s.hk1.tx.length || s.hk2.tx.length || s.hk1.gk != null || s.hk1.ck != null || s.hk2.gk != null || s.hk2.ck != null);
+    if (hasScores && pendingPreset !== kind) {
+      setPendingPreset(kind);
+      return;
+    }
+    setPendingPreset(null);
     setState((p) => ({ ...p, subjects: makeSubjects(names) }));
   };
 
@@ -158,6 +165,7 @@ export default function GradeCalculator() {
                   type="button"
                   onClick={() => {
                     setView(k);
+                    setConfirmClearTerm(false);
                     if (k !== "year") setTerm(k);
                   }}
                   className={`min-h-9 rounded-lg px-3 text-sm font-semibold transition ${view === k ? "bg-white text-blue-700 shadow-sm" : "text-slate-600 hover:text-slate-900"}`}
@@ -166,13 +174,26 @@ export default function GradeCalculator() {
                 </button>
               ))}
             </div>
-            <div className="flex gap-2 text-xs">
-              <button type="button" onClick={() => usePreset(THCS_SUBJECTS)} className="rounded-lg border border-slate-200 px-2.5 py-1.5 font-medium text-slate-700 hover:bg-slate-50">
-                Môn THCS
+            <div className="flex flex-wrap items-center gap-2 text-xs">
+              <button
+                type="button"
+                onClick={() => usePreset("thcs", THCS_SUBJECTS)}
+                className={`rounded-lg border px-2.5 py-1.5 font-medium ${pendingPreset === "thcs" ? "border-amber-400 bg-amber-50 text-amber-900" : "border-slate-200 text-slate-700 hover:bg-slate-50"}`}
+              >
+                {pendingPreset === "thcs" ? "Bấm lại để đổi sang THCS" : "Môn THCS"}
               </button>
-              <button type="button" onClick={() => usePreset(THPT_SUBJECTS)} className="rounded-lg border border-slate-200 px-2.5 py-1.5 font-medium text-slate-700 hover:bg-slate-50">
-                Môn THPT
+              <button
+                type="button"
+                onClick={() => usePreset("thpt", THPT_SUBJECTS)}
+                className={`rounded-lg border px-2.5 py-1.5 font-medium ${pendingPreset === "thpt" ? "border-amber-400 bg-amber-50 text-amber-900" : "border-slate-200 text-slate-700 hover:bg-slate-50"}`}
+              >
+                {pendingPreset === "thpt" ? "Bấm lại để đổi sang THPT" : "Môn THPT"}
               </button>
+              {pendingPreset && (
+                <button type="button" onClick={() => setPendingPreset(null)} className="rounded-lg px-2 py-1.5 text-slate-500 hover:text-slate-800">
+                  Huỷ
+                </button>
+              )}
             </div>
           </div>
 
@@ -335,16 +356,35 @@ export default function GradeCalculator() {
             <button type="button" onClick={addSubject} className="inline-flex min-h-10 items-center gap-2 rounded-lg border border-dashed border-slate-300 px-3 text-sm font-medium text-slate-700 hover:bg-white">
               <Plus className="h-4 w-4" /> Thêm môn
             </button>
-            <button
-              type="button"
-              onClick={() => {
-                if (window.confirm(`Xoá toàn bộ điểm ${term === "hk1" ? "Học kỳ I" : "Học kỳ II"}?`))
-                  setState((p) => ({ ...p, subjects: p.subjects.map((s) => ({ ...s, [term]: emptyTerm() })) }));
-              }}
-              className="inline-flex min-h-10 items-center gap-2 rounded-lg px-3 text-sm font-medium text-slate-500 hover:bg-white hover:text-slate-800"
-            >
-              <RotateCcw className="h-4 w-4" /> Xoá điểm học kỳ này
-            </button>
+            {confirmClearTerm ? (
+              <div className="inline-flex items-center gap-1.5">
+                <button
+                  type="button"
+                  onClick={() => {
+                    setState((p) => ({ ...p, subjects: p.subjects.map((s) => ({ ...s, [term]: emptyTerm() })) }));
+                    setConfirmClearTerm(false);
+                  }}
+                  className="inline-flex min-h-10 items-center gap-2 rounded-lg border border-rose-300 bg-rose-50 px-3 text-sm font-semibold text-rose-700 hover:bg-rose-100"
+                >
+                  <RotateCcw className="h-4 w-4" /> Xác nhận xoá {term === "hk1" ? "HK I" : "HK II"}
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setConfirmClearTerm(false)}
+                  className="inline-flex min-h-10 items-center rounded-lg px-2.5 text-sm text-slate-500 hover:text-slate-800"
+                >
+                  Huỷ
+                </button>
+              </div>
+            ) : (
+              <button
+                type="button"
+                onClick={() => setConfirmClearTerm(true)}
+                className="inline-flex min-h-10 items-center gap-2 rounded-lg px-3 text-sm font-medium text-slate-500 hover:bg-white hover:text-slate-800"
+              >
+                <RotateCcw className="h-4 w-4" /> Xoá điểm học kỳ này
+              </button>
+            )}
           </div>
         </section>
       )}

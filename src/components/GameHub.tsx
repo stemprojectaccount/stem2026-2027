@@ -75,7 +75,7 @@ function AccessChips({ a }: { a: GameManifest["access"] }) {
       {chips.map(([label, demand]) => (
         <li
           key={label}
-          className={demand ? "font-semibold text-amber-800 [html.ss-dark_&]:text-amber-200" : undefined}
+          className={demand ? "font-semibold text-amber-800" : undefined}
         >
           {label}
         </li>

@@ -3,7 +3,6 @@ import { HeartHandshake, Hand, Mic, Check, Clock, Ear, Eye, MessageSquareText, R
 import { openTool } from "../../features/tools/openTool";
 import { DEFAULT_SUPPORT, setSupportNeed, setSupportProfile as setLocalSupport, useSupportNeed, useSupportProfile, type SupportNeed, type SupportProfile, type TimeMode } from "../../lib/support/profile";
 import { canVibrate, signalFeedback } from "../../lib/support/feedback";
-import { speakVi } from "../../features/tools/conversation/speakVi";
 import { clearTrialLog, getTrialCode, readTrialLog, setTrialCode, summarizeTrial, trialCsv } from "../../lib/support/trialLog";
 
 type Pack = { id: string; icon: React.ComponentType<{ className?: string }>; label: string; patch: Partial<SupportProfile> };
@@ -19,7 +18,7 @@ const AREAS: { id: string; title: string; hint: string; packs: Pack[]; talkTool?
     hint: "Khi tay khó bấm nhanh, bấm trúng nút nhỏ",
     packs: [
       { id: "tap", icon: TimerOff, label: "Không tính giờ", patch: { timeMode: "off" } },
-      { id: "voice", icon: Mic, label: "Ra lệnh bằng giọng nói", patch: { voiceAssistant: true } },
+      { id: "voice", icon: Mic, label: "Ra lệnh bằng giọng nói", patch: { voiceAssistant: true, voicePanel: true } },
     ],
   },
 ];
@@ -134,7 +133,6 @@ export function SupportPacks({
                         (k) => !PACKS.some((o) => o.id !== id && k in o.patch && packOn(p, o.patch)),
                       );
                       set(on ? Object.fromEntries(keys.map((k) => [k, DEFAULT_SUPPORT[k]])) : patch);
-                      if (!on && !remote) speakVi(label);
                     }}
                     className={`${tile} ${on ? "border-[#0f766e] bg-[#0f766e] text-white" : "border-[#b2ebe2] bg-white text-slate-800 hover:border-[#0f766e]"}`}
                   >
@@ -190,8 +188,12 @@ export default function SupportSettingsCard({ value, onChange }: { value?: Suppo
   const myNeed = useSupportNeed();
   const need = remote ? null : myNeed; // a parent's card always shows everything
 
-  // Support mode (one difficulty picked): a short card, a few big switches only, nothing to fine-tune
+  // Support mode (one difficulty picked): a short card, a few big switches only, plus a clear exit back to normal mode
   if (need) {
+    const exitToNormalMode = () => {
+      setSupportNeed(null);
+      setSupportProfile({ ...DEFAULT_SUPPORT });
+    };
     return (
       <section className="space-y-2.5" aria-labelledby="support-card-title">
         <h3 id="support-card-title" className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-slate-800">
@@ -208,7 +210,7 @@ export default function SupportSettingsCard({ value, onChange }: { value?: Suppo
                 role="radio"
                 aria-checked={need === id}
                 data-toggle-badge
-                onClick={() => setSupportNeed(id)}
+                onClick={() => (need === id ? exitToNormalMode() : setSupportNeed(id))}
                 className={`${tile} ${need === id ? "border-[#0f766e] bg-[#0f766e] text-white" : "border-[#b2ebe2] bg-white text-slate-800 hover:border-[#0f766e]"}`}
               >
                 <Icon className="h-7 w-7" />
@@ -224,7 +226,7 @@ export default function SupportSettingsCard({ value, onChange }: { value?: Suppo
               </>
             ) : (
               <>
-                <Toggle id="support-voice" on={p.voiceAssistant} onChange={(v) => setSupportProfile({ voiceAssistant: v })} icon={Mic} title="Ra lệnh bằng giọng nói" desc="Nói “Này SmartStudy”, rồi nói việc bạn muốn làm, ví dụ “mở bài học”." />
+                <Toggle id="support-voice" on={p.voiceAssistant} onChange={(v) => setSupportProfile({ voiceAssistant: v, voicePanel: v ? true : p.voicePanel })} icon={Mic} title="Ra lệnh bằng giọng nói" desc="Gọi trước “Này SmartStudy” (hoặc ngắn gọn “Này Smart” / “Hey Smart”) để mở bài học, cuộn chậm bài học hoặc hỏi AI bằng tiếng Việt & tiếng Anh." />
                 <Toggle id="support-time" on={p.timeMode === "off"} onChange={(v) => setSupportProfile({ timeMode: v ? "off" : "normal" })} icon={TimerOff} title="Không tính giờ" desc="Bỏ đồng hồ khi làm bài." />
               </>
             )}
@@ -238,6 +240,14 @@ export default function SupportSettingsCard({ value, onChange }: { value?: Suppo
               <MessageSquareText className="h-5 w-5 text-[#13808a]" /> Gõ thay nói
             </button>
           )}
+          <button
+            type="button"
+            onClick={exitToNormalMode}
+            className="mt-2.5 flex min-h-[46px] w-full items-center justify-center gap-2 rounded-2xl border border-slate-300 bg-white px-3 text-sm font-bold text-slate-800 transition-colors hover:border-[#0f766e] hover:text-[#0f766e] cursor-pointer"
+          >
+            <RotateCcw className="h-4 w-4" />
+            <span>Quay về chế độ thường</span>
+          </button>
           <TrialSection />
         </div>
       </section>
@@ -349,10 +359,10 @@ export default function SupportSettingsCard({ value, onChange }: { value?: Suppo
           <Toggle
             id="support-voice"
             on={p.voiceAssistant}
-            onChange={(v) => setSupportProfile({ voiceAssistant: v })}
+            onChange={(v) => setSupportProfile({ voiceAssistant: v, voicePanel: v ? true : p.voicePanel })}
             icon={Mic}
-            title="Trợ lý giọng nói (luôn nghe)"
-            desc="Gọi “Này SmartStudy” rồi nói “mở trò chơi”, “cuộn xuống”, “quay lại”, “chọn đáp án B” hoặc hỏi bài. Nhận giọng ngay trong máy, không cần mạng, không gửi tiếng nói đi đâu."
+            title="Trợ lý giọng nói rảnh tay"
+            desc="Gọi trước “Này SmartStudy” (hoặc ngắn gọn “Này Smart” / “Hey Smart”) để mở học bài, bản đồ tri thức, cuộn chậm bài học hoặc hỏi AI (hỗ trợ cả tiếng Việt & tiếng Anh, không chạy ngoài sảnh đăng nhập)."
           />
           {p.voiceAssistant && (
             <Toggle
@@ -360,8 +370,8 @@ export default function SupportSettingsCard({ value, onChange }: { value?: Suppo
               on={p.voicePanel}
               onChange={(v) => setSupportProfile({ voicePanel: v })}
               icon={Mic}
-              title="Hiện ô giọng nói"
-              desc="Hiện ô nhỏ ở góc màn hình cho thấy máy đang nghe bạn nói gì. Tắt thì trợ lý vẫn luôn nghe và đọc to câu trả lời."
+              title="Hiện nút trạng thái giọng nói"
+              desc="Hiện nút nhỏ ở góc dưới bên trái để xem trạng thái nghe, điều chỉnh cuộn chậm hoặc tắt nhanh."
             />
           )}
         </div>
@@ -397,6 +407,7 @@ function TrialSection() {
   const [code, setCode] = React.useState(getTrialCode);
   const [rows, setRows] = React.useState(() => readTrialLog().length);
   const [msg, setMsg] = React.useState("");
+  const [confirmClear, setConfirmClear] = React.useState(false);
 
   const exportCsv = async () => {
     const csv = trialCsv();
@@ -442,19 +453,39 @@ function TrialSection() {
         <button type="button" disabled={!rows} onClick={exportCsv} className="min-h-[40px] rounded-xl border border-[#0f766e] bg-white px-3 text-xs font-bold text-[#134e4a] disabled:opacity-50">
           Xuất CSV
         </button>
-        <button
-          type="button"
-          disabled={!rows}
-          onClick={() => {
-            if (!window.confirm(`Xoá ${rows} dòng số liệu trên máy này? Không lấy lại được.`)) return;
-            clearTrialLog();
-            setRows(0);
-            setMsg("Đã xoá số liệu.");
-          }}
-          className="min-h-[40px] rounded-xl border border-slate-300 bg-white px-3 text-xs font-bold text-slate-700 disabled:opacity-50"
-        >
-          Xoá số liệu
-        </button>
+        {confirmClear ? (
+          <>
+            <button
+              type="button"
+              disabled={!rows}
+              onClick={() => {
+                clearTrialLog();
+                setRows(0);
+                setConfirmClear(false);
+                setMsg("Đã xoá số liệu.");
+              }}
+              className="min-h-[40px] rounded-xl border border-rose-300 bg-rose-50 px-3 text-xs font-bold text-rose-700 disabled:opacity-50"
+            >
+              Xác nhận xoá {rows} dòng
+            </button>
+            <button
+              type="button"
+              onClick={() => setConfirmClear(false)}
+              className="min-h-[40px] rounded-xl border border-slate-300 bg-white px-3 text-xs font-bold text-slate-600"
+            >
+              Huỷ
+            </button>
+          </>
+        ) : (
+          <button
+            type="button"
+            disabled={!rows}
+            onClick={() => setConfirmClear(true)}
+            className="min-h-[40px] rounded-xl border border-slate-300 bg-white px-3 text-xs font-bold text-slate-700 disabled:opacity-50"
+          >
+            Xoá số liệu
+          </button>
+        )}
       </div>
       {msg && (
         <p className="mt-2 text-xs text-slate-700" role="status">

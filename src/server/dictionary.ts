@@ -14,6 +14,8 @@ import path from "path";
 import type { AiClient } from "./aiPool";
 import { allow as rateAllow } from "./rateLimit";
 import { EDGE_VOICES, edgeSpeakVoice } from "./edgeTts";
+import { googleSpeak, googleSpeakMixed } from "./googleTts";
+import { fetchOxfordPronunciation } from "./oxfordAudio";
 import type { DictEntry, TranslateResult, Cefr } from "../features/dictionary/types";
 import { ENGLISH_UNITS, GAME_GRADES } from "../data/gameCurriculum";
 import { TEXTBOOK_WORDS } from "../data/textbookWords";
@@ -99,8 +101,21 @@ export async function fetchFreeDictionary(word: string, fetchImpl: typeof fetch 
     if (!res.ok) return null;
     const data: any = await res.json();
     if (!Array.isArray(data) || !data.length) return null;
+    const isRareSense = (def: string) => /^\s*\((?:collective|archaic|obsolete|historical|rare|slang|dialect)\b/i.test(def);
+    const entryScore = (entry: any) => {
+      const meanings = Array.isArray(entry?.meanings) ? entry.meanings : [];
+      let totalDefs = 0;
+      let rareHead = 0;
+      for (const m of meanings) {
+        const defs = Array.isArray(m?.definitions) ? m.definitions : [];
+        totalDefs += defs.length;
+        if (defs[0]?.definition && isRareSense(String(defs[0].definition))) rareHead++;
+      }
+      return totalDefs * 10 - rareHead * 25;
+    };
+    const ordered = [...data].sort((a, b) => entryScore(b) - entryScore(a));
     const out: FreeDictData = { meanings: [], synonyms: [], antonyms: [] };
-    for (const entry of data) {
+    for (const entry of ordered) {
       if (!out.ipa && entry.phonetic) out.ipa = entry.phonetic;
       for (const p of entry.phonetics || []) {
         const audio = String(p.audio || "");
@@ -114,9 +129,13 @@ export async function fetchFreeDictionary(word: string, fetchImpl: typeof fetch 
         if (!out.ipa && p.text) out.ipa = p.text;
       }
       for (const m of entry.meanings || []) {
+        const rawDefs = Array.isArray(m.definitions) ? m.definitions : [];
+        const sortedDefs = [...rawDefs].sort(
+          (a: any, b: any) => (isRareSense(String(a?.definition || "")) ? 1 : 0) - (isRareSense(String(b?.definition || "")) ? 1 : 0),
+        );
         out.meanings.push({
           pos: String(m.partOfSpeech || ""),
-          definitions: (m.definitions || []).slice(0, 3).map((d: any) => ({ def: clip(d.definition, 240), example: d.example ? clip(d.example, 160) : undefined })),
+          definitions: sortedDefs.slice(0, 3).map((d: any) => ({ def: clip(d.definition, 240), example: d.example ? clip(d.example, 160) : undefined })),
         });
         out.synonyms.push(...(m.synonyms || []));
         out.antonyms.push(...(m.antonyms || []));
@@ -130,6 +149,74 @@ export async function fetchFreeDictionary(word: string, fetchImpl: typeof fetch 
   } finally {
     clearTimeout(timer);
   }
+}
+
+const POS_VI_MAP: Record<string, string> = {
+  noun: "Danh từ",
+  verb: "Động từ",
+  adjective: "Tính từ",
+  adverb: "Phó từ",
+  pronoun: "Đại từ",
+  preposition: "Giới từ",
+  conjunction: "Liên từ",
+  interjection: "Thán từ",
+  determiner: "Hạn định từ",
+  exclamation: "Thán từ",
+};
+
+const VI_CHAR_RE = /[ÀÁÂÃÈÉÊÌÍÒÓÔÕÙÚÝàáâãèéêìíòóôõùúýĂăĐđĨĩŨũƠơƯưẠ-ỹ]/;
+
+async function translateViaMyMemory(
+  text: string,
+  from: "auto" | "en" | "vi",
+  to: "en" | "vi",
+  fetchImpl: typeof fetch,
+): Promise<{ translation: string; detectedLang: "en" | "vi" } | null> {
+  const detectedLang: "en" | "vi" = from === "en" || from === "vi" ? from : VI_CHAR_RE.test(text) ? "vi" : "en";
+  const src = detectedLang;
+  const dst = to;
+  if (src === dst) return { translation: text, detectedLang };
+
+  // MyMemory enforces ~500 byte queries; split long text at line/sentence boundaries
+  const segments: string[] = [];
+  for (const para of text.split(/\n/)) {
+    const trimmed = para.trim();
+    if (!trimmed) {
+      segments.push("");
+      continue;
+    }
+    if (trimmed.length <= 420) {
+      segments.push(trimmed);
+      continue;
+    }
+    let cur = "";
+    for (const piece of trimmed.split(/(?<=[.!?…;])\s+/)) {
+      if ((cur ? `${cur} ${piece}` : piece).length <= 420) {
+        cur = cur ? `${cur} ${piece}` : piece;
+      } else {
+        if (cur) segments.push(cur);
+        cur = piece.slice(0, 420);
+      }
+    }
+    if (cur) segments.push(cur);
+  }
+
+  const out: string[] = [];
+  for (const seg of segments) {
+    if (!seg) {
+      out.push("");
+      continue;
+    }
+    const url = `https://api.mymemory.translated.net/get?q=${encodeURIComponent(seg)}&langpair=${src}|${dst}`;
+    const r = await fetchImpl(url, { signal: AbortSignal.timeout(5000) });
+    if (!r.ok) return null;
+    const data: any = await r.json();
+    const translated = String(data?.responseData?.translatedText || "").trim();
+    if (!translated || /^MYMEMORY WARNING/i.test(translated)) return null;
+    out.push(translated);
+  }
+  const combined = out.join("\n").trim();
+  return combined ? { translation: clip(combined, 6000), detectedLang } : null;
 }
 
 // ---------- AI ----------
@@ -219,12 +306,13 @@ export function buildEntry(word: string, fd: FreeDictData | null, ai: any | null
     }))
     .filter((p) => p.senses.length);
 
-  // AI unavailable: still show the English dictionary data
+  // AI unavailable: still show the English dictionary data with Vietnamese part-of-speech labels
   if (!partsOfSpeech.length && fd?.meanings.length) {
     for (const m of fd.meanings.slice(0, 3)) {
+      const posKey = m.pos.toLowerCase();
       partsOfSpeech.push({
         pos: m.pos,
-        posVi: "",
+        posVi: POS_VI_MAP[posKey] || "",
         senses: m.definitions.slice(0, 2).map((d) => ({ meaningVi: "", meaningEn: d.def, examples: d.example ? [{ en: d.example, vi: "" }] : [] })),
       });
     }
@@ -315,6 +403,20 @@ export function registerDictionaryRoutes(app: Express, ai: AiClient, opts: { dat
         error: fd === null && aiData === null ? "Chưa tra được từ này, thử lại sau." : `Không tìm thấy "${word}".`,
       });
     }
+    // When AI is unavailable, translate the top English definitions via free MyMemory so Vietnamese meanings appear
+    if (!entry.source.includes("ai")) {
+      const missingSenses = entry.partsOfSpeech.flatMap((p) => p.senses).filter((s) => !s.meaningVi && s.meaningEn).slice(0, 3);
+      await Promise.all(
+        missingSenses.map(async (sense) => {
+          try {
+            const tr = await translateViaMyMemory(sense.meaningEn!, "en", "vi", fetchImpl);
+            if (tr?.translation) sense.meaningVi = clip(tr.translation, 200);
+          } catch {
+            // keep English definition if translation fails
+          }
+        }),
+      );
+    }
     // Only keep complete entries (with Vietnamese meanings) in the long cache
     if (entry.source.includes("ai")) {
       entries.set(word, entry);
@@ -373,37 +475,74 @@ export function registerDictionaryRoutes(app: Express, ai: AiClient, opts: { dat
       translations.set(key, result);
       return res.json({ success: true, result });
     } catch (err: any) {
-      console.warn("[dict] translate failed:", String(err?.message || err).slice(0, 160));
+      console.warn("[dict] AI translate failed, trying MyMemory:", String(err?.message || err).slice(0, 160));
+      try {
+        const free = await translateViaMyMemory(text, from, to, fetchImpl);
+        if (free) {
+          const result: TranslateResult = {
+            translation: free.translation,
+            detectedLang: free.detectedLang,
+            notes: ["Bản dịch nhanh bằng MyMemory (miễn phí)."],
+            alternatives: [],
+          };
+          translations.set(key, result);
+          return res.json({ success: true, result });
+        }
+      } catch {
+        // fall through to 503
+      }
       return res.status(503).json({ success: false, error: "Chưa dịch được lúc này. Kiểm tra mạng hoặc thử lại sau." });
     }
   });
 
   app.get("/api/dict/tts", async (req, res) => {
     const text = clip(req.query.text, 400);
-    const lang = req.query.lang === "en-GB" ? "en-GB" : "en-US";
+    const rawLang = String(req.query.lang || "en-US").trim().toLowerCase();
+    const lang: "en-US" | "en-GB" | "vi" =
+      rawLang === "vi" || rawLang === "vi-vn"
+        ? "vi"
+        : rawLang === "en-gb" || rawLang === "uk"
+          ? "en-GB"
+          : "en-US";
     const slow = req.query.slow === "1";
-    if (!text || !/^[\x20-\x7E’]+$/.test(text)) return res.status(400).json({ error: "Văn bản không hợp lệ." });
+    if (!text || /[\x00-\x08\x0B\x0C\x0E-\x1F\x7F]/.test(text)) {
+      return res.status(400).json({ error: "Văn bản không hợp lệ." });
+    }
     const key = `${lang}|${slow}|${text}`;
     let buf = ttsCache.get(key);
     if (!buf) {
-      // natural neural voice first (Ava US / Sonia UK), then the older Google voice
-      // normal conversational pace, a little under native speed (Multilingual Ava for US, Sonia for UK)
-      buf = await edgeSpeakVoice(text, EDGE_VOICES[lang], slow ? "-35%" : "-8%")
-        .catch(() => (lang === "en-US" ? edgeSpeakVoice(text, "en-US-AvaNeural", slow ? "-35%" : "-8%") : undefined))
-        .catch(() => undefined);
-      if (buf) ttsCache.set(key, buf);
+      const hasViChars = /[ÀÁÂÃÈÉÊÌÍÒÓÔÕÙÚÝàáâãèéêìíòóôõùúýĂăĐđĨĩŨũƠơƯưẠ-ỹ]/.test(text);
+      // 1. Official Oxford Learner's Dictionaries studio voice for single English words (normal speed)
+      if (!slow && !hasViChars && (lang === "en-US" || lang === "en-GB")) {
+        buf = (await fetchOxfordPronunciation(text, lang, fetchImpl)) || undefined;
+        if (buf) ttsCache.set(key, buf);
+      }
+      // 2. Google Text-to-Speech (chunked cleanly for sentences, slow pronunciation, Vietnamese, and mixed Vi+En)
+      if (!buf) {
+        try {
+          if (lang === "vi" || hasViChars) {
+            buf = await googleSpeakMixed(text, {
+              slow,
+              englishAccent: lang === "en-GB" ? "en-GB" : "en-US",
+              preferEnglishShortWords: lang !== "vi",
+              fetchImpl,
+            });
+          } else {
+            buf = await googleSpeak(text, lang, slow, fetchImpl);
+          }
+          if (buf) ttsCache.set(key, buf);
+        } catch {
+          // 3. Fallback to Neural Edge TTS if Google TTS is unavailable
+          const edgeVoice = lang === "vi" ? EDGE_VOICES.Lan : EDGE_VOICES[lang];
+          buf = await edgeSpeakVoice(text, edgeVoice, slow ? "-35%" : "-8%")
+            .catch(() => (lang === "en-US" ? edgeSpeakVoice(text, "en-US-AvaNeural", slow ? "-35%" : "-8%") : undefined))
+            .catch(() => undefined);
+          if (buf) ttsCache.set(key, buf);
+        }
+      }
     }
     if (!buf) {
-      try {
-        // Unofficial endpoint (same one the Vietnamese read-aloud used): last resort only.
-        const url = `https://translate.googleapis.com/translate_tts?ie=UTF-8&client=tw-ob&tl=${lang === "en-GB" ? "en-GB" : "en-US"}&ttsspeed=${slow ? "0.3" : "1"}&q=${encodeURIComponent(text)}`;
-        const r = await fetchImpl(url, { headers: { "User-Agent": "Mozilla/5.0", Referer: "https://translate.google.com/" } });
-        if (!r.ok) throw new Error(`HTTP ${r.status}`);
-        buf = Buffer.from(await r.arrayBuffer());
-        ttsCache.set(key, buf);
-      } catch {
-        return res.status(503).json({ error: "Chưa đọc được lúc này." });
-      }
+      return res.status(503).json({ error: "Chưa đọc được lúc này." });
     }
     res.setHeader("Content-Type", "audio/mpeg");
     res.setHeader("Cache-Control", "public, max-age=604800");

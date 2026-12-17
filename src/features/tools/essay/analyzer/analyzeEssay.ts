@@ -63,6 +63,13 @@ export function analyzeEssay(
     options.minPhraseRepeatCount ?? DEFAULT_ANALYSIS_OPTIONS.minPhraseRepeatCount;
 
   const { paragraphs, sentences, words } = segmentText(text);
+  const sentenceLanguages = new Map<number, DetectedLanguage>();
+  for (const s of sentences) {
+    sentenceLanguages.set(
+      s.globalIndex,
+      languagePref === 'vi' || languagePref === 'en' ? languagePref : detectLanguage(s.text)
+    );
+  }
   const wordCount = words.length;
   const sentenceCount = sentences.length;
   const paragraphCount = paragraphs.length;
@@ -102,6 +109,7 @@ export function analyzeEssay(
     maxSentenceWords,
     minWordRepeatCount,
     minPhraseRepeatCount,
+    sentenceLanguages,
   });
 
   const matchedCriteriaCount = criteriaResults.filter(

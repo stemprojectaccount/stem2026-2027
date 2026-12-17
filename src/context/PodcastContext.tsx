@@ -64,8 +64,8 @@ export function PodcastProvider({
   const [currentEpisode, setCurrentEpisode] = useState<PodcastEpisode | null>(null);
   const [isPlaying, setIsPlaying] = useState<boolean>(false);
   const [currentLineIndex, setCurrentLineIndex] = useState<number>(0);
-  // Mặc định tốc độ chậm (0.75x) giúp người học nghe tiếng Việt rõ từng chữ, dễ thấm kiến thức
-  const [playbackSpeed, setPlaybackSpeed] = useState<number>(0.75);
+  // Mặc định tốc độ chuẩn 1.0x để nghe tự nhiên (người học vẫn có thể chỉnh 0.5x / 0.75x / 1.25x)
+  const [playbackSpeed, setPlaybackSpeed] = useState<number>(1.0);
   const [availableVoices, setAvailableVoices] = useState<SpeechSynthesisVoice[]>([]);
   const [hasSpeechSupport, setHasSpeechSupport] = useState<boolean>(true);
 

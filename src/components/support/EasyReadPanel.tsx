@@ -39,7 +39,7 @@ function remember(l: Lesson, r: EasyRead) {
   }
 }
 
-export default function EasyReadPanel({ lesson, dark }: { lesson: Lesson; dark?: boolean }) {
+export default function EasyReadPanel({ lesson }: { lesson: Lesson }) {
   const [data, setData] = useState<EasyRead | null>(() => cached(lesson));
   const [open, setOpen] = useState<"" | "easy" | "figures">("");
   const [busy, setBusy] = useState(false);
@@ -82,12 +82,10 @@ export default function EasyReadPanel({ lesson, dark }: { lesson: Lesson; dark?:
     `inline-flex min-h-11 items-center gap-2 rounded-xl border px-3.5 text-sm font-bold transition-colors ${
       on
         ? "border-[#0f766e] bg-[#0f766e] text-white"
-        : dark
-        ? "border-slate-700 bg-slate-900 text-sky-100 hover:bg-slate-800"
         : "border-[#b2ebe2] bg-white text-[#134e4a] hover:bg-[#f0fdfa]"
     }`;
-  const box = `mt-3 rounded-2xl border p-4 ${dark ? "border-slate-700 bg-slate-900 text-slate-100" : "border-[#b2ebe2] bg-[#f5f9ff] text-slate-800"}`;
-  const muted = dark ? "text-slate-300" : "text-slate-600";
+  const box = "mt-3 rounded-2xl border p-4 border-[#b2ebe2] bg-[#f5f9ff] text-slate-800";
+  const muted = "text-slate-600";
 
   return (
     <section aria-label="Hỗ trợ đọc bài" className="mb-6">
@@ -110,7 +108,7 @@ export default function EasyReadPanel({ lesson, dark }: { lesson: Lesson; dark?:
             <p className={`text-xs ${muted}`}>
               {open === "easy" ? "Viết lại bằng câu ngắn. Bài gốc vẫn ở ngay bên dưới." : "Cụm từ nói bóng trong bài: nghĩa đen, ý thật và vì sao viết vậy."} Do AI viết, thấy lạ thì hỏi thầy cô nhé.
             </p>
-            <button type="button" onClick={() => setOpen("")} aria-label="Đóng" className={`shrink-0 rounded-lg p-2 ${dark ? "hover:bg-slate-800" : "hover:bg-[#ccfbf1]"}`}>
+            <button type="button" onClick={() => setOpen("")} aria-label="Đóng" className="shrink-0 rounded-lg p-2 hover:bg-[#ccfbf1]">
               <X className="h-4 w-4" aria-hidden />
             </button>
           </div>
@@ -123,7 +121,7 @@ export default function EasyReadPanel({ lesson, dark }: { lesson: Lesson; dark?:
           ) : (
             <ul className="space-y-3">
               {data.figures.map((f) => (
-                <li key={f.phrase} className={`rounded-xl border p-3 ${dark ? "border-slate-700" : "border-[#b2ebe2] bg-white"}`}>
+                <li key={f.phrase} className="rounded-xl border p-3 border-[#b2ebe2] bg-white">
                   <p className="font-extrabold">“{f.phrase}”</p>
                   <dl className="mt-1 grid gap-1 text-sm sm:grid-cols-[7.5rem_1fr]">
                     <dt className={`font-bold ${muted}`}>Nghĩa đen</dt>

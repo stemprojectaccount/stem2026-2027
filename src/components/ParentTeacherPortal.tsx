@@ -157,7 +157,37 @@ interface ParentTeacherPortalProps {
   onLogin?: () => void;
 }
 
-export default function ParentTeacherPortal(_: ParentTeacherPortalProps) {
+export default function ParentTeacherPortal({ user, onLogin }: ParentTeacherPortalProps) {
+  if (!user) {
+    return (
+      <div className="animate-fade-in pb-16">
+        <section
+          aria-labelledby="parent-guest-title"
+          className="mx-auto max-w-2xl rounded-3xl border border-[#b2ebe2] bg-white p-6 text-center shadow-xs sm:p-8"
+        >
+          <div className="mx-auto mb-4 flex h-14 w-14 items-center justify-center rounded-2xl bg-[#f0fdfa] text-[#0f766e]">
+            <Lock className="h-7 w-7" aria-hidden />
+          </div>
+          <h1 id="parent-guest-title" className="ss-page-title">
+            Báo cáo phụ huynh cần đăng nhập
+          </h1>
+          <p className="mx-auto mt-3 max-w-lg text-sm leading-relaxed text-slate-600 sm:text-base">
+            Bạn đang dùng chế độ Khách nên chưa thể đồng bộ báo cáo học tập hoặc nhận lời nhắn từ phụ huynh. Hãy đăng nhập tài khoản để xem báo cáo và kết nối gia đình.
+          </p>
+          {onLogin && (
+            <button
+              type="button"
+              onClick={onLogin}
+              className="mt-5 inline-flex min-h-[44px] items-center justify-center gap-2 rounded-2xl bg-[#0f766e] px-6 py-2.5 text-sm font-bold text-white shadow-xs transition-colors hover:bg-[#134e4a] whitespace-nowrap cursor-pointer"
+            >
+              Đăng nhập ngay
+            </button>
+          )}
+        </section>
+      </div>
+    );
+  }
+
   return (
     <div className="animate-fade-in pb-16">
       <StudentParentInbox />

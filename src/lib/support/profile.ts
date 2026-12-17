@@ -63,8 +63,8 @@ export const DEFAULT_SUPPORT: SupportProfile = {
   readingRuler: false,
   softBackground: false,
   breakReminder: false,
-  voiceAssistant: false, // off by default since 12/2026: always-on wake word misfired in the lobby
-  voicePanel: false,
+  voiceAssistant: true, // hands-free voice assistant (active only after entering app, never in auth lobby)
+  voicePanel: true,
   handSigns: false,
 };
 
@@ -91,12 +91,15 @@ export function supportSeconds(base: number, p: SupportProfile = getSupportProfi
 const KEY = "smartstudy_support_v1";
 export const SUPPORT_CHANGED = "smartstudy-support-changed";
 
-// One-time: turn off the voice assistant that older versions saved as on by default (12/2026).
+// One-time migration: re-enable the fixed, lobby-safe voice assistant (only outside hearing-support mode).
 try {
-  if (!localStorage.getItem("smartstudy_voice_off_v1")) {
+  if (!localStorage.getItem("smartstudy_voice_fixed_v2")) {
     const v = JSON.parse(localStorage.getItem(KEY) || "null");
-    if (v && typeof v === "object" && v.voiceAssistant) localStorage.setItem(KEY, JSON.stringify({ ...v, voiceAssistant: false }));
-    localStorage.setItem("smartstudy_voice_off_v1", "1");
+    const isHearing = localStorage.getItem("smartstudy_learning_mode") === "support" && localStorage.getItem("smartstudy_support_need") === "hearing";
+    if (v && typeof v === "object" && !isHearing) {
+      localStorage.setItem(KEY, JSON.stringify({ ...v, voiceAssistant: true, voicePanel: true }));
+    }
+    localStorage.setItem("smartstudy_voice_fixed_v2", "1");
   }
 } catch {
   // storage blocked: nothing saved to migrate
@@ -117,7 +120,7 @@ export function getSupportProfile(): SupportProfile {
 }
 
 export function setSupportProfile(patch: Partial<SupportProfile>): SupportProfile {
-  const next = { ...getSupportProfile(), updatedAt: Date.now(), ...patch };
+  const next = { ...getSupportProfile(), updatedAt: Date.now(), ...patch, ...RETIRED };
   try {
     localStorage.setItem(KEY, JSON.stringify(next));
   } catch {
@@ -181,8 +184,8 @@ export type SupportNeed = "hearing" | "motor";
 export const NEED_PATCH: Record<SupportNeed, Partial<SupportProfile>> = {
   // hard of hearing: see and feel instead of hear; no voice assistant (it talks back out loud)
   hearing: { visualFeedback: true, vibration: true, voiceAssistant: false, voicePanel: false, timeMode: "normal" },
-  // hard to move / tap: speak instead of tap, no clock
-  motor: { visualFeedback: false, vibration: false, voiceAssistant: true, timeMode: "off" },
+  // hard to move / tap: hands-free voice control + no clock
+  motor: { visualFeedback: false, vibration: false, voiceAssistant: true, voicePanel: true, timeMode: "off" },
 };
 
 /** Saves support mode + its difficulty and applies only that difficulty's help. */

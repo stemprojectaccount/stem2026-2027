@@ -58,6 +58,7 @@ import { UserAvatar } from "./UserAvatar";
 import WeeklyGoalProgressRing from "./WeeklyGoalProgressRing";
 import { usePodcast } from "../context/PodcastContext";
 import LiftCard from "./LiftCard";
+import { RollingNumber } from "./ui/MotionPrimitives";
 
 // Trang chủ › "Môn học của bạn": each subject its own colour (design template-ket-hop.html .luoi-mon)
 // tint = the pastel tile (mẫu 11 "Môn học của bạn"), bar = progress colour
@@ -606,7 +607,7 @@ export default function Dashboard({
     if (currentActiveLesson) {
       onSelectLesson(currentActiveLesson);
     } else {
-      onSelectTab("review");
+      onSelectTab("learn");
     }
   };
 
@@ -636,11 +637,15 @@ export default function Dashboard({
             </div>
           )}
           <div className="mt-4 flex flex-wrap items-center gap-3">
-            <button type="button" onClick={openCurrentLesson} className="ss-action">
-              {currentActiveLesson ? "Học tiếp" : "Chọn bài đầu tiên"} <ArrowRight className="size-4" aria-hidden="true" />
+            <button type="button" onClick={openCurrentLesson} className="btn-base ss-action">
+              <span>{currentActiveLesson ? "Học tiếp" : "Chọn bài đầu tiên"}</span>
+              <ArrowRight className="size-4 ss-icon-next" aria-hidden="true" />
             </button>
             {currentActiveLesson && (
-              <button type="button" onClick={() => onSelectTab("review")} className="ss-action-outline">Thư viện</button>
+              <button type="button" onClick={() => onSelectTab("knowledge-map")} className="btn-base ss-action-outline">
+                <Compass className="size-4 ss-icon-spin" aria-hidden="true" />
+                <span>Bản đồ tri thức</span>
+              </button>
             )}
           </div>
         </div>
@@ -648,9 +653,9 @@ export default function Dashboard({
       </section>
 
       <ul aria-label="Thông tin học tập" className="flex flex-wrap gap-x-6 gap-y-2 border-b border-teal-100 pb-4 text-xs text-slate-700">
-        <li className="flex items-center gap-1.5"><Flame className="size-4 text-amber-600" aria-hidden="true" /><strong>{streakDays}</strong> ngày liên tiếp</li>
-        <li><strong>{completedLessonsCount}/{weeklyGoal}</strong> bài theo mục tiêu tuần</li>
-        <li><strong>{(progress.points || 0).toLocaleString("vi-VN")}</strong> XP</li>
+        <li className="flex items-center gap-1.5"><Flame className="size-4 text-amber-600" aria-hidden="true" /><strong className="tabular-nums">{streakDays}</strong> ngày liên tiếp</li>
+        <li><strong className="tabular-nums">{completedLessonsCount}/{weeklyGoal}</strong> bài theo mục tiêu tuần</li>
+        <li><RollingNumber value={progress.points || 0} className="font-bold tabular-nums" /> XP</li>
       </ul>
 
       {/* =========================================================================
@@ -660,28 +665,29 @@ export default function Dashboard({
         <div className="min-w-0">
           <div className="flex items-center justify-between mb-3.5">
             <h2 className="font-display font-extrabold text-xl text-slate-900">Môn học của bạn</h2>
-            <button type="button" onClick={() => onSelectTab("review")} className="min-h-11 px-1 text-sm font-semibold text-sky-700 hover:underline cursor-pointer">
-              Xem tất cả
+            <button type="button" onClick={() => onSelectTab("knowledge-map")} className="min-h-11 px-1 text-sm font-semibold text-teal-700 hover:underline cursor-pointer whitespace-nowrap">
+              Xem bản đồ
             </button>
           </div>
           <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 sm:gap-3.5">
-            {subjectBarData.filter((s) => SUBJECT_LOOK[s.id] && (s.id !== "civic" || s["Tổng số bài"] > 0)).map((s) => {
+            {subjectBarData.filter((s) => SUBJECT_LOOK[s.id] && (s.id !== "civic" || s["Tổng số bài"] > 0)).map((s, idx) => {
               const look = SUBJECT_LOOK[s.id];
               const total = s["Tổng số bài"];
               const done = s["Đã hoàn thành"];
+              const ratio = total ? Math.min(1, Math.max(0, done / total)) : 0;
               return (
                 <button
                   key={s.id}
                   type="button"
-                  onClick={() => onSelectTab("review")}
-                  className="ss-mon ss-card-hover ss-press p-4 sm:p-[18px] text-center cursor-pointer min-w-0"
-                  style={{ "--tint": look.tint } as React.CSSProperties}
+                  onClick={() => onSelectTab("knowledge-map")}
+                  className="ss-mon ss-card-elevate ss-stagger-item ss-press p-4 sm:p-[18px] text-center cursor-pointer min-w-0"
+                  style={{ "--tint": look.tint, "--stagger-i": idx } as React.CSSProperties}
                 >
                   <span className="block text-[34px] sm:text-[40px] leading-none" aria-hidden="true">{subjectIcon(s)}</span>
                   <h4 className="ss-mon-name mt-2.5 font-bold text-base leading-snug">{s.name}</h4>
                   <p className="ss-mon-sub mt-0.5 text-[13px] tabular-nums">{done}/{total} bài</p>
-                  <div className="ss-mon-track mt-2.5 h-1.5 rounded-full overflow-hidden">
-                    <span className="ss-bar-draw block h-full rounded-full" style={{ width: `${total ? Math.round((done / total) * 100) : 0}%`, background: look.bar }} />
+                  <div className="ss-mon-track ss-progress-track mt-2.5 h-1.5">
+                    <span className="ss-progress-fill" style={{ transform: `scaleX(${ratio})`, background: look.bar }} />
                   </div>
                 </button>
               );
@@ -744,7 +750,7 @@ export default function Dashboard({
                 {studentName.charAt(0).toUpperCase()}
               </span>
               <span className="flex-1 min-w-0 truncate font-medium text-slate-800">{studentName === "bạn" ? "Bạn" : `${studentName} (bạn)`} · {progress.grade || "Lớp 6"}</span>
-              <b className="text-sky-700 tabular-nums">{(progress.points || 0).toLocaleString("vi-VN")}</b>
+              <RollingNumber value={progress.points || 0} className="font-bold text-teal-700 tabular-nums" />
             </div>
             <p className="text-xs text-slate-600">Xem Bảng vàng để so điểm XP với các Boss và bot trong khối lớp.</p>
           </div>
@@ -1469,7 +1475,7 @@ export default function Dashboard({
                   key={unit.id}
                   onClick={() => {
                     if (!unit.isLocked) {
-                      triggerItemClick(unit.id, () => onSelectTab("review"));
+                      triggerItemClick(unit.id, () => onSelectTab("knowledge-map"));
                     }
                   }}
                   className={`p-4 rounded-xl border transition-all duration-200 ${

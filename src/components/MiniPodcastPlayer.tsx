@@ -28,14 +28,14 @@ const MINI_SPEED_OPTIONS = [
     value: 0.75,
     shortLabel: "0.75x",
     tag: "Chậm vừa",
-    description: "Đọc chậm vừa (0.75x) — tốc độ khuyên dùng để phát âm tiếng Việt rõ ràng",
+    description: "Đọc chậm vừa (0.75x) — phù hợp khi muốn nghe chậm rõ từng câu",
     isSlowFocus: true,
   },
   {
     value: 1,
     shortLabel: "1x",
     tag: "Chuẩn",
-    description: "Tốc độ tiêu chuẩn (1.0x)",
+    description: "Tốc độ chuẩn mặc định (1.0x)",
     isSlowFocus: false,
   },
 ] as const;

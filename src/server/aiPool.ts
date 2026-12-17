@@ -75,6 +75,8 @@ export function loadAiKeys(): AiKeyEntry[] {
   // 3. Older single key (api-keys.env / .env / environment)
   const legacy = clean(process.env.GEMINI_API_KEY);
   if (legacy) keys.push({ name: "GEMINI_API_KEY", type: "gemini", apiKey: legacy });
+  const altKey = clean(process.env.API_KEY);
+  if (altKey && altKey !== legacy) keys.push({ name: "API_KEY", type: "gemini", apiKey: altKey });
 
   const seen = new Set<string>();
   return keys.filter((k) => (seen.has(k.apiKey) ? false : (seen.add(k.apiKey), true)));
@@ -102,8 +104,13 @@ function restFor(err: any): number {
 // A key that has not answered by then is treated as down, so the next key gets the request.
 // shortcut: a very long answer (whole lesson) slower than this fails over too, raise it if that shows up in the logs
 const KEY_TIMEOUT_MS = 45_000;
-// gemini-3.8-flash often took over 2 minutes (Nov 2026); flash-lite answers the same prompt in ~1.5 s
-const FAST_GEMINI: Record<string, string> = { "gemini-3.8-flash": "gemini-3.5-flash-lite" };
+// Normalize deprecated or slow Gemini model names to fast, valid models
+const FAST_GEMINI: Record<string, string> = {
+  "gemini-3.8-flash": "gemini-3.5-flash-lite",
+  "gemini-3-flash-preview": "gemini-3.5-flash-lite",
+  "gemini-2.5-flash": "gemini-3.5-flash-lite",
+  "gemini-2.0-flash": "gemini-3.5-flash-lite",
+};
 
 // ---------- OpenAI-compatible hosts ----------
 function partsToText(parts: any[]): { text: string; images: string[] } {
@@ -270,7 +277,10 @@ class AiPool implements AiClient {
 
   private async generateWithKeys(params: any) {
     if (!this.size) {
-      throw Object.assign(new Error("Chưa có khoá AI. Thêm khoá vào thư mục api-keys (xem HUONG-DAN.txt) hoặc trong Cài đặt của app."), { status: 401 });
+      throw Object.assign(
+        new Error("Tính năng AI hiện chưa được kích hoạt. Bạn vẫn có thể học bài, làm bài tập, tra từ điển, nghe giọng đọc và chơi game bình thường, hoặc thêm khoá AI trong mục Cài đặt."),
+        { status: 401 },
+      );
     }
     const cfg = params?.config || {};
     // Audio (text-to-speech) and Google Search grounding only work with Gemini keys
@@ -289,7 +299,23 @@ class AiPool implements AiClient {
             throw e;
           });
         const model = geminiOnly ? params.model : meta.model || FAST_GEMINI[params.model] || params.model;
-        return this.geminiClient(apiKey, meta.baseUrl).models.generateContent({ ...params, model });
+        let nextParams: any = { ...params, model };
+        // gemini-4-* models do not accept custom temperature / topP
+        if (/^gemini-4-/i.test(String(model)) && nextParams.config) {
+          const { temperature: _t, topP: _p, ...restCfg } = nextParams.config;
+          nextParams = { ...nextParams, config: restCfg };
+        }
+        const client = this.geminiClient(apiKey, meta.baseUrl);
+        try {
+          return await client.models.generateContent(nextParams);
+        } catch (firstErr: any) {
+          const st = statusOf(firstErr);
+          if (st === 429 || st === 502 || st === 503 || st === 504) {
+            await new Promise((r) => setTimeout(r, 600));
+            return await client.models.generateContent(nextParams);
+          }
+          throw firstErr;
+        }
       }, { filter });
     } catch (err: any) {
       // every key failed: hand the last real error to the route (same behaviour as before)

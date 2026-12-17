@@ -29,34 +29,6 @@
   --gradient-bg-opacity: 0.8;
 }
 
-.english-pop-root[data-theme="dark"] {
-  /* DARK THEME (Cyberpunk/Neon) */
-  --bg-color: #0A0A0F;
-  --bg-overlay: rgba(10, 10, 15, 0.8);
-  --text-primary: #FFFFFF;
-  --text-secondary: #cbd5e1;
-  --text-muted: #64748b;
-  
-  --glass-panel-bg: rgba(255, 255, 255, 0.05);
-  --glass-panel-border: rgba(255, 255, 255, 0.1);
-  --glass-modal-bg: rgba(20, 20, 28, 0.7);
-  --glass-modal-border: rgba(139, 92, 246, 0.2);
-  --glass-modal-shadow: 0 24px 64px 0 rgba(0, 0, 0, 0.5), inset 0 0 0 1px rgba(255,255,255,0.05);
-
-  --btn-primary-bg: linear-gradient(135deg, #6366f1 0%, #a855f7 100%);
-  --btn-primary-shadow: 0 4px 15px rgba(168, 85, 247, 0.4);
-  --btn-primary-shadow-hover: 0 8px 25px rgba(168, 85, 247, 0.6);
-  --btn-primary-text: white;
-
-  --btn-secondary-bg: rgba(255, 255, 255, 0.1);
-  --btn-secondary-border: rgba(255, 255, 255, 0.2);
-  --btn-secondary-text: white;
-
-  --accent-color: #a855f7;
-  --gradient-bg: radial-gradient(circle at top right, #c084fc 0%, transparent 50%), radial-gradient(circle at bottom left, #60a5fa 0%, transparent 50%), radial-gradient(circle at center, #f472b6 0%, transparent 40%);
-  --gradient-bg-opacity: 0.3;
-}
-
 .english-pop-root[data-theme="nature"] {
   /* NATURE THEME (Green/Yellow) */
   --bg-color: #f0fdf4;

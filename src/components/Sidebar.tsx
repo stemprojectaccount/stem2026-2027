@@ -1,8 +1,7 @@
 import React, { useEffect, useRef, useState } from "react";
 import { useWordbookDueCount } from "../features/dictionary/useDueCount";
 import { createPortal } from "react-dom";
-import { MessageSquareText, Home, Compass, BookOpen, Gamepad2, Trophy, ClipboardList, Layers, Zap, Headphones, ShoppingBag, Settings, User, GraduationCap, ShieldCheck, MessageSquare, Plus, Sparkles, X, Download, PencilRuler, Languages, Medal, ChevronDown, Wrench, LogOut } from "lucide-react";
-import { isDesktopApp, isNativeMobileApp } from "../firebase";
+import { MessageSquareText, Home, Compass, BookOpen, Gamepad2, Trophy, Layers, Zap, Headphones, ShoppingBag, Settings, GraduationCap, ShieldCheck, MessageSquare, Sparkles, X, PencilRuler, Languages, Medal, ChevronDown, Wrench, LogOut, Mic, HelpCircle, HeartHandshake } from "lucide-react";
 import { UserProgress } from "../types";
 import { useSupportMode, useSupportNeed } from "../lib/support/profile";
 import { openTool } from "../features/tools/openTool";
@@ -19,6 +18,10 @@ interface SidebarProps {
   selectedAvatarIdx?: number;
   onOpenAIChat?: () => void;
   onOpenSettings?: () => void;
+  onOpenVoice?: () => void;
+  onOpenHelp?: () => void;
+  onOpenSupport?: () => void;
+  initialGroup?: string | null;
   onLogOut?: () => void;
   lessonsCount?: number;
   gamesCount?: number;
@@ -33,7 +36,7 @@ interface QuestoraNavItem {
   label: string;
   countBadge?: number | string;
   icon: React.ComponentType<{ className?: string }>;
-  isAction?: "settings" | "ai-chat";
+  isAction?: "settings" | "ai-chat" | "voice" | "help" | "support" | "utilities";
 }
 
 // Menu kiểu "khung công cụ xổ xuống" (giống IOE): mục cha bấm vào thì mở/thu các mục con.
@@ -45,8 +48,8 @@ interface NavGroup {
 }
 type NavEntry = { kind: "item"; item: QuestoraNavItem } | { kind: "group"; group: NavGroup };
 
-const GROUPS_KEY = "smartstudy_sidebar_groups_v1";
-const DEFAULT_OPEN_GROUPS = ["hoc-tap", "luyen-tap"];
+const GROUPS_KEY = "smartstudy_sidebar_groups_v2";
+const DEFAULT_OPEN_GROUPS: string[] = [];
 
 function loadOpenGroups(): string[] {
   try {
@@ -64,6 +67,10 @@ function Sidebar({
   progress,
   onOpenAIChat,
   onOpenSettings,
+  onOpenVoice,
+  onOpenHelp,
+  onOpenSupport,
+  initialGroup,
   onLogOut,
   user,
   lessonsCount = 10,
@@ -125,12 +132,6 @@ function Sidebar({
       icon: Compass,
     },
     {
-      id: "review",
-      label: "Thư viện",
-      countBadge: lessonsCount,
-      icon: BookOpen,
-    },
-    {
       id: "games",
       label: "Trò chơi",
       icon: Gamepad2,
@@ -158,8 +159,9 @@ function Sidebar({
     },
     {
       id: "tools",
-      label: "Hộp công cụ",
+      label: "Tiện ích",
       icon: Wrench,
+      isAction: "utilities",
     },
     {
       id: "study-lock",
@@ -186,10 +188,6 @@ function Sidebar({
       label: "Báo cáo Học tập",
       icon: GraduationCap,
     },
-    // Only offered on the website: inside the installed apps there is nothing to download
-    ...(isNativeMobileApp() || isDesktopApp()
-      ? []
-      : [{ id: "download-app", label: "Tải app về máy", icon: Download } as QuestoraNavItem]),
     {
       id: "settings-trigger",
       label: "Cài đặt",
@@ -209,11 +207,6 @@ function Sidebar({
       isAction: "ai-chat",
     },
     {
-      id: "profile",
-      label: "Hồ sơ",
-      icon: User,
-    },
-    {
       id: "leaderboard",
       label: "Bảng vàng",
       icon: Medal,
@@ -221,20 +214,24 @@ function Sidebar({
   ];
 
   const handleItemClick = (item: QuestoraNavItem) => {
+    const afterClose = (action?: () => void) => {
+      onClose?.();
+      if (action) window.setTimeout(action, onClose && window.innerWidth <= 768 ? 300 : 0);
+    };
     if (item.id === "talk-tool") {
-      openTool("conversation");
-      if (onClose) onClose();
+      afterClose(() => openTool("conversation"));
       return;
     }
-    if (item.isAction === "settings" && onOpenSettings) {
-      if (onClose) onClose();
-      // the phone sheet closes with history.back(); its popstate would also close Settings, so open it after
-      window.setTimeout(onOpenSettings, onClose && window.innerWidth <= 768 ? 300 : 0);
-      return;
-    }
-    if (item.isAction === "ai-chat" && onOpenAIChat) {
-      onOpenAIChat();
-      if (onClose) onClose();
+    if (item.isAction) {
+      const actions = {
+        settings: onOpenSettings,
+        "ai-chat": onOpenAIChat,
+        voice: onOpenVoice,
+        help: onOpenHelp,
+        support: onOpenSupport,
+        utilities: () => { setActiveTab("tools"); openTool(""); },
+      };
+      afterClose(actions[item.isAction]);
       return;
     }
     setActiveTab(item.id);
@@ -242,37 +239,39 @@ function Sidebar({
   };
 
   const isItemActive = (item: QuestoraNavItem) =>
-    !item.isAction &&
-    (item.id === "review" ? ["review", "reading", "essay"].includes(activeTab) : activeTab === item.id);
+    (!item.isAction || item.isAction === "utilities") &&
+    (item.id === "learn" ? ["learn", "review", "reading", "essay"].includes(activeTab) : activeTab === item.id);
 
   // Gom các mục thành nhóm (giữ nguyên id tab; mục nào không có thì nhóm tự bỏ qua).
   const byId = new Map(navItems.map((i) => [i.id, i] as const));
   // "Học bài và Ôn tập": first item of the Học tập group (support mode: right under Trang chủ)
-  const learnItem: QuestoraNavItem = { id: "learn", label: "Học bài và Ôn tập", icon: Sparkles };
+  const learnItem: QuestoraNavItem = { id: "learn", label: "Học bài và ôn tập", icon: Sparkles };
   const pick = (...ids: string[]) => ids.map((id) => byId.get(id)).filter((i): i is QuestoraNavItem => !!i);
   // Support mode: one short flat list of the core study screens, no games / shop / ranking / extra tools
-  const navEntries: NavEntry[] = supportMode
-    ? pick(
-        "dashboard", "review", "quiz", "flashcards",
-        // hard of hearing: no audio podcast, the typing board instead
-        ...(supportNeed === "hearing" ? ["talk-tool"] : ["podcast"]),
-        "ai-chat-trigger", "profile", "settings-trigger"
-      ).map(
-        (item): NavEntry => ({ kind: "item", item })
-      )
-    : (
-    [
+  const navEntries: NavEntry[] = ([
       { kind: "item", item: byId.get("dashboard")! },
-      { kind: "group", group: { id: "hoc-tap", label: "Học tập", icon: BookOpen, items: [learnItem, ...pick("knowledge-map", "review", "podcast", "ai-chat-trigger")] } },
-      { kind: "group", group: { id: "luyen-tap", label: "Luyện tập", icon: ClipboardList, items: pick("quiz", "flashcards", "pk", "leaderboard") } },
-      { kind: "group", group: { id: "giai-tri", label: "Giải trí", icon: Gamepad2, items: pick("games", "shop") } },
-      { kind: "group", group: { id: "cong-cu", label: "Công cụ", icon: Wrench, items: pick("tools", "dictionary", "geomath") } },
-      { kind: "group", group: { id: "phu-huynh", label: "Phụ huynh", icon: GraduationCap, items: pick("parent-teacher", "study-lock") } },
-      { kind: "group", group: { id: "tai-khoan", label: "Tài khoản", icon: User, items: pick("profile", "settings-trigger") } }, // Tải app lives in the top bar, next to Tiện ích
-    ] as NavEntry[]
-  ).filter((e) => (e.kind === "item" ? !!e.item : e.group.items.length > 0));
+      { kind: "group", group: { id: "hoc-tap", label: "Học tập", icon: BookOpen, items: [learnItem, ...pick(...(supportMode ? [] : ["knowledge-map"]), ...(supportNeed === "hearing" ? [] : ["podcast"]))] } },
+      { kind: "group", group: { id: "luyen-tap", label: "Luyện tập", icon: Trophy, items: pick("quiz", "flashcards") } },
+      ...(!supportMode ? [{ kind: "group", group: { id: "cong-cu", label: "Công cụ", icon: Wrench, items: pick("dictionary", "geomath", "tools") } }] : []),
+      ...(!supportMode ? [
+        { kind: "group", group: { id: "giai-tri", label: "Giải trí", icon: Gamepad2, items: pick("games", "pk", "leaderboard", "shop") } },
+        { kind: "group", group: { id: "phu-huynh", label: "Phụ huynh", icon: GraduationCap, items: pick("parent-teacher", "study-lock") } },
+      ] : []),
+      { kind: "group", group: { id: "tro-ly", label: "Trợ lý", icon: MessageSquare, items: [...pick("ai-chat-trigger", "talk-tool"), { id: "voice-trigger", label: "Điều khiển bằng giọng nói", icon: Mic, isAction: "voice" }, { id: "support-trigger", label: "Hỗ trợ học tập", icon: HeartHandshake, isAction: "support" }, { id: "help-trigger", label: "Hướng dẫn và phím tắt", icon: HelpCircle, isAction: "help" }] } },
+      ...(supportMode ? pick("tools").map((item) => ({ kind: "item" as const, item })) : []),
+      ...pick("settings-trigger").map((item) => ({ kind: "item" as const, item })),
+    ] as NavEntry[]);
 
   const [openGroups, setOpenGroups] = useState<string[]>(loadOpenGroups);
+  useEffect(() => {
+    if (isOpen && initialGroup) {
+      setOpenGroups([initialGroup]);
+      const timer = window.setTimeout(() => {
+        document.querySelector(`[role="dialog"] [data-tour="group-${initialGroup}"]`)?.scrollIntoView({ block: "start" });
+      }, 220);
+      return () => window.clearTimeout(timer);
+    }
+  }, [isOpen, initialGroup]);
   useEffect(() => {
     try {
       localStorage.setItem(GROUPS_KEY, JSON.stringify(openGroups));
@@ -355,7 +354,7 @@ function Sidebar({
   const renderNav = () =>
     navEntries.flatMap((entry, i) =>
       i === 0 && entry.kind === "item" && entry.item.id === "dashboard"
-        ? [renderHomeCta(entry.item), ...(supportMode ? [<div key="learn-gap" />, renderMobileItem(learnItem, false)] : [])]
+        ? [renderHomeCta(entry.item)]
         : [renderEntry(entry)]
     );
   const renderEntry = (entry: NavEntry) => {
@@ -452,8 +451,6 @@ function Sidebar({
     const GroupIcon = group.icon;
     const open = menuOpen === group.id;
     const hasActive = group.items.some(isItemActive);
-    // Đăng xuất used to sit at the bottom of the left column; on desktop it lives in the Tài khoản menu
-    const showLogOut = group.id === "tai-khoan" && !!user && !!onLogOut;
     return (
       <div key={group.id} className="relative shrink-0">
         <button
@@ -493,7 +490,7 @@ function Sidebar({
             role="menu"
             aria-labelledby={`tn-btn-${group.id}`}
             onKeyDown={(e) => onMenuKeyDown(e, group.id)}
-            className={`ss-tn-menu absolute top-full mt-2 left-0 w-max min-w-[230px] max-w-[300px] flex flex-col gap-1`}
+            className={`ss-tn-menu ss-popover-enter absolute top-full mt-2 ${["tro-ly", "phu-huynh"].includes(group.id) ? "right-0" : "left-0"} w-max min-w-[220px] max-w-[min(300px,90vw)] max-h-[70dvh] overflow-y-auto flex flex-col gap-1`}
           >
             {group.items.map((item) => {
               const Icon = item.icon;
@@ -524,21 +521,6 @@ function Sidebar({
                 </button>
               );
             })}
-            {showLogOut && (
-              <button
-                type="button"
-                role="menuitem"
-                tabIndex={-1}
-                onClick={() => {
-                  setMenuOpen(null);
-                  onLogOut!();
-                }}
-                className="ss-nav ss-nav-sub ss-tn-logout min-h-[42px] w-full px-3 py-2 flex items-center gap-2.5 cursor-pointer"
-              >
-                <LogOut className="w-4 h-4 shrink-0" aria-hidden="true" />
-                Đăng xuất
-              </button>
-            )}
           </div>
         )}
       </div>
@@ -547,9 +529,7 @@ function Sidebar({
 
   if (variant === "top") {
     // support mode puts "Học bài và Ôn tập" right after Trang chủ (same as the sheet)
-    const flat: NavEntry[] = supportMode
-      ? navEntries.flatMap((e, i) => (i === 0 ? [e, { kind: "item", item: learnItem } as NavEntry] : [e]))
-      : navEntries;
+    const flat = navEntries;
     return (
       <nav ref={topRef} aria-label="Danh mục chính" className="ss-topnav ss-ind-box flex flex-nowrap items-center gap-1 shrink-0">
         {flat.map((entry) =>
@@ -567,7 +547,7 @@ function Sidebar({
   return createPortal(
     <div className="fixed inset-0 z-[110] flex items-end justify-center">
       <div
-        className="fixed inset-0 bg-slate-950/70 transition-opacity"
+        className="ss-modal-backdrop fixed inset-0 bg-slate-950/65"
         onClick={onClose}
         aria-hidden="true"
       />
@@ -576,7 +556,7 @@ function Sidebar({
         role="dialog"
         aria-modal="true"
         aria-label="Danh mục tính năng mở rộng"
-        className="relative z-10 w-full max-w-2xl mx-auto max-h-[85dvh] bg-white rounded-t-3xl border-t border-slate-200 shadow-2xl flex flex-col overflow-hidden"
+        className="ss-modal-surface relative z-10 w-full max-w-2xl mx-auto max-h-[85dvh] bg-white rounded-t-3xl border-t border-slate-200 shadow-2xl flex flex-col overflow-hidden"
         style={{ paddingBottom: "env(safe-area-inset-bottom, 0px)" }}
       >
         <div className="flex items-center justify-between px-4 py-3.5 border-b border-slate-200 shrink-0 bg-slate-50">

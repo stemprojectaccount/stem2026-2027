@@ -460,7 +460,17 @@ export default function LessonLibraryFilterBar({
       </details>
       <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
         <p role="status" className="text-slate-600">{filteredCount}/{totalCount} bài học</p>
-        {filtered && <button type="button" className="ss-action-outline" onClick={onResetFilters}>Xóa bộ lọc</button>}
+        <div className="flex items-center gap-2">
+          <button
+            type="button"
+            className="ss-action-outline"
+            aria-pressed={statusFilter === "pinned"}
+            onClick={() => onSelectStatus(statusFilter === "pinned" ? "all" : "pinned")}
+          >
+            Đã lưu
+          </button>
+          {filtered && <button type="button" className="ss-action-outline" onClick={onResetFilters}>Xóa bộ lọc</button>}
+        </div>
       </div>
     </section>
   );

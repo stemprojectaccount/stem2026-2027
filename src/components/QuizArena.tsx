@@ -11,20 +11,41 @@ import { supportSeconds, useSupportProfile } from "../lib/support/profile";
 import { SUBJECT_DEFINITIONS, renderSubjectBadgeIcon } from "./LessonLibraryFilterBar";
 import { burstConfetti, effectsAllowed } from "../lib/effects";
 
+import {
+  hasEnglishSegment,
+  prepareSpeechText,
+  speakBilingual,
+  stopBilingualSpeech,
+} from "../lib/voice/bilingualTts";
+
 // Stable ref (module level) so the pop runs once per mount (key={combo}), not on every timer re-render.
 const popIn = (el: HTMLElement | null) => {
   if (el && effectsAllowed()) el.animate([{ transform: "scale(0.7)" }, { transform: "scale(1.15)" }, { transform: "scale(1)" }], { duration: 400, easing: "ease-out" });
 };
 
-/** What "Nghe câu hỏi" reads: the question, then each choice; math symbols dropped so they are not spelled out. */
+/** What "Nghe câu hỏi" reads: the question, then each choice; math LaTeX and IPA converted cleanly for speech. */
 const listenText = (q: Question) =>
-  [q.question, ...q.options.map((o, i) => `${"ABCD"[i] ?? i + 1}. ${o}`)].join(". ").replace(/[$\\{}^_]/g, " ");
+  prepareSpeechText(
+    [q.question, ...q.options.map((o, i) => `${"ABCD"[i] ?? i + 1}. ${o}`)].join(". ")
+  );
 
-// English questions (plain ASCII, no Vietnamese letters) get the English voice, the rest the Vietnamese one.
+// English-only vs mixed EN-VI vs pure Vietnamese playback
 const isEnglish = (t: string) => /[a-z]{2}/i.test(t) && /^[ -~’‘“”]+$/.test(t);
-const speakQuestion = (t: string) =>
-  isEnglish(t) ? void speakEnglish(t.replace(/[’‘]/g, "'").replace(/[“”]/g, '"')) : void speakVi(t);
+const speakQuestion = (t: string) => {
+  const normalized = prepareSpeechText(t.replace(/[’‘]/g, "'").replace(/[“”]/g, '"'));
+  if (!normalized) return;
+  if (isEnglish(normalized)) {
+    void speakEnglish(normalized);
+  } else if (hasEnglishSegment(normalized, "vi")) {
+    stopSpeaking();
+    stopEnglish();
+    void speakBilingual(normalized, { defaultLang: "vi" });
+  } else {
+    void speakVi(normalized);
+  }
+};
 const stopQuestion = () => {
+  stopBilingualSpeech();
   stopSpeaking();
   stopEnglish();
 };
@@ -37,7 +58,7 @@ function VoicePrefetch({ text }: { text: string }) {
     speakQuestion(text);
     return stopQuestion;
   }, [text, auto]);
-  useEffect(() => (isEnglish(text) ? undefined : prefetchVi(text)), [text]);
+  useEffect(() => (isEnglish(text) || hasEnglishSegment(text, "vi") ? undefined : prefetchVi(text)), [text]);
   return null;
 }
 
@@ -133,10 +154,12 @@ export default function QuizArena({
   const activeSession = retrySession ?? session;
   const isReviewingMissed = retrySession !== null;
 
+  useEffect(() => () => stopQuestion(), []);
+
   const handleEffectiveSelectAnswer = (index: number) => {
     // "Hỗ trợ học tập": right / wrong also as a frame + ✓ ✗ and vibration (only when turned on)
     const shownQ = activeSession?.questions?.[activeSession.currentQuestionIndex];
-    stopSpeaking();
+    stopQuestion();
     if (shownQ && activeSession.selectedAnswer === null) {
       const right = index === shownQ.correctIndex;
       signalFeedback(right ? "correct" : "wrong", right ? undefined : `Chưa đúng. Đáp án đúng là ${"ABCD"[shownQ.correctIndex] ?? ""}.`);
@@ -393,18 +416,18 @@ export default function QuizArena({
                 </div>
                 <div>
                   <p className="text-xs font-bold text-slate-500">Tỉ lệ đúng</p>
-                  <p className={`font-display text-2xl font-black ${topWeakTopic.accuracy < 50 ? "text-rose-700 [html.ss-dark_&]:text-rose-300" : "text-[#0f766e]"}`}>
+                  <p className={`font-display text-2xl font-black ${topWeakTopic.accuracy < 50 ? "text-rose-700" : "text-[#0f766e]"}`}>
                     {topWeakTopic.accuracy}%
                   </p>
                 </div>
               </div>
               <div>
-                <div className="w-full bg-slate-100 h-2 rounded-full overflow-hidden border border-slate-200">
-                  <div 
-                    className={`h-full rounded-full transition-all duration-500 ${
-                      topWeakTopic.accuracy < 50 ? "bg-rose-500" : "bg-blue-600"
+                <div className="ss-progress-track w-full bg-slate-100 h-2 border border-slate-200">
+                  <div
+                    className={`ss-progress-fill ${
+                      topWeakTopic.accuracy < 50 ? "bg-rose-500" : "bg-[#0f766e]"
                     }`}
-                    style={{ width: `${Math.max(10, topWeakTopic.accuracy)}%` }}
+                    style={{ transform: `scaleX(${Math.max(0.08, Math.min(1, topWeakTopic.accuracy / 100))})` }}
                   />
                 </div>
               </div>
@@ -420,6 +443,7 @@ export default function QuizArena({
             {/* Action buttons for recommended weak topic */}
             <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-1">
               <button
+                type="button"
                 onClick={() => {
                   if (onStartRecommendedQuiz) {
                     onStartRecommendedQuiz(topWeakTopic);
@@ -427,20 +451,21 @@ export default function QuizArena({
                     onRestartQuiz();
                   }
                 }}
-                className="ss-press flex-1 min-h-12 py-3 px-5 bg-[#0f766e] hover:bg-[#0d9488] text-white font-black text-sm rounded-[14px] shadow-[0_5px_0_#134e4a] flex items-center justify-center gap-2 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FBBF24]"
+                className="btn-base ss-btn-primary flex-1 min-h-12 py-3 px-4 sm:px-5 font-extrabold rounded-[14px] cursor-pointer"
               >
-                <Zap className="w-4 h-4 text-sky-200" />
+                <Zap className="w-4 h-4 text-teal-200" aria-hidden="true" />
                 <span>Làm 5 câu củng cố</span>
-                <ArrowRight className="w-4 h-4" />
+                <ArrowRight className="w-4 h-4 ss-icon-next" aria-hidden="true" />
               </button>
 
               {topWeakTopic.lessonId && onSelectLesson && (
                 <button
+                  type="button"
                   onClick={() => onSelectLesson(topWeakTopic.lessonId!)}
-                  className="ss-press min-h-12 py-3 px-4 bg-sky-100/90 hover:bg-sky-200/90 text-sky-900 font-extrabold text-sm rounded-[14px] border border-sky-300/80 flex items-center justify-center gap-1.5 cursor-pointer"
+                  className="btn-base ss-btn-secondary min-h-12 py-3 px-4 sm:px-5 font-extrabold rounded-[14px] cursor-pointer"
                 >
-                  <BookOpen className="w-4 h-4 text-sky-700" />
-                  <span>Đọc lại giáo án</span>
+                  <BookOpen className="w-4 h-4 text-[#0f766e]" aria-hidden="true" />
+                  <span>Đọc lại bài</span>
                 </button>
               )}
             </div>
@@ -482,23 +507,26 @@ export default function QuizArena({
         )}
 
         {/* General options buttons */}
-        <div className={`ss-card bg-white p-5 md:p-6 flex flex-col gap-3 ${topWeakTopic ? "" : "lg:col-span-3 sm:flex-row sm:flex-wrap sm:items-center"}`}>
+        <div className={`ss-card ss-card-elevate bg-white p-5 md:p-6 flex flex-col gap-3 ${topWeakTopic ? "" : "lg:col-span-3 sm:flex-row sm:flex-wrap sm:items-center"}`}>
           <div className={topWeakTopic ? "" : "sm:flex-1 sm:min-w-[220px]"}>
             <h2 className="font-display font-extrabold text-lg text-slate-900">Đề tổng hợp</h2>
             <p className="mt-1 text-sm text-slate-600">Một đề ngẫu nhiên trộn nhiều môn để kiểm tra nhanh.</p>
           </div>
           <button
+            type="button"
             onClick={onRestartQuiz}
-            className="ss-press min-h-12 px-6 py-3 bg-[#0f766e] hover:bg-[#0d9488] text-white font-extrabold text-sm rounded-[14px] shadow-[0_5px_0_#134e4a] flex items-center justify-center gap-2 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FBBF24]"
+            className="btn-base ss-btn-primary min-h-12 px-4 sm:px-5 py-3 font-extrabold rounded-[14px] cursor-pointer"
           >
-            <Compass className="w-4 h-4" />
-            <span>Luyện đề ngẫu nhiên (tổng hợp các môn)</span>
+            <Compass className="w-4 h-4 ss-icon-spin" aria-hidden="true" />
+            <span>Luyện đề ngẫu nhiên</span>
           </button>
-          <button 
+          <button
+            type="button"
             onClick={onBackToDashboard}
-            className="ss-press min-h-12 px-6 py-3 bg-white hover:bg-slate-50 text-slate-700 font-extrabold text-sm rounded-[14px] border border-slate-300 cursor-pointer"
+            className="btn-base ss-btn-secondary min-h-12 px-4 sm:px-5 py-3 font-extrabold rounded-[14px] cursor-pointer"
           >
-            Quay lại Tổng Quan
+            <ArrowLeft className="w-4 h-4 ss-icon-back" aria-hidden="true" />
+            <span>Quay lại Tổng quan</span>
           </button>
         </div>
         </div>
@@ -572,7 +600,7 @@ export default function QuizArena({
         {/* Colorful result card: big score */}
         <div className={`rounded-3xl bg-gradient-to-r ${bgGradient} p-6 text-center space-y-3 shadow-sm relative overflow-hidden`}>
           <div className="absolute top-0 right-0 -mt-6 -mr-6 w-20 h-20 bg-sky-300/20 rounded-full blur-xl" />
-          <span className="text-5xl block animate-bounce" aria-hidden>{emoji}</span>
+          <span className="ss-badge-pop text-5xl inline-block" aria-hidden>{emoji}</span>
           {/* div, not p: phone CSS pins every <p> in main to 15px */}
           {/* score ring: arc = % right, draws in (ss-score-arc); the "2/5" stays in the middle */}
           <div className="relative w-[156px] h-[156px] mx-auto">
@@ -629,26 +657,27 @@ export default function QuizArena({
               type="button"
               onClick={handleStartMissedQuestionsReview}
               aria-label={`Làm lại ${wrongCount} câu sai`}
-              className="ss-press ss-spot ss-btn-grad w-full min-h-12 px-4 rounded-[14px] font-extrabold text-sm flex items-center justify-center gap-2 cursor-pointer"
+              className="btn-base ss-press ss-spot ss-btn-grad w-full min-h-12 px-4 sm:px-5 rounded-[14px] font-extrabold cursor-pointer"
             >
-              <RotateCcw className="w-4 h-4" aria-hidden />
+              <RotateCcw className="w-4 h-4" aria-hidden="true" />
               <span>Làm lại {wrongCount} câu sai</span>
             </button>
           )}
           <button
             type="button"
             onClick={onRestartQuiz}
-            className="ss-press w-full min-h-12 px-4 rounded-[14px] bg-[#0f766e] hover:bg-[#0d9488] text-white font-extrabold text-sm shadow-[0_4px_0_#134e4a] flex items-center justify-center gap-2 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FBBF24]"
+            className="btn-base ss-btn-primary w-full min-h-12 px-4 sm:px-5 rounded-[14px] font-extrabold cursor-pointer"
           >
-            <Zap className="w-4 h-4" aria-hidden />
+            <Zap className="w-4 h-4" aria-hidden="true" />
             <span>{wrongCount > 0 ? "Tạo đề củng cố mới" : "Thử sức đề khác"}</span>
           </button>
           <button
             type="button"
             onClick={onBackToDashboard}
-            className="ss-press w-full min-h-12 px-4 rounded-[14px] border-2 border-sky-200 bg-white hover:bg-sky-50 text-[#0f766e] font-bold text-sm cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FBBF24]"
+            className="btn-base ss-btn-secondary w-full min-h-12 px-4 sm:px-5 rounded-[14px] font-bold cursor-pointer"
           >
-            Quay lại Tổng quan
+            <ArrowLeft className="w-4 h-4 ss-icon-back" aria-hidden="true" />
+            <span>Quay lại Tổng quan</span>
           </button>
         </div>
       </div>
@@ -661,7 +690,7 @@ export default function QuizArena({
             ["Câu sai", String(wrongCount)],
             ["Phần thưởng", `+${totalXP} XP`],
           ] as const).map(([label, value]) => (
-            <div key={label} className="rounded-2xl border-2 border-[#ccfbf1] bg-[#f0fdfa] [html.ss-dark_&]:border-[#1d3f3b] [html.ss-dark_&]:bg-[#12302c] px-2 py-3">
+            <div key={label} className="rounded-2xl border-2 border-[#ccfbf1] bg-[#f0fdfa] px-2 py-3">
               <dt className="text-xs font-bold leading-tight text-slate-600">{label}</dt>
               <dd className="mt-1 font-display text-lg font-black text-slate-900 tabular-nums whitespace-nowrap">{value}</dd>
             </div>
@@ -711,10 +740,10 @@ export default function QuizArena({
                   id={`quiz-review-${idx}`}
                   className={`border rounded-2xl overflow-hidden transition-all duration-200 scroll-mt-4 ${
                     isCorrect 
-                      ? "border-emerald-200/80 bg-emerald-50/40 [html.ss-dark_&]:border-[#1d3f3b] [html.ss-dark_&]:bg-[#12302c]" 
+                      ? "border-emerald-200/80 bg-emerald-50/40" 
                       : isExpanded 
                       ? "border-sky-400 bg-white shadow-xs" 
-                      : "border-rose-200/80 bg-rose-50/30 hover:border-rose-300 [html.ss-dark_&]:border-[#5b2330] [html.ss-dark_&]:bg-[#2a1218]"
+                      : "border-rose-200/80 bg-rose-50/30 hover:border-rose-300"
                   }`}
                 >
                   <div 
@@ -857,6 +886,7 @@ export default function QuizArena({
                 Xuất sắc! Bạn đã hoàn toàn làm chủ đề thi này. Bước tiếp theo, hãy chinh phục chuyên đề yếu nhất trước đây: <strong className="text-sky-950">{topWeakTopic.topic} ({topWeakTopic.subjectName})</strong>!
               </p>
               <button
+                type="button"
                 onClick={() => {
                   if (onStartRecommendedQuiz) {
                     onStartRecommendedQuiz(topWeakTopic);
@@ -864,10 +894,11 @@ export default function QuizArena({
                     onRestartQuiz();
                   }
                 }}
-                className="w-full py-2.5 ss-btn-grad text-white font-extrabold text-xs rounded-xl shadow-md shadow-blue-600/20 transition-all flex items-center justify-center gap-1.5 cursor-pointer"
+                className="btn-base ss-btn-primary w-full min-h-11 py-2.5 px-4 font-extrabold rounded-xl cursor-pointer"
               >
-                <Target className="w-3.5 h-3.5 text-white" />
-                <span>Luyện tiếp chuyên đề cần củng cố: {topWeakTopic.topic}</span>
+                <Target className="w-4 h-4" aria-hidden="true" />
+                <span>Luyện chuyên đề này</span>
+                <ArrowRight className="w-4 h-4 ss-icon-next" aria-hidden="true" />
               </button>
             </div>
         </div>
@@ -1005,7 +1036,7 @@ export default function QuizArena({
                 if (isCorrectAnswer) {
                   btnClass = "ss-da-dung text-[#14532d]";
                   tileClass = "bg-[#15803D] text-white";
-                  icon = <CheckCircle2 className="w-5 h-5 text-[#15803D] shrink-0" />;
+                  icon = <CheckCircle2 className="ss-check-pop w-5 h-5 text-[#15803D] shrink-0" />;
                 } else if (isSelected) {
                   btnClass = "ss-da-sai text-[#7f1d1d]";
                   tileClass = "bg-[#b91c1c] text-white";
@@ -1056,17 +1087,21 @@ export default function QuizArena({
             <div className="pt-4 border-t border-slate-200 flex justify-end">
               {currentQuestionIndex < questions.length - 1 ? (
                 <button
+                  type="button"
                   onClick={handleEffectiveNextQuestion}
-                  className="ss-press min-h-12 px-5 rounded-[14px] bg-[#0f766e] hover:bg-[#0d9488] text-white font-bold text-sm shadow-[0_5px_0_#134e4a] flex items-center gap-1 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FBBF24]"
+                  className="btn-base ss-btn-primary min-h-12 px-5 rounded-[14px] font-bold cursor-pointer"
                 >
                   <span>Câu hỏi tiếp theo</span>
-                  <ArrowRight className="w-4 h-4" />
+                  <ArrowRight className="w-4 h-4 ss-icon-next" aria-hidden="true" />
                 </button>
               ) : (
                 <button
+                  type="button"
                   onClick={handleEffectiveFinishQuiz}
-                  className="ss-press min-h-12 px-5 rounded-[14px] bg-[#15803D] hover:bg-[#166534] text-white font-bold text-sm shadow-[0_5px_0_#14532d] flex items-center gap-1 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FBBF24]"
+                  className="btn-base ss-btn-primary min-h-12 px-5 rounded-[14px] font-bold cursor-pointer"
+                  style={{ backgroundColor: "#15803D", borderColor: "#166534" }}
                 >
+                  <CheckCircle2 className="w-4 h-4" aria-hidden="true" />
                   <span>Hoàn thành bài làm</span>
                 </button>
               )}
@@ -1081,29 +1116,23 @@ export default function QuizArena({
             <span className="font-bold text-[#0f766e] tabular-nums">{completedSteps}/{questions.length}</span>
           </div>
 
-          {/* Smooth Animated Continuous Progress Bar */}
+          {/* Smooth GPU scaleX Spring Progress Bar (Motion #9) */}
           <div
             role="progressbar"
             aria-label="Tiến độ hoàn thành bài luyện tập"
             aria-valuemin={0}
             aria-valuemax={100}
             aria-valuenow={activeStepProgress}
-            className="relative w-full h-3 bg-sky-100/90 rounded-full overflow-hidden border border-sky-200/90 shadow-inner"
+            className="ss-progress-track w-full h-3 bg-teal-50 border border-teal-200/90 shadow-inner"
           >
             <div
-              className={`h-full rounded-full transition-[width,background-color,box-shadow,transform] duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] relative overflow-hidden ${
+              className={`ss-progress-fill ${
                 completionPercentLabel === 100
-                  ? "bg-gradient-to-r from-emerald-500 via-teal-500 to-sky-500 shadow-[0_0_14px_rgba(16,185,129,0.5)]"
-                  : "ss-grad-brand shadow-[0_0_12px_rgba(37,99,235,0.35)]"
-              } ${isProgressTransitioning ? "brightness-110" : ""}`}
-              style={{ width: `${Math.max(8, activeStepProgress)}%` }}
-            >
-              <div
-                className={`absolute inset-y-0 right-0 w-10 bg-gradient-to-r from-transparent via-white/55 to-white/80 transition-opacity duration-500 ${
-                  isProgressTransitioning ? "opacity-100" : "opacity-30"
-                }`}
-              />
-            </div>
+                  ? "bg-emerald-600"
+                  : "bg-[#0f766e]"
+              } ${isProgressTransitioning ? "brightness-105" : ""}`}
+              style={{ transform: `scaleX(${Math.max(0.08, Math.min(1, activeStepProgress / 100))})` }}
+            />
           </div>
 
           {/* Question squares: green right, red wrong, yellow current (was the segmented timeline) */}

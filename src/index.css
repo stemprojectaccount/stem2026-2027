@@ -104,19 +104,36 @@
 }
 
 :root {
-  --bg-canvas: #eff7f5;
-  --bg-surface: #ffffff;
-  --bg-subtle: #f0fdfa;
+  --ss-canvas: #f6fcfb;
+  --ss-surface: #ffffff;
+  --ss-soft: #f0fdfa;
+  --ss-pill: #ccfbf1;
+  --ss-border: #b2ebe2;
+  --ss-line: #e2f3ef;
+  --ss-ledge: #cfe7e1;
+  --ss-accent: #0f766e;
+  --ss-accent-mid: #0d9488;
+  --ss-accent-hover: #115e59;
+  --ss-deep: #134e4a;
+  --ss-muted: #475a56;
+  --ss-ring: #5eead4;
+  --ss-sun: #fbbf24;
+  --ss-sun-ledge: #c98a06;
+  --ss-vibrant-bg: linear-gradient(to right, #1f4068, #1e4c66, #1b5a57);
+
+  --bg-canvas: var(--ss-canvas);
+  --bg-surface: var(--ss-surface);
+  --bg-subtle: var(--ss-soft);
   --text-primary: #0f172a;
-  --text-secondary: #134e4a;
+  --text-secondary: var(--ss-deep);
   --text-muted: #475569;
-  --border-subtle: #ccfbf1;
-  --border-strong: #5eead4;
-  --accent-primary: #0f766e;
-  --accent-primary-hover: #115e59;
-  --accent-amber: #0d9488;
+  --border-subtle: var(--ss-pill);
+  --border-strong: var(--ss-ring);
+  --accent-primary: var(--ss-accent);
+  --accent-primary-hover: var(--ss-accent-hover);
+  --accent-amber: var(--ss-accent-mid);
   --accent-emerald: #2b6cb0;
-  --accent-rose: #134e4a;
+  --accent-rose: var(--ss-deep);
   --radius-control: 0.625rem;
   --radius-card: 1rem;
   --radius-modal: 1.25rem;
@@ -604,146 +621,6 @@ html, body {
   padding: clamp(1rem, 2.5vw, 1.75rem);
 }
 
-/* =========================================================================
-   FULLSCREEN DEEP OBSIDIAN DARK MODE (MOBILE-STYLE FULLSCREEN EXPERIENCE)
-   ========================================================================= */
-.fullscreen-dark-mode {
-  background: #061614 !important;
-  color: #F8FAFC !important;
-  color-scheme: dark;
-}
-
-.fullscreen-dark-mode > div:not(.auth-portal) > header {
-  background-color: rgba(6, 30, 28, 0.88) !important;
-  border-bottom-color: rgba(120, 190, 178, 0.16) !important;
-  box-shadow: 0 8px 28px -10px rgba(0, 0, 0, 0.65), inset 0 1px 0 rgba(255, 255, 255, 0.08) !important;
-}
-
-.fullscreen-dark-mode #main_content_scroll {
-  background: radial-gradient(circle at 20% 10%, #0c2220 0%, #061614 55%, #041210 100%);
-}
-
-/* Adapt light surface cards inside main_content_scroll to Deep Obsidian Dark surfaces */
-.fullscreen-dark-mode #main_content_scroll .bg-white,
-.fullscreen-dark-mode #main_content_scroll .bg-white\/90,
-.fullscreen-dark-mode #main_content_scroll .bg-white\/95,
-.fullscreen-dark-mode #main_content_scroll .bg-sky-50,
-.fullscreen-dark-mode #main_content_scroll .bg-sky-50\/70,
-.fullscreen-dark-mode #main_content_scroll .bg-sky-50\/80,
-.fullscreen-dark-mode #main_content_scroll .bg-sky-50\/90,
-.fullscreen-dark-mode #main_content_scroll .bg-sky-100,
-.fullscreen-dark-mode #main_content_scroll .bg-sky-100\/60,
-.fullscreen-dark-mode #main_content_scroll .bg-sky-100\/80,
-.fullscreen-dark-mode #main_content_scroll .bg-sky-100\/90,
-.fullscreen-dark-mode #main_content_scroll .bg-sky-100\/95,
-.fullscreen-dark-mode #main_content_scroll .bg-sky-50\/95,
-.fullscreen-dark-mode #main_content_scroll .bg-slate-50\/70,
-.fullscreen-dark-mode #main_content_scroll .bg-slate-50,
-.fullscreen-dark-mode #main_content_scroll .bg-slate-50\/80,
-.fullscreen-dark-mode #main_content_scroll .bg-\[\#f0f6ff\],
-.fullscreen-dark-mode #main_content_scroll .bg-\[\#eaf2ff\],
-.fullscreen-dark-mode #main_content_scroll .edu-card {
-  background-color: #0f2724 !important;
-  border-color: rgba(120, 190, 178, 0.16) !important;
-  color: #F1F5F9 !important;
-  box-shadow: 0 10px 28px -10px rgba(0, 0, 0, 0.55) !important;
-}
-
-.fullscreen-dark-mode #main_content_scroll .bg-slate-100,
-.fullscreen-dark-mode #main_content_scroll .bg-slate-100\/80,
-.fullscreen-dark-mode #main_content_scroll .bg-slate-100\/90,
-.fullscreen-dark-mode #main_content_scroll .bg-blue-50,
-.fullscreen-dark-mode #main_content_scroll .bg-blue-50\/50,
-.fullscreen-dark-mode #main_content_scroll .bg-blue-50\/60,
-.fullscreen-dark-mode #main_content_scroll .bg-blue-50\/80,
-.fullscreen-dark-mode #main_content_scroll .bg-blue-50\/70,
-.fullscreen-dark-mode #main_content_scroll .bg-sky-200,
-.fullscreen-dark-mode #main_content_scroll .bg-sky-200\/85,
-.fullscreen-dark-mode #main_content_scroll .bg-sky-200\/50,
-.fullscreen-dark-mode #main_content_scroll .bg-sky-200\/60,
-.fullscreen-dark-mode #main_content_scroll .bg-sky-200\/70,
-.fullscreen-dark-mode #main_content_scroll .bg-sky-200\/80 {
-  background-color: #12302c !important;
-  border-color: rgba(120, 190, 178, 0.2) !important;
-  color: #E2E8F0 !important;
-}
-
-/* Adapt typography colors inside Fullscreen Dark Mode for WCAG AA readability */
-.fullscreen-dark-mode #main_content_scroll .text-slate-900,
-.fullscreen-dark-mode #main_content_scroll .text-slate-950,
-.fullscreen-dark-mode #main_content_scroll .text-sky-950,
-.fullscreen-dark-mode #main_content_scroll .text-sky-900,
-.fullscreen-dark-mode #main_content_scroll .text-blue-950,
-.fullscreen-dark-mode #main_content_scroll .text-blue-900 {
-  color: #F8FAFC !important;
-}
-
-.fullscreen-dark-mode #main_content_scroll .text-slate-800,
-.fullscreen-dark-mode #main_content_scroll .text-slate-700,
-.fullscreen-dark-mode #main_content_scroll .text-sky-800,
-.fullscreen-dark-mode #main_content_scroll .text-blue-800 {
-  color: #E2E8F0 !important;
-}
-
-.fullscreen-dark-mode #main_content_scroll .text-slate-600,
-.fullscreen-dark-mode #main_content_scroll .text-slate-500 {
-  color: #94A3B8 !important;
-}
-
-.fullscreen-dark-mode #main_content_scroll .border-slate-100,
-.fullscreen-dark-mode #main_content_scroll .border-slate-200,
-.fullscreen-dark-mode #main_content_scroll .border-sky-200,
-.fullscreen-dark-mode #main_content_scroll .border-sky-200\/80,
-.fullscreen-dark-mode #main_content_scroll .border-sky-300,
-.fullscreen-dark-mode #main_content_scroll .border-blue-100,
-.fullscreen-dark-mode #main_content_scroll .border-blue-200 {
-  border-color: rgba(120, 190, 178, 0.16) !important;
-}
-
-.fullscreen-dark-mode #main_content_scroll input,
-.fullscreen-dark-mode #main_content_scroll textarea,
-.fullscreen-dark-mode #main_content_scroll select {
-  background-color: #0F172A !important;
-  color: #F8FAFC !important;
-  border-color: rgba(120, 190, 178, 0.25) !important;
-}
-
-/* Dark mode: light tints and pale text that the main list above misses
-   (e.g. Trang chủ › "Chủ đề cần củng cố ngay" cards: bg-slate-50/60, hover:bg-white, text-slate-400) */
-.fullscreen-dark-mode #main_content_scroll .bg-slate-50\/60,
-.fullscreen-dark-mode #main_content_scroll .bg-slate-50\/50,
-.fullscreen-dark-mode #main_content_scroll .bg-slate-50\/90 {
-  background-color: #12302c !important;
-  border-color: rgba(120, 190, 178, 0.18) !important;
-}
-.fullscreen-dark-mode #main_content_scroll .hover\:bg-white:hover,
-.fullscreen-dark-mode #main_content_scroll .hover\:bg-slate-50:hover {
-  background-color: #183b36 !important;
-}
-.fullscreen-dark-mode #main_content_scroll .text-slate-400 { color: #8B9BB4 !important; }
-.fullscreen-dark-mode #main_content_scroll .text-amber-600 { color: #FBBF24 !important; }
-.fullscreen-dark-mode #main_content_scroll .text-sky-700 { color: #5eead4 !important; }
-/* Deep accent text on darkened cards (Bảng vàng, Bản đồ, Podcast, Đấu trường, Hồ sơ, Cửa hàng); chips with their own bg keep dark text */
-.fullscreen-dark-mode #main_content_scroll :is(.text-blue-700, .text-blue-600):not([class*="bg-"]) { color: #5eead4 !important; }
-.fullscreen-dark-mode #main_content_scroll .text-emerald-700:not([class*="bg-"]) { color: #6EE7B7 !important; }
-.fullscreen-dark-mode #main_content_scroll .text-amber-700:not([class*="bg-"]) { color: #FBBF24 !important; }
-/* Bài học (thư viện): dark amber/green text on white; lighten it on dark surfaces */
-.fullscreen-dark-mode #main_content_scroll .ss-lib-amber { color: #FBBF24 !important; }
-.fullscreen-dark-mode #main_content_scroll .ss-lib-green { color: #6EE7B7 !important; }
-/* Trang chủ (Dashboard): deep accent text sits on darkened cards; tinted -50 chips keep their light bg, so they keep dark text */
-.fullscreen-dark-mode #main_content_scroll [data-dashboard] .text-amber-700:not([class*="-50"]) { color: #FBBF24 !important; }
-.fullscreen-dark-mode #main_content_scroll [data-dashboard] .text-emerald-700:not([class*="-50"]) { color: #6EE7B7 !important; }
-.fullscreen-dark-mode #main_content_scroll [data-dashboard] :is(.text-blue-700, .text-blue-600, .text-indigo-700, .text-\[\#0f766e\]):not([class*="-50"]) { color: #5eead4 !important; }
-/* Trò chơi (GameHub): blue text on darkened white cards; light-tinted chips (bg-[#…]) keep their dark text */
-/* Hồ sơ: blue counter text on a darkened card */
-.fullscreen-dark-mode #main_content_scroll [data-profile] .text-\[\#0f766e\]:not([class*="bg-"]) { color: #5eead4 !important; }
-.fullscreen-dark-mode #main_content_scroll [data-gamehub] :is(.text-\[\#0f766e\], .text-\[\#134e4a\]):not([class*="bg-[#"]):not([data-gamehub] [class*="bg-[#"] *) { color: #5eead4 !important; }
-.fullscreen-dark-mode #main_content_scroll .border-slate-200\/60,
-.fullscreen-dark-mode #main_content_scroll .border-slate-200\/80,
-.fullscreen-dark-mode #main_content_scroll .border-slate-200\/90 {
-  border-color: rgba(120, 190, 178, 0.16) !important;
-}
-
 /* Phone sign-in screen: the floating mic sat on the grade buttons; dock it in the header, right of the logo */
 @media (max-width: 767px) {
   body:has(.auth-portal) [data-voice-panel] {
@@ -752,219 +629,6 @@ html, body {
     left: 10.5rem;
   }
   body:has(.auth-portal) [data-voice-panel][data-open] { left: 0.75rem; }
-}
-
-/* Dark mode: login screen (FullScreenAuthPortal, .auth-portal) */
-html.ss-dark .auth-portal {
-  background-color: #061614 !important;
-  background-image: radial-gradient(circle at 20% 10%, #0c2220 0%, #061614 55%, #041210 100%) !important;
-  color: #E2E8F0;
-}
-html.ss-dark .auth-portal .bg-white,
-html.ss-dark .auth-portal .bg-sky-50\/80,
-html.ss-dark .auth-portal .bg-sky-100 {
-  background-color: #0f2724 !important;
-}
-html.ss-dark .auth-portal .bg-gradient-to-br.from-sky-100,
-html.ss-dark .auth-portal .bg-gradient-to-tr.to-sky-200 {
-  background-image: none !important;
-  background-color: #12302c !important;
-}
-html.ss-dark .auth-portal .bg-sky-200 { background-color: #1E3A8A !important; }
-html.ss-dark .auth-portal .bg-amber-50 { background-color: #2A2110 !important; }
-html.ss-dark .auth-portal .bg-rose-50 { background-color: #2A1218 !important; }
-html.ss-dark .auth-portal .hover\:bg-sky-50:hover,
-html.ss-dark .auth-portal .hover\:bg-sky-50\/60:hover,
-html.ss-dark .auth-portal .hover\:bg-sky-100:hover,
-html.ss-dark .auth-portal .hover\:bg-sky-200\/80:hover,
-html.ss-dark .auth-portal .hover\:bg-amber-100:hover,
-html.ss-dark .auth-portal .hover\:bg-rose-50:hover {
-  background-color: #183b36 !important;
-}
-html.ss-dark .auth-portal .text-sky-950,
-html.ss-dark .auth-portal .text-slate-900,
-html.ss-dark .auth-portal .text-sky-900,
-html.ss-dark .auth-portal .text-amber-950,
-html.ss-dark .auth-portal .text-amber-900 { color: #F8FAFC !important; }
-html.ss-dark .auth-portal .text-slate-800,
-html.ss-dark .auth-portal .text-slate-700,
-html.ss-dark .auth-portal .text-sky-800 { color: #E2E8F0 !important; }
-html.ss-dark .auth-portal .text-slate-600,
-html.ss-dark .auth-portal .text-slate-500 { color: #A5B4C8 !important; }
-html.ss-dark .auth-portal .text-blue-600 { color: #5eead4 !important; }
-html.ss-dark .auth-portal .text-sky-700,
-html.ss-dark .auth-portal .text-sky-600,
-html.ss-dark .auth-portal .text-indigo-600 { color: #5eead4 !important; }
-html.ss-dark .auth-portal .text-amber-700,
-html.ss-dark .auth-portal .text-amber-600,
-html.ss-dark .auth-portal .text-orange-600 { color: #FBBF24 !important; }
-html.ss-dark .auth-portal .text-emerald-700,
-html.ss-dark .auth-portal .text-emerald-600 { color: #6EE7B7 !important; }
-html.ss-dark .auth-portal .text-rose-700 { color: #FDA4AF !important; }
-/* 1.6.35 portal colours (hex classes): header, picture panels, chips, tiles, text */
-html.ss-dark .auth-portal .bg-white\/70,
-html.ss-dark .auth-portal .bg-white\/80 { background-color: rgba(19, 27, 46, 0.85) !important; border-color: #1E2A44 !important; }
-html.ss-dark .auth-portal [class~="from-[#dbeafe]"] { background-image: linear-gradient(135deg, #1E3A8A 0%, #3B1F4A 100%) !important; }
-html.ss-dark .auth-portal [class~="from-[#ccfbf1]"] { background-image: linear-gradient(135deg, #134E4A 0%, #3F3A12 100%) !important; }
-html.ss-dark .auth-portal [class~="bg-[#dbeafe]"] { background-color: rgba(59, 130, 246, 0.22) !important; color: #BFDBFE !important; }
-html.ss-dark .auth-portal [class~="bg-[#dcfce7]"] { background-color: rgba(34, 197, 94, 0.2) !important; color: #BBF7D0 !important; }
-html.ss-dark .auth-portal [class~="bg-[#fef3c7]"] { background-color: rgba(245, 158, 11, 0.22) !important; color: #FDE68A !important; }
-html.ss-dark .auth-portal [class~="bg-[#ffe4e6]"] { background-color: rgba(244, 63, 94, 0.2) !important; color: #FECDD3 !important; }
-html.ss-dark .auth-portal [class~="bg-[#ccfbf1]"],
-html.ss-dark .auth-portal [class~="bg-[#e6f6f3]"] { background-color: rgba(20, 184, 166, 0.2) !important; color: #99F6E4 !important; }
-html.ss-dark .auth-portal [class~="bg-[#f6f9fe]"],
-html.ss-dark .auth-portal [class~="bg-[#f0fdfa]"] { background-color: #12302c !important; }
-html.ss-dark .auth-portal [class~="hover:bg-[#f0fdfa]"]:hover,
-html.ss-dark .auth-portal [class~="hover:bg-[#f0faf8]"]:hover { background-color: #183b36 !important; }
-html.ss-dark .auth-portal [class~="text-[#134e4a]"] { color: #E0ECFF !important; }
-html.ss-dark .auth-portal [class~="text-[#0f766e]"] { color: #5eead4 !important; }
-html.ss-dark .auth-portal [class~="text-[#0e5f66]"],
-html.ss-dark .auth-portal [class~="text-[#0e7279]"],
-html.ss-dark .auth-portal [class~="text-[#13808a]"] { color: #5EEAD4 !important; }
-html.ss-dark .auth-portal [class~="border-[#b2ebe2]"],
-html.ss-dark .auth-portal [class~="border-[#ccfbf1]"],
-html.ss-dark .auth-portal .border-slate-300 { border-color: #2B3A5C !important; }
-html.ss-dark .auth-portal [class~="border-[#5eead4]"] { border-color: #3B5B8F !important; }
-html.ss-dark .auth-portal .text-slate-900 { color: #F8FAFC !important; }
-html.ss-dark .auth-portal .border-sky-100,
-html.ss-dark .auth-portal .border-sky-200,
-html.ss-dark .auth-portal .border-sky-300,
-html.ss-dark .auth-portal .border-sky-300\/80,
-html.ss-dark .auth-portal .border-slate-300,
-html.ss-dark .auth-portal .border-amber-300,
-html.ss-dark .auth-portal .border-rose-200,
-html.ss-dark .auth-portal .border-white {
-  border-color: rgba(120, 190, 178, 0.24) !important;
-}
-
-/* Dark mode: phone bottom navigation bar */
-html.ss-dark [data-mobile-bottom-nav="true"] {
-  background-color: #0a1f1d !important;
-  border-top-color: rgba(120, 190, 178, 0.18) !important;
-  box-shadow: none !important;
-}
-html.ss-dark [data-mobile-bottom-nav="true"] .text-slate-700 { color: #a7c9c3 !important; }
-html.ss-dark [data-mobile-bottom-nav="true"] .bg-slate-100 {
-  background-color: #12302c !important;
-  border-color: rgba(120, 190, 178, 0.2) !important;
-  color: #ccfbf1 !important;
-}
-html.ss-dark [data-mobile-bottom-nav="true"] .active\:bg-slate-100:active,
-html.ss-dark [data-mobile-bottom-nav="true"] .active\:bg-slate-200:active { background-color: #183b36 !important; }
-
-/* Dark mode for dialogs portaled into <body> (outside #app_root): Settings.
-   html.ss-dark is set by App.tsx while Fullscreen Dark Mode is on. Toggle knobs (rounded-full
-   bg-white) keep their white so switches still read as switches. */
-html.ss-dark [data-settings-modal="true"] .bg-white\/95 {
-  background-color: rgba(7, 26, 24, 0.97) !important;
-  border-color: rgba(120, 190, 178, 0.2) !important;
-  color: #E2E8F0 !important;
-}
-html.ss-dark [data-settings-modal="true"] .bg-gradient-to-r,
-html.ss-dark [data-settings-modal="true"] .bg-gradient-to-br:not(.from-blue-500) {
-  background-image: none !important;
-  background-color: #0f2724 !important;
-}
-html.ss-dark [data-settings-modal="true"] .bg-white:not(.rounded-full),
-html.ss-dark [data-settings-modal="true"] .bg-white\/85,
-html.ss-dark [data-settings-modal="true"] .bg-slate-50,
-html.ss-dark [data-settings-modal="true"] .bg-slate-50\/90,
-html.ss-dark [data-settings-modal="true"] .bg-sky-50,
-html.ss-dark [data-settings-modal="true"] .bg-sky-50\/60,
-html.ss-dark [data-settings-modal="true"] .bg-blue-50,
-html.ss-dark [data-settings-modal="true"] .bg-\[\#f0fdfa\],
-html.ss-dark [data-settings-modal="true"] .bg-\[\#f0f6ff\],
-html.ss-dark [data-settings-modal="true"] .bg-\[\#eaf2ff\] {
-  background-color: #0f2724 !important;
-}
-html.ss-dark [data-settings-modal="true"] .bg-slate-100,
-html.ss-dark [data-settings-modal="true"] .bg-sky-100,
-html.ss-dark [data-settings-modal="true"] .bg-slate-200 {
-  background-color: #12302c !important;
-}
-html.ss-dark [data-settings-modal="true"] [role="switch"].bg-slate-200,
-html.ss-dark [data-settings-modal="true"] [role="switch"].bg-slate-300,
-html.ss-dark [data-settings-modal="true"] button.rounded-full.bg-slate-200,
-html.ss-dark [data-settings-modal="true"] button.rounded-full.bg-slate-300 {
-  background-color: #3d5a55 !important; /* "off" switch track stays visible */
-}
-html.ss-dark [data-settings-modal="true"] .hover\:bg-slate-100:hover,
-html.ss-dark [data-settings-modal="true"] .hover\:bg-sky-50:hover,
-html.ss-dark [data-settings-modal="true"] .hover\:bg-rose-50:hover {
-  background-color: #183b36 !important;
-}
-html.ss-dark [data-settings-modal="true"] .text-slate-950,
-html.ss-dark [data-settings-modal="true"] .text-slate-900,
-html.ss-dark [data-settings-modal="true"] .text-sky-950,
-html.ss-dark [data-settings-modal="true"] .text-sky-900,
-html.ss-dark [data-settings-modal="true"] .text-blue-900 {
-  color: #F8FAFC !important;
-}
-html.ss-dark [data-settings-modal="true"] .text-slate-800,
-html.ss-dark [data-settings-modal="true"] .text-slate-700,
-html.ss-dark [data-settings-modal="true"] .text-sky-800 {
-  color: #E2E8F0 !important;
-}
-html.ss-dark [data-settings-modal="true"] .text-slate-600,
-html.ss-dark [data-settings-modal="true"] .text-slate-500 {
-  color: #a7c9c3 !important;
-}
-html.ss-dark [data-settings-modal="true"] .text-\[\#0f766e\],
-html.ss-dark [data-settings-modal="true"] .text-blue-700,
-html.ss-dark [data-settings-modal="true"] .text-blue-600 {
-  color: #5eead4 !important;
-}
-html.ss-dark [data-settings-modal="true"] .rounded-full.bg-white .text-\[\#0f766e\] {
-  color: #0f766e !important; /* icon inside the white switch knob */
-}
-html.ss-dark [data-settings-modal="true"] .text-emerald-700 { color: #6EE7B7 !important; }
-html.ss-dark [data-settings-modal="true"] .text-rose-700 { color: #FDA4AF !important; }
-html.ss-dark [data-settings-modal="true"] .text-amber-800 { color: #FCD34D !important; }
-/* SettingsPanel (mint/teal light design) + support card tints: darken their surfaces and lift their text */
-html.ss-dark [data-settings-modal="true"].bg-\[\#f0fdfa\],
-html.ss-dark [data-settings-modal="true"] .bg-\[\#f0fdfa\],
-html.ss-dark [data-settings-modal="true"] .bg-\[\#f6f9fe\] {
-  background-color: #0b201e !important;
-}
-html.ss-dark [data-settings-modal="true"] .bg-\[\#ccfbf1\],
-html.ss-dark [data-settings-modal="true"] .hover\:bg-\[\#ccfbf1\]:hover,
-html.ss-dark [data-settings-modal="true"] .hover\:bg-\[\#f0fdfa\]:hover,
-html.ss-dark [data-settings-modal="true"] .hover\:bg-white:hover {
-  background-color: #134E4A !important;
-}
-html.ss-dark [data-settings-modal="true"] .text-\[\#134e4a\],
-html.ss-dark [data-settings-modal="true"] .text-\[\#134e4a\] { color: #F8FAFC !important; }
-html.ss-dark [data-settings-modal="true"] .text-\[\#0f766e\],
-html.ss-dark [data-settings-modal="true"] .text-\[\#13808a\] { color: #5EEAD4 !important; }
-html.ss-dark [data-settings-modal="true"] :is(.border-\[\#b2ebe2\], .border-\[\#ccfbf1\], .divide-\[\#ccfbf1\] > *, .border-\[\#dbe7f6\], .border-\[\#b2ebe2\]) {
-  border-color: rgba(120, 190, 178, 0.2) !important;
-}
-html.ss-dark [data-settings-modal="true"] .border-slate-100,
-html.ss-dark [data-settings-modal="true"] .border-slate-200,
-html.ss-dark [data-settings-modal="true"] .border-slate-200\/80,
-html.ss-dark [data-settings-modal="true"] .border-slate-200\/90,
-html.ss-dark [data-settings-modal="true"] .border-slate-300,
-html.ss-dark [data-settings-modal="true"] .border-sky-200,
-html.ss-dark [data-settings-modal="true"] .border-sky-200\/80,
-html.ss-dark [data-settings-modal="true"] .border-sky-200\/90,
-html.ss-dark [data-settings-modal="true"] .border-sky-300,
-html.ss-dark [data-settings-modal="true"] .border-blue-200\/80,
-html.ss-dark [data-settings-modal="true"] .border-amber-200,
-html.ss-dark [data-settings-modal="true"] .border-\[\#5eead4\] {
-  border-color: rgba(120, 190, 178, 0.22) !important;
-}
-html.ss-dark [data-settings-modal="true"] input,
-html.ss-dark [data-settings-modal="true"] textarea,
-html.ss-dark [data-settings-modal="true"] select {
-  background-color: #0b201e !important;
-  color: #F8FAFC !important;
-  border-color: rgba(120, 190, 178, 0.3) !important;
-}
-html.ss-dark [data-settings-modal="true"] button.bg-slate-900.hover\:bg-slate-800 {
-  background-color: #0f766e !important; /* "Hoàn tất" would vanish on the dark panel */
-}
-html.ss-dark [data-settings-modal="true"] .bg-slate-900.border-indigo-500\/60 {
-  background-color: #134e4a !important; /* the dark-mode card stays visibly distinct */
 }
 
 /* Shared easing for the app chrome transitions and the lesson reader entrance */
@@ -1073,73 +737,72 @@ html.ss-dark [data-settings-modal="true"] .bg-slate-900.border-indigo-500\/60 {
 }
 
 /* =========================================================================
-   BALANCED MEDIUM-BLUE & SOFT WHITE THEME NORMALIZATION (.blue-white-theme)
-   Keeps the interface clearly Blue & White, moderately toned (neither neon
-   glaring nor overly dark charcoal).
+   BALANCED LIGHT THEME NORMALIZATION (.blue-white-theme)
+   Follows semantic --ss-* tokens so every selected light theme harmonizes.
    ========================================================================= */
-#app_root.blue-white-theme:not(.fullscreen-dark-mode) {
-  background-color: #eff7f5;
+#app_root.blue-white-theme {
+  background-color: var(--ss-canvas);
   color: #0f172a;
 }
 
-#app_root.blue-white-theme:not(.fullscreen-dark-mode) #main_content_scroll {
-  background: linear-gradient(180deg, #eef5fc 0%, #f8fbfa 45%, #e8f6ef 100%); /* trời nhạt → bạc hà nhạt, theo màu logo */
+#app_root.blue-white-theme #main_content_scroll {
+  background: var(--ss-canvas);
 }
 
-#app_root.blue-white-theme:not(.fullscreen-dark-mode) #main_content_scroll .bg-white {
-  background-color: #ffffff;
+#app_root.blue-white-theme #main_content_scroll .bg-white {
+  background-color: var(--ss-surface);
 }
 
-/* Harmonize multi-colored light backgrounds inside main_content_scroll to soft Blue-White tints */
-#app_root.blue-white-theme:not(.fullscreen-dark-mode) #main_content_scroll .bg-slate-50,
-#app_root.blue-white-theme:not(.fullscreen-dark-mode) #main_content_scroll .bg-slate-50\/80,
-#app_root.blue-white-theme:not(.fullscreen-dark-mode) #main_content_scroll .bg-blue-50,
-#app_root.blue-white-theme:not(.fullscreen-dark-mode) #main_content_scroll .bg-sky-50,
-#app_root.blue-white-theme:not(.fullscreen-dark-mode) #main_content_scroll .bg-amber-50,
-#app_root.blue-white-theme:not(.fullscreen-dark-mode) #main_content_scroll .bg-amber-50\/40,
-#app_root.blue-white-theme:not(.fullscreen-dark-mode) #main_content_scroll .bg-amber-50\/55,
-#app_root.blue-white-theme:not(.fullscreen-dark-mode) #main_content_scroll .bg-amber-50\/70,
-#app_root.blue-white-theme:not(.fullscreen-dark-mode) #main_content_scroll .bg-purple-50,
-#app_root.blue-white-theme:not(.fullscreen-dark-mode) #main_content_scroll .bg-indigo-50,
-#app_root.blue-white-theme:not(.fullscreen-dark-mode) #main_content_scroll .bg-rose-50,
-#app_root.blue-white-theme:not(.fullscreen-dark-mode) #main_content_scroll .bg-orange-50 {
-  background-color: #f3f7fd !important;
+/* Harmonize multi-colored light backgrounds inside main_content_scroll to soft theme tints */
+#app_root.blue-white-theme #main_content_scroll .bg-slate-50,
+#app_root.blue-white-theme #main_content_scroll .bg-slate-50\/80,
+#app_root.blue-white-theme #main_content_scroll .bg-blue-50,
+#app_root.blue-white-theme #main_content_scroll .bg-sky-50,
+#app_root.blue-white-theme #main_content_scroll .bg-amber-50,
+#app_root.blue-white-theme #main_content_scroll .bg-amber-50\/40,
+#app_root.blue-white-theme #main_content_scroll .bg-amber-50\/55,
+#app_root.blue-white-theme #main_content_scroll .bg-amber-50\/70,
+#app_root.blue-white-theme #main_content_scroll .bg-purple-50,
+#app_root.blue-white-theme #main_content_scroll .bg-indigo-50,
+#app_root.blue-white-theme #main_content_scroll .bg-rose-50,
+#app_root.blue-white-theme #main_content_scroll .bg-orange-50 {
+  background-color: var(--ss-soft) !important;
 }
 
-#app_root.blue-white-theme:not(.fullscreen-dark-mode) #main_content_scroll .bg-slate-100,
-#app_root.blue-white-theme:not(.fullscreen-dark-mode) #main_content_scroll .bg-blue-100,
-#app_root.blue-white-theme:not(.fullscreen-dark-mode) #main_content_scroll .bg-sky-100,
-#app_root.blue-white-theme:not(.fullscreen-dark-mode) #main_content_scroll .bg-amber-100,
-#app_root.blue-white-theme:not(.fullscreen-dark-mode) #main_content_scroll .bg-purple-100,
-#app_root.blue-white-theme:not(.fullscreen-dark-mode) #main_content_scroll .bg-indigo-100,
-#app_root.blue-white-theme:not(.fullscreen-dark-mode) #main_content_scroll .bg-orange-100 {
-  background-color: #e6effa !important;
+#app_root.blue-white-theme #main_content_scroll .bg-slate-100,
+#app_root.blue-white-theme #main_content_scroll .bg-blue-100,
+#app_root.blue-white-theme #main_content_scroll .bg-sky-100,
+#app_root.blue-white-theme #main_content_scroll .bg-amber-100,
+#app_root.blue-white-theme #main_content_scroll .bg-purple-100,
+#app_root.blue-white-theme #main_content_scroll .bg-indigo-100,
+#app_root.blue-white-theme #main_content_scroll .bg-orange-100 {
+  background-color: var(--ss-pill) !important;
 }
 
-/* Harmonize card & container borders into soft medium-blue lines */
-#app_root.blue-white-theme:not(.fullscreen-dark-mode) #main_content_scroll .border-slate-200,
-#app_root.blue-white-theme:not(.fullscreen-dark-mode) #main_content_scroll .border-slate-200\/90,
-#app_root.blue-white-theme:not(.fullscreen-dark-mode) #main_content_scroll .border-slate-200\/80,
-#app_root.blue-white-theme:not(.fullscreen-dark-mode) #main_content_scroll .border-blue-200,
-#app_root.blue-white-theme:not(.fullscreen-dark-mode) #main_content_scroll .border-sky-200,
-#app_root.blue-white-theme:not(.fullscreen-dark-mode) #main_content_scroll .border-amber-200,
-#app_root.blue-white-theme:not(.fullscreen-dark-mode) #main_content_scroll .border-amber-300,
-#app_root.blue-white-theme:not(.fullscreen-dark-mode) #main_content_scroll .border-indigo-200,
-#app_root.blue-white-theme:not(.fullscreen-dark-mode) #main_content_scroll .border-purple-200 {
-  border-color: #d5e3f5 !important;
+/* Harmonize card & container borders into soft theme lines */
+#app_root.blue-white-theme #main_content_scroll .border-slate-200,
+#app_root.blue-white-theme #main_content_scroll .border-slate-200\/90,
+#app_root.blue-white-theme #main_content_scroll .border-slate-200\/80,
+#app_root.blue-white-theme #main_content_scroll .border-blue-200,
+#app_root.blue-white-theme #main_content_scroll .border-sky-200,
+#app_root.blue-white-theme #main_content_scroll .border-amber-200,
+#app_root.blue-white-theme #main_content_scroll .border-amber-300,
+#app_root.blue-white-theme #main_content_scroll .border-indigo-200,
+#app_root.blue-white-theme #main_content_scroll .border-purple-200 {
+  border-color: var(--ss-border) !important;
 }
 
-/* Harmonize solid blue/indigo buttons & badges to balanced Medium Classic Blue */
-#app_root.blue-white-theme:not(.fullscreen-dark-mode) #main_content_scroll .bg-blue-600,
-#app_root.blue-white-theme:not(.fullscreen-dark-mode) #main_content_scroll .bg-indigo-600,
-#app_root.blue-white-theme:not(.fullscreen-dark-mode) #main_content_scroll .bg-sky-600 {
-  background-color: #0f766e !important;
+/* Harmonize solid primary buttons & badges to active theme accent */
+#app_root.blue-white-theme #main_content_scroll .bg-blue-600,
+#app_root.blue-white-theme #main_content_scroll .bg-indigo-600,
+#app_root.blue-white-theme #main_content_scroll .bg-sky-600 {
+  background-color: var(--ss-accent) !important;
 }
 
-#app_root.blue-white-theme:not(.fullscreen-dark-mode) #main_content_scroll .bg-blue-500,
-#app_root.blue-white-theme:not(.fullscreen-dark-mode) #main_content_scroll .bg-indigo-500,
-#app_root.blue-white-theme:not(.fullscreen-dark-mode) #main_content_scroll .bg-sky-500 {
-  background-color: #0d9488 !important;
+#app_root.blue-white-theme #main_content_scroll .bg-blue-500,
+#app_root.blue-white-theme #main_content_scroll .bg-indigo-500,
+#app_root.blue-white-theme #main_content_scroll .bg-sky-500 {
+  background-color: var(--ss-accent-mid) !important;
 }
 
 /* =========================================================================
@@ -1213,17 +876,12 @@ html.ss-dark [data-settings-modal="true"] .bg-slate-900.border-indigo-500\/60 {
 }
 
 #app_root .spotlight-toolbar.spotlight-toolbar--solid-opaque {
-  --text-secondary: #134e4a;
-  --accent-primary: #0f766e;
+  --text-secondary: var(--ss-deep);
+  --accent-primary: var(--ss-accent);
   -webkit-backdrop-filter: none !important;
   backdrop-filter: none !important;
   background-image: none !important;
-  background-color: #ffffff;
-}
-
-#app_root.fullscreen-dark-mode .spotlight-toolbar.spotlight-toolbar--solid-opaque {
-  --text-secondary: #cbd5e1;
-  background-color: #0a1f1d !important;
+  background-color: var(--ss-surface);
 }
 
 #app_root .spotlight-toolbar::before,
@@ -1237,25 +895,6 @@ html.ss-dark [data-settings-modal="true"] .bg-slate-900.border-indigo-500\/60 {
 #app_root .spotlight-toolbar:hover {
   transform: translate3d(0, 0, 0);
   box-shadow: 0 20px 44px -6px rgba(6, 30, 28, 0.44), 0 10px 28px -3px rgba(37, 99, 235, 0.42), 0 0 22px 0 rgba(56, 189, 248, 0.22), inset 0 -1px 0 rgba(186, 230, 253, 0.72);
-}
-
-#app_root.fullscreen-dark-mode .spotlight-toolbar {
-  box-shadow:
-    0 15px 35px -8px rgba(0, 0, 0, 0.75),
-    0 6px 20px -4px rgba(14, 165, 233, 0.32),
-    inset 0 -1px 0 rgba(120, 190, 178, 0.35);
-  transition: box-shadow 0.25s cubic-bezier(0.4, 0, 0.2, 1);
-  -webkit-backface-visibility: hidden;
-  backface-visibility: hidden;
-}
-
-#app_root.fullscreen-dark-mode .spotlight-toolbar:hover {
-  transform: translate3d(0, 0, 0);
-  box-shadow:
-    0 20px 45px -6px rgba(0, 0, 0, 0.85),
-    0 10px 28px -3px rgba(14, 165, 233, 0.45),
-    0 0 24px 0 rgba(56, 189, 248, 0.25),
-    inset 0 -1px 0 rgba(186, 230, 253, 0.55);
 }
 
 /* Isolate main content scroll area so header/sidebar hover states never trigger reflows.
@@ -1952,8 +1591,6 @@ html .wc-root .wc-btn.wc-close:active { background: #f1707a; color: #ffffff; }
   app-region: drag;
 }
 .wc-strip-title { font-size: 12px; font-weight: 700; color: #334155; letter-spacing: 0.01em; }
-html.ss-dark .wc-drag-strip { background: rgba(9, 13, 22, 0.96); border-bottom-color: rgba(120, 190, 178, 0.16); }
-html.ss-dark .wc-strip-title { color: #CBD5E1; }
 html.has-window-controls.no-app-header body { padding-top: 36px; }
 html.has-window-controls.no-app-header #root > * { --desktop-top-offset: 36px; }
 /* Full-screen games and the study lock own the whole screen */
@@ -2115,52 +1752,38 @@ html.ss-soft-bg :is(.bg-white, .edu-card, .bg-slate-50, .bg-\[\#f6f9fe\]) {
   background-color: #fdf8ec !important;
 }
 
-html.ss-dark #main_content_scroll section.bg-\[\#f0fdfa\] { background-color: #0f2724 !important; border-color: #1e293b !important; }
-
-/* ---------- Mẫu 04 "Hành trình" (2026-12): trắng + bạc hà, thẻ đất sét mờ (viền 2px + gờ dưới, không bóng loáng) ----------
-   Tokens: viền --ss-line, gờ dưới --ss-ledge. Dark mode swaps them on html.ss-dark. */
-:root {
-  --ss-line: #e2f3ef;
-  --ss-ledge: #cfe7e1;
-  --ss-sun: #fbbf24;
-  --ss-sun-ledge: #c98a06;
-}
-html.ss-dark {
-  --ss-line: #1d3f3b;
-  --ss-ledge: #04110f;
-}
-/* page: plain near-white mint, no gradient */
-/* (Nền dịu mắt / ss-soft-bg keeps its cream page) */
-html:not(.ss-soft-bg) #app_root:not(.fullscreen-dark-mode),
-html:not(.ss-soft-bg) #app_root:not(.fullscreen-dark-mode) #main_content_scroll {
-  background: #f6fcfb !important;
+/* ---------- Mẫu 04 "Hành trình" (2026-12): thẻ nổi khối học tập, bám theo bảng màu --ss-* ---------- */
+/* page: plain light canvas, no gradient (Nền dịu mắt / ss-soft-bg keeps its cream page) */
+html:not(.ss-soft-bg) #app_root,
+html:not(.ss-soft-bg) #app_root #main_content_scroll {
+  background: var(--ss-canvas) !important;
 }
 /* white cards across the app get the clay ledge (border colour only where the card already has a border) */
-#app_root:not(.fullscreen-dark-mode) #main_content_scroll :is(section, article, div).bg-white:is(.rounded-2xl, .rounded-3xl, [class*="rounded-[2"], [class*="rounded-[3"]) {
+#app_root #main_content_scroll :is(section, article, div).bg-white:is(.rounded-2xl, .rounded-3xl, [class*="rounded-[2"], [class*="rounded-[3"]) {
   border-color: var(--ss-line);
   box-shadow: 0 4px 0 var(--ss-ledge);
 }
-/* solid teal buttons: flat teal + darker ledge; press = drop 2px and lose the ledge */
-#app_root:not(.fullscreen-dark-mode) :is(button, a, [role="button"]):is(.bg-\[\#0f766e\], .bg-blue-600, .bg-sky-600):not(:disabled) {
+/* solid accent buttons: flat accent + deeper ledge; press = drop 2px and lose the ledge */
+#app_root :is(button, a, [role="button"]):is(.bg-\[\#0f766e\], .bg-blue-600, .bg-sky-600):not(:disabled) {
   background-image: none;
   border-color: transparent;
-  box-shadow: 0 4px 0 #134e4a;
+  box-shadow: 0 4px 0 var(--ss-deep);
 }
-#app_root:not(.fullscreen-dark-mode) :is(button, a, [role="button"]):is(.bg-\[\#0f766e\], .bg-blue-600, .bg-sky-600):not(:disabled):hover {
-  background-color: #115e59;
+#app_root :is(button, a, [role="button"]):is(.bg-\[\#0f766e\], .bg-blue-600, .bg-sky-600):not(:disabled):hover {
+  background-color: var(--ss-accent-hover);
 }
-#app_root:not(.fullscreen-dark-mode) :is(button, a, [role="button"]):is(.bg-\[\#0f766e\], .bg-blue-600, .bg-sky-600):not(:disabled):active {
+#app_root :is(button, a, [role="button"]):is(.bg-\[\#0f766e\], .bg-blue-600, .bg-sky-600):not(:disabled):active {
   transform: translateY(2px);
-  box-shadow: 0 0 0 #134e4a;
+  box-shadow: 0 0 0 var(--ss-deep);
 }
 
-/* Sidebar sheet items (src/components/Sidebar.tsx): UPPERCASE items, active = mint pill with a 2px teal outline */
-.ss-brand { color: #0f766e; }
+/* Sidebar sheet items (src/components/Sidebar.tsx): UPPERCASE items, active = soft pill with 2px accent outline */
+.ss-brand { color: var(--ss-accent); }
 @layer components {
   .ss-nav {
     border: 2px solid transparent;
     border-radius: 14px;
-    color: #475a56;
+    color: var(--ss-muted);
     font-weight: 800;
     font-size: 13.5px;
     letter-spacing: 0.03em;
@@ -2168,43 +1791,43 @@ html:not(.ss-soft-bg) #app_root:not(.fullscreen-dark-mode) #main_content_scroll 
     background: transparent;
     transition: background-color 0.15s, color 0.15s, border-color 0.15s;
   }
-  .ss-nav-m { font-size: 15px; letter-spacing: 0.02em; background: #ffffff; border-color: var(--ss-line); border-radius: 16px; }
+  .ss-nav-m { font-size: 15px; letter-spacing: 0.02em; background: var(--ss-surface); border-color: var(--ss-line); border-radius: 16px; }
   .ss-nav-sub { text-transform: none; letter-spacing: 0; font-weight: 700; font-size: 13px; border-radius: 12px; }
   .ss-nav-m.ss-nav-sub { font-size: 15px; }
 }
-.ss-nav:hover { background-color: #f0fdfa; color: #0f766e; }
-.ss-nav[data-has-active="true"] { color: #0f766e; background-color: #f0fdfa; }
+.ss-nav:hover { background-color: var(--ss-soft); color: var(--ss-accent); }
+.ss-nav[data-has-active="true"] { color: var(--ss-accent); background-color: var(--ss-soft); }
 .ss-nav[aria-current="page"] {
-  background-color: #f0fdfa;
-  border-color: #0d9488;
-  color: #0f766e;
+  background-color: var(--ss-soft);
+  border-color: var(--ss-accent-mid);
+  color: var(--ss-accent);
 }
-.ss-nav-badge { background: #f0fdfa; color: #0f766e; border: 1px solid #b2ebe2; }
-.ss-nav[aria-current="page"] .ss-nav-badge { background: #ffffff; }
-.ss-nav-tree { border-color: #ccfbf1; }
+.ss-nav-badge { background: var(--ss-soft); color: var(--ss-accent); border: 1px solid var(--ss-border); }
+.ss-nav[aria-current="page"] .ss-nav-badge { background: var(--ss-surface); }
+.ss-nav-tree { border-color: var(--ss-pill); }
 /* the spotlight hover effect (Settings) dims the other items; keep the active pill readable */
-#app_root.spotlight-hover-enabled .sidebar-spotlight-nav .sidebar-spotlight-btn[aria-current="page"]:hover { border-color: #0d9488 !important; }
+#app_root.spotlight-hover-enabled .sidebar-spotlight-nav .sidebar-spotlight-btn[aria-current="page"]:hover { border-color: var(--ss-accent-mid) !important; }
 
-/* Top bar: white, mint rule, quiet clay buttons; the open/active one is the same mint pill as the sidebar */
+/* Top bar: crisp surface, theme rule, quiet clay buttons; the open/active one is the same soft pill as the sidebar */
 #app_root .spotlight-toolbar,
 #app_root .spotlight-toolbar:hover {
   box-shadow: none;
 }
-#app_root:not(.fullscreen-dark-mode) .spotlight-toolbar.spotlight-toolbar--solid-opaque {
-  --text-secondary: #0f766e;
-  background: #ffffff !important;
+#app_root .spotlight-toolbar.spotlight-toolbar--solid-opaque {
+  --text-secondary: var(--ss-accent);
+  background: var(--ss-surface) !important;
   -webkit-backdrop-filter: none !important;
   backdrop-filter: none !important;
-  border-bottom: 2px solid #ccfbf1;
+  border-bottom: 2px solid var(--ss-pill);
 }
-#app_root:not(.fullscreen-dark-mode) .spotlight-toolbar--solid-opaque .spotlight-nav-btn {
-  background-color: #ffffff;
+#app_root .spotlight-toolbar--solid-opaque .spotlight-nav-btn {
+  background-color: var(--ss-surface);
   border-width: 2px;
   border-color: var(--ss-line);
-  color: #0f766e;
+  color: var(--ss-accent);
   box-shadow: 0 3px 0 var(--ss-ledge);
 }
-#app_root .spotlight-toolbar--solid-opaque .spotlight-nav-btn:hover { background-color: #f0fdfa; }
+#app_root .spotlight-toolbar--solid-opaque .spotlight-nav-btn:hover { background-color: var(--ss-soft); }
 #app_root .spotlight-toolbar .spotlight-nav-btn:active {
   transform: translate3d(0, 2px, 0);
   box-shadow: none;
@@ -2212,13 +1835,13 @@ html:not(.ss-soft-bg) #app_root:not(.fullscreen-dark-mode) #main_content_scroll 
 #app_root .spotlight-toolbar .spotlight-nav-btn:is([aria-current="page"], [aria-expanded="true"], [data-primary="true"]),
 #app_root .spotlight-toolbar .spotlight-nav-btn[aria-pressed="true"]:not([data-toggle-badge]) {
   background-image: none !important;
-  background-color: #f0fdfa !important;
-  border-color: #0d9488 !important;
-  color: #0f766e !important;
+  background-color: var(--ss-soft) !important;
+  border-color: var(--ss-accent-mid) !important;
+  color: var(--ss-accent) !important;
   box-shadow: none;
 }
 /* the account button's small "Lv · Lớp" line was light blue for the blue bar */
-#app_root .spotlight-toolbar--solid-opaque .spotlight-nav-btn .text-sky-100 { color: #475a56; }
+#app_root .spotlight-toolbar--solid-opaque .spotlight-nav-btn .text-sky-100 { color: var(--ss-muted); }
 /* stats (🔥 ⭐ 🪙 🏅) */
 .ss-stat {
   display: inline-flex;
@@ -2229,88 +1852,28 @@ html:not(.ss-soft-bg) #app_root:not(.fullscreen-dark-mode) #main_content_scroll 
   font-weight: 800;
   font-size: 13.5px;
   white-space: nowrap;
-  color: #134e4a;
+  color: var(--ss-deep);
   font-variant-numeric: tabular-nums;
 }
 .ss-stat > span { font-size: 18px; line-height: 1; }
 .spotlight-toolbar--vibrant-blur .ss-stat { color: #ffffff; }
 
-/* Phone bottom bar: icon + label, active = mint pill with teal outline */
+/* Phone bottom bar: icon + label, active = soft pill with accent outline */
 .ss-bottom-nav {
-  background: #ffffff;
-  border-top: 2px solid #ccfbf1;
+  background: var(--ss-surface);
+  border-top: 2px solid var(--ss-pill);
 }
 .ss-tab {
   border: 2px solid transparent;
-  color: #475a56;
+  color: var(--ss-muted);
   transition: background-color 0.15s, color 0.15s, border-color 0.15s;
 }
 .ss-tab:is([aria-current="page"], [aria-expanded="true"]) {
-  background: #f0fdfa;
-  border-color: #0d9488;
-  color: #0f766e;
+  background: var(--ss-soft);
+  border-color: var(--ss-accent-mid);
+  color: var(--ss-accent);
 }
-.ss-tab[data-pulse="true"] { background: #ccfbf1; color: #134e4a; }
-
-/* ---------- dark ---------- */
-.fullscreen-dark-mode,
-.fullscreen-dark-mode #main_content_scroll {
-  background: #071816 !important;
-}
-html.ss-dark .ss-brand { color: #5eead4; }
-html.ss-dark .ss-nav { color: #a7c9c3; }
-html.ss-dark .ss-nav-m { background-color: #0f2724; }
-html.ss-dark .ss-nav:hover,
-html.ss-dark .ss-nav[data-has-active="true"] { background-color: #12302c; color: #ccfbf1; }
-html.ss-dark .ss-nav[aria-current="page"] { background-color: #12302c; border-color: #2dd4bf; color: #ccfbf1; }
-html.ss-dark .ss-nav-badge { background: #0f2724; color: #99f6e4; border-color: #1d3f3b; }
-html.ss-dark .ss-nav-tree { border-color: #17332f; }
-html.ss-dark #app_root.spotlight-hover-enabled .sidebar-spotlight-nav .sidebar-spotlight-btn:hover { background-color: #12302c !important; color: #ccfbf1 !important; border-color: #1d3f3b !important; }
-html.ss-dark #app_root.spotlight-hover-enabled .sidebar-spotlight-nav .sidebar-spotlight-btn[aria-current="page"]:hover { border-color: #2dd4bf !important; }
-/* the phone "Thêm" sheet is portaled to <body> (Sidebar.tsx) */
-html.ss-dark [aria-label="Danh mục tính năng mở rộng"] { background-color: #0a1f1d; border-color: #17332f; }
-html.ss-dark [aria-label="Danh mục tính năng mở rộng"] :is(.bg-slate-50, .bg-white) { background-color: #0f2724; border-color: #1d3f3b; }
-html.ss-dark [aria-label="Danh mục tính năng mở rộng"] .text-slate-900 { color: #e6fffa; }
-html.ss-dark [aria-label="Danh mục tính năng mở rộng"] :is(.text-slate-600, .text-slate-700) { color: #a7c9c3; }
-html.ss-dark [aria-label="Danh mục tính năng mở rộng"] .border-slate-200 { border-color: #1d3f3b; }
-html.ss-dark [aria-label="Danh mục tính năng mở rộng"] .ss-nav:not([aria-current="page"]) { color: #cfe7e2; }
-
-#app_root.fullscreen-dark-mode .spotlight-toolbar,
-#app_root.fullscreen-dark-mode .spotlight-toolbar:hover,
-.fullscreen-dark-mode > div:not(.auth-portal) > header {
-  background: #0a1f1d !important;
-  border-bottom: 2px solid #17332f !important;
-  box-shadow: none !important;
-}
-html.ss-dark header.spotlight-toolbar .spotlight-nav-btn:not([aria-current="page"]):not([aria-expanded="true"]):not([data-primary="true"]) {
-  background-color: #0f2724 !important;
-  border-width: 2px;
-  border-color: #1d3f3b !important;
-  color: #ccfbf1 !important;
-  box-shadow: 0 3px 0 #04110f;
-}
-html.ss-dark header.spotlight-toolbar .spotlight-nav-btn svg { color: #99f6e4; }
-html.ss-dark #app_root .spotlight-toolbar .spotlight-nav-btn:is([aria-current="page"], [aria-expanded="true"], [data-primary="true"]),
-html.ss-dark #app_root .spotlight-toolbar .spotlight-nav-btn[aria-pressed="true"]:not([data-toggle-badge]) {
-  background-color: #12302c !important;
-  border-color: #2dd4bf !important;
-  color: #ccfbf1 !important;
-}
-html.ss-dark .ss-stat { color: #e6fffa; }
-html.ss-dark #app_root .spotlight-toolbar .spotlight-nav-btn .text-sky-100,
-html.ss-dark #app_root .spotlight-toolbar .spotlight-nav-btn .text-slate-500 { color: #a7c9c3; }
-
-html.ss-dark .ss-bottom-nav { background: #0a1f1d; border-top-color: #17332f; }
-html.ss-dark .ss-tab { color: #a7c9c3; }
-html.ss-dark .ss-tab:is([aria-current="page"], [aria-expanded="true"]) { background: #12302c; border-color: #2dd4bf; color: #ccfbf1; }
-html.ss-dark .ss-tab[data-pulse="true"] { background: #134e4a; color: #ffffff; }
-
-/* dark cards: same clay ledge, darker */
-.fullscreen-dark-mode #main_content_scroll :is(section, article, div).bg-white:is(.rounded-2xl, .rounded-3xl, [class*="rounded-[2"], [class*="rounded-[3"]),
-.fullscreen-dark-mode #main_content_scroll .edu-card {
-  border-color: var(--ss-line) !important;
-  box-shadow: 0 4px 0 var(--ss-ledge) !important;
-}
+.ss-tab[data-pulse="true"] { background: var(--ss-pill); color: var(--ss-deep); }
 
 
 /* Chế độ khiếm thính: bỏ phần nói, nhập tay là chính (class set in src/lib/support/profile.ts) */
@@ -2329,7 +1892,7 @@ html.ss-need-hearing button:has(> svg.lucide-mic-off) {
 /* Mẫu 04 clay card: matte white, 2px mint border, solid bottom ledge (no blur shadow, no gloss) */
 .ss-card,
 .edu-card {
-  background-color: #ffffff;
+  background-color: var(--ss-surface);
   border: 2px solid var(--ss-line);
   border-radius: 22px;
   box-shadow: 0 4px 0 var(--ss-ledge);
@@ -2345,13 +1908,12 @@ html.ss-need-hearing button:has(> svg.lucide-mic-off) {
   transform: translateY(2px);
   box-shadow: 0 2px 0 var(--ss-ledge);
 }
-html.ss-dark .ss-card { background-color: #0f2724; }
-/* Primary button (Mẫu 04 .b-sun): sun yellow, deep-teal text, darker ledge; press = drop 2px and lose the ledge.
+/* Primary button (Mẫu 04 .b-sun): sun yellow, deep accent text, darker ledge; press = drop 2px and lose the ledge.
    Unlayered on purpose: wins over the text-white / shadow-* utilities the callers still carry. */
 .ss-btn-grad {
   background-image: none;
   background-color: var(--ss-sun);
-  color: #134e4a;
+  color: var(--ss-deep);
   border-color: transparent;
   box-shadow: 0 4px 0 var(--ss-sun-ledge);
   transition: transform 0.1s ease-out, box-shadow 0.1s ease-out, background-color 0.15s;
@@ -2359,7 +1921,7 @@ html.ss-dark .ss-card { background-color: #0f2724; }
 .ss-btn-grad:hover:not(:disabled) { background-image: none; background-color: #fcc93f; }
 .ss-btn-grad:active:not(:disabled) { transform: translateY(2px); box-shadow: 0 0 0 var(--ss-sun-ledge); }
 .ss-btn-grad:disabled { box-shadow: none; }
-.ss-btn-grad:focus-visible { outline: 3px solid #0f766e; outline-offset: 2px; }
+.ss-btn-grad:focus-visible { outline: 3px solid var(--ss-accent); outline-offset: 2px; }
 html:is(.ss-effects-off, .ss-reduce-motion-chon) :is(.ss-press, .ss-card-hover, .ss-btn-grad),
 html:is(.ss-effects-off, .ss-reduce-motion-chon) :is(.ss-press, .ss-card-hover):is(:hover, :active) {
   transform: none !important;
@@ -2369,22 +1931,15 @@ html:is(.ss-effects-off, .ss-reduce-motion-chon) :is(.ss-press, .ss-card-hover):
 
 /* Luyện đề (QuizArena): answer buttons like the template's .da; right = green #15803D, wrong = red #b91c1c + short shake */
 .ss-da {
-  border: 2px solid #E3EBE6;
-  box-shadow: 0 5px 0 #eef2f0;
+  border: 2px solid var(--ss-line);
+  box-shadow: 0 5px 0 var(--ss-ledge);
 }
-.ss-da:hover:not(:disabled) { border-color: #0d9488; }
-.ss-da-chon { border-color: #0f766e; background-color: #f0fdfa; }
+.ss-da:hover:not(:disabled) { border-color: var(--ss-accent-mid); }
+.ss-da-chon { border-color: var(--ss-accent); background-color: var(--ss-soft); }
 .ss-da-dung { border-color: #15803D; background-color: #f0fdf4; box-shadow: 0 5px 0 #15803D; }
 .ss-da-sai { border-color: #b91c1c; background-color: #fef2f2; box-shadow: 0 5px 0 #b91c1c; animation: shk 0.4s var(--ux-ease); }
 @keyframes shk { 20% { translate: -6px 0; } 40% { translate: 6px 0; } 60% { translate: -3px 0; } 80% { translate: 3px 0; } }
 html:is(.ss-effects-off, .ss-reduce-motion-chon) .ss-da-sai { animation: none; }
-/* Luyện đề in dark mode: brand-blue / teal text sits on darkened cards; lighten it (tiles with their own light bg keep it) */
-.fullscreen-dark-mode #main_content_scroll [data-quiz] :is(.text-\[\#0f766e\], .text-\[\#0f766e\]):not([class*="bg-"]) { color: #5eead4 !important; }
-/* Từ điển: meaning blocks (.ss-nghia, mint #F6FBF7) get a dark surface; brand-blue / green text on darkened cards is lightened (filled buttons keep theirs) */
-.fullscreen-dark-mode #main_content_scroll [data-dictionary] .ss-nghia { background-color: #12302c !important; }
-.fullscreen-dark-mode #main_content_scroll [data-dictionary] :is(.text-\[\#0f766e\], .text-\[\#134e4a\]):not([class^="bg-"]):not([class*=" bg-"]) { color: #5eead4 !important; }
-.fullscreen-dark-mode #main_content_scroll [data-dictionary] .text-\[\#15803D\] { color: #6EE7B7 !important; }
-.fullscreen-dark-mode #main_content_scroll [data-dictionary] .hover\:bg-\[\#f0fdfa\]:hover { background-color: #183b36 !important; }
 
 /* Shared effects layer (round 2, src/lib/effects.ts). transform/opacity only; all off under the off classes at the bottom. */
 /* .ss-bubbles: decoration layer; put up to 12 empty children inside (mau-15) */
@@ -2448,7 +2003,7 @@ html:is(.ss-effects-off, .ss-reduce-motion-chon) :is(.ss-flame, .ss-flame > *, .
 html:is(.ss-effects-off, .ss-reduce-motion-chon) .ss-bubbles { display: none !important; }
 
 /* Bản đồ tri thức › Hành trình (src/components/knowledge/JourneyPath.tsx): mẫu 04 path + mẫu 02 clay nodes */
-html:not(.ss-dark) .ss-jr-stars::before {
+.ss-jr-stars::before {
   background:
     radial-gradient(1.5px 1.5px at 12% 20%, rgba(13, 148, 136, 0.35), transparent),
     radial-gradient(1px 1px at 38% 70%, rgba(13, 148, 136, 0.3), transparent),
@@ -2457,12 +2012,11 @@ html:not(.ss-dark) .ss-jr-stars::before {
     radial-gradient(1px 1px at 90% 12%, rgba(13, 148, 136, 0.25), transparent);
   background-size: 180px 140px;
 }
-html.ss-dark .ss-jr-stars::before { opacity: 0.35; }
 .ss-jr-unit {
   display: flex; flex-wrap: wrap; align-items: center; gap: 12px;
-  background: linear-gradient(180deg, #0f766e, #134e4a); color: #fff;
+  background: linear-gradient(180deg, var(--ss-accent), var(--ss-deep)); color: #fff;
   border-radius: 18px; padding: 14px 18px; margin-bottom: 30px;
-  box-shadow: 0 5px 0 #134e4a, inset 0 2px 0 rgba(255, 255, 255, 0.18);
+  box-shadow: 0 5px 0 var(--ss-deep), inset 0 2px 0 rgba(255, 255, 255, 0.18);
 }
 .ss-jr-unit-kicker { font-size: 14px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; }
 .ss-jr-btn {
@@ -2519,55 +2073,56 @@ html.ss-dark .ss-jr-stars::before { opacity: 0.35; }
 .ss-jr-pill::after { content: ""; position: absolute; top: 100%; left: 50%; margin-left: -7px; border: 7px solid transparent; border-top-color: #fbbf24; }
 @keyframes ss-jr-hop { 50% { transform: translateX(-50%) translateY(-4px); } }
 .ss-jr-label {
-  max-width: 168px; text-align: center; font-size: 14px; font-weight: 700; line-height: 1.25; color: #134e4a; /* was 12px (Claude 11/12) */
+  max-width: 184px; text-align: center; font-size: 13.5px; font-weight: 700; line-height: 1.28; color: var(--ss-jr-label-text, #0f172a);
+  background: var(--ss-jr-label-bg, rgba(255, 255, 255, 0.94));
+  border: 1.5px solid var(--ss-jr-label-border, rgba(203, 213, 225, 0.9));
+  border-radius: 11px; padding: 4px 10px;
+  backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+  box-shadow: 0 3px 10px -2px rgba(15, 23, 42, 0.16);
   display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
 }
-.ss-jr-mascot { position: absolute; top: -6px; width: 92px; pointer-events: none; filter: drop-shadow(0 6px 8px rgba(19, 78, 74, 0.2)); }
+.ss-jr-themed-stage {
+  position: relative; isolation: isolate; overflow: hidden;
+  background-size: cover; background-position: center;
+}
+.ss-jr-themed-stage > .ss-jr-bg-img {
+  position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
+  z-index: -2; pointer-events: none; user-select: none;
+  transition: opacity 0.35s ease;
+}
+.ss-jr-themed-stage > .ss-jr-bg-scrim {
+  position: absolute; inset: 0; z-index: -1; pointer-events: none;
+}
+.ss-jr-mascot { position: absolute; top: -6px; width: 92px; pointer-events: none; filter: drop-shadow(0 6px 8px rgba(19, 78, 74, 0.25)); }
 .ss-jr-mascot[data-side="right"] { left: calc(50% + var(--x, 0px) + 84px); }
 .ss-jr-mascot[data-side="left"] { right: calc(50% - var(--x, 0px) + 84px); }
 @media (max-width: 480px) { .ss-jr-mascot { width: 68px; top: 0; } }
 .ss-jr-chip {
-  border: 2px solid #b2ebe2; border-radius: 12px; padding: 5px 10px; font-weight: 700; font-size: 13px;
-  color: #134e4a; background: #fff; box-shadow: 0 3px 0 #ccfbf1; cursor: pointer; transition: transform 0.1s;
+  border: 2px solid var(--ss-border); border-radius: 12px; padding: 5px 10px; font-weight: 700; font-size: 13px;
+  color: var(--ss-deep); background: var(--ss-surface); box-shadow: 0 3px 0 var(--ss-pill); cursor: pointer; transition: transform 0.1s;
 }
 .ss-jr-chip:active { transform: translateY(3px); box-shadow: none; }
-.ss-jr-chip.is-on { border-color: #0d9488; background: #e6fbf7; color: #0f766e; }
-.ss-jr-link { color: #0f766e; }
-/* Dark */
-html.ss-dark .ss-jr-label { color: #ccfbf1; }
-html.ss-dark .ss-jr-open { background: radial-gradient(circle at 35% 28%, #1f3b4a, #16283a 70%); color: #5eead4; box-shadow: 0 7px 0 #0b1726, inset -4px -6px 10px rgba(0, 0, 0, 0.25), inset 4px 5px 10px rgba(255, 255, 255, 0.08); }
-html.ss-dark .ss-jr-lock { background: radial-gradient(circle at 35% 28%, #33405a, #252f45 70%); color: #cbd5e1; box-shadow: 0 7px 0 #141b2b, inset -4px -6px 10px rgba(0, 0, 0, 0.25), inset 4px 5px 10px rgba(255, 255, 255, 0.08); }
-html.ss-dark .ss-jr-pill { background: #0f2724; color: #fbbf24; box-shadow: none; }
-html.ss-dark .ss-jr-node[aria-pressed="true"] { outline-color: #5eead4; }
-html.ss-dark .ss-jr-node:focus-visible { outline: 3px solid #fbbf24; }
-html.ss-dark .ss-jr-chip { background: #0f2724; border-color: #2d4a52; color: #ccfbf1; box-shadow: 0 3px 0 #0b1726; }
-html.ss-dark .ss-jr-chip.is-on { background: #134e4a; border-color: #5eead4; color: #fff; }
-html.ss-dark .ss-jr-link { color: #5eead4; }
-html.ss-dark .ss-jr-me { background-color: #173a3a !important; }
+.ss-jr-chip.is-on { border-color: var(--ss-accent-mid); background: var(--ss-soft); color: var(--ss-accent); }
+.ss-jr-link { color: var(--ss-accent); }
 html:is(.ss-effects-off, .ss-reduce-motion-chon) :is(.ss-jr-now, .ss-jr-pill) { animation: none !important; }
 .ss-jr-row:has(> .ss-jr-now) { margin-top: 26px; } /* room for the "Bắt đầu" pill above ★ */
-/* phone top bar brand: "Study" was sky-400 for the blue bar; on white it needs AA */
-#app_root .spotlight-toolbar--solid-opaque .text-sky-400 { color: #0f766e; }
-html.ss-dark #app_root .spotlight-toolbar .text-sky-400 { color: #5eead4; }
-/* white top bar is the default now; in dark mode its own text (phone logo + page name) must turn light */
-html.ss-dark header.spotlight-toolbar { color: #e6fffa; }
-html.ss-dark .ss-nav[aria-current="page"] .ss-nav-badge { background: #0f2724; }
-.fullscreen-dark-mode #main_content_scroll p.font-mono.text-amber-800 { color: #fcd34d; }
+/* phone top bar brand: "Study" uses active theme accent on light surface */
+#app_root .spotlight-toolbar--solid-opaque .text-sky-400 { color: var(--ss-accent); }
 
 /* ---------- Task 14: desktop tab strip (Sidebar variant="top", mẫu 11/17) ---------- */
-/* pills: icon + label; the open page (or the group holding it) = solid teal pill with white text */
+/* pills: icon + label; the open page (or the group holding it) = solid accent pill with white text */
 .ss-tn {
   display: inline-flex; align-items: center; gap: 6px; height: 40px; padding: 0 12px;
   border: 2px solid transparent; border-radius: 999px; background: transparent;
-  color: #134e4a; font-weight: 800; font-size: 13.5px; white-space: nowrap; cursor: pointer;
+  color: var(--ss-deep); font-weight: 800; font-size: 13.5px; white-space: nowrap; cursor: pointer;
   transition: background-color 0.15s, color 0.15s, border-color 0.15s;
 }
-.ss-tn:hover { background-color: #f0fdfa; color: #0f766e; }
-.ss-tn[aria-expanded="true"] { background-color: #f0fdfa; border-color: #0d9488; color: #0f766e; }
-.ss-tn:is([aria-current="page"], [data-active="true"]) { background-color: #0f766e; border-color: #0f766e; color: #ffffff; box-shadow: 0 3px 0 #134e4a; }
+.ss-tn:hover { background-color: var(--ss-soft); color: var(--ss-accent); }
+.ss-tn[aria-expanded="true"] { background-color: var(--ss-soft); border-color: var(--ss-accent-mid); color: var(--ss-accent); }
+.ss-tn:is([aria-current="page"], [data-active="true"]) { background-color: var(--ss-accent); border-color: var(--ss-accent); color: #ffffff; box-shadow: 0 3px 0 var(--ss-deep); }
 .ss-tn:focus-visible { outline: 3px solid #fbbf24; outline-offset: 2px; }
 .ss-tn-menu {
-  z-index: 60; padding: 6px; background: #ffffff;
+  z-index: 60; padding: 6px; background: var(--ss-surface);
   border: 2px solid var(--ss-line); border-radius: 18px; box-shadow: 0 6px 0 var(--ss-ledge);
 }
 .ss-tn-menu [role="menuitem"]:focus-visible { outline: 3px solid #fbbf24; outline-offset: -2px; }
@@ -2581,46 +2136,31 @@ html.ss-dark .ss-nav[aria-current="page"] .ss-nav-badge { background: #0f2724; }
   .ss-tn { padding: 0 10px; }
   .ss-tn-label { display: none; }
 }
-/* teal "vibrant" top bar (Settings) */
+/* vibrant glass top bar (Settings) */
 .spotlight-toolbar--vibrant-blur .ss-tn { color: #ffffff; }
 .spotlight-toolbar--vibrant-blur .ss-tn:is(:hover, [aria-expanded="true"]) { background-color: rgba(255, 255, 255, 0.14); border-color: rgba(255, 255, 255, 0.5); color: #ffffff; }
-.spotlight-toolbar--vibrant-blur .ss-tn:is([aria-current="page"], [data-active="true"]) { background-color: #ffffff; border-color: #ffffff; color: #0f766e; box-shadow: 0 3px 0 #134e4a; }
-html.ss-dark .ss-tn { color: #ccfbf1; }
-html.ss-dark .ss-tn:hover,
-html.ss-dark .ss-tn[aria-expanded="true"] { background-color: #12302c; border-color: #2dd4bf; color: #ccfbf1; }
-html.ss-dark .ss-tn:is([aria-current="page"], [data-active="true"]) { background-color: #0f766e; border-color: #2dd4bf; color: #ffffff; box-shadow: 0 3px 0 #04110f; }
-html.ss-dark .ss-tn-menu { background: #0a1f1d; }
-html.ss-dark .ss-tn-menu .ss-tn-logout { color: #fda4af; }
+.spotlight-toolbar--vibrant-blur .ss-tn:is([aria-current="page"], [data-active="true"]) { background-color: #ffffff; border-color: #ffffff; color: var(--ss-accent); box-shadow: 0 3px 0 var(--ss-deep); }
 
 /* ---------- Task 14: Trang chủ (Dashboard.tsx) — lời chào chữ lớn (mẫu 17), khối chuỗi ngày + ô môn pastel (mẫu 11) ---------- */
-.ss-hero-kicker { font-size: 12.5px; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: #0f766e; }
+.ss-hero-kicker { font-size: 12.5px; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ss-accent); }
 @media (max-width: 639px) { .ss-hero-kicker { font-size: 11.5px; letter-spacing: 0.06em; } }
 .ss-hero-h {
   margin-top: 8px; font-family: var(--font-display, inherit); font-weight: 800; letter-spacing: -0.035em;
-  font-size: clamp(34px, 5.2vw, 68px); line-height: 1; color: #134e4a; overflow-wrap: anywhere;
+  font-size: clamp(34px, 5.2vw, 68px); line-height: 1; color: var(--ss-deep); overflow-wrap: anywhere;
 }
-.ss-hero-name { color: #0f766e; }
-.ss-hero-wave { color: #ccfbf1; }
+.ss-hero-name { color: var(--ss-accent); }
+.ss-hero-wave { color: var(--ss-pill); }
 .ss-streak-n { color: #c2410c; }
 .ss-streak-l { color: #9a3412; }
 .ss-day { background: #fff7ed; color: #9a3412; border: 1.5px solid #fed7aa; }
 .ss-day[data-on="true"] { background: #c2410c; border-color: #c2410c; color: #ffffff; }
-.ss-day[data-today="true"] { outline: 2px solid #0f766e; outline-offset: 1px; }
-html.ss-dark .ss-hero-kicker { color: #5eead4; }
-html.ss-dark .ss-hero-h { color: #e6fffa; }
-html.ss-dark .ss-hero-name { color: #5eead4; }
-html.ss-dark .ss-hero-wave { color: #12302c; }
-html.ss-dark .ss-streak-n { color: #fb923c; }
-html.ss-dark .ss-streak-l { color: #fdba74; }
-html.ss-dark .ss-day { background: #12302c; border-color: #1d3f3b; color: #fdba74; }
-html.ss-dark .ss-day[data-on="true"] { background: #c2410c; border-color: #fb923c; color: #ffffff; }
-html.ss-dark .ss-day[data-today="true"] { outline-color: #5eead4; }
+.ss-day[data-today="true"] { outline: 2px solid var(--ss-accent); outline-offset: 1px; }
 
-/* subject marquee: two slow strips (teal + tilted sun yellow); decorative (aria-hidden) */
+/* subject marquee: two slow strips (deep theme + tilted sun yellow); decorative (aria-hidden) */
 .ss-marquee { overflow: hidden; border-radius: 22px; padding: 2px 0 12px; }
 .ss-mq { overflow: hidden; white-space: nowrap; font-weight: 800; font-size: clamp(17px, 2.2vw, 26px); letter-spacing: -0.01em; padding: 9px 0; }
-.ss-mq-teal { background: #134e4a; color: #ffffff; }
-.ss-mq-sun { background: #fbbf24; color: #134e4a; transform: rotate(-1.1deg); margin: -3px -16px 0; }
+.ss-mq-teal { background: var(--ss-deep); color: #ffffff; }
+.ss-mq-sun { background: #fbbf24; color: var(--ss-deep); transform: rotate(-1.1deg); margin: -3px -16px 0; }
 .ss-mq-track { display: flex; width: max-content; animation: ss-mq 45s linear infinite; }
 .ss-mq-sun .ss-mq-track { animation-direction: reverse; animation-duration: 55s; }
 .ss-mq-track > span { display: inline-flex; align-items: center; gap: 0.35em; padding: 0 0.7em; }
@@ -2630,80 +2170,59 @@ html:is(.ss-effects-off, .ss-reduce-motion-chon, .ss-reduce-motion) .ss-mq-track
 
 /* "Môn học của bạn": pastel tile per subject (--tint), matte ledge */
 .ss-mon {
-  background-color: var(--tint, #f0fdfa); border: 2px solid rgba(19, 78, 74, 0.08); border-radius: 22px;
-  box-shadow: 0 4px 0 color-mix(in srgb, var(--tint, #f0fdfa) 70%, #134e4a 18%);
+  background-color: var(--tint, var(--ss-soft)); border: 2px solid rgba(19, 78, 74, 0.08); border-radius: 22px;
+  box-shadow: 0 4px 0 color-mix(in srgb, var(--tint, var(--ss-soft)) 70%, var(--ss-deep) 18%);
 }
-.ss-mon-name { color: #134e4a; }
-.ss-mon-sub { color: #3f524f; }
+.ss-mon-name { color: var(--ss-deep); }
+.ss-mon-sub { color: var(--ss-muted); }
 .ss-mon-track { background: rgba(255, 255, 255, 0.7); }
-.ss-mon:focus-visible { outline: 3px solid #0f766e; outline-offset: 2px; }
-html.ss-dark .ss-mon { background-color: color-mix(in srgb, var(--tint, #f0fdfa) 13%, #0f2724); border-color: #1d3f3b; box-shadow: 0 4px 0 #04110f; }
-html.ss-dark .ss-mon-name { color: #e6fffa; }
-html.ss-dark .ss-mon-sub { color: #a7c9c3; }
-html.ss-dark .ss-mon-track { background: rgba(255, 255, 255, 0.1); }
-/* dark hero: any white shading reads as grey balls on #0f2724, so draw flat thin teal rings instead */
-html.ss-dark .ss-hero .ss-bubbles > * { background: rgba(94, 234, 212, 0.06); border-color: rgba(94, 234, 212, 0.4); }
+.ss-mon:focus-visible { outline: 3px solid var(--ss-accent); outline-offset: 2px; }
 
 /* ---------- Task 16: one page frame for every tab (App.tsx wraps <main> content in .ss-page) ---------- */
 .ss-page { width: 100%; max-width: 80rem; margin-inline: auto; }
 /* page header, mẫu 17: kicker + big bold title + subtitle; actions (if any) sit right and wrap under on phones */
 .ss-page-head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 14px 24px; padding-top: 4px; }
 .ss-page-head > :first-child { min-width: 0; flex: 1 1 320px; }
-.ss-page-kicker { display: inline-flex; align-items: center; gap: 6px; font-size: 12.5px; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: #0f766e; }
+.ss-page-kicker { display: inline-flex; align-items: center; gap: 6px; font-size: 12.5px; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ss-accent); }
 .ss-page-title {
   margin-top: 6px; font-family: var(--font-display, inherit); font-weight: 800; letter-spacing: -0.03em;
-  font-size: clamp(28px, 3.2vw, 42px); line-height: 1.08; color: #134e4a; overflow-wrap: anywhere;
+  font-size: clamp(28px, 3.2vw, 42px); line-height: 1.08; color: var(--ss-deep); overflow-wrap: anywhere;
 }
-.ss-page-title .ss-accent { color: #0f766e; }
-.ss-page-sub { margin-top: 8px; font-size: 15px; font-weight: 500; line-height: 1.5; color: #3f524f; max-width: 62ch; }
+.ss-page-title .ss-accent { color: var(--ss-accent); }
+.ss-page-sub { margin-top: 8px; font-size: 15px; font-weight: 500; line-height: 1.5; color: var(--ss-muted); max-width: 62ch; }
 @media (max-width: 639px) {
   .ss-page-kicker { font-size: 11.5px; letter-spacing: 0.06em; }
   .ss-page-sub { font-size: 14px; }
   .ss-page-head > :last-child:not(:first-child) { width: 100%; }
 }
-html.ss-dark .ss-page-kicker { color: #5eead4; }
-html.ss-dark .ss-page-title { color: #e6fffa; }
-html.ss-dark .ss-page-title .ss-accent { color: #5eead4; }
-html.ss-dark .ss-page-sub { color: #a7c9c3; }
 
 /* ---------- Task 17: sign-in lobby in the app's clay style (FullScreenAuthPortal) ---------- */
 .ss-clay {
-  background-color: #ffffff; border: 2px solid #ccfbf1; border-radius: 24px;
-  box-shadow: 0 6px 0 #b2ebe2, 0 26px 48px -30px rgba(15, 118, 110, 0.45);
+  background-color: var(--ss-surface); border: 2px solid var(--ss-pill); border-radius: 24px;
+  box-shadow: 0 6px 0 var(--ss-border), 0 26px 48px -30px rgba(15, 118, 110, 0.25);
 }
-html.ss-dark .ss-clay { background-color: #0f2724; border-color: #1d3f3b; box-shadow: 0 6px 0 #04110f, 0 26px 48px -30px rgba(0, 0, 0, 0.7); }
-/* teal secondary button with a ledge (pairs with the yellow .ss-btn-grad) */
-.ss-btn-teal { background-color: #0f766e; color: #ffffff; box-shadow: 0 4px 0 #134e4a; }
-.ss-btn-teal:hover:not(:disabled) { background-color: #0d9488; }
-.ss-btn-line { background-color: #ffffff; color: #0f766e; border: 2px solid #b2ebe2; box-shadow: 0 4px 0 #ccfbf1; }
-.ss-btn-line:hover:not(:disabled) { background-color: #f0fdfa; }
-html.ss-dark .ss-btn-line { background-color: #0f2724; color: #5eead4; border-color: #1d3f3b; box-shadow: 0 4px 0 #04110f; }
-html.ss-dark .ss-btn-line:hover:not(:disabled) { background-color: #12302c; }
-.ss-row-mint { background-color: #f0fdfa; color: #134e4a; }
-.ss-row-mint svg { color: #0f766e; }
-html.ss-dark .ss-row-mint { background-color: #12302c; color: #e6fffa; }
-html.ss-dark .ss-row-mint svg { color: #5eead4; }
+/* accent secondary button with a ledge (pairs with the yellow .ss-btn-grad) */
+.ss-btn-teal { background-color: var(--ss-accent); color: #ffffff; box-shadow: 0 4px 0 var(--ss-deep); }
+.ss-btn-teal:hover:not(:disabled) { background-color: var(--ss-accent-mid); }
+.ss-btn-line { background-color: var(--ss-surface); color: var(--ss-accent); border: 2px solid var(--ss-border); box-shadow: 0 4px 0 var(--ss-pill); }
+.ss-btn-line:hover:not(:disabled) { background-color: var(--ss-soft); }
+.ss-row-mint { background-color: var(--ss-soft); color: var(--ss-deep); }
+.ss-row-mint svg { color: var(--ss-accent); }
 
 /* ---------- Task 18: lobby halo, Google button, top bar cluster, quiz/profile touches ---------- */
 /* frosted pad behind free-standing lobby text so the 3D scene never sits under words */
-.ss-portal-halo { position: relative; padding: 10px 22px; border-radius: 24px; background: rgba(240, 253, 250, 0.78); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); }
-html.ss-dark .ss-portal-halo { background: rgba(6, 22, 20, 0.66); }
-/* Google's own white button, also in dark mode (beats the broad .auth-portal dark rules) */
-.ss-btn-google { background-color: #ffffff; color: #1f1f1f; border: 2px solid #b2ebe2; box-shadow: 0 4px 0 #b2ebe2; }
-.ss-btn-google:hover:not(:disabled) { border-color: #0d9488; }
-html.ss-dark .auth-portal .ss-btn-google { background-color: #ffffff !important; color: #1f1f1f !important; border-color: #ffffff; box-shadow: 0 4px 0 #04110f; }
-/* outline buttons: stronger teal edge (Nộp bài sớm) and a readable delete tone (Xóa ảnh) */
-.ss-btn-line.ss-btn-line-strong { border-color: #0d9488; }
+.ss-portal-halo { position: relative; padding: 10px 22px; border-radius: 24px; background: rgba(255, 255, 255, 0.82); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); }
+/* Google's own white button */
+.ss-btn-google { background-color: #ffffff; color: #1f1f1f; border: 2px solid var(--ss-border); box-shadow: 0 4px 0 var(--ss-border); }
+.ss-btn-google:hover:not(:disabled) { border-color: var(--ss-accent-mid); }
+/* outline buttons: stronger edge (Nộp bài sớm) and a readable delete tone (Xóa ảnh) */
+.ss-btn-line.ss-btn-line-strong { border-color: var(--ss-accent-mid); }
 .ss-btn-line.ss-btn-danger { color: #be123c; }
-html.ss-dark .ss-btn-line.ss-btn-danger { color: #fda4af; }
 /* top tab strip: active pill same height, lighter shadow; menus match the clay cards */
-.ss-tn:is([aria-current="page"], [data-active="true"]) { box-shadow: 0 1px 3px rgba(19, 78, 74, 0.28); }
-html.ss-dark .ss-tn:is([aria-current="page"], [data-active="true"]) { box-shadow: 0 1px 3px rgba(0, 0, 0, 0.5); }
+.ss-tn:is([aria-current="page"], [data-active="true"]) { box-shadow: 0 1px 3px rgba(15, 23, 42, 0.22); }
 .spotlight-toolbar--vibrant-blur .ss-tn:is([aria-current="page"], [data-active="true"]) { box-shadow: 0 1px 3px rgba(0, 0, 0, 0.25); }
-.ss-tn-menu { border-radius: 20px; border-color: #ccfbf1; box-shadow: 0 6px 0 #b2ebe2, 0 22px 40px -26px rgba(15, 118, 110, 0.45); }
-.ss-tn-menu .ss-nav[aria-current="page"] { border-color: transparent; background-color: #ccfbf1; color: #134e4a; }
-html.ss-dark .ss-tn-menu { border-color: #1d3f3b; box-shadow: 0 6px 0 #04110f; }
-html.ss-dark .ss-tn-menu .ss-nav[aria-current="page"] { background-color: #12302c; color: #ccfbf1; }
+.ss-tn-menu { border-radius: 20px; border-color: var(--ss-pill); box-shadow: 0 6px 0 var(--ss-border), 0 22px 40px -26px rgba(15, 23, 42, 0.22); }
+.ss-tn-menu .ss-nav[aria-current="page"] { border-color: transparent; background-color: var(--ss-pill); color: var(--ss-deep); }
 @media (min-width: 1280px) and (max-width: 1499px) { .ss-tn { padding: 0 9px; } }
 /* utility-button tooltips show on hover and keyboard focus even with the hover effect off */
 #app_root .spotlight-toolbar .spotlight-nav-btn:is(:hover, :focus-visible) > .ss-tip-always { display: block !important; opacity: 1 !important; transform: none !important; }
@@ -2713,17 +2232,12 @@ html.ss-dark .ss-tn-menu .ss-nav[aria-current="page"] { background-color: #12302
 .ss-stat-unit, .ss-stat-level { display: none !important; }
 @container (min-width: 1900px) { .ss-stat-unit { display: inline !important; } .ss-stat-level { display: inline-flex !important; } }
 .ss-stats .ss-stat > .ss-stat-unit { font-size: inherit; }
-.ss-q-num { color: rgba(15, 118, 110, 0.22); }
-html.ss-dark .ss-q-num { color: rgba(94, 234, 212, 0.3); }
-/* phone/tablet bottom bar (mockup "thanh-duoi"): floating white bar, icon above an 11px label, active = solid teal pill */
-.ss-bottom-nav { background: #ffffff; border: 1px solid #ccfbf1; border-radius: 22px; box-shadow: 0 16px 40px -14px rgba(19, 78, 74, 0.35); }
-.ss-bottom-nav .ss-tab { border: 0; color: #5b6f6b; }
-.ss-bottom-nav .ss-tab[aria-current="page"] { background: #0f766e; color: #ffffff; }
-.ss-bottom-nav .ss-tab[aria-expanded="true"] { background: #f0fdfa; color: #0f766e; }
-html.ss-dark .ss-bottom-nav { background: #0a1f1d; border-color: #1d3f3b; box-shadow: 0 16px 40px -14px rgba(0, 0, 0, 0.7); }
-html.ss-dark .ss-bottom-nav .ss-tab { color: #a7c9c3; }
-html.ss-dark .ss-bottom-nav .ss-tab[aria-current="page"] { background: #0d9488; color: #ffffff; }
-html.ss-dark .ss-bottom-nav .ss-tab[aria-expanded="true"] { background: #12302c; color: #ccfbf1; }
+.ss-q-num { color: color-mix(in srgb, var(--ss-accent) 22%, transparent); }
+/* phone/tablet bottom bar (mockup "thanh-duoi"): floating white bar, icon above an 11px label, active = solid accent pill */
+.ss-bottom-nav { background: var(--ss-surface); border: 1px solid var(--ss-pill); border-radius: 22px; box-shadow: 0 16px 40px -14px rgba(15, 23, 42, 0.22); }
+.ss-bottom-nav .ss-tab { border: 0; color: var(--ss-muted); }
+.ss-bottom-nav .ss-tab[aria-current="page"] { background: var(--ss-accent); color: #ffffff; }
+.ss-bottom-nav .ss-tab[aria-expanded="true"] { background: var(--ss-soft); color: var(--ss-accent); }
 /* desktop tab strip: icon + label at every width from 1280; below 1500 the logo keeps only its mark to make room */
 @media (min-width: 1280px) and (max-width: 1499px) {
   .ss-tn { padding: 0 9px; gap: 5px; }
@@ -2734,7 +2248,6 @@ html.ss-dark .ss-bottom-nav .ss-tab[aria-expanded="true"] { background: #12302c;
   .ss-topnav { gap: 2px; }
 }
 .ss-bottom-nav .ss-tab, .ss-bottom-nav .ss-tab span { font-size: 11px !important; line-height: 1.15; letter-spacing: -0.01em; }
-html.ss-dark .ss-bottom-nav[data-mobile-bottom-nav="true"] { border: 1px solid #1d3f3b !important; box-shadow: 0 16px 40px -14px rgba(0, 0, 0, 0.7) !important; }
 @media (max-width: 419px) { .ss-bottom-nav .ss-tab, .ss-bottom-nav .ss-tab span { font-size: 10.5px !important; letter-spacing: -0.02em; } }
 /* Task 19: bottom bar labels never clip; below 380px the 10px size wins over the 10.5px rule above */
 @media (max-width: 379px) { .ss-bottom-nav .ss-tab, .ss-bottom-nav .ss-tab span { font-size: 10px !important; } }
@@ -2772,9 +2285,8 @@ html:not(.ss-effects-off):not(.ss-reduce-motion-chon) .rv:not(.in) { opacity: 0;
 @keyframes ss-bar { from { scale: 0 1; } }
 .ss-ring-draw { animation: ss-ring 0.6s var(--ux-ease) backwards; }
 @keyframes ss-ring { from { --ss-ring: 0; } }
-/* skeleton while loading: soft mint shimmer */
-.ss-skel { background: linear-gradient(90deg, #e6f4f1 25%, #f5fcfa 37%, #e6f4f1 63%) 0 0 / 400% 100% !important; animation: ldsh 1.4s ease infinite; }
-html.ss-dark .ss-skel { background: linear-gradient(90deg, #12302c 25%, #1a403b 37%, #12302c 63%) 0 0 / 400% 100% !important; }
+/* skeleton while loading: soft shimmer */
+.ss-skel { background: linear-gradient(90deg, var(--ss-line) 25%, var(--ss-soft) 37%, var(--ss-line) 63%) 0 0 / 400% 100% !important; animation: ldsh 1.4s ease infinite; }
 @keyframes ldsh { from { background-position: 100% 0; } to { background-position: 0 0; } }
 /* off: our switch or the support profile's "Bớt hiệu ứng" (not the OS setting, Task 25); everything shows in its final state */
 html:is(.ss-effects-off, .ss-reduce-motion-chon) :is(.rv, .ss-gin, .ss-bar-draw, .ss-ring-draw, .ss-skel, .ss-da-sai, .ss-da-dung::after) { animation: none !important; }
@@ -2784,18 +2296,16 @@ html:is(.ss-effects-off, .ss-reduce-motion-chon) .ss-ind { display: none; }
 
 /* ---------- Task 20: leftovers from the UI review ---------- */
 /* top bar: 🔥⭐🪙 as one compact chip next to the avatar (from ~1400px) */
-.ss-stats { gap: 1px; padding: 0 5px; height: 40px; border-radius: 999px; background: #f0fdfa; border: 1px solid #ccfbf1; }
+.ss-stats { gap: 1px; padding: 0 5px; height: 40px; border-radius: 999px; background: var(--ss-soft); border: 1px solid var(--ss-pill); }
 .ss-stats .ss-stat { padding: 0 2px; font-size: 12.5px; gap: 2px; }
 .ss-stats .ss-stat > span:first-child { font-size: 14px; }
 .ss-stats .ss-stat > .ss-stat-n { font-size: inherit; line-height: 1; }
-html.ss-dark .ss-stats { background: #0f2724; border-color: #1d3f3b; }
 .spotlight-toolbar--vibrant-blur .ss-stats { background: rgba(255, 255, 255, 0.12); border-color: rgba(255, 255, 255, 0.2); }
 /* home: the two subject strips are thinner, text ~22px at most */
 .ss-mq { font-size: clamp(15px, 1.6vw, 22px); padding: 6px 0; }
 .ss-marquee { padding-bottom: 8px; }
 /* quiz: options not picked stay readable after answering (AA, no opacity) */
-.ss-da.ss-da-mo { background-color: #f8fbfa; color: #4b5c58; box-shadow: 0 5px 0 #eef2f0; }
-html.ss-dark .ss-da.ss-da-mo { background-color: #0f2724; color: #a7c9c3; border-color: #1d3f3b; box-shadow: 0 5px 0 #04110f; }
+.ss-da.ss-da-mo { background-color: var(--ss-soft); color: var(--ss-muted); box-shadow: 0 5px 0 var(--ss-ledge); }
 /* toasts: bottom centre on desktop, just above the floating bottom bar whenever it is shown, never over the top bar */
 .ss-toast { position: fixed; left: 50%; translate: -50% 0; bottom: max(24px, env(safe-area-inset-bottom)); width: max-content; max-width: min(420px, calc(100vw - 32px)); animation: ss-toast-in 0.35s var(--ux-ease); }
 :root:has(.ss-bottom-nav) .ss-toast { bottom: calc(max(12px, env(safe-area-inset-bottom)) + 76px); }
@@ -2905,21 +2415,6 @@ html:is(.ss-effects-off, .ss-reduce-motion-chon) .ss-score-arc { animation: none
 .ss-fly-flash { position: absolute; left: 50%; top: 50%; width: 140vmax; height: 140vmax; margin: -70vmax 0 0 -70vmax; opacity: 0; background: radial-gradient(circle, rgb(255 255 255 / .95) 0, rgb(254 243 199 / .7) 18%, rgb(254 243 199 / 0) 42%); }
 html:is(.ss-effects-off, .ss-reduce-motion-chon) .ss-b3 { transition: none; }
 html:is(.ss-effects-off, .ss-reduce-motion-chon) :is(.ss-book-slot:hover, .ss-book:focus-visible) .ss-b3 { transform: rotateY(-20deg) rotateZ(var(--lean, 0deg)); }
-.fullscreen-dark-mode .ss-shelf-levels { background: #0f2a28; }
-.fullscreen-dark-mode .ss-shelf { box-shadow: 0 8px 0 #062523; }
-.fullscreen-dark-mode .ss-shelf-plate { background: #134e4a; border-color: #0f766e; color: #ccfbf1; box-shadow: none; }
-.fullscreen-dark-mode .ss-shelf-plate span { color: #99f6e4; }
-.fullscreen-dark-mode .ss-shelf-board { background: linear-gradient(#9b7a52, #84643f); box-shadow: 0 5px 0 #5c4528; }
-.fullscreen-dark-mode .ss-shelf-board::before { background: linear-gradient(#b08d62, #9b7a52); }
-.fullscreen-dark-mode .ss-book-more { color: #99f6e4; background: #134e4a; border-color: #0f766e; }
-.fullscreen-dark-mode .ss-book-menu { background: #0f2a28; border-color: #134e4a; color: #ccfbf1; }
-.fullscreen-dark-mode .ss-book-menu-meta { color: #99f6e4; }
-.fullscreen-dark-mode .ss-book-menu-sum { background: #134e4a; color: #ccfbf1; }
-.fullscreen-dark-mode .ss-book-menu-acts button { color: #ccfbf1; }
-.fullscreen-dark-mode .ss-book-menu-acts button:hover, .fullscreen-dark-mode .ss-book-menu-acts button:focus-visible { background: #134e4a; }
-.fullscreen-dark-mode .ss-book-menu-acts .is-danger { color: #fda4af; }
-.fullscreen-dark-mode .ss-shelf-empty-t { color: #ccfbf1; }
-.fullscreen-dark-mode .ss-shelf-empty-s { color: #99f6e4; }
 
 /* Task 24: 3D polish. Book flight hand-off: while html.ss-flying (set by Bookshelf) the root cross-fade is off, so the reader
    appears under the opaque flying book and the book fades out over it (no white dip). Spine titles clamp with "…"; touch ⋯ clears the grade label. */
@@ -2929,10 +2424,6 @@ html.ss-flying::view-transition-new(root) { animation: none; }
 .ss-book-title { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; max-width: 47px; padding: 6px 1px; font-size: 13px; line-height: 15px; }
 @media (max-width: 640px) { .ss-book-title { -webkit-line-clamp: 2; max-width: 30px; font-size: 12px; line-height: 14px; } }
 @media (hover: none) { .ss-b3-spine { padding-bottom: 46px; } .ss-b3-spine::after { bottom: 41px; } }
-/* dark phone bottom nav: white on #0d9488 is 3.7:1, #0f766e gives 5.5:1 */
-html.ss-dark .ss-bottom-nav .ss-tab[aria-current="page"] { background: #0f766e; }
-/* dark parent inbox heading: #0f766e on the dark card is 2.9:1 */
-.fullscreen-dark-mode #parent-inbox-title { color: #5eead4; }
 /* end Task 24 */
 
 /* ---------- Task 25: hover spotlight + tab-strip ghost pill (mouse only; off with the switch or "Bớt hiệu ứng") ---------- */
@@ -2949,15 +2440,13 @@ html.ss-dark .ss-bottom-nav .ss-tab[aria-current="page"] { background: #0f766e; 
 }
 /* tab strip ghost pill (useHoverPill in src/lib/effects.ts): glides to the hovered / focused tab, under the labels */
 .ss-hpill { position: absolute; left: 0; top: 0; z-index: -1; pointer-events: none; border-radius: 999px; opacity: 0;
-  background: rgb(204 251 241 / 0.8); box-shadow: inset 0 0 0 1px #99e6d8;
+  background: color-mix(in srgb, var(--ss-pill) 85%, transparent); box-shadow: inset 0 0 0 1px var(--ss-border);
   transition: transform 0.32s var(--ux-spring), width 0.32s var(--ux-spring), height 0.32s var(--ux-spring), opacity 0.15s ease-out; }
 .ss-hpill.on { opacity: 1; }
-html.ss-dark .ss-hpill { background: rgb(45 212 191 / 0.16); box-shadow: inset 0 0 0 1px rgb(45 212 191 / 0.45); }
 .spotlight-toolbar--vibrant-blur .ss-hpill { background: rgb(255 255 255 / 0.16); box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.45); }
 html:is(.ss-effects-off, .ss-reduce-motion-chon) .ss-hpill { display: none; }
 html:not(.ss-effects-off):not(.ss-reduce-motion-chon) .ss-hp .ss-tn:not([aria-current="page"]):not([data-active="true"]):not([aria-expanded="true"]):is(:hover, :focus-visible) { background-color: transparent; }
-html:not(.ss-effects-off):not(.ss-reduce-motion-chon) .spotlight-toolbar--solid-opaque .ss-hp .ss-tn:not([aria-current="page"]):not([data-active="true"]):hover { color: #042f2e; }
-html.ss-dark:not(.ss-effects-off):not(.ss-reduce-motion-chon) .spotlight-toolbar--solid-opaque .ss-hp .ss-tn:not([aria-current="page"]):not([data-active="true"]):hover { color: #ffffff; }
+html:not(.ss-effects-off):not(.ss-reduce-motion-chon) .spotlight-toolbar--solid-opaque .ss-hp .ss-tn:not([aria-current="page"]):not([data-active="true"]):hover { color: var(--ss-deep); }
 .ss-tn > svg:first-child { transition: translate 0.4s var(--ux-spring); }
 @media (hover: hover) and (pointer: fine) {
   html:not(.ss-effects-off):not(.ss-reduce-motion-chon) .ss-tn:is(:hover, :focus-visible) > svg:first-child { translate: 0 -2px; }
@@ -2981,8 +2470,7 @@ html:not(.ss-text-scaled) #main_content_scroll :is(.text-\[8px\], .text-\[9px\],
 #main_content_scroll .ss-page-title { font-size: clamp(1.75rem, 1.45rem + 1vw, 2rem); line-height: 1.2; letter-spacing: -0.02em; }
 #main_content_scroll .ss-page-sub { font-size: 1rem; line-height: 1.5; }
 #main_content_scroll .ss-page-kicker { font-size: 0.875rem; letter-spacing: 0.03em; }
-#main_content_scroll .ss-mint-panel { background: #f0fdfa; border-color: #b2ebe2; box-shadow: none; }
-html.ss-dark #main_content_scroll .ss-mint-panel { background: #123632; border-color: #275954; }
+#main_content_scroll .ss-mint-panel { background: var(--ss-soft); border-color: var(--ss-border); box-shadow: none; }
 
 .ss-action, .ss-action-outline {
   display: inline-flex;
@@ -2991,53 +2479,47 @@ html.ss-dark #main_content_scroll .ss-mint-panel { background: #123632; border-c
   gap: .5rem;
   min-height: 44px;
   padding: .5rem 1rem;
-  border: 1px solid #0f766e;
+  border: 1px solid var(--ss-accent);
   border-radius: .75rem;
   font-size: 1rem;
   font-weight: 650;
   line-height: 1.4;
   cursor: pointer;
 }
-.ss-action { background: #0f766e; color: white; }
-.ss-action:hover { background: #115e59; }
-.ss-action-outline { background: var(--color-white, #fff); color: var(--color-teal-800, #134e4a); border-color: var(--color-teal-200, #b2ebe2); }
-.ss-action-outline:hover { background: var(--color-teal-50, #f0fdfa); }
-html.ss-dark .ss-action-outline { background: #102e2b; border-color: #356b65; color: #ccfbf1; }
-html.ss-dark .ss-action-outline:hover { background: #16433e; }
-.ss-action-outline[aria-pressed="true"],
-html.ss-dark .ss-action-outline[aria-pressed="true"] { background: #0f766e; border-color: #0f766e; color: #fff; }
+.ss-action { background: var(--ss-accent); color: white; }
+.ss-action:hover { background: var(--ss-accent-hover); }
+.ss-action-outline { background: var(--ss-surface); color: var(--ss-deep); border-color: var(--ss-border); }
+.ss-action-outline:hover { background: var(--ss-soft); }
+.ss-action-outline[aria-pressed="true"] { background: var(--ss-accent); border-color: var(--ss-accent); color: #fff; }
 .ss-action:disabled, .ss-action-outline:disabled { opacity: .6; cursor: default; }
 
-.ss-disclosure { border-block-start: 1px solid var(--color-teal-200); }
+.ss-disclosure { border-block-start: 1px solid var(--ss-border); }
 .ss-disclosure-title {
   padding: .75rem .25rem;
   min-height: 44px;
   font-size: 1rem;
   font-weight: 700;
-  color: var(--color-teal-800, #134e4a);
+  color: var(--ss-deep);
   cursor: pointer;
 }
-html.ss-dark .ss-disclosure-title { color: #ccfbf1; }
 .ss-select {
   width: 100%;
   min-width: 0;
   min-height: 44px;
   padding: .5rem .65rem;
-  border: 1px solid #b2ebe2;
+  border: 1px solid var(--ss-border);
   border-radius: .75rem;
-  background: #fff;
-  color: #134e4a;
+  background: var(--ss-surface);
+  color: var(--ss-deep);
   font-size: 1rem;
   font-weight: 500;
 }
-html.ss-dark .ss-select { background: #102e2b; border-color: #356b65; color: #e6fffa; }
 .ss-action:focus-visible, .ss-action-outline:focus-visible, .ss-disclosure-title:focus-visible, .ss-select:focus-visible {
   outline: 2px solid #fbbf24;
   outline-offset: 3px;
 }
 
-/* Claude, 11/12 (ChatGPT out of credits until 03:34): the readable-text rule above missed responsive variants
-   (sm:/md:/lg:text-[8–13px]), so on tablets and desktops some labels shrank back to 10–11px. Same 14px floor. */
+/* Claude, 11/12: the readable-text rule above missed responsive variants (sm:/md:/lg:text-[8–13px]). Same 14px floor. */
 html:not(.ss-text-scaled) #main_content_scroll :is(
   .sm\:text-\[8px\], .sm\:text-\[9px\], .sm\:text-\[10px\], .sm\:text-\[10\.5px\], .sm\:text-\[11px\], .sm\:text-\[12px\], .sm\:text-\[13px\],
   .md\:text-\[9px\], .md\:text-\[10px\], .md\:text-\[11px\], .md\:text-\[12px\], .md\:text-\[13px\],
@@ -3057,3 +2539,270 @@ html:not(.ss-text-scaled) #main_content_scroll :is(.text-\[8\.5px\], .text-\[9\.
 /* Vietnamese words inside formulas (\text{chẵn}): KaTeX's own font has no Vietnamese marks, so they drifted */
 .katex .text, .katex .textrm { font-family: inherit; }
 .katex .text .mord { font-family: var(--font-sans, inherit); }
+
+/* =========================================================================
+   CURATED LIGHT-MODE DESIGN THEMES, SURFACE STYLES & TYPOGRAPHY PRESETS
+   Managed by src/lib/uiTheme.ts (data-ui-theme, data-ui-style, data-ui-font)
+   ========================================================================= */
+
+/* --- 1. Giấy kem Sổ tay (Warm Paper & Amber) --- */
+html[data-ui-theme="paper"] {
+  --ss-canvas: #faf6ee;
+  --ss-surface: #fffdf9;
+  --ss-soft: #fef7e7;
+  --ss-pill: #fdecc8;
+  --ss-border: #eadbc0;
+  --ss-line: #efe4cf;
+  --ss-ledge: #e3d2b4;
+  --ss-accent: #b45309;
+  --ss-accent-mid: #d97706;
+  --ss-accent-hover: #92400e;
+  --ss-deep: #78350f;
+  --ss-muted: #6b5642;
+  --ss-ring: #f59e0b;
+  --ss-vibrant-bg: linear-gradient(to right, #78350f, #92400e, #b45309);
+
+  --color-canvas: #faf6ee;
+  --color-surface: #fffdf9;
+  --color-accent: #b45309;
+  --color-accent-hover: #78350f;
+  --color-accent-soft: #fef7e7;
+
+  --color-teal-50: #fef7e7; --color-teal-100: #fdecc8; --color-teal-200: #f6d598; --color-teal-300: #f2be64;
+  --color-teal-400: #e79e34; --color-teal-500: #d97706; --color-teal-600: #b45309; --color-teal-700: #92400e;
+  --color-teal-800: #78350f; --color-teal-900: #5c280b; --color-teal-950: #3d1806;
+
+  --color-blue-50: #fef7e7; --color-blue-100: #fdecc8; --color-blue-200: #f6d598; --color-blue-500: #d97706; --color-blue-600: #b45309; --color-blue-700: #92400e; --color-blue-800: #78350f;
+  --color-sky-50: #fef7e7; --color-sky-100: #fdecc8; --color-sky-200: #f6d598; --color-sky-500: #d97706; --color-sky-600: #b45309; --color-sky-700: #92400e; --color-sky-800: #78350f;
+  --color-indigo-50: #fef7e7; --color-indigo-100: #fdecc8; --color-indigo-200: #f6d598; --color-indigo-500: #d97706; --color-indigo-600: #b45309; --color-indigo-700: #92400e;
+  --color-violet-50: #fef7e7; --color-violet-100: #fdecc8; --color-violet-500: #d97706; --color-violet-600: #b45309;
+  --color-purple-50: #fef7e7; --color-purple-100: #fdecc8; --color-purple-500: #d97706; --color-purple-600: #b45309;
+}
+
+/* --- 2. Bầu trời Trong xanh (Crisp Sky Blue) --- */
+html[data-ui-theme="sky"] {
+  --ss-canvas: #f2f8ff;
+  --ss-surface: #ffffff;
+  --ss-soft: #eff6ff;
+  --ss-pill: #dbeafe;
+  --ss-border: #bfdbfe;
+  --ss-line: #dceafe;
+  --ss-ledge: #c4dcfb;
+  --ss-accent: #0369a1;
+  --ss-accent-mid: #0284c7;
+  --ss-accent-hover: #075985;
+  --ss-deep: #0c4a6e;
+  --ss-muted: #475d73;
+  --ss-ring: #38bdf8;
+  --ss-vibrant-bg: linear-gradient(to right, #0c4a6e, #075985, #0369a1);
+
+  --color-canvas: #f2f8ff;
+  --color-surface: #ffffff;
+  --color-accent: #0369a1;
+  --color-accent-hover: #0c4a6e;
+  --color-accent-soft: #eff6ff;
+
+  --color-teal-50: #eff6ff; --color-teal-100: #dbeafe; --color-teal-200: #bfdbfe; --color-teal-300: #93c5fd;
+  --color-teal-400: #38bdf8; --color-teal-500: #0284c7; --color-teal-600: #0369a1; --color-teal-700: #075985;
+  --color-teal-800: #0c4a6e; --color-teal-900: #0a3854; --color-teal-950: #082f49;
+
+  --color-blue-50: #eff6ff; --color-blue-100: #dbeafe; --color-blue-200: #bfdbfe; --color-blue-500: #0284c7; --color-blue-600: #0369a1; --color-blue-700: #075985; --color-blue-800: #0c4a6e;
+  --color-sky-50: #eff6ff; --color-sky-100: #dbeafe; --color-sky-200: #bfdbfe; --color-sky-500: #0284c7; --color-sky-600: #0369a1; --color-sky-700: #075985; --color-sky-800: #0c4a6e;
+  --color-indigo-50: #eff6ff; --color-indigo-100: #dbeafe; --color-indigo-200: #bfdbfe; --color-indigo-500: #0284c7; --color-indigo-600: #0369a1; --color-indigo-700: #075985;
+  --color-violet-50: #eff6ff; --color-violet-100: #dbeafe; --color-violet-500: #0284c7; --color-violet-600: #0369a1;
+  --color-purple-50: #eff6ff; --color-purple-100: #dbeafe; --color-purple-500: #0284c7; --color-purple-600: #0369a1;
+}
+
+/* --- 3. Lá xanh Tự nhiên (Botanical Sage Green) --- */
+html[data-ui-theme="sage"] {
+  --ss-canvas: #f2faf5;
+  --ss-surface: #ffffff;
+  --ss-soft: #ecfdf3;
+  --ss-pill: #d1fae5;
+  --ss-border: #bbf7d0;
+  --ss-line: #dcf4e4;
+  --ss-ledge: #c3e8d0;
+  --ss-accent: #15803d;
+  --ss-accent-mid: #16a34a;
+  --ss-accent-hover: #166534;
+  --ss-deep: #14532d;
+  --ss-muted: #466150;
+  --ss-ring: #4ade80;
+  --ss-vibrant-bg: linear-gradient(to right, #14532d, #166534, #15803d);
+
+  --color-canvas: #f2faf5;
+  --color-surface: #ffffff;
+  --color-accent: #15803d;
+  --color-accent-hover: #14532d;
+  --color-accent-soft: #ecfdf3;
+
+  --color-teal-50: #ecfdf3; --color-teal-100: #d1fae5; --color-teal-200: #bbf7d0; --color-teal-300: #86efac;
+  --color-teal-400: #4ade80; --color-teal-500: #16a34a; --color-teal-600: #15803d; --color-teal-700: #166534;
+  --color-teal-800: #14532d; --color-teal-900: #0e3d21; --color-teal-950: #052e16;
+
+  --color-blue-50: #ecfdf3; --color-blue-100: #d1fae5; --color-blue-200: #bbf7d0; --color-blue-500: #16a34a; --color-blue-600: #15803d; --color-blue-700: #166534; --color-blue-800: #14532d;
+  --color-sky-50: #ecfdf3; --color-sky-100: #d1fae5; --color-sky-200: #bbf7d0; --color-sky-500: #16a34a; --color-sky-600: #15803d; --color-sky-700: #166534; --color-sky-800: #14532d;
+  --color-indigo-50: #ecfdf3; --color-indigo-100: #d1fae5; --color-indigo-200: #bbf7d0; --color-indigo-500: #16a34a; --color-indigo-600: #15803d; --color-indigo-700: #166534;
+  --color-violet-50: #ecfdf3; --color-violet-100: #d1fae5; --color-violet-500: #16a34a; --color-violet-600: #15803d;
+  --color-purple-50: #ecfdf3; --color-purple-100: #d1fae5; --color-purple-500: #16a34a; --color-purple-600: #15803d;
+}
+
+/* --- 4. Oải hương Thanh lịch (Soft Lavender) --- */
+html[data-ui-theme="lavender"] {
+  --ss-canvas: #f7f5ff;
+  --ss-surface: #ffffff;
+  --ss-soft: #f3efff;
+  --ss-pill: #ede9fe;
+  --ss-border: #ddd6fe;
+  --ss-line: #e9e3fe;
+  --ss-ledge: #d4c9fa;
+  --ss-accent: #6d28d9;
+  --ss-accent-mid: #7c3aed;
+  --ss-accent-hover: #5b21b6;
+  --ss-deep: #4c1d95;
+  --ss-muted: #5a4f70;
+  --ss-ring: #a78bfa;
+  --ss-vibrant-bg: linear-gradient(to right, #4c1d95, #5b21b6, #6d28d9);
+
+  --color-canvas: #f7f5ff;
+  --color-surface: #ffffff;
+  --color-accent: #6d28d9;
+  --color-accent-hover: #4c1d95;
+  --color-accent-soft: #f3efff;
+
+  --color-teal-50: #f3efff; --color-teal-100: #ede9fe; --color-teal-200: #ddd6fe; --color-teal-300: #c4b5fd;
+  --color-teal-400: #a78bfa; --color-teal-500: #7c3aed; --color-teal-600: #6d28d9; --color-teal-700: #5b21b6;
+  --color-teal-800: #4c1d95; --color-teal-900: #3b1775; --color-teal-950: #2e1065;
+
+  --color-blue-50: #f3efff; --color-blue-100: #ede9fe; --color-blue-200: #ddd6fe; --color-blue-500: #7c3aed; --color-blue-600: #6d28d9; --color-blue-700: #5b21b6; --color-blue-800: #4c1d95;
+  --color-sky-50: #f3efff; --color-sky-100: #ede9fe; --color-sky-200: #ddd6fe; --color-sky-500: #7c3aed; --color-sky-600: #6d28d9; --color-sky-700: #5b21b6; --color-sky-800: #4c1d95;
+  --color-indigo-50: #f3efff; --color-indigo-100: #ede9fe; --color-indigo-200: #ddd6fe; --color-indigo-500: #7c3aed; --color-indigo-600: #6d28d9; --color-indigo-700: #5b21b6;
+  --color-violet-50: #f3efff; --color-violet-100: #ede9fe; --color-violet-500: #7c3aed; --color-violet-600: #6d28d9;
+  --color-purple-50: #f3efff; --color-purple-100: #ede9fe; --color-purple-500: #7c3aed; --color-purple-600: #6d28d9;
+}
+
+/* --- 5. San hô Năng động (Warm Terracotta Coral) --- */
+html[data-ui-theme="coral"] {
+  --ss-canvas: #fff7f4;
+  --ss-surface: #ffffff;
+  --ss-soft: #fff1eb;
+  --ss-pill: #ffe4d6;
+  --ss-border: #fed7c3;
+  --ss-line: #fce4d8;
+  --ss-ledge: #f5cbb7;
+  --ss-accent: #c2410c;
+  --ss-accent-mid: #ea580c;
+  --ss-accent-hover: #9a3412;
+  --ss-deep: #7c2d12;
+  --ss-muted: #6e5248;
+  --ss-ring: #fb923c;
+  --ss-vibrant-bg: linear-gradient(to right, #7c2d12, #9a3412, #c2410c);
+
+  --color-canvas: #fff7f4;
+  --color-surface: #ffffff;
+  --color-accent: #c2410c;
+  --color-accent-hover: #7c2d12;
+  --color-accent-soft: #fff1eb;
+
+  --color-teal-50: #fff1eb; --color-teal-100: #ffe4d6; --color-teal-200: #fed7c3; --color-teal-300: #fdba74;
+  --color-teal-400: #fb923c; --color-teal-500: #ea580c; --color-teal-600: #c2410c; --color-teal-700: #9a3412;
+  --color-teal-800: #7c2d12; --color-teal-900: #5c210e; --color-teal-950: #431407;
+
+  --color-blue-50: #fff1eb; --color-blue-100: #ffe4d6; --color-blue-200: #fed7c3; --color-blue-500: #ea580c; --color-blue-600: #c2410c; --color-blue-700: #9a3412; --color-blue-800: #7c2d12;
+  --color-sky-50: #fff1eb; --color-sky-100: #ffe4d6; --color-sky-200: #fed7c3; --color-sky-500: #ea580c; --color-sky-600: #c2410c; --color-sky-700: #9a3412; --color-sky-800: #7c2d12;
+  --color-indigo-50: #fff1eb; --color-indigo-100: #ffe4d6; --color-indigo-200: #fed7c3; --color-indigo-500: #ea580c; --color-indigo-600: #c2410c; --color-indigo-700: #9a3412;
+  --color-violet-50: #fff1eb; --color-violet-100: #ffe4d6; --color-violet-500: #ea580c; --color-violet-600: #c2410c;
+  --color-purple-50: #fff1eb; --color-purple-100: #ffe4d6; --color-purple-500: #ea580c; --color-purple-600: #c2410c;
+}
+
+/* Remap arbitrary Teal hex utility classes across app surfaces whenever a non-default light theme is active */
+html[data-ui-theme] :is(.bg-\[\#0f766e\]) { background-color: var(--ss-accent) !important; }
+html[data-ui-theme] :is(.hover\:bg-\[\#115e59\]:hover, .hover\:bg-\[\#0f766e\]:hover) { background-color: var(--ss-accent-hover) !important; }
+html[data-ui-theme] :is(.bg-\[\#0d9488\]) { background-color: var(--ss-accent-mid) !important; }
+html[data-ui-theme] :is(.bg-\[\#f0fdfa\], .bg-\[\#f6fcfb\]) { background-color: var(--ss-soft) !important; }
+html[data-ui-theme] :is(.bg-\[\#ccfbf1\]) { background-color: var(--ss-pill) !important; }
+html[data-ui-theme] :is(.text-\[\#0f766e\]) { color: var(--ss-accent) !important; }
+html[data-ui-theme] :is(.text-\[\#134e4a\]) { color: var(--ss-deep) !important; }
+html[data-ui-theme] :is(.border-\[\#b2ebe2\]) { border-color: var(--ss-border) !important; }
+html[data-ui-theme] :is(.border-\[\#ccfbf1\]) { border-color: var(--ss-pill) !important; }
+html[data-ui-theme] :is(.border-\[\#5eead4\], .border-\[\#0d9488\], .border-\[\#0f766e\]) { border-color: var(--ss-accent-mid) !important; }
+html[data-ui-theme] .spotlight-toolbar.spotlight-toolbar--vibrant-blur {
+  background-image: var(--ss-vibrant-bg) !important;
+}
+html[data-ui-theme] .ss-shelf {
+  background: repeating-linear-gradient(90deg, rgb(255 255 255 / .04) 0 3px, transparent 3px 19px), linear-gradient(90deg, var(--ss-deep), var(--ss-accent) 50%, var(--ss-deep));
+  box-shadow: 0 8px 0 var(--ss-deep), 0 16px 24px rgb(15 23 42 / .15);
+}
+html[data-ui-theme] .ss-shelf::before {
+  background: linear-gradient(var(--ss-accent), var(--ss-deep));
+  box-shadow: 0 3px 0 var(--ss-deep), inset 0 2px 0 rgb(255 255 255 / .15);
+}
+html[data-ui-theme] .ss-shelf-levels { background: var(--ss-soft); }
+html[data-ui-theme] .ss-shelf-plate { border-color: var(--ss-border); color: var(--ss-accent); box-shadow: 0 2px 0 var(--ss-pill); }
+html[data-ui-theme] .ss-shelf-plate span { color: var(--ss-deep); }
+
+/* --- Surface / Card Style: Tối giản Hiện đại (Minimal) --- */
+html[data-ui-style="minimal"] .ss-card,
+html[data-ui-style="minimal"] .edu-card,
+html[data-ui-style="minimal"] .ss-clay,
+html[data-ui-style="minimal"] #app_root #main_content_scroll :is(section, article, div).bg-white:is(.rounded-2xl, .rounded-3xl, [class*="rounded-[2"], [class*="rounded-[3"]) {
+  border-width: 1px !important;
+  border-color: var(--ss-border) !important;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04), 0 10px 24px -14px rgba(15, 23, 42, 0.12) !important;
+}
+html[data-ui-style="minimal"] .ss-mon {
+  border-width: 1px;
+  box-shadow: 0 2px 10px -4px rgba(15, 23, 42, 0.08);
+}
+html[data-ui-style="minimal"] #app_root .spotlight-toolbar--solid-opaque {
+  border-bottom-width: 1px;
+}
+html[data-ui-style="minimal"] #app_root .spotlight-toolbar--solid-opaque .spotlight-nav-btn,
+html[data-ui-style="minimal"] .ss-btn-line,
+html[data-ui-style="minimal"] .ss-btn-teal,
+html[data-ui-style="minimal"] .ss-btn-grad,
+html[data-ui-style="minimal"] .ss-da,
+html[data-ui-style="minimal"] #app_root :is(button, a, [role="button"]):is(.bg-\[\#0f766e\], .bg-blue-600, .bg-sky-600):not(:disabled) {
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.09) !important;
+}
+html[data-ui-style="minimal"] .ss-tn-menu {
+  border-width: 1px;
+  box-shadow: 0 14px 32px -12px rgba(15, 23, 42, 0.18);
+}
+
+/* --- Surface / Card Style: Sổ tay Sách giáo khoa (Notebook) --- */
+html[data-ui-style="notebook"]:not(.ss-soft-bg) #main_content_scroll {
+  background-color: var(--ss-canvas) !important;
+  background-image: radial-gradient(color-mix(in srgb, var(--ss-accent) 16%, transparent) 1px, transparent 1px) !important;
+  background-size: 20px 20px !important;
+}
+html[data-ui-style="notebook"] .ss-card,
+html[data-ui-style="notebook"] .edu-card,
+html[data-ui-style="notebook"] .ss-clay,
+html[data-ui-style="notebook"] #app_root #main_content_scroll :is(section, article, div).bg-white:is(.rounded-2xl, .rounded-3xl, [class*="rounded-[2"], [class*="rounded-[3"]) {
+  border-radius: 14px !important;
+  border-width: 1.5px !important;
+  border-color: var(--ss-border) !important;
+  box-shadow: 0 2px 0 var(--ss-border), 0 6px 16px -10px rgba(15, 23, 42, 0.08) !important;
+}
+html[data-ui-style="notebook"] .ss-mon {
+  border-radius: 14px;
+  border-width: 1.5px;
+  box-shadow: 0 2px 0 var(--ss-border);
+}
+
+/* --- Typography Preset: Tròn trịa thân thiện (Nunito) --- */
+html[data-ui-font="rounded"] {
+  --font-sans: "Nunito", "Be Vietnam Pro", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Nunito", "Be Vietnam Pro", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "Nunito", "Be Vietnam Pro", ui-sans-serif, system-ui, sans-serif;
+}
+
+/* --- Typography Preset: Sách giáo khoa (Lora Serif for titles & reading prose) --- */
+html[data-ui-font="serif"] {
+  --font-display: "Lora", Georgia, "Times New Roman", serif;
+}
+html[data-ui-font="serif"] :is(h1, h2, h3, .ss-hero-h, .ss-page-title, .prose-custom, .prose-custom p, .prose-custom li, .prose-custom blockquote) {
+  font-family: "Lora", Georgia, "Times New Roman", serif;
+}
+

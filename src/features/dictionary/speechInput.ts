@@ -23,6 +23,7 @@ type WebRecognition = {
   abort: () => void;
   onresult: ((e: { results: ArrayLike<ArrayLike<{ transcript: string }>> }) => void) | null;
   onerror: ((e: { error: string }) => void) | null;
+  onaudioend?: (() => void) | null;
   onend: (() => void) | null;
 };
 const webCtor = (): (new () => WebRecognition) | null => {
@@ -51,19 +52,30 @@ export function speechAvailable(): Promise<boolean> {
 }
 
 let current: { stop: () => void } | null = null;
+let listenSession = 0;
+
 export function stopListening() {
-  current?.stop();
+  listenSession += 1;
+  try {
+    current?.stop();
+  } catch {
+    // ignore
+  }
   current = null;
 }
 
 /** Listen once; resolves with what was heard (best guess first, up to 5 alternatives). */
 export async function listenOnce(lang: SpeechLang, timeoutMs = 8000): Promise<string[]> {
   stopListening();
+  const mySession = listenSession;
+
   if (Capacitor.isNativePlatform()) {
     const { SpeechRecognition } = await import("@capacitor-community/speech-recognition");
     let perm = await SpeechRecognition.checkPermissions();
     if (perm.speechRecognition !== "granted") perm = await SpeechRecognition.requestPermissions();
-    if (perm.speechRecognition !== "granted") throw new SpeechError("Cần cho phép dùng micro để nói. Mở Cài đặt điện thoại → Ứng dụng → SmartStudy → Quyền → Micro.", true);
+    if (perm.speechRecognition !== "granted") {
+      throw new SpeechError("Cần cho phép dùng micro để nói. Mở Cài đặt điện thoại → Ứng dụng → SmartStudy → Quyền → Micro.", true);
+    }
     current = { stop: () => void SpeechRecognition.stop().catch(() => {}) };
     try {
       const res = await Promise.race([
@@ -77,9 +89,10 @@ export async function listenOnce(lang: SpeechLang, timeoutMs = 8000): Promise<st
       if (e instanceof SpeechError) throw e;
       throw new SpeechError("Không nghe rõ. Thử nói lại chậm và rõ hơn nhé.");
     } finally {
-      current = null;
+      if (listenSession === mySession) current = null;
     }
   }
+
   const Ctor = webCtor();
   if (!Ctor || isElectron()) throw new SpeechError("Thiết bị này chưa hỗ trợ nhận giọng nói.");
   return new Promise<string[]>((resolve, reject) => {
@@ -93,11 +106,15 @@ export async function listenOnce(lang: SpeechLang, timeoutMs = 8000): Promise<st
       if (done) return;
       done = true;
       clearTimeout(timer);
-      current = null;
+      rec.onresult = null;
+      rec.onerror = null;
+      rec.onaudioend = null;
+      rec.onend = null;
+      if (listenSession === mySession) current = null;
       fn();
     };
     const timer = setTimeout(() => {
-      rec.abort();
+      try { rec.abort(); } catch {}
       finish(() => reject(new SpeechError("Không nghe thấy gì. Bấm 🎤 và nói rõ hơn nhé.")));
     }, timeoutMs);
     rec.onresult = (e) => {
@@ -115,23 +132,69 @@ export async function listenOnce(lang: SpeechLang, timeoutMs = 8000): Promise<st
             ? new SpeechError("Không nghe thấy gì. Bấm 🎤 và nói rõ hơn nhé.")
             : e.error === "network"
             ? new SpeechError("Nhận giọng nói cần có mạng.")
+            : e.error === "audio-capture"
+            ? new SpeechError("Không tìm thấy micro trên thiết bị.")
             : new SpeechError("Không nghe rõ. Thử nói lại nhé.")
         )
       );
     rec.onend = () => finish(() => reject(new SpeechError("Không nghe thấy gì. Bấm 🎤 và nói rõ hơn nhé.")));
-    current = { stop: () => rec.stop() };
-    rec.start();
+    current = {
+      stop: () => {
+        try { rec.abort(); } catch {}
+      },
+    };
+    try {
+      rec.start();
+    } catch {
+      finish(() => reject(new SpeechError("Không thể khởi động micro. Thử bấm 🎤 lại nhé.")));
+    }
   });
 }
 
-// ---------- pronunciation check ----------
-const norm = (s: string) =>
-  s
+// ---------- smart answer & pronunciation normalization ----------
+const DIGIT_TO_EN_WORD: Record<string, string> = {
+  "0": "zero", "1": "one", "2": "two", "3": "three", "4": "four",
+  "5": "five", "6": "six", "7": "seven", "8": "eight", "9": "nine",
+  "10": "ten", "11": "eleven", "12": "twelve", "13": "thirteen",
+  "14": "fourteen", "15": "fifteen", "16": "sixteen", "17": "seventeen",
+  "18": "eighteen", "19": "nineteen", "20": "twenty",
+};
+
+const CONTRACTIONS: [RegExp, string][] = [
+  [/\bi'm\b/g, "i am"],
+  [/\byou're\b/g, "you are"],
+  [/\bwe're\b/g, "we are"],
+  [/\bthey're\b/g, "they are"],
+  [/\bhe's\b/g, "he is"],
+  [/\bshe's\b/g, "she is"],
+  [/\bit's\b/g, "it is"],
+  [/\bdon't\b/g, "do not"],
+  [/\bdoesn't\b/g, "does not"],
+  [/\bdidn't\b/g, "did not"],
+  [/\bcan't\b/g, "cannot"],
+  [/\bwon't\b/g, "will not"],
+  [/\bisn't\b/g, "is not"],
+  [/\baren't\b/g, "are not"],
+];
+
+/** Normalize English speech answers: lowercase, expand contractions, unify digits (0-20) to words, strip punctuation. */
+export const normalizeSpokenAnswer = (s: string): string => {
+  let out = s
     .toLowerCase()
-    .replace(/[’']/g, "'")
-    .replace(/[^a-z' ]+/g, " ")
+    .replace(/[’‘`]/g, "'")
+    .replace(/[^a-z0-9' ]+/g, " ")
     .replace(/\s+/g, " ")
     .trim();
+  for (const [re, rep] of CONTRACTIONS) {
+    out = out.replace(re, rep);
+  }
+  out = out
+    .replace(/\b(\d{1,2})\b/g, (d) => DIGIT_TO_EN_WORD[d] ?? d)
+    .replace(/'/g, "")
+    .replace(/\s+/g, " ")
+    .trim();
+  return out;
+};
 
 export function levenshtein(a: string, b: string): number {
   const m = a.length;
@@ -151,18 +214,21 @@ export function levenshtein(a: string, b: string): number {
 
 export type PronunciationGrade = "good" | "close" | "retry";
 /**
- * Compare what the recogniser heard with the target word. This only checks whether the machine
- * understood the right word – it does not score individual sounds.
+ * Compare what the recogniser heard with the target word/phrase using smart normalization
+ * (handles punctuation, contractions, whitespace, and spoken digits vs number words).
  */
 export function gradePronunciation(target: string, heard: string[]): { grade: PronunciationGrade; heard: string } {
-  const t = norm(target);
+  const t = normalizeSpokenAnswer(target);
   let best = { grade: "retry" as PronunciationGrade, heard: heard[0] || "", ratio: 1 };
+  if (!t) return { grade: "retry", heard: heard[0] || "" };
+
   for (let i = 0; i < heard.length; i++) {
     const h = heard[i];
-    const n = norm(h);
+    const n = normalizeSpokenAnswer(h);
     if (!n) continue;
-    // the target may be inside a longer phrase ("the key"); only the machine's first guess counts as "Chuẩn!"
-    if (n === t || n.split(" ").includes(t) || n.replace(/ /g, "") === t.replace(/ /g, "")) return { grade: i === 0 ? "good" : "close", heard: h };
+    if (n === t || n.split(" ").includes(t) || n.replace(/ /g, "") === t.replace(/ /g, "")) {
+      return { grade: i === 0 ? "good" : "close", heard: h };
+    }
     const ratio = levenshtein(n, t) / Math.max(n.length, t.length);
     if (ratio < best.ratio) best = { grade: ratio <= 0.34 ? "close" : "retry", heard: h, ratio };
   }

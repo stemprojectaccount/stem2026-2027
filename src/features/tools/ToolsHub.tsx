@@ -105,7 +105,7 @@ function initialTool(): ToolId | null {
   }
 }
 
-export default function ToolsHub(_props: { onNavigateTab?: (tab: string) => void }) {
+export default function ToolsHub({ quickActions }: { onNavigateTab?: (tab: string) => void; quickActions?: React.ReactNode }) {
   const [active, setActive] = useState<ToolId | null>(initialTool);
   const [query, setQuery] = useState("");
   const [filter, setFilter] = useState<GroupKey | "all">("all");
@@ -181,6 +181,8 @@ export default function ToolsHub(_props: { onNavigateTab?: (tab: string) => void
       <header className="ss-card ss-mint-panel px-5 py-5 sm:px-7">
         <h1 className="ss-page-title">Hộp công cụ học tập</h1>
       </header>
+
+      {quickActions}
 
       {/* Search + filter chips */}
       <div className="ss-card space-y-3 bg-white p-3 sm:p-4">

@@ -1,0 +1,675 @@
+/* ============================================================================
+   SmartStudy Motion & Micro-Interaction Architecture
+   Benchmarks: Linear, Stripe, Duolingo, Brilliant, Apple HIG, Material 3
+   Strict GPU-Only Policy: transform, opacity, filter, stroke-dashoffset ONLY
+   ============================================================================ */
+
+:root {
+  --ease-out-expo: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-standard: cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-spring-pop: cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  --dur-instant: 90ms;
+  --dur-fast: 160ms;
+  --dur-normal: 220ms;
+  --dur-smooth: 300ms;
+  --dur-progress: 480ms;
+
+  --ss-shadow-ambient: 0 1px 2px rgba(15, 23, 42, 0.06), 0 6px 16px rgba(15, 23, 42, 0.06);
+  --ss-shadow-elevated: 0 2px 4px rgba(15, 23, 42, 0.07), 0 10px 24px rgba(15, 23, 42, 0.09);
+}
+
+/* ============================================================================
+   Phase 2.2: Global Anti-2-Line Responsive Button Primitive
+   ============================================================================ */
+.btn-base,
+.ss-btn-primary,
+.ss-btn-secondary,
+.ss-action,
+.ss-action-outline,
+.ss-jr-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  white-space: nowrap;
+  text-align: center;
+  line-height: 1.25;
+  max-width: 100%;
+  font-size: clamp(0.8125rem, 0.78rem + 0.25vw, 0.9375rem);
+}
+
+.btn-base > svg,
+.btn-base .btn-icon,
+.ss-btn-primary > svg,
+.ss-btn-secondary > svg,
+.ss-action > svg,
+.ss-action-outline > svg,
+.ss-jr-btn > svg {
+  flex-shrink: 0;
+}
+
+/* ============================================================================
+   #1 Tactile Primary CTA Button (Duolingo 3px lip + Stripe subtle 12% sheen)
+   ============================================================================ */
+.ss-action,
+.ss-btn-primary {
+  position: relative;
+  overflow: hidden;
+  background-color: #0f766e;
+  color: #ffffff;
+  border: 1px solid #0d6962;
+  box-shadow: 0 3px 0 #115e59, var(--ss-shadow-ambient);
+  transition:
+    transform var(--dur-normal) var(--ease-out-expo),
+    box-shadow var(--dur-normal) var(--ease-out-expo),
+    background-color var(--dur-fast) var(--ease-standard);
+}
+
+.ss-action::before,
+.ss-btn-primary::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    115deg,
+    transparent 20%,
+    rgba(255, 255, 255, 0.12) 48%,
+    rgba(255, 255, 255, 0.14) 52%,
+    transparent 80%
+  );
+  transform: translateX(-125%);
+  pointer-events: none;
+}
+
+.ss-action:hover:not(:disabled),
+.ss-btn-primary:hover:not(:disabled) {
+  background-color: #0d6962;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 0 #115e59, var(--ss-shadow-elevated);
+}
+
+.ss-action:hover:not(:disabled)::before,
+.ss-btn-primary:hover:not(:disabled)::before {
+  animation: ss-cta-sheen 520ms var(--ease-out-expo) 1;
+}
+
+.ss-action:active:not(:disabled),
+.ss-btn-primary:active:not(:disabled) {
+  transform: translateY(2px) scale(0.985);
+  box-shadow: 0 1px 0 #115e59, 0 1px 2px rgba(15, 23, 42, 0.08);
+  transition-duration: 80ms;
+  transition-timing-function: ease-out;
+}
+
+.ss-action:focus-visible,
+.ss-btn-primary:focus-visible {
+  outline: 2px solid #0f766e;
+  outline-offset: 2px;
+}
+
+@keyframes ss-cta-sheen {
+  from { transform: translateX(-125%); }
+  to { transform: translateX(125%); }
+}
+
+/* ============================================================================
+   #2 Secondary / Ghost / Outline Button Polish
+   ============================================================================ */
+.ss-action-outline,
+.ss-btn-secondary {
+  background-color: #ffffff;
+  color: #134e4a;
+  border: 1px solid #cbd5e1;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.05);
+  transition:
+    transform var(--dur-fast) var(--ease-standard),
+    background-color var(--dur-fast) var(--ease-standard),
+    border-color var(--dur-fast) var(--ease-standard),
+    color var(--dur-fast) var(--ease-standard);
+}
+
+.ss-action-outline:hover:not(:disabled),
+.ss-btn-secondary:hover:not(:disabled) {
+  background-color: #f0fdfa;
+  border-color: #5eead4;
+  color: #0f766e;
+}
+
+.ss-action-outline:active:not(:disabled),
+.ss-btn-secondary:active:not(:disabled) {
+  transform: scale(0.985);
+  transition-duration: var(--dur-instant);
+}
+
+.ss-action-outline:focus-visible,
+.ss-btn-secondary:focus-visible {
+  outline: 2px solid #0f766e;
+  outline-offset: 2px;
+}
+
+/* ============================================================================
+   #3 Directional Icon Micro-Nudge
+   ============================================================================ */
+.ss-icon-next,
+.ss-icon-back,
+.ss-icon-spin {
+  transition: transform 180ms var(--ease-out-expo);
+}
+
+button:hover:not(:disabled) .ss-icon-next,
+a:hover .ss-icon-next {
+  transform: translateX(3px);
+}
+
+button:hover:not(:disabled) .ss-icon-back,
+a:hover .ss-icon-back {
+  transform: translateX(-3px);
+}
+
+button:hover:not(:disabled) .ss-icon-spin,
+a:hover .ss-icon-spin {
+  transform: rotate(18deg);
+}
+
+/* ============================================================================
+   #4 Sliding Active-Tab Indicator Pill
+   ============================================================================ */
+.ss-ind-box::before {
+  transition:
+    transform var(--dur-normal) var(--ease-out-expo),
+    opacity var(--dur-fast) var(--ease-standard);
+}
+
+.ss-seg-group {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+
+.ss-seg-pill {
+  position: absolute;
+  top: 4px;
+  bottom: 4px;
+  left: 0;
+  border-radius: 0.5rem;
+  background: #ffffff;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.1);
+  transition: transform var(--dur-normal) var(--ease-out-expo);
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* ============================================================================
+   #5 Origin-Aware Modal, Dialog & Popup Choreography
+   ============================================================================ */
+.ss-modal-backdrop {
+  animation: ss-backdrop-in 200ms var(--ease-standard) both;
+}
+
+.ss-modal-surface {
+  transform-origin: center bottom;
+  animation: ss-modal-in 240ms var(--ease-out-expo) both;
+}
+
+.ss-popup-origin {
+  transform-origin: left bottom;
+  animation: ss-modal-in 240ms var(--ease-out-expo) both;
+}
+
+@keyframes ss-backdrop-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes ss-modal-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* ============================================================================
+   #6 Staggered Card Cascade Entrance (35ms/card, capped at 210ms)
+   ============================================================================ */
+.ss-stagger-item {
+  animation: ss-card-cascade 240ms var(--ease-out-expo) both;
+  animation-delay: min(calc(var(--stagger-i, 0) * 35ms), 210ms);
+}
+
+@keyframes ss-card-cascade {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ============================================================================
+   #7 Interactive Card Surface Elevation
+   ============================================================================ */
+.ss-card-elevate,
+.ss-card-hover {
+  transition:
+    transform 200ms var(--ease-out-expo),
+    box-shadow 200ms var(--ease-out-expo),
+    border-color var(--dur-fast) var(--ease-standard);
+}
+
+.ss-card-elevate:hover,
+.ss-card-hover:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--ss-shadow-elevated);
+}
+
+/* ============================================================================
+   #8 Knowledge Map Node Hover, Active Beacon, Locked Micro-Shake & Path Flow
+   ============================================================================ */
+.ss-jr-themed-stage > .ss-jr-bg-scrim {
+  background: var(--ss-scrim-light);
+}
+
+html.dark .ss-jr-themed-stage > .ss-jr-bg-scrim,
+html[data-theme="dark"] .ss-jr-themed-stage > .ss-jr-bg-scrim {
+  background: var(--ss-scrim-dark);
+}
+
+.ss-jr-themed-stage > .ss-jr-bg-img {
+  opacity: 0;
+  transition: opacity 320ms var(--ease-out-expo);
+}
+
+.ss-jr-themed-stage > .ss-jr-bg-img.is-loaded {
+  opacity: 1;
+}
+
+.ss-jr-node:not(.ss-jr-lock) {
+  transition:
+    transform 200ms var(--ease-out-expo),
+    filter var(--dur-fast) var(--ease-standard);
+}
+
+.ss-jr-node:not(.ss-jr-lock):hover {
+  transform: translateX(var(--x, 0)) translateY(-2px) scale(1.03);
+  filter: brightness(1.03);
+}
+
+.ss-jr-node:not(.ss-jr-lock):active {
+  transform: translateX(var(--x, 0)) translateY(3px) scale(0.98);
+  transition-duration: var(--dur-instant);
+}
+
+/* Calm, GPU-only breathing halo for active lesson node (zero box-shadow repaint) */
+.ss-jr-now {
+  animation: none !important;
+}
+
+.ss-jr-now::before {
+  content: "";
+  position: absolute;
+  inset: -8px;
+  border-radius: 50%;
+  border: 3px solid var(--ss-node-ring, rgba(251, 191, 36, 0.6));
+  opacity: 0.25;
+  transform: scale(0.96);
+  pointer-events: none;
+  animation: ss-node-beacon 2.6s ease-in-out infinite;
+}
+
+@keyframes ss-node-beacon {
+  0%, 100% {
+    opacity: 0.25;
+    transform: scale(0.96);
+  }
+  50% {
+    opacity: 0.65;
+    transform: scale(1.06);
+  }
+}
+
+/* Locked node subtle micro-shake on click */
+.ss-jr-lock-shake {
+  animation: ss-lock-shake 180ms var(--ease-standard) 1 !important;
+}
+
+@keyframes ss-lock-shake {
+  0%, 100% { transform: translateX(var(--x, 0)); }
+  25% { transform: translateX(calc(var(--x, 0) - 3px)); }
+  75% { transform: translateX(calc(var(--x, 0) + 3px)); }
+}
+
+/* Animated SVG connector path flow */
+.ss-jr-connector-active {
+  stroke-dasharray: 7 7;
+  animation: ss-path-flow 2.2s linear infinite;
+}
+
+@keyframes ss-path-flow {
+  from { stroke-dashoffset: 28; }
+  to { stroke-dashoffset: 0; }
+}
+
+/* ============================================================================
+   #9 Spring-Physics scaleX Progress Bar
+   ============================================================================ */
+.ss-progress-track {
+  position: relative;
+  overflow: hidden;
+  border-radius: 9999px;
+}
+
+.ss-progress-fill {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: inherit;
+  transform-origin: left center;
+  transition: transform var(--dur-progress) var(--ease-out-expo);
+  overflow: hidden;
+}
+
+.ss-progress-fill::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.24) 50%,
+    transparent 100%
+  );
+  transform: translateX(-100%);
+  animation: ss-bar-shimmer 2.6s linear infinite;
+  pointer-events: none;
+}
+
+@keyframes ss-bar-shimmer {
+  from { transform: translateX(-100%); }
+  to { transform: translateX(100%); }
+}
+
+/* ============================================================================
+   #10 Instant Quiz Option Tactile Feedback (Brilliant + Duolingo)
+   ============================================================================ */
+.ss-da {
+  transition:
+    transform var(--dur-fast) var(--ease-out-expo),
+    border-color var(--dur-fast) var(--ease-standard),
+    background-color var(--dur-fast) var(--ease-standard);
+}
+
+.ss-da:hover:not(:disabled) {
+  transform: translateX(2px);
+}
+
+.ss-check-pop {
+  animation: ss-spring-pop 240ms var(--ease-spring-pop) both;
+}
+
+@keyframes ss-spring-pop {
+  from {
+    opacity: 0;
+    transform: scale(0.78);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.ss-da-sai {
+  animation: ss-quiz-wrong-shake 220ms var(--ease-standard) 1 !important;
+}
+
+@keyframes ss-quiz-wrong-shake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-4px); }
+  55% { transform: translateX(4px); }
+  80% { transform: translateX(-2px); }
+}
+
+/* ============================================================================
+   #11 Fluid View / Route Crossfade-Slide
+   ============================================================================ */
+.ss-view-enter {
+  animation: ss-view-slide 180ms var(--ease-out-expo) both;
+}
+
+@keyframes ss-view-slide {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ============================================================================
+   #12 Tooltip & Popover Micro-Reveal
+   ============================================================================ */
+.ss-popover-enter {
+  animation: ss-popover-reveal 110ms var(--ease-out-expo) both;
+}
+
+@keyframes ss-popover-reveal {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ============================================================================
+   #13 Voice Listening Waveform & Speaking Pulse (GPU scaleY only)
+   ============================================================================ */
+.ss-voice-eq {
+  display: inline-flex;
+  align-items: center;
+  gap: 2.5px;
+  height: 16px;
+}
+
+.ss-voice-eq-bar {
+  width: 2.5px;
+  height: 100%;
+  border-radius: 9999px;
+  background-color: currentColor;
+  transform-origin: center bottom;
+  transform: scaleY(0.28);
+  animation: ss-eq-pulse 780ms ease-in-out infinite;
+}
+
+.ss-voice-eq-bar:nth-child(2) { animation-delay: 140ms; }
+.ss-voice-eq-bar:nth-child(3) { animation-delay: 280ms; }
+.ss-voice-eq-bar:nth-child(4) { animation-delay: 90ms; }
+
+@keyframes ss-eq-pulse {
+  0%, 100% { transform: scaleY(0.28); }
+  50% { transform: scaleY(0.95); }
+}
+
+/* ============================================================================
+   #14 Lesson Completion & Streak Micro-Celebration
+   ============================================================================ */
+.ss-badge-pop {
+  animation: ss-celebration-pop 420ms var(--ease-spring-pop) both;
+}
+
+@keyframes ss-celebration-pop {
+  0% {
+    opacity: 0;
+    transform: scale(0.72);
+  }
+  65% {
+    opacity: 1;
+    transform: scale(1.06);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* ============================================================================
+   #15 Neutral Skeleton Shimmer Loading (GPU transform only)
+   ============================================================================ */
+.ss-skeleton {
+  position: relative;
+  overflow: hidden;
+  background-color: #e2e8f0;
+  border-radius: 0.75rem;
+}
+
+.ss-skeleton::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    105deg,
+    transparent 20%,
+    rgba(255, 255, 255, 0.55) 50%,
+    transparent 80%
+  );
+  transform: translateX(-100%);
+  animation: ss-skeleton-shimmer 1.4s linear infinite;
+  pointer-events: none;
+}
+
+@keyframes ss-skeleton-shimmer {
+  from { transform: translateX(-100%); }
+  to { transform: translateX(100%); }
+}
+
+/* ============================================================================
+   Strict Reduced-Motion & Accessibility Safeguard
+   ============================================================================ */
+@media (prefers-reduced-motion: reduce) {
+  .ss-action::before,
+  .ss-btn-primary::before,
+  .ss-jr-now::before,
+  .ss-jr-lock-shake,
+  .ss-jr-connector-active,
+  .ss-progress-fill::after,
+  .ss-check-pop,
+  .ss-da-sai,
+  .ss-voice-eq-bar,
+  .ss-badge-pop,
+  .ss-skeleton::after {
+    animation: none !important;
+  }
+
+  .ss-modal-backdrop,
+  .ss-modal-surface,
+  .ss-popup-origin,
+  .ss-stagger-item,
+  .ss-view-enter,
+  .ss-popover-enter {
+    animation: ss-reduced-fade 120ms ease-out both !important;
+  }
+
+  .ss-action,
+  .ss-btn-primary,
+  .ss-action-outline,
+  .ss-btn-secondary,
+  .ss-card-elevate,
+  .ss-card-hover,
+  .ss-jr-node,
+  .ss-da,
+  .ss-icon-next,
+  .ss-icon-back,
+  .ss-icon-spin {
+    transition: opacity 120ms ease-out, background-color 120ms ease-out, border-color 120ms ease-out !important;
+    transform: none !important;
+  }
+}
+
+html:is(.ss-effects-off, .ss-reduce-motion-chon) :is(
+  .ss-action::before,
+  .ss-btn-primary::before,
+  .ss-jr-now::before,
+  .ss-jr-lock-shake,
+  .ss-jr-connector-active,
+  .ss-progress-fill::after,
+  .ss-check-pop,
+  .ss-da-sai,
+  .ss-voice-eq-bar,
+  .ss-badge-pop,
+  .ss-skeleton::after
+) {
+  animation: none !important;
+}
+
+html:is(.ss-effects-off, .ss-reduce-motion-chon) :is(
+  .ss-modal-backdrop,
+  .ss-modal-surface,
+  .ss-popup-origin,
+  .ss-stagger-item,
+  .ss-view-enter,
+  .ss-popover-enter
+) {
+  animation: ss-reduced-fade 120ms ease-out both !important;
+}
+
+@keyframes ss-reduced-fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* ============================================================================
+   Phase 5 & Phase 7 — Subject Readability & Keyboard A11Y Safeguards
+   ============================================================================ */
+/* Toán & KHTN: long display formulas scroll cleanly inside their box on 360px mobile */
+.katex-display {
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding-bottom: 4px;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Tiếng Anh: phonetic IPA font fallback so /θ/, /ð/, /ʃ/, /ŋ/ render crisply */
+.ipa-phonetic,
+[data-ipa] {
+  font-family: "Charis SIL", "Doulos SIL", "Noto Sans", "Segoe UI", "DejaVu Sans", system-ui, sans-serif;
+}
+
+/* Ngữ văn: comfortable reading rhythm (1.7 line-height) and preserved stanza whitespace */
+.prose-custom p,
+.prose-custom li {
+  line-height: 1.7;
+}
+
+.prose-custom blockquote {
+  white-space: pre-line;
+  line-height: 1.72;
+}
+
+/* Phase 7 A11Y: crisp :focus-visible rings across interactive controls */
+:is(
+  .btn-base,
+  .ss-btn-primary,
+  .ss-btn-secondary,
+  .ss-action,
+  .ss-action-outline,
+  .ss-jr-node,
+  .ss-jr-btn,
+  .ss-da,
+  .ss-tab-item
+):focus-visible {
+  outline: 2.5px solid #0f766e;
+  outline-offset: 2px;
+}
+

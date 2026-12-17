@@ -34,9 +34,26 @@ export default function DictionaryPage({ initialQuery, startReview }: { initialQ
   const [text, setText] = useState(initialQuery || "");
   const [from, setFrom] = useState<Lang>("auto");
   const [to, setTo] = useState<"vi" | "en">("vi");
+  const [detectedSource, setDetectedSource] = useState<"en" | "vi" | null>(null);
   const [entry, setEntry] = useState<DictEntry | null>(null);
   const [translation, setTranslation] = useState<{ source: string; result: TranslateResult } | null>(null);
   const [viResult, setViResult] = useState<ViEnResult | null>(null);
+
+  // Keep displayed source & target labels synced live whenever auto-detect determines language
+  useEffect(() => {
+    if (from !== "auto") {
+      setDetectedSource(null);
+      return;
+    }
+    const q = text.trim();
+    if (!q) {
+      setDetectedSource(null);
+      return;
+    }
+    const detected: "vi" | "en" = looksVietnamese(q) ? "vi" : "en";
+    setDetectedSource(detected);
+    setTo(detected === "vi" ? "en" : "vi");
+  }, [text, from]);
   const [micAvailable, setMicAvailable] = useState(false);
   const [listening, setListening] = useState(false);
   const [micError, setMicError] = useState<string | null>(null);
@@ -98,6 +115,10 @@ export default function DictionaryPage({ initialQuery, startReview }: { initialQ
       try {
         // Vietnamese word → English equivalents (offline dictionary)
         if (isViWordQuery(q, from)) {
+          if (from === "auto") {
+            setDetectedSource("vi");
+            setTo("en");
+          }
           const r = await offlineViEn(q);
           if (id !== reqId.current) return;
           if (r) {
@@ -112,6 +133,10 @@ export default function DictionaryPage({ initialQuery, startReview }: { initialQ
         }
         // Single English word/phrase → dictionary (unless the student chose Vietnamese → English)
         if (isDictionaryQuery(q) && from !== "vi" && !looksVietnamese(q)) {
+          if (from === "auto") {
+            setDetectedSource("en");
+            setTo("vi");
+          }
           const e = await lookupWord(q);
           if (id !== reqId.current) return;
           setEntry(e);
@@ -124,8 +149,22 @@ export default function DictionaryPage({ initialQuery, startReview }: { initialQ
           // auto-detect: Vietnamese text always goes to English, English text to Vietnamese
           const src: Lang = from === "auto" ? (looksVietnamese(q) ? "vi" : "en") : from;
           const dst: "vi" | "en" = src === "vi" ? "en" : src === "en" ? "vi" : to;
+          if (from === "auto") {
+            setDetectedSource(src === "vi" ? "vi" : "en");
+            setTo(dst);
+          }
           const result = await translateText(q, src, dst);
           if (id !== reqId.current) return;
+          if (from === "auto") {
+            const resolvedSrc: "vi" | "en" =
+              result.detectedLang === "vi" || result.detectedLang === "en"
+                ? result.detectedLang
+                : src === "vi"
+                ? "vi"
+                : "en";
+            setDetectedSource(resolvedSrc);
+            setTo(resolvedSrc === "vi" ? "en" : "vi");
+          }
           setTranslation({ source: q, result });
           setViResult(null);
           setEntry(null);
@@ -233,10 +272,31 @@ export default function DictionaryPage({ initialQuery, startReview }: { initialQ
         <div className="space-y-4">
           {/* Big search box on top (template .tim) */}
           <section className="ss-card bg-white p-3 sm:p-4" aria-label="Ô tra từ">
-            <div className="flex items-center gap-2 mb-2 sm:max-w-md">
+            <div className="flex flex-wrap items-center gap-2 mb-2 sm:max-w-lg">
               <label className="sr-only" htmlFor="dict-from">Ngôn ngữ nguồn</label>
-              <select id="dict-from" value={from} onChange={(e) => setFrom(e.target.value as Lang)} className="flex-1 min-h-[44px] px-3 rounded-lg border border-slate-300 bg-white text-sm font-semibold">
-                {(["auto", "en", "vi"] as Lang[]).map((l) => <option key={l} value={l}>{LANG_LABEL[l]}</option>)}
+              <select
+                id="dict-from"
+                value={from}
+                onChange={(e) => {
+                  const next = e.target.value as Lang;
+                  setFrom(next);
+                  if (next === "vi") {
+                    setDetectedSource(null);
+                    setTo("en");
+                  } else if (next === "en") {
+                    setDetectedSource(null);
+                    setTo("vi");
+                  }
+                }}
+                className="flex-1 min-h-[44px] px-3 rounded-lg border border-slate-300 bg-white text-sm font-semibold"
+              >
+                <option value="auto">
+                  {detectedSource
+                    ? `Tự nhận diện (${detectedSource === "vi" ? "Tiếng Việt" : "Tiếng Anh"})`
+                    : LANG_LABEL.auto}
+                </option>
+                <option value="en">{LANG_LABEL.en}</option>
+                <option value="vi">{LANG_LABEL.vi}</option>
               </select>
               <button type="button" onClick={swap} aria-label="Đổi chiều dịch" className="min-h-[44px] min-w-[44px] rounded-lg border border-slate-300 hover:bg-slate-50 inline-flex items-center justify-center">
                 <ArrowLeftRight className="w-4 h-4" />
@@ -247,6 +307,11 @@ export default function DictionaryPage({ initialQuery, startReview }: { initialQ
                 <option value="en">Tiếng Anh</option>
               </select>
             </div>
+            {from === "auto" && detectedSource && (
+              <p className="mb-2 text-xs font-semibold text-[#0f766e]">
+                Đang dịch tự động: {detectedSource === "vi" ? "Tiếng Việt → Tiếng Anh" : "Tiếng Anh → Tiếng Việt"}
+              </p>
+            )}
             <div className="relative">
               <Search aria-hidden="true" className="absolute left-4 top-4 sm:top-[18px] w-5 h-5 text-slate-500 pointer-events-none" />
               <label className="sr-only" htmlFor="dict-input">Từ hoặc đoạn văn cần tra</label>

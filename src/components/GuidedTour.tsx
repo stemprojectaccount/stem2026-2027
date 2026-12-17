@@ -17,7 +17,7 @@ const STEPS: Step[] = [
   { title: "Chào bạn!", text: "Mình là SmartStudy. Mình sẽ chỉ bạn các phần chính của ứng dụng nhé." },
   { target: ['[data-tour="dashboard"]'], title: "Trang chủ", text: "Bấm vào đây để về trang chủ, xem bài đang học và tiến độ của bạn." },
   { target: ['[data-tour="learn"]', '[data-tour="group-hoc-tap"]'], title: "Học bài và Ôn tập", text: "Trong nhóm Học tập: nhập môn học hoặc chủ đề, SmartStudy tóm tắt bài và tạo câu hỏi ôn cho bạn." },
-  { target: ['[data-tour="group-hoc-tap"]', '[data-tour="review"]'], title: "Học tập", text: "Thư viện bài đã lưu, Podcast nghe bài học và Trợ lý AI để hỏi bài." },
+  { target: ['[data-tour="group-hoc-tap"]', '[data-tour="knowledge-map"]'], title: "Học tập", text: "Bản đồ tri thức trực quan, Podcast nghe bài học và Trợ lý AI để hỏi bài." },
   { target: ['[data-tour="group-luyen-tap"]', '[data-tour="quiz"]'], title: "Luyện tập", text: "Luyện đề, thẻ ghi nhớ Flashcard, Đấu trường với Boss và Bảng vàng xếp hạng." },
   { target: ['[data-tour="group-giai-tri"]'], title: "Giải trí", text: "Trò chơi học tập và Cửa hàng đổi phần thưởng." },
   { target: ['[data-tour="group-cong-cu"]'], title: "Công cụ", text: "Hộp công cụ, Tra từ và Dịch, Vẽ hình học." },

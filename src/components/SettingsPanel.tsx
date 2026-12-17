@@ -2,13 +2,36 @@
 // (on phones: the list first, then the picked section), one short row per option on the right.
 import { useState, type ReactNode } from "react";
 import type { User } from "firebase/auth";
-import { HeartHandshake, ArrowLeft, Bell, ChevronRight, Lock, Palette, ShieldCheck, Sparkles, X } from "lucide-react";
+import {
+  HeartHandshake,
+  ArrowLeft,
+  Bell,
+  Check,
+  ChevronRight,
+  Lock,
+  Palette,
+  RotateCcw,
+  ShieldCheck,
+  Sparkles,
+  Type,
+  Layers,
+  X,
+} from "lucide-react";
 import SupportSettingsCard from "./support/SupportSettingsCard";
 import QuickLookupSetting from "../features/dictionary/QuickLookupSetting";
 import { FaceUnlockSetting } from "./FaceUnlock";
 import { PinAccountSetting } from "./PinLogin";
 import { useSupportNeed } from "../lib/support/profile";
 import { setMotionOn, useMotionOn } from "../lib/motionPref";
+import {
+  DEFAULT_UI_DESIGN_PREFS,
+  UI_FONTS,
+  UI_STYLES,
+  UI_THEMES,
+  resetUiDesignPrefs,
+  updateUiDesignPrefs,
+  useUiDesignPrefs,
+} from "../lib/uiTheme";
 
 type Section = "support" | "look" | "notify" | "security" | "privacy";
 
@@ -21,7 +44,7 @@ function Switch({ on, onChange, label }: { on: boolean; onChange: (v: boolean) =
       aria-label={label}
       data-toggle-badge
       onClick={() => onChange(!on)}
-      className={`relative inline-flex h-8 w-14 shrink-0 cursor-pointer rounded-full transition-colors ${on ? "bg-[#0d9488]" : "bg-slate-300"}`}
+      className={`relative inline-flex h-8 w-14 shrink-0 cursor-pointer rounded-full transition-colors ${on ? "bg-[var(--ss-accent-mid,#0d9488)]" : "bg-slate-300"}`}
     >
       <span className={`absolute top-1 h-6 w-6 rounded-full bg-white shadow transition-transform ${on ? "translate-x-7" : "translate-x-1"}`} />
     </button>
@@ -32,7 +55,7 @@ function Row({ title, on, onChange, children }: { title: string; on: boolean; on
   return (
     <div className="px-4 py-3">
       <div className="flex items-center justify-between gap-3">
-        <span className="text-[15px] font-bold text-[#134e4a]">{title}</span>
+        <span className="text-[15px] font-bold text-[var(--ss-deep,#134e4a)]">{title}</span>
         <Switch on={on} onChange={onChange} label={title} />
       </div>
       {children}
@@ -42,17 +65,18 @@ function Row({ title, on, onChange, children }: { title: string; on: boolean; on
 
 /** White card holding rows, with a thin line between them (Google settings style). */
 const Card = ({ children }: { children: ReactNode }) => (
-  <div className="divide-y divide-[#ccfbf1] overflow-hidden rounded-2xl border border-[#b2ebe2] bg-white">{children}</div>
+  <div className="divide-y divide-[var(--ss-line,#ccfbf1)] overflow-hidden rounded-2xl border border-[var(--ss-border,#b2ebe2)] bg-[var(--ss-surface,#ffffff)]">
+    {children}
+  </div>
 );
 
 export interface SettingsPanelProps {
   panelRef: React.RefObject<HTMLDivElement | null>;
+  initialSection?: Section;
   supportMode: boolean;
   user: User | null;
   onClose: () => void;
   onOpenTour: () => void;
-  dark: boolean;
-  onDark: () => void;
   glass: boolean;
   onGlass: (v: boolean) => void;
   spotlight: boolean;
@@ -66,6 +90,12 @@ export interface SettingsPanelProps {
 export default function SettingsPanel(p: SettingsPanelProps) {
   const need = useSupportNeed();
   const motion = useMotionOn();
+  const design = useUiDesignPrefs();
+  const isCustomDesign =
+    design.theme !== DEFAULT_UI_DESIGN_PREFS.theme ||
+    design.style !== DEFAULT_UI_DESIGN_PREFS.style ||
+    design.font !== DEFAULT_UI_DESIGN_PREFS.font;
+
   const motionRow = <Row title="Hiệu ứng chuyển động" on={motion} onChange={setMotionOn} />;
   const sections: { id: Section; label: string; icon: typeof Bell }[] = [
     { id: "support", label: "Hỗ trợ học tập", icon: HeartHandshake },
@@ -75,7 +105,7 @@ export default function SettingsPanel(p: SettingsPanelProps) {
     { id: "privacy", label: "Quyền riêng tư", icon: ShieldCheck },
   ];
   // phones start on the list; wide screens show the first section right away
-  const [open, setOpen] = useState<Section | null>(() => (window.innerWidth >= 768 ? "support" : null));
+  const [open, setOpen] = useState<Section | null>(() => p.initialSection ?? (window.innerWidth >= 768 ? "support" : null));
   const current = sections.find((s) => s.id === open);
   const name = p.user?.displayName?.split(" ").pop() || "bạn";
 
@@ -86,27 +116,32 @@ export default function SettingsPanel(p: SettingsPanelProps) {
       role="dialog"
       aria-modal="true"
       aria-labelledby="settings-modal-title"
-      className="fixed inset-0 z-[100] flex flex-col bg-[#f0fdfa] animate-fade-in"
+      className="fixed inset-0 z-[100] flex flex-col bg-[var(--ss-canvas,#f0fdfa)] animate-fade-in"
     >
-      <header className="flex shrink-0 items-center gap-2 border-b border-[#b2ebe2] bg-white px-3 py-2 sm:px-5">
+      <header className="flex shrink-0 items-center gap-2 border-b border-[var(--ss-border,#b2ebe2)] bg-[var(--ss-surface,#ffffff)] px-3 py-2 sm:px-5">
         <button
           type="button"
           onClick={() => (open && window.innerWidth < 768 ? setOpen(null) : p.onClose())}
           aria-label={open && window.innerWidth < 768 ? "Về danh sách cài đặt" : "Đóng cài đặt"}
-          className="flex h-11 w-11 items-center justify-center rounded-full text-[#0f766e] hover:bg-[#f0fdfa]"
+          className="flex h-11 w-11 items-center justify-center rounded-full text-[var(--ss-accent,#0f766e)] hover:bg-[var(--ss-soft,#f0fdfa)] cursor-pointer"
         >
           <ArrowLeft className="h-5 w-5" aria-hidden />
         </button>
-        <h2 id="settings-modal-title" className="font-display text-xl font-black text-[#134e4a]">
+        <h2 id="settings-modal-title" className="font-display text-xl font-black text-[var(--ss-deep,#134e4a)]">
           Cài đặt
         </h2>
-        <button type="button" onClick={p.onClose} aria-label="Đóng cài đặt" className="ml-auto flex h-11 w-11 items-center justify-center rounded-full text-[#0f766e] hover:bg-[#f0fdfa]">
+        <button
+          type="button"
+          onClick={p.onClose}
+          aria-label="Đóng cài đặt"
+          className="ml-auto flex h-11 w-11 items-center justify-center rounded-full text-[var(--ss-accent,#0f766e)] hover:bg-[var(--ss-soft,#f0fdfa)] cursor-pointer"
+        >
           <X className="h-5 w-5" aria-hidden />
         </button>
       </header>
 
       <div className="mx-auto flex min-h-0 w-full max-w-5xl flex-1">
-        <nav aria-label="Mục cài đặt" className={`${open ? "hidden md:block" : "block"} w-full shrink-0 overflow-y-auto p-3 md:w-72 md:border-r md:border-[#b2ebe2]`}>
+        <nav aria-label="Mục cài đặt" className={`${open ? "hidden md:block" : "block"} w-full shrink-0 overflow-y-auto p-3 md:w-72 md:border-r md:border-[var(--ss-border,#b2ebe2)]`}>
           <ul className="space-y-1">
             {sections.map(({ id, label, icon: Icon }) => (
               <li key={id}>
@@ -115,8 +150,10 @@ export default function SettingsPanel(p: SettingsPanelProps) {
                   aria-current={open === id ? "page" : undefined}
                   data-toggle-badge
                   onClick={() => setOpen(id)}
-                  className={`flex min-h-[52px] w-full items-center gap-3 rounded-full px-4 text-left text-[15px] font-bold transition ${
-                    open === id ? "bg-[#ccfbf1] text-[#134e4a]" : "text-[#0f766e] hover:bg-white"
+                  className={`flex min-h-[52px] w-full items-center gap-3 rounded-full px-4 text-left text-[15px] font-bold transition cursor-pointer ${
+                    open === id
+                      ? "bg-[var(--ss-pill,#ccfbf1)] text-[var(--ss-deep,#134e4a)]"
+                      : "text-[var(--ss-accent,#0f766e)] hover:bg-[var(--ss-surface,#ffffff)]"
                   }`}
                 >
                   <Icon className="h-5 w-5 shrink-0" aria-hidden />
@@ -129,8 +166,20 @@ export default function SettingsPanel(p: SettingsPanelProps) {
         </nav>
 
         {current && (
-          <main className="min-h-0 flex-1 space-y-3 overflow-y-auto overscroll-contain p-4 text-left sm:p-6">
-            <h3 className="font-display text-2xl font-black text-[#134e4a]">{current.label}</h3>
+          <main className="min-h-0 flex-1 space-y-4 overflow-y-auto overscroll-contain p-4 text-left sm:p-6">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <h3 className="font-display text-2xl font-black text-[var(--ss-deep,#134e4a)]">{current.label}</h3>
+              {open === "look" && isCustomDesign && (
+                <button
+                  type="button"
+                  onClick={() => resetUiDesignPrefs()}
+                  className="inline-flex min-h-10 items-center gap-1.5 rounded-xl border border-[var(--ss-border,#b2ebe2)] bg-[var(--ss-surface,#ffffff)] px-3 py-1.5 text-xs font-extrabold text-[var(--ss-accent,#0f766e)] hover:bg-[var(--ss-soft,#f0fdfa)] cursor-pointer"
+                >
+                  <RotateCcw className="h-3.5 w-3.5" aria-hidden />
+                  Đặt lại mặc định
+                </button>
+              )}
+            </div>
 
             {open === "support" && (
               <>
@@ -139,7 +188,7 @@ export default function SettingsPanel(p: SettingsPanelProps) {
                 <button
                   type="button"
                   onClick={p.onOpenTour}
-                  className="flex min-h-[48px] w-full items-center justify-center gap-2 rounded-2xl border border-[#b2ebe2] bg-white px-4 text-sm font-extrabold text-[#0f766e] hover:bg-[#ccfbf1]"
+                  className="flex min-h-[48px] w-full items-center justify-center gap-2 rounded-2xl border border-[var(--ss-border,#b2ebe2)] bg-[var(--ss-surface,#ffffff)] px-4 text-sm font-extrabold text-[var(--ss-accent,#0f766e)] hover:bg-[var(--ss-pill,#ccfbf1)] cursor-pointer"
                 >
                   <Sparkles className="h-4 w-4" aria-hidden /> Xem hướng dẫn sử dụng
                 </button>
@@ -150,11 +199,204 @@ export default function SettingsPanel(p: SettingsPanelProps) {
             )}
 
             {open === "look" && (
-              <Card>
-                <Row title="Thanh công cụ kính mờ" on={p.glass} onChange={p.onGlass} />
-                <Row title="Làm sáng tab khi di chuột" on={p.spotlight} onChange={p.onSpotlight} />
-                {motionRow}
-              </Card>
+              <div className="space-y-4">
+                {/* 1. Light-Mode Color Themes */}
+                <section className="rounded-2xl border border-[var(--ss-border,#b2ebe2)] bg-[var(--ss-surface,#ffffff)] p-4 space-y-3">
+                  <div className="flex items-center gap-2">
+                    <Palette className="h-4 w-4 text-[var(--ss-accent,#0f766e)]" aria-hidden />
+                    <div>
+                      <h4 className="text-[15px] font-extrabold text-[var(--ss-deep,#134e4a)]">Chủ đề màu sáng</h4>
+                      <p className="text-xs font-medium text-slate-600">
+                        Chọn bảng màu dịu mắt, tương phản rõ để học bài lâu không bị mỏi mắt
+                      </p>
+                    </div>
+                  </div>
+                  <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2 lg:grid-cols-3">
+                    {UI_THEMES.map((theme) => {
+                      const active = design.theme === theme.id;
+                      return (
+                        <button
+                          key={theme.id}
+                          type="button"
+                          aria-pressed={active}
+                          data-ui-theme-choice={theme.id}
+                          onClick={() => updateUiDesignPrefs({ theme: theme.id })}
+                          className={`group relative flex flex-col gap-2.5 rounded-2xl border-2 p-3 text-left transition cursor-pointer ${
+                            active
+                              ? "border-[var(--ss-accent,#0f766e)] bg-[var(--ss-soft,#f0fdfa)] shadow-xs"
+                              : "border-slate-200/90 bg-white hover:border-slate-300"
+                          }`}
+                        >
+                          {/* Mini visual interface preview */}
+                          <div
+                            className="h-16 w-full overflow-hidden rounded-xl border p-2 flex flex-col justify-between"
+                            style={{ backgroundColor: theme.canvas, borderColor: theme.border }}
+                            aria-hidden="true"
+                          >
+                            <div className="flex items-center justify-between gap-1.5">
+                              <span
+                                className="h-2.5 w-14 rounded-full"
+                                style={{ backgroundColor: theme.accent }}
+                              />
+                              <span
+                                className="h-2.5 w-6 rounded-full"
+                                style={{ backgroundColor: theme.border }}
+                              />
+                            </div>
+                            <div
+                              className="flex items-center justify-between rounded-lg border px-2 py-1.5"
+                              style={{ backgroundColor: theme.surface, borderColor: theme.border }}
+                            >
+                              <div className="space-y-1">
+                                <span
+                                  className="block h-1.5 w-16 rounded-full"
+                                  style={{ backgroundColor: theme.deep }}
+                                />
+                                <span
+                                  className="block h-1.5 w-10 rounded-full opacity-55"
+                                  style={{ backgroundColor: theme.accent }}
+                                />
+                              </div>
+                              <span
+                                className="h-4 w-4 rounded-md"
+                                style={{ backgroundColor: theme.soft, border: `1.5px solid ${theme.accent}` }}
+                              />
+                            </div>
+                          </div>
+
+                          <div className="flex items-start justify-between gap-2">
+                            <div className="min-w-0">
+                              <p className="text-sm font-extrabold text-slate-900 leading-tight">{theme.name}</p>
+                              <p className="mt-0.5 text-xs text-slate-600 leading-snug">{theme.tagline}</p>
+                            </div>
+                            <span
+                              className={`mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full border transition ${
+                                active
+                                  ? "border-transparent text-white"
+                                  : "border-slate-300 bg-white text-transparent"
+                              }`}
+                              style={active ? { backgroundColor: theme.accent } : undefined}
+                            >
+                              <Check className="h-3.5 w-3.5 stroke-[3]" aria-hidden />
+                            </span>
+                          </div>
+                        </button>
+                      );
+                    })}
+                  </div>
+                </section>
+
+                {/* 2. Card & Surface Design Styles */}
+                <section className="rounded-2xl border border-[var(--ss-border,#b2ebe2)] bg-[var(--ss-surface,#ffffff)] p-4 space-y-3">
+                  <div className="flex items-center gap-2">
+                    <Layers className="h-4 w-4 text-[var(--ss-accent,#0f766e)]" aria-hidden />
+                    <div>
+                      <h4 className="text-[15px] font-extrabold text-[var(--ss-deep,#134e4a)]">Phong cách thẻ &amp; bề mặt</h4>
+                      <p className="text-xs font-medium text-slate-600">
+                        Thay đổi kiểu viền thẻ bài học, nút bấm và nền trang học tập
+                      </p>
+                    </div>
+                  </div>
+                  <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-3">
+                    {UI_STYLES.map((st) => {
+                      const active = design.style === st.id;
+                      const previewClass =
+                        st.id === "clay"
+                          ? "rounded-2xl border-2 border-[var(--ss-border,#b2ebe2)] shadow-[0_4px_0_var(--ss-ledge,#cfe7e1)]"
+                          : st.id === "minimal"
+                          ? "rounded-xl border border-slate-200 shadow-sm"
+                          : "rounded-lg border-[1.5px] border-slate-400/70 bg-[radial-gradient(#cbd5e1_0.8px,transparent_0.8px)] [background-size:10px_10px]";
+                      return (
+                        <button
+                          key={st.id}
+                          type="button"
+                          aria-pressed={active}
+                          data-ui-style-choice={st.id}
+                          onClick={() => updateUiDesignPrefs({ style: st.id })}
+                          className={`flex flex-col gap-2.5 rounded-2xl border-2 p-3 text-left transition cursor-pointer ${
+                            active
+                              ? "border-[var(--ss-accent,#0f766e)] bg-[var(--ss-soft,#f0fdfa)]"
+                              : "border-slate-200/90 bg-white hover:border-slate-300"
+                          }`}
+                        >
+                          <div className="flex h-12 items-center justify-center rounded-xl bg-[var(--ss-canvas,#f6fcfb)] px-3" aria-hidden="true">
+                            <div className={`flex h-8 w-full items-center justify-between bg-white px-2.5 ${previewClass}`}>
+                              <span className="h-2 w-12 rounded-full bg-[var(--ss-deep,#134e4a)]" />
+                              <span className="h-3.5 w-7 rounded-md bg-[var(--ss-accent,#0f766e)]" />
+                            </div>
+                          </div>
+                          <div className="flex items-start justify-between gap-2">
+                            <div className="min-w-0">
+                              <p className="text-sm font-extrabold text-slate-900 leading-tight">{st.name}</p>
+                              <p className="mt-0.5 text-xs text-slate-600 leading-snug">{st.tagline}</p>
+                            </div>
+                            {active && (
+                              <span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[var(--ss-accent,#0f766e)] text-white">
+                                <Check className="h-3.5 w-3.5 stroke-[3]" aria-hidden />
+                              </span>
+                            )}
+                          </div>
+                        </button>
+                      );
+                    })}
+                  </div>
+                </section>
+
+                {/* 3. Typography Presets */}
+                <section className="rounded-2xl border border-[var(--ss-border,#b2ebe2)] bg-[var(--ss-surface,#ffffff)] p-4 space-y-3">
+                  <div className="flex items-center gap-2">
+                    <Type className="h-4 w-4 text-[var(--ss-accent,#0f766e)]" aria-hidden />
+                    <div>
+                      <h4 className="text-[15px] font-extrabold text-[var(--ss-deep,#134e4a)]">Kiểu chữ học tập</h4>
+                      <p className="text-xs font-medium text-slate-600">
+                        Cả 3 phông đều hỗ trợ dấu tiếng Việt chuẩn, rõ nét
+                      </p>
+                    </div>
+                  </div>
+                  <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-3">
+                    {UI_FONTS.map((f) => {
+                      const active = design.font === f.id;
+                      return (
+                        <button
+                          key={f.id}
+                          type="button"
+                          aria-pressed={active}
+                          data-ui-font-choice={f.id}
+                          onClick={() => updateUiDesignPrefs({ font: f.id })}
+                          className={`flex flex-col gap-1.5 rounded-2xl border-2 p-3 text-left transition cursor-pointer ${
+                            active
+                              ? "border-[var(--ss-accent,#0f766e)] bg-[var(--ss-soft,#f0fdfa)]"
+                              : "border-slate-200/90 bg-white hover:border-slate-300"
+                          }`}
+                        >
+                          <div className="flex items-center justify-between gap-2">
+                            <span
+                              className="text-base font-bold text-[var(--ss-deep,#134e4a)]"
+                              style={{ fontFamily: f.sampleFont }}
+                            >
+                              Aa · Tiếng Việt
+                            </span>
+                            {active && (
+                              <span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[var(--ss-accent,#0f766e)] text-white">
+                                <Check className="h-3.5 w-3.5 stroke-[3]" aria-hidden />
+                              </span>
+                            )}
+                          </div>
+                          <p className="text-sm font-extrabold text-slate-900 leading-tight">{f.name}</p>
+                          <p className="text-xs text-slate-600 leading-snug">{f.tagline}</p>
+                        </button>
+                      );
+                    })}
+                  </div>
+                </section>
+
+                {/* 4. Toolbar & Motion toggles */}
+                <Card>
+                  <Row title="Thanh công cụ kính mờ" on={p.glass} onChange={p.onGlass} />
+                  <Row title="Làm sáng tab khi di chuột" on={p.spotlight} onChange={p.onSpotlight} />
+                  {motionRow}
+                </Card>
+              </div>
             )}
 
             {open === "notify" && (
@@ -162,13 +404,13 @@ export default function SettingsPanel(p: SettingsPanelProps) {
                 <Card>
                   <Row title="Nhắc giờ học mỗi ngày" on={p.reminder.enabled} onChange={p.reminder.toggleReminder}>
                     {p.reminder.enabled && (
-                      <label className="mt-2 flex items-center justify-between gap-3 text-sm font-bold text-[#0f766e]">
+                      <label className="mt-2 flex items-center justify-between gap-3 text-sm font-bold text-[var(--ss-accent,#0f766e)]">
                         Giờ nhắc
                         <input
                           type="time"
                           value={p.reminder.time}
                           onChange={(e) => p.reminder.updateTime(e.target.value)}
-                          className="rounded-xl border border-[#b2ebe2] bg-[#f0fdfa] px-3 py-1.5 font-mono text-sm font-extrabold text-[#134e4a]"
+                          className="rounded-xl border border-[var(--ss-border,#b2ebe2)] bg-[var(--ss-soft,#f0fdfa)] px-3 py-1.5 font-mono text-sm font-extrabold text-[var(--ss-deep,#134e4a)]"
                         />
                       </label>
                     )}
@@ -180,7 +422,7 @@ export default function SettingsPanel(p: SettingsPanelProps) {
                 <button
                   type="button"
                   onClick={p.onTestNotify}
-                  className="min-h-[44px] w-full rounded-2xl border border-[#b2ebe2] bg-white text-sm font-extrabold text-[#0f766e] hover:bg-[#ccfbf1]"
+                  className="min-h-[44px] w-full rounded-2xl border border-[var(--ss-border,#b2ebe2)] bg-[var(--ss-surface,#ffffff)] text-sm font-extrabold text-[var(--ss-accent,#0f766e)] hover:bg-[var(--ss-pill,#ccfbf1)] cursor-pointer"
                 >
                   Gửi thử thông báo
                 </button>
@@ -189,13 +431,15 @@ export default function SettingsPanel(p: SettingsPanelProps) {
 
             {open === "security" &&
               (!p.user ? (
-                <p className="rounded-2xl border border-[#b2ebe2] bg-white p-4 text-sm font-bold text-[#0f766e]">Bạn đăng nhập để dùng phần này nhé.</p>
+                <p className="rounded-2xl border border-[var(--ss-border,#b2ebe2)] bg-[var(--ss-surface,#ffffff)] p-4 text-sm font-bold text-[var(--ss-accent,#0f766e)]">
+                  Bạn đăng nhập để dùng phần này nhé.
+                </p>
               ) : (
                 <>
                   <Card>
                     <div className="px-4 py-3">
                       <p className="text-xs font-bold text-slate-500">Tài khoản</p>
-                      <p className="break-all text-[15px] font-bold text-[#134e4a]">{p.user.email || p.user.displayName}</p>
+                      <p className="break-all text-[15px] font-bold text-[var(--ss-deep,#134e4a)]">{p.user.email || p.user.displayName}</p>
                     </div>
                   </Card>
                   {/* each mode has its own way in: face for khó vận động, PIN for khó nghe, Google for everyone else */}
@@ -213,7 +457,7 @@ export default function SettingsPanel(p: SettingsPanelProps) {
                   "SmartStudy không lưu ghi âm hay video từ micro và camera.",
                   "Bạn bè không xem được cài đặt hỗ trợ của bạn.",
                 ].map((t) => (
-                  <p key={t} className="px-4 py-3 text-[15px] leading-relaxed text-[#134e4a]">
+                  <p key={t} className="px-4 py-3 text-[15px] leading-relaxed text-[var(--ss-deep,#134e4a)]">
                     {t}
                   </p>
                 ))}

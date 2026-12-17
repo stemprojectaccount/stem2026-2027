@@ -38,7 +38,6 @@ import {
 import ReactMarkdown from 'react-markdown';
 import { localAnswer, searchKnowledge } from '../lib/localMind';
 import { askOnDevice, downloadModel, isModelDownloaded, LLM_AVAILABLE, LLM_PROGRESS_EVENT, loadModel, MODELS, nativeModelsChecked, selectedModel, selectModel, type ModelId } from '../lib/onDeviceLLM';
-import { ASK_AI_EVENT, PENDING_ASK_KEY } from './support/VoiceControl';
 import { mathRemarkPlugins, mathRehypePlugins, normalizeMathInText } from '../lib/mathFormatter';
 import { UserProgress, Lesson, AIMemoryStore, UserProfileMemory, ConversationTurn } from '../types';
 import { useVoiceToText } from '../hooks/useVoiceToText';
@@ -998,23 +997,6 @@ export default function AIChatBot({
       setIsLoading(false);
     }
   };
-
-  // Questions asked by voice ("Này SmartStudy, …") that the voice assistant could not answer itself.
-  // The chat may mount after the event fired, so the question also waits in sessionStorage.
-  const handleSendRef = useRef(handleSend);
-  handleSendRef.current = handleSend;
-  useEffect(() => {
-    const take = () => {
-      const q = sessionStorage.getItem(PENDING_ASK_KEY);
-      if (!q) return;
-      sessionStorage.removeItem(PENDING_ASK_KEY);
-      setIsOpen(true);
-      setTimeout(() => void handleSendRef.current(undefined, q), 300);
-    };
-    take();
-    window.addEventListener(ASK_AI_EVENT, take);
-    return () => window.removeEventListener(ASK_AI_EVENT, take);
-  }, []);
 
   const handleCopyMessage = (id: string, text: string) => {
     try {

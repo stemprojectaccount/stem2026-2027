@@ -5,7 +5,8 @@ import multer from "multer";
 import { Type } from "@google/genai";
 import dotenv from "dotenv";
 import { registerGameQuestionRoutes } from "./src/server/gameQuestions";
-import { edgeSpeak, edgeSpeakMixed, registerVoiceStudioRoutes, voiceStudioSpeak } from "./src/server/edgeTts";
+import { edgeSpeakMixed, registerVoiceStudioRoutes, voiceStudioSpeak } from "./src/server/edgeTts";
+import { googleSpeak, googleSpeakMixed, type GoogleTtsLang } from "./src/server/googleTts";
 import { getAiClient, getAiKeyStatus, loadUserKeys, reloadAiKeys, saveUserKeys, userKeyCount, type AiKeyEntry } from "./src/server/aiPool";
 import { registerDictionaryRoutes } from "./src/server/dictionary";
 import { registerOcrRoute } from "./src/server/ocr";
@@ -55,10 +56,18 @@ function verifyImageMagicBytes(buffer: Buffer): { valid: boolean; ext: string } 
 
 async function startServer() {
   const app = express();
+  // Support CLI flags (`--port 3000 --host 0.0.0.0`) passed by `npm run dev` ahead of env vars.
+  const readCliArg = (name: string): string | undefined => {
+    const idx = process.argv.indexOf(name);
+    if (idx !== -1 && idx + 1 < process.argv.length) return process.argv[idx + 1];
+    const eq = process.argv.find((a) => a.startsWith(`${name}=`));
+    return eq ? eq.slice(name.length + 1) : undefined;
+  };
+  const rawPort = readCliArg("--port") ?? process.env.PORT;
   // PORT=0 is valid (any free port), so only an unset/invalid value falls back to 3000
-  const parsedPort = Number(process.env.PORT);
-  const PORT = process.env.PORT && Number.isInteger(parsedPort) && parsedPort >= 0 ? parsedPort : 3000;
-  const HOST = process.env.HOST || "0.0.0.0";
+  const parsedPort = Number(rawPort);
+  const PORT = rawPort !== undefined && rawPort !== "" && Number.isInteger(parsedPort) && parsedPort >= 0 ? parsedPort : 3000;
+  const HOST = readCliArg("--host") || process.env.HOST || "0.0.0.0";
 
   // The Android app loads its pages from its own origin and calls this server across origins
   app.use("/api", (req, res, next) => {
@@ -801,7 +810,12 @@ LỊCH SỬ TRÒ CHUYỆN GẦN NHẤT (LÊN ĐẾN 20 LƯỢT GẦN NHẤT):
       res.json({ success: true, reply: response.text });
     } catch (err: any) {
       console.error("Chat Error:", err);
-      res.status(500).json({ error: err.message });
+      const status = Number(err?.status) || 503;
+      const safeStatus = status >= 400 && status < 600 ? status : 503;
+      res.status(safeStatus).json({
+        success: false,
+        error: err?.message || "AI trực tuyến tạm thời bận. Bạn thử lại sau vài giây nhé.",
+      });
     }
   });
 
@@ -1393,27 +1407,73 @@ YÊU CẦU:
   // The same sentence is often asked for 2–3 times at once (prefetch, the audio element, its range request):
   // they share one synthesis instead of each starting its own
   const podcastTtsInflight = new Map<string, Promise<{ buffer: Buffer; mimeType: string }>>();
-  function synthesizeVietnamesePodcastAudio(text: string, speaker: string = "Lan", slowMode: boolean = true) {
-    const key = `${speaker}:${slowMode ? "slow" : "norm"}:${normalizeVietnameseSpeechText(text)}`;
+  function normalizeTtsLang(raw: unknown): GoogleTtsLang | undefined {
+    const v = String(raw || "").trim().toLowerCase();
+    if (v === "en" || v === "en-us") return "en-US";
+    if (v === "en-gb" || v === "uk") return "en-GB";
+    if (v === "vi" || v === "vi-vn") return "vi";
+    return undefined;
+  }
+
+  function synthesizeVietnamesePodcastAudio(
+    text: string,
+    speaker: string = "Lan",
+    slowMode: boolean = true,
+    mixedMode: boolean = false,
+    langOverride?: GoogleTtsLang
+  ) {
+    const key = `${speaker}:${slowMode ? "slow" : "norm"}:${mixedMode ? "mix" : "auto"}:${langOverride || "auto"}:${normalizeVietnameseSpeechText(text)}`;
     let job = podcastTtsInflight.get(key);
     if (!job) {
-      job = synthesizeVietnamesePodcastAudioUncached(text, speaker, slowMode).finally(() => podcastTtsInflight.delete(key));
+      job = synthesizeVietnamesePodcastAudioUncached(text, speaker, slowMode, mixedMode, langOverride).finally(() =>
+        podcastTtsInflight.delete(key)
+      );
       podcastTtsInflight.set(key, job);
     }
     return job;
   }
 
+  function cachePodcastTts(cacheKey: string, result: { buffer: Buffer; mimeType: string }) {
+    if (podcastTtsCache.size > 150) {
+      const firstKey = podcastTtsCache.keys().next().value;
+      if (firstKey) podcastTtsCache.delete(firstKey);
+    }
+    podcastTtsCache.set(cacheKey, result);
+  }
+
   async function synthesizeVietnamesePodcastAudioUncached(
     text: string,
     speaker: string = "Lan",
-    slowMode: boolean = true
+    slowMode: boolean = true,
+    mixedMode: boolean = false,
+    langOverride?: GoogleTtsLang
   ): Promise<{ buffer: Buffer; mimeType: string }> {
     const cleanText = normalizeVietnameseSpeechText(text);
-    const cacheKey = `${speaker}:${slowMode ? "slow" : "norm"}:${cleanText}`;
+    const cacheKey = `${speaker}:${slowMode ? "slow" : "norm"}:${mixedMode ? "mix" : "auto"}:${langOverride || "auto"}:${cleanText}`;
     const cached = podcastTtsCache.get(cacheKey);
     if (cached) return cached;
 
-    // -1. VoiceStudio on this machine (own voices); pieces one after another, a local GPU/CPU does one at a time
+    // Explicit Google voice or explicit language override goes straight to Google Text-to-Speech
+    if (speaker === "Google" || langOverride) {
+      try {
+        const combined = langOverride
+          ? await googleSpeak(cleanText, langOverride, slowMode)
+          : await googleSpeakMixed(cleanText, {
+              slow: slowMode,
+              englishAccent: "en-US",
+              preferEnglishShortWords: mixedMode,
+            });
+        if (combined.length > 0) {
+          const result = { buffer: combined, mimeType: "audio/mpeg" };
+          cachePodcastTts(cacheKey, result);
+          return result;
+        }
+      } catch (googleErr) {
+        console.warn("Google TTS failed, falling back:", googleErr);
+      }
+    }
+
+    // 1. Local VoiceStudio (when running on desktop)
     try {
       const pieces = splitVietnameseTextIntoChunks(cleanText, 400);
       const mp3s: Buffer[] = [];
@@ -1424,67 +1484,42 @@ YÊU CẦU:
       }
       if (mp3s.length) {
         const result = { buffer: Buffer.concat(mp3s), mimeType: "audio/mpeg" };
-        podcastTtsCache.set(cacheKey, result);
+        cachePodcastTts(cacheKey, result);
         return result;
       }
     } catch {
-      // not running (the usual case on the hosted web app): Edge voices below
+      // not running: continue to natural neural voices below
     }
-    // 0. Natural neural voice (HoaiMy / NamMinh); long text is read in pieces, all pieces at the same time.
-    //    English words and sentences inside are read by a native English voice (edgeSpeakMixed).
+
+    // 2. Natural Neural voices (Hoài My nữ chuẩn, Nam Minh nam trầm ấm, Cô Mai đọc chậm, Emma/Andrew song ngữ)
     try {
       const pieces = splitVietnameseTextIntoChunks(cleanText, 400);
-      const mp3s = await Promise.all(pieces.map((piece) => edgeSpeakMixed(piece, speaker, slowMode)));
+      const mp3s = await Promise.all(
+        pieces.map((piece) => edgeSpeakMixed(piece, speaker, slowMode, mixedMode))
+      );
       if (mp3s.length) {
         const result = { buffer: Buffer.concat(mp3s), mimeType: "audio/mpeg" };
-        if (podcastTtsCache.size > 150) {
-          const firstKey = podcastTtsCache.keys().next().value;
-          if (firstKey) podcastTtsCache.delete(firstKey);
-        }
-        podcastTtsCache.set(cacheKey, result);
+        cachePodcastTts(cacheKey, result);
         return result;
       }
     } catch (edgeErr) {
-      console.warn("Edge neural TTS failed, using Google voice:", edgeErr);
+      console.warn("Neural TTS failed, falling back to Google TTS:", edgeErr);
     }
-    // 1. Fallback: Fast native Vietnamese TTS stream (chunked MP3 concatenation with medium-slow cadence)
-    try {
-      const chunks = splitVietnameseTextIntoChunks(cleanText, 170);
-      if (chunks.length > 0) {
-        const mp3Buffers: Buffer[] = [];
-        const ttsSpeedParam = slowMode ? "0.75" : "0.9";
-        for (let i = 0; i < chunks.length; i++) {
-          const chunk = chunks[i];
-          const url = `https://translate.googleapis.com/translate_tts?ie=UTF-8&q=${encodeURIComponent(
-            chunk
-          )}&tl=vi&total=${chunks.length}&idx=${i}&textlen=${chunk.length}&client=tw-ob&ttsspeed=${ttsSpeedParam}`;
-          const resp = await fetch(url, {
-            headers: {
-              "User-Agent":
-                "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
-              Referer: "https://translate.google.com/"
-            }
-          });
-          if (!resp.ok) {
-            throw new Error(`TTS chunk HTTP ${resp.status}`);
-          }
-          const arrBuf = await resp.arrayBuffer();
-          mp3Buffers.push(Buffer.from(arrBuf));
-        }
 
-        if (mp3Buffers.length > 0) {
-          const combined = Buffer.concat(mp3Buffers);
-          const result = { buffer: combined, mimeType: "audio/mpeg" };
-          if (podcastTtsCache.size > 150) {
-            const firstKey = podcastTtsCache.keys().next().value;
-            if (firstKey) podcastTtsCache.delete(firstKey);
-          }
-          podcastTtsCache.set(cacheKey, result);
-          return result;
-        }
+    // 3. Fast reliable fallback: Google Text-to-Speech (bilingual Vi + En)
+    try {
+      const combined = await googleSpeakMixed(cleanText, {
+        slow: slowMode || speaker === "Mai",
+        englishAccent: "en-US",
+        preferEnglishShortWords: mixedMode,
+      });
+      if (combined.length > 0) {
+        const result = { buffer: combined, mimeType: "audio/mpeg" };
+        cachePodcastTts(cacheKey, result);
+        return result;
       }
-    } catch (ttsErr) {
-      console.warn("Primary Vietnamese TTS fallback to Gemini TTS:", ttsErr);
+    } catch (googleErr) {
+      console.warn("Google TTS fallback failed, trying Gemini TTS:", googleErr);
     }
 
     // 2. Fallback: Gemini TTS (gemini-3.8-flash-lite-tts)
@@ -1537,26 +1572,35 @@ YÊU CẦU:
       const text = String(req.query.text || "").trim();
       const speaker = String(req.query.speaker || "Lan");
       const slow = req.query.slow !== "0";
+      const mixed = req.query.mixed === "1";
+      const langOverride = normalizeTtsLang(req.query.lang);
       if (!text) {
         return res.status(400).json({ error: "Thiếu nội dung cần đọc." });
       }
-      const { buffer, mimeType } = await synthesizeVietnamesePodcastAudio(text, speaker, slow);
+      const { buffer, mimeType } = await synthesizeVietnamesePodcastAudio(text, speaker, slow, mixed, langOverride);
       res.setHeader("Content-Type", mimeType);
       res.setHeader("Cache-Control", "public, max-age=86400");
       return res.send(buffer);
     } catch (err: any) {
       console.error("GET /api/podcast-tts error:", err);
-      return res.status(500).json({ error: err.message || "Lỗi tổng hợp giọng đọc tiếng Việt" });
+      return res.status(500).json({ error: err.message || "Lỗi tổng hợp giọng đọc" });
     }
   });
 
   app.post("/api/podcast-tts", async (req, res) => {
     try {
-      const { text, speaker = "Lan", slow = true } = req.body || {};
+      const { text, speaker = "Lan", slow = true, mixed = false, lang } = req.body || {};
       if (!text || typeof text !== "string" || !text.trim()) {
         return res.status(400).json({ error: "Thiếu nội dung văn bản cần đọc." });
       }
-      const { buffer, mimeType } = await synthesizeVietnamesePodcastAudio(text.trim(), speaker, Boolean(slow));
+      const langOverride = normalizeTtsLang(lang);
+      const { buffer, mimeType } = await synthesizeVietnamesePodcastAudio(
+        text.trim(),
+        speaker,
+        Boolean(slow),
+        Boolean(mixed),
+        langOverride
+      );
       return res.json({
         success: true,
         mimeType,
@@ -1564,7 +1608,7 @@ YÊU CẦU:
       });
     } catch (err: any) {
       console.error("POST /api/podcast-tts error:", err);
-      return res.status(500).json({ error: err.message || "Lỗi tổng hợp giọng đọc tiếng Việt" });
+      return res.status(500).json({ error: err.message || "Lỗi tổng hợp giọng đọc" });
     }
   });
 
@@ -1679,6 +1723,22 @@ Hãy giải thích từ/thuật ngữ "${cleanTerm}" thật ngắn gọn, chuẩ
   const aiLessonSummaryCache = new Map<string, any>();
 
   app.post("/api/ai-lesson-summary", async (req, res) => {
+    const clipAtSentenceBoundary = (raw: string, softMax: number): string => {
+      const clean = raw.replace(/\s+/g, " ").trim();
+      if (!clean || clean.length <= softMax) return clean;
+      // Keep full sentences up to softMax (or finish the first sentence cleanly without mid-sentence clipping)
+      const sentences = clean.match(/[^.!?…]+(?:[.!?…]+|$)/g) || [clean];
+      let out = "";
+      for (const s of sentences) {
+        const next = out ? `${out} ${s.trim()}` : s.trim();
+        if (out && next.length > softMax) break;
+        out = next;
+        if (out.length >= softMax * 0.7) break;
+      }
+      if (!out) return clean;
+      return /[.!?…]$/.test(out) ? out : `${out}.`;
+    };
+
     const buildFallbackSummary = (title: string, rawContent: string, topic: string) => {
       const headings = Array.from(rawContent.matchAll(/^#{1,3}\s+(.+)$/gm))
         .map((m) => m[1].replace(/[*_`~]/g, "").trim())
@@ -1698,8 +1758,8 @@ Hãy giải thích từ/thuật ngữ "${cleanTerm}" thật ngắn gọn, chuẩ
         const h = headings[i] || `Khái niệm trọng tâm #${i + 1}`;
         const d = bulletLines[i] || paragraphs[i] || topic || `Nội dung cốt lõi thuộc bài "${title}".`;
         keyBullets.push({
-          title: h.slice(0, 90),
-          detail: d.slice(0, 240),
+          title: clipAtSentenceBoundary(h, 120),
+          detail: clipAtSentenceBoundary(d, 360),
         });
       }
 
@@ -1717,9 +1777,9 @@ Hãy giải thích từ/thuật ngữ "${cleanTerm}" thật ngắn gọn, chuẩ
       }
 
       return {
-        overview: topic || paragraphs[0]?.slice(0, 220) || `Tóm tắt hệ thống các kiến thức và khái niệm trọng tâm của bài "${title}" giúp ôn tập nhanh.`,
+        overview: topic || (paragraphs[0] ? clipAtSentenceBoundary(paragraphs[0], 320) : `Tóm tắt hệ thống các kiến thức và khái niệm trọng tâm của bài "${title}" giúp ôn tập nhanh.`),
         keyBullets,
-        quickTipOrFormula: paragraphs[1]?.slice(0, 180) || `Mẹo ôn tập: Đọc kỹ các ý chính trên kết hợp làm câu hỏi trắc nghiệm để ghi nhớ lâu hơn.`,
+        quickTipOrFormula: paragraphs[1] ? clipAtSentenceBoundary(paragraphs[1], 280) : `Mẹo ôn tập: Đọc kỹ các ý chính trên kết hợp làm câu hỏi trắc nghiệm để ghi nhớ lâu hơn.`,
       };
     };
 
@@ -1876,7 +1936,7 @@ Yêu cầu nghiêm ngặt:
 - Trường lessonRef ghi rõ bài học hoặc chủ đề tương ứng của Lớp ${grade}.`;
 
       const response = await ai.models.generateContent({
-        model: "gemini-3-flash-preview",
+        model: "gemini-3.5-flash-lite",
         contents: systemPrompt,
         config: {
           responseMimeType: "application/json",
@@ -1936,7 +1996,7 @@ Yêu cầu nghiêm ngặt:
   // for AI Studio so Publish uploads less and finishes faster (scripts/export-web-source.cjs). When one of
   // them is not on this server, send the browser to the same file on jsDelivr, read from the public GitHub
   // repo at a fixed commit (cached for good). Desktop/Android/local runs have the files and never redirect.
-  // Update the "cdn" branch and CDN_ASSET_COMMIT after adding or changing files under these folders.
+  // Update CDN_ASSET_COMMIT after pushing new or changed files under these folders.
   const CDN_ASSET_COMMIT = "ff3e932cddedac6d9863070aae5190ddfc075645"; // branch "cdn" (web assets only, under jsDelivr's 50 MB package limit)
   const CDN_ASSET_BASE = `https://cdn.jsdelivr.net/gh/stemprojectaccount/stem2026-2027@${CDN_ASSET_COMMIT}/public`;
   const CDN_ASSET_DIRS = ["models", "mediapipe", "dict", "games", "game-art", "game-covers", "mascots"];
@@ -1956,8 +2016,13 @@ Yêu cầu nghiêm ngặt:
   if (process.env.NODE_ENV !== "production") {
     // Loaded only in development so packaged builds do not need Vite
     const { createServer: createViteServer } = await import("vite");
+    const disableHmr = process.env.DISABLE_HMR === "true";
     const vite = await createViteServer({
-      server: { middlewareMode: true },
+      server: {
+        middlewareMode: true,
+        allowedHosts: true,
+        ...(disableHmr ? { hmr: false, ws: false, watch: null } : {}),
+      },
       appType: "spa",
     });
     app.use(vite.middlewares);
@@ -1974,8 +2039,10 @@ Yêu cầu nghiêm ngặt:
       const address = server.address();
       const port = typeof address === "object" && address ? address.port : PORT;
       console.log(`Server is running on http://localhost:${port}`);
-      // the first AI-voice request after start took 8–15 s; warm the connection so a student's first one is quick
-      void edgeSpeak("Xin chào", "Lan", false).catch(() => undefined);
+      // Warm Google TTS shortly after startup without blocking initial dev server requests
+      setTimeout(() => {
+        void googleSpeak("Xin chào", "vi", false).catch(() => undefined);
+      }, 3000).unref();
       resolve({ port });
     });
     server.on("error", reject);
@@ -1986,5 +2053,8 @@ export { startServer };
 
 // Run directly (npm run dev / start); the desktop app imports and starts it itself
 if (!process.env.SMARTSTUDY_EMBEDDED) {
-  startServer();
+  startServer().catch((err) => {
+    console.error("Failed to start server:", err);
+    process.exit(1);
+  });
 }

@@ -48,6 +48,7 @@ export function LocalLibraryCard() {
   const [msg, setMsg] = useState<{ ok: boolean; text: string } | null>(null);
   const [backups, setBackups] = useState<LocalFileEntry[] | null>(null);
   const [pick, setPick] = useState("");
+  const [confirmRestore, setConfirmRestore] = useState(false);
 
   useEffect(() => {
     if (!bridge) return;
@@ -156,7 +157,7 @@ export function LocalLibraryCard() {
         ) : (
           <div className="rounded-xl bg-white border border-amber-200 p-3 space-y-2">
             <label htmlFor="local-backup-pick" className="text-sm font-semibold text-slate-900">Chọn bản sao lưu để khôi phục</label>
-            <select id="local-backup-pick" value={pick} onChange={(e) => setPick(e.target.value)} className="w-full min-h-[44px] px-3 rounded-lg border border-slate-300 bg-white text-base">
+            <select id="local-backup-pick" value={pick} onChange={(e) => { setPick(e.target.value); setConfirmRestore(false); }} className="w-full min-h-[44px] px-3 rounded-lg border border-slate-300 bg-white text-base">
               <option value="">– Chọn –</option>
               {backups.map((b) => (
                 <option key={b.name} value={b.name}>
@@ -165,20 +166,41 @@ export function LocalLibraryCard() {
               ))}
             </select>
             <p className="text-xs text-amber-800">Dữ liệu học hiện tại sẽ được thay bằng bản đã chọn (bản hiện tại được sao lưu lại trước, nên vẫn quay lại được). App sẽ tải lại.</p>
-            <button
-              type="button"
-              disabled={!pick || !!busy}
-              onClick={() =>
-                act("restore", async () => {
-                  if (!window.confirm(`Khôi phục dữ liệu học từ "${pick}"?`)) return;
-                  await restoreBackup(pick);
-                  window.location.reload();
-                })
-              }
-              className={btn + " w-full bg-amber-600 hover:bg-amber-700 text-white"}
-            >
-              {busy === "restore" ? <Loader2 className="w-4 h-4 animate-spin" /> : <RotateCcw className="w-4 h-4" />} Khôi phục
-            </button>
+            {confirmRestore ? (
+              <div className="flex gap-2">
+                <button
+                  type="button"
+                  disabled={!pick || !!busy}
+                  onClick={() =>
+                    act("restore", async () => {
+                      setConfirmRestore(false);
+                      await restoreBackup(pick);
+                      window.location.reload();
+                    })
+                  }
+                  className={btn + " flex-1 bg-amber-600 hover:bg-amber-700 text-white"}
+                >
+                  {busy === "restore" ? <Loader2 className="w-4 h-4 animate-spin" /> : <RotateCcw className="w-4 h-4" />} Xác nhận khôi phục
+                </button>
+                <button
+                  type="button"
+                  disabled={!!busy}
+                  onClick={() => setConfirmRestore(false)}
+                  className={btn + " bg-slate-100 hover:bg-slate-200 text-slate-700"}
+                >
+                  Huỷ
+                </button>
+              </div>
+            ) : (
+              <button
+                type="button"
+                disabled={!pick || !!busy}
+                onClick={() => setConfirmRestore(true)}
+                className={btn + " w-full bg-amber-600 hover:bg-amber-700 text-white"}
+              >
+                {busy === "restore" ? <Loader2 className="w-4 h-4 animate-spin" /> : <RotateCcw className="w-4 h-4" />} Khôi phục
+              </button>
+            )}
           </div>
         )}
         {msg && (

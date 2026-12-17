@@ -4,21 +4,42 @@
 import { MsEdgeTTS, OUTPUT_FORMAT } from "msedge-tts";
 import type { Express } from "express";
 import express from "express";
+import { splitByLanguage } from "./googleTts";
+
+export { splitByLanguage };
 
 export const EDGE_VOICES = {
   Lan: "vi-VN-HoaiMyNeural",
   Minh: "vi-VN-NamMinhNeural",
+  Mai: "vi-VN-HoaiMyNeural",
+  Emma: "en-US-EmmaMultilingualNeural",
+  Andrew: "en-US-AndrewMultilingualNeural",
   "en-US": "en-US-AvaMultilingualNeural",
   "en-GB": "en-GB-SoniaNeural",
 } as const;
 
-async function once(text: string, voice: string, rate: string): Promise<Buffer> {
+// Escape XML/SSML reserved characters so Microsoft Edge TTS never drops streams on &, <, or >
+function sanitizeSsmlText(text: string): string {
+  return text
+    .replace(/&/g, " và ")
+    .replace(/</g, " ")
+    .replace(/>/g, " ")
+    .replace(/[\x00-\x08\x0B\x0C\x0E-\x1F\x7F]/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+async function once(text: string, voice: string, rate: string, timeoutMs = 6000): Promise<Buffer> {
+  const safeText = sanitizeSsmlText(text);
+  if (!safeText) throw new Error("Edge TTS: văn bản trống");
   const tts = new MsEdgeTTS();
+  let timer: ReturnType<typeof setTimeout> | null = null;
   try {
     await tts.setMetadata(voice, OUTPUT_FORMAT.AUDIO_24KHZ_48KBITRATE_MONO_MP3);
-    const { audioStream } = tts.toStream(text, { rate });
+    const { audioStream } = tts.toStream(safeText, { rate });
     const parts: Buffer[] = [];
     await new Promise<void>((resolve, reject) => {
+      timer = setTimeout(() => reject(new Error("Edge TTS: timeout")), timeoutMs);
       audioStream.on("data", (d: Buffer) => parts.push(d));
       audioStream.on("close", () => resolve());
       audioStream.on("error", reject);
@@ -27,17 +48,31 @@ async function once(text: string, voice: string, rate: string): Promise<Buffer> 
     if (!buf.length) throw new Error("Edge TTS: không có âm thanh");
     return buf;
   } finally {
+    if (timer) clearTimeout(timer);
     tts.close();
   }
 }
 
 /**
- * MP3 of `text` in a natural Vietnamese voice. Sends 3 requests at once and keeps the first that returns
- * audio (one at a time took 6–17 s per sentence because of the dropped requests; racing 3 took ~0.6 s),
- * with one more round if all 3 were dropped.
+ * MP3 of `text` in a natural Vietnamese voice. Races 3 parallel requests and keeps the first that returns
+ * audio, with a retry round if dropped.
  */
 export function edgeSpeak(text: string, speaker: string, slow: boolean, rounds = 2): Promise<Buffer> {
-  return edgeSpeakVoice(text, speaker === "Minh" ? EDGE_VOICES.Minh : EDGE_VOICES.Lan, slow ? "-12%" : "-3%", rounds);
+  if (speaker === "Mai") {
+    return edgeSpeakVoice(text, EDGE_VOICES.Mai, slow ? "-22%" : "-16%", rounds);
+  }
+  if (speaker === "Emma") {
+    return edgeSpeakVoice(text, EDGE_VOICES.Emma, slow ? "-16%" : "-8%", rounds);
+  }
+  if (speaker === "Andrew") {
+    return edgeSpeakVoice(text, EDGE_VOICES.Andrew, slow ? "-16%" : "-8%", rounds);
+  }
+  return edgeSpeakVoice(
+    text,
+    speaker === "Minh" ? EDGE_VOICES.Minh : EDGE_VOICES.Lan,
+    slow ? "-14%" : "-6%",
+    rounds,
+  );
 }
 
 /** Same race with any Edge voice id (e.g. EDGE_VOICES["en-US"]); `rate` like "-30%". */
@@ -57,13 +92,14 @@ export async function edgeSpeakVoice(text: string, voice: string, rate: string, 
 // Lessons, podcasts and read-aloud mix the two languages, so each English run is read by a native English voice
 // of the same gender and the MP3 pieces are joined (same Edge format, so the frames simply follow each other).
 
-// Newer "Multilingual" voices sound most like a native speaker talking; the classic ones are the fallback
-// when they are slow to answer. Rates: a normal conversational pace, a little under native speed (user, 11/12: -20% was too slow).
 const EN_VOICE_FOR: Record<string, [string, string]> = {
   Lan: ["en-US-AvaMultilingualNeural", "en-US-AvaNeural"],
+  Mai: ["en-US-EmmaMultilingualNeural", "en-US-AvaNeural"],
   Minh: ["en-US-AndrewMultilingualNeural", "en-US-AndrewNeural"],
+  Emma: ["en-US-EmmaMultilingualNeural", "en-US-AvaNeural"],
+  Andrew: ["en-US-AndrewMultilingualNeural", "en-US-AndrewNeural"],
 };
-export const EN_RATE = { normal: "-8%", slow: "-25%" };
+export const EN_RATE = { normal: "-8%", slow: "-22%" };
 
 /** English in a native voice: the Multilingual voice first, the classic one if that fails. */
 export async function edgeSpeakEnglish(text: string, voices: [string, string], slow: boolean): Promise<Buffer> {
@@ -75,66 +111,37 @@ export async function edgeSpeakEnglish(text: string, voices: [string, string], s
   }
 }
 
-// One Vietnamese syllable written without tone marks: initial? + vowel group + final?
-const VI_SYLLABLE = /^(ngh|ng|nh|ch|gh|gi|kh|ph|qu|th|tr|[bcdghklmnprstvx])?(oai|oay|uay|uoi|uya|uye|uyu|ieu|yeu|uou|ai|ao|au|ay|eo|eu|ia|ie|iu|oa|oe|oi|oo|ua|ue|ui|uo|uu|uy|ya|ye|io|[aeiouy])(ch|ng|nh|[cmnpt])?$/;
-const WORD = /[A-Za-zÀ-ỹĐđ]+(?:['’][A-Za-z]+)?/g;
-
-/** "en" = surely English, "vi" = has Vietnamese letters, "both" = could be a Vietnamese syllable without marks ("to", "anh", "a"). */
-function wordLang(w: string): "en" | "vi" | "both" {
-  if (/[^\x00-\x7F]/.test(w)) return "vi";
-  const base = w.toLowerCase().replace(/['’].*$/, "");
-  return VI_SYLLABLE.test(base) ? "both" : "en";
-}
-
-/** Splits text into runs to read in Vietnamese or English. A run is English only if it has a sure English word. */
-export function splitByLanguage(text: string): { lang: "vi" | "en"; text: string }[] {
-  const words = [...text.matchAll(WORD)].map((m) => ({ start: m.index!, end: m.index! + m[0].length, lang: wordLang(m[0]) }));
-  const runs: { lang: "vi" | "en"; start: number; end: number }[] = [];
-  // group consecutive words that are not Vietnamese-only; such a group is English if it has a sure English word
-  let i = 0;
-  while (i < words.length) {
-    if (words[i].lang === "vi") { i++; continue; }
-    let j = i;
-    // stay in one run while the next word is not Vietnamese-only and no sentence ends in between
-    while (j + 1 < words.length && words[j + 1].lang !== "vi" && !/[.!?…\n]/.test(text.slice(words[j].end, words[j + 1].start))) j++;
-    if (words.slice(i, j + 1).some((w) => w.lang === "en")) runs.push({ lang: "en", start: words[i].start, end: words[j].end });
-    i = j + 1;
-  }
-  const out: { lang: "vi" | "en"; text: string }[] = [];
-  let pos = 0;
-  for (const r of runs) {
-    // keep closing punctuation with the English run so its intonation ends the phrase
-    let end = r.end;
-    while (end < text.length && /[.,!?;:'’")\]]/.test(text[end])) end++;
-    if (r.start > pos) out.push({ lang: "vi", text: text.slice(pos, r.start) });
-    out.push({ lang: "en", text: text.slice(r.start, end) });
-    pos = end;
-  }
-  if (pos < text.length) out.push({ lang: "vi", text: text.slice(pos) });
-  // drop pieces with nothing to say, glue them to a neighbour
-  return out.map((p) => ({ ...p, text: p.text.trim() })).filter((p) => /[A-Za-zÀ-ỹĐđ0-9]/.test(p.text));
-}
+// Bilingual language segmentation is shared with ./googleTts (splitByLanguage).
 
 /**
- * Like edgeSpeak, but English runs inside the text are read by a native English voice (Ava for Lan, Andrew for
- * Minh). Text without English goes straight to edgeSpeak.
+ * Natural neural speech with accurate English pronunciation inside Vietnamese text.
+ * - Emma / Andrew are native Multilingual HD voices that speak both Vietnamese and English seamlessly.
+ * - Lan (HoaiMy), Mai (HoaiMy slow), and Minh (NamMinh) speak Vietnamese natively and switch to a
+ *   matching-gender native English neural voice for English runs.
  */
-export async function edgeSpeakMixed(text: string, speaker: string, slow: boolean): Promise<Buffer> {
-  const parts = splitByLanguage(text);
+export async function edgeSpeakMixed(
+  text: string,
+  speaker: string,
+  slow: boolean,
+  preferEnglishShortWords = false,
+): Promise<Buffer> {
+  if (speaker === "Emma" || speaker === "Andrew") {
+    return edgeSpeak(text, speaker, slow, 2);
+  }
+  const parts = splitByLanguage(text, { preferEnglishShortWords });
   if (!parts.some((p) => p.lang === "en")) return edgeSpeak(text, speaker, slow);
   const enVoice = EN_VOICE_FOR[speaker] || EN_VOICE_FOR.Lan;
+  const enSlow = slow || speaker === "Mai";
   try {
     const mp3s = await Promise.all(
       parts.map((p) =>
         p.lang === "en"
-          ? // an English piece that keeps failing is read by the Vietnamese voice rather than losing the sentence
-            edgeSpeakEnglish(p.text, enVoice, slow).catch(() => edgeSpeak(p.text, speaker, slow))
-          : edgeSpeak(p.text, speaker, slow, 3),
+          ? edgeSpeakEnglish(p.text, enVoice, enSlow).catch(() => edgeSpeak(p.text, speaker, slow))
+          : edgeSpeak(p.text, speaker, slow, 2),
       ),
     );
     return Buffer.concat(mp3s);
   } catch {
-    // Edge dropped too many pieces: the whole text in the Vietnamese voice, as before
     return edgeSpeak(text, speaker, slow);
   }
 }

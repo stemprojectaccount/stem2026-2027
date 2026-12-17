@@ -18,6 +18,8 @@ export function renderTextWithMath(text: string): React.ReactNode {
         const html = katex.renderToString(rawFormula, {
           throwOnError: false,
           displayMode: false,
+          strict: false,
+          trust: false,
         });
         return (
           <span

@@ -15,6 +15,7 @@ interface Props {
   lessons: Lesson[]; // the student's list, for the "đã học" marks
   openingId: string | null;
   onOpen: (id: string, flight?: Promise<void>) => void; // flight: the book-opening effect, resolved when the book is open
+  requestedPick?: { subject: string; grade: number; token: number } | null;
 }
 
 const PICK_KEY = "smartstudy_sgk_pick";
@@ -32,13 +33,26 @@ const currentSemester = () => {
   return (m === 1 && d.getDate() >= 15) || (m >= 2 && m <= 7) ? "2" : "1";
 };
 
-export default function SgkCatalog({ grade, query, lessons, openingId, onOpen }: Props) {
+export default function SgkCatalog({ grade, query, lessons, openingId, onOpen, requestedPick }: Props) {
   const [courses, setCourses] = useState<SgkCourse[] | null>(null);
   const [failed, setFailed] = useState(false);
   const [pick, setPick] = useState(() => {
     const p = readPick();
+    if (requestedPick) {
+      return { subject: requestedPick.subject, grade: requestedPick.grade, semester: p.semester || currentSemester() };
+    }
     return { subject: p.subject || "math", grade: p.grade || Number(/\d/.exec(grade)?.[0]) || 6, semester: p.semester || currentSemester() };
   });
+  useEffect(() => {
+    if (!requestedPick) return;
+    setPick((prev) => {
+      const next = { ...prev, subject: requestedPick.subject, grade: requestedPick.grade };
+      try {
+        localStorage.setItem(PICK_KEY, JSON.stringify(next));
+      } catch {}
+      return next;
+    });
+  }, [requestedPick?.token]);
   const load = () => {
     setFailed(false);
     loadSgkIndex().then(setCourses, () => setFailed(true));
@@ -120,7 +134,7 @@ export default function SgkCatalog({ grade, query, lessons, openingId, onOpen }:
       {!courses ? (
         <p role="status" className="flex items-center gap-2 text-base text-slate-700"><LoaderCircle aria-hidden="true" className="size-5 animate-spin" /> Đang tải danh sách bài…</p>
       ) : !groups.length ? (
-        <p className="ss-card p-6 text-center text-base text-slate-800">{q ? `Không có bài SGK nào khớp “${query.trim()}”.` : "Chưa có bài nào."}</p>
+        <p className="ss-card p-6 text-center text-base text-slate-800">{q ? `Không có bài học nào khớp “${query.trim()}”.` : "Chưa có bài nào."}</p>
       ) : (
         groups.map((g, i) => (
           <section key={`${g.name}-${i}`} aria-label={g.name || "Bài học"} className="ss-card overflow-hidden">

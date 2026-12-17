@@ -1,14 +1,12 @@
 import React, { useState, useEffect, useRef, useCallback } from "react";
-import { Mic, MicOff, X, CheckCircle2, GraduationCap, StickyNote, Moon, Sun, BookOpen, Layers, LayoutDashboard, Volume2, Play, AlertCircle } from "lucide-react";
+import { Mic, MicOff, X, CheckCircle2, GraduationCap, StickyNote, BookOpen, Layers, LayoutDashboard, Volume2, Play, AlertCircle } from "lucide-react";
 
 export interface VoiceCommandOverlayProps {
   isOpen: boolean;
   onToggleOpen: () => void;
   onClose: () => void;
-  isDarkMode: boolean;
   onOpenQuiz: () => void;
   onSaveNote: (customNoteText?: string) => void;
-  onSwitchDarkMode: (enableDark?: boolean) => void;
   onNavigateTab: (tabId: string) => void;
   quickNoteDraft?: string;
 }
@@ -29,10 +27,8 @@ export default function VoiceCommandOverlay({
   isOpen,
   onToggleOpen,
   onClose,
-  isDarkMode,
   onOpenQuiz,
   onSaveNote,
-  onSwitchDarkMode,
   onNavigateTab,
   quickNoteDraft = "",
 }: VoiceCommandOverlayProps) {
@@ -119,24 +115,25 @@ export default function VoiceCommandOverlay({
       },
     },
     {
-      id: "open-library",
-      titleEn: "Open Lesson Library",
-      titleVi: "Mở Thư viện Bài học",
-      description: "Mở kho bài giảng SGK và trình đọc bài học thông minh",
-      samplePhrases: ['"Open Library"', '"Open Lesson"', '"Mở bài học"'],
+      id: "open-knowledge-map",
+      titleEn: "Open Knowledge Map",
+      titleVi: "Mở Bản đồ Tri thức",
+      description: "Mở bản đồ lộ trình kiến thức trực quan theo từng môn học",
+      samplePhrases: ['"Open Knowledge Map"', '"Open Lesson"', '"Mở bản đồ"'],
       keywords: [
-        "open library",
+        "open knowledge map",
+        "knowledge map",
         "open lesson",
         "open lessons",
-        "mo thu vien",
+        "mo ban do",
+        "ban do tri thuc",
         "mo bai hoc",
-        "thu vien bai hoc",
       ],
       badgeColor: "bg-sky-100 text-sky-800 border-sky-200",
       icon: <BookOpen className="w-4 h-4 text-sky-600" />,
       execute: () => {
-        onNavigateTab("review");
-        return "Đã thực thi lệnh: Open Lesson Library (Mở Thư viện Bài học)";
+        onNavigateTab("knowledge-map");
+        return "Đã thực thi lệnh: Open Knowledge Map (Mở Bản đồ Tri thức)";
       },
     },
     {
@@ -195,21 +192,13 @@ export default function VoiceCommandOverlay({
         setExecutionFeedback(null);
       }, 3500);
     },
-    [isDarkMode, onOpenQuiz, onSaveNote, onSwitchDarkMode, onNavigateTab, quickNoteDraft]
+    [onOpenQuiz, onSaveNote, onNavigateTab, quickNoteDraft]
   );
 
   const evaluateSpokenTranscript = useCallback(
     (spokenText: string) => {
       const norm = normalizeCommandText(spokenText);
       if (!norm) return false;
-
-      if (norm.includes("light mode") || norm.includes("che do sang")) {
-        const darkCmd = commands.find((c) => c.id === "switch-dark-mode");
-        if (darkCmd) {
-          triggerCommandExecution(darkCmd, spokenText);
-          return true;
-        }
-      }
 
       for (const cmd of commands) {
         const matched = cmd.keywords.some((kw) => norm.includes(kw));
@@ -248,9 +237,16 @@ export default function VoiceCommandOverlay({
       try {
         if (recognitionRef.current) {
           try {
+            recognitionRef.current.onstart = null;
+            recognitionRef.current.onresult = null;
+            recognitionRef.current.onerror = null;
+            recognitionRef.current.onaudioend = null;
             recognitionRef.current.onend = null;
-            recognitionRef.current.stop();
-          } catch {}
+            recognitionRef.current.abort();
+          } catch {
+            try { recognitionRef.current.stop(); } catch {}
+          }
+          recognitionRef.current = null;
         }
 
         const SpeechRecognitionCtor =
@@ -265,12 +261,14 @@ export default function VoiceCommandOverlay({
         recognition.maxAlternatives = 3;
 
         recognition.onstart = () => {
+          if (recognitionRef.current !== recognition) return;
           setIsListening(true);
           setInterimTranscript("");
           setVoiceError(null);
         };
 
         recognition.onresult = (event: any) => {
+          if (recognitionRef.current !== recognition) return;
           let finalTranscriptChunk = "";
           let interimChunk = "";
 
@@ -295,13 +293,14 @@ export default function VoiceCommandOverlay({
             const didMatch = evaluateSpokenTranscript(cleanFinal);
             if (!didMatch) {
               setExecutionFeedback(
-                `Đã nghe: "${cleanFinal}" — Hãy thử đọc "Open Quiz", "Save Note" hoặc "Switch to Dark Mode".`
+                `Đã nghe: "${cleanFinal}" — Hãy thử đọc "Open Quiz", "Save Note" hoặc "Open Knowledge Map".`
               );
             }
           }
         };
 
         recognition.onerror = (event: any) => {
+          if (recognitionRef.current !== recognition) return;
           const code = event?.error;
           if (code === "not-allowed" || code === "service-not-allowed") {
             setVoiceError(
@@ -309,20 +308,38 @@ export default function VoiceCommandOverlay({
             );
           } else if (code === "no-speech") {
             setVoiceError("Chưa nhận được giọng nói. Hãy nhấn Bật Micro và đọc to câu lệnh nhé!");
+          } else if (code === "network") {
+            setVoiceError("Lỗi kết nối mạng khi nhận giọng nói. Hãy kiểm tra Internet rồi thử lại.");
+          } else if (code === "audio-capture") {
+            setVoiceError("Không tìm thấy thiết bị Micro. Hãy kiểm tra lại Micro của máy tính hoặc điện thoại.");
           } else if (code !== "aborted") {
             setVoiceError("Tạm dừng lắng nghe giọng nói. Nhấn Bật Micro để thử lại.");
           }
+          recognitionRef.current = null;
           setIsListening(false);
           setInterimTranscript("");
         };
 
+        recognition.onaudioend = () => {
+          if (recognitionRef.current !== recognition) return;
+          window.setTimeout(() => {
+            if (recognitionRef.current === recognition) {
+              setIsListening(false);
+              setInterimTranscript("");
+            }
+          }, 1800);
+        };
+
         recognition.onend = () => {
+          if (recognitionRef.current !== recognition) return;
+          recognitionRef.current = null;
           setIsListening(false);
           setInterimTranscript("");
         };
 
         recognition.start();
       } catch {
+        recognitionRef.current = null;
         setVoiceError("Không thể khởi động Micro. Vui lòng kiểm tra thiết bị thu âm.");
         setIsListening(false);
       }
@@ -392,26 +409,23 @@ export default function VoiceCommandOverlay({
         aria-expanded={isOpen}
         aria-haspopup="dialog"
         onClick={onToggleOpen}
-        title="Bật bảng Điều khiển giọng nói (Open Quiz, Save Note, Switch to Dark Mode)"
-        className={`group relative h-9 sm:h-10 min-w-[36px] sm:min-w-[40px] px-2.5 sm:px-3 rounded-2xl backdrop-blur-md text-xs font-extrabold inline-flex items-center justify-center gap-1.5 transition-all duration-300 ease-[cubic-bezier(0.16,1,0.3,1)] active:scale-95 cursor-pointer border shrink-0 touch-manipulation select-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 focus-visible:ring-offset-2 ${
+        title="Bật bảng Điều khiển giọng nói (Mở Luyện đề, Bản đồ tri thức, Lưu ghi chú)"
+        className={`btn-base group relative h-9 sm:h-10 min-w-[36px] sm:min-w-[40px] px-2.5 sm:px-3 rounded-2xl backdrop-blur-md text-xs font-extrabold cursor-pointer border shrink-0 touch-manipulation select-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0f766e] focus-visible:ring-offset-2 ${
           isListening
-            ? "bg-gradient-to-b from-rose-500 to-rose-600 text-white border-rose-300 shadow-[0_0_20px_rgba(244,63,94,0.55)] ring-2 ring-rose-300 z-50"
+            ? "bg-rose-600 text-white border-rose-400 ring-2 ring-rose-200 z-50"
             : isOpen
-            ? "bg-gradient-to-b from-blue-500 to-blue-600 text-white border-blue-300 scale-105 -translate-y-[1.5px] shadow-[inset_0_1px_2px_rgba(255,255,255,0.6),0_0_24px_rgba(59,130,246,0.6)] ring-2 ring-blue-300/80 z-50"
-            : "bg-white/80 text-slate-700 border-white/90 ring-1 ring-slate-900/[0.05] shadow-[inset_0_1px_2px_rgba(255,255,255,0.95),0_2px_6px_-1px_rgba(15,23,42,0.05)] hover:bg-white hover:text-blue-700 hover:border-blue-300/80 hover:shadow-[inset_0_1px_2px_rgba(255,255,255,1),0_0_18px_rgba(59,130,246,0.34)]"
+            ? "bg-[#0f766e] text-white border-teal-500 ring-2 ring-teal-200 z-50"
+            : "bg-white/90 text-slate-700 border-slate-200/90 hover:bg-[#f0fdfa] hover:text-[#0f766e] hover:border-teal-300"
         }`}
       >
-        {isListening ? (
-          <Mic className="w-4 h-4 shrink-0 animate-pulse text-white" />
-        ) : (
-          <Mic className="w-4 h-4 shrink-0 transition-transform duration-200 group-hover:scale-110 text-blue-600 group-hover:text-blue-700" />
-        )}
-        <span className="hidden xl:inline whitespace-nowrap">Voice Cmd</span>
+        <Mic className={`w-4 h-4 shrink-0 ${isListening || isOpen ? "text-white" : "text-[#0f766e]"}`} />
+        <span className="hidden xl:inline whitespace-nowrap">Giọng nói</span>
         {isListening && (
-          <span
-            className="w-2 h-2 rounded-full bg-white animate-ping shrink-0"
-            title="Đang lắng nghe lệnh giọng nói..."
-          />
+          <span className="ss-voice-eq text-white" aria-hidden="true">
+            <span className="ss-voice-eq-bar" />
+            <span className="ss-voice-eq-bar" />
+            <span className="ss-voice-eq-bar" />
+          </span>
         )}
       </button>
 
@@ -420,7 +434,7 @@ export default function VoiceCommandOverlay({
         <div
           role="dialog"
           aria-label="Bảng điều khiển lệnh giọng nói (Voice Command Overlay)"
-          className="fixed inset-x-3 top-16 sm:absolute sm:inset-x-auto sm:right-0 sm:top-full sm:mt-2.5 sm:w-[420px] rounded-3xl bg-white/98 backdrop-blur-2xl border border-sky-200/95 shadow-[0_24px_60px_-12px_rgba(15,23,42,0.32),inset_0_1px_1px_rgba(255,255,255,0.95)] p-4 z-50 space-y-3.5 animate-fade-in text-slate-800"
+          className="ss-modal-surface fixed inset-x-3 top-16 sm:absolute sm:inset-x-auto sm:right-0 sm:top-full sm:mt-2.5 sm:w-[420px] rounded-3xl bg-white/98 backdrop-blur-2xl border border-teal-200/95 shadow-[0_24px_60px_-12px_rgba(15,23,42,0.22),inset_0_1px_1px_rgba(255,255,255,0.95)] p-4 z-50 space-y-3.5 text-slate-800"
         >
           {/* Header */}
           <div className="flex items-start justify-between gap-2 pb-2.5 border-b border-sky-100">

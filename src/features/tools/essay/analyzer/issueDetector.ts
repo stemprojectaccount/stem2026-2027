@@ -143,10 +143,17 @@ const VI_TRANSITIONS = [
   'thứ hai', 'thứ ba', 'cuối cùng', 'trước hết', 'hơn nữa', 'mặt khác', 'nói tóm lại', 'chẳng hạn',
 ];
 
-function detectTransitionCommas(sentences: SentenceSegment[], language: DetectedLanguage): AnalysisIssue[] {
-  const list = (language === 'en' ? EN_TRANSITIONS : VI_TRANSITIONS).slice().sort((a, b) => b.length - a.length);
+function detectTransitionCommas(
+  sentences: SentenceSegment[],
+  language: DetectedLanguage,
+  sentenceLanguages?: Map<number, DetectedLanguage>
+): AnalysisIssue[] {
+  const enList = EN_TRANSITIONS.slice().sort((a, b) => b.length - a.length);
+  const viList = VI_TRANSITIONS.slice().sort((a, b) => b.length - a.length);
   const issues: AnalysisIssue[] = [];
   for (const s of sentences) {
+    const sentLang = sentenceLanguages?.get(s.globalIndex) ?? language;
+    const list = sentLang === 'en' ? enList : viList;
     const lead = s.text.match(/^\s*/)?.[0].length ?? 0;
     const body = s.text.slice(lead);
     const lower = body.normalize('NFC').toLowerCase();
@@ -224,15 +231,17 @@ function sentenceLocation(sentencesById: Map<number, SentenceSegment>, sentenceI
 function detectAdjacentDuplicates(
   words: WordToken[],
   language: DetectedLanguage,
-  sentencesById: Map<number, SentenceSegment>
+  sentencesById: Map<number, SentenceSegment>,
+  sentenceLanguages?: Map<number, DetectedLanguage>
 ): AnalysisIssue[] {
   const issues: AnalysisIssue[] = [];
 
   for (let i = 1; i < words.length; i += 1) {
     const prev = words[i - 1];
     const curr = words[i];
+    const sentLang = sentenceLanguages?.get(curr.sentenceIndex) ?? language;
     const isViReduplicative =
-      language === 'vi' && VIETNAMESE_REDUPLICATIVES.has(curr.normalized);
+      sentLang === 'vi' && VIETNAMESE_REDUPLICATIVES.has(curr.normalized);
 
     if (
       prev.sentenceIndex === curr.sentenceIndex &&
@@ -941,20 +950,37 @@ export function detectIssues(
   sentences: SentenceSegment[],
   criteria: CriterionInput[],
   language: DetectedLanguage,
-  options: ResolvedDetectorOptions
+  options: ResolvedDetectorOptions & { sentenceLanguages?: Map<number, DetectedLanguage> }
 ): AnalysisIssue[] {
   if (words.length === 0) return [];
 
-  const stopwords = getStopwords(language);
+  const sentLangs = options.sentenceLanguages;
+  const langOf = (sentenceIndex: number): DetectedLanguage =>
+    sentLangs?.get(sentenceIndex) ?? language;
+
+  let hasViSent = false;
+  let hasEnSent = false;
+  for (const s of sentences) {
+    if (langOf(s.globalIndex) === 'en') hasEnSent = true;
+    else hasViSent = true;
+  }
+
+  // Merge stopwords of both languages when the essay is bilingual (mixed VI-EN)
+  const stopwords =
+    hasViSent && hasEnSent
+      ? new Set<string>([...getStopwords('vi'), ...getStopwords('en')])
+      : getStopwords(language);
+
   const sentencesById = new Map<number, SentenceSegment>(
     sentences.map((s) => [s.globalIndex, s])
   );
   const targetKeywords = buildTargetKeywordSet(criteria);
 
+  const englishWords = words.filter((w) => langOf(w.sentenceIndex) === 'en');
   const englishGrammarIssues =
-    language === 'en' ? detectEnglishGrammarIssues(words, sentencesById) : [];
+    englishWords.length > 0 ? detectEnglishGrammarIssues(englishWords, sentencesById) : [];
   const spacingIssues = detectPunctuationSpacingIssues(text, sentences);
-  const adjacentIssues = detectAdjacentDuplicates(words, language, sentencesById);
+  const adjacentIssues = detectAdjacentDuplicates(words, language, sentencesById, sentLangs);
   const sentenceIssues = detectSentenceIssues(text, sentences, options.maxSentenceWords);
   const { issues: phraseIssues, coveredWords } = detectRepeatedPhrases(
     words,
@@ -976,7 +1002,7 @@ export function detectIssues(
   const sentenceErrors = sentenceIssues.filter(
     (i) => i.severity === 'error' && !(i.category === 'capitalization' && grammarStarts.has(i.range.start))
   );
-  const transitionIssues = detectTransitionCommas(sentences, language);
+  const transitionIssues = detectTransitionCommas(sentences, language, sentLangs);
 
   return [
     ...englishGrammarIssues,

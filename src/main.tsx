@@ -6,8 +6,10 @@ import { initDesktopTitleBar } from './lib/desktopTitleBar';
 import { applySupportProfile, useSupportProfile } from './lib/support/profile';
 import { MotionConfig } from 'motion/react';
 import { applyMotionPref, useMotionOn } from './lib/motionPref';
+import { applyUiDesignPrefs } from './lib/uiTheme';
 import App from './App.tsx';
 import './index.css';
+import './styles/motion.css';
 import { ErrorBoundary } from './components/ErrorBoundary.tsx';
 
 installApiBaseFetch();
@@ -18,6 +20,8 @@ initDesktopTitleBar();
 applySupportProfile();
 // "Hiệu ứng chuyển động" switch (Settings → Giao diện)
 applyMotionPref();
+// Curated light-mode theme, surface style, and font preset (Settings → Giao diện)
+applyUiDesignPrefs();
 
 // ?desktopLogin=<session> is the sign-in page the desktop app opens in the normal browser
 const DesktopLoginBridge = lazy(() => import('./components/DesktopLoginBridge.tsx'));

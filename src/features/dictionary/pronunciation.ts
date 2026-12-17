@@ -1,17 +1,27 @@
-// English read-aloud for the dictionary.
-// Order: ① the dictionary's real recording (mp3) ② the server's /api/dict/tts (natural AI voice, online only)
-// ③ the device's own voice (Android: native TTS plugin, because speechSynthesis is unreliable in Android
-// WebView; Windows/web: speechSynthesis). Only one sound plays at a time.
+// English (and Vietnamese) read-aloud for the dictionary & vocabulary cards.
+// Order: ① server /api/dict/tts (natural AI voice, online only) ② dictionary mp3 ③ native Android TTS / Web Speech API.
+// Includes async voiceschanged waiting, Chromium keep-alive, and monotonic token zero-overlap control.
 import { Capacitor } from "@capacitor/core";
 import { apiUrl } from "../../lib/apiBase";
 import { loudAudio } from "../../lib/loudAudio";
+import {
+  hasEnglishSegment,
+  prepareSpeechText,
+  speakBilingual,
+  stopBilingualSpeech,
+} from "../../lib/voice/bilingualTts";
 
 export type Accent = "us" | "uk";
 
 let current: HTMLAudioElement | null = null;
+let playToken = 0;
 
 export function stopAll() {
+  playToken += 1;
+  stopBilingualSpeech();
   if (current) {
+    current.onended = null;
+    current.onerror = null;
     current.pause();
     current = null;
   }
@@ -22,8 +32,9 @@ export function stopAll() {
   }
 }
 
-function playUrl(url: string, rate = 1, startMs = 0): Promise<boolean> {
+function playUrl(url: string, rate = 1, startMs = 0, token?: number): Promise<boolean> {
   return new Promise((resolve) => {
+    if (token !== undefined && token !== playToken) return resolve(false);
     const a = loudAudio(url);
     a.playbackRate = rate;
     current = a;
@@ -51,46 +62,102 @@ async function nativeSpeak(text: string, lang: string, slow: boolean): Promise<b
   }
 }
 
-function pickVoice(lang: string): SpeechSynthesisVoice | undefined {
-  const voices = window.speechSynthesis?.getVoices() || [];
-  const norm = (l: string) => l.replace("_", "-").toLowerCase();
-  const want = lang.toLowerCase();
-  return voices.find((v) => norm(v.lang) === want && /natural|online|google/i.test(v.name)) || voices.find((v) => norm(v.lang) === want) || voices.find((v) => norm(v.lang).startsWith("en"));
-}
-
-function webSpeak(text: string, lang: string, slow: boolean): Promise<boolean> {
+function waitForVoices(timeoutMs = 1200): Promise<SpeechSynthesisVoice[]> {
+  if (typeof window === "undefined" || !("speechSynthesis" in window)) return Promise.resolve([]);
+  const existing = window.speechSynthesis.getVoices();
+  if (existing.length > 0) return Promise.resolve(existing);
   return new Promise((resolve) => {
-    if (!("speechSynthesis" in window)) return resolve(false);
-    const voice = pickVoice(lang);
-    if (!voice) return resolve(false);
-    const u = new SpeechSynthesisUtterance(text);
-    u.voice = voice;
-    u.lang = voice.lang;
-    u.rate = slow ? 0.72 : 0.92; // normal conversational pace, a little under native speed
-    u.onend = () => resolve(true);
-    u.onerror = () => resolve(false);
-    window.speechSynthesis.speak(u);
-    setTimeout(() => resolve(true), 8000);
+    let settled = false;
+    const finish = () => {
+      if (settled) return;
+      settled = true;
+      window.clearTimeout(timer);
+      window.speechSynthesis.removeEventListener?.("voiceschanged", finish);
+      resolve(window.speechSynthesis.getVoices() || []);
+    };
+    const timer = window.setTimeout(finish, timeoutMs);
+    window.speechSynthesis.addEventListener?.("voiceschanged", finish);
   });
 }
 
-/** Speak an English word or sentence. `audio` = the dictionary recording for that accent, if any. */
+function pickVoice(voices: SpeechSynthesisVoice[], lang: string): SpeechSynthesisVoice | undefined {
+  const norm = (l: string) => l.replace("_", "-").toLowerCase();
+  const want = lang.toLowerCase();
+  return (
+    voices.find((v) => norm(v.lang) === want && /google/i.test(v.name)) ||
+    voices.find((v) => norm(v.lang) === want && /natural|online/i.test(v.name)) ||
+    voices.find((v) => norm(v.lang) === want) ||
+    voices.find((v) => norm(v.lang).startsWith(want.split("-")[0]))
+  );
+}
+
+async function webSpeak(text: string, lang: string, slow: boolean, token: number): Promise<boolean> {
+  if (typeof window === "undefined" || !("speechSynthesis" in window)) return false;
+  const voices = await waitForVoices();
+  if (token !== playToken) return false;
+  const voice = pickVoice(voices, lang);
+  if (!voice && voices.length > 0 && lang.startsWith("vi")) return false;
+
+  return new Promise((resolve) => {
+    let settled = false;
+    const finish = (ok: boolean) => {
+      if (settled) return;
+      settled = true;
+      window.clearTimeout(guard);
+      resolve(ok);
+    };
+    const u = new SpeechSynthesisUtterance(text);
+    if (voice) {
+      u.voice = voice;
+      u.lang = voice.lang;
+    } else {
+      u.lang = lang;
+    }
+    u.rate = slow ? 0.72 : 0.92;
+    u.onend = () => finish(true);
+    u.onerror = () => finish(false);
+    const guard = window.setTimeout(() => finish(true), 12_000);
+    try {
+      window.speechSynthesis.cancel();
+      window.speechSynthesis.speak(u);
+    } catch {
+      finish(false);
+    }
+  });
+}
+
+/** Speak an English (or Vietnamese / bilingual) word/sentence using Google Text-to-Speech or bilingual Web Speech. */
 export async function speak(text: string, opts: { accent?: Accent; slow?: boolean; audio?: string } = {}) {
+  const clean = prepareSpeechText(text);
+  if (!clean) return;
   const accent = opts.accent || "us";
-  const lang = accent === "uk" ? "en-GB" : "en-US";
+  const hasVi = /[ÀÁÂÃÈÉÊÌÍÒÓÔÕÙÚÝàáâãèéêìíòóôõùúýĂăĐđĨĩŨũƠơƯưẠ-ỹ]/.test(clean);
   const slow = !!opts.slow;
   stopAll();
-  if (opts.audio && (await playUrl(opts.audio, slow ? 0.7 : 1))) return;
+  const token = playToken;
+
+  // Mixed English–Vietnamese sentence or vocabulary row: split into EN/VI segments
+  if (hasVi && hasEnglishSegment(clean, "vi")) {
+    await speakBilingual(clean, { rate: slow ? 0.78 : 1, defaultLang: "vi" });
+    return;
+  }
+
+  const lang = hasVi ? "vi" : accent === "uk" ? "en-GB" : "en-US";
   if (navigator.onLine !== false) {
-    const url = apiUrl(`/api/dict/tts?text=${encodeURIComponent(text.slice(0, 400))}&lang=${lang}&slow=${slow ? 1 : 0}`);
-    if (await playUrl(url, 1, 8000)) return;
-    if (!current) return; // stopped by a newer speak()
+    const url = apiUrl(`/api/dict/tts?text=${encodeURIComponent(clean.slice(0, 400))}&lang=${lang}&slow=${slow ? 1 : 0}`);
+    if (await playUrl(url, 1, 8000, token)) return;
+    if (token !== playToken) return;
     current = null;
   }
+  if (opts.audio && (await playUrl(opts.audio, slow ? 0.7 : 1, 0, token))) return;
+  if (token !== playToken) return;
+  current = null;
+
+  const fallbackLang = lang === "vi" ? "vi-VN" : lang;
   if (Capacitor.isNativePlatform() && Capacitor.getPlatform() === "android") {
-    await nativeSpeak(text, lang, slow);
+    await nativeSpeak(clean, fallbackLang, slow);
   } else {
-    await webSpeak(text, lang, slow);
+    await webSpeak(clean, fallbackLang, slow, token);
   }
 }
 
@@ -98,7 +165,7 @@ export async function speak(text: string, opts: { accent?: Accent; slow?: boolea
 if (typeof window !== "undefined" && "speechSynthesis" in window) {
   try {
     window.speechSynthesis.getVoices();
-    window.speechSynthesis.onvoiceschanged = () => window.speechSynthesis.getVoices();
+    window.speechSynthesis.addEventListener?.("voiceschanged", () => window.speechSynthesis.getVoices());
   } catch {
     // ignore
   }

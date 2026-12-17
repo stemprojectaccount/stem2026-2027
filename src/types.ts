@@ -129,6 +129,10 @@ export interface UserProgress {
   avatarPresetId?: string;
   bio?: string;
   titleBadge?: string;
+  /** Knowledge Map curriculum node IDs marked completed (persisted across reload & account sync) */
+  completedNodeIds?: string[];
+  /** Lesson/node IDs that have already granted completion XP & coins (prevents duplicate XP farming) */
+  rewardedLessonIds?: string[];
 }
 
 export interface DailyQuest {

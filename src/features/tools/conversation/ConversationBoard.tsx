@@ -75,6 +75,7 @@ function Half({
       setListening(false);
       return;
     }
+    stopSpeaking();
     setError(null);
     setListening(true);
     try {

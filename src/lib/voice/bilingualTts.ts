@@ -1,0 +1,837 @@
+// Centralized Math LaTeX-to-Vietnamese speech preprocessor, IPA stripper,
+// and bilingual (English / Vietnamese) Web Speech TTS engine.
+// Used across LessonReader, QuizArena, ConversationBoard, speakVi, and Dictionary.
+
+export interface SpeechSegment {
+  text: string;
+  lang: "en" | "vi";
+  pauseAfterMs?: number;
+}
+
+export interface BilingualSpeakOptions {
+  rate?: number;
+  volume?: number;
+  defaultLang?: "vi" | "en";
+  preferredViVoice?: SpeechSynthesisVoice | null;
+  preferredEnVoice?: SpeechSynthesisVoice | null;
+  onStart?: () => void;
+  onEnd?: () => void;
+  onError?: (err: string) => void;
+}
+
+const VI_DIACRITIC_RE = /[ÀÁÂÃÈÉÊÌÍÒÓÔÕÙÚÝàáâãèéêìíòóôõùúýĂăĐđĨĩŨũƠơƯưẠ-ỹ]/;
+const IPA_CHAR_RE = /[ˈˌːəɪʊɔɑæʌɜθðʃʒŋɡɒɾɹɛɐɞɤɯɵɶʉɥʎɲɳʈɖɟʔ]/;
+
+// Common unaccented Vietnamese words so ASCII-only Vietnamese tokens don't flip to en-US
+const COMMON_UNACCENTED_VI = new Set([
+  "em", "anh", "chi", "ban", "minh", "toi", "ta", "ho", "chung",
+  "xin", "chao", "cam", "on", "vui", "buon", "hay", "nha", "nhe", "nhung",
+  "va", "hay", "hoac", "nhu", "sau", "khi", "neu", "thi", "ma", "la", "co",
+  "khong", "chua", "da", "se", "dang", "cho", "cua", "voi", "trong", "ngoai",
+  "tren", "duoi", "truoc", "nay", "kia", "day", "do", "nay", "hom", "mai",
+  "qua", "toi", "sang", "chieu", "trua", "dem", "ngay", "thang", "nam",
+  "mot", "hai", "ba", "bon", "sau", "bay", "tam", "chin", "muoi", "tram", "nghin",
+  "hoc", "bai", "mon", "lop", "sach", "vo", "but", "bang", "truong", "thay", "co",
+  "toan", "van", "su", "dia", "tin", "ly", "hoa", "sinh", "anh", "tieng", "viet",
+  "nhan", "chia", "cong", "tru", "mu", "phan", "can", "bac", "lon", "nho",
+  "hon", "khac", "am", "duong", "tam", "giac", "hinh", "vuong", "tron", "thang",
+  "tu", "cau", "doan", "nghia", "vi", "du", "xem", "nghe", "noi", "doc", "viet",
+  "lam", "tim", "giai", "tinh", "so", "chu", "ten", "tuoi", "nha", "que",
+  "di", "ve", "ra", "vao", "len", "xuong", "nguoi", "con", "cai", "chiec",
+  "rat", "qua", "lam", "het", "xong", "roi", "nua", "lai", "cung", "deu",
+  "ai", "gi", "dau", "sao", "bao", "nhieu", "may", "nao", "the",
+]);
+
+// High-confidence English words (even short 2-3 letter ones)
+const COMMON_EN_WORDS = new Set([
+  "a", "an", "the", "am", "is", "are", "was", "were", "be", "been", "being",
+  "i", "you", "he", "she", "it", "we", "they", "me", "him", "her", "us", "them",
+  "my", "your", "his", "its", "our", "their", "mine", "yours", "ours", "theirs",
+  "this", "that", "these", "those", "here", "there", "where", "when", "what", "who", "why", "how", "which",
+  "have", "has", "had", "do", "does", "did", "done", "will", "would", "shall", "should", "can", "could", "may", "might", "must",
+  "not", "no", "yes", "ok", "okay", "hello", "hi", "bye", "goodbye", "please", "thank", "thanks", "sorry", "welcome",
+  "and", "or", "but", "because", "so", "if", "then", "than", "for", "from", "to", "of", "in", "on", "at", "by", "with", "about", "into", "over", "under", "between", "after", "before",
+  "name", "school", "english", "student", "teacher", "friend", "family", "house", "home", "room", "class", "classroom", "lesson", "unit", "book", "notebook", "pencil", "pen", "ruler", "eraser", "compass", "calculator", "uniform", "bicycle", "bike", "boarding", "subject", "math", "maths", "science", "history", "music", "art", "sport", "football", "soccer", "play", "study", "learn", "read", "write", "speak", "listen", "go", "goes", "going", "went", "come", "get", "make", "take", "give", "see", "look", "watch", "like", "love", "want", "need", "know", "think", "feel", "live", "work", "eat", "drink", "sleep", "walk", "run",
+  "good", "bad", "big", "small", "new", "old", "young", "happy", "sad", "nice", "great", "fine", "smart", "kind", "funny", "friendly", "creative", "active", "confident", "hardworking", "clever", "shy", "patient", "careful",
+  "today", "tomorrow", "yesterday", "morning", "afternoon", "evening", "night", "day", "week", "month", "year", "always", "usually", "often", "sometimes", "never", "every",
+  "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten",
+  "present", "simple", "continuous", "past", "future", "perfect", "tense", "verb", "noun", "adjective", "adverb", "sentence", "question", "answer", "example", "vocabulary", "grammar", "pronunciation", "reading", "listening", "speaking", "writing", "dialogue", "conversation", "exercise", "activity", "project", "skills", "looking", "back", "getting", "started", "closer", "communication",
+]);
+
+/**
+ * Strip IPA phonetic transcriptions (e.g. /ˈjuːnɪfɔːm/, /skuːl/, [ˈbɔː.dɪŋ])
+ * without stripping fractions like 3/4 or a/b.
+ */
+export function stripIpaForSpeech(raw: string): string {
+  if (!raw) return "";
+  let text = raw;
+
+  // 1. Remove /.../ blocks that contain IPA characters
+  text = text.replace(/\/[^/\n]{1,80}\//g, (match) => {
+    const inner = match.slice(1, -1).trim();
+    if (!inner) return "";
+    if (IPA_CHAR_RE.test(inner)) return " ";
+    // Slash-delimited ASCII phonetic guides like /sku:l/, /'ju:nifo:m/, /in.f@'mei.S@n/
+    if (/['ː:.()ˌˈ~]/.test(inner) && !/\d/.test(inner) && !/\s{2,}/.test(inner)) {
+      return " ";
+    }
+    // Single lowercase phonetic token wrapped in slashes next to ; or ( or start/end, e.g. "; /pen/;"
+    if (/^[a-z]{2,20}$/.test(inner)) {
+      return " ";
+    }
+    return match;
+  });
+
+  // 2. Remove [...] blocks that contain IPA symbols (leave normal bracketed notes alone)
+  text = text.replace(/\[[^\]\n]{1,80}\]/g, (match) => {
+    const inner = match.slice(1, -1);
+    return IPA_CHAR_RE.test(inner) ? " " : match;
+  });
+
+  // 3. Clean up empty parentheses/separators left behind after IPA removal
+  text = text
+    .replace(/\(\s*\)/g, " ")
+    .replace(/;\s*;/g, "; ")
+    .replace(/\s{2,}/g, " ")
+    .trim();
+
+  return text;
+}
+
+/** Extract a balanced `{...}` group starting at `startIdx` (which must point to `{`). */
+function readBraceGroup(str: string, startIdx: number): { content: string; endIdx: number } | null {
+  if (str[startIdx] !== "{") return null;
+  let depth = 0;
+  for (let i = startIdx; i < str.length; i++) {
+    if (str[i] === "{") depth++;
+    else if (str[i] === "}") {
+      depth--;
+      if (depth === 0) {
+        return { content: str.slice(startIdx + 1, i), endIdx: i + 1 };
+      }
+    }
+  }
+  return null;
+}
+
+/** Replace nested `\frac{a}{b}` and `\dfrac{a}{b}` and `\tfrac{a}{b}` iteratively. */
+function replaceLatexFractions(input: string): string {
+  let out = input;
+  const cmdRe = /\\(?:d|t)?frac\s*/g;
+  let safety = 0;
+  while (safety++ < 30) {
+    cmdRe.lastIndex = 0;
+    const m = cmdRe.exec(out);
+    if (!m) break;
+    const afterCmd = m.index + m[0].length;
+    const num = readBraceGroup(out, afterCmd);
+    if (!num) break;
+    let denStart = num.endIdx;
+    while (denStart < out.length && /\s/.test(out[denStart])) denStart++;
+    const den = readBraceGroup(out, denStart);
+    if (!den) break;
+    const spokenNum = convertMathSegmentToVi(num.content);
+    const spokenDen = convertMathSegmentToVi(den.content);
+    out = out.slice(0, m.index) + ` ${spokenNum} phần ${spokenDen} ` + out.slice(den.endIdx);
+  }
+  return out;
+}
+
+/** Replace `\sqrt[n]{x}` and `\sqrt{x}` with balanced brace support. */
+function replaceLatexRoots(input: string): string {
+  let out = input;
+  const cmdRe = /\\sqrt\s*/g;
+  let safety = 0;
+  while (safety++ < 30) {
+    cmdRe.lastIndex = 0;
+    const m = cmdRe.exec(out);
+    if (!m) break;
+    let pos = m.index + m[0].length;
+    let degree: string | null = null;
+    if (out[pos] === "[") {
+      const close = out.indexOf("]", pos + 1);
+      if (close !== -1) {
+        degree = out.slice(pos + 1, close).trim();
+        pos = close + 1;
+        while (pos < out.length && /\s/.test(out[pos])) pos++;
+      }
+    }
+    const rad = readBraceGroup(out, pos);
+    if (!rad) {
+      // Handle bare \sqrt2 or \sqrt x
+      const bare = /^([A-Za-z0-9]+)/.exec(out.slice(pos));
+      if (!bare) break;
+      const inner = convertMathSegmentToVi(bare[1]);
+      const prefix = degree && degree !== "2" ? `căn bậc ${convertMathSegmentToVi(degree)} của` : "căn bậc hai của";
+      out = out.slice(0, m.index) + ` ${prefix} ${inner} ` + out.slice(pos + bare[0].length);
+      continue;
+    }
+    const inner = convertMathSegmentToVi(rad.content);
+    const prefix = degree && degree !== "2" ? `căn bậc ${convertMathSegmentToVi(degree)} của` : "căn bậc hai của";
+    out = out.slice(0, m.index) + ` ${prefix} ${inner} ` + out.slice(rad.endIdx);
+  }
+  return out;
+}
+
+/** Replace exponents `^{...}` (including nested braces) and `^token` into natural Vietnamese. */
+function replaceExponents(input: string): string {
+  let out = input;
+  let safety = 0;
+  while (safety++ < 40) {
+    const caretIdx = out.indexOf("^");
+    if (caretIdx === -1) break;
+    let pos = caretIdx + 1;
+    while (pos < out.length && /\s/.test(out[pos])) pos++;
+    let expRaw = "";
+    let endIdx = pos;
+    if (out[pos] === "{") {
+      const grp = readBraceGroup(out, pos);
+      if (grp) {
+        expRaw = grp.content.trim();
+        endIdx = grp.endIdx;
+      } else {
+        expRaw = out.slice(pos + 1).trim();
+        endIdx = out.length;
+      }
+    } else {
+      const m = /^(-?[0-9]+|[A-Za-z])/.exec(out.slice(pos));
+      if (m) {
+        expRaw = m[1];
+        endIdx = pos + m[0].length;
+      } else {
+        out = out.slice(0, caretIdx) + " mũ " + out.slice(caretIdx + 1);
+        continue;
+      }
+    }
+
+    let replacement: string;
+    if (expRaw === "2") {
+      replacement = " bình phương ";
+    } else if (expRaw === "3") {
+      replacement = " lập phương ";
+    } else {
+      replacement = ` mũ ${convertMathSegmentToVi(expRaw)} `;
+    }
+    out = out.slice(0, caretIdx) + replacement + out.slice(endIdx);
+  }
+  return out;
+}
+
+/** Unwrap LaTeX styling commands like \text{...}, \mathrm{...}, \mathbf{...}, \mathbb{...}. */
+function unwrapLatexTextCommands(input: string): string {
+  let out = input;
+  const re = /\\(?:text|textrm|textbf|mathrm|mathbf|mathbb|mathit|operatorname|boxed)\s*/g;
+  let safety = 0;
+  while (safety++ < 30) {
+    re.lastIndex = 0;
+    const m = re.exec(out);
+    if (!m) break;
+    const grp = readBraceGroup(out, m.index + m[0].length);
+    if (!grp) break;
+    out = out.slice(0, m.index) + ` ${grp.content} ` + out.slice(grp.endIdx);
+  }
+  return out;
+}
+
+/** Convert a math expression (from inside `$...$` or detected math token) into spoken Vietnamese. */
+function convertMathSegmentToVi(raw: string): string {
+  let s = raw;
+
+  // Unwrap formatting wrappers first
+  s = unwrapLatexTextCommands(s);
+  s = s.replace(/\\(?:left|right|big|Big|bigg|Bigg)\b/g, " ");
+  s = s.replace(/\\(?:quad|qquad)\b|\\[,;!:]/g, " ");
+
+  // Fractions & roots (recursive)
+  s = replaceLatexFractions(s);
+  s = replaceLatexRoots(s);
+
+  // Exponents (recursive)
+  s = replaceExponents(s);
+
+  // Unicode superscripts
+  const SUPER_MAP: Record<string, string> = {
+    "⁰": " mũ 0 ",
+    "¹": " mũ 1 ",
+    "²": " bình phương ",
+    "³": " lập phương ",
+    "⁴": " mũ 4 ",
+    "⁵": " mũ 5 ",
+    "⁶": " mũ 6 ",
+    "⁷": " mũ 7 ",
+    "⁸": " mũ 8 ",
+    "⁹": " mũ 9 ",
+  };
+  s = s.replace(/[⁰¹²³⁴⁵⁶⁷⁸⁹]/g, (ch) => SUPER_MAP[ch] || " ");
+
+  // Subscripts `a_{1}` or `a_1` -> `a 1`
+  s = s.replace(/_\{([^}]+)\}/g, " $1 ").replace(/_([A-Za-z0-9]+)/g, " $1 ");
+
+  // LaTeX operators and relations (use (?![A-Za-z]) so 5\cdot5, \ge0, \div2 all match cleanly)
+  s = s
+    .replace(/\\(?:cdot|times|ast)(?![A-Za-z])/g, " nhân ")
+    .replace(/\\div(?![A-Za-z])/g, " chia ")
+    .replace(/\\(?:ge|geq|geqslant)(?![A-Za-z])/g, " lớn hơn hoặc bằng ")
+    .replace(/\\(?:le|leq|leqslant)(?![A-Za-z])/g, " nhỏ hơn hoặc bằng ")
+    .replace(/\\(?:ne|neq)(?![A-Za-z])/g, " khác ")
+    .replace(/\\approx(?![A-Za-z])/g, " xấp xỉ ")
+    .replace(/\\equiv(?![A-Za-z])/g, " đồng dư với ")
+    .replace(/\\pm(?![A-Za-z])/g, " cộng trừ ")
+    .replace(/\\mp(?![A-Za-z])/g, " trừ cộng ")
+    .replace(/\\in(?![A-Za-z])/g, " thuộc ")
+    .replace(/\\notin(?![A-Za-z])/g, " không thuộc ")
+    .replace(/\\subset(?:eq)?(?![A-Za-z])/g, " là tập con của ")
+    .replace(/\\cup(?![A-Za-z])/g, " hợp ")
+    .replace(/\\cap(?![A-Za-z])/g, " giao ")
+    .replace(/\\infty(?![A-Za-z])/g, " vô cực ")
+    .replace(/\\pi(?![A-Za-z])/g, " pi ")
+    .replace(/\\alpha(?![A-Za-z])/g, " an-pha ")
+    .replace(/\\beta(?![A-Za-z])/g, " bê-ta ")
+    .replace(/\\gamma(?![A-Za-z])/g, " gam-ma ")
+    .replace(/\\Delta(?![A-Za-z])/g, " đen-ta ")
+    .replace(/\\delta(?![A-Za-z])/g, " đen-ta ")
+    .replace(/\\theta(?![A-Za-z])/g, " thê-ta ")
+    .replace(/\\Rightarrow(?![A-Za-z])|\\implies(?![A-Za-z])/g, " suy ra ")
+    .replace(/\\Leftrightarrow(?![A-Za-z])|\\iff(?![A-Za-z])/g, " tương đương ")
+    .replace(/\\to(?![A-Za-z])|\\rightarrow(?![A-Za-z])/g, " tiến tới ")
+    .replace(/\\angle(?![A-Za-z])/g, " góc ")
+    .replace(/\\triangle(?![A-Za-z])/g, " tam giác ")
+    .replace(/\\perp(?![A-Za-z])/g, " vuông góc với ")
+    .replace(/\\parallel(?![A-Za-z])/g, " song song với ")
+    .replace(/\\circ(?![A-Za-z])/g, " độ ")
+    .replace(/\\ldots(?![A-Za-z])|\\cdots(?![A-Za-z])|\\dots(?![A-Za-z])/g, ", vân vân, ")
+    .replace(/\\(?:sin|cos|tan|cot|log|ln)(?![A-Za-z])/g, (m) => ` ${m.slice(1)} `);
+
+  // Unicode math symbols
+  s = s
+    .replace(/[·⋅×]/g, " nhân ")
+    .replace(/÷/g, " chia ")
+    .replace(/≥/g, " lớn hơn hoặc bằng ")
+    .replace(/≤/g, " nhỏ hơn hoặc bằng ")
+    .replace(/≠/g, " khác ")
+    .replace(/≈/g, " xấp xỉ ")
+    .replace(/±/g, " cộng trừ ")
+    .replace(/√\s*\(?([A-Za-z0-9]+)\)?/g, " căn bậc hai của $1 ")
+    .replace(/π/g, " pi ")
+    .replace(/°/g, " độ ")
+    .replace(/⇒/g, " suy ra ")
+    .replace(/⇔/g, " tương đương ");
+
+  // Comparison multi-char ASCII operators
+  s = s
+    .replace(/>=/g, " lớn hơn hoặc bằng ")
+    .replace(/<=/g, " nhỏ hơn hoặc bằng ")
+    .replace(/!=/g, " khác ");
+
+  // Numeric or single-letter algebraic fractions a/b (avoiding dates like 20/11/2026)
+  s = s.replace(/(?<![\d/])(\d+|[a-zA-Z])\s*\/\s*(\d+|[a-zA-Z])(?![\d/])/g, " $1 phần $2 ");
+
+  // Division colon inside math expressions: `a : b`, `a mũ m : a mũ n`, `12 : 3`
+  s = s.replace(/:/g, " chia ");
+
+  // Basic operators inside math expressions
+  s = s
+    .replace(/\*/g, " nhân ")
+    .replace(/=/g, " bằng ")
+    .replace(/>/g, " lớn hơn ")
+    .replace(/</g, " nhỏ hơn ")
+    .replace(/\+/g, " cộng ")
+    // Unary minus at start or right after operator/paren/comma -> "âm", binary minus -> "trừ"
+    .replace(/(^|[(\[,=<>]\s*|bằng\s+|lớn hơn\s+|nhỏ hơn\s+|khác\s+|mũ\s+|nhân\s+|chia\s+|cộng\s+)[-−]\s*(?=[0-9A-Za-z])/g, "$1 âm ")
+    .replace(/[-−]/g, " trừ ");
+
+  // Parentheses and brackets -> smooth spoken pause (preserve grouping clarity)
+  s = s.replace(/[(\[{]/g, " ").replace(/[)\]}]/g, " ");
+
+  // Strip any leftover LaTeX backslashes or dollar delimiters
+  s = s.replace(/\\[A-Za-z]+/g, " ").replace(/[$\\{}]/g, " ");
+
+  return s.replace(/\s+/g, " ").trim();
+}
+
+/**
+ * Convert math LaTeX and bare math formulas anywhere in a Vietnamese/bilingual string
+ * into natural Vietnamese speech, removing all `$` and `\` LaTeX delimiters.
+ */
+export function mathToViSpeech(raw: string): string {
+  if (!raw) return "";
+  let text = raw;
+
+  // 1. Convert display math $$...$$ and inline math $...$
+  text = text.replace(/\$\$([\s\S]*?)\$\$/g, (_, inner) => ` ${convertMathSegmentToVi(inner)} `);
+  text = text.replace(/\$([^$\n]+)\$/g, (_, inner) => ` ${convertMathSegmentToVi(inner)} `);
+
+  // 2. Convert bare LaTeX constructs that may appear without `$` (e.g. after markdown stripping)
+  //    e.g. `5\cdot5\cdot5\cdot5=5^4`, `m\ge n, a^m:a^n=a^{m-n}`, `\frac{3}{4}`, `\sqrt{16}`
+  if (/\\(?:frac|dfrac|tfrac|sqrt|cdot|times|div|ge|geq|le|leq|ne|neq|pm|approx|in|notin|pi|Rightarrow|Leftrightarrow)/.test(text)) {
+    text = unwrapLatexTextCommands(text);
+    text = replaceLatexFractions(text);
+    text = replaceLatexRoots(text);
+  }
+
+  // Handle bare exponents `a^{m-n}`, `5^4`, `x^2`, `x^3`
+  if (/\^/.test(text)) {
+    text = replaceExponents(text);
+  }
+
+  // Handle Unicode superscripts outside `$`
+  text = text.replace(/([A-Za-z0-9)])([⁰¹²³⁴⁵⁶⁷⁸⁹])/g, (_, base, sup) => {
+    const map: Record<string, string> = {
+      "⁰": " mũ 0",
+      "¹": " mũ 1",
+      "²": " bình phương",
+      "³": " lập phương",
+      "⁴": " mũ 4",
+      "⁵": " mũ 5",
+      "⁶": " mũ 6",
+      "⁷": " mũ 7",
+      "⁸": " mũ 8",
+      "⁹": " mũ 9",
+    };
+    return `${base}${map[sup] || ""}`;
+  });
+
+  // Handle bare LaTeX commands outside `$`
+  text = text
+    .replace(/\\(?:cdot|times|ast)(?![A-Za-z])/g, " nhân ")
+    .replace(/\\div(?![A-Za-z])/g, " chia ")
+    .replace(/\\(?:ge|geq|geqslant)(?![A-Za-z])/g, " lớn hơn hoặc bằng ")
+    .replace(/\\(?:le|leq|leqslant)(?![A-Za-z])/g, " nhỏ hơn hoặc bằng ")
+    .replace(/\\(?:ne|neq)(?![A-Za-z])/g, " khác ")
+    .replace(/\\approx(?![A-Za-z])/g, " xấp xỉ ")
+    .replace(/\\pm(?![A-Za-z])/g, " cộng trừ ")
+    .replace(/\\pi(?![A-Za-z])/g, " pi ")
+    .replace(/\\in(?![A-Za-z])/g, " thuộc ")
+    .replace(/\\notin(?![A-Za-z])/g, " không thuộc ")
+    .replace(/\\Rightarrow(?![A-Za-z])/g, " suy ra ")
+    .replace(/\\Leftrightarrow(?![A-Za-z])/g, " tương đương ");
+
+  // Handle bare Unicode math symbols
+  text = text
+    .replace(/[·⋅×]/g, " nhân ")
+    .replace(/÷/g, " chia ")
+    .replace(/≥/g, " lớn hơn hoặc bằng ")
+    .replace(/≤/g, " nhỏ hơn hoặc bằng ")
+    .replace(/≠/g, " khác ")
+    .replace(/≈/g, " xấp xỉ ")
+    .replace(/±/g, " cộng trừ ")
+    .replace(/√\s*\(?([A-Za-z0-9]+)\)?/g, " căn bậc hai của $1 ");
+
+  // Handle bare comparison symbols and math expressions outside `$`
+  text = text
+    .replace(/>=/g, " lớn hơn hoặc bằng ")
+    .replace(/<=/g, " nhỏ hơn hoặc bằng ")
+    .replace(/!=/g, " khác ");
+
+  // Handle bare division colon in math formulas like `a mũ m : a mũ n`, `12 : 4`, `a:b`
+  // Only replace `:` when preceded by a number/single letter/math word AND followed by a number/single letter
+  text = text.replace(
+    /(\b\d+|\b[a-zA-Z]|bình phương|lập phương|mũ\s+[a-zA-Z0-9]+)\s*:\s*(\d+\b|[a-zA-Z]\b(?:\s+(?:mũ|bình phương|lập phương))?)/g,
+    "$1 chia $2"
+  );
+
+  // Handle bare numeric fractions `3/4`, `19/12` (NOT dates like 20/11/2026) and algebraic single-letter `a/b`
+  text = text.replace(/(?<![\d/A-Za-z])(\d+)\s*\/\s*(\d+)(?![\d/A-Za-z])/g, "$1 phần $2");
+  text = text.replace(/(?<![A-Za-z0-9/])([a-zA-Z])\s*\/\s*([a-zA-Z])(?![A-Za-z0-9/])/g, (match, a, b) => {
+    // Keep common abbreviations like "c/d" only in math context; avoid "w/o" or prose slashes
+    if (/^[a-zA-Z]$/.test(a) && /^[a-zA-Z]$/.test(b)) {
+      return `${a} phần ${b}`;
+    }
+    return match;
+  });
+
+  // Handle bare `=`, `>`, `<`, `+`, `-` when used between math tokens (numbers, single letters, or math phrases)
+  const mathAtomL = `(?:\\d+|\\b[a-zA-Z]\\b|bình phương|lập phương|mũ\\s+[a-zA-Z0-9]+|phần\\s+[a-zA-Z0-9]+|\\))`;
+  const mathAtomR = `(?:\\d+|\\b[a-zA-Z]\\b|\\()`;
+  text = text
+    .replace(new RegExp(`(${mathAtomL})\\s*=\\s*(${mathAtomR})`, "g"), "$1 bằng $2")
+    .replace(new RegExp(`(${mathAtomL})\\s*>\\s*(${mathAtomR})`, "g"), "$1 lớn hơn $2")
+    .replace(new RegExp(`(${mathAtomL})\\s*<\\s*(${mathAtomR})`, "g"), "$1 nhỏ hơn $2")
+    .replace(new RegExp(`(${mathAtomL})\\s*\\+\\s*(${mathAtomR})`, "g"), "$1 cộng $2")
+    .replace(new RegExp(`(${mathAtomL})\\s*[-−]\\s*(${mathAtomR})`, "g"), "$1 trừ $2");
+
+  // Final cleanup: strip any remaining raw LaTeX delimiters (`$`, `\command`, `\`, `{`, `}`)
+  text = text
+    .replace(/\\[A-Za-z]+/g, " ")
+    .replace(/[$\\{}]/g, " ")
+    .replace(/\s+,/g, ",")
+    .replace(/\s+\./g, ".")
+    .replace(/\s{2,}/g, " ")
+    .trim();
+
+  return text;
+}
+
+/** Combined preprocessing for all speech call sites: strips IPA and converts math to Vietnamese speech. */
+export function prepareSpeechText(raw: string): string {
+  return mathToViSpeech(stripIpaForSpeech(raw));
+}
+
+function classifyWord(rawWord: string): "en" | "vi" | "neutral" {
+  const clean = rawWord.replace(/^[^A-Za-zÀ-ỹ0-9']+|[^A-Za-zÀ-ỹ0-9']+$/g, "");
+  if (!clean) return "neutral";
+  if (/^\d+(?:[.,]\d+)?$/.test(clean)) return "neutral";
+  if (VI_DIACRITIC_RE.test(clean)) return "vi";
+  if (!/[A-Za-z]/.test(clean)) return "neutral";
+
+  const lower = clean.toLowerCase();
+  // Contractions like don't, I'm, it's, she's -> clearly English
+  if (/^[a-z]+'[a-z]+$/.test(lower)) return "en";
+  if (COMMON_EN_WORDS.has(lower)) return "en";
+  if (COMMON_UNACCENTED_VI.has(lower)) return "vi";
+
+  // Capitalized single short word (proper names like Lan, Nam, Ha, Mai) -> neutral so it inherits context
+  if (/^[A-Z][a-z]{1,4}$/.test(clean)) return "neutral";
+
+  // English morphology / consonant clusters that don't exist in Vietnamese (w, f, j, z, sh, th, ck, ing, tion, ed, ly, er, ...)
+  if (/[wfjz]/.test(lower)) return "en";
+  if (/(?:tion|sion|ment|ness|able|ible|ing|ous|ful|less|ive|ize|ise|ght|tch|ck|sh|wh|qu|kn|wr|pl|pr|br|bl|cl|cr|dr|fl|fr|gl|gr|sl|sm|sn|sp|st|sw|sk|sc|str|spr|scr)/.test(lower)) {
+    return "en";
+  }
+  // Longer ASCII words (> 4 chars) without Vietnamese marks are almost always English
+  if (lower.length >= 5) return "en";
+
+  return "neutral";
+}
+
+function classifyClause(clause: string, defaultLang: "vi" | "en"): "en" | "vi" {
+  if (VI_DIACRITIC_RE.test(clause)) {
+    // Check if the clause itself is mixed or purely VI
+    const tokens = clause.split(/\s+/).filter(Boolean);
+    let viCount = 0;
+    let enCount = 0;
+    for (const tok of tokens) {
+      const c = classifyWord(tok);
+      if (c === "vi") viCount++;
+      else if (c === "en") enCount++;
+    }
+    return viCount >= enCount ? "vi" : "en";
+  }
+  const tokens = clause.split(/\s+/).filter(Boolean);
+  let viCount = 0;
+  let enCount = 0;
+  for (const tok of tokens) {
+    const c = classifyWord(tok);
+    if (c === "vi") viCount++;
+    else if (c === "en") enCount++;
+  }
+  if (enCount > viCount) return "en";
+  if (viCount > enCount) return "vi";
+  return defaultLang;
+}
+
+/**
+ * Segment a potentially mixed English–Vietnamese string into ordered speech segments.
+ * - Strips IPA blocks (`/ˈjuːnɪfɔːm/`) and converts math LaTeX to Vietnamese speech first.
+ * - Handles vocabulary rows (`uniform; /ˈjuːnɪfɔːm/; đồng phục`) as EN word -> brief pause -> VI meaning.
+ * - Handles inline bilingual sentences (`Xin chào, my name is Lan. Hôm nay em học English.`).
+ */
+export function segmentBilingualText(raw: string, defaultLang: "vi" | "en" = "vi"): SpeechSegment[] {
+  const prepared = prepareSpeechText(raw);
+  if (!prepared) return [];
+
+  // Handle semicolon-separated vocabulary rows (e.g. "uniform; đồng phục" or "boarding school; (n); trường nội trú")
+  if (prepared.includes(";")) {
+    const cells = prepared
+      .split(";")
+      .map((c) => c.trim())
+      .filter((c) => c && !/^\((?:n|v|adj|adv|prep|conj|pron|det|n\.|v\.)\)$/i.test(c));
+    if (cells.length >= 2) {
+      const segments: SpeechSegment[] = [];
+      for (let i = 0; i < cells.length; i++) {
+        const cellSegs = segmentClause(cells[i], defaultLang);
+        if (cellSegs.length > 0 && i < cells.length - 1) {
+          cellSegs[cellSegs.length - 1].pauseAfterMs = 320;
+        }
+        segments.push(...cellSegs);
+      }
+      return mergeAdjacentSegments(segments);
+    }
+  }
+
+  // Split by sentence boundaries first, then segment each sentence word-by-word
+  const sentences = prepared.match(/[^.!?\n]+[.!?]*/g) || [prepared];
+  const segments: SpeechSegment[] = [];
+  for (const sentence of sentences) {
+    const trimmed = sentence.trim();
+    if (!trimmed) continue;
+    segments.push(...segmentClause(trimmed, defaultLang));
+  }
+  return mergeAdjacentSegments(segments);
+}
+
+function segmentClause(clause: string, defaultLang: "vi" | "en"): SpeechSegment[] {
+  const rawTokens = clause.match(/\S+/g);
+  if (!rawTokens || rawTokens.length === 0) return [];
+
+  const kinds = rawTokens.map((tok) => classifyWord(tok));
+  const fallbackLang = classifyClause(clause, defaultLang);
+
+  // Resolve neutral tokens by looking at nearest non-neutral neighbor (preferring previous within same punctuation group)
+  const resolved: ("en" | "vi")[] = new Array(rawTokens.length);
+  for (let i = 0; i < rawTokens.length; i++) {
+    if (kinds[i] !== "neutral") {
+      resolved[i] = kinds[i] as "en" | "vi";
+      continue;
+    }
+    // Look backward until a comma/colon/paren break
+    let prevLang: "en" | "vi" | null = null;
+    for (let j = i - 1; j >= 0; j--) {
+      if (/[,;:]$/.test(rawTokens[j])) break;
+      if (kinds[j] !== "neutral") {
+        prevLang = kinds[j] as "en" | "vi";
+        break;
+      }
+    }
+    let nextLang: "en" | "vi" | null = null;
+    if (!/[,;:]$/.test(rawTokens[i])) {
+      for (let j = i + 1; j < rawTokens.length; j++) {
+        if (kinds[j] !== "neutral") {
+          nextLang = kinds[j] as "en" | "vi";
+          break;
+        }
+        if (/[,;:]$/.test(rawTokens[j])) break;
+      }
+    }
+    resolved[i] = prevLang ?? nextLang ?? fallbackLang;
+  }
+
+  // Group consecutive tokens of the same language
+  const out: SpeechSegment[] = [];
+  let curLang = resolved[0];
+  let buf: string[] = [rawTokens[0]];
+  for (let i = 1; i < rawTokens.length; i++) {
+    if (resolved[i] === curLang) {
+      buf.push(rawTokens[i]);
+    } else {
+      out.push({ text: buf.join(" "), lang: curLang });
+      curLang = resolved[i];
+      buf = [rawTokens[i]];
+    }
+  }
+  if (buf.length > 0) {
+    out.push({ text: buf.join(" "), lang: curLang });
+  }
+  return out;
+}
+
+function mergeAdjacentSegments(segments: SpeechSegment[]): SpeechSegment[] {
+  const merged: SpeechSegment[] = [];
+  for (const seg of segments) {
+    const t = seg.text.trim();
+    if (!t) continue;
+    const prev = merged[merged.length - 1];
+    if (prev && prev.lang === seg.lang && !prev.pauseAfterMs) {
+      prev.text = `${prev.text} ${t}`;
+      if (seg.pauseAfterMs) prev.pauseAfterMs = seg.pauseAfterMs;
+    } else {
+      merged.push({ ...seg, text: t });
+    }
+  }
+  return merged;
+}
+
+/** Returns true if the prepared text contains any English segment. */
+export function hasEnglishSegment(raw: string, defaultLang: "vi" | "en" = "vi"): boolean {
+  return segmentBilingualText(raw, defaultLang).some((s) => s.lang === "en");
+}
+
+// ---------- Web Speech synthesis playback (bilingual, chunked, keep-alive, zero-overlap) ----------
+let bilingualToken = 0;
+let keepAliveTimer: number | null = null;
+
+function clearBilingualKeepAlive() {
+  if (keepAliveTimer !== null && typeof window !== "undefined") {
+    window.clearInterval(keepAliveTimer);
+    keepAliveTimer = null;
+  }
+}
+
+function startBilingualKeepAlive() {
+  clearBilingualKeepAlive();
+  if (typeof window === "undefined" || !("speechSynthesis" in window)) return;
+  keepAliveTimer = window.setInterval(() => {
+    try {
+      const synth = window.speechSynthesis;
+      if (synth.speaking && !synth.paused) {
+        synth.pause();
+        synth.resume();
+      } else if (!synth.speaking) {
+        clearBilingualKeepAlive();
+      }
+    } catch {
+      clearBilingualKeepAlive();
+    }
+  }, 10_000);
+}
+
+export function stopBilingualSpeech() {
+  bilingualToken += 1;
+  clearBilingualKeepAlive();
+  if (typeof window !== "undefined" && "speechSynthesis" in window) {
+    try {
+      window.speechSynthesis.cancel();
+    } catch {
+      // ignore
+    }
+  }
+}
+
+export function waitForSystemVoices(timeoutMs = 1200): Promise<SpeechSynthesisVoice[]> {
+  if (typeof window === "undefined" || !("speechSynthesis" in window)) return Promise.resolve([]);
+  const existing = window.speechSynthesis.getVoices();
+  if (existing.length > 0) return Promise.resolve(existing);
+  return new Promise((resolve) => {
+    let settled = false;
+    const finish = () => {
+      if (settled) return;
+      settled = true;
+      window.clearTimeout(timer);
+      window.speechSynthesis.removeEventListener?.("voiceschanged", finish);
+      resolve(window.speechSynthesis.getVoices() || []);
+    };
+    const timer = window.setTimeout(finish, timeoutMs);
+    window.speechSynthesis.addEventListener?.("voiceschanged", finish);
+  });
+}
+
+export function pickVoiceForLang(
+  voices: SpeechSynthesisVoice[],
+  lang: "en" | "vi",
+  preferred?: SpeechSynthesisVoice | null
+): SpeechSynthesisVoice | null {
+  if (preferred && preferred.lang.toLowerCase().startsWith(lang)) {
+    return preferred;
+  }
+  if (lang === "vi") {
+    const vi = voices.filter((v) => /^vi([-_]|$)/i.test(v.lang));
+    return (
+      vi.find((v) => /google/i.test(v.name)) ||
+      vi.find((v) => /natural|online/i.test(v.name)) ||
+      vi[0] ||
+      null
+    );
+  }
+  const en = voices.filter((v) => /^en([-_]|$)/i.test(v.lang));
+  return (
+    en.find((v) => /google us english|samantha|aria|jenny/i.test(v.name)) ||
+    en.find((v) => /^en[-_]US/i.test(v.lang)) ||
+    en.find((v) => /^en[-_]GB/i.test(v.lang)) ||
+    en[0] ||
+    null
+  );
+}
+
+function splitLongSegment(text: string, maxLen = 180): string[] {
+  if (text.length <= maxLen) return [text];
+  const out: string[] = [];
+  let remaining = text;
+  while (remaining.length > maxLen) {
+    const cut = Math.max(
+      remaining.lastIndexOf(". ", maxLen),
+      remaining.lastIndexOf("? ", maxLen),
+      remaining.lastIndexOf("! ", maxLen),
+      remaining.lastIndexOf(", ", maxLen)
+    );
+    const space = remaining.lastIndexOf(" ", maxLen);
+    const idx = cut >= 40 ? cut + 1 : space > 0 ? space : maxLen;
+    out.push(remaining.slice(0, idx).trim());
+    remaining = remaining.slice(idx).trim();
+  }
+  if (remaining) out.push(remaining);
+  return out;
+}
+
+function sleep(ms: number): Promise<void> {
+  return new Promise((resolve) => window.setTimeout(resolve, ms));
+}
+
+/**
+ * Speak arbitrary text (Vietnamese, English, mixed bilingual, math LaTeX, or vocabulary rows)
+ * using ordered per-segment voices (`en-US` and `vi-VN`), IPA stripping, math conversion,
+ * async `voiceschanged` loading, and Chromium 15s keep-alive.
+ */
+export async function speakBilingual(
+  rawText: string,
+  opts: BilingualSpeakOptions = {}
+): Promise<boolean> {
+  if (typeof window === "undefined" || !("speechSynthesis" in window) || typeof SpeechSynthesisUtterance === "undefined") {
+    opts.onError?.("Trình duyệt không hỗ trợ đọc văn bản.");
+    return false;
+  }
+
+  const segments = segmentBilingualText(rawText, opts.defaultLang ?? "vi");
+  if (segments.length === 0) {
+    opts.onEnd?.();
+    return true;
+  }
+
+  stopBilingualSpeech();
+  const token = bilingualToken;
+  const voices = await waitForSystemVoices();
+  if (token !== bilingualToken) return false;
+
+  const viVoice = pickVoiceForLang(voices, "vi", opts.preferredViVoice);
+  const enVoice = pickVoiceForLang(voices, "en", opts.preferredEnVoice);
+  const rate = Math.max(0.5, Math.min(2, opts.rate ?? 1));
+  const volume = Math.max(0, Math.min(1, opts.volume ?? 1));
+
+  opts.onStart?.();
+  startBilingualKeepAlive();
+
+  try {
+    for (const seg of segments) {
+      if (token !== bilingualToken) return false;
+      const pieces = splitLongSegment(seg.text, 180);
+      const voice = seg.lang === "en" ? enVoice : viVoice;
+      const langTag = voice?.lang || (seg.lang === "en" ? "en-US" : "vi-VN");
+
+      for (const piece of pieces) {
+        if (token !== bilingualToken) return false;
+        const ok = await new Promise<boolean>((resolve) => {
+          let settled = false;
+          const finish = (val: boolean) => {
+            if (settled) return;
+            settled = true;
+            window.clearTimeout(guard);
+            resolve(val);
+          };
+          const u = new SpeechSynthesisUtterance(piece);
+          u.lang = langTag;
+          if (voice) u.voice = voice;
+          u.rate = (seg.lang === "en" ? 0.94 : 0.96) * rate;
+          u.volume = volume;
+          u.pitch = 1;
+          u.onend = () => finish(true);
+          u.onerror = (ev) => {
+            if (ev.error === "canceled" || ev.error === "interrupted") {
+              finish(false);
+            } else {
+              opts.onError?.("Không thể phát âm thanh trên trình duyệt này.");
+              finish(false);
+            }
+          };
+          const estMs = Math.max(10_000, Math.round((piece.length / Math.max(0.5, rate)) * 125));
+          const guard = window.setTimeout(() => finish(true), Math.min(25_000, estMs));
+          try {
+            window.speechSynthesis.speak(u);
+          } catch {
+            finish(false);
+          }
+        });
+        if (!ok || token !== bilingualToken) return false;
+      }
+
+      if (seg.pauseAfterMs && token === bilingualToken) {
+        await sleep(seg.pauseAfterMs);
+      }
+    }
+
+    if (token === bilingualToken) {
+      opts.onEnd?.();
+    }
+    return token === bilingualToken;
+  } finally {
+    if (token === bilingualToken) clearBilingualKeepAlive();
+  }
+}

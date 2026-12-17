@@ -2,7 +2,7 @@
 // translate the English word. Original game design by the author; integrated into SmartStudy
 // with curriculum-based, non-repeating AI questions served by /api/game-questions.
 import React, { useRef, useEffect, useState, useCallback } from "react";
-import { Play, Palette, Sun, Moon, Leaf, Droplet, Sunset, Zap, Star, Volume2, VolumeX, X, Camera, CameraOff, ChevronDown } from "lucide-react";
+import { Play, Palette, Sun, Leaf, Droplet, Sunset, Zap, Star, Volume2, VolumeX, X, Camera, CameraOff, ChevronDown } from "lucide-react";
 import { motion, AnimatePresence } from "motion/react";
 import "./englishPop.css";
 import { GameComponentProps } from "../types";
@@ -22,7 +22,6 @@ const SETTINGS_KEY = "english_pop_settings_v1";
 
 const THEME_EMOJIS = {
   light: ["✨", "🌟", "☁️", "🎈", "☀️", "🕊️"],
-  dark: ["🌙", "🦇", "👾", "🌌", "💎", "🔮"],
   nature: ["🍃", "🌸", "🦋", "🍀", "🌻", "🐞"],
   ocean: ["🫧", "🐠", "🌊", "🐬", "🐚", "🦈"],
   sunset: ["🌇", "🌅", "🍹", "🌴", "🌺", "☀️"],
@@ -109,7 +108,6 @@ const DIFFICULTIES: { id: Difficulty; label: string; time: string; desc: string;
 
 const THEMES: { id: ThemeId; label: string; icon: React.ComponentType<{ className?: string }>; iconClass: string }[] = [
   { id: "light", label: "Sáng", icon: Sun, iconClass: "text-amber-500" },
-  { id: "dark", label: "Tối", icon: Moon, iconClass: "text-indigo-400" },
   { id: "nature", label: "Thiên nhiên", icon: Leaf, iconClass: "text-emerald-500" },
   { id: "ocean", label: "Đại dương", icon: Droplet, iconClass: "text-blue-400" },
   { id: "sunset", label: "Hoàng hôn", icon: Sunset, iconClass: "text-orange-500" },
@@ -294,9 +292,10 @@ export default function EnglishPopGame({ highScore, onSaveHighScore, onAwardRewa
     setCameraMessage(null);
     try {
       if (!navigator.mediaDevices?.getUserMedia) throw new Error("unsupported");
-      const [stream] = await Promise.all([
+      // Request camera with a timeout first; never block gameplay waiting on MediaPipe WASM download
+      const stream = await Promise.race([
         navigator.mediaDevices.getUserMedia({ video: { width: 1280, height: 720, facingMode: "user" } }),
-        initializeHandTracker(),
+        new Promise<never>((_, rej) => window.setTimeout(() => rej(new Error("timeout")), 6000)),
       ]);
       streamRef.current = stream;
       if (videoRef.current) {
@@ -304,13 +303,15 @@ export default function EnglishPopGame({ highScore, onSaveHighScore, onAwardRewa
         await videoRef.current.play().catch(() => {});
       }
       setCameraState("on");
+      // Load hand tracker in the background without blocking rendering or pointer popping
+      void initializeHandTracker().catch(() => {});
     } catch (error: any) {
       const name = error?.name || "";
       setCameraState("off");
       setCameraMessage(
         name === "NotAllowedError" || name === "PermissionDeniedError"
-          ? "Bạn chưa cho phép dùng camera. Vẫn chơi được: chạm ngón tay hoặc rê chuột vào bóng."
-          : "Không bật được camera trên máy này. Vẫn chơi được: chạm ngón tay hoặc rê chuột vào bóng."
+          ? "Chưa bật camera — bạn vẫn chơi bình thường bằng cách chạm tay hoặc bấm chuột vào bóng bay."
+          : "Không dùng camera — hãy chạm tay hoặc bấm chuột vào bóng bay để chơi."
       );
     }
   }, [cameraState]);
@@ -374,10 +375,17 @@ export default function EnglishPopGame({ highScore, onSaveHighScore, onAwardRewa
     }
   }, [gameState, score, roundCorrect, highScore, onSaveHighScore, onAwardReward, onLogEvent, leaveFullscreen]);
 
-  const startGame = () => {
+  const startGame = (withCamera = true) => {
     playStartSound();
     playBGM();
-    void startCamera();
+    if (withCamera) {
+      void startCamera();
+    } else {
+      streamRef.current?.getTracks().forEach((t) => t.stop());
+      streamRef.current = null;
+      setCameraState("off");
+      setCameraMessage("Đang chơi chế độ Chuột / Cảm ứng — chạm hoặc bấm chuột vào bóng bay để đập!");
+    }
     enterFullscreen();
     // a different topic (or new words in the word book) since last round: fresh questions
     wordbookPoolRef.current = null;
@@ -397,6 +405,8 @@ export default function EnglishPopGame({ highScore, onSaveHighScore, onAwardRewa
     sessionWordsRef.current = new Set();
     queueRef.current = [];
     ballsRef.current = [];
+    // Reset spawn timer so the first balloon appears immediately on frame 1 (never an empty screen)
+    lastBallTime.current = 0;
     void refillQuestions();
     onLogEvent("state", `Bắt đầu English Pop (${settings.grade}, ${difficulty}).`);
   };
@@ -480,15 +490,40 @@ export default function EnglishPopGame({ highScore, onSaveHighScore, onAwardRewa
     const ctx = canvas.getContext("2d");
     if (!ctx) return;
 
-    // With a camera the canvas matches the video frame; without one it matches the screen
+    // With a camera the canvas matches the video frame; without one it matches the stage/viewport reliably
     const videoReady = cameraState === "on" && video && video.readyState >= 2 && video.videoWidth > 0;
-    const targetW = videoReady ? video!.videoWidth : canvas.clientWidth;
-    const targetH = videoReady ? video!.videoHeight : canvas.clientHeight;
+    const targetW = videoReady
+      ? video!.videoWidth
+      : Math.max(320, canvas.clientWidth || rootRef.current?.clientWidth || window.innerWidth || 800);
+    const targetH = videoReady
+      ? video!.videoHeight
+      : Math.max(320, canvas.clientHeight || rootRef.current?.clientHeight || window.innerHeight || 600);
     if (targetW > 0 && targetH > 0 && (canvas.width !== targetW || canvas.height !== targetH)) {
       canvas.width = targetW;
       canvas.height = targetH;
     }
     ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+    // Paint a soft sky backdrop directly onto canvas whenever camera isn't streaming so the stage is NEVER a blank white screen
+    if (!videoReady) {
+      const grad = ctx.createLinearGradient(0, 0, 0, canvas.height);
+      if (currentTheme === "neon" || currentTheme === "galaxy") {
+        grad.addColorStop(0, "#0f172a");
+        grad.addColorStop(1, "#1e1b4b");
+      } else if (currentTheme === "nature") {
+        grad.addColorStop(0, "#ecfdf5");
+        grad.addColorStop(1, "#d1fae5");
+      } else if (currentTheme === "sunset") {
+        grad.addColorStop(0, "#fff7ed");
+        grad.addColorStop(1, "#ffedd5");
+      } else {
+        grad.addColorStop(0, "#e0f2fe");
+        grad.addColorStop(0.6, "#f0fdfa");
+        grad.addColorStop(1, "#fef3c7");
+      }
+      ctx.fillStyle = grad;
+      ctx.fillRect(0, 0, canvas.width, canvas.height);
+    }
 
     let handPoints: { x: number; y: number }[] = [];
     const tracker = getLoadedHandTracker();
@@ -522,14 +557,15 @@ export default function EnglishPopGame({ highScore, onSaveHighScore, onAwardRewa
 
     const now = Date.now();
     const currentSettings = getDifficultySettings(difficulty);
-    if (gameState === "PLAYING" && now - lastBallTime.current > currentSettings.spawnRate && ballsRef.current.length < currentSettings.maxBalloons) {
+    if (gameState === "PLAYING" && (lastBallTime.current === 0 || now - lastBallTime.current > currentSettings.spawnRate) && ballsRef.current.length < currentSettings.maxBalloons) {
       const colors = ["#FF5733", "#33FF57", "#3357FF", "#F333FF", "#33FFF6", "#FFD700"];
       const margin = Math.min(100, canvas.width * 0.12);
+      const isFirstBalloon = lastBallTime.current === 0;
       ballsRef.current.push({
         id: now,
-        x: Math.random() * (canvas.width - margin * 2) + margin,
-        y: -150,
-        radius: Math.max(32, Math.min(55, canvas.width * 0.05)) + Math.random() * 10,
+        x: Math.random() * Math.max(80, canvas.width - margin * 2) + margin,
+        y: isFirstBalloon ? Math.min(160, canvas.height * 0.25) : -80,
+        radius: Math.max(36, Math.min(58, canvas.width * 0.055)) + Math.random() * 10,
         speed: ((canvas.height + 150) / (currentSettings.fallTime * 60)) * (0.8 + Math.random() * 0.4),
         color: colors[Math.floor(Math.random() * colors.length)],
         active: true,
@@ -674,7 +710,13 @@ export default function EnglishPopGame({ highScore, onSaveHighScore, onAwardRewa
       onPointerMove={handlePointer}
       onPointerDown={handlePointer}
     >
-      <video ref={videoRef} className="absolute inset-0 w-full h-full object-cover z-0" style={{ transform: "scaleX(-1)" }} playsInline muted />
+      <video
+        ref={videoRef}
+        className={`absolute inset-0 w-full h-full object-cover z-0 ${cameraState === "on" ? "block" : "hidden"}`}
+        style={{ transform: "scaleX(-1)" }}
+        playsInline
+        muted
+      />
       {cameraState !== "on" && <div className="absolute inset-0 z-0 theme-gradient" aria-hidden="true" />}
 
       {cameraMessage && (
@@ -719,7 +761,6 @@ export default function EnglishPopGame({ highScore, onSaveHighScore, onAwardRewa
       <div
         className={`absolute inset-0 z-10 pointer-events-none transition-colors duration-1000 ${
           currentTheme === "light" ? "bg-gradient-to-b from-white/10 to-transparent mix-blend-overlay" :
-          currentTheme === "dark" ? "bg-gradient-to-b from-black/40 via-transparent to-black/60 mix-blend-multiply" :
           currentTheme === "nature" ? "bg-gradient-to-br from-emerald-900/20 via-transparent to-green-900/30 mix-blend-overlay" :
           currentTheme === "ocean" ? "bg-gradient-to-t from-blue-900/30 via-transparent to-cyan-900/20 mix-blend-overlay" :
           currentTheme === "sunset" ? "bg-gradient-to-t from-orange-600/20 via-transparent to-rose-500/10 mix-blend-color" :
@@ -907,14 +948,17 @@ export default function EnglishPopGame({ highScore, onSaveHighScore, onAwardRewa
             </div>
 
             <div className="flex flex-col sm:flex-row gap-3 w-full">
-              <button type="button" onClick={startTutorial} className="btn-secondary min-h-[52px] px-6 flex-1 rounded-3xl font-bold text-base">
+              <button type="button" onClick={startTutorial} className="btn-secondary min-h-[52px] px-5 rounded-3xl font-bold text-base whitespace-nowrap">
                 Hướng dẫn
               </button>
-              <button type="button" onClick={startGame} className="btn-primary min-h-[52px] px-8 flex-[2] rounded-3xl font-black text-lg flex items-center justify-center gap-2">
+              <button type="button" onClick={() => startGame(false)} className="btn-secondary min-h-[52px] px-5 flex-1 rounded-3xl font-bold text-base whitespace-nowrap">
+                Chơi chuột / chạm
+              </button>
+              <button type="button" onClick={() => startGame(true)} className="btn-primary min-h-[52px] px-6 flex-[1.5] rounded-3xl font-black text-lg flex items-center justify-center gap-2 whitespace-nowrap">
                 Bắt đầu chơi <Play className="w-5 h-5 fill-current" />
               </button>
             </div>
-            <p className="text-sm font-semibold text-dynamic-secondary">Không có camera vẫn chơi được: chạm hoặc bấm chuột vào bóng bay.</p>
+            <p className="text-sm font-semibold text-dynamic-secondary">Không có camera vẫn chơi được ngay: chạm hoặc bấm chuột vào bóng bay.</p>
             {highScore > 0 && <p className="text-sm text-dynamic-muted">Kỷ lục của bạn: <span className="num font-bold">{highScore}</span> điểm</p>}
           </div>
         </div>
@@ -951,7 +995,7 @@ export default function EnglishPopGame({ highScore, onSaveHighScore, onAwardRewa
               <button type="button" onClick={() => setGameState("START")} className="btn-secondary min-h-[48px] px-8 rounded-full font-bold text-base">
                 Về màn chính
               </button>
-              <button type="button" onClick={startGame} className="btn-primary min-h-[48px] px-8 rounded-full font-bold text-base">
+              <button type="button" onClick={() => startGame(cameraState === "on")} className="btn-primary min-h-[48px] px-8 rounded-full font-bold text-base">
                 Chơi lại
               </button>
             </div>

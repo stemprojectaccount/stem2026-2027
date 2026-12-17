@@ -77,7 +77,7 @@ export function initDesktopTitleBar() {
       const lum = luminanceOf(stops[stops.length - 1] || "") ?? luminanceOf(cs.backgroundColor) ?? 1;
       dark = lum < 0.6;
     } else {
-      dark = html.classList.contains("ss-dark"); // the strip itself turns dark in dark mode
+      dark = false;
     }
     html.classList.toggle("no-app-header", !hasHeader);
     html.classList.toggle("wc-on-dark", dark);

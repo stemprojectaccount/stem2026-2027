@@ -64,7 +64,7 @@ function roundRect(ctx: CanvasRenderingContext2D, x: number, y: number, w: numbe
 }
 
 function isDark() {
-  return typeof document !== "undefined" && document.documentElement.classList.contains("ss-dark");
+  return false;
 }
 
 export default function PoolCanvas({ dive, color, compact, paused, reducedMotion }: Props) {

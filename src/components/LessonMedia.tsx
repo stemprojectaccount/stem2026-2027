@@ -1,8 +1,9 @@
 import { useEffect, useRef, useState } from "react";
-import { Play, X } from "lucide-react";
+import { Play, Square, Volume2, X } from "lucide-react";
 import type { Lesson, LessonAudio, LessonImage, LessonVideo } from "../types";
 import { apiUrl } from "../lib/apiBase";
 import { isSgkId } from "../lib/sgk";
+import { speakBilingual, stopBilingualSpeech } from "../lib/voice/bilingualTts";
 
 // Pictures and videos of a lesson. Textbook lessons carry checked ones (scripts/sgk-build.cjs); for other lessons
 // the server looks them up once (/api/lesson-media) and the result is kept with the lesson.
@@ -138,28 +139,158 @@ export function LessonVideos({ videos }: { videos?: LessonVideo[] }) {
   );
 }
 
-/** Listening practice of English lessons. One track plays at a time. */
-export function LessonAudios({ audio }: { audio?: LessonAudio[] }) {
+/** Extract English dialogue/reading passage from lesson markdown for fallback TTS when an MP3 cannot load. */
+function extractFallbackSpeechForTrack(trackTitle: string, lessonContent?: string): string {
+  if (!lessonContent) return trackTitle;
+  const cleanTitle = trackTitle.toLowerCase().replace(/[^a-z0-9à-ỹ\s]/gi, " ").trim();
+  const sections = lessonContent.split(/\n(?=##\s)/);
+  // Try to match a heading related to the track title (e.g. Reading / Dialogue / Listening / Getting Started)
+  const matched =
+    sections.find((sec) => {
+      const head = (sec.split("\n")[0] || "").toLowerCase();
+      return (
+        (cleanTitle && head.includes(cleanTitle.slice(0, 12))) ||
+        /reading|listening|dialogue|conversation|bài đọc|bài nghe|hội thoại/.test(head)
+      );
+    }) || "";
+
+  const raw = (matched || lessonContent)
+    .replace(/^#{1,6}\s+/gm, "")
+    .replace(/!\[[^\]]*\]\([^)]*\)/g, "")
+    .replace(/\[([^\]]+)\]\([^)]*\)/g, "$1")
+    .replace(/\|[^\n]+\|/g, "")
+    .replace(/[*_`>#]/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+
+  // Prefer English sentences when reading English listening tracks
+  const sentences = raw.match(/[^.!?\n]+[.!?]?/g) || [];
+  const englishOnly = sentences
+    .map((s) => s.trim())
+    .filter((s) => s.length > 8 && /[a-z]{3}/i.test(s) && !/[ÀÁÂÃÈÉÊÌÍÒÓÔÕÙÚÝàáâãèéêìíòóôõùúýĂăĐđĨĩŨũƠơƯưẠ-ỹ]/.test(s));
+  if (englishOnly.length > 0) {
+    return englishOnly.slice(0, 14).join(" ");
+  }
+  return raw.slice(0, 900) || trackTitle;
+}
+
+/** Listening practice of English lessons. One track plays at a time, with automatic TTS fallback if the MP3 fails. */
+export function LessonAudios({ audio, lessonContent }: { audio?: LessonAudio[]; lessonContent?: string }) {
   const box = useRef<HTMLElement>(null);
+  const [failedSrcs, setFailedSrcs] = useState<Set<string>>(() => new Set());
+  const [speakingSrc, setSpeakingSrc] = useState<string | null>(null);
+
+  useEffect(() => {
+    setFailedSrcs(new Set());
+    setSpeakingSrc(null);
+    return () => {
+      stopBilingualSpeech();
+    };
+  }, [audio]);
+
   if (!audio?.length) return null;
+
+  const markFailed = (src: string) => {
+    setFailedSrcs((prev) => {
+      if (prev.has(src)) return prev;
+      const next = new Set(prev);
+      next.add(src);
+      return next;
+    });
+  };
+
+  const toggleFallbackSpeak = (track: LessonAudio) => {
+    box.current?.querySelectorAll("audio").forEach((x) => x.pause());
+    if (speakingSrc === track.src) {
+      stopBilingualSpeech();
+      setSpeakingSrc(null);
+      return;
+    }
+    const text = extractFallbackSpeechForTrack(track.title, lessonContent);
+    setSpeakingSrc(track.src);
+    void speakBilingual(text, {
+      defaultLang: "en",
+      rate: 0.95,
+      onEnd: () => setSpeakingSrc((cur) => (cur === track.src ? null : cur)),
+      onError: () => setSpeakingSrc((cur) => (cur === track.src ? null : cur)),
+    });
+  };
+
   return (
     <section ref={box} data-no-speech aria-labelledby="lesson-audio" className="not-prose mt-10">
       <h2 id="lesson-audio" className="mb-1 text-xl font-bold text-slate-900">Luyện nghe tiếng Anh</h2>
-      <p className="mb-3 text-base text-slate-700">Nghe một, hai lần trước khi xem lời trong bài. Giọng đọc do máy tạo.</p>
+      <p className="mb-3 text-base text-slate-700">Nghe một, hai lần trước khi xem lời trong bài. Giọng đọc chuẩn tiếng Anh.</p>
       <ul className="m-0 grid list-none gap-3 p-0">
-        {audio.map((a) => (
-          <li key={a.src} className="rounded-xl border border-slate-200 bg-white px-4 py-3">
-            <p className="mb-2 text-base font-semibold text-slate-900">{a.title}</p>
-            <audio
-              controls
-              preload="none"
-              src={a.src}
-              aria-label={`Nghe: ${a.title}`}
-              className="w-full"
-              onPlay={(e) => box.current?.querySelectorAll("audio").forEach((x) => x !== e.currentTarget && x.pause())}
-            />
-          </li>
-        ))}
+        {audio.map((a) => {
+          const resolvedSrc = a.src.startsWith("/") ? apiUrl(a.src) : a.src;
+          const isFailed = failedSrcs.has(a.src);
+          const isSpeaking = speakingSrc === a.src;
+          return (
+            <li key={a.src} className="rounded-xl border border-slate-200 bg-white px-4 py-3">
+              <div className="mb-2 flex flex-wrap items-center justify-between gap-2">
+                <p className="text-base font-semibold text-slate-900">{a.title}</p>
+                {isFailed && (
+                  <span className="text-xs font-semibold text-teal-700">Đọc trực tiếp bằng giọng tiếng Anh</span>
+                )}
+              </div>
+              {!isFailed ? (
+                <audio
+                  controls
+                  preload="metadata"
+                  src={resolvedSrc}
+                  aria-label={`Nghe: ${a.title}`}
+                  className="w-full"
+                  onError={() => markFailed(a.src)}
+                  onLoadedMetadata={(e) => {
+                    const dur = e.currentTarget.duration;
+                    if (!Number.isFinite(dur) || dur <= 0) markFailed(a.src);
+                  }}
+                  onPlay={(e) => {
+                    stopBilingualSpeech();
+                    setSpeakingSrc(null);
+                    box.current?.querySelectorAll("audio").forEach((x) => x !== e.currentTarget && x.pause());
+                    const el = e.currentTarget;
+                    window.setTimeout(() => {
+                      if (!el.paused && (!Number.isFinite(el.duration) || el.duration <= 0)) {
+                        el.pause();
+                        markFailed(a.src);
+                      }
+                    }, 2500);
+                  }}
+                />
+              ) : (
+                <div className="flex flex-wrap items-center gap-3">
+                  <button
+                    type="button"
+                    onClick={() => toggleFallbackSpeak(a)}
+                    className={`inline-flex min-h-11 items-center gap-2 rounded-xl px-4 text-sm font-bold whitespace-nowrap transition-colors ${
+                      isSpeaking
+                        ? "bg-rose-600 text-white hover:bg-rose-700"
+                        : "bg-[#0f766e] text-white hover:bg-[#134e4a]"
+                    }`}
+                  >
+                    {isSpeaking ? (
+                      <>
+                        <Square className="h-4 w-4 fill-current" />
+                        <span>Dừng phát</span>
+                      </>
+                    ) : (
+                      <>
+                        <Volume2 className="h-4 w-4" />
+                        <span>Phát bài nghe</span>
+                      </>
+                    )}
+                  </button>
+                  {isSpeaking && (
+                    <span role="status" className="text-sm font-semibold text-[#0f766e]">
+                      Đang phát bài đọc tiếng Anh…
+                    </span>
+                  )}
+                </div>
+              )}
+            </li>
+          );
+        })}
       </ul>
     </section>
   );

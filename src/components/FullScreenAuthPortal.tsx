@@ -29,16 +29,16 @@ const SEEN_KEY = "smartstudy_login_seen_v1";
 
 // Support mode asks for one difficulty and turns on only that help (NEED_PATCH in profile.ts).
 // Standard mode turns the help back off, including the voice assistant (off by default).
-const SUPPORT_OFF: Partial<SupportProfile> = { visualFeedback: false, vibration: false, timeMode: "normal", voiceAssistant: false };
+const SUPPORT_OFF: Partial<SupportProfile> = { visualFeedback: false, vibration: false, timeMode: "normal", voiceAssistant: true, voicePanel: true };
 const NEEDS: { id: SupportNeed; icon: React.ComponentType<{ className?: string }>; label: string; hint: string; keys: (keyof SupportProfile)[] }[] = [
   { id: "hearing", icon: Ear, label: "Khiếm thính", hint: "Thông tin hiện bằng hình ảnh, chữ và rung thay cho âm thanh", keys: ["visualFeedback", "vibration"] },
-  { id: "motor", icon: Hand, label: "Khuyết tật về vận động", hint: "Dùng giọng nói thay cho bấm, làm bài không tính giờ", keys: ["voiceAssistant", "timeMode"] },
+  { id: "motor", icon: Hand, label: "Khuyết tật về vận động", hint: "Ra lệnh bằng giọng nói, cuộn chậm bài học, làm bài không tính giờ", keys: ["voiceAssistant", "timeMode"] },
 ];
 
 const SUPPORT_SWITCHES: { key: keyof SupportProfile; on: SupportProfile[keyof SupportProfile]; off: SupportProfile[keyof SupportProfile]; icon: React.ComponentType<{ className?: string }>; label: string; hint: string }[] = [
   { key: "visualFeedback", on: true, off: false, icon: Captions, label: "Báo bằng hình ảnh các nội dung thông tin", hint: "Đúng, sai, hết giờ và các thông báo hiện bằng hình ảnh và chữ" },
   { key: "vibration", on: true, off: false, icon: Vibrate, label: "Rung thông báo", hint: "Điện thoại rung khi có thông báo" },
-  { key: "voiceAssistant", on: true, off: false, icon: Mic, label: "Ra lệnh bằng giọng nói", hint: "Nói “Này SmartStudy”, rồi nói việc bạn muốn làm, ví dụ “mở bài học”" },
+  { key: "voiceAssistant", on: true, off: false, icon: Mic, label: "Ra lệnh bằng giọng nói", hint: "Sau khi vào app: gọi “Này SmartStudy” để mở bài học, cuộn chậm hoặc hỏi AI" },
   { key: "timeMode", on: "off", off: "normal", icon: TimerOff, label: "Không tính giờ", hint: "Bỏ đồng hồ đếm giờ khi làm bài" },
 ];
 
@@ -221,8 +221,6 @@ export default function FullScreenAuthPortal({
         <Suspense fallback={null}>
           <PortalScene3D />
         </Suspense>
-        {/* dark mode: dim the light 3D ground so the footer text stays readable */}
-        <div className="absolute inset-0 hidden bg-[#0b1220]/55 [html.ss-dark_&]:block" />
       </div>
 
       <header className="relative z-10 flex w-full shrink-0 items-center justify-between gap-3 px-4 py-3.5 sm:px-7 sm:py-[18px]">
@@ -486,12 +484,6 @@ export default function FullScreenAuthPortal({
                 </button>
                 )}
 
-                {via === "motor" && profile.voiceAssistant && !isLoggingIn && googleUsed && (
-                  <p className="flex items-center justify-center gap-1.5 text-center text-sm font-bold text-[#0f766e]">
-                    <Mic className="h-4 w-4 shrink-0" aria-hidden />
-                    Hoặc nói “đăng nhập”
-                  </p>
-                )}
 
                 {(via !== "standard" && googleUsed) && (
                   <button
@@ -537,7 +529,7 @@ export default function FullScreenAuthPortal({
 
                 {onContinueAsGuest && (
                   <div className="space-y-2 pt-1 text-center">
-                    <p aria-hidden className="flex items-center gap-3 text-xs font-bold uppercase tracking-wider text-slate-500 before:h-px before:flex-1 before:bg-[#ccfbf1] after:h-px after:flex-1 after:bg-[#ccfbf1] [html.ss-dark_&]:before:bg-[#1d3f3b] [html.ss-dark_&]:after:bg-[#1d3f3b]">hoặc</p>
+                    <p aria-hidden className="flex items-center gap-3 text-xs font-bold uppercase tracking-wider text-slate-500 before:h-px before:flex-1 before:bg-[#ccfbf1] after:h-px after:flex-1 after:bg-[#ccfbf1]">hoặc</p>
                     {/* the support choice above is already saved on this device, so a guest keeps it */}
                     <button
                       type="button"

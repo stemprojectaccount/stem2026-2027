@@ -1,0 +1,363 @@
+# UNATTENDED AUTONOMOUS PRINCIPAL ENGINEERING DIRECTIVE (ULTRA-DEEP SPECIFICATION — 30 TO 60+ MIN EXECUTION)
+
+## 0. UNATTENDED EXECUTION CONTRACT (NON-NEGOTIABLE — READ FIRST)
+I am stepping away for 1–2 hours and will **NOT** be available to answer questions, approve plans, or click continue.
+1. **ZERO PAUSING / ZERO CLARIFYING QUESTIONS:** NEVER stop after Phase 0 or between phases to ask "Should I proceed?" or "Which option do you prefer?". Make the highest-craft senior engineering decision autonomously and execute **ALL 9 PHASES (Phase 0 -> Phase 8)** continuously in a single uninterrupted run.
+2. **ANTI-SHORTCUT & ZERO-LAZINESS RULE:**
+   - Do **NOT** summarize what you *would* do — actually inspect, edit, refactor, test, and verify every single file.
+   - Do **NOT** leave `// TODO`, `// FIXME`, stub functions, partial fixes, or untested assumptions.
+   - Do **NOT** fix only 1 example of a bug (e.g., fixing only 1 button or testing only 1 subject). Every fix MUST be applied **system-wide** across the entire codebase.
+3. **MANDATORY SELF-HEALING LOOP:** After every phase (and at the final build), run typecheck, lint, build, and runtime checks. If ANY error, warning, or regression appears, read the exact stack trace, trace the root cause, fix it cleanly, and re-run (up to 5 autonomous fix iterations per issue) until 100% green.
+4. **SAFE ENGINEERING & ZERO DATA LOSS:** Never delete core curriculum data, break existing working routes, or wipe user progress schemas. Always preserve backward compatibility when upgrading `localStorage` or database schemas.
+5. **DEFINITION OF DONE:** You may ONLY stop and output your final Vietnamese Engineering Report when **ALL 9 Phases** and **ALL 5 Verification Gates** are 100% PASSED.
+
+---
+
+# ROLE & ENGINEERING MINDSET
+You are simultaneously operating as:
+- **Principal Full-Stack Architect** (zero runtime bugs, airtight state machines, clean modular code, leak-free React/JS lifecycles).
+- **Staff Design Systems & Motion Engineer** (Apple/Linear/Stripe/Duolingo-grade craft, strict anti-"AI slop" restraint, 60fps GPU-only motion, pixel-perfect Vietnamese typography & zero wrapping bugs).
+- **Lead QA & Reliability Engineer** (forensic per-subject auditing, edge-case torture testing, multi-viewport verification, offline/F5/multi-account sync integrity).
+
+---
+
+# PHASE 0: EXHAUSTIVE CODEBASE FORENSICS & DEPENDENCY MAP
+
+### 0.1 Full Repository Inventory (Mandatory First Action)
+Before modifying a single line of code, systematically inspect and map:
+1. **Project Stack & Tooling:** `package.json`, scripts, bundler (Vite/Next/CRA/Webpack), TypeScript config (`tsconfig.json`), CSS engine (Tailwind/CSS Modules/Vanilla CSS), icon libraries, animation libraries, and test runners.
+2. **Routing & Navigation Surfaces:** Every file rendering Top Navbar, Sidebar, Bottom Mobile Bar, Hamburger Drawer, Breadcrumbs, Dashboard Quick-Actions, and Route definitions.
+3. **Knowledge Map ("Bản đồ tri thức") Subsystem:** Map container, node/edge/path renderers, pan/zoom handlers, subject selector, and theme/background logic.
+4. **Complete Subject & Curriculum Inventory:** Locate EVERY subject data source in the repo (Toán, Ngữ Văn, Tiếng Anh, KHTN / Lý-Hóa-Sinh, Lịch sử & Địa lí, Tin học, GDCD, or any other subject/grade).
+5. **UI Primitives & Overlays:** All Button, Card, Tab, Modal, Drawer, Toast, Tooltip, and Banner/Popup components.
+6. **Voice & Permission Subsystem:** Every hook/service/component touching `speechSynthesis`, `SpeechRecognition`, `webkitSpeechRecognition`, `navigator.mediaDevices`, `navigator.permissions`, and the Microphone Permission Popup (`"Cấp quyền micro..."`).
+7. **State, Storage & Auth/Sync Subsystem:** All `localStorage`/`sessionStorage`/`IndexedDB` read/write utilities, XP/Streak calculators, Auth providers, and backend/Firebase/Supabase/API sync layers.
+
+### 0.2 Phase 0 Exit Deliverable (Internal Log -> Proceed Immediately)
+Record a concise **Forensic Risk & Impact Table** (exact file paths, root causes found for the 2-line button bug and mic popup spam bug, and regression risks), then **IMMEDIATELY begin Phase 1 without pausing**.
+
+---
+
+# PHASE 1: SUBJECT-SPECIFIC KNOWLEDGE MAP BACKGROUNDS & VISUAL DEPTH ARCHITECTURE
+
+### 1.1 Exact Problem Statement
+The current Knowledge Maps ("Bản đồ tri thức") look bare, flat, and visually sterile. Each subject needs a distinct, atmospheric, study-inspiring background that elevates visual pride while keeping **100% of map nodes, edges, lock icons, and Vietnamese text effortlessly readable**.
+
+### 1.2 Centralized Theme Registry (`src/config/subjectThemes.ts` or `.js`)
+Build a single, strongly-typed theme registry mapping every subject key/alias (handle slugs, Vietnamese names, uppercase/lowercase, and diacritics safely) to:
+- `id`: canonical subject key
+- `imagePath`: `/assets/backgrounds/<subject>-bg.webp`
+- `fallbackBackground`: Multi-layered CSS radial/linear gradients + subtle inline Data-URI SVG vector pattern (blueprint grid, contour lines, molecular hexes, botanical leaves, circuit traces, globe meridians) so **every subject looks rich and bespoke IMMEDIATELY** even before external `.webp` files are added.
+- `scrimLight` & `scrimDark`: Calibrated translucent gradient overlays protecting text legibility in both Light and Dark themes.
+- `palette`: `{ accent, accentSoft, nodeSurface, nodeBorder, activeRing, pathStroke, pathActiveStroke, textPrimary, textSecondary }`.
+
+### 1.3 Complete 6-Subject Art Direction + `/assets/backgrounds/PROMPTS.md`
+Create `/assets/backgrounds/PROMPTS.md` containing the exact 6 widescreen 16:9 image-generation prompts AND mirror their exact palette/motifs in the CSS/SVG fallbacks:
+1. **Toán học (`math-bg.webp`):**
+   - *Visual Direction:* Deep sapphire & indigo blueprint gradient, subtle geometric arcs, golden ratio spirals, faint coordinate grid lines.
+   - *Prompt:* `Soft atmospheric educational background for a Mathematics knowledge map, deep sapphire and indigo blueprint gradient, subtle glowing geometric shapes, golden ratio spirals, faint coordinate grid lines, clean minimalist vector-illustration style, calm academic lighting, low visual clutter in the center for UI readability, 16:9 widescreen, no text, no numbers.`
+2. **Ngữ Văn (`literature-bg.webp`):**
+   - *Visual Direction:* Warm cream & soft parchment gradient, delicate watercolor ink-wash clouds, subtle botanical leaves and soft warm dust motes.
+   - *Prompt:* `Warm aesthetic educational background for a Literature knowledge map, soft cream and warm parchment gradient, delicate watercolor ink-wash clouds, subtle botanical leaves and soft golden dust particles, calm poetic atmosphere, spacious clean center for UI readability, 16:9 widescreen, no text, no letters.`
+3. **Tiếng Anh (`english-bg.webp`):**
+   - *Visual Direction:* Crisp sky blue to soft periwinkle gradient, subtle faint globe meridian arcs, minimal airy clouds and gentle abstract waves.
+   - *Prompt:* `Modern airy educational background for an English learning knowledge map, soft sky blue to periwinkle gradient, subtle faint globe meridian lines, minimal pastel clouds and gentle abstract waves, bright motivating academic vibe, clean uncluttered center for UI readability, 16:9 widescreen, no text, no words.`
+4. **Khoa học Tự nhiên (`science-bg.webp`):**
+   - *Visual Direction:* Calm emerald teal & deep mint gradient, subtle molecular hexagons, faint atomic orbital rings, delicate leaf-vein geometry.
+   - *Prompt:* `Clean atmospheric educational background for a Natural Science knowledge map, calm emerald teal and deep mint gradient, subtle glowing molecular hexagons, faint atomic orbital rings, delicate botanical leaf veins, modern flat-illustration aesthetic, low clutter in the center for UI readability, 16:9 widescreen, no text, no formulas.`
+5. **Lịch sử & Địa lí (`history-geo-bg.webp`):**
+   - *Visual Direction:* Warm sand, soft ochre & muted terracotta gradient, subtle antique compass rose watermark, delicate topographic contour lines.
+   - *Prompt:* `Warm refined educational background for a History and Geography knowledge map, soft sand, warm ochre and muted terracotta gradient, subtle antique compass rose watermark, delicate topographic contour lines, calm explorer aesthetic, spacious clean center for UI readability, 16:9 widescreen, no text, no labels.`
+6. **Tin học (`informatics-bg.webp`):**
+   - *Visual Direction:* Deep slate navy to dark indigo gradient, subtle cyan circuit-board edge traces, faint isometric dot-matrix grid.
+   - *Prompt:* `Sleek modern educational background for a Computer Science knowledge map, deep slate navy to dark indigo gradient, subtle glowing cyan circuit-board traces along the edges, faint isometric dot-matrix grid, clean tech academic vibe, uncluttered center for UI readability, 16:9 widescreen, no text, no code.`
+7. **Default / Fallback Theme (any extra subject like GDCD, Công nghệ, etc.):**
+   - Calm academic teal-slate gradient with subtle architectural dot grid.
+
+### 1.4 Layered Background, Contrast & 60fps Rendering Engineering
+Implement a clean 4-layer Knowledge Map stack:
+- **Layer 0 (Base Surface):** Instant CSS/SVG fallback pattern (zero white flash).
+- **Layer 1 (Optional `.webp` Image):** Lazy-loaded with smooth `opacity: 0 -> 1` crossfade on `onLoad`, and silent graceful fallback on `onError` (NO broken image icons, NO console errors).
+- **Layer 2 (Readability Scrim):** Radial vignette + soft translucent overlay ensuring the center canvas stays calm and meets WCAG AA (>= 4.5:1) contrast for all Vietnamese node labels.
+- **Layer 3 (Interactive Map Nodes & Paths):** Subtle glassmorphism on node cards/chapter headers (`backdrop-filter: blur(8px)`, crisp 1px border, soft shadow) so nodes pop cleanly off any background.
+- **Performance Guard:** Fixed/GPU-accelerated background layer (`will-change: transform` ONLY on actively panning viewport), `background-size: cover`, zero Cumulative Layout Shift (CLS), verified at `360px`, `375px`, `768px`, `1280px`, `1366px`, `1920px`.
+
+### 1.5 Phase 1 Exit Gate
+Switch through every single subject map in code/build -> verify unique theme loads, fallback looks refined without `.webp`, contrast is crisp in Light & Dark modes, and zero 404/broken-image crashes occur.
+
+---
+
+# PHASE 2: SURGICAL NAVIGATION CLEANUP & GLOBAL ZERO-WRAP UI AUDIT
+
+### 2.1 Complete Removal of "Bài của tôi" & "Thư viện"
+1. **Exhaustive Codebase Grep:** Search case-insensitively for `"Bài của tôi"`, `"Thư viện"`, `my-lessons`, `myLessons`, `library`, `thu-vien`, `bai-cua-toi` across all `.tsx`, `.jsx`, `.ts`, `.js`, `.html`, `.json`, and CSS files.
+2. **Clean Surface Removal:** Remove both buttons/links/tabs from:
+   - Top Navbar & Desktop Header
+   - Sidebar & Collapsible Rail
+   - Mobile Bottom Navigation Bar & Slide-out Drawer
+   - Dashboard Quick-Action Cards & Footer/Breadcrumbs
+3. **Layout Re-balancing:** Adjust CSS Grid/Flexbox column counts, gaps, and active indicator positions so remaining nav items look intentionally balanced (zero awkward empty holes).
+4. **Zero-Regression Safety:**
+   - Remove or safely redirect obsolete routes (e.g., if a user navigates to `/library` or `/my-lessons` via browser history, gracefully redirect to `/` or `/overview` instead of crashing or showing a broken 404).
+   - Remove unused imports, dead state slices, and obsolete icon references so `tsc` and ESLint stay 100% clean.
+
+### 2.2 Global Anti-2-Line Button Wrapping & Vietnamese Typography Audit (CRITICAL)
+**Observed Production Defect:** Primary CTA buttons currently wrap awkwardly onto 2 lines (e.g., `"Luyện đề ngẫu nhiên (tổng hợp các môn)"` breaks `"môn)"` onto line 2 inside the `"Đề tổng hợp"` card, while `"Quay lại Tổng Quan"` sits on 1 line below it), and modal/popup titles truncate awkwardly mid-word (e.g., `"Cấp quyền micro để ra lệnh giọ..."`).
+
+**Mandatory System-Wide Fix:**
+1. **Audit EVERY Interactive Label in the Entire App:** Inspect every `<button>`, button-styled `<a>`, segmented control, tab item, chip/badge, dropdown trigger, and popup header across all pages and modals.
+2. **Standardize Core Button CSS Primitive:**
+   ```css
+   .btn-base {
+     display: inline-flex;
+     align-items: center;
+     justify-content: center;
+     gap: 0.5rem;
+     white-space: nowrap;
+     text-align: center;
+     line-height: 1.25;
+     max-width: 100%;
+   }
+   .btn-base > svg,
+   .btn-base .btn-icon {
+     flex-shrink: 0;
+   }
+   ```
+3. **Smart Copy Concision + Responsive Typography Matrix:**
+   - Wherever a button text is unnecessarily wordy when the parent card description ALREADY explains the context (e.g., card title `"Đề tổng hợp"` + subtitle `"Một đề ngẫu nhiên trộn nhiều môn để kiểm tra nhanh."`), tighten the CTA label to crisp, high-conversion Vietnamese:
+     * `"Luyện đề ngẫu nhiên (tổng hợp các môn)"` -> `"Luyện đề ngẫu nhiên"` (or `"Bắt đầu luyện đề tổng hợp"` only if it fits cleanly on 1 line down to `360px` width).
+   - Use responsive font sizing (`clamp(0.8125rem, 0.78rem + 0.25vw, 0.9375rem)`) and balanced horizontal padding (`px-4 sm:px-5`) so **NO primary, secondary, or modal button EVER wraps onto 2 lines** across `360px`, `375px`, `768px`, `1280px`, `1366px`, and `1920px`.
+   - Never let `white-space: nowrap` cause horizontal overflow/clipping out of its parent container! If a button is inside a narrow card, adjust container padding, button padding, font-size, or copy length until `scrollWidth <= clientWidth` AND height equals single-line height on ALL viewports.
+4. **Fix Truncated Headers & Popup Titles:**
+   - Audit every modal/toast/banner header (including `"Cấp quyền micro để ra lệnh giọ..."`).
+   - Redesign header layout (e.g., concise title `"Cấp quyền Micro"` + clean language toggle badge `VI` + `X` button with `shrink-0`) so **zero Vietnamese words get cut off with `...` mid-syllable**.
+
+### 2.3 Phase 2 Exit Gate
+Verify across ALL pages and ALL breakpoints (`360px` -> `1920px`) that: (a) zero references to `"Bài của tôi"` / `"Thư viện"` remain visible, (b) 100% of buttons render on 1 crisp line without clipping or overflow, and (c) popup/card headers display complete Vietnamese words.
+
+---
+
+# PHASE 3: WORLD-CLASS MOTION & MICRO-INTERACTION SYSTEM (12 BENCHMARKS + 15 GRANULAR INTERACTIONS)
+
+### 3.1 12 World-Class Reference Websites & Motion Design Systems
+Channel the exact interaction craft, timing discipline, tactile weight, and restraint of these 12 benchmarks:
+1. **Linear (`linear.app`)** — Crisp 150ms–200ms state transitions, hairline 1px borders, zero visual noise, snappy keyboard-first responsiveness.
+2. **Stripe (`stripe.com`)** — Refined button diagonal sheen, directional icon nudges (`translateX(3px)`), layered ambient elevation shadows.
+3. **Duolingo (`duolingo.com`)** — Tactile 3D bottom-lip pressable buttons (`translateY` press compression), joyful yet non-intrusive lesson completion celebrations, spring progress bars.
+4. **Brilliant (`brilliant.org`)** — Calm, distraction-free STEM learning canvas, tactile quiz feedback, crisp interactive knowledge nodes.
+5. **Apple Human Interface Guidelines — Motion (`developer.apple.com/design/human-interface-guidelines/motion`)** — Natural spring deceleration, interruptible animations, spatial continuity between trigger and overlay.
+6. **Material Design 3 — Motion (`m3.material.io/styles/motion`)** — Standardized easing curves (`emphasized-decelerate`, `standard`), container transform principles, accessible reduced-motion degradation.
+7. **Motion / Framer Motion (`motion.dev`)** — GPU-composited spring physics and layout/FLIP shared-element tab transitions.
+8. **Animations on the Web (`animations.dev` by Emil Kowalski)** — Origin-aware modals/popovers, subtle `scale(0.97)` press physics, never animating layout-thrashing properties.
+9. **Rauno Freiberg Craft (`rauno.me/craft`)** — Ultra-refined sliding active-tab indicators, smooth hover highlights, micro-delight details.
+10. **Ripplix (`ripplix.com`)** — Proven consumer-app micro-interaction choreography (smooth segmented controls, card lifts, toast entrances).
+11. **Awwwards Microinteractions (`awwwards.com/websites/microinteractions`)** — Purposeful hover choreography and stateful feedback transitions.
+12. **LottieFiles / Micro-Vector Craft (`lottiefiles.com`)** — Lightweight vector feedback for streak flames, achievement badges, and empty/loading states.
+
+### 3.2 Strict Anti-"AI Slop" Aesthetic Laws (CRITICAL — DO NOT VIOLATE)
+- **STRICTLY FORBIDDEN:**
+  - Blinding neon glows (`box-shadow: 0 0 30px cyan/magenta`).
+  - Generic "AI template" purple-to-pink or neon-cyan gradients.
+  - Perpetual distracting floating/bouncing/pulsing animations on static buttons or cards.
+  - Heavy multi-layer blurs that drop scrolling/panning below 60fps.
+  - Overly long/sluggish animations (`> 450ms` for standard UI interactions).
+- **STRICTLY REQUIRED:**
+  - Respect and refine the app's existing calm, eye-friendly academic palette (deep emerald-teal primary `#0F766E` / `#115E59`, crisp slate neutrals, warm off-white surfaces, harmonious subject accents).
+  - Layered, realistic shadows (`0 1px 2px rgba(15,23,42,0.06), 0 6px 16px rgba(15,23,42,0.06)`).
+  - **100% GPU-Composited Animations ONLY:** Animate ONLY `transform`, `opacity`, `filter`, or `stroke-dashoffset`. NEVER animate `width`, `height`, `top`, `left`, `margin`, or `padding`.
+
+### 3.3 Centralized Motion Token Architecture (`src/styles/motion.css`)
+Define reusable CSS custom properties so every component shares one coherent physical feel:
+```css
+:root {
+  --ease-out-expo: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-standard: cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-spring-pop: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --dur-instant: 90ms;
+  --dur-fast: 160ms;
+  --dur-normal: 220ms;
+  --dur-smooth: 300ms;
+  --dur-progress: 480ms;
+}
+```
+
+### 3.4 15 Granular Transitions & Micro-Interactions to Implement Across the App
+Implement EVERY ONE of these 15 interactions cleanly across the relevant components:
+1. **Tactile Primary CTA Button (Duolingo + Stripe):**
+   - *Idle:* Crisp 3px darker bottom-lip border/shadow giving subtle physical depth.
+   - *Hover (`200ms var(--ease-out-expo)`):* `translateY(-1px)` lift + enhanced ambient shadow + a very subtle, low-opacity (`12%`) diagonal specular light-sheen sweeping once across the surface (never blinding).
+   - *Active (`80ms ease-out`):* Tactile depression `translateY(2px) scale(0.985)` compressing the bottom-lip shadow cleanly.
+   - *Focus-Visible:* Clean 2px offset accessibility ring matching the teal palette.
+2. **Secondary / Ghost / Outline Button Polish:**
+   - Smooth border-tint shift + subtle background fill tint (`160ms var(--ease-standard)`) + crisp `scale(0.985)` press response.
+3. **Directional Icon Micro-Nudge:**
+   - Inside CTA/Back/Nav buttons: forward arrows shift `translateX(3px)`, back arrows shift `translateX(-3px)`, compass/explore icons gently rotate `rotate(18deg)` on hover (`180ms var(--ease-out-expo)`).
+4. **Sliding Active-Tab Indicator Pill (Linear / Rauno):**
+   - Switching main navigation tabs or subject filters glides a shared pill/underline smoothly to the new active item (`220ms var(--ease-out-expo)`) using layout/FLIP or CSS transform calculation instead of an abrupt snap.
+5. **Origin-Aware Modal, Dialog & Popup Choreography (Apple / Emil Kowalski):**
+   - Backdrop fades smoothly (`opacity: 0 -> 1`, `200ms`); dialog surface enters with `opacity: 0 -> 1` + `transform: translateY(8px) scale(0.96) -> translateY(0) scale(1)` (`240ms var(--ease-out-expo)`). Exits cleanly in `150ms`.
+6. **Staggered Card Cascade Entrance:**
+   - Subject cards and Dashboard stats enter with gentle `translateY(10px) -> 0` + `opacity: 0 -> 1` (`240ms var(--ease-out-expo)`), staggered `35ms` per card (capped at `210ms` total so large grids never feel sluggish).
+7. **Interactive Card Surface Elevation:**
+   - Hovering over subject/lesson/practice cards lifts smoothly (`translateY(-2px)`), deepens shadow gently, and subtly brightens the 1px border (`200ms var(--ease-out-expo)`).
+8. **Knowledge Map Node Hover, Active Beacon & Path Flow:**
+   - *Unlocked/Completed Nodes:* Gentle `translateY(-2px) scale(1.03)` elevation on hover with crisp border highlight.
+   - *Current Active Lesson Node:* Calm, low-contrast breathing halo (`opacity: 0.25 -> 0.65`, `2.6s ease-in-out`, zero harsh flashing).
+   - *Locked Nodes:* Muted contrast; clicking gives a subtle gentle micro-shake (`±3px`, `180ms`) + tooltip explaining what to complete first.
+   - *Connecting SVG Paths:* Active next-lesson connector features a smooth, slow animated `stroke-dashoffset` dash flow.
+9. **Spring-Physics Progress Bar & Rolling XP Counter:**
+   - Progress bars animate via `transform: scaleX(...)` (`transform-origin: left`, `480ms var(--ease-out-expo)`) with a subtle translucent shimmer; XP counters smoothly interpolate numerically (`requestAnimationFrame`, `400ms`) when XP increases.
+10. **Instant Quiz Option Tactile Feedback (Brilliant + Duolingo):**
+    - *Option Hover:* Clean border highlight + `translateX(2px)` micro-shift.
+    - *Correct Answer:* Soft emerald fill + checkmark pop (`scale(0.8) -> 1`, `240ms var(--ease-spring-pop)`).
+    - *Incorrect Answer:* Calm muted coral/red tint + brief horizontal micro-shake (`translateX(±4px)`, `220ms`) — informative, never jarring.
+11. **Fluid View / Route Crossfade-Slide:**
+    - Transitioning between Overview, Subject Map, and Lesson/Quiz views applies a snappy `180ms` crossfade + `6px` subtle slide so navigation feels cohesive rather than flickering.
+12. **Tooltip & Popover Micro-Reveal:**
+    - Appears in `110ms var(--ease-out-expo)` with a `4px` directional float from its anchor edge.
+13. **Voice Listening Waveform & Speaking Pulse:**
+    - When STT is actively listening or TTS is speaking, display a calm, smooth 3-to-5 bar CSS `scaleY` audio equalizer animation (GPU-only) synced strictly to real audio state.
+14. **Lesson Completion & Streak Micro-Celebration:**
+    - Completing a lesson or incrementing a Streak triggers a lightweight, non-blocking burst of tasteful academic-colored particles + badge spring pop (`420ms var(--ease-spring-pop)`).
+15. **Neutral Skeleton Shimmer Loading:**
+    - Loading states display clean neutral skeleton placeholders with a soft diagonal shimmer (`1.4s linear infinite`) matching exact card dimensions to eliminate layout jumps.
+- **Strict Reduced-Motion Support:** Under `@media (prefers-reduced-motion: reduce)`, disable transforms/shakes/confetti/parallax and downgrade transitions to calm `120ms` opacity fades.
+
+### 3.5 Phase 3 Exit Gate
+Inspect CSS & components to confirm: all 15 motion patterns exist, ZERO non-GPU layout properties are animated, ZERO neon/"AI slop" visuals exist, and `prefers-reduced-motion` is honored.
+
+---
+
+# PHASE 4: CRITICAL BUG FIX — MIC PERMISSION POPUP SPAM & DEEP VOICE (TTS/STT) ENGINEERING
+
+### 4.1 CRITICAL BUG FIX: Mic Permission Popup (`"Cấp quyền micro..."`) Unclosable / Spam Loop
+**Observed Production Defect:** When the `"Cấp quyền micro để ra lệnh giọ..."` popup appears, clicking the `X` close button either does nothing OR the popup immediately re-spawns continuously in an annoying spam loop.
+
+**Mandatory Finite State Machine (FSM) Architecture:**
+Refactor the microphone permission controller into an airtight state machine with explicit states:
+- `permissionState`: `'unknown' | 'prompt' | 'granted' | 'denied' | 'unsupported'`
+- `promptVisible`: `boolean` (MUST default to `false` on initial page load — NEVER ambush users on load!)
+- `dismissedThisSession`: `boolean` (persisted in `sessionStorage.getItem('smartstudy_mic_prompt_dismissed')`)
+
+**Exact Transition Rules (ZERO Exceptions):**
+1. **Clicking `X` (Close Button) OR Pressing `Esc`:**
+   - Immediately sets `promptVisible = false`.
+   - Immediately sets `dismissedThisSession = true` in React state AND `sessionStorage`.
+   - Immediately calls `recognition.abort()` / stops any active auto-listen retry timer / clears any `setTimeout` or `useEffect` polling loop that triggers voice commands in the background.
+   - Verify the `X` button is NOT blocked by an overlapping z-index container, missing `type="button"`, swallowed `stopPropagation()`, or stale closure!
+2. **While `dismissedThisSession === true` OR `permissionState === 'denied'`:**
+   - Background `useEffect` hooks, route changes, re-renders, or `recognition.onerror('not-allowed')` MUST **NEVER** set `promptVisible = true` again automatically.
+   - Disable any automatic "always-on hands-free wake listener" until the user explicitly opts in.
+3. **Explicit On-Demand Re-Prompt ONLY:**
+   - The popup (`promptVisible = true`) may ONLY re-open when the user **explicitly clicks** a voice-dependent UI control (e.g., Mic button, Voice Command toggle, English/Vietnamese Speaking Practice button) AND microphone permission is not yet granted.
+   - When the user explicitly clicks `"Bật quyền Micro ngay"` inside the popup:
+     * Request access cleanly via `navigator.mediaDevices.getUserMedia({ audio: true })` (immediately stopping returned audio tracks after verifying permission so the browser mic indicator doesn't stay stuck red!).
+     * If granted: set `permissionState = 'granted'`, close popup, clear `dismissedThisSession`, and proceed with the requested voice action.
+     * If permanently blocked by browser (`NotAllowedError`): update the popup body with clear, calm 2-step Vietnamese instructions (click the lock/tune icon in the browser address bar -> Allow Microphone -> Reload) instead of looping silently.
+
+### 4.2 Deep Text-to-Speech (TTS — Đọc văn bản) Engineering Audit
+Trace and harden EVERY TTS call site through a unified `voiceService` / `useTTS` hook:
+1. **Subject-Aware Voice Resolver:**
+   - Dynamically choose `en-US` / `en-GB` (preferring natural/Google/Microsoft voices) for **Tiếng Anh** lessons/vocabulary, and `vi-VN` for **Vietnamese subjects** (Toán, Ngữ Văn, KHTN, Sử-Địa, Tin học).
+   - Provide smart fallback matching (`lang.startsWith('vi')` / `lang.startsWith('en')`) so voices work across Chrome, Edge, Safari, and Firefox.
+2. **Async Voice Loading Race Condition Fix:**
+   - `window.speechSynthesis.getVoices()` often returns `[]` on the first call. Implement a Promise-based `ensureVoicesLoaded()` listening to `onvoiceschanged` + a short polling fallback (up to 1500ms) so the **very first click** reads with the right Vietnamese/English voice.
+3. **Zero Overlapping Audio & Clean Teardown:**
+   - Always call `window.speechSynthesis.cancel()` immediately before queuing a new utterance, when switching lessons/questions/subjects, and inside `useEffect` unmount cleanups.
+4. **Chromium ~15-Second Silent Freeze Fix:**
+   - Split long passages into clean sentence/clause chunks (`<= 180 chars` respecting `. ! ? ; : ,`) and chain utterances sequentially via an active `sessionId` token (so cancelling mid-passage immediately aborts remaining chunks without ghost playback).
+5. **100% Synchronized UI State:**
+   - Track `isSpeaking`, `isPaused`, `activeItemId`, `progress` cleanly across `onstart`, `onend`, `onpause`, `onresume`, and `onerror` (ignoring benign `'canceled'` / `'interrupted'` errors when the user clicks Stop or switches items).
+
+### 4.3 Deep Speech-to-Text (STT — Nhận diện giọng nói) Engineering Audit
+Trace and harden EVERY STT call site through a unified `useSTT` hook:
+1. **Cross-Browser Feature Detection & Safe Instantiation:**
+   - Safely resolve `window.SpeechRecognition || window.webkitSpeechRecognition`. If unsupported, hide/disable voice triggers gracefully with a clear Vietnamese tooltip instead of throwing `ReferenceError`.
+2. **Subject-Aware Locale & Config:**
+   - Set `recognition.lang = 'en-US'` for English speaking practice and `'vi-VN'` for Vietnamese voice commands / speaking tasks. Configure `interimResults` appropriately so users see live visual feedback while speaking.
+3. **Anti-Hang & Anti-Double-Start Guard:**
+   - Maintain a strict `isStartingRef` / `isListeningRef` guard so rapid double-clicks NEVER throw `DOMException: InvalidStateError: recognition has already started`.
+   - Attach a safety watchdog timeout (e.g., 12s silence / max utterance cap) + clean handlers on `onend`, `onaudioend`, `onnomatch`, and `onerror` so the `"Đang nghe..."` indicator NEVER freezes permanently.
+4. **Complete Vietnamese Error Mapping:**
+   - Map `not-allowed` / `service-not-allowed`, `no-speech`, `audio-capture`, `network`, and `aborted` to helpful, concise Vietnamese messages (and NEVER spam popups on `aborted` or `no-speech`).
+5. **Smart Answer Normalization Engine:**
+   - Before grading spoken answers against expected answers, normalize: lowercase, trim, collapse whitespace, strip trailing punctuation (`.,!?;:`), normalize Vietnamese Unicode NFC (`str.normalize('NFC')`), and optionally normalize simple spoken numbers (`"một"` <-> `"1"`, `"two"` <-> `"2"`) where applicable.
+
+### 4.4 Phase 4 Exit Gate
+Trace the full Mic FSM + TTS + STT flows line by line: confirm clicking `X` kills popup permanently for the session until explicitly re-triggered, zero `InvalidStateError`, zero overlapping TTS voices, and clean chunking for long Vietnamese text.
+
+---
+
+# PHASE 5: EXHAUSTIVE PER-SUBJECT QA & CONTENT INTEGRITY AUDIT
+
+Systematically inspect and test **EVERY SINGLE SUBJECT** in the codebase one by one (do NOT skip or assume parity):
+1. **Toán học (Math):**
+   - Knowledge Map theme (`math-bg`), chapter ordering, node unlock chain.
+   - Verify all formulas, exponents, fractions, roots, inequalities, and KaTeX/MathJax/Unicode symbols render crisply with zero raw `$...$` or LaTeX artifacts and zero horizontal overflow on `360px` mobile.
+2. **Ngữ Văn (Literature):**
+   - Knowledge Map theme (`literature-bg`), reading passages, poetry formatting (preserving line breaks/stanzas), quotes, comfortable line-height (`1.65–1.75`), zero UTF-8/diacritic glitches, and smooth long-passage TTS chunking.
+3. **Tiếng Anh (English):**
+   - Knowledge Map theme (`english-bg`), vocabulary cards, IPA phonetic symbols (proper font fallback so `/θ/`, `/ð/`, `/ʃ/` render cleanly), English TTS (`en-US`) pronunciation triggers, and English STT speaking exercises.
+4. **Khoa học Tự nhiên (KHTN — Lý, Hóa, Sinh):**
+   - Knowledge Map theme (`science-bg`), chemical formulas (`H₂O`, `H₂SO₄`, reaction arrows `→`), physics units/superscripts (`m/s²`, `Ω`), biology diagrams/images without distortion or 404s.
+5. **Lịch sử & Địa lí (History & Geography):**
+   - Knowledge Map theme (`history-geo-bg`), historical timelines, dates, map/chart containers, clean mobile wrapping without squished tables.
+6. **Tin học (Informatics):**
+   - Knowledge Map theme (`informatics-bg`), code snippets/blocks (monospace font, clean contrast, `overflow-x: auto` on mobile so long code lines never break page width).
+7. **Universal Quiz / Practice / "Đề tổng hợp" Engine Audit:**
+   - Verify question shuffling, answer validation, score percentage math (guard against `0 / 0 -> NaN`), timer behavior (if any), explanation display, retry state reset (old selections cleared completely), and unlocking the next lesson node upon passing.
+   - Verify the `"Đề tổng hợp"` flow specifically (random mixed-subject exam generation, non-empty pool, clean summary screen, `"Quay lại Tổng Quan"` navigation).
+
+---
+
+# PHASE 6: PROGRESS PERSISTENCE, XP/STREAK, OFFLINE & MULTI-ACCOUNT SYNC AUDIT
+
+Perform a forensic audit of ALL state persistence and account synchronization paths:
+1. **F5 / Hard-Reload Integrity:**
+   - Completing a lesson, earning XP, or unlocking a node MUST flush immediately to storage (never rely only on debounced writes or `beforeunload`).
+   - Hard-refreshing (`F5`) mid-lesson, on the results screen, or on a Knowledge Map MUST preserve unlocked nodes, scores, XP, and Streak with zero rollback.
+2. **Schema Versioning & Corruption Immunity:**
+   - Centralize storage reads/writes in a safe utility (`safeStorage.ts/js`) wrapping EVERY `JSON.parse(localStorage.getItem(...))` in `try/catch` + structural schema validation + default fallback. Corrupted, truncated, or outdated JSON must auto-heal gracefully — NEVER white-screen the app.
+3. **Multi-Account & Auth Sync (if Auth/Firebase/Supabase/API is present):**
+   - **Guest -> Login Non-Destructive Merge:** Merge local guest progress with remote account data deterministically (set-union of completed lessons, `Math.max` for best scores, reconciled XP/Streak) — NEVER silently overwrite local progress with an empty cloud doc.
+   - **Logout / Account Switch Strict Isolation:** Logging out MUST completely purge in-memory React/store state and active user cache so Account B NEVER sees Account A's progress, avatar, or XP.
+   - **Offline & Flaky Network Resilience:** If a cloud sync fails (offline / timeout / 5xx), retain changes safely in `localStorage` with a `pendingSync` queue and retry cleanly on `window.addEventListener('online', ...)` or next action — NEVER throw unhandled promise rejections or drop completed lessons.
+4. **Gamification Integrity Guards:**
+   - **Idempotent XP Awarding:** Prevent duplicate XP farming via rapid double-clicks on `"Hoàn thành"` / `"Nhận thưởng"` or refreshing the completion screen (track completion/claim idempotency key per session/lesson).
+   - **Timezone & Midnight-Safe Streak Calculation:** Compare calendar days strictly using local `YYYY-MM-DD` date strings (NOT raw `86400000ms` epoch subtraction, which breaks across midnight/DST). Same day = keep streak; yesterday = increment streak; `>= 2` days gap = reset streak to `1`.
+
+---
+
+# PHASE 7: MEMORY LEAK, ACCESSIBILITY (A11Y) & RUNTIME HYGIENE AUDIT
+
+1. **Memory Leak Elimination:** Audit every `useEffect` across the entire codebase to ensure EVERY `addEventListener`, `setInterval`, `setTimeout`, `requestAnimationFrame`, `ResizeObserver`, `IntersectionObserver`, `AbortController`, `speechSynthesis`, and `SpeechRecognition` instance has a proper cleanup function.
+2. **Keyboard & Focus Accessibility:**
+   - Every modal/popup (including the Mic Permission Popup) closes cleanly on `Escape`.
+   - Every interactive button/node/tab supports keyboard navigation (`Tab` / `Enter` / `Space`) with crisp `:focus-visible` styling.
+3. **Security & Rendering Hygiene:**
+   - Audit any `dangerouslySetInnerHTML` usage for safe sanitization.
+   - Eliminate all React key warnings (`unique "key" prop`), controlled/uncontrolled input warnings, and missing `alt` attributes.
+
+---
+
+# PHASE 8: 5 MANDATORY VERIFICATION GATES & FINAL VIETNAMESE ENGINEERING REPORT
+
+You MUST execute and pass ALL 5 Gates before finishing (re-entering the self-healing loop on any failure):
+- **GATE 1 — Static & Type Safety:** Run TypeScript check (`npx tsc --noEmit` if TS) and linter (`npm run lint` if configured). Fix **100%** of errors and warnings introduced or discovered.
+- **GATE 2 — Production Build Integrity:** Run `npm run build` and verify clean bundle output with zero build errors or broken asset imports.
+- **GATE 3 — Runtime & Console Zero-Error Verification:** Boot the app (or run automated browser/Playwright/unit tests if available in the environment) to verify zero console errors, zero unhandled promise rejections, and zero asset 404s.
+- **GATE 4 — Multi-Viewport Layout & Anti-Wrap Verification:** Verify across `360px`, `375px`, `768px`, `1280px`, `1366px`, and `1920px` that zero buttons wrap onto 2 lines, zero Vietnamese headers truncate awkwardly, `"Bài của tôi"` & `"Thư viện"` are gone, and all Knowledge Maps stay crisp.
+- **GATE 5 — Self-Audit Git Diff Review:** Inspect your own diff (`git status` / `git diff --stat`) to verify no unintended file deletions, debug `console.log` leftovers, or regressions remain.
+
+### FINAL HANDOFF REPORT FORMAT (MANDATORY — WRITE IN VIETNAMESE)
+Only after all 5 Gates PASS, output a clear, well-structured Vietnamese report containing:
+1. **Tóm tắt kiến trúc thay đổi theo từng Phase (Phase 0 -> Phase 7):** Liệt kê chính xác từng file đã tạo mới/chỉnh sửa và mục đích thay đổi.
+2. **Báo cáo Root Cause & Cách Fix triệt để các lỗi trọng yếu:**
+   - Lỗi nút bấm xuống 2 dòng (đặc biệt nút `"Luyện đề ngẫu nhiên..."` và các nút khác trên toàn app).
+   - Lỗi bấm `X` popup `"Cấp quyền micro..."` không tắt được / spam hiện lại liên tục (mô tả rõ State Machine đã cài).
+   - Các lỗi ẩn khác phát hiện trong quá trình audit.
+3. **Bảng tổng hợp 15 Hiệu ứng Motion & Micro-interactions đã áp dụng:** (*STT | Tên hiệu ứng | File áp dụng | Timing & Easing | Thuộc tính GPU | Xác nhận 60fps & Reduced-Motion*).
+4. **Ma trận Kiểm thử từng môn học (Per-Subject QA Matrix):** (*Môn | Nền Bản đồ & Scrim | Công thức/Nội dung/IPA/Code | Bài tập & Mở khóa | Trạng thái PASS/FIXED*).
+5. **Ma trận Kiểm thử Lưu tiến độ, XP/Streak & Đồng bộ tài khoản:** (*F5 Reload | Phục hồi JSON lỗi | Guest -> Login Merge | Tách biệt chuyển tài khoản | Offline Retry | Chống cộng XP trùng | Tính Streak qua nửa đêm*).
+6. **Ma trận Kiểm thử Giọng nói (TTS/STT) & Quyền Micro:** (*Tắt `X` không spam | Mở lại đúng khi bấm tính năng nói | Đúng giọng Việt/Anh | Load voice lần đầu | Không chồng tiếng | Đọc đoạn dài >15s | Chống treo micro & InvalidStateError*).
+7. **Kết quả 5 Verification Gates** (ghi rõ lệnh đã chạy và kết quả `PASS` / bước nào cần người dùng kiểm tra trực tiếp trên micro thật).

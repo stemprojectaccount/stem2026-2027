@@ -464,7 +464,7 @@ export default function Profile({
       )}
 
       {/* Hồ sơ | Thành tích: achievements only show when their tab is picked */}
-      <div ref={viewTabsRef} role="tablist" aria-label="Hồ sơ" className="ss-ind-box flex w-full sm:w-fit gap-2 rounded-2xl border border-[#b2ebe2] bg-[#f0fdfa] p-1.5 [html.ss-dark_&]:border-[#1d3f3b] [html.ss-dark_&]:bg-[#0f2724]">
+      <div ref={viewTabsRef} role="tablist" aria-label="Hồ sơ" className="ss-ind-box flex w-full sm:w-fit gap-2 rounded-2xl border border-[#b2ebe2] bg-[#f0fdfa] p-1.5">
         {([["profile", "Hồ sơ"], ["achievements", `Thành tích (${unlockedAchievementTitles.length}/${achievementTotal})`]] as const).map(([id, label]) => (
           <button
             key={id}
@@ -473,7 +473,7 @@ export default function Profile({
             aria-selected={profileView === id}
             data-toggle-badge
             onClick={() => setProfileView(id)}
-            className={`min-h-[44px] flex-1 sm:flex-none rounded-xl px-3 sm:px-6 text-sm font-black transition ${profileView === id ? "bg-[#0f766e] text-white shadow" : "text-[#0f766e] hover:bg-white [html.ss-dark_&]:text-[#5eead4] [html.ss-dark_&]:hover:bg-[#12302c]"}`}
+            className={`min-h-[44px] flex-1 sm:flex-none rounded-xl px-3 sm:px-6 text-sm font-black transition ${profileView === id ? "bg-[#0f766e] text-white shadow" : "text-[#0f766e] hover:bg-white"}`}
           >
             {label}
           </button>
