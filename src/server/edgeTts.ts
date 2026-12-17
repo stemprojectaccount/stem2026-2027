@@ -96,7 +96,7 @@ export function splitByLanguage(text: string): { lang: "vi" | "en"; text: string
     if (words[i].lang === "vi") { i++; continue; }
     let j = i;
     // stay in one run while the next word is not Vietnamese-only and no sentence ends in between
-    while (j + 1 < words.length && words[j + 1].lang !== "vi" && !/[.!?…\n]/.test(text.slice(words[j].end, words[j + 1].start))) j++;
+    while (j + 1 < words.length && words[j + 1].lang !== "vi" && !/[.!?…:;“”"\n]/.test(text.slice(words[j].end, words[j + 1].start))) j++;
     if (words.slice(i, j + 1).some((w) => w.lang === "en")) runs.push({ lang: "en", start: words[i].start, end: words[j].end });
     i = j + 1;
   }

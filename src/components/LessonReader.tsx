@@ -2,8 +2,9 @@ import React, { useState, useEffect, useMemo, useRef } from "react";
 import { isQuickLookupSelection } from "../features/dictionary/quickLookupPrefs";
 import { createPortal } from "react-dom";
 import ReactMarkdown from "react-markdown";
+import { lessonSpeechChunks } from "../lib/lessonSpeech";
 import LessonQRCode from "./LessonQRCode";
-import { mathRemarkPlugins, mathRehypePlugins, normalizeMathInText } from "../lib/mathFormatter";
+import { richMathRemarkPlugins, mathRehypePlugins, normalizeMathInText } from "../lib/mathFormatter";
 import { ArrowLeft, BookOpen, CheckCircle, Sparkles, PenTool, Printer, X, ChevronLeft, ChevronRight, Sliders, Clock, FileDown, Download, CheckCircle2, Loader2, FileText, Check, Copy, Play, Pause, Volume2, VolumeX, RotateCcw, Moon, Sun, Share2, QrCode, Ellipsis } from "lucide-react";
 import { Lesson } from "../types";
 import { jsPDF } from "jspdf";
@@ -211,47 +212,10 @@ export default function LessonReader({
     }
   };
 
-  // Parse Markdown lesson content into clean, natural-sounding speech chunks
+  const isEnglishLesson = lesson.subjectId === "english" || /tiếng anh|english/i.test(lesson.bookName || "") || /^anh-/.test(lesson.id);
   const speechChunks = useMemo(() => {
-    const rawTitle = (lesson.title || "").trim();
-    const rawContent = (lesson.content || "")
-      .replace(/```[\s\S]*?```/g, " ")
-      .replace(/`([^`]+)`/g, "$1")
-      .replace(/!\[[^\]]*\]\([^)]*\)/g, " ")
-      .replace(/\[([^\]]+)\]\([^)]*\)/g, "$1")
-      .replace(/\$\$([\s\S]*?)\$\$/g, "$1")
-      .replace(/\$([^$\n]+)\$/g, "$1")
-      .replace(/^#{1,6}\s+/gm, "")
-      .replace(/[*_~>-]+/g, " ")
-      .replace(/\|/g, ", ");
-
-    const combined = rawTitle ? `${rawTitle}. ${rawContent}` : rawContent;
-    const paragraphs = combined
-      .split(/\n+/)
-      .map((line) => line.replace(/\s+/g, " ").trim())
-      .filter((line) => line.length > 0);
-
-    const chunks: string[] = [];
-    for (const para of paragraphs) {
-      if (para.length <= 200) {
-        chunks.push(para);
-      } else {
-        const sentences = para.match(/[^.!?]+[.!?]+|[^.!?]+$/g) || [para];
-        let buffer = "";
-        for (const sentence of sentences) {
-          const trimmed = sentence.trim();
-          if (!trimmed) continue;
-          if ((buffer + " " + trimmed).trim().length <= 200) {
-            buffer = (buffer + " " + trimmed).trim();
-          } else {
-            if (buffer) chunks.push(buffer);
-            buffer = trimmed;
-          }
-        }
-        if (buffer) chunks.push(buffer);
-      }
-    }
-    return chunks.length > 0 ? chunks : [rawTitle || "Nội dung bài học trống."];
+    const chunks = lessonSpeechChunks(lesson.title || "", lesson.content || "");
+    return chunks.length ? chunks : ["Nội dung bài học trống."];
   }, [lesson.title, lesson.content]);
 
   // Tokenize current speech chunk into words with character offsets for real-time highlighting
@@ -305,7 +269,7 @@ export default function LessonReader({
 
         const currentURI = selectedVoiceURIRef.current;
         const matchedExisting = currentURI
-          ? sortedVoices.find((v) => v.voiceURI === currentURI)
+          ? sortedVoices.find((v) => v.voiceURI === currentURI && v.lang.toLowerCase().startsWith("vi"))
           : null;
 
         if (matchedExisting) {
@@ -314,8 +278,6 @@ export default function LessonReader({
           const defaultVoice =
             sortedVoices.find((v) => v.lang.toLowerCase() === "vi-vn" && v.localService) ||
             sortedVoices.find((v) => v.lang.toLowerCase().startsWith("vi")) ||
-            sortedVoices.find((v) => v.default) ||
-            sortedVoices[0] ||
             null;
           preferredVoiceRef.current = defaultVoice;
           if (!isAiVoice(currentURI)) {
@@ -365,7 +327,7 @@ export default function LessonReader({
   };
 
   const ttsUrl = (text: string) =>
-    apiUrl(`/api/podcast-tts?speaker=${selectedVoiceURIRef.current === "ai:Minh" ? "Minh" : "Lan"}&slow=0&text=${encodeURIComponent(text)}`);
+    apiUrl(`/api/podcast-tts?speaker=${selectedVoiceURIRef.current === "ai:Minh" ? "Minh" : "Lan"}&slow=0&mixed=${isEnglishLesson ? "1" : "0"}&text=${encodeURIComponent(text)}`);
 
   // Plays one chunk with the server's AI voice; if it cannot load, this chunk falls back to the device voice
   const speakChunkWithAi = (index: number, chunkText: string, rate: number, volume: number) => {
@@ -447,10 +409,18 @@ export default function LessonReader({
       const chunkText = speechChunks[index];
       const effectiveRate = rateOverride ?? speechRateRef.current;
       const effectiveVolume = Math.max(0, Math.min(1, volumeOverride ?? speechVolumeRef.current));
-      const effectiveVoice = voiceOverride !== undefined ? voiceOverride : preferredVoiceRef.current;
+      const requestedVoice = voiceOverride !== undefined ? voiceOverride : preferredVoiceRef.current;
+      const effectiveVoice = requestedVoice?.lang.toLowerCase().startsWith("vi") ? requestedVoice : window.speechSynthesis.getVoices().find(v => v.lang.toLowerCase().startsWith("vi")) || null;
 
       if (voiceOverride === undefined && isAiVoice(selectedVoiceURIRef.current)) {
         speakChunkWithAi(index, chunkText, effectiveRate, effectiveVolume);
+        return;
+      }
+
+      if (!effectiveVoice) {
+        speechStatusRef.current = "paused";
+        setSpeechStatus("paused");
+        setSpeechError("Không tìm thấy giọng đọc tiếng Việt trên thiết bị. Hãy thử lại giọng Lan hoặc Minh.");
         return;
       }
 
@@ -1303,7 +1273,7 @@ export default function LessonReader({
         return (
           <span
             key={idx}
-            className="opacity-35 transition-opacity duration-150"
+            className="opacity-100 transition-opacity duration-150"
           >
             {part}
           </span>
@@ -1821,8 +1791,8 @@ export default function LessonReader({
                     Giọng đọc
                     <select value={selectedVoiceURI} onChange={(event) => handleSelectVoice(event.target.value)} className={readerSelect}>
                       {AI_VOICES.map(({ id, label }) => <option key={id} value={id}>{label}</option>)}
-                      {availableVoices.length === 0 && <option value="">Giọng mặc định (vi-VN)</option>}
-                      {availableVoices.map((voice) => (
+                      {!availableVoices.some(voice => voice.lang.toLowerCase().startsWith("vi")) && <option value="">Giọng mặc định (vi-VN)</option>}
+                      {availableVoices.filter(voice => voice.lang.toLowerCase().startsWith("vi")).map((voice) => (
                         <option key={voice.voiceURI} value={voice.voiceURI}>{voice.name} ({voice.lang})</option>
                       ))}
                     </select>
@@ -1902,13 +1872,13 @@ export default function LessonReader({
               </button>
             </div>
           </details>
-        </div>
-        <div className="px-1 [&>section]:mb-0 [&>section>div:first-child>button]:min-h-11 [&>section>div:first-child>button]:border-transparent [&>section>div:first-child>button]:bg-transparent">
-          <EasyReadPanel key={lesson.id} lesson={lesson} dark={false} />
+          <div className="contents [&>section]:contents [&>section>div:first-child]:contents [&>section>div:first-child>button]:min-h-11 [&>section>div:first-child>button]:border-transparent [&>section>div:not(:first-child)]:basis-full [&>section>p]:basis-full">
+            <EasyReadPanel key={lesson.id} lesson={lesson} dark={isDarkReader} />
+          </div>
         </div>
         {speechError && <p role="alert" className="px-2 py-1 text-sm text-rose-700">{speechError}</p>}
         {speechStatus !== "idle" && (
-          <div className="mt-1 space-y-1 border-t border-slate-200">
+          <div className="mt-1 space-y-1 border-t border-slate-200 pt-1">
             <div className="flex flex-wrap items-center gap-1">
               <button type="button" onClick={() => handleStepSpeechChunk(-1)} disabled={currentChunkIdx === 0} aria-label="Nghe câu trước" className={readerAction}>
                 <ChevronLeft aria-hidden="true" className="size-4" />
@@ -2422,7 +2392,7 @@ export default function LessonReader({
             className={"prose-custom"}
           >
             <ReactMarkdown
-              remarkPlugins={mathRemarkPlugins}
+              remarkPlugins={richMathRemarkPlugins}
               rehypePlugins={mathRehypePlugins}
               components={{
                 h1: ({node, children, ...props}) => {
@@ -2435,7 +2405,7 @@ export default function LessonReader({
                         isActive
                           ? `opacity-100 ${isDarkReader ? "bg-teal-950/85 ring-2 ring-teal-400" : "bg-slate-50 ring-2 ring-teal-400/80"} rounded-xl px-3 py-1.5 -mx-3 transition-all duration-200`
                           : speechStatus !== "idle"
-                          ? "opacity-35 hover:opacity-80 transition-opacity duration-200"
+                          ? "opacity-100 transition-opacity duration-200"
                           : ""
                       }`}
                       {...props}
@@ -2459,7 +2429,7 @@ export default function LessonReader({
                         isActive
                           ? `opacity-100 ${isDarkReader ? "bg-teal-950/85 ring-2 ring-teal-400" : "bg-slate-50 ring-2 ring-teal-400/80"} rounded-xl px-3 py-1.5 -mx-3 transition-all duration-200`
                           : speechStatus !== "idle"
-                          ? "opacity-35 hover:opacity-80 transition-opacity duration-200"
+                          ? "opacity-100 transition-opacity duration-200"
                           : ""
                       }`}
                       {...props}
@@ -2507,7 +2477,7 @@ export default function LessonReader({
                         isActive
                           ? `opacity-100 ${isDarkReader ? "bg-teal-950/85 ring-2 ring-teal-400" : "bg-slate-50 ring-2 ring-teal-400/80"} rounded-xl px-3 py-1.5 -mx-3 transition-all duration-200`
                           : speechStatus !== "idle"
-                          ? "opacity-35 hover:opacity-80 transition-opacity duration-200"
+                          ? "opacity-100 transition-opacity duration-200"
                           : ""
                       }`}
                       {...props}
@@ -2553,7 +2523,7 @@ export default function LessonReader({
                         isActive
                           ? `opacity-100 ${isDarkReader ? "bg-teal-950/85 ring-2 ring-teal-400" : "bg-slate-50 ring-2 ring-teal-400/80"} rounded-xl px-3 py-1.5 -mx-3 transition-all duration-200`
                           : speechStatus !== "idle"
-                          ? "opacity-35 hover:opacity-80 transition-opacity duration-200"
+                          ? "opacity-100 transition-opacity duration-200"
                           : ""
                       }`}
                       {...props}
@@ -2630,7 +2600,7 @@ export default function LessonReader({
                         isActive
                           ? "opacity-100 ring-2 ring-teal-400 transition-all duration-200"
                           : speechStatus !== "idle"
-                          ? "opacity-35 hover:opacity-80 transition-opacity duration-200"
+                          ? "opacity-100 transition-opacity duration-200"
                           : ""
                       }`}
                       {...props}
@@ -2680,7 +2650,7 @@ export default function LessonReader({
                         isActive
                           ? `opacity-100 ${isDarkReader ? "bg-teal-950/85 ring-1 ring-teal-400" : "bg-slate-50 ring-1 ring-teal-400/80"} rounded-xl px-2.5 py-1 -mx-2 transition-all duration-200`
                           : speechStatus !== "idle"
-                          ? "opacity-35 hover:opacity-80 transition-opacity duration-200"
+                          ? "opacity-100 transition-opacity duration-200"
                           : ""
                       }`}
                       {...props}
@@ -2716,7 +2686,7 @@ export default function LessonReader({
                 },
                 table: ({node, ...props}) => (
                   <div className={`overflow-x-auto my-6 border rounded-2xl shadow-2xs ${isDarkReader ? "border-slate-700" : "border-slate-200"}`}>
-                    <table className={`w-full text-left border-collapse text-sm ${isDarkReader ? "text-slate-200" : "text-slate-700"}`} {...props} />
+                    <table className={`w-full text-left border-collapse text-base ${isDarkReader ? "text-slate-200" : "text-slate-700"}`} {...props} />
                   </div>
                 ),
                 thead: ({node, ...props}) => (
@@ -3017,7 +2987,7 @@ export default function LessonReader({
           {/* Main Markdown Content formatted for print */}
           <div className="prose max-w-none text-slate-800 text-[13px] leading-relaxed space-y-4">
             <ReactMarkdown
-              remarkPlugins={mathRemarkPlugins}
+              remarkPlugins={richMathRemarkPlugins}
               rehypePlugins={mathRehypePlugins}
               components={{
                 h1: ({node, ...props}) => <h2 className="text-xl font-black text-slate-950 mt-6 mb-3 border-b pb-1 avoid-break-inside" {...props} />,

@@ -47,6 +47,7 @@ const Card = ({ children }: { children: ReactNode }) => (
 
 export interface SettingsPanelProps {
   panelRef: React.RefObject<HTMLDivElement | null>;
+  initialSection?: Section;
   supportMode: boolean;
   user: User | null;
   onClose: () => void;
@@ -75,7 +76,7 @@ export default function SettingsPanel(p: SettingsPanelProps) {
     { id: "privacy", label: "Quyền riêng tư", icon: ShieldCheck },
   ];
   // phones start on the list; wide screens show the first section right away
-  const [open, setOpen] = useState<Section | null>(() => (window.innerWidth >= 768 ? "support" : null));
+  const [open, setOpen] = useState<Section | null>(() => p.initialSection ?? (window.innerWidth >= 768 ? "support" : null));
   const current = sections.find((s) => s.id === open);
   const name = p.user?.displayName?.split(" ").pop() || "bạn";
 

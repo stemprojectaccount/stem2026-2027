@@ -1,8 +1,10 @@
 import remarkMath from "remark-math";
+import remarkGfm from "remark-gfm";
 import rehypeKatex from "rehype-katex";
 import "../lib/katexVi"; // Vietnamese letters inside formulas
 
 export const mathRemarkPlugins = [remarkMath];
+export const richMathRemarkPlugins = [remarkMath, remarkGfm];
 export const mathRehypePlugins = [rehypeKatex];
 
 /**

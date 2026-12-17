@@ -736,6 +736,10 @@ export default function App() {
   const [isNotificationOpen, setIsNotificationOpen] = useState<boolean>(false);
   const notificationTimerRef = React.useRef<NodeJS.Timeout | null>(null);
   const [isSettingsModalOpen, setIsSettingsModalOpen] = useState<boolean>(false);
+  const [openSupportSection, setOpenSupportSection] = useState(false);
+  useEffect(() => {
+    if (!isSettingsModalOpen) setOpenSupportSection(false);
+  }, [isSettingsModalOpen]);
   const settingsModalRef = useRef<HTMLDivElement>(null);
   useModalFocus(isSettingsModalOpen, settingsModalRef);
   const [isVoiceCommandOpen, setIsVoiceCommandOpen] = useState<boolean>(false);
@@ -1827,6 +1831,11 @@ export default function App() {
 
   // Trạng thái đóng/mở danh sách Menu hệ thống mở rộng (chứa Flashcard, Đấu trường, Đổi quà & các tính năng khác)
   const [isSystemMenuOpen, setIsSystemMenuOpen] = useState<boolean>(false);
+  const [menuInitialGroup, setMenuInitialGroup] = useState<string | null>(null);
+  const openNavigationMenu = (group: string | null = null) => {
+    setMenuInitialGroup(group);
+    setIsSystemMenuOpen(true);
+  };
   const [isTopHeaderHidden, setIsTopHeaderHidden] = useState<boolean>(() => {
     try {
       return localStorage.getItem("smart_study_top_header_hidden_v1") === "true";
@@ -1834,6 +1843,10 @@ export default function App() {
       return false;
     }
   });
+  const restoreHeader = () => {
+    setIsTopHeaderHidden(false);
+    try { localStorage.setItem("smart_study_top_header_hidden_v1", "false"); } catch {}
+  };
   const [isVibrantBlurMode, setIsVibrantBlurMode] = useState<boolean>(() => {
     try {
       return localStorage.getItem("smart_study_vibrant_blur_mode_v1") === "true"; // white top bar by default (Mẫu 04); teal bar only when chosen
@@ -1877,7 +1890,7 @@ export default function App() {
       return next;
     });
   };
-  const [isCompactToolsOpen, setIsCompactToolsOpen] = useState<boolean>(false);
+
 
   // Danh sách 5 mục truy cập gần nhất (History dropdown trên #app_root header)
   interface RecentAccessedItem {
@@ -1908,7 +1921,7 @@ export default function App() {
     profile: { title: "Hồ sơ cá nhân", subtitle: "Tài khoản, linh thú và cấp độ" },
     "download-app": { title: "Tải app về máy", subtitle: "Android, iPhone và Windows" },
     geomath: { title: "Vẽ hình nháp", subtitle: "Bảng vẽ hình học để nháp bài Toán" },
-    tools: { title: "Hộp công cụ", subtitle: "Công cụ nhỏ hỗ trợ học tập hằng ngày" },
+    tools: { title: "Tiện ích", subtitle: "Công cụ nhỏ hỗ trợ học tập hằng ngày" },
     "study-lock": { title: "Khóa học tập", subtitle: "Giới hạn theo thiết bị" },
     dictionary: { title: "Tra từ và Dịch", subtitle: "Từ điển Anh–Việt, phát âm, dịch câu" }
   };
@@ -2764,38 +2777,7 @@ export default function App() {
     } catch {}
   }, [asciiMenuSortBy]);
 
-  // Tự động khôi phục Mood, Multi-select Tags & Sort đã lưu trong localStorage khi mở lại menu .spotlight-vertical-menu
-  useEffect(() => {
-    if (!isCompactToolsOpen) return;
-    try {
-      const savedMood = localStorage.getItem("smart_study_ascii_menu_mood_v1");
-      if (savedMood !== null && savedMood !== asciiMenuMoodInput) {
-        setAsciiMenuMoodInput(savedMood);
-      }
-      const savedTagsRaw = localStorage.getItem("smart_study_ascii_menu_mood_tags_v1");
-      if (savedTagsRaw) {
-        const parsed = JSON.parse(savedTagsRaw);
-        if (Array.isArray(parsed)) {
-          setAsciiMenuMoodTags(
-            parsed.filter((t): t is AsciiMoodTag =>
-              ALL_ASCII_MOOD_TAGS.includes(t as AsciiMoodTag)
-            )
-          );
-        }
-      }
-      const savedSort = localStorage.getItem("smart_study_ascii_menu_sort_v1");
-      if (
-        (savedSort === "mood-priority" ||
-          savedSort === "alphabetical" ||
-          savedSort === "newest" ||
-          savedSort === "popularity" ||
-          savedSort === "mood") &&
-        savedSort !== asciiMenuSortBy
-      ) {
-        setAsciiMenuSortBy(savedSort);
-      }
-    } catch {}
-  }, [isCompactToolsOpen]);
+
 
   const handleToggleAsciiMenuMoodTag = (tag: AsciiMoodTag) => {
     setAsciiMenuMoodTags((prev) =>
@@ -3233,7 +3215,7 @@ export default function App() {
 
   // Khóa cuộn nền & hỗ trợ nút Back Android khi mở popup/sheet trên màn hình hẹp (R4)
   const isAnyAppOverlayOpen =
-    isCompactToolsOpen ||
+
     isHistoryDropdownOpen ||
     isQuickNoteOpen ||
     isHelpModalOpen ||
@@ -3254,7 +3236,7 @@ export default function App() {
     }
 
     const handlePopState = () => {
-      setIsCompactToolsOpen(false);
+
       setIsHistoryDropdownOpen(false);
       setIsQuickNoteOpen(false);
       setIsHelpModalOpen(false);
@@ -3304,6 +3286,24 @@ export default function App() {
   };
 
   // Phím tắt toàn cục trên Máy tính (Global Keyboard Shortcuts: Alt+1 Dashboard, Alt+2 Review, Alt+3 Quiz, Alt+4..8 & công cụ nhanh)
+  const lastSignedInUid = useRef<string | null>(null);
+  useEffect(() => {
+    if (authLoading) return;
+    const uid = user?.uid ?? null;
+    if (uid && lastSignedInUid.current !== uid) {
+      setActiveTab("dashboard");
+      setSelectedLesson(null);
+      setQuizSession(null);
+      setIsAuthModalOpen(false);
+      setIsGuestSession(false);
+      setIsSystemMenuOpen(false);
+      try {
+        localStorage.setItem("eduquest_active_tab", "dashboard");
+        sessionStorage.removeItem("smartstudy_guest_mode");
+      } catch {}
+    }
+    lastSignedInUid.current = uid;
+  }, [user?.uid, authLoading]);
   // Tự động cập nhật trạng thái Focus Ring trên nút điều hướng tương ứng ở #app_root header
   useEffect(() => {
     const focusHeaderButtonWithHighlight = (buttonId: string, isTab = false) => {
@@ -3449,13 +3449,10 @@ export default function App() {
   // Các nút tính năng chính trên thanh điều hướng cố định cạnh dưới ở <= 768px (R1: Trang chủ, Bài học, Luyện tập, Trò chơi, Thêm)
   const mobileBottomNavItems = [
     { id: "dashboard", label: "Trang chủ", purpose: "Tổng quan tiến độ và nhiệm vụ hôm nay", icon: Home },
-    { id: "review", label: "Bài học", purpose: "Tìm và đọc bài trong thư viện", icon: BookOpen },
-    { id: "quiz", label: "Luyện đề", purpose: "Luyện đề trắc nghiệm và củng cố kiến thức", icon: ClipboardList },
+    { id: "study-menu", label: "Học và ôn tập", purpose: "Mở danh mục Học bài và Ôn tập", icon: BookOpen },
     supportMode
       ? { id: "flashcards", label: "Flashcard", purpose: "Ôn bài bằng thẻ ghi nhớ", icon: Layers }
       : { id: "games", label: "Trò chơi", purpose: "Kho trò chơi học tập và phản xạ", icon: Gamepad2 },
-    { id: "dictionary", label: "Từ điển", purpose: "Tra từ và dịch Anh – Việt", icon: BookA },
-    { id: "tools", label: "Công cụ", purpose: "Máy tính, bảng tuần hoàn, đổi đơn vị", icon: Wrench },
   ];
 
   const activeToolbarTooltipItem = hoveredToolbarItem ?? longPressTooltipItem;
@@ -3500,7 +3497,7 @@ export default function App() {
       >
         <a href="#main_content_scroll" className="ss-skip-link" onClick={(e) => { e.preventDefault(); document.getElementById("main_content_scroll")?.focus(); }}>Bỏ qua, tới nội dung chính</a>
         
-        {faceLocked && <FaceLockScreen onUnlock={unlockFace} onSwitchAccount={handleRealLogOut} fullName={user?.displayName || progress.displayName} />}
+        {faceLocked && <FaceLockScreen onUnlock={() => { unlockFace(); handleNavigateTab("dashboard"); }} onSwitchAccount={handleRealLogOut} fullName={user?.displayName || progress.displayName} />}
         <GuidedTour enabled={(!!user || isGuestSession) &&!faceLocked && !shouldShowAuthPortal && !isParentMode} />
         {/* Full-Screen System Auth Portal (Gateway when opened) */}
         {shouldShowAuthPortal && (
@@ -3548,7 +3545,11 @@ export default function App() {
             onOpenAuthPortal={handleOpenAuthPortal}
             selectedAvatarIdx={selectedAvatarIdx}
             onOpenAIChat={() => setIsAIChatOpen(true)}
-            onOpenSettings={() => setIsSettingsModalOpen(true)}
+            onOpenSettings={() => { restoreHeader(); setIsSettingsModalOpen(true); }}
+            onOpenVoice={() => { restoreHeader(); setIsVoiceCommandOpen(true); }}
+            onOpenHelp={() => { restoreHeader(); setHelpPreviewTab(activeTab); setIsHelpModalOpen(true); }}
+            onOpenSupport={() => { restoreHeader(); setOpenSupportSection(true); setIsSettingsModalOpen(true); }}
+            initialGroup={menuInitialGroup}
             onLogOut={handleCustomLogOut}
             isOpen={isSystemMenuOpen}
             onClose={() => setIsSystemMenuOpen(false)}
@@ -3564,12 +3565,7 @@ export default function App() {
             <div className="header-restore-pill fixed top-3 right-4 z-50 flex items-center gap-1.5 bg-[#134e4a]/95 hover:bg-[#1f3461] text-white backdrop-blur-md px-3.5 py-1.5 rounded-full shadow-md border border-sky-300/30 transition-all duration-200">
               <button
                 type="button"
-                onClick={() => {
-                  setIsTopHeaderHidden(false);
-                  try {
-                    localStorage.setItem("smart_study_top_header_hidden_v1", "false");
-                  } catch {}
-                }}
+                onClick={restoreHeader}
                 className="inline-flex items-center gap-1.5 text-[11px] font-extrabold text-sky-200 hover:text-white cursor-pointer"
                 title="Hiện lại thanh công cụ phía trên"
               >
@@ -3677,426 +3673,33 @@ export default function App() {
                   <Sidebar
                     variant="top"
                     activeTab={activeTab}
-                    setActiveTab={(tab) => {
-                      setIsCompactToolsOpen(false);
-                      handleNavigateTab(tab);
-                    }}
+                    setActiveTab={handleNavigateTab}
                     progress={progress}
                     user={user}
                     onOpenAIChat={() => setIsAIChatOpen(true)}
                     onOpenSettings={() => setIsSettingsModalOpen(true)}
+                    onOpenVoice={() => setIsVoiceCommandOpen(true)}
+                    onOpenHelp={() => { setHelpPreviewTab(activeTab); setIsHelpModalOpen(true); }}
+                    onOpenSupport={() => { setOpenSupportSection(true); setIsSettingsModalOpen(true); }}
                     onLogOut={handleCustomLogOut}
                     lessonsCount={lessons.length || 328}
                     gamesCount={8}
                   />
                 )}
 
-                {/* ================= NÚT "TIỆN ÍCH" (GIỮ LẠI Ở <= 768PX CÙNG VỚI TÀI KHOẢN THEO R2) ================= */}
+                {isMobileOrTablet && (
+                  <div className="flex gap-1 shrink-0">
+                    <button type="button" aria-label="Trợ lý" aria-expanded={isSystemMenuOpen && menuInitialGroup === "tro-ly"} onClick={() => openNavigationMenu("tro-ly")} className="ss-tn min-h-11 !px-1.5 !gap-0.5 flex-col justify-center" title="Trợ lý"><MessageSquare className="w-5 h-5" aria-hidden="true" /><span className="text-[10px] leading-tight">Trợ lý</span></button>
+                    <button type="button" aria-label="Cài đặt" aria-expanded={isSystemMenuOpen && menuInitialGroup === "cai-dat"} onClick={() => openNavigationMenu("cai-dat")} className="ss-tn min-h-11 !px-1.5 !gap-0.5 flex-col justify-center" title="Cài đặt"><Settings className="w-5 h-5" aria-hidden="true" /><span className="text-[10px] leading-tight">Cài đặt</span></button>
+                  </div>
+                )}
                 <div className="relative shrink-0 lg:ml-auto">
-                  <button
-                    type="button"
-                    aria-expanded={isCompactToolsOpen}
-                    aria-haspopup="menu"
-                    aria-label="Tiện ích học tập và trò chơi"
-                    data-primary={
-                      isCompactToolsOpen ||
-                      ["games", "quiz", "pk"].includes(activeTab) ||
-                      isHistoryDropdownOpen ||
-                      isQuickNoteOpen ||
-                      isPomodoroOpen ||
-                      isVoiceCommandOpen ||
-                      isSharePopoverOpen
-                        ? "true"
-                        : undefined
-                    }
-                    data-tour="tools-menu"
-                    onClick={() => {
-                      setIsHistoryDropdownOpen(false);
-                      setIsQuickNoteOpen(false);
-                      setIsSharePopoverOpen(false);
-                      setIsPomodoroOpen(false);
-                      setIsVoiceCommandOpen(false);
-                      setIsCompactToolsOpen((prev) => !prev);
-                    }}
-                    className={`spotlight-nav-btn group relative min-h-[44px] md:min-h-0 h-11 md:h-10 px-3 sm:px-3.5 rounded-xl text-sm md:text-xs font-extrabold inline-flex items-center justify-center gap-1.5 border shrink-0 cursor-pointer ${
-                      isCompactToolsOpen
-                        ? "z-50 bg-[var(--accent-primary,#0f766e)] text-[var(--accent-contrast-text,#ffffff)] border-sky-200 ring-1 ring-white/80 shadow-md"
-                        : ["games", "quiz", "pk"].includes(activeTab) || isHistoryDropdownOpen || isQuickNoteOpen || isPomodoroOpen || isVoiceCommandOpen || isSharePopoverOpen
-                        ? "bg-[var(--accent-primary,#0f766e)] text-[var(--accent-contrast-text,#ffffff)] border-[var(--accent-primary,#0f766e)] shadow-xs"
-                        : isVibrantBlurMode
-                        ? "bg-white/12 text-[var(--text-secondary,#e0f2fe)] border-white/20"
-                        : "bg-[#f0fdfa] text-[var(--text-secondary,#134e4a)] border-[#ccfbf1]"
-                    }`}
-                  >
-                    <LayoutGrid className="w-4 h-4 md:w-3.5 md:h-3.5 shrink-0 lg:hidden" />
-                    <span className="max-[419px]:sr-only md:max-lg:hidden">Tiện ích</span>
-                    <ChevronDown className={`w-3.5 h-3.5 transition-transform duration-200 ${isCompactToolsOpen ? "rotate-180" : ""}`} />
-                    {!isCompactToolsOpen && (
-                      <span
-                        role="tooltip"
-                        className="spotlight-tab-tooltip ss-tip-always pointer-events-none absolute right-0 top-full mt-2.5 w-max max-w-[250px] px-3 py-2 rounded-xl bg-[#134e4a] text-white text-[11px] font-semibold tracking-normal leading-snug shadow-xl border border-sky-300/40 z-50 text-left"
-                      >
-                        <span className="block text-[10px] font-extrabold text-sky-300 uppercase tracking-wider mb-0.5">
-                          Tiện ích · Trò chơi và Công cụ
-                        </span>
-                        <span className="block text-slate-100 font-normal">
-                          Kho Game, Luyện đề, Ghi chú, Tải app, Hiệu ứng và Cài đặt
-                        </span>
-                      </span>
-                    )}
-                  </button>
-
-                  {/* DANH SÁCH TIỆN ÍCH: Bottom Sheet 1 vùng cuộn ở <= 768px (R4), Dropdown ở Desktop */}
-                  {isCompactToolsOpen && (
-                    <>
-                    {/* Phone backdrop: covers the page so a tap outside closes the sheet (R4) */}
-                    <button
-                      type="button"
-                      tabIndex={-1}
-                      aria-label="Đóng danh sách tiện ích"
-                      onClick={() => setIsCompactToolsOpen(false)}
-                      className="fixed inset-0 z-[105] bg-slate-950/60 cursor-default min-[769px]:hidden"
-                    />
-                    <div
-                      role="menu"
-                      aria-label="Danh sách tính năng cơ bản trong Tiện ích"
-                      className="fixed inset-x-0 bottom-0 sm:absolute sm:inset-x-auto sm:bottom-auto sm:left-0 lg:left-auto lg:right-0 sm:top-full sm:mt-2.5 w-full sm:w-80 max-h-[85dvh] sm:max-h-[80dvh] overflow-y-auto rounded-t-3xl sm:rounded-2xl bg-[#134e4a] border-t sm:border border-sky-300/35 shadow-2xl p-3.5 sm:p-2.5 z-[110] flex flex-col gap-2 sm:gap-1.5 animate-fade-in spotlight-vertical-menu"
-                    >
-                      <div className="px-2 py-1.5 border-b border-white/10 flex items-center justify-between">
-                        <span className="text-sm sm:text-[11px] font-black uppercase tracking-wider text-sky-300">
-                          Tiện ích · Trò chơi và Công cụ
-                        </span>
-                        <button
-                          type="button"
-                          onClick={() => setIsCompactToolsOpen(false)}
-                          className="w-11 h-11 sm:w-8 sm:h-8 rounded-xl text-slate-200 hover:text-white bg-white/10 hover:bg-white/20 flex items-center justify-center cursor-pointer shrink-0"
-                          aria-label="Đóng danh sách tiện ích"
-                        >
-                          <X className="w-5 h-5 sm:w-4 sm:h-4" />
-                        </button>
-                      </div>
-
-                      {/* Đi nhanh: 3 khu vực hay dùng (đủ các mục khác ở menu trái / nút "Thêm") – Claude Code 2 */}
-                      <div className="grid grid-cols-3 gap-1.5" role="group" aria-label="Đi nhanh">
-                        {(supportMode
-                          ? [
-                              { id: "review", label: "Bài học", Icon: BookOpen },
-                              { id: "quiz", label: "Luyện đề", Icon: Trophy },
-                              { id: "flashcards", label: "Flashcard", Icon: Layers },
-                            ]
-                          : [
-                              { id: "games", label: "Trò chơi", Icon: Gamepad2 },
-                              { id: "quiz", label: "Luyện đề", Icon: Trophy },
-                              { id: "pk", label: "Đấu trường", Icon: Zap },
-                            ]
-                        ).map(({ id, label, Icon }) => (
-                          <button
-                            key={id}
-                            type="button"
-                            role="menuitem"
-                            aria-current={activeTab === id ? "page" : undefined}
-                            onClick={() => {
-                              setIsCompactToolsOpen(false);
-                              handleHeaderItemMouseLeave();
-                              handleNavigateTab(id);
-                            }}
-                            className={`min-h-[56px] px-2 py-2 rounded-xl border flex flex-col items-center justify-center gap-1 text-xs font-extrabold cursor-pointer transition-colors ${
-                              activeTab === id
-                                ? "bg-[#0f766e] text-white border-sky-300/50"
-                                : "bg-white/8 hover:bg-white/15 text-slate-100 border-white/10"
-                            }`}
-                          >
-                            <Icon className="w-5 h-5 text-sky-200" aria-hidden="true" />
-                            <span>{label}</span>
-                          </button>
-                        ))}
-                      </div>
-
-                      {/* Desktop: Tải app, Hiệu ứng and Cài đặt live here with words instead of icon-only buttons in the bar */}
-                      {!isMobileOrTablet && (
-                        <>
-                        <button
-                          type="button"
-                          role="menuitem"
-                          onClick={() => { setIsCompactToolsOpen(false); handleNavigateTab("download-app"); }}
-                          className="spotlight-menu-row w-full px-3.5 py-2.5 rounded-xl bg-white/8 text-white border border-white/10 flex items-center justify-between gap-3 text-left cursor-pointer transition-all duration-200"
-                        >
-                          <div className="flex items-center gap-3 min-w-0">
-                            <div className="w-8 h-8 rounded-xl bg-[#0f766e]/60 border border-sky-300/30 flex items-center justify-center shrink-0 text-sky-200">
-                              <Download className="w-4 h-4" />
-                            </div>
-                            <div className="min-w-0">
-                              <span className="block text-xs font-extrabold text-white truncate">Tải app về máy</span>
-                              <span className="block text-[10px] text-sky-200/80 truncate">Android, iPhone và Windows</span>
-                            </div>
-                          </div>
-                        </button>
-                        <button
-                          type="button"
-                          role="menuitemcheckbox"
-                          aria-checked={isSpotlightHoverEnabled}
-                          onClick={() => handleToggleSpotlightHover()}
-                          className="spotlight-menu-row w-full px-3.5 py-2.5 rounded-xl bg-white/8 text-white border border-white/10 flex items-center justify-between gap-3 text-left cursor-pointer transition-all duration-200"
-                        >
-                          <div className="flex items-center gap-3 min-w-0">
-                            <div className="w-8 h-8 rounded-xl bg-[#0f766e]/60 border border-sky-300/30 flex items-center justify-center shrink-0 text-sky-200">
-                              <MousePointer2 className="w-4 h-4" />
-                            </div>
-                            <div className="min-w-0">
-                              <span className="block text-xs font-extrabold text-white truncate">Hiệu ứng di chuột</span>
-                              <span className="block text-[10px] text-sky-200/80 truncate">{isSpotlightHoverEnabled ? "Bấm để tắt nếu máy chậm" : "Bấm để bật lại"}</span>
-                            </div>
-                          </div>
-                          <span aria-hidden="true" className={`px-2 py-0.5 rounded-full text-[10px] font-black shrink-0 ${isSpotlightHoverEnabled ? "bg-emerald-400 text-slate-950" : "bg-slate-300 text-slate-800"}`}>
-                            {isSpotlightHoverEnabled ? "Đang bật" : "Đang tắt"}
-                          </span>
-                        </button>
-                        <button
-                          type="button"
-                          role="menuitem"
-                          onClick={() => { setIsCompactToolsOpen(false); setIsSettingsModalOpen(true); }}
-                          className="spotlight-menu-row w-full px-3.5 py-2.5 rounded-xl bg-white/8 text-white border border-white/10 flex items-center justify-between gap-3 text-left cursor-pointer transition-all duration-200"
-                        >
-                          <div className="flex items-center gap-3 min-w-0">
-                            <div className="w-8 h-8 rounded-xl bg-[#0f766e]/60 border border-sky-300/30 flex items-center justify-center shrink-0 text-sky-200">
-                              <Settings className="w-4 h-4" />
-                            </div>
-                            <div className="min-w-0">
-                              <span className="block text-xs font-extrabold text-white truncate">Cài đặt</span>
-                              <span className="block text-[10px] text-sky-200/80 truncate">Giao diện, âm thanh và hiệu ứng</span>
-                            </div>
-                          </div>
-                          <span data-shortcut-badge="true" className="px-2 py-0.5 rounded-full bg-white/15 text-sky-200 text-[10px] font-bold shrink-0">
-                            Alt+S
-                          </span>
-                        </button>
-                        </>
-                      )}
-
-                      {/* 1. Lịch sử truy cập */}
-                      <button
-                        type="button"
-                        role="menuitem"
-                        onClick={() => {
-                          setIsCompactToolsOpen(false);
-                          setIsQuickNoteOpen(false);
-                          setIsSharePopoverOpen(false);
-                          setIsPomodoroOpen(false);
-                          setIsVoiceCommandOpen(false);
-                          setIsHistoryDropdownOpen(true);
-                        }}
-                        className="spotlight-menu-row w-full px-3.5 py-2.5 rounded-xl bg-white/8 text-white border border-white/10 flex items-center justify-between gap-3 text-left cursor-pointer transition-all duration-200"
-                      >
-                        <div className="flex items-center gap-3 min-w-0">
-                          <div className="w-8 h-8 rounded-xl bg-[#0f766e]/60 border border-sky-300/30 flex items-center justify-center shrink-0 text-sky-200">
-                            <Clock className="w-4 h-4" />
-                          </div>
-                          <div className="min-w-0">
-                            <span className="block text-xs font-extrabold text-white truncate">
-                              Lịch sử truy cập
-                            </span>
-                            <span className="block text-[10px] text-sky-200/80 truncate">
-                              Xem nhanh 5 bài học vừa mở
-                            </span>
-                          </div>
-                        </div>
-                        <span className="px-2 py-0.5 rounded-full bg-white/15 text-sky-200 text-[10px] font-mono font-bold shrink-0">
-                          {recentAccessedItems.length}/5
-                        </span>
-                      </button>
-
-                      {/* 2. Ghi chú nhanh (Quick Notes) */}
-                      <button
-                        type="button"
-                        role="menuitem"
-                        onClick={() => {
-                          setIsCompactToolsOpen(false);
-                          setIsHistoryDropdownOpen(false);
-                          setIsSharePopoverOpen(false);
-                          setIsPomodoroOpen(false);
-                          setIsVoiceCommandOpen(false);
-                          setIsQuickNoteOpen(true);
-                        }}
-                        className="spotlight-menu-row w-full px-3.5 py-2.5 rounded-xl bg-white/8 text-white border border-white/10 flex items-center justify-between gap-3 text-left cursor-pointer transition-all duration-200"
-                      >
-                        <div className="flex items-center gap-3 min-w-0">
-                          <div className="w-8 h-8 rounded-xl bg-[#0f766e]/60 border border-sky-300/30 flex items-center justify-center shrink-0 text-sky-200">
-                            <StickyNote className="w-4 h-4" />
-                          </div>
-                          <div className="min-w-0">
-                            <span className="block text-xs font-extrabold text-white truncate">
-                              Sổ tay Ghi chú nhanh
-                            </span>
-                            <span className="block text-[10px] text-sky-200/80 truncate">
-                              Ghi công thức, từ vựng và đọc giọng nói
-                            </span>
-                          </div>
-                        </div>
-                        <span className="px-2 py-0.5 rounded-full bg-white/15 text-sky-200 text-[10px] font-mono font-bold shrink-0">
-                          {quickNotes.length} lưu
-                        </span>
-                      </button>
-
-                      {/* 4. Đồng hồ Pomodoro 25 phút */}
-                      <button
-                        type="button"
-                        role="menuitem"
-                        onClick={() => {
-                          setIsCompactToolsOpen(false);
-                          setIsHistoryDropdownOpen(false);
-                          setIsQuickNoteOpen(false);
-                          setIsSharePopoverOpen(false);
-                          setIsVoiceCommandOpen(false);
-                          setIsPomodoroOpen(true);
-                        }}
-                        className="spotlight-menu-row w-full px-3.5 py-2.5 rounded-xl bg-white/8 text-white border border-white/10 flex items-center justify-between gap-3 text-left cursor-pointer transition-all duration-200"
-                      >
-                        <div className="flex items-center gap-3 min-w-0">
-                          <div className="w-8 h-8 rounded-xl bg-[#0f766e]/60 border border-sky-300/30 flex items-center justify-center shrink-0 text-sky-200">
-                            <Clock className="w-4 h-4" />
-                          </div>
-                          <div className="min-w-0">
-                            <span className="block text-xs font-extrabold text-white truncate">
-                              Đồng hồ Pomodoro 25 phút
-                            </span>
-                            <span className="block text-[10px] text-sky-200/80 truncate">
-                              Học tập trung nhận thưởng +25 XP
-                            </span>
-                          </div>
-                        </div>
-                        <span className="px-2 py-0.5 rounded-full bg-white/15 text-sky-200 text-[10px] font-bold shrink-0">
-                          25:00
-                        </span>
-                      </button>
-
-                      {/* 5. Điều khiển bằng Giọng nói (Voice Command) */}
-                      <button
-                        type="button"
-                        role="menuitem"
-                        onClick={() => {
-                          setIsCompactToolsOpen(false);
-                          setIsHistoryDropdownOpen(false);
-                          setIsQuickNoteOpen(false);
-                          setIsSharePopoverOpen(false);
-                          setIsPomodoroOpen(false);
-                          setIsVoiceCommandOpen(true);
-                        }}
-                        className="spotlight-menu-row w-full px-3.5 py-2.5 rounded-xl bg-white/8 text-white border border-white/10 flex items-center justify-between gap-3 text-left cursor-pointer transition-all duration-200"
-                      >
-                        <div className="flex items-center gap-3 min-w-0">
-                          <div className="w-8 h-8 rounded-xl bg-[#0f766e]/60 border border-sky-300/30 flex items-center justify-center shrink-0 text-sky-200">
-                            <Mic className="w-4 h-4" />
-                          </div>
-                          <div className="min-w-0">
-                            <span className="block text-xs font-extrabold text-white truncate">
-                              Điều khiển Giọng nói (Voice)
-                            </span>
-                            <span className="block text-[10px] text-sky-200/80 truncate">
-                              Mở bài thi, lưu ghi chú bằng giọng nói
-                            </span>
-                          </div>
-                        </div>
-                        <span data-shortcut-badge="true" className="px-2 py-0.5 rounded-full bg-white/15 text-sky-200 text-[10px] font-bold shrink-0">
-                          Alt+V
-                        </span>
-                      </button>
-
-                      {/* 8. Chia sẻ bài học & Mã QR */}
-                      <button
-                        type="button"
-                        role="menuitem"
-                        onClick={() => {
-                          setIsCompactToolsOpen(false);
-                          handleTriggerHeaderShare();
-                        }}
-                        className="spotlight-menu-row w-full px-3.5 py-2.5 rounded-xl bg-white/8 text-white border border-white/10 flex items-center justify-between gap-3 text-left cursor-pointer transition-all duration-200"
-                      >
-                        <div className="flex items-center gap-3 min-w-0">
-                          <div className="w-8 h-8 rounded-xl bg-[#0f766e]/60 border border-sky-300/30 flex items-center justify-center shrink-0 text-sky-200">
-                            <Share2 className="w-4 h-4" />
-                          </div>
-                          <div className="min-w-0">
-                            <span className="block text-xs font-extrabold text-white truncate">
-                              Chia sẻ bài học và Mã QR
-                            </span>
-                            <span className="block text-[10px] text-sky-200/80 truncate">
-                              Sao chép link bài học hoặc tải QR
-                            </span>
-                          </div>
-                        </div>
-                        <span className="px-2 py-0.5 rounded-full bg-white/15 text-sky-200 text-[10px] font-bold shrink-0">
-                          QR
-                        </span>
-                      </button>
-
-                      {/* 11. Ẩn thanh công cụ phía trên */}
-                      <button
-                        type="button"
-                        role="menuitem"
-                        onClick={() => {
-                          setIsCompactToolsOpen(false);
-                          setIsTopHeaderHidden(true);
-                          handleHeaderItemMouseLeave();
-                          try {
-                            localStorage.setItem("smart_study_top_header_hidden_v1", "true");
-                          } catch {}
-                        }}
-                        className="spotlight-menu-row w-full px-3.5 py-2.5 rounded-xl bg-white/8 text-white border border-white/10 flex items-center justify-between gap-3 text-left cursor-pointer transition-all duration-200"
-                      >
-                        <div className="flex items-center gap-3 min-w-0">
-                          <div className="w-8 h-8 rounded-xl bg-[#0f766e]/60 border border-sky-300/30 flex items-center justify-center shrink-0 text-sky-200">
-                            <EyeOff className="w-4 h-4" />
-                          </div>
-                          <div className="min-w-0">
-                            <span className="block text-xs font-extrabold text-white truncate">
-                              Ẩn thanh công cụ trên cùng
-                            </span>
-                            <span className="block text-[10px] text-sky-200/80 truncate">
-                              Mở rộng tối đa màn hình học và chơi game
-                            </span>
-                          </div>
-                        </div>
-                      </button>
-
-                      {/* 12. Trợ giúp & Phím tắt */}
-                      <button
-                        type="button"
-                        role="menuitem"
-                        onClick={() => {
-                          setIsCompactToolsOpen(false);
-                          handleHeaderItemMouseLeave();
-                          setHelpPreviewTab(activeTab);
-                          setIsHelpModalOpen(true);
-                        }}
-                        className="spotlight-menu-row w-full px-3.5 py-2.5 rounded-xl bg-white/8 text-white border border-white/10 flex items-center justify-between gap-3 text-left cursor-pointer transition-all duration-200"
-                      >
-                        <div className="flex items-center gap-3 min-w-0">
-                          <div className="w-8 h-8 rounded-xl bg-[#0f766e]/60 border border-sky-300/30 flex items-center justify-center shrink-0 text-sky-200">
-                            <HelpCircle className="w-4 h-4" />
-                          </div>
-                          <div className="min-w-0">
-                            <span className="block text-xs font-extrabold text-white truncate">
-                              Hướng dẫn và Bảng phím tắt
-                            </span>
-                            <span className="block text-[10px] text-sky-200/80 truncate">
-                              Xem cách dùng nhanh toàn bộ tính năng
-                            </span>
-                          </div>
-                        </div>
-                        <span data-shortcut-badge="true" className="px-2 py-0.5 rounded-full bg-white/15 text-sky-200 text-[10px] font-bold shrink-0">
-                          Alt+/
-                        </span>
-                      </button>
-                    </div>
-                    </>
-                  )}
-
                   {/* Các hộp thoại con mở ra khi chọn từ menu Tiện ích (History, Quick Note, Share, Pomodoro, Voice) */}
                   {isHistoryDropdownOpen && (
                     <div
                       role="menu"
                       aria-label="5 mục truy cập gần nhất"
-                      className="fixed inset-x-3 top-14 sm:absolute sm:inset-x-auto sm:left-0 sm:top-full sm:mt-2.5 w-auto sm:w-80 rounded-2xl bg-white/98 backdrop-blur-2xl border border-[#ccfbf1] shadow-[0_20px_50px_rgba(15,23,42,0.35)] p-3 z-50 animate-fade-in"
+                      className="fixed inset-x-3 top-14 lg:absolute lg:inset-x-auto lg:right-0 lg:top-full lg:mt-2.5 w-auto lg:w-80 rounded-2xl bg-white/98 backdrop-blur-2xl border border-[#ccfbf1] shadow-[0_20px_50px_rgba(15,23,42,0.35)] p-3 z-50 animate-fade-in"
                     >
                       <div className="px-2 py-1.5 border-b border-[#ccfbf1] flex items-center justify-between">
                         <div className="flex items-center gap-1.5">
@@ -4160,7 +3763,7 @@ export default function App() {
                     <div
                       role="dialog"
                       aria-label="Khung ghi chú nhanh"
-                      className="fixed inset-x-3 top-14 sm:absolute sm:inset-x-auto sm:left-0 sm:top-full sm:mt-2.5 w-auto sm:w-80 md:w-96 rounded-2xl bg-white/98 backdrop-blur-2xl border border-[#ccfbf1] shadow-[0_20px_48px_rgba(15,23,42,0.35)] p-3.5 z-50 space-y-3 animate-fade-in"
+                      className="fixed inset-x-3 top-14 lg:absolute lg:inset-x-auto lg:right-0 lg:top-full lg:mt-2.5 w-auto lg:w-96 rounded-2xl bg-white/98 backdrop-blur-2xl border border-[#ccfbf1] shadow-[0_20px_48px_rgba(15,23,42,0.35)] p-3.5 z-50 space-y-3 animate-fade-in"
                     >
                       <div className="flex items-center justify-between gap-2 pb-2 border-b border-[#ccfbf1]">
                         <div className="flex items-center gap-2 min-w-0">
@@ -4259,7 +3862,7 @@ export default function App() {
                     <div
                       role="dialog"
                       aria-label="Chia sẻ liên kết bài học đang hoạt động"
-                      className="fixed inset-x-3 top-14 sm:absolute sm:inset-x-auto sm:left-0 sm:top-full sm:mt-2.5 w-auto sm:w-[380px] rounded-2xl bg-white/98 backdrop-blur-2xl border border-[#ccfbf1] shadow-[0_20px_50px_rgba(15,23,42,0.35)] p-3.5 z-50 space-y-2.5 animate-fade-in"
+                      className="fixed inset-x-3 top-14 lg:absolute lg:inset-x-auto lg:right-0 lg:top-full lg:mt-2.5 w-auto lg:w-[380px] rounded-2xl bg-white/98 backdrop-blur-2xl border border-[#ccfbf1] shadow-[0_20px_50px_rgba(15,23,42,0.35)] p-3.5 z-50 space-y-2.5 animate-fade-in"
                     >
                       <div className="flex items-center justify-between gap-2">
                         <span className="text-xs font-extrabold uppercase tracking-wider text-[#134e4a]">
@@ -4305,207 +3908,39 @@ export default function App() {
                     </div>
                   )}
 
-                  {/* Đồng hồ Pomodoro & Điều khiển giọng nói (Chỉ hiển thị bảng khi được mở từ Tiện ích) */}
                   <div className={isPomodoroOpen ? "block" : "hidden"}>
-                    <PomodoroTimer
-                      isOpen={isPomodoroOpen}
-                      onToggleOpen={() => setIsPomodoroOpen((prev) => !prev)}
-                      onClose={() => setIsPomodoroOpen(false)}
-                      isDarkMode={isFullscreenDarkMode}
+                    <PomodoroTimer isOpen={isPomodoroOpen} onToggleOpen={() => setIsPomodoroOpen((prev) => !prev)} onClose={() => setIsPomodoroOpen(false)} isDarkMode={isFullscreenDarkMode}
                       onCompleteSession={(phase, count) => {
                         if (phase === "focus") {
-                          setProgress((prev) => ({
-                            ...prev,
-                            points: prev.points + 25,
-                            coins: prev.coins + 10
-                          }));
+                          setProgress((prev) => ({ ...prev, points: prev.points + 25, coins: prev.coins + 10 }));
                           triggerSuccessMessage(`Hoàn thành phiên Pomodoro 25 phút (#${count})! Thưởng +25 XP và +10 Xu!`);
-                        } else {
-                          triggerSuccessMessage("Đã hết giờ nghỉ giải lao!");
-                        }
-                      }}
-                    />
+                        } else triggerSuccessMessage("Đã hết giờ nghỉ giải lao!");
+                      }} />
                   </div>
-
                   <div className={isVoiceCommandOpen ? "block" : "hidden"}>
-                    <VoiceCommandOverlay
-                      isOpen={isVoiceCommandOpen}
-                      onToggleOpen={() => setIsVoiceCommandOpen((prev) => !prev)}
-                      onClose={() => setIsVoiceCommandOpen(false)}
-                      isDarkMode={isFullscreenDarkMode}
-                      quickNoteDraft={quickNoteDraft}
-                      onOpenQuiz={() => {
-                        handleNavigateTab("quiz");
-                        triggerSuccessMessage("Đã mở Đấu trường Trắc nghiệm qua lệnh giọng nói!");
-                      }}
-                      onSaveNote={(spokenNote) => {
-                        handleVoiceSaveNote(spokenNote);
-                      }}
-                      onSwitchDarkMode={(enableDark) => {
-                        handleToggleFullscreenDarkMode(enableDark);
-                      }}
-                      onNavigateTab={(tabId) => {
-                        handleNavigateTab(tabId);
-                      }}
-                    />
+                    <VoiceCommandOverlay isOpen={isVoiceCommandOpen} onToggleOpen={() => setIsVoiceCommandOpen((prev) => !prev)} onClose={() => setIsVoiceCommandOpen(false)} isDarkMode={isFullscreenDarkMode} quickNoteDraft={quickNoteDraft}
+                      onOpenQuiz={() => { handleNavigateTab("quiz"); triggerSuccessMessage("Đã mở Đấu trường Trắc nghiệm qua lệnh giọng nói!"); }}
+                      onSaveNote={handleVoiceSaveNote} onSwitchDarkMode={handleToggleFullscreenDarkMode} onNavigateTab={handleNavigateTab} />
                   </div>
                 </div>
-                {/* Tải app: right next to Tiện ích on phone/tablet; on desktop it is a row in the Tiện ích menu */}
-                {isMobileOrTablet && (
-                <button
-                  type="button"
-                  aria-label="Tải app"
-                  aria-current={activeTab === "download-app" ? "page" : undefined}
-                  data-primary={activeTab === "download-app" ? "true" : undefined}
-                  onClick={() => handleNavigateTab("download-app")}
-                  className={`spotlight-nav-btn relative min-h-[44px] md:min-h-0 h-11 md:h-10 px-3 sm:px-3.5 rounded-xl text-sm md:text-xs font-extrabold inline-flex items-center justify-center gap-1.5 border shrink-0 cursor-pointer ${
-                    activeTab === "download-app"
-                      ? "bg-[var(--accent-primary,#0f766e)] text-[var(--accent-contrast-text,#ffffff)] border-[var(--accent-primary,#0f766e)] shadow-xs"
-                      : isVibrantBlurMode
-                      ? "bg-white/12 text-[var(--text-secondary,#e0f2fe)] border-white/20"
-                      : "bg-[#f0fdfa] text-[var(--text-secondary,#134e4a)] border-[#ccfbf1]"
-                  }`}
-                >
-                  <Download className="w-4 h-4 md:w-3.5 md:h-3.5 shrink-0" aria-hidden />
-                  <span className="hidden md:@min-[1760px]:inline">Tải app</span>
-                  <span role="tooltip" className="spotlight-tab-tooltip ss-tip-always pointer-events-none absolute right-0 top-full mt-2.5 w-max max-w-[260px] px-3 py-2 rounded-xl bg-[#134e4a] text-white text-[11px] font-semibold tracking-normal leading-snug shadow-xl border border-sky-300/40 z-50 text-left">
-                    <span className="block text-[10px] font-extrabold text-sky-300 uppercase tracking-wider mb-0.5">Tải app</span>
-                    <span className="block text-slate-100">Tải SmartStudy cho máy tính và điện thoại</span>
-                  </span>
-                </button>
-                )}
               </nav>
-
-              {/* Cụm bên phải thanh công cụ: ở chế độ Điện thoại / <= 768px chỉ giữ nút Tài khoản (cùng với Tiện ích ở bên cạnh theo R2); ở Desktop hiện đầy đủ SmartStudy AI, Hiệu ứng, Cài đặt, Tài khoản */}
               <div className="flex flex-nowrap items-center justify-end gap-1.5 sm:gap-2 ml-auto shrink-0 self-center">
-                {/* Nút mở nhanh Khung Trợ lý SmartStudy (Desktop; trên điện thoại nằm trong 'Thêm' và 'Tiện ích') */}
-                {!isMobileOrTablet && (
-                <button
-                  type="button"
-                  data-primary={isAIChatOpen ? "true" : undefined}
-                  aria-pressed={isAIChatOpen}
-                  onClick={() => {
-                    setIsCompactToolsOpen(false);
-                    setIsAIChatOpen((prev) => !prev);
-                  }}
-                  aria-label="Trợ lý SmartStudy"
-                  className={`hidden md:inline-flex spotlight-nav-btn group relative h-9 sm:h-10 px-2.5 sm:px-3.5 rounded-xl border text-xs font-extrabold items-center justify-center gap-1.5 active:scale-95 cursor-pointer shrink-0 self-center touch-manipulation select-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-600 focus-visible:ring-offset-2 ${
-                    isAIChatOpen
-                      ? "bg-[var(--accent-primary,#0f766e)] text-[var(--accent-contrast-text,#ffffff)] border-sky-200 shadow-xs"
-                      : isVibrantBlurMode
-                      ? "bg-white/12 hover:bg-white/20 border-white/20 text-[var(--text-secondary,#e0f2fe)]"
-                      : "bg-[#f0fdfa] hover:bg-[#e8f0fb] border-[#ccfbf1] text-[var(--text-secondary,#134e4a)]"
-                  }`}
-                >
-                  <MessageSquare className={`w-3.5 h-3.5 shrink-0 ${isVibrantBlurMode || isAIChatOpen ? "text-sky-300" : "text-[#0f766e]"}`} />
-                  <span>Trợ lý</span>
-                  <span
-                    role="tooltip"
-                    className="spotlight-tab-tooltip ss-tip-always pointer-events-none absolute right-0 top-full mt-2.5 w-max max-w-[260px] px-3 py-2 rounded-xl bg-[#134e4a] text-white text-[11px] font-semibold tracking-normal leading-snug shadow-xl border border-sky-300/40 z-50 text-left"
-                  >
-                    <span className="block text-[10px] font-extrabold text-sky-300 uppercase tracking-wider mb-0.5">
-                      Trợ lý SmartStudy (Alt+C)
-                    </span>
-                    <span className="block text-slate-100">
-                      Mở khung Trợ lý SmartStudy giải đáp học tập và đổi theme cá nhân hóa
-                    </span>
-                  </span>
-                </button>
-                )}
-
-                {/* Mẫu 04: chuỗi ngày, XP, xu, cấp (số thật của học sinh); chip cạnh avatar, hiện từ ~1400px */}
                 <div role="group" aria-label="Chỉ số học tập" className="ss-stats hidden @min-[1360px]:flex items-center">
-                  <span className="ss-stat" title={`Chuỗi ngày học: ${progress.streak ?? 0} ngày`}><span aria-hidden="true">🔥</span><span className="ss-stat-n" aria-hidden="true">{statShort(progress.streak ?? 0)}</span><span className="sr-only">{progress.streak ?? 0} ngày học liên tiếp</span></span>
-                  <span className="ss-stat" title={`Điểm kinh nghiệm: ${(progress.points || 0).toLocaleString("vi-VN")} XP`}><span aria-hidden="true">⭐</span><span className="ss-stat-n" aria-hidden="true">{statShort(progress.points || 0)}</span><span className="sr-only">{(progress.points || 0).toLocaleString("vi-VN")} XP</span></span>
-                  <span className="ss-stat" title={`Xu thưởng: ${(progress.coins || 0).toLocaleString("vi-VN")} xu`}><span aria-hidden="true">🪙</span><span className="ss-stat-n" aria-hidden="true">{statShort(progress.coins || 0)}</span><span className="sr-only">{(progress.coins || 0).toLocaleString("vi-VN")} xu</span></span>
+                  <span className="ss-stat" title={`Chuỗi ngày học: ${progress.streak ?? 0} ngày`}>🔥 <span className="ss-stat-n">{statShort(progress.streak ?? 0)}</span></span>
+                  <span className="ss-stat" title="Điểm kinh nghiệm">⭐ <span className="ss-stat-n">{statShort(progress.points || 0)}</span></span>
+                  <span className="ss-stat" title="Xu thưởng">🪙 <span className="ss-stat-n">{statShort(progress.coins || 0)}</span></span>
                 </div>
-                <button
-                  type="button"
-                  data-nav-button="account"
-                  data-primary={activeTab === "profile" ? "true" : undefined}
-                  onClick={() => {
-                    setIsCompactToolsOpen(false);
-                    handleNavigateTab("profile");
-                  }}
-                  aria-label="Hồ sơ học sinh"
-                  aria-describedby="tooltip-header-account"
-                  className={`spotlight-nav-btn group relative min-h-[44px] min-w-[44px] md:min-h-0 h-11 md:h-10 px-1.5 sm:pl-1.5 sm:pr-3 rounded-xl border text-xs font-bold inline-flex items-center justify-center gap-2 cursor-pointer shrink-0 self-center touch-manipulation select-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-600 focus-visible:ring-offset-2 ${
-                    activeTab === "profile"
-                      ? "bg-[var(--accent-primary,#0f766e)] text-[var(--accent-contrast-text,#ffffff)] border-[var(--accent-primary,#0f766e)] shadow-xs z-40"
-                      : isVibrantBlurMode
-                      ? "bg-white/12 border-white/20 text-[var(--text-secondary,#e0f2fe)]"
-                      : "bg-white border-[#ccfbf1] text-[var(--text-secondary,#134e4a)]"
-                  }`}
-                >
-                  <UserAvatar
-                    avatarUrl={progress.avatarUrl}
-                    displayName={progress.displayName}
-                    selectedAvatarIdx={selectedAvatarIdx}
-                    level={progress.level}
-                    equippedOutfit={progress.equippedOutfit}
-                    size={28}
-                    showBorder={false}
-                  />
-                  <div className="hidden sm:flex md:hidden md:@min-[1700px]:flex flex-col justify-center text-left leading-tight">
-                    <span className="block text-xs sm:text-[11px] font-bold truncate max-w-[78px] sm:max-w-[120px]">
-                      {progress.displayName || "Tài khoản"}
-                    </span>
-                    <span
-                      className={`hidden sm:block text-[9px] font-semibold group-hover:text-sky-100 ${
-                        activeTab === "profile" || isVibrantBlurMode
-                          ? "text-sky-100"
-                          : "text-slate-500"
-                      }`}
-                    >
-                      Lv.{progress.level || 1} · {progress.grade || "Lớp 6"}
-                    </span>
-                  </div>
-                  <span
-                    id="tooltip-header-account"
-                    role="tooltip"
-                    className="spotlight-tab-tooltip ss-tip-always pointer-events-none absolute right-0 top-full mt-2.5 w-max max-w-[230px] px-3 py-2 rounded-xl bg-[#134e4a] text-white text-[11px] font-semibold tracking-normal leading-snug shadow-xl border border-sky-300/40 z-50 text-left"
-                  >
-                    <span className="block text-[10px] font-extrabold text-sky-300 uppercase tracking-wider mb-0.5">
-                      Hồ sơ học sinh (Alt+8)
-                    </span>
-                    <span className="block text-slate-100">
-                      Xem Linh thú, Huy hiệu thành tích, cấp độ và đồng bộ tài khoản
-                    </span>
-                  </span>
+                <button type="button" data-nav-button="account" data-primary={activeTab === "profile" ? "true" : undefined} aria-label="Hồ sơ học sinh" title="Hồ sơ học sinh" aria-current={activeTab === "profile" ? "page" : undefined} onClick={() => handleNavigateTab("profile")} className="spotlight-nav-btn min-h-[44px] min-w-[44px] md:min-h-0 h-11 md:h-10 px-1.5 rounded-xl border border-[#ccfbf1] bg-white inline-flex items-center justify-center shrink-0 cursor-pointer">
+                  <UserAvatar avatarUrl={progress.avatarUrl} displayName={progress.displayName} selectedAvatarIdx={selectedAvatarIdx} level={progress.level} equippedOutfit={progress.equippedOutfit} size={28} showBorder={false} />
                 </button>
               </div>
-
-              {/* Thanh tiến trình thuần CSS GPU ở đáy #app_root .spotlight-toolbar (không dùng inline style width) */}
-              <div
-                role="progressbar"
-                aria-label="Trạng thái tải điều hướng"
-                aria-hidden={!showHeaderBottomProgress}
-                className={`pointer-events-none absolute bottom-0 left-0 right-0 h-[3px] overflow-hidden transition-opacity duration-200 ${
-                  showHeaderBottomProgress ? "opacity-100" : "opacity-0"
-                }`}
-              >
+              <div role="progressbar" aria-label="Trạng thái tải điều hướng" aria-hidden={!showHeaderBottomProgress} className={`pointer-events-none absolute bottom-0 left-0 right-0 h-[3px] overflow-hidden transition-opacity duration-200 ${showHeaderBottomProgress ? "opacity-100" : "opacity-0"}`}>
                 <div className="h-full w-full origin-left ss-grad-brand transform-gpu scale-x-100" />
               </div>
             </header>
 
-            {/* Lớp làm tối xung quanh thuần CSS GPU (0ms JS) khi di chuột lên các nút trên thanh công cụ hoặc mở Tiện ích */}
-            <div
-              id="spotlight_page_dimmer"
-              aria-hidden="true"
-              className={`pointer-events-none fixed inset-0 z-20 bg-slate-950/32 transition-opacity duration-200 ease-out ${
-                isCompactToolsOpen ? "opacity-100" : "opacity-0"
-              }`}
-            />
-
-              {/* Modal Hướng dẫn sử dụng & Phím tắt theo ngữ cảnh (Context-Aware Help Modal) */}
-              {isHelpModalOpen && typeof document !== "undefined" && createPortal(
-                <div
-                  data-help-modal="true"
-                  role="dialog"
-                  aria-modal="true"
-                  aria-labelledby="context-help-modal-title"
-                  className="fixed inset-0 z-[100] flex items-center justify-center p-3 sm:p-5 overflow-y-auto"
-                >
+            {isHelpModalOpen && typeof document !== "undefined" && createPortal(
+              <div data-help-modal="true" role="dialog" aria-modal="true" aria-labelledby="context-help-modal-title" className="fixed inset-0 z-[100] flex items-center justify-center p-3 sm:p-5 overflow-y-auto">
                   {/* Lớp nền mờ đóng modal khi click ra ngoài */}
                   <div
                     className="fixed inset-0 bg-slate-950/55 backdrop-blur-xs transition-opacity animate-fade-in"
@@ -4738,6 +4173,7 @@ export default function App() {
               {isSettingsModalOpen && typeof document !== "undefined" && createPortal(
                 <SettingsPanel
                   panelRef={settingsModalRef}
+                  initialSection={openSupportSection ? "support" : undefined}
                   user={user}
                   supportMode={supportMode}
                   onClose={() => setIsSettingsModalOpen(false)}
@@ -4866,7 +4302,26 @@ export default function App() {
 
           {activeTab === "download-app" && <AppDownloadPage />}
           {activeTab === "geomath" && <GeoMathBoard />}
-          {activeTab === "tools" && <ToolsHub onNavigateTab={handleNavigateTab} />}
+          {activeTab === "tools" && <ToolsHub onNavigateTab={handleNavigateTab} quickActions={
+            <section aria-label="Công cụ nhanh" className="ss-card bg-white p-3 sm:p-4">
+              <h2 className="mb-3 text-base font-bold text-slate-900">Công cụ nhanh</h2>
+              <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-2">
+                {[
+                  { label: "Lịch sử truy cập", Icon: Clock, action: () => { restoreHeader(); setIsHistoryDropdownOpen(true); } },
+                  { label: "Sổ tay ghi chú", Icon: StickyNote, action: () => { restoreHeader(); setIsQuickNoteOpen(true); } },
+                  { label: "Đồng hồ Pomodoro", Icon: Clock, action: () => { restoreHeader(); setIsPomodoroOpen(true); } },
+                  { label: "Chia sẻ bài học và QR", Icon: Share2, action: () => { restoreHeader(); handleTriggerHeaderShare(); } },
+                  { label: isSpotlightHoverEnabled ? "Tắt hiệu ứng di chuột" : "Bật hiệu ứng di chuột", Icon: MousePointer2, action: () => handleToggleSpotlightHover() },
+                  { label: "Ẩn thanh công cụ", Icon: EyeOff, action: () => { setIsTopHeaderHidden(true); try { localStorage.setItem("smart_study_top_header_hidden_v1", "true"); } catch {} } },
+                  { label: "Tải app về máy", Icon: Download, action: () => handleNavigateTab("download-app") },
+                ].map(({ label, Icon, action }) => (
+                  <button key={label} type="button" onClick={action} className="min-h-12 rounded-xl border border-[#ccfbf1] bg-white px-3 py-2 text-left text-sm font-semibold text-[#0f766e] hover:bg-[#f0fdfa] flex items-center gap-2">
+                    <Icon className="w-4 h-4 shrink-0" aria-hidden="true" />{label}
+                  </button>
+                ))}
+              </div>
+            </section>
+          } />}
           {activeTab === "dictionary" && <DictionaryPage key={dictRequest.n} initialQuery={dictRequest.word} />}
           {activeTab === "study-lock" && <StudyLockSettings onNavigateTab={handleNavigateTab} studentName={progress.displayName || user?.displayName || ""} />}
 
@@ -5422,8 +4877,8 @@ export default function App() {
             {mobileBottomNavItems.map((item) => {
               const Icon = item.icon;
               const isActive =
-                item.id === "review"
-                  ? ["review", "learn", "reading", "essay", "knowledge-map"].includes(activeTab)
+                item.id === "study-menu"
+                  ? ["review", "learn", "reading", "essay", "knowledge-map", "quiz", "flashcards", "podcast", "dictionary", "geomath"].includes(activeTab)
                   : activeTab === item.id;
               const navKey = `bottom-${item.id}`;
               const isHapticPulsing = hapticPulseNavId === navKey || pressedHeaderItem === navKey;
@@ -5433,9 +4888,10 @@ export default function App() {
                   key={item.id}
                   type="button"
                   data-haptic-nav={item.id}
-                  aria-label={item.label}
+                  aria-label={item.id === "study-menu" ? "Học bài và Ôn tập" : item.label}
+                  aria-expanded={item.id === "study-menu" ? isSystemMenuOpen && menuInitialGroup === "hoc-tap" : undefined}
                   aria-current={isActive ? "page" : undefined}
-                  onClick={(e) => handleHeaderButtonClick(e, () => handleNavigateTab(item.id), navKey)}
+                  onClick={(e) => handleHeaderButtonClick(e, () => item.id === "study-menu" ? openNavigationMenu("hoc-tap") : handleNavigateTab(item.id), navKey)}
                   onContextMenu={(e) => e.preventDefault()}
                   data-pulse={isHapticPulsing ? "true" : undefined}
                   className="ss-tab relative flex flex-col items-center justify-center gap-[3px] min-h-[52px] flex-1 basis-0 min-w-max py-1.5 px-[2px] rounded-[14px] text-[11px] max-[379px]:text-[10px] font-semibold tracking-tight cursor-pointer touch-manipulation select-none"
@@ -5452,7 +4908,7 @@ export default function App() {
               data-haptic-nav="menu"
               aria-label="Mở bảng Thêm tính năng"
               aria-expanded={isSystemMenuOpen}
-              onClick={(e) => handleHeaderButtonClick(e, () => setIsSystemMenuOpen(true), "bottom-menu")}
+              onClick={(e) => handleHeaderButtonClick(e, () => openNavigationMenu(), "bottom-menu")}
               onContextMenu={(e) => e.preventDefault()}
               className="ss-tab relative flex flex-col items-center justify-center gap-[3px] min-h-[52px] flex-1 basis-0 min-w-max py-1.5 px-[2px] rounded-[14px] text-[11px] max-[379px]:text-[10px] font-semibold tracking-tight cursor-pointer touch-manipulation select-none"
             >
