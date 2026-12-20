@@ -181,7 +181,7 @@ export default function QuickLookup() {
       ref={boxRef}
       role="dialog"
       aria-label={`Tra nhanh: ${pop.word}`}
-      className={`fixed z-[9500] bg-white text-slate-900 border border-slate-200 shadow-2xl ${narrow ? "rounded-t-3xl px-4 pt-3" : "rounded-2xl p-3"}`}
+      className={`fixed z-[var(--z-popover,320)] bg-white text-slate-900 border border-slate-200 shadow-2xl ${narrow ? "rounded-t-3xl px-4 pt-3" : "rounded-2xl p-3"}`}
       style={style}
     >
       {narrow && <div className="mx-auto mb-2 h-1.5 w-10 rounded-full bg-slate-300" aria-hidden="true" />}
@@ -194,7 +194,7 @@ export default function QuickLookup() {
           {firstPos && <p className="text-xs font-semibold text-indigo-700">{firstPos.posVi || firstPos.pos}</p>}
         </div>
         <button type="button" onClick={close} aria-label="Đóng tra nhanh" className="shrink-0 w-11 h-11 -mr-1 -mt-1 rounded-xl flex items-center justify-center text-slate-500 hover:bg-slate-100">
-          <X className="w-5 h-5" />
+          <X className="w-5 h-5" aria-hidden="true" />
         </button>
       </div>
 

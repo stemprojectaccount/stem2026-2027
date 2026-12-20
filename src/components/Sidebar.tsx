@@ -289,7 +289,7 @@ function Sidebar({
   }, [activeGroupId]);
   const toggleGroup = (id: string) => setOpenGroups((g) => (g.includes(id) ? g.filter((x) => x !== id) : [...g, id]));
 
-  // desktop tab strip: which dropdown is open; click/tap outside closes it
+  // desktop tab strip: which dropdown is open; click/tap outside or Escape closes it
   const [menuOpen, setMenuOpen] = useState<string | null>(null);
   const topRef = useRef<HTMLElement>(null);
   useSlidingIndicator(topRef, activeTab, '.ss-tn:is([aria-current="page"], [data-active="true"])');
@@ -299,8 +299,21 @@ function Sidebar({
     const onDown = (e: PointerEvent) => {
       if (!topRef.current?.contains(e.target as Node)) setMenuOpen(null);
     };
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") {
+        const closingId = menuOpen;
+        setMenuOpen(null);
+        requestAnimationFrame(() => {
+          document.getElementById(`tn-btn-${closingId}`)?.focus();
+        });
+      }
+    };
     document.addEventListener("pointerdown", onDown);
-    return () => document.removeEventListener("pointerdown", onDown);
+    document.addEventListener("keydown", onKey);
+    return () => {
+      document.removeEventListener("pointerdown", onDown);
+      document.removeEventListener("keydown", onKey);
+    };
   }, [menuOpen]);
   // a tab change (shortcut, other button) closes any open dropdown
   useEffect(() => setMenuOpen(null), [activeTab]);
@@ -428,7 +441,6 @@ function Sidebar({
     } else if (e.key === "Tab") setMenuOpen(null);
   };
   const renderTopPill = (item: QuestoraNavItem) => {
-    const Icon = item.icon;
     const isActive = isItemActive(item);
     return (
       <button
@@ -442,13 +454,11 @@ function Sidebar({
         title={item.label}
         className="ss-tn"
       >
-        <Icon className="w-4 h-4 shrink-0" aria-hidden="true" />
         <span className="ss-tn-label">{item.label}</span>
       </button>
     );
   };
   const renderTopGroup = (group: NavGroup) => {
-    const GroupIcon = group.icon;
     const open = menuOpen === group.id;
     const hasActive = group.items.some(isItemActive);
     return (
@@ -480,9 +490,8 @@ function Sidebar({
           }}
           className="ss-tn"
         >
-          <GroupIcon className="w-4 h-4 shrink-0" aria-hidden="true" />
           <span className="ss-tn-label">{group.label}</span>
-          <ChevronDown className={`w-3 h-3 -ml-0.5 shrink-0 opacity-80 transition-transform duration-200 ${open ? "rotate-180" : ""}`} aria-hidden="true" />
+          <ChevronDown className={`ss-chevron-rot w-3.5 h-3.5 shrink-0 opacity-75 ${open ? "rotate-180" : ""}`} aria-hidden="true" />
         </button>
         {open && (
           <div
@@ -490,9 +499,9 @@ function Sidebar({
             role="menu"
             aria-labelledby={`tn-btn-${group.id}`}
             onKeyDown={(e) => onMenuKeyDown(e, group.id)}
-            className={`ss-tn-menu ss-popover-enter absolute top-full mt-2 ${["tro-ly", "phu-huynh"].includes(group.id) ? "right-0" : "left-0"} w-max min-w-[220px] max-w-[min(300px,90vw)] max-h-[70dvh] overflow-y-auto flex flex-col gap-1`}
+            className={`ss-tn-menu ss-popover-origin ss-dropdown-cascade absolute top-full mt-2 ${["tro-ly", "phu-huynh", "giai-tri"].includes(group.id) ? "right-0" : "left-0"} w-max min-w-[228px] max-w-[min(300px,calc(100vw-24px))] max-h-[70dvh] overflow-y-auto flex flex-col gap-1`}
           >
-            {group.items.map((item) => {
+            {group.items.map((item, idx) => {
               const Icon = item.icon;
               const isActive = isItemActive(item);
               return (
@@ -503,21 +512,27 @@ function Sidebar({
                   tabIndex={-1}
                   data-tour={item.id}
                   aria-current={isActive ? "page" : undefined}
+                  style={{ "--dd-i": idx } as React.CSSProperties}
                   onClick={() => {
                     setMenuOpen(null);
                     handleItemClick(item);
                   }}
-                  className="ss-nav ss-nav-sub min-h-[42px] w-full px-3 py-2 flex items-center justify-between gap-3 cursor-pointer"
+                  className="ss-nav ss-nav-sub min-h-[40px] w-full px-3 py-2 rounded-[10px] flex items-center justify-between gap-3 cursor-pointer"
                 >
                   <span className="flex items-center gap-2.5 min-w-0">
-                    <Icon className="w-4 h-4 shrink-0" aria-hidden="true" />
-                    <span className="text-left leading-tight">{item.label}</span>
+                    <Icon className="w-4 h-4 shrink-0 opacity-75" aria-hidden="true" />
+                    <span className="text-left text-[13.5px] leading-tight">{item.label}</span>
                   </span>
-                  {item.countBadge !== undefined && (
-                    <span className="ss-nav-badge px-2 py-0.5 rounded-full text-[11px] font-mono font-bold tabular-nums shrink-0">
-                      {item.countBadge}
-                    </span>
-                  )}
+                  <span className="flex items-center gap-1.5 shrink-0">
+                    {item.countBadge !== undefined && (
+                      <span className="ss-nav-badge ss-notif-pop px-2 py-0.5 rounded-full text-[11px] font-mono font-bold tabular-nums shrink-0">
+                        {item.countBadge}
+                      </span>
+                    )}
+                    {isActive && (
+                      <span className="w-1.5 h-1.5 rounded-full bg-[var(--primary-interactive,#0f766e)]" aria-hidden="true" />
+                    )}
+                  </span>
                 </button>
               );
             })}
@@ -531,7 +546,7 @@ function Sidebar({
     // support mode puts "Học bài và Ôn tập" right after Trang chủ (same as the sheet)
     const flat = navEntries;
     return (
-      <nav ref={topRef} aria-label="Danh mục chính" className="ss-topnav ss-ind-box flex flex-nowrap items-center gap-1 shrink-0">
+      <nav ref={topRef} aria-label="Danh mục chính" className="ss-topnav ss-ind-box flex flex-nowrap items-center shrink-0">
         {flat.map((entry) =>
           entry.kind === "item" ? renderTopPill(entry.item) : renderTopGroup(entry.group)
         )}
@@ -577,7 +592,7 @@ function Sidebar({
             aria-label="Đóng bảng Thêm"
             className="w-11 h-11 rounded-xl bg-white border border-slate-200 text-slate-700 flex items-center justify-center cursor-pointer active:scale-95"
           >
-            <X className="w-5 h-5" />
+            <X className="w-5 h-5" aria-hidden="true" />
           </button>
         </div>
 

@@ -1,6 +1,6 @@
-// Time limit for SmartStudy itself.
+// Time limit for Smile itself.
 //  - Off (default): a gentle, dismissible reminder every 30 minutes and once after 2 hours a day.
-//  - Switched on by the parent ("Giới hạn dùng SmartStudy"): after each sitting (default 30 min) the app
+//  - Switched on by the parent ("Giới hạn dùng Smile"): after each sitting (default 30 min) the app
 //    shows a rest screen for a few minutes; after the daily limit (default 2 h) the app is closed for
 //    the day. Only the parent PIN can give extra time. The study gate (Windows forced study) always wins.
 import React, { useEffect, useRef, useState } from "react";
@@ -89,7 +89,7 @@ export default function AppUsageReminder() {
       if (usedMin >= allowed) {
         if (dailyAlertDay.current !== todayStr()) {
           dailyAlertDay.current = todayStr();
-          addLocalAlert("app-limit", `Con đã dùng SmartStudy đủ ${Math.round(usedMin)} phút hôm nay (giới hạn ${appLimit.dailyMinutes} phút).`);
+          addLocalAlert("app-limit", `Con đã dùng Smile đủ ${Math.round(usedMin)} phút hôm nay (giới hạn ${appLimit.dailyMinutes} phút).`);
         }
         setBlock({ kind: "daily", minutes: Math.round(usedMin) });
         return;
@@ -134,7 +134,7 @@ export default function AppUsageReminder() {
         }
       } else if (!appLimit.enabled && !dailyNoticeShown.current && daily >= 120 * 60) {
         dailyNoticeShown.current = true;
-        setMessage("Hôm nay bạn đã dùng SmartStudy 2 giờ. Học vừa đủ, nhớ nghỉ ngơi và vận động nhé!");
+        setMessage("Hôm nay bạn đã dùng Smile 2 giờ. Học vừa đủ, nhớ nghỉ ngơi và vận động nhé!");
       }
     }, TICK_MS);
 
@@ -164,7 +164,7 @@ export default function AppUsageReminder() {
     const mm = Math.floor(left / 60_000);
     const ss = Math.floor((left % 60_000) / 1000);
     return (
-      <div role="alertdialog" aria-modal="true" aria-label={block.kind === "break" ? "Giờ nghỉ giải lao" : "Hết giờ dùng SmartStudy hôm nay"} className="fixed inset-0 z-[290] bg-gradient-to-br from-indigo-700 via-indigo-800 to-slate-900 text-white flex items-center justify-center p-6">
+      <div role="alertdialog" aria-modal="true" aria-label={block.kind === "break" ? "Giờ nghỉ giải lao" : "Hết giờ dùng Smile hôm nay"} className="fixed inset-0 z-[290] bg-gradient-to-br from-indigo-700 via-indigo-800 to-slate-900 text-white flex items-center justify-center p-6">
         <div className="max-w-md text-center">
           {block.kind === "break" ? (
             <>
@@ -177,7 +177,7 @@ export default function AppUsageReminder() {
             <>
               <Moon className="w-16 h-16 mx-auto text-amber-300" aria-hidden="true" />
               <h2 className="mt-4 text-2xl font-bold">Hôm nay học đủ rồi!</h2>
-              <p className="mt-3 text-indigo-100">Bạn đã dùng SmartStudy {block.minutes} phút hôm nay. Phụ huynh đặt giới hạn {loadControls().appLimit.dailyMinutes} phút/ngày để bạn có thời gian nghỉ ngơi, vui chơi. Hẹn gặp lại ngày mai!</p>
+              <p className="mt-3 text-indigo-100">Bạn đã dùng Smile {block.minutes} phút hôm nay. Phụ huynh đặt giới hạn {loadControls().appLimit.dailyMinutes} phút/ngày để bạn có thời gian nghỉ ngơi, vui chơi. Hẹn gặp lại ngày mai!</p>
             </>
           )}
           <PinExtra onDone={() => setBlock(null)} />

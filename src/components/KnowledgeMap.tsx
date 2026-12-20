@@ -6,6 +6,7 @@ import JourneyPath from "./knowledge/JourneyPath";
 import { getSubjectTheme, getCanonicalSubjectLabel, resolveSubjectKey } from "../lib/subjectThemes";
 import { LIBRARY_LESSONS } from "../data/libraryLessons";
 import { LIBRARY_LESSONS_HK2 } from "../data/libraryLessonsHk2";
+import { canMarkAsCompleted, type KnowledgeChestSpec } from "../lib/knowledgeRewards";
 
 export interface KnowledgeNode extends d3.SimulationNodeDatum {
   id: string;
@@ -33,18 +34,26 @@ export interface KnowledgeLink extends d3.SimulationLinkDatum<KnowledgeNode> {
 interface KnowledgeMapProps {
   lessons: Lesson[];
   progress: UserProgress;
-  onSelectLesson: (lesson: Lesson) => void;
+  onSelectLesson: (lesson: Lesson, sourceNodeId?: string) => void;
   onNavigateTab: (tab: string) => void;
   onToggleLessonComplete?: (lessonId: string) => void;
   /** Toggle completion for a Knowledge Map curriculum node (persisted to progress.completedNodeIds). */
   onToggleNodeComplete?: (nodeId: string, lessonId?: string) => void;
+  /** Claim a Knowledge Map milestone or subject-completion chest. */
+  onClaimChest?: (spec: KnowledgeChestSpec) => void;
+  /** Claim a completed daily quest right from the Knowledge Map sidebar. */
+  onClaimQuest?: (questId: string) => void;
+  /** IDs of lessons/nodes whose study or quiz has been verified complete. */
+  verifiedStudyIds?: string[];
+  /** Launch a quiz linked to a specific Knowledge Map stage. */
+  onStartQuizForNode?: (node: KnowledgeNode) => void;
   /** Pre-selected subject filter (e.g. jumping from Dashboard subject card). */
   initialSubject?: string;
   /** Today's quests from App, shown as "Kế hoạch hôm nay" in the journey view. */
   dailyQuests?: DailyQuest[];
 }
 
-// Complete curriculum knowledge tree covering ALL 7 core subjects in SmartStudy
+// Complete curriculum knowledge tree covering ALL 7 core subjects in Smile
 const BASE_CURRICULUM_NODES: Omit<KnowledgeNode, "x" | "y" | "vx" | "vy" | "index">[] = [
   // 1. Toán học
   {
@@ -436,6 +445,10 @@ export default function KnowledgeMap({
   onNavigateTab,
   onToggleLessonComplete,
   onToggleNodeComplete,
+  onClaimChest,
+  onClaimQuest,
+  verifiedStudyIds = [],
+  onStartQuizForNode,
   initialSubject,
   dailyQuests
 }: KnowledgeMapProps) {
@@ -501,8 +514,9 @@ export default function KnowledgeMap({
       };
     });
 
-    // Append any user-created lessons that are not already in curriculum
+    // Append any user-created lessons that are not already in curriculum (skip materialized built-in library lessons)
     lessons.forEach((l, idx) => {
+      if (l.id.startsWith("lib-")) return;
       const alreadyIncluded = nodes.some(n => n.lessonId === l.id || n.title.toLowerCase() === l.title.toLowerCase());
       if (!alreadyIncluded) {
         const canonicalSubject = getCanonicalSubjectLabel(l.bookName);
@@ -941,7 +955,7 @@ export default function KnowledgeMap({
     if (!selectedNode) return;
     const matched = findMatchingCurriculumLesson(selectedNode, lessons);
     if (matched) {
-      onSelectLesson(matched);
+      onSelectLesson(matched, selectedNode.id);
     } else {
       onNavigateTab("learn");
     }
@@ -958,13 +972,32 @@ export default function KnowledgeMap({
 
   const visibleIds = useMemo(() => new Set(filteredNodes.map(n => n.id)), [filteredNodes]);
 
-  // On phones the journey's detail card sits under the path: bring it into view after a tap.
+  // On phones the journey's detail card sits under the path: only scroll when user explicitly taps a new node,
+  // never when progress/reward updates recompute selectedNode.
   const inspectorRef = useRef<HTMLDivElement | null>(null);
+  const prevSelectedNodeIdRef = useRef<string | null>(null);
   useEffect(() => {
-    if (viewMode === "path" && selectedNode) inspectorRef.current?.scrollIntoView({ block: "nearest", behavior: "smooth" });
-  }, [selectedNode, viewMode]);
+    const prevId = prevSelectedNodeIdRef.current;
+    prevSelectedNodeIdRef.current = selectedNodeId;
+    if (
+      viewMode === "path" &&
+      selectedNodeId &&
+      selectedNodeId !== prevId &&
+      typeof window !== "undefined" &&
+      window.innerWidth < 1024
+    ) {
+      inspectorRef.current?.scrollIntoView({ block: "nearest", behavior: "smooth" });
+    }
+  }, [selectedNodeId, viewMode]);
 
   const selectedTheme = selectedNode ? getSubjectTheme(selectedNode.subject) : null;
+  const canMarkSelectedComplete = selectedNode
+    ? canMarkAsCompleted({
+        alreadyCompleted: selectedNode.completed,
+        verifiedIds: verifiedStudyIds,
+        candidateIds: [selectedNode.id, selectedNode.lessonId],
+      })
+    : false;
 
   const inspector = selectedNode && selectedTheme && (
     <div ref={inspectorRef} className="animate-scale-up">
@@ -1053,23 +1086,40 @@ export default function KnowledgeMap({
           </button>
 
           {(onToggleNodeComplete || (selectedNode.lessonId && onToggleLessonComplete)) && (
-            <button
-              type="button"
-              onClick={handleToggleSelectedCompletion}
-              className={`btn-base ss-btn-secondary w-full py-2.5 px-4 rounded-xl font-semibold cursor-pointer border ${
-                selectedNode.completed
-                  ? "bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border-emerald-200"
-                  : "bg-white hover:bg-emerald-50 text-emerald-700 border-emerald-300"
-              }`}
-            >
-              <CheckCircle2 className="w-3.5 h-3.5" />
-              <span>{selectedNode.completed ? "Đã hoàn thành chặng" : "Đánh dấu hoàn thành"}</span>
-            </button>
+            <div className="space-y-1.5">
+              <button
+                type="button"
+                disabled={!canMarkSelectedComplete}
+                onClick={handleToggleSelectedCompletion}
+                aria-disabled={!canMarkSelectedComplete}
+                className={`btn-base ss-btn-secondary w-full py-2.5 px-4 rounded-xl font-semibold border ${
+                  selectedNode.completed
+                    ? "bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border-emerald-200 cursor-pointer"
+                    : canMarkSelectedComplete
+                      ? "bg-white hover:bg-emerald-50 text-emerald-700 border-emerald-300 cursor-pointer"
+                      : "bg-slate-100 text-slate-500 border-slate-200 opacity-75 cursor-not-allowed"
+                }`}
+              >
+                <CheckCircle2 className="w-3.5 h-3.5" />
+                <span>
+                  {selectedNode.completed
+                    ? "Đã hoàn thành chặng"
+                    : canMarkSelectedComplete
+                      ? "Đánh dấu hoàn thành (+30 XP · +15 Xu)"
+                      : "Chưa học xong để đánh dấu"}
+                </span>
+              </button>
+              {!selectedNode.completed && !canMarkSelectedComplete && (
+                <p className="text-[11px] font-medium text-slate-500 leading-snug px-1">
+                  Hãy học xong bài học hoặc làm bài trắc nghiệm trước khi đánh dấu hoàn thành chặng.
+                </p>
+              )}
+            </div>
           )}
 
           <button
             type="button"
-            onClick={() => onNavigateTab("quiz")}
+            onClick={() => (onStartQuizForNode ? onStartQuizForNode(selectedNode) : onNavigateTab("quiz"))}
             className="btn-base ss-btn-secondary w-full py-2.5 px-4 rounded-xl bg-slate-50 hover:bg-slate-100 text-slate-700 font-semibold cursor-pointer"
           >
             <Trophy className="w-3.5 h-3.5 text-teal-700" />
@@ -1255,6 +1305,8 @@ export default function KnowledgeMap({
           onNavigateTab={onNavigateTab}
           progress={progress}
           dailyQuests={dailyQuests}
+          onClaimChest={onClaimChest}
+          onClaimQuest={onClaimQuest}
           inspector={inspector}
         />
       )}

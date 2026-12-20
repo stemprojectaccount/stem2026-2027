@@ -11,13 +11,34 @@ import {
   signInWithCredential
 } from "firebase/auth";
 import { Capacitor } from "@capacitor/core";
-import { getFirestore, doc, getDocFromServer } from "firebase/firestore";
+import {
+  getFirestore,
+  initializeFirestore,
+  persistentLocalCache,
+  persistentMultipleTabManager,
+  doc,
+  getDocFromServer,
+} from "firebase/firestore";
 import config from "../firebase-applet-config.json";
 import { checkIsQuotaExhausted, isFirestoreQuotaError, markQuotaExhausted } from "./lib/firestoreError";
 
 const app = initializeApp(config);
 export const auth = getAuth(app);
-export const db = getFirestore(app, config.firestoreDatabaseId);
+export const db = (() => {
+  try {
+    return initializeFirestore(
+      app,
+      {
+        localCache: persistentLocalCache({
+          tabManager: persistentMultipleTabManager(),
+        }),
+      },
+      config.firestoreDatabaseId
+    );
+  } catch {
+    return getFirestore(app, config.firestoreDatabaseId);
+  }
+})();
 export const googleProvider = new GoogleAuthProvider();
 
 // Quota errors: mark them so the progress sync (useFirestoreSync) pauses its many writes, but never turn the
@@ -93,7 +114,7 @@ const authError = (code: string, message: string) => Object.assign(new Error(mes
 /** Browsers built into chat/social apps (Zalo, Facebook, Messenger, Instagram, TikTok...): Google refuses sign-in there. */
 export const isInAppBrowser = (): boolean =>
   typeof navigator !== "undefined" &&
-  /Zalo|FBAN|FBAV|FB_IAB|Messenger|Instagram|Line\/|TikTok|musical_ly|BytedanceWebview/i.test(navigator.userAgent);
+  /Zalo|FBAN|FBAV|FB_IAB|FBIOS|FBSS|Messenger|Instagram|GSA\/|Line\/|TikTok|musical_ly|BytedanceWebview/i.test(navigator.userAgent);
 
 /**
  * Redirect sign-in only works when the page runs on the auth domain itself. Chrome, Safari and Firefox

@@ -1,0 +1,173 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import { prepareSpeechText, segmentBilingualText } from "../lib/voice/bilingualTts";
+import {
+  claimAudioChannel,
+  getActiveAudioChannel,
+  releaseAudioChannel,
+  stopAllAudio,
+} from "../lib/voice/audioCoordinator";
+import { localAnswer } from "../lib/localMind";
+import {
+  computeNextStreak,
+  getLocalDateKey,
+  hasMergedGuestSession,
+  markMergedGuestSession,
+  sanitizeLessons,
+} from "../lib/progressSafe";
+import { analyzeEssay } from "../features/tools/essay/analyzer";
+
+test("TTS01-TTS13 & CHAOS06: prepareSpeechText strips LaTeX, markdown, IPA and protects dates", () => {
+  // TTS01: product and power
+  const t1 = prepareSpeechText("$5\\cdot5\\cdot5\\cdot5=5^4$");
+  assert.match(t1, /5 nhân 5 nhân 5 nhân 5 bằng 5 mũ 4/);
+  assert.ok(!/[\\$]/.test(t1));
+
+  // TTS02: exponent subtraction & ge
+  const t2 = prepareSpeechText("$m\\ge n, a^m:a^n=a^{m-n}$");
+  assert.match(t2, /m lớn hơn hoặc bằng n/);
+  assert.match(t2, /a mũ m chia a mũ n bằng a mũ m trừ n/);
+
+  // TTS03: nested latex frac
+  const t3 = prepareSpeechText("$\\frac{3}{4} + \\frac{5}{6}$");
+  assert.match(t3, /3 phần 4 cộng 5 phần 6/);
+
+  // TTS04: parenthesized exponent
+  const t4 = prepareSpeechText("$(x-1)^2 = 9$");
+  assert.match(t4, /x trừ 1 tất cả bình phương bằng 9/);
+
+  // TTS05: root
+  const t5 = prepareSpeechText("$\\sqrt{16} = 4$");
+  assert.match(t5, /căn bậc hai của 16 bằng 4/);
+
+  // TTS06: inequality + sqrt[n]
+  const t6 = prepareSpeechText("$\\sqrt[3]{27} \\le 5$");
+  assert.match(t6, /căn bậc 3 của 27 nhỏ hơn hoặc bằng 5/);
+
+  // TTS07: unary negative
+  const t7 = prepareSpeechText("$-5 + 3 = -2$");
+  assert.match(t7, /âm 5 cộng 3 bằng âm 2/);
+
+  // TTS08: IPA removal while keeping meaning
+  const t8 = prepareSpeechText("uniform; /ˈjuːnɪfɔːm/; đồng phục");
+  assert.ok(!t8.includes("ˈ"));
+  assert.match(t8, /uniform; đồng phục/);
+
+  // TTS11: Calendar date protection (NOT "17 phần 12")
+  const t11 = prepareSpeechText("Ngày 17/12/2026 lớp em học toán phân số 3/4.");
+  assert.match(t11, /17 tháng 12 năm 2026/);
+  assert.match(t11, /3 phần 4/);
+  assert.ok(!t11.includes("17 phần 12"));
+
+  // TTS12: Markdown headings, bold, code ticks stripped cleanly
+  const t12 = prepareSpeechText("## **Quan trọng:** Tính `2x + 1 = 5` nhé!");
+  assert.ok(!/[*#`]/.test(t12));
+  assert.match(t12, /Quan trọng: Tính 2x cộng 1 bằng 5/);
+
+  // CHAOS06: Complex algebraic equation
+  const c6 = prepareSpeechText("$2x + 3 = 11$ và $x^2 + y^3 = 9$");
+  assert.match(c6, /2x cộng 3 bằng 11/);
+  assert.match(c6, /x bình phương cộng y lập phương bằng 9/);
+});
+
+test("TTS13: segmentBilingualText keeps unaccented Vietnamese clauses in vi and switches cleanly on English", () => {
+  const segs = segmentBilingualText("em hoc nam 6 ten la Lan", "vi");
+  assert.equal(segs.length, 1);
+  assert.equal(segs[0].lang, "vi");
+
+  const mixed = segmentBilingualText("Xin chào, my name is Lan.", "vi");
+  assert.ok(mixed.some((s) => s.lang === "vi" && /Xin chào/i.test(s.text)));
+  assert.ok(mixed.some((s) => s.lang === "en" && /my name is/i.test(s.text)));
+});
+
+test("localAnswer solves wrapped math expressions, rejects division by zero cleanly, and stays deterministic", async () => {
+  const frac = await localAnswer("tính 3/4 + 5/6 giúp em");
+  assert.equal(frac.found, true);
+  assert.match(frac.answer, /19\/12/);
+
+  const divZero = await localAnswer("1/0 + 1/2");
+  assert.equal(divZero.found, true);
+  assert.match(divZero.answer, /không thể chia cho 0/i);
+
+  const linear = await localAnswer("2x + 6 = 14");
+  assert.equal(linear.found, true);
+  assert.match(linear.answer, /x = 4/);
+});
+
+test("TOOL17: bilingual essay analyzer flags both Vietnamese contextual typos and English grammar/spelling errors", () => {
+  const res = analyzeEssay("Hôm nay tôi học môn nay. She go to shool with my freind.");
+  const wrongs = res.issues.map((i) => i.wrongText.toLowerCase());
+  assert.ok(wrongs.some((w) => w.includes("môn nay")), `Expected 'môn nay' in ${JSON.stringify(wrongs)}`);
+  assert.ok(wrongs.some((w) => w.includes("shool")), `Expected 'shool' in ${JSON.stringify(wrongs)}`);
+  assert.ok(wrongs.some((w) => w.includes("freind")), `Expected 'freind' in ${JSON.stringify(wrongs)}`);
+  assert.ok(wrongs.some((w) => w.includes("go") || w.includes("she go")), `Expected 'She go' in ${JSON.stringify(wrongs)}`);
+});
+
+test("AudioCoordinator enforces strict single active channel and generational release", () => {
+  let stoppedFirst = 0;
+  const gen1 = claimAudioChannel("lesson-reader", () => {
+    stoppedFirst += 1;
+  });
+  assert.equal(getActiveAudioChannel(), "lesson-reader");
+
+  const gen2 = claimAudioChannel("podcast", () => {});
+  assert.equal(stoppedFirst, 1);
+  assert.equal(getActiveAudioChannel(), "podcast");
+
+  // Releasing old generation must not clear newer channel
+  releaseAudioChannel("lesson-reader", gen1);
+  assert.equal(getActiveAudioChannel(), "podcast");
+
+  releaseAudioChannel("podcast", gen2);
+  assert.equal(getActiveAudioChannel(), null);
+
+  claimAudioChannel("voice-control", () => {});
+  stopAllAudio();
+  assert.equal(getActiveAudioChannel(), null);
+});
+
+test("Local calendar streak, draft lesson filtering, and idempotent guest merge work safely", () => {
+  const day1 = new Date(2026, 11, 16, 23, 50, 0);
+  const day2 = new Date(2026, 11, 17, 0, 5, 0);
+  const k1 = getLocalDateKey(day1);
+  const k2 = getLocalDateKey(day2);
+  assert.equal(k1, "2026-12-16");
+  assert.equal(k2, "2026-12-17");
+
+  const s1 = computeNextStreak(1, k1, day1);
+  assert.equal(s1.streak, 1);
+  const s2 = computeNextStreak(s1.streak, s1.lastActive, day2);
+  assert.equal(s2.streak, 2);
+
+  // sanitizeLessons removes empty legacy `# Bài nháp:` entries
+  const cleaned = sanitizeLessons([
+    {
+      id: "draft_empty",
+      title: "# Bài nháp: Nháp trống",
+      bookName: "Toán học",
+      grade: "Lớp 6",
+      curriculum: "GDPT 2018",
+      content: "   ",
+      notes: "",
+      completed: false,
+      createdAt: Date.now(),
+    },
+    {
+      id: "real_1",
+      title: "Lũy thừa với số mũ tự nhiên",
+      bookName: "Toán học",
+      grade: "Lớp 6",
+      curriculum: "GDPT 2018",
+      content: "Nội dung bài học đầy đủ",
+      notes: "",
+      completed: false,
+      createdAt: Date.now(),
+    },
+  ]);
+  assert.equal(cleaned.length, 1);
+  assert.equal(cleaned[0].id, "real_1");
+
+  // Guest merge check outside window stays safe (no throw)
+  assert.equal(hasMergedGuestSession("u_1", "g_1"), false);
+  assert.doesNotThrow(() => markMergedGuestSession("u_1", "g_1"));
+});

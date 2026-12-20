@@ -9,15 +9,7 @@
     "start": "NODE_ENV=production node dist/server.cjs",
     "clean": "rm -rf dist server.js",
     "lint": "tsc --noEmit",
-    "organize:release": "node scripts/organize-release.cjs",
-    "clean:release": "node scripts/clean-release.cjs",
-    "check:autodraw": "tsx scripts/check-autodraw.mts",
-    "check:questions": "tsx scripts/check-questions.mts",
-    "check:localmind": "tsx scripts/check-localmind.mts",
-    "check:voice": "tsx scripts/check-voice.mts",
-    "check:motion": "tsx scripts/check-motion-pref.mts",
-    "check:effects": "tsx scripts/check-effects.mts",
-    "check:handsigns": "tsx scripts/check-handsigns.mts",
+    "test": "tsx --test src/lib/guestSession.test.ts src/server/googleTts.test.ts src/tests/forensicHardening.test.ts src/lib/usageTelemetry.test.ts src/lib/pkArenaEngine.test.ts src/lib/knowledgeRewards.test.ts src/tests/questionMatrix.test.ts",
     "check:aipool": "tsx src/tests/runDiagnostics.ts"
   },
   "dependencies": {

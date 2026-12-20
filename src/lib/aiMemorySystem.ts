@@ -18,16 +18,16 @@ export function isSensitiveInformation(text: string): boolean {
   if (!text) return false;
   const lower = text.toLowerCase();
   
-  // Patterns for sensitive data
+  // Unicode-safe patterns for sensitive data (works properly with Vietnamese diacritics like mật khẩu, số tài khoản, mã otp)
   const sensitivePatterns = [
-    /\b(password|mat khau|mật khẩu|pass)\s*[:=]\s*\S+/i,
-    /\b(otp|mã otp|one time password)\b/i,
-    /\b(stk|số tài khoản|so tai khoan|ngân hàng|bank account|cvv|ccv)\b/i,
-    /\b\d{9,16}\b/, // Potential bank account or card number
-    /\b(token|secret_key|api_key)\b/i
+    /(?<!\p{L})(?:password|mat khau|mật khẩu|pass)\s*[:=]\s*\S+/iu,
+    /(?<!\p{L})(?:otp|mã otp|ma otp|one time password)(?!\p{L})/iu,
+    /(?<!\p{L})(?:stk|số tài khoản|so tai khoan|ngân hàng|ngan hang|bank account|cvv|ccv)(?!\p{L})/iu,
+    /(?<!\d)\d{9,16}(?!\d)/, // Potential bank account or card number
+    /(?<!\p{L})(?:token|secret_key|api_key)(?!\p{L})/iu
   ];
 
-  return sensitivePatterns.some(pattern => pattern.test(lower));
+  return sensitivePatterns.some((pattern) => pattern.test(lower));
 }
 
 /**
@@ -45,7 +45,7 @@ export function sanitizeMemoryContent(content: string): string {
  */
 export function createDefaultAIMemory(progress?: UserProgress): AIMemoryStore {
   const initialGrade = progress?.grade || "Lớp 6";
-  const initialName = progress?.displayName || "Học sinh SmartStudy";
+  const initialName = progress?.displayName || "Học sinh Smile";
 
   return {
     userProfile: {
@@ -62,7 +62,7 @@ export function createDefaultAIMemory(progress?: UserProgress): AIMemoryStore {
       {
         id: "msg-init-1",
         role: "model",
-        content: "Chào bạn! Mình là trợ lý gia sư AI của SmartStudy. Mình luôn ghi nhớ mục tiêu, thói quen học tập và đồng hành cùng bạn lâu dài. Hôm nay bạn cần hỗ trợ bài học nào?",
+        content: "Chào bạn! Mình là trợ lý gia sư AI của Smile. Mình luôn ghi nhớ mục tiêu, thói quen học tập và đồng hành cùng bạn lâu dài. Hôm nay bạn cần hỗ trợ bài học nào?",
         timestamp: new Date().toISOString()
       }
     ],

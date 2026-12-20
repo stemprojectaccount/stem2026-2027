@@ -1,6 +1,6 @@
 // A student's first steps after Google sign-in, before the app opens:
 //  1. "Thông tin của bạn": name, grade and a parent's Gmail (optional in support mode).
-//  2. Wait for the parent: they sign in to SmartStudy with that Gmail (parentInvites) or type the 6-digit
+//  2. Wait for the parent: they sign in to Smile with that Gmail (parentInvites) or type the 6-digit
 //     code (linkCodes). Either one adds them to the family → this screen closes by itself.
 //     After 1 minute the student may go in anyway; the parent is told (family alert). Next start: asks again.
 //  Support mode (khó nghe / khó vận động) never waits, and parents do not lock their apps (ParentSync).
@@ -116,7 +116,7 @@ export default function StudentGate({
         <div className={`${card} text-center`}>
           <CheckCircle2 className="mx-auto h-14 w-14 text-[#0d9488]" aria-hidden />
           <h2 id="gate-ok" className="font-display text-2xl font-black text-[#134e4a]">Bố mẹ đã xác nhận!</h2>
-          <p className="text-sm text-slate-600">Chúc bạn học vui với SmartStudy.</p>
+          <p className="text-sm text-slate-600">Chúc bạn học vui với Smile.</p>
         </div>
       </div>
     );
@@ -125,7 +125,7 @@ export default function StudentGate({
     return (
       <InfoForm
         user={user}
-        defaultName={studentName && studentName !== "Học sinh SmartStudy" ? studentName : user.displayName || ""}
+        defaultName={studentName && studentName !== "Học sinh Smile" && studentName !== "Học sinh SmartStudy" ? studentName : user.displayName || ""}
         defaultGrade={grade}
         support={support}
         onDone={(name, g, parentEmail) => {
@@ -137,7 +137,7 @@ export default function StudentGate({
         onSignOut={onSignOut}
       />
     );
-  if (support || skipped) return null;
+  if (support || skipped || !info.parentEmail) return null;
   return (
     <WaitForParent
       studentName={studentName || user.displayName || "Học sinh"}
@@ -186,7 +186,6 @@ function InfoForm({
     const mail = email.trim().toLowerCase();
     if (!n) return setErr("Hãy nhập tên của bạn.");
     if (!grade) return setErr("Hãy chọn lớp của bạn.");
-    if (!mail && !support) return setErr("Hãy nhập Gmail của bố mẹ.");
     if (mail && !isEmail(mail)) return setErr("Gmail chưa đúng, bạn kiểm tra lại nhé.");
     if (mail && mail === (user.email || "").toLowerCase()) return setErr("Đây là Gmail của chính bạn. Hãy nhập Gmail của bố mẹ.");
     setErr(null);
@@ -233,22 +232,21 @@ function InfoForm({
 
         <div className="space-y-1">
           <label htmlFor="gate-parent-email" className="block text-sm font-black text-[#0f766e]">
-            Gmail của bố mẹ{support && <span className="font-bold text-slate-500"> (không bắt buộc)</span>}
+            Gmail của bố mẹ <span className="font-bold text-slate-500">(không bắt buộc)</span>
           </label>
           <input
             id="gate-parent-email"
             type="email"
             inputMode="email"
             autoComplete="off"
+            placeholder="BoMe@gmail.com (có thể bỏ trống)"
             className={input}
             value={email}
             onChange={(e) => setEmail(e.target.value)}
             aria-describedby="gate-parent-email-hint"
           />
           <p id="gate-parent-email-hint" className="text-xs text-slate-600">
-            {support
-              ? "Bố mẹ đăng nhập SmartStudy bằng Gmail này là xem được việc học của bạn."
-              : "Bố mẹ đăng nhập SmartStudy bằng Gmail này để xác nhận, rồi bạn vào học được ngay."}
+            Có thể để trống để vào học ngay. Nếu nhập, bố mẹ đăng nhập Smile bằng Gmail này sẽ kết nối và xem được việc học của bạn.
           </p>
         </div>
 
@@ -332,7 +330,7 @@ function WaitForParent({
             <span className="flex items-center gap-1.5 font-black text-[#0f766e]">
               <Mail className="h-4 w-4" aria-hidden /> Cách 1: đăng nhập bằng Gmail
             </span>
-            Bố mẹ mở SmartStudy, chọn <strong>Phụ huynh</strong>, đăng nhập Google bằng{" "}
+            Bố mẹ mở Smile, chọn <strong>Phụ huynh</strong>, đăng nhập Google bằng{" "}
             {parentEmail ? <strong className="break-all text-[#134e4a]">{parentEmail}</strong> : "Gmail của bố mẹ"}.
           </li>
           <li className="rounded-2xl border border-[#ccfbf1] bg-[#f0fdfa] p-3">
@@ -362,7 +360,7 @@ function WaitForParent({
             <button type="button" onClick={skip} className="flex min-h-[48px] w-full items-center justify-center rounded-2xl border-2 border-[#0d9488] bg-white px-4 font-black text-[#0f766e] hover:bg-[#f0fdfa]">
               Vào học trước
             </button>
-            <p className="text-center text-xs font-bold text-amber-800">SmartStudy sẽ báo cho bố mẹ là bạn vào học khi chưa xác nhận.</p>
+            <p className="text-center text-xs font-bold text-amber-800">Smile sẽ báo cho bố mẹ là bạn vào học khi chưa xác nhận.</p>
           </div>
         )}
 

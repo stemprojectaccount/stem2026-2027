@@ -511,7 +511,7 @@ export const LessonQRCode: React.FC<LessonQRCodeProps> = ({
       ctx.fillStyle = "#e0f2fe";
       ctx.textAlign = "left";
       ctx.fillText(
-        "SmartStudy · Thẻ mã QR bài học",
+        "Smile · Thẻ mã QR bài học",
         cardX + 28,
         cardY + 38
       );
@@ -531,7 +531,7 @@ export const LessonQRCode: React.FC<LessonQRCodeProps> = ({
       ctx.textAlign = "center";
       const titleLines = wrapCanvasText(
         ctx,
-        lessonTitle || "Bài học SmartStudy",
+        lessonTitle || "Bài học Smile",
         cardW - 64,
         2
       );
@@ -735,7 +735,7 @@ export const LessonQRCode: React.FC<LessonQRCodeProps> = ({
             >
               <span className="inline-flex items-center gap-1 truncate">
                 <ImageIcon className="w-3 h-3 text-indigo-600 shrink-0" />
-                <span className="truncate">Logo SmartStudy giữa QR</span>
+                <span className="truncate">Logo Smile giữa QR</span>
               </span>
               <span
                 className={`px-1.5 py-0.2 rounded text-[9px] font-black uppercase shrink-0 ${
@@ -912,7 +912,7 @@ export const LessonQRCode: React.FC<LessonQRCodeProps> = ({
             <span className="w-4 h-4 rounded-md bg-gradient-to-br from-sky-500 to-indigo-600 text-white flex items-center justify-center shrink-0">
               <ImageIcon className="w-2.5 h-2.5" />
             </span>
-            <span>Hiển thị logo SmartStudy ở giữa QR</span>
+            <span>Hiển thị logo Smile ở giữa QR</span>
             <span
               className={`w-8 h-4 rounded-full p-0.5 transition-colors flex items-center ${
                 showLogoOverlay
@@ -1020,7 +1020,7 @@ export const LessonQRCode: React.FC<LessonQRCodeProps> = ({
                 navigator
                   .share({
                     title: lessonTitle,
-                    text: `Ôn tập bài học "${lessonTitle}" trên SmartStudy:`,
+                    text: `Ôn tập bài học "${lessonTitle}" trên Smile:`,
                     url: resolvedShareUrl,
                   })
                   .catch(() => {});

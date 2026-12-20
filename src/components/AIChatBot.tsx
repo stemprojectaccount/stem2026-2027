@@ -33,7 +33,8 @@ import {
   SquarePen,
   ArrowUp,
   WifiOff,
-  Download
+  Download,
+  Square
 } from 'lucide-react';
 import ReactMarkdown from 'react-markdown';
 import { localAnswer, searchKnowledge } from '../lib/localMind';
@@ -386,7 +387,7 @@ export default function AIChatBot({
     });
   }, [themeEmotionInput, selectedMoodTags, themeSortBy]);
 
-  // Active ASCII theme scoped to SmartStudy Chatbox
+  // Active ASCII theme scoped to Smile Chatbox
   const [activeAsciiThemeId, setActiveAsciiThemeId] = useState<string>(() => {
     try {
       const saved = localStorage.getItem('smartstudy_chat_theme_v1');
@@ -500,6 +501,14 @@ export default function AIChatBot({
   const chatWallpaperCanvasRef = useRef<HTMLCanvasElement | null>(null);
   const chatStageContainerRef = useRef<HTMLDivElement | null>(null);
   const messagesEndRef = useRef<HTMLDivElement>(null);
+  const abortControllerRef = useRef<AbortController | null>(null);
+
+  useEffect(() => {
+    return () => {
+      abortControllerRef.current?.abort();
+      abortControllerRef.current = null;
+    };
+  }, []);
 
   const activeAsciiTheme = useMemo(() => {
     return (
@@ -537,7 +546,7 @@ export default function AIChatBot({
     return () => window.removeEventListener('ascii-theme-changed', handleThemeEvent);
   }, [onThemeChange]);
 
-  // Apply an ASCII theme locally inside SmartStudy Chatbox (never mutates global app UI)
+  // Apply an ASCII theme locally inside Smile Chatbox (never mutates global app UI)
   const handleSelectAsciiTheme = (themeId: string) => {
     const cleanId = themeId === 'none' ? 'lagoon' : themeId;
     setActiveAsciiThemeId(cleanId);
@@ -838,10 +847,14 @@ export default function AIChatBot({
     saveThreadsToStorage(filtered);
   };
 
-  const updateActiveThreadTurns = (newTurns: ConversationTurn[], firstUserMsg?: string) => {
+  const updateThreadTurnsById = (
+    targetThreadId: string,
+    newTurns: ConversationTurn[],
+    firstUserMsg?: string
+  ) => {
     setThreads((prev) => {
       const updated = prev.map((t) => {
-        if (t.id !== activeThread.id) return t;
+        if (t.id !== targetThreadId) return t;
         const autoTitle =
           t.turns.length === 0 && firstUserMsg
             ? firstUserMsg.slice(0, 34) + (firstUserMsg.length > 34 ? '…' : '')
@@ -858,6 +871,18 @@ export default function AIChatBot({
     });
   };
 
+  const updateActiveThreadTurns = (newTurns: ConversationTurn[], firstUserMsg?: string) => {
+    updateThreadTurnsById(activeThread.id, newTurns, firstUserMsg);
+  };
+
+  const handleCancelRequest = () => {
+    if (abortControllerRef.current) {
+      abortControllerRef.current.abort();
+      abortControllerRef.current = null;
+    }
+    setIsLoading(false);
+  };
+
   // Send message to /api/chat
   const handleSend = async (e?: React.FormEvent, customText?: string) => {
     if (e) e.preventDefault();
@@ -867,6 +892,7 @@ export default function AIChatBot({
     if (!textToSend.trim() || isLoading) return;
 
     const userMsg = textToSend.trim();
+    const targetThreadId = activeThread.id;
     if (!customText) setMessage('');
     setIsLoading(true);
     setActiveStudioView('chat');
@@ -890,7 +916,7 @@ export default function AIChatBot({
     };
 
     const currentTurns = [...(activeThread?.turns || []), userTurn];
-    updateActiveThreadTurns(currentTurns, userMsg);
+    updateThreadTurnsById(targetThreadId, currentTurns, userMsg);
 
     const updatedWithUser = addConversationTurn(memory, 'user', userMsg);
     setMemory(updatedWithUser);
@@ -899,7 +925,7 @@ export default function AIChatBot({
       const local = await localAnswer(userMsg);
       const id = `m-${Date.now()}`;
       const show = (content: string) =>
-        updateActiveThreadTurns([...currentTurns, { id, role: 'model', content, timestamp: new Date().toISOString() }]);
+        updateThreadTurnsById(targetThreadId, [...currentTurns, { id, role: 'model', content, timestamp: new Date().toISOString() }]);
       // single line breaks become markdown hard breaks so steps and lists keep their lines
       let content = `${note}${local.answer.replace(/\n(?!\n)/g, '  \n')}\n\n*📴 Trả lời ngoại tuyến · ${local.source}*`;
       if (!local.found && isModelDownloaded()) {
@@ -929,6 +955,10 @@ export default function AIChatBot({
       return;
     }
 
+    abortControllerRef.current?.abort();
+    const controller = new AbortController();
+    abortControllerRef.current = controller;
+
     try {
       const promptWithPersona = activePersona.promptPrefix
         ? `${activePersona.promptPrefix}${userMsg}`
@@ -952,9 +982,12 @@ export default function AIChatBot({
       const res = await fetch('/api/chat', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(payload)
+        body: JSON.stringify(payload),
+        signal: controller.signal
       });
       const data = await res.json();
+
+      if (controller.signal.aborted) return;
 
       if (!(data.success && data.reply)) {
         await replyLocally('*AI trên mạng đang bận, mình trả lời bằng kiến thức trong máy:*\n\n');
@@ -970,7 +1003,7 @@ export default function AIChatBot({
       };
 
       const turnsWithAI = [...currentTurns, aiTurn];
-      updateActiveThreadTurns(turnsWithAI);
+      updateThreadTurnsById(targetThreadId, turnsWithAI);
 
       const updatedWithAI = addConversationTurn(updatedWithUser, 'model', aiReply);
       setMemory(updatedWithAI);
@@ -982,7 +1015,8 @@ export default function AIChatBot({
           userMessage: userMsg,
           assistantReply: aiReply,
           currentMemory: updatedWithAI
-        })
+        }),
+        signal: controller.signal
       })
         .then((r) => r.json())
         .then((resData) => {
@@ -991,12 +1025,126 @@ export default function AIChatBot({
           }
         })
         .catch(() => {});
-    } catch {
+    } catch (err: any) {
+      if (err?.name === 'AbortError' || controller.signal.aborted) {
+        return;
+      }
       await replyLocally('*Không kết nối được AI, mình trả lời bằng kiến thức trong máy:*\n\n');
     } finally {
+      if (abortControllerRef.current === controller) {
+        abortControllerRef.current = null;
+      }
       setIsLoading(false);
     }
   };
+
+  const handleSendRef = useRef(handleSend);
+  handleSendRef.current = handleSend;
+  const messageRef = useRef(message);
+  messageRef.current = message;
+  const interimTranscriptRef = useRef(interimTranscript);
+  interimTranscriptRef.current = interimTranscript;
+  const setIsOpenRef = useRef(setIsOpen);
+  setIsOpenRef.current = setIsOpen;
+
+  // Voice hands-free bridge: fill, send, and clear the AI chat input via window events
+  useEffect(() => {
+    const emitResult = (detail: { action: 'fill' | 'send' | 'clear'; ok: boolean; reason?: string; text?: string }) => {
+      window.dispatchEvent(new CustomEvent('smartstudy:chat-result', { detail }));
+    };
+
+    const applyFill = (raw: unknown) => {
+      const incoming = (typeof raw === 'string' ? raw : (raw as { text?: string } | null)?.text || '').trim();
+      setIsOpenRef.current(true);
+      setActiveStudioView('chat');
+      if (!incoming) {
+        emitResult({ action: 'fill', ok: false, reason: 'empty' });
+        return;
+      }
+      const prev = messageRef.current.trim();
+      const next = prev ? `${prev} ${incoming}` : incoming;
+      messageRef.current = next;
+      setMessage(next);
+      window.setTimeout(() => composerRef.current?.focus(), 60);
+      emitResult({ action: 'fill', ok: true, text: next });
+    };
+
+    // Pick up any text dictated (or queued to send) while AIChatBot was still lazy-mounting
+    try {
+      const pending = sessionStorage.getItem('smartstudy_pending_chat_fill');
+      const pendingSend = sessionStorage.getItem('smartstudy_pending_chat_send') === '1';
+      if (pending) {
+        sessionStorage.removeItem('smartstudy_pending_chat_fill');
+        sessionStorage.removeItem('smartstudy_pending_chat_send');
+        if (pendingSend) {
+          setIsOpenRef.current(true);
+          setActiveStudioView('chat');
+          messageRef.current = '';
+          setMessage('');
+          void handleSendRef.current(undefined, pending.trim());
+          emitResult({ action: 'send', ok: true, text: pending.trim() });
+        } else {
+          applyFill(pending);
+        }
+      } else if (pendingSend) {
+        sessionStorage.removeItem('smartstudy_pending_chat_send');
+      }
+    } catch {}
+
+    const onChatFill = (ev: Event) => {
+      applyFill((ev as CustomEvent).detail);
+    };
+
+    const onChatSend = () => {
+      const combined = (
+        interimTranscriptRef.current
+          ? `${messageRef.current} ${interimTranscriptRef.current}`
+          : messageRef.current
+      ).trim();
+      setIsOpenRef.current(true);
+      setActiveStudioView('chat');
+      if (!combined) {
+        emitResult({ action: 'send', ok: false, reason: 'empty' });
+        return;
+      }
+      messageRef.current = '';
+      setMessage('');
+      void handleSendRef.current(undefined, combined);
+      emitResult({ action: 'send', ok: true, text: combined });
+    };
+
+    const onChatClear = () => {
+      messageRef.current = '';
+      setMessage('');
+      emitResult({ action: 'clear', ok: true });
+    };
+
+    window.addEventListener('smartstudy:chat-fill', onChatFill);
+    window.addEventListener('smartstudy:chat-send', onChatSend);
+    window.addEventListener('smartstudy:chat-clear', onChatClear);
+    return () => {
+      window.removeEventListener('smartstudy:chat-fill', onChatFill);
+      window.removeEventListener('smartstudy:chat-send', onChatSend);
+      window.removeEventListener('smartstudy:chat-clear', onChatClear);
+    };
+  }, []);
+
+  // Notify VoiceControl whether AI Chat is open (so hands-free voice stays active for "viết", "gửi ngay", "xoá hết")
+  // and only pauses if the user explicitly starts AIChatBot's own manual dictation mic.
+  useEffect(() => {
+    window.dispatchEvent(
+      new CustomEvent('smartstudy:chat-state', {
+        detail: { open: isOpen, listening: isListening },
+      }),
+    );
+    return () => {
+      window.dispatchEvent(
+        new CustomEvent('smartstudy:chat-state', {
+          detail: { open: false, listening: false },
+        }),
+      );
+    };
+  }, [isOpen, isListening]);
 
   const handleCopyMessage = (id: string, text: string) => {
     try {
@@ -1072,7 +1220,7 @@ export default function AIChatBot({
             className="fixed max-lg:inset-0! max-lg:z-[70]! max-lg:rounded-none! max-lg:border-0! max-lg:h-[100dvh]! top-[58px] sm:top-[64px] bottom-16 sm:bottom-3 left-2 right-2 sm:left-4 sm:right-4 max-w-6xl mx-auto bg-white/98 backdrop-blur-2xl border border-slate-200/90 rounded-2xl sm:rounded-3xl shadow-[0_20px_50px_-10px_rgba(15,23,42,0.32)] flex flex-col overflow-hidden text-slate-900 z-20"
           >
             {/* =====================================================================
-                TOP HEADER BAR (SmartStudy Assistant Workspace)
+                TOP HEADER BAR (Smile Assistant Workspace)
                 ===================================================================== */}
             <header
               style={{ background: activeAsciiTheme.headerBg }}
@@ -1097,7 +1245,7 @@ export default function AIChatBot({
                   <div className="min-w-0">
                     <div className="flex items-center gap-2">
                       <span className="font-display font-extrabold text-sm sm:text-base tracking-tight text-white truncate">
-                        SmartStudy
+                        Smile
                       </span>
                     </div>
                     <div className="flex items-center gap-2 text-[10px] text-white/85 font-medium truncate">
@@ -1129,8 +1277,8 @@ export default function AIChatBot({
                   type="button"
                   onClick={() => setIsOpen(false)}
                   className="p-2 max-lg:w-11! max-lg:h-11! max-lg:flex! max-lg:items-center! max-lg:justify-center! max-lg:bg-transparent! max-lg:border-transparent! rounded-xl bg-white/12 hover:bg-rose-500/80 text-white border border-white/20 cursor-pointer transition-colors"
-                  title="Đóng SmartStudy (Esc)"
-                  aria-label="Đóng SmartStudy"
+                  title="Đóng Smile (Esc)"
+                  aria-label="Đóng Smile"
                 >
                   <X className="w-4 h-4" />
                 </button>
@@ -1177,7 +1325,7 @@ export default function AIChatBot({
                     {/* Studio View Switcher */}
                     <div className="space-y-1">
                       <div className="px-2 text-[10px] font-extrabold uppercase tracking-wider text-slate-500">
-                        Không gian SmartStudy
+                        Không gian Smile
                       </div>
                       <button
                         type="button"
@@ -1193,7 +1341,7 @@ export default function AIChatBot({
                             className="w-4 h-4"
                             style={{ color: activeAsciiTheme.accent }}
                           />
-                          <span>Trò chuyện SmartStudy</span>
+                          <span>Trò chuyện Smile</span>
                         </span>
                         <span className="font-mono text-[10px] text-slate-500">
                           {displayedTurns.length}
@@ -1368,7 +1516,7 @@ export default function AIChatBot({
                                           >
                                             AI
                                           </span>
-                                          SmartStudy
+                                          Smile
                                         </div>
                                       )}
                                       <div className="prose-custom text-xs sm:text-[13px] max-lg:text-[15px]! max-lg:leading-[1.65]! text-slate-800">
@@ -1527,7 +1675,7 @@ export default function AIChatBot({
                                   handleSend();
                                 }
                               }}
-                              aria-label="Câu hỏi cho SmartStudy"
+                              aria-label="Câu hỏi cho Smile"
                               placeholder={isListening ? 'Đang nghe…' : 'Nhập câu hỏi của em…'}
                               disabled={isLoading}
                               enterKeyHint={isPhone ? 'enter' : 'send'}
@@ -1627,26 +1775,37 @@ export default function AIChatBot({
                                   {isListening ? <MicOff className="w-4 h-4" /> : <Mic className="w-4 h-4" />}
                                 </button>
 
-                                <button
-                                  type="submit"
-                                  disabled={isLoading || (!message.trim() && !interimTranscript)}
-                                  style={{
-                                    backgroundColor: activeAsciiTheme.accent,
-                                    color: activeAsciiTheme.contrastText
-                                  }}
-                                  className="p-2 sm:px-3 sm:py-2 max-lg:w-10! max-lg:h-10! max-lg:justify-center! rounded-full font-bold text-xs inline-flex items-center gap-1.5 disabled:opacity-40 disabled:cursor-not-allowed shadow-md hover:brightness-110 active:scale-95 transition-all cursor-pointer"
-                                  title="Gửi câu hỏi (Enter)"
-                                  aria-label="Gửi"
-                                >
-                                  {isLoading ? (
-                                    <Loader2 className="w-4 h-4 animate-spin" />
-                                  ) : isPhone ? (
-                                    <ArrowUp className="w-5 h-5" strokeWidth={2.5} />
-                                  ) : (
-                                    <Send className="w-4 h-4" />
-                                  )}
-                                  <span className="hidden lg:inline">Gửi</span>
-                                </button>
+                                {isLoading ? (
+                                  <button
+                                    type="button"
+                                    onClick={handleCancelRequest}
+                                    className="p-2 sm:px-3 sm:py-2 max-lg:w-10! max-lg:h-10! max-lg:justify-center! rounded-full font-bold text-xs inline-flex items-center gap-1.5 bg-rose-600 text-white hover:bg-rose-700 shadow-md active:scale-95 transition-all cursor-pointer"
+                                    title="Dừng trả lời"
+                                    aria-label="Dừng"
+                                  >
+                                    <Square className="w-3.5 h-3.5 fill-current" />
+                                    <span className="hidden lg:inline">Dừng</span>
+                                  </button>
+                                ) : (
+                                  <button
+                                    type="submit"
+                                    disabled={!message.trim() && !interimTranscript}
+                                    style={{
+                                      backgroundColor: activeAsciiTheme.accent,
+                                      color: activeAsciiTheme.contrastText
+                                    }}
+                                    className="p-2 sm:px-3 sm:py-2 max-lg:w-10! max-lg:h-10! max-lg:justify-center! rounded-full font-bold text-xs inline-flex items-center gap-1.5 disabled:opacity-40 disabled:cursor-not-allowed shadow-md hover:brightness-110 active:scale-95 transition-all cursor-pointer"
+                                    title="Gửi câu hỏi (Enter)"
+                                    aria-label="Gửi"
+                                  >
+                                    {isPhone ? (
+                                      <ArrowUp className="w-5 h-5" strokeWidth={2.5} />
+                                    ) : (
+                                      <Send className="w-4 h-4" />
+                                    )}
+                                    <span className="hidden lg:inline">Gửi</span>
+                                  </button>
+                                )}
                               </div>
                             </div>
                           </form>
@@ -1744,7 +1903,7 @@ export default function AIChatBot({
                             </span>
                           </div>
                           <h3 className="font-display font-black text-base sm:text-lg text-slate-900 mt-1">
-                            Kho giao diện ASCII trong SmartStudy
+                            Kho giao diện ASCII trong Smile
                           </h3>
                           <p className="text-xs text-slate-600">
                             Chọn bất kỳ chủ đề nào bên dưới để đổi ngay dải màu và hình nền ASCII động trong khung Chatbox trợ lý học tập.

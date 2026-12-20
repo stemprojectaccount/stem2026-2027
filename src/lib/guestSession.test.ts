@@ -116,9 +116,9 @@ test("shouldShowPortal hides portal for guest sessions unless explicitly opened"
 });
 
 test("getHeaderAccountName displays guest label unless learner set a custom name", () => {
-  assert.equal(getHeaderAccountName("Học sinh SmartStudy", false, true), "Chế độ khách");
+  assert.equal(getHeaderAccountName("Học sinh Smile", false, true), "Chế độ khách");
   assert.equal(getHeaderAccountName("", false, true), "Chế độ khách");
   assert.equal(getHeaderAccountName("Minh Anh", false, true), "Minh Anh");
-  assert.equal(getHeaderAccountName("Học sinh SmartStudy", true, false), "Học sinh SmartStudy");
+  assert.equal(getHeaderAccountName("Học sinh Smile", true, false), "Học sinh Smile");
   assert.equal(getHeaderAccountName("", false, false), "Tài khoản");
 });

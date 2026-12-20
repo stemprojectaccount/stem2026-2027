@@ -106,7 +106,7 @@ export default function Profile({
   const previewModel = modelView === "whale" ? {
     model: "/models/whale.glb",
     fallbackSrc: "/mascots/whale/great.webp",
-    label: "Cá voi SmartStudy đội mũ tốt nghiệp",
+    label: "Cá voi Smile đội mũ tốt nghiệp",
   } : {
     model: `/models/pet-${getPetKey(previewPetIdx)}.glb`,
     fallbackSrc: getPetImageSrc(previewPetIdx),
@@ -117,7 +117,7 @@ export default function Profile({
     {
       id: "badge-1",
       title: "Học Sinh Mới",
-      description: "Gia nhập giảng đường SmartStudy",
+      description: "Gia nhập giảng đường Smile",
       emoji: "🎒",
       unlocked: true,
       color: "linear-gradient(145deg,#0d9488,#0f766e)"
@@ -176,7 +176,7 @@ export default function Profile({
   const [selectedFile, setSelectedFile] = useState<File | null>(null);
   const [previewUrl, setPreviewUrl] = useState<string | null>(null);
   const [editDisplayName, setEditDisplayName] = useState<string>(
-    progress.displayName || (user ? user.displayName : "Học sinh SmartStudy") || "Học sinh SmartStudy"
+    progress.displayName || (user ? user.displayName : "Học sinh Smile") || "Học sinh Smile"
   );
   const [editNickname, setEditNickname] = useState<string>(progress.nickname || "");
   const [editTitleBadge, setEditTitleBadge] = useState<string>(
@@ -186,7 +186,7 @@ export default function Profile({
 
   React.useEffect(() => {
     setEditDisplayName(
-      progress.displayName || (user ? user.displayName : "Học sinh SmartStudy") || "Học sinh SmartStudy"
+      progress.displayName || (user ? user.displayName : "Học sinh Smile") || "Học sinh Smile"
     );
     setEditNickname(progress.nickname || "");
     setEditTitleBadge(progress.titleBadge || "🌟 Thủ Khoa Tương Lai");
@@ -377,7 +377,7 @@ export default function Profile({
         }
       }
 
-      const cleanedName = editDisplayName.trim() || "Học sinh SmartStudy";
+      const cleanedName = editDisplayName.trim() || "Học sinh Smile";
       const cleanedNickname = editNickname.trim();
 
       await persistProfileUpdates(
@@ -541,7 +541,7 @@ export default function Profile({
             {/* Trạng thái tên + biệt danh xem trực tiếp dưới ảnh */}
             <div className="mt-2.5 space-y-0.5 max-w-full px-5">
               <h2 className="font-display font-extrabold text-[22px] leading-tight text-slate-900 truncate">
-                {editDisplayName || "Học sinh SmartStudy"}
+                {editDisplayName || "Học sinh Smile"}
               </h2>
               {editNickname.trim() ? (
                 <p className="text-xs font-bold text-blue-600 truncate">
@@ -1113,7 +1113,7 @@ export default function Profile({
                       <span className="text-[10px] bg-sky-200 text-sky-800 font-extrabold px-1.5 py-0.2 rounded">Ngoại tuyến</span>
                     </span>
                     <span className="text-[10px] text-sky-700 font-medium">
-                      Đã đạt hạn mức đồng bộ. SmartStudy tiếp tục lưu tiến độ trên trình duyệt này.
+                      Đã đạt hạn mức đồng bộ. Smile tiếp tục lưu tiến độ trên trình duyệt này.
                     </span>
                   </div>
                 </div>

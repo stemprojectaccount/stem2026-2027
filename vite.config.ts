@@ -19,6 +19,27 @@ export default defineConfig(() => {
       'import.meta.env.VITE_GOOGLE_WEB_CLIENT_ID': JSON.stringify(readGoogleWebClientId()),
     },
     plugins: [react(), tailwindcss()],
+    build: {
+      target: ['es2020', 'chrome87', 'safari14'],
+      cssTarget: ['chrome87', 'safari14'],
+      sourcemap: false,
+      reportCompressedSize: false,
+      chunkSizeWarningLimit: 1500,
+      rollupOptions: {
+        output: {
+          manualChunks(id) {
+            if (!id.includes('node_modules')) return undefined;
+            if (id.includes('/three/') || id.includes('/@react-three/') || id.includes('/three-stdlib/')) return 'vendor-3d';
+            if (id.includes('/firebase/') || id.includes('/@firebase/')) return 'vendor-firebase';
+            if (id.includes('/recharts/') || id.includes('/d3-') || id.includes('/d3/')) return 'vendor-charts';
+            if (id.includes('/docx/') || id.includes('/jspdf/') || id.includes('/html2canvas/') || id.includes('/mammoth/')) return 'vendor-docs';
+            if (id.includes('/katex/') || id.includes('/konva/') || id.includes('/react-konva/')) return 'vendor-math-canvas';
+            if (id.includes('/hls.js/')) return 'vendor-media';
+            return undefined;
+          },
+        },
+      },
+    },
     resolve: {
       alias: {
         '@': path.resolve(__dirname, '.'),

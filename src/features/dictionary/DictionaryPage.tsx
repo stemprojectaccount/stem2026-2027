@@ -100,7 +100,9 @@ export default function DictionaryPage({ initialQuery, startReview }: { initialQ
   }, [refreshHistory, refreshWordbook]);
 
   const run = useCallback(
-    async (query: string) => {
+    async (query: string, overrideFrom?: Lang, overrideTo?: "vi" | "en") => {
+      const activeFrom = overrideFrom ?? from;
+      const activeTo = overrideTo ?? to;
       const q = query.trim();
       const id = ++reqId.current;
       setError(null);
@@ -114,8 +116,8 @@ export default function DictionaryPage({ initialQuery, startReview }: { initialQ
       setLoading(true);
       try {
         // Vietnamese word → English equivalents (offline dictionary)
-        if (isViWordQuery(q, from)) {
-          if (from === "auto") {
+        if (isViWordQuery(q, activeFrom)) {
+          if (activeFrom === "auto") {
             setDetectedSource("vi");
             setTo("en");
           }
@@ -132,8 +134,8 @@ export default function DictionaryPage({ initialQuery, startReview }: { initialQ
           }
         }
         // Single English word/phrase → dictionary (unless the student chose Vietnamese → English)
-        if (isDictionaryQuery(q) && from !== "vi" && !looksVietnamese(q)) {
-          if (from === "auto") {
+        if (isDictionaryQuery(q) && activeFrom !== "vi" && !looksVietnamese(q)) {
+          if (activeFrom === "auto") {
             setDetectedSource("en");
             setTo("vi");
           }
@@ -147,15 +149,15 @@ export default function DictionaryPage({ initialQuery, startReview }: { initialQ
           addHistory({ q: e.word, kind: "word" }).then(refreshHistory);
         } else {
           // auto-detect: Vietnamese text always goes to English, English text to Vietnamese
-          const src: Lang = from === "auto" ? (looksVietnamese(q) ? "vi" : "en") : from;
-          const dst: "vi" | "en" = src === "vi" ? "en" : src === "en" ? "vi" : to;
-          if (from === "auto") {
+          const src: Lang = activeFrom === "auto" ? (looksVietnamese(q) ? "vi" : "en") : activeFrom;
+          const dst: "vi" | "en" = src === "vi" ? "en" : src === "en" ? "vi" : activeTo;
+          if (activeFrom === "auto") {
             setDetectedSource(src === "vi" ? "vi" : "en");
             setTo(dst);
           }
           const result = await translateText(q, src, dst);
           if (id !== reqId.current) return;
-          if (from === "auto") {
+          if (activeFrom === "auto") {
             const resolvedSrc: "vi" | "en" =
               result.detectedLang === "vi" || result.detectedLang === "en"
                 ? result.detectedLang
@@ -236,10 +238,17 @@ export default function DictionaryPage({ initialQuery, startReview }: { initialQ
   };
 
   const swap = () => {
-    const nextTo = to === "vi" ? "en" : "vi";
-    setFrom(to);
+    const nextFrom: Lang = to;
+    const nextTo: "vi" | "en" = to === "vi" ? "en" : "vi";
+    setFrom(nextFrom);
     setTo(nextTo);
-    if (translation) setText(translation.result.translation);
+    if (translation) {
+      const nextText = translation.result.translation.slice(0, MAX_CHARS);
+      setText(nextText);
+      void run(nextText, nextFrom, nextTo);
+    } else if (text.trim()) {
+      void run(text, nextFrom, nextTo);
+    }
   };
 
   const filtered = wordbook.filter((w) => filter === "all" || w.status === filter);

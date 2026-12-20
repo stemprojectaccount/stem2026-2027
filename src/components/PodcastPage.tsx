@@ -221,7 +221,7 @@ export default function PodcastPage({
         subject: selectedSubject,
         grade: selectedGrade,
         topic: customTopic,
-        summary: "Kịch bản ôn tập nhanh do trợ lý học tập SmartStudy tạo.",
+        summary: "Kịch bản ôn tập nhanh do trợ lý học tập Smile tạo.",
         durationMinutes: 3,
         createdAt: new Date().toISOString(),
         listened: false,
@@ -275,6 +275,22 @@ export default function PodcastPage({
 
   const handleClaimQuizReward = () => {
     if (quizClaimed || !currentEpisode) return;
+    const mainEl = typeof document !== "undefined" ? document.getElementById("main_content_scroll") : null;
+    const savedMainTop = mainEl ? mainEl.scrollTop : null;
+    const savedWinY = typeof window !== "undefined" ? window.scrollY : 0;
+    const restore = () => {
+      const m = document.getElementById("main_content_scroll");
+      if (m && savedMainTop !== null && Math.abs(m.scrollTop - savedMainTop) > 1) {
+        m.scrollTop = savedMainTop;
+      }
+      if (Math.abs(window.scrollY - savedWinY) > 1) {
+        window.scrollTo({ top: savedWinY, behavior: "auto" });
+      }
+    };
+    if (document.activeElement instanceof HTMLElement) {
+      document.activeElement.blur();
+    }
+
     setQuizClaimed(true);
 
     const bonusXP = 15;
@@ -289,6 +305,13 @@ export default function PodcastPage({
     if (triggerSuccessMessage) {
       triggerSuccessMessage(`Chúc mừng bạn đã nhận +${bonusXP} XP và +${bonusCoins} Xu từ Podcast!`);
     }
+    queueMicrotask(restore);
+    requestAnimationFrame(() => {
+      restore();
+      requestAnimationFrame(restore);
+    });
+    window.setTimeout(restore, 80);
+    window.setTimeout(restore, 220);
   };
 
   return (

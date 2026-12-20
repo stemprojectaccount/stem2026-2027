@@ -1,7 +1,7 @@
-// Guest mode session helpers: lets learners use SmartStudy locally without Google sign-in.
+// Guest mode session helpers: lets learners use Smile locally without Google sign-in.
 
 export const GUEST_SESSION_KEY = "smartstudy_guest_mode";
-const DEFAULT_DISPLAY_NAME = "Học sinh SmartStudy";
+const DEFAULT_DISPLAY_NAME = "Học sinh Smile";
 
 export interface StorageLike {
   getItem(key: string): string | null;

@@ -1,5 +1,6 @@
 import React, { useState, useEffect, useRef, useCallback } from "react";
 import { Mic, MicOff, X, CheckCircle2, GraduationCap, StickyNote, BookOpen, Layers, LayoutDashboard, Volume2, Play, AlertCircle } from "lucide-react";
+import { stopAllAudio, unlockAudioOnUserGesture } from "../lib/voice/audioCoordinator";
 
 export interface VoiceCommandOverlayProps {
   isOpen: boolean;
@@ -42,6 +43,7 @@ export default function VoiceCommandOverlay({
 
   const recognitionRef = useRef<any>(null);
   const feedbackTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const audioEndTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   const overlayContainerRef = useRef<HTMLDivElement>(null);
 
   const isSpeechSupported =
@@ -213,6 +215,10 @@ export default function VoiceCommandOverlay({
   );
 
   const stopVoiceRecognition = useCallback(() => {
+    if (audioEndTimerRef.current) {
+      clearTimeout(audioEndTimerRef.current);
+      audioEndTimerRef.current = null;
+    }
     if (recognitionRef.current) {
       try {
         recognitionRef.current.onend = null;
@@ -226,6 +232,8 @@ export default function VoiceCommandOverlay({
 
   const startVoiceRecognition = useCallback(
     (langOverride?: "en-US" | "vi-VN") => {
+      unlockAudioOnUserGesture();
+      stopAllAudio();
       setVoiceError(null);
       if (!isSpeechSupported) {
         setVoiceError(
@@ -322,7 +330,11 @@ export default function VoiceCommandOverlay({
 
         recognition.onaudioend = () => {
           if (recognitionRef.current !== recognition) return;
-          window.setTimeout(() => {
+          if (audioEndTimerRef.current) {
+            clearTimeout(audioEndTimerRef.current);
+          }
+          audioEndTimerRef.current = setTimeout(() => {
+            audioEndTimerRef.current = null;
             if (recognitionRef.current === recognition) {
               setIsListening(false);
               setInterimTranscript("");

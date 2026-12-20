@@ -167,8 +167,8 @@ export function createEssayWordDocument(title: string, content: string): Documen
   }
 
   return new Document({
-    creator: 'SmartStudy',
-    title: trimmedTitle || 'Bài viết SmartStudy',
+    creator: 'Smile',
+    title: trimmedTitle || 'Bài viết Smile',
     sections: [
       {
         properties: {

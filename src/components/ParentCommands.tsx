@@ -1,5 +1,5 @@
 // Student device: listens (realtime) to the family document for the parent's instant commands.
-//  - "Khoá ngay": a full-screen lock over SmartStudy (Windows: the whole screen is locked too).
+//  - "Khoá ngay": a full-screen lock over Smile (Windows: the whole screen is locked too).
 //    If the parent allows it, the child can study (questions → lesson → quiz) to unlock early.
 //  - Messages / reminders: pop up at once; the child marks them read or sends a quick reply.
 import React, { useEffect, useMemo, useRef, useState } from "react";

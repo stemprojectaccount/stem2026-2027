@@ -7,7 +7,7 @@
 //   3. offline banks: Math 6–9 (pixelVanguardQuestions) and 7 subjects (studyGateBank)
 //   4. the student's word book (Tra từ & Dịch) for English vocabulary
 // Prefetches so a game never waits, and never fails: if everything else is gone it reuses the bank.
-import { bankQuestions, GATE_SUBJECTS, type GateQuestion } from "../../data/studyGateBank";
+import { bankQuestions, GATE_SUBJECTS, isValidGateQuestion, type GateQuestion } from "../../data/studyGateBank";
 import { normalizeQuestionKey } from "../../data/gameCurriculum";
 import { loadSeen, rememberSeen } from "./questionMemory";
 import type { WordBookItem } from "../../features/dictionary/types";
@@ -75,7 +75,9 @@ const ORDER_BOUND = /tất cả|cả hai|cả [a-d] và|[a-d] và [a-d]|các (ý
 function reshuffle(q: GameQuestion, rnd: () => number): GameQuestion {
   if (q.options.some((o) => ORDER_BOUND.test(o))) return q;
   const order = shuffle(q.options.map((_, i) => i), rnd);
-  return { ...q, options: order.map((i) => q.options[i]), correctIndex: order.indexOf(q.correctIndex) };
+  const nextCorrect = order.indexOf(q.correctIndex);
+  if (nextCorrect < 0) return q;
+  return { ...q, options: order.map((i) => q.options[i]), correctIndex: nextCorrect };
 }
 
 async function defaultFetchAi(body: Record<string, unknown>): Promise<GateQuestion[]> {
@@ -104,17 +106,20 @@ async function defaultLoadWordbook(): Promise<WordBookItem[]> {
 }
 
 function fromGate(q: GateQuestion, grade: string, difficulty: Difficulty, source: "bank" | "ai", subject: GameSubject): GameQuestion | null {
-  if (!q?.question || !Array.isArray(q.options) || q.options.length < 2) return null;
-  if (!(q.correctIndex >= 0 && q.correctIndex < q.options.length)) return null;
+  if (!isValidGateQuestion(q)) return null;
+  const options = q.options.map((o) => String(o).trim());
+  const prompt = q.question.trim();
+  const explanation = (q.explanation || "").trim() || `Đáp án đúng là: ${options[q.correctIndex]}.`;
   return {
     id: `${source}-${q.id || Math.random().toString(36).slice(2)}`,
     subject,
     grade,
+    topic: q.topic,
     difficulty,
-    prompt: q.question,
-    options: q.options.map(String),
+    prompt,
+    options,
     correctIndex: q.correctIndex,
-    explanation: q.explanation || "",
+    explanation,
     source,
   };
 }
@@ -171,10 +176,10 @@ export function createQuestionSource(opts: SourceOptions): QuestionSource {
     if (opts.subject === "wordbook") {
       list = wordbookQuestions(await loadWb().catch(() => []), opts.grade, rnd);
     } else {
-      list = bankQuestions(opts.subject, opts.grade)
+      list = bankQuestions(opts.subject, opts.grade, opts.difficulty)
         .map((q) => fromGate(q, opts.grade, opts.difficulty, "bank", opts.subject))
         .filter((q): q is GameQuestion => !!q);
-      // The fixed bank is small (8–30 questions): add generated questions so games do not repeat
+      // Add grade- & difficulty-separated generated questions so games stay rich without blurring difficulty tiers
       if (opts.generate !== false) {
         const { generatedQuestions } = await import("./offlineGenerators");
         const gen = await generatedQuestions(opts.subject, opts.grade, opts.difficulty, 60, rnd).catch(() => [] as GameQuestion[]);

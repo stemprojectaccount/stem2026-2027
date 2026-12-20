@@ -22,7 +22,7 @@ export default function DesktopWindowControls({ bridge, showStrip }: { bridge: B
     <>
       {showStrip && (
         <div className="wc-drag-strip" onDoubleClick={() => bridge.toggleMaximize()}>
-          <span className="wc-strip-title">SmartStudy</span>
+          <span className="wc-strip-title">Smile</span>
         </div>
       )}
       <div className="wc-root" role="toolbar" aria-label="Điều khiển cửa sổ">

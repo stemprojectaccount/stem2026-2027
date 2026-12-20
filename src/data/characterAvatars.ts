@@ -4,14 +4,14 @@ export interface CharacterAvatar {
   id: string;
   name: string;
   src: string;
-  group: "Cá voi SmartStudy" | "Linh thú trưởng thành" | "Nhân vật trò chơi";
+  group: "Cá voi Smile" | "Linh thú trưởng thành" | "Nhân vật trò chơi";
 }
 
 export const CHARACTER_AVATARS: CharacterAvatar[] = [
-  { id: "whale-hello", name: "Cá voi chào bạn", src: "/mascots/whale/hello.webp", group: "Cá voi SmartStudy" },
-  { id: "whale-great", name: "Cá voi tốt nghiệp", src: "/mascots/whale/great.webp", group: "Cá voi SmartStudy" },
-  { id: "whale-thinking", name: "Cá voi suy nghĩ", src: "/mascots/whale/thinking.webp", group: "Cá voi SmartStudy" },
-  { id: "whale-rest", name: "Cá voi thư giãn", src: "/mascots/whale/rest.webp", group: "Cá voi SmartStudy" },
+  { id: "whale-hello", name: "Cá voi chào bạn", src: "/mascots/whale/hello.webp", group: "Cá voi Smile" },
+  { id: "whale-great", name: "Cá voi tốt nghiệp", src: "/mascots/whale/great.webp", group: "Cá voi Smile" },
+  { id: "whale-thinking", name: "Cá voi suy nghĩ", src: "/mascots/whale/thinking.webp", group: "Cá voi Smile" },
+  { id: "whale-rest", name: "Cá voi thư giãn", src: "/mascots/whale/rest.webp", group: "Cá voi Smile" },
   { id: "cat-4", name: "Mèo hoàng gia", src: "/mascots/pets/cat-4.webp", group: "Linh thú trưởng thành" },
   { id: "dino-4", name: "Rồng ngọc", src: "/mascots/pets/dino-4.webp", group: "Linh thú trưởng thành" },
   { id: "fox-4", name: "Cáo thiên hà", src: "/mascots/pets/fox-4.webp", group: "Linh thú trưởng thành" },

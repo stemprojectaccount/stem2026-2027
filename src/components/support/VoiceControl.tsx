@@ -1,7 +1,7 @@
 // Hands-free Voice Assistant (active ONLY after the user has entered the app via Guest or Google sign-in;
 // NEVER mounted on the auth/lobby screen).
-// Strictly wake-first: the user must call "Này SmartStudy" / "Hey SmartStudy" (or the short easy alias
-// "Này Smart" / "Hey Smart" / "OK Smart") before waking up. Supports both Vietnamese (vi-VN) and English (en-US)
+// Strictly wake-first: the user must call "Này Smile" / "Hey Smile" / "Smile ơi"
+// before waking up. Supports both Vietnamese (vi-VN) and English (en-US)
 // recognition with 5-alternative matching, fast interim wake feedback, echo suppression, slow lesson auto-scroll,
 // direct section navigation, and context-aware bilingual AI Q&A.
 import React, { useCallback, useEffect, useReducer, useRef, useState } from "react";
@@ -26,9 +26,27 @@ import {
   writeDismissedThisSession,
 } from "../../lib/voice/micPermissionFsm";
 import { VoiceEqualizer } from "../ui/MotionPrimitives";
+import { prepareSpeechText } from "../../lib/voice/bilingualTts";
+import { unlockAudioOnUserGesture } from "../../lib/voice/audioCoordinator";
+import {
+  getScrollerViewportHeight,
+  isAutoScrolling,
+  scaleAutoSpeed,
+  smoothScrollBy,
+  smoothScrollToEdge,
+  startAutoScroll,
+  stopAutoScroll,
+  subscribeAutoScroll,
+} from "../../lib/voice/slowScroll";
 
 export const ASK_AI_EVENT = "smartstudy:ask-ai";
 export const PENDING_ASK_KEY = "smartstudy_pending_ask";
+export const CHAT_FILL_EVENT = "smartstudy:chat-fill";
+export const CHAT_SEND_EVENT = "smartstudy:chat-send";
+export const CHAT_CLEAR_EVENT = "smartstudy:chat-clear";
+export const CHAT_RESULT_EVENT = "smartstudy:chat-result";
+const PENDING_CHAT_FILL_KEY = "smartstudy_pending_chat_fill";
+const PENDING_CHAT_SEND_KEY = "smartstudy_pending_chat_send";
 const VOICE_LANG_KEY = "smartstudy_voice_lang";
 
 export type VoiceLang = "vi-VN" | "en-US";
@@ -43,11 +61,9 @@ export interface VoiceControlProps {
 }
 
 const AWAKE_MS = 18_000;
+const HANDS_FREE_AWAKE_MS = 60_000;
 const ECHO_COOLDOWN_MS = 750;
 const INTERIM_WAKE_SETTLE_MS = 900;
-const DEFAULT_SLOW_SCROLL_PX_PER_SEC = 28;
-const MIN_SLOW_SCROLL_PX_PER_SEC = 14;
-const MAX_SLOW_SCROLL_PX_PER_SEC = 76;
 
 function readSavedVoiceLang(): VoiceLang {
   try {
@@ -113,32 +129,45 @@ export function findControl(name: string, root: ParentNode = document): HTMLElem
   return hits[0]?.el ?? null;
 }
 
-/** Picks the primary scrollable element currently on screen (lesson container, modal, or main viewport). */
-function getActiveScrollTarget(): HTMLElement | Window {
-  const main = document.getElementById("main_content_scroll");
-  if (main && main.scrollHeight > main.clientHeight + 24) return main;
-  const docEl = document.scrollingElement as HTMLElement | null;
-  if (docEl && docEl.scrollHeight > docEl.clientHeight + 24) return docEl;
-  return window;
+interface ChatEventResult {
+  action: "fill" | "send" | "clear";
+  ok: boolean;
+  reason?: string;
+  text?: string;
 }
 
-function scrollStep(deltaY: number) {
-  const target = getActiveScrollTarget();
-  if (target instanceof HTMLElement) {
-    target.scrollBy({ top: deltaY, behavior: "smooth" });
-  } else {
-    window.scrollBy({ top: deltaY, behavior: "smooth" });
+function dispatchChatEvent(eventName: string, detail?: unknown): ChatEventResult | null {
+  if (typeof window === "undefined") return null;
+  let captured: ChatEventResult | null = null;
+  const onResult = (ev: Event) => {
+    captured = (ev as CustomEvent<ChatEventResult>).detail || null;
+  };
+  window.addEventListener(CHAT_RESULT_EVENT, onResult);
+  try {
+    window.dispatchEvent(new CustomEvent(eventName, { detail }));
+  } finally {
+    window.removeEventListener(CHAT_RESULT_EVENT, onResult);
   }
+  return captured;
 }
 
-function scrollToEdge(edge: "top" | "bottom") {
-  const target = getActiveScrollTarget();
-  if (target instanceof HTMLElement) {
-    target.scrollTo({ top: edge === "top" ? 0 : target.scrollHeight, behavior: "smooth" });
-  } else {
-    const top = edge === "top" ? 0 : document.documentElement.scrollHeight;
-    window.scrollTo({ top, behavior: "smooth" });
+/** Extracts text after "viết" / "nhập" from the raw free-recognition string, keeping Vietnamese accents. */
+function extractDictatedText(rawText: string): string {
+  const trimmed = rawText.trim();
+  if (!trimmed) return "";
+  const tokens = trimmed.split(/\s+/);
+  const scanLimit = Math.min(tokens.length, 8);
+  for (let i = 0; i < scanLimit; i += 1) {
+    const folded = fold(tokens[i]);
+    if (folded === "viet" || folded === "nhap") {
+      return tokens
+        .slice(i + 1)
+        .join(" ")
+        .replace(/^[,.:;!?-\s]+/, "")
+        .trim();
+    }
   }
+  return "";
 }
 
 /** Direct section navigation map (Vietnamese + English) so voice works even when dropdown menus are closed. */
@@ -251,15 +280,18 @@ const SECTION_ROUTES: {
 
 export interface CommandHandlers {
   lang?: VoiceLang;
+  rawText?: string;
   onNavigateTab?: (tabId: string) => void;
   onOpenAIChat?: () => void;
   onOpenSettings?: () => void;
   onGoBack?: () => void;
   onSwitchLang?: (lang: VoiceLang) => string;
   onStartSlowScroll?: (direction: 1 | -1) => string;
-  onAdjustSlowScroll?: (delta: number) => string;
+  onScaleSlowScroll?: (factor: number) => string;
   onStopSlowScroll?: () => string;
   onStopAllAudio?: () => string;
+  onShowHelp?: () => void;
+  onHandsFreeCommand?: (opts?: { textOnly?: boolean }) => void;
 }
 
 /** Runs one spoken command (Vietnamese or English); returns spoken confirmation, or null when it's a study question. */
@@ -284,67 +316,151 @@ export function runVoiceCommand(raw: string, handlers: CommandHandlers = {}): st
     return handlers.onSwitchLang ? handlers.onSwitchLang("vi-VN") : "Đã chuyển sang chế độ giọng tiếng Việt.";
   }
 
-  // 1. Stop audio / stop scrolling immediately
+  // 0.5. Voice command help ("có lệnh gì" / "trợ giúp")
+  if (/\b(?:co lenh gi|nhung lenh gi|lenh nao|tro giup|huong dan lenh|xem lenh|danh sach lenh|what commands|voice help|help)\b/.test(said)) {
+    handlers.onShowHelp?.();
+    handlers.onHandsFreeCommand?.();
+    return en ? "Opened the voice commands list." : "Mình đã mở danh sách lệnh giọng nói.";
+  }
+
+  // 1. Voice dictation & send/clear controls for AI Chat
+  if (/^(?:viet|nhap)\b/.test(said)) {
+    handlers.onHandsFreeCommand?.();
+    const content = extractDictatedText(handlers.rawText || raw);
+    handlers.onOpenAIChat?.();
+    if (!content) {
+      return en ? "What question would you like me to write?" : "Bạn muốn viết câu hỏi gì? Hãy nói viết rồi nội dung câu hỏi nhé.";
+    }
+    const res = dispatchChatEvent(CHAT_FILL_EVENT, content);
+    if (!res) {
+      try {
+        sessionStorage.setItem(PENDING_CHAT_FILL_KEY, content);
+      } catch {}
+    }
+    return en ? "Written to the question box. Say send now to submit." : "Đã viết vào ô câu hỏi. Nói gửi ngay để gửi nhé.";
+  }
+
+  if (/^(?:xoa het|xoa cau hoi|xoa o cau hoi|xoa chu|clear all|clear question|clear input)\b/.test(said)) {
+    handlers.onHandsFreeCommand?.();
+    try {
+      sessionStorage.removeItem(PENDING_CHAT_FILL_KEY);
+      sessionStorage.removeItem(PENDING_CHAT_SEND_KEY);
+    } catch {}
+    dispatchChatEvent(CHAT_CLEAR_EVENT);
+    return en ? "Cleared the question box." : "Đã xoá ô câu hỏi.";
+  }
+
+  if (/^(?:gui ngay|gui di|gui cau hoi|gui|send now|send question|send)(?: (?:di|nhe|nha|nao|giup|cho minh))?$/.test(said)) {
+    handlers.onHandsFreeCommand?.();
+    const res = dispatchChatEvent(CHAT_SEND_EVENT);
+    if (res && !res.ok && res.reason === "empty") {
+      return en
+        ? "The question box is empty. Say write followed by your question first."
+        : "Ô câu hỏi đang trống, bạn nói viết rồi nội dung câu hỏi nhé.";
+    }
+    if (!res) {
+      let pending = "";
+      try {
+        pending = sessionStorage.getItem(PENDING_CHAT_FILL_KEY) || "";
+      } catch {}
+      if (!pending.trim()) {
+        return en
+          ? "The question box is empty. Say write followed by your question first."
+          : "Ô câu hỏi đang trống, bạn nói viết rồi nội dung câu hỏi nhé.";
+      }
+      try {
+        sessionStorage.setItem(PENDING_CHAT_SEND_KEY, "1");
+      } catch {}
+      handlers.onOpenAIChat?.();
+    }
+    return en ? "Sent your question to the AI Assistant." : "Đã gửi câu hỏi cho Trợ lý AI.";
+  }
+
+  // 2. Stop audio / stop scrolling immediately
   if (/^(?:im lang|dung doc|tat tieng|ngung doc|tat am thanh|stop reading|stop talking|be quiet|mute|silence)\b/.test(said)) {
     return handlers.onStopAllAudio ? handlers.onStopAllAudio() : (stopSpeaking(), en ? "Stopped reading." : "Đã dừng đọc.");
   }
   if (
-    /\b(?:dung cuon|ngung cuon|tat cuon|dung luot|ngung luot|dung lai|tam dung cuon|stop scrolling|stop scroll|pause scrolling)\b/.test(
+    /\b(?:dung cuon|ngung cuon|tat cuon|dung luot|ngung luot|dung lai|dung di|dung thoi|tam dung cuon|stop scrolling|stop scroll|pause scrolling)\b/.test(
       said,
-    )
+    ) ||
+    /^(?:dung|stop)$/.test(said)
   ) {
-    return handlers.onStopSlowScroll ? handlers.onStopSlowScroll() : en ? "Stopped scrolling." : "Đã dừng cuộn.";
+    handlers.onHandsFreeCommand?.({ textOnly: isAutoScrolling() });
+    if (handlers.onStopSlowScroll) {
+      return handlers.onStopSlowScroll();
+    }
+    stopAutoScroll("manual");
+    return en ? "Stopped scrolling." : "Đã dừng lại.";
   }
 
-  // 2. Slow continuous reading scroll (for students with motor disabilities)
+  // 3. Slow continuous reading scroll (for students with motor disabilities)
   if (/\b(?:cuon len cham|luot len cham|tu cuon len|scroll up slowly|slow scroll up)\b/.test(said)) {
-    return handlers.onStartSlowScroll
-      ? handlers.onStartSlowScroll(-1)
-      : en
-        ? "Scrolling up slowly."
-        : "Đang cuộn chậm lên.";
+    handlers.onHandsFreeCommand?.({ textOnly: true });
+    if (handlers.onStartSlowScroll) {
+      return handlers.onStartSlowScroll(-1);
+    }
+    startAutoScroll(-1);
+    return en ? "Scrolling up slowly. Say stop to pause." : "Mình đang cuộn lên từ từ, nói dừng lại để dừng.";
   }
   if (/\b(?:cuon cham hon|luot cham hon|cham hon|cham lai|giam toc do|scroll slower|slower|slow down)\b/.test(said)) {
-    return handlers.onAdjustSlowScroll
-      ? handlers.onAdjustSlowScroll(-8)
-      : en
-        ? "Scrolling slower."
-        : "Đã giảm tốc độ cuộn.";
+    handlers.onHandsFreeCommand?.({ textOnly: isAutoScrolling() });
+    if (handlers.onScaleSlowScroll) {
+      return handlers.onScaleSlowScroll(1 / 1.5);
+    }
+    scaleAutoSpeed(1 / 1.5);
+    return en ? "Scrolling slower." : "Đã cuộn chậm hơn.";
   }
   if (/\b(?:cuon nhanh hon|luot nhanh hon|nhanh hon|nhanh len|tang toc do|scroll faster|faster|speed up)\b/.test(said)) {
-    return handlers.onAdjustSlowScroll
-      ? handlers.onAdjustSlowScroll(10)
-      : en
-        ? "Scrolling faster."
-        : "Đã tăng tốc độ cuộn.";
+    handlers.onHandsFreeCommand?.({ textOnly: isAutoScrolling() });
+    if (handlers.onScaleSlowScroll) {
+      return handlers.onScaleSlowScroll(1.5);
+    }
+    scaleAutoSpeed(1.5);
+    return en ? "Scrolling faster." : "Đã cuộn nhanh hơn.";
   }
   if (
-    /\b(?:cuon cham|luot cham|tu dong cuon|tu cuon|tu luot|luot bai hoc|cuon bai hoc|doc cuon cham|cuon tu tu|luot tu tu|scroll slowly|slow scroll|auto scroll|scroll down slowly)\b/.test(
+    /\b(?:doc tu tu|tu cuon|cuon tu tu|doc tiep|cuon cham|luot cham|tu dong cuon|tu luot|luot bai hoc|cuon bai hoc|doc cuon cham|luot tu tu|scroll slowly|slow scroll|auto scroll|scroll down slowly)\b/.test(
       said,
     )
   ) {
-    return handlers.onStartSlowScroll
-      ? handlers.onStartSlowScroll(1)
-      : en
-        ? "Slowly scrolling the lesson."
-        : "Đang cuộn chậm bài học.";
+    handlers.onHandsFreeCommand?.({ textOnly: true });
+    if (handlers.onStartSlowScroll) {
+      return handlers.onStartSlowScroll(1);
+    }
+    startAutoScroll(1);
+    return en ? "Scrolling slowly. Say stop to pause." : "Mình đang cuộn từ từ, nói dừng lại để dừng.";
   }
 
-  // 3. Step & edge scrolling
-  if (/\b(?:len dau trang|ve dau trang|ve dau bai|dau bai|scroll to top|top of page|back to top)\b/.test(said)) {
-    scrollToEdge("top");
-    return en ? "Scrolled to the top." : "Đã về đầu trang.";
+  // 4. Smooth step & edge scrolling
+  if (/\b(?:len dau bai|len dau trang|ve dau trang|ve dau bai|dau bai|dau trang|scroll to top|top of page|back to top)\b/.test(said)) {
+    handlers.onHandsFreeCommand?.();
+    smoothScrollToEdge("top", 1100);
+    return en ? "Scrolled to the top." : "Đã lên đầu bài.";
   }
-  if (/\b(?:xuong cuoi trang|cuoi trang|cuoi bai|scroll to bottom|bottom of page)\b/.test(said)) {
-    scrollToEdge("bottom");
-    return en ? "Scrolled to the bottom." : "Đã xuống cuối trang.";
+  if (/\b(?:xuong cuoi bai|xuong cuoi trang|cuoi trang|cuoi bai|scroll to bottom|bottom of page)\b/.test(said)) {
+    handlers.onHandsFreeCommand?.();
+    smoothScrollToEdge("bottom", 1100);
+    return en ? "Scrolled to the bottom." : "Đã xuống cuối bài.";
+  }
+  if (/(?:^(?:cuon|luot|keo|di|truot) xuong|^xuong)\s+(?:mot\s+)?(?:xiu|chut|ti)\b/.test(said)) {
+    handlers.onHandsFreeCommand?.();
+    smoothScrollBy(Math.round(getScrollerViewportHeight() * 0.25), 800);
+    return en ? "Scrolled down a little." : "Đã cuộn xuống một chút.";
+  }
+  if (/(?:^(?:cuon|luot|keo|di|truot) len|^len)\s+(?:mot\s+)?(?:xiu|chut|ti)\b/.test(said)) {
+    handlers.onHandsFreeCommand?.();
+    smoothScrollBy(-Math.round(getScrollerViewportHeight() * 0.25), 800);
+    return en ? "Scrolled up a little." : "Đã cuộn lên một chút.";
   }
   if (/^(?:cuon|luot|keo|di|truot) xuong\b|^xuong(?: duoi)?$|^scroll down\b|^page down\b/.test(said)) {
-    scrollStep(Math.round(window.innerHeight * 0.62));
+    handlers.onHandsFreeCommand?.();
+    smoothScrollBy(Math.round(getScrollerViewportHeight() * 0.6), 1200);
     return en ? "Scrolled down." : "Đã cuộn xuống.";
   }
   if (/^(?:cuon|luot|keo|di|truot) len\b|^len(?: tren)?$|^scroll up\b|^page up\b/.test(said)) {
-    scrollStep(-Math.round(window.innerHeight * 0.62));
+    handlers.onHandsFreeCommand?.();
+    smoothScrollBy(-Math.round(getScrollerViewportHeight() * 0.6), 1200);
     return en ? "Scrolled up." : "Đã cuộn lên.";
   }
 
@@ -387,6 +503,7 @@ export function runVoiceCommand(raw: string, handlers: CommandHandlers = {}): st
 
   // 6. Read current lesson/question aloud on explicit voice request
   if (/^(?:doc bai|nghe bai|doc cau hoi|nghe cau hoi|doc to|read lesson|read aloud|read question)\b/.test(said)) {
+    handlers.onHandsFreeCommand?.();
     const readBtn =
       findControl("đọc bài") || findControl("nghe câu hỏi") || findControl("nghe tóm tắt") || findControl("nghe bài");
     if (readBtn) {
@@ -431,15 +548,16 @@ export function runVoiceCommand(raw: string, handlers: CommandHandlers = {}): st
   return null;
 }
 
-const cleanForSpeech = (s: string) =>
-  s
+const cleanForSpeech = (s: string) => {
+  const withoutCode = s
     .replace(/```[\s\S]*?```/g, "")
-    .replace(/\$+/g, "")
+    .replace(/\[([^\]]+)\]\([^)]+\)/g, "$1");
+  return prepareSpeechText(withoutCode)
     .replace(/[*#_`\\|>~]/g, " ")
-    .replace(/\[([^\]]+)\]\([^)]+\)/g, "$1")
     .replace(/\s+/g, " ")
     .trim()
     .slice(0, 480);
+};
 
 async function answerStudyQuestion(q: string, preferEnglish: boolean): Promise<{ text: string; isEn: boolean }> {
   const isEn = preferEnglish || isLikelyEnglish(q);
@@ -509,7 +627,24 @@ export default function VoiceControl({
 }: VoiceControlProps) {
   const { voiceAssistant, voicePanel } = useSupportProfile();
   const supportNeed = useSupportNeed();
-  const active = voiceAssistant && supportNeed !== "hearing" && !paused;
+  const [aiChatOpen, setAiChatOpen] = useState<boolean>(
+    () => typeof document !== "undefined" && Boolean(document.getElementById("ai-mascot-chatbot-panel")),
+  );
+  const [aiChatMicBusy, setAiChatMicBusy] = useState<boolean>(false);
+
+  useEffect(() => {
+    const onChatState = (ev: Event) => {
+      const detail = (ev as CustomEvent<{ open?: boolean; listening?: boolean }>).detail;
+      setAiChatOpen(Boolean(detail?.open));
+      setAiChatMicBusy(Boolean(detail?.listening));
+    };
+    window.addEventListener("smartstudy:chat-state", onChatState);
+    return () => window.removeEventListener("smartstudy:chat-state", onChatState);
+  }, []);
+
+  const domChatOpen = typeof document !== "undefined" && Boolean(document.getElementById("ai-mascot-chatbot-panel"));
+  const effectivelyPaused = paused && (!(aiChatOpen || domChatOpen) || aiChatMicBusy);
+  const active = voiceAssistant && supportNeed !== "hearing" && !effectivelyPaused;
 
   const [voiceLang, setVoiceLang] = useState<VoiceLang>(readSavedVoiceLang);
   const [phase, setPhase] = useState<Phase>("idle");
@@ -536,6 +671,20 @@ export default function VoiceControl({
   const interimWakeTimerRef = useRef<ReturnType<typeof setTimeout> | undefined>(undefined);
   const autoScrollSpeedRef = useRef(0);
   autoScrollSpeedRef.current = autoScrollSpeed;
+
+  const speakingGenRef = useRef(0);
+  const micOpIdRef = useRef(0);
+  const isMountedRef = useRef(true);
+  const dialogCardRef = useRef<HTMLDivElement | null>(null);
+  const previousFocusRef = useRef<HTMLElement | null>(null);
+
+  useEffect(() => {
+    isMountedRef.current = true;
+    return () => {
+      isMountedRef.current = false;
+      micOpIdRef.current += 1;
+    };
+  }, []);
 
   const pauseRecognitionRef = useRef<(on: boolean) => void>(() => {});
   const manualStartRef = useRef<() => void>(() => {});
@@ -599,65 +748,25 @@ export default function VoiceControl({
     };
   }, [active]);
 
-  // Smooth continuous slow-scroll loop (requestAnimationFrame) for motor accessibility
+  // Sync component state with slowScroll.ts continuous auto-scroll engine
   useEffect(() => {
-    if (autoScrollSpeed === 0) return;
-    let rafId = 0;
-    let lastTs = performance.now();
-    let remainder = 0;
-
-    const tick = (now: number) => {
-      const dt = Math.min(0.1, (now - lastTs) / 1000);
-      lastTs = now;
-      remainder += autoScrollSpeed * dt;
-      const wholePx = remainder > 0 ? Math.floor(remainder) : Math.ceil(remainder);
-      if (wholePx !== 0) {
-        remainder -= wholePx;
-        const target = getActiveScrollTarget();
-        if (target instanceof HTMLElement) {
-          const prev = target.scrollTop;
-          target.scrollTop += wholePx;
-          const atBottom =
-            autoScrollSpeed > 0 && target.scrollTop === prev && prev + target.clientHeight >= target.scrollHeight - 2;
-          const atTop = autoScrollSpeed < 0 && target.scrollTop <= 0;
-          if (atBottom || atTop) {
-            setAutoScrollSpeed(0);
-            setReply(atBottom ? "Đã cuộn tới cuối bài học." : "Đã cuộn lên đầu bài học.");
-            return;
-          }
-        } else {
-          const prev = window.scrollY;
-          window.scrollBy(0, wholePx);
-          const atBottom =
-            autoScrollSpeed > 0 &&
-            window.scrollY === prev &&
-            prev + window.innerHeight >= document.documentElement.scrollHeight - 2;
-          const atTop = autoScrollSpeed < 0 && window.scrollY <= 0;
-          if (atBottom || atTop) {
-            setAutoScrollSpeed(0);
-            setReply(atBottom ? "Đã cuộn tới cuối bài học." : "Đã cuộn lên đầu bài học.");
-            return;
-          }
-        }
+    const unsubscribe = subscribeAutoScroll((st) => {
+      setAutoScrollSpeed(st.active ? st.direction * st.speed : 0);
+      if (!st.active && st.stopReason === "end-bottom") {
+        setReply("Đã cuộn tới cuối bài học.");
+      } else if (!st.active && st.stopReason === "end-top") {
+        setReply("Đã cuộn lên đầu bài học.");
       }
-      rafId = requestAnimationFrame(tick);
-    };
-    rafId = requestAnimationFrame(tick);
-
-    // Stop auto-scroll cleanly if user manually drags/wheels
-    const stopOnWheel = () => setAutoScrollSpeed(0);
-    window.addEventListener("wheel", stopOnWheel, { passive: true, once: true });
-    window.addEventListener("touchmove", stopOnWheel, { passive: true, once: true });
+    });
     return () => {
-      cancelAnimationFrame(rafId);
-      window.removeEventListener("wheel", stopOnWheel);
-      window.removeEventListener("touchmove", stopOnWheel);
+      unsubscribe();
+      stopAutoScroll("manual");
     };
-  }, [autoScrollSpeed]);
+  }, []);
 
   // Stop auto-scroll when switching tabs so the new page starts cleanly at top
   useEffect(() => {
-    setAutoScrollSpeed(0);
+    stopAutoScroll("manual");
   }, [activeTab]);
 
   const stopSpeakingNow = useCallback(() => {
@@ -665,43 +774,49 @@ export default function VoiceControl({
     speakingRef.current = false;
     cooldownUntilRef.current = Date.now() + 300;
     pauseRecognitionRef.current(false);
-    setPhase((p) => (p === "speaking" ? "sleep" : p));
+    setPhase((p) => (p === "speaking" ? (Date.now() < awakeUntilRef.current ? "awake" : "sleep") : p));
   }, []);
 
-  const stayAwake = useCallback(() => {
-    awakeUntilRef.current = Date.now() + AWAKE_MS;
+  const stayAwake = useCallback((durationMs = AWAKE_MS) => {
+    awakeUntilRef.current = Date.now() + durationMs;
     clearTimeout(sleepTimerRef.current);
     sleepTimerRef.current = setTimeout(() => {
       if (!busyRef.current && !speakingRef.current) {
         setPhase("sleep");
       }
-    }, AWAKE_MS);
+    }, durationMs);
     setPhase("awake");
   }, []);
 
-  // Speak response with strict microphone mute + echo cooldown so AI NEVER triggers itself
+  // Speak response with strict microphone mute + echo cooldown so AI NEVER overlaps or triggers itself.
+  // Note: speakVi / speakEn already coordinate audioCoordinator internally, so we don't claim a competing channel here.
   const say = useCallback(async (text: string, speakInEnglish = false) => {
     if (!text.trim()) return;
     setReply(text);
+    const myGen = ++speakingGenRef.current;
     speakingRef.current = true;
     setPhase("speaking");
     pauseRecognitionRef.current(true);
     try {
       const cleaned = cleanForSpeech(text);
-      if (speakInEnglish) {
-        const ok = await speakEn(cleaned).catch(() => false);
-        if (!ok) await speakVi(cleaned).catch(() => false);
-      } else {
-        await speakVi(cleaned).catch(() => false);
-      }
+      const speakPromise = speakInEnglish
+        ? speakEn(cleaned).then((ok) => (ok ? true : speakVi(cleaned).catch(() => false))).catch(() => false)
+        : speakVi(cleaned).catch(() => false);
+      const timeoutMs = Math.max(3000, Math.min(12000, cleaned.length * 140));
+      await Promise.race([
+        speakPromise,
+        new Promise<void>((resolve) => window.setTimeout(resolve, timeoutMs)),
+      ]);
     } finally {
-      speakingRef.current = false;
-      cooldownUntilRef.current = Date.now() + ECHO_COOLDOWN_MS;
-      setTimeout(() => {
-        if (!speakingRef.current) {
-          pauseRecognitionRef.current(false);
-        }
-      }, ECHO_COOLDOWN_MS);
+      if (speakingGenRef.current === myGen) {
+        speakingRef.current = false;
+        cooldownUntilRef.current = Date.now() + ECHO_COOLDOWN_MS;
+        setTimeout(() => {
+          if (!speakingRef.current) {
+            pauseRecognitionRef.current(false);
+          }
+        }, ECHO_COOLDOWN_MS);
+      }
     }
   }, []);
 
@@ -721,29 +836,25 @@ export default function VoiceControl({
       if (!dedupeKey) return;
       if (lastHeardRef.current.text === dedupeKey && Date.now() - lastHeardRef.current.at < 1500) return;
 
-      // If slow auto-scroll is actively running, allow immediate stop / speed control WITHOUT repeating the wake word
-      if (autoScrollSpeedRef.current !== 0) {
+      // If slow auto-scroll is actively running, allow immediate stop / speed control WITHOUT repeating the wake word.
+      // Replies are text-only while auto-scrolling so TTS never drowns out the student's voice.
+      if (isAutoScrolling() || autoScrollSpeedRef.current !== 0) {
         const direct = matchActiveScrollCommand(cleanRaw || cleanGram);
         if (direct) {
           lastHeardRef.current = { text: dedupeKey, at: Date.now() };
           setHeard(cleanRaw || cleanGram);
           const enMode = voiceLangRef.current === "en-US" || isLikelyEnglish(cleanRaw);
           if (direct === "stop") {
-            setAutoScrollSpeed(0);
-            setReply(enMode ? "Stopped scrolling." : "Đã dừng cuộn bài học.");
+            stopAutoScroll("manual");
+            setReply(enMode ? "Stopped scrolling." : "Đã dừng lại.");
           } else if (direct === "slower") {
-            setAutoScrollSpeed((cur) => {
-              const sign = cur < 0 ? -1 : 1;
-              return sign * Math.max(MIN_SLOW_SCROLL_PX_PER_SEC, Math.abs(cur) - 8);
-            });
-            setReply(enMode ? "Scrolling slower." : "Đã giảm tốc độ cuộn chậm hơn.");
+            const next = scaleAutoSpeed(1 / 1.5);
+            setReply(enMode ? `Slower (${next} px/s).` : `Chậm hơn (${next} px/s).`);
           } else if (direct === "faster") {
-            setAutoScrollSpeed((cur) => {
-              const sign = cur < 0 ? -1 : 1;
-              return sign * Math.min(MAX_SLOW_SCROLL_PX_PER_SEC, Math.abs(cur) + 10);
-            });
-            setReply(enMode ? "Scrolling faster." : "Đã tăng tốc độ cuộn nhanh hơn.");
+            const next = scaleAutoSpeed(1.5);
+            setReply(enMode ? `Faster (${next} px/s).` : `Nhanh hơn (${next} px/s).`);
           }
+          stayAwake(HANDS_FREE_AWAKE_MS);
           return;
         }
       }
@@ -765,7 +876,7 @@ export default function VoiceControl({
         cmd = cleanCommand(cleanRaw || cleanGram);
         raw = cleanRaw || cleanGram;
       } else {
-        // Sleeping & user did NOT call "Này SmartStudy" / "Này Smart" / "Hey SmartStudy" / "Hey Smart": ignore completely!
+        // Sleeping & user did NOT call "Này Smile" / "Hey Smile": ignore completely!
         return;
       }
 
@@ -778,64 +889,75 @@ export default function VoiceControl({
       const currentLang = voiceLangRef.current;
       const preferEn = currentLang === "en-US" || (raw ? isLikelyEnglish(raw) : false);
 
-      let keepAwake = false;
+      let keepAwakeMs = 0;
+      let textOnlyReply = false;
       try {
-        // 1. Bare wake call ("Này SmartStudy" / "Này Smart" / "Hey SmartStudy" / "Hey Smart"):
+        // 1. Bare wake call ("Này Smile" / "Hey Smile"):
         //    Wake up cleanly and open the active listening window!
         if (!cmd && raw.split(/\s+/).filter(Boolean).length < 2) {
-          keepAwake = true;
+          keepAwakeMs = AWAKE_MS;
           await say(
             preferEn ? "I'm listening! What would you like to open or ask?" : "Mình nghe đây! Bạn muốn mở mục nào hay hỏi bài gì?",
             preferEn,
           );
         } else if (isGoodbye(cmd) || isGoodbye(raw)) {
           awakeUntilRef.current = 0;
-          setAutoScrollSpeed(0);
+          stopAutoScroll("manual");
           await say(preferEn ? "Goodbye! Call me anytime." : "Tạm biệt bạn nhé!", preferEn);
           setPhase("sleep");
           return;
         } else {
-          // 2. Try structured app / scroll / language / accessibility command first
+          // 2. Try structured app / scroll / AI dictation / accessibility command first
           const cmdResult = runVoiceCommand(cmd || raw, {
             lang: currentLang,
+            rawText: raw || cleanRaw,
             onNavigateTab: callbacksRef.current.onNavigateTab,
-            onOpenAIChat: callbacksRef.current.onOpenAIChat,
+            onOpenAIChat: () => {
+              setAiChatOpen(true);
+              callbacksRef.current.onOpenAIChat?.();
+            },
             onOpenSettings: callbacksRef.current.onOpenSettings,
             onGoBack: callbacksRef.current.onGoBack,
+            onShowHelp: () => {
+              setShowGuide(true);
+            },
+            onHandsFreeCommand: (opts) => {
+              keepAwakeMs = Math.max(keepAwakeMs, HANDS_FREE_AWAKE_MS);
+              if (opts?.textOnly) textOnlyReply = true;
+            },
             onSwitchLang: (nextLang) => {
               updateVoiceLang(nextLang);
               return nextLang === "en-US"
-                ? "Switched to English mode. Call Hey Smart whenever you need help."
+                ? "Switched to English mode. Call Hey Smile whenever you need help."
                 : "Đã chuyển sang tiếng Việt. Khi cần bạn cứ gọi nhé.";
             },
             onStartSlowScroll: (dir) => {
-              setAutoScrollSpeed(dir * DEFAULT_SLOW_SCROLL_PX_PER_SEC);
+              const st = startAutoScroll(dir);
+              textOnlyReply = true;
               if (preferEn) {
                 return dir > 0
-                  ? "Scrolling slowly. Say stop scrolling whenever you want to pause."
-                  : "Scrolling up slowly.";
+                  ? `Scrolling slowly (${st.speed} px/s). Say stop to pause.`
+                  : `Scrolling up slowly (${st.speed} px/s).`;
               }
               return dir > 0
-                ? "Đang cuộn chậm bài học. Khi cần dừng bạn cứ nói dừng cuộn nhé."
-                : "Đang cuộn chậm lên trên.";
+                ? "Mình đang cuộn từ từ, nói dừng lại để dừng."
+                : "Mình đang cuộn lên từ từ, nói dừng lại để dừng.";
             },
-            onAdjustSlowScroll: (delta) => {
-              setAutoScrollSpeed((cur) => {
-                const base = cur === 0 ? DEFAULT_SLOW_SCROLL_PX_PER_SEC : Math.abs(cur);
-                const sign = cur < 0 ? -1 : 1;
-                const next = Math.max(MIN_SLOW_SCROLL_PX_PER_SEC, Math.min(MAX_SLOW_SCROLL_PX_PER_SEC, base + delta));
-                return sign * next;
-              });
-              if (preferEn) return delta < 0 ? "Scrolling slower." : "Scrolling faster.";
-              return delta < 0 ? "Đã cuộn chậm hơn." : "Đã cuộn nhanh hơn.";
+            onScaleSlowScroll: (factor) => {
+              const next = scaleAutoSpeed(factor);
+              if (isAutoScrolling()) textOnlyReply = true;
+              if (preferEn) return factor < 1 ? `Slower (${next} px/s).` : `Faster (${next} px/s).`;
+              return factor < 1 ? `Đã cuộn chậm hơn (${next} px/s).` : `Đã cuộn nhanh hơn (${next} px/s).`;
             },
             onStopSlowScroll: () => {
-              setAutoScrollSpeed(0);
-              return preferEn ? "Stopped scrolling." : "Đã dừng cuộn bài học.";
+              const wasScrolling = isAutoScrolling();
+              stopAutoScroll("manual");
+              if (wasScrolling) textOnlyReply = true;
+              return preferEn ? "Stopped scrolling." : "Đã dừng lại.";
             },
             onStopAllAudio: () => {
               stopSpeaking();
-              setAutoScrollSpeed(0);
+              stopAutoScroll("manual");
               setReply(preferEn ? "Stopped reading." : "Đã dừng đọc.");
               return "";
             },
@@ -843,11 +965,16 @@ export default function VoiceControl({
 
           if (cmdResult !== null) {
             if (cmdResult) {
-              const replyIsEn = isLikelyEnglish(cmdResult);
-              await say(cmdResult, replyIsEn);
+              if (textOnlyReply || isAutoScrolling()) {
+                // During auto-scroll, display concise text without blocking the mic with long TTS
+                setReply(cmdResult);
+              } else {
+                const replyIsEn = isLikelyEnglish(cmdResult);
+                await say(cmdResult, replyIsEn);
+              }
             }
           } else if (raw.split(/\s+/).filter(Boolean).length < 2) {
-            keepAwake = true;
+            keepAwakeMs = Math.max(keepAwakeMs, AWAKE_MS);
             await say(
               preferEn ? "I didn't catch that clearly. Please say it again." : "Mình chưa nghe rõ, bạn nói lại giúp mình nhé.",
               preferEn,
@@ -861,8 +988,8 @@ export default function VoiceControl({
           }
         }
 
-        if (keepAwake) {
-          stayAwake();
+        if (keepAwakeMs > 0) {
+          stayAwake(keepAwakeMs);
         } else {
           awakeUntilRef.current = 0;
           clearTimeout(sleepTimerRef.current);
@@ -878,6 +1005,21 @@ export default function VoiceControl({
   const handleUtteranceRef = useRef(handleUtterance);
   handleUtteranceRef.current = handleUtterance;
 
+  // Allow programmatic voice utterance dispatch for accessibility bridges & verification
+  useEffect(() => {
+    if (!active) return;
+    const onSim = (ev: Event) => {
+      const detail = (ev as CustomEvent<string | { text?: string; gram?: string }>).detail;
+      const text = typeof detail === "string" ? detail : detail?.text || "";
+      const gram = typeof detail === "object" && detail ? detail.gram || "" : "";
+      if (text || gram) {
+        void handleUtteranceRef.current(text ? [text] : [], gram);
+      }
+    };
+    window.addEventListener("smartstudy:voice-sim", onSim);
+    return () => window.removeEventListener("smartstudy:voice-sim", onSim);
+  }, [active]);
+
   // Main speech recognition lifecycle: STRICTLY governed by the Mic Permission FSM.
   // Never auto-starts or spams permission popups when permission is ungranted or dismissed.
   useEffect(() => {
@@ -885,7 +1027,7 @@ export default function VoiceControl({
       setPhase("idle");
       setPartial("");
       setShowGuide(false);
-      setAutoScrollSpeed(0);
+      stopAutoScroll("manual");
       stopSpeaking();
       return;
     }
@@ -1164,10 +1306,21 @@ export default function VoiceControl({
   // Explicit user click on "Bật quyền Micro ngay" inside the prompt card
   const handleRequestMicPermission = useCallback(async () => {
     if (micFsmRef.current.requesting) return;
+    unlockAudioOnUserGesture();
+
+    if (typeof window !== "undefined" && !window.isSecureContext) {
+      setPhase("error");
+      setReply("Trình duyệt yêu cầu kết nối bảo mật HTTPS để sử dụng Micro.");
+      dispatchMic({ type: "DISMISS_PROMPT" });
+      return;
+    }
+
     if (typeof navigator === "undefined" || !navigator.mediaDevices?.getUserMedia) {
       dispatchMic({ type: "REQUEST_UNSUPPORTED" });
       return;
     }
+
+    const opId = ++micOpIdRef.current;
     dispatchMic({ type: "REQUEST_START" });
     try {
       const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
@@ -1177,14 +1330,30 @@ export default function VoiceControl({
           track.stop();
         } catch {}
       });
+      if (!isMountedRef.current || micOpIdRef.current !== opId) return;
       writeDismissedThisSession(false);
       dispatchMic({ type: "REQUEST_GRANTED" });
       manualStartRef.current();
     } catch (err: any) {
-      const name = err?.name || "";
+      if (!isMountedRef.current || micOpIdRef.current !== opId) return;
+      const name = String(err?.name || "");
       if (name === "NotFoundError" || name === "DevicesNotFoundError") {
         setPhase("error");
-        setReply("Không tìm thấy micro trên thiết bị này.");
+        setReply("Không tìm thấy micro trên thiết bị này. Hãy kiểm tra tai nghe hoặc micro của máy.");
+        dispatchMic({ type: "DISMISS_PROMPT" });
+      } else if (name === "NotReadableError" || name === "TrackStartError") {
+        setPhase("error");
+        setReply("Micro đang được ứng dụng khác sử dụng hoặc chưa sẵn sàng. Hãy đóng ứng dụng đó rồi thử lại.");
+        dispatchMic({ type: "DISMISS_PROMPT" });
+      } else if (name === "OverconstrainedError") {
+        setPhase("error");
+        setReply("Micro hiện tại không đáp ứng cấu hình thu âm. Hãy kiểm tra cài đặt thiết bị âm thanh.");
+        dispatchMic({ type: "DISMISS_PROMPT" });
+      } else if (name === "SecurityError") {
+        setPhase("error");
+        setReply("Trình duyệt chặn Micro do trang chưa chạy trên kết nối HTTPS an toàn.");
+        dispatchMic({ type: "DISMISS_PROMPT" });
+      } else if (name === "AbortError") {
         dispatchMic({ type: "DISMISS_PROMPT" });
       } else {
         // NotAllowedError / PermissionDeniedError -> show calm 2-step browser instructions
@@ -1193,14 +1362,17 @@ export default function VoiceControl({
     }
   }, []);
 
-  // Dismiss popup/card permanently for the session (X click OR Escape key)
-  const handleDismissCard = useCallback((e?: React.MouseEvent) => {
-    e?.stopPropagation();
+  // Dismiss popup/card permanently for the session (X click OR Escape key OR "Để sau" OR outside click)
+  const handleDismissCard = useCallback((e?: React.MouseEvent | MouseEvent) => {
+    if (e && "stopPropagation" in e && typeof e.stopPropagation === "function") {
+      e.stopPropagation();
+    }
+    micOpIdRef.current += 1;
     awakeUntilRef.current = 0;
     clearTimeout(sleepTimerRef.current);
     clearTimeout(interimWakeTimerRef.current);
     setShowGuide(false);
-    setAutoScrollSpeed(0);
+    stopAutoScroll("manual");
     setPartial("");
     stopSpeaking();
     speakingRef.current = false;
@@ -1227,17 +1399,73 @@ export default function VoiceControl({
     phase === "error" ||
     isScrolling;
 
-  // Phase 4.1 + Phase 7 A11Y: Pressing Escape closes the popup/card immediately and cleanly
+  // Focus trap & outside-click dismiss apply ONLY to the modal mic-permission dialog.
+  // Non-modal voice status/guide/auto-scroll never steals focus from the lesson or AI chat box.
   useEffect(() => {
     if (!isCardOpen) return;
+    const isModalPrompt = micFsm.promptVisible;
+
+    let focusTimer: number | undefined;
+    if (isModalPrompt) {
+      previousFocusRef.current = document.activeElement instanceof HTMLElement ? document.activeElement : null;
+      focusTimer = window.setTimeout(() => {
+        const card = dialogCardRef.current;
+        if (!card) return;
+        const focusable = card.querySelectorAll<HTMLElement>(
+          'button:not([disabled]), [href], input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])'
+        );
+        if (focusable.length > 0 && !card.contains(document.activeElement)) {
+          focusable[0].focus();
+        }
+      }, 20);
+    }
+
     const onKeyDown = (e: KeyboardEvent) => {
-      if (e.key === "Escape") {
+      if (e.key === "Escape" && (isModalPrompt || showGuide)) {
+        handleDismissCard();
+        return;
+      }
+      if (isModalPrompt && e.key === "Tab" && dialogCardRef.current) {
+        const focusable = Array.from(
+          dialogCardRef.current.querySelectorAll<HTMLElement>(
+            'button:not([disabled]), [href], input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])'
+          )
+        ).filter((el) => el.offsetParent !== null);
+        if (focusable.length === 0) return;
+        const first = focusable[0];
+        const last = focusable[focusable.length - 1];
+        if (e.shiftKey && document.activeElement === first) {
+          e.preventDefault();
+          last.focus();
+        } else if (!e.shiftKey && document.activeElement === last) {
+          e.preventDefault();
+          first.focus();
+        }
+      }
+    };
+
+    const onPointerDownOutside = (e: MouseEvent) => {
+      if (!micFsmRef.current.promptVisible) return;
+      if (dialogCardRef.current && !dialogCardRef.current.contains(e.target as Node)) {
         handleDismissCard();
       }
     };
+
     window.addEventListener("keydown", onKeyDown);
-    return () => window.removeEventListener("keydown", onKeyDown);
-  }, [isCardOpen, handleDismissCard]);
+    document.addEventListener("mousedown", onPointerDownOutside);
+    return () => {
+      if (focusTimer !== undefined) window.clearTimeout(focusTimer);
+      window.removeEventListener("keydown", onKeyDown);
+      document.removeEventListener("mousedown", onPointerDownOutside);
+      if (isModalPrompt) {
+        const prevEl = previousFocusRef.current;
+        previousFocusRef.current = null;
+        if (prevEl && prevEl.isConnected && typeof prevEl.focus === "function") {
+          prevEl.focus();
+        }
+      }
+    };
+  }, [isCardOpen, micFsm.promptVisible, showGuide, handleDismissCard]);
 
   if (!active || !voicePanel) return null;
 
@@ -1286,11 +1514,12 @@ export default function VoiceControl({
           ? "Starting voice…"
           : "Đang bật trợ lý…"
         : isEn
-          ? 'Say "Hey Smart"'
-          : 'Gọi "Này Smart"';
+          ? 'Say "Hey Smile"'
+          : 'Gọi "Này Smile"';
 
   const handleTapPill = (e: React.MouseEvent) => {
     e.stopPropagation();
+    unlockAudioOnUserGesture();
     if (phase === "speaking") {
       stopSpeakingNow();
       return;
@@ -1316,13 +1545,16 @@ export default function VoiceControl({
 
   return (
     <div
+      ref={dialogCardRef}
       data-voice-panel
       data-voice-engine={engineLabel}
+      data-voice-phase={phase}
       data-open={isCardOpen || undefined}
       role={isCardOpen ? "dialog" : "status"}
+      aria-modal={isCardOpen ? true : undefined}
       aria-label={cardHeaderTitle}
       aria-live={isCardOpen ? undefined : "polite"}
-      className={`fixed bottom-20 left-3 z-[250] md:bottom-4 text-[#134e4a] ${
+      className={`fixed bottom-[calc(4.85rem+env(safe-area-inset-bottom,0px))] left-3 z-[250] md:bottom-4 text-[#134e4a] ${
         isCardOpen
           ? "ss-popup-origin w-[min(23rem,calc(100vw-1.5rem))] rounded-3xl border border-[#b2ebe2] bg-white/96 p-3.5 shadow-xl backdrop-blur"
           : ""
@@ -1339,13 +1571,13 @@ export default function VoiceControl({
                 ? "Tap to enable voice commands"
                 : "Bấm để bật trợ lý giọng nói"
               : isEn
-                ? 'Call "Hey SmartStudy" or "Hey Smart" to wake the assistant'
-                : 'Gọi "Này SmartStudy" hoặc "Này Smart" để kích hoạt'
+                ? 'Call "Hey Smile" to wake the assistant'
+                : 'Gọi "Này Smile" để kích hoạt'
           }
-          className={`relative flex shrink-0 items-center gap-2 rounded-full cursor-pointer transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0f766e] focus-visible:ring-offset-2 ${
+          className={`relative flex shrink-0 items-center justify-center gap-2 rounded-full cursor-pointer transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0f766e] focus-visible:ring-offset-2 ${
             isCardOpen
-              ? "h-9 w-9 justify-center bg-[#e6f6f2]"
-              : "h-11 border border-[#b2ebe2] bg-white/95 px-3.5 shadow-lg backdrop-blur hover:bg-[#f0fdfa]"
+              ? "h-9 w-9 bg-[#e6f6f2]"
+              : "h-11 w-11 md:w-auto md:px-3.5 border border-[#b2ebe2] bg-white/95 shadow-lg backdrop-blur hover:bg-[#f0fdfa]"
           }`}
         >
           {micFsm.permissionState === "denied" || phase === "error" ? (
@@ -1359,7 +1591,7 @@ export default function VoiceControl({
             />
           )}
           {!isCardOpen && (
-            <span className="hidden sm:inline whitespace-nowrap text-slate-800">{pillStatusText}</span>
+            <span className="hidden md:inline whitespace-nowrap text-slate-800">{pillStatusText}</span>
           )}
         </button>
 
@@ -1387,7 +1619,7 @@ export default function VoiceControl({
             }}
             aria-label={isEn ? "Switch voice recognition to Vietnamese" : "Chuyển nhận giọng nói sang tiếng Anh"}
             title={isEn ? "Đang nghe tiếng Anh (bấm để đổi sang Tiếng Việt)" : "Đang nghe tiếng Việt (bấm để đổi sang English)"}
-            className={`inline-flex h-8 shrink-0 items-center gap-1 rounded-full border px-2 text-[11px] font-extrabold cursor-pointer transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0f766e] ${
+            className={`${isCardOpen ? "inline-flex" : "hidden md:inline-flex"} h-8 shrink-0 items-center gap-1 rounded-full border px-2 text-[11px] font-extrabold cursor-pointer transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0f766e] ${
               isCardOpen
                 ? "border-[#b2ebe2] bg-[#f0fdfa] text-[#134e4a] hover:bg-[#ccfbf1]"
                 : "border-[#b2ebe2] bg-white/95 text-[#134e4a] shadow-sm hover:bg-[#f0fdfa]"
@@ -1436,7 +1668,7 @@ export default function VoiceControl({
               stopAndLockRecognitionRef.current();
               setSupportProfile({ voiceAssistant: false });
             }}
-            className="relative z-10 flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-slate-200 bg-white/95 text-slate-500 shadow-sm hover:bg-rose-50 hover:text-rose-600 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0f766e]"
+            className="relative z-10 hidden md:flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-slate-200 bg-white/95 text-slate-500 shadow-sm hover:bg-rose-50 hover:text-rose-600 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0f766e]"
           >
             <X className="h-3.5 w-3.5" aria-hidden="true" />
           </button>
@@ -1480,49 +1712,77 @@ export default function VoiceControl({
                       ? "Allow microphone access to navigate lessons, slow-scroll, or ask study questions hands-free."
                       : "Cấp quyền Micro để mở bài học, cuộn chậm hoặc hỏi bài nhanh bằng giọng nói."}
                   </p>
-                  <button
-                    type="button"
-                    disabled={micFsm.requesting}
-                    onClick={() => void handleRequestMicPermission()}
-                    className="btn-base ss-btn-primary w-full min-h-[42px] rounded-xl px-4 py-2 font-extrabold cursor-pointer disabled:opacity-60"
-                  >
-                    <Mic className="h-4 w-4" aria-hidden="true" />
-                    <span>
-                      {micFsm.requesting
-                        ? isEn
-                          ? "Requesting…"
-                          : "Đang xin quyền…"
-                        : isEn
-                          ? "Enable Microphone"
-                          : "Bật quyền Micro ngay"}
-                    </span>
-                  </button>
+                  <div className="flex flex-col gap-2">
+                    <button
+                      type="button"
+                      disabled={micFsm.requesting}
+                      onClick={() => void handleRequestMicPermission()}
+                      className="btn-base ss-btn-primary w-full min-h-[42px] rounded-xl px-4 py-2 font-extrabold cursor-pointer disabled:opacity-60"
+                    >
+                      <Mic className="h-4 w-4" aria-hidden="true" />
+                      <span>
+                        {micFsm.requesting
+                          ? isEn
+                            ? "Requesting…"
+                            : "Đang xin quyền…"
+                          : isEn
+                            ? "Enable Microphone"
+                            : "Bật quyền Micro ngay"}
+                      </span>
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => handleDismissCard()}
+                      className="btn-base w-full min-h-[38px] rounded-xl border border-slate-200 bg-white px-4 py-1.5 text-xs font-bold text-slate-600 hover:bg-slate-50 cursor-pointer"
+                    >
+                      {isEn ? "Maybe later" : "Để sau"}
+                    </button>
+                  </div>
                 </>
               )}
             </div>
           )}
 
-          {!micFsm.promptVisible && showGuide && phase === "sleep" && !isScrolling && (
-            <div className="rounded-2xl border border-[#ccfbf1] bg-[#f0fdfa] p-2.5 text-xs leading-relaxed text-slate-700 space-y-1">
+          {!micFsm.promptVisible && showGuide && (
+            <div
+              data-voice-command-guide
+              className="rounded-2xl border border-[#b2ebe2] bg-[#f0fdfa] p-2.5 text-xs leading-relaxed text-slate-700 space-y-1.5"
+            >
               <p className="font-extrabold text-[#134e4a]">
                 {isEn
-                  ? 'Call "Hey SmartStudy" or short "Hey Smart" first:'
-                  : 'Gọi trước "Này SmartStudy" (hoặc ngắn gọn "Này Smart"):'}
+                  ? 'Voice commands (say "Hey Smile" first):'
+                  : 'Danh sách lệnh giọng nói (gọi "Này Smile" trước):'}
               </p>
-              <p>
-                {isEn
-                  ? '• "Hey Smart, open lessons" / "open map" / "slow scroll"'
-                  : '• "Này Smart mở học bài" / "mở bản đồ" / "cuộn chậm"'}
-              </p>
-              <p>
-                {isEn
-                  ? '• "Hey Smart, explain Pythagoras theorem"'
-                  : '• "Này SmartStudy giải thích định lý Pytago"'}
-              </p>
+              <ul className="space-y-1 text-[11.5px] text-slate-700">
+                <li>
+                  <strong className="text-[#134e4a]">{isEn ? "Scroll:" : "Cuộn trang:"}</strong>{" "}
+                  {isEn
+                    ? '"Scroll down a little", "Scroll down / up", "Top / bottom of page"'
+                    : '"Lướt xuống một xíu", "Cuộn xuống / lên", "Lên đầu bài / Xuống cuối bài"'}
+                </li>
+                <li>
+                  <strong className="text-[#134e4a]">{isEn ? "Auto-scroll:" : "Đọc từ từ:"}</strong>{" "}
+                  {isEn
+                    ? '"Slow scroll", "Stop", "Faster / Slower"'
+                    : '"Đọc từ từ / Tự cuộn", "Dừng lại", "Nhanh lên / Chậm lại"'}
+                </li>
+                <li>
+                  <strong className="text-[#134e4a]">{isEn ? "AI Assistant:" : "Trợ lý AI:"}</strong>{" "}
+                  {isEn
+                    ? '"Write + question", "Send now", "Clear all"'
+                    : '"Viết + nội dung câu hỏi", "Gửi ngay", "Xoá hết"'}
+                </li>
+                <li>
+                  <strong className="text-[#134e4a]">{isEn ? "Navigation:" : "Điều hướng:"}</strong>{" "}
+                  {isEn
+                    ? '"Open + section", "Option A–D", "Go back", "Close"'
+                    : '"Mở + tên mục", "Chọn đáp án A–D", "Quay lại", "Đóng"'}
+                </li>
+              </ul>
               <p className="text-[11px] text-slate-500">
                 {isEn
-                  ? "Tip: Tap VI / EN above or say 'Switch to Vietnamese' anytime."
-                  : 'Mẹo: Bấm VI / EN ở trên hoặc nói "Này Smart chuyển tiếng Anh" để thu giọng tiếng Anh.'}
+                  ? 'Hands-free stays awake 60s after each command. Say "Help" anytime.'
+                  : 'Sau mỗi lệnh cuộn, viết, gửi, trợ lý nghe tiếp 60 giây không cần gọi lại.'}
               </p>
             </div>
           )}
@@ -1543,12 +1803,10 @@ export default function VoiceControl({
             <div className="flex flex-wrap items-center gap-1.5 pt-1">
               <button
                 type="button"
-                onClick={() =>
-                  setAutoScrollSpeed((cur) => {
-                    const sign = cur < 0 ? -1 : 1;
-                    return sign * Math.max(MIN_SLOW_SCROLL_PX_PER_SEC, Math.abs(cur) - 8);
-                  })
-                }
+                onClick={() => {
+                  const next = scaleAutoSpeed(1 / 1.5);
+                  setReply(isEn ? `Slower (${next} px/s).` : `Chậm hơn (${next} px/s).`);
+                }}
                 className="btn-base min-h-[34px] rounded-xl border border-[#b2ebe2] bg-[#f0fdfa] px-2.5 text-xs font-bold text-[#134e4a] hover:bg-[#ccfbf1] cursor-pointer"
               >
                 <ArrowDown className="h-3.5 w-3.5" aria-hidden="true" />
@@ -1556,12 +1814,10 @@ export default function VoiceControl({
               </button>
               <button
                 type="button"
-                onClick={() =>
-                  setAutoScrollSpeed((cur) => {
-                    const sign = cur < 0 ? -1 : 1;
-                    return sign * Math.min(MAX_SLOW_SCROLL_PX_PER_SEC, Math.abs(cur) + 10);
-                  })
-                }
+                onClick={() => {
+                  const next = scaleAutoSpeed(1.5);
+                  setReply(isEn ? `Faster (${next} px/s).` : `Nhanh hơn (${next} px/s).`);
+                }}
                 className="btn-base min-h-[34px] rounded-xl border border-[#b2ebe2] bg-[#f0fdfa] px-2.5 text-xs font-bold text-[#134e4a] hover:bg-[#ccfbf1] cursor-pointer"
               >
                 <ArrowUp className="h-3.5 w-3.5" aria-hidden="true" />
@@ -1569,7 +1825,10 @@ export default function VoiceControl({
               </button>
               <button
                 type="button"
-                onClick={() => setAutoScrollSpeed(0)}
+                onClick={() => {
+                  stopAutoScroll("manual");
+                  setReply(isEn ? "Stopped scrolling." : "Đã dừng lại.");
+                }}
                 className="btn-base min-h-[34px] rounded-xl border border-rose-200 bg-rose-50 px-2.5 text-xs font-bold text-rose-700 hover:bg-rose-100 cursor-pointer"
               >
                 <Pause className="h-3.5 w-3.5" aria-hidden="true" />

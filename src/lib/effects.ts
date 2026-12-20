@@ -201,16 +201,23 @@ export function useSlidingIndicator(box: RefObject<HTMLElement | null>, activeKe
       Object.assign(ind.style, {
         left: `${n.x - root.clientLeft + root.scrollLeft}px`, top: `${n.y - root.clientTop + root.scrollTop}px`,
         width: `${n.w}px`, height: `${n.h}px`,
+        transformOrigin: "top left",
+        willChange: "transform",
         ...fill,
       });
       root.prepend(ind);
       cur.classList.add("ss-ind-hold");
+      const sx = n.w > 0 ? from.w / n.w : 1;
+      const sy = n.h > 0 ? from.h / n.h : 1;
       const anim = ind.animate(
-        [{ transform: `translate(${from.x - n.x}px, ${from.y - n.y}px)`, width: `${from.w}px`, height: `${from.h}px` }, { transform: "none", width: `${n.w}px`, height: `${n.h}px` }],
-        { duration: 500, easing: "cubic-bezier(.34,1.45,.64,1)" },
+        [
+          { transform: `translate3d(${from.x - n.x}px, ${from.y - n.y}px, 0) scale(${sx}, ${sy})` },
+          { transform: "translate3d(0, 0, 0) scale(1, 1)" },
+        ],
+        { duration: 420, easing: "cubic-bezier(.34,1.45,.64,1)" },
       );
       // no white-on-white: the new label turns light only as the pill arrives
-      const inkAnim = plain ? cur.animate([{ color: plain }, { color: plain, offset: 0.25 }, { color: ink }], { duration: 500, easing: "ease-out" }) : null;
+      const inkAnim = plain ? cur.animate([{ color: plain }, { color: plain, offset: 0.25 }, { color: ink }], { duration: 420, easing: "ease-out" }) : null;
       const done = () => { ind.remove(); cur.classList.remove("ss-ind-hold"); if (stopRun.current === stop) stopRun.current = null; };
       const stop = () => { anim.cancel(); inkAnim?.cancel(); done(); };
       anim.onfinish = done;

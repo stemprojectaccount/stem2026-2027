@@ -1,4 +1,4 @@
-// Vietnamese read-aloud for Sử Ca through the SmartStudy server (/api/podcast-tts),
+// Vietnamese read-aloud for Sử Ca through the Smile server (/api/podcast-tts),
 // so no AI key is ever needed in the browser. Returns base64 audio (MP3 or WAV) or undefined.
 const cache = new Map<string, string>();
 

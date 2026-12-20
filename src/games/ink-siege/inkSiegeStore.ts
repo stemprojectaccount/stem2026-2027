@@ -3,7 +3,7 @@
  * INK SIEGE (NGƯỜI GIỮ TRANG) — STORE & PROGRESSION MODULE
  * ----------------------------------------------------------------------------
  * Quản lý danh sách 10 Thủ Thư, đồng bộ localStorage ("ngt_save") và
- * trao thưởng / vật phẩm từ Cửa hàng SmartStudy sang iframe game.
+ * trao thưởng / vật phẩm từ Cửa hàng Smile sang iframe game.
  * ============================================================================
  */
 

@@ -62,15 +62,26 @@ import VoiceControl from './components/support/VoiceControl';
 import HandSignControl from './components/support/HandSignControl';
 import { levelFromXp } from "./lib/levels";
 import {
+  canMarkAsCompleted,
+  computeChestClaimUpdate,
+  loadVerifiedStudyIds,
+  markStudyVerified,
+  recordNodeCompletionTimestamp,
+  type KnowledgeChestSpec,
+} from "./lib/knowledgeRewards";
+import {
   computeNextStreak,
   createDefaultProgress,
   diffLocalCalendarDays,
   getLocalDateKey,
   purgeAccountScopedStorage,
   safeParseJson,
+  safeSessionSet,
+  safeStorageSet,
   sanitizeLessons,
   sanitizeProgress,
 } from "./lib/progressSafe";
+import { stopAllAudio } from "./lib/voice/audioCoordinator";
 import { cleanTitle } from "./lib/cleanTitle";
 import { findExistingLesson, findSgkLesson, offlineLessonContent } from "./lib/lessonFinder";
 import { isSgkId, loadSgkIndex, loadSgkLesson, mergeLesson, saveLessons, sgkQuestions } from "./lib/sgk";
@@ -116,6 +127,18 @@ import NotificationBell, { NotificationItem } from "./components/NotificationBel
 import VoiceCommandOverlay from "./components/VoiceCommandOverlay";
 import PomodoroTimer from "./components/PomodoroTimer";
 import { useReveal, useSlidingIndicator } from "./lib/effects";
+import {
+  buildUsageStatPayload,
+  detectDeviceType,
+  extractLocalGuestSnapshot,
+  getOrCreateFirstSeenIso,
+  getOrCreateUsageVisitorId,
+  hasExistingLocalGuestData,
+  incrementAndReadSessionsCount,
+  readLocalStudyMetrics,
+  recordVisitedTab,
+} from "./lib/usageTelemetry";
+import { syncUsageTelemetryToCloud } from "./lib/usageTelemetryCloud";
 
 // AI slow or out of credits: after this the quiz uses the built-in questions instead of a long spinner
 const QUIZ_AI_WAIT_MS = 8_000;
@@ -590,6 +613,134 @@ export default function App() {
     setIsAuthModalOpen(true);
   };
 
+  // Automatic usage telemetry sync (Guest + Google) to Firestore `/usageStats/{visitorId}` for Admin Reports
+  const telemetryDepsRef = useRef({ user, progress, lessons, activeTab, isGuestSession, isParentMode });
+  telemetryDepsRef.current = { user, progress, lessons, activeTab, isGuestSession, isParentMode };
+  const telemetrySessionCountRef = useRef<number | null>(null);
+  const hasSyncedActiveSessionRef = useRef(false);
+
+  // Capture synchronously BEFORE any mount effect writes SAMPLE_LESSONS or smartstudy_portal_seen_v1
+  const hadPriorGuestDataAtBootRef = useRef<boolean | null>(null);
+  if (hadPriorGuestDataAtBootRef.current === null) {
+    hadPriorGuestDataAtBootRef.current = hasExistingLocalGuestData();
+  }
+
+  // 0ms boot recovery: if a tester who previously used Guest mode opens the app again (Visit #2+),
+  // IMMEDIATELY push their saved localStorage data to Firestore even before they click anything on the portal!
+  useEffect(() => {
+    if (!hadPriorGuestDataAtBootRef.current) return;
+
+    let cancelled = false;
+    let synced = false;
+    let retryTimer: number | undefined;
+
+    const pushSavedGuestSnapshot = async () => {
+      if (cancelled || synced) return;
+      const snapshot = extractLocalGuestSnapshot();
+      const ok = await syncUsageTelemetryToCloud(snapshot, { force: true });
+      if (ok) {
+        synced = true;
+      } else if (!cancelled && retryTimer === undefined) {
+        retryTimer = window.setTimeout(() => {
+          retryTimer = undefined;
+          void pushSavedGuestSnapshot();
+        }, 4000);
+      }
+    };
+
+    void pushSavedGuestSnapshot();
+
+    const handleOnline = () => {
+      if (!synced) void pushSavedGuestSnapshot();
+    };
+    window.addEventListener("online", handleOnline);
+    return () => {
+      cancelled = true;
+      if (retryTimer !== undefined) window.clearTimeout(retryTimer);
+      window.removeEventListener("online", handleOnline);
+    };
+  }, []);
+
+  useEffect(() => {
+    if (authLoading || isParentMode || (!user && !isGuestSession)) return;
+
+    if (telemetrySessionCountRef.current === null) {
+      telemetrySessionCountRef.current = incrementAndReadSessionsCount();
+    }
+    const tabsVisited = recordVisitedTab(activeTab);
+
+    const buildCurrentPayload = () => {
+      const cur = telemetryDepsRef.current;
+      const metrics = readLocalStudyMetrics();
+      return buildUsageStatPayload({
+        visitorId: getOrCreateUsageVisitorId(cur.user?.uid),
+        accountType: cur.user ? "google" : "guest",
+        uid: cur.user?.uid || "",
+        progress: {
+          ...cur.progress,
+          testsTakenCount: Math.max(cur.progress.testsTakenCount || 0, metrics.quizHistoryCount),
+        },
+        lessons: cur.lessons,
+        activeTab: cur.activeTab,
+        tabsVisited: recordVisitedTab(cur.activeTab),
+        deviceType: detectDeviceType(),
+        flashcardsCount: metrics.flashcardsCount,
+        studyMinutesToday: metrics.studyMinutesToday,
+        weeklyMinutes: metrics.weeklyMinutes,
+        sessionsCount: telemetrySessionCountRef.current ?? incrementAndReadSessionsCount(),
+        firstSeenAt: getOrCreateFirstSeenIso(),
+      });
+    };
+
+    // Fast initial push (500ms) on first entry so brief guest visits are captured; 1500ms debounce thereafter
+    const delayMs = hasSyncedActiveSessionRef.current ? 1500 : 500;
+    const timer = window.setTimeout(() => {
+      const payload = buildCurrentPayload();
+      payload.tabsVisited = tabsVisited;
+      void syncUsageTelemetryToCloud(payload).then((ok) => {
+        if (ok) hasSyncedActiveSessionRef.current = true;
+      });
+    }, delayMs);
+
+    const flushTelemetry = () => {
+      if (document.visibilityState === "hidden") {
+        void syncUsageTelemetryToCloud(buildCurrentPayload());
+      }
+    };
+    const flushOnPageHide = () => {
+      void syncUsageTelemetryToCloud(buildCurrentPayload());
+    };
+    const retryOnline = () => {
+      void syncUsageTelemetryToCloud(buildCurrentPayload());
+    };
+
+    document.addEventListener("visibilitychange", flushTelemetry);
+    window.addEventListener("pagehide", flushOnPageHide);
+    window.addEventListener("online", retryOnline);
+    return () => {
+      window.clearTimeout(timer);
+      document.removeEventListener("visibilitychange", flushTelemetry);
+      window.removeEventListener("pagehide", flushOnPageHide);
+      window.removeEventListener("online", retryOnline);
+    };
+  }, [
+    authLoading,
+    isParentMode,
+    user?.uid,
+    isGuestSession,
+    activeTab,
+    progress.points,
+    progress.coins,
+    progress.level,
+    progress.streak,
+    progress.lessonsCompletedCount,
+    progress.testsTakenCount,
+    progress.completedNodeIds?.length,
+    progress.displayName,
+    progress.grade,
+    lessons.length,
+  ]);
+
   // "Mở khoá bằng khuôn mặt": with a remembered face, "Đăng xuất" only locks; the lock screen signs out for real
   const [faceLockUid, setFaceLockUid] = useState<string | null>(getFaceLock);
   const faceLocked = !!user && faceLockUid === user.uid && !isParentMode;
@@ -623,6 +774,8 @@ export default function App() {
       setIsGuestSession(false);
       try {
         sessionStorage.removeItem("smartstudy_guest_mode");
+        sessionStorage.removeItem("smart_study_active_quiz_v1");
+        sessionStorage.removeItem("smart_study_quiz_deadline_v1");
       } catch {}
       setIsAuthModalOpen(true);
     } catch (err) {
@@ -733,7 +886,35 @@ export default function App() {
   };
   const [levelUpAward, setLevelUpAward] = useState<number | null>(null);
   const [selectedLesson, setSelectedLesson] = useState<Lesson | null>(null);
-  const [quizSession, setQuizSession] = useState<QuizSession | null>(null);
+  const [quizSession, setQuizSession] = useState<QuizSession | null>(() => {
+    if (typeof window === "undefined") return null;
+    try {
+      const parsed = safeParseJson<QuizSession | null>(
+        sessionStorage.getItem("smart_study_active_quiz_v1"),
+        null
+      );
+      if (
+        parsed &&
+        !parsed.completed &&
+        Array.isArray(parsed.questions) &&
+        parsed.questions.length > 0 &&
+        Array.isArray(parsed.answers)
+      ) {
+        return parsed;
+      }
+    } catch {}
+    return null;
+  });
+
+  useEffect(() => {
+    if (quizSession && !quizSession.completed && quizSession.questions?.length > 0) {
+      safeSessionSet("smart_study_active_quiz_v1", quizSession);
+    } else {
+      try {
+        sessionStorage.removeItem("smart_study_active_quiz_v1");
+      } catch {}
+    }
+  }, [quizSession]);
   const [quizHistory, setQuizHistory] = useState<QuizAttempt[]>(() => loadQuizHistory());
 
   const weakTopicRecommendations = React.useMemo(
@@ -910,12 +1091,112 @@ export default function App() {
   };
 
   const [dailyQuests, setDailyQuests] = useState<DailyQuest[]>([]);
+  const dailyQuestsRef = useRef<DailyQuest[]>([]);
+  dailyQuestsRef.current = dailyQuests;
+  const claimingQuestIdsRef = useRef<Set<string>>(new Set());
+  const claimingChestIdsRef = useRef<Set<string>>(new Set());
+  const lessonNodeLinkRef = useRef<Map<string, string>>(new Map());
+  const activeQuizOriginRef = useRef<{ nodeId?: string; lessonId?: string } | null>(null);
+  const [verifiedStudyIds, setVerifiedStudyIds] = useState<string[]>(() => loadVerifiedStudyIds());
+
+  const recordVerifiedStudy = (ids: Array<string | undefined | null>) => {
+    const cleanIds = ids.filter((id): id is string => typeof id === "string" && id.trim().length > 0);
+    if (cleanIds.length === 0) return;
+    setVerifiedStudyIds((prev) => markStudyVerified(cleanIds, prev));
+  };
+
+  const toastTimerRef = useRef<number | null>(null);
+  const isPreservingScrollRef = useRef<boolean>(false);
+
+  // Preserve exact scroll & visual row position on reward/quest/completion updates so claiming gifts never jumps to top
+  const preserveScrollPosition = (action: () => void, anchorId?: string) => {
+    if (typeof window === "undefined" || isPreservingScrollRef.current) {
+      action();
+      return;
+    }
+    const mainEl = document.getElementById("main_content_scroll");
+    const active = document.activeElement instanceof HTMLElement ? document.activeElement : null;
+
+    let anchorEl: HTMLElement | null = null;
+    if (anchorId && mainEl) {
+      const escaped = typeof CSS !== "undefined" && typeof CSS.escape === "function"
+        ? CSS.escape(anchorId)
+        : anchorId.replace(/"/g, '\\"');
+      anchorEl = mainEl.querySelector<HTMLElement>(`[data-reward-anchor="${escaped}"]`);
+    }
+    if (!anchorEl && active && mainEl?.contains(active)) {
+      anchorEl = active.closest<HTMLElement>("[data-reward-anchor]");
+    }
+
+    const savedAnchorTop =
+      anchorEl && anchorEl.isConnected ? anchorEl.getBoundingClientRect().top : null;
+    if (active && active.matches("[data-claim-quest], [data-quick-claim-chest], [data-knowledge-chest], [data-claim-reward]")) {
+      active.blur();
+    }
+
+    const savedMainTop = mainEl ? mainEl.scrollTop : null;
+    const savedWinY = window.scrollY;
+    const savedDocTop = document.documentElement.scrollTop;
+    const savedBodyTop = document.body.scrollTop;
+
+    let cancelled = false;
+    const cancelRestore = () => {
+      cancelled = true;
+    };
+    window.addEventListener("wheel", cancelRestore, { once: true, passive: true });
+    window.addEventListener("touchmove", cancelRestore, { once: true, passive: true });
+
+    const cleanupListeners = () => {
+      window.removeEventListener("wheel", cancelRestore);
+      window.removeEventListener("touchmove", cancelRestore);
+    };
+
+    const restore = () => {
+      if (cancelled) return;
+      const m = document.getElementById("main_content_scroll");
+      if (m && savedMainTop !== null && Math.abs(m.scrollTop - savedMainTop) > 1) {
+        m.scrollTop = savedMainTop;
+      }
+      if (anchorEl && savedAnchorTop !== null && anchorEl.isConnected && m) {
+        const delta = anchorEl.getBoundingClientRect().top - savedAnchorTop;
+        if (Math.abs(delta) > 1 && Math.abs(delta) < 240) {
+          m.scrollTop = Math.max(0, m.scrollTop + delta);
+        }
+      }
+      if (Math.abs(window.scrollY - savedWinY) > 1) {
+        window.scrollTo({ top: savedWinY, behavior: "auto" });
+      }
+      if (Math.abs(document.documentElement.scrollTop - savedDocTop) > 1) {
+        document.documentElement.scrollTop = savedDocTop;
+      }
+      if (Math.abs(document.body.scrollTop - savedBodyTop) > 1) {
+        document.body.scrollTop = savedBodyTop;
+      }
+    };
+
+    isPreservingScrollRef.current = true;
+    try {
+      action();
+    } finally {
+      isPreservingScrollRef.current = false;
+    }
+    queueMicrotask(restore);
+    requestAnimationFrame(() => {
+      restore();
+      requestAnimationFrame(restore);
+    });
+    window.setTimeout(restore, 80);
+    window.setTimeout(() => {
+      restore();
+      cleanupListeners();
+    }, 240);
+  };
 
   // Initialize daily quests
   useEffect(() => {
     try {
       const saved = localStorage.getItem("smart_study_daily_quests_v2");
-      const today = new Date().toLocaleDateString("sv-SE");
+      const today = getLocalDateKey();
       if (saved) {
         const parsed = JSON.parse(saved);
         if (parsed.date === today && Array.isArray(parsed.quests)) {
@@ -925,24 +1206,25 @@ export default function App() {
       }
       const newQuests = generateDailyQuests();
       setDailyQuests(newQuests);
-      localStorage.setItem("smart_study_daily_quests_v2", JSON.stringify({
+      safeStorageSet("smart_study_daily_quests_v2", {
         date: today,
         quests: newQuests
-      }));
+      });
     } catch (err) {
       console.error(err);
     }
   }, []);
 
   const progressQuest = (type: string, amount: number = 1) => {
+    const newlyCompletedTitles: string[] = [];
     setDailyQuests((prev) => {
       let changed = false;
       const updated = prev.map((q) => {
         if (q.type === type && !q.completed) {
           const nextCurrent = Math.min(q.target, q.current + amount);
           const isCompleted = nextCurrent >= q.target;
-          if (isCompleted && !q.completed && notificationPrefs.questAlerts) {
-            triggerSuccessMessage(`Đã hoàn thành nhiệm vụ: ${q.text.split(":")[0]}! Hãy nhận thưởng nhé!`, true);
+          if (isCompleted && !q.completed) {
+            newlyCompletedTitles.push(q.text.split(":")[0]);
           }
           changed = true;
           return {
@@ -955,44 +1237,55 @@ export default function App() {
       });
 
       if (changed) {
-        try {
-          const today = new Date().toLocaleDateString("sv-SE");
-          localStorage.setItem("smart_study_daily_quests_v2", JSON.stringify({
-            date: today,
-            quests: updated
-          }));
-        } catch (err) {
-          console.error(err);
-        }
+        safeStorageSet("smart_study_daily_quests_v2", {
+          date: getLocalDateKey(),
+          quests: updated
+        });
       }
       return updated;
     });
+
+    if (newlyCompletedTitles.length > 0 && notificationPrefs.questAlerts) {
+      window.setTimeout(() => {
+        newlyCompletedTitles.forEach((title) => {
+          triggerSuccessMessage(`Đã hoàn thành nhiệm vụ: ${title}! Hãy nhận thưởng nhé!`, true);
+        });
+      }, 0);
+    }
   };
 
   const handleClaimQuest = (questId: string) => {
-    setDailyQuests((prev) => {
-      const targetQuest = prev.find(q => q.id === questId);
-      if (!targetQuest || !targetQuest.completed || targetQuest.claimed) return prev;
+    if (claimingQuestIdsRef.current.has(questId)) return;
+    const targetQuest = dailyQuestsRef.current.find((q) => q.id === questId);
+    if (!targetQuest || !targetQuest.completed || targetQuest.claimed) return;
 
-      updateProgress({
-        points: progress.points + targetQuest.rewardXp,
-        coins: (progress.coins || 0) + targetQuest.rewardCoins
-      });
-
-      triggerSuccessMessage(`Nhận thành công quà nhiệm vụ! +${targetQuest.rewardXp} XP và +${targetQuest.rewardCoins} Xu Trí Tuệ!`);
-
-      const updated = prev.map(q => q.id === questId ? { ...q, claimed: true } : q);
+    claimingQuestIdsRef.current.add(questId);
+    preserveScrollPosition(() => {
       try {
-        const today = new Date().toLocaleDateString("sv-SE");
-        localStorage.setItem("smart_study_daily_quests_v2", JSON.stringify({
-          date: today,
+        const updated = dailyQuestsRef.current.map((q) =>
+          q.id === questId ? { ...q, claimed: true } : q
+        );
+        dailyQuestsRef.current = updated;
+        setDailyQuests(updated);
+        safeStorageSet("smart_study_daily_quests_v2", {
+          date: getLocalDateKey(),
           quests: updated
+        });
+
+        updateProgress((prev) => ({
+          points: (prev.points || 0) + targetQuest.rewardXp,
+          coins: (prev.coins || 0) + targetQuest.rewardCoins
         }));
-      } catch (err) {
-        console.error(err);
+
+        triggerSuccessMessage(
+          `Nhận thành công quà nhiệm vụ! +${targetQuest.rewardXp} XP và +${targetQuest.rewardCoins} Xu Trí Tuệ!`
+        );
+      } finally {
+        window.setTimeout(() => {
+          claimingQuestIdsRef.current.delete(questId);
+        }, 0);
       }
-      return updated;
-    });
+    }, questId);
   };
 
 
@@ -1053,7 +1346,7 @@ export default function App() {
       setIsOnline(false);
       triggerSimulatedPush(
         "Đã ngắt kết nối mạng!",
-        "Mất mạng nên SmartStudy chuyển sang chế độ ngoại tuyến. Bài đã lưu, trắc nghiệm mẫu và trò chơi vẫn dùng được.",
+        "Mất mạng nên Smile chuyển sang chế độ ngoại tuyến. Bài đã lưu, trắc nghiệm mẫu và trò chơi vẫn dùng được.",
         "dashboard",
         "Học ngoại tuyến"
       );
@@ -1114,45 +1407,53 @@ export default function App() {
 
   // Update progress helper and save (supports both partial object & functional updater to avoid stale closures)
   const updateProgress = (updatesOrFn: Partial<UserProgress> | ((prev: UserProgress) => Partial<UserProgress>)) => {
-    setProgress((prev) => {
-      const updates = typeof updatesOrFn === "function" ? updatesOrFn(prev) : updatesOrFn;
-      const next: UserProgress = sanitizeProgress({ ...prev, ...updates });
+    preserveScrollPosition(() => {
+      setProgress((prev) => {
+        const updates = typeof updatesOrFn === "function" ? updatesOrFn(prev) : updatesOrFn;
+        const next: UserProgress = sanitizeProgress({ ...prev, ...updates });
 
-      // Check coins increase for daily quest
-      const coinDiff = (next.coins || 0) - (prev.coins || 0);
-      if (coinDiff > 0) {
-        setTimeout(() => {
-          progressQuest("earn_coins", coinDiff);
-        }, 10);
-      }
-
-      // Check level up: each level needs more XP than the last (src/lib/levels.ts)
-      const calculatedLevel = levelFromXp(next.points);
-      if (calculatedLevel > prev.level) {
-        next.level = calculatedLevel;
-        next.coins = (next.coins || 0) + 50; // Give 50 coins for leveling up!
-        if (!getSupportProfile().reduceMotion) {
+        // Check coins increase for daily quest
+        const coinDiff = (next.coins || 0) - (prev.coins || 0);
+        if (coinDiff > 0) {
           setTimeout(() => {
-            setLevelUpAward(calculatedLevel);
+            progressQuest("earn_coins", coinDiff);
           }, 10);
         }
-        triggerSuccessMessage(`Chúc mừng bạn đã thăng cấp lên LEVEL ${calculatedLevel}! Nhận thêm +50 Xu Trí Tuệ nhé!`);
-      }
-      try {
-        localStorage.setItem("smart_study_progress_v2", JSON.stringify(next));
-        if (updates.grade) {
-          localStorage.setItem("smart_study_user_grade", updates.grade);
+
+        // Check level up: each level needs more XP than the last (src/lib/levels.ts)
+        const calculatedLevel = levelFromXp(next.points);
+        if (calculatedLevel > prev.level) {
+          next.level = calculatedLevel;
+          next.coins = (next.coins || 0) + 50; // Give 50 coins for leveling up!
+          if (!getSupportProfile().reduceMotion) {
+            setTimeout(() => {
+              setLevelUpAward(calculatedLevel);
+            }, 10);
+          }
+          triggerSuccessMessage(`Chúc mừng bạn đã thăng cấp lên LEVEL ${calculatedLevel}! Nhận thêm +50 Xu Trí Tuệ nhé!`);
         }
-      } catch {}
-      return next;
+        try {
+          localStorage.setItem("smart_study_progress_v2", JSON.stringify(next));
+          if (updates.grade) {
+            localStorage.setItem("smart_study_user_grade", updates.grade);
+          }
+        } catch {}
+        return next;
+      });
     });
   };
 
   /** midTask: pops up while the student is still working (quest done); skipped under "Bớt hiệu ứng". */
   const triggerSuccessMessage = (msg: string, midTask = false) => {
     if (midTask && getSupportProfile().reduceMotion) return;
+    if (toastTimerRef.current !== null) {
+      window.clearTimeout(toastTimerRef.current);
+    }
     setSuccessMessage(msg);
-    setTimeout(() => setSuccessMessage(null), 5000);
+    toastTimerRef.current = window.setTimeout(() => {
+      setSuccessMessage(null);
+      toastTimerRef.current = null;
+    }, 5000);
   };
 
   const handleOpenLibraryForSubject = (subjectId: string, gradeStr: string) => {
@@ -1305,7 +1606,7 @@ export default function App() {
 
       setSelectedLesson(newLesson);
       setActiveTab("review");
-      triggerSuccessMessage("AI chưa sẵn sàng, SmartStudy soạn bài từ kho kiến thức trên máy. Nhận +40 XP!");
+      triggerSuccessMessage("AI chưa sẵn sàng, Smile soạn bài từ kho kiến thức trên máy. Nhận +40 XP!");
     } finally {
       setGeneratingLesson(false);
     }
@@ -1528,6 +1829,9 @@ export default function App() {
       "tieng-anh": { name: "Tiếng Anh", topic: "Ngữ pháp và Từ vựng Tiếng Anh Trọng tâm" },
       "ngu-van": { name: "Ngữ Văn", topic: "Văn học, từ vựng và đọc hiểu Ngữ Văn" },
       "khoa-hoc": { name: "Khoa học tự nhiên", topic: "Vật chất, năng lượng và chu trình tự nhiên" },
+      "lich-su-dia-li": { name: "Lịch sử và Địa lí", topic: "Lịch sử và Địa lí THCS" },
+      "tin-hoc": { name: "Tin học", topic: "Tin học và lập trình THCS" },
+      "gdcd": { name: "Giáo dục công dân", topic: "Giáo dục công dân THCS" },
     };
 
     const subInfo = subjectMap[subjectId] || { name: "Toán Học", topic: "Kiến thức tổng hợp" };
@@ -1604,13 +1908,13 @@ export default function App() {
       score: nextScore
     });
 
-    // Instant XP & Coin gain
+    // Instant XP & Coin gain (functional update prevents stale-closure reward overwrite)
     if (isCorrect) {
       progressQuest("answer_quiz_question", 1);
-      updateProgress({
-        points: progress.points + 20,
-        coins: (progress.coins || 0) + 5
-      });
+      updateProgress((prev) => ({
+        points: (prev.points || 0) + 20,
+        coins: (prev.coins || 0) + 5
+      }));
     }
   };
 
@@ -1650,6 +1954,14 @@ export default function App() {
     recordNewQuizAttempt(quizSession, lessons);
     setQuizHistory(loadQuizHistory());
 
+    const origin = activeQuizOriginRef.current;
+    const quizLessonId = quizSession.lessonId || origin?.lessonId;
+    const linkedNode = origin?.nodeId || (quizLessonId ? lessonNodeLinkRef.current.get(quizLessonId) : undefined);
+    if ((quizLessonId || linkedNode) && quizSession.questions.length > 0 && scorePercentage >= 0.5) {
+      recordVerifiedStudy([quizLessonId, linkedNode]);
+    }
+    activeQuizOriginRef.current = null;
+
     if (isPerfect) {
       triggerFireworksCelebration();
       triggerSuccessMessage(prefersLessMotion() ? "Đúng hết 100%! Thưởng thêm +30 Xu Trí Tuệ." : "TUYỆT ĐỐI 100%! Bắn pháo hoa vinh danh và thưởng thêm +30 Xu Trí Tuệ!");
@@ -1661,6 +1973,33 @@ export default function App() {
       ...quizSession,
       completed: true
     });
+  };
+
+  const handleStartQuizForKnowledgeNode = (node: { id: string; lessonId?: string; grade: string; subject: string }) => {
+    activeQuizOriginRef.current = { nodeId: node.id, lessonId: node.lessonId };
+    const matchedLesson = node.lessonId ? lessons.find((l) => l.id === node.lessonId) : undefined;
+    if (matchedLesson) {
+      lessonNodeLinkRef.current.set(matchedLesson.id, node.id);
+      void handleStartQuizFromLesson(matchedLesson);
+      return;
+    }
+    const subjSlug = node.subject.toLowerCase();
+    const subjectId = subjSlug.includes("toán")
+      ? "toan"
+      : subjSlug.includes("anh")
+        ? "tieng-anh"
+        : subjSlug.includes("văn")
+          ? "ngu-van"
+          : subjSlug.includes("khoa") || subjSlug.includes("tự nhiên")
+            ? "khoa-hoc"
+            : subjSlug.includes("sử") || subjSlug.includes("địa")
+              ? "lich-su-dia-li"
+              : subjSlug.includes("tin")
+                ? "tin-hoc"
+                : subjSlug.includes("công dân") || subjSlug.includes("gdcd")
+                  ? "gdcd"
+                  : "toan";
+    void handleStartTrialQuiz(node.grade || progress.grade || "Lớp 6", subjectId);
   };
 
   const handleRestartQuiz = () => {
@@ -1679,64 +2018,87 @@ export default function App() {
     saveLessons(updated);
   };
 
-  // 6. Action: Toggle lesson completed (duplicate XP farming protected via rewardedLessonIds)
+  // 6. Action: Toggle lesson completed (duplicate XP farming protected via rewardedLessonIds & study verification)
   const handleToggleComplete = (lessonId: string) => {
-    const targetLesson = lessons.find((l) => l.id === lessonId);
+    const existing = lessons.find((l) => l.id === lessonId);
+    const targetLesson = existing || (selectedLesson?.id === lessonId ? selectedLesson : undefined);
     if (!targetLesson) return;
 
+    const linkedNodeId =
+      lessonNodeLinkRef.current.get(lessonId) ||
+      (lessonId === "sample-1" ? "math-1" : lessonId === "sample-2" ? "sci-1" : null);
+
     const isNowCompleted = !targetLesson.completed;
-    const updated = lessons.map((l) =>
-      l.id === lessonId
-        ? { ...l, completed: isNowCompleted, completedAt: isNowCompleted ? new Date().toISOString() : undefined }
-        : l
-    );
-    setLessons(updated);
-    saveLessons(updated);
-
-    const mappedNodeId =
-      lessonId === "sample-1" ? "math-1" : lessonId === "sample-2" ? "sci-1" : null;
-
-    if (isNowCompleted) {
-      const alreadyRewarded = (progress.rewardedLessonIds || []).includes(lessonId);
-      if (!alreadyRewarded) {
-        progressQuest("complete_lesson", 1);
-      }
-      updateProgress((prev) => {
-        const rewarded = new Set(prev.rewardedLessonIds || []);
-        const firstTimeReward = !rewarded.has(lessonId);
-        rewarded.add(lessonId);
-        const completedNodes = new Set(prev.completedNodeIds || []);
-        if (mappedNodeId) completedNodes.add(mappedNodeId);
-        const nextStreak = computeNextStreak(prev.streak, prev.lastActive);
-        return {
-          ...nextStreak,
-          points: prev.points + (firstTimeReward ? 30 : 0),
-          coins: (prev.coins || 0) + (firstTimeReward ? 15 : 0),
-          lessonsCompletedCount: prev.lessonsCompletedCount + 1,
-          rewardedLessonIds: Array.from(rewarded),
-          completedNodeIds: Array.from(completedNodes),
-        };
-      });
-      triggerSuccessMessage(
-        alreadyRewarded
-          ? "Đã đánh dấu hoàn thành bài học!"
-          : "Bạn đã hoàn thành thêm bài học! Nhận ngay +30 XP và +15 Xu bứt phá!"
-      );
-    } else {
-      updateProgress((prev) => {
-        const completedNodes = new Set(prev.completedNodeIds || []);
-        if (mappedNodeId) completedNodes.delete(mappedNodeId);
-        return {
-          lessonsCompletedCount: Math.max(0, prev.lessonsCompletedCount - 1),
-          completedNodeIds: Array.from(completedNodes),
-        };
-      });
+    if (
+      isNowCompleted &&
+      !canMarkAsCompleted({
+        alreadyCompleted: targetLesson.completed,
+        verifiedIds: verifiedStudyIds,
+        candidateIds: [lessonId, linkedNodeId],
+      })
+    ) {
+      triggerSuccessMessage("Bạn cần học xong bài học hoặc làm bài kiểm tra trước khi đánh dấu đã học xong!");
+      return;
     }
+
+    preserveScrollPosition(() => {
+      const completedAt = isNowCompleted ? new Date().toISOString() : undefined;
+      const updatedLesson: Lesson = { ...targetLesson, completed: isNowCompleted, completedAt };
+      const updated = existing
+        ? lessons.map((l) => (l.id === lessonId ? updatedLesson : l))
+        : [updatedLesson, ...lessons];
+
+      setLessons(updated);
+      saveLessons(updated);
+      if (selectedLesson?.id === lessonId) {
+        setSelectedLesson(updatedLesson);
+      }
+
+      recordNodeCompletionTimestamp(linkedNodeId || lessonId, isNowCompleted);
+
+      if (isNowCompleted) {
+        const alreadyRewarded = (progress.rewardedLessonIds || []).includes(lessonId);
+        if (!alreadyRewarded) {
+          progressQuest("complete_lesson", 1);
+        }
+        updateProgress((prev) => {
+          const rewarded = new Set(prev.rewardedLessonIds || []);
+          const firstTimeReward = !rewarded.has(lessonId);
+          rewarded.add(lessonId);
+          const completedNodes = new Set(prev.completedNodeIds || []);
+          if (linkedNodeId) completedNodes.add(linkedNodeId);
+          const nextStreak = computeNextStreak(prev.streak, prev.lastActive);
+          return {
+            ...nextStreak,
+            points: prev.points + (firstTimeReward ? 30 : 0),
+            coins: (prev.coins || 0) + (firstTimeReward ? 15 : 0),
+            lessonsCompletedCount: prev.lessonsCompletedCount + 1,
+            rewardedLessonIds: Array.from(rewarded),
+            completedNodeIds: Array.from(completedNodes),
+          };
+        });
+        triggerSuccessMessage(
+          alreadyRewarded
+            ? "Đã đánh dấu hoàn thành bài học!"
+            : "Bạn đã hoàn thành thêm bài học! Nhận ngay +30 XP và +15 Xu bứt phá!"
+        );
+      } else {
+        updateProgress((prev) => {
+          const completedNodes = new Set(prev.completedNodeIds || []);
+          if (linkedNodeId) completedNodes.delete(linkedNodeId);
+          return {
+            lessonsCompletedCount: Math.max(0, prev.lessonsCompletedCount - 1),
+            completedNodeIds: Array.from(completedNodes),
+          };
+        });
+      }
+    });
   };
 
   // 6.2. Action: Toggle Knowledge Map curriculum node completion (persisted across F5 & cloud sync)
   const handleToggleKnowledgeNodeComplete = (nodeId: string, lessonId?: string) => {
     if (lessonId && lessons.some((l) => l.id === lessonId)) {
+      lessonNodeLinkRef.current.set(lessonId, nodeId);
       handleToggleComplete(lessonId);
       return;
     }
@@ -1744,42 +2106,97 @@ export default function App() {
     const currentlyCompleted = (progress.completedNodeIds || []).includes(nodeId);
     const isNowCompleted = !currentlyCompleted;
 
-    if (isNowCompleted) {
-      const alreadyRewarded = (progress.rewardedLessonIds || []).includes(rewardKey);
-      if (!alreadyRewarded) {
-        progressQuest("complete_lesson", 1);
-      }
-      updateProgress((prev) => {
-        const nodes = new Set(prev.completedNodeIds || []);
-        nodes.add(nodeId);
-        const rewarded = new Set(prev.rewardedLessonIds || []);
-        const firstTimeReward = !rewarded.has(rewardKey);
-        rewarded.add(rewardKey);
-        const nextStreak = computeNextStreak(prev.streak, prev.lastActive);
-        return {
-          ...nextStreak,
-          points: prev.points + (firstTimeReward ? 30 : 0),
-          coins: (prev.coins || 0) + (firstTimeReward ? 15 : 0),
-          lessonsCompletedCount: prev.lessonsCompletedCount + 1,
-          completedNodeIds: Array.from(nodes),
-          rewardedLessonIds: Array.from(rewarded),
-        };
-      });
-      triggerSuccessMessage(
-        alreadyRewarded
-          ? "Đã đánh dấu hoàn thành chặng trên Bản đồ tri thức!"
-          : "Hoàn thành chặng tri thức mới! Nhận +30 XP, +15 Xu và mở khóa chặng tiếp theo!"
-      );
-    } else {
-      updateProgress((prev) => {
-        const nodes = new Set(prev.completedNodeIds || []);
-        nodes.delete(nodeId);
-        return {
-          lessonsCompletedCount: Math.max(0, prev.lessonsCompletedCount - 1),
-          completedNodeIds: Array.from(nodes),
-        };
-      });
+    if (
+      isNowCompleted &&
+      !canMarkAsCompleted({
+        alreadyCompleted: currentlyCompleted,
+        verifiedIds: verifiedStudyIds,
+        candidateIds: [nodeId, lessonId],
+      })
+    ) {
+      triggerSuccessMessage("Bạn cần học xong bài học hoặc làm bài trắc nghiệm trước khi đánh dấu hoàn thành chặng!");
+      return;
     }
+
+    preserveScrollPosition(() => {
+      recordNodeCompletionTimestamp(nodeId, isNowCompleted);
+
+      if (isNowCompleted) {
+        const alreadyRewarded = (progress.rewardedLessonIds || []).includes(rewardKey);
+        if (!alreadyRewarded) {
+          progressQuest("complete_lesson", 1);
+        }
+        updateProgress((prev) => {
+          const nodes = new Set(prev.completedNodeIds || []);
+          nodes.add(nodeId);
+          const rewarded = new Set(prev.rewardedLessonIds || []);
+          const firstTimeReward = !rewarded.has(rewardKey);
+          rewarded.add(rewardKey);
+          const nextStreak = computeNextStreak(prev.streak, prev.lastActive);
+          return {
+            ...nextStreak,
+            points: prev.points + (firstTimeReward ? 30 : 0),
+            coins: (prev.coins || 0) + (firstTimeReward ? 15 : 0),
+            lessonsCompletedCount: prev.lessonsCompletedCount + 1,
+            completedNodeIds: Array.from(nodes),
+            rewardedLessonIds: Array.from(rewarded),
+          };
+        });
+        triggerSuccessMessage(
+          alreadyRewarded
+            ? "Đã đánh dấu hoàn thành chặng trên Bản đồ tri thức!"
+            : "Hoàn thành chặng tri thức mới! Nhận +30 XP, +15 Xu và mở khóa chặng tiếp theo!"
+        );
+      } else {
+        updateProgress((prev) => {
+          const nodes = new Set(prev.completedNodeIds || []);
+          nodes.delete(nodeId);
+          return {
+            lessonsCompletedCount: Math.max(0, prev.lessonsCompletedCount - 1),
+            completedNodeIds: Array.from(nodes),
+          };
+        });
+      }
+    });
+  };
+
+  // 6.3. Action: Claim milestone / subject-complete reward chest on Knowledge Map (idempotent, anti-double-claim)
+  const handleClaimKnowledgeChest = (spec: KnowledgeChestSpec) => {
+    if (claimingChestIdsRef.current.has(spec.id)) return;
+    if ((progress.rewardedLessonIds || []).includes(spec.id)) {
+      triggerSuccessMessage(`Bạn đã nhận quà ${spec.label} trước đó rồi.`);
+      return;
+    }
+
+    claimingChestIdsRef.current.add(spec.id);
+    let claimedNow = false;
+    preserveScrollPosition(() => {
+      try {
+        updateProgress((prev) => {
+          const res = computeChestClaimUpdate(prev, spec);
+          if (res.alreadyClaimed) return {};
+          claimedNow = true;
+          return {
+            points: res.nextProgress.points,
+            coins: res.nextProgress.coins,
+            rewardedLessonIds: res.nextProgress.rewardedLessonIds,
+          };
+        });
+
+        if (claimedNow) {
+          triggerSuccessMessage(
+            `Mở ${spec.label} thành công! Nhận ngay +${spec.xp} XP và +${spec.coins} Xu Trí Tuệ!`
+          );
+          if (!prefersLessMotion()) {
+            confetti({ particleCount: 70, spread: 60, origin: { y: 0.7 } });
+          }
+        }
+      } finally {
+        window.setTimeout(() => {
+          claimingChestIdsRef.current.delete(spec.id);
+        }, 250);
+      }
+    }, spec.id);
   };
 
   // 6.5. Action: Delete and Rename Lessons
@@ -2426,7 +2843,7 @@ export default function App() {
       summary: "Trang này có liên kết tải cho Android, Windows và hướng dẫn mở từ màn hình chính trên iPhone.",
       steps: [
         { title: "Chọn đúng thiết bị", detail: "Dùng mục Android hoặc Windows tương ứng với hệ điều hành của bạn." },
-        { title: "Thêm SmartStudy trên iPhone", detail: "Làm theo hướng dẫn Thêm vào màn hình chính trong Safari ở mục iPhone." }
+        { title: "Thêm Smile trên iPhone", detail: "Làm theo hướng dẫn Thêm vào màn hình chính trong Safari ở mục iPhone." }
       ],
       shortcuts: [],
       proTip: "Kiểm tra tên thiết bị và phiên bản hệ điều hành trước khi tải.",
@@ -2446,7 +2863,10 @@ export default function App() {
     });
   };
 
-  const handleSelectLesson = (lesson: Lesson) => {
+  const handleSelectLesson = (lesson: Lesson, sourceNodeId?: string) => {
+    if (sourceNodeId) {
+      lessonNodeLinkRef.current.set(lesson.id, sourceNodeId);
+    }
     if (isSgkId(lesson.id) && lesson.images === undefined) void openSgkLesson(lesson.id);
     else showLesson(lesson);
   };
@@ -2603,7 +3023,7 @@ export default function App() {
   const handleTriggerHeaderShare = () => {
     const activeLesson = currentActiveLessonForShare;
     let link = PUBLIC_SHARE_BASE_URL;
-    let title = "Bài học SmartStudy";
+    let title = "Bài học Smile";
     let marker = "lesson-smart-study";
     if (activeLesson) {
       const built = buildStudyShareLink(activeLesson);
@@ -3331,6 +3751,7 @@ export default function App() {
 
 
   const handleNavigateTab = (tab: string) => {
+    stopAllAudio();
     triggerMobileNavHaptic(12, `bottom-${tab}`);
     triggerHeaderNavLoading();
     setActiveTab(tab);
@@ -3519,7 +3940,7 @@ export default function App() {
       pk: "Đấu trường PK", leaderboard: "Bảng vàng", podcast: "Podcast", shop: "Cửa hàng", games: "Trò chơi", dictionary: "Tra từ và dịch",
       geomath: "Vẽ hình", tools: "Hộp công cụ", profile: "Hồ sơ", "parent-teacher": "Phụ huynh", "study-lock": "Khóa học tập", settings: "Cài đặt",
     };
-    document.title = names[activeTab] ? `${names[activeTab]} · SmartStudy` : "SmartStudy";
+    document.title = names[activeTab] ? `${names[activeTab]} · Smile` : "Smile";
   }, [activeTab]);
 
   // Các nút tính năng chính trên thanh điều hướng cố định cạnh dưới ở <= 768px (R1: Trang chủ, Bài học, Luyện tập, Trò chơi, Thêm)
@@ -3714,28 +4135,28 @@ export default function App() {
                   btn.style.setProperty("--mag-y", "0px");
                 });
               }}
-              className={`spotlight-toolbar @container ${!hasToolbarEntrancePlayedRef.current ? "toolbar-entrance-init" : "is-loaded"} relative flex flex-nowrap pt-[max(0.5rem,env(safe-area-inset-top))] pb-2 pl-[max(0.75rem,env(safe-area-inset-left))] pr-[max(0.75rem,env(safe-area-inset-right))] sm:pl-[max(1rem,env(safe-area-inset-left))] sm:pr-[max(1rem,env(safe-area-inset-right))] items-center justify-between gap-2 w-full shrink-0 z-30 ${
+              className={`spotlight-toolbar @container ${!hasToolbarEntrancePlayedRef.current ? "toolbar-entrance-init" : "is-loaded"} relative flex flex-nowrap pt-[max(0.5rem,env(safe-area-inset-top))] pb-2 pl-[max(0.5rem,env(safe-area-inset-left))] pr-[max(0.5rem,env(safe-area-inset-right))] min-[390px]:pl-[max(0.625rem,env(safe-area-inset-left))] min-[390px]:pr-[max(0.625rem,env(safe-area-inset-right))] sm:pl-[max(1rem,env(safe-area-inset-left))] sm:pr-[max(1rem,env(safe-area-inset-right))] items-center justify-between gap-1 sm:gap-2 w-full shrink-0 z-30 ${
                 isVibrantBlurMode
                   ? "spotlight-toolbar--vibrant-blur bg-gradient-to-r from-[#0f766e]/95 via-[#0e6f68]/95 to-[#115e59]/95 border-b border-emerald-200/30 text-white"
                   : "spotlight-toolbar--solid-opaque bg-white border-b border-[#b2ebe2] text-slate-700"
               }`}
             >
               {/* Cụm bên trái: ở chế độ Điện thoại / <= 768px chỉ hiện Logo/Tên trang; ở Desktop hiện đầy đủ nút điều hướng */}
-              <nav aria-label="Thanh công cụ điều hướng" className="flex flex-nowrap items-center gap-1.5 sm:gap-2 min-w-0 shrink lg:flex-1 self-center">
+              <nav aria-label="Thanh công cụ điều hướng" className="flex flex-nowrap items-center gap-1 sm:gap-2 min-w-0 flex-1 self-center">
                 {/* Logo & Tên trang trên Điện thoại / màn hình hẹp <= 768px (R2) */}
                 <button
                   type="button"
                   onClick={() => handleNavigateTab("dashboard")}
-                  aria-label="Về Trang chủ SmartStudy"
-                  className={`flex items-center gap-2 min-h-[44px] min-w-0 pr-1 text-left cursor-pointer ${isMobileOrTablet ? "shrink" : "shrink min-w-10 overflow-hidden mr-2"}`}
+                  aria-label="Về Trang chủ Smile"
+                  className={`flex items-center gap-1 min-[390px]:gap-1.5 sm:gap-2 min-h-[44px] min-w-0 pr-0.5 sm:pr-1 text-left cursor-pointer ${isMobileOrTablet ? "shrink-0 min-[390px]:flex-1 min-[390px]:shrink" : "shrink min-w-10 mr-2"}`}
                 >
-                  <img src="/logo-mark.png" alt="" width={32} height={32} draggable={false} className="w-8 h-8 rounded-xl shrink-0" />
-                  <div className="min-w-0 min-[1024px]:max-[1279px]:hidden">
-                    <span className="ss-wordmark font-display font-black text-base tracking-tight block leading-none">
-                      Smart<span className="text-sky-400">Study</span>
+                  <img src="/logo-mark.png" alt="" width={32} height={32} draggable={false} className="w-6 h-6 min-[360px]:w-7 min-[360px]:h-7 sm:w-8 sm:h-8 rounded-xl shrink-0" />
+                  <div className="min-w-0 shrink-0 min-[390px]:flex-1 min-[390px]:shrink overflow-hidden min-[1024px]:max-[1279px]:hidden">
+                    <span className="ss-wordmark font-display font-black text-[12px] min-[360px]:text-[13px] min-[420px]:text-[15px] sm:text-base tracking-tight block leading-none whitespace-nowrap">
+                      Smile
                     </span>
                     {isMobileOrTablet && (
-                      <span className="text-xs font-semibold opacity-85 block truncate max-w-full sm:max-w-[200px] mt-0.5">
+                      <span className="text-[10px] min-[360px]:text-[10.5px] sm:text-xs font-semibold opacity-85 block truncate max-w-[82px] min-[360px]:max-w-[110px] sm:max-w-[200px] mt-0.5 leading-tight">
                         {TAB_METADATA_MAP[activeTab]?.title || "Trang chủ"}
                       </span>
                     )}
@@ -3762,12 +4183,12 @@ export default function App() {
                 )}
 
                 {isMobileOrTablet && (
-                  <div className="flex gap-1 shrink-0">
-                    <button type="button" aria-label="Trợ lý" aria-expanded={isSystemMenuOpen && menuInitialGroup === "tro-ly"} onClick={() => openNavigationMenu("tro-ly")} className="ss-tn min-h-11 !px-1.5 !gap-0.5 flex-col justify-center" title="Trợ lý"><MessageSquare className="w-5 h-5" aria-hidden="true" /><span className="text-[10px] leading-tight">Trợ lý</span></button>
-                    <button type="button" aria-label="Cài đặt" aria-expanded={isSettingsModalOpen} onClick={() => { restoreHeader(); setIsSettingsModalOpen(true); }} className="ss-tn min-h-11 !px-1.5 !gap-0.5 flex-col justify-center" title="Cài đặt"><Settings className="w-5 h-5" aria-hidden="true" /><span className="text-[10px] leading-tight">Cài đặt</span></button>
+                  <div className="flex items-center gap-0.5 sm:gap-1 shrink-0 ml-auto">
+                    <button type="button" aria-label="Trợ lý" aria-expanded={isSystemMenuOpen && menuInitialGroup === "tro-ly"} onClick={() => openNavigationMenu("tro-ly")} className="ss-tn min-h-11 !px-1 sm:!px-1.5 !gap-0.5 flex-col justify-center shrink-0" title="Trợ lý"><MessageSquare className="w-4 h-4 min-[360px]:w-[18px] min-[360px]:h-[18px] sm:w-5 sm:h-5" aria-hidden="true" /><span className="text-[9.5px] min-[360px]:text-[10px] leading-tight whitespace-nowrap">Trợ lý</span></button>
+                    <button type="button" aria-label="Cài đặt" aria-expanded={isSettingsModalOpen} onClick={() => { restoreHeader(); setIsSettingsModalOpen(true); }} className="ss-tn min-h-11 !px-1 sm:!px-1.5 !gap-0.5 flex-col justify-center shrink-0" title="Cài đặt"><Settings className="w-4 h-4 min-[360px]:w-[18px] min-[360px]:h-[18px] sm:w-5 sm:h-5" aria-hidden="true" /><span className="text-[9.5px] min-[360px]:text-[10px] leading-tight whitespace-nowrap">Cài đặt</span></button>
                   </div>
                 )}
-                <div className="relative shrink-0 lg:ml-auto">
+                <div className="relative shrink-0 lg:ml-auto max-lg:contents">
                   {/* Các hộp thoại con mở ra khi chọn từ menu Tiện ích (History, Quick Note, Share, Pomodoro, Voice) */}
                   {isHistoryDropdownOpen && (
                     <div
@@ -3958,7 +4379,7 @@ export default function App() {
                         lessonTitle={
                           sharedLessonTitle ||
                           currentActiveLessonForShare?.title ||
-                          "Bài học SmartStudy"
+                          "Bài học Smile"
                         }
                         bookName={currentActiveLessonForShare?.bookName}
                         grade={currentActiveLessonForShare?.grade}
@@ -3998,14 +4419,14 @@ export default function App() {
                   </div>
                 </div>
               </nav>
-              <div className="flex flex-nowrap items-center justify-end gap-1.5 sm:gap-2 ml-auto shrink-0 self-center">
+              <div className="flex flex-nowrap items-center justify-end gap-1 min-[390px]:gap-1.5 sm:gap-2 ml-auto shrink-0 self-center">
                 <div role="group" aria-label="Chỉ số học tập" className="ss-stats hidden @min-[1360px]:flex items-center">
                   <span className="ss-stat" title={`Chuỗi ngày học: ${progress.streak ?? 0} ngày`}>🔥 <span className="ss-stat-n">{statShort(progress.streak ?? 0)}</span></span>
                   <span className="ss-stat" title="Điểm kinh nghiệm">⭐ <span className="ss-stat-n">{statShort(progress.points || 0)}</span></span>
                   <span className="ss-stat" title="Xu thưởng">🪙 <span className="ss-stat-n">{statShort(progress.coins || 0)}</span></span>
                 </div>
-                <button type="button" data-nav-button="account" data-primary={activeTab === "profile" ? "true" : undefined} aria-label="Hồ sơ học sinh" title="Hồ sơ học sinh" aria-current={activeTab === "profile" ? "page" : undefined} onClick={() => handleNavigateTab("profile")} className="spotlight-nav-btn min-h-[44px] min-w-[44px] md:min-h-0 h-11 md:h-10 px-1.5 rounded-xl border border-[#ccfbf1] bg-white inline-flex items-center justify-center shrink-0 cursor-pointer">
-                  <UserAvatar avatarUrl={progress.avatarUrl} displayName={progress.displayName} selectedAvatarIdx={selectedAvatarIdx} level={progress.level} equippedOutfit={progress.equippedOutfit} size={28} showBorder={false} />
+                <button type="button" data-nav-button="account" data-primary={activeTab === "profile" ? "true" : undefined} aria-label="Hồ sơ học sinh" title="Hồ sơ học sinh" aria-current={activeTab === "profile" ? "page" : undefined} onClick={() => handleNavigateTab("profile")} className="spotlight-nav-btn min-h-[44px] min-w-[38px] min-[390px]:min-w-[44px] md:min-h-0 h-11 md:h-10 px-1 min-[390px]:px-1.5 rounded-xl border border-[#ccfbf1] bg-white inline-flex items-center justify-center shrink-0 cursor-pointer">
+                  <UserAvatar avatarUrl={progress.avatarUrl} displayName={progress.displayName} selectedAvatarIdx={selectedAvatarIdx} level={progress.level} equippedOutfit={progress.equippedOutfit} size={26} showBorder={false} />
                 </button>
                 <button
                   type="button"
@@ -4023,7 +4444,7 @@ export default function App() {
                       setIsAuthModalOpen(true);
                     }
                   }}
-                  className={`ss-press min-h-[44px] md:min-h-0 h-11 md:h-10 px-3 rounded-xl border-2 inline-flex items-center justify-center text-xs font-extrabold shrink-0 cursor-pointer transition-colors ${
+                  className={`ss-press min-h-[44px] md:min-h-0 h-11 md:h-10 px-2 min-[390px]:px-2.5 sm:px-3 rounded-xl border-2 inline-flex items-center justify-center text-[10.5px] min-[390px]:text-[11px] sm:text-xs font-extrabold shrink-0 cursor-pointer transition-colors ${
                     user
                       ? "border-rose-200 bg-white text-rose-700 hover:bg-rose-50 hover:border-rose-300"
                       : "border-[var(--ss-border,#b2ebe2)] bg-[var(--ss-soft,#f0fdfa)] text-[var(--ss-accent,#0f766e)] hover:bg-[var(--ss-pill,#ccfbf1)]"
@@ -4275,6 +4696,13 @@ export default function App() {
                   panelRef={settingsModalRef}
                   initialSection={openSupportSection ? "support" : undefined}
                   user={user}
+                  progress={progress}
+                  lessons={lessons}
+                  activeTab={activeTab}
+                  onRequestSignIn={() => {
+                    setIsSettingsModalOpen(false);
+                    setIsAuthModalOpen(true);
+                  }}
                   supportMode={supportMode}
                   onClose={() => setIsSettingsModalOpen(false)}
                   onOpenTour={() => {
@@ -4300,7 +4728,7 @@ export default function App() {
         {/* Outer content padding - Fluid full-width scrollable region across all zoom levels (100%, 75%, 50%, 125%, 150%) */}
         <main 
           id="main_content_scroll" tabIndex={-1}
-          className={`flex-1 overflow-y-auto overscroll-contain scrollbar-none ${
+          className={`flex-1 overflow-y-auto overscroll-contain [overflow-anchor:none] scrollbar-none ${
             isMobileOrTablet
                 ? "px-4 sm:px-5 pt-3.5 pb-32 scroll-pb-32 w-full max-w-none" /* scroll-pb: a focused item is never left under the bottom nav (WCAG 2.4.11) */
                 : "px-4 sm:px-6 lg:px-7 xl:px-8 pt-4 sm:pt-6 pb-12 w-full max-w-none"
@@ -4454,6 +4882,8 @@ export default function App() {
                 onToggleComplete={handleToggleComplete}
                 onStartQuizFromLesson={handleStartQuizFromLesson}
                 onMediaFound={handleLessonMediaFound}
+                verifiedStudyIds={verifiedStudyIds}
+                onStudyVerified={(id) => recordVerifiedStudy([id, lessonNodeLinkRef.current.get(id)])}
               />
             ) : (
               <div className="space-y-6">
@@ -4701,7 +5131,8 @@ export default function App() {
                       onRename={(l) => { setEditingTitle(l.title); setEditingLessonId(l.id); }}
                       onDelete={(l) => setDeletingLessonId(l.id)}
                       onCreate={() => setActiveTab("learn")}
-                    preload={loadReader}
+                      verifiedStudyIds={verifiedStudyIds}
+                      preload={loadReader}
                     />
                 )}
                 </>)}
@@ -4718,6 +5149,10 @@ export default function App() {
               dailyQuests={dailyQuests}
               onToggleLessonComplete={handleToggleComplete}
               onToggleNodeComplete={handleToggleKnowledgeNodeComplete}
+              onClaimChest={handleClaimKnowledgeChest}
+              onClaimQuest={handleClaimQuest}
+              verifiedStudyIds={verifiedStudyIds}
+              onStartQuizForNode={handleStartQuizForKnowledgeNode}
             />
           )}
 
@@ -4867,7 +5302,9 @@ export default function App() {
 
               {/* Claim reward button */}
               <button
-                onClick={() => setLevelUpAward(null)}
+                type="button"
+                data-claim-reward="level-up"
+                onClick={() => preserveScrollPosition(() => setLevelUpAward(null))}
                 className="w-full py-4 bg-sky-600 text-white font-extrabold text-sm rounded-2xl hover:bg-sky-700 shadow-xl shadow-sky-600/20 transition-all hover:scale-[1.02] active:scale-[0.98] cursor-pointer"
               >
                 Nhận thưởng và học tiếp

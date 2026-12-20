@@ -13,12 +13,12 @@ export function useModalFocus(open: boolean, ref: RefObject<HTMLElement | null>)
     const root = document.getElementById("root");
     root?.setAttribute("inert", "");
     const id = requestAnimationFrame(() =>
-      ref.current?.querySelector<HTMLElement>("button, [href], input, select, textarea, [tabindex]:not([tabindex='-1'])")?.focus()
+      ref.current?.querySelector<HTMLElement>("button, [href], input, select, textarea, [tabindex]:not([tabindex='-1'])")?.focus({ preventScroll: true })
     );
     return () => {
       cancelAnimationFrame(id);
       root?.removeAttribute("inert");
-      opener?.focus?.();
+      opener?.focus?.({ preventScroll: true });
     };
   }, [open, ref]);
 }

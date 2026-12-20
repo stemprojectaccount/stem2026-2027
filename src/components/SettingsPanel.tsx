@@ -3,6 +3,7 @@
 import { useState, type ReactNode } from "react";
 import type { User } from "firebase/auth";
 import {
+  BarChart3,
   HeartHandshake,
   ArrowLeft,
   Bell,
@@ -15,12 +16,18 @@ import {
   Sparkles,
   Type,
   Layers,
+  Moon,
+  Sliders,
+  Sun,
+  Volume2,
   X,
 } from "lucide-react";
+import type { Lesson, UserProgress } from "../types";
 import SupportSettingsCard from "./support/SupportSettingsCard";
 import QuickLookupSetting from "../features/dictionary/QuickLookupSetting";
 import { FaceUnlockSetting } from "./FaceUnlock";
 import { PinAccountSetting } from "./PinLogin";
+import UserReportPanel from "./UserReportPanel";
 import { useSupportNeed } from "../lib/support/profile";
 import { setMotionOn, useMotionOn } from "../lib/motionPref";
 import {
@@ -30,10 +37,12 @@ import {
   UI_THEMES,
   resetUiDesignPrefs,
   updateUiDesignPrefs,
+  useColorMode,
   useUiDesignPrefs,
 } from "../lib/uiTheme";
 
-type Section = "support" | "look" | "notify" | "security" | "privacy";
+type VfxLevel = "high" | "medium" | "low";
+type Section = "support" | "look" | "notify" | "security" | "privacy" | "report";
 
 function Switch({ on, onChange, label }: { on: boolean; onChange: (v: boolean) => void; label: string }) {
   return (
@@ -75,6 +84,10 @@ export interface SettingsPanelProps {
   initialSection?: Section;
   supportMode: boolean;
   user: User | null;
+  progress: UserProgress;
+  lessons: Lesson[];
+  activeTab: string;
+  onRequestSignIn?: () => void;
   onClose: () => void;
   onOpenTour: () => void;
   glass: boolean;
@@ -91,6 +104,34 @@ export default function SettingsPanel(p: SettingsPanelProps) {
   const need = useSupportNeed();
   const motion = useMotionOn();
   const design = useUiDesignPrefs();
+  const [colorMode, setColorMode] = useColorMode();
+  const [vfxLevel, setVfxLevelState] = useState<VfxLevel>(() => {
+    try {
+      const saved = localStorage.getItem("smartstudy_vfx_level");
+      return saved === "high" || saved === "medium" || saved === "low" ? saved : "medium";
+    } catch {
+      return "medium";
+    }
+  });
+  const setVfxLevel = (lvl: VfxLevel) => {
+    setVfxLevelState(lvl);
+    try {
+      localStorage.setItem("smartstudy_vfx_level", lvl);
+    } catch {}
+  };
+  const [soundFxOn, setSoundFxState] = useState<boolean>(() => {
+    try {
+      return localStorage.getItem("smartstudy_sound_fx") === "true";
+    } catch {
+      return false;
+    }
+  });
+  const setSoundFxOn = (v: boolean) => {
+    setSoundFxState(v);
+    try {
+      localStorage.setItem("smartstudy_sound_fx", String(v));
+    } catch {}
+  };
   const isCustomDesign =
     design.theme !== DEFAULT_UI_DESIGN_PREFS.theme ||
     design.style !== DEFAULT_UI_DESIGN_PREFS.style ||
@@ -103,6 +144,7 @@ export default function SettingsPanel(p: SettingsPanelProps) {
     { id: "notify", label: "Thông báo", icon: Bell },
     { id: "security", label: "Bảo mật và đăng nhập", icon: Lock },
     { id: "privacy", label: "Quyền riêng tư", icon: ShieldCheck },
+    { id: "report", label: "Báo cáo người dùng", icon: BarChart3 },
   ];
   // phones start on the list; wide screens show the first section right away
   const [open, setOpen] = useState<Section | null>(() => p.initialSection ?? (window.innerWidth >= 768 ? "support" : null));
@@ -200,12 +242,105 @@ export default function SettingsPanel(p: SettingsPanelProps) {
 
             {open === "look" && (
               <div className="space-y-4">
+                {/* 0. Chế độ hiển thị (Sáng / Tối) & Mức độ hiệu ứng (FX196 / FX199) */}
+                <section className="rounded-2xl border border-[var(--ss-border,#b2ebe2)] bg-[var(--ss-surface,#ffffff)] p-4 space-y-4">
+                  <div className="space-y-2.5">
+                    <div className="flex items-center gap-2">
+                      {colorMode === "dark" ? (
+                        <Moon className="h-4 w-4 text-[var(--ss-accent,#0f766e)]" aria-hidden />
+                      ) : (
+                        <Sun className="h-4 w-4 text-[var(--ss-accent,#0f766e)]" aria-hidden />
+                      )}
+                      <div>
+                        <h4 className="text-[15px] font-extrabold text-[var(--ss-deep,#134e4a)]">Chế độ Sáng / Tối</h4>
+                        <p className="text-xs font-medium text-slate-600 dark:text-slate-400">
+                          Chuyển đổi tức thì giữa nền Sáng dịu mắt và nền Tối bảo vệ mắt buổi tối
+                        </p>
+                      </div>
+                    </div>
+                    <div className="grid grid-cols-2 gap-2.5">
+                      {(
+                        [
+                          { id: "light", label: "Giao diện Sáng", desc: "Tươi sáng, rõ nét ban ngày", icon: Sun },
+                          { id: "dark", label: "Giao diện Tối", desc: "Dịu mắt khi học buổi tối", icon: Moon },
+                        ] as const
+                      ).map((opt) => {
+                        const Icon = opt.icon;
+                        const active = colorMode === opt.id;
+                        return (
+                          <button
+                            key={opt.id}
+                            type="button"
+                            aria-pressed={active}
+                            data-color-mode-choice={opt.id}
+                            onClick={() => setColorMode(opt.id)}
+                            className={`flex items-center gap-3 rounded-2xl border-2 p-3 text-left transition cursor-pointer ${
+                              active
+                                ? "border-[var(--ss-accent,#0f766e)] bg-[var(--ss-soft,#f0fdfa)] shadow-xs"
+                                : "border-slate-200/90 dark:border-[#243848] bg-white dark:bg-[#172532] hover:border-slate-300"
+                            }`}
+                          >
+                            <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-[var(--ss-pill,#ccfbf1)] text-[var(--ss-accent,#0f766e)]">
+                              <Icon className="h-4 w-4" aria-hidden />
+                            </span>
+                            <div className="min-w-0">
+                              <p className="text-sm font-extrabold text-slate-900 dark:text-slate-100 leading-tight">{opt.label}</p>
+                              <p className="mt-0.5 text-xs text-slate-600 dark:text-slate-400 leading-snug">{opt.desc}</p>
+                            </div>
+                          </button>
+                        );
+                      })}
+                    </div>
+                  </div>
+
+                  <div className="border-t border-[var(--ss-line,#ccfbf1)] pt-4 space-y-2.5">
+                    <div className="flex items-center gap-2">
+                      <Sliders className="h-4 w-4 text-[var(--ss-accent,#0f766e)]" aria-hidden />
+                      <div>
+                        <h4 className="text-[15px] font-extrabold text-[var(--ss-deep,#134e4a)]">Mức độ hiệu ứng</h4>
+                        <p className="text-xs font-medium text-slate-600 dark:text-slate-400">
+                          Tùy chỉnh mật độ hạt VFX, hiệu ứng 3D và chuyển động phù hợp cấu hình máy
+                        </p>
+                      </div>
+                    </div>
+                    <div role="radiogroup" aria-label="Mức độ hiệu ứng" className="grid grid-cols-1 gap-2 sm:grid-cols-3">
+                      {(
+                        [
+                          { id: "high" as VfxLevel, label: "Tối đa", desc: "Đầy đủ VFX, 3D & hạt mịn" },
+                          { id: "medium" as VfxLevel, label: "Cân bằng", desc: "Mượt mà, tiết kiệm pin" },
+                          { id: "low" as VfxLevel, label: "Tối giản", desc: "Siêu nhẹ, giảm chuyển động" },
+                        ] as const
+                      ).map((lvl) => {
+                        const active = vfxLevel === lvl.id;
+                        return (
+                          <button
+                            key={lvl.id}
+                            type="button"
+                            role="radio"
+                            aria-checked={active}
+                            data-vfx-level-choice={lvl.id}
+                            onClick={() => setVfxLevel(lvl.id)}
+                            className={`flex flex-col gap-0.5 rounded-2xl border-2 px-3.5 py-2.5 text-left transition cursor-pointer ${
+                              active
+                                ? "border-[var(--ss-accent,#0f766e)] bg-[var(--ss-soft,#f0fdfa)]"
+                                : "border-slate-200/90 dark:border-[#243848] bg-white dark:bg-[#172532] hover:border-slate-300"
+                            }`}
+                          >
+                            <span className="text-sm font-extrabold text-slate-900 dark:text-slate-100">{lvl.label}</span>
+                            <span className="text-xs text-slate-600 dark:text-slate-400">{lvl.desc}</span>
+                          </button>
+                        );
+                      })}
+                    </div>
+                  </div>
+                </section>
+
                 {/* 1. Light-Mode Color Themes */}
                 <section className="rounded-2xl border border-[var(--ss-border,#b2ebe2)] bg-[var(--ss-surface,#ffffff)] p-4 space-y-3">
                   <div className="flex items-center gap-2">
                     <Palette className="h-4 w-4 text-[var(--ss-accent,#0f766e)]" aria-hidden />
                     <div>
-                      <h4 className="text-[15px] font-extrabold text-[var(--ss-deep,#134e4a)]">Chủ đề màu sáng</h4>
+                      <h4 className="text-[15px] font-extrabold text-[var(--ss-deep,#134e4a)]">Chủ đề màu sắc</h4>
                       <p className="text-xs font-medium text-slate-600">
                         Chọn bảng màu dịu mắt, tương phản rõ để học bài lâu không bị mỏi mắt
                       </p>
@@ -390,10 +525,18 @@ export default function SettingsPanel(p: SettingsPanelProps) {
                   </div>
                 </section>
 
-                {/* 4. Toolbar & Motion toggles */}
+                {/* 4. Toolbar, Sound FX & Motion toggles */}
                 <Card>
                   <Row title="Thanh công cụ kính mờ" on={p.glass} onChange={p.onGlass} />
                   <Row title="Làm sáng tab khi di chuột" on={p.spotlight} onChange={p.onSpotlight} />
+                  {need !== "hearing" && (
+                    <Row title="Âm thanh hiệu ứng nhẹ (Sound FX)" on={soundFxOn} onChange={setSoundFxOn}>
+                      <p className="mt-1 flex items-center gap-1.5 text-xs text-slate-600 dark:text-slate-400">
+                        <Volume2 className="h-3.5 w-3.5 shrink-0" aria-hidden />
+                        <span>Mặc định tắt để giữ không gian yên tĩnh khi học bài.</span>
+                      </p>
+                    </Row>
+                  )}
                   {motionRow}
                 </Card>
               </div>
@@ -454,7 +597,7 @@ export default function SettingsPanel(p: SettingsPanelProps) {
                 {[
                   "Bài học, điểm và tiến độ lưu trong tài khoản của bạn để học trên máy khác.",
                   "Khuôn mặt: chỉ lưu số đo hình dạng, không lưu ảnh. Bạn tắt ở mục Bảo mật là xoá ngay.",
-                  "SmartStudy không lưu ghi âm hay video từ micro và camera.",
+                  "Smile không lưu ghi âm hay video từ micro và camera.",
                   "Bạn bè không xem được cài đặt hỗ trợ của bạn.",
                 ].map((t) => (
                   <p key={t} className="px-4 py-3 text-[15px] leading-relaxed text-[var(--ss-deep,#134e4a)]">
@@ -462,6 +605,16 @@ export default function SettingsPanel(p: SettingsPanelProps) {
                   </p>
                 ))}
               </Card>
+            )}
+
+            {open === "report" && (
+              <UserReportPanel
+                user={p.user}
+                progress={p.progress}
+                lessons={p.lessons}
+                activeTab={p.activeTab}
+                onRequestSignIn={p.onRequestSignIn}
+              />
             )}
           </main>
         )}

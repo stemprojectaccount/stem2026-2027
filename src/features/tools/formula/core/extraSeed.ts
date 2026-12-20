@@ -1,6 +1,6 @@
 import type { FormulaEntry } from './types';
 
-// Bổ sung kho công thức THCS (chương trình GDPT 2018) cho Sổ công thức trong SmartStudy.
+// Bổ sung kho công thức THCS (chương trình GDPT 2018) cho Sổ công thức trong Smile.
 const T = '2026-11-20T08:00:00.000Z';
 const f = (
   id: string,

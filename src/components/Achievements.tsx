@@ -214,7 +214,7 @@ export function computeUserAchievements(
       id: "badge-1",
       title: "Học Sinh Mới",
       englishSubtitle: "First Step",
-      description: "Gia nhập giảng đường SmartStudy và khởi động hành trình tự học.",
+      description: "Gia nhập giảng đường Smile và khởi động hành trình tự học.",
       requirementLabel: "1 / 1 hoàn thành",
       category: "habit",
       emoji: "🎒",

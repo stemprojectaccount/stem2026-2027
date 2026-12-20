@@ -11,18 +11,45 @@
     <link rel="icon" type="image/png" sizes="64x64" href="/icon-64.png" />
     <link rel="apple-touch-icon" href="/icon-192.png" />
     <link rel="manifest" href="/manifest.webmanifest" />
-    <!-- iPhone/iPad: "Add to Home Screen" opens SmartStudy full screen like an app -->
+    <!-- iPhone/iPad: "Add to Home Screen" opens Smile full screen like an app -->
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-    <meta name="apple-mobile-web-app-title" content="SmartStudy" />
-    <title>SmartStudy - Trợ lý Học tập Thông minh & Đấu Trường Trí Tuệ</title>
-    <meta name="description" content="Hệ thống tự luyện tập và học tập thông minh SmartStudy, tích hợp Podcast học tập, Bản đồ tri thức, thẻ flashcards và đấu trường trí tuệ." />
-    <meta property="og:title" content="SmartStudy - Trợ lý Học tập Thông minh & Đấu Trường Trí Tuệ" />
-    <meta property="og:description" content="Hệ thống tự luyện tập và học tập thông minh SmartStudy, tích hợp Podcast học tập, Bản đồ tri thức, thẻ flashcards và đấu trường trí tuệ." />
+    <meta name="apple-mobile-web-app-title" content="Smile" />
+    <title>Smile - Trợ lý Học tập Thông minh & Đấu Trường Trí Tuệ</title>
+    <meta name="description" content="Hệ thống tự luyện tập và học tập thông minh Smile, tích hợp Podcast học tập, Bản đồ tri thức, thẻ flashcards và đấu trường trí tuệ." />
+    <meta property="og:title" content="Smile - Trợ lý Học tập Thông minh & Đấu Trường Trí Tuệ" />
+    <meta property="og:description" content="Hệ thống tự luyện tập và học tập thông minh Smile, tích hợp Podcast học tập, Bản đồ tri thức, thẻ flashcards và đấu trường trí tuệ." />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=JetBrains+Mono:wght@500;600;700&family=Lora:ital,wght@0,500;0,600;0,700;1,400&family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet" />
+    <script>
+      (function () {
+        try {
+          var syncAppHeight = function () {
+            var h = (window.visualViewport && window.visualViewport.height) || window.innerHeight || document.documentElement.clientHeight;
+            if (h > 0) {
+              document.documentElement.style.setProperty("--app-height", Math.round(h) + "px");
+            }
+          };
+          syncAppHeight();
+          window.addEventListener("resize", syncAppHeight, { passive: true });
+          window.addEventListener("orientationchange", syncAppHeight, { passive: true });
+          if (window.visualViewport) {
+            window.visualViewport.addEventListener("resize", syncAppHeight, { passive: true });
+          }
+          var t = localStorage.getItem("smartstudy_theme");
+          if (t === "dark") {
+            document.documentElement.classList.add("dark");
+            document.documentElement.dataset.theme = "dark";
+          } else {
+            document.documentElement.dataset.theme = "light";
+          }
+          var v = localStorage.getItem("smartstudy_vfx_level");
+          document.documentElement.dataset.vfxLevel = (v === "low" || v === "medium" || v === "high") ? v : "high";
+        } catch (e) {}
+      })();
+    </script>
   </head>
   <body>
     <div id="root"></div>

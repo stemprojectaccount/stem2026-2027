@@ -1,4 +1,5 @@
-import React, { useState, useEffect } from "react";
+import React, { useState, useEffect, useRef } from "react";
+import { safeStorageSet } from "../lib/progressSafe";
 import { 
   Layers, 
   Check, 
@@ -139,18 +140,29 @@ export default function Flashcards({
     }
   }, []);
 
+  const advanceTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+
+  useEffect(() => {
+    return () => {
+      if (advanceTimerRef.current) {
+        clearTimeout(advanceTimerRef.current);
+        advanceTimerRef.current = null;
+      }
+    };
+  }, []);
+
   const initializeSeedCards = () => {
     const seeded: Flashcard[] = SEED_FLASHCARDS.map((card, idx) => ({
       ...card,
       id: `seeded-${idx}-${Date.now()}`
     }));
     setFlashcards(seeded);
-    localStorage.setItem("smart_study_flashcards", JSON.stringify(seeded));
+    safeStorageSet("smart_study_flashcards", seeded);
   };
 
   const saveFlashcards = (updated: Flashcard[]) => {
     setFlashcards(updated);
-    localStorage.setItem("smart_study_flashcards", JSON.stringify(updated));
+    safeStorageSet("smart_study_flashcards", updated);
   };
 
   // Extract / Generate Flashcards with AI
@@ -317,20 +329,40 @@ export default function Flashcards({
     }
   };
 
+  // Filter cards by selected lesson and determine which cards are active
+  const filteredCards = selectedLessonId === "all" 
+    ? flashcards 
+    : flashcards.filter(c => c.lessonId === selectedLessonId);
+
+  // Algorithmic FSRS Due Queue
+  const dueCards = getDueFlashcards(filteredCards);
+  const activeCards = dueCards.length > 0 ? dueCards : filteredCards;
+
+  // Keep currentIndex safely in bounds when cards are graded or deleted
+  useEffect(() => {
+    setCurrentIndex((prev) => {
+      if (activeCards.length === 0) return 0;
+      return prev >= activeCards.length ? activeCards.length - 1 : prev;
+    });
+  }, [activeCards.length]);
+
   // Delete a flashcard
   const handleDeleteCard = (id: string, e: React.MouseEvent) => {
     e.stopPropagation();
     const updated = flashcards.filter(c => c.id !== id);
     saveFlashcards(updated);
-    if (currentIndex >= updated.length && updated.length > 0) {
-      setCurrentIndex(updated.length - 1);
-    }
+    const nextFiltered = selectedLessonId === "all" ? updated : updated.filter(c => c.lessonId === selectedLessonId);
+    const nextDue = getDueFlashcards(nextFiltered);
+    const nextActiveLen = nextDue.length > 0 ? nextDue.length : nextFiltered.length;
+    setCurrentIndex((prev) => (nextActiveLen === 0 ? 0 : Math.min(prev, nextActiveLen - 1)));
   };
 
   // FSRS / SM-2 Spaced Repetition Algorithm
   const handleGradeCard = (grade: RecallRating) => {
     if (activeCards.length === 0) return;
-    const currentCard = activeCards[currentIndex];
+    const safeIdx = Math.min(currentIndex, activeCards.length - 1);
+    const currentCard = activeCards[safeIdx];
+    if (!currentCard) return;
 
     const result = scheduleFSRSReview(currentCard, grade);
 
@@ -356,24 +388,18 @@ export default function Flashcards({
     // Reset card flipped state
     setIsFlipped(false);
 
-    // Transition to next card or stay
-    setTimeout(() => {
-      if (currentIndex < activeCards.length - 1) {
-        setCurrentIndex(currentIndex + 1);
-      } else {
-        setCurrentIndex(0);
-      }
+    if (advanceTimerRef.current) {
+      clearTimeout(advanceTimerRef.current);
+    }
+    const totalNow = activeCards.length;
+    advanceTimerRef.current = setTimeout(() => {
+      advanceTimerRef.current = null;
+      setCurrentIndex((prev) => {
+        if (totalNow <= 1) return 0;
+        return prev < totalNow - 1 ? prev + 1 : 0;
+      });
     }, 200);
   };
-
-  // Filter cards by selected lesson and determine which cards are active
-  const filteredCards = selectedLessonId === "all" 
-    ? flashcards 
-    : flashcards.filter(c => c.lessonId === selectedLessonId);
-
-  // Algorithmic FSRS Due Queue
-  const dueCards = getDueFlashcards(filteredCards);
-  const activeCards = dueCards.length > 0 ? dueCards : filteredCards;
 
   // Finished lessons helper for select dropdowns
   const completedLessons = lessons.filter(l => l.completed);
@@ -689,7 +715,7 @@ export default function Flashcards({
                     <span className="text-xs font-semibold text-slate-300">Mặt sau · Đáp án và Giải thích</span>
                   </div>
                   <span className="text-xs bg-slate-800 text-slate-200 font-semibold px-2.5 py-1 rounded-md border border-slate-700">
-                    SmartStudy
+                    Smile
                   </span>
                 </div>
 

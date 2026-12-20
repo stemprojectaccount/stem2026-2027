@@ -277,29 +277,69 @@ export default function QuizArena({
     return () => window.clearTimeout(timer);
   }, [activeSession?.currentQuestionIndex, activeSession?.selectedAnswer, activeSession?.completed]);
 
+  const deadlineRef = useRef<number | null>(null);
+  const quizDeadlineStorageKey = activeSession
+    ? `smart_study_quiz_deadline_v1:${activeSession.lessonId || "all"}:${activeSession.topic || "default"}:${activeSession.questions.length}`
+    : null;
+
   useEffect(() => {
-    if (!activeSession || activeSession.completed) return;
-    if (!isReviewingMissed) {
-      setSecondsLeft(supportSeconds(600) ?? 600);
+    if (!activeSession || activeSession.completed) {
+      deadlineRef.current = null;
+      if (quizDeadlineStorageKey) {
+        try {
+          sessionStorage.removeItem(quizDeadlineStorageKey);
+        } catch {}
+      }
+      return;
     }
+    const baseSec = isReviewingMissed
+      ? supportSeconds(Math.max(180, activeSession.questions.length * 120)) ??
+        Math.max(180, activeSession.questions.length * 120)
+      : supportSeconds(600) ?? 600;
+    let restoredDeadline: number | null = null;
+    if (quizDeadlineStorageKey && !isReviewingMissed) {
+      try {
+        const raw = sessionStorage.getItem(quizDeadlineStorageKey);
+        const parsed = raw ? Number(raw) : NaN;
+        if (Number.isFinite(parsed) && parsed > Date.now()) {
+          restoredDeadline = parsed;
+        }
+      } catch {}
+    }
+    const nextDeadline = restoredDeadline ?? Date.now() + baseSec * 1000;
+    deadlineRef.current = nextDeadline;
+    if (quizDeadlineStorageKey && !isReviewingMissed) {
+      try {
+        sessionStorage.setItem(quizDeadlineStorageKey, String(nextDeadline));
+      } catch {}
+    }
+    setSecondsLeft(Math.max(0, Math.ceil((nextDeadline - Date.now()) / 1000)));
     setTimerActive(true);
     setConfirmingEarlySubmit(false);
-  }, [activeSession?.lessonId, activeSession?.topic, activeSession?.completed, isReviewingMissed]);
+  }, [activeSession?.lessonId, activeSession?.topic, activeSession?.completed, activeSession?.questions?.length, isReviewingMissed, quizDeadlineStorageKey]);
 
   useEffect(() => {
     if (!activeSession || activeSession.completed || !timerActive || noClock) return;
-    const interval = setInterval(() => {
-      setSecondsLeft((prev) => {
-        if (prev <= 1) {
-          clearInterval(interval);
-          handleEffectiveFinishQuiz();
-          return 0;
+    if (!deadlineRef.current) {
+      deadlineRef.current = Date.now() + secondsLeft * 1000;
+    }
+    const syncRemaining = () => {
+      if (!deadlineRef.current) return;
+      const remaining = Math.max(0, Math.ceil((deadlineRef.current - Date.now()) / 1000));
+      setSecondsLeft(remaining);
+      if (remaining <= 0) {
+        deadlineRef.current = null;
+        if (quizDeadlineStorageKey) {
+          try {
+            sessionStorage.removeItem(quizDeadlineStorageKey);
+          } catch {}
         }
-        return prev - 1;
-      });
-    }, 1000);
+        handleEffectiveFinishQuiz();
+      }
+    };
+    const interval = setInterval(syncRemaining, 500);
     return () => clearInterval(interval);
-  }, [activeSession, timerActive, noClock]);
+  }, [activeSession, timerActive, noClock, quizDeadlineStorageKey]);
 
   const formatTimer = (totalSec: number) => {
     const mins = Math.floor(totalSec / 60);
@@ -350,7 +390,7 @@ export default function QuizArena({
         <div className="space-y-2">
           <h3 className="font-display font-bold text-slate-900 text-lg">Đang tạo bộ câu hỏi luyện đề...</h3>
           <p className="text-slate-600 font-semibold text-sm">
-            Hệ thống SmartStudy đang thiết kế bộ 5 câu hỏi trắc nghiệm chuẩn mực theo chuyên đề bạn cần củng cố...
+            Hệ thống Smile đang thiết kế bộ 5 câu hỏi trắc nghiệm chuẩn mực theo chuyên đề bạn cần củng cố...
           </p>
         </div>
 
@@ -379,7 +419,7 @@ export default function QuizArena({
         {!topWeakTopic && (
           <div className="ss-card bg-white p-6 md:p-8 space-y-2 lg:col-span-2">
             <h3 className="font-display font-black text-lg text-[#134e4a]">Chưa có lượt làm bài nào</h3>
-            <p className="text-base text-slate-600 leading-relaxed">Làm một đề bất kỳ (ví dụ đề tổng hợp bên cạnh). Sau đó SmartStudy sẽ chỉ ra chủ đề em còn sai nhiều để ôn tiếp.</p>
+            <p className="text-base text-slate-600 leading-relaxed">Làm một đề bất kỳ (ví dụ đề tổng hợp bên cạnh). Sau đó Smile sẽ chỉ ra chủ đề em còn sai nhiều để ôn tiếp.</p>
           </div>
         )}
 

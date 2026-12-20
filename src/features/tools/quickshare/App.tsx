@@ -46,7 +46,7 @@ export default function App() {
   const resultPanelRef = useRef<HTMLDivElement | null>(null);
   const origin = typeof window !== 'undefined' ? window.location.origin : '';
 
-  // Inside SmartStudy the address bar belongs to the app: the tool only reads a QR link once
+  // Inside Smile the address bar belongs to the app: the tool only reads a QR link once
   // (?c=CODE or ?p=...) and then removes it again, without adding history entries.
   const syncUrlToRoot = useCallback(() => {}, []);
   const syncUrlToCode = useCallback((_code: string) => {}, []);

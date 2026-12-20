@@ -7,27 +7,34 @@
       "properties": {
         "uid": {
           "type": "string",
-          "description": "Unique Firebase Authentication User ID"
+          "description": "Unique Firebase Authentication User ID",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
         },
         "email": {
           "type": "string",
-          "description": "User Google email address"
+          "description": "User Google email address",
+          "maxLength": 320
         },
         "displayName": {
           "type": "string",
-          "description": "User display name or full name"
+          "description": "User display name or full name",
+          "maxLength": 200
         },
         "photoURL": {
           "type": "string",
-          "description": "Profile picture URL from Google"
+          "description": "Profile picture URL from Google",
+          "maxLength": 1000
         },
         "grade": {
           "type": "string",
-          "description": "Current school grade (Lớp 6, 7, 8, 9)"
+          "description": "Current school grade (Lớp 6, 7, 8, 9)",
+          "maxLength": 50
         },
         "school": {
           "type": "string",
-          "description": "School name"
+          "description": "School name",
+          "maxLength": 200
         },
         "progress": {
           "type": "object",
@@ -39,20 +46,161 @@
         },
         "updatedAt": {
           "type": "string",
-          "description": "ISO timestamp of last update"
+          "description": "ISO timestamp of last update",
+          "maxLength": 100
         },
         "createdAt": {
           "type": "string",
-          "description": "ISO timestamp of account creation"
+          "description": "ISO timestamp of account creation",
+          "maxLength": 100
         }
       },
       "required": ["uid"]
+    },
+    "UsageStat": {
+      "title": "UsageStat",
+      "description": "Aggregated learning and usage telemetry for both Guest and signed-in Google learners for admin reporting",
+      "type": "object",
+      "properties": {
+        "visitorId": {
+          "type": "string",
+          "description": "Stable visitor identifier (guest_* or google_*)",
+          "minLength": 16,
+          "maxLength": 64,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "accountType": {
+          "type": "string",
+          "description": "Whether the learner is using Guest mode or a Google account",
+          "enum": ["guest", "google"]
+        },
+        "uid": {
+          "type": "string",
+          "description": "Firebase Auth UID when signed in with Google, empty string for guests",
+          "maxLength": 128
+        },
+        "displayName": {
+          "type": "string",
+          "description": "Display name or guest label",
+          "maxLength": 100
+        },
+        "grade": {
+          "type": "string",
+          "description": "Selected school grade",
+          "maxLength": 30
+        },
+        "deviceType": {
+          "type": "string",
+          "description": "Form factor of the learner device",
+          "enum": ["mobile", "tablet", "desktop"]
+        },
+        "points": {
+          "type": "integer",
+          "description": "Total XP points earned"
+        },
+        "coins": {
+          "type": "integer",
+          "description": "Total coins earned"
+        },
+        "level": {
+          "type": "integer",
+          "description": "Current learner level"
+        },
+        "streak": {
+          "type": "integer",
+          "description": "Current consecutive study days streak"
+        },
+        "lessonsCompletedCount": {
+          "type": "integer",
+          "description": "Count of completed lessons"
+        },
+        "testsTakenCount": {
+          "type": "integer",
+          "description": "Count of quizzes completed"
+        },
+        "completedNodesCount": {
+          "type": "integer",
+          "description": "Count of completed Knowledge Map nodes"
+        },
+        "flashcardsCount": {
+          "type": "integer",
+          "description": "Count of saved flashcards"
+        },
+        "studyMinutesToday": {
+          "type": "integer",
+          "description": "Minutes studied today"
+        },
+        "weeklyMinutes": {
+          "type": "integer",
+          "description": "Minutes studied in the last 7 days"
+        },
+        "sessionsCount": {
+          "type": "integer",
+          "description": "Number of study sessions recorded on this device"
+        },
+        "activeTab": {
+          "type": "string",
+          "description": "Most recently active feature tab",
+          "maxLength": 60
+        },
+        "tabsVisited": {
+          "type": "array",
+          "description": "List of feature tabs visited by this learner"
+        },
+        "firstSeenAt": {
+          "type": "string",
+          "description": "ISO timestamp of first recorded activity",
+          "maxLength": 60
+        },
+        "lastActiveAt": {
+          "type": "string",
+          "description": "ISO timestamp of most recent activity",
+          "maxLength": 60
+        },
+        "lastActiveDay": {
+          "type": "string",
+          "description": "Local YYYY-MM-DD date key of most recent activity",
+          "maxLength": 20
+        },
+        "updatedAtMs": {
+          "type": "integer",
+          "description": "Epoch millisecond timestamp of last telemetry sync"
+        }
+      },
+      "required": [
+        "visitorId",
+        "accountType",
+        "displayName",
+        "grade",
+        "deviceType",
+        "points",
+        "coins",
+        "level",
+        "streak",
+        "lessonsCompletedCount",
+        "testsTakenCount",
+        "completedNodesCount",
+        "flashcardsCount",
+        "studyMinutesToday",
+        "weeklyMinutes",
+        "sessionsCount",
+        "activeTab",
+        "tabsVisited",
+        "firstSeenAt",
+        "lastActiveAt",
+        "lastActiveDay",
+        "updatedAtMs"
+      ]
     }
   },
   "firestore": {
     "/users/{userId}": {
       "schema": "User",
       "description": "User profile, learning data, and study progress documents"
+    },
+    "/usageStats/{visitorId}": {
+      "schema": "UsageStat",
+      "description": "Guest and Google learner usage statistics synced automatically for admin reporting"
     }
   }
 }

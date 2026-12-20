@@ -329,7 +329,7 @@ export default function AuthAccountWidget({
           <div
             role="dialog"
             aria-modal="true"
-            aria-label="Đăng nhập SmartStudy Cloud"
+            aria-label="Đăng nhập Smile Cloud"
             className="relative w-full max-w-md max-h-[85dvh] overflow-y-auto bg-white rounded-t-3xl sm:rounded-3xl shadow-2xl border border-sky-200 animate-scale-up"
             style={{ paddingBottom: "env(safe-area-inset-bottom, 0px)" }}
           >
@@ -350,7 +350,7 @@ export default function AuthAccountWidget({
               </div>
 
               <h2 className="text-lg sm:text-xl font-display font-black tracking-tight">
-                Đăng nhập SmartStudy Cloud
+                Đăng nhập Smile Cloud
               </h2>
               <p className="text-sm text-sky-100 font-medium mt-1">
                 Lưu trữ tiến độ vĩnh viễn và đồng bộ trên mọi thiết bị

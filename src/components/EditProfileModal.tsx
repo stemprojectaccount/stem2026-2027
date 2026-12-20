@@ -36,7 +36,7 @@ export default function EditProfileModal({
   if (!isOpen) return null;
 
   const [displayName, setDisplayName] = useState(
-    progress.displayName || (user ? user.displayName : "Học sinh SmartStudy") || "Học sinh SmartStudy"
+    progress.displayName || (user ? user.displayName : "Học sinh Smile") || "Học sinh Smile"
   );
   const [nickname, setNickname] = useState(progress.nickname || "");
   const [titleBadge, setTitleBadge] = useState(
@@ -48,7 +48,7 @@ export default function EditProfileModal({
 
   useEffect(() => {
     setCurrentAvatar(progress.avatarUrl || "mascot:0");
-    setDisplayName(progress.displayName || (user ? user.displayName : "Học sinh SmartStudy") || "Học sinh SmartStudy");
+    setDisplayName(progress.displayName || (user ? user.displayName : "Học sinh Smile") || "Học sinh Smile");
     setNickname(progress.nickname || "");
     setTitleBadge(progress.titleBadge || "🌟 Thủ Khoa Tương Lai");
   }, [isOpen, progress.avatarUrl, progress.displayName, progress.nickname, progress.titleBadge, user]);
@@ -56,7 +56,7 @@ export default function EditProfileModal({
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     const updated: Partial<UserProgress> = {
-      displayName: displayName.trim() || "Học sinh SmartStudy",
+      displayName: displayName.trim() || "Học sinh Smile",
       nickname: nickname.trim(),
       titleBadge: titleBadge,
       avatarUrl: currentAvatar

@@ -239,11 +239,11 @@ export interface ClueRef {
   key: string;
 }
 
-/** Clues for a grade: everything up to that grade; small pools (Lớp 6) borrow from the next grades. */
-export function cluesForGrade(grade: number): ClueRef[] {
+/** Clues for a grade: strictly <= grade when `strict` is true; otherwise fills to 16 for the map game. */
+export function cluesForGrade(grade: number, strict = false): ClueRef[] {
   const all: ClueRef[] = PLACES.flatMap((p) => p.clues.map((c, i) => ({ place: p, clue: c, key: `${p.id}#${i}` })));
   const own = all.filter((c) => c.clue.grade <= grade);
-  if (own.length >= 16) return own;
+  if (strict || own.length >= 16) return own;
   const extra = all.filter((c) => c.clue.grade > grade).sort((a, b) => a.clue.grade - b.clue.grade);
   return [...own, ...extra.slice(0, 16 - own.length)];
 }

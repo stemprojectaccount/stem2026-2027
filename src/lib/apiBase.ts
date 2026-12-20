@@ -1,5 +1,5 @@
 // In the Android app the pages are served from the app itself, so "/api/..." must be sent
-// to the SmartStudy server on the computer. VITE_API_BASE is set only for the Android build;
+// to the Smile server on the computer. VITE_API_BASE is set only for the Android build;
 // web and desktop builds keep same-origin requests unchanged.
 const API_BASE = (import.meta.env.VITE_API_BASE || "").replace(/\/+$/, "");
 

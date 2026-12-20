@@ -90,7 +90,7 @@ export function useStudyReminder() {
           // Send notification if supported
           try {
             if (isNotificationSupported() && Notification.permission === 'granted') {
-              new Notification('SmartStudy - Đến giờ học rồi!', {
+              new Notification('Smile - Đến giờ học rồi!', {
                 body: 'Hãy dành ra 15 phút ôn lại bài cũ và chinh phục kiến thức mới nhé!',
                 icon: '/favicon.ico'
               });

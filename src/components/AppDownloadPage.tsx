@@ -1,4 +1,4 @@
-// "Tải app về máy": direct downloads of the Android and Windows apps from this SmartStudy
+// "Tải app về máy": direct downloads of the Android and Windows apps from this Smile
 // server (/downloads/...), plus Add-to-Home-Screen steps for iPhone. Hidden inside the
 // installed apps, where it is not needed.
 import React, { useEffect, useState } from "react";
@@ -124,8 +124,8 @@ export default function AppDownloadPage() {
       <section className="max-w-2xl mx-auto bg-white rounded-2xl border border-slate-200 p-6 flex items-start gap-3">
         <CheckCircle2 className="w-6 h-6 text-emerald-600 shrink-0" aria-hidden="true" />
         <div className="space-y-1">
-          <h2 className="text-lg font-bold text-slate-900">Bạn đang dùng app SmartStudy đã cài</h2>
-          <p className="text-base text-slate-600">Không cần tải thêm. Khi có bản mới, hãy tải lại từ trang SmartStudy trên trình duyệt.</p>
+          <h2 className="text-lg font-bold text-slate-900">Bạn đang dùng app Smile đã cài</h2>
+          <p className="text-base text-slate-600">Không cần tải thêm. Khi có bản mới, hãy tải lại từ trang Smile trên trình duyệt.</p>
         </div>
       </section>
     );
@@ -143,7 +143,7 @@ export default function AppDownloadPage() {
       <Steps
         items={[
           "Bấm nút tải bên dưới, chờ file tải xong.",
-          <>Mở file <strong>SmartStudy.apk</strong> vừa tải (trong thông báo hoặc mục Tải xuống).</>,
+          <>Mở file <strong>cài đặt Smile (.apk)</strong> vừa tải (trong thông báo hoặc mục Tải xuống).</>,
           <>Nếu máy hỏi, bật <strong>Cho phép cài từ nguồn này</strong>, rồi bấm <strong>Cài đặt</strong>.</>,
         ]}
       />
@@ -167,7 +167,7 @@ export default function AppDownloadPage() {
         items={[
           <><strong>Bản đầy đủ</strong> có sẵn AI trong máy: cài xong hỏi bài được ngay, không cần mạng. <strong>Bản nhẹ</strong> chạy luôn không cần cài, AI tải thêm khi cần.</>,
           <>Mở file vừa tải: bản đầy đủ tự cài và mở app luôn, bản nhẹ mở chạy ngay.</>,
-          <>Lần sau bấm biểu tượng <strong>SmartStudy</strong> ngoài màn hình Desktop hoặc trong menu Start.</>,
+          <>Lần sau bấm biểu tượng <strong>Smile</strong> ngoài màn hình Desktop hoặc trong menu Start.</>,
           <>Nếu Windows báo "đã bảo vệ PC của bạn", bấm <strong>Thông tin khác</strong> rồi <strong>Vẫn chạy</strong>.</>,
         ]}
       />
@@ -194,7 +194,7 @@ export default function AppDownloadPage() {
           <>Chọn <strong>Thêm vào MH chính</strong> <PlusSquare className="inline w-4 h-4 align-[-2px]" aria-hidden="true" />, rồi bấm <strong>Thêm</strong>.</>,
         ]}
       />
-      <p className="text-sm text-slate-600">Biểu tượng SmartStudy sẽ nằm trên màn hình chính, mở ra dùng như một app.</p>
+      <p className="text-sm text-slate-600">Biểu tượng Smile sẽ nằm trên màn hình chính, mở ra dùng như một app.</p>
     </section>
   );
 
@@ -209,7 +209,7 @@ export default function AppDownloadPage() {
   return (
     <div className="max-w-5xl mx-auto space-y-5">
       <div className="space-y-1.5">
-        <h1 className="ss-page-title">Tải SmartStudy</h1>
+        <h1 className="ss-page-title">Tải Smile</h1>
         {info?.version && <p className="ss-page-sub">Phiên bản {info.version}{info.updatedAt ? ` · ${info.updatedAt}` : ""}</p>}
       </div>
 

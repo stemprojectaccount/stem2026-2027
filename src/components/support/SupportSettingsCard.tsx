@@ -43,6 +43,34 @@ function GroupHead({ title }: { title: string }) {
   return <p className="mt-3 rounded-lg bg-[#f0fdfa] px-2 py-1 text-xs font-black uppercase tracking-wide text-[#134e4a]">{title}</p>;
 }
 
+const VOICE_COMMAND_GROUPS: { title: string; commands: string }[] = [
+  { title: "Cuộn bài học", commands: "“Lướt xuống một xíu”, “Cuộn xuống / lên”, “Lên đầu bài”, “Xuống cuối bài”" },
+  { title: "Đọc từ từ", commands: "“Đọc từ từ” / “Tự cuộn”, “Dừng lại”, “Nhanh lên”, “Chậm lại”" },
+  { title: "Hỏi Trợ lý AI", commands: "“Viết + nội dung câu hỏi”, “Gửi ngay”, “Xoá hết”" },
+  { title: "Điều hướng", commands: "“Mở + tên mục”, “Chọn đáp án A–D”, “Quay lại”, “Đóng”, “Có lệnh gì”" },
+];
+
+function VoiceCommandGuideList() {
+  return (
+    <div
+      data-motor-voice-guide
+      className="mt-2.5 rounded-2xl border border-[#b2ebe2] bg-white p-3 text-xs leading-relaxed text-slate-700"
+    >
+      <p className="font-black text-[#134e4a]">Lệnh giọng nói rảnh tay</p>
+      <ul className="mt-1.5 space-y-1">
+        {VOICE_COMMAND_GROUPS.map((item) => (
+          <li key={item.title}>
+            <span className="font-bold text-[#0f766e]">{item.title}:</span> {item.commands}
+          </li>
+        ))}
+      </ul>
+      <p className="mt-1.5 text-[11px] text-slate-500">
+        Gọi trước “Này Smile”. Sau mỗi lệnh cuộn, viết hoặc gửi, trợ lý nghe tiếp 60 giây không cần gọi lại.
+      </p>
+    </div>
+  );
+}
+
 function Toggle({
   id,
   on,
@@ -226,11 +254,12 @@ export default function SupportSettingsCard({ value, onChange }: { value?: Suppo
               </>
             ) : (
               <>
-                <Toggle id="support-voice" on={p.voiceAssistant} onChange={(v) => setSupportProfile({ voiceAssistant: v, voicePanel: v ? true : p.voicePanel })} icon={Mic} title="Ra lệnh bằng giọng nói" desc="Gọi trước “Này SmartStudy” (hoặc ngắn gọn “Này Smart” / “Hey Smart”) để mở bài học, cuộn chậm bài học hoặc hỏi AI bằng tiếng Việt & tiếng Anh." />
+                <Toggle id="support-voice" on={p.voiceAssistant} onChange={(v) => setSupportProfile({ voiceAssistant: v, voicePanel: v ? true : p.voicePanel })} icon={Mic} title="Ra lệnh bằng giọng nói" desc="Gọi trước “Này Smile” (hoặc “Hey Smile”) để mở bài học, cuộn chậm bài học hoặc hỏi AI bằng tiếng Việt & tiếng Anh." />
                 <Toggle id="support-time" on={p.timeMode === "off"} onChange={(v) => setSupportProfile({ timeMode: v ? "off" : "normal" })} icon={TimerOff} title="Không tính giờ" desc="Bỏ đồng hồ khi làm bài." />
               </>
             )}
           </div>
+          {need === "motor" && <VoiceCommandGuideList />}
           {need === "hearing" && (
             <button
               type="button"
@@ -362,7 +391,7 @@ export default function SupportSettingsCard({ value, onChange }: { value?: Suppo
             onChange={(v) => setSupportProfile({ voiceAssistant: v, voicePanel: v ? true : p.voicePanel })}
             icon={Mic}
             title="Trợ lý giọng nói rảnh tay"
-            desc="Gọi trước “Này SmartStudy” (hoặc ngắn gọn “Này Smart” / “Hey Smart”) để mở học bài, bản đồ tri thức, cuộn chậm bài học hoặc hỏi AI (hỗ trợ cả tiếng Việt & tiếng Anh, không chạy ngoài sảnh đăng nhập)."
+            desc="Gọi trước “Này Smile” (hoặc “Hey Smile”) để mở học bài, bản đồ tri thức, cuộn chậm bài học hoặc hỏi AI (hỗ trợ cả tiếng Việt & tiếng Anh, không chạy ngoài sảnh đăng nhập)."
           />
           {p.voiceAssistant && (
             <Toggle
@@ -375,6 +404,7 @@ export default function SupportSettingsCard({ value, onChange }: { value?: Suppo
             />
           )}
         </div>
+        <VoiceCommandGuideList />
         </>)}
 
         {p.visualFeedback && !remote && (
@@ -411,7 +441,7 @@ function TrialSection() {
 
   const exportCsv = async () => {
     const csv = trialCsv();
-    const name = `smartstudy-thu-nghiem-${code || "hs"}-${new Date().toISOString().slice(0, 10)}.csv`;
+    const name = `smile-thu-nghiem-${code || "hs"}-${new Date().toISOString().slice(0, 10)}.csv`;
     const url = URL.createObjectURL(new Blob([csv], { type: "text/csv;charset=utf-8" }));
     const a = Object.assign(document.createElement("a"), { href: url, download: name });
     document.body.appendChild(a);

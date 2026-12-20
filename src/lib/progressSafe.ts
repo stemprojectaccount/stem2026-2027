@@ -2,6 +2,8 @@ import type { Lesson, UserProgress } from "../types";
 import { levelFromXp } from "./levels";
 
 export const LAST_SYNCED_UID_KEY = "smart_study_last_uid_v1";
+export const GUEST_SESSION_ID_KEY = "smart_study_guest_session_id_v1";
+export const MERGED_GUEST_UIDS_KEY = "smart_study_merged_guest_sessions_v1";
 
 /** LocalStorage keys belonging to a specific user session (purged on Logout / Account Switch). */
 export const ACCOUNT_SCOPED_STORAGE_KEYS: readonly string[] = [
@@ -16,9 +18,109 @@ export const ACCOUNT_SCOPED_STORAGE_KEYS: readonly string[] = [
   "smart_study_unlocked_outfits",
   "smart_study_user_grade",
   "smart_study_nickname_v2",
+  "smart_study_flashcards",
   "smart_study_flashcards_v1",
   "smart_study_flashcards_v2",
+  "smart_study_weekly_minutes_v1",
+  "smart_study_daily_target_mins_v1",
+  "eduquest_ai_long_term_memory_v2",
+  "smartstudy_ai_threads_v1",
+  "smartstudy_ai_offline",
+  "smartstudy_wordbook",
+  "smartstudy_wordbook_v1",
+  "smartstudy_wordbook_v2",
+  "smart_study_pomodoro_stats_v1",
+  "smart_study_last_check_in",
+  "smart_study_inventory",
+  "smart_study_magic_cards",
+  "smart_study_podcasts",
+  "smart_study_podcast_daily_minutes_v1",
+  "smart_study_podcast_30d_goal_v1",
+  "smart_study_notification_prefs_v1",
+  "eduquest_active_tab",
+  "smartstudy_recent_access_v1",
+  "smartstudy_notes_v1",
 ];
+
+const ACCOUNT_SCOPED_SESSION_KEYS: readonly string[] = [
+  "smartstudy_guest_mode",
+  "smart_study_active_quiz_v1",
+  "smart_study_quiz_deadline_v1",
+  "smart_study_focus_timer_v1",
+];
+
+const DYNAMIC_ACCOUNT_PREFIXES: readonly string[] = [
+  "smart_study_flashcards",
+  "smart_study_quiz_",
+  "smart_study_game_",
+  "smartstudy_ai_thread",
+  "smartstudy_wordbook",
+];
+
+/** Write to localStorage safely without throwing on quota exceeded or private browsing. */
+export function safeStorageSet(key: string, value: unknown): boolean {
+  try {
+    if (typeof window === "undefined" || !window.localStorage) return false;
+    const raw = typeof value === "string" ? value : JSON.stringify(value);
+    window.localStorage.setItem(key, raw);
+    return true;
+  } catch {
+    return false;
+  }
+}
+
+/** Write to sessionStorage safely without throwing in private browsing. */
+export function safeSessionSet(key: string, value: unknown): boolean {
+  try {
+    if (typeof window === "undefined" || !window.sessionStorage) return false;
+    if (value === null || value === undefined) {
+      window.sessionStorage.removeItem(key);
+      return true;
+    }
+    const raw = typeof value === "string" ? value : JSON.stringify(value);
+    window.sessionStorage.setItem(key, raw);
+    return true;
+  } catch {
+    return false;
+  }
+}
+
+export function getOrCreateGuestSessionId(): string {
+  try {
+    if (typeof window !== "undefined" && window.localStorage) {
+      const existing = window.localStorage.getItem(GUEST_SESSION_ID_KEY);
+      if (existing && existing.trim()) return existing;
+      const generated = `guest_${Date.now()}_${Math.random().toString(36).slice(2, 8)}`;
+      window.localStorage.setItem(GUEST_SESSION_ID_KEY, generated);
+      return generated;
+    }
+  } catch {}
+  return "guest_ephemeral";
+}
+
+export function hasMergedGuestSession(uid: string, guestSessionId?: string): boolean {
+  if (!uid) return false;
+  try {
+    if (typeof window === "undefined" || !window.localStorage) return false;
+    const list = safeParseJson<string[]>(window.localStorage.getItem(MERGED_GUEST_UIDS_KEY), []);
+    const token = guestSessionId ? `${uid}:${guestSessionId}` : uid;
+    return Array.isArray(list) && (list.includes(token) || list.includes(uid));
+  } catch {
+    return false;
+  }
+}
+
+export function markMergedGuestSession(uid: string, guestSessionId?: string): void {
+  if (!uid) return;
+  try {
+    if (typeof window === "undefined" || !window.localStorage) return;
+    const existing = safeParseJson<string[]>(window.localStorage.getItem(MERGED_GUEST_UIDS_KEY), []);
+    const set = new Set(Array.isArray(existing) ? existing : []);
+    if (guestSessionId) set.add(`${uid}:${guestSessionId}`);
+    set.add(uid);
+    window.localStorage.setItem(MERGED_GUEST_UIDS_KEY, JSON.stringify(Array.from(set).slice(-20)));
+  } catch {}
+}
 
 /**
  * Safely parse JSON from localStorage or network strings.
@@ -123,7 +225,7 @@ export function createDefaultProgress(): UserProgress {
     equippedOutfit: "default",
     unlockedOutfits: ["default"],
     grade: "Lớp 6",
-    displayName: "Học sinh SmartStudy",
+    displayName: "Học sinh Smile",
     school: "THCS Trưng Vương",
     bio: "Học tập là hạt giống của ngày mai • Quyết tâm đạt điểm 10!",
     titleBadge: "🌟 Thủ Khoa Tương Lai",
@@ -181,6 +283,10 @@ export function sanitizeLessons(raw: unknown): Lesson[] {
     if (!item || typeof item !== "object") continue;
     const l = item as Record<string, unknown>;
     if (typeof l.id !== "string" || !l.id.trim() || typeof l.title !== "string") continue;
+    const content = typeof l.content === "string" ? l.content : "";
+    const notes = typeof l.notes === "string" ? l.notes : "";
+    // Drop legacy empty auto-draft shells left by older versions
+    if (/^#?\s*Bài nháp:/i.test(l.title.trim()) && !content.trim() && !notes.trim()) continue;
     if (seen.has(l.id)) continue;
     seen.add(l.id);
     out.push({
@@ -190,8 +296,8 @@ export function sanitizeLessons(raw: unknown): Lesson[] {
       bookName: typeof l.bookName === "string" ? l.bookName : "Môn học khác",
       grade: typeof l.grade === "string" ? l.grade : "Lớp 6",
       topic: typeof l.topic === "string" ? l.topic : "",
-      content: typeof l.content === "string" ? l.content : "",
-      notes: typeof l.notes === "string" ? l.notes : "",
+      content,
+      notes,
       completed: Boolean(l.completed),
     });
   }
@@ -261,14 +367,33 @@ export function mergeGuestAndCloudProgress(guestRaw: UserProgress, cloudRaw: Use
   };
 }
 
-/** Clear all account-scoped localStorage caches on logout or account switch. */
+/** Clear all account-scoped localStorage and sessionStorage caches on logout or account switch. */
 export function purgeAccountScopedStorage(): void {
   try {
     for (const key of ACCOUNT_SCOPED_STORAGE_KEYS) {
       localStorage.removeItem(key);
     }
+    const toRemove: string[] = [];
+    for (let i = 0; i < localStorage.length; i++) {
+      const k = localStorage.key(i);
+      if (k && DYNAMIC_ACCOUNT_PREFIXES.some((prefix) => k.startsWith(prefix))) {
+        toRemove.push(k);
+      }
+    }
+    for (const k of toRemove) {
+      localStorage.removeItem(k);
+    }
     localStorage.removeItem(LAST_SYNCED_UID_KEY);
+    localStorage.removeItem(GUEST_SESSION_ID_KEY);
+    localStorage.removeItem(MERGED_GUEST_UIDS_KEY);
   } catch {
     // ignore storage errors in restricted/private environments
+  }
+  try {
+    for (const sKey of ACCOUNT_SCOPED_SESSION_KEYS) {
+      sessionStorage.removeItem(sKey);
+    }
+  } catch {
+    // ignore sessionStorage errors
   }
 }

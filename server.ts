@@ -69,11 +69,42 @@ async function startServer() {
   const PORT = rawPort !== undefined && rawPort !== "" && Number.isInteger(parsedPort) && parsedPort >= 0 ? parsedPort : 3000;
   const HOST = readCliArg("--host") || process.env.HOST || "0.0.0.0";
 
-  // The Android app loads its pages from its own origin and calls this server across origins
+  // The Android/Web app calls this server from trusted local, Capacitor, Firebase, or AI Studio origins
+  const extraAllowedOrigins = new Set(
+    String(process.env.ALLOWED_ORIGINS || "")
+      .split(",")
+      .map((s) => s.trim())
+      .filter(Boolean)
+  );
+  const isAllowedOrigin = (origin: string): boolean => {
+    if (!origin) return false;
+    if (extraAllowedOrigins.has(origin)) return true;
+    if (origin === "capacitor://localhost" || origin === "ionic://localhost" || origin === "http://localhost") return true;
+    try {
+      const u = new URL(origin);
+      const host = u.hostname.toLowerCase();
+      if (host === "localhost" || host === "127.0.0.1") return true;
+      if (
+        u.protocol === "https:" &&
+        (/\.(?:run\.app|web\.app|firebaseapp\.com|ai\.studio|googleusercontent\.com)$/i.test(host) ||
+          host === "ai.studio")
+      ) {
+        return true;
+      }
+    } catch {
+      return false;
+    }
+    return false;
+  };
+
   app.use("/api", (req, res, next) => {
-    res.setHeader("Access-Control-Allow-Origin", "*");
+    const origin = String(req.headers.origin || "");
+    if (origin && isAllowedOrigin(origin)) {
+      res.setHeader("Access-Control-Allow-Origin", origin);
+      res.setHeader("Vary", "Origin");
+    }
     res.setHeader("Access-Control-Allow-Methods", "GET, POST, OPTIONS");
-    res.setHeader("Access-Control-Allow-Headers", "Content-Type");
+    res.setHeader("Access-Control-Allow-Headers", "Content-Type, Authorization");
     if (req.method === "OPTIONS") return res.sendStatus(204);
     // The Windows app also listens on the school LAN: other devices share its paid AI key, so cap them
     const ip = String(req.socket.remoteAddress || "");
@@ -149,12 +180,12 @@ async function startServer() {
     process.env.SMARTSTUDY_EMBEDDED === "1" || process.env.SMARTSTUDY_ALLOW_KEY_EDIT === "1" || process.env.NODE_ENV !== "production";
 
   app.get("/api/ai-keys/status", (req, res) => {
-    if (!isLocalAppRequest(req)) return res.status(403).json({ error: "Chỉ xem được trên app SmartStudy của máy này." });
+    if (!isLocalAppRequest(req)) return res.status(403).json({ error: "Chỉ xem được trên app Smile của máy này." });
     res.json({ keys: getAiKeyStatus(), userKeyCount: userKeyCount(), editable: canEditKeys() });
   });
 
   app.post("/api/ai-keys", (req, res) => {
-    if (!isLocalAppRequest(req) || !canEditKeys()) return res.status(403).json({ error: "Chỉ đổi khoá được trên app SmartStudy cho Windows." });
+    if (!isLocalAppRequest(req) || !canEditKeys()) return res.status(403).json({ error: "Chỉ đổi khoá được trên app Smile cho Windows." });
     // { keys: [...] } replaces the user's keys; { slots: [...] } edits them slot by slot:
     // an empty slot keeps the key already saved at that position (the browser never sees it).
     const slotMode = Array.isArray(req.body?.slots);
@@ -285,7 +316,7 @@ async function startServer() {
             error: "Kích thước tệp vượt quá giới hạn tối đa cho phép (10MB). Vui lòng chọn ảnh nhỏ hơn!" 
           });
         }
-        return res.status(400).json({ success: false, error: err.message || "Tệp tải lên không hợp lệ." });
+        return res.status(400).json({ success: false, error: "Tệp tải lên không hợp lệ. Vui lòng chọn ảnh PNG hoặc JPEG hợp lệ." });
       }
 
       try {
@@ -486,7 +517,7 @@ Cấu trúc bài học bằng Markdown gồm các phần rõ ràng sau:
       });
     } catch (error: any) {
       console.error("Error generating lesson:", error);
-      res.status(500).json({ error: error.message || "Không thể soạn bài học. Vui lòng kiểm tra lại cấu hình API." });
+      res.status(500).json({ error: "Không thể soạn bài học. Vui lòng thử lại sau." });
     }
   });
 
@@ -557,7 +588,7 @@ YÊU CẦU:
       });
     } catch (error: any) {
       console.error("Error generating quiz:", error);
-      res.status(500).json({ error: error.message || "Không thể tạo bài kiểm tra. Vui lòng kiểm tra lại." });
+      res.status(500).json({ error: "Không thể tạo bài kiểm tra lúc này. Vui lòng thử lại." });
     }
   });
 
@@ -617,7 +648,7 @@ Yêu cầu xuất ra định dạng JSON Array chứa các thẻ Flashcard:
       });
     } catch (error: any) {
       console.error("Error generating flashcards:", error);
-      res.status(500).json({ error: error.message || "Không thể trích xuất Flashcards. Vui lòng thử lại." });
+      res.status(500).json({ error: "Không thể trích xuất Flashcards. Vui lòng thử lại." });
     }
   });
 
@@ -675,7 +706,7 @@ Chỉ trả về JSON hợp lệ.`;
       res.json({ success: true, questions: mapped });
     } catch (err: any) {
       console.error("PK Error:", err);
-      res.status(500).json({ error: err.message });
+      res.status(500).json({ error: "Không thể tạo bộ câu hỏi Đấu trường lúc này. Vui lòng thử lại." });
     }
   });
 
@@ -746,7 +777,7 @@ ${learnings || "- Bám sát chương trình phổ thông"}
       let promptText = `==========================================
 LONG TERM MEMORY ASSISTANT SYSTEM
 ==========================================
-Bạn là SmartStudy, trợ lý học tập cho học sinh THCS, có khả năng ghi nhớ người dùng lâu dài.
+Bạn là Smile, trợ lý học tập cho học sinh THCS, có khả năng ghi nhớ người dùng lâu dài.
 ${IDENTITY_RULE}
 Nhiệm vụ:
 - Ghi nhớ lịch sử trò chuyện.
@@ -814,7 +845,7 @@ LỊCH SỬ TRÒ CHUYỆN GẦN NHẤT (LÊN ĐẾN 20 LƯỢT GẦN NHẤT):
       const safeStatus = status >= 400 && status < 600 ? status : 503;
       res.status(safeStatus).json({
         success: false,
-        error: err?.message || "AI trực tuyến tạm thời bận. Bạn thử lại sau vài giây nhé.",
+        error: "AI trực tuyến tạm thời bận. Bạn thử lại sau vài giây nhé.",
       });
     }
   });
@@ -895,7 +926,7 @@ Trả về kết quả dưới dạng JSON theo schema đã cung cấp.`;
       res.json({ success: true, insights: extracted });
     } catch (err: any) {
       console.error("Memory extraction error:", err);
-      res.json({ success: false, error: err.message });
+      res.json({ success: false, error: "Không thể cập nhật bộ nhớ học tập lúc này." });
     }
   });
 
@@ -905,7 +936,7 @@ Trả về kết quả dưới dạng JSON theo schema đã cung cấp.`;
       const { query } = req.body;
       const ai = getAiClient();
       
-      const prompt = `Bạn là SmartStudy, trợ lý nghiên cứu và tra cứu thông tin giáo dục. ${IDENTITY_RULE} Người dùng đang tìm kiếm thông tin về: "${query}".
+      const prompt = `Bạn là Smile, trợ lý nghiên cứu và tra cứu thông tin giáo dục. ${IDENTITY_RULE} Người dùng đang tìm kiếm thông tin về: "${query}".
 Hãy sử dụng công cụ Tìm kiếm trên Google để tra tìm và thu thập dữ liệu mới nhất, chính xác nhất và tin cậy nhất từ các nguồn chính thống trên mạng.
 Sau đó tổng hợp thành câu trả lời chuẩn mực, khoa học, khách quan và dễ hiểu (dạng Markdown).
 
@@ -928,7 +959,7 @@ YÊU CẦU BẮT BUỘC VỀ NỘI DUNG (TUYỆT ĐỐI KHÔNG TIKTOK HOOK):
       res.json({ success: true, answer: response.text });
     } catch (err: any) {
       console.error("AI Search Error:", err);
-      res.status(500).json({ error: err.message });
+      res.status(500).json({ error: "Không thể tra cứu thông tin lúc này. Vui lòng thử lại." });
     }
   });
 
@@ -1054,7 +1085,7 @@ Bạn là chuyên gia biên soạn đề thi Đọc hiểu (Reading Comprehensio
       res.json({ success: true, test: readingData });
     } catch (err: any) {
       console.error("Reading generation error:", err);
-      res.status(500).json({ error: err.message || "Lỗi tạo đề Đọc hiểu" });
+      res.status(500).json({ error: "Không thể tạo đề Đọc hiểu lúc này. Vui lòng thử lại." });
     }
   });
 
@@ -1172,7 +1203,7 @@ Bạn là chuyên gia ra đề thi Tự luận (Constructed-Response & Essay) v�
       res.json({ success: true, test: essayData });
     } catch (err: any) {
       console.error("Essay generation error:", err);
-      res.status(500).json({ error: err.message || "Lỗi tạo đề Tự luận" });
+      res.status(500).json({ error: "Không thể tạo đề Tự luận lúc này. Vui lòng thử lại." });
     }
   });
 
@@ -1255,7 +1286,7 @@ Chỉ trả về JSON theo đúng định dạng.`;
       res.json({ success: true, result: gradeResult });
     } catch (err: any) {
       console.error("Essay grading error:", err);
-      res.status(500).json({ error: err.message || "Lỗi chấm điểm bài tự luận" });
+      res.status(500).json({ error: "Không thể chấm điểm bài tự luận lúc này. Vui lòng thử lại." });
     }
   });
 
@@ -1267,7 +1298,7 @@ Chỉ trả về JSON theo đúng định dạng.`;
         return res.status(400).json({ error: "Thiếu tiêu đề hoặc nội dung bài học để tạo podcast." });
       }
 
-      const prompt = `Bạn là một biên tập viên chương trình phát thanh giáo dục nổi tiếng dành cho học sinh THCS/THPT Việt Nam ("SmartStudy Podcast").
+      const prompt = `Bạn là một biên tập viên chương trình phát thanh giáo dục nổi tiếng dành cho học sinh THCS/THPT Việt Nam ("Smile Podcast").
 Hãy biên soạn một kịch bản podcast đối thoại học tập sống động, cuốn hút và chuẩn xác kiến thức theo dạng đàm thoại 2 người dẫn:
 - Nhân vật 1: "Minh" (Học sinh tò mò, ham học hỏi, nêu các câu hỏi thắc mắc thực tế, những điểm dễ gây nhầm lẫn).
 - Nhân vật 2: "Lan" (Chuyên gia/Bạn học giỏi thông tuệ, giải thích cặn kẽ, đưa ra các ví dụ đời thường sinh động, dí dỏm và chốt kiến thức cốt lõi).
@@ -1332,7 +1363,7 @@ YÊU CẦU:
       res.json({ success: true, podcast: podcastData });
     } catch (err: any) {
       console.error("Podcast generation error:", err);
-      res.status(500).json({ error: err.message || "Lỗi tạo kịch bản podcast" });
+      res.status(500).json({ error: "Không thể tạo kịch bản podcast lúc này. Vui lòng thử lại." });
     }
   });
 
@@ -1583,7 +1614,7 @@ YÊU CẦU:
       return res.send(buffer);
     } catch (err: any) {
       console.error("GET /api/podcast-tts error:", err);
-      return res.status(500).json({ error: err.message || "Lỗi tổng hợp giọng đọc" });
+      return res.status(500).json({ error: "Lỗi tổng hợp giọng đọc" });
     }
   });
 
@@ -1608,7 +1639,7 @@ YÊU CẦU:
       });
     } catch (err: any) {
       console.error("POST /api/podcast-tts error:", err);
-      return res.status(500).json({ error: err.message || "Lỗi tổng hợp giọng đọc" });
+      return res.status(500).json({ error: "Lỗi tổng hợp giọng đọc" });
     }
   });
 
@@ -2014,18 +2045,41 @@ Yêu cầu nghiêm ngặt:
   // Vite middleware
   // or Static files serving
   if (process.env.NODE_ENV !== "production") {
-    // Loaded only in development so packaged builds do not need Vite
-    const { createServer: createViteServer } = await import("vite");
-    const disableHmr = process.env.DISABLE_HMR === "true";
-    const vite = await createViteServer({
-      server: {
-        middlewareMode: true,
-        allowedHosts: true,
-        ...(disableHmr ? { hmr: false, ws: false, watch: null } : {}),
-      },
-      appType: "spa",
+    let viteMiddlewares: express.RequestHandler | null = null;
+    let viteInitError: unknown = null;
+    // Start Vite setup immediately without blocking port 3000 from binding in time
+    const viteReadyPromise = (async () => {
+      try {
+        // Loaded only in development so packaged builds do not need Vite
+        const { createServer: createViteServer } = await import("vite");
+        const disableHmr = process.env.DISABLE_HMR === "true";
+        const vite = await createViteServer({
+          server: {
+            middlewareMode: true,
+            allowedHosts: true,
+            ...(disableHmr ? { hmr: false, ws: false, watch: null } : {}),
+          },
+          appType: "spa",
+        });
+        viteMiddlewares = vite.middlewares;
+      } catch (err) {
+        viteInitError = err;
+        console.error("Failed to initialize Vite middleware:", err);
+      }
+    })();
+
+    app.use(async (req, res, next) => {
+      if (!viteMiddlewares) {
+        await viteReadyPromise;
+      }
+      if (viteMiddlewares) {
+        return viteMiddlewares(req, res, next);
+      }
+      if (viteInitError) {
+        return res.status(500).send("Dev server failed to initialize Vite.");
+      }
+      next();
     });
-    app.use(vite.middlewares);
   } else {
     const distPath = path.join(APP_ROOT, 'dist');
     app.use(express.static(distPath));

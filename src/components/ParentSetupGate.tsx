@@ -79,7 +79,7 @@ export default function ParentSetupGate({ onParentLogin }: { onParentLogin?: () 
         {step === "who" && (
           <>
             <ShieldCheck className="w-12 h-12 text-indigo-600" />
-            <h2 className="mt-3 text-2xl font-bold text-slate-900">Chào mừng đến SmartStudy!</h2>
+            <h2 className="mt-3 text-2xl font-bold text-slate-900">Chào mừng đến Smile!</h2>
             <p className="mt-2 text-slate-600">Trước khi con bắt đầu, <b>phụ huynh</b> cần thiết lập máy này một lần (khoảng 1 phút): đặt mã PIN và giới hạn thời gian. Nhờ vậy con không tự tắt hay đổi được.</p>
             <div className="mt-5 grid gap-3">
               <button type="button" onClick={() => setStep("setup")} className="min-h-[56px] px-4 rounded-2xl bg-indigo-600 hover:bg-indigo-700 text-white font-bold text-left flex items-center gap-3">
@@ -147,7 +147,7 @@ export default function ParentSetupGate({ onParentLogin }: { onParentLogin?: () 
             {platform === "android" && (
               <p className="mt-3 text-sm text-amber-800 bg-amber-50 rounded-lg p-3">Trên Android, phụ huynh vào <b>Khoá học tập</b> để cấp 2 quyền bắt buộc rồi bật khoá, thì khoá game mới chạy.</p>
             )}
-            <p className="mt-3 text-sm text-slate-600">Muốn xem báo cáo và đổi giới hạn từ điện thoại của mình: cài SmartStudy, đăng nhập Gmail của bạn, chọn <b>Phụ huynh</b> rồi mời Gmail của con – con bấm <b>Đồng ý</b> là xong.</p>
+            <p className="mt-3 text-sm text-slate-600">Muốn xem báo cáo và đổi giới hạn từ điện thoại của mình: cài Smile, đăng nhập Gmail của bạn, chọn <b>Phụ huynh</b> rồi mời Gmail của con – con bấm <b>Đồng ý</b> là xong.</p>
             <button type="button" onClick={() => setShow(false)} className="mt-5 w-full min-h-[48px] rounded-xl bg-indigo-600 text-white font-bold">Bắt đầu học</button>
           </>
         )}

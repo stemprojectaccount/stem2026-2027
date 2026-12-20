@@ -9,10 +9,13 @@ import {
   speakBilingual,
   stopBilingualSpeech,
 } from "../../../lib/voice/bilingualTts";
+import { claimAudioChannel, releaseAudioChannel } from "../../../lib/voice/audioCoordinator";
 
 let current: HTMLAudioElement | null = null;
 let speakToken = 0;
+let convChannelGen = 0;
 let keepAliveTimer: number | null = null;
+const activeUtterances = new Set<SpeechSynthesisUtterance>();
 
 function clearKeepAlive() {
   if (keepAliveTimer !== null) {
@@ -42,8 +45,10 @@ function startChromiumKeepAlive() {
 
 export function stopSpeaking() {
   speakToken += 1;
+  releaseAudioChannel("conversation-tts", convChannelGen);
   clearKeepAlive();
   stopBilingualSpeech();
+  activeUtterances.clear();
   if (current) {
     current.onended = null;
     current.onerror = null;
@@ -127,7 +132,8 @@ function splitChunks(text: string, maxLen: number): string[] {
 
 async function webSpeakChunked(text: string, langPrefix: "vi" | "en", rate: number, token: number): Promise<boolean> {
   if (typeof window === "undefined" || !("speechSynthesis" in window)) return false;
-  const voices = await waitForVoices();
+  const syncVoices = window.speechSynthesis.getVoices();
+  const voices = syncVoices.length > 0 ? syncVoices : await waitForVoices();
   if (token !== speakToken) return false;
 
   const voice = pickWebVoice(voices, langPrefix);
@@ -146,9 +152,11 @@ async function webSpeakChunked(text: string, langPrefix: "vi" | "en", rate: numb
           if (done) return;
           done = true;
           window.clearTimeout(guard);
+          activeUtterances.delete(u);
           resolve(val);
         };
         const u = new SpeechSynthesisUtterance(chunk);
+        activeUtterances.add(u);
         if (voice) {
           u.voice = voice;
           u.lang = voice.lang;
@@ -209,28 +217,34 @@ export async function speakVi(text: string, rate = 1): Promise<boolean> {
   const t = prepareSpeechText(text);
   if (!t) return false;
   stopSpeaking();
+  const channelGen = claimAudioChannel("conversation-tts", stopSpeaking);
+  convChannelGen = channelGen;
   const token = speakToken;
 
-  // Mixed English–Vietnamese (or pure English) text: read each segment with its matching voice (en-US / vi-VN)
-  if (hasEnglishSegment(t, "vi")) {
-    return speakBilingual(t, { rate, defaultLang: "vi" });
-  }
-
-  if (navigator.onLine !== false) {
-    const parts = splitChunks(t, 480);
-    let i = 0;
-    for (; i < parts.length; i++) {
-      if (token !== speakToken) return false;
-      if (i + 1 < parts.length) prefetchVi(parts[i + 1]);
-      if (!(await serverSpeak(parts[i], rate, token))) break;
-      if (token !== speakToken || !current) return true; // stopped mid-way
+  try {
+    // Mixed English–Vietnamese (or pure English) text: read each segment with its matching voice (en-US / vi-VN)
+    if (hasEnglishSegment(t, "vi")) {
+      return await speakBilingual(t, { rate, defaultLang: "vi" });
     }
-    if (i === parts.length) return true;
-    if (token !== speakToken) return false;
-    current = null;
-    return deviceSpeak(parts.slice(i).join(" "), rate, token);
+
+    if (navigator.onLine !== false) {
+      const parts = splitChunks(t, 480);
+      let i = 0;
+      for (; i < parts.length; i++) {
+        if (token !== speakToken) return false;
+        if (i + 1 < parts.length) prefetchVi(parts[i + 1]);
+        if (!(await serverSpeak(parts[i], rate, token))) break;
+        if (token !== speakToken || !current) return true; // stopped mid-way
+      }
+      if (i === parts.length) return true;
+      if (token !== speakToken) return false;
+      current = null;
+      return await deviceSpeak(parts.slice(i).join(" "), rate, token);
+    }
+    return await deviceSpeak(t, rate, token);
+  } finally {
+    releaseAudioChannel("conversation-tts", channelGen);
   }
-  return deviceSpeak(t, rate, token);
 }
 
 async function deviceSpeak(t: string, rate = 1, token: number): Promise<boolean> {
@@ -251,17 +265,22 @@ export async function speakEn(text: string, rate = 1): Promise<boolean> {
   const t = prepareSpeechText(text);
   if (!t) return false;
   stopSpeaking();
-  const token = speakToken;
-  if (Capacitor.isNativePlatform() && Capacitor.getPlatform() === "android") {
-    try {
-      const { TextToSpeech } = await import("@capacitor-community/text-to-speech");
-      await TextToSpeech.speak({ text: t, lang: "en-US", rate: 0.96 * rate, pitch: 1, volume: 1, category: "playback" });
-      return true;
-    } catch {
-      // fall through
+  const channelGen = claimAudioChannel("conversation-tts", stopSpeaking);
+  convChannelGen = channelGen;
+  try {
+    if (Capacitor.isNativePlatform() && Capacitor.getPlatform() === "android") {
+      try {
+        const { TextToSpeech } = await import("@capacitor-community/text-to-speech");
+        await TextToSpeech.speak({ text: t, lang: "en-US", rate: 0.96 * rate, pitch: 1, volume: 1, category: "playback" });
+        return true;
+      } catch {
+        // fall through
+      }
     }
+    return await speakBilingual(t, { rate, defaultLang: "en" });
+  } finally {
+    releaseAudioChannel("conversation-tts", channelGen);
   }
-  return speakBilingual(t, { rate, defaultLang: "en" });
 }
 
 if (typeof window !== "undefined" && "speechSynthesis" in window) {

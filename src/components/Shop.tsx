@@ -1,5 +1,6 @@
 import React, { Suspense, lazy, useState, useEffect } from "react";
 import { Coins, Check, ShoppingBag, AlertCircle, Gift, Trophy, Database, Layers, ChevronRight, Flame, Zap, Volume2, VolumeX, RefreshCw, Plus, Shirt, Crown, Wand2, Shield, Star, Tag, Palette, ArrowLeftRight, TrendingUp } from "lucide-react";
+import { getLocalDateKey } from "../lib/progressSafe";
 import { UserProgress, MagicCard } from "../types";
 import { MAGIC_CARDS } from "../data";
 import { MASCOT_OUTFITS, MascotOutfit, getOutfitById } from "../lib/mascotOutfits";
@@ -512,7 +513,7 @@ export default function Shop({
 
   useEffect(() => {
     try {
-      const todayStr = new Date().toISOString().split("T")[0];
+      const todayStr = getLocalDateKey();
       const lastCheckIn = localStorage.getItem("smart_study_last_check_in");
       if (lastCheckIn === todayStr) {
         setHasCheckedIn(true);
@@ -529,7 +530,7 @@ export default function Shop({
 
   const handleCheckIn = () => {
     if (hasCheckedIn) return;
-    const todayStr = new Date().toISOString().split("T")[0];
+    const todayStr = getLocalDateKey();
     localStorage.setItem("smart_study_last_check_in", todayStr);
     setHasCheckedIn(true);
 

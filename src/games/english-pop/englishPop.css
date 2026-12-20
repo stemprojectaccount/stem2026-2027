@@ -1,5 +1,5 @@
 /* English Pop & Learn theme. Every rule is scoped to .english-pop-root so the game's
-   themes never change the rest of SmartStudy. Original design by the game's author. */
+   themes never change the rest of Smile. Original design by the game's author. */
 .english-pop-root {
   /* LIGHT THEME (Soft Bright - Default) */
   --bg-color: #f8fafc;
@@ -14,7 +14,7 @@
   --glass-modal-border: rgba(255, 255, 255, 1);
   --glass-modal-shadow: 0 25px 50px -12px rgba(99, 102, 241, 0.15), 0 0 0 10px rgba(255,255,255,0.4);
 
-  /* SmartStudy palette (teal to sun yellow) instead of blue to pink (2026-12-10) */
+  /* Smile palette (teal to sun yellow) instead of blue to pink (2026-12-10) */
   --btn-primary-bg: linear-gradient(135deg, #0f766e 0%, #0d9488 55%, #d97706 100%);
   --btn-primary-shadow: 0 10px 20px -5px rgba(13, 148, 136, 0.4);
   --btn-primary-shadow-hover: 0 15px 25px -5px rgba(13, 148, 136, 0.5);

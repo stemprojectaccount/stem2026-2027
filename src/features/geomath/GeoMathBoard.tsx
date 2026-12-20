@@ -1,5 +1,5 @@
 // GeoMath – bảng vẽ hình nháp cho môn Toán. Original feature by the app's author, integrated
-// into SmartStudy with: zoom/pan (wheel, pinch, drag on empty space), touch input, redo and
+// into Smile with: zoom/pan (wheel, pinch, drag on empty space), touch input, redo and
 // keyboard shortcuts, snap highlight, autosave, PNG export and lengths in grid units.
 import React, { useState, useRef, useEffect, useCallback } from 'react';
 import { createPortal } from 'react-dom';
@@ -293,7 +293,7 @@ export default function GeoMathBoard() {
     const nav = navigator as Navigator & { canShare?: (d: unknown) => boolean };
     if (nav.canShare?.({ files: [file] }) && /Android|iPhone|iPad/i.test(navigator.userAgent)) {
       try {
-        await navigator.share({ files: [file], title: 'Hình vẽ SmartStudy' });
+        await navigator.share({ files: [file], title: 'Hình vẽ Smile' });
         return;
       } catch {
         // cancelled: fall back to download

@@ -1,5 +1,5 @@
 // English Pop & Learn: pop falling balloons with your hand (camera) or finger/mouse, then
-// translate the English word. Original game design by the author; integrated into SmartStudy
+// translate the English word. Original game design by the author; integrated into Smile
 // with curriculum-based, non-repeating AI questions served by /api/game-questions.
 import React, { useRef, useEffect, useState, useCallback } from "react";
 import { Play, Palette, Sun, Leaf, Droplet, Sunset, Zap, Star, Volume2, VolumeX, X, Camera, CameraOff, ChevronDown } from "lucide-react";
@@ -51,10 +51,10 @@ const FloatingEmojis: React.FC<{ theme: ThemeId }> = ({ theme }) => {
         {emojis.map((emoji) => (
           <motion.div
             key={emoji.id}
-            initial={{ top: "100%", opacity: 0, left: `${emoji.left}%`, scale: 0.5 }}
-            animate={{ top: "-10%", opacity: [0, 1, 1, 0], scale: emoji.size }}
+            initial={{ y: "100vh", opacity: 0, left: `${emoji.left}%`, scale: 0.5 }}
+            animate={{ y: "-12vh", opacity: [0, 1, 1, 0], scale: emoji.size }}
             transition={{ duration: emoji.duration, ease: "linear", delay: emoji.delay, times: [0, 0.2, 0.8, 1] }}
-            className="absolute text-4xl"
+            className="absolute top-0 text-4xl will-change-transform"
           >
             {emoji.char}
           </motion.div>
@@ -157,6 +157,8 @@ export default function EnglishPopGame({ highScore, onSaveHighScore, onAwardRewa
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const requestRef = useRef<number | undefined>(undefined);
   const streamRef = useRef<MediaStream | null>(null);
+  const isMountedRef = useRef<boolean>(true);
+  const cameraOpIdRef = useRef<number>(0);
 
   const [settings, setSettings] = useState<Settings>(() => loadSettings(progress?.grade || "Lớp 6"));
   const settingsRef = useRef(settings);
@@ -286,26 +288,80 @@ export default function EnglishPopGame({ highScore, onSaveHighScore, onAwardRewa
   }, [refillQuestions]);
 
   // ---------- camera ----------
+  const stopCameraStream = useCallback((invalidateOp = true) => {
+    if (invalidateOp) {
+      cameraOpIdRef.current += 1;
+    }
+    const active = streamRef.current;
+    streamRef.current = null;
+    if (active) {
+      active.getTracks().forEach((t) => {
+        try {
+          t.onended = null;
+          t.stop();
+        } catch {}
+      });
+    }
+    const videoEl = videoRef.current;
+    if (videoEl) {
+      try {
+        videoEl.pause();
+        videoEl.srcObject = null;
+      } catch {}
+    }
+  }, []);
+
   const startCamera = useCallback(async () => {
     if (cameraState === "on" || cameraState === "starting") return;
+    const opId = ++cameraOpIdRef.current;
     setCameraState("starting");
     setCameraMessage(null);
+    let localStream: MediaStream | null = null;
     try {
+      if (typeof window !== "undefined" && !window.isSecureContext) {
+        throw Object.assign(new Error("insecure"), { name: "SecurityError" });
+      }
       if (!navigator.mediaDevices?.getUserMedia) throw new Error("unsupported");
       // Request camera with a timeout first; never block gameplay waiting on MediaPipe WASM download
-      const stream = await Promise.race([
+      localStream = await Promise.race([
         navigator.mediaDevices.getUserMedia({ video: { width: 1280, height: 720, facingMode: "user" } }),
         new Promise<never>((_, rej) => window.setTimeout(() => rej(new Error("timeout")), 6000)),
       ]);
-      streamRef.current = stream;
+      // Critical stale/unmount guard: if component unmounted or user exited/switched off while waiting, stop immediately
+      if (!isMountedRef.current || opId !== cameraOpIdRef.current) {
+        localStream.getTracks().forEach((t) => {
+          try { t.stop(); } catch {}
+        });
+        return;
+      }
+      stopCameraStream(false);
+      streamRef.current = localStream;
+      localStream.getTracks().forEach((track) => {
+        track.onended = () => {
+          if (!isMountedRef.current) return;
+          stopCameraStream(false);
+          setCameraState("off");
+          setCameraMessage("Camera vừa ngắt kết nối — bạn vẫn chơi bình thường bằng cách chạm tay hoặc bấm chuột vào bóng bay.");
+        };
+      });
       if (videoRef.current) {
-        videoRef.current.srcObject = stream;
+        videoRef.current.srcObject = localStream;
         await videoRef.current.play().catch(() => {});
+      }
+      if (!isMountedRef.current || opId !== cameraOpIdRef.current) {
+        stopCameraStream(false);
+        return;
       }
       setCameraState("on");
       // Load hand tracker in the background without blocking rendering or pointer popping
       void initializeHandTracker().catch(() => {});
     } catch (error: any) {
+      if (localStream) {
+        localStream.getTracks().forEach((t) => {
+          try { t.stop(); } catch {}
+        });
+      }
+      if (!isMountedRef.current || opId !== cameraOpIdRef.current) return;
       const name = error?.name || "";
       setCameraState("off");
       setCameraMessage(
@@ -314,15 +370,23 @@ export default function EnglishPopGame({ highScore, onSaveHighScore, onAwardRewa
           : "Không dùng camera — hãy chạm tay hoặc bấm chuột vào bóng bay để chơi."
       );
     }
-  }, [cameraState]);
+  }, [cameraState, stopCameraStream]);
 
   useEffect(() => {
+    isMountedRef.current = true;
+    const handlePageHide = () => {
+      stopCameraStream(true);
+      stopBGM();
+    };
+    window.addEventListener("pagehide", handlePageHide);
     return () => {
-      streamRef.current?.getTracks().forEach((t) => t.stop());
+      isMountedRef.current = false;
+      window.removeEventListener("pagehide", handlePageHide);
+      stopCameraStream(true);
       stopBGM();
       void exitGameMode();
     };
-  }, []);
+  }, [stopCameraStream]);
 
   // ---------- full screen while a round runs ----------
   const enterFullscreen = useCallback(() => {
@@ -381,8 +445,7 @@ export default function EnglishPopGame({ highScore, onSaveHighScore, onAwardRewa
     if (withCamera) {
       void startCamera();
     } else {
-      streamRef.current?.getTracks().forEach((t) => t.stop());
-      streamRef.current = null;
+      stopCameraStream(true);
       setCameraState("off");
       setCameraMessage("Đang chơi chế độ Chuột / Cảm ứng — chạm hoặc bấm chuột vào bóng bay để đập!");
     }
@@ -481,8 +544,11 @@ export default function EnglishPopGame({ highScore, onSaveHighScore, onAwardRewa
   };
 
   const drawFrame = useCallback(() => {
+    if (gameState !== "PLAYING" && gameState !== "POPPING" && gameState !== "TUTORIAL") {
+      requestRef.current = undefined;
+      return;
+    }
     requestRef.current = requestAnimationFrame(drawFrame);
-    if (gameState !== "PLAYING" && gameState !== "POPPING" && gameState !== "TUTORIAL") return;
 
     const video = videoRef.current;
     const canvas = canvasRef.current;
@@ -668,11 +734,23 @@ export default function EnglishPopGame({ highScore, onSaveHighScore, onAwardRewa
   }, [gameState, isTutorial, tutorialPhase, difficulty, cameraState]);
 
   useEffect(() => {
+    const isActiveCanvasState =
+      gameState === "PLAYING" || gameState === "POPPING" || gameState === "TUTORIAL";
+    if (!isActiveCanvasState) {
+      if (requestRef.current) {
+        cancelAnimationFrame(requestRef.current);
+        requestRef.current = undefined;
+      }
+      return;
+    }
     requestRef.current = requestAnimationFrame(drawFrame);
     return () => {
-      if (requestRef.current) cancelAnimationFrame(requestRef.current);
+      if (requestRef.current) {
+        cancelAnimationFrame(requestRef.current);
+        requestRef.current = undefined;
+      }
     };
-  }, [drawFrame]);
+  }, [drawFrame, gameState]);
 
   // Finger / mouse popping. The canvas is drawn with object-fit: cover, so screen points are
   // converted back to canvas pixels before testing against the balloons.

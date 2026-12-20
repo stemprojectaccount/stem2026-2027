@@ -38,7 +38,7 @@ const NEEDS: { id: SupportNeed; icon: React.ComponentType<{ className?: string }
 const SUPPORT_SWITCHES: { key: keyof SupportProfile; on: SupportProfile[keyof SupportProfile]; off: SupportProfile[keyof SupportProfile]; icon: React.ComponentType<{ className?: string }>; label: string; hint: string }[] = [
   { key: "visualFeedback", on: true, off: false, icon: Captions, label: "Báo bằng hình ảnh các nội dung thông tin", hint: "Đúng, sai, hết giờ và các thông báo hiện bằng hình ảnh và chữ" },
   { key: "vibration", on: true, off: false, icon: Vibrate, label: "Rung thông báo", hint: "Điện thoại rung khi có thông báo" },
-  { key: "voiceAssistant", on: true, off: false, icon: Mic, label: "Ra lệnh bằng giọng nói", hint: "Sau khi vào app: gọi “Này SmartStudy” để mở bài học, cuộn chậm hoặc hỏi AI" },
+  { key: "voiceAssistant", on: true, off: false, icon: Mic, label: "Ra lệnh bằng giọng nói", hint: "Sau khi vào app: gọi “Này Smile” để mở bài học, cuộn chậm hoặc hỏi AI" },
   { key: "timeMode", on: "off", off: "normal", icon: TimerOff, label: "Không tính giờ", hint: "Bỏ đồng hồ đếm giờ khi làm bài" },
 ];
 
@@ -54,7 +54,7 @@ const FOCUS = "focus-visible:outline focus-visible:outline-[3px] focus-visible:o
 const STEP_HEAD = "flex flex-col items-center text-center";
 const STEP_TITLE = "ss-page-title";
 const STEP_SUB = "ss-page-sub mx-auto text-center";
-const CHOICE_GRID = "grid w-full max-w-[720px] grid-cols-2 gap-3 sm:gap-5";
+const CHOICE_GRID = "grid w-full max-w-[720px] grid-cols-1 min-[360px]:grid-cols-2 gap-3 sm:gap-5";
 // flex-1 down LiftCard's two inner divs so both cards' buttons line up at the bottom (h-full alone did not stretch)
 const CHOICE_CARD = "ss-clay flex flex-col [&>div]:flex-1 [&>div>div:last-child]:flex-1";
 const CHOICE_BODY = "flex flex-1 w-full flex-col items-center gap-2 px-2.5 py-3 text-center sm:gap-2.5 sm:px-5 sm:py-[18px]";
@@ -113,7 +113,6 @@ function ModeCard({ mode, onPick, picked }: { mode: Mode; onPick: (m: Mode) => v
         <button type="button" className={`${PILL} ${support ? PILL_TONE.teal : PILL_TONE.yellow} ${FOCUS}`}>
           <span className="sm:hidden">{support ? "Hỗ trợ" : "Tiêu chuẩn"}</span>
           <span className="hidden sm:inline">{support ? "Vào chế độ hỗ trợ" : "Vào chế độ tiêu chuẩn"}</span>
-          <ArrowRight className="h-4 w-4 shrink-0 sm:h-5 sm:w-5" aria-hidden />
         </button>
       </div>
     </LiftCard>
@@ -240,7 +239,7 @@ export default function FullScreenAuthPortal({
       /* Step 0 (first visit only, remembered): student or parent */
       <main className="relative z-10 mx-auto flex w-full max-w-5xl flex-1 flex-col items-center justify-center gap-5 px-3 py-4 sm:gap-[22px] sm:px-5 sm:py-6">
         <div className={`${STEP_HEAD} ss-portal-halo`}>
-          <p className="ss-page-kicker">Chào mừng đến SmartStudy</p>
+          <p className="ss-page-kicker">Chào mừng đến Smile</p>
           <h1 className={STEP_TITLE}>Bạn là <span className="ss-accent">ai</span>?</h1>
         </div>
         <div className={CHOICE_GRID}>
@@ -322,7 +321,7 @@ export default function FullScreenAuthPortal({
         <div className={`${STEP_HEAD} ss-portal-halo`}>
           <p className="ss-page-kicker">Chế độ hỗ trợ</p>
           <h1 className={STEP_TITLE}>Bạn gặp khó khăn ở <span className="ss-accent">phần nào?</span></h1>
-          <p className={STEP_SUB}>Chọn một. SmartStudy chỉ bật hỗ trợ cho phần đó.</p>
+          <p className={STEP_SUB}>Chọn một. Smile chỉ bật hỗ trợ cho phần đó.</p>
         </div>
         <div className={CHOICE_GRID}>
           {NEEDS.map(({ id, label, hint }) => {
@@ -561,8 +560,8 @@ export default function FullScreenAuthPortal({
       )}
 
       <footer className="relative z-10 mx-auto flex w-full max-w-4xl flex-wrap items-center justify-center gap-x-4 gap-y-1 px-4 py-3 text-xs font-medium text-slate-600 sm:justify-between sm:px-6 sm:text-sm">
-        <span>© 2026 SmartStudy · Dành cho học sinh THCS</span>
-        <span className="flex items-center gap-1"><ShieldCheck className="h-4 w-4 text-[#0f766e]" aria-hidden />Bảo mật Firebase</span>
+        <span>© 2026 Smile · Dành cho học sinh THCS</span>
+        <span className="flex items-center gap-1"><ShieldCheck className="h-4 w-4 text-[#0f766e]" aria-hidden />Bảo mật thông tin tuyệt đối</span>
       </footer>
 
       {askOpen && <SupportAskDialog onClose={() => setAskOpen(false)} />}

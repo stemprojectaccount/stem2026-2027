@@ -11,6 +11,12 @@ service cloud.firestore {
       return request.auth != null;
     }
 
+    function isAdmin() {
+      return isSignedIn() &&
+        request.auth.token.email_verified == true &&
+        request.auth.token.email.lower() == 'pn9055162@gmail.com';
+    }
+
     function isOwner(userId) {
       return isSignedIn() && request.auth.uid == userId;
     }
@@ -19,12 +25,20 @@ service cloud.firestore {
       return id is string && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
     }
 
+    function isValidVisitorId(id) {
+      return id is string && id.size() >= 16 && id.size() <= 64 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
     function incoming() {
       return request.resource.data;
     }
 
     function existing() {
       return resource.data;
+    }
+
+    function isBoundedInt(val, maxVal) {
+      return val is int && val >= 0 && val <= maxVal;
     }
 
     // Validation helper for User entity
@@ -40,12 +54,88 @@ service cloud.firestore {
         (!('createdAt' in data) || (data.createdAt is string && data.createdAt.size() <= 100));
     }
 
-    // User profile and study progress storage
+    // User profile and study progress storage (owner + verified admin for reporting)
     match /users/{userId} {
-      allow get: if isOwner(userId);
+      allow get: if isValidId(userId) && (isOwner(userId) || isAdmin());
+      allow list: if isAdmin();
       allow create: if isOwner(userId) && isValidId(userId) && isValidUser(incoming());
       allow update: if isOwner(userId) && isValidId(userId) && isValidUser(incoming()) && incoming().uid == existing().uid;
-      allow delete: if isOwner(userId) && isValidId(userId);
+      allow delete: if isValidId(userId) && (isOwner(userId) || isAdmin());
+    }
+
+    // ---------- Guest & Google learner telemetry for Admin User Reports ----------
+    function isValidUsageStat(data) {
+      return data.keys().hasAll([
+          'visitorId', 'accountType', 'uid', 'displayName', 'grade', 'deviceType',
+          'points', 'coins', 'level', 'streak', 'lessonsCompletedCount', 'testsTakenCount',
+          'completedNodesCount', 'flashcardsCount', 'studyMinutesToday', 'weeklyMinutes',
+          'sessionsCount', 'activeTab', 'tabsVisited', 'firstSeenAt', 'lastActiveAt',
+          'lastActiveDay', 'updatedAtMs'
+        ]) &&
+        data.keys().hasOnly([
+          'visitorId', 'accountType', 'uid', 'displayName', 'grade', 'deviceType',
+          'points', 'coins', 'level', 'streak', 'lessonsCompletedCount', 'testsTakenCount',
+          'completedNodesCount', 'flashcardsCount', 'studyMinutesToday', 'weeklyMinutes',
+          'sessionsCount', 'activeTab', 'tabsVisited', 'firstSeenAt', 'lastActiveAt',
+          'lastActiveDay', 'updatedAtMs'
+        ]) &&
+        isValidVisitorId(data.visitorId) &&
+        data.accountType in ['guest', 'google'] &&
+        data.uid is string && data.uid.size() <= 128 &&
+        ((data.accountType == 'guest' && data.uid == '' && data.visitorId.matches('^guest_[a-zA-Z0-9_\\-]{10,58}$')) ||
+         (data.accountType == 'google' && isSignedIn() && data.uid == request.auth.uid && data.visitorId == ('google_' + request.auth.uid))) &&
+        data.displayName is string && data.displayName.size() <= 100 &&
+        data.grade is string && data.grade.size() <= 30 &&
+        data.deviceType in ['mobile', 'tablet', 'desktop'] &&
+        isBoundedInt(data.points, 10000000) &&
+        isBoundedInt(data.coins, 10000000) &&
+        isBoundedInt(data.level, 500) &&
+        isBoundedInt(data.streak, 10000) &&
+        isBoundedInt(data.lessonsCompletedCount, 50000) &&
+        isBoundedInt(data.testsTakenCount, 50000) &&
+        isBoundedInt(data.completedNodesCount, 50000) &&
+        isBoundedInt(data.flashcardsCount, 50000) &&
+        isBoundedInt(data.studyMinutesToday, 1440) &&
+        isBoundedInt(data.weeklyMinutes, 10080) &&
+        isBoundedInt(data.sessionsCount, 100000) &&
+        data.activeTab is string && data.activeTab.size() <= 60 &&
+        data.tabsVisited is list && data.tabsVisited.size() <= 25 &&
+        (data.tabsVisited.size() == 0 || data.tabsVisited[0] is string) &&
+        data.firstSeenAt is string && data.firstSeenAt.size() > 0 && data.firstSeenAt.size() <= 60 &&
+        data.lastActiveAt is string && data.lastActiveAt.size() > 0 && data.lastActiveAt.size() <= 60 &&
+        data.lastActiveDay is string && data.lastActiveDay.size() <= 20 &&
+        isBoundedInt(data.updatedAtMs, 9999999999999);
+    }
+
+    match /usageStats/{visitorId} {
+      // Only verified admin can list or delete reports; signed-in Google owner can read own stat doc
+      allow get: if isValidVisitorId(visitorId) && (
+        isAdmin() ||
+        (isSignedIn() && visitorId == ('google_' + request.auth.uid))
+      );
+      allow list: if isAdmin();
+      allow create: if isValidVisitorId(visitorId) &&
+        isValidUsageStat(incoming()) &&
+        incoming().visitorId == visitorId;
+      allow update: if isValidVisitorId(visitorId) &&
+        isValidUsageStat(incoming()) &&
+        incoming().visitorId == existing().visitorId &&
+        incoming().accountType == existing().accountType &&
+        incoming().uid == existing().uid &&
+        (
+          isAdmin() ||
+          (
+            incoming().firstSeenAt == existing().firstSeenAt &&
+            incoming().diff(existing()).affectedKeys().hasOnly([
+              'displayName', 'grade', 'deviceType',
+              'points', 'coins', 'level', 'streak', 'lessonsCompletedCount', 'testsTakenCount',
+              'completedNodesCount', 'flashcardsCount', 'studyMinutesToday', 'weeklyMinutes',
+              'sessionsCount', 'activeTab', 'tabsVisited', 'lastActiveAt',
+              'lastActiveDay', 'updatedAtMs'
+            ])
+          )
+        );
+      allow delete: if isValidVisitorId(visitorId) && isAdmin();
     }
 
     // ---------- Parent ↔ student link ----------

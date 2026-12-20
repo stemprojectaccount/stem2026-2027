@@ -136,7 +136,7 @@ export default function NotificationBell({
                   <div className="flex-1 min-w-0">
                     <div className="flex items-center justify-between gap-1 pb-0.5">
                       <span className="text-[10px] font-extrabold uppercase tracking-wider text-sky-700">
-                        SmartStudy
+                        Smile
                       </span>
                       <span className="text-[10px] text-slate-400 font-medium">
                         Vừa xong

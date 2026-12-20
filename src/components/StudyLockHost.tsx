@@ -1,5 +1,5 @@
 // Listens for study-lock requests from the native side and shows the study gate.
-// Android: a locked app was opened → the overlay's "Học để mở khoá" brings SmartStudy here.
+// Android: a locked app was opened → the overlay's "Học để mở khoá" brings Smile here.
 // Windows: the main process locked the screen for a study break, or asks for the PIN to quit.
 import React, { useEffect, useState } from "react";
 import { Lesson } from "../types";
@@ -75,7 +75,7 @@ export default function StudyLockHost({ lessons, grade }: { lessons: Lesson[]; g
         </React.Suspense>
       )}
       {quitPrompt && (
-        <div role="dialog" aria-modal="true" aria-label="Thoát SmartStudy" className="fixed inset-0 z-[310] bg-slate-900/50 flex items-center justify-center p-4">
+        <div role="dialog" aria-modal="true" aria-label="Thoát Smile" className="fixed inset-0 z-[310] bg-slate-900/50 flex items-center justify-center p-4">
           <form
             className="bg-white rounded-2xl p-5 w-full max-w-sm shadow-xl"
             onSubmit={async (e) => {
@@ -84,7 +84,7 @@ export default function StudyLockHost({ lessons, grade }: { lessons: Lesson[]; g
               if (!ok) setPinError("Mã PIN không đúng.");
             }}
           >
-            <h2 className="text-lg font-bold text-slate-900">Thoát SmartStudy?</h2>
+            <h2 className="text-lg font-bold text-slate-900">Thoát Smile?</h2>
             <p className="text-slate-600 text-sm mt-1">Khoá học tập sẽ ngừng hoạt động. Nhập mã PIN phụ huynh để thoát.</p>
             <input
               type="password"

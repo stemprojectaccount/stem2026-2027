@@ -49,16 +49,16 @@ export default function DesktopLoginBridge({ session }: { session: string }) {
     <main className="min-h-[100dvh] bg-[#eff7f5] flex items-center justify-center p-4 font-sans">
       <section className="w-full max-w-md bg-white rounded-2xl border border-slate-200 p-6 space-y-5 text-slate-800">
         <div className="space-y-1.5">
-          <p className="text-sm font-bold text-[#0f766e]">SmartStudy trên máy tính</p>
+          <p className="text-sm font-bold text-[#0f766e]">Smile trên máy tính</p>
           <h1 className="text-2xl font-black text-slate-900 leading-tight">Đăng nhập tài khoản Google</h1>
           <p className="text-base text-slate-600">
-            Google chỉ cho đăng nhập trong trình duyệt. Đăng nhập xong, bạn quay lại cửa sổ SmartStudy là dùng được.
+            Google chỉ cho đăng nhập trong trình duyệt. Đăng nhập xong, bạn quay lại cửa sổ Smile là dùng được.
           </p>
         </div>
 
         {phase === "done" ? (
           <div role="status" className="p-4 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800 text-base font-semibold">
-            Đã đăng nhập. Bạn có thể đóng tab này và quay lại SmartStudy.
+            Đã đăng nhập. Bạn có thể đóng tab này và quay lại Smile.
           </div>
         ) : (
           <>

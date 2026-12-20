@@ -216,7 +216,7 @@ export default function InkSiegeGame({
       if (msg.type === "sv:ready") {
         onLogEvent(
           "state",
-          "Người Giữ Trang (Ink Siege) đã khởi động và kết nối SmartStudy Bridge."
+          "Người Giữ Trang (Ink Siege) đã khởi động và kết nối Smile Bridge."
         );
       } else if (msg.type === "sv:levelUp") {
         const lv = Number(msg.data?.level) || 2;

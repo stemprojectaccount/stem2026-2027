@@ -1,5 +1,5 @@
 // Sử Ca – Dice History: roll the dice, the face sets the difficulty, answer a history question.
-// Original game design by the author; integrated into SmartStudy with textbook topics,
+// Original game design by the author; integrated into Smile with textbook topics,
 // optional student content and non-repeating AI questions served by /api/game-questions.
 import React, { useState, useCallback, useEffect, useRef } from "react";
 import confetti from "canvas-confetti";

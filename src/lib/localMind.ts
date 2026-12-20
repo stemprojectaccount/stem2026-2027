@@ -210,7 +210,13 @@ export function evalFractionArithmetic(raw: string): { result: Frac; answer: str
     ].filter((x): x is string => x !== null);
 
     return { result, answer: answerLines.join("\n") };
-  } catch {
+  } catch (err) {
+    if (err instanceof Error && err.message === "chia 0") {
+      return {
+        result: new Frac(0, 1),
+        answer: "Không thể chia cho 0 (mẫu số hoặc số chia bằng 0 nên phép tính không xác định).",
+      };
+    }
     return null;
   }
 }
@@ -441,12 +447,12 @@ const OFF_TOPIC_RE =
   /\b(nau (an|pho|com|mon|lau|che|bun|mi)|mon an|cach nau|cong thuc (nau|lam banh)|lam banh|choi game|game|phim|ca si|bai hat|nguoi yeu|crush|to tinh|mua sam|mua o dau|gia bao nhieu|hack|bong da|tiktok|youtube|facebook|lien quan mobile|free fire|minecraft|roblox|xo so|ca do|tu vi|boi bai)\b/;
 export const isOffTopic = (question: string) => OFF_TOPIC_RE.test(fold(question));
 
-// The team wrote SmartStudy's prompts and rules; the base model underneath must never introduce itself by its own name.
+// The team wrote Smile's prompts and rules; the base model underneath must never introduce itself by its own name.
 const IDENTITY_RE =
   /ban la ai|ban ten (la )?gi|ten (cua )?ban|ai (tao|lam|viet|phat trien) ra ban|ban (do|duoc) ai|ban la (mo hinh|model|ai|chatgpt|gemini|qwen)|mo hinh (gi|nao)|model (gi|nao)|who are you|your name|what model/;
 export const isIdentityQuestion = (question: string) => IDENTITY_RE.test(fold(question));
 export const IDENTITY_ANSWER =
-  "Mình là **SmartStudy**, trợ lý học tập cho học sinh THCS (lớp 6–9). Mình do nhóm học sinh dự án SmartStudy xây dựng: nhóm tự viết câu lệnh, quy tắc trả lời và kho kiến thức SGK để mình giúp bạn học bài, giải bài tập và ôn thi.";
+  "Mình là **Smile**, trợ lý học tập cho học sinh THCS (lớp 6–9). Mình do nhóm học sinh dự án Smile xây dựng: nhóm tự viết câu lệnh, quy tắc trả lời và kho kiến thức SGK để mình giúp bạn học bài, giải bài tập và ôn thi.";
 
 // ---------- 3b. English grammar offline knowledge ----------
 function englishGrammarAnswer(f: string): LocalAnswer | null {
@@ -579,16 +585,29 @@ export async function localAnswer(question: string): Promise<LocalAnswer> {
   const q = question.trim();
   const f = fold(q);
 
-  if (isIdentityQuestion(q)) return { answer: IDENTITY_ANSWER, source: "SmartStudy", found: true };
+  if (isIdentityQuestion(q)) return { answer: IDENTITY_ANSWER, source: "Smile", found: true };
   if (/^(xin )?chao|^hello|^hi\b/.test(f)) {
     return {
-      answer: "Chào bạn! Mình là **SmartStudy**, trợ lý học tập của bạn. Không cần mạng, mình vẫn giúp được:\n- tính toán, cộng trừ nhân chia phân số rút gọn, giải phương trình bậc nhất, bậc hai;\n- tra nguyên tố hoá học, khối lượng mol;\n- tra nghĩa từ tiếng Anh và giải thích ngữ pháp (thì hiện tại đơn, quá khứ đơn, câu bị động…);\n- trả lời kiến thức SGK THCS: định nghĩa, định lí, công thức, sự kiện lịch sử…",
+      answer: "Chào bạn! Mình là **Smile**, trợ lý học tập của bạn. Không cần mạng, mình vẫn giúp được:\n- tính toán, cộng trừ nhân chia phân số rút gọn, giải phương trình bậc nhất, bậc hai;\n- tra nguyên tố hoá học, khối lượng mol;\n- tra nghĩa từ tiếng Anh và giải thích ngữ pháp (thì hiện tại đơn, quá khứ đơn, câu bị động…);\n- trả lời kiến thức SGK THCS: định nghĩa, định lí, công thức, sự kiện lịch sử…",
       source: "Trợ lý ngoại tuyến",
       found: true,
     };
   }
 
-  const expr = q.replace(/^(tinh|tính|hãy tính|hay tinh|kết quả|ket qua|rút gọn|rut gon)\s*:?\s*/i, "").replace(/(=\s*\??|bằng (bao nhiêu|mấy)\??|bang (bao nhieu|may)\??|\?)\s*$/i, "");
+  // Strip common Vietnamese question wrappers so `"tính 3/4 + 5/6 giúp em"` solves cleanly offline
+  let expr = q
+    .replace(/^(?:hãy\s+|hay\s+|em\s+|mình\s+|bạn\s+|cho\s+|xin\s+|hỏi\s+|hoi\s+)*(?:tính|tinh|giải|giai|rút gọn|rut gon|kết quả|ket qua|biểu thức|bieu thuc|giá trị|gia tri)(?:\s+(?:giúp|giup|hộ|ho|cho)?\s*(?:em|mình|minh|tôi|toi|bạn|ban)?)*(?:\s+(?:của|cua|phép tính|phep tinh|bài|bai))?\s*:?\s*/i, "")
+    .replace(/(?:\s*(?:giúp|giup|hộ|ho|nhé|nhe|nha|với|voi)?\s*(?:em|mình|minh|tôi|toi|bạn|ban)?)*(?:\s*(?:=|bằng|bang|ra|được|duoc)\s*(?:bao nhiêu|bao nhieu|mấy|may|\?)+|\s*\?+\s*|\s+(?:giúp|giup|hộ|ho)\s*(?:em|mình|minh)?\s*)+$/i, "")
+    .trim();
+
+  // If polite prose remains around a mathematical expression, extract the math core
+  if (/[^\d+\-*\/÷^().×:\s]/.test(expr)) {
+    const embeddedMath = expr.match(/[-−+]?\s*(?:\(?\s*-?\d+(?:[.,]\d+)?(?:\s*\/\s*-?\d+)?\s*\)?\s*(?:[+\-*\/÷^×:]\s*\(?\s*-?\d+(?:[.,]\d+)?(?:\s*\/\s*-?\d+)?\s*\)?\s*)+)/);
+    if (embeddedMath && embeddedMath[0].trim()) {
+      expr = embeddedMath[0].trim();
+    }
+  }
+
   const fracSol = evalFractionArithmetic(expr);
   if (fracSol) {
     return { answer: fracSol.answer, source: "Bộ tính phân số chính xác trong máy", found: true };

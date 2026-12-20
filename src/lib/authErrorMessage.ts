@@ -14,14 +14,14 @@ export function authErrorMessage(code: string): string {
       return "Trình duyệt đã chặn cửa sổ đăng nhập. Bấm biểu tượng chặn cửa sổ ở cuối thanh địa chỉ, chọn \"Luôn cho phép\", rồi bấm đăng nhập lại.";
     }
     case "smartstudy/in-app-browser":
-      return "Bạn đang mở SmartStudy trong Zalo/Facebook. Google không cho đăng nhập ở đây: bấm ⋮ hoặc ··· rồi chọn \"Mở bằng trình duyệt\" (Chrome/Safari) và đăng nhập lại.";
+      return "Bạn đang mở Smile trong Messenger, Zalo, Facebook hoặc ứng dụng Google. Google không cho đăng nhập trong trình duyệt nhúng: bấm ⋮ hoặc ··· rồi chọn \"Mở bằng trình duyệt\" (Chrome/Safari) để đăng nhập, hoặc tiếp tục học ở chế độ Khách.";
     case "auth/popup-closed-by-user":
     case "auth/cancelled-popup-request":
       return "Bạn đã đóng cửa sổ Google trước khi xong. Bấm đăng nhập để thử lại.";
     case "auth/network-request-failed":
       return "Mất kết nối mạng. Kiểm tra Wi‑Fi hoặc 4G rồi thử lại.";
     case "auth/operation-not-supported-in-this-environment":
-      return "Trình duyệt này không mở được cửa sổ đăng nhập. Hãy mở SmartStudy bằng Chrome, Edge hoặc Safari rồi đăng nhập lại.";
+      return "Trình duyệt này không mở được cửa sổ đăng nhập. Hãy mở Smile bằng Chrome, Edge hoặc Safari rồi đăng nhập lại.";
     case "auth/unauthorized-domain":
       return "Phiên bản app này chưa được cấp phép đăng nhập Google. Bạn vẫn học được ở chế độ Khách.";
     case "auth/user-disabled":

@@ -75,6 +75,8 @@ const ENGLISH_TYPOS_MAP: Record<string, string> = {
   studen: 'student',
   studens: 'students',
   shcool: 'school',
+  shool: 'school',
+  scool: 'school',
 };
 
 const SILENT_H_WORDS = new Set(['hour', 'hours', 'honest', 'honestly', 'honor', 'honour', 'heir']);
@@ -226,6 +228,93 @@ function sentenceLocation(sentencesById: Map<number, SentenceSegment>, sentenceI
   const s = sentencesById.get(sentenceIndex);
   if (!s) return `Câu ${sentenceIndex}`;
   return `Đoạn ${s.paragraphIndex}, Câu ${s.sentenceInParagraph}`;
+}
+
+const VI_BIGRAM_TYPOS: Array<{
+  first: string;
+  second: string;
+  fix: string;
+  reason: string;
+}> = [
+  {
+    first: 'môn',
+    second: 'nay',
+    fix: 'môn này',
+    reason: 'Trong ngữ cảnh chỉ môn học hiện tại, cần dùng “môn này” (thêm dấu huyền ở “này”) thay vì “môn nay”.',
+  },
+  {
+    first: 'bài',
+    second: 'nay',
+    fix: 'bài này',
+    reason: 'Trong ngữ cảnh chỉ bài học hiện tại, cần viết “bài này” thay vì “bài nay”.',
+  },
+  {
+    first: 'câu',
+    second: 'nay',
+    fix: 'câu này',
+    reason: 'Cần viết “câu này” thay vì “câu nay”.',
+  },
+  {
+    first: 'đoạn',
+    second: 'nay',
+    fix: 'đoạn này',
+    reason: 'Cần viết “đoạn này” thay vì “đoạn nay”.',
+  },
+  {
+    first: 'hôm',
+    second: 'này',
+    fix: 'hôm nay',
+    reason: 'Từ đúng chỉ ngày hiện tại là “hôm nay” (không có dấu huyền).',
+  },
+  {
+    first: 'tuy',
+    second: 'nhien',
+    fix: 'tuy nhiên',
+    reason: 'Thiếu dấu thanh/mũ tiếng Việt ở “tuy nhiên”.',
+  },
+];
+
+function detectVietnameseCommonIssues(
+  text: string,
+  words: WordToken[],
+  sentencesById: Map<number, SentenceSegment>,
+  sentenceLanguages?: Map<number, DetectedLanguage>,
+  defaultLang: DetectedLanguage = 'vi'
+): AnalysisIssue[] {
+  const issues: AnalysisIssue[] = [];
+  for (let i = 0; i < words.length - 1; i += 1) {
+    const first = words[i];
+    const second = words[i + 1];
+    if (first.sentenceIndex !== second.sentenceIndex) continue;
+    const sentLang = sentenceLanguages?.get(first.sentenceIndex) ?? defaultLang;
+    if (sentLang !== 'vi') continue;
+
+    const hit = VI_BIGRAM_TYPOS.find(
+      (rule) => first.normalized === rule.first && second.normalized === rule.second
+    );
+    if (!hit) continue;
+
+    const range: TextRange = { start: first.start, end: second.end };
+    const rawSlice = text.slice(range.start, range.end);
+    const fix = matchCase(rawSlice, hit.fix);
+    const s = sentencesById.get(first.sentenceIndex);
+    issues.push({
+      id: `vi-typo-${first.start}`,
+      category: 'grammar',
+      severity: 'error',
+      title: `Lỗi chính tả tiếng Việt: “${rawSlice}” → “${fix}”`,
+      reason: hit.reason,
+      suggestion: `Sửa “${rawSlice}” thành “${fix}”.`,
+      fixSteps: [`Thay cụm từ “${rawSlice}” bằng “${fix}”.`],
+      wrongText: rawSlice,
+      suggestedFix: fix,
+      locationLabel: sentenceLocation(sentencesById, first.sentenceIndex),
+      excerpt: s ? makeExcerpt(s.text) : rawSlice,
+      range,
+      allRanges: [range],
+    });
+  }
+  return issues;
 }
 
 function detectAdjacentDuplicates(
@@ -979,6 +1068,9 @@ export function detectIssues(
   const englishWords = words.filter((w) => langOf(w.sentenceIndex) === 'en');
   const englishGrammarIssues =
     englishWords.length > 0 ? detectEnglishGrammarIssues(englishWords, sentencesById) : [];
+  const vietnameseCommonIssues = hasViSent
+    ? detectVietnameseCommonIssues(text, words, sentencesById, sentLangs, language)
+    : [];
   const spacingIssues = detectPunctuationSpacingIssues(text, sentences);
   const adjacentIssues = detectAdjacentDuplicates(words, language, sentencesById, sentLangs);
   const sentenceIssues = detectSentenceIssues(text, sentences, options.maxSentenceWords);
@@ -1006,6 +1098,7 @@ export function detectIssues(
 
   return [
     ...englishGrammarIssues,
+    ...vietnameseCommonIssues,
     ...sentenceErrors,
     ...transitionIssues,
     ...spacingIssues,

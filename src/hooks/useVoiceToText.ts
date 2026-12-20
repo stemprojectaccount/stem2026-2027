@@ -1,4 +1,5 @@
 import { useState, useRef, useCallback, useEffect } from "react";
+import { stopAllAudio, unlockAudioOnUserGesture } from "../lib/voice/audioCoordinator";
 
 interface UseVoiceToTextOptions {
   lang?: string;
@@ -66,6 +67,8 @@ export function useVoiceToText({
   }, [clearWatchdog]);
 
   const startListening = useCallback(() => {
+    unlockAudioOnUserGesture();
+    stopAllAudio();
     setError(null);
 
     if (!isSupported) {

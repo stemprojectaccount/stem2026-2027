@@ -190,7 +190,7 @@ export async function buildDocxFromBlocks(
 
   const doc = new Document({
     title: title || 'Tài liệu Word',
-    creator: 'SmartStudy',
+    creator: 'Smile',
     sections: [
       {
         properties: {
@@ -337,7 +337,7 @@ export async function buildDocxFromImageTranslation(
 
   const doc = new Document({
     title: `Bản dịch — ${result.sourceLabel}`,
-    creator: 'SmartStudy',
+    creator: 'Smile',
     sections: [
       {
         properties: {

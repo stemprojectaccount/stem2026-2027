@@ -19,6 +19,16 @@ import { loudAudio } from "../lib/loudAudio";
 import { speakVi } from "../features/tools/conversation/speakVi";
 import { speak as speakEnglish } from "../features/dictionary/pronunciation";
 import { hasEnglishSegment, speakBilingual, stopBilingualSpeech } from "../lib/voice/bilingualTts";
+import {
+  claimAudioChannel,
+  releaseAudioChannel,
+  unlockAudioOnUserGesture,
+} from "../lib/voice/audioCoordinator";
+import {
+  MIN_LESSON_READ_SECONDS,
+  isLessonReadReady,
+  isStudyVerified,
+} from "../lib/knowledgeRewards";
 
 // Natural AI voices read by the server (/api/podcast-tts); the device voices stay in the list for offline use
 const AI_VOICES = [
@@ -38,6 +48,8 @@ interface LessonReaderProps {
   onToggleComplete: (lessonId: string) => void;
   onStartQuizFromLesson: (lesson: Lesson) => void;
   onMediaFound?: (lessonId: string, media: Pick<Lesson, "images" | "videos">) => void;
+  verifiedStudyIds?: string[];
+  onStudyVerified?: (lessonId: string) => void;
 }
 
 type FontSize = "small" | "normal" | "large" | "xlarge" | "huge";
@@ -126,6 +138,8 @@ export default function LessonReader({
   onToggleComplete,
   onStartQuizFromLesson,
   onMediaFound,
+  verifiedStudyIds = [],
+  onStudyVerified,
 }: LessonReaderProps) {
   const media = useLessonMedia(lesson, onMediaFound);
   // textbook lessons show the pictures right after the explanation, before the worked examples
@@ -134,11 +148,15 @@ export default function LessonReader({
   const [isPrinting, setIsPrinting] = useState(false);
   const [saveStatus, setSaveStatus] = useState<"idle" | "saving" | "saved">("idle");
   const [scrollProgress, setScrollProgress] = useState(0);
+  const [maxScrollRatio, setMaxScrollRatio] = useState(0);
+  const [hasShortContent, setHasShortContent] = useState(false);
+  const [readSeconds, setReadSeconds] = useState(0);
   const [restoredScrollInfo, setRestoredScrollInfo] = useState<{ scrollTop: number; percent: number } | null>(null);
 
   const readerShellRef = useRef<HTMLDivElement>(null);
   const isRestoringScrollRef = useRef<boolean>(false);
   const latestScrollMetricsRef = useRef<{ scrollTop: number; ratio: number }>({ scrollTop: 0, ratio: 0 });
+  const verifiedNotifiedForLessonRef = useRef<string | null>(null);
 
   // PDF Export & Printing states
   const [showExportModal, setShowExportModal] = useState(false);
@@ -313,9 +331,12 @@ export default function LessonReader({
     }
   };
 
+  const audioGenRef = useRef(0);
+
   const stopSpeechPlayback = () => {
     clearWordTimer();
     stopAiAudio();
+    releaseAudioChannel("lesson-reader", audioGenRef.current);
     stopBilingualSpeech();
     try {
       if (typeof window !== "undefined" && "speechSynthesis" in window) {
@@ -430,6 +451,18 @@ export default function LessonReader({
     clearWordTimer();
     stopAiAudio();
     stopBilingualSpeech();
+    unlockAudioOnUserGesture();
+    audioGenRef.current = claimAudioChannel("lesson-reader", () => {
+      clearWordTimer();
+      stopAiAudio();
+      stopBilingualSpeech();
+      try {
+        window.speechSynthesis?.cancel();
+      } catch {}
+      activeUtteranceRef.current = null;
+      speechStatusRef.current = "idle";
+      setSpeechStatus("idle");
+    });
 
     try {
       window.speechSynthesis.cancel();
@@ -1580,15 +1613,26 @@ export default function LessonReader({
 
   // Track reading scroll progress and remember scroll position for the active lesson
   useEffect(() => {
+    setReadSeconds(0);
+    setMaxScrollRatio(0);
+    setHasShortContent(false);
+    verifiedNotifiedForLessonRef.current = null;
+
     const scrollContainer = getScrollableContainer();
+    const initialMetrics = getScrollMetrics();
+    if (initialMetrics.maxScroll <= 24) {
+      setHasShortContent(true);
+    }
 
     const handleScroll = () => {
       const { scrollTop, maxScroll, ratio } = getScrollMetrics();
       if (maxScroll > 0) {
         const pct = Math.min(100, Math.max(0, Math.round(ratio * 100)));
         setScrollProgress(pct);
+        setMaxScrollRatio((prev) => Math.max(prev, ratio));
       } else {
         setScrollProgress(0);
+        setHasShortContent(true);
       }
 
       if (isRestoringScrollRef.current) return;
@@ -1602,10 +1646,20 @@ export default function LessonReader({
       });
     };
 
+    const readTimer = window.setInterval(() => {
+      if (typeof document !== "undefined" && document.hidden) return;
+      const metrics = getScrollMetrics();
+      if (metrics.maxScroll <= 24) {
+        setHasShortContent(true);
+      }
+      setReadSeconds((prev) => (prev >= MIN_LESSON_READ_SECONDS ? prev : prev + 1));
+    }, 1000);
+
     window.addEventListener("scroll", handleScroll, { passive: true });
     scrollContainer?.addEventListener("scroll", handleScroll, { passive: true });
 
     return () => {
+      window.clearInterval(readTimer);
       window.removeEventListener("scroll", handleScroll);
       scrollContainer?.removeEventListener("scroll", handleScroll);
       if (!isRestoringScrollRef.current && latestScrollMetricsRef.current.scrollTop > 0) {
@@ -1618,6 +1672,25 @@ export default function LessonReader({
       }
     };
   }, [lesson.id]);
+
+  const isStudyReady = Boolean(
+    lesson.completed ||
+      isStudyVerified(verifiedStudyIds, [lesson.id]) ||
+      isLessonReadReady({
+        elapsedSeconds: readSeconds,
+        scrollRatio: maxScrollRatio,
+        hasShortContent,
+      })
+  );
+
+  useEffect(() => {
+    if (isStudyReady && verifiedNotifiedForLessonRef.current !== lesson.id) {
+      verifiedNotifiedForLessonRef.current = lesson.id;
+      if (!isStudyVerified(verifiedStudyIds, [lesson.id])) {
+        onStudyVerified?.(lesson.id);
+      }
+    }
+  }, [isStudyReady, lesson.id, verifiedStudyIds, onStudyVerified]);
 
   // Estimated reading time
   const readingTimeMinutes = useMemo(() => {
@@ -1712,9 +1785,9 @@ export default function LessonReader({
       }
 
       const safeTitle = lesson.title.replace(/[\s/\\?%*:|"<>]/g, "_").substring(0, 35);
-      pdf.save(`GiaoAn_${safeTitle}_SmartStudy.pdf`);
+      pdf.save(`GiaoAn_${safeTitle}_Smile.pdf`);
       
-      setExportSuccessMessage(`Đã xuất và tải về "GiaoAn_${safeTitle}_SmartStudy.pdf" thành công!`);
+      setExportSuccessMessage(`Đã xuất và tải về "GiaoAn_${safeTitle}_Smile.pdf" thành công!`);
       setTimeout(() => {
         setExportSuccessMessage(null);
       }, 4000);
@@ -2742,23 +2815,42 @@ export default function LessonReader({
           )}
 
           {/* End of lesson: mark it done or take its quiz */}
-          <div className="not-prose mt-10 flex flex-wrap gap-3 border-t border-slate-200 pt-6">
-            <button
-              type="button"
-              onClick={() => onToggleComplete(lesson.id)}
-              className={`min-h-11 flex-1 rounded-xl px-5 text-base font-bold sm:flex-none ${
-                lesson.completed ? "border border-emerald-300 bg-emerald-100 text-emerald-900" : "bg-[#0f766e] text-white hover:bg-[#134e4a]"
-              }`}
-            >
-              {lesson.completed ? "✓ Đã học xong" : "Đánh dấu đã học"}
-            </button>
-            <button
-              type="button"
-              onClick={() => onStartQuizFromLesson(lesson)}
-              className="min-h-11 flex-1 rounded-xl border border-slate-300 bg-white px-5 text-base font-bold text-[#134e4a] hover:bg-[#f0fdfa] sm:flex-none"
-            >
-              Làm kiểm tra
-            </button>
+          <div className="not-prose mt-10 space-y-2.5 border-t border-slate-200 pt-6">
+            <div className="flex flex-wrap gap-3">
+              <button
+                type="button"
+                disabled={!lesson.completed && !isStudyReady}
+                aria-disabled={!lesson.completed && !isStudyReady}
+                onClick={() => onToggleComplete(lesson.id)}
+                className={`min-h-11 flex-1 rounded-xl px-5 text-base font-bold sm:flex-none ${
+                  lesson.completed
+                    ? "border border-emerald-300 bg-emerald-100 text-emerald-900 cursor-pointer"
+                    : isStudyReady
+                      ? "bg-[#0f766e] text-white hover:bg-[#134e4a] cursor-pointer"
+                      : "bg-slate-200 text-slate-500 cursor-not-allowed"
+                }`}
+              >
+                {lesson.completed
+                  ? "✓ Đã học xong"
+                  : isStudyReady
+                    ? "Đánh dấu đã học"
+                    : "🔒 Học xong bài để đánh dấu"}
+              </button>
+              <button
+                type="button"
+                onClick={() => onStartQuizFromLesson(lesson)}
+                className="min-h-11 flex-1 rounded-xl border border-slate-300 bg-white px-5 text-base font-bold text-[#134e4a] hover:bg-[#f0fdfa] sm:flex-none cursor-pointer"
+              >
+                Làm kiểm tra
+              </button>
+            </div>
+            {!lesson.completed && !isStudyReady && (
+              <p role="status" className="text-xs font-medium text-slate-600">
+                {readSeconds < MIN_LESSON_READ_SECONDS
+                  ? `Đọc hết bài (còn ${MIN_LESSON_READ_SECONDS - readSeconds} giây) hoặc hoàn thành bài kiểm tra để mở khóa đánh dấu đã học xong.`
+                  : "Kéo đọc đến cuối bài (tối thiểu 85% nội dung) hoặc hoàn thành bài kiểm tra để mở khóa đánh dấu đã học xong."}
+              </p>
+            )}
           </div>
         </div>
 
@@ -2846,7 +2938,7 @@ export default function LessonReader({
                   className="rounded text-sky-600 focus:ring-sky-500 w-4 h-4 cursor-pointer"
                 />
                 <span className="font-semibold text-slate-700">
-                  Đính kèm Tiêu đề SmartStudy và Quốc hiệu chuẩn A4
+                  Đính kèm Tiêu đề Smile và Quốc hiệu chuẩn A4
                 </span>
               </label>
 
@@ -2950,7 +3042,7 @@ export default function LessonReader({
             <div className="border-b-2 border-slate-900 pb-4 mb-6">
               <div className="flex justify-between items-start text-[11px] font-bold text-slate-600 uppercase tracking-wider mb-2">
                 <div>
-                  <p className="font-extrabold text-sky-900">SMARTSTUDY THCS</p>
+                  <p className="font-extrabold text-sky-900">SMILE THCS</p>
                   <p className="text-[9px] text-slate-500">Giáo án và ôn tập theo chuẩn kiến thức</p>
                 </div>
                 <div className="text-right">
@@ -3048,7 +3140,7 @@ export default function LessonReader({
                 <h4 className="text-xs font-black text-slate-900 uppercase tracking-wider">
                   Sổ tay ghi chép của học sinh:
                 </h4>
-                <span className="text-[10px] text-slate-500 italic">SmartStudy THCS</span>
+                <span className="text-[10px] text-slate-500 italic">Smile THCS</span>
               </div>
               {notes ? (
                 <div className="bg-amber-50/60 border border-amber-200 rounded-xl p-3 text-xs text-slate-800 leading-relaxed whitespace-pre-wrap">
@@ -3066,7 +3158,7 @@ export default function LessonReader({
 
           {/* Document Footer */}
           <div className="mt-10 pt-4 border-t border-slate-200 flex justify-between items-center text-[10px] text-slate-500 avoid-break-inside">
-            <p>SmartStudy • Tài liệu học tập và ôn luyện Offline • Chúc bạn đạt kết quả xuất sắc!</p>
+            <p>Smile • Tài liệu học tập và ôn luyện Offline • Chúc bạn đạt kết quả xuất sắc!</p>
             <p>Mã bài học: #{lesson.id.substring(0, 8)}</p>
           </div>
         </div>

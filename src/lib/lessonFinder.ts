@@ -75,7 +75,7 @@ export function offlineLessonContent(request: string): string | null {
   const title = request.trim().replace(/^\s*(bài|bai)\s*(học)?\s*:?\s*/i, "");
   return `# ${title}
 
-> Bài được soạn từ kho kiến thức SmartStudy trên máy (dùng được cả khi không có mạng). Khi có mạng, bạn có thể tạo lại để AI soạn bài đầy đủ hơn.
+> Bài được soạn từ kho kiến thức Smile trên máy (dùng được cả khi không có mạng). Khi có mạng, bạn có thể tạo lại để AI soạn bài đầy đủ hơn.
 
 ## 1. Mục tiêu
 - Nhớ và hiểu kiến thức trọng tâm của chủ đề "${title}".

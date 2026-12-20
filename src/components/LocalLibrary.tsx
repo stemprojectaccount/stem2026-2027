@@ -153,7 +153,7 @@ export function LocalLibraryCard() {
             <RotateCcw className="w-4 h-4" /> Khôi phục từ bản sao lưu…
           </button>
         ) : backups.length === 0 ? (
-          <p className="text-sm text-slate-600">Chưa có bản sao lưu nào. SmartStudy tự sao lưu mỗi ngày một lần.</p>
+          <p className="text-sm text-slate-600">Chưa có bản sao lưu nào. Smile tự sao lưu mỗi ngày một lần.</p>
         ) : (
           <div className="rounded-xl bg-white border border-amber-200 p-3 space-y-2">
             <label htmlFor="local-backup-pick" className="text-sm font-semibold text-slate-900">Chọn bản sao lưu để khôi phục</label>

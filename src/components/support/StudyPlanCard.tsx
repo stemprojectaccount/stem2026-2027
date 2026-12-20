@@ -14,7 +14,7 @@ const STATUS: { value: StudyPlanGoal["status"]; label: string }[] = [
 const MAX_GOALS = 5;
 const EXAMPLES = ["Đọc to trôi chảy 60 tiếng/phút", "Hiểu và dùng đúng 50 thuật ngữ KHTN lớp 6", "Tự hoàn thành bài tập về nhà 4/5 buổi mỗi tuần"];
 
-/** Classroom adjustments that match what the child turned on in SmartStudy. */
+/** Classroom adjustments that match what the child turned on in Smile. */
 export function adjustmentsFor(p: SupportProfile): string[] {
   const out: string[] = [];
   if (p.timeMode === "double") out.push("Cho con thêm thời gian làm bài kiểm tra (gấp rưỡi đến gấp đôi).");
@@ -25,7 +25,7 @@ export function adjustmentsFor(p: SupportProfile): string[] {
   if (p.visualFeedback || p.vibration)
     out.push("Cho con dùng điện thoại hoặc máy tính bảng để xem phụ đề lời giảng (ứng dụng Tạo phụ đề trực tiếp); thầy cô ghi lên bảng ý chính và bài tập về nhà.");
   if (p.reduceMotion) out.push("Chỗ ngồi ít bị phân tâm (gần bàn giáo viên, xa cửa ra vào); báo trước khi chuyển hoạt động.");
-  out.push("Cho con dùng SmartStudy để nghe đọc bài và xem bản Dễ hiểu khi tự học.");
+  out.push("Cho con dùng Smile để nghe đọc bài và xem bản Dễ hiểu khi tự học.");
   return out;
 }
 
@@ -41,7 +41,7 @@ function planText(name: string, plan: StudyPlan, adj: string[], weekMinutes: num
     "Mục tiêu gia đình mong muốn trong học kỳ:",
     ...plan.goals.filter((g) => g.text.trim()).map((g, i) => `${i + 1}. ${g.text.trim()} – ${st(g.status)}`),
     "",
-    `Thời gian học trên SmartStudy 7 ngày qua: ${weekMinutes} phút.`,
+    `Thời gian học trên Smile 7 ngày qua: ${weekMinutes} phút.`,
     "",
     "Đề nghị nhà trường hỗ trợ:",
     ...adj.map((a) => `- ${a}`),

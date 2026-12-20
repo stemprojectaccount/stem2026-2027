@@ -10,15 +10,20 @@ import {
   speakBilingual,
   stopBilingualSpeech,
 } from "../../lib/voice/bilingualTts";
+import { claimAudioChannel, releaseAudioChannel } from "../../lib/voice/audioCoordinator";
 
 export type Accent = "us" | "uk";
 
 let current: HTMLAudioElement | null = null;
 let playToken = 0;
+let dictChannelGen = 0;
+const activeDictUtterances = new Set<SpeechSynthesisUtterance>();
 
 export function stopAll() {
   playToken += 1;
+  releaseAudioChannel("dictionary-tts", dictChannelGen);
   stopBilingualSpeech();
+  activeDictUtterances.clear();
   if (current) {
     current.onended = null;
     current.onerror = null;
@@ -93,7 +98,8 @@ function pickVoice(voices: SpeechSynthesisVoice[], lang: string): SpeechSynthesi
 
 async function webSpeak(text: string, lang: string, slow: boolean, token: number): Promise<boolean> {
   if (typeof window === "undefined" || !("speechSynthesis" in window)) return false;
-  const voices = await waitForVoices();
+  const syncVoices = window.speechSynthesis.getVoices();
+  const voices = syncVoices.length > 0 ? syncVoices : await waitForVoices();
   if (token !== playToken) return false;
   const voice = pickVoice(voices, lang);
   if (!voice && voices.length > 0 && lang.startsWith("vi")) return false;
@@ -104,9 +110,11 @@ async function webSpeak(text: string, lang: string, slow: boolean, token: number
       if (settled) return;
       settled = true;
       window.clearTimeout(guard);
+      activeDictUtterances.delete(u);
       resolve(ok);
     };
     const u = new SpeechSynthesisUtterance(text);
+    activeDictUtterances.add(u);
     if (voice) {
       u.voice = voice;
       u.lang = voice.lang;
@@ -134,30 +142,36 @@ export async function speak(text: string, opts: { accent?: Accent; slow?: boolea
   const hasVi = /[ÀÁÂÃÈÉÊÌÍÒÓÔÕÙÚÝàáâãèéêìíòóôõùúýĂăĐđĨĩŨũƠơƯưẠ-ỹ]/.test(clean);
   const slow = !!opts.slow;
   stopAll();
+  const channelGen = claimAudioChannel("dictionary-tts", stopAll);
+  dictChannelGen = channelGen;
   const token = playToken;
 
-  // Mixed English–Vietnamese sentence or vocabulary row: split into EN/VI segments
-  if (hasVi && hasEnglishSegment(clean, "vi")) {
-    await speakBilingual(clean, { rate: slow ? 0.78 : 1, defaultLang: "vi" });
-    return;
-  }
+  try {
+    // Mixed English–Vietnamese sentence or vocabulary row: split into EN/VI segments
+    if (hasVi && hasEnglishSegment(clean, "vi")) {
+      await speakBilingual(clean, { rate: slow ? 0.78 : 1, defaultLang: "vi" });
+      return;
+    }
 
-  const lang = hasVi ? "vi" : accent === "uk" ? "en-GB" : "en-US";
-  if (navigator.onLine !== false) {
-    const url = apiUrl(`/api/dict/tts?text=${encodeURIComponent(clean.slice(0, 400))}&lang=${lang}&slow=${slow ? 1 : 0}`);
-    if (await playUrl(url, 1, 8000, token)) return;
+    const lang = hasVi ? "vi" : accent === "uk" ? "en-GB" : "en-US";
+    if (navigator.onLine !== false) {
+      const url = apiUrl(`/api/dict/tts?text=${encodeURIComponent(clean.slice(0, 400))}&lang=${lang}&slow=${slow ? 1 : 0}`);
+      if (await playUrl(url, 1, 8000, token)) return;
+      if (token !== playToken) return;
+      current = null;
+    }
+    if (opts.audio && (await playUrl(opts.audio, slow ? 0.7 : 1, 0, token))) return;
     if (token !== playToken) return;
     current = null;
-  }
-  if (opts.audio && (await playUrl(opts.audio, slow ? 0.7 : 1, 0, token))) return;
-  if (token !== playToken) return;
-  current = null;
 
-  const fallbackLang = lang === "vi" ? "vi-VN" : lang;
-  if (Capacitor.isNativePlatform() && Capacitor.getPlatform() === "android") {
-    await nativeSpeak(clean, fallbackLang, slow);
-  } else {
-    await webSpeak(clean, fallbackLang, slow, token);
+    const fallbackLang = lang === "vi" ? "vi-VN" : lang;
+    if (Capacitor.isNativePlatform() && Capacitor.getPlatform() === "android") {
+      await nativeSpeak(clean, fallbackLang, slow);
+    } else {
+      await webSpeak(clean, fallbackLang, slow, token);
+    }
+  } finally {
+    releaseAudioChannel("dictionary-tts", channelGen);
   }
 }
 

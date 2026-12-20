@@ -75,7 +75,29 @@ function parseJson(text: string) {
 }
 
 export function registerToolRoutes(app: Express, ai: AiClient, dataDir: string) {
-  const upload = multer({ storage: multer.memoryStorage(), limits: { fileSize: MAX_FILE_SIZE, files: 1 } });
+  const ALLOWED_TOOL_EXTS = new Set([".pdf", ".docx", ".txt", ".md", ".jpg", ".jpeg", ".png", ".webp"]);
+  const ALLOWED_TOOL_MIMES = new Set([
+    "application/pdf",
+    "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "text/plain",
+    "text/markdown",
+    "image/jpeg",
+    "image/png",
+    "image/webp",
+  ]);
+  const upload = multer({
+    storage: multer.memoryStorage(),
+    limits: { fileSize: MAX_FILE_SIZE, files: 1 },
+    fileFilter: (_req, file, cb) => {
+      const ext = path.extname(file.originalname || "").toLowerCase();
+      const mime = String(file.mimetype || "").toLowerCase();
+      if (!ALLOWED_TOOL_EXTS.has(ext) || (mime && !ALLOWED_TOOL_MIMES.has(mime))) {
+        cb(new Error("Định dạng tệp không được hỗ trợ. Chỉ chấp nhận PDF, DOCX, TXT, MD, JPG, PNG hoặc WEBP."));
+        return;
+      }
+      cb(null, true);
+    },
+  });
   const shares = new ShareStore({ persistPath: path.join(dataDir, "tool-data", "shares.json") });
 
   // ---------- Dọn văn bản: dịch ----------

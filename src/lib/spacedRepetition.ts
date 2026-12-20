@@ -1,4 +1,5 @@
 import { Flashcard } from "../types";
+import { getLocalDateKey } from "./progressSafe";
 
 export type RecallRating = "again" | "hard" | "good" | "easy";
 
@@ -120,12 +121,15 @@ export function scheduleFSRSReview(
  */
 export function getDueFlashcards(cards: Flashcard[]): Flashcard[] {
   if (!cards || cards.length === 0) return [];
-  const todayStr = new Date().toISOString().split("T")[0];
+  const todayStr = getLocalDateKey();
   return cards.filter((card) => {
     if (!card.nextReviewDate || card.repetitions === 0 || card.status === "new") {
       return true;
     }
-    const cardDateStr = card.nextReviewDate.split("T")[0];
+    const parsed = new Date(card.nextReviewDate);
+    const cardDateStr = Number.isNaN(parsed.getTime())
+      ? card.nextReviewDate.split("T")[0]
+      : getLocalDateKey(parsed);
     return cardDateStr <= todayStr;
   });
 }

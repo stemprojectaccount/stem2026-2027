@@ -1,6 +1,6 @@
 // Thư viện lớp 6–9, Học kì 2: one lesson for each of the 28 subject × grade courses (2026-12-10).
 // Topics follow the Học kì 2 table of contents in ke-hoach/smartstudy-du-lieu-chung-thcs-6-9.json (gathered by
-// ChatGPT: Kết nối tri thức / Global Success). Content is written for SmartStudy, no copied textbook passages.
+// ChatGPT: Kết nối tri thức / Global Success). Content is written for Smile, no copied textbook passages.
 // CẦN GIÁO VIÊN KIỂM TRA trước khi dùng chính thức; Lịch sử và Địa lí có SGK chỉnh sửa 2026, cần đối chiếu.
 // Titles avoid keywords of other subjects because the library files lessons by keyword (detectLessonSubject).
 import { Lesson } from "../types";

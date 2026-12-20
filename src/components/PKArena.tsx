@@ -8,6 +8,15 @@ import ConfettiCelebration from "./ConfettiCelebration";
 import { motion } from "motion/react";
 import { WisdomCoinIcon } from "./CustomMascots";
 import Whale3D from "./mascot3d/Whale3D";
+import {
+  buildMatchQuestions,
+  computeDisabledOptions,
+  evaluatePkRound,
+  isActiveMatchSession,
+  SUPER_HARD_PK_POOL,
+  type PkQuestion,
+  type PkRoundModifiers,
+} from "../lib/pkArenaEngine";
 
 interface PKArenaProps {
   progress: UserProgress;
@@ -295,7 +304,7 @@ export default function PKArena({ progress, selectedAvatarIdx, updateProgress, t
 
   // Live match state
   const [currentRound, setCurrentRound] = useState<number>(1);
-  const [roundQuestions, setRoundQuestions] = useState<typeof PK_QUESTION_POOL>([]);
+  const [roundQuestions, setRoundQuestions] = useState<PkQuestion[]>([]);
   const [userScore, setUserScore] = useState<number>(0);
   const [userChoice, setUserChoice] = useState<number | null>(null);
   const [roundTimeLeft, setRoundTimeLeft] = useState<number>(10);
@@ -333,10 +342,21 @@ export default function PKArena({ progress, selectedAvatarIdx, updateProgress, t
   const [isOpponentSabotaged, setIsOpponentSabotaged] = useState<boolean>(false);
   const [scoreMultiplier, setScoreMultiplier] = useState<number>(1);
   const [isShieldActive, setIsShieldActive] = useState<boolean>(false);
+  const [isGoldenShieldActive, setIsGoldenShieldActive] = useState<boolean>(false);
   const [isStealActive, setIsStealActive] = useState<boolean>(false);
   const [isTimeWarpActive, setIsTimeWarpActive] = useState<boolean>(false);
   const [isDoubleStrikeActive, setIsDoubleStrikeActive] = useState<boolean>(false);
   const [isDoubleTimeActive, setIsDoubleTimeActive] = useState<boolean>(false);
+  const [isEchoVoiceActive, setIsEchoVoiceActive] = useState<boolean>(false);
+  const [isMagnetCoinActive, setIsMagnetCoinActive] = useState<boolean>(false);
+  const [isPhoenixRebirthActive, setIsPhoenixRebirthActive] = useState<boolean>(false);
+  const [isMindControlActive, setIsMindControlActive] = useState<boolean>(false);
+  const [isAstralProjectionActive, setIsAstralProjectionActive] = useState<boolean>(false);
+  const [isAbyssalCurseActive, setIsAbyssalCurseActive] = useState<boolean>(false);
+  const [shadowStepRoundsLeft, setShadowStepRoundsLeft] = useState<number>(0);
+  const [venomRoundsLeft, setVenomRoundsLeft] = useState<number>(0);
+  const [godsJudgmentRoundsLeft, setGodsJudgmentRoundsLeft] = useState<number>(0);
+  const [previousRoundUserCorrect, setPreviousRoundUserCorrect] = useState<boolean>(false);
   const [userAnsweringTime, setUserAnsweringTime] = useState<number | null>(null);
   const [isShieldDrainActive, setIsShieldDrainActive] = useState<boolean>(false);
   const [isMindSwapActive, setIsMindSwapActive] = useState<boolean>(false);
@@ -347,9 +367,80 @@ export default function PKArena({ progress, selectedAvatarIdx, updateProgress, t
   const [activeCardNotification, setActiveCardNotification] = useState<string | null>(null);
   const [cardCooldowns, setCardCooldowns] = useState<Record<string, number>>({});
 
-  // Refs for audio context and interval timers
-  const timerRef = useRef<NodeJS.Timeout | null>(null);
-  const matchmakingRef = useRef<NodeJS.Timeout | null>(null);
+  // Refs for session safety, timers, abort control, and closure-free round evaluation
+  const timerRef = useRef<ReturnType<typeof setInterval> | null>(null);
+  const matchmakingRef = useRef<ReturnType<typeof setInterval> | null>(null);
+  const blindTimerRef = useRef<ReturnType<typeof setInterval> | null>(null);
+  const botDelayTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const fetchAbortRef = useRef<AbortController | null>(null);
+  const matchSessionRef = useRef<number>(0);
+  const roundRevealedRef = useRef<boolean>(false);
+  const matchFinalizedRef = useRef<boolean>(false);
+  const userChoiceRef = useRef<number | null>(null);
+  const userScoreRef = useRef<number>(0);
+  const roundDurationRef = useRef<number>(10);
+  const userAnswerElapsedRef = useRef<number | null>(null);
+  const prevRoundScoresRef = useRef<{ user: number; opp: number }>({ user: 0, opp: 0 });
+  const opponentRef = useRef<typeof opponent>(null);
+  opponentRef.current = opponent;
+  const roundQuestionsRef = useRef<PkQuestion[]>(roundQuestions);
+  roundQuestionsRef.current = roundQuestions;
+  const modifiersRef = useRef<PkRoundModifiers & { isTimeWarpActive: boolean; isOpponentSabotaged: boolean; isOpponentBlinded: boolean; isMindControlActive: boolean; isAbyssalCurseActive: boolean }>({
+    scoreMultiplier: 1,
+    isBotFrozen: false,
+    isShieldActive: false,
+    isGoldenShieldActive: false,
+    isShieldDrainActive: false,
+    isStealActive: false,
+    isMindSwapActive: false,
+    isDoubleStrikeActive: false,
+    isDoubleTimeActive: false,
+    isEchoVoiceActive: false,
+    previousRoundUserCorrect: false,
+    isMagnetCoinActive: false,
+    isPhoenixRebirthActive: false,
+    venomRoundsLeft: 0,
+    godsJudgmentRoundsLeft: 0,
+    shadowStepRoundsLeft: 0,
+    userAnswerElapsedSec: null,
+    isTimeWarpActive: false,
+    isOpponentSabotaged: false,
+    isOpponentBlinded: false,
+    isMindControlActive: false,
+    isAbyssalCurseActive: false,
+  });
+  modifiersRef.current = {
+    scoreMultiplier,
+    isBotFrozen,
+    isShieldActive,
+    isGoldenShieldActive,
+    isShieldDrainActive,
+    isStealActive,
+    isMindSwapActive,
+    isDoubleStrikeActive,
+    isDoubleTimeActive,
+    isEchoVoiceActive,
+    previousRoundUserCorrect,
+    isMagnetCoinActive,
+    isPhoenixRebirthActive,
+    venomRoundsLeft,
+    godsJudgmentRoundsLeft,
+    shadowStepRoundsLeft,
+    userAnswerElapsedSec: userAnswerElapsedRef.current,
+    isTimeWarpActive,
+    isOpponentSabotaged,
+    isOpponentBlinded,
+    isMindControlActive,
+    isAbyssalCurseActive,
+  };
+
+  const clearAllPkTimers = () => {
+    if (timerRef.current) { clearInterval(timerRef.current); timerRef.current = null; }
+    if (matchmakingRef.current) { clearInterval(matchmakingRef.current); matchmakingRef.current = null; }
+    if (blindTimerRef.current) { clearInterval(blindTimerRef.current); blindTimerRef.current = null; }
+    if (botDelayTimerRef.current) { clearTimeout(botDelayTimerRef.current); botDelayTimerRef.current = null; }
+    if (fetchAbortRef.current) { fetchAbortRef.current.abort(); fetchAbortRef.current = null; }
+  };
 
   // Sound playing helper
   const playPkSound = (type: "match" | "correct" | "wrong" | "victory" | "defeat") => {
@@ -451,151 +542,223 @@ export default function PKArena({ progress, selectedAvatarIdx, updateProgress, t
     }
   }, [userPkWins, userPkLosses, progress.level, selectedAvatarIdx]);
 
-  // Clean timers on unmount
+  // Clean all timers, abort controllers, and invalidate active session on unmount
   useEffect(() => {
     return () => {
-      if (timerRef.current) clearInterval(timerRef.current);
-      if (matchmakingRef.current) clearInterval(matchmakingRef.current);
+      matchSessionRef.current += 1;
+      clearAllPkTimers();
     };
   }, []);
 
-  // Matchmaking sequence
+  const resetRoundModifiers = () => {
+    setCardUsedThisRound(false);
+    setDisabledOptionIndices([]);
+    setIsBotFrozen(false);
+    setIsOpponentBlinded(false);
+    setIsOpponentSabotaged(false);
+    setScoreMultiplier(1);
+    setIsShieldActive(false);
+    setIsGoldenShieldActive(false);
+    setIsStealActive(false);
+    setIsTimeWarpActive(false);
+    setIsDoubleStrikeActive(false);
+    setIsDoubleTimeActive(false);
+    setIsEchoVoiceActive(false);
+    setIsMagnetCoinActive(false);
+    setIsPhoenixRebirthActive(false);
+    setIsMindControlActive(false);
+    setIsAstralProjectionActive(false);
+    setUserAnsweringTime(null);
+    userAnswerElapsedRef.current = null;
+    setIsShieldDrainActive(false);
+    setIsMindSwapActive(false);
+    setIsMirrorForceActive(false);
+    setActiveCardNotification(null);
+  };
+
+  // Matchmaking sequence with session token + AbortController timeout + multi-tier grade/subject fallback
   const startMatchmaking = () => {
+    clearAllPkTimers();
+    const sessionId = ++matchSessionRef.current;
+    roundRevealedRef.current = false;
+    matchFinalizedRef.current = false;
+    userChoiceRef.current = null;
+    userScoreRef.current = 0;
+    prevRoundScoresRef.current = { user: 0, opp: 0 };
+
+    setTriggerConfetti(false);
     setPkTab("matchmaking");
     setSearchingTimer(0);
-    const opponentName = selectedOpponent ? selectedOpponent.name : "Boss / Bot AI";
-    setSearchingStatus(`Đang khởi tạo đấu trường với ${opponentName}...`);
+    const chosenOpp = selectedOpponent || BOT_POOL[Math.floor(Math.random() * BOT_POOL.length)];
+    const initialOpp = {
+      name: chosenOpp.name,
+      avatarEmoji: chosenOpp.avatarEmoji,
+      level: chosenOpp.level,
+      title: chosenOpp.title,
+      score: 0,
+      answered: false,
+      choice: null as number | null,
+    };
+    setOpponent(initialOpp);
+    opponentRef.current = initialOpp;
+    setSearchingStatus(`Đang khởi tạo đấu trường với ${chosenOpp.name}...`);
     playPkSound("match");
 
     try {
       const saved = localStorage.getItem("smart_study_magic_cards_v2");
       if (saved) {
-        setMagicCards(JSON.parse(saved));
+        setMagicCards(prev => ({ ...prev, ...JSON.parse(saved) }));
       }
     } catch (e) {
       console.warn(e);
     }
 
-    // Reset card modifiers for new match
+    // Reset all match-wide and round modifiers
+    resetRoundModifiers();
     setIsFreezeUsedThisMatch(false);
-    setIsBotFrozen(false);
     setPlayerBlindedTime(0);
-    setIsOpponentBlinded(false);
-    setIsOpponentSabotaged(false);
-    setScoreMultiplier(1);
-    setIsShieldActive(false);
-    setIsStealActive(false);
-    setIsTimeWarpActive(false);
-    setIsDoubleStrikeActive(false);
-    setCardUsedThisRound(false);
-    setDisabledOptionIndices([]);
-    setActiveCardNotification(null);
+    setIsAbyssalCurseActive(false);
+    setShadowStepRoundsLeft(0);
+    setVenomRoundsLeft(0);
+    setGodsJudgmentRoundsLeft(0);
+    setPreviousRoundUserCorrect(false);
+    setNextRoundHint(null);
+    setHintRound(null);
     setCardCooldowns({});
+
+    const launchBattleWithQuestions = (primaryQuestions: Array<Partial<PkQuestion>> | null) => {
+      if (!isActiveMatchSession(matchSessionRef.current, sessionId)) return;
+      const finalQuestions = buildMatchQuestions({
+        primaryQuestions,
+        subject: selectedCategory?.subject || selectedCategory?.name || "Tổng Hợp",
+        grade: progress.grade || "Lớp 6",
+        difficulty,
+        count: 3,
+      });
+      roundQuestionsRef.current = finalQuestions;
+      setRoundQuestions(finalQuestions);
+      setCurrentRound(1);
+      setUserScore(0);
+      userScoreRef.current = 0;
+      setUserChoice(null);
+      userChoiceRef.current = null;
+      setRoundRevealed(false);
+      roundRevealedRef.current = false;
+      setRoundTimeLeft(10);
+      roundDurationRef.current = 10;
+      setPkTab("battle");
+      startRoundTimer(finalQuestions, 1, sessionId);
+    };
+
+    const controller = new AbortController();
+    fetchAbortRef.current = controller;
+    const timeoutId = setTimeout(() => controller.abort(), 2500);
+
+    const apiPromise: Promise<Array<Partial<PkQuestion>> | null> =
+      typeof navigator !== "undefined" && navigator.onLine === false
+        ? Promise.resolve(null)
+        : fetch("/api/generate-pk", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({
+              subject: selectedCategory?.subject || "Tổng Hợp",
+              grade: progress.grade || "Lớp 6",
+              difficulty,
+            }),
+            signal: controller.signal,
+          })
+            .then((res) => (res.ok ? res.json() : null))
+            .then((data) => (data?.success && Array.isArray(data.questions) ? data.questions : null))
+            .catch(() => null)
+            .finally(() => clearTimeout(timeoutId));
 
     let elapsed = 0;
     matchmakingRef.current = setInterval(() => {
+      if (!isActiveMatchSession(matchSessionRef.current, sessionId)) {
+        if (matchmakingRef.current) clearInterval(matchmakingRef.current);
+        return;
+      }
       elapsed += 1;
       setSearchingTimer(elapsed);
 
       if (elapsed === 1) {
-        setSearchingStatus("Đang kích hoạt hệ thống Boss và Bot AI...");
+        setSearchingStatus(`Đang triệu hồi ${chosenOpp.name} vào đấu trường...`);
       } else if (elapsed === 2) {
-        setSearchingStatus(`Đang triệu hồi ${opponentName} vào đấu trường...`);
-      } else if (elapsed === 3) {
-        const chosenOpp = selectedOpponent || BOT_POOL[Math.floor(Math.random() * BOT_POOL.length)];
-        setOpponent({
-          name: chosenOpp.name,
-          avatarEmoji: chosenOpp.avatarEmoji,
-          level: chosenOpp.level,
-          title: chosenOpp.title,
-          score: 0,
-          answered: false,
-          choice: null
-        });
-        setSearchingStatus(`${chosenOpp.name} đã xuất hiện: chuẩn bị vào trận!`);
-      } else if (elapsed === 4) {
-        setSearchingStatus(`Đang tải bộ câu hỏi chủ đề "${selectedCategory?.name || "Tổng Hợp"}"...`);
-      } else if (elapsed === 5) {
-        clearInterval(matchmakingRef.current!);
+        setSearchingStatus(`Đang chuẩn bị bộ câu hỏi "${selectedCategory?.name || "Tổng Hợp"}"...`);
+      } else if (elapsed >= 3) {
+        if (matchmakingRef.current) {
+          clearInterval(matchmakingRef.current);
+          matchmakingRef.current = null;
+        }
         setSearchingStatus("Đang mở cổng khiêu chiến Boss AI...");
-        
-        fetch("/api/generate-pk", { method: "POST" })
-          .then(res => res.json())
-          .then(data => {
-            let pool = PK_QUESTION_POOL;
-            if (data.success && data.questions && data.questions.length > 0) {
-               pool = data.questions;
-            }
-            if (selectedCategory) {
-              const categorySubject = selectedCategory.subject;
-              const filteredBySubject = pool.filter(
-                q => q.subject.toLowerCase().includes(categorySubject.toLowerCase()) || 
-                      categorySubject.toLowerCase().includes(q.subject.toLowerCase())
-              );
-              if (filteredBySubject.length > 0) {
-                pool = filteredBySubject;
-              }
-            }
-
-            const shuffled = [...pool].sort(() => 0.5 - Math.random()).slice(0, 3);
-            setRoundQuestions(shuffled);
-            setCurrentRound(1);
-            setUserScore(0);
-            setUserChoice(null);
-            setRoundRevealed(false);
-            setRoundTimeLeft(10);
-            setPkTab("battle");
-            startRoundTimer(shuffled, 1);
-          })
-          .catch(err => {
-            console.error(err);
-            let pool = PK_QUESTION_POOL;
-            const shuffled = [...pool].sort(() => 0.5 - Math.random()).slice(0, 3);
-            setRoundQuestions(shuffled);
-            setCurrentRound(1);
-            setUserScore(0);
-            setUserChoice(null);
-            setRoundRevealed(false);
-            setRoundTimeLeft(10);
-            setPkTab("battle");
-            startRoundTimer(shuffled, 1);
-          });
+        void apiPromise.then((primary) => {
+          launchBattleWithQuestions(primary);
+        });
       }
-    }, 1000);
+    }, 500);
   };
 
-  const startRoundTimer = (questionsList = roundQuestions, roundNum = currentRound) => {
-    if (timerRef.current) clearInterval(timerRef.current);
-    setRoundTimeLeft(10);
+  const startRoundTimer = (
+    questionsList = roundQuestionsRef.current,
+    roundNum = currentRound,
+    sessionId = matchSessionRef.current,
+    durationSec = 10
+  ) => {
+    if (!isActiveMatchSession(matchSessionRef.current, sessionId)) return;
+    if (timerRef.current) { clearInterval(timerRef.current); timerRef.current = null; }
+    if (blindTimerRef.current) { clearInterval(blindTimerRef.current); blindTimerRef.current = null; }
+    if (botDelayTimerRef.current) { clearTimeout(botDelayTimerRef.current); botDelayTimerRef.current = null; }
 
-    const botAnswerDelay = Math.floor(Math.random() * 4) + (difficulty === "easy" ? 4 : difficulty === "medium" ? 3 : 2);
-    
-    const isBotCounterAttack = (roundNum === 2 || roundNum === 3) && Math.random() < 0.3;
+    roundDurationRef.current = durationSec;
+    setRoundTimeLeft(durationSec);
+    setPlayerBlindedTime(0);
+
+    const botAnswerDelay = Math.min(
+      durationSec - 1,
+      Math.floor(Math.random() * 3) + (difficulty === "easy" ? 4 : difficulty === "medium" ? 3 : 2)
+    );
+
+    const isBotCounterAttack =
+      (roundNum === 2 || roundNum === 3) &&
+      !modifiersRef.current.isAbyssalCurseActive &&
+      !modifiersRef.current.isGoldenShieldActive &&
+      Math.random() < 0.25;
+
     if (isBotCounterAttack) {
-      setPlayerBlindedTime(5);
-      triggerSuccessMessage(`Đối thủ ${opponent?.name || "đối thủ"} đã sử dụng "Lá Che Màn Hình" lên bạn! Màn hình bị tối 5 giây!`);
-      
-      let sec = 5;
-      const bInt = setInterval(() => {
+      setPlayerBlindedTime(4);
+      triggerSuccessMessage(`Đối thủ ${opponentRef.current?.name || "đối thủ"} dùng "Lá Che Màn Hình" (4 giây)!`);
+
+      let sec = 4;
+      blindTimerRef.current = setInterval(() => {
+        if (!isActiveMatchSession(matchSessionRef.current, sessionId)) {
+          if (blindTimerRef.current) { clearInterval(blindTimerRef.current); blindTimerRef.current = null; }
+          return;
+        }
         sec -= 1;
-        setPlayerBlindedTime(sec);
-        if (sec <= 0) {
-          clearInterval(bInt);
+        setPlayerBlindedTime(Math.max(0, sec));
+        if (sec <= 0 && blindTimerRef.current) {
+          clearInterval(blindTimerRef.current);
+          blindTimerRef.current = null;
         }
       }, 1000);
     }
 
     timerRef.current = setInterval(() => {
+      if (!isActiveMatchSession(matchSessionRef.current, sessionId)) {
+        if (timerRef.current) { clearInterval(timerRef.current); timerRef.current = null; }
+        return;
+      }
       setRoundTimeLeft((prev) => {
         const nextTime = prev - 1;
+        const elapsed = durationSec - nextTime;
 
-        if (10 - nextTime === botAnswerDelay && opponent) {
-          simulateBotAnswer(questionsList, roundNum);
+        if (elapsed === botAnswerDelay && opponentRef.current && !opponentRef.current.answered) {
+          simulateBotAnswer(questionsList, roundNum, sessionId);
         }
 
         if (nextTime <= 0) {
-          clearInterval(timerRef.current!);
-          revealRoundResults(questionsList, roundNum);
+          if (timerRef.current) { clearInterval(timerRef.current); timerRef.current = null; }
+          revealRoundResults(questionsList, roundNum, sessionId);
           return 0;
         }
         return nextTime;
@@ -603,437 +766,658 @@ export default function PKArena({ progress, selectedAvatarIdx, updateProgress, t
     }, 1000);
   };
 
-  const simulateBotAnswer = (questionsList = roundQuestions, roundNum = currentRound) => {
+  const simulateBotAnswer = (
+    questionsList = roundQuestionsRef.current,
+    roundNum = currentRound,
+    sessionId = matchSessionRef.current
+  ) => {
+    if (!isActiveMatchSession(matchSessionRef.current, sessionId)) return;
     setOpponent((prev) => {
-      if (!prev) return null;
-      if (prev.answered) return prev;
+      if (!prev || prev.answered) return prev;
+      const m = modifiersRef.current;
 
-      if (isBotFrozen) {
-        return {
-          ...prev,
-          answered: true,
-          choice: -1
-        };
+      if (m.isBotFrozen) {
+        const next = { ...prev, answered: true, choice: -1 };
+        opponentRef.current = next;
+        return next;
       }
 
       const activeQuestion = questionsList[roundNum - 1];
       if (!activeQuestion) return prev;
 
-      const isCorrectChance = Math.random() * 100;
-      let targetAccuracy = 40;
-      if (difficulty === "medium") targetAccuracy = 65;
-      if (difficulty === "hard") targetAccuracy = 90;
+      const optionCount = activeQuestion.options.length;
+      const wrongs = Array.from({ length: optionCount }, (_, i) => i).filter((idx) => idx !== activeQuestion.correctIndex);
 
-      if (isOpponentSabotaged) {
-        targetAccuracy = 15;
+      if (m.isMindControlActive && wrongs.length > 0) {
+        const forcedWrong = wrongs[Math.floor(Math.random() * wrongs.length)];
+        const next = { ...prev, answered: true, choice: forcedWrong };
+        opponentRef.current = next;
+        return next;
       }
 
-      if (isOpponentBlinded) {
-        targetAccuracy = 10;
-      }
+      let targetAccuracy = difficulty === "easy" ? 40 : difficulty === "medium" ? 65 : 88;
+      if (m.isOpponentSabotaged) targetAccuracy = 15;
+      if (m.isOpponentBlinded) targetAccuracy = 10;
 
-      let chosenIndex = Math.floor(Math.random() * 4);
-      if (isCorrectChance < targetAccuracy) {
-        chosenIndex = activeQuestion.correctIndex;
-      } else {
-        const wrongs = [0, 1, 2, 3].filter(idx => idx !== activeQuestion.correctIndex);
-        chosenIndex = wrongs[Math.floor(Math.random() * wrongs.length)];
-      }
+      const chosenIndex =
+        Math.random() * 100 < targetAccuracy || wrongs.length === 0
+          ? activeQuestion.correctIndex
+          : wrongs[Math.floor(Math.random() * wrongs.length)];
 
-      return {
-        ...prev,
-        answered: true,
-        choice: chosenIndex
-      };
+      const next = { ...prev, answered: true, choice: chosenIndex };
+      opponentRef.current = next;
+      return next;
     });
   };
 
   const handleUserAnswer = (choiceIndex: number) => {
-    if (userChoice !== null || roundRevealed) return;
+    if (userChoiceRef.current !== null || roundRevealedRef.current) return;
+    const sessionId = matchSessionRef.current;
+    userChoiceRef.current = choiceIndex;
     setUserChoice(choiceIndex);
+    const elapsed = Math.max(0, roundDurationRef.current - roundTimeLeft);
+    userAnswerElapsedRef.current = elapsed;
     setUserAnsweringTime(roundTimeLeft);
 
-    if (opponent && !opponent.answered) {
-      setTimeout(() => {
-        simulateBotAnswer();
-      }, Math.random() * 800 + 300);
+    if (opponentRef.current && !opponentRef.current.answered) {
+      if (botDelayTimerRef.current) clearTimeout(botDelayTimerRef.current);
+      botDelayTimerRef.current = setTimeout(() => {
+        simulateBotAnswer(roundQuestionsRef.current, currentRound, sessionId);
+      }, Math.random() * 600 + 250);
     }
   };
 
-  const revealRoundResults = (questionsList = roundQuestions, roundNum = currentRound) => {
-    setRoundRevealed(true);
-    if (timerRef.current) clearInterval(timerRef.current);
-
+  const revealRoundResults = (
+    questionsList = roundQuestionsRef.current,
+    roundNum = currentRound,
+    sessionId = matchSessionRef.current
+  ) => {
+    if (!isActiveMatchSession(matchSessionRef.current, sessionId)) return;
+    if (roundRevealedRef.current) return;
     const activeQuestion = questionsList[roundNum - 1];
     if (!activeQuestion) return;
 
-    let userCorrect = userChoice === activeQuestion.correctIndex;
-    
-    if (!userCorrect && isTimeWarpActive) {
+    if (timerRef.current) { clearInterval(timerRef.current); timerRef.current = null; }
+    if (blindTimerRef.current) { clearInterval(blindTimerRef.current); blindTimerRef.current = null; }
+    if (botDelayTimerRef.current) { clearTimeout(botDelayTimerRef.current); botDelayTimerRef.current = null; }
+    setPlayerBlindedTime(0);
+
+    const pickedChoice = userChoiceRef.current;
+    const userCorrect = pickedChoice === activeQuestion.correctIndex;
+
+    if (!userCorrect && modifiersRef.current.isTimeWarpActive) {
       setIsTimeWarpActive(false);
+      userChoiceRef.current = null;
       setUserChoice(null);
+      roundRevealedRef.current = false;
       setRoundRevealed(false);
-      setRoundTimeLeft(12);
       triggerSuccessMessage("Vòng Lặp Thời Gian kích hoạt! Thời gian quay ngược, bạn được chọn lại!");
       setActiveCardNotification("Vòng Lặp Thời Gian: Hãy chọn phương án chính xác!");
-      startRoundTimer(questionsList, roundNum);
+      startRoundTimer(questionsList, roundNum, sessionId, 12);
       return;
     }
 
-    let updatedOpponent = opponent;
-    if (opponent && !opponent.answered) {
+    roundRevealedRef.current = true;
+    setRoundRevealed(true);
+
+    // Ensure opponent has finalized choice
+    let currentOpp = opponentRef.current;
+    if (currentOpp && !currentOpp.answered) {
+      const m = modifiersRef.current;
       let botChoice = -1;
-      
-      if (!isBotFrozen) {
-        const isCorrectChance = Math.random() * 100;
-        let targetAccuracy = difficulty === "easy" ? 40 : difficulty === "medium" ? 65 : 90;
-        if (isOpponentSabotaged) targetAccuracy = 15;
-        if (isOpponentBlinded) targetAccuracy = 10;
-
-        botChoice = activeQuestion.correctIndex;
-        if (isCorrectChance >= targetAccuracy) {
-          botChoice = (activeQuestion.correctIndex + 1) % 4;
+      if (!m.isBotFrozen) {
+        const wrongs = activeQuestion.options.map((_, i) => i).filter((i) => i !== activeQuestion.correctIndex);
+        if (m.isMindControlActive && wrongs.length > 0) {
+          botChoice = wrongs[0];
+        } else {
+          let targetAccuracy = difficulty === "easy" ? 40 : difficulty === "medium" ? 65 : 88;
+          if (m.isOpponentSabotaged) targetAccuracy = 15;
+          if (m.isOpponentBlinded) targetAccuracy = 10;
+          botChoice =
+            Math.random() * 100 < targetAccuracy || wrongs.length === 0
+              ? activeQuestion.correctIndex
+              : wrongs[Math.floor(Math.random() * wrongs.length)];
         }
       }
-
-      updatedOpponent = {
-        ...opponent,
-        answered: true,
-        choice: botChoice
-      };
-      setOpponent(updatedOpponent);
+      currentOpp = { ...currentOpp, answered: true, choice: botChoice };
+      opponentRef.current = currentOpp;
+      setOpponent(currentOpp);
     }
 
-    let botCorrect = updatedOpponent ? updatedOpponent.choice === activeQuestion.correctIndex : false;
-    let baseRoundPoints = difficulty === "easy" ? 10 : difficulty === "medium" ? 20 : 40;
+    // Snapshot pre-round scores for Time Reverse
+    prevRoundScoresRef.current = {
+      user: userScoreRef.current,
+      opp: currentOpp?.score || 0,
+    };
 
-    if (isMindSwapActive) {
-      if (!userCorrect && botCorrect) {
-        setUserScore(prev => prev + baseRoundPoints);
-        triggerSuccessMessage("Thoán Đoạt Tư Duy: Bạn nhận +100% điểm đối thủ, đối thủ 0đ vòng này!");
-      } else if (userCorrect) {
-        let addedScore = Math.round(baseRoundPoints * scoreMultiplier);
-        if (isDoubleTimeActive && userAnsweringTime !== null && userAnsweringTime >= 12) {
-          addedScore += baseRoundPoints;
-          triggerSuccessMessage("Tốc Độ Kép: Bạn đã trả lời đúng dưới 3 giây! Cộng thêm +100% điểm gốc!");
-        }
-        setUserScore(prev => prev + addedScore);
-        triggerSuccessMessage("Thoán Đoạt Tư Duy: Bạn trả lời chính xác và giữ nguyên điểm số!");
-      }
-      playPkSound(userCorrect ? "correct" : "wrong");
-    } else {
-      if (userCorrect) {
-        let addedScore = Math.round(baseRoundPoints * scoreMultiplier);
-        if (isDoubleTimeActive && userAnsweringTime !== null && userAnsweringTime >= 12) {
-          addedScore += baseRoundPoints;
-          triggerSuccessMessage("Tốc Độ Kép: Bạn đã trả lời đúng dưới 3 giây! Cộng thêm +100% điểm gốc!");
-        }
-        if (isDoubleStrikeActive) {
-          addedScore += 100;
-          setOpponent(prev => prev ? { ...prev, score: Math.max(0, prev.score - 100) } : null);
-          triggerSuccessMessage("Song Kích Trí Tuệ: Đối thủ bị trừ 100đ, bạn được cộng thêm +100đ!");
-          setIsDoubleStrikeActive(false);
-        }
-        setUserScore(prev => prev + addedScore);
-        playPkSound("correct");
-      } else {
-        if (isDoubleStrikeActive) {
-          setIsDoubleStrikeActive(false);
-        }
-        playPkSound("wrong");
-      }
+    const botCorrect = currentOpp ? currentOpp.choice === activeQuestion.correctIndex : false;
+    const roundEval = evaluatePkRound({
+      difficulty,
+      userScore: userScoreRef.current,
+      opponentScore: currentOpp?.score || 0,
+      userCorrect,
+      botCorrect,
+      modifiers: {
+        ...modifiersRef.current,
+        userAnswerElapsedSec: userAnswerElapsedRef.current,
+      },
+    });
+
+    userScoreRef.current = roundEval.nextUserScore;
+    setUserScore(roundEval.nextUserScore);
+    if (currentOpp) {
+      const scoredOpp = { ...currentOpp, score: roundEval.nextOpponentScore };
+      opponentRef.current = scoredOpp;
+      setOpponent(scoredOpp);
     }
-
-    if (botCorrect && updatedOpponent && !isBotFrozen) {
-      if (isMindSwapActive && !userCorrect) {
-        // Opponent gets nothing
-      } else if (isShieldDrainActive) {
-        setUserScore(prev => prev + baseRoundPoints);
-        triggerSuccessMessage("Giáp Hấp Thụ: Hấp thụ trọn vẹn điểm số đối thủ! Đối thủ 0đ, bạn được +100% điểm!");
-      } else if (isShieldActive) {
-        triggerSuccessMessage("Khiên Học Thuật đã ngăn chặn đối thủ cộng điểm lượt này!");
-      } else {
-        setOpponent(prev => prev ? { ...prev, score: prev.score + baseRoundPoints } : null);
-      }
-
-      if (isStealActive && (!isMindSwapActive || userCorrect)) {
-        const stolenPoints = Math.round(baseRoundPoints * 0.5);
-        setUserScore(prev => prev + stolenPoints);
-        triggerSuccessMessage(`Tinh Linh Trộm Điểm mang về cho bạn +${stolenPoints} điểm từ đối thủ!`);
-      }
+    if (roundEval.bonusCoins > 0) {
+      updateProgress({ coins: (progress.coins || 0) + roundEval.bonusCoins });
     }
-
-    if (isMindSwapActive) {
-      setIsMindSwapActive(false);
+    setPreviousRoundUserCorrect(userCorrect);
+    setVenomRoundsLeft(roundEval.nextVenomRoundsLeft);
+    setGodsJudgmentRoundsLeft(roundEval.nextGodsJudgmentRoundsLeft);
+    setShadowStepRoundsLeft(roundEval.nextShadowStepRoundsLeft);
+    if (roundEval.messages.length > 0) {
+      triggerSuccessMessage(roundEval.messages[0]);
     }
+    playPkSound(userCorrect ? "correct" : "wrong");
   };
 
   const handleNextRound = () => {
-    if (currentRound < 3) {
+    const totalRounds = Math.max(1, roundQuestionsRef.current.length);
+    if (currentRound < totalRounds) {
       const nextRnd = currentRound + 1;
       setCurrentRound(nextRnd);
+      userChoiceRef.current = null;
       setUserChoice(null);
+      roundRevealedRef.current = false;
       setRoundRevealed(false);
-      
-      setCardCooldowns(prev => {
+
+      setCardCooldowns((prev) => {
         const next = { ...prev };
-        Object.keys(next).forEach(key => {
-          if (next[key] > 0) {
-            next[key] -= 1;
-          }
+        Object.keys(next).forEach((key) => {
+          if (next[key] > 0) next[key] -= 1;
         });
         return next;
       });
 
-      setCardUsedThisRound(false);
-      setDisabledOptionIndices([]);
-      setIsBotFrozen(false);
-      setIsOpponentBlinded(false);
-      setIsOpponentSabotaged(false);
-      setScoreMultiplier(1);
-      setIsShieldActive(false);
-      setIsStealActive(false);
-      setIsTimeWarpActive(false);
-      setIsDoubleStrikeActive(false);
-      setIsDoubleTimeActive(false);
-      setUserAnsweringTime(null);
-      setIsShieldDrainActive(false);
-      setIsMirrorForceActive(false);
-      
+      resetRoundModifiers();
+
       if (hintRound && nextRnd > hintRound) {
         setNextRoundHint(null);
         setHintRound(null);
       }
 
-      setActiveCardNotification(null);
-      setOpponent(prev => prev ? { ...prev, answered: false, choice: null } : null);
-      startRoundTimer(roundQuestions, nextRnd);
+      setOpponent((prev) => {
+        const next = prev ? { ...prev, answered: false, choice: null } : null;
+        opponentRef.current = next;
+        return next;
+      });
+      startRoundTimer(roundQuestionsRef.current, nextRnd, matchSessionRef.current, 10);
     } else {
       processMatchResults();
     }
   };
 
-  const processMatchResults = () => {
+  const processMatchResults = (forcedUserScore?: number, forcedOpponentScore?: number) => {
+    if (matchFinalizedRef.current) return;
+    matchFinalizedRef.current = true;
+    clearAllPkTimers();
     setPkTab("results");
-    
-    let isWin = userScore > (opponent?.score || 0);
-    let isDraw = userScore === (opponent?.score || 0);
+
+    const finalUserScore = forcedUserScore ?? userScoreRef.current;
+    const finalOppScore = forcedOpponentScore ?? (opponentRef.current?.score || 0);
+    const isWin = finalUserScore > finalOppScore;
+    const isDraw = finalUserScore === finalOppScore;
 
     if (isWin) {
       const nextWins = userPkWins + 1;
       setUserPkWins(nextWins);
       const nextStreak = pkStreak + 1;
       setPkStreak(nextStreak);
-      localStorage.setItem("smart_study_pk_wins_v2", nextWins.toString());
-      localStorage.setItem("smart_study_pk_streak_v2", nextStreak.toString());
+      try {
+        localStorage.setItem("smart_study_pk_wins_v2", nextWins.toString());
+        localStorage.setItem("smart_study_pk_streak_v2", nextStreak.toString());
+      } catch {}
 
-      let xpAward = difficulty === "easy" ? 25 : difficulty === "medium" ? 40 : 70;
-      let coinAward = difficulty === "easy" ? 10 : difficulty === "medium" ? 20 : 45;
+      const xpAward = difficulty === "easy" ? 25 : difficulty === "medium" ? 40 : 70;
+      const coinAward = difficulty === "easy" ? 10 : difficulty === "medium" ? 20 : 45;
 
       updateProgress({
         points: progress.points + xpAward,
-        coins: (progress.coins || 0) + coinAward
+        coins: (progress.coins || 0) + coinAward,
       });
 
       setTriggerConfetti(true);
       playPkSound("victory");
       triggerSuccessMessage(`Chiến thắng! Bạn nhận được +${xpAward} XP và +${coinAward} Xu thưởng!`);
-
     } else if (isDraw) {
-      triggerSuccessMessage("Hòa nhau rồi! Hai bên ngang sức ngang tài!");
+      updateProgress({
+        points: progress.points + 15,
+        coins: (progress.coins || 0) + 5,
+      });
+      triggerSuccessMessage("Hòa nhau rồi! Hai bên ngang sức ngang tài! (+15 XP, +5 Xu)");
       playPkSound("correct");
     } else {
       const nextLosses = userPkLosses + 1;
       setUserPkLosses(nextLosses);
       setPkStreak(0);
-      localStorage.setItem("smart_study_pk_losses_v2", nextLosses.toString());
-      localStorage.setItem("smart_study_pk_streak_v2", "0");
+      try {
+        localStorage.setItem("smart_study_pk_losses_v2", nextLosses.toString());
+        localStorage.setItem("smart_study_pk_streak_v2", "0");
+      } catch {}
 
       updateProgress({
         points: progress.points + 5,
-        coins: (progress.coins || 0) + 2
+        coins: (progress.coins || 0) + 2,
       });
 
       playPkSound("defeat");
-      triggerSuccessMessage("Cố gắng luyện tập thêm để chiến thắng lần sau nhé. Nhận +5 XP khuyến khích.");
+      triggerSuccessMessage("Cố gắng luyện tập thêm để chiến thắng lần sau nhé. Nhận +5 XP và +2 Xu khuyến khích.");
     }
   };
 
   const quitBattle = () => {
-    if (timerRef.current) clearInterval(timerRef.current);
-    if (matchmakingRef.current) clearInterval(matchmakingRef.current);
-    setPkTab("lobby");
+    matchSessionRef.current += 1;
+    clearAllPkTimers();
+    roundRevealedRef.current = false;
+    matchFinalizedRef.current = false;
+    userChoiceRef.current = null;
+    opponentRef.current = null;
+    setPlayerBlindedTime(0);
+    setTriggerConfetti(false);
+    resetRoundModifiers();
     setOpponent(null);
+    setRoundQuestions([]);
+    setPkTab("lobby");
   };
 
-  // Activates Magic Card in the current Battle round
+  // Activates Magic Card in the current Battle round (supports all 39 cards safely)
   const handleUseCardInBattle = (cardId: string) => {
-    if (cardUsedThisRound || roundRevealed) return;
+    if (cardUsedThisRound || roundRevealedRef.current) return;
     if ((magicCards[cardId] || 0) <= 0) return;
     if ((cardCooldowns[cardId] || 0) > 0) {
       triggerSuccessMessage("Thẻ bài này đang trong thời gian hồi chiêu!");
       return;
     }
 
-    const nextInventory = { ...magicCards, [cardId]: magicCards[cardId] - 1 };
+    const activeQuestion = roundQuestionsRef.current[currentRound - 1];
+    if (!activeQuestion) return;
+
+    const nextInventory = { ...magicCards, [cardId]: Math.max(0, magicCards[cardId] - 1) };
     setMagicCards(nextInventory);
-    localStorage.setItem("smart_study_magic_cards_v2", JSON.stringify(nextInventory));
+    try {
+      localStorage.setItem("smart_study_magic_cards_v2", JSON.stringify(nextInventory));
+    } catch {}
     setCardUsedThisRound(true);
 
-    const cardDef = MAGIC_CARDS.find(c => c.id === cardId);
+    const cardDef = MAGIC_CARDS.find((c) => c.id === cardId);
     if (cardDef) {
-      setCardCooldowns(prev => ({ ...prev, [cardId]: cardDef.cooldownRounds }));
+      setCardCooldowns((prev) => ({ ...prev, [cardId]: cardDef.cooldownRounds }));
     }
 
-    if (cardId === "hint") {
-      const activeQuestion = roundQuestions[currentRound - 1];
-      if (activeQuestion) {
-        const correctIdx = activeQuestion.correctIndex;
-        const wrongIndices = [0, 1, 2, 3].filter(idx => idx !== correctIdx);
-        const shuffledWrongs = [...wrongIndices].sort(() => 0.5 - Math.random());
-        setDisabledOptionIndices(shuffledWrongs.slice(0, 2));
-        setActiveCardNotification("Gợi Ý Tri Thức: Đã loại bỏ 2 phương án sai!");
+    switch (cardId) {
+      case "hint": {
+        const nextDisabled = computeDisabledOptions(
+          activeQuestion.correctIndex,
+          activeQuestion.options.length,
+          1,
+          disabledOptionIndices
+        );
+        setDisabledOptionIndices(nextDisabled);
+        setActiveCardNotification("Gợi Ý Tư Duy: Đã loại bỏ 1 phương án sai!");
+        triggerSuccessMessage("Đã loại bỏ 1 đáp án sai!");
+        break;
+      }
+      case "sniper_focus": {
+        const nextDisabled = computeDisabledOptions(
+          activeQuestion.correctIndex,
+          activeQuestion.options.length,
+          2,
+          disabledOptionIndices
+        );
+        setDisabledOptionIndices(nextDisabled);
+        setRoundTimeLeft((prev) => Math.min(prev, 5));
+        setActiveCardNotification("Nhãn Lực Xạ Thủ: Loại 2 phương án sai, còn tối đa 5 giây!");
         triggerSuccessMessage("Đã loại bỏ 2 đáp án sai!");
+        break;
       }
-    } 
-    else if (cardId === "freeze") {
-      setIsBotFrozen(true);
-      setIsFreezeUsedThisMatch(true);
-      setOpponent(prev => prev ? { ...prev, answered: true, choice: -1 } : null);
-      setActiveCardNotification("Đóng Băng Đối Thủ: Đối thủ không trả lời được lượt này.");
-      triggerSuccessMessage("Đã đóng băng đối thủ thành công!");
-    } 
-    else if (cardId === "blind") {
-      setIsOpponentBlinded(true);
-      setActiveCardNotification("Sương Mù Che Màn: Giảm tỷ lệ đúng của đối thủ xuống 10% ở lượt này!");
-      triggerSuccessMessage("Đối thủ bị sương mù che mắt thành công!");
-    } 
-    else if (cardId === "timeslow") {
-      setRoundTimeLeft(prev => prev + 10);
-      setActiveCardNotification("Ngưng Đọng Thời Gian: Cộng thêm 10 giây suy nghĩ cho câu hỏi hiện tại!");
-      triggerSuccessMessage("Cộng thêm 10 giây suy nghĩ thành công!");
-    }
-    else if (cardId === "shield") {
-      setIsShieldActive(true);
-      setActiveCardNotification("Khiên Học Thuật: Chặn đối thủ cộng điểm ở lượt này nếu họ trả lời đúng.");
-      triggerSuccessMessage("Đã dựng Khiên Học Thuật bảo vệ!");
-    }
-    else if (cardId === "steal") {
-      setIsStealActive(true);
-      setActiveCardNotification("Tinh Linh Trộm Điểm: Nhận ngay 50% số điểm của đối thủ nếu họ trả lời đúng.");
-      triggerSuccessMessage("Đã kích hoạt Tinh Linh Trộm Điểm!");
-    }
-    else if (cardId === "sabotage") {
-      setIsOpponentSabotaged(true);
-      setActiveCardNotification("Cuồng Phong Gây Khó: Giảm tỷ lệ đúng của đối thủ xuống 15%!");
-      triggerSuccessMessage("Đã làm nhiễu loạn câu hỏi đối thủ!");
-    } 
-    else if (cardId === "mult15") {
-      setScoreMultiplier(1.5);
-      setActiveCardNotification("Sấm Sét Tri Thức: Nhận x1.5 điểm số nếu bạn trả lời đúng!");
-      triggerSuccessMessage("Kích hoạt x1.5 điểm thành công!");
-    } 
-    else if (cardId === "luck") {
-      const multipliers = [1.5, 2, 3];
-      const selectedMult = multipliers[Math.floor(Math.random() * multipliers.length)];
-      setScoreMultiplier(selectedMult);
-      setActiveCardNotification(`Xúc Xắc Trí Tuệ: Nhận ngẫu nhiên x${selectedMult} lần điểm số nếu bạn trả lời chính xác!`);
-      triggerSuccessMessage(`Thả xúc xắc nhận hệ số x${selectedMult} điểm!`);
-    }
-    else if (cardId === "mult2") {
-      setScoreMultiplier(2);
-      setActiveCardNotification("Lửa Trí Tuệ: Nhận x2 điểm số nếu bạn trả lời đúng!");
-      triggerSuccessMessage("Kích hoạt x2 điểm thành công!");
-    } 
-    else if (cardId === "divine") {
-      const activeQuestion = roundQuestions[currentRound - 1];
-      if (activeQuestion) {
-        handleUserAnswer(activeQuestion.correctIndex);
-        setActiveCardNotification("Thần Nhãn Học Đường: Đã tự động chọn chính xác câu trả lời.");
-        triggerSuccessMessage("Thần Nhãn đã chọn đáp án đúng cho bạn!");
+      case "freeze": {
+        setIsBotFrozen(true);
+        setIsFreezeUsedThisMatch(true);
+        setOpponent((prev) => {
+          const next = prev ? { ...prev, answered: true, choice: -1 } : null;
+          opponentRef.current = next;
+          return next;
+        });
+        setActiveCardNotification("Băng Giá Vĩnh Cửu: Đối thủ không trả lời được lượt này.");
+        triggerSuccessMessage("Đã đóng băng đối thủ thành công!");
+        break;
       }
-    }
-    else if (cardId === "challenge") {
-      const randomLegendary = SUPER_HARD_QUESTION_POOL[Math.floor(Math.random() * SUPER_HARD_QUESTION_POOL.length)];
-      const nextQuestions = [...roundQuestions];
-      nextQuestions[currentRound - 1] = randomLegendary;
-      setRoundQuestions(nextQuestions);
-
-      const randMult = Math.random() < 0.5 ? 2 : 3;
-      setScoreMultiplier(randMult);
-      
-      setActiveCardNotification(`Thách Thức Vô Song: Đổi câu siêu khó, nhận ngay x${randMult} điểm khi trả lời đúng!`);
-      triggerSuccessMessage(`Đã nâng cấp lên câu hỏi Vô Song x${randMult} điểm!`);
-    }
-    else if (cardId === "omega") {
-      setIsBotFrozen(true);
-      setOpponent(prev => prev ? { ...prev, answered: true, choice: -1 } : null);
-      setScoreMultiplier(2);
-      const activeQuestion = roundQuestions[currentRound - 1];
-      if (activeQuestion) {
-        handleUserAnswer(activeQuestion.correctIndex);
-      }
-      setActiveCardNotification("Ma Pháp Omega: Tự chọn đúng, x2 điểm, đóng băng đối thủ!");
-      triggerSuccessMessage("Kích hoạt thẻ tối thượng OMEGA thành công!");
-    }
-    else if (cardId === "time_warp") {
-      setIsTimeWarpActive(true);
-      setActiveCardNotification("Vòng Lặp Thời Gian: Nếu trả lời sai vòng này, thời gian quay ngược giúp bạn chọn lại!");
-      triggerSuccessMessage("Đã kích hoạt Vòng Lặp Thời Gian!");
-    }
-    else if (cardId === "double_strike") {
-      setIsDoubleStrikeActive(true);
-      setActiveCardNotification("Song Kích Trí Tuệ: Trả lời đúng vòng này sẽ trừ 100 điểm của đối thủ và cộng vào điểm của bạn!");
-      triggerSuccessMessage("Đòn đánh Song Kích đã nạp năng lượng!");
-    }
-    else if (cardId === "double_time") {
-      setIsDoubleTimeActive(true);
-      setActiveCardNotification("Tốc Độ Kép: Nhận thêm +100% điểm gốc nếu trả lời đúng trong vòng 3 giây đầu tiên!");
-      triggerSuccessMessage("Đã kích hoạt Tốc Độ Kép!");
-    }
-    else if (cardId === "intel_link") {
-      const nextQ = roundQuestions[currentRound];
-      if (nextQ) {
-        setNextRoundHint(`Câu ${currentRound + 1}: "${nextQ.question.substring(0, 45)}..." - Đáp án đúng: [${nextQ.options[nextQ.correctIndex]}]`);
-        setHintRound(currentRound + 1);
-        setActiveCardNotification("Thấu Thị Thần Truyền: Đã mở gợi ý đáp án câu hỏi tiếp theo!");
-        triggerSuccessMessage("Đã mở gợi ý câu hỏi tiếp theo!");
-      } else {
-        setNextRoundHint("Không còn câu hỏi tiếp theo (Đang ở vòng cuối cùng)!");
-        setHintRound(currentRound);
-        setActiveCardNotification("Thấu Thị Thần Truyền: Đây là vòng cuối cùng của trận đấu!");
-      }
-    }
-    else if (cardId === "shield_drain") {
-      setIsShieldDrainActive(true);
-      setActiveCardNotification("Giáp Hấp Thụ: Nếu đối thủ đúng vòng này, họ nhận 0đ và bạn hấp thụ trọn vẹn số điểm đó!");
-      triggerSuccessMessage("Đã dựng Giáp Hấp Thụ thành công!");
-    }
-    else if (cardId === "mind_swap") {
-      setIsMindSwapActive(true);
-      setActiveCardNotification("Thoán Đoạt Tư Duy: Nếu bạn sai và đối thủ đúng vòng này, hoán đổi điểm với đối thủ!");
-      triggerSuccessMessage("Đã kích hoạt Thoán Đoạt Tư Duy!");
-    }
-    else if (cardId === "mirror_force") {
-      setIsMirrorForceActive(true);
-      if (playerBlindedTime > 0) {
-        setPlayerBlindedTime(0);
+      case "blind": {
         setIsOpponentBlinded(true);
-        setOpponent(prev => prev ? { ...prev, score: Math.max(0, prev.score - 50) } : null);
-        triggerSuccessMessage("Gương Phản Chiếu: Giải mù màn hình, làm mù đối thủ và trừ 50 điểm của họ!");
-      } else {
-        triggerSuccessMessage("Gương Phản Chiếu: Đã kích hoạt! Sẵn sàng phản lại hiệu ứng bất lợi.");
+        setActiveCardNotification("Lá Che Màn: Giảm tỷ lệ đúng của đối thủ xuống 10% ở lượt này!");
+        triggerSuccessMessage("Đối thủ bị sương mù che mắt!");
+        break;
       }
-      setActiveCardNotification("Gương Phản Chiếu: Sẵn sàng phản lại hiệu ứng từ đối thủ và trừ 50đ!");
-    }
-    else if (cardId === "super_nova") {
-      setScoreMultiplier(3);
-      const activeQuestion = roundQuestions[currentRound - 1];
-      if (activeQuestion) {
+      case "timeslow": {
+        setRoundTimeLeft((prev) => prev + 10);
+        roundDurationRef.current += 10;
+        setActiveCardNotification("Ngưng Đọng Thời Gian: Cộng thêm 10 giây suy nghĩ!");
+        triggerSuccessMessage("Cộng thêm 10 giây suy nghĩ!");
+        break;
+      }
+      case "shield": {
+        setIsShieldActive(true);
+        setPlayerBlindedTime(0);
+        setActiveCardNotification("Khiên Ánh Sáng: Miễn hiệu ứng xấu & chặn đối thủ cộng điểm lượt này.");
+        triggerSuccessMessage("Đã dựng Khiên Ánh Sáng!");
+        break;
+      }
+      case "golden_shield": {
+        setIsGoldenShieldActive(true);
+        if (playerBlindedTime > 0) {
+          setPlayerBlindedTime(0);
+          setIsOpponentBlinded(true);
+        }
+        setActiveCardNotification("Khiên Hoàng Kim: Miễn nhiễm hiệu ứng xấu và chặn điểm đối thủ!");
+        triggerSuccessMessage("Đã kích hoạt Khiên Hoàng Kim!");
+        break;
+      }
+      case "steal": {
+        setIsStealActive(true);
+        setActiveCardNotification("Tinh Linh Trộm Điểm: Nhận 50% điểm đối thủ nếu họ trả lời đúng.");
+        triggerSuccessMessage("Đã kích hoạt Tinh Linh Trộm Điểm!");
+        break;
+      }
+      case "sabotage":
+      case "gale_wind": {
+        setIsOpponentSabotaged(true);
+        setActiveCardNotification(
+          cardId === "gale_wind"
+            ? "Cuồng Phong Bạo Loạn: Đảo lộn đáp án của đối thủ, giảm mạnh độ chính xác!"
+            : "Ma Thuật Hắc Ám: Giảm tỷ lệ đúng của đối thủ xuống 15%!"
+        );
+        triggerSuccessMessage("Đã làm nhiễu loạn câu hỏi đối thủ!");
+        break;
+      }
+      case "mult15": {
+        setScoreMultiplier(1.5);
+        setActiveCardNotification("Lá Nhân Hệ Số 1.5: Nhận x1.5 điểm nếu trả lời đúng!");
+        triggerSuccessMessage("Kích hoạt x1.5 điểm!");
+        break;
+      }
+      case "luck": {
+        const multipliers = [1.5, 2, 3];
+        const selectedMult = multipliers[Math.floor(Math.random() * multipliers.length)];
+        setScoreMultiplier(selectedMult);
+        setActiveCardNotification(`Xúc Xắc Trí Tuệ: Nhận ngẫu nhiên x${selectedMult} điểm nếu trả lời đúng!`);
+        triggerSuccessMessage(`Xúc Xắc Trí Tuệ: x${selectedMult} điểm!`);
+        break;
+      }
+      case "mult2": {
+        setScoreMultiplier(2);
+        setActiveCardNotification("Lá Nhân Hệ Số 2.0: Nhận x2 điểm nếu trả lời đúng!");
+        triggerSuccessMessage("Kích hoạt x2 điểm!");
+        break;
+      }
+      case "divine": {
         handleUserAnswer(activeQuestion.correctIndex);
+        setActiveCardNotification("Thần Nhãn Học Đường: Đã tự động chọn đáp án chính xác!");
+        triggerSuccessMessage("Thần Nhãn đã chọn đáp án đúng cho bạn!");
+        break;
       }
-      setActiveCardNotification("Vũ Trụ Siêu Tân Tinh: Tự động chọn đúng, nhân gấp 3 lần (x3.0) điểm số vòng này!");
-      triggerSuccessMessage("Đã kích hoạt Siêu Tân Tinh!");
+      case "challenge": {
+        const randomLegendary = SUPER_HARD_PK_POOL[Math.floor(Math.random() * SUPER_HARD_PK_POOL.length)];
+        const nextQuestions = [...roundQuestionsRef.current];
+        nextQuestions[currentRound - 1] = randomLegendary;
+        roundQuestionsRef.current = nextQuestions;
+        setRoundQuestions(nextQuestions);
+        setDisabledOptionIndices([]);
+        const randMult = Math.random() < 0.5 ? 2 : 3;
+        setScoreMultiplier(randMult);
+        setActiveCardNotification(`Thách Thức Vô Song: Câu siêu khó x${randMult} điểm!`);
+        triggerSuccessMessage(`Nâng cấp câu hỏi Vô Song x${randMult} điểm!`);
+        break;
+      }
+      case "omega": {
+        setIsBotFrozen(true);
+        setOpponent((prev) => {
+          const next = prev ? { ...prev, answered: true, choice: -1 } : null;
+          opponentRef.current = next;
+          return next;
+        });
+        setScoreMultiplier(2);
+        handleUserAnswer(activeQuestion.correctIndex);
+        setActiveCardNotification("Ma Pháp Omega: Tự chọn đúng, x2 điểm, đóng băng đối thủ!");
+        triggerSuccessMessage("Kích hoạt Ma Pháp Omega thành công!");
+        break;
+      }
+      case "time_warp": {
+        setIsTimeWarpActive(true);
+        setActiveCardNotification("Vòng Lặp Thời Gian: Nếu trả lời sai vòng này, bạn được chọn lại!");
+        triggerSuccessMessage("Đã kích hoạt Vòng Lặp Thời Gian!");
+        break;
+      }
+      case "double_strike": {
+        setIsDoubleStrikeActive(true);
+        setActiveCardNotification("Song Kích Trí Tuệ: Đúng vòng này trừ 100đ đối thủ & cộng +100đ!");
+        triggerSuccessMessage("Đòn đánh Song Kích đã sẵn sàng!");
+        break;
+      }
+      case "double_time": {
+        setIsDoubleTimeActive(true);
+        setActiveCardNotification("Tốc Độ Kép: Trả lời đúng trong 3 giây đầu để nhận thêm +100% điểm gốc!");
+        triggerSuccessMessage("Đã kích hoạt Tốc Độ Kép!");
+        break;
+      }
+      case "intel_link": {
+        const nextQ = roundQuestionsRef.current[currentRound];
+        if (nextQ) {
+          setNextRoundHint(`Câu ${currentRound + 1}: "${nextQ.question.substring(0, 48)}..." — Đáp án đúng: [${nextQ.options[nextQ.correctIndex]}]`);
+          setHintRound(currentRound + 1);
+          setActiveCardNotification("Thấu Thị Thần Truyền: Đã mở gợi ý đáp án câu hỏi tiếp theo!");
+        } else {
+          setNextRoundHint("Đây là vòng cuối cùng của trận đấu!");
+          setHintRound(currentRound);
+          setActiveCardNotification("Thấu Thị Thần Truyền: Bạn đang ở vòng cuối cùng!");
+        }
+        triggerSuccessMessage("Đã kích hoạt Thấu Thị Thần Truyền!");
+        break;
+      }
+      case "shield_drain": {
+        setIsShieldDrainActive(true);
+        setActiveCardNotification("Giáp Hấp Thụ: Hấp thụ toàn bộ điểm của đối thủ nếu họ trả lời đúng!");
+        triggerSuccessMessage("Đã dựng Giáp Hấp Thụ!");
+        break;
+      }
+      case "mind_swap": {
+        setIsMindSwapActive(true);
+        setActiveCardNotification("Thoán Đoạt Tư Duy: Nếu bạn sai và đối thủ đúng, bạn nhận trọn điểm đối thủ!");
+        triggerSuccessMessage("Đã kích hoạt Thoán Đoạt Tư Duy!");
+        break;
+      }
+      case "mirror_force": {
+        setIsMirrorForceActive(true);
+        if (playerBlindedTime > 0) {
+          setPlayerBlindedTime(0);
+          setIsOpponentBlinded(true);
+          setOpponent((prev) => {
+            const next = prev ? { ...prev, score: Math.max(0, prev.score - 50) } : null;
+            opponentRef.current = next;
+            return next;
+          });
+          triggerSuccessMessage("Gương Phản Chiếu: Giải mù và trừ 50đ đối thủ!");
+        } else {
+          triggerSuccessMessage("Gương Phản Chiếu: Đã sẵn sàng phản hiệu ứng!");
+        }
+        setActiveCardNotification("Gương Phản Chiếu: Phản lại hiệu ứng che màn và trừ 50đ đối thủ!");
+        break;
+      }
+      case "super_nova": {
+        setScoreMultiplier(3);
+        handleUserAnswer(activeQuestion.correctIndex);
+        setActiveCardNotification("Vũ Trụ Siêu Tân Tinh: Tự động chọn đúng và x3.0 điểm vòng này!");
+        triggerSuccessMessage("Đã kích hoạt Siêu Tân Tinh!");
+        break;
+      }
+      case "shadow_step": {
+        setShadowStepRoundsLeft(2);
+        setIsOpponentSabotaged(true);
+        setActiveCardNotification("Bước Chân Phủ Bóng: Ẩn điểm số khỏi đối thủ trong 2 vòng và gây nhiễu phán đoán!");
+        triggerSuccessMessage("Đã kích hoạt Bước Chân Phủ Bóng (ẩn điểm 2 vòng)!");
+        break;
+      }
+      case "heal_aura": {
+        const oppPts = opponentRef.current?.score || 0;
+        if (userScoreRef.current < oppPts) {
+          const healed = userScoreRef.current + 20;
+          userScoreRef.current = healed;
+          setUserScore(healed);
+          setActiveCardNotification("Hào Quang Chữa Lành: Đã khôi phục +20 điểm!");
+          triggerSuccessMessage("Hào Quang Chữa Lành: +20 điểm!");
+        } else {
+          setActiveCardNotification("Hào Quang Chữa Lành: Bạn đang dẫn điểm hoặc hòa nên không cần hồi!");
+          triggerSuccessMessage("Hào Quang Chữa Lành đã kích hoạt!");
+        }
+        break;
+      }
+      case "echo_voice": {
+        setIsEchoVoiceActive(true);
+        setActiveCardNotification("Tiếng Vọng Vô Hình: Nếu đúng liên tiếp 2 vòng, thưởng thêm +10 điểm!");
+        triggerSuccessMessage("Đã kích hoạt Tiếng Vọng Vô Hình!");
+        break;
+      }
+      case "magnet_coin": {
+        setIsMagnetCoinActive(true);
+        setActiveCardNotification("Nam Châm Xu Vàng: Trả lời đúng vòng này nhận ngay +5 Xu!");
+        triggerSuccessMessage("Đã kích hoạt Nam Châm Xu Vàng!");
+        break;
+      }
+      case "venom_bite": {
+        setVenomRoundsLeft(3);
+        setActiveCardNotification("Răng Nanh Độc Tố: Đối thủ bị trừ 5đ mỗi vòng trong 3 vòng liên tiếp!");
+        triggerSuccessMessage("Đã trúng độc: đối thủ mất 5đ/vòng trong 3 vòng!");
+        break;
+      }
+      case "time_reverse": {
+        const snap = prevRoundScoresRef.current;
+        userScoreRef.current = snap.user;
+        setUserScore(snap.user);
+        setOpponent((prev) => {
+          const next = prev ? { ...prev, score: snap.opp } : null;
+          opponentRef.current = next;
+          return next;
+        });
+        setActiveCardNotification("Đảo Ngược Thời Gian: Điểm của cả hai đã quay về trạng thái vòng trước!");
+        triggerSuccessMessage("Đã đảo ngược điểm số về vòng trước!");
+        break;
+      }
+      case "mind_control": {
+        setIsMindControlActive(true);
+        setActiveCardNotification("Thao Túng Tâm Trí: Ép đối thủ chọn sai ở vòng đấu này!");
+        triggerSuccessMessage("Đã kích hoạt Thao Túng Tâm Trí!");
+        break;
+      }
+      case "dragon_breath": {
+        setOpponent((prev) => {
+          if (!prev) return null;
+          const burned = Math.floor(prev.score / 3);
+          const next = { ...prev, score: Math.max(0, prev.score - burned) };
+          opponentRef.current = next;
+          return next;
+        });
+        setActiveCardNotification("Hơi Thở Thần Long: Đã thiêu đốt 1/3 tổng điểm của đối thủ!");
+        triggerSuccessMessage("Hơi Thở Thần Long đã đốt 1/3 điểm đối thủ!");
+        break;
+      }
+      case "quantum_leap": {
+        const nextPts = userScoreRef.current + 50;
+        userScoreRef.current = nextPts;
+        setUserScore(nextPts);
+        setActiveCardNotification("Bước Nhảy Lượng Tử: +50 điểm và vượt qua vòng này an toàn!");
+        triggerSuccessMessage("Bước Nhảy Lượng Tử: +50 điểm!");
+        handleUserAnswer(activeQuestion.correctIndex);
+        break;
+      }
+      case "phoenix_rebirth": {
+        setIsPhoenixRebirthActive(true);
+        setActiveCardNotification("Phượng Hoàng Tái Sinh: Nếu chọn sai vòng này, tự động hồi sinh +100 điểm!");
+        triggerSuccessMessage("Đã kích hoạt Phượng Hoàng Tái Sinh!");
+        break;
+      }
+      case "astral_projection": {
+        setIsAstralProjectionActive(true);
+        if (opponentRef.current && !opponentRef.current.answered) {
+          simulateBotAnswer(roundQuestionsRef.current, currentRound, matchSessionRef.current);
+        }
+        setActiveCardNotification("Xuất Hồn Ngoại Nhãn: Bạn nhìn thấy lựa chọn của đối thủ trước khi chốt!");
+        triggerSuccessMessage("Đã kích hoạt Xuất Hồn Ngoại Nhãn!");
+        break;
+      }
+      case "chaos_nova": {
+        const myPts = userScoreRef.current;
+        const oppPts = opponentRef.current?.score || 0;
+        userScoreRef.current = oppPts;
+        setUserScore(oppPts);
+        setOpponent((prev) => {
+          const next = prev ? { ...prev, score: myPts } : null;
+          opponentRef.current = next;
+          return next;
+        });
+        setActiveCardNotification(`Hỗn Độn Vỡ Nát: Đã hoán đổi điểm (${myPts}đ ↔ ${oppPts}đ)!`);
+        triggerSuccessMessage("Đã hoán đổi điểm số hai bên!");
+        break;
+      }
+      case "gods_judgment": {
+        setGodsJudgmentRoundsLeft(3);
+        setActiveCardNotification("Phán Quyết Thần Thánh: Mỗi khi đối thủ sai trong 3 vòng tới, điểm của bạn x2!");
+        triggerSuccessMessage("Đã kích hoạt Phán Quyết Thần Thánh!");
+        break;
+      }
+      case "abyssal_curse": {
+        setIsAbyssalCurseActive(true);
+        setPlayerBlindedTime(0);
+        setActiveCardNotification("Lời Nguyền Vực Thẳm: Khóa toàn bộ kỹ năng phản công của đối thủ đến hết trận!");
+        triggerSuccessMessage("Đã khóa kỹ năng đối thủ!");
+        break;
+      }
+      case "cosmic_balance": {
+        const total = userScoreRef.current + (opponentRef.current?.score || 0);
+        const avg = Math.floor(total / 2);
+        userScoreRef.current = avg;
+        setUserScore(avg);
+        setOpponent((prev) => {
+          const next = prev ? { ...prev, score: avg } : null;
+          opponentRef.current = next;
+          return next;
+        });
+        setActiveCardNotification(`Cân Bằng Vũ Trụ: Điểm cả hai được chia đều về ${avg}đ!`);
+        triggerSuccessMessage(`Cân Bằng Vũ Trụ: cả hai về ${avg}đ!`);
+        break;
+      }
+      case "infinity_core": {
+        setScoreMultiplier(3);
+        setIsShieldActive(true);
+        setIsBotFrozen(true);
+        setActiveCardNotification("Lõi Năng Lượng Vô Cực: x3 điểm + Khiên + Đóng băng đối thủ!");
+        triggerSuccessMessage("Kích hoạt Lõi Năng Lượng Vô Cực!");
+        break;
+      }
+      case "reality_warp": {
+        const finalPts = userScoreRef.current + 1000;
+        userScoreRef.current = finalPts;
+        setUserScore(finalPts);
+        triggerSuccessMessage("Bẻ Cong Thực Tại: +1000 điểm và kết thúc trận đấu ngay lập tức!");
+        processMatchResults(finalPts, opponentRef.current?.score || 0);
+        return;
+      }
+      default: {
+        setScoreMultiplier((prev) => Math.max(prev, 1.5));
+        setActiveCardNotification(`${cardDef?.name || "Thẻ bổ trợ"}: Đã kích hoạt tăng sức mạnh vòng này!`);
+        triggerSuccessMessage(`Đã kích hoạt ${cardDef?.name || "thẻ bổ trợ"}!`);
+        break;
+      }
     }
 
     try {
@@ -1467,8 +1851,8 @@ export default function PKArena({ progress, selectedAvatarIdx, updateProgress, t
 
             <div className="w-full bg-slate-100 h-2 rounded-full overflow-hidden relative">
               <div 
-                className="bg-blue-600 h-full rounded-full transition-all duration-1000" 
-                style={{ width: `${(searchingTimer / 5) * 100}%` }}
+                className="bg-blue-600 h-full rounded-full transition-all duration-500" 
+                style={{ width: `${Math.min(100, (searchingTimer / 3) * 100)}%` }}
               />
             </div>
 
@@ -1485,7 +1869,21 @@ export default function PKArena({ progress, selectedAvatarIdx, updateProgress, t
         </div>
       )}
 
-      {/* 6. BATTLE SCREEN VIEW */}
+      {/* 6. BATTLE SCREEN VIEW (with safe recovery fallback so white screen is impossible) */}
+      {pkTab === "battle" && (!opponent || !roundQuestions[currentRound - 1]) && (
+        <div className="bg-white rounded-2xl p-8 border border-slate-200/90 text-center shadow-sm space-y-4 max-w-md mx-auto">
+          <h3 className="font-display font-bold text-slate-900 text-lg">Phiên đấu trường đã kết thúc hoặc chưa sẵn sàng</h3>
+          <p className="text-xs text-slate-600">Nhấn nút bên dưới để quay lại sảnh khiêu chiến và bắt đầu trận mới ngay.</p>
+          <button
+            type="button"
+            onClick={quitBattle}
+            className="px-5 py-2.5 bg-blue-600 hover:bg-blue-700 text-white font-semibold text-xs rounded-xl transition-all cursor-pointer"
+          >
+            Quay về sảnh khiêu chiến
+          </button>
+        </div>
+      )}
+
       {pkTab === "battle" && opponent && roundQuestions[currentRound - 1] && (
         <div className="space-y-5">
           
@@ -1502,9 +1900,14 @@ export default function PKArena({ progress, selectedAvatarIdx, updateProgress, t
                 <h4 className="text-sm font-bold text-slate-900 truncate">
                   {localStorage.getItem("smart_study_nickname_v2") || "Học Viên Ưu Tú"}
                 </h4>
-                <div className="flex items-center gap-1.5 mt-0.5">
+                <div className="flex items-center gap-1.5 mt-0.5 flex-wrap">
                   <span className="text-xs text-slate-500">Điểm:</span>
                   <span className="text-sm font-mono font-bold text-blue-700 tabular-nums">{userScore}đ</span>
+                  {shadowStepRoundsLeft > 0 && (
+                    <span className="text-[10px] font-bold bg-slate-800 text-white px-1.5 py-0.5 rounded-md">
+                      Ẩn điểm ({shadowStepRoundsLeft}v)
+                    </span>
+                  )}
                 </div>
               </div>
               {userChoice !== null && (
@@ -1683,9 +2086,9 @@ export default function PKArena({ progress, selectedAvatarIdx, updateProgress, t
                       <span className="leading-snug"><MathText content={option} /></span>
                     </div>
                     
-                    {roundRevealed && (
+                    {(roundRevealed || (isAstralProjectionActive && opponent.answered && opponent.choice === idx)) && (
                       <div className="flex items-center gap-1.5 shrink-0">
-                        {userChoice === idx && (
+                        {roundRevealed && userChoice === idx && (
                           <span className="text-xs bg-blue-600 text-white px-2 py-0.5 rounded-md font-semibold">
                             Bạn
                           </span>

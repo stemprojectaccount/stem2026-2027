@@ -1,6 +1,6 @@
 // Strict wake-word & bilingual command normalization for the hands-free voice assistant.
-// Requires explicitly calling "Này SmartStudy" / "Hey SmartStudy" (or the short easy alias
-// "Này Smart" / "Hey Smart" / "OK Smart") before waking up — never triggers on everyday speech.
+// Requires explicitly calling "Này Smile" / "Hey Smile" / "OK Smile" / "Smile ơi"
+// before waking up — never triggers on everyday speech.
 
 export const fold = (s: string) =>
   s
@@ -19,23 +19,17 @@ const CALL =
   "(?:nay|ne|nai|noi|hey|hay|he|hi|hai|ok|okay|o ke|alo|a lo|chao|xin chao|hello|he lo|e|oi)";
 
 // Strict wake patterns:
-// 1. Full "Này SmartStudy" / "Hey SmartStudy" / "OK SmartStudy" (plus common Chrome vi-VN & en-US mishearings of "SmartStudy")
-// 2. "SmartStudy ơi" (explicit calling particle after full name)
-// 3. Short, easy-to-say alias: "Này Smart" / "Hey Smart" / "OK Smart" (ALWAYS requires the calling prefix so bare "smart" never triggers)
-const SMARTSTUDY_VARIANTS =
-  "(?:smart ?stud(?:y|ies|i|io)|smart ?steady|smart ?buddy|smart ?story|smart ?tidy|smart ?today|smart ?daddy|smart ?tv|smart ?tivi|smart ?(?:ta|to|tu|te|da) ?(?:di|dy|ti|ty)|smart ?(?:di|dy|ti|ty)|smarty|smartly|smat ?stud(?:y|i)|smat ?(?:ta|to|tu) ?(?:di|dy|ti)|smat ?(?:di|dy)|(?:xi|si|so|xo|sa) ?(?:mat|mart|mark|mac) ?(?:ta|to|tu|te|xa|da) ?(?:di|dy|ti|ty|ni|ri|li)|(?:mat|mart|mark|mac) (?:ta|to|tu|te|xa|da) (?:di|dy|ti|ty|ni|ri|li))";
-
-const SMART_SHORT_VARIANTS =
-  "(?:smart|smat|(?:xi|si|so|xo) ?(?:mat|mart|mark))";
+// 1. "Này Smile" / "Hey Smile" / "OK Smile" (plus common Chrome vi-VN & en-US mishearings of "Smile")
+// 2. "Smile ơi" (explicit calling particle after Smile)
+const SMILE_VARIANTS =
+  "(?:smil(?:e|es|ed|ey|y)|smai|smay|xmai|s ?mai|so ?mai|xi ?mai|si ?mai|su ?mai|xa ?mai|mai|my|mile|miles|mail)";
 
 const WAKE = new RegExp(
   [
-    // Explicit call + SmartStudy (or phonetic variant)
-    `\\b${CALL} ${SMARTSTUDY_VARIANTS}(?: (?:oi|di|nha|nhe|a))?\\b`,
-    // Full SmartStudy + calling particle ("SmartStudy ơi")
-    `\\b(?:smart ?stud(?:y|ies|i)|(?:xi|si|so|xo) ?mat ?(?:ta|to|tu) ?(?:di|dy)) (?:oi|nha|nhe)\\b`,
-    // Short easy-to-recognize alias with REQUIRED calling prefix ("Này Smart", "Hey Smart", "OK Smart", "Này xì mát")
-    `\\b${CALL} ${SMART_SHORT_VARIANTS}(?: (?:oi|nha|nhe))?\\b`,
+    // Explicit call + Smile (or phonetic variant)
+    `\\b${CALL} ${SMILE_VARIANTS}(?: (?:oi|di|nha|nhe|a))?\\b`,
+    // Smile + calling particle ("Smile ơi")
+    `\\b(?:smil(?:e|es|ed|ey|y)|smai|so ?mai|xi ?mai|si ?mai) (?:oi|nha|nhe)\\b`,
   ].join("|"),
 );
 
@@ -82,7 +76,7 @@ export interface WakeMatch {
   matchedWake: string;
 }
 
-/** If the phrase contains a strict wake call ("Này SmartStudy", "Hey SmartStudy", "Này Smart", "Hey Smart"),
+/** If the phrase contains a strict wake call ("Này Smile", "Hey Smile", "OK Smile", "Smile ơi"),
  *  returns what was said after it (maybe ""); otherwise null. */
 export function afterWake(text: string): WakeMatch | null {
   const t = fold(text);
@@ -108,7 +102,7 @@ export function afterWake(text: string): WakeMatch | null {
 }
 
 /** Checks all SpeechRecognition alternatives (e.g. top 5) and returns the best wake match.
- *  Crucial for Chrome vi-VN where alternative [0] may mishear "SmartStudy" while [1..4] has the exact text. */
+ *  Crucial for Chrome vi-VN where alternative [0] may mishear "Smile" while [1..4] has the exact text. */
 export function afterWakeAlternatives(alternatives: string[]): WakeMatch | null {
   let best: WakeMatch | null = null;
   for (const alt of alternatives) {
@@ -135,10 +129,10 @@ export type DirectScrollAction = "stop" | "slower" | "faster" | null;
 export function matchActiveScrollCommand(text: string): DirectScrollAction {
   const t = normalizeSpokenCommand(text);
   if (
-    /\b(?:dung cuon|ngung cuon|tat cuon|dung lai|dung luot|ngung luot|tam dung|im lang|stop scrolling|stop scroll|pause scrolling|stop)\b/.test(
+    /\b(?:dung cuon|ngung cuon|tat cuon|dung lai|dung di|dung thoi|dung luot|ngung luot|tam dung|im lang|stop scrolling|stop scroll|pause scrolling|stop)\b/.test(
       t,
     ) ||
-    /^dung$/.test(t)
+    /^(?:dung|dung lai)$/.test(t)
   ) {
     return "stop";
   }
@@ -162,18 +156,19 @@ export function isLikelyEnglish(text: string): boolean {
   return (enWords?.length ?? 0) >= 1;
 }
 
-// --- Offline Vosk Grammar fallback (strict SmartStudy / Smart call phrases only) --------------------------
+// --- Offline Vosk Grammar fallback (strict Smile call phrases only) --------------------------
 const WAKE_PHRASES = [
-  "này mát tu đi",
-  "này mát ta đi",
-  "này xì mát",
-  "này sờ mát",
-  "này mát ơi",
+  "này sờ mai",
+  "này xì mai",
+  "này mai ơi",
+  "sờ mai ơi",
+  "này mai",
 ];
 const COMMON =
   "mở bấm vào học bài ôn tập thư viện bản đồ luyện đề trắc nghiệm trò chơi từ điển dịch vẽ hình tiện ích podcast " +
   "cửa hàng bảng vàng hồ sơ cài đặt trợ lý cuộn xuống lên chậm hơn nhanh hơn dừng lại lướt tự động kéo quay lại trở về " +
   "đóng thoát chọn đáp án a b c d đọc bài dừng đọc im lặng tạm biệt cảm ơn xong rồi tiếng anh tiếng việt " +
+  "xíu chút tí từ dừng đứng nhanh chậm gửi ngay viết nhập xoá xóa hết câu hỏi đầu cuối trang tự đọc tiếp có lệnh gì giúp " +
   "vì sao có ngày và đêm hôm nay trời đẹp quá xin chào hãy luôn mua sách bài học em là không một hai ba bốn năm " +
   "thì được cho của người với tôi bạn cái gì ở đâu khi nào bao nhiêu tại làm thế nào nước đất cây con mẹ bố thầy cô lớp " +
   "sáu bảy tám chín toán văn anh sử địa lý hóa sinh tin học tiếp theo trang chủ";
@@ -186,7 +181,7 @@ export function wakeGrammar(extraWords: string[] = []): string[] {
   return [...WAKE_PHRASES, ...words, "[unk]"];
 }
 
-/** Strict offline Vosk grammar wake match: requires calling SmartStudy / Smart first. */
+/** Strict offline Vosk grammar wake match: requires calling Smile first. */
 export function afterWakeGrammar(text: string): { cmd: string; n: number } | null {
   const w = text
     .trim()
@@ -195,11 +190,11 @@ export function afterWakeGrammar(text: string): { cmd: string; n: number } | nul
     .filter((x) => x && x !== "[unk]");
   const joined = w.join(" ");
   const patterns: [string, number][] = [
-    ["này mát tu đi", 4],
-    ["này mát ta đi", 4],
-    ["này xì mát", 3],
-    ["này sờ mát", 3],
-    ["này mát ơi", 3],
+    ["này sờ mai", 3],
+    ["này xì mai", 3],
+    ["này mai ơi", 3],
+    ["sờ mai ơi", 3],
+    ["này mai", 2],
   ];
   for (const [phrase, len] of patterns) {
     const idx = joined.indexOf(phrase);

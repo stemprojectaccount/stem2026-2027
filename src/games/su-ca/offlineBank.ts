@@ -18,10 +18,10 @@ const HISTORY_WORDS = /chiến|năm \d|nhà nước|vua|dời đô|khởi nghĩa
 
 export function offlineHistoryQuestions(grade: string): Question[] {
   const g = Number(String(grade).replace(/\D/g, "")) || 6;
-  // own grade (and earlier) first; later grades only when the pool is too small
-  const history = cluesForGrade(9).filter((c) => c.clue.topic === "Lịch sử").sort((a, b) => a.clue.grade - b.clue.grade);
-  const own = history.filter((c) => c.clue.grade <= g);
-  const picked = own.length >= 10 ? own : [...own, ...history.filter((c) => c.clue.grade > g).slice(0, 10 - own.length)];
+  // Strictly own grade (and earlier) — never leak higher-grade history into lower grades
+  const picked = cluesForGrade(g, true)
+    .filter((c) => c.clue.topic === "Lịch sử")
+    .sort((a, b) => b.clue.grade - a.clue.grade);
   const fromPlaces: Question[] = picked
     .map((c) => {
       const here = placeXY(c.place);
@@ -40,16 +40,16 @@ export function offlineHistoryQuestions(grade: string): Question[] {
         keyFact: `${c.place.name}: ${c.clue.text}`,
       };
     });
-  const fromBank: Question[] = bankQuestions("lich-su-dia-ly")
-    .filter((q) => HISTORY_WORDS.test(q.question))
+  const fromBank: Question[] = bankQuestions("lich-su-dia-ly", grade)
+    .filter((q) => HISTORY_WORDS.test(q.question) || (q.topic && /lịch sử/i.test(q.topic)))
     .map((q) => ({
       type: "multiple-choice" as const,
       text: q.question,
       options: q.options,
       correctAnswerIndex: q.correctIndex,
       explanation: q.explanation,
-      difficulty: 2,
-      topic: "Lịch sử",
+      difficulty: q.difficulty || 2,
+      topic: q.topic || `Lịch sử · Lớp ${g}`,
       hint: "Đọc kĩ câu hỏi và nhớ lại mốc thời gian quan trọng.",
       funFact: q.explanation,
       keyFact: q.question,

@@ -526,7 +526,7 @@ export default function GameHub({
     onTriggerSuccess(`Đã mua và random thành công ${pack.title} vào Người Giữ Trang!`);
   };
 
-  // --- Đổi Vật Phẩm Hỗ Trợ Học Tập SmartStudy ---
+  // --- Đổi Vật Phẩm Hỗ Trợ Học Tập Smile ---
   const handleBuyStudyItem = (item: {
     id: string;
     name: string;
@@ -582,7 +582,7 @@ export default function GameHub({
             <div>
               <div className="flex items-center gap-2 flex-wrap">
                 <h2 className="text-lg sm:text-xl font-black tracking-tight">
-                  Cửa hàng điểm thưởng SmartStudy
+                  Cửa hàng điểm thưởng Smile
                 </h2>
                 <span className="px-2.5 py-0.5 rounded-full bg-amber-400/20 border border-amber-300/40 text-amber-200 text-[11px] font-extrabold">
                   Đổi trực tiếp trong Sảnh Game
@@ -1100,7 +1100,7 @@ export default function GameHub({
                 {
                   id: "xp_booster",
                   name: "Thuốc Tinh Thông Tri Thức (+120 XP)",
-                  desc: "Cộng trực tiếp +120 Điểm XP vào hồ sơ học tập SmartStudy để thăng hạng Bảng Vàng.",
+                  desc: "Cộng trực tiếp +120 Điểm XP vào hồ sơ học tập Smile để thăng hạng Bảng Vàng.",
                   costCoins: 50,
                   bonusXp: 120,
                   badge: "+120 XP",
@@ -1259,17 +1259,23 @@ export default function GameHub({
     const bestScore = highScores[game.id] || 0;
 
     return (
-      <article key={game.id} className="ss-card flex h-full min-w-0 flex-col overflow-hidden">
+      <article key={game.id} className="ss-card ss-card-levitate ss-foil-sheen flex h-full min-w-0 flex-col overflow-hidden">
         <GameCoverArtwork theme={game.artTheme} title={game.title} vietnameseTitle={game.vietnameseTitle} showTitle={false} />
         <div className="flex flex-1 flex-col gap-3 p-4">
           <div>
-            <p className="text-xs font-semibold text-slate-600">{subjectLabelOf(game)} · {game.teamsLabel}</p>
-            <h3 className="mt-1 text-lg font-bold leading-snug text-slate-900">{game.vietnameseTitle}</h3>
+            <p className="text-xs font-semibold text-slate-600 dark:text-slate-400">{subjectLabelOf(game)} · {game.teamsLabel}</p>
+            <h3 className="mt-1 text-lg font-bold leading-snug text-slate-900 dark:text-slate-100">{game.vietnameseTitle}</h3>
           </div>
           <AccessChips a={game.access} />
-          {bestScore > 0 && <p className="text-xs font-semibold text-slate-600">Kỷ lục {bestScore}</p>}
-          <button type="button" aria-label={`Chơi ngay ${game.vietnameseTitle}`} onClick={() => handleLaunchGame(game)} className="ss-action mt-auto w-full">
-            <Play className="size-4 fill-current" aria-hidden="true" /> Chơi ngay
+          {bestScore > 0 && <p className="text-xs font-semibold text-slate-600 dark:text-slate-300 tabular-nums">Kỷ lục {bestScore}</p>}
+          <button
+            type="button"
+            aria-label={`Chơi ngay ${game.vietnameseTitle}`}
+            onClick={() => handleLaunchGame(game)}
+            className="ss-button ss-action ss-btn-sheen mt-auto w-full"
+          >
+            <Play className="size-4 fill-current ss-button__icon" aria-hidden="true" />
+            <span className="ss-button__label">Chơi ngay</span>
           </button>
         </div>
       </article>
@@ -1287,7 +1293,7 @@ export default function GameHub({
             model="/models/whale.glb"
             fallbackSrc="/mascots/whale/great.webp"
             onTap={() => setWhaleCheer((n) => n + 1)}
-            label="Cá voi SmartStudy. Bấm để cá voi nhảy cổ vũ"
+            label="Cá voi Smile. Bấm để cá voi nhảy cổ vũ"
             className="hidden h-24 w-28 shrink-0 sm:block"
           />
         </Suspense>
@@ -1317,10 +1323,9 @@ export default function GameHub({
                 handleLaunchGame(DEFAULT_GAMES[0]);
               }
             }}
-            className="ss-action-outline"
+            className="ss-button ss-action-outline"
           >
-            <ListChecks className="w-4 h-4" />
-            <span>Chọn chủ đề để ôn</span>
+            <span className="ss-button__label">Chọn chủ đề để ôn</span>
           </button>
 
           <button
@@ -1331,10 +1336,9 @@ export default function GameHub({
               setShowRewardShop((prev) => !prev);
             }}
             aria-expanded={showRewardShop}
-            className="ss-action-outline"
+            className="ss-button ss-action-outline"
           >
-            <ShoppingBag className="w-4 h-4" />
-            <span>{showRewardShop ? "Đóng cửa hàng điểm thưởng" : "Cửa hàng điểm thưởng"}</span>
+            <span className="ss-button__label">{showRewardShop ? "Đóng cửa hàng điểm thưởng" : "Cửa hàng điểm thưởng"}</span>
           </button>
         </div>
       </section>

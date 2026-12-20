@@ -1,6 +1,18 @@
 import React, { createContext, useContext, useState, useEffect, useRef, useCallback } from "react";
 import { apiUrl } from "../lib/apiBase";
 import { loudAudio } from "../lib/loudAudio";
+import { getLocalDateKey } from "../lib/progressSafe";
+import {
+  claimAudioChannel,
+  releaseAudioChannel,
+  unlockAudioOnUserGesture,
+} from "../lib/voice/audioCoordinator";
+import {
+  hasEnglishSegment,
+  prepareSpeechText,
+  speakBilingual,
+  stopBilingualSpeech,
+} from "../lib/voice/bilingualTts";
 import { PodcastEpisode, PodcastDialogueLine } from "../types";
 import { SAMPLE_PODCAST_EPISODES } from "../data/podcasts";
 
@@ -69,12 +81,7 @@ export function PodcastProvider({
   const [availableVoices, setAvailableVoices] = useState<SpeechSynthesisVoice[]>([]);
   const [hasSpeechSupport, setHasSpeechSupport] = useState<boolean>(true);
 
-  const formatDateKey = (d: Date): string => {
-    const year = d.getFullYear();
-    const month = String(d.getMonth() + 1).padStart(2, "0");
-    const day = String(d.getDate()).padStart(2, "0");
-    return `${year}-${month}-${day}`;
-  };
+  const formatDateKey = (d: Date): string => getLocalDateKey(d);
 
   // Mục tiêu tổng thời lượng nghe Podcast trong 30 ngày (mặc định 120 phút)
   const [monthlyListeningGoalMinutes, setMonthlyListeningGoalState] = useState<number>(() => {
@@ -188,11 +195,16 @@ export function PodcastProvider({
   // Voice detection & Audio cleanup
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const utteranceRef = useRef<SpeechSynthesisUtterance | null>(null);
+  const activeUtterancesRef = useRef<Set<SpeechSynthesisUtterance>>(new Set());
   const lineAdvanceTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   const activeSpeakTokenRef = useRef<number>(0);
+  const podcastChannelGenRef = useRef<number>(0);
 
   const stopAllAudio = useCallback(() => {
     activeSpeakTokenRef.current += 1;
+    releaseAudioChannel("podcast", podcastChannelGenRef.current);
+    stopBilingualSpeech();
+    activeUtterancesRef.current.clear();
     if (lineAdvanceTimerRef.current) {
       clearTimeout(lineAdvanceTimerRef.current);
       lineAdvanceTimerRef.current = null;
@@ -243,38 +255,24 @@ export function PodcastProvider({
   const speedRef = useRef<number>(playbackSpeed);
   speedRef.current = playbackSpeed;
 
-  // Chuẩn hóa ký hiệu Toán/Lý/Hóa sang lời đọc tiếng Việt tự nhiên
+  // Chuẩn hóa ký hiệu Toán/Lý/Hóa + IPA sang lời đọc tiếng Việt/song ngữ tự nhiên
   const formatSpeechTextForVietnamese = useCallback((raw: string): string => {
-    return (raw || "")
-      .replace(/\$\$([\s\S]*?)\$\$/g, " $1 ")
-      .replace(/\$([^$]+)\$/g, " $1 ")
-      .replace(/\\frac\{([^}]+)\}\{([^}]+)\}/g, "$1 phần $2")
-      .replace(/\\sqrt\{([^}]+)\}/g, "căn bậc hai của $1")
-      .replace(/\^2\b/g, " bình phương")
-      .replace(/\^3\b/g, " lập phương")
-      .replace(/\^(\d+)/g, " mũ $1")
-      .replace(/\\times|\*/g, " nhân ")
-      .replace(/\\div/g, " chia ")
-      .replace(/\\pi/gi, " pi ")
-      .replace(/>=/g, " lớn hơn hoặc bằng ")
-      .replace(/<=/g, " nhỏ hơn hoặc bằng ")
-      .replace(/!=/g, " khác ")
-      .replace(/=/g, " bằng ")
-      .replace(/\+/g, " cộng ")
-      .replace(/%/g, " phần trăm ")
-      .replace(/\bXP\b/gi, " điểm kinh nghiệm ")
-      .replace(/[*_#`~>\\]/g, " ")
-      .replace(/\s+/g, " ")
-      .trim();
+    return prepareSpeechText((raw || "").replace(/\bXP\b/gi, " điểm kinh nghiệm "));
   }, []);
 
-  // Speak a specific line with Vietnamese Cloud TTS + Web Speech fallback at a calm medium-slow pace
+  // Speak a specific line with Vietnamese Cloud TTS + Web Speech fallback at user's selected pace
   const speakLine = useCallback((episode: PodcastEpisode, lineIdx: number) => {
     stopAllAudio();
+    podcastChannelGenRef.current = claimAudioChannel("podcast", () => {
+      setIsPlaying(false);
+      isPlayingRef.current = false;
+      stopAllAudio();
+    });
     const myToken = activeSpeakTokenRef.current;
 
     if (lineIdx < 0 || lineIdx >= episode.dialogue.length) {
       setIsPlaying(false);
+      releaseAudioChannel("podcast", podcastChannelGenRef.current);
       if (lineIdx >= episode.dialogue.length) {
         markEpisodeCompleted(episode.id);
         if (onRewardXP && !episode.listened) {
@@ -286,12 +284,13 @@ export function PodcastProvider({
 
     const line: PodcastDialogueLine = episode.dialogue[lineIdx];
     const spokenText = formatSpeechTextForVietnamese(line.text);
+    const slowFlag = speedRef.current <= 0.85 ? "1" : "0";
 
     // Pre-fetch next dialogue line in background for instant transition
     if (lineIdx + 1 < episode.dialogue.length) {
       const nextLine = episode.dialogue[lineIdx + 1];
       const nextText = formatSpeechTextForVietnamese(nextLine.text);
-      const prefetchUrl = apiUrl(`/api/podcast-tts?text=${encodeURIComponent(nextText)}&speaker=${encodeURIComponent(nextLine.speaker)}&slow=1`);
+      const prefetchUrl = apiUrl(`/api/podcast-tts?text=${encodeURIComponent(nextText)}&speaker=${encodeURIComponent(nextLine.speaker)}&slow=${slowFlag}`);
       fetch(prefetchUrl).catch(() => {});
     }
 
@@ -308,6 +307,7 @@ export function PodcastProvider({
         }, 420);
       } else {
         setIsPlaying(false);
+        releaseAudioChannel("podcast", podcastChannelGenRef.current);
         setCurrentLineIndex(episode.dialogue.length - 1);
         markEpisodeCompleted(episode.id);
         if (onRewardXP && !episode.listened) {
@@ -325,6 +325,21 @@ export function PodcastProvider({
         return;
       }
 
+      if (hasEnglishSegment(spokenText, "vi")) {
+        void speakBilingual(spokenText, {
+          rate: speedRef.current,
+          defaultLang: "vi",
+          onEnd: () => advanceToNextLine(),
+          onError: () => {
+            if (myToken !== activeSpeakTokenRef.current || !isPlayingRef.current) return;
+            const wordCount = spokenText.split(/\s+/).length;
+            const estDuration = Math.max(2200, (wordCount / 2.4) * 1000);
+            lineAdvanceTimerRef.current = setTimeout(advanceToNextLine, estDuration);
+          },
+        });
+        return;
+      }
+
       try {
         window.speechSynthesis.cancel();
         window.speechSynthesis.resume();
@@ -332,13 +347,15 @@ export function PodcastProvider({
 
       const utterance = new SpeechSynthesisUtterance(spokenText);
       utteranceRef.current = utterance;
+      activeUtterancesRef.current.add(utterance);
       utterance.lang = "vi-VN";
       // Tốc độ đọc chậm vừa phải, rõ chữ (hỗ trợ từ 0.5x)
       const effectiveRate = Math.max(0.45, Math.min(1.4, (line.speaker === "Minh" ? 0.96 : 1.0) * speedRef.current));
       utterance.rate = effectiveRate;
       utterance.pitch = line.speaker === "Minh" ? 0.94 : 1.12;
 
-      const viVoices = availableVoices.filter(v => v.lang.toLowerCase().includes("vi"));
+      const voicesList = availableVoices.length > 0 ? availableVoices : window.speechSynthesis.getVoices();
+      const viVoices = voicesList.filter(v => v.lang.toLowerCase().includes("vi"));
       if (viVoices.length > 0) {
         if (line.speaker === "Minh") {
           const maleVoice =
@@ -354,10 +371,12 @@ export function PodcastProvider({
       }
 
       utterance.onend = () => {
+        activeUtterancesRef.current.delete(utterance);
         advanceToNextLine();
       };
 
       utterance.onerror = () => {
+        activeUtterancesRef.current.delete(utterance);
         if (myToken !== activeSpeakTokenRef.current || !isPlayingRef.current) return;
         const wordCount = spokenText.split(/\s+/).length;
         const estDuration = Math.max(2200, (wordCount / 2.4) * 1000);
@@ -367,9 +386,9 @@ export function PodcastProvider({
       window.speechSynthesis.speak(utterance);
     };
 
-    // Ưu tiên phát qua luồng âm thanh Tiếng Việt chuẩn (/api/podcast-tts) với tốc độ chậm vừa phải
+    // Ưu tiên phát qua luồng âm thanh Tiếng Việt chuẩn (/api/podcast-tts)
     try {
-      const ttsUrl = apiUrl(`/api/podcast-tts?text=${encodeURIComponent(spokenText)}&speaker=${encodeURIComponent(line.speaker)}&slow=1`);
+      const ttsUrl = apiUrl(`/api/podcast-tts?text=${encodeURIComponent(spokenText)}&speaker=${encodeURIComponent(line.speaker)}&slow=${slowFlag}`);
       const audio = loudAudio(ttsUrl);
       audioRef.current = audio;
       audio.preload = "auto";
@@ -377,7 +396,7 @@ export function PodcastProvider({
       (audio as any).mozPreservesPitch = true;
       (audio as any).webkitPreservesPitch = true;
 
-      // Điều chỉnh nhịp đọc chậm theo lựa chọn của người dùng (0.5x, 0.75x, 1x)
+      // Điều chỉnh nhịp đọc theo lựa chọn của người dùng (0.5x, 0.75x, 1x, 1.25x)
       const speakerFactor = line.speaker === "Minh" ? 0.98 : 1.02;
       audio.playbackRate = Math.max(0.45, Math.min(1.5, speedRef.current * speakerFactor));
 
@@ -413,7 +432,7 @@ export function PodcastProvider({
     if (currentEpisode) {
       navigator.mediaSession.metadata = new MediaMetadata({
         title: currentEpisode.title,
-        artist: "Minh và Lan · SmartStudy Podcast",
+        artist: "Minh và Lan · Smile Podcast",
         album: `${currentEpisode.subject} - ${currentEpisode.grade}`,
         artwork: [
           { src: "/favicon.ico", sizes: "96x96", type: "image/x-icon" }
@@ -428,6 +447,7 @@ export function PodcastProvider({
   }, [currentEpisode]);
 
   const playEpisode = (episode: PodcastEpisode, startLine: number = 0) => {
+    unlockAudioOnUserGesture();
     setCurrentEpisode(episode);
     setCurrentLineIndex(startLine);
     setIsPlaying(true);
@@ -443,6 +463,7 @@ export function PodcastProvider({
 
   const resumeEpisode = () => {
     if (!currentEpisode) return;
+    unlockAudioOnUserGesture();
     setIsPlaying(true);
     isPlayingRef.current = true;
     speakLine(currentEpisode, currentLineIndex);
@@ -458,6 +479,7 @@ export function PodcastProvider({
 
   const seekToLine = (lineIndex: number) => {
     if (!currentEpisode) return;
+    unlockAudioOnUserGesture();
     const bounded = Math.max(0, Math.min(lineIndex, currentEpisode.dialogue.length - 1));
     setCurrentLineIndex(bounded);
     currentLineRef.current = bounded;

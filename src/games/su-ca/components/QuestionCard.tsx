@@ -138,7 +138,7 @@ const QuestionCard: React.FC<QuestionCardProps> = React.memo(({
      }
   };
 
-  // The SmartStudy server returns ready-made audio (MP3 or WAV): let the browser decode it
+  // The Smile server returns ready-made audio (MP3 or WAV): let the browser decode it
   const processAndPlayPCM = async (base64Data: string) => {
     try {
       if (!audioContextRef.current) {

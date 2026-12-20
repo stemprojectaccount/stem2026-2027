@@ -3,6 +3,7 @@ import type { Lesson } from "../../types";
 import { SUBJECT_DEFINITIONS, detectLessonSubject } from "../LessonLibraryFilterBar";
 import { getMascotComponent } from "../CustomMascots";
 import { effectsAllowed } from "../../lib/effects";
+import { canMarkAsCompleted, loadVerifiedStudyIds } from "../../lib/knowledgeRewards";
 
 // Lesson library as a bookshelf (Task 21): one shelf per subject, one spine per lesson; CSS: .ss-shelf* / .ss-book* / .ss-fly* in src/index.css.
 // Spine colours: soft pastel with dark text (all ≥ 7:1).
@@ -36,6 +37,7 @@ interface Props {
   onRename: (lesson: Lesson) => void;
   onDelete: (lesson: Lesson) => void;
   onCreate: () => void;
+  verifiedStudyIds?: string[];
   /** loads the reader chunk so it is ready when the flight ends (no spinner flash) */
   preload: () => Promise<unknown>;
 }
@@ -60,10 +62,41 @@ function playOpen(from: HTMLElement | null, r: DOMRect, lesson: Pick<Lesson, "ti
   fly.className = "ss-fly";
   fly.setAttribute("aria-hidden", "true");
   const grade = gradeOf(lesson);
-  fly.innerHTML = `<div class="ss-fly-spread"><div class="ss-fly-book" style="left:${left}px;top:${top}px;width:${W}px;height:${H}px;--bg:${colors[0]};color:${colors[1]}"><div class="ss-fly-back ss-cover"></div><div class="ss-fly-page"><i></i><i></i><i></i><i></i><i></i><span class="ss-fly-edge"></span></div><div class="ss-fly-leaf"></div><div class="ss-fly-leaf"></div><div class="ss-fly-leaf"></div><div class="ss-fly-cover"><div class="ss-fly-front ss-cover"><span class="ss-cover-icon"></span><b class="ss-cover-label"></b><small class="ss-cover-foot"></small></div><div class="ss-fly-inside"></div></div></div></div><div class="ss-fly-flash"></div>`;
-  (fly.querySelector(".ss-cover-icon") as HTMLElement).textContent = icon;
-  (fly.querySelector(".ss-cover-label") as HTMLElement).textContent = lesson.title;
-  (fly.querySelector(".ss-cover-foot") as HTMLElement).textContent = `SmartStudy · ${grade}`;
+  const el = <K extends keyof HTMLElementTagNameMap>(tag: K, className?: string) => {
+    const node = document.createElement(tag);
+    if (className) node.className = className;
+    return node;
+  };
+  const spreadEl = el("div", "ss-fly-spread");
+  const bookEl = el("div", "ss-fly-book");
+  bookEl.style.left = `${left}px`;
+  bookEl.style.top = `${top}px`;
+  bookEl.style.width = `${W}px`;
+  bookEl.style.height = `${H}px`;
+  bookEl.style.setProperty("--bg", colors[0]);
+  bookEl.style.color = colors[1];
+
+  bookEl.appendChild(el("div", "ss-fly-back ss-cover"));
+  const pageEl = el("div", "ss-fly-page");
+  for (let i = 0; i < 5; i += 1) pageEl.appendChild(el("i"));
+  pageEl.appendChild(el("span", "ss-fly-edge"));
+  bookEl.appendChild(pageEl);
+  for (let i = 0; i < 3; i += 1) bookEl.appendChild(el("div", "ss-fly-leaf"));
+
+  const coverWrap = el("div", "ss-fly-cover");
+  const frontEl = el("div", "ss-fly-front ss-cover");
+  const iconEl = el("span", "ss-cover-icon");
+  iconEl.textContent = icon;
+  const labelEl = el("b", "ss-cover-label");
+  labelEl.textContent = lesson.title;
+  const footEl = el("small", "ss-cover-foot");
+  footEl.textContent = `Smile · ${grade}`;
+  frontEl.append(iconEl, labelEl, footEl);
+  coverWrap.append(frontEl, el("div", "ss-fly-inside"));
+  bookEl.appendChild(coverWrap);
+
+  spreadEl.appendChild(bookEl);
+  fly.append(spreadEl, el("div", "ss-fly-flash"));
   document.body.appendChild(fly);
   if (from) from.style.visibility = "hidden";
   const book = fly.querySelector(".ss-fly-book") as HTMLElement;
@@ -110,7 +143,7 @@ export function flySgkRow(row: HTMLElement, id: string, title: string): Promise<
   const r = row.getBoundingClientRect(), [sub, grade] = id.split("-");
   return new Promise((ok) => flyOpen(null, new DOMRect(r.left + 12, r.top, 36, r.height), { title, grade: `Lớp ${grade}` as Lesson["grade"] }, SGK_SUBJECT[sub] || "other", ok));
 }
-export default function Bookshelf({ lessons, getPreview, sharedBadges, onOpen, onTogglePin, onToggleComplete, onShare, onRename, onDelete, onCreate, preload }: Props) {
+export default function Bookshelf({ lessons, getPreview, sharedBadges, onOpen, onTogglePin, onToggleComplete, onShare, onRename, onDelete, onCreate, verifiedStudyIds, preload }: Props) {
   const [menu, setMenu] = useState<{ id: string; x: number; y: number } | null>(null);
   const busy = useRef(false);
   const panel = useRef<HTMLDivElement>(null);
@@ -266,14 +299,25 @@ export default function Bookshelf({ lessons, getPreview, sharedBadges, onOpen, o
           <p className="ss-book-menu-sum line-clamp-3">{cur.notes || cur.topic || prev.cleanParagraphs[0] || "Chưa có tóm tắt."}</p>
           {prev.headings.length > 0 && <p className="ss-book-menu-meta line-clamp-2">Mục: {prev.headings.join(" · ")}</p>}
           <div className="ss-book-menu-acts">
-            {[
-              ["📖 Mở bài đọc", () => onOpen(cur)],
-              [cur.pinned ? "🔖 Bỏ lưu Bookmark" : "🔖 Lưu vào Bookmarks", () => onTogglePin(cur.id)],
-              [cur.completed ? "↺ Bỏ đánh dấu đã học" : "✓ Đánh dấu đã học", () => onToggleComplete(cur.id)],
-              ["✏️ Đổi tên bài", () => onRename(cur)],
-              ["🔗 Tạo link chia sẻ", () => onShare(cur)],
-              ["🗑️ Xóa bài học", () => onDelete(cur)],
-            ].map(([label, fn], i) => (
+            {(() => {
+              const canComplete = canMarkAsCompleted({
+                alreadyCompleted: cur.completed,
+                verifiedIds: verifiedStudyIds ?? loadVerifiedStudyIds(),
+                candidateIds: [cur.id],
+              });
+              return [
+                ["📖 Mở bài đọc", () => onOpen(cur)],
+                [cur.pinned ? "🔖 Bỏ lưu Bookmark" : "🔖 Lưu vào Bookmarks", () => onTogglePin(cur.id)],
+                cur.completed
+                  ? ["↺ Bỏ đánh dấu đã học", () => onToggleComplete(cur.id)]
+                  : canComplete
+                    ? ["✓ Đánh dấu đã học", () => onToggleComplete(cur.id)]
+                    : ["🔒 Học xong bài để đánh dấu", () => onOpen(cur)],
+                ["✏️ Đổi tên bài", () => onRename(cur)],
+                ["🔗 Tạo link chia sẻ", () => onShare(cur)],
+                ["🗑️ Xóa bài học", () => onDelete(cur)],
+              ];
+            })().map(([label, fn], i) => (
               <button key={i} type="button" role="menuitem" className={i === 5 ? "is-danger" : ""} onClick={() => { setMenu(null); (fn as () => void)(); }}>
                 {label as string}
               </button>

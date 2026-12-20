@@ -1,5 +1,5 @@
 // Parent controls that live in the web UI (work on every platform):
-//  - "Giới hạn dùng SmartStudy": each sitting at most N minutes (default 30) then a short break,
+//  - "Giới hạn dùng Smile": each sitting at most N minutes (default 30) then a short break,
 //    at most M minutes a day (default 2 h). Switched on by the parent, protected by the parent PIN.
 //  - first-run setup flag, local alerts for the parent report, and the parent PIN check
 //    (native PIN on Android / Windows, a local PIN on the web).
@@ -7,7 +7,7 @@ import { StudyLockAndroid, desktopStudyLock, getStudyLockPlatform, type UsageAle
 
 export interface AppLimitConfig {
   enabled: boolean; // parent switched the app-time limit on
-  dailyMinutes: number; // SmartStudy per day (default 120)
+  dailyMinutes: number; // Smile per day (default 120)
   sessionMinutes: number; // one sitting before a break (default 30)
   breakMinutes: number; // forced rest after a sitting (default 10)
 }
@@ -69,7 +69,7 @@ export function setAppLimit(patch: Partial<AppLimitConfig>) {
   return saveControls({ appLimit: a });
 }
 
-// ---------- usage of SmartStudy itself ----------
+// ---------- usage of Smile itself ----------
 export function readTodayUsageSeconds(): number {
   try {
     return Number(JSON.parse(localStorage.getItem(USAGE_KEY_PREFIX + todayStr()) || "0")) || 0;
@@ -82,7 +82,7 @@ export function writeTodayUsageSeconds(sec: number) {
   writeJson(USAGE_KEY_PREFIX + todayStr(), sec);
 }
 
-/** Minutes of SmartStudy use for the last 7 days (oldest first). */
+/** Minutes of Smile use for the last 7 days (oldest first). */
 export function readWeekUsage(): { day: string; minutes: number }[] {
   const out: { day: string; minutes: number }[] = [];
   for (let i = 6; i >= 0; i--) {

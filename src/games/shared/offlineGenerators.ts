@@ -64,11 +64,24 @@ export function vocabItems(grade: string, unitId?: string): Promise<VocabItem[]>
   return p;
 }
 
+function hasUniqueNonEmptyOptions(options: string[]): boolean {
+  if (options.length < 4) return false;
+  const trimmed = options.map((o) => o.trim());
+  if (trimmed.some((o) => o.length === 0)) return false;
+  return new Set(trimmed).size === trimmed.length;
+}
+
 function vocabQuestion(item: VocabItem, pool: VocabItem[], grade: string, difficulty: Difficulty, reverse: boolean, rnd: () => number): GameQuestion | null {
-  const others = shuffled(pool.filter((o) => o.word !== item.word && o.meaning.toLowerCase() !== item.meaning.toLowerCase()), rnd);
-  if (others.length < 3) return null;
+  const candidates = pool.filter((o) => o.word !== item.word && o.meaning.toLowerCase() !== item.meaning.toLowerCase());
+  const samePos = item.pos ? candidates.filter((o) => o.pos === item.pos) : [];
+  const ordered = difficulty >= 2 && samePos.length >= 3
+    ? [...shuffled(samePos, rnd), ...shuffled(candidates.filter((o) => o.pos !== item.pos), rnd)]
+    : shuffled(candidates, rnd);
+  if (ordered.length < 3) return null;
   if (reverse) {
-    const options = shuffled([item.word, ...others.slice(0, 3).map((o) => o.word)], rnd);
+    const uniqWords = [...new Set(ordered.map((o) => o.word.trim()).filter((w) => w && w !== item.word.trim()))].slice(0, 3);
+    const options = shuffled([item.word.trim(), ...uniqWords], rnd);
+    if (!hasUniqueNonEmptyOptions(options)) return null;
     return {
       id: `gen-vi-${item.word}`,
       subject: "tieng-anh",
@@ -77,13 +90,14 @@ function vocabQuestion(item: VocabItem, pool: VocabItem[], grade: string, diffic
       difficulty,
       prompt: `Từ tiếng Anh nào có nghĩa là "${item.meaning}"?`,
       options,
-      correctIndex: options.indexOf(item.word),
+      correctIndex: options.indexOf(item.word.trim()),
       explanation: `${item.word} = ${item.meaning}${item.pos ? ` (${item.pos.toLowerCase()})` : ""}.`,
       source: "bank",
     };
   }
-  const uniq = [...new Set(others.map((o) => o.meaning))].slice(0, 3);
-  const options = shuffled([item.meaning, ...uniq], rnd);
+  const uniqMeanings = [...new Set(ordered.map((o) => o.meaning.trim()).filter((m) => m && m !== item.meaning.trim()))].slice(0, 3);
+  const options = shuffled([item.meaning.trim(), ...uniqMeanings], rnd);
+  if (!hasUniqueNonEmptyOptions(options)) return null;
   return {
     id: `gen-en-${item.word}`,
     subject: "tieng-anh",
@@ -92,7 +106,7 @@ function vocabQuestion(item: VocabItem, pool: VocabItem[], grade: string, diffic
     difficulty,
     prompt: `"${item.word}" nghĩa là gì?`,
     options,
-    correctIndex: options.indexOf(item.meaning),
+    correctIndex: options.indexOf(item.meaning.trim()),
     explanation: `${item.word} = ${item.meaning}.`,
     source: "bank",
   };
@@ -100,43 +114,93 @@ function vocabQuestion(item: VocabItem, pool: VocabItem[], grade: string, diffic
 
 // ---------- history & geography ----------
 function placeQuestions(grade: string, difficulty: Difficulty, rnd: () => number): GameQuestion[] {
-  return cluesForGrade(gradeNum(grade)).map((ref) => {
+  // Keep Hard (3) strictly on level-3 analytical items from CURRICULUM_BANK
+  if (difficulty === 3) return [];
+  const g = gradeNum(grade);
+  const strictClues = cluesForGrade(g, true);
+  // Prioritize own grade first; split Easy (1) vs Medium (2) cleanly with distinct clue sets / phrasing
+  const sorted = [
+    ...shuffled(strictClues.filter((c) => c.clue.grade === g), rnd),
+    ...shuffled(strictClues.filter((c) => c.clue.grade < g), rnd),
+  ];
+  const filtered = sorted.filter((ref, idx) => (difficulty === 1 ? idx % 2 === 0 : idx % 2 === 1));
+  const out: GameQuestion[] = [];
+  for (const ref of filtered) {
     const here = placeXY(ref.place);
     const others = shuffled(PLACES.filter((p) => p.id !== ref.place.id && dist(placeXY(p), here) > 8), rnd).slice(0, 3);
-    const options = shuffled([ref.place.name, ...others.map((p) => p.name)], rnd);
-    return {
-      id: `gen-place-${ref.key}`,
+    const options = shuffled([ref.place.name.trim(), ...others.map((p) => p.name.trim())], rnd);
+    if (!hasUniqueNonEmptyOptions(options)) continue;
+    const prompt = difficulty === 1
+      ? `${ref.clue.text}. Địa danh nào được nhắc tới?`
+      : `${ref.clue.text}. Sự kiện hoặc đặc điểm này gắn với địa danh nào trên bản đồ?`;
+    out.push({
+      id: `gen-place-d${difficulty}-${ref.key}`,
       subject: "lich-su-dia-ly" as GameSubject,
       grade,
       topic: `${ref.clue.topic} · Lớp ${ref.clue.grade}`,
       difficulty,
-      prompt: `${ref.clue.text}. Đó là ở đâu?`,
+      prompt,
       options,
-      correctIndex: options.indexOf(ref.place.name),
+      correctIndex: options.indexOf(ref.place.name.trim()),
       explanation: ref.clue.explain,
       source: "bank" as const,
-    };
-  });
+    });
+  }
+  return out;
 }
 
 // ---------- terms ----------
 function termQuestions(subject: GameSubject, grade: string, difficulty: Difficulty, rnd: () => number): GameQuestion[] {
-  const pairs = termPairs(subject);
+  // Keep Hard (3) strictly on level-3 application/analysis items from CURRICULUM_BANK
+  if (difficulty === 3) return [];
+  const pairs = termPairs(subject, grade);
   if (pairs.length < 4) return [];
   const out: GameQuestion[] = [];
   for (const [term, def, expl] of pairs) {
-    const others = shuffled(pairs.filter(([t]) => t !== term), rnd).slice(0, 3);
-    const o1 = shuffled([term, ...others.map(([t]) => t)], rnd);
-    out.push({ id: `gen-term-${subject}-${term}`, subject, grade, topic: "Thuật ngữ", difficulty, prompt: `${def}. Đó là gì?`, options: o1, correctIndex: o1.indexOf(term), explanation: `${term}: ${def}.${expl ? ` ${expl}` : ""}`, source: "bank" });
-    const o2 = shuffled([def, ...others.map(([, d]) => d)], rnd);
-    out.push({ id: `gen-def-${subject}-${term}`, subject, grade, topic: "Thuật ngữ", difficulty, prompt: `"${term}" là gì?`, options: o2, correctIndex: o2.indexOf(def), explanation: `${term}: ${def}.${expl ? ` ${expl}` : ""}`, source: "bank" });
+    const tClean = term.trim();
+    const dClean = def.trim();
+    const others = shuffled(pairs.filter(([t, d]) => t.trim() !== tClean && d.trim() !== dClean), rnd).slice(0, 3);
+    if (others.length < 3) continue;
+    if (difficulty === 1) {
+      // Recognition: term → definition
+      const o2 = shuffled([dClean, ...others.map(([, d]) => d.trim())], rnd);
+      if (!hasUniqueNonEmptyOptions(o2)) continue;
+      out.push({
+        id: `gen-def-${subject}-${tClean}`,
+        subject,
+        grade,
+        topic: "Thuật ngữ (Nhận biết)",
+        difficulty,
+        prompt: `"${tClean}" là gì?`,
+        options: o2,
+        correctIndex: o2.indexOf(dClean),
+        explanation: `${tClean}: ${dClean}.${expl ? ` ${expl}` : ""}`,
+        source: "bank",
+      });
+    } else if (difficulty === 2) {
+      // Recall: definition → term
+      const o1 = shuffled([tClean, ...others.map(([t]) => t.trim())], rnd);
+      if (!hasUniqueNonEmptyOptions(o1)) continue;
+      out.push({
+        id: `gen-term-${subject}-${tClean}`,
+        subject,
+        grade,
+        topic: "Thuật ngữ (Thông hiểu)",
+        difficulty,
+        prompt: `${dClean}. Đó là khái niệm nào?`,
+        options: o1,
+        correctIndex: o1.indexOf(tClean),
+        explanation: `${tClean}: ${dClean}.${expl ? ` ${expl}` : ""}`,
+        source: "bank",
+      });
+    }
   }
   return out;
 }
 
 /**
- * A batch of generated questions for a subject (different every call for maths; the full generated
- * set, shuffled, for the other subjects).
+ * A batch of generated questions for a subject (different every call for maths; grade- and
+ * difficulty-separated sets for the other subjects so Dễ / Trung bình / Khó never blur together).
  */
 export async function generatedQuestions(subject: GameSubject, grade: string, difficulty: Difficulty, count = 60, rnd: () => number = Math.random): Promise<GameQuestion[]> {
   if (subject === "toan") {
@@ -151,15 +215,23 @@ export async function generatedQuestions(subject: GameSubject, grade: string, di
     return out;
   }
   if (subject === "tieng-anh") {
+    // Hard (3) stays strictly on level-3 grammar/transformation/error questions from CURRICULUM_BANK
+    if (difficulty === 3) return [];
     const pool = await vocabItems(grade).catch(() => [] as VocabItem[]);
     const out: GameQuestion[] = [];
+    const reverse = difficulty === 2;
     for (const it of shuffled(pool, rnd).slice(0, count)) {
-      const q = vocabQuestion(it, pool, grade, difficulty, rnd() < 0.4, rnd);
+      const q = vocabQuestion(it, pool, grade, difficulty, reverse, rnd);
       if (q) out.push(q);
     }
     return out;
   }
-  if (subject === "lich-su-dia-ly") return shuffled(placeQuestions(grade, difficulty, rnd), rnd).concat(shuffled(termQuestions(subject, grade, difficulty, rnd), rnd)).slice(0, count);
+  if (subject === "lich-su-dia-ly") {
+    if (difficulty === 3) return [];
+    return shuffled(placeQuestions(grade, difficulty, rnd), rnd)
+      .concat(shuffled(termQuestions(subject, grade, difficulty, rnd), rnd))
+      .slice(0, count);
+  }
   if (subject === "wordbook") return [];
   return shuffled(termQuestions(subject, grade, difficulty, rnd), rnd).slice(0, count);
 }

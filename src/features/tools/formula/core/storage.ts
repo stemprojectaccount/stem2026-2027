@@ -26,7 +26,7 @@ export function loadStoredFormulas(): FormulaEntry[] {
     }
     const parsed = parseFormulasFromJson(raw);
     if (parsed.ok) {
-      // One-time: notebooks saved before the SmartStudy version get the added formulas too
+      // One-time: notebooks saved before the Smile version get the added formulas too
       if (!window.localStorage.getItem(EXTRA_MERGED_KEY)) {
         window.localStorage.setItem(EXTRA_MERGED_KEY, '1');
         const have = new Set(parsed.entries.map((e) => e.id));

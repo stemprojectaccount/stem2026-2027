@@ -14,9 +14,9 @@ export const OPEN_TOUR_EVENT = "smartstudy:open-tour";
 type Step = { target?: string[]; title: string; text: string };
 
 const STEPS: Step[] = [
-  { title: "Chào bạn!", text: "Mình là SmartStudy. Mình sẽ chỉ bạn các phần chính của ứng dụng nhé." },
+  { title: "Chào bạn!", text: "Mình là Smile. Mình sẽ chỉ bạn các phần chính của ứng dụng nhé." },
   { target: ['[data-tour="dashboard"]'], title: "Trang chủ", text: "Bấm vào đây để về trang chủ, xem bài đang học và tiến độ của bạn." },
-  { target: ['[data-tour="learn"]', '[data-tour="group-hoc-tap"]'], title: "Học bài và Ôn tập", text: "Trong nhóm Học tập: nhập môn học hoặc chủ đề, SmartStudy tóm tắt bài và tạo câu hỏi ôn cho bạn." },
+  { target: ['[data-tour="learn"]', '[data-tour="group-hoc-tap"]'], title: "Học bài và Ôn tập", text: "Trong nhóm Học tập: nhập môn học hoặc chủ đề, Smile tóm tắt bài và tạo câu hỏi ôn cho bạn." },
   { target: ['[data-tour="group-hoc-tap"]', '[data-tour="knowledge-map"]'], title: "Học tập", text: "Bản đồ tri thức trực quan, Podcast nghe bài học và Trợ lý AI để hỏi bài." },
   { target: ['[data-tour="group-luyen-tap"]', '[data-tour="quiz"]'], title: "Luyện tập", text: "Luyện đề, thẻ ghi nhớ Flashcard, Đấu trường với Boss và Bảng vàng xếp hạng." },
   { target: ['[data-tour="group-giai-tri"]'], title: "Giải trí", text: "Trò chơi học tập và Cửa hàng đổi phần thưởng." },
@@ -138,7 +138,7 @@ export function GuidedTour({ enabled }: { enabled: boolean }) {
   const shade = "fixed bg-slate-900/55 backdrop-blur-[3px] transition-all duration-300";
 
   return (
-    <div data-tour-root className="fixed inset-0 z-[9998]" role="dialog" aria-modal="true" aria-labelledby="tour-title" aria-describedby="tour-text">
+    <div data-tour-root className="fixed inset-0 z-[var(--z-tour,340)]" role="dialog" aria-modal="true" aria-labelledby="tour-title" aria-describedby="tour-text">
       {hole ? (
         <>
           <div className={shade} style={{ left: 0, top: 0, width: W, height: hole.y }} />
@@ -161,7 +161,7 @@ export function GuidedTour({ enabled }: { enabled: boolean }) {
           aria-label="Bỏ qua hướng dẫn"
           className="absolute right-3 top-3 flex h-9 w-9 items-center justify-center rounded-full text-slate-500 hover:bg-slate-100"
         >
-          <X className="h-4 w-4" />
+          <X className="h-4 w-4" aria-hidden="true" />
         </button>
         <div className="flex items-start gap-3 pr-8">
           {!hole && <img src="/mascots/whale/great.webp" alt="" className="h-16 w-16 shrink-0 object-contain" />}

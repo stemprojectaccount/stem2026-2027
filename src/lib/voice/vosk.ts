@@ -1,8 +1,45 @@
 // Offline Vietnamese speech recognition (Vosk, Kaldi compiled to WebAssembly). Works in the browser, the
 // desktop app and Android alike, with no network: the Web Speech API needs Google's servers and is missing
 // in Electron and the Android WebView. Model: vosk-model-small-vn-0.4 (public/models/vosk-vn.tar.gz, 32 MB).
-import { createModel, type Model } from "vosk-browser";
+import type { Model } from "vosk-browser";
+import voskScriptUrl from "vosk-browser/dist/vosk.js?url";
 import { isSpeech, nextFloor } from "./gate";
+
+type VoskGlobal = {
+  createModel: (modelUrl: string, logLevel?: number) => Promise<Model>;
+};
+
+let voskRuntimeP: Promise<VoskGlobal> | null = null;
+
+function loadVoskRuntime(): Promise<VoskGlobal> {
+  const existing = (globalThis as { Vosk?: VoskGlobal }).Vosk;
+  if (existing && typeof existing.createModel === "function") {
+    return Promise.resolve(existing);
+  }
+  if (typeof document === "undefined") {
+    return Promise.reject(new Error("Vosk speech runtime requires a browser environment."));
+  }
+  return (voskRuntimeP ??= new Promise<VoskGlobal>((resolve, reject) => {
+    const script = document.createElement("script");
+    script.src = voskScriptUrl;
+    script.async = true;
+    script.onload = () => {
+      const loaded = (globalThis as { Vosk?: VoskGlobal }).Vosk;
+      if (loaded && typeof loaded.createModel === "function") {
+        resolve(loaded);
+      } else {
+        voskRuntimeP = null;
+        reject(new Error("Failed to initialize Vosk speech runtime."));
+      }
+    };
+    script.onerror = () => {
+      voskRuntimeP = null;
+      script.remove();
+      reject(new Error("Failed to load Vosk speech script."));
+    };
+    document.head.appendChild(script);
+  }));
+}
 
 const MODEL_URL = `${import.meta.env.BASE_URL}models/vosk-vn.tar.gz`;
 // The web build (AI Studio) leaves the 32 MB model out to stay under its size limit and fetches this copy
@@ -23,10 +60,12 @@ const modelUrl = async () => {
 };
 
 export const loadSpeechModel = () =>
-  (modelP ??= modelUrl().then(createModel).catch((e) => {
-    modelP = null;
-    throw e;
-  }));
+  (modelP ??= Promise.all([loadVoskRuntime(), modelUrl()])
+    .then(([vosk, url]) => vosk.createModel(url))
+    .catch((e) => {
+      modelP = null;
+      throw e;
+    }));
 
 /** Recognises an already decoded clip (tests and self-checks). */
 export async function recogniseBuffer(buf: AudioBuffer): Promise<string> {

@@ -1,6 +1,7 @@
 // Centralized Math LaTeX-to-Vietnamese speech preprocessor, IPA stripper,
 // and bilingual (English / Vietnamese) Web Speech TTS engine.
 // Used across LessonReader, QuizArena, ConversationBoard, speakVi, and Dictionary.
+import { claimAudioChannel, releaseAudioChannel } from "./audioCoordinator";
 
 export interface SpeechSegment {
   text: string;
@@ -56,6 +57,11 @@ const COMMON_EN_WORDS = new Set([
   "today", "tomorrow", "yesterday", "morning", "afternoon", "evening", "night", "day", "week", "month", "year", "always", "usually", "often", "sometimes", "never", "every",
   "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten",
   "present", "simple", "continuous", "past", "future", "perfect", "tense", "verb", "noun", "adjective", "adverb", "sentence", "question", "answer", "example", "vocabulary", "grammar", "pronunciation", "reading", "listening", "speaking", "writing", "dialogue", "conversation", "exercise", "activity", "project", "skills", "looking", "back", "getting", "started", "closer", "communication",
+]);
+
+// Words common in unaccented Vietnamese that overlap with short English words (e.g. "ten", "nam", "me", "do", "so")
+const AMBIGUOUS_SHORT_WORDS = new Set([
+  "ten", "nam", "me", "do", "so", "ban", "may", "can", "con", "to", "in", "on", "at", "he", "an", "no", "la", "ai", "go",
 ]);
 
 /**
@@ -246,7 +252,9 @@ function convertMathSegmentToVi(raw: string): string {
   s = replaceLatexFractions(s);
   s = replaceLatexRoots(s);
 
-  // Exponents (recursive)
+  // Exponents (handle parenthesized `(x-1)^2` / `(x+1)^3` cleanly before generic caret replacement)
+  s = s.replace(/\(([^()]+)\)\s*\^\s*2(?![0-9A-Za-z])/g, (_, inner) => ` ${convertMathSegmentToVi(inner)} tất cả bình phương `);
+  s = s.replace(/\(([^()]+)\)\s*\^\s*3(?![0-9A-Za-z])/g, (_, inner) => ` ${convertMathSegmentToVi(inner)} tất cả lập phương `);
   s = replaceExponents(s);
 
   // Unicode superscripts
@@ -357,6 +365,35 @@ export function mathToViSpeech(raw: string): string {
   if (!raw) return "";
   let text = raw;
 
+  // Protect calendar dates ONLY when explicitly preceded by date words (e.g. "Ngày 17/12", "hôm 20/11")
+  // or given as full 3-part dd/mm/yyyy (e.g. "17/12/2026"), so fractions like "3/4" still read "3 phần 4".
+  const protectedDates: string[] = [];
+  text = text.replace(
+    /\b(?:(ngày|hôm|mùng|sáng|chiều|tối)\s+)?(\d{1,2})\/(\d{1,2})(?:\/(\d{2,4}))?\b/gi,
+    (match, prefix, d, m, y) => {
+      if (!prefix && !y) return match;
+      const day = Number(d);
+      const month = Number(m);
+      if (day >= 1 && day <= 31 && month >= 1 && month <= 12) {
+        const spoken = `${prefix ? `${prefix} ` : ""}${d} tháng ${m}${y ? ` năm ${y}` : ""}`;
+        const idx = protectedDates.push(spoken) - 1;
+        return `\uE000SSDATE${idx}\uE001`;
+      }
+      return match;
+    }
+  );
+
+  // Normalize common Markdown markers so TTS reads cleanly without literal asterisks/backticks/headings
+  text = text
+    .replace(/\[([^\]]+)\]\([^)]+\)/g, "$1")
+    .replace(/^\s{0,3}#{1,6}\s+/gm, "")
+    .replace(/^\s{0,3}>\s?/gm, "")
+    .replace(/\*\*([^*]+)\*\*/g, "$1")
+    .replace(/__([^_]+)__/g, "$1")
+    .replace(/(^|\s)\*([^*\n]+)\*(?=\s|[.,!?:;]|$)/g, "$1$2")
+    .replace(/(^|\s)_([^_\n]+)_(?=\s|[.,!?:;]|$)/g, "$1$2")
+    .replace(/`([^`]+)`/g, "$1");
+
   // 1. Convert display math $$...$$ and inline math $...$
   text = text.replace(/\$\$([\s\S]*?)\$\$/g, (_, inner) => ` ${convertMathSegmentToVi(inner)} `);
   text = text.replace(/\$([^$\n]+)\$/g, (_, inner) => ` ${convertMathSegmentToVi(inner)} `);
@@ -369,8 +406,10 @@ export function mathToViSpeech(raw: string): string {
     text = replaceLatexRoots(text);
   }
 
-  // Handle bare exponents `a^{m-n}`, `5^4`, `x^2`, `x^3`
+  // Handle parenthesized exponents `(x-1)^2`, `(a+b)^3` and bare exponents `a^{m-n}`, `5^4`, `x^2`, `x^3`
   if (/\^/.test(text)) {
+    text = text.replace(/\(([^()]+)\)\s*\^\s*2(?![0-9A-Za-z])/g, (_, inner) => ` ${convertMathSegmentToVi(inner)} tất cả bình phương `);
+    text = text.replace(/\(([^()]+)\)\s*\^\s*3(?![0-9A-Za-z])/g, (_, inner) => ` ${convertMathSegmentToVi(inner)} tất cả lập phương `);
     text = replaceExponents(text);
   }
 
@@ -424,25 +463,26 @@ export function mathToViSpeech(raw: string): string {
     .replace(/!=/g, " khác ");
 
   // Handle bare division colon in math formulas like `a mũ m : a mũ n`, `12 : 4`, `a:b`
-  // Only replace `:` when preceded by a number/single letter/math word AND followed by a number/single letter
   text = text.replace(
     /(\b\d+|\b[a-zA-Z]|bình phương|lập phương|mũ\s+[a-zA-Z0-9]+)\s*:\s*(\d+\b|[a-zA-Z]\b(?:\s+(?:mũ|bình phương|lập phương))?)/g,
     "$1 chia $2"
   );
 
-  // Handle bare numeric fractions `3/4`, `19/12` (NOT dates like 20/11/2026) and algebraic single-letter `a/b`
+  // Handle bare numeric fractions `3/4`, `19/12` and algebraic single-letter `a/b`
   text = text.replace(/(?<![\d/A-Za-z])(\d+)\s*\/\s*(\d+)(?![\d/A-Za-z])/g, "$1 phần $2");
   text = text.replace(/(?<![A-Za-z0-9/])([a-zA-Z])\s*\/\s*([a-zA-Z])(?![A-Za-z0-9/])/g, (match, a, b) => {
-    // Keep common abbreviations like "c/d" only in math context; avoid "w/o" or prose slashes
     if (/^[a-zA-Z]$/.test(a) && /^[a-zA-Z]$/.test(b)) {
       return `${a} phần ${b}`;
     }
     return match;
   });
 
-  // Handle bare `=`, `>`, `<`, `+`, `-` when used between math tokens (numbers, single letters, or math phrases)
-  const mathAtomL = `(?:\\d+|\\b[a-zA-Z]\\b|bình phương|lập phương|mũ\\s+[a-zA-Z0-9]+|phần\\s+[a-zA-Z0-9]+|\\))`;
-  const mathAtomR = `(?:\\d+|\\b[a-zA-Z]\\b|\\()`;
+  // Handle standalone unary negative numbers like -5 or −12 in math context before binary `-`
+  text = text.replace(/(^|[\s(\[,=<>])[-−]\s*(\d+(?:[.,]\d+)?)\b/g, "$1âm $2");
+
+  // Handle bare `=`, `>`, `<`, `+`, `-` when used between math tokens (including implicit coefficient like 2x)
+  const mathAtomL = `(?:\\d*[a-zA-Z]\\b|\\d+|bình phương|lập phương|mũ\\s+[a-zA-Z0-9]+|phần\\s+[a-zA-Z0-9]+|\\))`;
+  const mathAtomR = `(?:\\d*[a-zA-Z]\\b|\\d+|âm\\s+\\d+|\\()`;
   text = text
     .replace(new RegExp(`(${mathAtomL})\\s*=\\s*(${mathAtomR})`, "g"), "$1 bằng $2")
     .replace(new RegExp(`(${mathAtomL})\\s*>\\s*(${mathAtomR})`, "g"), "$1 lớn hơn $2")
@@ -450,7 +490,10 @@ export function mathToViSpeech(raw: string): string {
     .replace(new RegExp(`(${mathAtomL})\\s*\\+\\s*(${mathAtomR})`, "g"), "$1 cộng $2")
     .replace(new RegExp(`(${mathAtomL})\\s*[-−]\\s*(${mathAtomR})`, "g"), "$1 trừ $2");
 
-  // Final cleanup: strip any remaining raw LaTeX delimiters (`$`, `\command`, `\`, `{`, `}`)
+  // Restore protected calendar dates
+  text = text.replace(/\uE000SSDATE(\d+)\uE001/g, (_, idx) => protectedDates[Number(idx)] ?? "");
+
+  // Final cleanup: strip any remaining raw LaTeX delimiters (`$`, `\command`, `\`, `{`, `}`, `*`, `#`, `` ` ``)
   text = text
     .replace(/\\[A-Za-z]+/g, " ")
     .replace(/[$\\{}]/g, " ")
@@ -566,6 +609,21 @@ function segmentClause(clause: string, defaultLang: "vi" | "en"): SpeechSegment[
 
   const kinds = rawTokens.map((tok) => classifyWord(tok));
   const fallbackLang = classifyClause(clause, defaultLang);
+  const clauseHasVi = fallbackLang === "vi" || kinds.some((k) => k === "vi") || VI_DIACRITIC_RE.test(clause);
+
+  // Smooth ambiguous short unaccented words (like "ten", "nam", "me", "do") when sitting in a Vietnamese context
+  if (clauseHasVi) {
+    for (let i = 0; i < rawTokens.length; i++) {
+      const clean = rawTokens[i].replace(/^[^A-Za-zÀ-ỹ0-9']+|[^A-Za-zÀ-ỹ0-9']+$/g, "").toLowerCase();
+      if (AMBIGUOUS_SHORT_WORDS.has(clean)) {
+        const prevEn = i > 0 && kinds[i - 1] === "en";
+        const nextEn = i + 1 < rawTokens.length && kinds[i + 1] === "en";
+        if (!(prevEn && nextEn)) {
+          kinds[i] = "neutral";
+        }
+      }
+    }
+  }
 
   // Resolve neutral tokens by looking at nearest non-neutral neighbor (preferring previous within same punctuation group)
   const resolved: ("en" | "vi")[] = new Array(rawTokens.length);
@@ -638,7 +696,9 @@ export function hasEnglishSegment(raw: string, defaultLang: "vi" | "en" = "vi"):
 
 // ---------- Web Speech synthesis playback (bilingual, chunked, keep-alive, zero-overlap) ----------
 let bilingualToken = 0;
+let bilingualChannelGen = 0;
 let keepAliveTimer: number | null = null;
+const activeBilingualUtterances = new Set<SpeechSynthesisUtterance>();
 
 function clearBilingualKeepAlive() {
   if (keepAliveTimer !== null && typeof window !== "undefined") {
@@ -667,7 +727,9 @@ function startBilingualKeepAlive() {
 
 export function stopBilingualSpeech() {
   bilingualToken += 1;
+  releaseAudioChannel("bilingual-tts", bilingualChannelGen);
   clearBilingualKeepAlive();
+  activeBilingualUtterances.clear();
   if (typeof window !== "undefined" && "speechSynthesis" in window) {
     try {
       window.speechSynthesis.cancel();
@@ -767,9 +829,17 @@ export async function speakBilingual(
   }
 
   stopBilingualSpeech();
+  const channelGen = claimAudioChannel("bilingual-tts", stopBilingualSpeech);
+  bilingualChannelGen = channelGen;
   const token = bilingualToken;
-  const voices = await waitForSystemVoices();
-  if (token !== bilingualToken) return false;
+
+  // Fast-path synchronous voice lookup when already populated so Safari iOS keeps user-gesture activation
+  const syncVoices = window.speechSynthesis.getVoices();
+  const voices = syncVoices.length > 0 ? syncVoices : await waitForSystemVoices();
+  if (token !== bilingualToken) {
+    releaseAudioChannel("bilingual-tts", channelGen);
+    return false;
+  }
 
   const viVoice = pickVoiceForLang(voices, "vi", opts.preferredViVoice);
   const enVoice = pickVoiceForLang(voices, "en", opts.preferredEnVoice);
@@ -794,9 +864,11 @@ export async function speakBilingual(
             if (settled) return;
             settled = true;
             window.clearTimeout(guard);
+            activeBilingualUtterances.delete(u);
             resolve(val);
           };
           const u = new SpeechSynthesisUtterance(piece);
+          activeBilingualUtterances.add(u);
           u.lang = langTag;
           if (voice) u.voice = voice;
           u.rate = (seg.lang === "en" ? 0.94 : 0.96) * rate;
@@ -832,6 +904,9 @@ export async function speakBilingual(
     }
     return token === bilingualToken;
   } finally {
-    if (token === bilingualToken) clearBilingualKeepAlive();
+    if (token === bilingualToken) {
+      clearBilingualKeepAlive();
+      releaseAudioChannel("bilingual-tts", channelGen);
+    }
   }
 }

@@ -1,4 +1,4 @@
-// Student-device cards in "Khoá học tập": link to a parent account, and the SmartStudy time limit.
+// Student-device cards in "Khoá học tập": link to a parent account, and the Smile time limit.
 // Changing anything needs the parent PIN.
 import React, { useEffect, useState } from "react";
 import { CheckCircle2, Clock, Hourglass, Link2, Loader2, Unlink, Users } from "lucide-react";
@@ -95,7 +95,7 @@ export function ParentLinkCard({ studentName }: { studentName: string }) {
       ) : (
         <>
           <p className="mt-1 text-sm text-slate-600">
-            Cách dễ nhất: phụ huynh đăng nhập SmartStudy bằng Gmail của mình, chọn <b>Phụ huynh</b>, rồi <b>Thêm tài khoản của con</b> bằng Gmail của con – bạn sẽ nhận thông báo để đồng ý. Nếu không dùng Gmail, tạo mã 6 số dưới đây để phụ huynh nhập.
+            Cách dễ nhất: phụ huynh đăng nhập Smile bằng Gmail của mình, chọn <b>Phụ huynh</b>, rồi <b>Thêm tài khoản của con</b> bằng Gmail của con – bạn sẽ nhận thông báo để đồng ý. Nếu không dùng Gmail, tạo mã 6 số dưới đây để phụ huynh nhập.
           </p>
           {code ? (
             <div className="mt-3 rounded-xl bg-indigo-50 border border-indigo-200 p-4 text-center">
@@ -151,7 +151,7 @@ export function AppLimitCard({ nativePlatform }: { nativePlatform: boolean }) {
     <Card>
       <div className="flex items-center justify-between gap-3">
         <div className="min-w-0">
-          <h3 className="font-semibold text-slate-900 flex items-center gap-2"><Hourglass className="w-5 h-5 text-indigo-600" /> Giới hạn dùng SmartStudy</h3>
+          <h3 className="font-semibold text-slate-900 flex items-center gap-2"><Hourglass className="w-5 h-5 text-indigo-600" /> Giới hạn dùng Smile</h3>
           <p className="text-sm text-slate-600 mt-0.5">
             Học vừa đủ: mỗi lượt tối đa {fmt(a.sessionMinutes)} rồi nghỉ {a.breakMinutes} phút; tối đa {fmt(a.dailyMinutes)} mỗi ngày. Hết giờ, app tự đóng màn hình học (phụ huynh nhập PIN để cho thêm).
           </p>
@@ -160,7 +160,7 @@ export function AppLimitCard({ nativePlatform }: { nativePlatform: boolean }) {
           type="button"
           role="switch"
           aria-checked={a.enabled}
-          aria-label="Bật giới hạn dùng SmartStudy"
+          aria-label="Bật giới hạn dùng Smile"
           onClick={() => change({ enabled: !a.enabled })}
           className={"relative w-14 h-8 rounded-full transition-colors shrink-0 " + (a.enabled ? "bg-indigo-600" : "bg-slate-300")}
         >

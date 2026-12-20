@@ -117,7 +117,7 @@ function RoleChooser({ user, onChosen, onClose }: { user: User; onChosen: (role:
             <p className="text-sm text-slate-500 truncate">{user.email}</p>
           </div>
         </div>
-        <h2 className="mt-5 text-2xl font-bold text-slate-900">Bạn dùng SmartStudy với tư cách</h2>
+        <h2 className="mt-5 text-2xl font-bold text-slate-900">Bạn dùng Smile với tư cách</h2>
         <p className="mt-1 text-sm text-slate-600">Chọn một lần cho tài khoản này. Có thể đổi lại sau.</p>
         <div className="mt-5 space-y-3">
           <Option role="student" icon={<GraduationCap className="w-6 h-6" />} title="Học sinh" text="Học bài, luyện đề, chơi game học tập. Phụ huynh có thể mời bạn kết nối – chỉ kết nối khi bạn đồng ý." />
@@ -173,7 +173,7 @@ function InviteCard({ req, studentName, onDone }: { req: LinkRequest; studentNam
         <div className="mt-4 rounded-2xl bg-slate-50 border border-slate-200 p-4 text-sm text-slate-700">
           <p className="font-semibold text-slate-900">Nếu đồng ý, phụ huynh sẽ:</p>
           <ul className="mt-2 list-disc pl-5 space-y-1">
-            <li>Xem thời gian học trên SmartStudy, giờ chơi game, giờ dùng mạng xã hội.</li>
+            <li>Xem thời gian học trên Smile, giờ chơi game, giờ dùng mạng xã hội.</li>
             <li>Nhận cảnh báo khi bạn chơi game quá giới hạn hoặc dùng mạng xã hội liên tục quá lâu.</li>
             <li>Đặt giới hạn thời gian học, chơi game trên máy của bạn.</li>
           </ul>
@@ -291,7 +291,7 @@ export default function AccountCenter({
         pending.forEach((r) => {
           if (!seen.includes(`in:${r.id}:${r.createdAt}`)) {
             markSeen(`in:${r.id}:${r.createdAt}`);
-            notify("SmartStudy – Lời mời từ phụ huynh", `${r.parentName} muốn kết nối với tài khoản của bạn.`);
+            notify("Smile – Lời mời từ phụ huynh", `${r.parentName} muốn kết nối với tài khoản của bạn.`);
           }
         });
         setInvites(pending);
@@ -311,7 +311,7 @@ export default function AccountCenter({
             if (!linked) return;
             window.dispatchEvent(new Event("smartstudy-parent-families-changed"));
             setToast({ ok: true, text: `Đã kết nối với ${linked.studentName}. Giờ bạn có thể xem báo cáo và đặt giới hạn cho con.` });
-            notify("SmartStudy – Đã kết nối với con", `${linked.studentName} đã ghi Gmail này là Gmail của bố mẹ.`);
+            notify("Smile – Đã kết nối với con", `${linked.studentName} đã ghi Gmail này là Gmail của bố mẹ.`);
           })
         ),
       () => {}
@@ -333,10 +333,10 @@ export default function AccountCenter({
             adoptAcceptedRequest(r).then(() => window.dispatchEvent(new Event("smartstudy-parent-families-changed")));
             const name = r.studentName || r.childEmail;
             setToast({ ok: true, text: `${name} đã đồng ý kết nối. Giờ bạn có thể xem báo cáo và đặt giới hạn cho con.` });
-            notify("SmartStudy – Con đã đồng ý", `${name} đã đồng ý kết nối với tài khoản phụ huynh của bạn.`);
+            notify("Smile – Con đã đồng ý", `${name} đã đồng ý kết nối với tài khoản phụ huynh của bạn.`);
           } else if (r.status === "declined") {
             setToast({ ok: false, text: `${r.childEmail} đã từ chối lời mời kết nối.` });
-            notify("SmartStudy – Lời mời bị từ chối", `${r.childEmail} đã từ chối lời mời kết nối.`);
+            notify("Smile – Lời mời bị từ chối", `${r.childEmail} đã từ chối lời mời kết nối.`);
           }
         });
       },

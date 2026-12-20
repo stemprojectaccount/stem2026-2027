@@ -43,7 +43,7 @@ function coverTexture(b: FlyBook, px: number): THREE.CanvasTexture {
   g.strokeStyle = b.fg; g.lineWidth = 4; g.stroke();
   g.lineWidth = 2; g.beginPath(); g.roundRect(62, top - 10, W - 100, boxH + 20, 22); g.stroke();
   g.fillStyle = b.fg; shown.forEach((l, i) => g.fillText(l, W / 2 + 10, top + 20 + lh / 2 + i * lh));
-  g.font = "800 24px 'Be Vietnam Pro','Segoe UI',sans-serif"; g.fillText(`SmartStudy · ${b.grade}`, W / 2 + 10, H - 70);
+  g.font = "800 24px 'Be Vietnam Pro','Segoe UI',sans-serif"; g.fillText(`Smile · ${b.grade}`, W / 2 + 10, H - 70);
   const tex = new THREE.CanvasTexture(c);
   tex.colorSpace = THREE.SRGBColorSpace;
   return tex;

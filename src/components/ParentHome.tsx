@@ -17,7 +17,7 @@ export default function ParentHome({ user, onLogout }: { user: User; onLogout: (
             <ShieldCheck className="w-5 h-5" />
           </span>
           <div className="min-w-0 flex-1">
-            <p className="font-display font-black text-sky-950 leading-tight">SmartStudy</p>
+            <p className="font-display font-black text-sky-950 leading-tight">Smile</p>
             <p className="text-xs font-semibold text-amber-600">Tài khoản phụ huynh</p>
           </div>
           <button

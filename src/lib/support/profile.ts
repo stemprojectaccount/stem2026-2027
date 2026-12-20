@@ -34,7 +34,7 @@ export interface SupportProfile {
   softBackground: boolean;
   /** A gentle "time for a short break" note after 20 minutes of continuous study. */
   breakReminder: boolean;
-  /** Voice assistant, on by default: say "này SmartStudy" and it answers, opens screens ("mở trò chơi"),
+  /** Voice assistant, on by default: say "này Smile" and it answers, opens screens ("mở trò chơi"),
    *  scrolls, or answers study questions, so students who find tapping hard need no hands. Replaces the
    *  old voiceControl switch (off by default, so its saved false is ignored on purpose). */
   voiceAssistant: boolean;

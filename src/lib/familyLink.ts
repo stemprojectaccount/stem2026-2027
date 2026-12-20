@@ -21,7 +21,7 @@ export type AccountRole = "student" | "parent";
 /** Limits a parent can set remotely. */
 export interface ParentSettings {
   appLimitEnabled: boolean;
-  appDailyMinutes: number; // SmartStudy per day (120)
+  appDailyMinutes: number; // Smile per day (120)
   appSessionMinutes: number; // one sitting (30)
   gameDailyMinutes: number; // all games per day (180) → locked until tomorrow
   gameSessionMinutes: number;
@@ -44,7 +44,7 @@ export interface FamilyReport {
   platform: "android" | "desktop" | "web";
   device: string;
   updatedAt: number;
-  appTodayMinutes: number; // SmartStudy today
+  appTodayMinutes: number; // Smile today
   appWeek: { day: string; minutes: number }[];
   native?: UsageReport | null;
   /** "Hỗ trợ học tập" this device uses now (settings only, never a diagnosis). */
@@ -188,7 +188,7 @@ export async function sendLinkRequest(childEmailRaw: string): Promise<void> {
   const user = auth.currentUser;
   if (!user) throw new Error("Hãy đăng nhập Google trước.");
   const childEmail = childEmailRaw.trim().toLowerCase();
-  if (!isEmail(childEmail)) throw new Error("Email chưa đúng. Hãy nhập Gmail mà con dùng để đăng nhập SmartStudy.");
+  if (!isEmail(childEmail)) throw new Error("Email chưa đúng. Hãy nhập Gmail mà con dùng để đăng nhập Smile.");
   if (childEmail === (user.email || "").toLowerCase()) throw new Error("Đây là email của chính bạn. Hãy nhập email tài khoản của con.");
   const id = `${user.uid}_${childEmail.replace(/[^a-z0-9]/g, "-")}`.slice(0, 120);
   await setDoc(doc(db, "linkRequests", id), {
@@ -592,7 +592,7 @@ export async function saveChildSupport(familyId: string, profile: SupportProfile
   await updateDoc(doc(db, "families", familyId), { support: { profile, updatedAt: now, by: parentName() }, updatedAt: now });
 }
 
-/** Parent: lock the child's SmartStudy (and the computer screen on Windows) right now. */
+/** Parent: lock the child's Smile (and the computer screen on Windows) right now. */
 export async function lockChildNow(familyId: string, opts: { minutes: number; reason: string; allowStudy: boolean }) {
   const now = Date.now();
   const lock: RemoteLock = {

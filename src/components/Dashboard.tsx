@@ -1,4 +1,10 @@
 import React, { useState, useMemo, useEffect, useRef } from "react";
+import { getLocalDateKey } from "../lib/progressSafe";
+import {
+  countCompletionsOnDate,
+  countLessonsCompletedThisWeek,
+  loadNodeCompletionTimestamps,
+} from "../lib/knowledgeRewards";
 import { 
   Sparkles, 
   Calendar, 
@@ -205,10 +211,16 @@ export default function Dashboard({
     } catch {}
   };
 
-  const completedLessonsCount = useMemo(() => {
-    const fromList = lessons.filter((l) => l.completed).length;
-    return fromList > 0 ? fromList : (progress.lessonsCompletedCount || 0);
-  }, [lessons, progress.lessonsCompletedCount]);
+  const nodeCompletionTimestamps = useMemo(
+    () => loadNodeCompletionTimestamps(),
+    [lessons, progress.completedNodeIds, progress.lessonsCompletedCount]
+  );
+
+  // Count ONLY lessons/nodes completed during the current Monday-Sunday week
+  const completedLessonsCount = useMemo(
+    () => countLessonsCompletedThisWeek(lessons, nodeCompletionTimestamps),
+    [lessons, nodeCompletionTimestamps]
+  );
 
   // Primary Anchor Lesson (In-progress or next up)
   const currentActiveLesson = useMemo(() => {
@@ -259,9 +271,9 @@ export default function Dashboard({
   });
 
   const addTodayStudyMinutes = (addedMins: number) => {
-    const todayKey = new Date().toISOString().split("T")[0];
+    const todayKey = getLocalDateKey();
     setStudyMinutesByDate((prev) => {
-      const current = prev[todayKey] ?? 35;
+      const current = prev[todayKey] ?? 0;
       const updated = {
         ...prev,
         [todayKey]: Math.max(0, current + addedMins)
@@ -433,13 +445,15 @@ export default function Dashboard({
     for (let i = 6; i >= 0; i--) {
       const d = new Date(today);
       d.setDate(today.getDate() - i);
-      const isoKey = d.toISOString().split("T")[0];
+      const isoKey = getLocalDateKey(d);
       const dateStr = `${d.getDate()}/${d.getMonth() + 1}`;
       const shortDay = shortWeekdays[d.getDay()];
       const fullDay = fullWeekdays[d.getDay()];
       const isToday = i === 0;
       const minutes = studyMinutesByDate[isoKey] ?? 0;
       const metTarget = minutes >= dailyStudyTargetMins;
+
+      const dailyCompleted = countCompletionsOnDate(lessons, isoKey, nodeCompletionTimestamps);
 
       data.push({
         isoKey,
@@ -448,14 +462,14 @@ export default function Dashboard({
         fullDateLabel: `${fullDay}, ngày ${dateStr}`,
         minutes,
         "Thời gian học (phút)": minutes,
-        "Bài hoàn thành": 0, // completions are not logged per day
+        "Bài hoàn thành": dailyCompleted,
         targetMinutes: dailyStudyTargetMins,
         isToday,
         metTarget
       });
     }
     return data;
-  }, [studyMinutesByDate, dailyStudyTargetMins]);
+  }, [studyMinutesByDate, dailyStudyTargetMins, lessons, nodeCompletionTimestamps]);
 
   const weeklyProgressSummary = useMemo(() => {
     const totalMinutes = weeklyStudyDailyData.reduce((acc, item) => acc + item.minutes, 0);
@@ -482,7 +496,7 @@ export default function Dashboard({
       for (let i = 0; i < 7; i++) {
         const d = new Date();
         d.setDate(d.getDate() - weeksAgo * 7 - i);
-        total += studyMinutesByDate[d.toISOString().split("T")[0]] ?? 0;
+        total += studyMinutesByDate[getLocalDateKey(d)] ?? 0;
       }
       return total;
     };
@@ -621,7 +635,7 @@ export default function Dashboard({
   const questTab = activeDailyQuest?.text.includes("bài học") ? "learn" : "quiz";
 
   return (
-    <div data-dashboard className="space-y-6 pb-12">
+    <div data-dashboard className="space-y-6 pb-12 min-w-0 max-w-full overflow-x-clip">
       <section aria-labelledby="ss-hero-title" className="ss-card ss-mint-panel grid items-center gap-4 overflow-hidden p-5 sm:grid-cols-[minmax(0,1fr)_auto] sm:p-7">
         <div className="min-w-0">
           <h1 id="ss-hero-title" className="ss-page-title">{greeting}, {studentName}!</h1>
@@ -704,7 +718,7 @@ export default function Dashboard({
             </div>
             {dailyQuests.length === 0 && <p className="py-3 text-sm text-slate-600">Chưa có nhiệm vụ hôm nay.</p>}
             {dailyQuests.map((q) => (
-              <div key={q.id} className="flex items-center gap-3 py-3 border-b border-dashed border-slate-200 last:border-0">
+              <div key={q.id} data-reward-anchor={q.id} className="flex items-center gap-3 py-3 border-b border-dashed border-slate-200 last:border-0">
                 <span
                   className={`w-[26px] h-[26px] rounded-[9px] grid place-items-center shrink-0 border-2 ${q.completed ? "text-white" : "border-slate-200"}`}
                   style={q.completed ? { background: "#15803D", borderColor: "#15803D" } : undefined}
@@ -719,6 +733,7 @@ export default function Dashboard({
                 {q.completed && !q.claimed && onClaimQuest ? (
                   <button
                     type="button"
+                    data-claim-quest={q.id}
                     onClick={() => onClaimQuest(q.id)}
                     className="ss-press min-h-9 px-3 rounded-lg bg-[#FBBF24] text-xs font-bold shrink-0 cursor-pointer"
                     style={{ color: "#1F2937" }}
@@ -766,7 +781,7 @@ export default function Dashboard({
             className="hover:text-slate-900 cursor-pointer transition-colors font-semibold text-slate-700"
             onClick={() => onSelectTab("dashboard")}
           >
-            SmartStudy
+            Smile
           </span>
           <span className="text-slate-300">/</span>
           <span className="breadcrumb-wrap text-slate-900 font-bold lg:truncate">Tổng quan học tập và Lộ trình</span>
@@ -1770,7 +1785,7 @@ export default function Dashboard({
             </div>
           </div>
 
-          {/* TOOL 3: LỜI KHUYÊN SƯ PHẠM SMARTSTUDY */}
+          {/* TOOL 3: LỜI KHUYÊN SƯ PHẠM SMILE */}
           <div className="bg-slate-50 rounded-2xl border border-slate-200/80 p-5 space-y-2">
             <div className="flex items-center gap-2 text-slate-700 text-xs font-bold">
               <Compass className="w-4 h-4 text-blue-600" />
@@ -1780,7 +1795,7 @@ export default function Dashboard({
               Tự nhớ lại kiến thức vừa học (Active Recall) kết hợp ôn tập ngắt quãng qua thẻ Flashcard giúp bạn ghi nhớ công thức và từ vựng bền vững hơn gấp 3 lần so với chỉ đọc lại sách.
             </p>
             <div className="text-right">
-              <span className="text-[10px] font-semibold text-slate-400">— Gợi ý học tập SmartStudy</span>
+              <span className="text-[10px] font-semibold text-slate-400">— Gợi ý học tập Smile</span>
             </div>
           </div>
 

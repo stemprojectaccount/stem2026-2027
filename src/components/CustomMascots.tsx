@@ -19,7 +19,7 @@ export const BrandLogo: React.FC<{ className?: string; size?: number; tagline?: 
       <div className="flex flex-col text-left">
         <div className="flex items-center gap-1.5">
           <span className="font-extrabold text-base tracking-tight text-slate-900 font-display leading-none">
-            Smart<span className="text-blue-600">Study</span>
+            Smile
           </span>
         </div>
         {tagline && (
@@ -699,7 +699,7 @@ export const ShopItemIcon: React.FC<{ itemId: string; emoji?: string; size?: num
 };
 
 export type WhaleMood = "hello" | "great" | "thinking" | "rest";
-/** Cá voi SmartStudy với 4 biểu cảm. */
+/** Cá voi Smile với 4 biểu cảm. */
 export const WhaleMascot: React.FC<{ mood?: WhaleMood; size?: number; className?: string }> = ({ mood = "hello", size = 64, className = "" }) => (
   <img
     src={`/mascots/whale/${mood}.webp`}

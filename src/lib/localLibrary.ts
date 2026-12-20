@@ -1,4 +1,4 @@
-// Windows app: keeps the student's study content as ordinary files in Documents\SmartStudy
+// Windows app: keeps the student's study content as ordinary files in Documents\Smile
 // (or the folder they chose), so it is on their own computer, readable without the app, and
 // survives reinstalling. Main-process side: desktop/localData.ts.
 //
@@ -127,7 +127,7 @@ interface QuickNote {
 }
 
 function notesMarkdown(notes: QuickNote[]): string {
-  const lines = ["# Ghi chú nhanh SmartStudy", ""];
+  const lines = ["# Ghi chú nhanh Smile", ""];
   if (!notes.length) lines.push("_(Chưa có ghi chú nào)_");
   notes.forEach((n) => {
     lines.push(`## ${n.contextLabel || "Ghi chú"}${n.createdAt ? ` · ${n.createdAt}` : ""}`, "", n.content || "", "");
@@ -163,7 +163,7 @@ function snapshot(): string {
     const v = localStorage.getItem(k);
     if (v !== null) data[k] = v;
   });
-  return JSON.stringify({ app: "SmartStudy", kind: "backup", version: 1, createdAt: new Date().toISOString(), data }, null, 1);
+  return JSON.stringify({ app: "Smile", kind: "backup", version: 1, createdAt: new Date().toISOString(), data }, null, 1);
 }
 
 export async function backupNow(): Promise<string | null> {
@@ -186,7 +186,7 @@ export async function listBackups(): Promise<LocalFileEntry[]> {
 /** Puts a backup back. The page must reload afterwards so every screen re-reads its data. */
 export async function restoreBackup(name: string): Promise<number> {
   const bridge = localData();
-  if (!bridge) throw new Error("Chỉ dùng được trong app SmartStudy cho Windows.");
+  if (!bridge) throw new Error("Chỉ dùng được trong app Smile cho Windows.");
   const raw = await bridge.readFile("backups", name);
   if (!raw) throw new Error("Không đọc được file sao lưu.");
   let parsed: { app?: string; kind?: string; data?: Record<string, unknown> };
@@ -195,7 +195,7 @@ export async function restoreBackup(name: string): Promise<number> {
   } catch {
     throw new Error("File sao lưu bị hỏng.");
   }
-  if (parsed.app !== "SmartStudy" || parsed.kind !== "backup" || !parsed.data || typeof parsed.data !== "object") throw new Error("Đây không phải file sao lưu SmartStudy.");
+  if ((parsed.app !== "Smile" && parsed.app !== "SmartStudy") || parsed.kind !== "backup" || !parsed.data || typeof parsed.data !== "object") throw new Error("Đây không phải file sao lưu Smile.");
   // keep a copy of the current state first, so a restore can be undone
   await bridge.writeFile("backups", `truoc-khi-khoi-phuc-${Date.now()}.json`, snapshot());
   let n = 0;

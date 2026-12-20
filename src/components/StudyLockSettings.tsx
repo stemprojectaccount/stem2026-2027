@@ -148,7 +148,7 @@ function SocialCard({ status, onChange }: { status: { socialWarnMinutes: number 
         <h3 className="font-semibold text-slate-900">Mạng xã hội và xem video</h3>
       </div>
       <p className="text-sm text-slate-600 mt-1">
-        TikTok, YouTube, Messenger, Facebook, Zalo… <b>không bị khoá cứng</b>, nhưng nếu con dùng liên tục quá lâu (mặc định 4 giờ), SmartStudy nhắc nghỉ và báo về cho phụ huynh.
+        TikTok, YouTube, Messenger, Facebook, Zalo… <b>không bị khoá cứng</b>, nhưng nếu con dùng liên tục quá lâu (mặc định 4 giờ), Smile nhắc nghỉ và báo về cho phụ huynh.
       </p>
       <div className="mt-3 divide-y divide-slate-100">
         <SelectRow label="Nhắc nghỉ khi dùng liên tục" icon={<Clock className="w-5 h-5 text-indigo-600" />} value={status.socialWarnMinutes || 240} options={[120, 180, 240, 270, 300]} onChange={(v) => onChange({ socialWarnMinutes: v })} />
@@ -166,9 +166,9 @@ function ReportModal({ onClose, load }: { onClose: () => void; load: () => Promi
   }, [load]);
 
   const reportText = (r: UsageReport) => {
-    const line = (c: UsageReport["today"]) => `Học (SmartStudy): ${fmtMin(c.studyMinutes)} · Game: ${fmtMin(c.gameMinutes)} · Mạng xã hội: ${fmtMin(c.socialMinutes)}`;
+    const line = (c: UsageReport["today"]) => `Học (Smile): ${fmtMin(c.studyMinutes)} · Game: ${fmtMin(c.gameMinutes)} · Mạng xã hội: ${fmtMin(c.socialMinutes)}`;
     return [
-      `BÁO CÁO HOẠT ĐỘNG – SmartStudy (${new Date().toLocaleString("vi-VN")})`,
+      `BÁO CÁO HOẠT ĐỘNG – Smile (${new Date().toLocaleString("vi-VN")})`,
       "",
       `Hôm nay: ${line(r.today)}`,
       `7 ngày qua: ${line(r.week)}`,
@@ -183,7 +183,7 @@ function ReportModal({ onClose, load }: { onClose: () => void; load: () => Promi
   const sendEmail = () => {
     if (!report) return;
     const to = report.parentEmail ? encodeURIComponent(report.parentEmail) : "";
-    const subject = encodeURIComponent("Báo cáo hoạt động SmartStudy");
+    const subject = encodeURIComponent("Báo cáo hoạt động Smile");
     const body = encodeURIComponent(reportText(report));
     window.location.href = `mailto:${to}?subject=${subject}&body=${body}`;
   };
@@ -255,7 +255,7 @@ function ReportModal({ onClose, load }: { onClose: () => void; load: () => Promi
 const loadAndroidReport = () => StudyLockAndroid.getReport();
 const loadDesktopReport = async () => {
   const b = desktopStudyLock();
-  if (!b?.getReport) throw new Error("Bản SmartStudy này chưa có báo cáo. Hãy cập nhật bản mới.");
+  if (!b?.getReport) throw new Error("Bản Smile này chưa có báo cáo. Hãy cập nhật bản mới.");
   return b.getReport();
 };
 
@@ -290,7 +290,7 @@ function KioskCard({ status, kiosk, pin, onChange, onRefresh }: { status: Androi
         <h3 className="font-semibold text-slate-900">Khoá chặt: ghim màn hình học</h3>
       </div>
       <p className="text-sm text-slate-600 mt-1">
-        Khi đến giờ học, SmartStudy <b>ghim màn hình</b> để con không thoát ra chơi game được cho tới khi học xong hoặc phụ huynh nhập PIN.
+        Khi đến giờ học, Smile <b>ghim màn hình</b> để con không thoát ra chơi game được cho tới khi học xong hoặc phụ huynh nhập PIN.
       </p>
 
       <div className="mt-3 flex items-center justify-between gap-3">
@@ -308,7 +308,7 @@ function KioskCard({ status, kiosk, pin, onChange, onRefresh }: { status: Androi
         </p>
         <p className="text-sm text-slate-600 mt-1">
           {kiosk.deviceOwner
-            ? "Ghim màn hình không có cách thoát bằng cử chỉ, và có thể chặn gỡ cài đặt SmartStudy khi đang khoá."
+            ? "Ghim màn hình không có cách thoát bằng cử chỉ, và có thể chặn gỡ cài đặt Smile khi đang khoá."
             : "Không có Device Owner, con vẫn có thể thoát ghim bằng cách giữ đồng thời nút Quay lại + Tổng quan. Bật Device Owner để khoá chắc hơn."}
         </p>
 
@@ -328,7 +328,7 @@ function KioskCard({ status, kiosk, pin, onChange, onRefresh }: { status: Androi
             <p>Device Owner chỉ đặt được <b>một lần trên máy mới cài / vừa khôi phục cài đặt gốc</b> (chưa thêm tài khoản Google nào), bằng máy tính có cài ADB:</p>
             <ol className="list-decimal pl-5 space-y-1">
               <li>Trên điện thoại: bật <b>Tuỳ chọn nhà phát triển</b> → <b>Gỡ lỗi USB</b>.</li>
-              <li>Cài SmartStudy, <b>chưa đăng nhập tài khoản Google nào trên máy</b>.</li>
+              <li>Cài Smile, <b>chưa đăng nhập tài khoản Google nào trên máy</b>.</li>
               <li>Nối cáp vào máy tính rồi chạy lệnh:</li>
             </ol>
             <div className="flex items-center gap-2 rounded-lg bg-slate-900 text-slate-100 p-2 font-mono text-xs overflow-x-auto">
@@ -365,8 +365,8 @@ function WebGamesCard({ status, onChange }: { status: AndroidLockStatus; onChang
             {status.accessibility ? <CheckCircle2 className="w-5 h-5" /> : <AlertTriangle className="w-5 h-5" />}
           </span>
           <div className="flex-1 min-w-0">
-            <p className="font-medium text-slate-900">Quyền Trợ năng “SmartStudy – Chặn web game”</p>
-            <p className="text-sm text-slate-600">Cần bật để đọc địa chỉ trang web trên thanh địa chỉ. SmartStudy không đọc nội dung trang, tin nhắn hay mật khẩu.</p>
+            <p className="font-medium text-slate-900">Quyền Trợ năng “Smile – Chặn web game”</p>
+            <p className="text-sm text-slate-600">Cần bật để đọc địa chỉ trang web trên thanh địa chỉ. Smile không đọc nội dung trang, tin nhắn hay mật khẩu.</p>
             {!status.accessibility && (
               <button type="button" onClick={() => setShowHelp((s) => !s)} className="mt-1 min-h-[44px] text-sm font-semibold text-indigo-700">
                 {showHelp ? "Ẩn hướng dẫn" : "Xem cách bật"}
@@ -374,7 +374,7 @@ function WebGamesCard({ status, onChange }: { status: AndroidLockStatus; onChang
             )}
             {showHelp && !status.accessibility && (
               <ol className="mt-1 text-sm text-slate-700 list-decimal pl-5 space-y-1 bg-slate-50 rounded-lg p-3">
-                <li>Bấm <b>Mở cài đặt Trợ năng</b> → tìm <b>Ứng dụng đã cài đặt</b> (hoặc “Dịch vụ đã tải xuống”) → <b>SmartStudy – Chặn web game</b> → bật.</li>
+                <li>Bấm <b>Mở cài đặt Trợ năng</b> → tìm <b>Ứng dụng đã cài đặt</b> (hoặc “Dịch vụ đã tải xuống”) → <b>Smile – Chặn web game</b> → bật.</li>
                 <li>Nếu mục bị mờ hoặc báo “Cài đặt bị hạn chế”: bấm <b>Mở thông tin ứng dụng</b> → dấu <b>⋮</b> góc trên → <b>Cho phép cài đặt bị hạn chế</b>, rồi làm lại bước 1.</li>
               </ol>
             )}
@@ -507,7 +507,7 @@ function AndroidSettings() {
   return (
     <div className="space-y-4">
       <Card>
-        <h3 className="font-semibold text-slate-900 mb-3">1. Cấp quyền cho SmartStudy</h3>
+        <h3 className="font-semibold text-slate-900 mb-3">1. Cấp quyền cho Smile</h3>
         <ul className="space-y-3">
           {perms.map((p) => (
             <li key={p.title} className="flex items-start gap-3">
@@ -524,7 +524,7 @@ function AndroidSettings() {
         </ul>
         {!status.usageAccess && (
           <p className="mt-3 text-sm text-slate-600 bg-slate-50 rounded-lg p-3">
-            Nếu mục SmartStudy bị mờ không bật được (Android 13 trở lên với app cài từ file APK): vào <b>Cài đặt → Ứng dụng → SmartStudy</b>, bấm dấu <b>⋮</b> góc trên → <b>Cho phép cài đặt bị hạn chế</b>, rồi quay lại bật.
+            Nếu mục Smile bị mờ không bật được (Android 13 trở lên với app cài từ file APK): vào <b>Cài đặt → Ứng dụng → Smile</b>, bấm dấu <b>⋮</b> góc trên → <b>Cho phép cài đặt bị hạn chế</b>, rồi quay lại bật.
           </p>
         )}
       </Card>
@@ -667,7 +667,7 @@ function DesktopSettings() {
           <div>
             <h3 className="font-semibold text-slate-900">Bật khoá học tập trên máy tính</h3>
             <p className="text-sm text-slate-600">
-              Đến giờ, SmartStudy tự mở toàn màn hình và không cho thoát cho tới khi trả lời đúng 5 câu, học bài, làm quiz và học đủ thời gian quy định.
+              Đến giờ, Smile tự mở toàn màn hình và không cho thoát cho tới khi trả lời đúng 5 câu, học bài, làm quiz và học đủ thời gian quy định.
             </p>
           </div>
           <Toggle label="Bật khoá học tập" checked={state.enabled} disabled={!state.enabled && !state.hasPin} onChange={(v) => save({ enabled: v })} />
@@ -700,7 +700,7 @@ function DesktopSettings() {
         <div className="flex items-center justify-between gap-3">
           <div className="min-w-0">
             <h3 className="font-semibold text-slate-900 flex items-center gap-2"><BarChart3 className="w-5 h-5 text-indigo-600" /> Báo cáo hoạt động</h3>
-            <p className="text-sm text-slate-600">Thời gian học trên SmartStudy, chơi game, dùng mạng xã hội hôm nay và 7 ngày qua. Đã kết nối phụ huynh thì báo cáo tự gửi lên tài khoản phụ huynh.</p>
+            <p className="text-sm text-slate-600">Thời gian học trên Smile, chơi game, dùng mạng xã hội hôm nay và 7 ngày qua. Đã kết nối phụ huynh thì báo cáo tự gửi lên tài khoản phụ huynh.</p>
           </div>
           <button type="button" onClick={() => setShowReport(true)} className="min-h-[44px] px-4 rounded-lg bg-indigo-600 text-white text-sm font-semibold shrink-0">Xem báo cáo</button>
         </div>
@@ -733,7 +733,7 @@ function DesktopSettings() {
       }} />
       <p className="text-sm text-slate-600 flex gap-2">
         <AlertTriangle className="w-4 h-4 shrink-0 mt-0.5 text-amber-600" />
-        Khi khoá đang bật, đóng cửa sổ SmartStudy sẽ thu nhỏ xuống khay hệ thống (góc phải thanh Taskbar) để khoá vẫn hoạt động. Thoát hẳn cần mã PIN.
+        Khi khoá đang bật, đóng cửa sổ Smile sẽ thu nhỏ xuống khay hệ thống (góc phải thanh Taskbar) để khoá vẫn hoạt động. Thoát hẳn cần mã PIN.
       </p>
       {error && <p role="alert" className="text-red-600 text-sm">{error}</p>}
     </div>
@@ -760,10 +760,10 @@ export default function StudyLockSettings({ onNavigateTab, studentName = "" }: {
       {platform === "web" && (
         <Card>
           <h3 className="font-semibold text-slate-900">Khóa ứng dụng theo thiết bị</h3>
-          <p className="text-slate-600 mt-1">Trên web, bạn có thể xem hướng dẫn và quản lý các tính năng phụ huynh có sẵn. Để khóa ứng dụng hoặc yêu cầu học trước khi dùng máy, mở bản SmartStudy phù hợp với thiết bị.</p>
+          <p className="text-slate-600 mt-1">Trên web, bạn có thể xem hướng dẫn và quản lý các tính năng phụ huynh có sẵn. Để khóa ứng dụng hoặc yêu cầu học trước khi dùng máy, mở bản Smile phù hợp với thiết bị.</p>
           <ul className="mt-3 space-y-2 text-slate-700">
             <li className="flex gap-2"><Smartphone className="w-5 h-5 text-teal-700 shrink-0" /><span><b>Android.</b> Chọn ứng dụng cần khóa và đặt giới hạn theo ngày. Với ứng dụng được chọn, học sinh phải trả lời đúng 5 câu để mở. Một số ứng dụng có thể chỉ được nhắc nghỉ.</span></li>
-            <li className="flex gap-2"><Monitor className="w-5 h-5 text-teal-700 shrink-0" /><span><b>Windows.</b> Khi đến giờ đã đặt, SmartStudy yêu cầu trả lời đúng 5 câu, đọc bài, làm bài trắc nghiệm và học đủ thời gian quy định.</span></li>
+            <li className="flex gap-2"><Monitor className="w-5 h-5 text-teal-700 shrink-0" /><span><b>Windows.</b> Khi đến giờ đã đặt, Smile yêu cầu trả lời đúng 5 câu, đọc bài, làm bài trắc nghiệm và học đủ thời gian quy định.</span></li>
             <li className="flex gap-2"><AlertTriangle className="w-5 h-5 text-amber-600 shrink-0" /><span><b>iPhone.</b> Đặt giới hạn ứng dụng từ <b>Cài đặt → Thời gian sử dụng</b> trên điện thoại.</span></li>
           </ul>
           {onNavigateTab && (

@@ -24,9 +24,14 @@ import { compactLessons } from '../lib/sgk';
 import {
   LAST_SYNCED_UID_KEY,
   createDefaultProgress,
+  getOrCreateGuestSessionId,
+  hasMergedGuestSession,
+  markMergedGuestSession,
   mergeGuestAndCloudLessons,
   mergeGuestAndCloudProgress,
   purgeAccountScopedStorage,
+  safeParseJson,
+  safeStorageSet,
   sanitizeLessons,
   sanitizeProgress,
 } from '../lib/progressSafe';
@@ -166,11 +171,11 @@ export function useFirestoreSync(
         doc(db, 'users', activeUser.uid),
         {
           uid: activeUser.uid,
-          displayName: progToSave.displayName || activeUser.displayName || 'Học sinh SmartStudy',
+          displayName: progToSave.displayName || activeUser.displayName || 'Học sinh Smile',
           email: activeUser.email || '',
           photoURL: getSafeTopLevelPhotoURL(progToSave.avatarUrl, activeUser.photoURL),
           grade: progToSave.grade || 'Lớp 6',
-          school: progToSave.school || 'THCS SmartStudy',
+          school: progToSave.school || 'THCS Smile',
           lessons: compactLessons(lessonsToSave),
           progress: progToSave,
           ...supportField(),
@@ -277,8 +282,9 @@ export function useFirestoreSync(
               : []
           );
 
-          // On Guest -> Logged-in Account first load, MERGE highest progress & union lessons instead of overwriting!
-          const shouldMergeGuest = !didFirstSnapshot && isGuestUpgrade && (
+          // On Guest -> Logged-in Account first load, MERGE highest progress & union lessons once per guest session
+          const guestSessionId = getOrCreateGuestSessionId();
+          const shouldMergeGuest = !didFirstSnapshot && isGuestUpgrade && !hasMergedGuestSession(user.uid, guestSessionId) && (
             currentLocalProgress.points > 0 ||
             currentLocalProgress.lessonsCompletedCount > 0 ||
             (currentLocalProgress.completedNodeIds?.length || 0) > 0 ||
@@ -291,9 +297,7 @@ export function useFirestoreSync(
 
           setLocalLessons(resolvedLessons);
           latestLessonsRef.current = resolvedLessons;
-          try {
-            localStorage.setItem('smart_study_lessons_v2', JSON.stringify(compactLessons(resolvedLessons)));
-          } catch {}
+          safeStorageSet('smart_study_lessons_v2', compactLessons(resolvedLessons));
 
           const cloudProgress = sanitizeProgress(data.progress);
           const recentlyUpdatedAvatarLocally = Date.now() - lastLocalAvatarUpdateAtRef.current < 15000;
@@ -316,28 +320,25 @@ export function useFirestoreSync(
 
           const resolvedProgress: UserProgress = {
             ...baseProgress,
-            displayName: data.displayName || baseProgress.displayName || (!isAccountSwitch ? currentLocalProgress.displayName : '') || (user.displayName || 'Học sinh SmartStudy'),
+            displayName: data.displayName || baseProgress.displayName || (!isAccountSwitch ? currentLocalProgress.displayName : '') || (user.displayName || 'Học sinh Smile'),
             avatarUrl: resolvedAvatarUrl || 'mascot:0',
             grade: data.grade || baseProgress.grade || (!isAccountSwitch ? currentLocalProgress.grade : '') || 'Lớp 6',
-            school: data.school || baseProgress.school || (!isAccountSwitch ? currentLocalProgress.school : '') || 'THCS SmartStudy'
+            school: data.school || baseProgress.school || (!isAccountSwitch ? currentLocalProgress.school : '') || 'THCS Smile'
           };
 
           latestProgressRef.current = resolvedProgress;
           setLocalProgress(resolvedProgress);
-          try {
-            localStorage.setItem('smart_study_progress_v2', JSON.stringify(resolvedProgress));
-          } catch {}
+          safeStorageSet('smart_study_progress_v2', resolvedProgress);
           if (resolvedProgress.avatarUrl && resolvedProgress.avatarUrl.startsWith('mascot:')) {
             const parsedIdx = parseInt(resolvedProgress.avatarUrl.replace('mascot:', ''), 10);
             if (!isNaN(parsedIdx) && parsedIdx >= 0 && parsedIdx < 6) {
-              try {
-                localStorage.setItem('smart_study_avatar_idx_v2', parsedIdx.toString());
-              } catch {}
+              safeStorageSet('smart_study_avatar_idx_v2', parsedIdx.toString());
             }
           }
 
           if (shouldMergeGuest) {
-            // Persist merged Guest + Cloud progress back to Firestore so it isn't lost
+            // Persist merged Guest + Cloud progress back to Firestore once and mark merged idempotently
+            markMergedGuestSession(user.uid, guestSessionId);
             didFirstSnapshot = true;
             isInitialLoad.current = false;
             await writeUserDoc(user, resolvedLessons, resolvedProgress, OperationType.UPDATE);
@@ -349,16 +350,17 @@ export function useFirestoreSync(
           setLastSyncedTime(new Date());
         } else {
           // New user document on Firestore: initialize with guest progress (or clean defaults if switched accounts)
+          const guestSessionId = getOrCreateGuestSessionId();
           const seedLessons = isAccountSwitch ? [] : currentLocalLessons;
           const seedProgress = isAccountSwitch
             ? {
                 ...createDefaultProgress(),
-                displayName: user.displayName || 'Học sinh SmartStudy',
+                displayName: user.displayName || 'Học sinh Smile',
                 avatarUrl: user.photoURL || 'mascot:0',
               }
             : sanitizeProgress({
                 ...currentLocalProgress,
-                displayName: currentLocalProgress.displayName || user.displayName || 'Học sinh SmartStudy',
+                displayName: currentLocalProgress.displayName || user.displayName || 'Học sinh Smile',
                 avatarUrl: currentLocalProgress.avatarUrl || user.photoURL || 'mascot:0',
               });
 
@@ -366,6 +368,9 @@ export function useFirestoreSync(
           latestProgressRef.current = seedProgress;
           setLocalLessons(seedLessons);
           setLocalProgress(seedProgress);
+          if (!isAccountSwitch) {
+            markMergedGuestSession(user.uid, guestSessionId);
+          }
 
           await writeUserDoc(user, seedLessons, seedProgress, OperationType.CREATE);
         }
@@ -405,6 +410,30 @@ export function useFirestoreSync(
     }, 4000);
     return () => clearTimeout(timeout);
   }, [localLessons, localProgress, supportStamp, user, loading, isQuotaExhausted, getPayloadFingerprint, writeUserDoc]);
+
+  // 2c. Cross-tab storage listener to keep multiple tabs consistent
+  useEffect(() => {
+    const onStorage = (e: StorageEvent) => {
+      if (!e.newValue) return;
+      if (e.key === 'smart_study_progress_v2') {
+        const parsed = safeParseJson<Record<string, unknown> | null>(e.newValue, null);
+        if (parsed) {
+          const next = sanitizeProgress(parsed);
+          latestProgressRef.current = next;
+          setLocalProgress(next);
+        }
+      } else if (e.key === 'smart_study_lessons_v2') {
+        const parsed = safeParseJson<unknown>(e.newValue, null);
+        if (Array.isArray(parsed)) {
+          const next = sanitizeLessons(parsed);
+          latestLessonsRef.current = next;
+          setLocalLessons(next);
+        }
+      }
+    };
+    window.addEventListener('storage', onStorage);
+    return () => window.removeEventListener('storage', onStorage);
+  }, [setLocalLessons, setLocalProgress]);
 
   // 2b. Automatic reconnect retry when browser comes back online
   useEffect(() => {

@@ -20,7 +20,7 @@ const MAX_RECENT_ITEMS = 12;
 const ALLOWED_TTLS = new Set([15, 60, 1440, 10080]);
 
 // Shares live in Firestore (collection "shares", create-only, see firestore.rules) so a code made
-// on the phone opens on any computer. The SmartStudy server (/api/tools/shares) is the fallback
+// on the phone opens on any computer. The Smile server (/api/tools/shares) is the fallback
 // when Firestore is unreachable or the rules have not been deployed yet.
 async function firestoreApi() {
   const [{ db }, fs] = await Promise.all([import('../../../../firebase'), import('firebase/firestore')]);
@@ -98,7 +98,7 @@ function withTimeout<T>(promise: Promise<T>, ms: number): Promise<T> {
 }
 
 /**
- * Creates a new immutable share (Firestore first, SmartStudy server as fallback).
+ * Creates a new immutable share (Firestore first, Smile server as fallback).
  */
 export async function createShare(input: CreateShareInput): Promise<CreateShareResult> {
   if (!input.content || input.content.trim().length === 0) {

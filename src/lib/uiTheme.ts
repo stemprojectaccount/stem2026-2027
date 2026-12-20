@@ -38,7 +38,7 @@ export interface UiFontMeta {
 export const UI_THEMES: UiThemeMeta[] = [
   {
     id: "teal",
-    name: "Ngọc lam SmartStudy",
+    name: "Ngọc lam Smile",
     tagline: "Tươi mát, cân bằng (mặc định)",
     canvas: "#f6fcfb",
     surface: "#ffffff",
@@ -183,17 +183,75 @@ export function getUiDesignPrefs(): UiDesignPrefs {
   return cachedPrefs;
 }
 
-export function applyUiDesignPrefs(prefs: UiDesignPrefs = getUiDesignPrefs()): void {
-  if (typeof document === "undefined") return;
-  const root = document.documentElement;
-  // Ensure no legacy dark mode classes or saved flags ever remain
-  root.classList.remove("ss-dark", "dark");
+export type ColorMode = "light" | "dark";
+const COLOR_MODE_KEY = "smartstudy_theme";
+const colorModeListeners = new Set<() => void>();
+
+export function getColorMode(): ColorMode {
+  if (typeof window === "undefined") return "light";
   try {
-    localStorage.removeItem("smart_study_fullscreen_dark_mode_v1");
-    localStorage.removeItem("smart_study_reader_dark_mode_v1");
+    const saved = localStorage.getItem(COLOR_MODE_KEY);
+    if (saved === "dark" || saved === "light") return saved;
   } catch {
     // ignore
   }
+  return "light";
+}
+
+export function applyColorMode(mode: ColorMode = getColorMode()): void {
+  if (typeof document === "undefined") return;
+  const root = document.documentElement;
+  root.classList.toggle("dark", mode === "dark");
+  root.dataset.theme = mode;
+  const metaEl = document.querySelector<HTMLMetaElement>('meta[name="theme-color"]');
+  if (metaEl) {
+    metaEl.content = mode === "dark" ? "#0B1219" : (UI_THEMES.find((t) => t.id === getUiDesignPrefs().theme)?.accent || "#0f766e");
+  }
+}
+
+export function setColorMode(mode: ColorMode): ColorMode {
+  try {
+    localStorage.setItem(COLOR_MODE_KEY, mode);
+  } catch {
+    // ignore
+  }
+  applyColorMode(mode);
+  colorModeListeners.forEach((fn) => fn());
+  return mode;
+}
+
+export function toggleColorMode(): ColorMode {
+  return setColorMode(getColorMode() === "dark" ? "light" : "dark");
+}
+
+function subscribeColorMode(cb: () => void): () => void {
+  colorModeListeners.add(cb);
+  const onStorage = (e: StorageEvent) => {
+    if (e.key === COLOR_MODE_KEY) {
+      applyColorMode(getColorMode());
+      cb();
+    }
+  };
+  if (typeof window !== "undefined") {
+    window.addEventListener("storage", onStorage);
+  }
+  return () => {
+    colorModeListeners.delete(cb);
+    if (typeof window !== "undefined") {
+      window.removeEventListener("storage", onStorage);
+    }
+  };
+}
+
+export function useColorMode(): [ColorMode, (m: ColorMode) => void, () => void] {
+  const mode = useSyncExternalStore<ColorMode>(subscribeColorMode, getColorMode, () => "light");
+  return [mode, setColorMode, toggleColorMode];
+}
+
+export function applyUiDesignPrefs(prefs: UiDesignPrefs = getUiDesignPrefs()): void {
+  if (typeof document === "undefined") return;
+  const root = document.documentElement;
+  root.classList.remove("ss-dark");
 
   if (prefs.theme === "teal") root.removeAttribute("data-ui-theme");
   else root.setAttribute("data-ui-theme", prefs.theme);
@@ -204,9 +262,7 @@ export function applyUiDesignPrefs(prefs: UiDesignPrefs = getUiDesignPrefs()): v
   if (prefs.font === "vietnam") root.removeAttribute("data-ui-font");
   else root.setAttribute("data-ui-font", prefs.font);
 
-  const metaTheme = UI_THEMES.find((t) => t.id === prefs.theme) || UI_THEMES[0];
-  const metaEl = document.querySelector<HTMLMetaElement>('meta[name="theme-color"]');
-  if (metaEl) metaEl.content = metaTheme.accent;
+  applyColorMode(getColorMode());
 }
 
 export function updateUiDesignPrefs(patch: Partial<UiDesignPrefs>): UiDesignPrefs {
@@ -223,6 +279,7 @@ export function updateUiDesignPrefs(patch: Partial<UiDesignPrefs>): UiDesignPref
 }
 
 export function resetUiDesignPrefs(): UiDesignPrefs {
+  setColorMode("light");
   return updateUiDesignPrefs(DEFAULT_UI_DESIGN_PREFS);
 }
 

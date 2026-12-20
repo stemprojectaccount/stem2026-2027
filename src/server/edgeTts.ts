@@ -150,7 +150,7 @@ export async function edgeSpeakMixed(
 // VoiceStudio (github.com/debpalash/VoiceStudio): a local speech server, used when it runs next to this server.
 //  - Podcast voices: its OpenAI-compatible speech (`POST /v1/audio/speech`), before the Edge / Google voices.
 //  - Hearing the student: its OpenAI-compatible transcription (Whisper-class) re-reads what the offline
-//    recogniser in the browser heard after "SmartStudy ơi", which mishears often.
+//    recogniser in the browser heard after "Smile ơi", which mishears often.
 // Not running (e.g. the hosted web app) = every call fails fast and the app keeps its old paths.
 // Config: VOICESTUDIO_URL (default http://127.0.0.1:3900), OMNIVOICE_API_KEY (only for a remote server),
 // VOICESTUDIO_VOICE_LAN / VOICESTUDIO_VOICE_MINH (voice ids from its Voices page; default "alloy", its built-in voice).

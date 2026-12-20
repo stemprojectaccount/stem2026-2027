@@ -25,7 +25,7 @@ function toItems(f: FamilyDoc | null): Item[] {
   const s = f.settings;
   if (s?.updatedAt) {
     const study = s.appLimitEnabled ? `${s.appDailyMinutes} phút mỗi ngày, mỗi lần ${s.appSessionMinutes} phút` : "không giới hạn";
-    items.push({ id: `s:${s.updatedAt}`, at: s.updatedAt, kind: "limits", title: "Phụ huynh đã đổi thời gian học", text: `Học trên SmartStudy: ${study}. Trò chơi: ${s.gameDailyMinutes} phút mỗi ngày, mỗi lần ${s.gameSessionMinutes} phút.` });
+    items.push({ id: `s:${s.updatedAt}`, at: s.updatedAt, kind: "limits", title: "Phụ huynh đã đổi thời gian học", text: `Học trên Smile: ${study}. Trò chơi: ${s.gameDailyMinutes} phút mỗi ngày, mỗi lần ${s.gameSessionMinutes} phút.` });
   }
   if (f.support?.updatedAt) {
     items.push({ id: `h:${f.support.updatedAt}`, at: f.support.updatedAt, kind: "support", title: `${f.support.by || "Phụ huynh"} đã đổi cài đặt Hỗ trợ học tập`, text: "Bạn vẫn tự chỉnh lại được trong Cài đặt." });

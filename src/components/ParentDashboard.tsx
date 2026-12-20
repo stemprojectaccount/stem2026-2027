@@ -1,5 +1,5 @@
 // Parent account: link children with a 6-digit code, see their real usage report and alerts,
-// and set limits remotely (SmartStudy time, games per day, social-media warning).
+// and set limits remotely (Smile time, games per day, social-media warning).
 import React, { useEffect, useMemo, useState } from "react";
 import { AlertTriangle, BarChart3, Bell, BookOpen, CheckCircle2, Clock, Gamepad2, Link2, Loader2, Lock, LogIn, MessageCircle, Save, Send, ShieldCheck, Smartphone, Smile, Unlock, UserPlus, Users, Zap } from "lucide-react";
 import {
@@ -78,7 +78,7 @@ function ChildSupport({ family, familyId }: { family: FamilyDoc; familyId: strin
     setStatus("Đang gửi tới máy của con…");
     try {
       await saveChildSupport(familyId, next);
-      setStatus("Đã gửi. Máy của con đổi ngay khi đang mở SmartStudy và có mạng.");
+      setStatus("Đã gửi. Máy của con đổi ngay khi đang mở Smile và có mạng.");
     } catch (e) {
       setStatus(friendlyCloudError(e));
     }
@@ -127,7 +127,7 @@ function SettingsForm({ family, familyId }: { family: FamilyDoc; familyId: strin
       <h3 className="font-display font-extrabold text-sky-950 text-base flex items-center gap-2"><ShieldCheck className="w-5 h-5 text-sky-600" /> Cài đặt giới hạn cho con</h3>
       <div className="mt-4 flex items-center justify-between gap-3 rounded-2xl bg-sky-50 border border-sky-200 p-3">
         <div>
-          <p className="font-semibold text-slate-900">Giới hạn thời gian học trên SmartStudy</p>
+          <p className="font-semibold text-slate-900">Giới hạn thời gian học trên Smile</p>
           <p className="text-sm text-slate-600">Học vừa đủ, tránh ngồi máy quá lâu: mỗi lượt rồi nghỉ, có tổng giờ mỗi ngày.</p>
         </div>
         <button type="button" role="switch" aria-checked={s.appLimitEnabled} aria-label="Bật giới hạn thời gian học" onClick={() => setS({ ...s, appLimitEnabled: !s.appLimitEnabled })} className={"relative w-14 h-8 rounded-full transition-colors shrink-0 " + (s.appLimitEnabled ? "bg-sky-600" : "bg-slate-300")}>
@@ -212,13 +212,13 @@ function QuickControls({ family, familyId }: { family: FamilyDoc; familyId: stri
       <div className={"mt-4 rounded-2xl border p-4 " + (locked ? "bg-rose-50 border-rose-200" : "bg-slate-50 border-slate-200")}>
         {locked && lock ? (
           <>
-            <p className="font-bold text-rose-900 flex items-center gap-2"><Lock className="w-5 h-5" /> SmartStudy của {family.studentName} đang bị khoá</p>
+            <p className="font-bold text-rose-900 flex items-center gap-2"><Lock className="w-5 h-5" /> Smile của {family.studentName} đang bị khoá</p>
             <p className="mt-1 text-sm text-rose-900/80">
               Khoá lúc {time(lock.at)} · {lock.until ? <>còn <b className="tabular-nums">{leftText}</b> (mở lúc {time(lock.until)})</> : "đến khi bố mẹ mở"}
               {lock.allowStudy ? " · con có thể học bài để mở sớm" : ""}
             </p>
             <p className="mt-1 text-xs text-rose-900/70">
-              {lock.appliedAt ? `✓ Máy của con đã nhận lệnh lúc ${time(lock.appliedAt)}` : "Đang chờ máy của con nhận lệnh (máy cần mở SmartStudy và có mạng)…"}
+              {lock.appliedAt ? `✓ Máy của con đã nhận lệnh lúc ${time(lock.appliedAt)}` : "Đang chờ máy của con nhận lệnh (máy cần mở Smile và có mạng)…"}
             </p>
             <button type="button" disabled={!!busy} onClick={() => run("unlock", () => endRemoteLock(familyId, "parent"), "Đã mở khoá cho con.")} className="mt-3 min-h-[48px] px-5 rounded-xl bg-emerald-600 hover:bg-emerald-700 disabled:opacity-60 text-white font-bold inline-flex items-center gap-2">
               {busy === "unlock" ? <Loader2 className="w-4 h-4 animate-spin" /> : <Unlock className="w-4 h-4" />} Mở khoá ngay
@@ -227,7 +227,7 @@ function QuickControls({ family, familyId }: { family: FamilyDoc; familyId: stri
         ) : (
           <>
             <p className="font-semibold text-slate-900 flex items-center gap-2"><Lock className="w-4 h-4 text-rose-600" /> Khoá máy của con ngay lập tức</p>
-            <p className="text-sm text-slate-600 mt-1">Màn hình SmartStudy của con bị che ngay (trên máy tính Windows: khoá cả màn hình máy tính).</p>
+            <p className="text-sm text-slate-600 mt-1">Màn hình Smile của con bị che ngay (trên máy tính Windows: khoá cả màn hình máy tính).</p>
             {lock && !lock.active && lock.endedAt && (
               <p className="mt-1 text-xs text-slate-500">
                 Lần khoá trước kết thúc lúc {time(lock.endedAt)}{lock.endedBy === "study" ? " – con đã học xong để mở khoá" : lock.endedBy === "expired" ? " – hết thời gian khoá" : " – bố mẹ mở khoá"}.
@@ -351,7 +351,7 @@ function FamilyView({ linked }: { linked: LinkedFamily }) {
     if (!unseen || typeof Notification === "undefined" || Notification.permission !== "granted") return;
     const newest = alerts[0];
     try {
-      new Notification(`SmartStudy – ${linked.studentName}`, { body: newest.text });
+      new Notification(`Smile – ${linked.studentName}`, { body: newest.text });
     } catch {
       // not supported
     }
@@ -376,7 +376,7 @@ function FamilyView({ linked }: { linked: LinkedFamily }) {
           <h3 className="font-display font-extrabold text-sky-950 text-base flex items-center gap-2"><BarChart3 className="w-5 h-5 text-sky-600" /> Hôm nay của {family.studentName}</h3>
           {!r && (
             <span className="text-xs text-slate-500 inline-flex items-center gap-1">
-              <Smartphone className="w-3.5 h-3.5" /> Chưa có báo cáo – máy của con cần mở SmartStudy và có mạng
+              <Smartphone className="w-3.5 h-3.5" /> Chưa có báo cáo – máy của con cần mở Smile và có mạng
             </span>
           )}
         </div>
@@ -390,12 +390,12 @@ function FamilyView({ linked }: { linked: LinkedFamily }) {
           </ul>
         )}
         <div className="mt-4 grid grid-cols-2 lg:grid-cols-4 gap-3">
-          <Meter icon={<BookOpen className="w-4 h-4 text-indigo-600" />} label="Học trên SmartStudy" value={agg.appToday} limit={settings.appLimitEnabled ? settings.appDailyMinutes : undefined} tone="indigo" />
+          <Meter icon={<BookOpen className="w-4 h-4 text-indigo-600" />} label="Học trên Smile" value={agg.appToday} limit={settings.appLimitEnabled ? settings.appDailyMinutes : undefined} tone="indigo" />
           <Meter icon={<Gamepad2 className="w-4 h-4 text-rose-600" />} label="Chơi game" value={n?.gameToday || 0} limit={n?.gameLimit || settings.gameDailyMinutes} tone="rose" />
           <Meter icon={<Smile className="w-4 h-4 text-amber-600" />} label="Mạng xã hội, video" value={n?.socialToday || 0} tone="amber" />
           <Meter icon={<CheckCircle2 className="w-4 h-4 text-emerald-600" />} label="7 ngày: game / MXH" value={n?.weekTotal || 0} tone="emerald" />
         </div>
-        {!n && r && <p className="mt-3 text-xs text-slate-500">Giờ game/mạng xã hội chỉ có khi con dùng app SmartStudy trên Android hoặc Windows và đã bật Khoá học tập.</p>}
+        {!n && r && <p className="mt-3 text-xs text-slate-500">Giờ game/mạng xã hội chỉ có khi con dùng app Smile trên Android hoặc Windows và đã bật Khoá học tập.</p>}
         {n && n.topApps.length > 0 && (
           <ul className="mt-4 divide-y divide-slate-100">
             {n.topApps.map((a) => (
@@ -408,7 +408,7 @@ function FamilyView({ linked }: { linked: LinkedFamily }) {
         )}
         {week.length > 0 && (
           <div className="mt-5">
-            <p className="text-sm font-semibold text-slate-700">Thời gian học trên SmartStudy 7 ngày qua</p>
+            <p className="text-sm font-semibold text-slate-700">Thời gian học trên Smile 7 ngày qua</p>
             <div className="mt-2 grid grid-cols-7 gap-2 items-end h-32">
               {week.map((d) => (
                 <div key={d.day} className="flex flex-col items-center justify-end h-full gap-1">
@@ -509,7 +509,7 @@ export default function ParentDashboard({ user, onLogin }: { user: { uid: string
     setInviteMsg(null);
     try {
       await sendLinkRequest(childEmail);
-      setInviteMsg({ ok: true, text: `Đã gửi lời mời đến ${childEmail.trim()}. Con mở SmartStudy (đăng nhập bằng email này) sẽ thấy thông báo và bấm Đồng ý.` });
+      setInviteMsg({ ok: true, text: `Đã gửi lời mời đến ${childEmail.trim()}. Con mở Smile (đăng nhập bằng email này) sẽ thấy thông báo và bấm Đồng ý.` });
       setChildEmail("");
     } catch (err) {
       setInviteMsg({ ok: false, text: friendlyCloudError(err) });
@@ -587,7 +587,7 @@ export default function ParentDashboard({ user, onLogin }: { user: { uid: string
         </div>
         <form onSubmit={invite} className="mt-4 rounded-2xl bg-sky-50 border border-sky-200 p-4">
           <label htmlFor="parent-child-email" className="font-semibold text-slate-900 flex items-center gap-2"><UserPlus className="w-4 h-4 text-sky-700" /> {families.length ? "Thêm tài khoản con khác" : "Thêm tài khoản của con"}</label>
-          <p className="text-sm text-slate-600 mt-1">Nhập Gmail con dùng để đăng nhập SmartStudy. Con sẽ nhận thông báo và phải bấm <b>Đồng ý</b> thì mới kết nối; khi con đồng ý, bạn được báo ngay và có thể quản lý.</p>
+          <p className="text-sm text-slate-600 mt-1">Nhập Gmail con dùng để đăng nhập Smile. Con sẽ nhận thông báo và phải bấm <b>Đồng ý</b> thì mới kết nối; khi con đồng ý, bạn được báo ngay và có thể quản lý.</p>
           <div className="mt-3 flex flex-wrap gap-2">
             <input id="parent-child-email" type="email" inputMode="email" autoComplete="off" placeholder="email.cua.con@gmail.com" value={childEmail} onChange={(e) => setChildEmail(e.target.value)} className="flex-1 min-w-[220px] min-h-[48px] px-3 rounded-xl border border-sky-300 text-base" />
             <button type="submit" disabled={sending || !childEmail.trim()} className="min-h-[48px] px-5 rounded-xl bg-sky-600 disabled:bg-slate-300 text-white font-bold inline-flex items-center gap-2">
@@ -619,7 +619,7 @@ export default function ParentDashboard({ user, onLogin }: { user: { uid: string
         {showCode && (
         <form onSubmit={claim} className="mt-2 rounded-2xl bg-slate-50 border border-slate-200 p-4">
           <label htmlFor="parent-link-code" className="font-semibold text-slate-900 flex items-center gap-2"><Link2 className="w-4 h-4 text-sky-700" /> Kết nối bằng mã</label>
-          <p className="text-sm text-slate-600 mt-1">Trên máy của con: mở SmartStudy → <b>Khoá học tập</b> → <b>Kết nối tài khoản phụ huynh</b> → <b>Tạo mã kết nối</b> (cần PIN phụ huynh), rồi nhập mã 6 số vào đây.</p>
+          <p className="text-sm text-slate-600 mt-1">Trên máy của con: mở Smile → <b>Khoá học tập</b> → <b>Kết nối tài khoản phụ huynh</b> → <b>Tạo mã kết nối</b> (cần PIN phụ huynh), rồi nhập mã 6 số vào đây.</p>
           <div className="mt-3 flex flex-wrap gap-2">
             <input id="parent-link-code" inputMode="numeric" autoComplete="one-time-code" placeholder="Mã 6 số" value={code} onChange={(e) => setCode(e.target.value.replace(/\D/g, "").slice(0, 6))} className="w-40 min-h-[48px] px-3 rounded-xl border border-sky-300 text-xl tracking-[0.3em] font-bold tabular-nums" />
             <button type="submit" disabled={busy || code.length !== 6} className="min-h-[48px] px-5 rounded-xl bg-sky-600 disabled:bg-slate-300 text-white font-bold inline-flex items-center gap-2">

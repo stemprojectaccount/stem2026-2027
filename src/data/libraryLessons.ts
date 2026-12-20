@@ -1,5 +1,5 @@
 // Thư viện lớp 6–9: one Học kì 1 lesson for each subject × grade that had no lesson yet (2026-12-10).
-// Plan: ke-hoach/ke-hoach-smartstudy-ho-tro-tu-hoc-va-thu-vien.md (phần B). Content is written for SmartStudy
+// Plan: ke-hoach/ke-hoach-smartstudy-ho-tro-tu-hoc-va-thu-vien.md (phần B). Content is written for Smile
 // following Chương trình GDPT 2018 (no copied textbook passages). CẦN GIÁO VIÊN KIỂM TRA trước khi dùng chính thức.
 // The library files a lesson under a subject by keywords in bookName/title/topic (detectLessonSubject in
 // LessonLibraryFilterBar.tsx), so titles avoid words that point to another subject.

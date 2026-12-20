@@ -1,5 +1,5 @@
 /* Sử Ca – Dice History. Original visual design by the game's author, scoped to .su-ca-root
-   so it never restyles the rest of SmartStudy. Merriweather and Be Vietnam Pro both cover
+   so it never restyles the rest of Smile. Merriweather and Be Vietnam Pro both cover
    Vietnamese. */
 @import url("https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&display=swap");
 
@@ -44,7 +44,7 @@
   background-size: 40px 24px;
 }
 
-/* Animations used by the game's components (names are unique within SmartStudy) */
+/* Animations used by the game's components (names are unique within Smile) */
 @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
 @keyframes fadeInUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
 @keyframes scaleIn { from { opacity: 0; transform: scale(0.9); } to { opacity: 1; transform: scale(1); } }

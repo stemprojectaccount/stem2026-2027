@@ -74,7 +74,7 @@ export async function listenOnce(lang: SpeechLang, timeoutMs = 8000): Promise<st
     let perm = await SpeechRecognition.checkPermissions();
     if (perm.speechRecognition !== "granted") perm = await SpeechRecognition.requestPermissions();
     if (perm.speechRecognition !== "granted") {
-      throw new SpeechError("Cần cho phép dùng micro để nói. Mở Cài đặt điện thoại → Ứng dụng → SmartStudy → Quyền → Micro.", true);
+      throw new SpeechError("Cần cho phép dùng micro để nói. Mở Cài đặt điện thoại → Ứng dụng → Smile → Quyền → Micro.", true);
     }
     current = { stop: () => void SpeechRecognition.stop().catch(() => {}) };
     try {

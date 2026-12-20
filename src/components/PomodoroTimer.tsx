@@ -1,5 +1,6 @@
 import React, { useState, useEffect, useRef, useCallback } from "react";
 import { Timer, Play, Pause, RotateCcw, Volume2, VolumeX, CheckCircle2, Coffee, Flame, X, BellRing } from "lucide-react";
+import { getLocalDateKey } from "../lib/progressSafe";
 
 export type PomodoroPhase = "focus" | "shortBreak" | "longBreak";
 
@@ -59,7 +60,7 @@ export default function PomodoroTimer({
       const raw = localStorage.getItem(STORAGE_KEY);
       if (raw) {
         const parsed = JSON.parse(raw);
-        const today = new Date().toISOString().slice(0, 10);
+        const today = getLocalDateKey();
         if (parsed.date === today && typeof parsed.count === "number") {
           return parsed.count;
         }
@@ -70,6 +71,7 @@ export default function PomodoroTimer({
   const [justFinishedPhase, setJustFinishedPhase] = useState<PomodoroPhase | null>(null);
 
   const containerRef = useRef<HTMLDivElement | null>(null);
+  const deadlineRef = useRef<number | null>(null);
 
   // Phát chuông báo hoàn thành bằng Web Audio API (không phụ thuộc file âm thanh ngoài)
   const playCompletionChime = useCallback(() => {
@@ -127,41 +129,47 @@ export default function PomodoroTimer({
     };
   }, [isOpen, onClose]);
 
-  // Bộ đếm ngược thời gian thực
+  // Bộ đếm ngược thời gian thực theo wall-clock deadline để tránh trôi khi tab nền
   useEffect(() => {
-    if (!isRunning) return;
-    const interval = window.setInterval(() => {
-      setSecondsLeft((prev) => {
-        if (prev <= 1) {
-          window.clearInterval(interval);
-          setIsRunning(false);
-          setJustFinishedPhase(phase);
-          playCompletionChime();
+    if (!isRunning) {
+      deadlineRef.current = null;
+      return;
+    }
+    if (!deadlineRef.current) {
+      deadlineRef.current = Date.now() + secondsLeft * 1000;
+    }
+    const tick = () => {
+      if (!deadlineRef.current) return;
+      const remaining = Math.max(0, Math.ceil((deadlineRef.current - Date.now()) / 1000));
+      setSecondsLeft(remaining);
+      if (remaining <= 0) {
+        deadlineRef.current = null;
+        window.clearInterval(interval);
+        setIsRunning(false);
+        setJustFinishedPhase(phase);
+        playCompletionChime();
 
-          if (phase === "focus") {
-            setCompletedPomodoros((prevCount) => {
-              const nextCount = prevCount + 1;
-              try {
-                const today = new Date().toISOString().slice(0, 10);
-                localStorage.setItem(
-                  STORAGE_KEY,
-                  JSON.stringify({ date: today, count: nextCount })
-                );
-              } catch {}
-              if (onCompleteSession) {
-                onCompleteSession("focus", nextCount);
-              }
-              return nextCount;
-            });
-          } else if (onCompleteSession) {
-            onCompleteSession(phase, completedPomodoros);
-          }
-
-          return 0;
+        if (phase === "focus") {
+          setCompletedPomodoros((prevCount) => {
+            const nextCount = prevCount + 1;
+            try {
+              const today = getLocalDateKey();
+              localStorage.setItem(
+                STORAGE_KEY,
+                JSON.stringify({ date: today, count: nextCount })
+              );
+            } catch {}
+            if (onCompleteSession) {
+              onCompleteSession("focus", nextCount);
+            }
+            return nextCount;
+          });
+        } else if (onCompleteSession) {
+          onCompleteSession(phase, completedPomodoros);
         }
-        return prev - 1;
-      });
-    }, 1000);
+      }
+    };
+    const interval = window.setInterval(tick, 500);
 
     return () => window.clearInterval(interval);
   }, [isRunning, phase, playCompletionChime, onCompleteSession, completedPomodoros]);
