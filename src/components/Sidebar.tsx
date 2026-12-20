@@ -317,6 +317,19 @@ function Sidebar({
   }, [menuOpen]);
   // a tab change (shortcut, other button) closes any open dropdown
   useEffect(() => setMenuOpen(null), [activeTab]);
+  useEffect(() => {
+    const closeAll = () => setMenuOpen(null);
+    const onChatState = (ev: Event) => {
+      const detail = (ev as CustomEvent<{ open?: boolean }>).detail;
+      if (detail?.open) setMenuOpen(null);
+    };
+    window.addEventListener("smartstudy:close-menus", closeAll);
+    window.addEventListener("smartstudy:chat-state", onChatState);
+    return () => {
+      window.removeEventListener("smartstudy:close-menus", closeAll);
+      window.removeEventListener("smartstudy:chat-state", onChatState);
+    };
+  }, []);
 
   // ---- Mục trong bảng "Thêm" trên điện thoại (nền trắng) ----
   const renderMobileItem = (item: QuestoraNavItem, nested: boolean) => {

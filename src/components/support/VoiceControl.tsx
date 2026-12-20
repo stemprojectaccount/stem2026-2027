@@ -45,6 +45,7 @@ export const CHAT_FILL_EVENT = "smartstudy:chat-fill";
 export const CHAT_SEND_EVENT = "smartstudy:chat-send";
 export const CHAT_CLEAR_EVENT = "smartstudy:chat-clear";
 export const CHAT_RESULT_EVENT = "smartstudy:chat-result";
+export const CLOSE_MENUS_EVENT = "smartstudy:close-menus";
 const PENDING_CHAT_FILL_KEY = "smartstudy_pending_chat_fill";
 const PENDING_CHAT_SEND_KEY = "smartstudy_pending_chat_send";
 const VOICE_LANG_KEY = "smartstudy_voice_lang";
@@ -57,13 +58,41 @@ export interface VoiceControlProps {
   onNavigateTab?: (tabId: string) => void;
   onOpenAIChat?: () => void;
   onOpenSettings?: () => void;
+  onOpenSupport?: () => void;
+  onOpenHelp?: () => void;
+  onOpenVoice?: () => void;
+  onOpenTalkTool?: () => void;
   onGoBack?: () => void;
 }
 
 const AWAKE_MS = 18_000;
 const HANDS_FREE_AWAKE_MS = 60_000;
-const ECHO_COOLDOWN_MS = 750;
+const ECHO_COOLDOWN_MS = 450;
 const INTERIM_WAKE_SETTLE_MS = 900;
+const WATCHDOG_INTERVAL_MS = 5_000;
+const BASE_RESTART_DELAY_MS = 300;
+const MAX_RESTART_DELAY_MS = 3_000;
+
+export function closeAllAppMenus(): void {
+  if (typeof window === "undefined") return;
+  window.dispatchEvent(new CustomEvent(CLOSE_MENUS_EVENT));
+}
+
+function isSpeechInterruptPhrase(alternatives: string[]): string | null {
+  for (const alt of alternatives) {
+    const folded = fold(alt);
+    if (!folded) continue;
+    if (
+      /^(?:dung|dung lai|im di|thoi|im lang|dung doc|ngung doc|tat tieng|stop|stop reading|stop talking|be quiet)$/.test(
+        folded,
+      ) ||
+      /\b(?:dung lai|im di|dung doc|ngung doc|tat tieng|stop reading|stop talking|be quiet)\b/.test(folded)
+    ) {
+      return alt.trim();
+    }
+  }
+  return null;
+}
 
 function readSavedVoiceLang(): VoiceLang {
   try {
@@ -119,13 +148,27 @@ export function findControl(name: string, root: ParentNode = document): HTMLElem
   const labelled = all.map((el) => ({ el, l: labelOf(el) }));
   const words = want.split(" ").filter((w) => w.length > 1);
   const shortLabel = (l: string) => l.split(" ").length <= 2;
+  const isMenuTrigger = (el: Element) => {
+    const popup = el.getAttribute("aria-haspopup");
+    return popup === "menu" || popup === "true";
+  };
   const scored = labelled.filter((x) => ` ${x.l} `.includes(` ${want} `) && (words.length >= 2 || shortLabel(x.l)));
-  scored.sort((a, b) => Number(b.l === want) - Number(a.l === want) || a.l.length - b.l.length);
+  scored.sort(
+    (a, b) =>
+      Number(b.l === want) - Number(a.l === want) ||
+      Number(isMenuTrigger(a.el)) - Number(isMenuTrigger(b.el)) ||
+      a.l.length - b.l.length,
+  );
   if (scored[0]) return scored[0].el;
   const hits = labelled
     .map((x) => ({ ...x, n: words.filter((w) => ` ${x.l} `.includes(` ${w} `)).length }))
     .filter((x) => x.n >= Math.max(1, Math.ceil(words.length / 2)) && (x.n >= 2 || shortLabel(x.l)))
-    .sort((a, b) => b.n - a.n || a.l.length - b.l.length);
+    .sort(
+      (a, b) =>
+        b.n - a.n ||
+        Number(isMenuTrigger(a.el)) - Number(isMenuTrigger(b.el)) ||
+        a.l.length - b.l.length,
+    );
   return hits[0]?.el ?? null;
 }
 
@@ -174,7 +217,7 @@ function extractDictatedText(rawText: string): string {
 const SECTION_ROUTES: {
   patterns: RegExp[];
   tab?: string;
-  action?: "ai-chat" | "settings";
+  action?: "ai-chat" | "settings" | "support" | "help" | "voice-overlay" | "talk-tool";
   labelVi: string;
   labelEn: string;
 }[] = [
@@ -276,6 +319,30 @@ const SECTION_ROUTES: {
     labelVi: "Trợ lý AI",
     labelEn: "AI Chat",
   },
+  {
+    patterns: [/\b(?:go thay noi|bang giao tiep|type to speak|communication board)\b/],
+    action: "talk-tool",
+    labelVi: "Gõ thay nói",
+    labelEn: "Type to Speak",
+  },
+  {
+    patterns: [/\b(?:dieu khien bang giong noi|dieu khien giong noi|lenh giong noi|voice control|voice commands)\b/],
+    action: "voice-overlay",
+    labelVi: "Điều khiển bằng giọng nói",
+    labelEn: "Voice Control",
+  },
+  {
+    patterns: [/\b(?:ho tro hoc tap|che do ho tro|ho tro dac biet|learning support|accessibility)\b/],
+    action: "support",
+    labelVi: "Hỗ trợ học tập",
+    labelEn: "Learning Support",
+  },
+  {
+    patterns: [/\b(?:huong dan va phim tat|huong dan su dung|huong dan|phim tat|shortcuts|user guide)\b/],
+    action: "help",
+    labelVi: "Hướng dẫn",
+    labelEn: "Guide",
+  },
 ];
 
 export interface CommandHandlers {
@@ -284,6 +351,10 @@ export interface CommandHandlers {
   onNavigateTab?: (tabId: string) => void;
   onOpenAIChat?: () => void;
   onOpenSettings?: () => void;
+  onOpenSupport?: () => void;
+  onOpenHelp?: () => void;
+  onOpenVoice?: () => void;
+  onOpenTalkTool?: () => void;
   onGoBack?: () => void;
   onSwitchLang?: (lang: VoiceLang) => string;
   onStartSlowScroll?: (direction: 1 | -1) => string;
@@ -327,6 +398,7 @@ export function runVoiceCommand(raw: string, handlers: CommandHandlers = {}): st
   if (/^(?:viet|nhap)\b/.test(said)) {
     handlers.onHandsFreeCommand?.();
     const content = extractDictatedText(handlers.rawText || raw);
+    closeAllAppMenus();
     handlers.onOpenAIChat?.();
     if (!content) {
       return en ? "What question would you like me to write?" : "Bạn muốn viết câu hỏi gì? Hãy nói viết rồi nội dung câu hỏi nhé.";
@@ -371,6 +443,7 @@ export function runVoiceCommand(raw: string, handlers: CommandHandlers = {}): st
       try {
         sessionStorage.setItem(PENDING_CHAT_SEND_KEY, "1");
       } catch {}
+      closeAllAppMenus();
       handlers.onOpenAIChat?.();
     }
     return en ? "Sent your question to the AI Assistant." : "Đã gửi câu hỏi cho Trợ lý AI.";
@@ -519,14 +592,38 @@ export function runVoiceCommand(raw: string, handlers: CommandHandlers = {}): st
       if (route.patterns.some((re) => re.test(said))) {
         const label = en ? route.labelEn : route.labelVi;
         if (route.action === "settings" && handlers.onOpenSettings) {
+          closeAllAppMenus();
           handlers.onOpenSettings();
           return en ? `Opened ${label}.` : `Đã mở ${label}.`;
         }
         if (route.action === "ai-chat" && handlers.onOpenAIChat) {
+          closeAllAppMenus();
           handlers.onOpenAIChat();
           return en ? `Opened ${label}.` : `Đã mở ${label}.`;
         }
+        if (route.action === "talk-tool" && handlers.onOpenTalkTool) {
+          closeAllAppMenus();
+          handlers.onOpenTalkTool();
+          return en ? `Opened ${label}.` : `Đã mở ${label}.`;
+        }
+        if (route.action === "voice-overlay" && (handlers.onOpenVoice || handlers.onShowHelp)) {
+          closeAllAppMenus();
+          if (handlers.onOpenVoice) handlers.onOpenVoice();
+          else handlers.onShowHelp?.();
+          return en ? `Opened ${label}.` : `Đã mở ${label}.`;
+        }
+        if (route.action === "support" && handlers.onOpenSupport) {
+          closeAllAppMenus();
+          handlers.onOpenSupport();
+          return en ? `Opened ${label}.` : `Đã mở ${label}.`;
+        }
+        if (route.action === "help" && handlers.onOpenHelp) {
+          closeAllAppMenus();
+          handlers.onOpenHelp();
+          return en ? `Opened ${label}.` : `Đã mở ${label}.`;
+        }
         if (route.tab && handlers.onNavigateTab) {
+          closeAllAppMenus();
           handlers.onNavigateTab(route.tab);
           return en ? `Opened ${label}.` : `Đã mở ${label}.`;
         }
@@ -539,7 +636,11 @@ export function runVoiceCommand(raw: string, handlers: CommandHandlers = {}): st
   if (open) {
     const el = findControl(open[1]);
     if (el) {
+      const popupAttr = el.getAttribute("aria-haspopup");
+      const isMenuBtn = popupAttr === "menu" || popupAttr === "true";
+      if (!isMenuBtn) closeAllAppMenus();
       el.click();
+      if (!isMenuBtn) closeAllAppMenus();
       const short = (el.getAttribute("aria-label") || el.innerText || open[1]).trim().split("\n")[0].slice(0, 42);
       return en ? `Opened ${short}.` : `Đã mở ${short}.`;
     }
@@ -623,6 +724,10 @@ export default function VoiceControl({
   onNavigateTab,
   onOpenAIChat,
   onOpenSettings,
+  onOpenSupport,
+  onOpenHelp,
+  onOpenVoice,
+  onOpenTalkTool,
   onGoBack,
 }: VoiceControlProps) {
   const { voiceAssistant, voicePanel } = useSupportProfile();
@@ -689,8 +794,26 @@ export default function VoiceControl({
   const pauseRecognitionRef = useRef<(on: boolean) => void>(() => {});
   const manualStartRef = useRef<() => void>(() => {});
   const stopAndLockRecognitionRef = useRef<() => void>(() => {});
-  const callbacksRef = useRef({ onNavigateTab, onOpenAIChat, onOpenSettings, onGoBack });
-  callbacksRef.current = { onNavigateTab, onOpenAIChat, onOpenSettings, onGoBack };
+  const callbacksRef = useRef({
+    onNavigateTab,
+    onOpenAIChat,
+    onOpenSettings,
+    onOpenSupport,
+    onOpenHelp,
+    onOpenVoice,
+    onOpenTalkTool,
+    onGoBack,
+  });
+  callbacksRef.current = {
+    onNavigateTab,
+    onOpenAIChat,
+    onOpenSettings,
+    onOpenSupport,
+    onOpenHelp,
+    onOpenVoice,
+    onOpenTalkTool,
+    onGoBack,
+  };
 
   const updateVoiceLang = useCallback((next: VoiceLang) => {
     setVoiceLang(next);
@@ -770,12 +893,16 @@ export default function VoiceControl({
   }, [activeTab]);
 
   const stopSpeakingNow = useCallback(() => {
+    speakingGenRef.current += 1;
     stopSpeaking();
     speakingRef.current = false;
-    cooldownUntilRef.current = Date.now() + 300;
+    cooldownUntilRef.current = Date.now() + 250;
     pauseRecognitionRef.current(false);
     setPhase((p) => (p === "speaking" ? (Date.now() < awakeUntilRef.current ? "awake" : "sleep") : p));
   }, []);
+
+  const stopSpeakingNowRef = useRef(stopSpeakingNow);
+  stopSpeakingNowRef.current = stopSpeakingNow;
 
   const stayAwake = useCallback((durationMs = AWAKE_MS) => {
     awakeUntilRef.current = Date.now() + durationMs;
@@ -788,8 +915,8 @@ export default function VoiceControl({
     setPhase("awake");
   }, []);
 
-  // Speak response with strict microphone mute + echo cooldown so AI NEVER overlaps or triggers itself.
-  // Note: speakVi / speakEn already coordinate audioCoordinator internally, so we don't claim a competing channel here.
+  // Speak response while keeping Web Speech running so "dừng / dừng lại / im đi / thôi" can interrupt TTS
+  // immediately and recognition never drops after playback. Non-interrupt results are ignored via speakingRef.
   const say = useCallback(async (text: string, speakInEnglish = false) => {
     if (!text.trim()) return;
     setReply(text);
@@ -802,7 +929,7 @@ export default function VoiceControl({
       const speakPromise = speakInEnglish
         ? speakEn(cleaned).then((ok) => (ok ? true : speakVi(cleaned).catch(() => false))).catch(() => false)
         : speakVi(cleaned).catch(() => false);
-      const timeoutMs = Math.max(3000, Math.min(12000, cleaned.length * 140));
+      const timeoutMs = Math.max(5000, Math.min(30000, cleaned.length * 170));
       await Promise.race([
         speakPromise,
         new Promise<void>((resolve) => window.setTimeout(resolve, timeoutMs)),
@@ -811,11 +938,7 @@ export default function VoiceControl({
       if (speakingGenRef.current === myGen) {
         speakingRef.current = false;
         cooldownUntilRef.current = Date.now() + ECHO_COOLDOWN_MS;
-        setTimeout(() => {
-          if (!speakingRef.current) {
-            pauseRecognitionRef.current(false);
-          }
-        }, ECHO_COOLDOWN_MS);
+        pauseRecognitionRef.current(false);
       }
     }
   }, []);
@@ -913,10 +1036,19 @@ export default function VoiceControl({
             rawText: raw || cleanRaw,
             onNavigateTab: callbacksRef.current.onNavigateTab,
             onOpenAIChat: () => {
+              closeAllAppMenus();
               setAiChatOpen(true);
               callbacksRef.current.onOpenAIChat?.();
             },
             onOpenSettings: callbacksRef.current.onOpenSettings,
+            onOpenSupport: callbacksRef.current.onOpenSupport,
+            onOpenHelp: callbacksRef.current.onOpenHelp,
+            onOpenVoice: () => {
+              closeAllAppMenus();
+              setShowGuide(true);
+              callbacksRef.current.onOpenVoice?.();
+            },
+            onOpenTalkTool: callbacksRef.current.onOpenTalkTool,
             onGoBack: callbacksRef.current.onGoBack,
             onShowHelp: () => {
               setShowGuide(true);
@@ -1043,10 +1175,14 @@ export default function VoiceControl({
     if (SpeechRecognitionCtor) {
       setEngineLabel("web");
       let rec: any = null;
-      let isPausedBySpeech = false;
-      let stoppedByDismiss = false;
+      let stoppedByUser = false;
+      let isRecognizing = false;
+      let isStarting = false;
+      let startAttemptAt = 0;
+      let lastActivityAt = Date.now();
       let restartTimer: ReturnType<typeof setTimeout> | undefined;
-      let retryDelay = 450;
+      let watchdogTimer: ReturnType<typeof setInterval> | undefined;
+      let retryDelay = BASE_RESTART_DELAY_MS;
 
       const clearRestart = () => {
         if (restartTimer) {
@@ -1058,23 +1194,40 @@ export default function VoiceControl({
       const abortRec = () => {
         clearRestart();
         clearTimeout(interimWakeTimerRef.current);
+        isStarting = false;
+        isRecognizing = false;
         if (rec) {
-          try {
-            rec.onstart = null;
-            rec.onend = null;
-            rec.onerror = null;
-            rec.onresult = null;
-            rec.abort();
-          } catch {}
+          const prev = rec;
           rec = null;
+          try {
+            prev.onstart = null;
+            prev.onend = null;
+            prev.onerror = null;
+            prev.onresult = null;
+            prev.abort();
+          } catch {}
         }
       };
 
+      const scheduleRestart = (delayOverride?: number) => {
+        if (disposed || stoppedByUser || !canAutoStartHandsFree(micFsmRef.current)) return;
+        if (isRecognizing || isStarting) return;
+        clearRestart();
+        const delay = typeof delayOverride === "number" ? delayOverride : retryDelay;
+        retryDelay = Math.min(MAX_RESTART_DELAY_MS, Math.round(Math.max(BASE_RESTART_DELAY_MS, retryDelay) * 1.5));
+        restartTimer = setTimeout(() => {
+          restartTimer = undefined;
+          if (!disposed && !stoppedByUser && !isRecognizing && !isStarting && canAutoStartHandsFree(micFsmRef.current)) {
+            startWebRec();
+          }
+        }, delay);
+      };
+
       const startWebRec = () => {
-        if (disposed || isPausedBySpeech || stoppedByDismiss) return;
+        if (disposed || stoppedByUser || isRecognizing || isStarting) return;
         clearRestart();
         try {
-          abortRec();
+          if (rec) abortRec();
           const r = new SpeechRecognitionCtor();
           rec = r;
           r.lang = voiceLang;
@@ -1083,14 +1236,20 @@ export default function VoiceControl({
           r.maxAlternatives = 5;
 
           r.onstart = () => {
-            if (disposed || stoppedByDismiss) return;
-            retryDelay = 450;
+            if (disposed || stoppedByUser || rec !== r) return;
+            isStarting = false;
+            isRecognizing = true;
+            lastActivityAt = Date.now();
+            retryDelay = BASE_RESTART_DELAY_MS;
             dispatchMic({ type: "INIT_PERMISSION", permissionState: "granted" });
             setPhase((prev) => (prev === "awake" || prev === "thinking" || prev === "speaking" ? prev : "sleep"));
           };
 
           r.onresult = (event: any) => {
-            if (disposed || isPausedBySpeech || stoppedByDismiss || speakingRef.current || Date.now() < cooldownUntilRef.current) return;
+            if (disposed || stoppedByUser || rec !== r) return;
+            lastActivityAt = Date.now();
+            retryDelay = BASE_RESTART_DELAY_MS;
+
             const interimAlts: string[] = [];
             const finalAlts: string[] = [];
             let hasFinal = false;
@@ -1114,6 +1273,25 @@ export default function VoiceControl({
               }
             }
 
+            // While TTS is speaking, keep recognition running but ignore self-echo EXCEPT interrupt commands
+            if (speakingRef.current) {
+              const interruptHit = isSpeechInterruptPhrase([
+                ...finalAlts.filter(Boolean),
+                ...interimAlts.filter(Boolean),
+              ]);
+              if (interruptHit) {
+                lastHeardRef.current = { text: fold(interruptHit), at: Date.now() };
+                clearTimeout(interimWakeTimerRef.current);
+                setPartial("");
+                setHeard(interruptHit);
+                setReply(voiceLangRef.current === "en-US" ? "Stopped reading." : "Đã dừng đọc.");
+                stopSpeakingNowRef.current();
+              }
+              return;
+            }
+
+            if (Date.now() < cooldownUntilRef.current) return;
+
             if (hasFinal && finalAlts.some(Boolean)) {
               clearTimeout(interimWakeTimerRef.current);
               setPartial("");
@@ -1136,7 +1314,7 @@ export default function VoiceControl({
               if (!interimWake.cmd) {
                 const snapshot = interimAlts.filter(Boolean);
                 interimWakeTimerRef.current = setTimeout(() => {
-                  if (!disposed && !stoppedByDismiss && !busyRef.current && !speakingRef.current && Date.now() >= awakeUntilRef.current) {
+                  if (!disposed && !stoppedByUser && !busyRef.current && !speakingRef.current && Date.now() >= awakeUntilRef.current) {
                     void handleUtteranceRef.current(snapshot);
                   }
                 }, INTERIM_WAKE_SETTLE_MS);
@@ -1145,73 +1323,120 @@ export default function VoiceControl({
           };
 
           r.onerror = (event: any) => {
-            if (disposed) return;
-            const code = event?.error;
+            if (disposed || rec !== r) return;
+            const code = String(event?.error || "");
             if (code === "not-allowed" || code === "service-not-allowed") {
-              // FSM Law: stop background retries immediately and NEVER auto-spam popup!
-              stoppedByDismiss = true;
+              // Permission explicitly denied: stop retries and show a clear message
+              stoppedByUser = true;
               abortRec();
               dispatchMic({ type: "AUTO_PERMISSION_ERROR" });
-              setPhase("idle");
-              return;
-            }
-            if (code === "audio-capture") {
-              stoppedByDismiss = true;
-              abortRec();
               setPhase("error");
-              setReply("Không tìm thấy micro trên thiết bị này.");
+              setReply(
+                voiceLangRef.current === "en-US"
+                  ? "Microphone permission was denied. Enable Microphone in your browser settings and tap the mic icon."
+                  : "Quyền truy cập Micro bị từ chối. Hãy bật Micro trong cài đặt trình duyệt rồi bấm lại biểu tượng micro.",
+              );
               return;
             }
-            if (code === "no-speech" || code === "aborted") {
-              return;
+            // Transient errors ("no-speech", "aborted", "network", "audio-capture", etc.):
+            // never turn off permanently; let onend or backoff timer restart cleanly.
+            isStarting = false;
+            isRecognizing = false;
+            if (code === "audio-capture" || code === "network") {
+              scheduleRestart();
             }
-            retryDelay = Math.min(4000, retryDelay * 1.5);
           };
 
           r.onend = () => {
-            if (disposed || isPausedBySpeech || stoppedByDismiss) return;
+            if (rec !== r) return;
+            isStarting = false;
+            isRecognizing = false;
+            rec = null;
+            if (disposed || stoppedByUser) return;
             if (!canAutoStartHandsFree(micFsmRef.current)) return;
-            clearRestart();
-            restartTimer = setTimeout(() => {
-              if (!disposed && !isPausedBySpeech && !stoppedByDismiss && canAutoStartHandsFree(micFsmRef.current)) {
-                startWebRec();
-              }
-            }, retryDelay);
+            scheduleRestart();
           };
 
+          isStarting = true;
+          startAttemptAt = Date.now();
           r.start();
-        } catch {
-          // Do NOT attach capture-phase window pointerdown traps! Stay calmly idle until user clicks Mic pill.
-          stoppedByDismiss = true;
+        } catch (err: any) {
+          const msg = String(err?.message || "").toLowerCase();
+          if (msg.includes("already started")) {
+            isStarting = false;
+            isRecognizing = true;
+            lastActivityAt = Date.now();
+            return;
+          }
+          isStarting = false;
+          isRecognizing = false;
           abortRec();
-          setPhase("idle");
+          scheduleRestart();
         }
       };
 
+      // Do NOT stop/abort Web Speech during TTS: results are filtered by speakingRef so
+      // interrupt phrases ("dừng", "dừng lại", "im đi", "thôi") work and listening resumes instantly.
       pauseRecognitionRef.current = (pause: boolean) => {
-        isPausedBySpeech = pause;
-        clearRestart();
         clearTimeout(interimWakeTimerRef.current);
-        if (pause) {
-          abortRec();
-        } else if (!disposed && !stoppedByDismiss && canAutoStartHandsFree(micFsmRef.current)) {
+        if (!pause && !disposed && !stoppedByUser && !isRecognizing && !isStarting && canAutoStartHandsFree(micFsmRef.current)) {
+          retryDelay = BASE_RESTART_DELAY_MS;
           startWebRec();
         }
       };
 
       stopAndLockRecognitionRef.current = () => {
-        stoppedByDismiss = true;
-        isPausedBySpeech = true;
+        stoppedByUser = true;
         abortRec();
       };
 
       manualStartRef.current = () => {
-        stoppedByDismiss = false;
-        isPausedBySpeech = false;
+        stoppedByUser = false;
+        retryDelay = BASE_RESTART_DELAY_MS;
         setReply("");
-        setPhase("loading");
-        startWebRec();
+        if (!isRecognizing && !isStarting) {
+          setPhase("loading");
+          startWebRec();
+        }
       };
+
+      // 5-second watchdog: if voice assistant is enabled & granted but recognizer is not active, restart it
+      watchdogTimer = setInterval(() => {
+        if (disposed || stoppedByUser || !canAutoStartHandsFree(micFsmRef.current)) return;
+        if (typeof document !== "undefined" && document.visibilityState === "hidden") return;
+        const now = Date.now();
+        if (isStarting && now - startAttemptAt > WATCHDOG_INTERVAL_MS) {
+          abortRec();
+          startWebRec();
+          return;
+        }
+        if (!isRecognizing && !isStarting && !restartTimer) {
+          startWebRec();
+          return;
+        }
+        if (!rec && !restartTimer) {
+          isRecognizing = false;
+          isStarting = false;
+          startWebRec();
+        }
+      }, WATCHDOG_INTERVAL_MS);
+
+      const handleResumeEvent = () => {
+        if (disposed || stoppedByUser || !canAutoStartHandsFree(micFsmRef.current)) return;
+        if (typeof document !== "undefined" && document.visibilityState === "hidden") return;
+        retryDelay = BASE_RESTART_DELAY_MS;
+        if (!isRecognizing && !isStarting) {
+          clearRestart();
+          startWebRec();
+        }
+      };
+
+      if (typeof document !== "undefined") {
+        document.addEventListener("visibilitychange", handleResumeEvent);
+      }
+      if (typeof window !== "undefined") {
+        window.addEventListener("online", handleResumeEvent);
+      }
 
       // ONLY auto-start hands-free listening if permission is already 'granted' and not dismissed
       if (canAutoStartHandsFree(micFsmRef.current)) {
@@ -1222,7 +1447,17 @@ export default function VoiceControl({
       }
 
       cleanupEngine = () => {
-        stoppedByDismiss = true;
+        stoppedByUser = true;
+        if (watchdogTimer) {
+          clearInterval(watchdogTimer);
+          watchdogTimer = undefined;
+        }
+        if (typeof document !== "undefined") {
+          document.removeEventListener("visibilitychange", handleResumeEvent);
+        }
+        if (typeof window !== "undefined") {
+          window.removeEventListener("online", handleResumeEvent);
+        }
         abortRec();
       };
     } else {
@@ -1556,123 +1791,142 @@ export default function VoiceControl({
       aria-live={isCardOpen ? undefined : "polite"}
       className={`fixed bottom-[calc(4.85rem+env(safe-area-inset-bottom,0px))] left-3 z-[250] md:bottom-4 text-[#134e4a] ${
         isCardOpen
-          ? "ss-popup-origin w-[min(23rem,calc(100vw-1.5rem))] rounded-3xl border border-[#b2ebe2] bg-white/96 p-3.5 shadow-xl backdrop-blur"
+          ? "ss-popup-origin w-[min(26rem,calc(100vw-1.5rem))] rounded-3xl border border-[#b2ebe2] bg-white/96 p-3.5 shadow-xl backdrop-blur"
           : ""
       }`}
     >
-      <div className="flex items-center gap-2 text-xs font-bold">
-        <button
-          type="button"
-          onClick={handleTapPill}
-          aria-label={isCardOpen ? cardHeaderTitle : pillStatusText}
-          title={
-            micFsm.permissionState !== "granted"
-              ? isEn
-                ? "Tap to enable voice commands"
-                : "Bấm để bật trợ lý giọng nói"
-              : isEn
-                ? 'Call "Hey Smile" to wake the assistant'
-                : 'Gọi "Này Smile" để kích hoạt'
-          }
-          className={`relative flex shrink-0 items-center justify-center gap-2 rounded-full cursor-pointer transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0f766e] focus-visible:ring-offset-2 ${
+      <div
+        className={
+          isCardOpen
+            ? "flex flex-wrap items-center justify-between gap-x-2 gap-y-1.5 text-xs font-bold"
+            : "flex items-center gap-2 text-xs font-bold"
+        }
+      >
+        <div
+          className={
             isCardOpen
-              ? "h-9 w-9 bg-[#e6f6f2]"
-              : "h-11 w-11 md:w-auto md:px-3.5 border border-[#b2ebe2] bg-white/95 shadow-lg backdrop-blur hover:bg-[#f0fdfa]"
-          }`}
+              ? "flex min-w-[8.5rem] flex-1 items-center gap-2 overflow-hidden"
+              : "flex items-center gap-2"
+          }
         >
-          {micFsm.permissionState === "denied" || phase === "error" ? (
-            <MicOff className="relative h-4 w-4 text-rose-600 shrink-0" aria-hidden="true" />
-          ) : (
-            <Mic
-              className={`relative h-4 w-4 shrink-0 ${
-                phase === "awake" || phase === "speaking" || isScrolling ? "text-[#0f766e]" : "text-slate-600"
-              }`}
-              aria-hidden="true"
-            />
-          )}
-          {!isCardOpen && (
-            <span className="hidden md:inline whitespace-nowrap text-slate-800">{pillStatusText}</span>
-          )}
-        </button>
-
-        {isCardOpen && (
-          <div className="flex flex-1 items-center gap-2 min-w-0">
-            <span className="text-[13px] font-extrabold text-slate-900 leading-snug whitespace-nowrap">
-              {cardHeaderTitle}
-            </span>
-            {(phase === "awake" || phase === "speaking") && (
-              <VoiceEqualizer
-                bars={4}
-                className="text-[#0f766e] shrink-0"
-                label={phase === "speaking" ? "Đang đọc câu trả lời" : "Đang nghe lệnh"}
-              />
-            )}
-          </div>
-        )}
-
-        {engineLabel === "web" && (
           <button
             type="button"
-            onClick={(e) => {
-              e.stopPropagation();
-              updateVoiceLang(isEn ? "vi-VN" : "en-US");
-            }}
-            aria-label={isEn ? "Switch voice recognition to Vietnamese" : "Chuyển nhận giọng nói sang tiếng Anh"}
-            title={isEn ? "Đang nghe tiếng Anh (bấm để đổi sang Tiếng Việt)" : "Đang nghe tiếng Việt (bấm để đổi sang English)"}
-            className={`${isCardOpen ? "inline-flex" : "hidden md:inline-flex"} h-8 shrink-0 items-center gap-1 rounded-full border px-2 text-[11px] font-extrabold cursor-pointer transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0f766e] ${
+            onClick={handleTapPill}
+            aria-label={isCardOpen ? cardHeaderTitle : pillStatusText}
+            title={
+              micFsm.permissionState !== "granted"
+                ? isEn
+                  ? "Tap to enable voice commands"
+                  : "Bấm để bật trợ lý giọng nói"
+                : isEn
+                  ? 'Call "Hey Smile" to wake the assistant'
+                  : 'Gọi "Này Smile" để kích hoạt'
+            }
+            className={`relative flex shrink-0 items-center justify-center gap-2 rounded-full cursor-pointer transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0f766e] focus-visible:ring-offset-2 ${
               isCardOpen
-                ? "border-[#b2ebe2] bg-[#f0fdfa] text-[#134e4a] hover:bg-[#ccfbf1]"
-                : "border-[#b2ebe2] bg-white/95 text-[#134e4a] shadow-sm hover:bg-[#f0fdfa]"
+                ? "h-9 w-9 bg-[#e6f6f2]"
+                : "h-11 w-11 md:w-auto md:px-3.5 border border-[#b2ebe2] bg-white/95 shadow-lg backdrop-blur hover:bg-[#f0fdfa]"
             }`}
           >
-            <Globe className="h-3 w-3 shrink-0" aria-hidden="true" />
-            <span>{isEn ? "EN" : "VI"}</span>
+            {micFsm.permissionState === "denied" || phase === "error" ? (
+              <MicOff className="relative h-4 w-4 text-rose-600 shrink-0" aria-hidden="true" />
+            ) : (
+              <Mic
+                className={`relative h-4 w-4 shrink-0 ${
+                  phase === "awake" || phase === "speaking" || isScrolling ? "text-[#0f766e]" : "text-slate-600"
+                }`}
+                aria-hidden="true"
+              />
+            )}
+            {!isCardOpen && (
+              <span className="hidden md:inline whitespace-nowrap text-slate-800">{pillStatusText}</span>
+            )}
           </button>
-        )}
 
-        {phase === "speaking" && (
-          <button
-            type="button"
-            onClick={(e) => {
-              e.stopPropagation();
-              stopSpeakingNow();
-            }}
-            aria-label={isEn ? "Stop speaking" : "Dừng đọc"}
-            title={isEn ? "Stop" : "Dừng đọc"}
-            className="inline-flex h-8 shrink-0 items-center gap-1 rounded-full border border-rose-200 bg-rose-50 px-2.5 text-[11px] font-extrabold text-rose-700 hover:bg-rose-100 cursor-pointer whitespace-nowrap"
-          >
-            <VolumeX className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-            <span>{isEn ? "Stop" : "Dừng"}</span>
-          </button>
-        )}
+          {isCardOpen && (
+            <div className="flex min-w-0 flex-1 items-center gap-1.5 overflow-hidden">
+              <span
+                title={cardHeaderTitle}
+                className="min-w-0 flex-1 truncate text-[13px] font-extrabold text-slate-900 leading-snug"
+              >
+                {cardHeaderTitle}
+              </span>
+              {(phase === "awake" || phase === "speaking") && (
+                <VoiceEqualizer
+                  bars={4}
+                  className="text-[#0f766e] shrink-0"
+                  label={phase === "speaking" ? "Đang đọc câu trả lời" : "Đang nghe lệnh"}
+                />
+              )}
+            </div>
+          )}
+        </div>
 
-        {isCardOpen ? (
-          <button
-            type="button"
-            aria-label="Đóng bảng trợ lý giọng nói"
-            title="Đóng (Esc)"
-            onClick={handleDismissCard}
-            className="relative z-10 flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-slate-600 hover:bg-[#f0fdfa] hover:text-slate-900 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0f766e]"
-          >
-            <X className="h-4 w-4" aria-hidden="true" />
-          </button>
-        ) : (
-          <button
-            type="button"
-            aria-label="Ẩn nút trợ lý giọng nói"
-            title="Ẩn trợ lý giọng nói"
-            onClick={(e) => {
-              e.stopPropagation();
-              writeDismissedThisSession(true);
-              dispatchMic({ type: "DISMISS_PROMPT" });
-              stopAndLockRecognitionRef.current();
-              setSupportProfile({ voiceAssistant: false });
-            }}
-            className="relative z-10 hidden md:flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-slate-200 bg-white/95 text-slate-500 shadow-sm hover:bg-rose-50 hover:text-rose-600 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0f766e]"
-          >
-            <X className="h-3.5 w-3.5" aria-hidden="true" />
-          </button>
-        )}
+        <div className={isCardOpen ? "ml-auto flex shrink-0 items-center gap-1.5" : "flex shrink-0 items-center gap-2"}>
+          {engineLabel === "web" && (
+            <button
+              type="button"
+              onClick={(e) => {
+                e.stopPropagation();
+                updateVoiceLang(isEn ? "vi-VN" : "en-US");
+              }}
+              aria-label={isEn ? "Switch voice recognition to Vietnamese" : "Chuyển nhận giọng nói sang tiếng Anh"}
+              title={isEn ? "Đang nghe tiếng Anh (bấm để đổi sang Tiếng Việt)" : "Đang nghe tiếng Việt (bấm để đổi sang English)"}
+              className={`${isCardOpen ? "inline-flex" : "hidden md:inline-flex"} h-8 shrink-0 items-center gap-1 rounded-full border px-2 text-[11px] font-extrabold cursor-pointer transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0f766e] ${
+                isCardOpen
+                  ? "border-[#b2ebe2] bg-[#f0fdfa] text-[#134e4a] hover:bg-[#ccfbf1]"
+                  : "border-[#b2ebe2] bg-white/95 text-[#134e4a] shadow-sm hover:bg-[#f0fdfa]"
+              }`}
+            >
+              <Globe className="h-3 w-3 shrink-0" aria-hidden="true" />
+              <span>{isEn ? "EN" : "VI"}</span>
+            </button>
+          )}
+
+          {phase === "speaking" && (
+            <button
+              type="button"
+              onClick={(e) => {
+                e.stopPropagation();
+                stopSpeakingNow();
+              }}
+              aria-label={isEn ? "Stop speaking" : "Dừng đọc"}
+              title={isEn ? "Stop" : "Dừng đọc"}
+              className="inline-flex h-8 shrink-0 items-center gap-1 rounded-full border border-rose-200 bg-rose-50 px-2.5 text-[11px] font-extrabold text-rose-700 hover:bg-rose-100 cursor-pointer whitespace-nowrap"
+            >
+              <VolumeX className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+              <span>{isEn ? "Stop" : "Dừng"}</span>
+            </button>
+          )}
+
+          {isCardOpen ? (
+            <button
+              type="button"
+              aria-label="Đóng bảng trợ lý giọng nói"
+              title="Đóng (Esc)"
+              onClick={handleDismissCard}
+              className="relative z-10 flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-slate-600 hover:bg-[#f0fdfa] hover:text-slate-900 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0f766e]"
+            >
+              <X className="h-4 w-4" aria-hidden="true" />
+            </button>
+          ) : (
+            <button
+              type="button"
+              aria-label="Ẩn nút trợ lý giọng nói"
+              title="Ẩn trợ lý giọng nói"
+              onClick={(e) => {
+                e.stopPropagation();
+                writeDismissedThisSession(true);
+                dispatchMic({ type: "DISMISS_PROMPT" });
+                stopAndLockRecognitionRef.current();
+                setSupportProfile({ voiceAssistant: false });
+              }}
+              className="relative z-10 hidden md:flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-slate-200 bg-white/95 text-slate-500 shadow-sm hover:bg-rose-50 hover:text-rose-600 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0f766e]"
+            >
+              <X className="h-3.5 w-3.5" aria-hidden="true" />
+            </button>
+          )}
+        </div>
       </div>
 
       {isCardOpen && (

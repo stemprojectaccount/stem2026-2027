@@ -15,6 +15,7 @@ import { registerFaceLoginRoutes } from "./src/server/faceLogin";
 import { allow } from "./src/server/rateLimit";
 import { registerLessonMediaRoutes } from "./src/server/lessonMedia";
 import { registerSgkContentRoutes } from "./src/server/sgkContent";
+import { registerGeminiTtsRoutes } from "./src/server/geminiTts";
 import { IDENTITY_RULE } from "./src/lib/identity";
 
 // api-keys.env is the one place the Gemini key is kept; .env still works as a fallback
@@ -155,6 +156,7 @@ async function startServer() {
   app.use(express.json());
   registerFaceLoginRoutes(app);
   registerVoiceStudioRoutes(app);
+  registerGeminiTtsRoutes(app, ai);
   registerLessonMediaRoutes(app); // pictures and videos for a lesson
 
   // API Endpoints

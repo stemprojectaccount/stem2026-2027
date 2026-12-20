@@ -1132,6 +1132,9 @@ export default function AIChatBot({
   // Notify VoiceControl whether AI Chat is open (so hands-free voice stays active for "viết", "gửi ngay", "xoá hết")
   // and only pauses if the user explicitly starts AIChatBot's own manual dictation mic.
   useEffect(() => {
+    if (isOpen) {
+      window.dispatchEvent(new CustomEvent('smartstudy:close-menus'));
+    }
     window.dispatchEvent(
       new CustomEvent('smartstudy:chat-state', {
         detail: { open: isOpen, listening: isListening },
@@ -1217,7 +1220,7 @@ export default function AIChatBot({
                 '--accent-primary': activeAsciiTheme.accent
               } as React.CSSProperties
             }
-            className="fixed max-lg:inset-0! max-lg:z-[70]! max-lg:rounded-none! max-lg:border-0! max-lg:h-[100dvh]! top-[58px] sm:top-[64px] bottom-16 sm:bottom-3 left-2 right-2 sm:left-4 sm:right-4 max-w-6xl mx-auto bg-white/98 backdrop-blur-2xl border border-slate-200/90 rounded-2xl sm:rounded-3xl shadow-[0_20px_50px_-10px_rgba(15,23,42,0.32)] flex flex-col overflow-hidden text-slate-900 z-20"
+            className="fixed max-lg:inset-0! max-lg:z-[70]! max-lg:rounded-none! max-lg:border-0! max-lg:h-[100dvh]! top-[58px] sm:top-[64px] bottom-16 sm:bottom-3 left-2 right-2 sm:left-4 sm:right-4 max-w-6xl mx-auto bg-white/98 backdrop-blur-2xl border border-slate-200/90 rounded-2xl sm:rounded-3xl shadow-[0_20px_50px_-10px_rgba(15,23,42,0.32)] flex flex-col overflow-hidden text-slate-900 z-[45]"
           >
             {/* =====================================================================
                 TOP HEADER BAR (Smile Assistant Workspace)

@@ -694,16 +694,56 @@ export function hasEnglishSegment(raw: string, defaultLang: "vi" | "en" = "vi"):
   return segmentBilingualText(raw, defaultLang).some((s) => s.lang === "en");
 }
 
-// ---------- Web Speech synthesis playback (bilingual, chunked, keep-alive, zero-overlap) ----------
+// ---------- Server-first Vietnamese TTS + Bilingual Web Speech playback (zero-overlap, instant stop) ----------
 let bilingualToken = 0;
 let bilingualChannelGen = 0;
 let keepAliveTimer: number | null = null;
+let activeBilingualAudio: HTMLAudioElement | null = null;
+let activeBilingualUrl: string | null = null;
+let activeBilingualAbort: AbortController | null = null;
+let geminiTtsCooldownUntil = 0;
 const activeBilingualUtterances = new Set<SpeechSynthesisUtterance>();
+
+function resolveApiUrl(path: string): string {
+  const base = ((import.meta as { env?: Record<string, string> }).env?.VITE_API_BASE || "").replace(/\/+$/, "");
+  return base && path.startsWith("/api/") ? base + path : path;
+}
 
 function clearBilingualKeepAlive() {
   if (keepAliveTimer !== null && typeof window !== "undefined") {
     window.clearInterval(keepAliveTimer);
     keepAliveTimer = null;
+  }
+}
+
+function cleanupActiveBilingualAudio() {
+  if (activeBilingualAbort) {
+    try {
+      activeBilingualAbort.abort();
+    } catch {
+      // ignore
+    }
+    activeBilingualAbort = null;
+  }
+  if (activeBilingualAudio) {
+    activeBilingualAudio.onended = null;
+    activeBilingualAudio.onerror = null;
+    activeBilingualAudio.onplaying = null;
+    try {
+      activeBilingualAudio.pause();
+      activeBilingualAudio.removeAttribute("src");
+    } catch {
+      // ignore
+    }
+    activeBilingualAudio = null;
+  }
+  if (activeBilingualUrl && typeof URL !== "undefined") {
+    try {
+      URL.revokeObjectURL(activeBilingualUrl);
+    } catch {
+      // ignore
+    }
+    activeBilingualUrl = null;
   }
 }
 
@@ -729,6 +769,7 @@ export function stopBilingualSpeech() {
   bilingualToken += 1;
   releaseAudioChannel("bilingual-tts", bilingualChannelGen);
   clearBilingualKeepAlive();
+  cleanupActiveBilingualAudio();
   activeBilingualUtterances.clear();
   if (typeof window !== "undefined" && "speechSynthesis" in window) {
     try {
@@ -784,6 +825,54 @@ export function pickVoiceForLang(
   );
 }
 
+/** Split Vietnamese text into ~250-char chunks at punctuation boundaries for seamless preloaded streaming. */
+export function splitVietnameseSpeechChunks(text: string, maxLen = 250): string[] {
+  const clean = text.replace(/\s+/g, " ").trim();
+  if (!clean) return [];
+  if (clean.length <= maxLen) return [clean];
+
+  const sentences = clean.match(/[^.!?…;\n]+[.!?…;]*\s*/g) || [clean];
+  const out: string[] = [];
+  let cur = "";
+
+  const pushOversized = (part: string) => {
+    let remaining = part.trim();
+    while (remaining.length > maxLen) {
+      const cut = Math.max(
+        remaining.lastIndexOf(". ", maxLen),
+        remaining.lastIndexOf("? ", maxLen),
+        remaining.lastIndexOf("! ", maxLen),
+        remaining.lastIndexOf("; ", maxLen),
+        remaining.lastIndexOf(", ", maxLen),
+      );
+      const space = remaining.lastIndexOf(" ", maxLen);
+      const idx = cut >= 40 ? cut + 1 : space > 0 ? space : maxLen;
+      const head = remaining.slice(0, idx).trim();
+      if (head) out.push(head);
+      remaining = remaining.slice(idx).trim();
+    }
+    if (remaining) out.push(remaining);
+  };
+
+  for (const s of sentences) {
+    if (cur && (cur + s).length > maxLen) {
+      out.push(cur.trim());
+      cur = "";
+    }
+    if (s.length > maxLen) {
+      if (cur.trim()) {
+        out.push(cur.trim());
+        cur = "";
+      }
+      pushOversized(s);
+    } else {
+      cur += s;
+    }
+  }
+  if (cur.trim()) out.push(cur.trim());
+  return out;
+}
+
 function splitLongSegment(text: string, maxLen = 180): string[] {
   if (text.length <= maxLen) return [text];
   const out: string[] = [];
@@ -808,16 +897,280 @@ function sleep(ms: number): Promise<void> {
   return new Promise((resolve) => window.setTimeout(resolve, ms));
 }
 
+async function fetchWithTimeout(
+  url: string,
+  init: RequestInit,
+  timeoutMs: number,
+  parentSignal?: AbortSignal,
+): Promise<Response> {
+  const ctrl = new AbortController();
+  const onParentAbort = () => ctrl.abort();
+  if (parentSignal) {
+    if (parentSignal.aborted) {
+      ctrl.abort();
+    } else {
+      parentSignal.addEventListener("abort", onParentAbort, { once: true });
+    }
+  }
+  const timer = typeof window !== "undefined" ? window.setTimeout(() => ctrl.abort(), timeoutMs) : undefined;
+  try {
+    return await fetch(url, { ...init, signal: ctrl.signal });
+  } finally {
+    if (timer !== undefined && typeof window !== "undefined") window.clearTimeout(timer);
+    parentSignal?.removeEventListener("abort", onParentAbort);
+  }
+}
+
+/**
+ * Fetches Vietnamese audio blob in strict priority order:
+ * 1. POST /api/gemini-tts (Gemini natural Vietnamese voice)
+ * 2. GET /api/podcast-tts (existing neural / VoiceStudio TTS)
+ * 3. GET /api/podcast-tts?speaker=Google&lang=vi (Google TTS via src/server/googleTts.ts)
+ */
+export async function fetchVietnameseTtsBlob(chunk: string, signal?: AbortSignal): Promise<Blob | null> {
+  const clean = chunk.trim().slice(0, 800);
+  if (!clean || typeof fetch === "undefined") return null;
+  if (typeof navigator !== "undefined" && navigator.onLine === false) return null;
+
+  // 1. Gemini TTS (primary natural Vietnamese voice)
+  if (Date.now() >= geminiTtsCooldownUntil) {
+    try {
+      const res = await fetchWithTimeout(
+        resolveApiUrl("/api/gemini-tts"),
+        {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ text: clean, lang: "vi-VN" }),
+        },
+        18_000,
+        signal,
+      );
+      if (res.ok) {
+        const ct = (res.headers.get("content-type") || "").toLowerCase();
+        if (ct.includes("audio/")) {
+          const blob = await res.blob();
+          if (blob.size > 44) return blob;
+        }
+      } else if (res.status === 503) {
+        // Quota/key unavailable: avoid repeating 503 on every chunk for 60s
+        geminiTtsCooldownUntil = Date.now() + 60_000;
+      }
+    } catch {
+      if (signal?.aborted) return null;
+    }
+  }
+  if (signal?.aborted) return null;
+
+  // 2. Existing /api/podcast-tts (neural / VoiceStudio)
+  try {
+    const res = await fetchWithTimeout(
+      resolveApiUrl(`/api/podcast-tts?speaker=Lan&slow=0&text=${encodeURIComponent(clean.slice(0, 600))}`),
+      { method: "GET" },
+      14_000,
+      signal,
+    );
+    if (res.ok) {
+      const ct = (res.headers.get("content-type") || "").toLowerCase();
+      if (ct.includes("audio/")) {
+        const blob = await res.blob();
+        if (blob.size > 44) return blob;
+      }
+    }
+  } catch {
+    if (signal?.aborted) return null;
+  }
+  if (signal?.aborted) return null;
+
+  // 3. Google TTS route (src/server/googleTts.ts)
+  try {
+    const res = await fetchWithTimeout(
+      resolveApiUrl(`/api/podcast-tts?speaker=Google&lang=vi&slow=0&text=${encodeURIComponent(clean.slice(0, 600))}`),
+      { method: "GET" },
+      12_000,
+      signal,
+    );
+    if (res.ok) {
+      const ct = (res.headers.get("content-type") || "").toLowerCase();
+      if (ct.includes("audio/")) {
+        const blob = await res.blob();
+        if (blob.size > 44) return blob;
+      }
+    }
+  } catch {
+    if (signal?.aborted) return null;
+  }
+
+  return null;
+}
+
+/** Pre-warms server TTS cache for the first Vietnamese chunk so subsequent playback starts faster. */
+export function prefetchVietnameseTts(text: string): void {
+  if (typeof window === "undefined" || (typeof navigator !== "undefined" && navigator.onLine === false)) return;
+  const first = splitVietnameseSpeechChunks(prepareSpeechText(text), 250)[0];
+  if (!first) return;
+  void fetchVietnameseTtsBlob(first).catch(() => undefined);
+}
+
+async function createPlayableAudio(objectUrl: string): Promise<HTMLAudioElement> {
+  try {
+    const mod = await import("../loudAudio");
+    return mod.loudAudio(objectUrl);
+  } catch {
+    return new Audio(objectUrl);
+  }
+}
+
+async function playAudioBlobWithStop(
+  blob: Blob,
+  rate: number,
+  volume: number,
+  isStillActive: () => boolean,
+): Promise<boolean> {
+  if (!isStillActive() || typeof window === "undefined" || typeof URL === "undefined") return false;
+  const objectUrl = URL.createObjectURL(blob);
+  const audio = await createPlayableAudio(objectUrl);
+  if (!isStillActive()) {
+    try {
+      URL.revokeObjectURL(objectUrl);
+    } catch {}
+    return false;
+  }
+  audio.playbackRate = Math.max(0.5, Math.min(2, rate));
+  audio.volume = Math.max(0, Math.min(1, volume));
+  activeBilingualAudio = audio;
+  activeBilingualUrl = objectUrl;
+
+  return new Promise<boolean>((resolve) => {
+    let settled = false;
+    const finish = (ok: boolean) => {
+      if (settled) return;
+      settled = true;
+      window.clearTimeout(guard);
+      audio.onended = null;
+      audio.onerror = null;
+      audio.onplaying = null;
+      if (activeBilingualAudio === audio) activeBilingualAudio = null;
+      if (activeBilingualUrl === objectUrl) activeBilingualUrl = null;
+      try {
+        URL.revokeObjectURL(objectUrl);
+      } catch {}
+      resolve(ok);
+    };
+    const guard = window.setTimeout(() => finish(false), 35_000);
+    audio.onended = () => finish(true);
+    audio.onerror = () => finish(false);
+    audio.play().catch(() => finish(false));
+  });
+}
+
+async function speakWebUtterance(
+  text: string,
+  langTag: string,
+  voice: SpeechSynthesisVoice | null,
+  rate: number,
+  volume: number,
+  isStillActive: () => boolean,
+  onError?: (err: string) => void,
+): Promise<boolean> {
+  if (!isStillActive() || typeof window === "undefined" || !("speechSynthesis" in window) || typeof SpeechSynthesisUtterance === "undefined") {
+    return false;
+  }
+  startBilingualKeepAlive();
+  return new Promise<boolean>((resolve) => {
+    let settled = false;
+    const finish = (val: boolean) => {
+      if (settled) return;
+      settled = true;
+      window.clearTimeout(guard);
+      activeBilingualUtterances.delete(u);
+      resolve(val);
+    };
+    const u = new SpeechSynthesisUtterance(text);
+    activeBilingualUtterances.add(u);
+    u.lang = langTag;
+    if (voice) u.voice = voice;
+    u.rate = rate;
+    u.volume = volume;
+    u.pitch = 1;
+    u.onend = () => finish(true);
+    u.onerror = (ev) => {
+      if (ev.error === "canceled" || ev.error === "interrupted") {
+        finish(false);
+      } else {
+        onError?.("Không thể phát âm thanh trên trình duyệt này.");
+        finish(false);
+      }
+    };
+    const estMs = Math.max(10_000, Math.round((text.length / Math.max(0.5, rate)) * 125));
+    const guard = window.setTimeout(() => finish(true), Math.min(25_000, estMs));
+    try {
+      window.speechSynthesis.speak(u);
+    } catch {
+      finish(false);
+    }
+  });
+}
+
+async function speakVietnameseSegmentServerFirst(
+  text: string,
+  rate: number,
+  volume: number,
+  viVoice: SpeechSynthesisVoice | null,
+  signal: AbortSignal,
+  isStillActive: () => boolean,
+  onError?: (err: string) => void,
+): Promise<boolean> {
+  const chunks = splitVietnameseSpeechChunks(text, 250);
+  if (chunks.length === 0) return true;
+
+  let nextBlobP: Promise<Blob | null> | null = fetchVietnameseTtsBlob(chunks[0], signal);
+  let playedAny = false;
+
+  for (let i = 0; i < chunks.length; i++) {
+    if (!isStillActive()) return false;
+    const blob = await nextBlobP;
+    if (!isStillActive()) return false;
+
+    // Preload next chunk while current chunk plays so long replies don't stutter
+    nextBlobP = i + 1 < chunks.length ? fetchVietnameseTtsBlob(chunks[i + 1], signal) : null;
+
+    if (blob) {
+      const ok = await playAudioBlobWithStop(blob, rate, volume, isStillActive);
+      if (!isStillActive()) return false;
+      if (ok) {
+        playedAny = true;
+        continue;
+      }
+    }
+
+    // Last resort: Web Speech API ONLY when a real Vietnamese (vi-VN) voice is installed.
+    // NEVER read Vietnamese text with an English/non-Vietnamese browser voice.
+    if (viVoice) {
+      const subPieces = splitLongSegment(chunks[i], 180);
+      for (const piece of subPieces) {
+        if (!isStillActive()) return false;
+        const ok = await speakWebUtterance(piece, viVoice.lang, viVoice, 0.96 * rate, volume, isStillActive, onError);
+        if (!ok || !isStillActive()) return false;
+        playedAny = true;
+      }
+    } else {
+      // No server voice and no vi-VN system voice: stay silent and keep text visible
+      return playedAny;
+    }
+  }
+  return playedAny;
+}
+
 /**
  * Speak arbitrary text (Vietnamese, English, mixed bilingual, math LaTeX, or vocabulary rows)
- * using ordered per-segment voices (`en-US` and `vi-VN`), IPA stripping, math conversion,
- * async `voiceschanged` loading, and Chromium 15s keep-alive.
+ * using Gemini TTS -> /api/podcast-tts -> Google TTS -> strict vi-VN Web Speech for Vietnamese
+ * and English system voices for English segments, with zero-overlap audio coordination.
  */
 export async function speakBilingual(
   rawText: string,
   opts: BilingualSpeakOptions = {}
 ): Promise<boolean> {
-  if (typeof window === "undefined" || !("speechSynthesis" in window) || typeof SpeechSynthesisUtterance === "undefined") {
+  if (typeof window === "undefined") {
     opts.onError?.("Trình duyệt không hỗ trợ đọc văn bản.");
     return false;
   }
@@ -832,11 +1185,14 @@ export async function speakBilingual(
   const channelGen = claimAudioChannel("bilingual-tts", stopBilingualSpeech);
   bilingualChannelGen = channelGen;
   const token = bilingualToken;
+  const abortCtrl = new AbortController();
+  activeBilingualAbort = abortCtrl;
+  const isStillActive = () => token === bilingualToken && !abortCtrl.signal.aborted;
 
-  // Fast-path synchronous voice lookup when already populated so Safari iOS keeps user-gesture activation
-  const syncVoices = window.speechSynthesis.getVoices();
-  const voices = syncVoices.length > 0 ? syncVoices : await waitForSystemVoices();
-  if (token !== bilingualToken) {
+  const hasWebSpeech = "speechSynthesis" in window && typeof SpeechSynthesisUtterance !== "undefined";
+  const syncVoices = hasWebSpeech ? window.speechSynthesis.getVoices() : [];
+  const voices = !hasWebSpeech ? [] : syncVoices.length > 0 ? syncVoices : await waitForSystemVoices();
+  if (!isStillActive()) {
     releaseAudioChannel("bilingual-tts", channelGen);
     return false;
   }
@@ -847,65 +1203,56 @@ export async function speakBilingual(
   const volume = Math.max(0, Math.min(1, opts.volume ?? 1));
 
   opts.onStart?.();
-  startBilingualKeepAlive();
 
   try {
     for (const seg of segments) {
-      if (token !== bilingualToken) return false;
-      const pieces = splitLongSegment(seg.text, 180);
-      const voice = seg.lang === "en" ? enVoice : viVoice;
-      const langTag = voice?.lang || (seg.lang === "en" ? "en-US" : "vi-VN");
+      if (!isStillActive()) return false;
 
-      for (const piece of pieces) {
-        if (token !== bilingualToken) return false;
-        const ok = await new Promise<boolean>((resolve) => {
-          let settled = false;
-          const finish = (val: boolean) => {
-            if (settled) return;
-            settled = true;
-            window.clearTimeout(guard);
-            activeBilingualUtterances.delete(u);
-            resolve(val);
-          };
-          const u = new SpeechSynthesisUtterance(piece);
-          activeBilingualUtterances.add(u);
-          u.lang = langTag;
-          if (voice) u.voice = voice;
-          u.rate = (seg.lang === "en" ? 0.94 : 0.96) * rate;
-          u.volume = volume;
-          u.pitch = 1;
-          u.onend = () => finish(true);
-          u.onerror = (ev) => {
-            if (ev.error === "canceled" || ev.error === "interrupted") {
-              finish(false);
-            } else {
-              opts.onError?.("Không thể phát âm thanh trên trình duyệt này.");
-              finish(false);
-            }
-          };
-          const estMs = Math.max(10_000, Math.round((piece.length / Math.max(0.5, rate)) * 125));
-          const guard = window.setTimeout(() => finish(true), Math.min(25_000, estMs));
-          try {
-            window.speechSynthesis.speak(u);
-          } catch {
-            finish(false);
+      if (seg.lang === "vi") {
+        await speakVietnameseSegmentServerFirst(
+          seg.text,
+          rate,
+          volume,
+          viVoice,
+          abortCtrl.signal,
+          isStillActive,
+          opts.onError,
+        );
+        if (!isStillActive()) return false;
+      } else {
+        // English segment keeps existing English voice playback
+        if (hasWebSpeech) {
+          const pieces = splitLongSegment(seg.text, 180);
+          const langTag = enVoice?.lang || "en-US";
+          for (const piece of pieces) {
+            if (!isStillActive()) return false;
+            const ok = await speakWebUtterance(
+              piece,
+              langTag,
+              enVoice,
+              0.94 * rate,
+              volume,
+              isStillActive,
+              opts.onError,
+            );
+            if (!ok || !isStillActive()) return false;
           }
-        });
-        if (!ok || token !== bilingualToken) return false;
+        }
       }
 
-      if (seg.pauseAfterMs && token === bilingualToken) {
+      if (seg.pauseAfterMs && isStillActive()) {
         await sleep(seg.pauseAfterMs);
       }
     }
 
-    if (token === bilingualToken) {
+    if (isStillActive()) {
       opts.onEnd?.();
     }
-    return token === bilingualToken;
+    return isStillActive();
   } finally {
     if (token === bilingualToken) {
       clearBilingualKeepAlive();
+      cleanupActiveBilingualAudio();
       releaseAudioChannel("bilingual-tts", channelGen);
     }
   }

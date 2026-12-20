@@ -2329,6 +2329,24 @@ export default function App() {
     setMenuInitialGroup(group);
     setIsSystemMenuOpen(true);
   };
+  useEffect(() => {
+    const closeAllMenus = () => {
+      setIsSystemMenuOpen(false);
+      setMenuInitialGroup(null);
+      setIsHistoryDropdownOpen(false);
+      setIsSharePopoverOpen(false);
+    };
+    window.addEventListener("smartstudy:close-menus", closeAllMenus);
+    return () => window.removeEventListener("smartstudy:close-menus", closeAllMenus);
+  }, []);
+  useEffect(() => {
+    if (!isAIChatOpen) return;
+    setIsSystemMenuOpen(false);
+    setMenuInitialGroup(null);
+    setIsHistoryDropdownOpen(false);
+    setIsSharePopoverOpen(false);
+    window.dispatchEvent(new CustomEvent("smartstudy:close-menus"));
+  }, [isAIChatOpen]);
   const [isTopHeaderHidden, setIsTopHeaderHidden] = useState<boolean>(() => {
     try {
       return localStorage.getItem("smart_study_top_header_hidden_v1") === "true";
@@ -5499,10 +5517,36 @@ export default function App() {
             activeTab={activeTab}
             paused={isVoiceCommandOpen || isAIChatOpen}
             onNavigateTab={handleNavigateTab}
-            onOpenAIChat={() => setIsAIChatOpen(true)}
+            onOpenAIChat={() => {
+              window.dispatchEvent(new CustomEvent("smartstudy:close-menus"));
+              setIsAIChatOpen(true);
+            }}
             onOpenSettings={() => {
+              window.dispatchEvent(new CustomEvent("smartstudy:close-menus"));
               restoreHeader();
               setIsSettingsModalOpen(true);
+            }}
+            onOpenSupport={() => {
+              window.dispatchEvent(new CustomEvent("smartstudy:close-menus"));
+              restoreHeader();
+              setOpenSupportSection(true);
+              setIsSettingsModalOpen(true);
+            }}
+            onOpenHelp={() => {
+              window.dispatchEvent(new CustomEvent("smartstudy:close-menus"));
+              restoreHeader();
+              setHelpPreviewTab(activeTab);
+              setIsHelpModalOpen(true);
+            }}
+            onOpenVoice={() => {
+              window.dispatchEvent(new CustomEvent("smartstudy:close-menus"));
+              restoreHeader();
+              setIsVoiceCommandOpen(true);
+            }}
+            onOpenTalkTool={() => {
+              window.dispatchEvent(new CustomEvent("smartstudy:close-menus"));
+              handleNavigateTab("tools");
+              window.dispatchEvent(new CustomEvent(OPEN_TOOL_EVENT, { detail: "talk" }));
             }}
             onGoBack={() => {
               if (selectedLesson) setSelectedLesson(null);
