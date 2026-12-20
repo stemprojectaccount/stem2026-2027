@@ -496,6 +496,18 @@ export default function FullScreenAuthPortal({
                   </button>
                 )}
 
+                {via === "standard" && (
+                  <button
+                    type="button"
+                    onClick={() => setFaceOpen(true)}
+                    disabled={isLoggingIn || authLoading}
+                    className="mx-auto flex min-h-[44px] items-center gap-2 rounded-xl px-3 text-sm font-bold text-[#0f766e] underline underline-offset-2 hover:bg-[#f0fdfa] disabled:opacity-60"
+                  >
+                    <ScanFace className="h-4 w-4" aria-hidden />
+                    Đăng nhập bằng khuôn mặt
+                  </button>
+                )}
+
                 {(via !== "standard" && !googleUsed) && (
                   <button
                     type="button"

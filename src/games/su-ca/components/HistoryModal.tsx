@@ -62,6 +62,7 @@ const HistoryModal: React.FC<HistoryModalProps> = ({
       gain.connect(ctx.destination);
       osc.start(t);
       osc.stop(t + 0.3);
+      window.setTimeout(() => { void ctx.close().catch(() => {}); }, 450);
     } catch (e) {}
   };
 

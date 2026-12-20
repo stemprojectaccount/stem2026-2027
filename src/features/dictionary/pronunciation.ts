@@ -149,7 +149,7 @@ export async function speak(text: string, opts: { accent?: Accent; slow?: boolea
   try {
     // Mixed English–Vietnamese sentence or vocabulary row: split into EN/VI segments
     if (hasVi && hasEnglishSegment(clean, "vi")) {
-      await speakBilingual(clean, { rate: slow ? 0.78 : 1, defaultLang: "vi" });
+      await speakBilingual(clean, { rate: slow ? 0.78 : 1, defaultLang: "vi", skipChannelClaim: true });
       return;
     }
 

@@ -19,12 +19,14 @@ import {
 } from "../lib/familyLink";
 import { StudyLockAndroid, desktopStudyLock, getStudyLockPlatform } from "../lib/studyLock";
 import { DEFAULT_SUPPORT, setSupportProfile, type SupportProfile } from "../lib/support/profile";
+import { clearLocalFaceData } from "../lib/faceUnlock";
 
 const StudyGate = React.lazy(() => import("./StudyGate"));
 
 export const STUDY_COMPLETED_EVENT = "smartstudy-study-completed";
 const APPLIED_KEY = "smartstudy_remote_lock_applied_v1";
 const SUPPORT_APPLIED_KEY = "smartstudy_family_support_applied_v1";
+const FACE_DISABLED_APPLIED_KEY = "smartstudy_face_parent_disabled_v1";
 
 const REPLIES: Record<ParentMessage["kind"], string[]> = {
   study: ["Vâng ạ, con học ngay", "Con xin thêm 10 phút"],
@@ -96,6 +98,14 @@ export default function ParentCommands({ lessons, grade }: { lessons: Lesson[]; 
     writeKey(SUPPORT_APPLIED_KEY, String(support.updatedAt));
     setSupportNotice(`${support.by || "Bố mẹ"} vừa đổi cài đặt Hỗ trợ học tập trên máy này.`);
   }, [support?.updatedAt]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  // Parent disabled/deleted the child's face login remotely: immediately wipe local face profile too
+  const faceDisabledAt = family?.faceLogin?.disabledByParentAt;
+  useEffect(() => {
+    if (!faceDisabledAt || faceDisabledAt <= Number(readKey(FACE_DISABLED_APPLIED_KEY) || 0)) return;
+    clearLocalFaceData();
+    writeKey(FACE_DISABLED_APPLIED_KEY, String(faceDisabledAt));
+  }, [faceDisabledAt]);
 
   const lock = family?.remoteLock;
   const locked = isLockActive(lock, now);

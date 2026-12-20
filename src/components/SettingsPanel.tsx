@@ -16,9 +16,11 @@ import {
   Sparkles,
   Type,
   Layers,
+  Loader2,
   Moon,
   Sliders,
   Sun,
+  Trash2,
   Volume2,
   X,
 } from "lucide-react";
@@ -28,6 +30,7 @@ import QuickLookupSetting from "../features/dictionary/QuickLookupSetting";
 import { FaceUnlockSetting } from "./FaceUnlock";
 import { PinAccountSetting } from "./PinLogin";
 import UserReportPanel from "./UserReportPanel";
+import { deleteCurrentAccountWithFaceData } from "../lib/faceUnlock";
 import { useSupportNeed } from "../lib/support/profile";
 import { setMotionOn, useMotionOn } from "../lib/motionPref";
 import {
@@ -98,10 +101,14 @@ export interface SettingsPanelProps {
   prefs: { streakAlerts: boolean; questAlerts: boolean; soundEffects: boolean };
   onPref: (k: "streakAlerts" | "questAlerts" | "soundEffects", v: boolean) => void;
   onTestNotify: () => void;
+  onAccountDeleted?: () => void;
 }
 
 export default function SettingsPanel(p: SettingsPanelProps) {
   const need = useSupportNeed();
+  const [confirmDeleteAccount, setConfirmDeleteAccount] = useState(false);
+  const [deletingAccount, setDeletingAccount] = useState(false);
+  const [deleteAccountErr, setDeleteAccountErr] = useState("");
   const motion = useMotionOn();
   const design = useUiDesignPrefs();
   const [colorMode, setColorMode] = useColorMode();
@@ -585,10 +592,64 @@ export default function SettingsPanel(p: SettingsPanelProps) {
                       <p className="break-all text-[15px] font-bold text-[var(--ss-deep,#134e4a)]">{p.user.email || p.user.displayName}</p>
                     </div>
                   </Card>
-                  {/* each mode has its own way in: face for khó vận động, PIN for khó nghe, Google for everyone else */}
-                  {need === "motor" && <FaceUnlockSetting uid={p.user.uid} name={p.user.displayName?.trim() || name} />}
+                  {/* Đăng nhập bằng khuôn mặt khả dụng cho mọi học sinh đã đăng nhập (có hỏi đồng ý và xoá được ngay) */}
+                  <FaceUnlockSetting uid={p.user.uid} name={p.user.displayName?.trim() || name} />
                   {need === "hearing" && <PinAccountSetting />}
                   {!need && <p className="px-1 text-sm text-slate-600">Bạn đăng nhập bằng Google. Mật khẩu do Google quản lý.</p>}
+
+                  {/* Xoá tài khoản: tự động xoá luôn dữ liệu khuôn mặt (Storage + Firestore + thiết bị) */}
+                  <section className="space-y-2.5 rounded-2xl border border-rose-200 bg-rose-50/60 p-4">
+                    <h3 className="text-sm font-black text-rose-900">Xoá tài khoản</h3>
+                    <p className="text-xs leading-relaxed text-rose-800">
+                      Khi xoá tài khoản, hệ thống sẽ xoá luôn toàn bộ dữ liệu khuôn mặt (ảnh mã hoá trên đám mây và thông tin nhận diện) cùng hồ sơ của bạn.
+                    </p>
+                    {!confirmDeleteAccount ? (
+                      <button
+                        type="button"
+                        onClick={() => {
+                          setDeleteAccountErr("");
+                          setConfirmDeleteAccount(true);
+                        }}
+                        className="inline-flex min-h-[42px] items-center gap-2 rounded-xl border border-rose-300 bg-white px-4 text-xs font-bold text-rose-700 hover:bg-rose-50"
+                      >
+                        <Trash2 className="h-4 w-4" aria-hidden />
+                        Xoá tài khoản và dữ liệu khuôn mặt
+                      </button>
+                    ) : (
+                      <div className="flex flex-wrap items-center gap-2">
+                        <button
+                          type="button"
+                          disabled={deletingAccount}
+                          onClick={() => setConfirmDeleteAccount(false)}
+                          className="min-h-[40px] rounded-xl border border-slate-300 bg-white px-3 text-xs font-bold text-slate-700"
+                        >
+                          Huỷ
+                        </button>
+                        <button
+                          type="button"
+                          disabled={deletingAccount}
+                          onClick={async () => {
+                            if (!p.user) return;
+                            setDeletingAccount(true);
+                            setDeleteAccountErr("");
+                            const res = await deleteCurrentAccountWithFaceData(p.user);
+                            setDeletingAccount(false);
+                            if (res.ok) {
+                              setConfirmDeleteAccount(false);
+                              p.onAccountDeleted?.();
+                            } else {
+                              setDeleteAccountErr(res.error || "Chưa xoá được tài khoản lúc này.");
+                            }
+                          }}
+                          className="inline-flex min-h-[40px] items-center gap-1.5 rounded-xl bg-rose-600 px-3.5 text-xs font-black text-white hover:bg-rose-700 disabled:opacity-60"
+                        >
+                          {deletingAccount ? <Loader2 className="h-4 w-4 animate-spin" aria-hidden /> : <Trash2 className="h-4 w-4" aria-hidden />}
+                          Xác nhận xoá vĩnh viễn
+                        </button>
+                      </div>
+                    )}
+                    {deleteAccountErr && <p role="alert" className="text-xs font-bold text-rose-800">{deleteAccountErr}</p>}
+                  </section>
                 </>
               ))}
 
@@ -596,8 +657,8 @@ export default function SettingsPanel(p: SettingsPanelProps) {
               <Card>
                 {[
                   "Bài học, điểm và tiến độ lưu trong tài khoản của bạn để học trên máy khác.",
-                  "Khuôn mặt: chỉ lưu số đo hình dạng, không lưu ảnh. Bạn tắt ở mục Bảo mật là xoá ngay.",
-                  "Smile không lưu ghi âm hay video từ micro và camera.",
+                  "Khuôn mặt: chỉ lưu khi bạn bấm đồng ý. Ảnh được cắt sát mặt, xoá vị trí và mã hoá AES-256-GCM; bạn có thể xem hoặc xoá ngay ở mục Bảo mật và đăng nhập.",
+                  "Smile không lưu ghi âm hay video từ micro và camera, và không gửi ảnh khuôn mặt cho bên thứ ba hay AI.",
                   "Bạn bè không xem được cài đặt hỗ trợ của bạn.",
                 ].map((t) => (
                   <p key={t} className="px-4 py-3 text-[15px] leading-relaxed text-[var(--ss-deep,#134e4a)]">

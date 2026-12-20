@@ -325,10 +325,13 @@ export function PodcastProvider({
         return;
       }
 
-      if (hasEnglishSegment(spokenText, "vi")) {
+      const voicesListNow = availableVoices.length > 0 ? availableVoices : window.speechSynthesis.getVoices();
+      const hasViBrowserVoice = voicesListNow.some((v) => /^vi([-_]|$)/i.test(v.lang));
+      if (hasEnglishSegment(spokenText, "vi") || !hasViBrowserVoice) {
         void speakBilingual(spokenText, {
           rate: speedRef.current,
           defaultLang: "vi",
+          skipChannelClaim: true,
           onEnd: () => advanceToNextLine(),
           onError: () => {
             if (myToken !== activeSpeakTokenRef.current || !isPlayingRef.current) return;

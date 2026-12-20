@@ -1,7 +1,7 @@
 // Parent account: link children with a 6-digit code, see their real usage report and alerts,
 // and set limits remotely (Smile time, games per day, social-media warning).
 import React, { useEffect, useMemo, useState } from "react";
-import { AlertTriangle, BarChart3, Bell, BookOpen, CheckCircle2, Clock, Gamepad2, Link2, Loader2, Lock, LogIn, MessageCircle, Save, Send, ShieldCheck, Smartphone, Smile, Unlock, UserPlus, Users, Zap } from "lucide-react";
+import { AlertTriangle, BarChart3, Bell, BookOpen, CheckCircle2, Clock, Gamepad2, Link2, Loader2, Lock, LogIn, MessageCircle, Save, ScanFace, Send, ShieldCheck, Smartphone, Smile, Trash2, Unlock, UserPlus, Users, Zap } from "lucide-react";
 import {
   DEFAULT_PARENT_SETTINGS,
   clearParentMessages,
@@ -31,6 +31,7 @@ import {
 import { DEFAULT_SUPPORT, type SupportProfile } from "../lib/support/profile";
 import SupportSettingsCard from "./support/SupportSettingsCard";
 import StudyPlanCard from "./support/StudyPlanCard";
+import { deleteChildFaceDataAsParent } from "../lib/faceUnlock";
 
 const fmt = (m: number) => (m >= 60 ? `${Math.floor(m / 60)} giờ${m % 60 ? ` ${m % 60} phút` : ""}` : `${Math.max(0, Math.round(m))} phút`);
 const SEEN_KEY = "smartstudy_parent_alerts_seen_v1";
@@ -88,6 +89,96 @@ function ChildSupport({ family, familyId }: { family: FamilyDoc; familyId: strin
     <Card>
       <SupportSettingsCard value={p} onChange={change} />
       {status && <p role="status" className="mt-2 text-sm text-slate-700">{status}</p>}
+    </Card>
+  );
+}
+
+/** Parent control to disable and wipe the child's face-login data (never exposes the child's photo). */
+function ChildFaceControl({ family, familyId }: { family: FamilyDoc; familyId: string }) {
+  const [confirming, setConfirming] = useState(false);
+  const [busy, setBusy] = useState(false);
+  const [msg, setMsg] = useState<{ ok: boolean; text: string } | null>(null);
+  const face = family.faceLogin;
+  const enabled = !!face?.enabled;
+
+  const handleDelete = async () => {
+    setBusy(true);
+    setMsg(null);
+    const res = await deleteChildFaceDataAsParent(familyId);
+    setBusy(false);
+    setConfirming(false);
+    if (res.ok) {
+      setMsg({
+        ok: true,
+        text: res.error || `Đã tắt đăng nhập bằng khuôn mặt và xoá toàn bộ dữ liệu khuôn mặt của ${family.studentName}.`,
+      });
+    } else {
+      setMsg({ ok: false, text: res.error || "Chưa xoá được dữ liệu khuôn mặt của con." });
+    }
+  };
+
+  return (
+    <Card>
+      <div className="flex flex-wrap items-start justify-between gap-3">
+        <div className="min-w-0 flex-1">
+          <h3 className="font-display font-extrabold text-sky-950 text-base flex items-center gap-2">
+            <ScanFace className="w-5 h-5 text-[#0d9488]" aria-hidden /> Đăng nhập bằng khuôn mặt của con
+          </h3>
+          <p className="mt-1 text-sm text-slate-600">
+            Trạng thái:{" "}
+            <strong className={enabled ? "text-[#0f766e]" : "text-slate-700"}>
+              {enabled ? "Đang bật" : "Đang tắt / chưa đăng ký"}
+            </strong>
+            {enabled && face?.hasPhoto ? " (có ảnh mã hoá AES-256-GCM trên Firebase Storage)" : ""}
+          </p>
+          <p className="mt-1 text-xs text-slate-500">
+            Để bảo vệ quyền riêng tư sinh trắc học của học sinh, phụ huynh không xem ảnh khuôn mặt của con nhưng có thể tắt và xoá toàn bộ dữ liệu khuôn mặt bất cứ lúc nào.
+          </p>
+        </div>
+      </div>
+
+      <div className="mt-4">
+        {!confirming ? (
+          <button
+            type="button"
+            disabled={busy}
+            onClick={() => {
+              setMsg(null);
+              setConfirming(true);
+            }}
+            className="min-h-[44px] px-4 rounded-xl border border-rose-300 bg-rose-50 hover:bg-rose-100 text-rose-800 text-sm font-bold inline-flex items-center gap-2 disabled:opacity-60"
+          >
+            <Trash2 className="w-4 h-4" aria-hidden />
+            Tắt &amp; xoá dữ liệu khuôn mặt của con
+          </button>
+        ) : (
+          <div className="rounded-2xl border border-rose-200 bg-rose-50 p-3.5 space-y-2.5">
+            <p className="text-sm font-bold text-rose-900">
+              Xác nhận xoá tệp ảnh mã hoá, xoá dữ liệu nhận diện khuôn mặt trên máy chủ và tắt đăng nhập khuôn mặt của {family.studentName}?
+            </p>
+            <div className="flex flex-wrap gap-2">
+              <button
+                type="button"
+                disabled={busy}
+                onClick={() => setConfirming(false)}
+                className="min-h-[42px] px-4 rounded-xl border border-slate-300 bg-white text-slate-700 text-sm font-bold"
+              >
+                Huỷ
+              </button>
+              <button
+                type="button"
+                disabled={busy}
+                onClick={() => void handleDelete()}
+                className="min-h-[42px] px-4 rounded-xl bg-rose-600 hover:bg-rose-700 text-white text-sm font-bold inline-flex items-center gap-2 disabled:opacity-60"
+              >
+                {busy ? <Loader2 className="w-4 h-4 animate-spin" aria-hidden /> : <Trash2 className="w-4 h-4" aria-hidden />}
+                Xoá ngay
+              </button>
+            </div>
+          </div>
+        )}
+      </div>
+      {msg && <p role="status" className={"mt-2.5 text-sm font-medium " + (msg.ok ? "text-emerald-700" : "text-rose-700")}>{msg.text}</p>}
     </Card>
   );
 }
@@ -448,6 +539,7 @@ function FamilyView({ linked }: { linked: LinkedFamily }) {
         )}
       </Card>
 
+      <ChildFaceControl family={family} familyId={linked.familyId} />
       <ChildSupport family={family} familyId={linked.familyId} />
       <StudyPlanCard
         familyId={linked.familyId}

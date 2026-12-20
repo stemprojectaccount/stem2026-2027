@@ -153,6 +153,7 @@ async function startServer() {
   registerOcrRoute(app, ai);
   // Hộp công cụ (PDF/ảnh cần thân yêu cầu lớn hơn mặc định): cũng đăng ký trước bộ đọc JSON chung
   registerToolRoutes(app, ai, DATA_DIR);
+  app.use("/api/face/photo", express.json({ limit: "256kb" }));
   app.use(express.json());
   registerFaceLoginRoutes(app);
   registerVoiceStudioRoutes(app);

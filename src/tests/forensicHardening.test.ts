@@ -2,6 +2,13 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { prepareSpeechText, segmentBilingualText } from "../lib/voice/bilingualTts";
 import {
+  afterWake,
+  afterWakeAlternatives,
+  afterWakeGrammar,
+  levenshtein,
+  wakeGrammar,
+} from "../lib/voice/wake";
+import {
   claimAudioChannel,
   getActiveAudioChannel,
   releaseAudioChannel,
@@ -246,4 +253,79 @@ test("Local calendar streak, draft lesson filtering, and idempotent guest merge 
   // Guest merge check outside window stays safe (no throw)
   assert.equal(hasMergedGuestSession("u_1", "g_1"), false);
   assert.doesNotThrow(() => markMergedGuestSession("u_1", "g_1"));
+});
+
+test("WAKE01: Smile wake-word matching handles 'nice smile', phonetic/Levenshtein variants, combined commands, and rejects non-wake speech", () => {
+  assert.equal(levenshtein("smile", "smile"), 0);
+  assert.equal(levenshtein("smil", "smile"), 1);
+  assert.equal(levenshtein("small", "smile"), 2);
+
+  // All explicitly required wake phrases must trigger
+  const mustWake = [
+    "nay smile",
+    "Này Smile",
+    "nice smile",
+    "nai smile",
+    "nay smai",
+    "nay smail",
+    "nay small",
+    "hey smile",
+    "hi smile",
+    "a smile",
+    "ê smile",
+    "smile ơi",
+    "smile oi",
+    "smiley",
+    "smile",
+    "smil",       // Levenshtein 1 at start
+    "smale",      // Levenshtein 1 at start
+    "này smol",   // Levenshtein 2 after call
+    "này smyl",   // Levenshtein 2 after call
+  ];
+  for (const phrase of mustWake) {
+    const m = afterWake(phrase);
+    assert.ok(m !== null, `Expected wake match for: ${JSON.stringify(phrase)}`);
+    assert.equal(m.cmd, "");
+  }
+
+  // Wake + command in the same sentence must wake AND extract the trailing command
+  const c1 = afterWake("nice smile mở trợ lý AI");
+  assert.ok(c1 !== null);
+  assert.equal(c1.cmd, "mo tro ly ai");
+  assert.equal(c1.raw, "mở trợ lý AI");
+
+  const c2 = afterWake("Smile mở từ điển");
+  assert.ok(c2 !== null);
+  assert.equal(c2.cmd, "mo tu dien");
+  assert.equal(c2.raw, "mở từ điển");
+
+  const c3 = afterWakeAlternatives(["mở trợ lý", "nice smile mở trợ lý AI"]);
+  assert.ok(c3 !== null);
+  assert.equal(c3.cmd, "mo tro ly ai");
+
+  // Grammar includes nice, nai, hey, hi, smai, smail and matches them
+  const gram = new Set(wakeGrammar());
+  for (const w of ["nice", "nai", "hey", "hi", "smai", "smail"]) {
+    assert.ok(gram.has(w), `Expected '${w}' in wakeGrammar()`);
+  }
+  const g1 = afterWakeGrammar("nice smile mở học bài");
+  assert.ok(g1 !== null);
+  assert.equal(g1.cmd, "mo hoc bai");
+
+  // Sentences without anything close to "smile" must NEVER wake
+  const mustNotWake = [
+    "hôm nay trời đẹp quá",
+    "mở trợ lý AI",
+    "xin chào các bạn học sinh",
+    "a small dog is running",
+    "small house on the hill",
+    "smart study app",
+    "time to do homework",
+    "file bài tập toán lớp 6",
+    "while I am studying",
+    "mình thích bài học này lắm",
+  ];
+  for (const phrase of mustNotWake) {
+    assert.equal(afterWake(phrase), null, `Must NOT wake on: ${JSON.stringify(phrase)}`);
+  }
 });

@@ -27,7 +27,7 @@ import {
 } from "../../lib/voice/micPermissionFsm";
 import { VoiceEqualizer } from "../ui/MotionPrimitives";
 import { prepareSpeechText } from "../../lib/voice/bilingualTts";
-import { unlockAudioOnUserGesture } from "../../lib/voice/audioCoordinator";
+import { stopAllAudio, unlockAudioOnUserGesture } from "../../lib/voice/audioCoordinator";
 import {
   getScrollerViewportHeight,
   isAutoScrolling,
@@ -449,9 +449,9 @@ export function runVoiceCommand(raw: string, handlers: CommandHandlers = {}): st
     return en ? "Sent your question to the AI Assistant." : "Đã gửi câu hỏi cho Trợ lý AI.";
   }
 
-  // 2. Stop audio / stop scrolling immediately
+  // 2. Stop ALL audio / stop scrolling immediately
   if (/^(?:im lang|dung doc|tat tieng|ngung doc|tat am thanh|stop reading|stop talking|be quiet|mute|silence)\b/.test(said)) {
-    return handlers.onStopAllAudio ? handlers.onStopAllAudio() : (stopSpeaking(), en ? "Stopped reading." : "Đã dừng đọc.");
+    return handlers.onStopAllAudio ? handlers.onStopAllAudio() : (stopAllAudio(), stopSpeaking(), en ? "Stopped reading." : "Đã dừng đọc.");
   }
   if (
     /\b(?:dung cuon|ngung cuon|tat cuon|dung luot|ngung luot|dung lai|dung di|dung thoi|tam dung cuon|stop scrolling|stop scroll|pause scrolling)\b/.test(
@@ -459,12 +459,14 @@ export function runVoiceCommand(raw: string, handlers: CommandHandlers = {}): st
     ) ||
     /^(?:dung|stop)$/.test(said)
   ) {
-    handlers.onHandsFreeCommand?.({ textOnly: isAutoScrolling() });
+    stopAllAudio();
+    stopSpeaking();
+    handlers.onHandsFreeCommand?.({ textOnly: true });
     if (handlers.onStopSlowScroll) {
       return handlers.onStopSlowScroll();
     }
     stopAutoScroll("manual");
-    return en ? "Stopped scrolling." : "Đã dừng lại.";
+    return en ? "Stopped." : "Đã dừng lại.";
   }
 
   // 3. Slow continuous reading scroll (for students with motor disabilities)
@@ -894,6 +896,7 @@ export default function VoiceControl({
 
   const stopSpeakingNow = useCallback(() => {
     speakingGenRef.current += 1;
+    stopAllAudio();
     stopSpeaking();
     speakingRef.current = false;
     cooldownUntilRef.current = Date.now() + 250;
@@ -1082,14 +1085,17 @@ export default function VoiceControl({
               return factor < 1 ? `Đã cuộn chậm hơn (${next} px/s).` : `Đã cuộn nhanh hơn (${next} px/s).`;
             },
             onStopSlowScroll: () => {
-              const wasScrolling = isAutoScrolling();
-              stopAutoScroll("manual");
-              if (wasScrolling) textOnlyReply = true;
-              return preferEn ? "Stopped scrolling." : "Đã dừng lại.";
-            },
-            onStopAllAudio: () => {
+              stopAllAudio();
               stopSpeaking();
               stopAutoScroll("manual");
+              textOnlyReply = true;
+              return preferEn ? "Stopped." : "Đã dừng lại.";
+            },
+            onStopAllAudio: () => {
+              stopAllAudio();
+              stopSpeaking();
+              stopAutoScroll("manual");
+              textOnlyReply = true;
               setReply(preferEn ? "Stopped reading." : "Đã dừng đọc.");
               return "";
             },
@@ -1212,6 +1218,7 @@ export default function VoiceControl({
       const scheduleRestart = (delayOverride?: number) => {
         if (disposed || stoppedByUser || !canAutoStartHandsFree(micFsmRef.current)) return;
         if (isRecognizing || isStarting) return;
+        if (restartTimer !== undefined && delayOverride === undefined) return;
         clearRestart();
         const delay = typeof delayOverride === "number" ? delayOverride : retryDelay;
         retryDelay = Math.min(MAX_RESTART_DELAY_MS, Math.round(Math.max(BASE_RESTART_DELAY_MS, retryDelay) * 1.5));
@@ -1342,7 +1349,10 @@ export default function VoiceControl({
             // never turn off permanently; let onend or backoff timer restart cleanly.
             isStarting = false;
             isRecognizing = false;
-            if (code === "audio-capture" || code === "network") {
+            if (code === "no-speech" || code === "aborted") {
+              retryDelay = BASE_RESTART_DELAY_MS;
+              scheduleRestart(BASE_RESTART_DELAY_MS);
+            } else {
               scheduleRestart();
             }
           };
@@ -1724,11 +1734,11 @@ export default function VoiceControl({
       : phase === "thinking"
         ? isEn
           ? "Thinking…"
-          : "Đang tìm câu trả lời…"
+          : "Đang trả lời…"
         : phase === "speaking"
           ? isEn
-            ? "Replying…"
-            : "Đang đọc câu trả lời…"
+            ? "Speaking…"
+            : "Đang đọc…"
           : phase === "awake"
             ? isEn
               ? "Listening…"

@@ -146,9 +146,11 @@ service cloud.firestore {
     }
 
     function isValidFamily(data) {
-      return data.size() <= 14 &&
+      return data.size() <= 16 &&
         (!('support' in data) || (data.support is map && data.support.size() <= 3)) &&
         (!('studentName' in data) || (data.studentName is string && data.studentName.size() <= 100)) &&
+        (!('studentUid' in data) || isValidId(data.studentUid)) &&
+        (!('faceLogin' in data) || (data.faceLogin is map && data.faceLogin.size() <= 6)) &&
         (!('parentUids' in data) || (data.parentUids is list && data.parentUids.size() <= 6)) &&
         (!('parentNames' in data) || (data.parentNames is list && data.parentNames.size() <= 6)) &&
         (!('alerts' in data) || (data.alerts is list && data.alerts.size() <= 30)) &&
@@ -261,6 +263,37 @@ service cloud.firestore {
         incoming().expiresAt - incoming().createdAt <= 604800000 &&
         (!('sourceCode' in incoming()) || (incoming().sourceCode is string && incoming().sourceCode.size() == 6));
       allow list, update, delete: if false;
+    }
+
+    // ---------- Face login biometric records & student consent (Decree 13/2023/ND-CP) ----------
+    // All writes to faceLogins/{userId} go strictly through server routes using firebase-admin.
+    // Nobody can list faceLogins or read another student's document; only the owner can read own status or delete.
+    match /faceLogins/{userId} {
+      allow get: if isValidId(userId) && isOwner(userId);
+      allow list: if false;
+      allow create, update: if false;
+      allow delete: if isValidId(userId) && isOwner(userId);
+    }
+
+    // Student's explicit consent decision ("accepted" / "declined" / "deleted"), owner-only, strict schema.
+    function isValidFaceConsent(data) {
+      return data.keys().hasAll(['status', 'consentAt', 'consentBy', 'consentVersion', 'updatedAt']) &&
+        data.keys().hasOnly(['status', 'consentAt', 'consentBy', 'consentVersion', 'updatedAt']) &&
+        data.status in ['accepted', 'declined', 'deleted'] &&
+        data.consentBy is string && data.consentBy == request.auth.uid &&
+        data.consentVersion == 1 &&
+        isBoundedInt(data.consentAt, 9999999999999) &&
+        isBoundedInt(data.updatedAt, 9999999999999);
+    }
+
+    match /faceConsents/{userId} {
+      allow get: if isValidId(userId) && isOwner(userId);
+      allow list: if false;
+      allow create: if isValidId(userId) && isOwner(userId) && isValidFaceConsent(incoming());
+      allow update: if isValidId(userId) && isOwner(userId) && isValidFaceConsent(incoming()) &&
+        incoming().consentBy == existing().consentBy &&
+        incoming().diff(existing()).affectedKeys().hasOnly(['status', 'consentAt', 'consentVersion', 'updatedAt']);
+      allow delete: if isValidId(userId) && isOwner(userId);
     }
 
     // Connectivity verification probe

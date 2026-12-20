@@ -294,6 +294,7 @@ const QuestionCard: React.FC<QuestionCardProps> = React.memo(({
       gain.connect(ctx.destination);
       osc.start(t);
       osc.stop(t + 0.1);
+      window.setTimeout(() => { void ctx.close().catch(() => {}); }, 250);
     } catch (e) {}
   };
 
@@ -315,6 +316,7 @@ const QuestionCard: React.FC<QuestionCardProps> = React.memo(({
       gain.connect(ctx.destination);
       osc.start(t);
       osc.stop(t + 0.15);
+      window.setTimeout(() => { void ctx.close().catch(() => {}); }, 300);
     } catch (e) {}
   };
 
@@ -342,6 +344,7 @@ const QuestionCard: React.FC<QuestionCardProps> = React.memo(({
           osc.start(t);
           osc.stop(t + 1.0);
         });
+        window.setTimeout(() => { void ctx.close().catch(() => {}); }, 1200);
       } else {
         const osc = ctx.createOscillator();
         const oscGain = ctx.createGain();
@@ -355,6 +358,7 @@ const QuestionCard: React.FC<QuestionCardProps> = React.memo(({
         oscGain.connect(masterGain);
         osc.start(t);
         osc.stop(t + 0.35);
+        window.setTimeout(() => { void ctx.close().catch(() => {}); }, 500);
       }
     } catch (e) {}
   };

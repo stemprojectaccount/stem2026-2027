@@ -15,23 +15,75 @@ export const fold = (s: string) =>
     .trim();
 
 // Calling prefixes in Vietnamese & English (including common Chrome vi-VN ASR spellings of "Này" / "Hey" / "OK")
-const CALL =
-  "(?:nay|ne|nai|noi|hey|hay|he|hi|hai|ok|okay|o ke|alo|a lo|chao|xin chao|hello|he lo|e|oi)";
+const SINGLE_CALL_WORDS = new Set([
+  "nay", "ne", "nai", "nice", "noi", "hey", "hay", "he", "hi", "hai",
+  "ok", "okay", "alo", "chao", "hello", "e", "oi",
+]);
+const TWO_WORD_CALLS = new Set(["o ke", "a lo", "xin chao", "he lo"]);
+const TRAILING_PARTICLES = new Set(["oi", "di", "nha", "nhe", "a"]);
+const STRICT_PARTICLES = new Set(["oi", "nha", "nhe"]);
 
-// Strict wake patterns:
-// 1. "Này Smile" / "Hey Smile" / "OK Smile" (plus common Chrome vi-VN & en-US mishearings of "Smile")
-// 2. "Smile ơi" (explicit calling particle after Smile)
-const SMILE_VARIANTS =
-  "(?:smil(?:e|es|ed|ey|y)|smai|smay|xmai|s ?mai|so ?mai|xi ?mai|si ?mai|su ?mai|xa ?mai|mai|my|mile|miles|mail)";
+// Explicit phonetic variants of "Smile" heard by Chrome vi-VN / en-US ASR
+const EXACT_SMILE_WORDS = new Set([
+  "smile", "smiles", "smiled", "smiley", "smily", "smai", "smail", "smay", "xmai",
+]);
+const CALL_SMILE_PHONETICS = new Set([
+  ...EXACT_SMILE_WORDS,
+  "small", "mile", "miles", "mail", "mai", "my",
+]);
+const TWO_WORD_SMILE_PHONETICS = new Set([
+  "s mai", "so mai", "xi mai", "si mai", "su mai", "xa mai",
+]);
+// Common everyday words within Levenshtein <= 2 of "smile" that must NEVER wake the assistant standalone or after "a"
+const NON_SMILE_WORDS = new Set([
+  "small", "smell", "smart", "smoke", "smith",
+  "slide", "slice", "style", "scale", "while", "white", "write",
+  "spite", "spine", "shine", "shire", "skill", "still", "spill", "swirl",
+  "file", "pile", "tile", "sail", "tail", "fail", "sale", "same", "some",
+  "sole", "side", "size", "time", "line", "mine", "nine", "fine", "mile", "mail",
+]);
 
-const WAKE = new RegExp(
-  [
-    // Explicit call + Smile (or phonetic variant)
-    `\\b${CALL} ${SMILE_VARIANTS}(?: (?:oi|di|nha|nhe|a))?\\b`,
-    // Smile + calling particle ("Smile ơi")
-    `\\b(?:smil(?:e|es|ed|ey|y)|smai|so ?mai|xi ?mai|si ?mai) (?:oi|nha|nhe)\\b`,
-  ].join("|"),
-);
+/** Standard Levenshtein edit distance between two folded strings. */
+export function levenshtein(a: string, b: string): number {
+  if (a === b) return 0;
+  if (a.length === 0) return b.length;
+  if (b.length === 0) return a.length;
+  let prev = Array.from({ length: b.length + 1 }, (_, j) => j);
+  let curr = new Array<number>(b.length + 1);
+  for (let i = 1; i <= a.length; i++) {
+    curr[0] = i;
+    for (let j = 1; j <= b.length; j++) {
+      const cost = a[i - 1] === b[j - 1] ? 0 : 1;
+      curr[j] = Math.min(prev[j] + 1, curr[j - 1] + 1, prev[j - 1] + cost);
+    }
+    [prev, curr] = [curr, prev];
+  }
+  return prev[b.length];
+}
+
+function isSmileToken(tok: string, mode: "call" | "tight-call" | "start" | "particle"): boolean {
+  if (!tok) return false;
+  if (EXACT_SMILE_WORDS.has(tok)) return true;
+
+  if (mode === "call") {
+    if (CALL_SMILE_PHONETICS.has(tok)) return true;
+    if (tok.length >= 4 && tok.length <= 7) {
+      const dist = levenshtein(tok, "smile");
+      if (dist <= 1) return true;
+      if (dist <= 2 && (tok.startsWith("sm") || tok.startsWith("xm") || tok.startsWith("sn"))) return true;
+    }
+    return false;
+  }
+
+  // For "a smile", leading "smile", and "smile ơi": allow Levenshtein 1-2 while blocking common unrelated English words
+  if (NON_SMILE_WORDS.has(tok)) return false;
+  if (tok.length >= 4 && tok.length <= 7) {
+    const dist = levenshtein(tok, "smile");
+    if (mode === "particle" && dist <= 1) return true;
+    if (dist <= 2 && (tok.startsWith("sm") || tok.startsWith("xm"))) return true;
+  }
+  return false;
+}
 
 /** Fixes common Vietnamese Chrome ASR confusions on school/navigation commands. */
 export function normalizeSpokenCommand(text: string): string {
@@ -76,33 +128,103 @@ export interface WakeMatch {
   matchedWake: string;
 }
 
-/** If the phrase contains a strict wake call ("Này Smile", "Hey Smile", "OK Smile", "Smile ơi"),
+/** If the phrase contains a wake call ("Này Smile", "Nice Smile", "Hey Smile", "Hi Smile",
+ *  "A Smile", "Ê Smile", "Smile ơi", "Smiley", leading "Smile", or 1–2 edit typo of "Smile"),
  *  returns what was said after it (maybe ""); otherwise null. */
 export function afterWake(text: string): WakeMatch | null {
-  const t = fold(text);
-  const m = WAKE.exec(t);
-  if (!m) return null;
-  const matchedWake = m[0];
-  const prefixWords = t
-    .slice(0, m.index + matchedWake.length)
-    .split(" ")
-    .filter(Boolean).length;
   const rawTokens = text
     .trim()
     .replace(/^[.,!?;:\s]+/, "")
     .split(/\s+/)
     .filter(Boolean);
-  const raw = rawTokens
-    .slice(prefixWords)
-    .join(" ")
-    .replace(/^[,.:;!?-\s]+/, "")
-    .trim();
-  const cmd = cleanCommand(t.slice(m.index + matchedWake.length));
-  return { cmd, raw, matchedWake };
+  if (rawTokens.length === 0) return null;
+
+  // Map each folded sub-token back to its originating raw token index so slicing preserves accents & punctuation
+  const foldedTokens: string[] = [];
+  const rawIdxOfFolded: number[] = [];
+  for (let r = 0; r < rawTokens.length; r++) {
+    const parts = fold(rawTokens[r]).split(" ").filter(Boolean);
+    for (const p of parts) {
+      foldedTokens.push(p);
+      rawIdxOfFolded.push(r);
+    }
+  }
+  const n = foldedTokens.length;
+  if (n === 0) return null;
+
+  const buildMatch = (startIdx: number, endIdxExclusive: number): WakeMatch => {
+    let finalEnd = endIdxExclusive;
+    if (finalEnd < n && TRAILING_PARTICLES.has(foldedTokens[finalEnd])) {
+      finalEnd += 1;
+    }
+    const matchedWake = foldedTokens.slice(startIdx, finalEnd).join(" ");
+    const afterFolded = foldedTokens.slice(finalEnd).join(" ");
+    const rawStart = finalEnd < n ? rawIdxOfFolded[finalEnd] : rawTokens.length;
+    const raw = rawTokens
+      .slice(rawStart)
+      .join(" ")
+      .replace(/^[,.:;!?-\s]+/, "")
+      .trim();
+    return {
+      cmd: cleanCommand(afterFolded),
+      raw,
+      matchedWake,
+    };
+  };
+
+  for (let i = 0; i < n; i++) {
+    const tok = foldedTokens[i];
+    const pair = i + 1 < n ? `${tok} ${foldedTokens[i + 1]}` : "";
+
+    // 1. Two-word calling prefix ("xin chao", "o ke", "a lo", "he lo") + smile variant
+    if (pair && TWO_WORD_CALLS.has(pair)) {
+      if (i + 3 < n && TWO_WORD_SMILE_PHONETICS.has(`${foldedTokens[i + 2]} ${foldedTokens[i + 3]}`)) {
+        return buildMatch(i, i + 4);
+      }
+      if (i + 2 < n && isSmileToken(foldedTokens[i + 2], "call")) {
+        return buildMatch(i, i + 3);
+      }
+    }
+
+    // 2. Single-word calling prefix ("nay", "nice", "nai", "hey", "hi", "e", "ok", ...) + smile variant
+    if (SINGLE_CALL_WORDS.has(tok)) {
+      if (i + 2 < n && TWO_WORD_SMILE_PHONETICS.has(`${foldedTokens[i + 1]} ${foldedTokens[i + 2]}`)) {
+        return buildMatch(i, i + 3);
+      }
+      if (i + 1 < n && isSmileToken(foldedTokens[i + 1], "call")) {
+        return buildMatch(i, i + 2);
+      }
+    }
+
+    // 3. "a smile" / "a smail" / "a smai" (tight matching so English "a small dog" / "a slide" never wakes)
+    if (tok === "a" && i + 1 < n && isSmileToken(foldedTokens[i + 1], "tight-call")) {
+      return buildMatch(i, i + 2);
+    }
+
+    // 4. "smile ơi" / "smile oi" / "sờ mai ơi"
+    if (pair && TWO_WORD_SMILE_PHONETICS.has(pair) && i + 2 < n && STRICT_PARTICLES.has(foldedTokens[i + 2])) {
+      return buildMatch(i, i + 3);
+    }
+    if (isSmileToken(tok, "particle") && i + 1 < n && STRICT_PARTICLES.has(foldedTokens[i + 1])) {
+      return buildMatch(i, i + 2);
+    }
+
+    // 5. Standalone "smiley" anywhere in the phrase
+    if (tok === "smiley" || tok === "smily") {
+      return buildMatch(i, i + 1);
+    }
+
+    // 6. "smile" (or close typo like "smail" / "smai" / "smil") at the start of the utterance
+    if (i === 0 && isSmileToken(tok, "start")) {
+      return buildMatch(0, 1);
+    }
+  }
+
+  return null;
 }
 
 /** Checks all SpeechRecognition alternatives (e.g. top 5) and returns the best wake match.
- *  Crucial for Chrome vi-VN where alternative [0] may mishear "Smile" while [1..4] has the exact text. */
+ *  Crucial for Chrome vi-VN where alternative [0] may mishear "Smile" as "nice smile" while [1..4] has the exact text. */
 export function afterWakeAlternatives(alternatives: string[]): WakeMatch | null {
   let best: WakeMatch | null = null;
   for (const alt of alternatives) {
@@ -163,8 +285,13 @@ const WAKE_PHRASES = [
   "này mai ơi",
   "sờ mai ơi",
   "này mai",
+  "nice smile",
+  "hey smile",
+  "hi smile",
+  "smile ơi",
 ];
 const COMMON =
+  "nice nai hey hi smai smail smile smiley small này ơi " +
   "mở bấm vào học bài ôn tập thư viện bản đồ luyện đề trắc nghiệm trò chơi từ điển dịch vẽ hình tiện ích podcast " +
   "cửa hàng bảng vàng hồ sơ cài đặt trợ lý cuộn xuống lên chậm hơn nhanh hơn dừng lại lướt tự động kéo quay lại trở về " +
   "đóng thoát chọn đáp án a b c d đọc bài dừng đọc im lặng tạm biệt cảm ơn xong rồi tiếng anh tiếng việt " +
@@ -203,6 +330,14 @@ export function afterWakeGrammar(text: string): { cmd: string; n: number } | nul
       const startAfter = beforeCount + len;
       return { cmd: cleanCommand(w.slice(startAfter).join(" ")), n: startAfter };
     }
+  }
+  // Fall back to unified wake matcher (handles "nice smile", "nay smail", "hey smile", "smiley", etc.)
+  const match = afterWake(joined);
+  if (match) {
+    const wakeCount = match.matchedWake.split(" ").filter(Boolean).length;
+    const rawRemainingCount = match.raw ? match.raw.split(/\s+/).filter(Boolean).length : 0;
+    const consumed = Math.max(wakeCount, w.length - rawRemainingCount);
+    return { cmd: match.cmd, n: consumed };
   }
   return null;
 }

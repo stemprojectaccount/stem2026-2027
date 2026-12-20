@@ -201,7 +201,7 @@ function InfoForm({
   };
 
   return (
-    <div className={shell} role="dialog" aria-modal="true" aria-labelledby="gate-info-title">
+    <div className={shell} data-student-gate="open" role="dialog" aria-modal="true" aria-labelledby="gate-info-title">
       <form className={card} onSubmit={submit} noValidate>
         <div>
           <h2 id="gate-info-title" className="font-display text-2xl font-black text-[#134e4a]">Thông tin của bạn</h2>
@@ -317,7 +317,7 @@ function WaitForParent({
   };
 
   return (
-    <div className={shell} role="dialog" aria-modal="true" aria-labelledby="gate-wait-title">
+    <div className={shell} data-student-gate="open" role="dialog" aria-modal="true" aria-labelledby="gate-wait-title">
       <div className={card}>
         <div className="text-center">
           <Clock className="mx-auto h-12 w-12 text-[#0d9488]" aria-hidden />

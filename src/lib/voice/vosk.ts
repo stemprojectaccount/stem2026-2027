@@ -123,8 +123,10 @@ export async function listen(
   // the model is trained on 16 kHz: let the browser resample the mic (better than Vosk resampling 48 kHz)
   const ctx = (() => { try { return new AudioContext({ sampleRate: 16000 }); } catch { return new AudioContext(); } })();
   // browsers keep audio suspended until the first tap or key press (the desktop app and Android do not)
+  let removeWakeListeners = () => {};
   if (ctx.state === "suspended") {
-    const wake = () => void ctx.resume().then(() => ctx.state === "running" && ["pointerdown", "keydown"].forEach((t) => removeEventListener(t, wake, true)));
+    const wake = () => void ctx.resume().then(() => ctx.state === "running" && removeWakeListeners());
+    removeWakeListeners = () => ["pointerdown", "keydown"].forEach((t) => removeEventListener(t, wake, true));
     ["pointerdown", "keydown"].forEach((t) => addEventListener(t, wake, true));
     void ctx.resume();
   }
@@ -186,7 +188,12 @@ export async function listen(
   const src = ctx.createMediaStreamSource(stream);
   // The audio thread collects 4096-sample chunks; the old ScriptProcessorNode ran on the main thread and
   // dropped audio whenever the page was busy, which garbled words ("mở trò chơi" -> "mới cho chế").
-  await ctx.audioWorklet.addModule(URL.createObjectURL(new Blob([WORKLET], { type: "application/javascript" })));
+  const workletUrl = URL.createObjectURL(new Blob([WORKLET], { type: "application/javascript" }));
+  try {
+    await ctx.audioWorklet.addModule(workletUrl);
+  } finally {
+    URL.revokeObjectURL(workletUrl);
+  }
   const node = new AudioWorkletNode(ctx, "ss-mic");
   let muted = false;
   node.port.onmessage = (e: MessageEvent<Float32Array>) => {
@@ -217,6 +224,7 @@ export async function listen(
       gram = makeGram(words);
     },
     stop: () => {
+      removeWakeListeners();
       clearTimeout(flushTimer);
       node.port.onmessage = null;
       node.disconnect();
@@ -224,7 +232,7 @@ export async function listen(
       stream.getTracks().forEach((t) => t.stop());
       rec.remove();
       gram?.remove();
-      void ctx.close();
+      void ctx.close().catch(() => {});
     },
   };
 }

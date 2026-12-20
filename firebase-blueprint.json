@@ -191,6 +191,98 @@
         "lastActiveDay",
         "updatedAtMs"
       ]
+    },
+    "FaceLogin": {
+      "title": "FaceLogin",
+      "description": "Server-managed biometric login record and encrypted Storage photo metadata (Decree 13/2023/ND-CP)",
+      "type": "object",
+      "properties": {
+        "enabled": {
+          "type": "boolean",
+          "description": "Whether face login is currently enabled"
+        },
+        "name": {
+          "type": "string",
+          "description": "Student greeting name",
+          "maxLength": 40
+        },
+        "template": {
+          "type": "array",
+          "description": "60-number MediaPipe facial geometry vector"
+        },
+        "thr": {
+          "type": "number",
+          "description": "Per-student similarity threshold"
+        },
+        "photoPath": {
+          "type": "string",
+          "description": "Firebase Storage path faces/{uid}/face.enc (AES-256-GCM ciphertext)",
+          "maxLength": 200
+        },
+        "photoSha256": {
+          "type": "string",
+          "description": "SHA-256 hex digest of encrypted photo file",
+          "maxLength": 64
+        },
+        "keyVersion": {
+          "type": "integer",
+          "description": "Encryption key version"
+        },
+        "consentAt": {
+          "type": "integer",
+          "description": "Epoch milliseconds when student consented"
+        },
+        "consentBy": {
+          "type": "string",
+          "description": "Student UID who granted consent",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "consentVersion": {
+          "type": "integer",
+          "description": "Consent policy version (1)"
+        },
+        "createdAt": {
+          "type": "integer",
+          "description": "Epoch milliseconds when record was created"
+        },
+        "updatedAt": {
+          "type": "integer",
+          "description": "Epoch milliseconds of last update"
+        }
+      },
+      "required": ["consentBy", "consentVersion", "updatedAt"]
+    },
+    "FaceConsent": {
+      "title": "FaceConsent",
+      "description": "Student decision on face photo storage consent so declined choices are remembered across devices",
+      "type": "object",
+      "properties": {
+        "status": {
+          "type": "string",
+          "description": "Student consent status",
+          "enum": ["accepted", "declined", "deleted"]
+        },
+        "consentAt": {
+          "type": "integer",
+          "description": "Epoch milliseconds of consent choice"
+        },
+        "consentBy": {
+          "type": "string",
+          "description": "Student UID",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "consentVersion": {
+          "type": "integer",
+          "description": "Consent policy version (1)"
+        },
+        "updatedAt": {
+          "type": "integer",
+          "description": "Epoch milliseconds of last update"
+        }
+      },
+      "required": ["status", "consentAt", "consentBy", "consentVersion", "updatedAt"]
     }
   },
   "firestore": {
@@ -201,6 +293,14 @@
     "/usageStats/{visitorId}": {
       "schema": "UsageStat",
       "description": "Guest and Google learner usage statistics synced automatically for admin reporting"
+    },
+    "/faceLogins/{userId}": {
+      "schema": "FaceLogin",
+      "description": "Server-managed biometric login record and encrypted Storage photo metadata (owner read-only, server write-only)"
+    },
+    "/faceConsents/{userId}": {
+      "schema": "FaceConsent",
+      "description": "Per-account student consent record for face photo storage"
     }
   }
 }

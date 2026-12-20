@@ -19,6 +19,8 @@ export interface BilingualSpeakOptions {
   onStart?: () => void;
   onEnd?: () => void;
   onError?: (err: string) => void;
+  /** True when the caller already owns an audioCoordinator channel whose stopFn calls stopBilingualSpeech(). */
+  skipChannelClaim?: boolean;
 }
 
 const IPA_CHAR_RE = /[ˈˌːəɪʊɔɑæʌɜθðʃʒŋɡɒɾɹɛɐɞɤɯɵɶʉɥʎɲɳʈɖɟʔ]/;
@@ -1380,9 +1382,18 @@ export async function speakBilingual(
     return true;
   }
 
-  stopBilingualSpeech();
-  const channelGen = claimAudioChannel("bilingual-tts", stopBilingualSpeech);
-  bilingualChannelGen = channelGen;
+  if (opts.skipChannelClaim) {
+    bilingualToken += 1;
+    clearBilingualKeepAlive();
+    cleanupActiveBilingualAudio();
+    activeBilingualUtterances.clear();
+  } else {
+    stopBilingualSpeech();
+  }
+  const channelGen = opts.skipChannelClaim ? 0 : claimAudioChannel("bilingual-tts", stopBilingualSpeech);
+  if (!opts.skipChannelClaim) {
+    bilingualChannelGen = channelGen;
+  }
   const token = bilingualToken;
   const abortCtrl = new AbortController();
   activeBilingualAbort = abortCtrl;
@@ -1392,7 +1403,7 @@ export async function speakBilingual(
   const syncVoices = hasWebSpeech ? window.speechSynthesis.getVoices() : [];
   const voices = !hasWebSpeech ? [] : syncVoices.length > 0 ? syncVoices : await waitForSystemVoices();
   if (!isStillActive()) {
-    releaseAudioChannel("bilingual-tts", channelGen);
+    if (!opts.skipChannelClaim) releaseAudioChannel("bilingual-tts", channelGen);
     return false;
   }
 
@@ -1461,7 +1472,7 @@ export async function speakBilingual(
     if (token === bilingualToken) {
       clearBilingualKeepAlive();
       cleanupActiveBilingualAudio();
-      releaseAudioChannel("bilingual-tts", channelGen);
+      if (!opts.skipChannelClaim) releaseAudioChannel("bilingual-tts", channelGen);
     }
   }
 }

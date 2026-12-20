@@ -166,7 +166,10 @@ export default function AIChatBot({
   const [isPhone, setIsPhone] = useState(() => typeof window !== 'undefined' && window.matchMedia('(max-width: 1023px)').matches);
   useEffect(() => {
     const mq = window.matchMedia('(max-width: 1023px)');
-    const onChange = () => setIsPhone(mq.matches);
+    const onChange = () => {
+      setIsPhone(mq.matches);
+      if (mq.matches) setIsLeftSidebarOpen(false);
+    };
     mq.addEventListener('change', onChange);
     return () => mq.removeEventListener('change', onChange);
   }, []);

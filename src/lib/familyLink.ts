@@ -85,8 +85,18 @@ export interface ParentMessage {
   reply?: string;
 }
 
+export interface FamilyFaceStatus {
+  enabled: boolean;
+  hasPhoto?: boolean;
+  updatedAt: number;
+  disabledByParentAt?: number;
+  disabledByParentName?: string;
+}
+
 export interface FamilyDoc {
   studentName: string;
+  studentUid?: string;
+  faceLogin?: FamilyFaceStatus;
   remoteLock?: RemoteLock;
   messages?: ParentMessage[];
   parentUids?: string[];
@@ -251,7 +261,7 @@ async function saveStudentFamily(familyId: string, name: string, extra: Record<s
   }
   const ref = doc(db, "families", familyId);
   const fam = await getDoc(ref);
-  const base = { studentName: name, updatedAt: Date.now(), ...extra };
+  const base = { studentName: name, studentUid: user.uid, updatedAt: Date.now(), ...extra };
   if (fam.exists()) {
     await updateDoc(ref, { ...base, ...((fam.data() as FamilyDoc).settings ? {} : { settings: { ...DEFAULT_PARENT_SETTINGS, updatedAt: Date.now() } }) });
   } else {
@@ -375,7 +385,8 @@ export function forgetFamily() {
 export async function createLinkCode(studentName: string): Promise<{ code: string; expiresAt: number }> {
   const familyId = ensureFamilyId();
   const name = (studentName || "Học sinh").slice(0, 80);
-  await setDoc(doc(db, "families", familyId), { studentName: name, createdAt: Date.now(), updatedAt: Date.now() }, { merge: true });
+  const uid = auth.currentUser?.uid;
+  await setDoc(doc(db, "families", familyId), { studentName: name, ...(uid ? { studentUid: uid } : {}), createdAt: Date.now(), updatedAt: Date.now() }, { merge: true });
   const expiresAt = Date.now() + 15 * 60_000;
   // a code still live for another family is refused by the rules, so try a few
   for (let i = 0; ; i++) {
@@ -445,6 +456,13 @@ export async function pushFamilyAlert(familyId: string, alert: UsageAlert) {
   const fam = await readFamily(familyId);
   if (!fam) return;
   await updateDoc(doc(db, "families", familyId), { alerts: mergeAlerts(fam.alerts || [], [alert]), updatedAt: Date.now() });
+}
+
+/** Syncs face-login enabled/disabled status on families/{familyId} (never stores any photo or biometric data). */
+export async function updateFamilyFaceStatus(familyId: string, faceLogin: FamilyFaceStatus, studentUid?: string) {
+  const payload: Record<string, unknown> = { faceLogin, updatedAt: Date.now() };
+  if (studentUid) payload.studentUid = studentUid;
+  await setDoc(doc(db, "families", familyId), payload, { merge: true });
 }
 
 /** All of the child's devices, newest first (old single-report families included). */

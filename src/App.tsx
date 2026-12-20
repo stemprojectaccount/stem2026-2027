@@ -52,7 +52,7 @@ const DictionaryPage = React.lazy(() => import('./features/dictionary/Dictionary
 const QuickLookup = React.lazy(() => import('./features/dictionary/QuickLookup'));
 import SettingsPanel from './components/SettingsPanel';
 import { LocalLibrarySync } from './components/LocalLibrary';
-import { FaceLockScreen } from './components/FaceUnlock';
+import { FaceConsentPrompt, FaceLockScreen } from './components/FaceUnlock';
 import { GuidedTour, OPEN_TOUR_EVENT } from './components/GuidedTour';
 import { getFaceLock, getFaceProfile, setFaceLock } from './lib/faceUnlock';
 import FeedbackFlash from './components/support/FeedbackFlash';
@@ -219,6 +219,9 @@ export const triggerFireworksCelebration = () => {
         osc.stop(audioCtx.currentTime + 0.35);
       }, i * 110);
     });
+    window.setTimeout(() => {
+      void audioCtx.close().catch(() => {});
+    }, notes.length * 110 + 500);
   } catch {
     // AudioContext might be restricted by browser policy before user interaction
   }
@@ -1014,6 +1017,9 @@ export default function App() {
       gain.connect(ctx.destination);
       osc.start();
       osc.stop(ctx.currentTime + 0.4);
+      window.setTimeout(() => {
+        void ctx.close().catch(() => {});
+      }, 550);
     } catch (err) {
       console.warn("Web Audio API blocked or not supported:", err);
     }
@@ -4011,6 +4017,13 @@ export default function App() {
         <a href="#main_content_scroll" className="ss-skip-link" onClick={(e) => { e.preventDefault(); document.getElementById("main_content_scroll")?.focus(); }}>Bỏ qua, tới nội dung chính</a>
         
         {faceLocked && <FaceLockScreen onUnlock={() => { unlockFace(); handleNavigateTab("dashboard"); }} onSwitchAccount={handleRealLogOut} fullName={user?.displayName || progress.displayName} />}
+        {user && !isParentMode && !isGuestSession && accountRole === "student" && (
+          <FaceConsentPrompt
+            uid={user.uid}
+            name={progress.displayName || user.displayName || "bạn"}
+            enabled={!authLoading && !faceLocked && !shouldShowAuthPortal}
+          />
+        )}
         <GuidedTour enabled={(!!user || isGuestSession) &&!faceLocked && !shouldShowAuthPortal && !isParentMode} />
         {/* Full-Screen System Auth Portal (Gateway when opened) */}
         {shouldShowAuthPortal && (
@@ -4737,6 +4750,10 @@ export default function App() {
                   onTestNotify={() =>
                     triggerSimulatedPush("Thông báo thử", "Thông báo của bạn đang hoạt động.", activeTab, "Tiếp tục học")
                   }
+                  onAccountDeleted={() => {
+                    setIsSettingsModalOpen(false);
+                    void handleRealLogOut();
+                  }}
                 />,
                 document.body
               )}

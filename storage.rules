@@ -1,0 +1,14 @@
+rules_version = '2';
+service firebase.storage {
+  match /b/{bucket}/o {
+    // Chặn tuyệt đối mọi thao tác đọc/ghi từ client đối với ảnh khuôn mặt (chỉ server qua firebase-admin truy cập)
+    match /faces/{allPaths=**} {
+      allow read, write: if false;
+    }
+
+    // Mặc định từ chối toàn bộ đường dẫn khác
+    match /{allPaths=**} {
+      allow read, write: if false;
+    }
+  }
+}

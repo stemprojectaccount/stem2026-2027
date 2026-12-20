@@ -507,6 +507,7 @@ export default function LessonReader({
           defaultLang,
           preferredEnVoice: preferredEn,
           preferredViVoice: preferredVi,
+          skipChannelClaim: true,
           onEnd: () => {
             clearWordTimer();
             if (speechStatusRef.current !== "playing") return;

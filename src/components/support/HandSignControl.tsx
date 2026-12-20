@@ -44,12 +44,28 @@ export default function HandSignControl() {
     };
 
     setState("loading");
-    Promise.all([loadRecognizer(), navigator.mediaDevices.getUserMedia({ video: { facingMode: "user", width: 320, height: 240 } })])
-      .then(async ([rec, s]) => {
+    const streamP = navigator.mediaDevices
+      .getUserMedia({ video: { facingMode: "user", width: 320, height: 240 } })
+      .then((s) => {
+        if (stopped) {
+          s.getTracks().forEach((t) => t.stop());
+          return null;
+        }
         stream = s;
-        if (stopped || !video.current) return;
+        return s;
+      });
+    Promise.all([loadRecognizer(), streamP])
+      .then(async ([rec, s]) => {
+        if (!s || stopped || !video.current) {
+          s?.getTracks().forEach((t) => t.stop());
+          return;
+        }
         video.current.srcObject = s;
         await video.current.play();
+        if (stopped) {
+          s.getTracks().forEach((t) => t.stop());
+          return;
+        }
         setState("ready");
         // ~10 checks a second is enough for a held sign and keeps old laptops cool
         timer = setInterval(() => {
@@ -64,6 +80,8 @@ export default function HandSignControl() {
         }, 100);
       })
       .catch((e: Error) => {
+        stream?.getTracks().forEach((t) => t.stop());
+        stream = null;
         if (stopped) return;
         setState("error");
         setError(
@@ -79,6 +97,8 @@ export default function HandSignControl() {
       clearInterval(timer);
       clearTimeout(clearSaid);
       stream?.getTracks().forEach((t) => t.stop());
+      stream = null;
+      if (video.current) video.current.srcObject = null;
     };
   }, [handSigns]);
 
