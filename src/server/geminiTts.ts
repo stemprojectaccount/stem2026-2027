@@ -328,8 +328,8 @@ async function callTargetOnce(
     }
     const client = getDirectClient(keyEntry.apiKey, "v1beta", keyEntry.baseUrl);
     const style = isEn
-      ? "Clear, natural, warm tutor voice at a comfortable pace for students"
-      : "Giọng tiếng Việt chuẩn, tự nhiên, rõ ràng, tốc độ vừa phải cho học sinh";
+      ? "Read in natural American English, clear and warm for students"
+      : "Đọc bằng tiếng Việt chuẩn giọng miền Bắc, tự nhiên, rõ ràng";
 
     const interaction: any = await withTimeout(
       (signal) =>
@@ -364,8 +364,8 @@ async function callTargetOnce(
   // Standard generateContent TTS surface (gemini-2.5-flash-preview-tts, gemini-2.5-pro-preview-tts)
   const client = getDirectClient(keyEntry.apiKey, "default", keyEntry.baseUrl);
   const promptText = isEn
-    ? `Read clearly and naturally in English at a comfortable pace for students: ${text}`
-    : `Đọc bằng giọng tiếng Việt chuẩn, tự nhiên, rõ ràng, tốc độ vừa phải cho học sinh: ${text}`;
+    ? `Read in natural American English: ${text}`
+    : `Đọc bằng tiếng Việt chuẩn giọng miền Bắc: ${text}`;
 
   const resp: any = await withTimeout(
     (signal) =>

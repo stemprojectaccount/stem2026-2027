@@ -70,14 +70,90 @@ test("TTS01-TTS13 & CHAOS06: prepareSpeechText strips LaTeX, markdown, IPA and p
   assert.match(c6, /x bình phương cộng y lập phương bằng 9/);
 });
 
-test("TTS13: segmentBilingualText keeps unaccented Vietnamese clauses in vi and switches cleanly on English", () => {
+test("TTS13: segmentBilingualText enforces strict vi/en separation and punctuation pauses", () => {
+  const noPunct = (segs: { text: string }[]) => {
+    for (const s of segs) {
+      assert.ok(!/[.,;:!?…]/.test(s.text), `Punctuation must not appear in spoken text: ${JSON.stringify(s.text)}`);
+    }
+  };
+
+  // Existing regressions
   const segs = segmentBilingualText("em hoc nam 6 ten la Lan", "vi");
   assert.equal(segs.length, 1);
   assert.equal(segs[0].lang, "vi");
+  noPunct(segs);
 
   const mixed = segmentBilingualText("Xin chào, my name is Lan.", "vi");
   assert.ok(mixed.some((s) => s.lang === "vi" && /Xin chào/i.test(s.text)));
-  assert.ok(mixed.some((s) => s.lang === "en" && /my name is/i.test(s.text)));
+  assert.ok(mixed.some((s) => s.lang === "en" && /my name is Lan/i.test(s.text)));
+  noPunct(mixed);
+
+  // Case 1: "Xin chào, mình là Smile." -> vi "Xin chào" (pause 180ms), vi "mình là", en "Smile"
+  const c1 = segmentBilingualText("Xin chào, mình là Smile.", "vi");
+  assert.deepEqual(c1, [
+    { lang: "vi", text: "Xin chào", pauseAfterMs: 180 },
+    { lang: "vi", text: "mình là" },
+    { lang: "en", text: "Smile" },
+  ]);
+  noPunct(c1);
+
+  // Case 2: "Từ apple nghĩa là quả táo." -> vi "Từ", en "apple", vi "nghĩa là quả táo"
+  const c2 = segmentBilingualText("Từ apple nghĩa là quả táo.", "vi");
+  assert.deepEqual(c2, [
+    { lang: "vi", text: "Từ" },
+    { lang: "en", text: "apple" },
+    { lang: "vi", text: "nghĩa là quả táo" },
+  ]);
+  noPunct(c2);
+
+  // Case 3: "Hôm nay chúng ta học thì hiện tại đơn: I go to school every day."
+  const c3 = segmentBilingualText("Hôm nay chúng ta học thì hiện tại đơn: I go to school every day.", "vi");
+  assert.deepEqual(c3, [
+    { lang: "vi", text: "Hôm nay chúng ta học thì hiện tại đơn", pauseAfterMs: 180 },
+    { lang: "en", text: "I go to school every day" },
+  ]);
+  noPunct(c3);
+
+  // Case 4: "Nguoi ta noi rang hoc tap rat quan trong" -> single vi segment
+  const c4 = segmentBilingualText("Nguoi ta noi rang hoc tap rat quan trong", "vi");
+  assert.deepEqual(c4, [
+    { lang: "vi", text: "Nguoi ta noi rang hoc tap rat quan trong" },
+  ]);
+  noPunct(c4);
+
+  // Case 5: "Unit 3: My friends" -> all en, pause 180ms after colon
+  const c5 = segmentBilingualText("Unit 3: My friends", "vi");
+  assert.deepEqual(c5, [
+    { lang: "en", text: "Unit 3", pauseAfterMs: 180 },
+    { lang: "en", text: "My friends" },
+  ]);
+  noPunct(c5);
+
+  // Case 6: "uniform; /ˈjuːnɪfɔːm/; đồng phục" -> en "uniform" (pause 180ms), vi "đồng phục"
+  const c6 = segmentBilingualText("uniform; /ˈjuːnɪfɔːm/; đồng phục", "vi");
+  assert.deepEqual(c6, [
+    { lang: "en", text: "uniform", pauseAfterMs: 180 },
+    { lang: "vi", text: "đồng phục" },
+  ]);
+  noPunct(c6);
+
+  // Extra checks: Vietnamese clusters (qu, th, tr, ch, nh, ph, kh) & 350ms sentence pause & numbers
+  const c7 = segmentBilingualText("qua quyen sach thu ba trong chuong trinh", "vi");
+  assert.equal(c7.length, 1);
+  assert.equal(c7[0].lang, "vi");
+
+  const c8 = segmentBilingualText("Câu một. Câu hai!", "vi");
+  assert.deepEqual(c8, [
+    { lang: "vi", text: "Câu một", pauseAfterMs: 350 },
+    { lang: "vi", text: "Câu hai" },
+  ]);
+  noPunct(c8);
+
+  const c9 = segmentBilingualText("Hôm nay lớp 8 có 25 học sinh.", "vi");
+  assert.deepEqual(c9, [
+    { lang: "vi", text: "Hôm nay lớp 8 có 25 học sinh" },
+  ]);
+  noPunct(c9);
 });
 
 test("localAnswer solves wrapped math expressions, rejects division by zero cleanly, and stays deterministic", async () => {

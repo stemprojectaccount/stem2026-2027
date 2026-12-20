@@ -2,6 +2,7 @@
 // and bilingual (English / Vietnamese) Web Speech TTS engine.
 // Used across LessonReader, QuizArena, ConversationBoard, speakVi, and Dictionary.
 import { claimAudioChannel, releaseAudioChannel } from "./audioCoordinator";
+import { VI_DIACRITIC_RE, isValidUnmarkedViSyllable } from "./viSyllable";
 
 export interface SpeechSegment {
   text: string;
@@ -20,49 +21,77 @@ export interface BilingualSpeakOptions {
   onError?: (err: string) => void;
 }
 
-const VI_DIACRITIC_RE = /[ÀÁÂÃÈÉÊÌÍÒÓÔÕÙÚÝàáâãèéêìíòóôõùúýĂăĐđĨĩŨũƠơƯưẠ-ỹ]/;
 const IPA_CHAR_RE = /[ˈˌːəɪʊɔɑæʌɜθðʃʒŋɡɒɾɹɛɐɞɤɯɵɶʉɥʎɲɳʈɖɟʔ]/;
 
-// Common unaccented Vietnamese words so ASCII-only Vietnamese tokens don't flip to en-US
+// Common Vietnamese acronyms that stay Vietnamese
+const VI_ACRONYMS = new Set([
+  "VN", "TP", "HCM", "SGK", "THCS", "THPT", "GDCD", "UBND", "HTX", "CLB", "CNXH", "NXB", "BGD",
+]);
+
+// Common English acronyms read in English
+const EN_ACRONYMS = new Set([
+  "AI", "IT", "TV", "ID", "OK", "PC", "UK", "US", "USA", "CEO", "URL", "PDF", "MP3", "HTML",
+  "CSS", "API", "VIP", "FAQ", "WIFI", "GPS", "USB", "CPU", "GPU", "RAM", "ROM", "APP", "LED",
+  "DIY", "BBC", "CNN", "WHO", "UNESCO", "NASA", "IELTS", "TOEIC", "TOEFL",
+]);
+
+// Common unaccented Vietnamese words (including checked syllables like hoc, tap, rat, viet, mot, duoc)
 const COMMON_UNACCENTED_VI = new Set([
-  "em", "anh", "chi", "ban", "minh", "toi", "ta", "ho", "chung",
+  "em", "anh", "chi", "ban", "minh", "toi", "ta", "ho", "chung", "nguoi", "rang",
   "xin", "chao", "cam", "on", "vui", "buon", "hay", "nha", "nhe", "nhung",
-  "va", "hay", "hoac", "nhu", "sau", "khi", "neu", "thi", "ma", "la", "co",
+  "va", "hoac", "nhu", "sau", "khi", "neu", "thi", "ma", "la", "co",
   "khong", "chua", "da", "se", "dang", "cho", "cua", "voi", "trong", "ngoai",
-  "tren", "duoi", "truoc", "nay", "kia", "day", "do", "nay", "hom", "mai",
-  "qua", "toi", "sang", "chieu", "trua", "dem", "ngay", "thang", "nam",
-  "mot", "hai", "ba", "bon", "sau", "bay", "tam", "chin", "muoi", "tram", "nghin",
-  "hoc", "bai", "mon", "lop", "sach", "vo", "but", "bang", "truong", "thay", "co",
-  "toan", "van", "su", "dia", "tin", "ly", "hoa", "sinh", "anh", "tieng", "viet",
+  "tren", "duoi", "truoc", "nay", "kia", "day", "do", "hom", "mai",
+  "qua", "sang", "chieu", "trua", "dem", "ngay", "thang", "nam",
+  "mot", "hai", "ba", "bon", "bay", "tam", "chin", "muoi", "tram", "nghin",
+  "hoc", "tap", "bai", "mon", "lop", "sach", "vo", "but", "bang", "truong", "thay",
+  "toan", "van", "su", "dia", "tin", "ly", "hoa", "sinh", "tieng", "viet",
   "nhan", "chia", "cong", "tru", "mu", "phan", "can", "bac", "lon", "nho",
   "hon", "khac", "am", "duong", "tam", "giac", "hinh", "vuong", "tron", "thang",
   "tu", "cau", "doan", "nghia", "vi", "du", "xem", "nghe", "noi", "doc", "viet",
-  "lam", "tim", "giai", "tinh", "so", "chu", "ten", "tuoi", "nha", "que",
-  "di", "ve", "ra", "vao", "len", "xuong", "nguoi", "con", "cai", "chiec",
-  "rat", "qua", "lam", "het", "xong", "roi", "nua", "lai", "cung", "deu",
+  "lam", "tim", "giai", "tinh", "so", "chu", "ten", "tuoi", "que", "quan", "trong",
+  "di", "ve", "ra", "vao", "len", "xuong", "con", "cai", "chiec",
+  "rat", "het", "xong", "roi", "nua", "lai", "cung", "deu", "duoc", "biet", "thich",
+  "giup", "nuoc", "tot", "dep", "nghiem", "chuong", "quyen", "thu", "quy", "dap",
+  "nhap", "thuc", "truc", "nhiet", "tiep", "nghiep", "chuc", "phuc", "xep", "muon",
   "ai", "gi", "dau", "sao", "bao", "nhieu", "may", "nao", "the",
 ]);
 
-// High-confidence English words (even short 2-3 letter ones)
+// High-confidence English words (curriculum + everyday THCS vocabulary)
 const COMMON_EN_WORDS = new Set([
   "a", "an", "the", "am", "is", "are", "was", "were", "be", "been", "being",
   "i", "you", "he", "she", "it", "we", "they", "me", "him", "her", "us", "them",
   "my", "your", "his", "its", "our", "their", "mine", "yours", "ours", "theirs",
   "this", "that", "these", "those", "here", "there", "where", "when", "what", "who", "why", "how", "which",
   "have", "has", "had", "do", "does", "did", "done", "will", "would", "shall", "should", "can", "could", "may", "might", "must",
-  "not", "no", "yes", "ok", "okay", "hello", "hi", "bye", "goodbye", "please", "thank", "thanks", "sorry", "welcome",
+  "not", "no", "yes", "ok", "okay", "hello", "hi", "hey", "bye", "goodbye", "please", "thank", "thanks", "sorry", "welcome",
   "and", "or", "but", "because", "so", "if", "then", "than", "for", "from", "to", "of", "in", "on", "at", "by", "with", "about", "into", "over", "under", "between", "after", "before",
-  "name", "school", "english", "student", "teacher", "friend", "family", "house", "home", "room", "class", "classroom", "lesson", "unit", "book", "notebook", "pencil", "pen", "ruler", "eraser", "compass", "calculator", "uniform", "bicycle", "bike", "boarding", "subject", "math", "maths", "science", "history", "music", "art", "sport", "football", "soccer", "play", "study", "learn", "read", "write", "speak", "listen", "go", "goes", "going", "went", "come", "get", "make", "take", "give", "see", "look", "watch", "like", "love", "want", "need", "know", "think", "feel", "live", "work", "eat", "drink", "sleep", "walk", "run",
-  "good", "bad", "big", "small", "new", "old", "young", "happy", "sad", "nice", "great", "fine", "smart", "kind", "funny", "friendly", "creative", "active", "confident", "hardworking", "clever", "shy", "patient", "careful",
-  "today", "tomorrow", "yesterday", "morning", "afternoon", "evening", "night", "day", "week", "month", "year", "always", "usually", "often", "sometimes", "never", "every",
-  "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten",
+  "smile", "apple", "apples", "banana", "orange", "cat", "dog", "bird", "fish", "tree", "flower", "water", "food", "milk", "bread", "rice", "cake", "fruit", "egg", "chicken",
+  "name", "school", "english", "vietnamese", "student", "students", "teacher", "teachers", "friend", "friends", "family", "house", "home", "room", "class", "classroom", "lesson", "lessons", "unit", "book", "books", "notebook", "pencil", "pen", "ruler", "eraser", "compass", "calculator", "uniform", "bicycle", "bike", "boarding", "subject", "subjects", "math", "maths", "science", "history", "geography", "biology", "physics", "chemistry", "music", "art", "sport", "sports", "football", "soccer", "play", "study", "learn", "read", "write", "speak", "listen", "go", "goes", "going", "went", "come", "get", "make", "take", "give", "see", "look", "watch", "like", "love", "want", "need", "know", "think", "feel", "live", "work", "eat", "drink", "sleep", "walk", "run", "sing", "swim", "fly", "drive", "ride", "sit", "stand", "open", "close", "start", "stop", "help", "ask", "tell", "say", "talk", "call",
+  "good", "bad", "big", "small", "new", "old", "young", "happy", "sad", "nice", "great", "fine", "smart", "kind", "funny", "friendly", "creative", "active", "confident", "hardworking", "clever", "shy", "patient", "careful", "beautiful", "pretty", "cute", "fast", "slow", "easy", "hard", "hot", "cold", "warm", "cool", "red", "blue", "green", "yellow", "black", "white", "pink", "brown", "purple",
+  "today", "tomorrow", "yesterday", "morning", "afternoon", "evening", "night", "day", "days", "week", "month", "year", "always", "usually", "often", "sometimes", "never", "every", "monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday",
+  "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "hundred", "thousand",
   "present", "simple", "continuous", "past", "future", "perfect", "tense", "verb", "noun", "adjective", "adverb", "sentence", "question", "answer", "example", "vocabulary", "grammar", "pronunciation", "reading", "listening", "speaking", "writing", "dialogue", "conversation", "exercise", "activity", "project", "skills", "looking", "back", "getting", "started", "closer", "communication",
+  "table", "chair", "desk", "door", "window", "bag", "clock", "phone", "computer", "internet", "email", "video", "photo", "picture", "movie", "song", "story", "word", "words", "number", "color", "colour", "city", "town", "village", "country", "world", "earth", "star", "moon", "sky", "sun", "rain", "wind", "snow", "weather", "spring", "summer", "autumn", "winter", "park", "beach", "river", "lake", "mountain", "forest", "island", "garden", "street", "road", "bus", "car", "train", "plane", "boat", "shop", "store", "market", "library", "museum", "hospital", "doctor", "nurse", "parent", "parents", "mother", "father", "mom", "dad", "brother", "sister", "child", "children", "people", "person", "man", "men", "woman", "women", "boy", "girl", "baby", "quiz", "exam", "test", "game", "games", "flashcard", "flashcards", "podcast", "chat", "voice", "time", "life", "way", "part", "page", "topic", "title", "very", "much", "many", "some", "any", "all", "more", "most", "both", "each", "other", "also", "just", "only", "still", "already", "now", "well", "too", "quite",
 ]);
 
-// Words common in unaccented Vietnamese that overlap with short English words (e.g. "ten", "nam", "me", "do", "so")
-const AMBIGUOUS_SHORT_WORDS = new Set([
-  "ten", "nam", "me", "do", "so", "ban", "may", "can", "con", "to", "in", "on", "at", "he", "an", "no", "la", "ai", "go",
+// Short words that look like valid unmarked Vietnamese syllables AND also occur as common English words.
+// Resolved dynamically from neighboring tokens rather than forcing one language globally.
+const STRONG_EN_AMBIGUOUS = new Set([
+  "the", "my", "he", "we", "me", "be", "am", "go", "do", "to", "in", "on", "by", "so", "no",
+  "hi", "can", "man", "men", "run", "sun", "pen", "day", "say", "may", "pay", "but", "him",
+  "song", "long", "sum", "gun", "bun", "hen", "pin", "tin", "sin", "tan", "pan", "ran", "ham",
 ]);
+
+// Strictly English-only consonant clusters & doubled letters (excludes Vietnamese qu, th-, tr, ch, nh, ph, kh, ng, gh)
+const EN_ONLY_CLUSTER_RE =
+  /(?:sh|wh|ck|tch|ght|dge|kn|wr|bl|br|cl|cr|dr|fl|fr|gl|gr|pl|pr|sc|sk|sl|sm|sn|sp|st|sw|tw|str|spr|scr|spl|squ|shr|thr|sch|bb|cc|dd|ff|gg|ll|mm|nn|pp|rr|ss|tt|zz|ee)/;
+
+// Strictly English-only endings (applied only when NOT a valid unmarked Vietnamese syllable)
+const EN_ONLY_SUFFIX_RE =
+  /(?:tion|sion|ment|ness|able|ible|ing|ous|ful|less|ive|ize|ise|ght|tch|ck|sh|th)$/;
+const EN_LONG_SUFFIX_RE =
+  /(?:ed|ly|er|es|ist|ism|ity|ary|ory|ery|age|ance|ence|ship|hood|ward|wise)$/;
 
 /**
  * Strip IPA phonetic transcriptions (e.g. /ˈjuːnɪfɔːm/, /skuːl/, [ˈbɔː.dɪŋ])
@@ -463,8 +492,9 @@ export function mathToViSpeech(raw: string): string {
     .replace(/!=/g, " khác ");
 
   // Handle bare division colon in math formulas like `a mũ m : a mũ n`, `12 : 4`, `a:b`
+  // Avoid turning headings like `Unit 3: A closer look` or `Bài 1: I go to school` into `chia`.
   text = text.replace(
-    /(\b\d+|\b[a-zA-Z]|bình phương|lập phương|mũ\s+[a-zA-Z0-9]+)\s*:\s*(\d+\b|[a-zA-Z]\b(?:\s+(?:mũ|bình phương|lập phương))?)/g,
+    /(\b\d+|\b[a-zA-Z]|bình phương|lập phương|mũ\s+[a-zA-Z0-9]+)\s*:\s*(\d+\b|(?!A\s+[a-zA-Z]|I\s+[a-zA-Z])[a-zA-Z]\b(?:\s+(?:mũ|bình phương|lập phương))?)/g,
     "$1 chia $2"
   );
 
@@ -510,161 +540,280 @@ export function prepareSpeechText(raw: string): string {
   return mathToViSpeech(stripIpaForSpeech(raw));
 }
 
-function classifyWord(rawWord: string): "en" | "vi" | "neutral" {
-  const clean = rawWord.replace(/^[^A-Za-zÀ-ỹ0-9']+|[^A-Za-zÀ-ỹ0-9']+$/g, "");
+type WordTag = "vi" | "en" | "ambiguous" | "neutral";
+
+function stripTokenPunctuation(rawWord: string): string {
+  // Keep letters, Vietnamese diacritics, digits, internal decimal dots/commas, internal apostrophes (don't), internal hyphens (an-pha)
+  let s = rawWord.replace(/^[^A-Za-zÀ-ỹĐđ0-9]+|[^A-Za-zÀ-ỹĐđ0-9]+$/g, "");
+  // Remove stray punctuation inside token unless it's a contraction apostrophe, decimal separator, or hyphen between letters
+  s = s.replace(/[^A-Za-zÀ-ỹĐđ0-9'’.,-]/g, "");
+  return s.trim();
+}
+
+function classifyWord(rawWord: string, sentenceHasViDiacritic: boolean): WordTag {
+  const clean = stripTokenPunctuation(rawWord);
   if (!clean) return "neutral";
   if (/^\d+(?:[.,]\d+)?$/.test(clean)) return "neutral";
+  if (!/[A-Za-zÀ-ỹĐđ]/.test(clean)) return "neutral";
+
+  // 1. Any Vietnamese tone mark or modified vowel (ă â ê ô ơ ư đ) -> ALWAYS Vietnamese. No exception.
   if (VI_DIACRITIC_RE.test(clean)) return "vi";
-  if (!/[A-Za-z]/.test(clean)) return "neutral";
 
   const lower = clean.toLowerCase();
-  // Contractions like don't, I'm, it's, she's -> clearly English
-  if (/^[a-z]+'[a-z]+$/.test(lower)) return "en";
-  if (COMMON_EN_WORDS.has(lower)) return "en";
-  if (COMMON_UNACCENTED_VI.has(lower)) return "vi";
 
-  // Capitalized single short word (proper names like Lan, Nam, Ha, Mai) -> neutral so it inherits context
-  if (/^[A-Z][a-z]{1,4}$/.test(clean)) return "neutral";
+  // 2. App name "Smile" is always read in English
+  if (lower === "smile") return "en";
 
-  // English morphology / consonant clusters that don't exist in Vietnamese (w, f, j, z, sh, th, ck, ing, tion, ed, ly, er, ...)
-  if (/[wfjz]/.test(lower)) return "en";
-  if (/(?:tion|sion|ment|ness|able|ible|ing|ous|ful|less|ive|ize|ise|ght|tch|ck|sh|wh|qu|kn|wr|pl|pr|br|bl|cl|cr|dr|fl|fr|gl|gr|sl|sm|sn|sp|st|sw|sk|sc|str|spr|scr)/.test(lower)) {
-    return "en";
+  // 3. Known acronyms
+  if (VI_ACRONYMS.has(clean)) return "vi";
+  if (EN_ACRONYMS.has(clean)) return "en";
+
+  // 4. English contractions like don't, I'm, it's, can't
+  if (/^[a-z]+['’][a-z]+$/i.test(clean)) return "en";
+
+  // 5. Single ASCII letters (A, B, C, x, y, I, a) stay neutral and follow adjacent language
+  if (clean.length === 1) return "neutral";
+
+  const validViSyl = isValidUnmarkedViSyllable(lower);
+  const inEn = COMMON_EN_WORDS.has(lower);
+  const inVi = COMMON_UNACCENTED_VI.has(lower);
+
+  // 6. Short capitalized proper names (Lan, Nam, Mai, Hoa, Huy...) follow adjacent word language
+  if (/^[A-Z][a-z]{1,4}$/.test(clean) && validViSyl && !inEn) {
+    return "neutral";
   }
-  // Longer ASCII words (> 4 chars) without Vietnamese marks are almost always English
-  if (lower.length >= 5) return "en";
+
+  // 7. Overlap words (both valid unmarked VI syllable / common unaccented VI AND common English word)
+  if ((validViSyl || inVi) && inEn) {
+    return "ambiguous";
+  }
+
+  // 8. Valid unmarked Vietnamese syllable (not in COMMON_EN_WORDS): Vietnamese
+  if (validViSyl) {
+    // When in a sentence with diacritics OR a known unaccented VI word OR not English-only morphology -> vi
+    if (sentenceHasViDiacritic || inVi) return "vi";
+    if (!/[fjwz]/.test(lower) && !EN_ONLY_CLUSTER_RE.test(lower)) return "vi";
+  }
+
+  // 9. Common unaccented Vietnamese words (checked syllables like hoc, tap, rat, viet, mot, duoc)
+  if (inVi && !inEn) return "vi";
+
+  // 10. Definite English words & English-only orthography (NO length >= 5 rule!)
+  if (inEn) return "en";
+  if (/[fjwz]/.test(lower)) return "en";
+  if (EN_ONLY_CLUSTER_RE.test(lower)) return "en";
+  if (EN_ONLY_SUFFIX_RE.test(lower)) return "en";
+  if (lower.length >= 4 && EN_LONG_SUFFIX_RE.test(lower)) return "en";
 
   return "neutral";
 }
 
-function classifyClause(clause: string, defaultLang: "vi" | "en"): "en" | "vi" {
-  if (VI_DIACRITIC_RE.test(clause)) {
-    // Check if the clause itself is mixed or purely VI
-    const tokens = clause.split(/\s+/).filter(Boolean);
-    let viCount = 0;
-    let enCount = 0;
-    for (const tok of tokens) {
-      const c = classifyWord(tok);
-      if (c === "vi") viCount++;
-      else if (c === "en") enCount++;
+interface RawClause {
+  text: string;
+  pauseAfterMs: number;
+}
+
+/**
+ * Splits prepared text into clean clauses without punctuation characters in spoken text,
+ * recording natural silence pauses: 350 ms for (. ! ? … newline) and 180 ms for (, ; :).
+ */
+function splitIntoPunctuatedClauses(prepared: string): RawClause[] {
+  const out: RawClause[] = [];
+  let buf = "";
+
+  const flush = (pauseAfterMs: number) => {
+    const trimmed = buf.replace(/\s+/g, " ").trim();
+    buf = "";
+    if (!trimmed) {
+      // Upgrade previous clause's pause if consecutive punctuation occurred
+      if (out.length > 0 && pauseAfterMs > out[out.length - 1].pauseAfterMs) {
+        out[out.length - 1].pauseAfterMs = pauseAfterMs;
+      }
+      return;
     }
-    return viCount >= enCount ? "vi" : "en";
+    // Skip part-of-speech markers in vocabulary rows like "(n)", "(v)", "(adj)"
+    if (/^\((?:n|v|adj|adv|prep|conj|pron|det|n\.|v\.)\)$/i.test(trimmed)) {
+      if (out.length > 0 && pauseAfterMs > out[out.length - 1].pauseAfterMs) {
+        out[out.length - 1].pauseAfterMs = pauseAfterMs;
+      }
+      return;
+    }
+    out.push({ text: trimmed, pauseAfterMs });
+  };
+
+  for (let i = 0; i < prepared.length; i++) {
+    const ch = prepared[i];
+    const prev = i > 0 ? prepared[i - 1] : "";
+    const next = i + 1 < prepared.length ? prepared[i + 1] : "";
+
+    // Keep decimal numbers intact (e.g. 3.5 or 3,5)
+    if ((ch === "." || ch === ",") && /\d/.test(prev) && /\d/.test(next)) {
+      buf += ch;
+      continue;
+    }
+
+    if (ch === "." || ch === "!" || ch === "?" || ch === "…" || ch === "\n") {
+      flush(350);
+      continue;
+    }
+    if (ch === "," || ch === ";" || ch === ":") {
+      flush(180);
+      continue;
+    }
+    buf += ch;
   }
-  const tokens = clause.split(/\s+/).filter(Boolean);
-  let viCount = 0;
-  let enCount = 0;
-  for (const tok of tokens) {
-    const c = classifyWord(tok);
-    if (c === "vi") viCount++;
-    else if (c === "en") enCount++;
-  }
-  if (enCount > viCount) return "en";
-  if (viCount > enCount) return "vi";
-  return defaultLang;
+  flush(0);
+  return out;
 }
 
 /**
  * Segment a potentially mixed English–Vietnamese string into ordered speech segments.
- * - Strips IPA blocks (`/ˈjuːnɪfɔːm/`) and converts math LaTeX to Vietnamese speech first.
- * - Handles vocabulary rows (`uniform; /ˈjuːnɪfɔːm/; đồng phục`) as EN word -> brief pause -> VI meaning.
- * - Handles inline bilingual sentences (`Xin chào, my name is Lan. Hôm nay em học English.`).
+ * - Strips IPA blocks and converts math LaTeX to Vietnamese speech first.
+ * - Enforces strict Vietnamese vs English per-word/phrase classification with shared viSyllable rules.
+ * - Punctuation never enters spoken segment text; instead sets pauseAfterMs (350ms for . ! ? …, 180ms for , ; :).
  */
 export function segmentBilingualText(raw: string, defaultLang: "vi" | "en" = "vi"): SpeechSegment[] {
   const prepared = prepareSpeechText(raw);
   if (!prepared) return [];
 
-  // Handle semicolon-separated vocabulary rows (e.g. "uniform; đồng phục" or "boarding school; (n); trường nội trú")
-  if (prepared.includes(";")) {
-    const cells = prepared
-      .split(";")
-      .map((c) => c.trim())
-      .filter((c) => c && !/^\((?:n|v|adj|adv|prep|conj|pron|det|n\.|v\.)\)$/i.test(c));
-    if (cells.length >= 2) {
-      const segments: SpeechSegment[] = [];
-      for (let i = 0; i < cells.length; i++) {
-        const cellSegs = segmentClause(cells[i], defaultLang);
-        if (cellSegs.length > 0 && i < cells.length - 1) {
-          cellSegs[cellSegs.length - 1].pauseAfterMs = 320;
-        }
-        segments.push(...cellSegs);
-      }
-      return mergeAdjacentSegments(segments);
+  const sentenceHasViDiacritic = VI_DIACRITIC_RE.test(prepared);
+  const clauses = splitIntoPunctuatedClauses(prepared);
+  const segments: SpeechSegment[] = [];
+
+  for (const clause of clauses) {
+    const clauseSegs = segmentClause(clause.text, defaultLang, sentenceHasViDiacritic);
+    if (clauseSegs.length > 0 && clause.pauseAfterMs > 0) {
+      clauseSegs[clauseSegs.length - 1].pauseAfterMs = clause.pauseAfterMs;
     }
+    segments.push(...clauseSegs);
   }
 
-  // Split by sentence boundaries first, then segment each sentence word-by-word
-  const sentences = prepared.match(/[^.!?\n]+[.!?]*/g) || [prepared];
-  const segments: SpeechSegment[] = [];
-  for (const sentence of sentences) {
-    const trimmed = sentence.trim();
-    if (!trimmed) continue;
-    segments.push(...segmentClause(trimmed, defaultLang));
+  const merged = mergeAdjacentSegments(segments);
+  // Drop trailing silence on the very last segment so playback finishes cleanly without extra wait
+  if (merged.length > 0 && merged[merged.length - 1].pauseAfterMs) {
+    delete merged[merged.length - 1].pauseAfterMs;
   }
-  return mergeAdjacentSegments(segments);
+  return merged;
 }
 
-function segmentClause(clause: string, defaultLang: "vi" | "en"): SpeechSegment[] {
+function segmentClause(
+  clause: string,
+  defaultLang: "vi" | "en",
+  sentenceHasViDiacritic: boolean,
+): SpeechSegment[] {
   const rawTokens = clause.match(/\S+/g);
   if (!rawTokens || rawTokens.length === 0) return [];
 
-  const kinds = rawTokens.map((tok) => classifyWord(tok));
-  const fallbackLang = classifyClause(clause, defaultLang);
-  const clauseHasVi = fallbackLang === "vi" || kinds.some((k) => k === "vi") || VI_DIACRITIC_RE.test(clause);
+  const cleanedTokens: string[] = [];
+  for (const tok of rawTokens) {
+    const c = stripTokenPunctuation(tok);
+    if (c && /[A-Za-zÀ-ỹĐđ0-9]/.test(c)) {
+      cleanedTokens.push(c);
+    }
+  }
+  if (cleanedTokens.length === 0) return [];
 
-  // Smooth ambiguous short unaccented words (like "ten", "nam", "me", "do") when sitting in a Vietnamese context
-  if (clauseHasVi) {
-    for (let i = 0; i < rawTokens.length; i++) {
-      const clean = rawTokens[i].replace(/^[^A-Za-zÀ-ỹ0-9']+|[^A-Za-zÀ-ỹ0-9']+$/g, "").toLowerCase();
-      if (AMBIGUOUS_SHORT_WORDS.has(clean)) {
-        const prevEn = i > 0 && kinds[i - 1] === "en";
-        const nextEn = i + 1 < rawTokens.length && kinds[i + 1] === "en";
-        if (!(prevEn && nextEn)) {
-          kinds[i] = "neutral";
-        }
-      }
+  const tags: WordTag[] = cleanedTokens.map((tok) => classifyWord(tok, sentenceHasViDiacritic));
+  const clauseHasViDiacritic = VI_DIACRITIC_RE.test(clause);
+  const hasDefiniteVi = tags.includes("vi");
+  const hasDefiniteEn = tags.includes("en");
+
+  // Determine clause default when no definite neighbor resolves a token
+  let clauseDefault: "vi" | "en" = sentenceHasViDiacritic ? "vi" : defaultLang;
+  if (clauseHasViDiacritic) {
+    clauseDefault = "vi";
+  } else if (hasDefiniteVi && !hasDefiniteEn) {
+    clauseDefault = "vi";
+  } else if (hasDefiniteEn && !hasDefiniteVi) {
+    clauseDefault = "en";
+  } else if (!hasDefiniteVi && !hasDefiniteEn) {
+    // Check ASCII-only English clause made purely of short overlap words (e.g. "A man can run in the sun")
+    const ambIndices = tags.map((t, i) => (t === "ambiguous" ? i : -1)).filter((i) => i >= 0);
+    const strongEnCount = ambIndices.filter((i) => STRONG_EN_AMBIGUOUS.has(cleanedTokens[i].toLowerCase())).length;
+    if (ambIndices.length >= 2 && strongEnCount >= 1 && ambIndices.length >= Math.ceil(cleanedTokens.length * 0.6)) {
+      clauseDefault = "en";
     }
   }
 
-  // Resolve neutral tokens by looking at nearest non-neutral neighbor (preferring previous within same punctuation group)
-  const resolved: ("en" | "vi")[] = new Array(rawTokens.length);
-  for (let i = 0; i < rawTokens.length; i++) {
-    if (kinds[i] !== "neutral") {
-      resolved[i] = kinds[i] as "en" | "vi";
-      continue;
-    }
-    // Look backward until a comma/colon/paren break
-    let prevLang: "en" | "vi" | null = null;
+  // Pass 1: resolve "ambiguous" tokens using nearest definite "en" / "vi" neighbor inside this clause
+  const step1: ("vi" | "en" | "neutral")[] = tags.map((t) => (t === "ambiguous" ? "neutral" : t));
+  for (let i = 0; i < tags.length; i++) {
+    if (tags[i] !== "ambiguous") continue;
+
+    let leftDef: "vi" | "en" | null = null;
     for (let j = i - 1; j >= 0; j--) {
-      if (/[,;:]$/.test(rawTokens[j])) break;
-      if (kinds[j] !== "neutral") {
-        prevLang = kinds[j] as "en" | "vi";
+      if (tags[j] === "vi" || tags[j] === "en") {
+        leftDef = tags[j] as "vi" | "en";
         break;
       }
     }
-    let nextLang: "en" | "vi" | null = null;
-    if (!/[,;:]$/.test(rawTokens[i])) {
-      for (let j = i + 1; j < rawTokens.length; j++) {
-        if (kinds[j] !== "neutral") {
-          nextLang = kinds[j] as "en" | "vi";
-          break;
-        }
-        if (/[,;:]$/.test(rawTokens[j])) break;
+    let rightDef: "vi" | "en" | null = null;
+    for (let j = i + 1; j < tags.length; j++) {
+      if (tags[j] === "vi" || tags[j] === "en") {
+        rightDef = tags[j] as "vi" | "en";
+        break;
       }
     }
-    resolved[i] = prevLang ?? nextLang ?? fallbackLang;
+
+    const lower = cleanedTokens[i].toLowerCase();
+    if (leftDef === "en" && rightDef === "en") {
+      step1[i] = "en";
+    } else if (leftDef === "en" && rightDef === null) {
+      step1[i] = "en";
+    } else if (leftDef === null && rightDef === "en") {
+      step1[i] = "en";
+    } else if (leftDef === "vi" && rightDef === "en") {
+      step1[i] = STRONG_EN_AMBIGUOUS.has(lower) ? "en" : "vi";
+    } else if (leftDef === "en" && rightDef === "vi") {
+      step1[i] = STRONG_EN_AMBIGUOUS.has(lower) ? "en" : "vi";
+    } else if (leftDef === "vi" || rightDef === "vi") {
+      step1[i] = "vi";
+    } else {
+      step1[i] = clauseDefault;
+    }
+  }
+
+  // Pass 2: resolve "neutral" tokens (numbers, single letters like "I"/"a"/"A", proper names like "Lan")
+  const resolved: ("vi" | "en")[] = new Array(cleanedTokens.length);
+  for (let i = 0; i < cleanedTokens.length; i++) {
+    if (step1[i] !== "neutral") {
+      resolved[i] = step1[i] as "vi" | "en";
+      continue;
+    }
+    const tok = cleanedTokens[i];
+    let prevLang: "vi" | "en" | null = null;
+    for (let j = i - 1; j >= 0; j--) {
+      if (step1[j] !== "neutral") {
+        prevLang = step1[j] as "vi" | "en";
+        break;
+      }
+    }
+    let nextLang: "vi" | "en" | null = null;
+    for (let j = i + 1; j < cleanedTokens.length; j++) {
+      if (step1[j] !== "neutral") {
+        nextLang = step1[j] as "vi" | "en";
+        break;
+      }
+    }
+    // English pronoun "I" or article "a" directly before an English phrase joins English
+    if ((tok === "I" || tok === "a" || tok === "A") && nextLang === "en") {
+      resolved[i] = "en";
+      continue;
+    }
+    resolved[i] = prevLang ?? nextLang ?? clauseDefault;
   }
 
   // Group consecutive tokens of the same language
   const out: SpeechSegment[] = [];
   let curLang = resolved[0];
-  let buf: string[] = [rawTokens[0]];
-  for (let i = 1; i < rawTokens.length; i++) {
+  let buf: string[] = [cleanedTokens[0]];
+  for (let i = 1; i < cleanedTokens.length; i++) {
     if (resolved[i] === curLang) {
-      buf.push(rawTokens[i]);
+      buf.push(cleanedTokens[i]);
     } else {
       out.push({ text: buf.join(" "), lang: curLang });
       curLang = resolved[i];
-      buf = [rawTokens[i]];
+      buf = [cleanedTokens[i]];
     }
   }
   if (buf.length > 0) {
@@ -893,8 +1042,17 @@ function splitLongSegment(text: string, maxLen = 180): string[] {
   return out;
 }
 
-function sleep(ms: number): Promise<void> {
-  return new Promise((resolve) => window.setTimeout(resolve, ms));
+function sleepAbortable(ms: number, signal?: AbortSignal): Promise<void> {
+  if (ms <= 0 || signal?.aborted || typeof window === "undefined") return Promise.resolve();
+  return new Promise((resolve) => {
+    const finish = () => {
+      window.clearTimeout(timer);
+      signal?.removeEventListener("abort", finish);
+      resolve();
+    };
+    const timer = window.setTimeout(finish, ms);
+    signal?.addEventListener("abort", finish, { once: true });
+  });
 }
 
 async function fetchWithTimeout(
@@ -921,65 +1079,70 @@ async function fetchWithTimeout(
   }
 }
 
+async function fetchGeminiTtsBlob(chunk: string, lang: "vi-VN" | "en-US", signal?: AbortSignal): Promise<Blob | null> {
+  if (Date.now() < geminiTtsCooldownUntil) return null;
+  try {
+    const res = await fetchWithTimeout(
+      resolveApiUrl("/api/gemini-tts"),
+      {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ text: chunk, lang }),
+      },
+      18_000,
+      signal,
+    );
+    if (res.ok) {
+      const ct = (res.headers.get("content-type") || "").toLowerCase();
+      if (ct.includes("audio/")) {
+        const blob = await res.blob();
+        if (blob.size > 44) return blob;
+      }
+    } else if (res.status === 503) {
+      // Remember 503 error for 2 minutes (or follow Retry-After header / JSON retryAfterSec)
+      let cooldownMs = 120_000;
+      const retryAfterHeader = res.headers.get("retry-after");
+      if (retryAfterHeader) {
+        const sec = Number(retryAfterHeader);
+        if (Number.isFinite(sec) && sec > 0) {
+          cooldownMs = Math.max(15_000, Math.min(600_000, Math.ceil(sec) * 1000));
+        }
+      } else {
+        try {
+          const errBody = await res.json();
+          const sec = Number(errBody?.retryAfterSec);
+          if (Number.isFinite(sec) && sec > 0) {
+            cooldownMs = Math.max(15_000, Math.min(600_000, Math.ceil(sec) * 1000));
+          }
+        } catch {
+          // keep default 2-minute cooldown
+        }
+      }
+      geminiTtsCooldownUntil = Date.now() + cooldownMs;
+    }
+  } catch {
+    if (signal?.aborted) return null;
+  }
+  return null;
+}
+
 /**
  * Fetches Vietnamese audio blob in strict priority order:
- * 1. POST /api/gemini-tts (Gemini natural Vietnamese voice)
- * 2. GET /api/podcast-tts (existing neural / VoiceStudio TTS)
- * 3. GET /api/podcast-tts?speaker=Google&lang=vi (Google TTS via src/server/googleTts.ts)
+ * 1. POST /api/gemini-tts (lang: "vi-VN")
+ * 2. GET /api/podcast-tts (Vietnamese neural / VoiceStudio voice)
+ * 3. GET /api/podcast-tts?speaker=Google&lang=vi (Google TTS tl=vi)
  */
 export async function fetchVietnameseTtsBlob(chunk: string, signal?: AbortSignal): Promise<Blob | null> {
   const clean = chunk.trim().slice(0, 800);
   if (!clean || typeof fetch === "undefined") return null;
   if (typeof navigator !== "undefined" && navigator.onLine === false) return null;
 
-  // 1. Gemini TTS (primary natural Vietnamese voice)
-  if (Date.now() >= geminiTtsCooldownUntil) {
-    try {
-      const res = await fetchWithTimeout(
-        resolveApiUrl("/api/gemini-tts"),
-        {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ text: clean, lang: "vi-VN" }),
-        },
-        18_000,
-        signal,
-      );
-      if (res.ok) {
-        const ct = (res.headers.get("content-type") || "").toLowerCase();
-        if (ct.includes("audio/")) {
-          const blob = await res.blob();
-          if (blob.size > 44) return blob;
-        }
-      } else if (res.status === 503) {
-        // Remember 503 error for 2 minutes (or follow Retry-After header / JSON retryAfterSec)
-        let cooldownMs = 120_000;
-        const retryAfterHeader = res.headers.get("retry-after");
-        if (retryAfterHeader) {
-          const sec = Number(retryAfterHeader);
-          if (Number.isFinite(sec) && sec > 0) {
-            cooldownMs = Math.max(15_000, Math.min(600_000, Math.ceil(sec) * 1000));
-          }
-        } else {
-          try {
-            const errBody = await res.json();
-            const sec = Number(errBody?.retryAfterSec);
-            if (Number.isFinite(sec) && sec > 0) {
-              cooldownMs = Math.max(15_000, Math.min(600_000, Math.ceil(sec) * 1000));
-            }
-          } catch {
-            // keep default 2-minute cooldown
-          }
-        }
-        geminiTtsCooldownUntil = Date.now() + cooldownMs;
-      }
-    } catch {
-      if (signal?.aborted) return null;
-    }
-  }
+  // 1. Gemini TTS (vi-VN)
+  const gemBlob = await fetchGeminiTtsBlob(clean, "vi-VN", signal);
+  if (gemBlob) return gemBlob;
   if (signal?.aborted) return null;
 
-  // 2. Existing /api/podcast-tts (neural / VoiceStudio)
+  // 2. Existing /api/podcast-tts (Vietnamese neural / VoiceStudio)
   try {
     const res = await fetchWithTimeout(
       resolveApiUrl(`/api/podcast-tts?speaker=Lan&slow=0&text=${encodeURIComponent(clean.slice(0, 600))}`),
@@ -999,7 +1162,7 @@ export async function fetchVietnameseTtsBlob(chunk: string, signal?: AbortSignal
   }
   if (signal?.aborted) return null;
 
-  // 3. Google TTS route (src/server/googleTts.ts)
+  // 3. Google TTS (tl=vi)
   try {
     const res = await fetchWithTimeout(
       resolveApiUrl(`/api/podcast-tts?speaker=Google&lang=vi&slow=0&text=${encodeURIComponent(clean.slice(0, 600))}`),
@@ -1021,12 +1184,55 @@ export async function fetchVietnameseTtsBlob(chunk: string, signal?: AbortSignal
   return null;
 }
 
-/** Pre-warms server TTS cache for the first Vietnamese chunk so subsequent playback starts faster. */
+/**
+ * Fetches English audio blob in strict priority order:
+ * 1. POST /api/gemini-tts (lang: "en-US")
+ * 2. GET /api/podcast-tts?speaker=Google&lang=en-US (Google TTS tl=en-US)
+ */
+export async function fetchEnglishTtsBlob(chunk: string, signal?: AbortSignal): Promise<Blob | null> {
+  const clean = chunk.trim().slice(0, 800);
+  if (!clean || typeof fetch === "undefined") return null;
+  if (typeof navigator !== "undefined" && navigator.onLine === false) return null;
+
+  // 1. Gemini TTS (en-US)
+  const gemBlob = await fetchGeminiTtsBlob(clean, "en-US", signal);
+  if (gemBlob) return gemBlob;
+  if (signal?.aborted) return null;
+
+  // 2. Google TTS (tl=en-US)
+  try {
+    const res = await fetchWithTimeout(
+      resolveApiUrl(`/api/podcast-tts?speaker=Google&lang=en-US&slow=0&text=${encodeURIComponent(clean.slice(0, 600))}`),
+      { method: "GET" },
+      12_000,
+      signal,
+    );
+    if (res.ok) {
+      const ct = (res.headers.get("content-type") || "").toLowerCase();
+      if (ct.includes("audio/")) {
+        const blob = await res.blob();
+        if (blob.size > 44) return blob;
+      }
+    }
+  } catch {
+    if (signal?.aborted) return null;
+  }
+
+  return null;
+}
+
+function fetchTtsBlobForLang(chunk: string, lang: "vi" | "en", signal?: AbortSignal): Promise<Blob | null> {
+  return lang === "en" ? fetchEnglishTtsBlob(chunk, signal) : fetchVietnameseTtsBlob(chunk, signal);
+}
+
+/** Pre-warms server TTS cache for the first segment in its detected language so playback starts faster. */
 export function prefetchVietnameseTts(text: string): void {
   if (typeof window === "undefined" || (typeof navigator !== "undefined" && navigator.onLine === false)) return;
-  const first = splitVietnameseSpeechChunks(prepareSpeechText(text), 250)[0];
-  if (!first) return;
-  void fetchVietnameseTtsBlob(first).catch(() => undefined);
+  const firstSeg = segmentBilingualText(text, "vi")[0];
+  if (!firstSeg) return;
+  const firstChunk = splitVietnameseSpeechChunks(firstSeg.text, 250)[0];
+  if (!firstChunk) return;
+  void fetchTtsBlobForLang(firstChunk, firstSeg.lang).catch(() => undefined);
 }
 
 async function createPlayableAudio(objectUrl: string): Promise<HTMLAudioElement> {
@@ -1129,60 +1335,18 @@ async function speakWebUtterance(
   });
 }
 
-async function speakVietnameseSegmentServerFirst(
-  text: string,
-  rate: number,
-  volume: number,
-  viVoice: SpeechSynthesisVoice | null,
-  signal: AbortSignal,
-  isStillActive: () => boolean,
-  onError?: (err: string) => void,
-): Promise<boolean> {
-  const chunks = splitVietnameseSpeechChunks(text, 250);
-  if (chunks.length === 0) return true;
-
-  let nextBlobP: Promise<Blob | null> | null = fetchVietnameseTtsBlob(chunks[0], signal);
-  let playedAny = false;
-
-  for (let i = 0; i < chunks.length; i++) {
-    if (!isStillActive()) return false;
-    const blob = await nextBlobP;
-    if (!isStillActive()) return false;
-
-    // Preload next chunk while current chunk plays so long replies don't stutter
-    nextBlobP = i + 1 < chunks.length ? fetchVietnameseTtsBlob(chunks[i + 1], signal) : null;
-
-    if (blob) {
-      const ok = await playAudioBlobWithStop(blob, rate, volume, isStillActive);
-      if (!isStillActive()) return false;
-      if (ok) {
-        playedAny = true;
-        continue;
-      }
-    }
-
-    // Last resort: Web Speech API ONLY when a real Vietnamese (vi-VN) voice is installed.
-    // NEVER read Vietnamese text with an English/non-Vietnamese browser voice.
-    if (viVoice) {
-      const subPieces = splitLongSegment(chunks[i], 180);
-      for (const piece of subPieces) {
-        if (!isStillActive()) return false;
-        const ok = await speakWebUtterance(piece, viVoice.lang, viVoice, 0.96 * rate, volume, isStillActive, onError);
-        if (!ok || !isStillActive()) return false;
-        playedAny = true;
-      }
-    } else {
-      // No server voice and no vi-VN system voice: stay silent and keep text visible
-      return playedAny;
-    }
-  }
-  return playedAny;
+interface SpeechTask {
+  lang: "vi" | "en";
+  text: string;
+  pauseAfterMs: number;
 }
 
 /**
  * Speak arbitrary text (Vietnamese, English, mixed bilingual, math LaTeX, or vocabulary rows)
- * using Gemini TTS -> /api/podcast-tts -> Google TTS -> strict vi-VN Web Speech for Vietnamese
- * and English system voices for English segments, with zero-overlap audio coordination.
+ * with STRICT per-segment language routing and cross-segment preloading:
+ * - "vi": /api/gemini-tts (vi-VN) -> /api/podcast-tts (vi) -> Google TTS (tl=vi) -> Web Speech (ONLY if vi-VN voice exists)
+ * - "en": /api/gemini-tts (en-US) -> Google TTS (tl=en-US) -> Web Speech (en-US voice only)
+ * NEVER sends Vietnamese text to an English voice or English text to a Vietnamese voice.
  */
 export async function speakBilingual(
   rawText: string,
@@ -1195,6 +1359,23 @@ export async function speakBilingual(
 
   const segments = segmentBilingualText(rawText, opts.defaultLang ?? "vi");
   if (segments.length === 0) {
+    opts.onEnd?.();
+    return true;
+  }
+
+  // Flatten segments into strictly single-language <= 250-char chunks preserving punctuation pauses
+  const tasks: SpeechTask[] = [];
+  for (const seg of segments) {
+    const pieces = splitVietnameseSpeechChunks(seg.text, 250);
+    for (let p = 0; p < pieces.length; p++) {
+      tasks.push({
+        lang: seg.lang,
+        text: pieces[p],
+        pauseAfterMs: p === pieces.length - 1 ? seg.pauseAfterMs || 0 : 0,
+      });
+    }
+  }
+  if (tasks.length === 0) {
     opts.onEnd?.();
     return true;
   }
@@ -1223,43 +1404,52 @@ export async function speakBilingual(
   opts.onStart?.();
 
   try {
-    for (const seg of segments) {
+    let nextBlobP: Promise<Blob | null> | null = fetchTtsBlobForLang(tasks[0].text, tasks[0].lang, abortCtrl.signal);
+
+    for (let i = 0; i < tasks.length; i++) {
+      if (!isStillActive()) return false;
+      const task = tasks[i];
+      const blob = await nextBlobP;
       if (!isStillActive()) return false;
 
-      if (seg.lang === "vi") {
-        await speakVietnameseSegmentServerFirst(
-          seg.text,
-          rate,
-          volume,
-          viVoice,
-          abortCtrl.signal,
-          isStillActive,
-          opts.onError,
-        );
+      // Preload next segment/chunk (vi or en) while the current chunk is playing
+      nextBlobP =
+        i + 1 < tasks.length
+          ? fetchTtsBlobForLang(tasks[i + 1].text, tasks[i + 1].lang, abortCtrl.signal)
+          : null;
+
+      let played = false;
+      if (blob) {
+        played = await playAudioBlobWithStop(blob, rate, volume, isStillActive);
         if (!isStillActive()) return false;
-      } else {
-        // English segment keeps existing English voice playback
-        if (hasWebSpeech) {
-          const pieces = splitLongSegment(seg.text, 180);
-          const langTag = enVoice?.lang || "en-US";
-          for (const piece of pieces) {
-            if (!isStillActive()) return false;
-            const ok = await speakWebUtterance(
-              piece,
-              langTag,
-              enVoice,
-              0.94 * rate,
-              volume,
-              isStillActive,
-              opts.onError,
-            );
-            if (!ok || !isStillActive()) return false;
+      }
+
+      if (!played && hasWebSpeech) {
+        if (task.lang === "vi") {
+          // STRICT: only use Web Speech for Vietnamese if a real vi-VN voice exists
+          if (viVoice) {
+            const subPieces = splitLongSegment(task.text, 180);
+            for (const piece of subPieces) {
+              if (!isStillActive()) return false;
+              const ok = await speakWebUtterance(piece, viVoice.lang, viVoice, 0.96 * rate, volume, isStillActive, opts.onError);
+              if (!ok || !isStillActive()) return false;
+            }
+          }
+        } else {
+          // STRICT: only use English Web Speech voice for English segments (never a vi voice)
+          if (enVoice) {
+            const subPieces = splitLongSegment(task.text, 180);
+            for (const piece of subPieces) {
+              if (!isStillActive()) return false;
+              const ok = await speakWebUtterance(piece, enVoice.lang, enVoice, 0.94 * rate, volume, isStillActive, opts.onError);
+              if (!ok || !isStillActive()) return false;
+            }
           }
         }
       }
 
-      if (seg.pauseAfterMs && isStillActive()) {
-        await sleep(seg.pauseAfterMs);
+      if (task.pauseAfterMs > 0 && i < tasks.length - 1 && isStillActive()) {
+        await sleepAbortable(task.pauseAfterMs, abortCtrl.signal);
       }
     }
 
