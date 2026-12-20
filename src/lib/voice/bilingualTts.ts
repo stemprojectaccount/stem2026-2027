@@ -952,8 +952,26 @@ export async function fetchVietnameseTtsBlob(chunk: string, signal?: AbortSignal
           if (blob.size > 44) return blob;
         }
       } else if (res.status === 503) {
-        // Quota/key unavailable: avoid repeating 503 on every chunk for 60s
-        geminiTtsCooldownUntil = Date.now() + 60_000;
+        // Remember 503 error for 2 minutes (or follow Retry-After header / JSON retryAfterSec)
+        let cooldownMs = 120_000;
+        const retryAfterHeader = res.headers.get("retry-after");
+        if (retryAfterHeader) {
+          const sec = Number(retryAfterHeader);
+          if (Number.isFinite(sec) && sec > 0) {
+            cooldownMs = Math.max(15_000, Math.min(600_000, Math.ceil(sec) * 1000));
+          }
+        } else {
+          try {
+            const errBody = await res.json();
+            const sec = Number(errBody?.retryAfterSec);
+            if (Number.isFinite(sec) && sec > 0) {
+              cooldownMs = Math.max(15_000, Math.min(600_000, Math.ceil(sec) * 1000));
+            }
+          } catch {
+            // keep default 2-minute cooldown
+          }
+        }
+        geminiTtsCooldownUntil = Date.now() + cooldownMs;
       }
     } catch {
       if (signal?.aborted) return null;

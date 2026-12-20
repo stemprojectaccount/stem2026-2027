@@ -156,7 +156,7 @@ async function startServer() {
   app.use(express.json());
   registerFaceLoginRoutes(app);
   registerVoiceStudioRoutes(app);
-  registerGeminiTtsRoutes(app, ai);
+  registerGeminiTtsRoutes(app);
   registerLessonMediaRoutes(app); // pictures and videos for a lesson
 
   // API Endpoints
